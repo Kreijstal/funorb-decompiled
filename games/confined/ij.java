@@ -13,7 +13,7 @@ final class ij extends IntrusiveNode {
     static pb field_t;
     private int[] field_m;
     int[][] field_w;
-    static qi field_q;
+    static MenuSelectionInput field_q;
     static long field_u;
 
     public static void b(int param0) {
@@ -153,7 +153,7 @@ final class ij extends IntrusiveNode {
         field_o = "Unpacking models";
         field_p = new String[]{null, "To store your progress, you must log in or create a free account.#Alternatively, click <%0> to discard it and continue.", "To store your score, you must log in or create a free account.#Alternatively, click <%0> to discard it and continue.", "To store your score and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements and score, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements, score and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue."};
         field_s = new e(10, 2, 2, 0);
-        field_q = new qi(1);
+        field_q = new MenuSelectionInput(1);
         field_u = 20000000L;
     }
 }

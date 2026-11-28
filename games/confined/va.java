@@ -5,7 +5,7 @@ final class va {
     static String field_d;
     static double[] field_c;
     static volatile int field_a;
-    static jb field_b;
+    static GameMenuDialog field_b;
 
     final static RgbSprite[] a(int param0, RgbSprite[] param1) {
         RgbSprite dupTemp$0 = null;

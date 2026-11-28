@@ -628,7 +628,7 @@ final class TunnelMesh {
                   if (var16 < 0.0) {
                     var16 = 0.0;
                   }
-                  var16 = qn.field_v.attenuateBrightnessToDepth(var16, 0, this.field_r[var8]);
+                  var16 = HighscoresRequest.field_v.attenuateBrightnessToDepth(var16, 0, this.field_r[var8]);
                   var16 = 128.0 * Math.pow(var16 / 128.0, var6_double);
                   var18 = (int)var16;
                   if (126 < var18) {

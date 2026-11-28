@@ -268,8 +268,8 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (ArchiveIndex.field_c == 3 &&
           TextHotspotBounds.a(wc.field_Wb, tf.field_k, field_r, param0 ^ 117) &&
-          qn.a(tf.field_k, -1)) {
-          bd.b(param0 ^ -4585);
+          HighscoresRequest.tryLoadAllArchiveGroups(tf.field_k, -1)) {
+          GameMenuOption.releaseLoadingBarResources(param0 ^ -4585);
           lb.clearStaticReferences(param0 - 228);
           ByteStorage.field_g = false;
           ui.field_b = ClientException.field_d;
@@ -283,7 +283,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             gk.showLoginDialogWithIntGuard(stackIn_100_0, stackIn_102_1, stackIn_102_2, stackIn_103_3);
           }
           if (AccountRequestState.field_g) {
-            bd.a(param0 ^ 1849965388);
+            GameMenuOption.continueAsGuest(param0 ^ 1849965388);
           }
           if (TunnelCamera.field_G == null) {
             TunnelCamera.field_G = SocketConnector.a(21146);

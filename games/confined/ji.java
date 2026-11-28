@@ -5,7 +5,7 @@ final class ji {
     private RgbSprite[] field_c;
     static AccountServiceResult field_d;
     static String field_b;
-    static jb field_e;
+    static GameMenuDialog field_e;
     static PcmSample field_a;
 
     final void a(int param0, int param1, byte param2, int param3, int param4) {

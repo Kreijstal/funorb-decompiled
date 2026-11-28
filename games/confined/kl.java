@@ -104,7 +104,7 @@ final class kl extends TunnelEntity {
             var21 = 188.0 + var15 / var17 * 640.0;
             var23 = 640.0 * (this.field_C / var17);
             var25 = 2.0 * (1.0 - var11 / param1);
-            var25 = qn.field_v.attenuateBrightnessToDepth(var25, 0, this.field_D);
+            var25 = HighscoresRequest.field_v.attenuateBrightnessToDepth(var25, 0, this.field_D);
             if (0.0 < var25) {
               if (var25 > 1.0) {
                 var25 = 1.0;

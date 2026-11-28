@@ -670,7 +670,7 @@ abstract class id extends MovingTunnelEntity {
     }
 
     final static void c(int param0, int param1) {
-        qn var2 = null;
+        HighscoresRequest var2 = null;
         int var3 = 0;
         PlatformTaskDispatcher var4 = null;
         bj var5 = null;
@@ -687,10 +687,10 @@ abstract class id extends MovingTunnelEntity {
             var4 = (PlatformTaskDispatcher) null;
             id.a(-71, (PlatformTaskDispatcher) null, 89, -73, -25, -28);
           }
-          var2 = (qn) (RichTextWidget.field_T.beginForward(59));
+          var2 = (HighscoresRequest) (RichTextWidget.field_T.beginForward(59));
           while (var2 != null) {
             ProgressMessageDialog.a(param1, var2, param0 ^ -21822);
-            var2 = (qn) (RichTextWidget.field_T.nextForward(2123));
+            var2 = (HighscoresRequest) (RichTextWidget.field_T.nextForward(2123));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

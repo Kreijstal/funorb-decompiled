@@ -54,7 +54,7 @@ final class pa {
           var27 = 188 + (int)(640.0 * (var22 / var24));
           var28 = (int)(param1 / var24 * 640.0);
           var29 = (double)(2 * param3) * (1.0 - var18 / param7);
-          var31 = (int)qn.field_v.attenuateBrightnessToDepth(var29, 0, param4);
+          var31 = (int)HighscoresRequest.field_v.attenuateBrightnessToDepth(var29, 0, param4);
           if (var31 <= 0) {
             return;
           }

@@ -426,7 +426,7 @@ class EditableTextField extends InteractiveWidget {
           return nl.field_d;
         }
         if (!tf.field_k.tryLoadAllGroups(25057)) {
-          return bd.field_c + " - " + tf.field_k.getArchiveLoadPercent(-123) + "%";
+          return GameMenuOption.field_c + " - " + tf.field_k.getArchiveLoadPercent(-123) + "%";
         }
         return LightningArc.field_W;
     }

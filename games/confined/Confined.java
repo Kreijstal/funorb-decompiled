@@ -17,7 +17,7 @@ public final class Confined extends NetworkGameClient {
         RuntimeException decompiledCaughtException = null;
         var3 = field_J ? 1 : 0;
         try {
-          Confined.o(3000);
+          Confined.clearStaticReferences(3000);
           KeyboardInput.a((byte) -108);
           jc.clearStaticReferences((byte) -92);
           MouseInput.clearStaticReferences(param0 ^ 4891);
@@ -50,7 +50,7 @@ public final class Confined extends NetworkGameClient {
           ad.clearStaticReferences((byte) -120);
           GameCanvas.clearStaticReferences((byte) -86);
           wi.clearStaticReferences((byte) 12);
-          jb.l(320);
+          GameMenuDialog.clearStaticReferences(320);
           hl.clearStaticReferences(0);
           AudioOutput.clearStaticReferences();
           vk.clearStaticReferences((byte) -111);
@@ -140,8 +140,8 @@ public final class Confined extends NetworkGameClient {
           vm.clearStaticReferences(true);
           wm.releaseDeclaredStaticReferences(param0 ^ -30194);
           ue.clearDeclaredStaticReferences(param0 - 152);
-          bd.clearStaticReferences(true);
-          qi.clearStaticReferences((byte) 46);
+          GameMenuOption.clearStaticReferences(true);
+          MenuSelectionInput.clearStaticReferences((byte) 46);
           qj.b(0);
           SynthesizerVoice.clearStaticReferences();
           VorbisSample.clearStaticReferences();
@@ -259,7 +259,7 @@ public final class Confined extends NetworkGameClient {
           qk.clearStaticReferences(param0 - 81);
           IntrusiveNodeHashTableIterator.clearStaticReferences((byte) -91);
           SecondaryNodeDequeIterator.clearStaticReferences(-125);
-          qn.clearStaticReferences(-1362);
+          HighscoresRequest.clearStaticReferences(-1362);
           bj.clearStaticReferences((byte) 113);
           ha.a(11);
           je.clearStaticReferences(param0 - 286);
@@ -349,7 +349,7 @@ public final class Confined extends NetworkGameClient {
         int var3 = 0;
         var3 = field_J ? 1 : 0;
         try {
-          qn.field_r = qn.field_r + 1;
+          HighscoresRequest.field_r = HighscoresRequest.field_r + 1;
           wg.field_b = false;
           if (null != dn.field_d &&
             dn.field_d.field_f) {
@@ -372,14 +372,14 @@ public final class Confined extends NetworkGameClient {
           }
           if (decompiledFrameRemainder0) {
             if (!qa.field_a) {
-              this.f((byte) -95);
+              this.loadGameAssets((byte) -95);
             }
             if (qa.field_a) {
               if (!DiskCacheWorker.a(false)) {
                 a.a(0);
               }
               if (DiskCacheWorker.a(false)) {
-                this.c(false);
+                this.updateGameAndMenu(false);
               }
             }
             if (!CachedArchiveSource.a(true)) {
@@ -421,8 +421,8 @@ public final class Confined extends NetworkGameClient {
             this.renderClientFrame(-18);
           }
           if (!wg.field_b &&
-            qn.field_v != null) {
-            qn.field_v.refreshSceneSoundState(119);
+            HighscoresRequest.field_v != null) {
+            HighscoresRequest.field_v.refreshSceneSoundState(119);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -497,7 +497,7 @@ public final class Confined extends NetworkGameClient {
             return;
           }
           if (!DiskCacheWorker.a(false)) {
-            jc.a(bd.field_c, 10265, 100.0f);
+            jc.a(GameMenuOption.field_c, 10265, 100.0f);
             wb.a((java.awt.Canvas) (var2), 0);
             return;
           }
@@ -505,10 +505,10 @@ public final class Confined extends NetworkGameClient {
           SoftwareRasterizer.clearRaster();
           SoftwareRasterizer.field_l = 376;
           SoftwareRasterizer.resetClip();
-          if (null != qn.field_v.field_K) {
-            qn.field_v.field_K.b(-108);
+          if (null != HighscoresRequest.field_v.field_K) {
+            HighscoresRequest.field_v.field_K.b(-108);
           }
-          qn.field_v.drawGameScene((byte) -94);
+          HighscoresRequest.field_v.drawGameScene((byte) -94);
           if (md.a(-96)) {
             SoftwareRasterizer.drawHorizontalLineAlpha(288, 187, 16, 16777215, 64);
             SoftwareRasterizer.drawHorizontalLineAlpha(336, 187, 16, 16777215, 64);
@@ -520,19 +520,19 @@ public final class Confined extends NetworkGameClient {
             SoftwareRasterizer.drawVerticalLineAlpha(320, 200, 12, 16777215, 64);
           }
           ne.a(-11);
-          if (!qn.field_v.field_y &&
-            null == qn.field_v.field_K) {
-            if (!(qn.field_v.field_x.field_t > 0) ||
-              !(qn.field_v.field_x.field_r[qn.field_v.field_x.field_t] > qn.field_v.field_B.field_D)) {
-              if (((8192 & qn.field_v.field_J.field_q) != 0) &&
-                (null == qn.field_v.field_Q) &&
+          if (!HighscoresRequest.field_v.field_y &&
+            null == HighscoresRequest.field_v.field_K) {
+            if (!(HighscoresRequest.field_v.field_x.field_t > 0) ||
+              !(HighscoresRequest.field_v.field_x.field_r[HighscoresRequest.field_v.field_x.field_t] > HighscoresRequest.field_v.field_B.field_D)) {
+              if (((8192 & HighscoresRequest.field_v.field_J.field_q) != 0) &&
+                (null == HighscoresRequest.field_v.field_Q) &&
                 (!of.field_a) &&
                 ((id.field_rb & 32) == 0)) {
                 TunnelCamera.field_I.drawCentred(ng.field_a, 320, 40, 7381104, -1);
                 if (var23 != 0) {
-                  var4 = (int)(-qn.field_v.field_B.field_D + qn.field_v.field_x.field_r[qn.field_v.field_x.field_t]) + 1;
+                  var4 = (int)(-HighscoresRequest.field_v.field_B.field_D + HighscoresRequest.field_v.field_x.field_r[HighscoresRequest.field_v.field_x.field_t]) + 1;
                   stackIn_55_0 = TunnelCamera.field_I;
-                  stackIn_55_1 = new String[]{Integer.toString(var4), Integer.toString(qn.field_v.field_J.field_o)};
+                  stackIn_55_1 = new String[]{Integer.toString(var4), Integer.toString(HighscoresRequest.field_v.field_J.field_o)};
                   if (1 == var4) {
                     stackIn_56_2 = MovingTunnelEntity.field_P;
                   } else {
@@ -542,9 +542,9 @@ public final class Confined extends NetworkGameClient {
                 }
               }
             } else {
-              var4 = (int)(-qn.field_v.field_B.field_D + qn.field_v.field_x.field_r[qn.field_v.field_x.field_t]) + 1;
+              var4 = (int)(-HighscoresRequest.field_v.field_B.field_D + HighscoresRequest.field_v.field_x.field_r[HighscoresRequest.field_v.field_x.field_t]) + 1;
               stackIn_55_0 = TunnelCamera.field_I;
-              stackIn_55_1 = new String[]{Integer.toString(var4), Integer.toString(qn.field_v.field_J.field_o)};
+              stackIn_55_1 = new String[]{Integer.toString(var4), Integer.toString(HighscoresRequest.field_v.field_J.field_o)};
               if (1 == var4) {
                 stackIn_56_2 = MovingTunnelEntity.field_P;
               } else {
@@ -614,7 +614,7 @@ public final class Confined extends NetworkGameClient {
             var17_int = stackIn_98_0;
             do {
               if (!(var17_int < mm.field_eb.length)) {
-                Confined.a(0, 0, SoftwareRasterizer.field_h);
+                Confined.markEmptySpanPixels(0, 0, SoftwareRasterizer.field_h);
                 SoftwareModelMesh.field_h = 640;
                 SoftwareModelMesh.field_G = 376;
                 SoftwareModelMesh.field_j = 0;
@@ -656,60 +656,60 @@ public final class Confined extends NetworkGameClient {
           }
           if (decompiledFrameRemainder1) {
             IntrusiveDeque.field_c.drawOpaque(0, 376);
-            if (0 < qn.field_v.field_B.field_ub) {
-              PrimaryNodeDeque.a(ic.field_d, 8, (byte) -30, 384, 14, qn.field_v.field_B.field_ub);
+            if (0 < HighscoresRequest.field_v.field_B.field_ub) {
+              PrimaryNodeDeque.a(ic.field_d, 8, (byte) -30, 384, 14, HighscoresRequest.field_v.field_B.field_ub);
             }
-            if (qn.field_v.field_B.field_tb > 0) {
-              PrimaryNodeDeque.a(DropTargetWidgetContainer.field_L, 48, (byte) -30, 384, 15, qn.field_v.field_B.field_tb);
+            if (HighscoresRequest.field_v.field_B.field_tb > 0) {
+              PrimaryNodeDeque.a(DropTargetWidgetContainer.field_L, 48, (byte) -30, 384, 15, HighscoresRequest.field_v.field_B.field_tb);
             }
-            if (qn.field_v.field_B.field_zb > 0) {
-              PrimaryNodeDeque.a(qn.field_x, 88, (byte) -30, 384, 16, qn.field_v.field_B.field_zb);
+            if (HighscoresRequest.field_v.field_B.field_zb > 0) {
+              PrimaryNodeDeque.a(HighscoresRequest.field_x, 88, (byte) -30, 384, 16, HighscoresRequest.field_v.field_B.field_zb);
             }
-            if (qn.field_v.field_B.field_ab > 0) {
-              PrimaryNodeDeque.a(cf.field_db, 128, (byte) -30, 384, 17, qn.field_v.field_B.field_ab);
+            if (HighscoresRequest.field_v.field_B.field_ab > 0) {
+              PrimaryNodeDeque.a(cf.field_db, 128, (byte) -30, 384, 17, HighscoresRequest.field_v.field_B.field_ab);
             }
-            if (qn.field_v.field_B.field_cb) {
+            if (HighscoresRequest.field_v.field_B.field_cb) {
               EditableTextField.a(8, ek.field_k, 10, param0 ^ -55445, 432);
             }
-            if (qn.field_v.field_B.field_eb) {
+            if (HighscoresRequest.field_v.field_B.field_eb) {
               EditableTextField.a(48, kc.field_r, 11, -4245, 432);
             }
-            if (qn.field_v.field_B.field_Sb) {
+            if (HighscoresRequest.field_v.field_B.field_Sb) {
               EditableTextField.a(88, r.field_b, 12, param0 - 55445, 432);
             }
-            if (qn.field_v.field_B.field_rb) {
+            if (HighscoresRequest.field_v.field_B.field_rb) {
               EditableTextField.a(128, AwtRasterBuffer.field_g, 13, -4245, 432);
             }
-            if (qn.field_v.field_B.field_Bb.field_b > 8) {
-              ol.a(272, 30613, qn.field_v.field_B.field_Bb.field_b - 8, 4, 384);
+            if (HighscoresRequest.field_v.field_B.field_Bb.field_b > 8) {
+              ol.a(272, 30613, HighscoresRequest.field_v.field_B.field_Bb.field_b - 8, 4, 384);
             }
-            if (0 < qn.field_v.field_B.field_ib) {
-              ol.a(312, 30613, (-1 + qn.field_v.field_B.field_ib) / 50 + 1, 5, 384);
+            if (0 < HighscoresRequest.field_v.field_B.field_ib) {
+              ol.a(312, 30613, (-1 + HighscoresRequest.field_v.field_B.field_ib) / 50 + 1, 5, 384);
             }
-            if (0 < qn.field_v.field_B.field_Gb) {
-              ol.a(352, param0 - 20587, (-1 + qn.field_v.field_B.field_Gb) / 50 + 1, 6, 384);
+            if (0 < HighscoresRequest.field_v.field_B.field_Gb) {
+              ol.a(352, param0 - 20587, (-1 + HighscoresRequest.field_v.field_B.field_Gb) / 50 + 1, 6, 384);
             }
-            if (qn.field_v.field_B.field_R > 0) {
-              ol.a(392, 30613, 1 + (qn.field_v.field_B.field_R - 1) / 50, 7, 384);
+            if (HighscoresRequest.field_v.field_B.field_R > 0) {
+              ol.a(392, 30613, 1 + (HighscoresRequest.field_v.field_B.field_R - 1) / 50, 7, 384);
             }
-            if (qn.field_v.field_B.field_mb) {
+            if (HighscoresRequest.field_v.field_B.field_mb) {
               TextHotspotBounds.field_t[0].drawOpaque(272, 432);
             }
-            if (qn.field_v.field_B.field_Eb) {
+            if (HighscoresRequest.field_v.field_B.field_Eb) {
               TextHotspotBounds.field_t[1].drawOpaque(312, 432);
             }
-            if (qn.field_v.field_B.field_U > 0) {
-              ol.a(352, param0 ^ 49045, (-1 + qn.field_v.field_B.field_U) / 50 + 1, 2, 432);
+            if (HighscoresRequest.field_v.field_B.field_U > 0) {
+              ol.a(352, param0 ^ 49045, (-1 + HighscoresRequest.field_v.field_B.field_U) / 50 + 1, 2, 432);
             }
-            if (qn.field_v.field_B.field_Pb > 0) {
-              ol.a(392, 30613, (-1 + qn.field_v.field_B.field_Pb) / 50 + 1, 3, 432);
+            if (HighscoresRequest.field_v.field_B.field_Pb > 0) {
+              ol.a(392, 30613, (-1 + HighscoresRequest.field_v.field_B.field_Pb) / 50 + 1, 3, 432);
             }
             var4 = 0;
             var5 = 0;
             while (true) {
               boolean decompiledFrameRemainder0 = true;
               if (var5 < 5) {
-                stackIn_211_0 = qn.field_v.field_B;
+                stackIn_211_0 = HighscoresRequest.field_v.field_B;
                 if (var23 == 0) {
                   if (stackIn_211_0.field_Nb[var5] != null) {
                     var4++;
@@ -721,7 +721,7 @@ public final class Confined extends NetworkGameClient {
                 if (var4 > 0) {
                   ol.a(552, param0 - 20587, var4, 8, 384);
                 }
-                ol.a(592, param0 - 20587, qn.field_v.field_B.field_yb, 9, 384);
+                ol.a(592, param0 - 20587, HighscoresRequest.field_v.field_B.field_yb, 9, 384);
                 var4 = -gd.field_t[1].field_t + 544;
                 gd.field_t[1].draw(var4, 386);
                 var4 = -2 + var4 - pn.field_a.stringWidth(ca.field_q);
@@ -729,49 +729,49 @@ public final class Confined extends NetworkGameClient {
                 var4 = -3 + (var4 - gd.field_t[0].field_t);
                 gd.field_t[0].draw(var4, 386);
                 pn.field_a.drawRightAligned(ll.field_c, 521, 422, 16777215, -1);
-                var4 = qn.field_v.field_J.field_o;
-                decompiledFrameRemainder0 = !(qn.field_v.field_x.field_t <= 0);
+                var4 = HighscoresRequest.field_v.field_J.field_o;
+                decompiledFrameRemainder0 = !(HighscoresRequest.field_v.field_x.field_t <= 0);
                 if (decompiledFrameRemainder0) {
-                  stackIn_211_0 = qn.field_v.field_B;
+                  stackIn_211_0 = HighscoresRequest.field_v.field_B;
                 }
               }
               if ((decompiledFrameRemainder0) &&
-                (stackIn_211_0.field_D < qn.field_v.field_x.field_r[qn.field_v.field_x.field_t])) {
+                (stackIn_211_0.field_D < HighscoresRequest.field_v.field_x.field_r[HighscoresRequest.field_v.field_x.field_t])) {
                 var4--;
               }
               if (var4 > 0) {
                 pn.field_a.drawRightAligned(Integer.toString(var4), 543, 422, 16777215, -1);
               }
               pn.field_a.drawRightAligned(DialogMessagePane.field_O, 521, 446, 16777215, -1);
-              var4 = (int)(qn.field_v.field_l + qn.field_v.field_B.field_D);
+              var4 = (int)(HighscoresRequest.field_v.field_l + HighscoresRequest.field_v.field_B.field_D);
               if (var4 < 0) {
                 var4 = 0;
               }
               pn.field_a.drawRightAligned(Integer.toString(var4), 631, 446, 16777215, -1);
               pn.field_a.drawRightAligned(CipherPacketBuffer.field_s, 521, 470, 16777215, -1);
-              pn.field_a.drawRightAligned(Integer.toString(qn.field_v.field_h), 631, 470, 16777215, -1);
-              DirectByteStorage.a(0, 176, (byte) 118, qn.field_v.field_B.field_Bb.field_d);
-              DirectByteStorage.a(1, 208, (byte) -56, qn.field_v.field_B.field_Hb);
-              if (null == qn.field_v.field_Q) {
+              pn.field_a.drawRightAligned(Integer.toString(HighscoresRequest.field_v.field_h), 631, 470, 16777215, -1);
+              DirectByteStorage.a(0, 176, (byte) 118, HighscoresRequest.field_v.field_B.field_Bb.field_d);
+              DirectByteStorage.a(1, 208, (byte) -56, HighscoresRequest.field_v.field_B.field_Hb);
+              if (null == HighscoresRequest.field_v.field_Q) {
                 break;
               }
-              DirectByteStorage.a(2, 240, (byte) -58, qn.field_v.field_Q.field_fb.field_d);
+              DirectByteStorage.a(2, 240, (byte) -58, HighscoresRequest.field_v.field_Q.field_fb.field_d);
               break;
             }
           }
           if (da.field_e != null) {
-            da.field_e.i((byte) 126);
+            da.field_e.drawMainMenu((byte) 126);
             if (hh.field_d != null) {
-              hh.field_d.a(4243584);
+              hh.field_d.drawLoginRequiredDialog(4243584);
             }
             if (null != KeyboardInput.field_a) {
-              KeyboardInput.field_a.h((byte) 95);
+              KeyboardInput.field_a.drawAchievementsMenu((byte) 95);
             }
             if (null != ji.field_e) {
-              ji.field_e.f((byte) 62);
+              ji.field_e.drawHighscoresMenu((byte) 62);
             }
             if (va.field_b != null) {
-              va.field_b.d((byte) -124);
+              va.field_b.drawHelpMenu((byte) -124);
             }
           }
           if (vl.field_b) {
@@ -803,7 +803,7 @@ public final class Confined extends NetworkGameClient {
         }
     }
 
-    private final void f(byte param0) {
+    private final void loadGameAssets(byte param0) {
         int var2_int = 0;
         SoundCache var2 = null;
         MeshData var3_ref_od = null;
@@ -847,12 +847,12 @@ public final class Confined extends NetworkGameClient {
             this.renderClientFrame(param0 ^ -51295);
             IsaacRandom.field_d = MeshData.load(ka.field_N, "", "player/ship");
             var2_double = 0.3 / (double)IsaacRandom.field_d.scaleToRadius(153);
-            jb.a((byte) -100, var2_double, AlphaWidgetContainer.field_J);
-            jb.a((byte) -92, var2_double, ac.field_c);
-            jb.a((byte) -86, var2_double, FrameTimer.field_b);
+            GameMenuDialog.scaleArrayInPlace((byte) -100, var2_double, AlphaWidgetContainer.field_J);
+            GameMenuDialog.scaleArrayInPlace((byte) -92, var2_double, ac.field_c);
+            GameMenuDialog.scaleArrayInPlace((byte) -86, var2_double, FrameTimer.field_b);
             di.field_d = MeshData.load(ka.field_N, "", "player/wingpod");
             var2_doubleLifetime2 = 0.1 / (double)di.field_d.scaleToRadius(51);
-            jb.a((byte) -99, var2_doubleLifetime2, ProxySocketConnector.field_g);
+            GameMenuDialog.scaleArrayInPlace((byte) -99, var2_doubleLifetime2, ProxySocketConnector.field_g);
             DisplayNameSelectionPanel.field_R[0][0] = MeshData.load(ka.field_N, "", "rocks/0");
             DisplayNameSelectionPanel.field_R[0][1] = MeshData.load(ka.field_N, "", "rocks/1");
             DisplayNameSelectionPanel.field_R[0][2] = MeshData.load(ka.field_N, "", "rocks/2");
@@ -900,27 +900,27 @@ public final class Confined extends NetworkGameClient {
             jk.field_c[11] = MeshData.load(ka.field_N, "", "aliens/swarmer-3");
             jk.field_c[12] = MeshData.load(ka.field_N, "", "aliens/swarmer-4");
             var2_doubleLifetime1 = 0.5 / (double)jk.field_c[0].scaleToRadius(256);
-            jb.a((byte) -97, var2_doubleLifetime1, mc.field_b);
+            GameMenuDialog.scaleArrayInPlace((byte) -97, var2_doubleLifetime1, mc.field_b);
             jk.field_c[1].scaleToRadius(256);
             jk.field_c[2].scaleToRadius(256);
             jk.field_c[3].scaleToRadius(256);
             var2_doubleLifetime1Lifetime1 = 0.5 / (double)jk.field_c[4].scaleToRadius(256);
-            jb.a((byte) -90, var2_doubleLifetime1Lifetime1, tl.field_a[4]);
+            GameMenuDialog.scaleArrayInPlace((byte) -90, var2_doubleLifetime1Lifetime1, tl.field_a[4]);
             var2_doubleLifetime1Lifetime2 = 0.5 / (double)jk.field_c[5].scaleToRadius(256);
-            jb.a((byte) -120, var2_doubleLifetime1Lifetime2, tl.field_a[5]);
+            GameMenuDialog.scaleArrayInPlace((byte) -120, var2_doubleLifetime1Lifetime2, tl.field_a[5]);
             var2_doubleLifetime1Lifetime3 = 0.5 / (double)jk.field_c[6].scaleToRadius(256);
-            jb.a((byte) -82, var2_doubleLifetime1Lifetime3, tl.field_a[6]);
+            GameMenuDialog.scaleArrayInPlace((byte) -82, var2_doubleLifetime1Lifetime3, tl.field_a[6]);
             var2_doubleLifetime1Lifetime4 = 0.5 / (double)jk.field_c[7].scaleToRadius(256);
-            jb.a((byte) -82, var2_doubleLifetime1Lifetime4, tl.field_a[7]);
+            GameMenuDialog.scaleArrayInPlace((byte) -82, var2_doubleLifetime1Lifetime4, tl.field_a[7]);
             jk.field_c[8].scaleToRadius(204);
             var2_doubleLifetime1Lifetime5 = 0.3 / (double)jk.field_c[9].scaleToRadius(153);
-            jb.a((byte) -92, var2_doubleLifetime1Lifetime5, tl.field_a[9]);
+            GameMenuDialog.scaleArrayInPlace((byte) -92, var2_doubleLifetime1Lifetime5, tl.field_a[9]);
             var2_doubleLifetime1Lifetime6 = 0.3 / (double)jk.field_c[10].scaleToRadius(153);
-            jb.a((byte) -113, var2_doubleLifetime1Lifetime6, tl.field_a[10]);
+            GameMenuDialog.scaleArrayInPlace((byte) -113, var2_doubleLifetime1Lifetime6, tl.field_a[10]);
             var2_doubleLifetime1Lifetime7 = 0.3 / (double)jk.field_c[11].scaleToRadius(153);
-            jb.a((byte) -120, var2_doubleLifetime1Lifetime7, tl.field_a[11]);
+            GameMenuDialog.scaleArrayInPlace((byte) -120, var2_doubleLifetime1Lifetime7, tl.field_a[11]);
             var2_doubleLifetime1Lifetime8 = 0.3 / (double)jk.field_c[12].scaleToRadius(153);
-            jb.a((byte) -125, var2_doubleLifetime1Lifetime8, tl.field_a[12]);
+            GameMenuDialog.scaleArrayInPlace((byte) -125, var2_doubleLifetime1Lifetime8, tl.field_a[12]);
             var4Lifetime1 = 0;
             boolean decompiledNaturalLoopExit0 = false;
             while (!(decompiledNaturalLoopExit0 = (var4Lifetime1 >= 13))) {
@@ -998,7 +998,7 @@ public final class Confined extends NetworkGameClient {
                   li.field_m.a(var4Lifetime2, 61, var6Lifetime1Lifetime1, 192);
                   var5Lifetime1++;
                 }
-                jb.a((byte) -109, 1.5 / (double)var4Lifetime2, vl.field_c[var2_int]);
+                GameMenuDialog.scaleArrayInPlace((byte) -109, 1.5 / (double)var4Lifetime2, vl.field_c[var2_int]);
                 var2_int++;
                 continue scanLoop1;
               }
@@ -1089,7 +1089,7 @@ public final class Confined extends NetworkGameClient {
             return;
           }
           if (di.field_a == null) {
-            jc.a(jb.field_r, param0 + 10360, 83.0f);
+            jc.a(GameMenuDialog.field_r, param0 + 10360, 83.0f);
             this.renderClientFrame(param0 ^ -51295);
             ArchiveProvider.field_c[0] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-ambient").toPcmSample();
             ArchiveProvider.field_c[1] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-ambient-2").toPcmSample();
@@ -1136,7 +1136,7 @@ public final class Confined extends NetworkGameClient {
             return;
           }
           if (null == rd.field_Hb) {
-            jc.a(jb.field_r, 10265, 86.0f);
+            jc.a(GameMenuDialog.field_r, 10265, 86.0f);
             this.renderClientFrame(51200);
             rd.field_Hb = SynthesizedSoundEffect.loadByName(jd.field_b, "", "normal-mine-dropped").toPcmSample();
             gi.field_eb = SynthesizedSoundEffect.loadByName(jd.field_b, "", "cluster-mine-dropped").toPcmSample();
@@ -1178,7 +1178,7 @@ public final class Confined extends NetworkGameClient {
             return;
           }
           if (ol.field_c == null) {
-            jc.a(jb.field_r, 10265, 90.0f);
+            jc.a(GameMenuDialog.field_r, 10265, 90.0f);
             this.renderClientFrame(51200);
             ResourceArchive.field_b[0] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "boss-sphere-ambient").toPcmSample();
             ResourceArchive.field_b[1] = VorbisSample.loadByName(AccountCreationResultPanel.field_Bb, "", "boss-cube-ambient").decodeAllToPcm();
@@ -1192,7 +1192,7 @@ public final class Confined extends NetworkGameClient {
             lk.field_e[1] = VorbisSample.loadByName(AccountCreationResultPanel.field_Bb, "", "boss-cube-explode").decodeAllToPcm();
             lk.field_e[2] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "boss-bird-explode").toPcmSample();
             lk.field_e[3] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "boss-humanoid-explode").toPcmSample();
-            jc.a(jb.field_r, 10265, 93.0f);
+            jc.a(GameMenuDialog.field_r, 10265, 93.0f);
             this.renderClientFrame(51200);
             EmailFormatValidator.field_j[1] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "boss-cube-arm").toPcmSample();
             EmailFormatValidator.field_j[2] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "boss-bird-arm").toPcmSample();
@@ -1217,7 +1217,7 @@ public final class Confined extends NetworkGameClient {
             SingleChildWidgetContainer.g(-4258);
             return;
           }
-          qn.a(param0 + 183, 50);
+          HighscoresRequest.setTickRate(param0 + 183, 50);
           if (param0 != -95) {
             field_K = (rm[]) null;
           }
@@ -1233,7 +1233,7 @@ public final class Confined extends NetworkGameClient {
           da.field_j = RawPcmStream.createForPlaybackRate(rj.field_b, 29, 0);
           da.field_j.setLoopCount(-1);
           cb.field_a.addChildStream(da.field_j);
-          qn.field_v = new GameSession();
+          HighscoresRequest.field_v = new GameSession();
           md.d(param0 ^ 39);
           mm.a(480, 320, lh.field_c, cj.field_a, AcceleratingProjectile.field_T, 4243584, (byte) -126, 240, 9805732, 30, 5, 16777215, pn.field_a, 20, pn.field_a, 16, 50, 20, 0, 20, 16);
           he.field_d.addListener(WingPod.field_R);
@@ -1247,7 +1247,7 @@ public final class Confined extends NetworkGameClient {
         }
     }
 
-    final static IndexedSprite[] g(byte param0) {
+    final static IndexedSprite[] createDecodedIndexedSprites(byte param0) {
         IndexedSprite[] var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;
@@ -1257,7 +1257,7 @@ public final class Confined extends NetworkGameClient {
         var3 = field_J ? 1 : 0;
         try {
           if (param0 <= 35) {
-            Confined.g((byte) 93);
+            Confined.createDecodedIndexedSprites((byte) 93);
           }
           var1 = new IndexedSprite[wc.field_hc];
           var2 = 0;
@@ -1278,7 +1278,7 @@ public final class Confined extends NetworkGameClient {
         }
     }
 
-    public static void o(int param0) {
+    public static void clearStaticReferences(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -1326,7 +1326,7 @@ public final class Confined extends NetworkGameClient {
         }
     }
 
-    private final static void a(int param0, int param1, int[] param2) {
+    private final static void markEmptySpanPixels(int param0, int param1, int[] param2) {
         int var3;
         int var4;
         int var5;
@@ -1352,7 +1352,7 @@ public final class Confined extends NetworkGameClient {
         }
     }
 
-    private final void c(boolean param0) {
+    private final void updateGameAndMenu(boolean param0) {
         boolean stackIn_80_1 = false;
         boolean stackIn_214_0 = false;
         RuntimeException decompiledCaughtException = null;
@@ -1458,8 +1458,8 @@ public final class Confined extends NetworkGameClient {
               WingPod.field_R.b(DirectByteStorage.field_j[0], 32);
               da.field_e = ProxySocketConnector.a(false, (byte) 55);
               sf.a(false, 36);
-              qn.field_v.stopSceneSoundSources(-87);
-              qn.field_v = new GameSession();
+              HighscoresRequest.field_v.stopSceneSoundSources(-87);
+              HighscoresRequest.field_v = new GameSession();
               id.field_rb = -1;
               pa.field_b = -1;
               DelegatingCanvas.field_a = false;
@@ -1478,8 +1478,8 @@ public final class Confined extends NetworkGameClient {
             }
           }
           if (!vl.field_b &&
-            !qn.field_v.field_y &&
-            null == qn.field_v.field_K &&
+            !HighscoresRequest.field_v.field_y &&
+            null == HighscoresRequest.field_v.field_K &&
             !of.field_a &&
             da.field_e == null &&
             !cc.a((byte) 91)) {
@@ -1490,7 +1490,7 @@ public final class Confined extends NetworkGameClient {
           boolean decompiledFrameCompleted1 = true;
           if (null != da.field_e) {
             if (ByteStorage.field_e) {
-              hh.field_d.b((byte) 68);
+              hh.field_d.updateLoginRequiredDialog((byte) 68);
               decompiledFrameRemainder1 = (var3 != 0);
             }
             if (decompiledFrameRemainder1) {
@@ -1499,7 +1499,7 @@ public final class Confined extends NetworkGameClient {
                   if (!IntrusiveNodeHashTable.field_k) {
                     if (StandardContentDialog.field_tb >= 0 &&
                       StandardContentDialog.field_tb < 3000) {
-                      ClientException.a((jb) null, 0);
+                      ClientException.a((GameMenuDialog) null, 0);
                       while (nm.e((byte) -96)) {
                         if (83 != gk.field_r &&
                           gk.field_r != 84 &&
@@ -1523,25 +1523,25 @@ public final class Confined extends NetworkGameClient {
                     }
                     if ((decompiledFrameRemainder1) &&
                       (decompiledFrameCompleted1)) {
-                      da.field_e.i(-1);
+                      da.field_e.updateMainMenu(-1);
                       decompiledFrameRemainder1 = (var3 != 0);
                     }
                   }
                   if ((decompiledFrameRemainder1) &&
                     (decompiledFrameCompleted1)) {
-                    va.field_b.g(0);
+                    va.field_b.updateHelpMenu(0);
                     decompiledFrameRemainder1 = (var3 != 0);
                   }
                 }
                 if ((decompiledFrameRemainder1) &&
                   (decompiledFrameCompleted1)) {
-                  ji.field_e.h(3678);
+                  ji.field_e.updateHighscoresMenu(3678);
                   decompiledFrameRemainder1 = (var3 != 0);
                 }
               }
               if ((decompiledFrameRemainder1) &&
                 (decompiledFrameCompleted1)) {
-                KeyboardInput.field_a.g((byte) 118);
+                KeyboardInput.field_a.updateAchievementsMenu((byte) 118);
                 decompiledFrameRemainder1 = (var3 != 0);
               }
             }
@@ -1552,7 +1552,7 @@ public final class Confined extends NetworkGameClient {
               if (vl.field_b) {
                 continue;
               }
-              stackIn_214_0 = qn.field_v.field_y;
+              stackIn_214_0 = HighscoresRequest.field_v.field_y;
               if (var3 != 0) {
                 decompiledFrameCompleted0 = false;
                 break;
@@ -1560,7 +1560,7 @@ public final class Confined extends NetworkGameClient {
               if (stackIn_214_0) {
                 continue;
               }
-              if (qn.field_v.field_K != null ||
+              if (HighscoresRequest.field_v.field_K != null ||
                 of.field_a) {
                 if (gk.field_r != 83 &&
                   84 != gk.field_r &&
@@ -1578,15 +1578,15 @@ public final class Confined extends NetworkGameClient {
           }
           if (decompiledFrameCompleted0) {
             if (null != da.field_e &&
-              !qn.field_v.field_y &&
-              null == qn.field_v.field_K &&
+              !HighscoresRequest.field_v.field_y &&
+              null == HighscoresRequest.field_v.field_K &&
               !of.field_a) {
               return;
             }
             stackIn_214_0 = param0;
           }
           if (stackIn_214_0) {
-            Confined.o(117);
+            Confined.clearStaticReferences(117);
           }
           if (ej.field_b) {
             KeyboardInput.field_f = KeyboardInput.field_f + 1;
@@ -1612,39 +1612,39 @@ public final class Confined extends NetworkGameClient {
           }
           boolean decompiledFrameRemainder0 = true;
           ii.c((byte) 74);
-          qn.field_v.tickGameSession(0);
+          HighscoresRequest.field_v.tickGameSession(0);
           wg.field_b = true;
           id.field_rb = 63 & id.field_rb + 1;
           if ((pa.field_b < 0) &&
-            (decompiledFrameRemainder0 = !(qn.field_v.field_i)) &&
-            (decompiledFrameRemainder0 = !(qn.field_v.field_B.field_z)) &&
-            (decompiledFrameRemainder0 = !(qn.field_v.field_B.field_Bb.field_b <= 8)) &&
-            (decompiledFrameRemainder0 = (qn.field_v.field_B.field_Bb.field_d == 0))) {
+            (decompiledFrameRemainder0 = !(HighscoresRequest.field_v.field_i)) &&
+            (decompiledFrameRemainder0 = !(HighscoresRequest.field_v.field_B.field_z)) &&
+            (decompiledFrameRemainder0 = !(HighscoresRequest.field_v.field_B.field_Bb.field_b <= 8)) &&
+            (decompiledFrameRemainder0 = (HighscoresRequest.field_v.field_B.field_Bb.field_d == 0))) {
             pa.field_b = 0;
             cb.field_a.playSample(aj.field_a, 100, eg.field_i * (fa.field_S * 6) >> 11);
             id.field_rb = -1;
-            var2_intLifetime3 = qn.field_v.field_J.field_o;
-            if (qn.field_v.field_x.field_t > 0 &&
-              qn.field_v.field_x.field_r[qn.field_v.field_x.field_t] > qn.field_v.field_B.field_D) {
+            var2_intLifetime3 = HighscoresRequest.field_v.field_J.field_o;
+            if (HighscoresRequest.field_v.field_x.field_t > 0 &&
+              HighscoresRequest.field_v.field_x.field_r[HighscoresRequest.field_v.field_x.field_t] > HighscoresRequest.field_v.field_B.field_D) {
               var2_intLifetime3--;
             }
             if (13 <= var2_intLifetime3) {
-              qn.field_v.field_d = true;
+              HighscoresRequest.field_v.field_d = true;
             }
             decompiledFrameRemainder0 = (var3 != 0);
           }
           if (decompiledFrameRemainder0) {
-            boolean decompiledSharedTail0 = (!(qn.field_v.field_i) &&
-              !(qn.field_v.field_B.field_z) &&
-              (qn.field_v.field_B.field_Bb.field_b > 8) &&
-              qn.field_v.field_B.field_Bb.field_d == 0);
+            boolean decompiledSharedTail0 = (!(HighscoresRequest.field_v.field_i) &&
+              !(HighscoresRequest.field_v.field_B.field_z) &&
+              (HighscoresRequest.field_v.field_B.field_Bb.field_b > 8) &&
+              HighscoresRequest.field_v.field_B.field_Bb.field_d == 0);
             if (!decompiledSharedTail0) {
               pa.field_b = -1;
-              if (qn.field_v.field_d &&
-                !qn.field_v.field_B.field_z) {
+              if (HighscoresRequest.field_v.field_d &&
+                !HighscoresRequest.field_v.field_B.field_z) {
                 di.a(-30867, 236, 19);
               }
-              qn.field_v.field_d = false;
+              HighscoresRequest.field_v.field_d = false;
               decompiledSharedTail0 = (var3 != 0);
             }
             if (decompiledSharedTail0) {
@@ -1655,8 +1655,8 @@ public final class Confined extends NetworkGameClient {
               id.field_rb = -1;
             }
           }
-          if (qn.field_v.field_x.field_t > 0 &&
-            qn.field_v.field_x.field_r[qn.field_v.field_x.field_t] > qn.field_v.field_B.field_D) {
+          if (HighscoresRequest.field_v.field_x.field_t > 0 &&
+            HighscoresRequest.field_v.field_x.field_r[HighscoresRequest.field_v.field_x.field_t] > HighscoresRequest.field_v.field_B.field_D) {
             id.field_rb = -1;
           }
           if (ej.field_b &&

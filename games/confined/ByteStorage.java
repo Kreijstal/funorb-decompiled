@@ -56,7 +56,7 @@ abstract class ByteStorage {
           wc.field_Ob = param6;
           kc.field_n = param4;
           rd.field_Jb = param1;
-          jb.field_o = param5;
+          GameMenuDialog.field_o = param5;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

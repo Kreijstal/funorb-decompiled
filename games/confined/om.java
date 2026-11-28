@@ -24,25 +24,25 @@ final class om extends IntrusiveNode {
         field_o = null;
     }
 
-    final static qn a(int param0, int param1, int param2, int param3, byte param4) {
+    final static HighscoresRequest a(int param0, int param1, int param2, int param3, byte param4) {
         Object var5;
-        qn var5_ref;
+        HighscoresRequest var5_ref;
         int var6;
-        qn var7;
-        qn var8;
-        qn var5_refLifetime1;
-        qn var5_refLifetime2;
+        HighscoresRequest var7;
+        HighscoresRequest var8;
+        HighscoresRequest var5_refLifetime1;
+        HighscoresRequest var5_refLifetime2;
         var5 = null;
         var6 = Confined.field_J ? 1 : 0;
         if (param4 == -30) {
-          var5_ref = (qn) (RichTextWidget.field_T.beginForward(97));
+          var5_ref = (HighscoresRequest) (RichTextWidget.field_T.beginForward(97));
           while (var5_ref != null) {
             if (param0 == var5_ref.field_w) {
               return var5_ref;
             }
-            var5_ref = (qn) (RichTextWidget.field_T.nextForward(2123));
+            var5_ref = (HighscoresRequest) (RichTextWidget.field_T.nextForward(2123));
           }
-          var7 = new qn();
+          var7 = new HighscoresRequest();
           var7.field_s = param1;
           var7.field_w = param0;
           var7.field_o = param3;
@@ -51,14 +51,14 @@ final class om extends IntrusiveNode {
           return var7;
         }
         om.b(true);
-        var5_refLifetime1 = (qn) (RichTextWidget.field_T.beginForward(97));
+        var5_refLifetime1 = (HighscoresRequest) (RichTextWidget.field_T.beginForward(97));
         while (var5_refLifetime1 != null) {
           if (param0 == var5_refLifetime1.field_w) {
             return var5_refLifetime1;
           }
-          var5_refLifetime1 = (qn) (RichTextWidget.field_T.nextForward(2123));
+          var5_refLifetime1 = (HighscoresRequest) (RichTextWidget.field_T.nextForward(2123));
         }
-        var8 = new qn();
+        var8 = new HighscoresRequest();
         var5_refLifetime2 = var8;
         var8.field_s = param1;
         var8.field_w = param0;

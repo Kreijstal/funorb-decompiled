@@ -239,7 +239,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         int var1 = 1;
         this.field_bb = new fa("", (WidgetEventListener) null, var1 != 0);
         this.field_S = new InteractiveWidget(he.field_c, (WidgetEventListener) null);
-        this.field_Y = new InteractiveWidget(qn.field_m, (WidgetEventListener) null);
+        this.field_Y = new InteractiveWidget(HighscoresRequest.field_m, (WidgetEventListener) null);
         this.field_R.field_C = DebouncedFieldValidator.field_b;
         this.field_U.field_C = p.field_a;
         this.field_W.field_C = tf.field_g;
@@ -272,7 +272,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + this.addLabeledField(this.field_H, TextLayout.field_b, 170, var3, 120);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(CipherPacketBuffer.field_t, ProgressDialog.field_hb, 150, 170, var3, this.field_X));
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(rc.field_a, va.field_d, 150, 170, var3, this.field_R));
-        var3 = var3 + this.addLabeledFieldWithValidationIcon(170, var3, qi.field_j, (byte) 59, this.field_V);
+        var3 = var3 + this.addLabeledFieldWithValidationIcon(170, var3, MenuSelectionInput.field_j, (byte) 59, this.field_V);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_F, 25, this.field_bb, true, -120 + this.field_F, 5, fa.field_Q, 11579568, ag.field_j);
         this.addChild(var4, 10);
         var3 = var3 + var4.field_z;

@@ -1532,7 +1532,7 @@ final class GameSession {
         this.field_m.field_U = 1.0;
         this.field_g.addFirst(this.field_m, -1);
         this.field_J.configureCurrentStage(12631, false);
-        bd.field_h = 40;
+        GameMenuOption.field_h = 40;
         ArchiveIndex.field_g = 120;
         rc.field_i = 1;
         d.field_a = 256;

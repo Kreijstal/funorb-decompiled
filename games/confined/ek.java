@@ -518,7 +518,7 @@ final class ek {
         int var24 = 0;
         try {
           var5_double = 1.0 - (this.field_n.field_D - param0.field_O) / param1;
-          var5_double = qn.field_v.attenuateBrightnessToDepth(var5_double, 0, this.field_n.field_D);
+          var5_double = HighscoresRequest.field_v.attenuateBrightnessToDepth(var5_double, 0, this.field_n.field_D);
           if (0.0 >= var5_double) {
             return;
           }

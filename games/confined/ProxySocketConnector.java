@@ -346,64 +346,64 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    final static jb a(boolean param0, byte param1) {
+    final static GameMenuDialog a(boolean param0, byte param1) {
         int var5;
         int var6;
         int var7;
         int var8;
         int var9;
-        jb var12;
-        bd var15;
-        bd var16;
-        bd var17;
-        bd var18;
-        bd var19;
-        bd var20;
-        bd var21;
-        bd var22;
-        bd var23;
-        bd var24;
-        bd var25;
-        bd var26;
-        bd var27;
-        bd var28;
-        bd var29;
-        bd var30;
-        bd var31;
-        bd var32;
-        bd var33;
-        jb stackIn_2_0 = null;
+        GameMenuDialog var12;
+        GameMenuOption var15;
+        GameMenuOption var16;
+        GameMenuOption var17;
+        GameMenuOption var18;
+        GameMenuOption var19;
+        GameMenuOption var20;
+        GameMenuOption var21;
+        GameMenuOption var22;
+        GameMenuOption var23;
+        GameMenuOption var24;
+        GameMenuOption var25;
+        GameMenuOption var26;
+        GameMenuOption var27;
+        GameMenuOption var28;
+        GameMenuOption var29;
+        GameMenuOption var30;
+        GameMenuOption var31;
+        GameMenuOption var32;
+        GameMenuOption var33;
+        GameMenuDialog stackIn_2_0 = null;
         boolean stackIn_3_1 = false;
         var9 = Confined.field_J ? 1 : 0;
-        var12 = new jb(11);
+        var12 = new GameMenuDialog(11);
         stackIn_2_0 = var12;
         stackIn_3_1 = (!param0) ? false : true;
         stackIn_2_0.field_a = stackIn_3_1;
         if (param0) {
-          var12.a((byte) -78, new bd(14, NetworkArchiveRequest.field_C, pn.field_a));
+          var12.addOption((byte) -78, new GameMenuOption(14, NetworkArchiveRequest.field_C, pn.field_a));
           if (!param0) {
-            var12.a((byte) -116, new bd(2, mk.field_k, pn.field_a));
-            var12.a((byte) -53, new bd(3, ea.field_e, pn.field_a));
-            var12.a((byte) -80, new bd(4, StandardContentDialog.field_ub, pn.field_a));
+            var12.addOption((byte) -116, new GameMenuOption(2, mk.field_k, pn.field_a));
+            var12.addOption((byte) -53, new GameMenuOption(3, ea.field_e, pn.field_a));
+            var12.addOption((byte) -80, new GameMenuOption(4, StandardContentDialog.field_ub, pn.field_a));
           } else {
             if (!of.field_a &&
-              null == qn.field_v.field_K) {
-              var12.a((byte) -71, new bd(2, mk.field_k, pn.field_a));
-              var15 = new bd(5, qa.field_e, pn.field_a);
-              var16 = new bd(6, cc.field_p, pn.field_a);
+              null == HighscoresRequest.field_v.field_K) {
+              var12.addOption((byte) -71, new GameMenuOption(2, mk.field_k, pn.field_a));
+              var15 = new GameMenuOption(5, qa.field_e, pn.field_a);
+              var16 = new GameMenuOption(6, cc.field_p, pn.field_a);
               var5 = var15.field_f;
               if (var16.field_f > var5) {
                 var5 = var16.field_f;
               }
               var16.field_f = var5;
               var15.field_f = var5;
-              var12.a((byte) -70, var15);
-              var12.a((byte) -87, var16);
+              var12.addOption((byte) -70, var15);
+              var12.addOption((byte) -87, var16);
             }
           }
-          var17 = new bd(7, AwtRasterBuffer.field_h, pn.field_a);
-          var18 = new bd(8, mg.field_d, pn.field_a);
-          var19 = new bd(9, TunnelEntity.field_u, pn.field_a);
+          var17 = new GameMenuOption(7, AwtRasterBuffer.field_h, pn.field_a);
+          var18 = new GameMenuOption(8, mg.field_d, pn.field_a);
+          var19 = new GameMenuOption(9, TunnelEntity.field_u, pn.field_a);
           var6 = var17.field_f;
           if (var6 < var18.field_f) {
             var6 = var18.field_f;
@@ -414,36 +414,36 @@ final class ProxySocketConnector extends SocketConnector {
           var19.field_f = var6;
           var18.field_f = var6;
           var17.field_f = var6;
-          var12.a((byte) -52, var17);
-          var12.a((byte) -115, var18);
-          var12.a((byte) -113, var19);
+          var12.addOption((byte) -52, var17);
+          var12.addOption((byte) -115, var18);
+          var12.addOption((byte) -113, var19);
           var7 = 1;
           if (param0 &&
             sg.field_x <= 0) {
             var7 = 0;
           }
           if (var7 != 0) {
-            var12.a((byte) -61, new bd(10, TextHotspotBounds.field_v, pn.field_a));
+            var12.addOption((byte) -61, new GameMenuOption(10, TextHotspotBounds.field_v, pn.field_a));
           }
           if (param1 != 55) {
             ProxySocketConnector.a(38, '%');
           }
           if (!param0) {
-            var12.a((byte) -119, new bd(11, li.field_n, pn.field_a));
-            var12.a((byte) -114, new bd(12, hh.field_b, pn.field_a));
-            var12.a((byte) -78, new bd(13, LoginPanel.field_Q, pn.field_a));
+            var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, pn.field_a));
+            var12.addOption((byte) -114, new GameMenuOption(12, hh.field_b, pn.field_a));
+            var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, pn.field_a));
           } else {
-            var12.a((byte) -59, new bd(15, GameSession.field_e, pn.field_a));
+            var12.addOption((byte) -59, new GameMenuOption(15, GameSession.field_e, pn.field_a));
           }
         } else {
-          var12.a((byte) -63, new bd(1, qj.field_d, pn.field_a));
+          var12.addOption((byte) -63, new GameMenuOption(1, qj.field_d, pn.field_a));
           if (!param0) {
-            var12.a((byte) -116, new bd(2, mk.field_k, pn.field_a));
-            var12.a((byte) -53, new bd(3, ea.field_e, pn.field_a));
-            var12.a((byte) -80, new bd(4, StandardContentDialog.field_ub, pn.field_a));
-            var31 = new bd(7, AwtRasterBuffer.field_h, pn.field_a);
-            var32 = new bd(8, mg.field_d, pn.field_a);
-            var33 = new bd(9, TunnelEntity.field_u, pn.field_a);
+            var12.addOption((byte) -116, new GameMenuOption(2, mk.field_k, pn.field_a));
+            var12.addOption((byte) -53, new GameMenuOption(3, ea.field_e, pn.field_a));
+            var12.addOption((byte) -80, new GameMenuOption(4, StandardContentDialog.field_ub, pn.field_a));
+            var31 = new GameMenuOption(7, AwtRasterBuffer.field_h, pn.field_a);
+            var32 = new GameMenuOption(8, mg.field_d, pn.field_a);
+            var33 = new GameMenuOption(9, TunnelEntity.field_u, pn.field_a);
             var6 = var31.field_f;
             if (var6 < var32.field_f) {
               var6 = var32.field_f;
@@ -454,40 +454,40 @@ final class ProxySocketConnector extends SocketConnector {
             var33.field_f = var6;
             var32.field_f = var6;
             var31.field_f = var6;
-            var12.a((byte) -52, var31);
-            var12.a((byte) -115, var32);
-            var12.a((byte) -113, var33);
+            var12.addOption((byte) -52, var31);
+            var12.addOption((byte) -115, var32);
+            var12.addOption((byte) -113, var33);
             var7 = 1;
             if (param0 &&
               sg.field_x <= 0) {
               var7 = 0;
             }
             if (var7 != 0) {
-              var12.a((byte) -61, new bd(10, TextHotspotBounds.field_v, pn.field_a));
+              var12.addOption((byte) -61, new GameMenuOption(10, TextHotspotBounds.field_v, pn.field_a));
             }
             if (param1 != 55) {
               ProxySocketConnector.a(38, '%');
               if (!param0) {
-                var12.a((byte) -119, new bd(11, li.field_n, pn.field_a));
-                var12.a((byte) -114, new bd(12, hh.field_b, pn.field_a));
-                var12.a((byte) -78, new bd(13, LoginPanel.field_Q, pn.field_a));
+                var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, pn.field_a));
+                var12.addOption((byte) -114, new GameMenuOption(12, hh.field_b, pn.field_a));
+                var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, pn.field_a));
               } else {
-                var12.a((byte) -59, new bd(15, GameSession.field_e, pn.field_a));
+                var12.addOption((byte) -59, new GameMenuOption(15, GameSession.field_e, pn.field_a));
               }
             } else {
               if (param0) {
-                var12.a((byte) -59, new bd(15, GameSession.field_e, pn.field_a));
+                var12.addOption((byte) -59, new GameMenuOption(15, GameSession.field_e, pn.field_a));
               } else {
-                var12.a((byte) -119, new bd(11, li.field_n, pn.field_a));
-                var12.a((byte) -114, new bd(12, hh.field_b, pn.field_a));
-                var12.a((byte) -78, new bd(13, LoginPanel.field_Q, pn.field_a));
+                var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, pn.field_a));
+                var12.addOption((byte) -114, new GameMenuOption(12, hh.field_b, pn.field_a));
+                var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, pn.field_a));
               }
             }
           } else {
             if (of.field_a) {
-              var20 = new bd(7, AwtRasterBuffer.field_h, pn.field_a);
-              var21 = new bd(8, mg.field_d, pn.field_a);
-              var22 = new bd(9, TunnelEntity.field_u, pn.field_a);
+              var20 = new GameMenuOption(7, AwtRasterBuffer.field_h, pn.field_a);
+              var21 = new GameMenuOption(8, mg.field_d, pn.field_a);
+              var22 = new GameMenuOption(9, TunnelEntity.field_u, pn.field_a);
               var6 = var20.field_f;
               if (var6 < var21.field_f) {
                 var6 = var21.field_f;
@@ -498,51 +498,51 @@ final class ProxySocketConnector extends SocketConnector {
               var22.field_f = var6;
               var21.field_f = var6;
               var20.field_f = var6;
-              var12.a((byte) -52, var20);
-              var12.a((byte) -115, var21);
-              var12.a((byte) -113, var22);
+              var12.addOption((byte) -52, var20);
+              var12.addOption((byte) -115, var21);
+              var12.addOption((byte) -113, var22);
               var7 = 1;
               if (param0 &&
                 sg.field_x <= 0) {
                 var7 = 0;
               }
               if (var7 != 0) {
-                var12.a((byte) -61, new bd(10, TextHotspotBounds.field_v, pn.field_a));
+                var12.addOption((byte) -61, new GameMenuOption(10, TextHotspotBounds.field_v, pn.field_a));
               }
               if (param1 != 55) {
                 ProxySocketConnector.a(38, '%');
                 if (!param0) {
-                  var12.a((byte) -119, new bd(11, li.field_n, pn.field_a));
-                  var12.a((byte) -114, new bd(12, hh.field_b, pn.field_a));
-                  var12.a((byte) -78, new bd(13, LoginPanel.field_Q, pn.field_a));
+                  var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, pn.field_a));
+                  var12.addOption((byte) -114, new GameMenuOption(12, hh.field_b, pn.field_a));
+                  var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, pn.field_a));
                 } else {
-                  var12.a((byte) -59, new bd(15, GameSession.field_e, pn.field_a));
+                  var12.addOption((byte) -59, new GameMenuOption(15, GameSession.field_e, pn.field_a));
                 }
               } else {
                 if (param0) {
-                  var12.a((byte) -59, new bd(15, GameSession.field_e, pn.field_a));
+                  var12.addOption((byte) -59, new GameMenuOption(15, GameSession.field_e, pn.field_a));
                 } else {
-                  var12.a((byte) -119, new bd(11, li.field_n, pn.field_a));
-                  var12.a((byte) -114, new bd(12, hh.field_b, pn.field_a));
-                  var12.a((byte) -78, new bd(13, LoginPanel.field_Q, pn.field_a));
+                  var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, pn.field_a));
+                  var12.addOption((byte) -114, new GameMenuOption(12, hh.field_b, pn.field_a));
+                  var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, pn.field_a));
                 }
               }
             } else {
-              if (null == qn.field_v.field_K) {
-                var12.a((byte) -71, new bd(2, mk.field_k, pn.field_a));
-                var26 = new bd(5, qa.field_e, pn.field_a);
-                var27 = new bd(6, cc.field_p, pn.field_a);
+              if (null == HighscoresRequest.field_v.field_K) {
+                var12.addOption((byte) -71, new GameMenuOption(2, mk.field_k, pn.field_a));
+                var26 = new GameMenuOption(5, qa.field_e, pn.field_a);
+                var27 = new GameMenuOption(6, cc.field_p, pn.field_a);
                 var5 = var26.field_f;
                 if (var27.field_f > var5) {
                   var5 = var27.field_f;
                 }
                 var27.field_f = var5;
                 var26.field_f = var5;
-                var12.a((byte) -70, var26);
-                var12.a((byte) -87, var27);
-                var28 = new bd(7, AwtRasterBuffer.field_h, pn.field_a);
-                var29 = new bd(8, mg.field_d, pn.field_a);
-                var30 = new bd(9, TunnelEntity.field_u, pn.field_a);
+                var12.addOption((byte) -70, var26);
+                var12.addOption((byte) -87, var27);
+                var28 = new GameMenuOption(7, AwtRasterBuffer.field_h, pn.field_a);
+                var29 = new GameMenuOption(8, mg.field_d, pn.field_a);
+                var30 = new GameMenuOption(9, TunnelEntity.field_u, pn.field_a);
                 var6 = var28.field_f;
                 if (var6 < var29.field_f) {
                   var6 = var29.field_f;
@@ -553,31 +553,31 @@ final class ProxySocketConnector extends SocketConnector {
                 var30.field_f = var6;
                 var29.field_f = var6;
                 var28.field_f = var6;
-                var12.a((byte) -52, var28);
-                var12.a((byte) -115, var29);
-                var12.a((byte) -113, var30);
+                var12.addOption((byte) -52, var28);
+                var12.addOption((byte) -115, var29);
+                var12.addOption((byte) -113, var30);
                 var7 = 1;
                 if (param0 &&
                   sg.field_x <= 0) {
                   var7 = 0;
                 }
                 if (var7 != 0) {
-                  var12.a((byte) -61, new bd(10, TextHotspotBounds.field_v, pn.field_a));
+                  var12.addOption((byte) -61, new GameMenuOption(10, TextHotspotBounds.field_v, pn.field_a));
                 }
                 if (param1 != 55) {
                   ProxySocketConnector.a(38, '%');
                 }
                 if (param0) {
-                  var12.a((byte) -59, new bd(15, GameSession.field_e, pn.field_a));
+                  var12.addOption((byte) -59, new GameMenuOption(15, GameSession.field_e, pn.field_a));
                 } else {
-                  var12.a((byte) -119, new bd(11, li.field_n, pn.field_a));
-                  var12.a((byte) -114, new bd(12, hh.field_b, pn.field_a));
-                  var12.a((byte) -78, new bd(13, LoginPanel.field_Q, pn.field_a));
+                  var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, pn.field_a));
+                  var12.addOption((byte) -114, new GameMenuOption(12, hh.field_b, pn.field_a));
+                  var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, pn.field_a));
                 }
               } else {
-                var23 = new bd(7, AwtRasterBuffer.field_h, pn.field_a);
-                var24 = new bd(8, mg.field_d, pn.field_a);
-                var25 = new bd(9, TunnelEntity.field_u, pn.field_a);
+                var23 = new GameMenuOption(7, AwtRasterBuffer.field_h, pn.field_a);
+                var24 = new GameMenuOption(8, mg.field_d, pn.field_a);
+                var25 = new GameMenuOption(9, TunnelEntity.field_u, pn.field_a);
                 var6 = var23.field_f;
                 if (var6 < var24.field_f) {
                   var6 = var24.field_f;
@@ -588,33 +588,33 @@ final class ProxySocketConnector extends SocketConnector {
                 var25.field_f = var6;
                 var24.field_f = var6;
                 var23.field_f = var6;
-                var12.a((byte) -52, var23);
-                var12.a((byte) -115, var24);
-                var12.a((byte) -113, var25);
+                var12.addOption((byte) -52, var23);
+                var12.addOption((byte) -115, var24);
+                var12.addOption((byte) -113, var25);
                 var7 = 1;
                 if (param0 &&
                   sg.field_x <= 0) {
                   var7 = 0;
                 }
                 if (var7 != 0) {
-                  var12.a((byte) -61, new bd(10, TextHotspotBounds.field_v, pn.field_a));
+                  var12.addOption((byte) -61, new GameMenuOption(10, TextHotspotBounds.field_v, pn.field_a));
                 }
                 if (param1 != 55) {
                   ProxySocketConnector.a(38, '%');
                   if (!param0) {
-                    var12.a((byte) -119, new bd(11, li.field_n, pn.field_a));
-                    var12.a((byte) -114, new bd(12, hh.field_b, pn.field_a));
-                    var12.a((byte) -78, new bd(13, LoginPanel.field_Q, pn.field_a));
+                    var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, pn.field_a));
+                    var12.addOption((byte) -114, new GameMenuOption(12, hh.field_b, pn.field_a));
+                    var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, pn.field_a));
                   } else {
-                    var12.a((byte) -59, new bd(15, GameSession.field_e, pn.field_a));
+                    var12.addOption((byte) -59, new GameMenuOption(15, GameSession.field_e, pn.field_a));
                   }
                 } else {
                   if (param0) {
-                    var12.a((byte) -59, new bd(15, GameSession.field_e, pn.field_a));
+                    var12.addOption((byte) -59, new GameMenuOption(15, GameSession.field_e, pn.field_a));
                   } else {
-                    var12.a((byte) -119, new bd(11, li.field_n, pn.field_a));
-                    var12.a((byte) -114, new bd(12, hh.field_b, pn.field_a));
-                    var12.a((byte) -78, new bd(13, LoginPanel.field_Q, pn.field_a));
+                    var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, pn.field_a));
+                    var12.addOption((byte) -114, new GameMenuOption(12, hh.field_b, pn.field_a));
+                    var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, pn.field_a));
                   }
                 }
               }
@@ -622,9 +622,9 @@ final class ProxySocketConnector extends SocketConnector {
           }
         }
         var8 = (-(30 * var12.field_p.field_k) + 376) / 2;
-        var12.a(var8, 30, 43, 320);
-        var12.a(false, param1 + 26151, 0);
-        var12.c(92);
+        var12.layoutMenuOptions(var8, 30, 43, 320);
+        var12.initializeSelection(false, param1 + 26151, 0);
+        var12.calculateDialogBounds(92);
         return var12;
     }
 

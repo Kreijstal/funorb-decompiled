@@ -372,9 +372,9 @@ final class NanoFrameTimer extends FrameTimer {
             var4Lifetime3++;
           }
           if (2 != ea.field_a) {
-            ij.field_q.a(param1, 0, 0, ab.a(0, ld.field_l, jh.field_R));
+            ij.field_q.initializeSelection(param1, 0, 0, ab.a(0, ld.field_l, jh.field_R));
           } else {
-            ij.field_q.a(param1, 0, -1, -1);
+            ij.field_q.initializeSelection(param1, 0, -1, -1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

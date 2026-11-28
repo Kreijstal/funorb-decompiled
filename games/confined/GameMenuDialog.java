@@ -1,44 +1,44 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jb {
+final class GameMenuDialog {
     int field_b;
     boolean field_t;
     int field_c;
-    bd[] field_h;
+    GameMenuOption[] field_h;
     boolean field_i;
     boolean field_m;
     boolean field_n;
     int field_k;
-    private qn field_f;
+    private HighscoresRequest field_f;
     boolean field_a;
     int field_l;
     private int field_g;
     static String field_r;
-    qi field_p;
+    MenuSelectionInput field_p;
     int field_s;
     int field_e;
     private int field_j;
-    private qn field_d;
+    private HighscoresRequest field_d;
     private int field_q;
     static String field_o;
 
-    final void a(boolean param0, int param1, int param2) {
+    final void initializeSelection(boolean param0, int param1, int param2) {
         if (param1 != 26206) {
-          this.g((byte) 95);
+          this.updateAchievementsMenu((byte) 95);
         }
-        this.field_p.a(param0, 0, param2, this.a((byte) -118, ld.field_l, jh.field_R));
+        this.field_p.initializeSelection(param0, 0, param2, this.findOptionAt((byte) -118, ld.field_l, jh.field_R));
     }
 
-    final void d(byte param0) {
-        this.j(0);
-        this.f(120);
+    final void drawHelpMenu(byte param0) {
+        this.drawHelpNavigation(0);
+        this.drawHelpContent(120);
         if (param0 > -47) {
-          this.a(108);
+          this.drawLoginRequiredDialog(108);
         }
     }
 
-    final void g(byte param0) {
+    final void updateAchievementsMenu(byte param0) {
         boolean discarded$2 = false;
         int discarded$3 = 0;
         int var2;
@@ -47,38 +47,38 @@ final class jb {
         ClientException.a(this, 0);
         while (nm.e((byte) -96)) {
           if (13 == gk.field_r) {
-            this.e((byte) -126);
+            this.playActivationSound((byte) -126);
             kc.field_o = false;
             FullscreenStatusDialog.a(param0 - 238, false);
             return;
           }
-          this.field_p.c(param0 ^ -119);
-          if (!this.b(-91, false)) {
+          this.field_p.handleVerticalNavigation(param0 ^ -119);
+          if (!this.handleAchievementsMenuInput(-91, false)) {
             continue;
           }
           return;
         }
-        this.field_p.a(true, this.a((byte) -118, wm.field_hb, SoundCache.field_a), this.a((byte) -118, ld.field_l, jh.field_R));
-        var2 = this.b(param0 ^ -22, true) ? 1 : 0;
+        this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, wm.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, ld.field_l, jh.field_R));
+        var2 = this.handleAchievementsMenuInput(param0 ^ -22, true) ? 1 : 0;
         if (param0 != 118) {
-          discarded$2 = this.d(-22, true);
+          discarded$2 = this.handleLoginRequiredDialogInput(-22, true);
         }
         if (var2 != 0) {
           return;
         }
         if (0 != ValidationStatusWidget.field_X) {
-          discarded$3 = this.a(true, (byte) 116);
+          discarded$3 = this.drawOrSelectAchievementIcons(true, (byte) 116);
         }
         return;
     }
 
-    final boolean a(boolean param0) {
+    final boolean advanceClosingAnimation(boolean param0) {
         int var2 = 0;
         int var3;
         boolean stackIn_16_0 = false;
         var3 = Confined.field_J ? 1 : 0;
         if (param0) {
-          this.a(104);
+          this.drawLoginRequiredDialog(104);
         }
         for (var2 = 0; var2 < 2; var2++) {
           if (this.field_e != 0) {
@@ -93,14 +93,14 @@ final class jb {
         return stackIn_16_0;
     }
 
-    final void b(byte param0) {
+    final void updateLoginRequiredDialog(byte param0) {
         int var2;
         int var3;
         var3 = Confined.field_J ? 1 : 0;
         ClientException.a(this, param0 ^ 68);
         while (nm.e((byte) -96)) {
-          this.field_p.c(-1);
-          var2 = this.d(-98, false) ? 1 : 0;
+          this.field_p.handleVerticalNavigation(-1);
+          var2 = this.handleLoginRequiredDialogInput(-98, false) ? 1 : 0;
           if (var2 != 0) {
             return;
           }
@@ -108,25 +108,25 @@ final class jb {
         if (param0 != 68) {
           this.field_q = -126;
         }
-        this.field_p.a(true, this.a((byte) -118, wm.field_hb, SoundCache.field_a), this.a((byte) -118, ld.field_l, jh.field_R));
-        if (!this.d(param0 - 150, true)) {
+        this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, wm.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, ld.field_l, jh.field_R));
+        if (!this.handleLoginRequiredDialogInput(param0 - 150, true)) {
         }
     }
 
-    private final void k(int param0) {
+    private final void advanceHelpPage(int param0) {
         if (this.field_q < param0) {
           this.field_q = this.field_q + 1;
-          this.e((byte) -124);
+          this.playActivationSound((byte) -124);
         }
     }
 
-    private final int a(byte param0, int param1, int param2) {
+    private final int findOptionAt(byte param0, int param1, int param2) {
         int var4 = 0;
-        bd var5;
+        GameMenuOption var5;
         int var6;
         var6 = Confined.field_J ? 1 : 0;
         if (param0 != -118) {
-          this.g((byte) 99);
+          this.updateAchievementsMenu((byte) 99);
         }
         param1 += 0;
         for (var4 = 0; this.field_p.field_k > var4; var4++) {
@@ -141,14 +141,14 @@ final class jb {
         return -1;
     }
 
-    private final void j(int param0) {
+    private final void drawHelpNavigation(int param0) {
         int var4 = 0;
         int stackIn_5_0 = 0;
         int stackIn_8_0 = 0;
         int var2;
         int var3;
         int var5;
-        bd var6;
+        GameMenuOption var6;
         String var7;
         int var8;
         var8 = Confined.field_J ? 1 : 0;
@@ -164,7 +164,7 @@ final class jb {
         }
         var3 = stackIn_8_0;
         if (param0 != 0) {
-          this.field_h = (bd[]) null;
+          this.field_h = (GameMenuOption[]) null;
         }
         for (var4 = var2; var4 < var3; var4++) {
           var5 = 9805732;
@@ -181,7 +181,7 @@ final class jb {
         return;
     }
 
-    private final void e(int param0) {
+    private final void drawAnimatedDialogFrame(int param0) {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
@@ -224,8 +224,8 @@ final class jb {
         di.a(this.field_b, cj.field_a, (byte) -49, this.field_s - 0, this.field_k, this.field_c);
     }
 
-    private final void f(int param0) {
-        this.e(-5);
+    private final void drawHelpContent(int param0) {
+        this.drawAnimatedDialogFrame(-5);
         if (this.field_e != 14) {
           return;
         }
@@ -236,13 +236,13 @@ final class jb {
         UiWidget.a(this.field_q, -126);
     }
 
-    final void f(byte param0) {
+    final void drawHighscoresMenu(byte param0) {
         int var4_int = 0;
         BinaryBitmapFont stackIn_33_0 = null;
         String stackIn_34_1 = null;
         BinaryBitmapFont stackIn_41_0 = null;
         String stackIn_42_1 = null;
-        qn var2;
+        HighscoresRequest var2;
         int var3;
         Object var4;
         int var5;
@@ -259,9 +259,9 @@ final class jb {
         int var5Lifetime1;
         int var8Lifetime1;
         var13 = Confined.field_J ? 1 : 0;
-        this.a((byte) -120);
+        this.drawDialog((byte) -120);
         if (param0 != 62) {
-          this.b(20);
+          this.previousHelpPage(20);
         }
         if (this.field_e != 14) {
           return;
@@ -355,7 +355,7 @@ final class jb {
         return;
     }
 
-    final void i(int param0) {
+    final void updateMainMenu(int param0) {
         int discarded$2 = 0;
         boolean discarded$3 = false;
         int var3;
@@ -364,42 +364,42 @@ final class jb {
         do {
           if (!nm.e((byte) -96)) {
             if (param0 != -1) {
-              discarded$2 = this.a(true, (byte) -54);
+              discarded$2 = this.drawOrSelectAchievementIcons(true, (byte) -54);
             }
-            this.field_p.a(true, this.a((byte) -118, wm.field_hb, SoundCache.field_a), this.a((byte) -118, ld.field_l, jh.field_R));
-            discarded$3 = this.a(0, true);
+            this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, wm.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, ld.field_l, jh.field_R));
+            discarded$3 = this.handleMainMenuInput(0, true);
             return;
           }
           if (gk.field_r == 13 &&
             this.field_a) {
-            this.e((byte) -128);
+            this.playActivationSound((byte) -128);
             ac.a(false);
             return;
           }
-          this.field_p.c(-1);
-        } while (!this.a(0, false));
+          this.field_p.handleVerticalNavigation(-1);
+        } while (!this.handleMainMenuInput(0, false));
         return;
     }
 
-    final void b(boolean param0, byte param1) {
+    final void resetPointerSelection(boolean param0, byte param1) {
         int discarded$0 = 0;
         if (param1 >= -114) {
-          discarded$0 = this.a(false, (byte) -46);
+          discarded$0 = this.drawOrSelectAchievementIcons(false, (byte) -46);
         }
-        this.field_p.a(this.a((byte) -118, ld.field_l, jh.field_R), param0, -110);
+        this.field_p.resetPointerSelection(this.findOptionAt((byte) -118, ld.field_l, jh.field_R), param0, -110);
     }
 
-    private final void b(int param0) {
+    private final void previousHelpPage(int param0) {
         if (param0 != 320) {
           return;
         }
         if (this.field_q > 0) {
           this.field_q = this.field_q - 1;
-          this.e((byte) -124);
+          this.playActivationSound((byte) -124);
         }
     }
 
-    final void h(int param0) {
+    final void updateHighscoresMenu(int param0) {
         boolean discarded$0 = false;
         int var3;
         var3 = Confined.field_J ? 1 : 0;
@@ -409,96 +409,96 @@ final class jb {
         ClientException.a(this, 0);
         do {
           if (!nm.e((byte) -96)) {
-            this.field_p.a(true, this.a((byte) -118, wm.field_hb, SoundCache.field_a), this.a((byte) -118, ld.field_l, jh.field_R));
-            discarded$0 = this.c(param0 - 3795, true);
+            this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, wm.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, ld.field_l, jh.field_R));
+            discarded$0 = this.handleHighscoresMenuInput(param0 - 3795, true);
             return;
           }
           if (gk.field_r == 13) {
-            this.e((byte) -126);
+            this.playActivationSound((byte) -126);
             bj.field_m = false;
             FullscreenStatusDialog.a(param0 ^ -3649, false);
             return;
           }
           boolean decompiledFrameRemainder0 = true;
           if (!CachedArchiveSource.a(true)) {
-            this.field_p.h((byte) -128);
+            this.field_p.captureCurrentKey((byte) -128);
             if (this.field_p.field_i != 0 &&
               1 != this.field_p.field_i) {
               if (96 == gk.field_r) {
                 WingPod.field_W = (3 + (WingPod.field_W - 1)) % 3;
-                this.field_p.a(WingPod.field_W + 2, -1);
-                this.e((byte) -123);
+                this.field_p.selectOption(WingPod.field_W + 2, -1);
+                this.playActivationSound((byte) -123);
                 this.field_p.field_b = false;
               }
               if (gk.field_r == 97) {
                 WingPod.field_W = (1 + WingPod.field_W) % 3;
-                this.field_p.a(2 + WingPod.field_W, param0 - 3679);
-                this.e((byte) -125);
+                this.field_p.selectOption(2 + WingPod.field_W, param0 - 3679);
+                this.playActivationSound((byte) -125);
                 this.field_p.field_b = false;
               }
             } else if (96 == gk.field_r ||
               gk.field_r == 97) {
               al.field_d = al.field_d ^ 1;
-              this.field_p.a(al.field_d, param0 - 3679);
-              this.e((byte) -128);
+              this.field_p.selectOption(al.field_d, param0 - 3679);
+              this.playActivationSound((byte) -128);
               this.field_p.field_b = false;
             }
             if (gk.field_r == 98) {
               if (2 <= this.field_p.field_i) {
                 if (this.field_p.field_i < 5) {
-                  this.field_p.a(al.field_d, -1);
+                  this.field_p.selectOption(al.field_d, -1);
                 } else {
                   if (this.field_p.field_i == 5) {
-                    this.field_p.a(WingPod.field_W + 2, -1);
+                    this.field_p.selectOption(WingPod.field_W + 2, -1);
                   } else {
-                    this.field_p.a(-1 + this.field_p.field_i, -1);
+                    this.field_p.selectOption(-1 + this.field_p.field_i, -1);
                   }
                 }
               } else {
-                this.field_p.a(this.field_p.field_k - 1, param0 - 3679);
+                this.field_p.selectOption(this.field_p.field_k - 1, param0 - 3679);
               }
             }
             if (gk.field_r == 99) {
               if (this.field_p.field_i >= 0 &&
                 this.field_p.field_k - 1 != this.field_p.field_i) {
                 if (this.field_p.field_i < 2) {
-                  this.field_p.a(2 + WingPod.field_W, param0 - 3679);
+                  this.field_p.selectOption(2 + WingPod.field_W, param0 - 3679);
                 } else {
                   if (this.field_p.field_i >= 5) {
-                    this.field_p.a(1 + this.field_p.field_i, -1);
+                    this.field_p.selectOption(1 + this.field_p.field_i, -1);
                   } else {
-                    this.field_p.a(5, param0 - 3679);
+                    this.field_p.selectOption(5, param0 - 3679);
                   }
                 }
                 decompiledFrameRemainder0 = false;
               }
               else {
-                this.field_p.a(al.field_d, param0 - 3679);
+                this.field_p.selectOption(al.field_d, param0 - 3679);
               }
             }
           } else {
-            this.field_p.c(-1);
+            this.field_p.handleVerticalNavigation(-1);
           }
-        } while (!this.c(-117, false));
+        } while (!this.handleHighscoresMenuInput(-117, false));
         return;
     }
 
-    private final void a(byte param0) {
+    private final void drawDialog(byte param0) {
         boolean discarded$0 = false;
-        this.e(-82);
+        this.drawAnimatedDialogFrame(-82);
         if (param0 >= -113) {
-          discarded$0 = this.a(19, false);
+          discarded$0 = this.handleMainMenuInput(19, false);
         }
         if (this.field_e != 14) {
           return;
         }
-        this.d(36);
+        this.drawOptionRows(36);
     }
 
-    private final void c(byte param0) {
+    private final void playSelectionSound(byte param0) {
         int var2 = 0;
         if (param0 <= 124) {
-          this.e((byte) -109);
+          this.playActivationSound((byte) -109);
         }
         if (this.field_p.field_b) {
           var2 = 128;
@@ -509,7 +509,7 @@ final class jb {
         }
     }
 
-    private final boolean a(boolean param0, int param1) {
+    private final boolean handleHelpMenuInput(boolean param0, int param1) {
         int var3;
         int var4;
         int var5;
@@ -529,49 +529,49 @@ final class jb {
         var5 = stackIn_8_0;
         if (this.field_p.field_i >= var4 &&
           var5 > this.field_p.field_i) {
-          this.c((byte) 126);
+          this.playSelectionSound((byte) 126);
         }
         if ((var3 == 14 ||
           !param0) &&
-          this.field_p.d((byte) 55)) {
+          this.field_p.isActivationRequested((byte) 55)) {
           IntrusiveNodeHashTable.field_k = false;
-          da.field_e.b(param0, (byte) -123);
-          this.e((byte) -120);
+          da.field_e.resetPointerSelection(param0, (byte) -123);
+          this.playActivationSound((byte) -120);
           return true;
         }
         if (param1 <= 17) {
           this.field_k = -19;
         }
         if (var3 == 20 &&
-          this.field_p.d((byte) 55)) {
-          this.b(320);
+          this.field_p.isActivationRequested((byte) 55)) {
+          this.previousHelpPage(320);
         }
         if (var3 == 21 &&
-          this.field_p.d((byte) 55)) {
-          this.k(8);
+          this.field_p.isActivationRequested((byte) 55)) {
+          this.advanceHelpPage(8);
         }
         return false;
     }
 
-    private final boolean c(int param0, boolean param1) {
+    private final boolean handleHighscoresMenuInput(int param0, boolean param1) {
         int var3;
-        this.c((byte) 125);
+        this.playSelectionSound((byte) 125);
         var3 = -1;
         if (0 <= this.field_p.field_i) {
           var3 = this.field_h[this.field_p.field_i].field_d;
         }
         if (var3 == 16 &&
-          this.field_p.d((byte) 55)) {
+          this.field_p.isActivationRequested((byte) 55)) {
           ol.a(4, (byte) 107, false);
-          this.e((byte) -126);
+          this.playActivationSound((byte) -126);
           return true;
         }
         if ((var3 == 14 ||
           !param1) &&
-          this.field_p.d((byte) 55)) {
+          this.field_p.isActivationRequested((byte) 55)) {
           bj.field_m = false;
           FullscreenStatusDialog.a(-46, param1);
-          this.e((byte) -120);
+          this.playActivationSound((byte) -120);
           return true;
         }
         boolean decompiledFrameRemainder0 = true;
@@ -583,14 +583,14 @@ final class jb {
             (decompiledFrameRemainder0 = !(2 > this.field_p.field_i)) &&
             (decompiledFrameRemainder0 = !(5 <= this.field_p.field_i))) {
             WingPod.field_W = this.field_p.field_i - 2;
-            this.field_p.a(WingPod.field_W + 2, -1);
-            this.e((byte) -122);
+            this.field_p.selectOption(WingPod.field_W + 2, -1);
+            this.playActivationSound((byte) -122);
             return true;
           }
           if (decompiledFrameRemainder0) {
             al.field_d = this.field_p.field_i;
-            this.field_p.a(al.field_d, -1);
-            this.e((byte) -127);
+            this.field_p.selectOption(al.field_d, -1);
+            this.playActivationSound((byte) -127);
             return true;
           }
         }
@@ -599,15 +599,15 @@ final class jb {
         return false;
     }
 
-    final void h(byte param0) {
-        this.a((byte) -117);
+    final void drawAchievementsMenu(byte param0) {
+        this.drawDialog((byte) -117);
         if (param0 <= 79) {
-          this.field_d = (qn) null;
+          this.field_d = (HighscoresRequest) null;
         }
         if (this.field_e != 14) {
           return;
         }
-        int var2 = this.a(false, (byte) 121);
+        int var2 = this.drawOrSelectAchievementIcons(false, (byte) 121);
         if (var2 >= 0) {
           tf.a((byte) 59, var2, this.field_c, this.field_l);
         } else {
@@ -622,17 +622,17 @@ final class jb {
         }
     }
 
-    final void i(byte param0) {
-        this.a((byte) -124);
+    final void drawMainMenu(byte param0) {
+        this.drawDialog((byte) -124);
         if (param0 != 126) {
           this.field_g = -27;
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void layoutMenuOptions(int param0, int param1, int param2, int param3) {
         int var5;
         int var6;
-        bd var7;
+        GameMenuOption var7;
         int var8;
         int var9;
         int var10;
@@ -684,7 +684,7 @@ final class jb {
           }
         }
         if (param2 <= 27) {
-          jb.l(-8);
+          GameMenuDialog.clearStaticReferences(-8);
         }
         var12 = 0;
         var6Lifetime1 = var12;
@@ -695,7 +695,7 @@ final class jb {
         }
     }
 
-    private final int a(boolean param0, byte param1) {
+    private final int drawOrSelectAchievementIcons(boolean param0, byte param1) {
         int var3;
         int var4;
         int var5;
@@ -708,7 +708,7 @@ final class jb {
         var9 = Confined.field_J ? 1 : 0;
         var3 = -1;
         if (param1 <= 108) {
-          this.field_p = (qi) null;
+          this.field_p = (MenuSelectionInput) null;
         }
         var4 = ~this.field_l & 525312;
         var5 = 133;
@@ -791,33 +791,33 @@ final class jb {
         return var3;
     }
 
-    private final boolean b(int param0, boolean param1) {
-        this.c((byte) 126);
+    private final boolean handleAchievementsMenuInput(int param0, boolean param1) {
+        this.playSelectionSound((byte) 126);
         int var3 = -1;
         int var4 = 111 / ((param0 + 36) / 38);
         if (0 <= this.field_p.field_i) {
           var3 = this.field_h[this.field_p.field_i].field_d;
         }
         if (var3 == 16 &&
-          this.field_p.d((byte) 55)) {
+          this.field_p.isActivationRequested((byte) 55)) {
           ol.a(3, (byte) 118, false);
-          this.e((byte) -121);
+          this.playActivationSound((byte) -121);
           return true;
         }
         if ((var3 == 11 || 14 == var3 || !param1) &&
-          this.field_p.d((byte) 55)) {
+          this.field_p.isActivationRequested((byte) 55)) {
           kc.field_o = false;
           if (var3 == 14) {
             bj.field_m = false;
           }
           FullscreenStatusDialog.a(-103, param1);
-          this.e((byte) -122);
+          this.playActivationSound((byte) -122);
           return true;
         }
         return false;
     }
 
-    final void a(byte param0, bd param1) {
+    final void addOption(byte param0, GameMenuOption param1) {
         int fieldTemp$0 = 0;
         if (param0 >= -50) {
           return;
@@ -831,21 +831,21 @@ final class jb {
         }
     }
 
-    public static void l(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_r = null;
         field_o = null;
         if (param0 != 320) {
           double[] var2 = (double[]) null;
-          jb.a((byte) 25, 2.354534812504287, (double[]) null);
+          GameMenuDialog.scaleArrayInPlace((byte) 25, 2.354534812504287, (double[]) null);
         }
     }
 
-    private final void d(int param0) {
+    private final void drawOptionRows(int param0) {
         String stackIn_37_0 = null;
         String stackIn_43_0 = null;
         String stackIn_48_0 = null;
         int var2;
-        bd var3;
+        GameMenuOption var3;
         String var4;
         int var5;
         int var6;
@@ -859,7 +859,7 @@ final class jb {
         var12 = Confined.field_J ? 1 : 0;
         var2 = 0;
         if (param0 != 36) {
-          this.f((byte) 95);
+          this.drawHighscoresMenu((byte) 95);
         }
         while (var2 < this.field_p.field_k) {
           var3 = this.field_h[var2];
@@ -989,7 +989,7 @@ final class jb {
         SoftwareRasterizer.resetClip();
     }
 
-    final static void a(byte param0, double param1, double[] param2) {
+    final static void scaleArrayInPlace(byte param0, double param1, double[] param2) {
         int var4_int = 0;
         int var5 = 0;
         double[] var6 = null;
@@ -1005,7 +1005,7 @@ final class jb {
           }
           if (param0 >= -79) {
             var6 = (double[]) null;
-            jb.a((byte) 115, 0.45560042226598313, (double[]) null);
+            GameMenuDialog.scaleArrayInPlace((byte) 115, 0.45560042226598313, (double[]) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1022,44 +1022,44 @@ final class jb {
         }
     }
 
-    final void g(int param0) {
+    final void updateHelpMenu(int param0) {
         boolean discarded$1 = false;
         int var3;
         var3 = Confined.field_J ? 1 : 0;
         ClientException.a(this, param0);
         do {
           if (!nm.e((byte) -96)) {
-            this.field_p.a(true, this.a((byte) -118, wm.field_hb, SoundCache.field_a), this.a((byte) -118, ld.field_l, jh.field_R));
-            discarded$1 = this.a(true, 34);
+            this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, wm.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, ld.field_l, jh.field_R));
+            discarded$1 = this.handleHelpMenuInput(true, 34);
             return;
           }
-          this.field_p.h((byte) -128);
+          this.field_p.captureCurrentKey((byte) -128);
           if (gk.field_r == 13) {
-            this.e((byte) -125);
+            this.playActivationSound((byte) -125);
             IntrusiveNodeHashTable.field_k = false;
-            da.field_e.b(false, (byte) -126);
+            da.field_e.resetPointerSelection(false, (byte) -126);
             return;
           }
           if ((gk.field_r == 96 ||
             gk.field_r == 98) &&
             this.field_q > 0) {
-            this.b(320);
-            this.field_p.a(1, -1);
+            this.previousHelpPage(320);
+            this.field_p.selectOption(1, -1);
             this.field_p.field_b = false;
           }
           if ((gk.field_r == 97 ||
             99 == gk.field_r) &&
             this.field_q < 8) {
-            this.k(8);
-            this.field_p.a(1, -1);
+            this.advanceHelpPage(8);
+            this.field_p.selectOption(1, -1);
             this.field_p.field_b = false;
           }
-        } while (!this.a(false, param0 + 84));
+        } while (!this.handleHelpMenuInput(false, param0 + 84));
         return;
     }
 
-    final void a(int param0) {
-        this.a((byte) -116);
+    final void drawLoginRequiredDialog(int param0) {
+        this.drawDialog((byte) -116);
         if (this.field_e != 14) {
           return;
         }
@@ -1069,7 +1069,7 @@ final class jb {
         pn.field_a.drawCentred(AcceleratingProjectile.a(this.field_i, this.field_n, -125, this.field_t), 320, 300, param0, -1);
     }
 
-    final void c(int param0) {
+    final void calculateDialogBounds(int param0) {
         int var6 = 0;
         int var2;
         int var3;
@@ -1104,7 +1104,7 @@ final class jb {
         this.field_k = var4 + (30 - this.field_s);
     }
 
-    private final void e(byte param0) {
+    private final void playActivationSound(byte param0) {
         if (param0 > -119) {
           return;
         }
@@ -1115,7 +1115,7 @@ final class jb {
         cj.a(16, 50, 4, da.field_j, var2);
     }
 
-    private final boolean a(int param0, boolean param1) {
+    private final boolean handleMainMenuInput(int param0, boolean param1) {
         boolean stackIn_20_0 = false;
         boolean stackIn_28_0 = false;
         boolean stackIn_36_0 = false;
@@ -1140,51 +1140,51 @@ final class jb {
         int var5Lifetime1Lifetime1;
         int var5Lifetime2Lifetime1;
         var9 = Confined.field_J ? 1 : 0;
-        this.c((byte) 126);
+        this.playSelectionSound((byte) 126);
         var3 = -1;
         if (this.field_p.field_i >= 0) {
           var3 = this.field_h[this.field_p.field_i].field_d;
         }
         if (var3 == 1 &&
-          this.field_p.d((byte) 55)) {
-          this.e((byte) -125);
+          this.field_p.isActivationRequested((byte) 55)) {
+          this.playActivationSound((byte) -125);
           WingPod.a((byte) -6, param1);
           return true;
         }
         if (2 == var3 &&
-          this.field_p.d((byte) 55)) {
+          this.field_p.isActivationRequested((byte) 55)) {
           IntrusiveNodeHashTable.field_k = true;
           va.field_b = nj.a(param1, this.field_a, (byte) -119);
-          this.e((byte) -124);
+          this.playActivationSound((byte) -124);
           return true;
         }
         if (3 == var3 &&
-          this.field_p.d((byte) 55)) {
+          this.field_p.isActivationRequested((byte) 55)) {
           md.d(-124);
-          this.e((byte) -128);
+          this.playActivationSound((byte) -128);
           return true;
         }
-        if (4 == var3 && (this.field_p.g((byte) -121) ||
-          this.field_p.b((byte) 36))) {
+        if (4 == var3 && (this.field_p.isPreviousOptionRequested((byte) -121) ||
+          this.field_p.isNextOptionRequested((byte) 36))) {
           stackIn_20_0 = !(pa.field_c);
           pa.field_c = stackIn_20_0;
-          this.e((byte) -127);
+          this.playActivationSound((byte) -127);
         }
-        if (var3 == 5 && (this.field_p.g((byte) 4) ||
-          this.field_p.b((byte) 36))) {
+        if (var3 == 5 && (this.field_p.isPreviousOptionRequested((byte) 4) ||
+          this.field_p.isNextOptionRequested((byte) 36))) {
           stackIn_28_0 = !(ConfirmedEmailAvailabilityValidator.field_n);
           ConfirmedEmailAvailabilityValidator.field_n = stackIn_28_0;
-          this.e((byte) -122);
+          this.playActivationSound((byte) -122);
         }
-        if (6 == var3 && (this.field_p.g((byte) 14) ||
-          this.field_p.b((byte) 36))) {
+        if (6 == var3 && (this.field_p.isPreviousOptionRequested((byte) 14) ||
+          this.field_p.isNextOptionRequested((byte) 36))) {
           stackIn_36_0 = !(mk.field_l);
           mk.field_l = stackIn_36_0;
-          this.e((byte) -126);
+          this.playActivationSound((byte) -126);
         }
         if (var3 == 7) {
           boolean decompiledFrameRemainder0 = true;
-          if (this.field_p.f((byte) -79)) {
+          if (this.field_p.isPointerHeld((byte) -79)) {
             var4 = pn.field_a.stringWidth(AwtRasterBuffer.field_h);
             var5 = pn.field_a.stringWidth(mg.field_d);
             if (var4 < var5) {
@@ -1201,9 +1201,9 @@ final class jb {
               if (var8 <= 128) {
                 if ((var8 != fa.field_S)) {
                   fa.field_S = var8;
-                  if (!(5 > -this.field_g + qn.field_r)) {
+                  if (!(5 > -this.field_g + HighscoresRequest.field_r)) {
                     ab.a(2026);
-                    this.field_g = qn.field_r;
+                    this.field_g = HighscoresRequest.field_r;
                   }
                 }
                 decompiledFrameRemainder0 = false;
@@ -1217,31 +1217,31 @@ final class jb {
             if ((decompiledFrameRemainder0) &&
               (var8 != fa.field_S)) {
               fa.field_S = var8;
-              if (5 <= -this.field_g + qn.field_r) {
+              if (5 <= -this.field_g + HighscoresRequest.field_r) {
                 ab.a(2026);
-                this.field_g = qn.field_r;
+                this.field_g = HighscoresRequest.field_r;
               }
             }
           } else {
-            if (this.field_p.d((byte) 55)) {
+            if (this.field_p.isActivationRequested((byte) 55)) {
               ab.a(2026);
             }
           }
-          if (this.field_p.a(0)) {
+          if (this.field_p.isHomePressed(0)) {
             fa.field_S = 0;
             ab.a(param0 ^ 2026);
           }
-          if (this.field_p.c((byte) 61)) {
+          if (this.field_p.isEndPressed((byte) 61)) {
             fa.field_S = 128;
             ab.a(2026);
           }
-          if (this.field_p.e((byte) 105)) {
+          if (this.field_p.isLeftPressed((byte) 105)) {
             if (fa.field_S > 0) {
               fa.field_S = -1 + fa.field_S & -16;
             }
             ab.a(2026);
           }
-          if (this.field_p.b(-80)) {
+          if (this.field_p.isRightPressed(-80)) {
             if (fa.field_S < 128) {
               fa.field_S = fa.field_S + 16 & -16;
             }
@@ -1249,9 +1249,9 @@ final class jb {
           }
         }
         if (var3 == 8) {
-          if (this.field_p.f((byte) -57)) {
-            if (this.field_p.d((byte) 55)) {
-              this.e((byte) -128);
+          if (this.field_p.isPointerHeld((byte) -57)) {
+            if (this.field_p.isActivationRequested((byte) 55)) {
+              this.playActivationSound((byte) -128);
             }
             var4Lifetime1 = pn.field_a.stringWidth(AwtRasterBuffer.field_h);
             var5Lifetime1 = pn.field_a.stringWidth(mg.field_d);
@@ -1276,37 +1276,37 @@ final class jb {
             }
             WingPod.field_R.b(hd.field_f * 64 >> 7);
           }
-          if (this.field_p.a(0)) {
+          if (this.field_p.isHomePressed(0)) {
             hd.field_f = 0;
             WingPod.field_R.b(hd.field_f * 64 >> 7);
-            this.e((byte) -126);
+            this.playActivationSound((byte) -126);
           }
-          if (this.field_p.c((byte) -128)) {
+          if (this.field_p.isEndPressed((byte) -128)) {
             hd.field_f = 128;
             WingPod.field_R.b(64 * hd.field_f >> 7);
-            this.e((byte) -128);
+            this.playActivationSound((byte) -128);
           }
-          if (this.field_p.e((byte) 105)) {
+          if (this.field_p.isLeftPressed((byte) 105)) {
             hd.field_f = -16 & -1 + hd.field_f;
             if (0 > hd.field_f) {
               hd.field_f = 0;
             }
             WingPod.field_R.b(64 * hd.field_f >> 7);
-            this.e((byte) -124);
+            this.playActivationSound((byte) -124);
           }
-          if (this.field_p.b(114)) {
+          if (this.field_p.isRightPressed(114)) {
             hd.field_f = 16 + hd.field_f & -16;
             if (128 < hd.field_f) {
               hd.field_f = 128;
             }
             WingPod.field_R.b(64 * hd.field_f >> 7);
-            this.e((byte) -128);
+            this.playActivationSound((byte) -128);
           }
         }
         if (var3 == 9) {
-          if (this.field_p.f((byte) -55)) {
-            if (this.field_p.d((byte) 55)) {
-              this.e((byte) -122);
+          if (this.field_p.isPointerHeld((byte) -55)) {
+            if (this.field_p.isActivationRequested((byte) 55)) {
+              this.playActivationSound((byte) -122);
             }
             var4Lifetime2 = pn.field_a.stringWidth(AwtRasterBuffer.field_h);
             var5Lifetime2 = pn.field_a.stringWidth(mg.field_d);
@@ -1332,87 +1332,87 @@ final class jb {
               IntrusiveNodeHashTableIterator.b((byte) -106);
             }
           }
-          if (this.field_p.a(0)) {
+          if (this.field_p.isHomePressed(0)) {
             if (SoundCache.field_l != 0) {
               SoundCache.field_l = 0;
               IntrusiveNodeHashTableIterator.b((byte) -123);
             }
-            this.e((byte) -127);
+            this.playActivationSound((byte) -127);
           }
-          if (this.field_p.c((byte) -120)) {
+          if (this.field_p.isEndPressed((byte) -120)) {
             if (SoundCache.field_l != 128) {
               SoundCache.field_l = 128;
               IntrusiveNodeHashTableIterator.b((byte) -125);
             }
-            this.e((byte) -122);
+            this.playActivationSound((byte) -122);
           }
-          if (this.field_p.e((byte) 105)) {
+          if (this.field_p.isLeftPressed((byte) 105)) {
             if (SoundCache.field_l > 0) {
               SoundCache.field_l = -16 & SoundCache.field_l - 1;
               IntrusiveNodeHashTableIterator.b((byte) -117);
             }
-            this.e((byte) -127);
+            this.playActivationSound((byte) -127);
           }
-          if (this.field_p.b(124)) {
+          if (this.field_p.isRightPressed(124)) {
             if (SoundCache.field_l < 128) {
               SoundCache.field_l = -16 & 16 + SoundCache.field_l;
               IntrusiveNodeHashTableIterator.b((byte) -127);
             }
-            this.e((byte) -121);
+            this.playActivationSound((byte) -121);
           }
         }
         if (var3 == 10 &&
-          this.field_p.d((byte) 55)) {
+          this.field_p.isActivationRequested((byte) 55)) {
           if (null != dn.field_d) {
             qh.c(param0 + 4);
           } else {
             CachedArchiveSource.a(param1, 480);
           }
-          this.e((byte) -128);
+          this.playActivationSound((byte) -128);
           return true;
         }
         if (var3 == 11 &&
-          this.field_p.d((byte) 55)) {
+          this.field_p.isActivationRequested((byte) 55)) {
           bj.field_m = true;
           ji.field_e = qh.a(param1, (byte) 104);
-          this.e((byte) -127);
+          this.playActivationSound((byte) -127);
           return true;
         }
         if (var3 == 12 &&
-          this.field_p.d((byte) 55)) {
+          this.field_p.isActivationRequested((byte) 55)) {
           kc.field_o = true;
           KeyboardInput.field_a = EmailFormatValidator.a(320, false, param1, NetworkGameClient.field_o);
-          this.e((byte) -128);
+          this.playActivationSound((byte) -128);
           return true;
         }
         if (var3 == 13 &&
-          this.field_p.d((byte) 55)) {
-          this.e((byte) -125);
+          this.field_p.isActivationRequested((byte) 55)) {
+          this.playActivationSound((byte) -125);
           qh.c(4);
           DialogMessagePane.a(false, ii.b(false));
         }
         if (var3 == 14 &&
-          this.field_p.d((byte) 55)) {
-          this.e((byte) -127);
+          this.field_p.isActivationRequested((byte) 55)) {
+          this.playActivationSound((byte) -127);
           ac.a(false);
           return true;
         }
         if (param0 != 0) {
-          this.a(99);
+          this.drawLoginRequiredDialog(99);
         }
         if (var3 != 15) {
           return false;
         }
-        if (!this.field_p.d((byte) 55)) {
+        if (!this.field_p.isActivationRequested((byte) 55)) {
           return false;
         }
-        this.e((byte) -123);
+        this.playActivationSound((byte) -123);
         PacketBuffer.c(false);
         return true;
     }
 
-    private final boolean d(int param0, boolean param1) {
-        this.c((byte) 127);
+    private final boolean handleLoginRequiredDialogInput(int param0, boolean param1) {
+        this.playSelectionSound((byte) 127);
         if (param0 > -9) {
           return true;
         }
@@ -1421,26 +1421,26 @@ final class jb {
           var3 = this.field_h[this.field_p.field_i].field_d;
         }
         if (var3 == 16 &&
-          this.field_p.d((byte) 55)) {
+          this.field_p.isActivationRequested((byte) 55)) {
           ol.a(2, (byte) 102, false);
-          this.e((byte) -127);
+          this.playActivationSound((byte) -127);
           return true;
         }
         if (17 == var3 &&
-          this.field_p.d((byte) 55)) {
+          this.field_p.isActivationRequested((byte) 55)) {
           IntrusiveNode.d((byte) -61);
           ByteStorage.field_e = false;
           FullscreenStatusDialog.a(-54, param1);
-          this.e((byte) -121);
+          this.playActivationSound((byte) -121);
           return true;
         }
         return false;
     }
 
-    jb(int param0) {
+    GameMenuDialog(int param0) {
         this.field_j = -1;
-        this.field_h = new bd[param0];
-        this.field_p = new qi();
+        this.field_h = new GameMenuOption[param0];
+        this.field_p = new MenuSelectionInput();
     }
 
     static {

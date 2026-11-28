@@ -69,8 +69,8 @@ final class oc {
           while (nm.e((byte) -96)) {
             TunnelCamera.field_Z.processKeyInput((byte) 101, ad.field_h, gk.field_r);
           }
-          if (qn.field_n != -1) {
-            var1_int = qn.field_n;
+          if (HighscoresRequest.field_n != -1) {
+            var1_int = HighscoresRequest.field_n;
             DefaultTextWidgetRenderer.a((byte) -115, -1);
             stackIn_7_0 = var1_int;
             return stackIn_7_0;

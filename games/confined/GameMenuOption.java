@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bd {
+final class GameMenuOption {
     static int field_h;
     int field_b;
     static String field_c;
@@ -13,15 +13,15 @@ final class bd {
     int field_i;
     String field_a;
 
-    final static void a(int param0) {
+    final static void continueAsGuest(int param0) {
         bn.c(0);
         DefaultTextWidgetRenderer.a((byte) -117, 4);
         if (param0 != 1849965346) {
-          bd.b(51);
+          GameMenuOption.releaseLoadingBarResources(51);
         }
     }
 
-    final static void a(PacketBuffer param0, byte param1) {
+    final static void decodePackedMatchStatistics(PacketBuffer param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         RuntimeException stackIn_5_0 = null;
@@ -47,7 +47,7 @@ final class bd {
           if (param1 == -45) {
             return;
           }
-          bd.b(112);
+          GameMenuOption.releaseLoadingBarResources(112);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -72,7 +72,7 @@ final class bd {
         }
     }
 
-    bd(int param0, String param1, BitmapFont param2) {
+    GameMenuOption(int param0, String param1, BitmapFont param2) {
         try {
           this.field_d = param0;
           this.field_a = param1;
@@ -83,7 +83,7 @@ final class bd {
         }
     }
 
-    final static void b(int param0) {
+    final static void releaseLoadingBarResources(int param0) {
         qm.field_z = null;
         if (param0 != -4487) {
           return;

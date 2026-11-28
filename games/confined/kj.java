@@ -50,7 +50,7 @@ final class kj {
             kj.clearStaticReferences(13);
           }
           if (mc.a(param2, param1, param0, (byte) 119)) {
-            return Confined.g((byte) 118);
+            return Confined.createDecodedIndexedSprites((byte) 118);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

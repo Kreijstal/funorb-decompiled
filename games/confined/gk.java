@@ -186,7 +186,7 @@ class gk extends IntrusiveNode {
         double stackIn_9_1 = 0.0;
         Throwable decompiledCaughtException = null;
         Object var25 = null;
-        var27 = qn.field_v;
+        var27 = HighscoresRequest.field_v;
         var3 = var27.field_B;
         var4 = var3.field_E - var27.field_s;
         var6 = var3.field_t - var27.field_r;

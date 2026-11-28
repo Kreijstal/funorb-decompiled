@@ -157,7 +157,7 @@ class UiWidget extends IntrusiveNode {
             ta.a(113, 76, DraggableWidgetContainer.field_J, 172, si.field_a);
             ta.a(116, 118, ui.field_a, 124, ic.field_d);
             ta.a(120, 142, ui.field_a, 124, DropTargetWidgetContainer.field_L);
-            ta.a(108, 166, ui.field_a, 124, qn.field_x);
+            ta.a(108, 166, ui.field_a, 124, HighscoresRequest.field_x);
             ta.a(96, 190, ui.field_a, 124, cf.field_db);
             ta.a(99, 130, ui.field_a, 148, ek.field_k);
             ta.a(100, 154, ui.field_a, 148, kc.field_r);
@@ -203,7 +203,7 @@ class UiWidget extends IntrusiveNode {
             ta.a(121, 204, DraggableWidgetContainer.field_J, 222, si.field_a);
             ta.a(103, 246, ui.field_a, 174, ic.field_d);
             ta.a(120, 270, ui.field_a, 174, DropTargetWidgetContainer.field_L);
-            ta.a(120, 294, ui.field_a, 174, qn.field_x);
+            ta.a(120, 294, ui.field_a, 174, HighscoresRequest.field_x);
             ta.a(102, 318, ui.field_a, 174, cf.field_db);
             ta.a(106, 258, ui.field_a, 198, ek.field_k);
             ta.a(98, 282, ui.field_a, 198, kc.field_r);
@@ -314,7 +314,7 @@ class UiWidget extends IntrusiveNode {
             kc.a(false, 129, 5, 96);
             kc.a(false, 194, 17, 76);
             lb.a(259, 100, 128, 96, 0.2, ri.field_c);
-            pn.field_a.drawParagraph(b.a(new String[]{qn.field_x}, mm.field_fb, 1177), 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
+            pn.field_a.drawParagraph(b.a(new String[]{HighscoresRequest.field_x}, mm.field_fb, 1177), 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(b.a(new String[]{kc.field_r}, pk.field_f, 1177), 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(rd.field_Ib, 132, 188, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(di.field_b, 152, 253, 412, 60, 4243584, -1, 3, 1, 20);
@@ -374,7 +374,7 @@ class UiWidget extends IntrusiveNode {
             var2_intLifetime3 = var2_intLifetime3 + 18 * pn.field_a.drawParagraph(af.field_bb, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18);
             var2_intLifetime3 = var2_intLifetime3 + pn.field_a.drawParagraph(EmailFormatValidator.field_i, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18) * 18;
             var2_intLifetime3 = var2_intLifetime3 + pn.field_a.drawParagraph(SectorCacheStore.field_c, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18) * 18;
-            var2_intLifetime3 = var2_intLifetime3 + pn.field_a.drawParagraph(qi.field_d, 76, var2_intLifetime3 - 4, 488, 1000, 9805732, -1, 3, 0, 18) * 18;
+            var2_intLifetime3 = var2_intLifetime3 + pn.field_a.drawParagraph(MenuSelectionInput.field_d, 76, var2_intLifetime3 - 4, 488, 1000, 9805732, -1, 3, 0, 18) * 18;
             var2_intLifetime3 = var2_intLifetime3 + pn.field_a.drawParagraph(LightningArc.field_rb, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18) * 18;
             pn.field_a.drawString(lk.field_c, 76, 12 + var2_intLifetime3, 4243584, -1);
             var2_intLifetime3 += 18;

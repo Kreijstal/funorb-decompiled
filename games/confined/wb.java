@@ -1180,7 +1180,7 @@ final class wb {
                 }
                 var2 = ha.a("goback", (byte) 17);
                 if (var2 != null) {
-                  qn.field_m = va.a(0, var2);
+                  HighscoresRequest.field_m = va.a(0, var2);
                 }
                 var2 = ha.a("otheroptions", (byte) 44);
                 if (var2 != null) {
@@ -1528,7 +1528,7 @@ final class wb {
                 }
                 var2 = ha.a("create_age", (byte) 118);
                 if (var2 != null) {
-                  qi.field_j = va.a(0, var2);
+                  MenuSelectionInput.field_j = va.a(0, var2);
                 }
                 var2 = ha.a("create_u13_email", (byte) 71);
                 if (null != var2) {
@@ -1940,7 +1940,7 @@ final class wb {
                 }
                 var2 = ha.a("loading_extradata", (byte) 91);
                 if (null != var2) {
-                  bd.field_c = va.a(param0 ^ 6, var2);
+                  GameMenuOption.field_c = va.a(param0 ^ 6, var2);
                 }
                 var2 = ha.a("loading_languages", (byte) 23);
                 if (var2 != null) {
@@ -1964,7 +1964,7 @@ final class wb {
                 }
                 var2 = ha.a("unpacking_soundeffects", (byte) 38);
                 if (var2 != null) {
-                  jb.field_r = va.a(0, var2);
+                  GameMenuDialog.field_r = va.a(0, var2);
                 }
                 var2 = ha.a("unpacking_music", (byte) 126);
                 if (null != var2) {

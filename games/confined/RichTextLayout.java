@@ -678,7 +678,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime14 = wm.a("keyname_missile3", (byte) 50);
           if (null != var2Lifetime14) {
-            qn.field_x = va.a(0, var2Lifetime14);
+            HighscoresRequest.field_x = va.a(0, var2Lifetime14);
           }
           var2Lifetime15 = wm.a("keyname_missile4", (byte) 72);
           if (var2Lifetime15 != null) {
@@ -1177,7 +1177,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime138 = wm.a("dataSheet_EnergyWeapons", (byte) 112);
           if (var2Lifetime138 != null) {
-            qi.field_d = va.a(0, var2Lifetime138);
+            MenuSelectionInput.field_d = va.a(0, var2Lifetime138);
           }
           var2Lifetime139 = wm.a("dataSheet_WingPods", (byte) 82);
           if (null != var2Lifetime139) {

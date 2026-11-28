@@ -427,7 +427,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
     }
 
     final static void a(byte param0, int param1) {
-        qn.field_n = param1;
+        HighscoresRequest.field_n = param1;
         if (param0 > -109) {
           field_c = 89;
         }

@@ -107,7 +107,7 @@ abstract class TunnelEntity extends DualLinkNode {
             var12 = this.a((double)(256 - param9) * 0.00390625, param4, var29, 2, param6, param2, param7, param8);
           } else {
             var13_double = -((this.field_D - param6.field_O) / param2) + 1.0;
-            var13_double = qn.field_v.attenuateBrightnessToDepth(var13_double, 0, this.field_D);
+            var13_double = HighscoresRequest.field_v.attenuateBrightnessToDepth(var13_double, 0, this.field_D);
             stackIn_6_0 = (MeshData) (param4);
             if (!(var13_double > 0.0)) {
               stackIn_7_1 = 0;
@@ -143,7 +143,7 @@ abstract class TunnelEntity extends DualLinkNode {
                 var23 = 8;
               }
             }
-            TunnelEntity.b((int)qn.field_v.attenuateBrightnessToDepth((double)param9, param3 ^ 44, this.field_D) >> 2, var23);
+            TunnelEntity.b((int)HighscoresRequest.field_v.attenuateBrightnessToDepth((double)param9, param3 ^ 44, this.field_D) >> 2, var23);
           }
           SoftwareRasterizer.setClip(SoftwareModelMesh.field_u, SoftwareModelMesh.field_j, SoftwareModelMesh.field_h, SoftwareModelMesh.field_G);
           WhirlpoolHasher.field_e.drawWithOpacity(0, 0, -(param9 >> 1) + 256);
@@ -716,7 +716,7 @@ abstract class TunnelEntity extends DualLinkNode {
         var37 = Confined.field_J ? 1 : 0;
         try {
           var11_double = -((this.field_D - param4.field_O) / param5) + 1.0;
-          var11_double = qn.field_v.attenuateBrightnessToDepth(var11_double, param3 ^ param3, this.field_D);
+          var11_double = HighscoresRequest.field_v.attenuateBrightnessToDepth(var11_double, param3 ^ param3, this.field_D);
           if (!(0.0 < var11_double)) {
             stackIn_27_0 = (SoftwareModelMesh) (param1.createModel(0, 65536, 0, 0, -256));
             return stackIn_27_0;
@@ -998,7 +998,7 @@ abstract class TunnelEntity extends DualLinkNode {
             var19 = (int)(640.0 * (var14 / var16)) + 188;
             var20 = (int)(640.0 * (this.field_C / var16));
             var21 = 512.0 * (1.0 - var10 / param2);
-            var23 = (int)qn.field_v.attenuateBrightnessToDepth(var21, 0, this.field_D);
+            var23 = (int)HighscoresRequest.field_v.attenuateBrightnessToDepth(var21, 0, this.field_D);
             stackIn_6_0 = (RgbSprite) (param0);
             stackIn_6_1 = -var20 + var18;
             stackIn_6_2 = -var20 + var19;

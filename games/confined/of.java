@@ -29,8 +29,8 @@ final class of {
           var1_int = 0;
           var2 = 0;
           while (nm.e((byte) -96)) {
-            ij.field_q.c(-1);
-            if (ij.field_q.d((byte) 55)) {
+            ij.field_q.handleVerticalNavigation(-1);
+            if (ij.field_q.isActivationRequested((byte) 55)) {
               var1_int = 1;
             }
             if (13 != gk.field_r) {
@@ -38,8 +38,8 @@ final class of {
             }
             var2 = 1;
           }
-          ij.field_q.a(true, ab.a(0, wm.field_hb, SoundCache.field_a), ab.a(param0 ^ param0, ld.field_l, jh.field_R));
-          if (ij.field_q.d((byte) 55)) {
+          ij.field_q.updatePointerSelection(true, ab.a(0, wm.field_hb, SoundCache.field_a), ab.a(param0 ^ param0, ld.field_l, jh.field_R));
+          if (ij.field_q.isActivationRequested((byte) 55)) {
             var1_int = 1;
           }
           var3 = 0;

@@ -12,7 +12,7 @@ final class da {
     static RawPcmStream field_j;
     static int field_h;
     private double field_k;
-    static jb field_e;
+    static GameMenuDialog field_e;
 
     final static void a(int param0, int param1, int param2, byte param3, int param4, int param5, int param6, int param7) {
         int var9 = Confined.field_J ? 1 : 0;

@@ -334,7 +334,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
             var20 = (int)(10240.0 * (var14 / var18)) + 5120;
             var21 = (int)(var16 / var18 * 10240.0) + 3008;
             var22 = (int)(10240.0 * (this.field_C / var18));
-            var7_int = (int)qn.field_v.attenuateBrightnessToDepth((double)var7_int * (1.0 - var12 / param1), 0, this.field_D);
+            var7_int = (int)HighscoresRequest.field_v.attenuateBrightnessToDepth((double)var7_int * (1.0 - var12 / param1), 0, this.field_D);
             var23 = var7_int >> 9;
             if (var23 > 255) {
               var23 = 255;

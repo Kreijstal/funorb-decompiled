@@ -14,7 +14,7 @@ final class se {
         RuntimeException var1_ref = null;
         var4 = Confined.field_J ? 1 : 0;
         try {
-          var5 = bd.field_g;
+          var5 = GameMenuOption.field_g;
           var1 = var5;
           var2 = param0;
           var3 = var5.length;
@@ -84,7 +84,7 @@ final class se {
           if (var28 >= 0.15) {
             var30 = 5120 + (int)(var24 / var28 * 10240.0);
             var31 = 3008 + (int)(10240.0 * (var26 / var28));
-            var17 = (int)qn.field_v.attenuateBrightnessToDepth((double)var17 * (-(var22 / param5) + 1.0), 0, var13);
+            var17 = (int)HighscoresRequest.field_v.attenuateBrightnessToDepth((double)var17 * (-(var22 / param5) + 1.0), 0, var13);
             var32 = (int)(0.2 / var28 * 10240.0);
             var33 = var17 >> 10;
             if (127 < var33) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qn extends IntrusiveNode {
+final class HighscoresRequest extends IntrusiveNode {
     int[][] field_q;
     int field_o;
     int field_w;
@@ -24,7 +24,7 @@ final class qn extends IntrusiveNode {
         field_v = null;
     }
 
-    final static boolean a(ResourceArchive param0, int param1) {
+    final static boolean tryLoadAllArchiveGroups(ResourceArchive param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -51,14 +51,14 @@ final class qn extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void setTickRate(int param0, int param1) {
         ij.field_u = 1000000000L / (long)param1;
         if (param0 <= 41) {
-          qn.a(-4, -31);
+          HighscoresRequest.setTickRate(-4, -31);
         }
     }
 
-    qn() {
+    HighscoresRequest() {
     }
 
     static {

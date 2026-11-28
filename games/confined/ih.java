@@ -29,22 +29,22 @@ final class ih {
         return stackIn_10_0;
     }
 
-    final static jb a(boolean param0, boolean param1, boolean param2, boolean param3, byte param4) {
-        jb stackIn_2_0 = null;
+    final static GameMenuDialog a(boolean param0, boolean param1, boolean param2, boolean param3, byte param4) {
+        GameMenuDialog stackIn_2_0 = null;
         boolean stackIn_3_1 = false;
-        jb stackIn_5_0 = null;
+        GameMenuDialog stackIn_5_0 = null;
         boolean stackIn_6_1 = false;
-        jb stackIn_8_0 = null;
+        GameMenuDialog stackIn_8_0 = null;
         boolean stackIn_9_1 = false;
         int var6;
         int var7;
-        jb var8;
-        jb var9;
+        GameMenuDialog var8;
+        GameMenuDialog var9;
         int var7Lifetime1;
         int var7Lifetime2;
         int var7Lifetime3;
         int var7Lifetime4;
-        var8 = new jb(2);
+        var8 = new GameMenuDialog(2);
         var9 = var8;
         stackIn_2_0 = var9;
         stackIn_3_1 = (!param3) ? false : true;
@@ -58,13 +58,13 @@ final class ih {
         if (param4 < 40) {
           field_c = (String) null;
         }
-        var9.a((byte) -117, new bd(16, ValidationStatusIcon.field_Q, pn.field_a));
-        var9.a((byte) -87, new bd(17, nh.field_a, pn.field_a));
+        var9.addOption((byte) -117, new GameMenuOption(16, ValidationStatusIcon.field_Q, pn.field_a));
+        var9.addOption((byte) -87, new GameMenuOption(17, nh.field_a, pn.field_a));
         var8.field_h[0].field_b = 150;
         var8.field_h[0].field_j = 320 - var8.field_h[0].field_f / 2;
         var8.field_h[1].field_b = 250;
         var8.field_h[1].field_j = 320 - var8.field_h[1].field_f / 2;
-        var9.a(param1, 26206, -1);
+        var9.initializeSelection(param1, 26206, -1);
         var6 = var8.field_h[0].field_f;
         var7 = var8.field_h[1].field_f;
         if (var7 > var6) {

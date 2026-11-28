@@ -45,7 +45,7 @@ final class mc {
 
     final static String a(int param0) {
         if (ModalDialog.field_Q == ValidatedTextField.field_fb) {
-          return jb.field_o;
+          return GameMenuDialog.field_o;
         }
         if (ValidatedTextField.field_fb == RichTextWidget.field_S) {
           return MovingTunnelEntity.field_F;

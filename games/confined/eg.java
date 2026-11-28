@@ -1268,7 +1268,7 @@ final class eg {
         int var12;
         int var13;
         int var14;
-        var4 = qn.field_r & 63;
+        var4 = HighscoresRequest.field_r & 63;
         var5 = (int)(Math.sin((double)var4 * 0.39269908169872414) * 65536.0);
         var6 = (int)(Math.cos((double)var4 * 0.39269908169872414) * 65536.0);
         var7 = (int)(Math.sin((double)var4 * 0.2945243112740431) * 65536.0);

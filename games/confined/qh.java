@@ -90,32 +90,32 @@ final class qh extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static jb a(boolean param0, byte param1) {
-        bd var9 = null;
-        bd dupTemp$0 = null;
-        bd var5 = null;
-        bd var6 = null;
-        bd dupTemp$1 = null;
-        bd dupTemp$2 = null;
-        bd var11 = null;
+    final static GameMenuDialog a(boolean param0, byte param1) {
+        GameMenuOption var9 = null;
+        GameMenuOption dupTemp$0 = null;
+        GameMenuOption var5 = null;
+        GameMenuOption var6 = null;
+        GameMenuOption dupTemp$1 = null;
+        GameMenuOption dupTemp$2 = null;
+        GameMenuOption var11 = null;
         int var7 = Confined.field_J ? 1 : 0;
         al.field_d = pa.field_c ? 1 : 0;
-        jb var8 = new jb(7);
-        jb var10 = var8;
+        GameMenuDialog var8 = new GameMenuDialog(7);
+        GameMenuDialog var10 = var8;
         var10.field_b = 277;
         var10.field_s = 70;
         var10.field_c = 50;
         var10.field_k = 500;
         int var3 = 20 + var10.field_c + var10.field_b;
         if (!CachedArchiveSource.a(true)) {
-          var10.a((byte) -83, new bd(18, ca.field_s, pn.field_a));
-          var10.a((byte) -84, new bd(18, ProxyAuthenticationRequiredException.field_a, pn.field_a));
-          var8.a((byte) -103, new bd(19, dn.field_e[0], pn.field_a));
-          var8.a((byte) -90, new bd(19, dn.field_e[1], pn.field_a));
-          var8.a((byte) -123, new bd(19, dn.field_e[2], pn.field_a));
+          var10.addOption((byte) -83, new GameMenuOption(18, ca.field_s, pn.field_a));
+          var10.addOption((byte) -84, new GameMenuOption(18, ProxyAuthenticationRequiredException.field_a, pn.field_a));
+          var8.addOption((byte) -103, new GameMenuOption(19, dn.field_e[0], pn.field_a));
+          var8.addOption((byte) -90, new GameMenuOption(19, dn.field_e[1], pn.field_a));
+          var8.addOption((byte) -123, new GameMenuOption(19, dn.field_e[2], pn.field_a));
           var8.field_h[1].field_f = 200;
           var9 = var8.field_h[0];
-          bd var4 = var9;
+          GameMenuOption var4 = var9;
           var9.field_f = 200;
           var8.field_h[0].field_j = -(var8.field_h[0].field_f / 2) + 200;
           dupTemp$0 = var8.field_h[1];
@@ -137,23 +137,23 @@ final class qh extends DefaultTextWidgetRenderer {
           dupTemp$2.field_b = var3;
           var8.field_h[2].field_b = var3;
         } else {
-          var11 = new bd(16, ValidationStatusIcon.field_Q, pn.field_a);
+          var11 = new GameMenuOption(16, ValidationStatusIcon.field_Q, pn.field_a);
           var11.field_b = var3;
           var11.field_j = -(var11.field_f / 2) + 320;
-          var10.a((byte) -53, var11);
+          var10.addOption((byte) -53, var11);
         }
         var3 += 40;
-        bd var12 = new bd(14, fl.field_b, pn.field_a);
+        GameMenuOption var12 = new GameMenuOption(14, fl.field_b, pn.field_a);
         var12.field_b = var3;
         if (param1 < 102) {
-          return (jb) null;
+          return (GameMenuDialog) null;
         }
         var12.field_j = 320 - var12.field_f / 2;
-        var10.a((byte) -60, var12);
+        var10.addOption((byte) -60, var12);
         if (CachedArchiveSource.a(true)) {
-          var10.a(param0, 26206, 0);
+          var10.initializeSelection(param0, 26206, 0);
         } else {
-          var10.a(param0, 26206, 2 + WingPod.field_W);
+          var10.initializeSelection(param0, 26206, 2 + WingPod.field_W);
         }
         return var10;
     }

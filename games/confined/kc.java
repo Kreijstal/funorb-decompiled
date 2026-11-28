@@ -407,7 +407,7 @@ final class kc {
         int var5 = -var4 + 48 >> 1;
         if ((1 << param2 & 50087) != 0) {
           SoundCache.field_i[param2].drawScaledAdditive(param3 + var5, param1 + var5, var4, var4, 256);
-          TunnelEntity.field_w[qn.field_r >> 1 & 15].drawScaledAdditive(param3, param1, 48, 48, 256);
+          TunnelEntity.field_w[HighscoresRequest.field_r >> 1 & 15].drawScaledAdditive(param3, param1, 48, 48, 256);
           if (param0) {
             field_k = (java.applet.Applet) null;
             return;
@@ -415,7 +415,7 @@ final class kc {
           return;
         }
         SoundCache.field_i[param2].drawScaled(param3 + var5, param1 + var5, var4, var4);
-        TunnelEntity.field_w[qn.field_r >> 1 & 15].drawScaledAdditive(param3, param1, 48, 48, 256);
+        TunnelEntity.field_w[HighscoresRequest.field_r >> 1 & 15].drawScaledAdditive(param3, param1, 48, 48, 256);
         if (param0) {
           field_k = (java.applet.Applet) null;
           return;
@@ -469,7 +469,7 @@ final class kc {
           stackIn_13_0 = (!param3) ? 12 : 24;
           var6 = stackIn_13_0;
           var7 = var25.stringWidth(param0) >> 1;
-          var8 = qn.field_v.field_m;
+          var8 = HighscoresRequest.field_v.field_m;
           var8.updateEffectiveViewOrigin(10959);
           var9 = -var8.field_T + param1.field_E;
           var11 = -var8.field_L + param1.field_t;

@@ -8,14 +8,14 @@ final class nj extends InteractiveWidget {
     static ji field_T;
     private int field_R;
 
-    final static jb a(boolean param0, boolean param1, byte param2) {
-        jb var7 = new jb(3);
-        jb var8 = var7;
-        var8.a((byte) -128, new bd(20, lh.field_a, pn.field_a));
-        var8.a((byte) -125, new bd(14, !param1 ? fl.field_b : ConfirmedEmailAvailabilityValidator.field_i, pn.field_a));
-        var8.a((byte) -118, new bd(21, RichTextWidget.field_U, pn.field_a));
+    final static GameMenuDialog a(boolean param0, boolean param1, byte param2) {
+        GameMenuDialog var7 = new GameMenuDialog(3);
+        GameMenuDialog var8 = var7;
+        var8.addOption((byte) -128, new GameMenuOption(20, lh.field_a, pn.field_a));
+        var8.addOption((byte) -125, new GameMenuOption(14, !param1 ? fl.field_b : ConfirmedEmailAvailabilityValidator.field_i, pn.field_a));
+        var8.addOption((byte) -118, new GameMenuOption(21, RichTextWidget.field_U, pn.field_a));
         var7.field_h[1].field_f = pn.field_a.stringWidth(var7.field_h[1].field_a) + 100;
-        bd var4 = var7.field_h[0];
+        GameMenuOption var4 = var7.field_h[0];
         var7.field_h[2].field_f = 150;
         var4.field_f = 150;
         var7.field_h[1].field_j = -(var7.field_h[1].field_f / 2) + 320;
@@ -24,8 +24,8 @@ final class nj extends InteractiveWidget {
           nj.a(false, false, (byte) 58);
         }
         var7.field_h[2].field_j = -32 - var7.field_h[2].field_f + 640;
-        bd var5 = var7.field_h[0];
-        bd var6 = var7.field_h[1];
+        GameMenuOption var5 = var7.field_h[0];
+        GameMenuOption var6 = var7.field_h[1];
         var7.field_h[2].field_b = 340;
         var6.field_b = 340;
         var8.field_b = 284;
@@ -33,7 +33,7 @@ final class nj extends InteractiveWidget {
         var8.field_c = 46;
         var5.field_b = 340;
         var8.field_s = 60;
-        var8.a(param0, 26206, 1);
+        var8.initializeSelection(param0, 26206, 1);
         return var8;
     }
 

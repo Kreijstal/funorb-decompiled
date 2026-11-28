@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qi {
+final class MenuSelectionInput {
     static String field_d;
     private int field_g;
     int field_k;
@@ -15,7 +15,7 @@ final class qi {
     static String field_j;
     boolean field_b;
 
-    final boolean g(byte param0) {
+    final boolean isPreviousOptionRequested(byte param0) {
         int var2 = -31 / ((-57 - param0) / 37);
         if (this.field_c == 2) {
           return true;
@@ -26,15 +26,15 @@ final class qi {
         return true;
     }
 
-    final boolean e(byte param0) {
+    final boolean isLeftPressed(byte param0) {
         if (param0 == 105) {
           return this.field_l == 96 ? true : false;
         }
-        this.a(false, -78, -113);
+        this.updatePointerSelection(false, -78, -113);
         return this.field_l == 96 ? true : false;
     }
 
-    final void c(int param0) {
+    final void handleVerticalNavigation(int param0) {
         this.field_c = 0;
         this.field_b = false;
         this.field_f = 0;
@@ -65,7 +65,7 @@ final class qi {
         this.field_b = true;
     }
 
-    final void a(int param0, int param1) {
+    final void selectOption(int param0, int param1) {
         if (param1 == ~this.field_a) {
           this.field_b = true;
           this.field_e = false;
@@ -73,7 +73,7 @@ final class qi {
         }
     }
 
-    final void a(boolean param0, int param1, int param2) {
+    final void updatePointerSelection(boolean param0, int param1, int param2) {
         if (param2 >= this.field_k) {
           throw new IllegalArgumentException();
         }
@@ -246,21 +246,21 @@ final class qi {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean isRightPressed(int param0) {
         int var2 = 23 / ((53 - param0) / 59);
         return this.field_l == 97 ? true : false;
     }
 
-    final boolean f(byte param0) {
+    final boolean isPointerHeld(byte param0) {
         if (param0 > -35) {
           return true;
         }
         return this.field_a != 0 ? true : false;
     }
 
-    final void h(byte param0) {
+    final void captureCurrentKey(byte param0) {
         if (param0 != -128) {
-          this.b(126);
+          this.isRightPressed(126);
           this.field_f = 0;
           this.field_b = false;
           this.field_l = 0;
@@ -281,7 +281,7 @@ final class qi {
         this.field_l = gk.field_r;
     }
 
-    final boolean a(int param0) {
+    final boolean isHomePressed(int param0) {
         if (param0 == 0) {
           return this.field_l == 102 ? true : false;
         }
@@ -289,14 +289,14 @@ final class qi {
         return this.field_l == 102 ? true : false;
     }
 
-    final boolean c(byte param0) {
+    final boolean isEndPressed(byte param0) {
         int var2 = 56 / ((param0 + 46) / 60);
         return this.field_l == 103 ? true : false;
     }
 
-    final boolean b(byte param0) {
+    final boolean isNextOptionRequested(byte param0) {
         if (param0 != 36) {
-          this.c(11);
+          this.handleVerticalNavigation(11);
           if (this.field_c == 1) {
             return true;
           }
@@ -326,7 +326,7 @@ final class qi {
         return true;
     }
 
-    final void a(boolean param0, int param1, int param2, int param3) {
+    final void initializeSelection(boolean param0, int param1, int param2, int param3) {
         this.field_a = param1;
         this.field_e = param0 ? true : false;
         if (this.field_e) {
@@ -336,7 +336,7 @@ final class qi {
         this.field_i = param2;
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void resetPointerSelection(int param0, boolean param1, int param2) {
         if (param2 <= -73) {
           this.field_a = 0;
           this.field_e = param1 ? true : false;
@@ -347,12 +347,12 @@ final class qi {
         }
     }
 
-    public qi() {
+    public MenuSelectionInput() {
         this.field_e = false;
         this.field_i = 0;
     }
 
-    qi(int param0) {
+    MenuSelectionInput(int param0) {
         this.field_e = false;
         this.field_i = 0;
         this.field_k = param0;
@@ -365,13 +365,13 @@ final class qi {
           field_j = null;
           return;
         }
-        qi.clearStaticReferences((byte) 112);
+        MenuSelectionInput.clearStaticReferences((byte) 112);
         field_d = null;
         field_h = null;
         field_j = null;
     }
 
-    final boolean d(byte param0) {
+    final boolean isActivationRequested(byte param0) {
         if (param0 != 55) {
           return true;
         }

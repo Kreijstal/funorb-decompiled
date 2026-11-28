@@ -44,7 +44,7 @@ final class ClientException extends RuntimeException {
         }
     }
 
-    final static void a(jb param0, int param1) {
+    final static void a(GameMenuDialog param0, int param1) {
         RuntimeException stackIn_52_0 = null;
         StringBuilder stackIn_52_1 = null;
         String stackIn_53_2 = null;
@@ -55,17 +55,17 @@ final class ClientException extends RuntimeException {
           var2_int = 1;
           if (da.field_e != param0 &&
             da.field_e.field_e > 0) {
-            var2_int = var2_int != 0 & da.field_e.a(false) ? 1 : 0;
+            var2_int = var2_int != 0 & da.field_e.advanceClosingAnimation(false) ? 1 : 0;
           }
           if (null != hh.field_d &&
             hh.field_d != param0 &&
             0 < hh.field_d.field_e) {
-            var2_int = var2_int != 0 & hh.field_d.a(false) ? 1 : 0;
+            var2_int = var2_int != 0 & hh.field_d.advanceClosingAnimation(false) ? 1 : 0;
           }
           if (null != KeyboardInput.field_a &&
             param0 != KeyboardInput.field_a &&
             KeyboardInput.field_a.field_e > 0) {
-            var2_int = var2_int != 0 & KeyboardInput.field_a.a(false) ? 1 : 0;
+            var2_int = var2_int != 0 & KeyboardInput.field_a.advanceClosingAnimation(false) ? 1 : 0;
           }
           if (param1 != 0) {
             return;
@@ -73,12 +73,12 @@ final class ClientException extends RuntimeException {
           if (ji.field_e != null &&
             param0 != ji.field_e &&
             ji.field_e.field_e > 0) {
-            var2_int = var2_int != 0 & ji.field_e.a(false) ? 1 : 0;
+            var2_int = var2_int != 0 & ji.field_e.advanceClosingAnimation(false) ? 1 : 0;
           }
           if (null != va.field_b &&
             va.field_b != param0 &&
             va.field_b.field_e > 0) {
-            var2_int = var2_int != 0 & va.field_b.a(false) ? 1 : 0;
+            var2_int = var2_int != 0 & va.field_b.advanceClosingAnimation(false) ? 1 : 0;
           }
           if (var2_int != 0) {
             if (param0 != null &&

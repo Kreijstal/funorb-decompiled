@@ -3,13 +3,13 @@
  */
 final class hh {
     static PlatformTaskDispatcher field_c;
-    static jb field_d;
+    static GameMenuDialog field_d;
     static String field_a;
     static String field_b;
 
     final static boolean a(int param0) {
         if (param0 != -13613) {
-          field_d = (jb) null;
+          field_d = (GameMenuDialog) null;
         }
         return IntrusiveNode.field_f;
     }
@@ -159,7 +159,7 @@ final class hh {
         field_b = null;
         field_d = null;
         if (param0 > -77) {
-          field_d = (jb) null;
+          field_d = (GameMenuDialog) null;
         }
     }
 

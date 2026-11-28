@@ -6,10 +6,10 @@ final class EmailFormatValidator extends TextFieldValidator {
     static int[] field_h;
     static PcmSample[] field_j;
 
-    final static jb a(int param0, boolean param1, boolean param2, int param3) {
-        bd var8 = null;
-        bd var9 = null;
-        jb var7 = new jb(3);
+    final static GameMenuDialog a(int param0, boolean param1, boolean param2, int param3) {
+        GameMenuOption var8 = null;
+        GameMenuOption var9 = null;
+        GameMenuDialog var7 = new GameMenuDialog(3);
         var7.field_m = param1 ? true : false;
         var7.field_b = 215;
         var7.field_k = 520;
@@ -18,24 +18,24 @@ final class EmailFormatValidator extends TextFieldValidator {
         var7.field_l = param3;
         int var5 = 20 + (var7.field_c + var7.field_b);
         if (CachedArchiveSource.a(true)) {
-          var8 = new bd(16, ValidationStatusIcon.field_Q, pn.field_a);
+          var8 = new GameMenuOption(16, ValidationStatusIcon.field_Q, pn.field_a);
           var8.field_j = 320 - var8.field_f / 2;
           var8.field_b = var5;
-          var7.a((byte) -61, var8);
+          var7.addOption((byte) -61, var8);
           var5 += 40;
         }
         if (bj.field_m) {
-          var9 = new bd(11, rn.field_d, pn.field_a);
+          var9 = new GameMenuOption(11, rn.field_d, pn.field_a);
           var9.field_b = var5;
           var9.field_j = 320 - var9.field_f / 2;
           var5 += 40;
-          var7.a((byte) -120, var9);
+          var7.addOption((byte) -120, var9);
         }
-        bd var10 = new bd(14, fl.field_b, pn.field_a);
+        GameMenuOption var10 = new GameMenuOption(14, fl.field_b, pn.field_a);
         var10.field_j = -(var10.field_f / 2) + param0;
         var10.field_b = var5;
-        var7.a((byte) -111, var10);
-        var7.a(param2, 26206, 0);
+        var7.addOption((byte) -111, var10);
+        var7.initializeSelection(param2, 26206, 0);
         return var7;
     }
 

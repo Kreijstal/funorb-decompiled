@@ -30,7 +30,7 @@ final class md {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        qn var4 = null;
+        HighscoresRequest var4 = null;
         long var4_long = 0L;
         int var5 = 0;
         int var6 = 0;
@@ -66,10 +66,10 @@ final class md {
           var2 = var28.readUnsignedByte(32);
           if (var2 == 0) {
             var3 = var28.readUnsignedShort((byte) 25);
-            var4 = (qn) (RichTextWidget.field_T.beginForward(86));
+            var4 = (HighscoresRequest) (RichTextWidget.field_T.beginForward(86));
             while (var4 != null) {
               if (var3 != var4.field_w) {
-                var4 = (qn) (RichTextWidget.field_T.nextForward(2123));
+                var4 = (HighscoresRequest) (RichTextWidget.field_T.nextForward(2123));
                 continue;
               }
               break;
@@ -504,7 +504,7 @@ final class md {
         if (param0 >= -73) {
           md.d(-115);
         }
-        stackIn_7_0 = (ConfirmedEmailAvailabilityValidator.field_n) && (!qn.field_v.field_B.field_z) && (qn.field_v.field_K == null);
+        stackIn_7_0 = (ConfirmedEmailAvailabilityValidator.field_n) && (!HighscoresRequest.field_v.field_B.field_z) && (HighscoresRequest.field_v.field_K == null);
         return stackIn_7_0;
     }
 

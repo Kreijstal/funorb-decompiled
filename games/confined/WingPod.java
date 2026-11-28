@@ -107,11 +107,11 @@ final class WingPod extends MovingTunnelEntity {
         hc.field_u = hk.field_f;
         KeyboardInput.field_f = 0;
         StandardContentDialog.field_tb = 3001;
-        qn.field_v.field_J.field_o = 1;
-        qn.field_v.field_y = false;
+        HighscoresRequest.field_v.field_J.field_o = 1;
+        HighscoresRequest.field_v.field_y = false;
         rm.field_f = null;
-        qn.field_v.field_J.configureCurrentStage(12631, true);
-        qn.field_v.field_l = -qn.field_v.field_x.field_r[qn.field_v.field_x.field_t];
+        HighscoresRequest.field_v.field_J.configureCurrentStage(12631, true);
+        HighscoresRequest.field_v.field_l = -HighscoresRequest.field_v.field_x.field_r[HighscoresRequest.field_v.field_x.field_t];
     }
 
     final void shiftWorldOrigin(double param0, byte param1, double param2, double param3) {

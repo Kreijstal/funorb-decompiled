@@ -21,7 +21,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           if (bj.field_m) {
             ji.field_e = qh.a(param1, (byte) 108);
           } else {
-            da.field_e.b(param1, (byte) -115);
+            da.field_e.resetPointerSelection(param1, (byte) -115);
             if (!ej.field_b) {
               ej.field_b = true;
               he.field_d.addListener(WingPod.field_R);

@@ -76,7 +76,7 @@ final class GrowableIntArray {
           if (var45.field_P != null &&
             var45.field_A > 1) {
             var61 = var45.field_P;
-            IsaacRandom.a(-1257536924, 0, bd.field_g, 0, var61);
+            IsaacRandom.a(-1257536924, 0, GameMenuOption.field_g, 0, var61);
           } else {
             wb.a(-60);
           }

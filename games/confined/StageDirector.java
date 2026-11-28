@@ -154,7 +154,7 @@ final class StageDirector {
           if (var3 >= 5) {
             stackIn_51_0 = false;
           } else {
-            stackIn_51_0 = !(this.field_o < qi.field_h[var3]);
+            stackIn_51_0 = !(this.field_o < MenuSelectionInput.field_h[var3]);
           }
           return stackIn_51_0;
         }

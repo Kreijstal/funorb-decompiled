@@ -202,7 +202,7 @@ final class rc implements WidgetRenderer {
                         if (param4.field_A > 0 &&
                           param4.field_P != null) {
                           dupTemp$0 = param4.field_P[var8];
-                          bd.field_g[dupTemp$0] = bd.field_g[dupTemp$0] + 1;
+                          GameMenuOption.field_g[dupTemp$0] = GameMenuOption.field_g[dupTemp$0] + 1;
                         }
                         FullscreenStatusDialog.field_jb = FullscreenStatusDialog.field_jb + 1;
                         break;
@@ -223,9 +223,9 @@ final class rc implements WidgetRenderer {
             null != param4.field_P) {
             var8Lifetime1 = 0;
             var9Lifetime1 = 0;
-            while (!(var9Lifetime1 >= bd.field_g.length)) {
-              var10Lifetime1 = bd.field_g[var9Lifetime1];
-              bd.field_g[var9Lifetime1] = var8Lifetime1;
+            while (!(var9Lifetime1 >= GameMenuOption.field_g.length)) {
+              var10Lifetime1 = GameMenuOption.field_g[var9Lifetime1];
+              GameMenuOption.field_g[var9Lifetime1] = var8Lifetime1;
               var8Lifetime1 = var8Lifetime1 + var10Lifetime1;
               var9Lifetime1++;
               if (var19 != 0) {
@@ -386,7 +386,7 @@ final class rc implements WidgetRenderer {
                         if (param4.field_A > 0 &&
                           param4.field_P != null) {
                           dupTemp$0 = param4.field_P[var8];
-                          bd.field_g[dupTemp$0] = bd.field_g[dupTemp$0] + 1;
+                          GameMenuOption.field_g[dupTemp$0] = GameMenuOption.field_g[dupTemp$0] + 1;
                         }
                         FullscreenStatusDialog.field_jb = FullscreenStatusDialog.field_jb + 1;
                         break;
@@ -407,9 +407,9 @@ final class rc implements WidgetRenderer {
             null != param4.field_P) {
             var8Lifetime1 = 0;
             var9Lifetime1 = 0;
-            while (!(var9Lifetime1 >= bd.field_g.length)) {
-              var10Lifetime1 = bd.field_g[var9Lifetime1];
-              bd.field_g[var9Lifetime1] = var8Lifetime1;
+            while (!(var9Lifetime1 >= GameMenuOption.field_g.length)) {
+              var10Lifetime1 = GameMenuOption.field_g[var9Lifetime1];
+              GameMenuOption.field_g[var9Lifetime1] = var8Lifetime1;
               var8Lifetime1 = var8Lifetime1 + var10Lifetime1;
               var9Lifetime1++;
               if (var19 != 0) {

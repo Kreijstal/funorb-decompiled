@@ -25,7 +25,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               DualLinkNode.a((byte) -124);
             } else {
               if (param3 == this.field_Q) {
-                bd.a(1849965346);
+                GameMenuOption.continueAsGuest(1849965346);
               }
             }
           } else {
@@ -90,7 +90,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     public GuestPlayConfirmationForm() {
         super(0, 0, 476, 225, (WidgetRenderer) null);
         this.field_O = new InteractiveWidget(ej.field_c, (WidgetEventListener) null);
-        this.field_P = new InteractiveWidget(qn.field_m, (WidgetEventListener) null);
+        this.field_P = new InteractiveWidget(HighscoresRequest.field_m, (WidgetEventListener) null);
         this.field_Q = new InteractiveWidget(ResizableModalDialog.field_cb, (WidgetEventListener) null);
         je var1 = new je();
         this.field_O.field_n = (WidgetRenderer) ((Object) var1);

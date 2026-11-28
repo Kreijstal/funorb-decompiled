@@ -55,7 +55,7 @@ final class cc extends IntrusiveNode {
             }
             fg.a(var5, var4, (byte) -63);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
-              bd.a(var15, (byte) -45);
+              GameMenuOption.decodePackedMatchStatistics(var15, (byte) -45);
               if (0 == var6_intLifetime1) {
                 PowerUpPickup.a(eh.field_R, AccountNameAvailabilityValidator.field_h, var6_intLifetime1, PlayerShip.field_gb, (byte) -127, ll.field_d);
               } else {

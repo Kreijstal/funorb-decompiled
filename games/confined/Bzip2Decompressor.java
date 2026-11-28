@@ -85,7 +85,7 @@ final class Bzip2Decompressor {
         var3 = param0.field_t;
         var4 = param0.field_c;
         var5 = param0.field_E;
-        var15 = bd.field_e;
+        var15 = GameMenuOption.field_e;
         var14 = var15;
         var6 = var14;
         var7 = param0.field_G;
@@ -187,7 +187,7 @@ final class Bzip2Decompressor {
         param0.field_t = var3;
         param0.field_c = var4;
         param0.field_E = var5;
-        bd.field_e = var6;
+        GameMenuOption.field_e = var6;
         param0.field_G = var7;
         param0.field_z = var8;
         param0.field_m = var9;
@@ -259,8 +259,8 @@ final class Bzip2Decompressor {
         var24 = null;
         var25 = null;
         param0.field_i = 1;
-        if (bd.field_e == null) {
-          bd.field_e = new int[param0.field_i * 100000];
+        if (GameMenuOption.field_e == null) {
+          GameMenuOption.field_e = new int[param0.field_i * 100000];
         }
         var26 = 1;
         while (true) {
@@ -431,14 +431,14 @@ final class Bzip2Decompressor {
                 param0.field_x[var4] = param0.field_x[var4] + param0.field_x[var4 - 1];
               }
               for (var4 = 0; var4 < var14; var4++) {
-                var1 = (byte)(bd.field_e[var4] & 255);
+                var1 = (byte)(GameMenuOption.field_e[var4] & 255);
                 dupTemp$1 = param0.field_x[var1 & 255];
-                bd.field_e[dupTemp$1] = bd.field_e[dupTemp$1] | var4 << 8;
+                GameMenuOption.field_e[dupTemp$1] = GameMenuOption.field_e[dupTemp$1] | var4 << 8;
                 param0.field_x[var1 & 255] = param0.field_x[var1 & 255] + 1;
               }
-              param0.field_G = bd.field_e[param0.field_u] >> 8;
+              param0.field_G = GameMenuOption.field_e[param0.field_u] >> 8;
               param0.field_c = 0;
-              param0.field_G = bd.field_e[param0.field_G];
+              param0.field_G = GameMenuOption.field_e[param0.field_G];
               param0.field_E = (byte)(param0.field_G & 255);
               param0.field_G = param0.field_G >> 8;
               param0.field_c = param0.field_c + 1;
@@ -502,7 +502,7 @@ final class Bzip2Decompressor {
               }
               dupTemp$0 = param0.field_C[var1 & 255] & 255;
               param0.field_k[dupTemp$0] = param0.field_k[dupTemp$0] + 1;
-              bd.field_e[var14] = param0.field_C[var1 & 255] & 255;
+              GameMenuOption.field_e[var14] = param0.field_C[var1 & 255] & 255;
               var14++;
               if (var12 == 0) {
                 var11++;
@@ -559,7 +559,7 @@ final class Bzip2Decompressor {
             var1 = param0.field_C[param0.field_H[param0.field_s[0]] & 255];
             param0.field_k[var1 & 255] = param0.field_k[var1 & 255] + var15;
             while (var15 > 0) {
-              bd.field_e[var14] = var1 & 255;
+              GameMenuOption.field_e[var14] = var1 & 255;
               var14++;
               var15--;
             }

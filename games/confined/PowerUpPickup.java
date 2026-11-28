@@ -538,7 +538,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                                     if (param1.field_zb < 0) {
                                       param1.field_zb = 4;
                                       kc.a(b.a(new String[]{"4"}, kn.field_b, 1177), (TunnelEntity) (this), 119, true);
-                                      pk.a((byte) 76, b.a(new String[]{qn.field_x}, jh.field_U, 1177));
+                                      pk.a((byte) 76, b.a(new String[]{HighscoresRequest.field_x}, jh.field_U, 1177));
                                     } else {
                                       var4 = 10 - param1.field_zb;
                                       if (var4 > 4) {
