@@ -25,20 +25,20 @@ final class ViewportSizingController {
     private int field_e;
     static int field_m;
 
-    public static void a(int param0) {
+    public static void clearViewportStaticReferences(int param0) {
         if (param0 == 0) {
           field_k = null;
           field_g = null;
           field_i = null;
           return;
         }
-        ViewportSizingController.a(-0.783437192440033f, -0.508948802947998f, 119, 0.7036879658699036f, 56);
+        ViewportSizingController.computeGradientDotProduct(-0.783437192440033f, -0.508948802947998f, 119, 0.7036879658699036f, 56);
         field_k = null;
         field_g = null;
         field_i = null;
     }
 
-    final static void a(byte param0, SystemTaskService param1, ResourceArchive param2) {
+    final static void configureNativeLibraryResources(byte param0, SystemTaskService param1, ResourceArchive param2) {
         String stackIn_27_2 = null;
         String stackIn_30_2 = null;
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
@@ -203,7 +203,7 @@ final class ViewportSizingController {
         return var2Lifetime1;
     }
 
-    final static float a(float param0, float param1, int param2, float param3, int param4) {
+    final static float computeGradientDotProduct(float param0, float param1, int param2, float param3, int param4) {
         if (param2 < -30) {
           float[] var6 = uj.field_a[param4];
           float[] var5 = var6;
@@ -232,7 +232,7 @@ final class ViewportSizingController {
         }
     }
 
-    final static void a(int param0, mg param1, mg param2, int param3, int param4, int param5) {
+    final static void configureMenuEntryFrames(int param0, mg param1, mg param2, int param3, int param4, int param5) {
         try {
           if (param0 < 15) {
             field_g = (String) null;
@@ -272,7 +272,7 @@ final class ViewportSizingController {
           return;
         }
         if (!(param0 >= 38)) {
-          ViewportSizingController.a(0.5743587017059326f, 1.6069247722625732f, 74, -0.5514667630195618f, -105);
+          ViewportSizingController.computeGradientDotProduct(0.5743587017059326f, 1.6069247722625732f, 74, -0.5514667630195618f, -105);
           if (qr.field_a > 0) {
             if (this.field_b) {
               int fieldTemp$0 = this.field_j - 1;

@@ -46,7 +46,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           int var6 = -26 / ((param1 + 35) / 33);
           Object var5 = null;
           try {
-            var12 = CacheFileLocator.a(true, var11);
+            var12 = CacheFileLocator.resolveCacheFile(true, var11);
           } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             RuntimeException var7_ref_RuntimeException = (RuntimeException) (Object) decompiledCaughtException;

@@ -11,24 +11,24 @@ public class CacheFileLocator {
     private static Hashtable field_b;
     private static boolean field_e;
 
-    public static File a(boolean param0, String param1) {
+    public static File resolveCacheFile(boolean param0, String param1) {
         if (param0) {
-          return CacheFileLocator.a(param1, 1, field_a, field_d);
+          return CacheFileLocator.resolveLauncherCacheFile(param1, 1, field_a, field_d);
         }
         String var3 = (String) null;
-        CacheFileLocator.a(false, (String) null);
-        return CacheFileLocator.a(param1, 1, field_a, field_d);
+        CacheFileLocator.resolveCacheFile(false, (String) null);
+        return CacheFileLocator.resolveLauncherCacheFile(param1, 1, field_a, field_d);
     }
 
     private CacheFileLocator() throws Throwable {
         throw new Error();
     }
 
-    public static File a(String param0, int param1, int param2, String param3) {
+    public static File resolveLauncherCacheFile(String param0, int param1, int param2, String param3) {
         return net.alterorb.launcher.Hook.cacheRedirect(param3, param0);
     }
 
-    public static void a(String param0, int param1, int param2) {
+    public static void initializeCachePath(String param0, int param1, int param2) {
         field_a = param1;
         if (param2 < 19) {
           field_e = true;

@@ -561,18 +561,18 @@ final class SystemTaskService implements Runnable {
             exception = (Exception) (Object) decompiledCaughtException;
           }
         }
-        CacheFileLocator.a(field_t, field_v, 73);
+        CacheFileLocator.initializeCachePath(field_t, field_v, 73);
         if (this.privilegedTasksEnabled) {
-          this.field_g = new BoundedRandomAccessFile(CacheFileLocator.a("random.dat", 1, field_v, (String) null), "rw", 25L);
-          this.field_n = new BoundedRandomAccessFile(CacheFileLocator.a(true, "main_file_cache.dat2"), "rw", 314572800L);
-          this.field_a = new BoundedRandomAccessFile(CacheFileLocator.a(true, "main_file_cache.idx255"), "rw", 1048576L);
+          this.field_g = new BoundedRandomAccessFile(CacheFileLocator.resolveLauncherCacheFile("random.dat", 1, field_v, (String) null), "rw", 25L);
+          this.field_n = new BoundedRandomAccessFile(CacheFileLocator.resolveCacheFile(true, "main_file_cache.dat2"), "rw", 314572800L);
+          this.field_a = new BoundedRandomAccessFile(CacheFileLocator.resolveCacheFile(true, "main_file_cache.idx255"), "rw", 1048576L);
           this.field_r = new BoundedRandomAccessFile[param2];
           for (int var5_int = 0; var5_int < param2; var5_int++) {
-            this.field_r[var5_int] = new BoundedRandomAccessFile(CacheFileLocator.a(true, "main_file_cache.idx" + var5_int), "rw", 1048576L);
+            this.field_r[var5_int] = new BoundedRandomAccessFile(CacheFileLocator.resolveCacheFile(true, "main_file_cache.idx" + var5_int), "rw", 1048576L);
           }
           if (this.microsoftJvm) {
             try {
-              Class.forName("f").newInstance();
+              Class.forName("MicrosoftDirectSoundBackend").newInstance();
             } catch (java.lang.Throwable decompiledCaughtParameter8) {
               decompiledCaughtException = decompiledCaughtParameter8;
               throwable = decompiledCaughtException;

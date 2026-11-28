@@ -844,6 +844,14 @@
       "renamedSymbol": "C:Bullet"
     },
     {
+      "symbol": "C:f",
+      "originalName": "f",
+      "to": "MicrosoftDirectSoundBackend",
+      "evidence": "Constructs Microsoft DirectSound channel buffer and cursor descriptors through the legacy platform API.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:MicrosoftDirectSoundBackend"
+    },
+    {
       "symbol": "C:fc",
       "originalName": "fc",
       "to": "IsaacRandom",
@@ -9772,12 +9780,44 @@
       "renamedSymbol": "M:ViewportSizingController.applyAdaptiveSize(B)V"
     },
     {
+      "symbol": "M:ef.a(BLrk;Lgk;)V",
+      "originalName": "a",
+      "to": "configureNativeLibraryResources",
+      "evidence": "Source-purpose review: Stores the archive and platform services and builds the native-library directory prefix from the OS and architecture.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.configureNativeLibraryResources(BLSystemTaskService;LResourceArchive;)V"
+    },
+    {
+      "symbol": "M:ef.a(FFIFI)F",
+      "originalName": "a",
+      "to": "computeGradientDotProduct",
+      "evidence": "Source-purpose review: Looks up one of the stored three-component gradients and takes its dot product with the input coordinates.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.computeGradientDotProduct(FFIFI)F"
+    },
+    {
+      "symbol": "M:ef.a(I)V",
+      "originalName": "a",
+      "to": "clearViewportStaticReferences",
+      "evidence": "Source-purpose review: Invoked by client teardown and nulls three class-owned static references.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.clearViewportStaticReferences(I)V"
+    },
+    {
       "symbol": "M:ef.a(III)V",
       "originalName": "a",
       "to": "setRequestedSize",
       "evidence": "Source-purpose review: Stores the requested viewport width and height for the next resize.",
       "confidence": "reviewed",
       "renamedSymbol": "M:ViewportSizingController.setRequestedSize(III)V"
+    },
+    {
+      "symbol": "M:ef.a(ILmg;Lmg;III)V",
+      "originalName": "a",
+      "to": "configureMenuEntryFrames",
+      "evidence": "Source-purpose review: Stores the paired normal and selected menu frames together with the dimensions used by the menu renderer.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.configureMenuEntryFrames(ILmg;Lmg;III)V"
     },
     {
       "symbol": "M:ef.a(Z)Z",
@@ -15914,6 +15954,30 @@
       "evidence": "Source-purpose review: Paints the supplied widget at its origin. The base widget chooses when to call the painter and supplies the render flag.",
       "confidence": "reviewed",
       "renamedSymbol": "M:qb.paintWidget(ZIILUiWidget;I)V"
+    },
+    {
+      "symbol": "M:qc.a(Ljava/lang/String;II)V",
+      "originalName": "a",
+      "to": "initializeCachePath",
+      "evidence": "Source-purpose review: Stores the cache namespace and ID, then initializes the user home path and cache state.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:CacheFileLocator.initializeCachePath(Ljava/lang/String;II)V"
+    },
+    {
+      "symbol": "M:qc.a(Ljava/lang/String;IILjava/lang/String;)Ljava/io/File;",
+      "originalName": "a",
+      "to": "resolveLauncherCacheFile",
+      "evidence": "Source-purpose review: Resolves the supplied cache namespace and filename through the existing launcher redirect hook.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:CacheFileLocator.resolveLauncherCacheFile(Ljava/lang/String;IILjava/lang/String;)Ljava/io/File;"
+    },
+    {
+      "symbol": "M:qc.a(ZLjava/lang/String;)Ljava/io/File;",
+      "originalName": "a",
+      "to": "resolveCacheFile",
+      "evidence": "Source-purpose review: Resolves the cache filename using the currently initialized cache namespace and cache ID.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:CacheFileLocator.resolveCacheFile(ZLjava/lang/String;)Ljava/io/File;"
     },
     {
       "symbol": "M:qe.a(I)V",
@@ -31354,9 +31418,9 @@
     },
     {
       "symbol": "C:f",
-      "renamedSymbol": "C:f",
+      "renamedSymbol": "C:MicrosoftDirectSoundBackend",
       "originalName": "f",
-      "renamedName": "f",
+      "renamedName": "MicrosoftDirectSoundBackend",
       "declaration": {
         "file": "f.java",
         "start": 50,
@@ -44191,7 +44255,7 @@
     },
     {
       "symbol": "F:f.field_a:[Lcom/ms/directX/DSBufferDesc;",
-      "renamedSymbol": "F:f.field_a:[Lcom/ms/directX/DSBufferDesc;",
+      "renamedSymbol": "F:MicrosoftDirectSoundBackend.field_a:[Lcom/ms/directX/DSBufferDesc;",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -44202,7 +44266,7 @@
     },
     {
       "symbol": "F:f.field_b:[Lcom/ms/directX/DSCursors;",
-      "renamedSymbol": "F:f.field_b:[Lcom/ms/directX/DSCursors;",
+      "renamedSymbol": "F:MicrosoftDirectSoundBackend.field_b:[Lcom/ms/directX/DSCursors;",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -106187,7 +106251,7 @@
     },
     {
       "symbol": "L:ef.a(BLrk;Lgk;)V#0",
-      "renamedSymbol": "L:ViewportSizingController.a(BLSystemTaskService;LResourceArchive;)V#0",
+      "renamedSymbol": "L:ViewportSizingController.configureNativeLibraryResources(BLSystemTaskService;LResourceArchive;)V#0",
       "originalName": "stackIn_27_2",
       "renamedName": "stackIn_27_2",
       "declaration": {
@@ -106198,7 +106262,7 @@
     },
     {
       "symbol": "L:ef.a(BLrk;Lgk;)V#1",
-      "renamedSymbol": "L:ViewportSizingController.a(BLSystemTaskService;LResourceArchive;)V#1",
+      "renamedSymbol": "L:ViewportSizingController.configureNativeLibraryResources(BLSystemTaskService;LResourceArchive;)V#1",
       "originalName": "stackIn_30_2",
       "renamedName": "stackIn_30_2",
       "declaration": {
@@ -106209,7 +106273,7 @@
     },
     {
       "symbol": "L:ef.a(BLrk;Lgk;)V#2",
-      "renamedSymbol": "L:ViewportSizingController.a(BLSystemTaskService;LResourceArchive;)V#2",
+      "renamedSymbol": "L:ViewportSizingController.configureNativeLibraryResources(BLSystemTaskService;LResourceArchive;)V#2",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -106220,7 +106284,7 @@
     },
     {
       "symbol": "L:ef.a(BLrk;Lgk;)V#3",
-      "renamedSymbol": "L:ViewportSizingController.a(BLSystemTaskService;LResourceArchive;)V#3",
+      "renamedSymbol": "L:ViewportSizingController.configureNativeLibraryResources(BLSystemTaskService;LResourceArchive;)V#3",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -106231,7 +106295,7 @@
     },
     {
       "symbol": "L:ef.a(BLrk;Lgk;)V#4",
-      "renamedSymbol": "L:ViewportSizingController.a(BLSystemTaskService;LResourceArchive;)V#4",
+      "renamedSymbol": "L:ViewportSizingController.configureNativeLibraryResources(BLSystemTaskService;LResourceArchive;)V#4",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -106242,7 +106306,7 @@
     },
     {
       "symbol": "L:ef.a(BLrk;Lgk;)V#5",
-      "renamedSymbol": "L:ViewportSizingController.a(BLSystemTaskService;LResourceArchive;)V#5",
+      "renamedSymbol": "L:ViewportSizingController.configureNativeLibraryResources(BLSystemTaskService;LResourceArchive;)V#5",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -106253,7 +106317,7 @@
     },
     {
       "symbol": "L:ef.a(BLrk;Lgk;)V#6",
-      "renamedSymbol": "L:ViewportSizingController.a(BLSystemTaskService;LResourceArchive;)V#6",
+      "renamedSymbol": "L:ViewportSizingController.configureNativeLibraryResources(BLSystemTaskService;LResourceArchive;)V#6",
       "originalName": "stackIn_26_0",
       "renamedName": "stackIn_26_0",
       "declaration": {
@@ -106264,7 +106328,7 @@
     },
     {
       "symbol": "L:ef.a(BLrk;Lgk;)V#7",
-      "renamedSymbol": "L:ViewportSizingController.a(BLSystemTaskService;LResourceArchive;)V#7",
+      "renamedSymbol": "L:ViewportSizingController.configureNativeLibraryResources(BLSystemTaskService;LResourceArchive;)V#7",
       "originalName": "stackIn_26_1",
       "renamedName": "stackIn_26_1",
       "declaration": {
@@ -106275,7 +106339,7 @@
     },
     {
       "symbol": "L:ef.a(BLrk;Lgk;)V#8",
-      "renamedSymbol": "L:ViewportSizingController.a(BLSystemTaskService;LResourceArchive;)V#8",
+      "renamedSymbol": "L:ViewportSizingController.configureNativeLibraryResources(BLSystemTaskService;LResourceArchive;)V#8",
       "originalName": "stackIn_29_1",
       "renamedName": "stackIn_29_1",
       "declaration": {
@@ -106286,7 +106350,7 @@
     },
     {
       "symbol": "L:ef.a(FFIFI)F#0",
-      "renamedSymbol": "L:ViewportSizingController.a(FFIFI)F#0",
+      "renamedSymbol": "L:ViewportSizingController.computeGradientDotProduct(FFIFI)F#0",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -106297,7 +106361,7 @@
     },
     {
       "symbol": "L:ef.a(FFIFI)F#1",
-      "renamedSymbol": "L:ViewportSizingController.a(FFIFI)F#1",
+      "renamedSymbol": "L:ViewportSizingController.computeGradientDotProduct(FFIFI)F#1",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -106308,7 +106372,7 @@
     },
     {
       "symbol": "L:ef.a(FFIFI)F#2",
-      "renamedSymbol": "L:ViewportSizingController.a(FFIFI)F#2",
+      "renamedSymbol": "L:ViewportSizingController.computeGradientDotProduct(FFIFI)F#2",
       "originalName": "var6Lifetime1",
       "renamedName": "var6Lifetime1",
       "declaration": {
@@ -106319,7 +106383,7 @@
     },
     {
       "symbol": "L:ef.a(FFIFI)F#3",
-      "renamedSymbol": "L:ViewportSizingController.a(FFIFI)F#3",
+      "renamedSymbol": "L:ViewportSizingController.computeGradientDotProduct(FFIFI)F#3",
       "originalName": "var5Lifetime1",
       "renamedName": "var5Lifetime1",
       "declaration": {
@@ -106330,7 +106394,7 @@
     },
     {
       "symbol": "L:ef.a(ILmg;Lmg;III)V#0",
-      "renamedSymbol": "L:ViewportSizingController.a(ILmg;Lmg;III)V#0",
+      "renamedSymbol": "L:ViewportSizingController.configureMenuEntryFrames(ILmg;Lmg;III)V#0",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -110180,7 +110244,7 @@
     },
     {
       "symbol": "L:f.<init>()V#0",
-      "renamedSymbol": "L:f.<init>()V#0",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#0",
       "originalName": "discarded$0",
       "renamedName": "discarded$0",
       "declaration": {
@@ -110191,7 +110255,7 @@
     },
     {
       "symbol": "L:f.<init>()V#1",
-      "renamedSymbol": "L:f.<init>()V#1",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#1",
       "originalName": "discarded$1",
       "renamedName": "discarded$1",
       "declaration": {
@@ -110202,7 +110266,7 @@
     },
     {
       "symbol": "L:f.<init>()V#2",
-      "renamedSymbol": "L:f.<init>()V#2",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#2",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -110213,7 +110277,7 @@
     },
     {
       "symbol": "L:f.<init>()V#3",
-      "renamedSymbol": "L:f.<init>()V#3",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#3",
       "originalName": "var1Lifetime1",
       "renamedName": "var1Lifetime1",
       "declaration": {
@@ -192130,7 +192194,7 @@
     },
     {
       "symbol": "L:qc.a(Ljava/lang/String;II)V#0",
-      "renamedSymbol": "L:CacheFileLocator.a(Ljava/lang/String;II)V#0",
+      "renamedSymbol": "L:CacheFileLocator.initializeCachePath(Ljava/lang/String;II)V#0",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -192141,7 +192205,7 @@
     },
     {
       "symbol": "L:qc.a(Ljava/lang/String;II)V#1",
-      "renamedSymbol": "L:CacheFileLocator.a(Ljava/lang/String;II)V#1",
+      "renamedSymbol": "L:CacheFileLocator.initializeCachePath(Ljava/lang/String;II)V#1",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -192152,7 +192216,7 @@
     },
     {
       "symbol": "L:qc.a(Ljava/lang/String;II)V#2",
-      "renamedSymbol": "L:CacheFileLocator.a(Ljava/lang/String;II)V#2",
+      "renamedSymbol": "L:CacheFileLocator.initializeCachePath(Ljava/lang/String;II)V#2",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -192163,7 +192227,7 @@
     },
     {
       "symbol": "L:qc.a(ZLjava/lang/String;)Ljava/io/File;#0",
-      "renamedSymbol": "L:CacheFileLocator.a(ZLjava/lang/String;)Ljava/io/File;#0",
+      "renamedSymbol": "L:CacheFileLocator.resolveCacheFile(ZLjava/lang/String;)Ljava/io/File;#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -257536,9 +257600,9 @@
     },
     {
       "symbol": "M:ef.a(BLrk;Lgk;)V",
-      "renamedSymbol": "M:ViewportSizingController.a(BLSystemTaskService;LResourceArchive;)V",
+      "renamedSymbol": "M:ViewportSizingController.configureNativeLibraryResources(BLSystemTaskService;LResourceArchive;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "configureNativeLibraryResources",
       "declaration": {
         "file": "ef.java",
         "start": 971,
@@ -257547,9 +257611,9 @@
     },
     {
       "symbol": "M:ef.a(FFIFI)F",
-      "renamedSymbol": "M:ViewportSizingController.a(FFIFI)F",
+      "renamedSymbol": "M:ViewportSizingController.computeGradientDotProduct(FFIFI)F",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "computeGradientDotProduct",
       "declaration": {
         "file": "ef.java",
         "start": 6653,
@@ -257558,9 +257622,9 @@
     },
     {
       "symbol": "M:ef.a(I)V",
-      "renamedSymbol": "M:ViewportSizingController.a(I)V",
+      "renamedSymbol": "M:ViewportSizingController.clearViewportStaticReferences(I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "clearViewportStaticReferences",
       "declaration": {
         "file": "ef.java",
         "start": 635,
@@ -257580,9 +257644,9 @@
     },
     {
       "symbol": "M:ef.a(ILmg;Lmg;III)V",
-      "renamedSymbol": "M:ViewportSizingController.a(ILmg;Lmg;III)V",
+      "renamedSymbol": "M:ViewportSizingController.configureMenuEntryFrames(ILmg;Lmg;III)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "configureMenuEntryFrames",
       "declaration": {
         "file": "ef.java",
         "start": 7601,
@@ -258603,9 +258667,9 @@
     },
     {
       "symbol": "M:f.<init>()V",
-      "renamedSymbol": "M:f.<init>()V",
+      "renamedSymbol": "M:MicrosoftDirectSoundBackend.<init>()V",
       "originalName": "f",
-      "renamedName": "f",
+      "renamedName": "MicrosoftDirectSoundBackend",
       "declaration": {
         "file": "f.java",
         "start": 179,
@@ -281263,9 +281327,9 @@
     },
     {
       "symbol": "M:qc.a(Ljava/lang/String;II)V",
-      "renamedSymbol": "M:CacheFileLocator.a(Ljava/lang/String;II)V",
+      "renamedSymbol": "M:CacheFileLocator.initializeCachePath(Ljava/lang/String;II)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "initializeCachePath",
       "declaration": {
         "file": "qc.java",
         "start": 798,
@@ -281274,9 +281338,9 @@
     },
     {
       "symbol": "M:qc.a(Ljava/lang/String;IILjava/lang/String;)Ljava/io/File;",
-      "renamedSymbol": "M:CacheFileLocator.a(Ljava/lang/String;IILjava/lang/String;)Ljava/io/File;",
+      "renamedSymbol": "M:CacheFileLocator.resolveLauncherCacheFile(Ljava/lang/String;IILjava/lang/String;)Ljava/io/File;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "resolveLauncherCacheFile",
       "declaration": {
         "file": "qc.java",
         "start": 637,
@@ -281285,9 +281349,9 @@
     },
     {
       "symbol": "M:qc.a(ZLjava/lang/String;)Ljava/io/File;",
-      "renamedSymbol": "M:CacheFileLocator.a(ZLjava/lang/String;)Ljava/io/File;",
+      "renamedSymbol": "M:CacheFileLocator.resolveCacheFile(ZLjava/lang/String;)Ljava/io/File;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "resolveCacheFile",
       "declaration": {
         "file": "qc.java",
         "start": 295,
@@ -313735,7 +313799,7 @@
     },
     {
       "symbol": "P:ef.a(BLrk;Lgk;)V#0",
-      "renamedSymbol": "P:ViewportSizingController.a(BLSystemTaskService;LResourceArchive;)V#0",
+      "renamedSymbol": "P:ViewportSizingController.configureNativeLibraryResources(BLSystemTaskService;LResourceArchive;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -313746,7 +313810,7 @@
     },
     {
       "symbol": "P:ef.a(BLrk;Lgk;)V#1",
-      "renamedSymbol": "P:ViewportSizingController.a(BLSystemTaskService;LResourceArchive;)V#1",
+      "renamedSymbol": "P:ViewportSizingController.configureNativeLibraryResources(BLSystemTaskService;LResourceArchive;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -313757,7 +313821,7 @@
     },
     {
       "symbol": "P:ef.a(BLrk;Lgk;)V#2",
-      "renamedSymbol": "P:ViewportSizingController.a(BLSystemTaskService;LResourceArchive;)V#2",
+      "renamedSymbol": "P:ViewportSizingController.configureNativeLibraryResources(BLSystemTaskService;LResourceArchive;)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -313768,7 +313832,7 @@
     },
     {
       "symbol": "P:ef.a(FFIFI)F#0",
-      "renamedSymbol": "P:ViewportSizingController.a(FFIFI)F#0",
+      "renamedSymbol": "P:ViewportSizingController.computeGradientDotProduct(FFIFI)F#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -313779,7 +313843,7 @@
     },
     {
       "symbol": "P:ef.a(FFIFI)F#1",
-      "renamedSymbol": "P:ViewportSizingController.a(FFIFI)F#1",
+      "renamedSymbol": "P:ViewportSizingController.computeGradientDotProduct(FFIFI)F#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -313790,7 +313854,7 @@
     },
     {
       "symbol": "P:ef.a(FFIFI)F#2",
-      "renamedSymbol": "P:ViewportSizingController.a(FFIFI)F#2",
+      "renamedSymbol": "P:ViewportSizingController.computeGradientDotProduct(FFIFI)F#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -313801,7 +313865,7 @@
     },
     {
       "symbol": "P:ef.a(FFIFI)F#3",
-      "renamedSymbol": "P:ViewportSizingController.a(FFIFI)F#3",
+      "renamedSymbol": "P:ViewportSizingController.computeGradientDotProduct(FFIFI)F#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -313812,7 +313876,7 @@
     },
     {
       "symbol": "P:ef.a(FFIFI)F#4",
-      "renamedSymbol": "P:ViewportSizingController.a(FFIFI)F#4",
+      "renamedSymbol": "P:ViewportSizingController.computeGradientDotProduct(FFIFI)F#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -313823,7 +313887,7 @@
     },
     {
       "symbol": "P:ef.a(I)V#0",
-      "renamedSymbol": "P:ViewportSizingController.a(I)V#0",
+      "renamedSymbol": "P:ViewportSizingController.clearViewportStaticReferences(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -313867,7 +313931,7 @@
     },
     {
       "symbol": "P:ef.a(ILmg;Lmg;III)V#0",
-      "renamedSymbol": "P:ViewportSizingController.a(ILmg;Lmg;III)V#0",
+      "renamedSymbol": "P:ViewportSizingController.configureMenuEntryFrames(ILmg;Lmg;III)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -313878,7 +313942,7 @@
     },
     {
       "symbol": "P:ef.a(ILmg;Lmg;III)V#1",
-      "renamedSymbol": "P:ViewportSizingController.a(ILmg;Lmg;III)V#1",
+      "renamedSymbol": "P:ViewportSizingController.configureMenuEntryFrames(ILmg;Lmg;III)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -313889,7 +313953,7 @@
     },
     {
       "symbol": "P:ef.a(ILmg;Lmg;III)V#2",
-      "renamedSymbol": "P:ViewportSizingController.a(ILmg;Lmg;III)V#2",
+      "renamedSymbol": "P:ViewportSizingController.configureMenuEntryFrames(ILmg;Lmg;III)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -313900,7 +313964,7 @@
     },
     {
       "symbol": "P:ef.a(ILmg;Lmg;III)V#3",
-      "renamedSymbol": "P:ViewportSizingController.a(ILmg;Lmg;III)V#3",
+      "renamedSymbol": "P:ViewportSizingController.configureMenuEntryFrames(ILmg;Lmg;III)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -313911,7 +313975,7 @@
     },
     {
       "symbol": "P:ef.a(ILmg;Lmg;III)V#4",
-      "renamedSymbol": "P:ViewportSizingController.a(ILmg;Lmg;III)V#4",
+      "renamedSymbol": "P:ViewportSizingController.configureMenuEntryFrames(ILmg;Lmg;III)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -313922,7 +313986,7 @@
     },
     {
       "symbol": "P:ef.a(ILmg;Lmg;III)V#5",
-      "renamedSymbol": "P:ViewportSizingController.a(ILmg;Lmg;III)V#5",
+      "renamedSymbol": "P:ViewportSizingController.configureMenuEntryFrames(ILmg;Lmg;III)V#5",
       "originalName": "param5",
       "renamedName": "param5",
       "declaration": {
@@ -370979,7 +371043,7 @@
     },
     {
       "symbol": "P:qc.a(Ljava/lang/String;II)V#0",
-      "renamedSymbol": "P:CacheFileLocator.a(Ljava/lang/String;II)V#0",
+      "renamedSymbol": "P:CacheFileLocator.initializeCachePath(Ljava/lang/String;II)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -370990,7 +371054,7 @@
     },
     {
       "symbol": "P:qc.a(Ljava/lang/String;II)V#1",
-      "renamedSymbol": "P:CacheFileLocator.a(Ljava/lang/String;II)V#1",
+      "renamedSymbol": "P:CacheFileLocator.initializeCachePath(Ljava/lang/String;II)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -371001,7 +371065,7 @@
     },
     {
       "symbol": "P:qc.a(Ljava/lang/String;II)V#2",
-      "renamedSymbol": "P:CacheFileLocator.a(Ljava/lang/String;II)V#2",
+      "renamedSymbol": "P:CacheFileLocator.initializeCachePath(Ljava/lang/String;II)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -371012,7 +371076,7 @@
     },
     {
       "symbol": "P:qc.a(Ljava/lang/String;IILjava/lang/String;)Ljava/io/File;#0",
-      "renamedSymbol": "P:CacheFileLocator.a(Ljava/lang/String;IILjava/lang/String;)Ljava/io/File;#0",
+      "renamedSymbol": "P:CacheFileLocator.resolveLauncherCacheFile(Ljava/lang/String;IILjava/lang/String;)Ljava/io/File;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -371023,7 +371087,7 @@
     },
     {
       "symbol": "P:qc.a(Ljava/lang/String;IILjava/lang/String;)Ljava/io/File;#1",
-      "renamedSymbol": "P:CacheFileLocator.a(Ljava/lang/String;IILjava/lang/String;)Ljava/io/File;#1",
+      "renamedSymbol": "P:CacheFileLocator.resolveLauncherCacheFile(Ljava/lang/String;IILjava/lang/String;)Ljava/io/File;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -371034,7 +371098,7 @@
     },
     {
       "symbol": "P:qc.a(Ljava/lang/String;IILjava/lang/String;)Ljava/io/File;#2",
-      "renamedSymbol": "P:CacheFileLocator.a(Ljava/lang/String;IILjava/lang/String;)Ljava/io/File;#2",
+      "renamedSymbol": "P:CacheFileLocator.resolveLauncherCacheFile(Ljava/lang/String;IILjava/lang/String;)Ljava/io/File;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -371045,7 +371109,7 @@
     },
     {
       "symbol": "P:qc.a(Ljava/lang/String;IILjava/lang/String;)Ljava/io/File;#3",
-      "renamedSymbol": "P:CacheFileLocator.a(Ljava/lang/String;IILjava/lang/String;)Ljava/io/File;#3",
+      "renamedSymbol": "P:CacheFileLocator.resolveLauncherCacheFile(Ljava/lang/String;IILjava/lang/String;)Ljava/io/File;#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -371056,7 +371120,7 @@
     },
     {
       "symbol": "P:qc.a(ZLjava/lang/String;)Ljava/io/File;#0",
-      "renamedSymbol": "P:CacheFileLocator.a(ZLjava/lang/String;)Ljava/io/File;#0",
+      "renamedSymbol": "P:CacheFileLocator.resolveCacheFile(ZLjava/lang/String;)Ljava/io/File;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -371067,7 +371131,7 @@
     },
     {
       "symbol": "P:qc.a(ZLjava/lang/String;)Ljava/io/File;#1",
-      "renamedSymbol": "P:CacheFileLocator.a(ZLjava/lang/String;)Ljava/io/File;#1",
+      "renamedSymbol": "P:CacheFileLocator.resolveCacheFile(ZLjava/lang/String;)Ljava/io/File;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -401904,7 +401968,7 @@
       "original": "AceOfSkies.java",
       "renamed": "AceOfSkies.java",
       "inputSha256": "843b1799447306ff633f2556b6e692205e6ab2c0d56d07fed1685e9c1006df3a",
-      "outputSha256": "2171f869d9d93513f06556b3d5c1464043c12e39588d50331b28258c8adc709e",
+      "outputSha256": "8c40ad0ec94b2caf0a96df94f4231722288a3ddf1f73e3d5199daf22d0bd0134",
       "edits": [
         {
           "start": 97,
@@ -404656,6 +404720,13 @@
           "symbol": "C:ef",
           "original": "ef",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 15693,
+          "end": 15694,
+          "symbol": "M:ef.a(I)V",
+          "original": "a",
+          "renamed": "clearViewportStaticReferences"
         },
         {
           "start": 15709,
@@ -416179,7 +416250,7 @@
       "original": "bc.java",
       "renamed": "LabeledWidgetContainer.java",
       "inputSha256": "0f904c595ac2dadcf049cffcb6cf000a664154767138db7bfe3d5fc5f4692109",
-      "outputSha256": "b339c6eae4d21a540551a1d68f3512f3c1b6b3efb0b116332464cb717b81dfbb",
+      "outputSha256": "55017333200d89eb6310684fb1f7b0c4255a1644fdefec1dd2c191d11c3beb29",
       "edits": [
         {
           "start": 69,
@@ -416285,6 +416356,13 @@
           "symbol": "C:qc",
           "original": "qc",
           "renamed": "CacheFileLocator"
+        },
+        {
+          "start": 1469,
+          "end": 1470,
+          "symbol": "M:qc.a(ZLjava/lang/String;)Ljava/io/File;",
+          "original": "a",
+          "renamed": "resolveCacheFile"
         },
         {
           "start": 3022,
@@ -445833,7 +445911,7 @@
       "original": "ef.java",
       "renamed": "ViewportSizingController.java",
       "inputSha256": "2d3ea758061fc27118ba0788f74bff6d8855cdc55040eadf9fc86857b5aab73d",
-      "outputSha256": "0d6b4aaef8f6f3b6e802495fa4244206cf35c9baf9565277dbf310aa4d7d17da",
+      "outputSha256": "6e04d65677ff6f2e5ad687341ee9779bb8b939062b5e05948d862d801903b330",
       "edits": [
         {
           "start": 50,
@@ -445850,11 +445928,32 @@
           "renamed": "ViewportResizeListener"
         },
         {
+          "start": 635,
+          "end": 636,
+          "symbol": "M:ef.a(I)V",
+          "original": "a",
+          "renamed": "clearViewportStaticReferences"
+        },
+        {
           "start": 792,
           "end": 794,
           "symbol": "C:ef",
           "original": "ef",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 795,
+          "end": 796,
+          "symbol": "M:ef.a(FFIFI)F",
+          "original": "a",
+          "renamed": "computeGradientDotProduct"
+        },
+        {
+          "start": 971,
+          "end": 972,
+          "symbol": "M:ef.a(BLrk;Lgk;)V",
+          "original": "a",
+          "renamed": "configureNativeLibraryResources"
         },
         {
           "start": 986,
@@ -446172,6 +446271,13 @@
           "renamed": "restoreWindowedSize"
         },
         {
+          "start": 6653,
+          "end": 6654,
+          "symbol": "M:ef.a(FFIFI)F",
+          "original": "a",
+          "renamed": "computeGradientDotProduct"
+        },
+        {
           "start": 7158,
           "end": 7159,
           "symbol": "M:ef.c(I)V",
@@ -446214,6 +446320,13 @@
           "renamed": "setRequestedSize"
         },
         {
+          "start": 7601,
+          "end": 7602,
+          "symbol": "M:ef.a(ILmg;Lmg;III)V",
+          "original": "a",
+          "renamed": "configureMenuEntryFrames"
+        },
+        {
           "start": 7839,
           "end": 7841,
           "symbol": "C:pp",
@@ -446254,6 +446367,13 @@
           "symbol": "C:ef",
           "original": "ef",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 8790,
+          "end": 8791,
+          "symbol": "M:ef.a(FFIFI)F",
+          "original": "a",
+          "renamed": "computeGradientDotProduct"
         },
         {
           "start": 9277,
@@ -451254,10 +451374,25 @@
     },
     {
       "original": "f.java",
-      "renamed": "f.java",
+      "renamed": "MicrosoftDirectSoundBackend.java",
       "inputSha256": "519aefdc63c7b312e338b8912aa0bad31391bda4268d1c4e70edb94ec35dec9f",
-      "outputSha256": "519aefdc63c7b312e338b8912aa0bad31391bda4268d1c4e70edb94ec35dec9f",
-      "edits": []
+      "outputSha256": "d92e7d51d7218783330e83e1f46c66f6b4a8e3858b82c678d0c13338078f194b",
+      "edits": [
+        {
+          "start": 50,
+          "end": 51,
+          "symbol": "C:f",
+          "original": "f",
+          "renamed": "MicrosoftDirectSoundBackend"
+        },
+        {
+          "start": 179,
+          "end": 180,
+          "symbol": "M:f.<init>()V",
+          "original": "f",
+          "renamed": "MicrosoftDirectSoundBackend"
+        }
+      ]
     },
     {
       "original": "fa.java",
@@ -499637,7 +499772,7 @@
       "original": "l.java",
       "renamed": "RendererManager.java",
       "inputSha256": "e147165b59ba9cb298a77c8c09557dc6771f2f683969a45e70684bd25475cb6b",
-      "outputSha256": "b9a24cf2e79bbac0141a9aee7bb25554ff9c8a6371332f970ad2aa2c68204189",
+      "outputSha256": "48726063390243e45d9558c05fbbf87a6df1a47149e4a746894d46463b410b14",
       "edits": [
         {
           "start": 50,
@@ -500065,6 +500200,13 @@
           "symbol": "C:ef",
           "original": "ef",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 13775,
+          "end": 13776,
+          "symbol": "M:ef.a(BLrk;Lgk;)V",
+          "original": "a",
+          "renamed": "configureNativeLibraryResources"
         },
         {
           "start": 13914,
@@ -507447,7 +507589,7 @@
       "original": "md.java",
       "renamed": "Aircraft.java",
       "inputSha256": "565d1a4a9b6ed1b44af7c5c30060b277dfdae5604706f15241b35c900147c981",
-      "outputSha256": "7166bc2ff262f3f408db70da72c89646f6d04670cd5c190e31cadbdd35908e6b",
+      "outputSha256": "65eecb9bea2cdb1a5597382836c8cc06afb45348e32640f74ee99f4f2e38777c",
       "edits": [
         {
           "start": 50,
@@ -508078,6 +508220,13 @@
           "symbol": "C:ef",
           "original": "ef",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 16237,
+          "end": 16238,
+          "symbol": "M:ef.a(ILmg;Lmg;III)V",
+          "original": "a",
+          "renamed": "configureMenuEntryFrames"
         },
         {
           "start": 16298,
@@ -532138,7 +532287,7 @@
       "original": "ol.java",
       "renamed": "ol.java",
       "inputSha256": "bdc436c224bb5ba315e0eed0f26f4ae94e896af13ba52da6c7b793b9a5cafe39",
-      "outputSha256": "a7d958dc03fe1355bbb91d7f076dc8d4ff12f69b1f13b395923bbfc281fe96fe",
+      "outputSha256": "1feab837c3a3aa2047053cdbcd0475ea693bc68e0cbdb208fcc7854431e93c2c",
       "edits": [
         {
           "start": 125,
@@ -532190,6 +532339,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 2542,
+          "end": 2543,
+          "symbol": "M:ef.a(FFIFI)F",
+          "original": "a",
+          "renamed": "computeGradientDotProduct"
+        },
+        {
           "start": 2573,
           "end": 2574,
           "symbol": "M:pg.a(II)I",
@@ -532202,6 +532358,13 @@
           "symbol": "C:ef",
           "original": "ef",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 2612,
+          "end": 2613,
+          "symbol": "M:ef.a(FFIFI)F",
+          "original": "a",
+          "renamed": "computeGradientDotProduct"
         },
         {
           "start": 2643,
@@ -532218,6 +532381,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 2702,
+          "end": 2703,
+          "symbol": "M:ef.a(FFIFI)F",
+          "original": "a",
+          "renamed": "computeGradientDotProduct"
+        },
+        {
           "start": 2734,
           "end": 2735,
           "symbol": "M:pg.a(II)I",
@@ -532230,6 +532400,13 @@
           "symbol": "C:ef",
           "original": "ef",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 2773,
+          "end": 2774,
+          "symbol": "M:ef.a(FFIFI)F",
+          "original": "a",
+          "renamed": "computeGradientDotProduct"
         },
         {
           "start": 2805,
@@ -532246,6 +532423,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 2884,
+          "end": 2885,
+          "symbol": "M:ef.a(FFIFI)F",
+          "original": "a",
+          "renamed": "computeGradientDotProduct"
+        },
+        {
           "start": 2915,
           "end": 2916,
           "symbol": "M:pg.a(II)I",
@@ -532258,6 +532442,13 @@
           "symbol": "C:ef",
           "original": "ef",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 2954,
+          "end": 2955,
+          "symbol": "M:ef.a(FFIFI)F",
+          "original": "a",
+          "renamed": "computeGradientDotProduct"
         },
         {
           "start": 2986,
@@ -532274,6 +532465,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 3045,
+          "end": 3046,
+          "symbol": "M:ef.a(FFIFI)F",
+          "original": "a",
+          "renamed": "computeGradientDotProduct"
+        },
+        {
           "start": 3076,
           "end": 3077,
           "symbol": "M:pg.a(II)I",
@@ -532286,6 +532484,13 @@
           "symbol": "C:ef",
           "original": "ef",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 3115,
+          "end": 3116,
+          "symbol": "M:ef.a(FFIFI)F",
+          "original": "a",
+          "renamed": "computeGradientDotProduct"
         },
         {
           "start": 3146,
@@ -571000,7 +571205,7 @@
       "original": "qc.java",
       "renamed": "CacheFileLocator.java",
       "inputSha256": "06c27910cc562e58446979e0e35a97019964cce8f7bd0fa1793492cd45cb7342",
-      "outputSha256": "623d6ff5a5fc1a67aad2d278b10c7ad3eee8a59b7a8dc192b70261ad72a3e748",
+      "outputSha256": "43021a91d8f1567afb4c33559fdbe1db9afc56a05047a17b566f7b58e8fb1f3a",
       "edits": [
         {
           "start": 90,
@@ -571010,11 +571215,25 @@
           "renamed": "CacheFileLocator"
         },
         {
+          "start": 295,
+          "end": 296,
+          "symbol": "M:qc.a(ZLjava/lang/String;)Ljava/io/File;",
+          "original": "a",
+          "renamed": "resolveCacheFile"
+        },
+        {
           "start": 369,
           "end": 371,
           "symbol": "C:qc",
           "original": "qc",
           "renamed": "CacheFileLocator"
+        },
+        {
+          "start": 372,
+          "end": 373,
+          "symbol": "M:qc.a(Ljava/lang/String;IILjava/lang/String;)Ljava/io/File;",
+          "original": "a",
+          "renamed": "resolveLauncherCacheFile"
         },
         {
           "start": 459,
@@ -571024,6 +571243,13 @@
           "renamed": "CacheFileLocator"
         },
         {
+          "start": 462,
+          "end": 463,
+          "symbol": "M:qc.a(ZLjava/lang/String;)Ljava/io/File;",
+          "original": "a",
+          "renamed": "resolveCacheFile"
+        },
+        {
           "start": 502,
           "end": 504,
           "symbol": "C:qc",
@@ -571031,11 +571257,32 @@
           "renamed": "CacheFileLocator"
         },
         {
+          "start": 505,
+          "end": 506,
+          "symbol": "M:qc.a(Ljava/lang/String;IILjava/lang/String;)Ljava/io/File;",
+          "original": "a",
+          "renamed": "resolveLauncherCacheFile"
+        },
+        {
           "start": 556,
           "end": 558,
           "symbol": "M:qc.<init>()V",
           "original": "qc",
           "renamed": "CacheFileLocator"
+        },
+        {
+          "start": 637,
+          "end": 638,
+          "symbol": "M:qc.a(Ljava/lang/String;IILjava/lang/String;)Ljava/io/File;",
+          "original": "a",
+          "renamed": "resolveLauncherCacheFile"
+        },
+        {
+          "start": 798,
+          "end": 799,
+          "symbol": "M:qc.a(Ljava/lang/String;II)V",
+          "original": "a",
+          "renamed": "initializeCachePath"
         }
       ]
     },
@@ -581953,7 +582200,7 @@
       "original": "rk.java",
       "renamed": "SystemTaskService.java",
       "inputSha256": "2665a6e6c32dd067f4d8a22534cb1f3ab737f89a682ba6e870888e5855470a53",
-      "outputSha256": "b59da25c11a5133c182a7015defd657950332cc6dde383adbcb0388daef98505",
+      "outputSha256": "b8a7e91799f70573710c9271dcdebfe076580ff5d6d821d160b7ed8551fe2f75",
       "edits": [
         {
           "start": 69,
@@ -583362,6 +583609,13 @@
           "renamed": "CacheFileLocator"
         },
         {
+          "start": 24005,
+          "end": 24006,
+          "symbol": "M:qc.a(Ljava/lang/String;II)V",
+          "original": "a",
+          "renamed": "initializeCachePath"
+        },
+        {
           "start": 24047,
           "end": 24054,
           "symbol": "F:rk.field_q:Z",
@@ -583383,6 +583637,13 @@
           "renamed": "CacheFileLocator"
         },
         {
+          "start": 24093,
+          "end": 24094,
+          "symbol": "M:qc.a(Ljava/lang/String;IILjava/lang/String;)Ljava/io/File;",
+          "original": "a",
+          "renamed": "resolveLauncherCacheFile"
+        },
+        {
           "start": 24178,
           "end": 24180,
           "symbol": "C:fs",
@@ -583397,6 +583658,13 @@
           "renamed": "CacheFileLocator"
         },
         {
+          "start": 24184,
+          "end": 24185,
+          "symbol": "M:qc.a(ZLjava/lang/String;)Ljava/io/File;",
+          "original": "a",
+          "renamed": "resolveCacheFile"
+        },
+        {
           "start": 24265,
           "end": 24267,
           "symbol": "C:fs",
@@ -583409,6 +583677,13 @@
           "symbol": "C:qc",
           "original": "qc",
           "renamed": "CacheFileLocator"
+        },
+        {
+          "start": 24271,
+          "end": 24272,
+          "symbol": "M:qc.a(ZLjava/lang/String;)Ljava/io/File;",
+          "original": "a",
+          "renamed": "resolveCacheFile"
         },
         {
           "start": 24352,
@@ -583432,11 +583707,26 @@
           "renamed": "CacheFileLocator"
         },
         {
+          "start": 24477,
+          "end": 24478,
+          "symbol": "M:qc.a(ZLjava/lang/String;)Ljava/io/File;",
+          "original": "a",
+          "renamed": "resolveCacheFile"
+        },
+        {
           "start": 24568,
           "end": 24575,
           "symbol": "F:rk.field_p:Z",
           "original": "field_p",
           "renamed": "microsoftJvm"
+        },
+        {
+          "start": 24626,
+          "end": 24627,
+          "symbol": "C:f",
+          "original": "f",
+          "renamed": "MicrosoftDirectSoundBackend",
+          "kind": "class-name-literal"
         },
         {
           "start": 24903,
@@ -637515,10 +637805,10 @@
       "commit": "b168d7edeb104599156b5f908df62dfdc9f3b250",
       "subdirectory": "games/aceofskies"
     },
-    "rulesSha256": "f1bf85c4801cdcbeb9bdd5b9a5abc6bbabd6b8b7863cb9b24c2a0490a674ac93",
+    "rulesSha256": "b6e6c861c6e5cd8622f2d8b5ee8eee3feebce085314708538ae08bb25b1e0b24",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "e83d0f60847dedf785504d5703894944980b327ed81dff2305238ab5f59caf67",
-    "outputTreeSha256": "00edce762a32ca4d9b4652583c259220c8b4b573906d2a9de447ec2c2134241d",
+    "outputTreeSha256": "7cb1c44d0c733a2db42dbc04f492a541b0bfc9438ba556784162de612caa3804",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {
@@ -637533,7 +637823,7 @@
       "overrideFamiliesChecked": 974,
       "overrideRelationshipsPreserved": true,
       "classNameLiteralBindingsCompared": 15,
-      "classNameLiteralEdits": 13,
+      "classNameLiteralEdits": 14,
       "labelBindingsCompared": 118,
       "labelEdits": 118,
       "runtimeEquivalenceVerified": false,
