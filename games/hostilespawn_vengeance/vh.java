@@ -187,7 +187,7 @@ final class vh {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param0 = v.a(-18214, '_', "", param0);
+          param0 = v.replaceCharacter(-18214, '_', "", param0);
           if (param1 != 29360) {
             field_a = (byte[][]) null;
           }

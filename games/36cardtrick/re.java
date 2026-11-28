@@ -308,7 +308,7 @@ final class re {
         return -1;
     }
 
-    final static String a(String param0, String[] param1, byte param2) {
+    final static String substituteIndexedPlaceholders(String param0, String[] param1, byte param2) {
         StringBuilder discarded$2 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;

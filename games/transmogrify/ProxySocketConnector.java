@@ -10,9 +10,9 @@ final class ProxySocketConnector extends SocketConnector {
     static boolean field_h;
 
     final static int advanceAccountLogin(int param0, String param1, String param2, int param3, int param4, boolean param5, String param6) {
-        hg var7 = null;
+        LoginFieldValue var7 = null;
         RuntimeException var7_ref = null;
-        hg var8 = null;
+        LoginFieldValue var8 = null;
         int stackIn_4_0 = 0;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -26,8 +26,8 @@ final class ProxySocketConnector extends SocketConnector {
           if (param3 != 2) {
             field_g = (String) null;
           }
-          var7 = new hg(param6);
-          var8 = new hg(param1);
+          var7 = new LoginFieldValue(param6);
+          var8 = new LoginFieldValue(param1);
           stackIn_4_0 = ProxyAuthenticationRequiredException.a(param4, var8, (byte) -9, param2, param0, param5, var7);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -258,10 +258,10 @@ final class ProxySocketConnector extends SocketConnector {
         String var4_ref_String = null;
         int var4 = 0;
         String var5 = null;
-        uk var5_ref = null;
-        uk var6 = null;
+        ContactListEntry var5_ref = null;
+        ContactListEntry var6 = null;
         String var6_ref = null;
-        uk var7 = null;
+        ContactListEntry var7 = null;
         String var7_ref = null;
         int var8 = 0;
         Object var3Lifetime1;
@@ -297,7 +297,7 @@ final class ProxySocketConnector extends SocketConnector {
               }
             }
             if (var5_ref == null) {
-              var5_ref = new uk();
+              var5_ref = new ContactListEntry();
               rb.field_b.put(19200, (long)var7_ref.hashCode(), var5_ref);
               fieldTemp$1 = AccountNameValidationResult.field_d;
               AccountNameValidationResult.field_d = AccountNameValidationResult.field_d + 1;
@@ -329,7 +329,7 @@ final class ProxySocketConnector extends SocketConnector {
             var3 = var1.readString(12248);
             AlternateUsernameLoginCredentials.field_v = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte((byte) 37);
-            wc.a(param0 + 9, var4);
+            GameScenarioRepository.applyPackedChatFilters(param0 + 9, var4);
             return;
           }
           if (LetterTile.field_u == null) {
@@ -350,7 +350,7 @@ final class ProxySocketConnector extends SocketConnector {
             }
           }
           if (null == var6) {
-            var6 = new uk();
+            var6 = new ContactListEntry();
             LetterTile.field_u.put(19200, (long)BitPacketBuffer.normalizePlayerName((byte) -128, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6);
             fieldTemp$0 = DraggableWidgetContainer.field_A;
             DraggableWidgetContainer.field_A = DraggableWidgetContainer.field_A + 1;
@@ -363,10 +363,10 @@ final class ProxySocketConnector extends SocketConnector {
           var6.field_eb = var4_ref_StringLifetime1;
           var6.field_fb = (String) (var3Lifetime1);
           var6.unlink(param0 + 12);
-          var7 = (uk) (PacketBuffer.field_k.beginForward((byte) -95));
+          var7 = (ContactListEntry) (PacketBuffer.field_k.beginForward((byte) -95));
           while (var7 != null) {
             if (AccountNameValidationResult.compareContactOrder((byte) 118, var7, var6)) {
-              var7 = (uk) (PacketBuffer.field_k.nextForward(true));
+              var7 = (ContactListEntry) (PacketBuffer.field_k.nextForward(true));
               if (var8 == 0) {
                 continue;
               }

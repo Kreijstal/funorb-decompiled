@@ -46,7 +46,7 @@ final class b extends DefaultTextWidgetRenderer {
           if (Character.isISOControl(param0)) {
             return false;
           }
-          if (od.a(param0, false)) {
+          if (od.isAsciiLetterOrDigit(param0, false)) {
             return true;
           }
           if (param0 != 45 &&
@@ -61,7 +61,7 @@ final class b extends DefaultTextWidgetRenderer {
         if (Character.isISOControl(param0)) {
           return false;
         }
-        if (od.a(param0, false)) {
+        if (od.isAsciiLetterOrDigit(param0, false)) {
           return true;
         }
         if (param0 == 45) {

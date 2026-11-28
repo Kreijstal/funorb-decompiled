@@ -81,7 +81,7 @@ final class pf {
           var5 = null;
           if (ba.field_d == 2) {
             wi.field_g.field_lb = true;
-            IterableNodeHashTable.field_a.field_S = Vertigo2.a(new String[]{ClientException.field_d}, IntHashTable.field_a, 0);
+            IterableNodeHashTable.field_a.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{ClientException.field_d}, IntHashTable.field_a, 0);
             h.field_D.field_Lb.field_Lb.field_S = null;
             var6 = null;
             var7 = (tp) (var4.beginBackward((byte) 100));
@@ -175,11 +175,11 @@ final class pf {
                     !MusicPatchNode.field_r) {
                     if (!hj.field_b) {
                       var17 = un.field_Lb;
-                      var18 = Vertigo2.a(new String[]{var16}, sc.field_b, -23);
+                      var18 = Vertigo2.substituteIndexedPlaceholders(new String[]{var16}, sc.field_b, -23);
                       var17.field_n.a(var18, 8, 0);
                     }
                     var17Lifetime1 = un.field_Lb;
-                    var18Lifetime1 = Vertigo2.a(new String[]{var16}, hh.field_d, 19);
+                    var18Lifetime1 = Vertigo2.substituteIndexedPlaceholders(new String[]{var16}, hh.field_d, 19);
                     var17Lifetime1.field_n.a(var18Lifetime1, 18, 0);
                   }
                   var5 = var7;

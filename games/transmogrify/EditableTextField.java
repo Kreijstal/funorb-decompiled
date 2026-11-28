@@ -7,7 +7,7 @@ class EditableTextField extends InteractiveWidget {
     private boolean field_A;
     static int[] field_B;
     private int field_H;
-    static oe[] field_L;
+    static MeshMaterial[] field_L;
     private boolean field_J;
     static String field_I;
     private long field_K;
@@ -253,7 +253,7 @@ class EditableTextField extends InteractiveWidget {
           field_L = null;
           return;
         }
-        field_L = (oe[]) null;
+        field_L = (MeshMaterial[]) null;
         field_I = null;
         field_B = null;
         field_D = null;
@@ -360,7 +360,7 @@ class EditableTextField extends InteractiveWidget {
           if (!(this.field_q instanceof TextWidgetRenderer)) {
             return false;
           }
-          var8_int = ((TextWidgetRenderer) ((Object) this.field_q)).findTextOffsetAtScreenPosition(param6, (byte) -50, bk.field_a, param3, PacketBuffer.field_j, (UiWidget) (this));
+          var8_int = ((TextWidgetRenderer) ((Object) this.field_q)).findTextOffsetAtScreenPosition(param6, (byte) -50, SecondaryLinkDeque.field_a, param3, PacketBuffer.field_j, (UiWidget) (this));
           if (var8_int == -1) {
             stackIn_6_1 = 0;
           } else {
@@ -404,7 +404,7 @@ class EditableTextField extends InteractiveWidget {
           if (this.field_s == 1) {
             if (this.field_q instanceof TextWidgetRenderer) {
               var5 = (TextWidgetRenderer) ((Object) this.field_q);
-              var6 = var5.findTextOffsetAtScreenPosition(param0, (byte) -50, bk.field_a, param3, PacketBuffer.field_j, (UiWidget) (this));
+              var6 = var5.findTextOffsetAtScreenPosition(param0, (byte) -50, SecondaryLinkDeque.field_a, param3, PacketBuffer.field_j, (UiWidget) (this));
               if (var6 != -1) {
                 if (this.field_A &&
                   var6 < this.field_M &&
@@ -566,7 +566,7 @@ class EditableTextField extends InteractiveWidget {
     }
 
     final static void n(int param0) {
-        ub.field_d = false;
+        StartupLogoCompositor.field_d = false;
         WordLanguage.field_l.readUnsignedByte((byte) 29);
         if (param0 < 66) {
           EditableTextField.n(74);

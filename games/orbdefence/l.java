@@ -210,7 +210,7 @@ final class l {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param2 = th.a(param2, 119, '_', "");
+          param2 = th.replaceCharacter(param2, 119, '_', "");
           if (param0 <= 113) {
             l.a(-42, 28, 113, 9);
           }

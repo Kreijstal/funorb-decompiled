@@ -140,7 +140,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             }
             if (var3_int != 0) {
               if (u.field_i) {
-                param2 = dh.a((byte) -73, new String[]{param2}, od.field_b);
+                param2 = dh.substituteIndexedPlaceholders((byte) -73, new String[]{param2}, od.field_b);
               }
               if (ArchiveIndex.field_h) {
                 param2 = MouseInputHandler.field_a;

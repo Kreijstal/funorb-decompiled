@@ -85,7 +85,7 @@ final class TextLineMetrics {
         int var9Lifetime1;
         var10 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          var7_int = vb.a(105, param4);
+          var7_int = vb.alignLengthToEightBytes(105, param4);
           if (pb.field_b == null) {
             pb.field_b = new java.security.SecureRandom();
           }

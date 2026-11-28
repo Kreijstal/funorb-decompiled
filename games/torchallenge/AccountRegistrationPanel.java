@@ -495,7 +495,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         ij dupTemp$1 = new ij(10000536);
         this.field_K.field_q = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_X.field_q = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = ni.a(new String[]{this.getLinkOpenMarkup(-19224), this.getLinkCloseMarkup((byte) 125)}, 0, vh.field_g);
+        String var2 = ni.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup(-19224), this.getLinkCloseMarkup((byte) 125)}, 0, vh.field_g);
         int var3 = 20;
         var3 = var3 + this.addLabeledField((byte) -110, var3, SocketConnector.field_j, 170, this.field_cb);
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(20, 60, "", var3, this.field_P, 170, FullscreenFocusCanvas.field_f));

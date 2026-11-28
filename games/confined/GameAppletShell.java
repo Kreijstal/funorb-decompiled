@@ -448,7 +448,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var3 < var2.length()) {
-                      stackIn_66_0 = hc.a(var2.charAt(var3), -58);
+                      stackIn_66_0 = hc.isAsciiDigit(var2.charAt(var3), -58);
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -518,7 +518,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                g.b(-1);
+                g.recordMaximumHeapMegabytes(-1);
                 this.g(125);
                 RegistrationAgreementPane.field_S = on.a((java.awt.Component) ((Object) fb.field_b), im.field_b, wm.field_ab, 1359);
                 this.initializeClient(-3998);

@@ -51,14 +51,14 @@ final class t {
         if (!(tj.field_a < nl.field_c[fleas.field_E].length)) {
           var5 = -1 + nl.field_c[fleas.field_E].length;
         }
-        MatchingFieldValidator.field_p.drawParagraph(ModalDialog.a(DraggableWidgetContainer.field_G, new String[]{FrameTimer.field_c[fleas.field_E][var5]}, true), 170, var2 - 27, 300, 320, var3, var4, 1, 0, MatchingFieldValidator.field_p.field_H);
+        MatchingFieldValidator.field_p.drawParagraph(ModalDialog.substituteIndexedPlaceholders(DraggableWidgetContainer.field_G, new String[]{FrameTimer.field_c[fleas.field_E][var5]}, true), 170, var2 - 27, 300, 320, var3, var4, 1, 0, MatchingFieldValidator.field_p.field_H);
         var2 += 90;
-        MatchingFieldValidator.field_p.drawCentred(ModalDialog.a(ViewportSizingController.field_s, new String[]{Integer.toString(MenuSelectionInput.field_f), Integer.toString((int) ia.field_m[fleas.field_E][var5].field_f)}, true), 320, var2, var3, var4);
+        MatchingFieldValidator.field_p.drawCentred(ModalDialog.substituteIndexedPlaceholders(ViewportSizingController.field_s, new String[]{Integer.toString(MenuSelectionInput.field_f), Integer.toString((int) ia.field_m[fleas.field_E][var5].field_f)}, true), 320, var2, var3, var4);
         var2 += 40;
-        MatchingFieldValidator.field_p.drawCentred(ModalDialog.a(SocketConnector.field_h, new String[]{Integer.toString(wi.field_b)}, true), 320, var2, var3, var4);
+        MatchingFieldValidator.field_p.drawCentred(ModalDialog.substituteIndexedPlaceholders(SocketConnector.field_h, new String[]{Integer.toString(wi.field_b)}, true), 320, var2, var3, var4);
         int var7 = -113 % ((param0 - 12) / 34);
-        String var6 = ModalDialog.a(fleas.field_I, new String[]{WhirlpoolHasher.a(false)}, true);
-        MatchingFieldValidator.field_p.drawCentred(ModalDialog.a(var6, new String[]{"0"}, true), 320, var2 + MatchingFieldValidator.field_p.field_N, var3, var4);
+        String var6 = ModalDialog.substituteIndexedPlaceholders(fleas.field_I, new String[]{WhirlpoolHasher.a(false)}, true);
+        MatchingFieldValidator.field_p.drawCentred(ModalDialog.substituteIndexedPlaceholders(var6, new String[]{"0"}, true), 320, var2 + MatchingFieldValidator.field_p.field_N, var3, var4);
     }
 
     final void a(boolean param0, boolean param1) {
@@ -670,9 +670,9 @@ final class t {
         var9.drawCentred(ResourceArchive.field_c.field_z[ResourceArchive.field_c.field_x], var4 + var6Lifetime1 / 2, var5, 1, -1);
         if (var2 != 0) {
           var5 = var5 + (var9.field_N + 15);
-          var9.drawCentred(ModalDialog.a(kl.field_b, new String[]{Integer.toString((int) var8.field_f)}, true), var4 + var6Lifetime1 / 2, var5, 1, -1);
+          var9.drawCentred(ModalDialog.substituteIndexedPlaceholders(kl.field_b, new String[]{Integer.toString((int) var8.field_f)}, true), var4 + var6Lifetime1 / 2, var5, 1, -1);
           var5 = var5 + var9.field_N;
-          var9.drawCentred(ModalDialog.a(fleas.field_H, new String[]{Integer.toString((int) var8.field_e)}, true), var4 + var6Lifetime1 / 2, var5, 1, -1);
+          var9.drawCentred(ModalDialog.substituteIndexedPlaceholders(fleas.field_H, new String[]{Integer.toString((int) var8.field_e)}, true), var4 + var6Lifetime1 / 2, var5, 1, -1);
         } else {
           var10 = ej.field_b;
           var5 += 10;

@@ -111,7 +111,7 @@ final class ud {
           try {
             var3 = "";
             if (param1 != null) {
-              var3 = ii.a(41, param1);
+              var3 = ii.formatCompactExceptionTrace(41, param1);
             }
             if (param0 != null) {
               if (param1 != null) {

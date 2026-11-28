@@ -29,7 +29,7 @@ final class gj {
         }
     }
 
-    final static bl a(int param0, java.applet.Applet param1) {
+    final static bl readRememberedLoginMethod(int param0, java.applet.Applet param1) {
         int var4 = 0;
         String var2 = null;
         RuntimeException var2_ref = null;
@@ -92,7 +92,7 @@ final class gj {
         int var3 = param2 >> 31 & -1 + param1;
         if (param0 != 2) {
           java.applet.Applet var4 = (java.applet.Applet) null;
-          gj.a(107, (java.applet.Applet) null);
+          gj.readRememberedLoginMethod(107, (java.applet.Applet) null);
         }
         return var3 + (param2 + (param2 >>> 31)) % param1;
     }

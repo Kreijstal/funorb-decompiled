@@ -194,7 +194,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var12.drawAdditive(var5 - (var12.field_y >> 1), -(var12.field_t >> 1) + var6, 256);
     }
 
-    final static String a(int param0, int param1, CharSequence[] param2, int param3) {
+    final static String joinTextRange(int param0, int param1, CharSequence[] param2, int param3) {
         int var6_int = 0;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;

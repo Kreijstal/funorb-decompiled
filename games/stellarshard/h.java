@@ -7,7 +7,7 @@ final class h {
     static int field_c;
     static int field_b;
 
-    final static String a(String param0, int param1, String[] param2) {
+    final static String substituteIndexedPlaceholders(String param0, int param1, String[] param2) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;

@@ -64,7 +64,7 @@ final class AgeValidator extends TextFieldValidator {
         return rc.a(3, 1, param1, param3, 1, param0, param4, param2 ^ -3020, 1);
     }
 
-    final static String a(String[] args, String param1, int param2) {
+    final static String substituteIndexedPlaceholders(String[] args, String param1, int param2) {
         StringBuilder discarded$2 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
@@ -100,7 +100,7 @@ final class AgeValidator extends TextFieldValidator {
             var6_int = param1.indexOf("<%", var5);
             if (var6_int >= 0) {
               for (var5 = var6_int + 2; var3_int > var5; var5++) {
-                if (ag.a(param1.charAt(var5), 48)) {
+                if (ag.isAsciiDigit(param1.charAt(var5), 48)) {
                   continue;
                 }
                 break;
@@ -138,7 +138,7 @@ final class AgeValidator extends TextFieldValidator {
             }
             stackIn_19_0 = var8Lifetime1 + 2;
             for (var5Lifetime1 = stackIn_19_0; var3_int > var5Lifetime1; var5Lifetime1++) {
-              if (ag.a(param1.charAt(var5Lifetime1), 48)) {
+              if (ag.isAsciiDigit(param1.charAt(var5Lifetime1), 48)) {
                 continue;
               }
               break;

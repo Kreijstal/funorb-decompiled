@@ -228,10 +228,10 @@ abstract class ByteStorage {
               rc.field_b = SoundCache.field_f.readUnsignedByte(-11);
               ProxyAuthenticationRequiredException.field_d = bm.field_I;
               if (qn.field_y.a((byte) -83) == lb.field_e) {
-                IntrusiveNode.field_j.a(LoginPanel.e((byte) -93), (byte) -121);
+                IntrusiveNode.field_j.rememberLoginMethod(LoginPanel.e((byte) -93), (byte) -121);
               } else {
                 if (qn.field_y.a((byte) -83) == MatchingFieldValidator.field_n) {
-                  la.field_i.a(LoginPanel.e((byte) 116), (byte) -99);
+                  la.field_i.rememberLoginMethod(LoginPanel.e((byte) 116), (byte) -99);
                 }
               }
               gn.field_d = false;

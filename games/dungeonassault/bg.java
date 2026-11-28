@@ -482,7 +482,7 @@ final class bg extends DungeonAssaultScreen {
               }
               var8 = var7_int + "%";
               var9 = StandardContentDialog.a(param2 + 127, param3);
-              this.field_b = (kl) ((Object) new pk(GuestPlayConfirmationForm.field_Y, StandardContentDialog.a(new String[]{var8, var9}, no.field_e, 30496), 0));
+              this.field_b = (kl) ((Object) new pk(GuestPlayConfirmationForm.field_Y, StandardContentDialog.substituteIndexedPlaceholders(new String[]{var8, var9}, no.field_e, 30496), 0));
             }
           }
           return;
@@ -564,17 +564,17 @@ final class bg extends DungeonAssaultScreen {
           var7 = FullscreenFocusCanvas.a(0, (byte) -127, gm.field_d.field_N, ((di) (var2)).field_a);
           if (((di) (var2)).field_h > 0) {
             if (!(var7 > 0.0)) {
-              var5 = StandardContentDialog.a(new String[]{gh.a(((di) (var2)).field_h, (byte) -114)}, mi.field_c, 30496);
+              var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{gh.a(((di) (var2)).field_h, (byte) -114)}, mi.field_c, 30496);
             } else {
               var12 = gh.a((int)(1000.0 * var7), (byte) -112);
-              var5 = StandardContentDialog.a(new String[]{gh.a(((di) (var2)).field_h, (byte) -112), var12, gh.a(var4, (byte) -109)}, IntHashTable.field_a, 30496);
+              var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{gh.a(((di) (var2)).field_h, (byte) -112), var12, gh.a(var4, (byte) -109)}, IntHashTable.field_a, 30496);
             }
           } else {
             if (!(0.0 < var7)) {
-              var5 = StandardContentDialog.a(new String[]{gh.a(var4, (byte) -102)}, le.field_a, 30496);
+              var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{gh.a(var4, (byte) -102)}, le.field_a, 30496);
             } else {
               var11 = gh.a((int)(var7 * 1000.0), (byte) -118);
-              var5 = StandardContentDialog.a(new String[]{var11, gh.a(var4, (byte) -108)}, vl.field_l, 30496);
+              var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var11, gh.a(var4, (byte) -108)}, vl.field_l, 30496);
             }
           }
         } else {

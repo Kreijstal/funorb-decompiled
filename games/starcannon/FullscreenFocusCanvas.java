@@ -253,10 +253,10 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               r.field_c = pb.field_a;
               if (jh.field_h.b((byte) 1) != j.field_d) {
                 if (jh.field_h.b((byte) 1) == na.field_b) {
-                  SecondaryNodeDeque.field_b.a(ll.b(119), true);
+                  SecondaryNodeDeque.field_b.rememberLoginMethod(ll.b(119), true);
                 }
               } else {
-                p.field_a.a(ll.b(100), true);
+                p.field_a.rememberLoginMethod(ll.b(100), true);
               }
               eb.field_f = false;
               if (var6 != null) {

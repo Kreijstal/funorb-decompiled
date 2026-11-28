@@ -135,11 +135,11 @@ final class ProgressDialog extends ResizableModalDialog {
             var8 = (ResourceArchive) null;
             ProgressDialog.a((ResourceArchive) null, true);
           }
-          EditableTextField.field_L = u.a(var11, (byte) 26);
+          EditableTextField.field_L = u.decodeLogoMaterials(var11, (byte) 26);
           ae.field_a = new int[var3][];
           StandardContentDialog.field_eb = new SoftwareMesh[var3];
           for (var4 = 0; var3 > var4; var4++) {
-            StandardContentDialog.field_eb[var4] = nb.a(param1, var9);
+            StandardContentDialog.field_eb[var4] = nb.decodeLogoMesh(param1, var9);
           }
           var11.endBitAccess(0);
           var10 = 0;

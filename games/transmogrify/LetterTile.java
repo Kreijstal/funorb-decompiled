@@ -269,7 +269,7 @@ final class LetterTile extends IntrusiveNode {
         }
     }
 
-    final static void writeAchievementSubmission(int param0, int param1, jl param2) {
+    final static void writeAchievementSubmission(int param0, int param1, PendingAchievementSubmission param2) {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         if (param0 != -7812) {

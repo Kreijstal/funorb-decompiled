@@ -18,18 +18,18 @@ final class ae {
     final static boolean a(int param0) {
         if (param0 != -12863) {
           ae.clearStaticReferences(8);
-          if (null == oi.field_k) {
+          if (null == PendingAchievementProgressRequest.field_k) {
             return false;
           }
-          if (oi.field_k.getTopOpenDialog((byte) -118) != null) {
+          if (PendingAchievementProgressRequest.field_k.getTopOpenDialog((byte) -118) != null) {
             return true;
           }
           return false;
         }
-        if (null == oi.field_k) {
+        if (null == PendingAchievementProgressRequest.field_k) {
           return false;
         }
-        if (oi.field_k.getTopOpenDialog((byte) -118) != null) {
+        if (PendingAchievementProgressRequest.field_k.getTopOpenDialog((byte) -118) != null) {
           return true;
         }
         return false;
@@ -46,7 +46,7 @@ final class ae {
             field_c = (String) null;
           }
           if (WhirlpoolHasher.a(param2, 0, param0, param1)) {
-            return f.a(0);
+            return StartupLogoRenderer.createDecodedIndexedSprite(0);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

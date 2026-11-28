@@ -28,7 +28,7 @@ final class CachedArchiveSource extends ArchiveProvider {
 
     public static void c(byte param0) {
         if (param0 <= 92) {
-          CachedArchiveSource.b(-13);
+          CachedArchiveSource.getStartupLoadingStagePercent(-13);
         }
         field_n = null;
         field_w = null;
@@ -337,7 +337,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    final static int b(int param0) {
+    final static int getStartupLoadingStagePercent(int param0) {
         if (param0 != 71) {
           field_q = -78;
         }
@@ -351,10 +351,10 @@ final class CachedArchiveSource extends ArchiveProvider {
           if (!RasterBuffer.field_c.tryLoadGroupByName((byte) 120, "commonui")) {
             return 40;
           }
-          if (!wi.field_e.ensureIndexLoaded((byte) -127)) {
+          if (!CheckboxRenderer.field_e.ensureIndexLoaded((byte) -127)) {
             return 50;
           }
-          if (!wi.field_e.tryLoadGroupByName((byte) 112, "commonui")) {
+          if (!CheckboxRenderer.field_e.tryLoadGroupByName((byte) 112, "commonui")) {
             return 60;
           }
           if (!DelayedPcmStream.field_n.ensureIndexLoaded((byte) -118)) {
@@ -364,14 +364,14 @@ final class CachedArchiveSource extends ArchiveProvider {
             return 80;
           }
         } else {
-          if (null != hg.field_a) {
-            if (!hg.field_a.ensureIndexLoaded((byte) -114)) {
+          if (null != LoginFieldValue.field_a) {
+            if (!LoginFieldValue.field_a.ensureIndexLoaded((byte) -114)) {
               return 14;
             }
-            if (!hg.field_a.hasGroupName((byte) -120, "")) {
+            if (!LoginFieldValue.field_a.hasGroupName((byte) -120, "")) {
               return 29;
             }
-            if (!hg.field_a.tryLoadGroupByName((byte) -98, "")) {
+            if (!LoginFieldValue.field_a.tryLoadGroupByName((byte) -98, "")) {
               return 29;
             }
           }
@@ -381,10 +381,10 @@ final class CachedArchiveSource extends ArchiveProvider {
           if (!RasterBuffer.field_c.tryLoadGroupByName((byte) 120, "commonui")) {
             return 57;
           }
-          if (!wi.field_e.ensureIndexLoaded((byte) -118)) {
+          if (!CheckboxRenderer.field_e.ensureIndexLoaded((byte) -118)) {
             return 71;
           }
-          if (!wi.field_e.tryLoadGroupByName((byte) -42, "commonui")) {
+          if (!CheckboxRenderer.field_e.tryLoadGroupByName((byte) -42, "commonui")) {
             return 80;
           }
           if (!DelayedPcmStream.field_n.ensureIndexLoaded((byte) -118)) {
@@ -407,7 +407,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    final static boolean a(String param0, int param1, String param2) {
+    final static boolean isAcceptablePassword(String param0, int param1, String param2) {
         RuntimeException var3 = null;
         RuntimeException stackIn_27_0 = null;
         StringBuilder stackIn_27_1 = null;
@@ -416,7 +416,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         String stackIn_31_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (ga.a(param0, 3336)) {
+          if (ga.containsNonAlphanumericCharacters(param0, 3336)) {
             return false;
           }
           if (ValidationStatusIcon.a(1, param0)) {
@@ -431,7 +431,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           if (AccountNameValidationResult.excludesTextAndItsReverse((byte) 19, param0, param2)) {
             return false;
           }
-          if (fk.a(param2, (byte) 34, param0)) {
+          if (SliderWidget.a(param2, (byte) 34, param0)) {
             return false;
           }
           if (!TextFieldValidator.a(param2, (byte) 117, param0)) {
@@ -604,16 +604,16 @@ final class CachedArchiveSource extends ArchiveProvider {
         return var5;
     }
 
-    final static hg c(int param0) {
+    final static LoginFieldValue getStoredLoginFieldValue(int param0) {
         String var1 = DiskCacheWorker.b(-89);
         if (var1 != null &&
           0 <= var1.indexOf('@')) {
           var1 = "";
         }
         if (param0 < 5) {
-          return (hg) null;
+          return (LoginFieldValue) null;
         }
-        return new hg(DiskCacheWorker.b(-127), QueuedServiceRequest.d(4819119));
+        return new LoginFieldValue(DiskCacheWorker.b(-127), QueuedServiceRequest.d(4819119));
     }
 
     final int getGroupRequestProgressPercent(int param0, int param1) {

@@ -14,7 +14,7 @@ abstract class ArchiveRequest extends DualLinkNode {
     static RgbSprite field_x;
     static int field_v;
 
-    final static boolean a(char param0, boolean param1) {
+    final static boolean isAsciiDigit(char param0, boolean param1) {
         if (!param1) {
           field_C = (AwtRasterBuffer) null;
           if (param0 < 48) {

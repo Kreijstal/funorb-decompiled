@@ -298,7 +298,7 @@ final class ib implements ComponentLayout {
             !me.field_b.equals(param0.getParameter("session"))) {
             var4 = me.field_b;
           }
-          stackIn_16_0 = nj.a((byte) 53, -1, (String) (var3), param1, (String) (var4));
+          stackIn_16_0 = nj.rewriteAppletUrlContext((byte) 53, -1, (String) (var3), param1, (String) (var4));
           return stackIn_16_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

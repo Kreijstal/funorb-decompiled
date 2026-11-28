@@ -212,10 +212,10 @@ abstract class ArchiveNetworkClient {
                     var17 = 0;
                     var13Lifetime1 = var17;
                     while (var9 > var17) {
-                      var12[var17] = he.b(var10[var17], -61);
+                      var12[var17] = he.resolveTypeDescriptor(var10[var17], -61);
                       var17++;
                     }
-                    var18.field_q[var5] = param2.requestDeclaredMethod(var8, var12, param3 + 94, he.b(var7, ih.bitwiseXor(param3, -73)));
+                    var18.field_q[var5] = param2.requestDeclaredMethod(var8, var12, param3 + 94, he.resolveTypeDescriptor(var7, ih.bitwiseXor(param3, -73)));
                     var18.field_m[var5] = var20;
                   }
                 } else {
@@ -229,7 +229,7 @@ abstract class ArchiveNetworkClient {
                   }
                   var18.field_k[var5] = var6_int;
                   var18.field_n[var5] = var9;
-                  var18.field_r[var5] = param2.requestDeclaredField(he.b(var15, -112), 0, var16);
+                  var18.field_r[var5] = param2.requestDeclaredField(he.resolveTypeDescriptor(var15, -112), 0, var16);
                 }
               } catch (java.lang.ClassNotFoundException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;

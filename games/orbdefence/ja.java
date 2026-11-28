@@ -1690,7 +1690,7 @@ final class ja {
                     var16 = 22;
                   }
                 }
-                jd.field_c.drawParagraph(CrossfadingMidiPcmStream.a(-415993727, new String[]{gj.field_j[var16]}, wl.field_b), 340, 210, 160, 80, 16711680, -1, 1, 1, 18);
+                jd.field_c.drawParagraph(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{gj.field_j[var16]}, wl.field_b), 340, 210, 160, 80, 16711680, -1, 1, 1, 18);
               }
             }
           }
@@ -2086,7 +2086,7 @@ final class ja {
           break;
         }
         if (decompiledNaturalLoopExit1) {
-          var11 = jd.field_c.wrapText(CrossfadingMidiPcmStream.a(-415993727, new String[]{"          "}, PcmOutputWorker.field_i[na.field_a]), var22, var9);
+          var11 = jd.field_c.wrapText(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{"          "}, PcmOutputWorker.field_i[na.field_a]), var22, var9);
           stackIn_15_0 = 0;
         }
         var12 = stackIn_15_0;

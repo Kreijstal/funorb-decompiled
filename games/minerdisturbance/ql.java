@@ -117,9 +117,9 @@ final class ql {
     final static int[] a(int param0, int param1, int param2) {
         int var9 = 0;
         int var10 = 0;
-        int var3 = DiskCacheWorker.a(param0, (byte) -128);
+        int var3 = DiskCacheWorker.sampleFixedPointSine(param0, (byte) -128);
         int var4 = PcmOutputWorker.cosineFixed16At8192Angle(param0, -121);
-        int var5 = DiskCacheWorker.a(param1, (byte) 85);
+        int var5 = DiskCacheWorker.sampleFixedPointSine(param1, (byte) 85);
         int var6 = PcmOutputWorker.cosineFixed16At8192Angle(param1, -31);
         int var7 = (int)((long)var5 * (long)var3 >> 16);
         int var8 = (int)((long)var6 * (long)var3 >> 16);

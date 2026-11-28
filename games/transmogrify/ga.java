@@ -5,7 +5,7 @@ final class ga {
     static volatile int field_b;
     static MouseWheelInput field_a;
 
-    final static boolean a(String param0, int param1) {
+    final static boolean containsNonAlphanumericCharacters(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -41,7 +41,7 @@ final class ga {
         }
     }
 
-    final static LoginMethod a(int param0, java.applet.Applet param1) {
+    final static LoginMethod readRememberedLoginMethod(int param0, java.applet.Applet param1) {
         int var4 = 0;
         String var2 = null;
         RuntimeException var2_ref = null;
@@ -67,7 +67,7 @@ final class ga {
             stackIn_7_0 = StripedProgressWidget.field_x;
             return stackIn_7_0;
           }
-          var3 = hd.b((byte) 87);
+          var3 = hd.getSupportedLoginMethods((byte) 87);
           for (var4 = 0; var3.length > var4; var4++) {
             var5 = var3[var4];
             if (var5.matchesToken(var2, 0)) {
@@ -100,7 +100,7 @@ final class ga {
         field_a = null;
     }
 
-    final static void a(byte param0) {
+    final static void advanceStartupLogoFrame(byte param0) {
         java.applet.Applet var2 = null;
         java.applet.Applet var2Lifetime1;
         java.applet.Applet var2Lifetime2;
@@ -110,7 +110,7 @@ final class ga {
             return;
           }
           var2 = (java.applet.Applet) null;
-          ga.a(49, (java.applet.Applet) null);
+          ga.readRememberedLoginMethod(49, (java.applet.Applet) null);
           MusicPatch.field_l = MusicPatch.field_l + 1;
           return;
         }
@@ -120,7 +120,7 @@ final class ga {
             return;
           }
           var2Lifetime1 = (java.applet.Applet) null;
-          ga.a(49, (java.applet.Applet) null);
+          ga.readRememberedLoginMethod(49, (java.applet.Applet) null);
           MusicPatch.field_l = MusicPatch.field_l + 1;
           return;
         }
@@ -129,7 +129,7 @@ final class ga {
           return;
         }
         var2Lifetime2 = (java.applet.Applet) null;
-        ga.a(49, (java.applet.Applet) null);
+        ga.readRememberedLoginMethod(49, (java.applet.Applet) null);
         MusicPatch.field_l = MusicPatch.field_l + 1;
     }
 

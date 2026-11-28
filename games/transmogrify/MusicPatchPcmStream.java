@@ -81,7 +81,7 @@ final class MusicPatchPcmStream extends PcmStream {
         }
     }
 
-    final static IndexedSprite[] a(byte param0, ResourceArchive param1, String param2, String param3) {
+    final static IndexedSprite[] loadIndexedSpritesByName(byte param0, ResourceArchive param1, String param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -320,7 +320,7 @@ final class MusicPatchPcmStream extends PcmStream {
         }
     }
 
-    static long a(long param0, long param1) {
+    static long bitwiseAnd(long param0, long param1) {
         long stackIn_1_0 = 0L;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
@@ -396,7 +396,7 @@ final class MusicPatchPcmStream extends PcmStream {
         }
     }
 
-    final static boolean a(AccountRegistrationPanel param0, String param1, String param2, boolean param3, boolean param4, String param5, int param6) {
+    final static boolean beginAccountCreation(AccountRegistrationPanel param0, String param1, String param2, boolean param3, boolean param4, String param5, int param6) {
         AccountCreationResultPanel var7 = null;
         RuntimeException var7_ref = null;
         RuntimeException stackIn_19_0 = null;
@@ -411,7 +411,7 @@ final class MusicPatchPcmStream extends PcmStream {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param4) {
-            MusicPatchPcmStream.a((AccountRegistrationPanel) null, (String) null, (String) null, false, true, (String) null, 27);
+            MusicPatchPcmStream.beginAccountCreation((AccountRegistrationPanel) null, (String) null, (String) null, false, true, (String) null, 27);
           }
           if (RichTextLayout.field_n != ArchiveRequest.field_v) {
             return false;
@@ -642,7 +642,7 @@ final class MusicPatchPcmStream extends PcmStream {
         }
     }
 
-    final static void a(int param0, byte param1, int param2, int param3, pg param4, pg param5) {
+    final static void configureOverlayLayout(int param0, byte param1, int param2, int param3, NineSliceSpriteRenderer param4, NineSliceSpriteRenderer param5) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -654,10 +654,10 @@ final class MusicPatchPcmStream extends PcmStream {
           DiskCacheWorker.field_f = param5;
           DialogMessagePane.field_D = param3;
           if (param1 < 105) {
-            MusicPatchPcmStream.a((byte) 62, (ResourceArchive) null, (String) null, (String) null);
+            MusicPatchPcmStream.loadIndexedSpritesByName((byte) 62, (ResourceArchive) null, (String) null, (String) null);
           }
           EmailFormatValidator.field_m = param0;
-          jl.field_o = param2;
+          PendingAchievementSubmission.field_o = param2;
           AlphaWidgetContainer.field_B = param4;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

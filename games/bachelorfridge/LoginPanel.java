@@ -278,7 +278,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.y = this.y + (5 + var7.measureWrappedHeight(this.field_L, -40 + this.width, var7.field_u));
           }
           var8 = rw.field_b;
-          var9 = SleepAnimation.a((byte) 127, nia.d(-31768));
+          var9 = SleepAnimation.readRememberedLoginMethod((byte) 127, nia.d(-31768));
           if (DiskCacheRequest.field_u == var9) {
             var8 = kr.field_zb;
           } else {

@@ -18,7 +18,7 @@ final class wk {
         bl var4;
         var3 = DungeonAssault.field_K;
         if (param0) {
-          wk.a(73, -60);
+          wk.alignLengthToEightBytes(73, -60);
         }
         while (this.field_e > this.field_d) {
           var4 = this.field_i[this.field_d];
@@ -98,7 +98,7 @@ final class wk {
 
     public static void b(boolean param0) {
         if (param0) {
-          wk.a(105, 105);
+          wk.alignLengthToEightBytes(105, 105);
           field_a = null;
           field_f = null;
           return;
@@ -257,7 +257,7 @@ final class wk {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int alignLengthToEightBytes(int param0, int param1) {
         int var3 = 0;
         int var2 = 0;
         int var3Lifetime1;

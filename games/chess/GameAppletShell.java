@@ -357,7 +357,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             ArrayWidgetContainer.field_H = var2.readString(0);
           }
           if (!param1) {
-            HuffmanCodec.field_g = am.a(var2, 80, (byte) 89);
+            HuffmanCodec.field_g = am.readHuffmanCompressedText(var2, 80, (byte) 89);
             mk.field_d = null;
           }
           if (param1 ||
@@ -507,7 +507,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                bb.a(75);
+                bb.recordMaximumHeapMegabytes(75);
                 this.d((byte) 125);
                 ph.field_j = ad.a((java.awt.Component) ((Object) DirectByteStorage.field_h), (byte) -80, em.field_O, tm.field_c);
                 this.initializeGame(2);

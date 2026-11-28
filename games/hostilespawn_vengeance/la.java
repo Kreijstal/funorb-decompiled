@@ -37,7 +37,7 @@ final class la extends ca {
             }
             if (var3_int != 0) {
               if (DraggableWidgetContainer.field_K) {
-                param1 = vg.a(new String[]{param1}, 21, Bzip2State.field_o);
+                param1 = vg.substituteIndexedPlaceholders(new String[]{param1}, 21, Bzip2State.field_o);
               }
               if (DirectByteStorage.field_i) {
                 param1 = CursorNodeHashTable.field_h;

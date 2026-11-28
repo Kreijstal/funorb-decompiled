@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wc {
+final class GameScenarioRepository {
     private ResourceArchive field_f;
     private ResourceArchive field_e;
     private WeightedLruCache field_c;
@@ -9,7 +9,7 @@ final class wc {
     static boolean field_b;
     static int field_d;
 
-    final static void a(int param0, int param1) {
+    final static void applyPackedChatFilters(int param0, int param1) {
         gk.field_f = (param1 & 57) >> 4;
         ValidatedTextField.field_O = param1 >> 2 & 3;
         if (!(gk.field_f <= 2)) {
@@ -24,7 +24,7 @@ final class wc {
         }
     }
 
-    final static int a(int param0, int param1, String param2, boolean param3, boolean param4, String param5) {
+    final static int advanceGameLoginHandshake(int param0, int param1, String param2, boolean param3, boolean param4, String param5) {
         try {
           int stackIn_4_0 = 0;
           int stackIn_31_0 = 0;
@@ -66,12 +66,12 @@ final class wc {
                 var11 = (String) null;
                 FullscreenStatusDialog.field_V = ArchiveSourceManager.a((String) null, EmailLoginCredentials.field_j, false, param2, 126);
               } else {
-                FullscreenStatusDialog.field_V = bf.a(param5, (byte) 41, false, param2);
+                FullscreenStatusDialog.field_V = CheckboxWidget.createLoginCredentials(param5, (byte) 41, false, param2);
               }
               LoginPanel.field_D.position = 0;
               LoginPanel.field_D.writeByte(6389, 14);
               LoginPanel.field_D.writeByte(6389, FullscreenStatusDialog.field_V.getCredentialType(-184).field_a);
-              rb.a(-1, -377);
+              rb.flushGamePacketBuffer(-1, -377);
               InteractiveWidget.field_z = DropTargetWidgetContainer.field_y;
             }
             if (DropTargetWidgetContainer.field_y == InteractiveWidget.field_z &&
@@ -129,14 +129,14 @@ final class wc {
               var7_ref_String = WordLanguage.field_l.readNullableString(-1640531527);
               var8 = WordLanguage.field_l.readUnsignedByte((byte) 82);
               if ((1 & var8) != 0) {
-                rb.a((byte) -114);
+                rb.saveClientSeedFromPacket((byte) -114);
               }
               if (!param4) {
                 stackIn_43_0 = ((var8 & 4) != 0);
                 ArchiveIndex.field_g = stackIn_43_0;
                 stackIn_46_0 = ((8 & var8) != 0);
-                ub.field_d = stackIn_46_0;
-                if (!ub.field_d) {
+                StartupLogoCompositor.field_d = stackIn_46_0;
+                if (!StartupLogoCompositor.field_d) {
                 }
               }
               if (MusicPatchNode.field_D) {
@@ -154,7 +154,7 @@ final class wc {
               NanoFrameTimer.field_e = BitPacketBuffer.normalizePlayerName((byte) -128, var12);
               IntHashTable.field_d = WordLanguage.field_l.readUnsignedByte((byte) 123);
               InteractiveWidget.field_z = FullscreenStatusDialog.field_Q;
-              if (FullscreenStatusDialog.field_V.getCredentialType(-184) != wh.field_I) {
+              if (FullscreenStatusDialog.field_V.getCredentialType(-184) != DialWidget.field_I) {
                 if (FullscreenStatusDialog.field_V.getCredentialType(-184) == ValidatedTextField.field_G) {
                   of.field_f.rememberLoginMethod(AppletHostLookup.getActiveApplet(101), 0);
                 }
@@ -175,7 +175,7 @@ final class wc {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(22102, "zap", new Object[]{tl.decodeBase37DisplayName(11468, EmailLoginCredentials.field_j)}, AppletHostLookup.getActiveApplet(106));
+                  JavaScriptBridge.callWithArguments(22102, "zap", new Object[]{IntrusiveDequeIterator.decodeBase37DisplayName(11468, EmailLoginCredentials.field_j)}, AppletHostLookup.getActiveApplet(106));
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var9_ref_Throwable = decompiledCaughtException;
@@ -252,11 +252,11 @@ final class wc {
         }
     }
 
-    private wc() throws Throwable {
+    private GameScenarioRepository() throws Throwable {
         throw new Error();
     }
 
-    final static RasterBuffer a(int param0, java.awt.Component param1, int param2, int param3) {
+    final static RasterBuffer createComponentRasterBuffer(int param0, java.awt.Component param1, int param2, int param3) {
         try {
           Class var4 = null;
           Throwable var4_ref = null;
@@ -308,9 +308,9 @@ final class wc {
         }
     }
 
-    final rk b(int param0, int param1) {
+    final GameScenarioDefinition loadScenario(int param0, int param1) {
         byte[] var4 = null;
-        rk var3 = (rk) (this.field_c.get(17699, (long)param1));
+        GameScenarioDefinition var3 = (GameScenarioDefinition) (this.field_c.get(17699, (long)param1));
         if (var3 != null) {
           return var3;
         }
@@ -319,12 +319,12 @@ final class wc {
         } else {
           var4 = this.field_f.getFile((byte) -93, param1, 1);
         }
-        var3 = new rk();
+        var3 = new GameScenarioDefinition();
         if (var4 != null) {
-          var3.a(new PacketBuffer(var4), param0 ^ -2);
+          var3.decodeScenario(new PacketBuffer(var4), param0 ^ -2);
         }
         if (32768 <= param1) {
-          var3.c((byte) 52);
+          var3.markExtendedScenarioValues((byte) 52);
         }
         if (param0 != 1) {
           field_d = 125;
@@ -333,15 +333,15 @@ final class wc {
         return var3;
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_a = (int[][]) null;
         if (param0 != 7) {
           java.awt.Component var2 = (java.awt.Component) null;
-          wc.a(60, (java.awt.Component) null, -102, -105);
+          GameScenarioRepository.createComponentRasterBuffer(60, (java.awt.Component) null, -102, -105);
         }
     }
 
-    final static void a(byte param0) {
+    final static void handleLeaderboardRankingPacket(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -389,7 +389,7 @@ final class wc {
             for (var7_int = 1; var4 > var7_int; var7_int++) {
               NanoFrameTimer.field_k[var7_int] = var14.readString(12248);
             }
-            he.a(var6, var4, 24070);
+            he.prepareLeaderboardWorkingArrays(var6, var4, 24070);
             for (var7_intLifetime1 = 0; var7_intLifetime1 < var4; var7_intLifetime1++) {
               th.a(101, var16);
               if (0 != var7_intLifetime1) {

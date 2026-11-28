@@ -36,7 +36,7 @@ abstract class FrameTimer {
 
     abstract int advanceTicks(boolean param0, long param1);
 
-    final static String a(String param0, char param1, String param2, int param3) {
+    final static String replaceCharacter(String param0, char param1, String param2, int param3) {
         StringBuilder discarded$3 = null;
         StringBuilder discarded$4 = null;
         StringBuilder discarded$5 = null;
@@ -125,7 +125,7 @@ abstract class FrameTimer {
           synchronized (var1) {
             if (param0 <= 30) {
               var5 = (String) null;
-              FrameTimer.a((String) null, 'ￛ', (String) null, -48);
+              FrameTimer.replaceCharacter((String) null, 'ￛ', (String) null, -48);
             }
             ce.field_e = ce.field_e + 1;
             FullscreenNoticeType.field_a = q.field_c;

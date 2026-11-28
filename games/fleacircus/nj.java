@@ -34,7 +34,7 @@ final class nj {
         this.field_e = (ji[]) null;
     }
 
-    final static java.net.URL a(byte param0, int param1, String param2, java.net.URL param3, String param4) {
+    final static java.net.URL rewriteAppletUrlContext(byte param0, int param1, String param2, java.net.URL param3, String param4) {
         try {
           StringBuilder discarded$0 = null;
           StringBuilder discarded$1 = null;

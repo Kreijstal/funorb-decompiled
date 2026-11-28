@@ -23,7 +23,7 @@ final class bl {
         field_a = null;
     }
 
-    final void a(java.applet.Applet param0, int param1) {
+    final void rememberLoginMethod(java.applet.Applet param0, int param1) {
         try {
           if (param1 != -4) {
             field_a = (Sprite) null;
@@ -111,10 +111,10 @@ final class bl {
                     var17 = 0;
                     var13Lifetime1 = var17;
                     while (var9 > var17) {
-                      var12[var17] = ve.a((byte) 11, var10[var17]);
+                      var12[var17] = ve.resolveTypeDescriptor((byte) 11, var10[var17]);
                       var17++;
                     }
-                    var18.field_v[var5] = param2.requestDeclaredMethod(var8, var12, 0, ve.a((byte) 11, var20));
+                    var18.field_v[var5] = param2.requestDeclaredMethod(var8, var12, 0, ve.resolveTypeDescriptor((byte) 11, var20));
                     var18.field_p[var5] = var21;
                   }
                 } else {
@@ -128,7 +128,7 @@ final class bl {
                   }
                   var18.field_m[var5] = var6_int;
                   var18.field_u[var5] = var9;
-                  var18.field_j[var5] = param2.requestDeclaredField(ma.bitwiseXor(param0, -26462), var15, ve.a((byte) 11, var16));
+                  var18.field_j[var5] = param2.requestDeclaredField(ma.bitwiseXor(param0, -26462), var15, ve.resolveTypeDescriptor((byte) 11, var16));
                 }
               } catch (java.lang.ClassNotFoundException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;

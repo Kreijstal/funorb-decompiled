@@ -589,13 +589,13 @@ final class WhirlpoolHasher {
               }
               if (InteractiveWidget.field_A.a(10277) != ci.field_b) {
                 if (InteractiveWidget.field_A.a(10277) == oj.field_j) {
-                  vh.field_s.a(12423, uj.b((byte) -120));
+                  vh.field_s.rememberLoginMethod(12423, uj.b((byte) -120));
                   if (var9 != 0) {
-                    mj.field_l.a(12423, uj.b((byte) -120));
+                    mj.field_l.rememberLoginMethod(12423, uj.b((byte) -120));
                   }
                 }
               } else {
-                mj.field_l.a(12423, uj.b((byte) -120));
+                mj.field_l.rememberLoginMethod(12423, uj.b((byte) -120));
               }
               FullscreenFocusCanvas.field_a = false;
               if (null != var6) {

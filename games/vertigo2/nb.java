@@ -171,7 +171,7 @@ final class nb extends TextureOperator {
           }
         }
         if (!param0) {
-          tj.field_a = hh.a((byte) -123, 80, var8);
+          tj.field_a = hh.readHuffmanCompressedText((byte) -123, 80, var8);
           ModalDialogHost.field_P = null;
         } else {
           var5 = var8.readUnsignedShort((byte) -11);
@@ -262,7 +262,7 @@ final class nb extends TextureOperator {
               var3 = "[" + SpriteState.field_A + "] ";
             }
             if (param0.field_s == 1) {
-              var3 = "[" + Vertigo2.a(new String[]{param0.field_k}, ie.field_Rb, -117) + "] ";
+              var3 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{param0.field_k}, ie.field_Rb, -117) + "] ";
             }
             if (param0.field_s == 4 &&
               v.field_a != null) {
@@ -278,9 +278,9 @@ final class nb extends TextureOperator {
             if (!param0.field_n) {
               if (param0.field_o == 0 &&
                 param0.field_m == 0) {
-                var3 = Vertigo2.a(new String[]{(String) (var2)}, di.field_B, 70);
+                var3 = Vertigo2.substituteIndexedPlaceholders(new String[]{(String) (var2)}, di.field_B, 70);
               } else {
-                var3 = Vertigo2.a(new String[]{(String) (var2)}, DateInputWidget.field_L, -118);
+                var3 = Vertigo2.substituteIndexedPlaceholders(new String[]{(String) (var2)}, DateInputWidget.field_L, -118);
               }
             }
           }

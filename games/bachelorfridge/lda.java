@@ -87,7 +87,7 @@ final class lda {
             return stackIn_8_0;
           }
           if (BirthDateValidator.a(3, param2)) {
-            stackIn_12_0 = lga.a(true, new String[]{param2}, rt.field_c);
+            stackIn_12_0 = lga.substituteIndexedPlaceholders(true, new String[]{param2}, rt.field_c);
             return stackIn_12_0;
           }
           if (SuperSpeedAnimation.field_v >= 100 &&
@@ -103,7 +103,7 @@ final class lda {
             return stackIn_22_0;
           }
           if (DisableAnimation.a((byte) 5, param2)) {
-            stackIn_25_0 = lga.a(true, new String[]{param2}, bda.field_p);
+            stackIn_25_0 = lga.substituteIndexedPlaceholders(true, new String[]{param2}, bda.field_p);
             return stackIn_25_0;
           }
           var5 = StandardContentDialog.field_fb;

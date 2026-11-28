@@ -95,7 +95,7 @@ final class qb {
         return;
     }
 
-    final static boolean a(char param0, boolean param1) {
+    final static boolean isAsciiDigit(char param0, boolean param1) {
         if (!param1) {
           qb.a(-29);
           if (param0 < 48) {
@@ -123,7 +123,7 @@ final class qb {
           field_f = null;
           return;
         }
-        qb.a('\177', false);
+        qb.isAsciiDigit('\177', false);
         field_a = (int[][]) null;
         field_f = null;
     }

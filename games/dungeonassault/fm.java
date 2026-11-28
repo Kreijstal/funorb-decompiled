@@ -407,7 +407,7 @@ final class fm {
         }
     }
 
-    final String a(String param0, byte param1) {
+    final String substituteNamedPlaceholders(String param0, byte param1) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;

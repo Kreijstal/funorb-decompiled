@@ -32,7 +32,7 @@ final class ej {
         field_c = (byte[][]) null;
     }
 
-    final void a(java.applet.Applet param0, byte param1) {
+    final void rememberLoginMethod(java.applet.Applet param0, byte param1) {
         try {
           int var3_int = 121 / ((-13 - param1) / 47);
           MusicPatchEnvelope.a(-11, 31536000L, param0, this.field_a, "jagex-last-login-method");
@@ -86,7 +86,7 @@ final class ej {
         if (param0 <= 101) {
           field_b = (String) null;
         }
-        return Vertigo2.a(new String[]{Integer.toString(param1), Integer.toString(param2)}, lp.field_z, -116);
+        return Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(param1), Integer.toString(param2)}, lp.field_z, -116);
     }
 
     static {

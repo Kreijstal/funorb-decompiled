@@ -15,7 +15,7 @@ final class IntrusiveNodeHashTable {
     private IntrusiveNode field_c;
     private IntrusiveNode field_j;
 
-    final static Class a(int param0, String param1) throws ClassNotFoundException {
+    final static Class resolveTypeDescriptor(int param0, String param1) throws ClassNotFoundException {
         RuntimeException var2 = null;
         Class stackIn_2_0 = null;
         Class stackIn_5_0 = null;

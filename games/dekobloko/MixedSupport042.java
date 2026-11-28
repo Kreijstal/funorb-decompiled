@@ -9,7 +9,7 @@ final class MixedSupport042 {
     static SceneWidget sceneWidgetState0033;
     static String stringState0184;
 
-    final static boolean computeBoolean0534(char characterArgument1, byte byteArgument2) {
+    final static boolean isAsciiDigit(char characterArgument1, byte byteArgument2) {
         if (byteArgument2 != 23) {
           MixedSupport042.clearStaticReferences(-17);
           if (48 > characterArgument1) {

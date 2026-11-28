@@ -67,7 +67,7 @@ final class jd {
         return (java.awt.Container) ((Object) RichTextLayout.c(-14047));
     }
 
-    final static boolean a(byte param0, char param1) {
+    final static boolean isAsciiLetterOrDigit(byte param0, char param1) {
         boolean stackIn_27_0 = false;
         if (param0 != -16) {
           return false;

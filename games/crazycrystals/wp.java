@@ -34,7 +34,7 @@ final class wp {
           try {
             var3 = "";
             if (param0 != null) {
-              var3 = MatchingFieldValidator.a((byte) -117, param0);
+              var3 = MatchingFieldValidator.formatCompactExceptionTrace((byte) -117, param0);
             }
             if (param1 != null) {
               if (param0 != null) {

@@ -1279,7 +1279,7 @@ final class f {
             !StandardContentDialog.field_ab.equals(param0.getParameter("session"))) {
             var4 = StandardContentDialog.field_ab;
           }
-          stackIn_13_0 = MidiPcmStream.a((String) (var3), param1, -1, (String) (var4), (byte) 72);
+          stackIn_13_0 = MidiPcmStream.rewriteAppletUrlContext((String) (var3), param1, -1, (String) (var4), (byte) 72);
           return stackIn_13_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

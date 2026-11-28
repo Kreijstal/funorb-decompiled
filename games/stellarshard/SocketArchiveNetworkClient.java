@@ -193,10 +193,10 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               GzipDecompressor.field_d = LoginPanel.field_O;
               if (le.field_n.a(160) != hc.field_s) {
                 if (le.field_n.a(160) == MatchingFieldValidator.field_o) {
-                  ak.field_d.a(hf.a((byte) -34), (byte) 73);
+                  ak.field_d.rememberLoginMethod(hf.a((byte) -34), (byte) 73);
                 }
               } else {
-                AgeValidator.field_k.a(hf.a((byte) -8), (byte) 73);
+                AgeValidator.field_k.rememberLoginMethod(hf.a((byte) -8), (byte) 73);
               }
               ta.field_u = false;
               if (var7_ref_String != null) {
@@ -739,10 +739,10 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             var12 = new Sprite(195, 221);
             var6 = var12.field_v / 2;
             var12.bindAsRenderTarget();
-            IndexedSpriteState.field_h.drawCentred(h.a(NetworkArchiveRequest.field_E, 0, new String[]{vd.field_d}), var6, 40, 16777215, -1);
-            fj.field_f.drawCentred(h.a(ch.field_c, 0, new String[]{vd.field_d}), var6, 60, 16777215, -1);
-            IndexedSpriteState.field_h.drawCentred(h.a(vd.field_a, 0, new String[]{vg.field_r}), var6, 110, 16777215, -1);
-            fj.field_f.drawCentred(h.a(NetworkGameClient.field_t, 0, new String[]{vg.field_r}), var6, 130, 16777215, -1);
+            IndexedSpriteState.field_h.drawCentred(h.substituteIndexedPlaceholders(NetworkArchiveRequest.field_E, 0, new String[]{vd.field_d}), var6, 40, 16777215, -1);
+            fj.field_f.drawCentred(h.substituteIndexedPlaceholders(ch.field_c, 0, new String[]{vd.field_d}), var6, 60, 16777215, -1);
+            IndexedSpriteState.field_h.drawCentred(h.substituteIndexedPlaceholders(vd.field_a, 0, new String[]{vg.field_r}), var6, 110, 16777215, -1);
+            fj.field_f.drawCentred(h.substituteIndexedPlaceholders(NetworkGameClient.field_t, 0, new String[]{vg.field_r}), var6, 130, 16777215, -1);
             IndexedSpriteState.field_h.drawCentred(cm.field_b, var6, 180, 16777215, -1);
             fj.field_f.drawCentred(SocketConnector.field_d, var6, 200, 16777215, -1);
             IntrusiveDeque.a(var12, 1, 0, var12.field_y, 3, 0, var12.field_v, true);
@@ -774,7 +774,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             var2Lifetime1 = SoftwareRasterizer.field_i;
             var3Lifetime1 = SoftwareRasterizer.field_b;
             SoftwareRasterizer.saveClip(pk.field_i);
-            var14 = h.a(hj.field_b, 0, new String[]{IterableNodeHashTable.field_a[DebouncedFieldValidator.field_a]});
+            var14 = h.substituteIndexedPlaceholders(hj.field_b, 0, new String[]{IterableNodeHashTable.field_a[DebouncedFieldValidator.field_a]});
             var5 = IndexedSpriteState.field_h.maxLineWidth(var14, ArchiveSourceManager.field_i);
             var6Lifetime1 = IndexedSpriteState.field_h.textHeight(var14, ArchiveSourceManager.field_i, IndexedSpriteState.field_h.field_N + IndexedSpriteState.field_h.field_r);
             var7Lifetime1 = (ArchiveSourceManager.field_i - var5) / 2 + AgeValidator.field_o;
@@ -841,7 +841,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             var3Lifetime2 = SoftwareRasterizer.field_b;
             SoftwareRasterizer.saveClip(pk.field_i);
             var16 = new Sprite(412, 43);
-            var5_ref_String = h.a(ClientException.field_b, 0, new String[]{MouseHandler.field_f});
+            var5_ref_String = h.substituteIndexedPlaceholders(ClientException.field_b, 0, new String[]{MouseHandler.field_f});
             MouseHandler.field_f = null;
             var16.bindAsRenderTarget();
             fj.field_f.drawParagraph(var5_ref_String, 3, 3, -6 + var16.field_v, var16.field_y - 6, 16777215, -1, 0, 1, fj.field_f.field_r + fj.field_f.field_N);

@@ -12,7 +12,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements ButtonL
     static String field_H;
     static Sprite[] field_L;
 
-    final static String a(int param0, PacketBuffer param1, int param2) {
+    final static String readHuffmanCompressedText(int param0, PacketBuffer param1, int param2) {
         int var3_int = 0;
         Exception var3 = null;
         RuntimeException var3_ref = null;
@@ -84,7 +84,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements ButtonL
         try {
           if (param3 != 16777215) {
             var5 = (PacketBuffer) null;
-            NameSuggestionsPanel.a(83, (PacketBuffer) null, -120);
+            NameSuggestionsPanel.readHuffmanCompressedText(83, (PacketBuffer) null, -120);
           }
           if (sk.a(param1, param0, 1, param2)) {
             stackIn_6_0 = MovingBlock.d(-104);
@@ -203,7 +203,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements ButtonL
             this.field_K = new ButtonWidget[1 + var3_int];
             if (param1 != -58) {
               var7 = (PacketBuffer) null;
-              NameSuggestionsPanel.a(59, (PacketBuffer) null, -116);
+              NameSuggestionsPanel.readHuffmanCompressedText(59, (PacketBuffer) null, -116);
             }
             for (var5 = 0; var3_int > var5; var5++) {
               this.field_K[var5] = new ButtonWidget(this.field_D[var5], (WidgetEventListener) (this));

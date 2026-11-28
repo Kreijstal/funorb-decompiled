@@ -6,7 +6,7 @@ final class IntrusiveDeque {
     static ed field_c;
     private IntrusiveNode iterationCursor;
 
-    final static Class a(byte param0, String param1) throws ClassNotFoundException {
+    final static Class resolveTypeDescriptor(byte param0, String param1) throws ClassNotFoundException {
         RuntimeException var2 = null;
         Class stackIn_2_0 = null;
         Class stackIn_5_0 = null;

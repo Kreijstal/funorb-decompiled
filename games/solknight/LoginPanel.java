@@ -46,7 +46,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         }
     }
 
-    final static String a(String param0, String[] param1, int param2) {
+    final static String substituteIndexedPlaceholders(String param0, String[] param1, int param2) {
         StringBuilder discarded$2 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
@@ -83,7 +83,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             var6_int = param0.indexOf("<%", var5);
             if (var6_int >= 0) {
               for (var5 = var6_int + 2; var3_int > var5; var5++) {
-                if (gh.a(param0.charAt(var5), (byte) -124)) {
+                if (gh.isAsciiDigit(param0.charAt(var5), (byte) -124)) {
                   continue;
                 }
                 break;
@@ -116,7 +116,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
               return stackIn_28_0;
             }
             for (var5Lifetime1 = var8Lifetime1 + 2; var3_int > var5Lifetime1; var5Lifetime1++) {
-              if (gh.a(param0.charAt(var5Lifetime1), (byte) -124)) {
+              if (gh.isAsciiDigit(param0.charAt(var5Lifetime1), (byte) -124)) {
                 continue;
               }
               break;
@@ -248,7 +248,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.field_j = this.field_j + (var7.textHeight(this.field_K, -40 + this.field_t, var7.field_F) + 5);
           }
           var8 = hh.field_J;
-          var9 = MouseWheelInput.a((byte) 120, ia.g(116));
+          var9 = MouseWheelInput.readRememberedLoginMethod((byte) 120, ia.g(116));
           if (ArchiveRequest.field_p == var9) {
             var8 = UiWidget.field_y;
           } else {

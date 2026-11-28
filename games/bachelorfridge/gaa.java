@@ -222,7 +222,7 @@ final class gaa extends lg {
         this.field_h.field_v.drawCreature(false, false, 2048, 2048, param0, -28, 256, 230, 150);
         if (this.field_j) {
           wq.a(1, 14, 300, 16777215, this.field_f + 10, 300, 65793, true, qi.field_a, 0, this.field_g + 54);
-          laa.a(284, (byte) -56, 310, 16777215, lga.a(true, new String[]{this.field_h.field_g.field_o.field_h}, he.field_o), 65793);
+          laa.a(284, (byte) -56, 310, 16777215, lga.substituteIndexedPlaceholders(true, new String[]{this.field_h.field_g.field_o.field_h}, he.field_o), 65793);
           EventAnimation.field_r.draw(244, 330);
           laa.a(356, (byte) -111, 298, !this.field_j ? 8421504 : 16777215, OneSpecial.field_s, 65793);
           EventAnimation.field_r.draw(350, 330);

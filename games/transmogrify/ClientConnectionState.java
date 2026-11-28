@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hi {
+final class ClientConnectionState {
     static int[] field_f;
     static rc field_b;
     static int field_g;
@@ -11,12 +11,12 @@ final class hi {
     static int field_a;
     static int[] field_h;
 
-    final static boolean b(int param0) {
+    final static boolean canUseAdaptiveWindowSize(int param0) {
         java.applet.Applet var2;
         boolean stackIn_6_0 = false;
         if (param0 >= -100) {
           var2 = (java.applet.Applet) null;
-          hi.a(-99, 17L, (String) null, (String) null, (java.applet.Applet) null);
+          ClientConnectionState.writeBrowserCookie(-99, 17L, (String) null, (String) null, (java.applet.Applet) null);
         }
         stackIn_6_0 = (null != GameMenuScreen.field_b) && (GameMenuScreen.field_b.canUseAdaptiveSize(67));
         return stackIn_6_0;
@@ -30,10 +30,10 @@ final class hi {
         throw new IllegalStateException();
     }
 
-    final boolean a(int param0) {
+    final boolean allowsGameServiceRequests(int param0) {
         boolean stackIn_8_0 = false;
         if (param0 >= -41) {
-          hi.countSetBits(false, -36);
+          ClientConnectionState.countSetBits(false, -36);
         }
         stackIn_8_0 = (DisplayNameSelectionPanel.field_I == this) || (this == NetworkArchiveRequest.field_w) || (FullscreenStatusDialog.field_Q == this);
         return stackIn_8_0;
@@ -53,7 +53,7 @@ final class hi {
     final static void a(int param0, String param1) {
         try {
           if (param0 != -23883) {
-            hi.resetStaticState(true);
+            ClientConnectionState.resetStaticState(true);
           }
           SoftwareMesh.field_I = param1;
         } catch (RuntimeException runtimeException) {
@@ -61,7 +61,7 @@ final class hi {
         }
     }
 
-    final static void a(int param0, long param1, String param2, String param3, java.applet.Applet param4) {
+    final static void writeBrowserCookie(int param0, long param1, String param2, String param3, java.applet.Applet param4) {
         try {
           RuntimeException stackIn_9_0 = null;
           StringBuilder stackIn_9_1 = null;

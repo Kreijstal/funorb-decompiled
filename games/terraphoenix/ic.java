@@ -10,7 +10,7 @@ final class ic extends DefaultTextWidgetRenderer {
     static String[] field_x;
     private int field_v;
 
-    final static int a(byte param0, int param1) {
+    final static int alignLengthToEightBytes(byte param0, int param1) {
         int var2 = 0;
         int var4 = -126 / ((57 - param0) / 46);
         if (0 != (7 & param1)) {

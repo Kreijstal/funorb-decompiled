@@ -303,10 +303,10 @@ class PacketBuffer extends IntrusiveNode {
               DraggableWidgetContainer.field_H = id.field_b.readUnsignedByte(-89);
               aj.field_c = qc.field_d;
               if (TextLineMetrics.field_c.a(true) == AccountCreationResultPanel.field_Db) {
-                sd.field_e.a(gi.b(12476), param5);
+                sd.field_e.rememberLoginMethod(gi.b(12476), param5);
               } else {
                 if (TextLineMetrics.field_c.a(true) == ja.field_g) {
-                  UiComponent.field_x.a(gi.b(12476), false);
+                  UiComponent.field_x.rememberLoginMethod(gi.b(12476), false);
                 }
               }
               ck.field_b = false;

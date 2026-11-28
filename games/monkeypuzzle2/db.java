@@ -43,7 +43,7 @@ final class db implements WidgetRenderer {
           var1 = AlphaWidgetContainer.field_G;
           if (var1 > 0) {
             if (var1 != 1) {
-              rc.field_i = gg.a(new String[]{Integer.toString(var1)}, IntrusiveDeque.field_d, true);
+              rc.field_i = gg.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, IntrusiveDeque.field_d, true);
             } else {
               rc.field_i = mc.field_i;
             }

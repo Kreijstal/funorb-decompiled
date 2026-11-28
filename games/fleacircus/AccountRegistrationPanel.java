@@ -616,7 +616,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           dupTemp$1 = new mh(10000536);
           this.field_M.field_p = (ComponentLayout) ((Object) dupTemp$1);
           this.field_F.field_p = (ComponentLayout) ((Object) dupTemp$1);
-          var2 = ModalDialog.a(MidiPcmStream.field_v, new String[]{this.getLinkOpenMarkup(11579568), this.getLinkCloseMarkup((byte) 49)}, true);
+          var2 = ModalDialog.substituteIndexedPlaceholders(MidiPcmStream.field_v, new String[]{this.getLinkOpenMarkup(11579568), this.getLinkCloseMarkup((byte) 49)}, true);
           var3 = 20;
           var3 = var3 + this.addLabeledField(-61, 170, ff.field_a, var3, this.field_U);
           var3 = var3 + (this.addLabeledFieldWithValidationMessage(this.field_H, 20, var3, b.field_c, "", (byte) -86, 170) + 5);

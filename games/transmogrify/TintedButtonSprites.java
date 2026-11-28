@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mg {
+final class TintedButtonSprites {
     private IndexedSprite[] field_a;
     static boolean field_d;
     private int field_f;
@@ -16,7 +16,7 @@ final class mg {
         field_e = null;
     }
 
-    final static String a(String param0, boolean param1, String param2, String param3) {
+    final static String replaceSubstring(String param0, boolean param1, String param2, String param3) {
         int var4 = 0;
         int var5 = Transmogrify.field_A ? 1 : 0;
         if (!param1) {
@@ -30,7 +30,7 @@ final class mg {
         return (String) null;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final void drawTintedButton(int param0, int param1, int param2, int param3, int param4, int param5) {
         int[] var7;
         int var8;
         int var9;
@@ -106,20 +106,20 @@ final class mg {
 
     final static int a(int param0, boolean param1, int param2, boolean param3) {
         if (!param3) {
-          mg.a(124, true, 121, true);
+          TintedButtonSprites.a(124, true, 121, true);
           return IntrusiveNode.a(-1);
         }
         return IntrusiveNode.a(-1);
     }
 
-    final int a(boolean param0) {
+    final int getBaseSpriteHeight(boolean param0) {
         if (!param0) {
           return 117;
         }
         return this.field_a[0].field_g;
     }
 
-    mg(IndexedSprite[] param0) {
+    TintedButtonSprites(IndexedSprite[] param0) {
         int var2_int = 0;
         int var3 = 0;
         RuntimeException stackIn_16_0 = null;

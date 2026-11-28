@@ -242,7 +242,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           if (param0 >= -115) {
             field_l = (boolean[]) null;
           }
-          param2 = RichTextWidget.a(param2, '_', "", (byte) 125);
+          param2 = RichTextWidget.replaceCharacter(param2, '_', "", (byte) 125);
           var3 = je.a(param1, 0);
           stackIn_7_0 = (param2.indexOf(param1) != -1) || (-1 != param2.indexOf(var3));
           return stackIn_7_0;
@@ -509,7 +509,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         if (param0 < 75) {
           return false;
         }
-        if (ea.a(param1, -121)) {
+        if (ea.isAsciiLetterOrDigit(param1, -121)) {
           return true;
         }
         if (45 != param1 &&

@@ -77,7 +77,7 @@ final class gb {
         }
     }
 
-    final static String a(Throwable param0, boolean param1) throws IOException {
+    final static String formatCompactExceptionTrace(Throwable param0, boolean param1) throws IOException {
         String var8 = null;
         int var9 = 0;
         int var10 = 0;

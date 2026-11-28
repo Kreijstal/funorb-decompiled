@@ -71,7 +71,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         }
     }
 
-    final static String a(String[] args, String param1, boolean param2) {
+    final static String substituteIndexedPlaceholders(String[] args, String param1, boolean param2) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -411,7 +411,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException var1 = null;
         try {
           if (param0 < 121) {
-            MouseInputHandler.a((String[]) null, (String) null, false);
+            MouseInputHandler.substituteIndexedPlaceholders((String[]) null, (String) null, false);
           }
           field_a = null;
           return;

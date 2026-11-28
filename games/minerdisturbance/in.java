@@ -119,7 +119,7 @@ final class in {
           if (param1 != -1) {
             field_c = (String) null;
           }
-          stackIn_3_0 = kl.a(param0, param0.length, 0, false);
+          stackIn_3_0 = kl.joinTextRange(param0, param0.length, 0, false);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

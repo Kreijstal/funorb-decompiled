@@ -564,7 +564,7 @@ final class di extends ci {
           var5Lifetime1 = th.field_c[11] >> 8;
           var6Lifetime1 = sl.field_a << 4;
           var7Lifetime1 = 0;
-          var8Lifetime1 = GzipInflater.a(106, var6Lifetime1) >> 8;
+          var8Lifetime1 = GzipInflater.sampleFixedPointSine(106, var6Lifetime1) >> 8;
           var9Lifetime1 = rf.a(var6Lifetime1, 255) >> 8;
           if (BufferedSocket.field_k != -1 &&
             rf.field_b != -1) {

@@ -666,7 +666,7 @@ final class GameEntity {
           try {
             var3 = "";
             if (param2 != null) {
-              var3 = IndexedSpriteState.a(1, param2);
+              var3 = IndexedSpriteState.formatCompactExceptionTrace(1, param2);
             }
             if (param1 != null) {
               if (param2 != null) {

@@ -4,11 +4,11 @@
 final class GuestPlayConfirmationForm extends DequeWidgetContainer implements WidgetActivationListener {
     private InteractiveWidget field_z;
     static int field_B;
-    static hi field_y;
+    static ClientConnectionState field_y;
     private InteractiveWidget field_C;
     private InteractiveWidget field_w;
     static MidiPcmStream field_D;
-    static mg field_x;
+    static TintedButtonSprites field_x;
 
     final static void a(int param0, int param1, int param2, int param3, int param4, boolean param5, String param6, int param7, int param8, byte param9) {
         int var10_int = 0;
@@ -16,10 +16,10 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         int var13 = 0;
         try {
           int var12 = -30 % ((33 - param9) / 46);
-          var10_int = -10 + field_x.a(true);
+          var10_int = -10 + field_x.getBaseSpriteHeight(true);
           var11 = !param5 ? param3 : param2;
           var13 = !param5 ? param0 : param8;
-          field_x.a(var13, -5 + param4, 3, 10 + param1, -5 + param7, var11);
+          field_x.drawTintedButton(var13, -5 + param4, 3, 10 + param1, -5 + param7, var11);
           IntrusiveNode.field_d.drawCentred(param6, (param1 >> 1) + param7, (-IntrusiveNode.field_d.field_t - IntrusiveNode.field_d.field_y + var10_int) / 2 + (IntrusiveNode.field_d.field_y + param4), 0, -1);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "jk.E(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ',' + param9 + ')');
@@ -40,10 +40,10 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           } else {
             if (param0 != this.field_w) {
               if (this.field_C == param0) {
-                gg.b(4);
+                StartupResourceLoader.b(4);
               }
             } else {
-              hg.c(param1 - 17);
+              LoginFieldValue.showAccountRegistrationForm(param1 - 17);
             }
           }
           if (param1 != 17) {
@@ -69,7 +69,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_w = new InteractiveWidget(je.field_c, (WidgetEventListener) null);
         this.field_z = new InteractiveWidget(ArchiveIndex.field_a, (WidgetEventListener) null);
         this.field_C = new InteractiveWidget(AlphaWidgetContainer.field_z, (WidgetEventListener) null);
-        qa var1 = new qa();
+        ActionButtonRenderer var1 = new ActionButtonRenderer();
         this.field_w.field_q = (WidgetRenderer) ((Object) var1);
         this.field_z.field_q = (WidgetRenderer) ((Object) var1);
         this.field_C.field_q = (WidgetRenderer) ((Object) var1);
@@ -83,7 +83,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_w.field_m = (WidgetEventListener) (this);
         this.field_w.field_j = uf.field_b;
         this.field_C.field_m = (WidgetEventListener) (this);
-        this.field_C.field_j = pa.field_a;
+        this.field_C.field_j = DialRenderer.field_a;
         this.addChild((UiWidget) (this.field_z), (byte) -81);
         this.addChild((UiWidget) (this.field_w), (byte) -92);
         this.addChild((UiWidget) (this.field_C), (byte) -125);
@@ -360,7 +360,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             }
             if (param4) {
               var10.setColor(java.awt.Color.black);
-              var10.fillRect(0, 0, fk.field_E, ModalDialog.field_x);
+              var10.fillRect(0, 0, SliderWidget.field_E, ModalDialog.field_x);
             }
             if (param0 == null) {
               param0 = new java.awt.Color(140, 17, 17);
@@ -379,11 +379,11 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               var11.setFont(AppletHostLookup.field_a);
               var11.setColor(java.awt.Color.white);
               var11.drawString(param3, (-(6 * param3.length()) + 304) / 2, 22);
-              var10.drawImage(hk.field_c, -152 + fk.field_E / 2, ModalDialog.field_x / 2 - 18, (java.awt.image.ImageObserver) null);
+              var10.drawImage(hk.field_c, -152 + SliderWidget.field_E / 2, ModalDialog.field_x / 2 - 18, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6 = (Exception) (Object) decompiledCaughtException;
-              var7 = -152 + fk.field_E / 2;
+              var7 = -152 + SliderWidget.field_E / 2;
               var8 = -18 + ModalDialog.field_x / 2;
               var10.setColor(param0);
               var10.drawRect(var7, var8, 303, 33);
@@ -398,7 +398,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             if (LetterTile.field_r != null) {
               var10.setFont(AppletHostLookup.field_a);
               var10.setColor(java.awt.Color.white);
-              var10.drawString(LetterTile.field_r, fk.field_E / 2 - LetterTile.field_r.length() * 6 / 2, ModalDialog.field_x / 2 - 26);
+              var10.drawString(LetterTile.field_r, SliderWidget.field_E / 2 - LetterTile.field_r.length() * 6 / 2, ModalDialog.field_x / 2 - 26);
             }
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
@@ -466,7 +466,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     public static void clearStaticReferences(int param0) {
         field_y = null;
         if (param0 != 486302657) {
-          field_x = (mg) null;
+          field_x = (TintedButtonSprites) null;
           field_D = null;
           field_x = null;
           return;
@@ -486,6 +486,6 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
 
     static {
         field_B = 0;
-        field_y = new hi();
+        field_y = new ClientConnectionState();
     }
 }

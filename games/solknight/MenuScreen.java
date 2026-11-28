@@ -874,9 +874,9 @@ final class MenuScreen {
                           var15 = 5000;
                           var13_ref_String = w.field_d;
                           var12_ref_String = kh.field_e;
-                          var14_ref_String = LoginPanel.a(jj.field_I, new String[]{Integer.toString(lk.field_e)}, -63);
+                          var14_ref_String = LoginPanel.substituteIndexedPlaceholders(jj.field_I, new String[]{Integer.toString(lk.field_e)}, -63);
                         } else {
-                          var12_ref_String = LoginPanel.a(he.field_e, new String[]{Integer.toString(kb.field_b + 1)}, -63);
+                          var12_ref_String = LoginPanel.substituteIndexedPlaceholders(he.field_e, new String[]{Integer.toString(kb.field_b + 1)}, -63);
                           var15 = ImageProducerRasterBuffer.field_m * 100 + lk.field_e;
                           var13_ref_String = ud.field_j;
                           var14_ref_String = ai.field_d;
@@ -902,7 +902,7 @@ final class MenuScreen {
                       var12 = -10 + var11Lifetime1Lifetime1 >> 1;
                       var13 = -37 + (480 + (-var10Lifetime1Lifetime1 + var12)) >> 1;
                       WhirlpoolHasher.a(var11Lifetime1Lifetime1, true, 1, 230, 638, var10Lifetime1Lifetime1, var13);
-                      BufferedSocket.field_b.drawParagraph(LoginPanel.a(he.field_e, new String[]{Integer.toString(1 + var8)}, -63), 222, -32 + var13, 194, 82, 16776960, 16777215, 1, 1, BufferedSocket.field_b.field_F + BufferedSocket.field_b.field_s);
+                      BufferedSocket.field_b.drawParagraph(LoginPanel.substituteIndexedPlaceholders(he.field_e, new String[]{Integer.toString(1 + var8)}, -63), 222, -32 + var13, 194, 82, 16776960, 16777215, 1, 1, BufferedSocket.field_b.field_F + BufferedSocket.field_b.field_s);
                       BufferedSocket.field_b.drawCentred(Integer.toString(ImageProducerRasterBuffer.field_m * 100), 112, var13 + 52, 16777215, -1);
                       SocketConnector.field_g.drawParagraph(ValidatedTextField.field_X, 112, var13 + 57, 0, 0, 16777215, -1, 1, 0, SocketConnector.field_g.field_s + SocketConnector.field_g.field_F);
                       BufferedSocket.field_b.drawCentred(Integer.toString(ImageProducerRasterBuffer.field_m * 100 + lk.field_e), 528, 52 + var13, 16777215, -1);
@@ -1039,7 +1039,7 @@ final class MenuScreen {
                     }
                     var3.drawRightAligned(var9 + 1 + ". ", 73, var8, var10, -1);
                     var3.drawString(var12, 73, var8, var10, -1);
-                    var3.drawRightAligned(LoginPanel.a("<%0>%", new String[]{Integer.toString(var11 % 101)}, -63), 380, var8, var10, -1);
+                    var3.drawRightAligned(LoginPanel.substituteIndexedPlaceholders("<%0>%", new String[]{Integer.toString(var11 % 101)}, -63), 380, var8, var10, -1);
                     var2 = "";
                     var3.drawRightAligned(Integer.toString(var11 / 101), 582, var8, var10, -1);
                   }
@@ -1048,7 +1048,7 @@ final class MenuScreen {
                 if (SectorCacheStore.field_b != null &&
                   var7 == -1) {
                   var3.drawString(ArchiveSourceManager.field_g, 73, var8, 16776960, -1);
-                  var3.drawRightAligned(LoginPanel.a("<%0>%", new String[]{Integer.toString(SectorCacheStore.field_b.field_r[0] % 101)}, -63), 380, var8, 16776960, -1);
+                  var3.drawRightAligned(LoginPanel.substituteIndexedPlaceholders("<%0>%", new String[]{Integer.toString(SectorCacheStore.field_b.field_r[0] % 101)}, -63), 380, var8, 16776960, -1);
                   var3.drawRightAligned(Integer.toString(SectorCacheStore.field_b.field_r[0] / 101), 582, var8, 16776960, -1);
                 }
                 if ((var2.length() == 0)) {

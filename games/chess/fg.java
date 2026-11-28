@@ -46,7 +46,7 @@ final class fg {
           try {
             var3 = "";
             if (param0 != null) {
-              var3 = qm.a((byte) -89, param0);
+              var3 = qm.formatCompactExceptionTrace((byte) -89, param0);
             }
             if (param2 != null) {
               if (param0 != null) {

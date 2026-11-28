@@ -44,7 +44,7 @@ final class a {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param2 = ValidatedTextField.a('_', (byte) 75, param2, "");
+          param2 = ValidatedTextField.replaceCharacter('_', (byte) 75, param2, "");
           var4 = 123 % ((param0 - 59) / 55);
           var3 = re.a(param1, 0);
           stackIn_5_0 = (param2.indexOf(param1) != -1) || (param2.indexOf(var3) != -1);

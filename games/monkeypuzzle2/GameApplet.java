@@ -261,7 +261,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                pf.a(true);
+                pf.recordMaximumHeapMegabytes(true);
                 this.a(false);
                 ac.field_a = ub.a((byte) -85, ub.field_b, (java.awt.Component) ((Object) IntHashTable.field_e), GuestPlayConfirmationForm.field_z);
                 this.initializeClient(-17);
@@ -506,7 +506,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    final static java.net.URL a(String param0, java.net.URL param1, String param2, int param3, int param4) {
+    final static java.net.URL rewriteAppletUrlContext(String param0, java.net.URL param1, String param2, int param3, int param4) {
         try {
           StringBuilder discarded$0 = null;
           StringBuilder discarded$1 = null;

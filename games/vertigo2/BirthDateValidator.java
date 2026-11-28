@@ -127,7 +127,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
               return (String) (stackIn_9_0);
             }
           } else {
-            stackIn_6_0 = Vertigo2.a(new String[]{"1890", Integer.toString(-3 + var5)}, ea.field_f, 7);
+            stackIn_6_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{"1890", Integer.toString(-3 + var5)}, ea.field_f, 7);
             return stackIn_6_0;
           }
         } catch (java.lang.NumberFormatException decompiledCaughtParameter0) {

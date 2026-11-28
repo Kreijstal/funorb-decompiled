@@ -7,7 +7,7 @@ final class pp extends IntrusiveNode {
     int[] field_g;
     boolean field_h;
 
-    final static StringBuilder a(char param0, StringBuilder param1, int param2, int param3) {
+    final static StringBuilder resizeBuilderWithPadding(char param0, StringBuilder param1, int param2, int param3) {
         int var5 = 0;
         int var4_int = 0;
         RuntimeException var4 = null;
@@ -27,7 +27,7 @@ final class pp extends IntrusiveNode {
           }
           if (param3 != 5277) {
             var7 = (StringBuilder) null;
-            pp.a('T', (StringBuilder) null, -114, -83);
+            pp.resizeBuilderWithPadding('T', (StringBuilder) null, -114, -83);
           }
           stackIn_7_0 = (StringBuilder) (param1);
           return stackIn_7_0;

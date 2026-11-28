@@ -71,7 +71,7 @@ class ie extends DualLinkNode {
     ie() {
     }
 
-    final static Class a(String param0, int param1) throws ClassNotFoundException {
+    final static Class resolveTypeDescriptor(String param0, int param1) throws ClassNotFoundException {
         RuntimeException var2 = null;
         String var3 = null;
         Class stackIn_3_0 = null;

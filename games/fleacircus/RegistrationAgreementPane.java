@@ -246,7 +246,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.field_F = param0;
           this.field_G = new InteractiveWidget(ee.field_k, (WidgetEventListener) null);
           this.field_G.field_p = (ComponentLayout) ((Object) new ri());
-          var7 = ModalDialog.a(ContentTransitionDialog.field_jb, new String[]{this.getAgreementLinkOpeningTag(-115), this.getAgreementLinkClosingTag(0)}, true);
+          var7 = ModalDialog.substituteIndexedPlaceholders(ContentTransitionDialog.field_jb, new String[]{this.getAgreementLinkOpeningTag(-115), this.getAgreementLinkClosingTag(0)}, true);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(ug.field_e, 0, 0, 0, 0, 16777215, -1, 3, 0, ug.field_e.field_H, -1, 2147483647, true);
           this.field_H = new RichTextWidget(var7, var4);

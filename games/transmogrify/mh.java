@@ -64,7 +64,7 @@ final class mh {
               return stackIn_18_0;
             }
             var6 = var4[var5];
-            var7 = BufferedSocket.a(param1 - 46, var6);
+            var7 = BufferedSocket.validateEmailDomainLabel(param1 - 46, var6);
             if (var7 == null) {
               var5++;
               continue;
@@ -158,8 +158,8 @@ final class mh {
         if (!(ResizableModalDialog.field_L >= 2)) {
           return vj.field_a;
         }
-        if (null != hg.field_a) {
-          if (!hg.field_a.ensureIndexLoaded((byte) -118)) {
+        if (null != LoginFieldValue.field_a) {
+          if (!LoginFieldValue.field_a.ensureIndexLoaded((byte) -118)) {
             return ByteStorage.field_c;
           }
           return SoundPlaybackNode.field_h;
@@ -173,11 +173,11 @@ final class mh {
         if (param0 <= 75) {
           return (String) null;
         }
-        if (!wi.field_e.ensureIndexLoaded((byte) -121)) {
+        if (!CheckboxRenderer.field_e.ensureIndexLoaded((byte) -121)) {
           return ByteStorage.field_a;
         }
-        if (!wi.field_e.tryLoadGroupByName((byte) 120, "commonui")) {
-          return i.field_c + " - " + wi.field_e.getGroupLoadPercentByName(0, "commonui") + "%";
+        if (!CheckboxRenderer.field_e.tryLoadGroupByName((byte) 120, "commonui")) {
+          return i.field_c + " - " + CheckboxRenderer.field_e.getGroupLoadPercentByName(0, "commonui") + "%";
         }
         if (!DelayedPcmStream.field_n.ensureIndexLoaded((byte) -123)) {
           return gk.field_a;

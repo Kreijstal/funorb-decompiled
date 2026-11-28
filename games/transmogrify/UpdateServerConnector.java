@@ -47,7 +47,7 @@ final class UpdateServerConnector {
             if (DiskArchiveRequest.field_A == param0) {
               Bzip2State.field_y = new BufferedSocket((java.net.Socket) (UsernameLoginCredentials.field_j.result), MouseInputHandler.field_a);
               var2 = new PacketBuffer(13);
-              AsyncUrlDownload.writeUpdateHandshakeHeader(116, of.field_c, var2, ArchiveNetworkClient.field_f, tl.field_c);
+              AsyncUrlDownload.writeUpdateHandshakeHeader(116, of.field_c, var2, ArchiveNetworkClient.field_f, IntrusiveDequeIterator.field_c);
               var2.writeByte(param0 + 6387, 15);
               var2.writeInt(-109, ArchiveSourceManager.field_h);
               Bzip2State.field_y.enqueueWrite((byte) 9, var2.payload, 13, 0);
@@ -111,19 +111,19 @@ final class UpdateServerConnector {
         }
         int var2 = 33 / ((-70 - param0) / 55);
         if (null == SecondaryNodeDequeIterator.field_d) {
-          var1 = lb.a(true);
+          var1 = lb.getPrefilledLoginName(true);
           ok.field_a = new LoginPanel(var1, (String) null, true, false, false);
-          ResourceArchive.field_f.showDialog((UiWidget) (l.field_d), (byte) -71);
-          l.field_d.replaceContent(-122, ok.field_a);
-          l.field_d.finishResize(27830);
+          ResourceArchive.field_f.showDialog((UiWidget) (LogoPoseCalculator.field_d), (byte) -71);
+          LogoPoseCalculator.field_d.replaceContent(-122, ok.field_a);
+          LogoPoseCalculator.field_d.finishResize(27830);
           return;
         }
         SecondaryNodeDequeIterator.field_d.closeDialog(77);
-        var1Lifetime1 = lb.a(true);
+        var1Lifetime1 = lb.getPrefilledLoginName(true);
         ok.field_a = new LoginPanel(var1Lifetime1, (String) null, true, false, false);
-        ResourceArchive.field_f.showDialog((UiWidget) (l.field_d), (byte) -71);
-        l.field_d.replaceContent(-122, ok.field_a);
-        l.field_d.finishResize(27830);
+        ResourceArchive.field_f.showDialog((UiWidget) (LogoPoseCalculator.field_d), (byte) -71);
+        LogoPoseCalculator.field_d.replaceContent(-122, ok.field_a);
+        LogoPoseCalculator.field_d.finishResize(27830);
     }
 
     static {

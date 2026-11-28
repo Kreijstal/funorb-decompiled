@@ -28,7 +28,7 @@ final class rl {
         int var9Lifetime1;
         var10 = stellarshard.field_B;
         try {
-          var7_int = UiWidget.a((byte) -12, param5);
+          var7_int = UiWidget.alignLengthToEightBytes((byte) -12, param5);
           if (null == wb.field_a) {
             wb.field_a = new java.security.SecureRandom();
           }

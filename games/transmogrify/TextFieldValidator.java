@@ -84,7 +84,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param0 = hd.a('_', (byte) -81, "", param0);
+          param0 = hd.replaceCharacter('_', (byte) -81, "", param0);
           var3 = DraggableWidgetContainer.b(-1, param0);
           if (param1 < 85) {
             field_i = (int[]) null;
@@ -143,7 +143,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             TextFieldValidator.a(44, 91, 102, (String) null, 8, 17, 66, 2, (PlatformTaskDispatcher) null);
           }
           of.field_c = param1;
-          tl.field_c = param4;
+          IntrusiveDequeIterator.field_c = param4;
           ArchiveSourceManager.field_h = param5;
           ArchiveNetworkClient.field_f = param7;
           GameLoadRequest.field_h = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());

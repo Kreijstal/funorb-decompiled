@@ -35,7 +35,7 @@ public final class Vertigo2 extends GameShell {
           ap.field_d.field_k = new String[50];
           ap.field_d.field_I = 16777215;
           for (var2_int = 0; var2_int < ap.field_d.field_k.length; var2_int++) {
-            ap.field_d.field_k[var2_int] = Vertigo2.a(new String[]{Integer.toString(1 + var2_int)}, ClientException.field_b, 103);
+            ap.field_d.field_k[var2_int] = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + var2_int)}, ClientException.field_b, 103);
           }
           ap.field_d.field_u = true;
           return;
@@ -593,7 +593,7 @@ public final class Vertigo2 extends GameShell {
           FullscreenFocusCanvas.field_d.field_x = 15637810;
           FullscreenFocusCanvas.field_d.field_J = 0;
           for (var2_int = 0; var2_int < FullscreenFocusCanvas.field_d.field_k.length; var2_int++) {
-            FullscreenFocusCanvas.field_d.field_k[var2_int] = Vertigo2.a(new String[]{Integer.toString(var2_int + 1)}, bl.field_o, -121);
+            FullscreenFocusCanvas.field_d.field_k[var2_int] = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(var2_int + 1)}, bl.field_o, -121);
           }
           FullscreenFocusCanvas.field_d.field_u = false;
           return;
@@ -1928,7 +1928,7 @@ public final class Vertigo2 extends GameShell {
         }
     }
 
-    final static String a(String[] args, String param1, int param2) {
+    final static String substituteIndexedPlaceholders(String[] args, String param1, int param2) {
         StringBuilder discarded$2 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
@@ -1967,7 +1967,7 @@ public final class Vertigo2 extends GameShell {
             if (var6_int >= 0) {
               stackIn_6_0 = var6_int + 2;
               for (var5 = stackIn_6_0; var5 < var3_int; var5++) {
-                if (ArchiveProvider.a(false, param1.charAt(var5))) {
+                if (ArchiveProvider.isAsciiDigit(false, param1.charAt(var5))) {
                   continue;
                 }
                 break;
@@ -2001,7 +2001,7 @@ public final class Vertigo2 extends GameShell {
               return stackIn_35_0;
             }
             for (var5Lifetime1 = 2 + var9; var3_int > var5Lifetime1; var5Lifetime1++) {
-              if (ArchiveProvider.a(false, param1.charAt(var5Lifetime1))) {
+              if (ArchiveProvider.isAsciiDigit(false, param1.charAt(var5Lifetime1))) {
                 continue;
               }
               break;

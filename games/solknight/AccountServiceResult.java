@@ -16,7 +16,7 @@ final class AccountServiceResult {
         }
     }
 
-    final static java.net.URL a(String param0, int param1, String param2, int param3, java.net.URL param4) {
+    final static java.net.URL rewriteAppletUrlContext(String param0, int param1, String param2, int param3, java.net.URL param4) {
         try {
           StringBuilder discarded$0 = null;
           StringBuilder discarded$1 = null;
@@ -194,7 +194,7 @@ final class AccountServiceResult {
           return false;
         }
         if (param1 <= -104) {
-          if (PacketBuffer.a(param0, 121)) {
+          if (PacketBuffer.isAsciiLetterOrDigit(param0, 121)) {
             return true;
           }
           if (param0 != 45 &&
@@ -206,7 +206,7 @@ final class AccountServiceResult {
           return true;
         }
         field_e = 70;
-        if (PacketBuffer.a(param0, 121)) {
+        if (PacketBuffer.isAsciiLetterOrDigit(param0, 121)) {
           return true;
         }
         if (param0 == 45) {
@@ -234,7 +234,7 @@ final class AccountServiceResult {
           return;
         }
         java.net.URL var2 = (java.net.URL) null;
-        AccountServiceResult.a((String) null, -62, (String) null, -119, (java.net.URL) null);
+        AccountServiceResult.rewriteAppletUrlContext((String) null, -62, (String) null, -119, (java.net.URL) null);
         field_g = null;
     }
 

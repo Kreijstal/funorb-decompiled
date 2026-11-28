@@ -89,7 +89,7 @@ final class bh {
         int var1 = 103 / ((param0 + 26) / 44);
     }
 
-    final void a(java.applet.Applet param0, byte param1) {
+    final void rememberLoginMethod(java.applet.Applet param0, byte param1) {
         try {
           if (param1 != 73) {
             field_a = (ResourceArchive) null;

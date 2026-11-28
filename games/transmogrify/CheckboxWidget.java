@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bf extends InteractiveWidget {
-    static pe field_C;
+final class CheckboxWidget extends InteractiveWidget {
+    static HuffmanDecoder field_C;
     static int field_B;
 
-    private bf(String param0, WidgetRenderer param1, WidgetEventListener param2) {
+    private CheckboxWidget(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
           this.field_q = IterableNodeHashTable.field_e.field_b;
@@ -20,7 +20,7 @@ final class bf extends InteractiveWidget {
         super.activateFromInput((byte) -126, param1, param2, param3);
     }
 
-    final static LoginCredentials a(String param0, byte param1, boolean param2, String param3) {
+    final static LoginCredentials createLoginCredentials(String param0, byte param1, boolean param2, String param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
@@ -38,13 +38,13 @@ final class bf extends InteractiveWidget {
           var6 = null;
           if (param0.indexOf('@') == -1) {
             var8 = (CharSequence) ((Object) param0);
-            var4_long = uk.encodeBase37AccountName(117, var8);
+            var4_long = ContactListEntry.encodeBase37AccountName(117, var8);
           } else {
             var6 = param0;
           }
           if (param1 < 24) {
             var7 = (String) null;
-            bf.a((String) null, (byte) -101, true, (String) null);
+            CheckboxWidget.createLoginCredentials((String) null, (byte) -101, true, (String) null);
           }
           stackIn_6_0 = ArchiveSourceManager.a((String) (var6), var4_long, param2, param3, 103);
           return stackIn_6_0;
@@ -68,7 +68,7 @@ final class bf extends InteractiveWidget {
         }
     }
 
-    private bf(String param0, WidgetEventListener param1) {
+    private CheckboxWidget(String param0, WidgetEventListener param1) {
         this(param0, IterableNodeHashTable.field_e.field_d, param1);
         try {
           this.field_q = IterableNodeHashTable.field_e.field_b;
@@ -80,11 +80,11 @@ final class bf extends InteractiveWidget {
     public static void clearStaticReferences(byte param0) {
         field_C = null;
         if (param0 != 16) {
-          bf.clearStaticReferences((byte) 39);
+          CheckboxWidget.clearStaticReferences((byte) 39);
         }
     }
 
-    bf(String param0, WidgetEventListener param1, boolean param2) {
+    CheckboxWidget(String param0, WidgetEventListener param1, boolean param2) {
         this(param0, param1);
         try {
           this.field_y = param2 ? true : false;

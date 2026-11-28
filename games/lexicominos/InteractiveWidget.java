@@ -264,7 +264,7 @@ class InteractiveWidget extends UiWidget {
         }
     }
 
-    final static int a(byte param0, int param1) {
+    final static int alignLengthToEightBytes(byte param0, int param1) {
         int var2 = -35 / ((-87 - param0) / 36);
         int var3 = 0;
         if ((param1 & 7) != 0) {

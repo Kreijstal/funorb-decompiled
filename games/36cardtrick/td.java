@@ -87,10 +87,10 @@ final class td {
                     var17 = 0;
                     var13Lifetime1 = var17;
                     while (var17 < var9) {
-                      var12[var17] = t.a(var10[var17], -56);
+                      var12[var17] = t.resolveTypeDescriptor(var10[var17], -56);
                       var17++;
                     }
-                    var18.field_r[var5] = param3.requestDeclaredMethod((byte) 99, t.a(var20, -122), var21, var12);
+                    var18.field_r[var5] = param3.requestDeclaredMethod((byte) 99, t.resolveTypeDescriptor(var20, -122), var21, var12);
                     var18.field_l[var5] = var22;
                   }
                 } else {
@@ -104,7 +104,7 @@ final class td {
                   }
                   var18.field_k[var5] = var6_int;
                   var18.field_m[var5] = var9;
-                  var18.field_p[var5] = param3.requestDeclaredField(t.a(var15, -107), var16, 115);
+                  var18.field_p[var5] = param3.requestDeclaredField(t.resolveTypeDescriptor(var15, -107), var16, 115);
                 }
               } catch (java.lang.ClassNotFoundException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;

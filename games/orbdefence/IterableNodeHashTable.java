@@ -11,7 +11,7 @@ final class IterableNodeHashTable implements Iterable {
     private IntrusiveNode field_f;
     IntrusiveNode[] field_b;
 
-    final static int a(int param0, int param1) {
+    final static int alignLengthToEightBytes(int param0, int param1) {
         int var2 = 0;
         if ((param0 & param1) != 0) {
           var2 = -(param0 & 7) + 8;
@@ -30,7 +30,7 @@ final class IterableNodeHashTable implements Iterable {
           NetworkArchiveRequest.field_t.readUnsignedByte((byte) 90);
           return;
         }
-        IterableNodeHashTable.a(28, 69);
+        IterableNodeHashTable.alignLengthToEightBytes(28, 69);
         NetworkArchiveRequest.field_t.readUnsignedByte((byte) 90);
     }
 

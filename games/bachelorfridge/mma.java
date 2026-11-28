@@ -139,10 +139,10 @@ final class mma {
               rja.field_o = ig.field_m.readUnsignedByte(16711935);
               eia.field_a = Crc32Table.field_a;
               if (uaa.field_f.a((byte) -106) == bs.field_g) {
-                DiskCacheRequest.field_u.a(94, nia.d(-31768));
+                DiskCacheRequest.field_u.rememberLoginMethod(94, nia.d(-31768));
               } else {
                 if (uaa.field_f.a((byte) -106) == DisableAnimation.field_x) {
-                  FlirtAnimation.field_x.a(103, nia.d(-31768));
+                  FlirtAnimation.field_x.rememberLoginMethod(103, nia.d(-31768));
                 }
               }
               DiskCacheRequest.field_x = false;

@@ -13,7 +13,7 @@ final class am {
     final static void b(int param0) {
         if (param0 <= 34) {
           StringBuilder var2 = (StringBuilder) null;
-          am.a((StringBuilder) null, 'ﾍ', -124, false);
+          am.resizeBuilderWithPadding((StringBuilder) null, 'ﾍ', -124, false);
         }
     }
 
@@ -28,7 +28,7 @@ final class am {
         field_b = null;
     }
 
-    final static StringBuilder a(StringBuilder param0, char param1, int param2, boolean param3) {
+    final static StringBuilder resizeBuilderWithPadding(StringBuilder param0, char param1, int param2, boolean param3) {
         int var5 = 0;
         int var4_int = 0;
         RuntimeException var4 = null;

@@ -204,7 +204,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_m = this.field_m + (var7.textHeight(this.field_M, -40 + this.field_x, var7.field_G) + 5);
           }
           var8 = ai.field_i;
-          var9 = gj.a(100, CachedArchiveSource.b((byte) 77));
+          var9 = gj.readRememberedLoginMethod(100, CachedArchiveSource.b((byte) 77));
           if (rd.field_o != var9) {
             if (qi.field_f == var9) {
               var8 = MidiPlayer.field_q;

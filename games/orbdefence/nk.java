@@ -495,7 +495,7 @@ final class nk {
           stackIn_162_1 = var8 % 11;
           if (var20 == 0) {
             if (stackIn_162_0 == stackIn_162_1) {
-              var9_ref_String = CrossfadingMidiPcmStream.a(-415993727, new String[]{var28}, IndexedSpriteState.field_e);
+              var9_ref_String = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{var28}, IndexedSpriteState.field_e);
             }
             TextHotspotBounds.field_t.drawCentredAlpha(Integer.toString(var8 + 1), -4 - var5 + (320 + 79 * var8), 387, 0, -1, 128);
             RegistrationAgreementPane.field_I.drawParagraph(var9_ref_String, -4 - var5 + (320 + 79 * var8) - 39 - 1, 358, 76, 33, 0, 0, 1, 1, 12);
@@ -521,18 +521,18 @@ final class nk {
         RegistrationAgreementPane.field_I.drawRightAligned(Integer.toString(var4), 200, 24, 16777215, -1);
         boolean decompiledSharedTail3 = !(0 < wf.field_c.field_e[0].field_f);
         if (!decompiledSharedTail3) {
-          RegistrationAgreementPane.field_I.drawString(CrossfadingMidiPcmStream.a(-415993727, new String[]{Integer.toString(wf.field_c.field_e[0].field_d)}, ke.field_a), 400, 32, 16777215, -1);
+          RegistrationAgreementPane.field_I.drawString(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(wf.field_c.field_e[0].field_d)}, ke.field_a), 400, 32, 16777215, -1);
           var4 = 32;
           var5 = 526;
           if (ArchiveRequest.field_m == 1) {
             var5 = 465;
             var4 = 48;
           }
-          jd.field_c.drawString(CrossfadingMidiPcmStream.a(-415993727, new String[]{Integer.toString(wf.field_c.field_e[0].field_f)}, rl.field_d), var5, var4, 16777215, -1);
+          jd.field_c.drawString(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(wf.field_c.field_e[0].field_f)}, rl.field_d), var5, var4, 16777215, -1);
           decompiledSharedTail3 = (var20 != 0);
         }
         if (decompiledSharedTail3) {
-          RegistrationAgreementPane.field_I.drawString(CrossfadingMidiPcmStream.a(-415993727, new String[]{Integer.toString(wf.field_c.field_e[0].field_d)}, ke.field_a), 400, 32, 16777215, -1);
+          RegistrationAgreementPane.field_I.drawString(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(wf.field_c.field_e[0].field_d)}, ke.field_a), 400, 32, 16777215, -1);
         }
         var31 = new String[][]{new String[]{MusicPatchPcmStream.field_l, MusicPatchPcmStream.field_l + " I", MusicPatchPcmStream.field_l + " II", MusicPatchPcmStream.field_l + " III", nd.field_f, RegistrationAgreementPane.field_L}, new String[]{am.field_g, am.field_g + " I", am.field_g + " II", am.field_g + " III", p.field_e, kd.field_b}, new String[]{oj.field_o, oj.field_o + " I", oj.field_o + " II", oj.field_o + " III", MatchingFieldValidator.field_o, NetworkArchiveRequest.field_r}, new String[]{fd.field_g, fd.field_g + " I", fd.field_g + " II", fd.field_g + " III", ConfirmedEmailAvailabilityValidator.field_q, ua.field_b}, new String[]{ByteArrayPoolSupport.field_c, ByteArrayPoolSupport.field_c + " I", ByteArrayPoolSupport.field_c + " II", ByteArrayPoolSupport.field_c + " III", MidiPcmStream.field_B, RegistrationAgreementPane.field_E}, new String[]{kg.field_l, kg.field_l + " I", kg.field_l + " II", kg.field_l + " III", de.field_c, ua.field_d}, new String[]{BoundedRandomAccessFile.field_c, BoundedRandomAccessFile.field_c, BoundedRandomAccessFile.field_c + " II", BoundedRandomAccessFile.field_c + " III", MidiPcmStream.field_B, RegistrationAgreementPane.field_E}};
         var5 = this.field_f;
@@ -955,7 +955,7 @@ final class nk {
           }
           var15_ref = null;
           if (var3_int > 0) {
-            var15_ref_String = CrossfadingMidiPcmStream.a(param0 - 415993729, new String[]{Integer.toString(var3_int)}, d.field_h);
+            var15_ref_String = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(param0 - 415993729, new String[]{Integer.toString(var3_int)}, d.field_h);
             if (this.field_a != var14_int) {
               if (TextFieldValidator.field_m == 0) {
                 MouseInputListener.a(IntrusiveNodeHashTable.field_a[47], (byte) -11);
@@ -1013,7 +1013,7 @@ final class nk {
           if (var16 < 0) {
             var16 = 0;
           }
-          var15_ref_String = CrossfadingMidiPcmStream.a(param0 ^ -415993725, new String[]{Integer.toString(var16)}, AgeValidator.field_p);
+          var15_ref_String = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(param0 ^ -415993725, new String[]{Integer.toString(var16)}, AgeValidator.field_p);
           if (TextFieldValidator.field_m == -150 && (wf.field_c.field_x % 11 != 0 &&
             0 < wf.field_c.field_x ||
             wf.field_c.field_x == 0 ||
@@ -1038,7 +1038,7 @@ final class nk {
           if (0 > var15) {
             var15 = 0;
           }
-          var14 = CrossfadingMidiPcmStream.a(param0 - 415993729, new String[]{Integer.toString(var15)}, AgeValidator.field_p);
+          var14 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(param0 - 415993729, new String[]{Integer.toString(var15)}, AgeValidator.field_p);
         }
         var37 = (oj) (wf.field_c.field_b.beginForward((byte) 126));
         while (var37 != null) {
@@ -1055,9 +1055,9 @@ final class nk {
           if (var20 != 0) {
             if (wf.field_c.field_e[0].b(true) >= 9999) {
               var14 = ci.field_m;
-              var14 = CrossfadingMidiPcmStream.a(-415993727, new String[]{Integer.toString(wf.field_c.field_e[0].b(true) / 1000), Integer.toString(wf.field_c.field_e[0].b(true) / 100 % 10)}, AccountRegistrationPanel.field_H);
+              var14 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(wf.field_c.field_e[0].b(true) / 1000), Integer.toString(wf.field_c.field_e[0].b(true) / 100 % 10)}, AccountRegistrationPanel.field_H);
             } else {
-              var14 = CrossfadingMidiPcmStream.a(-415993727, new String[]{Integer.toString(wf.field_c.field_e[0].b(true) / 1000), Integer.toString(wf.field_c.field_e[0].b(true) / 100 % 10)}, AccountRegistrationPanel.field_H);
+              var14 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(wf.field_c.field_e[0].b(true) / 1000), Integer.toString(wf.field_c.field_e[0].b(true) / 100 % 10)}, AccountRegistrationPanel.field_H);
             }
           }
         } else {
@@ -1067,7 +1067,7 @@ final class nk {
             decompiledSharedTail2 = (var20 != 0);
           }
           if (decompiledSharedTail2) {
-            var14 = CrossfadingMidiPcmStream.a(-415993727, new String[]{Integer.toString(wf.field_c.field_e[0].b(true) / 1000), Integer.toString(wf.field_c.field_e[0].b(true) / 100 % 10)}, AccountRegistrationPanel.field_H);
+            var14 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(wf.field_c.field_e[0].b(true) / 1000), Integer.toString(wf.field_c.field_e[0].b(true) / 100 % 10)}, AccountRegistrationPanel.field_H);
           }
         }
         RegistrationAgreementPane.field_I.drawCentred(var14, 362, 30, 0, 0);

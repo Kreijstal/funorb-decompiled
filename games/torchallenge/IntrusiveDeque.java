@@ -148,10 +148,10 @@ final class IntrusiveDeque {
             var12 = new Sprite(195, 221);
             var6 = var12.storedWidth / 2;
             var12.bindAsRenderTarget();
-            ValidationStatusIcon.field_R.drawCentred(ni.a(new String[]{kg.field_db}, 0, gh.field_v), var6, 40, 16777215, -1);
-            StripedProgressWidget.field_G.drawCentred(ni.a(new String[]{kg.field_db}, 0, FrameTimer.field_d), var6, 60, 16777215, -1);
-            ValidationStatusIcon.field_R.drawCentred(ni.a(new String[]{LevelEntity.field_J}, 0, ConfirmedEmailAvailabilityValidator.field_t), var6, 110, 16777215, -1);
-            StripedProgressWidget.field_G.drawCentred(ni.a(new String[]{LevelEntity.field_J}, 0, CachedArchiveSource.field_n), var6, 130, 16777215, -1);
+            ValidationStatusIcon.field_R.drawCentred(ni.substituteIndexedPlaceholders(new String[]{kg.field_db}, 0, gh.field_v), var6, 40, 16777215, -1);
+            StripedProgressWidget.field_G.drawCentred(ni.substituteIndexedPlaceholders(new String[]{kg.field_db}, 0, FrameTimer.field_d), var6, 60, 16777215, -1);
+            ValidationStatusIcon.field_R.drawCentred(ni.substituteIndexedPlaceholders(new String[]{LevelEntity.field_J}, 0, ConfirmedEmailAvailabilityValidator.field_t), var6, 110, 16777215, -1);
+            StripedProgressWidget.field_G.drawCentred(ni.substituteIndexedPlaceholders(new String[]{LevelEntity.field_J}, 0, CachedArchiveSource.field_n), var6, 130, 16777215, -1);
             ValidationStatusIcon.field_R.drawCentred(ub.field_m, var6, 180, 16777215, -1);
             StripedProgressWidget.field_G.drawCentred(IntHashTable.field_b, var6, 200, 16777215, -1);
             GuestPlayConfirmationForm.a(var12.storedWidth, 0, 4, var12.storedHeight, 3, var12, 0, 1);
@@ -183,7 +183,7 @@ final class IntrusiveDeque {
             var2Lifetime1 = SoftwareRasterizer.width;
             var3Lifetime1 = SoftwareRasterizer.height;
             SoftwareRasterizer.saveClip(ck.field_c);
-            var14 = ni.a(new String[]{nk.field_g[CachedArchiveSource.field_A]}, 0, ClientException.field_f);
+            var14 = ni.substituteIndexedPlaceholders(new String[]{nk.field_g[CachedArchiveSource.field_A]}, 0, ClientException.field_f);
             var5 = ValidationStatusIcon.field_R.maxLineWidth(var14, IterableNodeHashTable.field_f);
             var6Lifetime1 = ValidationStatusIcon.field_R.textHeight(var14, IterableNodeHashTable.field_f, ValidationStatusIcon.field_R.field_K + ValidationStatusIcon.field_R.field_x);
             var7Lifetime1 = (IterableNodeHashTable.field_f - var5) / 2 + ModalDialogHost.field_J;
@@ -250,7 +250,7 @@ final class IntrusiveDeque {
             var3Lifetime2 = SoftwareRasterizer.height;
             SoftwareRasterizer.saveClip(ck.field_c);
             var16 = new Sprite(412, 43);
-            var17 = ni.a(new String[]{TextHotspotBounds.field_l}, 0, DualLinkNode.field_n);
+            var17 = ni.substituteIndexedPlaceholders(new String[]{TextHotspotBounds.field_l}, 0, DualLinkNode.field_n);
             TextHotspotBounds.field_l = null;
             var16.bindAsRenderTarget();
             StripedProgressWidget.field_G.drawParagraph(var17, 3, 3, var16.storedWidth - 6, var16.storedHeight - 6, 16777215, -1, 0, 1, StripedProgressWidget.field_G.field_K + StripedProgressWidget.field_G.field_x);

@@ -431,7 +431,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             }
             if (var3_int != 0) {
               if (hj.field_L) {
-                param2 = gg.a(new String[]{param2}, ek.field_c, true);
+                param2 = gg.substituteIndexedPlaceholders(new String[]{param2}, ek.field_c, true);
               }
               if (RegistrationAgreementPane.field_F) {
                 param2 = DropTargetWidgetContainer.field_F;

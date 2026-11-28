@@ -63,7 +63,7 @@ final class kj implements WidgetActionListener {
           var1 = MouseInputHandler.field_b;
           if (var1 > 0) {
             if (var1 != 1) {
-              PcmResampler.field_e = MessageKeys.a(new String[]{Integer.toString(var1)}, -1, ProgressDialog.field_X);
+              PcmResampler.field_e = MessageKeys.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, -1, ProgressDialog.field_X);
             } else {
               PcmResampler.field_e = ol.field_Lb;
             }
@@ -82,7 +82,7 @@ final class kj implements WidgetActionListener {
           var1 = MouseInputHandler.field_b;
           if (var1 > 0) {
             if (var1 != 1) {
-              PcmResampler.field_e = MessageKeys.a(new String[]{Integer.toString(var1)}, -1, ProgressDialog.field_X);
+              PcmResampler.field_e = MessageKeys.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, -1, ProgressDialog.field_X);
             } else {
               PcmResampler.field_e = ol.field_Lb;
             }

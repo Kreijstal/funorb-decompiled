@@ -23,7 +23,7 @@ final class qe extends ScoreModifier {
         super(param0, param1, param2, param3);
     }
 
-    final static String a(byte param0, char param1, String param2, String param3) {
+    final static String replaceCharacter(byte param0, char param1, String param2, String param3) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;

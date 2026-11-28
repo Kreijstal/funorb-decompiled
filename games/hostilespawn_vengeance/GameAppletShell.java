@@ -708,7 +708,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var2.length() > var3) {
-                      stackIn_68_0 = qh.a(var2.charAt(var3), -49);
+                      stackIn_68_0 = qh.isAsciiDigit(var2.charAt(var3), -49);
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -778,7 +778,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                InteractiveWidget.h(1048576);
+                InteractiveWidget.recordMaximumHeapMegabytes(1048576);
                 this.b(-54);
                 o.field_n = rf.a(ByteArrayPoolSupport.field_h, (java.awt.Component) ((Object) field_h), SpriteGeometry.field_s, false);
                 this.initializeGame(-4323);

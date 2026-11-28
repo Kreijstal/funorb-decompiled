@@ -111,7 +111,7 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static String a(byte param0, CharSequence[] param1, int param2, int param3) {
+    final static String joinTextRange(byte param0, CharSequence[] param1, int param2, int param3) {
         int var6_int = 0;
         int var7 = 0;
         StringBuilder discarded$0 = null;
@@ -285,7 +285,7 @@ class EditableTextField extends InteractiveWidget {
         boolean stackIn_7_0 = false;
         if (param0) {
           var2 = (String) null;
-          EditableTextField.a(false, (java.net.URL) null, (String) null, 120, (String) null);
+          EditableTextField.rewriteAppletUrlContext(false, (java.net.URL) null, (String) null, 120, (String) null);
         }
         stackIn_7_0 = (fa.field_c >= 10) && (!DirectByteStorage.field_k) && (!kl.b(50));
         return stackIn_7_0;
@@ -577,7 +577,7 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static java.net.URL a(boolean param0, java.net.URL param1, String param2, int param3, String param4) {
+    final static java.net.URL rewriteAppletUrlContext(boolean param0, java.net.URL param1, String param2, int param3, String param4) {
         try {
           StringBuilder discarded$0 = null;
           StringBuilder discarded$1 = null;

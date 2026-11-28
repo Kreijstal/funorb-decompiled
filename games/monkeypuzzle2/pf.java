@@ -63,7 +63,7 @@ final class pf {
         field_c = null;
     }
 
-    final static void a(boolean param0) {
+    final static void recordMaximumHeapMegabytes(boolean param0) {
         try {
           Throwable decompiledCaughtException = null;
           java.lang.reflect.Method var1 = null;

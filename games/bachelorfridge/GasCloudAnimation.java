@@ -71,7 +71,7 @@ final class GasCloudAnimation extends EventAnimation {
         return jna.a(param2, 1, (byte) 106, param1);
     }
 
-    final static String a(int param0, Throwable param1) throws IOException {
+    final static String formatCompactExceptionTrace(int param0, Throwable param1) throws IOException {
         String var2;
         PrintWriter var4;
         String var5;
@@ -629,12 +629,12 @@ final class GasCloudAnimation extends EventAnimation {
                 var32 = var32 + var40Lifetime1 * rg.field_h;
               }
               if (var13.field_Wb) {
-                var13.field_Tb.field_Z = lga.a(true, new String[]{var33}, MusicPatch.field_o);
+                var13.field_Tb.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{var33}, MusicPatch.field_o);
                 var13.field_Tb.a(rg.field_h, 31407, var13.field_sb - 2 * gba.field_Bb, gba.field_Bb, var32);
                 var32 = var32 + rg.field_h;
               }
               if (var13.field_gc) {
-                var13.field_Ib.field_Z = lga.a(true, new String[]{var33}, wn.field_l);
+                var13.field_Ib.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{var33}, wn.field_l);
                 var13.field_Ib.a(rg.field_h, 31407, var13.field_sb - 2 * gba.field_Bb, gba.field_Bb, var32);
                 var32 = var32 + rg.field_h;
               }

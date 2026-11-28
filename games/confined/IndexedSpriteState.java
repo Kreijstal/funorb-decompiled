@@ -15,12 +15,12 @@ abstract class IndexedSpriteState {
     int field_h;
     static PlatformTaskDispatcher field_k;
 
-    final static boolean a(byte param0, char param1) {
+    final static boolean isAsciiLetterOrDigit(byte param0, char param1) {
         boolean stackIn_28_0 = false;
         boolean stackIn_50_0 = false;
         boolean stackIn_64_0 = false;
         if (param0 != -21) {
-          IndexedSpriteState.a((byte) -32, '\005');
+          IndexedSpriteState.isAsciiLetterOrDigit((byte) -32, '\005');
           if (48 > param1) {
             if (param1 >= 65 &&
               param1 <= 90) {

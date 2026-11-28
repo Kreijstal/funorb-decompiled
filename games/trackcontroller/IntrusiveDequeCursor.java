@@ -62,7 +62,7 @@ final class IntrusiveDequeCursor {
         }
     }
 
-    final static String a(int param0, CharSequence[] param1, byte param2, int param3) {
+    final static String joinTextRange(int param0, CharSequence[] param1, byte param2, int param3) {
         int var6_int = 0;
         int var7 = 0;
         StringBuilder discarded$3 = null;
@@ -151,7 +151,7 @@ final class IntrusiveDequeCursor {
         try {
           if (param0 != -37) {
             var4 = (String) null;
-            IntrusiveDequeCursor.a((java.net.URL) null, 89, (String) null, 12, (String) null);
+            IntrusiveDequeCursor.rewriteAppletUrlContext((java.net.URL) null, 89, (String) null, 12, (String) null);
           }
           if (param1 == null) {
             var3 = this.field_b.field_d.next;
@@ -180,7 +180,7 @@ final class IntrusiveDequeCursor {
         }
     }
 
-    final static java.net.URL a(java.net.URL param0, int param1, String param2, int param3, String param4) {
+    final static java.net.URL rewriteAppletUrlContext(java.net.URL param0, int param1, String param2, int param3, String param4) {
         try {
           StringBuilder discarded$0 = null;
           StringBuilder discarded$1 = null;

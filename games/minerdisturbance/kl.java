@@ -4,7 +4,7 @@
 final class kl {
     static ec field_a;
 
-    final static String a(CharSequence[] param0, int param1, int param2, boolean param3) {
+    final static String joinTextRange(CharSequence[] param0, int param1, int param2, boolean param3) {
         int var6_int = 0;
         int var7 = 0;
         StringBuilder discarded$3 = null;
@@ -82,7 +82,7 @@ final class kl {
         field_a = null;
         if (!param0) {
           CharSequence[] var2 = (CharSequence[]) null;
-          kl.a((CharSequence[]) null, 11, -126, false);
+          kl.joinTextRange((CharSequence[]) null, 11, -126, false);
         }
     }
 

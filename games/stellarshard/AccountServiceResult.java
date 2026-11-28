@@ -11,7 +11,7 @@ final class AccountServiceResult {
     int statusCode;
     static int field_b;
 
-    final static bh a(java.applet.Applet param0, byte param1) {
+    final static bh readRememberedLoginMethod(java.applet.Applet param0, byte param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         bh[] var3 = null;

@@ -207,7 +207,7 @@ final class oe extends DualLinkNode {
             vj.field_a = null;
           }
         } else {
-          vj.field_a = TextFieldValidator.a(80, -111, var8);
+          vj.field_a = TextFieldValidator.readHuffmanCompressedText(80, -111, var8);
           n.field_c = null;
         }
         return new og(param0);

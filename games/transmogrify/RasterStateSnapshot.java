@@ -164,7 +164,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
           SecondaryNodeDeque.field_g = eh.totalScore;
           PasswordFieldPainter.field_t = PasswordFieldPainter.field_t + GuestPlayConfirmationForm.field_B;
           EmailFormatValidator.field_n = EmailFormatValidator.field_n + 1;
-          hg.a(95);
+          LoginFieldValue.advanceTileAnimations(95);
           if (CrossfadingMidiPcmStream.field_u.beginForward((byte) -95) != null) {
             fieldTemp$0 = ModalDialogHost.field_C + 1;
             ModalDialogHost.field_C = ModalDialogHost.field_C + 1;
@@ -173,7 +173,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
               CrossfadingMidiPcmStream.field_u.removeFirst(-94);
             }
           }
-          if (!mg.field_d) {
+          if (!TintedButtonSprites.field_d) {
             ne.a(39);
           }
           if (param0 < 22) {
@@ -182,24 +182,24 @@ final class RasterStateSnapshot extends IntrusiveNode {
           if ((n.submittedWordCount != 0 ||
             !(6 > Bzip2State.field_A)) &&
             (!(n.submittedWordCount >= 2) ||
-            !mg.field_d &&
+            !TintedButtonSprites.field_d &&
             !(n.submittedWordCount >= 10))) {
             wk.field_c = wk.field_c + 1;
           }
           GameSubmissionSupport.field_b = GameSubmissionSupport.field_b + 1;
-          if (!mg.field_d ||
+          if (!TintedButtonSprites.field_d ||
             n.submittedWordCount != 2) {
-            dc.field_a = dc.field_a + 1;
+            WordSubmissionController.field_a = WordSubmissionController.field_a + 1;
           }
           DropTargetWidgetContainer.field_z = DropTargetWidgetContainer.field_z - 1;
           stackIn_23_0 = (!MouseWheelInput.field_b) ? 0 : 1;
           var1_int = stackIn_23_0;
-          if (ub.field_c != null &&
-            !ub.field_c.field_c) {
+          if (StartupLogoCompositor.field_c != null &&
+            !StartupLogoCompositor.field_c.field_c) {
             var1_int = 1;
           }
           if (var1_int == 0) {
-            stackIn_32_0 = (!mg.field_d) ? 1 : 7;
+            stackIn_32_0 = (!TintedButtonSprites.field_d) ? 1 : 7;
             qf.field_d = stackIn_32_0;
             return;
           }
@@ -232,8 +232,8 @@ final class RasterStateSnapshot extends IntrusiveNode {
           }
           if (Bzip2State.field_A < 6) {
             boolean decompiledFrameRemainder1 = true;
-            if (0 <= jl.field_j) {
-              if (-1 + n.submittedWordCount != jl.field_j &&
+            if (0 <= PendingAchievementSubmission.field_j) {
+              if (-1 + n.submittedWordCount != PendingAchievementSubmission.field_j &&
                 !hd.field_a) {
                 if (!(LeaderboardRequest.field_i <= 0)) {
                   LeaderboardRequest.field_i = LeaderboardRequest.field_i - 10;
@@ -244,7 +244,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
                 LeaderboardRequest.field_i = LeaderboardRequest.field_i + 10;
                 if (237 + LeaderboardRequest.field_i >= 480) {
                   hd.field_a = false;
-                  jl.field_j = jl.field_j + 1;
+                  PendingAchievementSubmission.field_j = PendingAchievementSubmission.field_j + 1;
                 }
               }
             }
@@ -301,11 +301,11 @@ final class RasterStateSnapshot extends IntrusiveNode {
                 break;
               }
               if (0 == n.submittedWordCount) {
-                if (dc.field_a < 50) {
+                if (WordSubmissionController.field_a < 50) {
                   var4Lifetime2 = 0;
                 } else {
                   if (var4Lifetime2 != 0) {
-                    dc.field_a = 0;
+                    WordSubmissionController.field_a = 0;
                   }
                 }
               }
@@ -316,7 +316,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
               return;
             }
             if (2 == Bzip2State.field_A) {
-              if (n.submittedWordCount != 10 && (!mg.field_d ||
+              if (n.submittedWordCount != 10 && (!TintedButtonSprites.field_d ||
                 2 != n.submittedWordCount)) {
                 var4Lifetime3 = 1;
                 var16 = SoundPlaybackNode.submissionRack.tiles;
@@ -341,11 +341,11 @@ final class RasterStateSnapshot extends IntrusiveNode {
                   break;
                 }
                 if (n.submittedWordCount == 0) {
-                  if (dc.field_a < 50) {
+                  if (WordSubmissionController.field_a < 50) {
                     var4Lifetime3 = 0;
                   } else {
                     if (var4Lifetime3 != 0) {
-                      dc.field_a = 0;
+                      WordSubmissionController.field_a = 0;
                     }
                   }
                 }
@@ -364,7 +364,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
                 if (13 != ClientExceptionFactory.field_d) {
                   continue;
                 }
-                if (!mg.field_d) {
+                if (!TintedButtonSprites.field_d) {
                   continue;
                 }
                 qf.field_d = 0;
@@ -377,11 +377,11 @@ final class RasterStateSnapshot extends IntrusiveNode {
                 LoginCredentialType.field_c < 407) {
                 var4Lifetime3 = 1;
               }
-              if (1000 <= dc.field_a) {
+              if (1000 <= WordSubmissionController.field_a) {
                 var4Lifetime3 = 1;
               }
               if (var4Lifetime3 != 0) {
-                if (!mg.field_d) {
+                if (!TintedButtonSprites.field_d) {
                   if (!IntrusiveDeque.b((byte) 97)) {
                     stackIn_112_0 = (0 != StrongCacheEntry.field_u) ? 6 : 2;
                     qf.field_d = stackIn_112_0;
@@ -389,7 +389,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
                     qf.field_d = 5;
                   }
                 } else {
-                  mg.field_d = false;
+                  TintedButtonSprites.field_d = false;
                   hd.field_a = true;
                 }
               }
@@ -420,11 +420,11 @@ final class RasterStateSnapshot extends IntrusiveNode {
                   break;
                 }
                 if (n.submittedWordCount == 0) {
-                  if (dc.field_a < 50) {
+                  if (WordSubmissionController.field_a < 50) {
                     var4Lifetime4 = 0;
                   } else {
                     if (var4Lifetime4 != 0) {
-                      dc.field_a = 0;
+                      WordSubmissionController.field_a = 0;
                     }
                   }
                 }
@@ -443,15 +443,15 @@ final class RasterStateSnapshot extends IntrusiveNode {
                 wk.carryoverRack.originY = 190;
                 Bzip2State.field_A = 6;
                 SoundPlaybackNode.submissionRack.originY = 114;
-                if (jl.field_j == 3) {
-                  jl.field_j = jl.field_j + 1;
+                if (PendingAchievementSubmission.field_j == 3) {
+                  PendingAchievementSubmission.field_j = PendingAchievementSubmission.field_j + 1;
                 }
                 SoundPlaybackNode.submissionRack.originX = 34;
               }
             } else {
               wk.carryoverRack.clear(true);
               MusicPatch.newRack.clear(true);
-              if (n.submittedWordCount != 10 && (!mg.field_d ||
+              if (n.submittedWordCount != 10 && (!TintedButtonSprites.field_d ||
                 2 != n.submittedWordCount)) {
                 var18 = SoundPlaybackNode.submissionRack.tiles;
                 for (var5 = 0; var5 < var18.length; var5++) {
@@ -465,7 +465,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
                   }
                 }
                 var31 = new char[8];
-                if (mg.field_d &&
+                if (TintedButtonSprites.field_d &&
                   n.submittedWordCount == 1 &&
                   null != MouseInputHandler.field_c.field_n) {
                   for (var5Lifetime2 = 0; var5Lifetime2 < MouseInputHandler.field_c.field_n.length(); var5Lifetime2++) {
@@ -514,10 +514,10 @@ final class RasterStateSnapshot extends IntrusiveNode {
           scanLoop5: while (true) {
             if (!NamedSpriteLoader.pollKeyEvent(-122)) {
               if (WordDictionary.field_e) {
-                ContentTransitionDialog.field_S.updatePointerSelection(-127, LoginCredentials.a(336, TextLineMetrics.field_b, LoginCredentialType.field_c), LoginCredentials.a(336, PacketBuffer.field_j, bk.field_a));
+                ContentTransitionDialog.field_S.updatePointerSelection(-127, LoginCredentials.a(336, TextLineMetrics.field_b, LoginCredentialType.field_c), LoginCredentials.a(336, PacketBuffer.field_j, SecondaryLinkDeque.field_a));
                 if (ContentTransitionDialog.field_S.isActivationRequested(-9112)) {
                   if (0 == ContentTransitionDialog.field_S.field_d) {
-                    dc.submitWord(-22991, true);
+                    WordSubmissionController.submitWord(-22991, true);
                   }
                   if (ContentTransitionDialog.field_S.field_d == 1) {
                     WordDictionary.field_e = false;
@@ -534,47 +534,47 @@ final class RasterStateSnapshot extends IntrusiveNode {
                 StartupUiAssetGate.field_b = StartupUiAssetGate.field_b - LoginCredentialType.field_c;
                 if (PacketBuffer.field_j >= 264 &&
                   PacketBuffer.field_j < 428 &&
-                  bk.field_a >= 376 &&
-                  bk.field_a < 407) {
-                  dc.submitWord(-22991, true);
+                  SecondaryLinkDeque.field_a >= 376 &&
+                  SecondaryLinkDeque.field_a < 407) {
+                  WordSubmissionController.submitWord(-22991, true);
                   return;
                 }
                 if (134 <= PacketBuffer.field_j &&
                   PacketBuffer.field_j < 242 &&
-                  bk.field_a >= 376 &&
-                  407 > bk.field_a) {
+                  SecondaryLinkDeque.field_a >= 376 &&
+                  407 > SecondaryLinkDeque.field_a) {
                   ByteArrayPoolSupport.a((byte) 85, FullscreenFocusCanvas.field_d[0]);
                   wk.carryoverRack.shuffle(-10874);
                   MusicPatch.newRack.shuffle(-10874);
                   return;
                 }
-                if (bk.field_a >= 114 &&
-                  bk.field_a < 114 + AccountRegistrationPanel.field_K.field_m &&
+                if (SecondaryLinkDeque.field_a >= 114 &&
+                  SecondaryLinkDeque.field_a < 114 + AccountRegistrationPanel.field_K.field_m &&
                   PacketBuffer.field_j >= 34) {
                   var4Lifetime1 = (-34 + PacketBuffer.field_j) / AccountRegistrationPanel.field_K.field_n;
                   if (!(var4Lifetime1 >= SoundPlaybackNode.submissionRack.tiles.length)) {
-                    rk.field_p = -(-(var4Lifetime1 * AccountRegistrationPanel.field_K.field_n) - 34 + PacketBuffer.field_j);
+                    GameScenarioDefinition.field_p = -(-(var4Lifetime1 * AccountRegistrationPanel.field_K.field_n) - 34 + PacketBuffer.field_j);
                     GameSessionSummary.field_d = SoundPlaybackNode.submissionRack.tiles[var4Lifetime1];
-                    ek.field_e = 114 - bk.field_a;
+                    TextLinkRenderer.field_e = 114 - SecondaryLinkDeque.field_a;
                   }
-                } else if (bk.field_a >= 190 &&
-                  bk.field_a < 190 + AccountRegistrationPanel.field_K.field_m &&
+                } else if (SecondaryLinkDeque.field_a >= 190 &&
+                  SecondaryLinkDeque.field_a < 190 + AccountRegistrationPanel.field_K.field_m &&
                   PacketBuffer.field_j >= 34) {
                   var4Lifetime1 = (-34 + PacketBuffer.field_j) / AccountRegistrationPanel.field_K.field_n;
                   if (!(var4Lifetime1 >= wk.carryoverRack.tiles.length)) {
-                    rk.field_p = -(PacketBuffer.field_j - (34 + AccountRegistrationPanel.field_K.field_n * var4Lifetime1));
+                    GameScenarioDefinition.field_p = -(PacketBuffer.field_j - (34 + AccountRegistrationPanel.field_K.field_n * var4Lifetime1));
                     GameSessionSummary.field_d = wk.carryoverRack.tiles[var4Lifetime1];
-                    ek.field_e = -bk.field_a + 190;
+                    TextLinkRenderer.field_e = -SecondaryLinkDeque.field_a + 190;
                   }
                 } else {
-                  if (bk.field_a >= 247 &&
-                    247 + AccountRegistrationPanel.field_K.field_m > bk.field_a &&
+                  if (SecondaryLinkDeque.field_a >= 247 &&
+                    247 + AccountRegistrationPanel.field_K.field_m > SecondaryLinkDeque.field_a &&
                     161 <= PacketBuffer.field_j) {
                     var4Lifetime1 = (-161 + PacketBuffer.field_j) / AccountRegistrationPanel.field_K.field_n;
                     if (var4Lifetime1 < MusicPatch.newRack.tiles.length) {
-                      rk.field_p = -(-(var4Lifetime1 * AccountRegistrationPanel.field_K.field_n) + (PacketBuffer.field_j - 161));
+                      GameScenarioDefinition.field_p = -(-(var4Lifetime1 * AccountRegistrationPanel.field_K.field_n) + (PacketBuffer.field_j - 161));
                       GameSessionSummary.field_d = MusicPatch.newRack.tiles[var4Lifetime1];
-                      ek.field_e = 247 - bk.field_a;
+                      TextLinkRenderer.field_e = 247 - SecondaryLinkDeque.field_a;
                     }
                   }
                 }
@@ -644,14 +644,14 @@ final class RasterStateSnapshot extends IntrusiveNode {
                 WordDictionary.field_e = false;
                 continue;
               }
-              stackIn_216_0 = (mg.field_d) ? 7 : 1;
+              stackIn_216_0 = (TintedButtonSprites.field_d) ? 7 : 1;
               qf.field_d = stackIn_216_0;
               return;
             }
             if (n.submittedWordCount == 10) {
               continue;
             }
-            if (mg.field_d &&
+            if (TintedButtonSprites.field_d &&
               n.submittedWordCount == 2) {
               continue;
             }
@@ -661,7 +661,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
                 continue;
               }
               if (0 == ContentTransitionDialog.field_S.field_d) {
-                dc.submitWord(-22991, false);
+                WordSubmissionController.submitWord(-22991, false);
               }
               if (1 != ContentTransitionDialog.field_S.field_d) {
                 continue;
@@ -670,7 +670,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
               continue;
             }
             if (84 == ClientExceptionFactory.field_d) {
-              dc.submitWord(-22991, false);
+              WordSubmissionController.submitWord(-22991, false);
               continue;
             }
             if (ConfirmedEmailAvailabilityValidator.field_j >= 2 &&
@@ -687,7 +687,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
             }
             if (85 == ClientExceptionFactory.field_d &&
               SoundPlaybackNode.submissionRack.tiles[0] != null) {
-              wh.f((byte) 104);
+              DialWidget.returnLastTileToRack((byte) 104);
               continue;
             }
             if (i.isAcceptedTextInputCharacter(GameSessionSummary.field_n, 160) &&

@@ -109,7 +109,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               LoginPanel.a((byte) 5);
             }
             if (PlatformTaskDispatcher.field_r.startsWith("win") &&
-              AccountServiceResult.a(param0, 0)) {
+              AccountServiceResult.openHttpUrlOnWindows(param0, 0)) {
               return;
             }
             try {
@@ -246,7 +246,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_m = this.field_m + (var7.textHeight(this.field_J, -40 + this.field_w, var7.field_x) + 5);
           }
           var8 = ij.field_b;
-          var9 = SecondaryNodeDeque.a(nb.a(-117), (byte) -87);
+          var9 = SecondaryNodeDeque.readRememberedLoginMethod(nb.a(-117), (byte) -87);
           if (var9 == p.field_d) {
             var8 = rc.field_c;
           } else {

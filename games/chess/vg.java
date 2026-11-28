@@ -123,7 +123,7 @@ final class vg {
               } else {
                 stackIn_40_1 = he.field_Jb;
               }
-              stackIn_39_0.field_db = MatchingFieldValidator.a(stackIn_40_1, new String[]{aa.field_g.field_db}, (byte) -77);
+              stackIn_39_0.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(stackIn_40_1, new String[]{aa.field_g.field_db}, (byte) -77);
               sc.field_d.field_tb = true;
               tn.field_j.field_db = jl.field_b;
               pk.field_g = true;

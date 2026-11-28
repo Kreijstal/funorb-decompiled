@@ -182,10 +182,10 @@ final class wj {
               mh.field_a = od.field_g;
               if (NameSuggestionsPanel.field_K.c(0) != rj.field_a) {
                 if (NameSuggestionsPanel.field_K.c(param1 ^ 29398) == hf.field_s) {
-                  GameShell.field_u.a(dg.a(false), (byte) 117);
+                  GameShell.field_u.rememberLoginMethod(dg.a(false), (byte) 117);
                 }
               } else {
-                RasterBuffer.field_g.a(dg.a(false), (byte) 117);
+                RasterBuffer.field_g.rememberLoginMethod(dg.a(false), (byte) 117);
               }
               RichTextWidget.field_Q = false;
               if (var6 != null) {

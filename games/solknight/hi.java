@@ -71,7 +71,7 @@ final class hi {
           try {
             var3 = "";
             if (param0 != null) {
-              var3 = RichTextWidget.a((byte) 105, param0);
+              var3 = RichTextWidget.formatCompactExceptionTrace((byte) 105, param0);
             }
             if (param1 != null) {
               if (param0 != null) {

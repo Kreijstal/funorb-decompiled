@@ -12,11 +12,11 @@ final class lc {
         field_c = null;
         field_b = null;
         if (param0 >= -10) {
-          lc.b(-1);
+          lc.recordMaximumHeapMegabytes(-1);
         }
     }
 
-    final static void b(int param0) {
+    final static void recordMaximumHeapMegabytes(int param0) {
         try {
           Throwable decompiledCaughtException = null;
           java.lang.reflect.Method var1 = null;

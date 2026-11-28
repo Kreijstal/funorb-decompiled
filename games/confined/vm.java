@@ -248,7 +248,7 @@ final class vm extends HomingProjectile {
             lk.field_b = null;
           }
         } else {
-          NanoFrameTimer.field_j = tb.a(80, var8, param0 - 119);
+          NanoFrameTimer.field_j = tb.readHuffmanCompressedText(80, var8, param0 - 119);
           lk.field_b = null;
         }
         return new oc(param1);

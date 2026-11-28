@@ -21,7 +21,7 @@ final class ClientException extends RuntimeException {
         boolean stackIn_22_2 = false;
         km.i(202);
         if (rp.field_a >= 0) {
-          bf.field_c.field_S = Vertigo2.a(new String[]{Integer.toString(rp.field_a)}, IntrusiveNode.field_b, 126);
+          bf.field_c.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(rp.field_a)}, IntrusiveNode.field_b, 126);
         } else {
           bf.field_c.field_S = null;
         }
@@ -286,14 +286,14 @@ final class ClientException extends RuntimeException {
               } else {
                 if (!var13.field_Yb) {
                   if (var13.field_Ob) {
-                    var13.field_Sb.field_S = Vertigo2.a(new String[]{var21}, StripedProgressWidget.field_N, -114);
+                    var13.field_Sb.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{var21}, StripedProgressWidget.field_N, -114);
                     var13.field_Tb.field_S = ImageProducerRasterBuffer.field_k;
                     var13.field_Lb.field_S = bs.field_ac;
                   } else {
                     var13.field_Tb.field_S = ti.field_a;
                   }
                 } else {
-                  var13.field_Sb.field_S = Vertigo2.a(new String[]{var21}, gk.field_b, 112);
+                  var13.field_Sb.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{var21}, gk.field_b, 112);
                   var13.field_Lb.field_S = mp.field_c;
                 }
               }
@@ -384,7 +384,7 @@ final class ClientException extends RuntimeException {
               if (var13.field_Pb != ao.field_N) {
                 if (var5_int != 0 &&
                   !var13.field_Zb) {
-                  var25Lifetime2 = Vertigo2.a(new String[]{var21}, rp.field_b, 49);
+                  var25Lifetime2 = Vertigo2.substituteIndexedPlaceholders(new String[]{var21}, rp.field_b, 49);
                   var31Lifetime1 = var25Lifetime2;
                   var26 = var31Lifetime1;
                   var25Lifetime2 = var26;
@@ -393,25 +393,25 @@ final class ClientException extends RuntimeException {
                 } else {
                   if (var7 <= var13.field_Mb) {
                     if (var6 > var13.field_Rb) {
-                      var25Lifetime2 = Vertigo2.a(new String[]{var21, Integer.toString(var6)}, ud.field_t, 62);
+                      var25Lifetime2 = Vertigo2.substituteIndexedPlaceholders(new String[]{var21, Integer.toString(var6)}, ud.field_t, 62);
                     } else {
                       if (0 != (~var13.field_Kb & var8)) {
                         var26_int = ib.a(var8 & ~var13.field_Kb, (byte) 79);
-                        var25Lifetime2 = Vertigo2.a(new String[]{var21}, qn.field_o, -22);
+                        var25Lifetime2 = Vertigo2.substituteIndexedPlaceholders(new String[]{var21}, qn.field_o, -22);
                         if (0 < var26_int &&
                           ck.field_H != null &&
                           ck.field_H.length >= var26_int &&
                           null != ck.field_H[var26_int - 1]) {
-                          var25Lifetime2 = Vertigo2.a(new String[]{var21}, ck.field_H[-1 + var26_int][2], 49);
+                          var25Lifetime2 = Vertigo2.substituteIndexedPlaceholders(new String[]{var21}, ck.field_H[-1 + var26_int][2], 49);
                         }
                       }
                     }
                   } else {
                     var26_int = -var13.field_Mb + var7;
                     if (var26_int == 1) {
-                      var25Lifetime2 = Vertigo2.a(new String[]{var21}, jc.field_c, 4);
+                      var25Lifetime2 = Vertigo2.substituteIndexedPlaceholders(new String[]{var21}, jc.field_c, 4);
                     }
-                    var25Lifetime2 = Vertigo2.a(new String[]{var21, Integer.toString(var26_int)}, fa.field_p, -15);
+                    var25Lifetime2 = Vertigo2.substituteIndexedPlaceholders(new String[]{var21, Integer.toString(var26_int)}, fa.field_p, -15);
                   }
                 }
               } else {
@@ -424,7 +424,7 @@ final class ClientException extends RuntimeException {
                     if (1 == var26_int) {
                       var25Lifetime2 = ak.field_c;
                     }
-                    var25Lifetime2 = Vertigo2.a(new String[]{null, Integer.toString(var26_int)}, DelegatingCanvas.field_d, -116);
+                    var25Lifetime2 = Vertigo2.substituteIndexedPlaceholders(new String[]{null, Integer.toString(var26_int)}, DelegatingCanvas.field_d, -116);
                   } else {
                     if (var6 <= var13.field_Rb) {
                       if (0 != (var8 & ~var13.field_Kb)) {
@@ -438,7 +438,7 @@ final class ClientException extends RuntimeException {
                         }
                       }
                     } else {
-                      var25Lifetime2 = Vertigo2.a(new String[]{null, Integer.toString(var6)}, uq.field_c, -126);
+                      var25Lifetime2 = Vertigo2.substituteIndexedPlaceholders(new String[]{null, Integer.toString(var6)}, uq.field_c, -126);
                     }
                   }
                 }
@@ -508,7 +508,7 @@ final class ClientException extends RuntimeException {
                 if (vd.field_d == param1 &&
                   LevelCamera.isLocalPlayerLobbyHost(false)) {
                   if (var27Lifetime1 == 0) {
-                    var25Lifetime2 = var35 + "<br>" + Vertigo2.a(new String[]{(String) (var26)}, mq.field_u, 38);
+                    var25Lifetime2 = var35 + "<br>" + Vertigo2.substituteIndexedPlaceholders(new String[]{(String) (var26)}, mq.field_u, 38);
                   } else {
                     var25Lifetime2 = var35 + "<br>" + lb.field_f + (String) (var26);
                   }
@@ -516,13 +516,13 @@ final class ClientException extends RuntimeException {
                   if (var27Lifetime1 != 0) {
                     var25Lifetime2 = var35 + "<br>" + LabeledWidgetContainer.field_G + (String) (var26);
                   } else {
-                    var25Lifetime2 = var35 + "<br>" + Vertigo2.a(new String[]{(String) (var26)}, in.field_d, -114);
+                    var25Lifetime2 = var35 + "<br>" + Vertigo2.substituteIndexedPlaceholders(new String[]{(String) (var26)}, in.field_d, -114);
                   }
                 }
                 if (vd.field_d == param1 &&
                   !LevelCamera.isLocalPlayerLobbyHost(false)) {
                   var28 = gd.field_j.field_Nb;
-                  var25Lifetime2 = (String) (var25Lifetime2) + "<br>" + Vertigo2.a(new String[]{var28}, DropTargetWidgetContainer.field_J, -119);
+                  var25Lifetime2 = (String) (var25Lifetime2) + "<br>" + Vertigo2.substituteIndexedPlaceholders(new String[]{var28}, DropTargetWidgetContainer.field_J, -119);
                 }
                 NumericDateInputWidget.field_S = (String) (var25Lifetime2);
               }

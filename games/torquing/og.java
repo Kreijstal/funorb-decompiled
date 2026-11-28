@@ -58,7 +58,7 @@ final class og extends IntrusiveNode {
             !jb.field_e.equals(param1.getParameter("session"))) {
             var4 = jb.field_e;
           }
-          stackIn_10_0 = pg.a(-1, (String) (var4), param0, 47, (String) (var3));
+          stackIn_10_0 = pg.rewriteAppletUrlContext(-1, (String) (var4), param0, 47, (String) (var3));
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

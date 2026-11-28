@@ -42,7 +42,7 @@ abstract class wh extends DualLinkNode {
             var1_int = rh.field_a;
             if (var1_int > 0) {
               if (var1_int != 1) {
-                SpriteGeometry.field_u = a.a(5044, hi.field_i, new String[]{Integer.toString(var1_int)});
+                SpriteGeometry.field_u = a.substituteIndexedPlaceholders(5044, hi.field_i, new String[]{Integer.toString(var1_int)});
               }
               if (var1_int == 1 ||
                 var2 != 0) {

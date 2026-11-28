@@ -10,7 +10,7 @@ final class la extends IntrusiveNode {
     static ff field_l;
     static int field_k;
 
-    final static String a(int param0, int param1, int param2, CharSequence[] param3) {
+    final static String joinTextRange(int param0, int param1, int param2, CharSequence[] param3) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         String stackIn_4_0 = null;

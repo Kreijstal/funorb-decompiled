@@ -13,9 +13,9 @@ abstract class ArchiveRequest extends DualLinkNode {
     abstract byte[] getData(boolean param0);
 
     final static int[] a(int param0, int param1, byte param2) {
-        int var3 = oj.a(param1, (byte) 51);
+        int var3 = oj.sampleFixedPointSine(param1, (byte) 51);
         int var4 = jg.a(8191, param1);
-        int var5 = oj.a(param0, (byte) 51);
+        int var5 = oj.sampleFixedPointSine(param0, (byte) 51);
         int var6 = jg.a(8191, param0);
         int var7 = (int)((long)var3 * (long)var5 >> 16);
         int var8 = (int)((long)var6 * (long)var3 >> 16);

@@ -25,7 +25,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           if (param0 >= -103) {
             field_A = (String) null;
           }
-          stackIn_3_0 = wi.a(0, 0, param1.length, param1);
+          stackIn_3_0 = wi.joinTextRange(0, 0, param1.length, param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

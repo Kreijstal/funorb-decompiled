@@ -129,7 +129,7 @@ final class qf extends en {
           return null;
         }
         jh.c();
-        String[] var12 = jn.a(InteractiveWidget.field_H.a(this.field_d, (byte) -48), new int[]{200}, -63, db.field_v);
+        String[] var12 = jn.a(InteractiveWidget.field_H.substituteNamedPlaceholders(this.field_d, (byte) -48), new int[]{200}, -63, db.field_v);
         String[] var2 = var12;
         int var3 = var12.length;
         int var4 = db.field_v.field_E + db.field_v.field_H * var3;
@@ -162,7 +162,7 @@ final class qf extends en {
         String var10 = null;
         int var11 = DungeonAssault.field_K;
         jh.c();
-        String[] var12 = jn.a(InteractiveWidget.field_H.a(this.field_g, (byte) -48), new int[]{param1}, -83, la.field_b);
+        String[] var12 = jn.a(InteractiveWidget.field_H.substituteNamedPlaceholders(this.field_g, (byte) -48), new int[]{param1}, -83, la.field_b);
         String[] var3 = var12;
         int var4 = var12.length;
         int var5 = var4 * la.field_b.field_H + la.field_b.field_E;
@@ -176,7 +176,7 @@ final class qf extends en {
         }
         var7.bindAsRenderTarget();
         if (null != this.field_e) {
-          db.field_v.drawCentred(InteractiveWidget.field_H.a(this.field_e, (byte) -48), param1 >> 1, var6, 16777215, -1);
+          db.field_v.drawCentred(InteractiveWidget.field_H.substituteNamedPlaceholders(this.field_e, (byte) -48), param1 >> 1, var6, 16777215, -1);
           var6 = var6 + la.field_b.field_H * 2;
         }
         String[] var8 = var12;

@@ -423,7 +423,7 @@ final class bl {
           var1 = ContentTransitionDialog.field_sb;
           if (0 < var1) {
             if (var1 != 1) {
-              ub.field_o = StandardContentDialog.a(new String[]{Integer.toString(var1)}, AchievementIconEntry.field_j, 30496);
+              ub.field_o = StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, AchievementIconEntry.field_j, 30496);
             } else {
               ub.field_o = fb.field_g;
             }

@@ -94,7 +94,7 @@ final class ii extends IntrusiveNode {
         }
     }
 
-    final static String a(Throwable param0, int param1) throws IOException {
+    final static String formatCompactExceptionTrace(Throwable param0, int param1) throws IOException {
         String var2;
         PrintWriter var4;
         String var5;

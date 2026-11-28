@@ -35,7 +35,7 @@ final class jf extends en {
           var5 = new RgbSprite(var2, var3);
           var5.bindAsRenderTarget();
           this.field_d.field_c.drawGrayModulated(0, la.field_b.field_H - this.field_d.field_c.field_v >> 1, this.field_d.field_a);
-          la.field_b.drawString(InteractiveWidget.field_H.a(this.field_d.field_b, (byte) -48), 4 + this.field_d.field_c.field_y, la.field_b.field_H, this.field_d.field_a, -1);
+          la.field_b.drawString(InteractiveWidget.field_H.substituteNamedPlaceholders(this.field_d.field_b, (byte) -48), 4 + this.field_d.field_c.field_y, la.field_b.field_H, this.field_d.field_a, -1);
           jh.b();
           return var5;
         }
@@ -48,7 +48,7 @@ final class jf extends en {
         RgbSprite var6 = new RgbSprite(var2Lifetime1, var3Lifetime1);
         var6.bindAsRenderTarget();
         this.field_d.field_c.drawGrayModulated(0, la.field_b.field_H - this.field_d.field_c.field_v >> 1, this.field_d.field_a);
-        la.field_b.drawString(InteractiveWidget.field_H.a(this.field_d.field_b, (byte) -48), 4 + this.field_d.field_c.field_y, la.field_b.field_H, this.field_d.field_a, -1);
+        la.field_b.drawString(InteractiveWidget.field_H.substituteNamedPlaceholders(this.field_d.field_b, (byte) -48), 4 + this.field_d.field_c.field_y, la.field_b.field_H, this.field_d.field_a, -1);
         jh.b();
         return var6;
     }

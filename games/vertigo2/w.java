@@ -301,7 +301,7 @@ final class w extends TextureOperator {
         super(0, true);
     }
 
-    final static StringBuilder a(boolean param0, char param1, int param2, StringBuilder param3) {
+    final static StringBuilder resizeBuilderWithPadding(boolean param0, char param1, int param2, StringBuilder param3) {
         int var5 = 0;
         int var4_int = 0;
         RuntimeException var4 = null;

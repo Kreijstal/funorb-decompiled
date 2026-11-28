@@ -157,7 +157,7 @@ final class vo extends DefaultTextWidgetRenderer {
           var1 = rc.field_b;
           if (0 < var1) {
             if (1 != var1) {
-              SocketArchiveNetworkClient.field_t = Vertigo2.a(new String[]{Integer.toString(var1)}, kn.field_a, param0 - 111);
+              SocketArchiveNetworkClient.field_t = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, kn.field_a, param0 - 111);
             } else {
               SocketArchiveNetworkClient.field_t = FullscreenNoticeType.field_c;
             }

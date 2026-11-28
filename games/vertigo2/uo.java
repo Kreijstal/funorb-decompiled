@@ -487,12 +487,12 @@ final class uo {
                 var31 = var31 + Archive.field_f * var39Lifetime1;
               }
               if (var12.field_Sb) {
-                var12.field_Ib.field_S = Vertigo2.a(new String[]{var32}, g.field_e, 111);
+                var12.field_Ib.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{var32}, g.field_e, 111);
                 var12.field_Ib.a(101, var12.field_Fb - 2 * NetworkArchiveRequest.field_G, Archive.field_f, var31, NetworkArchiveRequest.field_G);
                 var31 = var31 + Archive.field_f;
               }
               if (var12.field_qc) {
-                var12.field_bc.field_S = Vertigo2.a(new String[]{var32}, kg.field_I, 81);
+                var12.field_bc.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{var32}, kg.field_I, 81);
                 var12.field_bc.a(117, -(NetworkArchiveRequest.field_G * 2) + var12.field_Fb, Archive.field_f, var31, NetworkArchiveRequest.field_G);
                 var31 = var31 + Archive.field_f;
               }

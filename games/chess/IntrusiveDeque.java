@@ -43,7 +43,7 @@ final class IntrusiveDeque {
         if (null != i.field_c) {
           var3 = i.field_c;
           String var1 = var3;
-          nj.a((byte) -101, MatchingFieldValidator.a(vh.field_a, new String[]{var3}, (byte) -121));
+          nj.a((byte) -101, MatchingFieldValidator.substituteIndexedPlaceholders(vh.field_a, new String[]{var3}, (byte) -121));
           i.field_c = null;
         }
         if (param0 != -26285) {
@@ -164,7 +164,7 @@ final class IntrusiveDeque {
             }
             if (var4 != 0) {
               if (bc.field_d) {
-                param1 = MatchingFieldValidator.a(AccountServiceResult.field_b, new String[]{param1}, (byte) -92);
+                param1 = MatchingFieldValidator.substituteIndexedPlaceholders(AccountServiceResult.field_b, new String[]{param1}, (byte) -92);
               }
               if (ag.field_e) {
                 param1 = rd.field_a;

@@ -21,7 +21,7 @@ final class la {
           for (var2_int = 0; var2_int < param1.length(); var2_int++) {
             var3 = param1.charAt(var2_int);
             if (!ArchiveNetworkClient.a((char) var3, false) &&
-              !wc.a(48, (char) var3)) {
+              !wc.isAsciiDigit(48, (char) var3)) {
               return true;
             }
           }

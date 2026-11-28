@@ -35,7 +35,7 @@ final class pd {
             }
             if (var3_int != 0) {
               if (ic.field_a) {
-                param0 = fb.a(oh.field_b, param2 ^ -50, new String[]{param0});
+                param0 = fb.substituteIndexedPlaceholders(oh.field_b, param2 ^ -50, new String[]{param0});
               }
               if (FullscreenStatusDialog.field_V) {
                 param0 = jl.field_k;

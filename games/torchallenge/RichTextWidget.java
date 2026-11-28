@@ -70,7 +70,7 @@ class RichTextWidget extends InteractiveWidget {
         super.drawWidget(param0, param1, param2, param3);
         if (param2) {
           String var9 = (String) null;
-          RichTextWidget.a((String) null, '￢', (String) null, (byte) -27);
+          RichTextWidget.replaceCharacter((String) null, '￢', (String) null, (byte) -27);
         }
         if (0 != param3) {
           return;
@@ -171,7 +171,7 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    final static String a(String param0, char param1, String param2, byte param3) {
+    final static String replaceCharacter(String param0, char param1, String param2, byte param3) {
         StringBuilder discarded$3 = null;
         StringBuilder discarded$4 = null;
         StringBuilder discarded$5 = null;

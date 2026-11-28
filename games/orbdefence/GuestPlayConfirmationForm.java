@@ -63,7 +63,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         }
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAsciiDigit(int param0, char param1) {
         if (param0 != -20625) {
           String var3 = (String) null;
           GuestPlayConfirmationForm.showLoginDialogWithIntGuard((String) null, -28, true, true);

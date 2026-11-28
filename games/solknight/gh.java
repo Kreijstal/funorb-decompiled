@@ -105,7 +105,7 @@ final class gh extends DefaultTextWidgetRenderer {
           if (param1 == 9543) {
             return;
           }
-          gh.a('i', (byte) 57);
+          gh.isAsciiDigit('i', (byte) 57);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -148,9 +148,9 @@ final class gh extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAsciiDigit(char param0, byte param1) {
         if (param1 != -124) {
-          gh.a('￾', (byte) -29);
+          gh.isAsciiDigit('￾', (byte) -29);
           if (param0 < 48) {
             return false;
           }

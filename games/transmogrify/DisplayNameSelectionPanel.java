@@ -3,7 +3,7 @@
  */
 final class DisplayNameSelectionPanel extends DequeWidgetContainer implements NameSuggestionListener, WidgetActivationListener {
     private InteractiveWidget field_x;
-    static hi field_I;
+    static ClientConnectionState field_I;
     private InteractiveWidget field_w;
     static String field_H;
     NameSuggestionsPanel field_B;
@@ -31,7 +31,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           }
           var4 = var3.getValidationStatus(27835);
           var5 = -107 / ((param1 - 56) / 50);
-          stackIn_7_0 = (hi.field_b == var4);
+          stackIn_7_0 = (ClientConnectionState.field_b == var4);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -179,12 +179,12 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(MenuSelectionInput.field_i, 0, 0, 0, 0, 16777215, -1, 3, 0, MenuTheme.field_h.field_y, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(bj.field_P, var1, (WidgetEventListener) null);
         this.field_x = new InteractiveWidget(Transmogrify.field_E, (WidgetEventListener) null);
-        this.field_w = new InteractiveWidget(fk.field_D, (WidgetEventListener) null);
+        this.field_w = new InteractiveWidget(SliderWidget.field_D, (WidgetEventListener) null);
         this.field_D.field_j = mf.field_a;
         this.field_D.setFieldValidator(-65, new AccountNameAvailabilityValidator(this.field_D));
         this.field_x.field_t = false;
-        this.field_x.field_q = (WidgetRenderer) ((Object) new qa());
-        this.field_w.field_q = (WidgetRenderer) ((Object) new ek());
+        this.field_x.field_q = (WidgetRenderer) ((Object) new ActionButtonRenderer());
+        this.field_w.field_q = (WidgetRenderer) ((Object) new TextLinkRenderer());
         this.field_D.field_q = (WidgetRenderer) ((Object) new BorderedTextFieldPainter(10000536));
         int var3 = 20;
         int var4 = 4;
@@ -269,7 +269,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         RuntimeException decompiledCaughtException = null;
         try {
           if (param5 > -37) {
-            field_I = (hi) null;
+            field_I = (ClientConnectionState) null;
           }
           var10 = new LabeledWidgetContainer(20, param2, param4 + 120, 25, param0, false, 120, 3, MenuTheme.field_h, 16777215, param3);
           this.addChild((UiWidget) (var10), (byte) -80);
@@ -315,7 +315,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           if (param1 >= -41) {
             field_z = 13;
           }
-          stackIn_3_0 = q.a(param0, false, 85);
+          stackIn_3_0 = q.isValidDisplayName(param0, false, 85);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -334,6 +334,6 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     static {
         field_F = "Orb coins: <%0>";
         field_H = "Language: ";
-        field_I = new hi();
+        field_I = new ClientConnectionState();
     }
 }

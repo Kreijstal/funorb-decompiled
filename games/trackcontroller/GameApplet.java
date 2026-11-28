@@ -503,7 +503,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var2.length() > var3) {
-                      stackIn_64_0 = ConfirmedEmailAvailabilityValidator.a(-123, var2.charAt(var3));
+                      stackIn_64_0 = ConfirmedEmailAvailabilityValidator.isAsciiDigit(-123, var2.charAt(var3));
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -573,7 +573,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                RandomAccessCacheFile.c((byte) 46);
+                RandomAccessCacheFile.recordMaximumHeapMegabytes((byte) 46);
                 this.f(-121);
                 ia.field_b = tf.a(AccountCreationResultPanel.field_pb, true, wf.field_b, (java.awt.Component) ((Object) ki.field_f));
                 this.initialise((byte) 122);

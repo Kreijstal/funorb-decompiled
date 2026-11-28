@@ -30,7 +30,7 @@ final class pc {
         }
     }
 
-    final static String a(Throwable param0, int param1) throws IOException {
+    final static String formatCompactExceptionTrace(Throwable param0, int param1) throws IOException {
         ClientException var14 = null;
         String var25 = null;
         String var20 = null;

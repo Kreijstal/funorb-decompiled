@@ -10,7 +10,7 @@ final class mf extends IntrusiveNode {
     static int field_i;
     static long field_j;
 
-    final static String a(Throwable param0, byte param1) throws IOException {
+    final static String formatCompactExceptionTrace(Throwable param0, byte param1) throws IOException {
         String var2;
         PrintWriter var4;
         String var5;

@@ -43,7 +43,7 @@ abstract class SpriteGeometry extends DualLinkNode {
 
     abstract void drawRotatedAboutNearest(int param0, int param1, int param2, int param3, int param4, int param5);
 
-    final static boolean a(boolean param0, String param1) {
+    final static boolean openHttpUrlOnWindows(boolean param0, String param1) {
         int var3 = 0;
         String var2 = null;
         Exception var2_ref = null;
@@ -142,7 +142,7 @@ abstract class SpriteGeometry extends DualLinkNode {
     final void b(int param0, int param1, int param2, int param3, int param4) {
         if (param0 != 2093920872) {
           String var7 = (String) null;
-          SpriteGeometry.a(false, (String) null);
+          SpriteGeometry.openHttpUrlOnWindows(false, (String) null);
         }
         this.a(-102, param3, param4, param1 << 8, param2 << 5);
     }

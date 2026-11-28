@@ -120,7 +120,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             var10 = this.getUnalignedTextOriginX(239, param3, param0, var9);
             var11 = this.getTextOriginY(param3, -83, param2) + Math.max(0, var8.field_a);
             var12 = this.getTextOriginY(param3, -102, param2) + Math.min(this.getTextAreaHeight(param3, 15065), Math.min(var8.field_f, 1 + var7 < var14.field_b.length ? var13.field_b[1 + var7].field_a : var8.field_f));
-            c.a(param0 - (-param3.field_p - param3.field_l), param3.field_p + param0, (byte) -50, param3.field_h + param2 + param3.field_n, param2 + param3.field_n);
+            c.pushAndIntersectRasterClip(param0 - (-param3.field_p - param3.field_l), param3.field_p + param0, (byte) -50, param3.field_h + param2 + param3.field_n, param2 + param3.field_n);
             IterableNodeHashTable.field_e.drawThemeLine(var10, this.field_n, var12, var11, var10, (byte) 119);
             SingleChildWidgetContainer.c(param4);
           }
@@ -168,7 +168,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var10 = var18.getLineIndexForTextOffset(-1, var8);
             var11 = var18.getLineIndexForTextOffset(-1, var9);
-            c.a(param2 + (param0.field_p + param0.field_l), param0.field_p + param2, (byte) -50, param0.field_h + (param1 + param0.field_n), param1 + param0.field_n);
+            c.pushAndIntersectRasterClip(param2 + (param0.field_p + param0.field_l), param0.field_p + param2, (byte) -50, param0.field_h + (param1 + param0.field_n), param1 + param0.field_n);
             for (var12 = var10; var12 <= var11; var12++) {
               var13 = var17.field_b[var12];
               if (var10 != var12) {
@@ -578,7 +578,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             this.findTextOffsetAtScreenPosition(-60, (byte) -69, -117, 8, -43, (UiWidget) null);
           }
           boolean decompiledFrameRemainder0 = true;
-          c.a(param2.field_l + param1 + param2.field_p, param1 + param2.field_p, (byte) -50, param2.field_h + param0 + param2.field_n, param0 + param2.field_n);
+          c.pushAndIntersectRasterClip(param2.field_l + param1 + param2.field_p, param1 + param2.field_p, (byte) -50, param2.field_h + param0 + param2.field_n, param0 + param2.field_n);
           var9_int = this.getTextAreaWidth(0, param2);
           var10 = this.getTextAreaHeight(param2, 15065);
           if (!this.field_j) {

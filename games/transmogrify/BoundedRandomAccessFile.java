@@ -140,11 +140,11 @@ final class BoundedRandomAccessFile {
         var1 = IntHashTable.field_d;
         if (var1 > 0) {
           if (var1 != 1) {
-            tg.field_c = ij.a(ArchiveNetworkClient.field_d, new String[]{Integer.toString(var1)}, (byte) -78);
+            tg.field_c = SliderRenderer.substituteIndexedPlaceholders(ArchiveNetworkClient.field_d, new String[]{Integer.toString(var1)}, (byte) -78);
           } else {
-            tg.field_c = hg.field_d;
+            tg.field_c = LoginFieldValue.field_d;
           }
-          tg.field_c = wk.a(73, new CharSequence[]{(CharSequence) ((Object) tg.field_c), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) IterableNodeHashTable.field_b)});
+          tg.field_c = wk.joinText(73, new CharSequence[]{(CharSequence) ((Object) tg.field_c), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) IterableNodeHashTable.field_b)});
         }
         SecondaryNodeDequeIterator.field_d.closeDialog(77);
         FullscreenFocusCanvas.b(-86);

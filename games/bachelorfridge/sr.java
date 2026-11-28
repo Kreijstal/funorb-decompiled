@@ -129,7 +129,7 @@ final class sr {
               } else {
                 stackIn_44_3 = ffa.field_h;
               }
-              stackIn_43_0.field_Z = lga.a(stackIn_43_1, stackIn_43_2, stackIn_44_3);
+              stackIn_43_0.field_Z = lga.substituteIndexedPlaceholders(stackIn_43_1, stackIn_43_2, stackIn_44_3);
               cw.field_yb.field_Z = FullscreenNoticeType.field_a;
               ShieldSpecial.field_q = true;
               jj.field_wb.field_u = true;

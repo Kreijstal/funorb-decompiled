@@ -73,9 +73,9 @@ final class DamagePopupAnimation extends AnimationNode {
         int var9 = 0;
         int var10 = 0;
         if (!param2) {
-          var3 = via.a(param0, (byte) 73);
+          var3 = via.sampleFixedPointSine(param0, (byte) 73);
           var4 = ft.a(param0, (byte) -128);
-          var5 = via.a(param1, (byte) 84);
+          var5 = via.sampleFixedPointSine(param1, (byte) 84);
           var6 = ft.a(param1, (byte) -128);
           var7 = (int)((long)var3 * (long)var5 >> 16);
           var8 = (int)((long)var6 * (long)var3 >> 16);
@@ -85,9 +85,9 @@ final class DamagePopupAnimation extends AnimationNode {
         }
         int[] var11 = (int[]) null;
         DamagePopupAnimation.a((byte) -49, (int[]) null);
-        var3 = via.a(param0, (byte) 73);
+        var3 = via.sampleFixedPointSine(param0, (byte) 73);
         var4 = ft.a(param0, (byte) -128);
-        var5 = via.a(param1, (byte) 84);
+        var5 = via.sampleFixedPointSine(param1, (byte) 84);
         var6 = ft.a(param1, (byte) -128);
         var7 = (int)((long)var3 * (long)var5 >> 16);
         var8 = (int)((long)var6 * (long)var3 >> 16);

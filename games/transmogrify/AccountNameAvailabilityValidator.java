@@ -149,7 +149,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             }
           }
           if (this.nameAvailable) {
-            stackIn_16_0 = hi.field_b;
+            stackIn_16_0 = ClientConnectionState.field_b;
           } else {
             stackIn_16_0 = SocketConnector.field_d;
           }
@@ -194,7 +194,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             var4 = param1.nextInt();
           } while (var3_int <= var4);
           if (!param2) {
-            stackIn_13_0 = ic.a(param0, (byte) -70, var4);
+            stackIn_13_0 = ic.positiveRemainder(param0, (byte) -70, var4);
             return stackIn_13_0;
           }
           stackIn_11_0 = -58;

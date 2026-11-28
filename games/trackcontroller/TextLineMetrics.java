@@ -9,7 +9,7 @@ final class TextLineMetrics {
     static int[] field_e;
     int field_f;
 
-    final static int a(int param0, byte param1) {
+    final static int sampleFixedPointSine(int param0, byte param1) {
         int stackIn_5_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_15_0 = 0;
@@ -92,7 +92,7 @@ final class TextLineMetrics {
           field_e = null;
           return;
         }
-        TextLineMetrics.a(92, (byte) -42);
+        TextLineMetrics.sampleFixedPointSine(92, (byte) -42);
         field_a = null;
         field_e = null;
     }

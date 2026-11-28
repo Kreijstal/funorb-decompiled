@@ -142,18 +142,18 @@ abstract class CreatureEvent extends BattleUpdate {
           if (param3.field_Zb && (2 == param3.field_Lb ||
             !(BananarangSpecial.field_r < 2))) {
             var9 = NetworkGameClient.field_u;
-            var10 = lga.a(true, new String[]{param0}, ClamsEvent.field_s);
+            var10 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, ClamsEvent.field_s);
             var9.field_a.a(var10, true, 10);
           }
           NetworkGameClient.field_u.addLobbyInvitationActions(true);
           if (param1) {
             if (hja.field_i != NetworkGameClient.field_u.field_k) {
               var13 = NetworkGameClient.field_u;
-              var14 = lga.a(true, new String[]{param0}, jh.field_k);
+              var14 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, jh.field_k);
               var13.field_a.a(var14, true, 15);
             } else {
               var11 = NetworkGameClient.field_u;
-              var12 = lga.a(true, new String[]{param0}, wl.field_wb);
+              var12 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, wl.field_wb);
               var11.field_a.a(var12, true, 16);
             }
           }

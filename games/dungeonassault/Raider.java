@@ -143,10 +143,10 @@ final class Raider {
                     var17 = 0;
                     var13Lifetime1 = var17;
                     while (var9 > var17) {
-                      var12[var17] = al.a(var10[var17], (byte) -121);
+                      var12[var17] = al.resolveTypeDescriptor(var10[var17], (byte) -121);
                       var17++;
                     }
-                    var18.field_o[var5] = param2.requestDeclaredMethod(var12, al.a(var20, (byte) -121), -1, var21);
+                    var18.field_o[var5] = param2.requestDeclaredMethod(var12, al.resolveTypeDescriptor(var20, (byte) -121), -1, var21);
                     var18.field_k[var5] = var22;
                   }
                 } else {
@@ -158,7 +158,7 @@ final class Raider {
                   }
                   var18.field_n[var5] = var6_int;
                   var18.field_l[var5] = var9;
-                  var18.field_s[var5] = param2.requestDeclaredField(65535, al.a(var15, (byte) -125), var16);
+                  var18.field_s[var5] = param2.requestDeclaredField(65535, al.resolveTypeDescriptor(var15, (byte) -125), var16);
                 }
               } catch (java.lang.ClassNotFoundException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;

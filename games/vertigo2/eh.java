@@ -193,7 +193,7 @@ final class eh {
         return;
     }
 
-    final static Class a(int param0, String param1) throws ClassNotFoundException {
+    final static Class resolveTypeDescriptor(int param0, String param1) throws ClassNotFoundException {
         RuntimeException var2 = null;
         Class stackIn_3_0 = null;
         Class stackIn_7_0 = null;

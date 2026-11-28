@@ -112,7 +112,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
             this.integerState0104 = this.integerState0104 + (5 + bitmapFontLocal19.textHeight(this.stringState0225, this.integerState0107 - 40, bitmapFontLocal19.integerState0518));
           }
           stringLocal20 = MixedSupport125.stringState0548;
-          mixedSupport061Local21 = DiagnosticSupport002.computeMixedSupport0610765(DraggableWidgetContainer.computeApplet1485(25144), -10314);
+          mixedSupport061Local21 = DiagnosticSupport002.readRememberedLoginMethod(DraggableWidgetContainer.computeApplet1485(25144), -10314);
           if (mixedSupport061Local21 != MixedSupport005.mixedSupport061State0001) {
             if (mixedSupport061Local21 == RenderingSupport003.mixedSupport061State0002) {
               stringLocal20 = MixedSupport117.stringState0514;

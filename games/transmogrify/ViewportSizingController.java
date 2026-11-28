@@ -62,7 +62,7 @@ final class ViewportSizingController {
                   }
                 }
               }
-              if (fk.field_E != var2) {
+              if (SliderWidget.field_E != var2) {
                 this.field_r.resizeViewport(var2, var3, -23222);
               } else {
                 if (var3 != ModalDialog.field_x) {
@@ -74,7 +74,7 @@ final class ViewportSizingController {
           }
           if (decompiledFrameRemainder2) {
             if (!(this.field_s > 0.0f)) {
-              if (fk.field_E != var2) {
+              if (SliderWidget.field_E != var2) {
                 this.field_r.resizeViewport(var2, var3, -23222);
               } else {
                 if (var3 != ModalDialog.field_x) {
@@ -89,7 +89,7 @@ final class ViewportSizingController {
               } else {
                 if (var4Lifetime3 < var2) {
                   var2 = var4Lifetime3;
-                  if (fk.field_E != var2) {
+                  if (SliderWidget.field_E != var2) {
                     this.field_r.resizeViewport(var2, var3, -23222);
                   } else {
                     if (var3 != ModalDialog.field_x) {
@@ -100,12 +100,12 @@ final class ViewportSizingController {
                 }
               }
               if (decompiledFrameRemainder1) {
-                if (fk.field_E == var2 &&
+                if (SliderWidget.field_E == var2 &&
                   var3 == ModalDialog.field_x) {
                   if (0 >= this.field_c) {
                     return;
                   }
-                  AlphaWidgetContainer.field_D = (-fk.field_E + this.field_c) / 2;
+                  AlphaWidgetContainer.field_D = (-SliderWidget.field_E + this.field_c) / 2;
                   return;
                 }
                 this.field_r.resizeViewport(var2, var3, -23222);
@@ -113,7 +113,7 @@ final class ViewportSizingController {
             }
           }
           if (0 < this.field_c) {
-            AlphaWidgetContainer.field_D = (-fk.field_E + this.field_c) / 2;
+            AlphaWidgetContainer.field_D = (-SliderWidget.field_E + this.field_c) / 2;
           }
           return;
         }
@@ -136,7 +136,7 @@ final class ViewportSizingController {
           if (var2 < this.field_l) {
             var2 = this.field_l;
             if (!(this.field_s > 0.0f)) {
-              if (fk.field_E != var2) {
+              if (SliderWidget.field_E != var2) {
                 this.field_r.resizeViewport(var2, var3Lifetime1, -23222);
               } else {
                 if (var3Lifetime1 != ModalDialog.field_x) {
@@ -144,7 +144,7 @@ final class ViewportSizingController {
                 }
               }
               if (0 < this.field_c) {
-                AlphaWidgetContainer.field_D = (-fk.field_E + this.field_c) / 2;
+                AlphaWidgetContainer.field_D = (-SliderWidget.field_E + this.field_c) / 2;
               }
               return;
             }
@@ -156,7 +156,7 @@ final class ViewportSizingController {
                 var2 = var4Lifetime1;
               }
             }
-            if (fk.field_E != var2) {
+            if (SliderWidget.field_E != var2) {
               this.field_r.resizeViewport(var2, var3Lifetime1, -23222);
             } else {
               if (var3Lifetime1 != ModalDialog.field_x) {
@@ -164,7 +164,7 @@ final class ViewportSizingController {
               }
             }
             if (0 < this.field_c) {
-              AlphaWidgetContainer.field_D = (-fk.field_E + this.field_c) / 2;
+              AlphaWidgetContainer.field_D = (-SliderWidget.field_E + this.field_c) / 2;
             }
             return;
           }
@@ -177,10 +177,10 @@ final class ViewportSizingController {
           } else {
             if (var4Lifetime2 < var2) {
               var2 = var4Lifetime2;
-              if (fk.field_E != var2) {
+              if (SliderWidget.field_E != var2) {
                 this.field_r.resizeViewport(var2, var3Lifetime1, -23222);
                 if (0 < this.field_c) {
-                  AlphaWidgetContainer.field_D = (-fk.field_E + this.field_c) / 2;
+                  AlphaWidgetContainer.field_D = (-SliderWidget.field_E + this.field_c) / 2;
                 }
                 return;
               }
@@ -192,7 +192,7 @@ final class ViewportSizingController {
           }
         }
         if (decompiledFrameRemainder0) {
-          if (fk.field_E != var2) {
+          if (SliderWidget.field_E != var2) {
             this.field_r.resizeViewport(var2, var3Lifetime1, -23222);
           } else {
             if (var3Lifetime1 != ModalDialog.field_x) {
@@ -203,7 +203,7 @@ final class ViewportSizingController {
         if (0 >= this.field_c) {
           return;
         }
-        AlphaWidgetContainer.field_D = (-fk.field_E + this.field_c) / 2;
+        AlphaWidgetContainer.field_D = (-SliderWidget.field_E + this.field_c) / 2;
         return;
     }
 
@@ -222,7 +222,7 @@ final class ViewportSizingController {
         if (param0 < 47) {
           return true;
         }
-        if (this.field_h > qa.field_p) {
+        if (this.field_h > ActionButtonRenderer.field_p) {
           return false;
         }
         if (UsernameLoginCredentials.field_o > 0) {
@@ -234,11 +234,11 @@ final class ViewportSizingController {
     final FullscreenFocusCanvas enterFullscreen(byte param0) {
         FullscreenFocusCanvas var2 = null;
         FullscreenFocusCanvas var2Lifetime1;
-        this.field_p = fk.field_E;
+        this.field_p = SliderWidget.field_E;
         this.field_e = ModalDialog.field_x;
         this.field_r.resizeViewport(this.field_a, this.field_o, -23222);
         if (param0 == -18) {
-          mg.field_c = false;
+          TintedButtonSprites.field_c = false;
           var2 = ql.a(0, 0, lk.field_b, 0, this.field_a, this.field_o);
           if (var2 == null) {
             this.restoreWindowedSize((byte) -125);
@@ -246,7 +246,7 @@ final class ViewportSizingController {
           return var2;
         }
         this.applyAdaptiveSize((byte) -73);
-        mg.field_c = false;
+        TintedButtonSprites.field_c = false;
         var2Lifetime1 = ql.a(0, 0, lk.field_b, 0, this.field_a, this.field_o);
         if (var2Lifetime1 == null) {
           this.restoreWindowedSize((byte) -125);
@@ -257,7 +257,7 @@ final class ViewportSizingController {
     final void updateViewport(int param0) {
         int fieldTemp$1 = 0;
         int fieldTemp$0 = 0;
-        if (ub.field_c != null) {
+        if (StartupLogoCompositor.field_c != null) {
           return;
         }
         if (param0 >= UsernameLoginCredentials.field_o) {
@@ -269,7 +269,7 @@ final class ViewportSizingController {
               return;
             }
             this.field_m = this.field_b;
-            if (qa.field_p < this.field_h) {
+            if (ActionButtonRenderer.field_p < this.field_h) {
               this.field_g = false;
             } else {
               this.applyAdaptiveSize((byte) 107);
@@ -284,7 +284,7 @@ final class ViewportSizingController {
               return;
             }
             this.field_m = this.field_b;
-            if (qa.field_p < this.field_h) {
+            if (ActionButtonRenderer.field_p < this.field_h) {
               this.field_g = false;
             } else {
               this.applyAdaptiveSize((byte) 107);
@@ -292,14 +292,14 @@ final class ViewportSizingController {
             return;
           }
         }
-        if (this.field_c > fk.field_E) {
-          AlphaWidgetContainer.field_D = (-fk.field_E + this.field_c) / 2;
+        if (this.field_c > SliderWidget.field_E) {
+          AlphaWidgetContainer.field_D = (-SliderWidget.field_E + this.field_c) / 2;
         } else {
           if (this.field_c > 0) {
             AlphaWidgetContainer.field_D = 0;
           }
         }
-        if (this.field_d == fk.field_E &&
+        if (this.field_d == SliderWidget.field_E &&
           ModalDialog.field_x == this.field_f) {
           return;
         }
@@ -323,7 +323,7 @@ final class ViewportSizingController {
           RuntimeException var4_ref = null;
           try {
             if (PlatformTaskDispatcher.field_k.startsWith("win") &&
-              DebouncedFieldValidator.a(param3, param0 + 2117267372)) {
+              DebouncedFieldValidator.openHttpUrlOnWindows(param3, param0 + 2117267372)) {
               return;
             }
             try {

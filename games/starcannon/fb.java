@@ -194,7 +194,7 @@ final class fb {
         }
     }
 
-    final static String a(String param0, int param1, String[] param2) {
+    final static String substituteIndexedPlaceholders(String param0, int param1, String[] param2) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -228,7 +228,7 @@ final class fb {
             var7_int = param0.indexOf("<%", var6);
             if (0 <= var7_int) {
               for (var6 = var7_int + 2; var3_int > var6; var6++) {
-                if (wc.a(48, param0.charAt(var6))) {
+                if (wc.isAsciiDigit(48, param0.charAt(var6))) {
                   continue;
                 }
                 break;
@@ -261,7 +261,7 @@ final class fb {
               return stackIn_23_0;
             }
             for (var6Lifetime1 = var9Lifetime1 + 2; var6Lifetime1 < var3_int; var6Lifetime1++) {
-              if (wc.a(48, param0.charAt(var6Lifetime1))) {
+              if (wc.isAsciiDigit(48, param0.charAt(var6Lifetime1))) {
                 continue;
               }
               break;

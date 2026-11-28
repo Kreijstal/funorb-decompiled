@@ -97,7 +97,7 @@ class IntrusiveNode {
         }
     }
 
-    final static boolean b(boolean param0, String param1) {
+    final static boolean openHttpUrlOnWindows(boolean param0, String param1) {
         String var2 = null;
         Exception var2_ref = null;
         RuntimeException var2_ref2 = null;

@@ -96,10 +96,10 @@ final class ValidationStatusWidget extends RichTextWidget {
             var12 = new Sprite(195, 221);
             var6 = var12.field_r / 2;
             var12.bindAsRenderTarget();
-            Archive.field_i.drawCentred(MessageKeys.a(new String[]{df.field_L}, param0 - 28419, ModalDialogHost.field_J), var6, 40, 16777215, -1);
-            ja.field_m.drawCentred(MessageKeys.a(new String[]{df.field_L}, -1, ga.field_a), var6, 60, 16777215, -1);
-            Archive.field_i.drawCentred(MessageKeys.a(new String[]{EmailFormatValidator.field_o}, -1, ArchiveProvider.field_b), var6, 110, 16777215, -1);
-            ja.field_m.drawCentred(MessageKeys.a(new String[]{EmailFormatValidator.field_o}, param0 - 28419, bd.field_j), var6, 130, 16777215, -1);
+            Archive.field_i.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{df.field_L}, param0 - 28419, ModalDialogHost.field_J), var6, 40, 16777215, -1);
+            ja.field_m.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{df.field_L}, -1, ga.field_a), var6, 60, 16777215, -1);
+            Archive.field_i.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{EmailFormatValidator.field_o}, -1, ArchiveProvider.field_b), var6, 110, 16777215, -1);
+            ja.field_m.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{EmailFormatValidator.field_o}, param0 - 28419, bd.field_j), var6, 130, 16777215, -1);
             Archive.field_i.drawCentred(sl.field_c, var6, 180, 16777215, -1);
             ja.field_m.drawCentred(DirectByteStorage.field_k, var6, 200, 16777215, -1);
             wa.a(var12, 0, var12.field_t, param0 - 28307, 1, 0, 3, var12.field_r);
@@ -131,7 +131,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var2Lifetime1 = SoftwareRasterizer.field_k;
             var3Lifetime1 = SoftwareRasterizer.field_j;
             SoftwareRasterizer.saveClip(rb.field_a);
-            var14 = MessageKeys.a(new String[]{oe.field_b[EditableTextField.field_S]}, -1, bj.field_b);
+            var14 = MessageKeys.substituteIndexedPlaceholders(new String[]{oe.field_b[EditableTextField.field_S]}, -1, bj.field_b);
             var5 = Archive.field_i.maxLineWidth(var14, nl.field_a);
             var6Lifetime1 = Archive.field_i.textHeight(var14, nl.field_a, Archive.field_i.field_s + Archive.field_i.field_p);
             var7Lifetime1 = lm.field_b + (nl.field_a - var5) / 2;
@@ -198,7 +198,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var3Lifetime2 = SoftwareRasterizer.field_j;
             SoftwareRasterizer.saveClip(rb.field_a);
             var16 = new Sprite(412, 43);
-            var5_ref_String = MessageKeys.a(new String[]{jh.field_p}, param0 - 28419, AccountNameAvailabilityValidator.field_p);
+            var5_ref_String = MessageKeys.substituteIndexedPlaceholders(new String[]{jh.field_p}, param0 - 28419, AccountNameAvailabilityValidator.field_p);
             jh.field_p = null;
             var16.bindAsRenderTarget();
             ja.field_m.drawParagraph(var5_ref_String, 3, 3, -6 + var16.field_r, -6 + var16.field_t, 16777215, -1, 0, 1, ja.field_m.field_s + ja.field_m.field_p);

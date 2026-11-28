@@ -20,7 +20,7 @@ final class tb {
           if (param0 <= 62) {
             field_f = (tk) null;
           }
-          stackIn_3_0 = CachedArchiveSource.a(param1, -2, 0, param1.length);
+          stackIn_3_0 = CachedArchiveSource.joinTextRange(param1, -2, 0, param1.length);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -101,7 +101,7 @@ final class tb {
           }
           return;
         }
-        SoundCache.field_h.field_db = MatchingFieldValidator.a(hh.field_m, new String[]{Integer.toString(ModalDialogHost.field_W)}, (byte) -108);
+        SoundCache.field_h.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(hh.field_m, new String[]{Integer.toString(ModalDialogHost.field_W)}, (byte) -108);
         stackIn_46_0 = ByteArrayPoolSupport.field_d;
         stackIn_47_1 = (param2) && (!param1) && (!ModalDialogHost.field_V) && (pd.field_Rb == null) && (ib.field_d == null);
         ((ci) (Object) stackIn_46_0).a(stackIn_47_1, (byte) 88);

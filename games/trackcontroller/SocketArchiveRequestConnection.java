@@ -181,10 +181,10 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               SoundCache.field_a = ka.field_b;
               if (AccountNameAvailabilityValidator.field_o.a(false) != NameSuggestionsPanel.field_M) {
                 if (AccountNameAvailabilityValidator.field_o.a(false) == ji.field_a) {
-                  qi.field_f.a(CachedArchiveSource.b((byte) 77), -4);
+                  qi.field_f.rememberLoginMethod(CachedArchiveSource.b((byte) 77), -4);
                 }
               } else {
-                rd.field_o.a(CachedArchiveSource.b((byte) 77), -4);
+                rd.field_o.rememberLoginMethod(CachedArchiveSource.b((byte) 77), -4);
               }
               kg.field_f = false;
               if (var6 != null) {

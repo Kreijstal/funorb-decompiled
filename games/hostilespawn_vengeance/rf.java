@@ -106,7 +106,7 @@ final class rf implements WidgetRenderer {
           SoftwareRasterizer.drawRectangleShadow(var8, var9, this.field_a, this.field_k, 5592405);
           SoftwareRasterizer.fillRectangle(var8, var9, this.field_a, this.field_k, var7);
           if (param2 != 15430) {
-            rf.a(true, '\0');
+            rf.isAsciiLetterOrDigit(true, '\0');
           }
           if (var11.field_A) {
             SoftwareRasterizer.drawLine(var8, var9, this.field_a + var8, this.field_k + var9, 1);
@@ -172,7 +172,7 @@ final class rf implements WidgetRenderer {
         field_q = null;
     }
 
-    final static boolean a(boolean param0, char param1) {
+    final static boolean isAsciiLetterOrDigit(boolean param0, char param1) {
         boolean stackIn_27_0 = false;
         if (!param0) {
           return true;

@@ -47,7 +47,7 @@ final class NetworkSupport002 {
           Throwable caughtExceptionLocal8 = null;
           try {
             if (PlatformService.stringState0171.startsWith("win") &&
-              MixedSupport036.computeBoolean0504((byte) -19, stringArgument2)) {
+              MixedSupport036.openHttpUrlOnWindows((byte) -19, stringArgument2)) {
               return;
             }
             try {

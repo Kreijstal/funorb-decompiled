@@ -5,7 +5,7 @@ class ah extends qf {
     static ce field_b;
     static dq field_c;
 
-    final static int a(byte param0, int param1) {
+    final static int sampleFixedPointSine(byte param0, int param1) {
         int stackIn_5_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_15_0 = 0;
@@ -68,7 +68,7 @@ class ah extends qf {
 
     final static String c(int param0) {
         if (param0 != 2048) {
-          ah.a((byte) -71, 109);
+          ah.sampleFixedPointSine((byte) -71, 109);
           return IntrusiveNodeHashTable.field_c;
         }
         return IntrusiveNodeHashTable.field_c;
@@ -78,7 +78,7 @@ class ah extends qf {
         field_b = null;
         field_c = null;
         if (param0 != 1) {
-          ah.a((byte) -16, 95);
+          ah.sampleFixedPointSine((byte) -16, 95);
         }
     }
 

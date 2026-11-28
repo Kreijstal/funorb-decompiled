@@ -167,7 +167,7 @@ final class eg {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param1 = v.a(-18214, '_', "", param1);
+          param1 = v.replaceCharacter(-18214, '_', "", param1);
           if (param0) {
             field_l = (String) null;
           }

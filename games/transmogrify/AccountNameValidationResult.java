@@ -13,11 +13,11 @@ final class AccountNameValidationResult {
 
     final static void printClientError(int param0, String param1) {
         if (param0 >= 111) {
-          System.out.println("Error: " + mg.a("%0a", false, "\n", param1));
+          System.out.println("Error: " + TintedButtonSprites.replaceSubstring("%0a", false, "\n", param1));
           return;
         }
         field_g = -123;
-        System.out.println("Error: " + mg.a("%0a", false, "\n", param1));
+        System.out.println("Error: " + TintedButtonSprites.replaceSubstring("%0a", false, "\n", param1));
     }
 
     final boolean isNameAvailable(int param0) {
@@ -36,7 +36,7 @@ final class AccountNameValidationResult {
         }
     }
 
-    final static boolean compareContactOrder(byte param0, uk param1, uk param2) {
+    final static boolean compareContactOrder(byte param0, ContactListEntry param1, ContactListEntry param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;

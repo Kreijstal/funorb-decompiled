@@ -1,27 +1,27 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gg {
+final class StartupResourceLoader {
     String field_a;
     private int field_g;
     private int field_e;
     private int field_d;
-    private qk[] field_b;
+    private StartupResourceLoadStep[] field_b;
     float field_c;
-    static hi field_f;
+    static ClientConnectionState field_f;
 
-    final boolean a(int param0) {
+    final boolean pollResourceLoading(int param0) {
         boolean stackIn_6_0 = false;
         boolean stackIn_40_0 = false;
         RuntimeException decompiledCaughtException = null;
         boolean stackOut_5_0;
-        qk var2 = null;
+        StartupResourceLoadStep var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
         var3 = Transmogrify.field_A ? 1 : 0;
         try {
           if (param0 != 5) {
-            gg.c(-8);
+            StartupResourceLoader.clearStaticReferences(-8);
           }
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (this.field_g >= this.field_e))) {
@@ -31,24 +31,24 @@ final class gg {
             stackIn_6_0 = stackOut_5_0;
             if (var3 == 0) {
               if (!stackIn_6_0) {
-                this.a((byte) -128, var2, 0);
+                this.updateLoadingProgress((byte) -128, var2, 0);
                 return false;
               }
               if (var2.field_f >= 0 &&
                 !var2.field_a.tryLoadGroup((byte) -18, var2.field_f)) {
-                this.a((byte) -111, var2, var2.field_a.getGroupLoadPercent(true, var2.field_f));
+                this.updateLoadingProgress((byte) -111, var2, var2.field_a.getGroupLoadPercent(true, var2.field_f));
                 return false;
               }
               if (var2.field_g != null &&
                 !var2.field_a.tryLoadGroupByName((byte) -1, var2.field_g)) {
-                this.a((byte) -128, var2, var2.field_a.getGroupLoadPercentByName(param0 - 5, var2.field_g));
+                this.updateLoadingProgress((byte) -128, var2, var2.field_a.getGroupLoadPercentByName(param0 - 5, var2.field_g));
                 return false;
               }
               if (0 > var2.field_f &&
                 var2.field_g == null &&
                 null != var2.field_d &&
                 !var2.field_a.tryLoadAllGroups(32031)) {
-                this.a((byte) -117, var2, var2.field_a.getArchiveLoadPercent(-22884));
+                this.updateLoadingProgress((byte) -117, var2, var2.field_a.getArchiveLoadPercent(-22884));
                 return false;
               }
               this.field_g = this.field_g + 1;
@@ -67,7 +67,7 @@ final class gg {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearStaticReferences(int param0) {
         try {
           field_f = null;
           int var1_int = 83 % ((27 - param0) / 58);
@@ -76,7 +76,7 @@ final class gg {
         }
     }
 
-    final static void a(byte param0, int[] param1, boolean param2, boolean param3, SoftwareMesh param4, boolean param5, int[] param6) {
+    final static void projectMeshAndBucketFaces(byte param0, int[] param1, boolean param2, boolean param3, SoftwareMesh param4, boolean param5, int[] param6) {
         int stackIn_62_0 = 0;
         int stackIn_62_1 = 0;
         int stackIn_71_0 = 0;
@@ -136,7 +136,7 @@ final class gg {
           var7_int = 2147483647;
           var8 = -2147483648;
           if (param0 < 72) {
-            gg.b(-92);
+            StartupResourceLoader.b(-92);
           }
           var21 = param1[3] >> 2;
           var22 = param1[4] >> 2;
@@ -200,8 +200,8 @@ final class gg {
                 }
                 if (param5) {
                   ArchiveIndex.field_m[var23Lifetime2] = var27Lifetime1 >> DelayedPcmStream.field_m;
-                  hi.field_h[var23Lifetime2] = var28Lifetime1 >> DelayedPcmStream.field_m;
-                  rk.field_q[var23Lifetime2] = var29Lifetime1;
+                  ClientConnectionState.field_h[var23Lifetime2] = var28Lifetime1 >> DelayedPcmStream.field_m;
+                  GameScenarioDefinition.field_q[var23Lifetime2] = var29Lifetime1;
                 }
                 var23Lifetime2++;
                 continue;
@@ -231,7 +231,7 @@ final class gg {
                   var26Lifetime1Lifetime1 = param4.field_p[var23Lifetime2];
                   LoginCredentialType.field_e[var23Lifetime2] = (var18 * var26Lifetime1Lifetime1 + var24Lifetime1Lifetime1 * var12 + var15 * var25Lifetime1Lifetime1 >> 16) + var9;
                   StripedProgressWidget.field_z[var23Lifetime2] = var10 + (var26Lifetime1Lifetime1 * var19 + var16 * var25Lifetime1Lifetime1 + var13 * var24Lifetime1Lifetime1 >> 16);
-                  wi.field_d[var23Lifetime2] = (var25Lifetime1Lifetime1 * var17 + var14 * var24Lifetime1Lifetime1 + var26Lifetime1Lifetime1 * var20 >> 16) + var11;
+                  CheckboxRenderer.field_d[var23Lifetime2] = (var25Lifetime1Lifetime1 * var17 + var14 * var24Lifetime1Lifetime1 + var26Lifetime1Lifetime1 * var20 >> 16) + var11;
                   var24Lifetime1Lifetime1 = param4.field_D[var23Lifetime2];
                   var25Lifetime1Lifetime1 = param4.field_E[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param4.field_m[var23Lifetime2];
@@ -324,7 +324,7 @@ final class gg {
         }
     }
 
-    private gg() throws Throwable {
+    private StartupResourceLoader() throws Throwable {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -336,7 +336,7 @@ final class gg {
         }
     }
 
-    private final void a(byte param0, qk param1, int param2) {
+    private final void updateLoadingProgress(byte param0, StartupResourceLoadStep param1, int param2) {
         float var4_float = 0.0f;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
@@ -345,7 +345,7 @@ final class gg {
         RuntimeException var4 = null;
         try {
           if (param0 > -107) {
-            field_f = (hi) null;
+            field_f = (ClientConnectionState) null;
           }
           var4_float = (float)(1 + this.field_g) + (float)param2 / 100.0f;
           if (param2 == 0) {
@@ -372,6 +372,6 @@ final class gg {
     }
 
     static {
-        field_f = new hi();
+        field_f = new ClientConnectionState();
     }
 }

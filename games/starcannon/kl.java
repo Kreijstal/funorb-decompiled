@@ -28,7 +28,7 @@ final class kl {
         }
     }
 
-    final static mj a(java.applet.Applet param0, byte param1) {
+    final static mj readRememberedLoginMethod(java.applet.Applet param0, byte param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         mj[] var3 = null;
@@ -50,7 +50,7 @@ final class kl {
           }
           if (param1 != 84) {
             var6 = (java.applet.Applet) null;
-            kl.a((java.applet.Applet) null, (byte) -97);
+            kl.readRememberedLoginMethod((java.applet.Applet) null, (byte) -97);
           }
           var3 = ge.b((byte) 35);
           var4 = 0;

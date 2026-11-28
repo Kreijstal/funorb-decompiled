@@ -247,7 +247,7 @@ final class DiskCacheWorker implements Runnable {
         if (Character.isISOControl(param1)) {
           return false;
         }
-        if (wa.a(param1, (byte) 34)) {
+        if (wa.isAsciiLetterOrDigit(param1, (byte) 34)) {
           return true;
         }
         int var2 = 70 % ((param0 + 46) / 59);

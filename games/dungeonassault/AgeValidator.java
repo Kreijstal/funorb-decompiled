@@ -1058,10 +1058,10 @@ final class AgeValidator extends TextFieldValidator {
             var12 = new RgbSprite(195, 221);
             var6 = var12.field_y / 2;
             var12.bindAsRenderTarget();
-            Bzip2State.field_e.drawCentred(StandardContentDialog.a(new String[]{mj.field_f}, IntrusiveDeque.field_a, 30496), var6, 40, 16777215, -1);
-            TextLineMetrics.field_l.drawCentred(StandardContentDialog.a(new String[]{mj.field_f}, AchievementIconEntry.field_t, 30496), var6, 60, 16777215, -1);
-            Bzip2State.field_e.drawCentred(StandardContentDialog.a(new String[]{SecondaryNodeDeque.field_f}, RichTextWidget.field_K, 30496), var6, 110, 16777215, -1);
-            TextLineMetrics.field_l.drawCentred(StandardContentDialog.a(new String[]{SecondaryNodeDeque.field_f}, jm.field_b, 30496), var6, 130, 16777215, -1);
+            Bzip2State.field_e.drawCentred(StandardContentDialog.substituteIndexedPlaceholders(new String[]{mj.field_f}, IntrusiveDeque.field_a, 30496), var6, 40, 16777215, -1);
+            TextLineMetrics.field_l.drawCentred(StandardContentDialog.substituteIndexedPlaceholders(new String[]{mj.field_f}, AchievementIconEntry.field_t, 30496), var6, 60, 16777215, -1);
+            Bzip2State.field_e.drawCentred(StandardContentDialog.substituteIndexedPlaceholders(new String[]{SecondaryNodeDeque.field_f}, RichTextWidget.field_K, 30496), var6, 110, 16777215, -1);
+            TextLineMetrics.field_l.drawCentred(StandardContentDialog.substituteIndexedPlaceholders(new String[]{SecondaryNodeDeque.field_f}, jm.field_b, 30496), var6, 130, 16777215, -1);
             Bzip2State.field_e.drawCentred(ArchiveSourceManager.field_l, var6, 180, 16777215, -1);
             TextLineMetrics.field_l.drawCentred(cg.field_c, var6, 200, 16777215, -1);
             StripedProgressWidget.a(1, 3, var12.field_y, var12, 0, var12.field_v, 0, false);
@@ -1093,7 +1093,7 @@ final class AgeValidator extends TextFieldValidator {
             var2Lifetime1 = SoftwareRasterizer.field_i;
             var3Lifetime1 = SoftwareRasterizer.field_c;
             SoftwareRasterizer.saveClip(rp.field_e);
-            var14 = StandardContentDialog.a(new String[]{kl.field_c[wo.field_g]}, rn.field_e, 30496);
+            var14 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{kl.field_c[wo.field_g]}, rn.field_e, 30496);
             var5 = Bzip2State.field_e.maxLineWidth(var14, PackedBitSet.field_b);
             var6Lifetime1 = Bzip2State.field_e.textHeight(var14, PackedBitSet.field_b, Bzip2State.field_e.field_E + Bzip2State.field_e.field_H);
             var7Lifetime1 = (-var5 + PackedBitSet.field_b) / 2 + lj.field_m;
@@ -1160,7 +1160,7 @@ final class AgeValidator extends TextFieldValidator {
             var3Lifetime2 = SoftwareRasterizer.field_c;
             SoftwareRasterizer.saveClip(rp.field_e);
             var16 = new RgbSprite(412, 43);
-            var5_ref_String = StandardContentDialog.a(new String[]{lg.field_m}, ArchiveSourceManager.field_a, 30496);
+            var5_ref_String = StandardContentDialog.substituteIndexedPlaceholders(new String[]{lg.field_m}, ArchiveSourceManager.field_a, 30496);
             lg.field_m = null;
             var16.bindAsRenderTarget();
             TextLineMetrics.field_l.drawParagraph(var5_ref_String, 3, 3, var16.field_y - 6, var16.field_v - 6, 16777215, -1, 0, 1, TextLineMetrics.field_l.field_H + TextLineMetrics.field_l.field_E);

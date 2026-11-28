@@ -159,7 +159,7 @@ final class wi extends w implements TextureProvider {
         return !this.c(param1, 0).field_f ? true : false;
     }
 
-    final static Class a(String param0, int param1) throws ClassNotFoundException {
+    final static Class resolveTypeDescriptor(String param0, int param1) throws ClassNotFoundException {
         int var2_int = 0;
         RuntimeException var2 = null;
         Class stackIn_2_0 = null;

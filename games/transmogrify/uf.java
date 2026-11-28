@@ -5,7 +5,7 @@ final class uf {
     static int field_a;
     static String field_b;
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isPlayerNameSeparator(char param0, byte param1) {
         boolean stackIn_9_0 = false;
         if (param1 > -55) {
           return true;
@@ -71,7 +71,7 @@ final class uf {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isAccountNameValidationPending(byte param0) {
         if (param0 != -76) {
           uf.resetStaticState(60);
         }

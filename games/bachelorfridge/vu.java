@@ -78,7 +78,7 @@ final class vu extends pv {
         if (Character.isISOControl(param1)) {
           return false;
         }
-        if (hm.a((byte) 121, param1)) {
+        if (hm.isAsciiLetterOrDigit((byte) 121, param1)) {
           return true;
         }
         if (45 == param1) {

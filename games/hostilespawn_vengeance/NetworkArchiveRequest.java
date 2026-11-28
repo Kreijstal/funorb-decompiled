@@ -20,7 +20,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         return this.field_C.field_n;
     }
 
-    final static boolean a(int param0, String param1) {
+    final static boolean openHttpUrlOnWindows(int param0, String param1) {
         int var3 = 0;
         String var2 = null;
         Exception var2_ref = null;
@@ -83,7 +83,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     final static int e(int param0) {
         if (param0 != 0) {
           String var2 = (String) null;
-          NetworkArchiveRequest.a(-49, (String) null);
+          NetworkArchiveRequest.openHttpUrlOnWindows(-49, (String) null);
         }
         return -hg.field_f + pc.field_d;
     }

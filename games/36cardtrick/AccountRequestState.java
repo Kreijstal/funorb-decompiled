@@ -151,7 +151,7 @@ final class AccountRequestState {
               WhirlpoolHasher.field_j[1] = 5;
             }
           } else {
-            var3_int = mh.a(false, rc.field_o, mb.field_a, re.a(rf.field_g, new String[]{"<br><%0><br>"}, (byte) -50), ij.field_a);
+            var3_int = mh.a(false, rc.field_o, mb.field_a, re.substituteIndexedPlaceholders(rf.field_g, new String[]{"<br><%0><br>"}, (byte) -50), ij.field_a);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(ij.field_a[var5])) {
@@ -167,7 +167,7 @@ final class AccountRequestState {
             ArrayBlockSupport.copyObjectRange(ij.field_a, 0, ia.field_d, 0, var4);
             SoundCache.field_c = new String[-1 + (var3_int - var4)];
             ArrayBlockSupport.copyObjectRange(ij.field_a, 1 + var4, SoundCache.field_c, 0, -1 + (var3_int - var4));
-            var3_int = mh.a(false, rc.field_o, mb.field_a, re.a(bf.field_b, new String[]{"<br><%0><br>"}, (byte) -50), ij.field_a);
+            var3_int = mh.a(false, rc.field_o, mb.field_a, re.substituteIndexedPlaceholders(bf.field_b, new String[]{"<br><%0><br>"}, (byte) -50), ij.field_a);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(ij.field_a[var5])) {

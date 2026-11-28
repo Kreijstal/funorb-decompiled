@@ -192,7 +192,7 @@ final class PasswordValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param1 = DebouncedFieldValidator.a('_', (byte) -31, "", param1);
+          param1 = DebouncedFieldValidator.replaceCharacter('_', (byte) -31, "", param1);
           if (param2 <= 77) {
             field_m = (aa) null;
           }

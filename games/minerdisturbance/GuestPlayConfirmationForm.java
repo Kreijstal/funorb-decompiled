@@ -276,7 +276,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               ResizableModalDialog.field_P[1] = 5;
             }
           } else {
-            var3_int = SingleChildWidgetContainer.a((byte) 106, gh.field_b, fd.field_J, ValidationStatusWidget.field_S, oa.a((byte) -74, fb.field_h, new String[]{"<br><%0><br>"}));
+            var3_int = SingleChildWidgetContainer.a((byte) 106, gh.field_b, fd.field_J, ValidationStatusWidget.field_S, oa.substituteIndexedPlaceholders((byte) -74, fb.field_h, new String[]{"<br><%0><br>"}));
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(fd.field_J[var5])) {
@@ -293,7 +293,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             om.field_f = new String[-1 + (-var4 + var3_int)];
             ArrayBlockSupport.copyObjectRange(fd.field_J, 1 + var4, om.field_f, 0, var3_int - var4 - 1);
             var4 = -1;
-            var3_int = SingleChildWidgetContainer.a((byte) 106, gh.field_b, fd.field_J, ValidationStatusWidget.field_S, oa.a((byte) -127, ff.field_e, new String[]{"<br><%0><br>"}));
+            var3_int = SingleChildWidgetContainer.a((byte) 106, gh.field_b, fd.field_J, ValidationStatusWidget.field_S, oa.substituteIndexedPlaceholders((byte) -127, ff.field_e, new String[]{"<br><%0><br>"}));
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(fd.field_J[var5])) {
                 continue;
@@ -489,8 +489,8 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     }
 
     final static void n(int param0) {
-        ff.field_e = oa.a((byte) -81, ff.field_e, new String[]{"<br><shad=000001><%0></shad><br>"});
-        fb.field_h = oa.a((byte) -72, fb.field_h, new String[]{"<br><shad=000001><%0></shad><br>"});
+        ff.field_e = oa.substituteIndexedPlaceholders((byte) -81, ff.field_e, new String[]{"<br><shad=000001><%0></shad><br>"});
+        fb.field_h = oa.substituteIndexedPlaceholders((byte) -72, fb.field_h, new String[]{"<br><shad=000001><%0></shad><br>"});
         GameAppletShell.field_g[0] = mn.field_v;
         GameAppletShell.field_g[3] = ArchiveRequest.field_u;
         GameAppletShell.field_g[1] = MusicPatch.field_w;

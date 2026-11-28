@@ -37,7 +37,7 @@ final class AgeValidator extends TextFieldValidator {
           if (Character.isISOControl(param0)) {
             return false;
           }
-          if (fg.a(-1975005818, param0)) {
+          if (fg.isAsciiLetterOrDigit(-1975005818, param0)) {
             return true;
           }
           var8 = IsaacRandom.field_f;

@@ -80,7 +80,7 @@ final class mb {
         }
     }
 
-    final void a(int param0, java.applet.Applet param1) {
+    final void rememberLoginMethod(int param0, java.applet.Applet param1) {
         try {
           ModalDialog.a(param1, 31536000L, "jagex-last-login-method", param0 - 53, this.field_e);
           if (param0 != 1) {

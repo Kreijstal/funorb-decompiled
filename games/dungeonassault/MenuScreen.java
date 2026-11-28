@@ -616,7 +616,7 @@ final class MenuScreen extends DungeonAssaultScreen {
             stackIn_46_3 = InstructionsScreen.field_x;
           }
           stackIn_42_0[stackIn_45_2] = stackIn_46_3;
-          var7 = StandardContentDialog.a(stackIn_42_0, f.field_b, 30496);
+          var7 = StandardContentDialog.substituteIndexedPlaceholders(stackIn_42_0, f.field_b, 30496);
           var10 = var7;
           var10Lifetime1 = var7;
           db.field_v.drawString(var7, 239, var6 + 195, 16777215, -1);
@@ -640,17 +640,17 @@ final class MenuScreen extends DungeonAssaultScreen {
                 } else {
                   stackIn_64_1 = ModalDialogHost.field_H;
                 }
-                var10Lifetime2 = StandardContentDialog.a(stackIn_63_0, stackIn_64_1, 30496);
+                var10Lifetime2 = StandardContentDialog.substituteIndexedPlaceholders(stackIn_63_0, stackIn_64_1, 30496);
               }
             } else {
               if (var3Lifetime1 != 41) {
                 if (var3Lifetime1 == 42 &&
                   df.a((byte) -38) < gm.field_d.field_p &&
                   gm.field_d.field_p >= gm.field_d.field_i) {
-                  var10Lifetime2 = StandardContentDialog.a(new String[]{np.b(3, gm.field_d.field_p), np.b(3, gm.field_d.field_i)}, ProxyAuthenticationRequiredException.field_b, 30496);
+                  var10Lifetime2 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{np.b(3, gm.field_d.field_p), np.b(3, gm.field_d.field_i)}, ProxyAuthenticationRequiredException.field_b, 30496);
                 }
               } else {
-                var10Lifetime2 = StandardContentDialog.a(new String[]{ve.a(1, (long)gm.field_d.field_g, -17311, hc.field_d, true)}, fn.field_q, 30496);
+                var10Lifetime2 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{ve.a(1, (long)gm.field_d.field_g, -17311, hc.field_d, true)}, fn.field_q, 30496);
               }
             }
             if (var10Lifetime2 != null) {
@@ -1012,7 +1012,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         if (param0 <= 49) {
           discarded$0 = this.a(-114, 14);
         }
-        var3 = var3 + " " + TextLineMetrics.a('#', StandardContentDialog.a(new String[]{jg.field_e}, g.a(false, false, (byte) -111, var2 != 0), 30496), 3, "<br><br>");
+        var3 = var3 + " " + TextLineMetrics.replaceCharacter('#', StandardContentDialog.substituteIndexedPlaceholders(new String[]{jg.field_e}, g.a(false, false, (byte) -111, var2 != 0), 30496), 3, "<br><br>");
         IntrusiveNode.field_c.drawParagraph(var3, 80, 80, 480, 10 * IntrusiveNode.field_c.field_R, 16777215, -1, 1, 0, IntrusiveNode.field_c.field_R);
     }
 

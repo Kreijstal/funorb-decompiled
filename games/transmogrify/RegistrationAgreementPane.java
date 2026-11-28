@@ -110,8 +110,8 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         try {
           this.field_w = param0;
           this.field_y = new InteractiveWidget(StripedProgressWidget.field_I, (WidgetEventListener) null);
-          this.field_y.field_q = (WidgetRenderer) ((Object) new qa());
-          var7 = ij.a(ua.field_b, new String[]{this.getAgreementLinkOpeningTag(300), this.getAgreementLinkClosingTag(-71)}, (byte) -123);
+          this.field_y.field_q = (WidgetRenderer) ((Object) new ActionButtonRenderer());
+          var7 = SliderRenderer.substituteIndexedPlaceholders(ua.field_b, new String[]{this.getAgreementLinkOpeningTag(300), this.getAgreementLinkClosingTag(-71)}, (byte) -123);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(MenuTheme.field_h, 0, 0, 0, 0, 16777215, -1, 3, 0, MenuTheme.field_h.field_y, -1, 2147483647, true);
           this.field_z = new RichTextWidget(var7, var4);

@@ -536,11 +536,11 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
         this.a(0, 0);
         this.field_q = new sa(262, 412, 280, 56);
         this.field_q.a(true, lg.field_h, (byte) 91, a.field_m, 16777215);
-        hl.field_b.field_n = (en) ((Object) new e(StandardContentDialog.a(new String[]{ValidationStatusWidget.field_U}, ib.field_c, 30496)));
-        hi.field_a.field_n = (en) ((Object) new e(StandardContentDialog.a(new String[]{qk.field_d}, ib.field_c, 30496)));
-        kl.field_h.field_n = (en) ((Object) new e(StandardContentDialog.a(new String[]{dj.field_c}, ib.field_c, param0 ^ 30561)));
-        cd.field_d.field_n = (en) ((Object) new e(StandardContentDialog.a(new String[]{pm.field_n}, ib.field_c, 30496)));
-        am.field_f.field_n = (en) ((Object) new e(StandardContentDialog.a(new String[]{nf.field_x}, ib.field_c, 30496)));
+        hl.field_b.field_n = (en) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{ValidationStatusWidget.field_U}, ib.field_c, 30496)));
+        hi.field_a.field_n = (en) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{qk.field_d}, ib.field_c, 30496)));
+        kl.field_h.field_n = (en) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{dj.field_c}, ib.field_c, param0 ^ 30561)));
+        cd.field_d.field_n = (en) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{pm.field_n}, ib.field_c, 30496)));
+        am.field_f.field_n = (en) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{nf.field_x}, ib.field_c, 30496)));
         MouseWheelInput.field_a.field_n = (en) ((Object) new e((String) null, pm.field_o, ProgressMessageDialog.field_Lb));
         sn.field_b.field_n = (en) ((Object) new e((String) null, IntroSequenceScreen.field_u, DraggableWidgetContainer.field_M));
         this.a((byte) -112, -1);
@@ -821,11 +821,11 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
               return;
             }
             mi.a(NetworkGameClient.field_y, MenuSelectionInput.field_e, IntrusiveNode.field_c, 13195, jm.field_i);
-            NetworkGameClient.field_y.field_n = (en) ((Object) new e((String) null, StandardContentDialog.a(new String[]{var4.field_F.toUpperCase(), gh.a(FrameTimer.a(-1704798751, var4), (byte) -111)}, t.field_c, 30496), (String) null));
+            NetworkGameClient.field_y.field_n = (en) ((Object) new e((String) null, StandardContentDialog.substituteIndexedPlaceholders(new String[]{var4.field_F.toUpperCase(), gh.a(FrameTimer.a(-1704798751, var4), (byte) -111)}, t.field_c, 30496), (String) null));
             NetworkGameClient.field_y.field_w = true;
           } else {
             mi.a(NetworkGameClient.field_y, sa.field_e, IntrusiveNode.field_c, 13195, jm.field_i);
-            NetworkGameClient.field_y.field_n = (en) ((Object) new e((String) null, StandardContentDialog.a(new String[]{var4.field_F.toUpperCase(), gh.a(FrameTimer.a(-1704798751, var4), (byte) -102)}, e.field_g, 30496), (String) null));
+            NetworkGameClient.field_y.field_n = (en) ((Object) new e((String) null, StandardContentDialog.substituteIndexedPlaceholders(new String[]{var4.field_F.toUpperCase(), gh.a(FrameTimer.a(-1704798751, var4), (byte) -102)}, e.field_g, 30496), (String) null));
             NetworkGameClient.field_y.field_w = true;
           }
         }

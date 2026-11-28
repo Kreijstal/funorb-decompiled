@@ -67,7 +67,7 @@ final class fk extends IntrusiveNode {
               return;
             }
             if (PlatformTaskDispatcher.field_k.startsWith("win") &&
-              li.a(param2, (byte) -5)) {
+              li.openHttpUrlOnWindows(param2, (byte) -5)) {
               return;
             }
             try {

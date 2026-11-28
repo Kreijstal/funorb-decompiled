@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oi extends IntrusiveNode {
+final class PendingAchievementProgressRequest extends IntrusiveNode {
     int[] field_m;
     static String field_j;
     static ResourceArchive field_g;
@@ -20,7 +20,7 @@ final class oi extends IntrusiveNode {
         }
     }
 
-    private oi() throws Throwable {
+    private PendingAchievementProgressRequest() throws Throwable {
         throw new Error();
     }
 

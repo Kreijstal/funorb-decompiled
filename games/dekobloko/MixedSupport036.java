@@ -24,7 +24,7 @@ final class MixedSupport036 {
         integerArgument1 += 23;
         if (byteArgument2 != 5) {
           String stringLocal1 = (String) null;
-          MixedSupport036.computeBoolean0504((byte) 7, (String) null);
+          MixedSupport036.openHttpUrlOnWindows((byte) 7, (String) null);
         }
         MixedSupport042.performAction0537(12 + integerArgument1, 256, 16777215, GameplayControls.stringArrayState0056[2], 4 + integerArgument4, DraggableWidgetContainer.renderingSupport009State0005);
         StandardContentDialog.rgbSpriteArrayState0021[3].draw(122 + integerArgument4, integerArgument1);
@@ -130,7 +130,7 @@ final class MixedSupport036 {
         }
     }
 
-    final static boolean computeBoolean0504(byte byteArgument1, String stringArgument2) {
+    final static boolean openHttpUrlOnWindows(byte byteArgument1, String stringArgument2) {
         int integerLocal1 = 0;
         String stringLocal2 = null;
         Exception exceptionLocal3 = null;

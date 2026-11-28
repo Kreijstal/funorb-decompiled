@@ -64,7 +64,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           try {
             var3 = "";
             if (param0 != null) {
-              var3 = mf.a(param0, (byte) -3);
+              var3 = mf.formatCompactExceptionTrace(param0, (byte) -3);
             }
             if (param2 != null) {
               if (param0 != null) {

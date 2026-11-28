@@ -86,7 +86,7 @@ final class wa extends ih {
         }
     }
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAsciiLetterOrDigit(char param0, byte param1) {
         boolean stackIn_12_0 = false;
         if (param1 != 34) {
           return false;

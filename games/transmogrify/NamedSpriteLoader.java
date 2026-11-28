@@ -100,7 +100,7 @@ final class NamedSpriteLoader {
         Throwable decompiledCaughtException = null;
         var1 = ArchiveIndex.field_n;
         synchronized (var1) {
-          if (bf.field_B == PasswordValidator.field_l) {
+          if (CheckboxWidget.field_B == PasswordValidator.field_l) {
             return false;
           }
           ClientExceptionFactory.field_d = GrowableIntArray.field_c[PasswordValidator.field_l];

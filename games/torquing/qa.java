@@ -35,7 +35,7 @@ final class qa extends IntrusiveNode {
         var1 = pa.field_c;
         if (var1 > 0) {
           if (var1 != 1) {
-            LevelRun.field_u = ff.a(new String[]{Integer.toString(var1)}, 0, up.field_h);
+            LevelRun.field_u = ff.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, 0, up.field_h);
           } else {
             LevelRun.field_u = ArchiveRequest.field_q;
           }

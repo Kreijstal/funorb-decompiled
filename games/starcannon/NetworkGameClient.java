@@ -141,7 +141,7 @@ abstract class NetworkGameClient extends GameApplet {
           RuntimeException var4_ref = null;
           try {
             if (PlatformTaskDispatcher.field_r.startsWith("win") &&
-              sj.a(param1, (byte) -54)) {
+              sj.openHttpUrlOnWindows(param1, (byte) -54)) {
               return;
             }
             try {

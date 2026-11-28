@@ -490,7 +490,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                k.a(3);
+                k.recordMaximumHeapMegabytes(3);
                 this.c(31178);
                 RichTextLayout.field_h = cg.a((java.awt.Component) ((Object) qd.field_j), false, TextFieldValidator.field_j, td.field_d);
                 this.initializeClient(true);

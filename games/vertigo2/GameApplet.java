@@ -944,7 +944,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var2.length() > var3) {
-                      stackIn_68_0 = ArchiveProvider.a(false, var2.charAt(var3));
+                      stackIn_68_0 = ArchiveProvider.isAsciiDigit(false, var2.charAt(var3));
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -1014,7 +1014,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                nf.a(true);
+                nf.recordMaximumHeapMegabytes(true);
                 this.a((byte) -57);
                 TextLayout.field_g = nn.a(gh.field_a, (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F), true, op.field_c);
                 this.initializeClient(255);

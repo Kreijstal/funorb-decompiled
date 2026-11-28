@@ -23,13 +23,13 @@ final class je {
 
     final static void a(int param0) {
         if (~AlphaWidgetContainer.field_y == param0) {
-          bk.c(-19317);
+          SecondaryLinkDeque.openAccountPromptFromMenu(-19317);
           AlphaWidgetContainer.field_y = 11;
           DropTargetWidgetContainer.field_A = true;
           return;
         }
         if (!Transmogrify.d(false)) {
-          bk.c(-19317);
+          SecondaryLinkDeque.openAccountPromptFromMenu(-19317);
           AlphaWidgetContainer.field_y = 11;
           DropTargetWidgetContainer.field_A = true;
           return;

@@ -17,7 +17,7 @@ final class uc {
         }
     }
 
-    final static void a(byte param0) {
+    final static void applyPlayerNamePacket(byte param0) {
         CharSequence var3 = null;
         if (param0 >= 76) {
           NodeHashTableIterator.field_a = WordLanguage.field_l.readString(12248);
@@ -25,13 +25,13 @@ final class uc {
           NanoFrameTimer.field_e = BitPacketBuffer.normalizePlayerName((byte) -125, var3);
           return;
         }
-        uc.a(96, (byte) 96);
+        uc.setMusicVolume(96, (byte) 96);
         NodeHashTableIterator.field_a = WordLanguage.field_l.readString(12248);
         CharSequence var2 = (CharSequence) ((Object) NodeHashTableIterator.field_a);
         NanoFrameTimer.field_e = BitPacketBuffer.normalizePlayerName((byte) -125, var2);
     }
 
-    final static int a(String param0, boolean param1, boolean param2) {
+    final static int measureOverlayText(String param0, boolean param1, boolean param2) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_5_0 = 0;
@@ -65,7 +65,7 @@ final class uc {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void setMusicVolume(int param0, byte param1) {
         lb.field_a = param0;
         if (param1 >= -116) {
           return;
@@ -84,7 +84,7 @@ final class uc {
         jj.field_a.setVolume(param0, false);
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void openServerListPage(int param0, java.applet.Applet param1) {
         try {
           java.net.URL var2 = null;
           Exception var2_ref = null;

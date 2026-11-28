@@ -138,7 +138,7 @@ final class ac {
                           if (var12 != 2) {
                             if (var12 == 4) {
                               if (om.field_b) {
-                                bh.field_g[18] = vg.a(new String[]{il.field_b[18]}, 82, TextInputField.field_Y);
+                                bh.field_g[18] = vg.substituteIndexedPlaceholders(new String[]{il.field_b[18]}, 82, TextInputField.field_Y);
                                 vg.field_e = new v[1];
                                 TextLineMetrics.field_h = true;
                                 vg.field_e[0] = new v(ch.field_k, 24 * var17.field_j.field_e, var17.field_j.field_g + 3);

@@ -121,7 +121,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         di dupTemp$1 = new di(10000536);
         this.field_D.field_i = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_O.field_i = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = MouseInputHandler.a(new String[]{this.getLinkOpenMarkup((byte) 38), this.getLinkCloseMarkup(14359)}, di.field_y, false);
+        String var2 = MouseInputHandler.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup((byte) 38), this.getLinkCloseMarkup(14359)}, di.field_y, false);
         int var3 = 20;
         var3 = var3 + this.addLabeledField(170, 170, sa.field_a, this.field_G, var3);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(20, "", true, 170, var3, LoginPanel.field_C, this.field_K) + 5);

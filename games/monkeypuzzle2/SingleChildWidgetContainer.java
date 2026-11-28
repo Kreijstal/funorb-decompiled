@@ -544,7 +544,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
               NetworkGameClient.field_B[1] = 5;
             }
           } else {
-            var3_int = TextLayout.a(fe.field_a, rk.field_h, gg.a(new String[]{"<br><%0><br>"}, pd.field_h, true), true, vi.field_b);
+            var3_int = TextLayout.a(fe.field_a, rk.field_h, gg.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, pd.field_h, true), true, vi.field_b);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(vi.field_b[var5])) {
@@ -560,7 +560,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             ArrayBlockSupport.copyObjectRange(vi.field_b, 0, wi.field_b, 0, var4);
             SoundCache.field_e = new String[-1 + var3_int - var4];
             ArrayBlockSupport.copyObjectRange(vi.field_b, 1 + var4, SoundCache.field_e, 0, var3_int - var4 - 1);
-            var3_int = TextLayout.a(fe.field_a, rk.field_h, gg.a(new String[]{"<br><%0><br>"}, wa.field_d, true), true, vi.field_b);
+            var3_int = TextLayout.a(fe.field_a, rk.field_h, gg.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, wa.field_d, true), true, vi.field_b);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(vi.field_b[var5])) {

@@ -59,7 +59,7 @@ final class wk {
           }
         }
         if (!param1) {
-          DirectByteStorage.field_f = pk.a(80, 122, var8);
+          DirectByteStorage.field_f = pk.readHuffmanCompressedText(80, 122, var8);
           BufferedRandomAccessFile.field_b = null;
           return new ln(param1);
         }

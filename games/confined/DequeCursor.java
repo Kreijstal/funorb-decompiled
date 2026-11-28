@@ -170,7 +170,7 @@ final class DequeCursor {
           if (Character.isISOControl(param1)) {
             return false;
           }
-          if (IndexedSpriteState.a((byte) -21, param1)) {
+          if (IndexedSpriteState.isAsciiLetterOrDigit((byte) -21, param1)) {
             return true;
           }
           var6 = gk.field_y;

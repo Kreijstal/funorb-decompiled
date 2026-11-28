@@ -38,7 +38,7 @@ final class sj extends InteractiveWidget {
         return this.field_F.get(0, param1);
     }
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean openHttpUrlOnWindows(String param0, byte param1) {
         String var2 = null;
         Exception var2_ref = null;
         RuntimeException var2_ref2 = null;

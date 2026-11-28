@@ -1120,10 +1120,10 @@ final class hj {
                       TextHotspotBounds.a(50, kb.field_d);
                       this.field_R.bindAsRenderTarget();
                       GuestPlayConfirmationForm.a(0, 340, (byte) 24, NodeHashTableIterator.field_e, 0, 40);
-                      RichTextLayout.field_r.drawCentred(gg.a(new String[]{Integer.toString(10000)}, sc.field_d, true), 170, RichTextLayout.field_r.field_C, 1, -1);
+                      RichTextLayout.field_r.drawCentred(gg.substituteIndexedPlaceholders(new String[]{Integer.toString(10000)}, sc.field_d, true), 170, RichTextLayout.field_r.field_C, 1, -1);
                       this.field_f.bindAsRenderTarget();
                       GuestPlayConfirmationForm.a(0, 340, (byte) -14, NodeHashTableIterator.field_e, 0, 40);
-                      RichTextLayout.field_r.drawCentred(gg.a(new String[]{Integer.toString(this.field_I)}, PcmOutputWorker.field_a, true), 170, RichTextLayout.field_r.field_C, 1, -1);
+                      RichTextLayout.field_r.drawCentred(gg.substituteIndexedPlaceholders(new String[]{Integer.toString(this.field_I)}, PcmOutputWorker.field_a, true), 170, RichTextLayout.field_r.field_C, 1, -1);
                       ac.field_a.setAsRasterTarget((byte) 119);
                       if (IterableNodeHashTable.field_c == 19) {
                         e.a(254, (byte) 40, 1);
@@ -1790,7 +1790,7 @@ final class hj {
                         RichTextLayout.field_r.drawCentred(TextFieldValidator.field_h, 320, 169, 6776679, -1);
                         RichTextLayout.field_r.drawCentred(TextFieldValidator.field_h, 320, 170, 16724736, -1);
                         RichTextLayout.field_r.drawCentredAlpha(TextFieldValidator.field_h, 330, 180, 6776679, -1, 50);
-                        var13 = gg.a(new String[]{this.field_j.toString()}, cl.field_b, true);
+                        var13 = gg.substituteIndexedPlaceholders(new String[]{this.field_j.toString()}, cl.field_b, true);
                         RichTextLayout.field_r.drawCentred(var13, 321, 320, 6776679, -1);
                         RichTextLayout.field_r.drawCentred(var13, 319, 320, 6776679, -1);
                         RichTextLayout.field_r.drawCentred(var13, 320, 321, 6776679, -1);

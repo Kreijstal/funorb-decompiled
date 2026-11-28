@@ -40,7 +40,7 @@ final class hb {
         }
     }
 
-    final static StringBuilder a(int param0, byte param1, StringBuilder param2, char param3) {
+    final static StringBuilder resizeBuilderWithPadding(int param0, byte param1, StringBuilder param2, char param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -287,7 +287,7 @@ final class hb {
         }
     }
 
-    final void a(java.applet.Applet param0, boolean param1) {
+    final void rememberLoginMethod(java.applet.Applet param0, boolean param1) {
         try {
           oh.a(31536000L, this.field_e, param0, "jagex-last-login-method", 0);
           if (param1) {

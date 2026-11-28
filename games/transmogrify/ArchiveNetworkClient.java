@@ -4,14 +4,14 @@
 abstract class ArchiveNetworkClient {
     static wk field_r;
     static String field_o;
-    bk field_c;
-    bk field_h;
+    SecondaryLinkDeque field_c;
+    SecondaryLinkDeque field_h;
     static int field_j;
-    bk field_a;
+    SecondaryLinkDeque field_a;
     static int field_q;
     static String field_d;
     static int field_f;
-    bk field_n;
+    SecondaryLinkDeque field_n;
     long field_l;
     int field_b;
     PacketBuffer field_i;
@@ -27,15 +27,15 @@ abstract class ArchiveNetworkClient {
 
     final int getPriorityRequestCount(byte param0) {
         int var2 = -4 % ((param0 - 10) / 39);
-        return this.field_c.a((byte) 16) + this.field_h.a((byte) 16);
+        return this.field_c.countNodes((byte) 16) + this.field_h.countNodes((byte) 16);
     }
 
     final int getPrefetchRequestCount(int param0) {
         if (param0 == -10236) {
-          return this.field_a.a((byte) 16) + this.field_n.a((byte) 16);
+          return this.field_a.countNodes((byte) 16) + this.field_n.countNodes((byte) 16);
         }
         this.pollNetwork((byte) -50);
-        return this.field_a.a((byte) 16) + this.field_n.a((byte) 16);
+        return this.field_a.countNodes((byte) 16) + this.field_n.countNodes((byte) 16);
     }
 
     public static void c(int param0) {
@@ -89,13 +89,13 @@ abstract class ArchiveNetworkClient {
             if (this.getPriorityRequestCount((byte) -110) >= 20) {
               throw new RuntimeException();
             }
-            this.field_c.a((byte) -128, var8);
+            this.field_c.addLast((byte) -128, var8);
             return var8;
           }
           if (this.getPrefetchRequestCount(-10236) >= 20) {
             throw new RuntimeException();
           }
-          this.field_a.a((byte) -128, var8);
+          this.field_a.addLast((byte) -128, var8);
           return var8;
         }
         var9 = (MidiPcmStream) null;
@@ -105,13 +105,13 @@ abstract class ArchiveNetworkClient {
           if (this.getPriorityRequestCount((byte) -110) >= 20) {
             throw new RuntimeException();
           }
-          this.field_c.a((byte) -128, var8);
+          this.field_c.addLast((byte) -128, var8);
           return var8;
         }
         if (this.getPrefetchRequestCount(-10236) >= 20) {
           throw new RuntimeException();
         }
-        this.field_a.a((byte) -128, var8);
+        this.field_a.addLast((byte) -128, var8);
         return var8;
     }
 
@@ -127,10 +127,10 @@ abstract class ArchiveNetworkClient {
     abstract boolean pollNetwork(byte param0);
 
     ArchiveNetworkClient() {
-        this.field_c = new bk();
-        this.field_h = new bk();
-        this.field_a = new bk();
-        this.field_n = new bk();
+        this.field_c = new SecondaryLinkDeque();
+        this.field_h = new SecondaryLinkDeque();
+        this.field_a = new SecondaryLinkDeque();
+        this.field_n = new SecondaryLinkDeque();
         this.field_i = new PacketBuffer(6);
         this.field_m = (byte) 0;
         this.field_p = 0;

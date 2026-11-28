@@ -109,7 +109,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         return ne.field_d;
     }
 
-    final static String a(byte param0, Throwable param1) throws IOException {
+    final static String formatCompactExceptionTrace(byte param0, Throwable param1) throws IOException {
         String var9 = null;
         int var10 = 0;
         int var11 = 0;

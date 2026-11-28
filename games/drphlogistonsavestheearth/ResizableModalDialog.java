@@ -50,7 +50,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         }
     }
 
-    final static String a(Throwable param0, byte param1) throws IOException {
+    final static String formatCompactExceptionTrace(Throwable param0, byte param1) throws IOException {
         String var2;
         PrintWriter var4;
         String var5;

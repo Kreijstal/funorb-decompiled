@@ -110,7 +110,7 @@ final class ie {
         }
     }
 
-    final static StringBuilder a(StringBuilder param0, char param1, int param2, byte param3) {
+    final static StringBuilder resizeBuilderWithPadding(StringBuilder param0, char param1, int param2, byte param3) {
         int var5 = 0;
         int var4_int = 0;
         RuntimeException var4 = null;
@@ -150,7 +150,7 @@ final class ie {
         field_a = null;
         if (param0 != 5) {
           StringBuilder var2 = (StringBuilder) null;
-          ie.a((StringBuilder) null, '@', 48, (byte) 21);
+          ie.resizeBuilderWithPadding((StringBuilder) null, '@', 48, (byte) 21);
         }
     }
 

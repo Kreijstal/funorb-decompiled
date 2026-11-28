@@ -9,7 +9,7 @@ final class th {
     static String field_b;
     static String field_a;
 
-    final static String a(String param0, int param1, char param2, String param3) {
+    final static String replaceCharacter(String param0, int param1, char param2, String param3) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;

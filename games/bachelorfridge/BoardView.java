@@ -493,7 +493,7 @@ final class BoardView {
         int var8Lifetime2;
         int var8Lifetime3;
         int var8Lifetime4;
-        param0 = param0 * (160 + (via.a(ResourceArchive.field_b << 7, (byte) 58) >> 11));
+        param0 = param0 * (160 + (via.sampleFixedPointSine(ResourceArchive.field_b << 7, (byte) 58) >> 11));
         param0 = param0 >> 8;
         for (var7 = param3; var7 < param2; var7++) {
           for (var8 = param1; var8 < param4; var8++) {
@@ -1019,7 +1019,7 @@ final class BoardView {
           var9 = param1.field_f;
           var10 = param1.e((byte) -121);
           if (0.0f != var10) {
-            var11 = (int)((float)(via.a(50 * ResourceArchive.field_b, (byte) 104) + 65536) * var10);
+            var11 = (int)((float)(via.sampleFixedPointSine(50 * ResourceArchive.field_b, (byte) 104) + 65536) * var10);
             var5 = var5 - (int)(var10 * 30.0f);
             var6 = var6 - (var11 * 6 >> 16);
             var7 = var7 - (var11 * 4 >> 16);

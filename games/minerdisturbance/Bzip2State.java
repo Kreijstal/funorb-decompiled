@@ -104,7 +104,7 @@ final class Bzip2State {
               return;
             }
             if (PlatformTaskDispatcher.field_j.startsWith("win") &&
-              SectorCacheStore.a((byte) 115, param1)) {
+              SectorCacheStore.openHttpUrlOnWindows((byte) 115, param1)) {
               return;
             }
             try {

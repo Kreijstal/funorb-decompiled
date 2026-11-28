@@ -21,7 +21,7 @@ final class de {
         field_b = null;
     }
 
-    final static void a(oi param0, int param1, int param2) {
+    final static void a(PendingAchievementProgressRequest param0, int param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
           var3 = LoginPanel.field_D;

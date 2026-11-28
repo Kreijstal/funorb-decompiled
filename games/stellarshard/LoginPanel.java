@@ -107,7 +107,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.field_k = this.field_k + (5 + var7.textHeight(this.field_G, -40 + this.field_p, var7.field_N));
           }
           var8 = k.field_c;
-          var9 = AccountServiceResult.a(hf.a((byte) -15), (byte) -122);
+          var9 = AccountServiceResult.readRememberedLoginMethod(hf.a((byte) -15), (byte) -122);
           if (AgeValidator.field_k == var9) {
             var8 = dd.field_h;
           } else {

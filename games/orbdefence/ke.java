@@ -435,7 +435,7 @@ final class ke {
           RuntimeException var4_ref = null;
           try {
             if (PlatformTaskDispatcher.field_c.startsWith("win") &&
-              SpriteGeometry.a(true, param0)) {
+              SpriteGeometry.openHttpUrlOnWindows(true, param0)) {
               return;
             }
             try {

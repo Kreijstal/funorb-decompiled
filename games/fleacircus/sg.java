@@ -64,7 +64,7 @@ final class sg {
           if (Character.isISOControl(param0)) {
             return false;
           }
-          if (ii.a(param1 + 96, param0)) {
+          if (ii.isAsciiLetterOrDigit(param1 + 96, param0)) {
             return true;
           }
           var2 = MidiPcmStream.field_m;
@@ -163,7 +163,7 @@ final class sg {
             SecondaryNodeDeque.field_d = null;
           }
         } else {
-          SecondaryNodeDeque.field_d = AlphaWidgetContainer.a(var8, 0, 80);
+          SecondaryNodeDeque.field_d = AlphaWidgetContainer.readHuffmanCompressedText(var8, 0, 80);
           l.field_c = null;
         }
         return new sg(param0);

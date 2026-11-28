@@ -7,7 +7,7 @@ final class ic {
     static int field_a;
     static int field_b;
 
-    final static SoundPlaybackNode a(PcmSampleStream param0, int param1) {
+    final static SoundPlaybackNode registerSoundEffectPlayback(PcmSampleStream param0, int param1) {
         SoundPlaybackNode var2 = null;
         RuntimeException var2_ref = null;
         PcmSampleStream var3 = null;
@@ -19,7 +19,7 @@ final class ic {
         try {
           if (param1 != 4) {
             var3 = (PcmSampleStream) null;
-            ic.a((PcmSampleStream) null, -1);
+            ic.registerSoundEffectPlayback((PcmSampleStream) null, -1);
           }
           var2 = new SoundPlaybackNode(param0, param0);
           lb.field_f.addLast(var2, param1 ^ -112);
@@ -48,7 +48,7 @@ final class ic {
         }
     }
 
-    final static int a(int param0, byte param1, int param2) {
+    final static int positiveRemainder(int param0, byte param1, int param2) {
         int var3 = 0;
         int var3Lifetime1;
         if (param1 < -18) {

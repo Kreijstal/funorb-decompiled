@@ -126,7 +126,7 @@ final class FlyAnimation extends EventAnimation {
         int var3 = this.field_B * this.field_F + this.field_x;
         var3 = var3 + this.screen.field_s.field_B;
         int var4 = this.field_F >> 3 & 1;
-        int var5 = (via.a(this.field_F << 8, (byte) 102) >> 13) + 64;
+        int var5 = (via.sampleFixedPointSine(this.field_F << 8, (byte) 102) >> 13) + 64;
         int var6 = 65536;
         if (this.field_F > -64 &&
           this.field_F < 64) {

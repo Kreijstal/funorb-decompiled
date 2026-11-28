@@ -12,7 +12,7 @@ final class oa {
         return kj.field_c;
     }
 
-    final static String a(byte param0, String param1, String[] param2) {
+    final static String substituteIndexedPlaceholders(byte param0, String param1, String[] param2) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;

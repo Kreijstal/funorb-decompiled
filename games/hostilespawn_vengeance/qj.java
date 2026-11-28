@@ -75,7 +75,7 @@ final class qj extends IntrusiveNode {
         }
     }
 
-    final static fa a(java.applet.Applet param0, byte param1) {
+    final static fa readRememberedLoginMethod(java.applet.Applet param0, byte param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         fa[] var3 = null;
@@ -172,7 +172,7 @@ final class qj extends IntrusiveNode {
         try {
           if (param2 != -1) {
             var6 = (java.applet.Applet) null;
-            qj.a((java.applet.Applet) null, (byte) 22);
+            qj.readRememberedLoginMethod((java.applet.Applet) null, (byte) 22);
           }
           if (rl.a(2884, param1, param4, param3)) {
             stackIn_6_0 = th.a(-5427, param0.getFile(false, param3, param4));

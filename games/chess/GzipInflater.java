@@ -27,7 +27,7 @@ final class GzipInflater {
         var2.writeByte(BirthDateChatEnableForm.m(73), (byte) -88);
     }
 
-    final static int a(int param0, int param1) {
+    final static int sampleFixedPointSine(int param0, int param1) {
         if (param0 < 99) {
           return 32;
         }

@@ -19,7 +19,7 @@ final class oa {
         field_b = null;
     }
 
-    final static void a(byte param0) {
+    final static void recordMaximumHeapMegabytes(byte param0) {
         try {
           Throwable decompiledCaughtException = null;
           java.lang.reflect.Method var1 = null;

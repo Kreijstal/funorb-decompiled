@@ -6,7 +6,7 @@ final class am {
         throw new IllegalStateException();
     }
 
-    final static String a(char param0, String param1, String param2, int param3) {
+    final static String replaceCharacter(char param0, String param1, String param2, int param3) {
         StringBuilder discarded$3 = null;
         StringBuilder discarded$4 = null;
         StringBuilder discarded$5 = null;
@@ -34,7 +34,7 @@ final class am {
           var5 = param2.length();
           if (param3 != -23026) {
             var12 = (String) null;
-            am.a('ﾤ', (String) null, (String) null, 124);
+            am.replaceCharacter('ﾤ', (String) null, (String) null, 124);
           }
           var6 = var4_int;
           var7 = var5 - 1;

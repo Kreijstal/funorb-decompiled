@@ -173,7 +173,7 @@ class DequeWidgetContainer extends UiComponent implements WidgetContainerMarker 
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 0) {
-            stackIn_4_0 = aj.a(param1, 0, (byte) -108, param1.length);
+            stackIn_4_0 = aj.joinTextRange(param1, 0, (byte) -108, param1.length);
             return stackIn_4_0;
           }
           stackIn_2_0 = (String) null;

@@ -60,7 +60,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             return stackIn_9_0;
           }
           if (va.a(param1, -19554)) {
-            stackIn_13_0 = MatchingFieldValidator.a(dh.field_g, new String[]{param1}, (byte) -94);
+            stackIn_13_0 = MatchingFieldValidator.substituteIndexedPlaceholders(dh.field_g, new String[]{param1}, (byte) -94);
             return stackIn_13_0;
           }
           if (wc.field_v >= 100) {
@@ -68,7 +68,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             return stackIn_16_0;
           }
           if (RichTextLayout.a(param1, -52)) {
-            stackIn_19_0 = MatchingFieldValidator.a(UiWidget.field_B, new String[]{param1}, (byte) -85);
+            stackIn_19_0 = MatchingFieldValidator.substituteIndexedPlaceholders(UiWidget.field_B, new String[]{param1}, (byte) -85);
             return stackIn_19_0;
           }
           if (param2 != 64) {
@@ -198,7 +198,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             return stackIn_25_0;
           }
           if (param0 == 14) {
-            stackIn_28_0 = MatchingFieldValidator.a(BufferedSocket.field_b, new String[]{param1}, (byte) -119);
+            stackIn_28_0 = MatchingFieldValidator.substituteIndexedPlaceholders(BufferedSocket.field_b, new String[]{param1}, (byte) -119);
             return stackIn_28_0;
           }
           if (param2 == -3) {

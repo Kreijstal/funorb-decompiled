@@ -538,7 +538,7 @@ public final class Confined extends NetworkGameClient {
                   } else {
                     stackIn_56_2 = AccountRequestState.field_d;
                   }
-                  ((BinaryBitmapFont) (Object) stackIn_55_0).drawCentred(b.a(stackIn_55_1, stackIn_56_2, param0 - 50023), 320, 40, 16777215, -1);
+                  ((BinaryBitmapFont) (Object) stackIn_55_0).drawCentred(b.substituteIndexedPlaceholders(stackIn_55_1, stackIn_56_2, param0 - 50023), 320, 40, 16777215, -1);
                 }
               }
             } else {
@@ -550,7 +550,7 @@ public final class Confined extends NetworkGameClient {
               } else {
                 stackIn_56_2 = AccountRequestState.field_d;
               }
-              ((BinaryBitmapFont) (Object) stackIn_55_0).drawCentred(b.a(stackIn_55_1, stackIn_56_2, param0 - 50023), 320, 40, 16777215, -1);
+              ((BinaryBitmapFont) (Object) stackIn_55_0).drawCentred(b.substituteIndexedPlaceholders(stackIn_55_1, stackIn_56_2, param0 - 50023), 320, 40, 16777215, -1);
             }
           }
           if (StandardContentDialog.field_tb >= 0) {

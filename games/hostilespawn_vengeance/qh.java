@@ -298,7 +298,7 @@ final class qh {
     private final int a(int param0) {
         int var2;
         if (param0 != 28222) {
-          qh.a('(', -94);
+          qh.isAsciiDigit('(', -94);
         }
         var2 = -1;
         if (this.field_b == 128) {
@@ -418,7 +418,7 @@ final class qh {
         SingleChildWidgetContainer.field_z = 0;
     }
 
-    final static boolean a(char param0, int param1) {
+    final static boolean isAsciiDigit(char param0, int param1) {
         boolean stackIn_6_0 = false;
         if (param1 != -49) {
           return false;
@@ -432,7 +432,7 @@ final class qh {
         field_l = null;
         field_g = null;
         if (param0 > -43) {
-          qh.a('h', -28);
+          qh.isAsciiDigit('h', -28);
         }
         field_m = null;
         field_c = null;

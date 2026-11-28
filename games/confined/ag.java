@@ -43,7 +43,7 @@ final class ag {
         field_a = null;
     }
 
-    final static String a(int param0, Throwable param1) throws IOException {
+    final static String formatCompactExceptionTrace(int param0, Throwable param1) throws IOException {
         ClientException var14 = null;
         String var20 = null;
         BufferedReader var21 = null;

@@ -118,7 +118,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             }
             if (var3_int != 0) {
               if (SpriteState.field_r) {
-                param2 = h.a(AlphaWidgetContainer.field_F, 0, new String[]{param2});
+                param2 = h.substituteIndexedPlaceholders(AlphaWidgetContainer.field_F, 0, new String[]{param2});
               }
               if (ak.field_a) {
                 param2 = RegistrationAgreementPane.field_E;

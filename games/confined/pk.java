@@ -176,7 +176,7 @@ final class pk implements Runnable {
           Throwable decompiledCaughtException = null;
           try {
             if (PlatformTaskDispatcher.field_f.startsWith("win") &&
-              ik.a(param1, -1)) {
+              ik.openHttpUrlOnWindows(param1, -1)) {
               return;
             }
             try {

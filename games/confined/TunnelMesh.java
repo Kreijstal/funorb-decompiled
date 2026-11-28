@@ -160,7 +160,7 @@ final class TunnelMesh {
           for (var2_int = 0; param1.length() > var2_int; var2_int++) {
             var3 = param1.charAt(var2_int);
             if (!ih.a(param0, (char) var3) &&
-              !hc.a((char) var3, -58)) {
+              !hc.isAsciiDigit((char) var3, -58)) {
               return true;
             }
           }

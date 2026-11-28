@@ -161,7 +161,7 @@ final class b implements WidgetRenderer {
         }
     }
 
-    final static String a(String[] args, String param1, int param2) {
+    final static String substituteIndexedPlaceholders(String[] args, String param1, int param2) {
         StringBuilder discarded$2 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
@@ -200,7 +200,7 @@ final class b implements WidgetRenderer {
             if (var6_int >= 0) {
               stackIn_8_0 = var6_int + 2;
               for (var5 = stackIn_8_0; var5 < var3_int; var5++) {
-                if (hc.a(param1.charAt(var5), -58)) {
+                if (hc.isAsciiDigit(param1.charAt(var5), -58)) {
                   continue;
                 }
                 break;
@@ -233,7 +233,7 @@ final class b implements WidgetRenderer {
               return stackIn_29_0;
             }
             for (var5Lifetime1 = var8Lifetime1 + 2; var3_int > var5Lifetime1; var5Lifetime1++) {
-              if (hc.a(param1.charAt(var5Lifetime1), -58)) {
+              if (hc.isAsciiDigit(param1.charAt(var5Lifetime1), -58)) {
                 continue;
               }
               break;
@@ -353,10 +353,10 @@ final class b implements WidgetRenderer {
                     var17 = 0;
                     var13Lifetime1 = var17;
                     while (var9 > var17) {
-                      var12[var17] = RegistrationAgreementPane.a((byte) 94, var10[var17]);
+                      var12[var17] = RegistrationAgreementPane.resolveTypeDescriptor((byte) 94, var10[var17]);
                       var17++;
                     }
-                    var18.field_q[var5] = param0.requestDeclaredMethod((byte) -107, RegistrationAgreementPane.a((byte) 81, var20), var12, var21);
+                    var18.field_q[var5] = param0.requestDeclaredMethod((byte) -107, RegistrationAgreementPane.resolveTypeDescriptor((byte) 81, var20), var12, var21);
                     var18.field_s[var5] = var22;
                   }
                 } else {
@@ -368,7 +368,7 @@ final class b implements WidgetRenderer {
                   }
                   var18.field_o[var5] = var6_int;
                   var18.field_v[var5] = var9;
-                  var18.field_m[var5] = param0.requestDeclaredField(0, RegistrationAgreementPane.a((byte) 98, var15), var16);
+                  var18.field_m[var5] = param0.requestDeclaredField(0, RegistrationAgreementPane.resolveTypeDescriptor((byte) 98, var15), var16);
                 }
               } catch (java.lang.ClassNotFoundException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
@@ -424,7 +424,7 @@ final class b implements WidgetRenderer {
         field_k = null;
         if (param0 >= -70) {
           String var2 = (String) null;
-          b.a((String[]) null, (String) null, 82);
+          b.substituteIndexedPlaceholders((String[]) null, (String) null, 82);
         }
         field_j = null;
     }

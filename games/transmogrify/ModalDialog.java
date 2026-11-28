@@ -59,15 +59,15 @@ abstract class ModalDialog extends DequeWidgetContainer {
         return !this.field_A ? 0 : this.field_z.getTopOpenDialog((byte) 14) == this ? 256 : 0;
     }
 
-    final static uk a(int param0, String param1) {
+    final static ContactListEntry a(int param0, String param1) {
         int var2_int = 0;
         String var3 = null;
-        uk var4 = null;
+        ContactListEntry var4 = null;
         String var5 = null;
         int var6 = 0;
         CharSequence var7 = null;
         CharSequence var8 = null;
-        uk stackIn_17_0 = null;
+        ContactListEntry stackIn_17_0 = null;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -90,7 +90,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           if (var3 == null) {
             return null;
           }
-          var4 = (uk) (LetterTile.field_u.findFirstByKey((long)var3.hashCode(), (byte) -72));
+          var4 = (ContactListEntry) (LetterTile.field_u.findFirstByKey((long)var3.hashCode(), (byte) -72));
           while (var4 != null) {
             var8 = (CharSequence) ((Object) var4.field_eb);
             var5 = BitPacketBuffer.normalizePlayerName((byte) -128, var8);
@@ -98,7 +98,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
               stackIn_17_0 = var4;
               return stackIn_17_0;
             }
-            var4 = (uk) (LetterTile.field_u.findNextByKey(-91));
+            var4 = (ContactListEntry) (LetterTile.field_u.findNextByKey(-91));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -177,42 +177,42 @@ abstract class ModalDialog extends DequeWidgetContainer {
           }
           return;
         }
-        if (qk.field_c == null) {
-          qk.field_c = new Sprite(this.field_l, this.field_h);
-          CrossfadingMidiPcmStream.a(qk.field_c, 256);
+        if (StartupResourceLoadStep.field_c == null) {
+          StartupResourceLoadStep.field_c = new Sprite(this.field_l, this.field_h);
+          CrossfadingMidiPcmStream.a(StartupResourceLoadStep.field_c, 256);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) -81, 0);
           super.drawWidget(-this.field_p - param0, -this.field_n - param1, param2, (byte) -93);
           SingleChildWidgetContainer.c(true);
-          qk.field_c.drawWithOpacity(param0 + this.field_p, param1 + this.field_n, this.field_D);
+          StartupResourceLoadStep.field_c.drawWithOpacity(param0 + this.field_p, param1 + this.field_n, this.field_D);
           return;
         }
-        if (this.field_l > qk.field_c.field_n) {
-          qk.field_c = new Sprite(this.field_l, this.field_h);
-          CrossfadingMidiPcmStream.a(qk.field_c, 256);
+        if (this.field_l > StartupResourceLoadStep.field_c.field_n) {
+          StartupResourceLoadStep.field_c = new Sprite(this.field_l, this.field_h);
+          CrossfadingMidiPcmStream.a(StartupResourceLoadStep.field_c, 256);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) -81, 0);
           super.drawWidget(-this.field_p - param0, -this.field_n - param1, param2, (byte) -93);
           SingleChildWidgetContainer.c(true);
-          qk.field_c.drawWithOpacity(param0 + this.field_p, param1 + this.field_n, this.field_D);
+          StartupResourceLoadStep.field_c.drawWithOpacity(param0 + this.field_p, param1 + this.field_n, this.field_D);
           return;
         }
-        if (qk.field_c.field_m >= this.field_h) {
-          CrossfadingMidiPcmStream.a(qk.field_c, 256);
+        if (StartupResourceLoadStep.field_c.field_m >= this.field_h) {
+          CrossfadingMidiPcmStream.a(StartupResourceLoadStep.field_c, 256);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) -81, 0);
           super.drawWidget(-this.field_p - param0, -this.field_n - param1, param2, (byte) -93);
           SingleChildWidgetContainer.c(true);
-          qk.field_c.drawWithOpacity(param0 + this.field_p, param1 + this.field_n, this.field_D);
+          StartupResourceLoadStep.field_c.drawWithOpacity(param0 + this.field_p, param1 + this.field_n, this.field_D);
           return;
         }
-        qk.field_c = new Sprite(this.field_l, this.field_h);
-        CrossfadingMidiPcmStream.a(qk.field_c, 256);
+        StartupResourceLoadStep.field_c = new Sprite(this.field_l, this.field_h);
+        CrossfadingMidiPcmStream.a(StartupResourceLoadStep.field_c, 256);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, (byte) -81, 0);
         super.drawWidget(-this.field_p - param0, -this.field_n - param1, param2, (byte) -93);
         SingleChildWidgetContainer.c(true);
-        qk.field_c.drawWithOpacity(param0 + this.field_p, param1 + this.field_n, this.field_D);
+        StartupResourceLoadStep.field_c.drawWithOpacity(param0 + this.field_p, param1 + this.field_n, this.field_D);
     }
 
     abstract void drawDialogBackground(int param0, byte param1, int param2);

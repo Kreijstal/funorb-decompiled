@@ -173,7 +173,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_j = this.field_j + (var7.textHeight(this.field_J, -40 + this.field_i, var7.field_p) + 5);
           }
           var8 = AccountRequestState.field_b;
-          var9 = kl.a(ll.b(95), (byte) 84);
+          var9 = kl.readRememberedLoginMethod(ll.b(95), (byte) 84);
           if (var9 != p.field_a) {
             if (SecondaryNodeDeque.field_b == var9) {
               var8 = rc.field_c;
@@ -438,7 +438,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0) {
-            stackIn_4_0 = bf.a(param1.length, 0, 4, param1);
+            stackIn_4_0 = bf.joinTextRange(param1.length, 0, 4, param1);
             return stackIn_4_0;
           }
           stackIn_2_0 = (String) null;

@@ -126,7 +126,7 @@ final class sj implements WidgetRenderer {
         }
     }
 
-    final static boolean a(int param0, String param1) {
+    final static boolean openHttpUrlOnWindows(int param0, String param1) {
         int var4 = 0;
         String var2 = null;
         Exception var2_ref = null;

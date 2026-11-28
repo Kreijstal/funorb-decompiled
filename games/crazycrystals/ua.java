@@ -4,7 +4,7 @@
 final class ua {
     static am field_a;
 
-    final static mb a(int param0, java.applet.Applet param1) {
+    final static mb readRememberedLoginMethod(int param0, java.applet.Applet param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         mb[] var3 = null;

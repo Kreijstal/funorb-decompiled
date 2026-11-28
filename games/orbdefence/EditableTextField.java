@@ -77,7 +77,7 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static String a(int param0, Throwable param1) throws IOException {
+    final static String formatCompactExceptionTrace(int param0, Throwable param1) throws IOException {
         ui var15 = null;
         PrintWriter var21 = null;
         String var22 = null;
@@ -142,7 +142,7 @@ class EditableTextField extends InteractiveWidget {
         StringWriter var16 = new StringWriter();
         if (param0 != 41) {
           var14 = (CharSequence[]) null;
-          EditableTextField.a((CharSequence[]) null, -61, -90, 112);
+          EditableTextField.joinTextRange((CharSequence[]) null, -61, -90, 112);
         } else {
           var21 = new PrintWriter((Writer) ((Object) var16));
           param1.printStackTrace(var21);
@@ -734,7 +734,7 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static String a(CharSequence[] param0, int param1, int param2, int param3) {
+    final static String joinTextRange(CharSequence[] param0, int param1, int param2, int param3) {
         int var6_int = 0;
         int var7 = 0;
         StringBuilder discarded$3 = null;
@@ -923,7 +923,7 @@ class EditableTextField extends InteractiveWidget {
           return;
         }
         CharSequence[] var2 = (CharSequence[]) null;
-        EditableTextField.a((CharSequence[]) null, 10, 59, 11);
+        EditableTextField.joinTextRange((CharSequence[]) null, 10, 59, 11);
         field_H = null;
     }
 

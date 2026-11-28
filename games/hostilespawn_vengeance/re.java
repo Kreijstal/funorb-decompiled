@@ -2671,7 +2671,7 @@ final class re {
         AccountRegistrationPanel.field_L.drawCentred(tc.field_d, 320, 95, 16777215, -1);
         var3 = 0;
         var4 = wl.b(25685);
-        var11 = vg.a(new String[]{Integer.toString(var4)}, 88, bi.field_f);
+        var11 = vg.substituteIndexedPlaceholders(new String[]{Integer.toString(var4)}, 88, bi.field_f);
         var12 = var11;
         var5 = var12;
         var5Lifetime1 = var11;
@@ -2684,7 +2684,7 @@ final class re {
         var3Lifetime1 = rl.field_c - hh.field_d;
         if (0 < MidiPcmStream.field_r) {
           if (rl.field_c > hh.field_d) {
-            var12Lifetime2 = var11 + "<br>" + vg.a(new String[]{Integer.toString(-hh.field_d + rl.field_c)}, 77, GameCanvas.field_f);
+            var12Lifetime2 = var11 + "<br>" + vg.substituteIndexedPlaceholders(new String[]{Integer.toString(-hh.field_d + rl.field_c)}, 77, GameCanvas.field_f);
             var14 = var12Lifetime2;
             var5Lifetime3 = var14;
             var5Lifetime3 = var12Lifetime2;
@@ -2715,14 +2715,14 @@ final class re {
           }
         }
         if (MidiPcmStream.field_r > 0) {
-          var5Lifetime3 = var5Lifetime3 + "<br>" + vg.a(new String[]{Integer.toString(MidiPcmStream.field_r)}, 99, hj.field_s);
+          var5Lifetime3 = var5Lifetime3 + "<br>" + vg.substituteIndexedPlaceholders(new String[]{Integer.toString(MidiPcmStream.field_r)}, 99, hj.field_s);
         }
         if (50 <= ArchiveSourceManager.field_i) {
           var6_ref_String = ArchiveSourceManager.d(24);
           var5Lifetime3 = var6_ref_String;
           var5Lifetime3 = var6_ref_String;
           if (var6_ref_String != null) {
-            var5Lifetime3 = var5Lifetime3 + "<br>" + vg.a(new String[]{var6_ref_String}, 120, UiWidget.field_j);
+            var5Lifetime3 = var5Lifetime3 + "<br>" + vg.substituteIndexedPlaceholders(new String[]{var6_ref_String}, 120, UiWidget.field_j);
           }
         }
         var6 = 25;
@@ -3665,7 +3665,7 @@ final class re {
         u.field_f[26] = FullscreenStatusDialog.field_bb;
         AccountRegistrationPanel.field_L.drawCentred(i.field_e.toUpperCase(), 320, 95, 16724736, -1);
         var4 = wl.b(25685);
-        var12 = vg.a(new String[]{Integer.toString(var4)}, 74, bi.field_f);
+        var12 = vg.substituteIndexedPlaceholders(new String[]{Integer.toString(var4)}, 74, bi.field_f);
         var5 = var12;
         var5Lifetime1 = var12;
         var5Lifetime2 = var12;
@@ -3674,24 +3674,24 @@ final class re {
             var4 = ArchiveSourceManager.field_i / 50;
             var5Lifetime2 = var12 + "<br>" + oa.field_j + FullscreenStatusDialog.a((byte) -80, var4);
             if (HostileSpawn.field_I) {
-              var13 = var5Lifetime2 + "<br>" + vg.a(new String[]{Integer.toString(rl.field_c - hh.field_d)}, 50, GameCanvas.field_f);
+              var13 = var5Lifetime2 + "<br>" + vg.substituteIndexedPlaceholders(new String[]{Integer.toString(rl.field_c - hh.field_d)}, 50, GameCanvas.field_f);
               var4 = ArchiveSourceManager.field_i / 50;
               var5Lifetime2 = var13 + "<br>" + oa.field_j + FullscreenStatusDialog.a((byte) -128, var4);
             }
           } else {
-            var13 = var5Lifetime2 + "<br>" + vg.a(new String[]{Integer.toString(rl.field_c - hh.field_d)}, 50, GameCanvas.field_f);
+            var13 = var5Lifetime2 + "<br>" + vg.substituteIndexedPlaceholders(new String[]{Integer.toString(rl.field_c - hh.field_d)}, 50, GameCanvas.field_f);
             var4 = ArchiveSourceManager.field_i / 50;
             var5Lifetime2 = var13 + "<br>" + oa.field_j + FullscreenStatusDialog.a((byte) -128, var4);
           }
         }
         if (MidiPcmStream.field_r > 0) {
-          var5Lifetime2 = var5Lifetime2 + "<br>" + vg.a(new String[]{"<col=ffffff>" + MidiPcmStream.field_r + "</col>"}, 84, o.field_j);
+          var5Lifetime2 = var5Lifetime2 + "<br>" + vg.substituteIndexedPlaceholders(new String[]{"<col=ffffff>" + MidiPcmStream.field_r + "</col>"}, 84, o.field_j);
         }
         if (ArchiveSourceManager.field_i >= 50) {
           var11 = ArchiveSourceManager.d(24);
           var6_ref_String = var11;
           if (var6_ref_String != null) {
-            var5Lifetime2 = var5Lifetime2 + "<br>" + vg.a(new String[]{var11}, 95, UiWidget.field_j);
+            var5Lifetime2 = var5Lifetime2 + "<br>" + vg.substituteIndexedPlaceholders(new String[]{var11}, 95, UiWidget.field_j);
           }
         }
         if (param1 == 9) {
@@ -3706,7 +3706,7 @@ final class re {
             stackIn_27_2 = ((StringBuilder) (Object) stackIn_21_2).append(RichTextWidget.a(ResizableModalDialog.a(stackIn_22_3, stackIn_25_4, false, IntHashTable.a((byte) 121)), -51, '#')[0]).append(" ");
             stackIn_28_3 = (0 == MidiPcmStream.field_r) ? false : true;
             stackIn_31_4 = (DelayedPacket.field_q.isEmpty(-20049)) ? false : true;
-            var14 = vg.a(stackIn_21_0, stackIn_21_1, ((StringBuilder) (Object) stackIn_27_2).append(RichTextWidget.a(ResizableModalDialog.a(stackIn_28_3, stackIn_31_4, false, IntHashTable.a((byte) 122)), -119, '#')[1]).toString());
+            var14 = vg.substituteIndexedPlaceholders(stackIn_21_0, stackIn_21_1, ((StringBuilder) (Object) stackIn_27_2).append(RichTextWidget.a(ResizableModalDialog.a(stackIn_28_3, stackIn_31_4, false, IntHashTable.a((byte) 122)), -119, '#')[1]).toString());
             ValidationStatusWidget.field_Z.drawParagraph(var14.toUpperCase(), 70, 165, 500, -8 + (-164 + param2), 16711680, -1, 1, 2, 12);
           }
         }
@@ -4101,9 +4101,9 @@ final class re {
           var10 += 38;
           var12 = wh.field_d;
           var13 = 16776960;
-          var17 = vg.a(new String[]{Integer.toString(wl.b(25685))}, 30, bi.field_f).toUpperCase();
+          var17 = vg.substituteIndexedPlaceholders(new String[]{Integer.toString(wl.b(25685))}, 30, bi.field_f).toUpperCase();
           ((BitmapFont) ((Object) var12)).drawCentred(var17, var9, var10, var13, -1);
-          var18 = vg.a(new String[]{Integer.toString(10 - hh.field_d)}, 28, GameCanvas.field_f).toUpperCase();
+          var18 = vg.substituteIndexedPlaceholders(new String[]{Integer.toString(10 - hh.field_d)}, 28, GameCanvas.field_f).toUpperCase();
           var10 += 26;
           ((BitmapFont) ((Object) var12)).drawCentred(var18, var9, var10, var13, -1);
           var19 = DirectByteStorage.field_m + FullscreenStatusDialog.a((byte) -67, ArchiveSourceManager.field_i / 50);
@@ -4125,14 +4125,14 @@ final class re {
               var21 = ki.field_d + FullscreenStatusDialog.a((byte) -78, var14);
               var22 = var21.toUpperCase();
               ((BitmapFont) ((Object) var12)).drawCentred(var22, var9, var10, var13, -1);
-              var23 = vg.a(new String[]{"<col=ffffff>" + MidiPcmStream.field_r + "</col>"}, 67, o.field_j.toUpperCase());
+              var23 = vg.substituteIndexedPlaceholders(new String[]{"<col=ffffff>" + MidiPcmStream.field_r + "</col>"}, 67, o.field_j.toUpperCase());
               var10 += 36;
               AccountRegistrationPanel.field_L.drawCentred(var23, var9, var10, var13, -1);
               var11 = ArchiveSourceManager.d(24);
               var10 += 36;
             }
             if (var11 != null) {
-              var24 = vg.a(new String[]{var11}, 65, UiWidget.field_j).toUpperCase();
+              var24 = vg.substituteIndexedPlaceholders(new String[]{var11}, 65, UiWidget.field_j).toUpperCase();
               if ((-4 + var6) < AccountRegistrationPanel.field_L.stringWidth(var24)) {
                 wh.field_d.drawParagraph(var24, var5 + 4, var10 - 35, var6 - 8, 100, var13, -1, 1, 0, 18);
                 if (var16 != 0) {

@@ -39,7 +39,7 @@ final class hb {
           try {
             var3 = "";
             if (param0 != null) {
-              var3 = j.a(false, param0);
+              var3 = j.formatCompactExceptionTrace(false, param0);
             }
             if (param2 != null) {
               if (param0 != null) {

@@ -71,7 +71,7 @@ final class ed {
         }
     }
 
-    final static int a(byte param0, int param1) {
+    final static int alignLengthToEightBytes(byte param0, int param1) {
         int var2 = 0;
         if (0 != (param1 & 7)) {
           var2 = -(7 & param1) + 8;

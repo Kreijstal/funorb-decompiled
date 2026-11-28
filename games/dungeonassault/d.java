@@ -72,7 +72,7 @@ final class d {
           }
         }
         if (!param0) {
-          sa.field_t = sc.a(80, var8, 5);
+          sa.field_t = sc.readHuffmanCompressedText(80, var8, 5);
           kp.field_a = null;
           return new la(param0);
         }

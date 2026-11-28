@@ -39,7 +39,7 @@ final class WhirlpoolHasher {
         var2 = 0;
         var3 = 0;
         while (var2 < 8) {
-          this.field_b[var2] = DequeWidgetContainer.bitwiseXor(MusicPatchPcmStream.a(255L, (long)this.field_j[7 + var3]), DequeWidgetContainer.bitwiseXor(DequeWidgetContainer.bitwiseXor(MusicPatchPcmStream.a((long)this.field_j[5 + var3], 255L) << 16, DequeWidgetContainer.bitwiseXor(MusicPatchPcmStream.a(4278190080L, (long)this.field_j[var3 + 4] << 24), DequeWidgetContainer.bitwiseXor(DequeWidgetContainer.bitwiseXor(MusicPatchPcmStream.a(280375465082880L, (long)this.field_j[var3 + 2] << 40), DequeWidgetContainer.bitwiseXor((long)this.field_j[var3] << 56, MusicPatchPcmStream.a((long)this.field_j[1 + var3] << 48, 71776119061217280L))), MusicPatchPcmStream.a(255L, (long)this.field_j[var3 + 3]) << 32))), MusicPatchPcmStream.a((long)this.field_j[6 + var3] << 8, 65280L)));
+          this.field_b[var2] = DequeWidgetContainer.bitwiseXor(MusicPatchPcmStream.bitwiseAnd(255L, (long)this.field_j[7 + var3]), DequeWidgetContainer.bitwiseXor(DequeWidgetContainer.bitwiseXor(MusicPatchPcmStream.bitwiseAnd((long)this.field_j[5 + var3], 255L) << 16, DequeWidgetContainer.bitwiseXor(MusicPatchPcmStream.bitwiseAnd(4278190080L, (long)this.field_j[var3 + 4] << 24), DequeWidgetContainer.bitwiseXor(DequeWidgetContainer.bitwiseXor(MusicPatchPcmStream.bitwiseAnd(280375465082880L, (long)this.field_j[var3 + 2] << 40), DequeWidgetContainer.bitwiseXor((long)this.field_j[var3] << 56, MusicPatchPcmStream.bitwiseAnd((long)this.field_j[1 + var3] << 48, 71776119061217280L))), MusicPatchPcmStream.bitwiseAnd(255L, (long)this.field_j[var3 + 3]) << 32))), MusicPatchPcmStream.bitwiseAnd((long)this.field_j[6 + var3] << 8, 65280L)));
           var3 += 8;
           var2++;
         }
@@ -113,7 +113,7 @@ final class WhirlpoolHasher {
           if (param1 != 0) {
             return false;
           }
-          NanoFrameTimer.a(var5, param1 ^ 108);
+          NanoFrameTimer.decodeSpriteGroup(var5, param1 ^ 108);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

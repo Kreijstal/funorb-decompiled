@@ -99,7 +99,7 @@ final class dq extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param2 = qe.a((byte) 36, '_', param2, "");
+          param2 = qe.replaceCharacter((byte) 36, '_', param2, "");
           if (param1 >= -53) {
             field_C = (String) null;
           }

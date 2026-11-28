@@ -375,7 +375,7 @@ abstract class ByteStorage {
               var2 = 60;
             }
           }
-          var3 = AgeValidator.a(new String[]{Integer.toString(uo.field_o + 1), Integer.toString(var2)}, lg.field_e, 3);
+          var3 = AgeValidator.substituteIndexedPlaceholders(new String[]{Integer.toString(uo.field_o + 1), Integer.toString(var2)}, lg.field_e, 3);
           go.field_l.drawCentred(var3, 559, 22, 0, -1);
           go.field_l.drawCentred(var3, 561, 22, 0, -1);
           go.field_l.drawCentred(var3, 560, 21, 0, -1);
@@ -457,13 +457,13 @@ abstract class ByteStorage {
             if (CrystalTile.field_o == 1) {
               var5Lifetime1 = null;
               if (uo.field_o == 19) {
-                var5Lifetime1 = AgeValidator.a(new String[]{"80C0FF", CipherPacketBuffer.field_t[0], CipherPacketBuffer.field_t[1]}, fb.field_e, 3);
+                var5Lifetime1 = AgeValidator.substituteIndexedPlaceholders(new String[]{"80C0FF", CipherPacketBuffer.field_t[0], CipherPacketBuffer.field_t[1]}, fb.field_e, 3);
               }
               if (39 == uo.field_o) {
-                var5Lifetime1 = AgeValidator.a(new String[]{"80C0FF", CipherPacketBuffer.field_t[1], CipherPacketBuffer.field_t[2]}, fb.field_e, 3);
+                var5Lifetime1 = AgeValidator.substituteIndexedPlaceholders(new String[]{"80C0FF", CipherPacketBuffer.field_t[1], CipherPacketBuffer.field_t[2]}, fb.field_e, 3);
               }
               if (uo.field_o == 59) {
-                var5Lifetime1 = AgeValidator.a(new String[]{"80C0FF", CipherPacketBuffer.field_t[2]}, of.field_G, 3);
+                var5Lifetime1 = AgeValidator.substituteIndexedPlaceholders(new String[]{"80C0FF", CipherPacketBuffer.field_t[2]}, of.field_G, 3);
               }
               if (69 == uo.field_o) {
                 var5Lifetime1 = PasswordValidator.field_n;

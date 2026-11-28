@@ -509,7 +509,7 @@ final class ArchiveSourceManager {
           if (Character.isISOControl(param0)) {
             return false;
           }
-          if (rf.a(param1, param0)) {
+          if (rf.isAsciiLetterOrDigit(param1, param0)) {
             return true;
           }
           var6 = pk.field_g;

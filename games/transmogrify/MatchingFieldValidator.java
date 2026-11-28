@@ -52,7 +52,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
 
     final static void b(byte param0) {
         int var1 = 118 / ((68 - param0) / 37);
-        pg.a(0);
+        NineSliceSpriteRenderer.a(0);
     }
 
     final rc getValidationStatus(int param0, String param1) {
@@ -73,7 +73,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_j instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_j)).getFieldValidator((byte) 113);
             if (var3 != null &&
-              var3.getValidationStatus(27835) != hi.field_b) {
+              var3.getValidationStatus(27835) != ClientConnectionState.field_b) {
               stackIn_7_0 = SocketConnector.field_d;
               return stackIn_7_0;
             }
@@ -81,7 +81,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (!param1.equals(this.field_j.field_k)) {
             stackIn_11_0 = SocketConnector.field_d;
           } else {
-            stackIn_11_0 = hi.field_b;
+            stackIn_11_0 = ClientConnectionState.field_b;
           }
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -121,7 +121,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_j instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_j)).getFieldValidator((byte) 94);
             if (var3 != null) {
-              if (var3.getValidationStatus(param0 ^ -27836) == hi.field_b &&
+              if (var3.getValidationStatus(param0 ^ -27836) == ClientConnectionState.field_b &&
                 !param1.equals(this.field_j.field_k)) {
                 stackIn_6_0 = AlphaWidgetContainer.field_C;
                 return stackIn_6_0;

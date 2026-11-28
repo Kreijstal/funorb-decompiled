@@ -71,7 +71,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
           var5Lifetime1 = ai.field_j[11] >> 8;
           var6Lifetime1 = sn.field_c << 4;
           var7Lifetime1 = 0;
-          var8Lifetime1 = rl.b(var6Lifetime1, (byte) -23) >> 8;
+          var8Lifetime1 = rl.sampleFixedPointSine(var6Lifetime1, (byte) -23) >> 8;
           var9Lifetime1 = tm.a(var6Lifetime1, 500) >> 8;
           if (qh.field_i != -1 &&
             IsaacRandom.field_h != -1) {

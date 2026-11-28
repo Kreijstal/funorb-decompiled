@@ -245,7 +245,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         }
     }
 
-    final static sj a(int param0, java.applet.Applet param1) {
+    final static sj readRememberedLoginMethod(int param0, java.applet.Applet param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;

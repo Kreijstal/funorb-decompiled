@@ -311,7 +311,7 @@ final class WhirlpoolHasher {
           try {
             var3 = "";
             if (param1 != null) {
-              var3 = fk.a(param1, -1);
+              var3 = fk.formatCompactExceptionTrace(param1, -1);
             }
             if (param0 != null) {
               if (param1 != null) {

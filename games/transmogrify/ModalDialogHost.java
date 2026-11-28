@@ -32,7 +32,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           if (ResizableModalDialog.field_L >= 10) {
             if (!StatefulWidgetStyle.isStartupLogoAnimationFinished(true)) {
               SoftwareRasterizer.clearRaster();
-              ub.a(320, 240, (byte) 116);
+              StartupLogoCompositor.drawStartupLogoAnimation(320, 240, (byte) 116);
               DelegatingCanvas.a(0, 0, (byte) 110, param2);
             } else {
               if (AlphaWidgetContainer.field_y == 0) {
@@ -48,7 +48,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
               kb.field_l = false;
               var3_int = 1;
             }
-            GuestPlayConfirmationForm.drawStartupProgressBar(BufferedSocket.field_a, (byte) -119, CachedArchiveSource.b(71), mh.getStartupLoadingMessage(100), var3_int != 0);
+            GuestPlayConfirmationForm.drawStartupProgressBar(BufferedSocket.field_a, (byte) -119, CachedArchiveSource.getStartupLoadingStagePercent(71), mh.getStartupLoadingMessage(100), var3_int != 0);
           }
           if (param1 <= 63) {
             var5 = (java.awt.Canvas) null;
@@ -76,58 +76,58 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final ModalDialog getTopOpenDialog(byte param0) {
         int var2;
-        tl var3;
+        IntrusiveDequeIterator var3;
         ModalDialog var4;
         int var5;
         var5 = Transmogrify.field_A ? 1 : 0;
         var2 = -31 % ((param0 + 59) / 47);
-        var3 = new tl(this.field_D);
-        var4 = (ModalDialog) (var3.c(-101));
+        var3 = new IntrusiveDequeIterator(this.field_D);
+        var4 = (ModalDialog) (var3.beginBackward(-101));
         while (var4 != null) {
           if (var4.field_A) {
             return var4;
           }
-          var4 = (ModalDialog) (var3.a(405142401));
+          var4 = (ModalDialog) (var3.nextBackward(405142401));
         }
         return null;
     }
 
     final void closeAllDialogs(int param0) {
         int var4 = Transmogrify.field_A ? 1 : 0;
-        tl var2 = new tl(this.field_D);
+        IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_D);
         if (param0 != 31410) {
           field_B = (String) null;
         }
-        ModalDialog var3 = (ModalDialog) (var2.c(-121));
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward(-121));
         while (var3 != null) {
           var3.field_A = false;
-          var3 = (ModalDialog) (var2.a(param0 ^ 405111091));
+          var3 = (ModalDialog) (var2.nextBackward(param0 ^ 405111091));
         }
         this.field_v = null;
     }
 
     final UiWidget getFocusedChild(byte param0) {
-        tl var2;
+        IntrusiveDequeIterator var2;
         ModalDialog var3;
         int var4;
         int var5;
         var5 = Transmogrify.field_A ? 1 : 0;
-        var2 = new tl(this.field_D);
+        var2 = new IntrusiveDequeIterator(this.field_D);
         var4 = 71 % ((51 - param0) / 48);
-        var3 = (ModalDialog) (var2.c(-116));
+        var3 = (ModalDialog) (var2.beginBackward(-116));
         while (var3 != null) {
           if (var3.field_A) {
             return var3.getFocusedChild(-116);
           }
-          var3 = (ModalDialog) (var2.a(405142401));
+          var3 = (ModalDialog) (var2.nextBackward(405142401));
         }
         return null;
     }
 
     final void advanceDialogs(int param0) {
         int var4 = Transmogrify.field_A ? 1 : 0;
-        tl var2 = new tl(this.field_D);
-        ModalDialog var3 = (ModalDialog) (var2.c(-116));
+        IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_D);
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward(-116));
         if (param0 != 0) {
           field_A = (String) null;
         }
@@ -135,7 +135,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           if (var3.advanceDialogAnimation(0)) {
             var3.unlink(param0 ^ 5);
           }
-          var3 = (ModalDialog) (var2.a(param0 ^ 405142401));
+          var3 = (ModalDialog) (var2.nextBackward(param0 ^ 405142401));
         }
         this.field_v = (UiWidget) ((Object) this.getTopOpenDialog((byte) -107));
     }
@@ -172,12 +172,12 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (this.field_q != null) {
           this.field_q.paintWidget(param0, param1, true, (byte) 126, (UiWidget) (this));
         }
-        tl var5 = new tl(this.field_D);
-        UiWidget var6 = (UiWidget) (var5.a((byte) 62));
+        IntrusiveDequeIterator var5 = new IntrusiveDequeIterator(this.field_D);
+        UiWidget var6 = (UiWidget) (var5.beginForward((byte) 62));
         int var7 = -24 % ((param3 - 77) / 34);
         while (var6 != null) {
           var6.drawWidget(param0 + this.field_p, this.field_n + param1, param2, (byte) -95);
-          var6 = (UiWidget) (var5.b(-29339));
+          var6 = (UiWidget) (var5.nextForward(-29339));
         }
     }
 
@@ -186,13 +186,13 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (param0 <= 124) {
           field_y = -112;
         }
-        tl var2 = new tl(this.field_D);
-        ModalDialog var3 = (ModalDialog) (var2.c(-120));
+        IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_D);
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward(-120));
         while (var3 != null) {
           if (var3.snapDialogAnimation((byte) -97)) {
             var3.unlink(5);
           }
-          var3 = (ModalDialog) (var2.a(405142401));
+          var3 = (ModalDialog) (var2.nextBackward(405142401));
         }
     }
 

@@ -133,7 +133,7 @@ final class fa {
         }
     }
 
-    final void a(byte param0, java.applet.Applet param1) {
+    final void rememberLoginMethod(byte param0, java.applet.Applet param1) {
         try {
           if (param0 > -94) {
             field_e = (RgbSprite) null;

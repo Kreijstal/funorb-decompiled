@@ -241,7 +241,7 @@ abstract class MouseWheelInput {
 
     abstract void detach(java.awt.Component param0, int param1);
 
-    final static boolean a(String param0, boolean param1) {
+    final static boolean openHttpUrlOnWindows(String param0, boolean param1) {
         String var2 = null;
         Exception var2_ref = null;
         RuntimeException var2_ref2 = null;

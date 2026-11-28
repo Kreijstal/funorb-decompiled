@@ -1599,7 +1599,7 @@ public final class HostileSpawn extends NetworkGameClient {
                       break scanLoop1;
                     }
                   }
-                  bh.field_g[18] = vg.a(new String[]{il.field_b[18]}, 91, TextInputField.field_Y);
+                  bh.field_g[18] = vg.substituteIndexedPlaceholders(new String[]{il.field_b[18]}, 91, TextInputField.field_Y);
                   break;
                 }
                 ArchiveSourceManager.field_j = null;

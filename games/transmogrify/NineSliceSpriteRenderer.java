@@ -1,19 +1,19 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pg {
+final class NineSliceSpriteRenderer {
     private Sprite[] field_c;
     static boolean field_a;
     static PacketBuffer field_b;
 
-    final void a(int param0, int param1, int param2, byte param3, int param4) {
+    final void drawNineSlice(int param0, int param1, int param2, byte param3, int param4) {
         ArchiveSourceManager.a(param4, this.field_c, -28018, param2, param1, param0);
         int var6 = 110 / ((-9 - param3) / 42);
     }
 
     final static void a(int param0) {
         if (param0 != 0) {
-          pg.clearStaticReferences((byte) -65);
+          NineSliceSpriteRenderer.clearStaticReferences((byte) -65);
           if (null != ResourceArchive.field_f) {
             ResourceArchive.field_f.snapAndPruneDialogs(param0 + 127);
             if (QueuedPayloadRequest.field_m != null) {
@@ -71,7 +71,7 @@ final class pg {
         field_b = null;
     }
 
-    pg(Sprite[] param0) {
+    NineSliceSpriteRenderer(Sprite[] param0) {
         try {
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {

@@ -43,7 +43,7 @@ final class IntrusiveDeque {
               return;
             }
             if (PlatformTaskDispatcher.field_m.startsWith("win") &&
-              ValidationStatusIcon.a(param2, 873140897)) {
+              ValidationStatusIcon.openHttpUrlOnWindows(param2, 873140897)) {
               return;
             }
             try {

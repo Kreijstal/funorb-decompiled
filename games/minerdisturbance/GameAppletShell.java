@@ -357,7 +357,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                mb.a((byte) -71);
+                mb.recordMaximumHeapMegabytes((byte) -71);
                 this.c(-10);
                 ResourceArchive.field_e = ab.a((byte) -98, nk.field_x, (java.awt.Component) ((Object) ef.field_c), ml.field_a);
                 this.initializeClient(47);

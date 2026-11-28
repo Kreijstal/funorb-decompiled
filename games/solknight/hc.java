@@ -176,7 +176,7 @@ final class hc {
               ByteArrayPoolSupport.field_b[1] = 5;
             }
           } else {
-            var3_int = bk.a((byte) 3, LoginPanel.a(AccountRequestState.field_f, new String[]{"<br><%0><br>"}, -63), LabeledWidgetContainer.field_H, SingleChildWidgetContainer.field_A, w.field_c);
+            var3_int = bk.a((byte) 3, LoginPanel.substituteIndexedPlaceholders(AccountRequestState.field_f, new String[]{"<br><%0><br>"}, -63), LabeledWidgetContainer.field_H, SingleChildWidgetContainer.field_A, w.field_c);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(w.field_c[var5])) {
@@ -192,7 +192,7 @@ final class hc {
             ArrayBlockSupport.copyObjectRange(w.field_c, 0, ak.field_b, 0, var4);
             qc.field_h = new String[-1 + (var3_int - var4)];
             ArrayBlockSupport.copyObjectRange(w.field_c, var4 + 1, qc.field_h, 0, -var4 + (var3_int - 1));
-            var3_int = bk.a((byte) 3, LoginPanel.a(ff.field_f, new String[]{"<br><%0><br>"}, -63), LabeledWidgetContainer.field_H, SingleChildWidgetContainer.field_A, w.field_c);
+            var3_int = bk.a((byte) 3, LoginPanel.substituteIndexedPlaceholders(ff.field_f, new String[]{"<br><%0><br>"}, -63), LabeledWidgetContainer.field_H, SingleChildWidgetContainer.field_A, w.field_c);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(w.field_c[var5])) {

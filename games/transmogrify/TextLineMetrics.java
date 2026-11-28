@@ -36,14 +36,14 @@ final class TextLineMetrics {
             MidiNoteMask.field_g = param7;
             AchievementUnlockEvent.field_h = param2;
             WeightedLruCache.field_c = param13;
-            l.field_b = param4;
+            LogoPoseCalculator.field_b = param4;
             NanoFrameTimer.field_p = param0;
             AsyncUrlDownload.field_k = param3;
-            if (null == l.field_b.field_v) {
+            if (null == LogoPoseCalculator.field_b.field_v) {
               return;
             }
             try {
-              DelegatingCanvas.field_b = new BufferedRandomAccessFile(l.field_b.field_v, 64, 0);
+              DelegatingCanvas.field_b = new BufferedRandomAccessFile(LogoPoseCalculator.field_b.field_v, 64, 0);
               return;
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

@@ -255,7 +255,7 @@ final class wp extends tga {
             }
             if (gd.field_n[0][2].field_E) {
               if (!ZombiesEvent.d(-117)) {
-                MusicPatchPcmStream.field_m = lga.a(true, new String[]{SnowAnimation.field_w.field_Jb}, wa.field_o);
+                MusicPatchPcmStream.field_m = lga.substituteIndexedPlaceholders(true, new String[]{SnowAnimation.field_w.field_Jb}, wa.field_o);
               } else {
                 MusicPatchPcmStream.field_m = qd.field_p;
               }
@@ -565,7 +565,7 @@ final class wp extends tga {
                     if (var11 != 0) {
                       var22_int = -FullHealSpecial.field_q + gma.field_c[var7][var9];
                       if (1 != var22_int) {
-                        var21 = lga.a(true, new String[]{Integer.toString(var22_int)}, tv.field_p);
+                        var21 = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(var22_int)}, tv.field_p);
                         var31 = var21;
                         var21 = var31;
                         var31Lifetime1 = var21;
@@ -575,7 +575,7 @@ final class wp extends tga {
                       }
                     }
                     if (var12 != 0) {
-                      var31_ref = lga.a(true, new String[]{Integer.toString(wk.field_a), Integer.toString(DropTargetWidgetContainer.field_F[var7][var9])}, oca.field_o);
+                      var31_ref = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(wk.field_a), Integer.toString(DropTargetWidgetContainer.field_F[var7][var9])}, oca.field_o);
                       var21 = var31_ref;
                       var21 = var31_ref;
                       if (var21 != null) {
@@ -633,7 +633,7 @@ final class wp extends tga {
                     }
                   }
                   if (var23 == 0) {
-                    var21 = lga.a(true, new String[]{(String) (var22)}, SplitEvent.field_s);
+                    var21 = lga.substituteIndexedPlaceholders(true, new String[]{(String) (var22)}, SplitEvent.field_s);
                   } else {
                     var21 = gf.field_i + (String) (var22);
                   }

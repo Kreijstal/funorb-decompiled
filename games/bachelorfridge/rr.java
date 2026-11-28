@@ -30,7 +30,7 @@ final class rr extends AnimationNode {
         var2 = var2 + this.field_j.field_s.field_b;
         var3 = var3 + this.field_j.field_s.field_B;
         int var4 = (this.field_w & 13) >> 3;
-        int var5 = (via.a(this.field_w << 8, (byte) 65) >> 13) + 64;
+        int var5 = (via.sampleFixedPointSine(this.field_w << 8, (byte) 65) >> 13) + 64;
         if (this.field_w < 0) {
           var6 = var5;
           if (this.field_w > -32) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wh extends InteractiveWidget {
+final class DialWidget extends InteractiveWidget {
     int field_B;
     int field_H;
     int field_A;
@@ -11,7 +11,7 @@ final class wh extends InteractiveWidget {
     static String[] field_F;
     int field_D;
 
-    final static MenuTheme a(byte param0) {
+    final static MenuTheme getTooltipTheme(byte param0) {
         int var1 = 0;
         int var1Lifetime1;
         if (null != GameApplet.field_i) {
@@ -93,7 +93,7 @@ final class wh extends InteractiveWidget {
         }
     }
 
-    final static void e(byte param0) {
+    final static void mapPunctuationKeys(byte param0) {
         SocketArchiveNetworkClient.field_w[46] = 72;
         SocketArchiveNetworkClient.field_w[61] = 27;
         SocketArchiveNetworkClient.field_w[91] = 42;
@@ -109,7 +109,7 @@ final class wh extends InteractiveWidget {
         SocketArchiveNetworkClient.field_w[93] = 43;
     }
 
-    final static void f(byte param0) {
+    final static void returnLastTileToRack(byte param0) {
         int var2 = 0;
         LetterTile dupTemp$1 = null;
         Object var1 = null;
@@ -119,7 +119,7 @@ final class wh extends InteractiveWidget {
         try {
           var1 = null;
           if (param0 != 104) {
-            wh.clearStaticReferences(86);
+            DialWidget.clearStaticReferences(86);
           }
           for (var2 = 11; var2 >= 0; var2--) {
             dupTemp$1 = SoundPlaybackNode.submissionRack.tiles[var2];
@@ -138,7 +138,7 @@ final class wh extends InteractiveWidget {
         }
     }
 
-    private wh() throws Throwable {
+    private DialWidget() throws Throwable {
         throw new Error();
     }
 

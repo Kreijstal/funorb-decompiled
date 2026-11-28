@@ -40,7 +40,7 @@ final class IntrusiveDeque {
         return null;
     }
 
-    final static Sprite[] a(int param0, int param1, ResourceArchive param2, byte param3) {
+    final static Sprite[] loadSpritesFromArchive(int param0, int param1, ResourceArchive param2, byte param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -143,7 +143,7 @@ final class IntrusiveDeque {
         return null;
     }
 
-    final static boolean a(CharSequence param0, int param1) {
+    final static boolean canParseDecimalInt(CharSequence param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -255,7 +255,7 @@ final class IntrusiveDeque {
           return var2;
         }
         CharSequence var3 = (CharSequence) null;
-        IntrusiveDeque.a((CharSequence) null, 11);
+        IntrusiveDeque.canParseDecimalInt((CharSequence) null, 11);
         var2.unlink(5);
         return var2;
     }
@@ -266,7 +266,7 @@ final class IntrusiveDeque {
         this.sentinel.next = this.sentinel;
     }
 
-    final static void e(int param0) {
+    final static void decreaseSoundEffectVolume(int param0) {
         int var1 = 0;
         int var1Lifetime1;
         if (param0 > -65) {

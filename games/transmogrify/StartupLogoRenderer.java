@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class f {
+final class StartupLogoRenderer {
     static int field_a;
     static PlatformTaskDispatcher field_b;
 
-    final static void a(byte param0) {
+    final static void drawStartupLogoMeshes(byte param0) {
         int var15 = 0;
         int var17_int = 0;
         int var18 = 0;
@@ -44,7 +44,7 @@ final class f {
         int var13Lifetime1;
         var19 = Transmogrify.field_A ? 1 : 0;
         try {
-          rk.field_n = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
+          GameScenarioDefinition.field_n = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
           var1_int = StandardContentDialog.field_eb.length;
           var21 = new int[var1_int];
           var20 = var21;
@@ -53,33 +53,33 @@ final class f {
             var4_ref_e = StandardContentDialog.field_eb[var3];
             var17 = var4_ref_e;
             var4_ref_e.computeVertexBounds(22856);
-            l.a(var3, -87);
+            LogoPoseCalculator.computeLogoPartPose(var3, -87);
             var5 = var4_ref_e.field_t + var4_ref_e.field_P >> 1;
             var6 = var4_ref_e.field_O + var4_ref_e.field_u >> 1;
             var7 = var4_ref_e.field_i + var4_ref_e.field_k >> 1;
-            var8 = rk.field_n[9] >> 2;
-            var9 = rk.field_n[10] >> 2;
-            var10_int = rk.field_n[11] >> 2;
+            var8 = GameScenarioDefinition.field_n[9] >> 2;
+            var9 = GameScenarioDefinition.field_n[10] >> 2;
+            var10_int = GameScenarioDefinition.field_n[11] >> 2;
             var11 = var10_int * GzipDecompressor.field_a[5] + var9 * GzipDecompressor.field_a[4] + var8 * GzipDecompressor.field_a[3] >> 14;
             var12 = var9 * GzipDecompressor.field_a[7] + GzipDecompressor.field_a[6] * var8 + GzipDecompressor.field_a[8] * var10_int >> 14;
             var13 = GzipDecompressor.field_a[9] * var8 - (-(var9 * GzipDecompressor.field_a[10]) - GzipDecompressor.field_a[11] * var10_int) >> 14;
             var2[var3] = var13 * var7 + var6 * var12 + var11 * var5 >> 16;
           }
-          var3Lifetime1 = rk.field_n[9] >> 8;
-          var4 = rk.field_n[10] >> 8;
-          var5Lifetime1 = rk.field_n[11] >> 8;
+          var3Lifetime1 = GameScenarioDefinition.field_n[9] >> 8;
+          var4 = GameScenarioDefinition.field_n[10] >> 8;
+          var5Lifetime1 = GameScenarioDefinition.field_n[11] >> 8;
           var6Lifetime1 = MusicPatch.field_l << 4;
           if (param0 != 16) {
-            f.clearStaticReferences(true);
+            StartupLogoRenderer.clearStaticReferences(true);
           }
           var7Lifetime1 = 0;
-          var8Lifetime1 = pe.a(4096, var6Lifetime1) >> 8;
+          var8Lifetime1 = HuffmanDecoder.sampleFixedPointSine(4096, var6Lifetime1) >> 8;
           var9Lifetime1 = DualLinkNode.a(-124, var6Lifetime1) >> 8;
           if (PacketBuffer.field_j != -1 &&
-            -1 != bk.field_a) {
+            -1 != SecondaryLinkDeque.field_a) {
             var7Lifetime1 = -320 + PacketBuffer.field_j;
             var9Lifetime1 = -128;
-            var8Lifetime1 = 240 - bk.field_a;
+            var8Lifetime1 = 240 - SecondaryLinkDeque.field_a;
           }
           var10 = 256.0 / Math.sqrt((double)(var9Lifetime1 * var9Lifetime1 + (var8Lifetime1 * var8Lifetime1 + var7Lifetime1 * var7Lifetime1)));
           var7Lifetime1 = (int)((double)var7Lifetime1 * var10);
@@ -101,11 +101,11 @@ final class f {
             }
             var21[var16] = -2147483648;
             var17Lifetime1 = StandardContentDialog.field_eb[var16];
-            l.a(var16, -95);
+            LogoPoseCalculator.computeLogoPartPose(var16, -95);
             for (var18 = 0; 3 > var18; var18++) {
               GzipDecompressor.field_a[var18] = GzipDecompressor.field_a[var18] + ae.field_a[var15][var18];
             }
-            gg.a((byte) 119, rk.field_n, true, false, var17Lifetime1, false, GzipDecompressor.field_a);
+            StartupResourceLoader.projectMeshAndBucketFaces((byte) 119, GameScenarioDefinition.field_n, true, false, var17Lifetime1, false, GzipDecompressor.field_a);
             MenuTheme.shadeMeshFacesAndRasterize(var12Lifetime1, var14, var7Lifetime1, var8Lifetime1, -110, var13Lifetime1, var17Lifetime1, var9Lifetime1);
           }
           return;
@@ -123,7 +123,7 @@ final class f {
         field_b = null;
     }
 
-    final static IndexedSprite a(int param0) {
+    final static IndexedSprite createDecodedIndexedSprite(int param0) {
         IndexedSprite var1 = new IndexedSprite(NetworkArchiveRequest.field_y, FullscreenStatusDialog.field_U, BufferedSocket.field_j[0], Bzip2State.field_a[0], ql.field_b[0], wk.field_b[param0], Bzip2State.field_K[0], EditableTextField.field_D);
         MidiNoteMask.d(param0 ^ 9);
         return var1;

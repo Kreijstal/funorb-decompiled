@@ -13,7 +13,7 @@ final class ni {
     static DefaultTextWidgetRenderer field_d;
     String field_g;
 
-    final static String a(String[] args, int param1, String param2) {
+    final static String substituteIndexedPlaceholders(String[] args, int param1, String param2) {
         StringBuilder discarded$2 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
@@ -48,7 +48,7 @@ final class ni {
             var6_int = param2.indexOf("<%", var5);
             if (var6_int >= 0) {
               for (var5 = 2 + var6_int; var5 < var3_int; var5++) {
-                if (qb.a(param2.charAt(var5), true)) {
+                if (qb.isAsciiDigit(param2.charAt(var5), true)) {
                   continue;
                 }
                 break;
@@ -82,7 +82,7 @@ final class ni {
             }
             stackIn_17_0 = 2 + var8Lifetime1;
             for (var5Lifetime1 = stackIn_17_0; var5Lifetime1 < var3_int; var5Lifetime1++) {
-              if (qb.a(param2.charAt(var5Lifetime1), true)) {
+              if (qb.isAsciiDigit(param2.charAt(var5Lifetime1), true)) {
                 continue;
               }
               break;

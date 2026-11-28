@@ -53,7 +53,7 @@ final class AgeValidator extends TextFieldValidator {
             this.getValidationStatus(81, (String) null);
           }
           var5 = (CharSequence) ((Object) param1);
-          if (!IntrusiveDeque.a(var5, 100)) {
+          if (!IntrusiveDeque.canParseDecimalInt(var5, 100)) {
             stackIn_4_0 = SocketConnector.field_d;
             return stackIn_4_0;
           }
@@ -61,7 +61,7 @@ final class AgeValidator extends TextFieldValidator {
           var3_int = aa.parseDecimalInt(97, var6);
           if (var3_int > 0 &&
             var3_int <= 130) {
-            return hi.field_b;
+            return ClientConnectionState.field_b;
           }
           stackIn_9_0 = SocketConnector.field_d;
           return stackIn_9_0;

@@ -157,7 +157,7 @@ final class GzipDecompressor {
           if (0 >= BoardChange.field_g.length()) {
             return true;
           }
-          SleepSpecial.a(BoardChange.field_g, param1 ^ 5, BoardChange.field_g.length() - 1, ' ');
+          SleepSpecial.resizeBuilderWithPadding(BoardChange.field_g, param1 ^ 5, BoardChange.field_g.length() - 1, ' ');
           return true;
         }
         var4 = dla.field_j;
@@ -210,12 +210,12 @@ final class GzipDecompressor {
               var5Lifetime1 = var5Lifetime1 - dc.field_r.stringWidth(var23Lifetime3Lifetime2);
               if (var11 != 0) {
                 var49 = (CharSequence) ((Object) bd.field_k);
-                var24 = lga.a(true, new String[]{PacketBuffer.a(var49, 7995)}, iia.field_q);
+                var24 = lga.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var49, 7995)}, iia.field_q);
                 var26Lifetime6Lifetime3 = var24;
                 var7Lifetime1Lifetime6 = var26Lifetime6Lifetime3;
                 var26Lifetime6Lifetime3 = var24;
                 var7Lifetime1Lifetime6 = var26Lifetime6Lifetime3;
-                var25 = lga.a(true, new String[]{var15}, wla.field_n);
+                var25 = lga.substituteIndexedPlaceholders(true, new String[]{var15}, wla.field_n);
                 var26Lifetime6Lifetime3 = var25;
                 var7Lifetime1Lifetime6 = var26Lifetime6Lifetime3;
                 var26Lifetime6Lifetime3 = var25;
@@ -240,10 +240,10 @@ final class GzipDecompressor {
                   var5Lifetime1 = var5Lifetime1 - dc.field_r.stringWidth(var30);
                   if (var11 != 0) {
                     var50 = (CharSequence) ((Object) bd.field_k);
-                    var31 = lga.a(true, new String[]{PacketBuffer.a(var50, 7995)}, iia.field_q);
+                    var31 = lga.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var50, 7995)}, iia.field_q);
                     var7Lifetime1Lifetime6 = var31;
                     var7Lifetime1Lifetime6 = var31;
-                    var32 = lga.a(true, new String[]{var15}, wla.field_n);
+                    var32 = lga.substituteIndexedPlaceholders(true, new String[]{var15}, wla.field_n);
                     var7Lifetime1Lifetime6 = var32;
                     var7Lifetime1Lifetime6 = var32;
                     var9 = dc.field_r.stringWidth(var31);
@@ -254,7 +254,7 @@ final class GzipDecompressor {
                     var5Lifetime1 = var5Lifetime1 - var9;
                   }
                   if (var5Lifetime1 < dc.field_r.stringWidth(BoardChange.field_g.toString())) {
-                    SleepSpecial.a(BoardChange.field_g, 4, -1 + BoardChange.field_g.length(), ' ');
+                    SleepSpecial.resizeBuilderWithPadding(BoardChange.field_g, 4, -1 + BoardChange.field_g.length(), ' ');
                   }
                   return true;
                 }
@@ -262,17 +262,17 @@ final class GzipDecompressor {
                   null != jc.field_n) {
                   var7Lifetime1Lifetime6 = "[" + jc.field_n + "] ";
                   if (var11 != 0) {
-                    var7Lifetime1Lifetime6 = "[" + lga.a(true, new String[]{SnowAnimation.field_w.field_Jb}, HomingMissileSpecial.field_r) + "] ";
+                    var7Lifetime1Lifetime6 = "[" + lga.substituteIndexedPlaceholders(true, new String[]{SnowAnimation.field_w.field_Jb}, HomingMissileSpecial.field_r) + "] ";
                   }
                 } else {
-                  var7Lifetime1Lifetime6 = "[" + lga.a(true, new String[]{SnowAnimation.field_w.field_Jb}, HomingMissileSpecial.field_r) + "] ";
+                  var7Lifetime1Lifetime6 = "[" + lga.substituteIndexedPlaceholders(true, new String[]{SnowAnimation.field_w.field_Jb}, HomingMissileSpecial.field_r) + "] ";
                 }
                 var33 = var7Lifetime1Lifetime6 + var17 + ": ";
                 var5Lifetime1 = var5Lifetime1 - dc.field_r.stringWidth(var33);
                 if (var11 != 0) {
                   var51 = (CharSequence) ((Object) bd.field_k);
-                  var34 = lga.a(true, new String[]{PacketBuffer.a(var51, 7995)}, iia.field_q);
-                  var35 = lga.a(true, new String[]{var15}, wla.field_n);
+                  var34 = lga.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var51, 7995)}, iia.field_q);
+                  var35 = lga.substituteIndexedPlaceholders(true, new String[]{var15}, wla.field_n);
                   var9 = dc.field_r.stringWidth(var34);
                   var10 = dc.field_r.stringWidth(var35);
                   if (var10 >= var9) {
@@ -291,10 +291,10 @@ final class GzipDecompressor {
               var5Lifetime1 = var5Lifetime1 - dc.field_r.stringWidth(var36);
               if (var11 != 0) {
                 var52 = (CharSequence) ((Object) bd.field_k);
-                var37 = lga.a(true, new String[]{PacketBuffer.a(var52, 7995)}, iia.field_q);
+                var37 = lga.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var52, 7995)}, iia.field_q);
                 var7Lifetime1Lifetime6 = var37;
                 var7Lifetime1Lifetime6 = var37;
-                var38 = lga.a(true, new String[]{var15}, wla.field_n);
+                var38 = lga.substituteIndexedPlaceholders(true, new String[]{var15}, wla.field_n);
                 var7Lifetime1Lifetime6 = var38;
                 var7Lifetime1Lifetime6 = var38;
                 var9 = dc.field_r.stringWidth(var37);
@@ -310,17 +310,17 @@ final class GzipDecompressor {
               null != jc.field_n) {
               var7Lifetime1Lifetime6 = "[" + jc.field_n + "] ";
               if (var11 != 0) {
-                var7Lifetime1Lifetime6 = "[" + lga.a(true, new String[]{SnowAnimation.field_w.field_Jb}, HomingMissileSpecial.field_r) + "] ";
+                var7Lifetime1Lifetime6 = "[" + lga.substituteIndexedPlaceholders(true, new String[]{SnowAnimation.field_w.field_Jb}, HomingMissileSpecial.field_r) + "] ";
               }
             } else {
-              var7Lifetime1Lifetime6 = "[" + lga.a(true, new String[]{SnowAnimation.field_w.field_Jb}, HomingMissileSpecial.field_r) + "] ";
+              var7Lifetime1Lifetime6 = "[" + lga.substituteIndexedPlaceholders(true, new String[]{SnowAnimation.field_w.field_Jb}, HomingMissileSpecial.field_r) + "] ";
             }
             var39 = var7Lifetime1Lifetime6 + var17 + ": ";
             var5Lifetime1 = var5Lifetime1 - dc.field_r.stringWidth(var39);
             if (var11 != 0) {
               var53 = (CharSequence) ((Object) bd.field_k);
-              var40 = lga.a(true, new String[]{PacketBuffer.a(var53, 7995)}, iia.field_q);
-              var41 = lga.a(true, new String[]{var15}, wla.field_n);
+              var40 = lga.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var53, 7995)}, iia.field_q);
+              var41 = lga.substituteIndexedPlaceholders(true, new String[]{var15}, wla.field_n);
               var9 = dc.field_r.stringWidth(var40);
               var10 = dc.field_r.stringWidth(var41);
               if (var10 >= var9) {
@@ -332,8 +332,8 @@ final class GzipDecompressor {
             }
           } else {
             var53 = (CharSequence) ((Object) bd.field_k);
-            var40 = lga.a(true, new String[]{PacketBuffer.a(var53, 7995)}, iia.field_q);
-            var41 = lga.a(true, new String[]{var15}, wla.field_n);
+            var40 = lga.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var53, 7995)}, iia.field_q);
+            var41 = lga.substituteIndexedPlaceholders(true, new String[]{var15}, wla.field_n);
             var9 = dc.field_r.stringWidth(var40);
             var10 = dc.field_r.stringWidth(var41);
             if (var10 >= var9) {
@@ -349,7 +349,7 @@ final class GzipDecompressor {
         if (var5Lifetime1 >= dc.field_r.stringWidth(BoardChange.field_g.toString())) {
           return true;
         }
-        SleepSpecial.a(BoardChange.field_g, 4, -1 + BoardChange.field_g.length(), ' ');
+        SleepSpecial.resizeBuilderWithPadding(BoardChange.field_g, 4, -1 + BoardChange.field_g.length(), ' ');
         return true;
     }
 
@@ -379,52 +379,52 @@ final class GzipDecompressor {
         RuntimeException var3 = null;
         try {
           if (param1 == 1) {
-            stackIn_3_0 = lga.a(true, new String[]{param0}, DisableEvent.field_r);
+            stackIn_3_0 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, DisableEvent.field_r);
             return stackIn_3_0;
           }
           if (param1 == 2) {
-            stackIn_7_0 = lga.a(true, new String[]{param0}, HuffmanCodec.field_e);
+            stackIn_7_0 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, HuffmanCodec.field_e);
             return stackIn_7_0;
           }
           if (param1 == 3) {
-            stackIn_10_0 = lga.a(true, new String[]{param0}, BoardTile.field_c);
+            stackIn_10_0 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, BoardTile.field_c);
             return stackIn_10_0;
           }
           if (param1 == 4) {
-            stackIn_13_0 = lga.a(true, new String[]{param0}, GameClock.field_b);
+            stackIn_13_0 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, GameClock.field_b);
             return stackIn_13_0;
           }
           if (param1 == 5) {
-            stackIn_16_0 = lga.a(true, new String[]{param0}, gw.field_c);
+            stackIn_16_0 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, gw.field_c);
             return stackIn_16_0;
           }
           if (param2 != -1) {
             field_a = (UiComponent) null;
           }
           if (param1 == 6) {
-            stackIn_22_0 = lga.a(true, new String[]{param0}, fr.field_s);
+            stackIn_22_0 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, fr.field_s);
             return stackIn_22_0;
           }
           if (param1 == 7) {
-            stackIn_25_0 = lga.a(true, new String[]{param0}, AttackOrder.field_i);
+            stackIn_25_0 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, AttackOrder.field_i);
             return stackIn_25_0;
           }
           if (param1 == 8) {
-            stackIn_28_0 = lga.a(true, new String[]{param0}, NanoGameClock.field_j);
+            stackIn_28_0 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, NanoGameClock.field_j);
             return stackIn_28_0;
           }
           if (param1 == 11) {
-            stackIn_31_0 = lga.a(true, new String[]{param0}, DamagePopupAnimation.field_o);
+            stackIn_31_0 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, DamagePopupAnimation.field_o);
             return stackIn_31_0;
           }
           if (param1 == 12) {
-            stackIn_34_0 = lga.a(true, new String[]{param0}, rr.field_x);
+            stackIn_34_0 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, rr.field_x);
             return stackIn_34_0;
           }
           if (13 != param1) {
             return null;
           }
-          stackIn_38_0 = lga.a(true, new String[]{param0}, PcmOutputWorker.field_a);
+          stackIn_38_0 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, PcmOutputWorker.field_a);
           return stackIn_38_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

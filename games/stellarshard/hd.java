@@ -7,7 +7,7 @@ final class hd {
     static int[] field_d;
     static int[] field_a;
 
-    final static int a(int param0, int param1) {
+    final static int sampleFixedPointSine(int param0, int param1) {
         int stackIn_5_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_15_0 = 0;
@@ -29,7 +29,7 @@ final class hd {
           }
           return stackIn_15_0;
         }
-        hd.a(-38, -105);
+        hd.sampleFixedPointSine(-38, -105);
         param0 = param0 & 8191;
         if (param0 < 4096) {
           if (param0 >= 2048) {

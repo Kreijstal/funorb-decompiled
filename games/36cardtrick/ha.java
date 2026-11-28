@@ -187,10 +187,10 @@ final class ha {
               ra.field_b = ad.field_q;
               if (sh.field_k.a((byte) -24) != tf.field_o) {
                 if (sh.field_k.a((byte) -24) == SectorCacheStore.field_h) {
-                  oj.field_e.a(PasswordValidator.g(-120), 0);
+                  oj.field_e.rememberLoginMethod(PasswordValidator.g(-120), 0);
                 }
               } else {
-                IntHashTable.field_c.a(PasswordValidator.g(-125), 0);
+                IntHashTable.field_c.rememberLoginMethod(PasswordValidator.g(-125), 0);
               }
               UiWidget.field_w = false;
               if (var11 != null) {

@@ -113,7 +113,7 @@ final class dd {
             }
             if (var4 != 0) {
               if (ta.field_b) {
-                param1 = LoginPanel.a(jc.field_a, new String[]{param1}, -63);
+                param1 = LoginPanel.substituteIndexedPlaceholders(jc.field_a, new String[]{param1}, -63);
               }
               if (DisplayNameSelectionPanel.field_G) {
                 param1 = ValidationStatusIcon.field_L;

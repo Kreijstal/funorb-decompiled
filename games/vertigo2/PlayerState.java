@@ -199,14 +199,14 @@ final class PlayerState {
           this.field_J != 7) {
           var19 = DefaultTextWidgetRenderer.field_s;
           if (6 == this.field_J) {
-            var8_ref_String = Vertigo2.a(new String[]{Integer.toString(this.field_t / 50)}, jd.field_c, -18);
+            var8_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(this.field_t / 50)}, jd.field_c, -18);
             var19.a(var8_ref_String, 16777215, -1, 320, 240, 2);
             return;
           }
           if (2 != param0 &&
             3 != param0) {
             tn.field_i.draw(10, 10);
-            DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 75, -1, tn.field_i.field_x + 15, Vertigo2.a(new String[]{Integer.toString(this.field_ab)}, MenuSelectionCursor.field_k, 109), 10 + (DefaultTextWidgetRenderer.field_s.field_k + 10));
+            DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 75, -1, tn.field_i.field_x + 15, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(this.field_ab)}, MenuSelectionCursor.field_k, 109), 10 + (DefaultTextWidgetRenderer.field_s.field_k + 10));
           }
           var8 = td.field_c.field_C;
           var9 = 0;
@@ -246,19 +246,19 @@ final class PlayerState {
             var13 = var20.length();
             var14 = 6;
             var15 = new StringBuilder(var14);
-            w.a(true, ' ', var14, var15);
+            w.resizeBuilderWithPadding(true, ' ', var14, var15);
             for (var16 = 0; -var13 + var14 > var16; var16++) {
               var15.setCharAt(var16, '0');
             }
             for (var16Lifetime1 = -var13 + var14; var14 > var16Lifetime1; var16Lifetime1++) {
               var15.setCharAt(var16Lifetime1, var20.charAt(var16Lifetime1 - (var14 - var13)));
             }
-            var11 = Vertigo2.a(new String[]{var15.toString()}, mj.field_a, -124);
+            var11 = Vertigo2.substituteIndexedPlaceholders(new String[]{var15.toString()}, mj.field_a, -124);
           } else {
             var18 = Integer.toString(param2);
             var12_ref_String = var18;
             var13_ref_String = Integer.toString(param5);
-            var11 = Vertigo2.a(new String[]{var18, var13_ref_String}, kb.field_f, 3);
+            var11 = Vertigo2.substituteIndexedPlaceholders(new String[]{var18, var13_ref_String}, kb.field_f, 3);
             if (this.field_R) {
               wi.field_j[30][0].drawPerspective(0, 2047 - Math.abs((2 * this.field_D & 511) - 255), 0, 0, -270, -75, 500, 0L);
             }
@@ -269,7 +269,7 @@ final class PlayerState {
             DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 109, -1, -var12 + 620, var11, -2 + DefaultTextWidgetRenderer.field_s.field_k + 16);
           }
           if (0 < this.field_H) {
-            var21 = Vertigo2.a(new String[]{MusicPatchEnvelope.a(-126, true, false, this.field_H)}, mc.field_f, -114);
+            var21 = Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.a(-126, true, false, this.field_H)}, mc.field_f, -114);
             var13Lifetime1 = DefaultTextWidgetRenderer.field_s.a(1, var21);
             FullscreenFocusCanvas.a(false, -var13Lifetime1 + 620, var13Lifetime1, 10);
             DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 61, -1, -var13Lifetime1 + 620, var21, DefaultTextWidgetRenderer.field_s.field_k + 16 - 2);

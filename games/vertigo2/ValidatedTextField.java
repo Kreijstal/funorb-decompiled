@@ -123,7 +123,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             return stackIn_10_0;
           }
           if (UiWidget.b(param0, 109)) {
-            stackIn_13_0 = Vertigo2.a(new String[]{param0}, RasterBuffer.field_f, 55);
+            stackIn_13_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param0}, RasterBuffer.field_f, 55);
             return stackIn_13_0;
           }
           if (vd.field_a >= param2) {
@@ -131,7 +131,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             return stackIn_17_0;
           }
           if (c.a(param0, (byte) -116)) {
-            stackIn_21_0 = Vertigo2.a(new String[]{param0}, wb.field_C, -4);
+            stackIn_21_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param0}, wb.field_C, -4);
             return stackIn_21_0;
           }
           var5 = uh.field_Wb;

@@ -9,7 +9,7 @@ final class g {
     static String field_b;
     static String field_e;
 
-    final static int a(int param0, int param1) {
+    final static int alignLengthToEightBytes(int param0, int param1) {
         int var2 = 0;
         if ((7 & param0) != 0) {
           var2 = -(param0 & 7) + 8;

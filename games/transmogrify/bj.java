@@ -50,7 +50,7 @@ class bj extends kb {
         field_P = null;
     }
 
-    private final void a(int param0, bj param1) {
+    private final void mergeDefinedPropertiesFrom(int param0, bj param1) {
         RuntimeException stackIn_103_0 = null;
         StringBuilder stackIn_103_1 = null;
         String stackIn_104_2 = null;
@@ -192,7 +192,7 @@ class bj extends kb {
         this(param0, param1, 0, 0, 0, 0, (String) null);
     }
 
-    final static void a(java.math.BigInteger param0, java.math.BigInteger param1, PacketBuffer param2, byte param3, PacketBuffer param4) {
+    final static void writeEncryptedLoginPayload(java.math.BigInteger param0, java.math.BigInteger param1, PacketBuffer param2, byte param3, PacketBuffer param4) {
         try {
           if (param3 >= -100) {
             field_X = (String) null;
@@ -203,7 +203,7 @@ class bj extends kb {
         }
     }
 
-    final static void d(int param0) {
+    final static void showDisplayNameSelection(int param0) {
         if (null != SecondaryNodeDequeIterator.field_d) {
           SecondaryNodeDequeIterator.field_d.closeDialog(77);
         }
@@ -211,7 +211,7 @@ class bj extends kb {
         if (param0 != -2147483648) {
           field_P = (String) null;
         }
-        l.field_d.replaceContent(104, DebouncedFieldValidator.field_g);
+        LogoPoseCalculator.field_d.replaceContent(104, DebouncedFieldValidator.field_g);
     }
 
     private bj(long param0, bj param1, int param2, int param3, int param4, int param5, String param6) {
@@ -237,7 +237,7 @@ class bj extends kb {
         this.field_F = true;
         try {
           this.key = param0;
-          this.a(-10583, param1);
+          this.mergeDefinedPropertiesFrom(-10583, param1);
           if (param6 != null) {
             this.field_D = param6;
           }

@@ -111,7 +111,7 @@ final class ik extends AcceleratingProjectile {
         }
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean openHttpUrlOnWindows(String param0, int param1) {
         String var2 = null;
         Exception var2_ref = null;
         RuntimeException var2_ref2 = null;
@@ -130,7 +130,7 @@ final class ik extends AcceleratingProjectile {
             }
             if (param1 != -1) {
               var5 = (String) null;
-              ik.a((String) null, 56);
+              ik.openHttpUrlOnWindows((String) null, 56);
             }
             if (!param0.startsWith("http://") &&
               !param0.startsWith("https://")) {

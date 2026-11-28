@@ -43,12 +43,12 @@ final class gr {
           if (gk.field_d == 2 &&
             !hv.a(-19229)) {
             if (!BirthDateValidator.a(3, MoveEvent.field_s)) {
-              var2 = lga.a(true, new String[]{bd.field_k}, ResetSpecial.field_r);
+              var2 = lga.substituteIndexedPlaceholders(true, new String[]{bd.field_k}, ResetSpecial.field_r);
               if (var10 != 0) {
-                var2 = lga.a(true, new String[]{bd.field_k}, NumericDateInputWidget.field_O);
+                var2 = lga.substituteIndexedPlaceholders(true, new String[]{bd.field_k}, NumericDateInputWidget.field_O);
               }
             } else {
-              var2 = lga.a(true, new String[]{bd.field_k}, NumericDateInputWidget.field_O);
+              var2 = lga.substituteIndexedPlaceholders(true, new String[]{bd.field_k}, NumericDateInputWidget.field_O);
             }
             if (MoveOrder.field_k) {
               ModalDialog.a((String) null, 0, param0 + 115, (String) null, (String) (var2), 2);
@@ -70,8 +70,8 @@ final class gr {
             var6 = gk.field_d;
             var7 = 0;
             if (var6 == 2) {
-              var4 = lga.a(true, new String[]{bd.field_k}, iia.field_q);
-              var8 = lga.a(true, new String[]{var3}, wla.field_n);
+              var4 = lga.substituteIndexedPlaceholders(true, new String[]{bd.field_k}, iia.field_q);
+              var8 = lga.substituteIndexedPlaceholders(true, new String[]{var3}, wla.field_n);
               var7 = -485 + (DisableSpecial.field_r.field_sb + HailAnimation.field_A.field_sb + dc.field_r.stringWidth(var8) - dc.field_r.stringWidth(var4));
               if (var7 < 0) {
                 var7 = 0;
@@ -86,7 +86,7 @@ final class gr {
                   var6 = 1;
                   if (!ada.field_k ||
                     null == jc.field_n) {
-                    var4 = "[" + lga.a(true, new String[]{SnowAnimation.field_w.field_Jb}, HomingMissileSpecial.field_r) + "] ";
+                    var4 = "[" + lga.substituteIndexedPlaceholders(true, new String[]{SnowAnimation.field_w.field_Jb}, HomingMissileSpecial.field_r) + "] ";
                     if (var10 != 0) {
                       var4 = "[" + jc.field_n + "] ";
                     }
@@ -137,7 +137,7 @@ final class gr {
               DisableSpecial.field_r.field_T = false;
             }
             if (DisableSpecial.field_r.field_T) {
-              var1 = lga.a(true, new String[]{var3, bd.field_k}, nl.field_a);
+              var1 = lga.substituteIndexedPlaceholders(true, new String[]{var3, bd.field_k}, nl.field_a);
             }
           }
           stackIn_100_0 = var1;

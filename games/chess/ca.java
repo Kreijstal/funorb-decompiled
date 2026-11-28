@@ -154,7 +154,7 @@ final class ca {
           }
           if (decompiledFrameRemainder1) {
             hb.field_a.field_tb = true;
-            oj.field_c.field_db = MatchingFieldValidator.a(gf.field_g, new String[]{ByteStorage.field_a}, (byte) -59);
+            oj.field_c.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(gf.field_g, new String[]{ByteStorage.field_a}, (byte) -59);
             ValidationStatusWidget.field_bb.field_Kb.field_Jb.field_db = null;
             var6 = null;
             var7 = (ve) (var4.beginBackward(-18110));
@@ -245,11 +245,11 @@ final class ca {
                         !qf.field_b) {
                         if (!NanoFrameTimer.field_o) {
                           var17 = pi.field_d;
-                          var18 = MatchingFieldValidator.a(bc.field_c, new String[]{var16}, (byte) -97);
+                          var18 = MatchingFieldValidator.substituteIndexedPlaceholders(bc.field_c, new String[]{var16}, (byte) -97);
                           var17.field_b.a((byte) -12, var18, 8);
                         }
                         var17Lifetime1 = pi.field_d;
-                        var18Lifetime1 = MatchingFieldValidator.a(nd.field_b, new String[]{var16}, (byte) -107);
+                        var18Lifetime1 = MatchingFieldValidator.substituteIndexedPlaceholders(nd.field_b, new String[]{var16}, (byte) -107);
                         var17Lifetime1.field_b.a((byte) -12, var18Lifetime1, 18);
                       }
                       var5 = var7;

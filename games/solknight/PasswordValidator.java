@@ -108,7 +108,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_6_0;
           }
           if (param1 >= -109) {
-            PasswordValidator.a((byte) -12, 94);
+            PasswordValidator.sampleFixedPointSine((byte) -12, 94);
           }
           if (!this.containsEmailComponent((byte) 82, param0)) {
             stackIn_13_0 = IndexedSpriteState.field_g;
@@ -148,7 +148,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static int a(byte param0, int param1) {
+    final static int sampleFixedPointSine(byte param0, int param1) {
         param1 = param1 & 8191;
         if (param0 != -64) {
           return 94;
@@ -219,7 +219,7 @@ final class PasswordValidator extends TextFieldValidator {
     public static void j(int param0) {
         field_k = null;
         if (param0 != 8191) {
-          PasswordValidator.a((byte) -70, 101);
+          PasswordValidator.sampleFixedPointSine((byte) -70, 101);
         }
     }
 

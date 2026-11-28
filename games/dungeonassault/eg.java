@@ -136,7 +136,7 @@ final class eg {
         var5 = DungeonAssault.field_K;
         var4 = param0.indexOf(param1);
         if (!param3) {
-          eg.b(-74);
+          eg.recordMaximumHeapMegabytes(-74);
         }
         while (true) {
           if (var4 == -1) {
@@ -151,7 +151,7 @@ final class eg {
         }
     }
 
-    final static void b(int param0) {
+    final static void recordMaximumHeapMegabytes(int param0) {
         try {
           Throwable decompiledCaughtException = null;
           java.lang.reflect.Method var1 = null;
@@ -241,7 +241,7 @@ final class eg {
         var4 = DungeonAssault.field_K;
         try {
           if (param1 != 200) {
-            eg.b(47);
+            eg.recordMaximumHeapMegabytes(47);
           }
           var3_int = -param2.field_Ib + param0.field_Ib;
           if (param0.field_Nb == gm.field_b) {

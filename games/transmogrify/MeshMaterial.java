@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oe {
+final class MeshMaterial {
     static String field_a;
     int field_b;
     private static String field_z;

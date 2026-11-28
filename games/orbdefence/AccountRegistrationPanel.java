@@ -114,7 +114,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         eg dupTemp$1 = new eg(10000536);
         this.field_J.field_j = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_D.field_j = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = CrossfadingMidiPcmStream.a(-415993727, new String[]{this.getLinkOpenMarkup((byte) 105), this.getLinkCloseMarkup((byte) -128)}, AgeValidator.field_n);
+        String var2 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{this.getLinkOpenMarkup((byte) 105), this.getLinkCloseMarkup((byte) -128)}, AgeValidator.field_n);
         int var3 = 20;
         var3 = var3 + this.addLabeledField(var3, this.field_O, 170, (byte) -82, ef.field_h);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(20, var3, "", 170, SocketArchiveNetworkClient.field_u, (byte) -81, this.field_G) + 5);

@@ -344,12 +344,12 @@ final class kk {
             } else {
               var6 = hb.a(false);
               if (qb.field_b) {
-                stackIn_12_0 = gg.a(new String[]{Integer.toString(var6), Integer.toString(5)}, AccountCreationResultPanel.field_kb, true);
+                stackIn_12_0 = gg.substituteIndexedPlaceholders(new String[]{Integer.toString(var6), Integer.toString(5)}, AccountCreationResultPanel.field_kb, true);
               } else {
                 stackIn_12_0 = lg.field_I;
               }
               var7 = stackIn_12_0;
-              var5.drawParagraph(gg.a(new String[]{var7}, WeightedObjectCache.field_a, true), 14, 53, var3 - 30, var4, 1, -1, 0, 0, 14);
+              var5.drawParagraph(gg.substituteIndexedPlaceholders(new String[]{var7}, WeightedObjectCache.field_a, true), 14, 53, var3 - 30, var4, 1, -1, 0, 0, 14);
             }
             ac.field_a.setAsRasterTarget((byte) 118);
             var6 = this.field_i * var4 / 20;
@@ -684,7 +684,7 @@ final class kk {
           try {
             var3 = "";
             if (param2 != null) {
-              var3 = BufferedSocket.a(param2, (byte) 37);
+              var3 = BufferedSocket.formatCompactExceptionTrace(param2, (byte) 37);
             }
             if (param0 != null) {
               if (param2 != null) {
@@ -785,7 +785,7 @@ final class kk {
             stackIn_7_3 = qg.field_b;
           }
           stackIn_6_1[stackIn_6_2] = stackIn_7_3;
-          var7 = gg.a(stackIn_6_0, var7, true);
+          var7 = gg.substituteIndexedPlaceholders(stackIn_6_0, var7, true);
           if ((var14 != 0) && (var6 == 5 &&
             this.field_g == 2)) {
             var7 = BoundedRandomAccessFile.field_c;

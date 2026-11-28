@@ -78,18 +78,18 @@ final class ve {
           if (param1.field_kc && (param1.field_xc == 2 ||
             !(fn.field_z < 2))) {
             var8 = un.field_Lb;
-            var9 = Vertigo2.a(new String[]{param2}, AccountServiceResult.field_g, param0 - 243);
+            var9 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, AccountServiceResult.field_g, param0 - 243);
             var8.field_n.a(var9, 10, param0 - 117);
           }
           un.field_Lb.a(param0 ^ 119);
           if (param3) {
             if (ValidatedTextField.field_Q == un.field_Lb.field_j) {
               var12 = un.field_Lb;
-              var13 = Vertigo2.a(new String[]{param2}, be.field_s, param0 ^ 60);
+              var13 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, be.field_s, param0 ^ 60);
               var12.field_n.a(var13, 16, 0);
             } else {
               var10 = un.field_Lb;
-              var11 = Vertigo2.a(new String[]{param2}, as.field_f, -113);
+              var11 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, as.field_f, -113);
               var10.field_n.a(var11, 15, 0);
             }
           }

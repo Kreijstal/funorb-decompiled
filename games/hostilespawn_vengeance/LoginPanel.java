@@ -382,7 +382,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_m = this.field_m + (var7.textHeight(this.field_I, -40 + this.field_s, var7.field_y) + 5);
           }
           var8 = KeyboardInput.field_b;
-          var9 = qj.a(BufferedRandomAccessFile.c(-1), (byte) -116);
+          var9 = qj.readRememberedLoginMethod(BufferedRandomAccessFile.c(-1), (byte) -116);
           if (ub.field_b != var9) {
             if (var9 == wh.field_c) {
               var8 = ProgressMessageDialog.field_nb;

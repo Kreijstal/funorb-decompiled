@@ -33,7 +33,7 @@ abstract class FrameTimer {
           if (param1 > -65) {
             FrameTimer.loadSharedInterfaceText((ResourceArchive) null, 71);
           }
-          if (la.a(0, param0)) {
+          if (la.isAsciiLetterOrDigit(0, param0)) {
             return true;
           }
           var2 = MidiNoteMask.field_l;

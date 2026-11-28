@@ -129,8 +129,8 @@ final class og {
     final static void drawOverlayPanel(boolean param0) {
         int var1 = GuestPlayConfirmationForm.l(-889);
         int var2 = ReflectionCheckRequest.a((byte) 101);
-        NanoFrameTimer.field_i.a(var1 + (SocketArchiveNetworkClient.field_y << 1), qa.field_u - FullscreenFocusCanvas.field_b, -SocketArchiveNetworkClient.field_y + ic.field_b, (byte) 110, (FullscreenFocusCanvas.field_b << 1) + var2);
-        hd.a((byte) 8);
+        NanoFrameTimer.field_i.drawNineSlice(var1 + (SocketArchiveNetworkClient.field_y << 1), ActionButtonRenderer.field_u - FullscreenFocusCanvas.field_b, -SocketArchiveNetworkClient.field_y + ic.field_b, (byte) 110, (FullscreenFocusCanvas.field_b << 1) + var2);
+        hd.drawOverlayRows((byte) 8);
         if (!param0) {
           return;
         }

@@ -7,7 +7,7 @@ final class ui extends IntrusiveNode {
     static int field_k;
     static long[] field_l;
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAsciiDigit(int param0, char param1) {
         int var2 = 97 / ((param0 + 11) / 33);
         if (param1 < 48) {
           return false;

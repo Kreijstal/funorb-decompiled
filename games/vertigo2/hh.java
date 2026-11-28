@@ -36,7 +36,7 @@ final class hh {
         field_a = null;
     }
 
-    final static String a(byte param0, int param1, PacketBuffer param2) {
+    final static String readHuffmanCompressedText(byte param0, int param1, PacketBuffer param2) {
         int var3_int = 0;
         Exception var3 = null;
         RuntimeException var3_ref = null;
@@ -53,7 +53,7 @@ final class hh {
           try {
             if (param0 >= -63) {
               var6 = (PacketBuffer) null;
-              hh.a((byte) 33, -101, (PacketBuffer) null);
+              hh.readHuffmanCompressedText((byte) 33, -101, (PacketBuffer) null);
             }
             var3_int = param2.readSmart(-1317721944);
             if (var3_int > param1) {
@@ -89,9 +89,9 @@ final class hh {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        int var3 = nf.a((byte) -28, param1);
+        int var3 = nf.sampleFixedPointSine((byte) -28, param1);
         int var4 = CrossfadingMidiPcmStream.a((byte) -118, param1);
-        int var5 = nf.a((byte) -28, param0);
+        int var5 = nf.sampleFixedPointSine((byte) -28, param0);
         int var6 = CrossfadingMidiPcmStream.a((byte) -118, param0);
         if (!param2) {
           var7 = (int)((long)var5 * (long)var3 >> 16);

@@ -33,7 +33,7 @@ final class s {
         throw new IllegalStateException();
     }
 
-    final static String a(String param0, char param1, String param2, byte param3) {
+    final static String replaceCharacter(String param0, char param1, String param2, byte param3) {
         StringBuilder discarded$2 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
@@ -59,7 +59,7 @@ final class s {
         try {
           if (param3 != -10) {
             var12 = (String) null;
-            s.a((String) null, 'ﾛ', (String) null, (byte) -27);
+            s.replaceCharacter((String) null, 'ﾛ', (String) null, (byte) -27);
           }
           var4_int = param0.length();
           var5 = param2.length();

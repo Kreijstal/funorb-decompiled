@@ -10,7 +10,7 @@ final class rb {
     final static int a(int param0) {
         if (param0 != 0) {
           StringBuilder var2 = (StringBuilder) null;
-          rb.a('\177', (StringBuilder) null, 120, (byte) -15);
+          rb.resizeBuilderWithPadding('\177', (StringBuilder) null, 120, (byte) -15);
         }
         return in.field_i;
     }
@@ -87,7 +87,7 @@ final class rb {
         field_d = null;
     }
 
-    final static StringBuilder a(char param0, StringBuilder param1, int param2, byte param3) {
+    final static StringBuilder resizeBuilderWithPadding(char param0, StringBuilder param1, int param2, byte param3) {
         int var5 = 0;
         int var4_int = 0;
         RuntimeException var4 = null;

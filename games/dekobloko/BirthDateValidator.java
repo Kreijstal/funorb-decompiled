@@ -187,7 +187,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
           for (integerLocal1 = integerArgument2; stringArgument1.length() > integerLocal1; integerLocal1++) {
             integerLocal3 = stringArgument1.charAt(integerLocal1);
             if (!MixedSupport134.computeBoolean1682((char) integerLocal3, -24380) &&
-              !MixedSupport042.computeBoolean0534((char) integerLocal3, (byte) 23)) {
+              !MixedSupport042.isAsciiDigit((char) integerLocal3, (byte) 23)) {
               return true;
             }
           }

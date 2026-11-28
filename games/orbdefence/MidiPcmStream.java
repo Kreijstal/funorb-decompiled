@@ -1006,7 +1006,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final static java.net.URL a(String param0, java.net.URL param1, int param2, String param3, byte param4) {
+    final static java.net.URL rewriteAppletUrlContext(String param0, java.net.URL param1, int param2, String param3, byte param4) {
         try {
           StringBuilder discarded$0 = null;
           StringBuilder discarded$1 = null;

@@ -277,7 +277,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           var1 = ProgressDialog.field_V;
           if (var1 > 0) {
             if (var1 != 1) {
-              ValidatedTextField.field_T = AgeValidator.a(new String[]{Integer.toString(var1)}, gh.field_t, 3);
+              ValidatedTextField.field_T = AgeValidator.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, gh.field_t, 3);
             } else {
               ValidatedTextField.field_T = ProxyAuthenticationRequiredException.field_a;
             }
@@ -458,7 +458,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               sn.field_a[1] = 5;
             }
           } else {
-            var3_int = IntHashTable.a(ec.field_m, AgeValidator.a(new String[]{"<br><%0><br>"}, rg.field_b, 3), -27815, LoginPanel.field_L, NetworkGameClient.field_y);
+            var3_int = IntHashTable.a(ec.field_m, AgeValidator.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, rg.field_b, 3), -27815, LoginPanel.field_L, NetworkGameClient.field_y);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(NetworkGameClient.field_y[var5])) {
@@ -474,7 +474,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             ArrayBlockSupport.copyObjectRange(NetworkGameClient.field_y, 0, jl.field_a, 0, var4);
             lo.field_c = new String[-1 + var3_int - var4];
             ArrayBlockSupport.copyObjectRange(NetworkGameClient.field_y, 1 + var4, lo.field_c, 0, -1 + (-var4 + var3_int));
-            var3_int = IntHashTable.a(ec.field_m, AgeValidator.a(new String[]{"<br><%0><br>"}, ModelMesh.field_t, 3), -27815, LoginPanel.field_L, NetworkGameClient.field_y);
+            var3_int = IntHashTable.a(ec.field_m, AgeValidator.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, ModelMesh.field_t, 3), -27815, LoginPanel.field_L, NetworkGameClient.field_y);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(NetworkGameClient.field_y[var5])) {

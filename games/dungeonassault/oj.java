@@ -68,7 +68,7 @@ final class oj {
         }
     }
 
-    final static int a(int param0, byte param1) {
+    final static int sampleFixedPointSine(int param0, byte param1) {
         param0 = param0 & 8191;
         if (param1 != 51) {
           return -20;

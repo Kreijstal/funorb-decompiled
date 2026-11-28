@@ -171,7 +171,7 @@ class ButtonWidget extends UiWidget {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param1 = DebouncedFieldValidator.a('_', (byte) -31, "", param1);
+          param1 = DebouncedFieldValidator.replaceCharacter('_', (byte) -31, "", param1);
           if (param0 != 19438) {
             return true;
           }

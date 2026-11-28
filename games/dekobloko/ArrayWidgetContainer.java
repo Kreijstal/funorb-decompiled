@@ -972,7 +972,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
           if (Character.isISOControl(characterArgument1)) {
             return false;
           }
-          if (MixedSupport063.computeBoolean0753(-8241, characterArgument1)) {
+          if (MixedSupport063.isAsciiLetterOrDigit(-8241, characterArgument1)) {
             return true;
           }
           characterArrayLocal1 = ProxySocketFactory.characterArrayState0008;

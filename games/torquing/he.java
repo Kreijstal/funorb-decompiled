@@ -271,7 +271,7 @@ final class he {
         }
     }
 
-    final void a(java.applet.Applet param0, boolean param1) {
+    final void rememberLoginMethod(java.applet.Applet param0, boolean param1) {
         try {
           if (param1) {
             he.a(90);

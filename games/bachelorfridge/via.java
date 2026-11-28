@@ -12,7 +12,7 @@ final class via implements WidgetRenderer {
     private int field_g;
     private int field_e;
 
-    final static int a(int param0, byte param1) {
+    final static int sampleFixedPointSine(int param0, byte param1) {
         int stackIn_5_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_15_0 = 0;
@@ -103,7 +103,7 @@ final class via implements WidgetRenderer {
           }
         }
         if (!param1) {
-          qk.field_n = oka.a(var8, 80, (byte) -68);
+          qk.field_n = oka.readHuffmanCompressedText(var8, 80, (byte) -68);
           hv.field_a = null;
           return new gs(param1);
         }
@@ -230,7 +230,7 @@ final class via implements WidgetRenderer {
           }
           var8 = DisableAnimation.b(-50, param1);
           if (var8 == null) {
-            stackIn_11_0 = lga.a(true, new String[]{param1}, OneSpecial.field_q);
+            stackIn_11_0 = lga.substituteIndexedPlaceholders(true, new String[]{param1}, OneSpecial.field_q);
             return stackIn_11_0;
           }
           es.field_j.beginForwardFrom(var8, 0);

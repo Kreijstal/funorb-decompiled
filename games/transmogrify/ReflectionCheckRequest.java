@@ -14,12 +14,12 @@ final class ReflectionCheckRequest extends IntrusiveNode {
     static int[] field_q;
     int field_i;
 
-    final static hg e(int param0) {
+    final static LoginFieldValue createCurrentLoginFieldValue(int param0) {
         if (param0 <= 0) {
-          return new hg(RichTextWidget.h(23), uf.a((byte) -76));
+          return new LoginFieldValue(RichTextWidget.h(23), uf.isAccountNameValidationPending((byte) -76));
         }
         field_n = -53;
-        return new hg(RichTextWidget.h(23), uf.a((byte) -76));
+        return new LoginFieldValue(RichTextWidget.h(23), uf.isAccountNameValidationPending((byte) -76));
     }
 
     public static void clearStaticReferences(int param0) {

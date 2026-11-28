@@ -9,7 +9,7 @@ class kb extends DualLinkNode {
     static int[] field_m;
     static GameLoadRequest field_n;
 
-    final static tf a(int param0, boolean param1) {
+    final static tf findParameterTypeById(int param0, boolean param1) {
         int var3 = 0;
         tf[] var2;
         int var4;
@@ -28,7 +28,7 @@ class kb extends DualLinkNode {
         return null;
     }
 
-    final static byte[] a(String param0, byte param1) {
+    final static byte[] readSharedTextResource(String param0, byte param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

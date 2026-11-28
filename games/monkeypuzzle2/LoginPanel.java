@@ -274,7 +274,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.field_e = this.field_e + (var7.textHeight(this.field_B, this.field_l - 40, var7.field_C) + 5);
           }
           var8 = wf.field_i;
-          var9 = ei.a(ii.a(false), (byte) 125);
+          var9 = ei.readRememberedLoginMethod(ii.a(false), (byte) 125);
           if (var9 != ViewportSizingController.field_l) {
             if (dh.field_d == var9) {
               var8 = tj.field_e;

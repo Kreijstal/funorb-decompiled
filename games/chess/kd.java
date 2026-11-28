@@ -57,7 +57,7 @@ final class kd extends ci {
           }
           if (85 == vg.field_a &&
             this.field_Jb.length() > 0) {
-            rb.a(' ', this.field_Jb, this.field_Jb.length() - 1, (byte) -105);
+            rb.resizeBuilderWithPadding(' ', this.field_Jb, this.field_Jb.length() - 1, (byte) -105);
           }
           if (PacketBuffer.a((CharSequence) ((Object) this.field_Jb), d.field_Ib, -13)) {
             discarded$1 = this.field_Jb.append(d.field_Ib);
@@ -178,7 +178,7 @@ final class kd extends ci {
           return true;
         }
         if (this.field_Jb.length() > 0) {
-          rb.a(' ', this.field_Jb, this.field_Jb.length() - 1, (byte) 116);
+          rb.resizeBuilderWithPadding(' ', this.field_Jb, this.field_Jb.length() - 1, (byte) 116);
         }
         if (12 <= this.field_Jb.length()) {
           if (84 == vg.field_a) {

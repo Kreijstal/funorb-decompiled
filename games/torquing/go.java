@@ -168,7 +168,7 @@ final class go extends am {
         return var3;
     }
 
-    final static he a(boolean param0, java.applet.Applet param1) {
+    final static he readRememberedLoginMethod(boolean param0, java.applet.Applet param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         he[] var3 = null;

@@ -170,7 +170,7 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    final static java.net.URL a(int param0, String param1, boolean param2, String param3, java.net.URL param4) {
+    final static java.net.URL rewriteAppletUrlContext(int param0, String param1, boolean param2, String param3, java.net.URL param4) {
         try {
           StringBuilder discarded$0 = null;
           StringBuilder discarded$1 = null;
@@ -453,7 +453,7 @@ class RichTextWidget extends InteractiveWidget {
         var6 = CrazyCrystals.field_B;
         if (param2 != 3) {
           var7 = (java.net.URL) null;
-          RichTextWidget.a(-35, (String) null, true, (String) null, (java.net.URL) null);
+          RichTextWidget.rewriteAppletUrlContext(-35, (String) null, true, (String) null, (java.net.URL) null);
         }
         var4 = (TextHotspotBounds) (this.field_B.beginForward(32073));
         while (var4 != null) {

@@ -265,7 +265,7 @@ abstract class ByteStorage {
             var4 = vh.field_c;
           }
           if (param1) {
-            stackIn_11_0 = EditableTextField.a(true, param2, (String) (var3), -1, (String) (var4));
+            stackIn_11_0 = EditableTextField.rewriteAppletUrlContext(true, param2, (String) (var3), -1, (String) (var4));
             return stackIn_11_0;
           }
           stackIn_9_0 = (java.net.URL) null;

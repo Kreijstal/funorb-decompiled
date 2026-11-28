@@ -235,7 +235,7 @@ final class IntrusiveDeque {
         return var3;
     }
 
-    final static StringBuilder a(char param0, StringBuilder param1, int param2, boolean param3) {
+    final static StringBuilder resizeBuilderWithPadding(char param0, StringBuilder param1, int param2, boolean param3) {
         int var5 = 0;
         int var4_int = 0;
         RuntimeException var4 = null;

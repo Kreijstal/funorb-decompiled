@@ -39,7 +39,7 @@ final class ph {
           this.field_b = this.field_b.secondaryNext;
           return var5;
         }
-        ph.a(22, 12);
+        ph.sampleFixedPointSine(22, 12);
         var4Lifetime1 = this.field_e[(int)(param1 & (long)(-1 + this.field_c))];
         this.field_b = var4Lifetime1.secondaryNext;
         while (true) {
@@ -129,7 +129,7 @@ final class ph {
         }
     }
 
-    final static boolean a(char param0, boolean param1) {
+    final static boolean isAsciiLetterOrDigit(char param0, boolean param1) {
         boolean stackIn_27_0 = false;
         if (param1) {
           return true;
@@ -184,7 +184,7 @@ final class ph {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int sampleFixedPointSine(int param0, int param1) {
         int var2 = 35 / ((40 - param0) / 45);
         param1 = param1 & 8191;
         if (4096 > param1) {

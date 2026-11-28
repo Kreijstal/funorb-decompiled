@@ -35,7 +35,7 @@ final class j {
         return this.field_e;
     }
 
-    final static String a(boolean param0, Throwable param1) throws IOException {
+    final static String formatCompactExceptionTrace(boolean param0, Throwable param1) throws IOException {
         String var2;
         PrintWriter var4;
         int var9;

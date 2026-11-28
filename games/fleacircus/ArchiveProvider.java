@@ -13,7 +13,7 @@ abstract class ArchiveProvider {
         if (Character.isISOControl(param1)) {
           return false;
         }
-        if (ii.a(1, param1)) {
+        if (ii.isAsciiLetterOrDigit(1, param1)) {
           return true;
         }
         if (param1 != (char)param0 &&

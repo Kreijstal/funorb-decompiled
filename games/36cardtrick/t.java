@@ -25,7 +25,7 @@ final class t {
         field_e = null;
     }
 
-    final static Class a(String param0, int param1) throws ClassNotFoundException {
+    final static Class resolveTypeDescriptor(String param0, int param1) throws ClassNotFoundException {
         RuntimeException var2 = null;
         Class stackIn_2_0 = null;
         Class stackIn_8_0 = null;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qk {
+final class StartupResourceLoadStep {
     static Sprite field_c;
     String field_d;
     ResourceArchive field_a;
@@ -10,7 +10,7 @@ final class qk {
     static int[] field_e;
     int field_f;
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAsciiLetterOrDigit(char param0, byte param1) {
         boolean stackIn_27_0 = false;
         if (param1 != -110) {
           return true;
@@ -51,7 +51,7 @@ final class qk {
         field_e = null;
     }
 
-    private qk() throws Throwable {
+    private StartupResourceLoadStep() throws Throwable {
         throw new Error();
     }
 

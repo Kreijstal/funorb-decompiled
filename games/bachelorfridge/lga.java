@@ -21,7 +21,7 @@ final class lga {
     private int field_l;
     private int field_g;
 
-    final static String a(boolean param0, String[] param1, String param2) {
+    final static String substituteIndexedPlaceholders(boolean param0, String[] param1, String param2) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -60,7 +60,7 @@ final class lga {
             if (0 <= var6_int) {
               stackIn_8_0 = 2 + var6_int;
               for (var5 = stackIn_8_0; var3_int > var5; var5++) {
-                if (ula.a(param2.charAt(var5), 48)) {
+                if (ula.isAsciiDigit(param2.charAt(var5), 48)) {
                   continue;
                 }
                 break;
@@ -93,7 +93,7 @@ final class lga {
               return stackIn_28_0;
             }
             for (var5Lifetime1 = var8Lifetime1 + 2; var3_int > var5Lifetime1; var5Lifetime1++) {
-              if (ula.a(param2.charAt(var5Lifetime1), 48)) {
+              if (ula.isAsciiDigit(param2.charAt(var5Lifetime1), 48)) {
                 continue;
               }
               break;
@@ -142,7 +142,7 @@ final class lga {
           return;
         }
         String var2 = (String) null;
-        lga.a(true, (String[]) null, (String) null);
+        lga.substituteIndexedPlaceholders(true, (String[]) null, (String) null);
         field_i = null;
         field_n = null;
         field_k = null;

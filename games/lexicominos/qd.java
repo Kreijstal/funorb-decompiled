@@ -80,7 +80,7 @@ final class qd {
           }
         }
         if (!param1) {
-          oe.field_b = ij.a(80, -22651, var8);
+          oe.field_b = ij.readHuffmanCompressedText(80, -22651, var8);
           eb.field_d = null;
           return new df(param1);
         }

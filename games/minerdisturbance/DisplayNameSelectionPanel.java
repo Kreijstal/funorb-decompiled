@@ -25,7 +25,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           if (param2 != 14965) {
             field_L = (String) null;
           }
-          param0 = ValidatedTextField.a('_', (byte) 75, param0, "");
+          param0 = ValidatedTextField.replaceCharacter('_', (byte) 75, param0, "");
           var3 = re.a(param0, 0);
           stackIn_7_0 = (param1.indexOf(param0) != -1) || (param1.indexOf(var3) != -1);
           return stackIn_7_0;

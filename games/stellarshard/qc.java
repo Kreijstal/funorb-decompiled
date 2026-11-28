@@ -297,7 +297,7 @@ final class qc {
               pk.field_j[1] = 5;
             }
           } else {
-            var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, hc.field_m, (byte) -128, h.a(le.field_q, 0, new String[]{"<br><%0><br>"}));
+            var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, hc.field_m, (byte) -128, h.substituteIndexedPlaceholders(le.field_q, 0, new String[]{"<br><%0><br>"}));
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(hc.field_m[var5])) {
@@ -313,7 +313,7 @@ final class qc {
             ArrayBlockSupport.copyObjectRange(hc.field_m, 0, RichTextLayout.field_g, 0, var4);
             ArchiveNetworkClient.field_e = new String[-var4 + (var3_int - 1)];
             ArrayBlockSupport.copyObjectRange(hc.field_m, var4 + 1, ArchiveNetworkClient.field_e, 0, var3_int + (-var4 - 1));
-            var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, hc.field_m, (byte) -128, h.a(DraggableWidgetContainer.field_K, 0, new String[]{"<br><%0><br>"}));
+            var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, hc.field_m, (byte) -128, h.substituteIndexedPlaceholders(DraggableWidgetContainer.field_K, 0, new String[]{"<br><%0><br>"}));
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(hc.field_m[var5])) {

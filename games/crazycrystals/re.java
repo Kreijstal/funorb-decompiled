@@ -411,7 +411,7 @@ final class re extends ue {
         }
     }
 
-    final static boolean a(boolean param0, String param1) {
+    final static boolean openHttpUrlOnWindows(boolean param0, String param1) {
         int var3 = 0;
         String var2 = null;
         Exception var2_ref = null;
@@ -679,7 +679,7 @@ final class re extends ue {
           }
           if (param0 != -1) {
             var3 = (String) null;
-            re.a(true, (String) null);
+            re.openHttpUrlOnWindows(true, (String) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

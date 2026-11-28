@@ -225,7 +225,7 @@ final class StripedProgressWidget extends UiWidget {
           if (Character.isISOControl(param1)) {
             return false;
           }
-          if (PacketBuffer.a(param1, 126)) {
+          if (PacketBuffer.isAsciiLetterOrDigit(param1, 126)) {
             return true;
           }
           var6 = hh.field_N;

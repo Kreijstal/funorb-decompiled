@@ -32,7 +32,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
               return (String) (stackIn_9_0);
             }
           } else {
-            stackIn_6_0 = MatchingFieldValidator.a(od.field_X, new String[]{"1890", Integer.toString(-3 + var5)}, (byte) -59);
+            stackIn_6_0 = MatchingFieldValidator.substituteIndexedPlaceholders(od.field_X, new String[]{"1890", Integer.toString(-3 + var5)}, (byte) -59);
             return stackIn_6_0;
           }
         } catch (java.lang.NumberFormatException decompiledCaughtParameter0) {

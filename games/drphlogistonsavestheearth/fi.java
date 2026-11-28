@@ -15,7 +15,7 @@ final class fi implements Runnable {
     private PlatformTask field_b;
     static IndexedSprite[] field_e;
 
-    final static String a(int param0, byte param1, int param2, CharSequence[] param3) {
+    final static String joinTextRange(int param0, byte param1, int param2, CharSequence[] param3) {
         int var6_int = 0;
         int var7 = 0;
         StringBuilder discarded$3 = null;

@@ -244,7 +244,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.y = this.y + (5 + var7.textHeight(this.field_P, this.width - 40, var7.field_z));
           }
           var8 = FullscreenNoticeType.field_a;
-          var9 = kf.a((byte) -100, LoginPanel.e((byte) -52));
+          var9 = kf.readRememberedLoginMethod((byte) -100, LoginPanel.e((byte) -52));
           if (IntrusiveNode.field_j == var9) {
             var8 = la.field_c;
           } else {

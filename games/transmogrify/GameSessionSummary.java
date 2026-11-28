@@ -78,7 +78,7 @@ final class GameSessionSummary {
           var5 = param0;
           var6 = 36 / ((36 - param1) / 45);
           while (param2 > var5) {
-            var4_int = var4_int >>> 8 ^ hi.field_f[255 & (param3[var5] ^ var4_int)];
+            var4_int = var4_int >>> 8 ^ ClientConnectionState.field_f[255 & (param3[var5] ^ var4_int)];
             var5++;
           }
           var4_int = ~var4_int;
@@ -125,7 +125,7 @@ final class GameSessionSummary {
           this.field_j = null;
         }
         this.field_f = ProxyAuthenticationRequiredException.field_b;
-        this.field_h = l.field_c;
+        this.field_h = LogoPoseCalculator.field_c;
         this.field_c = LetterTile.field_m;
         this.field_b = FullscreenNoticeType.field_b;
     }

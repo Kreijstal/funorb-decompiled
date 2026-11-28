@@ -385,7 +385,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var3 < var2.length()) {
-                      stackIn_68_0 = gh.a(var2.charAt(var3), (byte) -124);
+                      stackIn_68_0 = gh.isAsciiDigit(var2.charAt(var3), (byte) -124);
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -455,7 +455,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                be.i(4);
+                be.recordMaximumHeapMegabytes(4);
                 this.a(true);
                 Bzip2State.field_e = IntrusiveDeque.a(DualLinkNode.field_h, cf.field_d, (byte) -35, (java.awt.Component) ((Object) EmailFormatValidator.field_q));
                 this.initializeClient(-31680);

@@ -132,7 +132,7 @@ final class DreamsSpecial extends SpecialOrder {
           }
           var7 = di.a(param2, -112);
           if (var7 == null) {
-            stackIn_10_0 = lga.a(true, new String[]{param2}, vc.field_e);
+            stackIn_10_0 = lga.substituteIndexedPlaceholders(true, new String[]{param2}, vc.field_e);
             return stackIn_10_0;
           }
           var7.unlink(false);

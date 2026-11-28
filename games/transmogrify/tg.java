@@ -28,7 +28,7 @@ final class tg {
         RuntimeException var3_ref = null;
         var6 = Transmogrify.field_A ? 1 : 0;
         try {
-          var3 = rb.a((byte) -84, param2, param1);
+          var3 = rb.getPlayerNameValidationError((byte) -84, param2, param1);
           var4 = -98 / ((45 - param0) / 35);
           if (var3 != null) {
             stackIn_4_0 = var3;

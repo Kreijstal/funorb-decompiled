@@ -95,7 +95,7 @@ final class gb extends IntrusiveNode {
         }
         var4 = (var2_int * 53 >> 8) + 84;
         var5 = 6144 + (1400 * param0 >> 8);
-        var6 = via.a(4096 - var5 & 8191, (byte) 97);
+        var6 = via.sampleFixedPointSine(4096 - var5 & 8191, (byte) 97);
         if (param1 != 16777215) {
           return;
         }

@@ -36,14 +36,14 @@ final class db extends DungeonAssaultScreen {
         regionExit1: {
           var11 = (int[]) null;
           if (o.a(FrameTimer.field_c, (int[]) null, var3, gm.field_d, true)) {
-            var12 = StandardContentDialog.a(new String[]{CombatState.formatPlayerNameWithTitle((byte) 66, gm.field_d.field_w, CrossfadingMidiPcmStream.field_u)}, DungeonAssault.field_G, 30496);
+            var12 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{CombatState.formatPlayerNameWithTitle((byte) 66, gm.field_d.field_w, CrossfadingMidiPcmStream.field_u)}, DungeonAssault.field_G, 30496);
             la.field_b.drawParagraph(var12, 70, 338, 270, 180, 16760960, -1, 1, 0, la.field_b.field_H + la.field_b.field_E);
             if (var10 == 0) {
               break regionExit1;
             }
           }
           var4 = ib.a((byte) -15, 16760960, CombatState.formatPlayerNameWithTitle((byte) 66, var3, CrossfadingMidiPcmStream.field_u));
-          var5 = StandardContentDialog.a(new String[]{var4}, dk.field_e, 30496);
+          var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var4}, dk.field_e, 30496);
           var6 = 127 & var3;
           if (wh.field_a > var6) {
             regionExit2: {
@@ -53,7 +53,7 @@ final class db extends DungeonAssaultScreen {
                   if (bl.field_n.length > var7) {
                     var8_int = bl.field_n[var7];
                     var9 = ib.a((byte) 6, 16760960, ce.field_o[var8_int]);
-                    var5 = StandardContentDialog.a(new String[]{var9, var4}, TextLayout.field_c, 30496);
+                    var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var4}, TextLayout.field_c, 30496);
                   }
                   if (var10 == 0) {
                     break regionExit2;
@@ -66,12 +66,12 @@ final class db extends DungeonAssaultScreen {
                       var8_intLifetime1 = Raider.field_m[var7];
                       var9 = ib.a((byte) -128, 16760960, Integer.toString(var8_intLifetime1));
                       if (1 != var8_intLifetime1) {
-                        var5 = StandardContentDialog.a(new String[]{var9, var4}, wf.field_y, 30496);
+                        var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var4}, wf.field_y, 30496);
                         if (var10 != 0) {
-                          var5 = StandardContentDialog.a(new String[]{var9, var4}, tl.field_c, 30496);
+                          var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var4}, tl.field_c, 30496);
                         }
                       } else {
-                        var5 = StandardContentDialog.a(new String[]{var9, var4}, tl.field_c, 30496);
+                        var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var4}, tl.field_c, 30496);
                       }
                     }
                     if (var10 == 0) {
@@ -84,12 +84,12 @@ final class db extends DungeonAssaultScreen {
                       var8_intLifetime1 = Bzip2State.field_p[var7];
                       var9 = ib.a((byte) -125, 16760960, Integer.toString(var8_intLifetime1));
                       if (var8_intLifetime1 == 1) {
-                        var5 = StandardContentDialog.a(new String[]{var9, var4}, MatchingFieldValidator.field_m, 30496);
+                        var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var4}, MatchingFieldValidator.field_m, 30496);
                         if (var10 != 0) {
-                          var5 = StandardContentDialog.a(new String[]{var9, var4}, vj.field_i, 30496);
+                          var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var4}, vj.field_i, 30496);
                         }
                       } else {
-                        var5 = StandardContentDialog.a(new String[]{var9, var4}, vj.field_i, 30496);
+                        var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var4}, vj.field_i, 30496);
                       }
                     }
                     if (var10 != 0) {
@@ -97,13 +97,13 @@ final class db extends DungeonAssaultScreen {
                       if (var7 < TextHotspotBounds.field_s.length) {
                         var8_intLifetime1 = TextHotspotBounds.field_s[var7];
                         var9 = ib.a((byte) 91, 16760960, Integer.toString(var8_intLifetime1));
-                        var5 = StandardContentDialog.a(new String[]{var9, var4}, ac.field_f, 30496);
+                        var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var4}, ac.field_f, 30496);
                       }
                       var7 = -cp.field_R + var6;
                       if (var7 < SecondaryNodeDequeIterator.field_j.length) {
                         var8 = ib.a((byte) 115, 16760960, ab.field_d[var7]);
                         var9 = ib.a((byte) 115, 16760960, ka.field_b[var7]);
-                        var5 = StandardContentDialog.a(new String[]{var9, var8, var4}, GzipDecompressor.field_b, 30496);
+                        var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var8, var4}, GzipDecompressor.field_b, 30496);
                       }
                     }
                   }
@@ -112,14 +112,14 @@ final class db extends DungeonAssaultScreen {
                   if (var7 < TextHotspotBounds.field_s.length) {
                     var8_intLifetime1 = TextHotspotBounds.field_s[var7];
                     var9 = ib.a((byte) 91, 16760960, Integer.toString(var8_intLifetime1));
-                    var5 = StandardContentDialog.a(new String[]{var9, var4}, ac.field_f, 30496);
+                    var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var4}, ac.field_f, 30496);
                   }
                   if (var10 != 0) {
                     var7 = -cp.field_R + var6;
                     if (var7 < SecondaryNodeDequeIterator.field_j.length) {
                       var8 = ib.a((byte) 115, 16760960, ab.field_d[var7]);
                       var9 = ib.a((byte) 115, 16760960, ka.field_b[var7]);
-                      var5 = StandardContentDialog.a(new String[]{var9, var8, var4}, GzipDecompressor.field_b, 30496);
+                      var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var8, var4}, GzipDecompressor.field_b, 30496);
                     }
                   }
                 }
@@ -128,7 +128,7 @@ final class db extends DungeonAssaultScreen {
                 if (var7 < SecondaryNodeDequeIterator.field_j.length) {
                   var8 = ib.a((byte) 115, 16760960, ab.field_d[var7]);
                   var9 = ib.a((byte) 115, 16760960, ka.field_b[var7]);
-                  var5 = StandardContentDialog.a(new String[]{var9, var8, var4}, GzipDecompressor.field_b, 30496);
+                  var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var8, var4}, GzipDecompressor.field_b, 30496);
                 }
               }
             }
@@ -693,15 +693,15 @@ final class db extends DungeonAssaultScreen {
         var5 = MusicPatch.field_l.field_E + MusicPatch.field_l.field_H;
         var6 = 40;
         SoftwareRasterizer.fillRectangleAlpha(var3 - 3, var4 - 16, 186, 70, 16777215, var6);
-        field_v.drawString(StandardContentDialog.a(new String[]{gh.a(var19.field_N, (byte) -118)}, MusicPatch.field_s, 30496), var3, var4, 0, -1);
+        field_v.drawString(StandardContentDialog.substituteIndexedPlaceholders(new String[]{gh.a(var19.field_N, (byte) -118)}, MusicPatch.field_s, 30496), var3, var4, 0, -1);
         var4 += 16;
-        field_v.drawString(StandardContentDialog.a(new String[]{gh.a(var19.field_m, (byte) -101)}, mm.field_j, 30496), var3, var4, 0, -1);
+        field_v.drawString(StandardContentDialog.substituteIndexedPlaceholders(new String[]{gh.a(var19.field_m, (byte) -101)}, mm.field_j, 30496), var3, var4, 0, -1);
         var4 += 16;
-        field_v.drawString(StandardContentDialog.a(new String[]{Integer.toString(var19.field_s / 10)}, GrowableIntArray.field_h, 30496), var3, var4, 0, -1);
+        field_v.drawString(StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var19.field_s / 10)}, GrowableIntArray.field_h, 30496), var3, var4, 0, -1);
         var4 += 16;
         var7 = 60 * (int)(0.5 + Math.pow(2.0, (double)(-var20.field_N) / 10000.0) * 250.0) / 60;
         var7 = var7 + 10 * gm.field_d.field_J[2];
-        MusicPatch.field_l.drawString(StandardContentDialog.a(new String[]{gh.a(var7, (byte) -112)}, la.field_j, 30496), var3, var4, 0, -1);
+        MusicPatch.field_l.drawString(StandardContentDialog.substituteIndexedPlaceholders(new String[]{gh.a(var7, (byte) -112)}, la.field_j, 30496), var3, var4, 0, -1);
         if (param0 != 197376) {
           field_v = (BinaryBitmapFont) null;
         }
@@ -713,17 +713,17 @@ final class db extends DungeonAssaultScreen {
           decompiledSharedTail0 = (var18 != 0);
         }
         if (decompiledSharedTail0) {
-          var9 = StandardContentDialog.a(new String[]{Integer.toString(var19.field_B), Integer.toString(var19.field_h), Integer.toString(var19.field_D)}, TextFieldValidator.field_k, 30496);
+          var9 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var19.field_B), Integer.toString(var19.field_h), Integer.toString(var19.field_D)}, TextFieldValidator.field_k, 30496);
           var10 = var9;
           var10 = var9;
         }
         if (var20.field_y <= 0) {
-          var10Lifetime1 = StandardContentDialog.a(new String[]{Integer.toString(var19.field_y), Integer.toString(var19.field_r), Integer.toString(var19.field_I)}, ValidatedTextField.field_V, param0 ^ 226336);
+          var10Lifetime1 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var19.field_y), Integer.toString(var19.field_r), Integer.toString(var19.field_I)}, ValidatedTextField.field_V, param0 ^ 226336);
           if (var18 != 0) {
-            var10Lifetime1 = StandardContentDialog.a(new String[]{Integer.toString(var19.field_y), Integer.toString(var19.field_r), Integer.toString(var19.field_I)}, TextFieldValidator.field_k, param0 ^ 226336);
+            var10Lifetime1 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var19.field_y), Integer.toString(var19.field_r), Integer.toString(var19.field_I)}, TextFieldValidator.field_k, param0 ^ 226336);
           }
         } else {
-          var10Lifetime1 = StandardContentDialog.a(new String[]{Integer.toString(var19.field_y), Integer.toString(var19.field_r), Integer.toString(var19.field_I)}, TextFieldValidator.field_k, param0 ^ 226336);
+          var10Lifetime1 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var19.field_y), Integer.toString(var19.field_r), Integer.toString(var19.field_I)}, TextFieldValidator.field_k, param0 ^ 226336);
         }
         boolean decompiledFrameCompleted3 = true;
         boolean decompiledFrameCompleted2 = true;
@@ -1043,7 +1043,7 @@ final class db extends DungeonAssaultScreen {
             var7 = (10 + 1 * var5) * fj.field_g[var4_int] / 10;
             stackIn_15_0 = (var7 <= gm.field_d.field_s) ? 0 : 16711680;
             var8 = stackIn_15_0;
-            field_v.drawCentred(StandardContentDialog.a(new String[]{Integer.toString(var7 / 10)}, NodeHashTableIterator.field_c, 30496), var2, 105 + var3, var8, -1);
+            field_v.drawCentred(StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var7 / 10)}, NodeHashTableIterator.field_c, 30496), var2, 105 + var3, var8, -1);
             la.field_b.drawParagraph(ByteStorage.field_a[var4_int], -80 + var2, var3 + 120, 160, 100, 0, -1, 1, 0, la.field_b.field_H);
             if (var9 != 0) {
               la.field_b.drawParagraph(bl.field_b, -80 + var2, var3 + 120, 160, 100, 0, -1, 1, 0, la.field_b.field_H);
@@ -1058,13 +1058,13 @@ final class db extends DungeonAssaultScreen {
           if (1 >= gm.field_d.field_e) {
             var4 = oc.field_v;
             if (var9 != 0) {
-              var4 = StandardContentDialog.a(new String[]{Integer.toString(gm.field_d.field_e)}, LabeledWidgetContainer.field_G, 30496);
+              var4 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(gm.field_d.field_e)}, LabeledWidgetContainer.field_G, 30496);
             }
           } else {
-            var4 = StandardContentDialog.a(new String[]{Integer.toString(gm.field_d.field_e)}, LabeledWidgetContainer.field_G, 30496);
+            var4 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(gm.field_d.field_e)}, LabeledWidgetContainer.field_G, 30496);
           }
           var5Lifetime1 = 16711680;
-          var6 = StandardContentDialog.a(new String[]{StandardContentDialog.a(120, gm.field_d.field_A)}, fl.field_n, 30496);
+          var6 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{StandardContentDialog.a(120, gm.field_d.field_A)}, fl.field_n, 30496);
           la.field_b.drawParagraph(var6, 80, 338, 250, 180, var5Lifetime1, -1, 1, 0, field_v.field_H);
         }
         la.field_b.drawParagraph(var4, 80, -la.field_b.field_H + 211, 250, 45, var5Lifetime1, -1, 1, 2, field_v.field_H);

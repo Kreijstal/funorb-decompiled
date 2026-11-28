@@ -20,7 +20,7 @@ final class ClientException extends RuntimeException {
         try {
           if (param1 != 3) {
             var3 = (String) null;
-            ClientException.a(89, (String) null, (java.net.URL) null, (String) null, 112);
+            ClientException.rewriteAppletUrlContext(89, (String) null, (java.net.URL) null, (String) null, 112);
           }
           var2 = param0.getParameter("username");
           if (var2 != null) {
@@ -147,14 +147,14 @@ final class ClientException extends RuntimeException {
           return;
         }
         String var2 = (String) null;
-        ClientException.a(19, (String) null, (java.net.URL) null, (String) null, -53);
+        ClientException.rewriteAppletUrlContext(19, (String) null, (java.net.URL) null, (String) null, -53);
         jd.field_c = true;
         IntrusiveNode.field_f = true;
         TunnelCamera.field_Z.closeAllDialogs((byte) 109);
         r.a((byte) 97, false, wc.field_jc);
     }
 
-    final static java.net.URL a(int param0, String param1, java.net.URL param2, String param3, int param4) {
+    final static java.net.URL rewriteAppletUrlContext(int param0, String param1, java.net.URL param2, String param3, int param4) {
         try {
           StringBuilder discarded$0 = null;
           StringBuilder discarded$1 = null;

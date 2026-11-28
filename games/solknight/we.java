@@ -232,10 +232,10 @@ final class we implements WidgetRenderer {
             var12 = new Sprite(195, 221);
             var6 = var12.field_p / 2;
             var12.bindAsRenderTarget();
-            GzipDecompressor.field_a.drawCentred(LoginPanel.a(og.field_e, new String[]{NodeHashTableIterator.field_c}, -63), var6, 40, 16777215, -1);
-            ArchiveRequest.field_n.drawCentred(LoginPanel.a(b.field_a, new String[]{NodeHashTableIterator.field_c}, -63), var6, 60, 16777215, -1);
-            GzipDecompressor.field_a.drawCentred(LoginPanel.a(l.field_d, new String[]{sf.field_b}, -63), var6, 110, 16777215, -1);
-            ArchiveRequest.field_n.drawCentred(LoginPanel.a(BufferedCacheFile.field_l, new String[]{sf.field_b}, -63), var6, 130, 16777215, -1);
+            GzipDecompressor.field_a.drawCentred(LoginPanel.substituteIndexedPlaceholders(og.field_e, new String[]{NodeHashTableIterator.field_c}, -63), var6, 40, 16777215, -1);
+            ArchiveRequest.field_n.drawCentred(LoginPanel.substituteIndexedPlaceholders(b.field_a, new String[]{NodeHashTableIterator.field_c}, -63), var6, 60, 16777215, -1);
+            GzipDecompressor.field_a.drawCentred(LoginPanel.substituteIndexedPlaceholders(l.field_d, new String[]{sf.field_b}, -63), var6, 110, 16777215, -1);
+            ArchiveRequest.field_n.drawCentred(LoginPanel.substituteIndexedPlaceholders(BufferedCacheFile.field_l, new String[]{sf.field_b}, -63), var6, 130, 16777215, -1);
             GzipDecompressor.field_a.drawCentred(TextLineMetrics.field_b, var6, 180, 16777215, -1);
             ArchiveRequest.field_n.drawCentred(WidgetContainer.field_A, var6, 200, 16777215, -1);
             UiWidget.a(var12.field_p, 0, var12.field_t, 3, var12, 0, 1, (byte) 21);
@@ -270,7 +270,7 @@ final class we implements WidgetRenderer {
             var2Lifetime1 = SoftwareRasterizer.field_a;
             var3Lifetime1 = SoftwareRasterizer.field_d;
             SoftwareRasterizer.saveClip(DialogMessagePane.field_D);
-            var14 = LoginPanel.a(tk.field_q, new String[]{eb.field_d[uf.field_q]}, -63);
+            var14 = LoginPanel.substituteIndexedPlaceholders(tk.field_q, new String[]{eb.field_d[uf.field_q]}, -63);
             var5 = GzipDecompressor.field_a.maxLineWidth(var14, jj.field_db);
             var6Lifetime1 = GzipDecompressor.field_a.textHeight(var14, jj.field_db, GzipDecompressor.field_a.field_F + GzipDecompressor.field_a.field_s);
             var7Lifetime1 = ji.field_a + (-var5 + jj.field_db) / 2;
@@ -337,7 +337,7 @@ final class we implements WidgetRenderer {
             var3Lifetime2 = SoftwareRasterizer.field_d;
             SoftwareRasterizer.saveClip(DialogMessagePane.field_D);
             var16 = new Sprite(412, 43);
-            var17 = LoginPanel.a(wb.field_d, new String[]{ProxySocketConnector.field_n}, -63);
+            var17 = LoginPanel.substituteIndexedPlaceholders(wb.field_d, new String[]{ProxySocketConnector.field_n}, -63);
             ProxySocketConnector.field_n = null;
             var16.bindAsRenderTarget();
             ArchiveRequest.field_n.drawParagraph(var17, 3, 3, var16.field_p - 6, -6 + var16.field_t, 16777215, -1, 0, 1, ArchiveRequest.field_n.field_F + ArchiveRequest.field_n.field_s);

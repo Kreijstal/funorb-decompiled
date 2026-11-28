@@ -14,7 +14,7 @@ final class m {
         }
     }
 
-    final static int a(int param0, byte param1) {
+    final static int sampleFixedPointSine(int param0, byte param1) {
         int var2 = 70 / ((param1 + 35) / 38);
         param0 = param0 & 8191;
         if (param0 >= 4096) {
@@ -66,7 +66,7 @@ final class m {
         throw new IllegalStateException();
     }
 
-    final void a(java.applet.Applet param0, int param1) {
+    final void rememberLoginMethod(java.applet.Applet param0, int param1) {
         if (param1 != 4096) {
           return;
         }
@@ -89,7 +89,7 @@ final class m {
           Throwable decompiledCaughtException = null;
           try {
             if (PlatformTaskDispatcher.field_b.startsWith("win") &&
-              ul.a(param2, 14080)) {
+              ul.openHttpUrlOnWindows(param2, 14080)) {
               return;
             }
             if (!param1) {

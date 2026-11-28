@@ -256,7 +256,7 @@ final class MusicPatchPcmStream extends PcmStream {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param0 = uj.a('_', param0, param1 + 2, "");
+          param0 = uj.replaceCharacter('_', param0, param1 + 2, "");
           if (param1 != -1) {
             MusicPatchPcmStream.a((byte) -13);
           }

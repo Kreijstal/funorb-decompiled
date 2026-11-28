@@ -15,7 +15,7 @@ final class rp {
         if (Character.isISOControl(param0)) {
           return false;
         }
-        if (pp.a(-111, param0)) {
+        if (pp.isAsciiLetterOrDigit(-111, param0)) {
           return true;
         }
         if (param0 != 45 &&

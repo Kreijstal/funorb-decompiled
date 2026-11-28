@@ -8,7 +8,7 @@ class InteractiveWidget extends UiWidget {
     static PcmSampleStream field_u;
     boolean field_t;
     static double field_x;
-    static hi field_z;
+    static ClientConnectionState field_z;
     private boolean field_w;
     boolean field_y;
 
@@ -207,11 +207,11 @@ class InteractiveWidget extends UiWidget {
             if (this.field_s == DelayedGamePacket.field_k) {
               return;
             }
-            if (this.containsPointer(param3, param0, param1 + 11, PacketBuffer.field_j, bk.field_a) &&
+            if (this.containsPointer(param3, param0, param1 + 11, PacketBuffer.field_j, SecondaryLinkDeque.field_a) &&
               0 == DelayedGamePacket.field_k) {
-              this.activateFromInput((byte) -105, -param0 + bk.field_a, this.field_s, -param3 + PacketBuffer.field_j);
+              this.activateFromInput((byte) -105, -param0 + SecondaryLinkDeque.field_a, this.field_s, -param3 + PacketBuffer.field_j);
             }
-            this.pointerReleased(param0, PacketBuffer.field_j, param2, -1, bk.field_a, param3);
+            this.pointerReleased(param0, PacketBuffer.field_j, param2, -1, SecondaryLinkDeque.field_a, param3);
           }
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "lj.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');

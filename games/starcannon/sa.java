@@ -28,7 +28,7 @@ final class sa {
         if (Character.isISOControl(param1)) {
           return false;
         }
-        if (u.a(9476, param1)) {
+        if (u.isAsciiLetterOrDigit(9476, param1)) {
           return true;
         }
         if (param0 != -121) {

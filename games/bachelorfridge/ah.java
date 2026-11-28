@@ -157,7 +157,7 @@ final class ah extends tia {
               var4_ref = "[" + FlyEvent.field_r + "] ";
             }
             if (1 == param0.field_p) {
-              var4_ref = "[" + lga.a(true, new String[]{param0.field_k}, HomingMissileSpecial.field_r) + "] ";
+              var4_ref = "[" + lga.substituteIndexedPlaceholders(true, new String[]{param0.field_k}, HomingMissileSpecial.field_r) + "] ";
             }
             if (4 == param0.field_p &&
               jc.field_n != null) {
@@ -173,9 +173,9 @@ final class ah extends tia {
             if (!param0.field_i) {
               if (param0.field_m == 0 &&
                 param0.field_j == 0) {
-                var4_ref = lga.a(true, new String[]{(String) (var2)}, iia.field_q);
+                var4_ref = lga.substituteIndexedPlaceholders(true, new String[]{(String) (var2)}, iia.field_q);
               } else {
-                var4_ref = lga.a(true, new String[]{(String) (var2)}, wla.field_n);
+                var4_ref = lga.substituteIndexedPlaceholders(true, new String[]{(String) (var2)}, wla.field_n);
               }
             }
           }

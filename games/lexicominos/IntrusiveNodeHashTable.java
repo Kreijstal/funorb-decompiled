@@ -196,7 +196,7 @@ final class IntrusiveNodeHashTable {
         }
     }
 
-    final static void b(byte param0) {
+    final static void recordMaximumHeapMegabytes(byte param0) {
         try {
           int decompiledRegionSelector0 = 0;
           Throwable decompiledCaughtException = null;

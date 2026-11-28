@@ -240,7 +240,7 @@ final class ResourceArchive {
           if (Character.isISOControl(param0)) {
             return false;
           }
-          if (qk.a(param0, (byte) -110)) {
+          if (StartupResourceLoadStep.isAsciiLetterOrDigit(param0, (byte) -110)) {
             return true;
           }
           var6 = DefaultTextWidgetRenderer.field_l;
@@ -279,7 +279,7 @@ final class ResourceArchive {
         if (0 > param1 ||
           this.field_b.field_i.length <= param1 ||
           this.field_b.field_i[param1] == 0) {
-          if (!uk.field_gb) {
+          if (!ContactListEntry.field_gb) {
             return false;
           }
           throw new IllegalArgumentException(Integer.toString(param1));
@@ -541,7 +541,7 @@ final class ResourceArchive {
           0 > param0 ||
           this.field_b.field_i.length <= param2 ||
           this.field_b.field_i[param2] <= param0) {
-          if (uk.field_gb) {
+          if (ContactListEntry.field_gb) {
             throw new IllegalArgumentException(param2 + " " + param0);
           }
           return false;

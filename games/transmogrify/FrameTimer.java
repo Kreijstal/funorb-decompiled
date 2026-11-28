@@ -18,7 +18,7 @@ abstract class FrameTimer {
         if (var5 <= 0L) {
           return this.advanceTicks(param1, -122);
         }
-        pg.sleepMillis(var5, -114);
+        NineSliceSpriteRenderer.sleepMillis(var5, -114);
         return this.advanceTicks(param1, -122);
     }
 
@@ -33,11 +33,11 @@ abstract class FrameTimer {
 
     final static void a(int param0, boolean param1, String param2, boolean param3) {
         try {
-          he.b((byte) -87);
+          he.resetAccountDialogState((byte) -87);
           ResourceArchive.field_f.closeAllDialogs(31410);
           ok.field_a = new LoginPanel(ValidationStatusWidget.field_F, (String) null, lb.field_d, param3, param1);
-          l.field_d = new StandardContentDialog(ResourceArchive.field_f, ok.field_a);
-          ResourceArchive.field_f.showDialog((UiWidget) (l.field_d), (byte) -71);
+          LogoPoseCalculator.field_d = new StandardContentDialog(ResourceArchive.field_f, ok.field_a);
+          ResourceArchive.field_f.showDialog((UiWidget) (LogoPoseCalculator.field_d), (byte) -71);
           int var4_int = 70 % ((param0 - 41) / 32);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "td.K(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');

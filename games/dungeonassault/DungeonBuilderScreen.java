@@ -1313,11 +1313,11 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         this.field_p.addFirst(this.field_C, false);
         this.field_p.addFirst(this.field_P, false);
         this.field_p.addFirst(this.field_y, false);
-        this.field_A.field_n = (en) ((Object) new e(StandardContentDialog.a(new String[]{ValidationStatusWidget.field_U}, SocketArchiveNetworkClient.field_w, 30496)));
-        this.field_L.field_n = (en) ((Object) new e(StandardContentDialog.a(new String[]{qk.field_d}, SocketArchiveNetworkClient.field_w, param0 + 12257)));
-        this.field_C.field_n = (en) ((Object) new e(StandardContentDialog.a(new String[]{dj.field_c}, SocketArchiveNetworkClient.field_w, param0 + 12257)));
-        this.field_P.field_n = (en) ((Object) new e(StandardContentDialog.a(new String[]{BufferedSocket.field_a}, SocketArchiveNetworkClient.field_w, 30496)));
-        this.field_y.field_n = (en) ((Object) new e(StandardContentDialog.a(new String[]{eg.field_f}, SocketArchiveNetworkClient.field_w, 30496)));
+        this.field_A.field_n = (en) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{ValidationStatusWidget.field_U}, SocketArchiveNetworkClient.field_w, 30496)));
+        this.field_L.field_n = (en) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{qk.field_d}, SocketArchiveNetworkClient.field_w, param0 + 12257)));
+        this.field_C.field_n = (en) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{dj.field_c}, SocketArchiveNetworkClient.field_w, param0 + 12257)));
+        this.field_P.field_n = (en) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{BufferedSocket.field_a}, SocketArchiveNetworkClient.field_w, 30496)));
+        this.field_y.field_n = (en) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{eg.field_f}, SocketArchiveNetworkClient.field_w, 30496)));
         this.field_O.field_n = (en) ((Object) new e((String) null, pm.field_o, ProgressMessageDialog.field_Lb));
         this.field_Q.field_n = (en) ((Object) new e((String) null, IntroSequenceScreen.field_u, DraggableWidgetContainer.field_M));
         this.b((byte) 26);

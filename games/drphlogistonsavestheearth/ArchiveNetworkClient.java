@@ -111,7 +111,7 @@ abstract class ArchiveNetworkClient {
             }
             var3 = "";
             if (param0 != null) {
-              var3 = ResizableModalDialog.a(param0, (byte) -36);
+              var3 = ResizableModalDialog.formatCompactExceptionTrace(param0, (byte) -36);
             }
             if (param1 != null) {
               if (param0 != null) {

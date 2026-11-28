@@ -44,7 +44,7 @@ class PacketBuffer extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 < 98) {
-            PacketBuffer.a('*', 15);
+            PacketBuffer.isAsciiLetterOrDigit('*', 15);
           }
           if (ContentTransitionDialog.field_Z == field_i) {
             stackIn_4_0 = null;
@@ -493,7 +493,7 @@ class PacketBuffer extends IntrusiveNode {
         }
     }
 
-    final static boolean a(char param0, int param1) {
+    final static boolean isAsciiLetterOrDigit(char param0, int param1) {
         boolean stackIn_13_0 = false;
         if (param1 <= 119) {
           return false;
@@ -524,7 +524,7 @@ class PacketBuffer extends IntrusiveNode {
         this.position = this.position + 1;
         this.payload[fieldTemp$4] = (byte)(int)(param0 >> 24);
         if (param1 <= 16) {
-          PacketBuffer.a('$', -122);
+          PacketBuffer.isAsciiLetterOrDigit('$', -122);
         }
         int fieldTemp$5 = this.position;
         this.position = this.position + 1;

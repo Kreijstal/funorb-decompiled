@@ -7,7 +7,7 @@ final class u {
     static int field_b;
     static gi field_c;
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAsciiLetterOrDigit(int param0, char param1) {
         boolean stackIn_28_0 = false;
         boolean stackIn_50_0 = false;
         boolean stackIn_64_0 = false;
@@ -97,7 +97,7 @@ final class u {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 < 58) {
-            u.a(120, '#');
+            u.isAsciiLetterOrDigit(120, '#');
           }
           stackIn_3_0 = param0.pollAccountUiActions(17, param1);
           return stackIn_3_0;

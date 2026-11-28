@@ -256,9 +256,9 @@ final class gj extends TextureOperator {
             var7.field_Fb = 0;
             if (!LevelCamera.isLocalPlayerLobbyHost(false)) {
               var9_ref_String = gd.field_j.field_Nb;
-              ud.field_x.field_S = Vertigo2.a(new String[]{var9_ref_String}, ie.field_Rb, 20).toUpperCase();
+              ud.field_x.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{var9_ref_String}, ie.field_Rb, 20).toUpperCase();
               kk.field_f.a(88, lb.field_c.field_Fb, 40, -40 + lb.field_c.field_db, 0);
-              kk.field_f.field_S = Vertigo2.a(new String[]{var9_ref_String}, od.field_Ob, 78);
+              kk.field_f.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{var9_ref_String}, od.field_Ob, 78);
               var8 = kk.field_f;
               decompiledFrameRemainder3 = (var19 != 0);
             }
@@ -285,7 +285,7 @@ final class gj extends TextureOperator {
                   decompiledSharedTail1 = (var19 != 0);
                 }
                 if (decompiledSharedTail1) {
-                  var10_ref_String = Vertigo2.a(new String[]{Integer.toString(kk.field_j)}, uo.field_c, 111);
+                  var10_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(kk.field_j)}, uo.field_c, 111);
                 }
                 if (0 == (lo.field_d & 16) &&
                   !BufferedRandomAccessFile.field_g) {
@@ -532,7 +532,7 @@ final class gj extends TextureOperator {
                   hd.field_g.field_lb = false;
                   if (hd.field_g.field_G) {
                     if (IterableNodeHashTable.field_e.field_b.field_Kb != 0) {
-                      NumericDateInputWidget.field_S = Vertigo2.a(new String[]{or.field_k}, pb.field_e, param3 ^ -117);
+                      NumericDateInputWidget.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{or.field_k}, pb.field_e, param3 ^ -117);
                       if (var19 != 0) {
                         NumericDateInputWidget.field_S = di.field_y;
                       }
@@ -587,12 +587,12 @@ final class gj extends TextureOperator {
                     decompiledSharedTail0 = (var19 != 0);
                   }
                   if (decompiledSharedTail0) {
-                    var14 = Vertigo2.a(new String[]{(String) (var11)}, SocketArchiveNetworkClient.field_q, -123);
+                    var14 = Vertigo2.substituteIndexedPlaceholders(new String[]{(String) (var11)}, SocketArchiveNetworkClient.field_q, -123);
                   }
                 } else {
                   var13_ref = MovingLevelTile.field_y;
                   if (var12 == 0) {
-                    var14 = Vertigo2.a(new String[]{(String) (var11)}, fa.field_t, 14);
+                    var14 = Vertigo2.substituteIndexedPlaceholders(new String[]{(String) (var11)}, fa.field_t, 14);
                     if (var19 != 0) {
                       var14 = NetworkArchiveRequest.field_H + (String) (var11);
                     }
@@ -609,9 +609,9 @@ final class gj extends TextureOperator {
               if (var9 < 1) {
                 var9 = 1;
               }
-              var8.field_S = Vertigo2.a(new String[]{Integer.toString(var9)}, me.field_a, param3 ^ 89);
+              var8.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(var9)}, me.field_a, param3 ^ 89);
             }
-            nb.field_D.field_S = Vertigo2.a(new String[]{Integer.toString(gd.field_j.field_Qb), Integer.toString(gd.field_j.field_uc)}, DiskArchiveRequest.field_I, 9);
+            nb.field_D.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(gd.field_j.field_Qb), Integer.toString(gd.field_j.field_uc)}, DiskArchiveRequest.field_I, 9);
           }
           stackIn_178_0 = AccountNameAvailabilityValidator.field_o;
           stackIn_178_1 = 0;

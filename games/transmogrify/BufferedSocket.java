@@ -99,7 +99,7 @@ final class BufferedSocket implements Runnable {
           }
           if (null != this.field_b) {
             while (0 == this.field_b.status) {
-              pg.sleepMillis(1L, -94);
+              NineSliceSpriteRenderer.sleepMillis(1L, -94);
             }
             if (this.field_b.status == 1) {
               try {
@@ -157,7 +157,7 @@ final class BufferedSocket implements Runnable {
                 for (var10_int = var6; var10_int < var7; var10_int++) {
                   var8 = -var8 + (var8 << 5) + (long)(255 & var15[var10_int]);
                 }
-                var10 = EmailLoginCredentials.field_n.a(-126, var8);
+                var10 = EmailLoginCredentials.field_n.findFirstByKey(-126, var8);
                 scanLoop1: while (true) {
                   if (var10 != null) {
                     if (param1 != var10) {
@@ -168,14 +168,14 @@ final class BufferedSocket implements Runnable {
                         break scanLoop1;
                       }
                     }
-                    var10 = EmailLoginCredentials.field_n.b(-1);
+                    var10 = EmailLoginCredentials.field_n.findNextByKey(-1);
                     continue;
                   }
                   break;
                 }
                 if (param2) {
-                  EmailLoginCredentials.field_n.a(param1, (byte) 26, var8);
-                  if (null == EmailLoginCredentials.field_n.a(-128, var8)) {
+                  EmailLoginCredentials.field_n.put(param1, (byte) 26, var8);
+                  if (null == EmailLoginCredentials.field_n.findFirstByKey(-128, var8)) {
                     throw new IllegalStateException();
                   }
                 }
@@ -260,7 +260,7 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static q a(int param0, String param1) {
+    final static q validateEmailDomainLabel(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;

@@ -1298,7 +1298,7 @@ public final class CrazyCrystals extends NetworkGameClient {
             var6 = 0;
             scanLoop1: while (true) {
               if (var6 < 17) {
-                var7 = AgeValidator.a(new String[]{an.field_o[var6]}, wn.field_a, 3);
+                var7 = AgeValidator.substituteIndexedPlaceholders(new String[]{an.field_o[var6]}, wn.field_a, 3);
                 var8 = 3;
                 stackIn_123_0 = var6;
                 stackIn_123_1 = 8;
@@ -1332,13 +1332,13 @@ public final class CrazyCrystals extends NetworkGameClient {
                 }
                 var7 = null;
                 if (var6 == 0) {
-                  var7 = AgeValidator.a(new String[]{"80C0FF", CipherPacketBuffer.field_t[0], CipherPacketBuffer.field_t[1]}, fb.field_e, 3);
+                  var7 = AgeValidator.substituteIndexedPlaceholders(new String[]{"80C0FF", CipherPacketBuffer.field_t[0], CipherPacketBuffer.field_t[1]}, fb.field_e, 3);
                 }
                 if (var6 == 1) {
-                  var7 = AgeValidator.a(new String[]{"80C0FF", CipherPacketBuffer.field_t[1], CipherPacketBuffer.field_t[2]}, fb.field_e, 3);
+                  var7 = AgeValidator.substituteIndexedPlaceholders(new String[]{"80C0FF", CipherPacketBuffer.field_t[1], CipherPacketBuffer.field_t[2]}, fb.field_e, 3);
                 }
                 if (var6 == 2) {
-                  var7 = AgeValidator.a(new String[]{"80C0FF", CipherPacketBuffer.field_t[2]}, of.field_G, 3);
+                  var7 = AgeValidator.substituteIndexedPlaceholders(new String[]{"80C0FF", CipherPacketBuffer.field_t[2]}, of.field_G, 3);
                 }
                 if (var6 == 3) {
                   var7 = PasswordValidator.field_n;

@@ -32,12 +32,12 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_5_0 = SocketConnector.field_d;
             return stackIn_5_0;
           }
-          if (!CachedArchiveSource.a(var4, param0 - 95, var3)) {
+          if (!CachedArchiveSource.isAcceptablePassword(var4, param0 - 95, var3)) {
             stackIn_9_0 = SocketConnector.field_d;
             return stackIn_9_0;
           }
           if (!this.containsEmailComponent(param1, param0 ^ -8680)) {
-            return hi.field_b;
+            return ClientConnectionState.field_b;
           }
           stackIn_13_0 = SocketConnector.field_d;
           return stackIn_13_0;
@@ -147,7 +147,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_6_0 = ValidationStatusWidget.field_I;
             return stackIn_6_0;
           }
-          if (ga.a(var5, 3336)) {
+          if (ga.containsNonAlphanumericCharacters(var5, 3336)) {
             stackIn_10_0 = StripedProgressWidget.field_H;
             return stackIn_10_0;
           }
@@ -167,7 +167,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_22_0 = ae.field_b;
             return stackIn_22_0;
           }
-          if (fk.a(var6, (byte) 34, var5)) {
+          if (SliderWidget.a(var6, (byte) 34, var5)) {
             stackIn_26_0 = IntrusiveDeque.field_c;
             return stackIn_26_0;
           }

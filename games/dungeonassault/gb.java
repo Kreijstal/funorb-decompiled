@@ -33,7 +33,7 @@ final class gb {
         return var3;
     }
 
-    final static ba a(java.applet.Applet param0, int param1) {
+    final static ba readRememberedLoginMethod(java.applet.Applet param0, int param1) {
         int var4 = 0;
         String var2 = null;
         RuntimeException var2_ref = null;
@@ -57,7 +57,7 @@ final class gb {
           }
           if (param1 >= -74) {
             var7 = (java.applet.Applet) null;
-            gb.a((java.applet.Applet) null, 18);
+            gb.readRememberedLoginMethod((java.applet.Applet) null, 18);
           }
           var3 = jg.b((byte) 24);
           for (var4 = 0; var4 < var3.length; var4++) {

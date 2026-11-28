@@ -41,9 +41,9 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAsciiDigit(int param0, char param1) {
         if (param0 != 57) {
-          EmailFormatValidator.a(-9, 'ￅ');
+          EmailFormatValidator.isAsciiDigit(-9, 'ￅ');
           if (param1 < 48) {
             return false;
           }

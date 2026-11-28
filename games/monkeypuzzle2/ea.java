@@ -7,7 +7,7 @@ final class ea {
     static int field_b;
     static int field_c;
 
-    final static String a(byte param0, PacketBuffer param1, int param2) {
+    final static String readHuffmanCompressedText(byte param0, PacketBuffer param1, int param2) {
         int var3_int = 0;
         Exception var3 = null;
         RuntimeException var3_ref = null;

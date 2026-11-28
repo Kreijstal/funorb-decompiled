@@ -122,7 +122,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == -21) {
-            stackIn_4_0 = EditableTextField.a((byte) 28, param1, 0, param1.length);
+            stackIn_4_0 = EditableTextField.joinTextRange((byte) 28, param1, 0, param1.length);
             return stackIn_4_0;
           }
           stackIn_2_0 = (String) null;

@@ -66,7 +66,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             return stackIn_10_0;
           }
           if (c.a(param2, (byte) -108)) {
-            stackIn_13_0 = Vertigo2.a(new String[]{param2}, nh.field_n, 4);
+            stackIn_13_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, nh.field_n, 4);
             return stackIn_13_0;
           }
           if (sq.field_b >= 100 &&
@@ -79,7 +79,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             return stackIn_20_0;
           }
           if (UiWidget.b(param2, 101)) {
-            stackIn_24_0 = Vertigo2.a(new String[]{param2}, p.field_a, 6);
+            stackIn_24_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, p.field_a, 6);
             return stackIn_24_0;
           }
           var5 = uh.field_Wb;

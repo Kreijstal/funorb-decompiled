@@ -136,7 +136,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return this.getValidationMessage(-11300, this.field_j.field_l);
     }
 
-    final static String a(int param0, int param1, PacketBuffer param2) {
+    final static String readHuffmanCompressedText(int param0, int param1, PacketBuffer param2) {
         int var3_int = 0;
         Exception var3 = null;
         RuntimeException var3_ref = null;

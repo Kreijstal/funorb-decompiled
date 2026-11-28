@@ -69,11 +69,11 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (param0 == 4) {
-          FullscreenNoticeType.a((byte) 123, this.field_l + (-this.field_P + PacketBuffer.field_j), bk.field_a);
+          FullscreenNoticeType.a((byte) 123, this.field_l + (-this.field_P + PacketBuffer.field_j), SecondaryLinkDeque.field_a);
           return this.field_j;
         }
         this.field_Q = (FieldValidator) null;
-        FullscreenNoticeType.a((byte) 123, this.field_l + (-this.field_P + PacketBuffer.field_j), bk.field_a);
+        FullscreenNoticeType.a((byte) 123, this.field_l + (-this.field_P + PacketBuffer.field_j), SecondaryLinkDeque.field_a);
         return this.field_j;
     }
 

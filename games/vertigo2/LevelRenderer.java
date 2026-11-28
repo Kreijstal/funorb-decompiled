@@ -1056,14 +1056,14 @@ final class LevelRenderer {
           var27_int = var13Lifetime1;
           if (var27_int == 0) {
             if (param4.field_w == 0) {
-              DefaultTextWidgetRenderer.field_s.a(620, -45, 16777215, 30, -1, Vertigo2.a(new String[]{Integer.toString(param7 + 1)}, bl.field_o, -121));
+              DefaultTextWidgetRenderer.field_s.a(620, -45, 16777215, 30, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(param7 + 1)}, bl.field_o, -121));
               return;
             }
             if (param4.field_w == 1) {
               var38 = new String[4];
               var27 = var38;
               var27[0] = bq.field_H;
-              var27[1] = Vertigo2.a(new String[]{Integer.toString(param2), Integer.toString(param1)}, SectorCacheStore.field_c, -118);
+              var27[1] = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(param2), Integer.toString(param1)}, SectorCacheStore.field_c, -118);
               var27[2] = lh.field_d;
               var27[3] = DebouncedFieldValidator.field_c;
               var28 = 1;
@@ -1091,7 +1091,7 @@ final class LevelRenderer {
               var39 = new String[4];
               var27 = var39;
               var27[0] = AccountNameAvailabilityValidator.field_r;
-              var27[1] = Vertigo2.a(new String[]{Integer.toString(param2), Integer.toString(param1)}, SectorCacheStore.field_c, -126);
+              var27[1] = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(param2), Integer.toString(param1)}, SectorCacheStore.field_c, -126);
               var27[3] = DebouncedFieldValidator.field_c;
               var27[2] = lh.field_d;
               var28 = 1;
@@ -1162,34 +1162,34 @@ final class LevelRenderer {
               if (var27_int < 0) {
                 var27_int = 0;
               }
-              DefaultTextWidgetRenderer.field_s.a(Vertigo2.a(new String[]{Integer.toString(var27_int)}, ValidationStatusIcon.field_T, -114), 16777215, -1, 320, 420, 2);
+              DefaultTextWidgetRenderer.field_s.a(Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(var27_int)}, ValidationStatusIcon.field_T, -114), 16777215, -1, 320, 420, 2);
               if (param4.field_w == 2) {
                 var28 = param4.field_E;
                 if (param0 >= 0) {
                   if (50 >= var28) {
                     if (var28 < 50) {
                       if (0 != param8) {
-                        var29_ref_String = Vertigo2.a(new String[]{Integer.toString(-var28 + 100), MusicPatchPcmStream.field_x}, MusicPatchNode.field_L, -13);
+                        var29_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(-var28 + 100), MusicPatchPcmStream.field_x}, MusicPatchNode.field_L, -13);
                         ea.field_d[2].draw(320 - ea.field_d[2].field_x / 2, 70);
                       } else {
-                        var29_ref_String = Vertigo2.a(new String[]{Integer.toString(var28), MusicPatchPcmStream.field_A}, ad.field_b, -118);
+                        var29_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(var28), MusicPatchPcmStream.field_A}, ad.field_b, -118);
                         ea.field_d[3].draw(320 - ea.field_d[3].field_x / 2, 70);
                       }
                     } else {
-                      var29_ref_String = Vertigo2.a(new String[]{Integer.toString(var28), MusicPatchPcmStream.field_A}, DualLinkNode.field_q, 90);
+                      var29_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(var28), MusicPatchPcmStream.field_A}, DualLinkNode.field_q, 90);
                       ea.field_d[4].draw(-(ea.field_d[4].field_x / 2) + 320, 70);
                     }
                   } else {
                     if (param8 != 0) {
-                      var29_ref_String = Vertigo2.a(new String[]{Integer.toString(-var28 + 100), MusicPatchPcmStream.field_x}, ad.field_b, 47);
+                      var29_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(-var28 + 100), MusicPatchPcmStream.field_x}, ad.field_b, 47);
                       ea.field_d[3].draw(-(ea.field_d[3].field_x / 2) + 320, 70);
                     } else {
-                      var29_ref_String = Vertigo2.a(new String[]{Integer.toString(var28), MusicPatchPcmStream.field_A}, MusicPatchNode.field_L, -126);
+                      var29_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(var28), MusicPatchPcmStream.field_A}, MusicPatchNode.field_L, -126);
                       ea.field_d[2].draw(320 - ea.field_d[2].field_x / 2, 70);
                     }
                   }
                 } else {
-                  var29_ref_String = Vertigo2.a(new String[]{Integer.toString(var28), MusicPatchPcmStream.field_A}, DualLinkNode.field_q, -128);
+                  var29_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(var28), MusicPatchPcmStream.field_A}, DualLinkNode.field_q, -128);
                   if (50 >= var28) {
                     if (var28 < 50) {
                       ea.field_d[10].draw(-(ea.field_d[10].field_x / 2) + 320, 70);
@@ -1224,7 +1224,7 @@ final class LevelRenderer {
                 }
                 DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 52, -1, 20, GameplayScreen.field_e, 35);
                 if (param4.field_I > 0) {
-                  var40 = Vertigo2.a(new String[]{MusicPatchEnvelope.a(-121, true, false, param4.field_I)}, mc.field_f, -3);
+                  var40 = Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.a(-121, true, false, param4.field_I)}, mc.field_f, -3);
                   var29 = DefaultTextWidgetRenderer.field_s.a(1, var40);
                   FullscreenFocusCanvas.a(false, -20 - var29 + 640, var29, 60);
                   var30 = 16777215;
@@ -1251,8 +1251,8 @@ final class LevelRenderer {
               }
               var41 = new String[2];
               var27 = var41;
-              var27[0] = Vertigo2.a(new String[]{this.field_h[0]}, EmailFormatValidator.field_m, -125);
-              var27[1] = Vertigo2.a(new String[]{this.field_h[1]}, RasterBuffer.field_h, -125);
+              var27[0] = Vertigo2.substituteIndexedPlaceholders(new String[]{this.field_h[0]}, EmailFormatValidator.field_m, -125);
+              var27[1] = Vertigo2.substituteIndexedPlaceholders(new String[]{this.field_h[1]}, RasterBuffer.field_h, -125);
               var28 = 1;
               for (var29 = 0; var29 < var41.length; var29++) {
                 if (param0 != var29) {

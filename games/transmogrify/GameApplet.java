@@ -188,7 +188,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (decompiledFrameRemainder0) {
             if (DequeWidgetContainer.field_t == null) {
               if (null == i.field_f) {
-                var2 = wi.field_f;
+                var2 = CheckboxRenderer.field_f;
                 if (var4 != 0) {
                   var2 = i.field_f;
                   var2 = DequeWidgetContainer.field_t;
@@ -206,7 +206,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
           AchievementNotice.field_k = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) AchievementNotice.field_k));
-          AchievementNotice.field_k.setSize(fk.field_E, ModalDialog.field_x);
+          AchievementNotice.field_k.setSize(SliderWidget.field_E, ModalDialog.field_x);
           AchievementNotice.field_k.setVisible(true);
           if (DequeWidgetContainer.field_t == var2) {
             var3 = DequeWidgetContainer.field_t.getInsets();
@@ -222,7 +222,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           MouseWheelInput.field_b = true;
           ResizableModalDialog.field_M = true;
           kb.field_l = true;
-          mg.field_c = param0;
+          TintedButtonSprites.field_c = param0;
           tg.field_b = lk.correctedCurrentTimeMillis(0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -244,7 +244,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException runtimeException = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (wi.field_f == this &&
+          if (CheckboxRenderer.field_f == this &&
             !QueuedPayloadRequest.field_i) {
             lb.field_b = lk.correctedCurrentTimeMillis(0) + 4000L;
             return;
@@ -265,10 +265,10 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         java.awt.Rectangle var2 = null;
         RuntimeException var2_ref = null;
         try {
-          if (this == wi.field_f &&
+          if (this == CheckboxRenderer.field_f &&
             !QueuedPayloadRequest.field_i) {
             kb.field_l = true;
-            if (pg.field_a &&
+            if (NineSliceSpriteRenderer.field_a &&
               lk.correctedCurrentTimeMillis(0) - tg.field_b > 1000L) {
               var2 = param0.getClipBounds();
               if (var2 != null) {
@@ -279,7 +279,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   return;
                 }
               }
-              mg.field_c = true;
+              TintedButtonSprites.field_c = true;
             }
             return;
           }
@@ -364,7 +364,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException runtimeException = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this == wi.field_f &&
+          if (this == CheckboxRenderer.field_f &&
             !QueuedPayloadRequest.field_i) {
             lb.field_b = 0L;
             return;
@@ -444,14 +444,14 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (var4 != 0L &&
             var4 < var2_long) {
             var6_int = (int)(var2_long - var4);
-            ub.field_a = ((var6_int >> 1) + 32000) / var6_int;
+            StartupLogoCompositor.field_a = ((var6_int >> 1) + 32000) / var6_int;
           }
           fieldTemp$1 = SectorCacheStore.field_a;
           SectorCacheStore.field_a = SectorCacheStore.field_a + 1;
           if (50 < fieldTemp$1) {
             kb.field_l = true;
             SectorCacheStore.field_a = SectorCacheStore.field_a - 50;
-            AchievementNotice.field_k.setSize(fk.field_E, ModalDialog.field_x);
+            AchievementNotice.field_k.setSize(SliderWidget.field_E, ModalDialog.field_x);
             AchievementNotice.field_k.setVisible(true);
             boolean decompiledSharedTail0 = (null != DequeWidgetContainer.field_t &&
               WordLanguage.field_e == null);
@@ -571,7 +571,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
-                      if (IntrusiveDeque.a((CharSequence) ((Object) var4), 110) &&
+                      if (IntrusiveDeque.canParseDecimalInt((CharSequence) ((Object) var4), 110) &&
                         !(aa.parseDecimalInt(-97, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage((byte) -127, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
@@ -610,12 +610,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   if (stackIn_86_0 > stackIn_86_1) {
                     break;
                   }
-                  pg.field_a = true;
+                  NineSliceSpriteRenderer.field_a = true;
                   break;
                 }
               }
               if (decompiledFrameRemainder3) {
-                var1 = wi.field_f;
+                var1 = CheckboxRenderer.field_f;
                 if (null != i.field_f) {
                   var1 = i.field_f;
                 }
@@ -630,7 +630,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 }
                 SecondaryLinkHashTable.recordMaximumHeapMegabytes((byte) -124);
                 this.a(false);
-                DualLinkNode.field_k = wc.a(4, (java.awt.Component) ((Object) AchievementNotice.field_k), ModalDialog.field_x, fk.field_E);
+                DualLinkNode.field_k = GameScenarioRepository.createComponentRasterBuffer(4, (java.awt.Component) ((Object) AchievementNotice.field_k), ModalDialog.field_x, SliderWidget.field_E);
                 this.initializeGame(-9);
                 th.field_c = LabeledWidgetContainer.j(0);
                 do {
@@ -684,14 +684,14 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
     }
 
     public final void destroy() {
-        if (wi.field_f != this ||
+        if (CheckboxRenderer.field_f != this ||
           QueuedPayloadRequest.field_i) {
           return;
         }
         try {
           lb.field_b = lk.correctedCurrentTimeMillis(0);
-          pg.sleepMillis(5000L, -120);
-          f.field_b = null;
+          NineSliceSpriteRenderer.sleepMillis(5000L, -120);
+          StartupLogoRenderer.field_b = null;
           this.shutdownApplet(false, false);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "fa.destroy()");
@@ -825,7 +825,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           var9 = Transmogrify.field_A ? 1 : 0;
           try {
             try {
-              if (null != wi.field_f) {
+              if (null != CheckboxRenderer.field_f) {
                 bh.field_c = bh.field_c + 1;
                 if (bh.field_c >= 3) {
                   this.showErrorPage((byte) -94, "alreadyloaded");
@@ -834,25 +834,25 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 this.getAppletContext().showDocument(this.getDocumentBase(), "_self");
                 return;
               }
-              wi.field_f = this;
+              CheckboxRenderer.field_f = this;
               AlphaWidgetContainer.field_D = 0;
               uc.field_a = 0;
               ModalDialog.field_x = param1;
               ArchiveNetworkClient.field_j = param1;
-              fk.field_E = param6;
+              SliderWidget.field_E = param6;
               ClientExceptionFactory.field_b = param6;
               QueuedPayloadRequest.field_h = param3;
               Bzip2State.field_i = AppletHostLookup.getActiveApplet(108);
               dupTemp$0 = new PlatformTaskDispatcher(param5, param2, param4, true);
               lk.field_b = dupTemp$0;
-              f.field_b = dupTemp$0;
+              StartupLogoRenderer.field_b = dupTemp$0;
               var8 = lk.field_b.requestThreadStart((Runnable) (this), 1, 65535);
               if (param0 != 79) {
                 return;
               }
               while (true) {
                 if (var8.status == 0) {
-                  pg.sleepMillis(10L, -82);
+                  NineSliceSpriteRenderer.sleepMillis(10L, -82);
                   if (var9 == 0) {
                     continue;
                   }

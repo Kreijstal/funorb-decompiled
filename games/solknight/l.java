@@ -75,7 +75,7 @@ final class l {
           if (param2 != 0) {
             field_d = (String) null;
           }
-          param0 = ml.a("", -30614, '_', param0);
+          param0 = ml.replaceCharacter("", -30614, '_', param0);
           var3 = ji.a(param2 + 21762, param0);
           stackIn_7_0 = (param1.indexOf(param0) != -1) || (param1.indexOf(var3) != -1);
           return stackIn_7_0;

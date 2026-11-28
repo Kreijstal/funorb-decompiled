@@ -24,7 +24,7 @@ final class k {
         ma.field_o = MatchingFieldValidator.field_p;
     }
 
-    final static StringBuilder a(StringBuilder param0, int param1, char param2, int param3) {
+    final static StringBuilder resizeBuilderWithPadding(StringBuilder param0, int param1, char param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -71,12 +71,12 @@ final class k {
           return;
         }
         StringBuilder var2 = (StringBuilder) null;
-        k.a((StringBuilder) null, 112, '￫', -41);
+        k.resizeBuilderWithPadding((StringBuilder) null, 112, '￫', -41);
         field_a = null;
         field_d = null;
     }
 
-    final static Class a(String param0, byte param1) throws ClassNotFoundException {
+    final static Class resolveTypeDescriptor(String param0, byte param1) throws ClassNotFoundException {
         RuntimeException var2 = null;
         Class stackIn_2_0 = null;
         Class stackIn_6_0 = null;

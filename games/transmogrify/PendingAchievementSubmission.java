@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jl extends IntrusiveNode {
+final class PendingAchievementSubmission extends IntrusiveNode {
     int field_n;
     int field_i;
     int field_g;
@@ -12,7 +12,7 @@ final class jl extends IntrusiveNode {
     static Sprite field_l;
     static int field_j;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawBeveledWidgetBorder(int param0, int param1, int param2, int param3, int param4) {
         int var7 = 0;
         int var5_int = 0;
         int var6 = 0;
@@ -29,7 +29,7 @@ final class jl extends IntrusiveNode {
           var5_int = 1;
           if (param2 != 13612) {
             var11 = (java.awt.Component) null;
-            jl.attachMouseListeners((java.awt.Component) null, 106);
+            PendingAchievementSubmission.attachMouseListeners((java.awt.Component) null, 106);
           }
           var6 = param4;
           if (SoftwareRasterizer.field_e > param1 + var5_int) {
@@ -52,15 +52,15 @@ final class jl extends IntrusiveNode {
         }
     }
 
-    final static void d(int param0) {
+    final static void handleAchievementServiceResponse(int param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        oi var4_ref_oi = null;
-        jl var5 = null;
+        PendingAchievementProgressRequest var4_ref_oi = null;
+        PendingAchievementSubmission var5 = null;
         int var5_int = 0;
         int[] var6 = null;
         int var8 = 0;
@@ -74,7 +74,7 @@ final class jl extends IntrusiveNode {
           var2 = var9.readUnsignedByte((byte) 78);
           var3 = var9.readUnsignedByte((byte) 106);
           if (var2 == 0) {
-            var4_ref_oi = (oi) (GzipDecompressor.field_d.beginForward((byte) -95));
+            var4_ref_oi = (PendingAchievementProgressRequest) (GzipDecompressor.field_d.beginForward((byte) -95));
             if (var4_ref_oi == null) {
               NamedSpriteLoader.closeGameConnection(1);
               return;
@@ -93,11 +93,11 @@ final class jl extends IntrusiveNode {
           } else {
             if (var2 == 1) {
               var4 = var9.readSignedSmart(128);
-              var5 = (jl) (FullscreenStatusDialog.field_T.beginForward((byte) -95));
+              var5 = (PendingAchievementSubmission) (FullscreenStatusDialog.field_T.beginForward((byte) -95));
               while (var5 != null) {
                 if (~var5.field_m != ~var3 ||
                   var4 != var5.field_i) {
-                  var5 = (jl) (FullscreenStatusDialog.field_T.nextForward(true));
+                  var5 = (PendingAchievementSubmission) (FullscreenStatusDialog.field_T.nextForward(true));
                   continue;
                 }
                 break;
@@ -132,17 +132,17 @@ final class jl extends IntrusiveNode {
         }
     }
 
-    private jl() throws Throwable {
+    private PendingAchievementSubmission() throws Throwable {
         throw new Error();
     }
 
     final static void attachMouseListeners(java.awt.Component param0, int param1) {
         try {
-          param0.addMouseListener(hi.field_e);
-          param0.addMouseMotionListener(hi.field_e);
-          param0.addFocusListener(hi.field_e);
+          param0.addMouseListener(ClientConnectionState.field_e);
+          param0.addMouseMotionListener(ClientConnectionState.field_e);
+          param0.addFocusListener(ClientConnectionState.field_e);
           if (param1 != 0) {
-            jl.d(-37);
+            PendingAchievementSubmission.handleAchievementServiceResponse(-37);
           }
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "jl.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

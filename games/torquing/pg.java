@@ -28,7 +28,7 @@ final class pg {
         field_a = (String) null;
     }
 
-    final static java.net.URL a(int param0, String param1, java.net.URL param2, int param3, String param4) {
+    final static java.net.URL rewriteAppletUrlContext(int param0, String param1, java.net.URL param2, int param3, String param4) {
         try {
           StringBuilder discarded$0 = null;
           StringBuilder discarded$1 = null;

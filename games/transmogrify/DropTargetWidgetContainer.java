@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
-    static hi field_y;
+    static ClientConnectionState field_y;
     static boolean field_A;
     static int field_z;
 
@@ -66,6 +66,6 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
     }
 
     static {
-        field_y = new hi();
+        field_y = new ClientConnectionState();
     }
 }

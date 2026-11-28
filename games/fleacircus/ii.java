@@ -7,7 +7,7 @@ final class ii {
     static String field_a;
     static int field_b;
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAsciiLetterOrDigit(int param0, char param1) {
         boolean stackIn_27_0 = false;
         if (param0 != 1) {
           return false;
@@ -42,7 +42,7 @@ final class ii {
         return true;
     }
 
-    final static String a(int param0, Throwable param1) throws IOException {
+    final static String formatCompactExceptionTrace(int param0, Throwable param1) throws IOException {
         ContextualRuntimeException var14 = null;
         String var8 = null;
         int var9 = 0;
@@ -133,7 +133,7 @@ final class ii {
 
     final static void b(int param0) {
         if (param0 <= 111) {
-          ii.a(11, '\002');
+          ii.isAsciiLetterOrDigit(11, '\002');
           ImageProducerRasterBuffer.setAppletStartupMarker(14, BoundedRandomAccessFile.getApplet((byte) -54));
           return;
         }
@@ -179,7 +179,7 @@ final class ii {
             if (var1 == 1) {
               ResourceArchive.field_e = ri.field_q;
             } else {
-              ResourceArchive.field_e = ModalDialog.a(rg.field_r, new String[]{Integer.toString(var1)}, true);
+              ResourceArchive.field_e = ModalDialog.substituteIndexedPlaceholders(rg.field_r, new String[]{Integer.toString(var1)}, true);
             }
             ResourceArchive.field_e = DequeWidgetContainer.a(0, new CharSequence[]{(CharSequence) ((Object) ResourceArchive.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ProxySocketConnector.field_p)});
             ok.field_x.closeDialog(-22645);
@@ -187,7 +187,7 @@ final class ii {
             if (param0 == -88) {
               return;
             }
-            ii.a(-2, 'D');
+            ii.isAsciiLetterOrDigit(-2, 'D');
             return;
           }
           ok.field_x.closeDialog(-22645);
@@ -198,7 +198,7 @@ final class ii {
         if (param0 == -88) {
           return;
         }
-        ii.a(-2, 'D');
+        ii.isAsciiLetterOrDigit(-2, 'D');
     }
 
     static {

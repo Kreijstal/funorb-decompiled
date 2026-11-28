@@ -38,7 +38,7 @@ final class d {
           try {
             var4 = "";
             if (param0 != null) {
-              var4 = rk.a(param0, false);
+              var4 = GameScenarioDefinition.formatCompactExceptionTrace(param0, false);
             }
             if (param2 != null) {
               if (param0 != null) {
@@ -47,14 +47,14 @@ final class d {
               var4 = var4 + param2;
             }
             AccountNameValidationResult.printClientError(121, var4);
-            var8 = mg.a(":", false, "%3a", var4);
-            var9 = mg.a("@", false, "%40", var8);
-            var10 = mg.a("&", false, "%26", var9);
-            var11 = mg.a("#", false, "%23", var10);
+            var8 = TintedButtonSprites.replaceSubstring(":", false, "%3a", var4);
+            var9 = TintedButtonSprites.replaceSubstring("@", false, "%40", var8);
+            var10 = TintedButtonSprites.replaceSubstring("&", false, "%26", var9);
+            var11 = TintedButtonSprites.replaceSubstring("#", false, "%23", var10);
             if (Bzip2State.field_i == null) {
               return;
             }
-            stackIn_12_0 = f.field_b;
+            stackIn_12_0 = StartupLogoRenderer.field_b;
             stackIn_12_1 = -21377;
             stackIn_12_2 = null;
             stackIn_12_3 = null;
@@ -63,7 +63,7 @@ final class d {
             if (null == mh.field_c) {
               stackIn_13_2 = null;
               stackIn_13_3 = null;
-              stackIn_13_6 = "" + oi.field_i;
+              stackIn_13_6 = "" + PendingAchievementProgressRequest.field_i;
             } else {
               stackIn_13_2 = null;
               stackIn_13_3 = null;
@@ -71,7 +71,7 @@ final class d {
             }
             var5 = ((PlatformTaskDispatcher) (Object) stackIn_12_0).requestUrlStream(stackIn_12_1, new java.net.URL(stackIn_12_4, ((StringBuilder) (Object) stackIn_12_5).append(stackIn_13_6).append("&v1=").append(PlatformTaskDispatcher.field_w).append("&v2=").append(PlatformTaskDispatcher.field_c).append("&e=").append(var11).toString()));
             while (var5.status == 0) {
-              pg.sleepMillis(1L, -124);
+              NineSliceSpriteRenderer.sleepMillis(1L, -124);
             }
             if (var5.status == 1) {
               var6 = (DataInputStream) (var5.result);

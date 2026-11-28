@@ -244,10 +244,10 @@ final class BoundedRandomAccessFile {
               ca.field_a = sc.field_g.readUnsignedByte(32270);
               rc.field_a = MouseInput.field_d;
               if (AchievementNotification.field_i.a(false) == ArchiveProvider.field_a) {
-                ub.field_b.a((byte) -126, BufferedRandomAccessFile.c(-1));
+                ub.field_b.rememberLoginMethod((byte) -126, BufferedRandomAccessFile.c(-1));
               } else {
                 if (AchievementNotification.field_i.a(false) == ln.field_l) {
-                  wh.field_c.a((byte) -109, BufferedRandomAccessFile.c(-1));
+                  wh.field_c.rememberLoginMethod((byte) -109, BufferedRandomAccessFile.c(-1));
                 }
               }
               AlphaWidgetContainer.field_C = false;

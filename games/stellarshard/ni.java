@@ -73,7 +73,7 @@ final class ni {
         }
     }
 
-    final static String a(boolean param0, int param1, PacketBuffer param2) {
+    final static String readHuffmanCompressedText(boolean param0, int param1, PacketBuffer param2) {
         int var3_int = 0;
         Exception var3 = null;
         RuntimeException var3_ref = null;

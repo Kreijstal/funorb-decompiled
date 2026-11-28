@@ -483,7 +483,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         hk dupTemp$1 = new hk(10000536);
         this.field_Z.field_n = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_U.field_n = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = MatchingFieldValidator.a(la.field_a, new String[]{this.getLinkOpenMarkup(25), this.getLinkCloseMarkup((byte) 79)}, (byte) -120);
+        String var2 = MatchingFieldValidator.substituteIndexedPlaceholders(la.field_a, new String[]{this.getLinkOpenMarkup(25), this.getLinkCloseMarkup((byte) 79)}, (byte) -120);
         int var3 = 20;
         var3 = var3 + this.addLabeledField(true, wh.field_e, var3, 170, this.field_Q);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(170, qj.field_g, (byte) -71, 20, this.field_L, "", var3) + 5);

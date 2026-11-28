@@ -302,7 +302,7 @@ abstract class TextLayout {
         return this.field_a.length;
     }
 
-    final static hb a(java.applet.Applet param0, int param1) {
+    final static hb readRememberedLoginMethod(java.applet.Applet param0, int param1) {
         int var4 = 0;
         String var2 = null;
         RuntimeException var2_ref = null;

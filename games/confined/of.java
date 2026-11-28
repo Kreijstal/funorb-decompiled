@@ -144,7 +144,7 @@ final class of {
           var5Lifetime1 = qj.field_c[11] >> 8;
           var6Lifetime1 = GuestPlayConfirmationForm.field_H << 4;
           var7Lifetime1 = 0;
-          var8Lifetime1 = CursorNodeHashTable.a(21872, var6Lifetime1) >> 8;
+          var8Lifetime1 = CursorNodeHashTable.sampleFixedPointSine(21872, var6Lifetime1) >> 8;
           var9Lifetime1 = si.a(var6Lifetime1, -125) >> 8;
           if (IndexedSpriteState.field_l != -1 &&
             -1 != jh.field_R) {

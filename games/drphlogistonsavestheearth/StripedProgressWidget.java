@@ -181,10 +181,10 @@ final class StripedProgressWidget extends UiWidget {
                     var17 = 0;
                     var13Lifetime1 = var17;
                     while (var9 > var17) {
-                      var12[var17] = i.a(-32512, var10[var17]);
+                      var12[var17] = i.resolveTypeDescriptor(-32512, var10[var17]);
                       var17++;
                     }
-                    var18.field_o[var5] = param2.requestDeclaredMethod(var8, i.a(-32512, var20), var12, (byte) -39);
+                    var18.field_o[var5] = param2.requestDeclaredMethod(var8, i.resolveTypeDescriptor(-32512, var20), var12, (byte) -39);
                     var18.field_t[var5] = var21;
                   }
                 } else {
@@ -198,7 +198,7 @@ final class StripedProgressWidget extends UiWidget {
                   }
                   var18.field_j[var5] = var6_int;
                   var18.field_w[var5] = var9;
-                  var18.field_n[var5] = param2.requestDeclaredField(i.a(-32512, var15), var16, (byte) 14);
+                  var18.field_n[var5] = param2.requestDeclaredField(i.resolveTypeDescriptor(-32512, var15), var16, (byte) 14);
                 }
               } catch (java.lang.ClassNotFoundException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;

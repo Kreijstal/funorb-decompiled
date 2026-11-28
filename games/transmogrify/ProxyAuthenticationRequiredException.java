@@ -105,7 +105,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         }
     }
 
-    final static int a(int param0, hg param1, byte param2, String param3, int param4, boolean param5, hg param6) {
+    final static int a(int param0, LoginFieldValue param1, byte param2, String param3, int param4, boolean param5, LoginFieldValue param6) {
         int var12 = 0;
         int stackIn_3_0 = 0;
         int stackIn_7_0 = 0;
@@ -142,8 +142,8 @@ final class ProxyAuthenticationRequiredException extends IOException {
         int var9Lifetime3;
         var13 = Transmogrify.field_A ? 1 : 0;
         try {
-          var14 = param6.a(false);
-          var8 = param1.a(false);
+          var14 = param6.getText(false);
+          var8 = param1.getText(false);
           if (param2 != -9) {
             stackIn_3_0 = -40;
             return stackIn_3_0;
@@ -179,21 +179,21 @@ final class ProxyAuthenticationRequiredException extends IOException {
                 var11_ref_String = "";
               }
               LoginPanel.field_D.writeString(92, var11_ref_String);
-              bj.a(kb.field_p, q.field_f, LoginPanel.field_D, (byte) -123, d.field_d);
+              bj.writeEncryptedLoginPayload(kb.field_p, q.field_f, LoginPanel.field_D, (byte) -123, d.field_d);
               LoginPanel.field_D.backpatchShortLength(-109, LoginPanel.field_D.position - var10);
             } else {
               d.field_d.position = 0;
               d.field_d.writeInt(param2 - 96, d.field_c.nextInt());
               d.field_d.writeInt(-103, d.field_c.nextInt());
               stackIn_13_0 = d.field_d;
-              if (param6.a((byte) -121)) {
+              if (param6.shouldSendInLogin((byte) -121)) {
                 stackIn_14_1 = var14;
               } else {
                 stackIn_14_1 = "";
               }
               ((PacketBuffer) (Object) stackIn_13_0).writePrefixedString(stackIn_14_1, 126);
               stackIn_16_0 = d.field_d;
-              if (param1.a((byte) -121)) {
+              if (param1.shouldSendInLogin((byte) -121)) {
                 stackIn_17_1 = var8;
               } else {
                 stackIn_17_1 = "";
@@ -202,10 +202,10 @@ final class ProxyAuthenticationRequiredException extends IOException {
               LoginPanel.field_D.writeByte(6389, 16);
               LoginPanel.field_D.position = LoginPanel.field_D.position + 1;
               var9 = LoginPanel.field_D.position;
-              bj.a(kb.field_p, q.field_f, LoginPanel.field_D, (byte) -108, d.field_d);
+              bj.writeEncryptedLoginPayload(kb.field_p, q.field_f, LoginPanel.field_D, (byte) -108, d.field_d);
               LoginPanel.field_D.backpatchByteLength((byte) -42, -var9 + LoginPanel.field_D.position);
             }
-            rb.a(-1, -377);
+            rb.flushGamePacketBuffer(-1, -377);
             InteractiveWidget.field_z = LoadingProgressState.field_b;
           }
           if (LoadingProgressState.field_b == InteractiveWidget.field_z &&
@@ -215,7 +215,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
             if (var9Lifetime1 >= 100 &&
               var9Lifetime1 <= 105) {
               InteractiveWidget.field_z = aa.field_b;
-              wh.field_F = new String[var9Lifetime1 - 100];
+              DialWidget.field_F = new String[var9Lifetime1 - 100];
             } else {
               if (var9Lifetime1 == 248) {
                 tb.setAppletStartupMarker(AppletHostLookup.getActiveApplet(param2 ^ -66), true);
@@ -226,7 +226,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
                 return stackIn_33_0;
               }
               if (99 != var9Lifetime1) {
-                InteractiveWidget.field_z = gg.field_f;
+                InteractiveWidget.field_z = StartupResourceLoader.field_f;
                 tg.field_a = -1;
                 DebouncedFieldValidator.field_e = var9Lifetime1;
               } else {
@@ -242,9 +242,9 @@ final class ProxyAuthenticationRequiredException extends IOException {
               var10Lifetime1 = WordLanguage.field_l.readUnsignedShort((byte) -102);
               WordLanguage.field_l.position = 0;
               if (TextLayout.a(var10Lifetime1, 0)) {
-                var11 = wh.field_F.length;
+                var11 = DialWidget.field_F.length;
                 for (var12 = 0; var11 > var12; var12++) {
-                  wh.field_F[var12] = WordLanguage.field_l.readPrefixedString(26);
+                  DialWidget.field_F[var12] = WordLanguage.field_l.readPrefixedString(26);
                 }
                 NamedSpriteLoader.closeGameConnection(1);
                 MusicPatchPcmStream.field_k = false;
@@ -253,7 +253,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
               }
             }
           }
-          if (gg.field_f == InteractiveWidget.field_z &&
+          if (StartupResourceLoader.field_f == InteractiveWidget.field_z &&
             GameKeyHandler.a(0)) {
             if (DebouncedFieldValidator.field_e == 255) {
               var9_ref_String = WordLanguage.field_l.readNullableString(-1640531527);

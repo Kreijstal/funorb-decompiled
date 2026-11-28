@@ -119,7 +119,7 @@ final class oa extends UiComponent {
           }
           if (gf.field_k == 85 &&
             this.field_Ab.length() > 0) {
-            SleepSpecial.a(this.field_Ab, 4, this.field_Ab.length() - 1, ' ');
+            SleepSpecial.resizeBuilderWithPadding(this.field_Ab, 4, this.field_Ab.length() - 1, ' ');
           }
           if (ok.a((CharSequence) ((Object) this.field_Ab), dla.field_j, (byte) -19)) {
             discarded$0 = this.field_Ab.append(dla.field_j);
@@ -201,7 +201,7 @@ final class oa extends UiComponent {
         if (param0) {
           if (85 == gf.field_k &&
             this.field_Ab.length() > 0) {
-            SleepSpecial.a(this.field_Ab, 4, this.field_Ab.length() - 1, ' ');
+            SleepSpecial.resizeBuilderWithPadding(this.field_Ab, 4, this.field_Ab.length() - 1, ' ');
           }
           if (this.field_Ab.length() < 12) {
             var2 = Character.toLowerCase(dla.field_j);
@@ -214,7 +214,7 @@ final class oa extends UiComponent {
               if (ml.a(-130697146, (char) var2)) {
                 discarded$13 = this.field_Ab.append((char) var2);
               } else {
-                if (ula.a((char) var2, 48)) {
+                if (ula.isAsciiDigit((char) var2, 48)) {
                   discarded$14 = this.field_Ab.append((char) var2);
                 }
               }
@@ -247,7 +247,7 @@ final class oa extends UiComponent {
               }
               return true;
             }
-            if (ula.a((char) var2, 48)) {
+            if (ula.isAsciiDigit((char) var2, 48)) {
               discarded$16 = this.field_Ab.append((char) var2);
               if (gf.field_k == 84) {
                 if (this.field_Ab.length() > 0) {
@@ -294,7 +294,7 @@ final class oa extends UiComponent {
               if (ml.a(-130697146, (char) var2Lifetime1)) {
                 discarded$8 = this.field_Ab.append((char) var2Lifetime1);
               } else {
-                if (ula.a((char) var2Lifetime1, 48)) {
+                if (ula.isAsciiDigit((char) var2Lifetime1, 48)) {
                   discarded$9 = this.field_Ab.append((char) var2Lifetime1);
                 }
               }
@@ -326,7 +326,7 @@ final class oa extends UiComponent {
               }
               return true;
             }
-            if (ula.a((char) var2Lifetime1, 48)) {
+            if (ula.isAsciiDigit((char) var2Lifetime1, 48)) {
               discarded$11 = this.field_Ab.append((char) var2Lifetime1);
               if (gf.field_k == 84) {
                 if (this.field_Ab.length() > 0) {
@@ -361,7 +361,7 @@ final class oa extends UiComponent {
           return true;
         }
         if (this.field_Ab.length() > 0) {
-          SleepSpecial.a(this.field_Ab, 4, this.field_Ab.length() - 1, ' ');
+          SleepSpecial.resizeBuilderWithPadding(this.field_Ab, 4, this.field_Ab.length() - 1, ' ');
         }
         if (this.field_Ab.length() >= 12) {
           if (gf.field_k == 84) {
@@ -399,7 +399,7 @@ final class oa extends UiComponent {
             this.field_zb = 1;
             return true;
           }
-          if (ula.a((char) var2Lifetime2, 48)) {
+          if (ula.isAsciiDigit((char) var2Lifetime2, 48)) {
             discarded$6 = this.field_Ab.append((char) var2Lifetime2);
             if (gf.field_k != 84) {
               if (13 != gf.field_k) {
@@ -425,7 +425,7 @@ final class oa extends UiComponent {
             if (ml.a(-130697146, (char) var2Lifetime2)) {
               discarded$1 = this.field_Ab.append((char) var2Lifetime2);
             } else {
-              if (ula.a((char) var2Lifetime2, 48)) {
+              if (ula.isAsciiDigit((char) var2Lifetime2, 48)) {
                 discarded$2 = this.field_Ab.append((char) var2Lifetime2);
               }
             }
@@ -458,7 +458,7 @@ final class oa extends UiComponent {
             this.field_zb = 1;
             return true;
           }
-          if (ula.a((char) var2Lifetime2, 48)) {
+          if (ula.isAsciiDigit((char) var2Lifetime2, 48)) {
             discarded$4 = this.field_Ab.append((char) var2Lifetime2);
             if (gf.field_k != 84) {
               if (13 != gf.field_k) {

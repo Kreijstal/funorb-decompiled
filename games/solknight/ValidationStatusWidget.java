@@ -51,10 +51,10 @@ final class ValidationStatusWidget extends RichTextWidget {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        int var3 = PasswordValidator.a((byte) -64, param0);
+        int var3 = PasswordValidator.sampleFixedPointSine((byte) -64, param0);
         int var4 = rd.a((byte) -30, param0);
         if (!param1) {
-          var5 = PasswordValidator.a((byte) -64, param2);
+          var5 = PasswordValidator.sampleFixedPointSine((byte) -64, param2);
           var6 = rd.a((byte) -30, param2);
           var7 = (int)((long)var3 * (long)var5 >> 16);
           var8 = (int)((long)var3 * (long)var6 >> 16);
@@ -63,7 +63,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           return new int[]{0, 0, 0, var6, 0, var5, var7, var4, -var8, -var9, var3, var10};
         }
         field_Y = (Sprite) null;
-        var5 = PasswordValidator.a((byte) -64, param2);
+        var5 = PasswordValidator.sampleFixedPointSine((byte) -64, param2);
         var6 = rd.a((byte) -30, param2);
         var7 = (int)((long)var3 * (long)var5 >> 16);
         var8 = (int)((long)var3 * (long)var6 >> 16);

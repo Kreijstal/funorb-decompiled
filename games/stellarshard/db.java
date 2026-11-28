@@ -158,7 +158,7 @@ final class db {
             if (var2 == 1) {
               ValidationStatusIcon.field_F = DisplayNameSelectionPanel.field_C;
             } else {
-              ValidationStatusIcon.field_F = h.a(MouseHandler.field_e, 0, new String[]{Integer.toString(var2)});
+              ValidationStatusIcon.field_F = h.substituteIndexedPlaceholders(MouseHandler.field_e, 0, new String[]{Integer.toString(var2)});
             }
             ValidationStatusIcon.field_F = ModalDialogHost.a(new CharSequence[]{(CharSequence) ((Object) ValidationStatusIcon.field_F), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) SocketConnector.field_a)}, (byte) 127);
           }
@@ -185,7 +185,7 @@ final class db {
         }
     }
 
-    final static StringBuilder a(int param0, byte param1, char param2, StringBuilder param3) {
+    final static StringBuilder resizeBuilderWithPadding(int param0, byte param1, char param2, StringBuilder param3) {
         int var5 = 0;
         int var4_int = 0;
         RuntimeException var4 = null;

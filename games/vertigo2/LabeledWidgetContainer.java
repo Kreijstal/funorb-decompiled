@@ -250,7 +250,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
               if (LevelCamera.isLocalPlayerLobbyHost(false)) {
                 NumericDateInputWidget.field_S = qn.field_z;
               } else {
-                NumericDateInputWidget.field_S = Vertigo2.a(new String[]{gd.field_j.field_Nb}, e.field_e, 77);
+                NumericDateInputWidget.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{gd.field_j.field_Nb}, e.field_e, 77);
               }
             }
           }
@@ -556,11 +556,11 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                       if (var22_int == 1) {
                         var21 = jm.field_D;
                       } else {
-                        var21 = Vertigo2.a(new String[]{Integer.toString(var22_int)}, kk.field_h, 53);
+                        var21 = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(var22_int)}, kk.field_h, 53);
                       }
                     }
                     if (var12 != 0) {
-                      var31 = Vertigo2.a(new String[]{Integer.toString(rp.field_a), Integer.toString(te.field_D[var7][var9])}, mf.field_a, -120);
+                      var31 = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(rp.field_a), Integer.toString(te.field_D[var7][var9])}, mf.field_a, -120);
                       var21 = var31;
                       var21 = var31;
                       if (var21 == null) {
@@ -620,7 +620,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                   if (var23 != 0) {
                     var21 = qc.field_u + (String) (var22);
                   } else {
-                    var21 = Vertigo2.a(new String[]{(String) (var22)}, ir.field_b, -124);
+                    var21 = Vertigo2.substituteIndexedPlaceholders(new String[]{(String) (var22)}, ir.field_b, -124);
                   }
                 }
                 if (var21 != null) {

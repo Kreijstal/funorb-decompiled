@@ -209,7 +209,7 @@ final class ActiveLevel extends LevelGrid {
           var5 = this.level.field_v + var4;
           this.field_R = this.field_R + var5;
           this.score = this.score + var5;
-          this.field_y = dh.a((byte) -127, new String[]{Integer.toString(this.level.field_v), Integer.toString(var4), Integer.toString(var5)}, ob.field_o);
+          this.field_y = dh.substituteIndexedPlaceholders((byte) -127, new String[]{Integer.toString(this.level.field_v), Integer.toString(var4), Integer.toString(var5)}, ob.field_o);
           this.field_Y = 156;
           var6 = DisplayNameSelectionPanel.font.stringWidth(this.field_y) + 4;
           if (this.field_Y < var6) {
@@ -1888,7 +1888,7 @@ final class ActiveLevel extends LevelGrid {
             if (var1 == 1) {
               AsyncRequest.field_r = ob.field_x;
             } else {
-              AsyncRequest.field_r = dh.a((byte) -75, new String[]{Integer.toString(var1)}, PacketBuffer.field_l);
+              AsyncRequest.field_r = dh.substituteIndexedPlaceholders((byte) -75, new String[]{Integer.toString(var1)}, PacketBuffer.field_l);
             }
             AsyncRequest.field_r = TextHotspotBounds.a(116, new CharSequence[]{(CharSequence) ((Object) AsyncRequest.field_r), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) MouseInputHandler.field_e)});
           }

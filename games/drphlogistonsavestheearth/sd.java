@@ -9,7 +9,7 @@ final class sd {
     static int field_e;
     private String field_f;
 
-    final void a(java.applet.Applet param0, byte param1) {
+    final void rememberLoginMethod(java.applet.Applet param0, byte param1) {
         try {
           DropTargetWidgetContainer.a(0, this.field_f, 31536000L, param0, "jagex-last-login-method");
           if (param1 != -50) {

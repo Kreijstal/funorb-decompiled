@@ -8,7 +8,7 @@ final class c {
     static Sprite field_a;
     static boolean[] field_e;
 
-    final static void a(int param0, int param1, byte param2, int param3, int param4) {
+    final static void pushAndIntersectRasterClip(int param0, int param1, byte param2, int param3, int param4) {
         if (param2 != -50) {
           return;
         }

@@ -350,7 +350,7 @@ final class mc {
           var1 = a.field_d;
           if (var1 > 0) {
             if (1 != var1) {
-              ProxySocketConnector.field_i = oa.a((byte) -99, pb.field_A, new String[]{Integer.toString(var1)});
+              ProxySocketConnector.field_i = oa.substituteIndexedPlaceholders((byte) -99, pb.field_A, new String[]{Integer.toString(var1)});
             } else {
               ProxySocketConnector.field_i = qg.field_g;
             }
@@ -1168,14 +1168,14 @@ final class mc {
           }
           var14 = mm.field_a;
           if (var12 >= 0) {
-            var14.drawRightAligned(oa.a((byte) -77, af.field_r, new String[]{Integer.toString(this.field_g[var12] * 100)}), 462, 418, 1, -1);
+            var14.drawRightAligned(oa.substituteIndexedPlaceholders((byte) -77, af.field_r, new String[]{Integer.toString(this.field_g[var12] * 100)}), 462, 418, 1, -1);
           }
           if (this.field_y > 0 &&
             this.field_y % 10 < 5) {
-            var14.drawString(oa.a((byte) -73, ne.field_M, new String[]{Integer.toString(100 * this.field_f)}), 52 + var7Lifetime2, 418, 16711680, -1);
+            var14.drawString(oa.substituteIndexedPlaceholders((byte) -73, ne.field_M, new String[]{Integer.toString(100 * this.field_f)}), 52 + var7Lifetime2, 418, 16711680, -1);
             return;
           }
-          var14.drawString(oa.a((byte) -126, ne.field_M, new String[]{Integer.toString(this.field_f * 100)}), 52 + var7Lifetime2, 418, 1, -1);
+          var14.drawString(oa.substituteIndexedPlaceholders((byte) -126, ne.field_M, new String[]{Integer.toString(this.field_f * 100)}), 52 + var7Lifetime2, 418, 1, -1);
         }
         return;
     }

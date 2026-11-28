@@ -225,7 +225,7 @@ abstract class BitmapFont extends DualNode {
         if (stringArgument1 == null) {
           return 0;
         }
-        MixedSupport137.computeStringBuilder1715(stringBuilderState0005, -23510, 0, ' ');
+        MixedSupport137.resizeBuilderWithPadding(stringBuilderState0005, -23510, 0, ' ');
         integerLocal10 = 0;
         integerLocal11 = 0;
         integerLocal12 = -1;

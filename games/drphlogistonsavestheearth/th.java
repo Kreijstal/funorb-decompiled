@@ -22,7 +22,7 @@ final class th {
         }
     }
 
-    final static java.net.URL a(String param0, int param1, java.net.URL param2, int param3, String param4) {
+    final static java.net.URL rewriteAppletUrlContext(String param0, int param1, java.net.URL param2, int param3, String param4) {
         try {
           StringBuilder discarded$0 = null;
           StringBuilder discarded$1 = null;

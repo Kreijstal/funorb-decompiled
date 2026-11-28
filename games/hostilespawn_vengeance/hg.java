@@ -31,7 +31,7 @@ final class hg {
         int var9Lifetime1;
         var10 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var7_int = ja.a(7, param2);
+          var7_int = ja.alignLengthToEightBytes(7, param2);
           if (TextFieldValidator.field_k == null) {
             TextFieldValidator.field_k = new java.security.SecureRandom();
           }

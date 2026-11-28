@@ -2181,9 +2181,9 @@ final class aa {
                     var25 = var33;
                     var31.drawRightAligned(var33, var9Lifetime1 - 150, var14, var18, -1);
                     if (var23_int != 0) {
-                      var26 = MatchingFieldValidator.a(LoginPanel.field_S, new String[]{Integer.toString(100 * var19 / var23_int)}, (byte) -95);
-                      var27 = MatchingFieldValidator.a(LoginPanel.field_S, new String[]{Integer.toString(var21 * 100 / var23_int)}, (byte) -59);
-                      var28 = MatchingFieldValidator.a(LoginPanel.field_S, new String[]{Integer.toString(100 * var20 / var23_int)}, (byte) -96);
+                      var26 = MatchingFieldValidator.substituteIndexedPlaceholders(LoginPanel.field_S, new String[]{Integer.toString(100 * var19 / var23_int)}, (byte) -95);
+                      var27 = MatchingFieldValidator.substituteIndexedPlaceholders(LoginPanel.field_S, new String[]{Integer.toString(var21 * 100 / var23_int)}, (byte) -59);
+                      var28 = MatchingFieldValidator.substituteIndexedPlaceholders(LoginPanel.field_S, new String[]{Integer.toString(100 * var20 / var23_int)}, (byte) -96);
                     } else {
                       var28 = Chess.field_C;
                       var27 = Chess.field_C;
@@ -2222,9 +2222,9 @@ final class aa {
                   var25Lifetime1 = var34;
                   var31.drawRightAligned(var34, -150 + var9Lifetime1, var14, var17Lifetime1, -1);
                   if (0 != var21) {
-                    var22 = MatchingFieldValidator.a(LoginPanel.field_S, new String[]{Integer.toString(100 * var18 / var21)}, (byte) -102);
-                    var23 = MatchingFieldValidator.a(LoginPanel.field_S, new String[]{Integer.toString(var19 * 100 / var21)}, (byte) -88);
-                    var24 = MatchingFieldValidator.a(LoginPanel.field_S, new String[]{Integer.toString(var20 * 100 / var21)}, (byte) -98);
+                    var22 = MatchingFieldValidator.substituteIndexedPlaceholders(LoginPanel.field_S, new String[]{Integer.toString(100 * var18 / var21)}, (byte) -102);
+                    var23 = MatchingFieldValidator.substituteIndexedPlaceholders(LoginPanel.field_S, new String[]{Integer.toString(var19 * 100 / var21)}, (byte) -88);
+                    var24 = MatchingFieldValidator.substituteIndexedPlaceholders(LoginPanel.field_S, new String[]{Integer.toString(var20 * 100 / var21)}, (byte) -98);
                   }
                   if (0 == var21 ||
                     var29 != 0) {

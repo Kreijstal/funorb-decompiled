@@ -57,7 +57,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static int a(hg param0, hg param1, byte param2) {
+    final static int a(LoginFieldValue param0, LoginFieldValue param1, byte param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         String var4 = null;
@@ -120,7 +120,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (!this.field_m) {
             stackIn_13_0 = SocketConnector.field_d;
           } else {
-            stackIn_13_0 = hi.field_b;
+            stackIn_13_0 = ClientConnectionState.field_b;
           }
           return stackIn_13_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

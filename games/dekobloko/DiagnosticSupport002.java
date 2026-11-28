@@ -97,7 +97,7 @@ final class DiagnosticSupport002 extends RuntimeException {
         return (char)integerLocal2;
     }
 
-    final static MixedSupport061 computeMixedSupport0610765(java.applet.Applet appletArgument1, int integerArgument2) {
+    final static MixedSupport061 readRememberedLoginMethod(java.applet.Applet appletArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         String stringLocal2 = null;
         RuntimeException runtimeExceptionLocal3 = null;

@@ -149,10 +149,10 @@ final class f extends IntrusiveNode {
               rh.field_a = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
               tl.field_O = SectorCacheStore.field_d;
               if (AlphaWidgetContainer.field_H.b((byte) -98) == ll.field_p) {
-                p.field_d.a(nb.a(108), (byte) -50);
+                p.field_d.rememberLoginMethod(nb.a(108), (byte) -50);
               } else {
                 if (AlphaWidgetContainer.field_H.b((byte) -98) == SingleChildWidgetContainer.field_A) {
-                  ProxySocketConnector.field_q.a(nb.a(124), (byte) -50);
+                  ProxySocketConnector.field_q.rememberLoginMethod(nb.a(124), (byte) -50);
                 }
               }
               dk.field_b = false;

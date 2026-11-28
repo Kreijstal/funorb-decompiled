@@ -64,11 +64,11 @@ final class df {
         field_c = null;
     }
 
-    final void a(int param0, java.applet.Applet param1) {
+    final void rememberLoginMethod(int param0, java.applet.Applet param1) {
         try {
           if (param0 != 12423) {
             java.applet.Applet var4 = (java.applet.Applet) null;
-            this.a(70, (java.applet.Applet) null);
+            this.rememberLoginMethod(70, (java.applet.Applet) null);
           }
           ke.a(849743536, "jagex-last-login-method", param1, this.field_h, 31536000L);
         } catch (RuntimeException runtimeException) {

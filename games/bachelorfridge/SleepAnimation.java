@@ -76,7 +76,7 @@ final class SleepAnimation extends EventAnimation {
         return true;
     }
 
-    final static hk a(byte param0, java.applet.Applet param1) {
+    final static hk readRememberedLoginMethod(byte param0, java.applet.Applet param1) {
         int var4 = 0;
         String var2 = null;
         RuntimeException var2_ref = null;

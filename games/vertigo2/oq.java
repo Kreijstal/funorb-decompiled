@@ -96,7 +96,7 @@ final class oq extends qc {
           if (param1 <= 23) {
             field_E = (PcmStreamMixer) null;
           }
-          stackIn_3_0 = ValidationStatusIcon.a(param0.length, 0, param0, 1039685793);
+          stackIn_3_0 = ValidationStatusIcon.joinTextRange(param0.length, 0, param0, 1039685793);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -149,7 +149,7 @@ final class oq extends qc {
             }
             if (var3_int != 0) {
               if (un.field_Ib) {
-                param1 = Vertigo2.a(new String[]{param1}, ri.field_o, -128);
+                param1 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, ri.field_o, -128);
               }
               if (bf.field_a) {
                 param1 = LevelRenderer.field_m;

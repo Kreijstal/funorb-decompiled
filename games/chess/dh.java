@@ -105,7 +105,7 @@ final class dh {
                 pd.field_Rb.field_pc < 0) {
                 return;
               }
-              this.field_b.a((byte) -12, MatchingFieldValidator.a(am.field_b, new String[]{var5}, (byte) -124), 1);
+              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(am.field_b, new String[]{var5}, (byte) -124), 1);
               return;
             }
             if (var9 != null &&
@@ -114,16 +114,16 @@ final class dh {
                 return;
               }
               if (var9.field_ac) {
-                this.field_b.a((byte) -12, MatchingFieldValidator.a(sh.field_a, new String[]{var5}, (byte) -92), 1);
+                this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(sh.field_a, new String[]{var5}, (byte) -92), 1);
               } else {
                 if (!param1) {
-                  this.field_b.a((byte) -12, MatchingFieldValidator.a(pi.field_b, new String[]{var5}, (byte) -102), 0);
+                  this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(pi.field_b, new String[]{var5}, (byte) -102), 0);
                 } else {
                   if (!var9.field_Qb) {
-                    this.field_b.a((byte) -12, MatchingFieldValidator.a(pi.field_b, new String[]{var5}, (byte) -102), 0);
+                    this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(pi.field_b, new String[]{var5}, (byte) -102), 0);
                   } else {
-                    this.field_b.a((byte) -12, MatchingFieldValidator.a(TextLayout.field_c, new String[]{var5}, (byte) -127), 0);
-                    this.field_b.a((byte) -12, MatchingFieldValidator.a(w.field_Fb, new String[]{var5}, (byte) -81), 1);
+                    this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(TextLayout.field_c, new String[]{var5}, (byte) -127), 0);
+                    this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(w.field_Fb, new String[]{var5}, (byte) -81), 1);
                   }
                 }
               }
@@ -153,7 +153,7 @@ final class dh {
             pd.field_Rb.field_pc < 0) {
             return;
           }
-          this.field_b.a((byte) -12, MatchingFieldValidator.a(am.field_b, new String[]{var5}, (byte) -124), 1);
+          this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(am.field_b, new String[]{var5}, (byte) -124), 1);
           return;
         }
         if (var8 == null) {
@@ -166,16 +166,16 @@ final class dh {
           return;
         }
         if (var8.field_ac) {
-          this.field_b.a((byte) -12, MatchingFieldValidator.a(sh.field_a, new String[]{var5}, (byte) -92), 1);
+          this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(sh.field_a, new String[]{var5}, (byte) -92), 1);
         } else {
           if (!param1) {
-            this.field_b.a((byte) -12, MatchingFieldValidator.a(pi.field_b, new String[]{var5}, (byte) -102), 0);
+            this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(pi.field_b, new String[]{var5}, (byte) -102), 0);
           } else {
             if (!var8.field_Qb) {
-              this.field_b.a((byte) -12, MatchingFieldValidator.a(pi.field_b, new String[]{var5}, (byte) -102), 0);
+              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(pi.field_b, new String[]{var5}, (byte) -102), 0);
             } else {
-              this.field_b.a((byte) -12, MatchingFieldValidator.a(TextLayout.field_c, new String[]{var5}, (byte) -127), 0);
-              this.field_b.a((byte) -12, MatchingFieldValidator.a(w.field_Fb, new String[]{var5}, (byte) -81), 1);
+              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(TextLayout.field_c, new String[]{var5}, (byte) -127), 0);
+              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(w.field_Fb, new String[]{var5}, (byte) -81), 1);
             }
           }
         }
@@ -309,31 +309,31 @@ final class dh {
             var6 = va.a(this.field_i, -19554) ? 1 : 0;
             if (var5 == null &&
               var6 == 0) {
-              this.field_b.a((byte) -12, MatchingFieldValidator.a(jl.field_a, new String[]{var8}, (byte) -71), 4);
-              this.field_b.a((byte) -12, MatchingFieldValidator.a(bb.field_c, new String[]{var8}, (byte) -62), 6);
+              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(jl.field_a, new String[]{var8}, (byte) -71), 4);
+              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(bb.field_c, new String[]{var8}, (byte) -62), 6);
               if (param1 != null &&
                 param2 != 2 &&
                 !qf.field_b) {
                 this.field_e = param1;
-                this.field_b.a((byte) -12, MatchingFieldValidator.a(ci.field_x, new String[]{var8}, (byte) -93), 19);
+                this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(ci.field_x, new String[]{var8}, (byte) -93), 19);
               }
             }
             if (var5 != null) {
               if (!am.a(false, this.field_i) &&
                 !qf.field_b) {
                 if (!NanoFrameTimer.field_o) {
-                  this.field_b.a((byte) -12, MatchingFieldValidator.a(bc.field_c, new String[]{var8}, (byte) -57), 8);
+                  this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(bc.field_c, new String[]{var8}, (byte) -57), 8);
                 }
-                this.field_b.a((byte) -12, MatchingFieldValidator.a(nd.field_b, new String[]{var8}, (byte) -89), 18);
+                this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(nd.field_b, new String[]{var8}, (byte) -89), 18);
                 if (param1 != null) {
                   this.field_e = param1;
-                  this.field_b.a((byte) -12, MatchingFieldValidator.a(ci.field_x, new String[]{var8}, (byte) -62), 19);
+                  this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(ci.field_x, new String[]{var8}, (byte) -62), 19);
                 }
               }
-              this.field_b.a((byte) -12, MatchingFieldValidator.a(ChessMatchSession.field_h, new String[]{var8}, (byte) -100), 5);
+              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(ChessMatchSession.field_h, new String[]{var8}, (byte) -100), 5);
             }
             if (var6 != 0) {
-              this.field_b.a((byte) -12, MatchingFieldValidator.a(tb.field_b, new String[]{var8}, (byte) -119), 7);
+              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(tb.field_b, new String[]{var8}, (byte) -119), 7);
             }
           }
           if (param0 == 17) {
@@ -393,8 +393,8 @@ final class dh {
           }
           var3 = var5.field_Gb;
           if (var5.field_dc) {
-            this.field_b.a((byte) -12, MatchingFieldValidator.a(sj.field_p, new String[]{var3}, (byte) -76), 2);
-            this.field_b.a((byte) -12, MatchingFieldValidator.a(NanoFrameTimer.field_p, new String[]{var3}, (byte) -101), 3);
+            this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(sj.field_p, new String[]{var3}, (byte) -76), 2);
+            this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(NanoFrameTimer.field_p, new String[]{var3}, (byte) -101), 3);
             return;
           }
           if (!var5.field_Pb) {
@@ -402,43 +402,43 @@ final class dh {
               if (!var5.field_Tb) {
                 return;
               }
-              this.field_b.a((byte) -12, MatchingFieldValidator.a(qa.field_g, new String[]{var3}, (byte) -96), 3);
+              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
               return;
             }
             if (!var5.field_ac) {
               if (!var5.field_Tb) {
                 return;
               }
-              this.field_b.a((byte) -12, MatchingFieldValidator.a(qa.field_g, new String[]{var3}, (byte) -96), 3);
+              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
               return;
             }
             if (!var5.field_Vb) {
-              this.field_b.a((byte) -12, MatchingFieldValidator.a(ki.field_O, new String[]{var3}, (byte) -68), 2);
+              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(ki.field_O, new String[]{var3}, (byte) -68), 2);
               if (!var5.field_Tb) {
                 return;
               }
-              this.field_b.a((byte) -12, MatchingFieldValidator.a(qa.field_g, new String[]{var3}, (byte) -96), 3);
+              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
               return;
             }
             if (var5.field_Pb) {
-              this.field_b.a((byte) -12, MatchingFieldValidator.a(ki.field_O, new String[]{var3}, (byte) -68), 2);
+              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(ki.field_O, new String[]{var3}, (byte) -68), 2);
               if (!var5.field_Tb) {
                 return;
               }
-              this.field_b.a((byte) -12, MatchingFieldValidator.a(qa.field_g, new String[]{var3}, (byte) -96), 3);
+              this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
               return;
             }
             if (!var5.field_Tb) {
               return;
             }
-            this.field_b.a((byte) -12, MatchingFieldValidator.a(qa.field_g, new String[]{var3}, (byte) -96), 3);
+            this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
             return;
           }
-          this.field_b.a((byte) -12, MatchingFieldValidator.a(ArchiveIndex.field_d, new String[]{var3}, (byte) -46), 2);
+          this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(ArchiveIndex.field_d, new String[]{var3}, (byte) -46), 2);
           if (!var5.field_Tb) {
             return;
           }
-          this.field_b.a((byte) -12, MatchingFieldValidator.a(qa.field_g, new String[]{var3}, (byte) -96), 3);
+          this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(qa.field_g, new String[]{var3}, (byte) -96), 3);
           return;
         }
     }
@@ -503,7 +503,7 @@ final class dh {
             this.field_j != NetworkGameClient.field_t) {
             var4 = this.a(72);
             var2 = var4;
-            this.field_b.a((byte) -12, MatchingFieldValidator.a(oh.field_c, new String[]{var4}, (byte) -127), 17);
+            this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(oh.field_c, new String[]{var4}, (byte) -127), 17);
           }
           return;
         }
@@ -513,7 +513,7 @@ final class dh {
           this.field_j != NetworkGameClient.field_t) {
           var4 = this.a(72);
           var2Lifetime1 = var4;
-          this.field_b.a((byte) -12, MatchingFieldValidator.a(oh.field_c, new String[]{var4}, (byte) -127), 17);
+          this.field_b.a((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(oh.field_c, new String[]{var4}, (byte) -127), 17);
         }
     }
 

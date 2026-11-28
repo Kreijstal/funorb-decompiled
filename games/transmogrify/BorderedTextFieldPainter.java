@@ -80,7 +80,7 @@ class BorderedTextFieldPainter extends DefaultTextWidgetRenderer {
         try {
           int var6_int = -104 / ((param3 - 51) / 47);
           if (param2) {
-            jl.a(param0 + param4.field_p, param4.field_n + param1, 13612, param4.field_l, param4.field_h);
+            PendingAchievementSubmission.drawBeveledWidgetBorder(param0 + param4.field_p, param4.field_n + param1, 13612, param4.field_l, param4.field_h);
           }
           super.paintWidget(param0, param1, param2, (byte) 107, param4);
         } catch (RuntimeException runtimeException) {

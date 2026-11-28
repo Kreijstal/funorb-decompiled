@@ -225,7 +225,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         int var9Lifetime2;
         var10 = Terraphoenix.field_V;
         try {
-          var7_int = ic.a((byte) 122, param5);
+          var7_int = ic.alignLengthToEightBytes((byte) 122, param5);
           if (vk.field_b == null) {
             vk.field_b = new java.security.SecureRandom();
           }

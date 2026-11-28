@@ -89,10 +89,10 @@ final class eb {
             var12 = new Sprite(195, 221);
             var6 = var12.field_u / 2;
             var12.bindAsRenderTarget();
-            gi.field_b.drawCentred(fb.a(NetworkArchiveRequest.field_x, -103, new String[]{CachedArchiveSource.field_q}), var6, 40, 16777215, -1);
-            ah.field_d.drawCentred(fb.a(ic.field_c, 118, new String[]{CachedArchiveSource.field_q}), var6, 60, 16777215, -1);
-            gi.field_b.drawCentred(fb.a(DequeWidgetContainer.field_t, 118, new String[]{ClientException.field_c}), var6, 110, 16777215, -1);
-            ah.field_d.drawCentred(fb.a(vg.field_a, -15, new String[]{ClientException.field_c}), var6, 130, 16777215, -1);
+            gi.field_b.drawCentred(fb.substituteIndexedPlaceholders(NetworkArchiveRequest.field_x, -103, new String[]{CachedArchiveSource.field_q}), var6, 40, 16777215, -1);
+            ah.field_d.drawCentred(fb.substituteIndexedPlaceholders(ic.field_c, 118, new String[]{CachedArchiveSource.field_q}), var6, 60, 16777215, -1);
+            gi.field_b.drawCentred(fb.substituteIndexedPlaceholders(DequeWidgetContainer.field_t, 118, new String[]{ClientException.field_c}), var6, 110, 16777215, -1);
+            ah.field_d.drawCentred(fb.substituteIndexedPlaceholders(vg.field_a, -15, new String[]{ClientException.field_c}), var6, 130, 16777215, -1);
             gi.field_b.drawCentred(be.field_a, var6, 180, 16777215, -1);
             ah.field_d.drawCentred(lj.field_a, var6, 200, 16777215, -1);
             hh.a(0, 0, 3, var12.field_v, false, 1, var12, var12.field_u);
@@ -124,7 +124,7 @@ final class eb {
             var2Lifetime1 = SoftwareRasterizer.field_j;
             var3Lifetime1 = SoftwareRasterizer.field_f;
             SoftwareRasterizer.saveClip(wc.field_b);
-            var14 = fb.a(u.field_a, 114, new String[]{ResizableModalDialog.field_N[fc.field_c]});
+            var14 = fb.substituteIndexedPlaceholders(u.field_a, 114, new String[]{ResizableModalDialog.field_N[fc.field_c]});
             var5 = gi.field_b.maxLineWidth(var14, AccountNameAvailabilityValidator.field_k);
             var6Lifetime1 = gi.field_b.textHeight(var14, AccountNameAvailabilityValidator.field_k, gi.field_b.field_p + gi.field_b.field_q);
             var7Lifetime1 = BoundedRandomAccessFile.field_f + (AccountNameAvailabilityValidator.field_k - var5) / 2;
@@ -191,7 +191,7 @@ final class eb {
             var3Lifetime2 = SoftwareRasterizer.field_f;
             SoftwareRasterizer.saveClip(wc.field_b);
             var16 = new Sprite(412, 43);
-            var17 = fb.a(jh.field_f, -115, new String[]{ArchiveRequest.field_q});
+            var17 = fb.substituteIndexedPlaceholders(jh.field_f, -115, new String[]{ArchiveRequest.field_q});
             ArchiveRequest.field_q = null;
             var16.bindAsRenderTarget();
             ah.field_d.drawParagraph(var17, 3, 3, var16.field_u - 6, var16.field_v - 6, 16777215, -1, 0, 1, ah.field_d.field_q + ah.field_d.field_p);

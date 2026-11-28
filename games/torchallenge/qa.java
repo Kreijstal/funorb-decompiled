@@ -74,7 +74,7 @@ final class qa {
             var3 = (MusicTrack) null;
             qa.a(-22, (MusicTrack) null);
           }
-          stackIn_3_0 = qa.a(param1.length, 0, param1, 0);
+          stackIn_3_0 = qa.joinTextRange(param1.length, 0, param1, 0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -135,7 +135,7 @@ final class qa {
         this(param0, false);
     }
 
-    private final static String a(int param0, int param1, CharSequence[] param2, int param3) {
+    private final static String joinTextRange(int param0, int param1, CharSequence[] param2, int param3) {
         int var6_int = 0;
         int var7 = 0;
         StringBuilder discarded$3 = null;

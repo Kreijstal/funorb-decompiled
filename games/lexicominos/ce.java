@@ -38,7 +38,7 @@ final class ce {
         }
     }
 
-    final static void a(boolean param0, ResourceArchive param1) {
+    final static void loadLocalizedGameText(boolean param0, ResourceArchive param1) {
         String stackIn_44_0 = null;
         boolean stackIn_45_1 = false;
         String stackIn_55_0 = null;

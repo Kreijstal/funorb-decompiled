@@ -49,7 +49,7 @@ final class eb {
           }
           if (param0 != -14732) {
             var11 = (String) null;
-            eb.a((String) null, true);
+            eb.openHttpUrlOnWindows((String) null, true);
           }
           for (var3 = 0; mn.field_q.length > var3; var3++) {
             var4 = gd.field_s[var3];
@@ -144,7 +144,7 @@ final class eb {
         field_d = null;
     }
 
-    final static boolean a(String param0, boolean param1) {
+    final static boolean openHttpUrlOnWindows(String param0, boolean param1) {
         String var2 = null;
         Exception var2_ref = null;
         RuntimeException var2_ref2 = null;

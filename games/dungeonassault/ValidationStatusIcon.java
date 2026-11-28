@@ -3145,7 +3145,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    final static java.net.URL a(int param0, int param1, String param2, String param3, java.net.URL param4) {
+    final static java.net.URL rewriteAppletUrlContext(int param0, int param1, String param2, String param3, java.net.URL param4) {
         try {
           StringBuilder discarded$0 = null;
           StringBuilder discarded$1 = null;

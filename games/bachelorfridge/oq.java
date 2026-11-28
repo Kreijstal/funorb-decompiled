@@ -5,7 +5,7 @@ final class oq {
     static ProgressMessageDialog field_b;
     static int field_a;
 
-    final static String a(CharSequence[] param0, int param1, int param2, boolean param3) {
+    final static String joinTextRange(CharSequence[] param0, int param1, int param2, boolean param3) {
         int var6_int = 0;
         int var7 = 0;
         StringBuilder discarded$0 = null;
@@ -44,7 +44,7 @@ final class oq {
           }
           if (!param3) {
             var10 = (CharSequence[]) null;
-            oq.a((CharSequence[]) null, 104, -45, false);
+            oq.joinTextRange((CharSequence[]) null, 104, -45, false);
           }
           var4_int = param1 + param2;
           var5 = 0;

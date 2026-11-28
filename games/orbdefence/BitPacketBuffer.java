@@ -148,7 +148,7 @@ final class BitPacketBuffer extends PacketBuffer {
             }
             if (var3_int != 0) {
               if (IntrusiveNode.field_b) {
-                param0 = CrossfadingMidiPcmStream.a(-415993727, new String[]{param0}, kg.field_g);
+                param0 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{param0}, kg.field_g);
               }
               if (DefaultTextWidgetRenderer.field_j) {
                 param0 = IntrusiveNodeHashTable.field_f;

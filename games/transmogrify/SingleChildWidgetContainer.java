@@ -254,14 +254,14 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static uk b(String param0, byte param1) {
+    final static ContactListEntry b(String param0, byte param1) {
         String var2 = null;
-        uk var3 = null;
+        ContactListEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
-        uk stackIn_16_0 = null;
+        ContactListEntry stackIn_16_0 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -280,7 +280,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           if (var2 == null) {
             var2 = param0;
           }
-          var3 = (uk) (rb.field_b.findFirstByKey((long)var2.hashCode(), (byte) -50));
+          var3 = (ContactListEntry) (rb.field_b.findFirstByKey((long)var2.hashCode(), (byte) -50));
           while (true) {
             if (var3 == null) {
               return null;
@@ -291,7 +291,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
               var4 = var3.field_eb;
             }
             if (!var4.equals(var2)) {
-              var3 = (uk) (rb.field_b.findNextByKey(93));
+              var3 = (ContactListEntry) (rb.field_b.findNextByKey(93));
               continue;
             }
             break;
@@ -438,7 +438,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
     final static boolean unlockAchievement(int param0, int param1, int param2) {
         PasswordFieldPainter.field_t = PasswordFieldPainter.field_t + param1;
         StartupUiAssetGate.field_b = StartupUiAssetGate.field_b + (param2 - 255);
-        if (mg.field_d) {
+        if (TintedButtonSprites.field_d) {
           return false;
         }
         int var3 = 1 << param2;

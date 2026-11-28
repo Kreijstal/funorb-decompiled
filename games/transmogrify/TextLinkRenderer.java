@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ek implements WidgetRenderer {
+final class TextLinkRenderer implements WidgetRenderer {
     static int field_g;
     static int[] field_c;
     private BitmapFont field_f;
@@ -10,7 +10,7 @@ final class ek implements WidgetRenderer {
     static int field_e;
     private int field_d;
 
-    final static Class a(int param0, String param1) throws ClassNotFoundException {
+    final static Class resolveTypeDescriptor(int param0, String param1) throws ClassNotFoundException {
         RuntimeException var2 = null;
         Class stackIn_2_0 = null;
         Class stackIn_5_0 = null;
@@ -34,7 +34,7 @@ final class ek implements WidgetRenderer {
             return stackIn_5_0;
           }
           if (param0 != 3249872) {
-            ek.a(-89);
+            TextLinkRenderer.a(-89);
           }
           if (param1.equals("S")) {
             stackIn_10_0 = Short.TYPE;
@@ -94,10 +94,10 @@ final class ek implements WidgetRenderer {
           return;
         }
         fd.field_a[5] = var2 + (IntrusiveNode.field_d.field_t + 130 + IntrusiveNode.field_d.field_y) + 4;
-        fd.field_b[5] = 2 * var2 + GuestPlayConfirmationForm.field_x.a(true);
+        fd.field_b[5] = 2 * var2 + GuestPlayConfirmationForm.field_x.getBaseSpriteHeight(true);
     }
 
-    final static String a(int param0, CharSequence[] param1, int param2, int param3) {
+    final static String joinTextRange(int param0, CharSequence[] param1, int param2, int param3) {
         int var6_int = 0;
         int var7 = 0;
         StringBuilder discarded$0 = null;
@@ -236,13 +236,13 @@ final class ek implements WidgetRenderer {
         }
     }
 
-    public ek() {
+    public TextLinkRenderer() {
         this.field_b = 1;
         this.field_d = 1;
         this.field_f = MenuTheme.field_h;
     }
 
-    ek(BitmapFont param0, int param1, int param2) {
+    TextLinkRenderer(BitmapFont param0, int param1, int param2) {
         try {
           this.field_d = param2;
           this.field_b = param1;

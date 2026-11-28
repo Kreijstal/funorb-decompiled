@@ -65,7 +65,7 @@ abstract class IndexedSpriteState {
         field_c = null;
     }
 
-    final static String a(int param0, Throwable param1) throws IOException {
+    final static String formatCompactExceptionTrace(int param0, Throwable param1) throws IOException {
         String var2;
         PrintWriter var4;
         String var5;

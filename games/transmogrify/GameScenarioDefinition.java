@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class rk extends DualLinkNode {
+final class GameScenarioDefinition extends DualLinkNode {
     static int[] field_n;
     static int field_p;
     private String[] field_s;
@@ -13,7 +13,7 @@ final class rk extends DualLinkNode {
     static int[] field_q;
     private int[][] field_l;
 
-    final static String a(Throwable param0, boolean param1) throws IOException {
+    final static String formatCompactExceptionTrace(Throwable param0, boolean param1) throws IOException {
         String var2;
         PrintWriter var4;
         String var5;
@@ -124,7 +124,7 @@ final class rk extends DualLinkNode {
         }
     }
 
-    final void a(PacketBuffer param0, int param1) {
+    final void decodeScenario(PacketBuffer param0, int param1) {
         int var3_int = 0;
         int var4 = 0;
         PacketBuffer var5 = null;
@@ -138,14 +138,14 @@ final class rk extends DualLinkNode {
           while (true) {
             var3_int = param0.readUnsignedByte((byte) 102);
             if (var3_int != 0) {
-              this.a(32512, var3_int, param0);
+              this.decodeScenarioRecord(32512, var3_int, param0);
               continue;
             }
             break;
           }
           if (param1 != -1) {
             var5 = (PacketBuffer) null;
-            this.a((PacketBuffer) null, 91);
+            this.decodeScenario((PacketBuffer) null, 91);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -164,14 +164,14 @@ final class rk extends DualLinkNode {
 
     public static void clearStaticReferences(boolean param0) {
         if (param0) {
-          rk.clearStaticReferences(true);
+          GameScenarioDefinition.clearStaticReferences(true);
         }
         field_n = null;
         field_r = null;
         field_q = null;
     }
 
-    private final void a(int param0, int param1, PacketBuffer param2) {
+    private final void decodeScenarioRecord(int param0, int param1, PacketBuffer param2) {
         int[] array$0 = null;
         int var8 = 0;
         RuntimeException stackIn_23_0 = null;
@@ -189,7 +189,7 @@ final class rk extends DualLinkNode {
         try {
           if (param0 != 32512) {
             var10 = (PacketBuffer) null;
-            this.a(61, -106, (PacketBuffer) null);
+            this.decodeScenarioRecord(61, -106, (PacketBuffer) null);
           }
           if (param1 != 1) {
             if (param1 == 2) {
@@ -204,7 +204,7 @@ final class rk extends DualLinkNode {
               this.field_o = new int[var4_int];
               for (var5 = 0; var4_int > var5; var5++) {
                 var6 = param2.readUnsignedShort((byte) -126);
-                var7 = kb.a(var6, true);
+                var7 = kb.findParameterTypeById(var6, true);
                 if (var7 != null) {
                   this.field_o[var5] = var6;
                   array$0 = new int[var7.field_b];
@@ -237,7 +237,7 @@ final class rk extends DualLinkNode {
         }
     }
 
-    final String d(byte param0) {
+    final String joinScenarioText(byte param0) {
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
         int var3 = 0;
@@ -257,7 +257,7 @@ final class rk extends DualLinkNode {
         return var2.toString();
     }
 
-    final void c(byte param0) {
+    final void markExtendedScenarioValues(byte param0) {
         int var2 = 0;
         int var3 = Transmogrify.field_A ? 1 : 0;
         if (this.field_m != null) {
@@ -267,11 +267,11 @@ final class rk extends DualLinkNode {
         }
         if (param0 < 44) {
           PacketBuffer var4 = (PacketBuffer) null;
-          this.a(119, -125, (PacketBuffer) null);
+          this.decodeScenarioRecord(119, -125, (PacketBuffer) null);
         }
     }
 
-    rk() {
+    GameScenarioDefinition() {
     }
 
     static {

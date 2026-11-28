@@ -4,7 +4,7 @@
 final class lb {
     static IntrusiveDeque field_f;
     static long field_b;
-    static hi field_e;
+    static ClientConnectionState field_e;
     static int field_a;
     static String field_h;
     static boolean field_d;
@@ -24,7 +24,7 @@ final class lb {
         field_e = null;
     }
 
-    final static short[] a(short[] param0, int param1, int param2, BitPacketBuffer param3) {
+    final static short[] readDeltaEncodedShortArray(short[] param0, int param1, int param2, BitPacketBuffer param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -86,7 +86,7 @@ final class lb {
         }
     }
 
-    final static String a(boolean param0) {
+    final static String getPrefilledLoginName(boolean param0) {
         String var1 = "";
         if (null != ok.field_a) {
           var1 = ok.field_a.getAccountIdentifier((byte) 28);
@@ -103,7 +103,7 @@ final class lb {
         return var1;
     }
 
-    final static q a(String param0, int param1) {
+    final static q validateEmailLocalPart(String param0, int param1) {
         q stackIn_4_0 = null;
         q stackIn_10_0 = null;
         q stackIn_14_0 = null;
@@ -203,7 +203,7 @@ final class lb {
         field_b = 0L;
         field_f = new IntrusiveDeque();
         field_a = 256;
-        field_e = new hi();
+        field_e = new ClientConnectionState();
         field_i = 0;
         field_g = new int[][]{new int[]{0, 0, 640, 480}};
     }

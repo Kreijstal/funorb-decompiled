@@ -64,7 +64,7 @@ final class ib {
           java.net.MalformedURLException var4_ref = null;
           try {
             if (PlatformTaskDispatcher.field_b.startsWith("win") &&
-              IntrusiveNode.b(false, param1)) {
+              IntrusiveNode.openHttpUrlOnWindows(false, param1)) {
               return;
             }
             try {

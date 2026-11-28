@@ -20,10 +20,10 @@ final class ra {
           while (true) {
             var3 = param0.requestFullscreenExit(param1, 100);
             while (var3.status == 0) {
-              pg.sleepMillis(10L, param2 - 225);
+              NineSliceSpriteRenderer.sleepMillis(10L, param2 - 225);
             }
             if (1 != var3.status) {
-              pg.sleepMillis(100L, -116);
+              NineSliceSpriteRenderer.sleepMillis(100L, -116);
               continue;
             }
             break;
@@ -57,8 +57,8 @@ final class ra {
 
     final static String getVisibleTooltipText(byte param0) {
         if (!lk.field_c &&
-          ModalDialogHost.field_y >= bk.field_d &&
-          ModalDialogHost.field_y < ek.field_g + bk.field_d) {
+          ModalDialogHost.field_y >= SecondaryLinkDeque.field_d &&
+          ModalDialogHost.field_y < TextLinkRenderer.field_g + SecondaryLinkDeque.field_d) {
           return SocketArchiveNetworkClient.field_v;
         }
         if (param0 >= 26) {
@@ -79,7 +79,7 @@ final class ra {
           RasterViewport.syncViewportToRasterClip();
           SoftwareRasterizer.clearRaster();
           MusicPatch.field_l = 0;
-          f.a((byte) 16);
+          StartupLogoRenderer.drawStartupLogoMeshes((byte) 16);
           var2 = var1.copy();
           for (var3 = 0; var3 < 15; var3++) {
             var2.drawSilhouette(-2, -2, 16777215);

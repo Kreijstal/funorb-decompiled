@@ -267,7 +267,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               TextLineMetrics.field_g[1] = 5;
             }
           } else {
-            var3_int = ab.a(ol.field_h, a.a(5044, mk.field_b, new String[]{"<br><%0><br>"}), DequeWidgetContainer.field_A, uj.field_i, param0 + 14025);
+            var3_int = ab.a(ol.field_h, a.substituteIndexedPlaceholders(5044, mk.field_b, new String[]{"<br><%0><br>"}), DequeWidgetContainer.field_A, uj.field_i, param0 + 14025);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(DequeWidgetContainer.field_A[var5])) {
@@ -284,7 +284,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             ViewportSizingController.field_h = new String[var3_int + (-var4 - 1)];
             ArrayBlockSupport.copyObjectRange(DequeWidgetContainer.field_A, var4 + 1, ViewportSizingController.field_h, 0, var3_int - var4 - 1);
             var4 = -1;
-            var3_int = ab.a(ol.field_h, a.a(5044, AlphaWidgetContainer.field_I, new String[]{"<br><%0><br>"}), DequeWidgetContainer.field_A, uj.field_i, 14074);
+            var3_int = ab.a(ol.field_h, a.substituteIndexedPlaceholders(5044, AlphaWidgetContainer.field_I, new String[]{"<br><%0><br>"}), DequeWidgetContainer.field_A, uj.field_i, 14074);
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(DequeWidgetContainer.field_A[var5])) {
                 continue;

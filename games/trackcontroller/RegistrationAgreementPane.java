@@ -67,7 +67,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.field_C = param0;
           this.field_E = new ButtonWidget(ConfirmedEmailAvailabilityValidator.field_m, (WidgetEventListener) null);
           this.field_E.field_y = (WidgetRenderer) ((Object) new dc());
-          var7 = dh.a((byte) -81, new String[]{this.getAgreementLinkOpeningTag(0), this.getAgreementLinkClosingTag(11844)}, qd.field_b);
+          var7 = dh.substituteIndexedPlaceholders((byte) -81, new String[]{this.getAgreementLinkOpeningTag(0), this.getAgreementLinkClosingTag(11844)}, qd.field_b);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(gk.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, gk.field_c.field_G, -1, 2147483647, true);
           this.field_F = new RichTextWidget(var7, var4);

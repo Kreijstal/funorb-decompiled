@@ -21,7 +21,7 @@ final class MixedSupport137 {
         stringState0588 = null;
     }
 
-    final static StringBuilder computeStringBuilder1715(StringBuilder stringBuilderArgument1, int integerArgument2, int integerArgument3, char characterArgument4) {
+    final static StringBuilder resizeBuilderWithPadding(StringBuilder stringBuilderArgument1, int integerArgument2, int integerArgument3, char characterArgument4) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         RuntimeException runtimeExceptionLocal3 = null;

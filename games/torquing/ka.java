@@ -151,7 +151,7 @@ final class ka extends IntrusiveNode {
               IndexedSpriteLayer.field_e[1] = 5;
             }
           } else {
-            var3_int = rf.a(dd.field_e, ArchiveSourceManager.field_e, field_j, 99, ff.a(new String[]{"<br><%0><br>"}, 0, SoundCache.field_c));
+            var3_int = rf.a(dd.field_e, ArchiveSourceManager.field_e, field_j, 99, ff.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, SoundCache.field_c));
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(dd.field_e[var5])) {
@@ -167,7 +167,7 @@ final class ka extends IntrusiveNode {
             ArrayBlockSupport.copyObjectRange(dd.field_e, 0, ArchiveIndex.field_k, 0, var4);
             ib.field_c = new String[-1 - var4 + var3_int];
             ArrayBlockSupport.copyObjectRange(dd.field_e, var4 + 1, ib.field_c, 0, -1 + var3_int - var4);
-            var3_int = rf.a(dd.field_e, ArchiveSourceManager.field_e, field_j, 122, ff.a(new String[]{"<br><%0><br>"}, 0, k.field_f));
+            var3_int = rf.a(dd.field_e, ArchiveSourceManager.field_e, field_j, 122, ff.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, k.field_f));
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(dd.field_e[var5])) {

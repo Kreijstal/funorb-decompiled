@@ -5388,22 +5388,22 @@ public final class MinerDisturbance extends NetworkGameClient {
             }
             mb.field_d[0].draw(var11, var12);
             var14 = 12566463;
-            ce.field_d.drawString(oa.a((byte) -112, SectorCacheStore.field_c, new String[]{Integer.toString(DiskCacheWorker.field_g[0]), Integer.toString(DiskCacheWorker.field_g[0] * 100)}), 32 + var6, 30 + var7, var14, -1);
+            ce.field_d.drawString(oa.substituteIndexedPlaceholders((byte) -112, SectorCacheStore.field_c, new String[]{Integer.toString(DiskCacheWorker.field_g[0]), Integer.toString(DiskCacheWorker.field_g[0] * 100)}), 32 + var6, 30 + var7, var14, -1);
             var12 = var12 + var13;
             var7 = var7 + var13;
             var14 = 13619151;
             mb.field_d[1].draw(var11, var12);
-            ce.field_d.drawString(oa.a((byte) -93, MusicPatchPcmStream.field_A, new String[]{Integer.toString(DiskCacheWorker.field_g[1]), Integer.toString(DiskCacheWorker.field_g[1] * 250)}), var6 + 32, var7 + 30, var14, -1);
+            ce.field_d.drawString(oa.substituteIndexedPlaceholders((byte) -93, MusicPatchPcmStream.field_A, new String[]{Integer.toString(DiskCacheWorker.field_g[1]), Integer.toString(DiskCacheWorker.field_g[1] * 250)}), var6 + 32, var7 + 30, var14, -1);
             var7 = var7 + var13;
             var12 = var12 + var13;
             var14 = 14671839;
             mb.field_d[2].draw(var11, var12);
-            ce.field_d.drawString(oa.a((byte) -116, ge.field_h, new String[]{Integer.toString(DiskCacheWorker.field_g[2]), Integer.toString(DiskCacheWorker.field_g[2] * 500)}), var6 + 32, 30 + var7, var14, -1);
+            ce.field_d.drawString(oa.substituteIndexedPlaceholders((byte) -116, ge.field_h, new String[]{Integer.toString(DiskCacheWorker.field_g[2]), Integer.toString(DiskCacheWorker.field_g[2] * 500)}), var6 + 32, 30 + var7, var14, -1);
             var7 = var7 + var13;
             var12 = var12 + var13;
             var14 = 15724527;
             mb.field_d[3].draw(var11, var12);
-            ce.field_d.drawString(oa.a((byte) -120, fl.field_h, new String[]{Integer.toString(DiskCacheWorker.field_g[3]), Integer.toString(DiskCacheWorker.field_g[3] * 750)}), var6 + 32, var7 + 30, var14, -1);
+            ce.field_d.drawString(oa.substituteIndexedPlaceholders((byte) -120, fl.field_h, new String[]{Integer.toString(DiskCacheWorker.field_g[3]), Integer.toString(DiskCacheWorker.field_g[3] * 750)}), var6 + 32, var7 + 30, var14, -1);
             if (cm.field_o == 1) {
               var12 = var12 + var13;
               var7 = var7 + var13;
@@ -5412,13 +5412,13 @@ public final class MinerDisturbance extends NetworkGameClient {
               if (ViewportSizingController.field_h == 0) {
                 var14 = 3092271;
               }
-              ce.field_d.drawString(oa.a((byte) -118, MenuSelectionInput.field_a, new String[]{Integer.toString(DiskCacheWorker.field_g[5]), Integer.toString(1000 * DiskCacheWorker.field_g[5])}), 32 + var6, var7 + 30, var14, -1);
+              ce.field_d.drawString(oa.substituteIndexedPlaceholders((byte) -118, MenuSelectionInput.field_a, new String[]{Integer.toString(DiskCacheWorker.field_g[5]), Integer.toString(1000 * DiskCacheWorker.field_g[5])}), 32 + var6, var7 + 30, var14, -1);
             }
             var7 = var7 + var13;
             var12 = var12 + var13;
             mb.field_d[4].draw(var11, var12);
             var14 = 16777215;
-            ce.field_d.drawString(oa.a((byte) -91, bl.field_u, new String[]{Integer.toString(DiskCacheWorker.field_g[4]), Integer.toString(2500 * DiskCacheWorker.field_g[4])}), 32 + var6, var7 + 30, var14, -1);
+            ce.field_d.drawString(oa.substituteIndexedPlaceholders((byte) -91, bl.field_u, new String[]{Integer.toString(DiskCacheWorker.field_g[4]), Integer.toString(2500 * DiskCacheWorker.field_g[4])}), 32 + var6, var7 + 30, var14, -1);
             var7 += 32;
             var7 = 0;
             var6 = MenuSelectionInput.field_h[cm.field_o].field_x >> 1;
@@ -5464,28 +5464,28 @@ public final class MinerDisturbance extends NetworkGameClient {
             if (ViewportSizingController.field_h == 0) {
               var14 = 10526880;
             }
-            ce.field_d.drawString(oa.a((byte) -78, SectorCacheStore.field_c, new String[]{Integer.toString(DiskCacheWorker.field_g[0]), Integer.toString(100 * DiskCacheWorker.field_g[0])}), var6 + 32, 30 + var7, var14, -1);
+            ce.field_d.drawString(oa.substituteIndexedPlaceholders((byte) -78, SectorCacheStore.field_c, new String[]{Integer.toString(DiskCacheWorker.field_g[0]), Integer.toString(100 * DiskCacheWorker.field_g[0])}), var6 + 32, 30 + var7, var14, -1);
             var7 = var7 + var13;
             var14 = 13619151;
             ArchiveRequest.field_y.draw(var6, 15 + var7);
             if (ViewportSizingController.field_h == 0) {
               var14 = 9408399;
             }
-            ce.field_d.drawString(oa.a((byte) -109, MusicPatchPcmStream.field_A, new String[]{Integer.toString(DiskCacheWorker.field_g[1]), Integer.toString(DiskCacheWorker.field_g[1] * 250)}), var6 + 32, 30 + var7, var14, -1);
+            ce.field_d.drawString(oa.substituteIndexedPlaceholders((byte) -109, MusicPatchPcmStream.field_A, new String[]{Integer.toString(DiskCacheWorker.field_g[1]), Integer.toString(DiskCacheWorker.field_g[1] * 250)}), var6 + 32, 30 + var7, var14, -1);
             var7 = var7 + var13;
             sn.field_a.draw(var6, 15 + var7);
             var14 = 14671839;
             if (0 == ViewportSizingController.field_h) {
               var14 = 5197647;
             }
-            ce.field_d.drawString(oa.a((byte) -80, ge.field_h, new String[]{Integer.toString(DiskCacheWorker.field_g[2]), Integer.toString(500 * DiskCacheWorker.field_g[2])}), var6 + 32, var7 + 30, var14, -1);
+            ce.field_d.drawString(oa.substituteIndexedPlaceholders((byte) -80, ge.field_h, new String[]{Integer.toString(DiskCacheWorker.field_g[2]), Integer.toString(500 * DiskCacheWorker.field_g[2])}), var6 + 32, var7 + 30, var14, -1);
             var7 = var7 + var13;
             var14 = 15724527;
             MidiPcmStream.field_ab.draw(var6, 17 + var7);
             if (ViewportSizingController.field_h == 0) {
               var14 = 3092271;
             }
-            ce.field_d.drawString(oa.a((byte) -115, fl.field_h, new String[]{Integer.toString(DiskCacheWorker.field_g[3]), Integer.toString(750 * DiskCacheWorker.field_g[3])}), 32 + var6, 30 + var7, var14, -1);
+            ce.field_d.drawString(oa.substituteIndexedPlaceholders((byte) -115, fl.field_h, new String[]{Integer.toString(DiskCacheWorker.field_g[3]), Integer.toString(750 * DiskCacheWorker.field_g[3])}), 32 + var6, 30 + var7, var14, -1);
             var7 = var7 + var13;
             if (1 == cm.field_o) {
               var14 = 15724527;
@@ -5493,7 +5493,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               if (ViewportSizingController.field_h == 0) {
                 var14 = 3092271;
               }
-              ce.field_d.drawString(oa.a((byte) -80, MenuSelectionInput.field_a, new String[]{Integer.toString(DiskCacheWorker.field_g[5]), Integer.toString(1000 * DiskCacheWorker.field_g[5])}), 32 + var6, var7 + 30, var14, -1);
+              ce.field_d.drawString(oa.substituteIndexedPlaceholders((byte) -80, MenuSelectionInput.field_a, new String[]{Integer.toString(DiskCacheWorker.field_g[5]), Integer.toString(1000 * DiskCacheWorker.field_g[5])}), 32 + var6, var7 + 30, var14, -1);
               var7 = var7 + var13;
             }
             vh.field_c.draw(var6, var7 + 15);
@@ -5501,7 +5501,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             if (ViewportSizingController.field_h == 0) {
               var14 = 0;
             }
-            ce.field_d.drawString(oa.a((byte) -110, bl.field_u, new String[]{Integer.toString(DiskCacheWorker.field_g[4]), Integer.toString(2500 * DiskCacheWorker.field_g[4])}), var6 + 32, 30 + var7, var14, -1);
+            ce.field_d.drawString(oa.substituteIndexedPlaceholders((byte) -110, bl.field_u, new String[]{Integer.toString(DiskCacheWorker.field_g[4]), Integer.toString(2500 * DiskCacheWorker.field_g[4])}), var6 + 32, 30 + var7, var14, -1);
             var7 = 0;
             var6 = 195;
           }
@@ -5515,11 +5515,11 @@ public final class MinerDisturbance extends NetworkGameClient {
               if (cm.field_o == 1) {
                 var8 += 5;
               }
-              ce.field_d.drawCentred(oa.a((byte) -94, SectorCacheStore.field_f, new String[]{Integer.toString(ne.a(false))}), var6, var8, 0, -1);
+              ce.field_d.drawCentred(oa.substituteIndexedPlaceholders((byte) -94, SectorCacheStore.field_f, new String[]{Integer.toString(ne.a(false))}), var6, var8, 0, -1);
               decompiledSharedTail1 = (var15 != 0);
             }
             if (decompiledSharedTail1) {
-              ce.field_d.drawCentred(oa.a((byte) -91, SectorCacheStore.field_f, new String[]{Integer.toString(ne.a(param0))}), var6, 360, 16776960, -1);
+              ce.field_d.drawCentred(oa.substituteIndexedPlaceholders((byte) -91, SectorCacheStore.field_f, new String[]{Integer.toString(ne.a(param0))}), var6, 360, 16776960, -1);
             }
           }
           if (0 == ViewportSizingController.field_h) {
@@ -5540,7 +5540,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             var9 += 10;
           }
           boolean decompiledFrameCompleted0 = true;
-          ce.field_d.drawCentred(oa.a((byte) -83, km.field_c, new String[]{Integer.toString(a.field_c)}), var6, var9, var8, -1);
+          ce.field_d.drawCentred(oa.substituteIndexedPlaceholders((byte) -83, km.field_c, new String[]{Integer.toString(a.field_c)}), var6, var9, var8, -1);
           var7 += 32;
           var7 = 462;
           var6 = MenuSelectionInput.field_h[cm.field_o].field_x >> 1;

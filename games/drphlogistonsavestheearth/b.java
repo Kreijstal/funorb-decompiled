@@ -20,7 +20,7 @@ final class b extends IntrusiveNode {
         field_k = null;
     }
 
-    final static void e(int param0) {
+    final static void recordMaximumHeapMegabytes(int param0) {
         try {
           Throwable decompiledCaughtException = null;
           java.lang.reflect.Method var1 = null;

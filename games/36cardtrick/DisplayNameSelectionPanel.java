@@ -263,7 +263,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             !ImageProducerRasterBuffer.field_l.equals(param0.getParameter("session"))) {
             var4Lifetime1 = ImageProducerRasterBuffer.field_l;
           }
-          stackIn_11_0 = hi.a((String) (var3), param1, (String) (var4Lifetime1), -1, 353);
+          stackIn_11_0 = hi.rewriteAppletUrlContext((String) (var3), param1, (String) (var4Lifetime1), -1, 353);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

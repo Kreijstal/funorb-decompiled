@@ -12,7 +12,7 @@ final class MixedSupport077 {
     static long longState0029;
     static String stringState0333;
 
-    final static String computeString0958(int integerArgument1, int integerArgument2, PacketBuffer packetBufferArgument3) {
+    final static String readHuffmanCompressedText(int integerArgument1, int integerArgument2, PacketBuffer packetBufferArgument3) {
         int integerLocal1 = 0;
         Exception exceptionLocal2 = null;
         RuntimeException runtimeExceptionLocal3 = null;

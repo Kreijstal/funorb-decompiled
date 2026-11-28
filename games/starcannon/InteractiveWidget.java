@@ -158,7 +158,7 @@ class InteractiveWidget extends UiWidget {
           if (Character.isISOControl(param0)) {
             return false;
           }
-          if (u.a(param1 ^ 9566, param0)) {
+          if (u.isAsciiLetterOrDigit(param1 ^ 9566, param0)) {
             return true;
           }
           var10 = MouseWheelSource.field_d;

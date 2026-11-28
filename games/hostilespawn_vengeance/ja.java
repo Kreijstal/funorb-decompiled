@@ -194,7 +194,7 @@ final class ja {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int alignLengthToEightBytes(int param0, int param1) {
         int var2 = 0;
         if ((param0 & param1) != 0) {
           var2 = -(7 & param1) + 8;

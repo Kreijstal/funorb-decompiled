@@ -184,10 +184,10 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               nb.field_h = AccountRequestState.field_a.readUnsignedByte(false);
               ResourceArchive.field_k = fh.field_b;
               if (cf.field_c.a(true) == WhirlpoolHasher.field_g) {
-                LabeledWidgetContainer.field_F.a(true, BoundedRandomAccessFile.getApplet((byte) -111));
+                LabeledWidgetContainer.field_F.rememberLoginMethod(true, BoundedRandomAccessFile.getApplet((byte) -111));
               } else {
                 if (cf.field_c.a(true) == AccountServiceResult.field_i) {
-                  wd.field_b.a(true, BoundedRandomAccessFile.getApplet((byte) -116));
+                  wd.field_b.rememberLoginMethod(true, BoundedRandomAccessFile.getApplet((byte) -116));
                 }
               }
               aa.field_q = false;

@@ -150,7 +150,7 @@ final class hh {
               FullscreenFocusCanvas.field_k[1] = 5;
             }
           } else {
-            var3_int = fa.a(gf.field_c, cg.field_a, 53, lj.field_u, vg.a(new String[]{"<br><%0><br>"}, param0 + 108, ImageProducerRasterBuffer.field_l));
+            var3_int = fa.a(gf.field_c, cg.field_a, 53, lj.field_u, vg.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 + 108, ImageProducerRasterBuffer.field_l));
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(gf.field_c[var5])) {
@@ -166,7 +166,7 @@ final class hh {
             ArrayBlockSupport.copyObjectRange(gf.field_c, 0, EmailFormatValidator.field_o, 0, var4);
             p.field_k = new String[-1 - var4 + var3_int];
             ArrayBlockSupport.copyObjectRange(gf.field_c, 1 + var4, p.field_k, 0, -var4 + (var3_int - 1));
-            var3_int = fa.a(gf.field_c, cg.field_a, param0 ^ 102, lj.field_u, vg.a(new String[]{"<br><%0><br>"}, param0 ^ 70, jc.field_d));
+            var3_int = fa.a(gf.field_c, cg.field_a, param0 ^ 102, lj.field_u, vg.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 ^ 70, jc.field_d));
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(gf.field_c[var5])) {

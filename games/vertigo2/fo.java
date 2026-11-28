@@ -40,7 +40,7 @@ final class fo {
               if (var5 == param0) {
                 var4 = cd.field_c;
               } else {
-                var4 = Vertigo2.a(new String[]{param1.field_w[var5]}, ca.field_e, param2 - 27609);
+                var4 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1.field_w[var5]}, ca.field_e, param2 - 27609);
               }
             }
           }
@@ -250,7 +250,7 @@ final class fo {
           if (var5.getLevelIndex(-6133) >= kn.field_h[1].length - 1) {
             DefaultTextWidgetRenderer.field_s.a(NetworkArchiveRequest.field_I, 16777215, -1, 320, 380, param0 ^ 382);
           } else {
-            DefaultTextWidgetRenderer.field_s.a(Vertigo2.a(new String[]{Integer.toString(1 + var5.getLevelIndex(-6133))}, uh.field_lc, 105), 16777215, -1, 320, 380, 2);
+            DefaultTextWidgetRenderer.field_s.a(Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + var5.getLevelIndex(-6133))}, uh.field_lc, 105), 16777215, -1, 320, 380, 2);
           }
         }
         this.a(var3, var5, 27670);
@@ -322,10 +322,10 @@ final class fo {
         }
         boolean decompiledFrameRemainder0 = true;
         if (fm.field_d < SocketConnector.field_c[GameKeyHandler.field_d]) {
-          DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 120, -1, 180, Vertigo2.a(new String[]{Integer.toString(1 + GameKeyHandler.field_d)}, fa.field_r, -123), 210);
-          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.a(new String[]{MusicPatchEnvelope.a(-36, true, false, fm.field_d)}, AlphaWidgetContainer.field_L, -121), 460, 240, 16777215, -1);
-          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.a(new String[]{MusicPatchEnvelope.a(-99, true, false, (int) SocketConnector.field_c[GameKeyHandler.field_d])}, or.field_g, -20), 460, 260, 16777215, -1);
-          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.a(new String[]{MusicPatchEnvelope.a(-65, true, false, -fm.field_d + SocketConnector.field_c[GameKeyHandler.field_d])}, to.field_f, -120), 460, 280, 65280, -1);
+          DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 120, -1, 180, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + GameKeyHandler.field_d)}, fa.field_r, -123), 210);
+          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.a(-36, true, false, fm.field_d)}, AlphaWidgetContainer.field_L, -121), 460, 240, 16777215, -1);
+          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.a(-99, true, false, (int) SocketConnector.field_c[GameKeyHandler.field_d])}, or.field_g, -20), 460, 260, 16777215, -1);
+          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.a(-65, true, false, -fm.field_d + SocketConnector.field_c[GameKeyHandler.field_d])}, to.field_f, -120), 460, 280, 65280, -1);
           if (te.field_B[GameKeyHandler.field_d] < fm.field_d) {
             if (fm.field_d <= sf.field_e[GameKeyHandler.field_d]) {
               if (SocketConnector.field_c[GameKeyHandler.field_d] > sf.field_e[GameKeyHandler.field_d]) {
@@ -364,10 +364,10 @@ final class fo {
             }
           }
         } else {
-          DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 124, -1, 180, Vertigo2.a(new String[]{Integer.toString(1 + GameKeyHandler.field_d)}, Bzip2State.field_k, -11), 210);
-          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.a(new String[]{MusicPatchEnvelope.a(-89, true, false, fm.field_d)}, AlphaWidgetContainer.field_L, -127), 460, 240, 16777215, -1);
-          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.a(new String[]{MusicPatchEnvelope.a(-72, true, false, (int) SocketConnector.field_c[GameKeyHandler.field_d])}, he.field_t, 62), 460, 260, 16777215, -1);
-          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.a(new String[]{MusicPatchEnvelope.a(-48, true, false, fm.field_d - SocketConnector.field_c[GameKeyHandler.field_d])}, ValidationStatusIcon.field_K, 39), 460, 280, 16711680, -1);
+          DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 124, -1, 180, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + GameKeyHandler.field_d)}, Bzip2State.field_k, -11), 210);
+          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.a(-89, true, false, fm.field_d)}, AlphaWidgetContainer.field_L, -127), 460, 240, 16777215, -1);
+          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.a(-72, true, false, (int) SocketConnector.field_c[GameKeyHandler.field_d])}, he.field_t, 62), 460, 260, 16777215, -1);
+          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.a(-48, true, false, fm.field_d - SocketConnector.field_c[GameKeyHandler.field_d])}, ValidationStatusIcon.field_K, 39), 460, 280, 16711680, -1);
           ArchiveNetworkClient.field_c.drawString(HuffmanCodec.field_c, 180, 240, 16777215, -1);
           if (SocketConnector.field_c[GameKeyHandler.field_d] <= te.field_B[GameKeyHandler.field_d]) {
             MouseWheelInput.field_c.drawOpaque(208, 256);
@@ -587,11 +587,11 @@ final class fo {
             DefaultTextWidgetRenderer.field_s.a(var4 + var5, -32, 16777215, var6, -1, Integer.toString(param1.getLocalTilesPainted(-89)));
             var6 += 20;
             DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 90, -1, var4, km.field_u, var6);
-            DefaultTextWidgetRenderer.field_s.a(var5 + var4, param0 ^ -53, 16777215, var6, -1, Vertigo2.a(new String[]{MusicPatchEnvelope.a(-39, false, false, param1.field_q)}, tn.field_g, param0 + 22));
+            DefaultTextWidgetRenderer.field_s.a(var5 + var4, param0 ^ -53, 16777215, var6, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.a(-39, false, false, param1.field_q)}, tn.field_g, param0 + 22));
             var6 += 20;
           } else {
             DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 67, -1, var4, bs.field_Vb, var6);
-            DefaultTextWidgetRenderer.field_s.a(var5 + var4, param0 ^ -72, 16777215, var6, -1, Vertigo2.a(new String[]{MusicPatchEnvelope.a(-37, false, false, param1.field_q)}, tn.field_g, -117));
+            DefaultTextWidgetRenderer.field_s.a(var5 + var4, param0 ^ -72, 16777215, var6, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.a(-37, false, false, param1.field_q)}, tn.field_g, -117));
             var6 += 20;
           }
           MusicPatchPcmStream.a(-var7 + var6 + (DefaultTextWidgetRenderer.field_s.field_c + DefaultTextWidgetRenderer.field_s.field_j), 220, var7 - (DefaultTextWidgetRenderer.field_s.field_j + DefaultTextWidgetRenderer.field_s.field_c + var3_int), var4 - var3_int * 2, -110, 200);
@@ -1006,12 +1006,12 @@ final class fo {
             var4 = var7.field_w[0];
             var5 = var7.field_w[1];
             if (var7.getWinningPlayerIndex((byte) 106) == 0) {
-              DefaultTextWidgetRenderer.field_s.a(Vertigo2.a(new String[]{var4}, Vertigo2.field_D, param0 ^ -124), 16777215, -1, 320, 340, 2);
+              DefaultTextWidgetRenderer.field_s.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var4}, Vertigo2.field_D, param0 ^ -124), 16777215, -1, 320, 340, 2);
             } else {
               if (var7.getWinningPlayerIndex((byte) 115) == 1) {
-                DefaultTextWidgetRenderer.field_s.a(Vertigo2.a(new String[]{var5}, Vertigo2.field_D, 1), 16777215, -1, 320, 340, 2);
+                DefaultTextWidgetRenderer.field_s.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, Vertigo2.field_D, 1), 16777215, -1, 320, 340, 2);
               } else {
-                DefaultTextWidgetRenderer.field_s.a(1, -1, Vertigo2.a(new String[]{var4, var5}, jp.field_u, param0 ^ -17), 80, 340, 40, 1, 560, 0, 16777215);
+                DefaultTextWidgetRenderer.field_s.a(1, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{var4, var5}, jp.field_u, param0 ^ -17), 80, 340, 40, 1, 560, 0, 16777215);
               }
             }
           } else {
@@ -1030,7 +1030,7 @@ final class fo {
         if (param0 != 97) {
           field_e = (MusicTrack) null;
         }
-        DefaultTextWidgetRenderer.field_s.a(Vertigo2.a(new String[]{Integer.toString(var7.field_f), Integer.toString(var7.field_g)}, hd.field_c, -127), 16777215, -1, 320, 140, param0 - 95);
+        DefaultTextWidgetRenderer.field_s.a(Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(var7.field_f), Integer.toString(var7.field_g)}, hd.field_c, -127), 16777215, -1, 320, 140, param0 - 95);
         this.a((byte) 7, var7);
     }
 
@@ -1790,7 +1790,7 @@ final class fo {
                       if (null != SocketConnector.field_c &&
                         ap.field_d.field_t >= 0 &&
                         ap.field_d.field_t < 50) {
-                        ArchiveNetworkClient.field_c.drawCentred(Vertigo2.a(new String[]{MusicPatchEnvelope.a(-49, true, false, var2)}, AlphaWidgetContainer.field_L, ~param0), 404, 125, 16777215, -1);
+                        ArchiveNetworkClient.field_c.drawCentred(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.a(-49, true, false, var2)}, AlphaWidgetContainer.field_L, ~param0), 404, 125, 16777215, -1);
                       }
                       MouseWheelInput.field_c.drawScaled(350, 140, 28, 26);
                       ArchiveNetworkClient.field_c.drawString(MusicPatchEnvelope.a(-42, false, false, te.field_B[ap.field_d.field_t]), 390, 160, 16777215, -1);

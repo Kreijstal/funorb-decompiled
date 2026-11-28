@@ -536,7 +536,7 @@ final class HuffmanCodec {
           try {
             var3 = "";
             if (param0 != null) {
-              var3 = gb.a(param0, false);
+              var3 = gb.formatCompactExceptionTrace(param0, false);
             }
             if (param1 != null) {
               if (param0 != null) {

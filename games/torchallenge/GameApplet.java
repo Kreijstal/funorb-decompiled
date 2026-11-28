@@ -141,7 +141,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var2.length() > var3) {
-                      stackIn_68_0 = qb.a(var2.charAt(var3), true);
+                      stackIn_68_0 = qb.isAsciiDigit(var2.charAt(var3), true);
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -211,7 +211,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                AccountServiceResult.a((byte) 88);
+                AccountServiceResult.recordMaximumHeapMegabytes((byte) 88);
                 this.e(-87);
                 SectorCacheStore.field_f = dk.a(SocketArchiveNetworkClient.field_v, (java.awt.Component) ((Object) LabeledWidgetContainer.field_P), -124, sd.field_c);
                 this.initializeGame(-117);

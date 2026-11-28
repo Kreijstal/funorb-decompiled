@@ -91,7 +91,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         return var1;
     }
 
-    final static al a(java.applet.Applet param0, int param1) {
+    final static al readRememberedLoginMethod(java.applet.Applet param0, int param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         al[] var3 = null;

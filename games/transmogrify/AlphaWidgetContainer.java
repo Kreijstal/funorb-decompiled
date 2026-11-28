@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class AlphaWidgetContainer extends SingleChildWidgetContainer {
-    static pg field_B;
+    static NineSliceSpriteRenderer field_B;
     static String field_C;
     static String field_z;
     static int field_D;
@@ -66,14 +66,14 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           for (var9 = 0; var9 < 4; var9++) {
             var8[var9] = i.field_a.nextInt();
           }
-          if (pg.field_b == null ||
-            !(var7_int <= pg.field_b.payload.length)) {
-            pg.field_b = new PacketBuffer(var7_int);
+          if (NineSliceSpriteRenderer.field_b == null ||
+            !(var7_int <= NineSliceSpriteRenderer.field_b.payload.length)) {
+            NineSliceSpriteRenderer.field_b = new PacketBuffer(var7_int);
           }
-          pg.field_b.position = 0;
-          pg.field_b.writeBytes((byte) -10, param3, param5, param6);
-          pg.field_b.padZerosTo(-30190, var7_int);
-          pg.field_b.encryptXtea(var13, 111);
+          NineSliceSpriteRenderer.field_b.position = 0;
+          NineSliceSpriteRenderer.field_b.writeBytes((byte) -10, param3, param5, param6);
+          NineSliceSpriteRenderer.field_b.padZerosTo(-30190, var7_int);
+          NineSliceSpriteRenderer.field_b.encryptXtea(var13, 111);
           if (CheckboxStyle.field_c == null ||
             !(CheckboxStyle.field_c.payload.length >= 100)) {
             CheckboxStyle.field_c = new PacketBuffer(100);
@@ -89,9 +89,9 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           CheckboxStyle.field_c.writeShort(param5, -159688920);
           CheckboxStyle.field_c.applyRsa(param2, -119, param1);
           param4.writeBytes((byte) -29, CheckboxStyle.field_c.payload, CheckboxStyle.field_c.position, 0);
-          param4.writeBytes((byte) -108, pg.field_b.payload, pg.field_b.position, 0);
+          param4.writeBytes((byte) -108, NineSliceSpriteRenderer.field_b.payload, NineSliceSpriteRenderer.field_b.position, 0);
           if (param0 >= -116) {
-            field_B = (pg) null;
+            field_B = (NineSliceSpriteRenderer) null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -150,7 +150,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
 
     final static void j(int param0) {
         if (param0 != 31107) {
-          field_B = (pg) null;
+          field_B = (NineSliceSpriteRenderer) null;
         }
         if (null != Bzip2State.field_h) {
           Bzip2State.field_h.dispose();

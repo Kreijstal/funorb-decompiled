@@ -180,7 +180,7 @@ final class IsaacRandom {
         }
     }
 
-    final static String a(CharSequence[] param0, int param1, int param2, int param3) {
+    final static String joinTextRange(CharSequence[] param0, int param1, int param2, int param3) {
         int var6_int = 0;
         int var7 = 0;
         StringBuilder discarded$3 = null;

@@ -758,7 +758,7 @@ final class GameplayScreen {
             j.field_p = ol.field_D;
             if (!eo.field_o) {
               if (1 < wg.field_g) {
-                j.field_p = Vertigo2.a(new String[]{Integer.toString(wg.field_g)}, ao.field_P, -127);
+                j.field_p = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(wg.field_g)}, ao.field_P, -127);
                 if (var12 != 0) {
                   if (wg.field_g == 1) {
                     j.field_p = ci.field_c;
@@ -1848,25 +1848,25 @@ final class GameplayScreen {
                   var8_ref_String = this.field_D.field_w[var7_intLifetime1];
                   if (0 != (1 << var7_intLifetime1 & this.field_h)) {
                     if ((1 << var7_intLifetime1 & this.field_D.field_u) != 0) {
-                      var8_ref_String = Vertigo2.a(new String[]{var8_ref_String}, GameShell.field_m, 121);
+                      var8_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{var8_ref_String}, GameShell.field_m, 121);
                     } else {
-                      var8_ref_String = Vertigo2.a(new String[]{var8_ref_String}, mn.field_p, -115);
+                      var8_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{var8_ref_String}, mn.field_p, -115);
                     }
                   } else if (0 == (1 << var7_intLifetime1 & this.field_D.field_t)) {
                     if ((1 << var7_intLifetime1 & this.field_D.field_u) != 0) {
-                      var8_ref_String = Vertigo2.a(new String[]{var8_ref_String}, ca.field_e, param1 ^ -109);
+                      var8_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{var8_ref_String}, ca.field_e, param1 ^ -109);
                     } else {
                       decompiledFrameRemainder4 = !(this.field_D.field_a);
                       if ((decompiledFrameRemainder4) &&
                         (decompiledFrameRemainder4 = (0 != (this.field_D.field_d & 1 << var7_intLifetime1) ||
                         var14 != 0))) {
-                        var8_ref_String = Vertigo2.a(new String[]{var8_ref_String}, mo.field_c, -120);
+                        var8_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{var8_ref_String}, mo.field_c, -120);
                       }
                     }
                   } else if (this.field_i) {
-                    var8_ref_String = Vertigo2.a(new String[]{var8_ref_String}, me.field_d, param1 ^ 19);
+                    var8_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{var8_ref_String}, me.field_d, param1 ^ 19);
                   } else {
-                    var8_ref_String = Vertigo2.a(new String[]{var8_ref_String}, gn.field_e, 9);
+                    var8_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{var8_ref_String}, gn.field_e, 9);
                   }
                 } else if ((1 << var7_intLifetime1 & this.field_D.field_t) != 0) {
                   if (this.field_i) {

@@ -349,14 +349,14 @@ final class bb {
     public static void b(int param0) {
         field_c = null;
         if (param0 != -16987) {
-          bb.a(-95);
+          bb.recordMaximumHeapMegabytes(-95);
         }
         field_e = null;
         field_d = null;
         field_a = null;
     }
 
-    final static void a(int param0) {
+    final static void recordMaximumHeapMegabytes(int param0) {
         try {
           int decompiledRegionSelector0 = 0;
           Throwable decompiledCaughtException = null;

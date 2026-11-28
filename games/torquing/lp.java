@@ -77,9 +77,9 @@ final class lp {
     }
 
     final static int[] a(int param0, boolean param1, int param2) {
-        int var3 = ah.a((byte) 127, param0);
+        int var3 = ah.sampleFixedPointSine((byte) 127, param0);
         int var4 = SocketConnector.b(2048, param0);
-        int var5 = ah.a((byte) 127, param2);
+        int var5 = ah.sampleFixedPointSine((byte) 127, param2);
         int var6 = SocketConnector.b(2048, param2);
         int var7 = (int)((long)var3 * (long)var5 >> 16);
         int var8 = (int)((long)var3 * (long)var6 >> 16);

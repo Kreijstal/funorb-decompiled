@@ -163,7 +163,7 @@ final class IntHashTable {
               fi.field_c[1] = 5;
             }
           } else {
-            var3_int = TextFieldValidator.a(MatchingFieldValidator.a(i.field_a, new String[]{"<br><%0><br>"}, (byte) -110), -9224, AwtRasterBuffer.field_d, n.field_d, mk.field_a);
+            var3_int = TextFieldValidator.a(MatchingFieldValidator.substituteIndexedPlaceholders(i.field_a, new String[]{"<br><%0><br>"}, (byte) -110), -9224, AwtRasterBuffer.field_d, n.field_d, mk.field_a);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(n.field_d[var5])) {
@@ -180,7 +180,7 @@ final class IntHashTable {
             EmailFormatValidator.field_p = new String[-var4 + (var3_int - 1)];
             ArrayBlockSupport.copyObjectRange(n.field_d, 1 + var4, EmailFormatValidator.field_p, 0, var3_int - var4 - 1);
             var4 = -1;
-            var3_int = TextFieldValidator.a(MatchingFieldValidator.a(tb.field_e, new String[]{"<br><%0><br>"}, (byte) -105), -9224, AwtRasterBuffer.field_d, n.field_d, mk.field_a);
+            var3_int = TextFieldValidator.a(MatchingFieldValidator.substituteIndexedPlaceholders(tb.field_e, new String[]{"<br><%0><br>"}, (byte) -105), -9224, AwtRasterBuffer.field_d, n.field_d, mk.field_a);
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(n.field_d[var5])) {
                 continue;

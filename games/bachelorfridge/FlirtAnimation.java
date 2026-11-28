@@ -12,7 +12,7 @@ final class FlirtAnimation extends EventAnimation {
         if (WhirlpoolDigest.field_b != null) {
           var2 = WhirlpoolDigest.field_b;
           String var1 = var2;
-          rg.a(lga.a(true, new String[]{var2}, MouseInputHandler.field_a), param0 ^ 9943);
+          rg.a(lga.substituteIndexedPlaceholders(true, new String[]{var2}, MouseInputHandler.field_a), param0 ^ 9943);
           WhirlpoolDigest.field_b = null;
         }
         if (param0 != 9941) {

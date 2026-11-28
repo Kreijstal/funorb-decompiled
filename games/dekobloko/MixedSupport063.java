@@ -153,7 +153,7 @@ final class MixedSupport063 {
         }
     }
 
-    final static String computeString0756(Throwable throwableArgument1, byte byteArgument2) throws IOException {
+    final static String formatCompactExceptionTrace(Throwable throwableArgument1, byte byteArgument2) throws IOException {
         String stringLocal1;
         PrintWriter printWriterLocal2;
         String stringLocal3;
@@ -331,7 +331,7 @@ final class MixedSupport063 {
         }
     }
 
-    final static boolean computeBoolean0753(int integerArgument1, char characterArgument2) {
+    final static boolean isAsciiLetterOrDigit(int integerArgument1, char characterArgument2) {
         boolean stackBooleanLocal1 = false;
         boolean stackBooleanLocal2 = false;
         boolean stackBooleanLocal3 = false;

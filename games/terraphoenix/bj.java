@@ -21,7 +21,7 @@ final class bj {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = -110 / ((param1 - 15) / 48);
-          stackIn_1_0 = ve.a(-10537, param0, param0.length, 0);
+          stackIn_1_0 = ve.joinTextRange(-10537, param0, param0.length, 0);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

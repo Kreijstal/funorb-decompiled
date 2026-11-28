@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dc {
+final class WordSubmissionController {
     static int field_a;
 
     final static void submitWord(int param0, boolean param1) {
@@ -38,7 +38,7 @@ final class dc {
             WordDictionary.field_e = stackIn_8_0;
             if (WordDictionary.field_e) {
               ByteArrayPoolSupport.a((byte) 115, FullscreenFocusCanvas.field_d[7]);
-              ContentTransitionDialog.field_S.resetSelection(LoginCredentials.a(param0 + 23327, PacketBuffer.field_j, bk.field_a), 1, (byte) -112, param1);
+              ContentTransitionDialog.field_S.resetSelection(LoginCredentials.a(param0 + 23327, PacketBuffer.field_j, SecondaryLinkDeque.field_a), 1, (byte) -112, param1);
               return;
             }
           }
@@ -334,18 +334,18 @@ final class dc {
             }
             if (n.submittedWordCount > 1 &&
               0 == var6Lifetime1) {
-              hi.field_a = 4;
+              ClientConnectionState.field_a = 4;
             }
             if (4 > var6Lifetime1) {
               if (var6Lifetime1 >= 2) {
-                hi.field_a = 1;
+                ClientConnectionState.field_a = 1;
               }
             } else {
-              hi.field_a = 17;
+              ClientConnectionState.field_a = 17;
             }
             PasswordValidator.field_m = 1500;
             if (10 == n.submittedWordCount) {
-              hi.field_a = 28;
+              ClientConnectionState.field_a = 28;
             }
           } else {
             ByteArrayPoolSupport.a((byte) 98, FullscreenFocusCanvas.field_d[2]);
@@ -361,8 +361,8 @@ final class dc {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
-        hi.field_c = param4;
+    final static void setOverlayFontMetrics(int param0, int param1, int param2, int param3, int param4) {
+        ClientConnectionState.field_c = param4;
         SingleChildWidgetContainer.field_x = param3;
         if (param2 > -35) {
           field_a = -68;

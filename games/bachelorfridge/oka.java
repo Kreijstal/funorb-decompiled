@@ -89,7 +89,7 @@ class oka extends DefaultWidgetRenderer {
         this(jca.field_a, param0);
     }
 
-    final static String a(PacketBuffer param0, int param1, byte param2) {
+    final static String readHuffmanCompressedText(PacketBuffer param0, int param1, byte param2) {
         int var3_int = 0;
         Exception var3 = null;
         RuntimeException var3_ref = null;
@@ -105,7 +105,7 @@ class oka extends DefaultWidgetRenderer {
         try {
           if (param2 >= -65) {
             var6 = (PacketBuffer) null;
-            oka.a((PacketBuffer) null, -126, (byte) 4);
+            oka.readHuffmanCompressedText((PacketBuffer) null, -126, (byte) 4);
           }
           try {
             var3_int = param0.readUnsignedSmart(16711935);

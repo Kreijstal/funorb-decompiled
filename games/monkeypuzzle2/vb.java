@@ -139,7 +139,7 @@ class vb extends DualLinkNode {
     vb() {
     }
 
-    final static int a(int param0, int param1) {
+    final static int alignLengthToEightBytes(int param0, int param1) {
         int var2 = 0;
         if (param0 <= 62) {
           return 28;
@@ -196,7 +196,7 @@ class vb extends DualLinkNode {
         if (Character.isISOControl(param1)) {
           return false;
         }
-        if (AgeValidator.a(false, param1)) {
+        if (AgeValidator.isAsciiLetterOrDigit(false, param1)) {
           return true;
         }
         if (param1 == 45) {

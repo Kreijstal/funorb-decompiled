@@ -16,7 +16,7 @@ final class ag {
         }
     }
 
-    final static boolean a(char param0, int param1) {
+    final static boolean isAsciiDigit(char param0, int param1) {
         if (param1 != 48) {
           return false;
         }

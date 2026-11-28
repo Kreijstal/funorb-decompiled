@@ -34,7 +34,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           if (fieldTemp$2 != this.field_P) {
             this.field_Z.field_A = -((this.field_ab << 8) / this.field_P) + 256;
           } else {
-            this.field_W = ij.field_d;
+            this.field_W = SliderRenderer.field_d;
             this.resizeDialog(0, 12 + this.field_V.field_l, this.field_V.field_h + 12 + this.field_U, this.field_Y);
             this.field_ab = 0;
             this.field_Z.field_A = 0;
@@ -45,7 +45,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           this.finishResize(-97);
           return super.advanceDialogAnimation(0);
         }
-        if (this.field_W != hg.field_b) {
+        if (this.field_W != LoginFieldValue.field_b) {
           if (param0 == 0) {
             return super.advanceDialogAnimation(0);
           }
@@ -106,7 +106,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           return;
         }
         this.field_ab = 0;
-        this.field_W = hg.field_b;
+        this.field_W = LoginFieldValue.field_b;
         this.installContent((byte) 101, this.field_V);
         this.field_Z.field_A = 0;
         this.field_V = null;
@@ -118,7 +118,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
 
     final void finishResize(int param0) {
         if (this.field_W != null) {
-          if (hg.field_b != this.field_W) {
+          if (LoginFieldValue.field_b != this.field_W) {
             this.setCenteredSize(12 + this.field_V.field_l, 12 + this.field_U + this.field_V.field_h, false);
             this.installContent((byte) 93, this.field_V);
           }
@@ -151,7 +151,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         try {
           this.field_V = param1;
           var3_int = 115 % ((param0 - 34) / 54);
-          if (ij.field_d == this.field_W) {
+          if (SliderRenderer.field_d == this.field_W) {
             this.resizeDialog(0, 12 + this.field_V.field_l, this.field_U + (12 + this.field_V.field_h), this.field_Y);
             this.field_ab = 0;
             return;

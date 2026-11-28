@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wi implements WidgetRenderer {
+final class CheckboxRenderer implements WidgetRenderer {
     private int field_a;
     private int field_l;
     private int field_c;
@@ -20,9 +20,9 @@ final class wi implements WidgetRenderer {
     private int field_k;
     private int field_h;
 
-    final static int b(int param0) {
+    final static int getTargetFramesPerSecond(int param0) {
         if (param0 >= -5) {
-          wi.b(35);
+          CheckboxRenderer.getTargetFramesPerSecond(35);
           return (int)(1000000000L / ImageProducerRasterBuffer.field_j);
         }
         return (int)(1000000000L / ImageProducerRasterBuffer.field_j);
@@ -46,14 +46,14 @@ final class wi implements WidgetRenderer {
         int var9 = 0;
         int var10 = 0;
         int var11 = 0;
-        bf var12 = null;
+        CheckboxWidget var12 = null;
         try {
-          if (!(param4 instanceof bf)) {
+          if (!(param4 instanceof CheckboxWidget)) {
             stackIn_3_0 = null;
           } else {
             stackIn_3_0 = (UiWidget) (param4);
           }
-          var12 = (bf) (stackIn_3_0);
+          var12 = (CheckboxWidget) (stackIn_3_0);
           if (var12 != null) {
             param2 = param2 & var12.field_t;
           }
@@ -91,7 +91,7 @@ final class wi implements WidgetRenderer {
         }
     }
 
-    wi(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    CheckboxRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         this.field_o = 1;
         this.field_m = 1;
         try {

@@ -78,7 +78,7 @@ final class qd {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param0 = TextLayout.a(param0, '_', "", 99);
+          param0 = TextLayout.replaceCharacter(param0, '_', "", 99);
           if (param2) {
             return true;
           }

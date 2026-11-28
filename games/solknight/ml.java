@@ -11,7 +11,7 @@ final class ml {
     private int field_d;
     private int field_b;
 
-    final static String a(String param0, int param1, char param2, String param3) {
+    final static String replaceCharacter(String param0, int param1, char param2, String param3) {
         StringBuilder discarded$4 = null;
         StringBuilder discarded$2 = null;
         StringBuilder discarded$3 = null;

@@ -59,7 +59,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean openHttpUrlOnWindows(String param0, int param1) {
         String var2 = null;
         Exception var2_ref = null;
         RuntimeException var2_ref2 = null;
@@ -143,7 +143,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var5 = param1.getFileIdByName(var4_int, param0, (byte) 7);
           if (param3 != -13244) {
             var6 = (String) null;
-            ValidationStatusIcon.a((String) null, 104);
+            ValidationStatusIcon.openHttpUrlOnWindows((String) null, 104);
           }
           stackIn_3_0 = InteractiveWidget.a(param1, 117, var4_int, var5);
           return stackIn_3_0;
@@ -316,7 +316,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           return r.a(al.field_a, (byte) 123);
         }
         String var2 = (String) null;
-        ValidationStatusIcon.a((String) null, 98);
+        ValidationStatusIcon.openHttpUrlOnWindows((String) null, 98);
         return r.a(al.field_a, (byte) 123);
     }
 

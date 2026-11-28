@@ -240,10 +240,10 @@ final class re implements uj {
               a.field_d = kj.field_a.readUnsignedByte((byte) -54);
               GuestPlayConfirmationForm.field_Q = pb.field_c;
               if (tb.field_d.b(0) == hk.field_i) {
-                ak.field_b.a(RichTextLayout.c(-122), 447616545);
+                ak.field_b.rememberLoginMethod(RichTextLayout.c(-122), 447616545);
               } else {
                 if (tb.field_d.b(0) == kl.field_a) {
-                  hj.field_e.a(RichTextLayout.c(-116), 447616545);
+                  hj.field_e.rememberLoginMethod(RichTextLayout.c(-116), 447616545);
                 }
               }
               FrameTimer.field_c = false;

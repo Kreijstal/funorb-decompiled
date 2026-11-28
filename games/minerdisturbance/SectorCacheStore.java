@@ -367,7 +367,7 @@ final class SectorCacheStore {
         }
     }
 
-    final static boolean a(byte param0, String param1) {
+    final static boolean openHttpUrlOnWindows(byte param0, String param1) {
         int var3 = 0;
         String var2 = null;
         Exception var2_ref = null;
@@ -422,7 +422,7 @@ final class SectorCacheStore {
         field_c = null;
         if (param0 >= -103) {
           String var2 = (String) null;
-          SectorCacheStore.a((byte) -78, (String) null);
+          SectorCacheStore.openHttpUrlOnWindows((byte) -78, (String) null);
         }
     }
 

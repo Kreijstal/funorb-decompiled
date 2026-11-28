@@ -170,7 +170,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         int var9Lifetime1;
         var10 = OrbDefence.field_D ? 1 : 0;
         try {
-          var7_int = IterableNodeHashTable.a(param4, 7);
+          var7_int = IterableNodeHashTable.alignLengthToEightBytes(param4, 7);
           if (DraggableWidgetContainer.field_D == null) {
             DraggableWidgetContainer.field_D = new java.security.SecureRandom();
           }

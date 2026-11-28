@@ -97,27 +97,27 @@ abstract class ByteStorage {
           }
         } else {
           if (GameMenuScreen.field_b == null) {
-            ub.field_c = ql.a(0, 0, lk.field_b, 0, 640, 480);
-            if (null != ub.field_c) {
+            StartupLogoCompositor.field_c = ql.a(0, 0, lk.field_b, 0, 640, 480);
+            if (null != StartupLogoCompositor.field_c) {
               var2 = 2;
-              RasterBuffer.a(ub.field_c, 13861);
+              RasterBuffer.a(StartupLogoCompositor.field_c, 13861);
             } else {
               var2 = 3;
             }
           } else {
-            ub.field_c = GameMenuScreen.field_b.enterFullscreen((byte) -18);
+            StartupLogoCompositor.field_c = GameMenuScreen.field_b.enterFullscreen((byte) -18);
             MusicPatchNode.a(-14226, 2);
-            if (null != ub.field_c) {
+            if (null != StartupLogoCompositor.field_c) {
               var2 = 2;
-              RasterBuffer.a(ub.field_c, 13861);
+              RasterBuffer.a(StartupLogoCompositor.field_c, 13861);
             } else {
               var2 = 3;
             }
           }
         }
         if (null == GameMenuScreen.field_b &&
-          wc.field_b) {
-          tf.a((byte) 46, param1, var2);
+          GameScenarioRepository.field_b) {
+          tf.showGameOverlay((byte) 46, param1, var2);
         }
         if (param0) {
           return;

@@ -345,7 +345,7 @@ final class RenderingSupport002 {
         return rgbSpriteLocal4;
     }
 
-    final static Class computeClass0246(String stringArgument1, byte byteArgument2) throws ClassNotFoundException {
+    final static Class resolveTypeDescriptor(String stringArgument1, byte byteArgument2) throws ClassNotFoundException {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         Class stackClassLocal3 = null;

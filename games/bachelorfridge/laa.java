@@ -155,7 +155,7 @@ final class laa extends pv {
           var2 = rja.field_o;
           if (0 < var2) {
             if (var2 != 1) {
-              AnimationNode.field_i = lga.a(true, new String[]{Integer.toString(var2)}, ra.field_j);
+              AnimationNode.field_i = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(var2)}, ra.field_j);
             } else {
               AnimationNode.field_i = qw.field_a;
             }

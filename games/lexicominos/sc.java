@@ -35,7 +35,7 @@ final class sc {
             }
             if (var4 != 0) {
               if (SectorCacheStore.field_g) {
-                param2 = MouseInputHandler.a(new String[]{param2}, Lexicominos.field_F, false);
+                param2 = MouseInputHandler.substituteIndexedPlaceholders(new String[]{param2}, Lexicominos.field_F, false);
               }
               if (lh.field_w) {
                 param2 = id.field_u;

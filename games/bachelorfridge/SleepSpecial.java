@@ -79,7 +79,7 @@ final class SleepSpecial extends SpecialOrder {
         }
     }
 
-    final static StringBuilder a(StringBuilder param0, int param1, int param2, char param3) {
+    final static StringBuilder resizeBuilderWithPadding(StringBuilder param0, int param1, int param2, char param3) {
         int var5 = 0;
         int var4_int = 0;
         RuntimeException var4 = null;

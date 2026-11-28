@@ -171,7 +171,7 @@ final class bq extends TextureOperator {
           var5Lifetime1 = tf.field_o[11] >> 8;
           var6Lifetime1 = hm.field_F << 4;
           var7Lifetime1 = 0;
-          var8Lifetime1 = nf.a((byte) -28, var6Lifetime1) >> 8;
+          var8Lifetime1 = nf.sampleFixedPointSine((byte) -28, var6Lifetime1) >> 8;
           var9Lifetime1 = CrossfadingMidiPcmStream.a((byte) -118, var6Lifetime1) >> 8;
           if (PacketBuffer.field_n != -1 &&
             -1 != gb.field_d) {

@@ -255,10 +255,10 @@ class RichTextWidget extends InteractiveWidget {
               pd.field_A = ArchiveProvider.field_c;
               if (MatchingFieldValidator.field_n.b(65) != pe.field_j) {
                 if (MatchingFieldValidator.field_n.b(-104) == MidiPcmStream.field_w) {
-                  gg.field_c.a(64, DebouncedFieldValidator.c(true));
+                  gg.field_c.rememberLoginMethod(64, DebouncedFieldValidator.c(true));
                 }
               } else {
-                ba.field_e.a(64, DebouncedFieldValidator.c(true));
+                ba.field_e.rememberLoginMethod(64, DebouncedFieldValidator.c(true));
               }
               ResourceArchive.field_e = false;
               if (var6 != null) {

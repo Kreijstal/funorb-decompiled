@@ -3,7 +3,7 @@
  */
 final class NetworkArchiveRequest extends ArchiveRequest {
     int field_C;
-    static hi field_w;
+    static ClientConnectionState field_w;
     PacketBuffer field_B;
     static int field_y;
     byte field_z;
@@ -80,7 +80,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
 
     static {
         int var0 = 0;
-        field_w = new hi();
+        field_w = new ClientConnectionState();
         field_A = new IntrusiveDeque();
         field_x = new int[256];
         for (var0 = 0; var0 < 256; var0++) {

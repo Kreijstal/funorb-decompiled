@@ -7,19 +7,19 @@ final class hd {
     static boolean field_b;
     static boolean field_a;
 
-    final static void a(String param0, String param1, int param2) {
+    final static void showLoginPrompt(String param0, String param1, int param2) {
         try {
           if (param2 != -4776) {
             String var4 = (String) null;
-            hd.a('>', (byte) -124, (String) null, (String) null);
+            hd.replaceCharacter('>', (byte) -124, (String) null, (String) null);
           }
-          fd.a(86, false, param0, param1);
+          fd.showAccountPromptWithMessages(86, false, param0, param1);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "hd.F(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
-    final static String a(int param0) {
+    final static String getCurrentDialogMessage(int param0) {
         if (param0 != 0) {
           field_a = false;
           return ql.field_a;
@@ -34,7 +34,7 @@ final class hd {
         field_c = (int[][]) null;
     }
 
-    final static String a(char param0, byte param1, String param2, String param3) {
+    final static String replaceCharacter(char param0, byte param1, String param2, String param3) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -61,7 +61,7 @@ final class hd {
           var4_int = param3.length();
           if (param1 != -81) {
             var12 = (String) null;
-            hd.a('￻', (byte) 28, (String) null, (String) null);
+            hd.replaceCharacter('￻', (byte) 28, (String) null, (String) null);
           }
           var5 = param2.length();
           var6 = var4_int;
@@ -110,16 +110,16 @@ final class hd {
         }
     }
 
-    final static LoginMethod[] b(byte param0) {
+    final static LoginMethod[] getSupportedLoginMethods(byte param0) {
         if (param0 == 87) {
           return new LoginMethod[]{aa.field_d, of.field_f, StripedProgressWidget.field_x};
         }
         String var2 = (String) null;
-        hd.a('￦', (byte) -39, (String) null, (String) null);
+        hd.replaceCharacter('￦', (byte) -39, (String) null, (String) null);
         return new LoginMethod[]{aa.field_d, of.field_f, StripedProgressWidget.field_x};
     }
 
-    final static void a(byte param0) {
+    final static void drawOverlayRows(byte param0) {
         int var3 = 0;
         int stackIn_20_0 = 0;
         int stackIn_23_0 = 0;
@@ -128,7 +128,7 @@ final class hd {
         String stackIn_40_0 = null;
         boolean stackIn_40_1 = false;
         boolean stackIn_41_2 = false;
-        pg stackIn_46_0 = null;
+        NineSliceSpriteRenderer stackIn_46_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -139,13 +139,13 @@ final class hd {
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        pg var9 = null;
+        NineSliceSpriteRenderer var9 = null;
         int var10 = 0;
         int var7Lifetime1;
         int var8Lifetime1;
         var10 = Transmogrify.field_A ? 1 : 0;
         try {
-          var1_int = qa.field_u;
+          var1_int = ActionButtonRenderer.field_u;
           var2 = 0;
           if (2 == q.field_a) {
             var3_long = -c.field_c + lk.correctedCurrentTimeMillis(param0 - 8);
@@ -155,14 +155,14 @@ final class hd {
             }
           }
           if (param0 != 8) {
-            hd.b((byte) 70);
+            hd.getSupportedLoginMethods((byte) 70);
           }
           for (var3 = 0; AsyncUrlDownload.field_f.length > var3; var3++) {
             var4 = GameKeyHandler.field_a[var3];
             if (var4 < 0) {
               var5 = u.field_b;
             } else {
-              if (var4 != bk.field_c.field_d) {
+              if (var4 != SecondaryLinkDeque.field_c.field_d) {
                 var5 = Transmogrify.field_D;
               } else {
                 var5 = SecondaryNodeDeque.field_b;
@@ -208,10 +208,10 @@ final class hd {
             stackIn_40_0 = var6;
             stackIn_40_1 = false;
             stackIn_41_2 = !(var4 < 0);
-            var7Lifetime1 = uc.a(stackIn_40_0, stackIn_40_1, stackIn_41_2);
+            var7Lifetime1 = uc.measureOverlayText(stackIn_40_0, stackIn_40_1, stackIn_41_2);
             var8Lifetime1 = MidiNoteMask.field_j - (var7Lifetime1 >> 1);
             if (var4 >= 0) {
-              if (var4 != bk.field_c.field_d) {
+              if (var4 != SecondaryLinkDeque.field_c.field_d) {
                 stackIn_46_0 = AlphaWidgetContainer.field_B;
               } else {
                 stackIn_46_0 = DiskCacheWorker.field_f;
@@ -219,16 +219,16 @@ final class hd {
               var9 = stackIn_46_0;
               var1_int = var1_int + DialogMessagePane.field_D;
               if (var9 != null) {
-                var9.a(var7Lifetime1 + (EmailFormatValidator.field_m << 1), var1_int, -EmailFormatValidator.field_m + var8Lifetime1, (byte) -52, hi.field_c + (jl.field_o << 1));
+                var9.drawNineSlice(var7Lifetime1 + (EmailFormatValidator.field_m << 1), var1_int, -EmailFormatValidator.field_m + var8Lifetime1, (byte) -52, ClientConnectionState.field_c + (PendingAchievementSubmission.field_o << 1));
               }
-              var1_int = var1_int + jl.field_o;
+              var1_int = var1_int + PendingAchievementSubmission.field_o;
             }
             if (var4 < 0) {
               GameKeyHandler.field_b.drawString(var6, var8Lifetime1, var1_int + field_d, var5, -1);
               var1_int = var1_int + SingleChildWidgetContainer.field_x;
             } else {
               tb.field_c.drawString(var6, var8Lifetime1, var1_int + AchievementUnlockEvent.field_k, var5, -1);
-              var1_int = var1_int + (hi.field_c + (DialogMessagePane.field_D + jl.field_o));
+              var1_int = var1_int + (ClientConnectionState.field_c + (DialogMessagePane.field_D + PendingAchievementSubmission.field_o));
             }
           }
           return;

@@ -28,7 +28,7 @@ final class SpiltMilkEvent extends SpecialEvent {
           try {
             var3 = "";
             if (param2 != null) {
-              var3 = GasCloudAnimation.a(96, param2);
+              var3 = GasCloudAnimation.formatCompactExceptionTrace(96, param2);
             }
             if (param1 != null) {
               if (param2 != null) {

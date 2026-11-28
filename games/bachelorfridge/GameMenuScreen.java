@@ -400,7 +400,7 @@ class GameMenuScreen {
         }
         int var2 = hs.a(false, nga.field_i) ? 1 : 0;
         String var3 = nga.field_j;
-        var3 = var3 + " " + BoardChange.a((byte) 75, lga.a(true, new String[]{nla.field_c}, ResetSpecial.a((byte) -48, false, false, var2 != 0)), '#', "<br><br>");
+        var3 = var3 + " " + BoardChange.replaceCharacter((byte) 75, lga.substituteIndexedPlaceholders(true, new String[]{nla.field_c}, ResetSpecial.a((byte) -48, false, false, var2 != 0)), '#', "<br><br>");
         LinkTextWidget.field_D.drawParagraph(var3, 80, 200, 480, 300, 3518976, -1, 1, 0, 30);
     }
 

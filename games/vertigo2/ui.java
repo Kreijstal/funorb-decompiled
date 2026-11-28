@@ -240,12 +240,12 @@ final class ui {
           if (2 == field_g &&
             !ByteStorage.a((byte) 127)) {
             if (!c.a(sm.field_Kb, (byte) -125)) {
-              var2 = Vertigo2.a(new String[]{ea.field_b}, RandomAccessCacheFile.field_b, param0 ^ 410);
+              var2 = Vertigo2.substituteIndexedPlaceholders(new String[]{ea.field_b}, RandomAccessCacheFile.field_b, param0 ^ 410);
               if (var10 != 0) {
-                var2 = Vertigo2.a(new String[]{ea.field_b}, qo.field_E, 91);
+                var2 = Vertigo2.substituteIndexedPlaceholders(new String[]{ea.field_b}, qo.field_E, 91);
               }
             } else {
-              var2 = Vertigo2.a(new String[]{ea.field_b}, qo.field_E, 91);
+              var2 = Vertigo2.substituteIndexedPlaceholders(new String[]{ea.field_b}, qo.field_E, 91);
             }
             if (BufferedSocket.field_a) {
               ByteStorage.a((byte) -114, (String) (var2), 2, (String) null, 0, (String) null);
@@ -270,8 +270,8 @@ final class ui {
             var6 = field_g;
             var7 = 0;
             if (var6 == 2) {
-              var4 = Vertigo2.a(new String[]{ea.field_b}, di.field_B, -114);
-              var8 = Vertigo2.a(new String[]{var3}, DateInputWidget.field_L, -128);
+              var4 = Vertigo2.substituteIndexedPlaceholders(new String[]{ea.field_b}, di.field_B, -114);
+              var8 = Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, DateInputWidget.field_L, -128);
               var7 = -485 + (dj.field_d.field_Fb + field_b.field_Fb) - (-GameKeyHandler.field_f.stringWidth(var8) + GameKeyHandler.field_f.stringWidth(var4));
               if (var7 < 0) {
                 var7 = 0;
@@ -290,7 +290,7 @@ final class ui {
                     decompiledSharedTail0 = (var10 != 0);
                   }
                   if (decompiledSharedTail0) {
-                    var4 = "[" + Vertigo2.a(new String[]{gd.field_j.field_Nb}, ie.field_Rb, param0 ^ 411) + "] ";
+                    var4 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{gd.field_j.field_Nb}, ie.field_Rb, param0 ^ 411) + "] ";
                   }
                   var6 = 1;
                 }
@@ -337,7 +337,7 @@ final class ui {
               field_b.field_pb = false;
             }
             if (field_b.field_pb) {
-              var1 = Vertigo2.a(new String[]{var3, ea.field_b}, WhirlpoolHasher.field_g, -113);
+              var1 = Vertigo2.substituteIndexedPlaceholders(new String[]{var3, ea.field_b}, WhirlpoolHasher.field_g, -113);
             }
           }
           stackIn_105_0 = var1;

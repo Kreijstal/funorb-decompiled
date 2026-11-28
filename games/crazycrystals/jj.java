@@ -152,10 +152,10 @@ final class jj {
               ProgressDialog.field_V = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
               gj.field_k = LevelCompleteEntrancePhase.field_h;
               if (mk.field_c.a(0) == of.field_C) {
-                gg.field_d.a(1, le.b((byte) -20));
+                gg.field_d.rememberLoginMethod(1, le.b((byte) -20));
               } else {
                 if (mk.field_c.a(0) == uo.field_n) {
-                  wp.field_c.a(1, le.b((byte) -20));
+                  wp.field_c.rememberLoginMethod(1, le.b((byte) -20));
                 }
               }
               ec.field_g = false;

@@ -254,7 +254,7 @@ final class gb {
               FullscreenStatusDialog.field_O[1] = 5;
             }
           } else {
-            var3_int = th.a(jd.field_a, CrossfadingMidiPcmStream.a(-415993727, new String[]{"<br><%0><br>"}, MidiNoteMask.field_f), li.field_c, EditableTextField.field_I, -105);
+            var3_int = th.a(jd.field_a, CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{"<br><%0><br>"}, MidiNoteMask.field_f), li.field_c, EditableTextField.field_I, -105);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(li.field_c[var5])) {
@@ -271,7 +271,7 @@ final class gb {
             AccountNameAvailabilityValidator.field_t = new String[var3_int - var4 - 1];
             ArrayBlockSupport.copyObjectRange(li.field_c, 1 + var4, AccountNameAvailabilityValidator.field_t, 0, var3_int + (-var4 - 1));
             var4 = -1;
-            var3_int = th.a(jd.field_a, CrossfadingMidiPcmStream.a(-415993727, new String[]{"<br><%0><br>"}, qk.field_c), li.field_c, EditableTextField.field_I, -108);
+            var3_int = th.a(jd.field_a, CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{"<br><%0><br>"}, qk.field_c), li.field_c, EditableTextField.field_I, -108);
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(li.field_c[var5])) {
                 continue;

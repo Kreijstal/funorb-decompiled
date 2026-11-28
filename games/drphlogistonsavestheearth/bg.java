@@ -101,10 +101,10 @@ final class bg extends IntrusiveNode {
             var12 = new RgbSprite(195, 221);
             var6 = var12.field_y / 2;
             var12.bindAsRenderTarget();
-            md.field_a.drawCentred(a.a(5044, ja.field_g, new String[]{DebouncedFieldValidator.field_f}), var6, 40, 16777215, -1);
-            ByteArrayPoolSupport.field_f.drawCentred(a.a(5044, ek.field_p, new String[]{DebouncedFieldValidator.field_f}), var6, 60, 16777215, -1);
-            md.field_a.drawCentred(a.a(param0 ^ -14537, gk.field_a, new String[]{fl.field_d}), var6, 110, 16777215, -1);
-            ByteArrayPoolSupport.field_f.drawCentred(a.a(param0 ^ -14537, IsaacRandom.field_g, new String[]{fl.field_d}), var6, 130, 16777215, -1);
+            md.field_a.drawCentred(a.substituteIndexedPlaceholders(5044, ja.field_g, new String[]{DebouncedFieldValidator.field_f}), var6, 40, 16777215, -1);
+            ByteArrayPoolSupport.field_f.drawCentred(a.substituteIndexedPlaceholders(5044, ek.field_p, new String[]{DebouncedFieldValidator.field_f}), var6, 60, 16777215, -1);
+            md.field_a.drawCentred(a.substituteIndexedPlaceholders(param0 ^ -14537, gk.field_a, new String[]{fl.field_d}), var6, 110, 16777215, -1);
+            ByteArrayPoolSupport.field_f.drawCentred(a.substituteIndexedPlaceholders(param0 ^ -14537, IsaacRandom.field_g, new String[]{fl.field_d}), var6, 130, 16777215, -1);
             md.field_a.drawCentred(lc.field_k, var6, 180, 16777215, -1);
             ByteArrayPoolSupport.field_f.drawCentred(nb.field_c, var6, 200, 16777215, -1);
             p.a(var12.field_y, 3, 0, var12.field_w, 1, 0, 0, var12);
@@ -136,7 +136,7 @@ final class bg extends IntrusiveNode {
             var2Lifetime1 = SoftwareRasterizer.field_k;
             var3Lifetime1 = SoftwareRasterizer.field_c;
             SoftwareRasterizer.saveClip(ha.field_d);
-            var14 = a.a(5044, rg.field_d, new String[]{ProxySocketConnector.field_p[gd.field_a]});
+            var14 = a.substituteIndexedPlaceholders(5044, rg.field_d, new String[]{ProxySocketConnector.field_p[gd.field_a]});
             var5 = md.field_a.maxLineWidth(var14, ResizableModalDialog.field_db);
             var6Lifetime1 = md.field_a.textHeight(var14, ResizableModalDialog.field_db, md.field_a.field_S + md.field_a.field_x);
             var7Lifetime1 = (ResizableModalDialog.field_db - var5) / 2 + KeyboardInput.field_a;
@@ -206,7 +206,7 @@ final class bg extends IntrusiveNode {
             var3Lifetime2 = SoftwareRasterizer.field_c;
             SoftwareRasterizer.saveClip(ha.field_d);
             var16 = new RgbSprite(412, 43);
-            var17 = a.a(5044, jl.field_i, new String[]{ArchiveSourceManager.field_b});
+            var17 = a.substituteIndexedPlaceholders(5044, jl.field_i, new String[]{ArchiveSourceManager.field_b});
             ArchiveSourceManager.field_b = null;
             var16.bindAsRenderTarget();
             ByteArrayPoolSupport.field_f.drawParagraph(var17, 3, 3, -6 + var16.field_y, var16.field_w - 6, 16777215, -1, 0, 1, ByteArrayPoolSupport.field_f.field_S + ByteArrayPoolSupport.field_f.field_x);

@@ -31,7 +31,7 @@ final class PcmOutputWorker implements Runnable {
                 var2.serviceOutput();
               }
             }
-            pg.sleepMillis(10L, -108);
+            NineSliceSpriteRenderer.sleepMillis(10L, -108);
             Object var5 = (Object) null;
             IntHashTable.a(this.field_b, (Object) null, -125);
           }

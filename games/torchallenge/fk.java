@@ -48,7 +48,7 @@ class fk extends DefaultTextWidgetRenderer {
         super(param0, 4, 2, 2, 2, param1, -1, 0, 1, param0.field_x, -1, 2147483647, false);
     }
 
-    final static String a(Throwable param0, int param1) throws IOException {
+    final static String formatCompactExceptionTrace(Throwable param0, int param1) throws IOException {
         String var25 = null;
         String var20 = null;
         String var21 = null;

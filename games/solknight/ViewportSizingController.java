@@ -123,7 +123,7 @@ final class ViewportSizingController {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param2 = ml.a("", -30614, '_', param2);
+          param2 = ml.replaceCharacter("", -30614, '_', param2);
           if (param1 <= 60) {
             return true;
           }

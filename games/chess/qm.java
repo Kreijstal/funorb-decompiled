@@ -37,7 +37,7 @@ final class qm {
         field_a = null;
     }
 
-    final static String a(byte param0, Throwable param1) throws IOException {
+    final static String formatCompactExceptionTrace(byte param0, Throwable param1) throws IOException {
         String var2;
         PrintWriter var4;
         String var5;
@@ -245,7 +245,7 @@ final class qm {
         }
     }
 
-    final static String a(char param0, String param1, String param2, byte param3) {
+    final static String replaceCharacter(char param0, String param1, String param2, byte param3) {
         StringBuilder discarded$2 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;

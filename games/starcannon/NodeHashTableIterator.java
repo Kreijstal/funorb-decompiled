@@ -92,7 +92,7 @@ final class NodeHashTableIterator implements Iterator {
             !DequeWidgetContainer.field_v.equals(param2.getParameter("session"))) {
             var4 = DequeWidgetContainer.field_v;
           }
-          stackIn_11_0 = AccountServiceResult.a((String) (var3), -1, (String) (var4), param1, 1);
+          stackIn_11_0 = AccountServiceResult.rewriteAppletUrlContext((String) (var3), -1, (String) (var4), param1, 1);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

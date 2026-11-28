@@ -32,7 +32,7 @@ final class mj extends IntrusiveNode {
         field_n = null;
     }
 
-    final static java.net.URL a(String param0, int param1, boolean param2, String param3, java.net.URL param4) {
+    final static java.net.URL rewriteAppletUrlContext(String param0, int param1, boolean param2, String param3, java.net.URL param4) {
         try {
           StringBuilder discarded$0 = null;
           StringBuilder discarded$1 = null;

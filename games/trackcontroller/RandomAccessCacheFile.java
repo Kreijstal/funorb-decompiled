@@ -45,7 +45,7 @@ final class RandomAccessCacheFile {
         }
     }
 
-    final static void c(byte param0) {
+    final static void recordMaximumHeapMegabytes(byte param0) {
         try {
           Throwable decompiledCaughtException = null;
           java.lang.reflect.Method var1 = null;
@@ -68,7 +68,7 @@ final class RandomAccessCacheFile {
               }
             }
             if (param0 < 5) {
-              RandomAccessCacheFile.c((byte) 29);
+              RandomAccessCacheFile.recordMaximumHeapMegabytes((byte) 29);
               return;
             }
           } catch (java.lang.Exception decompiledCaughtParameter1) {
@@ -123,7 +123,7 @@ final class RandomAccessCacheFile {
 
     final long length(byte param0) throws IOException {
         if (param0 < 118) {
-          RandomAccessCacheFile.c((byte) -25);
+          RandomAccessCacheFile.recordMaximumHeapMegabytes((byte) -25);
           return this.field_d.length();
         }
         return this.field_d.length();

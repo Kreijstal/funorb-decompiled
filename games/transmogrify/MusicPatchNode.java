@@ -27,7 +27,7 @@ final class MusicPatchNode extends IntrusiveNode {
     int field_l;
 
     final static void a(byte param0) {
-        l.field_d.replaceContent(-56, new GuestPlayConfirmationForm());
+        LogoPoseCalculator.field_d.replaceContent(-56, new GuestPlayConfirmationForm());
         if (param0 >= -126) {
           MusicPatchNode.a((byte) -99);
         }
@@ -58,9 +58,9 @@ final class MusicPatchNode extends IntrusiveNode {
           if (param0 != 104) {
             field_D = false;
           }
-          param1.removeMouseListener(hi.field_e);
-          param1.removeMouseMotionListener(hi.field_e);
-          param1.removeFocusListener(hi.field_e);
+          param1.removeMouseListener(ClientConnectionState.field_e);
+          param1.removeMouseMotionListener(ClientConnectionState.field_e);
+          param1.removeFocusListener(ClientConnectionState.field_e);
           MatchingFieldValidator.field_k = 0;
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "kc.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

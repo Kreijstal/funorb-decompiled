@@ -165,7 +165,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
     }
 
-    final static Class a(byte param0, String param1) throws ClassNotFoundException {
+    final static Class resolveTypeDescriptor(byte param0, String param1) throws ClassNotFoundException {
         int var2_int = 0;
         RuntimeException var2 = null;
         Class stackIn_3_0 = null;

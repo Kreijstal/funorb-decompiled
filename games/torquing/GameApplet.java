@@ -565,7 +565,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var3 < var2.length()) {
-                      stackIn_70_0 = ui.a(-110, var2.charAt(var3));
+                      stackIn_70_0 = ui.isAsciiDigit(-110, var2.charAt(var3));
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -635,7 +635,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                rd.b(36);
+                rd.recordMaximumHeapMegabytes(36);
                 this.a(false);
                 mk.field_b = ArchiveIndex.a(0, MouseInputHandler.field_a, wk.field_d, (java.awt.Component) ((Object) k.field_d));
                 this.initializeGame(-593);
@@ -770,7 +770,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             stackIn_16_0 = ra.a((char) var3, (byte) -55);
             if (var4 == 0) {
               if (!stackIn_16_0 &&
-                !ui.a(-59, (char) var3)) {
+                !ui.isAsciiDigit(-59, (char) var3)) {
                 return true;
               }
               var2_int++;

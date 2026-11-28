@@ -156,7 +156,7 @@ final class bd {
           try {
             var3 = "";
             if (error != null) {
-              var3 = pc.a(error, 0);
+              var3 = pc.formatCompactExceptionTrace(error, 0);
             }
             if (context != null) {
               if (error != null) {

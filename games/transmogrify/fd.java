@@ -25,7 +25,7 @@ final class fd {
         }
     }
 
-    final static void a(int param0, boolean param1, String param2, String param3) {
+    final static void showAccountPromptWithMessages(int param0, boolean param1, String param2, String param3) {
         try {
           LoginCredentials.field_c = param2;
           ValidationStatusWidget.field_F = param3;
@@ -38,7 +38,7 @@ final class fd {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void applyQueuedKeyChanges(boolean param0) {
         Object var1 = null;
         int var2 = 0;
         int var4 = 0;
@@ -51,7 +51,7 @@ final class fd {
             if (!param0) {
               field_f = 1;
             }
-            PasswordValidator.field_l = bf.field_B;
+            PasswordValidator.field_l = CheckboxWidget.field_B;
             MenuTheme.field_a = MenuTheme.field_a + 1;
             if (0 > TileRack.field_b) {
               for (var2 = 0; 112 > var2; var2++) {
@@ -69,7 +69,7 @@ final class fd {
                 ValidationStatusIcon.field_B[var2] = true;
               }
             }
-            bf.field_B = ArchiveSourceManager.field_i;
+            CheckboxWidget.field_B = ArchiveSourceManager.field_i;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -79,7 +79,7 @@ final class fd {
         }
     }
 
-    final static java.net.URL a(int param0, String param1, int param2, java.net.URL param3, String param4) {
+    final static java.net.URL rewriteAppletUrlContext(int param0, String param1, int param2, java.net.URL param3, String param4) {
         try {
           StringBuilder discarded$0 = null;
           StringBuilder discarded$1 = null;

@@ -616,7 +616,7 @@ final class pc extends ci {
                   decompiledSharedTail2 = (var19 != 0);
                 }
                 if (decompiledSharedTail2) {
-                  var10_ref_String = MatchingFieldValidator.a(tg.field_b, new String[]{Integer.toString(cb.field_f)}, (byte) -119);
+                  var10_ref_String = MatchingFieldValidator.substituteIndexedPlaceholders(tg.field_b, new String[]{Integer.toString(cb.field_f)}, (byte) -119);
                 }
                 uj.field_j.field_db = uj.field_j.field_db + "<br>" + var10_ref_String;
                 if ((16 & DelegatingCanvas.field_c) == 0 &&
@@ -868,7 +868,7 @@ final class pc extends ci {
                       decompiledSharedTail1 = (var19 != 0);
                     }
                     if (decompiledSharedTail1) {
-                      field_Mb = MatchingFieldValidator.a(ArchiveNetworkClient.field_j, new String[]{sg.field_b}, (byte) -119);
+                      field_Mb = MatchingFieldValidator.substituteIndexedPlaceholders(ArchiveNetworkClient.field_j, new String[]{sg.field_b}, (byte) -119);
                     }
                   }
                   decompiledFrameRemainder0 = (var19 != 0);
@@ -918,12 +918,12 @@ final class pc extends ci {
                     decompiledSharedTail0 = (var19 != 0);
                   }
                   if (decompiledSharedTail0) {
-                    var14 = MatchingFieldValidator.a(qb.field_d, new String[]{(String) (var11)}, (byte) -88);
+                    var14 = MatchingFieldValidator.substituteIndexedPlaceholders(qb.field_d, new String[]{(String) (var11)}, (byte) -88);
                   }
                 } else {
                   var13_ref = DebouncedFieldValidator.field_c;
                   if (var12 == 0) {
-                    var14 = MatchingFieldValidator.a(ld.field_j, new String[]{(String) (var11)}, (byte) -66);
+                    var14 = MatchingFieldValidator.substituteIndexedPlaceholders(ld.field_j, new String[]{(String) (var11)}, (byte) -66);
                     if (var19 != 0) {
                       var14 = field_Qb + (String) (var11);
                     }
@@ -935,16 +935,16 @@ final class pc extends ci {
               }
               if (var19 != 0) {
                 var9_ref_String = pd.field_Rb.field_Gb;
-                sc.field_f.field_db = MatchingFieldValidator.a(InteractiveWidget.field_D, new String[]{var9_ref_String}, (byte) -88).toUpperCase();
+                sc.field_f.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(InteractiveWidget.field_D, new String[]{var9_ref_String}, (byte) -88).toUpperCase();
                 tn.field_j.a(0, BirthDateValidator.field_k.field_M, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
-                tn.field_j.field_db = MatchingFieldValidator.a(DraggableWidgetContainer.field_R, new String[]{var9_ref_String}, (byte) -93);
+                tn.field_j.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(DraggableWidgetContainer.field_R, new String[]{var9_ref_String}, (byte) -93);
                 var8 = tn.field_j;
               }
             } else {
               var9_ref_String = pd.field_Rb.field_Gb;
-              sc.field_f.field_db = MatchingFieldValidator.a(InteractiveWidget.field_D, new String[]{var9_ref_String}, (byte) -88).toUpperCase();
+              sc.field_f.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(InteractiveWidget.field_D, new String[]{var9_ref_String}, (byte) -88).toUpperCase();
               tn.field_j.a(0, BirthDateValidator.field_k.field_M, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
-              tn.field_j.field_db = MatchingFieldValidator.a(DraggableWidgetContainer.field_R, new String[]{var9_ref_String}, (byte) -93);
+              tn.field_j.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(DraggableWidgetContainer.field_R, new String[]{var9_ref_String}, (byte) -93);
               var8 = tn.field_j;
             }
             if (BoundedRandomAccessFile.field_e != 0L) {
@@ -953,9 +953,9 @@ final class pc extends ci {
               if (var9 < 1) {
                 var9 = 1;
               }
-              var8.field_db = MatchingFieldValidator.a(pa.field_n, new String[]{Integer.toString(var9)}, (byte) -119);
+              var8.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(pa.field_n, new String[]{Integer.toString(var9)}, (byte) -119);
             }
-            ec.field_j.field_db = MatchingFieldValidator.a(SecondaryNodeHashTable.field_a, new String[]{Integer.toString(pd.field_Rb.field_Xb), Integer.toString(pd.field_Rb.field_hc)}, (byte) -44);
+            ec.field_j.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(SecondaryNodeHashTable.field_a, new String[]{Integer.toString(pd.field_Rb.field_Xb), Integer.toString(pd.field_Rb.field_hc)}, (byte) -44);
           }
           stackIn_184_0 = ModalDialogHost.field_T;
           stackIn_185_1 = (param0) && (!param3) && (!jh.field_a);

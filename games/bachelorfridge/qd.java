@@ -76,7 +76,7 @@ final class qd extends pv {
         return (int)((double)(this.field_g - 18) * this.field_j) + this.field_o;
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean openHttpUrlOnWindows(String param0, int param1) {
         int var3 = 0;
         String var2 = null;
         Exception var2_ref = null;

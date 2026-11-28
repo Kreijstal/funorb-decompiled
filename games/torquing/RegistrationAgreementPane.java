@@ -26,7 +26,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           this.field_C = param0;
           this.field_E = new InteractiveWidget(vd.field_d, (WidgetEventListener) null);
           this.field_E.renderer = (WidgetRenderer) ((Object) new rf());
-          var7 = ff.a(new String[]{this.getAgreementLinkOpeningTag(-29996), this.getAgreementLinkClosingTag(119)}, 0, DelegatingCanvas.field_d);
+          var7 = ff.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(-29996), this.getAgreementLinkClosingTag(119)}, 0, DelegatingCanvas.field_d);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(TranslucentSpriteLayer.field_e, 0, 0, 0, 0, 16777215, -1, 3, 0, TranslucentSpriteLayer.field_e.field_x, -1, 2147483647, true);
           this.field_D = new RichTextWidget(var7, var4);

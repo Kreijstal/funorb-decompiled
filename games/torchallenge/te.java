@@ -53,7 +53,7 @@ final class te {
             }
             if (var3_int != 0) {
               if (ga.field_y) {
-                param2 = ni.a(new String[]{param2}, 0, GameApplet.field_a);
+                param2 = ni.substituteIndexedPlaceholders(new String[]{param2}, 0, GameApplet.field_a);
               }
               if (ae.field_C) {
                 param2 = re.field_z;

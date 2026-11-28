@@ -95,7 +95,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         aq dupTemp$1 = new aq(10000536);
         this.field_I.field_i = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_M.field_i = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = AgeValidator.a(new String[]{this.getLinkOpenMarkup((byte) -102), this.getLinkCloseMarkup(true)}, el.field_h, 3);
+        String var2 = AgeValidator.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup((byte) -102), this.getLinkCloseMarkup(true)}, el.field_h, 3);
         int var3 = 20;
         var3 = var3 + this.addLabeledField(var3, 170, vm.field_h, this.field_A, 25406);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(170, 20, var3, 0, sh.field_m, "", this.field_K) + 5);

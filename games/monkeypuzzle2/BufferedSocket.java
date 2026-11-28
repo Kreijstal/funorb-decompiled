@@ -77,7 +77,7 @@ final class BufferedSocket implements Runnable {
         int var2 = 122 / ((-61 - param0) / 56);
     }
 
-    final static String a(Throwable param0, byte param1) throws IOException {
+    final static String formatCompactExceptionTrace(Throwable param0, byte param1) throws IOException {
         String var2;
         PrintWriter var4;
         String var5;

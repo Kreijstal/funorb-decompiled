@@ -2256,13 +2256,13 @@ public final class fleas extends NetworkGameClient {
             stackIn_42_1 = ~var3;
             if (var24 == 0) {
               if ((stackIn_42_0 == stackIn_42_1 ||
-                ii.a(1, (char) var3)) &&
+                ii.isAsciiLetterOrDigit(1, (char) var3)) &&
                 AwtRasterBuffer.field_a.length() < 16) {
                 discarded$0 = AwtRasterBuffer.field_a.append((char) var3);
               }
               if (ji.field_a == 85 &&
                 AwtRasterBuffer.field_a.length() > 0) {
-                ArchiveSourceManager.a(-1 + AwtRasterBuffer.field_a.length(), AwtRasterBuffer.field_a, ' ', -120);
+                ArchiveSourceManager.resizeBuilderWithPadding(-1 + AwtRasterBuffer.field_a.length(), AwtRasterBuffer.field_a, ' ', -120);
               }
               if (ji.field_a == 84) {
               }

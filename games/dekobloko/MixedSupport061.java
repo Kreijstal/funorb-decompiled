@@ -34,7 +34,7 @@ final class MixedSupport061 {
         }
     }
 
-    final void performAction0729(int integerArgument1, java.applet.Applet appletArgument2) {
+    final void rememberLoginMethod(int integerArgument1, java.applet.Applet appletArgument2) {
         try {
           if (integerArgument1 >= -40) {
             booleanState0078 = true;

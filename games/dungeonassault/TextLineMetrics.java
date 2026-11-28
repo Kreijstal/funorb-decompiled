@@ -46,7 +46,7 @@ final class TextLineMetrics {
         return 0;
     }
 
-    final static String a(char param0, String param1, int param2, String param3) {
+    final static String replaceCharacter(char param0, String param1, int param2, String param3) {
         StringBuilder discarded$2 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;

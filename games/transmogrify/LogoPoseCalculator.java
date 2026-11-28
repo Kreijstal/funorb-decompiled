@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class l {
+final class LogoPoseCalculator {
     static PlatformTaskDispatcher field_b;
     static StandardContentDialog field_d;
     static String field_c;
     static ResourceArchive field_a;
 
-    final static void a(int param0, int param1) {
+    final static void computeLogoPartPose(int param0, int param1) {
         int var2;
         int var3;
         int var4;
@@ -26,7 +26,7 @@ final class l {
         int var5Lifetime4;
         var6 = Transmogrify.field_A ? 1 : 0;
         if (param1 > -72) {
-          l.clearStaticReferences((byte) 92);
+          LogoPoseCalculator.clearStaticReferences((byte) 92);
           var2 = 0;
           var3 = MusicPatch.field_l;
           regionExit1: {
@@ -117,7 +117,7 @@ final class l {
             var5 = 1;
             var4 = 1;
           }
-          GzipDecompressor.field_a = rc.a(var2 * var4, -110, var2 * var5);
+          GzipDecompressor.field_a = rc.buildRotationTransform(var2 * var4, -110, var2 * var5);
           return;
         }
         var2Lifetime1 = 0;
@@ -168,7 +168,7 @@ final class l {
             var5Lifetime1 = 1;
             var4Lifetime1 = 1;
           }
-          GzipDecompressor.field_a = rc.a(var2Lifetime1 * var4Lifetime1, -110, var2Lifetime1 * var5Lifetime1);
+          GzipDecompressor.field_a = rc.buildRotationTransform(var2Lifetime1 * var4Lifetime1, -110, var2Lifetime1 * var5Lifetime1);
           return;
         }
         if (var3Lifetime1 < 105) {
@@ -221,7 +221,7 @@ final class l {
             var5Lifetime2 = 1;
             var4Lifetime2 = 1;
           }
-          GzipDecompressor.field_a = rc.a(var2Lifetime1 * var4Lifetime2, -110, var2Lifetime1 * var5Lifetime2);
+          GzipDecompressor.field_a = rc.buildRotationTransform(var2Lifetime1 * var4Lifetime2, -110, var2Lifetime1 * var5Lifetime2);
           return;
         }
         if (var3Lifetime1 >= 120) {
@@ -269,7 +269,7 @@ final class l {
             var5Lifetime3 = 1;
             var4Lifetime3 = 1;
           }
-          GzipDecompressor.field_a = rc.a(var2Lifetime1 * var4Lifetime3, -110, var2Lifetime1 * var5Lifetime3);
+          GzipDecompressor.field_a = rc.buildRotationTransform(var2Lifetime1 * var4Lifetime3, -110, var2Lifetime1 * var5Lifetime3);
           return;
         }
         var3Lifetime1 = -var3Lifetime1 + 120;
@@ -318,7 +318,7 @@ final class l {
           var5Lifetime4 = 1;
           var4Lifetime4 = 1;
         }
-        GzipDecompressor.field_a = rc.a(var2Lifetime2 * var4Lifetime4, -110, var2Lifetime2 * var5Lifetime4);
+        GzipDecompressor.field_a = rc.buildRotationTransform(var2Lifetime2 * var4Lifetime4, -110, var2Lifetime2 * var5Lifetime4);
         return;
     }
 
@@ -343,7 +343,7 @@ final class l {
           field_c = null;
           return;
         }
-        l.queueGameLoadRequest((byte) -80, 25);
+        LogoPoseCalculator.queueGameLoadRequest((byte) -80, 25);
         field_c = null;
     }
 

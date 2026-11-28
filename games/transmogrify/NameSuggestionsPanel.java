@@ -54,7 +54,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        ek var4 = null;
+        TextLinkRenderer var4 = null;
         int var6 = 0;
         java.net.URL var7 = null;
         var6 = Transmogrify.field_A ? 1 : 0;
@@ -67,7 +67,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             for (var4_int = 0; var4_int < var3_int; var4_int++) {
               this.field_y[var4_int] = DebouncedFieldValidator.a((CharSequence) ((Object) param0[var4_int]), true).replace(' ', ' ');
             }
-            var4 = new ek(MenuTheme.field_h, 0, 1);
+            var4 = new TextLinkRenderer(MenuTheme.field_h, 0, 1);
             this.field_C = new InteractiveWidget[var3_int + 1];
             if (param1 != 17036) {
               var7 = (java.net.URL) null;
@@ -219,12 +219,12 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             var4 = var3;
             var4 = var3;
           }
-          if (mg.field_e != null &&
-            !mg.field_e.equals(param0.getParameter("session"))) {
-            var4 = mg.field_e;
+          if (TintedButtonSprites.field_e != null &&
+            !TintedButtonSprites.field_e.equals(param0.getParameter("session"))) {
+            var4 = TintedButtonSprites.field_e;
           }
           var5 = 46 % ((param1 + 42) / 44);
-          stackIn_8_0 = fd.a(-1, (String) (var4), 130, param2, (String) (var3));
+          stackIn_8_0 = fd.rewriteAppletUrlContext(-1, (String) (var4), 130, param2, (String) (var3));
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

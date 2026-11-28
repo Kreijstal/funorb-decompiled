@@ -30,7 +30,7 @@ final class ef {
           if (param1 != 0) {
             field_e = 96;
           }
-          stackIn_3_0 = vl.a(param0.length, param0, 0, -96);
+          stackIn_3_0 = vl.joinTextRange(param0.length, param0, 0, -96);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -20,7 +20,7 @@ final class v {
         field_j = null;
         if (param0 != 2) {
           String var2 = (String) null;
-          v.a(-74, 'ￋ', (String) null, (String) null);
+          v.replaceCharacter(-74, 'ￋ', (String) null, (String) null);
         }
     }
 
@@ -106,7 +106,7 @@ final class v {
         }
     }
 
-    final static String a(int param0, char param1, String param2, String param3) {
+    final static String replaceCharacter(int param0, char param1, String param2, String param3) {
         StringBuilder discarded$2 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;

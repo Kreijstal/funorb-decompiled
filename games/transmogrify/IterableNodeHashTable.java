@@ -113,13 +113,13 @@ final class IterableNodeHashTable implements Iterable {
         Throwable decompiledCaughtException = null;
         Object var2 = null;
         var1 = 102 / ((param0 - 31) / 59);
-        var2 = hi.field_e;
+        var2 = ClientConnectionState.field_e;
         synchronized (var2) {
           DelayedGamePacket.field_k = MatchingFieldValidator.field_k;
           BufferedSocket.field_l = BufferedSocket.field_l + 1;
           PacketBuffer.field_j = AccountNameValidationResult.field_g;
-          bk.field_a = AccountServiceResult.field_i;
-          tl.field_a = AccountNameAvailabilityValidator.field_j;
+          SecondaryLinkDeque.field_a = AccountServiceResult.field_i;
+          IntrusiveDequeIterator.field_a = AccountNameAvailabilityValidator.field_j;
           AccountNameAvailabilityValidator.field_j = false;
           tg.field_d = WordDictionary.field_b;
           TextLineMetrics.field_b = NameSuggestionsPanel.field_w;

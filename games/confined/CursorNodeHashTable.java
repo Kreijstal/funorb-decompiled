@@ -139,10 +139,10 @@ final class CursorNodeHashTable {
         return this.next(110);
     }
 
-    final static int a(int param0, int param1) {
+    final static int sampleFixedPointSine(int param0, int param1) {
         param1 = param1 & 8191;
         if (param0 != 21872) {
-          CursorNodeHashTable.a(-94, 118);
+          CursorNodeHashTable.sampleFixedPointSine(-94, 118);
           if (param1 >= 4096) {
             return param1 >= 6144 ? -vj.field_e[8192 - param1] : -vj.field_e[-4096 + param1];
           }

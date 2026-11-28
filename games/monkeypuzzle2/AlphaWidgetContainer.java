@@ -19,7 +19,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param1 = am.a('_', param1, "", -23026);
+          param1 = am.replaceCharacter('_', param1, "", -23026);
           var3 = ki.a((byte) 53, param0);
           var4 = 70 % ((8 - param2) / 53);
           stackIn_5_0 = (-1 != param1.indexOf(param0)) || (param1.indexOf(var3) != -1);

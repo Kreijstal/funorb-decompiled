@@ -76,14 +76,14 @@ final class EmailFormatValidator extends TextFieldValidator {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          stackIn_3_0 = (tl.a(param1, 2993) != null) ? 0 : 1;
+          stackIn_3_0 = (IntrusiveDequeIterator.a(param1, 2993) != null) ? 0 : 1;
           var3_int = stackIn_3_0;
           if (param0 != 95) {
             stackIn_5_0 = (rc) null;
             return stackIn_5_0;
           }
           if (var3_int != 0) {
-            stackIn_10_0 = hi.field_b;
+            stackIn_10_0 = ClientConnectionState.field_b;
             return stackIn_10_0;
           }
           stackIn_8_0 = SocketConnector.field_d;

@@ -541,7 +541,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         int var9Lifetime1;
         var10 = Main.field_T;
         try {
-          var7_int = qa.a(param2, 8);
+          var7_int = qa.alignLengthToEightBytes(param2, 8);
           if (null == bl.field_a) {
             bl.field_a = new java.security.SecureRandom();
           }

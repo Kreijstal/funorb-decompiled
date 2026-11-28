@@ -91,7 +91,7 @@ final class ef {
         return true;
     }
 
-    final static String a(int param0, int param1, CharSequence[] param2, int param3) {
+    final static String joinTextRange(int param0, int param1, CharSequence[] param2, int param3) {
         int var6_int = 0;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;

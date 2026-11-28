@@ -36,7 +36,7 @@ final class StripedProgressWidget extends UiWidget {
         this.field_G = new Sprite(this.height >> 1, this.height);
     }
 
-    final static String a(String param0, char param1, String param2, int param3) {
+    final static String replaceCharacter(String param0, char param1, String param2, int param3) {
         StringBuilder discarded$2 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
@@ -180,7 +180,7 @@ final class StripedProgressWidget extends UiWidget {
           }
           if (param1 != -8190) {
             var4 = (String) null;
-            StripedProgressWidget.a((String) null, 'ￕ', (String) null, 48);
+            StripedProgressWidget.replaceCharacter((String) null, 'ￕ', (String) null, 48);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

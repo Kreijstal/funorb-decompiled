@@ -53,7 +53,7 @@ final class un extends UiPanel {
               if (oc.a((char) var2, (byte) -109)) {
                 discarded$16 = this.field_Kb.append((char) var2);
               } else {
-                if (ArchiveProvider.a(false, (char) var2)) {
+                if (ArchiveProvider.isAsciiDigit(false, (char) var2)) {
                   discarded$17 = this.field_Kb.append((char) var2);
                 }
               }
@@ -92,7 +92,7 @@ final class un extends UiPanel {
               }
               return true;
             }
-            if (ArchiveProvider.a(false, (char) var2)) {
+            if (ArchiveProvider.isAsciiDigit(false, (char) var2)) {
               discarded$21 = this.field_Kb.append((char) var2);
               if (param0 != 1) {
                 discarded$22 = this.l(-66);
@@ -140,7 +140,7 @@ final class un extends UiPanel {
           return true;
         }
         if (this.field_Kb.length() > 0) {
-          w.a(true, ' ', -1 + this.field_Kb.length(), this.field_Kb);
+          w.resizeBuilderWithPadding(true, ' ', -1 + this.field_Kb.length(), this.field_Kb);
         }
         if (12 <= this.field_Kb.length()) {
           if (param0 == 1) {
@@ -194,7 +194,7 @@ final class un extends UiPanel {
             }
             return true;
           }
-          if (ArchiveProvider.a(false, (char) var2Lifetime1)) {
+          if (ArchiveProvider.isAsciiDigit(false, (char) var2Lifetime1)) {
             discarded$12 = this.field_Kb.append((char) var2Lifetime1);
             if (param0 != 1) {
               discarded$13 = this.l(-66);
@@ -245,7 +245,7 @@ final class un extends UiPanel {
           if (oc.a((char) var2Lifetime1, (byte) -109)) {
             discarded$6 = this.field_Kb.append((char) var2Lifetime1);
           } else {
-            if (ArchiveProvider.a(false, (char) var2Lifetime1)) {
+            if (ArchiveProvider.isAsciiDigit(false, (char) var2Lifetime1)) {
               discarded$7 = this.field_Kb.append((char) var2Lifetime1);
             }
           }
@@ -283,7 +283,7 @@ final class un extends UiPanel {
           }
           return true;
         }
-        if (ArchiveProvider.a(false, (char) var2Lifetime1)) {
+        if (ArchiveProvider.isAsciiDigit(false, (char) var2Lifetime1)) {
           discarded$2 = this.field_Kb.append((char) var2Lifetime1);
           if (param0 != 1) {
             discarded$3 = this.l(-66);
@@ -387,7 +387,7 @@ final class un extends UiPanel {
           }
           if (DebouncedFieldValidator.field_f == 85 &&
             this.field_Kb.length() > 0) {
-            w.a(true, ' ', this.field_Kb.length() - 1, this.field_Kb);
+            w.resizeBuilderWithPadding(true, ' ', this.field_Kb.length() - 1, this.field_Kb);
           }
           if (gi.a((CharSequence) ((Object) this.field_Kb), TextureOperator.field_r, (byte) 31)) {
             discarded$0 = this.field_Kb.append(TextureOperator.field_r);

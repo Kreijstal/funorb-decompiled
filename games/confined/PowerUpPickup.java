@@ -339,7 +339,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                   param1.field_Sb = true;
                   kc.a(mg.field_c, (TunnelEntity) (this), 119, param1.field_sb);
                   if (param1.field_sb) {
-                    pk.a((byte) 16, b.a(new String[]{r.field_b}, NetworkArchiveRequest.field_D, 1177));
+                    pk.a((byte) 16, b.substituteIndexedPlaceholders(new String[]{r.field_b}, NetworkArchiveRequest.field_D, 1177));
                     param1.field_sb = false;
                     this.d(10797);
                   } else {
@@ -352,7 +352,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                     param1.field_cb = true;
                     kc.a(AcceleratingProjectile.field_Z, (TunnelEntity) (this), 119, param1.field_nb);
                     if (param1.field_nb) {
-                      pk.a((byte) 105, b.a(new String[]{ek.field_k}, MouseWheelInput.field_b, 1177));
+                      pk.a((byte) 105, b.substituteIndexedPlaceholders(new String[]{ek.field_k}, MouseWheelInput.field_b, 1177));
                       param1.field_nb = false;
                       this.d(10797);
                     } else {
@@ -367,7 +367,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                       param1.field_eb = true;
                       kc.a(fa.field_T, (TunnelEntity) (this), 121, param1.field_Ob);
                       if (param1.field_Ob) {
-                        pk.a((byte) 87, b.a(new String[]{kc.field_r}, IndexedSpriteState.field_b, 1177));
+                        pk.a((byte) 87, b.substituteIndexedPlaceholders(new String[]{kc.field_r}, IndexedSpriteState.field_b, 1177));
                         param1.field_Ob = false;
                       }
                       this.d(10797);
@@ -398,15 +398,15 @@ final class PowerUpPickup extends MovingTunnelEntity {
                                   }
                                   param1.field_ub = param1.field_ub + var4;
                                   if (1 != var4) {
-                                    stackIn_76_0 = b.a(new String[]{Integer.toString(var4)}, AcceleratingProjectile.field_R, 1177);
+                                    stackIn_76_0 = b.substituteIndexedPlaceholders(new String[]{Integer.toString(var4)}, AcceleratingProjectile.field_R, 1177);
                                   } else {
                                     stackIn_76_0 = ek.field_e;
                                   }
                                   kc.a(stackIn_76_0, (TunnelEntity) (this), 126, false);
                                 } else {
                                   param1.field_ub = 4;
-                                  kc.a(b.a(new String[]{"4"}, AcceleratingProjectile.field_R, 1177), (TunnelEntity) (this), 120, true);
-                                  pk.a((byte) 68, b.a(new String[]{ic.field_d}, dc.field_M, 1177));
+                                  kc.a(b.substituteIndexedPlaceholders(new String[]{"4"}, AcceleratingProjectile.field_R, 1177), (TunnelEntity) (this), 120, true);
+                                  pk.a((byte) 68, b.substituteIndexedPlaceholders(new String[]{ic.field_d}, dc.field_M, 1177));
                                 }
                                 this.d(10797);
                               }
@@ -420,15 +420,15 @@ final class PowerUpPickup extends MovingTunnelEntity {
                                     }
                                     param1.field_tb = param1.field_tb + var4;
                                     if (var4 != 1) {
-                                      stackIn_89_0 = b.a(new String[]{Integer.toString(var4)}, HomingProjectile.field_X, 1177);
+                                      stackIn_89_0 = b.substituteIndexedPlaceholders(new String[]{Integer.toString(var4)}, HomingProjectile.field_X, 1177);
                                     } else {
                                       stackIn_89_0 = md.field_b;
                                     }
                                     kc.a(stackIn_89_0, (TunnelEntity) (this), 127, false);
                                   } else {
                                     param1.field_tb = 4;
-                                    kc.a(b.a(new String[]{"4"}, HomingProjectile.field_X, 1177), (TunnelEntity) (this), 116, true);
-                                    pk.a((byte) 48, b.a(new String[]{DropTargetWidgetContainer.field_L}, SecondaryNodeDequeIterator.field_e, 1177));
+                                    kc.a(b.substituteIndexedPlaceholders(new String[]{"4"}, HomingProjectile.field_X, 1177), (TunnelEntity) (this), 116, true);
+                                    pk.a((byte) 48, b.substituteIndexedPlaceholders(new String[]{DropTargetWidgetContainer.field_L}, SecondaryNodeDequeIterator.field_e, 1177));
                                   }
                                   this.d(10797);
                                 } else {
@@ -498,7 +498,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                                             this.field_A.field_J.field_e = 3 + this.field_A.field_J.field_o;
                                             this.field_A.field_J.field_m = this.field_A.field_J.field_o + 3;
                                             if (this.field_A.field_J.field_m <= 24) {
-                                              hc.field_u = b.a(new String[]{Integer.toString(this.field_A.field_J.field_m)}, ModalDialog.field_X, 1177);
+                                              hc.field_u = b.substituteIndexedPlaceholders(new String[]{Integer.toString(this.field_A.field_J.field_m)}, ModalDialog.field_X, 1177);
                                               KeyboardInput.field_f = 0;
                                             }
                                           } else {
@@ -526,7 +526,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                                       } else {
                                         param1.field_ab = 1;
                                         kc.a(AcceleratingProjectile.field_W, (TunnelEntity) (this), 121, true);
-                                        pk.a((byte) 126, b.a(new String[]{cf.field_db}, SectorCacheStore.field_b, 1177));
+                                        pk.a((byte) 126, b.substituteIndexedPlaceholders(new String[]{cf.field_db}, SectorCacheStore.field_b, 1177));
                                       }
                                       this.d(10797);
                                     }
@@ -537,8 +537,8 @@ final class PowerUpPickup extends MovingTunnelEntity {
                                   } else {
                                     if (param1.field_zb < 0) {
                                       param1.field_zb = 4;
-                                      kc.a(b.a(new String[]{"4"}, kn.field_b, 1177), (TunnelEntity) (this), 119, true);
-                                      pk.a((byte) 76, b.a(new String[]{HighscoresRequest.field_x}, jh.field_U, 1177));
+                                      kc.a(b.substituteIndexedPlaceholders(new String[]{"4"}, kn.field_b, 1177), (TunnelEntity) (this), 119, true);
+                                      pk.a((byte) 76, b.substituteIndexedPlaceholders(new String[]{HighscoresRequest.field_x}, jh.field_U, 1177));
                                     } else {
                                       var4 = 10 - param1.field_zb;
                                       if (var4 > 4) {
@@ -548,7 +548,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                                       if (var4 == 1) {
                                         stackIn_99_0 = ValidatedTextField.field_ab;
                                       } else {
-                                        stackIn_99_0 = b.a(new String[]{Integer.toString(var4)}, kn.field_b, 1177);
+                                        stackIn_99_0 = b.substituteIndexedPlaceholders(new String[]{Integer.toString(var4)}, kn.field_b, 1177);
                                       }
                                       kc.a(stackIn_99_0, (TunnelEntity) (this), 120, false);
                                     }
@@ -572,7 +572,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                         param1.field_rb = true;
                         kc.a(ViewportSizingController.field_b, (TunnelEntity) (this), 126, param1.field_hb);
                         if (param1.field_hb) {
-                          pk.a((byte) 62, b.a(new String[]{AwtRasterBuffer.field_g}, TunnelCamera.field_K, 1177));
+                          pk.a((byte) 62, b.substituteIndexedPlaceholders(new String[]{AwtRasterBuffer.field_g}, TunnelCamera.field_K, 1177));
                           param1.field_hb = false;
                           this.d(10797);
                         } else {

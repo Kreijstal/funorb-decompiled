@@ -75,7 +75,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == -123) {
-            stackIn_4_0 = EditableTextField.a(param0, 0, param0.length, 0);
+            stackIn_4_0 = EditableTextField.joinTextRange(param0, 0, param0.length, 0);
             return stackIn_4_0;
           }
           stackIn_2_0 = (String) null;

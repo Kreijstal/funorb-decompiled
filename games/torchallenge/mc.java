@@ -40,7 +40,7 @@ final class mc implements WidgetRenderer {
             if (var1 == 1) {
               jh.field_a = cl.field_A;
             } else {
-              jh.field_a = ni.a(new String[]{Integer.toString(var1)}, 0, gh.field_r);
+              jh.field_a = ni.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, 0, gh.field_r);
             }
             jh.field_a = qa.a(119, new CharSequence[]{(CharSequence) ((Object) jh.field_a), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) NanoFrameTimer.field_j)});
           }
@@ -77,7 +77,7 @@ final class mc implements WidgetRenderer {
             !e.field_i.equals(param2.getParameter("session"))) {
             var4 = e.field_i;
           }
-          stackIn_11_0 = BufferedCacheFile.a((String) (var4), -1, (String) (var3), -1, param0);
+          stackIn_11_0 = BufferedCacheFile.rewriteAppletUrlContext((String) (var4), -1, (String) (var3), -1, param0);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -137,7 +137,7 @@ final class AccountServiceResult {
         var4 = TorChallenge.field_F ? 1 : 0;
         try {
           if (param0 != -13730) {
-            AccountServiceResult.a((byte) -19);
+            AccountServiceResult.recordMaximumHeapMegabytes((byte) -19);
           }
           var5 = GrowableIntArray.field_i;
           var1 = var5;
@@ -231,7 +231,7 @@ final class AccountServiceResult {
           var5Lifetime1 = sf.field_b[11] >> 8;
           var6Lifetime1 = IndexedSpriteState.field_c << 4;
           var7Lifetime1 = 0;
-          var8Lifetime1 = ai.a(true, var6Lifetime1) >> 8;
+          var8Lifetime1 = ai.sampleFixedPointSine(true, var6Lifetime1) >> 8;
           var9Lifetime1 = lc.b(param0 ^ -73, var6Lifetime1) >> 8;
           if (-1 != ConfirmedEmailAvailabilityValidator.field_u &&
             ph.field_d != -1) {
@@ -274,7 +274,7 @@ final class AccountServiceResult {
         }
     }
 
-    final static void a(byte param0) {
+    final static void recordMaximumHeapMegabytes(byte param0) {
         try {
           Throwable decompiledCaughtException = null;
           java.lang.reflect.Method var1 = null;

@@ -155,7 +155,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
     }
 
-    final static Class a(byte param0, String param1) throws ClassNotFoundException {
+    final static Class resolveTypeDescriptor(byte param0, String param1) throws ClassNotFoundException {
         RuntimeException var2 = null;
         Class stackIn_2_0 = null;
         Class stackIn_6_0 = null;
@@ -262,7 +262,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.field_O = param0;
           this.field_Q = new InteractiveWidget(gi.field_fb, (WidgetEventListener) null);
           this.field_Q.field_n = (WidgetRenderer) ((Object) new je());
-          var7 = b.a(new String[]{this.getAgreementLinkOpeningTag(-99), this.getAgreementLinkClosingTag(99)}, ArchiveSourceManager.field_g, 1177);
+          var7 = b.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(-99), this.getAgreementLinkClosingTag(99)}, ArchiveSourceManager.field_g, 1177);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(gm.field_cb, 0, 0, 0, 0, 16777215, -1, 3, 0, gm.field_cb.field_C, -1, 2147483647, true);
           this.field_R = new RichTextWidget(var7, var4);

@@ -60,7 +60,7 @@ final class pb {
           }
         }
         if (!param1) {
-          vd.field_e = ha.a(var8, 80, 0);
+          vd.field_e = ha.readHuffmanCompressedText(var8, 80, 0);
           RichTextLayout.field_o = null;
           return new fb(param1);
         }

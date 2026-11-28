@@ -496,7 +496,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 <= -61) {
-            stackIn_4_0 = la.a(125, 0, param0.length, param0);
+            stackIn_4_0 = la.joinTextRange(125, 0, param0.length, param0);
             return stackIn_4_0;
           }
           stackIn_2_0 = (String) null;

@@ -1,22 +1,22 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hg {
+final class LoginFieldValue {
     private String field_e;
     static wk field_b;
     static ResourceArchive field_a;
     static String field_d;
     private boolean field_c;
 
-    final static void c(int param0) {
+    final static void showAccountRegistrationForm(int param0) {
         LeaderboardPlayerEntry.field_f = new AccountRegistrationPanel();
-        l.field_d.replaceContent(96, LeaderboardPlayerEntry.field_f);
+        LogoPoseCalculator.field_d.replaceContent(96, LeaderboardPlayerEntry.field_f);
         if (param0 != 0) {
-          hg.b(3);
+          LoginFieldValue.b(3);
         }
     }
 
-    hg(String param0) {
+    LoginFieldValue(String param0) {
         this(param0, false);
     }
 
@@ -34,15 +34,15 @@ final class hg {
         return NamedSpriteLoader.field_b;
     }
 
-    final String a(boolean param0) {
+    final String getText(boolean param0) {
         if (param0) {
-          hg.a(60);
+          LoginFieldValue.advanceTileAnimations(60);
           return this.field_e;
         }
         return this.field_e;
     }
 
-    final static void a(int param0) {
+    final static void advanceTileAnimations(int param0) {
         RuntimeException var1 = null;
         int var2 = 0;
         LetterTile var3 = null;
@@ -66,7 +66,7 @@ final class hg {
         }
     }
 
-    hg(String param0, boolean param1) {
+    LoginFieldValue(String param0, boolean param1) {
         RuntimeException var3 = null;
         boolean stackIn_6_1 = false;
         RuntimeException stackIn_11_0 = null;
@@ -99,7 +99,7 @@ final class hg {
         }
     }
 
-    final boolean a(byte param0) {
+    final boolean shouldSendInLogin(byte param0) {
         if (param0 != -121) {
           return true;
         }

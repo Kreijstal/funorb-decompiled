@@ -38,7 +38,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     public final synchronized void mouseExited(java.awt.event.MouseEvent param0) {
         try {
-          if (hi.field_e != null) {
+          if (ClientConnectionState.field_e != null) {
             BufferedSocket.field_l = 0;
             AccountNameValidationResult.field_g = -1;
             AccountServiceResult.field_i = -1;
@@ -56,7 +56,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null == hi.field_e) {
+          if (null == ClientConnectionState.field_e) {
             return;
           }
           MatchingFieldValidator.field_k = 0;
@@ -83,7 +83,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null != hi.field_e) {
+          if (null != ClientConnectionState.field_e) {
             BufferedSocket.field_l = 0;
             NameSuggestionsPanel.field_w = param0.getX();
             ga.field_b = param0.getY();
@@ -125,7 +125,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     public final synchronized void mouseMoved(java.awt.event.MouseEvent param0) {
         try {
-          if (hi.field_e != null) {
+          if (ClientConnectionState.field_e != null) {
             BufferedSocket.field_l = 0;
             AccountNameValidationResult.field_g = param0.getX();
             AccountServiceResult.field_i = param0.getY();
@@ -138,7 +138,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     public final synchronized void mouseDragged(java.awt.event.MouseEvent param0) {
         try {
-          if (null != hi.field_e) {
+          if (null != ClientConnectionState.field_e) {
             BufferedSocket.field_l = 0;
             AccountNameValidationResult.field_g = param0.getX();
             AccountServiceResult.field_i = param0.getY();
@@ -156,7 +156,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null == hi.field_e) {
+          if (null == ClientConnectionState.field_e) {
             return;
           }
           BufferedSocket.field_l = 0;
@@ -186,7 +186,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null != hi.field_e) {
+          if (null != ClientConnectionState.field_e) {
             BufferedSocket.field_l = 0;
             MatchingFieldValidator.field_k = 0;
             AccountNameAvailabilityValidator.field_j = true;
@@ -234,8 +234,8 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (null == SoundPlaybackNode.submissionRack.tiles[11] &&
             PacketBuffer.field_j >= 34 &&
             PacketBuffer.field_j < 34 + AccountRegistrationPanel.field_K.field_n * 12 &&
-            bk.field_a >= 114 &&
-            AccountRegistrationPanel.field_K.field_m + 114 > bk.field_a) {
+            SecondaryLinkDeque.field_a >= 114 &&
+            AccountRegistrationPanel.field_K.field_m + 114 > SecondaryLinkDeque.field_a) {
             var1 = SoundPlaybackNode.submissionRack;
             var2 = (-34 + PacketBuffer.field_j) / AccountRegistrationPanel.field_K.field_n;
           } else {
@@ -243,16 +243,16 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             if (var2 >= 0 &&
               var2 < 12 &&
               wk.carryoverRack.tiles[var2] == null &&
-              bk.field_a >= 190 &&
-              bk.field_a < 190 + AccountRegistrationPanel.field_K.field_m) {
+              SecondaryLinkDeque.field_a >= 190 &&
+              SecondaryLinkDeque.field_a < 190 + AccountRegistrationPanel.field_K.field_m) {
               var1 = wk.carryoverRack;
             } else {
               var2 = (-161 + PacketBuffer.field_j) / AccountRegistrationPanel.field_K.field_n;
               if (var2 >= 0 &&
                 var2 < 8 &&
                 null == MusicPatch.newRack.tiles[var2] &&
-                bk.field_a >= 247 &&
-                AccountRegistrationPanel.field_K.field_m + 247 > bk.field_a) {
+                SecondaryLinkDeque.field_a >= 247 &&
+                AccountRegistrationPanel.field_K.field_m + 247 > SecondaryLinkDeque.field_a) {
                 var1 = MusicPatch.newRack;
               } else {
                 var2 = -1;

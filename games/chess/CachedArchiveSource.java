@@ -1034,7 +1034,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    final static String a(CharSequence[] param0, int param1, int param2, int param3) {
+    final static String joinTextRange(CharSequence[] param0, int param1, int param2, int param3) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         String stackIn_5_0 = null;

@@ -121,7 +121,7 @@ final class MidiPcmStream extends PcmStream {
         return null;
     }
 
-    final static Class a(byte param0, String param1) throws ClassNotFoundException {
+    final static Class resolveTypeDescriptor(byte param0, String param1) throws ClassNotFoundException {
         RuntimeException var2 = null;
         Class stackIn_3_0 = null;
         Class stackIn_7_0 = null;
@@ -993,7 +993,7 @@ final class MidiPcmStream extends PcmStream {
           try {
             var3 = "";
             if (param0 != null) {
-              var3 = ValidationStatusWidget.a(param0, (byte) 78);
+              var3 = ValidationStatusWidget.formatCompactExceptionTrace(param0, (byte) 78);
             }
             if (param2 != null) {
               if (param0 != null) {

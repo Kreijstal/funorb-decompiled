@@ -27,7 +27,7 @@ final class MenuTheme {
         int stackIn_25_0 = 0;
         int stackIn_28_0 = 0;
         int stackIn_31_0 = 0;
-        oe stackIn_39_0 = null;
+        MeshMaterial stackIn_39_0 = null;
         int stackIn_44_0 = 0;
         int stackIn_48_0 = 0;
         RuntimeException stackIn_53_0 = null;
@@ -44,7 +44,7 @@ final class MenuTheme {
         int var18 = 0;
         int var19 = 0;
         int var20 = 0;
-        oe var21 = null;
+        MeshMaterial var21 = null;
         int var22 = 0;
         int var23 = 0;
         int var24 = 0;
@@ -89,7 +89,7 @@ final class MenuTheme {
             var60 = var44.field_y;
             vj.a(DebouncedFieldValidator.field_c, var60, (byte) -69, 0, 0);
           } else {
-            qa.c(1702);
+            ActionButtonRenderer.packFaceBuckets(1702);
           }
           var54 = new int[param6.field_l];
           var49 = var54;
@@ -500,8 +500,8 @@ final class MenuTheme {
         int var7_int = 0;
         StatefulWidgetStyle var6 = null;
         StatefulWidgetStyle var7 = null;
-        pa discarded$0 = null;
-        ij discarded$1 = null;
+        DialRenderer discarded$0 = null;
+        SliderRenderer discarded$1 = null;
         StatefulWidgetStyle var8 = null;
         Sprite[] var9 = null;
         Sprite[] var10 = null;
@@ -551,11 +551,11 @@ final class MenuTheme {
           var6.field_b = 0;
           var7 = new StatefulWidgetStyle(var4, true);
           var7.field_b = 0;
-          var7.setAllStateBackgrounds(qa.a(68, 8947848), -114);
-          var7.createStateStyle((byte) -21, 1).setBackgroundSprites(qa.a(64, 11184810), (byte) 32).setTextColor(-81, 2236962);
-          this.field_b = (WidgetRenderer) ((Object) new wi(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
-          discarded$0 = new pa(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
-          discarded$1 = new ij(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
+          var7.setAllStateBackgrounds(ActionButtonRenderer.createCenterFillSpriteSet(68, 8947848), -114);
+          var7.createStateStyle((byte) -21, 1).setBackgroundSprites(ActionButtonRenderer.createCenterFillSpriteSet(64, 11184810), (byte) 32).setTextColor(-81, 2236962);
+          this.field_b = (WidgetRenderer) ((Object) new CheckboxRenderer(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
+          discarded$0 = new DialRenderer(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
+          discarded$1 = new SliderRenderer(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetStyle();
           var17.copyStyleTo((byte) -106, var8);
           var8.createStateStyle((byte) -21, 0).setBackgroundSprites(BufferedRandomAccessFile.createSolidNineSliceSprites(15658734, 116, 10066329, 7829367), (byte) 32).setTextColor(-62, 1118481).setTextShadowColor(-1, (byte) -102);
@@ -657,8 +657,8 @@ final class MenuTheme {
           var11 = 1;
           if (var9 > var8 ||
             param3.indexOf("<br>") != -1) {
-            if (oi.field_l == null) {
-              oi.field_l = new String[16];
+            if (PendingAchievementProgressRequest.field_l == null) {
+              PendingAchievementProgressRequest.field_l = new String[16];
             }
             if (var8 >= var9) {
               var12 = var8;
@@ -666,11 +666,11 @@ final class MenuTheme {
               var13 = var9 / var8;
               var12 = 2 * ((var9 % var8 + var13 - 1) / var13) + var8;
             }
-            var11Lifetime1 = this.field_m.wrapText(param3, new int[]{var12}, oi.field_l);
+            var11Lifetime1 = this.field_m.wrapText(param3, new int[]{var12}, PendingAchievementProgressRequest.field_l);
             var10 = var10 + (-1 + var11Lifetime1) * var7;
             var9 = 0;
             for (var13Lifetime2 = 0; var11Lifetime1 > var13Lifetime2; var13Lifetime2++) {
-              var14 = this.field_m.stringWidth(oi.field_l[var13Lifetime2]);
+              var14 = this.field_m.stringWidth(PendingAchievementProgressRequest.field_l[var13Lifetime2]);
               if (var9 < var14) {
                 var9 = var14;
               }

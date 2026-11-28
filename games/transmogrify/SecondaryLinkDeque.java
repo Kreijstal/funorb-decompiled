@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bk {
+final class SecondaryLinkDeque {
     static MenuSelectionInput field_c;
     private DualLinkNode field_b;
     private DualLinkNode field_e;
     static int field_d;
     static int field_a;
 
-    final DualLinkNode d(int param0) {
+    final DualLinkNode removeFirst(int param0) {
         DualLinkNode var2 = this.field_b.field_h;
         if (var2 == this.field_b) {
           return null;
@@ -22,8 +22,8 @@ final class bk {
         return var2;
     }
 
-    final static void c(int param0) {
-        he.b((byte) 115);
+    final static void openAccountPromptFromMenu(int param0) {
+        he.resetAccountDialogState((byte) 115);
         lb.field_d = true;
         AccountRegistrationPanel.field_I = true;
         ResourceArchive.field_f.closeAllDialogs(param0 ^ -12743);
@@ -33,11 +33,11 @@ final class bk {
         }
     }
 
-    final DualLinkNode b(byte param0) {
+    final DualLinkNode beginForward(byte param0) {
         DualLinkNode var2 = null;
         DualLinkNode var2Lifetime1;
         if (param0 <= 107) {
-          bk.clearStaticReferences(81);
+          SecondaryLinkDeque.clearStaticReferences(81);
           var2 = this.field_b.field_h;
           if (this.field_b != var2) {
             this.field_e = var2.field_h;
@@ -55,7 +55,7 @@ final class bk {
         return null;
     }
 
-    final int a(byte param0) {
+    final int countNodes(byte param0) {
         int var2 = 0;
         DualLinkNode var3 = null;
         int var4 = Transmogrify.field_A ? 1 : 0;
@@ -87,7 +87,7 @@ final class bk {
         field_c = null;
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode nextForward(int param0) {
         DualLinkNode var2 = null;
         DualLinkNode var2Lifetime1;
         if (param0 < 80) {
@@ -109,7 +109,7 @@ final class bk {
         return var2Lifetime1;
     }
 
-    final void a(byte param0, DualLinkNode param1) {
+    final void addLast(byte param0, DualLinkNode param1) {
         try {
           if (param1.field_g != null) {
             param1.unlinkSecondary((byte) -116);
@@ -126,7 +126,7 @@ final class bk {
         }
     }
 
-    public bk() {
+    public SecondaryLinkDeque() {
         this.field_b = new DualLinkNode();
         this.field_b.field_g = this.field_b;
         this.field_b.field_h = this.field_b;

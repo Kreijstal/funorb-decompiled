@@ -119,7 +119,7 @@ final class kf {
         return !FrameTimer.field_a.a(-121) ? true : false;
     }
 
-    final void a(java.applet.Applet param0, byte param1) {
+    final void rememberLoginMethod(java.applet.Applet param0, byte param1) {
         try {
           if (param1 != 117) {
             kf.clearStaticReferences((byte) -79);

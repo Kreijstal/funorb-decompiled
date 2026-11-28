@@ -1203,7 +1203,7 @@ final class ld {
           }
           if (var15 != -1 &&
             -1 != var16) {
-            cb.field_b.drawString(a.a(5044, ek.field_q, new String[]{Integer.toString(var15 + 1), Integer.toString(1 + var16)}), 285, var17Lifetime1 + 122 + 20, 0, -1);
+            cb.field_b.drawString(a.substituteIndexedPlaceholders(5044, ek.field_q, new String[]{Integer.toString(var15 + 1), Integer.toString(1 + var16)}), 285, var17Lifetime1 + 122 + 20, 0, -1);
           }
         }
     }

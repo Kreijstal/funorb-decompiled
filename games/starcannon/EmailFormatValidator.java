@@ -81,7 +81,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         super(param0);
     }
 
-    final static StringBuilder a(int param0, char param1, StringBuilder param2, int param3) {
+    final static StringBuilder resizeBuilderWithPadding(int param0, char param1, StringBuilder param2, int param3) {
         int var5 = 0;
         int var4_int = 0;
         RuntimeException var4 = null;

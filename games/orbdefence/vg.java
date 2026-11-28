@@ -23,7 +23,7 @@ final class vg extends IntrusiveNode {
         if (Character.isISOControl(param0)) {
           return false;
         }
-        if (nh.a(false, param0)) {
+        if (nh.isAsciiLetterOrDigit(false, param0)) {
           return true;
         }
         if (param1 != -22118) {

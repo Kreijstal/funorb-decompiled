@@ -44,7 +44,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         }
     }
 
-    final static String a(String[] args, String param1, int param2) {
+    final static String substituteIndexedPlaceholders(String[] args, String param1, int param2) {
         StringBuilder discarded$2 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
@@ -82,7 +82,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             var6_int = param1.indexOf("<%", var5);
             if (var6_int >= 0) {
               for (var5 = var6_int + 2; var3_int > var5; var5++) {
-                if (EmailFormatValidator.a(57, param1.charAt(var5))) {
+                if (EmailFormatValidator.isAsciiDigit(57, param1.charAt(var5))) {
                   continue;
                 }
                 break;
@@ -116,7 +116,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             }
             stackIn_18_0 = var8Lifetime1 + 2;
             for (var5Lifetime1 = stackIn_18_0; var5Lifetime1 < var3_int; var5Lifetime1++) {
-              if (EmailFormatValidator.a(57, param1.charAt(var5Lifetime1))) {
+              if (EmailFormatValidator.isAsciiDigit(57, param1.charAt(var5Lifetime1))) {
                 continue;
               }
               break;

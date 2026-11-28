@@ -57,7 +57,7 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static int a(byte param0, int param1) {
+    final static int sampleFixedPointSine(byte param0, int param1) {
         int stackIn_5_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_15_0 = 0;
@@ -134,14 +134,14 @@ final class RichTextLayout extends TextLayout {
         if (param1) {
           b.field_j[1] = new int[]{1, 11, 12, 4, 3, 6};
           if (param0 <= 24) {
-            RichTextLayout.a((byte) -119, -113);
+            RichTextLayout.sampleFixedPointSine((byte) -119, -113);
             return;
           }
           return;
         }
         b.field_j[1] = new int[]{1, 11, 12, 3, 6};
         if (param0 <= 24) {
-          RichTextLayout.a((byte) -119, -113);
+          RichTextLayout.sampleFixedPointSine((byte) -119, -113);
           return;
         }
     }
@@ -689,14 +689,14 @@ final class RichTextLayout extends TextLayout {
         if (param1) {
           b.field_j[1] = new int[]{1, 11, 12, 4, 3, 6};
           if (param0 <= 24) {
-            RichTextLayout.a((byte) -119, -113);
+            RichTextLayout.sampleFixedPointSine((byte) -119, -113);
             return;
           }
           return;
         }
         b.field_j[1] = new int[]{1, 11, 12, 3, 6};
         if (param0 <= 24) {
-          RichTextLayout.a((byte) -119, -113);
+          RichTextLayout.sampleFixedPointSine((byte) -119, -113);
           return;
         }
     }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fk extends InteractiveWidget {
+final class SliderWidget extends InteractiveWidget {
     static PlatformTask field_F;
     private int field_I;
     static int field_E;
@@ -10,7 +10,7 @@ final class fk extends InteractiveWidget {
     private GrowableIntArray field_H;
     int field_B;
 
-    final int b(byte param0, int param1) {
+    final int getMarkerValue(byte param0, int param1) {
         if (param1 >= 0 &&
           param1 < this.field_H.size(1)) {
           if (param0 < 114) {
@@ -100,10 +100,10 @@ final class fk extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param0 = hd.a('_', (byte) -81, "", param0);
+          param0 = hd.replaceCharacter('_', (byte) -81, "", param0);
           var3 = DraggableWidgetContainer.b(-1, param2);
           if (param1 != 34) {
-            fk.clearStaticReferences((byte) -127);
+            SliderWidget.clearStaticReferences((byte) -127);
           }
           stackIn_7_0 = (param0.indexOf(param2) != -1) || (-1 != param0.indexOf(var3));
           return stackIn_7_0;
@@ -127,21 +127,21 @@ final class fk extends InteractiveWidget {
         }
     }
 
-    final int h(int param0) {
+    final int getMarkerCount(int param0) {
         if (param0 != -1) {
           return 21;
         }
         return this.field_H.size(param0 + 2);
     }
 
-    final int i(int param0) {
+    final int getMaximumValue(int param0) {
         if (param0 != -24733) {
-          this.b((byte) -6, -77);
+          this.getMarkerValue((byte) -6, -77);
         }
         return this.field_I;
     }
 
-    private fk() throws Throwable {
+    private SliderWidget() throws Throwable {
         throw new Error();
     }
 

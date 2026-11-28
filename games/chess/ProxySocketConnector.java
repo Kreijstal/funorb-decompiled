@@ -214,7 +214,7 @@ final class ProxySocketConnector extends SocketConnector {
               var3 = "[" + DirectByteStorage.field_c + "] ";
             }
             if (param1.field_k == 1) {
-              var3 = "[" + MatchingFieldValidator.a(InteractiveWidget.field_D, new String[]{param1.field_b}, (byte) -122) + "] ";
+              var3 = "[" + MatchingFieldValidator.substituteIndexedPlaceholders(InteractiveWidget.field_D, new String[]{param1.field_b}, (byte) -122) + "] ";
             }
             if (param1.field_k == 4 &&
               DraggableWidgetContainer.field_P != null) {
@@ -230,9 +230,9 @@ final class ProxySocketConnector extends SocketConnector {
             if (!param1.field_d) {
               if (0 == param1.field_e &&
                 param1.field_q == 0) {
-                var3 = MatchingFieldValidator.a(vf.field_d, new String[]{(String) (var2)}, (byte) -61);
+                var3 = MatchingFieldValidator.substituteIndexedPlaceholders(vf.field_d, new String[]{(String) (var2)}, (byte) -61);
               } else {
-                var3 = MatchingFieldValidator.a(sa.field_d, new String[]{(String) (var2)}, (byte) -54);
+                var3 = MatchingFieldValidator.substituteIndexedPlaceholders(sa.field_d, new String[]{(String) (var2)}, (byte) -54);
               }
             }
           }

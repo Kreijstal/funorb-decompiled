@@ -158,7 +158,7 @@ final class nn {
           try {
             var3 = "";
             if (param1 != null) {
-              var3 = ii.a(param1, param2 ^ -9958);
+              var3 = ii.formatCompactExceptionTrace(param1, param2 ^ -9958);
             }
             if (param0 != null) {
               if (param1 != null) {

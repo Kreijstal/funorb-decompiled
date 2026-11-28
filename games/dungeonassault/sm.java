@@ -37,7 +37,7 @@ final class sm {
           try {
             var3 = "";
             if (param0 != null) {
-              var3 = hc.a(9, param0);
+              var3 = hc.formatCompactExceptionTrace(9, param0);
             }
             if (param2 != null) {
               if (param0 != null) {

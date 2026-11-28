@@ -82,7 +82,7 @@ final class de {
           var5Lifetime1 = rh.field_h[11] >> 8;
           var6Lifetime1 = h.field_F << 4;
           var7Lifetime1 = 0;
-          var8Lifetime1 = ph.a(-35, var6Lifetime1) >> 8;
+          var8Lifetime1 = ph.sampleFixedPointSine(-35, var6Lifetime1) >> 8;
           var9Lifetime1 = AwtRasterBuffer.a(95, var6Lifetime1) >> 8;
           if (eg.field_b != -1 &&
             ij.field_e != -1) {

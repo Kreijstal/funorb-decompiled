@@ -5,7 +5,7 @@ final class ei {
     static java.awt.Image field_b;
     static int field_a;
 
-    final static cd a(java.applet.Applet param0, byte param1) {
+    final static cd readRememberedLoginMethod(java.applet.Applet param0, byte param1) {
         int var5 = 0;
         String var2 = null;
         RuntimeException var2_ref = null;

@@ -19,7 +19,7 @@ final class PcmOutputWorker implements Runnable {
         return param2 + "/" + param0;
     }
 
-    final static df a(boolean param0, java.applet.Applet param1) {
+    final static df readRememberedLoginMethod(boolean param0, java.applet.Applet param1) {
         int var4 = 0;
         String var2 = null;
         RuntimeException var2_ref = null;

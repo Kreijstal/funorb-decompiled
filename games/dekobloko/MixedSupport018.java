@@ -94,7 +94,7 @@ final class MixedSupport018 {
         if (Character.isISOControl(characterArgument1)) {
           return false;
         }
-        if (MixedSupport063.computeBoolean0753(-8241, characterArgument1)) {
+        if (MixedSupport063.isAsciiLetterOrDigit(-8241, characterArgument1)) {
           return true;
         }
         if (45 != characterArgument1 &&

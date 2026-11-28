@@ -62,7 +62,7 @@ final class vd {
           if (param1 >= -115) {
             field_e = (ib) null;
           }
-          stackIn_3_0 = k.a(0, param0.length, 0, param0);
+          stackIn_3_0 = k.joinTextRange(0, param0.length, 0, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

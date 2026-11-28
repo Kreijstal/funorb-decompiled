@@ -31,7 +31,7 @@ final class hc {
           Throwable decompiledCaughtException = null;
           try {
             if (PlatformTaskDispatcher.field_v.startsWith("win") &&
-              eb.a(param0, true)) {
+              eb.openHttpUrlOnWindows(param0, true)) {
               return;
             }
             try {

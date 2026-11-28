@@ -70,7 +70,7 @@ final class aa {
         if (Character.isISOControl(param0)) {
           return false;
         }
-        if (rf.a(true, param0)) {
+        if (rf.isAsciiLetterOrDigit(true, param0)) {
           return true;
         }
         if (param1 != 108) {

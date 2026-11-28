@@ -67,9 +67,9 @@ final class tb {
           if (SoftwareMesh.field_I != null) {
             LoginPanel.field_D.writePrefixedString(SoftwareMesh.field_I, 127);
           }
-          bj.a(kb.field_p, q.field_f, LoginPanel.field_D, (byte) -116, d.field_d);
+          bj.writeEncryptedLoginPayload(kb.field_p, q.field_f, LoginPanel.field_D, (byte) -116, d.field_d);
           LoginPanel.field_D.backpatchShortLength(-120, LoginPanel.field_D.position - var5_int);
-          rb.a(-1, -377);
+          rb.flushGamePacketBuffer(-1, -377);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -104,7 +104,7 @@ final class tb {
           var2 = "tuhstatbut";
           var3 = "rvnadlm";
           var4 = -1L;
-          hi.a(0, var4, var2, var3, param0);
+          ClientConnectionState.writeBrowserCookie(0, var4, var2, var3, param0);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "tb.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

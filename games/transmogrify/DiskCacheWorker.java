@@ -3,8 +3,8 @@
  */
 final class DiskCacheWorker implements Runnable {
     static int field_b;
-    static pg field_f;
-    private bk field_c;
+    static NineSliceSpriteRenderer field_f;
+    private SecondaryLinkDeque field_c;
     private Thread field_a;
     int field_e;
     private boolean field_d;
@@ -24,7 +24,7 @@ final class DiskCacheWorker implements Runnable {
           var4.field_z = 3;
           var4.field_j = (long)param0;
           if (param2 != 67) {
-            this.field_c = (bk) null;
+            this.field_c = (SecondaryLinkDeque) null;
           }
           this.enqueue(param2 - 4641, var4);
           stackIn_3_0 = var4;
@@ -88,7 +88,7 @@ final class DiskCacheWorker implements Runnable {
         try {
           var3 = this.field_c;
           synchronized (var3) {
-            this.field_c.a((byte) -128, param1);
+            this.field_c.addLast((byte) -128, param1);
             this.field_e = this.field_e + 1;
             this.field_c.notifyAll();
           }
@@ -131,7 +131,7 @@ final class DiskCacheWorker implements Runnable {
           var5 = new DiskArchiveRequest();
           var5.field_j = (long)param3;
           if (param2 > -76) {
-            field_f = (pg) null;
+            field_f = (NineSliceSpriteRenderer) null;
           }
           var5.field_C = param0;
           var5.field_p = false;
@@ -180,7 +180,7 @@ final class DiskCacheWorker implements Runnable {
           var4.field_z = 1;
           var5 = this.field_c;
           synchronized (var5) {
-            var6 = (DiskArchiveRequest) (this.field_c.b((byte) 114));
+            var6 = (DiskArchiveRequest) (this.field_c.beginForward((byte) 114));
             while (var6 != null) {
               if (~var6.field_j == ~(long)param1 &&
                 param0 == var6.field_C &&
@@ -190,7 +190,7 @@ final class DiskCacheWorker implements Runnable {
                 stackIn_9_0 = var4;
                 return stackIn_9_0;
               }
-              var6 = (DiskArchiveRequest) (this.field_c.a(108));
+              var6 = (DiskArchiveRequest) (this.field_c.nextForward(108));
             }
           }
           var4.field_B = param0.read(-88, param1);
@@ -243,7 +243,7 @@ final class DiskCacheWorker implements Runnable {
           while (!this.field_d) {
             var2 = this.field_c;
             synchronized (var2) {
-              var7 = (DiskArchiveRequest) (this.field_c.d(-31914));
+              var7 = (DiskArchiveRequest) (this.field_c.removeFirst(-31914));
               if (var7 == null) {
                 try {
                   this.field_c.wait();
@@ -299,13 +299,13 @@ final class DiskCacheWorker implements Runnable {
 
     DiskCacheWorker(PlatformTaskDispatcher param0) {
         PlatformTask var2 = null;
-        this.field_c = new bk();
+        this.field_c = new SecondaryLinkDeque();
         this.field_d = false;
         this.field_e = 0;
         try {
           var2 = param0.requestThreadStart((Runnable) (this), 5, 65535);
           while (var2.status == 0) {
-            pg.sleepMillis(10L, -95);
+            NineSliceSpriteRenderer.sleepMillis(10L, -95);
           }
           if (var2.status == 2) {
             throw new RuntimeException();

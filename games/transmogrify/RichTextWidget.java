@@ -201,7 +201,7 @@ class RichTextWidget extends InteractiveWidget {
           this.field_B = null;
           if (this.field_g) {
             var5_int = -this.field_p + PacketBuffer.field_j - param3;
-            var6 = -this.field_n + (bk.field_a - param0);
+            var6 = -this.field_n + (SecondaryLinkDeque.field_a - param0);
             this.field_B = this.findHotspotAt(var6, (byte) -5, var5_int);
           }
         } catch (RuntimeException runtimeException) {

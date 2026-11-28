@@ -231,12 +231,12 @@ abstract class DungeonAssaultScreen {
 
     private final static StatusEffectIndicator a(int param0, int param1, String param2, RgbSprite param3) {
         if (param0 < param1) {
-          return new StatusEffectIndicator(StandardContentDialog.a(new String[]{param2, Integer.toString(param1 - param0)}, vc.field_b, 30496), param3, 16711680);
+          return new StatusEffectIndicator(StandardContentDialog.substituteIndexedPlaceholders(new String[]{param2, Integer.toString(param1 - param0)}, vc.field_b, 30496), param3, 16711680);
         }
         if (param0 <= param1) {
           return null;
         }
-        return new StatusEffectIndicator(StandardContentDialog.a(new String[]{param2, Integer.toString(param0 - param1)}, so.field_a, 30496), param3, 65280);
+        return new StatusEffectIndicator(StandardContentDialog.substituteIndexedPlaceholders(new String[]{param2, Integer.toString(param0 - param1)}, so.field_a, 30496), param3, 65280);
     }
 
     void releaseScreenResources() {

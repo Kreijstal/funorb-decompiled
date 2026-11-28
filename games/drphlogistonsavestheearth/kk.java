@@ -35,7 +35,7 @@ final class kk {
           if (param2 != 4767999) {
             field_c = (String[]) null;
           }
-          stackIn_10_0 = th.a((String) (var3), -1, param0, -1, (String) (var4Lifetime1));
+          stackIn_10_0 = th.rewriteAppletUrlContext((String) (var3), -1, param0, -1, (String) (var4Lifetime1));
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

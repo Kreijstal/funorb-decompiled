@@ -54,7 +54,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             }
             if (var3_int != 0) {
               if (DequeWidgetContainer.field_F) {
-                param0 = a.a(5044, field_J, new String[]{param0});
+                param0 = a.substituteIndexedPlaceholders(5044, field_J, new String[]{param0});
               }
               if (hl.field_b) {
                 param0 = eg.field_b;
@@ -125,7 +125,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           }
         }
         if (!param0) {
-          MusicPatchPcmStream.field_m = ValidationStatusIcon.a((byte) -96, var9, 80);
+          MusicPatchPcmStream.field_m = ValidationStatusIcon.readHuffmanCompressedText((byte) -96, var9, 80);
           SpriteGeometry.field_x = null;
           return new fg(param0);
         }

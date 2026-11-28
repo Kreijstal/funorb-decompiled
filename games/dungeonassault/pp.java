@@ -153,7 +153,7 @@ final class pp extends rj {
         field_I = null;
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAsciiLetterOrDigit(int param0, char param1) {
         boolean stackIn_28_0 = false;
         boolean stackIn_50_0 = false;
         boolean stackIn_64_0 = false;

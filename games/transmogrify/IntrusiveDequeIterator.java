@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tl {
+final class IntrusiveDequeIterator {
     static boolean field_a;
     static int field_c;
     private IntrusiveNode field_b;
     private IntrusiveDeque field_e;
     static int field_d;
 
-    final IntrusiveNode a(IntrusiveNode param0, boolean param1) {
+    final IntrusiveNode beginForwardAt(IntrusiveNode param0, boolean param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_6_0 = null;
@@ -50,7 +50,7 @@ final class tl {
         }
     }
 
-    final IntrusiveNode a(byte param0) {
+    final IntrusiveNode beginForward(byte param0) {
         IntrusiveNode var2 = this.field_e.sentinel.previous;
         if (var2 == this.field_e.sentinel) {
           this.field_b = null;
@@ -63,7 +63,7 @@ final class tl {
         return var2;
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int findOverlayItemAtPoint(int param0, int param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -77,23 +77,23 @@ final class tl {
         var8 = Transmogrify.field_A ? 1 : 0;
         try {
           var3_int = 0;
-          var4 = qa.field_u;
+          var4 = ActionButtonRenderer.field_u;
           if (param0 != 196077633) {
-            tl.decodeBase37DisplayName(-62, -114L);
+            IntrusiveDequeIterator.decodeBase37DisplayName(-62, -114L);
           }
           while (var3_int < AsyncUrlDownload.field_f.length) {
             var5 = GameKeyHandler.field_a[var3_int];
             if (var5 < 0) {
               var4 = var4 + SingleChildWidgetContainer.field_x;
             } else {
-              var6 = uc.a(AsyncUrlDownload.field_f[var3_int], false, true);
+              var6 = uc.measureOverlayText(AsyncUrlDownload.field_f[var3_int], false, true);
               var7 = -(var6 >> 1) + MidiNoteMask.field_j;
               var4 = var4 + DialogMessagePane.field_D;
-              if (q.a(param2, (byte) 12, var4, (jl.field_o << 1) + hi.field_c, param1, var7 - EmailFormatValidator.field_m, var6 + (EmailFormatValidator.field_m << 1))) {
+              if (q.containsPoint(param2, (byte) 12, var4, (PendingAchievementSubmission.field_o << 1) + ClientConnectionState.field_c, param1, var7 - EmailFormatValidator.field_m, var6 + (EmailFormatValidator.field_m << 1))) {
                 stackIn_7_0 = var5;
                 return stackIn_7_0;
               }
-              var4 = var4 + (DialogMessagePane.field_D + ((jl.field_o << 1) + hi.field_c));
+              var4 = var4 + (DialogMessagePane.field_D + ((PendingAchievementSubmission.field_o << 1) + ClientConnectionState.field_c));
             }
             var3_int++;
           }
@@ -106,20 +106,20 @@ final class tl {
         }
     }
 
-    final IntrusiveNode c(int param0) {
+    final IntrusiveNode beginBackward(int param0) {
         IntrusiveNode var2 = this.field_e.sentinel.next;
         if (var2 == this.field_e.sentinel) {
           this.field_b = null;
           return null;
         }
         if (param0 >= -86) {
-          this.b(116);
+          this.nextForward(116);
         }
         this.field_b = var2.next;
         return var2;
     }
 
-    final IntrusiveNode a(IntrusiveNode param0, int param1) {
+    final IntrusiveNode beginBackwardAt(IntrusiveNode param0, int param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
@@ -143,7 +143,7 @@ final class tl {
           this.field_b = var3.next;
           if (param1 != 95) {
             var4 = (String) null;
-            tl.a((String) null, 56);
+            IntrusiveDequeIterator.a((String) null, 56);
           }
           stackIn_10_0 = var3;
           return stackIn_10_0;
@@ -230,7 +230,7 @@ final class tl {
             }
             var3 = param0.substring(0, var2_int);
             var4 = param0.substring(var2_int + 1);
-            var5 = lb.a(var3, 5507);
+            var5 = lb.validateEmailLocalPart(var3, 5507);
             if (param1 != 2993) {
               stackIn_11_0 = (q) null;
               return stackIn_11_0;
@@ -257,7 +257,7 @@ final class tl {
         }
     }
 
-    final static PendingScoreSubmission a(int param0, int param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static PendingScoreSubmission queueAndSendScoreSubmission(int param0, int param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         PendingScoreSubmission var9 = null;
         RuntimeException var9_ref = null;
         PendingScoreSubmission stackIn_3_0 = null;
@@ -288,7 +288,7 @@ final class tl {
         }
     }
 
-    final IntrusiveNode a(int param0) {
+    final IntrusiveNode nextBackward(int param0) {
         IntrusiveNode var2 = this.field_b;
         if (this.field_e.sentinel == var2) {
           this.field_b = null;
@@ -301,7 +301,7 @@ final class tl {
         return var2;
     }
 
-    final IntrusiveNode b(int param0) {
+    final IntrusiveNode nextForward(int param0) {
         if (param0 != -29339) {
           return (IntrusiveNode) null;
         }
@@ -314,7 +314,7 @@ final class tl {
         return var2;
     }
 
-    tl(IntrusiveDeque param0) {
+    IntrusiveDequeIterator(IntrusiveDeque param0) {
         try {
           this.field_e = param0;
         } catch (RuntimeException runtimeException) {

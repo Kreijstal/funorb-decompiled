@@ -56,7 +56,7 @@ final class rf {
         }
     }
 
-    final static java.net.URL a(int param0, java.net.URL param1, String param2, int param3, String param4) {
+    final static java.net.URL rewriteAppletUrlContext(int param0, java.net.URL param1, String param2, int param3, String param4) {
         try {
           StringBuilder discarded$0 = null;
           StringBuilder discarded$1 = null;

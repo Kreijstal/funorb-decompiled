@@ -103,10 +103,10 @@ final class pa extends IntrusiveNode {
                     var17 = 0;
                     var13Lifetime1 = var17;
                     while (var17 < var9) {
-                      var12[var17] = IntrusiveNodeHashTable.a(0, var10[var17]);
+                      var12[var17] = IntrusiveNodeHashTable.resolveTypeDescriptor(0, var10[var17]);
                       var17++;
                     }
-                    var18.field_u[var5] = param3.requestDeclaredMethod(8, var8, var12, IntrusiveNodeHashTable.a(0, var20));
+                    var18.field_u[var5] = param3.requestDeclaredMethod(8, var8, var12, IntrusiveNodeHashTable.resolveTypeDescriptor(0, var20));
                     var18.field_r[var5] = var21;
                   }
                 } else {
@@ -120,7 +120,7 @@ final class pa extends IntrusiveNode {
                   }
                   var18.field_q[var5] = var6_int;
                   var18.field_v[var5] = var9;
-                  var18.field_w[var5] = param3.requestDeclaredField(var15, IntrusiveNodeHashTable.a(0, var16), (byte) 73);
+                  var18.field_w[var5] = param3.requestDeclaredField(var15, IntrusiveNodeHashTable.resolveTypeDescriptor(0, var16), (byte) 73);
                 }
               } catch (java.lang.ClassNotFoundException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;

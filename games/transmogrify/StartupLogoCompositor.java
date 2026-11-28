@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ub {
+final class StartupLogoCompositor {
     static String timeBonusLabel;
     static String field_b;
     static int field_a;
@@ -17,7 +17,7 @@ final class ub {
         timeBonusLabel = null;
     }
 
-    final static void a(int param0, int param1, byte param2) {
+    final static void drawStartupLogoAnimation(int param0, int param1, byte param2) {
         int var3;
         int var4;
         int var5;
@@ -41,10 +41,10 @@ final class ub {
         }
         CrossfadingMidiPcmStream.a(IsaacRandom.field_f, 256);
         if (param2 != 116) {
-          ub.clearStaticReferences(-11);
+          StartupLogoCompositor.clearStaticReferences(-11);
           RasterViewport.syncViewportToRasterClip();
           SoftwareRasterizer.clearRaster();
-          f.a((byte) 16);
+          StartupLogoRenderer.drawStartupLogoMeshes((byte) 16);
           if (256 > var5) {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_c, SoftwareRasterizer.field_g, 0, 256 - var5);
           }
@@ -72,7 +72,7 @@ final class ub {
         } else {
           RasterViewport.syncViewportToRasterClip();
           SoftwareRasterizer.clearRaster();
-          f.a((byte) 16);
+          StartupLogoRenderer.drawStartupLogoMeshes((byte) 16);
           if (256 > var5) {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_c, SoftwareRasterizer.field_g, 0, 256 - var5);
             SingleChildWidgetContainer.c(true);
@@ -174,7 +174,7 @@ final class ub {
         return;
     }
 
-    final static StringBuilder a(StringBuilder param0, int param1, char param2, int param3) {
+    final static StringBuilder resizeBuilderWithPadding(StringBuilder param0, int param1, char param2, int param3) {
         int var5 = 0;
         int var4_int = 0;
         RuntimeException var4 = null;
@@ -188,7 +188,7 @@ final class ub {
         try {
           var4_int = param0.length();
           if (param1 <= 114) {
-            ub.a(-10, 88, (byte) -53);
+            StartupLogoCompositor.drawStartupLogoAnimation(-10, 88, (byte) -53);
           }
           param0.setLength(param3);
           for (var5 = var4_int; param3 > var5; var5++) {

@@ -13,7 +13,7 @@ abstract class TextLayout {
     static String field_j;
     static String field_b;
 
-    final static String a(String param0, char param1, String param2, int param3) {
+    final static String replaceCharacter(String param0, char param1, String param2, int param3) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;

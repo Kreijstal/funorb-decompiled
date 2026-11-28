@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pa implements WidgetRenderer {
+final class DialRenderer implements WidgetRenderer {
     private int field_i;
     private int field_j;
     private BitmapFont field_g;
@@ -22,7 +22,7 @@ final class pa implements WidgetRenderer {
         int var12 = 0;
         int var13 = 0;
         int var14 = 0;
-        wh var15 = null;
+        DialWidget var15 = null;
         UiWidget stackIn_3_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
@@ -32,12 +32,12 @@ final class pa implements WidgetRenderer {
         int var12Lifetime1;
         int var13Lifetime1;
         try {
-          if (param4 instanceof wh) {
+          if (param4 instanceof DialWidget) {
             stackIn_3_0 = (UiWidget) (param4);
           } else {
             stackIn_3_0 = null;
           }
-          var15 = (wh) (stackIn_3_0);
+          var15 = (DialWidget) (stackIn_3_0);
           var8 = 6 % ((param3 - 51) / 47);
           if (var15 != null) {
           }
@@ -112,11 +112,11 @@ final class pa implements WidgetRenderer {
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var9_int = param7 + GuestPlayConfirmationForm.field_x.a(true);
+          var9_int = param7 + GuestPlayConfirmationForm.field_x.getBaseSpriteHeight(true);
           if (param6 <= PacketBuffer.field_j) {
             if (param6 + param4 > PacketBuffer.field_j) {
-              if (param0 <= bk.field_a) {
-                stackIn_10_0 = (bk.field_a < var9_int + param0) ? 1 : 0;
+              if (param0 <= SecondaryLinkDeque.field_a) {
+                stackIn_10_0 = (SecondaryLinkDeque.field_a < var9_int + param0) ? 1 : 0;
               } else {
                 stackIn_10_0 = 0;
               }
@@ -143,7 +143,7 @@ final class pa implements WidgetRenderer {
         }
     }
 
-    pa(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    DialRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         try {
           this.field_e = param1;
           this.field_i = param3;

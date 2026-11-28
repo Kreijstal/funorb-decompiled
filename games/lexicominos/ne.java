@@ -37,7 +37,7 @@ final class ne {
         field_d = null;
     }
 
-    final static String a(char param0, String param1, String param2, byte param3) {
+    final static String replaceCharacter(char param0, String param1, String param2, byte param3) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;

@@ -1267,7 +1267,7 @@ public final class Lexicominos extends NetworkGameClient {
         RuntimeException var2 = null;
         try {
           if (null != ModalDialogHost.field_C) {
-            ce.a(false, ModalDialogHost.field_C);
+            ce.loadLocalizedGameText(false, ModalDialogHost.field_C);
             ModalDialogHost.field_C = null;
             SectorCacheStore.b(5);
           }
@@ -1737,7 +1737,7 @@ public final class Lexicominos extends NetworkGameClient {
                 while (!(decompiledNaturalLoopExit0 = (!IterableNodeHashTable.a((byte) -72)))) {
                   if (MouseInputHandler.field_b == 13) {
                     if (vb.field_i >= 2) {
-                      ob.a(0, sk.field_a, (byte) 22, ' ');
+                      ob.resizeBuilderWithPadding(0, sk.field_a, (byte) 22, ' ');
                     }
                     this.a((byte) -77, false, 2, -1);
                     if (var4 == 0) {
@@ -1751,18 +1751,18 @@ public final class Lexicominos extends NetworkGameClient {
                   stackIn_336_1 = 84;
                   if (var4 == 0) {
                     if (stackIn_336_0 == stackIn_336_1) {
-                      ob.a(0, sk.field_a, (byte) 22, ' ');
+                      ob.resizeBuilderWithPadding(0, sk.field_a, (byte) 22, ' ');
                     } else {
                       if (ci.isAcceptedTextInputCharacter(true, IsaacRandom.field_b)) {
                         discarded$3 = sk.field_a.append(IsaacRandom.field_b);
                         if (IntrusiveNodeHashTable.a(1048576, (CharSequence) ((Object) sk.field_a)) == -26658124) {
                           stackIn_265_0 = !(SingleChildWidgetContainer.field_B);
                           SingleChildWidgetContainer.field_B = stackIn_265_0;
-                          ob.a(0, sk.field_a, (byte) 22, ' ');
+                          ob.resizeBuilderWithPadding(0, sk.field_a, (byte) 22, ' ');
                         } else {
                           if (IntrusiveNodeHashTable.a(1048576, (CharSequence) ((Object) sk.field_a)) == -1039745817) {
                             SingleChildWidgetContainer.field_B = false;
-                            ob.a(0, sk.field_a, (byte) 22, ' ');
+                            ob.resizeBuilderWithPadding(0, sk.field_a, (byte) 22, ' ');
                           }
                         }
                       }

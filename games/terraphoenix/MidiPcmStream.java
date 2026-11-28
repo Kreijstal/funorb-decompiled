@@ -284,7 +284,7 @@ final class MidiPcmStream extends PcmStream {
         try {
           if (param4 > -21) {
             var6 = (String) null;
-            MidiPcmStream.a((java.net.URL) null, (String) null, (String) null, true, -103);
+            MidiPcmStream.rewriteAppletUrlContext((java.net.URL) null, (String) null, (String) null, true, -103);
           }
           if (!DualLinkNode.a(param1, param3, param2, true)) {
             return null;
@@ -670,7 +670,7 @@ final class MidiPcmStream extends PcmStream {
         try {
           if (!param0) {
             var4 = (String) null;
-            MidiPcmStream.a((java.net.URL) null, (String) null, (String) null, true, 17);
+            MidiPcmStream.rewriteAppletUrlContext((java.net.URL) null, (String) null, (String) null, true, 17);
           }
           var3_int = this.field_w[param1.field_v];
           if (8192 > var3_int) {
@@ -1066,7 +1066,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final static java.net.URL a(java.net.URL param0, String param1, String param2, boolean param3, int param4) {
+    final static java.net.URL rewriteAppletUrlContext(java.net.URL param0, String param1, String param2, boolean param3, int param4) {
         try {
           StringBuilder discarded$0 = null;
           StringBuilder discarded$1 = null;

@@ -258,7 +258,7 @@ final class an {
               } else {
                 stackIn_40_2 = gh.field_c;
               }
-              stackIn_39_0.field_S = Vertigo2.a(stackIn_39_1, stackIn_40_2, -122);
+              stackIn_39_0.field_S = Vertigo2.substituteIndexedPlaceholders(stackIn_39_1, stackIn_40_2, -122);
               DisplayNameSelectionPanel.field_G.field_lb = true;
               kk.field_f.field_S = MatchSession.field_A;
               gd.field_r = true;
@@ -562,47 +562,47 @@ final class an {
         RuntimeException var3 = null;
         try {
           if (1 == param2) {
-            stackIn_2_0 = Vertigo2.a(new String[]{param1}, pc.field_d, 6);
+            stackIn_2_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, pc.field_d, 6);
             return stackIn_2_0;
           }
           if (param2 == 2) {
-            stackIn_6_0 = Vertigo2.a(new String[]{param1}, nd.field_j, 15);
+            stackIn_6_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, nd.field_j, 15);
             return stackIn_6_0;
           }
           if (param2 == 3) {
-            stackIn_10_0 = Vertigo2.a(new String[]{param1}, hq.field_q, param0 + 107);
+            stackIn_10_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, hq.field_q, param0 + 107);
             return stackIn_10_0;
           }
           if (param2 == 4) {
-            stackIn_14_0 = Vertigo2.a(new String[]{param1}, GameApplet.field_i, 47);
+            stackIn_14_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, GameApplet.field_i, 47);
             return stackIn_14_0;
           }
           if (param2 == 5) {
-            stackIn_17_0 = Vertigo2.a(new String[]{param1}, ea.field_a, param0 - 124);
+            stackIn_17_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, ea.field_a, param0 - 124);
             return stackIn_17_0;
           }
           if (param2 == 6) {
-            stackIn_20_0 = Vertigo2.a(new String[]{param1}, DefaultTextWidgetRenderer.field_r, 18);
+            stackIn_20_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, DefaultTextWidgetRenderer.field_r, 18);
             return stackIn_20_0;
           }
           if (param2 == 7) {
-            stackIn_24_0 = Vertigo2.a(new String[]{param1}, DebouncedFieldValidator.field_b, 49);
+            stackIn_24_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, DebouncedFieldValidator.field_b, 49);
             return stackIn_24_0;
           }
           if (param2 == 8) {
-            stackIn_27_0 = Vertigo2.a(new String[]{param1}, nk.field_Ib, -126);
+            stackIn_27_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, nk.field_Ib, -126);
             return stackIn_27_0;
           }
           if (param2 == 11) {
-            stackIn_30_0 = Vertigo2.a(new String[]{param1}, GzipDecompressor.field_d, param0 ^ 111);
+            stackIn_30_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, GzipDecompressor.field_d, param0 ^ 111);
             return stackIn_30_0;
           }
           if (param2 == 12) {
-            stackIn_34_0 = Vertigo2.a(new String[]{param1}, fn.field_A, 52);
+            stackIn_34_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, fn.field_A, 52);
             return stackIn_34_0;
           }
           if (param2 == 13) {
-            stackIn_37_0 = Vertigo2.a(new String[]{param1}, AccountRequestState.field_a, -23);
+            stackIn_37_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, AccountRequestState.field_a, -23);
             return stackIn_37_0;
           }
           if (param0 == -1) {

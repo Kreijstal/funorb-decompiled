@@ -78,7 +78,7 @@ final class ShockwaveBlast extends ka {
           try {
             var3 = "";
             if (param2 != null) {
-              var3 = ag.a(-19080, param2);
+              var3 = ag.formatCompactExceptionTrace(-19080, param2);
             }
             if (param0 != null) {
               if (param2 != null) {

@@ -334,10 +334,10 @@ final class MixedSupport118 {
               StandardContentDialog.mixedSupport132State0009 = SoftwareFramebuffer.mixedSupport132State0012;
               if (SceneWidgetPart014.mixedSupport043State0001.computeMixedSupport0480543(18) != GameDomainSupport005.mixedSupport048State0002) {
                 if (SceneWidgetPart014.mixedSupport043State0001.computeMixedSupport0480543(18) == MusicTrack.mixedSupport048State0003) {
-                  RenderingSupport003.mixedSupport061State0002.performAction0729(-117, DraggableWidgetContainer.computeApplet1485(25144));
+                  RenderingSupport003.mixedSupport061State0002.rememberLoginMethod(-117, DraggableWidgetContainer.computeApplet1485(25144));
                 }
               } else {
-                MixedSupport005.mixedSupport061State0001.performAction0729(-69, DraggableWidgetContainer.computeApplet1485(byteArgument4 ^ 25103));
+                MixedSupport005.mixedSupport061State0001.rememberLoginMethod(-69, DraggableWidgetContainer.computeApplet1485(byteArgument4 ^ 25103));
               }
               SceneWidgetPart006.booleanState0083 = false;
               if (stringLocal20 != null) {

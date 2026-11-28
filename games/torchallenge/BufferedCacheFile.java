@@ -392,7 +392,7 @@ final class BufferedCacheFile {
         }
         if (!param0) {
           var8 = (java.net.URL) null;
-          BufferedCacheFile.a((String) null, -7, (String) null, -38, (java.net.URL) null);
+          BufferedCacheFile.rewriteAppletUrlContext((String) null, -7, (String) null, -38, (java.net.URL) null);
         }
     }
 
@@ -488,7 +488,7 @@ final class BufferedCacheFile {
         }
     }
 
-    final static java.net.URL a(String param0, int param1, String param2, int param3, java.net.URL param4) {
+    final static java.net.URL rewriteAppletUrlContext(String param0, int param1, String param2, int param3, java.net.URL param4) {
         try {
           StringBuilder discarded$0 = null;
           StringBuilder discarded$1 = null;

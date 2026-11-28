@@ -72,7 +72,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         int var6 = param1 - (-this.field_n - (this.field_h >> 1));
         int var9 = -100 % ((param3 - 77) / 34);
         rc var8 = this.field_A.getValidationStatus(27835);
-        if (var8 == ek.field_a) {
+        if (var8 == TextLinkRenderer.field_a) {
           var16 = UpdateServerConnector.field_b[0];
           var10 = var16.field_r << 1;
           var11 = var16.field_s << 1;
@@ -147,7 +147,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var14.drawAdditive(var5 - (var14.field_n >> 1), var6 - (var14.field_m >> 1), 256);
           return;
         }
-        if (hi.field_b == var8) {
+        if (ClientConnectionState.field_b == var8) {
           var13 = UpdateServerConnector.field_b[1];
           var13.drawAdditive(var5 - (var13.field_n >> 1), var6 - (var13.field_m >> 1), 256);
           return;

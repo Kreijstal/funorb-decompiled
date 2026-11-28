@@ -115,7 +115,7 @@ final class ViewportSizingController {
             !sm.field_Ib.equals(param0.getParameter("session"))) {
             var4 = sm.field_Ib;
           }
-          stackIn_11_0 = vj.a(-1, (String) (var4), -116, (String) (var3), param1);
+          stackIn_11_0 = vj.rewriteAppletUrlContext(-1, (String) (var4), -116, (String) (var3), param1);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

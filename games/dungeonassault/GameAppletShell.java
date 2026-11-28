@@ -166,7 +166,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var3 < var2.length()) {
-                      stackIn_66_0 = EmailFormatValidator.a(57, var2.charAt(var3));
+                      stackIn_66_0 = EmailFormatValidator.isAsciiDigit(57, var2.charAt(var3));
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -236,7 +236,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                eg.b(116);
+                eg.recordMaximumHeapMegabytes(116);
                 this.d((byte) 114);
                 k.field_h = ViewportSizingController.createAwtRasterBuffer(-1, (java.awt.Component) ((Object) AwtRasterBuffer.field_h), up.field_d, eg.field_d);
                 this.initializeGame((byte) -80);

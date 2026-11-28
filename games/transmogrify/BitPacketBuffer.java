@@ -94,14 +94,14 @@ final class BitPacketBuffer extends PacketBuffer {
           var2_int = 0;
           var3 = param1.length();
           while (var3 > var2_int) {
-            if (uf.a(param1.charAt(var2_int), (byte) -108)) {
+            if (uf.isPlayerNameSeparator(param1.charAt(var2_int), (byte) -108)) {
               var2_int++;
               continue;
             }
             break;
           }
           while (var2_int < var3) {
-            if (uf.a(param1.charAt(var3 - 1), (byte) -56)) {
+            if (uf.isPlayerNameSeparator(param1.charAt(var3 - 1), (byte) -56)) {
               var3--;
               continue;
             }

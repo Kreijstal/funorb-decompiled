@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class uk extends bj {
+final class ContactListEntry extends bj {
     int field_hb;
     static boolean field_gb;
     String field_eb;
@@ -203,7 +203,7 @@ final class uk extends bj {
         }
     }
 
-    uk() {
+    ContactListEntry() {
         super(0L, (bj) null);
     }
 

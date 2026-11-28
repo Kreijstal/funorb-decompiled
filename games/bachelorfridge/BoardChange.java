@@ -56,7 +56,7 @@ abstract class BoardChange extends IntrusiveNode {
         }
     }
 
-    final static String a(byte param0, String param1, char param2, String param3) {
+    final static String replaceCharacter(byte param0, String param1, char param2, String param3) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;

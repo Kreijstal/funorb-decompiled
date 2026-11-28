@@ -30,7 +30,7 @@ final class MidiNoteMask extends IntrusiveNode {
           if (var1 <= 0) {
           } else {
             if (1 != var1) {
-              v.field_a = LoginPanel.a(vc.field_b, new String[]{Integer.toString(var1)}, param0 ^ -63);
+              v.field_a = LoginPanel.substituteIndexedPlaceholders(vc.field_b, new String[]{Integer.toString(var1)}, param0 ^ -63);
             } else {
               v.field_a = bf.field_m;
             }
@@ -237,7 +237,7 @@ final class MidiNoteMask extends IntrusiveNode {
           var5Lifetime1 = aj.field_m[11] >> 8;
           var6Lifetime1 = BufferedSocket.field_h << 4;
           var7Lifetime1 = 0;
-          var8Lifetime1 = PasswordValidator.a((byte) -64, var6Lifetime1) >> 8;
+          var8Lifetime1 = PasswordValidator.sampleFixedPointSine((byte) -64, var6Lifetime1) >> 8;
           var9Lifetime1 = rd.a((byte) -30, var6Lifetime1) >> 8;
           if (PacketBuffer.field_j != -1 &&
             BufferedSocket.field_m != -1) {

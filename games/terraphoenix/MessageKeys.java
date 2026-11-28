@@ -27,7 +27,7 @@ final class MessageKeys {
         }
     }
 
-    final static String a(String[] args, int param1, String param2) {
+    final static String substituteIndexedPlaceholders(String[] args, int param1, String param2) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -3279,7 +3279,7 @@ final class MessageKeys {
           field_a = null;
           field_e = null;
           if (param0 <= 62) {
-            MessageKeys.a((String[]) null, -80, (String) null);
+            MessageKeys.substituteIndexedPlaceholders((String[]) null, -80, (String) null);
           }
           field_c = null;
           return;

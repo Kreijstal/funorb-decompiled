@@ -24,32 +24,32 @@ final class ne {
           var1 = 60 % ((-44 - param0) / 35);
           return;
         }
-        gk.field_e = hi.field_a;
+        gk.field_e = ClientConnectionState.field_a;
         ResizableModalDialog.field_J = 0;
-        hi.field_a = hi.field_a + 1;
-        if (hi.field_a != 1) {
-          if (hi.field_a == 4) {
-            hi.field_a = 0;
+        ClientConnectionState.field_a = ClientConnectionState.field_a + 1;
+        if (ClientConnectionState.field_a != 1) {
+          if (ClientConnectionState.field_a == 4) {
+            ClientConnectionState.field_a = 0;
             var1Lifetime1 = 60 % ((-44 - param0) / 35);
             return;
           }
-          if (9 == hi.field_a) {
-            hi.field_a = 0;
+          if (9 == ClientConnectionState.field_a) {
+            ClientConnectionState.field_a = 0;
             var1Lifetime1Lifetime1 = 60 % ((-44 - param0) / 35);
             return;
           }
-          if (hi.field_a == 17) {
-            hi.field_a = 0;
+          if (ClientConnectionState.field_a == 17) {
+            ClientConnectionState.field_a = 0;
             var1Lifetime1Lifetime2 = 60 % ((-44 - param0) / 35);
             return;
           }
-          if (hi.field_a == 28) {
-            hi.field_a = 0;
+          if (ClientConnectionState.field_a == 28) {
+            ClientConnectionState.field_a = 0;
             var1Lifetime1Lifetime3 = 60 % ((-44 - param0) / 35);
             return;
           }
-          if (StartupMenuSupport.field_c.length == hi.field_a) {
-            hi.field_a = 30;
+          if (StartupMenuSupport.field_c.length == ClientConnectionState.field_a) {
+            ClientConnectionState.field_a = 30;
             var1Lifetime1Lifetime4 = 60 % ((-44 - param0) / 35);
             return;
           }
@@ -57,16 +57,16 @@ final class ne {
           return;
         }
         if (PasswordValidator.field_m > 0) {
-          hi.field_a = 0;
+          ClientConnectionState.field_a = 0;
           var1Lifetime2 = 60 % ((-44 - param0) / 35);
           return;
         }
         if (n.submittedWordCount >= 10) {
-          hi.field_a = 0;
+          ClientConnectionState.field_a = 0;
           var1Lifetime3 = 60 % ((-44 - param0) / 35);
           return;
         }
-        hi.field_a = 9;
+        ClientConnectionState.field_a = 9;
         PasswordValidator.field_m = 2250;
         var1Lifetime4 = 60 % ((-44 - param0) / 35);
     }

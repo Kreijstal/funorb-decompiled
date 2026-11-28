@@ -14,7 +14,7 @@ final class mb {
         int var2Lifetime2;
         int var3Lifetime1;
         if (param0) {
-          mb.a((byte) 124);
+          mb.recordMaximumHeapMegabytes((byte) 124);
           var2 = 255 & param1;
           if (0 == var2) {
             throw new IllegalArgumentException("" + Integer.toString(var2, 16));
@@ -56,7 +56,7 @@ final class mb {
         return BufferedRandomAccessFile.field_j;
     }
 
-    final static void a(byte param0) {
+    final static void recordMaximumHeapMegabytes(byte param0) {
         try {
           Throwable decompiledCaughtException = null;
           java.lang.reflect.Method var1 = null;

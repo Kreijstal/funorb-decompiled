@@ -303,7 +303,7 @@ abstract class BitmapFont extends DualLinkNode {
         if (param0 == null) {
           return 0;
         }
-        od.a(field_m, 0, -118, ' ');
+        od.resizeBuilderWithPadding(field_m, 0, -118, ' ');
         var4 = 0;
         var5 = 0;
         var6 = -1;

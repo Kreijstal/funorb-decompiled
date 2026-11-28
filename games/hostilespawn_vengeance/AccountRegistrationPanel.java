@@ -313,7 +313,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         km dupTemp$1 = new km(10000536);
         this.field_U.field_h = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_E.field_h = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = vg.a(new String[]{this.getLinkOpenMarkup(0), this.getLinkCloseMarkup(true)}, 26, DebouncedFieldValidator.field_e);
+        String var2 = vg.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup(0), this.getLinkCloseMarkup(true)}, 26, DebouncedFieldValidator.field_e);
         int var3 = 20;
         var3 = var3 + this.addLabeledField(ic.field_o, this.field_M, -99, var3, 170);
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(170, var3, 3, "", ValidationStatusIcon.field_K, 20, this.field_N));

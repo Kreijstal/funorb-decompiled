@@ -348,7 +348,7 @@ final class ij implements WidgetRenderer {
               ac.field_c[1] = 5;
             }
           } else {
-            var3_int = MouseWheelInput.a((byte) -8, r.field_k, sc.field_f, dh.a((byte) -64, new String[]{"<br><%0><br>"}, DropTargetWidgetContainer.field_J), SingleChildWidgetContainer.field_C);
+            var3_int = MouseWheelInput.a((byte) -8, r.field_k, sc.field_f, dh.substituteIndexedPlaceholders((byte) -64, new String[]{"<br><%0><br>"}, DropTargetWidgetContainer.field_J), SingleChildWidgetContainer.field_C);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(SingleChildWidgetContainer.field_C[var5])) {
@@ -364,7 +364,7 @@ final class ij implements WidgetRenderer {
             ArrayBlockSupport.copyObjectRange(SingleChildWidgetContainer.field_C, 0, RichTextWidget.field_O, 0, var4);
             DisplayNameSelectionPanel.field_J = new String[-1 + var3_int - var4];
             ArrayBlockSupport.copyObjectRange(SingleChildWidgetContainer.field_C, var4 + 1, DisplayNameSelectionPanel.field_J, 0, var3_int - var4 - 1);
-            var3_int = MouseWheelInput.a((byte) -8, r.field_k, sc.field_f, dh.a((byte) -61, new String[]{"<br><%0><br>"}, AccountRequestState.field_a), SingleChildWidgetContainer.field_C);
+            var3_int = MouseWheelInput.a((byte) -8, r.field_k, sc.field_f, dh.substituteIndexedPlaceholders((byte) -61, new String[]{"<br><%0><br>"}, AccountRequestState.field_a), SingleChildWidgetContainer.field_C);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(SingleChildWidgetContainer.field_C[var5])) {

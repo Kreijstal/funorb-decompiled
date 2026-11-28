@@ -9,7 +9,7 @@ final class lm {
     static int field_d;
     static long field_c;
 
-    final static int a(int param0, byte param1) {
+    final static int sampleFixedPointSine(int param0, byte param1) {
         RuntimeException var2 = null;
         int stackIn_10_0 = 0;
         int stackIn_15_0 = 0;

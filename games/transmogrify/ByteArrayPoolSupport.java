@@ -15,7 +15,7 @@ final class ByteArrayPoolSupport {
             var3 = (PcmSample) null;
             ByteArrayPoolSupport.a((byte) -63, (PcmSample) null);
           }
-          stackIn_3_0 = ic.a(PcmSampleStream.createForPlaybackRate(param1, 100, 96), 4);
+          stackIn_3_0 = ic.registerSoundEffectPlayback(PcmSampleStream.createForPlaybackRate(param1, 100, 96), 4);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -73,12 +73,12 @@ final class ByteArrayPoolSupport {
         if (null != lb.field_c) {
           for (var3 = 0; var3 < de.field_b.length; var3++) {
             if (param0 == de.field_b[var3] &&
-              pe.field_b[var3] > 0) {
-              dupTemp$8 = pe.field_b[var3] - 1;
+              HuffmanDecoder.field_b[var3] > 0) {
+              dupTemp$8 = HuffmanDecoder.field_b[var3] - 1;
               arrayValue$9 = lb.field_c[var3];
-              pe.field_b[var3] = dupTemp$8;
+              HuffmanDecoder.field_b[var3] = dupTemp$8;
               var4 = arrayValue$9[dupTemp$8];
-              lb.field_c[var3][pe.field_b[var3]] = null;
+              lb.field_c[var3][HuffmanDecoder.field_b[var3]] = null;
               return var4;
             }
           }

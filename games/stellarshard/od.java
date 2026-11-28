@@ -42,7 +42,7 @@ final class od extends DualLinkNode {
         return rl.field_c[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + ng.field_a[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
     }
 
-    final static boolean a(char param0, boolean param1) {
+    final static boolean isAsciiLetterOrDigit(char param0, boolean param1) {
         boolean stackIn_13_0 = false;
         if (param1) {
           return false;

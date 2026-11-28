@@ -6,10 +6,10 @@ final class rc {
     static int field_c;
     static SoundCache field_a;
 
-    final static int[] a(int param0, int param1, int param2) {
-        int var3 = pe.a(4096, param0);
+    final static int[] buildRotationTransform(int param0, int param1, int param2) {
+        int var3 = HuffmanDecoder.sampleFixedPointSine(4096, param0);
         int var4 = DualLinkNode.a(98, param0);
-        int var5 = pe.a(4096, param2);
+        int var5 = HuffmanDecoder.sampleFixedPointSine(4096, param2);
         if (param1 > -44) {
           field_a = (SoundCache) null;
         }
@@ -29,7 +29,7 @@ final class rc {
         field_a = null;
     }
 
-    final static void a(boolean param0, byte param1) {
+    final static void resetTileBoardLayout(boolean param0, byte param1) {
         int stackIn_7_0 = 0;
         int stackIn_15_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -42,13 +42,13 @@ final class rc {
         var3 = Transmogrify.field_A ? 1 : 0;
         try {
           LeaderboardRequest.field_i = 0;
-          mg.field_d = param0;
+          TintedButtonSprites.field_d = param0;
           stackIn_7_0 = (param0) ? 0 : -1;
-          jl.field_j = stackIn_7_0;
+          PendingAchievementSubmission.field_j = stackIn_7_0;
           if (DirectByteStorage.field_f == null) {
             il.field_c = new int[][]{new int[]{34, 190, wk.carryoverRack.tiles.length * AccountRegistrationPanel.field_K.field_n + 34, AccountRegistrationPanel.field_K.field_m + 190}};
-            wc.field_a = new int[][]{new int[]{161, 247, 161 + MusicPatch.newRack.tiles.length * AccountRegistrationPanel.field_K.field_n, AccountRegistrationPanel.field_K.field_m + 247}};
-            DirectByteStorage.field_f = new int[][]{new int[]{34, 114, AccountRegistrationPanel.field_K.field_n * SoundPlaybackNode.submissionRack.tiles.length + 34, AccountRegistrationPanel.field_K.field_m + 114}, il.field_c[0], wc.field_a[0]};
+            GameScenarioRepository.field_a = new int[][]{new int[]{161, 247, 161 + MusicPatch.newRack.tiles.length * AccountRegistrationPanel.field_K.field_n, AccountRegistrationPanel.field_K.field_m + 247}};
+            DirectByteStorage.field_f = new int[][]{new int[]{34, 114, AccountRegistrationPanel.field_K.field_n * SoundPlaybackNode.submissionRack.tiles.length + 34, AccountRegistrationPanel.field_K.field_m + 114}, il.field_c[0], GameScenarioRepository.field_a[0]};
             hd.field_c = new int[][]{DirectByteStorage.field_f[0], il.field_c[0]};
           }
           wk.carryoverRack.clear(true);
@@ -62,7 +62,7 @@ final class rc {
           SoundPlaybackNode.submissionRack.originY = 114;
           wk.carryoverRack.originY = 190;
           MusicPatch.newRack.originY = 247;
-          EmailLoginCredentials.field_n = new ld(1024, 8, 8);
+          EmailLoginCredentials.field_n = new LongKeyObjectTable(1024, 8, 8);
           stackIn_15_0 = (!param0) ? 1 : 6;
           Bzip2State.field_A = stackIn_15_0;
           if (ArchiveSourceManager.field_b) {
@@ -82,14 +82,14 @@ final class rc {
           }
           MouseInputHandler.field_c = BufferedRandomAccessFile.field_l[PendingScoreSubmission.field_n];
           DirectByteStorage.field_j = DirectByteStorage.field_j + MouseInputHandler.field_c.field_o;
-          if (mg.field_d &&
+          if (TintedButtonSprites.field_d &&
             null != MouseInputHandler.field_c.field_b) {
             for (var2_int = 0; var2_int < MouseInputHandler.field_c.field_b.length(); var2_int++) {
               MusicPatch.newRack.tiles[var2_int] = NodeHashTableIterator.createLetterTile(MusicPatch.newRack, var2_int, MouseInputHandler.field_c, (byte) 42, MouseInputHandler.field_c.field_b.charAt(var2_int));
               MusicPatch.newRack.tiles[var2_int].doublesWordScore = false;
             }
           }
-          if (mg.field_d &&
+          if (TintedButtonSprites.field_d &&
             null != MouseInputHandler.field_c.field_n) {
             if (GameSessionSummary.field_p != null) {
               GameSessionSummary.field_p.recycleTile(1);
@@ -109,11 +109,11 @@ final class rc {
           }
           SoundPlaybackNode.submissionRack.clear(true);
           wk.field_d = 0;
-          dc.field_a = 0;
+          WordSubmissionController.field_a = 0;
           GameSubmissionSupport.field_b = 0;
           n.submittedWordCount = 0;
           ResizableModalDialog.field_J = 0;
-          hi.field_a = 1;
+          ClientConnectionState.field_a = 1;
           gk.field_e = 0;
           rb.field_a = 0;
           GameKeyHandler.field_c = 0;

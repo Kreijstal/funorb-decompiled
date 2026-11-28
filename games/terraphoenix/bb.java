@@ -148,7 +148,7 @@ final class bb {
             !hb.field_o.equals(param2.getParameter("session"))) {
             var4 = hb.field_o;
           }
-          stackIn_10_0 = MidiPcmStream.a(param1, (String) (var4), (String) (var3), false, -1);
+          stackIn_10_0 = MidiPcmStream.rewriteAppletUrlContext(param1, (String) (var4), (String) (var3), false, -1);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

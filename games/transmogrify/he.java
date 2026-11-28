@@ -5,9 +5,9 @@ final class he extends IntrusiveNode {
     static String endGameLabel;
     static String skipRoundPrompt;
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         if (param0 < 12) {
-          he.b((byte) 57);
+          he.resetAccountDialogState((byte) 57);
           skipRoundPrompt = null;
           endGameLabel = null;
           return;
@@ -16,7 +16,7 @@ final class he extends IntrusiveNode {
         endGameLabel = null;
     }
 
-    final static void a(String[] args, byte param1, String param2, int param3) {
+    final static void handleAccountCreationResult(String[] args, byte param1, String param2, int param3) {
         String[] var4 = null;
         int var5 = 0;
         boolean stackIn_12_0 = false;
@@ -73,7 +73,7 @@ final class he extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void prepareLeaderboardWorkingArrays(int param0, int param1, int param2) {
         if (ReflectionCheckRequest.field_q == null ||
           !(ReflectionCheckRequest.field_q.length >= param1)) {
           ReflectionCheckRequest.field_q = new int[2 * param1];
@@ -91,7 +91,7 @@ final class he extends IntrusiveNode {
           if (null != PasswordValidator.field_j &&
             PasswordValidator.field_j.length >= param1) {
             if (param2 != 24070) {
-              he.b((byte) -97);
+              he.resetAccountDialogState((byte) -97);
               if (tb.field_d == null ||
                 !(tb.field_d.length >= param1)) {
                 tb.field_d = new int[param1 * 2];
@@ -100,9 +100,9 @@ final class he extends IntrusiveNode {
                 !(lk.field_d.length >= param1 + param0)) {
                 lk.field_d = new int[(param1 + param0) * 2];
               }
-              if (pa.field_h == null ||
-                !(pa.field_h.length >= param1)) {
-                pa.field_h = new boolean[2 * param1];
+              if (DialRenderer.field_h == null ||
+                !(DialRenderer.field_h.length >= param1)) {
+                DialRenderer.field_h = new boolean[2 * param1];
               }
             } else {
               if (tb.field_d == null) {
@@ -111,9 +111,9 @@ final class he extends IntrusiveNode {
                   !(lk.field_d.length >= param1 + param0)) {
                   lk.field_d = new int[(param1 + param0) * 2];
                 }
-                if (pa.field_h == null ||
-                  !(pa.field_h.length >= param1)) {
-                  pa.field_h = new boolean[2 * param1];
+                if (DialRenderer.field_h == null ||
+                  !(DialRenderer.field_h.length >= param1)) {
+                  DialRenderer.field_h = new boolean[2 * param1];
                 }
               } else {
                 if (tb.field_d.length < param1) {
@@ -122,28 +122,28 @@ final class he extends IntrusiveNode {
                     !(lk.field_d.length >= param1 + param0)) {
                     lk.field_d = new int[(param1 + param0) * 2];
                   }
-                  if (pa.field_h == null ||
-                    !(pa.field_h.length >= param1)) {
-                    pa.field_h = new boolean[2 * param1];
+                  if (DialRenderer.field_h == null ||
+                    !(DialRenderer.field_h.length >= param1)) {
+                    DialRenderer.field_h = new boolean[2 * param1];
                   }
                 } else {
                   if (lk.field_d == null) {
                     lk.field_d = new int[(param1 + param0) * 2];
-                    if (pa.field_h == null ||
-                      !(pa.field_h.length >= param1)) {
-                      pa.field_h = new boolean[2 * param1];
+                    if (DialRenderer.field_h == null ||
+                      !(DialRenderer.field_h.length >= param1)) {
+                      DialRenderer.field_h = new boolean[2 * param1];
                     }
                   } else {
                     if (lk.field_d.length >= param1 + param0) {
-                      if (pa.field_h == null ||
-                        !(pa.field_h.length >= param1)) {
-                        pa.field_h = new boolean[2 * param1];
+                      if (DialRenderer.field_h == null ||
+                        !(DialRenderer.field_h.length >= param1)) {
+                        DialRenderer.field_h = new boolean[2 * param1];
                       }
                     } else {
                       lk.field_d = new int[(param1 + param0) * 2];
-                      if (pa.field_h == null ||
-                        !(pa.field_h.length >= param1)) {
-                        pa.field_h = new boolean[2 * param1];
+                      if (DialRenderer.field_h == null ||
+                        !(DialRenderer.field_h.length >= param1)) {
+                        DialRenderer.field_h = new boolean[2 * param1];
                       }
                     }
                   }
@@ -159,7 +159,7 @@ final class he extends IntrusiveNode {
           }
           PasswordValidator.field_j = new int[param1 * 2];
           if (param2 != 24070) {
-            he.b((byte) -97);
+            he.resetAccountDialogState((byte) -97);
           }
           if (tb.field_d == null ||
             !(tb.field_d.length >= param1)) {
@@ -169,9 +169,9 @@ final class he extends IntrusiveNode {
             !(lk.field_d.length >= param1 + param0)) {
             lk.field_d = new int[(param1 + param0) * 2];
           }
-          if (pa.field_h == null ||
-            !(pa.field_h.length >= param1)) {
-            pa.field_h = new boolean[2 * param1];
+          if (DialRenderer.field_h == null ||
+            !(DialRenderer.field_h.length >= param1)) {
+            DialRenderer.field_h = new boolean[2 * param1];
           }
         } else {
           if (ArchiveSourceManager.field_k.length < param1) {
@@ -187,7 +187,7 @@ final class he extends IntrusiveNode {
             if (null != PasswordValidator.field_j &&
               PasswordValidator.field_j.length >= param1) {
               if (param2 != 24070) {
-                he.b((byte) -97);
+                he.resetAccountDialogState((byte) -97);
                 if (tb.field_d == null ||
                   !(tb.field_d.length >= param1)) {
                   tb.field_d = new int[param1 * 2];
@@ -196,9 +196,9 @@ final class he extends IntrusiveNode {
                   !(lk.field_d.length >= param1 + param0)) {
                   lk.field_d = new int[(param1 + param0) * 2];
                 }
-                if (pa.field_h == null ||
-                  !(pa.field_h.length >= param1)) {
-                  pa.field_h = new boolean[2 * param1];
+                if (DialRenderer.field_h == null ||
+                  !(DialRenderer.field_h.length >= param1)) {
+                  DialRenderer.field_h = new boolean[2 * param1];
                 }
               } else {
                 if (tb.field_d == null) {
@@ -207,9 +207,9 @@ final class he extends IntrusiveNode {
                     !(lk.field_d.length >= param1 + param0)) {
                     lk.field_d = new int[(param1 + param0) * 2];
                   }
-                  if (pa.field_h == null ||
-                    !(pa.field_h.length >= param1)) {
-                    pa.field_h = new boolean[2 * param1];
+                  if (DialRenderer.field_h == null ||
+                    !(DialRenderer.field_h.length >= param1)) {
+                    DialRenderer.field_h = new boolean[2 * param1];
                   }
                 } else {
                   if (tb.field_d.length < param1) {
@@ -218,28 +218,28 @@ final class he extends IntrusiveNode {
                       !(lk.field_d.length >= param1 + param0)) {
                       lk.field_d = new int[(param1 + param0) * 2];
                     }
-                    if (pa.field_h == null ||
-                      !(pa.field_h.length >= param1)) {
-                      pa.field_h = new boolean[2 * param1];
+                    if (DialRenderer.field_h == null ||
+                      !(DialRenderer.field_h.length >= param1)) {
+                      DialRenderer.field_h = new boolean[2 * param1];
                     }
                   } else {
                     if (lk.field_d == null) {
                       lk.field_d = new int[(param1 + param0) * 2];
-                      if (pa.field_h == null ||
-                        !(pa.field_h.length >= param1)) {
-                        pa.field_h = new boolean[2 * param1];
+                      if (DialRenderer.field_h == null ||
+                        !(DialRenderer.field_h.length >= param1)) {
+                        DialRenderer.field_h = new boolean[2 * param1];
                       }
                     } else {
                       if (lk.field_d.length >= param1 + param0) {
-                        if (pa.field_h == null ||
-                          !(pa.field_h.length >= param1)) {
-                          pa.field_h = new boolean[2 * param1];
+                        if (DialRenderer.field_h == null ||
+                          !(DialRenderer.field_h.length >= param1)) {
+                          DialRenderer.field_h = new boolean[2 * param1];
                         }
                       } else {
                         lk.field_d = new int[(param1 + param0) * 2];
-                        if (pa.field_h == null ||
-                          !(pa.field_h.length >= param1)) {
-                          pa.field_h = new boolean[2 * param1];
+                        if (DialRenderer.field_h == null ||
+                          !(DialRenderer.field_h.length >= param1)) {
+                          DialRenderer.field_h = new boolean[2 * param1];
                         }
                       }
                     }
@@ -255,7 +255,7 @@ final class he extends IntrusiveNode {
             }
             PasswordValidator.field_j = new int[param1 * 2];
             if (param2 != 24070) {
-              he.b((byte) -97);
+              he.resetAccountDialogState((byte) -97);
             }
             if (tb.field_d == null ||
               !(tb.field_d.length >= param1)) {
@@ -265,9 +265,9 @@ final class he extends IntrusiveNode {
               !(lk.field_d.length >= param1 + param0)) {
               lk.field_d = new int[(param1 + param0) * 2];
             }
-            if (pa.field_h == null ||
-              !(pa.field_h.length >= param1)) {
-              pa.field_h = new boolean[2 * param1];
+            if (DialRenderer.field_h == null ||
+              !(DialRenderer.field_h.length >= param1)) {
+              DialRenderer.field_h = new boolean[2 * param1];
             }
           } else {
             if (null == bh.field_a ||
@@ -281,28 +281,28 @@ final class he extends IntrusiveNode {
             if (null != PasswordValidator.field_j &&
               PasswordValidator.field_j.length >= param1) {
               if (param2 != 24070) {
-                he.b((byte) -97);
+                he.resetAccountDialogState((byte) -97);
                 if (tb.field_d == null ||
                   !(tb.field_d.length >= param1)) {
                   tb.field_d = new int[param1 * 2];
                 }
                 if (lk.field_d == null) {
                   lk.field_d = new int[(param1 + param0) * 2];
-                  if (pa.field_h == null ||
-                    !(pa.field_h.length >= param1)) {
-                    pa.field_h = new boolean[2 * param1];
+                  if (DialRenderer.field_h == null ||
+                    !(DialRenderer.field_h.length >= param1)) {
+                    DialRenderer.field_h = new boolean[2 * param1];
                   }
                 } else {
                   if (lk.field_d.length >= param1 + param0) {
-                    if (pa.field_h == null ||
-                      !(pa.field_h.length >= param1)) {
-                      pa.field_h = new boolean[2 * param1];
+                    if (DialRenderer.field_h == null ||
+                      !(DialRenderer.field_h.length >= param1)) {
+                      DialRenderer.field_h = new boolean[2 * param1];
                     }
                   } else {
                     lk.field_d = new int[(param1 + param0) * 2];
-                    if (pa.field_h == null ||
-                      !(pa.field_h.length >= param1)) {
-                      pa.field_h = new boolean[2 * param1];
+                    if (DialRenderer.field_h == null ||
+                      !(DialRenderer.field_h.length >= param1)) {
+                      DialRenderer.field_h = new boolean[2 * param1];
                     }
                   }
                 }
@@ -311,21 +311,21 @@ final class he extends IntrusiveNode {
                   tb.field_d = new int[param1 * 2];
                   if (lk.field_d == null) {
                     lk.field_d = new int[(param1 + param0) * 2];
-                    if (pa.field_h == null ||
-                      !(pa.field_h.length >= param1)) {
-                      pa.field_h = new boolean[2 * param1];
+                    if (DialRenderer.field_h == null ||
+                      !(DialRenderer.field_h.length >= param1)) {
+                      DialRenderer.field_h = new boolean[2 * param1];
                     }
                   } else {
                     if (lk.field_d.length >= param1 + param0) {
-                      if (pa.field_h == null ||
-                        !(pa.field_h.length >= param1)) {
-                        pa.field_h = new boolean[2 * param1];
+                      if (DialRenderer.field_h == null ||
+                        !(DialRenderer.field_h.length >= param1)) {
+                        DialRenderer.field_h = new boolean[2 * param1];
                       }
                     } else {
                       lk.field_d = new int[(param1 + param0) * 2];
-                      if (pa.field_h == null ||
-                        !(pa.field_h.length >= param1)) {
-                        pa.field_h = new boolean[2 * param1];
+                      if (DialRenderer.field_h == null ||
+                        !(DialRenderer.field_h.length >= param1)) {
+                        DialRenderer.field_h = new boolean[2 * param1];
                       }
                     }
                   }
@@ -333,21 +333,21 @@ final class he extends IntrusiveNode {
                   if (tb.field_d.length >= param1) {
                     if (lk.field_d == null) {
                       lk.field_d = new int[(param1 + param0) * 2];
-                      if (pa.field_h == null ||
-                        !(pa.field_h.length >= param1)) {
-                        pa.field_h = new boolean[2 * param1];
+                      if (DialRenderer.field_h == null ||
+                        !(DialRenderer.field_h.length >= param1)) {
+                        DialRenderer.field_h = new boolean[2 * param1];
                       }
                     } else {
                       if (lk.field_d.length >= param1 + param0) {
-                        if (pa.field_h == null ||
-                          !(pa.field_h.length >= param1)) {
-                          pa.field_h = new boolean[2 * param1];
+                        if (DialRenderer.field_h == null ||
+                          !(DialRenderer.field_h.length >= param1)) {
+                          DialRenderer.field_h = new boolean[2 * param1];
                         }
                       } else {
                         lk.field_d = new int[(param1 + param0) * 2];
-                        if (pa.field_h == null ||
-                          !(pa.field_h.length >= param1)) {
-                          pa.field_h = new boolean[2 * param1];
+                        if (DialRenderer.field_h == null ||
+                          !(DialRenderer.field_h.length >= param1)) {
+                          DialRenderer.field_h = new boolean[2 * param1];
                         }
                       }
                     }
@@ -355,21 +355,21 @@ final class he extends IntrusiveNode {
                     tb.field_d = new int[param1 * 2];
                     if (lk.field_d == null) {
                       lk.field_d = new int[(param1 + param0) * 2];
-                      if (pa.field_h == null ||
-                        !(pa.field_h.length >= param1)) {
-                        pa.field_h = new boolean[2 * param1];
+                      if (DialRenderer.field_h == null ||
+                        !(DialRenderer.field_h.length >= param1)) {
+                        DialRenderer.field_h = new boolean[2 * param1];
                       }
                     } else {
                       if (lk.field_d.length >= param1 + param0) {
-                        if (pa.field_h == null ||
-                          !(pa.field_h.length >= param1)) {
-                          pa.field_h = new boolean[2 * param1];
+                        if (DialRenderer.field_h == null ||
+                          !(DialRenderer.field_h.length >= param1)) {
+                          DialRenderer.field_h = new boolean[2 * param1];
                         }
                       } else {
                         lk.field_d = new int[(param1 + param0) * 2];
-                        if (pa.field_h == null ||
-                          !(pa.field_h.length >= param1)) {
-                          pa.field_h = new boolean[2 * param1];
+                        if (DialRenderer.field_h == null ||
+                          !(DialRenderer.field_h.length >= param1)) {
+                          DialRenderer.field_h = new boolean[2 * param1];
                         }
                       }
                     }
@@ -385,7 +385,7 @@ final class he extends IntrusiveNode {
             }
             PasswordValidator.field_j = new int[param1 * 2];
             if (param2 != 24070) {
-              he.b((byte) -97);
+              he.resetAccountDialogState((byte) -97);
             }
             if (tb.field_d == null ||
               !(tb.field_d.length >= param1)) {
@@ -395,9 +395,9 @@ final class he extends IntrusiveNode {
               !(lk.field_d.length >= param1 + param0)) {
               lk.field_d = new int[(param1 + param0) * 2];
             }
-            if (pa.field_h == null ||
-              !(pa.field_h.length >= param1)) {
-              pa.field_h = new boolean[2 * param1];
+            if (DialRenderer.field_h == null ||
+              !(DialRenderer.field_h.length >= param1)) {
+              DialRenderer.field_h = new boolean[2 * param1];
             }
           }
         }
@@ -408,7 +408,7 @@ final class he extends IntrusiveNode {
         vb.field_a = -2147483648;
     }
 
-    final static void a(Sprite param0, int param1, int param2, byte param3, int param4) {
+    final static void drawTintedMaskClipped(Sprite param0, int param1, int param2, byte param3, int param4) {
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
@@ -432,7 +432,7 @@ final class he extends IntrusiveNode {
           var7 = param0.field_m;
           if (param3 <= 55) {
             var12 = (Sprite) null;
-            he.a((Sprite) null, 10, 5, (byte) -107, 1);
+            he.drawTintedMaskClipped((Sprite) null, 10, 5, (byte) -107, 1);
           }
           var8 = param0.field_n;
           var9 = -var8 + SoftwareRasterizer.field_c;
@@ -486,7 +486,7 @@ final class he extends IntrusiveNode {
         throw new Error();
     }
 
-    final static void b(byte param0) {
+    final static void resetAccountDialogState(byte param0) {
         aa.field_g = false;
         lb.field_d = false;
         ReflectionCheckRequest.a(121, -1);

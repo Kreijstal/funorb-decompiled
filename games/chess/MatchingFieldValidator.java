@@ -19,12 +19,12 @@ final class MatchingFieldValidator extends TextFieldValidator {
         field_m = null;
         if (param0 != 0) {
           String[] var2 = (String[]) null;
-          MatchingFieldValidator.a((String) null, (String[]) null, (byte) 51);
+          MatchingFieldValidator.substituteIndexedPlaceholders((String) null, (String[]) null, (byte) 51);
           return;
         }
     }
 
-    final static String a(String param0, String[] param1, byte param2) {
+    final static String substituteIndexedPlaceholders(String param0, String[] param1, byte param2) {
         StringBuilder discarded$2 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
@@ -192,10 +192,10 @@ final class MatchingFieldValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param2 = qm.a('_', param2, "", (byte) -51);
+          param2 = qm.replaceCharacter('_', param2, "", (byte) -51);
           if (param1 >= -114) {
             var4 = (String[]) null;
-            MatchingFieldValidator.a((String) null, (String[]) null, (byte) -72);
+            MatchingFieldValidator.substituteIndexedPlaceholders((String) null, (String[]) null, (byte) -72);
           }
           var3 = i.a(0, param2);
           stackIn_7_0 = (param0.indexOf(param2) != -1) || (param0.indexOf(var3) != -1);

@@ -79,7 +79,7 @@ abstract class ByteStorage {
 
     abstract void setBytes(int param0, byte[] param1);
 
-    final static wh a(boolean param0, java.applet.Applet param1) {
+    final static wh readRememberedLoginMethod(boolean param0, java.applet.Applet param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         wh[] var3 = null;

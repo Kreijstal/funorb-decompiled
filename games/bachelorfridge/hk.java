@@ -113,7 +113,7 @@ final class hk {
         }
     }
 
-    final void a(int param0, java.applet.Applet param1) {
+    final void rememberLoginMethod(int param0, java.applet.Applet param1) {
         try {
           int var3_int = 12 % ((-16 - param0) / 61);
           oc.a(param1, "jagex-last-login-method", 31536000L, 123, this.field_g);

@@ -101,7 +101,7 @@ abstract class ArchiveRequest extends DualLinkNode {
             ArchiveRequest.h(3);
           }
           if (var8 == null) {
-            stackIn_11_0 = MatchingFieldValidator.a(kj.field_f, new String[]{param2}, (byte) -114);
+            stackIn_11_0 = MatchingFieldValidator.substituteIndexedPlaceholders(kj.field_f, new String[]{param2}, (byte) -114);
             return stackIn_11_0;
           }
           me.field_e.beginBackwardFrom(var8, (byte) 123);

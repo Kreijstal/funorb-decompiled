@@ -12,7 +12,7 @@ final class ph {
     static int field_e;
     static IndexedSprite[] field_a;
 
-    final static String a(String param0, byte param1, char param2, String param3) {
+    final static String replaceCharacter(String param0, byte param1, char param2, String param3) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;

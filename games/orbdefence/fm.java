@@ -87,10 +87,10 @@ final class fm {
             var12 = new RgbSprite(195, 221);
             var6 = var12.field_o / 2;
             var12.bindAsRenderTarget();
-            MidiPcmStream.field_m.drawCentred(CrossfadingMidiPcmStream.a(-415993727, new String[]{lf.field_c}, AccountServiceResult.field_a), var6, 40, 16777215, -1);
-            MusicPatchEnvelope.field_a.drawCentred(CrossfadingMidiPcmStream.a(param0 ^ -415993744, new String[]{lf.field_c}, ud.field_p), var6, 60, 16777215, -1);
-            MidiPcmStream.field_m.drawCentred(CrossfadingMidiPcmStream.a(-415993727, new String[]{NodeHashTableIterator.field_a}, FullscreenFocusCanvas.field_g), var6, 110, 16777215, -1);
-            MusicPatchEnvelope.field_a.drawCentred(CrossfadingMidiPcmStream.a(-415993727, new String[]{NodeHashTableIterator.field_a}, qb.field_b), var6, 130, 16777215, -1);
+            MidiPcmStream.field_m.drawCentred(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{lf.field_c}, AccountServiceResult.field_a), var6, 40, 16777215, -1);
+            MusicPatchEnvelope.field_a.drawCentred(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(param0 ^ -415993744, new String[]{lf.field_c}, ud.field_p), var6, 60, 16777215, -1);
+            MidiPcmStream.field_m.drawCentred(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{NodeHashTableIterator.field_a}, FullscreenFocusCanvas.field_g), var6, 110, 16777215, -1);
+            MusicPatchEnvelope.field_a.drawCentred(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{NodeHashTableIterator.field_a}, qb.field_b), var6, 130, 16777215, -1);
             MidiPcmStream.field_m.drawCentred(tg.field_d, var6, 180, 16777215, -1);
             MusicPatchEnvelope.field_a.drawCentred(DropTargetWidgetContainer.field_E, var6, 200, 16777215, -1);
             ProgressDialog.a(3, var12.field_k, var12, var12.field_o, 1, 0, (byte) 98, 0);
@@ -122,7 +122,7 @@ final class fm {
             var2Lifetime1 = SoftwareRasterizer.field_f;
             var3Lifetime1 = SoftwareRasterizer.field_l;
             SoftwareRasterizer.saveClip(rh.field_e);
-            var14 = CrossfadingMidiPcmStream.a(-415993727, new String[]{li.field_b[MenuSelectionInput.field_j]}, BitPacketBuffer.field_n);
+            var14 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{li.field_b[MenuSelectionInput.field_j]}, BitPacketBuffer.field_n);
             var5 = MidiPcmStream.field_m.maxLineWidth(var14, vg.field_l);
             var6Lifetime1 = MidiPcmStream.field_m.textHeight(var14, vg.field_l, MidiPcmStream.field_m.field_H + MidiPcmStream.field_m.field_B);
             var7Lifetime1 = (vg.field_l - var5) / 2 + ok.field_f;
@@ -189,7 +189,7 @@ final class fm {
             var3Lifetime2 = SoftwareRasterizer.field_l;
             SoftwareRasterizer.saveClip(rh.field_e);
             var16 = new RgbSprite(412, 43);
-            var17 = CrossfadingMidiPcmStream.a(-415993727, new String[]{UiWidget.field_k}, ValidatedTextField.field_U);
+            var17 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{UiWidget.field_k}, ValidatedTextField.field_U);
             UiWidget.field_k = null;
             var16.bindAsRenderTarget();
             MusicPatchEnvelope.field_a.drawParagraph(var17, 3, 3, var16.field_o - 6, -6 + var16.field_k, 16777215, -1, 0, 1, MusicPatchEnvelope.field_a.field_B + MusicPatchEnvelope.field_a.field_H);

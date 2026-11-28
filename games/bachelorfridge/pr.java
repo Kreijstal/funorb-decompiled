@@ -41,7 +41,7 @@ final class pr {
         return this.field_a;
     }
 
-    final static void a(byte param0) {
+    final static void recordMaximumHeapMegabytes(byte param0) {
         try {
           Throwable decompiledCaughtException = null;
           java.lang.reflect.Method var1 = null;

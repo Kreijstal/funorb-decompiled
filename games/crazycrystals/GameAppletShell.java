@@ -76,7 +76,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var2.length() > var3) {
-                      stackIn_66_0 = ag.a(var2.charAt(var3), 48);
+                      stackIn_66_0 = ag.isAsciiDigit(var2.charAt(var3), 48);
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -146,7 +146,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                lc.b(24536);
+                lc.recordMaximumHeapMegabytes(24536);
                 this.b(-42);
                 MusicPatch.field_o = DraggableWidgetContainer.a(SocketArchiveNetworkClient.field_r, 6641, (java.awt.Component) ((Object) DialogMessagePane.field_D), rh.field_f);
                 this.initializeClient((byte) -82);

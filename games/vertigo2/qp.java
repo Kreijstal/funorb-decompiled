@@ -34,7 +34,7 @@ final class qp {
         int var9Lifetime1;
         var10 = Vertigo2.field_L ? 1 : 0;
         try {
-          var7_int = g.a(param4, param5 - 25412);
+          var7_int = g.alignLengthToEightBytes(param4, param5 - 25412);
           if (null == ModalDialogHost.field_O) {
             ModalDialogHost.field_O = new java.security.SecureRandom();
           }

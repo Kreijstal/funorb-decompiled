@@ -202,10 +202,10 @@ abstract class TextLayout {
               BufferedRandomAccessFile.field_l = ig.field_a.readUnsignedByte(true);
               AgeValidator.field_m = gg.field_b;
               if (fa.field_b.a((byte) 45) == LabeledWidgetContainer.field_M) {
-                NameSuggestionsPanel.field_J.a(RichTextLayout.c(-14047), 4096);
+                NameSuggestionsPanel.field_J.rememberLoginMethod(RichTextLayout.c(-14047), 4096);
               } else {
                 if (fa.field_b.a((byte) 45) == ej.field_a) {
-                  GuestPlayConfirmationForm.field_B.a(RichTextLayout.c(-14047), 4096);
+                  GuestPlayConfirmationForm.field_B.rememberLoginMethod(RichTextLayout.c(-14047), 4096);
                 }
               }
               fb.field_p = false;

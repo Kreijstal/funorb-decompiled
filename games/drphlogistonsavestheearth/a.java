@@ -31,7 +31,7 @@ final class a {
           var3.field_d = param0.field_d;
           if (param2 != -122) {
             var4 = (String[]) null;
-            a.a(-35, (String) null, (String[]) null);
+            a.substituteIndexedPlaceholders(-35, (String) null, (String[]) null);
           }
           var3.field_l = param1;
           var3.field_a = param0.field_a;
@@ -93,7 +93,7 @@ final class a {
         this(param0, false);
     }
 
-    final static String a(int param0, String param1, String[] param2) {
+    final static String substituteIndexedPlaceholders(int param0, String param1, String[] param2) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -130,7 +130,7 @@ final class a {
             var6_int = param1.indexOf("<%", var5);
             if (0 <= var6_int) {
               for (var5 = 2 + var6_int; var3_int > var5; var5++) {
-                if (ArchiveRequest.a(param1.charAt(var5), true)) {
+                if (ArchiveRequest.isAsciiDigit(param1.charAt(var5), true)) {
                   continue;
                 }
                 break;
@@ -163,7 +163,7 @@ final class a {
               return stackIn_26_0;
             }
             for (var5Lifetime1 = 2 + var8Lifetime1; var5Lifetime1 < var3_int; var5Lifetime1++) {
-              if (ArchiveRequest.a(param1.charAt(var5Lifetime1), true)) {
+              if (ArchiveRequest.isAsciiDigit(param1.charAt(var5Lifetime1), true)) {
                 continue;
               }
               break;

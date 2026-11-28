@@ -115,7 +115,7 @@ final class DualLinkDequeIterator implements Iterator {
           if (Character.isISOControl(param1)) {
             return false;
           }
-          if (od.a(param1, false)) {
+          if (od.isAsciiLetterOrDigit(param1, false)) {
             return true;
           }
           var10 = nh.field_e;

@@ -45,7 +45,7 @@ final class hc {
         }
     }
 
-    final static String a(int param0, Throwable param1) throws IOException {
+    final static String formatCompactExceptionTrace(int param0, Throwable param1) throws IOException {
         ClientException var14 = null;
         StringWriter var21 = null;
         PrintWriter var20 = null;

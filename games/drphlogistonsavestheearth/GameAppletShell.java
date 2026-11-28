@@ -134,7 +134,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var3 < var2.length()) {
-                      stackIn_66_0 = ArchiveRequest.a(var2.charAt(var3), true);
+                      stackIn_66_0 = ArchiveRequest.isAsciiDigit(var2.charAt(var3), true);
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -204,7 +204,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                b.e(-117);
+                b.recordMaximumHeapMegabytes(-117);
                 this.f(118);
                 ArchiveRequest.field_C = al.a((byte) -73, fg.field_h, (java.awt.Component) ((Object) DiskCacheWorker.field_g), ByteStorage.field_a);
                 this.initializeClient(32);

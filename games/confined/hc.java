@@ -22,7 +22,7 @@ final class hc extends IntrusiveNode {
         field_p = null;
     }
 
-    final static boolean a(char param0, int param1) {
+    final static boolean isAsciiDigit(char param0, int param1) {
         if (param1 != -58) {
           field_s = (String) null;
           if (48 > param0) {

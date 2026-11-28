@@ -55,7 +55,7 @@ final class RaiseSpecial extends SpecialOrder {
           if (Character.isISOControl(param1)) {
             return false;
           }
-          if (hm.a((byte) 110, param1)) {
+          if (hm.isAsciiLetterOrDigit((byte) 110, param1)) {
             return true;
           }
           var9 = HailEvent.field_s;

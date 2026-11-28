@@ -226,7 +226,7 @@ final class WingPod extends MovingTunnelEntity {
             if (var1 == 1) {
               cb.field_b = jc.field_b;
             } else {
-              cb.field_b = b.a(new String[]{Integer.toString(var1)}, GameCanvas.field_g, param0 + 32751);
+              cb.field_b = b.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, GameCanvas.field_g, param0 + 32751);
             }
             cb.field_b = BufferedRandomAccessFile.a(11739, new CharSequence[]{(CharSequence) ((Object) cb.field_b), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) f.field_a)});
           }

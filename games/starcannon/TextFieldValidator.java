@@ -79,7 +79,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return this.getValidationStatus(this.field_f.field_k, -26188);
     }
 
-    final static int a(int param0, byte param1) {
+    final static int sampleFixedPointSine(int param0, byte param1) {
         if (param1 >= -13) {
           return -31;
         }

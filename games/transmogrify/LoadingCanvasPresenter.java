@@ -5,7 +5,7 @@ final class LoadingCanvasPresenter extends IntrusiveNode {
     static String field_g;
     int field_k;
     int field_m;
-    static hi field_j;
+    static ClientConnectionState field_j;
     static String[] field_i;
     static String[] field_l;
     static String field_h;
@@ -40,7 +40,7 @@ final class LoadingCanvasPresenter extends IntrusiveNode {
 
     static {
         field_g = "Names cannot contain consecutive spaces";
-        field_j = new hi();
+        field_j = new ClientConnectionState();
         field_l = new String[]{"All other member expansions", "Loads more Achievements", "Full community features"};
         field_h = "Connection timed out. Please try using a different server.";
     }

@@ -148,10 +148,10 @@ final class DynamicLight extends IntrusiveNode {
               lk.field_d = wd.field_f;
               if (PacketBuffer.field_o.b((byte) -113) != IntrusiveNodeHashTable.field_a) {
                 if (PacketBuffer.field_o.b((byte) 126) == DefaultTextWidgetRenderer.field_e) {
-                  CachedArchiveSource.field_n.a(ii.b(false), (byte) 49);
+                  CachedArchiveSource.field_n.rememberLoginMethod(ii.b(false), (byte) 49);
                 }
               } else {
-                RegistrationAgreementPane.field_T.a(ii.b(false), (byte) 49);
+                RegistrationAgreementPane.field_T.rememberLoginMethod(ii.b(false), (byte) 49);
               }
               sg.field_y = false;
               if (var6 != null) {

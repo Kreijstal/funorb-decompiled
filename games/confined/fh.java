@@ -262,7 +262,7 @@ final class fh {
             }
             if (var3_int != 0) {
               if (jd.field_c) {
-                param2 = b.a(new String[]{param2}, cg.field_c, param1 + 1178);
+                param2 = b.substituteIndexedPlaceholders(new String[]{param2}, cg.field_c, param1 + 1178);
               }
               if (DiskCacheWorker.field_f) {
                 param2 = GameCanvas.field_c;

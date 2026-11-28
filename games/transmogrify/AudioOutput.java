@@ -410,7 +410,7 @@ class AudioOutput {
           if (var1 != 0) {
             field_b.field_a = true;
             while (field_b.field_d) {
-              pg.sleepMillis(50L, -122);
+              NineSliceSpriteRenderer.sleepMillis(50L, -122);
             }
             field_b = null;
           }

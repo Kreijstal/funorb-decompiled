@@ -5,7 +5,7 @@ final class je {
     static String field_b;
     static int[] field_a;
 
-    final static String a(int param0, String param1, String param2, char param3) {
+    final static String replaceCharacter(int param0, String param1, String param2, char param3) {
         StringBuilder discarded$4 = null;
         StringBuilder discarded$2 = null;
         StringBuilder discarded$3 = null;

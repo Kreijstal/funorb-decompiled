@@ -8,7 +8,7 @@ final class li {
     int field_e;
     static int field_d;
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean openHttpUrlOnWindows(String param0, byte param1) {
         String var2 = null;
         Exception var2_ref = null;
         RuntimeException var2_ref2 = null;

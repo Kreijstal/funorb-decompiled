@@ -248,7 +248,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.field_O = param0;
           this.field_N = new InteractiveWidget(gl.field_Jb, (WidgetEventListener) null);
           this.field_N.field_o = (WidgetRenderer) ((Object) new na());
-          var7 = StandardContentDialog.a(new String[]{this.getAgreementLinkOpeningTag(120), this.getAgreementLinkClosingTag(115)}, nj.field_a, 30496);
+          var7 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(120), this.getAgreementLinkClosingTag(115)}, nj.field_a, 30496);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(MusicPatchNode.field_C, 0, 0, 0, 0, 16777215, -1, 3, 0, MusicPatchNode.field_C.field_H, -1, 2147483647, true);
           this.field_L = new RichTextWidget(var7, var4);

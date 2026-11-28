@@ -92,7 +92,7 @@ abstract class rl extends oh {
         if (param0 == 1843275042) {
           return q.field_a[ma.field_n[param1]].field_e[0];
         }
-        rl.b(117, (byte) -122);
+        rl.sampleFixedPointSine(117, (byte) -122);
         return q.field_a[ma.field_n[param1]].field_e[0];
     }
 
@@ -126,7 +126,7 @@ abstract class rl extends oh {
         }
     }
 
-    final static int b(int param0, byte param1) {
+    final static int sampleFixedPointSine(int param0, byte param1) {
         param0 = param0 & 8191;
         if (param1 != -23) {
           return 95;

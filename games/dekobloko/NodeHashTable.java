@@ -224,7 +224,7 @@ final class NodeHashTable implements Iterable {
         return (Iterator) ((Object) new NodeHashTableIterator(this));
     }
 
-    final static void performAction1505(int integerArgument1) {
+    final static void recordMaximumHeapMegabytes(int integerArgument1) {
         try {
           Throwable caughtExceptionLocal1 = null;
           java.lang.reflect.Method methodLocal2 = null;

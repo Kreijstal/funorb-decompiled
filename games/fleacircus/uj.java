@@ -58,7 +58,7 @@ final class uj {
         throw new IllegalStateException();
     }
 
-    final static String a(char param0, String param1, int param2, String param3) {
+    final static String replaceCharacter(char param0, String param1, int param2, String param3) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;

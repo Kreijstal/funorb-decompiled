@@ -9,9 +9,9 @@ final class mm {
     static String field_e;
 
     final static int[] a(int param0, int param1, int param2) {
-        int var3 = GzipInflater.a(param1 ^ -105, param0);
+        int var3 = GzipInflater.sampleFixedPointSine(param1 ^ -105, param0);
         int var4 = rf.a(param0, 255);
-        int var5 = GzipInflater.a(110, param2);
+        int var5 = GzipInflater.sampleFixedPointSine(110, param2);
         if (param1 != -1) {
           mm.clearStaticReferences(44);
         }

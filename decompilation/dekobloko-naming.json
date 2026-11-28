@@ -41649,7 +41649,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#0"
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#0"
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#1",
@@ -41657,7 +41657,7 @@
       "to": "runtimeExceptionLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#1"
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#1"
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#10",
@@ -41665,7 +41665,7 @@
       "to": "stackClassLocal11",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#10"
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#10"
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#11",
@@ -41673,7 +41673,7 @@
       "to": "stackRuntimeExceptionLocal12",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#11"
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#11"
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#12",
@@ -41681,7 +41681,7 @@
       "to": "stackStringBuilderLocal13",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#12"
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#12"
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#13",
@@ -41689,7 +41689,7 @@
       "to": "stackStringLocal14",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#13"
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#13"
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#14",
@@ -41697,7 +41697,7 @@
       "to": "caughtExceptionLocal15",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#14"
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#14"
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#15",
@@ -41705,7 +41705,7 @@
       "to": "caughtParameterLocal16",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#15"
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#15"
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#2",
@@ -41713,7 +41713,7 @@
       "to": "stackClassLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#2"
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#2"
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#3",
@@ -41721,7 +41721,7 @@
       "to": "stackClassLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#3"
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#3"
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#4",
@@ -41729,7 +41729,7 @@
       "to": "stackClassLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#4"
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#4"
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#5",
@@ -41737,7 +41737,7 @@
       "to": "stackClassLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#5"
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#5"
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#6",
@@ -41745,7 +41745,7 @@
       "to": "stackClassLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#6"
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#6"
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#7",
@@ -41753,7 +41753,7 @@
       "to": "stackClassLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#7"
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#7"
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#8",
@@ -41761,7 +41761,7 @@
       "to": "stackClassLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#8"
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#8"
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#9",
@@ -41769,7 +41769,7 @@
       "to": "stackClassLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#9"
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#9"
     },
     {
       "symbol": "L:ch.a(ZI)V#0",
@@ -57385,7 +57385,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#0"
+      "renamedSymbol": "L:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#0"
     },
     {
       "symbol": "L:fc.a(BLjava/lang/String;)Z#1",
@@ -57393,7 +57393,7 @@
       "to": "stringLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#1"
+      "renamedSymbol": "L:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#1"
     },
     {
       "symbol": "L:fc.a(BLjava/lang/String;)Z#10",
@@ -57401,7 +57401,7 @@
       "to": "caughtParameterLocal11",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#10"
+      "renamedSymbol": "L:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#10"
     },
     {
       "symbol": "L:fc.a(BLjava/lang/String;)Z#2",
@@ -57409,7 +57409,7 @@
       "to": "exceptionLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#2"
+      "renamedSymbol": "L:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#2"
     },
     {
       "symbol": "L:fc.a(BLjava/lang/String;)Z#3",
@@ -57417,7 +57417,7 @@
       "to": "runtimeExceptionLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#3"
+      "renamedSymbol": "L:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#3"
     },
     {
       "symbol": "L:fc.a(BLjava/lang/String;)Z#4",
@@ -57425,7 +57425,7 @@
       "to": "integerLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#4"
+      "renamedSymbol": "L:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#4"
     },
     {
       "symbol": "L:fc.a(BLjava/lang/String;)Z#5",
@@ -57433,7 +57433,7 @@
       "to": "stackRuntimeExceptionLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#5"
+      "renamedSymbol": "L:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#5"
     },
     {
       "symbol": "L:fc.a(BLjava/lang/String;)Z#6",
@@ -57441,7 +57441,7 @@
       "to": "stackStringBuilderLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#6"
+      "renamedSymbol": "L:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#6"
     },
     {
       "symbol": "L:fc.a(BLjava/lang/String;)Z#7",
@@ -57449,7 +57449,7 @@
       "to": "stackStringLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#7"
+      "renamedSymbol": "L:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#7"
     },
     {
       "symbol": "L:fc.a(BLjava/lang/String;)Z#8",
@@ -57457,7 +57457,7 @@
       "to": "caughtExceptionLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#8"
+      "renamedSymbol": "L:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#8"
     },
     {
       "symbol": "L:fc.a(BLjava/lang/String;)Z#9",
@@ -57465,7 +57465,7 @@
       "to": "caughtParameterLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#9"
+      "renamedSymbol": "L:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#9"
     },
     {
       "symbol": "L:fc.a(IBZI)V#0",
@@ -71921,7 +71921,7 @@
       "to": "stackBooleanLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeBoolean0753(IC)Z#0"
+      "renamedSymbol": "L:MixedSupport063.isAsciiLetterOrDigit(IC)Z#0"
     },
     {
       "symbol": "L:j.a(IC)Z#1",
@@ -71929,7 +71929,7 @@
       "to": "stackBooleanLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeBoolean0753(IC)Z#1"
+      "renamedSymbol": "L:MixedSupport063.isAsciiLetterOrDigit(IC)Z#1"
     },
     {
       "symbol": "L:j.a(IC)Z#2",
@@ -71937,7 +71937,7 @@
       "to": "stackBooleanLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeBoolean0753(IC)Z#2"
+      "renamedSymbol": "L:MixedSupport063.isAsciiLetterOrDigit(IC)Z#2"
     },
     {
       "symbol": "L:j.a(IC)Z#3",
@@ -71945,7 +71945,7 @@
       "to": "stackBooleanLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeBoolean0753(IC)Z#3"
+      "renamedSymbol": "L:MixedSupport063.isAsciiLetterOrDigit(IC)Z#3"
     },
     {
       "symbol": "L:j.a(IILfd;IIJIZIIZZILjava/lang/String;)V#0",
@@ -72217,7 +72217,7 @@
       "to": "stringLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#0"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#0"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#1",
@@ -72225,7 +72225,7 @@
       "to": "printWriterLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#1"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#1"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#10",
@@ -72233,7 +72233,7 @@
       "to": "bufferedReaderLocal11",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#10"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#10"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#11",
@@ -72241,7 +72241,7 @@
       "to": "stringLocal12",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#11"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#11"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#12",
@@ -72249,7 +72249,7 @@
       "to": "stringLocal13",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#12"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#12"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#13",
@@ -72257,7 +72257,7 @@
       "to": "stringLocal14",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#13"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#13"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#14",
@@ -72265,7 +72265,7 @@
       "to": "stringLocal15",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#14"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#14"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#15",
@@ -72273,7 +72273,7 @@
       "to": "stringLocal16",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#15"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#15"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#16",
@@ -72281,7 +72281,7 @@
       "to": "stringLocal17",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#16"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#16"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#17",
@@ -72289,7 +72289,7 @@
       "to": "bufferedReaderLocal18",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#17"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#17"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#18",
@@ -72297,7 +72297,7 @@
       "to": "stringLocal19",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#18"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#18"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#19",
@@ -72305,7 +72305,7 @@
       "to": "bufferedReaderLocal20",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#19"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#19"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#2",
@@ -72313,7 +72313,7 @@
       "to": "stringLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#2"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#2"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#20",
@@ -72321,7 +72321,7 @@
       "to": "stringLocal21",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#20"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#20"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#21",
@@ -72329,7 +72329,7 @@
       "to": "stringLocal22",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#21"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#21"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#22",
@@ -72337,7 +72337,7 @@
       "to": "stringLocal23",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#22"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#22"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#23",
@@ -72345,7 +72345,7 @@
       "to": "stringLocal24",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#23"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#23"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#24",
@@ -72353,7 +72353,7 @@
       "to": "stringLocal25",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#24"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#24"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#25",
@@ -72361,7 +72361,7 @@
       "to": "stringLocal26",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#25"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#25"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#26",
@@ -72369,7 +72369,7 @@
       "to": "stringLocal27",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#26"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#26"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#27",
@@ -72377,7 +72377,7 @@
       "to": "integerLocal28",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#27"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#27"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#28",
@@ -72385,7 +72385,7 @@
       "to": "integerLocal29",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#28"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#28"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#29",
@@ -72393,7 +72393,7 @@
       "to": "integerLocal30",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#29"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#29"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#3",
@@ -72401,7 +72401,7 @@
       "to": "integerLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#3"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#3"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#30",
@@ -72409,7 +72409,7 @@
       "to": "stringLocal31",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#30"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#30"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#31",
@@ -72417,7 +72417,7 @@
       "to": "stringLocal32",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#31"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#31"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#32",
@@ -72425,7 +72425,7 @@
       "to": "stringLocal33",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#32"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#32"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#33",
@@ -72433,7 +72433,7 @@
       "to": "stringLocal34",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#33"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#33"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#34",
@@ -72441,7 +72441,7 @@
       "to": "stringLocal35",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#34"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#34"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#35",
@@ -72449,7 +72449,7 @@
       "to": "stringLocal36",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#35"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#35"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#36",
@@ -72457,7 +72457,7 @@
       "to": "stringLocal37",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#36"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#36"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#37",
@@ -72465,7 +72465,7 @@
       "to": "stringLocal38",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#37"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#37"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#38",
@@ -72473,7 +72473,7 @@
       "to": "stringLocal39",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#38"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#38"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#39",
@@ -72481,7 +72481,7 @@
       "to": "stringLocal40",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#39"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#39"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#4",
@@ -72489,7 +72489,7 @@
       "to": "integerLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#4"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#4"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#40",
@@ -72497,7 +72497,7 @@
       "to": "stringLocal41",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#40"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#40"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#41",
@@ -72505,7 +72505,7 @@
       "to": "stringLocal42",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#41"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#41"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#42",
@@ -72513,7 +72513,7 @@
       "to": "stringLocal43",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#42"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#42"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#43",
@@ -72521,7 +72521,7 @@
       "to": "stringLocal44",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#43"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#43"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#44",
@@ -72529,7 +72529,7 @@
       "to": "stringLocal45",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#44"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#44"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#45",
@@ -72537,7 +72537,7 @@
       "to": "stringLocal46",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#45"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#45"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#46",
@@ -72545,7 +72545,7 @@
       "to": "stringLocal47",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#46"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#46"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#47",
@@ -72553,7 +72553,7 @@
       "to": "stringLocal48",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#47"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#47"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#48",
@@ -72561,7 +72561,7 @@
       "to": "stringLocal49",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#48"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#48"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#49",
@@ -72569,7 +72569,7 @@
       "to": "stringLocal50",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#49"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#49"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#5",
@@ -72577,7 +72577,7 @@
       "to": "stringLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#5"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#5"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#50",
@@ -72585,7 +72585,7 @@
       "to": "stringLocal51",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#50"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#50"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#51",
@@ -72593,7 +72593,7 @@
       "to": "stringLocal52",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#51"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#51"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#52",
@@ -72601,7 +72601,7 @@
       "to": "stringLocal53",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#52"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#52"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#53",
@@ -72609,7 +72609,7 @@
       "to": "stringLocal54",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#53"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#53"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#54",
@@ -72617,7 +72617,7 @@
       "to": "stringLocal55",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#54"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#54"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#6",
@@ -72625,7 +72625,7 @@
       "to": "integerLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#6"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#6"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#7",
@@ -72633,7 +72633,7 @@
       "to": "integerLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#7"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#7"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#8",
@@ -72641,7 +72641,7 @@
       "to": "diagnosticSupport002Local9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#8"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#8"
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#9",
@@ -72649,7 +72649,7 @@
       "to": "stringWriterLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#9"
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#9"
     },
     {
       "symbol": "L:ja.<init>()V#0",
@@ -73161,7 +73161,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#0"
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#0"
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#1",
@@ -73169,7 +73169,7 @@
       "to": "stringLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#1"
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#1"
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#10",
@@ -73177,7 +73177,7 @@
       "to": "stackStringBuilderLocal11",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#10"
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#10"
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#11",
@@ -73185,7 +73185,7 @@
       "to": "stackStringLocal12",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#11"
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#11"
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#12",
@@ -73193,7 +73193,7 @@
       "to": "caughtExceptionLocal13",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#12"
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#12"
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#13",
@@ -73201,7 +73201,7 @@
       "to": "caughtParameterLocal14",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#13"
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#13"
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#2",
@@ -73209,7 +73209,7 @@
       "to": "runtimeExceptionLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#2"
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#2"
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#3",
@@ -73217,7 +73217,7 @@
       "to": "mixedSupport061ArrayLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#3"
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#3"
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#4",
@@ -73225,7 +73225,7 @@
       "to": "mixedSupport061Local5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#4"
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#4"
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#5",
@@ -73233,7 +73233,7 @@
       "to": "integerLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#5"
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#5"
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#6",
@@ -73241,7 +73241,7 @@
       "to": "stackMixedSupport061Local7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#6"
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#6"
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#7",
@@ -73249,7 +73249,7 @@
       "to": "stackMixedSupport061Local8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#7"
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#7"
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#8",
@@ -73257,7 +73257,7 @@
       "to": "stackMixedSupport061Local9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#8"
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#8"
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#9",
@@ -73265,7 +73265,7 @@
       "to": "stackRuntimeExceptionLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#9"
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#9"
     },
     {
       "symbol": "L:jb.a(Lw;Lw;Lw;ILw;)V#0",
@@ -86617,7 +86617,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#0"
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#0"
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#1",
@@ -86625,7 +86625,7 @@
       "to": "exceptionLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#1"
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#1"
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#10",
@@ -86633,7 +86633,7 @@
       "to": "caughtExceptionLocal11",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#10"
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#10"
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#11",
@@ -86641,7 +86641,7 @@
       "to": "caughtParameterLocal12",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#11"
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#11"
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#12",
@@ -86649,7 +86649,7 @@
       "to": "caughtParameterLocal13",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#12"
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#12"
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#2",
@@ -86657,7 +86657,7 @@
       "to": "runtimeExceptionLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#2"
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#2"
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#3",
@@ -86665,7 +86665,7 @@
       "to": "byteArrayLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#3"
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#3"
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#4",
@@ -86673,7 +86673,7 @@
       "to": "stringLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#4"
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#4"
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#5",
@@ -86681,7 +86681,7 @@
       "to": "stackStringLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#5"
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#5"
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#6",
@@ -86689,7 +86689,7 @@
       "to": "stackStringLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#6"
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#6"
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#7",
@@ -86697,7 +86697,7 @@
       "to": "stackRuntimeExceptionLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#7"
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#7"
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#8",
@@ -86705,7 +86705,7 @@
       "to": "stackStringBuilderLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#8"
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#8"
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#9",
@@ -86713,7 +86713,7 @@
       "to": "stackStringLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#9"
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#9"
     },
     {
       "symbol": "L:lj.a(I)V#0",
@@ -129849,7 +129849,7 @@
       "to": "caughtExceptionLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NodeHashTable.performAction1505(I)V#0"
+      "renamedSymbol": "L:NodeHashTable.recordMaximumHeapMegabytes(I)V#0"
     },
     {
       "symbol": "L:si.b(I)V#1",
@@ -129857,7 +129857,7 @@
       "to": "methodLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NodeHashTable.performAction1505(I)V#1"
+      "renamedSymbol": "L:NodeHashTable.recordMaximumHeapMegabytes(I)V#1"
     },
     {
       "symbol": "L:si.b(I)V#10",
@@ -129865,7 +129865,7 @@
       "to": "checkedExceptionLocal11",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NodeHashTable.performAction1505(I)V#10"
+      "renamedSymbol": "L:NodeHashTable.recordMaximumHeapMegabytes(I)V#10"
     },
     {
       "symbol": "L:si.b(I)V#2",
@@ -129873,7 +129873,7 @@
       "to": "exceptionLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NodeHashTable.performAction1505(I)V#2"
+      "renamedSymbol": "L:NodeHashTable.recordMaximumHeapMegabytes(I)V#2"
     },
     {
       "symbol": "L:si.b(I)V#3",
@@ -129881,7 +129881,7 @@
       "to": "runtimeLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NodeHashTable.performAction1505(I)V#3"
+      "renamedSymbol": "L:NodeHashTable.recordMaximumHeapMegabytes(I)V#3"
     },
     {
       "symbol": "L:si.b(I)V#4",
@@ -129889,7 +129889,7 @@
       "to": "throwableLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NodeHashTable.performAction1505(I)V#4"
+      "renamedSymbol": "L:NodeHashTable.recordMaximumHeapMegabytes(I)V#4"
     },
     {
       "symbol": "L:si.b(I)V#5",
@@ -129897,7 +129897,7 @@
       "to": "longLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NodeHashTable.performAction1505(I)V#5"
+      "renamedSymbol": "L:NodeHashTable.recordMaximumHeapMegabytes(I)V#5"
     },
     {
       "symbol": "L:si.b(I)V#6",
@@ -129905,7 +129905,7 @@
       "to": "objectArrayLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NodeHashTable.performAction1505(I)V#6"
+      "renamedSymbol": "L:NodeHashTable.recordMaximumHeapMegabytes(I)V#6"
     },
     {
       "symbol": "L:si.b(I)V#7",
@@ -129913,7 +129913,7 @@
       "to": "caughtParameterLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NodeHashTable.performAction1505(I)V#7"
+      "renamedSymbol": "L:NodeHashTable.recordMaximumHeapMegabytes(I)V#7"
     },
     {
       "symbol": "L:si.b(I)V#8",
@@ -129921,7 +129921,7 @@
       "to": "caughtParameterLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NodeHashTable.performAction1505(I)V#8"
+      "renamedSymbol": "L:NodeHashTable.recordMaximumHeapMegabytes(I)V#8"
     },
     {
       "symbol": "L:si.b(I)V#9",
@@ -129929,7 +129929,7 @@
       "to": "uncheckedExceptionLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NodeHashTable.performAction1505(I)V#9"
+      "renamedSymbol": "L:NodeHashTable.recordMaximumHeapMegabytes(I)V#9"
     },
     {
       "symbol": "L:si.d(I)V#0",
@@ -140673,7 +140673,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#0"
+      "renamedSymbol": "L:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#0"
     },
     {
       "symbol": "L:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#1",
@@ -140681,7 +140681,7 @@
       "to": "integerLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#1"
+      "renamedSymbol": "L:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#1"
     },
     {
       "symbol": "L:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#2",
@@ -140689,7 +140689,7 @@
       "to": "runtimeExceptionLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#2"
+      "renamedSymbol": "L:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#2"
     },
     {
       "symbol": "L:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#3",
@@ -140697,7 +140697,7 @@
       "to": "integerLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#3"
+      "renamedSymbol": "L:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#3"
     },
     {
       "symbol": "L:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#4",
@@ -140705,7 +140705,7 @@
       "to": "stackStringBuilderLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#4"
+      "renamedSymbol": "L:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#4"
     },
     {
       "symbol": "L:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#5",
@@ -140713,7 +140713,7 @@
       "to": "stackRuntimeExceptionLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#5"
+      "renamedSymbol": "L:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#5"
     },
     {
       "symbol": "L:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#6",
@@ -140721,7 +140721,7 @@
       "to": "stackStringBuilderLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#6"
+      "renamedSymbol": "L:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#6"
     },
     {
       "symbol": "L:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#7",
@@ -140729,7 +140729,7 @@
       "to": "stackStringLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#7"
+      "renamedSymbol": "L:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#7"
     },
     {
       "symbol": "L:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#8",
@@ -140737,7 +140737,7 @@
       "to": "caughtExceptionLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#8"
+      "renamedSymbol": "L:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#8"
     },
     {
       "symbol": "L:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#9",
@@ -140745,7 +140745,7 @@
       "to": "caughtParameterLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#9"
+      "renamedSymbol": "L:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#9"
     },
     {
       "symbol": "L:vg.a(B)V#0",
@@ -149446,10 +149446,10 @@
     {
       "symbol": "M:cg.a(Ljava/lang/String;B)Ljava/lang/Class;",
       "originalName": "a",
-      "to": "computeClass0246",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;"
+      "to": "resolveTypeDescriptor",
+      "evidence": "Source-purpose review: Returns the Java class for a primitive descriptor or for the named reference type.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;"
     },
     {
       "symbol": "M:cg.a(Z)V",
@@ -151918,10 +151918,10 @@
     {
       "symbol": "M:fc.a(BLjava/lang/String;)Z",
       "originalName": "a",
-      "to": "computeBoolean0504",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z"
+      "to": "openHttpUrlOnWindows",
+      "evidence": "Source-purpose review: Opens an HTTP or HTTPS URL through the Windows launcher after checking its character set.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z"
     },
     {
       "symbol": "M:fc.a(I)V",
@@ -152230,10 +152230,10 @@
     {
       "symbol": "M:fl.a(CB)Z",
       "originalName": "a",
-      "to": "computeBoolean0534",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport042.computeBoolean0534(CB)Z"
+      "to": "isAsciiDigit",
+      "evidence": "Source-purpose review: Checks whether the character is an ASCII decimal digit.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MixedSupport042.isAsciiDigit(CB)Z"
     },
     {
       "symbol": "M:fl.a(I)V",
@@ -154262,10 +154262,10 @@
     {
       "symbol": "M:ij.a(ILjava/applet/Applet;)V",
       "originalName": "a",
-      "to": "performAction0729",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport061.performAction0729(ILjava/applet/Applet;)V"
+      "to": "rememberLoginMethod",
+      "evidence": "Source-purpose review: Writes the login method’s stored token to the remembered-method cookie.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MixedSupport061.rememberLoginMethod(ILjava/applet/Applet;)V"
     },
     {
       "symbol": "M:ij.a(ILjava/lang/CharSequence;)Ljava/lang/String;",
@@ -154494,10 +154494,10 @@
     {
       "symbol": "M:j.a(IC)Z",
       "originalName": "a",
-      "to": "computeBoolean0753",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport063.computeBoolean0753(IC)Z"
+      "to": "isAsciiLetterOrDigit",
+      "evidence": "Source-purpose review: Checks whether the character is an ASCII letter or decimal digit.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MixedSupport063.isAsciiLetterOrDigit(IC)Z"
     },
     {
       "symbol": "M:j.a(IILfd;IIJIZIIZZILjava/lang/String;)V",
@@ -154518,10 +154518,10 @@
     {
       "symbol": "M:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;",
       "originalName": "a",
-      "to": "computeString0756",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;"
+      "to": "formatCompactExceptionTrace",
+      "evidence": "Source-purpose review: Converts a throwable’s stack trace to a compact string for client diagnostics.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;"
     },
     {
       "symbol": "M:j.a(Z)V",
@@ -154598,10 +154598,10 @@
     {
       "symbol": "M:jb.a(Ljava/applet/Applet;I)Lij;",
       "originalName": "a",
-      "to": "computeMixedSupport0610765",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;"
+      "to": "readRememberedLoginMethod",
+      "evidence": "Source-purpose review: Reads the remembered login-method cookie and resolves it to a supported method.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;"
     },
     {
       "symbol": "M:jb.a(Ljava/lang/String;B)V",
@@ -156678,10 +156678,10 @@
     {
       "symbol": "M:li.a(IILwl;)Ljava/lang/String;",
       "originalName": "a",
-      "to": "computeString0958",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;"
+      "to": "readHuffmanCompressedText",
+      "evidence": "Source-purpose review: Reads the clipped length, decodes Huffman bytes and advances by the compressed bytes consumed before converting the decoded bytes to text.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;"
     },
     {
       "symbol": "M:lj.a(I)V",
@@ -162894,10 +162894,10 @@
     {
       "symbol": "M:si.b(I)V",
       "originalName": "b",
-      "to": "performAction1505",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:NodeHashTable.performAction1505(I)V"
+      "to": "recordMaximumHeapMegabytes",
+      "evidence": "Source-purpose review: Reads the JVM maximum heap size and stores it in megabytes for client configuration.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:NodeHashTable.recordMaximumHeapMegabytes(I)V"
     },
     {
       "symbol": "M:si.c(I)Z",
@@ -164926,10 +164926,10 @@
     {
       "symbol": "M:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;",
       "originalName": "a",
-      "to": "computeStringBuilder1715",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;"
+      "to": "resizeBuilderWithPadding",
+      "evidence": "Source-purpose review: Changes the length of the builder and fills newly added positions with the supplied padding character.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;"
     },
     {
       "symbol": "M:vg.a(B)V",
@@ -172721,7 +172721,7 @@
       "to": "stringArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#0"
+      "renamedSymbol": "P:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#0"
     },
     {
       "symbol": "P:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#1",
@@ -172729,7 +172729,7 @@
       "to": "byteArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#1"
+      "renamedSymbol": "P:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#1"
     },
     {
       "symbol": "P:cg.a(Z)V#0",
@@ -181129,7 +181129,7 @@
       "to": "byteArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#0"
+      "renamedSymbol": "P:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#0"
     },
     {
       "symbol": "P:fc.a(BLjava/lang/String;)Z#1",
@@ -181137,7 +181137,7 @@
       "to": "stringArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#1"
+      "renamedSymbol": "P:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#1"
     },
     {
       "symbol": "P:fc.a(I)V#0",
@@ -181985,7 +181985,7 @@
       "to": "characterArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport042.computeBoolean0534(CB)Z#0"
+      "renamedSymbol": "P:MixedSupport042.isAsciiDigit(CB)Z#0"
     },
     {
       "symbol": "P:fl.a(CB)Z#1",
@@ -181993,7 +181993,7 @@
       "to": "byteArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport042.computeBoolean0534(CB)Z#1"
+      "renamedSymbol": "P:MixedSupport042.isAsciiDigit(CB)Z#1"
     },
     {
       "symbol": "P:fl.a(I)V#0",
@@ -188169,7 +188169,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport061.performAction0729(ILjava/applet/Applet;)V#0"
+      "renamedSymbol": "P:MixedSupport061.rememberLoginMethod(ILjava/applet/Applet;)V#0"
     },
     {
       "symbol": "P:ij.a(ILjava/applet/Applet;)V#1",
@@ -188177,7 +188177,7 @@
       "to": "appletArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport061.performAction0729(ILjava/applet/Applet;)V#1"
+      "renamedSymbol": "P:MixedSupport061.rememberLoginMethod(ILjava/applet/Applet;)V#1"
     },
     {
       "symbol": "P:ij.a(ILjava/lang/CharSequence;)Ljava/lang/String;#0",
@@ -189033,7 +189033,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport063.computeBoolean0753(IC)Z#0"
+      "renamedSymbol": "P:MixedSupport063.isAsciiLetterOrDigit(IC)Z#0"
     },
     {
       "symbol": "P:j.a(IC)Z#1",
@@ -189041,7 +189041,7 @@
       "to": "characterArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport063.computeBoolean0753(IC)Z#1"
+      "renamedSymbol": "P:MixedSupport063.isAsciiLetterOrDigit(IC)Z#1"
     },
     {
       "symbol": "P:j.a(IILfd;IIJIZIIZZILjava/lang/String;)V#0",
@@ -189193,7 +189193,7 @@
       "to": "throwableArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#0"
+      "renamedSymbol": "P:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#0"
     },
     {
       "symbol": "P:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#1",
@@ -189201,7 +189201,7 @@
       "to": "byteArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#1"
+      "renamedSymbol": "P:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#1"
     },
     {
       "symbol": "P:j.a(Z)V#0",
@@ -189361,7 +189361,7 @@
       "to": "appletArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#0"
+      "renamedSymbol": "P:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#0"
     },
     {
       "symbol": "P:jb.a(Ljava/applet/Applet;I)Lij;#1",
@@ -189369,7 +189369,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#1"
+      "renamedSymbol": "P:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#1"
     },
     {
       "symbol": "P:jb.a(Ljava/lang/String;B)V#0",
@@ -195089,7 +195089,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#0"
+      "renamedSymbol": "P:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#0"
     },
     {
       "symbol": "P:li.a(IILwl;)Ljava/lang/String;#1",
@@ -195097,7 +195097,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#1"
+      "renamedSymbol": "P:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#1"
     },
     {
       "symbol": "P:li.a(IILwl;)Ljava/lang/String;#2",
@@ -195105,7 +195105,7 @@
       "to": "packetBufferArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#2"
+      "renamedSymbol": "P:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#2"
     },
     {
       "symbol": "P:lj.a(I)V#0",
@@ -214105,7 +214105,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:NodeHashTable.performAction1505(I)V#0"
+      "renamedSymbol": "P:NodeHashTable.recordMaximumHeapMegabytes(I)V#0"
     },
     {
       "symbol": "P:si.c(I)Z#0",
@@ -218993,7 +218993,7 @@
       "to": "stringBuilderArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#0"
+      "renamedSymbol": "P:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#0"
     },
     {
       "symbol": "P:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#1",
@@ -219001,7 +219001,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#1"
+      "renamedSymbol": "P:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#1"
     },
     {
       "symbol": "P:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#2",
@@ -219009,7 +219009,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#2"
+      "renamedSymbol": "P:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#2"
     },
     {
       "symbol": "P:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#3",
@@ -219017,7 +219017,7 @@
       "to": "characterArgument4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#3"
+      "renamedSymbol": "P:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#3"
     },
     {
       "symbol": "P:vg.a(B)V#0",
@@ -280517,7 +280517,7 @@
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#0",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#0",
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#0",
       "originalName": "var2_int",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -280528,7 +280528,7 @@
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#1",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#1",
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#1",
       "originalName": "var2",
       "renamedName": "runtimeExceptionLocal2",
       "declaration": {
@@ -280539,7 +280539,7 @@
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#10",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#10",
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#10",
       "originalName": "stackIn_28_0",
       "renamedName": "stackClassLocal11",
       "declaration": {
@@ -280550,7 +280550,7 @@
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#11",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#11",
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#11",
       "originalName": "stackIn_31_0",
       "renamedName": "stackRuntimeExceptionLocal12",
       "declaration": {
@@ -280561,7 +280561,7 @@
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#12",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#12",
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#12",
       "originalName": "stackIn_31_1",
       "renamedName": "stackStringBuilderLocal13",
       "declaration": {
@@ -280572,7 +280572,7 @@
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#13",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#13",
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#13",
       "originalName": "stackIn_32_2",
       "renamedName": "stackStringLocal14",
       "declaration": {
@@ -280583,7 +280583,7 @@
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#14",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#14",
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#14",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal15",
       "declaration": {
@@ -280594,7 +280594,7 @@
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#15",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#15",
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#15",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal16",
       "declaration": {
@@ -280605,7 +280605,7 @@
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#2",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#2",
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#2",
       "originalName": "stackIn_3_0",
       "renamedName": "stackClassLocal3",
       "declaration": {
@@ -280616,7 +280616,7 @@
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#3",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#3",
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#3",
       "originalName": "stackIn_7_0",
       "renamedName": "stackClassLocal4",
       "declaration": {
@@ -280627,7 +280627,7 @@
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#4",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#4",
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#4",
       "originalName": "stackIn_10_0",
       "renamedName": "stackClassLocal5",
       "declaration": {
@@ -280638,7 +280638,7 @@
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#5",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#5",
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#5",
       "originalName": "stackIn_13_0",
       "renamedName": "stackClassLocal6",
       "declaration": {
@@ -280649,7 +280649,7 @@
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#6",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#6",
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#6",
       "originalName": "stackIn_16_0",
       "renamedName": "stackClassLocal7",
       "declaration": {
@@ -280660,7 +280660,7 @@
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#7",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#7",
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#7",
       "originalName": "stackIn_20_0",
       "renamedName": "stackClassLocal8",
       "declaration": {
@@ -280671,7 +280671,7 @@
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#8",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#8",
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#8",
       "originalName": "stackIn_23_0",
       "renamedName": "stackClassLocal9",
       "declaration": {
@@ -280682,7 +280682,7 @@
     },
     {
       "symbol": "L:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#9",
-      "renamedSymbol": "L:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#9",
+      "renamedSymbol": "L:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#9",
       "originalName": "stackIn_26_0",
       "renamedName": "stackClassLocal10",
       "declaration": {
@@ -302737,7 +302737,7 @@
     },
     {
       "symbol": "L:fc.a(BLjava/lang/String;)Z#0",
-      "renamedSymbol": "L:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#0",
+      "renamedSymbol": "L:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#0",
       "originalName": "var3",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -302748,7 +302748,7 @@
     },
     {
       "symbol": "L:fc.a(BLjava/lang/String;)Z#1",
-      "renamedSymbol": "L:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#1",
+      "renamedSymbol": "L:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#1",
       "originalName": "var2",
       "renamedName": "stringLocal2",
       "declaration": {
@@ -302759,7 +302759,7 @@
     },
     {
       "symbol": "L:fc.a(BLjava/lang/String;)Z#10",
-      "renamedSymbol": "L:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#10",
+      "renamedSymbol": "L:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#10",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "caughtParameterLocal11",
       "declaration": {
@@ -302770,7 +302770,7 @@
     },
     {
       "symbol": "L:fc.a(BLjava/lang/String;)Z#2",
-      "renamedSymbol": "L:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#2",
+      "renamedSymbol": "L:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#2",
       "originalName": "var2_ref",
       "renamedName": "exceptionLocal3",
       "declaration": {
@@ -302781,7 +302781,7 @@
     },
     {
       "symbol": "L:fc.a(BLjava/lang/String;)Z#3",
-      "renamedSymbol": "L:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#3",
+      "renamedSymbol": "L:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#3",
       "originalName": "var2_ref2",
       "renamedName": "runtimeExceptionLocal4",
       "declaration": {
@@ -302792,7 +302792,7 @@
     },
     {
       "symbol": "L:fc.a(BLjava/lang/String;)Z#4",
-      "renamedSymbol": "L:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#4",
+      "renamedSymbol": "L:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#4",
       "originalName": "var4",
       "renamedName": "integerLocal5",
       "declaration": {
@@ -302803,7 +302803,7 @@
     },
     {
       "symbol": "L:fc.a(BLjava/lang/String;)Z#5",
-      "renamedSymbol": "L:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#5",
+      "renamedSymbol": "L:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#5",
       "originalName": "stackIn_25_0",
       "renamedName": "stackRuntimeExceptionLocal6",
       "declaration": {
@@ -302814,7 +302814,7 @@
     },
     {
       "symbol": "L:fc.a(BLjava/lang/String;)Z#6",
-      "renamedSymbol": "L:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#6",
+      "renamedSymbol": "L:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#6",
       "originalName": "stackIn_25_1",
       "renamedName": "stackStringBuilderLocal7",
       "declaration": {
@@ -302825,7 +302825,7 @@
     },
     {
       "symbol": "L:fc.a(BLjava/lang/String;)Z#7",
-      "renamedSymbol": "L:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#7",
+      "renamedSymbol": "L:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#7",
       "originalName": "stackIn_26_2",
       "renamedName": "stackStringLocal8",
       "declaration": {
@@ -302836,7 +302836,7 @@
     },
     {
       "symbol": "L:fc.a(BLjava/lang/String;)Z#8",
-      "renamedSymbol": "L:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#8",
+      "renamedSymbol": "L:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#8",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal9",
       "declaration": {
@@ -302847,7 +302847,7 @@
     },
     {
       "symbol": "L:fc.a(BLjava/lang/String;)Z#9",
-      "renamedSymbol": "L:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#9",
+      "renamedSymbol": "L:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#9",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal10",
       "declaration": {
@@ -320722,7 +320722,7 @@
     },
     {
       "symbol": "L:ij.a(ILjava/applet/Applet;)V#0",
-      "renamedSymbol": "L:MixedSupport061.performAction0729(ILjava/applet/Applet;)V#0",
+      "renamedSymbol": "L:MixedSupport061.rememberLoginMethod(ILjava/applet/Applet;)V#0",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -323516,7 +323516,7 @@
     },
     {
       "symbol": "L:j.a(IC)Z#0",
-      "renamedSymbol": "L:MixedSupport063.computeBoolean0753(IC)Z#0",
+      "renamedSymbol": "L:MixedSupport063.isAsciiLetterOrDigit(IC)Z#0",
       "originalName": "stackIn_9_0",
       "renamedName": "stackBooleanLocal1",
       "declaration": {
@@ -323527,7 +323527,7 @@
     },
     {
       "symbol": "L:j.a(IC)Z#1",
-      "renamedSymbol": "L:MixedSupport063.computeBoolean0753(IC)Z#1",
+      "renamedSymbol": "L:MixedSupport063.isAsciiLetterOrDigit(IC)Z#1",
       "originalName": "stackIn_28_0",
       "renamedName": "stackBooleanLocal2",
       "declaration": {
@@ -323538,7 +323538,7 @@
     },
     {
       "symbol": "L:j.a(IC)Z#2",
-      "renamedSymbol": "L:MixedSupport063.computeBoolean0753(IC)Z#2",
+      "renamedSymbol": "L:MixedSupport063.isAsciiLetterOrDigit(IC)Z#2",
       "originalName": "stackIn_50_0",
       "renamedName": "stackBooleanLocal3",
       "declaration": {
@@ -323549,7 +323549,7 @@
     },
     {
       "symbol": "L:j.a(IC)Z#3",
-      "renamedSymbol": "L:MixedSupport063.computeBoolean0753(IC)Z#3",
+      "renamedSymbol": "L:MixedSupport063.isAsciiLetterOrDigit(IC)Z#3",
       "originalName": "stackIn_64_0",
       "renamedName": "stackBooleanLocal4",
       "declaration": {
@@ -323956,7 +323956,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#0",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#0",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#0",
       "originalName": "var2",
       "renamedName": "stringLocal1",
       "declaration": {
@@ -323967,7 +323967,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#1",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#1",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#1",
       "originalName": "var4",
       "renamedName": "printWriterLocal2",
       "declaration": {
@@ -323978,7 +323978,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#10",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#10",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#10",
       "originalName": "var20",
       "renamedName": "bufferedReaderLocal11",
       "declaration": {
@@ -323989,7 +323989,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#11",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#11",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#11",
       "originalName": "var21",
       "renamedName": "stringLocal12",
       "declaration": {
@@ -324000,7 +324000,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#12",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#12",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#12",
       "originalName": "var22",
       "renamedName": "stringLocal13",
       "declaration": {
@@ -324011,7 +324011,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#13",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#13",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#13",
       "originalName": "var23",
       "renamedName": "stringLocal14",
       "declaration": {
@@ -324022,7 +324022,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#14",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#14",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#14",
       "originalName": "var24",
       "renamedName": "stringLocal15",
       "declaration": {
@@ -324033,7 +324033,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#15",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#15",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#15",
       "originalName": "var25",
       "renamedName": "stringLocal16",
       "declaration": {
@@ -324044,7 +324044,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#16",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#16",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#16",
       "originalName": "var26",
       "renamedName": "stringLocal17",
       "declaration": {
@@ -324055,7 +324055,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#17",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#17",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#17",
       "originalName": "var6",
       "renamedName": "bufferedReaderLocal18",
       "declaration": {
@@ -324066,7 +324066,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#18",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#18",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#18",
       "originalName": "var7",
       "renamedName": "stringLocal19",
       "declaration": {
@@ -324077,7 +324077,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#19",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#19",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#19",
       "originalName": "var27",
       "renamedName": "bufferedReaderLocal20",
       "declaration": {
@@ -324088,7 +324088,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#2",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#2",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#2",
       "originalName": "var5",
       "renamedName": "stringLocal3",
       "declaration": {
@@ -324099,7 +324099,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#20",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#20",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#20",
       "originalName": "var28",
       "renamedName": "stringLocal21",
       "declaration": {
@@ -324110,7 +324110,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#21",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#21",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#21",
       "originalName": "var29",
       "renamedName": "stringLocal22",
       "declaration": {
@@ -324121,7 +324121,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#22",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#22",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#22",
       "originalName": "var30",
       "renamedName": "stringLocal23",
       "declaration": {
@@ -324132,7 +324132,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#23",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#23",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#23",
       "originalName": "var31",
       "renamedName": "stringLocal24",
       "declaration": {
@@ -324143,7 +324143,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#24",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#24",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#24",
       "originalName": "var32",
       "renamedName": "stringLocal25",
       "declaration": {
@@ -324154,7 +324154,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#25",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#25",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#25",
       "originalName": "var33",
       "renamedName": "stringLocal26",
       "declaration": {
@@ -324165,7 +324165,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#26",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#26",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#26",
       "originalName": "var37",
       "renamedName": "stringLocal27",
       "declaration": {
@@ -324176,7 +324176,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#27",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#27",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#27",
       "originalName": "var9Lifetime1",
       "renamedName": "integerLocal28",
       "declaration": {
@@ -324187,7 +324187,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#28",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#28",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#28",
       "originalName": "var10Lifetime1",
       "renamedName": "integerLocal29",
       "declaration": {
@@ -324198,7 +324198,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#29",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#29",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#29",
       "originalName": "var12Lifetime1",
       "renamedName": "integerLocal30",
       "declaration": {
@@ -324209,7 +324209,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#3",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#3",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#3",
       "originalName": "var9",
       "renamedName": "integerLocal4",
       "declaration": {
@@ -324220,7 +324220,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#30",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#30",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#30",
       "originalName": "var2Lifetime1",
       "renamedName": "stringLocal31",
       "declaration": {
@@ -324231,7 +324231,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#31",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#31",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#31",
       "originalName": "var2Lifetime2",
       "renamedName": "stringLocal32",
       "declaration": {
@@ -324242,7 +324242,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#32",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#32",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#32",
       "originalName": "var2Lifetime3",
       "renamedName": "stringLocal33",
       "declaration": {
@@ -324253,7 +324253,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#33",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#33",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#33",
       "originalName": "var2Lifetime4",
       "renamedName": "stringLocal34",
       "declaration": {
@@ -324264,7 +324264,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#34",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#34",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#34",
       "originalName": "var2Lifetime5",
       "renamedName": "stringLocal35",
       "declaration": {
@@ -324275,7 +324275,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#35",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#35",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#35",
       "originalName": "var11Lifetime1",
       "renamedName": "stringLocal36",
       "declaration": {
@@ -324286,7 +324286,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#36",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#36",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#36",
       "originalName": "var11Lifetime2",
       "renamedName": "stringLocal37",
       "declaration": {
@@ -324297,7 +324297,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#37",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#37",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#37",
       "originalName": "var11Lifetime3",
       "renamedName": "stringLocal38",
       "declaration": {
@@ -324308,7 +324308,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#38",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#38",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#38",
       "originalName": "var11Lifetime4",
       "renamedName": "stringLocal39",
       "declaration": {
@@ -324319,7 +324319,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#39",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#39",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#39",
       "originalName": "var11Lifetime5",
       "renamedName": "stringLocal40",
       "declaration": {
@@ -324330,7 +324330,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#4",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#4",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#4",
       "originalName": "var10",
       "renamedName": "integerLocal5",
       "declaration": {
@@ -324341,7 +324341,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#40",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#40",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#40",
       "originalName": "var2Lifetime2Lifetime1",
       "renamedName": "stringLocal41",
       "declaration": {
@@ -324352,7 +324352,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#41",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#41",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#41",
       "originalName": "var2Lifetime5Lifetime1",
       "renamedName": "stringLocal42",
       "declaration": {
@@ -324363,7 +324363,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#42",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#42",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#42",
       "originalName": "var2Lifetime5Lifetime2",
       "renamedName": "stringLocal43",
       "declaration": {
@@ -324374,7 +324374,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#43",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#43",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#43",
       "originalName": "var2Lifetime5Lifetime3",
       "renamedName": "stringLocal44",
       "declaration": {
@@ -324385,7 +324385,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#44",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#44",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#44",
       "originalName": "var2Lifetime5Lifetime4",
       "renamedName": "stringLocal45",
       "declaration": {
@@ -324396,7 +324396,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#45",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#45",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#45",
       "originalName": "var2Lifetime5Lifetime5",
       "renamedName": "stringLocal46",
       "declaration": {
@@ -324407,7 +324407,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#46",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#46",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#46",
       "originalName": "var2Lifetime5Lifetime6",
       "renamedName": "stringLocal47",
       "declaration": {
@@ -324418,7 +324418,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#47",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#47",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#47",
       "originalName": "var2Lifetime5Lifetime7",
       "renamedName": "stringLocal48",
       "declaration": {
@@ -324429,7 +324429,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#48",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#48",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#48",
       "originalName": "var2Lifetime5Lifetime8",
       "renamedName": "stringLocal49",
       "declaration": {
@@ -324440,7 +324440,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#49",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#49",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#49",
       "originalName": "var2Lifetime5Lifetime9",
       "renamedName": "stringLocal50",
       "declaration": {
@@ -324451,7 +324451,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#5",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#5",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#5",
       "originalName": "var11",
       "renamedName": "stringLocal6",
       "declaration": {
@@ -324462,7 +324462,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#50",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#50",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#50",
       "originalName": "var2Lifetime5Lifetime10",
       "renamedName": "stringLocal51",
       "declaration": {
@@ -324473,7 +324473,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#51",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#51",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#51",
       "originalName": "var2Lifetime5Lifetime11",
       "renamedName": "stringLocal52",
       "declaration": {
@@ -324484,7 +324484,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#52",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#52",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#52",
       "originalName": "var2Lifetime5Lifetime12",
       "renamedName": "stringLocal53",
       "declaration": {
@@ -324495,7 +324495,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#53",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#53",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#53",
       "originalName": "var11Lifetime2Lifetime1",
       "renamedName": "stringLocal54",
       "declaration": {
@@ -324506,7 +324506,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#54",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#54",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#54",
       "originalName": "var11Lifetime5Lifetime1",
       "renamedName": "stringLocal55",
       "declaration": {
@@ -324517,7 +324517,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#6",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#6",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#6",
       "originalName": "var12",
       "renamedName": "integerLocal7",
       "declaration": {
@@ -324528,7 +324528,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#7",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#7",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#7",
       "originalName": "var13",
       "renamedName": "integerLocal8",
       "declaration": {
@@ -324539,7 +324539,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#8",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#8",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#8",
       "originalName": "var14",
       "renamedName": "diagnosticSupport002Local9",
       "declaration": {
@@ -324550,7 +324550,7 @@
     },
     {
       "symbol": "L:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#9",
-      "renamedSymbol": "L:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#9",
+      "renamedSymbol": "L:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#9",
       "originalName": "var15",
       "renamedName": "stringWriterLocal10",
       "declaration": {
@@ -325276,7 +325276,7 @@
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#0",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#0",
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#0",
       "originalName": "var4",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -325287,7 +325287,7 @@
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#1",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#1",
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#1",
       "originalName": "var2",
       "renamedName": "stringLocal2",
       "declaration": {
@@ -325298,7 +325298,7 @@
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#10",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#10",
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#10",
       "originalName": "stackIn_17_1",
       "renamedName": "stackStringBuilderLocal11",
       "declaration": {
@@ -325309,7 +325309,7 @@
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#11",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#11",
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#11",
       "originalName": "stackIn_18_2",
       "renamedName": "stackStringLocal12",
       "declaration": {
@@ -325320,7 +325320,7 @@
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#12",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#12",
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#12",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal13",
       "declaration": {
@@ -325331,7 +325331,7 @@
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#13",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#13",
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#13",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal14",
       "declaration": {
@@ -325342,7 +325342,7 @@
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#2",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#2",
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#2",
       "originalName": "var2_ref",
       "renamedName": "runtimeExceptionLocal3",
       "declaration": {
@@ -325353,7 +325353,7 @@
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#3",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#3",
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#3",
       "originalName": "var3",
       "renamedName": "mixedSupport061ArrayLocal4",
       "declaration": {
@@ -325364,7 +325364,7 @@
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#4",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#4",
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#4",
       "originalName": "var5",
       "renamedName": "mixedSupport061Local5",
       "declaration": {
@@ -325375,7 +325375,7 @@
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#5",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#5",
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#5",
       "originalName": "var6",
       "renamedName": "integerLocal6",
       "declaration": {
@@ -325386,7 +325386,7 @@
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#6",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#6",
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#6",
       "originalName": "stackIn_3_0",
       "renamedName": "stackMixedSupport061Local7",
       "declaration": {
@@ -325397,7 +325397,7 @@
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#7",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#7",
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#7",
       "originalName": "stackIn_11_0",
       "renamedName": "stackMixedSupport061Local8",
       "declaration": {
@@ -325408,7 +325408,7 @@
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#8",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#8",
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#8",
       "originalName": "stackIn_14_0",
       "renamedName": "stackMixedSupport061Local9",
       "declaration": {
@@ -325419,7 +325419,7 @@
     },
     {
       "symbol": "L:jb.a(Ljava/applet/Applet;I)Lij;#9",
-      "renamedSymbol": "L:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#9",
+      "renamedSymbol": "L:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#9",
       "originalName": "stackIn_17_0",
       "renamedName": "stackRuntimeExceptionLocal10",
       "declaration": {
@@ -344262,7 +344262,7 @@
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#0",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#0",
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#0",
       "originalName": "var3_int",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -344273,7 +344273,7 @@
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#1",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#1",
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#1",
       "originalName": "var3",
       "renamedName": "exceptionLocal2",
       "declaration": {
@@ -344284,7 +344284,7 @@
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#10",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#10",
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#10",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal11",
       "declaration": {
@@ -344295,7 +344295,7 @@
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#11",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#11",
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#11",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal12",
       "declaration": {
@@ -344306,7 +344306,7 @@
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#12",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#12",
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#12",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "caughtParameterLocal13",
       "declaration": {
@@ -344317,7 +344317,7 @@
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#2",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#2",
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#2",
       "originalName": "var3_ref",
       "renamedName": "runtimeExceptionLocal3",
       "declaration": {
@@ -344328,7 +344328,7 @@
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#3",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#3",
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#3",
       "originalName": "var4",
       "renamedName": "byteArrayLocal4",
       "declaration": {
@@ -344339,7 +344339,7 @@
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#4",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#4",
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#4",
       "originalName": "var5",
       "renamedName": "stringLocal5",
       "declaration": {
@@ -344350,7 +344350,7 @@
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#5",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#5",
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#5",
       "originalName": "stackIn_4_0",
       "renamedName": "stackStringLocal6",
       "declaration": {
@@ -344361,7 +344361,7 @@
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#6",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#6",
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#6",
       "originalName": "stackIn_6_0",
       "renamedName": "stackStringLocal7",
       "declaration": {
@@ -344372,7 +344372,7 @@
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#7",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#7",
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#7",
       "originalName": "stackIn_9_0",
       "renamedName": "stackRuntimeExceptionLocal8",
       "declaration": {
@@ -344383,7 +344383,7 @@
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#8",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#8",
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#8",
       "originalName": "stackIn_9_1",
       "renamedName": "stackStringBuilderLocal9",
       "declaration": {
@@ -344394,7 +344394,7 @@
     },
     {
       "symbol": "L:li.a(IILwl;)Ljava/lang/String;#9",
-      "renamedSymbol": "L:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#9",
+      "renamedSymbol": "L:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#9",
       "originalName": "stackIn_10_2",
       "renamedName": "stackStringLocal10",
       "declaration": {
@@ -405312,7 +405312,7 @@
     },
     {
       "symbol": "L:si.b(I)V#0",
-      "renamedSymbol": "L:NodeHashTable.performAction1505(I)V#0",
+      "renamedSymbol": "L:NodeHashTable.recordMaximumHeapMegabytes(I)V#0",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal1",
       "declaration": {
@@ -405323,7 +405323,7 @@
     },
     {
       "symbol": "L:si.b(I)V#1",
-      "renamedSymbol": "L:NodeHashTable.performAction1505(I)V#1",
+      "renamedSymbol": "L:NodeHashTable.recordMaximumHeapMegabytes(I)V#1",
       "originalName": "var1",
       "renamedName": "methodLocal2",
       "declaration": {
@@ -405334,7 +405334,7 @@
     },
     {
       "symbol": "L:si.b(I)V#10",
-      "renamedSymbol": "L:NodeHashTable.performAction1505(I)V#10",
+      "renamedSymbol": "L:NodeHashTable.recordMaximumHeapMegabytes(I)V#10",
       "originalName": "decompiledCheckedException",
       "renamedName": "checkedExceptionLocal11",
       "declaration": {
@@ -405345,7 +405345,7 @@
     },
     {
       "symbol": "L:si.b(I)V#2",
-      "renamedSymbol": "L:NodeHashTable.performAction1505(I)V#2",
+      "renamedSymbol": "L:NodeHashTable.recordMaximumHeapMegabytes(I)V#2",
       "originalName": "var1_ref",
       "renamedName": "exceptionLocal3",
       "declaration": {
@@ -405356,7 +405356,7 @@
     },
     {
       "symbol": "L:si.b(I)V#3",
-      "renamedSymbol": "L:NodeHashTable.performAction1505(I)V#3",
+      "renamedSymbol": "L:NodeHashTable.recordMaximumHeapMegabytes(I)V#3",
       "originalName": "var2",
       "renamedName": "runtimeLocal4",
       "declaration": {
@@ -405367,7 +405367,7 @@
     },
     {
       "symbol": "L:si.b(I)V#4",
-      "renamedSymbol": "L:NodeHashTable.performAction1505(I)V#4",
+      "renamedSymbol": "L:NodeHashTable.recordMaximumHeapMegabytes(I)V#4",
       "originalName": "var2_ref",
       "renamedName": "throwableLocal5",
       "declaration": {
@@ -405378,7 +405378,7 @@
     },
     {
       "symbol": "L:si.b(I)V#5",
-      "renamedSymbol": "L:NodeHashTable.performAction1505(I)V#5",
+      "renamedSymbol": "L:NodeHashTable.recordMaximumHeapMegabytes(I)V#5",
       "originalName": "var3",
       "renamedName": "longLocal6",
       "declaration": {
@@ -405389,7 +405389,7 @@
     },
     {
       "symbol": "L:si.b(I)V#6",
-      "renamedSymbol": "L:NodeHashTable.performAction1505(I)V#6",
+      "renamedSymbol": "L:NodeHashTable.recordMaximumHeapMegabytes(I)V#6",
       "originalName": "var4",
       "renamedName": "objectArrayLocal7",
       "declaration": {
@@ -405400,7 +405400,7 @@
     },
     {
       "symbol": "L:si.b(I)V#7",
-      "renamedSymbol": "L:NodeHashTable.performAction1505(I)V#7",
+      "renamedSymbol": "L:NodeHashTable.recordMaximumHeapMegabytes(I)V#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal8",
       "declaration": {
@@ -405411,7 +405411,7 @@
     },
     {
       "symbol": "L:si.b(I)V#8",
-      "renamedSymbol": "L:NodeHashTable.performAction1505(I)V#8",
+      "renamedSymbol": "L:NodeHashTable.recordMaximumHeapMegabytes(I)V#8",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "caughtParameterLocal9",
       "declaration": {
@@ -405422,7 +405422,7 @@
     },
     {
       "symbol": "L:si.b(I)V#9",
-      "renamedSymbol": "L:NodeHashTable.performAction1505(I)V#9",
+      "renamedSymbol": "L:NodeHashTable.recordMaximumHeapMegabytes(I)V#9",
       "originalName": "decompiledUncheckedException",
       "renamedName": "uncheckedExceptionLocal10",
       "declaration": {
@@ -420525,7 +420525,7 @@
     },
     {
       "symbol": "L:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#0",
-      "renamedSymbol": "L:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#0",
+      "renamedSymbol": "L:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#0",
       "originalName": "var5",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -420536,7 +420536,7 @@
     },
     {
       "symbol": "L:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#1",
-      "renamedSymbol": "L:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#1",
+      "renamedSymbol": "L:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#1",
       "originalName": "var4_int",
       "renamedName": "integerLocal2",
       "declaration": {
@@ -420547,7 +420547,7 @@
     },
     {
       "symbol": "L:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#2",
-      "renamedSymbol": "L:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#2",
+      "renamedSymbol": "L:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#2",
       "originalName": "var4",
       "renamedName": "runtimeExceptionLocal3",
       "declaration": {
@@ -420558,7 +420558,7 @@
     },
     {
       "symbol": "L:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#3",
-      "renamedSymbol": "L:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#3",
+      "renamedSymbol": "L:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#3",
       "originalName": "var6",
       "renamedName": "integerLocal4",
       "declaration": {
@@ -420569,7 +420569,7 @@
     },
     {
       "symbol": "L:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#4",
-      "renamedSymbol": "L:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#4",
+      "renamedSymbol": "L:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#4",
       "originalName": "stackIn_7_0",
       "renamedName": "stackStringBuilderLocal5",
       "declaration": {
@@ -420580,7 +420580,7 @@
     },
     {
       "symbol": "L:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#5",
-      "renamedSymbol": "L:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#5",
+      "renamedSymbol": "L:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#5",
       "originalName": "stackIn_10_0",
       "renamedName": "stackRuntimeExceptionLocal6",
       "declaration": {
@@ -420591,7 +420591,7 @@
     },
     {
       "symbol": "L:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#6",
-      "renamedSymbol": "L:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#6",
+      "renamedSymbol": "L:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#6",
       "originalName": "stackIn_10_1",
       "renamedName": "stackStringBuilderLocal7",
       "declaration": {
@@ -420602,7 +420602,7 @@
     },
     {
       "symbol": "L:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#7",
-      "renamedSymbol": "L:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#7",
+      "renamedSymbol": "L:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#7",
       "originalName": "stackIn_11_2",
       "renamedName": "stackStringLocal8",
       "declaration": {
@@ -420613,7 +420613,7 @@
     },
     {
       "symbol": "L:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#8",
-      "renamedSymbol": "L:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#8",
+      "renamedSymbol": "L:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#8",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal9",
       "declaration": {
@@ -420624,7 +420624,7 @@
     },
     {
       "symbol": "L:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#9",
-      "renamedSymbol": "L:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#9",
+      "renamedSymbol": "L:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#9",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal10",
       "declaration": {
@@ -433285,9 +433285,9 @@
     },
     {
       "symbol": "M:cg.a(Ljava/lang/String;B)Ljava/lang/Class;",
-      "renamedSymbol": "M:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;",
+      "renamedSymbol": "M:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;",
       "originalName": "a",
-      "renamedName": "computeClass0246",
+      "renamedName": "resolveTypeDescriptor",
       "declaration": {
         "file": "cg.java",
         "start": 11330,
@@ -437179,9 +437179,9 @@
     },
     {
       "symbol": "M:fc.a(BLjava/lang/String;)Z",
-      "renamedSymbol": "M:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z",
+      "renamedSymbol": "M:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z",
       "originalName": "a",
-      "renamedName": "computeBoolean0504",
+      "renamedName": "openHttpUrlOnWindows",
       "declaration": {
         "file": "fc.java",
         "start": 4454,
@@ -437685,9 +437685,9 @@
     },
     {
       "symbol": "M:fl.a(CB)Z",
-      "renamedSymbol": "M:MixedSupport042.computeBoolean0534(CB)Z",
+      "renamedSymbol": "M:MixedSupport042.isAsciiDigit(CB)Z",
       "originalName": "a",
-      "renamedName": "computeBoolean0534",
+      "renamedName": "isAsciiDigit",
       "declaration": {
         "file": "fl.java",
         "start": 235,
@@ -441051,9 +441051,9 @@
     },
     {
       "symbol": "M:ij.a(ILjava/applet/Applet;)V",
-      "renamedSymbol": "M:MixedSupport061.performAction0729(ILjava/applet/Applet;)V",
+      "renamedSymbol": "M:MixedSupport061.rememberLoginMethod(ILjava/applet/Applet;)V",
       "originalName": "a",
-      "renamedName": "performAction0729",
+      "renamedName": "rememberLoginMethod",
       "declaration": {
         "file": "ij.java",
         "start": 1270,
@@ -441458,9 +441458,9 @@
     },
     {
       "symbol": "M:j.a(IC)Z",
-      "renamedSymbol": "M:MixedSupport063.computeBoolean0753(IC)Z",
+      "renamedSymbol": "M:MixedSupport063.isAsciiLetterOrDigit(IC)Z",
       "originalName": "a",
-      "renamedName": "computeBoolean0753",
+      "renamedName": "isAsciiLetterOrDigit",
       "declaration": {
         "file": "j.java",
         "start": 12986,
@@ -441491,9 +441491,9 @@
     },
     {
       "symbol": "M:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;",
-      "renamedSymbol": "M:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;",
+      "renamedSymbol": "M:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;",
       "originalName": "a",
-      "renamedName": "computeString0756",
+      "renamedName": "formatCompactExceptionTrace",
       "declaration": {
         "file": "j.java",
         "start": 6262,
@@ -441623,9 +441623,9 @@
     },
     {
       "symbol": "M:jb.a(Ljava/applet/Applet;I)Lij;",
-      "renamedSymbol": "M:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;",
+      "renamedSymbol": "M:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;",
       "originalName": "a",
-      "renamedName": "computeMixedSupport0610765",
+      "renamedName": "readRememberedLoginMethod",
       "declaration": {
         "file": "jb.java",
         "start": 3891,
@@ -444824,9 +444824,9 @@
     },
     {
       "symbol": "M:li.a(IILwl;)Ljava/lang/String;",
-      "renamedSymbol": "M:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;",
+      "renamedSymbol": "M:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;",
       "originalName": "a",
-      "renamedName": "computeString0958",
+      "renamedName": "readHuffmanCompressedText",
       "declaration": {
         "file": "li.java",
         "start": 303,
@@ -454372,9 +454372,9 @@
     },
     {
       "symbol": "M:si.b(I)V",
-      "renamedSymbol": "M:NodeHashTable.performAction1505(I)V",
+      "renamedSymbol": "M:NodeHashTable.recordMaximumHeapMegabytes(I)V",
       "originalName": "b",
-      "renamedName": "performAction1505",
+      "renamedName": "recordMaximumHeapMegabytes",
       "declaration": {
         "file": "si.java",
         "start": 7540,
@@ -457529,9 +457529,9 @@
     },
     {
       "symbol": "M:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;",
-      "renamedSymbol": "M:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;",
+      "renamedSymbol": "M:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;",
       "originalName": "a",
-      "renamedName": "computeStringBuilder1715",
+      "renamedName": "resizeBuilderWithPadding",
       "declaration": {
         "file": "vf.java",
         "start": 500,
@@ -468595,7 +468595,7 @@
     },
     {
       "symbol": "P:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#0",
-      "renamedSymbol": "P:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#0",
+      "renamedSymbol": "P:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#0",
       "originalName": "param0",
       "renamedName": "stringArgument1",
       "declaration": {
@@ -468606,7 +468606,7 @@
     },
     {
       "symbol": "P:cg.a(Ljava/lang/String;B)Ljava/lang/Class;#1",
-      "renamedSymbol": "P:RenderingSupport002.computeClass0246(Ljava/lang/String;B)Ljava/lang/Class;#1",
+      "renamedSymbol": "P:RenderingSupport002.resolveTypeDescriptor(Ljava/lang/String;B)Ljava/lang/Class;#1",
       "originalName": "param1",
       "renamedName": "byteArgument2",
       "declaration": {
@@ -480156,7 +480156,7 @@
     },
     {
       "symbol": "P:fc.a(BLjava/lang/String;)Z#0",
-      "renamedSymbol": "P:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#0",
+      "renamedSymbol": "P:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#0",
       "originalName": "param0",
       "renamedName": "byteArgument1",
       "declaration": {
@@ -480167,7 +480167,7 @@
     },
     {
       "symbol": "P:fc.a(BLjava/lang/String;)Z#1",
-      "renamedSymbol": "P:MixedSupport036.computeBoolean0504(BLjava/lang/String;)Z#1",
+      "renamedSymbol": "P:MixedSupport036.openHttpUrlOnWindows(BLjava/lang/String;)Z#1",
       "originalName": "param1",
       "renamedName": "stringArgument2",
       "declaration": {
@@ -481344,7 +481344,7 @@
     },
     {
       "symbol": "P:fl.a(CB)Z#0",
-      "renamedSymbol": "P:MixedSupport042.computeBoolean0534(CB)Z#0",
+      "renamedSymbol": "P:MixedSupport042.isAsciiDigit(CB)Z#0",
       "originalName": "param0",
       "renamedName": "characterArgument1",
       "declaration": {
@@ -481355,7 +481355,7 @@
     },
     {
       "symbol": "P:fl.a(CB)Z#1",
-      "renamedSymbol": "P:MixedSupport042.computeBoolean0534(CB)Z#1",
+      "renamedSymbol": "P:MixedSupport042.isAsciiDigit(CB)Z#1",
       "originalName": "param1",
       "renamedName": "byteArgument2",
       "declaration": {
@@ -489880,7 +489880,7 @@
     },
     {
       "symbol": "P:ij.a(ILjava/applet/Applet;)V#0",
-      "renamedSymbol": "P:MixedSupport061.performAction0729(ILjava/applet/Applet;)V#0",
+      "renamedSymbol": "P:MixedSupport061.rememberLoginMethod(ILjava/applet/Applet;)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -489891,7 +489891,7 @@
     },
     {
       "symbol": "P:ij.a(ILjava/applet/Applet;)V#1",
-      "renamedSymbol": "P:MixedSupport061.performAction0729(ILjava/applet/Applet;)V#1",
+      "renamedSymbol": "P:MixedSupport061.rememberLoginMethod(ILjava/applet/Applet;)V#1",
       "originalName": "param1",
       "renamedName": "appletArgument2",
       "declaration": {
@@ -491068,7 +491068,7 @@
     },
     {
       "symbol": "P:j.a(IC)Z#0",
-      "renamedSymbol": "P:MixedSupport063.computeBoolean0753(IC)Z#0",
+      "renamedSymbol": "P:MixedSupport063.isAsciiLetterOrDigit(IC)Z#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -491079,7 +491079,7 @@
     },
     {
       "symbol": "P:j.a(IC)Z#1",
-      "renamedSymbol": "P:MixedSupport063.computeBoolean0753(IC)Z#1",
+      "renamedSymbol": "P:MixedSupport063.isAsciiLetterOrDigit(IC)Z#1",
       "originalName": "param1",
       "renamedName": "characterArgument2",
       "declaration": {
@@ -491288,7 +491288,7 @@
     },
     {
       "symbol": "P:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#0",
-      "renamedSymbol": "P:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#0",
+      "renamedSymbol": "P:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "throwableArgument1",
       "declaration": {
@@ -491299,7 +491299,7 @@
     },
     {
       "symbol": "P:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;#1",
-      "renamedSymbol": "P:MixedSupport063.computeString0756(Ljava/lang/Throwable;B)Ljava/lang/String;#1",
+      "renamedSymbol": "P:MixedSupport063.formatCompactExceptionTrace(Ljava/lang/Throwable;B)Ljava/lang/String;#1",
       "originalName": "param1",
       "renamedName": "byteArgument2",
       "declaration": {
@@ -491519,7 +491519,7 @@
     },
     {
       "symbol": "P:jb.a(Ljava/applet/Applet;I)Lij;#0",
-      "renamedSymbol": "P:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#0",
+      "renamedSymbol": "P:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#0",
       "originalName": "param0",
       "renamedName": "appletArgument1",
       "declaration": {
@@ -491530,7 +491530,7 @@
     },
     {
       "symbol": "P:jb.a(Ljava/applet/Applet;I)Lij;#1",
-      "renamedSymbol": "P:DiagnosticSupport002.computeMixedSupport0610765(Ljava/applet/Applet;I)LMixedSupport061;#1",
+      "renamedSymbol": "P:DiagnosticSupport002.readRememberedLoginMethod(Ljava/applet/Applet;I)LMixedSupport061;#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -499406,7 +499406,7 @@
     },
     {
       "symbol": "P:li.a(IILwl;)Ljava/lang/String;#0",
-      "renamedSymbol": "P:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#0",
+      "renamedSymbol": "P:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -499417,7 +499417,7 @@
     },
     {
       "symbol": "P:li.a(IILwl;)Ljava/lang/String;#1",
-      "renamedSymbol": "P:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#1",
+      "renamedSymbol": "P:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -499428,7 +499428,7 @@
     },
     {
       "symbol": "P:li.a(IILwl;)Ljava/lang/String;#2",
-      "renamedSymbol": "P:MixedSupport077.computeString0958(IILPacketBuffer;)Ljava/lang/String;#2",
+      "renamedSymbol": "P:MixedSupport077.readHuffmanCompressedText(IILPacketBuffer;)Ljava/lang/String;#2",
       "originalName": "param2",
       "renamedName": "packetBufferArgument3",
       "declaration": {
@@ -525608,7 +525608,7 @@
     },
     {
       "symbol": "P:si.b(I)V#0",
-      "renamedSymbol": "P:NodeHashTable.performAction1505(I)V#0",
+      "renamedSymbol": "P:NodeHashTable.recordMaximumHeapMegabytes(I)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -532340,7 +532340,7 @@
     },
     {
       "symbol": "P:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#0",
-      "renamedSymbol": "P:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#0",
+      "renamedSymbol": "P:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#0",
       "originalName": "param0",
       "renamedName": "stringBuilderArgument1",
       "declaration": {
@@ -532351,7 +532351,7 @@
     },
     {
       "symbol": "P:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#1",
-      "renamedSymbol": "P:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#1",
+      "renamedSymbol": "P:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -532362,7 +532362,7 @@
     },
     {
       "symbol": "P:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#2",
-      "renamedSymbol": "P:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#2",
+      "renamedSymbol": "P:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -532373,7 +532373,7 @@
     },
     {
       "symbol": "P:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#3",
-      "renamedSymbol": "P:MixedSupport137.computeStringBuilder1715(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#3",
+      "renamedSymbol": "P:MixedSupport137.resizeBuilderWithPadding(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;#3",
       "originalName": "param3",
       "renamedName": "characterArgument4",
       "declaration": {
@@ -626200,7 +626200,7 @@
       "original": "c.java",
       "renamed": "NetworkSupport002.java",
       "inputSha256": "24181645828ef6d172211393d14034e44aeb9788a9b77c10000c1e46e0673dd3",
-      "outputSha256": "bf840b0acca81b64c33bd1765146b20764738803f2594e7702a9455eae793b7f",
+      "outputSha256": "2022c22f5b24d1d130b5ddc66767c99065b400fbbd318a4240c99a73492b1c19",
       "edits": [
         {
           "start": 50,
@@ -626683,7 +626683,7 @@
           "end": 1351,
           "symbol": "M:fc.a(BLjava/lang/String;)Z",
           "original": "a",
-          "renamed": "computeBoolean0504"
+          "renamed": "openHttpUrlOnWindows"
         },
         {
           "start": 1364,
@@ -655863,7 +655863,7 @@
       "original": "cg.java",
       "renamed": "RenderingSupport002.java",
       "inputSha256": "8de25576d6d3a8e541c01388f36fd5fe93eb1756af07aaa2fe2644295b4b5d51",
-      "outputSha256": "5964182bca7b47d7eb7d20692ee6a821d5b710675d971986bc72e04aa20b611d",
+      "outputSha256": "0658d732e962353ebc11cc9d5f141ad52195720ad61ba9474e8e4c8e7dd8032f",
       "edits": [
         {
           "start": 50,
@@ -661043,7 +661043,7 @@
           "end": 11331,
           "symbol": "M:cg.a(Ljava/lang/String;B)Ljava/lang/Class;",
           "original": "a",
-          "renamed": "computeClass0246"
+          "renamed": "resolveTypeDescriptor"
         },
         {
           "start": 11339,
@@ -664734,7 +664734,7 @@
       "original": "ci.java",
       "renamed": "MixedSupport018.java",
       "inputSha256": "a4b440e1d885ba105270e575990843a77418d432520f61a17fa25213699b7342",
-      "outputSha256": "e7100e32aae760562d39911206953cea5ec8bea7b6c40ba564e15de87640ea71",
+      "outputSha256": "52f22cd79b5a042216ed8359e124acae0656ecea88805875fb1f3ceb752bdd0c",
       "edits": [
         {
           "start": 50,
@@ -665854,7 +665854,7 @@
           "end": 2938,
           "symbol": "M:j.a(IC)Z",
           "original": "a",
-          "renamed": "computeBoolean0753"
+          "renamed": "isAsciiLetterOrDigit"
         },
         {
           "start": 2946,
@@ -760694,7 +760694,7 @@
       "original": "cm.java",
       "renamed": "NodeHashTableIterator.java",
       "inputSha256": "8c460f29a2e9bff1c023206f2a7ad6fc21616a5c20be6101cf60b1a9081bfbaa",
-      "outputSha256": "d47b33f7bd4cc5137bc3e3bafccd3e72d15e756b0dfb419ce12c31ae065d6c0b",
+      "outputSha256": "2275fa17e88b7f7930c331cf86cdf42921755d547d691f08f7494cd375fbe987",
       "edits": [
         {
           "start": 71,
@@ -762619,7 +762619,7 @@
           "end": 6051,
           "symbol": "M:fl.a(CB)Z",
           "original": "a",
-          "renamed": "computeBoolean0534"
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 6052,
@@ -762955,7 +762955,7 @@
           "end": 7350,
           "symbol": "M:fl.a(CB)Z",
           "original": "a",
-          "renamed": "computeBoolean0534"
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 7351,
@@ -764257,7 +764257,7 @@
           "end": 11732,
           "symbol": "M:fl.a(CB)Z",
           "original": "a",
-          "renamed": "computeBoolean0534"
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 11733,
@@ -764593,7 +764593,7 @@
           "end": 13031,
           "symbol": "M:fl.a(CB)Z",
           "original": "a",
-          "renamed": "computeBoolean0534"
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 13032,
@@ -857990,7 +857990,7 @@
       "original": "fc.java",
       "renamed": "MixedSupport036.java",
       "inputSha256": "12608ae44b5095a652a645e110c08715aa5aac09804b3707e814c5c7aa324882",
-      "outputSha256": "a1f126c33091bb17099a68bfa00010c40dab8872f60f8ee8c3302fda3210096f",
+      "outputSha256": "93660a24a3316d078bff4f5315186cc4b22c176ef257b3bcbf871ddbdea75def",
       "edits": [
         {
           "start": 69,
@@ -858396,7 +858396,7 @@
           "end": 841,
           "symbol": "M:fc.a(BLjava/lang/String;)Z",
           "original": "a",
-          "renamed": "computeBoolean0504"
+          "renamed": "openHttpUrlOnWindows"
         },
         {
           "start": 886,
@@ -859866,7 +859866,7 @@
           "end": 4455,
           "symbol": "M:fc.a(BLjava/lang/String;)Z",
           "original": "a",
-          "renamed": "computeBoolean0504"
+          "renamed": "openHttpUrlOnWindows"
         },
         {
           "start": 4461,
@@ -871000,7 +871000,7 @@
       "original": "fl.java",
       "renamed": "MixedSupport042.java",
       "inputSha256": "feb379764936b5a7f71e16ef2bab737e0d8d71707938cc794a230610523a2079",
-      "outputSha256": "203ac38851af946edfe9ac9ee2ad5de19b38f72b24de192b24104d56749e6b8f",
+      "outputSha256": "05df4ff7890f3b137b4cf4f2b872f4377cb06a6cdea55e5da5d44f185290c7cc",
       "edits": [
         {
           "start": 50,
@@ -871070,7 +871070,7 @@
           "end": 236,
           "symbol": "M:fl.a(CB)Z",
           "original": "a",
-          "renamed": "computeBoolean0534"
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 242,
@@ -902946,7 +902946,7 @@
       "original": "hb.java",
       "renamed": "PlayerNamePrompt.java",
       "inputSha256": "a2432e7a7e08a46086231a01a77238a004ca5fe56a867624025e9d074cff2dc5",
-      "outputSha256": "98df1e1801b1da709e1f1b4efd92a90644ec2ddc3428379ed008a3b930cf5fe1",
+      "outputSha256": "fb3f1334f391733d041b86161a4767cb562cdd89eb3b44fb99abdae594f23afa",
       "edits": [
         {
           "start": 50,
@@ -903366,7 +903366,7 @@
           "end": 1680,
           "symbol": "M:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;",
           "original": "a",
-          "renamed": "computeStringBuilder1715"
+          "renamed": "resizeBuilderWithPadding"
         },
         {
           "start": 1686,
@@ -903779,7 +903779,7 @@
           "end": 3761,
           "symbol": "M:fl.a(CB)Z",
           "original": "a",
-          "renamed": "computeBoolean0534"
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 3769,
@@ -904094,7 +904094,7 @@
           "end": 5459,
           "symbol": "M:fl.a(CB)Z",
           "original": "a",
-          "renamed": "computeBoolean0534"
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 5467,
@@ -904367,7 +904367,7 @@
           "end": 6953,
           "symbol": "M:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;",
           "original": "a",
-          "renamed": "computeStringBuilder1715"
+          "renamed": "resizeBuilderWithPadding"
         },
         {
           "start": 6959,
@@ -904507,7 +904507,7 @@
           "end": 7552,
           "symbol": "M:fl.a(CB)Z",
           "original": "a",
-          "renamed": "computeBoolean0534"
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 7560,
@@ -909865,7 +909865,7 @@
       "original": "he.java",
       "renamed": "LoginPanel.java",
       "inputSha256": "d4db721f895f25cc495b6d47532f2e75ba32e13a8ce3783d7965b9c2f83770cc",
-      "outputSha256": "d75fea2cb1348f1a2e1b268bbdad8d35416c0c93ccfe5913d73aaf8b045c3642",
+      "outputSha256": "56f54e01bbbf3babc1b6ba0504db484ac14f5878a6686b06678dd8d013718dac",
       "edits": [
         {
           "start": 50,
@@ -911307,7 +911307,7 @@
           "end": 4020,
           "symbol": "M:jb.a(Ljava/applet/Applet;I)Lij;",
           "original": "a",
-          "renamed": "computeMixedSupport0610765"
+          "renamed": "readRememberedLoginMethod"
         },
         {
           "start": 4021,
@@ -945189,7 +945189,7 @@
       "original": "hn.java",
       "renamed": "GameApplet.java",
       "inputSha256": "20ebb866ad508893d821a364cf5545b0c5a5699c1e100f5069ee576071d3013a",
-      "outputSha256": "d4b8a331d35900283d6998707c415f9b1458291c022921b1dcdbb97697a84900",
+      "outputSha256": "e5c4355ecb54247d133b0013e5521f499d16d0805d2f97591eff8b69563eccee",
       "edits": [
         {
           "start": 60,
@@ -950726,7 +950726,7 @@
           "end": 24043,
           "symbol": "M:fl.a(CB)Z",
           "original": "a",
-          "renamed": "computeBoolean0534"
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 24044,
@@ -951314,7 +951314,7 @@
           "end": 26954,
           "symbol": "M:si.b(I)V",
           "original": "b",
-          "renamed": "performAction1505"
+          "renamed": "recordMaximumHeapMegabytes"
         },
         {
           "start": 26980,
@@ -985026,7 +985026,7 @@
       "original": "ij.java",
       "renamed": "MixedSupport061.java",
       "inputSha256": "8aae1930323b7361fa2b1bc140f058d1c9f4237d06c434bbff5b49a64f62dbf0",
-      "outputSha256": "108b2ff9f8e44fa5ce8d1ba00e7cc2688f93d203f58889217d5d6aa5d022f40c",
+      "outputSha256": "606c8cce25eb92f970f624a190bf8406ce3b5a13a9ffe372b161dd716ad17cc8",
       "edits": [
         {
           "start": 50,
@@ -985313,7 +985313,7 @@
           "end": 1271,
           "symbol": "M:ij.a(ILjava/applet/Applet;)V",
           "original": "a",
-          "renamed": "performAction0729"
+          "renamed": "rememberLoginMethod"
         },
         {
           "start": 1276,
@@ -999514,7 +999514,7 @@
       "original": "j.java",
       "renamed": "MixedSupport063.java",
       "inputSha256": "f4fcd422d35c013ca285eaf84e3d7c4b23c3acb4229351a26e15415e810e7968",
-      "outputSha256": "f9bbe3f3d7e0e6fba55ccce2087b3f8e1e4bc8ec7c023971c89258fbad354a0b",
+      "outputSha256": "b311d068e16505964af3acc918858fac03f5c518232571b5bba5cc9129f670ab",
       "edits": [
         {
           "start": 69,
@@ -1001551,7 +1001551,7 @@
           "end": 6263,
           "symbol": "M:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;",
           "original": "a",
-          "renamed": "computeString0756"
+          "renamed": "formatCompactExceptionTrace"
         },
         {
           "start": 6274,
@@ -1003455,7 +1003455,7 @@
           "end": 12987,
           "symbol": "M:j.a(IC)Z",
           "original": "a",
-          "renamed": "computeBoolean0753"
+          "renamed": "isAsciiLetterOrDigit"
         },
         {
           "start": 12992,
@@ -1008952,7 +1008952,7 @@
       "original": "jb.java",
       "renamed": "DiagnosticSupport002.java",
       "inputSha256": "52f1f5bf62082f4faf491d5eb85715ab8a2de6f0da95b615eb9e91f130a29ba6",
-      "outputSha256": "c415d43b969fa3f8fe08ddd16f1e0f14bc470ed6f546d1b8a608b2f48e9628e1",
+      "outputSha256": "68ee3a79129a135d5322e0c7101478ae6154379d51b52f64a511a2585858ac18",
       "edits": [
         {
           "start": 50,
@@ -1010653,7 +1010653,7 @@
           "end": 3892,
           "symbol": "M:jb.a(Ljava/applet/Applet;I)Lij;",
           "original": "a",
-          "renamed": "computeMixedSupport0610765"
+          "renamed": "readRememberedLoginMethod"
         },
         {
           "start": 3912,
@@ -1097066,7 +1097066,7 @@
       "original": "ki.java",
       "renamed": "NetworkSupport005.java",
       "inputSha256": "e614bcc505fb33d0ea31060657437bbc66edf942f2640be52c364cdf76cfdab8",
-      "outputSha256": "ec244bfe3c2b7e255d21c3a72e75b1d8097b6b374294c6506202b78283e7ec4f",
+      "outputSha256": "a9e436efbb423642d0dc6a8a0422c04df001b6790375f7437c4176499f076745",
       "edits": [
         {
           "start": 50,
@@ -1097913,7 +1097913,7 @@
           "end": 1851,
           "symbol": "M:li.a(IILwl;)Ljava/lang/String;",
           "original": "a",
-          "renamed": "computeString0958"
+          "renamed": "readHuffmanCompressedText"
         },
         {
           "start": 1859,
@@ -1138014,7 +1138014,7 @@
       "original": "li.java",
       "renamed": "MixedSupport077.java",
       "inputSha256": "2cf6a589bf8e122c4c219f54769cda7924c4e3950bad6631cc940e3ba0a00fa1",
-      "outputSha256": "afe7cdf1d986a57f4de0dd73a6b23b18b0ede4c2a8e6179301fc789aa7dd32f8",
+      "outputSha256": "baf41a8178d9800443ef270e9eeb7be3da0f639581b52a37c7bf4faf00ba26c2",
       "edits": [
         {
           "start": 50,
@@ -1138119,7 +1138119,7 @@
           "end": 304,
           "symbol": "M:li.a(IILwl;)Ljava/lang/String;",
           "original": "a",
-          "renamed": "computeString0958"
+          "renamed": "readHuffmanCompressedText"
         },
         {
           "start": 309,
@@ -1269952,7 +1269952,7 @@
       "original": "mm.java",
       "renamed": "BitmapFont.java",
       "inputSha256": "b54f6caa5425fd6b8717d51f53dffb8a1a787e821d808a7bebc88e05ec464860",
-      "outputSha256": "d32172b1b214bf0328b3a1851ab9ffcd1cba222c9071e55d1b3784eb84a9ea60",
+      "outputSha256": "2901ba072ab6921822e691185fb67f0c16d8fbbf81398e7481f8402d17d158ac",
       "edits": [
         {
           "start": 53,
@@ -1272542,7 +1272542,7 @@
           "end": 6743,
           "symbol": "M:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;",
           "original": "a",
-          "renamed": "computeStringBuilder1715"
+          "renamed": "resizeBuilderWithPadding"
         },
         {
           "start": 6744,
@@ -1312520,7 +1312520,7 @@
       "original": "nm.java",
       "renamed": "SceneWidgetPart008.java",
       "inputSha256": "ab431176e5907038666399564a48b8d5f7baa8dffd3105fcc3d78be4d851aefa",
-      "outputSha256": "a453b927390629fc8ce41c763ee1859cbba0f93747ed30aedd260e671dc05f47",
+      "outputSha256": "fc978e9cebd9f40700c0690608c26b0dd6d63baef026f2360558f1fec2eedff1",
       "edits": [
         {
           "start": 50,
@@ -1315110,7 +1315110,7 @@
           "end": 7039,
           "symbol": "M:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;",
           "original": "a",
-          "renamed": "computeStringBuilder1715"
+          "renamed": "resizeBuilderWithPadding"
         },
         {
           "start": 7040,
@@ -1315950,7 +1315950,7 @@
           "end": 9153,
           "symbol": "M:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;",
           "original": "a",
-          "renamed": "computeStringBuilder1715"
+          "renamed": "resizeBuilderWithPadding"
         },
         {
           "start": 9154,
@@ -1322446,7 +1322446,7 @@
       "original": "oe.java",
       "renamed": "ArrayWidgetContainer.java",
       "inputSha256": "f064a6a225e55b9c630e95164bf8944a00a345ea4c586a38e36f82ea524c1ab4",
-      "outputSha256": "42cec7b874d37346024ca1dbaa631cb25070f5a5f764aac1ca0f1032d3093166",
+      "outputSha256": "494bfdac46ad160c3fe0f2e0fe504dc6dd90fa59b86117731d984bcea300a964",
       "edits": [
         {
           "start": 74,
@@ -1331733,7 +1331733,7 @@
           "end": 34387,
           "symbol": "M:j.a(IC)Z",
           "original": "a",
-          "renamed": "computeBoolean0753"
+          "renamed": "isAsciiLetterOrDigit"
         },
         {
           "start": 34395,
@@ -1406954,7 +1406954,7 @@
       "original": "qb.java",
       "renamed": "NetworkArchiveRequestManager.java",
       "inputSha256": "2a7148dc94cae553926ec7bd23dedf9e80d6ce827f3e32e22a327e8b3b58bc89",
-      "outputSha256": "499f7dcb9dc73fe1bae9141f7fff942b1de0800b573a8949a3ac635bea138054",
+      "outputSha256": "87d7856742ed3f5216994ea0008be879e8da3f27a8215c587f5bfa3f146fe988",
       "edits": [
         {
           "start": 69,
@@ -1414787,7 +1414787,7 @@
           "end": 26440,
           "symbol": "M:j.a(Ljava/lang/Throwable;B)Ljava/lang/String;",
           "original": "a",
-          "renamed": "computeString0756"
+          "renamed": "formatCompactExceptionTrace"
         },
         {
           "start": 26441,
@@ -1497934,7 +1497934,7 @@
       "original": "qf.java",
       "renamed": "BirthDateValidator.java",
       "inputSha256": "2a0a6277805dbcbfc0fef0202c7a0026ec6aba3cc9de478bcebb1521956a027f",
-      "outputSha256": "33dee3466d95f8e08ff04cf34c6a4fbcd9d59afde88f5660b05928cf1407a98b",
+      "outputSha256": "8cec5fe6931e9c49436c0c62ff539b117c3ffebbc48ef42f08a01029c8186c32",
       "edits": [
         {
           "start": 50,
@@ -1500069,7 +1500069,7 @@
           "end": 6800,
           "symbol": "M:fl.a(CB)Z",
           "original": "a",
-          "renamed": "computeBoolean0534"
+          "renamed": "isAsciiDigit"
         },
         {
           "start": 6808,
@@ -1516249,7 +1516249,7 @@
       "original": "qn.java",
       "renamed": "ProgressDialog.java",
       "inputSha256": "c174acb637ef2fea9904d45253310ce063ff81a176925c758e5a5b34e9ce3922",
-      "outputSha256": "7dfa8ada415185cff6faf7127ab864012d13c23e8c1845fecbac0b91249181a6",
+      "outputSha256": "fbae9770bff6765e1a97b61f2fd342f2a5b41f87beffefcc0223cbe33b41690c",
       "edits": [
         {
           "start": 50,
@@ -1519098,7 +1519098,7 @@
           "end": 8400,
           "symbol": "M:cg.a(Ljava/lang/String;B)Ljava/lang/Class;",
           "original": "a",
-          "renamed": "computeClass0246"
+          "renamed": "resolveTypeDescriptor"
         },
         {
           "start": 8401,
@@ -1519175,7 +1519175,7 @@
           "end": 8551,
           "symbol": "M:cg.a(Ljava/lang/String;B)Ljava/lang/Class;",
           "original": "a",
-          "renamed": "computeClass0246"
+          "renamed": "resolveTypeDescriptor"
         },
         {
           "start": 8552,
@@ -1519434,7 +1519434,7 @@
           "end": 9141,
           "symbol": "M:cg.a(Ljava/lang/String;B)Ljava/lang/Class;",
           "original": "a",
-          "renamed": "computeClass0246"
+          "renamed": "resolveTypeDescriptor"
         },
         {
           "start": 9142,
@@ -1595202,7 +1595202,7 @@
       "original": "si.java",
       "renamed": "NodeHashTable.java",
       "inputSha256": "a20bb63fddd3570cb874b1d207f2c2211a436fdf8d2c6c97f82cfcb0a0b81a1e",
-      "outputSha256": "e5e63d9c6eb8384ffb253772bd1d3cd5d74e650f172d4f1b53cb92cabf4d8c9b",
+      "outputSha256": "f4e001f2e5cb351890cd1bf1db051996e9a4348216acda223d393a5a7319109f",
       "edits": [
         {
           "start": 71,
@@ -1597533,7 +1597533,7 @@
           "end": 7541,
           "symbol": "M:si.b(I)V",
           "original": "b",
-          "renamed": "performAction1505"
+          "renamed": "recordMaximumHeapMegabytes"
         },
         {
           "start": 7546,
@@ -1604104,7 +1604104,7 @@
       "original": "sn.java",
       "renamed": "MixedSupport118.java",
       "inputSha256": "de9ac9d18fbdd704abe38e8b137526f9a57b48177f9c9f5927788ce085f9e3d7",
-      "outputSha256": "1e9012439507e95dc0f21429d7cbf74e34cf4c4b0fdc86cffae350943caab685",
+      "outputSha256": "96512a22fe8f659d57eec17634e2b5014a8f6ec40d4eea11c92940b8c7c4cf5a",
       "edits": [
         {
           "start": 50,
@@ -1608787,7 +1608787,7 @@
           "end": 12361,
           "symbol": "M:ij.a(ILjava/applet/Applet;)V",
           "original": "a",
-          "renamed": "performAction0729"
+          "renamed": "rememberLoginMethod"
         },
         {
           "start": 12368,
@@ -1608822,7 +1608822,7 @@
           "end": 12451,
           "symbol": "M:ij.a(ILjava/applet/Applet;)V",
           "original": "a",
-          "renamed": "performAction0729"
+          "renamed": "rememberLoginMethod"
         },
         {
           "start": 12457,
@@ -1700343,7 +1700343,7 @@
       "original": "vf.java",
       "renamed": "MixedSupport137.java",
       "inputSha256": "0e0500be303920b8825e95751955d8ff3ab5c405e4bc1045b909d63f31fc8646",
-      "outputSha256": "523363969f1cbec3748812acd4465b2a7b79b41f68436a6a5778f7f6c20dae10",
+      "outputSha256": "147efe63d95cae0ed4d3a655d9357695721024c6f0d4bf441252fead9a095885",
       "edits": [
         {
           "start": 50,
@@ -1700462,7 +1700462,7 @@
           "end": 501,
           "symbol": "M:vf.a(Ljava/lang/StringBuilder;IIC)Ljava/lang/StringBuilder;",
           "original": "a",
-          "renamed": "computeStringBuilder1715"
+          "renamed": "resizeBuilderWithPadding"
         },
         {
           "start": 516,
@@ -1763840,10 +1763840,10 @@
       "commit": "1655ca853d0d4027018f3efcdc37be76ab7895f4",
       "subdirectory": "games/dekobloko"
     },
-    "rulesSha256": "d9b7cd8b48fe2174d5e2bdab7bfbba628948631152e0d88b3e191267a48ec2d4",
+    "rulesSha256": "fdd56e3d27e5340c8901ef5a51202c47545bcc6fe9a26b826cc808a4c5d4d024",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "889d4c36cb11f8cc007dc663a1f4a375f6d1a96a9677a6a24037a9c86fb474d8",
-    "outputTreeSha256": "e04be608834244e0513e216129c665bae8d13f07ffd3de1165c6840c82a09955",
+    "outputTreeSha256": "8835350ece0dc300f78ce3c5ce99d7c35be9a035089a05deb08e815eccd2e9a6",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

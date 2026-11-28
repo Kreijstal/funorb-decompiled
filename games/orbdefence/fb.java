@@ -108,10 +108,10 @@ final class fb extends IntrusiveNode {
                     var18 = 0;
                     var14Lifetime1 = var18;
                     while (var18 < var10) {
-                      var13[var18] = ie.a(var11[var18], 73);
+                      var13[var18] = ie.resolveTypeDescriptor(var11[var18], 73);
                       var18++;
                     }
-                    var19.field_i[var6] = param3.requestDeclaredMethod(var13, -334290960, var9, ie.a(var21, 64));
+                    var19.field_i[var6] = param3.requestDeclaredMethod(var13, -334290960, var9, ie.resolveTypeDescriptor(var21, 64));
                     var19.field_g[var6] = var22;
                   }
                 } else {
@@ -125,7 +125,7 @@ final class fb extends IntrusiveNode {
                   }
                   var19.field_l[var6] = var7_int;
                   var19.field_n[var6] = var10;
-                  var19.field_h[var6] = param3.requestDeclaredField(ie.a(var16, 43), var17, -128);
+                  var19.field_h[var6] = param3.requestDeclaredField(ie.resolveTypeDescriptor(var16, 43), var17, -128);
                 }
               } catch (java.lang.ClassNotFoundException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;

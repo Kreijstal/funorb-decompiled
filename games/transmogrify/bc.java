@@ -37,7 +37,7 @@ final class bc {
         if (param1 != -161) {
           return true;
         }
-        if (qk.a(param0, (byte) -110)) {
+        if (StartupResourceLoadStep.isAsciiLetterOrDigit(param0, (byte) -110)) {
           return true;
         }
         if (45 != param0 &&
@@ -82,7 +82,7 @@ final class bc {
             }
             var1[var2] = new Sprite(NetworkArchiveRequest.field_y, FullscreenStatusDialog.field_U, BufferedSocket.field_j[var2], Bzip2State.field_a[var2], ql.field_b[var2], wk.field_b[var2], var22);
           } else {
-            var16 = ld.field_e[var2];
+            var16 = LongKeyObjectTable.field_e[var2];
             var12 = var16;
             var9 = var12;
             var5 = var9;

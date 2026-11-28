@@ -22,7 +22,7 @@ final class al {
             if (var1 == 1) {
               ProgressDialog.field_ab = dh.field_g;
             } else {
-              ProgressDialog.field_ab = re.a(nc.field_a, new String[]{Integer.toString(var1)}, (byte) -50);
+              ProgressDialog.field_ab = re.substituteIndexedPlaceholders(nc.field_a, new String[]{Integer.toString(var1)}, (byte) -50);
             }
             ProgressDialog.field_ab = AccountCreationResultPanel.a((byte) 92, new CharSequence[]{(CharSequence) ((Object) ProgressDialog.field_ab), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) TextHotspotBounds.field_l)});
           }
@@ -40,7 +40,7 @@ final class al {
             if (var1 == 1) {
               ProgressDialog.field_ab = dh.field_g;
             } else {
-              ProgressDialog.field_ab = re.a(nc.field_a, new String[]{Integer.toString(var1)}, (byte) -50);
+              ProgressDialog.field_ab = re.substituteIndexedPlaceholders(nc.field_a, new String[]{Integer.toString(var1)}, (byte) -50);
             }
             ProgressDialog.field_ab = AccountCreationResultPanel.a((byte) 92, new CharSequence[]{(CharSequence) ((Object) ProgressDialog.field_ab), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) TextHotspotBounds.field_l)});
           }

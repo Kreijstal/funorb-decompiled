@@ -12,14 +12,14 @@ final class q {
     static int field_d;
     static String field_c;
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_e = null;
         field_f = null;
         field_g = null;
         field_i = null;
         field_c = null;
         if (param0 != 4) {
-          q.a(125, (byte) -14, -93, -34, -5, -28, 57);
+          q.containsPoint(125, (byte) -14, -93, -34, -5, -28, 57);
         }
         field_h = null;
     }
@@ -28,7 +28,7 @@ final class q {
         throw new IllegalStateException();
     }
 
-    final static boolean a(CharSequence param0, boolean param1, int param2) {
+    final static boolean isValidDisplayName(CharSequence param0, boolean param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -39,7 +39,7 @@ final class q {
         var4 = Transmogrify.field_A ? 1 : 0;
         try {
           if (param2 <= 2) {
-            q.a(-2);
+            q.clearStaticReferences(-2);
           }
           if (!GameMenuScreen.isValidPlayerName(param1, param0, (byte) 26)) {
             return false;
@@ -70,7 +70,7 @@ final class q {
         }
     }
 
-    final static boolean a(int param0, byte param1, int param2, int param3, int param4, int param5, int param6) {
+    final static boolean containsPoint(int param0, byte param1, int param2, int param3, int param4, int param5, int param6) {
         boolean stackIn_8_0 = false;
         if (param1 != 12) {
           return false;

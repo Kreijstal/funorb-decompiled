@@ -9,7 +9,7 @@ final class jc implements ComponentLayout {
     static IntrusiveDeque field_c;
     static long field_b;
 
-    final static int a(int param0, int param1) {
+    final static int sampleFixedPointSine(int param0, int param1) {
         if (param1 <= 113) {
           field_e = (ResourceArchive) null;
         }
@@ -23,7 +23,7 @@ final class jc implements ComponentLayout {
     public static void a(int param0) {
         field_d = null;
         if (param0 != -37) {
-          jc.a(84, 50);
+          jc.sampleFixedPointSine(84, 50);
         }
         field_e = null;
         field_c = null;

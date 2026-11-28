@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class EmailLoginCredentials extends LoginCredentials {
-    static ld field_n;
+    static LongKeyObjectTable field_n;
     private String field_i;
     static String field_h;
     static Sprite field_m;
@@ -74,9 +74,9 @@ final class EmailLoginCredentials extends LoginCredentials {
         if (param0 != -184) {
           ResourceArchive var3 = (ResourceArchive) null;
           EmailLoginCredentials.loadMusicPatch(31, -57, (ResourceArchive) null);
-          return wh.field_I;
+          return DialWidget.field_I;
         }
-        return wh.field_I;
+        return DialWidget.field_I;
     }
 
     final static String rackName(int param0, TileRack param1) {

@@ -71,7 +71,7 @@ final class NanoFrameTimer extends FrameTimer {
         }
     }
 
-    final static String a(PacketBuffer param0, int param1, int param2) {
+    final static String readHuffmanCompressedText(PacketBuffer param0, int param1, int param2) {
         int var3_int = 0;
         Exception var3 = null;
         RuntimeException var3_ref = null;

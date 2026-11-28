@@ -92,7 +92,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         return !this.field_G ? 0 : this.field_L.getTopOpenDialog(-87) == this ? 256 : 0;
     }
 
-    final static String a(String param0, String[] param1, boolean param2) {
+    final static String substituteIndexedPlaceholders(String param0, String[] param1, boolean param2) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -208,7 +208,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     final UiComponent getFocusedChild(int param0) {
         if (param0 != -257) {
           String[] var3 = (String[]) null;
-          ModalDialog.a((String) null, (String[]) null, false);
+          ModalDialog.substituteIndexedPlaceholders((String) null, (String[]) null, false);
         }
         UiComponent var2 = super.getFocusedChild(param0 + 0);
         if (var2 != null) {

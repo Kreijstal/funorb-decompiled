@@ -24,7 +24,7 @@ final class ec extends ScoreModifier {
           Throwable decompiledCaughtException = null;
           try {
             if (PlatformTaskDispatcher.field_u.startsWith("win") &&
-              re.a(false, param1)) {
+              re.openHttpUrlOnWindows(false, param1)) {
               return;
             }
             try {

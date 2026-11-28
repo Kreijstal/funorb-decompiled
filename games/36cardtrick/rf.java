@@ -169,7 +169,7 @@ final class rf implements Runnable {
           if (Character.isISOControl(param0)) {
             return false;
           }
-          if (ph.a(param0, false)) {
+          if (ph.isAsciiLetterOrDigit(param0, false)) {
             return true;
           }
           var6 = AwtRasterBuffer.field_f;

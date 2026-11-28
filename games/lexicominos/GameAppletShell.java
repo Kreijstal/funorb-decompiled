@@ -674,7 +674,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                IntrusiveNodeHashTable.b((byte) 114);
+                IntrusiveNodeHashTable.recordMaximumHeapMegabytes((byte) 114);
                 this.f(467);
                 v.field_B = AccountRegistrationPanel.a(bk.field_d, (byte) 99, AccountCreationResultPanel.field_sb, (java.awt.Component) ((Object) CachedArchiveSource.field_y));
                 this.initializeClient(false);

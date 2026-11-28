@@ -78,7 +78,7 @@ final class ce extends kl {
         }
         if (85 == mm.field_t) {
           if (this.field_u.length() > 0) {
-            am.a(this.field_u, ' ', -1 + this.field_u.length(), false);
+            am.resizeBuilderWithPadding(this.field_u, ' ', -1 + this.field_u.length(), false);
           }
           if (!param0) {
             return;

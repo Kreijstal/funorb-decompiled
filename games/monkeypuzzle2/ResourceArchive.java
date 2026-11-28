@@ -930,10 +930,10 @@ final class ResourceArchive {
               dk.field_h = wh.field_b;
               if (IntrusiveDeque.field_b.a(false) != te.field_a) {
                 if (IntrusiveDeque.field_b.a(false) == sj.field_g) {
-                  dh.field_d.a(false, ii.a(false));
+                  dh.field_d.rememberLoginMethod(false, ii.a(false));
                 }
               } else {
-                ViewportSizingController.field_l.a(false, ii.a(false));
+                ViewportSizingController.field_l.rememberLoginMethod(false, ii.a(false));
               }
               DequeCursor.field_e = false;
               if (var6 != null) {

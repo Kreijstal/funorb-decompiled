@@ -5,7 +5,7 @@ final class gg {
     static String field_b;
     private Sprite[] field_a;
 
-    final static String a(String[] args, String param1, boolean param2) {
+    final static String substituteIndexedPlaceholders(String[] args, String param1, boolean param2) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -138,7 +138,7 @@ final class gg {
         try {
           if (param4 <= 71) {
             var8 = (String) null;
-            gg.a((String[]) null, (String) null, false);
+            gg.substituteIndexedPlaceholders((String[]) null, (String) null, false);
           }
           var5_int = 0;
           while (true) {

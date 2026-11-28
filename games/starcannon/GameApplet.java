@@ -252,7 +252,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var3 < var2.length()) {
-                      stackIn_64_0 = wc.a(48, var2.charAt(var3));
+                      stackIn_64_0 = wc.isAsciiDigit(48, var2.charAt(var3));
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -322,7 +322,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                mi.e((byte) -6);
+                mi.recordMaximumHeapMegabytes((byte) -6);
                 this.e(-121);
                 DisplayNameSelectionPanel.field_y = mf.a(ArchiveNetworkClient.field_n, (java.awt.Component) ((Object) DialogMessagePane.field_E), DiskCacheWorker.field_d, -21880);
                 this.initializeClient(-108);

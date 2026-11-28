@@ -127,7 +127,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static String a(char param0, byte param1, String param2, String param3) {
+    final static String replaceCharacter(char param0, byte param1, String param2, String param3) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;

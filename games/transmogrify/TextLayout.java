@@ -240,7 +240,7 @@ abstract class TextLayout {
                 var2_int = -WordLanguage.field_l.position + param0;
               }
               LoginCredentialType.field_b.readFully(WordLanguage.field_l.position, var2_int, WordLanguage.field_l.payload, 5768);
-              wi.field_q = lk.correctedCurrentTimeMillis(param1 ^ 0);
+              CheckboxRenderer.field_q = lk.correctedCurrentTimeMillis(param1 ^ 0);
               WordLanguage.field_l.position = WordLanguage.field_l.position + var2_int;
               if (param0 > WordLanguage.field_l.position) {
                 return false;

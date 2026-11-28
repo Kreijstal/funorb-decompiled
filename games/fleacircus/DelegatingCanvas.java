@@ -25,7 +25,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         return 0;
     }
 
-    final static boolean a(int param0, String param1) {
+    final static boolean openHttpUrlOnWindows(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;

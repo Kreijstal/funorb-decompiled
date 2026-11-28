@@ -33,7 +33,7 @@ final class IntrusiveNodeHashTable {
         }
     }
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean openHttpUrlOnWindows(String param0, byte param1) {
         int var3 = 0;
         String var2 = null;
         Exception var2_ref = null;

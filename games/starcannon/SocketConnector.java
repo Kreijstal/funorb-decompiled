@@ -88,7 +88,7 @@ abstract class SocketConnector {
         return var1Lifetime1;
     }
 
-    final static Class a(String param0, boolean param1) throws ClassNotFoundException {
+    final static Class resolveTypeDescriptor(String param0, boolean param1) throws ClassNotFoundException {
         RuntimeException var2 = null;
         Class stackIn_5_0 = null;
         Class stackIn_8_0 = null;

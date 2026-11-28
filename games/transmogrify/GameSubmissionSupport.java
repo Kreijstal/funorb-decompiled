@@ -7,20 +7,20 @@ final class GameSubmissionSupport {
 
     final static void flushPendingGameSubmissions(boolean param0, int param1) {
         int var3 = 0;
-        jl var4 = null;
-        oi var5 = null;
+        PendingAchievementSubmission var4 = null;
+        PendingAchievementProgressRequest var5 = null;
         IntrusiveDeque stackIn_9_0 = null;
         boolean stackIn_10_1 = false;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = Transmogrify.field_A ? 1 : 0;
         try {
-          var4 = (jl) (FullscreenStatusDialog.field_T.beginForward((byte) -95));
+          var4 = (PendingAchievementSubmission) (FullscreenStatusDialog.field_T.beginForward((byte) -95));
           while (var4 != null) {
             LetterTile.writeAchievementSubmission(-7812, param1, var4);
-            var4 = (jl) (FullscreenStatusDialog.field_T.nextForward(true));
+            var4 = (PendingAchievementSubmission) (FullscreenStatusDialog.field_T.nextForward(true));
           }
-          var5 = (oi) (GzipDecompressor.field_d.beginForward((byte) -95));
+          var5 = (PendingAchievementProgressRequest) (GzipDecompressor.field_d.beginForward((byte) -95));
           if (param0) {
             GameSubmissionSupport.clearSharedSoundArray((byte) 21);
           }
@@ -28,7 +28,7 @@ final class GameSubmissionSupport {
             de.a(var5, param1, 2);
             stackIn_9_0 = GzipDecompressor.field_d;
             stackIn_10_1 = !(param0);
-            var5 = (oi) (((IntrusiveDeque) (Object) stackIn_9_0).nextForward(stackIn_10_1));
+            var5 = (PendingAchievementProgressRequest) (((IntrusiveDeque) (Object) stackIn_9_0).nextForward(stackIn_10_1));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -49,7 +49,7 @@ final class GameSubmissionSupport {
     }
 
     final static void initializeClientMenu(int param0) {
-        IterableNodeHashTable.field_e = wh.a((byte) -122);
+        IterableNodeHashTable.field_e = DialWidget.getTooltipTheme((byte) -122);
         ResourceArchive.field_f = new ModalDialogHost();
         AccountRegistrationPanel.a(true, true, 170);
         if (param0 >= 54) {
@@ -71,7 +71,7 @@ final class GameSubmissionSupport {
         try {
           if (StartupMenuSupport.field_f == -1 &&
             ArchiveIndex.field_d == -1) {
-            ArchiveIndex.field_d = bk.field_a;
+            ArchiveIndex.field_d = SecondaryLinkDeque.field_a;
             StartupMenuSupport.field_f = PacketBuffer.field_j;
           }
           boolean decompiledFrameRemainder0 = true;
@@ -83,8 +83,8 @@ final class GameSubmissionSupport {
           }
           if (decompiledFrameRemainder0) {
             if (!lk.field_c) {
-              if (ModalDialogHost.field_y >= bk.field_d) {
-                stackIn_16_0 = (bk.field_d + ek.field_g > ModalDialogHost.field_y) ? 1 : 0;
+              if (ModalDialogHost.field_y >= SecondaryLinkDeque.field_d) {
+                stackIn_16_0 = (SecondaryLinkDeque.field_d + TextLinkRenderer.field_g > ModalDialogHost.field_y) ? 1 : 0;
               } else {
                 stackIn_16_0 = 0;
               }
@@ -96,10 +96,10 @@ final class GameSubmissionSupport {
               ModalDialogHost.field_y = 0;
             } else {
               if (lk.field_c) {
-                ModalDialogHost.field_y = bk.field_d;
+                ModalDialogHost.field_y = SecondaryLinkDeque.field_d;
               } else {
                 if (var2_int != 0) {
-                  ModalDialogHost.field_y = bk.field_d;
+                  ModalDialogHost.field_y = SecondaryLinkDeque.field_d;
                 } else {
                   ModalDialogHost.field_y = 0;
                 }
@@ -120,8 +120,8 @@ final class GameSubmissionSupport {
             field_b = -62;
           }
           if (!lk.field_c &&
-            ModalDialogHost.field_y < bk.field_d &&
-            tl.field_a) {
+            ModalDialogHost.field_y < SecondaryLinkDeque.field_d &&
+            IntrusiveDequeIterator.field_a) {
             og.field_e = ArchiveIndex.field_d;
             MouseInputHandler.field_d = StartupMenuSupport.field_f;
             ModalDialogHost.field_y = 0;

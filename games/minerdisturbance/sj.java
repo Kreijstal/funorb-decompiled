@@ -11,7 +11,7 @@ final class sj {
     static int field_c;
     static int field_f;
 
-    final void a(java.applet.Applet param0, int param1) {
+    final void rememberLoginMethod(java.applet.Applet param0, int param1) {
         try {
           if (param1 != 447616545) {
             this.toString();

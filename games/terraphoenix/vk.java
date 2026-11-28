@@ -37,7 +37,7 @@ final class vk {
         }
     }
 
-    final static kf a(boolean param0, java.applet.Applet param1) {
+    final static kf readRememberedLoginMethod(boolean param0, java.applet.Applet param1) {
         int var4 = 0;
         String var2 = null;
         RuntimeException var2_ref = null;

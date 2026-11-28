@@ -212,10 +212,10 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                     var17 = 0;
                     var13Lifetime1 = var17;
                     while (var17 < var9) {
-                      var12[var17] = MatchingFieldValidator.a(0, var10[var17]);
+                      var12[var17] = MatchingFieldValidator.resolveTypeDescriptor(0, var10[var17]);
                       var17++;
                     }
-                    var18.field_q[var5] = param2.requestMethod(var8, (byte) 113, var12, MatchingFieldValidator.a(0, var20));
+                    var18.field_q[var5] = param2.requestMethod(var8, (byte) 113, var12, MatchingFieldValidator.resolveTypeDescriptor(0, var20));
                     var18.field_s[var5] = var21;
                   }
                 } else {
@@ -229,7 +229,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                   }
                   var18.field_t[var5] = var6_int;
                   var18.field_u[var5] = var9;
-                  var18.field_j[var5] = param2.requestField((byte) -125, var15, MatchingFieldValidator.a(0, var16));
+                  var18.field_j[var5] = param2.requestField((byte) -125, var15, MatchingFieldValidator.resolveTypeDescriptor(0, var16));
                 }
               } catch (java.lang.ClassNotFoundException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;

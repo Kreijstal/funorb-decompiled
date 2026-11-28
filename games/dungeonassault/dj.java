@@ -115,7 +115,7 @@ final class dj {
           for (var2_int = 0; param1.length() > var2_int; var2_int++) {
             var3 = param1.charAt(var2_int);
             if (!StripedProgressWidget.a(param0 - 854863799, (char) var3) &&
-              !EmailFormatValidator.a(57, (char) var3)) {
+              !EmailFormatValidator.isAsciiDigit(57, (char) var3)) {
               return true;
             }
           }

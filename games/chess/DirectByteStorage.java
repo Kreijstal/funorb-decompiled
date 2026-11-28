@@ -276,7 +276,7 @@ final class DirectByteStorage extends ByteStorage {
         }
     }
 
-    final static jd a(byte param0, java.applet.Applet param1) {
+    final static jd readRememberedLoginMethod(byte param0, java.applet.Applet param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         jd[] var3 = null;
@@ -298,7 +298,7 @@ final class DirectByteStorage extends ByteStorage {
             return stackIn_3_0;
           }
           if (param0 < 126) {
-            DirectByteStorage.a((byte) 47, (java.applet.Applet) null);
+            DirectByteStorage.readRememberedLoginMethod((byte) 47, (java.applet.Applet) null);
           }
           var3 = hb.a(2);
           var4 = 0;

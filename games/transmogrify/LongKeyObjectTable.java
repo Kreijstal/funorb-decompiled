@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ld {
+final class LongKeyObjectTable {
     private int field_h;
     private long field_a;
     static String[] field_f;
@@ -11,7 +11,7 @@ final class ld {
     private int field_b;
     private Object[][] field_d;
 
-    final Object b(int param0) {
+    final Object findNextByKey(int param0) {
         int fieldTemp$0 = 0;
         Object[] var2;
         long[] var3;
@@ -41,13 +41,13 @@ final class ld {
         return null;
     }
 
-    final Object a(int param0, long param1) {
+    final Object findFirstByKey(int param0, long param1) {
         if (param0 > -123) {
           field_f = (String[]) null;
         }
         this.field_a = param1;
         this.field_g = 0;
-        return this.b(-1);
+        return this.findNextByKey(-1);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -58,7 +58,7 @@ final class ld {
         }
     }
 
-    final void a(Object param0, byte param1, long param2) {
+    final void put(Object param0, byte param1, long param2) {
         Object[] array$0 = null;
         long[] array$1 = null;
         RuntimeException stackIn_17_0 = null;
@@ -102,10 +102,10 @@ final class ld {
           var8 = var6;
           array$0 = new Object[var7.length + this.field_h];
           var5Lifetime1 = array$0;
-          this.field_d[(int)MusicPatchPcmStream.a((long)(this.field_b - 1), param2)] = array$0;
+          this.field_d[(int)MusicPatchPcmStream.bitwiseAnd((long)(this.field_b - 1), param2)] = array$0;
           array$1 = new long[var8.length + this.field_h];
           var6Lifetime1 = array$1;
-          this.field_c[(int)MusicPatchPcmStream.a(param2, (long)(-1 + this.field_b))] = array$1;
+          this.field_c[(int)MusicPatchPcmStream.bitwiseAnd(param2, (long)(-1 + this.field_b))] = array$1;
           ArrayBlockSupport.copyObjectRange(var7, 0, var5Lifetime1, 0, var7.length);
           ArrayBlockSupport.a(var8, 0, var6Lifetime1, 0, var8.length);
           var5Lifetime1[var7.length] = param0;
@@ -125,7 +125,7 @@ final class ld {
         }
     }
 
-    ld(int param0, int param1, int param2) {
+    LongKeyObjectTable(int param0, int param1, int param2) {
         int var4 = 0;
         Object[] array$0 = null;
         long[] array$1 = null;

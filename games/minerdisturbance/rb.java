@@ -659,7 +659,7 @@ final class rb {
         if (Character.isISOControl(param1)) {
           return false;
         }
-        if (fg.a(-1975005818, param1)) {
+        if (fg.isAsciiLetterOrDigit(-1975005818, param1)) {
           return true;
         }
         if (45 != param1 &&

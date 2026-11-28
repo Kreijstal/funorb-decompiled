@@ -220,7 +220,7 @@ final class NanoFrameTimer extends FrameTimer {
               uc.field_ab[1] = 5;
             }
           } else {
-            var3_int = ri.a(cf.field_cb, 58, b.a(new String[]{"<br><%0><br>"}, IndexedSpriteState.field_j, 1177), rn.field_e, wg.field_a);
+            var3_int = ri.a(cf.field_cb, 58, b.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, IndexedSpriteState.field_j, 1177), rn.field_e, wg.field_a);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(cf.field_cb[var5])) {
@@ -236,7 +236,7 @@ final class NanoFrameTimer extends FrameTimer {
             ArrayBlockSupport.copyObjectRange(cf.field_cb, 0, jc.field_d, 0, var4);
             tf.field_d = new String[-var4 + var3_int - 1];
             ArrayBlockSupport.copyObjectRange(cf.field_cb, 1 + var4, tf.field_d, 0, -1 - var4 + var3_int);
-            var3_int = ri.a(cf.field_cb, 112, b.a(new String[]{"<br><%0><br>"}, kj.field_d, 1177), rn.field_e, wg.field_a);
+            var3_int = ri.a(cf.field_cb, 112, b.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, kj.field_d, 1177), rn.field_e, wg.field_a);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(cf.field_cb[var5])) {

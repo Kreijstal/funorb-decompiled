@@ -53,7 +53,7 @@ final class AccountRequestState {
         }
     }
 
-    final static StringBuilder a(int param0, StringBuilder param1, CharSequence param2, int param3) {
+    final static StringBuilder overwriteBuilderRange(int param0, StringBuilder param1, CharSequence param2, int param3) {
         int var7 = 0;
         int incrementValue$1 = 0;
         int var4_int = 0;

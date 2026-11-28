@@ -203,7 +203,7 @@ final class w extends DefaultTextWidgetRenderer {
             if (var1 == 1) {
               sg.field_n = of.field_j;
             } else {
-              sg.field_n = fb.a(InteractiveWidget.field_x, 127, new String[]{Integer.toString(var1)});
+              sg.field_n = fb.substituteIndexedPlaceholders(InteractiveWidget.field_x, 127, new String[]{Integer.toString(var1)});
             }
             sg.field_n = LoginPanel.a(true, new CharSequence[]{(CharSequence) ((Object) sg.field_n), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) BufferedSocket.field_f)});
           }

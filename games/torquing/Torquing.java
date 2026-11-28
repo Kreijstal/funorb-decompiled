@@ -492,9 +492,9 @@ public final class Torquing extends NetworkGameClient {
           if (null == this.field_t) {
             this.field_t = new TooltipPanel(FullscreenStatusDialog.field_Q, 0, 372, 286, GameKeyHandler.field_a[param1], -34, -159);
             this.field_t.addFlexibleVerticalSpace((byte) -19, 30);
-            this.field_t.appendCenteredText(false, ff.a(new String[]{Integer.toString(param1 + 1)}, 0, DefaultTextWidgetRenderer.field_n));
+            this.field_t.appendCenteredText(false, ff.substituteIndexedPlaceholders(new String[]{Integer.toString(param1 + 1)}, 0, DefaultTextWidgetRenderer.field_n));
             this.field_t.addFlexibleVerticalSpace((byte) 120, 40);
-            this.field_t.appendCenteredText(false, ff.a(new String[]{Integer.toString(ie.field_b.field_b[param1]), Integer.toString(MenuScreen.field_k[param1])}, 0, ka.field_l));
+            this.field_t.appendCenteredText(false, ff.substituteIndexedPlaceholders(new String[]{Integer.toString(ie.field_b.field_b[param1]), Integer.toString(MenuScreen.field_k[param1])}, 0, ka.field_l));
             this.field_t.addFlexibleVerticalSpace((byte) 97, 30);
             this.field_t.justifyPanelContents(0);
           }
@@ -1777,7 +1777,7 @@ public final class Torquing extends NetworkGameClient {
             var4.field_e = dupTemp$0;
             var5 = dupTemp$0;
             var5.addFlexibleVerticalSpace((byte) -59, 30);
-            var5.appendCenteredText(false, ff.a(new String[]{Integer.toString(1 + var3_int), Integer.toString(hg.field_d[param0] + 1)}, 0, qj.field_b));
+            var5.appendCenteredText(false, ff.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + var3_int), Integer.toString(hg.field_d[param0] + 1)}, 0, qj.field_b));
             var5.addFlexibleVerticalSpace((byte) -50, 40);
             this.populateLevelDescription(0, var4, var5);
             var5.addVerticalSpace(30, wj.field_k.field_d, 111);

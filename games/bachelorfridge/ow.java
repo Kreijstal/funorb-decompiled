@@ -45,7 +45,7 @@ final class ow extends BoardChange {
             var5 = (java.applet.Applet) null;
             ow.a((java.net.URL) null, (byte) 84, (java.applet.Applet) null);
           }
-          stackIn_9_0 = ew.a(param0, 25969, -1, (String) (var3), (String) (var4));
+          stackIn_9_0 = ew.rewriteAppletUrlContext(param0, 25969, -1, (String) (var3), (String) (var4));
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

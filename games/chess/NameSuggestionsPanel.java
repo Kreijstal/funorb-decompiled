@@ -151,7 +151,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
               if (ci.f(-48)) {
                 pc.field_Mb = th.field_f;
               } else {
-                pc.field_Mb = MatchingFieldValidator.a(jd.field_e, new String[]{pd.field_Rb.field_Gb}, (byte) -54);
+                pc.field_Mb = MatchingFieldValidator.substituteIndexedPlaceholders(jd.field_e, new String[]{pd.field_Rb.field_Gb}, (byte) -54);
               }
             }
           }
@@ -468,11 +468,11 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                       if (var22_int == 1) {
                         var21 = hm.field_a;
                       } else {
-                        var21 = MatchingFieldValidator.a(ej.field_b, new String[]{Integer.toString(var22_int)}, (byte) -119);
+                        var21 = MatchingFieldValidator.substituteIndexedPlaceholders(ej.field_b, new String[]{Integer.toString(var22_int)}, (byte) -119);
                       }
                     }
                     if (var12 != 0) {
-                      var31 = MatchingFieldValidator.a(CachedArchiveSource.field_B, new String[]{Integer.toString(ModalDialogHost.field_W), Integer.toString(uj.field_k[var7][var9])}, (byte) -74);
+                      var31 = MatchingFieldValidator.substituteIndexedPlaceholders(CachedArchiveSource.field_B, new String[]{Integer.toString(ModalDialogHost.field_W), Integer.toString(uj.field_k[var7][var9])}, (byte) -74);
                       var22 = var31;
                       var25 = var22;
                       var22 = var25;
@@ -533,7 +533,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                   if (var23 != 0) {
                     var21 = eb.field_G + (String) (var22);
                   } else {
-                    var21 = MatchingFieldValidator.a(TextLineMetrics.field_b, new String[]{(String) (var22)}, (byte) -100);
+                    var21 = MatchingFieldValidator.substituteIndexedPlaceholders(TextLineMetrics.field_b, new String[]{(String) (var22)}, (byte) -100);
                   }
                 }
                 if (var21 != null) {

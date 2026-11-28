@@ -64,7 +64,7 @@ final class NetworkSupport005 extends HashNode {
           }
         }
         if (!booleanArgument2) {
-          FullscreenStatusDialog.stringState0248 = MixedSupport077.computeString0958(80, 0, cipherPacketBufferLocal10);
+          FullscreenStatusDialog.stringState0248 = MixedSupport077.readHuffmanCompressedText(80, 0, cipherPacketBufferLocal10);
           MixedSupport034.integerArrayState0043 = null;
           return new MixedSupport056(booleanArgument2);
         }

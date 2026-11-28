@@ -7,7 +7,7 @@ final class ai {
     static int field_c;
     static int field_d;
 
-    final static int a(boolean param0, int param1) {
+    final static int sampleFixedPointSine(boolean param0, int param1) {
         int stackIn_5_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_15_0 = 0;

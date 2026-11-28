@@ -146,10 +146,10 @@ final class MusicPatch extends IntrusiveNode {
               AccountRequestState.field_e = jj.field_Y;
               if (MouseWheelInput.field_a.a(123) != EmailFormatValidator.field_k) {
                 if (MouseWheelInput.field_a.a(param5 + 70) == ValidatedTextField.field_L) {
-                  LoginPanel.field_I.a((byte) 104, ia.g(-78));
+                  LoginPanel.field_I.rememberLoginMethod((byte) 104, ia.g(-78));
                 }
               } else {
-                ArchiveRequest.field_p.a((byte) 82, ia.g(-55));
+                ArchiveRequest.field_p.rememberLoginMethod((byte) 82, ia.g(-55));
               }
               je.field_c = false;
               if (var12 != null) {

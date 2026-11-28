@@ -59,7 +59,7 @@ abstract class ArchiveNetworkClient {
           if (var1 == 1) {
             jj.field_d = oj.field_d;
           } else {
-            jj.field_d = MouseInputHandler.a(new String[]{Integer.toString(var1)}, mc.field_m, false);
+            jj.field_d = MouseInputHandler.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, mc.field_m, false);
           }
           jj.field_d = ef.a(new CharSequence[]{(CharSequence) ((Object) jj.field_d), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) gj.field_u)}, 0);
         }

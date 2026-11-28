@@ -288,7 +288,7 @@ final class MenuSelectionInput {
               n.field_g[1] = 5;
             }
           } else {
-            var3_int = KeyboardInput.a(n.field_c, (byte) 125, qj.field_e, IntrusiveNodeHashTable.field_l, StandardContentDialog.a(new String[]{"<br><%0><br>"}, ef.field_b, param2 ^ -30497));
+            var3_int = KeyboardInput.a(n.field_c, (byte) 125, qj.field_e, IntrusiveNodeHashTable.field_l, StandardContentDialog.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, ef.field_b, param2 ^ -30497));
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(qj.field_e[var5])) {
@@ -305,7 +305,7 @@ final class MenuSelectionInput {
             cp.field_Q = new String[-1 + (-var4 + var3_int)];
             ArrayBlockSupport.copyObjectRange(qj.field_e, var4 + 1, cp.field_Q, 0, var3_int - var4 - 1);
             var4 = -1;
-            var3_int = KeyboardInput.a(n.field_c, (byte) 84, qj.field_e, IntrusiveNodeHashTable.field_l, StandardContentDialog.a(new String[]{"<br><%0><br>"}, ViewportSizingController.field_i, param2 ^ -30497));
+            var3_int = KeyboardInput.a(n.field_c, (byte) 84, qj.field_e, IntrusiveNodeHashTable.field_l, StandardContentDialog.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, ViewportSizingController.field_i, param2 ^ -30497));
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(qj.field_e[var5])) {
                 continue;

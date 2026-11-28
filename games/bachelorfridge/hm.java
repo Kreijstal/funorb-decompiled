@@ -14,7 +14,7 @@ final class hm {
         field_a = null;
     }
 
-    final static boolean a(byte param0, char param1) {
+    final static boolean isAsciiLetterOrDigit(byte param0, char param1) {
         boolean stackIn_27_0 = false;
         if (param0 <= 89) {
           return false;

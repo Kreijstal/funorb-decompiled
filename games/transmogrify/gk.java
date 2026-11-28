@@ -20,20 +20,20 @@ final class gk {
           IOException var2_ref_IOException = null;
           int stackIn_10_0 = 0;
           Throwable decompiledCaughtException = null;
-          if (null == fk.field_F) {
-            fk.field_F = l.field_b.requestDirectSocket(52, UpdateServerConnector.field_d, WeightedLruCache.field_c);
+          if (null == SliderWidget.field_F) {
+            SliderWidget.field_F = LogoPoseCalculator.field_b.requestDirectSocket(52, UpdateServerConnector.field_d, WeightedLruCache.field_c);
           }
-          if (fk.field_F.status == 0) {
+          if (SliderWidget.field_F.status == 0) {
             return false;
           }
           dupTemp$1 = lk.correctedCurrentTimeMillis(0);
           FrameTimer.field_b = dupTemp$1;
-          wi.field_q = dupTemp$1;
-          if (fk.field_F.status != 1) {
+          CheckboxRenderer.field_q = dupTemp$1;
+          if (SliderWidget.field_F.status != 1) {
             InteractiveWidget.field_z = LoadingCanvasPresenter.field_j;
           } else {
             try {
-              LoginCredentialType.field_b = new BufferedSocket((java.net.Socket) (fk.field_F.result), l.field_b);
+              LoginCredentialType.field_b = new BufferedSocket((java.net.Socket) (SliderWidget.field_F.result), LogoPoseCalculator.field_b);
               LoginPanel.field_D.position = 0;
               var2_ref_hj = WordLanguage.field_l;
               var2_ref_hj.position = 0;
@@ -43,17 +43,17 @@ final class gk {
               FullscreenFocusCanvas.field_a = stackIn_10_0;
               InteractiveWidget.field_z = GuestPlayConfirmationForm.field_y;
               AsyncUrlDownload.writeUpdateHandshakeHeader(124, AchievementUnlockEvent.field_h, LoginPanel.field_D, NameSuggestionsPanel.field_x, ua.field_c);
-              rb.a(-1, -377);
+              rb.flushGamePacketBuffer(-1, -377);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref_IOException = (IOException) (Object) decompiledCaughtException;
               InteractiveWidget.field_z = LoadingCanvasPresenter.field_j;
-              fk.field_F = null;
+              SliderWidget.field_F = null;
               var2 = 100 / ((param1 - 71) / 43);
               return true;
             }
           }
-          fk.field_F = null;
+          SliderWidget.field_F = null;
           var2 = 100 / ((param1 - 71) / 43);
           return true;
         } catch (RuntimeException | Error decompiledUncheckedException) {

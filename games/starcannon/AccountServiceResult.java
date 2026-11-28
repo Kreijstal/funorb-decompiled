@@ -155,7 +155,7 @@ final class AccountServiceResult {
               od.field_h[1] = 5;
             }
           } else {
-            var3_int = lb.a(qa.field_c, gi.field_f, fb.a(ProgressMessageDialog.field_gb, 110, new String[]{"<br><%0><br>"}), rh.field_h, -82);
+            var3_int = lb.a(qa.field_c, gi.field_f, fb.substituteIndexedPlaceholders(ProgressMessageDialog.field_gb, 110, new String[]{"<br><%0><br>"}), rh.field_h, -82);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(gi.field_f[var5])) {
@@ -171,7 +171,7 @@ final class AccountServiceResult {
             ArrayBlockSupport.copyObjectRange(gi.field_f, 0, RichTextLayout.field_n, 0, var4);
             fb.field_c = new String[-1 + var3_int - var4];
             ArrayBlockSupport.copyObjectRange(gi.field_f, 1 + var4, fb.field_c, 0, -1 + (-var4 + var3_int));
-            var3_int = lb.a(qa.field_c, gi.field_f, fb.a(dg.field_j, 125, new String[]{"<br><%0><br>"}), rh.field_h, -64);
+            var3_int = lb.a(qa.field_c, gi.field_f, fb.substituteIndexedPlaceholders(dg.field_j, 125, new String[]{"<br><%0><br>"}), rh.field_h, -64);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(gi.field_f[var5])) {
@@ -334,7 +334,7 @@ final class AccountServiceResult {
         field_c = null;
     }
 
-    final static java.net.URL a(String param0, int param1, String param2, java.net.URL param3, int param4) {
+    final static java.net.URL rewriteAppletUrlContext(String param0, int param1, String param2, java.net.URL param3, int param4) {
         try {
           StringBuilder discarded$0 = null;
           StringBuilder discarded$1 = null;

@@ -16,7 +16,7 @@ final class AppletSessionCookieWriter {
           String var4 = null;
           String var5 = null;
           try {
-            mg.field_e = param2;
+            TintedButtonSprites.field_e = param2;
             try {
               var3 = param0.getParameter("cookieprefix");
               var4 = param0.getParameter("cookiehost");
@@ -106,7 +106,7 @@ final class AppletSessionCookieWriter {
           }
           var9 = param0.requestDisplayModes(-1);
           while (var9.status == 0) {
-            pg.sleepMillis(10L, -126);
+            NineSliceSpriteRenderer.sleepMillis(10L, -126);
           }
           if (var9.status == 2) {
             stackIn_10_0 = new nb[]{};
@@ -181,11 +181,11 @@ final class AppletSessionCookieWriter {
             }
             if (10 == param0) {
               var4 = 0;
-              bj.d(-2147483648);
+              bj.showDisplayNameSelection(-2147483648);
             }
             if (var4 != 0) {
               if (AccountRegistrationPanel.field_I) {
-                param2 = ij.a(TextLineMetrics.field_e, new String[]{param2}, (byte) -113);
+                param2 = SliderRenderer.substituteIndexedPlaceholders(TextLineMetrics.field_e, new String[]{param2}, (byte) -113);
               }
               if (hd.field_b) {
                 param2 = GzipDecompressor.field_c;

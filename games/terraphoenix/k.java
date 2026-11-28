@@ -48,7 +48,7 @@ final class k {
             }
             if (var3_int != 0) {
               if (dj.field_d) {
-                param1 = MessageKeys.a(new String[]{param1}, -1, DefaultTextWidgetRenderer.field_q);
+                param1 = MessageKeys.substituteIndexedPlaceholders(new String[]{param1}, -1, DefaultTextWidgetRenderer.field_q);
               }
               if (ok.field_h) {
                 param1 = TextLayout.field_g;

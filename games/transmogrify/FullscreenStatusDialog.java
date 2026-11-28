@@ -6,7 +6,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
     static int field_U;
     static IntrusiveDeque field_T;
     static LoginCredentials field_V;
-    static hi field_Q;
+    static ClientConnectionState field_Q;
     static boolean field_S;
     static String field_W;
     static int field_R;
@@ -68,8 +68,8 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var1_int = 0;
           var2 = 0;
           while (NamedSpriteLoader.pollKeyEvent(-10)) {
-            bk.field_c.handleVerticalNavigation((byte) -6);
-            if (bk.field_c.isAlternateActivationRequested(31552)) {
+            SecondaryLinkDeque.field_c.handleVerticalNavigation((byte) -6);
+            if (SecondaryLinkDeque.field_c.isAlternateActivationRequested(31552)) {
               var1_int = 1;
             }
             if (ClientExceptionFactory.field_d != 13) {
@@ -77,14 +77,14 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             }
             var2 = 1;
           }
-          bk.field_c.updatePointerSelection(-112, tl.a(196077633, TextLineMetrics.field_b, LoginCredentialType.field_c), tl.a(196077633, PacketBuffer.field_j, bk.field_a));
-          if (bk.field_c.isAlternateActivationRequested(31552)) {
+          SecondaryLinkDeque.field_c.updatePointerSelection(-112, IntrusiveDequeIterator.findOverlayItemAtPoint(196077633, TextLineMetrics.field_b, LoginCredentialType.field_c), IntrusiveDequeIterator.findOverlayItemAtPoint(196077633, PacketBuffer.field_j, SecondaryLinkDeque.field_a));
+          if (SecondaryLinkDeque.field_c.isAlternateActivationRequested(31552)) {
             var1_int = 1;
           }
           var3 = 0;
           if (var1_int != 0 &&
-            bk.field_c.field_d >= 0) {
-            var3 = AccountServiceResult.field_d[bk.field_c.field_d];
+            SecondaryLinkDeque.field_c.field_d >= 0) {
+            var3 = AccountServiceResult.field_d[SecondaryLinkDeque.field_c.field_d];
             if (var3 == 2) {
               i.a(false);
             } else if (var3 == 5) {
@@ -104,7 +104,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             var4 = -c.field_c + lk.correctedCurrentTimeMillis(0);
             var6 = (int)((-var4 + 10999L) / 1000L);
             if (var6 <= 0) {
-              tf.a((byte) 79, true, 5);
+              tf.showGameOverlay((byte) 79, true, 5);
               var3 = 2;
             }
           }
@@ -145,7 +145,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             if (SingleChildWidgetContainer.field_w == param1) {
               this.field_h = this.field_h + 10;
               var3 = n.field_b;
-              if (hi.b(-106)) {
+              if (ClientConnectionState.canUseAdaptiveWindowSize(-106)) {
                 this.field_h = this.field_h + 20;
                 var3 = lk.field_a;
               }
@@ -165,7 +165,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var4.field_n = 50;
           var4.field_q = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(MenuSelectionInput.field_i, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
           this.addChild(var4, (byte) -82);
-          this.field_P = this.createCloseButton(oe.field_a, (WidgetEventListener) (this), -3);
+          this.field_P = this.createCloseButton(MeshMaterial.field_a, (WidgetEventListener) (this), -3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -202,7 +202,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new InteractiveWidget(param0, param1);
-          var4.field_q = (WidgetRenderer) ((Object) new qa());
+          var4.field_q = (WidgetRenderer) ((Object) new ActionButtonRenderer());
           var5 = -6 + this.field_h;
           this.field_h = this.field_h + 38;
           var4.setBounds(-91, var5, 15, -14 + (this.field_l - 16), 30);
@@ -247,6 +247,6 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         field_T = new IntrusiveDeque();
         field_W = "<u>Tutorial: lesson 2<br>A full game has 10 rounds. Reusing tiles causes their value to rise. If you use the bonus tile, it doubles your word score.<br><br>Make a second word, trying to use the bonus tile:<br><img=0>";
         field_R = 0;
-        field_Q = new hi();
+        field_Q = new ClientConnectionState();
     }
 }

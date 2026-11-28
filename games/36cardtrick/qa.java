@@ -65,7 +65,7 @@ final class qa {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 != 17651) {
-            qa.a(-42, -119);
+            qa.alignLengthToEightBytes(-42, -119);
           }
           var8 = StandardContentDialog.a(param2, -3428, param4, param5, param0, param1);
           var6 = var8;
@@ -141,7 +141,7 @@ final class qa {
         }
     }
 
-    final void a(java.applet.Applet param0, int param1) {
+    final void rememberLoginMethod(java.applet.Applet param0, int param1) {
         try {
           uh.a(31536000L, 126, "jagex-last-login-method", this.field_a, param0);
           if (param1 != 0) {
@@ -168,7 +168,7 @@ final class qa {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            qa.a(8, 57);
+            qa.alignLengthToEightBytes(8, 57);
           }
           stackIn_3_0 = this.field_a.equals(param1);
           return stackIn_3_0;
@@ -186,7 +186,7 @@ final class qa {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int alignLengthToEightBytes(int param0, int param1) {
         int var2 = 0;
         if ((7 & param0) != 0) {
           var2 = -(7 & param0) + 8;

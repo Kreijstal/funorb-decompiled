@@ -146,7 +146,7 @@ class InteractiveWidget extends UiWidget {
         this(param0, gf.field_e.field_e, param1);
     }
 
-    final static void h(int param0) {
+    final static void recordMaximumHeapMegabytes(int param0) {
         try {
           Throwable decompiledCaughtException = null;
           java.lang.reflect.Method var1 = null;
@@ -157,7 +157,7 @@ class InteractiveWidget extends UiWidget {
           Object[] var4 = null;
           try {
             if (param0 != 1048576) {
-              InteractiveWidget.h(-49);
+              InteractiveWidget.recordMaximumHeapMegabytes(-49);
             }
             var1 = Runtime.class.getMethod("maxMemory", new Class[]{});
             if (var1 != null) {

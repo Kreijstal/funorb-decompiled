@@ -25,20 +25,20 @@ final class PlayerContextMenu {
           if (var5 != null) {
             var3 = var5.field_Jb;
             if (var5.field_Wb) {
-              this.field_a.a(lga.a(param0, new String[]{var3}, WidgetTheme.field_a), true, 2);
-              this.field_a.a(lga.a(true, new String[]{var3}, cc.field_a), true, 3);
+              this.field_a.a(lga.substituteIndexedPlaceholders(param0, new String[]{var3}, WidgetTheme.field_a), true, 2);
+              this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var3}, cc.field_a), true, 3);
             } else {
               if (var5.field_zb) {
-                this.field_a.a(lga.a(true, new String[]{var3}, ChangeAllCreaturesHealthEffect.field_i), true, 2);
+                this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var3}, ChangeAllCreaturesHealthEffect.field_i), true, 2);
               } else {
                 if (!var5.field_gc &&
                   var5.field_Fb && (!var5.field_Zb ||
                   var5.field_zb)) {
-                  this.field_a.a(lga.a(param0, new String[]{var3}, p.field_m), true, 2);
+                  this.field_a.a(lga.substituteIndexedPlaceholders(param0, new String[]{var3}, p.field_m), true, 2);
                 }
               }
               if (var5.field_gc) {
-                this.field_a.a(lga.a(true, new String[]{var3}, MidiNote.field_s), true, 3);
+                this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var3}, MidiNote.field_s), true, 3);
               }
             }
           }
@@ -101,7 +101,7 @@ final class PlayerContextMenu {
           ~this.field_e != ~LabeledWidgetContainer.field_F) {
           var3 = this.getTargetDisplayName(param0 - 13144);
           String var2 = var3;
-          this.field_a.a(lga.a(true, new String[]{var3}, wba.field_d), true, 17);
+          this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var3}, wba.field_d), true, 17);
         }
         if (param0 != 21654) {
           field_l = (Sprite[]) null;
@@ -127,21 +127,21 @@ final class PlayerContextMenu {
           if (var4 != null) {
             if (!SnowAnimation.field_w.field_Zb ||
               !(0 > SnowAnimation.field_w.field_Nb)) {
-              this.field_a.a(lga.a(true, new String[]{var5}, gka.field_m), true, 1);
+              this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var5}, gka.field_m), true, 1);
             }
           } else {
             if (var7 != null &&
               SnowAnimation.field_w.field_Fb &&
               SnowAnimation.field_w.field_Rb < SnowAnimation.field_w.field_Pb) {
               if (var7.field_wb) {
-                this.field_a.a(lga.a(true, new String[]{var5}, HailAnimation.field_w), true, 1);
+                this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var5}, HailAnimation.field_w), true, 1);
               } else {
                 if (param1 &&
                   var7.field_Ob) {
-                  this.field_a.a(lga.a(true, new String[]{var5}, BattleState.field_q), true, 0);
-                  this.field_a.a(lga.a(true, new String[]{var5}, CreatureProfile.field_r), true, 1);
+                  this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var5}, BattleState.field_q), true, 0);
+                  this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var5}, CreatureProfile.field_r), true, 1);
                 } else {
-                  this.field_a.a(lga.a(true, new String[]{var5}, FloatingNotice.field_m), true, 0);
+                  this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var5}, FloatingNotice.field_m), true, 0);
                 }
               }
             }
@@ -244,33 +244,33 @@ final class PlayerContextMenu {
             var6 = DisableAnimation.a((byte) 5, this.field_j) ? 1 : 0;
             if (var5 == null &&
               var6 == 0) {
-              this.field_a.a(lga.a(true, new String[]{var7}, faa.field_a), true, 4);
-              this.field_a.a(lga.a(true, new String[]{var7}, hba.field_v), true, 6);
+              this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, faa.field_a), true, 4);
+              this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, hba.field_v), true, 6);
               if (param0 != null &&
                 2 != param2 &&
                 !AlphaWidgetContainer.field_I) {
                 this.field_c = param0;
-                this.field_a.a(lga.a(true, new String[]{var7}, pe.field_n), true, 19);
+                this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, pe.field_n), true, 19);
               }
             }
             if (var5 != null) {
               if (!sha.a((byte) -24, this.field_j) &&
                 !AlphaWidgetContainer.field_I) {
                 if (!sea.field_j) {
-                  this.field_a.a(lga.a(true, new String[]{var7}, jv.field_m), true, 8);
+                  this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, jv.field_m), true, 8);
                 }
-                this.field_a.a(lga.a(true, new String[]{var7}, lga.field_i), true, 18);
+                this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, lga.field_i), true, 18);
                 if (param0 != null) {
                   this.field_c = param0;
-                  this.field_a.a(lga.a(true, new String[]{var7}, pe.field_n), true, 19);
+                  this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, pe.field_n), true, 19);
                 }
               }
-              this.field_a.a(lga.a(true, new String[]{var7}, BirthDateValidator.field_g), true, 5);
+              this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, BirthDateValidator.field_g), true, 5);
             }
             if (var6 == 0) {
               return;
             }
-            this.field_a.a(lga.a(true, new String[]{var7}, oj.field_n), true, 7);
+            this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, oj.field_n), true, 7);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

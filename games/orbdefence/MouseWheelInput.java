@@ -41,7 +41,7 @@ abstract class MouseWheelInput {
             }
             var3 = "";
             if (param1 != null) {
-              var3 = EditableTextField.a(41, param1);
+              var3 = EditableTextField.formatCompactExceptionTrace(41, param1);
             }
             if (param2 != null) {
               if (param1 != null) {

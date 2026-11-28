@@ -39,31 +39,31 @@ final class b {
             var6 = UiWidget.b(this.field_k, 100) ? 1 : 0;
             if (var5 == null &&
               var6 == 0) {
-              this.field_n.a(Vertigo2.a(new String[]{var7}, ln.field_e, 69), 4, 0);
-              this.field_n.a(Vertigo2.a(new String[]{var7}, BitPacketBuffer.field_x, 103), 6, 0);
+              this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, ln.field_e, 69), 4, 0);
+              this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, BitPacketBuffer.field_x, 103), 6, 0);
               if (param0 != null &&
                 param1 != 2 &&
                 !MusicPatchNode.field_r) {
                 this.field_g = param0;
-                this.field_n.a(Vertigo2.a(new String[]{var7}, wp.field_b, -124), 19, 0);
+                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, wp.field_b, -124), 19, 0);
               }
             }
             if (var5 != null) {
               if (!ak.a(-89, this.field_k) &&
                 !MusicPatchNode.field_r) {
                 if (!hj.field_b) {
-                  this.field_n.a(Vertigo2.a(new String[]{var7}, sc.field_b, -116), 8, 0);
+                  this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, sc.field_b, -116), 8, 0);
                 }
-                this.field_n.a(Vertigo2.a(new String[]{var7}, hh.field_d, 76), 18, 0);
+                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, hh.field_d, 76), 18, 0);
                 if (param0 != null) {
                   this.field_g = param0;
-                  this.field_n.a(Vertigo2.a(new String[]{var7}, wp.field_b, -128), 19, 0);
+                  this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, wp.field_b, -128), 19, 0);
                 }
               }
-              this.field_n.a(Vertigo2.a(new String[]{var7}, ProgressDialog.field_X, -115), 5, 0);
+              this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, ProgressDialog.field_X, -115), 5, 0);
             }
             if (var6 != 0) {
-              this.field_n.a(Vertigo2.a(new String[]{var7}, f.field_J, -121), 7, 0);
+              this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, f.field_J, -121), 7, 0);
             }
           }
           var4_int = -4 / ((param2 + 17) / 33);
@@ -105,7 +105,7 @@ final class b {
                   this.field_j = 36;
                   return;
                 }
-                this.field_n.a(Vertigo2.a(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
+                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
                 if (param0 != 2) {
                   this.field_j = 36;
                   return;
@@ -120,7 +120,7 @@ final class b {
                   }
                   return;
                 }
-                this.field_n.a(Vertigo2.a(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
+                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
                 if (param0 != 2) {
                   this.field_j = 36;
                   return;
@@ -128,7 +128,7 @@ final class b {
                 return;
               }
               if (!var5.field_kc) {
-                this.field_n.a(Vertigo2.a(new String[]{var3}, qj.field_a, -117), 2, 0);
+                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, qj.field_a, -117), 2, 0);
                 if (!var5.field_qc) {
                   if (param0 != 2) {
                     this.field_j = 36;
@@ -136,7 +136,7 @@ final class b {
                   }
                   return;
                 }
-                this.field_n.a(Vertigo2.a(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
+                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
                 if (param0 != 2) {
                   this.field_j = 36;
                   return;
@@ -144,7 +144,7 @@ final class b {
                 return;
               }
               if (var5.field_dc) {
-                this.field_n.a(Vertigo2.a(new String[]{var3}, qj.field_a, -117), 2, 0);
+                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, qj.field_a, -117), 2, 0);
                 if (!var5.field_qc) {
                   if (param0 != 2) {
                     this.field_j = 36;
@@ -152,7 +152,7 @@ final class b {
                   }
                   return;
                 }
-                this.field_n.a(Vertigo2.a(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
+                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
                 if (param0 != 2) {
                   this.field_j = 36;
                   return;
@@ -166,14 +166,14 @@ final class b {
                 }
                 return;
               }
-              this.field_n.a(Vertigo2.a(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
+              this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
               if (param0 != 2) {
                 this.field_j = 36;
                 return;
               }
               return;
             }
-            this.field_n.a(Vertigo2.a(new String[]{var3}, kq.field_Ub, -123), 2, 0);
+            this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, kq.field_Ub, -123), 2, 0);
             if (!var5.field_qc) {
               if (param0 != 2) {
                 this.field_j = 36;
@@ -181,15 +181,15 @@ final class b {
               }
               return;
             }
-            this.field_n.a(Vertigo2.a(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
+            this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
             if (param0 != 2) {
               this.field_j = 36;
               return;
             }
             return;
           }
-          this.field_n.a(Vertigo2.a(new String[]{var3}, DateInputWidget.field_G, 87), 2, param0 - 2);
-          this.field_n.a(Vertigo2.a(new String[]{var3}, aq.field_b, -124), 3, 0);
+          this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, DateInputWidget.field_G, 87), 2, param0 - 2);
+          this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, aq.field_b, -124), 3, 0);
           if (param0 != 2) {
             this.field_j = 36;
             return;
@@ -208,7 +208,7 @@ final class b {
           this.field_o != ao.field_N) {
           var3 = this.a(true);
           String var2 = var3;
-          this.field_n.a(Vertigo2.a(new String[]{var3}, as.field_c, -121), 17, 0);
+          this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, as.field_c, -121), 17, 0);
         }
         if (param0 == -24634) {
           return;
@@ -516,10 +516,10 @@ final class b {
         var5 = this.a(true);
         if (var4 != null) {
           if (!gd.field_j.field_kc) {
-            this.field_n.a(Vertigo2.a(new String[]{var5}, vi.field_s, -126), 1, 0);
+            this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, vi.field_s, -126), 1, 0);
           } else {
             if (gd.field_j.field_Yb >= 0) {
-              this.field_n.a(Vertigo2.a(new String[]{var5}, vi.field_s, -126), 1, 0);
+              this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, vi.field_s, -126), 1, 0);
             }
           }
         } else {
@@ -527,16 +527,16 @@ final class b {
             gd.field_j.field_vc &&
             gd.field_j.field_Qb < gd.field_j.field_uc) {
             if (var7.field_Yb) {
-              this.field_n.a(Vertigo2.a(new String[]{var5}, kh.field_a, param0 ^ -118), 1, 0);
+              this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, kh.field_a, param0 ^ -118), 1, 0);
             } else {
               if (!param1) {
-                this.field_n.a(Vertigo2.a(new String[]{var5}, pp.field_v, -118), 0, 0);
+                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, pp.field_v, -118), 0, 0);
               } else {
                 if (!var7.field_Ob) {
-                  this.field_n.a(Vertigo2.a(new String[]{var5}, pp.field_v, -118), 0, 0);
+                  this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, pp.field_v, -118), 0, 0);
                 } else {
-                  this.field_n.a(Vertigo2.a(new String[]{var5}, te.field_y, param0 ^ 9), 0, param0 + 0);
-                  this.field_n.a(Vertigo2.a(new String[]{var5}, sj.field_a, -7), 1, 0);
+                  this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, te.field_y, param0 ^ 9), 0, param0 + 0);
+                  this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, sj.field_a, -7), 1, 0);
                 }
               }
             }

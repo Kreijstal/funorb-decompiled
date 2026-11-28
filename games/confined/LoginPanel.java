@@ -297,7 +297,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_m = this.field_m + (5 + var7.textHeight(this.field_H, this.field_F - 40, var7.field_C));
           }
           var8 = hd.field_a;
-          var9 = SecondaryNodeDequeIterator.a(ii.b(false), -118);
+          var9 = SecondaryNodeDequeIterator.readRememberedLoginMethod(ii.b(false), -118);
           if (RegistrationAgreementPane.field_T == var9) {
             var8 = GameSession.field_p;
           } else {

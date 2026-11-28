@@ -26,7 +26,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = -70 / ((-65 - param0) / 59);
-          stackIn_1_0 = rl.a(param1, 0, param1.length, true);
+          stackIn_1_0 = rl.joinTextRange(param1, 0, param1.length, true);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

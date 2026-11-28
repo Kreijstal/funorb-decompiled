@@ -22,7 +22,7 @@ final class GameSessionPacketDecoder {
         Exception var6 = null;
         int var7 = 0;
         BitPacketBuffer var8 = null;
-        rk var9 = null;
+        GameScenarioDefinition var9 = null;
         var7 = Transmogrify.field_A ? 1 : 0;
         var8 = WordLanguage.field_l;
         var3 = var8.readUnsignedByte((byte) 95);
@@ -59,14 +59,14 @@ final class GameSessionPacketDecoder {
           }
         }
         if (!param0) {
-          l.field_c = u.a(false, 80, var8);
+          LogoPoseCalculator.field_c = u.readHuffmanCompressedText(false, 80, var8);
           ContentTransitionDialog.field_T = null;
           return new GameSessionSummary(param0);
         }
         var5 = var8.readUnsignedShort((byte) -110);
         try {
-          var9 = DraggableWidgetContainer.field_C.b(1, var5);
-          l.field_c = var9.d((byte) -127);
+          var9 = DraggableWidgetContainer.field_C.loadScenario(1, var5);
+          LogoPoseCalculator.field_c = var9.joinScenarioText((byte) -127);
           if (!fd.field_i.equals(NodeHashTableIterator.field_a)) {
             stackIn_25_0 = var9.field_m;
           } else {
@@ -78,7 +78,7 @@ final class GameSessionPacketDecoder {
           var6 = (Exception) (Object) decompiledCaughtException;
           d.a((Throwable) ((Object) var6), -120, "CC1");
           ContentTransitionDialog.field_T = null;
-          l.field_c = null;
+          LogoPoseCalculator.field_c = null;
           return new GameSessionSummary(param0);
         }
         return new GameSessionSummary(param0);

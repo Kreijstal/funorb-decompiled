@@ -89,7 +89,7 @@ final class me implements ComponentLayout {
           Throwable decompiledCaughtException = null;
           try {
             if (PlatformTaskDispatcher.field_d.startsWith("win") &&
-              DelegatingCanvas.a(122, param2)) {
+              DelegatingCanvas.openHttpUrlOnWindows(122, param2)) {
               return;
             }
             if (param1 >= -39) {

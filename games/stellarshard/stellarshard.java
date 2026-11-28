@@ -4435,7 +4435,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               }
             }
             if (DualLinkDequeIterator.field_i) {
-              var5 = h.a(hh.field_d, 0, new String[]{"" + qi.level});
+              var5 = h.substituteIndexedPlaceholders(hh.field_d, 0, new String[]{"" + qi.level});
               var6_intLifetime3 = nj.field_f[0];
               nj.field_f[0] = qi.level * 64 / 50;
               if (nj.field_f[0] > 63) {

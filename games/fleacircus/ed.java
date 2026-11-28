@@ -90,10 +90,10 @@ final class ed {
             var12 = new RgbSprite(195, 221);
             var6 = var12.field_w / 2;
             var12.bindAsRenderTarget();
-            ql.field_k.drawCentred(ModalDialog.a(IterableNodeHashTable.field_b, new String[]{TextLineMetrics.field_e}, true), var6, 40, 16777215, -1);
-            DropTargetWidgetContainer.field_H.drawCentred(ModalDialog.a(ResizableModalDialog.field_Y, new String[]{TextLineMetrics.field_e}, true), var6, 60, 16777215, -1);
-            ql.field_k.drawCentred(ModalDialog.a(NetworkGameClient.field_w, new String[]{GrowableIntArray.field_i}, true), var6, 110, 16777215, -1);
-            DropTargetWidgetContainer.field_H.drawCentred(ModalDialog.a(lj.field_i, new String[]{GrowableIntArray.field_i}, true), var6, 130, 16777215, -1);
+            ql.field_k.drawCentred(ModalDialog.substituteIndexedPlaceholders(IterableNodeHashTable.field_b, new String[]{TextLineMetrics.field_e}, true), var6, 40, 16777215, -1);
+            DropTargetWidgetContainer.field_H.drawCentred(ModalDialog.substituteIndexedPlaceholders(ResizableModalDialog.field_Y, new String[]{TextLineMetrics.field_e}, true), var6, 60, 16777215, -1);
+            ql.field_k.drawCentred(ModalDialog.substituteIndexedPlaceholders(NetworkGameClient.field_w, new String[]{GrowableIntArray.field_i}, true), var6, 110, 16777215, -1);
+            DropTargetWidgetContainer.field_H.drawCentred(ModalDialog.substituteIndexedPlaceholders(lj.field_i, new String[]{GrowableIntArray.field_i}, true), var6, 130, 16777215, -1);
             ql.field_k.drawCentred(MidiPcmStream.field_N, var6, 180, 16777215, -1);
             DropTargetWidgetContainer.field_H.drawCentred(pg.field_b, var6, 200, 16777215, -1);
             rg.a(0, var12, var12.field_w, var12.field_t, 1, -68, 3, 0);
@@ -125,7 +125,7 @@ final class ed {
             var2Lifetime1 = SoftwareRasterizer.field_d;
             var3Lifetime1 = SoftwareRasterizer.field_k;
             SoftwareRasterizer.saveClip(ab.field_c);
-            var14 = ModalDialog.a(hb.field_q, new String[]{SoundCache.field_g[di.field_d]}, true);
+            var14 = ModalDialog.substituteIndexedPlaceholders(hb.field_q, new String[]{SoundCache.field_g[di.field_d]}, true);
             var5 = ql.field_k.maxLineWidth(var14, WhirlpoolHasher.field_m);
             var6Lifetime1 = ql.field_k.textHeight(var14, WhirlpoolHasher.field_m, ql.field_k.field_K + ql.field_k.field_H);
             var7Lifetime1 = MidiPcmStream.field_V + (WhirlpoolHasher.field_m - var5) / 2;
@@ -192,7 +192,7 @@ final class ed {
             var3Lifetime2 = SoftwareRasterizer.field_k;
             SoftwareRasterizer.saveClip(ab.field_c);
             var16 = new RgbSprite(412, 43);
-            var5_ref_String = ModalDialog.a(NetworkArchiveRequest.field_B, new String[]{DualLinkNode.field_k}, true);
+            var5_ref_String = ModalDialog.substituteIndexedPlaceholders(NetworkArchiveRequest.field_B, new String[]{DualLinkNode.field_k}, true);
             DualLinkNode.field_k = null;
             var16.bindAsRenderTarget();
             DropTargetWidgetContainer.field_H.drawParagraph(var5_ref_String, 3, 3, var16.field_w - 6, var16.field_t - 6, 16777215, -1, 0, 1, DropTargetWidgetContainer.field_H.field_H + DropTargetWidgetContainer.field_H.field_K);

@@ -121,7 +121,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var3 < var2.length()) {
-                      stackIn_64_0 = ula.a(var2.charAt(var3), 48);
+                      stackIn_64_0 = ula.isAsciiDigit(var2.charAt(var3), 48);
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -191,7 +191,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                pr.a((byte) -21);
+                pr.recordMaximumHeapMegabytes((byte) -21);
                 this.createCanvas(50);
                 ProgressDialog.field_U = GasCloudEvent.a(dda.field_j, MouseInputHandler.field_b, (java.awt.Component) ((Object) TBomberAnimation.field_y), 29548);
                 this.initialize((byte) 91);

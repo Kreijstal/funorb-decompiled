@@ -46,7 +46,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             regionExit3: {
               var14 = Transmogrify.field_A ? 1 : 0;
               var6 = this.field_L.getValidationStatus(27835);
-              if (var6 != ek.field_a &&
+              if (var6 != TextLinkRenderer.field_a &&
                 SingleChildWidgetContainer.field_u != var6) {
                 var5 = this.field_L.getValidationMessage(30523);
                 if (var5 == null) {
@@ -73,12 +73,12 @@ final class ValidationStatusWidget extends RichTextWidget {
         var9 = (TextWidgetRenderer) ((Object) this.field_q);
         var10 = param0 + this.field_p;
         var11 = var9.getTextOriginY((UiWidget) (this), 68, param1) + (var9.getTextLayout((UiWidget) (this), -2).getLayoutHeight(126) >> 1);
-        if (ek.field_a != var6Lifetime1 &&
+        if (TextLinkRenderer.field_a != var6Lifetime1 &&
           SingleChildWidgetContainer.field_u != var6Lifetime1) {
           if (SocketConnector.field_d == var6Lifetime1) {
             var16 = UpdateServerConnector.field_b[2];
             var16.drawAdditive(var10, var11 - (var16.field_m >> 1), 256);
-          } else if (hi.field_b == var6Lifetime1) {
+          } else if (ClientConnectionState.field_b == var6Lifetime1) {
             var17 = UpdateServerConnector.field_b[1];
             var17.drawAdditive(var10, -(var17.field_m >> 1) + var11, 256);
           }

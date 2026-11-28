@@ -46,7 +46,7 @@ final class dm extends mj {
           if (param0 != 0) {
             dm.c((byte) 87);
           }
-          stackIn_3_0 = fi.a(param1.length, (byte) -33, 0, param1);
+          stackIn_3_0 = fi.joinTextRange(param1.length, (byte) -33, 0, param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

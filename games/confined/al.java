@@ -11,7 +11,7 @@ final class al {
     static int field_d;
     static String field_c;
 
-    final void a(java.applet.Applet param0, byte param1) {
+    final void rememberLoginMethod(java.applet.Applet param0, byte param1) {
         try {
           kn.a(126, param0, 31536000L, this.field_f, "jagex-last-login-method");
           if (param1 != 49) {

@@ -33,10 +33,10 @@ final class lk {
     final static void b(boolean param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
-        if (null != hi.field_e) {
-          var1 = hi.field_e;
+        if (null != ClientConnectionState.field_e) {
+          var1 = ClientConnectionState.field_e;
           synchronized (var1) {
-            hi.field_e = null;
+            ClientConnectionState.field_e = null;
           }
         }
         if (param0) {

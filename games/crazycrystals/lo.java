@@ -22,7 +22,7 @@ final class lo {
           for (var2_int = 0; var2_int < param0.length(); var2_int++) {
             var3 = param0.charAt(var2_int);
             if (!ep.a((char) var3, (byte) -14) &&
-              !ag.a((char) var3, 48)) {
+              !ag.isAsciiDigit((char) var3, 48)) {
               return true;
             }
           }

@@ -230,7 +230,7 @@ final class TextHotspotBounds extends IntrusiveNode {
             return;
           }
           var7Lifetime1 = 0;
-          var8Lifetime1 = hd.a(var6Lifetime1, 99) >> 8;
+          var8Lifetime1 = hd.sampleFixedPointSine(var6Lifetime1, 99) >> 8;
           var9Lifetime1 = PasswordValidator.a(var6Lifetime1, false) >> 8;
           if (-1 != ni.field_e &&
             -1 != KeyHandler.field_a) {

@@ -15,15 +15,15 @@ final class u {
         param1 = param1 | param1 >>> 8;
         if (param0 != -816856703) {
           BitPacketBuffer var3 = (BitPacketBuffer) null;
-          u.a((BitPacketBuffer) null, (byte) 92);
+          u.decodeLogoMaterials((BitPacketBuffer) null, (byte) 92);
         }
         param1 = param1 | param1 >>> 16;
         return 1 + param1;
     }
 
-    final static oe[] a(BitPacketBuffer param0, byte param1) {
+    final static MeshMaterial[] decodeLogoMaterials(BitPacketBuffer param0, byte param1) {
         Object stackIn_3_0 = null;
-        oe[] stackIn_11_0 = null;
+        MeshMaterial[] stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -31,10 +31,10 @@ final class u {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
-        oe[] var4 = null;
+        MeshMaterial[] var4 = null;
         int var5 = 0;
         int var6 = 0;
-        oe var6_ref_oe = null;
+        MeshMaterial var6_ref_oe = null;
         int var7 = 0;
         int var5Lifetime1;
         var7 = Transmogrify.field_A ? 1 : 0;
@@ -42,16 +42,16 @@ final class u {
           var2_int = param0.readBits(8, 1522829539);
           if (var2_int > 0) {
             stackIn_3_0 = null;
-            return (oe[]) (stackIn_3_0);
+            return (MeshMaterial[]) (stackIn_3_0);
           }
           var3 = param0.readBits(12, 1522829539);
-          var4 = new oe[var3];
+          var4 = new MeshMaterial[var3];
           for (var5 = 0; var5 < var3; var5++) {
             if (!NodeHashTableIterator.readBooleanBit(-1, param0)) {
               var6 = param0.readBits(TextLineMetrics.a(-23755, var5 - 1), 1522829539);
               var4[var5] = var4[var6];
             } else {
-              var6_ref_oe = new oe();
+              var6_ref_oe = new MeshMaterial();
               param0.readBits(24, 1522829539);
               param0.readBits(24, 1522829539);
               var6_ref_oe.field_b = param0.readBits(24, 1522829539);
@@ -79,7 +79,7 @@ final class u {
         }
     }
 
-    final static String a(String param0, String param1, ResourceArchive param2, boolean param3) {
+    final static String getArchiveLoadingText(String param0, String param1, ResourceArchive param2, boolean param3) {
         RuntimeException var4 = null;
         String stackIn_4_0 = null;
         String stackIn_6_0 = null;
@@ -127,7 +127,7 @@ final class u {
         }
     }
 
-    final static String a(boolean param0, int param1, PacketBuffer param2) {
+    final static String readHuffmanCompressedText(boolean param0, int param1, PacketBuffer param2) {
         int var3_int = 0;
         Exception var3 = null;
         RuntimeException var3_ref = null;
@@ -151,7 +151,7 @@ final class u {
               return stackIn_4_0;
             }
             var4 = new byte[var3_int];
-            param2.position = param2.position + bf.field_C.a(var3_int, var4, 0, param2.payload, 0, param2.position);
+            param2.position = param2.position + CheckboxWidget.field_C.decodeBytes(var3_int, var4, 0, param2.payload, 0, param2.position);
             var5 = cc.decodeCp1252String(0, 15923, var3_int, var4);
             stackIn_6_0 = var5;
             return stackIn_6_0;
@@ -175,10 +175,10 @@ final class u {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         if (param0 < 99) {
           ResourceArchive var2 = (ResourceArchive) null;
-          u.a((String) null, (String) null, (ResourceArchive) null, false);
+          u.getArchiveLoadingText((String) null, (String) null, (ResourceArchive) null, false);
         }
         field_c = null;
         field_a = null;

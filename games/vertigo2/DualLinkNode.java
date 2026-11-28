@@ -136,10 +136,10 @@ class DualLinkNode extends IntrusiveNode {
                     var17 = 0;
                     var13Lifetime1 = var17;
                     while (var9 > var17) {
-                      var12[var17] = eh.a(-1147375319, var10[var17]);
+                      var12[var17] = eh.resolveTypeDescriptor(-1147375319, var10[var17]);
                       var17++;
                     }
-                    var18.field_w[var5] = param0.requestDeclaredMethod(var12, 38, eh.a(-1147375319, var20), var21);
+                    var18.field_w[var5] = param0.requestDeclaredMethod(var12, 38, eh.resolveTypeDescriptor(-1147375319, var20), var21);
                     var18.field_q[var5] = var22;
                   }
                 } else {
@@ -151,7 +151,7 @@ class DualLinkNode extends IntrusiveNode {
                   }
                   var18.field_o[var5] = var6_int;
                   var18.field_u[var5] = var9;
-                  var18.field_t[var5] = param0.requestDeclaredField(-67, eh.a(-1147375319, var15), var16);
+                  var18.field_t[var5] = param0.requestDeclaredField(-67, eh.resolveTypeDescriptor(-1147375319, var15), var16);
                 }
               } catch (java.lang.ClassNotFoundException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;

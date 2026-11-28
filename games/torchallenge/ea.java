@@ -22,7 +22,7 @@ final class ea {
         field_a = null;
     }
 
-    final static boolean a(char param0, int param1) {
+    final static boolean isAsciiLetterOrDigit(char param0, int param1) {
         boolean stackIn_28_0 = false;
         boolean stackIn_50_0 = false;
         boolean stackIn_64_0 = false;

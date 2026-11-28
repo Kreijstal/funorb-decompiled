@@ -108,7 +108,7 @@ final class hb implements WidgetRenderer {
         int var9Lifetime1;
         var10 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          var7_int = eg.a(-17077, param4);
+          var7_int = eg.alignLengthToEightBytes(-17077, param4);
           if (null == wb.field_c) {
             wb.field_c = new java.security.SecureRandom();
           }

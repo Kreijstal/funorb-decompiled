@@ -14,7 +14,7 @@ final class c extends gca {
         BattleParticle var6 = null;
         int var2 = BananarangAnimation.field_v.nextInt() & 8191;
         int var3 = (255 & BananarangAnimation.field_v.nextInt()) + 128;
-        int var4 = var3 * via.a(var2, (byte) 72) >> 16;
+        int var4 = var3 * via.sampleFixedPointSine(var2, (byte) 72) >> 16;
         if (param0 == 99) {
           var5 = var3 * ft.a(var2, (byte) -128) >> 16;
           var6 = new BattleParticle(var4, 0, var5, 0, 0, 0, 128, -2);

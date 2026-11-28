@@ -87,7 +87,7 @@ final class bm {
           }
         }
         if (!param0) {
-          ea.field_n = AdminCheatOverlay.a(80, var8, param1 ^ -48);
+          ea.field_n = AdminCheatOverlay.readHuffmanCompressedText(80, var8, param1 ^ -48);
           AdminCheatOverlay.field_e = null;
           return new dc(param0);
         }

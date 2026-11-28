@@ -9,7 +9,7 @@ abstract class ArchiveProvider {
 
     abstract int getGroupRequestProgressPercent(int param0, int param1);
 
-    final static boolean a(boolean param0, char param1) {
+    final static boolean isAsciiDigit(boolean param0, char param1) {
         if (param0) {
           return true;
         }

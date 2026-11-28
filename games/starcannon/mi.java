@@ -32,7 +32,7 @@ abstract class mi extends DualLinkNode {
         this.field_p = param0;
     }
 
-    final static void e(byte param0) {
+    final static void recordMaximumHeapMegabytes(byte param0) {
         try {
           int decompiledRegionSelector0 = 0;
           Throwable decompiledCaughtException = null;

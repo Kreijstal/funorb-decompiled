@@ -398,8 +398,8 @@ final class WordDictionary {
 
     final static void initializeStartupLogo(PcmStreamMixer param0, int param1, int param2, ResourceArchive param3) {
         try {
-          tf.field_a = wi.b(-125) * param1 / 1000;
-          NanoFrameTimer.a(param3, (byte) -80);
+          tf.field_a = CheckboxRenderer.getTargetFramesPerSecond(-125) * param1 / 1000;
+          NanoFrameTimer.loadStartupLogoAudio(param3, (byte) -80);
           ProgressDialog.a(param3, true);
           v.a((byte) 118, param3);
           if (param2 != 22313) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qa extends DefaultTextWidgetRenderer {
+final class ActionButtonRenderer extends DefaultTextWidgetRenderer {
     private int field_o;
     static int field_u;
     private Sprite[] field_q;
@@ -10,14 +10,14 @@ final class qa extends DefaultTextWidgetRenderer {
     private int field_s;
     static int field_p;
 
-    final static Sprite[] a(int param0, int param1) {
+    final static Sprite[] createCenterFillSpriteSet(int param0, int param1) {
         Sprite[] var3 = new Sprite[9];
         Sprite[] var2 = var3;
         if (param0 > 59) {
           var3[4] = DiskCacheWorker.a(param1, 64, (byte) -51);
           return var2;
         }
-        qa.b(126);
+        ActionButtonRenderer.b(126);
         var3[4] = DiskCacheWorker.a(param1, 64, (byte) -51);
         return var2;
     }
@@ -26,7 +26,7 @@ final class qa extends DefaultTextWidgetRenderer {
         ReflectionCheckRequest.a(114, param0);
     }
 
-    final static void c(int param0) {
+    final static void packFaceBuckets(int param0) {
         int var2 = 0;
         int var1_int = 0;
         int var3 = 0;
@@ -52,7 +52,7 @@ final class qa extends DefaultTextWidgetRenderer {
         }
     }
 
-    private qa(int param0, int param1, int param2) {
+    private ActionButtonRenderer(int param0, int param1, int param2) {
         this.field_t = param1;
         this.field_i = ArchiveRequest.field_q;
         this.field_q = mc.field_b;
@@ -60,7 +60,7 @@ final class qa extends DefaultTextWidgetRenderer {
         this.field_o = param2;
     }
 
-    public qa() {
+    public ActionButtonRenderer() {
         this(2188450, 2591221, 9543);
     }
 

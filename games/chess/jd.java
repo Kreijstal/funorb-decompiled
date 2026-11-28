@@ -14,7 +14,7 @@ final class jd {
     static int[] field_i;
     static IndexedSprite[] field_c;
 
-    final void a(int param0, java.applet.Applet param1) {
+    final void rememberLoginMethod(int param0, java.applet.Applet param1) {
         try {
           TextFieldValidator.a(this.field_f, 11440, param1, 31536000L, "jagex-last-login-method");
           if (param0 != 25799) {

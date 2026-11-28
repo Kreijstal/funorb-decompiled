@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pe {
+final class HuffmanDecoder {
     private int[] field_c;
     static String field_a;
     static int[] field_b;
 
-    final static CoverageBitmapFont a(byte param0, ResourceArchive param1, int param2, ResourceArchive param3, int param4) {
+    final static CoverageBitmapFont loadBitmapFontFromArchives(byte param0, ResourceArchive param1, int param2, ResourceArchive param3, int param4) {
         RuntimeException var5 = null;
         CoverageBitmapFont stackIn_2_0 = null;
         Object stackIn_5_0 = null;
@@ -48,7 +48,7 @@ final class pe {
         }
     }
 
-    final static void a(int param0, int[] param1, int param2, byte param3, int param4) {
+    final static void blendRasterSpanHalfOpacity(int param0, int[] param1, int param2, byte param3, int param4) {
         int var8 = 0;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -89,7 +89,7 @@ final class pe {
         }
     }
 
-    final int a(int param0, byte[] param1, int param2, byte[] param3, int param4, int param5) {
+    final int decodeBytes(int param0, byte[] param1, int param2, byte[] param3, int param4, int param5) {
         int dupTemp$0 = 0;
         int incrementValue$1 = 0;
         int dupTemp$2 = 0;
@@ -292,7 +292,7 @@ final class pe {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int sampleFixedPointSine(int param0, int param1) {
         param1 = param1 & 8191;
         if (param0 <= param1) {
           return param1 >= 6144 ? -TextHotspotBounds.field_r[-param1 + 8192] : -TextHotspotBounds.field_r[param1 - 4096];
@@ -306,7 +306,7 @@ final class pe {
         int var1 = -82 % ((49 - param0) / 47);
     }
 
-    private pe() throws Throwable {
+    private HuffmanDecoder() throws Throwable {
         throw new Error();
     }
 

@@ -188,74 +188,74 @@ final class jb extends IntrusiveNode {
                   var15 == 1 ||
                   var15 == 0 ||
                   var15 == 2)) {
-                  var25_ref = oa.a((byte) -118, en.field_a[var15], new String[]{ab.a(0, kb.field_c, true, (long)a.field_c, true)});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -118, en.field_a[var15], new String[]{ab.a(0, kb.field_c, true, (long)a.field_c, true)});
                 }
                 if (var16 != 0 && (var15 == 14 ||
                   var15 == 15 ||
                   16 == var15 ||
                   var15 == 17 ||
                   25 == var15)) {
-                  var25_ref = oa.a((byte) -119, en.field_a[var15], new String[]{ab.a(0, kb.field_c, true, (long)a.field_c, true)});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -119, en.field_a[var15], new String[]{ab.a(0, kb.field_c, true, (long)a.field_c, true)});
                 }
                 if (var15 == 4) {
-                  var25_ref = oa.a((byte) -73, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[0]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -73, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[0]});
                 }
                 if (5 == var15) {
-                  var25_ref = oa.a((byte) -95, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[1]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -95, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[1]});
                 }
                 if (var15 == 6) {
-                  var25_ref = oa.a((byte) -84, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[2]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -84, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[2]});
                 }
                 if (var15 == 7) {
-                  var25_ref = oa.a((byte) -77, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[3]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -77, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[3]});
                 }
                 if (8 == var15 ||
                   13 == var15) {
-                  var25_ref = oa.a((byte) -121, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[4]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -121, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[4]});
                 }
                 if (var16 != 0 &&
                   var15 == 18) {
-                  var25_ref = oa.a((byte) -113, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[5]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -113, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[5]});
                 }
                 if (var15 == 9) {
-                  var25_ref = oa.a((byte) -113, en.field_a[var15], new String[]{"" + MidiNoteMask.field_p});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -113, en.field_a[var15], new String[]{"" + MidiNoteMask.field_p});
                 }
                 if (var15 == 11) {
-                  var25_ref = oa.a((byte) -127, en.field_a[var15], new String[]{"" + vi.field_q});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -127, en.field_a[var15], new String[]{"" + vi.field_q});
                 }
                 if (var15 == 12) {
-                  var25_ref = oa.a((byte) -81, en.field_a[var15], new String[]{"" + SingleChildWidgetContainer.field_H});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -81, en.field_a[var15], new String[]{"" + SingleChildWidgetContainer.field_H});
                 }
                 if (var16 != 0 &&
                   var15 == 19) {
-                  var25_ref = oa.a((byte) -124, en.field_a[var15], new String[]{"" + eb.field_b});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -124, en.field_a[var15], new String[]{"" + eb.field_b});
                 }
                 if (var16 != 0 &&
                   var15 == 21) {
-                  var25_ref = oa.a((byte) -73, en.field_a[var15], new String[]{"" + eb.field_e});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -73, en.field_a[var15], new String[]{"" + eb.field_e});
                 }
                 if (var16 != 0 &&
                   24 == var15) {
-                  var25_ref = oa.a((byte) -107, en.field_a[var15], new String[]{"" + TextHotspotBounds.field_r});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -107, en.field_a[var15], new String[]{"" + TextHotspotBounds.field_r});
                 }
                 if (var16 != 0 &&
                   28 == var15) {
-                  var25_ref = oa.a((byte) -124, en.field_a[var15], new String[]{"" + re.field_d});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -124, en.field_a[var15], new String[]{"" + re.field_d});
                 }
                 if (var16 != 0 &&
                   var15 == 27) {
-                  var25_ref = oa.a((byte) -75, en.field_a[var15], new String[]{"" + LabeledWidgetContainer.c((byte) -50), "35"});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -75, en.field_a[var15], new String[]{"" + LabeledWidgetContainer.c((byte) -50), "35"});
                 }
                 if (var16 != 0 &&
                   var15 == 31) {
-                  var25_ref = oa.a((byte) -92, en.field_a[var15], new String[]{"" + BufferedRandomAccessFile.field_h / 50});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -92, en.field_a[var15], new String[]{"" + BufferedRandomAccessFile.field_h / 50});
                 }
                 if (var16 != 0 &&
                   var15 == 26) {
-                  var25_ref = oa.a((byte) -83, en.field_a[var15], new String[]{"" + IntrusiveNode.field_a * 100 / 2800});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -83, en.field_a[var15], new String[]{"" + IntrusiveNode.field_a * 100 / 2800});
                 }
                 if (33 == var15) {
-                  var25_ref = oa.a((byte) -121, en.field_a[var15], new String[]{SoundCache.formatElapsedTime((byte) 115)});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -121, en.field_a[var15], new String[]{SoundCache.formatElapsedTime((byte) 115)});
                 }
                 if (var25_ref != null) {
                   ce.field_d.drawParagraph((String) (var25_ref), 290 + param3, -var20 + var24, 215, 480, 8947848, -1, 0, 0, var20);
@@ -475,74 +475,74 @@ final class jb extends IntrusiveNode {
                   var15 == 1 ||
                   var15 == 0 ||
                   var15 == 2)) {
-                  var25_ref = oa.a((byte) -118, en.field_a[var15], new String[]{ab.a(0, kb.field_c, true, (long)a.field_c, true)});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -118, en.field_a[var15], new String[]{ab.a(0, kb.field_c, true, (long)a.field_c, true)});
                 }
                 if (var16 != 0 && (var15 == 14 ||
                   var15 == 15 ||
                   16 == var15 ||
                   var15 == 17 ||
                   25 == var15)) {
-                  var25_ref = oa.a((byte) -119, en.field_a[var15], new String[]{ab.a(0, kb.field_c, true, (long)a.field_c, true)});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -119, en.field_a[var15], new String[]{ab.a(0, kb.field_c, true, (long)a.field_c, true)});
                 }
                 if (var15 == 4) {
-                  var25_ref = oa.a((byte) -73, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[0]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -73, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[0]});
                 }
                 if (5 == var15) {
-                  var25_ref = oa.a((byte) -95, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[1]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -95, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[1]});
                 }
                 if (var15 == 6) {
-                  var25_ref = oa.a((byte) -84, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[2]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -84, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[2]});
                 }
                 if (var15 == 7) {
-                  var25_ref = oa.a((byte) -77, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[3]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -77, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[3]});
                 }
                 if (8 == var15 ||
                   13 == var15) {
-                  var25_ref = oa.a((byte) -121, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[4]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -121, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[4]});
                 }
                 if (var16 != 0 &&
                   var15 == 18) {
-                  var25_ref = oa.a((byte) -113, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[5]});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -113, en.field_a[var15], new String[]{"" + DiskCacheWorker.field_g[5]});
                 }
                 if (var15 == 9) {
-                  var25_ref = oa.a((byte) -113, en.field_a[var15], new String[]{"" + MidiNoteMask.field_p});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -113, en.field_a[var15], new String[]{"" + MidiNoteMask.field_p});
                 }
                 if (var15 == 11) {
-                  var25_ref = oa.a((byte) -127, en.field_a[var15], new String[]{"" + vi.field_q});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -127, en.field_a[var15], new String[]{"" + vi.field_q});
                 }
                 if (var15 == 12) {
-                  var25_ref = oa.a((byte) -81, en.field_a[var15], new String[]{"" + SingleChildWidgetContainer.field_H});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -81, en.field_a[var15], new String[]{"" + SingleChildWidgetContainer.field_H});
                 }
                 if (var16 != 0 &&
                   var15 == 19) {
-                  var25_ref = oa.a((byte) -124, en.field_a[var15], new String[]{"" + eb.field_b});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -124, en.field_a[var15], new String[]{"" + eb.field_b});
                 }
                 if (var16 != 0 &&
                   var15 == 21) {
-                  var25_ref = oa.a((byte) -73, en.field_a[var15], new String[]{"" + eb.field_e});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -73, en.field_a[var15], new String[]{"" + eb.field_e});
                 }
                 if (var16 != 0 &&
                   24 == var15) {
-                  var25_ref = oa.a((byte) -107, en.field_a[var15], new String[]{"" + TextHotspotBounds.field_r});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -107, en.field_a[var15], new String[]{"" + TextHotspotBounds.field_r});
                 }
                 if (var16 != 0 &&
                   28 == var15) {
-                  var25_ref = oa.a((byte) -124, en.field_a[var15], new String[]{"" + re.field_d});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -124, en.field_a[var15], new String[]{"" + re.field_d});
                 }
                 if (var16 != 0 &&
                   var15 == 27) {
-                  var25_ref = oa.a((byte) -75, en.field_a[var15], new String[]{"" + LabeledWidgetContainer.c((byte) -50), "35"});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -75, en.field_a[var15], new String[]{"" + LabeledWidgetContainer.c((byte) -50), "35"});
                 }
                 if (var16 != 0 &&
                   var15 == 31) {
-                  var25_ref = oa.a((byte) -92, en.field_a[var15], new String[]{"" + BufferedRandomAccessFile.field_h / 50});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -92, en.field_a[var15], new String[]{"" + BufferedRandomAccessFile.field_h / 50});
                 }
                 if (var16 != 0 &&
                   var15 == 26) {
-                  var25_ref = oa.a((byte) -83, en.field_a[var15], new String[]{"" + IntrusiveNode.field_a * 100 / 2800});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -83, en.field_a[var15], new String[]{"" + IntrusiveNode.field_a * 100 / 2800});
                 }
                 if (33 == var15) {
-                  var25_ref = oa.a((byte) -121, en.field_a[var15], new String[]{SoundCache.formatElapsedTime((byte) 115)});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -121, en.field_a[var15], new String[]{SoundCache.formatElapsedTime((byte) 115)});
                 }
                 if (var25_ref != null) {
                   ce.field_d.drawParagraph((String) (var25_ref), 290 + param3, -var20 + var24, 215, 480, 8947848, -1, 0, 0, var20);

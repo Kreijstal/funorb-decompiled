@@ -93,10 +93,10 @@ final class la {
             var12 = new RgbSprite(195, 221);
             var6 = var12.field_l / 2;
             var12.bindAsRenderTarget();
-            ra.field_c.drawCentred(AgeValidator.a(new String[]{pb.field_b}, qo.field_i, 3), var6, 40, 16777215, -1);
-            rn.field_k.drawCentred(AgeValidator.a(new String[]{pb.field_b}, fj.field_a, 3), var6, 60, 16777215, -1);
-            ra.field_c.drawCentred(AgeValidator.a(new String[]{fp.field_b}, fq.field_z, 3), var6, 110, 16777215, -1);
-            rn.field_k.drawCentred(AgeValidator.a(new String[]{fp.field_b}, ro.field_s, 3), var6, 130, 16777215, -1);
+            ra.field_c.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{pb.field_b}, qo.field_i, 3), var6, 40, 16777215, -1);
+            rn.field_k.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{pb.field_b}, fj.field_a, 3), var6, 60, 16777215, -1);
+            ra.field_c.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{fp.field_b}, fq.field_z, 3), var6, 110, 16777215, -1);
+            rn.field_k.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{fp.field_b}, ro.field_s, 3), var6, 130, 16777215, -1);
             ra.field_c.drawCentred(NanoFrameTimer.field_f, var6, 180, 16777215, -1);
             rn.field_k.drawCentred(IntrusiveNode.field_c, var6, 200, 16777215, -1);
             hb.a(3, var12.field_u, 0, var12.field_l, var12, -35, 1, 0);
@@ -128,7 +128,7 @@ final class la {
             var2Lifetime1 = SoftwareRasterizer.field_l;
             var3Lifetime1 = SoftwareRasterizer.field_d;
             SoftwareRasterizer.saveClip(SpriteGeometry.field_m);
-            var14 = AgeValidator.a(new String[]{qf.field_t[IntHashTable.field_d]}, Bzip2State.field_C, 3);
+            var14 = AgeValidator.substituteIndexedPlaceholders(new String[]{qf.field_t[IntHashTable.field_d]}, Bzip2State.field_C, 3);
             var5 = ra.field_c.maxLineWidth(var14, wn.field_c);
             var6Lifetime1 = ra.field_c.textHeight(var14, wn.field_c, ra.field_c.field_u + ra.field_c.field_o);
             var7Lifetime1 = (wn.field_c - var5) / 2 + SecondaryIntrusiveDeque.field_e;
@@ -195,7 +195,7 @@ final class la {
             var3Lifetime2 = SoftwareRasterizer.field_d;
             SoftwareRasterizer.saveClip(SpriteGeometry.field_m);
             var16 = new RgbSprite(412, 43);
-            var17 = AgeValidator.a(new String[]{gh.field_A}, nk.field_l, 3);
+            var17 = AgeValidator.substituteIndexedPlaceholders(new String[]{gh.field_A}, nk.field_l, 3);
             gh.field_A = null;
             var16.bindAsRenderTarget();
             rn.field_k.drawParagraph(var17, 3, 3, var16.field_l - 6, var16.field_u - 6, 16777215, -1, 0, 1, rn.field_k.field_o + rn.field_k.field_u);

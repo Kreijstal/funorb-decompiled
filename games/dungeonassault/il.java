@@ -58,7 +58,7 @@ final class il {
           if (Character.isISOControl(param1)) {
             return false;
           }
-          if (pp.a(-63, param1)) {
+          if (pp.isAsciiLetterOrDigit(-63, param1)) {
             return true;
           }
           var8 = wk.field_f;

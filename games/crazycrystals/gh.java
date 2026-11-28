@@ -349,7 +349,7 @@ final class gh extends ea implements Cloneable {
             if ((ge.field_c & 1 << var3) != 0) {
               var4 = KeyboardInputHandler.field_b[var3];
               var5 = MouseWheelInput.field_e[var3];
-              var6 = AgeValidator.a(new String[]{an.field_o[var3]}, wn.field_a, 3);
+              var6 = AgeValidator.substituteIndexedPlaceholders(new String[]{an.field_o[var3]}, wn.field_a, 3);
               var7 = new nj(var4, var5, var6);
               if (var2 != null) {
                 if (((nj) (var2)).field_i) {
@@ -497,7 +497,7 @@ final class gh extends ea implements Cloneable {
             !hm.field_c.equals(param0.getParameter("session"))) {
             var4 = hm.field_c;
           }
-          stackIn_11_0 = RichTextWidget.a(-1, (String) (var4), true, (String) (var3), param1);
+          stackIn_11_0 = RichTextWidget.rewriteAppletUrlContext(-1, (String) (var4), true, (String) (var3), param1);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

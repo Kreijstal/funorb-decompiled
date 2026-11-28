@@ -238,7 +238,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         io dupTemp$1 = new io(10000536);
         this.field_L.renderer = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_B.renderer = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = ff.a(new String[]{this.getLinkOpenMarkup(-94), this.getLinkCloseMarkup(-128)}, 0, km.field_a);
+        String var2 = ff.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup(-94), this.getLinkCloseMarkup(-128)}, 0, km.field_a);
         int var3 = 20;
         var3 = var3 + this.addLabeledField((byte) 106, a.field_b, 170, (UiWidget) (this.field_K), var3);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(this.field_G, var3, (byte) -63, qn.field_E, 170, "", 20) + 5);

@@ -31,7 +31,7 @@ final class qi {
         int var9Lifetime1;
         var10 = fleas.field_A ? 1 : 0;
         try {
-          var7_int = pf.a(param6 ^ 104, param1);
+          var7_int = pf.alignLengthToEightBytes(param6 ^ 104, param1);
           if (null == vk.field_N) {
             vk.field_N = new java.security.SecureRandom();
           }

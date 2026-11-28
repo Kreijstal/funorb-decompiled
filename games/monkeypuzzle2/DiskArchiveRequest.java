@@ -69,7 +69,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
           }
         }
         if (!param0) {
-          AwtRasterBuffer.field_h = ea.a((byte) 90, var8, 80);
+          AwtRasterBuffer.field_h = ea.readHuffmanCompressedText((byte) 90, var8, 80);
           wh.field_e = null;
           return new hl(param0);
         }

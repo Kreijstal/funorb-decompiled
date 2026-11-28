@@ -22,7 +22,7 @@ final class tg {
         field_a = null;
     }
 
-    final static java.net.URL a(java.net.URL param0, int param1, String param2, String param3, int param4) {
+    final static java.net.URL rewriteAppletUrlContext(java.net.URL param0, int param1, String param2, String param3, int param4) {
         try {
           StringBuilder discarded$0 = null;
           StringBuilder discarded$1 = null;

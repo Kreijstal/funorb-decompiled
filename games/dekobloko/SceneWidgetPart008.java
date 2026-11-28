@@ -229,7 +229,7 @@ final class SceneWidgetPart008 extends SceneWidget {
         if (MixedSupport146.integerState0931 == 85) {
           if (integerLocal2 != 0 &&
             0 < DialogMessagePane.stringBuilderState0001.length()) {
-            MixedSupport137.computeStringBuilder1715(DialogMessagePane.stringBuilderState0001, -23510, DialogMessagePane.stringBuilderState0001.length() - 1, ' ');
+            MixedSupport137.resizeBuilderWithPadding(DialogMessagePane.stringBuilderState0001, -23510, DialogMessagePane.stringBuilderState0001.length() - 1, ' ');
             return true;
           }
           return true;
@@ -282,7 +282,7 @@ final class SceneWidgetPart008 extends SceneWidget {
             integerLocal22 = integerLocal22 - MixedSupport038.bitmapFontState0013.stringWidth(stringLocal18);
           }
           if (MixedSupport038.bitmapFontState0013.stringWidth(DialogMessagePane.stringBuilderState0001.toString()) > integerLocal22) {
-            MixedSupport137.computeStringBuilder1715(DialogMessagePane.stringBuilderState0001, -23510, DialogMessagePane.stringBuilderState0001.length() - 1, ' ');
+            MixedSupport137.resizeBuilderWithPadding(DialogMessagePane.stringBuilderState0001, -23510, DialogMessagePane.stringBuilderState0001.length() - 1, ' ');
           }
         }
         return true;

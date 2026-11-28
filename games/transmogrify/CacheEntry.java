@@ -113,7 +113,7 @@ abstract class CacheEntry extends DualLinkNode {
           AccountServiceResult.field_h = param0;
           var2 = GzipDecompressor.readLocalizedResource(10, "defaultlang");
           if (var2 != null) {
-            hi.field_d = GameSubmissionSupport.decodeCp1252Bytes(104, var2);
+            ClientConnectionState.field_d = GameSubmissionSupport.decodeCp1252Bytes(104, var2);
           }
           var2Lifetime1 = GzipDecompressor.readLocalizedResource(10, "achievement_names,0");
           if (var2Lifetime1 != null) {
@@ -262,7 +262,7 @@ abstract class CacheEntry extends DualLinkNode {
           }
           var2Lifetime37 = GzipDecompressor.readLocalizedResource(10, "time_bonus");
           if (null != var2Lifetime37) {
-            ub.timeBonusLabel = GameSubmissionSupport.decodeCp1252Bytes(115, var2Lifetime37);
+            StartupLogoCompositor.timeBonusLabel = GameSubmissionSupport.decodeCp1252Bytes(115, var2Lifetime37);
           }
           var2Lifetime38 = GzipDecompressor.readLocalizedResource(10, "total");
           if (var2Lifetime38 != null) {
@@ -438,16 +438,16 @@ abstract class CacheEntry extends DualLinkNode {
             var10 = var10 ^ 285L;
           }
           var12 = var2 ^ var10;
-          field_n[0][var0] = hi.bitwiseOr(hi.bitwiseOr(var4 << 8, hi.bitwiseOr(hi.bitwiseOr(var10 << 24, hi.bitwiseOr(hi.bitwiseOr(var6 << 40, hi.bitwiseOr(var2 << 48, var2 << 56)), var2 << 32)), var8 << 16)), var12);
+          field_n[0][var0] = ClientConnectionState.bitwiseOr(ClientConnectionState.bitwiseOr(var4 << 8, ClientConnectionState.bitwiseOr(ClientConnectionState.bitwiseOr(var10 << 24, ClientConnectionState.bitwiseOr(ClientConnectionState.bitwiseOr(var6 << 40, ClientConnectionState.bitwiseOr(var2 << 48, var2 << 56)), var2 << 32)), var8 << 16)), var12);
           for (var14 = 1; var14 < 8; var14++) {
-            field_n[var14][var0] = hi.bitwiseOr(field_n[-1 + var14][var0] << 56, field_n[-1 + var14][var0] >>> 8);
+            field_n[var14][var0] = ClientConnectionState.bitwiseOr(field_n[-1 + var14][var0] << 56, field_n[-1 + var14][var0] >>> 8);
           }
           var0++;
         }
         field_q[0] = 0L;
         for (var0 = 1; 10 >= var0; var0++) {
           var1 = (-1 + var0) * 8;
-          field_q[var0] = DequeWidgetContainer.bitwiseXor(MusicPatchPcmStream.a(255L, field_n[7][7 + var1]), DequeWidgetContainer.bitwiseXor(MusicPatchPcmStream.a(field_n[6][var1 + 6], 65280L), DequeWidgetContainer.bitwiseXor(MusicPatchPcmStream.a(16711680L, field_n[5][5 + var1]), DequeWidgetContainer.bitwiseXor(DequeWidgetContainer.bitwiseXor(MusicPatchPcmStream.a(1095216660480L, field_n[3][var1 + 3]), DequeWidgetContainer.bitwiseXor(DequeWidgetContainer.bitwiseXor(MusicPatchPcmStream.a(field_n[1][1 + var1], 71776119061217280L), MusicPatchPcmStream.a(-72057594037927936L, field_n[0][var1])), MusicPatchPcmStream.a(field_n[2][var1 + 2], 280375465082880L))), MusicPatchPcmStream.a(field_n[4][var1 + 4], 4278190080L)))));
+          field_q[var0] = DequeWidgetContainer.bitwiseXor(MusicPatchPcmStream.bitwiseAnd(255L, field_n[7][7 + var1]), DequeWidgetContainer.bitwiseXor(MusicPatchPcmStream.bitwiseAnd(field_n[6][var1 + 6], 65280L), DequeWidgetContainer.bitwiseXor(MusicPatchPcmStream.bitwiseAnd(16711680L, field_n[5][5 + var1]), DequeWidgetContainer.bitwiseXor(DequeWidgetContainer.bitwiseXor(MusicPatchPcmStream.bitwiseAnd(1095216660480L, field_n[3][var1 + 3]), DequeWidgetContainer.bitwiseXor(DequeWidgetContainer.bitwiseXor(MusicPatchPcmStream.bitwiseAnd(field_n[1][1 + var1], 71776119061217280L), MusicPatchPcmStream.bitwiseAnd(-72057594037927936L, field_n[0][var1])), MusicPatchPcmStream.bitwiseAnd(field_n[2][var1 + 2], 280375465082880L))), MusicPatchPcmStream.bitwiseAnd(field_n[4][var1 + 4], 4278190080L)))));
         }
         field_p = new byte[50][];
         field_m = "Highscores";

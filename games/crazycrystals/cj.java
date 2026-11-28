@@ -1284,9 +1284,9 @@ final class cj extends qf implements Cloneable {
     }
 
     final static int[] d(int param0, int param1, int param2) {
-        int var3 = rl.b(param1, (byte) -23);
+        int var3 = rl.sampleFixedPointSine(param1, (byte) -23);
         int var4 = tm.a(param1, 500);
-        int var5 = rl.b(param2, (byte) -23);
+        int var5 = rl.sampleFixedPointSine(param2, (byte) -23);
         int var6 = tm.a(param2, 500);
         if (param0 > -64) {
           field_y = (String) null;

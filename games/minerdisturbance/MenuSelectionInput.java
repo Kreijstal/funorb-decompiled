@@ -55,7 +55,7 @@ final class MenuSelectionInput {
             !ValidationStatusWidget.field_T.equals(param1.getParameter("session"))) {
             var4 = ValidationStatusWidget.field_T;
           }
-          stackIn_9_0 = mj.a((String) (var4), -1, false, (String) (var3), param2);
+          stackIn_9_0 = mj.rewriteAppletUrlContext((String) (var4), -1, false, (String) (var3), param2);
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

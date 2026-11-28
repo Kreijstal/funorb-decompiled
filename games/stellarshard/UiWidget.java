@@ -85,7 +85,7 @@ class UiWidget extends IntrusiveNode {
         return null;
     }
 
-    final static int a(byte param0, int param1) {
+    final static int alignLengthToEightBytes(byte param0, int param1) {
         int var2 = 0;
         int var3 = 74 % ((param0 + 52) / 33);
         if ((7 & param1) != 0) {
@@ -1056,7 +1056,7 @@ class UiWidget extends IntrusiveNode {
           ce.field_b = -2147483648;
           BufferedSocket.field_b = 0;
           if (param0 > -13) {
-            UiWidget.a((byte) 107, 88);
+            UiWidget.alignLengthToEightBytes((byte) 107, 88);
           }
           af.field_k = 2147483647;
           oe.field_c = -2147483648;
@@ -1095,7 +1095,7 @@ class UiWidget extends IntrusiveNode {
         ce.field_b = -2147483648;
         BufferedSocket.field_b = 0;
         if (param0 > -13) {
-          UiWidget.a((byte) 107, 88);
+          UiWidget.alignLengthToEightBytes((byte) 107, 88);
         }
         af.field_k = 2147483647;
         oe.field_c = -2147483648;

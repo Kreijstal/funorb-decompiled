@@ -11,7 +11,7 @@ final class al extends IntrusiveNode {
     int field_k;
     static String field_m;
 
-    final static Class a(String param0, byte param1) throws ClassNotFoundException {
+    final static Class resolveTypeDescriptor(String param0, byte param1) throws ClassNotFoundException {
         RuntimeException var2 = null;
         Class stackIn_2_0 = null;
         Class stackIn_5_0 = null;

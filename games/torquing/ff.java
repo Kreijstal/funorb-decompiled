@@ -6,7 +6,7 @@ final class ff {
     static boolean field_a;
     static int field_b;
 
-    final static String a(String[] args, int param1, String param2) {
+    final static String substituteIndexedPlaceholders(String[] args, int param1, String param2) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -42,7 +42,7 @@ final class ff {
             if (var6_int >= 0) {
               stackIn_6_0 = 2 + var6_int;
               for (var5 = stackIn_6_0; var3_int > var5; var5++) {
-                if (ui.a(-112, param2.charAt(var5))) {
+                if (ui.isAsciiDigit(-112, param2.charAt(var5))) {
                   continue;
                 }
                 break;
@@ -75,7 +75,7 @@ final class ff {
               return stackIn_27_0;
             }
             for (var5Lifetime1 = 2 + var8Lifetime1; var5Lifetime1 < var3_int; var5Lifetime1++) {
-              if (ui.a(57, param2.charAt(var5Lifetime1))) {
+              if (ui.isAsciiDigit(57, param2.charAt(var5Lifetime1))) {
                 continue;
               }
               break;

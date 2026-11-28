@@ -34,7 +34,7 @@ final class d {
             }
             EmailFormatValidator.field_n.bindAsRenderTarget();
             SoftwareRasterizer.clearRaster();
-            BufferedSocket.field_b.drawCentred(LoginPanel.a(ma.field_m, new String[]{Integer.toString(ob.field_j)}, -63), 128, BufferedSocket.field_b.field_F, 16777215, 8421504);
+            BufferedSocket.field_b.drawCentred(LoginPanel.substituteIndexedPlaceholders(ma.field_m, new String[]{Integer.toString(ob.field_j)}, -63), 128, BufferedSocket.field_b.field_F, 16777215, 8421504);
             Bzip2State.field_e.setAsRasterTarget(true);
             EmailFormatValidator.field_n.a(ProxyAuthenticationRequiredException.field_a, 46, 107, 0, 125);
           }
@@ -45,7 +45,7 @@ final class d {
             }
             EmailFormatValidator.field_n.bindAsRenderTarget();
             SoftwareRasterizer.clearRaster();
-            BufferedSocket.field_b.drawCentred(LoginPanel.a(ArchiveIndex.field_p, new String[]{Integer.toString(lk.field_e)}, -63), 128, BufferedSocket.field_b.field_F, 16777215, 8421504);
+            BufferedSocket.field_b.drawCentred(LoginPanel.substituteIndexedPlaceholders(ArchiveIndex.field_p, new String[]{Integer.toString(lk.field_e)}, -63), 128, BufferedSocket.field_b.field_F, 16777215, 8421504);
             Bzip2State.field_e.setAsRasterTarget(true);
             EmailFormatValidator.field_n.a(ProgressMessageDialog.field_ib, 46, 109, 0, 475);
           }
@@ -59,15 +59,15 @@ final class d {
               }
             } else {
               if (1 == SectorCacheStore.field_h) {
-                BufferedSocket.field_b.drawCentred(LoginPanel.a(ValidationStatusWidget.field_T, new String[]{Integer.toString(fg.field_a / 50)}, -63), 320, 32, 16711680, 8421504);
+                BufferedSocket.field_b.drawCentred(LoginPanel.substituteIndexedPlaceholders(ValidationStatusWidget.field_T, new String[]{Integer.toString(fg.field_a / 50)}, -63), 320, 32, 16711680, 8421504);
               }
               if (SectorCacheStore.field_h == 2) {
-                BufferedSocket.field_b.drawCentred(LoginPanel.a(og.field_i, new String[]{Integer.toString(fg.field_a / 50)}, -63), 320, 32, 16776960, 8421504);
+                BufferedSocket.field_b.drawCentred(LoginPanel.substituteIndexedPlaceholders(og.field_i, new String[]{Integer.toString(fg.field_a / 50)}, -63), 320, 32, 16776960, 8421504);
               }
             }
           }
-          var2_int = 30 + SocketConnector.field_g.stringWidth(LoginPanel.a(DelegatingCanvas.field_a, new String[]{Integer.toString(100)}, -63));
-          var3 = 30 + SocketConnector.field_g.stringWidth(LoginPanel.a(nb.field_b, new String[]{Integer.toString(1300)}, -63));
+          var2_int = 30 + SocketConnector.field_g.stringWidth(LoginPanel.substituteIndexedPlaceholders(DelegatingCanvas.field_a, new String[]{Integer.toString(100)}, -63));
+          var3 = 30 + SocketConnector.field_g.stringWidth(LoginPanel.substituteIndexedPlaceholders(nb.field_b, new String[]{Integer.toString(1300)}, -63));
           if (var2_int < var3) {
             var2_int = var3;
           }
@@ -76,9 +76,9 @@ final class d {
             var2_int = var3Lifetime1;
           }
           uj.a(var2_int + 15, 47, 0, GameApplet.field_f, 433, 2);
-          SocketConnector.field_g.drawString(LoginPanel.a(DelegatingCanvas.field_a, new String[]{Integer.toString(ud.field_k * 100 / GameKeyHandler.field_a[7])}, -63), 30, 467, 16777215, -1);
+          SocketConnector.field_g.drawString(LoginPanel.substituteIndexedPlaceholders(DelegatingCanvas.field_a, new String[]{Integer.toString(ud.field_k * 100 / GameKeyHandler.field_a[7])}, -63), 30, 467, 16777215, -1);
           if (-ud.field_k + (GameKeyHandler.field_a[kb.field_b] - lk.field_f) > 0) {
-            SocketConnector.field_g.drawString(LoginPanel.a(nb.field_b, new String[]{Integer.toString(-ud.field_k + (GameKeyHandler.field_a[kb.field_b] - lk.field_f))}, -63), 30, 455, 16777215, -1);
+            SocketConnector.field_g.drawString(LoginPanel.substituteIndexedPlaceholders(nb.field_b, new String[]{Integer.toString(-ud.field_k + (GameKeyHandler.field_a[kb.field_b] - lk.field_f))}, -63), 30, 455, 16777215, -1);
           }
           if (-ud.field_k + GameKeyHandler.field_a[kb.field_b] - lk.field_f <= 0) {
             SocketConnector.field_g.drawString(DebouncedFieldValidator.field_b, 30, 455, 16777215, -1);
@@ -122,7 +122,7 @@ final class d {
                   var6Lifetime1 = var6Lifetime1 + 1285 * (-wc.field_c + 200);
                 }
               }
-              BufferedSocket.field_b.drawParagraph(LoginPanel.a(fj.field_j, new String[]{ProgressMessageDialog.field_gb[kb.field_b], Integer.toString(kb.field_b + 1)}, -63), 0, 0, 640, 480, var6Lifetime1, -1, 1, 1, 24);
+              BufferedSocket.field_b.drawParagraph(LoginPanel.substituteIndexedPlaceholders(fj.field_j, new String[]{ProgressMessageDialog.field_gb[kb.field_b], Integer.toString(kb.field_b + 1)}, -63), 0, 0, 640, 480, var6Lifetime1, -1, 1, 1, 24);
             }
           }
           return;

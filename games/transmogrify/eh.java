@@ -47,7 +47,7 @@ final class eh {
             }
           }
           if (param1 != 79) {
-            eh.b((byte) 42);
+            eh.closeUpdateServiceAndCacheFiles((byte) 42);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -160,7 +160,7 @@ final class eh {
         }
     }
 
-    final static void b(byte param0) {
+    final static void closeUpdateServiceAndCacheFiles(byte param0) {
         try {
           int var1_int = 0;
           int var3 = Transmogrify.field_A ? 1 : 0;
@@ -197,7 +197,7 @@ final class eh {
         }
     }
 
-    final static PalettedBitmapFont a(IndexedSprite[] param0, int param1, byte[] param2, int param3, int param4) {
+    final static PalettedBitmapFont buildBitmapFontFromGlyphSprites(IndexedSprite[] param0, int param1, byte[] param2, int param3, int param4) {
         int var11_int = 0;
         byte[] array$0 = null;
         int incrementValue$3 = 0;
@@ -382,7 +382,7 @@ final class eh {
             }
           }
           if (param1 != 79) {
-            eh.b((byte) 42);
+            eh.closeUpdateServiceAndCacheFiles((byte) 42);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

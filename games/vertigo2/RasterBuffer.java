@@ -44,7 +44,7 @@ abstract class RasterBuffer {
           }
           var8 = vo.a(param2, 0);
           if (var8 == null) {
-            stackIn_10_0 = Vertigo2.a(new String[]{param2}, tq.field_a, 26);
+            stackIn_10_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, tq.field_a, 26);
             return stackIn_10_0;
           }
           tm.field_a.beginBackwardFrom(var8, (byte) -50);

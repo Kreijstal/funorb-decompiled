@@ -120,7 +120,7 @@ abstract class SocketConnector {
           }
           ok.field_a = new LoginPanel(param0, param2, false, true, true);
           int var3_int = -114 / ((57 - param1) / 56);
-          l.field_d.replaceContent(-88, ok.field_a);
+          LogoPoseCalculator.field_d.replaceContent(-88, ok.field_a);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "ec.K(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

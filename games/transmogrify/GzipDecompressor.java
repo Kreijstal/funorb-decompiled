@@ -97,13 +97,13 @@ final class GzipDecompressor {
     }
 
     final static void restoreWindowedDisplay(int param0) {
-        if (null == ub.field_c) {
+        if (null == StartupLogoCompositor.field_c) {
           return;
         }
-        AchievementNotice.a(ub.field_c, (byte) 106);
-        ub.field_c.a(-100, lk.field_b);
+        AchievementNotice.a(StartupLogoCompositor.field_c, (byte) 106);
+        StartupLogoCompositor.field_c.a(-100, lk.field_b);
         if (param0 == 5) {
-          ub.field_c = null;
+          StartupLogoCompositor.field_c = null;
           if (GameMenuScreen.field_b != null) {
             GameMenuScreen.field_b.restoreWindowedSize((byte) -126);
           }
@@ -112,7 +112,7 @@ final class GzipDecompressor {
         }
         ResourceArchive var2 = (ResourceArchive) null;
         GzipDecompressor.tryLoadStartupArchiveGroups((ResourceArchive) null, (byte) 107);
-        ub.field_c = null;
+        StartupLogoCompositor.field_c = null;
         if (GameMenuScreen.field_b != null) {
           GameMenuScreen.field_b.restoreWindowedSize((byte) -126);
         }

@@ -153,13 +153,13 @@ final class IntHashTable {
               }
               if (eh.field_i.a(false) != ResizableModalDialog.field_J) {
                 if (eh.field_i.a(false) == hg.field_f) {
-                  h.field_l.a(ip.a(param2 ^ 18), false);
+                  h.field_l.rememberLoginMethod(ip.a(param2 ^ 18), false);
                   if (var9 != 0) {
-                    mf.field_u.a(ip.a(param2 - 18), false);
+                    mf.field_u.rememberLoginMethod(ip.a(param2 - 18), false);
                   }
                 }
               } else {
-                mf.field_u.a(ip.a(param2 - 18), false);
+                mf.field_u.rememberLoginMethod(ip.a(param2 - 18), false);
               }
               lh.field_J = false;
               if (null != var6) {

@@ -192,7 +192,7 @@ final class StartFloodEffect extends EventEffect {
               mu.field_l[1] = 5;
             }
           } else {
-            var3_int = ut.a(ec.field_a, FullHealEvent.field_s, lga.a(true, new String[]{"<br><%0><br>"}, TextLayout.field_b), CreaturePoseAnimation.field_o, param1 ^ 126);
+            var3_int = ut.a(ec.field_a, FullHealEvent.field_s, lga.substituteIndexedPlaceholders(true, new String[]{"<br><%0><br>"}, TextLayout.field_b), CreaturePoseAnimation.field_o, param1 ^ 126);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(ec.field_a[var5])) {
@@ -208,7 +208,7 @@ final class StartFloodEffect extends EventEffect {
             ArrayOperations.copy(ec.field_a, 0, GasCloudSpecial.field_p, 0, var4);
             wba.field_a = new String[var3_int - var4 - 1];
             ArrayOperations.copy(ec.field_a, var4 + 1, wba.field_a, 0, var3_int - var4 - 1);
-            var3_int = ut.a(ec.field_a, FullHealEvent.field_s, lga.a(true, new String[]{"<br><%0><br>"}, sc.field_l), CreaturePoseAnimation.field_o, -54);
+            var3_int = ut.a(ec.field_a, FullHealEvent.field_s, lga.substituteIndexedPlaceholders(true, new String[]{"<br><%0><br>"}, sc.field_l), CreaturePoseAnimation.field_o, -54);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(ec.field_a[var5])) {

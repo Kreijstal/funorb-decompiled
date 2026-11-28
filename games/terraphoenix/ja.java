@@ -35,7 +35,7 @@ final class ja extends IntrusiveNode {
           if (Character.isISOControl(param0)) {
             return false;
           }
-          if (AccountServiceResult.a(72, param0)) {
+          if (AccountServiceResult.isAsciiLetterOrDigit(72, param0)) {
             return true;
           }
           var2_int = -42 % ((param1 - 27) / 40);
@@ -218,7 +218,7 @@ final class ja extends IntrusiveNode {
               ViewportSizingController.field_l[1] = 5;
             }
           } else {
-            var4 = DebouncedFieldValidator.a(MessageKeys.a(new String[]{"<br><%0><br>"}, -1, DropTargetWidgetContainer.field_H), SoundCache.field_h, -3, ModalDialog.field_F, ch.field_c);
+            var4 = DebouncedFieldValidator.a(MessageKeys.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, -1, DropTargetWidgetContainer.field_H), SoundCache.field_h, -3, ModalDialog.field_F, ch.field_c);
             var5 = -1;
             for (var6 = 0; var4 > var6; var6++) {
               if (!"<%0>".equals(ModalDialog.field_F[var6])) {
@@ -234,7 +234,7 @@ final class ja extends IntrusiveNode {
             ArrayBlockSupport.copyObjectRange(ModalDialog.field_F, 0, AccountNameAvailabilityValidator.field_r, 0, var5);
             kj.field_c = new String[-1 + (var4 - var5)];
             ArrayBlockSupport.copyObjectRange(ModalDialog.field_F, 1 + var5, kj.field_c, 0, -1 + var4 - var5);
-            var4 = DebouncedFieldValidator.a(MessageKeys.a(new String[]{"<br><%0><br>"}, -1, wj.field_b), SoundCache.field_h, -3, ModalDialog.field_F, ch.field_c);
+            var4 = DebouncedFieldValidator.a(MessageKeys.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, -1, wj.field_b), SoundCache.field_h, -3, ModalDialog.field_F, ch.field_c);
             var5 = -1;
             for (var6 = 0; var4 > var6; var6++) {
               if (!"<%0>".equals(ModalDialog.field_F[var6])) {

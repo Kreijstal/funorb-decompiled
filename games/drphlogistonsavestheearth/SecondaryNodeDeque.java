@@ -34,11 +34,11 @@ final class SecondaryNodeDeque implements Iterable {
         field_a = null;
         if (!param0) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          SecondaryNodeDeque.a((java.applet.Applet) null, (byte) -57);
+          SecondaryNodeDeque.readRememberedLoginMethod((java.applet.Applet) null, (byte) -57);
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int sampleFixedPointSine(int param0, int param1) {
         if (param0 != -20870) {
           return -28;
         }
@@ -89,7 +89,7 @@ final class SecondaryNodeDeque implements Iterable {
         }
     }
 
-    final static sd a(java.applet.Applet param0, byte param1) {
+    final static sd readRememberedLoginMethod(java.applet.Applet param0, byte param1) {
         int var4 = 0;
         String var2 = null;
         RuntimeException var2_ref = null;
@@ -107,7 +107,7 @@ final class SecondaryNodeDeque implements Iterable {
         try {
           var2 = le.getCookieValue(param0, "jagex-last-login-method", 43);
           if (param1 >= -25) {
-            SecondaryNodeDeque.a(-9, -29);
+            SecondaryNodeDeque.sampleFixedPointSine(-9, -29);
           }
           if (var2 == null) {
             stackIn_6_0 = SpriteGeometry.field_A;

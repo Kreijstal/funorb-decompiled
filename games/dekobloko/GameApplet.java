@@ -614,7 +614,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     (stringLocal8.startsWith("1.6.0_"))) {
                     integerLocal11 = 6;
                     while (stringLocal8.length() > integerLocal11) {
-                      stackBooleanLocal1 = MixedSupport042.computeBoolean0534(stringLocal8.charAt(integerLocal11), (byte) 23);
+                      stackBooleanLocal1 = MixedSupport042.isAsciiDigit(stringLocal8.charAt(integerLocal11), (byte) 23);
                       if (integerLocal14 != 0) {
                         frameCompletedLocal17 = false;
                         break;
@@ -684,7 +684,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     throwableLocal12 = caughtExceptionLocal5;
                   }
                 }
-                NodeHashTable.performAction1505(1);
+                NodeHashTable.recordMaximumHeapMegabytes(1);
                 this.performAction0680((byte) 125);
                 CachedArchiveSource.framebufferState0001 = ArchiveRequestManager.computeFramebuffer0466(MixedSupport090.integerState0548, (byte) 120, LabeledWidgetContainer.integerState0133, (java.awt.Component) ((Object) GameDomainSupport004.canvasState0001));
                 this.initializeGame(false);

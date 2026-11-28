@@ -23,7 +23,7 @@ final class ua {
           var2 = (String) null;
           ua.loadBitmapFontByName((ResourceArchive) null, (String) null, -14, (ResourceArchive) null, (String) null);
         }
-        stackIn_6_0 = (null != LoginCredentialType.field_b) && (InteractiveWidget.field_z.a(-65));
+        stackIn_6_0 = (null != LoginCredentialType.field_b) && (InteractiveWidget.field_z.allowsGameServiceRequests(-65));
         return stackIn_6_0;
     }
 
@@ -56,8 +56,8 @@ final class ua {
           var1_int = 12;
           if (PacketBuffer.field_j >= 34 &&
             34 + 12 * AccountRegistrationPanel.field_K.field_n > PacketBuffer.field_j &&
-            114 <= bk.field_a &&
-            AccountRegistrationPanel.field_K.field_m + 114 > bk.field_a) {
+            114 <= SecondaryLinkDeque.field_a &&
+            AccountRegistrationPanel.field_K.field_m + 114 > SecondaryLinkDeque.field_a) {
             var1_int = (-34 + PacketBuffer.field_j) / AccountRegistrationPanel.field_K.field_n;
           }
           if (SoundPlaybackNode.submissionRack.tiles[11] != null) {
@@ -133,8 +133,8 @@ final class ua {
             }
           }
           if (GameSessionSummary.field_d != null) {
-            GameSessionSummary.field_d.x = PacketBuffer.field_j + rk.field_p;
-            GameSessionSummary.field_d.y = bk.field_a + ek.field_e;
+            GameSessionSummary.field_d.x = PacketBuffer.field_j + GameScenarioDefinition.field_p;
+            GameSessionSummary.field_d.y = SecondaryLinkDeque.field_a + TextLinkRenderer.field_e;
             if (GameSessionSummary.field_d.x != GameSessionSummary.field_d.destinationX ||
               GameSessionSummary.field_d.y != GameSessionSummary.field_d.destinationY) {
               PasswordFieldPainter.field_s = null;
@@ -162,7 +162,7 @@ final class ua {
           var5 = (QueuedPayloadRequest) (mf.field_b.beginForward((byte) -95));
           var3 = -73 / ((param0 - 80) / 36);
           while (var5 != null) {
-            nb.a(param1, var5, 0);
+            nb.writeQueuedPayloadPacket(param1, var5, 0);
             var5 = (QueuedPayloadRequest) (mf.field_b.nextForward(true));
           }
           var2 = NetworkArchiveRequest.field_A.beginForward((byte) -95);
@@ -199,7 +199,7 @@ final class ua {
           }
           var5_int = param0.getGroupIdByName(80, param1);
           var6 = param0.getFileIdByName(param2 ^ -33, param4, var5_int);
-          stackIn_3_0 = pe.a((byte) -66, param0, var5_int, param3, var6);
+          stackIn_3_0 = HuffmanDecoder.loadBitmapFontFromArchives((byte) -66, param0, var5_int, param3, var6);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -312,10 +312,10 @@ final class ua {
                     var17 = 0;
                     var13Lifetime1 = var17;
                     while (var9 > var17) {
-                      var12[var17] = ek.a(3249872, var10[var17]);
+                      var12[var17] = TextLinkRenderer.resolveTypeDescriptor(3249872, var10[var17]);
                       var17++;
                     }
-                    var18.field_o[var5] = param1.requestDeclaredMethod(ek.a(3249872, var20), (byte) 81, var12, var21);
+                    var18.field_o[var5] = param1.requestDeclaredMethod(TextLinkRenderer.resolveTypeDescriptor(3249872, var20), (byte) 81, var12, var21);
                     var18.field_g[var5] = var22;
                   }
                 } else {
@@ -327,7 +327,7 @@ final class ua {
                   }
                   var18.field_j[var5] = var6_int;
                   var18.field_h[var5] = var9;
-                  var18.field_m[var5] = param1.requestDeclaredField(SectorCacheStore.bitwiseXor(param2, 22529), var15, ek.a(SectorCacheStore.bitwiseXor(param2, -3264187), var16));
+                  var18.field_m[var5] = param1.requestDeclaredField(SectorCacheStore.bitwiseXor(param2, 22529), var15, TextLinkRenderer.resolveTypeDescriptor(SectorCacheStore.bitwiseXor(param2, -3264187), var16));
                 }
               } catch (java.lang.ClassNotFoundException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;

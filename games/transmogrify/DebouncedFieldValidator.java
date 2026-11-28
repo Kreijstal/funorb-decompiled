@@ -117,16 +117,16 @@ abstract class DebouncedFieldValidator implements FieldValidator {
                     if (var18 == 0) {
                       if (var17 >= 0 &&
                         var17 < RasterViewport.field_i) {
-                        pe.a(var18, param8, var17 + var16Lifetime2, (byte) 105, param3);
+                        HuffmanDecoder.blendRasterSpanHalfOpacity(var18, param8, var17 + var16Lifetime2, (byte) 105, param3);
                       }
                     } else {
                       if (RasterViewport.field_i <= var17 + var18) {
                         var18 = -1 + RasterViewport.field_i - var17;
                       }
                       if (var17 >= 0) {
-                        pe.a(var18, param8, var17 + var16Lifetime2, (byte) 110, param3);
+                        HuffmanDecoder.blendRasterSpanHalfOpacity(var18, param8, var17 + var16Lifetime2, (byte) 110, param3);
                       } else {
-                        pe.a(var18 + var17, param8, var16Lifetime2, (byte) 117, param3);
+                        HuffmanDecoder.blendRasterSpanHalfOpacity(var18 + var17, param8, var16Lifetime2, (byte) 117, param3);
                       }
                     }
                   }
@@ -168,16 +168,16 @@ abstract class DebouncedFieldValidator implements FieldValidator {
                 if (var17Lifetime1 == 0) {
                   if (var16Lifetime1 >= 0 &&
                     var16Lifetime1 < RasterViewport.field_i) {
-                    pe.a(var17Lifetime1, param8, var16Lifetime1 + var15Lifetime1, (byte) 94, param3);
+                    HuffmanDecoder.blendRasterSpanHalfOpacity(var17Lifetime1, param8, var16Lifetime1 + var15Lifetime1, (byte) 94, param3);
                   }
                 } else {
                   if (RasterViewport.field_i <= var17Lifetime1 + var16Lifetime1) {
                     var17Lifetime1 = RasterViewport.field_i + (-var16Lifetime1 - 1);
                   }
                   if (var16Lifetime1 >= 0) {
-                    pe.a(var17Lifetime1, param8, var15Lifetime1 + var16Lifetime1, (byte) 113, param3);
+                    HuffmanDecoder.blendRasterSpanHalfOpacity(var17Lifetime1, param8, var15Lifetime1 + var16Lifetime1, (byte) 113, param3);
                   } else {
-                    pe.a(var16Lifetime1 + var17Lifetime1, param8, var15Lifetime1, (byte) 104, param3);
+                    HuffmanDecoder.blendRasterSpanHalfOpacity(var16Lifetime1 + var17Lifetime1, param8, var15Lifetime1, (byte) 104, param3);
                   }
                 }
               }
@@ -215,7 +215,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean openHttpUrlOnWindows(String param0, int param1) {
         int var3 = 0;
         String var2 = null;
         Exception var2_ref = null;
@@ -279,7 +279,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           if (!param1) {
             field_f = -104;
           }
-          var2 = tl.decodeBase37DisplayName(11468, uk.encodeBase37AccountName(119, param0));
+          var2 = IntrusiveDequeIterator.decodeBase37DisplayName(11468, ContactListEntry.encodeBase37AccountName(119, param0));
           if (var2 == null) {
             var2 = "";
           }
@@ -328,7 +328,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (lk.correctedCurrentTimeMillis(0) >= this.field_d + 350L) {
           return this.evaluateValidationStatus(20456);
         }
-        return ek.field_a;
+        return TextLinkRenderer.field_a;
     }
 
     abstract String evaluateValidationMessage(int param0);

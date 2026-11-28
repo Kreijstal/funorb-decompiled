@@ -108,7 +108,7 @@ final class vj {
         }
     }
 
-    final static java.net.URL a(int param0, String param1, int param2, String param3, java.net.URL param4) {
+    final static java.net.URL rewriteAppletUrlContext(int param0, String param1, int param2, String param3, java.net.URL param4) {
         try {
           StringBuilder discarded$0 = null;
           StringBuilder discarded$1 = null;

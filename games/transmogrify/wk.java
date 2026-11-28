@@ -15,7 +15,7 @@ final class wk {
         return WidgetStateStyle.field_j;
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_b = null;
         if (param0 != -30254) {
           wk.a((byte) -22);
@@ -25,7 +25,7 @@ final class wk {
         carryoverRack = null;
     }
 
-    final static String a(int param0, CharSequence[] param1) {
+    final static String joinText(int param0, CharSequence[] param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String stackIn_1_0 = null;
@@ -35,7 +35,7 @@ final class wk {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = 126 / ((param0 - 2) / 39);
-          stackIn_1_0 = ek.a(-36, param1, 0, param1.length);
+          stackIn_1_0 = TextLinkRenderer.joinTextRange(-36, param1, 0, param1.length);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -124,10 +124,10 @@ final class wk {
         if (!FullscreenStatusDialog.c(true)) {
           return;
         }
-        tf.a((byte) 77, false, 4);
+        tf.showGameOverlay((byte) 77, false, 4);
         if (param0 > -88) {
           CharSequence[] var2 = (CharSequence[]) null;
-          wk.a(96, (CharSequence[]) null);
+          wk.joinText(96, (CharSequence[]) null);
           return;
         }
     }

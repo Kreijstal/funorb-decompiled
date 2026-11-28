@@ -100,7 +100,7 @@ final class MusicPatch extends IntrusiveNode {
           if (param1 != -55) {
             field_o = (AwtRasterBuffer) null;
           }
-          stackIn_3_0 = mk.a(115, param0, 0, param0.length);
+          stackIn_3_0 = mk.joinTextRange(115, param0, 0, param0.length);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

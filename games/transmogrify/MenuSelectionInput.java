@@ -40,7 +40,7 @@ final class MenuSelectionInput {
                 return;
               }
               if (!this.field_f &&
-                !tl.field_a) {
+                !IntrusiveDequeIterator.field_a) {
                 return;
               }
               if (param2 >= 0) {
@@ -66,7 +66,7 @@ final class MenuSelectionInput {
               return;
             }
             if (!this.field_f &&
-              !tl.field_a) {
+              !IntrusiveDequeIterator.field_a) {
               return;
             }
             if (param2 < 0) {
@@ -87,7 +87,7 @@ final class MenuSelectionInput {
             return;
           }
           if (!this.field_f &&
-            !tl.field_a) {
+            !IntrusiveDequeIterator.field_a) {
             return;
           }
           if (param2 >= 0) {
@@ -121,7 +121,7 @@ final class MenuSelectionInput {
                 return;
               }
               if (!this.field_f &&
-                !tl.field_a) {
+                !IntrusiveDequeIterator.field_a) {
                 return;
               }
               if (param2 >= 0) {
@@ -150,7 +150,7 @@ final class MenuSelectionInput {
               return;
             }
             if (!this.field_f &&
-              !tl.field_a) {
+              !IntrusiveDequeIterator.field_a) {
               return;
             }
             if (param2 >= 0) {
@@ -181,7 +181,7 @@ final class MenuSelectionInput {
           return;
         }
         if (!this.field_f &&
-          !tl.field_a) {
+          !IntrusiveDequeIterator.field_a) {
           return;
         }
         if (param2 < 0) {

@@ -115,7 +115,7 @@ final class kf {
           return;
         }
         var3 = (java.applet.Applet) null;
-        kf.a((byte) -91, (java.applet.Applet) null);
+        kf.readRememberedLoginMethod((byte) -91, (java.applet.Applet) null);
         if (ArchiveRequest.field_y > 0) {
           if (IntrusiveNodeHashTable.field_g == null) {
             stackIn_6_0 = ca.field_h;
@@ -188,7 +188,7 @@ final class kf {
         return;
     }
 
-    final static ej a(byte param0, java.applet.Applet param1) {
+    final static ej readRememberedLoginMethod(byte param0, java.applet.Applet param1) {
         int var4 = 0;
         String var2 = null;
         RuntimeException var2_ref = null;

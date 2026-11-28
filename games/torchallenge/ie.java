@@ -53,7 +53,7 @@ final class ie {
           if (Character.isISOControl(param1)) {
             return false;
           }
-          if (ea.a(param1, -124)) {
+          if (ea.isAsciiLetterOrDigit(param1, -124)) {
             return true;
           }
           var6 = eb.field_r;

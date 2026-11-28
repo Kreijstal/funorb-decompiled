@@ -4,9 +4,9 @@
 final class aa {
     static LoginMethod field_d;
     static int field_a;
-    static hi field_e;
+    static ClientConnectionState field_e;
     static String field_f;
-    static hi field_b;
+    static ClientConnectionState field_b;
     static String field_c;
     static String field_h;
     static boolean field_g;
@@ -60,8 +60,8 @@ final class aa {
         field_a = 0;
         field_d = new LoginMethod("email");
         field_f = "Loading graphics";
-        field_e = new hi();
-        field_b = new hi();
+        field_e = new ClientConnectionState();
+        field_b = new ClientConnectionState();
         field_c = "Your email address is used to identify this account";
         field_h = "Achievements";
         field_g = false;

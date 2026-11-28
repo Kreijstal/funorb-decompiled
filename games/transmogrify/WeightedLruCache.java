@@ -71,10 +71,10 @@ final class WeightedLruCache {
           AchievementNotice.a(AchievementNotice.field_k, (byte) 118);
           RichTextLayout.a(false);
           lk.b(false);
-          eh.b((byte) 99);
+          eh.closeUpdateServiceAndCacheFiles((byte) 99);
           if (ua.a((byte) 69)) {
             LoginPanel.field_D.writeCipheredByte(!param0 ? true : false, 1);
-            rb.a(0, -377);
+            rb.flushGamePacketBuffer(0, -377);
           }
           NamedSpriteLoader.closeGameConnection(1);
           if (param0) {
@@ -85,10 +85,10 @@ final class WeightedLruCache {
         }
         RichTextLayout.a(false);
         lk.b(false);
-        eh.b((byte) 99);
+        eh.closeUpdateServiceAndCacheFiles((byte) 99);
         if (ua.a((byte) 69)) {
           LoginPanel.field_D.writeCipheredByte(!param0 ? true : false, 1);
-          rb.a(0, -377);
+          rb.flushGamePacketBuffer(0, -377);
         }
         NamedSpriteLoader.closeGameConnection(1);
         if (param0) {

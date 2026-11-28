@@ -132,7 +132,7 @@ final class a {
           Throwable decompiledCaughtException = null;
           try {
             if (PlatformTaskDispatcher.field_i.startsWith("win") &&
-              AlphaWidgetContainer.a(param1, 0)) {
+              AlphaWidgetContainer.openHttpUrlOnWindows(param1, 0)) {
               return;
             }
             try {

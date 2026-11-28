@@ -59,7 +59,7 @@ final class QueuedPayloadRequest extends IntrusiveNode {
           var2 = param0.getParameter("username");
           if (var2 != null) {
             var3 = (CharSequence) ((Object) var2);
-            if (uk.encodeBase37AccountName(114, var3) != 0L) {
+            if (ContactListEntry.encodeBase37AccountName(114, var3) != 0L) {
               if (param1 != -112) {
                 QueuedPayloadRequest.resetStaticState(-50);
               }

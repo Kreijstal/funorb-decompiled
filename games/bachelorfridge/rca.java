@@ -18,7 +18,7 @@ final class rca extends IntrusiveNode {
             var3 = (CharSequence[]) null;
             rca.a(80, (CharSequence[]) null);
           }
-          stackIn_3_0 = oq.a(param1, 0, param1.length, true);
+          stackIn_3_0 = oq.joinTextRange(param1, 0, param1.length, true);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

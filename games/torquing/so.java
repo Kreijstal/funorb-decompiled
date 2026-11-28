@@ -94,7 +94,7 @@ final class so extends am {
           var5Lifetime1 = od.field_t[11] >> 8;
           var6Lifetime1 = SingleChildWidgetContainer.field_z << 4;
           var7Lifetime1 = 0;
-          var8Lifetime1 = ah.a((byte) 127, var6Lifetime1) >> 8;
+          var8Lifetime1 = ah.sampleFixedPointSine((byte) 127, var6Lifetime1) >> 8;
           var9Lifetime1 = SocketConnector.b(2048, var6Lifetime1) >> 8;
           if (n.field_t != -1 &&
             -1 != k.field_e) {

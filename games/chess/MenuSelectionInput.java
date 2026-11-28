@@ -137,7 +137,7 @@ final class MenuSelectionInput {
           }
           var7 = hh.a(param3 - 15023, param0);
           if (var7 == null) {
-            stackIn_10_0 = MatchingFieldValidator.a(tl.field_Ib, new String[]{param0}, (byte) -90);
+            stackIn_10_0 = MatchingFieldValidator.substituteIndexedPlaceholders(tl.field_Ib, new String[]{param0}, (byte) -90);
             return stackIn_10_0;
           }
           var7.unlink(-2193);
@@ -356,15 +356,15 @@ final class MenuSelectionInput {
         java.applet.Applet var4 = null;
         try {
           if (1 == param0) {
-            stackIn_3_0 = MatchingFieldValidator.a(ProgressDialog.field_eb, new String[]{param2}, (byte) -93);
+            stackIn_3_0 = MatchingFieldValidator.substituteIndexedPlaceholders(ProgressDialog.field_eb, new String[]{param2}, (byte) -93);
             return stackIn_3_0;
           }
           if (param0 == 2) {
-            stackIn_6_0 = MatchingFieldValidator.a(GuestPlayConfirmationForm.field_S, new String[]{param2}, (byte) -83);
+            stackIn_6_0 = MatchingFieldValidator.substituteIndexedPlaceholders(GuestPlayConfirmationForm.field_S, new String[]{param2}, (byte) -83);
             return stackIn_6_0;
           }
           if (param0 == 3) {
-            stackIn_9_0 = MatchingFieldValidator.a(ng.field_a, new String[]{param2}, (byte) -121);
+            stackIn_9_0 = MatchingFieldValidator.substituteIndexedPlaceholders(ng.field_a, new String[]{param2}, (byte) -121);
             return stackIn_9_0;
           }
           if (param1 != -26564) {
@@ -372,37 +372,37 @@ final class MenuSelectionInput {
             MenuSelectionInput.hasTutorialStatsButtonMarker((java.applet.Applet) null, (byte) 31);
           }
           if (param0 == 4) {
-            stackIn_14_0 = MatchingFieldValidator.a(IterableNodeHashTable.field_b, new String[]{param2}, (byte) -79);
+            stackIn_14_0 = MatchingFieldValidator.substituteIndexedPlaceholders(IterableNodeHashTable.field_b, new String[]{param2}, (byte) -79);
             return stackIn_14_0;
           }
           if (5 == param0) {
-            stackIn_18_0 = MatchingFieldValidator.a(MusicPatchEnvelope.field_h, new String[]{param2}, (byte) -56);
+            stackIn_18_0 = MatchingFieldValidator.substituteIndexedPlaceholders(MusicPatchEnvelope.field_h, new String[]{param2}, (byte) -56);
             return stackIn_18_0;
           }
           if (param0 == 6) {
-            stackIn_21_0 = MatchingFieldValidator.a(wc.field_y, new String[]{param2}, (byte) -93);
+            stackIn_21_0 = MatchingFieldValidator.substituteIndexedPlaceholders(wc.field_y, new String[]{param2}, (byte) -93);
             return stackIn_21_0;
           }
           if (7 == param0) {
-            stackIn_25_0 = MatchingFieldValidator.a(NumericDateInputWidget.field_V, new String[]{param2}, (byte) -64);
+            stackIn_25_0 = MatchingFieldValidator.substituteIndexedPlaceholders(NumericDateInputWidget.field_V, new String[]{param2}, (byte) -64);
             return stackIn_25_0;
           }
           if (param0 == 8) {
-            stackIn_28_0 = MatchingFieldValidator.a(n.field_a, new String[]{param2}, (byte) -47);
+            stackIn_28_0 = MatchingFieldValidator.substituteIndexedPlaceholders(n.field_a, new String[]{param2}, (byte) -47);
             return stackIn_28_0;
           }
           if (11 == param0) {
-            stackIn_32_0 = MatchingFieldValidator.a(sk.field_o, new String[]{param2}, (byte) -64);
+            stackIn_32_0 = MatchingFieldValidator.substituteIndexedPlaceholders(sk.field_o, new String[]{param2}, (byte) -64);
             return stackIn_32_0;
           }
           if (param0 == 12) {
-            stackIn_36_0 = MatchingFieldValidator.a(he.field_Lb, new String[]{param2}, (byte) -85);
+            stackIn_36_0 = MatchingFieldValidator.substituteIndexedPlaceholders(he.field_Lb, new String[]{param2}, (byte) -85);
             return stackIn_36_0;
           }
           if (param0 != 13) {
             return null;
           }
-          stackIn_40_0 = MatchingFieldValidator.a(gf.field_c, new String[]{param2}, (byte) -121);
+          stackIn_40_0 = MatchingFieldValidator.substituteIndexedPlaceholders(gf.field_c, new String[]{param2}, (byte) -121);
           return stackIn_40_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

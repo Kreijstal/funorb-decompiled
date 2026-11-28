@@ -3,7 +3,7 @@
  */
 final class LoadingProgressState {
     static Sprite field_a;
-    static hi field_b;
+    static ClientConnectionState field_b;
 
     final static void setLoadingProgress(byte param0, float param1, String param2) {
         try {
@@ -15,7 +15,7 @@ final class LoadingProgressState {
         }
     }
 
-    final static void setProgressDialogBorder(pg param0, int param1, int param2, int param3) {
+    final static void setProgressDialogBorder(NineSliceSpriteRenderer param0, int param1, int param2, int param3) {
         try {
           FullscreenFocusCanvas.field_b = param2;
           if (param3 <= 96) {
@@ -76,6 +76,6 @@ final class LoadingProgressState {
     }
 
     static {
-        field_b = new hi();
+        field_b = new ClientConnectionState();
     }
 }

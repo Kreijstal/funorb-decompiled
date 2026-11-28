@@ -13,7 +13,7 @@ final class NanoFrameTimer extends FrameTimer {
     static IndexedSprite[] field_h;
     static int[] field_g;
     static String field_e;
-    static pg field_i;
+    static NineSliceSpriteRenderer field_i;
     static int field_p;
 
     private final long sampleElapsedNanos(int param0) {
@@ -40,24 +40,24 @@ final class NanoFrameTimer extends FrameTimer {
         return var6 / (long)this.field_j;
     }
 
-    final static void d(int param0) {
+    final static void processModalInputAndFocus(int param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         var2 = Transmogrify.field_A ? 1 : 0;
         try {
           if (ae.a(-12863)) {
-            oi.field_k.processPointerInput(AccountNameValidationResult.field_f, ij.field_a, true, 4);
-            oi.field_k.advanceDialogs(param0 ^ param0);
+            PendingAchievementProgressRequest.field_k.processPointerInput(AccountNameValidationResult.field_f, SliderRenderer.field_a, true, 4);
+            PendingAchievementProgressRequest.field_k.advanceDialogs(param0 ^ param0);
             while (NamedSpriteLoader.pollKeyEvent(param0 ^ -121)) {
-              oi.field_k.processKeyInput(-81, GameSessionSummary.field_n, ClientExceptionFactory.field_d);
+              PendingAchievementProgressRequest.field_k.processKeyInput(-81, GameSessionSummary.field_n, ClientExceptionFactory.field_d);
             }
             return;
           }
-          if (null != ub.field_c &&
-            ub.field_c.field_c) {
+          if (null != StartupLogoCompositor.field_c &&
+            StartupLogoCompositor.field_c.field_c) {
             GzipDecompressor.restoreWindowedDisplay(param0 + 3);
-            oi.field_k.showDialog((UiWidget) (new FullscreenStatusDialog(oi.field_k, SingleChildWidgetContainer.field_w)), (byte) -71);
+            PendingAchievementProgressRequest.field_k.showDialog((UiWidget) (new FullscreenStatusDialog(PendingAchievementProgressRequest.field_k, SingleChildWidgetContainer.field_w)), (byte) -71);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -67,7 +67,7 @@ final class NanoFrameTimer extends FrameTimer {
         }
     }
 
-    final static void a(byte[] param0, int param1) {
+    final static void decodeSpriteGroup(byte[] param0, int param1) {
         byte dupTemp$1 = 0;
         byte dupTemp$0 = 0;
         int stackIn_29_0 = 0;
@@ -111,7 +111,7 @@ final class NanoFrameTimer extends FrameTimer {
           var17.position = param0.length - 2;
           ArchiveProvider.field_b = var17.readUnsignedShort((byte) -126);
           wk.field_b = new int[ArchiveProvider.field_b];
-          ld.field_e = new byte[ArchiveProvider.field_b][];
+          LongKeyObjectTable.field_e = new byte[ArchiveProvider.field_b][];
           ql.field_b = new int[ArchiveProvider.field_b];
           BufferedSocket.field_j = new int[ArchiveProvider.field_b];
           Bzip2State.field_a = new int[ArchiveProvider.field_b];
@@ -156,7 +156,7 @@ final class NanoFrameTimer extends FrameTimer {
             var21 = new byte[var7];
             var19 = var21;
             var9 = var19;
-            ld.field_e[var4Lifetime5] = var21;
+            LongKeyObjectTable.field_e[var4Lifetime5] = var21;
             var10 = 0;
             var11 = var17.readUnsignedByte((byte) 40);
             if ((var11 & 1) == 0) {
@@ -227,14 +227,14 @@ final class NanoFrameTimer extends FrameTimer {
         field_k = null;
     }
 
-    final static void a(ResourceArchive param0, byte param1) {
+    final static void loadStartupLogoAudio(ResourceArchive param0, byte param1) {
         VorbisSample var2 = null;
         try {
           VorbisSample.decodeSetup(param0.getFileByName("", (byte) 95, "headers.packvorbis"));
           var2 = VorbisSample.loadByName(param0, "jagex logo2.packvorbis", "");
           if (param1 != -80) {
             ResourceArchive var3 = (ResourceArchive) null;
-            NanoFrameTimer.a((ResourceArchive) null, (byte) 29);
+            NanoFrameTimer.loadStartupLogoAudio((ResourceArchive) null, (byte) 29);
           }
           var2.decodeAllToPcm();
         } catch (RuntimeException runtimeException) {
@@ -247,7 +247,7 @@ final class NanoFrameTimer extends FrameTimer {
         int var5;
         var5 = Transmogrify.field_A ? 1 : 0;
         if (param1 > -79) {
-          field_i = (pg) null;
+          field_i = (NineSliceSpriteRenderer) null;
         }
         if (this.field_d > this.field_f) {
           this.field_l = this.field_l + (this.field_d - this.field_f);
@@ -270,7 +270,7 @@ final class NanoFrameTimer extends FrameTimer {
     final long getDelayMillis(int param0) {
         this.field_f = this.field_f + this.sampleElapsedNanos(param0 + 125);
         if (param0 != 0) {
-          field_i = (pg) null;
+          field_i = (NineSliceSpriteRenderer) null;
         }
         if (this.field_d > this.field_f) {
           return (this.field_d - this.field_f) / 1000000L;
@@ -285,7 +285,7 @@ final class NanoFrameTimer extends FrameTimer {
         this.field_l = (long)param0;
     }
 
-    final static Sprite a(Sprite param0, boolean param1, byte param2) {
+    final static Sprite decodeSpriteFromPixelData(Sprite param0, boolean param1, byte param2) {
         int incrementValue$5 = 0;
         int incrementValue$4 = 0;
         int var17 = 0;

@@ -426,13 +426,13 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               var12.field_Gb.field_O = var24_int;
               if (RichTextWidget.field_S != param1) {
                 if (var12.field_ac) {
-                  var12.field_Ob.field_db = MatchingFieldValidator.a(RichTextWidget.field_U, new String[]{var20}, (byte) -68);
+                  var12.field_Ob.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(RichTextWidget.field_U, new String[]{var20}, (byte) -68);
                   var12.field_Ub.field_db = ue.field_b;
                 } else {
                   if (!var12.field_Qb) {
                     var12.field_Gb.field_db = ok.field_Eb;
                   } else {
-                    var12.field_Ob.field_db = MatchingFieldValidator.a(ak.field_x, new String[]{var20}, (byte) -110);
+                    var12.field_Ob.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(ak.field_x, new String[]{var20}, (byte) -110);
                     var12.field_Gb.field_db = sk.field_s;
                     var12.field_Ub.field_db = qm.field_e;
                   }
@@ -526,7 +526,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               if (~var12.field_Yb != ~NetworkGameClient.field_t) {
                 if (var5_int != 0 &&
                   !var12.field_Hb) {
-                  var24 = MatchingFieldValidator.a(ib.field_b, new String[]{var20}, (byte) -78);
+                  var24 = MatchingFieldValidator.substituteIndexedPlaceholders(ib.field_b, new String[]{var20}, (byte) -78);
                   var30 = var24;
                   var25 = var30;
                   var24 = var25;
@@ -536,23 +536,23 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                   if (var12.field_Jb < var7) {
                     var25_int = -var12.field_Jb + var7;
                     if (1 == var25_int) {
-                      var24 = MatchingFieldValidator.a(ln.field_bc, new String[]{var20}, (byte) -93);
+                      var24 = MatchingFieldValidator.substituteIndexedPlaceholders(ln.field_bc, new String[]{var20}, (byte) -93);
                     }
-                    var24 = MatchingFieldValidator.a(tl.field_Eb, new String[]{var20, Integer.toString(var25_int)}, (byte) -61);
+                    var24 = MatchingFieldValidator.substituteIndexedPlaceholders(tl.field_Eb, new String[]{var20, Integer.toString(var25_int)}, (byte) -61);
                   } else {
                     if (var6 <= var12.field_Pb) {
                       if (0 != (var8 & ~var12.field_Wb)) {
                         var25_int = ie.a(var8 & ~var12.field_Wb, (byte) -59);
-                        var24 = MatchingFieldValidator.a(IntrusiveDeque.field_b, new String[]{var20}, (byte) -94);
+                        var24 = MatchingFieldValidator.substituteIndexedPlaceholders(IntrusiveDeque.field_b, new String[]{var20}, (byte) -94);
                         if (var25_int > 0 &&
                           la.field_b != null &&
                           var25_int <= la.field_b.length &&
                           la.field_b[-1 + var25_int] != null) {
-                          var24 = MatchingFieldValidator.a(la.field_b[var25_int - 1][2], new String[]{var20}, (byte) -71);
+                          var24 = MatchingFieldValidator.substituteIndexedPlaceholders(la.field_b[var25_int - 1][2], new String[]{var20}, (byte) -71);
                         }
                       }
                     } else {
-                      var24 = MatchingFieldValidator.a(wk.field_h, new String[]{var20, Integer.toString(var6)}, (byte) -73);
+                      var24 = MatchingFieldValidator.substituteIndexedPlaceholders(wk.field_h, new String[]{var20, Integer.toString(var6)}, (byte) -73);
                     }
                   }
                 }
@@ -563,7 +563,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                 } else {
                   if (var12.field_Jb >= var7) {
                     if (var12.field_Pb < var6) {
-                      var24 = MatchingFieldValidator.a(MenuSelectionInput.field_b, new String[]{null, Integer.toString(var6)}, (byte) -124);
+                      var24 = MatchingFieldValidator.substituteIndexedPlaceholders(MenuSelectionInput.field_b, new String[]{null, Integer.toString(var6)}, (byte) -124);
                     } else {
                       if ((~var12.field_Wb & var8) != 0) {
                         var25_int = ie.a(var8 & ~var12.field_Wb, (byte) -59);
@@ -581,7 +581,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                     if (var25_int == 1) {
                       var24 = MusicPatchNode.field_l;
                     }
-                    var24 = MatchingFieldValidator.a(ArchiveSourceManager.field_j, new String[]{null, Integer.toString(var25_int)}, (byte) -43);
+                    var24 = MatchingFieldValidator.substituteIndexedPlaceholders(ArchiveSourceManager.field_j, new String[]{null, Integer.toString(var25_int)}, (byte) -43);
                   }
                 }
               }
@@ -652,11 +652,11 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                   if (var26Lifetime1 != 0) {
                     var24 = var34 + "<br>" + ca.field_f + (String) (var25);
                   } else {
-                    var24 = var34 + "<br>" + MatchingFieldValidator.a(AccountNameAvailabilityValidator.field_o, new String[]{(String) (var25)}, (byte) -107);
+                    var24 = var34 + "<br>" + MatchingFieldValidator.substituteIndexedPlaceholders(AccountNameAvailabilityValidator.field_o, new String[]{(String) (var25)}, (byte) -107);
                   }
                 } else {
                   if (var26Lifetime1 == 0) {
-                    var24 = var34 + "<br>" + MatchingFieldValidator.a(FullscreenNoticeType.field_b, new String[]{(String) (var25)}, (byte) -83);
+                    var24 = var34 + "<br>" + MatchingFieldValidator.substituteIndexedPlaceholders(FullscreenNoticeType.field_b, new String[]{(String) (var25)}, (byte) -83);
                   } else {
                     var24 = var34 + "<br>" + ViewportSizingController.field_l + (String) (var25);
                   }
@@ -664,7 +664,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                 if (RichTextWidget.field_S == param1 &&
                   !ci.f(-125)) {
                   var27 = pd.field_Rb.field_Gb;
-                  var24 = (String) (var24) + "<br>" + MatchingFieldValidator.a(fc.field_b, new String[]{var27}, (byte) -53);
+                  var24 = (String) (var24) + "<br>" + MatchingFieldValidator.substituteIndexedPlaceholders(fc.field_b, new String[]{var27}, (byte) -53);
                 }
                 pc.field_Mb = (String) (var24);
               }

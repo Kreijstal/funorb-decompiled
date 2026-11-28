@@ -53,7 +53,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             return false;
           }
           var4 = (PacketBuffer) null;
-          ValidationStatusIcon.a((byte) -17, (PacketBuffer) null, 126);
+          ValidationStatusIcon.readHuffmanCompressedText((byte) -17, (PacketBuffer) null, 126);
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -69,7 +69,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    final static String a(byte param0, PacketBuffer param1, int param2) {
+    final static String readHuffmanCompressedText(byte param0, PacketBuffer param1, int param2) {
         int var3_int = 0;
         Exception var3 = null;
         RuntimeException var3_ref = null;

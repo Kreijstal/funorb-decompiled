@@ -198,7 +198,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               if (var1 == 1) {
                 qf.field_g = ResizableModalDialog.field_T;
               } else {
-                qf.field_g = MatchingFieldValidator.a(rc.field_c, new String[]{Integer.toString(var1)}, (byte) -113);
+                qf.field_g = MatchingFieldValidator.substituteIndexedPlaceholders(rc.field_c, new String[]{Integer.toString(var1)}, (byte) -113);
               }
               qf.field_g = tb.a((byte) 96, new CharSequence[]{(CharSequence) ((Object) qf.field_g), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) IterableNodeHashTable.field_a)});
             }

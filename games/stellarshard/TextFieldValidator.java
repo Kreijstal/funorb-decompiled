@@ -76,7 +76,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             !oc.field_a.equals(param0.getParameter("session"))) {
             var5 = oc.field_a;
           }
-          stackIn_8_0 = tg.a(param1, -1, (String) (var3), (String) (var5), 30403);
+          stackIn_8_0 = tg.rewriteAppletUrlContext(param1, -1, (String) (var3), (String) (var5), 30403);
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

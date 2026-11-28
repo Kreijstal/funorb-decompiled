@@ -23,7 +23,7 @@ final class ProxySocketConnector extends SocketConnector {
           if (Character.isISOControl(param1)) {
             return false;
           }
-          if (IndexedSpriteState.a((byte) -21, param1)) {
+          if (IndexedSpriteState.isAsciiLetterOrDigit((byte) -21, param1)) {
             return true;
           }
           if (param1 != 45 &&
@@ -38,7 +38,7 @@ final class ProxySocketConnector extends SocketConnector {
         if (Character.isISOControl(param1)) {
           return false;
         }
-        if (IndexedSpriteState.a((byte) -21, param1)) {
+        if (IndexedSpriteState.isAsciiLetterOrDigit((byte) -21, param1)) {
           return true;
         }
         if (param1 == 45) {

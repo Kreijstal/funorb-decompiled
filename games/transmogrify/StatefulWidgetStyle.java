@@ -41,7 +41,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
             stackIn_3_0 = (UiWidget) (param4);
           }
           var10 = (InteractiveWidget) (stackIn_3_0);
-          c.a(param4.field_p + (param0 + param4.field_l), param4.field_p + param0, (byte) -50, param4.field_n + (param1 + param4.field_h), param4.field_n + param1);
+          c.pushAndIntersectRasterClip(param4.field_p + (param0 + param4.field_l), param4.field_p + param0, (byte) -50, param4.field_n + (param1 + param4.field_h), param4.field_n + param1);
           if (var10 != null) {
             param2 = param2 & var10.field_t;
           }

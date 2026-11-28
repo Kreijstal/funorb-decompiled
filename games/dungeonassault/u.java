@@ -117,7 +117,7 @@ final class u extends gd {
           var14 = var14 + (la.field_b.field_H + 2);
           if (var8 == 0) {
             if (var9 == 0) {
-              la.field_b.drawString(StandardContentDialog.a(new String[]{Integer.toString(var5 / 10)}, n.field_a, 30496), 52, var14, 12632256, -1);
+              la.field_b.drawString(StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var5 / 10)}, n.field_a, 30496), 52, var14, 12632256, -1);
             } else {
               la.field_b.drawString(MatchingFieldValidator.field_q, 52, var14, 16711680, -1);
             }

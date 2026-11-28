@@ -50,7 +50,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           Throwable decompiledCaughtException = null;
           try {
             if (PlatformTaskDispatcher.field_t.startsWith("win") &&
-              sj.a(97, param2)) {
+              sj.openHttpUrlOnWindows(97, param2)) {
               return;
             }
             try {

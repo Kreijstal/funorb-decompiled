@@ -37,7 +37,7 @@ final class ba {
         }
     }
 
-    final void a(int param0, java.applet.Applet param1) {
+    final void rememberLoginMethod(int param0, java.applet.Applet param1) {
         try {
           if (param0 != 64) {
             rj var4 = (rj) null;

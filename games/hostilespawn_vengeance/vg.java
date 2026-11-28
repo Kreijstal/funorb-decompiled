@@ -48,7 +48,7 @@ final class vg {
         field_f = null;
         if (param0 != 2) {
           String var2 = (String) null;
-          vg.a((String[]) null, 105, (String) null);
+          vg.substituteIndexedPlaceholders((String[]) null, 105, (String) null);
         }
         field_b = null;
         field_g = null;
@@ -58,7 +58,7 @@ final class vg {
         field_d = null;
     }
 
-    final static String a(String[] args, int param1, String param2) {
+    final static String substituteIndexedPlaceholders(String[] args, int param1, String param2) {
         StringBuilder discarded$2 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
@@ -97,7 +97,7 @@ final class vg {
             if (0 <= var6_int) {
               stackIn_8_0 = var6_int + 2;
               for (var5 = stackIn_8_0; var5 < var3_int; var5++) {
-                if (qh.a(param2.charAt(var5), -49)) {
+                if (qh.isAsciiDigit(param2.charAt(var5), -49)) {
                   continue;
                 }
                 break;
@@ -130,7 +130,7 @@ final class vg {
               return stackIn_29_0;
             }
             for (var5Lifetime1 = var8Lifetime1 + 2; var5Lifetime1 < var3_int; var5Lifetime1++) {
-              if (qh.a(param2.charAt(var5Lifetime1), -49)) {
+              if (qh.isAsciiDigit(param2.charAt(var5Lifetime1), -49)) {
                 continue;
               }
               break;

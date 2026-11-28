@@ -41,9 +41,9 @@ class UiWidget extends IntrusiveNode {
         if (param1 <= 118) {
           field_s = (String[]) null;
         }
-        int var3 = CursorNodeHashTable.a(21872, param0);
+        int var3 = CursorNodeHashTable.sampleFixedPointSine(21872, param0);
         int var4 = si.a(param0, -127);
-        int var5 = CursorNodeHashTable.a(21872, param2);
+        int var5 = CursorNodeHashTable.sampleFixedPointSine(21872, param2);
         int var6 = si.a(param2, -128);
         int var7 = (int)((long)var3 * (long)var5 >> 16);
         int var8 = (int)((long)var3 * (long)var6 >> 16);
@@ -288,7 +288,7 @@ class UiWidget extends IntrusiveNode {
             pn.field_a.drawParagraph(wm.field_fb, 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(a.field_a, 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(ShockwaveBlast.field_H, 132, 188, 412, 60, 4243584, -1, 3, 1, 20);
-            pn.field_a.drawParagraph(b.a(new String[]{ic.field_d}, uh.field_d, 1177), 152, 253, 412, 60, 4243584, -1, 3, 1, 20);
+            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{ic.field_d}, uh.field_d, 1177), 152, 253, 412, 60, 4243584, -1, 3, 1, 20);
           }
           incrementValue$17 = param0;
           param0--;
@@ -298,10 +298,10 @@ class UiWidget extends IntrusiveNode {
             kc.a(false, 129, 11, 76);
             kc.a(false, 194, 6, 96);
             kc.a(false, 259, 13, 76);
-            pn.field_a.drawParagraph(b.a(new String[]{ek.field_k}, rf.field_b, 1177), 152, 58, 412, 60, 4243584, -1, 3, 1, 20);
-            pn.field_a.drawParagraph(b.a(new String[]{DropTargetWidgetContainer.field_L}, MovingTunnelEntity.field_J, 1177), 132, 123, 412, 60, 4243584, -1, 3, 1, 20);
+            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{ek.field_k}, rf.field_b, 1177), 152, 58, 412, 60, 4243584, -1, 3, 1, 20);
+            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{DropTargetWidgetContainer.field_L}, MovingTunnelEntity.field_J, 1177), 132, 123, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(nd.field_u, 152, 188, 412, 60, 4243584, -1, 3, 1, 20);
-            pn.field_a.drawParagraph(b.a(new String[]{cf.field_db}, kn.field_a, 1177), 132, 253, 412, 60, 4243584, -1, 3, 1, 20);
+            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{cf.field_db}, kn.field_a, 1177), 132, 253, 412, 60, 4243584, -1, 3, 1, 20);
           }
           if (param1 > -120) {
             return;
@@ -314,8 +314,8 @@ class UiWidget extends IntrusiveNode {
             kc.a(false, 129, 5, 96);
             kc.a(false, 194, 17, 76);
             lb.a(259, 100, 128, 96, 0.2, ri.field_c);
-            pn.field_a.drawParagraph(b.a(new String[]{HighscoresRequest.field_x}, mm.field_fb, 1177), 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
-            pn.field_a.drawParagraph(b.a(new String[]{kc.field_r}, pk.field_f, 1177), 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
+            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{HighscoresRequest.field_x}, mm.field_fb, 1177), 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
+            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{kc.field_r}, pk.field_f, 1177), 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(rd.field_Ib, 132, 188, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(di.field_b, 152, 253, 412, 60, 4243584, -1, 3, 1, 20);
           }
@@ -327,7 +327,7 @@ class UiWidget extends IntrusiveNode {
             kc.a(false, 129, 8, 76);
             kc.a(false, 194, 16, 96);
             lb.a(259, 42, 128, 76, 0.2, DiskArchiveRequest.field_A);
-            pn.field_a.drawParagraph(b.a(new String[]{r.field_b}, qm.field_A, 1177), 152, 58, 412, 60, 4243584, -1, 3, 1, 20);
+            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{r.field_b}, qm.field_A, 1177), 152, 58, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(SocketArchiveNetworkClient.field_q, 132, 123, 412, 40, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(DisplayNameSelectionPanel.field_S, 152, 168, 412, 80, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(GameAppletShell.field_g, 132, 253, 412, 60, 4243584, -1, 3, 1, 20);
@@ -340,7 +340,7 @@ class UiWidget extends IntrusiveNode {
             kc.a(false, 129, 9, 96);
             kc.a(false, 194, 15, 76);
             kc.a(false, 259, 7, 96);
-            pn.field_a.drawParagraph(b.a(new String[]{AwtRasterBuffer.field_g}, on.field_b, 1177), 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
+            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{AwtRasterBuffer.field_g}, on.field_b, 1177), 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(di.field_e, 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(field_D, 132, 188, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(vj.field_b, 152, 253, 412, 60, 4243584, -1, 3, 1, 20);

@@ -149,7 +149,7 @@ final class ada extends k {
         boolean stackIn_22_2 = false;
         IncomingAnimation.f(199);
         if (wk.field_a >= 0) {
-          dea.field_m.field_Z = lga.a(true, new String[]{Integer.toString(wk.field_a)}, RageSpecial.field_q);
+          dea.field_m.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(wk.field_a)}, RageSpecial.field_q);
         } else {
           dea.field_m.field_Z = null;
         }

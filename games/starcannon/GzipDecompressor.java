@@ -76,7 +76,7 @@ final class GzipDecompressor {
           var5Lifetime1 = fb.field_l[11] >> 8;
           var6Lifetime1 = qb.field_h << 4;
           var7Lifetime1 = 0;
-          var8Lifetime1 = TextFieldValidator.a(var6Lifetime1, (byte) -112) >> 8;
+          var8Lifetime1 = TextFieldValidator.sampleFixedPointSine(var6Lifetime1, (byte) -112) >> 8;
           var9Lifetime1 = ResourceArchive.cosineFixed16(var6Lifetime1, param0 ^ -1196777089) >> 8;
           if (pe.field_d != -1 &&
             la.field_c != -1) {

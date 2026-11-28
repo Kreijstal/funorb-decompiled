@@ -4,7 +4,7 @@
 final class cd {
     private String field_a;
 
-    final void a(boolean param0, java.applet.Applet param1) {
+    final void rememberLoginMethod(boolean param0, java.applet.Applet param1) {
         try {
           if (param0) {
             this.field_a = (String) null;

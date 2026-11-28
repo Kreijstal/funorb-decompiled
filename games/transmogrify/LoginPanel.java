@@ -28,14 +28,14 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         try {
           if (param0 != this.field_A) {
             if (param0 == this.field_J) {
-              hg.c(0);
+              LoginFieldValue.showAccountRegistrationForm(0);
             } else {
               if (this.field_w == param0) {
                 if (!this.field_K) {
                   if (this.field_E) {
                     MusicPatchNode.a((byte) -128);
                   } else {
-                    qa.b(param1 - 13);
+                    ActionButtonRenderer.b(param1 - 13);
                   }
                 } else {
                   AppletSessionCookieWriter.queueBrowserPacketAction((byte) 81);
@@ -98,7 +98,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (PasswordValidator.g(-43) ||
           !(this.field_L.field_k.length() <= 0) &&
           !(this.field_G.field_k.length() <= 0)) {
-          hd.a(this.field_G.field_k, this.field_L.field_k, -4776);
+          hd.showLoginPrompt(this.field_G.field_k, this.field_L.field_k, -4776);
         }
         if (param0 != -123) {
           field_D = (BitPacketBuffer) null;
@@ -134,7 +134,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         StringBuilder stackIn_62_1 = null;
         String stackIn_63_2 = null;
         RuntimeException decompiledCaughtException = null;
-        qa var6 = null;
+        ActionButtonRenderer var6 = null;
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
@@ -179,7 +179,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           this.field_L.field_q = (WidgetRenderer) ((Object) new BorderedTextFieldPainter(10000536));
           this.field_G.field_q = (WidgetRenderer) ((Object) new PasswordFieldPainter(10000536));
-          var6 = new qa();
+          var6 = new ActionButtonRenderer();
           this.field_A.field_q = (WidgetRenderer) ((Object) var6);
           if (null != this.field_w) {
             this.field_w.field_q = (WidgetRenderer) ((Object) var6);
@@ -193,10 +193,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           if (!this.field_K) {
             if (!this.field_E) {
-              this.field_w.field_q = (WidgetRenderer) ((Object) new ek());
+              this.field_w.field_q = (WidgetRenderer) ((Object) new TextLinkRenderer());
             } else {
-              this.field_w.field_j = pa.field_a;
-              this.field_w.field_q = (WidgetRenderer) ((Object) new ek());
+              this.field_w.field_j = DialRenderer.field_a;
+              this.field_w.field_q = (WidgetRenderer) ((Object) new TextLinkRenderer());
             }
           } else {
             this.field_w.field_j = je.field_a;
@@ -207,7 +207,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_n = this.field_n + (var7.textHeight(this.field_B, this.field_l - 40, var7.field_y) + 5);
           }
           var8 = SoftwareMesh.field_q;
-          var9 = ga.a(125, AppletHostLookup.getActiveApplet(81));
+          var9 = ga.readRememberedLoginMethod(125, AppletHostLookup.getActiveApplet(81));
           if (aa.field_d == var9) {
             var8 = SecondaryNodeDeque.field_c;
           } else {

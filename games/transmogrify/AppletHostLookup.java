@@ -12,7 +12,7 @@ final class AppletHostLookup {
         if (param0 <= 63) {
           return (java.applet.Applet) null;
         }
-        return (java.applet.Applet) ((Object) wi.field_f);
+        return (java.applet.Applet) ((Object) CheckboxRenderer.field_f);
     }
 
     public static void clearStaticReferences(int param0) {

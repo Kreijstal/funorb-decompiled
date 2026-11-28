@@ -68,7 +68,7 @@ final class op extends wk implements TextureProvider {
         int var9Lifetime1;
         var10 = Torquing.field_u;
         try {
-          var7_int = ed.a((byte) 72, param4);
+          var7_int = ed.alignLengthToEightBytes((byte) 72, param4);
           if (mo.field_y == null) {
             mo.field_y = new java.security.SecureRandom();
           }

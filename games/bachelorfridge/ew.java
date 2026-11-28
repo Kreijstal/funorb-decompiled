@@ -17,7 +17,7 @@ final class ew extends SpecialEvent {
         }
     }
 
-    final static java.net.URL a(java.net.URL param0, int param1, int param2, String param3, String param4) {
+    final static java.net.URL rewriteAppletUrlContext(java.net.URL param0, int param1, int param2, String param3, String param4) {
         try {
           StringBuilder discarded$0 = null;
           StringBuilder discarded$1 = null;

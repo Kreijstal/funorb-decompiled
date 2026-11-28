@@ -105,7 +105,7 @@ class sf extends ie {
         }
     }
 
-    final static StringBuilder a(int param0, StringBuilder param1, char param2, byte param3) {
+    final static StringBuilder resizeBuilderWithPadding(int param0, StringBuilder param1, char param2, byte param3) {
         int var6 = 0;
         int var4_int = 0;
         RuntimeException var4 = null;
@@ -281,7 +281,7 @@ class sf extends ie {
     public static void b(byte param0) {
         if (param0 != 7) {
           StringBuilder var2 = (StringBuilder) null;
-          sf.a(-50, (StringBuilder) null, '}', (byte) -73);
+          sf.resizeBuilderWithPadding(-50, (StringBuilder) null, '}', (byte) -73);
         }
         field_q = null;
         field_K = null;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ij implements WidgetRenderer {
+final class SliderRenderer implements WidgetRenderer {
     private int field_e;
     private int field_b;
     private int field_c;
@@ -26,15 +26,15 @@ final class ij implements WidgetRenderer {
         int var9 = 0;
         int var11 = 0;
         int var12 = 0;
-        fk var13 = null;
+        SliderWidget var13 = null;
         var12 = Transmogrify.field_A ? 1 : 0;
         try {
-          if (!(param4 instanceof fk)) {
+          if (!(param4 instanceof SliderWidget)) {
             stackIn_4_0 = null;
           } else {
             stackIn_4_0 = (UiWidget) (param4);
           }
-          var13 = (fk) (stackIn_4_0);
+          var13 = (SliderWidget) (stackIn_4_0);
           SoftwareRasterizer.fillRectangle(param4.field_p + param0, param1 + param4.field_n, param4.field_l, param4.field_h, this.field_c);
           if (var13 != null) {
           }
@@ -42,8 +42,8 @@ final class ij implements WidgetRenderer {
           var8 = var13.field_B + param4.field_p + param0;
           var9 = var13.field_G + (param4.field_n + param1);
           SoftwareRasterizer.drawLine(var8, var9, var7 + var8, var9, this.field_j);
-          for (var10 = -1 + var13.h(-1); 0 <= var10; var10--) {
-            SoftwareRasterizer.fillCircle(var7 * var13.b((byte) 117, var10) / var13.i(-24733) + var8, var9, this.field_e, this.field_f);
+          for (var10 = -1 + var13.getMarkerCount(-1); 0 <= var10; var10--) {
+            SoftwareRasterizer.fillCircle(var7 * var13.getMarkerValue((byte) 117, var10) / var13.getMaximumValue(-24733) + var8, var9, this.field_e, this.field_f);
           }
           var11 = -49 % ((51 - param3) / 47);
           if (this.field_i != null) {
@@ -64,7 +64,7 @@ final class ij implements WidgetRenderer {
         }
     }
 
-    final static String a(String param0, String[] param1, byte param2) {
+    final static String substituteIndexedPlaceholders(String param0, String[] param1, byte param2) {
         StringBuilder discarded$2 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
@@ -105,7 +105,7 @@ final class ij implements WidgetRenderer {
                 break;
               }
               var7_ref_String = param0.substring(var6_int + 2, var5);
-              if (!IntrusiveDeque.a((CharSequence) ((Object) var7_ref_String), 38)) {
+              if (!IntrusiveDeque.canParseDecimalInt((CharSequence) ((Object) var7_ref_String), 38)) {
                 continue;
               }
               if (var3_int <= var5) {
@@ -142,7 +142,7 @@ final class ij implements WidgetRenderer {
               break;
             }
             var9 = param0.substring(2 + var8Lifetime1, var5Lifetime1);
-            if (!IntrusiveDeque.a((CharSequence) ((Object) var9), 49)) {
+            if (!IntrusiveDeque.canParseDecimalInt((CharSequence) ((Object) var9), 49)) {
               continue;
             }
             if (var5Lifetime1 >= var3_int) {
@@ -177,7 +177,7 @@ final class ij implements WidgetRenderer {
         }
     }
 
-    ij(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    SliderRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         try {
           this.field_c = param4;
           this.field_i = param0;

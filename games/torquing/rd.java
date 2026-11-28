@@ -90,7 +90,7 @@ final class rd extends am {
         }
     }
 
-    final static void b(int param0) {
+    final static void recordMaximumHeapMegabytes(int param0) {
         try {
           int decompiledRegionSelector0 = 0;
           Throwable decompiledCaughtException = null;

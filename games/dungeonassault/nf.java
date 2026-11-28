@@ -267,7 +267,7 @@ final class nf extends DualLinkNode {
             }
             if (var3_int != 0) {
               if (AgeValidator.field_s) {
-                param2 = StandardContentDialog.a(new String[]{param2}, DraggableWidgetContainer.field_G, 30496);
+                param2 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{param2}, DraggableWidgetContainer.field_G, 30496);
               }
               if (jd.field_l) {
                 param2 = MusicPatch.field_t;
@@ -311,7 +311,7 @@ final class nf extends DualLinkNode {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = 116 / ((param1 + 62) / 53);
-          stackIn_1_0 = ef.a(0, 39, param0, param0.length);
+          stackIn_1_0 = ef.joinTextRange(0, 39, param0, param0.length);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -469,12 +469,12 @@ final class mk {
                 var31 = var31 + SoundCache.field_g * var39Lifetime1;
               }
               if (var12.field_dc) {
-                var12.field_mc.field_db = MatchingFieldValidator.a(FullscreenFocusCanvas.field_j, new String[]{var32}, (byte) -53);
+                var12.field_mc.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(FullscreenFocusCanvas.field_j, new String[]{var32}, (byte) -53);
                 var12.field_mc.a(BirthDateValidator.field_g, -(2 * BirthDateValidator.field_g) + var12.field_M, -2147483648, SoundCache.field_g, var31);
                 var31 = var31 + SoundCache.field_g;
               }
               if (var12.field_Tb) {
-                var12.field_Lb.field_db = MatchingFieldValidator.a(w.field_Hb, new String[]{var32}, (byte) -105);
+                var12.field_Lb.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(w.field_Hb, new String[]{var32}, (byte) -105);
                 var12.field_Lb.a(BirthDateValidator.field_g, -(2 * BirthDateValidator.field_g) + var12.field_M, -2147483648, SoundCache.field_g, var31);
                 var31 = var31 + SoundCache.field_g;
               }

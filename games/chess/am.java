@@ -15,7 +15,7 @@ final class am {
           if (Character.isISOControl(param1)) {
             return false;
           }
-          if (la.a(0, param1)) {
+          if (la.isAsciiLetterOrDigit(0, param1)) {
             return true;
           }
           if (param1 != 45 &&
@@ -33,7 +33,7 @@ final class am {
         }
     }
 
-    final static String a(PacketBuffer param0, int param1, byte param2) {
+    final static String readHuffmanCompressedText(PacketBuffer param0, int param1, byte param2) {
         int var3_int = 0;
         Exception var3 = null;
         RuntimeException var3_ref = null;

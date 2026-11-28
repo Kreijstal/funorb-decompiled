@@ -115,9 +115,9 @@ final class CreaturePoseEffect extends EventEffect {
             var7.field_sb = 0;
             if (!ZombiesEvent.d(-119)) {
               var9_ref_String = SnowAnimation.field_w.field_Jb;
-              GzipDecompressor.field_a.field_Z = lga.a(true, new String[]{var9_ref_String}, HomingMissileSpecial.field_r).toUpperCase();
+              GzipDecompressor.field_a.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{var9_ref_String}, HomingMissileSpecial.field_r).toUpperCase();
               cw.field_yb.a(40, 31407, ho.field_g.field_sb, 0, -40 + ho.field_g.field_p);
-              cw.field_yb.field_Z = lga.a(true, new String[]{var9_ref_String}, ne.field_n);
+              cw.field_yb.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{var9_ref_String}, ne.field_n);
               var8 = cw.field_yb;
               decompiledFrameRemainder1 = (var19 != 0);
             }
@@ -139,7 +139,7 @@ final class CreaturePoseEffect extends EventEffect {
               PlayerContextMenu.field_i.field_eb = vo.field_b.field_eb;
               if (DialogMessagePane.field_J > 0) {
                 if (DialogMessagePane.field_J != 1) {
-                  var10_ref_String = lga.a(true, new String[]{Integer.toString(DialogMessagePane.field_J)}, CreatureProfileDialog.field_y);
+                  var10_ref_String = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(DialogMessagePane.field_J)}, CreatureProfileDialog.field_y);
                   if (var19 != 0) {
                     var10_ref_String = mu.field_m;
                   }
@@ -294,7 +294,7 @@ final class CreaturePoseEffect extends EventEffect {
                       decompiledSharedTail2 = (var19 != 0);
                     }
                     if (decompiledSharedTail2) {
-                      var14_ref_String = lga.a(true, new String[]{(String) (var11_ref)}, ec.field_b);
+                      var14_ref_String = lga.substituteIndexedPlaceholders(true, new String[]{(String) (var11_ref)}, ec.field_b);
                     }
                   } else {
                     var13_ref_String = LinkTextWidget.field_H;
@@ -304,7 +304,7 @@ final class CreaturePoseEffect extends EventEffect {
                       decompiledSharedTail1 = (var19 != 0);
                     }
                     if (decompiledSharedTail1) {
-                      var14_ref_String = lga.a(true, new String[]{(String) (var11_ref)}, qk.field_p);
+                      var14_ref_String = lga.substituteIndexedPlaceholders(true, new String[]{(String) (var11_ref)}, qk.field_p);
                     }
                   }
                   MusicPatchPcmStream.field_m = "<col=A00000>" + var13_ref_String + "<br>" + var14_ref_String;
@@ -426,7 +426,7 @@ final class CreaturePoseEffect extends EventEffect {
                       decompiledSharedTail0 = (var19 != 0);
                     }
                     if (decompiledSharedTail0) {
-                      MusicPatchPcmStream.field_m = lga.a(true, new String[]{WidgetWrapper.field_B}, n.field_c);
+                      MusicPatchPcmStream.field_m = lga.substituteIndexedPlaceholders(true, new String[]{WidgetWrapper.field_B}, n.field_c);
                     }
                   }
                 }
@@ -438,9 +438,9 @@ final class CreaturePoseEffect extends EventEffect {
               if (var9 < 1) {
                 var9 = 1;
               }
-              var8.field_Z = lga.a(true, new String[]{Integer.toString(var9)}, CreaturePoseAnimation.field_p);
+              var8.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(var9)}, CreaturePoseAnimation.field_p);
             }
-            StampedeSpecial.field_t.field_Z = lga.a(true, new String[]{Integer.toString(SnowAnimation.field_w.field_Rb), Integer.toString(SnowAnimation.field_w.field_Pb)}, gfa.field_b);
+            StampedeSpecial.field_t.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(SnowAnimation.field_w.field_Rb), Integer.toString(SnowAnimation.field_w.field_Pb)}, gfa.field_b);
           }
           stackIn_167_0 = DisableMoveSlotEffect.field_i;
           stackIn_167_1 = 19842;

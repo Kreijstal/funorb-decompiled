@@ -67,7 +67,7 @@ final class tb implements uj {
           }
         }
         if (!param0) {
-          bf.field_c = dl.a(var8, 80, -27898);
+          bf.field_c = dl.readHuffmanCompressedText(var8, 80, -27898);
           IntrusiveNode.field_l = null;
           return new id(param0);
         }

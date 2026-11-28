@@ -276,7 +276,7 @@ final class ha extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static StringBuilder a(char param0, int param1, byte param2, StringBuilder param3) {
+    final static StringBuilder resizeBuilderWithPadding(char param0, int param1, byte param2, StringBuilder param3) {
         int var5 = 0;
         int var4_int = 0;
         RuntimeException var4 = null;

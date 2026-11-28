@@ -130,7 +130,7 @@ final class en {
           }
           var8 = or.a(90, param2);
           if (var8 == null) {
-            stackIn_11_0 = Vertigo2.a(new String[]{param2}, jp.field_R, -114);
+            stackIn_11_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, jp.field_R, -114);
             return stackIn_11_0;
           }
           var8.unlink(2);

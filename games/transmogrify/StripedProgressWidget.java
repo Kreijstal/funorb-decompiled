@@ -160,7 +160,7 @@ final class StripedProgressWidget extends UiWidget {
         var8 = Transmogrify.field_A ? 1 : 0;
         try {
           var5_int = this.field_l + param3;
-          c.a(var5_int - this.field_y.field_n, this.field_y.field_n + param3, (byte) -50, this.field_h + param2, param2);
+          c.pushAndIntersectRasterClip(var5_int - this.field_y.field_n, this.field_y.field_n + param3, (byte) -50, this.field_h + param2, param2);
           var6 = -this.field_G + param3;
           if (param0 != -57) {
             discarded$0 = this.createCapMask(-123);
@@ -217,7 +217,7 @@ final class StripedProgressWidget extends UiWidget {
         int var7 = this.field_n + param1;
         this.drawStripeTexture((byte) -57, this.field_D[0], var7, var6);
         if (65536 > this.field_J) {
-          c.a(this.field_l + var6, (this.field_l * this.field_J >> 16) + var6, (byte) -50, this.field_h + var7, var7);
+          c.pushAndIntersectRasterClip(this.field_l + var6, (this.field_l * this.field_J >> 16) + var6, (byte) -50, this.field_h + var7, var7);
           this.drawStripeTexture((byte) -57, this.field_D[1], var7, var6);
           SingleChildWidgetContainer.c(true);
         }

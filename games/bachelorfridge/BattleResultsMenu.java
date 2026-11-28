@@ -217,7 +217,7 @@ final class BattleResultsMenu extends GameMenuScreen {
           var2 = BasicMoveDefinition.field_m;
         } else {
           if (null != NameSuggestionsPanel.field_G) {
-            var2 = lga.a(true, new String[]{NameSuggestionsPanel.field_G}, jea.field_d);
+            var2 = lga.substituteIndexedPlaceholders(true, new String[]{NameSuggestionsPanel.field_G}, jea.field_d);
           } else {
             var2 = kw.field_n;
           }

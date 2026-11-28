@@ -132,7 +132,7 @@ final class gja extends tia {
           Throwable decompiledCaughtException = null;
           try {
             if (PlatformTaskDispatcher.field_i.startsWith("win") &&
-              qd.a(param2, -126)) {
+              qd.openHttpUrlOnWindows(param2, -126)) {
               return;
             }
             try {

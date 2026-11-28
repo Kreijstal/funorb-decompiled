@@ -91,7 +91,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         sh dupTemp$1 = new sh(10000536);
         this.field_G.field_o = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_L.field_o = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = fb.a(AccountNameAvailabilityValidator.field_l, -111, new String[]{this.getLinkOpenMarkup((byte) -73), this.getLinkCloseMarkup(0)});
+        String var2 = fb.substituteIndexedPlaceholders(AccountNameAvailabilityValidator.field_l, -111, new String[]{this.getLinkOpenMarkup((byte) -73), this.getLinkCloseMarkup(0)});
         int var3 = 20;
         var3 = var3 + this.addLabeledField(170, ff.field_q, false, var3, this.field_z);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage((byte) 33, var3, ProgressMessageDialog.field_mb, "", 20, 170, this.field_E) + 5);

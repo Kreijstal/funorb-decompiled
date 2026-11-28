@@ -169,7 +169,7 @@ final class ChessMatchSession {
             stackIn_7_4 = lg.field_e;
           }
           stackIn_6_2[stackIn_6_3] = stackIn_7_4;
-          var11 = MatchingFieldValidator.a(stackIn_6_0, stackIn_6_1, (byte) -92);
+          var11 = MatchingFieldValidator.substituteIndexedPlaceholders(stackIn_6_0, stackIn_6_1, (byte) -92);
           stackIn_9_0 = v.field_j;
           stackIn_9_1 = var11;
           stackIn_9_2 = 370;
@@ -448,7 +448,7 @@ final class ChessMatchSession {
             if (0 <= this.field_B.field_l) {
               var19_ref_c = v.field_k;
               var20_ref_String = this.field_B.field_i[this.field_B.field_l];
-              var30 = MatchingFieldValidator.a(rc.field_f, new String[]{var20_ref_String}, (byte) -43);
+              var30 = MatchingFieldValidator.substituteIndexedPlaceholders(rc.field_f, new String[]{var20_ref_String}, (byte) -43);
               var18 = var30;
               var18 = var30;
               SoftwareRasterizer.fillRoundedRectangleAlpha(548, -jj.field_b.field_C + 150, 89, var16Lifetime2, 9, var13, 128);
@@ -723,7 +723,7 @@ final class ChessMatchSession {
                 IntHashTable.field_b.field_q = be.field_c;
               }
             } else {
-              IntHashTable.field_b.field_q = MatchingFieldValidator.a(SectorCacheStore.field_d, new String[]{Integer.toString(DisplayNameSelectionPanel.field_O)}, (byte) -67);
+              IntHashTable.field_b.field_q = MatchingFieldValidator.substituteIndexedPlaceholders(SectorCacheStore.field_d, new String[]{Integer.toString(DisplayNameSelectionPanel.field_O)}, (byte) -67);
             }
           }
           IntHashTable.field_b.field_q = IntHashTable.field_b.field_q.toUpperCase();
@@ -881,13 +881,13 @@ final class ChessMatchSession {
               if ((1 << var8 & this.field_A) == 0) {
                 if (0 != (1 << var8 & this.field_B.field_c)) {
                   if (!this.field_m) {
-                    var9 = MatchingFieldValidator.a(dn.field_d, new String[]{var20}, (byte) -93);
+                    var9 = MatchingFieldValidator.substituteIndexedPlaceholders(dn.field_d, new String[]{var20}, (byte) -93);
                   } else {
-                    var9 = MatchingFieldValidator.a(sl.field_f, new String[]{var20}, (byte) -55);
+                    var9 = MatchingFieldValidator.substituteIndexedPlaceholders(sl.field_f, new String[]{var20}, (byte) -55);
                   }
                 } else {
                   if ((this.field_B.field_e & 1 << var8) != 0) {
-                    var9 = MatchingFieldValidator.a(ig.field_a, new String[]{var20}, (byte) -71);
+                    var9 = MatchingFieldValidator.substituteIndexedPlaceholders(ig.field_a, new String[]{var20}, (byte) -71);
                   } else {
                     if (this.field_B.field_d) {
                       break regionExit1;
@@ -895,14 +895,14 @@ final class ChessMatchSession {
                     if ((1 << var8 & this.field_B.field_m) == 0) {
                       break regionExit1;
                     }
-                    var9 = MatchingFieldValidator.a(bo.field_a, new String[]{var9}, (byte) -68);
+                    var9 = MatchingFieldValidator.substituteIndexedPlaceholders(bo.field_a, new String[]{var9}, (byte) -68);
                   }
                 }
               } else {
                 if ((1 << var8 & this.field_B.field_e) == 0) {
-                  var9 = MatchingFieldValidator.a(ej.field_a, new String[]{var20}, (byte) -97);
+                  var9 = MatchingFieldValidator.substituteIndexedPlaceholders(ej.field_a, new String[]{var20}, (byte) -97);
                 } else {
-                  var9 = MatchingFieldValidator.a(BoundedRandomAccessFile.field_d, new String[]{var20}, (byte) -118);
+                  var9 = MatchingFieldValidator.substituteIndexedPlaceholders(BoundedRandomAccessFile.field_d, new String[]{var20}, (byte) -118);
                 }
               }
             }

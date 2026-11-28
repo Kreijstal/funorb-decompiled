@@ -107,7 +107,7 @@ final class rg {
           var5Lifetime1 = ae.field_M[11] >> 8;
           var6Lifetime1 = mc.field_k << 4;
           var7Lifetime1 = 0;
-          var8Lifetime1 = m.a(var6Lifetime1, (byte) 30) >> 8;
+          var8Lifetime1 = m.sampleFixedPointSine(var6Lifetime1, (byte) 30) >> 8;
           var9Lifetime1 = DequeWidgetContainer.a(-95, var6Lifetime1) >> 8;
           if (-1 != bk.field_b &&
             ResourceArchive.field_e != -1) {

@@ -8,7 +8,7 @@ final class k {
     static long field_d;
     static BufferedSocket field_b;
 
-    final static void a(int param0) {
+    final static void recordMaximumHeapMegabytes(int param0) {
         try {
           Throwable decompiledCaughtException = null;
           java.lang.reflect.Method var1 = null;

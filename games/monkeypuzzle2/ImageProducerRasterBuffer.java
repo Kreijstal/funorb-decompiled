@@ -44,7 +44,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           if (Character.isISOControl(param1)) {
             return false;
           }
-          if (AgeValidator.a(false, param1)) {
+          if (AgeValidator.isAsciiLetterOrDigit(false, param1)) {
             return true;
           }
           var6 = NetworkGameClient.field_s;

@@ -185,7 +185,7 @@ final class bk {
         }
     }
 
-    final static int a(byte param0, int param1) {
+    final static int sampleFixedPointSine(byte param0, int param1) {
         if (param0 != 92) {
           bk.c(62);
         }

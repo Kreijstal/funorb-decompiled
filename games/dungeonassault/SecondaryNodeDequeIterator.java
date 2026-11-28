@@ -106,7 +106,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           var5Lifetime1 = AlphaWidgetContainer.field_F[11] >> 8;
           var6Lifetime1 = MouseWheelInput.field_d << 4;
           var7Lifetime1 = 0;
-          var8Lifetime1 = oj.a(var6Lifetime1, (byte) 51) >> 8;
+          var8Lifetime1 = oj.sampleFixedPointSine(var6Lifetime1, (byte) 51) >> 8;
           var9Lifetime1 = jg.a(8191, var6Lifetime1) >> 8;
           if (param0 != 439027688) {
             var20 = (String) null;

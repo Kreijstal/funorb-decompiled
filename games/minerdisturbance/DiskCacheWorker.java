@@ -141,7 +141,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static int a(int param0, byte param1) {
+    final static int sampleFixedPointSine(int param0, byte param1) {
         int var2 = 40 / ((-81 - param1) / 45);
         param0 = param0 & 8191;
         if (param0 >= 4096) {

@@ -210,7 +210,7 @@ final class SoundCache {
           Throwable decompiledCaughtException = null;
           try {
             if (PlatformTaskDispatcher.field_a.startsWith("win") &&
-              ol.a(param3, true)) {
+              ol.openHttpUrlOnWindows(param3, true)) {
               return;
             }
             if (param2 >= -56) {

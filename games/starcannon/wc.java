@@ -19,13 +19,13 @@ final class wc {
 
     final static int d(int param0) {
         if (param0 != 20) {
-          wc.a(-3, 'E');
+          wc.isAsciiDigit(-3, 'E');
           return DiskCacheWorker.field_b;
         }
         return DiskCacheWorker.field_b;
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAsciiDigit(int param0, char param1) {
         if (param0 != 48) {
           field_a = -6;
           if (48 > param1) {
@@ -64,7 +64,7 @@ final class wc {
           Throwable decompiledCaughtException = null;
           try {
             if (param0 != 5220) {
-              wc.a(14, '￉');
+              wc.isAsciiDigit(14, '￉');
             }
             stackIn_3_0 = (MouseWheelSource) (Class.forName("MouseWheelInput").newInstance());
             return stackIn_3_0;

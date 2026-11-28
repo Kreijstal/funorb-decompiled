@@ -7,7 +7,7 @@ final class rb {
     static int field_a;
     static SecondaryLinkHashTable field_b;
 
-    final static void a(byte param0) {
+    final static void saveClientSeedFromPacket(byte param0) {
         try {
           if (param0 != -114) {
             field_a = 53;
@@ -27,7 +27,7 @@ final class rb {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void resendLeaderboardQueries(int param0, byte param1) {
         int var3 = 0;
         LoadingCanvasPresenter var4 = null;
         RuntimeException decompiledCaughtException = null;
@@ -40,7 +40,7 @@ final class rb {
             var4 = (LoadingCanvasPresenter) (NanoFrameTimer.field_o.nextForward(true));
           }
           if (param1 >= -77) {
-            rb.a(-91, -27);
+            rb.flushGamePacketBuffer(-91, -27);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -190,7 +190,7 @@ final class rb {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void flushGamePacketBuffer(int param0, int param1) {
         try {
           Throwable decompiledCaughtException = null;
           IOException var2 = null;
@@ -210,7 +210,7 @@ final class rb {
             }
             if (decompiledFrameRemainder0) {
               if (param1 != -377) {
-                rb.a(81, (byte) 3);
+                rb.resendLeaderboardQueries(81, (byte) 3);
               }
               if (LoginPanel.field_D.position > 0) {
                 try {
@@ -234,7 +234,7 @@ final class rb {
         }
     }
 
-    final static String a(byte param0, CharSequence param1, boolean param2) {
+    final static String getPlayerNameValidationError(byte param0, CharSequence param1, boolean param2) {
         int var6 = 0;
         String stackIn_3_0 = null;
         String stackIn_10_0 = null;
@@ -267,12 +267,12 @@ final class rb {
             var4 = BitPacketBuffer.normalizePlayerName((byte) -125, param1);
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!uf.a(var4.charAt(0), (byte) -96) &&
-                !uf.a(var4.charAt(-1 + var4.length()), (byte) -128)) {
+              if (!uf.isPlayerNameSeparator(var4.charAt(0), (byte) -96) &&
+                !uf.isPlayerNameSeparator(var4.charAt(-1 + var4.length()), (byte) -128)) {
                 var5 = 0;
                 for (var6 = 0; param1.length() > var6; var6++) {
                   var7 = param1.charAt(var6);
-                  if (uf.a((char) var7, (byte) -98)) {
+                  if (uf.isPlayerNameSeparator((char) var7, (byte) -98)) {
                     var5++;
                   } else {
                     var5 = 0;

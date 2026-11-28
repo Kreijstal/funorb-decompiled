@@ -196,7 +196,7 @@ final class NodeHashTableIterator implements Iterator {
             integerLocal15 = stringArgument2.indexOf("<%", integerLocal14);
             if (integerLocal15 >= 0) {
               for (integerLocal14 = 2 + integerLocal15; integerLocal14 < integerLocal11; integerLocal14++) {
-                if (MixedSupport042.computeBoolean0534(stringArgument2.charAt(integerLocal14), (byte) 23)) {
+                if (MixedSupport042.isAsciiDigit(stringArgument2.charAt(integerLocal14), (byte) 23)) {
                   continue;
                 }
                 break;
@@ -232,7 +232,7 @@ final class NodeHashTableIterator implements Iterator {
               return stackStringLocal4;
             }
             for (integerLocal23 = integerLocal24 + 2; integerLocal11 > integerLocal23; integerLocal23++) {
-              if (MixedSupport042.computeBoolean0534(stringArgument2.charAt(integerLocal23), (byte) 23)) {
+              if (MixedSupport042.isAsciiDigit(stringArgument2.charAt(integerLocal23), (byte) 23)) {
                 continue;
               }
               break;
@@ -353,7 +353,7 @@ final class NodeHashTableIterator implements Iterator {
             integerLocal15 = stringArgument2.indexOf("<%", integerLocal14);
             if (integerLocal15 >= 0) {
               for (integerLocal14 = 2 + integerLocal15; integerLocal14 < integerLocal11; integerLocal14++) {
-                if (MixedSupport042.computeBoolean0534(stringArgument2.charAt(integerLocal14), (byte) 23)) {
+                if (MixedSupport042.isAsciiDigit(stringArgument2.charAt(integerLocal14), (byte) 23)) {
                   continue;
                 }
                 break;
@@ -389,7 +389,7 @@ final class NodeHashTableIterator implements Iterator {
               return stackStringLocal4;
             }
             for (integerLocal23 = integerLocal24 + 2; integerLocal11 > integerLocal23; integerLocal23++) {
-              if (MixedSupport042.computeBoolean0534(stringArgument2.charAt(integerLocal23), (byte) 23)) {
+              if (MixedSupport042.isAsciiDigit(stringArgument2.charAt(integerLocal23), (byte) 23)) {
                 continue;
               }
               break;

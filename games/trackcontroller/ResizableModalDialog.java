@@ -43,7 +43,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         return super.advanceDialogAnimation(-87);
     }
 
-    final static StringBuilder a(StringBuilder param0, char param1, int param2, int param3) {
+    final static StringBuilder resizeBuilderWithPadding(StringBuilder param0, char param1, int param2, int param3) {
         int var5 = 0;
         int var4_int = 0;
         RuntimeException var4 = null;

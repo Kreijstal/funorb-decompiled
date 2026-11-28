@@ -368,7 +368,7 @@ final class hm extends TextureOperator {
         if (null != nr.field_q) {
           var3 = nr.field_q;
           String var1 = var3;
-          fh.a(Vertigo2.a(new String[]{var3}, ua.field_b, 92), -19615);
+          fh.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, ua.field_b, 92), -19615);
           nr.field_q = null;
         }
     }

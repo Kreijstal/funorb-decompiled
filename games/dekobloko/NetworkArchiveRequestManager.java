@@ -685,7 +685,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
           try {
             stringLocal10 = "";
             if (throwableArgument1 != null) {
-              stringLocal10 = MixedSupport063.computeString0756(throwableArgument1, (byte) 37);
+              stringLocal10 = MixedSupport063.formatCompactExceptionTrace(throwableArgument1, (byte) 37);
             }
             if (stringArgument3 != null) {
               if (throwableArgument1 != null) {

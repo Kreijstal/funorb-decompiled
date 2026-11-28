@@ -12,7 +12,7 @@ final class eg {
     static RgbSprite field_d;
     static IndexedSprite[] field_f;
 
-    final static int a(int param0, int param1) {
+    final static int alignLengthToEightBytes(int param0, int param1) {
         int var2 = 0;
         if ((param1 & 7) != 0) {
           var2 = -(param1 & 7) + 8;
@@ -29,7 +29,7 @@ final class eg {
         if (param0 < -103) {
           return new sd[]{p.field_d, ProxySocketConnector.field_q, SpriteGeometry.field_A};
         }
-        eg.a(99, 71);
+        eg.alignLengthToEightBytes(99, 71);
         return new sd[]{p.field_d, ProxySocketConnector.field_q, SpriteGeometry.field_A};
     }
 

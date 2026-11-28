@@ -137,7 +137,7 @@ final class LevelLostEntrancePhase extends ResultScenePhase {
           }
         }
         if (!param1) {
-          fb.field_b = NanoFrameTimer.a(var9, 116, 80);
+          fb.field_b = NanoFrameTimer.readHuffmanCompressedText(var9, 116, 80);
           so.field_f = null;
         } else {
           var5 = var9.readUnsignedShort((byte) -7);

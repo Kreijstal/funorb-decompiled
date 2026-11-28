@@ -75,7 +75,7 @@ final class wh {
         }
     }
 
-    final void a(boolean param0, java.applet.Applet param1) {
+    final void rememberLoginMethod(boolean param0, java.applet.Applet param1) {
         if (!param0) {
           return;
         }

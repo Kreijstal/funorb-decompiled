@@ -26,7 +26,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static String a(byte param0, CharSequence[] param1, int param2, int param3) {
+    final static String joinTextRange(byte param0, CharSequence[] param1, int param2, int param3) {
         int var6_int = 0;
         int var7 = 0;
         StringBuilder discarded$0 = null;

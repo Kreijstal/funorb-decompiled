@@ -74,7 +74,7 @@ final class ByteArrayPoolSupport {
           for (var2_int = 0; param1.length() > var2_int; var2_int++) {
             var3 = param1.charAt(var2_int);
             if (!oc.a((char) var3, (byte) -115) &&
-              !ArchiveProvider.a(false, (char) var3)) {
+              !ArchiveProvider.isAsciiDigit(false, (char) var3)) {
               return true;
             }
           }

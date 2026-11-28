@@ -353,11 +353,11 @@ final class FullscreenNoticeType {
           }
           ((BitmapFont) (Object) stackIn_106_0).drawString(stackIn_106_1, stackIn_106_2, stackIn_106_3, stackIn_110_4, -1);
           var11Lifetime2 = 100 % ((param0 - 66) / 60);
-          var10 = ModalDialog.a(DraggableWidgetContainer.field_G, new String[]{FrameTimer.field_c[fleas.field_E][var1_int]}, true);
-          var12 = ModalDialog.a(fb.field_f, new String[]{Integer.toString(DiskArchiveRequest.field_z), Integer.toString((int) ia.field_m[fleas.field_E][var1_int].field_f)}, true);
-          var13 = ModalDialog.a(ViewportSizingController.field_s, new String[]{Integer.toString(MenuSelectionInput.field_f), Integer.toString((int) ia.field_m[fleas.field_E][var1_int].field_e)}, true);
-          var14 = ModalDialog.a(SocketConnector.field_h, new String[]{Integer.toString(wi.field_b)}, true);
-          var15 = ModalDialog.a(pd.field_i, new String[]{Integer.toString(RichTextLayout.field_f ^ wi.field_p.field_b)}, true);
+          var10 = ModalDialog.substituteIndexedPlaceholders(DraggableWidgetContainer.field_G, new String[]{FrameTimer.field_c[fleas.field_E][var1_int]}, true);
+          var12 = ModalDialog.substituteIndexedPlaceholders(fb.field_f, new String[]{Integer.toString(DiskArchiveRequest.field_z), Integer.toString((int) ia.field_m[fleas.field_E][var1_int].field_f)}, true);
+          var13 = ModalDialog.substituteIndexedPlaceholders(ViewportSizingController.field_s, new String[]{Integer.toString(MenuSelectionInput.field_f), Integer.toString((int) ia.field_m[fleas.field_E][var1_int].field_e)}, true);
+          var14 = ModalDialog.substituteIndexedPlaceholders(SocketConnector.field_h, new String[]{Integer.toString(wi.field_b)}, true);
+          var15 = ModalDialog.substituteIndexedPlaceholders(pd.field_i, new String[]{Integer.toString(RichTextLayout.field_f ^ wi.field_p.field_b)}, true);
           var16 = ve.field_d;
           var17 = 3 + (int)(1.5 * (double)var16.field_H);
           var18 = 0;
@@ -368,8 +368,8 @@ final class FullscreenNoticeType {
           var16.drawString(var14, 120, 425 + var16.field_H, var18, var19);
           var16.drawString(var15, ol.field_f.field_l, 425 + var16.field_H, var18, var19);
           var20 = WhirlpoolHasher.a(false);
-          var21 = ModalDialog.a(lf.field_b, new String[]{var20}, true);
-          var16.drawString(ModalDialog.a(var21, new String[]{"C8BA91"}, true), 120, var16.field_H + 425 + var17, var18, var19);
+          var21 = ModalDialog.substituteIndexedPlaceholders(lf.field_b, new String[]{var20}, true);
+          var16.drawString(ModalDialog.substituteIndexedPlaceholders(var21, new String[]{"C8BA91"}, true), 120, var16.field_H + 425 + var17, var18, var19);
           ol.field_f.field_l = 250;
           ol.field_f.field_x = ve.field_d;
           ol.field_f.field_a = 425 + var17 - 4;
@@ -410,8 +410,8 @@ final class FullscreenNoticeType {
                 var25 = var25 - 2 * var26;
               }
               MatchingFieldValidator.field_p.drawWaveText(fi.field_l, 320, var25, 0, 0, PacketBuffer.field_j / 3);
-              var26_ref_String = var14 + "   " + ModalDialog.a(fleas.field_I, new String[]{var20}, true);
-              MatchingFieldValidator.field_p.drawCentred(ModalDialog.a(var26_ref_String, new String[]{"2"}, true), 320, var25 + MatchingFieldValidator.field_p.field_N, 0, 0);
+              var26_ref_String = var14 + "   " + ModalDialog.substituteIndexedPlaceholders(fleas.field_I, new String[]{var20}, true);
+              MatchingFieldValidator.field_p.drawCentred(ModalDialog.substituteIndexedPlaceholders(var26_ref_String, new String[]{"2"}, true), 320, var25 + MatchingFieldValidator.field_p.field_N, 0, 0);
               SoftwareRasterizer.restoreClip(si.field_R);
             }
           }

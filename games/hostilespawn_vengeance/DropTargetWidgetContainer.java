@@ -207,7 +207,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         return true;
     }
 
-    final static String a(byte param0, Throwable param1) throws IOException {
+    final static String formatCompactExceptionTrace(byte param0, Throwable param1) throws IOException {
         String var2;
         PrintWriter var4;
         String var5;

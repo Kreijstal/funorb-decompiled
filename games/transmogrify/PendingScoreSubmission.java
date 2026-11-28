@@ -131,8 +131,8 @@ final class PendingScoreSubmission extends IntrusiveNode {
           this.field_l = param5;
           this.field_j = param0;
           this.field_h = param4;
-          fieldTemp$0 = qa.field_r;
-          qa.field_r = qa.field_r + 1;
+          fieldTemp$0 = ActionButtonRenderer.field_r;
+          ActionButtonRenderer.field_r = ActionButtonRenderer.field_r + 1;
           this.field_p = 65535 & fieldTemp$0;
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "am.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ')');

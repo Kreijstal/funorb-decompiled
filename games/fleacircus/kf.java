@@ -108,10 +108,10 @@ final class kf extends IntrusiveNode {
                     var17 = 0;
                     var13Lifetime1 = var17;
                     while (var9 > var17) {
-                      var12[var17] = nc.a((byte) -121, var10[var17]);
+                      var12[var17] = nc.resolveTypeDescriptor((byte) -121, var10[var17]);
                       var17++;
                     }
-                    var18.field_s[var5] = param3.requestDeclaredMethod(var12, var8, nc.a((byte) -90, var20), 0);
+                    var18.field_s[var5] = param3.requestDeclaredMethod(var12, var8, nc.resolveTypeDescriptor((byte) -90, var20), 0);
                     var18.field_w[var5] = var21;
                   }
                 } else {
@@ -125,7 +125,7 @@ final class kf extends IntrusiveNode {
                   }
                   var18.field_o[var5] = var6_int;
                   var18.field_p[var5] = var9;
-                  var18.field_n[var5] = param3.requestDeclaredField((byte) 109, var15, nc.a((byte) -110, var16));
+                  var18.field_n[var5] = param3.requestDeclaredField((byte) 109, var15, nc.resolveTypeDescriptor((byte) -110, var16));
                 }
               } catch (java.lang.ClassNotFoundException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;

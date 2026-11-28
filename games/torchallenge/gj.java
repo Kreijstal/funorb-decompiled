@@ -234,7 +234,7 @@ final class gj {
               ProgressDialog.field_db[1] = 5;
             }
           } else {
-            var3_int = ga.a(0, pf.field_c, wf.field_e, aj.field_b, ni.a(new String[]{"<br><%0><br>"}, 0, qf.field_b));
+            var3_int = ga.a(0, pf.field_c, wf.field_e, aj.field_b, ni.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, qf.field_b));
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(wf.field_e[var5])) {
@@ -250,7 +250,7 @@ final class gj {
             ArrayBlockSupport.copyObjectRange(wf.field_e, 0, ji.field_n, 0, var4);
             FrameTimer.field_c = new String[-1 + (var3_int - var4)];
             ArrayBlockSupport.copyObjectRange(wf.field_e, var4 + 1, FrameTimer.field_c, 0, -var4 + var3_int - 1);
-            var3_int = ga.a(~param0, pf.field_c, wf.field_e, aj.field_b, ni.a(new String[]{"<br><%0><br>"}, 0, BufferedSocket.field_q));
+            var3_int = ga.a(~param0, pf.field_c, wf.field_e, aj.field_b, ni.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, BufferedSocket.field_q));
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(wf.field_e[var5])) {

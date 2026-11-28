@@ -9,7 +9,7 @@ final class AdminCheatOverlay {
     boolean field_c;
     static BattleUnit field_f;
 
-    final static String a(int param0, PacketBuffer param1, int param2) {
+    final static String readHuffmanCompressedText(int param0, PacketBuffer param1, int param2) {
         int var3_int = 0;
         Exception var3 = null;
         RuntimeException var3_ref = null;

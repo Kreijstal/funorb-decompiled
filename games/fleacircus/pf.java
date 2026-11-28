@@ -93,7 +93,7 @@ final class pf {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int alignLengthToEightBytes(int param0, int param1) {
         int var2 = 0;
         if ((7 & param1) != 0) {
           var2 = -(7 & param1) + 8;
@@ -250,7 +250,7 @@ final class pf {
               ProxyAuthenticationRequiredException.field_e[1] = 5;
             }
           } else {
-            var3_int = nb.a(ModalDialog.a(WhirlpoolHasher.field_q, new String[]{"<br><%0><br>"}, true), vh.field_l, pb.field_e, sc.field_d, 1);
+            var3_int = nb.a(ModalDialog.substituteIndexedPlaceholders(WhirlpoolHasher.field_q, new String[]{"<br><%0><br>"}, true), vh.field_l, pb.field_e, sc.field_d, 1);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(sc.field_d[var5])) {
@@ -267,7 +267,7 @@ final class pf {
             oe.field_c = new String[var3_int - (var4 + 1)];
             ArrayBlockSupport.copyObjectRange(sc.field_d, var4 + 1, oe.field_c, 0, -var4 + (var3_int - 1));
             var4 = -1;
-            var3_int = nb.a(ModalDialog.a(GameAppletShell.field_g, new String[]{"<br><%0><br>"}, true), vh.field_l, pb.field_e, sc.field_d, 1);
+            var3_int = nb.a(ModalDialog.substituteIndexedPlaceholders(GameAppletShell.field_g, new String[]{"<br><%0><br>"}, true), vh.field_l, pb.field_e, sc.field_d, 1);
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(sc.field_d[var5])) {
                 continue;

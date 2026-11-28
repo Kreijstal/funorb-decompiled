@@ -8,7 +8,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     private ValidatedTextField field_x;
     private ValidatedTextField field_J;
     private RichTextWidget field_z;
-    private bf field_w;
+    private CheckboxWidget field_w;
     private ValidatedTextField field_y;
     private ValidatedTextField field_F;
     NameSuggestionsPanel field_D;
@@ -25,7 +25,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_x = new ValidatedTextField("", (WidgetEventListener) null, 20);
         this.field_C = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
-        this.field_w = new bf("", (WidgetEventListener) null, var1 != 0);
+        this.field_w = new CheckboxWidget("", (WidgetEventListener) null, var1 != 0);
         this.field_G = new InteractiveWidget(ModalDialogHost.field_A, (WidgetEventListener) null);
         this.field_A = new InteractiveWidget(ArchiveIndex.field_a, (WidgetEventListener) null);
         this.field_J.field_j = mf.field_a;
@@ -42,8 +42,8 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_x.setFieldValidator(97, new MatchingFieldValidator(this.field_x, this.field_F));
         this.field_C.setFieldValidator(-104, new AgeValidator(this.field_C));
         this.field_G.field_t = false;
-        this.field_G.field_q = (WidgetRenderer) ((Object) new qa());
-        this.field_A.field_q = (WidgetRenderer) ((Object) new ek());
+        this.field_G.field_q = (WidgetRenderer) ((Object) new ActionButtonRenderer());
+        this.field_A.field_q = (WidgetRenderer) ((Object) new TextLinkRenderer());
         this.field_J.field_q = (WidgetRenderer) ((Object) new BorderedTextFieldPainter(10000536));
         BorderedTextFieldPainter dupTemp$0 = new BorderedTextFieldPainter(10000536);
         this.field_E.field_q = (WidgetRenderer) ((Object) dupTemp$0);
@@ -53,7 +53,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         PasswordFieldPainter dupTemp$1 = new PasswordFieldPainter(10000536);
         this.field_x.field_q = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_F.field_q = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = ij.a(gk.field_g, new String[]{this.getLinkOpenMarkup(-122), this.getLinkCloseMarkup(106)}, (byte) -72);
+        String var2 = SliderRenderer.substituteIndexedPlaceholders(gk.field_g, new String[]{this.getLinkOpenMarkup(-122), this.getLinkCloseMarkup(106)}, (byte) -72);
         int var3 = 20;
         var3 = var3 + this.addLabeledField(170, 74, EditableTextField.field_I, this.field_y, var3);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(66, this.field_E, 20, "", 170, SecondaryNodeDeque.field_i, var3) + 5);
@@ -312,7 +312,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (SocketConnector.field_d == var4) {
             return false;
           }
-          if (var4 == ek.field_a) {
+          if (var4 == TextLinkRenderer.field_a) {
             return false;
           }
           if (var4 != bc.field_a) {
@@ -438,11 +438,11 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         } catch (NumberFormatException numberFormatException) {
         }
         if (param0 == 2188) {
-          return MusicPatchPcmStream.a(this, this.field_y.field_k, this.field_F.field_k, this.field_w.field_y, false, this.field_J.field_k, var2);
+          return MusicPatchPcmStream.beginAccountCreation(this, this.field_y.field_k, this.field_F.field_k, this.field_w.field_y, false, this.field_J.field_k, var2);
         }
         UiWidget var4 = (UiWidget) null;
         int discarded$0 = this.addLabeledField(80, -87, (String) null, (UiWidget) null, -6);
-        return MusicPatchPcmStream.a(this, this.field_y.field_k, this.field_F.field_k, this.field_w.field_y, false, this.field_J.field_k, var2);
+        return MusicPatchPcmStream.beginAccountCreation(this, this.field_y.field_k, this.field_F.field_k, this.field_w.field_y, false, this.field_J.field_k, var2);
     }
 
     public static void clearStaticReferences(byte param0) {

@@ -570,7 +570,7 @@ final class ViewportSizingController {
             !ta.field_d.equals(param2.getParameter("session"))) {
             var4Lifetime1 = ta.field_d;
           }
-          stackIn_9_0 = rf.a(-1, param1, (String) (var4Lifetime1), 0, (String) (var3));
+          stackIn_9_0 = rf.rewriteAppletUrlContext(-1, param1, (String) (var4Lifetime1), 0, (String) (var3));
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

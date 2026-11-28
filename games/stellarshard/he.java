@@ -15,7 +15,7 @@ final class he extends IntrusiveNode {
         field_l = null;
     }
 
-    final static Class b(String param0, int param1) throws ClassNotFoundException {
+    final static Class resolveTypeDescriptor(String param0, int param1) throws ClassNotFoundException {
         RuntimeException var2 = null;
         Class stackIn_3_0 = null;
         Class stackIn_6_0 = null;

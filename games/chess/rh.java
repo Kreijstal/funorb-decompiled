@@ -39,7 +39,7 @@ final class rh {
             var4Lifetime1 = EditableTextField.field_R;
           }
           if (param2 == -87) {
-            stackIn_11_0 = va.a((String) (var3), -148, param0, -1, (String) (var4Lifetime1));
+            stackIn_11_0 = va.rewriteAppletUrlContext((String) (var3), -148, param0, -1, (String) (var4Lifetime1));
             return stackIn_11_0;
           }
           stackIn_9_0 = (java.net.URL) null;

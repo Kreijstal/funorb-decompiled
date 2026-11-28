@@ -204,7 +204,7 @@ final class SoundCache {
           RuntimeException var4_ref = null;
           try {
             if (PlatformTaskDispatcher.field_c.startsWith("win") &&
-              MouseWheelInput.a(param0, false)) {
+              MouseWheelInput.openHttpUrlOnWindows(param0, false)) {
               return;
             }
             try {

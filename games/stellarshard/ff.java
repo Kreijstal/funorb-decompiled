@@ -70,7 +70,7 @@ final class ff extends nh {
           }
         }
         if (!param0) {
-          IntrusiveDequeCursor.field_b = ni.a(false, 80, var9);
+          IntrusiveDequeCursor.field_b = ni.readHuffmanCompressedText(false, 80, var9);
           NanoFrameTimer.field_k = null;
           return new nj(param0);
         }

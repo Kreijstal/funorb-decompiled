@@ -75,7 +75,7 @@ final class ma {
         return var10Lifetime1;
     }
 
-    final static qa a(java.applet.Applet param0, int param1) {
+    final static qa readRememberedLoginMethod(java.applet.Applet param0, int param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         qa[] var3 = null;

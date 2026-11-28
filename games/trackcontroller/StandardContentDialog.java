@@ -52,7 +52,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
         }
         if (!param0) {
-          li.field_l = NameSuggestionsPanel.a(-101, var8, 80);
+          li.field_l = NameSuggestionsPanel.readHuffmanCompressedText(-101, var8, 80);
           NetworkArchiveRequest.field_A = null;
           return new q(param0);
         }

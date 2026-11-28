@@ -3,7 +3,7 @@
  */
 final class LoginMethod {
     static int field_d;
-    static gg field_c;
+    static StartupResourceLoader field_c;
     static int field_b;
     static String field_e;
     private String field_a;
@@ -19,7 +19,7 @@ final class LoginMethod {
 
     final void rememberLoginMethod(java.applet.Applet param0, int param1) {
         try {
-          hi.a(param1, 31536000L, "jagex-last-login-method", this.field_a, param0);
+          ClientConnectionState.writeBrowserCookie(param1, 31536000L, "jagex-last-login-method", this.field_a, param0);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "kh.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

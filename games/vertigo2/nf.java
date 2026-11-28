@@ -15,7 +15,7 @@ final class nf extends IntrusiveNode {
     static int field_v;
     static int[] field_u;
 
-    final static void a(boolean param0) {
+    final static void recordMaximumHeapMegabytes(boolean param0) {
         try {
           Throwable decompiledCaughtException = null;
           java.lang.reflect.Method var1 = null;
@@ -92,7 +92,7 @@ final class nf extends IntrusiveNode {
         field_q = null;
     }
 
-    final static int a(byte param0, int param1) {
+    final static int sampleFixedPointSine(byte param0, int param1) {
         int stackIn_5_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_15_0 = 0;

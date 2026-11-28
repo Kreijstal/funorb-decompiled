@@ -70,7 +70,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           var5Lifetime1 = ik.field_c[11] >> 8;
           var6Lifetime1 = kf.field_f << 4;
           var7Lifetime1 = 0;
-          var8Lifetime1 = bk.a((byte) 92, var6Lifetime1) >> 8;
+          var8Lifetime1 = bk.sampleFixedPointSine((byte) 92, var6Lifetime1) >> 8;
           var9Lifetime1 = im.a(var6Lifetime1, true) >> 8;
           if (-1 != ef.field_j &&
             MouseWheelInput.field_b != -1) {
