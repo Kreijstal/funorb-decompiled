@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class al {
+final class MenuSelectionInput {
     int field_d;
     int field_a;
     private int field_h;
@@ -12,7 +12,7 @@ final class al {
     private int field_e;
     private int field_b;
 
-    final void a(int param0, int param1, int param2) {
+    final void updatePointerSelection(int param0, int param1, int param2) {
         if (param2 >= this.field_a) {
           throw new IllegalArgumentException();
         }
@@ -34,7 +34,7 @@ final class al {
           if (tg.field_d == 0) {
             if (b.field_k != 0) {
               if (param0 > -105) {
-                this.b((byte) 29);
+                this.isPointerHeld((byte) 29);
               }
               if (0 != this.field_e) {
                 return;
@@ -82,7 +82,7 @@ final class al {
             this.field_f = true;
             return;
           }
-          this.b((byte) 29);
+          this.isPointerHeld((byte) 29);
           if (0 != this.field_e) {
             return;
           }
@@ -115,7 +115,7 @@ final class al {
             this.field_g = this.field_g - 1;
             if (tg.field_d != 0) {
               if (param0 > -105) {
-                this.b((byte) 29);
+                this.isPointerHeld((byte) 29);
               }
               if (0 != this.field_e) {
                 return;
@@ -144,7 +144,7 @@ final class al {
               this.field_e = 0;
             }
             if (param0 > -105) {
-              this.b((byte) 29);
+              this.isPointerHeld((byte) 29);
             }
             if (0 != this.field_e) {
               return;
@@ -175,7 +175,7 @@ final class al {
           this.field_e = 0;
         }
         if (param0 > -105) {
-          this.b((byte) 29);
+          this.isPointerHeld((byte) 29);
         }
         if (0 != this.field_e) {
           return;
@@ -197,7 +197,7 @@ final class al {
         this.field_f = true;
     }
 
-    final boolean a(byte param0) {
+    final boolean isPreviousOptionRequested(byte param0) {
         if (param0 != -112) {
           return false;
         }
@@ -210,7 +210,7 @@ final class al {
         return true;
     }
 
-    final void a(int param0, int param1, byte param2, boolean param3) {
+    final void resetSelection(int param0, int param1, byte param2, boolean param3) {
         this.field_f = param3 ? true : false;
         int var5 = -91 % ((param2 - 7) / 39);
         this.field_e = 0;
@@ -221,7 +221,7 @@ final class al {
         this.field_d = param1;
     }
 
-    final boolean f(int param0) {
+    final boolean isActivationRequested(int param0) {
         if (param0 != -9112) {
           return false;
         }
@@ -237,7 +237,7 @@ final class al {
         return true;
     }
 
-    final boolean d(int param0) {
+    final boolean isNextOptionRequested(int param0) {
         if (param0 <= 38) {
           this.field_c = -105;
           if (this.field_c == 1) {
@@ -269,15 +269,15 @@ final class al {
         return true;
     }
 
-    final boolean c(boolean param0) {
+    final boolean isLeftPressed(boolean param0) {
         if (param0) {
           return this.field_b == 96 ? true : false;
         }
-        al.clearStaticReferences(25);
+        MenuSelectionInput.clearStaticReferences(25);
         return this.field_b == 96 ? true : false;
     }
 
-    final void b(boolean param0) {
+    final void handleHorizontalNavigation(boolean param0) {
         this.field_h = 0;
         this.field_b = 0;
         this.field_c = 0;
@@ -309,7 +309,7 @@ final class al {
         this.field_d = 0;
     }
 
-    final boolean e(int param0) {
+    final boolean isHomePressed(int param0) {
         if (param0 == 0) {
           return this.field_b == 102 ? true : false;
         }
@@ -317,7 +317,7 @@ final class al {
         return this.field_b == 102 ? true : false;
     }
 
-    final void d(byte param0) {
+    final void handleVerticalNavigation(byte param0) {
         this.field_h = 0;
         this.field_b = 0;
         this.field_c = 0;
@@ -397,22 +397,22 @@ final class al {
         this.field_h = 119;
     }
 
-    final boolean c(byte param0) {
+    final boolean isRightPressed(byte param0) {
         if (param0 != -72) {
           return true;
         }
         return this.field_b == 97 ? true : false;
     }
 
-    final boolean b(byte param0) {
+    final boolean isPointerHeld(byte param0) {
         if (param0 > 69) {
           return this.field_e != 0 ? true : false;
         }
-        al.clearStaticReferences(-25);
+        MenuSelectionInput.clearStaticReferences(-25);
         return this.field_e != 0 ? true : false;
     }
 
-    final boolean b(int param0) {
+    final boolean isAlternateActivationRequested(int param0) {
         if (param0 != 31552) {
           return true;
         }
@@ -435,7 +435,7 @@ final class al {
         field_i = null;
     }
 
-    final void a(boolean param0) {
+    final void captureCurrentKey(boolean param0) {
         this.field_b = 0;
         if (!param0) {
           this.field_c = 0;
@@ -445,7 +445,7 @@ final class al {
           }
           return;
         }
-        this.a(-34, -95, (byte) -94, false);
+        this.resetSelection(-34, -95, (byte) -94, false);
         this.field_c = 0;
         this.field_h = 0;
         if (this.field_e == 0) {
@@ -453,13 +453,13 @@ final class al {
         }
     }
 
-    al(int param0) {
+    MenuSelectionInput(int param0) {
         this.field_d = 0;
         this.field_f = false;
         this.field_a = param0;
     }
 
-    final boolean c(int param0) {
+    final boolean isEndPressed(int param0) {
         if (param0 != -4135) {
           return true;
         }

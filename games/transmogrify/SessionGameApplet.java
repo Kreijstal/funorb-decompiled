@@ -413,13 +413,13 @@ abstract class SessionGameApplet extends GameApplet {
         int var3Lifetime1;
         int var3Lifetime2;
         var5 = Transmogrify.field_A ? 1 : 0;
-        if (vg.field_b != null) {
+        if (GameMenuScreen.field_b != null) {
           if (null == ub.field_c) {
             var6 = DelegatingCanvas.b(param0 - 28270);
             var4 = var6.getSize();
-            vg.field_b.a(var4.height, var4.width, 123);
+            GameMenuScreen.field_b.a(var4.height, var4.width, 123);
           }
-          vg.field_b.b(0);
+          GameMenuScreen.field_b.b(0);
         }
         fd.a(true);
         IterableNodeHashTable.a((byte) 126);
@@ -625,7 +625,7 @@ abstract class SessionGameApplet extends GameApplet {
           RasterBuffer.a(AchievementNotice.field_k, param0 + 3844);
         }
         if (c.field_e[8]) {
-          Transmogrify.m(param0 ^ 10050);
+          Transmogrify.queueReflectionCheckReplies(param0 ^ 10050);
         }
     }
 
@@ -797,7 +797,7 @@ abstract class SessionGameApplet extends GameApplet {
     }
 
     private final void readSessionCookieUpdate(byte param0) {
-        String var2 = Transmogrify.k(72);
+        String var2 = Transmogrify.readIncomingString(72);
         gb.a(ha.b(109), (byte) -119, var2);
         if (param0 > -105) {
           this.enablePacketTwo((byte) -48);

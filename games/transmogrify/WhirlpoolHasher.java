@@ -55,7 +55,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_k[var3Lifetime1] = DequeWidgetContainer.bitwiseXor(this.field_k[var3Lifetime1], dl.field_n[var4][vg.bitwiseAnd((int)(this.field_f[vg.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5), 255)]);
+              this.field_k[var3Lifetime1] = DequeWidgetContainer.bitwiseXor(this.field_k[var3Lifetime1], dl.field_n[var4][GameMenuScreen.bitwiseAnd((int)(this.field_f[GameMenuScreen.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5), 255)]);
               var5 -= 8;
               var4++;
             }
@@ -70,7 +70,7 @@ final class WhirlpoolHasher {
             var4Lifetime1 = var7;
             var5Lifetime1 = 56;
             while (var7 < 8) {
-              this.field_k[var3Lifetime1Lifetime2] = DequeWidgetContainer.bitwiseXor(this.field_k[var3Lifetime1Lifetime2], dl.field_n[var7][vg.bitwiseAnd(255, (int)(this.field_g[vg.bitwiseAnd(-var7 + var3Lifetime1Lifetime2, 7)] >>> var5Lifetime1))]);
+              this.field_k[var3Lifetime1Lifetime2] = DequeWidgetContainer.bitwiseXor(this.field_k[var3Lifetime1Lifetime2], dl.field_n[var7][GameMenuScreen.bitwiseAnd(255, (int)(this.field_g[GameMenuScreen.bitwiseAnd(-var7 + var3Lifetime1Lifetime2, 7)] >>> var5Lifetime1))]);
               var5Lifetime1 -= 8;
               var7++;
             }
@@ -182,7 +182,7 @@ final class WhirlpoolHasher {
                 this.field_h = 0;
                 this.field_a = 0;
               }
-              this.field_j[this.field_a] = (byte)vg.bitwiseAnd(var8 << 8 - var7, 255);
+              this.field_j[this.field_a] = (byte)GameMenuScreen.bitwiseAnd(var8 << 8 - var7, 255);
               var5_int++;
               param1 = param1 - 8L;
               this.field_h = this.field_h + var7;
@@ -205,7 +205,7 @@ final class WhirlpoolHasher {
               this.field_a = 0;
               this.field_h = 0;
             }
-            this.field_j[this.field_a] = (byte)vg.bitwiseAnd(255, var8Lifetime1 << -var7 + 8);
+            this.field_j[this.field_a] = (byte)GameMenuScreen.bitwiseAnd(255, var8Lifetime1 << -var7 + 8);
             this.field_h = this.field_h + (int)param1;
           } else {
             this.field_h = (int)((long)this.field_h + param1);
@@ -239,7 +239,7 @@ final class WhirlpoolHasher {
         int var8 = 0;
         var8 = Transmogrify.field_A ? 1 : 0;
         try {
-          this.field_j[this.field_a] = (byte)DiskArchiveRequest.bitwiseOr((int) this.field_j[this.field_a], 128 >>> vg.bitwiseAnd(this.field_h, 7));
+          this.field_j[this.field_a] = (byte)DiskArchiveRequest.bitwiseOr((int) this.field_j[this.field_a], 128 >>> GameMenuScreen.bitwiseAnd(this.field_h, 7));
           this.field_a = this.field_a + 1;
           if (this.field_a > 32) {
             while (this.field_a < 64) {

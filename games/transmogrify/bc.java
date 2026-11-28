@@ -78,7 +78,7 @@ final class bc {
             var10 = new int[var3];
             var22 = var10;
             for (var6 = 0; var6 < var3; var6++) {
-              var10[var6] = EditableTextField.field_D[vg.bitwiseAnd(255, (int) var21[var6])];
+              var10[var6] = EditableTextField.field_D[GameMenuScreen.bitwiseAnd(255, (int) var21[var6])];
             }
             var1[var2] = new Sprite(NetworkArchiveRequest.field_y, FullscreenStatusDialog.field_U, BufferedSocket.field_j[var2], Bzip2State.field_a[var2], ql.field_b[var2], wk.field_b[var2], var22);
           } else {
@@ -90,7 +90,7 @@ final class bc {
             var13 = var17;
             var6_ref_int__ = var13;
             for (var7 = 0; var7 < var3; var7++) {
-              var6_ref_int__[var7] = DiskArchiveRequest.bitwiseOr(EditableTextField.field_D[vg.bitwiseAnd((int) var21[var7], 255)], vg.bitwiseAnd(var16[var7] << 24, -16777216));
+              var6_ref_int__[var7] = DiskArchiveRequest.bitwiseOr(EditableTextField.field_D[GameMenuScreen.bitwiseAnd((int) var21[var7], 255)], GameMenuScreen.bitwiseAnd(var16[var7] << 24, -16777216));
             }
             var1[var2] = (Sprite) ((Object) new ArgbSprite(NetworkArchiveRequest.field_y, FullscreenStatusDialog.field_U, BufferedSocket.field_j[var2], Bzip2State.field_a[var2], ql.field_b[var2], wk.field_b[var2], var17));
           }

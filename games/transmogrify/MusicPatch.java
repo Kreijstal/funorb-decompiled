@@ -363,7 +363,7 @@ final class MusicPatch extends IntrusiveNode {
               }
               var22 = var38.readVarInt(17783);
             }
-            this.field_k[var23] = (short)(this.field_k[var23] + (vg.bitwiseAnd(2, var22 - 1) << 14));
+            this.field_k[var23] = (short)(this.field_k[var23] + (GameMenuScreen.bitwiseAnd(2, var22 - 1) << 14));
             this.field_o[var23] = var22;
             var20Lifetime2--;
           }

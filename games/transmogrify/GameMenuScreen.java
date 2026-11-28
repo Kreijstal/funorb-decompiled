@@ -1,19 +1,19 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vg {
+final class GameMenuScreen {
     private int field_c;
     private int field_d;
     static String field_g;
     static String field_a;
-    al field_j;
+    MenuSelectionInput field_j;
     static ea field_b;
     private int field_e;
     private int field_h;
     private int field_f;
     private int field_i;
 
-    private final int f(int param0, int param1) {
+    private final int getOptionTop(int param0, int param1) {
         int var4 = 0;
         int var3;
         int var5;
@@ -37,14 +37,14 @@ final class vg {
         }
         var3 = fd.field_a[this.field_i];
         for (var4 = 0; var4 < param0; var4++) {
-          if (this.a(var4, false)) {
+          if (this.isOptionVisible(var4, false)) {
             var3 = var3 + fd.field_b[this.field_i];
           }
         }
         return var3;
     }
 
-    private final void e(int param0, int param1) {
+    private final void drawHelpPage(int param0, int param1) {
         int var7 = Transmogrify.field_A ? 1 : 0;
         String[] var8 = new String[16];
         String[] var3 = var8;
@@ -57,13 +57,13 @@ final class vg {
           var6 += 22;
         }
         if (param1 >= -25) {
-          this.a(true, -9, -1, 116);
+          this.drawOption(true, -9, -1, 116);
         }
         IntrusiveNode.field_d.drawRightAligned(ArchiveRequest.a((byte) 117, 1 + ra.field_a), 548, param0 + 142, 0, -1);
         SpriteState.field_t.draw(166, param0);
     }
 
-    private final boolean a(int param0, boolean param1) {
+    private final boolean isOptionVisible(int param0, boolean param1) {
         if (param1) {
           return false;
         }
@@ -98,7 +98,7 @@ final class vg {
         return true;
     }
 
-    private final int a(int param0, byte param1) {
+    private final int getOptionLeft(int param0, byte param1) {
         if (this.field_i == 2 &&
           !IntrusiveDeque.b((byte) 80)) {
           if (param0 < 3) {
@@ -118,7 +118,7 @@ final class vg {
         return fd.field_e[this.field_i];
     }
 
-    private final void a(boolean param0, int param1, int param2) {
+    private final void drawAchievementPanel(boolean param0, int param1, int param2) {
         int incrementValue$0 = 0;
         int stackIn_3_0 = 0;
         int stackIn_46_0 = 0;
@@ -246,7 +246,7 @@ final class vg {
         }
     }
 
-    final void a(boolean param0, int param1) {
+    final void resetSelection(boolean param0, int param1) {
         if (param1 != 256) {
           field_g = (String) null;
         }
@@ -262,12 +262,12 @@ final class vg {
         if (this.field_i == 3) {
           var3 = 2;
         }
-        this.field_j.a(this.a(PacketBuffer.field_j, param1 + 1192, bk.field_a), var3, (byte) 61, param0);
+        this.field_j.resetSelection(this.findOptionAt(PacketBuffer.field_j, param1 + 1192, bk.field_a), var3, (byte) 61, param0);
         this.field_e = -1;
         this.field_f = 0;
     }
 
-    private final void a(boolean param0, int param1, boolean param2) {
+    private final void handleOptionInput(boolean param0, int param1, boolean param2) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int stackIn_3_0 = 0;
@@ -328,7 +328,7 @@ final class vg {
                 if (var9 != 1 &&
                   var9 != 21) {
                   if (var9 == 5) {
-                    if (!this.field_j.f(-9112)) {
+                    if (!this.field_j.isActivationRequested(-9112)) {
                       break regionExit2;
                     }
                     ByteArrayPoolSupport.a((byte) 127, FullscreenFocusCanvas.field_d[0]);
@@ -336,21 +336,21 @@ final class vg {
                     break regionExit1;
                   }
                   if (16 == var9) {
-                    if (!(!this.field_j.f(-9112))) {
+                    if (!(!this.field_j.isActivationRequested(-9112))) {
                       ByteArrayPoolSupport.a((byte) 89, FullscreenFocusCanvas.field_d[0]);
                       qf.field_d = 0;
                     }
                     break regionExit1;
                   }
                   if (var9 == 14) {
-                    if (!(!this.field_j.f(-9112))) {
+                    if (!(!this.field_j.isActivationRequested(-9112))) {
                       ByteArrayPoolSupport.a((byte) 120, FullscreenFocusCanvas.field_d[0]);
                       qf.field_d = 4;
                     }
                     break regionExit1;
                   }
                   if (var9 == 3) {
-                    if (!(!this.field_j.f(-9112))) {
+                    if (!(!this.field_j.isActivationRequested(-9112))) {
                       ByteArrayPoolSupport.a((byte) 110, FullscreenFocusCanvas.field_d[0]);
                       wc.field_d = this.field_i;
                       qf.field_d = 3;
@@ -359,14 +359,14 @@ final class vg {
                     break regionExit1;
                   }
                   if (var9 == 6) {
-                    if (!(!this.field_j.f(-9112))) {
+                    if (!(!this.field_j.isActivationRequested(-9112))) {
                       ByteArrayPoolSupport.a((byte) 125, FullscreenFocusCanvas.field_d[0]);
                       qf.field_d = wc.field_d;
                     }
                     break regionExit1;
                   }
                   if (var9 == 2) {
-                    if (!(!this.field_j.f(-9112))) {
+                    if (!(!this.field_j.isActivationRequested(-9112))) {
                       ByteArrayPoolSupport.a((byte) 91, FullscreenFocusCanvas.field_d[0]);
                       qf.field_d = 2;
                     }
@@ -375,14 +375,14 @@ final class vg {
                   if (12 == var9) {
                     var6 = MusicPatchNode.field_g;
                     var7 = 0;
-                    if (this.field_j.e(0)) {
+                    if (this.field_j.isHomePressed(0)) {
                       SocketConnector.a(0, 9956);
                     }
-                    if (this.field_j.c(-4135)) {
+                    if (this.field_j.isEndPressed(-4135)) {
                       var7 = 1;
                       SocketConnector.a(256, 9956);
                     }
-                    if (this.field_j.b((byte) 78)) {
+                    if (this.field_j.isPointerHeld((byte) 78)) {
                       var9 = 256 * (PacketBuffer.field_j - this.field_c) / 80;
                       if (var9 <= 0) {
                         SocketConnector.a(0, 9956);
@@ -394,10 +394,10 @@ final class vg {
                         }
                       }
                     }
-                    if (this.field_j.c(param2)) {
+                    if (this.field_j.isLeftPressed(param2)) {
                       IntrusiveDeque.e(-127);
                     }
-                    if (this.field_j.c((byte) -72)) {
+                    if (this.field_j.isRightPressed((byte) -72)) {
                       lf.a((byte) -125);
                       var7 = 1;
                     }
@@ -414,14 +414,14 @@ final class vg {
                     break regionExit1;
                   }
                   if (13 == var9) {
-                    if (this.field_j.e(0)) {
+                    if (this.field_j.isHomePressed(0)) {
                       uc.a(0, (byte) -118);
                     }
                     var8 = 128;
-                    if (this.field_j.c(-4135)) {
+                    if (this.field_j.isEndPressed(-4135)) {
                       uc.a(var8, (byte) -121);
                     }
-                    if (this.field_j.b((byte) 83)) {
+                    if (this.field_j.isPointerHeld((byte) 83)) {
                       var9 = 256 * (PacketBuffer.field_j - this.field_c) / 80;
                       if (var9 <= 0) {
                         uc.a(0, (byte) -117);
@@ -433,14 +433,14 @@ final class vg {
                         }
                       }
                     }
-                    if (this.field_j.c(param2)) {
+                    if (this.field_j.isLeftPressed(param2)) {
                       if (lb.field_a <= var8 >> 3) {
                         uc.a(0, (byte) -125);
                       } else {
                         uc.a(-(var8 >> 3) + lb.field_a, (byte) -124);
                       }
                     }
-                    if (!this.field_j.c((byte) -72)) {
+                    if (!this.field_j.isRightPressed((byte) -72)) {
                       break regionExit2;
                     }
                     if (var8 * 7 >> 3 <= lb.field_a) {
@@ -451,7 +451,7 @@ final class vg {
                     break regionExit1;
                   }
                   if (var9 == 4) {
-                    if (!this.field_j.f(-9112)) {
+                    if (!this.field_j.isActivationRequested(-9112)) {
                       break regionExit2;
                     }
                     ByteArrayPoolSupport.a((byte) 83, FullscreenFocusCanvas.field_d[0]);
@@ -464,7 +464,7 @@ final class vg {
                     break regionExit1;
                   }
                   if (var9 == 7) {
-                    if (!(!this.field_j.f(-9112))) {
+                    if (!(!this.field_j.isActivationRequested(-9112))) {
                       ByteArrayPoolSupport.a((byte) 120, FullscreenFocusCanvas.field_d[0]);
                       if (hc.field_u == 0 &&
                         SecondaryNodeDeque.field_g == 0) {
@@ -487,7 +487,7 @@ final class vg {
                     break regionExit1;
                   }
                   if (var9 == 22) {
-                    if (!(!this.field_j.f(-9112))) {
+                    if (!(!this.field_j.isActivationRequested(-9112))) {
                       ByteArrayPoolSupport.a((byte) 127, FullscreenFocusCanvas.field_d[0]);
                       wc.field_d = 0;
                       qf.field_d = 0;
@@ -495,28 +495,28 @@ final class vg {
                     break regionExit1;
                   }
                   if (8 == var9) {
-                    if (!(!this.field_j.f(-9112))) {
+                    if (!(!this.field_j.isActivationRequested(-9112))) {
                       ByteArrayPoolSupport.a((byte) 92, FullscreenFocusCanvas.field_d[0]);
                       DisplayNameSelectionPanel.field_y = 0;
                     }
                     break regionExit1;
                   }
                   if (var9 == 9) {
-                    if (!(!this.field_j.f(-9112))) {
+                    if (!(!this.field_j.isActivationRequested(-9112))) {
                       ByteArrayPoolSupport.a((byte) 88, FullscreenFocusCanvas.field_d[0]);
                       DisplayNameSelectionPanel.field_y = 1;
                     }
                     break regionExit1;
                   }
                   if (var9 == 10) {
-                    if (!(!this.field_j.f(-9112))) {
+                    if (!(!this.field_j.isActivationRequested(-9112))) {
                       ByteArrayPoolSupport.a((byte) 105, FullscreenFocusCanvas.field_d[0]);
                       DisplayNameSelectionPanel.field_y = 2;
                     }
                     break regionExit1;
                   }
                   if (var9 == 15) {
-                    if (!(!this.field_j.f(-9112))) {
+                    if (!(!this.field_j.isActivationRequested(-9112))) {
                       ByteArrayPoolSupport.a((byte) 92, FullscreenFocusCanvas.field_d[0]);
                       if (4 != this.field_i &&
                         this.field_i != 2) {
@@ -530,10 +530,10 @@ final class vg {
                     break regionExit1;
                   }
                   if (var9 == 18) {
-                    if (!this.field_j.f(-9112)) {
+                    if (!this.field_j.isActivationRequested(-9112)) {
                       break regionExit2;
                     }
-                    if (!(!this.a(param1, false))) {
+                    if (!(!this.isOptionVisible(param1, false))) {
                       ByteArrayPoolSupport.a((byte) 105, FullscreenFocusCanvas.field_d[0]);
                       ra.field_a = ra.field_a - 1;
                       if ((ra.field_a == 0)) {
@@ -543,10 +543,10 @@ final class vg {
                     break regionExit1;
                   }
                   if (var9 == 19) {
-                    if (!this.field_j.f(-9112)) {
+                    if (!this.field_j.isActivationRequested(-9112)) {
                       break regionExit2;
                     }
-                    if (!(!this.a(param1, false))) {
+                    if (!(!this.isOptionVisible(param1, false))) {
                       ByteArrayPoolSupport.a((byte) 127, FullscreenFocusCanvas.field_d[0]);
                       ra.field_a = ra.field_a + 1;
                       if ((-1 + IntHashTable.field_b.length == ra.field_a)) {
@@ -561,7 +561,7 @@ final class vg {
                     break regionExit1;
                   }
                   if (var9 == 11) {
-                    if (!(!this.field_j.f(-9112))) {
+                    if (!(!this.field_j.isActivationRequested(-9112))) {
                       ByteArrayPoolSupport.a((byte) 106, FullscreenFocusCanvas.field_d[0]);
                       DraggableWidgetContainer.a((byte) 93, ha.b(125));
                     }
@@ -570,7 +570,7 @@ final class vg {
                   if (17 != var9) {
                     break regionExit1;
                   }
-                  if (this.field_j.d(104)) {
+                  if (this.field_j.isNextOptionRequested(104)) {
                     ByteArrayPoolSupport.a((byte) 120, FullscreenFocusCanvas.field_d[0]);
                     while (true) {
                       fieldTemp$0 = am.field_n + 1;
@@ -584,7 +584,7 @@ final class vg {
                       break;
                     }
                   }
-                  if (!this.field_j.a((byte) -112)) {
+                  if (!this.field_j.isPreviousOptionRequested((byte) -112)) {
                     break regionExit1;
                   }
                   ByteArrayPoolSupport.a((byte) 113, FullscreenFocusCanvas.field_d[0]);
@@ -601,7 +601,7 @@ final class vg {
                   }
                   break regionExit2;
                 }
-                if ((!(!this.field_j.f(-9112))) &&
+                if ((!(!this.field_j.isActivationRequested(-9112))) &&
                   ((var4 != 0))) {
                   ByteArrayPoolSupport.a((byte) 112, FullscreenFocusCanvas.field_d[0]);
                   wc.field_d = 0;
@@ -609,7 +609,7 @@ final class vg {
                 }
                 break regionExit1;
               }
-              if (!this.field_j.f(-9112)) {
+              if (!this.field_j.isActivationRequested(-9112)) {
                 break regionExit1;
               }
               if (var4 != 0) {
@@ -623,7 +623,7 @@ final class vg {
                 MidiNoteMask.a(17099, true, bd.field_u[1]);
               }
             } else {
-              if (!this.field_j.f(-9112)) {
+              if (!this.field_j.isActivationRequested(-9112)) {
                 break regionExit1;
               }
               if (var4 != 0) {
@@ -640,7 +640,7 @@ final class vg {
         }
     }
 
-    private final int b(int param0, int param1) {
+    private final int getOptionHeight(int param0, int param1) {
         if (param0 <= 100) {
           this.field_d = 62;
         }
@@ -650,17 +650,17 @@ final class vg {
         return fd.field_b[this.field_i];
     }
 
-    final void c(byte param0) {
+    final void updateMenuInput(byte param0) {
         int var3;
         var3 = Transmogrify.field_A ? 1 : 0;
         this.field_f = this.field_f + 1;
         while (pc.b(-128)) {
           if (13 != ch.field_d) {
-            this.b((byte) -120);
+            this.moveKeyboardSelection((byte) -120);
             if (this.field_j.field_d == -1) {
               continue;
             }
-            this.a(false, this.field_j.field_d, true);
+            this.handleOptionInput(false, this.field_j.field_d, true);
             continue;
           }
           if (this.field_i != 1 &&
@@ -682,11 +682,11 @@ final class vg {
           MidiNoteMask.a(17099, true, bd.field_u[6]);
         }
         if (param0 != 122) {
-          this.g(-27, -43);
+          this.drawHighscores(-27, -43);
         }
-        this.field_j.a(-107, this.a(TextLineMetrics.field_b, 1448, nk.field_c), this.a(PacketBuffer.field_j, 1448, bk.field_a));
+        this.field_j.updatePointerSelection(-107, this.findOptionAt(TextLineMetrics.field_b, 1448, nk.field_c), this.findOptionAt(PacketBuffer.field_j, 1448, bk.field_a));
         if (-1 != this.field_j.field_d) {
-          this.a(true, this.field_j.field_d, true);
+          this.handleOptionInput(true, this.field_j.field_d, true);
         }
         if (tg.field_d != 0) {
           this.field_h = nk.field_c;
@@ -694,7 +694,7 @@ final class vg {
         }
     }
 
-    final static boolean a(boolean param0, CharSequence param1, byte param2) {
+    final static boolean isValidPlayerName(boolean param0, CharSequence param1, byte param2) {
         int var6 = 0;
         RuntimeException stackIn_39_0 = null;
         StringBuilder stackIn_39_1 = null;
@@ -724,7 +724,7 @@ final class vg {
             if (!uf.a(var4.charAt(0), (byte) -56) &&
               !uf.a(var4.charAt(-1 + var4.length()), (byte) -104)) {
               if (param2 != 26) {
-                vg.clearStaticReferences((byte) -35);
+                GameMenuScreen.clearStaticReferences((byte) -35);
               }
               var5 = 0;
               for (var6 = 0; var6 < param1.length(); var6++) {
@@ -770,21 +770,21 @@ final class vg {
         field_a = null;
     }
 
-    private final int a(int param0, int param1) {
+    private final int getOptionRight(int param0, int param1) {
         if (this.field_i == 2 &&
           !IntrusiveDeque.b((byte) 94)) {
-          return 180 + this.a(param0, (byte) 123);
+          return 180 + this.getOptionLeft(param0, (byte) 123);
         }
         if (this.field_i == 3) {
-          return this.a(param0, (byte) 123) + 180;
+          return this.getOptionLeft(param0, (byte) 123) + 180;
         }
         if (param1 != 180) {
-          vg.a(127, 64, false, true, 96, 2, 81);
+          GameMenuScreen.sortRankingRows(127, 64, false, true, 96, 2, 81);
         }
         return fd.field_c[this.field_i];
     }
 
-    private final void g(int param0, int param1) {
+    private final void drawHighscores(int param0, int param1) {
         int var13_int = 0;
         String var3;
         int var4;
@@ -873,7 +873,7 @@ final class vg {
         }
     }
 
-    final void d(int param0, int param1) {
+    final void drawMenu(int param0, int param1) {
         boolean stackIn_10_0 = false;
         boolean stackIn_11_1 = false;
         boolean stackIn_13_2 = false;
@@ -902,10 +902,10 @@ final class vg {
         rk.field_r[this.field_i].drawOpaque(0, param1);
         if (this.field_i != 2) {
           if (3 == this.field_i) {
-            this.e(param1, -92);
+            this.drawHelpPage(param1, -92);
           } else {
             if (4 == this.field_i) {
-              this.a(false, -2, param1);
+              this.drawAchievementPanel(false, -2, param1);
             } else {
               if (this.field_i != 6) {
                 if (this.field_i == 5) {
@@ -941,30 +941,30 @@ final class vg {
                   IntrusiveNode.field_d.drawParagraph(var10, 150, var3, 341, var5Lifetime3, 0, -1, 1, 0, var4);
                 }
               } else {
-                this.a(true, -2, param1);
+                this.drawAchievementPanel(true, -2, param1);
               }
             }
           }
         } else {
-          this.g(param0 - 20002, param1);
+          this.drawHighscores(param0 - 20002, param1);
         }
         if (param0 != 20104) {
           return;
         }
         for (var3Lifetime1 = 0; this.field_j.field_a > var3Lifetime1; var3Lifetime1++) {
-          if (this.a(var3Lifetime1, false)) {
+          if (this.isOptionVisible(var3Lifetime1, false)) {
             stackIn_39_1 = (var3Lifetime1 == this.field_j.field_d);
-            this.a(stackIn_39_1, -118, param1, var3Lifetime1);
+            this.drawOption(stackIn_39_1, -118, param1, var3Lifetime1);
           }
         }
     }
 
-    private final void b(byte param0) {
+    private final void moveKeyboardSelection(byte param0) {
         int var3;
         var3 = Transmogrify.field_A ? 1 : 0;
         if (2 == this.field_i &&
           !IntrusiveDeque.b((byte) 114)) {
-          if (!this.field_j.b((byte) 117)) {
+          if (!this.field_j.isPointerHeld((byte) 117)) {
             if (ch.field_d == 96) {
               this.field_j.field_f = false;
               if (this.field_j.field_d > 0) {
@@ -1003,25 +1003,25 @@ final class vg {
               }
             }
           }
-          this.field_j.a(false);
+          this.field_j.captureCurrentKey(false);
           return;
         }
         if (this.field_i == 3) {
-          this.field_j.b(false);
+          this.field_j.handleHorizontalNavigation(false);
           if (ch.field_d != 96 &&
             ch.field_d != 97) {
             return;
           }
-          while (!this.a(this.field_j.field_d, false)) {
-            this.field_j.b(false);
+          while (!this.isOptionVisible(this.field_j.field_d, false)) {
+            this.field_j.handleHorizontalNavigation(false);
           }
           return;
         }
-        this.field_j.d((byte) -6);
+        this.field_j.handleVerticalNavigation((byte) -6);
         if (ch.field_d == 98 ||
           ch.field_d == 99) {
-          while (!this.a(this.field_j.field_d, false)) {
-            this.field_j.d((byte) -6);
+          while (!this.isOptionVisible(this.field_j.field_d, false)) {
+            this.field_j.handleVerticalNavigation((byte) -6);
           }
         }
         if (param0 != -120) {
@@ -1029,26 +1029,26 @@ final class vg {
         }
     }
 
-    vg(int param0) {
+    GameMenuScreen(int param0) {
         this.field_c = -1;
         this.field_d = -1;
         this.field_e = -1;
         this.field_i = param0;
-        this.field_j = new al(fd.field_h[param0].length);
+        this.field_j = new MenuSelectionInput(fd.field_h[param0].length);
     }
 
-    private final int a(int param0, int param1, int param2) {
+    private final int findOptionAt(int param0, int param1, int param2) {
         int var4 = 0;
         int var5;
         int var6;
         var6 = Transmogrify.field_A ? 1 : 0;
         for (var4 = 0; fd.field_h[this.field_i].length > var4; var4++) {
-          var5 = this.f(var4, 206);
-          if (this.a(var4, false) &&
-            param0 >= this.a(var4, (byte) 123) &&
-            param0 < this.a(var4, 180) &&
+          var5 = this.getOptionTop(var4, 206);
+          if (this.isOptionVisible(var4, false) &&
+            param0 >= this.getOptionLeft(var4, (byte) 123) &&
+            param0 < this.getOptionRight(var4, 180) &&
             var5 <= param2 &&
-            var5 + this.b(param1 ^ 1476, var4) > param2) {
+            var5 + this.getOptionHeight(param1 ^ 1476, var4) > param2) {
             return var4;
           }
         }
@@ -1058,7 +1058,7 @@ final class vg {
         return 99;
     }
 
-    final static void a(int param0, int param1, boolean param2, boolean param3, int param4, int param5, int param6) {
+    final static void sortRankingRows(int param0, int param1, boolean param2, boolean param3, int param4, int param5, int param6) {
         int var11 = 0;
         int incrementValue$0 = 0;
         int stackIn_24_0 = 0;
@@ -1111,8 +1111,8 @@ final class vg {
                 }
               }
             }
-            vg.a(param0, var8, true, param3, var9, param5, param6);
-            vg.a(param0, param1, param2, param3, param4, var8, var10);
+            GameMenuScreen.sortRankingRows(param0, var8, true, param3, var9, param5, param6);
+            GameMenuScreen.sortRankingRows(param0, param1, param2, param3, param4, var8, var10);
             return;
           }
           for (var7_intLifetime1 = -1 + param1; var7_intLifetime1 > param5; var7_intLifetime1--) {
@@ -1137,7 +1137,7 @@ final class vg {
         return param0 & param1;
     }
 
-    private final void a(boolean param0, int param1, int param2, int param3) {
+    private final void drawOption(boolean param0, int param1, int param2, int param3) {
         int stackIn_12_0 = 0;
         int stackIn_40_0 = 0;
         int var5;
@@ -1154,9 +1154,9 @@ final class vg {
         int var15;
         int var16;
         var16 = Transmogrify.field_A ? 1 : 0;
-        var5 = param2 + this.f(param3, 206);
-        var6 = this.a(param3, (byte) 123);
-        var7 = this.a(param3, 180);
+        var5 = param2 + this.getOptionTop(param3, 206);
+        var6 = this.getOptionLeft(param3, (byte) 123);
+        var7 = this.getOptionRight(param3, 180);
         var8 = fd.field_h[this.field_i][param3];
         var9 = de.field_c[var8];
         if (mg.field_d) {

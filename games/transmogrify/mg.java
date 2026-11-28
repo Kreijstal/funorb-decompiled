@@ -59,7 +59,7 @@ final class mg {
             }
           } else {
             var12 = var11 & 255;
-            var14[var10] = DiskArchiveRequest.bitwiseOr(vg.bitwiseAnd(var12 * var8 >> 8, 16711935), vg.bitwiseAnd(var9 * var12, 65280));
+            var14[var10] = DiskArchiveRequest.bitwiseOr(GameMenuScreen.bitwiseAnd(var12 * var8 >> 8, 16711935), GameMenuScreen.bitwiseAnd(var9 * var12, 65280));
           }
         }
         if (param2 == 3) {

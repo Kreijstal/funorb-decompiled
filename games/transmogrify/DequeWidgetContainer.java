@@ -345,7 +345,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           vf.field_a = pc.a("commonui", "jagex_logo_grey", param2, 113);
           mc.field_b = ContextualRuntimeException.a(param2, (byte) 125, "commonui", "button");
           ai.field_b = ProgressMessageDialog.a("commonui", param2, (byte) -46, "validation");
-          al.field_i = (BitmapFont) ((Object) ua.a(param2, "commonui", 32, param1, "arezzo12"));
+          MenuSelectionInput.field_i = (BitmapFont) ((Object) ua.a(param2, "commonui", 32, param1, "arezzo12"));
           vd.field_h = (BitmapFont) ((Object) ua.a(param2, "commonui", 32, param1, "arezzo14"));
           ArchiveRequest.field_q = (BitmapFont) ((Object) ua.a(param2, "commonui", param3 - 2394310, param1, "arezzo14bold"));
           var17 = new Sprite(param0.getFileByName("", (byte) 100, "button.gif"), (java.awt.Component) ((Object) AchievementNotice.field_k));

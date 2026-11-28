@@ -1806,7 +1806,7 @@ final class ContextualRuntimeException extends RuntimeException {
                 }
                 var2 = kb.a("waitingfor_graphics", (byte) 111);
                 if (null != var2) {
-                  vg.field_a = eg.a(119, var2);
+                  GameMenuScreen.field_a = eg.a(119, var2);
                 }
                 var2 = kb.a("waitingfor_models", (byte) 121);
                 if (var2 != null) {
@@ -2728,7 +2728,7 @@ final class ContextualRuntimeException extends RuntimeException {
                 }
                 var2 = kb.a("fs_button_members", (byte) 111);
                 if (null != var2) {
-                  vg.field_g = eg.a(123, var2);
+                  GameMenuScreen.field_g = eg.a(123, var2);
                 }
                 var2 = kb.a("fs_unavailable", (byte) 115);
                 if (var2 != null) {

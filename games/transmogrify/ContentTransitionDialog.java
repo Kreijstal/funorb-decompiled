@@ -5,7 +5,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     private int field_X;
     private wk field_W;
     private UiWidget field_V;
-    static al field_S;
+    static MenuSelectionInput field_S;
     private int field_ab;
     static int[] field_T;
     private int field_P;
@@ -182,7 +182,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           param1.removeFocusListener(ArchiveIndex.field_n);
           TileRack.field_b = -1;
           if (param0 < 36) {
-            field_S = (al) null;
+            field_S = (MenuSelectionInput) null;
           }
         } catch (RuntimeException runtimeException) {
           throw ch.wrapClientException((Throwable) ((Object) runtimeException), "a.UB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -235,6 +235,6 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
 
     static {
         field_Q = 20;
-        field_S = new al(2);
+        field_S = new MenuSelectionInput(2);
     }
 }

@@ -101,7 +101,7 @@ final class tf {
               qb.field_f[var5] = nc.field_r[var5];
             }
             qb.field_f[-3 + var4] = "";
-            qb.field_f[var4 - 2] = vg.field_g;
+            qb.field_f[var4 - 2] = GameMenuScreen.field_g;
             GameKeyHandler.field_a[var4 - 2] = 0;
             AccountServiceResult.field_d[0] = 4;
             qb.field_f[var4 - 1] = oe.field_a;
@@ -338,9 +338,9 @@ final class tf {
             var4Lifetime3++;
           }
           if (q.field_a != 2) {
-            bk.field_c.a(tl.a(196077633, PacketBuffer.field_j, bk.field_a), 0, (byte) -104, param1);
+            bk.field_c.resetSelection(tl.a(196077633, PacketBuffer.field_j, bk.field_a), 0, (byte) -104, param1);
           } else {
-            bk.field_c.a(-1, -1, (byte) 124, param1);
+            bk.field_c.resetSelection(-1, -1, (byte) 124, param1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

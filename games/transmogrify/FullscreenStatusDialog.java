@@ -68,8 +68,8 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var1_int = 0;
           var2 = 0;
           while (pc.b(-10)) {
-            bk.field_c.d((byte) -6);
-            if (bk.field_c.b(31552)) {
+            bk.field_c.handleVerticalNavigation((byte) -6);
+            if (bk.field_c.isAlternateActivationRequested(31552)) {
               var1_int = 1;
             }
             if (ch.field_d != 13) {
@@ -77,8 +77,8 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             }
             var2 = 1;
           }
-          bk.field_c.a(-112, tl.a(196077633, TextLineMetrics.field_b, nk.field_c), tl.a(196077633, PacketBuffer.field_j, bk.field_a));
-          if (bk.field_c.b(31552)) {
+          bk.field_c.updatePointerSelection(-112, tl.a(196077633, TextLineMetrics.field_b, nk.field_c), tl.a(196077633, PacketBuffer.field_j, bk.field_a));
+          if (bk.field_c.isAlternateActivationRequested(31552)) {
             var1_int = 1;
           }
           var3 = 0;
@@ -163,7 +163,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var4.field_p = 0;
           var4.field_h = 80;
           var4.field_n = 50;
-          var4.field_q = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(al.field_i, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
+          var4.field_q = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(MenuSelectionInput.field_i, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
           this.addChild(var4, (byte) -82);
           this.field_P = this.createCloseButton(oe.field_a, (WidgetEventListener) (this), -3);
           return;

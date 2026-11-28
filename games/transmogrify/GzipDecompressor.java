@@ -51,9 +51,9 @@ final class GzipDecompressor {
     final static void a(int param0) {
         fd.field_h[4] = new int[]{5};
         int var1 = -67 / ((param0 + 11) / 43);
-        MusicPatchPcmStream.field_l[4] = new vg(4);
+        MusicPatchPcmStream.field_l[4] = new GameMenuScreen(4);
         tg.a(2, 43, new int[]{8, 9, 10, 5}, (byte) 98, 400, 30, 396);
-        MusicPatchPcmStream.field_l[2] = new vg(2);
+        MusicPatchPcmStream.field_l[2] = new GameMenuScreen(2);
     }
 
     final static byte[] a(int param0, String param1) {
@@ -104,8 +104,8 @@ final class GzipDecompressor {
         ub.field_c.a(-100, lk.field_b);
         if (param0 == 5) {
           ub.field_c = null;
-          if (vg.field_b != null) {
-            vg.field_b.c((byte) -126);
+          if (GameMenuScreen.field_b != null) {
+            GameMenuScreen.field_b.c((byte) -126);
           }
           AchievementNotice.field_k.requestFocus();
           return;
@@ -113,8 +113,8 @@ final class GzipDecompressor {
         ResourceArchive var2 = (ResourceArchive) null;
         GzipDecompressor.a((ResourceArchive) null, (byte) 107);
         ub.field_c = null;
-        if (vg.field_b != null) {
-          vg.field_b.c((byte) -126);
+        if (GameMenuScreen.field_b != null) {
+          GameMenuScreen.field_b.c((byte) -126);
         }
         AchievementNotice.field_k.requestFocus();
     }

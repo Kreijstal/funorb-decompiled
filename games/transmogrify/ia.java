@@ -514,8 +514,8 @@ final class ia extends IntrusiveNode {
           scanLoop5: while (true) {
             if (!pc.b(-122)) {
               if (WordDictionary.field_e) {
-                ContentTransitionDialog.field_S.a(-127, kk.a(336, TextLineMetrics.field_b, nk.field_c), kk.a(336, PacketBuffer.field_j, bk.field_a));
-                if (ContentTransitionDialog.field_S.f(-9112)) {
+                ContentTransitionDialog.field_S.updatePointerSelection(-127, kk.a(336, TextLineMetrics.field_b, nk.field_c), kk.a(336, PacketBuffer.field_j, bk.field_a));
+                if (ContentTransitionDialog.field_S.isActivationRequested(-9112)) {
                   if (0 == ContentTransitionDialog.field_S.field_d) {
                     dc.submitWord(-22991, true);
                   }
@@ -656,8 +656,8 @@ final class ia extends IntrusiveNode {
               continue;
             }
             if (WordDictionary.field_e) {
-              ContentTransitionDialog.field_S.b(false);
-              if (!ContentTransitionDialog.field_S.f(-9112)) {
+              ContentTransitionDialog.field_S.handleHorizontalNavigation(false);
+              if (!ContentTransitionDialog.field_S.isActivationRequested(-9112)) {
                 continue;
               }
               if (0 == ContentTransitionDialog.field_S.field_d) {

@@ -263,46 +263,46 @@ final class MidiPcmStream extends PcmStream {
         var6Lifetime4 = (32739 & param1) >> 8;
         var7Lifetime3 = (8326702 & param1) >> 16;
         if (var6Lifetime4 == 0) {
-          this.field_K[var5Lifetime4] = (var7Lifetime3 << 14) + vg.bitwiseAnd(-2080769, this.field_K[var5Lifetime4]);
+          this.field_K[var5Lifetime4] = (var7Lifetime3 << 14) + GameMenuScreen.bitwiseAnd(-2080769, this.field_K[var5Lifetime4]);
         }
         if (var6Lifetime4 == 32) {
-          this.field_K[var5Lifetime4] = vg.bitwiseAnd(-16257, this.field_K[var5Lifetime4]) + (var7Lifetime3 << 7);
+          this.field_K[var5Lifetime4] = GameMenuScreen.bitwiseAnd(-16257, this.field_K[var5Lifetime4]) + (var7Lifetime3 << 7);
         }
         if (1 == var6Lifetime4) {
-          this.field_p[var5Lifetime4] = vg.bitwiseAnd(this.field_p[var5Lifetime4], -16257) + (var7Lifetime3 << 7);
+          this.field_p[var5Lifetime4] = GameMenuScreen.bitwiseAnd(this.field_p[var5Lifetime4], -16257) + (var7Lifetime3 << 7);
         }
         if (var6Lifetime4 == 33) {
-          this.field_p[var5Lifetime4] = vg.bitwiseAnd(-128, this.field_p[var5Lifetime4]) + var7Lifetime3;
+          this.field_p[var5Lifetime4] = GameMenuScreen.bitwiseAnd(-128, this.field_p[var5Lifetime4]) + var7Lifetime3;
         }
         if (5 == var6Lifetime4) {
-          this.field_y[var5Lifetime4] = vg.bitwiseAnd(this.field_y[var5Lifetime4], -16257) + (var7Lifetime3 << 7);
+          this.field_y[var5Lifetime4] = GameMenuScreen.bitwiseAnd(this.field_y[var5Lifetime4], -16257) + (var7Lifetime3 << 7);
         }
         if (var6Lifetime4 == 37) {
-          this.field_y[var5Lifetime4] = vg.bitwiseAnd(-128, this.field_y[var5Lifetime4]) + var7Lifetime3;
+          this.field_y[var5Lifetime4] = GameMenuScreen.bitwiseAnd(-128, this.field_y[var5Lifetime4]) + var7Lifetime3;
         }
         if (7 == var6Lifetime4) {
-          this.field_z[var5Lifetime4] = (var7Lifetime3 << 7) + vg.bitwiseAnd(this.field_z[var5Lifetime4], -16257);
+          this.field_z[var5Lifetime4] = (var7Lifetime3 << 7) + GameMenuScreen.bitwiseAnd(this.field_z[var5Lifetime4], -16257);
         }
         if (39 == var6Lifetime4) {
-          this.field_z[var5Lifetime4] = var7Lifetime3 + vg.bitwiseAnd(this.field_z[var5Lifetime4], -128);
+          this.field_z[var5Lifetime4] = var7Lifetime3 + GameMenuScreen.bitwiseAnd(this.field_z[var5Lifetime4], -128);
         }
         if (var6Lifetime4 == 10) {
-          this.field_N[var5Lifetime4] = vg.bitwiseAnd(this.field_N[var5Lifetime4], -16257) + (var7Lifetime3 << 7);
+          this.field_N[var5Lifetime4] = GameMenuScreen.bitwiseAnd(this.field_N[var5Lifetime4], -16257) + (var7Lifetime3 << 7);
         }
         if (var6Lifetime4 == 42) {
-          this.field_N[var5Lifetime4] = vg.bitwiseAnd(-128, this.field_N[var5Lifetime4]) + var7Lifetime3;
+          this.field_N[var5Lifetime4] = GameMenuScreen.bitwiseAnd(-128, this.field_N[var5Lifetime4]) + var7Lifetime3;
         }
         if (11 == var6Lifetime4) {
-          this.field_C[var5Lifetime4] = (var7Lifetime3 << 7) + vg.bitwiseAnd(this.field_C[var5Lifetime4], -16257);
+          this.field_C[var5Lifetime4] = (var7Lifetime3 << 7) + GameMenuScreen.bitwiseAnd(this.field_C[var5Lifetime4], -16257);
         }
         if (var6Lifetime4 == 43) {
-          this.field_C[var5Lifetime4] = var7Lifetime3 + vg.bitwiseAnd(-128, this.field_C[var5Lifetime4]);
+          this.field_C[var5Lifetime4] = var7Lifetime3 + GameMenuScreen.bitwiseAnd(-128, this.field_C[var5Lifetime4]);
         }
         if (var6Lifetime4 == 64) {
           if (var7Lifetime3 >= 64) {
             this.field_v[var5Lifetime4] = DiskArchiveRequest.bitwiseOr(this.field_v[var5Lifetime4], 1);
           } else {
-            this.field_v[var5Lifetime4] = vg.bitwiseAnd(this.field_v[var5Lifetime4], -2);
+            this.field_v[var5Lifetime4] = GameMenuScreen.bitwiseAnd(this.field_v[var5Lifetime4], -2);
           }
         }
         if (var6Lifetime4 == 65) {
@@ -310,20 +310,20 @@ final class MidiPcmStream extends PcmStream {
             this.field_v[var5Lifetime4] = DiskArchiveRequest.bitwiseOr(this.field_v[var5Lifetime4], 2);
           } else {
             this.releaseUnmappedVoices(-60, var5Lifetime4);
-            this.field_v[var5Lifetime4] = vg.bitwiseAnd(this.field_v[var5Lifetime4], -3);
+            this.field_v[var5Lifetime4] = GameMenuScreen.bitwiseAnd(this.field_v[var5Lifetime4], -3);
           }
         }
         if (var6Lifetime4 == 99) {
-          this.field_o[var5Lifetime4] = vg.bitwiseAnd(127, this.field_o[var5Lifetime4]) + (var7Lifetime3 << 7);
+          this.field_o[var5Lifetime4] = GameMenuScreen.bitwiseAnd(127, this.field_o[var5Lifetime4]) + (var7Lifetime3 << 7);
         }
         if (var6Lifetime4 == 98) {
-          this.field_o[var5Lifetime4] = vg.bitwiseAnd(this.field_o[var5Lifetime4], 16256) + var7Lifetime3;
+          this.field_o[var5Lifetime4] = GameMenuScreen.bitwiseAnd(this.field_o[var5Lifetime4], 16256) + var7Lifetime3;
         }
         if (var6Lifetime4 == 101) {
-          this.field_o[var5Lifetime4] = vg.bitwiseAnd(127, this.field_o[var5Lifetime4]) + 16384 + (var7Lifetime3 << 7);
+          this.field_o[var5Lifetime4] = GameMenuScreen.bitwiseAnd(127, this.field_o[var5Lifetime4]) + 16384 + (var7Lifetime3 << 7);
         }
         if (100 == var6Lifetime4) {
-          this.field_o[var5Lifetime4] = vg.bitwiseAnd(this.field_o[var5Lifetime4], 16256) + (16384 + var7Lifetime3);
+          this.field_o[var5Lifetime4] = GameMenuScreen.bitwiseAnd(this.field_o[var5Lifetime4], 16256) + (16384 + var7Lifetime3);
         }
         if (120 == var6Lifetime4) {
           this.removeChannelVoices(var5Lifetime4, (byte) 102);
@@ -337,25 +337,25 @@ final class MidiPcmStream extends PcmStream {
         if (var6Lifetime4 == 6) {
           var8 = this.field_o[var5Lifetime4];
           if (var8 == 16384) {
-            this.field_F[var5Lifetime4] = vg.bitwiseAnd(this.field_F[var5Lifetime4], -16257) + (var7Lifetime3 << 7);
+            this.field_F[var5Lifetime4] = GameMenuScreen.bitwiseAnd(this.field_F[var5Lifetime4], -16257) + (var7Lifetime3 << 7);
           }
         }
         if (38 == var6Lifetime4) {
           var8Lifetime1 = this.field_o[var5Lifetime4];
           if (var8Lifetime1 == 16384) {
-            this.field_F[var5Lifetime4] = vg.bitwiseAnd(this.field_F[var5Lifetime4], -128) + var7Lifetime3;
+            this.field_F[var5Lifetime4] = GameMenuScreen.bitwiseAnd(this.field_F[var5Lifetime4], -128) + var7Lifetime3;
           }
         }
         if (16 == var6Lifetime4) {
-          this.field_P[var5Lifetime4] = vg.bitwiseAnd(this.field_P[var5Lifetime4], -16257) + (var7Lifetime3 << 7);
+          this.field_P[var5Lifetime4] = GameMenuScreen.bitwiseAnd(this.field_P[var5Lifetime4], -16257) + (var7Lifetime3 << 7);
         }
         if (var6Lifetime4 == 48) {
-          this.field_P[var5Lifetime4] = vg.bitwiseAnd(-128, this.field_P[var5Lifetime4]) + var7Lifetime3;
+          this.field_P[var5Lifetime4] = GameMenuScreen.bitwiseAnd(-128, this.field_P[var5Lifetime4]) + var7Lifetime3;
         }
         if (var6Lifetime4 == 81) {
           if (64 > var7Lifetime3) {
             this.resetChannelVoicePhases(var5Lifetime4, 42);
-            this.field_v[var5Lifetime4] = vg.bitwiseAnd(this.field_v[var5Lifetime4], -5);
+            this.field_v[var5Lifetime4] = GameMenuScreen.bitwiseAnd(this.field_v[var5Lifetime4], -5);
           } else {
             this.field_v[var5Lifetime4] = DiskArchiveRequest.bitwiseOr(this.field_v[var5Lifetime4], 4);
           }
@@ -371,7 +371,7 @@ final class MidiPcmStream extends PcmStream {
 
     private final void setDefaultProgram(int param0, int param1, int param2) {
         this.field_G[param2] = param1;
-        this.field_K[param2] = vg.bitwiseAnd(param1, -128);
+        this.field_K[param2] = GameMenuScreen.bitwiseAnd(param1, -128);
         this.setProgram(param1, param2, 73);
         if (param0 != 14731) {
           this.firstChildStream();
@@ -609,7 +609,7 @@ final class MidiPcmStream extends PcmStream {
         int var5 = 0;
         var3Lifetime1 = var5;
         while (var5 < 16) {
-          this.field_K[var5] = vg.bitwiseAnd(this.field_G[var5], -128);
+          this.field_K[var5] = GameMenuScreen.bitwiseAnd(this.field_G[var5], -128);
           var5++;
         }
     }

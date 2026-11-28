@@ -25,7 +25,7 @@ final class wh extends InteractiveWidget {
         GameApplet.field_i.field_e = 4;
         GameApplet.field_i.field_l = 0;
         GameApplet.field_i.field_j = 14;
-        GameApplet.field_i.field_m = al.field_i;
+        GameApplet.field_i.field_m = MenuSelectionInput.field_i;
         GameApplet.field_i.field_g = 7697781;
         GameApplet.field_i.field_i = 5;
         var1Lifetime1 = 40 / ((param0 - 72) / 54);

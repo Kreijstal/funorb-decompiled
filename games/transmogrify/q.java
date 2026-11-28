@@ -41,7 +41,7 @@ final class q {
           if (param2 <= 2) {
             q.a(-2);
           }
-          if (!vg.a(param1, param0, (byte) 26)) {
+          if (!GameMenuScreen.isValidPlayerName(param1, param0, (byte) 26)) {
             return false;
           }
           var3_int = 0;

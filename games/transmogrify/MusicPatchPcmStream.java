@@ -4,7 +4,7 @@
 final class MusicPatchPcmStream extends PcmStream {
     static boolean field_n;
     static boolean field_k;
-    static vg[] field_l;
+    static GameMenuScreen[] field_l;
     static String field_p;
     IntrusiveDeque field_q;
     private MidiPcmStream field_o;
@@ -706,7 +706,7 @@ final class MusicPatchPcmStream extends PcmStream {
     }
 
     static {
-        field_l = new vg[8];
+        field_l = new GameMenuScreen[8];
         field_p = "Make your word here ... Make your word here ...";
         field_n = false;
     }

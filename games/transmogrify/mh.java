@@ -165,7 +165,7 @@ final class mh {
           return od.field_h;
         }
         if (!RasterBuffer.field_c.ensureIndexLoaded((byte) -124)) {
-          return vg.field_a;
+          return GameMenuScreen.field_a;
         }
         if (!RasterBuffer.field_c.tryLoadGroupByName((byte) 120, "commonui")) {
           return aa.field_f + " - " + RasterBuffer.field_c.getGroupLoadPercentByName(0, "commonui") + "%";

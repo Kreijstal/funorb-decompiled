@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class bk {
-    static al field_c;
+    static MenuSelectionInput field_c;
     private DualLinkNode field_b;
     private DualLinkNode field_e;
     static int field_d;
@@ -133,7 +133,7 @@ final class bk {
     }
 
     static {
-        field_c = new al(1);
+        field_c = new MenuSelectionInput(1);
         field_d = 50;
         field_a = 0;
     }

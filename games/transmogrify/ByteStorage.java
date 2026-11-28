@@ -96,7 +96,7 @@ abstract class ByteStorage {
             var2 = 0;
           }
         } else {
-          if (vg.field_b == null) {
+          if (GameMenuScreen.field_b == null) {
             ub.field_c = ql.a(0, 0, lk.field_b, 0, 640, 480);
             if (null != ub.field_c) {
               var2 = 2;
@@ -105,7 +105,7 @@ abstract class ByteStorage {
               var2 = 3;
             }
           } else {
-            ub.field_c = vg.field_b.d((byte) -18);
+            ub.field_c = GameMenuScreen.field_b.d((byte) -18);
             MusicPatchNode.a(-14226, 2);
             if (null != ub.field_c) {
               var2 = 2;
@@ -115,7 +115,7 @@ abstract class ByteStorage {
             }
           }
         }
-        if (null == vg.field_b &&
+        if (null == GameMenuScreen.field_b &&
           wc.field_b) {
           tf.a((byte) 46, param1, var2);
         }

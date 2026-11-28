@@ -38,7 +38,7 @@ final class dc {
             WordDictionary.field_e = stackIn_8_0;
             if (WordDictionary.field_e) {
               ByteArrayPoolSupport.a((byte) 115, FullscreenFocusCanvas.field_d[7]);
-              ContentTransitionDialog.field_S.a(kk.a(param0 + 23327, PacketBuffer.field_j, bk.field_a), 1, (byte) -112, param1);
+              ContentTransitionDialog.field_S.resetSelection(kk.a(param0 + 23327, PacketBuffer.field_j, bk.field_a), 1, (byte) -112, param1);
               return;
             }
           }
