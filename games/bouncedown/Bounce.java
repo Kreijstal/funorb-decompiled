@@ -171,7 +171,7 @@ public final class Bounce extends GameClient {
           wa.clearStaticReferences(-13268);
           ub.clearStaticReferences((byte) -104);
           mi.clearStaticReferences((byte) -122);
-          fd.a(false);
+          fd.clearAudioAndLoginSharedReferences(false);
           NineSliceSprite.clearStaticText((byte) -59);
           oc.clearStaticReferences(false);
           BitmapFont.clearStaticReferences();
@@ -216,7 +216,7 @@ public final class Bounce extends GameClient {
           IntHashTable.clearStaticReferences(-87);
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.resetStaticState((byte) 105);
-          hh.resetStaticState(false);
+          ReflectionCheck.resetStaticState(false);
           ByteArrayPoolSupport.clearStaticReferences(true);
           dl.clearStaticReferences((byte) 94);
           vb.clearStaticReferences(119);
@@ -253,7 +253,7 @@ public final class Bounce extends GameClient {
           NameSuggestionsPanel.clearStaticReferences(true);
           RichTextWidget.clearStaticReferences((byte) -6);
           ValidationStatusIcon.clearStaticReferences((byte) -59);
-          ff.a(-22756);
+          ToggleButton.clearToggleButtonSharedReferences(-22756);
           TextFieldValidator.clearDeclaredStaticReferences(24562);
           nb.clearStaticReferences(120);
           RegistrationAgreementPane.clearStaticReferences(true);
@@ -285,7 +285,7 @@ public final class Bounce extends GameClient {
           wg.clearStaticReferences(13922);
           pj.clearStaticReferences(-4);
           AlphaWidgetContainer.clearStaticReferences(-32572);
-          fb.d(4);
+          SocialListEntry.clearSocialListSharedReferences(4);
           qg.clearStaticReferences((byte) 57);
           ld.clearStaticReferences(false);
           ke.a(-196);
@@ -426,11 +426,11 @@ public final class Bounce extends GameClient {
             l.field_c = l.field_c - DefaultTextWidgetRenderer.field_e;
             ViewportControllerSupport.field_a = ViewportControllerSupport.field_a + 1;
           }
-          if (fb.field_nb) {
+          if (SocialListEntry.field_nb) {
             if (RichTextWidget.d((byte) -18)) {
               AccountNameAvailabilityValidator.requestFullscreen(30432);
             }
-            fb.field_nb = false;
+            SocialListEntry.field_nb = false;
           }
           if (LoginPanel.field_F.beginForward((byte) -75) != null) {
             fieldTemp$0 = this.field_H + 1;
@@ -444,11 +444,11 @@ public final class Bounce extends GameClient {
           if (ae.field_f >= 256) {
             ae.field_f = ae.field_f - 256;
           }
-          ff.field_C = ff.field_C + 0.1;
-          if (256.0 <= ff.field_C) {
-            ff.field_C = ff.field_C - 256.0;
+          ToggleButton.field_C = ToggleButton.field_C + 0.1;
+          if (256.0 <= ToggleButton.field_C) {
+            ToggleButton.field_C = ToggleButton.field_C - 256.0;
           }
-          WeightedCacheEntry.field_n = -16 + (int)(16.0 * Math.sin(ff.field_C));
+          WeightedCacheEntry.field_n = -16 + (int)(16.0 * Math.sin(ToggleButton.field_C));
           SoundCache.field_a = SoundCache.field_a + 1;
           qa.field_h = qa.field_h + 1;
           if (SoundCache.field_a >= 256) {
@@ -950,7 +950,7 @@ public final class Bounce extends GameClient {
                 }
                 if (4 == var2_int) {
                   nl.a((byte) 122);
-                  fb.field_nb = true;
+                  SocialListEntry.field_nb = true;
                 }
                 return;
               }
@@ -1221,12 +1221,12 @@ public final class Bounce extends GameClient {
             }
             if (DelayedIncomingPacket.field_j != null && (!DelayedIncomingPacket.field_j.ensureIndexLoaded(param1 - 3219) ||
               !DelayedIncomingPacket.field_j.tryLoadGroupByName("basic", false))) {
-              AgeValidator.setLoadingProgress(fb.a((byte) -67, dk.field_b, fi.field_a, DelayedIncomingPacket.field_j, "basic"), -39, 60.0f);
+              AgeValidator.setLoadingProgress(SocialListEntry.formatArchiveLoadingMessage((byte) -67, dk.field_b, fi.field_a, DelayedIncomingPacket.field_j, "basic"), -39, 60.0f);
               return;
             }
             if (va.field_c != null && (!va.field_c.ensureIndexLoaded(param1 - 3244) ||
               !va.field_c.tryLoadAllGroups((byte) -46))) {
-              AgeValidator.setLoadingProgress(fb.a((byte) -92, AccountNameAvailabilityValidator.field_k, RichTextWidget.field_B, va.field_c, ""), param1 ^ -3159, 80.0f);
+              AgeValidator.setLoadingProgress(SocialListEntry.formatArchiveLoadingMessage((byte) -92, AccountNameAvailabilityValidator.field_k, RichTextWidget.field_B, va.field_c, ""), param1 ^ -3159, 80.0f);
               return;
             }
             if (!param0) {
@@ -1419,7 +1419,7 @@ public final class Bounce extends GameClient {
         try {
           ld.field_l.setChannelProgram((byte) 114, 128, 9);
           LoginCredentialsFactory.field_d.setRootStream(ld.field_l);
-          ff.field_C = 0.0;
+          ToggleButton.field_C = 0.0;
           WeightedCacheEntry.field_n = 0;
           this.a(true, false, 22422, false, false);
         } catch (RuntimeException runtimeException) {

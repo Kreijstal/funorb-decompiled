@@ -194,7 +194,7 @@ final class AsyncAssetDownload implements Runnable {
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3 = hh.field_p;
+          var3 = ReflectionCheck.field_p;
           var3.writeCipheredByte(true, param2);
           var3.writeByte(5, (byte) 98);
           var3.writeByte(0, (byte) 65);

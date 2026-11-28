@@ -9,7 +9,7 @@ final class pj implements WidgetRenderer {
     final static void a(ResourceArchive param0, int param1, boolean param2, PcmStreamMixer param3) {
         try {
           WidgetTheme.field_i = param1 * AccountNameAvailabilityValidator.getTickRate(66) / 1000;
-          fd.a(param0, -1);
+          fd.preloadLogoAudio(param0, -1);
           LoginPanel.a((byte) -116, param0);
           ub.a((byte) -32, param0);
           if (param2) {

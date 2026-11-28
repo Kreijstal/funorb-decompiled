@@ -652,6 +652,14 @@
       "renamedSymbol": "C:NanoFrameTimer"
     },
     {
+      "symbol": "C:fb",
+      "originalName": "fb",
+      "to": "SocialListEntry",
+      "evidence": "Stores display names and insertion order for the entries populated from the friends and ignore lists.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:SocialListEntry"
+    },
+    {
       "symbol": "C:fc",
       "originalName": "fc",
       "to": "WidgetRenderer",
@@ -666,6 +674,14 @@
       "evidence": "Initializes shared widget renderers and fonts, and paints single-line and wrapped tooltip backgrounds and text.",
       "confidence": "reviewed",
       "renamedSymbol": "C:WidgetTheme"
+    },
+    {
+      "symbol": "C:ff",
+      "originalName": "ff",
+      "to": "ToggleButton",
+      "evidence": "Extends the basic button with a selected flag that flips before dispatching activation.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:ToggleButton"
     },
     {
       "symbol": "C:fg",
@@ -802,6 +818,14 @@
       "evidence": "Checks that the age input parses as an integer in the supported range and supplies feedback for invalid input.",
       "confidence": "reviewed",
       "renamedSymbol": "C:AgeValidator"
+    },
+    {
+      "symbol": "C:hh",
+      "originalName": "hh",
+      "to": "ReflectionCheck",
+      "evidence": "Holds the count, command ID, serialized arguments, and pending field and method lookups for a reflection check.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:ReflectionCheck"
     },
     {
       "symbol": "C:hl",
@@ -4660,12 +4684,36 @@
       "renamedSymbol": "M:fa.correctedCurrentTimeMillis(I)J"
     },
     {
+      "symbol": "M:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;",
+      "originalName": "a",
+      "to": "formatArchiveLoadingMessage",
+      "evidence": "Source-purpose review: Returns the initial loading status or appends a percentage for the named group once the archive is ready.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:SocialListEntry.formatArchiveLoadingMessage(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;"
+    },
+    {
       "symbol": "M:fb.a(Ljava/awt/Component;B)V",
       "originalName": "a",
       "to": "attachMouseListeners",
       "evidence": "Source-purpose review: Attaches the game mouse, motion and focus listeners to the supplied component.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:fb.attachMouseListeners(Ljava/awt/Component;B)V"
+      "renamedSymbol": "M:SocialListEntry.attachMouseListeners(Ljava/awt/Component;B)V"
+    },
+    {
+      "symbol": "M:fb.d(I)V",
+      "originalName": "d",
+      "to": "clearSocialListSharedReferences",
+      "evidence": "Source-purpose review: Clears the class-owned references to the downloaded data, progress tracker, and render helper during teardown.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:SocialListEntry.clearSocialListSharedReferences(I)V"
+    },
+    {
+      "symbol": "M:fb.e(B)Z",
+      "originalName": "e",
+      "to": "hasReadyReflectionCheck",
+      "evidence": "Source-purpose review: Tests the first queued check and returns false while any of its field or method lookups is pending.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:SocialListEntry.hasReadyReflectionCheck(B)Z"
     },
     {
       "symbol": "M:fc.a(ILlk;BZI)V",
@@ -4674,6 +4722,30 @@
       "evidence": "Source-purpose review: Paints the supplied widget at its origin. The base widget chooses when to call the painter and supplies the render flag.",
       "confidence": "reviewed",
       "renamedSymbol": "M:WidgetRenderer.paintWidget(ILUiWidget;BZI)V"
+    },
+    {
+      "symbol": "M:fd.a(Lgk;I)V",
+      "originalName": "a",
+      "to": "preloadLogoAudio",
+      "evidence": "Source-purpose review: Loads the shared Vorbis headers and preloads the compressed audio track used for the client logo.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:fd.preloadLogoAudio(LResourceArchive;I)V"
+    },
+    {
+      "symbol": "M:fd.a(Z)V",
+      "originalName": "a",
+      "to": "clearAudioAndLoginSharedReferences",
+      "evidence": "Source-purpose review: Releases the three class-owned static resources on shutdown.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:fd.clearAudioAndLoginSharedReferences(Z)V"
+    },
+    {
+      "symbol": "M:fd.c(B)Ljava/lang/String;",
+      "originalName": "c",
+      "to": "getPrefilledLoginName",
+      "evidence": "Source-purpose review: Returns the current login form name or its saved fallback for the login dialog.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:fd.getPrefilledLoginName(B)Ljava/lang/String;"
     },
     {
       "symbol": "M:fe.a(BLjava/lang/String;II)V",
@@ -4732,12 +4804,36 @@
       "renamedSymbol": "M:WidgetTheme.drawWrappedTooltip(Ljava/lang/String;IIZ)V"
     },
     {
+      "symbol": "M:ff.a(I)V",
+      "originalName": "a",
+      "to": "clearToggleButtonSharedReferences",
+      "evidence": "Source-purpose review: Clears the toggle button class’s shared reference during teardown.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ToggleButton.clearToggleButtonSharedReferences(I)V"
+    },
+    {
       "symbol": "M:ff.a(IIBI)V",
       "originalName": "a",
       "to": "activateFromInput",
       "evidence": "Source-purpose review: Dispatches activation for the received input. Overrides invoke the base dispatch and can also process subtype behavior such as a selected text link.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:ff.activateFromInput(IIBI)V"
+      "renamedSymbol": "M:ToggleButton.activateFromInput(IIBI)V"
+    },
+    {
+      "symbol": "M:ff.a(Ljava/lang/String;Lgk;BLjava/lang/String;)[Lwe;",
+      "originalName": "a",
+      "to": "loadIndexedSpritesByName",
+      "evidence": "Source-purpose review: Resolves archive group and file names before loading the indexed sprite array.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ToggleButton.loadIndexedSpritesByName(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;"
+    },
+    {
+      "symbol": "M:ff.a(ZIII)I",
+      "originalName": "a",
+      "to": "pollAccountScreenAction",
+      "evidence": "Source-purpose review: Returns the selected action from the account screen poller.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ToggleButton.pollAccountScreenAction(ZIII)I"
     },
     {
       "symbol": "M:fg.a()V",
@@ -5732,12 +5828,52 @@
       "renamedSymbol": "M:AgeValidator.readLocalPlayerDisplayName(B)V"
     },
     {
+      "symbol": "M:hh.a(ILjava/lang/String;)V",
+      "originalName": "a",
+      "to": "setLoginDisplayName",
+      "evidence": "Source-purpose review: Stores the submitted display name for optional serialization into the login packet.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ReflectionCheck.setLoginDisplayName(ILjava/lang/String;)V"
+    },
+    {
+      "symbol": "M:hh.a(Lve;Lve;B)I",
+      "originalName": "a",
+      "to": "pollLoginCredentials",
+      "evidence": "Source-purpose review: Delegates the name and password to the shared account poller without a registration email and returns the login status.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ReflectionCheck.pollLoginCredentials(LLoginNameValue;LLoginNameValue;B)I"
+    },
+    {
       "symbol": "M:hh.a(Z)V",
       "originalName": "a",
       "to": "resetStaticState",
       "evidence": "Source-purpose review: Resets declared static state through 7 null-reference stores and 1 primitive-literal stores. Source-bound effect grammar permits primitive guard/local expressions and conditional returns only,with no foreign fields/array effects/external calls;all bound stores/static ownership verified. Preserve full primitive domains,original literal values including nonzero guard-path writes,all conditional paths,casts,write/evaluation/allocation/exception order and modifiers. Parser passed11positive/20hostile fixtures;27representative bodies25callers human-reviewed. Purpose synonym avoids inherited/same-signature collisions;existing meaningful names preserved.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:hh.resetStaticState(Z)V"
+      "renamedSymbol": "M:ReflectionCheck.resetStaticState(Z)V"
+    },
+    {
+      "symbol": "M:hh.b(B)V",
+      "originalName": "b",
+      "to": "closeClientCacheResources",
+      "evidence": "Source-purpose review: Closes the client cache metadata and each archive index file during shutdown.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ReflectionCheck.closeClientCacheResources(B)V"
+    },
+    {
+      "symbol": "M:hh.b(IIIII)V",
+      "originalName": "b",
+      "to": "setSceneViewportBounds",
+      "evidence": "Source-purpose review: Stores the near and far bounds of both viewport axes using the origin and span computed by callers.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ReflectionCheck.setSceneViewportBounds(IIIII)V"
+    },
+    {
+      "symbol": "M:hh.c(B)V",
+      "originalName": "c",
+      "to": "requestQuitToWebsite",
+      "evidence": "Source-purpose review: Queues the menu action selected by the login dialog’s Quit to website button.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ReflectionCheck.requestQuitToWebsite(B)V"
     },
     {
       "symbol": "M:hj.$cfr$intArgs$a$d6db22f779ae(ZILjk;II)V",
@@ -14397,9 +14533,9 @@
     },
     {
       "symbol": "C:fb",
-      "renamedSymbol": "C:fb",
+      "renamedSymbol": "C:SocialListEntry",
       "originalName": "fb",
-      "renamedName": "fb",
+      "renamedName": "SocialListEntry",
       "declaration": {
         "file": "fb.java",
         "start": 50,
@@ -14441,9 +14577,9 @@
     },
     {
       "symbol": "C:ff",
-      "renamedSymbol": "C:ff",
+      "renamedSymbol": "C:ToggleButton",
       "originalName": "ff",
-      "renamedName": "ff",
+      "renamedName": "ToggleButton",
       "declaration": {
         "file": "ff.java",
         "start": 50,
@@ -14738,9 +14874,9 @@
     },
     {
       "symbol": "C:hh",
-      "renamedSymbol": "C:hh",
+      "renamedSymbol": "C:ReflectionCheck",
       "originalName": "hh",
-      "renamedName": "hh",
+      "renamedName": "ReflectionCheck",
       "declaration": {
         "file": "hh.java",
         "start": 69,
@@ -20821,7 +20957,7 @@
     },
     {
       "symbol": "F:fb.field_jb:Lwi;",
-      "renamedSymbol": "F:fb.field_jb:LPacketBuffer;",
+      "renamedSymbol": "F:SocialListEntry.field_jb:LPacketBuffer;",
       "originalName": "field_jb",
       "renamedName": "field_jb",
       "declaration": {
@@ -20832,7 +20968,7 @@
     },
     {
       "symbol": "F:fb.field_kb:Ljava/lang/String;",
-      "renamedSymbol": "F:fb.field_kb:Ljava/lang/String;",
+      "renamedSymbol": "F:SocialListEntry.field_kb:Ljava/lang/String;",
       "originalName": "field_kb",
       "renamedName": "field_kb",
       "declaration": {
@@ -20843,7 +20979,7 @@
     },
     {
       "symbol": "F:fb.field_lb:Lgi;",
-      "renamedSymbol": "F:fb.field_lb:LArchiveLoadProgress;",
+      "renamedSymbol": "F:SocialListEntry.field_lb:LArchiveLoadProgress;",
       "originalName": "field_lb",
       "renamedName": "field_lb",
       "declaration": {
@@ -20854,7 +20990,7 @@
     },
     {
       "symbol": "F:fb.field_mb:I",
-      "renamedSymbol": "F:fb.field_mb:I",
+      "renamedSymbol": "F:SocialListEntry.field_mb:I",
       "originalName": "field_mb",
       "renamedName": "field_mb",
       "declaration": {
@@ -20865,7 +21001,7 @@
     },
     {
       "symbol": "F:fb.field_nb:Z",
-      "renamedSymbol": "F:fb.field_nb:Z",
+      "renamedSymbol": "F:SocialListEntry.field_nb:Z",
       "originalName": "field_nb",
       "renamedName": "field_nb",
       "declaration": {
@@ -20876,7 +21012,7 @@
     },
     {
       "symbol": "F:fb.field_ob:Ljava/lang/String;",
-      "renamedSymbol": "F:fb.field_ob:Ljava/lang/String;",
+      "renamedSymbol": "F:SocialListEntry.field_ob:Ljava/lang/String;",
       "originalName": "field_ob",
       "renamedName": "field_ob",
       "declaration": {
@@ -20887,7 +21023,7 @@
     },
     {
       "symbol": "F:fb.field_pb:Leh;",
-      "renamedSymbol": "F:fb.field_pb:LQuickChatCommandType;",
+      "renamedSymbol": "F:SocialListEntry.field_pb:LQuickChatCommandType;",
       "originalName": "field_pb",
       "renamedName": "field_pb",
       "declaration": {
@@ -21118,7 +21254,7 @@
     },
     {
       "symbol": "F:ff.field_C:D",
-      "renamedSymbol": "F:ff.field_C:D",
+      "renamedSymbol": "F:ToggleButton.field_C:D",
       "originalName": "field_C",
       "renamedName": "field_C",
       "declaration": {
@@ -21129,7 +21265,7 @@
     },
     {
       "symbol": "F:ff.field_D:Lsg;",
-      "renamedSymbol": "F:ff.field_D:LFrameTimer;",
+      "renamedSymbol": "F:ToggleButton.field_D:LFrameTimer;",
       "originalName": "field_D",
       "renamedName": "field_D",
       "declaration": {
@@ -22317,7 +22453,7 @@
     },
     {
       "symbol": "F:gh.field_G:Lff;",
-      "renamedSymbol": "F:AccountRegistrationPanel.field_G:Lff;",
+      "renamedSymbol": "F:AccountRegistrationPanel.field_G:LToggleButton;",
       "originalName": "field_G",
       "renamedName": "field_G",
       "declaration": {
@@ -23241,7 +23377,7 @@
     },
     {
       "symbol": "F:hh.field_g:I",
-      "renamedSymbol": "F:hh.field_g:I",
+      "renamedSymbol": "F:ReflectionCheck.field_g:I",
       "originalName": "field_g",
       "renamedName": "field_g",
       "declaration": {
@@ -23252,7 +23388,7 @@
     },
     {
       "symbol": "F:hh.field_h:[I",
-      "renamedSymbol": "F:hh.field_h:[I",
+      "renamedSymbol": "F:ReflectionCheck.field_h:[I",
       "originalName": "field_h",
       "renamedName": "field_h",
       "declaration": {
@@ -23263,7 +23399,7 @@
     },
     {
       "symbol": "F:hh.field_i:[I",
-      "renamedSymbol": "F:hh.field_i:[I",
+      "renamedSymbol": "F:ReflectionCheck.field_i:[I",
       "originalName": "field_i",
       "renamedName": "field_i",
       "declaration": {
@@ -23274,7 +23410,7 @@
     },
     {
       "symbol": "F:hh.field_j:I",
-      "renamedSymbol": "F:hh.field_j:I",
+      "renamedSymbol": "F:ReflectionCheck.field_j:I",
       "originalName": "field_j",
       "renamedName": "field_j",
       "declaration": {
@@ -23285,7 +23421,7 @@
     },
     {
       "symbol": "F:hh.field_k:Z",
-      "renamedSymbol": "F:hh.field_k:Z",
+      "renamedSymbol": "F:ReflectionCheck.field_k:Z",
       "originalName": "field_k",
       "renamedName": "field_k",
       "declaration": {
@@ -23296,7 +23432,7 @@
     },
     {
       "symbol": "F:hh.field_l:[I",
-      "renamedSymbol": "F:hh.field_l:[I",
+      "renamedSymbol": "F:ReflectionCheck.field_l:[I",
       "originalName": "field_l",
       "renamedName": "field_l",
       "declaration": {
@@ -23307,7 +23443,7 @@
     },
     {
       "symbol": "F:hh.field_m:[[[B",
-      "renamedSymbol": "F:hh.field_m:[[[B",
+      "renamedSymbol": "F:ReflectionCheck.field_m:[[[B",
       "originalName": "field_m",
       "renamedName": "field_m",
       "declaration": {
@@ -23318,7 +23454,7 @@
     },
     {
       "symbol": "F:hh.field_n:[Lmk;",
-      "renamedSymbol": "F:hh.field_n:[LPlatformTask;",
+      "renamedSymbol": "F:ReflectionCheck.field_n:[LPlatformTask;",
       "originalName": "field_n",
       "renamedName": "field_n",
       "declaration": {
@@ -23329,7 +23465,7 @@
     },
     {
       "symbol": "F:hh.field_o:[I",
-      "renamedSymbol": "F:hh.field_o:[I",
+      "renamedSymbol": "F:ReflectionCheck.field_o:[I",
       "originalName": "field_o",
       "renamedName": "field_o",
       "declaration": {
@@ -23340,7 +23476,7 @@
     },
     {
       "symbol": "F:hh.field_p:Lii;",
-      "renamedSymbol": "F:hh.field_p:LCipherPacketBuffer;",
+      "renamedSymbol": "F:ReflectionCheck.field_p:LCipherPacketBuffer;",
       "originalName": "field_p",
       "renamedName": "field_p",
       "declaration": {
@@ -23351,7 +23487,7 @@
     },
     {
       "symbol": "F:hh.field_q:[B",
-      "renamedSymbol": "F:hh.field_q:[B",
+      "renamedSymbol": "F:ReflectionCheck.field_q:[B",
       "originalName": "field_q",
       "renamedName": "field_q",
       "declaration": {
@@ -23362,7 +23498,7 @@
     },
     {
       "symbol": "F:hh.field_r:[[B",
-      "renamedSymbol": "F:hh.field_r:[[B",
+      "renamedSymbol": "F:ReflectionCheck.field_r:[[B",
       "originalName": "field_r",
       "renamedName": "field_r",
       "declaration": {
@@ -23373,7 +23509,7 @@
     },
     {
       "symbol": "F:hh.field_s:[Lmk;",
-      "renamedSymbol": "F:hh.field_s:[LPlatformTask;",
+      "renamedSymbol": "F:ReflectionCheck.field_s:[LPlatformTask;",
       "originalName": "field_s",
       "renamedName": "field_s",
       "declaration": {
@@ -62291,7 +62427,7 @@
     },
     {
       "symbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;#0",
-      "renamedSymbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#0",
+      "renamedSymbol": "L:SocialListEntry.formatArchiveLoadingMessage(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#0",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -62302,7 +62438,7 @@
     },
     {
       "symbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;#1",
-      "renamedSymbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#1",
+      "renamedSymbol": "L:SocialListEntry.formatArchiveLoadingMessage(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#1",
       "originalName": "stackIn_5_0",
       "renamedName": "stackIn_5_0",
       "declaration": {
@@ -62313,7 +62449,7 @@
     },
     {
       "symbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;#10",
-      "renamedSymbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#10",
+      "renamedSymbol": "L:SocialListEntry.formatArchiveLoadingMessage(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#10",
       "originalName": "stackIn_19_1",
       "renamedName": "stackIn_19_1",
       "declaration": {
@@ -62324,7 +62460,7 @@
     },
     {
       "symbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;#11",
-      "renamedSymbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#11",
+      "renamedSymbol": "L:SocialListEntry.formatArchiveLoadingMessage(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#11",
       "originalName": "stackIn_20_2",
       "renamedName": "stackIn_20_2",
       "declaration": {
@@ -62335,7 +62471,7 @@
     },
     {
       "symbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;#12",
-      "renamedSymbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#12",
+      "renamedSymbol": "L:SocialListEntry.formatArchiveLoadingMessage(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#12",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -62346,7 +62482,7 @@
     },
     {
       "symbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;#13",
-      "renamedSymbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#13",
+      "renamedSymbol": "L:SocialListEntry.formatArchiveLoadingMessage(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#13",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -62357,7 +62493,7 @@
     },
     {
       "symbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;#2",
-      "renamedSymbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#2",
+      "renamedSymbol": "L:SocialListEntry.formatArchiveLoadingMessage(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#2",
       "originalName": "stackIn_7_0",
       "renamedName": "stackIn_7_0",
       "declaration": {
@@ -62368,7 +62504,7 @@
     },
     {
       "symbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;#3",
-      "renamedSymbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#3",
+      "renamedSymbol": "L:SocialListEntry.formatArchiveLoadingMessage(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#3",
       "originalName": "stackIn_10_0",
       "renamedName": "stackIn_10_0",
       "declaration": {
@@ -62379,7 +62515,7 @@
     },
     {
       "symbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;#4",
-      "renamedSymbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#4",
+      "renamedSymbol": "L:SocialListEntry.formatArchiveLoadingMessage(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#4",
       "originalName": "stackIn_10_1",
       "renamedName": "stackIn_10_1",
       "declaration": {
@@ -62390,7 +62526,7 @@
     },
     {
       "symbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;#5",
-      "renamedSymbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#5",
+      "renamedSymbol": "L:SocialListEntry.formatArchiveLoadingMessage(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#5",
       "originalName": "stackIn_11_2",
       "renamedName": "stackIn_11_2",
       "declaration": {
@@ -62401,7 +62537,7 @@
     },
     {
       "symbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;#6",
-      "renamedSymbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#6",
+      "renamedSymbol": "L:SocialListEntry.formatArchiveLoadingMessage(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#6",
       "originalName": "stackIn_13_1",
       "renamedName": "stackIn_13_1",
       "declaration": {
@@ -62412,7 +62548,7 @@
     },
     {
       "symbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;#7",
-      "renamedSymbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#7",
+      "renamedSymbol": "L:SocialListEntry.formatArchiveLoadingMessage(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#7",
       "originalName": "stackIn_14_2",
       "renamedName": "stackIn_14_2",
       "declaration": {
@@ -62423,7 +62559,7 @@
     },
     {
       "symbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;#8",
-      "renamedSymbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#8",
+      "renamedSymbol": "L:SocialListEntry.formatArchiveLoadingMessage(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#8",
       "originalName": "stackIn_16_1",
       "renamedName": "stackIn_16_1",
       "declaration": {
@@ -62434,7 +62570,7 @@
     },
     {
       "symbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;#9",
-      "renamedSymbol": "L:fb.a(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#9",
+      "renamedSymbol": "L:SocialListEntry.formatArchiveLoadingMessage(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#9",
       "originalName": "stackIn_17_2",
       "renamedName": "stackIn_17_2",
       "declaration": {
@@ -62445,7 +62581,7 @@
     },
     {
       "symbol": "L:fb.a(Ljava/awt/Component;B)V#0",
-      "renamedSymbol": "L:fb.attachMouseListeners(Ljava/awt/Component;B)V#0",
+      "renamedSymbol": "L:SocialListEntry.attachMouseListeners(Ljava/awt/Component;B)V#0",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -62456,7 +62592,7 @@
     },
     {
       "symbol": "L:fb.d(I)V#0",
-      "renamedSymbol": "L:fb.d(I)V#0",
+      "renamedSymbol": "L:SocialListEntry.clearSocialListSharedReferences(I)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -62467,7 +62603,7 @@
     },
     {
       "symbol": "L:fb.e(B)Z#0",
-      "renamedSymbol": "L:fb.e(B)Z#0",
+      "renamedSymbol": "L:SocialListEntry.hasReadyReflectionCheck(B)Z#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -62478,7 +62614,7 @@
     },
     {
       "symbol": "L:fb.e(B)Z#1",
-      "renamedSymbol": "L:fb.e(B)Z#1",
+      "renamedSymbol": "L:SocialListEntry.hasReadyReflectionCheck(B)Z#1",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -62489,7 +62625,7 @@
     },
     {
       "symbol": "L:fb.e(B)Z#2",
-      "renamedSymbol": "L:fb.e(B)Z#2",
+      "renamedSymbol": "L:SocialListEntry.hasReadyReflectionCheck(B)Z#2",
       "originalName": "var1_ref",
       "renamedName": "var1_ref",
       "declaration": {
@@ -62500,7 +62636,7 @@
     },
     {
       "symbol": "L:fb.e(B)Z#3",
-      "renamedSymbol": "L:fb.e(B)Z#3",
+      "renamedSymbol": "L:SocialListEntry.hasReadyReflectionCheck(B)Z#3",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -62511,7 +62647,7 @@
     },
     {
       "symbol": "L:fb.e(B)Z#4",
-      "renamedSymbol": "L:fb.e(B)Z#4",
+      "renamedSymbol": "L:SocialListEntry.hasReadyReflectionCheck(B)Z#4",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -62522,7 +62658,7 @@
     },
     {
       "symbol": "L:fb.e(B)Z#5",
-      "renamedSymbol": "L:fb.e(B)Z#5",
+      "renamedSymbol": "L:SocialListEntry.hasReadyReflectionCheck(B)Z#5",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -62533,7 +62669,7 @@
     },
     {
       "symbol": "L:fb.e(B)Z#6",
-      "renamedSymbol": "L:fb.e(B)Z#6",
+      "renamedSymbol": "L:SocialListEntry.hasReadyReflectionCheck(B)Z#6",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -62544,7 +62680,7 @@
     },
     {
       "symbol": "L:fd.a(Lgk;I)V#0",
-      "renamedSymbol": "L:fd.a(LResourceArchive;I)V#0",
+      "renamedSymbol": "L:fd.preloadLogoAudio(LResourceArchive;I)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -62555,7 +62691,7 @@
     },
     {
       "symbol": "L:fd.a(Lgk;I)V#1",
-      "renamedSymbol": "L:fd.a(LResourceArchive;I)V#1",
+      "renamedSymbol": "L:fd.preloadLogoAudio(LResourceArchive;I)V#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -62566,7 +62702,7 @@
     },
     {
       "symbol": "L:fd.a(Lgk;I)V#2",
-      "renamedSymbol": "L:fd.a(LResourceArchive;I)V#2",
+      "renamedSymbol": "L:fd.preloadLogoAudio(LResourceArchive;I)V#2",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -62577,7 +62713,7 @@
     },
     {
       "symbol": "L:fd.c(B)Ljava/lang/String;#0",
-      "renamedSymbol": "L:fd.c(B)Ljava/lang/String;#0",
+      "renamedSymbol": "L:fd.getPrefilledLoginName(B)Ljava/lang/String;#0",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -63358,7 +63494,7 @@
     },
     {
       "symbol": "L:ff.<init>(Ljava/lang/String;Lfc;Lsk;)V#0",
-      "renamedSymbol": "L:ff.<init>(Ljava/lang/String;LWidgetRenderer;LWidgetEventListener;)V#0",
+      "renamedSymbol": "L:ToggleButton.<init>(Ljava/lang/String;LWidgetRenderer;LWidgetEventListener;)V#0",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -63369,7 +63505,7 @@
     },
     {
       "symbol": "L:ff.<init>(Ljava/lang/String;Lsk;)V#0",
-      "renamedSymbol": "L:ff.<init>(Ljava/lang/String;LWidgetEventListener;)V#0",
+      "renamedSymbol": "L:ToggleButton.<init>(Ljava/lang/String;LWidgetEventListener;)V#0",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -63380,7 +63516,7 @@
     },
     {
       "symbol": "L:ff.<init>(Ljava/lang/String;Lsk;Z)V#0",
-      "renamedSymbol": "L:ff.<init>(Ljava/lang/String;LWidgetEventListener;Z)V#0",
+      "renamedSymbol": "L:ToggleButton.<init>(Ljava/lang/String;LWidgetEventListener;Z)V#0",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -63391,7 +63527,7 @@
     },
     {
       "symbol": "L:ff.a(I)V#0",
-      "renamedSymbol": "L:ff.a(I)V#0",
+      "renamedSymbol": "L:ToggleButton.clearToggleButtonSharedReferences(I)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -63402,7 +63538,7 @@
     },
     {
       "symbol": "L:ff.a(Ljava/lang/String;Lgk;BLjava/lang/String;)[Lwe;#0",
-      "renamedSymbol": "L:ff.a(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#0",
+      "renamedSymbol": "L:ToggleButton.loadIndexedSpritesByName(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#0",
       "originalName": "var4_int",
       "renamedName": "var4_int",
       "declaration": {
@@ -63413,7 +63549,7 @@
     },
     {
       "symbol": "L:ff.a(Ljava/lang/String;Lgk;BLjava/lang/String;)[Lwe;#1",
-      "renamedSymbol": "L:ff.a(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#1",
+      "renamedSymbol": "L:ToggleButton.loadIndexedSpritesByName(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#1",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -63424,7 +63560,7 @@
     },
     {
       "symbol": "L:ff.a(Ljava/lang/String;Lgk;BLjava/lang/String;)[Lwe;#10",
-      "renamedSymbol": "L:ff.a(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#10",
+      "renamedSymbol": "L:ToggleButton.loadIndexedSpritesByName(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#10",
       "originalName": "stackIn_13_2",
       "renamedName": "stackIn_13_2",
       "declaration": {
@@ -63435,7 +63571,7 @@
     },
     {
       "symbol": "L:ff.a(Ljava/lang/String;Lgk;BLjava/lang/String;)[Lwe;#11",
-      "renamedSymbol": "L:ff.a(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#11",
+      "renamedSymbol": "L:ToggleButton.loadIndexedSpritesByName(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#11",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -63446,7 +63582,7 @@
     },
     {
       "symbol": "L:ff.a(Ljava/lang/String;Lgk;BLjava/lang/String;)[Lwe;#12",
-      "renamedSymbol": "L:ff.a(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#12",
+      "renamedSymbol": "L:ToggleButton.loadIndexedSpritesByName(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#12",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -63457,7 +63593,7 @@
     },
     {
       "symbol": "L:ff.a(Ljava/lang/String;Lgk;BLjava/lang/String;)[Lwe;#2",
-      "renamedSymbol": "L:ff.a(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#2",
+      "renamedSymbol": "L:ToggleButton.loadIndexedSpritesByName(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#2",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -63468,7 +63604,7 @@
     },
     {
       "symbol": "L:ff.a(Ljava/lang/String;Lgk;BLjava/lang/String;)[Lwe;#3",
-      "renamedSymbol": "L:ff.a(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#3",
+      "renamedSymbol": "L:ToggleButton.loadIndexedSpritesByName(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#3",
       "originalName": "stackIn_3_0",
       "renamedName": "stackIn_3_0",
       "declaration": {
@@ -63479,7 +63615,7 @@
     },
     {
       "symbol": "L:ff.a(Ljava/lang/String;Lgk;BLjava/lang/String;)[Lwe;#4",
-      "renamedSymbol": "L:ff.a(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#4",
+      "renamedSymbol": "L:ToggleButton.loadIndexedSpritesByName(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#4",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -63490,7 +63626,7 @@
     },
     {
       "symbol": "L:ff.a(Ljava/lang/String;Lgk;BLjava/lang/String;)[Lwe;#5",
-      "renamedSymbol": "L:ff.a(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#5",
+      "renamedSymbol": "L:ToggleButton.loadIndexedSpritesByName(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#5",
       "originalName": "stackIn_6_1",
       "renamedName": "stackIn_6_1",
       "declaration": {
@@ -63501,7 +63637,7 @@
     },
     {
       "symbol": "L:ff.a(Ljava/lang/String;Lgk;BLjava/lang/String;)[Lwe;#6",
-      "renamedSymbol": "L:ff.a(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#6",
+      "renamedSymbol": "L:ToggleButton.loadIndexedSpritesByName(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#6",
       "originalName": "stackIn_7_2",
       "renamedName": "stackIn_7_2",
       "declaration": {
@@ -63512,7 +63648,7 @@
     },
     {
       "symbol": "L:ff.a(Ljava/lang/String;Lgk;BLjava/lang/String;)[Lwe;#7",
-      "renamedSymbol": "L:ff.a(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#7",
+      "renamedSymbol": "L:ToggleButton.loadIndexedSpritesByName(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#7",
       "originalName": "stackIn_9_1",
       "renamedName": "stackIn_9_1",
       "declaration": {
@@ -63523,7 +63659,7 @@
     },
     {
       "symbol": "L:ff.a(Ljava/lang/String;Lgk;BLjava/lang/String;)[Lwe;#8",
-      "renamedSymbol": "L:ff.a(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#8",
+      "renamedSymbol": "L:ToggleButton.loadIndexedSpritesByName(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#8",
       "originalName": "stackIn_10_2",
       "renamedName": "stackIn_10_2",
       "declaration": {
@@ -63534,7 +63670,7 @@
     },
     {
       "symbol": "L:ff.a(Ljava/lang/String;Lgk;BLjava/lang/String;)[Lwe;#9",
-      "renamedSymbol": "L:ff.a(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#9",
+      "renamedSymbol": "L:ToggleButton.loadIndexedSpritesByName(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#9",
       "originalName": "stackIn_12_1",
       "renamedName": "stackIn_12_1",
       "declaration": {
@@ -66647,7 +66783,7 @@
     },
     {
       "symbol": "L:fl.a(BLjava/lang/String;)Lfb;#0",
-      "renamedSymbol": "L:fl.a(BLjava/lang/String;)Lfb;#0",
+      "renamedSymbol": "L:fl.a(BLjava/lang/String;)LSocialListEntry;#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -66658,7 +66794,7 @@
     },
     {
       "symbol": "L:fl.a(BLjava/lang/String;)Lfb;#1",
-      "renamedSymbol": "L:fl.a(BLjava/lang/String;)Lfb;#1",
+      "renamedSymbol": "L:fl.a(BLjava/lang/String;)LSocialListEntry;#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -66669,7 +66805,7 @@
     },
     {
       "symbol": "L:fl.a(BLjava/lang/String;)Lfb;#10",
-      "renamedSymbol": "L:fl.a(BLjava/lang/String;)Lfb;#10",
+      "renamedSymbol": "L:fl.a(BLjava/lang/String;)LSocialListEntry;#10",
       "originalName": "stackIn_22_2",
       "renamedName": "stackIn_22_2",
       "declaration": {
@@ -66680,7 +66816,7 @@
     },
     {
       "symbol": "L:fl.a(BLjava/lang/String;)Lfb;#11",
-      "renamedSymbol": "L:fl.a(BLjava/lang/String;)Lfb;#11",
+      "renamedSymbol": "L:fl.a(BLjava/lang/String;)LSocialListEntry;#11",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -66691,7 +66827,7 @@
     },
     {
       "symbol": "L:fl.a(BLjava/lang/String;)Lfb;#12",
-      "renamedSymbol": "L:fl.a(BLjava/lang/String;)Lfb;#12",
+      "renamedSymbol": "L:fl.a(BLjava/lang/String;)LSocialListEntry;#12",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -66702,7 +66838,7 @@
     },
     {
       "symbol": "L:fl.a(BLjava/lang/String;)Lfb;#13",
-      "renamedSymbol": "L:fl.a(BLjava/lang/String;)Lfb;#13",
+      "renamedSymbol": "L:fl.a(BLjava/lang/String;)LSocialListEntry;#13",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -66713,7 +66849,7 @@
     },
     {
       "symbol": "L:fl.a(BLjava/lang/String;)Lfb;#2",
-      "renamedSymbol": "L:fl.a(BLjava/lang/String;)Lfb;#2",
+      "renamedSymbol": "L:fl.a(BLjava/lang/String;)LSocialListEntry;#2",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -66724,7 +66860,7 @@
     },
     {
       "symbol": "L:fl.a(BLjava/lang/String;)Lfb;#3",
-      "renamedSymbol": "L:fl.a(BLjava/lang/String;)Lfb;#3",
+      "renamedSymbol": "L:fl.a(BLjava/lang/String;)LSocialListEntry;#3",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -66735,7 +66871,7 @@
     },
     {
       "symbol": "L:fl.a(BLjava/lang/String;)Lfb;#4",
-      "renamedSymbol": "L:fl.a(BLjava/lang/String;)Lfb;#4",
+      "renamedSymbol": "L:fl.a(BLjava/lang/String;)LSocialListEntry;#4",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -66746,7 +66882,7 @@
     },
     {
       "symbol": "L:fl.a(BLjava/lang/String;)Lfb;#5",
-      "renamedSymbol": "L:fl.a(BLjava/lang/String;)Lfb;#5",
+      "renamedSymbol": "L:fl.a(BLjava/lang/String;)LSocialListEntry;#5",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -66757,7 +66893,7 @@
     },
     {
       "symbol": "L:fl.a(BLjava/lang/String;)Lfb;#6",
-      "renamedSymbol": "L:fl.a(BLjava/lang/String;)Lfb;#6",
+      "renamedSymbol": "L:fl.a(BLjava/lang/String;)LSocialListEntry;#6",
       "originalName": "stackIn_3_0",
       "renamedName": "stackIn_3_0",
       "declaration": {
@@ -66768,7 +66904,7 @@
     },
     {
       "symbol": "L:fl.a(BLjava/lang/String;)Lfb;#7",
-      "renamedSymbol": "L:fl.a(BLjava/lang/String;)Lfb;#7",
+      "renamedSymbol": "L:fl.a(BLjava/lang/String;)LSocialListEntry;#7",
       "originalName": "stackIn_16_0",
       "renamedName": "stackIn_16_0",
       "declaration": {
@@ -66779,7 +66915,7 @@
     },
     {
       "symbol": "L:fl.a(BLjava/lang/String;)Lfb;#8",
-      "renamedSymbol": "L:fl.a(BLjava/lang/String;)Lfb;#8",
+      "renamedSymbol": "L:fl.a(BLjava/lang/String;)LSocialListEntry;#8",
       "originalName": "stackIn_21_0",
       "renamedName": "stackIn_21_0",
       "declaration": {
@@ -66790,7 +66926,7 @@
     },
     {
       "symbol": "L:fl.a(BLjava/lang/String;)Lfb;#9",
-      "renamedSymbol": "L:fl.a(BLjava/lang/String;)Lfb;#9",
+      "renamedSymbol": "L:fl.a(BLjava/lang/String;)LSocialListEntry;#9",
       "originalName": "stackIn_21_1",
       "renamedName": "stackIn_21_1",
       "declaration": {
@@ -73302,7 +73438,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#0",
-      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#0",
+      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)LSocialListEntry;#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -73313,7 +73449,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#1",
-      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#1",
+      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)LSocialListEntry;#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -73324,7 +73460,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#10",
-      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#10",
+      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)LSocialListEntry;#10",
       "originalName": "stackIn_24_2",
       "renamedName": "stackIn_24_2",
       "declaration": {
@@ -73335,7 +73471,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#11",
-      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#11",
+      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)LSocialListEntry;#11",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -73346,7 +73482,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#12",
-      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#12",
+      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)LSocialListEntry;#12",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -73357,7 +73493,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#13",
-      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#13",
+      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)LSocialListEntry;#13",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -73368,7 +73504,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#2",
-      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#2",
+      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)LSocialListEntry;#2",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -73379,7 +73515,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#3",
-      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#3",
+      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)LSocialListEntry;#3",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -73390,7 +73526,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#4",
-      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#4",
+      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)LSocialListEntry;#4",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -73401,7 +73537,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#5",
-      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#5",
+      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)LSocialListEntry;#5",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -73412,7 +73548,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#6",
-      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#6",
+      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)LSocialListEntry;#6",
       "originalName": "stackIn_10_0",
       "renamedName": "stackIn_10_0",
       "declaration": {
@@ -73423,7 +73559,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#7",
-      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#7",
+      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)LSocialListEntry;#7",
       "originalName": "stackIn_18_0",
       "renamedName": "stackIn_18_0",
       "declaration": {
@@ -73434,7 +73570,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#8",
-      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#8",
+      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)LSocialListEntry;#8",
       "originalName": "stackIn_23_0",
       "renamedName": "stackIn_23_0",
       "declaration": {
@@ -73445,7 +73581,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#9",
-      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)Lfb;#9",
+      "renamedSymbol": "L:hf.a(Ljava/lang/String;Z)LSocialListEntry;#9",
       "originalName": "stackIn_23_1",
       "renamedName": "stackIn_23_1",
       "declaration": {
@@ -74237,7 +74373,7 @@
     },
     {
       "symbol": "L:hh.a(ILjava/lang/String;)V#0",
-      "renamedSymbol": "L:hh.a(ILjava/lang/String;)V#0",
+      "renamedSymbol": "L:ReflectionCheck.setLoginDisplayName(ILjava/lang/String;)V#0",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -74248,7 +74384,7 @@
     },
     {
       "symbol": "L:hh.a(Lve;Lve;B)I#0",
-      "renamedSymbol": "L:hh.a(LLoginNameValue;LLoginNameValue;B)I#0",
+      "renamedSymbol": "L:ReflectionCheck.pollLoginCredentials(LLoginNameValue;LLoginNameValue;B)I#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -74259,7 +74395,7 @@
     },
     {
       "symbol": "L:hh.a(Lve;Lve;B)I#1",
-      "renamedSymbol": "L:hh.a(LLoginNameValue;LLoginNameValue;B)I#1",
+      "renamedSymbol": "L:ReflectionCheck.pollLoginCredentials(LLoginNameValue;LLoginNameValue;B)I#1",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -74270,7 +74406,7 @@
     },
     {
       "symbol": "L:hh.a(Lve;Lve;B)I#2",
-      "renamedSymbol": "L:hh.a(LLoginNameValue;LLoginNameValue;B)I#2",
+      "renamedSymbol": "L:ReflectionCheck.pollLoginCredentials(LLoginNameValue;LLoginNameValue;B)I#2",
       "originalName": "stackIn_3_0",
       "renamedName": "stackIn_3_0",
       "declaration": {
@@ -74281,7 +74417,7 @@
     },
     {
       "symbol": "L:hh.a(Lve;Lve;B)I#3",
-      "renamedSymbol": "L:hh.a(LLoginNameValue;LLoginNameValue;B)I#3",
+      "renamedSymbol": "L:ReflectionCheck.pollLoginCredentials(LLoginNameValue;LLoginNameValue;B)I#3",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -74292,7 +74428,7 @@
     },
     {
       "symbol": "L:hh.a(Lve;Lve;B)I#4",
-      "renamedSymbol": "L:hh.a(LLoginNameValue;LLoginNameValue;B)I#4",
+      "renamedSymbol": "L:ReflectionCheck.pollLoginCredentials(LLoginNameValue;LLoginNameValue;B)I#4",
       "originalName": "stackIn_6_1",
       "renamedName": "stackIn_6_1",
       "declaration": {
@@ -74303,7 +74439,7 @@
     },
     {
       "symbol": "L:hh.a(Lve;Lve;B)I#5",
-      "renamedSymbol": "L:hh.a(LLoginNameValue;LLoginNameValue;B)I#5",
+      "renamedSymbol": "L:ReflectionCheck.pollLoginCredentials(LLoginNameValue;LLoginNameValue;B)I#5",
       "originalName": "stackIn_7_2",
       "renamedName": "stackIn_7_2",
       "declaration": {
@@ -74314,7 +74450,7 @@
     },
     {
       "symbol": "L:hh.a(Lve;Lve;B)I#6",
-      "renamedSymbol": "L:hh.a(LLoginNameValue;LLoginNameValue;B)I#6",
+      "renamedSymbol": "L:ReflectionCheck.pollLoginCredentials(LLoginNameValue;LLoginNameValue;B)I#6",
       "originalName": "stackIn_9_1",
       "renamedName": "stackIn_9_1",
       "declaration": {
@@ -74325,7 +74461,7 @@
     },
     {
       "symbol": "L:hh.a(Lve;Lve;B)I#7",
-      "renamedSymbol": "L:hh.a(LLoginNameValue;LLoginNameValue;B)I#7",
+      "renamedSymbol": "L:ReflectionCheck.pollLoginCredentials(LLoginNameValue;LLoginNameValue;B)I#7",
       "originalName": "stackIn_10_2",
       "renamedName": "stackIn_10_2",
       "declaration": {
@@ -74336,7 +74472,7 @@
     },
     {
       "symbol": "L:hh.a(Lve;Lve;B)I#8",
-      "renamedSymbol": "L:hh.a(LLoginNameValue;LLoginNameValue;B)I#8",
+      "renamedSymbol": "L:ReflectionCheck.pollLoginCredentials(LLoginNameValue;LLoginNameValue;B)I#8",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -74347,7 +74483,7 @@
     },
     {
       "symbol": "L:hh.a(Lve;Lve;B)I#9",
-      "renamedSymbol": "L:hh.a(LLoginNameValue;LLoginNameValue;B)I#9",
+      "renamedSymbol": "L:ReflectionCheck.pollLoginCredentials(LLoginNameValue;LLoginNameValue;B)I#9",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -74358,7 +74494,7 @@
     },
     {
       "symbol": "L:hh.b(B)V#0",
-      "renamedSymbol": "L:hh.b(B)V#0",
+      "renamedSymbol": "L:ReflectionCheck.closeClientCacheResources(B)V#0",
       "originalName": "var1_int",
       "renamedName": "var1_int",
       "declaration": {
@@ -74369,7 +74505,7 @@
     },
     {
       "symbol": "L:hh.b(B)V#1",
-      "renamedSymbol": "L:hh.b(B)V#1",
+      "renamedSymbol": "L:ReflectionCheck.closeClientCacheResources(B)V#1",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -74380,7 +74516,7 @@
     },
     {
       "symbol": "L:hh.b(B)V#10",
-      "renamedSymbol": "L:hh.b(B)V#10",
+      "renamedSymbol": "L:ReflectionCheck.closeClientCacheResources(B)V#10",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -74391,7 +74527,7 @@
     },
     {
       "symbol": "L:hh.b(B)V#2",
-      "renamedSymbol": "L:hh.b(B)V#2",
+      "renamedSymbol": "L:ReflectionCheck.closeClientCacheResources(B)V#2",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -74402,7 +74538,7 @@
     },
     {
       "symbol": "L:hh.b(B)V#3",
-      "renamedSymbol": "L:hh.b(B)V#3",
+      "renamedSymbol": "L:ReflectionCheck.closeClientCacheResources(B)V#3",
       "originalName": "var1_ref",
       "renamedName": "var1_ref",
       "declaration": {
@@ -74413,7 +74549,7 @@
     },
     {
       "symbol": "L:hh.b(B)V#4",
-      "renamedSymbol": "L:hh.b(B)V#4",
+      "renamedSymbol": "L:ReflectionCheck.closeClientCacheResources(B)V#4",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -74424,7 +74560,7 @@
     },
     {
       "symbol": "L:hh.b(B)V#5",
-      "renamedSymbol": "L:hh.b(B)V#5",
+      "renamedSymbol": "L:ReflectionCheck.closeClientCacheResources(B)V#5",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -74435,7 +74571,7 @@
     },
     {
       "symbol": "L:hh.b(B)V#6",
-      "renamedSymbol": "L:hh.b(B)V#6",
+      "renamedSymbol": "L:ReflectionCheck.closeClientCacheResources(B)V#6",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -74446,7 +74582,7 @@
     },
     {
       "symbol": "L:hh.b(B)V#7",
-      "renamedSymbol": "L:hh.b(B)V#7",
+      "renamedSymbol": "L:ReflectionCheck.closeClientCacheResources(B)V#7",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -74457,7 +74593,7 @@
     },
     {
       "symbol": "L:hh.b(B)V#8",
-      "renamedSymbol": "L:hh.b(B)V#8",
+      "renamedSymbol": "L:ReflectionCheck.closeClientCacheResources(B)V#8",
       "originalName": "decompiledCaughtParameter2",
       "renamedName": "decompiledCaughtParameter2",
       "declaration": {
@@ -74468,7 +74604,7 @@
     },
     {
       "symbol": "L:hh.b(B)V#9",
-      "renamedSymbol": "L:hh.b(B)V#9",
+      "renamedSymbol": "L:ReflectionCheck.closeClientCacheResources(B)V#9",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -79110,7 +79246,7 @@
     },
     {
       "symbol": "L:ja.a(Lfb;ILfb;)Z#0",
-      "renamedSymbol": "L:ja.a(Lfb;ILfb;)Z#0",
+      "renamedSymbol": "L:ja.a(LSocialListEntry;ILSocialListEntry;)Z#0",
       "originalName": "var3_int",
       "renamedName": "var3_int",
       "declaration": {
@@ -79121,7 +79257,7 @@
     },
     {
       "symbol": "L:ja.a(Lfb;ILfb;)Z#1",
-      "renamedSymbol": "L:ja.a(Lfb;ILfb;)Z#1",
+      "renamedSymbol": "L:ja.a(LSocialListEntry;ILSocialListEntry;)Z#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -79132,7 +79268,7 @@
     },
     {
       "symbol": "L:ja.a(Lfb;ILfb;)Z#2",
-      "renamedSymbol": "L:ja.a(Lfb;ILfb;)Z#2",
+      "renamedSymbol": "L:ja.a(LSocialListEntry;ILSocialListEntry;)Z#2",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -79143,7 +79279,7 @@
     },
     {
       "symbol": "L:ja.a(Lfb;ILfb;)Z#3",
-      "renamedSymbol": "L:ja.a(Lfb;ILfb;)Z#3",
+      "renamedSymbol": "L:ja.a(LSocialListEntry;ILSocialListEntry;)Z#3",
       "originalName": "stackIn_17_0",
       "renamedName": "stackIn_17_0",
       "declaration": {
@@ -79154,7 +79290,7 @@
     },
     {
       "symbol": "L:ja.a(Lfb;ILfb;)Z#4",
-      "renamedSymbol": "L:ja.a(Lfb;ILfb;)Z#4",
+      "renamedSymbol": "L:ja.a(LSocialListEntry;ILSocialListEntry;)Z#4",
       "originalName": "stackIn_17_1",
       "renamedName": "stackIn_17_1",
       "declaration": {
@@ -79165,7 +79301,7 @@
     },
     {
       "symbol": "L:ja.a(Lfb;ILfb;)Z#5",
-      "renamedSymbol": "L:ja.a(Lfb;ILfb;)Z#5",
+      "renamedSymbol": "L:ja.a(LSocialListEntry;ILSocialListEntry;)Z#5",
       "originalName": "stackIn_18_2",
       "renamedName": "stackIn_18_2",
       "declaration": {
@@ -79176,7 +79312,7 @@
     },
     {
       "symbol": "L:ja.a(Lfb;ILfb;)Z#6",
-      "renamedSymbol": "L:ja.a(Lfb;ILfb;)Z#6",
+      "renamedSymbol": "L:ja.a(LSocialListEntry;ILSocialListEntry;)Z#6",
       "originalName": "stackIn_20_1",
       "renamedName": "stackIn_20_1",
       "declaration": {
@@ -79187,7 +79323,7 @@
     },
     {
       "symbol": "L:ja.a(Lfb;ILfb;)Z#7",
-      "renamedSymbol": "L:ja.a(Lfb;ILfb;)Z#7",
+      "renamedSymbol": "L:ja.a(LSocialListEntry;ILSocialListEntry;)Z#7",
       "originalName": "stackIn_21_2",
       "renamedName": "stackIn_21_2",
       "declaration": {
@@ -79198,7 +79334,7 @@
     },
     {
       "symbol": "L:ja.a(Lfb;ILfb;)Z#8",
-      "renamedSymbol": "L:ja.a(Lfb;ILfb;)Z#8",
+      "renamedSymbol": "L:ja.a(LSocialListEntry;ILSocialListEntry;)Z#8",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -79209,7 +79345,7 @@
     },
     {
       "symbol": "L:ja.a(Lfb;ILfb;)Z#9",
-      "renamedSymbol": "L:ja.a(Lfb;ILfb;)Z#9",
+      "renamedSymbol": "L:ja.a(LSocialListEntry;ILSocialListEntry;)Z#9",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -151831,9 +151967,9 @@
     },
     {
       "symbol": "M:fb.<init>()V",
-      "renamedSymbol": "M:fb.<init>()V",
+      "renamedSymbol": "M:SocialListEntry.<init>()V",
       "originalName": "fb",
-      "renamedName": "fb",
+      "renamedName": "SocialListEntry",
       "declaration": {
         "file": "fb.java",
         "start": 2141,
@@ -151842,9 +151978,9 @@
     },
     {
       "symbol": "M:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;",
-      "renamedSymbol": "M:fb.a(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;",
+      "renamedSymbol": "M:SocialListEntry.formatArchiveLoadingMessage(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "formatArchiveLoadingMessage",
       "declaration": {
         "file": "fb.java",
         "start": 2209,
@@ -151853,7 +151989,7 @@
     },
     {
       "symbol": "M:fb.a(Ljava/awt/Component;B)V",
-      "renamedSymbol": "M:fb.attachMouseListeners(Ljava/awt/Component;B)V",
+      "renamedSymbol": "M:SocialListEntry.attachMouseListeners(Ljava/awt/Component;B)V",
       "originalName": "a",
       "renamedName": "attachMouseListeners",
       "declaration": {
@@ -151864,9 +152000,9 @@
     },
     {
       "symbol": "M:fb.d(I)V",
-      "renamedSymbol": "M:fb.d(I)V",
+      "renamedSymbol": "M:SocialListEntry.clearSocialListSharedReferences(I)V",
       "originalName": "d",
-      "renamedName": "d",
+      "renamedName": "clearSocialListSharedReferences",
       "declaration": {
         "file": "fb.java",
         "start": 1390,
@@ -151875,9 +152011,9 @@
     },
     {
       "symbol": "M:fb.e(B)Z",
-      "renamedSymbol": "M:fb.e(B)Z",
+      "renamedSymbol": "M:SocialListEntry.hasReadyReflectionCheck(B)Z",
       "originalName": "e",
-      "renamedName": "e",
+      "renamedName": "hasReadyReflectionCheck",
       "declaration": {
         "file": "fb.java",
         "start": 253,
@@ -151908,9 +152044,9 @@
     },
     {
       "symbol": "M:fd.a(Lgk;I)V",
-      "renamedSymbol": "M:fd.a(LResourceArchive;I)V",
+      "renamedSymbol": "M:fd.preloadLogoAudio(LResourceArchive;I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "preloadLogoAudio",
       "declaration": {
         "file": "fd.java",
         "start": 339,
@@ -151919,9 +152055,9 @@
     },
     {
       "symbol": "M:fd.a(Z)V",
-      "renamedSymbol": "M:fd.a(Z)V",
+      "renamedSymbol": "M:fd.clearAudioAndLoginSharedReferences(Z)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "clearAudioAndLoginSharedReferences",
       "declaration": {
         "file": "fd.java",
         "start": 159,
@@ -151930,9 +152066,9 @@
     },
     {
       "symbol": "M:fd.c(B)Ljava/lang/String;",
-      "renamedSymbol": "M:fd.c(B)Ljava/lang/String;",
+      "renamedSymbol": "M:fd.getPrefilledLoginName(B)Ljava/lang/String;",
       "originalName": "c",
-      "renamedName": "c",
+      "renamedName": "getPrefilledLoginName",
       "declaration": {
         "file": "fd.java",
         "start": 902,
@@ -152029,9 +152165,9 @@
     },
     {
       "symbol": "M:ff.<init>(Ljava/lang/String;Lfc;Lsk;)V",
-      "renamedSymbol": "M:ff.<init>(Ljava/lang/String;LWidgetRenderer;LWidgetEventListener;)V",
+      "renamedSymbol": "M:ToggleButton.<init>(Ljava/lang/String;LWidgetRenderer;LWidgetEventListener;)V",
       "originalName": "ff",
-      "renamedName": "ff",
+      "renamedName": "ToggleButton",
       "declaration": {
         "file": "ff.java",
         "start": 2606,
@@ -152040,9 +152176,9 @@
     },
     {
       "symbol": "M:ff.<init>(Ljava/lang/String;Lsk;)V",
-      "renamedSymbol": "M:ff.<init>(Ljava/lang/String;LWidgetEventListener;)V",
+      "renamedSymbol": "M:ToggleButton.<init>(Ljava/lang/String;LWidgetEventListener;)V",
       "originalName": "ff",
-      "renamedName": "ff",
+      "renamedName": "ToggleButton",
       "declaration": {
         "file": "ff.java",
         "start": 3305,
@@ -152051,9 +152187,9 @@
     },
     {
       "symbol": "M:ff.<init>(Ljava/lang/String;Lsk;Z)V",
-      "renamedSymbol": "M:ff.<init>(Ljava/lang/String;LWidgetEventListener;Z)V",
+      "renamedSymbol": "M:ToggleButton.<init>(Ljava/lang/String;LWidgetEventListener;Z)V",
       "originalName": "ff",
-      "renamedName": "ff",
+      "renamedName": "ToggleButton",
       "declaration": {
         "file": "ff.java",
         "start": 121,
@@ -152062,9 +152198,9 @@
     },
     {
       "symbol": "M:ff.a(I)V",
-      "renamedSymbol": "M:ff.a(I)V",
+      "renamedSymbol": "M:ToggleButton.clearToggleButtonSharedReferences(I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "clearToggleButtonSharedReferences",
       "declaration": {
         "file": "ff.java",
         "start": 3704,
@@ -152073,7 +152209,7 @@
     },
     {
       "symbol": "M:ff.a(IIBI)V",
-      "renamedSymbol": "M:ff.activateFromInput(IIBI)V",
+      "renamedSymbol": "M:ToggleButton.activateFromInput(IIBI)V",
       "originalName": "a",
       "renamedName": "activateFromInput",
       "declaration": {
@@ -152084,9 +152220,9 @@
     },
     {
       "symbol": "M:ff.a(Ljava/lang/String;Lgk;BLjava/lang/String;)[Lwe;",
-      "renamedSymbol": "M:ff.a(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;",
+      "renamedSymbol": "M:ToggleButton.loadIndexedSpritesByName(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "loadIndexedSpritesByName",
       "declaration": {
         "file": "ff.java",
         "start": 753,
@@ -152095,9 +152231,9 @@
     },
     {
       "symbol": "M:ff.a(ZIII)I",
-      "renamedSymbol": "M:ff.a(ZIII)I",
+      "renamedSymbol": "M:ToggleButton.pollAccountScreenAction(ZIII)I",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "pollAccountScreenAction",
       "declaration": {
         "file": "ff.java",
         "start": 532,
@@ -152711,7 +152847,7 @@
     },
     {
       "symbol": "M:fl.a(BLjava/lang/String;)Lfb;",
-      "renamedSymbol": "M:fl.a(BLjava/lang/String;)Lfb;",
+      "renamedSymbol": "M:fl.a(BLjava/lang/String;)LSocialListEntry;",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -154042,7 +154178,7 @@
     },
     {
       "symbol": "M:hf.a(Ljava/lang/String;Z)Lfb;",
-      "renamedSymbol": "M:hf.a(Ljava/lang/String;Z)Lfb;",
+      "renamedSymbol": "M:hf.a(Ljava/lang/String;Z)LSocialListEntry;",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -154163,9 +154299,9 @@
     },
     {
       "symbol": "M:hh.<init>()V",
-      "renamedSymbol": "M:hh.<init>()V",
+      "renamedSymbol": "M:ReflectionCheck.<init>()V",
       "originalName": "hh",
-      "renamedName": "hh",
+      "renamedName": "ReflectionCheck",
       "declaration": {
         "file": "hh.java",
         "start": 5055,
@@ -154174,9 +154310,9 @@
     },
     {
       "symbol": "M:hh.a(ILjava/lang/String;)V",
-      "renamedSymbol": "M:hh.a(ILjava/lang/String;)V",
+      "renamedSymbol": "M:ReflectionCheck.setLoginDisplayName(ILjava/lang/String;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "setLoginDisplayName",
       "declaration": {
         "file": "hh.java",
         "start": 392,
@@ -154185,9 +154321,9 @@
     },
     {
       "symbol": "M:hh.a(Lve;Lve;B)I",
-      "renamedSymbol": "M:hh.a(LLoginNameValue;LLoginNameValue;B)I",
+      "renamedSymbol": "M:ReflectionCheck.pollLoginCredentials(LLoginNameValue;LLoginNameValue;B)I",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "pollLoginCredentials",
       "declaration": {
         "file": "hh.java",
         "start": 2837,
@@ -154196,7 +154332,7 @@
     },
     {
       "symbol": "M:hh.a(Z)V",
-      "renamedSymbol": "M:hh.resetStaticState(Z)V",
+      "renamedSymbol": "M:ReflectionCheck.resetStaticState(Z)V",
       "originalName": "a",
       "renamedName": "resetStaticState",
       "declaration": {
@@ -154207,9 +154343,9 @@
     },
     {
       "symbol": "M:hh.b(B)V",
-      "renamedSymbol": "M:hh.b(B)V",
+      "renamedSymbol": "M:ReflectionCheck.closeClientCacheResources(B)V",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "closeClientCacheResources",
       "declaration": {
         "file": "hh.java",
         "start": 757,
@@ -154218,9 +154354,9 @@
     },
     {
       "symbol": "M:hh.b(IIIII)V",
-      "renamedSymbol": "M:hh.b(IIIII)V",
+      "renamedSymbol": "M:ReflectionCheck.setSceneViewportBounds(IIIII)V",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "setSceneViewportBounds",
       "declaration": {
         "file": "hh.java",
         "start": 4610,
@@ -154229,9 +154365,9 @@
     },
     {
       "symbol": "M:hh.c(B)V",
-      "renamedSymbol": "M:hh.c(B)V",
+      "renamedSymbol": "M:ReflectionCheck.requestQuitToWebsite(B)V",
       "originalName": "c",
-      "renamedName": "c",
+      "renamedName": "requestQuitToWebsite",
       "declaration": {
         "file": "hh.java",
         "start": 4889,
@@ -155197,7 +155333,7 @@
     },
     {
       "symbol": "M:ja.a(Lfb;ILfb;)Z",
-      "renamedSymbol": "M:ja.a(Lfb;ILfb;)Z",
+      "renamedSymbol": "M:ja.a(LSocialListEntry;ILSocialListEntry;)Z",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -179441,7 +179577,7 @@
     },
     {
       "symbol": "P:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;#0",
-      "renamedSymbol": "P:fb.a(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#0",
+      "renamedSymbol": "P:SocialListEntry.formatArchiveLoadingMessage(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -179452,7 +179588,7 @@
     },
     {
       "symbol": "P:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;#1",
-      "renamedSymbol": "P:fb.a(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#1",
+      "renamedSymbol": "P:SocialListEntry.formatArchiveLoadingMessage(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -179463,7 +179599,7 @@
     },
     {
       "symbol": "P:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;#2",
-      "renamedSymbol": "P:fb.a(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#2",
+      "renamedSymbol": "P:SocialListEntry.formatArchiveLoadingMessage(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -179474,7 +179610,7 @@
     },
     {
       "symbol": "P:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;#3",
-      "renamedSymbol": "P:fb.a(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#3",
+      "renamedSymbol": "P:SocialListEntry.formatArchiveLoadingMessage(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -179485,7 +179621,7 @@
     },
     {
       "symbol": "P:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;#4",
-      "renamedSymbol": "P:fb.a(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#4",
+      "renamedSymbol": "P:SocialListEntry.formatArchiveLoadingMessage(BLjava/lang/String;Ljava/lang/String;LResourceArchive;Ljava/lang/String;)Ljava/lang/String;#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -179496,7 +179632,7 @@
     },
     {
       "symbol": "P:fb.a(Ljava/awt/Component;B)V#0",
-      "renamedSymbol": "P:fb.attachMouseListeners(Ljava/awt/Component;B)V#0",
+      "renamedSymbol": "P:SocialListEntry.attachMouseListeners(Ljava/awt/Component;B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -179507,7 +179643,7 @@
     },
     {
       "symbol": "P:fb.a(Ljava/awt/Component;B)V#1",
-      "renamedSymbol": "P:fb.attachMouseListeners(Ljava/awt/Component;B)V#1",
+      "renamedSymbol": "P:SocialListEntry.attachMouseListeners(Ljava/awt/Component;B)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -179518,7 +179654,7 @@
     },
     {
       "symbol": "P:fb.d(I)V#0",
-      "renamedSymbol": "P:fb.d(I)V#0",
+      "renamedSymbol": "P:SocialListEntry.clearSocialListSharedReferences(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -179529,7 +179665,7 @@
     },
     {
       "symbol": "P:fb.e(B)Z#0",
-      "renamedSymbol": "P:fb.e(B)Z#0",
+      "renamedSymbol": "P:SocialListEntry.hasReadyReflectionCheck(B)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -179595,7 +179731,7 @@
     },
     {
       "symbol": "P:fd.a(Lgk;I)V#0",
-      "renamedSymbol": "P:fd.a(LResourceArchive;I)V#0",
+      "renamedSymbol": "P:fd.preloadLogoAudio(LResourceArchive;I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -179606,7 +179742,7 @@
     },
     {
       "symbol": "P:fd.a(Lgk;I)V#1",
-      "renamedSymbol": "P:fd.a(LResourceArchive;I)V#1",
+      "renamedSymbol": "P:fd.preloadLogoAudio(LResourceArchive;I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -179617,7 +179753,7 @@
     },
     {
       "symbol": "P:fd.a(Z)V#0",
-      "renamedSymbol": "P:fd.a(Z)V#0",
+      "renamedSymbol": "P:fd.clearAudioAndLoginSharedReferences(Z)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -179628,7 +179764,7 @@
     },
     {
       "symbol": "P:fd.c(B)Ljava/lang/String;#0",
-      "renamedSymbol": "P:fd.c(B)Ljava/lang/String;#0",
+      "renamedSymbol": "P:fd.getPrefilledLoginName(B)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -179958,7 +180094,7 @@
     },
     {
       "symbol": "P:ff.<init>(Ljava/lang/String;Lfc;Lsk;)V#0",
-      "renamedSymbol": "P:ff.<init>(Ljava/lang/String;LWidgetRenderer;LWidgetEventListener;)V#0",
+      "renamedSymbol": "P:ToggleButton.<init>(Ljava/lang/String;LWidgetRenderer;LWidgetEventListener;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -179969,7 +180105,7 @@
     },
     {
       "symbol": "P:ff.<init>(Ljava/lang/String;Lfc;Lsk;)V#1",
-      "renamedSymbol": "P:ff.<init>(Ljava/lang/String;LWidgetRenderer;LWidgetEventListener;)V#1",
+      "renamedSymbol": "P:ToggleButton.<init>(Ljava/lang/String;LWidgetRenderer;LWidgetEventListener;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -179980,7 +180116,7 @@
     },
     {
       "symbol": "P:ff.<init>(Ljava/lang/String;Lfc;Lsk;)V#2",
-      "renamedSymbol": "P:ff.<init>(Ljava/lang/String;LWidgetRenderer;LWidgetEventListener;)V#2",
+      "renamedSymbol": "P:ToggleButton.<init>(Ljava/lang/String;LWidgetRenderer;LWidgetEventListener;)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -179991,7 +180127,7 @@
     },
     {
       "symbol": "P:ff.<init>(Ljava/lang/String;Lsk;)V#0",
-      "renamedSymbol": "P:ff.<init>(Ljava/lang/String;LWidgetEventListener;)V#0",
+      "renamedSymbol": "P:ToggleButton.<init>(Ljava/lang/String;LWidgetEventListener;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -180002,7 +180138,7 @@
     },
     {
       "symbol": "P:ff.<init>(Ljava/lang/String;Lsk;)V#1",
-      "renamedSymbol": "P:ff.<init>(Ljava/lang/String;LWidgetEventListener;)V#1",
+      "renamedSymbol": "P:ToggleButton.<init>(Ljava/lang/String;LWidgetEventListener;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -180013,7 +180149,7 @@
     },
     {
       "symbol": "P:ff.<init>(Ljava/lang/String;Lsk;Z)V#0",
-      "renamedSymbol": "P:ff.<init>(Ljava/lang/String;LWidgetEventListener;Z)V#0",
+      "renamedSymbol": "P:ToggleButton.<init>(Ljava/lang/String;LWidgetEventListener;Z)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -180024,7 +180160,7 @@
     },
     {
       "symbol": "P:ff.<init>(Ljava/lang/String;Lsk;Z)V#1",
-      "renamedSymbol": "P:ff.<init>(Ljava/lang/String;LWidgetEventListener;Z)V#1",
+      "renamedSymbol": "P:ToggleButton.<init>(Ljava/lang/String;LWidgetEventListener;Z)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -180035,7 +180171,7 @@
     },
     {
       "symbol": "P:ff.<init>(Ljava/lang/String;Lsk;Z)V#2",
-      "renamedSymbol": "P:ff.<init>(Ljava/lang/String;LWidgetEventListener;Z)V#2",
+      "renamedSymbol": "P:ToggleButton.<init>(Ljava/lang/String;LWidgetEventListener;Z)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -180046,7 +180182,7 @@
     },
     {
       "symbol": "P:ff.a(I)V#0",
-      "renamedSymbol": "P:ff.a(I)V#0",
+      "renamedSymbol": "P:ToggleButton.clearToggleButtonSharedReferences(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -180057,7 +180193,7 @@
     },
     {
       "symbol": "P:ff.a(IIBI)V#0",
-      "renamedSymbol": "P:ff.activateFromInput(IIBI)V#0",
+      "renamedSymbol": "P:ToggleButton.activateFromInput(IIBI)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -180068,7 +180204,7 @@
     },
     {
       "symbol": "P:ff.a(IIBI)V#1",
-      "renamedSymbol": "P:ff.activateFromInput(IIBI)V#1",
+      "renamedSymbol": "P:ToggleButton.activateFromInput(IIBI)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -180079,7 +180215,7 @@
     },
     {
       "symbol": "P:ff.a(IIBI)V#2",
-      "renamedSymbol": "P:ff.activateFromInput(IIBI)V#2",
+      "renamedSymbol": "P:ToggleButton.activateFromInput(IIBI)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -180090,7 +180226,7 @@
     },
     {
       "symbol": "P:ff.a(IIBI)V#3",
-      "renamedSymbol": "P:ff.activateFromInput(IIBI)V#3",
+      "renamedSymbol": "P:ToggleButton.activateFromInput(IIBI)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -180101,7 +180237,7 @@
     },
     {
       "symbol": "P:ff.a(Ljava/lang/String;Lgk;BLjava/lang/String;)[Lwe;#0",
-      "renamedSymbol": "P:ff.a(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#0",
+      "renamedSymbol": "P:ToggleButton.loadIndexedSpritesByName(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -180112,7 +180248,7 @@
     },
     {
       "symbol": "P:ff.a(Ljava/lang/String;Lgk;BLjava/lang/String;)[Lwe;#1",
-      "renamedSymbol": "P:ff.a(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#1",
+      "renamedSymbol": "P:ToggleButton.loadIndexedSpritesByName(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -180123,7 +180259,7 @@
     },
     {
       "symbol": "P:ff.a(Ljava/lang/String;Lgk;BLjava/lang/String;)[Lwe;#2",
-      "renamedSymbol": "P:ff.a(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#2",
+      "renamedSymbol": "P:ToggleButton.loadIndexedSpritesByName(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -180134,7 +180270,7 @@
     },
     {
       "symbol": "P:ff.a(Ljava/lang/String;Lgk;BLjava/lang/String;)[Lwe;#3",
-      "renamedSymbol": "P:ff.a(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#3",
+      "renamedSymbol": "P:ToggleButton.loadIndexedSpritesByName(Ljava/lang/String;LResourceArchive;BLjava/lang/String;)[LIndexedSprite;#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -180145,7 +180281,7 @@
     },
     {
       "symbol": "P:ff.a(ZIII)I#0",
-      "renamedSymbol": "P:ff.a(ZIII)I#0",
+      "renamedSymbol": "P:ToggleButton.pollAccountScreenAction(ZIII)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -180156,7 +180292,7 @@
     },
     {
       "symbol": "P:ff.a(ZIII)I#1",
-      "renamedSymbol": "P:ff.a(ZIII)I#1",
+      "renamedSymbol": "P:ToggleButton.pollAccountScreenAction(ZIII)I#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -180167,7 +180303,7 @@
     },
     {
       "symbol": "P:ff.a(ZIII)I#2",
-      "renamedSymbol": "P:ff.a(ZIII)I#2",
+      "renamedSymbol": "P:ToggleButton.pollAccountScreenAction(ZIII)I#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -180178,7 +180314,7 @@
     },
     {
       "symbol": "P:ff.a(ZIII)I#3",
-      "renamedSymbol": "P:ff.a(ZIII)I#3",
+      "renamedSymbol": "P:ToggleButton.pollAccountScreenAction(ZIII)I#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -181058,7 +181194,7 @@
     },
     {
       "symbol": "P:fl.a(BLjava/lang/String;)Lfb;#0",
-      "renamedSymbol": "P:fl.a(BLjava/lang/String;)Lfb;#0",
+      "renamedSymbol": "P:fl.a(BLjava/lang/String;)LSocialListEntry;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -181069,7 +181205,7 @@
     },
     {
       "symbol": "P:fl.a(BLjava/lang/String;)Lfb;#1",
-      "renamedSymbol": "P:fl.a(BLjava/lang/String;)Lfb;#1",
+      "renamedSymbol": "P:fl.a(BLjava/lang/String;)LSocialListEntry;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -183940,7 +184076,7 @@
     },
     {
       "symbol": "P:hf.a(Ljava/lang/String;Z)Lfb;#0",
-      "renamedSymbol": "P:hf.a(Ljava/lang/String;Z)Lfb;#0",
+      "renamedSymbol": "P:hf.a(Ljava/lang/String;Z)LSocialListEntry;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -183951,7 +184087,7 @@
     },
     {
       "symbol": "P:hf.a(Ljava/lang/String;Z)Lfb;#1",
-      "renamedSymbol": "P:hf.a(Ljava/lang/String;Z)Lfb;#1",
+      "renamedSymbol": "P:hf.a(Ljava/lang/String;Z)LSocialListEntry;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -184160,7 +184296,7 @@
     },
     {
       "symbol": "P:hh.a(ILjava/lang/String;)V#0",
-      "renamedSymbol": "P:hh.a(ILjava/lang/String;)V#0",
+      "renamedSymbol": "P:ReflectionCheck.setLoginDisplayName(ILjava/lang/String;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -184171,7 +184307,7 @@
     },
     {
       "symbol": "P:hh.a(ILjava/lang/String;)V#1",
-      "renamedSymbol": "P:hh.a(ILjava/lang/String;)V#1",
+      "renamedSymbol": "P:ReflectionCheck.setLoginDisplayName(ILjava/lang/String;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -184182,7 +184318,7 @@
     },
     {
       "symbol": "P:hh.a(Lve;Lve;B)I#0",
-      "renamedSymbol": "P:hh.a(LLoginNameValue;LLoginNameValue;B)I#0",
+      "renamedSymbol": "P:ReflectionCheck.pollLoginCredentials(LLoginNameValue;LLoginNameValue;B)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -184193,7 +184329,7 @@
     },
     {
       "symbol": "P:hh.a(Lve;Lve;B)I#1",
-      "renamedSymbol": "P:hh.a(LLoginNameValue;LLoginNameValue;B)I#1",
+      "renamedSymbol": "P:ReflectionCheck.pollLoginCredentials(LLoginNameValue;LLoginNameValue;B)I#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -184204,7 +184340,7 @@
     },
     {
       "symbol": "P:hh.a(Lve;Lve;B)I#2",
-      "renamedSymbol": "P:hh.a(LLoginNameValue;LLoginNameValue;B)I#2",
+      "renamedSymbol": "P:ReflectionCheck.pollLoginCredentials(LLoginNameValue;LLoginNameValue;B)I#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -184215,7 +184351,7 @@
     },
     {
       "symbol": "P:hh.a(Z)V#0",
-      "renamedSymbol": "P:hh.resetStaticState(Z)V#0",
+      "renamedSymbol": "P:ReflectionCheck.resetStaticState(Z)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -184226,7 +184362,7 @@
     },
     {
       "symbol": "P:hh.b(B)V#0",
-      "renamedSymbol": "P:hh.b(B)V#0",
+      "renamedSymbol": "P:ReflectionCheck.closeClientCacheResources(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -184237,7 +184373,7 @@
     },
     {
       "symbol": "P:hh.b(IIIII)V#0",
-      "renamedSymbol": "P:hh.b(IIIII)V#0",
+      "renamedSymbol": "P:ReflectionCheck.setSceneViewportBounds(IIIII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -184248,7 +184384,7 @@
     },
     {
       "symbol": "P:hh.b(IIIII)V#1",
-      "renamedSymbol": "P:hh.b(IIIII)V#1",
+      "renamedSymbol": "P:ReflectionCheck.setSceneViewportBounds(IIIII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -184259,7 +184395,7 @@
     },
     {
       "symbol": "P:hh.b(IIIII)V#2",
-      "renamedSymbol": "P:hh.b(IIIII)V#2",
+      "renamedSymbol": "P:ReflectionCheck.setSceneViewportBounds(IIIII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -184270,7 +184406,7 @@
     },
     {
       "symbol": "P:hh.b(IIIII)V#3",
-      "renamedSymbol": "P:hh.b(IIIII)V#3",
+      "renamedSymbol": "P:ReflectionCheck.setSceneViewportBounds(IIIII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -184281,7 +184417,7 @@
     },
     {
       "symbol": "P:hh.b(IIIII)V#4",
-      "renamedSymbol": "P:hh.b(IIIII)V#4",
+      "renamedSymbol": "P:ReflectionCheck.setSceneViewportBounds(IIIII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -184292,7 +184428,7 @@
     },
     {
       "symbol": "P:hh.c(B)V#0",
-      "renamedSymbol": "P:hh.c(B)V#0",
+      "renamedSymbol": "P:ReflectionCheck.requestQuitToWebsite(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -186536,7 +186672,7 @@
     },
     {
       "symbol": "P:ja.a(Lfb;ILfb;)Z#0",
-      "renamedSymbol": "P:ja.a(Lfb;ILfb;)Z#0",
+      "renamedSymbol": "P:ja.a(LSocialListEntry;ILSocialListEntry;)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -186547,7 +186683,7 @@
     },
     {
       "symbol": "P:ja.a(Lfb;ILfb;)Z#1",
-      "renamedSymbol": "P:ja.a(Lfb;ILfb;)Z#1",
+      "renamedSymbol": "P:ja.a(LSocialListEntry;ILSocialListEntry;)Z#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -186558,7 +186694,7 @@
     },
     {
       "symbol": "P:ja.a(Lfb;ILfb;)Z#2",
-      "renamedSymbol": "P:ja.a(Lfb;ILfb;)Z#2",
+      "renamedSymbol": "P:ja.a(LSocialListEntry;ILSocialListEntry;)Z#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -220838,7 +220974,7 @@
       "original": "Bounce.java",
       "renamed": "Bounce.java",
       "inputSha256": "78b98fbd6e8da86bcfe3fd55e0345ca4608cafab1c08ef61f8c859b7341c4eee",
-      "outputSha256": "8e17170eee47978ab18920d31a0a9e609fc567581b3bf69b87202bf547dd9575",
+      "outputSha256": "e900370392c2a4529d3b586e40ee7f5c70327cb6f757a728fee7ba74abf37749",
       "edits": [
         {
           "start": 72,
@@ -221863,6 +221999,13 @@
           "renamed": "clearStaticReferences"
         },
         {
+          "start": 5215,
+          "end": 5216,
+          "symbol": "M:fd.a(Z)V",
+          "original": "a",
+          "renamed": "clearAudioAndLoginSharedReferences"
+        },
+        {
           "start": 5235,
           "end": 5237,
           "symbol": "C:oh",
@@ -222311,6 +222454,13 @@
           "renamed": "resetStaticState"
         },
         {
+          "start": 6251,
+          "end": 6253,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 6254,
           "end": 6255,
           "symbol": "M:hh.a(Z)V",
@@ -222752,6 +222902,20 @@
           "renamed": "clearStaticReferences"
         },
         {
+          "start": 7129,
+          "end": 7131,
+          "symbol": "C:ff",
+          "original": "ff",
+          "renamed": "ToggleButton"
+        },
+        {
+          "start": 7132,
+          "end": 7133,
+          "symbol": "M:ff.a(I)V",
+          "original": "a",
+          "renamed": "clearToggleButtonSharedReferences"
+        },
+        {
           "start": 7153,
           "end": 7155,
           "symbol": "C:al",
@@ -223086,6 +223250,20 @@
           "symbol": "M:jg.j(I)V",
           "original": "j",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 7868,
+          "end": 7870,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
+          "start": 7871,
+          "end": 7872,
+          "symbol": "M:fb.d(I)V",
+          "original": "d",
+          "renamed": "clearSocialListSharedReferences"
         },
         {
           "start": 7890,
@@ -223725,6 +223903,13 @@
           "renamed": "ViewportControllerSupport"
         },
         {
+          "start": 11998,
+          "end": 12000,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
           "start": 12029,
           "end": 12031,
           "symbol": "C:vc",
@@ -223744,6 +223929,13 @@
           "symbol": "M:mg.d(I)V",
           "original": "d",
           "renamed": "requestFullscreen"
+        },
+        {
+          "start": 12102,
+          "end": 12104,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
         },
         {
           "start": 12149,
@@ -223774,11 +223966,53 @@
           "renamed": "removeFirst"
         },
         {
+          "start": 12549,
+          "end": 12551,
+          "symbol": "C:ff",
+          "original": "ff",
+          "renamed": "ToggleButton"
+        },
+        {
+          "start": 12562,
+          "end": 12564,
+          "symbol": "C:ff",
+          "original": "ff",
+          "renamed": "ToggleButton"
+        },
+        {
+          "start": 12603,
+          "end": 12605,
+          "symbol": "C:ff",
+          "original": "ff",
+          "renamed": "ToggleButton"
+        },
+        {
+          "start": 12629,
+          "end": 12631,
+          "symbol": "C:ff",
+          "original": "ff",
+          "renamed": "ToggleButton"
+        },
+        {
+          "start": 12642,
+          "end": 12644,
+          "symbol": "C:ff",
+          "original": "ff",
+          "renamed": "ToggleButton"
+        },
+        {
           "start": 12684,
           "end": 12686,
           "symbol": "C:eg",
           "original": "eg",
           "renamed": "WeightedCacheEntry"
+        },
+        {
+          "start": 12725,
+          "end": 12727,
+          "symbol": "C:ff",
+          "original": "ff",
+          "renamed": "ToggleButton"
         },
         {
           "start": 12749,
@@ -225772,6 +226006,13 @@
           "renamed": "requestFullscreen"
         },
         {
+          "start": 31085,
+          "end": 31087,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
           "start": 31182,
           "end": 31183,
           "symbol": "C:g",
@@ -226812,6 +227053,20 @@
           "renamed": "setLoadingProgress"
         },
         {
+          "start": 40984,
+          "end": 40986,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
+          "start": 40987,
+          "end": 40988,
+          "symbol": "M:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "formatArchiveLoadingMessage"
+        },
+        {
           "start": 41025,
           "end": 41026,
           "symbol": "C:j",
@@ -226845,6 +227100,20 @@
           "symbol": "M:hg.a(Ljava/lang/String;IF)V",
           "original": "a",
           "renamed": "setLoadingProgress"
+        },
+        {
+          "start": 41229,
+          "end": 41231,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
+          "start": 41232,
+          "end": 41233,
+          "symbol": "M:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "formatArchiveLoadingMessage"
         },
         {
           "start": 41246,
@@ -228651,6 +228920,13 @@
           "symbol": "M:e.a(Lwf;)V",
           "original": "a",
           "renamed": "setRootStream"
+        },
+        {
+          "start": 50339,
+          "end": 50341,
+          "symbol": "C:ff",
+          "original": "ff",
+          "renamed": "ToggleButton"
         },
         {
           "start": 50367,
@@ -233302,7 +233578,7 @@
       "original": "b.java",
       "renamed": "b.java",
       "inputSha256": "3617413d32baabea13cb4dcea49f55dc43e6964cca86a8a98cd93386628f3ad5",
-      "outputSha256": "76cc891d869c0c9795b0dda0043def88cb8e08a5229bd0a8d0007f430a4b2980",
+      "outputSha256": "064fe1fe49b84639fefce14d5ad51c87c33714a47e1fffd10266f2f52e55a7b2",
       "edits": [
         {
           "start": 1285,
@@ -233375,6 +233651,13 @@
           "renamed": "createCredentials"
         },
         {
+          "start": 1733,
+          "end": 1735,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 1744,
           "end": 1751,
           "symbol": "F:wi.field_h:I",
@@ -233382,11 +233665,25 @@
           "renamed": "position"
         },
         {
+          "start": 1771,
+          "end": 1773,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 1782,
           "end": 1783,
           "symbol": "M:wi.a(IB)V",
           "original": "a",
           "renamed": "writeByte"
+        },
+        {
+          "start": 1815,
+          "end": 1817,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 1826,
@@ -233634,6 +233931,13 @@
           "renamed": "readUnsignedShort"
         },
         {
+          "start": 4553,
+          "end": 4555,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 4575,
           "end": 4577,
           "symbol": "C:ok",
@@ -233646,6 +233950,13 @@
           "symbol": "C:ok",
           "original": "ok",
           "renamed": "BoundedRandomAccessFile"
+        },
+        {
+          "start": 4666,
+          "end": 4668,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 4696,
@@ -233835,6 +234146,13 @@
           "symbol": "C:ba",
           "original": "ba",
           "renamed": "EditableTextField"
+        },
+        {
+          "start": 6216,
+          "end": 6218,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 6227,
@@ -238968,7 +239286,7 @@
       "original": "bj.java",
       "renamed": "DraggableWidgetContainer.java",
       "inputSha256": "03e4c39b90f21341fcff20cfb14df9ad788f92402ca3f0bca9d5611f44053a2a",
-      "outputSha256": "1e065bc706b239ad1a689151a2fd7a6e9b6455570b2dab4d70cbc08f9e3e0b13",
+      "outputSha256": "9b2c63a51e7cc79efb9e044690283b7194a03abe45138091b5ff6a6f958d07ed",
       "edits": [
         {
           "start": 71,
@@ -239095,6 +239413,20 @@
           "symbol": "C:si",
           "original": "si",
           "renamed": "PlatformTaskDispatcher"
+        },
+        {
+          "start": 4070,
+          "end": 4072,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
+          "start": 4288,
+          "end": 4290,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 4329,
@@ -253857,7 +254189,7 @@
       "original": "ci.java",
       "renamed": "LoginPanel.java",
       "inputSha256": "513f450fee3ecadcca674369ade5f8cd68561da28252af8896abd52c5aad4bf5",
-      "outputSha256": "d3b34f1ebe3c64b0c1b380f8e2142869ebb33f0b013ddb5496c9d182b3f4480e",
+      "outputSha256": "b35748772fa258252ea3c1808098c96b32109f93fc21ce8438c0fbbfba6cbad0",
       "edits": [
         {
           "start": 50,
@@ -254229,6 +254561,20 @@
           "symbol": "M:ci.b(Z)V",
           "original": "b",
           "renamed": "submitLogin"
+        },
+        {
+          "start": 4154,
+          "end": 4156,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
+          "start": 4157,
+          "end": 4158,
+          "symbol": "M:hh.c(B)V",
+          "original": "c",
+          "renamed": "requestQuitToWebsite"
         },
         {
           "start": 4255,
@@ -256024,7 +256370,7 @@
       "original": "d.java",
       "renamed": "MarkerSliderWidget.java",
       "inputSha256": "3a06135a8dfdcfb8299e55e0114319d8f259e2ab69ebfa21646670127e1ebce4",
-      "outputSha256": "4292899ed0eb873fce13c967ada8662c4085d6efa56e28cea78d49639fc5569b",
+      "outputSha256": "2c7775d59467f9d70e7ad834b6d6d2e803bb9aa9ec1ad295de7418f9d67d2b42",
       "edits": [
         {
           "start": 50,
@@ -256328,11 +256674,39 @@
           "renamed": "readSocialListUpdate"
         },
         {
+          "start": 7161,
+          "end": 7163,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
           "start": 7252,
           "end": 7254,
           "symbol": "C:ii",
           "original": "ii",
           "renamed": "CipherPacketBuffer"
+        },
+        {
+          "start": 7455,
+          "end": 7457,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
+          "start": 7539,
+          "end": 7541,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
+          "start": 7595,
+          "end": 7597,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
         },
         {
           "start": 7804,
@@ -256417,6 +256791,13 @@
           "symbol": "M:hc.a(JLug;I)V",
           "original": "a",
           "renamed": "put"
+        },
+        {
+          "start": 8695,
+          "end": 8697,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
         },
         {
           "start": 8715,
@@ -256601,6 +256982,13 @@
           "renamed": "normalizeDisplayName"
         },
         {
+          "start": 10521,
+          "end": 10523,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
           "start": 10539,
           "end": 10541,
           "symbol": "C:lf",
@@ -256650,6 +257038,13 @@
           "renamed": "unlink"
         },
         {
+          "start": 11097,
+          "end": 11099,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
           "start": 11102,
           "end": 11104,
           "symbol": "C:oa",
@@ -256678,6 +257073,13 @@
           "original": "L14",
           "renamed": "scanLoop1",
           "kind": "label"
+        },
+        {
+          "start": 11391,
+          "end": 11393,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
         },
         {
           "start": 11396,
@@ -258718,7 +259120,7 @@
       "original": "dk.java",
       "renamed": "dk.java",
       "inputSha256": "69ef1160f3fe97307104212f2ac83d5058e1fba0b0fec6744b4e2e5325f1d89c",
-      "outputSha256": "1d5bab28f323d71150a23be6522913a7b515905c8d1ac50a43ed6009c66874a4",
+      "outputSha256": "28e0a50120b8e1ad7cf2ee52ee1d43f9d968396db02d2ddc60e1b21e189df803",
       "edits": [
         {
           "start": 179,
@@ -258805,11 +259207,32 @@
           "renamed": "encryptXtea"
         },
         {
+          "start": 1654,
+          "end": 1656,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
+          "start": 1683,
+          "end": 1685,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
           "start": 1695,
           "end": 1702,
           "symbol": "F:wi.field_i:[B",
           "original": "field_i",
           "renamed": "payload"
+        },
+        {
+          "start": 1733,
+          "end": 1735,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
         },
         {
           "start": 1751,
@@ -258819,11 +259242,25 @@
           "renamed": "PacketBuffer"
         },
         {
+          "start": 1782,
+          "end": 1784,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
           "start": 1794,
           "end": 1801,
           "symbol": "F:wi.field_h:I",
           "original": "field_h",
           "renamed": "position"
+        },
+        {
+          "start": 1817,
+          "end": 1819,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
         },
         {
           "start": 1829,
@@ -258833,6 +259270,13 @@
           "renamed": "writeByte"
         },
         {
+          "start": 1948,
+          "end": 1950,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
           "start": 1960,
           "end": 1961,
           "symbol": "M:wi.b(IB)V",
@@ -258840,11 +259284,25 @@
           "renamed": "writeInt"
         },
         {
+          "start": 2032,
+          "end": 2034,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
           "start": 2044,
           "end": 2045,
           "symbol": "M:wi.e(II)V",
           "original": "e",
           "renamed": "writeShort"
+        },
+        {
+          "start": 2086,
+          "end": 2088,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
         },
         {
           "start": 2098,
@@ -258861,11 +259319,25 @@
           "renamed": "writeBytes"
         },
         {
+          "start": 2156,
+          "end": 2158,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
           "start": 2168,
           "end": 2175,
           "symbol": "F:wi.field_h:I",
           "original": "field_h",
           "renamed": "position"
+        },
+        {
+          "start": 2177,
+          "end": 2179,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
         },
         {
           "start": 2189,
@@ -259878,7 +260350,7 @@
       "original": "ea.java",
       "renamed": "IntrusiveDequeCursor.java",
       "inputSha256": "7b65ffecea9c7989e83f35beba1496cde06f801290778233cec62c3b4e4f2a05",
-      "outputSha256": "65c0350af4eb858d11351759cbf26d22b146e19862ed0a3a6bf81bd1f3d967fa",
+      "outputSha256": "c5059b2df6d75c7ce0af5514776c8350fbc4556d1789ebcd179d3d261ef3a3f2",
       "edits": [
         {
           "start": 50,
@@ -260138,6 +260610,13 @@
           "symbol": "C:ii",
           "original": "ii",
           "renamed": "CipherPacketBuffer"
+        },
+        {
+          "start": 3269,
+          "end": 3271,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 3294,
@@ -263215,7 +263694,7 @@
       "original": "el.java",
       "renamed": "NanoFrameTimer.java",
       "inputSha256": "8cc1ec5ee12093aecf552ea2b560b805cf0a105802e4ac221610f34d65f95dbc",
-      "outputSha256": "7a20fd1466c69ca58b413a4cebb221b6a6461724a3356220a8482229652c5166",
+      "outputSha256": "81612ba2251a1f13710f4cc30295cf8bde22b45eb0ff9359d23def51f09f0858",
       "edits": [
         {
           "start": 50,
@@ -263286,6 +263765,20 @@
           "symbol": "M:el.<init>()V",
           "original": "el",
           "renamed": "NanoFrameTimer"
+        },
+        {
+          "start": 3508,
+          "end": 3510,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
+          "start": 3511,
+          "end": 3512,
+          "symbol": "M:hh.a(ILjava/lang/String;)V",
+          "original": "a",
+          "renamed": "setLoginDisplayName"
         },
         {
           "start": 3609,
@@ -263678,10 +264171,17 @@
     },
     {
       "original": "fb.java",
-      "renamed": "fb.java",
+      "renamed": "SocialListEntry.java",
       "inputSha256": "5f75d94e1c021d673811ae50e844a5355b66ac35199f59563c913ed030579462",
-      "outputSha256": "6836c12d1ca70603c34a1dea01e1b9b7e683ce9cb38e00626bfc12176b41bc4a",
+      "outputSha256": "0d4e9e203361922db02dccb4bad14a53c310c8c7147969ac0b08d7f2b8dcc345",
       "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
         {
           "start": 124,
           "end": 126,
@@ -263702,6 +264202,34 @@
           "symbol": "C:eh",
           "original": "eh",
           "renamed": "QuickChatCommandType"
+        },
+        {
+          "start": 253,
+          "end": 254,
+          "symbol": "M:fb.e(B)Z",
+          "original": "e",
+          "renamed": "hasReadyReflectionCheck"
+        },
+        {
+          "start": 300,
+          "end": 302,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
+          "start": 388,
+          "end": 390,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
+          "start": 595,
+          "end": 597,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 611,
@@ -263739,6 +264267,20 @@
           "renamed": "wrapClientException"
         },
         {
+          "start": 1390,
+          "end": 1391,
+          "symbol": "M:fb.d(I)V",
+          "original": "d",
+          "renamed": "clearSocialListSharedReferences"
+        },
+        {
+          "start": 1531,
+          "end": 1533,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
           "start": 1534,
           "end": 1535,
           "symbol": "M:fb.a(Ljava/awt/Component;B)V",
@@ -263751,6 +264293,20 @@
           "symbol": "M:fb.a(Ljava/awt/Component;B)V",
           "original": "a",
           "renamed": "attachMouseListeners"
+        },
+        {
+          "start": 1766,
+          "end": 1768,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
+          "start": 1769,
+          "end": 1770,
+          "symbol": "M:fb.d(I)V",
+          "original": "d",
+          "renamed": "clearSocialListSharedReferences"
         },
         {
           "start": 1822,
@@ -263788,11 +264344,39 @@
           "renamed": "wrapClientException"
         },
         {
+          "start": 2141,
+          "end": 2143,
+          "symbol": "M:fb.<init>()V",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
+          "start": 2209,
+          "end": 2210,
+          "symbol": "M:fb.a(BLjava/lang/String;Ljava/lang/String;Lgk;Ljava/lang/String;)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "formatArchiveLoadingMessage"
+        },
+        {
           "start": 2254,
           "end": 2256,
           "symbol": "C:gk",
           "original": "gk",
           "renamed": "ResourceArchive"
+        },
+        {
+          "start": 2867,
+          "end": 2869,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
+          "start": 2870,
+          "end": 2871,
+          "symbol": "M:fb.d(I)V",
+          "original": "d",
+          "renamed": "clearSocialListSharedReferences"
         },
         {
           "start": 2910,
@@ -263864,7 +264448,7 @@
       "original": "fd.java",
       "renamed": "fd.java",
       "inputSha256": "90524e8e15c762307c514132d619a5a890bf81c77f3c4e58f3de096970b6509d",
-      "outputSha256": "7b3b4afe853967f0b0efcad137a627aaae5feb9459f8239b043bf375e8758e09",
+      "outputSha256": "b675c458ed9fef94ec779517e869d9e3e438059804c1ef3fbf31c4cf65303140",
       "edits": [
         {
           "start": 55,
@@ -263886,6 +264470,27 @@
           "symbol": "C:tg",
           "original": "tg",
           "renamed": "RgbSprite"
+        },
+        {
+          "start": 159,
+          "end": 160,
+          "symbol": "M:fd.a(Z)V",
+          "original": "a",
+          "renamed": "clearAudioAndLoginSharedReferences"
+        },
+        {
+          "start": 286,
+          "end": 287,
+          "symbol": "M:fd.c(B)Ljava/lang/String;",
+          "original": "c",
+          "renamed": "getPrefilledLoginName"
+        },
+        {
+          "start": 339,
+          "end": 340,
+          "symbol": "M:fd.a(Lgk;I)V",
+          "original": "a",
+          "renamed": "preloadLogoAudio"
         },
         {
           "start": 341,
@@ -263914,6 +264519,13 @@
           "symbol": "C:gk",
           "original": "gk",
           "renamed": "ResourceArchive"
+        },
+        {
+          "start": 482,
+          "end": 483,
+          "symbol": "M:fd.a(Lgk;I)V",
+          "original": "a",
+          "renamed": "preloadLogoAudio"
         },
         {
           "start": 485,
@@ -263977,6 +264589,13 @@
           "symbol": "M:ii.a(Ljava/lang/Throwable;Ljava/lang/String;)Lga;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 902,
+          "end": 903,
+          "symbol": "M:fd.c(B)Ljava/lang/String;",
+          "original": "c",
+          "renamed": "getPrefilledLoginName"
         },
         {
           "start": 1039,
@@ -265166,10 +265785,17 @@
     },
     {
       "original": "ff.java",
-      "renamed": "ff.java",
+      "renamed": "ToggleButton.java",
       "inputSha256": "3f7065e0a9682aee5eec63026a3d3dec2218fd3ea51478d18054a9254a828491",
-      "outputSha256": "3948fd1eda5dbb11f239b95a39a21b8849b76e4246e58002d9eae18c4c1087e8",
+      "outputSha256": "61a72ac300f8472477f9c08805651bdb25372717b4612558f4882c9875a5bca8",
       "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:ff",
+          "original": "ff",
+          "renamed": "ToggleButton"
+        },
         {
           "start": 61,
           "end": 63,
@@ -265183,6 +265809,13 @@
           "symbol": "C:sg",
           "original": "sg",
           "renamed": "FrameTimer"
+        },
+        {
+          "start": 121,
+          "end": 123,
+          "symbol": "M:ff.<init>(Ljava/lang/String;Lsk;Z)V",
+          "original": "ff",
+          "renamed": "ToggleButton"
         },
         {
           "start": 139,
@@ -265206,11 +265839,39 @@
           "renamed": "wrapClientException"
         },
         {
+          "start": 532,
+          "end": 533,
+          "symbol": "M:ff.a(ZIII)I",
+          "original": "a",
+          "renamed": "pollAccountScreenAction"
+        },
+        {
+          "start": 628,
+          "end": 630,
+          "symbol": "C:ff",
+          "original": "ff",
+          "renamed": "ToggleButton"
+        },
+        {
+          "start": 631,
+          "end": 632,
+          "symbol": "M:ff.a(ZIII)I",
+          "original": "a",
+          "renamed": "pollAccountScreenAction"
+        },
+        {
           "start": 748,
           "end": 750,
           "symbol": "C:we",
           "original": "we",
           "renamed": "IndexedSprite"
+        },
+        {
+          "start": 753,
+          "end": 754,
+          "symbol": "M:ff.a(Ljava/lang/String;Lgk;BLjava/lang/String;)[Lwe;",
+          "original": "a",
+          "renamed": "loadIndexedSpritesByName"
         },
         {
           "start": 770,
@@ -265232,6 +265893,20 @@
           "symbol": "M:gk.a(Ljava/lang/String;Z)I",
           "original": "a",
           "renamed": "getGroupIdByName"
+        },
+        {
+          "start": 1370,
+          "end": 1372,
+          "symbol": "C:ff",
+          "original": "ff",
+          "renamed": "ToggleButton"
+        },
+        {
+          "start": 1373,
+          "end": 1374,
+          "symbol": "M:ff.a(I)V",
+          "original": "a",
+          "renamed": "clearToggleButtonSharedReferences"
         },
         {
           "start": 1416,
@@ -265267,6 +265942,13 @@
           "symbol": "M:ii.a(Ljava/lang/Throwable;Ljava/lang/String;)Lga;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 2606,
+          "end": 2608,
+          "symbol": "M:ff.<init>(Ljava/lang/String;Lfc;Lsk;)V",
+          "original": "ff",
+          "renamed": "ToggleButton"
         },
         {
           "start": 2624,
@@ -265325,6 +266007,13 @@
           "renamed": "FrameTimer"
         },
         {
+          "start": 3305,
+          "end": 3307,
+          "symbol": "M:ff.<init>(Ljava/lang/String;Lsk;)V",
+          "original": "ff",
+          "renamed": "ToggleButton"
+        },
+        {
           "start": 3323,
           "end": 3325,
           "symbol": "C:sk",
@@ -265358,6 +266047,27 @@
           "symbol": "M:ii.a(Ljava/lang/Throwable;Ljava/lang/String;)Lga;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 3704,
+          "end": 3705,
+          "symbol": "M:ff.a(I)V",
+          "original": "a",
+          "renamed": "clearToggleButtonSharedReferences"
+        },
+        {
+          "start": 3825,
+          "end": 3827,
+          "symbol": "C:ff",
+          "original": "ff",
+          "renamed": "ToggleButton"
+        },
+        {
+          "start": 3828,
+          "end": 3829,
+          "symbol": "M:ff.a(Ljava/lang/String;Lgk;BLjava/lang/String;)[Lwe;",
+          "original": "a",
+          "renamed": "loadIndexedSpritesByName"
         },
         {
           "start": 3846,
@@ -265928,7 +266638,7 @@
       "original": "fj.java",
       "renamed": "AppletShell.java",
       "inputSha256": "be277cacf97a6899ef495bdabd68bc33bc6a81e54543087a0bf4a2d4d3bb6077",
-      "outputSha256": "ca43a079960194f55f11edb065886eb685bdbbd5ed2598ed4272ea9cd29811ea",
+      "outputSha256": "5995ec342b6218458de0375c520304b587805471bdef226803f13d01b0c2e3a4",
       "edits": [
         {
           "start": 60,
@@ -266195,6 +266905,13 @@
           "symbol": "C:jb",
           "original": "jb",
           "renamed": "FullscreenFocusCanvas"
+        },
+        {
+          "start": 7170,
+          "end": 7172,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 7215,
@@ -266974,6 +267691,13 @@
           "renamed": "PlatformTaskDispatcher"
         },
         {
+          "start": 26583,
+          "end": 26585,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 26865,
           "end": 26867,
           "symbol": "C:si",
@@ -267023,6 +267747,13 @@
           "renamed": "initializeClient"
         },
         {
+          "start": 27494,
+          "end": 27496,
+          "symbol": "C:ff",
+          "original": "ff",
+          "renamed": "ToggleButton"
+        },
+        {
           "start": 27507,
           "end": 27509,
           "symbol": "C:jj",
@@ -267056,6 +267787,13 @@
           "symbol": "M:fa.a(I)J",
           "original": "a",
           "renamed": "correctedCurrentTimeMillis"
+        },
+        {
+          "start": 28030,
+          "end": 28032,
+          "symbol": "C:ff",
+          "original": "ff",
+          "renamed": "ToggleButton"
         },
         {
           "start": 28041,
@@ -267554,7 +268292,7 @@
       "original": "fl.java",
       "renamed": "fl.java",
       "inputSha256": "9ebda3399daddec6ded0a3c7ea3a80a59e3c732f99bd08dc6d316c7cbfe00ba9",
-      "outputSha256": "cf11845996942d27eed0f7051bbb02bc34f69c0fd702fcce2ac619564abc9f9e",
+      "outputSha256": "e94b0384783dd3b01714726c2f6b38faf069d980e978c445d898c1842314f8ba",
       "edits": [
         {
           "start": 129,
@@ -267585,11 +268323,39 @@
           "renamed": "wrapClientException"
         },
         {
+          "start": 694,
+          "end": 696,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
+          "start": 765,
+          "end": 767,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
+          "start": 942,
+          "end": 944,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
           "start": 1251,
           "end": 1253,
           "symbol": "C:tk",
           "original": "tk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 1325,
+          "end": 1327,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
         },
         {
           "start": 1503,
@@ -267604,6 +268370,13 @@
           "symbol": "M:ce.a(Ljava/lang/CharSequence;I)Ljava/lang/String;",
           "original": "a",
           "renamed": "normalizeDisplayName"
+        },
+        {
+          "start": 1605,
+          "end": 1607,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
         },
         {
           "start": 1610,
@@ -267632,6 +268405,13 @@
           "symbol": "M:ce.a(Ljava/lang/CharSequence;I)Ljava/lang/String;",
           "original": "a",
           "renamed": "normalizeDisplayName"
+        },
+        {
+          "start": 2001,
+          "end": 2003,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
         },
         {
           "start": 2006,
@@ -268154,7 +268934,7 @@
       "original": "ge.java",
       "renamed": "ge.java",
       "inputSha256": "2e3415fa59133b3f03837169e361d381db568a5298ff6df1f26aca478b90026a",
-      "outputSha256": "c05f7b207d80ecee9b56d0c9237584cd3989756b872650fcb40e78341edfa56f",
+      "outputSha256": "3da1424ed62f71f4bf29e7f767e20270e5efcae4de9093aaa1e9048e93b647ea",
       "edits": [
         {
           "start": 93,
@@ -268197,6 +268977,13 @@
           "symbol": "C:qh",
           "original": "qh",
           "renamed": "NameCheckRequest"
+        },
+        {
+          "start": 420,
+          "end": 422,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
         },
         {
           "start": 433,
@@ -268267,6 +269054,13 @@
           "symbol": "C:qh",
           "original": "qh",
           "renamed": "NameCheckRequest"
+        },
+        {
+          "start": 644,
+          "end": 646,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
         },
         {
           "start": 657,
@@ -269032,7 +269826,7 @@
       "original": "gh.java",
       "renamed": "AccountRegistrationPanel.java",
       "inputSha256": "f718e60e02eb2854df71efffbfbf9ab3ae2b7447ad9d4c031077f0d5d7e4a2ad",
-      "outputSha256": "b497aa394ed5c0228f69cc6263cca284b72b791d85f68005070b64202329304e",
+      "outputSha256": "d9fd1e164c72cbf60881e9025bea3f63e5ad2f14f07b17d12b0f3d0a6577d368",
       "edits": [
         {
           "start": 50,
@@ -269103,6 +269897,13 @@
           "symbol": "C:ti",
           "original": "ti",
           "renamed": "ValidatedTextField"
+        },
+        {
+          "start": 246,
+          "end": 248,
+          "symbol": "C:ff",
+          "original": "ff",
+          "renamed": "ToggleButton"
         },
         {
           "start": 270,
@@ -269607,6 +270408,13 @@
           "symbol": "C:sk",
           "original": "sk",
           "renamed": "WidgetEventListener"
+        },
+        {
+          "start": 8879,
+          "end": 8881,
+          "symbol": "C:ff",
+          "original": "ff",
+          "renamed": "ToggleButton"
         },
         {
           "start": 8887,
@@ -270988,7 +271796,7 @@
       "original": "gk.java",
       "renamed": "ResourceArchive.java",
       "inputSha256": "ff3df718ac374b296f04340523be9b28ff88ad4babbd0e1cabf1effa0c74cd50",
-      "outputSha256": "4f49f7b5f4107245bd451ebf7461ba7d0d46e7d20b27cae91090c9572bbca7a5",
+      "outputSha256": "5c9a62a81431606d529b735e233a211421f42c320290660af90643735a96f134",
       "edits": [
         {
           "start": 50,
@@ -271670,6 +272478,13 @@
           "renamed": "saveClip"
         },
         {
+          "start": 13910,
+          "end": 13912,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 13933,
           "end": 13935,
           "symbol": "C:na",
@@ -271703,6 +272518,13 @@
           "symbol": "M:na.a([I)V",
           "original": "a",
           "renamed": "restoreClip"
+        },
+        {
+          "start": 14241,
+          "end": 14243,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 14324,
@@ -272404,7 +273226,7 @@
       "original": "ha.java",
       "renamed": "AsyncAssetDownload.java",
       "inputSha256": "c052fb2f4e208c483d0244a619bfb2f44e6c77844c9c6b5e3b94bbdac1d7aa80",
-      "outputSha256": "f580d4cf38310c3b49017305e358464ea1451d1e7fa9fa9003e7a89e45e2d9b8",
+      "outputSha256": "5939635e064ff14e55f4967e4c2bbf122b09590fe154625101eb7b3747db5077",
       "edits": [
         {
           "start": 69,
@@ -272755,6 +273577,13 @@
           "symbol": "C:ii",
           "original": "ii",
           "renamed": "CipherPacketBuffer"
+        },
+        {
+          "start": 6376,
+          "end": 6378,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 6403,
@@ -274635,8 +275464,29 @@
       "original": "hf.java",
       "renamed": "hf.java",
       "inputSha256": "44d6a432a4261d2f068f517fbb2e71a6b544be91919ec56591fd43f38957c4c4",
-      "outputSha256": "09aca57c3de1101c84c5bbf2418335103f12506fb35fbad04a98bd475a41ab4a",
+      "outputSha256": "b213df70a124bafb73537a81b2bb7a57ab4f0ab8cd33dc0c5dfc5043e077ab55",
       "edits": [
+        {
+          "start": 174,
+          "end": 176,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
+          "start": 248,
+          "end": 250,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
+          "start": 426,
+          "end": 428,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
         {
           "start": 735,
           "end": 737,
@@ -274657,6 +275507,20 @@
           "symbol": "M:ce.a(Ljava/lang/CharSequence;I)Ljava/lang/String;",
           "original": "a",
           "renamed": "normalizeDisplayName"
+        },
+        {
+          "start": 1104,
+          "end": 1106,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
+          "start": 1154,
+          "end": 1156,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
         },
         {
           "start": 1159,
@@ -274685,6 +275549,13 @@
           "symbol": "M:ce.a(Ljava/lang/CharSequence;I)Ljava/lang/String;",
           "original": "a",
           "renamed": "normalizeDisplayName"
+        },
+        {
+          "start": 1534,
+          "end": 1536,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
         },
         {
           "start": 1539,
@@ -275454,10 +276325,17 @@
     },
     {
       "original": "hh.java",
-      "renamed": "hh.java",
+      "renamed": "ReflectionCheck.java",
       "inputSha256": "77f9307a9904c7c871d0d663bf520f2b758fdd5763283628f8e38271b618a608",
-      "outputSha256": "2e399fd8b623f76d4c5e54f53d01f1c060a8871b3512eec2815b8f032a01ab49",
+      "outputSha256": "384edf87c1d88cc254da1a8ae608661ee9ce125b66e20900c3d0ffc5471376a9",
       "edits": [
+        {
+          "start": 69,
+          "end": 71,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
         {
           "start": 80,
           "end": 82,
@@ -275487,6 +276365,20 @@
           "renamed": "PlatformTask"
         },
         {
+          "start": 392,
+          "end": 393,
+          "symbol": "M:hh.a(ILjava/lang/String;)V",
+          "original": "a",
+          "renamed": "setLoginDisplayName"
+        },
+        {
+          "start": 478,
+          "end": 480,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 481,
           "end": 482,
           "symbol": "M:hh.a(Z)V",
@@ -275506,6 +276398,13 @@
           "symbol": "M:ii.a(Ljava/lang/Throwable;Ljava/lang/String;)Lga;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 757,
+          "end": 758,
+          "symbol": "M:hh.b(B)V",
+          "original": "b",
+          "renamed": "closeClientCacheResources"
         },
         {
           "start": 1081,
@@ -275578,6 +276477,13 @@
           "renamed": "close"
         },
         {
+          "start": 2208,
+          "end": 2210,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 2211,
           "end": 2212,
           "symbol": "M:hh.a(Z)V",
@@ -275597,6 +276503,13 @@
           "symbol": "M:ii.a(Ljava/lang/Throwable;Ljava/lang/String;)Lga;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 2837,
+          "end": 2838,
+          "symbol": "M:hh.a(Lve;Lve;B)I",
+          "original": "a",
+          "renamed": "pollLoginCredentials"
         },
         {
           "start": 2839,
@@ -275634,6 +276547,13 @@
           "renamed": "resetStaticState"
         },
         {
+          "start": 4610,
+          "end": 4611,
+          "symbol": "M:hh.b(IIIII)V",
+          "original": "b",
+          "renamed": "setSceneViewportBounds"
+        },
+        {
           "start": 4682,
           "end": 4684,
           "symbol": "C:pb",
@@ -275662,6 +276582,13 @@
           "renamed": "FullscreenCanvasFactory"
         },
         {
+          "start": 4889,
+          "end": 4890,
+          "symbol": "M:hh.c(B)V",
+          "original": "c",
+          "renamed": "requestQuitToWebsite"
+        },
+        {
           "start": 4980,
           "end": 4982,
           "symbol": "C:oh",
@@ -275688,6 +276615,13 @@
           "symbol": "M:oh.a(II)V",
           "original": "a",
           "renamed": "setPendingClientAction"
+        },
+        {
+          "start": 5055,
+          "end": 5057,
+          "symbol": "M:hh.<init>()V",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         }
       ]
     },
@@ -280213,8 +281147,50 @@
       "original": "ja.java",
       "renamed": "ja.java",
       "inputSha256": "d2a1db550694888223da31eef0716b0213d53b321962f7c64c227c0b6f258a64",
-      "outputSha256": "687e94c06e2e7f3ec8b80175e80bb3c6b7c0bb674b4aa1376b459f938e76207b",
+      "outputSha256": "05a55526192670794760bad91248e4cfad9bd1350c426f664539b9854dabc7c4",
       "edits": [
+        {
+          "start": 354,
+          "end": 356,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
+          "start": 365,
+          "end": 367,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
+          "start": 389,
+          "end": 391,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
+          "start": 403,
+          "end": 405,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
+          "start": 520,
+          "end": 522,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
+          "start": 543,
+          "end": 545,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
         {
           "start": 1118,
           "end": 1119,
@@ -283771,7 +284747,7 @@
       "original": "jj.java",
       "renamed": "ByteArrayPoolSupport.java",
       "inputSha256": "209b39dcef689002bd9cce383358dcc1bc26d1f032a06db558d0deb5e2ede9bc",
-      "outputSha256": "8d3d74b2d8bee328bf77c0622eec764582c3fd70c69a8820c0f7e1aed92982e1",
+      "outputSha256": "980a983e2f0e61b3795ceeb9011c11a0a3be775b405f38a6bc7ec35ff158f21f",
       "edits": [
         {
           "start": 69,
@@ -283823,6 +284799,13 @@
           "renamed": "NodeHashTableIterator"
         },
         {
+          "start": 618,
+          "end": 620,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 629,
           "end": 636,
           "symbol": "F:wi.field_h:I",
@@ -283837,11 +284820,25 @@
           "renamed": "correctedCurrentTimeMillis"
         },
         {
+          "start": 705,
+          "end": 707,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 716,
           "end": 717,
           "symbol": "M:ii.a(ZI)V",
           "original": "a",
           "renamed": "writeCipheredByte"
+        },
+        {
+          "start": 767,
+          "end": 769,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 778,
@@ -283865,11 +284862,25 @@
           "renamed": "queueWrite"
         },
         {
+          "start": 838,
+          "end": 840,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 849,
           "end": 856,
           "symbol": "F:wi.field_h:I",
           "original": "field_h",
           "renamed": "position"
+        },
+        {
+          "start": 858,
+          "end": 860,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 869,
@@ -283886,11 +284897,25 @@
           "renamed": "correctedCurrentTimeMillis"
         },
         {
+          "start": 1213,
+          "end": 1215,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 1224,
           "end": 1231,
           "symbol": "F:wi.field_h:I",
           "original": "field_h",
           "renamed": "position"
+        },
+        {
+          "start": 1293,
+          "end": 1295,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 1304,
@@ -283996,6 +285021,20 @@
           "symbol": "C:ch",
           "original": "ch",
           "renamed": "MusicPatchEnvelope"
+        },
+        {
+          "start": 4314,
+          "end": 4316,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
+          "start": 4354,
+          "end": 4356,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 4365,
@@ -284110,6 +285149,20 @@
           "renamed": "MusicPatchEnvelope"
         },
         {
+          "start": 5553,
+          "end": 5555,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
+          "start": 5593,
+          "end": 5595,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 5604,
           "end": 5606,
           "symbol": "C:ch",
@@ -284222,6 +285275,20 @@
           "renamed": "MusicPatchEnvelope"
         },
         {
+          "start": 6867,
+          "end": 6869,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
+          "start": 6905,
+          "end": 6907,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 6916,
           "end": 6918,
           "symbol": "C:ch",
@@ -284318,6 +285385,20 @@
           "symbol": "C:ch",
           "original": "ch",
           "renamed": "MusicPatchEnvelope"
+        },
+        {
+          "start": 7932,
+          "end": 7934,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
+          "start": 7971,
+          "end": 7973,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 7982,
@@ -284430,6 +285511,20 @@
           "symbol": "C:ch",
           "original": "ch",
           "renamed": "MusicPatchEnvelope"
+        },
+        {
+          "start": 9264,
+          "end": 9266,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
+          "start": 9301,
+          "end": 9303,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 9312,
@@ -284556,6 +285651,20 @@
           "symbol": "C:ch",
           "original": "ch",
           "renamed": "MusicPatchEnvelope"
+        },
+        {
+          "start": 10957,
+          "end": 10959,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
+          "start": 10995,
+          "end": 10997,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 11006,
@@ -284717,6 +285826,20 @@
           "symbol": "C:ch",
           "original": "ch",
           "renamed": "MusicPatchEnvelope"
+        },
+        {
+          "start": 12635,
+          "end": 12637,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
+          "start": 12670,
+          "end": 12672,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 12681,
@@ -288334,7 +289457,7 @@
       "original": "kk.java",
       "renamed": "GameClient.java",
       "inputSha256": "d976c1c602624e3c431f7f92687a6569b6b4d778bd8db0547798da265fd5c5d3",
-      "outputSha256": "e33e525564e1eb6b4ced91865f3cf86be72c07e08475ea17ad9b78ca9909de8c",
+      "outputSha256": "4135698ec1f5ef6457f9b3c3e1737ea14727b721b75aa8ac695477c91e8f7ccd",
       "edits": [
         {
           "start": 53,
@@ -289590,6 +290713,20 @@
           "renamed": "ModalDialog"
         },
         {
+          "start": 10488,
+          "end": 10490,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
+          "start": 10533,
+          "end": 10535,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
           "start": 10545,
           "end": 10546,
           "symbol": "M:gi.a(I)Z",
@@ -289609,6 +290746,20 @@
           "symbol": "M:hg.a(Ljava/lang/String;IF)V",
           "original": "a",
           "renamed": "setLoadingProgress"
+        },
+        {
+          "start": 10620,
+          "end": 10622,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
+          "start": 10646,
+          "end": 10648,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
         },
         {
           "start": 10823,
@@ -290073,11 +291224,39 @@
           "renamed": "PacketBuffer"
         },
         {
+          "start": 14682,
+          "end": 14684,
+          "symbol": "C:ff",
+          "original": "ff",
+          "renamed": "ToggleButton"
+        },
+        {
+          "start": 14685,
+          "end": 14686,
+          "symbol": "M:ff.a(ZIII)I",
+          "original": "a",
+          "renamed": "pollAccountScreenAction"
+        },
+        {
           "start": 14695,
           "end": 14697,
           "symbol": "C:ud",
           "original": "ud",
           "renamed": "Slime"
+        },
+        {
+          "start": 14925,
+          "end": 14927,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
+          "start": 14928,
+          "end": 14929,
+          "symbol": "M:hh.a(Lve;Lve;B)I",
+          "original": "a",
+          "renamed": "pollLoginCredentials"
         },
         {
           "start": 14930,
@@ -290316,6 +291495,13 @@
           "symbol": "C:vi",
           "original": "vi",
           "renamed": "DiskCacheWorker"
+        },
+        {
+          "start": 17164,
+          "end": 17166,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 17175,
@@ -290765,7 +291951,7 @@
       "original": "l.java",
       "renamed": "l.java",
       "inputSha256": "6f9bddaf391ab8a3308073ebeaed7d60c93eb7876c9e390337c1a1661825271f",
-      "outputSha256": "e95cf257d03ad4bc9fb0fc6a5bfabfdfad3be5cfa3abddcea28187a452c68436",
+      "outputSha256": "e065b44cef6b3d85fefa52c9c36bc827229bb742dce2d218c802f696bab01534",
       "edits": [
         {
           "start": 65,
@@ -291004,6 +292190,13 @@
           "symbol": "M:eb.a(Ljava/awt/Component;B)V",
           "original": "a",
           "renamed": "attachKeyboardListeners"
+        },
+        {
+          "start": 3998,
+          "end": 4000,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
         },
         {
           "start": 4001,
@@ -292090,7 +293283,7 @@
       "original": "lb.java",
       "renamed": "lb.java",
       "inputSha256": "ce4e17ca4ca954f1a596892fa25d2d0f4f0251b0c08a686dafe8966c553b8bcf",
-      "outputSha256": "f571ef12992fa4a258d834e112bf0a10b677cda45048bc1abb3cca4f7a1150e2",
+      "outputSha256": "b2d7929a0e90754eb31b79c8744f80fbd316284eb5da740d5eed9958a3192920",
       "edits": [
         {
           "start": 184,
@@ -292140,6 +293333,20 @@
           "symbol": "C:na",
           "original": "na",
           "renamed": "SoftwareRasterizer"
+        },
+        {
+          "start": 497,
+          "end": 499,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
+          "start": 500,
+          "end": 501,
+          "symbol": "M:hh.b(IIIII)V",
+          "original": "b",
+          "renamed": "setSceneViewportBounds"
         },
         {
           "start": 674,
@@ -298962,7 +300169,7 @@
       "original": "mh.java",
       "renamed": "ContentTransitionDialog.java",
       "inputSha256": "d42114df4f16e80617f3449c57c487e99bb02574d39a11c09403c82c9caeafab",
-      "outputSha256": "c7fbfd30cbafb07a9dd0e9099ba0747f9a56d3edee38904239a26385c4f1ca24",
+      "outputSha256": "0db6c11ed66605ed8086e7e853c3d0886fa6a3fa78b683e87f4dbcce1503bbc5",
       "edits": [
         {
           "start": 53,
@@ -299208,6 +300415,20 @@
           "symbol": "C:oh",
           "original": "oh",
           "renamed": "NineSliceSprite"
+        },
+        {
+          "start": 5255,
+          "end": 5257,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
+          "start": 5258,
+          "end": 5259,
+          "symbol": "M:hh.b(IIIII)V",
+          "original": "b",
+          "renamed": "setSceneViewportBounds"
         },
         {
           "start": 5351,
@@ -299593,7 +300814,7 @@
       "original": "mi.java",
       "renamed": "mi.java",
       "inputSha256": "20b79be2bb190ca2bed286265e2d1af790f851ee126128e89e0daae5cb22776c",
-      "outputSha256": "cddbebf631fb54bc3372b3dc12cd20b4ac0074d081dcae4f8daebc047ab3db8f",
+      "outputSha256": "ffa50719fadf85dd21a967aeae844881eea2b318dd02bc634ae022dc977a7d92",
       "edits": [
         {
           "start": 307,
@@ -299804,6 +301025,13 @@
           "symbol": "C:ii",
           "original": "ii",
           "renamed": "CipherPacketBuffer"
+        },
+        {
+          "start": 10651,
+          "end": 10653,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 10701,
@@ -311577,7 +312805,7 @@
       "original": "ok.java",
       "renamed": "BoundedRandomAccessFile.java",
       "inputSha256": "6c95fe2ed56c2fe35b8b3a5ab75dc104d6f542106707d9e46259c0eb5888298c",
-      "outputSha256": "52554a95c81535ad0582b95304a334d6740e54623b5493bfecfeaa704348cdee",
+      "outputSha256": "e2aceabec22da863e13dee7aeb6f63d73495914ab6a0b768b2ae3ec7798e207c",
       "edits": [
         {
           "start": 69,
@@ -311930,6 +313158,13 @@
           "renamed": "result"
         },
         {
+          "start": 6501,
+          "end": 6503,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 6512,
           "end": 6519,
           "symbol": "F:wi.field_h:I",
@@ -311977,6 +313212,13 @@
           "symbol": "C:fj",
           "original": "fj",
           "renamed": "AppletShell"
+        },
+        {
+          "start": 6814,
+          "end": 6816,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 6853,
@@ -312419,7 +313661,7 @@
       "original": "pa.java",
       "renamed": "WhirlpoolHasher.java",
       "inputSha256": "8bd1a67c30f82539a0e98c69f0e877b1dafdf33bf52f510e769e3386f95f7024",
-      "outputSha256": "6791bea73e1945d66bb2d50801a3a8cefe813dfd9994e602ba8484fdee63ef08",
+      "outputSha256": "80317ce5d2c17e9171169caed7147d00e8951092a3bd2e1fb8931335ba4023ff",
       "edits": [
         {
           "start": 69,
@@ -313015,6 +314257,13 @@
           "symbol": "C:ii",
           "original": "ii",
           "renamed": "CipherPacketBuffer"
+        },
+        {
+          "start": 10050,
+          "end": 10052,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 10067,
@@ -314151,7 +315400,7 @@
       "original": "pd.java",
       "renamed": "pd.java",
       "inputSha256": "05a5cc85f8992111dfa4d5ba64e5eebd2fd939281c6922a21fbfb39a77f8b0f0",
-      "outputSha256": "5daa21ac4602907fb5b57848fd46c4fd12058917489d6bede265fcfc4a07aae3",
+      "outputSha256": "81452628740af3c77eccd243183bc7ee0f793896da6970b8c9c8c91d5ccf7985",
       "edits": [
         {
           "start": 66,
@@ -314187,6 +315436,13 @@
           "symbol": "M:sh.a(Z)V",
           "original": "a",
           "renamed": "closeDialog"
+        },
+        {
+          "start": 381,
+          "end": 382,
+          "symbol": "M:fd.c(B)Ljava/lang/String;",
+          "original": "c",
+          "renamed": "getPrefilledLoginName"
         },
         {
           "start": 422,
@@ -317034,7 +318290,7 @@
       "original": "pj.java",
       "renamed": "pj.java",
       "inputSha256": "f7d7807d187435ad82194f9b69350c187f094f29b5bae704daba12f9315e4131",
-      "outputSha256": "5964cf34fb56f379b61213381e981123fb285227c921df4faef991bc5af76c79",
+      "outputSha256": "1146ebbdd0bd3bea80bf8b363b93fa2e18ea3b53959f1e8003d8daa5f35c5f69",
       "edits": [
         {
           "start": 64,
@@ -317084,6 +318340,13 @@
           "symbol": "M:mg.f(I)I",
           "original": "f",
           "renamed": "getTickRate"
+        },
+        {
+          "start": 292,
+          "end": 293,
+          "symbol": "M:fd.a(Lgk;I)V",
+          "original": "a",
+          "renamed": "preloadLogoAudio"
         },
         {
           "start": 317,
@@ -322515,7 +323778,7 @@
       "original": "qh.java",
       "renamed": "NameCheckRequest.java",
       "inputSha256": "d67896828080f47a10f47c11afe591d3065c866afc98d0761f06ac7a6aa555be",
-      "outputSha256": "661a888a2af2d5c69f549000ff33abfc81624143c3cbd8cb0676132b15509668",
+      "outputSha256": "4300ea7d3bd993904c65cd83b194579037ade2b27786702db4e6f09081177bf7",
       "edits": [
         {
           "start": 50,
@@ -322565,6 +323828,13 @@
           "symbol": "C:ii",
           "original": "ii",
           "renamed": "CipherPacketBuffer"
+        },
+        {
+          "start": 1020,
+          "end": 1022,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 1047,
@@ -329006,7 +330276,7 @@
       "original": "sa.java",
       "renamed": "sa.java",
       "inputSha256": "f082194f894e225454ad38c0e79b593e2c17f9daee683bba2a17b5a1057a6950",
-      "outputSha256": "73f3b2f0840b245f020c33117e1f940f8a0eb4219b513862c1d71eb66369a5c9",
+      "outputSha256": "fe23ea1a5fb1227a583c449e2e5ae7dd268c2aca686c998fdd072da5488c7825",
       "edits": [
         {
           "start": 80,
@@ -329021,6 +330291,27 @@
           "symbol": "C:ii",
           "original": "ii",
           "renamed": "CipherPacketBuffer"
+        },
+        {
+          "start": 1476,
+          "end": 1478,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
+          "start": 1648,
+          "end": 1650,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
+          "start": 2222,
+          "end": 2224,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 2238,
@@ -334438,7 +335729,7 @@
       "original": "td.java",
       "renamed": "ArchiveProvider.java",
       "inputSha256": "ce16a7d3ac026b8be305b3d677cce3fe9f0782a73fed0def7909950e71406e68",
-      "outputSha256": "d38048335480bc83eb7e7696091e2c8f424c03dc2b8024654728610a7782d757",
+      "outputSha256": "8f81cbec181ea4ac0d2b7eb15ceaee1c61bdfb9351a6b01ccb06098218d66bf1",
       "edits": [
         {
           "start": 53,
@@ -334607,6 +335898,27 @@
           "symbol": "C:q",
           "original": "q",
           "renamed": "DisplayNameSelectionPanel"
+        },
+        {
+          "start": 1225,
+          "end": 1227,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
+          "start": 1228,
+          "end": 1229,
+          "symbol": "M:hh.b(B)V",
+          "original": "b",
+          "renamed": "closeClientCacheResources"
+        },
+        {
+          "start": 1329,
+          "end": 1331,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 1340,
@@ -337614,7 +338926,7 @@
       "original": "th.java",
       "renamed": "DelegatingCanvas.java",
       "inputSha256": "0284e4c00d407b45eb863dfbaabfdfc09969ea4d7a867da8bcdaa04c169ba476",
-      "outputSha256": "85a53b5f360e55c94a8fe50712e51164f99ce71742afb51a7b2fcc41b24505a5",
+      "outputSha256": "9dd6121708e4e95a6a4b6f774ed190082fbba09948df491bf381230ad9c034f0",
       "edits": [
         {
           "start": 50,
@@ -337722,6 +339034,13 @@
           "renamed": "saveClip"
         },
         {
+          "start": 1751,
+          "end": 1753,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 1776,
           "end": 1778,
           "symbol": "C:na",
@@ -337755,6 +339074,13 @@
           "symbol": "M:na.a([I)V",
           "original": "a",
           "renamed": "restoreClip"
+        },
+        {
+          "start": 2095,
+          "end": 2097,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 2666,
@@ -339672,7 +340998,7 @@
       "original": "uc.java",
       "renamed": "DialogMessagePane.java",
       "inputSha256": "ef015823145fc4bd25b0d5fec6abde36262c0727ce44792bfc4ae552c73a732c",
-      "outputSha256": "996f65a7684e8718bdd1c90d438c6644fac03254d703cd68bbb504a877a4d8ee",
+      "outputSha256": "713842124d6c3c3bd58710a03967581622ba93cd4b177b695a398d78602b0ea5",
       "edits": [
         {
           "start": 50,
@@ -340324,6 +341650,20 @@
           "symbol": "C:s",
           "original": "s",
           "renamed": "ValidationStatusWidget"
+        },
+        {
+          "start": 8237,
+          "end": 8239,
+          "symbol": "C:ff",
+          "original": "ff",
+          "renamed": "ToggleButton"
+        },
+        {
+          "start": 8240,
+          "end": 8241,
+          "symbol": "M:ff.a(Ljava/lang/String;Lgk;BLjava/lang/String;)[Lwe;",
+          "original": "a",
+          "renamed": "loadIndexedSpritesByName"
         },
         {
           "start": 8303,
@@ -343969,7 +345309,7 @@
       "original": "vb.java",
       "renamed": "vb.java",
       "inputSha256": "e1e67ae1b6c25a43d9bef2bea5fc8686e41cf82e41167eeede4a6e46cb5f13a9",
-      "outputSha256": "db56638e8f850ae994f2a6226d0de4b273729f03928a13409aa363baf766b689",
+      "outputSha256": "ddd505c379be2ad26885da546cf2e6ccb2eed773c0c28c681217bae1d8a42ee5",
       "edits": [
         {
           "start": 64,
@@ -344077,6 +345417,13 @@
           "renamed": "UiWidget"
         },
         {
+          "start": 2658,
+          "end": 2660,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 2669,
           "end": 2676,
           "symbol": "F:wi.field_h:I",
@@ -344161,11 +345508,25 @@
           "renamed": "writePrefixedString"
         },
         {
+          "start": 3424,
+          "end": 3426,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 3435,
           "end": 3436,
           "symbol": "M:wi.a(IB)V",
           "original": "a",
           "renamed": "writeByte"
+        },
+        {
+          "start": 3467,
+          "end": 3469,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 3478,
@@ -344175,11 +345536,25 @@
           "renamed": "position"
         },
         {
+          "start": 3488,
+          "end": 3490,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 3499,
           "end": 3506,
           "symbol": "F:wi.field_h:I",
           "original": "field_h",
           "renamed": "position"
+        },
+        {
+          "start": 3533,
+          "end": 3535,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 3544,
@@ -344196,11 +345571,32 @@
           "renamed": "NodeHashTableIterator"
         },
         {
+          "start": 3590,
+          "end": 3592,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
+          "start": 3641,
+          "end": 3643,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 3652,
           "end": 3653,
           "symbol": "M:wi.b(IZ)V",
           "original": "b",
           "renamed": "backpatchByteLength"
+        },
+        {
+          "start": 3662,
+          "end": 3664,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 3673,
@@ -344301,11 +345697,25 @@
           "renamed": "writeByte"
         },
         {
+          "start": 4337,
+          "end": 4339,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 4348,
           "end": 4349,
           "symbol": "M:wi.a(IB)V",
           "original": "a",
           "renamed": "writeByte"
+        },
+        {
+          "start": 4381,
+          "end": 4383,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 4392,
@@ -344315,11 +345725,25 @@
           "renamed": "position"
         },
         {
+          "start": 4402,
+          "end": 4404,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 4413,
           "end": 4420,
           "symbol": "F:wi.field_h:I",
           "original": "field_h",
           "renamed": "position"
+        },
+        {
+          "start": 4448,
+          "end": 4450,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 4459,
@@ -344343,6 +345767,13 @@
           "renamed": "DiskCacheWorker"
         },
         {
+          "start": 4664,
+          "end": 4666,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 4675,
           "end": 4676,
           "symbol": "M:wi.a(ILjava/lang/String;)V",
@@ -344357,11 +345788,32 @@
           "renamed": "NodeHashTableIterator"
         },
         {
+          "start": 4748,
+          "end": 4750,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
+          "start": 4799,
+          "end": 4801,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 4810,
           "end": 4811,
           "symbol": "M:wi.c(II)V",
           "original": "c",
           "renamed": "backpatchShortLength"
+        },
+        {
+          "start": 4818,
+          "end": 4820,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 4829,
@@ -344665,11 +346117,32 @@
           "renamed": "UiWidget"
         },
         {
+          "start": 9307,
+          "end": 9309,
+          "symbol": "C:ff",
+          "original": "ff",
+          "renamed": "ToggleButton"
+        },
+        {
+          "start": 9372,
+          "end": 9374,
+          "symbol": "C:ff",
+          "original": "ff",
+          "renamed": "ToggleButton"
+        },
+        {
           "start": 9457,
           "end": 9459,
           "symbol": "C:lk",
           "original": "lk",
           "renamed": "UiWidget"
+        },
+        {
+          "start": 9502,
+          "end": 9504,
+          "symbol": "C:ff",
+          "original": "ff",
+          "renamed": "ToggleButton"
         },
         {
           "start": 9692,
@@ -344817,7 +346290,7 @@
       "original": "vc.java",
       "renamed": "RichTextWidget.java",
       "inputSha256": "1b9038eb4a03b8c80e76f138d4560b2cbff479d6a3489b870a010fc4fc9cbe4a",
-      "outputSha256": "764e820ea16630bb82b654c4893bb4d202fe9bfa59b56a9c79467708754fa191",
+      "outputSha256": "a34d5820c7d9f3cc54db5c5e9257e878a3776b9ec854dfa58522dd52890b9342",
       "edits": [
         {
           "start": 44,
@@ -345273,6 +346746,13 @@
           "symbol": "M:vc.f(B)V",
           "original": "f",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 7281,
+          "end": 7283,
+          "symbol": "C:ff",
+          "original": "ff",
+          "renamed": "ToggleButton"
         },
         {
           "start": 7292,
@@ -346493,7 +347973,7 @@
       "original": "vf.java",
       "renamed": "vf.java",
       "inputSha256": "2842f7ed02283c68454f69a85dc0ee8ab7e0eb01787ada68041e451306b17a53",
-      "outputSha256": "3916dac5771faa51edac54403b7484cbb23392320d5f117500b5605b8c2b738b",
+      "outputSha256": "e6a5e21b3fe5b6153d47879db46cadf2950d04638a5f380c354b8ffd9ba6b204",
       "edits": [
         {
           "start": 183,
@@ -346622,11 +348102,25 @@
           "renamed": "writeToPacket"
         },
         {
+          "start": 2486,
+          "end": 2488,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 2497,
           "end": 2504,
           "symbol": "F:wi.field_h:I",
           "original": "field_h",
           "renamed": "position"
+        },
+        {
+          "start": 2547,
+          "end": 2549,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 2558,
@@ -346636,11 +348130,25 @@
           "renamed": "writeByte"
         },
         {
+          "start": 2608,
+          "end": 2610,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 2619,
           "end": 2620,
           "symbol": "M:wi.a(IB)V",
           "original": "a",
           "renamed": "writeByte"
+        },
+        {
+          "start": 2659,
+          "end": 2661,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 2670,
@@ -346650,11 +348158,25 @@
           "renamed": "position"
         },
         {
+          "start": 2680,
+          "end": 2682,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 2691,
           "end": 2698,
           "symbol": "F:wi.field_h:I",
           "original": "field_h",
           "renamed": "position"
+        },
+        {
+          "start": 2804,
+          "end": 2806,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 2815,
@@ -346664,11 +348186,25 @@
           "renamed": "position"
         },
         {
+          "start": 2834,
+          "end": 2836,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 2845,
           "end": 2846,
           "symbol": "M:wi.b(IB)V",
           "original": "b",
           "renamed": "writeInt"
+        },
+        {
+          "start": 2883,
+          "end": 2885,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 2894,
@@ -346692,6 +348228,13 @@
           "renamed": "EditableTextField"
         },
         {
+          "start": 3231,
+          "end": 3233,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 3242,
           "end": 3243,
           "symbol": "M:wi.a(IB)V",
@@ -346713,11 +348256,25 @@
           "renamed": "DiskCacheWorker"
         },
         {
+          "start": 3376,
+          "end": 3378,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 3387,
           "end": 3388,
           "symbol": "M:wi.a(ILjava/lang/String;)V",
           "original": "a",
           "renamed": "writeString"
+        },
+        {
+          "start": 3450,
+          "end": 3452,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 3461,
@@ -346734,11 +348291,32 @@
           "renamed": "NodeHashTableIterator"
         },
         {
+          "start": 3533,
+          "end": 3535,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
+          "start": 3580,
+          "end": 3582,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 3591,
           "end": 3592,
           "symbol": "M:wi.c(II)V",
           "original": "c",
           "renamed": "backpatchShortLength"
+        },
+        {
+          "start": 3611,
+          "end": 3613,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 3622,
@@ -346774,7 +348352,7 @@
       "original": "vg.java",
       "renamed": "MarkerSliderRenderer.java",
       "inputSha256": "3f4c2f84ba05991ceebc3f2440b4644ce73b1dcc7e83faec12a797615b110ada",
-      "outputSha256": "87e8b8e9e4c803e89161d8f92f5e17fd1933698e96ea6c62562a1931c6e4f316",
+      "outputSha256": "e1f84302fa36710aac6804f650952a43df62f34aac55fecd72c7d56aa356cb6d",
       "edits": [
         {
           "start": 50,
@@ -347120,6 +348698,13 @@
           "renamed": "CipherPacketBuffer"
         },
         {
+          "start": 2971,
+          "end": 2973,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
+        },
+        {
           "start": 3026,
           "end": 3028,
           "symbol": "C:vg",
@@ -347132,6 +348717,20 @@
           "symbol": "M:vg.a(B)V",
           "original": "a",
           "renamed": "writeReadyReflectionCheckResponses"
+        },
+        {
+          "start": 3073,
+          "end": 3075,
+          "symbol": "C:fb",
+          "original": "fb",
+          "renamed": "SocialListEntry"
+        },
+        {
+          "start": 3076,
+          "end": 3077,
+          "symbol": "M:fb.e(B)Z",
+          "original": "e",
+          "renamed": "hasReadyReflectionCheck"
         },
         {
           "start": 3110,
@@ -347160,6 +348759,13 @@
           "symbol": "F:wi.field_h:I",
           "original": "field_h",
           "renamed": "position"
+        },
+        {
+          "start": 3291,
+          "end": 3293,
+          "symbol": "C:hh",
+          "original": "hh",
+          "renamed": "ReflectionCheck"
         },
         {
           "start": 3302,
@@ -354311,10 +355917,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/bouncedown"
     },
-    "rulesSha256": "6080c8e7927fd744df3295f054ea130878dd3e845cb02b51b7fbfba35dd0d45a",
+    "rulesSha256": "1589d434201763704c446a5f44320cdd160760aa434032a4fa403ec3edad9ba3",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "c6fd77ce09bb6ecadc8d53036ad88fae8b835c4f3993f27cf6ecd238fa706eff",
-    "outputTreeSha256": "aacc68cd058324d9057867bd52fd035e5b115d7c037944e20e04d93dc3974195",
+    "outputTreeSha256": "d03b26e1a025a0b4a5ad65df60f87f4f09d1b76b7c5e8c69494093fd99b0c7af",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

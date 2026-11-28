@@ -140,7 +140,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         RuntimeException var21 = null;
         try {
           lb.a(param7, param12, -101, param15);
-          hh.b(param10, param6, param1, param13, 0);
+          ReflectionCheck.setSceneViewportBounds(param10, param6, param1, param13, 0);
           l.a(param0, (byte) 127, param4);
           IntrusiveNodeHashTable.a(param3, param18, param9, param19, param17, (byte) 82);
           var21_int = 16 % ((0 - param11) / 41);

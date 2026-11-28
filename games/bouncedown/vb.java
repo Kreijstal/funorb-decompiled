@@ -85,7 +85,7 @@ final class vb implements WidgetRenderer {
           }
           if (ClientException.field_c == pj.field_a) {
             UiWidget.field_p = null;
-            hh.field_p.position = 0;
+            ReflectionCheck.field_p.position = 0;
             if (param1 == null) {
               lb.field_g.position = 0;
               lb.field_g.writeInt(ValidationStatusIcon.field_C.nextInt(), (byte) 124);
@@ -104,11 +104,11 @@ final class vb implements WidgetRenderer {
                 stackIn_18_1 = var8;
               }
               ((PacketBuffer) (Object) stackIn_17_0).writePrefixedString(stackIn_18_1, (byte) -67);
-              hh.field_p.writeByte(16, (byte) 94);
-              hh.field_p.position = hh.field_p.position + 1;
-              var9 = hh.field_p.position;
-              f.a(NodeHashTableIterator.field_b, false, hh.field_p, lb.field_g, ja.field_a);
-              hh.field_p.backpatchByteLength(-var9 + hh.field_p.position, true);
+              ReflectionCheck.field_p.writeByte(16, (byte) 94);
+              ReflectionCheck.field_p.position = ReflectionCheck.field_p.position + 1;
+              var9 = ReflectionCheck.field_p.position;
+              f.a(NodeHashTableIterator.field_b, false, ReflectionCheck.field_p, lb.field_g, ja.field_a);
+              ReflectionCheck.field_p.backpatchByteLength(-var9 + ReflectionCheck.field_p.position, true);
             } else {
               var9 = 0;
               lb.field_g.position = 0;
@@ -124,16 +124,16 @@ final class vb implements WidgetRenderer {
               lb.field_g.writeShort(-750655096, param3);
               lb.field_g.writeByte(param5, (byte) 106);
               lb.field_g.writeByte(var9, (byte) 100);
-              hh.field_p.writeByte(18, (byte) 105);
-              hh.field_p.position = hh.field_p.position + 2;
-              var10 = hh.field_p.position;
+              ReflectionCheck.field_p.writeByte(18, (byte) 105);
+              ReflectionCheck.field_p.position = ReflectionCheck.field_p.position + 2;
+              var10 = ReflectionCheck.field_p.position;
               var11_ref_StringLifetime4 = Bzip2State.a(true, DiskCacheWorker.b(0));
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
-              hh.field_p.writeString(-256, var11_ref_StringLifetime4);
-              f.a(NodeHashTableIterator.field_b, false, hh.field_p, lb.field_g, ja.field_a);
-              hh.field_p.backpatchShortLength(-124, hh.field_p.position - var10);
+              ReflectionCheck.field_p.writeString(-256, var11_ref_StringLifetime4);
+              f.a(NodeHashTableIterator.field_b, false, ReflectionCheck.field_p, lb.field_g, ja.field_a);
+              ReflectionCheck.field_p.backpatchShortLength(-124, ReflectionCheck.field_p.position - var10);
             }
             ByteArrayPoolSupport.a(-1, true);
             pj.field_a = MusicPatch.field_q;
@@ -255,14 +255,14 @@ final class vb implements WidgetRenderer {
         int var9 = 0;
         int var10 = 0;
         int var11 = 0;
-        ff var12 = null;
+        ToggleButton var12 = null;
         try {
-          if (!(param1 instanceof ff)) {
+          if (!(param1 instanceof ToggleButton)) {
             stackIn_3_0 = null;
           } else {
             stackIn_3_0 = (UiWidget) (param1);
           }
-          var12 = (ff) (stackIn_3_0);
+          var12 = (ToggleButton) (stackIn_3_0);
           var8 = -100 / ((-60 - param2) / 56);
           if (var12 != null) {
             param3 = param3 & var12.field_y;

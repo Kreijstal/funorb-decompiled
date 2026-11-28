@@ -344,10 +344,10 @@ abstract class GameClient extends AppletShell {
         }
         if (sa.field_k == 13) {
           var3Lifetime2 = 1;
-          if (null != fb.field_lb) {
-            stackIn_132_0 = (!fb.field_lb.pollArchivePrerequisites(0)) ? 0 : 1;
+          if (null != SocialListEntry.field_lb) {
+            stackIn_132_0 = (!SocialListEntry.field_lb.pollArchivePrerequisites(0)) ? 0 : 1;
             var3Lifetime2 = stackIn_132_0;
-            AgeValidator.setLoadingProgress(fb.field_lb.field_d, -94, fb.field_lb.field_g);
+            AgeValidator.setLoadingProgress(SocialListEntry.field_lb.field_d, -94, SocialListEntry.field_lb.field_g);
           }
           if (var3Lifetime2 != 0) {
             sa.field_k = 20;
@@ -492,7 +492,7 @@ abstract class GameClient extends AppletShell {
           int var5_intLifetime1;
           int var5_intLifetime2;
           var8 = Bounce.field_N;
-          var4 = ff.a(param2, Slime.field_a, 8786, va.field_a);
+          var4 = ToggleButton.pollAccountScreenAction(param2, Slime.field_a, 8786, va.field_a);
           if (0 == var4) {
             throw new IllegalStateException();
           }
@@ -500,7 +500,7 @@ abstract class GameClient extends AppletShell {
             field_s = -61;
           }
           if (var4 == 1) {
-            var5_int = hh.a(QuickChatPhraseDefinition.createLoginNameInput(32768), AwtRasterBuffer.a(30923), (byte) 99);
+            var5_int = ReflectionCheck.pollLoginCredentials(QuickChatPhraseDefinition.createLoginNameInput(32768), AwtRasterBuffer.a(30923), (byte) 99);
             if (var5_int != -1) {
               ej.a(var5_int, bi.field_l, ImageProducerRasterBuffer.field_o, 255);
               bi.field_l = null;
@@ -569,7 +569,7 @@ abstract class GameClient extends AppletShell {
             LabeledWidgetContainer.a((byte) -117, DiskCacheWorker.b(0));
           }
           if (var4 == 10) {
-            hh.field_p.writeCipheredByte(true, 17);
+            ReflectionCheck.field_p.writeCipheredByte(true, 17);
           }
           if (11 == var4) {
             FullscreenNoticeType.a(0, DiskCacheWorker.b(0));

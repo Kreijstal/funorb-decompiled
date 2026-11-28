@@ -49,9 +49,9 @@ final class b {
               } else {
                 DraggableWidgetContainer.field_E = LoginCredentialsFactory.createCredentials(param3, false, param0 + 7154, param2);
               }
-              hh.field_p.position = 0;
-              hh.field_p.writeByte(14, (byte) 121);
-              hh.field_p.writeByte(DraggableWidgetContainer.field_E.getType((byte) -101).field_a, (byte) 64);
+              ReflectionCheck.field_p.position = 0;
+              ReflectionCheck.field_p.writeByte(14, (byte) 121);
+              ReflectionCheck.field_p.writeByte(DraggableWidgetContainer.field_E.getType((byte) -101).field_a, (byte) 64);
               ByteArrayPoolSupport.a(-1, true);
               pj.field_a = IsaacRandom.field_h;
             }
@@ -124,9 +124,9 @@ final class b {
                 jc.field_g.readUnsignedByte((byte) -108);
                 jc.field_g.readInt(-3);
                 BoundedRandomAccessFile.field_a = jc.field_g.readUnsignedShort(-1640531527);
-                hh.field_q = new byte[BoundedRandomAccessFile.field_a];
+                ReflectionCheck.field_q = new byte[BoundedRandomAccessFile.field_a];
                 for (var8 = 0; BoundedRandomAccessFile.field_a > var8; var8++) {
-                  hh.field_q[var8] = jc.field_g.readByte(96);
+                  ReflectionCheck.field_q[var8] = jc.field_g.readByte(96);
                 }
               }
               ja.field_b = jc.field_g.readString(true);
@@ -164,7 +164,7 @@ final class b {
               if (TextHotspotBounds.field_m > 0) {
                 EditableTextField.field_B = true;
               }
-              hh.field_p.setCipherSeed(tc.field_r, 126);
+              ReflectionCheck.field_p.setCipherSeed(tc.field_r, 126);
               for (var8Lifetime1 = 0; var8Lifetime1 < 4; var8Lifetime1++) {
                 tc.field_r[var8Lifetime1] = tc.field_r[var8Lifetime1] + 50;
               }

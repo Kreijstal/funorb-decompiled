@@ -112,7 +112,7 @@ final class NanoFrameTimer extends FrameTimer {
 
     final static void a(byte param0, String param1) {
         try {
-          hh.a(0, param1);
+          ReflectionCheck.setLoginDisplayName(0, param1);
           if (param0 != -95) {
             String var3 = (String) null;
             NanoFrameTimer.a((byte) -31, (String) null);

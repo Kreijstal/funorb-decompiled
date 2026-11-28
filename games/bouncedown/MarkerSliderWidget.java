@@ -199,7 +199,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int stackIn_11_0 = 0;
-        fb stackIn_62_0 = null;
+        SocialListEntry stackIn_62_0 = null;
         RuntimeException decompiledCaughtException = null;
         CipherPacketBuffer var1 = null;
         RuntimeException var1_ref = null;
@@ -208,12 +208,12 @@ final class MarkerSliderWidget extends InteractiveWidget {
         Object var3 = null;
         String var4_ref_String = null;
         int var4 = 0;
-        fb var5 = null;
+        SocialListEntry var5 = null;
         String var5_ref = null;
         String var6 = null;
-        fb var6_ref = null;
+        SocialListEntry var6_ref = null;
         String var7 = null;
-        fb var7_ref = null;
+        SocialListEntry var7_ref = null;
         int var8 = 0;
         Object var3Lifetime1;
         String var4_ref_StringLifetime1;
@@ -245,7 +245,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
               }
             }
             if (null == var5) {
-              var5 = new fb();
+              var5 = new SocialListEntry();
               ProxyAuthenticationRequiredException.field_b.put((long)var7.hashCode(), var5, -24);
               fieldTemp$0 = bi.field_g;
               bi.field_g = bi.field_g + 1;
@@ -301,7 +301,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
             }
           }
           if (var6_ref == null) {
-            var6_ref = new fb();
+            var6_ref = new SocialListEntry();
             NetworkArchiveRequest.field_q.put((long)CachedArchiveSource.normalizeDisplayName((CharSequence) ((Object) var4_ref_StringLifetime1), 0).hashCode(), var6_ref, -121);
             fieldTemp$1 = kc.field_a;
             kc.field_a = kc.field_a + 1;
@@ -314,7 +314,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
           var6_ref.field_ob = var4_ref_StringLifetime1;
           var6_ref.field_kb = (String) (var3Lifetime1);
           var6_ref.unlink(2);
-          var7_ref = (fb) (SocketConnector.field_b.beginForward((byte) -76));
+          var7_ref = (SocialListEntry) (SocketConnector.field_b.beginForward((byte) -76));
           scanLoop1: while (true) {
             if (null != var7_ref) {
               stackIn_62_0 = var7_ref;
@@ -322,7 +322,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
                 break scanLoop1;
               }
               if (ja.a(stackIn_62_0, 200, var6_ref)) {
-                var7_ref = (fb) (SocketConnector.field_b.nextForward((byte) -114));
+                var7_ref = (SocialListEntry) (SocketConnector.field_b.nextForward((byte) -114));
                 continue;
               }
             }

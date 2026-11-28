@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ff extends InteractiveWidget {
+final class ToggleButton extends InteractiveWidget {
     static double field_C;
     static FrameTimer field_D;
 
-    ff(String param0, WidgetEventListener param1, boolean param2) {
+    ToggleButton(String param0, WidgetEventListener param1, boolean param2) {
         this(param0, param1);
         try {
           this.field_z = param2 ? true : false;
@@ -14,15 +14,15 @@ final class ff extends InteractiveWidget {
         }
     }
 
-    final static int a(boolean param0, int param1, int param2, int param3) {
+    final static int pollAccountScreenAction(boolean param0, int param1, int param2, int param3) {
         if (param2 != 8786) {
-          ff.a(false, 44, -127, -97);
+          ToggleButton.pollAccountScreenAction(false, 44, -127, -97);
           return hf.a(false);
         }
         return hf.a(false);
     }
 
-    final static IndexedSprite[] a(String param0, ResourceArchive param1, byte param2, String param3) {
+    final static IndexedSprite[] loadIndexedSpritesByName(String param0, ResourceArchive param1, byte param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -38,7 +38,7 @@ final class ff extends InteractiveWidget {
         try {
           var4_int = param1.getGroupIdByName(param3, false);
           if (param2 < 104) {
-            ff.a(13);
+            ToggleButton.clearToggleButtonSharedReferences(13);
           }
           var5 = param1.getFileIdByName(var4_int, param0, -34);
           stackIn_3_0 = ValidationStatusIcon.loadIndexedSpriteFrames(var5, var4_int, param1, (byte) -72);
@@ -69,7 +69,7 @@ final class ff extends InteractiveWidget {
         }
     }
 
-    private ff(String param0, WidgetRenderer param1, WidgetEventListener param2) {
+    private ToggleButton(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
           this.field_j = SpriteGeometry.field_m.field_a;
@@ -87,7 +87,7 @@ final class ff extends InteractiveWidget {
         field_D = (FrameTimer) null;
     }
 
-    private ff(String param0, WidgetEventListener param1) {
+    private ToggleButton(String param0, WidgetEventListener param1) {
         this(param0, SpriteGeometry.field_m.field_b, param1);
         try {
           this.field_j = SpriteGeometry.field_m.field_a;
@@ -96,11 +96,11 @@ final class ff extends InteractiveWidget {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearToggleButtonSharedReferences(int param0) {
         field_D = null;
         if (param0 != -22756) {
           String var2 = (String) null;
-          ff.a((String) null, (ResourceArchive) null, (byte) -2, (String) null);
+          ToggleButton.loadIndexedSpritesByName((String) null, (ResourceArchive) null, (byte) -2, (String) null);
         }
     }
 

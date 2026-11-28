@@ -106,7 +106,7 @@ final class IntrusiveDequeCursor {
     }
 
     final static void a(int param0, int param1) {
-        CipherPacketBuffer var2 = hh.field_p;
+        CipherPacketBuffer var2 = ReflectionCheck.field_p;
         var2.writeCipheredByte(true, param1);
         var2.writeByte(1, (byte) 65);
         var2.writeByte(param0, (byte) 71);

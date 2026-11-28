@@ -46,21 +46,21 @@ final class dk {
           ae.field_a.writeBytes(param1, true, param0, param6);
           ae.field_a.padZerosTo(var7_int, false);
           ae.field_a.encryptXtea(var13, 4);
-          if (null == fb.field_jb ||
-            !(fb.field_jb.payload.length >= 100)) {
-            fb.field_jb = new PacketBuffer(100);
+          if (null == SocialListEntry.field_jb ||
+            !(SocialListEntry.field_jb.payload.length >= 100)) {
+            SocialListEntry.field_jb = new PacketBuffer(100);
           }
-          fb.field_jb.position = 0;
-          fb.field_jb.writeByte(10, (byte) 54);
+          SocialListEntry.field_jb.position = 0;
+          SocialListEntry.field_jb.writeByte(10, (byte) 54);
           var11 = param3;
           var9Lifetime1 = var11;
           while (4 > var11) {
-            fb.field_jb.writeInt(var13[var11], (byte) -46);
+            SocialListEntry.field_jb.writeInt(var13[var11], (byte) -46);
             var11++;
           }
-          fb.field_jb.writeShort(param3 ^ -750655096, param0);
-          fb.field_jb.applyRsa((byte) 50, param5, param4);
-          param2.writeBytes(0, true, fb.field_jb.position, fb.field_jb.payload);
+          SocialListEntry.field_jb.writeShort(param3 ^ -750655096, param0);
+          SocialListEntry.field_jb.applyRsa((byte) 50, param5, param4);
+          param2.writeBytes(0, true, SocialListEntry.field_jb.position, SocialListEntry.field_jb.payload);
           param2.writeBytes(0, true, ae.field_a.position, ae.field_a.payload);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -76,19 +76,19 @@ final class vf {
           LoginCredentialType.writeClientRandomSeed(lb.field_g, (byte) 25);
           lb.field_g.writeShort(-750655096, param0);
           param1.writeToPacket(false, lb.field_g);
-          hh.field_p.position = 0;
+          ReflectionCheck.field_p.position = 0;
           if (!param2) {
-            hh.field_p.writeByte(16, (byte) 105);
+            ReflectionCheck.field_p.writeByte(16, (byte) 105);
           } else {
-            hh.field_p.writeByte(18, (byte) 58);
+            ReflectionCheck.field_p.writeByte(18, (byte) 58);
           }
-          hh.field_p.position = hh.field_p.position + 2;
+          ReflectionCheck.field_p.position = ReflectionCheck.field_p.position + 2;
           if (param4 >= -1) {
             field_a = (String) null;
           }
-          var5_int = hh.field_p.position;
-          hh.field_p.writeInt(nb.field_f, (byte) -128);
-          hh.field_p.writeLong(252186072, RichTextLayout.field_s);
+          var5_int = ReflectionCheck.field_p.position;
+          ReflectionCheck.field_p.writeInt(nb.field_f, (byte) -128);
+          ReflectionCheck.field_p.writeLong(252186072, RichTextLayout.field_s);
           var6 = 0;
           if (EditableTextField.field_B) {
             var6 = var6 | 1;
@@ -102,17 +102,17 @@ final class vf {
           if (mc.field_d != null) {
             var6 = var6 | 16;
           }
-          hh.field_p.writeByte(var6, (byte) 104);
+          ReflectionCheck.field_p.writeByte(var6, (byte) 104);
           var7 = Bzip2State.a(true, DiskCacheWorker.b(0));
           if (var7 == null) {
             var7 = "";
           }
-          hh.field_p.writeString(-256, var7);
+          ReflectionCheck.field_p.writeString(-256, var7);
           if (null != mc.field_d) {
-            hh.field_p.writePrefixedString(mc.field_d, (byte) -67);
+            ReflectionCheck.field_p.writePrefixedString(mc.field_d, (byte) -67);
           }
-          f.a(NodeHashTableIterator.field_b, false, hh.field_p, lb.field_g, ja.field_a);
-          hh.field_p.backpatchShortLength(-100, -var5_int + hh.field_p.position);
+          f.a(NodeHashTableIterator.field_b, false, ReflectionCheck.field_p, lb.field_g, ja.field_a);
+          ReflectionCheck.field_p.backpatchShortLength(-100, -var5_int + ReflectionCheck.field_p.position);
           ByteArrayPoolSupport.a(-1, true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -8,15 +8,15 @@ final class hf {
     static boolean field_b;
     static String field_c;
 
-    final static fb a(String param0, boolean param1) {
+    final static SocialListEntry a(String param0, boolean param1) {
         String var2 = null;
-        fb var3 = null;
+        SocialListEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
         Object stackIn_10_0 = null;
-        fb stackIn_18_0 = null;
+        SocialListEntry stackIn_18_0 = null;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -37,9 +37,9 @@ final class hf {
           var2 = CachedArchiveSource.normalizeDisplayName(var6, 0);
           if (var2 == null) {
             stackIn_10_0 = null;
-            return (fb) (stackIn_10_0);
+            return (SocialListEntry) (stackIn_10_0);
           }
-          var3 = (fb) (NetworkArchiveRequest.field_q.get((long)var2.hashCode(), 0));
+          var3 = (SocialListEntry) (NetworkArchiveRequest.field_q.get((long)var2.hashCode(), 0));
           if (!param1) {
             field_b = false;
           }
@@ -50,7 +50,7 @@ final class hf {
               stackIn_18_0 = var3;
               return stackIn_18_0;
             }
-            var3 = (fb) (NetworkArchiveRequest.field_q.getNextWithSameKey(0));
+            var3 = (SocialListEntry) (NetworkArchiveRequest.field_q.getNextWithSameKey(0));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

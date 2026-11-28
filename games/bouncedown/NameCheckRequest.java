@@ -43,7 +43,7 @@ final class NameCheckRequest {
         CipherPacketBuffer var5 = null;
         int var4 = 0;
         try {
-          var5 = hh.field_p;
+          var5 = ReflectionCheck.field_p;
           var5.writeCipheredByte(true, param1);
           var5.position = var5.position + 1;
           var4 = var5.position;

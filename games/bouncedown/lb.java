@@ -17,7 +17,7 @@ final class lb {
           EditableTextField.field_E = param3;
           l.a(SoftwareRasterizer.field_k / 2, (byte) 127, SoftwareRasterizer.field_e / 2);
           int var4_int = -4 % ((param2 + 34) / 39);
-          hh.b(param0.field_x + param0.field_F, param3.field_F, param0.field_F, param3.field_F + param3.field_x, 0);
+          ReflectionCheck.setSceneViewportBounds(param0.field_x + param0.field_F, param3.field_F, param0.field_F, param3.field_F + param3.field_x, 0);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "lb.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

@@ -106,14 +106,14 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           String var15 = null;
           String var16 = null;
           int var17 = 0;
-          hh var18 = null;
+          ReflectionCheck var18 = null;
           byte[][] var19 = null;
           String var20 = null;
           byte[][] var21 = null;
           int var13Lifetime1;
           var14 = Bounce.field_N;
           try {
-            var18 = new hh();
+            var18 = new ReflectionCheck();
             var18.field_j = param0.readUnsignedByte((byte) -109);
             var18.field_g = param0.readInt(-3);
             var18.field_n = new PlatformTask[var18.field_j];

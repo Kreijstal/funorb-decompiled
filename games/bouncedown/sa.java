@@ -44,12 +44,12 @@ final class sa extends IntrusiveNode {
           ObjectInputStream var11 = null;
           int var12 = 0;
           String var13 = null;
-          hh var14 = null;
+          ReflectionCheck var14 = null;
           Object var16 = null;
           Object var17 = null;
           Object var18 = null;
           java.lang.reflect.Field var18_ref = null;
-          hh var19 = null;
+          ReflectionCheck var19 = null;
           java.lang.reflect.Field var20 = null;
           Object var22 = null;
           Object var23 = null;
@@ -66,7 +66,7 @@ final class sa extends IntrusiveNode {
           var23 = null;
           var12 = Bounce.field_N;
           try {
-            var14 = (hh) (ob.field_c.beginForward((byte) -83));
+            var14 = (ReflectionCheck) (ob.field_c.beginForward((byte) -83));
             var19 = var14;
             if (param0 != -97) {
               var13 = (String) null;

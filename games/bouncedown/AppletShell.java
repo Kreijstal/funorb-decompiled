@@ -187,7 +187,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
           if (og.field_c == this &&
             !FullscreenFocusCanvas.field_d) {
             ae.field_b = true;
-            if (hh.field_k &&
+            if (ReflectionCheck.field_k &&
               -jc.field_k + fa.correctedCurrentTimeMillis(125) > 1000L) {
               var2 = param0.getClipBounds();
               if (null != var2) {
@@ -683,7 +683,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
                   if (stackIn_82_0 < stackIn_82_1) {
                     break;
                   }
-                  hh.field_k = true;
+                  ReflectionCheck.field_k = true;
                   break;
                 }
               }
@@ -705,7 +705,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
                 this.d(12955);
                 SlimeCollisionSupport.field_d = w.a(MidiNoteMask.field_i, (java.awt.Component) ((Object) MusicPatchEnvelope.field_h), jc.field_i, (byte) 41);
                 this.initializeClient((byte) -6);
-                ff.field_D = ByteArrayPoolSupport.a(10000);
+                ToggleButton.field_D = ByteArrayPoolSupport.a(10000);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (PlayfieldPlatforms.field_d != 0L) {
@@ -717,7 +717,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    nl.field_c = ff.field_D.waitAndCountTicks(0, LabeledWidgetContainer.field_H);
+                    nl.field_c = ToggleButton.field_D.waitAndCountTicks(0, LabeledWidgetContainer.field_H);
                     stackIn_103_0 = 0;
                   }
                   var3 = stackIn_103_0;

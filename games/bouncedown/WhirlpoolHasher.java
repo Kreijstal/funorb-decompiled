@@ -275,7 +275,7 @@ final class WhirlpoolHasher {
               WhirlpoolHasher.a((byte) 46);
             }
             jc.field_g = new CipherPacketBuffer(param7);
-            hh.field_p = new CipherPacketBuffer(param12);
+            ReflectionCheck.field_p = new CipherPacketBuffer(param12);
             tc.field_t = param2;
             ArchiveProvider.field_b = param1;
             RichTextLayout.field_s = param3;

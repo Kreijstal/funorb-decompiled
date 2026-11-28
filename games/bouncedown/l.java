@@ -113,7 +113,7 @@ final class l {
         RuntimeException var2 = null;
         try {
           RegistrationAgreementPane.attachKeyboardListeners((java.awt.Component) ((Object) param1), (byte) -105);
-          fb.attachMouseListeners((java.awt.Component) ((Object) param1), (byte) -42);
+          SocialListEntry.attachMouseListeners((java.awt.Component) ((Object) param1), (byte) -42);
           if (null != AgeValidator.field_k) {
             AgeValidator.field_k.attach((java.awt.Component) ((Object) param1), false);
           }

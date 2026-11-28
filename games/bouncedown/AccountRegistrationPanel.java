@@ -8,7 +8,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     private ValidatedTextField field_C;
     private ValidatedTextField field_F;
     static int[] field_I;
-    private ff field_G;
+    private ToggleButton field_G;
     private ValidatedTextField field_E;
     private InteractiveWidget field_K;
     private ValidatedTextField field_J;
@@ -231,7 +231,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_E = new ValidatedTextField("", (WidgetEventListener) null, 20);
         this.field_J = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
-        this.field_G = new ff("", (WidgetEventListener) null, var1 != 0);
+        this.field_G = new ToggleButton("", (WidgetEventListener) null, var1 != 0);
         this.field_D = new InteractiveWidget(MarkerSliderRenderer.field_l, (WidgetEventListener) null);
         this.field_K = new InteractiveWidget(AccountServiceResult.field_e, (WidgetEventListener) null);
         this.field_F.field_q = ej.field_e;

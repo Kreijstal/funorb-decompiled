@@ -401,7 +401,7 @@ final class mi {
         int var5 = 0;
         int var6 = Bounce.field_N;
         try {
-          var7 = hh.field_p;
+          var7 = ReflectionCheck.field_p;
           var8 = var7;
           var8.writeCipheredByte(true, param0);
           var8.position = var8.position + 1;

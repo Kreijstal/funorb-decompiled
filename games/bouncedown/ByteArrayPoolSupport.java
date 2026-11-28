@@ -24,24 +24,24 @@ final class ByteArrayPoolSupport {
           }
           if (NodeHashTableIterator.field_a != null && (param0 < 0 ||
             pj.field_a == b.field_b)) {
-            if (0 == hh.field_p.position &&
+            if (0 == ReflectionCheck.field_p.position &&
               fa.correctedCurrentTimeMillis(101) > (10000L + wa.field_e)) {
-              hh.field_p.writeCipheredByte(true, param0);
+              ReflectionCheck.field_p.writeCipheredByte(true, param0);
             }
-            if (0 < hh.field_p.position) {
+            if (0 < ReflectionCheck.field_p.position) {
               try {
-                NodeHashTableIterator.field_a.queueWrite(hh.field_p.position, hh.field_p.payload, 0, 0);
+                NodeHashTableIterator.field_a.queueWrite(ReflectionCheck.field_p.position, ReflectionCheck.field_p.payload, 0, 0);
                 wa.field_e = fa.correctedCurrentTimeMillis(-76);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
                 kc.a((byte) 18);
               }
-              hh.field_p.position = 0;
+              ReflectionCheck.field_p.position = 0;
             }
             return;
           }
-          hh.field_p.position = 0;
+          ReflectionCheck.field_p.position = 0;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
         } catch (Throwable decompiledCheckedException) {
@@ -130,8 +130,8 @@ final class ByteArrayPoolSupport {
               MusicPatchEnvelope.field_a > 0) {
               fieldTemp$28 = MusicPatchEnvelope.field_a - 1;
               MusicPatchEnvelope.field_a = MusicPatchEnvelope.field_a - 1;
-              var2_ref_byte__ = hh.field_r[fieldTemp$28];
-              hh.field_r[MusicPatchEnvelope.field_a] = null;
+              var2_ref_byte__ = ReflectionCheck.field_r[fieldTemp$28];
+              ReflectionCheck.field_r[MusicPatchEnvelope.field_a] = null;
               return var2_ref_byte__;
             }
             if (ModalDialog.field_B == null) {
@@ -162,8 +162,8 @@ final class ByteArrayPoolSupport {
               MusicPatchEnvelope.field_a > 0) {
               fieldTemp$24 = MusicPatchEnvelope.field_a - 1;
               MusicPatchEnvelope.field_a = MusicPatchEnvelope.field_a - 1;
-              var2_ref_byte__Lifetime6 = hh.field_r[fieldTemp$24];
-              hh.field_r[MusicPatchEnvelope.field_a] = null;
+              var2_ref_byte__Lifetime6 = ReflectionCheck.field_r[fieldTemp$24];
+              ReflectionCheck.field_r[MusicPatchEnvelope.field_a] = null;
               return var2_ref_byte__Lifetime6;
             }
             if (ModalDialog.field_B == null) {
@@ -193,8 +193,8 @@ final class ByteArrayPoolSupport {
             MusicPatchEnvelope.field_a > 0) {
             fieldTemp$21 = MusicPatchEnvelope.field_a - 1;
             MusicPatchEnvelope.field_a = MusicPatchEnvelope.field_a - 1;
-            var2_ref_byte__Lifetime8 = hh.field_r[fieldTemp$21];
-            hh.field_r[MusicPatchEnvelope.field_a] = null;
+            var2_ref_byte__Lifetime8 = ReflectionCheck.field_r[fieldTemp$21];
+            ReflectionCheck.field_r[MusicPatchEnvelope.field_a] = null;
             return var2_ref_byte__Lifetime8;
           }
           if (ModalDialog.field_B == null) {
@@ -219,8 +219,8 @@ final class ByteArrayPoolSupport {
               MusicPatchEnvelope.field_a > 0) {
               fieldTemp$2 = MusicPatchEnvelope.field_a - 1;
               MusicPatchEnvelope.field_a = MusicPatchEnvelope.field_a - 1;
-              var2_ref_byte__Lifetime1 = hh.field_r[fieldTemp$2];
-              hh.field_r[MusicPatchEnvelope.field_a] = null;
+              var2_ref_byte__Lifetime1 = ReflectionCheck.field_r[fieldTemp$2];
+              ReflectionCheck.field_r[MusicPatchEnvelope.field_a] = null;
               return var2_ref_byte__Lifetime1;
             }
             if (ModalDialog.field_B == null) {
@@ -250,8 +250,8 @@ final class ByteArrayPoolSupport {
             MusicPatchEnvelope.field_a > 0) {
             fieldTemp$6 = MusicPatchEnvelope.field_a - 1;
             MusicPatchEnvelope.field_a = MusicPatchEnvelope.field_a - 1;
-            var2_ref_byte__Lifetime1Lifetime2 = hh.field_r[fieldTemp$6];
-            hh.field_r[MusicPatchEnvelope.field_a] = null;
+            var2_ref_byte__Lifetime1Lifetime2 = ReflectionCheck.field_r[fieldTemp$6];
+            ReflectionCheck.field_r[MusicPatchEnvelope.field_a] = null;
             return var2_ref_byte__Lifetime1Lifetime2;
           }
           if (ModalDialog.field_B == null) {
@@ -289,8 +289,8 @@ final class ByteArrayPoolSupport {
             MusicPatchEnvelope.field_a > 0) {
             fieldTemp$14 = MusicPatchEnvelope.field_a - 1;
             MusicPatchEnvelope.field_a = MusicPatchEnvelope.field_a - 1;
-            var2_ref_byte__Lifetime3Lifetime1 = hh.field_r[fieldTemp$14];
-            hh.field_r[MusicPatchEnvelope.field_a] = null;
+            var2_ref_byte__Lifetime3Lifetime1 = ReflectionCheck.field_r[fieldTemp$14];
+            ReflectionCheck.field_r[MusicPatchEnvelope.field_a] = null;
             return var2_ref_byte__Lifetime3Lifetime1;
           }
           if (ModalDialog.field_B == null) {
@@ -329,8 +329,8 @@ final class ByteArrayPoolSupport {
         if (MusicPatchEnvelope.field_a > 0) {
           fieldTemp$9 = MusicPatchEnvelope.field_a - 1;
           MusicPatchEnvelope.field_a = MusicPatchEnvelope.field_a - 1;
-          var2_ref_byte__Lifetime4 = hh.field_r[fieldTemp$9];
-          hh.field_r[MusicPatchEnvelope.field_a] = null;
+          var2_ref_byte__Lifetime4 = ReflectionCheck.field_r[fieldTemp$9];
+          ReflectionCheck.field_r[MusicPatchEnvelope.field_a] = null;
           return var2_ref_byte__Lifetime4;
         }
         if (ModalDialog.field_B == null) {

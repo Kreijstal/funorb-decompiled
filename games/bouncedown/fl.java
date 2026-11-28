@@ -24,15 +24,15 @@ final class fl {
         }
     }
 
-    final static fb a(byte param0, String param1) {
+    final static SocialListEntry a(byte param0, String param1) {
         String var2 = null;
-        fb var3 = null;
+        SocialListEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
         Object stackIn_3_0 = null;
-        fb stackIn_16_0 = null;
+        SocialListEntry stackIn_16_0 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -42,7 +42,7 @@ final class fl {
         try {
           if (ProxyAuthenticationRequiredException.field_b == null) {
             stackIn_3_0 = null;
-            return (fb) (stackIn_3_0);
+            return (SocialListEntry) (stackIn_3_0);
           }
           if (param0 > -124) {
             field_b = (int[]) null;
@@ -52,7 +52,7 @@ final class fl {
           if (var2 == null) {
             var2 = param1;
           }
-          var3 = (fb) (ProxyAuthenticationRequiredException.field_b.get((long)var2.hashCode(), 0));
+          var3 = (SocialListEntry) (ProxyAuthenticationRequiredException.field_b.get((long)var2.hashCode(), 0));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_ob);
             var4 = CachedArchiveSource.normalizeDisplayName(var7, 0);
@@ -63,7 +63,7 @@ final class fl {
               stackIn_16_0 = var3;
               return stackIn_16_0;
             }
-            var3 = (fb) (ProxyAuthenticationRequiredException.field_b.getNextWithSameKey(0));
+            var3 = (SocialListEntry) (ProxyAuthenticationRequiredException.field_b.getNextWithSameKey(0));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class hh extends IntrusiveNode {
+final class ReflectionCheck extends IntrusiveNode {
     int field_g;
     static byte[][] field_r;
     int field_j;
@@ -18,10 +18,10 @@ final class hh extends IntrusiveNode {
     byte[][][] field_m;
     PlatformTask[] field_s;
 
-    final static void a(int param0, String param1) {
+    final static void setLoginDisplayName(int param0, String param1) {
         try {
           if (param0 != 0) {
-            hh.resetStaticState(true);
+            ReflectionCheck.resetStaticState(true);
           }
           mc.field_d = param1;
         } catch (RuntimeException runtimeException) {
@@ -29,7 +29,7 @@ final class hh extends IntrusiveNode {
         }
     }
 
-    final static void b(byte param0) {
+    final static void closeClientCacheResources(byte param0) {
         try {
           int var1_int = 0;
           Throwable decompiledCaughtException = null;
@@ -68,7 +68,7 @@ final class hh extends IntrusiveNode {
             if (param0 == 48) {
               return;
             }
-            hh.resetStaticState(false);
+            ReflectionCheck.resetStaticState(false);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter2) {
             decompiledCaughtException = decompiledCaughtParameter2;
@@ -82,7 +82,7 @@ final class hh extends IntrusiveNode {
         }
     }
 
-    final static int a(LoginNameValue param0, LoginNameValue param1, byte param2) {
+    final static int pollLoginCredentials(LoginNameValue param0, LoginNameValue param1, byte param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;
@@ -133,7 +133,7 @@ final class hh extends IntrusiveNode {
         field_h = null;
     }
 
-    final static void b(int param0, int param1, int param2, int param3, int param4) {
+    final static void setSceneViewportBounds(int param0, int param1, int param2, int param3, int param4) {
         ViewportSizingController.field_j = param0;
         TextLayout.field_d = param2;
         GuestPlayConfirmationForm.field_D = param3;
@@ -143,7 +143,7 @@ final class hh extends IntrusiveNode {
         }
     }
 
-    final static void c(byte param0) {
+    final static void requestQuitToWebsite(byte param0) {
         if (param0 != -60) {
           field_q = (byte[]) null;
           NineSliceSprite.setPendingClientAction(94, 17);
@@ -152,7 +152,7 @@ final class hh extends IntrusiveNode {
         NineSliceSprite.setPendingClientAction(94, 17);
     }
 
-    hh() {
+    ReflectionCheck() {
     }
 
     static {

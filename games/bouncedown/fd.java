@@ -6,21 +6,21 @@ class fd extends DualLinkNode {
     static RgbSprite[] field_n;
     static String field_o;
 
-    public static void a(boolean param0) {
+    public static void clearAudioAndLoginSharedReferences(boolean param0) {
         field_o = null;
         field_n = null;
         field_m = null;
         if (param0) {
-          fd.c((byte) 32);
+          fd.getPrefilledLoginName((byte) 32);
         }
     }
 
-    final static void a(ResourceArchive param0, int param1) {
+    final static void preloadLogoAudio(ResourceArchive param0, int param1) {
         VorbisSample var2 = null;
         try {
           if (param1 != -1) {
             ResourceArchive var3 = (ResourceArchive) null;
-            fd.a((ResourceArchive) null, 94);
+            fd.preloadLogoAudio((ResourceArchive) null, 94);
           }
           VorbisSample.decodeSetup(param0.getFileByName("headers.packvorbis", "", param1 - 72));
           var2 = VorbisSample.loadByName(param0, "jagex logo2.packvorbis", "");
@@ -33,7 +33,7 @@ class fd extends DualLinkNode {
     fd() {
     }
 
-    final static String c(byte param0) {
+    final static String getPrefilledLoginName(byte param0) {
         String var1 = "";
         if (param0 == 61) {
           if (null != vk.field_c) {

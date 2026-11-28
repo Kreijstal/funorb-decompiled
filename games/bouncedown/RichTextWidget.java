@@ -218,7 +218,7 @@ class RichTextWidget extends InteractiveWidget {
         int var1_int = 0;
         int var2 = Bounce.field_N;
         int var1_intLifetime1;
-        ff.field_D.resetTiming(false);
+        ToggleButton.field_D.resetTiming(false);
         if (param0 != -44) {
           return;
         }

@@ -39,12 +39,12 @@ abstract class ArchiveProvider {
         }
         DisplayNameSelectionPanel.l(8927);
         mc.a(-660);
-        hh.b((byte) 48);
+        ReflectionCheck.closeClientCacheResources((byte) 48);
         if (!wg.b(true)) {
           kc.a(param0);
           return;
         }
-        hh.field_p.writeCipheredByte(true, 1);
+        ReflectionCheck.field_p.writeCipheredByte(true, 1);
         ByteArrayPoolSupport.a(0, true);
         kc.a(param0);
     }

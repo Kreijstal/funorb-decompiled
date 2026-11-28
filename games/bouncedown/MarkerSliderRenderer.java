@@ -99,17 +99,17 @@ final class MarkerSliderRenderer implements WidgetRenderer {
         int var3 = 0;
         var3 = Bounce.field_N;
         try {
-          var1 = hh.field_p;
+          var1 = ReflectionCheck.field_p;
           if (param0 != -17) {
             MarkerSliderRenderer.writeReadyReflectionCheckResponses((byte) -35);
           }
-          while (fb.e((byte) 102)) {
+          while (SocialListEntry.hasReadyReflectionCheck((byte) 102)) {
             var1.writeCipheredByte(true, 8);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
             sa.a((byte) -97, var1);
-            hh.field_p.backpatchByteLength(-var2 + var1.position, true);
+            ReflectionCheck.field_p.backpatchByteLength(-var2 + var1.position, true);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

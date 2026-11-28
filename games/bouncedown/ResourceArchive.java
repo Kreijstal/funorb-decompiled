@@ -419,14 +419,14 @@ final class ResourceArchive {
           var7 = param2[1].field_t;
           param2[0].draw(param0, param3);
           param2[2].draw(param4 + (param0 - var6), param3);
-          SoftwareRasterizer.saveClip(hh.field_h);
+          SoftwareRasterizer.saveClip(ReflectionCheck.field_h);
           SoftwareRasterizer.intersectClip(var5_int + param0, param3, param4 + param0 - var6, param3 + param2[param1].field_o);
           var8 = param0 + var5_int;
           var9 = param4 + (param0 - var6);
           for (param0 = var8; var9 > param0; param0 = param0 + var7) {
             param2[1].draw(param0, param3);
           }
-          SoftwareRasterizer.restoreClip(hh.field_h);
+          SoftwareRasterizer.restoreClip(ReflectionCheck.field_h);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "gk.H(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }

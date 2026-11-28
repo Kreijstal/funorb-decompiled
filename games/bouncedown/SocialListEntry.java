@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fb extends ih {
+final class SocialListEntry extends ih {
     int field_mb;
     static boolean field_nb;
     static PacketBuffer field_jb;
@@ -10,19 +10,19 @@ final class fb extends ih {
     String field_ob;
     static QuickChatCommandType field_pb;
 
-    final static boolean e(byte param0) {
+    final static boolean hasReadyReflectionCheck(byte param0) {
         int var2 = 0;
-        hh var1 = null;
+        ReflectionCheck var1 = null;
         RuntimeException var1_ref = null;
         int var3 = 0;
-        hh var4 = null;
+        ReflectionCheck var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = Bounce.field_N;
         try {
           if (param0 != 102) {
             return false;
           }
-          var4 = (hh) (ob.field_c.beginForward((byte) -46));
+          var4 = (ReflectionCheck) (ob.field_c.beginForward((byte) -46));
           var1 = var4;
           if (var1 == null) {
             return false;
@@ -45,11 +45,11 @@ final class fb extends ih {
         }
     }
 
-    public static void d(int param0) {
+    public static void clearSocialListSharedReferences(int param0) {
         field_jb = null;
         if (param0 != 4) {
           java.awt.Component var2 = (java.awt.Component) null;
-          fb.attachMouseListeners((java.awt.Component) null, (byte) 105);
+          SocialListEntry.attachMouseListeners((java.awt.Component) null, (byte) 105);
         }
         field_pb = null;
         field_lb = null;
@@ -58,7 +58,7 @@ final class fb extends ih {
     final static void attachMouseListeners(java.awt.Component param0, byte param1) {
         try {
           if (param1 >= -26) {
-            fb.d(35);
+            SocialListEntry.clearSocialListSharedReferences(35);
           }
           param0.addMouseListener(EmailFormatValidator.field_o);
           param0.addMouseMotionListener(EmailFormatValidator.field_o);
@@ -68,11 +68,11 @@ final class fb extends ih {
         }
     }
 
-    fb() {
+    SocialListEntry() {
         super(0L, (ih) null);
     }
 
-    final static String a(byte param0, String param1, String param2, ResourceArchive param3, String param4) {
+    final static String formatArchiveLoadingMessage(byte param0, String param1, String param2, ResourceArchive param3, String param4) {
         RuntimeException var5 = null;
         String stackIn_5_0 = null;
         String stackIn_7_0 = null;
@@ -88,7 +88,7 @@ final class fb extends ih {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 >= -7) {
-            fb.d(2);
+            SocialListEntry.clearSocialListSharedReferences(2);
           }
           if (!param3.ensureIndexLoaded(102)) {
             stackIn_5_0 = (String) (param1);

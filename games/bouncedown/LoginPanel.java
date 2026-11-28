@@ -119,7 +119,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             if (this.field_H != param4) {
               if (param4 == this.field_K) {
                 if (this.field_J) {
-                  hh.c((byte) -60);
+                  ReflectionCheck.requestQuitToWebsite((byte) -60);
                 } else {
                   if (this.field_B) {
                     NineSliceSprite.showGuestPlayConfirmation(true);

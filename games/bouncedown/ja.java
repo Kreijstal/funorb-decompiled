@@ -14,14 +14,14 @@ final class ja {
           field_c = null;
           return;
         }
-        fb var2 = (fb) null;
-        ja.a((fb) null, 3, (fb) null);
+        SocialListEntry var2 = (SocialListEntry) null;
+        ja.a((SocialListEntry) null, 3, (SocialListEntry) null);
         field_b = null;
         field_a = null;
         field_c = null;
     }
 
-    final static boolean a(fb param0, int param1, fb param2) {
+    final static boolean a(SocialListEntry param0, int param1, SocialListEntry param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
