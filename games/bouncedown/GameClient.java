@@ -69,7 +69,7 @@ abstract class GameClient extends AppletShell {
                                 Platform.handleClearLoginFlagPacket(param0 + 20);
                                 return;
                               }
-                              ValidatedTextField.a((Throwable) null, (byte) 100, "MGS1: " + ValidationStatusIcon.a(-112));
+                              ValidatedTextField.a((Throwable) null, (byte) 100, "MGS1: " + ValidationStatusIcon.formatPacketDiagnostics(-112));
                               kc.a((byte) 18);
                               return;
                             }
@@ -101,7 +101,7 @@ abstract class GameClient extends AppletShell {
           }
           return;
         }
-        ValidatedTextField.a((Throwable) null, (byte) 100, "MGS2: " + ValidationStatusIcon.a(param0 ^ 108));
+        ValidatedTextField.a((Throwable) null, (byte) 100, "MGS2: " + ValidationStatusIcon.formatPacketDiagnostics(param0 ^ 108));
         kc.a((byte) 18);
     }
 
@@ -152,13 +152,13 @@ abstract class GameClient extends AppletShell {
         int var3Lifetime1;
         int var3Lifetime2;
         var5 = Bounce.field_N;
-        if (vd.field_b != null) {
-          if (null == sj.field_f) {
+        if (ViewportControllerSupport.field_b != null) {
+          if (null == DialWidgetRenderer.field_f) {
             var6 = SocketConnector.a((byte) 126);
             var4 = var6.getSize();
-            vd.field_b.a((byte) 13, var4.height, var4.width);
+            ViewportControllerSupport.field_b.setRequestedSize((byte) 13, var4.height, var4.width);
           }
-          vd.field_b.d((byte) -84);
+          ViewportControllerSupport.field_b.updateViewport((byte) -84);
         }
         ProxySocketConnector.c(28282);
         ve.b((byte) -91);
@@ -172,7 +172,7 @@ abstract class GameClient extends AppletShell {
         if (ej.b(-4)) {
           var3 = 1200 * AccountNameAvailabilityValidator.f(-118);
           if (this.field_o ||
-            !(var3 >= FullscreenFocusCanvas.a(31083)) &&
+            !(var3 >= FullscreenFocusCanvas.getKeyboardIdleTicks(31083)) &&
             !(var3 >= IterableNodeHashTable.a((byte) 77))) {
             this.field_o = false;
             kc.a((byte) 18);
@@ -293,16 +293,16 @@ abstract class GameClient extends AppletShell {
           LayeredButtonRenderer.areButtonAssetsReady(IntrusiveDequeCursor.field_e, LayeredWidgetStyle.field_b, (byte) -125, WhirlpoolHasher.field_i) &&
           ee.a(IntrusiveDequeCursor.field_e, (byte) 106)) {
           EmailLoginCredentials.clearAwtFontAndImage(443111233);
-          pb.clearStaticReferences(16);
+          ViewportSizingController.clearStaticReferences(16);
           WhirlpoolHasher.field_e = false;
           IntrusiveDequeCursor.field_c = NodeHashTableIterator.field_d;
           ArchiveProvider.a(1, IntrusiveDequeCursor.field_e, WhirlpoolHasher.field_i, LayeredWidgetStyle.field_b, EditableTextField.field_B);
-          if (qd.field_a ||
+          if (FullscreenCanvasFactory.field_a ||
             BouncedownMenu.field_k != null) {
             stackIn_98_0 = 4;
             stackIn_98_1 = BouncedownMenu.field_k;
-            stackIn_99_2 = !(qd.field_a);
-            stackIn_102_3 = !(qd.field_a);
+            stackIn_99_2 = !(FullscreenCanvasFactory.field_a);
+            stackIn_102_3 = !(FullscreenCanvasFactory.field_a);
             rk.a(stackIn_98_0, stackIn_98_1, stackIn_99_2, stackIn_102_3);
           }
           if (id.field_g) {
@@ -310,7 +310,7 @@ abstract class GameClient extends AppletShell {
           }
           if (LayeredWidgetStyle.field_k == null) {
             LayeredWidgetStyle.field_k = DequeWidgetContainer.h(-126);
-            qc.field_c = pb.c(0);
+            qc.field_c = ViewportSizingController.getLogoIntroOffset(0);
           }
           pj.a(IntrusiveDequeCursor.field_e, qc.field_c, false, LayeredWidgetStyle.field_k);
           WhirlpoolHasher.field_i = null;
@@ -727,7 +727,7 @@ abstract class GameClient extends AppletShell {
         int discarded$2 = 0;
         int var3 = Bounce.field_N;
         if (hi.a((byte) -113)) {
-          discarded$1 = this.processAccountUiActions(false, false, sj.field_f != null ? true : false);
+          discarded$1 = this.processAccountUiActions(false, false, DialWidgetRenderer.field_f != null ? true : false);
         } else {
           if (sa.field_k < 10) {
           } else {

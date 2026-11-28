@@ -126,7 +126,7 @@ final class DualLinkNodeHashTable {
               DualLinkNodeHashTable.clearStaticReferences(true);
             }
             var4 = param0.substring(1 + var2_int);
-            var5 = qd.a(var3, param1 - 3915);
+            var5 = FullscreenCanvasFactory.validateEmailLocalPart(var3, param1 - 3915);
             if (var5 == null) {
               stackIn_15_0 = EmailLoginCredentials.validateEmailDomain(param1 ^ 3924, var4);
               return stackIn_15_0;
@@ -255,10 +255,10 @@ final class DualLinkNodeHashTable {
           if (BouncedownClientSupport.field_b[param0] > BouncedownClientSupport.field_b[param2]) {
             return false;
           }
-          if (sj.field_j[param0] < sj.field_j[param2]) {
+          if (DialWidgetRenderer.field_j[param0] < DialWidgetRenderer.field_j[param2]) {
             return true;
           }
-          if (sj.field_j[param2] < sj.field_j[param0]) {
+          if (DialWidgetRenderer.field_j[param2] < DialWidgetRenderer.field_j[param0]) {
             return false;
           }
           var4 = DelegatingCanvas.field_c[param0] + (FullscreenStatusDialog.field_S[param0] + ResourceArchive.field_i[param0]);
@@ -282,10 +282,10 @@ final class DualLinkNodeHashTable {
           }
           return !(param0 >= param2);
         }
-        if (sj.field_j[param2] > sj.field_j[param0]) {
+        if (DialWidgetRenderer.field_j[param2] > DialWidgetRenderer.field_j[param0]) {
           return true;
         }
-        if (sj.field_j[param0] > sj.field_j[param2]) {
+        if (DialWidgetRenderer.field_j[param0] > DialWidgetRenderer.field_j[param2]) {
           return false;
         }
         if (BouncedownClientSupport.field_b[param2] > BouncedownClientSupport.field_b[param0]) {

@@ -240,7 +240,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_A.field_q = AccountServiceResult.field_b;
         this.field_E.field_q = fd.field_o;
         this.field_J.field_q = FullscreenFocusCanvas.field_b;
-        this.field_G.field_q = pb.field_g;
+        this.field_G.field_q = ViewportSizingController.field_g;
         this.field_F.setFieldValidator(new AccountNameAvailabilityValidator(this.field_F), true);
         this.field_B.setFieldValidator(new EmailFormatValidator(this.field_B), true);
         this.field_C.setFieldValidator(new ConfirmedEmailAvailabilityValidator(this.field_C, this.field_B), true);

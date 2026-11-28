@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fh extends InteractiveWidget {
+final class DialWidget extends InteractiveWidget {
     static QuickChatCommandType field_C;
     int field_I;
     int field_H;
@@ -11,17 +11,17 @@ final class fh extends InteractiveWidget {
     int field_D;
     int field_K;
 
-    public static void a(boolean param0) {
+    public static void clearStaticReferences(boolean param0) {
         field_B = null;
         field_C = null;
         if (!param0) {
           return;
         }
         CharSequence var2 = (CharSequence) null;
-        fh.a((byte) 84, (CharSequence) null);
+        DialWidget.hasValidDisplayName((byte) 84, (CharSequence) null);
     }
 
-    final static boolean a(byte param0, CharSequence param1) {
+    final static boolean hasValidDisplayName(byte param0, CharSequence param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -97,7 +97,7 @@ final class fh extends InteractiveWidget {
         }
     }
 
-    private fh() throws Throwable {
+    private DialWidget() throws Throwable {
         throw new Error();
     }
 

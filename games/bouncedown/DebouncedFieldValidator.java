@@ -215,7 +215,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     final static boolean g(byte param0) {
         int var1 = -62 / ((49 - param0) / 62);
-        return !pb.field_k.isComplete(1000) ? true : false;
+        return !ViewportSizingController.field_k.isComplete(1000) ? true : false;
     }
 
     final static void e(byte param0) {

@@ -236,16 +236,16 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
               }
               var9 = stackIn_47_0;
               if (var9 != null) {
-                var9.drawNineSlice(var1_int, -GameClient.field_z + var8Lifetime1, (GameClient.field_z << 1) + var7Lifetime1, param0 ^ -21909, (ConfirmedEmailAvailabilityValidator.field_m << 1) + pb.field_j);
+                var9.drawNineSlice(var1_int, -GameClient.field_z + var8Lifetime1, (GameClient.field_z << 1) + var7Lifetime1, param0 ^ -21909, (ConfirmedEmailAvailabilityValidator.field_m << 1) + ViewportSizingController.field_j);
               }
               var1_int = var1_int + ConfirmedEmailAvailabilityValidator.field_m;
             }
             if (var4 < 0) {
-              EditableTextField.field_E.drawString(var6, var8Lifetime1, qd.field_b + var1_int, var5, -1);
+              EditableTextField.field_E.drawString(var6, var8Lifetime1, FullscreenCanvasFactory.field_b + var1_int, var5, -1);
               var1_int = var1_int + GuestPlayConfirmationForm.field_D;
             } else {
               jc.field_h.drawString(var6, var8Lifetime1, TextLayout.field_d + var1_int, var5, -1);
-              var1_int = var1_int + (ConfirmedEmailAvailabilityValidator.field_m + hj.field_a + pb.field_j);
+              var1_int = var1_int + (ConfirmedEmailAvailabilityValidator.field_m + hj.field_a + ViewportSizingController.field_j);
             }
           }
           return;

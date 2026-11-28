@@ -324,7 +324,7 @@ final class BufferedRandomAccessFile {
           if (param0 != -52) {
             BufferedRandomAccessFile.buildLogoRotationTransform(30, true, 104);
           }
-          fh.field_B = LeaderboardSubmission.field_p;
+          DialWidget.field_B = LeaderboardSubmission.field_p;
           if (param2 == 255) {
             stackIn_11_0 = 5579;
             stackIn_12_1 = !(13 <= cg.field_a);
@@ -511,13 +511,13 @@ final class BufferedRandomAccessFile {
         if (!param0) {
           field_g = (String) null;
         }
-        if (fh.field_B == wj.field_a) {
+        if (DialWidget.field_B == wj.field_a) {
           throw new IllegalStateException();
         }
-        if (fh.field_B != LeaderboardSubmission.field_p) {
+        if (DialWidget.field_B != LeaderboardSubmission.field_p) {
           return null;
         }
-        fh.field_B = wj.field_a;
+        DialWidget.field_B = wj.field_a;
         return LoginPanel.field_L;
     }
 

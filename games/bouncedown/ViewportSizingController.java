@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pb {
+final class ViewportSizingController {
     private int field_f;
     private int field_t;
     private int field_c;
@@ -10,7 +10,7 @@ final class pb {
     private int field_u;
     private int field_n;
     private int field_q;
-    private aa field_b;
+    private ViewportResizeListener field_b;
     private int field_d;
     private int field_i;
     private int field_o;
@@ -24,12 +24,12 @@ final class pb {
     private int field_h;
     private int field_m;
 
-    final void a(byte param0) {
-        this.field_b.a(this.field_o, this.field_u, 7);
+    final void restoreWindowedSize(byte param0) {
+        this.field_b.resizeViewport(this.field_o, this.field_u, 7);
         int var2 = 67 / ((param0 + 37) / 44);
     }
 
-    final static boolean a(PacketBuffer param0, byte param1) {
+    final static boolean readAccountResponseFlag(PacketBuffer param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -68,7 +68,7 @@ final class pb {
         int var2Lifetime1;
         int var3Lifetime1;
         if (param1 < 108) {
-          pb.clearStaticReferences(44);
+          ViewportSizingController.clearStaticReferences(44);
           var2 = param0 & 255;
           if (var2 != 0) {
             if (var2 >= 128 &&
@@ -104,10 +104,10 @@ final class pb {
         field_g = null;
     }
 
-    final void d(byte param0) {
+    final void updateViewport(byte param0) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
-        if (null != sj.field_f) {
+        if (null != DialWidgetRenderer.field_f) {
           return;
         }
         if (param0 != -84) {
@@ -124,7 +124,7 @@ final class pb {
             if (ja.field_d < this.field_a) {
               this.field_p = false;
             } else {
-              this.d(param0 ^ -43);
+              this.applyAdaptiveSize(param0 ^ -43);
             }
             return;
           }
@@ -139,7 +139,7 @@ final class pb {
             jc.field_i == this.field_n) {
             return;
           }
-          this.field_b.a(this.field_n, this.field_q, 125);
+          this.field_b.resizeViewport(this.field_n, this.field_q, 125);
           return;
         }
         this.field_p = false;
@@ -153,7 +153,7 @@ final class pb {
           if (ja.field_d < this.field_a) {
             this.field_p = false;
           } else {
-            this.d(param0 ^ -43);
+            this.applyAdaptiveSize(param0 ^ -43);
           }
           return;
         }
@@ -165,25 +165,25 @@ final class pb {
           }
         }
         if (MidiNoteMask.field_i != this.field_q) {
-          this.field_b.a(this.field_n, this.field_q, 125);
+          this.field_b.resizeViewport(this.field_n, this.field_q, 125);
         } else {
           if (jc.field_i != this.field_n) {
-            this.field_b.a(this.field_n, this.field_q, 125);
+            this.field_b.resizeViewport(this.field_n, this.field_q, 125);
           }
         }
     }
 
-    final FullscreenFocusCanvas c(byte param0) {
+    final FullscreenFocusCanvas enterFullscreen(byte param0) {
         this.field_o = jc.field_i;
         this.field_u = MidiNoteMask.field_i;
-        this.field_b.a(this.field_e, this.field_d, 18);
+        this.field_b.resizeViewport(this.field_e, this.field_d, 18);
         AwtRasterBuffer.field_f = false;
         int var3 = 4 / ((35 - param0) / 54);
-        FullscreenFocusCanvas var2 = qd.createFullscreenCanvas(0, this.field_d, DebouncedFieldValidator.field_e, 123, 0, this.field_e);
+        FullscreenFocusCanvas var2 = FullscreenCanvasFactory.createFullscreenCanvas(0, this.field_d, DebouncedFieldValidator.field_e, 123, 0, this.field_e);
         if (var2 != null) {
           return var2;
         }
-        this.a((byte) -96);
+        this.restoreWindowedSize((byte) -96);
         return var2;
     }
 
@@ -193,7 +193,7 @@ final class pb {
         }
     }
 
-    private final void d(int param0) {
+    private final void applyAdaptiveSize(int param0) {
         int var2;
         int var3;
         int var4;
@@ -204,7 +204,7 @@ final class pb {
         var2 = this.field_i;
         var4 = 56 % ((74 - param0) / 36);
         var3 = this.field_s;
-        if (!this.b((byte) -49)) {
+        if (!this.canUseAdaptiveSize((byte) -49)) {
           this.field_p = false;
           return;
         }
@@ -228,10 +228,10 @@ final class pb {
             }
           }
           if (var2 != MidiNoteMask.field_i) {
-            this.field_b.a(var3, var2, 125);
+            this.field_b.resizeViewport(var3, var2, 125);
           } else {
             if (jc.field_i != var3) {
-              this.field_b.a(var3, var2, 125);
+              this.field_b.resizeViewport(var3, var2, 125);
             }
           }
           if (0 < this.field_i) {
@@ -244,10 +244,10 @@ final class pb {
         }
         if (!(0.0f < this.field_r)) {
           if (var2 != MidiNoteMask.field_i) {
-            this.field_b.a(var3, var2, 125);
+            this.field_b.resizeViewport(var3, var2, 125);
           } else {
             if (jc.field_i != var3) {
-              this.field_b.a(var3, var2, 125);
+              this.field_b.resizeViewport(var3, var2, 125);
             }
           }
           if (0 < this.field_i) {
@@ -264,10 +264,10 @@ final class pb {
           }
         }
         if (var2 != MidiNoteMask.field_i) {
-          this.field_b.a(var3, var2, 125);
+          this.field_b.resizeViewport(var3, var2, 125);
         } else {
           if (jc.field_i != var3) {
-            this.field_b.a(var3, var2, 125);
+            this.field_b.resizeViewport(var3, var2, 125);
           }
         }
         if (0 < this.field_i) {
@@ -276,7 +276,7 @@ final class pb {
         return;
     }
 
-    final static LeaderboardSubmission a(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, byte param8) {
+    final static LeaderboardSubmission queueLeaderboardSubmission(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, byte param8) {
         LeaderboardSubmission var9 = null;
         RuntimeException var9_ref = null;
         LeaderboardSubmission stackIn_2_0 = null;
@@ -309,15 +309,15 @@ final class pb {
         }
     }
 
-    final static int c(int param0) {
+    final static int getLogoIntroOffset(int param0) {
         if (param0 != 0) {
-          pb.clearDeclaredStaticReferences(-21);
+          ViewportSizingController.clearDeclaredStaticReferences(-21);
           return ih.field_D;
         }
         return ih.field_D;
     }
 
-    final void a(byte param0, int param1, int param2) {
+    final void setRequestedSize(byte param0, int param1, int param2) {
         this.field_i = param2;
         this.field_s = param1;
         if (param0 != 13) {
@@ -325,7 +325,7 @@ final class pb {
         }
     }
 
-    final boolean b(byte param0) {
+    final boolean canUseAdaptiveSize(byte param0) {
         int var2 = 63 % ((38 - param0) / 48);
         if (this.field_a > ja.field_d) {
           return false;
@@ -336,7 +336,7 @@ final class pb {
         return false;
     }
 
-    private pb() throws Throwable {
+    private ViewportSizingController() throws Throwable {
         throw new Error();
     }
 

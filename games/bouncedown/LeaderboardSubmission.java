@@ -85,7 +85,7 @@ final class LeaderboardSubmission extends IntrusiveNode {
             }
             LoginCredentials.preparePlayerResultsBuffers(-15936, var5, var4);
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
-              vd.a((byte) 72, var14);
+              ViewportControllerSupport.readPackedPlayerResult((byte) 72, var14);
               if (var6_intLifetime1 != 0) {
                 BouncedownClientSupport.appendLeaderboardResult(DirectByteStorage.field_b, var6_intLifetime1, EmailLoginCredentials.field_i, 0, TextLayout.field_b, MouseWheelInput.field_a);
               } else {
@@ -101,7 +101,7 @@ final class LeaderboardSubmission extends IntrusiveNode {
             while (var8 > var9) {
               var11 = w.field_f[var9];
               var6[0][var10] = SecondaryNodeDeque.field_c[var11];
-              var18[0][4 * var10] = sj.field_j[var11];
+              var18[0][4 * var10] = DialWidgetRenderer.field_j[var11];
               var18[0][var10 * 4 + 1] = FullscreenStatusDialog.field_S[var11];
               var18[0][var10 * 4 + 2] = ResourceArchive.field_i[var11];
               var18[0][4 * var10 + 3] = DelegatingCanvas.field_c[var11];
@@ -119,7 +119,7 @@ final class LeaderboardSubmission extends IntrusiveNode {
             while (var8 > var9Lifetime1) {
               var11Lifetime1 = w.field_f[var9Lifetime1 + var5];
               var6[1][var13] = SecondaryNodeDeque.field_c[var11Lifetime1];
-              var18[1][4 * var13] = sj.field_j[var11Lifetime1];
+              var18[1][4 * var13] = DialWidgetRenderer.field_j[var11Lifetime1];
               var18[1][4 * var13 + 1] = FullscreenStatusDialog.field_S[var11Lifetime1];
               var18[1][4 * var13 + 2] = ResourceArchive.field_i[var11Lifetime1];
               var18[1][3 + 4 * var13] = DelegatingCanvas.field_c[var11Lifetime1];

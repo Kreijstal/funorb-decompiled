@@ -45,7 +45,7 @@ final class pg {
         String stackIn_26_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (wj.field_a != fh.field_B) {
+          if (wj.field_a != DialWidget.field_B) {
             return false;
           }
           var8 = new AccountCreationResultPanel(DisplayNameSelectionPanel.field_N, param1);
@@ -60,7 +60,7 @@ final class pg {
           je.field_a = param2;
           cg.field_a = param3;
           LoginPanel.field_L = null;
-          fh.field_B = qg.field_g;
+          DialWidget.field_B = qg.field_g;
           ej.field_b = param5;
           BouncedownClientSupport.field_a = param6;
           RegistrationAgreementPane.field_z = param4;

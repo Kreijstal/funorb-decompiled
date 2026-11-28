@@ -242,7 +242,7 @@ final class DiskCacheWorker implements Runnable {
             var6.unlink(2);
             return;
           }
-          ValidatedTextField.a((Throwable) null, (byte) 100, "HS1: " + ValidationStatusIcon.a(-105));
+          ValidatedTextField.a((Throwable) null, (byte) 100, "HS1: " + ValidationStatusIcon.formatPacketDiagnostics(-105));
           kc.a((byte) 18);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

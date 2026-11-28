@@ -19,10 +19,10 @@ final class FullscreenNoticeType {
     final static void a(boolean param0, boolean param1) {
         if (param0) {
           field_a = 117;
-          pb.field_k.complete(param1, (byte) -112);
+          ViewportSizingController.field_k.complete(param1, (byte) -112);
           return;
         }
-        pb.field_k.complete(param1, (byte) -112);
+        ViewportSizingController.field_k.complete(param1, (byte) -112);
     }
 
     final static void a(int param0, java.applet.Applet param1) {

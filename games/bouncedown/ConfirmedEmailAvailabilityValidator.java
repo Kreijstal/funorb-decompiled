@@ -216,7 +216,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               decompiledFrameRemainder0 = false;
             }
             else {
-              ValidatedTextField.a((Throwable) null, (byte) 100, "LR1: " + ValidationStatusIcon.a(-114));
+              ValidatedTextField.a((Throwable) null, (byte) 100, "LR1: " + ValidationStatusIcon.formatPacketDiagnostics(-114));
               kc.a((byte) 18);
             }
           }

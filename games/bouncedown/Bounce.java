@@ -127,7 +127,7 @@ public final class Bounce extends GameClient {
           AwtRasterBuffer.clearStaticReferences(-10);
           gi.clearStaticReferences(72);
           FullscreenFocusCanvas.clearStaticReferences(false);
-          pb.clearDeclaredStaticReferences(-19);
+          ViewportSizingController.clearDeclaredStaticReferences(-19);
           MidiPcmStream.clearStaticReferences(-112);
           ArchiveNetworkClient.clearStaticReferences(-8217);
           DiskCacheWorker.clearStaticReferences((byte) 74);
@@ -221,7 +221,7 @@ public final class Bounce extends GameClient {
           dl.clearStaticReferences((byte) 94);
           vb.clearStaticReferences(119);
           LayeredButtonRenderer.clearStaticReferences(0);
-          sj.clearStaticReferences((byte) 42);
+          DialWidgetRenderer.clearStaticReferences((byte) 42);
           MarkerSliderRenderer.clearStaticText(8);
           TextLayout.resetStaticState(19599);
           UiWidget.clearDeclaredStaticReferences((byte) 122);
@@ -234,7 +234,7 @@ public final class Bounce extends GameClient {
           re.clearStaticReferences(false);
           QuickChatPhraseDefinition.clearStaticResources((byte) 100);
           WeightedObjectCache.clearStaticReferences(0);
-          vd.clearStaticReferences(1567641170);
+          ViewportControllerSupport.clearStaticReferences(1567641170);
           ae.clearStaticReferences((byte) -119);
           fl.clearStaticReferences(8192);
           ta.resetStaticState(0);
@@ -257,7 +257,7 @@ public final class Bounce extends GameClient {
           TextFieldValidator.clearDeclaredStaticReferences(24562);
           nb.clearStaticReferences(120);
           RegistrationAgreementPane.clearStaticReferences(true);
-          fh.a(false);
+          DialWidget.clearStaticReferences(false);
           MarkerSliderWidget.clearPanelSprite((byte) -112);
           SoundFilter.clearStaticReferences();
           kb.a(-9192);
@@ -405,7 +405,7 @@ public final class Bounce extends GameClient {
           if (LoginCredentials.field_a[84]) {
             this.field_L = false;
           }
-          StandardContentDialog.field_cb = StandardContentDialog.field_cb + vd.field_a;
+          StandardContentDialog.field_cb = StandardContentDialog.field_cb + ViewportControllerSupport.field_a;
           if (hi.field_c >= 2) {
             if (LoginCredentials.field_a[32] &&
               fa.field_c < 6000) {
@@ -424,7 +424,7 @@ public final class Bounce extends GameClient {
           }
           if (SectorCacheStore.field_e != 0) {
             l.field_c = l.field_c - DefaultTextWidgetRenderer.field_e;
-            vd.field_a = vd.field_a + 1;
+            ViewportControllerSupport.field_a = ViewportControllerSupport.field_a + 1;
           }
           if (fb.field_nb) {
             if (RichTextWidget.d((byte) -18)) {
@@ -466,7 +466,7 @@ public final class Bounce extends GameClient {
                 qf.field_c = qf.field_c + 1;
                 fa.field_c = fa.field_c + 1;
                 if (!(3.0 > 5.0 * Math.random())) {
-                  l.field_c = l.field_c - (vd.field_a - 1);
+                  l.field_c = l.field_c - (ViewportControllerSupport.field_a - 1);
                   DefaultTextWidgetRenderer.field_e = DefaultTextWidgetRenderer.field_e + 1;
                   if (var10 != 0) {
                     StandardContentDialog.field_cb = StandardContentDialog.field_cb + 1;
@@ -881,7 +881,7 @@ public final class Bounce extends GameClient {
         try {
           f.field_a.serviceOutput();
           LoginCredentialsFactory.field_d.serviceOutput();
-          stackIn_5_1 = (sj.field_f != null);
+          stackIn_5_1 = (DialWidgetRenderer.field_f != null);
           this.serviceFramework(stackIn_5_1, -73);
           if (ModalDialog.field_z) {
             this.openGameArchives(-16);
@@ -890,12 +890,12 @@ public final class Bounce extends GameClient {
           if (param0 != 37) {
             return;
           }
-          if (sj.field_f != null &&
-            sj.field_f.focusLost) {
+          if (DialWidgetRenderer.field_f != null &&
+            DialWidgetRenderer.field_f.focusLost) {
             ArchiveNetworkClient.d((byte) 121);
-            ContentTransitionDialog.a(sj.field_f, (byte) 80);
-            sj.field_f.exitFullscreen((byte) -121, DebouncedFieldValidator.field_e);
-            sj.field_f = null;
+            ContentTransitionDialog.a(DialWidgetRenderer.field_f, (byte) 80);
+            DialWidgetRenderer.field_f.exitFullscreen((byte) -121, DebouncedFieldValidator.field_e);
+            DialWidgetRenderer.field_f = null;
             MusicPatchEnvelope.field_h.requestFocus();
           }
           if (LoginPanel.k(-31077)) {
@@ -920,7 +920,7 @@ public final class Bounce extends GameClient {
                 MusicPatchPcmStream.field_o.field_e = false;
                 MusicPatchPcmStream.field_o.field_l = true;
               }
-              TextLayout.a((byte) -127);
+              TextLayout.resetDialogTransitionsAndTooltips((byte) -127);
               var2 = (ke) (IterableNodeHashTable.field_c.beginForward((byte) -104));
               while (null != var2) {
                 re.a((byte) 109, var2, 4);
@@ -939,10 +939,10 @@ public final class Bounce extends GameClient {
               if (RichTextWidget.d((byte) 122)) {
                 var2_int = DiskCacheWorker.c(param0 + 88);
                 if (var2_int == 2 &&
-                  sj.field_f != null) {
-                  ContentTransitionDialog.a(sj.field_f, (byte) 111);
-                  sj.field_f.exitFullscreen((byte) -121, DebouncedFieldValidator.field_e);
-                  sj.field_f = null;
+                  DialWidgetRenderer.field_f != null) {
+                  ContentTransitionDialog.a(DialWidgetRenderer.field_f, (byte) 111);
+                  DialWidgetRenderer.field_f.exitFullscreen((byte) -121, DebouncedFieldValidator.field_e);
+                  DialWidgetRenderer.field_f = null;
                   MusicPatchEnvelope.field_h.requestFocus();
                 }
                 if (var2_int == 3) {
@@ -960,30 +960,30 @@ public final class Bounce extends GameClient {
               }
               if (decompiledFrameRemainder0) {
                 stackIn_71_1 = -119;
-                stackIn_72_2 = (null != sj.field_f);
+                stackIn_72_2 = (null != DialWidgetRenderer.field_f);
                 var2_intLifetime2 = ArchiveSourceManager.a((GameClient) (this), stackIn_71_1, stackIn_72_2);
                 if (1 != var2_intLifetime2) {
                   if (2 == var2_intLifetime2) {
-                    if (null != sj.field_f) {
-                      ContentTransitionDialog.a(sj.field_f, (byte) 103);
-                      sj.field_f.exitFullscreen((byte) -115, DebouncedFieldValidator.field_e);
-                      sj.field_f = null;
+                    if (null != DialWidgetRenderer.field_f) {
+                      ContentTransitionDialog.a(DialWidgetRenderer.field_f, (byte) 103);
+                      DialWidgetRenderer.field_f.exitFullscreen((byte) -115, DebouncedFieldValidator.field_e);
+                      DialWidgetRenderer.field_f = null;
                       MusicPatchEnvelope.field_h.requestFocus();
                     }
                     tc.a(DiskCacheWorker.b(param0 ^ 37), 6091);
                     if ((var3 != 0) &&
-                      (null != sj.field_f)) {
-                      ContentTransitionDialog.a(sj.field_f, (byte) 121);
-                      sj.field_f.exitFullscreen((byte) -127, DebouncedFieldValidator.field_e);
-                      sj.field_f = null;
+                      (null != DialWidgetRenderer.field_f)) {
+                      ContentTransitionDialog.a(DialWidgetRenderer.field_f, (byte) 121);
+                      DialWidgetRenderer.field_f.exitFullscreen((byte) -127, DebouncedFieldValidator.field_e);
+                      DialWidgetRenderer.field_f = null;
                       MusicPatchEnvelope.field_h.requestFocus();
                     }
                   }
                 } else {
-                  if (null != sj.field_f) {
-                    ContentTransitionDialog.a(sj.field_f, (byte) 121);
-                    sj.field_f.exitFullscreen((byte) -127, DebouncedFieldValidator.field_e);
-                    sj.field_f = null;
+                  if (null != DialWidgetRenderer.field_f) {
+                    ContentTransitionDialog.a(DialWidgetRenderer.field_f, (byte) 121);
+                    DialWidgetRenderer.field_f.exitFullscreen((byte) -127, DebouncedFieldValidator.field_e);
+                    DialWidgetRenderer.field_f = null;
                     MusicPatchEnvelope.field_h.requestFocus();
                   }
                 }
@@ -1069,7 +1069,7 @@ public final class Bounce extends GameClient {
               stackIn_25_0 = stackOut_24_0;
               if (var14 == 0) {
                 if (stackIn_25_0) {
-                  stackIn_31_0 = sj.field_j[var12];
+                  stackIn_31_0 = DialWidgetRenderer.field_j[var12];
                 } else {
                   stackIn_31_0 = BouncedownClientSupport.field_b[var12];
                 }
@@ -1156,10 +1156,10 @@ public final class Bounce extends GameClient {
           if (param0 != -111) {
             this.field_E = true;
           }
-          if (sj.field_f != null) {
-            ContentTransitionDialog.a(sj.field_f, (byte) 101);
-            sj.field_f.exitFullscreen((byte) -122, DebouncedFieldValidator.field_e);
-            sj.field_f = null;
+          if (DialWidgetRenderer.field_f != null) {
+            ContentTransitionDialog.a(DialWidgetRenderer.field_f, (byte) 101);
+            DialWidgetRenderer.field_f.exitFullscreen((byte) -122, DebouncedFieldValidator.field_e);
+            DialWidgetRenderer.field_f = null;
             MusicPatchEnvelope.field_h.requestFocus();
           }
           ArchiveProvider.a((byte) 18);
@@ -1232,7 +1232,7 @@ public final class Bounce extends GameClient {
             if (!param0) {
               return;
             }
-            TextLayout.a((byte) -127);
+            TextLayout.resetDialogTransitionsAndTooltips((byte) -127);
             AgeValidator.a(SecondaryNodeDequeIterator.field_a, param1 - 3248, 85.0f);
             this.renderClientFrame(4);
             var3 = new PcmResampler(22050, AudioOutput.field_r);
@@ -1437,7 +1437,7 @@ public final class Bounce extends GameClient {
           if (0 < param1 &&
             !jh.b(767564065)) {
             ValidatedTextField.field_O = param1;
-            qc.field_a = pb.a(new int[]{param1}, l.field_c, DefaultTextWidgetRenderer.field_e, vd.field_a, StandardContentDialog.field_cb, 3, 13, 65522, (byte) 98);
+            qc.field_a = ViewportSizingController.queueLeaderboardSubmission(new int[]{param1}, l.field_c, DefaultTextWidgetRenderer.field_e, ViewportControllerSupport.field_a, StandardContentDialog.field_cb, 3, 13, 65522, (byte) 98);
             pe.field_f = pe.a(3, 10, 1, -16947, 13);
           }
           if (jh.b(767564065)) {
@@ -1501,15 +1501,15 @@ public final class Bounce extends GameClient {
         int var7Lifetime2;
         var9 = field_N;
         try {
-          if (sj.field_f != null) {
-            stackIn_5_0 = sj.field_f;
+          if (DialWidgetRenderer.field_f != null) {
+            stackIn_5_0 = DialWidgetRenderer.field_f;
           } else {
             stackIn_5_0 = MusicPatchEnvelope.field_h;
           }
           var2 = stackIn_5_0;
           if (LoginPanel.k(-31077)) {
             stackIn_11_0 = var2;
-            if (null != sj.field_f) {
+            if (null != DialWidgetRenderer.field_f) {
               stackIn_12_1 = true;
             } else {
               stackIn_12_1 = ResourceArchive.field_f;
@@ -1902,7 +1902,7 @@ public final class Bounce extends GameClient {
           if ((decompiledSharedTail0) &&
             (ArchiveIndex.a(false))) {
             stackIn_362_0 = 125;
-            stackIn_363_1 = (null != sj.field_f);
+            stackIn_363_1 = (null != DialWidgetRenderer.field_f);
             ha.a(stackIn_362_0, stackIn_363_1);
           }
           LayeredButtonRenderer.paintRasterToCanvas((java.awt.Canvas) (var2), 0, 0, -25971);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sj implements WidgetRenderer {
+final class DialWidgetRenderer implements WidgetRenderer {
     static FullscreenFocusCanvas field_f;
     private int field_e;
     static int[] field_j;
@@ -24,7 +24,7 @@ final class sj implements WidgetRenderer {
         int var12 = 0;
         int var13 = 0;
         int var14 = 0;
-        fh var15 = null;
+        DialWidget var15 = null;
         UiWidget stackIn_3_0 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
@@ -34,12 +34,12 @@ final class sj implements WidgetRenderer {
         int var11Lifetime1;
         int var12Lifetime1;
         try {
-          if (param1 instanceof fh) {
+          if (param1 instanceof DialWidget) {
             stackIn_3_0 = (UiWidget) (param1);
           } else {
             stackIn_3_0 = null;
           }
-          var15 = (fh) (stackIn_3_0);
+          var15 = (DialWidget) (stackIn_3_0);
           if (var15 == null) {
           }
           SoftwareRasterizer.fillRectangle(param4 + param1.field_r, param0 + param1.field_i, param1.field_k, param1.field_m, this.field_l);
@@ -87,7 +87,7 @@ final class sj implements WidgetRenderer {
         field_c = null;
     }
 
-    sj(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    DialWidgetRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         try {
           this.field_i = param0;
           this.field_k = param5;

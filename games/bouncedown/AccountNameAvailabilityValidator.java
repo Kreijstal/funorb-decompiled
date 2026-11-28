@@ -30,7 +30,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.nameAvailable = true;
           }
           var4 = (CharSequence) ((Object) param0);
-          if (!fh.a((byte) 73, var4)) {
+          if (!DialWidget.hasValidDisplayName((byte) 73, var4)) {
             stackIn_5_0 = a.field_e;
             return stackIn_5_0;
           }
@@ -244,7 +244,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     }
 
     final static void d(int param0) {
-        ValidationStatusIcon.a(640, true);
+        ValidationStatusIcon.attemptFullscreen(640, true);
         if (param0 != 30432) {
           AccountNameAvailabilityValidator.h((byte) -25);
         }

@@ -86,7 +86,7 @@ final class ProgressDialog extends ResizableModalDialog {
           if (param1 != 8351) {
             field_O = (String) null;
           }
-          stackIn_3_0 = vd.a((byte) 88, param0, false);
+          stackIn_3_0 = ViewportControllerSupport.getDisplayNameValidationMessage((byte) 88, param0, false);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

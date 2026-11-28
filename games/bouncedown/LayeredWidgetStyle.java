@@ -204,14 +204,14 @@ final class LayeredWidgetStyle {
                         var18 = -1 + (qk.field_a - var17);
                       }
                       if (var17 >= 0) {
-                        ValidationStatusIcon.a(param6, 2, var18, var17 + var16Lifetime2, param5);
+                        ValidationStatusIcon.blendHalfOpacitySpan(param6, 2, var18, var17 + var16Lifetime2, param5);
                       } else {
-                        ValidationStatusIcon.a(param6, 2, var17 + var18, var16Lifetime2, param5);
+                        ValidationStatusIcon.blendHalfOpacitySpan(param6, 2, var17 + var18, var16Lifetime2, param5);
                       }
                     } else {
                       if (var17 >= 0 &&
                         qk.field_a > var17) {
-                        ValidationStatusIcon.a(param6, 2, var18, var16Lifetime2 + var17, param5);
+                        ValidationStatusIcon.blendHalfOpacitySpan(param6, 2, var18, var16Lifetime2 + var17, param5);
                       }
                     }
                   }
@@ -257,16 +257,16 @@ final class LayeredWidgetStyle {
                 if (var17Lifetime1 == 0) {
                   if (var16Lifetime1 >= 0 &&
                     qk.field_a > var16Lifetime1) {
-                    ValidationStatusIcon.a(param6, 2, var17Lifetime1, var16Lifetime1 + var15Lifetime1, param5);
+                    ValidationStatusIcon.blendHalfOpacitySpan(param6, 2, var17Lifetime1, var16Lifetime1 + var15Lifetime1, param5);
                   }
                 } else {
                   if (qk.field_a <= var17Lifetime1 + var16Lifetime1) {
                     var17Lifetime1 = -1 + qk.field_a - var16Lifetime1;
                   }
                   if (var16Lifetime1 < 0) {
-                    ValidationStatusIcon.a(param6, 2, var17Lifetime1 + var16Lifetime1, var15Lifetime1, param5);
+                    ValidationStatusIcon.blendHalfOpacitySpan(param6, 2, var17Lifetime1 + var16Lifetime1, var15Lifetime1, param5);
                   } else {
-                    ValidationStatusIcon.a(param6, 2, var17Lifetime1, var15Lifetime1 + var16Lifetime1, param5);
+                    ValidationStatusIcon.blendHalfOpacitySpan(param6, 2, var17Lifetime1, var15Lifetime1 + var16Lifetime1, param5);
                   }
                 }
               }

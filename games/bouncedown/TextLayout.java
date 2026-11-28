@@ -21,7 +21,7 @@ abstract class TextLayout {
         TextLineMetrics[] var7 = this.field_a;
         TextLineMetrics[] var3 = var7;
         if (param1 <= 69) {
-          TextLayout.a((byte) 121);
+          TextLayout.resetDialogTransitionsAndTooltips((byte) 121);
         }
         for (var4 = 0; var7.length > var4; var4++) {
           var5 = var7[var4];
@@ -33,7 +33,7 @@ abstract class TextLayout {
         return 0;
     }
 
-    final static RgbSprite[] a(int param0, int param1, int param2, int param3) {
+    final static RgbSprite[] createWidgetFrameSprites(int param0, int param1, int param2, int param3) {
         if (param2 <= 60) {
           TextLayout.resetStaticState(7);
         }
@@ -81,7 +81,7 @@ abstract class TextLayout {
         return var2;
     }
 
-    final static void a(byte param0) {
+    final static void resetDialogTransitionsAndTooltips(byte param0) {
         il.a(6);
         if (param0 != -127) {
           field_b = -84;
@@ -101,7 +101,7 @@ abstract class TextLayout {
         return stackIn_5_0;
     }
 
-    private final static lb[] a(int param0, PlatformTaskDispatcher param1) {
+    private final static lb[] listDisplayModes(int param0, PlatformTaskDispatcher param1) {
         int var5 = 0;
         lb[] stackIn_3_0 = null;
         lb[] stackIn_10_0 = null;
@@ -165,7 +165,7 @@ abstract class TextLayout {
         }
     }
 
-    final static java.awt.Frame a(int param0, PlatformTaskDispatcher param1, int param2, int param3, int param4, int param5) {
+    final static java.awt.Frame enterFullscreenFrame(int param0, PlatformTaskDispatcher param1, int param2, int param3, int param4, int param5) {
         int var8 = 0;
         Object stackIn_28_0 = null;
         Object stackIn_34_0 = null;
@@ -188,7 +188,7 @@ abstract class TextLayout {
             return null;
           }
           if (param2 == 0) {
-            var10 = TextLayout.a(10, param1);
+            var10 = TextLayout.listDisplayModes(10, param1);
             var6 = var10;
             if (var6 == null) {
               return null;
@@ -277,7 +277,7 @@ abstract class TextLayout {
         return -1;
     }
 
-    final static void a(int[] param0, int param1, int param2, int param3, byte[] param4) {
+    final static void sortMeshFacesByPriority(int[] param0, int param1, int param2, int param3, byte[] param4) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         byte dupTemp$2 = 0;
@@ -298,7 +298,7 @@ abstract class TextLayout {
           while (true) {
             if (var5_int >= ja.field_c.length) {
               if (param2 >= -45) {
-                TextLayout.a(85, -86, -63, -63);
+                TextLayout.createWidgetFrameSprites(85, -86, -63, -63);
               }
               return;
             }

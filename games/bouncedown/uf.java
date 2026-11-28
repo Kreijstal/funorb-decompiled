@@ -24,7 +24,7 @@ final class uf {
     }
 
     final static String a(byte param0) {
-        if (fh.field_B == qg.field_g) {
+        if (DialWidget.field_B == qg.field_g) {
           return je.field_a;
         }
         if (param0 > -107) {
@@ -32,7 +32,7 @@ final class uf {
           if (qg.field_g == RichTextWidget.field_F) {
             return StrongCacheEntry.field_t;
           }
-          if (!pb.field_k.isComplete(1000)) {
+          if (!ViewportSizingController.field_k.isComplete(1000)) {
             return StrongCacheEntry.field_t;
           }
           return gi.field_b;
@@ -40,7 +40,7 @@ final class uf {
         if (qg.field_g == RichTextWidget.field_F) {
           return StrongCacheEntry.field_t;
         }
-        if (!pb.field_k.isComplete(1000)) {
+        if (!ViewportSizingController.field_k.isComplete(1000)) {
           return StrongCacheEntry.field_t;
         }
         return gi.field_b;

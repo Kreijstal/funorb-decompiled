@@ -1558,7 +1558,7 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 112, "create_optin_news_tooltip");
                 if (null != var2) {
-                  pb.field_g = c.a(param0 ^ -99, var2);
+                  ViewportSizingController.field_g = c.a(param0 ^ -99, var2);
                 }
                 var2 = AgeValidator.a((byte) 111, "create_u13_email_tooltip");
                 if (var2 != null) {
@@ -2528,7 +2528,7 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 105, "keychar_the_character_under_questionmark");
                 if (var2 != null) {
-                  pb.decodeCp1252Byte(var2[0], (byte) 111);
+                  ViewportSizingController.decodeCp1252Byte(var2[0], (byte) 111);
                 }
                 var2 = AgeValidator.a((byte) 85, "rating_noratings");
                 if (null != var2) {

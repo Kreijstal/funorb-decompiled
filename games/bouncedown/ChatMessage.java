@@ -18,7 +18,7 @@ final class ChatMessage {
         if (param0 > -34) {
           field_e = (int[]) null;
         }
-        if (qg.field_g == fh.field_B) {
+        if (qg.field_g == DialWidget.field_B) {
           return ej.field_b;
         }
         return SingleChildWidgetContainer.field_w;

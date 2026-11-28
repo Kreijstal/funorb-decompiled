@@ -112,9 +112,9 @@ final class ResourceArchive {
         try {
           ge.field_c = ge.field_c + 1;
           if (DebouncedFieldValidator.field_c == -1 &&
-            sj.field_d == -1) {
+            DialWidgetRenderer.field_d == -1) {
             DebouncedFieldValidator.field_c = DialogMessagePane.field_C;
-            sj.field_d = StripedProgressWidget.field_y;
+            DialWidgetRenderer.field_d = StripedProgressWidget.field_y;
           }
           boolean decompiledFrameRemainder0 = true;
           if (param1 != null) {
@@ -150,7 +150,7 @@ final class ResourceArchive {
                 FullscreenStatusDialog.field_P = true;
               }
             }
-            ha.field_b = sj.field_d;
+            ha.field_b = DialWidgetRenderer.field_d;
           }
           oc.field_b = param1;
           if (!FullscreenStatusDialog.field_P &&
@@ -158,7 +158,7 @@ final class ResourceArchive {
             mi.field_j) {
             ge.field_c = 0;
             ContentTransitionDialog.field_Z = DebouncedFieldValidator.field_c;
-            ha.field_b = sj.field_d;
+            ha.field_b = DialWidgetRenderer.field_d;
           }
           DebouncedFieldValidator.field_c = -1;
           if (param0 <= 20) {
@@ -169,7 +169,7 @@ final class ResourceArchive {
             FullscreenStatusDialog.field_P = false;
             ge.field_c = 0;
           }
-          sj.field_d = -1;
+          DialWidgetRenderer.field_d = -1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

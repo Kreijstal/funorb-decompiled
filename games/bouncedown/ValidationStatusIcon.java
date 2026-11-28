@@ -83,26 +83,26 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var22 = field_E[0];
           var9 = var22.field_t << 1;
           var10 = var22.field_o << 1;
-          if (sj.field_c == null) {
-            sj.field_c = new RgbSprite(var9, var10);
-            QuickChatPhraseCache.setSpriteRasterTarget(sj.field_c, 1);
+          if (DialWidgetRenderer.field_c == null) {
+            DialWidgetRenderer.field_c = new RgbSprite(var9, var10);
+            QuickChatPhraseCache.setSpriteRasterTarget(DialWidgetRenderer.field_c, 1);
           } else {
-            if (var9 > sj.field_c.field_s) {
-              sj.field_c = new RgbSprite(var9, var10);
-              QuickChatPhraseCache.setSpriteRasterTarget(sj.field_c, 1);
+            if (var9 > DialWidgetRenderer.field_c.field_s) {
+              DialWidgetRenderer.field_c = new RgbSprite(var9, var10);
+              QuickChatPhraseCache.setSpriteRasterTarget(DialWidgetRenderer.field_c, 1);
             } else {
-              if (var10 > sj.field_c.field_q) {
-                sj.field_c = new RgbSprite(var9, var10);
-                QuickChatPhraseCache.setSpriteRasterTarget(sj.field_c, 1);
+              if (var10 > DialWidgetRenderer.field_c.field_q) {
+                DialWidgetRenderer.field_c = new RgbSprite(var9, var10);
+                QuickChatPhraseCache.setSpriteRasterTarget(DialWidgetRenderer.field_c, 1);
               } else {
-                QuickChatPhraseCache.setSpriteRasterTarget(sj.field_c, 1);
+                QuickChatPhraseCache.setSpriteRasterTarget(DialWidgetRenderer.field_c, 1);
                 SoftwareRasterizer.clearRaster();
               }
             }
           }
           var22.drawRotatedAboutBilinear(112, 144, var22.field_t << 4, var22.field_o << 4, -this.field_F << 10, 4096);
           ve.a(-121);
-          sj.field_c.drawAdditive(var5 - var22.field_t, var6 - var22.field_o, 256);
+          DialWidgetRenderer.field_c.drawAdditive(var5 - var22.field_t, var6 - var22.field_o, 256);
           return;
         }
         this.drawWidget(54, -73, 123, 16);
@@ -110,18 +110,18 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var15 = field_E[0];
           var9Lifetime1 = var15.field_t << 1;
           var10Lifetime1 = var15.field_o << 1;
-          if (sj.field_c != null &&
-            var9Lifetime1 <= sj.field_c.field_s &&
-            var10Lifetime1 <= sj.field_c.field_q) {
-            QuickChatPhraseCache.setSpriteRasterTarget(sj.field_c, 1);
+          if (DialWidgetRenderer.field_c != null &&
+            var9Lifetime1 <= DialWidgetRenderer.field_c.field_s &&
+            var10Lifetime1 <= DialWidgetRenderer.field_c.field_q) {
+            QuickChatPhraseCache.setSpriteRasterTarget(DialWidgetRenderer.field_c, 1);
             SoftwareRasterizer.clearRaster();
           } else {
-            sj.field_c = new RgbSprite(var9Lifetime1, var10Lifetime1);
-            QuickChatPhraseCache.setSpriteRasterTarget(sj.field_c, 1);
+            DialWidgetRenderer.field_c = new RgbSprite(var9Lifetime1, var10Lifetime1);
+            QuickChatPhraseCache.setSpriteRasterTarget(DialWidgetRenderer.field_c, 1);
           }
           var15.drawRotatedAboutBilinear(112, 144, var15.field_t << 4, var15.field_o << 4, -this.field_F << 10, 4096);
           ve.a(-121);
-          sj.field_c.drawAdditive(var5 - var15.field_t, var6 - var15.field_o, 256);
+          DialWidgetRenderer.field_c.drawAdditive(var5 - var15.field_t, var6 - var15.field_o, 256);
           return;
         }
         if (var8 != mi.field_c) {
@@ -141,21 +141,21 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var14 = var16;
         var9Lifetime2 = var16.field_t << 1;
         var10Lifetime2 = var16.field_o << 1;
-        if (sj.field_c != null &&
-          var9Lifetime2 <= sj.field_c.field_s &&
-          var10Lifetime2 <= sj.field_c.field_q) {
-          QuickChatPhraseCache.setSpriteRasterTarget(sj.field_c, 1);
+        if (DialWidgetRenderer.field_c != null &&
+          var9Lifetime2 <= DialWidgetRenderer.field_c.field_s &&
+          var10Lifetime2 <= DialWidgetRenderer.field_c.field_q) {
+          QuickChatPhraseCache.setSpriteRasterTarget(DialWidgetRenderer.field_c, 1);
           SoftwareRasterizer.clearRaster();
         } else {
-          sj.field_c = new RgbSprite(var9Lifetime2, var10Lifetime2);
-          QuickChatPhraseCache.setSpriteRasterTarget(sj.field_c, 1);
+          DialWidgetRenderer.field_c = new RgbSprite(var9Lifetime2, var10Lifetime2);
+          QuickChatPhraseCache.setSpriteRasterTarget(DialWidgetRenderer.field_c, 1);
         }
         var16.drawRotatedAboutBilinear(112, 144, var16.field_t << 4, var16.field_o << 4, -this.field_F << 10, 4096);
         ve.a(-121);
-        sj.field_c.drawAdditive(var5 - var16.field_t, var6 - var16.field_o, 256);
+        DialWidgetRenderer.field_c.drawAdditive(var5 - var16.field_t, var6 - var16.field_o, 256);
     }
 
-    final static String a(int param0) {
+    final static String formatPacketDiagnostics(int param0) {
         String var1;
         int var2;
         int var3;
@@ -200,7 +200,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           return var1;
         }
         var6 = (ResourceArchive) null;
-        ValidationStatusIcon.a(-118, -34, (ResourceArchive) null, (byte) -39);
+        ValidationStatusIcon.loadIndexedSpriteFrames(-118, -34, (ResourceArchive) null, (byte) -39);
         if (pe.field_d <= 0) {
           return var1;
         }
@@ -252,7 +252,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int[] param4) {
+    final static void blendHalfOpacitySpan(int param0, int param1, int param2, int param3, int[] param4) {
         int var8 = 0;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -293,7 +293,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void attemptFullscreen(int param0, boolean param1) {
         int var2;
         int var3;
         var3 = Bounce.field_N;
@@ -303,7 +303,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         if (TextHotspotBounds.field_m <= 0) {
           if (jh.b(param0 ^ 767564705)) {
             var2 = 0;
-            if (vd.field_b != null) {
+            if (ViewportControllerSupport.field_b != null) {
               return;
             }
             if (!LayeredWidgetStyle.field_i) {
@@ -314,20 +314,20 @@ final class ValidationStatusIcon extends InteractiveWidget {
           }
           var2 = 1;
         } else {
-          if (null == vd.field_b) {
-            sj.field_f = qd.createFullscreenCanvas(0, 640, DebouncedFieldValidator.field_e, 127, 0, 480);
+          if (null == ViewportControllerSupport.field_b) {
+            DialWidgetRenderer.field_f = FullscreenCanvasFactory.createFullscreenCanvas(0, 640, DebouncedFieldValidator.field_e, 127, 0, 480);
           } else {
-            sj.field_f = vd.field_b.c((byte) 105);
+            DialWidgetRenderer.field_f = ViewportControllerSupport.field_b.enterFullscreen((byte) 105);
             bi.a(0, 2);
           }
-          if (null == sj.field_f) {
+          if (null == DialWidgetRenderer.field_f) {
             var2 = 3;
           } else {
-            l.a(param0 - 640, sj.field_f);
+            l.a(param0 - 640, DialWidgetRenderer.field_f);
             var2 = 2;
           }
         }
-        if (vd.field_b != null) {
+        if (ViewportControllerSupport.field_b != null) {
           return;
         }
         if (!LayeredWidgetStyle.field_i) {
@@ -336,7 +336,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         EmailFormatValidator.a(param1, -25698, var2);
     }
 
-    final static IndexedSprite[] a(int param0, int param1, ResourceArchive param2, byte param3) {
+    final static IndexedSprite[] loadIndexedSpriteFrames(int param0, int param1, ResourceArchive param2, byte param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         IndexedSprite[] stackIn_4_0 = null;

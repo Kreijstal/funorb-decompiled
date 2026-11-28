@@ -161,7 +161,7 @@ final class vb implements WidgetRenderer {
                 wa.field_d = var9Lifetime1;
               } else {
                 IsaacRandom.pollIncomingPacketBytes(BufferedRandomAccessFile.getAccountFlagResponseLength(false), 3);
-                UiWidget.field_p = new Boolean(pb.a(jc.field_g, (byte) 87));
+                UiWidget.field_p = new Boolean(ViewportSizingController.readAccountResponseFlag(jc.field_g, (byte) 87));
                 jc.field_g.position = 0;
               }
             }

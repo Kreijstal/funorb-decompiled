@@ -361,7 +361,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           for (var4Lifetime2 = 0; var4Lifetime2 < DropTargetWidgetContainer.field_E.length; var4Lifetime2++) {
             stackIn_115_0 = AwtRasterBuffer.field_a;
             if (IterableNodeHashTable.field_a[var4Lifetime2] >= 0) {
-              stackIn_116_1 = pb.field_j;
+              stackIn_116_1 = ViewportSizingController.field_j;
             } else {
               stackIn_116_1 = GuestPlayConfirmationForm.field_D;
             }
@@ -381,8 +381,8 @@ final class EmailFormatValidator extends TextFieldValidator {
               NetworkArchiveRequest.field_r[var4Lifetime3][0] = -GameClient.field_z + var8Lifetime1;
               NetworkArchiveRequest.field_r[var4Lifetime3][1] = var5Lifetime3;
               NetworkArchiveRequest.field_r[var4Lifetime3][2] = (GameClient.field_z << 1) + var7Lifetime2;
-              NetworkArchiveRequest.field_r[var4Lifetime3][3] = pb.field_j + (ConfirmedEmailAvailabilityValidator.field_m << 1);
-              var5Lifetime3 = var5Lifetime3 + (pb.field_j + (hj.field_a + (ConfirmedEmailAvailabilityValidator.field_m << 1)));
+              NetworkArchiveRequest.field_r[var4Lifetime3][3] = ViewportSizingController.field_j + (ConfirmedEmailAvailabilityValidator.field_m << 1);
+              var5Lifetime3 = var5Lifetime3 + (ViewportSizingController.field_j + (hj.field_a + (ConfirmedEmailAvailabilityValidator.field_m << 1)));
             } else {
               var5Lifetime3 = var5Lifetime3 + GuestPlayConfirmationForm.field_D;
             }

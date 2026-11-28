@@ -12,12 +12,12 @@ abstract class ArchiveProvider {
           if (param0 != 1) {
             field_b = 63;
           }
-          pb.field_k = LayeredWidgetStyle.createNameCheckRequest(2, "");
-          pb.field_k.complete(false, (byte) -48);
+          ViewportSizingController.field_k = LayeredWidgetStyle.createNameCheckRequest(2, "");
+          ViewportSizingController.field_k.complete(false, (byte) -48);
           DialogMessagePane.a(param2, 118, param3, param1);
           ProxyAuthenticationRequiredException.a(param0 ^ 127);
           RichTextWidget.field_F = wj.field_a;
-          fh.field_B = wj.field_a;
+          DialWidget.field_B = wj.field_a;
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "td.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }

@@ -165,8 +165,8 @@ final class WhirlpoolHasher {
         var2 = Bounce.field_N;
         try {
           if (!fi.b(param0 + 21921)) {
-            if (sj.field_f != null &&
-              sj.field_f.focusLost) {
+            if (DialWidgetRenderer.field_f != null &&
+              DialWidgetRenderer.field_f.focusLost) {
               QuickChatCommandType.exitFullscreenAndRestoreFocus(true);
               MouseWheelInput.field_b.showDialog(new FullscreenStatusDialog(MouseWheelInput.field_b, FullscreenFocusCanvas.field_c), false);
             }

@@ -22,7 +22,7 @@ final class ig {
         NineSliceSprite.setPendingClientAction(115, -1);
         int var1 = -119 % ((-17 - param0) / 32);
         RichTextWidget.field_F = wj.field_a;
-        fh.field_B = wj.field_a;
+        DialWidget.field_B = wj.field_a;
     }
 
     static {

@@ -188,10 +188,10 @@ final class BouncedownMenuEntry {
                     if (param0 != 0) {
                       return;
                     }
-                    if (sj.field_f != null) {
-                      ContentTransitionDialog.a(sj.field_f, (byte) 122);
-                      sj.field_f.exitFullscreen((byte) -124, DebouncedFieldValidator.field_e);
-                      sj.field_f = null;
+                    if (DialWidgetRenderer.field_f != null) {
+                      ContentTransitionDialog.a(DialWidgetRenderer.field_f, (byte) 122);
+                      DialWidgetRenderer.field_f.exitFullscreen((byte) -124, DebouncedFieldValidator.field_e);
+                      DialWidgetRenderer.field_f = null;
                       MusicPatchEnvelope.field_h.requestFocus();
                       break regionExit2;
                     }
@@ -221,10 +221,10 @@ final class BouncedownMenuEntry {
                     if (param0 != 0) {
                       return;
                     }
-                    if (null != sj.field_f) {
-                      ContentTransitionDialog.a(sj.field_f, (byte) 84);
-                      sj.field_f.exitFullscreen((byte) -127, DebouncedFieldValidator.field_e);
-                      sj.field_f = null;
+                    if (null != DialWidgetRenderer.field_f) {
+                      ContentTransitionDialog.a(DialWidgetRenderer.field_f, (byte) 84);
+                      DialWidgetRenderer.field_f.exitFullscreen((byte) -127, DebouncedFieldValidator.field_e);
+                      DialWidgetRenderer.field_f = null;
                       MusicPatchEnvelope.field_h.requestFocus();
                     }
                     tc.a(DiskCacheWorker.b(0), 6091);
@@ -648,7 +648,7 @@ final class BouncedownMenuEntry {
           ResourceArchive.field_e.drawCentred(var19Lifetime1, var4Lifetime1, -70 + this.field_g, 16777215, -1);
         }
         if (7 == this.field_i) {
-          if (null != sj.field_f) {
+          if (null != DialWidgetRenderer.field_f) {
             var6Lifetime1 = var6Lifetime1 + Bounce.field_A[19];
           } else {
             var6Lifetime1 = var6Lifetime1 + Bounce.field_A[20];

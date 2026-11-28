@@ -34,7 +34,7 @@ abstract class LoginCredentials {
         if (param0 <= 108) {
           LoginCredentials.clearStaticReferences(51);
         }
-        stackIn_6_0 = (vd.field_b != null) && (vd.field_b.b((byte) 121));
+        stackIn_6_0 = (ViewportControllerSupport.field_b != null) && (ViewportControllerSupport.field_b.canUseAdaptiveSize((byte) 121));
         return stackIn_6_0;
     }
 
@@ -45,9 +45,9 @@ abstract class LoginCredentials {
           !(ChatMessage.field_e.length >= param2)) {
           ChatMessage.field_e = new int[param2 * 2];
         }
-        if (null == sj.field_j ||
-          !(sj.field_j.length >= param2)) {
-          sj.field_j = new int[2 * param2];
+        if (null == DialWidgetRenderer.field_j ||
+          !(DialWidgetRenderer.field_j.length >= param2)) {
+          DialWidgetRenderer.field_j = new int[2 * param2];
         }
         if (null == FullscreenStatusDialog.field_S ||
           !(param2 <= FullscreenStatusDialog.field_S.length)) {

@@ -78,7 +78,7 @@ final class QuickChatCommandType {
           if (null != var46.field_v &&
             var46.field_w > 1) {
             var62 = var46.field_v;
-            TextLayout.a(oc.field_a, 0, -113, 0, var62);
+            TextLayout.sortMeshFacesByPriority(oc.field_a, 0, -113, 0, var62);
           } else {
             w.a(-15);
           }
@@ -230,14 +230,14 @@ final class QuickChatCommandType {
     }
 
     final static void exitFullscreenAndRestoreFocus(boolean param0) {
-        if (sj.field_f == null) {
+        if (DialWidgetRenderer.field_f == null) {
           return;
         }
-        ContentTransitionDialog.a(sj.field_f, (byte) 112);
-        sj.field_f.exitFullscreen((byte) -113, DebouncedFieldValidator.field_e);
-        sj.field_f = null;
-        if (vd.field_b != null) {
-          vd.field_b.a((byte) -84);
+        ContentTransitionDialog.a(DialWidgetRenderer.field_f, (byte) 112);
+        DialWidgetRenderer.field_f.exitFullscreen((byte) -113, DebouncedFieldValidator.field_e);
+        DialWidgetRenderer.field_f = null;
+        if (ViewportControllerSupport.field_b != null) {
+          ViewportControllerSupport.field_b.restoreWindowedSize((byte) -84);
         }
         if (!param0) {
           LogoMesh var2 = (LogoMesh) null;

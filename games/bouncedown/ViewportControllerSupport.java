@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vd {
+final class ViewportControllerSupport {
     static int field_a;
-    static pb field_b;
+    static ViewportSizingController field_b;
 
-    final static DefaultTextWidgetRenderer a(int param0) {
+    final static DefaultTextWidgetRenderer getValidationStatusTextRenderer(int param0) {
         int var1 = 63 / ((-10 - param0) / 63);
         if (DualLinkNodeDeque.field_e != null) {
           return DualLinkNodeDeque.field_e;
@@ -21,7 +21,7 @@ final class vd {
         field_b = null;
     }
 
-    final static String a(byte param0, CharSequence param1, boolean param2) {
+    final static String getDisplayNameValidationMessage(byte param0, CharSequence param1, boolean param2) {
         String var3 = null;
         int var4 = 0;
         int var5 = 0;
@@ -68,7 +68,7 @@ final class vd {
         }
     }
 
-    final static void a(byte param0, PacketBuffer param1) {
+    final static void readPackedPlayerResult(byte param0, PacketBuffer param1) {
         int var2_int = 0;
         int var2_intLifetime1;
         int var2_intLifetime2;

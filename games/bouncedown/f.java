@@ -72,11 +72,11 @@ final class f {
             stackIn_2_0 = (NameCheckRequest) null;
             return stackIn_2_0;
           }
-          if (pb.field_k.isComplete(1000) &&
-            !param0.equals(pb.field_k.getName((byte) -101))) {
-            pb.field_k = LayeredWidgetStyle.createNameCheckRequest(2, param0);
+          if (ViewportSizingController.field_k.isComplete(1000) &&
+            !param0.equals(ViewportSizingController.field_k.getName((byte) -101))) {
+            ViewportSizingController.field_k = LayeredWidgetStyle.createNameCheckRequest(2, param0);
           }
-          stackIn_7_0 = pb.field_k;
+          stackIn_7_0 = ViewportSizingController.field_k;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

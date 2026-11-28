@@ -49,7 +49,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     FullscreenFocusCanvas() {
     }
 
-    final static int a(int param0) {
+    final static int getKeyboardIdleTicks(int param0) {
         if (param0 != 31083) {
           field_c = (FullscreenNoticeType) null;
           return SingleChildWidgetContainer.field_y;

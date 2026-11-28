@@ -22,7 +22,7 @@ final class StripedProgressWidget extends UiWidget {
 
     final static void a(int param0, boolean param1, int param2) {
         DebouncedFieldValidator.field_c = param0;
-        sj.field_d = param2;
+        DialWidgetRenderer.field_d = param2;
         if (!param1) {
           StripedProgressWidget.integerPower(62, 103, 114);
         }

@@ -193,11 +193,11 @@ final class hf {
             stackIn_18_0 = 1;
             return stackIn_18_0;
           }
-          if (!pb.field_k.isComplete(1000)) {
+          if (!ViewportSizingController.field_k.isComplete(1000)) {
             stackIn_21_0 = 1;
             return stackIn_21_0;
           }
-          if (qg.field_g != fh.field_B) {
+          if (qg.field_g != DialWidget.field_B) {
             return -1;
           }
           stackIn_25_0 = 2;

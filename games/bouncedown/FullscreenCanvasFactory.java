@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qd {
+final class FullscreenCanvasFactory {
     static boolean field_a;
     static int field_b;
 
@@ -16,7 +16,7 @@ final class qd {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var8 = TextLayout.a(4147, param2, param4, param0, param1, param5);
+          var8 = TextLayout.enterFullscreenFrame(4147, param2, param4, param0, param1, param5);
           var6 = var8;
           if (param3 < 121) {
             field_a = false;
@@ -46,7 +46,7 @@ final class qd {
         }
     }
 
-    final static lj a(String param0, int param1) {
+    final static lj validateEmailLocalPart(String param0, int param1) {
         lj stackIn_4_0 = null;
         lj stackIn_8_0 = null;
         lj stackIn_13_0 = null;

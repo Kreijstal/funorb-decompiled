@@ -194,7 +194,7 @@ final class WidgetTheme {
         int var7_int = 0;
         LayeredButtonRenderer var6 = null;
         LayeredButtonRenderer var7 = null;
-        sj discarded$0 = null;
+        DialWidgetRenderer discarded$0 = null;
         MarkerSliderRenderer discarded$1 = null;
         LayeredButtonRenderer var8 = null;
         RgbSprite[] var9 = null;
@@ -225,9 +225,9 @@ final class WidgetTheme {
           this.field_k = 3;
           var4.field_i = 11711154;
           this.field_f = 3;
-          var4.createStateStyle(-1, 0).setTextColor(15658734, -2).setFrameSprites(TextLayout.a(8947848, 7829367, 78, 10066329), -1);
-          var4.createStateStyle(-1, 1).setFrameSprites(TextLayout.a(11184810, 13421772, 73, 10066329), -1);
-          var4.createStateStyle(param0 - 33, 3).setFrameSprites(TextLayout.a(8947848, 10066329, param0 ^ 78, 7829367), param0 - 33).setOffsetX((byte) 74, 1).setOffsetY(1, (byte) -54);
+          var4.createStateStyle(-1, 0).setTextColor(15658734, -2).setFrameSprites(TextLayout.createWidgetFrameSprites(8947848, 7829367, 78, 10066329), -1);
+          var4.createStateStyle(-1, 1).setFrameSprites(TextLayout.createWidgetFrameSprites(11184810, 13421772, 73, 10066329), -1);
+          var4.createStateStyle(param0 - 33, 3).setFrameSprites(TextLayout.createWidgetFrameSprites(8947848, 10066329, param0 ^ 78, 7829367), param0 - 33).setOffsetX((byte) 74, 1).setOffsetY(1, (byte) -54);
           var5 = new RgbSprite[9];
           var16 = new ArgbSprite(32, param0);
           var18 = var16;
@@ -245,11 +245,11 @@ final class WidgetTheme {
           var7.setFrameSprites(param0 - 25, wj.a((byte) -67, 8947848));
           var7.createStateStyle(-1, 1).setFrameSprites(wj.a((byte) -63, 11184810), param0 ^ -33).setTextColor(2236962, param0 ^ -34);
           this.field_a = (WidgetRenderer) ((Object) new vb(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
-          discarded$0 = new sj(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
+          discarded$0 = new DialWidgetRenderer(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new MarkerSliderRenderer(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new LayeredButtonRenderer();
           var17.copyStyleTo(var8, (byte) -122);
-          var8.createStateStyle(-1, 0).setFrameSprites(TextLayout.a(15658734, 10066329, 67, 7829367), -1).setTextColor(1118481, param0 ^ -34).setTextShadowColor(-1, (byte) -49);
+          var8.createStateStyle(-1, 0).setFrameSprites(TextLayout.createWidgetFrameSprites(15658734, 10066329, 67, 7829367), -1).setTextColor(1118481, param0 ^ -34).setTextShadowColor(-1, (byte) -49);
           var8.createStateStyle(param0 ^ -33, 4).setResetBeforeApplying(true, (byte) -61).setFrameSprites(var5, -1);
           this.field_e = (WidgetRenderer) ((Object) var8);
           var9 = new RgbSprite[9];

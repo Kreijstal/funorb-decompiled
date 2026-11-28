@@ -416,7 +416,7 @@ final class BouncedownClientSupport {
         try {
           ChatMessage.field_e[DisplayNameSelectionPanel.field_M] = param1;
           w.field_f[DisplayNameSelectionPanel.field_M] = DisplayNameSelectionPanel.field_M;
-          sj.field_j[DisplayNameSelectionPanel.field_M] = param2;
+          DialWidgetRenderer.field_j[DisplayNameSelectionPanel.field_M] = param2;
           if (param2 < va.field_b) {
             AccountNameAvailabilityValidator.field_n = param2;
           }
