@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class bi extends jla {
+abstract class IconButtonMenuScreen extends GameMenuScreen {
     static long field_j;
     static PcmSample[] field_i;
     static int field_g;
     static UiComponent field_h;
 
-    final static void a(int param0, boolean param1, int param2, MoveDefinition param3, int param4, int param5, int param6, boolean param7, double param8) {
+    final static void drawMoveTooltip(int param0, boolean param1, int param2, MoveDefinition param3, int param4, int param5, int param6, boolean param7, double param8) {
         int stackIn_4_0 = 0;
         int stackIn_10_0 = 0;
         int stackIn_16_0 = 0;
@@ -138,17 +138,17 @@ abstract class bi extends jla {
         }
     }
 
-    public static void d(byte param0) {
+    public static void releaseIconMenuStatics(byte param0) {
         field_h = null;
         if (param0 != -97) {
-          bi.a(8, true, 97, (MoveDefinition) null, -49, 70, 87, true, 1.3991795379432221);
+          IconButtonMenuScreen.drawMoveTooltip(8, true, 97, (MoveDefinition) null, -49, 70, 87, true, 1.3991795379432221);
         }
         field_i = null;
     }
 
-    final static void o(int param0) {
+    final static void showClientMessagePanel(int param0) {
         if (param0 != 2) {
-          bi.a(49, true, -128, (MoveDefinition) null, 0, 127, 48, false, -0.8479634019263611);
+          IconButtonMenuScreen.drawMoveTooltip(49, true, -128, (MoveDefinition) null, 0, 127, 48, false, -0.8479634019263611);
         }
         gja.field_m.closeAllDialogs((byte) -66);
         if (null == hp.field_d) {
@@ -157,16 +157,16 @@ abstract class bi extends jla {
         gja.field_m.showDialog((UiWidget) (hp.field_d), (byte) 111);
     }
 
-    void b(boolean param0, int param1, int param2) {
+    void drawMenuButton(boolean param0, int param1, int param2) {
         int var10 = 0;
-        Sprite var11 = this.b(param1, (byte) 74);
-        int var5 = this.d(param1, param2 + 26891) ? 1 : 0;
-        String var6 = this.d(false, BufferedSocket.field_b[this.field_b][param1]);
+        Sprite var11 = this.getButtonIcon(param1, (byte) 74);
+        int var5 = this.canUseMenuButton(param1, param2 + 26891) ? 1 : 0;
+        String var6 = this.getMenuButtonLabel(false, BufferedSocket.field_b[this.field_b][param1]);
         PalettedBitmapFont var7 = fn.field_n;
         int var8 = var5 != 0 ? !param0 ? 9 : 10 : 8;
-        int var9 = this.a(param1, true) + this.b(param1, 40) >> 1;
+        int var9 = this.getButtonLeft(param1, true) + this.getButtonRight(param1, 40) >> 1;
         if (param2 == 0) {
-          var10 = this.a(param1, (byte) -81) + (this.a(-26, param1) >> 1);
+          var10 = this.getButtonTop(param1, (byte) -81) + (this.getButtonHeight(-26, param1) >> 1);
           if (var5 != 0) {
             var11.draw(-(var11.field_n >> 1) + var9, -22 + var10);
           } else {
@@ -177,17 +177,17 @@ abstract class bi extends jla {
         }
     }
 
-    final void i(int param0) {
-        super.i(param0);
+    final void drawMenuBackground(int param0) {
+        super.drawMenuBackground(param0);
         SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, 128);
         ByteStorage.field_e.draw(-5, 0);
     }
 
-    bi(int param0) {
+    IconButtonMenuScreen(int param0) {
         super(param0);
     }
 
-    abstract Sprite b(int param0, byte param1);
+    abstract Sprite getButtonIcon(int param0, byte param1);
 
     static {
         field_i = new PcmSample[2];

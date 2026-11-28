@@ -29,7 +29,7 @@ final class BananarangAnimation extends EventAnimation {
     final static void e(int param0) {
         bn.field_h = null;
         FlySpecial.field_p = null;
-        jla.field_d = null;
+        GameMenuScreen.field_d = null;
         a.field_n = null;
         ArchiveRequest.field_r = null;
         RageSpecial.field_p = null;
@@ -132,8 +132,8 @@ final class BananarangAnimation extends EventAnimation {
     final boolean isFinished(byte param0) {
         int var3 = 0;
         int var4 = 0;
-        aj var5 = null;
-        aj var5Lifetime1;
+        IntPoint var5 = null;
+        IntPoint var5Lifetime1;
         int var3Lifetime1;
         int var4Lifetime1;
         if (this.field_m.isLinked((byte) -106)) {
@@ -433,7 +433,7 @@ final class BananarangAnimation extends EventAnimation {
     }
 
     final void c(int param0) {
-        aj var9 = null;
+        IntPoint var9 = null;
         int var3 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -461,7 +461,7 @@ final class BananarangAnimation extends EventAnimation {
         }
         this.field_J = (Sprite) null;
         var3Lifetime1 = this.field_L * (this.field_I - this.field_G << 16) / 6 + (this.field_G << 16);
-        aj var8 = this.screen.field_s.getFixedPointScreenPosition(false, var3Lifetime1, var2);
+        IntPoint var8 = this.screen.field_s.getFixedPointScreenPosition(false, var3Lifetime1, var2);
         var5Lifetime1 = 16;
         var6Lifetime1 = 64 - (var5Lifetime1 >> 2);
         var7Lifetime1 = 48 - (var5Lifetime1 >> 2);

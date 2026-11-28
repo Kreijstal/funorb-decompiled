@@ -165,7 +165,7 @@ final class FishRainSpecial extends SpecialOrder {
           var4 = lga.a(true, new String[]{ti.a((byte) -118, 2, (long)dea.field_n, SetMoveSlotCooldownEffect.field_k, true)}, vla.field_u);
           jha.field_g.drawRightAligned(var4, 600, 306, 16699649, -1);
           WidgetWrapper.field_z.drawRightAligned(var4, 600, 306, 65793, -1);
-          jha.field_g.drawText(jla.field_c, 452, 400, 65793, -1);
+          jha.field_g.drawText(GameMenuScreen.field_c, 452, 400, 65793, -1);
           if (param1 != 36) {
             field_q = (String) null;
           }

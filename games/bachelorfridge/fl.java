@@ -62,7 +62,7 @@ final class fl extends AnimationNode {
     fl(BattleScreen param0, CreatureActor param1) {
         try {
           this.field_n = param1;
-          this.field_n.field_f.a((byte) 18, this.field_n.field_s.field_o.field_b, 5);
+          this.field_n.field_f.setCreatureAnimationState((byte) 18, this.field_n.field_s.field_o.field_b, 5);
           this.field_k = 25;
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "fl.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');

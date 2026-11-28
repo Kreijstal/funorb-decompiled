@@ -26,7 +26,7 @@ final class RageSpecial extends SpecialOrder {
             var6 = (ResourceArchive) null;
             RageSpecial.a(39, (String) null, (String) null, (ResourceArchive) null);
           }
-          stackIn_3_0 = CurryArenaTheme.a(-7726, param3, var5, var4_int);
+          stackIn_3_0 = CurryArenaTheme.loadIndexedSpriteGroup(-7726, param3, var5, var4_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -133,7 +133,7 @@ final class RageSpecial extends SpecialOrder {
     final static void c(byte param0) {
         lw.field_k = new String[FlyEvent.field_v];
         lw.field_k[7] = BuffVendorEvent.field_q;
-        lw.field_k[18] = saa.field_r;
+        lw.field_k[18] = FridgeInterface.field_r;
         lw.field_k[6] = on.field_p;
         lw.field_k[19] = HailSpecial.field_q;
         lw.field_k[16] = PetAttackEvent.field_q;

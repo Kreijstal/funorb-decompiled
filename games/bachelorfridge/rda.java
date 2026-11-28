@@ -5,16 +5,16 @@ final class rda {
     static UiComponent field_a;
     static byte[] field_b;
 
-    final static void a(byte param0, int param1, int param2, sga param3, int param4, ema param5, int param6) {
-        ik var12 = null;
+    final static void a(byte param0, int param1, int param2, sga param3, int param4, LobbyPlayerEntry param5, int param6) {
+        PlayerContextMenu var12 = null;
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
         int var11 = 0;
         SleepEvent.a(-1, (int[]) null, param5.field_Eb, param5.field_Nb, param5.field_Hb, -1, param0 - 7, param3, param5);
-        NetworkGameClient.field_u.a(param0 + 220, true);
-        NetworkGameClient.field_u.a((int[]) null, (byte) -117, 0);
-        NetworkGameClient.field_u.a(21654);
+        NetworkGameClient.field_u.addCurrentGamePlayerActions(param0 + 220, true);
+        NetworkGameClient.field_u.addPlayerListAndReplyActions((int[]) null, (byte) -117, 0);
+        NetworkGameClient.field_u.addReportPlayerAction(21654);
         if (param0 != -104) {
           return;
         }
@@ -112,7 +112,7 @@ final class rda {
             var5 = 1;
             var4 = 1;
           }
-          dl.field_j = DamagePopupAnimation.a(var4 * var2, var5 * var2, false);
+          BattleResultsMenu.field_j = DamagePopupAnimation.a(var4 * var2, var5 * var2, false);
           return;
         }
         if (var3 < 105) {
@@ -174,7 +174,7 @@ final class rda {
           var5Lifetime1 = 1;
           var4Lifetime1 = 1;
         }
-        dl.field_j = DamagePopupAnimation.a(var4Lifetime1 * var2, var5Lifetime1 * var2, false);
+        BattleResultsMenu.field_j = DamagePopupAnimation.a(var4Lifetime1 * var2, var5Lifetime1 * var2, false);
     }
 
     public static void releaseStatics(boolean param0) {

@@ -17,7 +17,7 @@ final class kw extends TileEffect {
 
     final static void a(boolean param0) {
         gk.field_d = 0;
-        lna.field_q = param0 ? true : false;
+        CreatureSpriteRenderer.field_q = param0 ? true : false;
     }
 
     final static AccountServiceResult createAccountSuggestionsResult(boolean param0, String[] param1) {

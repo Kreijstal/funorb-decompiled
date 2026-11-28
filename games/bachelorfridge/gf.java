@@ -132,7 +132,7 @@ final class gf extends TileEffect {
         }
         var2_refLifetime1 = (mia) (this.field_j.beginForward((byte) 90));
         while (var2_refLifetime1 != null) {
-          var2_refLifetime1.b(true);
+          var2_refLifetime1.update(true);
           if (var2_refLifetime1.field_h < 0) {
             var2_refLifetime1.field_k = 0;
             var2_refLifetime1.field_h = 0;
@@ -167,11 +167,11 @@ final class gf extends TileEffect {
         }
     }
 
-    final static ema a(long param0, boolean param1) {
+    final static LobbyPlayerEntry a(long param0, boolean param1) {
         if (param1) {
           field_k = 23;
         }
-        return (ema) (iga.field_c.a(param0, (byte) -87));
+        return (LobbyPlayerEntry) (iga.field_c.a(param0, (byte) -87));
     }
 
     static {

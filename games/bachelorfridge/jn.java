@@ -25,7 +25,7 @@ final class jn {
     }
 
     final static void b(int param0) {
-        ol.a(bi.field_i[param0], true);
+        ol.a(IconButtonMenuScreen.field_i[param0], true);
     }
 
     static {

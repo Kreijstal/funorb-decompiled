@@ -203,11 +203,11 @@ class pv extends IntrusiveNode {
             }
           }
           qw.field_b.a(-124 + (SoftwareRasterizer.field_c - 10 - 10), 31407, 360, SoftwareRasterizer.field_i - 360 >> 1, 10);
-          saa.field_f.a(24, 31407, qw.field_b.field_sb, 0, 0);
+          FridgeInterface.field_f.a(24, 31407, qw.field_b.field_sb, 0, 0);
           ArchiveIndex.field_q.a(-24 + qw.field_b.field_p, 31407, qw.field_b.field_sb, 0, 24);
           ArchiveIndex.field_q.field_eb = mu.a(11579568, 3, ArchiveIndex.field_q.field_p, 8421504, 1, (byte) 17);
           tv.field_o.a(-26 + (-10 + ArchiveIndex.field_q.field_p), 31407, ArchiveIndex.field_q.field_sb - 10, 5, 5);
-          vca.field_h.a(24, 31407, 80, (ArchiveIndex.field_q.field_sb - 80) / 2, -24 + ArchiveIndex.field_q.field_p - 5);
+          FloatingNotice.field_h.a(24, 31407, 80, (ArchiveIndex.field_q.field_sb - 80) / 2, -24 + ArchiveIndex.field_q.field_p - 5);
           RageEvent.e(0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -23,7 +23,7 @@ final class FoodShopPanel {
     ula field_h;
     private UiComponent field_e;
 
-    private final void h(int param0) {
+    private final void rebuildFoodStockWidgets(int param0) {
         int var2;
         int var3;
         var3 = BachelorFridge.field_y;
@@ -44,7 +44,7 @@ final class FoodShopPanel {
         }
     }
 
-    final void a(int param0, int param1) {
+    final void drawFoodShopAndFreezer(int param0, int param1) {
         Sprite stackIn_53_0 = null;
         int stackIn_53_1 = 0;
         int stackIn_53_2 = 0;
@@ -110,7 +110,7 @@ final class FoodShopPanel {
         }
         if (this.field_a == 0 ||
           this.field_i > 0) {
-          this.c(true);
+          this.drawFoodBasket(true);
           SoftwareRasterizer.resetClip();
           if (this.field_p != null) {
             this.field_p.a(true);
@@ -163,7 +163,7 @@ final class FoodShopPanel {
               an.field_r.draw(param0 - this.field_b + 656, 398);
               break;
             }
-            jla.field_d.draw(param0 - this.field_b + 656, jla.field_d.field_e * var3 + 118);
+            GameMenuScreen.field_d.draw(param0 - this.field_b + 656, GameMenuScreen.field_d.field_e * var3 + 118);
             var3++;
           } while (var11 == 0);
           stackIn_53_0 = qt.field_m;
@@ -193,7 +193,7 @@ final class FoodShopPanel {
                   var9 = (var4 + 5) % 5;
                   var10 = (5 + var4) / 5;
                   SoftwareRasterizer.setClip(45 * var9 + 696 + (-this.field_b - (34 - param0)), 87 + var10 * 35, 45 * var9 + (-this.field_b + 696) - (34 + (-param0 - 42)), 30 + (-65 + (var10 * 35 + 150)));
-                  var8_ref_jfa.field_v.a(2048, 34 * var10 + 39, 128, 8, 2048, param0 - 34 + var9 * 45 + (-this.field_b + 642));
+                  var8_ref_jfa.field_v.drawCreatureThumbnail(2048, 34 * var10 + 39, 128, 8, 2048, param0 - 34 + var9 * 45 + (-this.field_b + 642));
                   SoftwareRasterizer.resetClip();
                   var4++;
                 }
@@ -204,7 +204,7 @@ final class FoodShopPanel {
                   var8 = var3 / 5;
                   kja.field_e.draw(-this.field_b + (696 + 45 * var7) - 34 + param0, 150 + var8 * 35 - 65);
                   SoftwareRasterizer.setClip(param0 + 662 + (-this.field_b + 45 * var7), -63 + (35 * var8 + 150), -this.field_b + (696 + var7 * 45 - (34 - param0) + 42), -65 + 35 * var8 + 150 + 30);
-                  var6_ref_jfa.field_v.a(2048, 104 + (34 * var8 - 65), 192, 8, 2048, -this.field_b + 642 + var7 * 45 + (-34 + param0));
+                  var6_ref_jfa.field_v.drawCreatureThumbnail(2048, 104 + (34 * var8 - 65), 192, 8, 2048, -this.field_b + 642 + var7 * 45 + (-34 + param0));
                   var3++;
                   SoftwareRasterizer.resetClip();
                 }
@@ -247,7 +247,7 @@ final class FoodShopPanel {
         }
     }
 
-    private final int a(byte param0) {
+    private final int updateShopAndFreezerDrag(byte param0) {
         int stackIn_53_0 = 0;
         int stackIn_109_0 = 0;
         int stackIn_109_1 = 0;
@@ -279,11 +279,11 @@ final class FoodShopPanel {
             boolean decompiledFrameCompleted1 = true;
             boolean decompiledFrameCompleted0 = true;
             {
-              if (this.a(-22263) &&
+              if (this.isPointerInShopColumn(-22263) &&
                 LevitateEvent.field_t == 1 &&
                 !this.field_c.field_h &&
-                !this.field_c.a((byte) -121)) {
-                var3_int = (mk.field_p - 385) / 47;
+                !this.field_c.hasReturningDrag((byte) -121)) {
+                var3_int = (CreatureProfileDialog.field_p - 385) / 47;
                 var4_int = (gd.field_m - 85) / 35;
                 var5 = var3_int + var4_int * 5;
                 var6 = 0;
@@ -299,7 +299,7 @@ final class FoodShopPanel {
                     this.field_c.field_r[var7] != null) {
                     if (var5 == var6) {
                       this.field_c.field_h = true;
-                      this.field_h = new ula(mk.field_p, gd.field_m, this.field_c.field_r[var7], var7, 0);
+                      this.field_h = new ula(CreatureProfileDialog.field_p, gd.field_m, this.field_c.field_r[var7], var7, 0);
                       this.field_c.field_r[var7] = null;
                       break;
                     }
@@ -311,13 +311,13 @@ final class FoodShopPanel {
                 if (!(LevitateEvent.field_t > 0) &&
                   this.field_c.field_h &&
                   null != this.field_h) {
-                  var3_intLifetime1 = this.g(50);
-                  if (this.field_c.a(this.field_h.field_c, (int)this.field_h.field_a, -19906, (int)this.field_h.field_i)) {
+                  var3_intLifetime1 = this.findFirstEmptyFreezerSlot(50);
+                  if (this.field_c.tryPositionCreatureInFridge(this.field_h.field_c, (int)this.field_h.field_a, -19906, (int)this.field_h.field_i)) {
                     this.field_c.field_m.addLast(this.field_h.field_c, true);
                     tw.a(this.field_h.field_g, this.field_h.field_c, -63);
                     this.field_h = null;
                     if (var8 != 0) {
-                      if (this.a(-22263) &&
+                      if (this.isPointerInShopColumn(-22263) &&
                         var3_intLifetime1 != -1) {
                         this.field_c.field_r[this.field_h.field_g] = this.field_h.field_c;
                         this.field_h = null;
@@ -327,7 +327,7 @@ final class FoodShopPanel {
                       }
                     }
                   } else {
-                    if (this.a(-22263) &&
+                    if (this.isPointerInShopColumn(-22263) &&
                       var3_intLifetime1 != -1) {
                       this.field_c.field_r[this.field_h.field_g] = this.field_h.field_c;
                       this.field_h = null;
@@ -340,7 +340,7 @@ final class FoodShopPanel {
                   }
                   this.field_c.field_h = false;
                   if (var8 != 0) {
-                    var3_intLifetime1Lifetime1 = (mk.field_p - 385) / 47;
+                    var3_intLifetime1Lifetime1 = (CreatureProfileDialog.field_p - 385) / 47;
                     var4_intLifetime1 = (gd.field_m - 85) / 35;
                     var5Lifetime1 = var3_intLifetime1Lifetime1 + var4_intLifetime1 * 5;
                     var6Lifetime1 = 0;
@@ -356,7 +356,7 @@ final class FoodShopPanel {
                         this.field_c.field_r[var7Lifetime1] != null) {
                         if (var5Lifetime1 == var6Lifetime1) {
                           this.field_c.field_h = true;
-                          this.field_h = new ula(mk.field_p, gd.field_m, this.field_c.field_r[var7Lifetime1], var7Lifetime1, 0);
+                          this.field_h = new ula(CreatureProfileDialog.field_p, gd.field_m, this.field_c.field_r[var7Lifetime1], var7Lifetime1, 0);
                           this.field_c.field_r[var7Lifetime1] = null;
                           break;
                         }
@@ -376,13 +376,13 @@ final class FoodShopPanel {
             if (decompiledFrameRemainder0) {
               if ((stackIn_53_0 == 0) &&
                 (decompiledFrameRemainder0 = !(this.field_h.field_d)) &&
-                (decompiledFrameRemainder0 = !(this.field_c.a((byte) -104)))) {
+                (decompiledFrameRemainder0 = !(this.field_c.hasReturningDrag((byte) -104)))) {
                 this.field_c.field_r[this.field_h.field_g] = this.field_h.field_c;
                 this.field_h = null;
                 decompiledFrameRemainder0 = (var8 != 0);
               }
               if (decompiledFrameRemainder0) {
-                this.field_h.field_i = (float)mk.field_p;
+                this.field_h.field_i = (float)CreatureProfileDialog.field_p;
                 this.field_h.field_a = (float)gd.field_m;
                 decompiledFrameRemainder0 = (var8 != 0);
               }
@@ -392,13 +392,13 @@ final class FoodShopPanel {
             boolean decompiledFrameRemainder1 = true;
             if ((LevitateEvent.field_t != 1 ||
               this.field_c.field_h ||
-              this.field_c.a((byte) -96) ||
+              this.field_c.hasReturningDrag((byte) -96) ||
               null == cc.field_b.children) &&
               (decompiledFrameRemainder1 = !(LevitateEvent.field_t > 0)) &&
               (decompiledFrameRemainder1 = !(!this.field_c.field_h)) &&
               (decompiledFrameRemainder1 = (this.field_p != null))) {
-              if (!this.field_c.a((byte) -89, (int)this.field_p.field_d, (int)this.field_p.field_f, this.field_p.field_g)) {
-                this.c(-67, this.field_p.field_g);
+              if (!this.field_c.tryPlaceFoodInFridge((byte) -89, (int)this.field_p.field_d, (int)this.field_p.field_f, this.field_p.field_g)) {
+                this.setDraggedFoodReturnTarget(-67, this.field_p.field_g);
                 this.field_p.field_e = true;
                 if (var8 != 0) {
                   Crc32Table.a(12, (byte) -112);
@@ -412,7 +412,7 @@ final class FoodShopPanel {
               decompiledFrameRemainder1 = (var8 != 0);
             }
             if (decompiledFrameRemainder1) {
-              if (this.a(-22263)) {
+              if (this.isPointerInShopColumn(-22263)) {
                 var3Lifetime1 = (ona) (cc.field_b.children.beginForward((byte) 90));
                 while (var3Lifetime1 != null) {
                   if (((ona) (var3Lifetime1)).field_R != 1) {
@@ -435,7 +435,7 @@ final class FoodShopPanel {
                 if (((ona) (var2)).field_zb.field_f == 0) {
                   ((ona) (var2)).unlink(false);
                 }
-                this.h(-1);
+                this.rebuildFoodStockWidgets(-1);
               }
             }
             if (this.field_p != null) {
@@ -467,15 +467,15 @@ final class FoodShopPanel {
                     ((ona) (var3Lifetime2)).field_zb.b(true);
                   }
                   this.field_p = null;
-                  this.h(-1);
+                  this.rebuildFoodStockWidgets(-1);
                   if (var8 != 0) {
                     this.field_p.field_d = (float)gd.field_m;
-                    this.field_p.field_f = (float)mk.field_p;
+                    this.field_p.field_f = (float)CreatureProfileDialog.field_p;
                   }
                 }
               } else {
                 this.field_p.field_d = (float)gd.field_m;
-                this.field_p.field_f = (float)mk.field_p;
+                this.field_p.field_f = (float)CreatureProfileDialog.field_p;
               }
             }
           }
@@ -491,7 +491,7 @@ final class FoodShopPanel {
         return -1;
     }
 
-    private final void c(boolean param0) {
+    private final void drawFoodBasket(boolean param0) {
         Sprite stackIn_14_0 = null;
         int stackIn_14_1 = 0;
         int stackIn_14_2 = 0;
@@ -500,7 +500,7 @@ final class FoodShopPanel {
         int var3 = 0;
         var3 = BachelorFridge.field_y;
         if (!param0) {
-          this.c(false);
+          this.drawFoodBasket(false);
         }
         boolean decompiledFrameCompleted0 = true;
         SoftwareRasterizer.darkenRectangle(374, 0, 266, 480);
@@ -552,7 +552,7 @@ final class FoodShopPanel {
 
     }
 
-    private final void b(int param0, int param1) {
+    private final void positionCloseButtonForPanel(int param0, int param1) {
         UiComponent var3_ref_sna;
         int var3;
         int var4;
@@ -591,7 +591,7 @@ final class FoodShopPanel {
         var3 = -71 / ((1 - param0) / 43);
     }
 
-    final int d(boolean param0) {
+    final int findFreezerSlotUnderPointer(boolean param0) {
         int var2;
         int var3;
         int var4;
@@ -604,7 +604,7 @@ final class FoodShopPanel {
         if (param0) {
           return 7;
         }
-        var3 = (mk.field_p - 385) / 48;
+        var3 = (CreatureProfileDialog.field_p - 385) / 48;
         var4 = (gd.field_m - 85) / 36;
         if (var3 >= 0 &&
           var3 < 5 &&
@@ -631,7 +631,7 @@ final class FoodShopPanel {
         return -1;
     }
 
-    private final void c(int param0) {
+    private final void createShopControls(int param0) {
         UiComponent var3 = mka.a(13558251, 13558251, 13558251, (byte) -119, jha.field_g, 13558251, 1118481, 13558251);
         var3.field_eb = wd.field_w;
         var3.field_A = RageSpecial.field_p;
@@ -639,7 +639,7 @@ final class FoodShopPanel {
         this.field_s = new UiComponent("food", var3, 410, 138, 130, 140, "");
         this.field_l = new UiComponent("freezerbox", var3, 8, 6, 350, 74, "");
         if (param0 != 12716) {
-          this.a(-121);
+          this.isPointerInShopColumn(-121);
         }
         this.field_r = new UiComponent("up", var3, 441, 159, 179, 16, "");
         this.field_t = new UiComponent("down", var3, 441, 371, 179, 16, "");
@@ -658,7 +658,7 @@ final class FoodShopPanel {
         this.field_q.a(0, 154, false, 19, 261, 410, 198);
     }
 
-    final int f(int param0) {
+    final int countFrozenCreatures(int param0) {
         int var2;
         int var3;
         int var4;
@@ -686,7 +686,7 @@ final class FoodShopPanel {
         return var3;
     }
 
-    final void a(boolean param0) {
+    final void updateShopAndFreezer(boolean param0) {
         int discarded$0 = 0;
         int discarded$1 = 0;
         int var3;
@@ -743,7 +743,7 @@ final class FoodShopPanel {
               this.field_l.field_R == 1) {
               this.field_a = 2;
               RasterBuffer.a(25, 7758);
-              this.b(62, this.field_a);
+              this.positionCloseButtonForPanel(62, this.field_a);
               decompiledFrameRemainder0 = (var3 != 0);
             }
             if (decompiledFrameRemainder0) {
@@ -762,37 +762,37 @@ final class FoodShopPanel {
                     RasterBuffer.a(21, 7758);
                   }
                   this.field_a = 2;
-                  this.b(-43, this.field_a);
+                  this.positionCloseButtonForPanel(-43, this.field_a);
                   if (var3 != 0) {
                     this.field_a = 1;
                     RasterBuffer.a(26, 7758);
-                    this.b(88, this.field_a);
+                    this.positionCloseButtonForPanel(88, this.field_a);
                     this.field_a = 0;
                     RasterBuffer.a(23, 7758);
-                    this.b(90, this.field_a);
+                    this.positionCloseButtonForPanel(90, this.field_a);
                   }
                 }
               } else {
                 this.field_a = 1;
                 RasterBuffer.a(26, 7758);
-                this.b(88, this.field_a);
+                this.positionCloseButtonForPanel(88, this.field_a);
                 if (var3 != 0) {
                   this.field_a = 0;
                   RasterBuffer.a(23, 7758);
-                  this.b(90, this.field_a);
+                  this.positionCloseButtonForPanel(90, this.field_a);
                 }
               }
             }
           } else {
             this.field_a = 0;
             RasterBuffer.a(23, 7758);
-            this.b(90, this.field_a);
+            this.positionCloseButtonForPanel(90, this.field_a);
           }
           if (this.field_a == 0) {
             if (this.field_r.field_R == 1) {
               this.field_j = this.field_j - 4;
               if (0 <= this.field_j) {
-                discarded$0 = this.a((byte) -23);
+                discarded$0 = this.updateShopAndFreezerDrag((byte) -23);
                 decompiledFrameRemainder1 = false;
               }
               else {
@@ -816,7 +816,7 @@ final class FoodShopPanel {
           }
         }
         if (decompiledFrameRemainder1) {
-          discarded$1 = this.a((byte) -23);
+          discarded$1 = this.updateShopAndFreezerDrag((byte) -23);
         }
 
     }
@@ -829,7 +829,7 @@ final class FoodShopPanel {
         }
     }
 
-    final void e(int param0) {
+    final void advancePanelClosingAnimation(int param0) {
         if (param0 != -21060) {
           this.field_j = 6;
         }
@@ -846,7 +846,7 @@ final class FoodShopPanel {
         }
     }
 
-    final void a(boolean param0, int[] param1) {
+    final void addFoodStock(boolean param0, int[] param1) {
         RuntimeException runtimeException = null;
         int var3_int = 0;
         int var4 = 0;
@@ -887,7 +887,7 @@ final class FoodShopPanel {
         }
     }
 
-    final int g(int param0) {
+    final int findFirstEmptyFreezerSlot(int param0) {
         int var2;
         int var3;
         int var4;
@@ -912,9 +912,9 @@ final class FoodShopPanel {
         return -1;
     }
 
-    final boolean a(int param0) {
-        if (mk.field_p > 372 &&
-          mk.field_p < 640) {
+    final boolean isPointerInShopColumn(int param0) {
+        if (CreatureProfileDialog.field_p > 372 &&
+          CreatureProfileDialog.field_p < 640) {
           return true;
         }
         if (param0 != -22263) {
@@ -923,7 +923,7 @@ final class FoodShopPanel {
         return false;
     }
 
-    private final void c(int param0, int param1) {
+    private final void setDraggedFoodReturnTarget(int param0, int param1) {
         int var3;
         int var4;
         int var5;
@@ -948,18 +948,18 @@ final class FoodShopPanel {
         }
     }
 
-    final void d(int param0) {
+    final void closeShopAndFreezer(int param0) {
         this.field_a = 2;
-        this.b(-45, 2);
+        this.positionCloseButtonForPanel(-45, 2);
         if (param0 > -107) {
           this.field_i = 64;
         }
     }
 
-    final FridgeCreature b(int param0) {
+    final FridgeCreature findFrozenCreatureUnderPointer(int param0) {
         int var8 = BachelorFridge.field_y;
         int var2 = -1;
-        int var3 = (-385 + mk.field_p) / 46;
+        int var3 = (-385 + CreatureProfileDialog.field_p) / 46;
         int var4 = (gd.field_m - 85) / 36;
         if (var3 < 0) {
           return null;
@@ -991,7 +991,7 @@ final class FoodShopPanel {
         try {
           this.field_c = param0;
           this.field_o = new int[50];
-          this.c(12716);
+          this.createShopControls(12716);
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "jt.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }

@@ -5,7 +5,7 @@ final class CurryArenaTheme extends ArenaTheme {
     static int field_h;
     static Sprite field_g;
 
-    final static IndexedSprite[] a(int param0, ResourceArchive param1, int param2, int param3) {
+    final static IndexedSprite[] loadIndexedSpriteGroup(int param0, ResourceArchive param1, int param2, int param3) {
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
         IndexedSprite[] stackIn_6_0 = null;
@@ -19,7 +19,7 @@ final class CurryArenaTheme extends ArenaTheme {
             return (IndexedSprite[]) (stackIn_2_0);
           }
           if (param0 != -7726) {
-            CurryArenaTheme.a(-95);
+            CurryArenaTheme.findDefaultQuickChatCategory(-95);
           }
           stackIn_6_0 = hca.b(200);
           return stackIn_6_0;
@@ -37,30 +37,30 @@ final class CurryArenaTheme extends ArenaTheme {
         }
     }
 
-    final void b(BoardView param0, int param1) {
+    final void drawArenaBorder(BoardView param0, int param1) {
         int stackIn_16_0 = 0;
         int stackIn_16_1 = 0;
         RuntimeException stackIn_34_0 = null;
         StringBuilder stackIn_34_1 = null;
         String stackIn_35_2 = null;
         RuntimeException decompiledCaughtException = null;
-        aj var3 = null;
+        IntPoint var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
         int var5 = 0;
-        aj var6 = null;
-        aj var7 = null;
-        aj var8 = null;
-        aj var9 = null;
-        aj var10 = null;
-        aj var11 = null;
-        aj var12 = null;
-        aj var3Lifetime1;
-        aj var3Lifetime2;
+        IntPoint var6 = null;
+        IntPoint var7 = null;
+        IntPoint var8 = null;
+        IntPoint var9 = null;
+        IntPoint var10 = null;
+        IntPoint var11 = null;
+        IntPoint var12 = null;
+        IntPoint var3Lifetime1;
+        IntPoint var3Lifetime2;
         int var4Lifetime1;
         var5 = BachelorFridge.field_y;
         try {
-          var3 = new aj(0, 0);
+          var3 = new IntPoint(0, 0);
           for (var4 = -1; var4 < param0.field_a - 1; var4++) {
             var6 = param0.getTileScreenPosition(0, (byte) 100, var4);
             this.field_b[18 + var4 % 3].draw(var6.field_c + 128, var6.field_a);
@@ -120,7 +120,7 @@ final class CurryArenaTheme extends ArenaTheme {
         }
     }
 
-    private final void b(byte param0) {
+    private final void buildArenaCornerSprites(byte param0) {
         this.field_a = new Sprite[4];
         if (param0 != -5) {
           return;
@@ -167,20 +167,20 @@ final class CurryArenaTheme extends ArenaTheme {
     public static void releaseStatics(int param0) {
         field_g = null;
         if (param0 != 50) {
-          CurryArenaTheme.a(42);
+          CurryArenaTheme.findDefaultQuickChatCategory(42);
         }
     }
 
     CurryArenaTheme(ResourceArchive param0) {
         try {
           this.field_b = RageSpecial.a(29611, "basic", "tiles_curry", param0);
-          this.b((byte) -5);
+          this.buildArenaCornerSprites((byte) -5);
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "kn.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static jc a(int param0) {
+    final static jc findDefaultQuickChatCategory(int param0) {
         int var1_int = 0;
         jc var2 = null;
         jc stackIn_6_0 = null;

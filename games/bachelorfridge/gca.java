@@ -25,7 +25,7 @@ abstract class gca extends IntrusiveNode {
             gca.clearStaticReferences((byte) -1);
           }
           var2 = new FridgeScreen();
-          var2.a((byte) -118, param1);
+          var2.decodeSavedFridge((byte) -118, param1);
           stackIn_3_0 = var2;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

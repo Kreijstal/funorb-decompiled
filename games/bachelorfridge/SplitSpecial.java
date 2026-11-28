@@ -62,10 +62,10 @@ final class SplitSpecial extends SpecialOrder {
         int var14 = 0;
         int var15 = 0;
         String var16 = null;
-        ik var17 = null;
+        PlayerContextMenu var17 = null;
         String var18 = null;
         int var19 = 0;
-        ik var17Lifetime1;
+        PlayerContextMenu var17Lifetime1;
         String var18Lifetime1;
         var19 = BachelorFridge.field_y;
         try {
@@ -217,10 +217,10 @@ final class SplitSpecial extends SpecialOrder {
             if (um.field_c == 1) {
               rba.field_a.field_xb.field_wb.field_Z = DamagePopupAnimation.field_m;
               if (var19 != 0) {
-                rba.field_a.field_xb.field_wb.field_Z = ema.field_Ab;
+                rba.field_a.field_xb.field_wb.field_Z = LobbyPlayerEntry.field_Ab;
               }
             } else {
-              rba.field_a.field_xb.field_wb.field_Z = ema.field_Ab;
+              rba.field_a.field_xb.field_wb.field_Z = LobbyPlayerEntry.field_Ab;
             }
             MouseInputHandler.a((byte) -126, rba.field_a.field_wb);
           }

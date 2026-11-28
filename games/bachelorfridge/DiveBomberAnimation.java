@@ -200,7 +200,7 @@ final class DiveBomberAnimation extends EventAnimation {
           if (15 <= this.field_l) {
             return false;
           }
-          this.screen.field_s.a(-1907, 10 + this.field_l);
+          this.screen.field_s.shakeBoardOrigin(-1907, 10 + this.field_l);
           return false;
         }
         this.g((byte) 23);

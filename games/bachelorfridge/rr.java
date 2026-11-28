@@ -61,7 +61,7 @@ final class rr extends AnimationNode {
 
     private final void e(int param0) {
         if (this.field_l != null) {
-          PizzaArenaTheme.a(97, this.field_l);
+          PizzaArenaTheme.removeSoundFromMixer(97, this.field_l);
           if (param0 >= -54) {
             this.field_m = true;
             return;
@@ -105,7 +105,7 @@ final class rr extends AnimationNode {
         try {
           var4 = (lh) (param1.beginForward((byte) 90));
           while (var4 != null) {
-            if (var4.b(true)) {
+            if (var4.update(true)) {
               DiveBomberAnimation.a(50, param3, -2147483648);
               var4.field_p = (int)((double)(128 + DiveBomberAnimation.a(80000, param3, -2147483648)) * Math.sin(var4.field_r));
               var4.field_g = (int)((double)(DiveBomberAnimation.a(40000, param3, -2147483648) + 128) * Math.cos(var4.field_r));
@@ -204,7 +204,7 @@ final class rr extends AnimationNode {
         String stackIn_17_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var6 = null;
-        aj var7 = null;
+        IntPoint var7 = null;
         try {
           this.field_j = param0;
           this.field_o = param1;

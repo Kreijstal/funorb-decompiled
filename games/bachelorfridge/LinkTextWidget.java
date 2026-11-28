@@ -541,79 +541,79 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.a("gameoptnames,0,0", (byte) 107);
                 if (null != var2) {
-                  lna.field_y[0][0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureSpriteRenderer.field_y[0][0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("gameoptnames,0,1", (byte) 127);
                 if (null != var2) {
-                  lna.field_y[0][1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureSpriteRenderer.field_y[0][1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("gameoptnames,0,2", (byte) 96);
                 if (var2 != null) {
-                  lna.field_y[0][2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureSpriteRenderer.field_y[0][2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("gameoptnames,0,3", (byte) 85);
                 if (var2 != null) {
-                  lna.field_y[0][3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureSpriteRenderer.field_y[0][3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("gameoptnames,0,4", (byte) 91);
                 if (null != var2) {
-                  lna.field_y[0][4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureSpriteRenderer.field_y[0][4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("gameoptnames,1,0", (byte) 93);
                 if (var2 != null) {
-                  lna.field_y[1][0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureSpriteRenderer.field_y[1][0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("gameoptnames,1,1", (byte) 72);
                 if (null != var2) {
-                  lna.field_y[1][1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureSpriteRenderer.field_y[1][1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("gameoptnames,1,2", (byte) 88);
                 if (var2 != null) {
-                  lna.field_y[1][2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureSpriteRenderer.field_y[1][2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("gameoptnames,2,0", (byte) 88);
                 if (null != var2) {
-                  lna.field_y[2][0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureSpriteRenderer.field_y[2][0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("gameoptnames,2,1", (byte) 125);
                 if (null != var2) {
-                  lna.field_y[2][1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureSpriteRenderer.field_y[2][1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("gameoptnames,2,2", (byte) 110);
                 if (var2 != null) {
-                  lna.field_y[2][2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureSpriteRenderer.field_y[2][2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("gameoptnames,2,3", (byte) 90);
                 if (var2 != null) {
-                  lna.field_y[2][3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureSpriteRenderer.field_y[2][3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("gameoptnames,3,0", (byte) 87);
                 if (var2 != null) {
-                  lna.field_y[3][0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureSpriteRenderer.field_y[3][0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("gameoptnames,3,1", (byte) 125);
                 if (null != var2) {
-                  lna.field_y[3][1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureSpriteRenderer.field_y[3][1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("gameoptnames,3,2", (byte) 114);
                 if (var2 != null) {
-                  lna.field_y[3][2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureSpriteRenderer.field_y[3][2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("gameoptnames,4,0", (byte) 115);
                 if (null != var2) {
-                  lna.field_y[4][0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureSpriteRenderer.field_y[4][0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("gameoptnames,4,1", (byte) 107);
                 if (var2 != null) {
-                  lna.field_y[4][1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureSpriteRenderer.field_y[4][1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("gameoptnames,4,2", (byte) 92);
                 if (null != var2) {
-                  lna.field_y[4][2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureSpriteRenderer.field_y[4][2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("gameoptnames,4,3", (byte) 112);
                 if (var2 != null) {
-                  lna.field_y[4][3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureSpriteRenderer.field_y[4][3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("keycode_up", (byte) 89);
                 if (var2 != null) {
@@ -877,7 +877,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.a("wallet", (byte) 122);
                 if (var2 != null) {
-                  jla.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  GameMenuScreen.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("add_to_cart", (byte) 117);
                 if (var2 != null) {
@@ -2056,7 +2056,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.a("TUT_WELCOME_HELP", (byte) 95);
                 if (null != var2) {
-                  jla.field_f = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  GameMenuScreen.field_f = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("TUT_FRIDGE_WELCOME", (byte) 90);
                 if (var2 != null) {
@@ -2751,7 +2751,7 @@ class LinkTextWidget extends InteractiveWidget {
           super.updateMouseOver(param0, param1, param2, param3);
           this.field_E = null;
           if (this.mouseOver) {
-            var5_int = -this.x + (-param0 + mk.field_p);
+            var5_int = -this.x + (-param0 + CreatureProfileDialog.field_p);
             var6 = -this.y - param1 + gd.field_m;
             this.field_E = this.findHotspotAt(var6, param3 ^ 55, var5_int);
           }

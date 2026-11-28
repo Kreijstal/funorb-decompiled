@@ -62,9 +62,9 @@ final class WidgetTheme {
           this.field_k = 3;
           this.field_n = -1;
           this.field_p = 3;
-          var4.a(0, (byte) 78).b(15658734, -25251).a(MovementAnimation.a(7829367, -95, 10066329, 8947848), (byte) -40);
-          var4.a(1, (byte) 78).a(MovementAnimation.a(13421772, -34, 10066329, 11184810), (byte) -40);
-          var4.a(3, (byte) 78).a(MovementAnimation.a(10066329, -32, 7829367, 8947848), (byte) -40).b((byte) -88, 1).a((byte) 0, 1);
+          var4.a(0, (byte) 78).setTextColor(15658734, -25251).setBackgroundSprites(MovementAnimation.a(7829367, -95, 10066329, 8947848), (byte) -40);
+          var4.a(1, (byte) 78).setBackgroundSprites(MovementAnimation.a(13421772, -34, 10066329, 11184810), (byte) -40);
+          var4.a(3, (byte) 78).setBackgroundSprites(MovementAnimation.a(10066329, -32, 7829367, 8947848), (byte) -40).setHorizontalOffset((byte) -88, 1).setVerticalOffset((byte) 0, 1);
           if (!param1) {
             this.field_i = (WidgetRenderer) null;
           }
@@ -75,22 +75,22 @@ final class WidgetTheme {
             var16.field_v[var7_int] = 1077952576;
           }
           var5[4] = (Sprite) ((Object) var18);
-          var4.a(4, (byte) 78).a(true, -2147483648).a(var5, (byte) -40);
-          var4.a(5, (byte) 78).a(SocketConnector.a(0, 65793, 3, 0, 0), (byte) -40).a(true, -2147483648).b(-1, -25251);
+          var4.a(4, (byte) 78).setResetBeforeApplying(true, -2147483648).setBackgroundSprites(var5, (byte) -40);
+          var4.a(5, (byte) 78).setBackgroundSprites(SocketConnector.a(0, 65793, 3, 0, 0), (byte) -40).setResetBeforeApplying(true, -2147483648).setTextColor(-1, -25251);
           this.field_r = (WidgetRenderer) ((Object) var4);
           var6 = new wd(var4, true);
           var6.field_m = 0;
           var7 = new wd(var4, true);
           var7.field_m = 0;
           var7.a((byte) 95, BoundedRandomAccessFile.a(8947848, -16));
-          var7.a(1, (byte) 78).a(BoundedRandomAccessFile.a(11184810, -25), (byte) -40).b(2236962, -25251);
+          var7.a(1, (byte) 78).setBackgroundSprites(BoundedRandomAccessFile.a(11184810, -25), (byte) -40).setTextColor(2236962, -25251);
           this.field_h = (WidgetRenderer) ((Object) new sea(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new via(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new bka(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new wd();
           var17.copyStyleTo(-24, var8);
-          var8.a(0, (byte) 78).a(MovementAnimation.a(10066329, -99, 7829367, 15658734), (byte) -40).b(1118481, -25251).c(127, -1);
-          var8.a(4, (byte) 78).a(true, -2147483648).a(var5, (byte) -40);
+          var8.a(0, (byte) 78).setBackgroundSprites(MovementAnimation.a(10066329, -99, 7829367, 15658734), (byte) -40).setTextColor(1118481, -25251).setTextShadowColor(127, -1);
+          var8.a(4, (byte) 78).setResetBeforeApplying(true, -2147483648).setBackgroundSprites(var5, (byte) -40);
           this.field_s = (WidgetRenderer) ((Object) var8);
           var9 = new Sprite[9];
           var9[4] = new Sprite(2, 1);
@@ -390,7 +390,7 @@ final class WidgetTheme {
         synchronized (var1) {
           UiNode.field_n = UiNode.field_n + 1;
           LevitateEvent.field_t = FlirtEvent.field_q;
-          mk.field_p = AccountCreationPanel.field_N;
+          CreatureProfileDialog.field_p = AccountCreationPanel.field_N;
           gd.field_m = dia.field_A;
           dda.field_f = gja.field_j;
           gja.field_j = false;

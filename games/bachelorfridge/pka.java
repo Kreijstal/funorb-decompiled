@@ -133,7 +133,7 @@ final class pka implements WidgetRenderer {
           gu.field_d = 0;
           StatusEffectInfo.a(true);
           lg.a(true, -3, true);
-          gs.field_f.a(-65);
+          gs.field_f.copyFridgeIdToSaveState(-65);
         }
     }
 

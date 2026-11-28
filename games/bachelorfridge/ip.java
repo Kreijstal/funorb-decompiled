@@ -44,7 +44,7 @@ final class ip extends TileEffect {
         try {
           var6 = (CharSequence) ((Object) param0);
           if (!HazmatSpecial.a(0, var6)) {
-            stackIn_3_0 = mk.field_f;
+            stackIn_3_0 = CreatureProfileDialog.field_f;
             return stackIn_3_0;
           }
           if (wb.a((byte) 52, param0)) {

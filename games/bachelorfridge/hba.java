@@ -135,7 +135,7 @@ final class hba extends AttackEvent {
           var11[6].draw(0, 0);
           var11[7].draw(128, 0);
           ProgressDialog.field_U.setAsRasterTarget((byte) 119);
-          pfa.field_g = var11[8];
+          CreatureDetailsPanel.field_g = var11[8];
           co.field_b = new IndexedSprite[5];
           co.field_b[4] = var11[13];
           co.field_b[1] = var11[10];
@@ -187,9 +187,9 @@ final class hba extends AttackEvent {
             MatchingFieldValidator.field_k[var6_intLifetime4] = IncomingAnimation.field_v[var6_intLifetime4].copyFlippedHorizontal();
           }
           SleepAnimation.field_y = RageSpecial.a(29611, "basic", "maggot_small", param1);
-          ik.field_h = new IndexedSprite[SleepAnimation.field_y.length];
+          PlayerContextMenu.field_h = new IndexedSprite[SleepAnimation.field_y.length];
           for (var6_intLifetime5 = 0; var6_intLifetime5 < SleepAnimation.field_y.length; var6_intLifetime5++) {
-            ik.field_h[var6_intLifetime5] = SleepAnimation.field_y[var6_intLifetime5].copyFlippedHorizontal();
+            PlayerContextMenu.field_h[var6_intLifetime5] = SleepAnimation.field_y[var6_intLifetime5].copyFlippedHorizontal();
           }
           SetFriendlyEffect.field_k = FullHealEvent.a("target", param1, "basic", (byte) -124);
           bfa.field_b = pi.a(param1, -8845, "basic", "select_drop");

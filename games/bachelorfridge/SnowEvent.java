@@ -39,10 +39,10 @@ final class SnowEvent extends SpecialEvent {
 
     final static boolean e(int param0) {
         if (param0 == -1375) {
-          return null != lna.field_C ? true : false;
+          return null != CreatureSpriteRenderer.field_C ? true : false;
         }
         field_t = (String) null;
-        return null != lna.field_C ? true : false;
+        return null != CreatureSpriteRenderer.field_C ? true : false;
     }
 
     SnowEvent(PacketBuffer param0) {

@@ -421,7 +421,7 @@ final class ba extends mv {
             this.field_j = 2;
           } else {
             this.d((byte) -124);
-            mk.a(var4.field_n, -88);
+            CreatureProfileDialog.playMoveSound(var4.field_n, -88);
             if (41 != this.field_o.moveId &&
               42 != this.field_o.moveId &&
               this.field_o.moveId != 43) {

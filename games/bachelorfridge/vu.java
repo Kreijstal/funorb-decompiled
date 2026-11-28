@@ -37,7 +37,7 @@ final class vu extends pv {
           return true;
         }
         if (this.field_g == 1) {
-          this.field_f.field_v.a((byte) 57, this.field_f.field_g.field_o.field_b, 0);
+          this.field_f.field_v.setCreatureAnimationState((byte) 57, this.field_f.field_g.field_o.field_b, 0);
           if (this.field_n) {
             RasterBuffer.a(29, 7758);
           } else {
@@ -102,13 +102,13 @@ final class vu extends pv {
 
     private final void d(byte param0) {
         if (param0 <= -3) {
-          this.field_f.field_n = this.field_f.c((byte) -115);
-          this.field_f.field_k = this.field_f.b(true);
+          this.field_f.field_n = this.field_f.getTileScreenX((byte) -115);
+          this.field_f.field_k = this.field_f.getTileScreenY(true);
           return;
         }
         vu.a((byte) 18, '￨');
-        this.field_f.field_n = this.field_f.c((byte) -115);
-        this.field_f.field_k = this.field_f.b(true);
+        this.field_f.field_n = this.field_f.getTileScreenX((byte) -115);
+        this.field_f.field_k = this.field_f.getTileScreenY(true);
     }
 
     vu(FridgeCreature param0, boolean param1) {

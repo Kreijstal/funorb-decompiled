@@ -35,7 +35,7 @@ final class sha extends pu {
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!lna.field_q) {
+          if (!CreatureSpriteRenderer.field_q) {
             return false;
           }
           if (param0 != -24) {

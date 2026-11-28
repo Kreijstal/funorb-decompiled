@@ -18,7 +18,7 @@ class ot extends iga {
           if (InvincibleAnimation.g((byte) -96)) {
             kja.a(param1, param3, (byte) -66, param2);
             if (NetworkGameClient.field_u != null &&
-              NetworkGameClient.field_u.a(true, param2, param1, param0, param4)) {
+              NetworkGameClient.field_u.handlePlayerContextMenuInput(true, param2, param1, param0, param4)) {
               param2 = false;
               di.c(55);
             }
@@ -32,7 +32,7 @@ class ot extends iga {
         if (InvincibleAnimation.g((byte) -96)) {
           kja.a(param1, param3, (byte) -66, param2);
           if (NetworkGameClient.field_u != null &&
-            NetworkGameClient.field_u.a(true, param2, param1, param0, param4)) {
+            NetworkGameClient.field_u.handlePlayerContextMenuInput(true, param2, param1, param0, param4)) {
             param2 = false;
             di.c(55);
           }

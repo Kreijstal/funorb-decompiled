@@ -100,11 +100,11 @@ final class rh {
         gs var10 = null;
         var7 = BachelorFridge.field_y;
         try {
-          if (saa.field_b > FishRainSpecial.field_t) {
+          if (FridgeInterface.field_b > FishRainSpecial.field_t) {
             FishRainSpecial.field_t = FishRainSpecial.field_t + 1;
           }
           if (ProgressDialog.field_U.field_f != pda.field_p) {
-            fs.field_f = fs.field_f + (ProgressDialog.field_U.field_f - pda.field_p);
+            BattleSessionController.field_f = BattleSessionController.field_f + (ProgressDialog.field_U.field_f - pda.field_p);
             pda.field_p = ProgressDialog.field_U.field_f;
           }
           if (FishRainSpecial.field_t <= 0) {

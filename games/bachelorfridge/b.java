@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class b extends cia {
+final class b extends BattleParticle {
     int field_s;
     static boolean field_r;
     static PalettedBitmapFont field_t;
@@ -11,9 +11,9 @@ final class b extends cia {
 
     b() {
         super(-DiveBomberAnimation.a(256, kf.field_a, -2147483648), 0, 0);
-        this.a(88, 128, -2);
-        this.a(0, DiveBomberAnimation.a(64, kf.field_a, -2147483648) - 32, 0, -32 + DiveBomberAnimation.a(64, kf.field_a, -2147483648));
-        this.a(73, -2);
+        this.setOpacityAndFadeRate(88, 128, -2);
+        this.setVelocity(0, DiveBomberAnimation.a(64, kf.field_a, -2147483648) - 32, 0, -32 + DiveBomberAnimation.a(64, kf.field_a, -2147483648));
+        this.setVerticalAcceleration(73, -2);
         this.field_s = DiveBomberAnimation.a(3, kf.field_a, -2147483648);
     }
 

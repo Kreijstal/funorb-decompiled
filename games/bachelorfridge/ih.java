@@ -69,7 +69,7 @@ final class ih extends lw {
           }
           ShieldSpecial.b(param1 + 23548);
           dj.field_c.field_h.endMatch(true, 0);
-          dj.field_c.e(-60);
+          dj.field_c.showBattleResults(-60);
           if (param1 != 73) {
             var4Lifetime2 = (PacketBuffer) null;
             ih.a((PacketBuffer) null, 104);

@@ -16,19 +16,19 @@ final class jna extends IntrusiveNode {
             if (sea.field_j) {
               HomingMissileEvent.d(120);
             } else {
-              lna.field_q = true;
+              CreatureSpriteRenderer.field_q = true;
             }
           }
-          if (lna.field_q) {
+          if (CreatureSpriteRenderer.field_q) {
             NetworkArchiveRequest.a(param0, param6, param7, (byte) -115, param6, param4, param5, param1, 20);
-            bi.field_h.a(19842, param3);
+            IconButtonMenuScreen.field_h.a(19842, param3);
             if (param3) {
               if (BoardChangeAnimation.field_k.field_R != 0) {
-                lna.field_q = false;
+                CreatureSpriteRenderer.field_q = false;
               }
               if (ChangeCreatureStatOrHealthEffect.field_k.field_R != 0) {
                 ClamsEvent.d(param2 ^ 125);
-                lna.field_q = false;
+                CreatureSpriteRenderer.field_q = false;
               }
             }
           }
@@ -67,7 +67,7 @@ final class jna extends IntrusiveNode {
         int var6 = BachelorFridge.field_y;
         Sprite[] var7 = new Sprite[9];
         Sprite[] var4 = var7;
-        var7[0] = ik.b(param1, param3, 2);
+        var7[0] = PlayerContextMenu.createSolidSquareSprite(param1, param3, 2);
         int var5 = 1;
         if (param2 != 106) {
           return (Sprite[]) null;
@@ -76,7 +76,7 @@ final class jna extends IntrusiveNode {
           var7[var5] = var7[0];
           var5++;
         }
-        var4[4] = ik.b(64, param0, 2);
+        var4[4] = PlayerContextMenu.createSolidSquareSprite(64, param0, 2);
         return var4;
     }
 

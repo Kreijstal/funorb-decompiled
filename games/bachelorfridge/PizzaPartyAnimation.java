@@ -51,7 +51,7 @@ final class PizzaPartyAnimation extends EventAnimation {
 
     private final void c(boolean param0) {
         int var2 = 0;
-        aj var3 = null;
+        IntPoint var3 = null;
         haa var4 = null;
         int var5 = BachelorFridge.field_y;
         for (var2 = 0; this.field_w.field_u > var2; var2++) {

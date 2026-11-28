@@ -2,19 +2,19 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class lv extends iha {
-    private aj[] field_n;
+    private IntPoint[] field_n;
     static int[] field_l;
     static Object[] field_m;
     private BattleScreen field_o;
 
     final boolean isFinished(byte param0) {
         int var4 = 0;
-        aj var5 = null;
+        IntPoint var5 = null;
         mw var6 = null;
         int var7 = BachelorFridge.field_y;
         RasterBuffer.a(37, 7758);
-        aj[] var8 = this.field_n;
-        aj[] var2 = var8;
+        IntPoint[] var8 = this.field_n;
+        IntPoint[] var2 = var8;
         int var3 = -71 % ((param0 - 71) / 47);
         for (var4 = 0; var4 < var8.length; var4++) {
           var5 = var8[var4];
@@ -33,12 +33,12 @@ final class lv extends iha {
         field_m = null;
     }
 
-    lv(BattleScreen param0, aj[] param1) {
+    lv(BattleScreen param0, IntPoint[] param1) {
         int var4 = 0;
-        aj[] var3 = null;
-        aj var5 = null;
+        IntPoint[] var3 = null;
+        IntPoint var5 = null;
         BattleCreature var6 = null;
-        aj[] var8 = null;
+        IntPoint[] var8 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;

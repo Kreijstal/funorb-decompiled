@@ -73,7 +73,7 @@ final class iu extends AnimationNode {
               }
               var10 = ah.a(var8_ref_gs, (byte) -118);
               var11 = var10 + BitmapFont.escapeMarkup(var8_ref_gs.field_n);
-              var12 = tc.a(false, var8_ref_gs);
+              var12 = WidgetRenderStyle.getChatMessageColor(false, var8_ref_gs);
               var8_ref_gs.field_h = new UiComponent(0L, uc.field_l, var11);
               var8_ref_gs.field_h.field_jb = dc.field_r;
               var6 = var6 + param3;
@@ -111,8 +111,8 @@ final class iu extends AnimationNode {
             AccountRequestState.field_b.field_vb.field_rb = -AccountRequestState.field_b.field_vb.field_p + AccountRequestState.field_b.field_wb.field_p;
           }
           AccountRequestState.field_b.field_vb.field_hb = -AccountRequestState.field_b.field_vb.field_p + var7Lifetime1;
-          if (lna.field_q &&
-            bi.field_h != null) {
+          if (CreatureSpriteRenderer.field_q &&
+            IconButtonMenuScreen.field_h != null) {
             WidgetTheme.field_l = true;
           }
           var9Lifetime1 = -AccountRequestState.field_b.field_vb.field_hb - (AccountRequestState.field_b.field_vb.field_p - AccountRequestState.field_b.field_wb.field_p);
@@ -143,8 +143,8 @@ final class iu extends AnimationNode {
           AccountRequestState.field_b.field_vb.field_p = var7Lifetime2;
           if (!BoardTile.field_e) {
             AccountRequestState.field_b.field_vb.field_hb = -AccountRequestState.field_b.field_vb.field_p + var7Lifetime2;
-            if (lna.field_q &&
-              bi.field_h != null) {
+            if (CreatureSpriteRenderer.field_q &&
+              IconButtonMenuScreen.field_h != null) {
               WidgetTheme.field_l = true;
             }
             var9Lifetime2 = -AccountRequestState.field_b.field_vb.field_hb - (AccountRequestState.field_b.field_vb.field_p - AccountRequestState.field_b.field_wb.field_p);
@@ -160,7 +160,7 @@ final class iu extends AnimationNode {
             WidgetTheme.field_l = true;
             AccountRequestState.field_b.field_vb.field_rb = -AccountRequestState.field_b.field_vb.field_p + AccountRequestState.field_b.field_wb.field_p;
             AccountRequestState.field_b.field_vb.field_hb = -AccountRequestState.field_b.field_vb.field_p + var7Lifetime2;
-            if (!lna.field_q) {
+            if (!CreatureSpriteRenderer.field_q) {
               var9Lifetime2 = -AccountRequestState.field_b.field_vb.field_hb - (AccountRequestState.field_b.field_vb.field_p - AccountRequestState.field_b.field_wb.field_p);
               if (WidgetTheme.field_l) {
                 AccountRequestState.field_b.field_vb.field_I = var9Lifetime2 - AccountRequestState.field_b.field_vb.field_rb;
@@ -169,7 +169,7 @@ final class iu extends AnimationNode {
               stackIn_75_0 = (var9Lifetime2 == AccountRequestState.field_b.field_vb.field_I + AccountRequestState.field_b.field_vb.field_rb);
               WidgetTheme.field_l = stackIn_75_0;
             } else {
-              if (bi.field_h != null) {
+              if (IconButtonMenuScreen.field_h != null) {
                 WidgetTheme.field_l = true;
               }
               var9Lifetime2 = -AccountRequestState.field_b.field_vb.field_hb - (AccountRequestState.field_b.field_vb.field_p - AccountRequestState.field_b.field_wb.field_p);
@@ -189,8 +189,8 @@ final class iu extends AnimationNode {
         }
         if (!BoardTile.field_e) {
           AccountRequestState.field_b.field_vb.field_hb = -AccountRequestState.field_b.field_vb.field_p + var7Lifetime2;
-          if (lna.field_q) {
-            if (bi.field_h == null) {
+          if (CreatureSpriteRenderer.field_q) {
+            if (IconButtonMenuScreen.field_h == null) {
               var9Lifetime3 = -AccountRequestState.field_b.field_vb.field_hb - (AccountRequestState.field_b.field_vb.field_p - AccountRequestState.field_b.field_wb.field_p);
               if (!WidgetTheme.field_l) {
                 AccountRequestState.field_b.a(true, 0, param3, param0 * param3 * 2);
@@ -224,8 +224,8 @@ final class iu extends AnimationNode {
         WidgetTheme.field_l = true;
         AccountRequestState.field_b.field_vb.field_rb = -AccountRequestState.field_b.field_vb.field_p + AccountRequestState.field_b.field_wb.field_p;
         AccountRequestState.field_b.field_vb.field_hb = -AccountRequestState.field_b.field_vb.field_p + var7Lifetime2;
-        if (lna.field_q) {
-          if (bi.field_h == null) {
+        if (CreatureSpriteRenderer.field_q) {
+          if (IconButtonMenuScreen.field_h == null) {
             var9Lifetime4 = -AccountRequestState.field_b.field_vb.field_hb - (AccountRequestState.field_b.field_vb.field_p - AccountRequestState.field_b.field_wb.field_p);
             if (!WidgetTheme.field_l) {
               AccountRequestState.field_b.a(true, 0, param3, param0 * param3 * 2);

@@ -93,7 +93,7 @@ final class MassPoisonEvent extends SpecialEvent {
         if (InvincibleAnimation.g((byte) 77)) {
           param1 = false;
         }
-        jd.a(param1, (byte) 86);
+        MenuSelectionState.drawChatOverlayWidgets(param1, (byte) 86);
         if (param0 <= -47) {
           BufferedCacheFile.a((byte) -50);
           return;

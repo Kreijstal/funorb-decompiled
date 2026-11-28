@@ -96,19 +96,19 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
               LoginPanel.field_E < DreamsAnimation.field_A &&
               gd.field_m > var3 &&
               PizzaArenaTheme.field_h.field_p + var3 > gd.field_m) {
-              if (-PizzaArenaTheme.field_h.field_q + 269 < mk.field_p &&
-                mk.field_p < 269) {
+              if (-PizzaArenaTheme.field_h.field_q + 269 < CreatureProfileDialog.field_p &&
+                CreatureProfileDialog.field_p < 269) {
                 DreamsAnimation.field_A = LoginPanel.field_E;
               }
-              if (586 < mk.field_p &&
-                mk.field_p < 586 + PizzaArenaTheme.field_h.field_q) {
+              if (586 < CreatureProfileDialog.field_p &&
+                CreatureProfileDialog.field_p < 586 + PizzaArenaTheme.field_h.field_q) {
                 DreamsAnimation.field_A = LoginPanel.field_E;
               }
             }
           }
           if (param0) {
-            ClearPendingPetAttackEffect.field_i.a(wja.a(jc.field_r, nfa.field_a, false), -121, wja.a(gd.field_m, mk.field_p, false));
-            if (ClearPendingPetAttackEffect.field_i.e(0)) {
+            ClearPendingPetAttackEffect.field_i.updatePointerSelection(wja.a(jc.field_r, nfa.field_a, false), -121, wja.a(gd.field_m, CreatureProfileDialog.field_p, false));
+            if (ClearPendingPetAttackEffect.field_i.isSelectionActivated(0)) {
               if (ClearPendingPetAttackEffect.field_i.field_g == 0) {
                 stackIn_61_0 = 3;
                 return stackIn_61_0;
@@ -119,8 +119,8 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
               }
             }
             while (kaa.b(param1 + 127)) {
-              ClearPendingPetAttackEffect.field_i.a(0, -128);
-              if (ClearPendingPetAttackEffect.field_i.e(0)) {
+              ClearPendingPetAttackEffect.field_i.handleHorizontalMenuKeys(0, -128);
+              if (ClearPendingPetAttackEffect.field_i.isSelectionActivated(0)) {
                 if (ClearPendingPetAttackEffect.field_i.field_g == 0) {
                   stackIn_71_0 = 3;
                   return stackIn_71_0;

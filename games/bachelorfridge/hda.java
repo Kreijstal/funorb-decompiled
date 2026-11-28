@@ -18,7 +18,7 @@ final class hda extends k {
           DreamsAnimation.b(-25942, MusicPatchPcmStream.field_m);
         }
         if (NetworkGameClient.field_u != null) {
-          NetworkGameClient.field_u.a((byte) -120, param1);
+          NetworkGameClient.field_u.drawPlayerContextMenu((byte) -120, param1);
         }
         bga.a(param0 ^ 10043, param1);
         if (null != wt.field_n) {

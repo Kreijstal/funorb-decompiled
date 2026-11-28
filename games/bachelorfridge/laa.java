@@ -108,7 +108,7 @@ final class laa extends pv {
           this.field_o != 0) {
           if (this.field_g == 1) {
             this.field_f.field_l = this.field_f.field_l + this.field_o / 39;
-            this.field_f.field_v.a((byte) 108, this.field_f.field_g.field_o.field_b, -1);
+            this.field_f.field_v.setCreatureAnimationState((byte) 108, this.field_f.field_g.field_o.field_b, -1);
           }
           if (!param0) {
             field_n = (Random) null;
@@ -124,8 +124,8 @@ final class laa extends pv {
         if (param0 != 39) {
           field_n = (Random) null;
         }
-        this.field_f.field_n = this.field_f.c((byte) -120);
-        this.field_f.field_k = this.field_f.b(true);
+        this.field_f.field_n = this.field_f.getTileScreenX((byte) -120);
+        this.field_f.field_k = this.field_f.getTileScreenY(true);
     }
 
     final static void a(int param0, byte param1, int param2, int param3, String param4, int param5) {
@@ -162,7 +162,7 @@ final class laa extends pv {
             AnimationNode.field_i = rca.a(0, new CharSequence[]{(CharSequence) ((Object) AnimationNode.field_i), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) DualLinkNode.field_j)});
           }
           oq.field_b.closeDialog(-97);
-          bi.o(2);
+          IconButtonMenuScreen.showClientMessagePanel(2);
         }
     }
 

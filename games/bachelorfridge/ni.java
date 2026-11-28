@@ -85,11 +85,11 @@ final class ni extends pv {
         this.field_g = this.field_g + 1;
         if (!(fieldTemp$0 <= this.c(param0))) {
           this.field_f.field_p = 2048;
-          this.field_f.field_k = this.field_f.b(true);
+          this.field_f.field_k = this.field_f.getTileScreenY(true);
           return true;
         }
         if (this.field_g == 1) {
-          this.field_f.field_v.a((byte) 66, this.field_f.field_g.field_o.field_b, 0);
+          this.field_f.field_v.setCreatureAnimationState((byte) 66, this.field_f.field_g.field_o.field_b, 0);
         }
         if (this.field_g >= 40) {
         }

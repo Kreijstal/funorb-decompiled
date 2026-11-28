@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mia extends cia {
+final class mia extends BattleParticle {
     int field_s;
     int field_r;
 

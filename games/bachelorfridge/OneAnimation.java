@@ -88,7 +88,7 @@ final class OneAnimation extends EventAnimation {
                 var2 = this.field_H - 10;
               }
               this.field_F.field_o = (this.field_y << 16) * (-this.field_B + this.field_H) / this.field_H;
-              this.screen.field_s.a(this.field_F, 106);
+              this.screen.field_s.centerBoardOnCreature(this.field_F, 106);
               var3 = 85 % ((71 - param0) / 47);
               return false;
             }
@@ -115,7 +115,7 @@ final class OneAnimation extends EventAnimation {
                 var2Lifetime1 = this.field_H - 10;
               }
               this.field_F.field_o = (this.field_y << 16) * (-this.field_B + this.field_H) / this.field_H;
-              this.screen.field_s.a(this.field_F, 106);
+              this.screen.field_s.centerBoardOnCreature(this.field_F, 106);
               var3Lifetime1 = 85 % ((71 - param0) / 47);
               return false;
             }
@@ -142,7 +142,7 @@ final class OneAnimation extends EventAnimation {
               var2Lifetime2 = this.field_H - 10;
             }
             this.field_F.field_o = (this.field_y << 16) * (-this.field_B + this.field_H) / this.field_H;
-            this.screen.field_s.a(this.field_F, 106);
+            this.screen.field_s.centerBoardOnCreature(this.field_F, 106);
             var3Lifetime2 = 85 % ((71 - param0) / 47);
             return false;
           }
@@ -179,7 +179,7 @@ final class OneAnimation extends EventAnimation {
           if (var3 instanceof MoveCreatureEffect) {
             var5 = (MoveCreatureEffect) (var3);
             var6 = var5.target.resolveCreatureView(-27449, this.screen);
-            this.screen.a(var5.field_i, var6, (byte) 48, var5.field_l);
+            this.screen.moveCreatureToTile(var5.field_i, var6, (byte) 48, var5.field_l);
           } else {
             if (!(var3 instanceof DamageEffect)) {
               var3.apply(var8, this.screen.field_h, param0 ^ 10);

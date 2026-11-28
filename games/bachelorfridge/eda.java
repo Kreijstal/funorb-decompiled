@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class eda extends TileEffect {
-    private lna field_h;
+    private CreatureSpriteRenderer field_h;
     private int field_f;
     static boolean field_j;
     static MusicTrack field_i;
@@ -36,7 +36,7 @@ final class eda extends TileEffect {
         }
     }
 
-    eda(BattleScreen param0, int param1, int param2, lna param3, IndexedSprite param4) {
+    eda(BattleScreen param0, int param1, int param2, CreatureSpriteRenderer param3, IndexedSprite param4) {
         super(param0, param1, param2);
         try {
           this.field_g = param4;
@@ -47,7 +47,7 @@ final class eda extends TileEffect {
     }
 
     final void a(int param0, int param1, int param2) {
-        this.field_h.e(66);
+        this.field_h.composeAndGetAnimatedSprite(66);
         Sprite var4 = ArrayWidgetContainer.a(this.field_g, 8533, bd.field_i, (bd.field_i.field_p >> 1) - (this.field_f + 60), param1);
         var4.drawScaled(param2 + 16, -64 + (param0 - (40 - (this.field_f >> 1))), var4.field_q >> 1, var4.field_p >> 1);
         this.field_g.draw(param2, param0);

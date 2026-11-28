@@ -89,7 +89,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          var5_int = this.containsPointer(gd.field_m, mk.field_p, 0, param0, param1) ? 1 : 0;
+          var5_int = this.containsPointer(gd.field_m, CreatureProfileDialog.field_p, 0, param0, param1) ? 1 : 0;
           if ((this.mouseOver ? 1 : 0) != var5_int) {
             stackIn_4_1 = (var5_int != 0);
             this.mouseOver = stackIn_4_1;
@@ -159,12 +159,12 @@ class UiWidget extends IntrusiveNode {
         }
         if (0 != vc.field_a &&
           var5 != 0) {
-          this.handleWheel(gd.field_m, 13, mk.field_p, vc.field_a, param2, this, param1);
+          this.handleWheel(gd.field_m, 13, CreatureProfileDialog.field_p, vc.field_a, param2, this, param1);
         }
         if (0 == lf.field_c) {
           if (LevitateEvent.field_t == 0 &&
             FullHealAnimation.field_y != 0) {
-            this.pointerReleased(param1, mk.field_p, (byte) -101, this, gd.field_m, param2);
+            this.pointerReleased(param1, CreatureProfileDialog.field_p, (byte) -101, this, gd.field_m, param2);
             var8 = cea.field_b;
             if (var8 != null) {
               if (var8.listener instanceof WidgetDropListener) {
@@ -179,7 +179,7 @@ class UiWidget extends IntrusiveNode {
             if (var7 == 0) {
               if (LevitateEvent.field_t == 0 &&
                 FullHealAnimation.field_y != 0) {
-                this.pointerReleased(param1, mk.field_p, (byte) -101, this, gd.field_m, param2);
+                this.pointerReleased(param1, CreatureProfileDialog.field_p, (byte) -101, this, gd.field_m, param2);
                 var9 = cea.field_b;
                 if (var9 != null) {
                   if (var9.listener instanceof WidgetDropListener) {
@@ -206,7 +206,7 @@ class UiWidget extends IntrusiveNode {
             this.blur(param3 - 6350);
             if (LevitateEvent.field_t == 0 &&
               FullHealAnimation.field_y != 0) {
-              this.pointerReleased(param1, mk.field_p, (byte) -101, this, gd.field_m, param2);
+              this.pointerReleased(param1, CreatureProfileDialog.field_p, (byte) -101, this, gd.field_m, param2);
               var11 = cea.field_b;
               if (var11 != null) {
                 if (var11.listener instanceof WidgetDropListener) {
@@ -224,7 +224,7 @@ class UiWidget extends IntrusiveNode {
           } else {
             if (LevitateEvent.field_t == 0 &&
               FullHealAnimation.field_y != 0) {
-              this.pointerReleased(param1, mk.field_p, (byte) -101, this, gd.field_m, param2);
+              this.pointerReleased(param1, CreatureProfileDialog.field_p, (byte) -101, this, gd.field_m, param2);
               var10 = cea.field_b;
               if (var10 != null) {
                 if (var10.listener instanceof WidgetDropListener) {

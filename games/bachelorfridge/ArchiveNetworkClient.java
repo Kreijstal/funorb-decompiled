@@ -186,11 +186,11 @@ abstract class ArchiveNetworkClient {
               }
               if (!stackIn_13_0 ||
                 !(-(var15 * var16) + var14 * var17 >= 0)) {
-                var12Lifetime1 = dl.field_i[var9];
+                var12Lifetime1 = BattleResultsMenu.field_i[var9];
                 if (-2147483648 != var12Lifetime1) {
-                  var13Lifetime1 = dl.field_i[var10];
+                  var13Lifetime1 = BattleResultsMenu.field_i[var10];
                   if (var13Lifetime1 != -2147483648) {
-                    var14 = dl.field_i[var11];
+                    var14 = BattleResultsMenu.field_i[var11];
                     if (var14 != -2147483648) {
                       var15 = var12Lifetime1 - (-var13Lifetime1 + (-var14 + var6));
                       stackIn_29_0 = -1 + wa.field_m.length;

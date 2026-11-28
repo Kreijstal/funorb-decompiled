@@ -93,8 +93,8 @@ final class lfa extends k {
             }
             if (ri.field_a == 73) {
               ((BattleScreen) (var1)).field_h.read(-2, ig.field_m);
-              ((BattleScreen) (var1)).l(-67);
-              ((BattleScreen) (var1)).d((byte) 77);
+              ((BattleScreen) (var1)).initializeBoardAndRosterActors(-67);
+              ((BattleScreen) (var1)).prepareBattleOrders((byte) 77);
               return true;
             }
             if (ri.field_a == 74) {
@@ -105,7 +105,7 @@ final class lfa extends k {
               ((BattleScreen) (var1)).field_m = false;
               ((BattleScreen) (var1)).collectPendingBattleEvents((byte) -117);
               ((BattleScreen) (var1)).field_cb = false;
-              ((BattleScreen) (var1)).field_e.a((byte) 75);
+              ((BattleScreen) (var1)).field_e.resetBattleCompletionReport((byte) 75);
               return true;
             }
             if (ri.field_a == 60) {
@@ -126,10 +126,10 @@ final class lfa extends k {
                 ((BattleScreen) (var1)).field_h.field_Q = var5;
                 ((BattleScreen) (var1)).field_h.field_M = var4_int;
                 if (((BattleScreen) (var1)).field_h.field_o == 2) {
-                  ((BattleScreen) (var1)).c(640, var4_int, var5);
+                  ((BattleScreen) (var1)).showControlVictoryWarning(640, var4_int, var5);
                 }
                 if (var7 != 0) {
-                  ((BattleScreen) (var1)).l(-68);
+                  ((BattleScreen) (var1)).initializeBoardAndRosterActors(-68);
                 }
                 ((BattleScreen) (var1)).field_M = 0;
                 ((BattleScreen) (var1)).field_p = -500 + var6;
@@ -138,7 +138,7 @@ final class lfa extends k {
                 ((BattleScreen) (var1)).field_Y = new CreatureOrder[7];
                 ((BattleScreen) (var1)).field_u = var6;
                 if (!((BattleScreen) (var1)).field_h.field_N) {
-                  ((BattleScreen) (var1)).f((byte) 50);
+                  ((BattleScreen) (var1)).resetBattleAnimationClock((byte) 50);
                 }
                 ((BattleScreen) (var1)).clearCreatureSelection(10);
               }
@@ -151,7 +151,7 @@ final class lfa extends k {
               var2Lifetime2 = ig.field_m.readUnsignedShort((byte) 121);
               ((BattleScreen) (var1)).field_u = var2Lifetime2;
               ((BattleScreen) (var1)).field_p = var2Lifetime2 - 500;
-              ((BattleScreen) (var1)).c(false);
+              ((BattleScreen) (var1)).beginOrderEntryPhase(false);
               return true;
             }
             if (ri.field_a == 84) {
@@ -235,13 +235,13 @@ final class lfa extends k {
           var11.field_g = ig.field_m.readInt(51);
           if (var8.field_A != 0) {
             ala.a(26219, iq.field_m);
-            var11.l(-60);
+            var11.initializeBoardAndRosterActors(-60);
             var11.field_k = var9;
             var11.field_p = -500 + var9;
             var11.field_u = var9;
             var11.field_m = true;
           }
-          var11.n(-57);
+          var11.tallyControlTileOwners(-57);
           if (ri.field_a == 57) {
             vs.field_d = true;
             dj.field_c = var11;

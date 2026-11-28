@@ -71,7 +71,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             }
           }
         } else {
-          LevitateSpecial.field_p[kaa.field_m].a(param3, 32);
+          LevitateSpecial.field_p[kaa.field_m].onMenuEnter(param3, 32);
           if (kaa.field_m == 11) {
             fba.a(param3, (byte) -77);
           }

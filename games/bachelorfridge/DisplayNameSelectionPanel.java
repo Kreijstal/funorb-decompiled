@@ -47,7 +47,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         var2.setBounds(20, 50, (byte) 59, 270, var3);
         var3 += 50;
         this.addChild(var2, -123);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(var3, this.field_G, DreamsAnimation.field_v, 170, saa.field_u, false));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(var3, this.field_G, DreamsAnimation.field_v, 170, FridgeInterface.field_u, false));
         this.field_F.setBounds(-var5 + 496 >> 1, 40, (byte) 59, var5, var3);
         this.field_C.setBounds(var4 + 3, 40, (byte) 59, 60, var3 + 15);
         this.field_C.listener = (WidgetListener) (this);

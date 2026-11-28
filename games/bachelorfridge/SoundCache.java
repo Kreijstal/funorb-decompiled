@@ -8,7 +8,7 @@ final class SoundCache {
     static IntrusiveNodeHashTable field_h;
     private ResourceArchive field_g;
     private IntrusiveNodeHashTable field_f;
-    static lna field_d;
+    static CreatureSpriteRenderer field_d;
     private IntrusiveNodeHashTable field_c;
 
     final PcmSample getSoundEffectByName(String param0, String param1, int param2) {
@@ -361,7 +361,7 @@ final class SoundCache {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 <= 47) {
-            field_d = (lna) null;
+            field_d = (CreatureSpriteRenderer) null;
           }
           stackIn_3_0 = this.loadMusicSampleByName((int[]) null, -122, param1, param0);
           return stackIn_3_0;

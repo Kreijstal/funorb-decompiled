@@ -13,8 +13,8 @@ final class qd extends pv {
 
     private final void c(int param0) {
         if (param0 < -116) {
-          this.field_f.field_n = this.field_f.c((byte) -125);
-          this.field_f.field_k = this.field_f.b(true);
+          this.field_f.field_n = this.field_f.getTileScreenX((byte) -125);
+          this.field_f.field_k = this.field_f.getTileScreenY(true);
           return;
         }
     }
@@ -42,7 +42,7 @@ final class qd extends pv {
         }
         if (1 == this.field_g) {
           this.field_f.field_l = this.field_f.field_l + (int)((double)this.field_m / 39.0);
-          this.field_f.field_v.a((byte) 55, this.field_f.field_g.field_o.field_b, 2);
+          this.field_f.field_v.setCreatureAnimationState((byte) 55, this.field_f.field_g.field_o.field_b, 2);
         }
         if (this.field_g >= 18) {
           if (this.field_g > (this.c(!param0 ? true : false) - 25)) {

@@ -7,7 +7,7 @@ abstract class DateInputWidget extends WidgetContainer implements FieldValidator
     static String[] field_E;
     static String field_H;
     static boolean field_I;
-    static aj[] field_C;
+    static IntPoint[] field_C;
     static IndexedSprite[] field_G;
 
     abstract int getDay(byte param0);

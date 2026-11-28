@@ -26,7 +26,7 @@ final class BagpipeSpecial extends SpecialOrder {
           }
           var4_int = param0.getGroupId(param2, false);
           var5 = param0.getFileId((byte) 6, var4_int, param3);
-          stackIn_3_0 = aj.a(var5, var4_int, 0, param0);
+          stackIn_3_0 = IntPoint.loadIndexedSprite(var5, var4_int, 0, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

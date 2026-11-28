@@ -220,7 +220,7 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     final int appendCrc32(int param0, int param1) {
-        int var3 = mk.computeCrc32(this.payload, param0, -123, this.position);
+        int var3 = CreatureProfileDialog.computeCrc32(this.payload, param0, -123, this.position);
         if (param1 != 19) {
           this.readByte(false);
         }
@@ -526,7 +526,7 @@ class PacketBuffer extends IntrusiveNode {
 
     final boolean verifyCrc(int param0) {
         this.position = this.position - param0;
-        int var2 = mk.computeCrc32(this.payload, 0, -111, this.position);
+        int var2 = CreatureProfileDialog.computeCrc32(this.payload, 0, -111, this.position);
         int var3 = this.readInt(49);
         if (var2 != var3) {
           return false;

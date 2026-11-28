@@ -69,8 +69,8 @@ final class sr {
           stackIn_6_1 = !(param0);
           dna.c(stackIn_5_0, stackIn_6_1);
           if (null != EffectBatch.field_n) {
-            ik.field_i.field_p = 0;
-            var15 = ik.field_i;
+            PlayerContextMenu.field_i.field_p = 0;
+            var15 = PlayerContextMenu.field_i;
             var17 = var15;
             var17.field_sb = 0;
             PlaceCreatureEffect.field_j.field_p = 0;
@@ -266,7 +266,7 @@ final class sr {
         }
         dc.field_m = da.field_a[param0];
         OneAnimation.field_G = sb.field_m[param0];
-        rj.field_q = dl.field_k[param0];
+        rj.field_q = BattleResultsMenu.field_k[param0];
     }
 
     final static void a(int param0) {

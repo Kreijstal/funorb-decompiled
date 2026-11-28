@@ -18,7 +18,7 @@ final class ScavengerAnimation extends EventAnimation {
             return false;
           }
           var2.playAnimation(-1, 20);
-          PizzaArenaTheme.e(49, var2.field_s.field_o.field_e);
+          PizzaArenaTheme.playAngryCreatureVoice(49, var2.field_s.field_o.field_e);
           return false;
         }
         this.d(107);

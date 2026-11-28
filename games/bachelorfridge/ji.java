@@ -23,7 +23,7 @@ final class ji extends IntrusiveNode {
           }
           if (ld.field_n == -1 &&
             hda.field_o == -1) {
-            ld.field_n = mk.field_p;
+            ld.field_n = CreatureProfileDialog.field_p;
             hda.field_o = gd.field_m;
           }
           boolean decompiledFrameRemainder0 = true;

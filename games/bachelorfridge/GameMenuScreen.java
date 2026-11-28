@@ -1,15 +1,15 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class jla {
+class GameMenuScreen {
     static rca field_a;
     int field_b;
-    private jd field_e;
+    private MenuSelectionState field_e;
     static IndexedSprite field_d;
     static String field_c;
     static String field_f;
 
-    private final void b(byte param0) {
+    private final void drawFlyAndMaggotHelpAnimation(byte param0) {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
@@ -55,13 +55,13 @@ class jla {
               (var11 != 0)) {
               AttackUpAllAnimation.field_y = SleepAnimation.field_y;
               vla.field_r = MatchingFieldValidator.field_k;
-              vu.field_k = ik.field_h;
+              vu.field_k = PlayerContextMenu.field_h;
               SuperSpeedAllAnimation.field_z = IncomingAnimation.field_v;
             }
           } else {
             AttackUpAllAnimation.field_y = SleepAnimation.field_y;
             vla.field_r = MatchingFieldValidator.field_k;
-            vu.field_k = ik.field_h;
+            vu.field_k = PlayerContextMenu.field_h;
             SuperSpeedAllAnimation.field_z = IncomingAnimation.field_v;
           }
         }
@@ -149,14 +149,14 @@ class jla {
 
     }
 
-    final boolean d(int param0, int param1) {
+    final boolean canUseMenuButton(int param0, int param1) {
         if (param1 != 26891) {
-          jla.b(false, -112);
+          GameMenuScreen.updateFoodShopControls(false, -112);
         }
-        return this.c(param0, 19950);
+        return this.isMenuButtonEnabled(param0, 19950);
     }
 
-    private final void c(byte param0) {
+    private final void drawMatchRewardsHelp(byte param0) {
         int var2 = 590;
         int var3 = 0;
         LinkTextWidget.field_D.drawText(EventAnimation.field_u[0], 25, 30, FullHealAnimation.field_v, -1);
@@ -171,7 +171,7 @@ class jla {
         var3 = var3 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_u[3], 25, var3 * MidiNoteMask.field_g.field_u + 30, var2, 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
     }
 
-    int a(int param0, boolean param1) {
+    int getButtonLeft(int param0, boolean param1) {
         if (6 == this.field_b) {
           if (0 == param0) {
             return StripedProgressWidget.field_I;
@@ -186,12 +186,12 @@ class jla {
           return pga.field_a;
         }
         if (!param1) {
-          this.a(true);
+          this.handleHelpPageSelectionKeys(true);
         }
         return BufferedSocket.field_c[this.field_b];
     }
 
-    private final static void b(boolean param0, int param1) {
+    private final static void updateFoodShopControls(boolean param0, int param1) {
         int stackIn_11_0 = 0;
         int stackIn_11_1 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -246,7 +246,7 @@ class jla {
               if (dga.field_a != 0) {
                 if (dga.field_a == 1 &&
                   ~(1 + gs.field_f.field_d.field_c.field_n) == ~StickyAnimation.field_v) {
-                  gs.field_f.e((byte) 8);
+                  gs.field_f.handleAlternateFoodCheckout((byte) 8);
                   StickyAnimation.field_v = -1;
                   if (var3 == 0) {
                     break regionExit1;
@@ -263,7 +263,7 @@ class jla {
               boolean decompiledSharedTail0 = (AccountRequestState.field_a ||
                 AttackUpAllAnimation.e(-29919));
               if (!decompiledSharedTail0) {
-                gs.field_f.a(false, iea.field_d);
+                gs.field_f.sendFoodPurchaseRequest(false, iea.field_d);
                 iea.field_d = new IntrusiveDeque();
                 mg.field_m.field_a = mg.field_m.field_a - dea.field_n;
                 gu.field_d = 0;
@@ -271,7 +271,7 @@ class jla {
                 decompiledSharedTail0 = (var3 != 0);
               }
               if (decompiledSharedTail0) {
-                gs.field_f.a(iea.field_d, 50);
+                gs.field_f.applyLocalFoodPurchase(iea.field_d, 50);
                 pka.a((byte) -107, true);
               }
               Crc32Table.a(33, (byte) 98);
@@ -334,8 +334,8 @@ class jla {
             BananarangAnimation.field_Q = 5;
             lf.a(76);
           }
-          mk.field_h.a(param1 ^ 8260, true);
-          if (1 == mk.field_h.field_R) {
+          CreatureProfileDialog.field_h.a(param1 ^ 8260, true);
+          if (1 == CreatureProfileDialog.field_h.field_R) {
             Crc32Table.a(31, (byte) -62);
             RasterBuffer.a(31, 7758);
             BananarangAnimation.field_Q = 6;
@@ -364,15 +364,15 @@ class jla {
         }
     }
 
-    private final void h(int param0) {
+    private final void drawWaitingForSavegame(int param0) {
         SoftwareRasterizer.fillVerticalGradient(0, 0, 640, 480, 65280, 4227136);
         LinkTextWidget.field_D.drawCentred(AlphaWidgetContainer.field_E, 320, 240, 16777215, -1);
         if (param0 >= -120) {
-          this.field_e = (jd) null;
+          this.field_e = (MenuSelectionState) null;
         }
     }
 
-    void i(int param0) {
+    void drawMenuBackground(int param0) {
         int var2;
         ada.field_p.drawOpaque(0, 0);
         DirectByteStorage.field_j.drawOpaque(137, 0);
@@ -390,11 +390,11 @@ class jla {
         }
         vj.field_p.draw(154, 17);
         if (param0 != -12988) {
-          this.j(-44);
+          this.onMenuExit(-44);
         }
     }
 
-    private final void g(int param0) {
+    private final void drawSaveProgressPrompt(int param0) {
         if (param0 != 10) {
           field_f = (String) null;
         }
@@ -404,7 +404,7 @@ class jla {
         LinkTextWidget.field_D.drawParagraph(var3, 80, 200, 480, 300, 3518976, -1, 1, 0, 30);
     }
 
-    private final void f(int param0) {
+    private final void drawCreatureStatsHelp(int param0) {
         int var2;
         int var3;
         int var4;
@@ -449,13 +449,13 @@ class jla {
         MidiNoteMask.field_g.drawParagraph(EventAnimation.field_s[7], 25 - (-wl.field_yb[0][0].field_q - 10), -(MidiNoteMask.field_g.field_u * 5 / 4) + wl.field_yb[0][0].field_p / 2 + (var3 * MidiNoteMask.field_g.field_u + 40), -10 + (var2 - wl.field_yb[0][0].field_q), 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
     }
 
-    private final void a(int param0) {
+    private final void drawMenuTransitionHeader(int param0) {
         int var2;
         int var3;
         int var4;
         var4 = BachelorFridge.field_y;
         if (param0 != 25428) {
-          this.c(-43, -128);
+          this.isMenuButtonEnabled(-43, -128);
         }
         if (this.field_b == 15 ||
           this.field_b == 1 ||
@@ -500,7 +500,7 @@ class jla {
         }
     }
 
-    private final void a(byte param0, int param1, boolean param2) {
+    private final void dispatchMenuButtonAction(byte param0, int param1, boolean param2) {
         int stackIn_95_0 = 0;
         int var4;
         int var5;
@@ -519,11 +519,11 @@ class jla {
           if (this.field_e.field_b) {
             RasterBuffer.a(17, 7758);
           }
-          if (this.field_e.e(0)) {
+          if (this.field_e.isSelectionActivated(0)) {
             RasterBuffer.a(18, param0 ^ -7788);
           }
         }
-        if (!this.d(param1, 26891)) {
+        if (!this.canUseMenuButton(param1, 26891)) {
           return;
         }
         if (MatchingFieldValidator.field_j) {
@@ -562,7 +562,7 @@ class jla {
             var6 = var4;
             if (0 == var6 &&
               var9 == 0) {
-              if (!(!this.field_e.e(0))) {
+              if (!(!this.field_e.isSelectionActivated(0))) {
                 if (mg.field_m != null &&
                   !mg.field_m.a((byte) 118)) {
                   if (!AttackUpAllAnimation.e(param0 ^ 29947)) {
@@ -612,27 +612,27 @@ class jla {
                 (decompiledFrameRemainder22 = (var6 != 19)) &&
                 (decompiledFrameRemainder23 = (27 != var6))) {
                 if (28 == var6) {
-                  if (this.field_e.e(0)) {
+                  if (this.field_e.isSelectionActivated(0)) {
                     break regionExit2;
                   }
                   break regionExit1;
                 }
                 if (var6 == 29 &&
                   var9 == 0) {
-                  if (!this.field_e.e(0)) {
+                  if (!this.field_e.isSelectionActivated(0)) {
                     break regionExit2;
                   }
                   break regionExit1;
                 }
                 if (var6 == 30 &&
                   var9 == 0) {
-                  if (this.field_e.e(0)) {
+                  if (this.field_e.isSelectionActivated(0)) {
                     break regionExit2;
                   }
                   break regionExit1;
                 }
                 if (var6 == 31) {
-                  if (this.field_e.e(0)) {
+                  if (this.field_e.isSelectionActivated(0)) {
                     break regionExit2;
                   }
                   break regionExit1;
@@ -640,10 +640,10 @@ class jla {
                 if (32 != var6) {
                   break regionExit1;
                 }
-                if (!this.field_e.e(0)) {
+                if (!this.field_e.isSelectionActivated(0)) {
                   break regionExit1;
                 }
-                if (!this.field_e.e(0)) {
+                if (!this.field_e.isSelectionActivated(0)) {
                   break regionExit1;
                 }
                 lg.a(true, 14, param2);
@@ -674,7 +674,7 @@ class jla {
               (decompiledFrameRemainder2) &&
               (decompiledFrameRemainder1) &&
               (decompiledFrameRemainder0)) {
-              if (!(!this.field_e.e(0))) {
+              if (!(!this.field_e.isSelectionActivated(0))) {
                 lg.a(true, 15, param2);
               }
               break regionExit2;
@@ -702,7 +702,7 @@ class jla {
               (decompiledFrameRemainder3) &&
               (decompiledFrameRemainder2) &&
               (decompiledFrameRemainder1)) {
-              if (!this.field_e.e(0)) {
+              if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit1;
               }
               if (null == mg.field_m) {
@@ -749,7 +749,7 @@ class jla {
               (decompiledFrameRemainder4) &&
               (decompiledFrameRemainder3) &&
               (decompiledFrameRemainder2)) {
-              if (!this.field_e.e(0)) {
+              if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit2;
               }
               if (dj.field_c == null &&
@@ -785,7 +785,7 @@ class jla {
               (decompiledFrameRemainder5) &&
               (decompiledFrameRemainder4) &&
               (decompiledFrameRemainder3)) {
-              if (!this.field_e.e(0)) {
+              if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit2;
               }
               lg.a(true, 0, param2);
@@ -813,7 +813,7 @@ class jla {
               (decompiledFrameRemainder6) &&
               (decompiledFrameRemainder5) &&
               (decompiledFrameRemainder4)) {
-              if (!this.field_e.e(0)) {
+              if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit2;
               }
               lg.a(true, 11, param2);
@@ -841,7 +841,7 @@ class jla {
               (decompiledFrameRemainder7) &&
               (decompiledFrameRemainder6) &&
               (decompiledFrameRemainder5)) {
-              if (!this.field_e.e(0)) {
+              if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit1;
               }
               lg.a(true, 7, param2);
@@ -867,7 +867,7 @@ class jla {
               (decompiledFrameRemainder8) &&
               (decompiledFrameRemainder7) &&
               (decompiledFrameRemainder6)) {
-              if (!this.field_e.e(param0 ^ -38)) {
+              if (!this.field_e.isSelectionActivated(param0 ^ -38)) {
                 break regionExit2;
               }
               ie.field_a = 0;
@@ -893,7 +893,7 @@ class jla {
               (decompiledFrameRemainder9) &&
               (decompiledFrameRemainder8) &&
               (decompiledFrameRemainder7)) {
-              if (!this.field_e.e(0)) {
+              if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit2;
               }
               lg.a(true, ut.field_o, param2);
@@ -917,7 +917,7 @@ class jla {
               (decompiledFrameRemainder10) &&
               (decompiledFrameRemainder9) &&
               (decompiledFrameRemainder8)) {
-              if (!this.field_e.e(param0 ^ -38)) {
+              if (!this.field_e.isSelectionActivated(param0 ^ -38)) {
                 break regionExit2;
               }
               lg.a(true, 5, param2);
@@ -941,19 +941,19 @@ class jla {
               (decompiledFrameRemainder10) &&
               (decompiledFrameRemainder9)) {
               var5 = 0;
-              if (this.field_e.d(param0 - 9869) &&
+              if (this.field_e.isHomeKey(param0 - 9869) &&
                 b.field_u > 0) {
                 var5 = 1;
                 di.a(true, 0);
               }
-              if (this.field_e.a(param0 ^ 37) &&
+              if (this.field_e.isEndKey(param0 ^ 37) &&
                 b.field_u < 256) {
                 di.a(true, 256);
                 var5 = 1;
               }
-              if (this.field_e.b(0)) {
-                var6Lifetime2 = this.a(param1, true) + this.b(param1, 40) - (-mv.field_n + 89) >> 1;
-                var7 = mk.field_p - var6Lifetime2;
+              if (this.field_e.isPointerPressed(0)) {
+                var6Lifetime2 = this.getButtonLeft(param1, true) + this.getButtonRight(param1, 40) - (-mv.field_n + 89) >> 1;
+                var7 = CreatureProfileDialog.field_p - var6Lifetime2;
                 var8 = 256 * var7 / 89;
                 if (0 >= var8) {
                   di.a(true, 0);
@@ -977,12 +977,12 @@ class jla {
                 }
                 var5 = 1;
               }
-              if (this.field_e.c(-27) &&
+              if (this.field_e.isLeftKey(-27) &&
                 b.field_u > 0) {
                 var5 = 1;
                 gb.a(-9372);
               }
-              if (this.field_e.b((byte) -73) &&
+              if (this.field_e.isRightKey((byte) -73) &&
                 256 > b.field_u) {
                 var5 = 1;
                 CreatureEvent.c((byte) 62);
@@ -990,7 +990,7 @@ class jla {
               if (var5 == 0) {
                 break regionExit2;
               }
-              if (this.field_e.b(param0 ^ -38) &&
+              if (this.field_e.isPointerPressed(param0 ^ -38) &&
                 LevitateEvent.field_q >= ResourceArchive.field_b) {
                 break regionExit2;
               }
@@ -1014,15 +1014,15 @@ class jla {
               (decompiledFrameRemainder12) &&
               (decompiledFrameRemainder11) &&
               (decompiledFrameRemainder10)) {
-              if (this.field_e.d(-9907)) {
+              if (this.field_e.isHomeKey(-9907)) {
                 gka.a(-119, 0);
               }
-              if (this.field_e.a(param0 + 37)) {
+              if (this.field_e.isEndKey(param0 + 37)) {
                 gka.a(-52, 230);
               }
-              if (this.field_e.b(param0 ^ -38)) {
-                var6Lifetime1 = -89 + (this.a(param1, true) + this.b(param1, 40)) + mv.field_n >> 1;
-                var7Lifetime1 = -var6Lifetime1 + mk.field_p;
+              if (this.field_e.isPointerPressed(param0 ^ -38)) {
+                var6Lifetime1 = -89 + (this.getButtonLeft(param1, true) + this.getButtonRight(param1, 40)) + mv.field_n >> 1;
+                var7Lifetime1 = -var6Lifetime1 + CreatureProfileDialog.field_p;
                 var8Lifetime1 = var7Lifetime1 * 230 / 89;
                 if (var8Lifetime1 > 0) {
                   if (230 > var8Lifetime1) {
@@ -1041,10 +1041,10 @@ class jla {
                   gka.a(-97, 0);
                 }
               }
-              if (this.field_e.c(param0 ^ 88)) {
+              if (this.field_e.isLeftKey(param0 ^ 88)) {
                 sr.a((byte) -107);
               }
-              if (!this.field_e.b((byte) -73)) {
+              if (!this.field_e.isRightKey((byte) -73)) {
                 break regionExit2;
               }
               Bzip2State.b(16964);
@@ -1065,7 +1065,7 @@ class jla {
               (decompiledFrameRemainder13) &&
               (decompiledFrameRemainder12) &&
               (decompiledFrameRemainder11)) {
-              if (!this.field_e.e(0)) {
+              if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit1;
               }
               if (null == kga.field_c) {
@@ -1091,14 +1091,14 @@ class jla {
               (decompiledFrameRemainder14) &&
               (decompiledFrameRemainder13) &&
               (decompiledFrameRemainder12)) {
-              if (!this.field_e.e(0)) {
+              if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit2;
               }
               if (null != dj.field_c) {
                 ((dfa) ((Object) dj.field_c)).a(8, param2);
               }
               if (gs.field_f != null) {
-                gs.field_f.b(param2, false);
+                gs.field_f.resetFridgeView(param2, false);
               }
               vs.field_d = false;
               sia.field_h = false;
@@ -1125,10 +1125,10 @@ class jla {
               (decompiledFrameRemainder15) &&
               (decompiledFrameRemainder14) &&
               (decompiledFrameRemainder13)) {
-              if (!this.field_e.e(param0 + 38)) {
+              if (!this.field_e.isSelectionActivated(param0 + 38)) {
                 break regionExit1;
               }
-              dj.field_c.field_e.b(param0 + 97);
+              dj.field_c.field_e.sendOnlineBattleCommand(param0 + 97);
               lg.a(true, -1, param2);
               if (var9 == 0) {
                 break regionExit2;
@@ -1144,10 +1144,10 @@ class jla {
               (decompiledFrameRemainder16) &&
               (decompiledFrameRemainder15) &&
               (decompiledFrameRemainder14)) {
-              if (!this.field_e.e(0)) {
+              if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit1;
               }
-              dj.field_c.field_e.d(-111);
+              dj.field_c.field_e.markPlayerExitedBattle(-111);
               lg.a(true, -1, param2);
               if (var9 == 0) {
                 break regionExit2;
@@ -1162,13 +1162,13 @@ class jla {
               (decompiledFrameRemainder17) &&
               (decompiledFrameRemainder16) &&
               (decompiledFrameRemainder15)) {
-              if (!this.field_e.e(0)) {
+              if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit2;
               }
               if (null != UiComponent.field_fb) {
                 break regionExit2;
               }
-              dj.field_c.field_e.b((byte) 27);
+              dj.field_c.field_e.sendBattleExitCommand((byte) 27);
               lg.a(true, -1, param2);
               if (var9 == 0) {
                 break regionExit2;
@@ -1182,13 +1182,13 @@ class jla {
               (decompiledFrameRemainder18) &&
               (decompiledFrameRemainder17) &&
               (decompiledFrameRemainder16)) {
-              if (!this.field_e.e(0)) {
+              if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit2;
               }
-              if (!this.d(param1, param0 ^ -26927)) {
+              if (!this.canUseMenuButton(param1, param0 ^ -26927)) {
                 break regionExit1;
               }
-              this.c(param2, param0 - 17769);
+              this.openAccountScreenFromMenu(param2, param0 - 17769);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -1204,10 +1204,10 @@ class jla {
                 !UiComponent.field_fb.field_e.field_a) &&
                 (dj.field_c == null ||
                 !dj.field_c.field_e.field_a)) {
-                if (!this.field_e.e(0)) {
+                if (!this.field_e.isSelectionActivated(0)) {
                   break regionExit2;
                 }
-                if (!this.d(param1, 26891)) {
+                if (!this.canUseMenuButton(param1, 26891)) {
                   break regionExit2;
                 }
                 hp.field_c = -3;
@@ -1218,13 +1218,13 @@ class jla {
                   break regionExit2;
                 }
               }
-              if (!this.field_e.e(0)) {
+              if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit2;
               }
-              if (!this.d(param1, param0 ^ -26927)) {
+              if (!this.canUseMenuButton(param1, param0 ^ -26927)) {
                 break regionExit1;
               }
-              this.c(param2, -17807);
+              this.openAccountScreenFromMenu(param2, -17807);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -1235,7 +1235,7 @@ class jla {
               (decompiledFrameRemainder20) &&
               (decompiledFrameRemainder19) &&
               (decompiledFrameRemainder18)) {
-              if (!this.field_e.e(param0 ^ -38)) {
+              if (!this.field_e.isSelectionActivated(param0 ^ -38)) {
                 break regionExit1;
               }
               ClearCreatureStatusEffect.field_i = 0;
@@ -1248,7 +1248,7 @@ class jla {
               (decompiledFrameRemainder21) &&
               (decompiledFrameRemainder20) &&
               (decompiledFrameRemainder19)) {
-              if (!this.field_e.e(0)) {
+              if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit2;
               }
               ClearCreatureStatusEffect.field_i = 1;
@@ -1260,7 +1260,7 @@ class jla {
               (decompiledFrameRemainder22) &&
               (decompiledFrameRemainder21) &&
               (decompiledFrameRemainder20)) {
-              if (!this.field_e.e(0)) {
+              if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit1;
               }
               if (9 == this.field_b) {
@@ -1282,10 +1282,10 @@ class jla {
             if ((decompiledFrameRemainder23) &&
               (decompiledFrameRemainder22) &&
               (decompiledFrameRemainder21)) {
-              if (!this.field_e.e(0)) {
+              if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit2;
               }
-              if (!this.d(param1, 26891)) {
+              if (!this.canUseMenuButton(param1, 26891)) {
                 break regionExit1;
               }
               ie.field_a = ie.field_a - 1;
@@ -1295,10 +1295,10 @@ class jla {
             }
             if ((decompiledFrameRemainder23) &&
               (decompiledFrameRemainder22)) {
-              if (!this.field_e.e(param0 ^ -38)) {
+              if (!this.field_e.isSelectionActivated(param0 ^ -38)) {
                 break regionExit2;
               }
-              if (!this.d(param1, param0 + 26929)) {
+              if (!this.canUseMenuButton(param1, param0 + 26929)) {
                 break regionExit1;
               }
               ie.field_a = ie.field_a + 1;
@@ -1307,7 +1307,7 @@ class jla {
               }
             }
             if (decompiledFrameRemainder23) {
-              if (!this.field_e.e(param0 + 38)) {
+              if (!this.field_e.isSelectionActivated(param0 + 38)) {
                 break regionExit1;
               }
               ArmPetAttackEffect.a(nia.d(-31768), 124);
@@ -1315,13 +1315,13 @@ class jla {
                 break regionExit2;
               }
             }
-            if (!this.field_e.e(param0 + 38)) {
+            if (!this.field_e.isSelectionActivated(param0 + 38)) {
             }
           }
         }
     }
 
-    private final void c(boolean param0, int param1) {
+    private final void openAccountScreenFromMenu(boolean param0, int param1) {
         if (vs.field_d) {
           lg.a(true, -5, param0);
         }
@@ -1333,7 +1333,7 @@ class jla {
         }
     }
 
-    final void c(boolean param0) {
+    final void drawEnabledMenuButtons(boolean param0) {
         int var2;
         int var3;
         boolean stackIn_10_1 = false;
@@ -1344,9 +1344,9 @@ class jla {
         var2 = 0;
         while (this.field_e.field_e > var2) {
           if (var3 == 0) {
-            if (this.c(var2, 19950)) {
+            if (this.isMenuButtonEnabled(var2, 19950)) {
               stackIn_10_1 = (~this.field_e.field_g == ~var2);
-              this.b(stackIn_10_1, var2, 0);
+              this.drawMenuButton(stackIn_10_1, var2, 0);
             }
             var2++;
             continue;
@@ -1355,7 +1355,7 @@ class jla {
         }
     }
 
-    final String d(boolean param0, int param1) {
+    final String getMenuButtonLabel(boolean param0, int param1) {
         String var3;
         int var4;
         var4 = BachelorFridge.field_y;
@@ -1402,7 +1402,7 @@ class jla {
         return var3;
     }
 
-    private final void a(byte param0) {
+    private final void drawCreatureSkillsHelp(byte param0) {
         Sprite dupTemp$1 = null;
         int var2;
         int var3;
@@ -1419,10 +1419,10 @@ class jla {
             wq.field_k = dupTemp$1;
             eea.field_a = dupTemp$1;
           }
-          BoardChange.field_i = new lna(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
-          BoardChange.field_i.a(false, 1, 1, true, 0);
-          SoundCache.field_d = new lna(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
-          SoundCache.field_d.a(false, 1, 1, true, 0);
+          BoardChange.field_i = new CreatureSpriteRenderer(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
+          BoardChange.field_i.setAnimationSequence(false, 1, 1, true, 0);
+          SoundCache.field_d = new CreatureSpriteRenderer(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
+          SoundCache.field_d.setAnimationSequence(false, 1, 1, true, 0);
         }
         var2 = 590;
         LinkTextWidget.field_D.drawText(EventAnimation.field_k[0], 25, 30, FullHealAnimation.field_v, -1);
@@ -1431,11 +1431,11 @@ class jla {
         var3 = var3 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_k[1], 25, 30 + var3 * MidiNoteMask.field_g.field_u, var2, 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
         var4 = 35 + MidiNoteMask.field_g.field_u * var3 + eea.field_a.field_p / 4;
         bh.field_r.draw(25, var4 - bh.field_r.field_p / 2);
-        BoardChange.field_i.c(11);
-        SoundCache.field_d.c(11);
-        BoardChange.field_i.a(false, false, 2048, 2048, 0, -121, 256, bh.field_r.field_q + 45, -(3 * bd.field_i.field_p / 8) + var4);
+        BoardChange.field_i.advanceAnimation(11);
+        SoundCache.field_d.advanceAnimation(11);
+        BoardChange.field_i.drawCreature(false, false, 2048, 2048, 0, -121, 256, bh.field_r.field_q + 45, -(3 * bd.field_i.field_p / 8) + var4);
         eea.field_a.drawScaled(615 - eea.field_a.field_q / 2, -(eea.field_a.field_p / 4) + var4, eea.field_a.field_q / 2, eea.field_a.field_p / 2);
-        SoundCache.field_d.a(false, false, 2048, 2048, 0, -46, 256, 615 - eea.field_a.field_q * 15 / 32, var4 - bd.field_i.field_p * 29 / 64);
+        SoundCache.field_d.drawCreature(false, false, 2048, 2048, 0, -46, 256, 615 - eea.field_a.field_q * 15 / 32, var4 - bd.field_i.field_p * 29 / 64);
         SoftwareRasterizer.fillRectangle(45 + bh.field_r.field_q, var4 - 5, 20, 4, 3518976);
         SoftwareRasterizer.fillRectangle(53 + bh.field_r.field_q, var4 - 13, 4, 20, 3518976);
         SoftwareRasterizer.fillRectangle(163 + bh.field_r.field_q, -8 + var4, 20, 4, 3518976);
@@ -1447,7 +1447,7 @@ class jla {
         var3 = var3 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_k[3], 25, 40 + MidiNoteMask.field_g.field_u * var3, var2, 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
     }
 
-    private final void k(int param0) {
+    private final void moveKeyboardSelection(int param0) {
         int var2;
         int var3;
         int var4;
@@ -1455,47 +1455,47 @@ class jla {
         int stackIn_8_0 = 0;
         var4 = BachelorFridge.field_y;
         if (param0 != 89) {
-          this.n(57);
+          this.drawSelectedHelpPage(57);
         }
-        stackIn_5_0 = (!this.d(0, 26891)) ? 1 : 0;
+        stackIn_5_0 = (!this.canUseMenuButton(0, 26891)) ? 1 : 0;
         var2 = stackIn_5_0;
-        stackIn_8_0 = (this.d(2, 26891)) ? 2 : 1;
+        stackIn_8_0 = (this.canUseMenuButton(2, 26891)) ? 2 : 1;
         boolean decompiledFrameRemainder0 = true;
         var3 = stackIn_8_0;
-        if (!this.field_e.b(0)) {
+        if (!this.field_e.isPointerPressed(0)) {
           if (gf.field_k == 96) {
             if (this.field_e.field_g <= var2) {
-              this.field_e.b(114, var3);
+              this.field_e.setKeyboardSelection(114, var3);
               if (var4 != 0) {
-                this.field_e.b(param0 ^ 56, -1 + this.field_e.field_g);
+                this.field_e.setKeyboardSelection(param0 ^ 56, -1 + this.field_e.field_g);
               }
             } else {
-              this.field_e.b(param0 ^ 56, -1 + this.field_e.field_g);
+              this.field_e.setKeyboardSelection(param0 ^ 56, -1 + this.field_e.field_g);
             }
           }
           if (97 != gf.field_k) {
-            this.field_e.a(true);
+            this.field_e.resetSelectionEvents(true);
             decompiledFrameRemainder0 = false;
           }
           else {
             if (!(this.field_e.field_g >= 0) ||
               !(this.field_e.field_g < var3)) {
-              this.field_e.b(param0 ^ 2, var2);
+              this.field_e.setKeyboardSelection(param0 ^ 2, var2);
               if (var4 != 0) {
-                this.field_e.b(118, this.field_e.field_g + 1);
+                this.field_e.setKeyboardSelection(118, this.field_e.field_g + 1);
               }
             } else {
-              this.field_e.b(118, this.field_e.field_g + 1);
+              this.field_e.setKeyboardSelection(118, this.field_e.field_g + 1);
             }
           }
         }
         if (decompiledFrameRemainder0) {
-          this.field_e.a(true);
+          this.field_e.resetSelectionEvents(true);
         }
 
     }
 
-    int a(int param0, byte param1) {
+    int getButtonTop(int param0, byte param1) {
         int var3;
         int var4;
         int stackIn_14_0 = 0;
@@ -1514,7 +1514,7 @@ class jla {
           return BufferedSocket.field_h[this.field_b] + BufferedSocket.field_o[this.field_b] * param0;
         }
         var3 = BufferedSocket.field_h[this.field_b] + param0 * BufferedSocket.field_o[this.field_b];
-        stackIn_14_0 = (MoveInfoPanel.a((byte) -24)) ? 4 : 5;
+        stackIn_14_0 = (MoveInfoPanel.usesLimitedContent((byte) -24)) ? 4 : 5;
         var4 = stackIn_14_0;
         if (param0 >= var4) {
           var3 = BufferedSocket.field_o[this.field_b] * (-var4 + param0) + 294;
@@ -1522,7 +1522,7 @@ class jla {
         return var3;
     }
 
-    boolean c(int param0, int param1) {
+    boolean isMenuButtonEnabled(int param0, int param1) {
         if (this.field_b == 6) {
           if (0 == param0 &&
             ie.field_a == 0) {
@@ -1546,7 +1546,7 @@ class jla {
         return true;
     }
 
-    private final void m(int param0) {
+    private final void drawHelpPageBackground(int param0) {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
@@ -1577,20 +1577,20 @@ class jla {
         return;
     }
 
-    int b(int param0, int param1) {
+    int getButtonRight(int param0, int param1) {
         if (this.field_b == 6) {
           if (param0 != 0 &&
             param0 != 2) {
             if (ut.field_o != 0 &&
               kaa.field_m != 0) {
-              return this.a(param0, true) + 150;
+              return this.getButtonLeft(param0, true) + 150;
             }
-            return 60 + this.a(param0, true);
+            return 60 + this.getButtonLeft(param0, true);
           }
-          return this.a(param0, true) + sia.field_j.field_p / 2;
+          return this.getButtonLeft(param0, true) + sia.field_j.field_p / 2;
         }
         if (param1 != 40) {
-          this.field_e = (jd) null;
+          this.field_e = (MenuSelectionState) null;
         }
         return BufferedSocket.field_l[this.field_b];
     }
@@ -1605,7 +1605,7 @@ class jla {
         field_c = null;
     }
 
-    private final void n(int param0) {
+    private final void drawSelectedHelpPage(int param0) {
         int var2;
         int var3;
         regionExit1: {
@@ -1615,8 +1615,8 @@ class jla {
                 regionExit5: {
                   boolean decompiledFrameRemainder0 = true;
                   var3 = BachelorFridge.field_y;
-                  this.m(116);
-                  this.c(true);
+                  this.drawHelpPageBackground(116);
+                  this.drawEnabledMenuButtons(true);
                   var2 = ie.field_a;
                   if ((0 != var2 ||
                     var3 != 0) &&
@@ -1640,39 +1640,39 @@ class jla {
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    this.d(2);
+                    this.drawFridgeOverviewHelp(2);
                     if (var3 == 0) {
                       break regionExit1;
                     }
                   }
-                  this.f(295);
+                  this.drawCreatureStatsHelp(295);
                   if (var3 == 0) {
                     break regionExit1;
                   }
                 }
-                this.a((byte) -124);
+                this.drawCreatureSkillsHelp((byte) -124);
                 if (var3 == 0) {
                   break regionExit1;
                 }
               }
-              this.b((byte) -56);
+              this.drawFlyAndMaggotHelpAnimation((byte) -56);
               if (var3 == 0) {
                 break regionExit1;
               }
             }
-            this.b(-46);
+            this.drawArenaTerrainHelp(-46);
             if (var3 == 0) {
               break regionExit1;
             }
           }
-          this.c((byte) 110);
+          this.drawMatchRewardsHelp((byte) 110);
         }
         if (param0 != 4) {
-          this.j(-58);
+          this.onMenuExit(-58);
         }
     }
 
-    void e(int param0) {
+    void updateMenu(int param0) {
         boolean stackIn_6_0 = false;
         int var2 = 0;
         int var3 = 0;
@@ -1698,7 +1698,7 @@ class jla {
           return;
         }
         if (12 == this.field_b) {
-          jla.b(true, param0 ^ 19662);
+          GameMenuScreen.updateFoodShopControls(true, param0 ^ 19662);
         }
         if (!bka.field_h &&
           !pha.field_a &&
@@ -1749,48 +1749,48 @@ class jla {
                   continue;
                 }
               }
-              this.d(false);
+              this.handleMenuKeyboardNavigation(false);
               if (this.field_e.field_g == -1) {
                 continue;
               }
-              this.a((byte) -38, this.field_e.field_g, false);
+              this.dispatchMenuButtonAction((byte) -38, this.field_e.field_g, false);
               if (var3 == 0) {
                 continue;
               }
             } else {
-              this.field_e.a(this.a(false, nfa.field_a, jc.field_r), -128, this.a(false, mk.field_p, gd.field_m));
+              this.field_e.updatePointerSelection(this.findMenuButtonAtPoint(false, nfa.field_a, jc.field_r), -128, this.findMenuButtonAtPoint(false, CreatureProfileDialog.field_p, gd.field_m));
             }
             if (-1 == this.field_e.field_g) {
               break;
             }
-            this.a((byte) -38, this.field_e.field_g, true);
+            this.dispatchMenuButtonAction((byte) -38, this.field_e.field_g, true);
             break;
           }
         }
 
     }
 
-    private final int a(boolean param0, int param1, int param2) {
+    private final int findMenuButtonAtPoint(boolean param0, int param1, int param2) {
         int var4;
         int var5;
         int var6;
         boolean stackIn_14_0 = false;
         var6 = BachelorFridge.field_y;
         if (param0) {
-          jla.releaseStatics(false);
+          GameMenuScreen.releaseStatics(false);
         }
         var4 = 0;
         while (BufferedSocket.field_b[this.field_b].length > var4) {
-          var5 = this.a(var4, (byte) -115);
-          stackIn_14_0 = this.c(var4, 19950);
+          var5 = this.getButtonTop(var4, (byte) -115);
+          stackIn_14_0 = this.isMenuButtonEnabled(var4, 19950);
           if (var6 != 0) {
             return stackIn_14_0 ? 1 : 0;
           }
           if (stackIn_14_0 &&
-            this.a(var4, true) <= param1 &&
-            param1 < this.b(var4, 40) &&
+            this.getButtonLeft(var4, true) <= param1 &&
+            param1 < this.getButtonRight(var4, 40) &&
             var5 <= param2 &&
-            param2 < (this.a(105, var4) + var5)) {
+            param2 < (this.getButtonHeight(105, var4) + var5)) {
             return var4;
           }
           var4++;
@@ -1798,32 +1798,32 @@ class jla {
         return -1;
     }
 
-    private final void d(boolean param0) {
+    private final void handleMenuKeyboardNavigation(boolean param0) {
         int var3;
         var3 = BachelorFridge.field_y;
         if (OhNoEvent.field_s != 6) {
           if (OhNoEvent.field_s == 5 &&
             !AttackUpAllAnimation.e(-29919)) {
-            this.a(true);
+            this.handleHelpPageSelectionKeys(true);
             if (var3 != 0) {
-              this.field_e.b(true);
-              this.k(89);
+              this.field_e.handleVerticalMenuKeys(true);
+              this.moveKeyboardSelection(89);
             }
           } else {
-            this.field_e.b(true);
+            this.field_e.handleVerticalMenuKeys(true);
             if (var3 != 0) {
-              this.k(89);
+              this.moveKeyboardSelection(89);
             }
           }
         } else {
-          this.k(89);
+          this.moveKeyboardSelection(89);
         }
         if (param0) {
           this.field_b = 31;
         }
     }
 
-    void j(int param0) {
+    void onMenuExit(int param0) {
         if (this.field_b == 5) {
           ri.field_b = null;
         }
@@ -1832,17 +1832,17 @@ class jla {
         }
     }
 
-    int a(int param0, int param1) {
+    int getButtonHeight(int param0, int param1) {
         int var3 = -128 / ((param0 + 64) / 38);
         return 36;
     }
 
-    jla(int param0) {
+    GameMenuScreen(int param0) {
         this.field_b = param0;
-        this.field_e = new jd(BufferedSocket.field_b[this.field_b].length);
+        this.field_e = new MenuSelectionState(BufferedSocket.field_b[this.field_b].length);
     }
 
-    void b(boolean param0, int param1, int param2) {
+    void drawMenuButton(boolean param0, int param1, int param2) {
         int stackIn_36_0 = 0;
         int var4;
         int var5_int;
@@ -1863,8 +1863,8 @@ class jla {
         var16 = BachelorFridge.field_y;
         if (this.field_b == 6 && (param1 == 0 ||
           param1 == 2)) {
-          var4 = this.a(param1, true) + sia.field_j.field_p / 4;
-          var5_int = this.a(param1, (byte) -88) + sia.field_j.field_q / 4;
+          var4 = this.getButtonLeft(param1, true) + sia.field_j.field_p / 4;
+          var5_int = this.getButtonTop(param1, (byte) -88) + sia.field_j.field_q / 4;
           var6 = 16384;
           if (2 == param1) {
             var6 = -16384;
@@ -1879,19 +1879,19 @@ class jla {
           return;
         }
         var4Lifetime1 = BufferedSocket.field_b[this.field_b][param1];
-        var5 = this.d(false, var4Lifetime1);
+        var5 = this.getMenuButtonLabel(false, var4Lifetime1);
         var6Lifetime1 = dja.field_l.stringWidth(var5);
-        var7 = this.a(param1, true);
-        var8 = this.b(param1, 40);
-        var9 = this.a(param1, (byte) -121);
+        var7 = this.getButtonLeft(param1, true);
+        var8 = this.getButtonRight(param1, 40);
+        var9 = this.getButtonTop(param1, (byte) -121);
         if (var4Lifetime1 == 20 ||
           var4Lifetime1 == 21) {
           var6Lifetime1 = mv.field_n + 103;
         }
         boolean decompiledFrameRemainder0 = true;
         var10 = -var6Lifetime1 + (var7 + var8) >> 1;
-        var11 = this.a(-22, param1);
-        this.a(param2 ^ param2, param1);
+        var11 = this.getButtonHeight(-22, param1);
+        this.getButtonHeight(param2 ^ param2, param1);
         var12 = 0;
         var13 = 0;
         if (this.field_b != 15 &&
@@ -1961,59 +1961,59 @@ class jla {
         }
     }
 
-    private final void a(boolean param0) {
+    private final void handleHelpPageSelectionKeys(boolean param0) {
         int var3;
         var3 = BachelorFridge.field_y;
         if (gf.field_k == 96) {
           if (this.field_e.field_g <= 0) {
-            this.field_e.b(105, 1);
+            this.field_e.setKeyboardSelection(105, 1);
             if ((var3 != 0) &&
               (this.field_e.field_g != 2)) {
-              this.field_e.b(115, 0);
+              this.field_e.setKeyboardSelection(115, 0);
             }
           } else {
             if (this.field_e.field_g != 2) {
-              this.field_e.b(115, 0);
+              this.field_e.setKeyboardSelection(115, 0);
             }
           }
         }
         if (97 == gf.field_k) {
           if (this.field_e.field_g != 1) {
             if (this.field_e.field_g != 2) {
-              this.field_e.b(109, 1);
+              this.field_e.setKeyboardSelection(109, 1);
               if (var3 != 0) {
-                this.field_e.b(106, 0);
+                this.field_e.setKeyboardSelection(106, 0);
               }
             }
           } else {
-            this.field_e.b(106, 0);
+            this.field_e.setKeyboardSelection(106, 0);
           }
         }
         if (gf.field_k == 99) {
           if (this.field_e.field_g >= 0 &&
             this.field_e.field_g <= 1) {
-            this.field_e.b(89, 2);
+            this.field_e.setKeyboardSelection(89, 2);
             if (var3 != 0) {
-              this.field_e.b(108, ClearCreatureStatusEffect.field_i);
+              this.field_e.setKeyboardSelection(108, ClearCreatureStatusEffect.field_i);
             }
           } else {
-            this.field_e.b(108, ClearCreatureStatusEffect.field_i);
+            this.field_e.setKeyboardSelection(108, ClearCreatureStatusEffect.field_i);
           }
         }
         if (98 == gf.field_k) {
           if (this.field_e.field_g != 2) {
-            this.field_e.b(91, 2);
+            this.field_e.setKeyboardSelection(91, 2);
             if (var3 != 0) {
-              this.field_e.b(100, ClearCreatureStatusEffect.field_i);
+              this.field_e.setKeyboardSelection(100, ClearCreatureStatusEffect.field_i);
             }
           } else {
-            this.field_e.b(100, ClearCreatureStatusEffect.field_i);
+            this.field_e.setKeyboardSelection(100, ClearCreatureStatusEffect.field_i);
           }
         }
-        this.field_e.a(param0);
+        this.field_e.resetSelectionEvents(param0);
     }
 
-    void a(boolean param0, int param1) {
+    void onMenuEnter(boolean param0, int param1) {
         int var3 = 0;
         if (11 == this.field_b) {
           var3 = -1;
@@ -2021,14 +2021,14 @@ class jla {
         if (this.field_e.field_g != -1) {
           var3 = this.field_e.field_g;
         }
-        this.field_e.a(param0, 115, this.a(false, mk.field_p, gd.field_m), var3);
+        this.field_e.initializeMenuSelection(param0, 115, this.findMenuButtonAtPoint(false, CreatureProfileDialog.field_p, gd.field_m), var3);
         LevitateEvent.field_q = ResourceArchive.field_b;
         if (param1 != 32) {
-          this.a((byte) -76);
+          this.drawCreatureSkillsHelp((byte) -76);
         }
     }
 
-    private final void b(int param0) {
+    private final void drawArenaTerrainHelp(int param0) {
         int var2 = 590;
         LinkTextWidget.field_D.drawText(EventAnimation.field_t[0], 25, 30, FullHealAnimation.field_v, -1);
         int var3 = 0;
@@ -2045,7 +2045,7 @@ class jla {
         var3 = var3 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_t[4], 99, MidiNoteMask.field_g.field_u * var3 + 30, var2 - 64 - 10, 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
         var3 += 4;
         if (param0 > -20) {
-          this.c((byte) 26);
+          this.drawMatchRewardsHelp((byte) 26);
         }
         LinkTextWidget.field_D.drawText(EventAnimation.field_t[5], 25, 30 + MidiNoteMask.field_g.field_u * var3, FullHealAnimation.field_v, -1);
         var3++;
@@ -2079,7 +2079,7 @@ class jla {
         MidiNoteMask.field_g.drawText(EventAnimation.field_t[9], 227, (1 + var3) * MidiNoteMask.field_g.field_u + 30 + 3 * MidiNoteMask.field_g.field_u / 8, 3518976, -1);
     }
 
-    void l(int param0) {
+    void drawMenu(int param0) {
         int var2;
         int var3;
         var3 = BachelorFridge.field_y;
@@ -2095,34 +2095,34 @@ class jla {
           return;
         }
         if (this.field_b != 6) {
-          this.c(2);
+          this.releaseHelpPageGraphics(2);
         }
         if (OhNoEvent.field_s == 0 ||
           OhNoEvent.field_s == 15 ||
           kaa.field_m == 0 ||
           kaa.field_m == 15 ||
           kaa.field_m == 10) {
-          this.i(-12988);
+          this.drawMenuBackground(-12988);
         }
-        this.a(25428);
+        this.drawMenuTransitionHeader(25428);
         if (param0 != 9) {
           return;
         }
         boolean decompiledFrameRemainder1 = true;
-        this.c(true);
+        this.drawEnabledMenuButtons(true);
         if (this.field_b == 6) {
-          this.n(4);
+          this.drawSelectedHelpPage(4);
           decompiledFrameRemainder1 = (var3 != 0);
         }
         if (decompiledFrameRemainder1) {
           boolean decompiledFrameRemainder0 = true;
           if (9 == this.field_b) {
-            this.g(10);
+            this.drawSaveProgressPrompt(10);
             decompiledFrameRemainder0 = (var3 != 0);
           }
           if (decompiledFrameRemainder0) {
             if (this.field_b == 14) {
-              this.h(param0 - 137);
+              this.drawWaitingForSavegame(param0 - 137);
               if ((var3 != 0) &&
                 (this.field_b == 10)) {
                 var2 = LinkTextWidget.field_D.lineCount(LevitateEvent.field_s, 480);
@@ -2141,11 +2141,11 @@ class jla {
 
     }
 
-    private final void c(int param0) {
+    private final void releaseHelpPageGraphics(int param0) {
         wl.field_yb = (Sprite[][]) null;
         eea.field_a = null;
         if (param0 != 2) {
-          this.field_e = (jd) null;
+          this.field_e = (MenuSelectionState) null;
         }
         vla.field_r = null;
         vu.field_k = null;
@@ -2155,7 +2155,7 @@ class jla {
         AttackUpAllAnimation.field_y = null;
     }
 
-    private final void d(int param0) {
+    private final void drawFridgeOverviewHelp(int param0) {
         int var2 = 0;
         LinkTextWidget.field_D.drawText(EventAnimation.field_j[0], 25, 30, FullHealAnimation.field_v, -1);
         var2++;

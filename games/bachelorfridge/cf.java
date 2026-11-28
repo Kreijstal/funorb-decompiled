@@ -48,14 +48,14 @@ final class cf {
         if (param2) {
           BoardChange.a(false, true);
           SoftwareRasterizer.darkenRectangle(0, 0, 640, 480);
-          LevitateSpecial.field_p[param1].l(9);
+          LevitateSpecial.field_p[param1].drawMenu(9);
           if (param3 >= 13) {
             return;
           }
           cf.releaseStatics(-81);
           return;
         }
-        LevitateSpecial.field_p[param1].l(9);
+        LevitateSpecial.field_p[param1].drawMenu(9);
         if (param3 >= 13) {
           return;
         }

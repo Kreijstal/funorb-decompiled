@@ -92,7 +92,7 @@ final class ug extends pv {
         if (param0) {
           if (this.field_g == 1) {
             this.field_f.field_u = this.field_f.field_u + this.field_j / 56;
-            this.field_f.field_v.a((byte) 13, this.field_f.field_g.field_o.field_b, 1);
+            this.field_f.field_v.setCreatureAnimationState((byte) 13, this.field_f.field_g.field_o.field_b, 1);
           }
           this.field_f.field_n = this.d(-27656);
           return false;
@@ -100,7 +100,7 @@ final class ug extends pv {
         field_k = (String) null;
         if (this.field_g == 1) {
           this.field_f.field_u = this.field_f.field_u + this.field_j / 56;
-          this.field_f.field_v.a((byte) 13, this.field_f.field_g.field_o.field_b, 1);
+          this.field_f.field_v.setCreatureAnimationState((byte) 13, this.field_f.field_g.field_o.field_b, 1);
         }
         this.field_f.field_n = this.d(-27656);
         return false;

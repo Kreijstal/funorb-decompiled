@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ClearPendingPetAttackEffect extends EventEffect {
-    static jd field_i;
+    static MenuSelectionState field_i;
 
     final void write(PacketBuffer param0, byte param1) {
         try {
@@ -38,7 +38,7 @@ final class ClearPendingPetAttackEffect extends EventEffect {
             ShieldSpecial.b(23621);
             if (CreatureType.field_n == 10) {
               dj.field_c.field_h.endMatch(true, 0);
-              dj.field_c.e(-114);
+              dj.field_c.showBattleResults(-114);
             }
           }
         }
@@ -57,7 +57,7 @@ final class ClearPendingPetAttackEffect extends EventEffect {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 != -31855) {
-            field_i = (jd) null;
+            field_i = (MenuSelectionState) null;
           }
           stackIn_3_0 = tw.a(PcmSampleStream.createForPlaybackRate(param1, 100, param0), (byte) -36);
           return stackIn_3_0;
@@ -77,7 +77,7 @@ final class ClearPendingPetAttackEffect extends EventEffect {
 
     public static void releaseStatics(boolean param0) {
         if (param0) {
-          field_i = (jd) null;
+          field_i = (MenuSelectionState) null;
           field_i = null;
           return;
         }

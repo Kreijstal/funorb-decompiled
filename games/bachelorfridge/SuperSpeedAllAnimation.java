@@ -95,7 +95,7 @@ final class SuperSpeedAllAnimation extends EventAnimation {
         if (param0 <= 77) {
           return;
         }
-        bi.o(2);
+        IconButtonMenuScreen.showClientMessagePanel(2);
         ep.a(4, 8192);
     }
 

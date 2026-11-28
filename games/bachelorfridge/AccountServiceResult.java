@@ -83,7 +83,7 @@ final class AccountServiceResult {
           }
           stackIn_27_0 = true;
           if (1 != pu.field_j.field_h.field_o) {
-            stackIn_28_1 = ina.field_o;
+            stackIn_28_1 = AchievementsMenu.field_o;
           } else {
             stackIn_28_1 = UiWidget.field_l;
           }

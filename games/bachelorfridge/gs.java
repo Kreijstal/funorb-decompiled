@@ -12,7 +12,7 @@ final class gs {
     String field_k;
     String field_g;
     String field_n;
-    static saa field_f;
+    static FridgeInterface field_f;
     int field_d;
     long field_a;
     static int[] field_c;

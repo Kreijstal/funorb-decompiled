@@ -2,8 +2,8 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class dp extends lw {
-    static jd field_o;
-    static aj field_l;
+    static MenuSelectionState field_o;
+    static IntPoint field_l;
     static String field_m;
     static String field_p;
     static Sprite[] field_n;
@@ -150,8 +150,8 @@ final class dp extends lw {
     }
 
     static {
-        field_o = new jd(1);
-        field_l = new aj(0, 0);
+        field_o = new MenuSelectionState(1);
+        field_l = new IntPoint(0, 0);
         field_p = "Create";
         field_m = "You can ask to join this game";
     }

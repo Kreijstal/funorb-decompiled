@@ -129,7 +129,7 @@ final class FullscreenNoticeType {
             mg.field_m.field_f = var2_ref_int__Lifetime1;
             pka.a((byte) -111, var1_int != 0);
             if (var1_int != 0) {
-              gs.field_f.b(11);
+              gs.field_f.refreshFoodStockFromSave(11);
             }
             return true;
           }
@@ -159,7 +159,7 @@ final class FullscreenNoticeType {
             }
             var8++;
           }
-          gs.field_f.a(10, var13);
+          gs.field_f.receiveFridgeFlagsPacket(10, var13);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

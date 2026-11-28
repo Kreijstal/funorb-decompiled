@@ -31,18 +31,18 @@ final class aea extends k {
         } else if (var6 <= 0.0f &&
           (double)var6 >= -0.7853981633974483) {
           ArchiveSourceManager.field_g = param2;
-          AttackUpAllEvent.field_s = bi.field_g - param1;
+          AttackUpAllEvent.field_s = IconButtonMenuScreen.field_g - param1;
         } else if (0.0f <= var6 &&
           0.7853981633974483 >= (double)var6) {
-          AttackUpAllEvent.field_s = bi.field_g - param1;
+          AttackUpAllEvent.field_s = IconButtonMenuScreen.field_g - param1;
           ArchiveSourceManager.field_g = -param2 + hh.field_d;
         } else if (0.7853981633974483 <= (double)var6 &&
           (double)var6 <= 1.5707963267948966) {
           ArchiveSourceManager.field_g = -param1 + hh.field_d;
-          AttackUpAllEvent.field_s = -param2 + bi.field_g;
+          AttackUpAllEvent.field_s = -param2 + IconButtonMenuScreen.field_g;
         } else if (1.5707963267948966 <= (double)var6 &&
           (double)var6 <= 2.356194490192345) {
-          AttackUpAllEvent.field_s = -param2 + bi.field_g;
+          AttackUpAllEvent.field_s = -param2 + IconButtonMenuScreen.field_g;
           ArchiveSourceManager.field_g = param1;
         } else {
           if ((double)var6 >= 2.356194490192345 &&

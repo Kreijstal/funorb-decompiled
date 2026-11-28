@@ -103,7 +103,7 @@ final class MoveEventAnimation extends MovementAnimation {
           this.field_u = tw.a(var4_ref_je, (byte) -36);
         }
         if (0 != this.field_n) {
-          this.field_s.field_s.a(var7, 107);
+          this.field_s.field_s.centerBoardOnCreature(var7, 107);
           if (this.field_q < this.field_n) {
             this.c(true);
             return true;
@@ -127,7 +127,7 @@ final class MoveEventAnimation extends MovementAnimation {
           return false;
         }
         if (this.field_B) {
-          this.field_s.field_s.a(var7, 107);
+          this.field_s.field_s.centerBoardOnCreature(var7, 107);
           if (this.field_q < this.field_n) {
             this.c(true);
             return true;
@@ -153,7 +153,7 @@ final class MoveEventAnimation extends MovementAnimation {
         if (32 != var7.field_s.statusId) {
           var7.playAnimation(-1, this.field_t);
         }
-        this.field_s.field_s.a(var7, 107);
+        this.field_s.field_s.centerBoardOnCreature(var7, 107);
         if (this.field_q < this.field_n) {
           this.c(true);
           return true;
@@ -187,12 +187,12 @@ final class MoveEventAnimation extends MovementAnimation {
         var3.field_o = 0;
         var3.field_k = 0;
         if (null != this.field_u) {
-          PizzaArenaTheme.a(72, this.field_u);
+          PizzaArenaTheme.removeSoundFromMixer(72, this.field_u);
         }
         if (123 == this.field_C) {
-          this.field_s.b(var3, (CreatureActor) null, param0);
+          this.field_s.applyCreatureTileEntry(var3, (CreatureActor) null, param0);
         } else {
-          this.field_s.a(-119, this.field_r, var3, this.field_k);
+          this.field_s.moveCreatureByTiles(-119, this.field_r, var3, this.field_k);
         }
         if (!param0) {
           this.field_B = false;
@@ -210,7 +210,7 @@ final class MoveEventAnimation extends MovementAnimation {
         if (var3.field_s.statusId == 31) {
           return;
         }
-        this.field_s.a(-16007, var3, 2);
+        this.field_s.applyCreatureStatusWithNotice(-16007, var3, 2);
         var3.field_s.statusTurns = var3.field_s.statusTurns - 1;
     }
 

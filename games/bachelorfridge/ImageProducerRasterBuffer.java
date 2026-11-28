@@ -68,11 +68,11 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         }
     }
 
-    final static ema a(long param0, int param1) {
+    final static LobbyPlayerEntry a(long param0, int param1) {
         if (param1 != 28791) {
-          return (ema) null;
+          return (LobbyPlayerEntry) null;
         }
-        return (ema) (wi.field_i.a(param0, (byte) -87));
+        return (LobbyPlayerEntry) (wi.field_i.a(param0, (byte) -87));
     }
 
     final static void a(int param0, int param1, int param2) {

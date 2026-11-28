@@ -2,8 +2,8 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class wd extends DefaultWidgetRenderer {
-    private tc[] field_u;
-    private tc field_y;
+    private WidgetRenderStyle[] field_u;
+    private WidgetRenderStyle field_y;
     static int[] field_x;
     static IntrusiveDeque field_t;
     static UiComponent field_v;
@@ -26,7 +26,7 @@ final class wd extends DefaultWidgetRenderer {
             field_t = (IntrusiveDeque) null;
           }
           if (null == this.field_u[var4_int]) {
-            this.field_u[var4_int] = new tc();
+            this.field_u[var4_int] = new WidgetRenderStyle();
           }
           this.field_u[param0].field_c = param2;
         } catch (RuntimeException runtimeException) {
@@ -41,13 +41,13 @@ final class wd extends DefaultWidgetRenderer {
         String stackIn_31_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var6 = null;
-        tc var7 = null;
-        tc var9 = null;
+        WidgetRenderStyle var7 = null;
+        WidgetRenderStyle var9 = null;
         InteractiveWidget var10 = null;
-        tc var11 = null;
-        tc var12 = null;
-        tc var13 = null;
-        tc var14 = null;
+        WidgetRenderStyle var11 = null;
+        WidgetRenderStyle var12 = null;
+        WidgetRenderStyle var13 = null;
+        WidgetRenderStyle var14 = null;
         try {
           if (!(param1 instanceof InteractiveWidget)) {
             stackIn_3_0 = null;
@@ -63,24 +63,24 @@ final class wd extends DefaultWidgetRenderer {
           if (param2 != 32679) {
             return;
           }
-          this.field_y.a(11);
-          var7.a(this, param0, param1, (byte) -105, this.field_y, param3);
+          this.field_y.resetStyle(11);
+          var7.applyStyleTo(this, param0, param1, (byte) -105, this.field_y, param3);
           if (var10 != null) {
             if (var10.field_B) {
               var11 = this.field_u[1];
               if (var11 != null) {
-                var11.a(this, param0, param1, (byte) -58, this.field_y, param3);
+                var11.applyStyleTo(this, param0, param1, (byte) -58, this.field_y, param3);
               }
             }
             if (var10.mouseOver) {
               var12 = this.field_u[3];
               if (var10.field_u != 0 &&
                 var12 != null) {
-                var12.a(this, param0, param1, (byte) -60, this.field_y, param3);
+                var12.applyStyleTo(this, param0, param1, (byte) -60, this.field_y, param3);
               } else {
                 var9 = this.field_u[2];
                 if (var9 != null) {
-                  var9.a(this, param0, param1, (byte) -58, this.field_y, param3);
+                  var9.applyStyleTo(this, param0, param1, (byte) -58, this.field_y, param3);
                 }
               }
             }
@@ -88,16 +88,16 @@ final class wd extends DefaultWidgetRenderer {
           if (param1.isFocused(1023)) {
             var13 = this.field_u[5];
             if (var13 != null) {
-              var13.a(this, param0, param1, (byte) -124, this.field_y, param3);
+              var13.applyStyleTo(this, param0, param1, (byte) -124, this.field_y, param3);
             }
           }
           if (!param4) {
             var14 = this.field_u[4];
             if (var14 != null) {
-              var14.a(this, param0, param1, (byte) 74, this.field_y, param3);
+              var14.applyStyleTo(this, param0, param1, (byte) 74, this.field_y, param3);
             }
           }
-          this.field_y.a(param3, this, param1, param2 - 32752, param0);
+          this.field_y.drawStyledWidget(param3, this, param1, param2 - 32752, param0);
           db.b(83);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -114,12 +114,12 @@ final class wd extends DefaultWidgetRenderer {
         }
     }
 
-    final tc a(int param0, byte param1) {
+    final WidgetRenderStyle a(int param0, byte param1) {
         if (param1 != 78) {
           java.awt.Canvas var4 = (java.awt.Canvas) null;
           wd.a((byte) -9, (java.awt.Canvas) null);
         }
-        tc dupTemp$0 = new tc();
+        WidgetRenderStyle dupTemp$0 = new WidgetRenderStyle();
         this.field_u[param0] = dupTemp$0;
         return dupTemp$0;
     }
@@ -137,18 +137,18 @@ final class wd extends DefaultWidgetRenderer {
 
     private final void a(wd param0, byte param1, boolean param2) {
         int var5 = 0;
-        tc dupTemp$0 = null;
-        tc stackIn_7_0 = null;
+        WidgetRenderStyle dupTemp$0 = null;
+        WidgetRenderStyle stackIn_7_0 = null;
         int stackIn_7_1 = 0;
-        tc stackIn_8_2 = null;
+        WidgetRenderStyle stackIn_8_2 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         int var4_int = 0;
         RuntimeException var4 = null;
-        tc var6 = null;
-        tc var7 = null;
+        WidgetRenderStyle var6 = null;
+        WidgetRenderStyle var7 = null;
         int var8 = 0;
         var8 = BachelorFridge.field_y;
         try {
@@ -164,13 +164,13 @@ final class wd extends DefaultWidgetRenderer {
                 stackIn_7_0 = var6;
                 stackIn_7_1 = 8;
                 if (var7 == null) {
-                  dupTemp$0 = new tc();
+                  dupTemp$0 = new WidgetRenderStyle();
                   param0.field_u[var5] = dupTemp$0;
                   stackIn_8_2 = dupTemp$0;
                 } else {
                   stackIn_8_2 = var7;
                 }
-                ((tc) (Object) stackIn_7_0).a(stackIn_7_1, stackIn_8_2);
+                ((WidgetRenderStyle) (Object) stackIn_7_0).copyStyleTo(stackIn_7_1, stackIn_8_2);
               }
             }
             return;
@@ -193,10 +193,10 @@ final class wd extends DefaultWidgetRenderer {
 
     final void a(Sprite param0, int param1) {
         int var4 = 0;
-        tc[] var3 = null;
-        tc var5 = null;
+        WidgetRenderStyle[] var3 = null;
+        WidgetRenderStyle var5 = null;
         int var6 = 0;
-        tc[] var7 = null;
+        WidgetRenderStyle[] var7 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -231,12 +231,12 @@ final class wd extends DefaultWidgetRenderer {
     }
 
     public wd() {
-        this.field_u = new tc[6];
-        this.field_y = new tc();
-        tc dupTemp$0 = new tc();
+        this.field_u = new WidgetRenderStyle[6];
+        this.field_y = new WidgetRenderStyle();
+        WidgetRenderStyle dupTemp$0 = new WidgetRenderStyle();
         this.field_u[0] = dupTemp$0;
-        tc var1 = dupTemp$0;
-        var1.a(11);
+        WidgetRenderStyle var1 = dupTemp$0;
+        var1.resetStyle(11);
     }
 
     final static void a(java.math.BigInteger param0, byte param1, PacketBuffer param2, PacketBuffer param3, java.math.BigInteger param4) {
@@ -252,11 +252,11 @@ final class wd extends DefaultWidgetRenderer {
 
     final void a(byte param0, Sprite[] param1) {
         int var4 = 0;
-        tc[] var3 = null;
-        tc var5 = null;
+        WidgetRenderStyle[] var3 = null;
+        WidgetRenderStyle var5 = null;
         int var6 = 0;
         java.awt.Canvas var7 = null;
-        tc[] var8 = null;
+        WidgetRenderStyle[] var8 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;

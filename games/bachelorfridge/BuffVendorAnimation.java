@@ -53,7 +53,7 @@ final class BuffVendorAnimation extends EventAnimation {
             BuffVendorAnimation.e((byte) 9);
           }
           IntrusiveDeque.field_a = param0;
-          lna.field_q = true;
+          CreatureSpriteRenderer.field_q = true;
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "od.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

@@ -67,7 +67,7 @@ final class mma {
             }
             if (eia.field_a == mn.field_m &&
               CreatureEvent.b(8, 0)) {
-              bi.field_j = ig.field_m.readLong(-121);
+              IconButtonMenuScreen.field_j = ig.field_m.readLong(-121);
               ig.field_m.position = 0;
               TileEffectAnimation.a(param5, 0, uaa.field_f, param0, param3);
               eia.field_a = lba.field_c;

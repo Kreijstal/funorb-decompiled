@@ -22,7 +22,7 @@ final class FlirtEvent extends SpecialEvent {
     final static void e(int param0) {
         RuntimeException var1 = null;
         int var2 = 0;
-        ema var3 = null;
+        LobbyPlayerEntry var3 = null;
         RuntimeException decompiledCaughtException = null;
         var2 = BachelorFridge.field_y;
         try {
@@ -45,10 +45,10 @@ final class FlirtEvent extends SpecialEvent {
           }
           wi.field_i = null;
           if (null != iga.field_c) {
-            var3 = (ema) (iga.field_c.b((byte) -73));
+            var3 = (LobbyPlayerEntry) (iga.field_c.b((byte) -73));
             while (var3 != null) {
               var3.unlinkSecondary(0);
-              var3 = (ema) (iga.field_c.a(-25177));
+              var3 = (LobbyPlayerEntry) (iga.field_c.a(-25177));
             }
             iga.field_c = null;
           }

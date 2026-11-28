@@ -67,7 +67,7 @@ final class DreamsAnimation extends EventAnimation {
         int var7 = 0;
         int var8 = 0;
         try {
-          var2_int = mk.field_p;
+          var2_int = CreatureProfileDialog.field_p;
           var3 = gd.field_m;
           var4 = qs.field_m.field_jb.lineCount(param1, 500);
           var5 = 6 + qs.field_m.field_jb.maxLineWidth(param1, 500);

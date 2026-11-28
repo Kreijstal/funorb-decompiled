@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class cia extends IntrusiveNode {
+class BattleParticle extends IntrusiveNode {
     int field_h;
     int field_m;
     int field_l;
@@ -15,7 +15,7 @@ class cia extends IntrusiveNode {
     int field_k;
     int field_q;
 
-    final static boolean a(int param0) {
+    final static boolean isLobbyConnectionReady(int param0) {
         if (param0 != 0) {
           field_f = (String[]) null;
           if (dma.field_b == null) {
@@ -35,11 +35,11 @@ class cia extends IntrusiveNode {
         return false;
     }
 
-    private cia(int param0, int param1, int param2, int param3, int param4, int param5) {
+    private BattleParticle(int param0, int param1, int param2, int param3, int param4, int param5) {
         this(param0, param1, param2, param3, param4, param5, 256, -2);
     }
 
-    final boolean b(boolean param0) {
+    final boolean update(boolean param0) {
         int fieldTemp$0 = this.field_o + this.field_m;
         this.field_o = this.field_o + this.field_m;
         if (fieldTemp$0 < 0) {
@@ -58,23 +58,23 @@ class cia extends IntrusiveNode {
         return true;
     }
 
-    cia(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    BattleParticle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         this(param0, param1, param2, param3, param4, param5, param6, param7, 8);
     }
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void setVelocity(int param0, int param1, int param2, int param3) {
         this.field_k = param2;
         if (param0 == 0) {
           this.field_p = param3;
           this.field_g = param1;
           return;
         }
-        this.b(false);
+        this.update(false);
         this.field_p = param3;
         this.field_g = param1;
     }
 
-    private final void b(int param0, int param1, int param2, int param3) {
+    private final void setPosition(int param0, int param1, int param2, int param3) {
         if (param2 != 15704) {
           return;
         }
@@ -91,12 +91,12 @@ class cia extends IntrusiveNode {
         field_f = null;
     }
 
-    final void a(int param0, int param1) {
+    final void setVerticalAcceleration(int param0, int param1) {
         int var3 = 25 / ((param0 + 17) / 57);
         this.field_l = param1;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void setOpacityAndFadeRate(int param0, int param1, int param2) {
         this.field_o = param1;
         if (param0 < 33) {
           this.field_o = 117;
@@ -106,15 +106,15 @@ class cia extends IntrusiveNode {
         this.field_m = param2;
     }
 
-    cia(int param0, int param1, int param2) {
+    BattleParticle(int param0, int param1, int param2) {
         this(param0, param1, param2, 0, 0, 0);
     }
 
-    private cia(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
-        this.b(param2, param0, 15704, param1);
-        this.a(0, param5, param4, param3);
-        this.a(124, param6, param7);
-        this.a(108, param8);
+    private BattleParticle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+        this.setPosition(param2, param0, 15704, param1);
+        this.setVelocity(0, param5, param4, param3);
+        this.setOpacityAndFadeRate(124, param6, param7);
+        this.setVerticalAcceleration(108, param8);
     }
 
     static {

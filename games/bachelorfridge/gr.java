@@ -57,7 +57,7 @@ final class gr {
           }
           if (null == var2 &&
             !WidgetTheme.field_l &&
-            null == bi.field_h) {
+            null == IconButtonMenuScreen.field_h) {
             var2 = cd.field_l;
           }
           if (var2 != null) {
@@ -118,7 +118,7 @@ final class gr {
               var9 = dc.field_r.stringWidth(var4);
               if (!SnowEvent.e(param0 - 1377)) {
                 if (HailAnimation.field_A.field_T &&
-                  -HailAnimation.field_A.field_D + mk.field_p < var9) {
+                  -HailAnimation.field_A.field_D + CreatureProfileDialog.field_p < var9) {
                   if (AlphaWidgetContainer.field_I) {
                     var1 = "Broken!";
                   } else {
@@ -133,7 +133,7 @@ final class gr {
               }
             }
             EventEffect.a(HazmatEvent.field_u[var6], 5, var4 + BitmapFont.escapeMarkup(BoardChange.field_g.toString()), var7, var5);
-            if (!lna.field_q) {
+            if (!CreatureSpriteRenderer.field_q) {
               DisableSpecial.field_r.field_T = false;
             }
             if (DisableSpecial.field_r.field_T) {

@@ -8,7 +8,7 @@ abstract class BoardChange extends IntrusiveNode {
     int field_j;
     static String field_h;
     static Sprite[] field_f;
-    static lna field_i;
+    static CreatureSpriteRenderer field_i;
 
     public static void releaseStatics(byte param0) {
         field_k = null;
@@ -27,21 +27,21 @@ abstract class BoardChange extends IntrusiveNode {
         int stackIn_28_0 = 0;
         boolean stackIn_29_1 = false;
         if (gs.field_f != null) {
-          gs.field_f.a(2, 0, param0);
+          gs.field_f.drawFridgeInterface(2, 0, param0);
         }
         if (dj.field_c != null) {
-          dj.field_c.b(78, param0);
+          dj.field_c.drawBattleScreen(78, param0);
         }
         if (!param1) {
           BoardChange.a((byte) 31, 92);
         }
         if (null != UiComponent.field_fb) {
-          UiComponent.field_fb.b(106, param0);
+          UiComponent.field_fb.drawBattleScreen(106, param0);
         }
         if (vla.field_w &&
           sia.field_h) {
           if (vs.field_d) {
-            stackIn_19_0 = (lna.field_q) ? 1 : 0;
+            stackIn_19_0 = (CreatureSpriteRenderer.field_q) ? 1 : 0;
           } else {
             stackIn_19_0 = 0;
           }
@@ -95,7 +95,7 @@ abstract class BoardChange extends IntrusiveNode {
             }
           }
           if (param0 != 75) {
-            field_i = (lna) null;
+            field_i = (CreatureSpriteRenderer) null;
           }
           var8 = new StringBuilder(var6);
           var9 = 0;
@@ -303,7 +303,7 @@ abstract class BoardChange extends IntrusiveNode {
     void applyForAnimation(BoardChangeAnimation param0, int param1) {
         try {
           if (param1 > -2) {
-            field_i = (lna) null;
+            field_i = (CreatureSpriteRenderer) null;
           }
           this.applyToBattle(false, param0.field_o.field_h);
         } catch (RuntimeException runtimeException) {

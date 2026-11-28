@@ -14,11 +14,11 @@ class InteractiveWidget extends UiWidget {
           super.updateMouseOver(param0, param1, param2, param3);
           if (this.field_u != 0 &&
             this.field_u != LevitateEvent.field_t) {
-            if (this.containsPointer(gd.field_m, mk.field_p, 0, param0, param1) &&
+            if (this.containsPointer(gd.field_m, CreatureProfileDialog.field_p, 0, param0, param1) &&
               LevitateEvent.field_t == 0) {
-              this.activateFromInput(-param0 + mk.field_p, this.field_u, false, -param1 + gd.field_m);
+              this.activateFromInput(-param0 + CreatureProfileDialog.field_p, this.field_u, false, -param1 + gd.field_m);
             }
-            this.pointerReleased(param0, mk.field_p, (byte) -101, param2, gd.field_m, param1);
+            this.pointerReleased(param0, CreatureProfileDialog.field_p, (byte) -101, param2, gd.field_m, param1);
           }
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "hf.O(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');

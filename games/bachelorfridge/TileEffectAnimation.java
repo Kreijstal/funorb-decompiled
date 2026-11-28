@@ -43,8 +43,8 @@ final class TileEffectAnimation extends AnimationNode {
           ImageProducerRasterBuffer.field_i[0] = ia.field_k.nextInt();
           ImageProducerRasterBuffer.field_i[1] = ia.field_k.nextInt();
           ProxySocketConnector.field_g.position = param1;
-          ImageProducerRasterBuffer.field_i[3] = (int)bi.field_j;
-          ImageProducerRasterBuffer.field_i[2] = (int)(bi.field_j >> 32);
+          ImageProducerRasterBuffer.field_i[3] = (int)IconButtonMenuScreen.field_j;
+          ImageProducerRasterBuffer.field_i[2] = (int)(IconButtonMenuScreen.field_j >> 32);
           ProxySocketConnector.field_g.writeInt(ImageProducerRasterBuffer.field_i[0], param1 - 1615464796);
           ProxySocketConnector.field_g.writeInt(ImageProducerRasterBuffer.field_i[1], param1 - 1615464796);
           ProxySocketConnector.field_g.writeInt(ImageProducerRasterBuffer.field_i[2], -1615464796);

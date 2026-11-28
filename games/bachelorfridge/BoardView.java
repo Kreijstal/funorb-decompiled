@@ -39,18 +39,18 @@ final class BoardView {
     private int[] field_v;
     private Sprite[] field_w;
 
-    private final void projectTileToScreen(aj param0, int param1, int param2, int param3) {
+    private final void projectTileToScreen(IntPoint param0, int param1, int param2, int param3) {
         try {
-          param0.a(-1, 64 * (param3 - param1) + this.field_b, this.field_B + (param1 + param3) * 32);
+          param0.setCoordinates(-1, 64 * (param3 - param1) + this.field_b, this.field_B + (param1 + param3) * 32);
           if (param2 != -3613) {
-            this.b(11, 13);
+            this.drawUnoccupiedFlag(11, 13);
           }
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "jo.P(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
-    private final void projectCreatureToScreen(int param0, aj param1, CreatureActor param2) {
+    private final void projectCreatureToScreen(int param0, IntPoint param1, CreatureActor param2) {
         if (param2 == null) {
           return;
         }
@@ -65,7 +65,7 @@ final class BoardView {
         }
     }
 
-    private final void drawPulsingTileOutline(int param0, aj param1) {
+    private final void drawPulsingTileOutline(int param0, IntPoint param1) {
         this.field_u.drawWithOpacity(param1.field_c + 1, 1 + param1.field_a, 64);
         int var3_int = this.field_i.field_L >> 2;
         int var4 = this.field_v[this.field_i.field_L % 128 < 64 ? this.field_i.field_L % 128 : 127 - this.field_i.field_L % 128];
@@ -95,17 +95,17 @@ final class BoardView {
         }
     }
 
-    private final aj getCreatureScreenPosition(byte param0, CreatureActor param1) {
+    private final IntPoint getCreatureScreenPosition(byte param0, CreatureActor param1) {
         RuntimeException var3 = null;
-        aj stackIn_2_0 = null;
-        aj stackIn_4_0 = null;
+        IntPoint stackIn_2_0 = null;
+        IntPoint stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 <= 77) {
-            stackIn_2_0 = (aj) null;
+            stackIn_2_0 = (IntPoint) null;
             return stackIn_2_0;
           }
           this.projectCreatureToScreen(-114, dp.field_l, param1);
@@ -152,7 +152,7 @@ final class BoardView {
         this.field_i.getTerrainAt(-18254, param4, param2);
     }
 
-    private final void a(int param0, boolean param1, int param2, int param3, int param4, int param5, int param6) {
+    private final void drawAttackAreaAtRange(int param0, boolean param1, int param2, int param3, int param4, int param5, int param6) {
         int var10;
         int var11;
         int var12;
@@ -163,8 +163,8 @@ final class BoardView {
         int var18;
         int var19;
         int var20;
-        aj var28;
-        aj var29;
+        IntPoint var28;
+        IntPoint var29;
         int[][] var30;
         int[][] var31;
         int var15Lifetime1;
@@ -233,7 +233,7 @@ final class BoardView {
         }
     }
 
-    private final void a(int param0, int param1, boolean param2, CreatureOrder param3) {
+    private final void drawQueuedAttackOverlay(int param0, int param1, boolean param2, CreatureOrder param3) {
         int var9 = 0;
         RuntimeException stackIn_54_0 = null;
         StringBuilder stackIn_54_1 = null;
@@ -254,8 +254,8 @@ final class BoardView {
         int var18 = 0;
         int var19 = 0;
         int var20 = 0;
-        aj var21 = null;
-        aj var24 = null;
+        IntPoint var21 = null;
+        IntPoint var24 = null;
         int[][] var29 = null;
         int[][] var30 = null;
         int var12Lifetime1;
@@ -274,7 +274,7 @@ final class BoardView {
             var6 = (AttackOrder) (param3);
             var7 = this.field_i.field_G[var6.creature.field_f].field_s;
             al.a(param0 - 60, var6.moveId);
-            var21 = new aj(this.getTileScreenPosition(var7.tileY, (byte) -96, var7.tileX));
+            var21 = new IntPoint(this.getTileScreenPosition(var7.tileY, (byte) -96, var7.tileX));
             if (!param2) {
               return;
             }
@@ -354,7 +354,7 @@ final class BoardView {
         }
     }
 
-    private final void drawTiledBackground(aj param0, int param1) {
+    private final void drawTiledBackground(IntPoint param0, int param1) {
         int var4 = 0;
         int var3_int = 0;
         int var5 = 0;
@@ -367,7 +367,7 @@ final class BoardView {
         try {
           var3_int = -1;
           if (param1 != 1) {
-            this.c((byte) 26);
+            this.buildTileOverlaySprites((byte) 26);
           }
           while (1 > var3_int) {
             for (var4 = -1; var4 < 2; var4++) {
@@ -390,12 +390,12 @@ final class BoardView {
         }
     }
 
-    private final void a(boolean param0) {
+    private final void rebuildInitialTerrainCornerMasks(boolean param0) {
         int var2;
         int var3;
         int var4;
         int var5;
-        aj var6;
+        IntPoint var6;
         int var7;
         int var2Lifetime1;
         int var3Lifetime1;
@@ -475,18 +475,18 @@ final class BoardView {
           }
         }
         if (!param0) {
-          var6 = (aj) null;
-          this.drawTargetMarker(false, (aj) null, 63);
+          var6 = (IntPoint) null;
+          this.drawTargetMarker(false, (IntPoint) null, 63);
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3, int param4, byte param5) {
+    private final void drawPulsingAreaGlow(int param0, int param1, int param2, int param3, int param4, byte param5) {
         int var7 = 0;
-        aj var9 = null;
-        aj var15 = null;
-        aj var16 = null;
-        aj var17 = null;
-        aj var18 = null;
+        IntPoint var9 = null;
+        IntPoint var15 = null;
+        IntPoint var16 = null;
+        IntPoint var17 = null;
+        IntPoint var18 = null;
         int var8 = 0;
         int var10 = BachelorFridge.field_y;
         int var8Lifetime1;
@@ -501,16 +501,16 @@ final class BoardView {
             this.field_A.drawAdditive(var9.field_c, var9.field_a, param0);
           }
         }
-        aj var11 = this.getTileScreenPosition(param4, (byte) -102, param2);
+        IntPoint var11 = this.getTileScreenPosition(param4, (byte) -102, param2);
         this.field_E.drawAdditive(2 + var11.field_c, var11.field_a, param0);
         this.field_E.flipVertically();
-        aj var12 = this.getTileScreenPosition(param1 - 1, (byte) -117, -1 + param3);
+        IntPoint var12 = this.getTileScreenPosition(param1 - 1, (byte) -117, -1 + param3);
         this.field_E.drawAdditive(2 + var12.field_c, var12.field_a, param0);
         this.field_E.flipVertically();
-        aj var13 = this.getTileScreenPosition(param4, (byte) -128, -1 + param3);
+        IntPoint var13 = this.getTileScreenPosition(param4, (byte) -128, -1 + param3);
         this.field_l.drawAdditive(var13.field_c + 2, var13.field_a, param0);
         this.field_l.flipHorizontal();
-        aj var14 = this.getTileScreenPosition(param1 - 1, (byte) -111, param2);
+        IntPoint var14 = this.getTileScreenPosition(param1 - 1, (byte) -111, param2);
         this.field_l.drawAdditive(var14.field_c, var14.field_a, param0);
         this.field_l.flipHorizontal();
         for (var8Lifetime1 = param1; param4 > var8Lifetime1; var8Lifetime1++) {
@@ -538,10 +538,10 @@ final class BoardView {
         this.field_H.flipVertically();
     }
 
-    private final void b(int param0, byte param1, int param2) {
+    private final void drawControlTileAnimation(int param0, byte param1, int param2) {
         int var11 = 0;
         int var4;
-        aj var5;
+        IntPoint var5;
         double var6;
         int var8;
         int var9;
@@ -565,7 +565,7 @@ final class BoardView {
         }
         if (param1 != 80) {
           var14 = (CreatureActor) null;
-          this.projectCreatureToScreen(-31, (aj) null, (CreatureActor) null);
+          this.projectCreatureToScreen(-31, (IntPoint) null, (CreatureActor) null);
         }
         if (-1 != var4) {
           this.field_o.drawGrayRampTinted(var5.field_c, var5.field_a, this.field_i.getTeamColor(var4, 2271));
@@ -582,12 +582,12 @@ final class BoardView {
           } else {
             if (!(2.0943951023931953 < var6 % 3.141592653589793)) {
               if (1.0471975511965976 < var6 % 3.141592653589793) {
-                ik.field_h[(this.field_i.field_L >> 3) % 5].drawTinted(-18 + (var5.field_c + (64 + var8)), var9 + (var5.field_a + 14), this.field_i.getTeamColor(var4, 2271));
+                PlayerContextMenu.field_h[(this.field_i.field_L >> 3) % 5].drawTinted(-18 + (var5.field_c + (64 + var8)), var9 + (var5.field_a + 14), this.field_i.getTeamColor(var4, 2271));
               } else {
-                ik.field_h[(this.field_i.field_L >> 3) % 5 + 10].drawTinted(var5.field_c + 64 + (-18 + var8), 32 + var5.field_a + (-18 + var9), this.field_i.getTeamColor(var4, 2271));
+                PlayerContextMenu.field_h[(this.field_i.field_L >> 3) % 5 + 10].drawTinted(var5.field_c + 64 + (-18 + var8), 32 + var5.field_a + (-18 + var9), this.field_i.getTeamColor(var4, 2271));
               }
             } else {
-              ik.field_h[(this.field_i.field_L >> 3) % 5 + 5].drawTinted(var8 + 64 + var5.field_c - 18, var9 + (-18 + (32 + var5.field_a)), this.field_i.getTeamColor(var4, 2271));
+              PlayerContextMenu.field_h[(this.field_i.field_L >> 3) % 5 + 5].drawTinted(var8 + 64 + var5.field_c - 18, var9 + (-18 + (32 + var5.field_a)), this.field_i.getTeamColor(var4, 2271));
             }
           }
         } else {
@@ -604,18 +604,18 @@ final class BoardView {
           } else {
             if (!(var6 % 3.141592653589793 > 2.0943951023931953)) {
               if (!(1.0471975511965976 < var6 % 3.141592653589793)) {
-                ik.field_h[(this.field_i.field_L >> 3) % 5 + 10].draw(var8 + 64 + var5.field_c - 18, var9 + (var5.field_a + 14));
+                PlayerContextMenu.field_h[(this.field_i.field_L >> 3) % 5 + 10].draw(var8 + 64 + var5.field_c - 18, var9 + (var5.field_a + 14));
               } else {
-                ik.field_h[(this.field_i.field_L >> 3) % 5].draw(var8 - 18 + (64 + var5.field_c), var9 + var5.field_a + 32 - 18);
+                PlayerContextMenu.field_h[(this.field_i.field_L >> 3) % 5].draw(var8 - 18 + (64 + var5.field_c), var9 + var5.field_a + 32 - 18);
               }
             } else {
-              ik.field_h[(this.field_i.field_L >> 3) % 5 + 5].draw(64 + (var5.field_c - 18 + var8), var9 + (var5.field_a + 32 - 18));
+              PlayerContextMenu.field_h[(this.field_i.field_L >> 3) % 5 + 5].draw(64 + (var5.field_c - 18 + var8), var9 + (var5.field_a + 32 - 18));
             }
           }
         }
     }
 
-    private final void a(byte param0, aj param1) {
+    private final void drawCreaturesAndStatusOverlays(byte param0, IntPoint param1) {
         int var4 = 0;
         int stackIn_37_0 = 0;
         int stackIn_38_1 = 0;
@@ -627,7 +627,7 @@ final class BoardView {
         CreatureActor var5 = null;
         BattleCreature var6 = null;
         int var7_int = 0;
-        vca var7 = null;
+        FloatingNotice var7 = null;
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
@@ -636,9 +636,9 @@ final class BoardView {
         double var14_double = 0.0;
         int var14 = 0;
         int var16 = 0;
-        aj var17 = null;
+        IntPoint var17 = null;
         CreatureActor[] var18 = null;
-        aj var19 = null;
+        IntPoint var19 = null;
         int var14Lifetime1;
         var16 = BachelorFridge.field_y;
         try {
@@ -684,7 +684,7 @@ final class BoardView {
                   }
                 }
               }
-              this.a(16429, var5, var19);
+              this.drawCreatureWithShadowAndEffects(16429, var5, var19);
               if (var5.field_j > 0) {
                 var7_int = 50;
                 var8 = var19.field_c + (128 - var7_int >> 1);
@@ -761,10 +761,10 @@ final class BoardView {
                   }
                 }
               }
-              var7 = (vca) (var5.field_t.beginForward((byte) 90));
+              var7 = (FloatingNotice) (var5.field_t.beginForward((byte) 90));
               while (var7 != null) {
-                var7.a(-40 + var19.field_a + 32, var19.field_c + 64, false);
-                var7 = (vca) (var5.field_t.nextForward(0));
+                var7.drawAt(-40 + var19.field_a + 32, var19.field_c + 64, false);
+                var7 = (FloatingNotice) (var5.field_t.nextForward(0));
               }
             }
           }
@@ -783,7 +783,7 @@ final class BoardView {
         }
     }
 
-    private final void a(boolean param0, CreatureOrder param1) {
+    private final void drawMoveOrderPath(boolean param0, CreatureOrder param1) {
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
@@ -793,8 +793,8 @@ final class BoardView {
         BattleCreature var5 = null;
         int var6 = 0;
         int var7 = 0;
-        aj var8 = null;
-        aj var9 = null;
+        IntPoint var8 = null;
+        IntPoint var9 = null;
         int var10 = 0;
         MoveOrder var11 = null;
         MoveOrder var12 = null;
@@ -807,12 +807,12 @@ final class BoardView {
             var5 = var4.field_s;
             var6 = var12.field_l;
             var7 = var12.field_i;
-            var8 = new aj(this.getTileScreenPosition(var5.tileY, (byte) 36, var5.tileX));
+            var8 = new IntPoint(this.getTileScreenPosition(var5.tileY, (byte) 36, var5.tileX));
             if (3 != var7) {
               if (var7 != 1) {
                 if (var7 != 2) {
                   if (var7 != 4) {
-                    var9 = new aj(this.getTileScreenPosition(var5.tileY, (byte) 86, var5.tileX));
+                    var9 = new IntPoint(this.getTileScreenPosition(var5.tileY, (byte) 86, var5.tileX));
                   } else {
                     var9 = this.getTileScreenPosition(var5.tileY, (byte) -89, var5.tileX + var6);
                   }
@@ -825,10 +825,10 @@ final class BoardView {
             } else {
               var9 = this.getTileScreenPosition(var6 + var5.tileY, (byte) 120, var5.tileX);
             }
-            this.a(var5, var8, -32, var9, var7);
+            this.drawMovementArrow(var5, var8, -32, var9, var7);
           }
           if (!param0) {
-            this.b(-107, -63);
+            this.drawUnoccupiedFlag(-107, -63);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -903,7 +903,7 @@ final class BoardView {
         IncomingSpecial.sortObjectsByIntKeyWithIntGuard(this.field_e, 101, var15);
     }
 
-    private final void drawTargetMarker(boolean param0, aj param1, int param2) {
+    private final void drawTargetMarker(boolean param0, IntPoint param1, int param2) {
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -938,7 +938,7 @@ final class BoardView {
         }
     }
 
-    final aj getFixedPointScreenPosition(boolean param0, int param1, int param2) {
+    final IntPoint getFixedPointScreenPosition(boolean param0, int param1, int param2) {
         if (param0) {
           this.field_H = (Sprite) null;
         }
@@ -946,9 +946,9 @@ final class BoardView {
         return dp.field_l;
     }
 
-    private final void projectFixedPointToScreen(aj param0, int param1, int param2, int param3) {
+    private final void projectFixedPointToScreen(IntPoint param0, int param1, int param2, int param3) {
         try {
-          param0.a(-1, ((-param1 + param2) * 128 >> 17) + this.field_b, (64 * (param2 + param1) >> 17) + this.field_B);
+          param0.setCoordinates(-1, ((-param1 + param2) * 128 >> 17) + this.field_b, (64 * (param2 + param1) >> 17) + this.field_B);
           if (param3 > -47) {
             this.field_n = (Sprite) null;
           }
@@ -968,7 +968,7 @@ final class BoardView {
         }
     }
 
-    private final void a(int param0, CreatureActor param1, aj param2) {
+    private final void drawCreatureWithShadowAndEffects(int param0, CreatureActor param1, IntPoint param2) {
         int stackIn_19_0 = 0;
         int stackIn_35_0 = 0;
         RuntimeException stackIn_49_0 = null;
@@ -983,7 +983,7 @@ final class BoardView {
         int var6 = 0;
         int var7 = 0;
         BattleCreature var8 = null;
-        lna var9 = null;
+        CreatureSpriteRenderer var9 = null;
         float var10 = 0.0f;
         int var11 = 0;
         int var12 = 0;
@@ -1054,21 +1054,21 @@ final class BoardView {
           }
           var12 = stackIn_35_0;
           if (param1.field_p == 0) {
-            var9.a(var12 != 0, false, 2048, 2048, 0, -49, 255, var4_int, var5);
+            var9.drawCreature(var12 != 0, false, 2048, 2048, 0, -49, 255, var4_int, var5);
           } else {
             var13 = param1.field_p;
             if (var13 < 0) {
               var13 = -var13;
             }
             var13 = bd.field_i.field_p * (var13 - 128) >> 8;
-            var14 = var9.e(param0 ^ 16465);
+            var14 = var9.composeAndGetAnimatedSprite(param0 ^ 16465);
             if (var12 != 0) {
               var14.flipHorizontal();
             }
             var17 = ArrayWidgetContainer.a(this.field_k.field_b[93], 8533, var14, -60 + var13, 0);
             var15 = bd.field_i;
             bd.field_i = var17;
-            var9.a(0, 2048, 2048, (byte) 123, false, 255, var5, var4_int);
+            var9.drawCreatureSpriteForTransform(0, 2048, 2048, (byte) 123, false, 255, var5, var4_int);
             bd.field_i = var15;
           }
           var19Lifetime1 = (gca) (param1.field_n.beginForward((byte) 90));
@@ -1097,11 +1097,11 @@ final class BoardView {
         }
     }
 
-    private final void b(int param0, int param1) {
+    private final void drawUnoccupiedFlag(int param0, int param1) {
         int var3;
         int var4;
         int var5;
-        aj var6;
+        IntPoint var6;
         int var7;
         int var8;
         var3 = this.field_i.field_h.field_c[param0][0];
@@ -1128,7 +1128,7 @@ final class BoardView {
         }
     }
 
-    private final void b(int param0) {
+    private final void drawTerrainAreaGlows(int param0) {
         int var4 = 0;
         int var5 = 0;
         int var2;
@@ -1169,13 +1169,13 @@ final class BoardView {
               if (var3 < var12) {
                 var12 = var3;
               }
-              this.a(var8, var11, var10, var9, var12, (byte) -106);
+              this.drawPulsingAreaGlow(var8, var11, var10, var9, var12, (byte) -106);
             }
           }
         }
     }
 
-    private final void a(int param0, byte param1, int param2, int param3, Sprite param4) {
+    private final void shadeSpriteByLinearDistance(int param0, byte param1, int param2, int param3, Sprite param4) {
         int var7 = 0;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
@@ -1201,7 +1201,7 @@ final class BoardView {
               var9 = param4.field_v[var6_int];
               if (0 != var9) {
                 var10 = param3 * var7 + (param0 + param2 * var8) >> 1;
-                var10 = this.c(var10, -16079);
+                var10 = this.computeLightAttenuation(var10, -16079);
                 if (var10 <= 0) {
                   param4.field_v[var6_int] = 0;
                 } else {
@@ -1231,7 +1231,7 @@ final class BoardView {
         }
     }
 
-    private final void a(BattleCreature param0, aj param1, int param2, aj param3, int param4) {
+    private final void drawMovementArrow(BattleCreature param0, IntPoint param1, int param2, IntPoint param3, int param4) {
         int var16 = 0;
         int var17 = 0;
         int stackIn_4_0 = 0;
@@ -1349,7 +1349,7 @@ final class BoardView {
         this.clampBoardOrigin((byte) -96);
     }
 
-    private final void c(byte param0) {
+    private final void buildTileOverlaySprites(byte param0) {
         int var3 = 0;
         int var4 = BachelorFridge.field_y;
         int var3Lifetime1;
@@ -1404,22 +1404,22 @@ final class BoardView {
         this.field_A.bindAsRenderTarget();
         this.field_p.drawSilhouette(0, 0, 65280);
         this.field_H = this.field_A.copy();
-        this.a(-64, (byte) -115, 1, 2, this.field_H);
+        this.shadeSpriteByLinearDistance(-64, (byte) -115, 1, 2, this.field_H);
         this.field_E = this.field_A.copy();
-        this.a(64, -1, this.field_E, -64, 1, (byte) -127, 2, 2);
+        this.shadeSpriteByRadialDistance(64, -1, this.field_E, -64, 1, (byte) -127, 2, 2);
         this.field_l = this.field_A.copy();
-        this.a(192, -1, this.field_l, 64, -1, (byte) -100, 2, -2);
+        this.shadeSpriteByRadialDistance(192, -1, this.field_l, 64, -1, (byte) -100, 2, -2);
         ProgressDialog.field_U.setAsRasterTarget((byte) 126);
     }
 
-    private final int c(int param0, int param1) {
+    private final int computeLightAttenuation(int param0, int param1) {
         if (param1 != -16079) {
           this.field_r = -114;
         }
         return (int)(Math.pow(2.0, (double)((float)(-param0) / 10.239999771118164f)) * 256.0);
     }
 
-    private final void a(int param0, int param1, Sprite param2, int param3, int param4, byte param5, int param6, int param7) {
+    private final void shadeSpriteByRadialDistance(int param0, int param1, Sprite param2, int param3, int param4, byte param5, int param6, int param7) {
         int var10 = 0;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
@@ -1449,7 +1449,7 @@ final class BoardView {
                 var13 = var10 * param7 + (param1 * var11 + param0);
                 var14 = param4 * var11 + param3 + var10 * param6;
                 var15 = (int)Math.sqrt((double)(var13 * var13 + var14 * var14)) >> 1;
-                var15 = this.c(var15, -16079);
+                var15 = this.computeLightAttenuation(var15, -16079);
                 if (var15 <= 0) {
                   param2.field_v[var9_int] = 0;
                 } else {
@@ -1512,7 +1512,7 @@ final class BoardView {
         }
     }
 
-    final void d(int param0) {
+    final void rebuildTerrainCornerMasks(int param0) {
         int var2;
         int var3;
         int var4;
@@ -1575,7 +1575,7 @@ final class BoardView {
           }
         }
         if (param0 < 53) {
-          this.c((byte) -3);
+          this.buildTileOverlaySprites((byte) -3);
         }
         for (var2Lifetime2 = 0; var2Lifetime2 < this.field_a + 1; var2Lifetime2++) {
           for (var3Lifetime2 = 0; this.field_z + 1 > var3Lifetime2; var3Lifetime2++) {
@@ -1671,7 +1671,7 @@ final class BoardView {
         }
     }
 
-    final void a(CreatureActor param0, int param1) {
+    final void centerBoardOnCreature(CreatureActor param0, int param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_7_0 = null;
@@ -1707,7 +1707,7 @@ final class BoardView {
         }
     }
 
-    private final void a(int param0, aj param1) {
+    private final void drawHoveredTileOutline(int param0, IntPoint param1) {
         RuntimeException runtimeException = null;
         int var3_int = 0;
         int var4 = 0;
@@ -1749,7 +1749,7 @@ final class BoardView {
         }
     }
 
-    final void c(int param0) {
+    final void drawBoard(int param0) {
         Sprite[][] stackIn_67_0 = null;
         int stackIn_68_1 = 0;
         int stackIn_88_0 = 0;
@@ -1761,7 +1761,7 @@ final class BoardView {
         int var3;
         int var4;
         int var5;
-        aj var6;
+        IntPoint var6;
         int var7;
         int var8;
         tia var8_ref_tia;
@@ -1783,30 +1783,30 @@ final class BoardView {
         int var22;
         int var23;
         Object var24;
-        aj var25;
-        aj var27;
-        aj var28;
-        aj var29;
-        aj var30;
-        aj var31;
-        aj var34;
-        aj var35;
+        IntPoint var25;
+        IntPoint var27;
+        IntPoint var28;
+        IntPoint var29;
+        IntPoint var30;
+        IntPoint var31;
+        IntPoint var34;
+        IntPoint var35;
         CreatureActor var36;
-        aj var37;
-        aj var38;
-        aj var39;
-        aj var40;
+        IntPoint var37;
+        IntPoint var38;
+        IntPoint var39;
+        IntPoint var40;
         BattleCreature var41;
-        aj var42;
-        aj var43;
-        aj var44;
-        aj var45;
+        IntPoint var42;
+        IntPoint var43;
+        IntPoint var44;
+        IntPoint var45;
         Object var46;
         SpecialMoveDefinition var46_ref;
         CreatureOrder var47;
-        aj var48;
-        aj var49;
-        aj var50;
+        IntPoint var48;
+        IntPoint var49;
+        IntPoint var50;
         int[] var57;
         int[][] var58;
         int[] var59;
@@ -1844,7 +1844,7 @@ final class BoardView {
         var4 = 0;
         var5 = 0;
         if (param0 != -32095) {
-          this.a(-94, false, 99, 6, 27, -34, -41);
+          this.drawAttackAreaAtRange(-94, false, 99, 6, 27, -34, -41);
         }
         if (this.field_i.field_U > 0) {
           var5 = this.field_i.field_L % 128;
@@ -1854,7 +1854,7 @@ final class BoardView {
         var25 = this.getTileScreenPosition(this.field_r, (byte) 116, this.field_q);
         var6 = var25;
         this.drawTiledBackground(var25, param0 + 32096);
-        this.a(false, var25);
+        this.drawArenaBorder(false, var25);
         for (var7 = 0; this.field_G.length > var7; var7++) {
           var57 = this.field_G[var7];
           var27 = this.getTileScreenPosition(var57[2], (byte) 120, var57[1]);
@@ -1866,13 +1866,13 @@ final class BoardView {
           var6 = var28;
           du.field_b.draw(-42 + var28.field_c, -this.field_d + 106 + var28.field_a);
           var7Lifetime1 = var3;
-          if (mk.field_p != -1) {
-            var7Lifetime1 = -6 + (6 * mk.field_p / 640 + 6 * gd.field_m / 480);
+          if (CreatureProfileDialog.field_p != -1) {
+            var7Lifetime1 = -6 + (6 * CreatureProfileDialog.field_p / 640 + 6 * gd.field_m / 480);
           }
           PacketBuffer.field_f.draw(-16 + (var28.field_c + var7Lifetime1), var28.field_a - (-106 + this.field_d) + (var7Lifetime1 >> 1));
         }
-        this.field_k.b(this, param0 ^ 18776);
-        this.field_k.a(this, (byte) 117);
+        this.field_k.drawArenaBorder(this, param0 ^ 18776);
+        this.field_k.drawArenaTerrain(this, (byte) 117);
         for (var7Lifetime2 = 0; this.field_a > var7Lifetime2; var7Lifetime2++) {
           for (var8 = 0; this.field_z > var8; var8++) {
             if (this.field_i.field_h.isAdjacentToFlagBase(var7Lifetime2, 120, this.field_i.field_n, var8) &&
@@ -1912,7 +1912,7 @@ final class BoardView {
           var58 = this.field_i.field_h.field_i;
           for (var8Lifetime2 = 0; var8Lifetime2 < var58.length; var8Lifetime2++) {
             var59 = var58[var8Lifetime2];
-            this.b(var59[0], (byte) 80, var59[1]);
+            this.drawControlTileAnimation(var59[0], (byte) 80, var59[1]);
           }
         }
         for (var7Lifetime4 = 0; this.field_a > var7Lifetime4; var7Lifetime4++) {
@@ -1944,7 +1944,7 @@ final class BoardView {
             }
           }
         }
-        this.b(24731);
+        this.drawTerrainAreaGlows(24731);
         var36 = this.field_i.field_P;
         if (var36 != null &&
           this.field_i.field_l) {
@@ -2141,7 +2141,7 @@ final class BoardView {
             if (var11.field_p == 3) {
               var16Lifetime1++;
             }
-            this.a(var15Lifetime1, true, var11.field_r, var16Lifetime1, var36.field_s.tileX, var36.field_s.tileY, var5);
+            this.drawAttackAreaAtRange(var15Lifetime1, true, var11.field_r, var16Lifetime1, var36.field_s.tileX, var36.field_s.tileY, var5);
             this.drawTargetMarker(true, var6, 18503);
           }
         }
@@ -2221,19 +2221,19 @@ final class BoardView {
               stackIn_241_0 = this;
               stackIn_241_3 = true;
             }
-            this.a(stackIn_240_1, stackIn_240_2, stackIn_241_3, var47);
-            this.a(true, var47);
+            this.drawQueuedAttackOverlay(stackIn_240_1, stackIn_240_2, stackIn_241_3, var47);
+            this.drawMoveOrderPath(true, var47);
           }
         }
         if (null != this.field_i.field_Z) {
-          this.a(true, this.field_i.field_Z);
+          this.drawMoveOrderPath(true, this.field_i.field_Z);
         }
         if (this.field_q != -1 &&
           -1 != this.field_r) {
           if (!this.field_i.field_J &&
             null == this.field_i.field_Z &&
             0 != this.field_i.field_M) {
-            this.a(2024848226, var6);
+            this.drawHoveredTileOutline(2024848226, var6);
           } else {
             if (this.field_i.field_Z != null &&
               var2 == 0) {
@@ -2241,10 +2241,10 @@ final class BoardView {
             }
           }
         }
-        this.a((byte) -116, var6);
+        this.drawCreaturesAndStatusOverlays((byte) -116, var6);
         if (3 == this.field_i.field_h.field_o) {
           for (var8Lifetime7 = 0; this.field_i.field_h.field_c.length > var8Lifetime7; var8Lifetime7++) {
-            this.b(var8Lifetime7, -101);
+            this.drawUnoccupiedFlag(var8Lifetime7, -101);
           }
         }
         for (var8Lifetime8 = 0; var8Lifetime8 < this.field_i.field_h.width; var8Lifetime8++) {
@@ -2276,41 +2276,41 @@ final class BoardView {
         }
     }
 
-    final aj findTileAtScreenPoint(int param0, int param1, int param2) {
+    final IntPoint findTileAtScreenPoint(int param0, int param1, int param2) {
         int var5 = 0;
         int var6 = 0;
-        aj var4;
+        IntPoint var4;
         int var7;
         CreatureOrder var8;
         var7 = BachelorFridge.field_y;
         if (param1 != 9) {
           var8 = (CreatureOrder) null;
-          this.a(true, (CreatureOrder) null);
+          this.drawMoveOrderPath(true, (CreatureOrder) null);
         }
         for (var5 = -1 + this.field_z; var5 >= 0; var5--) {
           for (var6 = -1 + this.field_a; var6 >= 0; var6--) {
             var4 = this.getTileScreenPosition(var5, (byte) 100, var6);
             if (this.field_p.isOpaqueAt(var4.field_c, var4.field_a, param0, param2)) {
-              return new aj(var6, var5);
+              return new IntPoint(var6, var5);
             }
           }
         }
         return null;
     }
 
-    final void b(byte param0) {
+    final void updatePointerTiles(byte param0) {
         int var3 = 0;
         int var4 = 0;
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int fieldTemp$2 = 0;
         int var5;
-        aj var6;
-        aj var7;
+        IntPoint var6;
+        IntPoint var7;
         var5 = BachelorFridge.field_y;
         if (param0 <= 65) {
-          var6 = (aj) null;
-          this.a(true, (aj) null);
+          var6 = (IntPoint) null;
+          this.drawArenaBorder(true, (IntPoint) null);
         }
         this.field_h = -1;
         this.field_s = -1;
@@ -2324,7 +2324,7 @@ final class BoardView {
               this.field_s = var3;
               this.field_h = var4;
             }
-            if (this.field_p.isOpaqueAt(var7.field_c, var7.field_a, mk.field_p, gd.field_m)) {
+            if (this.field_p.isOpaqueAt(var7.field_c, var7.field_a, CreatureProfileDialog.field_p, gd.field_m)) {
               this.field_q = var3;
               this.field_r = var4;
             }
@@ -2371,50 +2371,50 @@ final class BoardView {
         }
     }
 
-    private final void a(boolean param0, aj param1) {
+    private final void drawArenaBorder(boolean param0, IntPoint param1) {
         int var3_int = 0;
         int var4 = 0;
-        aj var5 = null;
-        aj var6 = null;
-        aj var7 = null;
-        aj var8 = null;
-        aj var9 = null;
-        aj var10 = null;
-        aj var11 = null;
-        aj var12 = null;
-        aj var13 = null;
-        aj var14 = null;
-        aj var15 = null;
-        aj var16 = null;
+        IntPoint var5 = null;
+        IntPoint var6 = null;
+        IntPoint var7 = null;
+        IntPoint var8 = null;
+        IntPoint var9 = null;
+        IntPoint var10 = null;
+        IntPoint var11 = null;
+        IntPoint var12 = null;
+        IntPoint var13 = null;
+        IntPoint var14 = null;
+        IntPoint var15 = null;
+        IntPoint var16 = null;
         RuntimeException stackIn_52_0 = null;
         StringBuilder stackIn_52_1 = null;
         String stackIn_53_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
-        aj var17 = null;
-        aj var18 = null;
-        aj var19 = null;
-        aj var20 = null;
-        aj var21 = null;
-        aj var22 = null;
-        aj var23 = null;
-        aj var24 = null;
-        aj var25 = null;
-        aj var26 = null;
-        aj var27 = null;
-        aj var28 = null;
-        aj var29 = null;
-        aj var30 = null;
-        aj var31 = null;
-        aj var32 = null;
-        aj var33 = null;
-        aj var34 = null;
-        aj var35 = null;
+        IntPoint var17 = null;
+        IntPoint var18 = null;
+        IntPoint var19 = null;
+        IntPoint var20 = null;
+        IntPoint var21 = null;
+        IntPoint var22 = null;
+        IntPoint var23 = null;
+        IntPoint var24 = null;
+        IntPoint var25 = null;
+        IntPoint var26 = null;
+        IntPoint var27 = null;
+        IntPoint var28 = null;
+        IntPoint var29 = null;
+        IntPoint var30 = null;
+        IntPoint var31 = null;
+        IntPoint var32 = null;
+        IntPoint var33 = null;
+        IntPoint var34 = null;
+        IntPoint var35 = null;
         var4 = BachelorFridge.field_y;
         try {
           if (param0) {
-            var5 = (aj) null;
-            this.projectTileToScreen((aj) null, -117, -116, -84);
+            var5 = (IntPoint) null;
+            this.projectTileToScreen((IntPoint) null, -117, -116, -84);
           }
           var3_int = this.field_i.field_h.field_E;
           if (1 == var3_int) {
@@ -2551,7 +2551,7 @@ final class BoardView {
         }
     }
 
-    final aj getTileScreenPosition(int param0, byte param1, int param2) {
+    final IntPoint getTileScreenPosition(int param0, byte param1, int param2) {
         int var4 = 9 % ((-31 - param1) / 58);
         this.projectTileToScreen(dp.field_l, param0, -3613, param2);
         return dp.field_l;
@@ -2566,7 +2566,7 @@ final class BoardView {
         this.clampBoardOrigin((byte) -127);
     }
 
-    final void a(int param0, int param1) {
+    final void shakeBoardOrigin(int param0, int param1) {
         if (param0 != -1907) {
           return;
         }
@@ -2603,8 +2603,8 @@ final class BoardView {
               this.field_j[var2_int][var3] = new bq(0);
             }
           }
-          this.a(true);
-          this.c((byte) -124);
+          this.rebuildInitialTerrainCornerMasks(true);
+          this.buildTileOverlaySprites((byte) -124);
           if (this.field_i.field_n < 0) {
             this.centerBoardOnTile((byte) -57, this.field_z >> 1, this.field_a >> 1);
           } else {

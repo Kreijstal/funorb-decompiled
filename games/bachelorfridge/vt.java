@@ -36,7 +36,7 @@ final class vt extends tia {
         IntrusiveDeque var10 = null;
         int var11_int = 0;
         Object var11 = null;
-        ema var12 = null;
+        LobbyPlayerEntry var12 = null;
         int var13 = 0;
         UiComponent var14 = null;
         UiComponent var15 = null;
@@ -130,7 +130,7 @@ final class vt extends tia {
           var9Lifetime1 = stackIn_44_0;
           var10 = param0.field_vb.children;
           var11 = null;
-          var12 = (ema) (var10.beginForward((byte) 90));
+          var12 = (LobbyPlayerEntry) (var10.beginForward((byte) 90));
           while (var12 != null) {
             var13 = 0;
             if (var12.children == null) {
@@ -189,7 +189,7 @@ final class vt extends tia {
               var20 = "<img=" + (DropTargetWidgetContainer.field_E - 4 + var12.field_Kb) + ">" + var33;
             }
             var12.field_Ib.field_Z = var20;
-            if (!var12.f((byte) 21)) {
+            if (!var12.isDetachedFromSecondaryList((byte) 21)) {
               var23_int = 16764006;
               var24_int = 16777215;
               if (var5_int != 0 &&
@@ -296,7 +296,7 @@ final class vt extends tia {
               param0.field_vb.a(false, var12, (UiComponent) (var11), 2);
             }
             if (var12.field_R != 0 &&
-              !var12.f((byte) 21)) {
+              !var12.isDetachedFromSecondaryList((byte) 21)) {
               if (var12.field_Fb.field_R == 0) {
                 if (var12.field_Db.field_R != 0) {
                   BuffVendorAnimation.a(var12.field_Eb, param1, 2);
@@ -309,7 +309,7 @@ final class vt extends tia {
             }
             var11 = var12;
             if (var12.field_E &&
-              !var12.f((byte) 21)) {
+              !var12.isDetachedFromSecondaryList((byte) 21)) {
               var24Lifetime2 = null;
               if (~LabeledWidgetContainer.field_F != ~var12.field_Eb) {
                 if (var5_int != 0 &&
@@ -457,7 +457,7 @@ final class vt extends tia {
                 MusicPatchPcmStream.field_m = (String) (var24Lifetime2);
               }
             }
-            var12 = (ema) (var10.nextForward(0));
+            var12 = (LobbyPlayerEntry) (var10.nextForward(0));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -514,7 +514,7 @@ final class vt extends tia {
         }
         var4 = (b) (this.field_j.beginForward((byte) 90));
         while (var4 != null) {
-          var4.b(true);
+          var4.update(true);
           var4 = (b) (this.field_j.nextForward(0));
         }
         stackIn_12_0 = !(this.field_g <= 0) || (this.field_j.isEmpty(12917));

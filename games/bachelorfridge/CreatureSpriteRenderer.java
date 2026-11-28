@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class lna {
+final class CreatureSpriteRenderer {
     int field_b;
     private int field_d;
     private int field_B;
@@ -35,7 +35,7 @@ final class lna {
     static String[][] field_y;
     private int field_r;
 
-    final void a(int param0, int param1, int param2, int param3, int param4, byte param5) {
+    final void drawAnimatedCreaturePortrait(int param0, int param1, int param2, int param3, int param4, byte param5) {
         int var13 = 0;
         int var7;
         int var8;
@@ -100,10 +100,10 @@ final class lna {
         }
         var14 = 32 / ((-77 - param5) / 45);
         ProgressDialog.field_U.setAsRasterTarget((byte) 123);
-        this.a(param2, param0, param3, (byte) 121, param4, param1, 0);
+        this.drawScaledCreatureSprite(param2, param0, param3, (byte) 121, param4, param1, 0);
     }
 
-    final void a(boolean param0, int param1, int param2, boolean param3, int param4) {
+    final void setAnimationSequence(boolean param0, int param1, int param2, boolean param3, int param4) {
         if (param4 == -1) {
           this.field_u = null;
           return;
@@ -118,7 +118,7 @@ final class lna {
         }
     }
 
-    final void a(int param0) {
+    final void loadCreaturePartSprites(int param0) {
         if (this.field_A) {
           return;
         }
@@ -126,11 +126,11 @@ final class lna {
         DamagePopupAnimation.a((byte) -25, this.field_l);
         this.field_A = true;
         if (param0 != 8) {
-          this.a(-65);
+          this.loadCreaturePartSprites(-65);
         }
     }
 
-    final void a(boolean param0, boolean param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final void drawCreature(boolean param0, boolean param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         boolean stackIn_11_1 = false;
         if (param7 <= SoftwareRasterizer.field_h &&
           param8 <= SoftwareRasterizer.field_k &&
@@ -138,16 +138,16 @@ final class lna {
           param8 + bd.field_i.field_p >= SoftwareRasterizer.field_j) {
           param4 = param4 & 65535;
           if (null == this.field_u) {
-            this.a(param4, param2, param3, 0, param7, param6, param8, param1, param0);
+            this.drawRestingCreature(param4, param2, param3, 0, param7, param6, param8, param1, param0);
           } else {
             stackIn_11_1 = (param0);
             this.field_x = stackIn_11_1;
-            this.b(9);
+            this.composeAnimatedCreatureSprite(9);
             ProgressDialog.field_U.setAsRasterTarget((byte) -105);
             if (this.field_x) {
               bd.field_i.flipHorizontal();
             }
-            this.a(param4, param3, param2, (byte) 110, param1, param6, param8, param7);
+            this.drawCreatureSpriteForTransform(param4, param3, param2, (byte) 110, param1, param6, param8, param7);
             if (param5 >= -8) {
               this.field_g = 117;
             }
@@ -156,7 +156,7 @@ final class lna {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final void drawCreatureThumbnail(int param0, int param1, int param2, int param3, int param4, int param5) {
         int var12 = 0;
         int var7;
         int var8;
@@ -166,12 +166,12 @@ final class lna {
         int var13;
         var13 = BachelorFridge.field_y;
         if (this.field_o) {
-          this.a(param1, param4, 0, param2, 16632, param5, param0);
+          this.drawCachedCreatureThumbnail(param1, param4, 0, param2, 16632, param5, param0);
           return;
         }
         this.field_a = new Sprite(160, 140);
         if (param3 != 8) {
-          this.b((byte) -93);
+          this.initializePartLayout((byte) -93);
         }
         this.field_a.bindAsRenderTarget();
         SoftwareRasterizer.clear();
@@ -204,10 +204,10 @@ final class lna {
         }
         ProgressDialog.field_U.setAsRasterTarget((byte) -8);
         this.field_o = true;
-        this.a(param1, param4, 0, param2, param3 ^ 16624, param5, param0);
+        this.drawCachedCreatureThumbnail(param1, param4, 0, param2, param3 ^ 16624, param5, param0);
     }
 
-    private final void b(byte param0) {
+    private final void initializePartLayout(byte param0) {
         int var3 = 0;
         kja dupTemp$0 = null;
         kja dupTemp$1 = null;
@@ -289,7 +289,7 @@ final class lna {
         }
     }
 
-    private final void a(int param0, int param1, int param2, byte param3, int param4, int param5, int param6) {
+    private final void drawScaledCreatureSprite(int param0, int param1, int param2, byte param3, int param4, int param5, int param6) {
         int var8 = param2 * bd.field_i.field_n / 4096;
         int var9 = bd.field_i.field_o * param5 / 4096;
         int var10 = 42 * param2 / 4096;
@@ -310,7 +310,7 @@ final class lna {
         }
     }
 
-    private final void b(int param0) {
+    private final void composeAnimatedCreatureSprite(int param0) {
         int var8 = 0;
         int var3;
         int var4;
@@ -434,182 +434,182 @@ final class lna {
         return;
     }
 
-    private final void a(int param0, boolean param1, int param2, int param3) {
+    private final void drawCreatureSpriteAtNativeSize(int param0, boolean param1, int param2, int param3) {
         int[] discarded$0 = null;
         if (param2 != 256) {
           Sprite var6 = (Sprite) null;
-          discarded$0 = this.a(2, -126, (Sprite) null, -110, false, 51, 115, (Sprite) null);
+          discarded$0 = this.findSpriteAnchorOffset(2, -126, (Sprite) null, -110, false, 51, 115, (Sprite) null);
         }
         bd.field_i.draw(-50 + param3, param0 - 50);
     }
 
-    private final void d(int param0) {
-        int[] var15 = this.a(16777215, 16711680, this.field_D[0], 16777215, true, param0 + 34, 16711680, this.field_D[8]);
+    private final void initializePartAnchorOffsets(int param0) {
+        int[] var15 = this.findSpriteAnchorOffset(16777215, 16711680, this.field_D[0], 16777215, true, param0 + 34, 16711680, this.field_D[8]);
         int[] var9 = var15;
         int[] var3 = var9;
         int[] var2 = var3;
         this.field_m = var15[0];
         this.field_n = var15[1];
-        int[] var16 = this.a(-1, 16776960, this.field_D[1], 16777215, true, param0 ^ 88, -256, this.field_D[8]);
+        int[] var16 = this.findSpriteAnchorOffset(-1, 16776960, this.field_D[1], 16777215, true, param0 ^ 88, -256, this.field_D[8]);
         int[] var10 = var16;
         int[] var4 = var10;
         var2 = var4;
         this.field_c = var16[0];
         this.field_p = var16[1];
-        int[] var17 = this.a(-1, 16776960, this.field_D[2], 16777215, false, 35, -256, this.field_D[8]);
+        int[] var17 = this.findSpriteAnchorOffset(-1, 16776960, this.field_D[2], 16777215, false, 35, -256, this.field_D[8]);
         int[] var11 = var17;
         int[] var5 = var11;
         var2 = var5;
         this.field_z = var17[param0];
         this.field_B = var17[0];
-        int[] var18 = this.a(-1, 61440, this.field_D[3], 15790320, false, param0 ^ 113, -16711936, this.field_D[8]);
+        int[] var18 = this.findSpriteAnchorOffset(-1, 61440, this.field_D[3], 15790320, false, param0 ^ 113, -16711936, this.field_D[8]);
         int[] var12 = var18;
         int[] var6 = var12;
         var2 = var6;
         this.field_r = var18[0];
         this.field_d = var18[1];
-        int[] var19 = this.a(16777215, 65535, this.field_D[9], 16777215, false, 80, 65535, this.field_D[8]);
+        int[] var19 = this.findSpriteAnchorOffset(16777215, 65535, this.field_D[9], 16777215, false, 80, 65535, this.field_D[8]);
         int[] var13 = var19;
         int[] var7 = var13;
         var2 = var7;
         this.field_e = var19[1];
         this.field_g = var19[0];
-        int[] var20 = this.a(16777215, 255, this.field_D[10], 16777215, false, 82, 255, this.field_D[9]);
+        int[] var20 = this.findSpriteAnchorOffset(16777215, 255, this.field_D[10], 16777215, false, 82, 255, this.field_D[9]);
         int[] var14 = var20;
         int[] var8 = var14;
         var2 = var8;
         this.field_w = var20[0];
         this.field_k = var20[1];
-        this.b((byte) -128);
+        this.initializePartLayout((byte) -128);
     }
 
-    final void c(int param0) {
+    final void advanceAnimation(int param0) {
         if (param0 != 11) {
-          this.a(-127, 96, -98, 71, 60, -114, 102, true, false);
+          this.drawRestingCreature(-127, 96, -98, 71, 60, -114, 102, true, false);
         }
         if (this.field_u != null) {
           this.field_u.b(param0 ^ 1);
         }
     }
 
-    final void a(int param0, int param1, int param2, byte param3, boolean param4, int param5, int param6, int param7) {
+    final void drawCreatureSpriteForTransform(int param0, int param1, int param2, byte param3, boolean param4, int param5, int param6, int param7) {
         int var10;
         var10 = BachelorFridge.field_y;
         if (param3 <= 107) {
-          this.a(4, 73, -8, (byte) 101, true, 21, -30, -80);
+          this.drawCreatureSpriteForTransform(4, 73, -8, (byte) 101, true, 21, -30, -80);
         }
         if (param0 == 0 &&
           param1 == 4096 &&
           param2 == 4096) {
-          this.a(param6, false, 256, param7);
+          this.drawCreatureSpriteAtNativeSize(param6, false, 256, param7);
         } else {
           if (!param4) {
-            this.a(param7, param6, param1, (byte) -24, param5, param2, param0);
+            this.drawScaledCreatureSprite(param7, param6, param1, (byte) -24, param5, param2, param0);
           } else {
-            this.a(param7, (byte) -23, param6);
+            this.drawCreatureSpriteDoubleSize(param7, (byte) -23, param6);
           }
         }
     }
 
-    final void a(byte param0, int param1, int param2) {
+    final void setCreatureAnimationState(byte param0, int param1, int param2) {
         int var5;
         var5 = BachelorFridge.field_y;
         if (param0 < 5) {
-          this.a(-81, true, 63, 27);
+          this.drawCreatureSpriteAtNativeSize(-81, true, 63, 27);
         }
         this.field_b = param1;
         this.field_t = param2;
         if (this.field_t == -1) {
-          this.a(false, this.field_b, 1, true, -1);
+          this.setAnimationSequence(false, this.field_b, 1, true, -1);
         } else {
           if (this.field_t != 0) {
             if (1 != this.field_t) {
               if (3 != this.field_t) {
                 if (2 == this.field_t) {
-                  this.a(false, this.field_b, 1, true, 2);
+                  this.setAnimationSequence(false, this.field_b, 1, true, 2);
                 } else {
                   if (this.field_t == 4) {
-                    this.a(false, this.field_b, 1, true, 4);
+                    this.setAnimationSequence(false, this.field_b, 1, true, 4);
                   } else {
                     if (this.field_t != 13) {
                       if (this.field_t != 6) {
                         if (7 == this.field_t) {
-                          this.a(false, this.field_b, 1, true, 3);
+                          this.setAnimationSequence(false, this.field_b, 1, true, 3);
                         } else {
                           if (15 != this.field_t) {
                             if (this.field_t != 9) {
                               if (this.field_t == 8) {
-                                this.a(false, this.field_b, 1, true, 7);
+                                this.setAnimationSequence(false, this.field_b, 1, true, 7);
                               } else {
                                 if (this.field_t != 10) {
                                   if (16 == this.field_t) {
-                                    this.a(false, this.field_b, 2, true, 3);
+                                    this.setAnimationSequence(false, this.field_b, 2, true, 3);
                                   } else {
                                     if (17 != this.field_t) {
                                       if (this.field_t != 18) {
                                         if (19 != this.field_t) {
                                           if (this.field_t != 20) {
                                             if (this.field_t == 5) {
-                                              this.a(false, this.field_b, 1, true, 6);
+                                              this.setAnimationSequence(false, this.field_b, 1, true, 6);
                                             }
                                           } else {
-                                            this.a(false, 7, 1, true, 10);
+                                            this.setAnimationSequence(false, 7, 1, true, 10);
                                           }
                                         } else {
-                                          this.a(true, this.field_b, 1, true, 6);
+                                          this.setAnimationSequence(true, this.field_b, 1, true, 6);
                                         }
                                       } else {
-                                        this.a(false, this.field_b, 1, true, 11);
+                                        this.setAnimationSequence(false, this.field_b, 1, true, 11);
                                       }
                                     } else {
-                                      this.a(false, this.field_b, 1, true, 10);
+                                      this.setAnimationSequence(false, this.field_b, 1, true, 10);
                                     }
                                   }
                                 } else {
-                                  this.a(false, this.field_b, 1, true, 9);
+                                  this.setAnimationSequence(false, this.field_b, 1, true, 9);
                                 }
                               }
                             } else {
-                              this.a(false, this.field_b, 1, true, 8);
+                              this.setAnimationSequence(false, this.field_b, 1, true, 8);
                             }
                           } else {
-                            this.a(false, this.field_b, 1, true, 1);
+                            this.setAnimationSequence(false, this.field_b, 1, true, 1);
                           }
                         }
                       } else {
-                        this.a(false, this.field_b, 1, true, 5);
+                        this.setAnimationSequence(false, this.field_b, 1, true, 5);
                       }
                     } else {
-                      this.a(false, this.field_b, 1, true, 3);
+                      this.setAnimationSequence(false, this.field_b, 1, true, 3);
                     }
                   }
                 }
               } else {
-                this.a(false, this.field_b, 2, true, 1);
+                this.setAnimationSequence(false, this.field_b, 2, true, 1);
               }
             } else {
-              this.a(false, this.field_b, 2, true, 1);
+              this.setAnimationSequence(false, this.field_b, 2, true, 1);
             }
           } else {
-            this.a(false, this.field_b, 1, true, 0);
+            this.setAnimationSequence(false, this.field_b, 1, true, 0);
           }
         }
     }
 
-    final Sprite e(int param0) {
-        this.b(9);
+    final Sprite composeAndGetAnimatedSprite(int param0) {
+        this.composeAnimatedCreatureSprite(9);
         int var2 = 29 % ((-16 - param0) / 42);
         return bd.field_i;
     }
 
-    private final void a(int param0, byte param1, int param2) {
+    private final void drawCreatureSpriteDoubleSize(int param0, byte param1, int param2) {
         vg.a(bd.field_i, param0 << 4, 22997, 0, 8192, param2 << 4, 8192, bd.field_i.field_o << 3, bd.field_i.field_n << 3);
         if (param1 != -23) {
           this.field_v = false;
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, boolean param7, boolean param8) {
+    private final void drawRestingCreature(int param0, int param1, int param2, int param3, int param4, int param5, int param6, boolean param7, boolean param8) {
         int var10 = 0;
         int var11;
         int var12;
@@ -689,19 +689,19 @@ final class lna {
           if ((param0 == 0 ||
             param0 == 65536) &&
             4096 == param2) {
-            this.a(param6, false, 256, param4);
+            this.drawCreatureSpriteAtNativeSize(param6, false, 256, param4);
             return;
           }
           if (param7) {
-            this.a(param4, (byte) -23, param6);
+            this.drawCreatureSpriteDoubleSize(param4, (byte) -23, param6);
           } else {
-            this.a(param4, param6, param2, (byte) -73, param5, param1, param0);
+            this.drawScaledCreatureSprite(param4, param6, param2, (byte) -73, param5, param1, param0);
           }
           return;
         }
     }
 
-    private final int[] a(int param0, int param1, Sprite param2, int param3, boolean param4, int param5, int param6, Sprite param7) {
+    private final int[] findSpriteAnchorOffset(int param0, int param1, Sprite param2, int param3, boolean param4, int param5, int param6, Sprite param7) {
         int var17 = 0;
         int[] stackIn_16_0 = null;
         RuntimeException stackIn_19_0 = null;
@@ -776,7 +776,7 @@ final class lna {
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    private final void drawCachedCreatureThumbnail(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var8 = param1 * this.field_a.field_n / 4096;
         if (param4 != 16632) {
           return;
@@ -798,7 +798,7 @@ final class lna {
         field_C = null;
     }
 
-    lna(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10) {
+    CreatureSpriteRenderer(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10) {
         this.field_l = new int[14];
         this.field_l[6] = param6;
         this.field_l[7] = param7;
@@ -815,15 +815,15 @@ final class lna {
         this.field_l[0] = param0;
         this.field_l[11] = param8;
         while (!this.field_A) {
-          this.a(8);
+          this.loadCreaturePartSprites(8);
         }
         bd.field_i = new Sprite(220, 300);
         this.field_s = 0;
-        this.d(1);
-        this.b((byte) -69);
+        this.initializePartAnchorOffsets(1);
+        this.initializePartLayout((byte) -69);
         jha.field_g.drawText("?", 0, jha.field_g.field_u, 16777215, 65793);
         ProgressDialog.field_U.setAsRasterTarget((byte) 121);
-        this.a(false, 0, 1, true, -1);
+        this.setAnimationSequence(false, 0, 1, true, -1);
     }
 
     static {

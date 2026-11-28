@@ -107,24 +107,24 @@ final class sa extends pu {
 
     final static void d(int param0) {
         int stackIn_12_0 = 0;
-        ema stackIn_19_0 = null;
+        LobbyPlayerEntry stackIn_19_0 = null;
         boolean stackIn_20_1 = false;
-        ema stackIn_99_0 = null;
+        LobbyPlayerEntry stackIn_99_0 = null;
         boolean stackIn_100_1 = false;
         RuntimeException decompiledCaughtException = null;
         BitPacketBuffer var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;
         Object var3_ref = null;
-        ema var3_ref_ema = null;
+        LobbyPlayerEntry var3_ref_ema = null;
         int var3 = 0;
         long var3_long = 0L;
         int var4 = 0;
         uha var4_ref_uha = null;
         int var5 = 0;
-        ema var7 = null;
+        LobbyPlayerEntry var7 = null;
         int var8 = 0;
-        ema var8_ref_ema = null;
+        LobbyPlayerEntry var8_ref_ema = null;
         int var9 = 0;
         int var10 = 0;
         int var11 = 0;
@@ -132,22 +132,22 @@ final class sa extends pu {
         uha var14 = null;
         uha var15 = null;
         String var16 = null;
-        ema var17 = null;
+        LobbyPlayerEntry var17 = null;
         String var18 = null;
         String var19 = null;
-        ema var20 = null;
+        LobbyPlayerEntry var20 = null;
         Object var21 = null;
-        ema var22 = null;
-        ema var23 = null;
-        ema var24 = null;
+        LobbyPlayerEntry var22 = null;
+        LobbyPlayerEntry var23 = null;
+        LobbyPlayerEntry var24 = null;
         String var25 = null;
         String var26 = null;
         Object var27 = null;
         uha var27_ref = null;
         uha var28 = null;
         uha var29 = null;
-        ema var3_ref_emaLifetime1;
-        ema var3_ref_emaLifetime2;
+        LobbyPlayerEntry var3_ref_emaLifetime1;
+        LobbyPlayerEntry var3_ref_emaLifetime2;
         int var3Lifetime1;
         int var3Lifetime2;
         int var3Lifetime3;
@@ -185,11 +185,11 @@ final class sa extends pu {
               stackIn_12_0 = (var16.equals("")) ? 0 : 1;
               var9 = stackIn_12_0;
               if (var17 == null) {
-                var8_ref_ema = new ema(var18, var19, var3_long);
+                var8_ref_ema = new LobbyPlayerEntry(var18, var19, var3_long);
                 iga.field_c.a(var8_ref_ema, param0 + 98, var3_long);
               } else {
                 if (var9 != 0) {
-                  var17.a(var18, param0 + 7, var19);
+                  var17.setNames(var18, param0 + 7, var19);
                 }
               }
               var8_ref_ema.field_Cb = f.correctedCurrentTimeMillis((byte) 73) - (long)((PacketBuffer) ((Object) var1)).readInt(-59);
@@ -201,7 +201,7 @@ final class sa extends pu {
               var8_ref_ema.field_Gb = var10 >> 1;
               var8_ref_ema.field_Kb = ((PacketBuffer) ((Object) var1)).readUnsignedByte(param0 ^ -16711930);
               var8_ref_ema.field_xb = ((PacketBuffer) ((Object) var1)).readUnsignedByte(16711935);
-              BattleScreen.a((byte) 101, var8_ref_ema);
+              BattleScreen.insertSortedSocialEntry((byte) 101, var8_ref_ema);
               return;
             }
             if (var2 == 6) {
@@ -225,11 +225,11 @@ final class sa extends pu {
               return;
             }
             if (var2 == 7) {
-              var3_ref_ema = (ema) (aa.field_l.beginForward((byte) 90));
+              var3_ref_ema = (LobbyPlayerEntry) (aa.field_l.beginForward((byte) 90));
               while (var3_ref_ema != null) {
                 var3_ref_ema.unlink(false);
                 var3_ref_ema.unlinkSecondary(0);
-                var3_ref_ema = (ema) (aa.field_l.nextForward(param0 + 7));
+                var3_ref_ema = (LobbyPlayerEntry) (aa.field_l.nextForward(param0 + 7));
               }
               DialogMessagePane.field_J = 0;
               return;
@@ -298,7 +298,7 @@ final class sa extends pu {
                     var26 = ((PacketBuffer) ((Object) var1)).readString(param0 - 26);
                     var7 = ImageProducerRasterBuffer.a(var3_longLifetime2, 28791);
                     if (var7 == null) {
-                      var7 = new ema(var25, var26, var3_longLifetime2);
+                      var7 = new LobbyPlayerEntry(var25, var26, var3_longLifetime2);
                       wi.field_i.a(var7, param0 + 98, var3_longLifetime2);
                       SnowAnimation.field_w.field_Rb = SnowAnimation.field_w.field_Rb + 1;
                     }
@@ -371,7 +371,7 @@ final class sa extends pu {
                     var23.field_Mb = DiveBomberAnimation.field_x;
                     var23.field_yb = var5Lifetime1Lifetime1;
                   }
-                  BattleScreen.a((byte) 63, var23);
+                  BattleScreen.insertSortedSocialEntry((byte) 63, var23);
                 }
                 return;
               }
@@ -386,7 +386,7 @@ final class sa extends pu {
                 } else {
                   var22.field_wb = true;
                 }
-                BattleScreen.a((byte) 56, var22);
+                BattleScreen.insertSortedSocialEntry((byte) 56, var22);
               }
               return;
             }
@@ -404,13 +404,13 @@ final class sa extends pu {
             SpiltMilkSpecial.a(var28, 0);
             return;
           }
-          var3_ref_emaLifetime1 = (ema) (bia.field_g.beginForward((byte) 90));
+          var3_ref_emaLifetime1 = (LobbyPlayerEntry) (bia.field_g.beginForward((byte) 90));
           while (var3_ref_emaLifetime1 != null) {
             var3_ref_emaLifetime1.unlink(false);
             var3_ref_emaLifetime1.unlinkSecondary(0);
-            var3_ref_emaLifetime1 = (ema) (bia.field_g.nextForward(0));
+            var3_ref_emaLifetime1 = (LobbyPlayerEntry) (bia.field_g.nextForward(0));
           }
-          var3_ref_emaLifetime2 = (ema) (iga.field_c.b((byte) -73));
+          var3_ref_emaLifetime2 = (LobbyPlayerEntry) (iga.field_c.b((byte) -73));
           while (var3_ref_emaLifetime2 != null) {
             if (var3_ref_emaLifetime2.field_wb ||
               var3_ref_emaLifetime2.field_Ob) {
@@ -419,9 +419,9 @@ final class sa extends pu {
                 DialogMessagePane.field_J = DialogMessagePane.field_J - 1;
               }
               var3_ref_emaLifetime2.field_wb = false;
-              BattleScreen.a((byte) 38, var3_ref_emaLifetime2);
+              BattleScreen.insertSortedSocialEntry((byte) 38, var3_ref_emaLifetime2);
             }
-            var3_ref_emaLifetime2 = (ema) (iga.field_c.a(param0 - 25170));
+            var3_ref_emaLifetime2 = (LobbyPlayerEntry) (iga.field_c.a(param0 - 25170));
           }
           if (var2 == 1 &&
             null != SnowAnimation.field_w) {

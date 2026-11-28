@@ -78,7 +78,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           } else {
             if (!this.field_mb) {
               if (5 != param2.statusCode) {
-                var5.addActionButton(7, ina.field_s, -1);
+                var5.addActionButton(7, AchievementsMenu.field_s, -1);
               } else {
                 var5.addActionButton(7, AccountNameAvailabilityValidator.field_h, 11);
                 var5.addActionButton(7, ContentTransitionDialog.field_ab, 17);

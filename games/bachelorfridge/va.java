@@ -21,7 +21,7 @@ final class va {
           SoftwareRasterizer.fillRectangle(244, 198, 367, 141, 0);
           if (null == oja.field_f) {
             if (null != MidiNoteMask.field_f) {
-              MidiNoteMask.field_f.drawParagraph(ema.field_Ab, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
+              MidiNoteMask.field_f.drawParagraph(LobbyPlayerEntry.field_Ab, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
             return;
           }
@@ -34,7 +34,7 @@ final class va {
             var6.draw(245, 199);
           } else {
             if (null != MidiNoteMask.field_f) {
-              MidiNoteMask.field_f.drawParagraph(ema.field_Ab, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
+              MidiNoteMask.field_f.drawParagraph(LobbyPlayerEntry.field_Ab, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
           }
           if (DreamsAnimation.field_A < LoginPanel.field_E) {

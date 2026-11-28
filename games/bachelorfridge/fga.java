@@ -3,12 +3,12 @@
  */
 final class fga extends TileEffect {
     static int field_f;
-    private vca field_g;
+    private FloatingNotice field_g;
     static ResourceArchive field_h;
 
     final void a(int param0, boolean param1, int param2) {
         if (!param1) {
-          this.field_g = (vca) null;
+          this.field_g = (FloatingNotice) null;
         }
     }
 
@@ -16,7 +16,7 @@ final class fga extends TileEffect {
         if (param0 <= 21) {
           return true;
         }
-        return this.field_g.b(false);
+        return this.field_g.advanceAndCheckFinished(false);
     }
 
     final static void a(int param0, byte param1) {
@@ -42,7 +42,7 @@ final class fga extends TileEffect {
     fga(BattleScreen param0, int param1, int param2, int param3) {
         super(param0, param1, param2);
         try {
-          this.field_g = new vca(ActorAnimation.field_u, Integer.toString(param3), 16736256, 20, 30, 50);
+          this.field_g = new FloatingNotice(ActorAnimation.field_u, Integer.toString(param3), 16736256, 20, 30, 50);
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "fga.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
@@ -50,11 +50,11 @@ final class fga extends TileEffect {
 
     final void a(int param0, int param1, int param2) {
         if (param1 == 0) {
-          this.field_g.a(32 + param0, param2 + 64, false);
+          this.field_g.drawAt(32 + param0, param2 + 64, false);
           return;
         }
         this.a(112, -105, -15);
-        this.field_g.a(32 + param0, param2 + 64, false);
+        this.field_g.drawAt(32 + param0, param2 + 64, false);
     }
 
     public static void a(boolean param0) {

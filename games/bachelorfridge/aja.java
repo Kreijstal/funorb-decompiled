@@ -67,7 +67,7 @@ final class aja extends pv {
             } else {
               this.field_f.field_u = this.field_f.field_u - 1;
             }
-            this.field_f.field_v.a((byte) 49, this.field_f.field_g.field_o.field_b, 15);
+            this.field_f.field_v.setCreatureAnimationState((byte) 49, this.field_f.field_g.field_o.field_b, 15);
           }
           this.field_f.field_n = this.c((byte) -92);
           return false;
@@ -79,7 +79,7 @@ final class aja extends pv {
           } else {
             this.field_f.field_u = this.field_f.field_u - 1;
           }
-          this.field_f.field_v.a((byte) 49, this.field_f.field_g.field_o.field_b, 15);
+          this.field_f.field_v.setCreatureAnimationState((byte) 49, this.field_f.field_g.field_o.field_b, 15);
         }
         this.field_f.field_n = this.c((byte) -92);
         return false;

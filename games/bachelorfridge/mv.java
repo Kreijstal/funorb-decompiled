@@ -86,7 +86,7 @@ class mv extends AnimationNode {
                           }
                         }
                       }
-                      this.field_l.field_s.a(-1907, 20);
+                      this.field_l.field_s.shakeBoardOrigin(-1907, 20);
                       ((ChangeAllCreaturesHealthEffect) (var4_ref)).apply(var3, this.field_l.field_h, 12);
                     } else {
                       if (var4_ref instanceof SetTileTerrainEffect) {
@@ -247,7 +247,7 @@ class mv extends AnimationNode {
             return true;
           }
           if (var6 == this.field_j) {
-            mk.a(var8_ref.field_n, -101);
+            CreatureProfileDialog.playMoveSound(var8_ref.field_n, -101);
           }
           if (this.field_j == 25 &&
             !this.field_k.d((byte) -70)) {
@@ -294,7 +294,7 @@ class mv extends AnimationNode {
               return false;
             }
             var5.playAnimation(-1, var8_ref.field_o);
-            PizzaArenaTheme.e(49, var5.field_s.field_o.field_e);
+            PizzaArenaTheme.playAngryCreatureVoice(49, var5.field_s.field_o.field_e);
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

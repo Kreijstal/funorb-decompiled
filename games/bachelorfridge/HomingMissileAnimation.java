@@ -145,12 +145,12 @@ final class HomingMissileAnimation extends EventAnimation {
     final void c(int param0) {
         int var2 = 0;
         CreatureActor var3_ref_ad = null;
-        aj var4 = null;
+        IntPoint var4 = null;
         int var5 = 0;
         int var6 = 0;
         int[] var7 = null;
         int var8 = 0;
-        aj var10 = null;
+        IntPoint var10 = null;
         int var3 = 0;
         int var9 = BachelorFridge.field_y;
         if (fn.field_m == this.field_z) {

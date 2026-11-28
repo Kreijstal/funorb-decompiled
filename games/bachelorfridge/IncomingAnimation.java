@@ -215,9 +215,9 @@ final class IncomingAnimation extends EventAnimation {
     }
 
     final void c(int param0) {
-        aj var7 = null;
-        aj var5 = null;
-        aj var6 = null;
+        IntPoint var7 = null;
+        IntPoint var5 = null;
+        IntPoint var6 = null;
         int var2 = 0;
         int var4 = BachelorFridge.field_y;
         if (param0 > -10) {
@@ -243,7 +243,7 @@ final class IncomingAnimation extends EventAnimation {
 
     final static void f(int param0) {
         int var1 = (FullscreenFocusCanvas.field_b - 640) / 2;
-        int var2 = saa.field_b * saa.field_b;
+        int var2 = FridgeInterface.field_b * FridgeInterface.field_b;
         int var3 = var2 - lfa.field_q * lfa.field_q;
         MoveInfoPanel.field_e.a(-94 + (-120 + SoftwareRasterizer.field_c), param0 ^ 31336, 199, -(param0 * var3 / var2) + var1, 90);
         FullHealSpecial.field_r.a(-4 + (SoftwareRasterizer.field_c - 120), 31407, 438, 438 * var3 / var2 + 202 + var1, 0);

@@ -94,15 +94,15 @@ abstract class bf extends IntrusiveNode {
     }
 
     final static void a(int param0, boolean param1, byte param2) {
-        ik var5 = null;
+        PlayerContextMenu var5 = null;
         String var6_ref_String = null;
         int var6 = 0;
         int var7 = 0;
         nea var3 = SplitSpecial.b(0, param0, param1);
         int var4 = 6 / ((-4 - param2) / 36);
-        ik var5Lifetime1;
+        PlayerContextMenu var5Lifetime1;
         if (var3 != null) {
-          NetworkGameClient.field_u.a(117, false);
+          NetworkGameClient.field_u.addCurrentGamePlayerActions(117, false);
           var5 = NetworkGameClient.field_u;
           var6_ref_String = cd.field_p;
           var5.field_a.a(var6_ref_String, true, 5);

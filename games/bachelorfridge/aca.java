@@ -47,7 +47,7 @@ final class aca extends TileEffect {
             var2_ref.field_p = via.a(var3, (byte) 125) >> 12;
             var2_ref.field_k = -((via.a(var3, (byte) 109) >> 12) + 20);
             var2_ref.field_g = ft.a(var3, (byte) -128) >> 12;
-            var2_ref.b(true);
+            var2_ref.update(true);
             stackIn_10_0 = var2_ref.field_h;
             if (var4 == 0) {
               if (stackIn_10_0 < 0) {
@@ -79,7 +79,7 @@ final class aca extends TileEffect {
             var2_refLifetime1.field_p = via.a(var3Lifetime1, (byte) 125) >> 12;
             var2_refLifetime1.field_k = -((via.a(var3Lifetime1, (byte) 109) >> 12) + 20);
             var2_refLifetime1.field_g = ft.a(var3Lifetime1, (byte) -128) >> 12;
-            var2_refLifetime1.b(true);
+            var2_refLifetime1.update(true);
             stackIn_29_0 = var2_refLifetime1.field_h;
             if (var4 == 0) {
               if (stackIn_29_0 < 0) {
@@ -109,7 +109,7 @@ final class aca extends TileEffect {
           var2_refLifetime2.field_p = via.a(var3Lifetime2, (byte) 125) >> 12;
           var2_refLifetime2.field_k = -((via.a(var3Lifetime2, (byte) 109) >> 12) + 20);
           var2_refLifetime2.field_g = ft.a(var3Lifetime2, (byte) -128) >> 12;
-          var2_refLifetime2.b(true);
+          var2_refLifetime2.update(true);
           stackIn_43_0 = var2_refLifetime2.field_h;
           if (var4 == 0) {
             if (stackIn_43_0 < 0) {

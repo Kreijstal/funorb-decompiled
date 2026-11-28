@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fs {
+final class BattleSessionController {
     static int[] field_e;
     private boolean field_c;
     private BattleState field_d;
@@ -9,7 +9,7 @@ final class fs {
     private BattleScreen field_b;
     boolean field_a;
 
-    final void a(int param0, int param1) {
+    final void startBattleSession(int param0, int param1) {
         int var5 = 0;
         BattleCreature[] var4;
         int var6;
@@ -32,13 +32,13 @@ final class fs {
           this.field_d.write(RaiseEvent.field_t, (byte) 123);
           RaiseEvent.field_t.position = 0;
           dj.field_c.field_h.read(-2, RaiseEvent.field_t);
-          this.c(15467);
+          this.syncBattleScreenFromState(15467);
         } else {
           StandardContentDialog.field_fb.writeCipheredByte(68, (byte) 108);
           StandardContentDialog.field_fb.writeByte(param1, 0);
         }
         if (param0 != 0) {
-          fs.releaseStatics((byte) 97);
+          BattleSessionController.releaseStatics((byte) 97);
         }
     }
 
@@ -49,14 +49,14 @@ final class fs {
         field_e = null;
     }
 
-    final void b(int param0) {
+    final void sendOnlineBattleCommand(int param0) {
         if (!this.field_a) {
           return;
         }
         StandardContentDialog.field_fb.writeCipheredByte(param0, (byte) 125);
     }
 
-    private final void c(int param0) {
+    private final void syncBattleScreenFromState(int param0) {
         int stackIn_9_0 = 0;
         int var2;
         int var3;
@@ -84,33 +84,33 @@ final class fs {
         this.field_b.field_h.field_Q = var5;
         this.field_b.field_h.field_M = var4;
         if (2 == this.field_b.field_h.field_o) {
-          this.field_b.c(640, var4, var5);
+          this.field_b.showControlVictoryWarning(640, var4, var5);
         }
         if (var7 != 0) {
-          this.field_b.l(-112);
+          this.field_b.initializeBoardAndRosterActors(-112);
         }
         this.field_b.field_M = 0;
         this.field_b.field_m = true;
         this.field_b.field_k = var6;
         if (param0 != 15467) {
-          this.d(-52);
+          this.markPlayerExitedBattle(-52);
         }
         this.field_b.field_Y = new CreatureOrder[7];
         this.field_b.field_u = var6;
         this.field_b.field_p = var6 - 500;
         if (!this.field_b.field_h.field_N) {
-          this.field_b.f((byte) 50);
+          this.field_b.resetBattleAnimationClock((byte) 50);
         }
-        this.field_b.d((byte) 96);
+        this.field_b.prepareBattleOrders((byte) 96);
         if (AccountRequestState.field_a &&
           this.field_b.field_h.field_e == 0) {
           this.field_b.field_h.endMatch(true, 0);
-          this.field_b.e(param0 - 15528);
+          this.field_b.showBattleResults(param0 - 15528);
         }
         this.field_b.clearCreatureSelection(10);
     }
 
-    final void d(int param0) {
+    final void markPlayerExitedBattle(int param0) {
         if (!this.field_a) {
           return;
         }
@@ -119,9 +119,9 @@ final class fs {
         int var2 = -10 / ((param0 + 61) / 49);
     }
 
-    final void b(byte param0) {
+    final void sendBattleExitCommand(byte param0) {
         if (param0 != 27) {
-          this.b((byte) 78);
+          this.sendBattleExitCommand((byte) 78);
         }
         if (!this.field_a) {
           return;
@@ -129,7 +129,7 @@ final class fs {
         StandardContentDialog.field_fb.writeCipheredByte(61, (byte) 127);
     }
 
-    final void d(byte param0) {
+    final void reportBattleCompletion(byte param0) {
         int var2;
         BitPacketBuffer var3;
         int var4;
@@ -158,12 +158,12 @@ final class fs {
           }
         } else {
           if (0 == this.field_b.field_M) {
-            this.field_b.c(false);
+            this.field_b.beginOrderEntryPhase(false);
           }
         }
     }
 
-    final void a(boolean param0, CreatureOrder[] param1, int param2) {
+    final void submitBattleOrders(boolean param0, CreatureOrder[] param1, int param2) {
         int fieldTemp$1 = 0;
         int var4_int = 0;
         int var5 = 0;
@@ -189,7 +189,7 @@ final class fs {
             StandardContentDialog.field_fb.writeLengthByte((byte) 83, var5Lifetime1);
           } else {
             this.field_d.submitPlayerOrders(param1, 0, (byte) -31);
-            this.c(15467);
+            this.syncBattleScreenFromState(15467);
             RaiseEvent.field_t.position = 0;
             this.field_d.writeTurnUpdates(RaiseEvent.field_t, -1);
             this.field_d.clearOrders((byte) -111);
@@ -200,7 +200,7 @@ final class fs {
             this.field_b.field_cb = false;
           }
           if (param0) {
-            this.a((byte) -74);
+            this.resetBattleCompletionReport((byte) -74);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -217,7 +217,7 @@ final class fs {
         }
     }
 
-    fs(BattleScreen param0, boolean param1) {
+    BattleSessionController(BattleScreen param0, boolean param1) {
         BattleState var3 = null;
         try {
           this.field_b = param0;
@@ -236,7 +236,7 @@ final class fs {
         }
     }
 
-    final static wda[][] a(int param0) {
+    final static wda[][] createDefaultFridgeTiles(int param0) {
         int var2 = 0;
         int var3 = 0;
         wda[][] var1;
@@ -247,7 +247,7 @@ final class fs {
         var6 = new wda[6][10];
         var1 = var6;
         if (param0 != 1) {
-          fs.a(11);
+          BattleSessionController.createDefaultFridgeTiles(11);
         }
         for (var2 = 0; 6 > var2; var2++) {
           for (var3 = 0; var3 < 10; var3++) {
@@ -282,7 +282,7 @@ final class fs {
         return var1;
     }
 
-    final void a(byte param0) {
+    final void resetBattleCompletionReport(byte param0) {
         this.field_c = false;
         int var2 = -64 / ((39 - param0) / 35);
     }

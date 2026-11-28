@@ -35,20 +35,20 @@ final class bg extends BoardChange {
     final static void a(int param0) {
         aja.field_p = null;
         qc.field_b = null;
-        lna.field_q = true;
+        CreatureSpriteRenderer.field_q = true;
         ChangeCreatureStatOrHealthEffect.field_k = null;
-        bi.field_h = null;
+        IconButtonMenuScreen.field_h = null;
         int var1 = -34 / ((-5 - param0) / 54);
-        if (lna.field_C == null) {
+        if (CreatureSpriteRenderer.field_C == null) {
           BoardChangeAnimation.field_k = null;
           return;
         }
         DisableSpecial.field_r = qk.field_q;
-        HailAnimation.field_A = lna.field_C;
+        HailAnimation.field_A = CreatureSpriteRenderer.field_C;
         HailAnimation.field_A.field_ab = -1;
         HailAnimation.field_A.field_G = -1;
         qk.field_q = null;
-        lna.field_C = null;
+        CreatureSpriteRenderer.field_C = null;
         BoardChangeAnimation.field_k = null;
     }
 

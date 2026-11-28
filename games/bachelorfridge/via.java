@@ -221,7 +221,7 @@ final class via implements WidgetRenderer {
         try {
           var10 = (CharSequence) ((Object) param1);
           if (!HazmatSpecial.a(0, var10)) {
-            stackIn_4_0 = mk.field_f;
+            stackIn_4_0 = CreatureProfileDialog.field_f;
             return stackIn_4_0;
           }
           if (2 != um.field_c) {

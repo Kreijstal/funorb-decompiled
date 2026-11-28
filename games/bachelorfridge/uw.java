@@ -16,7 +16,7 @@ final class uw extends DualLinkNode {
           TriangleRasterizer.useRasterClip();
           SoftwareRasterizer.clear();
           WhirlpoolDigest.field_d = 0;
-          tc.b(-8144);
+          WidgetRenderStyle.drawDepthSortedModels(-8144);
           var2 = var1.copy();
           if (param0 != 65536) {
             field_o = (MusicTrack) null;

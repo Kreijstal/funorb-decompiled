@@ -5,7 +5,7 @@ final class fw extends IntrusiveNode {
     int field_k;
     static IndexedSprite field_f;
     int field_g;
-    static jd field_i;
+    static MenuSelectionState field_i;
     static ResourceArchive field_j;
     static long field_l;
     static pd[] field_h;
@@ -192,7 +192,7 @@ final class fw extends IntrusiveNode {
     }
 
     static {
-        field_i = new jd(1);
+        field_i = new MenuSelectionState(1);
         field_h = new pd[50];
     }
 }

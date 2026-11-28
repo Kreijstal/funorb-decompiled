@@ -6,7 +6,7 @@ final class wb extends lw {
 
     final static boolean a(int param0, int param1, boolean param2, int param3) {
         if (null != NetworkGameClient.field_u &&
-          NetworkGameClient.field_u.a(true)) {
+          NetworkGameClient.field_u.isPlayerContextMenuOpen(true)) {
           di.c(-87);
           return true;
         }
@@ -19,7 +19,7 @@ final class wb extends lw {
         if (SuperSpeedAllEvent.d(2)) {
           return true;
         }
-        if (tc.a(param1, param0, param3, param2)) {
+        if (WidgetRenderStyle.dispatchActiveWidgetInput(param1, param0, param3, param2)) {
           return true;
         }
         return false;
@@ -110,8 +110,8 @@ final class wb extends lw {
         int var14 = 0;
         int var15 = 0;
         int var16 = 0;
-        ik var17 = null;
-        ik var18 = null;
+        PlayerContextMenu var17 = null;
+        PlayerContextMenu var18 = null;
         var16 = BachelorFridge.field_y;
         try {
           stackIn_3_0 = RageAnimation.field_w.field_xb;
@@ -125,7 +125,7 @@ final class wb extends lw {
           if (2 != um.field_c &&
             um.field_c != 1) {
             RageAnimation.field_w.field_u = false;
-            RageAnimation.field_w.field_xb.field_wb.field_Z = ema.field_Ab;
+            RageAnimation.field_w.field_xb.field_wb.field_Z = LobbyPlayerEntry.field_Ab;
             MouseInputHandler.a((byte) -126, RageAnimation.field_w.field_wb);
             return;
           }

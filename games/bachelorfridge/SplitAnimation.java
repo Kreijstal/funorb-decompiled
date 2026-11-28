@@ -28,7 +28,7 @@ final class SplitAnimation extends EventAnimation {
         if (var2.isDown(105)) {
           return;
         }
-        this.screen.a(21915, this.screen.getCreatureActor(var2, -23990));
+        this.screen.splitCreatureActor(21915, this.screen.getCreatureActor(var2, -23990));
         EventEffect var3 = (EventEffect) (this.field_y.effects.beginForward((byte) 90));
         al.a(88, this.field_y.moveId);
         int var4 = 96 / ((param0 + 68) / 50);

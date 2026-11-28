@@ -26,7 +26,7 @@ final class ia extends pv {
           return true;
         }
         if (1 == this.field_g) {
-          this.field_f.field_v.a((byte) 77, this.field_f.field_g.field_o.field_b, 0);
+          this.field_f.field_v.setCreatureAnimationState((byte) 77, this.field_f.field_g.field_o.field_b, 0);
           LevitateEvent.c(3, this.field_f.field_g.field_o.field_e);
           if (param0) {
             return false;

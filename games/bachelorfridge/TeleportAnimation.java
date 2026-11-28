@@ -81,7 +81,7 @@ final class TeleportAnimation extends EventAnimation {
           if (var3 instanceof MoveCreatureEffect) {
             var5 = (MoveCreatureEffect) (var3);
             var6 = var5.target.resolveCreatureView(-27449, this.screen);
-            this.screen.a(var5.field_i, var6, (byte) -106, var5.field_l);
+            this.screen.moveCreatureToTile(var5.field_i, var6, (byte) -106, var5.field_l);
           } else {
             var3.apply(var8, this.screen.field_h, 12);
           }
@@ -102,7 +102,7 @@ final class TeleportAnimation extends EventAnimation {
         if (param0 > -114) {
           TeleportAnimation.e(-92);
         }
-        gs.field_f.a((byte) 79);
+        gs.field_f.snapshotFridgeForSave((byte) 79);
         if (!AttackUpAllAnimation.e(-29919)) {
           StandardContentDialog.field_fb.writeCipheredByte(79, (byte) 103);
         }

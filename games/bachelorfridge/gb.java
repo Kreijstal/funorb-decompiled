@@ -75,7 +75,7 @@ final class gb extends IntrusiveNode {
         int var2_int = param0 > 0 ? (param0 + 0 << 8) / 255 : 0;
         int var3 = 137 * var2_int >> 8;
         ada.field_p.drawOpaque(-var3, 0);
-        gs.field_f.a(param1 ^ 16777213, -var3 + 137, false);
+        gs.field_f.drawFridgeInterface(param1 ^ 16777213, -var3 + 137, false);
         if (au.field_b) {
           if (!bf.field_f) {
             var4 = 20;

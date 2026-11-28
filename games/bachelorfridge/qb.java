@@ -71,10 +71,10 @@ class qb extends k {
           var5 = var14Lifetime1[1];
           var6 = var14Lifetime1[2];
           stackIn_8_0 = this.field_o;
-          if (bi.field_g == this.field_p) {
+          if (IconButtonMenuScreen.field_g == this.field_p) {
             stackIn_9_1 = param1;
           } else {
-            stackIn_9_1 = param1 * this.field_p / bi.field_g;
+            stackIn_9_1 = param1 * this.field_p / IconButtonMenuScreen.field_g;
           }
           var7 = stackIn_8_0 * stackIn_9_1;
           if (hh.field_d != this.field_o) {
@@ -208,7 +208,7 @@ class qb extends k {
             ula.field_f = stackIn_37_0 + stackIn_38_1;
           }
           GasCloudSpecial.field_q = FridgeCreature.field_w - (ula.field_f >> 1);
-          fw.field_i.a(param4, param3 ^ -86, rh.a(mk.field_p, (byte) -126, gd.field_m), 0);
+          fw.field_i.initializeMenuSelection(param4, param3 ^ -86, rh.a(CreatureProfileDialog.field_p, (byte) -126, gd.field_m), 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pfa {
+final class CreatureDetailsPanel {
     private jj field_a;
     private jj[] field_e;
     private CreatureActor field_f;
@@ -10,14 +10,14 @@ final class pfa {
     private UiComponent field_d;
     boolean field_b;
 
-    final static int c(int param0) {
+    final static int getMessagePanelWidth(int param0) {
         if (param0 != 26858) {
           return -90;
         }
         return rj.field_i - RaiseSpecial.field_p;
     }
 
-    final static void b(int param0) {
+    final static void drawMessagePanelRows(int param0) {
         int var3 = 0;
         int stackIn_16_0 = 0;
         String stackIn_22_0 = null;
@@ -121,7 +121,7 @@ final class pfa {
             }
           }
           if (param0 != 1) {
-            pfa.releaseStatics(false);
+            CreatureDetailsPanel.releaseStatics(false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -131,7 +131,7 @@ final class pfa {
         }
     }
 
-    final void a(int param0, CreatureActor param1) {
+    final void setCreature(int param0, CreatureActor param1) {
         try {
           this.field_f = param1;
           if (param0 != 0) {
@@ -142,7 +142,7 @@ final class pfa {
         }
     }
 
-    private final void a(byte param0) {
+    private final void buildPanelControls(byte param0) {
         int var3_int = 0;
         int var2;
         int var5;
@@ -178,7 +178,7 @@ final class pfa {
         var4.field_sb = 36;
     }
 
-    private final void a(Sprite param0, int param1, int param2, int param3, int param4, int param5) {
+    private final void drawClippedStatBar(Sprite param0, int param1, int param2, int param3, int param4, int param5) {
         int var7_int = 0;
         int var8 = 0;
         int var9 = BachelorFridge.field_y;
@@ -186,7 +186,7 @@ final class pfa {
           var7_int = 0;
           if (param2 > -127) {
             Sprite var10 = (Sprite) null;
-            this.a((Sprite) null, -51, -127, -118, 95, -32);
+            this.drawClippedStatBar((Sprite) null, -51, -127, -118, 95, -32);
           }
           for (var8 = 0; param1 > var8; var8++) {
             var7_int = var7_int + ResizableModalDialog.field_Q[var8];
@@ -199,7 +199,7 @@ final class pfa {
         }
     }
 
-    final void d(int param0) {
+    final void close(int param0) {
         this.field_b = false;
         if (param0 != 15204352) {
           this.field_f = (CreatureActor) null;
@@ -209,11 +209,11 @@ final class pfa {
     public static void releaseStatics(boolean param0) {
         field_g = null;
         if (param0) {
-          pfa.releaseStatics(false);
+          CreatureDetailsPanel.releaseStatics(false);
         }
     }
 
-    final boolean a(int param0) {
+    final boolean updateControls(int param0) {
         int var2 = 0;
         int var3;
         var3 = BachelorFridge.field_y;
@@ -238,7 +238,7 @@ final class pfa {
         return true;
     }
 
-    final void a(boolean param0) {
+    final void draw(boolean param0) {
         Sprite stackIn_42_0 = null;
         int stackIn_42_1 = 0;
         int stackIn_42_2 = 0;
@@ -270,7 +270,7 @@ final class pfa {
         var10 = this.field_f.field_s;
         var13 = var10;
         ula.field_h.draw(120, 120);
-        this.field_f.field_f.a(this.field_f.field_f.field_x, param0, 2048, 2048, 0, -119, 256, 130, 104);
+        this.field_f.field_f.drawCreature(this.field_f.field_f.field_x, param0, 2048, 2048, 0, -119, 256, 130, 104);
         MassPoisonSpecial.field_s.draw(280, 180);
         jha.field_g.drawCentred(AlphaWidgetContainer.field_G[2], 334, 194, 15204352, -1);
         WidgetWrapper.field_z.drawCentred(AlphaWidgetContainer.field_G[2], 334, 194, 65793, -1);
@@ -280,10 +280,10 @@ final class pfa {
         WidgetWrapper.field_z.drawCentred(AlphaWidgetContainer.field_G[0], 334, 252, 65793, -1);
         jha.field_g.drawCentred(AlphaWidgetContainer.field_G[1], 328, 280, 51233, -1);
         WidgetWrapper.field_z.drawCentred(AlphaWidgetContainer.field_G[1], 328, 280, 65793, -1);
-        this.a(dt.field_a, var10.field_k[2], -128, 400, 174, 2);
-        this.a(DualLinkDeque.field_b, var10.field_k[3], -128, 400, 204, 3);
-        this.a(HomingMissileEvent.field_s, var10.field_k[0], -128, 400, 236, 0);
-        this.a(GzipDecompressor.field_b, var10.field_k[1], -128, 400, 263, 1);
+        this.drawClippedStatBar(dt.field_a, var10.field_k[2], -128, 400, 174, 2);
+        this.drawClippedStatBar(DualLinkDeque.field_b, var10.field_k[3], -128, 400, 204, 3);
+        this.drawClippedStatBar(HomingMissileEvent.field_s, var10.field_k[0], -128, 400, 236, 0);
+        this.drawClippedStatBar(GzipDecompressor.field_b, var10.field_k[1], -128, 400, 263, 1);
         ce.a(true, 16776960, 155, var13.field_n, 320, true);
         jha.field_g.drawCentred(DelegatingCanvas.field_a, 390, 368, 16776960, -1);
         WidgetWrapper.field_z.drawCentred(DelegatingCanvas.field_a, 390, 368, 65793, -1);
@@ -354,7 +354,7 @@ final class pfa {
             var15 = al.a(109, this.field_e[var12].field_zb);
             var5 = 640;
             var6 = 480;
-            var7 = 4 + mk.field_p;
+            var7 = 4 + CreatureProfileDialog.field_p;
             var8 = gd.field_m + 4;
             ByteArrayPoolSupport.a(this.field_f.field_s.getAttackDamageMultiplier(var15, -5313), var7, var15, (byte) 74, var8, var5, var6);
           }
@@ -366,19 +366,19 @@ final class pfa {
           var16 = pna.field_zb[this.field_f.field_s.statusId].description;
           var5Lifetime1 = CreatureActor.field_h.maxLineWidth(var16, 200) + 10;
           var6Lifetime1 = CreatureActor.field_h.measureWrappedHeight(var16, 200, 0) + (CreatureActor.field_h.field_F << 1);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(mk.field_p + 17, 4 + gd.field_m, var5Lifetime1 + 6, var6Lifetime1, 10, 65793, 128);
-          CreatureActor.field_h.drawText(var3, 20 + (mk.field_p + 4), 20 + gd.field_m, 0, -1);
-          CreatureActor.field_h.drawParagraph(var16, 4 + (mk.field_p + 20), gd.field_m + 24, 200, 200, 0, -1, 0, 0, 0);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(CreatureProfileDialog.field_p + 17, 4 + gd.field_m, var5Lifetime1 + 6, var6Lifetime1, 10, 65793, 128);
+          CreatureActor.field_h.drawText(var3, 20 + (CreatureProfileDialog.field_p + 4), 20 + gd.field_m, 0, -1);
+          CreatureActor.field_h.drawParagraph(var16, 4 + (CreatureProfileDialog.field_p + 20), gd.field_m + 24, 200, 200, 0, -1, 0, 0, 0);
         }
         return;
     }
 
-    pfa(BattleScreen param0, UiComponent param1, CreatureActor param2) {
+    CreatureDetailsPanel(BattleScreen param0, UiComponent param1, CreatureActor param2) {
         try {
           this.field_c = param0;
-          this.a(0, param2);
+          this.setCreature(0, param2);
           this.field_b = true;
-          this.a((byte) 26);
+          this.buildPanelControls((byte) 26);
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "pfa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

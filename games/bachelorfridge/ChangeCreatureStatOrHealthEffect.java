@@ -287,7 +287,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
             FullscreenFocusCanvas.field_a = new UiComponent(0L, param1);
             FullscreenFocusCanvas.field_a.field_Z = sv.field_b;
             SoundCache.field_a.a(-1, FullscreenFocusCanvas.field_a);
-            stackIn_31_0 = cia.a(0) ? 1 : 0;
+            stackIn_31_0 = BattleParticle.isLobbyConnectionReady(0) ? 1 : 0;
           }
           if (stackIn_31_0 != 0 &&
             !AlphaWidgetContainer.field_I) {

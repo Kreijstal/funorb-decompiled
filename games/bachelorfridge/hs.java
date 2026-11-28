@@ -9,7 +9,7 @@ final class hs {
     private su field_e;
 
     final static boolean a(int param0) {
-        if (!lna.field_q) {
+        if (!CreatureSpriteRenderer.field_q) {
           return false;
         }
         int var1 = 114 % ((param0 - 0) / 55);

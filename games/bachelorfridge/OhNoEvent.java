@@ -41,7 +41,7 @@ final class OhNoEvent extends SpecialEvent {
         lf.field_b = null;
         DefaultWidgetRenderer.field_h = null;
         BuffVendorAnimation.field_C = null;
-        ik.field_h = null;
+        PlayerContextMenu.field_h = null;
         nia.field_l = null;
         PacketBuffer.field_f = null;
         BattleState.field_I = null;
@@ -72,7 +72,7 @@ final class OhNoEvent extends SpecialEvent {
         ProxyAuthenticationRequiredException.field_a = null;
         DebouncedFieldValidator.field_b = null;
         qna.field_l = null;
-        pfa.field_g = null;
+        CreatureDetailsPanel.field_g = null;
         cba.field_c = null;
         ff.field_u = null;
         MusicPatch.field_g = (IndexedSprite[][]) null;

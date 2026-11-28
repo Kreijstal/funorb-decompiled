@@ -42,7 +42,7 @@ final class uc extends pv {
         if (this.field_g != 1) {
           return false;
         }
-        this.field_f.field_v.a((byte) 107, this.field_f.field_g.field_o.field_b, 2);
+        this.field_f.field_v.setCreatureAnimationState((byte) 107, this.field_f.field_g.field_o.field_b, 2);
         c.a(1220394217, this.field_f.field_g.field_o.field_e);
         return false;
     }

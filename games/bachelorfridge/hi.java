@@ -62,16 +62,16 @@ final class hi {
         var5 = BachelorFridge.field_y;
         try {
           var2_int = param1.length;
-          ik.field_d = new int[2 + var2_int];
-          ik.field_d[0] = 50;
+          PlayerContextMenu.field_d = new int[2 + var2_int];
+          PlayerContextMenu.field_d[0] = 50;
           var3 = 590;
-          ik.field_d[1 + var2_int] = var3;
+          PlayerContextMenu.field_d[1 + var2_int] = var3;
           if (!param0) {
             field_a = (lda) null;
           }
           for (var4 = var2_int; 0 < var4; var4--) {
             var3 = var3 - param1[var4 - 1];
-            ik.field_d[var4] = var3;
+            PlayerContextMenu.field_d[var4] = var3;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -14,11 +14,11 @@ final class ValidatedTextField extends TextInputWidget implements FieldValidator
           return null;
         }
         if (param0 == 16) {
-          ha.a(gd.field_m, mk.field_p - (this.field_P - this.width), false);
+          ha.a(gd.field_m, CreatureProfileDialog.field_p - (this.field_P - this.width), false);
           return this.tooltip;
         }
         this.field_P = 104;
-        ha.a(gd.field_m, mk.field_p - (this.field_P - this.width), false);
+        ha.a(gd.field_m, CreatureProfileDialog.field_p - (this.field_P - this.width), false);
         return this.tooltip;
     }
 
@@ -47,7 +47,7 @@ final class ValidatedTextField extends TextInputWidget implements FieldValidator
     final void updateMouseOver(int param0, int param1, UiWidget param2, int param3) {
         try {
           super.updateMouseOver(param0, param1, param2, param3);
-          this.field_P = mk.field_p - this.x - param0;
+          this.field_P = CreatureProfileDialog.field_p - this.x - param0;
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "vn.O(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jd {
+final class MenuSelectionState {
     boolean field_b;
     private int field_h;
     private int field_f;
@@ -12,15 +12,15 @@ final class jd {
     private int field_i;
     int field_e;
 
-    final boolean b(byte param0) {
+    final boolean isRightKey(byte param0) {
         if (param0 == -73) {
           return 97 == this.field_h ? true : false;
         }
-        this.a(false, -83, -3, 33);
+        this.initializeMenuSelection(false, -83, -3, 33);
         return 97 == this.field_h ? true : false;
     }
 
-    final static void a(boolean param0, byte param1) {
+    final static void drawChatOverlayWidgets(boolean param0, byte param1) {
         if (lfa.field_q <= 0) {
           if (ld.field_p > 0) {
             if (w.field_e) {
@@ -84,7 +84,7 @@ final class jd {
         field_d = (String[]) null;
     }
 
-    final void b(int param0, int param1) {
+    final void setKeyboardSelection(int param0, int param1) {
         if (this.field_f == 0) {
           this.field_g = param1;
           this.field_c = false;
@@ -101,15 +101,15 @@ final class jd {
         this.field_i = -59;
     }
 
-    final boolean b(int param0) {
+    final boolean isPointerPressed(int param0) {
         if (param0 == 0) {
           return 0 != this.field_f ? true : false;
         }
-        this.c(-72);
+        this.isLeftKey(-72);
         return 0 != this.field_f ? true : false;
     }
 
-    final void a(int param0, int param1) {
+    final void handleHorizontalMenuKeys(int param0, int param1) {
         this.field_b = false;
         this.field_h = 0;
         this.field_a = 0;
@@ -151,7 +151,7 @@ final class jd {
               }
             }
             if (param1 >= -116) {
-              this.a(true, -61, 69, -124);
+              this.initializeMenuSelection(true, -61, 69, -124);
             }
             return;
           }
@@ -177,7 +177,7 @@ final class jd {
             }
             this.field_c = false;
             if (param1 >= -116) {
-              this.a(true, -61, 69, -124);
+              this.initializeMenuSelection(true, -61, 69, -124);
             }
             return;
           }
@@ -202,10 +202,10 @@ final class jd {
         if (param1 < -116) {
           return;
         }
-        this.a(true, -61, 69, -124);
+        this.initializeMenuSelection(true, -61, 69, -124);
     }
 
-    final boolean d(int param0) {
+    final boolean isHomeKey(int param0) {
         if (param0 == -9907) {
           return 102 == this.field_h ? true : false;
         }
@@ -220,7 +220,7 @@ final class jd {
         field_d = null;
     }
 
-    final void a(boolean param0) {
+    final void resetSelectionEvents(boolean param0) {
         this.field_b = false;
         this.field_a = 0;
         if (param0) {
@@ -237,7 +237,7 @@ final class jd {
         }
     }
 
-    final boolean a(int param0) {
+    final boolean isEndKey(int param0) {
         if (param0 == -1) {
           return this.field_h == 103 ? true : false;
         }
@@ -245,7 +245,7 @@ final class jd {
         return this.field_h == 103 ? true : false;
     }
 
-    final void b(boolean param0) {
+    final void handleVerticalMenuKeys(boolean param0) {
         this.field_a = 0;
         this.field_b = false;
         this.field_h = 0;
@@ -253,7 +253,7 @@ final class jd {
           this.field_h = gf.field_k;
           if (this.field_f != 0) {
             if (!param0) {
-              this.b(true);
+              this.handleVerticalMenuKeys(true);
             }
           } else {
             if (98 == gf.field_k) {
@@ -265,7 +265,7 @@ final class jd {
               this.field_g = this.field_g - 1;
             }
             if (!param0) {
-              this.b(true);
+              this.handleVerticalMenuKeys(true);
             }
           }
         } else {
@@ -279,7 +279,7 @@ final class jd {
             this.field_g = this.field_g - 1;
           }
           if (!param0) {
-            this.b(true);
+            this.handleVerticalMenuKeys(true);
           }
         }
         if (0 != this.field_f) {
@@ -296,7 +296,7 @@ final class jd {
         this.field_c = false;
     }
 
-    final boolean e(int param0) {
+    final boolean isSelectionActivated(int param0) {
         if (param0 != 0) {
           return true;
         }
@@ -312,7 +312,7 @@ final class jd {
         return true;
     }
 
-    final void a(boolean param0, int param1, int param2, int param3) {
+    final void initializeMenuSelection(boolean param0, int param1, int param2, int param3) {
         this.field_c = param0 ? true : false;
         if (param1 < 43) {
           return;
@@ -325,7 +325,7 @@ final class jd {
         this.field_g = param3;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void updatePointerSelection(int param0, int param1, int param2) {
         if (this.field_e <= param2) {
           throw new IllegalArgumentException();
         }
@@ -485,12 +485,12 @@ final class jd {
         this.field_c = true;
     }
 
-    final boolean c(int param0) {
+    final boolean isLeftKey(int param0) {
         int var2 = -34 % ((param0 - 70) / 41);
         return this.field_h == 96 ? true : false;
     }
 
-    jd(int param0) {
+    MenuSelectionState(int param0) {
         this.field_c = false;
         this.field_g = 0;
         this.field_e = param0;

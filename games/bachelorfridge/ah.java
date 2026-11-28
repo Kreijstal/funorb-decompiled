@@ -63,7 +63,7 @@ final class ah extends tia {
             this.field_n.addLast(var8, true);
           }
         }
-        BattleScreen.a((byte) 116, this.field_n, this.field_f, this.field_g);
+        BattleScreen.updateParticleList((byte) 116, this.field_n, this.field_f, this.field_g);
         return true;
     }
 

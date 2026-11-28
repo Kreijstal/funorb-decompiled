@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aj {
+final class IntPoint {
     int field_c;
     int field_a;
     static String field_b;
 
-    final static IndexedSprite a(int param0, int param1, int param2, ResourceArchive param3) {
+    final static IndexedSprite loadIndexedSprite(int param0, int param1, int param2, ResourceArchive param3) {
         RuntimeException var4 = null;
         IndexedSprite stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -18,7 +18,7 @@ final class aj {
             return null;
           }
           if (param2 != 0) {
-            aj.a((byte) -31, -21);
+            IntPoint.findTrackedStatusBitIndex((byte) -31, -21);
           }
           stackIn_6_0 = InvincibleSpecial.b(param2 - 32124);
           return stackIn_6_0;
@@ -36,7 +36,7 @@ final class aj {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void setCoordinates(int param0, int param1, int param2) {
         this.field_a = param2;
         this.field_c = param1;
         if (param0 != -1) {
@@ -53,7 +53,7 @@ final class aj {
         field_b = null;
     }
 
-    final static int a(byte param0, int param1) {
+    final static int findTrackedStatusBitIndex(byte param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -65,7 +65,7 @@ final class aj {
         try {
           if (param0 != -20) {
             var4 = (ResourceArchive) null;
-            aj.a(-51, -127, 29, (ResourceArchive) null);
+            IntPoint.loadIndexedSprite(-51, -127, 29, (ResourceArchive) null);
           }
           var2_int = 0;
           while (true) {
@@ -88,19 +88,19 @@ final class aj {
         }
     }
 
-    aj(int param0, int param1) {
-        this.a(-1, param0, param1);
+    IntPoint(int param0, int param1) {
+        this.setCoordinates(-1, param0, param1);
     }
 
-    aj(aj param0) {
+    IntPoint(IntPoint param0) {
         try {
-          this.a(-1, param0.field_c, param0.field_a);
+          this.setCoordinates(-1, param0.field_c, param0.field_a);
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "aj.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isAccountNameCheckPending(byte param0) {
         int var1 = 74 / ((11 - param0) / 63);
         return !ut.field_m.a(false) ? true : false;
     }

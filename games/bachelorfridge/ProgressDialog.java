@@ -144,7 +144,7 @@ final class ProgressDialog extends ResizableModalDialog {
             var6 = SetTileTerrainEffect.a(80, var2_int);
             var7 = vc.a(var2_int, 3, -16306);
             var8 = dha.a((byte) -38, var2_int);
-            var9 = FridgeCreature.a(false, var2_int);
+            var9 = FridgeCreature.readStatModifierIndex(false, var2_int);
             var10 = vc.a(var2_int, 15, -16306);
             if (1 != var6) {
               if (2 != var6) {

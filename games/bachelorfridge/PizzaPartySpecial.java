@@ -67,7 +67,7 @@ final class PizzaPartySpecial extends SpecialOrder {
                     DiveBomberAnimation.a(10, param0.field_w, -2147483648) <= 3) {
                     fieldTemp$0 = var4.field_u;
                     var4.field_u = var4.field_u + 1;
-                    var4.field_s[fieldTemp$0] = new aj(var12, var13);
+                    var4.field_s[fieldTemp$0] = new IntPoint(var12, var13);
                   }
                 }
               }

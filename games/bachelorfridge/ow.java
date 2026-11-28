@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ow extends BoardChange {
-    private aj[] field_m;
+    private IntPoint[] field_m;
     static String field_n;
 
     final void applyForAnimation(BoardChangeAnimation param0, int param1) {
@@ -69,11 +69,11 @@ final class ow extends BoardChange {
 
     final void writePayload(PacketBuffer param0, byte param1) {
         int var5 = 0;
-        aj[] var3 = null;
+        IntPoint[] var3 = null;
         int var4 = 0;
-        aj var6 = null;
+        IntPoint var6 = null;
         int var7 = 0;
-        aj[] var8 = null;
+        IntPoint[] var8 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -105,7 +105,7 @@ final class ow extends BoardChange {
         }
     }
 
-    ow(aj[] param0, int param1) {
+    ow(IntPoint[] param0, int param1) {
         int var3_int = 0;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -113,7 +113,7 @@ final class ow extends BoardChange {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
         try {
-          this.field_m = new aj[param1];
+          this.field_m = new IntPoint[param1];
           this.field_j = 9;
           for (var3_int = 0; var3_int < param1; var3_int++) {
             this.field_m[var3_int] = param0[var3_int];
@@ -135,11 +135,11 @@ final class ow extends BoardChange {
 
     final void applyToBattle(boolean param0, BattleState param1) {
         int var4 = 0;
-        aj[] var3 = null;
-        aj var5 = null;
+        IntPoint[] var3 = null;
+        IntPoint var5 = null;
         BattleCreature var6 = null;
         int var7 = 0;
-        aj[] var8 = null;
+        IntPoint[] var8 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -158,7 +158,7 @@ final class ow extends BoardChange {
             param1.tiles[var5.field_c][var5.field_a].field_j = 2;
           }
           if (param0) {
-            this.field_m = (aj[]) null;
+            this.field_m = (IntPoint[]) null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -193,9 +193,9 @@ final class ow extends BoardChange {
         try {
           this.field_j = 9;
           var2_int = param0.readUnsignedByte(16711935);
-          this.field_m = new aj[var2_int];
+          this.field_m = new IntPoint[var2_int];
           for (var3 = 0; var2_int > var3; var3++) {
-            this.field_m[var3] = new aj(param0.readUnsignedByte(16711935), param0.readUnsignedByte(16711935));
+            this.field_m[var3] = new IntPoint(param0.readUnsignedByte(16711935), param0.readUnsignedByte(16711935));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

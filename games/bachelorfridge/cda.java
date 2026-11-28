@@ -9,7 +9,7 @@ final class cda {
         if (param0 != 0) {
           return (PcmStreamMixer) null;
         }
-        return saa.field_a;
+        return FridgeInterface.field_a;
     }
 
     final static void a(int param0, PacketBuffer param1, PlatformTaskDispatcher param2, boolean param3) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tc {
+final class WidgetRenderStyle {
     private int field_d;
     Sprite[] field_c;
     private int field_e;
@@ -11,10 +11,10 @@ final class tc {
     private int field_a;
     private int field_f;
 
-    final static boolean a(int param0, int param1, int param2, boolean param3) {
+    final static boolean dispatchActiveWidgetInput(int param0, int param1, int param2, boolean param3) {
         if (param3) {
           gs var5 = (gs) null;
-          tc.a(false, (gs) null);
+          WidgetRenderStyle.getChatMessageColor(false, (gs) null);
         }
         if (AlphaWidgetContainer.field_I) {
           return ao.field_d.processKeyInput(dla.field_j, (byte) 7, gf.field_k);
@@ -31,7 +31,7 @@ final class tc {
         return GzipDecompressor.a(param2, 1, param1);
     }
 
-    final void a(int param0, tc param1) {
+    final void copyStyleTo(int param0, WidgetRenderStyle param1) {
         if (param0 != 8) {
           return;
         }
@@ -49,7 +49,7 @@ final class tc {
         }
     }
 
-    final tc a(byte param0, int param1) {
+    final WidgetRenderStyle setVerticalOffset(byte param0, int param1) {
         this.field_d = param1;
         if (param0 != 0) {
           this.field_d = 23;
@@ -57,7 +57,7 @@ final class tc {
         return this;
     }
 
-    final tc a(Sprite[] param0, byte param1) {
+    final WidgetRenderStyle setBackgroundSprites(Sprite[] param0, byte param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -65,7 +65,7 @@ final class tc {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -40) {
-            tc.a(-101, -18);
+            WidgetRenderStyle.sendPendingClientRecords(-101, -18);
           }
           this.field_c = param0;
           return this;
@@ -83,7 +83,7 @@ final class tc {
         }
     }
 
-    final static void b(int param0) {
+    final static void drawDepthSortedModels(int param0) {
         int var15 = 0;
         int var17_int = 0;
         int var18 = 0;
@@ -136,9 +136,9 @@ final class tc {
             var8 = aca.field_g[9] >> 2;
             var9 = aca.field_g[10] >> 2;
             var10_int = aca.field_g[11] >> 2;
-            var11 = dl.field_j[3] * var8 + (var9 * dl.field_j[4] + dl.field_j[5] * var10_int) >> 14;
-            var12 = var10_int * dl.field_j[8] + dl.field_j[6] * var8 + dl.field_j[7] * var9 >> 14;
-            var13 = dl.field_j[11] * var10_int + dl.field_j[9] * var8 + dl.field_j[10] * var9 >> 14;
+            var11 = BattleResultsMenu.field_j[3] * var8 + (var9 * BattleResultsMenu.field_j[4] + BattleResultsMenu.field_j[5] * var10_int) >> 14;
+            var12 = var10_int * BattleResultsMenu.field_j[8] + BattleResultsMenu.field_j[6] * var8 + BattleResultsMenu.field_j[7] * var9 >> 14;
+            var13 = BattleResultsMenu.field_j[11] * var10_int + BattleResultsMenu.field_j[9] * var8 + BattleResultsMenu.field_j[10] * var9 >> 14;
             var2[var3] = var13 * var7 + var6 * var12 + var11 * var5 >> 16;
           }
           var3Lifetime1 = aca.field_g[9] >> 8;
@@ -148,10 +148,10 @@ final class tc {
           var7Lifetime1 = 0;
           var8Lifetime1 = via.a(var6Lifetime1, (byte) 59) >> 8;
           var9Lifetime1 = ft.a(var6Lifetime1, (byte) -128) >> 8;
-          if (-1 != mk.field_p &&
+          if (-1 != CreatureProfileDialog.field_p &&
             gd.field_m != -1) {
             var9Lifetime1 = -128;
-            var7Lifetime1 = mk.field_p - 320;
+            var7Lifetime1 = CreatureProfileDialog.field_p - 320;
             var8Lifetime1 = -gd.field_m + 240;
           }
           var10 = 256.0 / Math.sqrt((double)(var9Lifetime1 * var9Lifetime1 + var8Lifetime1 * var8Lifetime1 + var7Lifetime1 * var7Lifetime1));
@@ -176,9 +176,9 @@ final class tc {
             var17 = gaa.field_i[var16];
             rda.a(var16, 11259);
             for (var18 = 0; 3 > var18; var18++) {
-              dl.field_j[var18] = dl.field_j[var18] + bd.field_l[var15][var18];
+              BattleResultsMenu.field_j[var18] = BattleResultsMenu.field_j[var18] + bd.field_l[var15][var18];
             }
-            pt.a(true, aca.field_g, var17, false, (byte) -121, false, dl.field_j);
+            pt.a(true, aca.field_g, var17, false, (byte) -121, false, BattleResultsMenu.field_j);
             cc.a(var7Lifetime1, var9Lifetime1, var13Lifetime1, var8Lifetime1, var17, (byte) -98, var14, var12Lifetime1);
           }
           return;
@@ -189,7 +189,7 @@ final class tc {
         }
     }
 
-    final void a(int param0) {
+    final void resetStyle(int param0) {
         this.field_h = 0;
         this.field_e = -1;
         this.field_f = 0;
@@ -202,7 +202,7 @@ final class tc {
         this.field_a = 256;
     }
 
-    final static boolean a(int param0, java.applet.Applet param1) {
+    final static boolean hasTutorialStatusMarker(int param0, java.applet.Applet param1) {
         try {
           int var5 = 0;
           String var2 = null;
@@ -226,7 +226,7 @@ final class tc {
             try {
               if (param0 != 24215) {
                 var8 = (gs) null;
-                tc.a(true, (gs) null);
+                WidgetRenderStyle.getChatMessageColor(true, (gs) null);
               }
               var2 = "tuhstatbut";
               var3 = (String) (JavaScriptBridge.callWithoutArguments(param1, "getcookies", (byte) 64));
@@ -263,7 +263,7 @@ final class tc {
         }
     }
 
-    final void a(int param0, wd param1, UiWidget param2, int param3, int param4) {
+    final void drawStyledWidget(int param0, wd param1, UiWidget param2, int param3, int param4) {
         BitmapFont stackIn_21_0 = null;
         String stackIn_21_1 = null;
         int stackIn_22_2 = 0;
@@ -363,7 +363,7 @@ final class tc {
         }
     }
 
-    final tc a(boolean param0, int param1) {
+    final WidgetRenderStyle setResetBeforeApplying(boolean param0, int param1) {
         this.field_b = param0 ? true : false;
         if (param1 != -2147483648) {
           this.field_c = (Sprite[]) null;
@@ -371,7 +371,7 @@ final class tc {
         return this;
     }
 
-    final tc b(byte param0, int param1) {
+    final WidgetRenderStyle setHorizontalOffset(byte param0, int param1) {
         if (param0 != -88) {
           this.field_f = 97;
         }
@@ -379,7 +379,7 @@ final class tc {
         return this;
     }
 
-    final void a(wd param0, int param1, UiWidget param2, byte param3, tc param4, int param5) {
+    final void applyStyleTo(wd param0, int param1, UiWidget param2, byte param3, WidgetRenderStyle param4, int param5) {
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
         String stackIn_27_2 = null;
@@ -392,8 +392,8 @@ final class tc {
         RuntimeException var7 = null;
         try {
           if (this.field_b) {
-            param4.a(param5, param0, param2, -118, param1);
-            param4.a(11);
+            param4.drawStyledWidget(param5, param0, param2, -118, param1);
+            param4.resetStyle(11);
           }
           if (this.field_a != -2147483648) {
             param4.field_a = this.field_a;
@@ -444,7 +444,7 @@ final class tc {
         }
     }
 
-    final tc b(int param0, int param1) {
+    final WidgetRenderStyle setTextColor(int param0, int param1) {
         if (param1 != -25251) {
           this.field_g = (Sprite) null;
         }
@@ -452,15 +452,15 @@ final class tc {
         return this;
     }
 
-    final tc c(int param0, int param1) {
+    final WidgetRenderStyle setTextShadowColor(int param0, int param1) {
         this.field_e = param1;
         if (param0 <= 113) {
-          return (tc) null;
+          return (WidgetRenderStyle) null;
         }
         return this;
     }
 
-    final static int a(boolean param0, gs param1) {
+    final static int getChatMessageColor(boolean param0, gs param1) {
         int var2_int = 0;
         int var3 = 0;
         int stackIn_16_0 = 0;
@@ -496,7 +496,7 @@ final class tc {
             }
           }
           if (param0) {
-            tc.a(104, 4);
+            WidgetRenderStyle.sendPendingClientRecords(104, 4);
           }
           stackIn_16_0 = var2_intLifetime1;
           return stackIn_16_0;
@@ -514,7 +514,7 @@ final class tc {
         }
     }
 
-    tc() {
+    WidgetRenderStyle() {
         this.field_d = -2147483648;
         this.field_c = null;
         this.field_b = false;
@@ -525,7 +525,7 @@ final class tc {
         this.field_e = -2;
     }
 
-    final static void a(int param0, int param1) {
+    final static void sendPendingClientRecords(int param0, int param1) {
         int var3 = 0;
         gea var4 = null;
         rg var5 = null;

@@ -36,7 +36,7 @@ final class nja {
                 if (dja.field_m > 0) {
                   dja.field_m = dja.field_m - 1;
                 } else {
-                  if (saa.field_b > ld.field_p) {
+                  if (FridgeInterface.field_b > ld.field_p) {
                     if (ld.field_p == 0) {
                       dj.a(0, true);
                     }
@@ -52,7 +52,7 @@ final class nja {
                 if (0 < dja.field_m) {
                   dja.field_m = dja.field_m - 1;
                 } else {
-                  if (lfa.field_q < saa.field_b) {
+                  if (lfa.field_q < FridgeInterface.field_b) {
                     if (lfa.field_q == 0) {
                       ft.a(2048);
                     }
@@ -68,7 +68,7 @@ final class nja {
               lfa.field_q = lfa.field_q - 1;
             } else {
               if (ld.field_p <= 0) {
-                if (dja.field_m < saa.field_b) {
+                if (dja.field_m < FridgeInterface.field_b) {
                   if (dja.field_m == 0) {
                     dj.a(param1 - 81, false);
                   }

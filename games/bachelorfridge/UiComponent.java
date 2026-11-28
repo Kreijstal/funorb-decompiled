@@ -666,7 +666,7 @@ class UiComponent extends UiNode {
             this.field_ib = 0;
           }
         }
-        stackIn_30_1 = (!on.field_x) && (SoftwareRasterizer.field_f <= mk.field_p) && (SoftwareRasterizer.field_h > mk.field_p) && (SoftwareRasterizer.field_j <= gd.field_m) && (gd.field_m < SoftwareRasterizer.field_k);
+        stackIn_30_1 = (!on.field_x) && (SoftwareRasterizer.field_f <= CreatureProfileDialog.field_p) && (SoftwareRasterizer.field_h > CreatureProfileDialog.field_p) && (SoftwareRasterizer.field_j <= gd.field_m) && (gd.field_m < SoftwareRasterizer.field_k);
         this.field_E = stackIn_30_1;
         if (LevitateEvent.field_t == 0) {
           this.field_ib = 0;
@@ -690,7 +690,7 @@ class UiComponent extends UiNode {
         if (this.field_ib != 0 &&
           this.field_ub) {
           this.field_rb = -param5 + (-this.field_S + gd.field_m);
-          this.field_kb = -param1 + mk.field_p - this.field_nb;
+          this.field_kb = -param1 + CreatureProfileDialog.field_p - this.field_nb;
           if (this.field_kb < 0) {
             this.field_kb = 0;
           }

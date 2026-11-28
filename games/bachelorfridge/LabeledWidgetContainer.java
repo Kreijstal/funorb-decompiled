@@ -103,7 +103,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
             field_K = (IndexedSprite) null;
           }
           if (SauceOfFlameAnimation.field_x.status != 1) {
-            eia.field_a = mk.field_o;
+            eia.field_a = CreatureProfileDialog.field_o;
           } else {
             try {
               dma.field_b = new BufferedSocket((java.net.Socket) (SauceOfFlameAnimation.field_x.result), cc.field_e);
@@ -121,7 +121,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;
-              eia.field_a = mk.field_o;
+              eia.field_a = CreatureProfileDialog.field_o;
               SauceOfFlameAnimation.field_x = null;
               return true;
             }

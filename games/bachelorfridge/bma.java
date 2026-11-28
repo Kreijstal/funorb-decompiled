@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bma extends cia {
+final class bma extends BattleParticle {
     static int field_u;
     int field_r;
     static String field_t;

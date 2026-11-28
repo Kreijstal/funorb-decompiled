@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class NetworkGameClient extends GameAppletShell {
-    static ik field_u;
+    static PlayerContextMenu field_u;
     private int field_t;
     private int field_l;
     private int field_m;
@@ -20,7 +20,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         field_q = null;
         field_u = null;
         if (param0 <= 97) {
-          field_u = (ik) null;
+          field_u = (PlayerContextMenu) null;
         }
     }
 
@@ -127,7 +127,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               laa.b(118);
             }
           } else {
-            if (!lna.field_f) {
+            if (!CreatureSpriteRenderer.field_f) {
               this.showErrorPage("reconnect", (byte) -48);
             }
             ih.e(param0 ^ 1);
@@ -176,11 +176,11 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (null != ByteArrayPoolSupport.field_c) {
           vc.field_a = ByteArrayPoolSupport.field_c.pollRotation((byte) -127);
         }
-        if (cia.a(0)) {
+        if (BattleParticle.isLobbyConnectionReady(0)) {
           var3 = 1200 * RemoveDefeatedCreatureEffect.a(0);
           if (this.field_s ||
             !(GasCloudAnimation.e(30) <= var3) &&
-            !(var3 >= FridgeCreature.e(-124))) {
+            !(var3 >= FridgeCreature.getInputTickCount(-124))) {
             this.field_s = false;
             vc.a((byte) -65);
             ih.e(10);
@@ -303,7 +303,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           sr.a(48);
           ut.d(-124);
           ChangeHealthAndStatusEffect.field_i = false;
-          MassPoisonSpecial.field_p = ema.field_Ab;
+          MassPoisonSpecial.field_p = LobbyPlayerEntry.field_Ab;
           SauceOfFlameAnimation.a(vs.field_c, -12472, FullscreenStatusDialog.field_T, Bzip2State.field_B, fi.field_n);
           if (FloodSpecial.field_p ||
             nj.field_i != null) {
@@ -450,7 +450,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 DateInputWidget.l(-71);
                 break;
               case 2:
-                FridgeScreen.c((byte) -60);
+                FridgeScreen.handleHighScoreResponse((byte) -60);
                 break;
               case 1:
                 p.c(-84);
@@ -664,7 +664,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             rg.a(35, 4);
           }
           if (SocketArchiveNetworkClient.field_p[4]) {
-            tc.a(5, -16482);
+            WidgetRenderStyle.sendPendingClientRecords(5, -16482);
           }
           if (SocketArchiveNetworkClient.field_p[5]) {
             HomingMissileEvent.c(-60, 6);

@@ -38,15 +38,15 @@ final class CreatureSelectPanel {
             }
             if (4 > var2) {
               if (var5 != null) {
-                var5.field_f.a(true, false, 2048, 2048, 0, -52, 256, 58 + var2 * 126, 64);
+                var5.field_f.drawCreature(true, false, 2048, 2048, 0, -52, 256, 58 + var2 * 126, 64);
                 if ((var4 != 0) &&
                   (var5 != null)) {
-                  var5.field_f.a(true, false, 2048, 2048, 0, -118, 256, 58 + (var2 - 4) * 126, 200);
+                  var5.field_f.drawCreature(true, false, 2048, 2048, 0, -118, 256, 58 + (var2 - 4) * 126, 200);
                 }
               }
             } else {
               if (var5 != null) {
-                var5.field_f.a(true, false, 2048, 2048, 0, -118, 256, 58 + (var2 - 4) * 126, 200);
+                var5.field_f.drawCreature(true, false, 2048, 2048, 0, -118, 256, 58 + (var2 - 4) * 126, 200);
               }
             }
           }
@@ -191,7 +191,7 @@ final class CreatureSelectPanel {
             if (var6 == 0) {
               if (var8 != null) {
                 var8.a(106);
-                var8.field_f.c(11);
+                var8.field_f.advanceAnimation(11);
               }
               var3++;
               continue;

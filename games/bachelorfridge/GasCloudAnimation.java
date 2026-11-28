@@ -911,12 +911,12 @@ final class GasCloudAnimation extends EventAnimation {
           rea.field_g = new UiComponent(0L, qs.field_m);
           rea.field_g.field_eb = nba.a(false, 2236962, 1, false, 16, 2236962);
           rea.field_g.field_L = 2;
-          ina.field_n = new UiComponent(0L, qs.field_m);
-          ina.field_n.field_eb = nba.a(false, 1513239, 1, false, 16, 1513239);
-          ina.field_n.field_L = 2;
+          AchievementsMenu.field_n = new UiComponent(0L, qs.field_m);
+          AchievementsMenu.field_n.field_eb = nba.a(false, 1513239, 1, false, 16, 1513239);
+          AchievementsMenu.field_n.field_L = 2;
           wv.field_l = new UiComponent(0L, rea.field_g);
           wv.field_l.a(dla.field_k, param0 ^ 30944);
-          ClientException.field_c = new UiComponent(0L, ina.field_n);
+          ClientException.field_c = new UiComponent(0L, AchievementsMenu.field_n);
           ClientException.field_c.a(dla.field_k, 41);
           var16 = gw.a("lobby", "button_mouseover", param2, param0 - 30928);
           SpecialOrder.field_o = new pna(kha.field_i, var12, qs.field_m, dla.field_k, 3, 2, lm.field_d, 3, rg.field_h);

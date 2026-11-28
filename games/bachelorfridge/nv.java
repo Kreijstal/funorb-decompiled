@@ -89,7 +89,7 @@ final class nv extends UiComponent {
               PetAttackSpecial.a(var5, gk.field_d, 110, (String) null, bd.field_k, param2);
               ob.a(IntrusiveDeque.field_a, (byte) -47, gk.field_d, var5, bd.field_k);
               OhNoAnimation.g(-26);
-              vca.c(true);
+              FloatingNotice.resetLobbyRequestThrottle(true);
             }
           } else {
             this.f((byte) -98);
@@ -150,7 +150,7 @@ final class nv extends UiComponent {
           jea.field_c = null;
           return true;
         }
-        if (!lna.field_q) {
+        if (!CreatureSpriteRenderer.field_q) {
           if (MoveOrder.field_k ||
             gf.field_k == 9 ||
             gf.field_k == 10 ||
@@ -161,7 +161,7 @@ final class nv extends UiComponent {
             if (!PlaceCreatureEffect.d((byte) 23)) {
               return false;
             }
-            lna.field_q = true;
+            CreatureSpriteRenderer.field_q = true;
             return true;
           }
           return false;
@@ -173,12 +173,12 @@ final class nv extends UiComponent {
         if (gf.field_k == 80 ||
           gf.field_k == 84) {
           var4 = 1;
-          lna.field_q = false;
+          CreatureSpriteRenderer.field_q = false;
         }
         if (gf.field_k == 13) {
           ClamsEvent.d(-125);
           var4 = 1;
-          lna.field_q = false;
+          CreatureSpriteRenderer.field_q = false;
         }
         return var4 != 0;
     }

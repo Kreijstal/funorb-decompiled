@@ -34,14 +34,14 @@ final class CreaturePoseAnimation extends AnimationNode {
         try {
           var1_int = 0;
           while (kaa.b(127)) {
-            fw.field_i.b(true);
-            if (!fw.field_i.e(0)) {
+            fw.field_i.handleVerticalMenuKeys(true);
+            if (!fw.field_i.isSelectionActivated(0)) {
               continue;
             }
             var1_int = 1;
           }
-          fw.field_i.a(rh.a(nfa.field_a, (byte) -128, jc.field_r), -119, rh.a(mk.field_p, (byte) -123, gd.field_m));
-          if (fw.field_i.e(0)) {
+          fw.field_i.updatePointerSelection(rh.a(nfa.field_a, (byte) -128, jc.field_r), -119, rh.a(CreatureProfileDialog.field_p, (byte) -123, gd.field_m));
+          if (fw.field_i.isSelectionActivated(0)) {
             var1_int = 1;
           }
           var2 = 0;

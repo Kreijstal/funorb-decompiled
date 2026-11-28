@@ -40,7 +40,7 @@ final class gaa extends lg {
           param1.field_e = 0;
           bga.field_l = new cc(var3_int, param1, param1);
           cea.field_h = new wk(var3_int, param1, param1, new oe());
-          var4 = CurryArenaTheme.a(128);
+          var4 = CurryArenaTheme.findDefaultQuickChatCategory(128);
           if (var4 == null) {
             var12 = (Throwable) null;
             SpiltMilkEvent.a(1, "QC2", (Throwable) null);
@@ -104,10 +104,10 @@ final class gaa extends lg {
         String var7 = null;
         var6 = BachelorFridge.field_y;
         try {
-          if (lna.field_C != null) {
+          if (CreatureSpriteRenderer.field_C != null) {
             return;
           }
-          lna.field_q = false;
+          CreatureSpriteRenderer.field_q = false;
           if (AlphaWidgetContainer.field_I) {
             var5 = kna.field_h;
           } else {
@@ -122,9 +122,9 @@ final class gaa extends lg {
           HailAnimation.field_A.field_G = (8355711 & uc.field_l.field_G >> 1) + SlowAllAnimation.field_w - ((SlowAllAnimation.field_w & 16711422) >> 1);
           HailAnimation.field_A.field_ab = ((uc.field_l.field_ab & 16711423) >> 1) - (8355711 & SlowAllAnimation.field_w >> 1) + SlowAllAnimation.field_w;
           HailAnimation.field_A.field_w = ((uc.field_l.field_w & 16711423) >> 1) + (-((SlowAllAnimation.field_w & 16711423) >> 1) + SlowAllAnimation.field_w);
-          lna.field_C = HailAnimation.field_A;
+          CreatureSpriteRenderer.field_C = HailAnimation.field_A;
           qk.field_q = DisableSpecial.field_r;
-          bi.field_h = new UiComponent(0L, param4);
+          IconButtonMenuScreen.field_h = new UiComponent(0L, param4);
           qc.field_b = new UiComponent(0L, param3);
           tga.field_m = new UiComponent(0L, (UiComponent) null);
           aja.field_p = new UiComponent(0L, param1);
@@ -138,8 +138,8 @@ final class gaa extends lg {
           aja.field_p.a(param2 ^ -56, DisableSpecial.field_r);
           BoardChangeAnimation.field_k = new UiComponent(0L, uc.field_l, FlySpecial.field_s);
           ChangeCreatureStatOrHealthEffect.field_k = new UiComponent(0L, uc.field_l);
-          bi.field_h.a(param2 ^ -56, qc.field_b);
-          bi.field_h.a(-1, tga.field_m);
+          IconButtonMenuScreen.field_h.a(param2 ^ -56, qc.field_b);
+          IconButtonMenuScreen.field_h.a(-1, tga.field_m);
           tga.field_m.a(param2 ^ -56, aja.field_p);
           tga.field_m.a(param2 ^ -56, BoardChangeAnimation.field_k);
           tga.field_m.a(-1, ChangeCreatureStatOrHealthEffect.field_k);
@@ -219,7 +219,7 @@ final class gaa extends lg {
     final void e(int param0) {
         ew.field_r.draw(this.field_g, this.field_f);
         SoftwareRasterizer.fillRoundedRectangleAlpha(this.field_g + 40, this.field_f + 20, this.field_d - 110, this.field_c - 30, 20, 65793, 64);
-        this.field_h.field_v.a(false, false, 2048, 2048, param0, -28, 256, 230, 150);
+        this.field_h.field_v.drawCreature(false, false, 2048, 2048, param0, -28, 256, 230, 150);
         if (this.field_j) {
           wq.a(1, 14, 300, 16777215, this.field_f + 10, 300, 65793, true, qi.field_a, 0, this.field_g + 54);
           laa.a(284, (byte) -56, 310, 16777215, lga.a(true, new String[]{this.field_h.field_g.field_o.field_h}, he.field_o), 65793);

@@ -81,7 +81,7 @@ final class DamageEffect extends EventEffect {
             this.field_k != 0) {
             var7.applyStatusAndRefreshTile((byte) 116, this.field_k);
             var7.recalculateCreatureStats(15);
-            var11.field_T.field_t[var6.ownerIndex] = sr.bitwiseOr(var10.field_T.field_t[var6.ownerIndex], 1L << aj.a((byte) -20, this.field_k));
+            var11.field_T.field_t[var6.ownerIndex] = sr.bitwiseOr(var10.field_T.field_t[var6.ownerIndex], 1L << IntPoint.findTrackedStatusBitIndex((byte) -20, this.field_k));
           }
           if (!var7.hasStatus(32, (byte) -117)) {
             if (this.field_k == 15) {
@@ -422,7 +422,7 @@ final class DamageEffect extends EventEffect {
             }
             var8.applyStatusAndRefreshTile((byte) 115, this.field_k);
             var8.recalculateCreatureStats(67);
-            param2.field_T.field_t[param1.ownerIndex] = sr.bitwiseOr(param2.field_T.field_t[param1.ownerIndex], 1L << aj.a((byte) -20, this.field_k));
+            param2.field_T.field_t[param1.ownerIndex] = sr.bitwiseOr(param2.field_T.field_t[param1.ownerIndex], 1L << IntPoint.findTrackedStatusBitIndex((byte) -20, this.field_k));
           }
           if (var8.statusId != 32) {
             if (15 == this.field_k) {
@@ -506,9 +506,9 @@ final class DamageEffect extends EventEffect {
         if (param0) {
           DamageEffect.b(true);
         }
-        int var1 = saa.field_b * saa.field_b;
+        int var1 = FridgeInterface.field_b * FridgeInterface.field_b;
         int var2 = -(FishRainSpecial.field_t * FishRainSpecial.field_t) + var1;
-        int var3 = fs.field_f + (pda.field_p - fs.field_f) * var2 / var1;
+        int var3 = BattleSessionController.field_f + (pda.field_p - BattleSessionController.field_f) * var2 / var1;
         SoundCache.field_a.a(120, 31407, 640, ce.field_t, var3);
         ActorAnimation.a(5, gba.field_Bb, 91, -24 + pda.field_p, lm.field_d, 0, 640);
     }
@@ -534,7 +534,7 @@ final class DamageEffect extends EventEffect {
           }
           var7 = param4.field_h.getSignedKnockbackDistance(var9, 126, param3, param0);
           if (var7 < param0) {
-            param4.a(-16007, this.target.resolveCreatureView(-27449, param4), 8);
+            param4.applyCreatureStatusWithNotice(-16007, this.target.resolveCreatureView(-27449, param4), 8);
           }
           if (var7 > 0) {
             stackIn_8_0 = new rka(param4, this.target, new CreatureRef(param2.field_s), param3, var7);

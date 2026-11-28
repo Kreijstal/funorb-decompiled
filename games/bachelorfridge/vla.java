@@ -71,7 +71,7 @@ final class vla extends mv {
         if (0 <= fieldTemp$0) {
           if (this.field_q == 25) {
             this.d((byte) -86);
-            mk.a(var6_ref.field_n, -114);
+            CreatureProfileDialog.playMoveSound(var6_ref.field_n, -114);
             if (15 != this.field_q) {
               if (this.field_q < 25) {
                 this.e(-32);

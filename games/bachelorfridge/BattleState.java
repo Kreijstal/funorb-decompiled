@@ -335,7 +335,7 @@ final class BattleState {
           for (var3_int = 0; this.playerCount > var3_int; var3_int++) {
             this.rosters[var3_int] = new PlayerRoster(var3_int);
             for (var4 = 0; var4 < 7; var4++) {
-              var5 = MoveInfoPanel.a(this, -51, param1);
+              var5 = MoveInfoPanel.decodeBattleCreature(this, -51, param1);
               if (var5 != null) {
                 this.rosters[var3_int].field_b[var4] = var5;
                 dupTemp$0 = this.rosters[var3_int];
@@ -513,7 +513,7 @@ final class BattleState {
         }
     }
 
-    final void setTerrainAtTilePositions(int param0, aj[] param1, int param2, byte param3) {
+    final void setTerrainAtTilePositions(int param0, IntPoint[] param1, int param2, byte param3) {
         int discarded$0 = 0;
         int var5_int = 0;
         RuntimeException stackIn_21_0 = null;
@@ -895,7 +895,7 @@ final class BattleState {
         if (param0 > -46) {
           this.computeChecksum((byte) 75);
         }
-        return ArenaTheme.a((byte) 48, this.field_E, new String[]{"Pizza", "Dessert", "Curry"});
+        return ArenaTheme.getLabelOrUnknown((byte) 48, this.field_E, new String[]{"Pizza", "Dessert", "Curry"});
     }
 
     final void hideTilesInMask(int param0, int param1, int param2, int[][] param3, int param4) {
@@ -2445,7 +2445,7 @@ final class BattleState {
 
     final boolean isCreatureAdjacentToOwnFlagBase(BattleCreature param0, byte param1) {
         RuntimeException var3 = null;
-        aj[] var4 = null;
+        IntPoint[] var4 = null;
         boolean stackIn_6_0 = false;
         boolean stackIn_10_0 = false;
         boolean stackIn_12_0 = false;
@@ -2456,8 +2456,8 @@ final class BattleState {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 < 113) {
-            var4 = (aj[]) null;
-            this.setTerrainAtTilePositions(2, (aj[]) null, 108, (byte) -104);
+            var4 = (IntPoint[]) null;
+            this.setTerrainAtTilePositions(2, (IntPoint[]) null, 108, (byte) -104);
           }
           if (param0.ownerIndex == 0) {
             stackIn_14_0 = param0.hasAdjacentTerrain(23, 116);
@@ -2875,7 +2875,7 @@ final class BattleState {
         if (this.field_E == 2) {
           if (DateInputWidget.field_C == null ||
             !(this.width * this.height <= DateInputWidget.field_C.length)) {
-            DateInputWidget.field_C = new aj[this.width * this.height];
+            DateInputWidget.field_C = new IntPoint[this.width * this.height];
           }
           var3Lifetime3 = 0;
           for (var4Lifetime3 = 0; var4Lifetime3 < this.width; var4Lifetime3++) {
@@ -2884,7 +2884,7 @@ final class BattleState {
                 this.tiles[var4Lifetime3][var5].field_j == -1) {
                 incrementValue$1 = var3Lifetime3;
                 var3Lifetime3++;
-                DateInputWidget.field_C[incrementValue$1] = new aj(var4Lifetime3, var5);
+                DateInputWidget.field_C[incrementValue$1] = new IntPoint(var4Lifetime3, var5);
               }
             }
           }
@@ -3000,7 +3000,7 @@ final class BattleState {
         if (param0 != 42) {
           return (String) null;
         }
-        return ArenaTheme.a((byte) -122, this.field_o, new String[]{null, "Annihilation", "Take & Hold", "CTF"});
+        return ArenaTheme.getLabelOrUnknown((byte) -122, this.field_o, new String[]{null, "Annihilation", "Take & Hold", "CTF"});
     }
 
     final void initializePlayerRoster(int param0, CreatureProfile[] param1, int param2) {

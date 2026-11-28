@@ -127,7 +127,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
                     MusicPatchPcmStream.d((byte) 70);
                   }
                 } else {
-                  FridgeScreen.b((byte) -67);
+                  FridgeScreen.requestQuitToWebsite((byte) -67);
                 }
               }
             }
@@ -241,7 +241,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             } else {
               stackIn_18_1 = null;
               stackIn_18_2 = null;
-              stackIn_18_3 = ina.field_s;
+              stackIn_18_3 = AchievementsMenu.field_s;
             }
             this.field_K = new InteractiveWidget(stackIn_18_3, (WidgetListener) null);
             if (this.field_I) {
@@ -264,7 +264,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           }
           if (!this.field_J) {
             if (this.field_F) {
-              this.field_K.tooltip = lna.field_h;
+              this.field_K.tooltip = CreatureSpriteRenderer.field_h;
               this.field_K.renderer = (WidgetRenderer) ((Object) new pka());
             } else {
               this.field_K.renderer = (WidgetRenderer) ((Object) new pka());

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mk {
+final class CreatureProfileDialog {
     private Sprite field_a;
     private Sprite field_r;
     static UiComponent field_h;
@@ -23,12 +23,12 @@ final class mk {
     private Sprite field_i;
     static String field_y;
     static String field_f;
-    private lna field_s;
+    private CreatureSpriteRenderer field_s;
     private Sprite field_b;
     private String field_v;
     private Sprite field_j;
 
-    private final boolean a(int[] param0, int param1, int[] param2) {
+    private final boolean haveEqualMoveLoadouts(int[] param0, int param1, int[] param2) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -69,7 +69,7 @@ final class mk {
         }
     }
 
-    private final boolean a(int param0, int[] param1, int param2) {
+    private final boolean containsMoveIndex(int param0, int[] param1, int param2) {
         int var5 = 0;
         int[] var4 = null;
         RuntimeException var4_ref = null;
@@ -108,7 +108,7 @@ final class mk {
         }
     }
 
-    final void b(boolean param0) {
+    final void handleProfileDialogInput(boolean param0) {
         int var2;
         int var3;
         int var4;
@@ -118,20 +118,20 @@ final class mk {
         int var3Lifetime1;
         int var4Lifetime1;
         var5 = BachelorFridge.field_y;
-        this.field_s.c(11);
+        this.field_s.advanceAnimation(11);
         this.field_u.a(19842, param0);
         if (this.field_u.field_R == 1 &&
           ClientException.field_a) {
-          if (!this.a(true)) {
+          if (!this.hasValidMoveLoadout(true)) {
             this.field_m = new mj(100, 150, 440, 160, wja.field_n);
             return;
           }
           RasterBuffer.a(14, 7758);
-          if (!this.a(this.field_k, 0, BananarangEvent.field_s.field_g.field_m)) {
+          if (!this.haveEqualMoveLoadouts(this.field_k, 0, BananarangEvent.field_s.field_g.field_m)) {
             ep.a((byte) 42, BananarangEvent.field_s, this.field_l, this.field_e, BananarangEvent.field_s.field_g.field_m);
           }
           if (this.field_l) {
-            BananarangEvent.field_s.field_v.a(false, 0, 0, true, -1);
+            BananarangEvent.field_s.field_v.setAnimationSequence(false, 0, 0, true, -1);
           }
           BananarangEvent.field_s.field_g.field_i = 0;
           gs.field_f.field_i = false;
@@ -159,7 +159,7 @@ final class mk {
               this.field_x = var3;
             }
             if (bf.field_g[var3].field_R == 1) {
-              if (!this.a(this.field_x, BananarangEvent.field_s.field_g.field_m, -125) && (this.field_x < 2 ||
+              if (!this.containsMoveIndex(this.field_x, BananarangEvent.field_s.field_g.field_m, -125) && (this.field_x < 2 ||
                 BananarangEvent.field_s.field_g.field_g[-2 + this.field_x])) {
                 var6 = 0;
                 var4 = var6;
@@ -182,10 +182,10 @@ final class mk {
                 }
               }
               if ((decompiledFrameRemainder0) && (decompiledFrameCompleted0) && (-1 != this.field_x &&
-                this.a(this.field_x, BananarangEvent.field_s.field_g.field_m, -126) && (this.field_x < 2 ||
+                this.containsMoveIndex(this.field_x, BananarangEvent.field_s.field_g.field_m, -126) && (this.field_x < 2 ||
                 BananarangEvent.field_s.field_g.field_g[-2 + this.field_x]))) {
                 RasterBuffer.a(9, 7758);
-                var4Lifetime1 = this.a(BananarangEvent.field_s.field_g.field_m, 0, this.field_x);
+                var4Lifetime1 = this.findMoveSlot(BananarangEvent.field_s.field_g.field_m, 0, this.field_x);
                 if (var4Lifetime1 != -1) {
                   BananarangEvent.field_s.field_g.field_m[var4Lifetime1] = -1;
                 }
@@ -210,7 +210,7 @@ final class mk {
         return;
     }
 
-    private final boolean a(boolean param0) {
+    private final boolean hasValidMoveLoadout(boolean param0) {
         int var5 = 0;
         int var2;
         int var3;
@@ -277,7 +277,7 @@ final class mk {
         }
     }
 
-    final void a(boolean param0, int param1) {
+    final void drawCreatureProfile(boolean param0, int param1) {
         int var3;
         ho var4;
         int var5;
@@ -315,18 +315,18 @@ final class mk {
         jha.field_g.drawCentred(MovementAnimation.field_o, 180, 32, 16776960, -1);
         WidgetWrapper.field_z.drawCentred(MovementAnimation.field_o, 180, 32, 65793, -1);
         if (!this.field_s.field_A) {
-          this.field_s.a(8);
+          this.field_s.loadCreaturePartSprites(8);
         }
-        this.field_s.a(false, false, 2048, 2048, 0, -60, 256, 110, 100);
+        this.field_s.drawCreature(false, false, 2048, 2048, 0, -60, 256, 110, 100);
         var4 = (ho) (BananarangEvent.field_s.field_g.field_h.beginForward((byte) 90));
         while (var4 != null) {
           var4 = (ho) (BananarangEvent.field_s.field_g.field_h.nextForward(0));
         }
-        this.a((byte) 21, this.field_d[2], dt.field_a, 154, 472, 2);
-        this.a((byte) 21, this.field_d[3], DualLinkDeque.field_b, 184, 472, 3);
-        this.a((byte) 21, this.field_d[0], HomingMissileEvent.field_s, 216, 472, 0);
-        this.a((byte) 21, this.field_d[1], GzipDecompressor.field_b, 243, 472, 1);
-        this.c(false);
+        this.drawCreatureStatBar((byte) 21, this.field_d[2], dt.field_a, 154, 472, 2);
+        this.drawCreatureStatBar((byte) 21, this.field_d[3], DualLinkDeque.field_b, 184, 472, 3);
+        this.drawCreatureStatBar((byte) 21, this.field_d[0], HomingMissileEvent.field_s, 216, 472, 0);
+        this.drawCreatureStatBar((byte) 21, this.field_d[1], GzipDecompressor.field_b, 243, 472, 1);
+        this.drawAvailableMoveIcons(false);
         SnowAnimation.field_y.draw(470, 320);
         stackIn_7_0 = jha.field_g;
         stackIn_7_1 = di.field_l;
@@ -412,7 +412,7 @@ final class mk {
         }
     }
 
-    private final void c(boolean param0) {
+    private final void drawAvailableMoveIcons(boolean param0) {
         int var3 = 0;
         int stackIn_20_0 = 0;
         int var2;
@@ -560,7 +560,7 @@ final class mk {
         }
     }
 
-    final static void a(byte param0) {
+    final static void buildAnimationNameLookup(byte param0) {
         int var1_int = 0;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -582,7 +582,7 @@ final class mk {
         }
     }
 
-    private final void a(byte param0, int param1, Sprite param2, int param3, int param4, int param5) {
+    private final void drawCreatureStatBar(byte param0, int param1, Sprite param2, int param3, int param4, int param5) {
         boolean discarded$0 = false;
         int var8 = 0;
         RuntimeException stackIn_24_0 = null;
@@ -612,7 +612,7 @@ final class mk {
           }
           var7_int = 0;
           if (param0 != 21) {
-            discarded$0 = this.a(true);
+            discarded$0 = this.hasValidMoveLoadout(true);
           }
           for (var8 = 0; param1 > var8; var8++) {
             var7_int = var7_int + CreatureActor.field_m[var8];
@@ -635,7 +635,7 @@ final class mk {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void playMoveSound(int param0, int param1) {
         if (param1 >= -71) {
           field_p = 32;
         }
@@ -648,7 +648,7 @@ final class mk {
         }
     }
 
-    private final int a(int[] param0, int param1, int param2) {
+    private final int findMoveSlot(int[] param0, int param1, int param2) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -698,7 +698,7 @@ final class mk {
         field_y = null;
     }
 
-    mk(FridgeCreature param0, boolean param1, int param2) {
+    CreatureProfileDialog(FridgeCreature param0, boolean param1, int param2) {
         Sprite var8 = null;
         Sprite var9 = null;
         Sprite var10 = null;
@@ -783,7 +783,7 @@ final class mk {
           this.field_r.bindAsRenderTarget();
           SoftwareRasterizer.addRadialGlow(208, 208, 192, 255, this.field_w);
           ProgressDialog.field_U.setAsRasterTarget((byte) 125);
-          this.field_s.a((byte) 65, BananarangEvent.field_s.field_g.field_o.field_b, 0);
+          this.field_s.setCreatureAnimationState((byte) 65, BananarangEvent.field_s.field_g.field_o.field_b, 0);
           BananarangEvent.field_s.field_g.field_f = -1;
           RasterBuffer.a(13, 7758);
           OneEvent.c(0, -121);

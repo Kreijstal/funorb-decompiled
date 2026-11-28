@@ -16,13 +16,13 @@ final class oma {
     }
 
     final static void a(int param0, Random param1, IntrusiveDeque param2, gw param3, int param4, dha param5) {
-        cia var9 = null;
+        BattleParticle var9 = null;
         int var8 = BachelorFridge.field_y;
         try {
-          var9 = (cia) (param2.beginForward((byte) 90));
+          var9 = (BattleParticle) (param2.beginForward((byte) 90));
           while (var9 != null) {
-            var9.b(true);
-            var9 = (cia) (param2.nextForward(0));
+            var9.update(true);
+            var9 = (BattleParticle) (param2.nextForward(0));
           }
           int var7 = -10 / ((param4 + 9) / 53);
         } catch (RuntimeException runtimeException) {

@@ -4,7 +4,7 @@
 import java.util.*;
 
 final class FridgeCreature extends IntrusiveNode {
-    lna field_v;
+    CreatureSpriteRenderer field_v;
     int field_y;
     int field_n;
     static int field_w;
@@ -34,7 +34,7 @@ final class FridgeCreature extends IntrusiveNode {
         }
     }
 
-    private final int b(int param0) {
+    private final int findLockedAbilityFoodIcon(int param0) {
         int stackIn_3_0 = 0;
         int stackIn_6_0 = 0;
         int stackIn_21_0 = 0;
@@ -89,7 +89,7 @@ final class FridgeCreature extends IntrusiveNode {
         return -1;
     }
 
-    final boolean a(int param0, byte param1, int param2) {
+    final boolean containsScreenPoint(int param0, byte param1, int param2) {
         if (param2 > 12 + this.field_n && param2 < this.field_n - (-12 - (bd.field_i.field_q >> 2)) && param0 > 10 + (-38 + this.field_k) &&
           !(param0 >= -38 + this.field_k - (-10 - (bd.field_i.field_p >> 2)))) {
           return true;
@@ -101,30 +101,30 @@ final class FridgeCreature extends IntrusiveNode {
         return false;
     }
 
-    final int c(byte param0) {
+    final int getTileScreenX(byte param0) {
         if (param0 >= -113) {
           return 37;
         }
         return 10 + 56 * this.field_u;
     }
 
-    final void d(int param0) {
+    final void tickCreature(int param0) {
         boolean discarded$1 = false;
         pv var2_ref_pv;
         int var2;
         if (this.field_i.isEmpty(12917)) {
-          discarded$1 = this.f(-4);
+          discarded$1 = this.advanceCreatureBehavior(-4);
         } else {
           var2_ref_pv = (pv) (this.field_i.beginForward((byte) 90));
           if (var2_ref_pv.b(true)) {
             var2_ref_pv.unlink(false);
           }
         }
-        this.field_v.c(11);
+        this.field_v.advanceAnimation(11);
         var2 = 84 / ((57 - param0) / 36);
     }
 
-    final static Sprite[] a(ResourceArchive param0, int param1, String param2) {
+    final static Sprite[] loadCreaturePartSprites(ResourceArchive param0, int param1, String param2) {
         int var4 = 0;
         int var6 = 0;
         Sprite[] stackIn_16_0 = null;
@@ -145,7 +145,7 @@ final class FridgeCreature extends IntrusiveNode {
           var3 = new Sprite[50];
           if (param1 != 4) {
             var8 = (String) null;
-            FridgeCreature.a((ResourceArchive) null, -103, (String) null);
+            FridgeCreature.loadCreaturePartSprites((ResourceArchive) null, -103, (String) null);
           }
           for (var4 = 0; var4 < 5; var4++) {
             var5 = null;
@@ -182,12 +182,12 @@ final class FridgeCreature extends IntrusiveNode {
         }
     }
 
-    private final boolean f(int param0) {
+    private final boolean advanceCreatureBehavior(int param0) {
         int var2;
         int var3;
         var3 = BachelorFridge.field_y;
         if (!this.field_t) {
-          this.c(-1681546622);
+          this.findNearbyFoodTarget(-1681546622);
         }
         if (this.field_t &&
           null == this.field_o) {
@@ -204,7 +204,7 @@ final class FridgeCreature extends IntrusiveNode {
         if (this.field_o != null && (this.field_o == null ||
           !this.field_o.field_e.isEmpty(12917))) {
           if (param0 != -4) {
-            FridgeCreature.a(false, 33);
+            FridgeCreature.readStatModifierIndex(false, 33);
           }
           return false;
         }
@@ -276,7 +276,7 @@ final class FridgeCreature extends IntrusiveNode {
           return true;
         }
         if (var2 >= 1200) {
-          this.a(102);
+          this.chooseRandomMovementTarget(102);
           if (this.field_g.field_f != -1) {
             this.field_i.addLast(new vu(this, false), true);
           }
@@ -288,7 +288,7 @@ final class FridgeCreature extends IntrusiveNode {
           this.field_i.addLast(new uc(this), true);
         }
         if (var2 < 1020) {
-          this.field_y = this.b(124);
+          this.field_y = this.findLockedAbilityFoodIcon(124);
         }
         if (this.field_g.field_f == -1) {
           return true;
@@ -297,7 +297,7 @@ final class FridgeCreature extends IntrusiveNode {
         return true;
     }
 
-    private final void c(int param0) {
+    private final void findNearbyFoodTarget(int param0) {
         int var4 = 0;
         int var6 = 0;
         int var2;
@@ -338,7 +338,7 @@ final class FridgeCreature extends IntrusiveNode {
         }
     }
 
-    private final void a(int param0) {
+    private final void chooseRandomMovementTarget(int param0) {
         this.field_t = true;
         this.field_x = DiveBomberAnimation.a(6, this.field_r, -2147483648);
         this.field_z = DiveBomberAnimation.a(10, this.field_r, -2147483648);
@@ -350,21 +350,21 @@ final class FridgeCreature extends IntrusiveNode {
         int var2 = 115 % ((param0 - 22) / 59);
     }
 
-    final static int e(int param0) {
+    final static int getInputTickCount(int param0) {
         if (param0 >= -39) {
           field_f = (UiComponent) null;
         }
         return UiNode.field_n;
     }
 
-    final int b(boolean param0) {
+    final int getTileScreenY(boolean param0) {
         if (!param0) {
           this.field_o = (lga) null;
         }
         return 84 + this.field_l * 39;
     }
 
-    final void g(int param0) {
+    final void resetCreatureActions(int param0) {
         this.field_i = new IntrusiveDeque();
         this.field_o = null;
         this.field_x = -1;
@@ -375,11 +375,11 @@ final class FridgeCreature extends IntrusiveNode {
         }
     }
 
-    final static int a(boolean param0, int param1) {
+    final static int readStatModifierIndex(boolean param0, int param1) {
         String var2 = TextInputWidget.field_E[param1][18];
         var2 = var2.trim();
         if (param0) {
-          FridgeCreature.a(true, -76);
+          FridgeCreature.readStatModifierIndex(true, -76);
         }
         var2 = var2.toLowerCase();
         if (var2.equals("")) {
@@ -388,7 +388,7 @@ final class FridgeCreature extends IntrusiveNode {
         return ((ji) (eu.field_b.get(true, (long)var2.hashCode()))).field_h;
     }
 
-    final void a(byte param0, int param1) {
+    final void drawCreature(byte param0, int param1) {
         int var4 = 0;
         int var5;
         vu var6;
@@ -400,7 +400,7 @@ final class FridgeCreature extends IntrusiveNode {
         if (this.field_g.field_f != -1) {
           this.field_j.drawScaledAdditive(15 + this.field_n + param1, -13 + this.field_k, 39, 48, 128);
         }
-        this.field_v.a(this.field_s, false, this.field_p >> 1, this.field_h >> 1, 0, -15, 256, this.field_n + param1, this.field_k - 33);
+        this.field_v.drawCreature(this.field_s, false, this.field_p >> 1, this.field_h >> 1, 0, -15, 256, this.field_n + param1, this.field_k - 33);
         if (this.field_y != -1 &&
           this.field_g.field_f == -1) {
           DisableAnimation.field_v.draw(param1 + this.field_n + 10, this.field_k - 44);
@@ -433,8 +433,8 @@ final class FridgeCreature extends IntrusiveNode {
           this.field_l = param2;
           this.field_g = param0;
           this.field_u = param1;
-          this.field_n = this.c((byte) -120);
-          this.field_k = this.b(true);
+          this.field_n = this.getTileScreenX((byte) -120);
+          this.field_k = this.getTileScreenY(true);
           this.field_m = param3;
           this.field_v = this.field_g.createCreatureModel((byte) -127);
           this.field_i = new IntrusiveDeque();

@@ -511,7 +511,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "mu_gameopt_invite_x_to_game");
                 if (null != var2) {
-                  vca.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  FloatingNotice.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "report_x_for_abuse");
                 if (null != var2) {
@@ -639,7 +639,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "join_requests_many");
                 if (var2 != null) {
-                  mk.field_y = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureProfileDialog.field_y = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "xs_game");
                 if (var2 != null) {
@@ -779,7 +779,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "loading");
                 if (var2 != null) {
-                  ema.field_Ab = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LobbyPlayerEntry.field_Ab = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "offline");
                 if (null != var2) {
@@ -1085,7 +1085,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "rule_1_2");
                 if (null != var2) {
-                  saa.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  FridgeInterface.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "rule_1_3");
                 if (var2 != null) {
@@ -1241,7 +1241,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "back");
                 if (var2 != null) {
-                  ina.field_s = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  AchievementsMenu.field_s = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "exitfullscreenmode");
                 if (null != var2) {
@@ -1609,7 +1609,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "login_justplay_tooltip");
                 if (null != var2) {
-                  lna.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureSpriteRenderer.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "login_back_tooltip");
                 if (null != var2) {
@@ -1633,7 +1633,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "create_displayname_hint");
                 if (null != var2) {
-                  saa.field_u = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  FridgeInterface.field_u = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "create_password_tooltip");
                 if (var2 != null) {
@@ -1777,7 +1777,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "invalid_name");
                 if (var2 != null) {
-                  mk.field_f = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureProfileDialog.field_f = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "cannot_add_yourself");
                 if (null != var2) {
@@ -1797,7 +1797,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "unable_to_delete_ignore");
                 if (var2 != null) {
-                  cia.field_n = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  BattleParticle.field_n = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = qba.a(17602, "friendlistfull");
                 if (null != var2) {
@@ -2586,27 +2586,27 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "quickchat_shortcut_help,0");
                 if (var2 != null) {
-                  jd.field_d[0] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  MenuSelectionState.field_d[0] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = qba.a(17602, "quickchat_shortcut_help,1");
                 if (null != var2) {
-                  jd.field_d[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  MenuSelectionState.field_d[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "quickchat_shortcut_help,2");
                 if (null != var2) {
-                  jd.field_d[2] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  MenuSelectionState.field_d[2] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = qba.a(17602, "quickchat_shortcut_help,3");
                 if (var2 != null) {
-                  jd.field_d[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  MenuSelectionState.field_d[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "quickchat_shortcut_help,4");
                 if (null != var2) {
-                  jd.field_d[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  MenuSelectionState.field_d[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "quickchat_shortcut_help,5");
                 if (null != var2) {
-                  jd.field_d[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  MenuSelectionState.field_d[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "quickchat_shortcut_keys,0");
                 if (var2 != null) {
@@ -2646,7 +2646,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "rating_played");
                 if (var2 != null) {
-                  aj.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  IntPoint.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "rating_won");
                 if (var2 != null) {
@@ -2846,7 +2846,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "mb_achievement_count_2");
                 if (var2 != null) {
-                  vca.field_i = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  FloatingNotice.field_i = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "mb_exclusive_1");
                 if (var2 != null) {
@@ -2854,7 +2854,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "mb_exclusive_2");
                 if (var2 != null) {
-                  ema.field_Lb = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  LobbyPlayerEntry.field_Lb = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = qba.a(17602, "me_extra_benefits");
                 if (null != var2) {

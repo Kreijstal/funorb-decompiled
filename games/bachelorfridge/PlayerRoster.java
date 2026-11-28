@@ -45,8 +45,8 @@ final class PlayerRoster {
             field_d = (PcmSample[]) null;
           }
           while (kaa.b(127)) {
-            dp.field_o.b(true);
-            if (dp.field_o.e(0)) {
+            dp.field_o.handleVerticalMenuKeys(true);
+            if (dp.field_o.isSelectionActivated(0)) {
               var1_int = 1;
             }
             if (gf.field_k != 13) {
@@ -54,8 +54,8 @@ final class PlayerRoster {
             }
             var2 = 1;
           }
-          dp.field_o.a(SetFriendlyEffect.a(nfa.field_a, jc.field_r, -126), -122, SetFriendlyEffect.a(mk.field_p, gd.field_m, -125));
-          if (dp.field_o.e(0)) {
+          dp.field_o.updatePointerSelection(SetFriendlyEffect.a(nfa.field_a, jc.field_r, -126), -122, SetFriendlyEffect.a(CreatureProfileDialog.field_p, gd.field_m, -125));
+          if (dp.field_o.isSelectionActivated(0)) {
             var1_int = 1;
           }
           var3 = 0;

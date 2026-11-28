@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dl extends jla {
+final class BattleResultsMenu extends GameMenuScreen {
     static int[] field_j;
     private BitmapFont field_g;
     static IntrusiveNodeHashTable field_h;
     static int[] field_i;
     static String[] field_k;
 
-    final void e(int param0) {
+    final void updateMenu(int param0) {
         int var3 = 0;
         CreatureActor[] var2;
         CreatureActor var4;
@@ -22,17 +22,17 @@ final class dl extends jla {
           for (var3 = 0; var2.length > var3; var3++) {
             var4 = var2[var3];
             if (var4 != null) {
-              var4.field_f.c(11);
+              var4.field_f.advanceAnimation(11);
             }
           }
         }
-        super.e(param0);
+        super.updateMenu(param0);
     }
 
-    final int a(int param0, boolean param1) {
+    final int getButtonLeft(int param0, boolean param1) {
         int var3;
         if (!param1) {
-          this.p(-126);
+          this.drawMatchAwardColumns(-126);
         }
         var3 = param0;
         if (0 == var3) {
@@ -44,7 +44,7 @@ final class dl extends jla {
         throw new IllegalArgumentException();
     }
 
-    final int b(int param0, int param1) {
+    final int getButtonRight(int param0, int param1) {
         int var3;
         int var4;
         var4 = BachelorFridge.field_y;
@@ -61,14 +61,14 @@ final class dl extends jla {
         return 600;
     }
 
-    final int a(int param0, byte param1) {
+    final int getButtonTop(int param0, byte param1) {
         if (param1 > -38) {
           return -58;
         }
         return 418;
     }
 
-    private final void p(int param0) {
+    private final void drawMatchAwardColumns(int param0) {
         int var9 = 0;
         int var16 = 0;
         int stackIn_7_0 = 0;
@@ -89,7 +89,7 @@ final class dl extends jla {
         int var5Lifetime1;
         var17 = BachelorFridge.field_y;
         if (param0 != 1) {
-          this.p(-74);
+          this.drawMatchAwardColumns(-74);
         }
         var2 = fr.field_o.length;
         var3 = pu.field_j.field_h.playerCount;
@@ -110,7 +110,7 @@ final class dl extends jla {
           var14 = 1;
           var15 = "";
           for (var16 = 0; var16 < var2; var16++) {
-            if (~this.a((byte) 54, var16) == ~var9) {
+            if (~this.findAwardWinner((byte) 54, var16) == ~var9) {
               if (var14 == 0) {
                 var15 = var15 + ", ";
               } else {
@@ -130,24 +130,24 @@ final class dl extends jla {
         }
     }
 
-    final int a(int param0, int param1) {
+    final int getButtonHeight(int param0, int param1) {
         int var3 = -2 % ((-64 - param0) / 38);
         return 40;
     }
 
-    public dl() {
+    public BattleResultsMenu() {
         super(3);
         this.field_g = (BitmapFont) ((Object) jha.field_g);
     }
 
-    private final Sprite b(int param0, byte param1) {
+    private final Sprite getResultsButtonIcon(int param0, byte param1) {
         if (param1 != 96) {
-          dl.clearStaticReferences((byte) 68);
+          BattleResultsMenu.clearStaticReferences((byte) 68);
         }
         return param0 == 0 ? FoodShopPanel.field_g : BattleScreen.field_F;
     }
 
-    final boolean c(int param0, int param1) {
+    final boolean isMenuButtonEnabled(int param0, int param1) {
         if (param1 != 19950) {
           this.field_g = (BitmapFont) null;
         }
@@ -164,7 +164,7 @@ final class dl extends jla {
         return true;
     }
 
-    private final void o(int param0) {
+    private final void drawResultCreaturePortraits(int param0) {
         int var2;
         int var3;
         int var4;
@@ -173,24 +173,24 @@ final class dl extends jla {
         var3 = 0;
         while (rga.field_a.length > var2) {
           if (null != rga.field_a[var2]) {
-            rga.field_a[var2].field_f.a(false, false, 2048, 2048, 0, -115, 256, (640 - DraggableWidgetContainer.field_F * 80 >> 1) + (80 * var3 - 30), 250);
+            rga.field_a[var2].field_f.drawCreature(false, false, 2048, 2048, 0, -115, 256, (640 - DraggableWidgetContainer.field_F * 80 >> 1) + (80 * var3 - 30), 250);
             var3++;
           }
           var2++;
         }
     }
 
-    final void b(boolean param0, int param1, int param2) {
-        Sprite var11 = this.b(param1, (byte) 96);
-        int var5 = this.d(param1, 26891) ? 1 : 0;
-        String var6 = this.d(false, BufferedSocket.field_b[this.field_b][param1]);
+    final void drawMenuButton(boolean param0, int param1, int param2) {
+        Sprite var11 = this.getResultsButtonIcon(param1, (byte) 96);
+        int var5 = this.canUseMenuButton(param1, 26891) ? 1 : 0;
+        String var6 = this.getMenuButtonLabel(false, BufferedSocket.field_b[this.field_b][param1]);
         PalettedBitmapFont var7 = fn.field_n;
         int var8 = var5 != 0 ? !param0 ? 9 : 10 : 8;
         if (param2 != 0) {
           field_k = (String[]) null;
         }
-        int var9 = this.a(param1, true) + this.b(param1, param2 + 40) >> 1;
-        int var10 = this.a(param1, (byte) -48) + (this.a(-123, param1) >> 1);
+        int var9 = this.getButtonLeft(param1, true) + this.getButtonRight(param1, param2 + 40) >> 1;
+        int var10 = this.getButtonTop(param1, (byte) -48) + (this.getButtonHeight(-123, param1) >> 1);
         if (var5 == 0) {
           var11.drawTransparentWithIntensity(var9 - (var11.field_n >> 1), var10 - 22, 128);
         } else {
@@ -199,7 +199,7 @@ final class dl extends jla {
         ((BitmapFont) ((Object) var7)).drawCentred(var6, var9, 6 + var10, var8, -1);
     }
 
-    final void l(int param0) {
+    final void drawMenu(int param0) {
         Sprite discarded$0 = null;
         String var2 = null;
         int var3 = BachelorFridge.field_y;
@@ -209,7 +209,7 @@ final class dl extends jla {
         SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, 128);
         ByteStorage.field_e.draw(-5, 0);
         if (param0 != 9) {
-          discarded$0 = this.b(23, (byte) -91);
+          discarded$0 = this.getResultsButtonIcon(23, (byte) -91);
         }
         SoftwareRasterizer.fillRoundedRectangleAlpha(40, 60, 560, 215, 20, 0, 80);
         SoftwareRasterizer.fillRoundedRectangleAlpha(40, 295, 560, 95, 20, 0, 80);
@@ -223,11 +223,11 @@ final class dl extends jla {
           }
         }
         InsanoSauceEvent.a(var2, 40, 16760896, true, 320, false);
-        this.p(1);
+        this.drawMatchAwardColumns(1);
         if (null != rga.field_a) {
-          this.o(0);
+          this.drawResultCreaturePortraits(0);
         }
-        this.c(true);
+        this.drawEnabledMenuButtons(true);
         if (!um.a(true)) {
           DiveBomberAnimation.b(true);
         }
@@ -236,14 +236,14 @@ final class dl extends jla {
     public static void clearStaticReferences(byte param0) {
         field_i = null;
         if (param0 != -39) {
-          dl.clearStaticReferences((byte) 31);
+          BattleResultsMenu.clearStaticReferences((byte) 31);
         }
         field_h = null;
         field_k = null;
         field_j = null;
     }
 
-    private final int a(byte param0, int param1) {
+    private final int findAwardWinner(byte param0, int param1) {
         int var6 = 0;
         int var3;
         int var4;
@@ -269,9 +269,9 @@ final class dl extends jla {
         return var4;
     }
 
-    final void j(int param0) {
+    final void onMenuExit(int param0) {
         vj.field_m = null;
-        super.j(param0);
+        super.onMenuExit(param0);
     }
 
     static {

@@ -9,7 +9,7 @@ final class mi extends AnimationNode {
     private int field_o;
     private int field_q;
     static int field_k;
-    private aj[] field_m;
+    private IntPoint[] field_m;
     static gu[] field_l;
     private int field_p;
 
@@ -29,8 +29,8 @@ final class mi extends AnimationNode {
         int fieldTemp$3 = 0;
         uea var3;
         int var4;
-        aj var5;
-        aj var6;
+        IntPoint var5;
+        IntPoint var6;
         int fieldTemp$2 = this.field_q - 1;
         this.field_q = this.field_q - 1;
         if (0 <= fieldTemp$2) {
@@ -47,7 +47,7 @@ final class mi extends AnimationNode {
         var3 = new uea(this.field_j, var6.field_c, var6.field_a, 16777215);
         ((TileEffect) ((Object) var3)).a(0);
         this.field_j.field_h.tiles[var5.field_c][var5.field_a].field_i = true;
-        this.field_j.field_s.d(74);
+        this.field_j.field_s.rebuildTerrainCornerMasks(74);
         var4 = -120 / ((71 - param0) / 47);
         this.field_q = 200 / (this.field_j.field_h.height + this.field_j.field_h.width);
         if (1 > this.field_q) {
@@ -74,7 +74,7 @@ final class mi extends AnimationNode {
         RuntimeException var3 = null;
         int var4 = 0;
         int var5 = 0;
-        aj var6 = null;
+        IntPoint var6 = null;
         BattleState var8 = null;
         BattleState var9 = null;
         int var4Lifetime1;
@@ -94,7 +94,7 @@ final class mi extends AnimationNode {
               }
             }
           }
-          this.field_m = new aj[this.field_p];
+          this.field_m = new IntPoint[this.field_p];
           this.field_o = 0;
           for (var4Lifetime1 = 0; var9.width > var4Lifetime1; var4Lifetime1++) {
             for (var5Lifetime1 = 0; var5Lifetime1 < var9.height; var5Lifetime1++) {
@@ -102,7 +102,7 @@ final class mi extends AnimationNode {
                 1 == var8.field_L.field_o[var4Lifetime1][var5Lifetime1].terrain) {
                 fieldTemp$0 = this.field_o;
                 this.field_o = this.field_o + 1;
-                this.field_m[fieldTemp$0] = new aj(var4Lifetime1, var5Lifetime1);
+                this.field_m[fieldTemp$0] = new IntPoint(var4Lifetime1, var5Lifetime1);
               }
             }
           }

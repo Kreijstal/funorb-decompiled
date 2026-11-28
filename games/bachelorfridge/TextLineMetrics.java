@@ -42,26 +42,26 @@ final class TextLineMetrics {
 
     final static void b(byte param0) {
         RuntimeException decompiledCaughtException = null;
-        ema var1 = null;
+        LobbyPlayerEntry var1 = null;
         uha var1_ref = null;
         RuntimeException var1_ref2 = null;
         int var2 = 0;
         int var3 = 0;
-        ema var1Lifetime1;
+        LobbyPlayerEntry var1Lifetime1;
         var3 = BachelorFridge.field_y;
         try {
-          var1 = (ema) (aa.field_l.beginForward((byte) 90));
+          var1 = (LobbyPlayerEntry) (aa.field_l.beginForward((byte) 90));
           while (var1 != null) {
             if (0 < var1.field_Mb) {
               var1.field_Mb = var1.field_Mb - 1;
               if (var1.field_Mb == 0) {
                 var1.field_yb = 0;
-                if (var1.f((byte) 21)) {
+                if (var1.isDetachedFromSecondaryList((byte) 21)) {
                   var1.unlink(false);
                 }
               }
             }
-            var1 = (ema) (aa.field_l.nextForward(0));
+            var1 = (LobbyPlayerEntry) (aa.field_l.nextForward(0));
           }
           var1_ref = (uha) (NumericDateInputWidget.field_M.beginForward((byte) 90));
           while (var1_ref != null) {
@@ -76,20 +76,20 @@ final class TextLineMetrics {
             }
             var1_ref = (uha) (NumericDateInputWidget.field_M.nextForward(0));
           }
-          var1Lifetime1 = (ema) (bia.field_g.beginForward((byte) 90));
+          var1Lifetime1 = (LobbyPlayerEntry) (bia.field_g.beginForward((byte) 90));
           while (var1Lifetime1 != null) {
             if (var1Lifetime1.field_Mb <= 0) {
-              var1Lifetime1 = (ema) (bia.field_g.nextForward(0));
+              var1Lifetime1 = (LobbyPlayerEntry) (bia.field_g.nextForward(0));
               continue;
             }
             var1Lifetime1.field_Mb = var1Lifetime1.field_Mb - 1;
             if (0 == var1Lifetime1.field_Mb) {
               var1Lifetime1.field_yb = 0;
-              if (var1Lifetime1.f((byte) 21)) {
+              if (var1Lifetime1.isDetachedFromSecondaryList((byte) 21)) {
                 var1Lifetime1.unlink(false);
               }
             }
-            var1Lifetime1 = (ema) (bia.field_g.nextForward(0));
+            var1Lifetime1 = (LobbyPlayerEntry) (bia.field_g.nextForward(0));
           }
           var2 = -100 % ((param0 + 66) / 37);
           return;

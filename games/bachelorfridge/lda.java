@@ -75,7 +75,7 @@ final class lda {
         try {
           var6 = (CharSequence) ((Object) param2);
           if (!HazmatSpecial.a(0, var6)) {
-            stackIn_2_0 = mk.field_f;
+            stackIn_2_0 = CreatureProfileDialog.field_f;
             return stackIn_2_0;
           }
           if (um.field_c != 2) {

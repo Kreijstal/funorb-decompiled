@@ -78,10 +78,10 @@ final class kma extends k {
             return var3;
           }
           stackIn_22_0 = this.field_k;
-          if (this.field_q == bi.field_g) {
+          if (this.field_q == IconButtonMenuScreen.field_g) {
             stackIn_23_1 = param1;
           } else {
-            stackIn_23_1 = this.field_q * param1 / bi.field_g;
+            stackIn_23_1 = this.field_q * param1 / IconButtonMenuScreen.field_g;
           }
           var4 = stackIn_22_0 * stackIn_23_1;
           var5 = var14[0];
@@ -116,10 +116,10 @@ final class kma extends k {
           return var3Lifetime1;
         }
         stackIn_6_0 = this.field_k;
-        if (this.field_q == bi.field_g) {
+        if (this.field_q == IconButtonMenuScreen.field_g) {
           stackIn_7_1 = param1;
         } else {
-          stackIn_7_1 = this.field_q * param1 / bi.field_g;
+          stackIn_7_1 = this.field_q * param1 / IconButtonMenuScreen.field_g;
         }
         var4Lifetime1 = stackIn_6_0 * stackIn_7_1;
         var5Lifetime1 = var14Lifetime1[0];

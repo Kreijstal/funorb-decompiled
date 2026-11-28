@@ -79,7 +79,7 @@ final class wa extends lw {
     }
 
     wa() {
-        super(true, new String[]{qca.field_p}, jla.field_f);
+        super(true, new String[]{qca.field_p}, GameMenuScreen.field_f);
         this.field_c = new int[][]{new int[]{160, 180}, new int[]{160, 180}};
     }
 

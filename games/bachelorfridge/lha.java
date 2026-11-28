@@ -199,7 +199,7 @@ final class lha {
           FishRainSpecial.field_t = FishRainSpecial.field_t - 1;
         }
         if (ProgressDialog.field_U.field_f != pda.field_p) {
-          fs.field_f = fs.field_f + (ProgressDialog.field_U.field_f - pda.field_p);
+          BattleSessionController.field_f = BattleSessionController.field_f + (ProgressDialog.field_U.field_f - pda.field_p);
           pda.field_p = ProgressDialog.field_U.field_f;
         }
         if (param0 <= 59) {
@@ -288,10 +288,10 @@ final class lha {
               var9.setColor(java.awt.Color.white);
               var9.drawString(param0, var7 + (-(param0.length() * 6) + 304) / 2, var8 + 22);
             }
-            if (ina.field_r != null) {
+            if (AchievementsMenu.field_r != null) {
               var9.setFont(tb.field_b);
               var9.setColor(java.awt.Color.white);
-              var9.drawString(ina.field_r, dda.field_j / 2 - 6 * ina.field_r.length() / 2, -26 + MouseInputHandler.field_b / 2);
+              var9.drawString(AchievementsMenu.field_r, dda.field_j / 2 - 6 * AchievementsMenu.field_r.length() / 2, -26 + MouseInputHandler.field_b / 2);
             }
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

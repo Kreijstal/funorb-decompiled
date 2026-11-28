@@ -86,7 +86,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               stackIn_14_0 = var6;
               stackIn_14_1 = 7;
               if (!this.field_jb) {
-                stackIn_15_2 = ina.field_s;
+                stackIn_15_2 = AchievementsMenu.field_s;
               } else {
                 stackIn_15_2 = bga.field_k;
               }

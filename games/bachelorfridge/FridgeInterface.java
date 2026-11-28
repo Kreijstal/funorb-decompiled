@@ -1,9 +1,9 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class saa {
+final class FridgeInterface {
     gaa field_s;
-    private mk field_q;
+    private CreatureProfileDialog field_q;
     boolean field_p;
     private boolean field_c;
     private int field_e;
@@ -24,7 +24,7 @@ final class saa {
     boolean field_i;
     private int field_n;
 
-    private final void c(byte param0) {
+    private final void restoreSavedFridgeContents(byte param0) {
         int var2_int = 0;
         RuntimeException decompiledCaughtException = null;
         FridgeCreature var2 = null;
@@ -34,7 +34,7 @@ final class saa {
         try {
           if (mg.field_m != null) {
             this.field_d.field_c.field_r = new FridgeCreature[50];
-            this.field_d.field_c.a((byte) 103, mg.field_m.field_e);
+            this.field_d.field_c.restoreFridgeFromSavedState((byte) 103, mg.field_m.field_e);
             for (var2_int = 0; var2_int < 50; var2_int++) {
               if (mg.field_m.field_i[var2_int] != null) {
                 this.field_d.field_c.field_r[var2_int] = new FridgeCreature(mg.field_m.field_i[var2_int], 0, 0, this.field_d.field_c.field_i);
@@ -47,7 +47,7 @@ final class saa {
               var2 = (FridgeCreature) (this.field_d.field_c.field_m.nextForward(0));
             }
             this.field_d.field_c.field_n = mg.field_m.field_c;
-            this.field_d.field_c.field_k.a(false, mg.field_m.field_f);
+            this.field_d.field_c.field_k.addFoodStock(false, mg.field_m.field_f);
           }
           if (param0 != 13) {
             this.field_p = true;
@@ -60,7 +60,7 @@ final class saa {
         }
     }
 
-    final void b(byte param0) {
+    final void requestFridgeTransitionWhenReady(byte param0) {
         RuntimeException runtimeException = null;
         int var2_int = 0;
         RuntimeException decompiledCaughtException = null;
@@ -82,7 +82,7 @@ final class saa {
         }
     }
 
-    final void a(int param0) {
+    final void copyFridgeIdToSaveState(int param0) {
         if (param0 >= -43) {
           return;
         }
@@ -93,11 +93,11 @@ final class saa {
         }
     }
 
-    final void b(int param0) {
+    final void refreshFoodStockFromSave(int param0) {
         try {
-          this.field_d.field_c.field_k.a(false, mg.field_m.field_f);
+          this.field_d.field_c.field_k.addFoodStock(false, mg.field_m.field_f);
           if (param0 != 11) {
-            this.field_q = (mk) null;
+            this.field_q = (CreatureProfileDialog) null;
           }
           rba.a(mg.field_m, (byte) 58);
         } catch (RuntimeException runtimeException) {
@@ -105,7 +105,7 @@ final class saa {
         }
     }
 
-    private final void f(byte param0) {
+    private final void updateFridgeControlsAndDialogs(byte param0) {
         boolean stackIn_37_1 = false;
         boolean stackIn_117_0 = false;
         boolean stackIn_119_0 = false;
@@ -113,34 +113,34 @@ final class saa {
         boolean stackIn_120_1 = false;
         boolean stackIn_142_0 = false;
         Object stackIn_156_0;
-        mk stackIn_156_1;
-        mk stackIn_156_2;
+        CreatureProfileDialog stackIn_156_1;
+        CreatureProfileDialog stackIn_156_2;
         FridgeCreature stackIn_156_3;
         boolean stackIn_156_4;
         Object stackIn_158_0;
-        mk stackIn_158_1;
-        mk stackIn_158_2;
+        CreatureProfileDialog stackIn_158_1;
+        CreatureProfileDialog stackIn_158_2;
         FridgeCreature stackIn_158_3;
         boolean stackIn_158_4;
         Object stackIn_159_0;
-        mk stackIn_159_1;
-        mk stackIn_159_2;
+        CreatureProfileDialog stackIn_159_1;
+        CreatureProfileDialog stackIn_159_2;
         FridgeCreature stackIn_159_3;
         boolean stackIn_159_4;
         int stackIn_159_5;
         Object stackIn_167_0;
-        mk stackIn_167_1;
-        mk stackIn_167_2;
+        CreatureProfileDialog stackIn_167_1;
+        CreatureProfileDialog stackIn_167_2;
         FridgeCreature stackIn_167_3;
         boolean stackIn_167_4;
         Object stackIn_169_0;
-        mk stackIn_169_1;
-        mk stackIn_169_2;
+        CreatureProfileDialog stackIn_169_1;
+        CreatureProfileDialog stackIn_169_2;
         FridgeCreature stackIn_169_3;
         boolean stackIn_169_4;
         Object stackIn_170_0;
-        mk stackIn_170_1;
-        mk stackIn_170_2;
+        CreatureProfileDialog stackIn_170_1;
+        CreatureProfileDialog stackIn_170_2;
         FridgeCreature stackIn_170_3;
         boolean stackIn_170_4;
         int stackIn_170_5;
@@ -217,14 +217,14 @@ final class saa {
           }
           if (this.field_j &&
             lf.field_c == 1) {
-            var5 = this.field_d.field_c.a(mk.field_p, -4456, gd.field_m);
+            var5 = this.field_d.field_c.findFridgeCreatureUnderPointer(CreatureProfileDialog.field_p, -4456, gd.field_m);
             var6 = var5;
             if (var6 != null) {
-              var3 = this.field_d.field_c.field_k.g(50);
+              var3 = this.field_d.field_c.field_k.findFirstEmptyFreezerSlot(50);
               if (var3 != -1) {
                 var6.unlink(false);
                 this.field_d.field_c.field_r[var3] = var5;
-                ik.a(0, var6, -6622, var3);
+                PlayerContextMenu.sendFreezeCreatureRequest(0, var6, -6622, var3);
               }
             }
           }
@@ -247,14 +247,14 @@ final class saa {
           }
           boolean decompiledFrameRemainder0 = true;
           if (!this.field_h) {
-            if (null != this.field_d.field_c.a(mk.field_p, -4456, gd.field_m) &&
-              mk.field_p != -1 &&
+            if (null != this.field_d.field_c.findFridgeCreatureUnderPointer(CreatureProfileDialog.field_p, -4456, gd.field_m) &&
+              CreatureProfileDialog.field_p != -1 &&
               -1 != gd.field_m) {
               this.field_t = false;
             }
             if (bfa.field_a) {
               if (null == this.field_q &&
-                null != this.field_d.field_c.a(mk.field_p, -4456, gd.field_m)) {
+                null != this.field_d.field_c.findFridgeCreatureUnderPointer(CreatureProfileDialog.field_p, -4456, gd.field_m)) {
                 stackIn_119_0 = this.field_p;
                 if (lf.field_c != 1) {
                   stackIn_120_0 = stackIn_119_0;
@@ -270,12 +270,12 @@ final class saa {
                   this.field_t = false;
                   lf.field_c = 0;
                   this.field_c = true;
-                  if ((this.field_d.field_c.a(mk.field_p, -4456, gd.field_m) != null)) {
+                  if ((this.field_d.field_c.findFridgeCreatureUnderPointer(CreatureProfileDialog.field_p, -4456, gd.field_m) != null)) {
                     this.field_i = true;
                     stackIn_169_0 = this;
                     stackIn_169_1 = null;
                     stackIn_169_2 = null;
-                    stackIn_169_3 = this.field_d.field_c.a(mk.field_p, -4456, gd.field_m);
+                    stackIn_169_3 = this.field_d.field_c.findFridgeCreatureUnderPointer(CreatureProfileDialog.field_p, -4456, gd.field_m);
                     stackIn_169_4 = this.field_t;
                     if (this.field_t) {
                       stackIn_170_0 = this;
@@ -297,13 +297,13 @@ final class saa {
                       stackIn_170_4 = stackIn_167_4;
                       stackIn_170_5 = this.field_g;
                     }
-                    this.field_q = new mk(stackIn_170_3, stackIn_170_4, stackIn_170_5);
+                    this.field_q = new CreatureProfileDialog(stackIn_170_3, stackIn_170_4, stackIn_170_5);
                   }
                   decompiledFrameRemainder0 = false;
                 }
               }
               if ((decompiledFrameRemainder0) && (this.field_q == null &&
-                this.field_d.field_c.field_k.a(-22263) &&
+                this.field_d.field_c.field_k.isPointerInShopColumn(-22263) &&
                 this.field_d.field_c.field_k.field_a == 1)) {
                 stackIn_142_0 = (1 == lf.field_c);
                 if ((!stackIn_142_0 & this.field_p) &&
@@ -312,17 +312,17 @@ final class saa {
                 }
                 if (decompiledFrameRemainder0) {
                   lf.field_c = 0;
-                  var2_intLifetime2 = this.field_d.field_c.field_k.d(false);
+                  var2_intLifetime2 = this.field_d.field_c.field_k.findFreezerSlotUnderPointer(false);
                   if (var2_intLifetime2 != -1) {
                     this.field_l = var2_intLifetime2;
                     this.field_c = true;
                     this.field_t = true;
-                    if (this.field_d.field_c.field_k.b(-97) != null) {
+                    if (this.field_d.field_c.field_k.findFrozenCreatureUnderPointer(-97) != null) {
                       this.field_i = true;
                       stackIn_158_0 = this;
                       stackIn_158_1 = null;
                       stackIn_158_2 = null;
-                      stackIn_158_3 = this.field_d.field_c.field_k.b(125);
+                      stackIn_158_3 = this.field_d.field_c.field_k.findFrozenCreatureUnderPointer(125);
                       stackIn_158_4 = this.field_t;
                       if (!this.field_t) {
                         stackIn_159_0 = this;
@@ -344,7 +344,7 @@ final class saa {
                         stackIn_159_4 = stackIn_156_4;
                         stackIn_159_5 = this.field_l;
                       }
-                      this.field_q = new mk(stackIn_159_3, stackIn_159_4, stackIn_159_5);
+                      this.field_q = new CreatureProfileDialog(stackIn_159_3, stackIn_159_4, stackIn_159_5);
                     }
                   }
                 }
@@ -368,7 +368,7 @@ final class saa {
         }
     }
 
-    final void a(int param0, boolean[] param1) {
+    final void receiveFridgeFlagsPacket(int param0, boolean[] param1) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -393,7 +393,7 @@ final class saa {
         }
     }
 
-    private final boolean b(boolean param0) {
+    private final boolean isPointerInsideCleanControl(boolean param0) {
         boolean stackIn_10_0 = false;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
@@ -401,7 +401,7 @@ final class saa {
           if (!param0) {
             return false;
           }
-          stackIn_10_0 = (mk.field_p > BirthDateChatEnableForm.field_H.field_kb) && (gd.field_m > BirthDateChatEnableForm.field_H.field_rb) && (BirthDateChatEnableForm.field_H.field_kb + BirthDateChatEnableForm.field_H.field_sb > mk.field_p) && (gd.field_m < BirthDateChatEnableForm.field_H.field_p + BirthDateChatEnableForm.field_H.field_rb);
+          stackIn_10_0 = (CreatureProfileDialog.field_p > BirthDateChatEnableForm.field_H.field_kb) && (gd.field_m > BirthDateChatEnableForm.field_H.field_rb) && (BirthDateChatEnableForm.field_H.field_kb + BirthDateChatEnableForm.field_H.field_sb > CreatureProfileDialog.field_p) && (gd.field_m < BirthDateChatEnableForm.field_H.field_p + BirthDateChatEnableForm.field_H.field_rb);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -410,7 +410,7 @@ final class saa {
         }
     }
 
-    public static void d(byte param0) {
+    public static void releaseStatics(byte param0) {
         try {
           field_r = null;
           field_u = null;
@@ -422,7 +422,7 @@ final class saa {
         }
     }
 
-    final void a(boolean param0, IntrusiveDeque param1) {
+    final void sendFoodPurchaseRequest(boolean param0, IntrusiveDeque param1) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
@@ -445,7 +445,7 @@ final class saa {
         }
     }
 
-    final void a(IntrusiveDeque param0, int param1) {
+    final void applyLocalFoodPurchase(IntrusiveDeque param0, int param1) {
         int[] var3 = null;
         kha var4 = null;
         int var5 = 0;
@@ -465,7 +465,7 @@ final class saa {
             var4 = (kha) (param0.nextForward(0));
           }
           mg.field_m.field_f = var3;
-          this.field_d.field_c.field_k.a(false, mg.field_m.field_f);
+          this.field_d.field_c.field_k.addFoodStock(false, mg.field_m.field_f);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -481,7 +481,7 @@ final class saa {
         }
     }
 
-    private final void a(boolean param0) {
+    private final void createFridgeControls(boolean param0) {
         UiComponent var2 = null;
         UiComponent discarded$0 = null;
         UiComponent discarded$1 = null;
@@ -507,7 +507,7 @@ final class saa {
         }
     }
 
-    final void a(boolean param0, boolean param1) {
+    final void tickFridgeInterface(boolean param0, boolean param1) {
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
@@ -524,7 +524,7 @@ final class saa {
               var3_int = 0;
               var4 = (FridgeCreature) (this.field_d.field_c.field_m.beginForward((byte) 90));
               while (var4 != null) {
-                if (var4.a(gd.field_m, (byte) 116, mk.field_p)) {
+                if (var4.containsScreenPoint(gd.field_m, (byte) 116, CreatureProfileDialog.field_p)) {
                   var3_int = 1;
                   if (kr.field_vb <= 3) {
                     OneEvent.c(4 + kr.field_vb, -113);
@@ -536,23 +536,23 @@ final class saa {
                 !this.field_h &&
                 !this.field_p &&
                 !this.field_i) {
-                this.field_d.field_c.a(true);
-                this.field_d.field_c.field_k.a(false);
+                this.field_d.field_c.handleFridgePointerInput(true);
+                this.field_d.field_c.field_k.updateShopAndFreezer(false);
               }
               if (var3_int == 0 &&
                 !(kr.field_vb <= 3)) {
                 OneEvent.c(-4 + kr.field_vb, -126);
               }
             }
-            this.f((byte) -85);
+            this.updateFridgeControlsAndDialogs((byte) -85);
           }
           if (!this.field_i &&
             this.field_s == null) {
-            this.field_d.field_c.e((byte) 46);
+            this.field_d.field_c.tickFridgeSimulation((byte) 46);
           }
           if (this.field_e != pha.field_g &&
             ResourceArchive.field_b % this.field_e == 0) {
-            this.a(-91);
+            this.copyFridgeIdToSaveState(-91);
           }
           if (!this.field_i) {
             this.field_l = -1;
@@ -562,7 +562,7 @@ final class saa {
           if (this.field_i &&
             this.field_q != null &&
             0 >= this.field_o) {
-            this.field_q.b(true);
+            this.field_q.handleProfileDialogInput(true);
           }
           if (this.field_n > 0) {
             this.field_n = this.field_n - 1;
@@ -598,7 +598,7 @@ final class saa {
           }
           au.field_c = -1;
           if (!param1) {
-            this.field_d.field_c.field_k.e(-21060);
+            this.field_d.field_c.field_k.advancePanelClosingAnimation(-21060);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -608,7 +608,7 @@ final class saa {
         }
     }
 
-    final void a(int param0, int param1, boolean param2) {
+    final void drawFridgeInterface(int param0, int param1, boolean param2) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -629,7 +629,7 @@ final class saa {
           dp.field_n[5].draw(524 + param1, 300);
           if (this.field_n <= 0) {
             if ((BirthDateChatEnableForm.field_H.field_T ||
-              this.b(true)) &&
+              this.isPointerInsideCleanControl(true)) &&
               (this.field_d.field_c.field_k.field_a != 0 &&
               !this.field_i)) {
               dp.field_n[0].draw(param1 + 524, 300);
@@ -649,11 +649,11 @@ final class saa {
               dp.field_n[3].draw(param1 + 524, 300);
             }
           }
-          this.field_d.field_c.a(-125, param1);
+          this.field_d.field_c.drawFridgeScreen(-125, param1);
           if (this.field_i &&
             this.field_q != null) {
             SoftwareRasterizer.darkenRectangle(0, 0, 640, 480);
-            this.field_q.a(param2, 117);
+            this.field_q.drawCreatureProfile(param2, 117);
           }
           if (this.field_s != null) {
             SoftwareRasterizer.darkenRectangle(0, 0, 640, 480);
@@ -664,7 +664,7 @@ final class saa {
             DiveBomberAnimation.b(true);
           }
           if (param0 != 2) {
-            this.f((byte) 60);
+            this.updateFridgeControlsAndDialogs((byte) 60);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -674,7 +674,7 @@ final class saa {
         }
     }
 
-    final void a(byte param0) {
+    final void snapshotFridgeForSave(byte param0) {
         boolean discarded$0 = false;
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
@@ -689,7 +689,7 @@ final class saa {
           mg.field_m.field_e.field_i = this.field_d.field_c.field_i;
           var2_int = 0;
           if (param0 < 29) {
-            discarded$0 = this.b(false);
+            discarded$0 = this.isPointerInsideCleanControl(false);
           }
           while (6 > var2_int) {
             for (var3 = 0; var3 < 10; var3++) {
@@ -724,7 +724,7 @@ final class saa {
         }
     }
 
-    final void b(boolean param0, boolean param1) {
+    final void resetFridgeView(boolean param0, boolean param1) {
         int var4 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
@@ -733,7 +733,7 @@ final class saa {
           if (param1) {
             return;
           }
-          this.field_d.field_c.field_k.d(-123);
+          this.field_d.field_c.field_k.closeShopAndFreezer(-123);
           this.field_q = null;
           TeleportAnimation.e(-122);
           CranberryAnimation.e((byte) 90);
@@ -758,7 +758,7 @@ final class saa {
         }
     }
 
-    final void e(byte param0) {
+    final void handleAlternateFoodCheckout(byte param0) {
         try {
           if (param0 != 8) {
             field_u = (String) null;
@@ -768,7 +768,7 @@ final class saa {
         }
     }
 
-    saa(String param0) {
+    FridgeInterface(String param0) {
         nl discarded$1 = null;
         int var3 = 0;
         int[] var2 = null;
@@ -781,10 +781,10 @@ final class saa {
         this.field_e = DiskCacheWorker.field_d;
         try {
           this.field_d = new ua(param0, mg.field_m);
-          this.field_d.field_c.a(false, this);
-          this.c((byte) 13);
+          this.field_d.field_c.initializeFridgeInterface(false, this);
+          this.restoreSavedFridgeContents((byte) 13);
           discarded$1 = new nl(this.field_d.field_c);
-          this.a(false);
+          this.createFridgeControls(false);
           this.field_g = -1;
           this.field_l = -1;
           var5 = nga.field_i;

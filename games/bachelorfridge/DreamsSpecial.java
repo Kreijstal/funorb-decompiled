@@ -28,7 +28,7 @@ final class DreamsSpecial extends SpecialOrder {
           iea.a(param15, param2, (byte) -115);
           ShieldAnimation.a(param0, param3, param18, param4, param13, (byte) 85);
           ua.a((byte) -50, param5, param6, param12);
-          MoveInfoPanel.a(param20, param16, param14, 116);
+          MoveInfoPanel.setListEntryColors(param20, param16, param14, 116);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -123,11 +123,11 @@ final class DreamsSpecial extends SpecialOrder {
         try {
           var8 = (CharSequence) ((Object) param1);
           if (!HazmatSpecial.a(0, var8)) {
-            stackIn_3_0 = mk.field_f;
+            stackIn_3_0 = CreatureProfileDialog.field_f;
             return stackIn_3_0;
           }
           if (um.field_c != param0) {
-            stackIn_6_0 = cia.field_n;
+            stackIn_6_0 = BattleParticle.field_n;
             return stackIn_6_0;
           }
           var7 = di.a(param2, -112);

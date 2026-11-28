@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ik {
+final class PlayerContextMenu {
     static IndexedSprite[] field_h;
     static UiComponent field_i;
     private String field_f;
@@ -15,7 +15,7 @@ final class ik {
     String field_j;
     int field_k;
 
-    final void b(boolean param0) {
+    final void addLobbyInvitationActions(boolean param0) {
         String var3;
         int var4;
         uha var5;
@@ -44,11 +44,11 @@ final class ik {
           }
         }
         if (!param0) {
-          this.a((byte) -72, true);
+          this.drawPlayerContextMenu((byte) -72, true);
         }
     }
 
-    final void a(int param0, gs param1) {
+    final void addChatVisibilityActions(int param0, gs param1) {
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -95,11 +95,11 @@ final class ik {
         }
     }
 
-    final void a(int param0) {
+    final void addReportPlayerAction(int param0) {
         String var3 = null;
         if (null != this.field_j &&
           ~this.field_e != ~LabeledWidgetContainer.field_F) {
-          var3 = this.b(param0 - 13144);
+          var3 = this.getTargetDisplayName(param0 - 13144);
           String var2 = var3;
           this.field_a.a(lga.a(true, new String[]{var3}, wba.field_d), true, 17);
         }
@@ -108,11 +108,11 @@ final class ik {
         }
     }
 
-    final void a(int param0, boolean param1) {
-        ema var4;
+    final void addCurrentGamePlayerActions(int param0, boolean param1) {
+        LobbyPlayerEntry var4;
         String var5;
         int var6;
-        ema var7;
+        LobbyPlayerEntry var7;
         var6 = BachelorFridge.field_y;
         if (param0 <= 113) {
           return;
@@ -123,7 +123,7 @@ final class ik {
           ZombiesEvent.d(-117)) {
           var7 = gf.a(this.field_e, false);
           var4 = ImageProducerRasterBuffer.a(this.field_e, 28791);
-          var5 = this.b(8510);
+          var5 = this.getTargetDisplayName(8510);
           if (var4 != null) {
             if (!SnowAnimation.field_w.field_Zb ||
               !(0 > SnowAnimation.field_w.field_Nb)) {
@@ -141,7 +141,7 @@ final class ik {
                   this.field_a.a(lga.a(true, new String[]{var5}, BattleState.field_q), true, 0);
                   this.field_a.a(lga.a(true, new String[]{var5}, CreatureProfile.field_r), true, 1);
                 } else {
-                  this.field_a.a(lga.a(true, new String[]{var5}, vca.field_m), true, 0);
+                  this.field_a.a(lga.a(true, new String[]{var5}, FloatingNotice.field_m), true, 0);
                 }
               }
             }
@@ -160,7 +160,7 @@ final class ik {
         }
     }
 
-    final static Sprite b(int param0, int param1, int param2) {
+    final static Sprite createSolidSquareSprite(int param0, int param1, int param2) {
         int var4 = 0;
         int var5 = BachelorFridge.field_y;
         Sprite var6 = new Sprite(param0, param0);
@@ -174,12 +174,12 @@ final class ik {
         return var3;
     }
 
-    private final boolean c(int param0, int param1, int param2) {
+    private final boolean handleLobbyAndTableAction(int param0, int param1, int param2) {
         boolean discarded$1 = false;
         int var5;
         var5 = BachelorFridge.field_y;
         if (param1 != 10960) {
-          discarded$1 = this.a(-100, 21, 18);
+          discarded$1 = this.handleSocialAndChatAction(-100, 21, 18);
         }
         if (param0 == 0) {
           bia.a((byte) 35, this.field_e, param2);
@@ -212,14 +212,14 @@ final class ik {
         return true;
     }
 
-    final void a(byte param0, boolean param1) {
+    final void drawPlayerContextMenu(byte param0, boolean param1) {
         this.field_a.a(param1, 7802);
         if (param0 >= -119) {
           this.field_g = (UiComponent) null;
         }
     }
 
-    final void a(int[] param0, byte param1, int param2) {
+    final void addPlayerListAndReplyActions(int[] param0, byte param1, int param2) {
         RuntimeException stackIn_31_0 = null;
         StringBuilder stackIn_31_1 = null;
         String stackIn_32_2 = null;
@@ -231,14 +231,14 @@ final class ik {
         String var7 = null;
         try {
           if (param1 >= -105) {
-            this.a(false);
+            this.isPlayerContextMenuOpen(false);
           }
           if (null != this.field_j && (~LabeledWidgetContainer.field_F != ~this.field_e ||
             param2 == 2)) {
             if (um.field_c != 2) {
               return;
             }
-            var7 = this.b(8510);
+            var7 = this.getTargetDisplayName(8510);
             var4 = var7;
             var5 = DisableAnimation.b(-100, this.field_j);
             var6 = DisableAnimation.a((byte) 5, this.field_j) ? 1 : 0;
@@ -287,12 +287,12 @@ final class ik {
         }
     }
 
-    private final boolean a(int param0, int param1, int param2) {
+    private final boolean handleSocialAndChatAction(int param0, int param1, int param2) {
         boolean discarded$1 = false;
         int var5;
         var5 = BachelorFridge.field_y;
         if (param0 != -14) {
-          discarded$1 = this.d(35, -60, 45);
+          discarded$1 = this.handlePlayerListAction(35, -60, 45);
         }
         if (8 == param2) {
           BuffVendorAnimation.a(this.field_e, this.field_j, false);
@@ -329,7 +329,7 @@ final class ik {
         return true;
     }
 
-    private final String b(int param0) {
+    private final String getTargetDisplayName(int param0) {
         String var2 = null;
         if (param0 != 8510) {
           this.field_k = 101;
@@ -342,32 +342,32 @@ final class ik {
         return var2;
     }
 
-    final boolean a(boolean param0) {
+    final boolean isPlayerContextMenuOpen(boolean param0) {
         String discarded$1 = null;
         boolean stackIn_6_0 = false;
         if (!param0) {
-          discarded$1 = this.b(-99);
+          discarded$1 = this.getTargetDisplayName(-99);
         }
         stackIn_6_0 = (null != this.field_a) && (this.field_a.g(0));
         return stackIn_6_0;
     }
 
-    final boolean a(boolean param0, boolean param1, int param2, int param3, int param4) {
+    final boolean handlePlayerContextMenuInput(boolean param0, boolean param1, int param2, int param3, int param4) {
         int var6 = this.field_a.b(param1, 74);
         if (var6 == -2) {
           return false;
         }
-        boolean discarded$0 = this.c(var6, 10960, param4);
-        boolean discarded$3 = this.d(param2, var6, 96);
+        boolean discarded$0 = this.handleLobbyAndTableAction(var6, 10960, param4);
+        boolean discarded$3 = this.handlePlayerListAction(param2, var6, 96);
         if (!param0) {
           return false;
         }
-        boolean discarded$4 = this.a(-14, param2, var6);
-        boolean discarded$5 = this.e(var6, param3, -12211);
+        boolean discarded$4 = this.handleSocialAndChatAction(-14, param2, var6);
+        boolean discarded$5 = this.openPlayerReportDialog(var6, param3, -12211);
         return true;
     }
 
-    final static void a(int param0, FridgeCreature param1, int param2, int param3) {
+    final static void sendFreezeCreatureRequest(int param0, FridgeCreature param1, int param2, int param3) {
         BitPacketBuffer var4 = null;
         int var5 = 0;
         if (AttackUpAllAnimation.e(-29919)) {
@@ -387,7 +387,7 @@ final class ik {
         }
     }
 
-    private final boolean e(int param0, int param1, int param2) {
+    private final boolean openPlayerReportDialog(int param0, int param1, int param2) {
         if (param0 == 17) {
           wt.field_n = new uq(this.field_g.field_D, this.field_g.field_M, this.field_g.field_sb, this.field_g.field_p, param1, BoundedRandomAccessFile.field_d, mda.field_c, SlowAllEvent.field_s, qs.field_m, RageAnimation.field_v, dla.field_k, this.field_j, this.field_e);
           return true;
@@ -398,13 +398,13 @@ final class ik {
         return false;
     }
 
-    private final boolean d(int param0, int param1, int param2) {
+    private final boolean handlePlayerListAction(int param0, int param1, int param2) {
         boolean discarded$1 = false;
         Object var4;
         String var4_ref;
         String var5;
         if (param2 <= 12) {
-          discarded$1 = this.a(79, -108, -76);
+          discarded$1 = this.handleSocialAndChatAction(79, -108, -76);
         }
         var4 = null;
         if (param1 == 4) {
@@ -431,7 +431,7 @@ final class ik {
         return true;
     }
 
-    ik(UiComponent param0, long param1, String param2, String param3, int param4, int param5, int[] param6) {
+    PlayerContextMenu(UiComponent param0, long param1, String param2, String param3, int param4, int param5, int[] param6) {
         try {
           this.field_a = new pna(SpecialOrder.field_o);
           this.field_f = param3;

@@ -35,10 +35,10 @@ final class ag extends k {
         var3 = var17;
         if (this.field_h.field_b) {
           var5 = hh.field_d / this.field_l;
-          var6 = bi.field_g / this.field_m;
+          var6 = IconButtonMenuScreen.field_g / this.field_m;
           if (var6 > 0) {
             var7_int = param1 % var6;
-            var4 = this.a((byte) -77, 0, var7_int * bi.field_g / var6);
+            var4 = this.a((byte) -77, 0, var7_int * IconButtonMenuScreen.field_g / var6);
           } else {
             var4 = this.a((byte) -78, 0, 0);
           }
@@ -90,10 +90,10 @@ final class ag extends k {
         var3 = var10;
         if (this.field_j.field_m) {
           var5 = hh.field_d / this.field_l;
-          var6 = bi.field_g / this.field_m;
+          var6 = IconButtonMenuScreen.field_g / this.field_m;
           if (var6 > 0) {
             var7 = param0 % var6;
-            var4 = this.a(0, var7 * bi.field_g / var6, (byte) 110);
+            var4 = this.a(0, var7 * IconButtonMenuScreen.field_g / var6, (byte) 110);
           } else {
             var4 = this.a(0, 0, (byte) 116);
           }

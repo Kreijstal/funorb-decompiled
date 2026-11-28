@@ -130,13 +130,13 @@ abstract class CreatureEvent extends BattleUpdate {
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
-        ik var9 = null;
+        PlayerContextMenu var9 = null;
         String var10 = null;
-        ik var11 = null;
+        PlayerContextMenu var11 = null;
         String var12 = null;
-        ik var13 = null;
+        PlayerContextMenu var13 = null;
         String var14 = null;
-        ik var15 = null;
+        PlayerContextMenu var15 = null;
         try {
           SleepEvent.a(param3.f((byte) -92), (int[]) null, 0L, (String) null, (String) null, -1, -99, p.field_n, param3);
           if (param3.field_Zb && (2 == param3.field_Lb ||
@@ -145,7 +145,7 @@ abstract class CreatureEvent extends BattleUpdate {
             var10 = lga.a(true, new String[]{param0}, ClamsEvent.field_s);
             var9.field_a.a(var10, true, 10);
           }
-          NetworkGameClient.field_u.b(true);
+          NetworkGameClient.field_u.addLobbyInvitationActions(true);
           if (param1) {
             if (hja.field_i != NetworkGameClient.field_u.field_k) {
               var13 = NetworkGameClient.field_u;

@@ -176,7 +176,7 @@ final class vma extends pv {
           return true;
         }
         if (this.field_g == 1) {
-          this.field_f.field_v.a((byte) 23, this.field_f.field_g.field_o.field_b, 17);
+          this.field_f.field_v.setCreatureAnimationState((byte) 23, this.field_f.field_g.field_o.field_b, 17);
         }
         return false;
     }

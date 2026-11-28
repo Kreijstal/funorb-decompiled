@@ -5,7 +5,7 @@ final class AirstrikeEvent extends SpecialEvent {
     static IntrusiveDeque field_q;
     int field_r;
     int field_v;
-    aj[] field_t;
+    IntPoint[] field_t;
     static String field_s;
     int field_u;
 
@@ -43,7 +43,7 @@ final class AirstrikeEvent extends SpecialEvent {
         super(param0, param1);
         try {
           this.field_u = 0;
-          this.field_t = new aj[6];
+          this.field_t = new IntPoint[6];
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "tla.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -133,9 +133,9 @@ final class AirstrikeEvent extends SpecialEvent {
           this.field_v = param0.readUnsignedByte(16711935);
           this.field_r = param0.readUnsignedByte(16711935);
           this.field_u = param0.readUnsignedByte(16711935);
-          this.field_t = new aj[this.field_u];
+          this.field_t = new IntPoint[this.field_u];
           for (var3 = 0; this.field_u > var3; var3++) {
-            this.field_t[var3] = new aj(param0.readUnsignedByte(16711935), param0.readUnsignedByte(16711935));
+            this.field_t[var3] = new IntPoint(param0.readUnsignedByte(16711935), param0.readUnsignedByte(16711935));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

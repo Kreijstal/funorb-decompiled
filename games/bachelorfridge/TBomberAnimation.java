@@ -168,7 +168,7 @@ final class TBomberAnimation extends EventAnimation {
 
     final static void d(int param0) {
         int var1 = -78 % ((param0 - 6) / 53);
-        if (MoveInfoPanel.a((byte) -24)) {
+        if (MoveInfoPanel.usesLimitedContent((byte) -24)) {
           return;
         }
         fma.a(1, true, wi.field_o);

@@ -108,7 +108,7 @@ final class FlySpecial extends SpecialOrder {
           kma.d(param1 - 109);
           lg.c(8);
           li.e(-117);
-          mk.a((byte) -43);
+          CreatureProfileDialog.buildAnimationNameLookup((byte) -43);
           ut.c(-22021);
           DualLinkDequeIterator.a((byte) 80);
           if (param1 != 2) {
@@ -140,7 +140,7 @@ final class FlySpecial extends SpecialOrder {
           BuffVendorEvent.field_t = null;
           du.field_a = null;
           ResetAnimation.field_v = null;
-          dl.field_h = null;
+          BattleResultsMenu.field_h = null;
           InsanoSauceAnimation.field_x = null;
           PizzaArenaTheme.field_i = null;
           MoveInfoPanel.field_f = null;

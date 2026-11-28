@@ -48,7 +48,7 @@ final class CranberryAnimation extends EventAnimation {
     }
 
     final static void e(byte param0) {
-        ol.a(bi.field_i[1], true);
+        ol.a(IconButtonMenuScreen.field_i[1], true);
         if (param0 < 86) {
           field_v = (Sprite[]) null;
         }

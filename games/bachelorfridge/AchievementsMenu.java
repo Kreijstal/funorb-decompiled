@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ina extends bi {
+final class AchievementsMenu extends IconButtonMenuScreen {
     private boolean field_k;
     private Sprite field_l;
     static String field_r;
@@ -15,20 +15,20 @@ final class ina extends bi {
     static UiComponent field_n;
     private int field_p;
 
-    final void j(int param0) {
+    final void onMenuExit(int param0) {
         this.field_q = null;
-        super.j(param0);
+        super.onMenuExit(param0);
     }
 
-    private final boolean f(int param0, int param1) {
+    private final boolean isAchievementVisible(int param0, int param1) {
         if (param1 < 71) {
           return true;
         }
         if (!this.field_k) {
-          if (this.b(param0, true)) {
+          if (this.isAchievementUnlocked(param0, true)) {
             return true;
           }
-          if (MoveInfoPanel.a((byte) -24) &&
+          if (MoveInfoPanel.usesLimitedContent((byte) -24) &&
             bia.field_f[param0]) {
             return false;
           }
@@ -47,28 +47,28 @@ final class ina extends bi {
         field_r = null;
     }
 
-    final int a(int param0, int param1) {
+    final int getButtonHeight(int param0, int param1) {
         int var3 = -41 % ((param0 + 64) / 38);
         return 40;
     }
 
-    final void l(int param0) {
-        this.i(-12988);
+    final void drawMenu(int param0) {
+        this.drawMenuBackground(-12988);
         InsanoSauceEvent.a(rc.field_k, 40, 16760896, true, 320, false);
         SoftwareRasterizer.fillRoundedRectangleAlpha(40, 60, 342, 335, 20, 0, 80);
         SoftwareRasterizer.fillRoundedRectangleAlpha(390, 60, 210, 335, 20, 0, 80);
         SoftwareRasterizer.fillRoundedRectangleAlpha(399, 69, 192, 136, 11, 0, 80);
-        this.e(true);
-        this.p(param0 - 2);
-        this.c(true);
+        this.drawAchievementGrid(true);
+        this.drawAchievementDetails(param0 - 2);
+        this.drawEnabledMenuButtons(true);
         fn.field_n.drawParagraph(kw.field_m, 89, 340, 250, 100, 10, -1, 1, 0, 12);
         if (param0 != 9) {
           this.field_m = (String) null;
         }
     }
 
-    private final Sprite g(int param0, int param1) {
-        if (this.b(param1, true)) {
+    private final Sprite getAchievementIcon(int param0, int param1) {
+        if (this.isAchievementUnlocked(param1, true)) {
           return og.field_a[param1];
         }
         if (param0 < 95) {
@@ -77,7 +77,7 @@ final class ina extends bi {
         return ona.field_yb;
     }
 
-    final Sprite b(int param0, byte param1) {
+    final Sprite getButtonIcon(int param0, byte param1) {
         int var3;
         int var4;
         var4 = BachelorFridge.field_y;
@@ -94,7 +94,7 @@ final class ina extends bi {
         return BattleScreen.field_F;
     }
 
-    private final void e(boolean param0) {
+    private final void drawAchievementGrid(boolean param0) {
         int stackIn_10_0 = 0;
         int var2;
         int var3;
@@ -106,13 +106,13 @@ final class ina extends bi {
         int var9;
         int var8Lifetime1;
         var9 = BachelorFridge.field_y;
-        var2 = this.e((byte) 126);
+        var2 = this.countVisibleAchievements((byte) 126);
         var3 = -1;
         var4 = 0;
         var5 = -1;
         var6 = -1;
         if (!param0) {
-          this.e(false);
+          this.drawAchievementGrid(false);
         }
         var7 = 0;
         while (var2 > 0) {
@@ -125,7 +125,7 @@ final class ina extends bi {
             var5 = 51 + (8 - var8 >> 1) * 40;
             var6 = 71 + 44 * var3;
           }
-          if (this.f(var7, 78)) {
+          if (this.isAchievementVisible(var7, 78)) {
             var8Lifetime1 = 0;
             if (var7 == this.field_t) {
               var8Lifetime1 = 96 + (via.a(ResourceArchive.field_b << 6, (byte) 103) >> 11);
@@ -135,9 +135,9 @@ final class ina extends bi {
               }
             }
             if (0 != var8Lifetime1) {
-              this.e(18958, var7).drawAdditive(var5 + 4, var6 + 4, var8Lifetime1);
+              this.getAchievementHighlightSprite(18958, var7).drawAdditive(var5 + 4, var6 + 4, var8Lifetime1);
             }
-            this.g(97, var7).drawQuarterSize(var5 + 4, var6 + 4);
+            this.getAchievementIcon(97, var7).drawQuarterSize(var5 + 4, var6 + 4);
             var5 += 40;
             var4++;
             var2--;
@@ -146,7 +146,7 @@ final class ina extends bi {
         }
     }
 
-    final int a(int param0, boolean param1) {
+    final int getButtonLeft(int param0, boolean param1) {
         int var3;
         if (!param1) {
           this.field_t = 105;
@@ -161,14 +161,14 @@ final class ina extends bi {
         return 475;
     }
 
-    final void a(boolean param0, int param1) {
-        super.a(param0, param1);
+    final void onMenuEnter(boolean param0, int param1) {
+        super.onMenuEnter(param0, param1);
         this.field_p = -1;
         this.field_t = -1;
         this.field_q = new Sprite[rm.field_a];
     }
 
-    final int b(int param0, int param1) {
+    final int getButtonRight(int param0, int param1) {
         int var3;
         int var4;
         var4 = BachelorFridge.field_y;
@@ -185,7 +185,7 @@ final class ina extends bi {
         return 600;
     }
 
-    private final void p(int param0) {
+    private final void drawAchievementDetails(int param0) {
         int stackIn_3_0 = 0;
         int var2;
         int var3;
@@ -212,12 +212,12 @@ final class ina extends bi {
         var3 = 41;
         var4 = var3 + 390;
         var5 = 73;
-        this.g(125, var2).draw(var4, var5);
+        this.getAchievementIcon(125, var2).draw(var4, var5);
         var6 = EventEffect.field_g[var2];
         var7 = DiveBomberAnimation.field_y[var2];
-        var8 = this.a(872364388, var6);
+        var8 = this.getAchievementTitleSprite(872364388, var6);
         var8.drawWithOpacity((210 - var8.field_n >> 1) + 390, -(var8.field_o >> 1) + 235, 160);
-        if (this.b(var2, true)) {
+        if (this.isAchievementUnlocked(var2, true)) {
           fn.field_n.drawCentred(DualLinkNode.field_g, 495, 265, 10, -1);
         } else {
           fn.field_n.drawCentred(ed.field_e, 495, 265, 10, -1);
@@ -226,7 +226,7 @@ final class ina extends bi {
         ((BitmapFont) ((Object) var9)).drawParagraph(var7, 400, 275, 190, 100, 16777215, -1, 3, 0, ((BitmapFont) ((Object) var9)).field_u);
         var10_int = 0;
         if (param0 != 7) {
-          this.c(8, -78);
+          this.isMenuButtonEnabled(8, -78);
         }
         var11 = 405;
         while (on.field_u[var2] > var10_int) {
@@ -239,7 +239,7 @@ final class ina extends bi {
         return;
     }
 
-    private final int a(byte param0, int param1, int param2) {
+    private final int findAchievementAtPoint(byte param0, int param1, int param2) {
         int var4;
         int var5;
         int var6;
@@ -250,7 +250,7 @@ final class ina extends bi {
         int var11;
         int stackIn_10_0 = 0;
         var11 = BachelorFridge.field_y;
-        var4 = this.e((byte) 125);
+        var4 = this.countVisibleAchievements((byte) 125);
         var5 = -1;
         if (param0 > -114) {
           return 93;
@@ -269,7 +269,7 @@ final class ina extends bi {
             var7 = (-var10 + 8 >> 1) * 40 + 51;
             var8 = var5 * 44 + 71;
           }
-          if (this.f(var9, 110)) {
+          if (this.isAchievementVisible(var9, 110)) {
             if (param1 >= var7 &&
               param2 >= var8 &&
               40 + var7 > param1 &&
@@ -285,14 +285,14 @@ final class ina extends bi {
         return -1;
     }
 
-    final int a(int param0, byte param1) {
+    final int getButtonTop(int param0, byte param1) {
         if (param1 >= -38) {
-          this.a(113, (byte) -5);
+          this.getButtonTop(113, (byte) -5);
         }
         return 418;
     }
 
-    private final Sprite e(int param0, int param1) {
+    private final Sprite getAchievementHighlightSprite(int param0, int param1) {
         int[] var6 = null;
         int[] var3 = null;
         int var4_int = 0;
@@ -306,7 +306,7 @@ final class ina extends bi {
           }
           var4 = new Sprite(32, 32);
           bu.a(param0 ^ 18958, var4);
-          this.g(121, param1).drawQuarterSize(0, 0);
+          this.getAchievementIcon(121, param1).drawQuarterSize(0, 0);
           db.b(109);
           this.field_q[param1] = SlowAllSpecial.a(var4, var3, false, 255, 91, 8);
         }
@@ -316,19 +316,19 @@ final class ina extends bi {
         return this.field_q[param1];
     }
 
-    private final boolean b(int param0, boolean param1) {
+    private final boolean isAchievementUnlocked(int param0, boolean param1) {
         if (!param1) {
-          this.l(-29);
+          this.drawMenu(-29);
         }
         return hp.a(param0, (byte) -121, ZombiesSpecial.field_q);
     }
 
-    final void e(int param0) {
+    final void updateMenu(int param0) {
         int var2;
-        this.field_p = this.a((byte) -117, mk.field_p, gd.field_m);
+        this.field_p = this.findAchievementAtPoint((byte) -117, CreatureProfileDialog.field_p, gd.field_m);
         if (1 == lf.field_c) {
           ol.a(AirstrikeSpecial.field_r[0], true);
-          var2 = this.a((byte) -123, nfa.field_a, jc.field_r);
+          var2 = this.findAchievementAtPoint((byte) -123, nfa.field_a, jc.field_r);
           if (this.field_t == var2) {
             this.field_t = -1;
           } else {
@@ -337,10 +337,10 @@ final class ina extends bi {
             }
           }
         }
-        super.e(param0);
+        super.updateMenu(param0);
     }
 
-    private final Sprite a(int param0, String param1) {
+    private final Sprite getAchievementTitleSprite(int param0, String param1) {
         Sprite stackIn_3_0 = null;
         Sprite stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
@@ -400,7 +400,7 @@ final class ina extends bi {
         }
     }
 
-    private final int e(byte param0) {
+    private final int countVisibleAchievements(byte param0) {
         int var3 = 0;
         int var2;
         int var4;
@@ -410,14 +410,14 @@ final class ina extends bi {
           return 72;
         }
         for (var3 = 0; var3 < rm.field_a; var3++) {
-          if (this.f(var3, 94)) {
+          if (this.isAchievementVisible(var3, 94)) {
             var2++;
           }
         }
         return var2;
     }
 
-    final boolean c(int param0, int param1) {
+    final boolean isMenuButtonEnabled(int param0, int param1) {
         if (!AttackUpAllAnimation.e(-29919)) {
           return param0 != 0 ? true : false;
         }
@@ -427,7 +427,7 @@ final class ina extends bi {
         return true;
     }
 
-    ina(boolean param0) {
+    AchievementsMenu(boolean param0) {
         super(param0 ? 8 : 7);
         this.field_k = param0 ? true : false;
     }

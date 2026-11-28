@@ -28,7 +28,7 @@ final class ena extends pu {
         gna.f((byte) -98);
         ArchiveRequest.field_r = BagpipeSpecial.a(param1, param0 ^ 43, "basic", "freezer_side");
         kja.field_e = FullHealEvent.a("ice_cube", param1, "basic", (byte) 113);
-        jla.field_d = BagpipeSpecial.a(param1, -1, "basic", "ice_tray_mid");
+        GameMenuScreen.field_d = BagpipeSpecial.a(param1, -1, "basic", "ice_tray_mid");
         vl.field_c = BagpipeSpecial.a(param1, -1, "basic", "ice_tray_top");
         an.field_r = BagpipeSpecial.a(param1, -1, "basic", "ice_tray_lower");
         BagpipeSpecial.a(param1, -1, "basic", "freezer_open");

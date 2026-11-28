@@ -24,10 +24,10 @@ final class dj {
         DisableMoveSlotEffect.field_i.a(param0 - 1, jj.field_wb);
         qw.field_b = new UiComponent(0L, BoundedRandomAccessFile.field_d);
         ArchiveIndex.field_q = new UiComponent((long)param0, (UiComponent) null);
-        qw.field_b.a(-1, saa.field_f);
+        qw.field_b.a(-1, FridgeInterface.field_f);
         qw.field_b.a(param0 - 1, ArchiveIndex.field_q);
         ArchiveIndex.field_q.a(-1, tv.field_o);
-        ArchiveIndex.field_q.a(-1, vca.field_h);
+        ArchiveIndex.field_q.a(-1, FloatingNotice.field_h);
         pv.a(param1, true);
     }
 

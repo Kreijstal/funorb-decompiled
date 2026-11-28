@@ -11,13 +11,13 @@ final class c extends gca {
 
     private final void e(byte param0) {
         int var5 = 0;
-        cia var6 = null;
+        BattleParticle var6 = null;
         int var2 = BananarangAnimation.field_v.nextInt() & 8191;
         int var3 = (255 & BananarangAnimation.field_v.nextInt()) + 128;
         int var4 = var3 * via.a(var2, (byte) 72) >> 16;
         if (param0 == 99) {
           var5 = var3 * ft.a(var2, (byte) -128) >> 16;
-          var6 = new cia(var4, 0, var5, 0, 0, 0, 128, -2);
+          var6 = new BattleParticle(var4, 0, var5, 0, 0, 0, 128, -2);
           this.field_l.addLast(var6, true);
           return;
         }
@@ -48,24 +48,24 @@ final class c extends gca {
     }
 
     final void a(int param0, int param1, byte param2) {
-        cia var4_ref = null;
+        BattleParticle var4_ref = null;
         Object var4 = null;
         int var5 = BachelorFridge.field_y;
-        cia var4_refLifetime1;
+        BattleParticle var4_refLifetime1;
         if (param2 != -34) {
           this.field_j = -1.2825418710708618f;
         } else {
-          var4_ref = (cia) (this.field_l.beginForward((byte) 90));
+          var4_ref = (BattleParticle) (this.field_l.beginForward((byte) 90));
           while (var4_ref != null) {
             SoftwareRasterizer.fillCircleAlpha((var4_ref.field_i >> 4) + param1, (var4_ref.field_q >> 5) + param0 + (var4_ref.field_h >> 9), 2, 12632256, var4_ref.field_o);
-            var4_ref = (cia) (this.field_l.nextForward(0));
+            var4_ref = (BattleParticle) (this.field_l.nextForward(0));
           }
           return;
         }
-        var4_refLifetime1 = (cia) (this.field_l.beginForward((byte) 90));
+        var4_refLifetime1 = (BattleParticle) (this.field_l.beginForward((byte) 90));
         while (var4_refLifetime1 != null) {
           SoftwareRasterizer.fillCircleAlpha((var4_refLifetime1.field_i >> 4) + param1, (var4_refLifetime1.field_q >> 5) + param0 + (var4_refLifetime1.field_h >> 9), 2, 12632256, var4_refLifetime1.field_o);
-          var4_refLifetime1 = (cia) (this.field_l.nextForward(0));
+          var4_refLifetime1 = (BattleParticle) (this.field_l.nextForward(0));
         }
     }
 
@@ -102,10 +102,10 @@ final class c extends gca {
     }
 
     final boolean a(boolean param0, boolean param1) {
-        cia stackIn_9_0 = null;
+        BattleParticle stackIn_9_0 = null;
         boolean stackIn_10_1 = false;
         boolean stackIn_16_0 = false;
-        cia var3;
+        BattleParticle var3;
         float var4;
         int var5;
         var5 = BachelorFridge.field_y;
@@ -116,12 +116,12 @@ final class c extends gca {
         if (param1) {
           this.field_j = this.field_j + 0.019999980926513672f;
         }
-        var3 = (cia) (this.field_l.beginForward((byte) 90));
+        var3 = (BattleParticle) (this.field_l.beginForward((byte) 90));
         while (var3 != null) {
           stackIn_9_0 = var3;
           stackIn_10_1 = !(param0);
-          ((cia) (Object) stackIn_9_0).b(stackIn_10_1);
-          var3 = (cia) (this.field_l.nextForward(0));
+          ((BattleParticle) (Object) stackIn_9_0).update(stackIn_10_1);
+          var3 = (BattleParticle) (this.field_l.nextForward(0));
         }
         var4 = this.field_j * 3.0f;
         while (BananarangAnimation.field_v.nextFloat() * (var4 + 1.0f) < var4) {

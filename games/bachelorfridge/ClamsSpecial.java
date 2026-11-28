@@ -17,23 +17,23 @@ final class ClamsSpecial extends SpecialOrder {
         field_q = null;
     }
 
-    final static jla a(int param0, int param1) {
+    final static GameMenuScreen a(int param0, int param1) {
         if (param1 == 5) {
-          return (jla) ((Object) new eca());
+          return (GameMenuScreen) ((Object) new RankingsMenu());
         }
         if (7 == param1) {
-          return (jla) ((Object) new ina(false));
+          return (GameMenuScreen) ((Object) new AchievementsMenu(false));
         }
         if (param0 != 19341) {
           field_p = (ResourceArchive) null;
         }
         if (param1 == 8) {
-          return (jla) ((Object) new ina(true));
+          return (GameMenuScreen) ((Object) new AchievementsMenu(true));
         }
         if (param1 == 3) {
-          return (jla) ((Object) new dl());
+          return (GameMenuScreen) ((Object) new BattleResultsMenu());
         }
-        return new jla(param1);
+        return new GameMenuScreen(param1);
     }
 
     ClamsSpecial(int param0, BattleCreature param1, int param2, int param3) {

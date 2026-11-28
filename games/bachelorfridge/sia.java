@@ -270,7 +270,7 @@ final class sia extends TileEffect {
           param0 = param0 - (-this.field_f + 40 >> 1);
           var4 = this.field_f * var4 / 40;
         }
-        this.field_k.field_f.a(-10 + param0, 2048, param2 - 10, 2048, var4, (byte) 119);
+        this.field_k.field_f.drawAnimatedCreaturePortrait(-10 + param0, 2048, param2 - 10, 2048, var4, (byte) 119);
         if (!param1) {
           this.field_k = (CreatureActor) null;
         }

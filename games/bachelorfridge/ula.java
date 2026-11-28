@@ -27,7 +27,7 @@ final class ula {
           this.field_i = this.field_i + 0.1599999964237213f * ((float)this.field_b - this.field_i);
         }
         if (!this.a(this.field_i, (float)this.field_b, (byte) 110)) {
-          this.field_c.field_v.c(param0 ^ 118);
+          this.field_c.field_v.advanceAnimation(param0 ^ 118);
           if (param0 == 125) {
             return;
           }
@@ -35,7 +35,7 @@ final class ula {
           return;
         }
         if (!this.a(this.field_a, (float)this.field_e, (byte) 113)) {
-          this.field_c.field_v.c(param0 ^ 118);
+          this.field_c.field_v.advanceAnimation(param0 ^ 118);
           if (param0 == 125) {
             return;
           }
@@ -43,7 +43,7 @@ final class ula {
           return;
         }
         this.field_d = false;
-        this.field_c.field_v.c(param0 ^ 118);
+        this.field_c.field_v.advanceAnimation(param0 ^ 118);
         if (param0 == 125) {
           return;
         }
@@ -60,7 +60,7 @@ final class ula {
 
     final void b(int param0) {
         boolean discarded$0 = false;
-        this.field_c.field_v.a(false, false, 1600, 1600, 0, param0 ^ 17574, 256, -50 + (int)this.field_i, (int)this.field_a - 50);
+        this.field_c.field_v.drawCreature(false, false, 1600, 1600, 0, param0 ^ 17574, 256, -50 + (int)this.field_i, (int)this.field_a - 50);
         if (param0 != -17613) {
           discarded$0 = this.a(0.9681364297866821f, -0.7274816632270813f, (byte) -55);
         }
@@ -93,7 +93,7 @@ final class ula {
           this.field_a = (float)param1;
           this.field_g = param3;
           this.field_i = (float)param0;
-          this.field_c.field_v.a((byte) 46, this.field_c.field_g.field_o.field_b, 3);
+          this.field_c.field_v.setCreatureAnimationState((byte) 46, this.field_c.field_g.field_o.field_b, 3);
           RasterBuffer.a(5, 7758);
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "ula.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');

@@ -8,7 +8,7 @@ final class fa extends TileEffect {
     static UiComponent field_k;
     static int field_f;
     static int field_l;
-    private lna field_i;
+    private CreatureSpriteRenderer field_i;
     static fw field_g;
 
     final static boolean a(byte param0, BitPacketBuffer param1) {
@@ -103,7 +103,7 @@ final class fa extends TileEffect {
         fa.a((byte) 74, (BitPacketBuffer) null);
     }
 
-    fa(BattleScreen param0, int param1, int param2, lna param3) {
+    fa(BattleScreen param0, int param1, int param2, CreatureSpriteRenderer param3) {
         super(param0, param1, param2);
         try {
           this.field_i = param3;
@@ -142,7 +142,7 @@ final class fa extends TileEffect {
     }
 
     final void a(int param0, boolean param1, int param2) {
-        this.field_i.e(86);
+        this.field_i.composeAndGetAnimatedSprite(86);
         if (this.field_i.field_x) {
           bd.field_i.flipHorizontal();
         }

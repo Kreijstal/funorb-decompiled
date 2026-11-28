@@ -16,7 +16,7 @@ final class CreatureActor extends IntrusiveNode {
     IntrusiveDeque field_t;
     int field_p;
     int field_r;
-    lna field_f;
+    CreatureSpriteRenderer field_f;
 
     final float e(byte param0) {
         int var3 = BachelorFridge.field_y;
@@ -35,7 +35,7 @@ final class CreatureActor extends IntrusiveNode {
     }
 
     final void playAnimation(int param0, int param1) {
-        this.field_f.a((byte) 28, this.field_s.field_o.field_b, param1);
+        this.field_f.setCreatureAnimationState((byte) 28, this.field_s.field_o.field_b, param1);
         if (param0 != -1) {
           this.c((byte) 96);
         }
@@ -47,7 +47,7 @@ final class CreatureActor extends IntrusiveNode {
             String var5 = (String) null;
             this.a(-38, 92, (String) null);
           }
-          this.field_t.addLast(new vca(ActorAnimation.field_u, param2, param0, 4096, 20, 30, 50, (-8 + ActorAnimation.field_u.field_F) * (-1 + this.field_t.countWithOffset(0)) + 8), true);
+          this.field_t.addLast(new FloatingNotice(ActorAnimation.field_u, param2, param0, 4096, 20, 30, 50, (-8 + ActorAnimation.field_u.field_F) * (-1 + this.field_t.countWithOffset(0)) + 8), true);
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "ad.F(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -236,7 +236,7 @@ final class CreatureActor extends IntrusiveNode {
         this.field_f.field_i = false;
         if (this.field_s.statusId == 29 ||
           this.field_s.statusId == 44) {
-          this.field_f.a((byte) 92, this.field_s.field_o.field_b, 18);
+          this.field_f.setCreatureAnimationState((byte) 92, this.field_s.field_o.field_b, 18);
           return;
         }
         if (35 == this.field_s.statusId) {
@@ -246,11 +246,11 @@ final class CreatureActor extends IntrusiveNode {
           this.field_f.field_v = true;
         }
         if (this.field_s.hp <= 0) {
-          this.field_f.a((byte) 125, this.field_s.field_o.field_b, 6);
+          this.field_f.setCreatureAnimationState((byte) 125, this.field_s.field_o.field_b, 6);
           this.field_f.field_u.a((byte) -69);
           return;
         }
-        this.field_f.a((byte) 90, this.field_s.field_o.field_b, 0);
+        this.field_f.setCreatureAnimationState((byte) 90, this.field_s.field_o.field_b, 0);
     }
 
     final void a(int param0) {
@@ -260,20 +260,20 @@ final class CreatureActor extends IntrusiveNode {
         int var5;
         int var6;
         int var7;
-        vca var8;
+        FloatingNotice var8;
         gca var4Lifetime1;
         var7 = BachelorFridge.field_y;
-        var8 = (vca) (this.field_t.beginForward((byte) 90));
+        var8 = (FloatingNotice) (this.field_t.beginForward((byte) 90));
         scanLoop1: while (true) {
           if (var8 != null) {
-            if (var8.b(false)) {
+            if (var8.advanceAndCheckFinished(false)) {
               var8.unlink(false);
             } else {
-              if (var8.c((byte) 127)) {
+              if (var8.blocksLaterNoticeUpdates((byte) 127)) {
                 break scanLoop1;
               }
             }
-            var8 = (vca) (this.field_t.nextForward(0));
+            var8 = (FloatingNotice) (this.field_t.nextForward(0));
             continue;
           }
           break;

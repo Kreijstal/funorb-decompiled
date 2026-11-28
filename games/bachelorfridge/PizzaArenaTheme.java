@@ -12,29 +12,29 @@ final class PizzaArenaTheme extends ArenaTheme {
     PizzaArenaTheme(ResourceArchive param0) {
         try {
           this.field_b = RageSpecial.a(29611, "basic", "tiles_pizza", param0);
-          this.a(128);
+          this.buildArenaCornerSprites(128);
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "id.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static void e(int param0, int param1) {
+    final static void playAngryCreatureVoice(int param0, int param1) {
         ol.a(pja.field_a[param1][DiveBomberAnimation.a(3, m.field_a, -2147483648)], true);
         if (param0 != 49) {
-          PizzaArenaTheme.e(68, -5);
+          PizzaArenaTheme.playAngryCreatureVoice(68, -5);
         }
     }
 
-    final static void a(int param0, cq param1) {
+    final static void removeSoundFromMixer(int param0, cq param1) {
         try {
           int var2_int = -125 % ((-18 - param0) / 55);
-          saa.field_a.removeChildStream(param1.field_i);
+          FridgeInterface.field_a.removeChildStream(param1.field_i);
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "id.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    private final void a(int param0) {
+    private final void buildArenaCornerSprites(int param0) {
         this.field_a = new Sprite[4];
         Sprite var6 = new Sprite(384, 192);
         Sprite var2 = var6;
@@ -87,7 +87,7 @@ final class PizzaArenaTheme extends ArenaTheme {
         field_j = null;
     }
 
-    final static void a(ResourceArchive param0, int param1) {
+    final static void preloadJagexLogoAudio(ResourceArchive param0, int param1) {
         VorbisSample var2 = null;
         try {
           VorbisSample.decodeSetup(param0.getFileByName((byte) 123, "", "headers.packvorbis"));
@@ -101,30 +101,30 @@ final class PizzaArenaTheme extends ArenaTheme {
         }
     }
 
-    final void b(BoardView param0, int param1) {
+    final void drawArenaBorder(BoardView param0, int param1) {
         int var5 = 0;
         RuntimeException stackIn_38_0 = null;
         StringBuilder stackIn_38_1 = null;
         String stackIn_39_2 = null;
         RuntimeException decompiledCaughtException = null;
-        aj var3 = null;
+        IntPoint var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
         int var6 = 0;
-        aj var7 = null;
-        aj var8 = null;
-        aj var9 = null;
-        aj var10 = null;
-        aj var11 = null;
-        aj var12 = null;
-        aj var13 = null;
-        aj var14 = null;
-        aj var15 = null;
+        IntPoint var7 = null;
+        IntPoint var8 = null;
+        IntPoint var9 = null;
+        IntPoint var10 = null;
+        IntPoint var11 = null;
+        IntPoint var12 = null;
+        IntPoint var13 = null;
+        IntPoint var14 = null;
+        IntPoint var15 = null;
         int var4Lifetime1;
         int var4Lifetime2;
         var6 = BachelorFridge.field_y;
         try {
-          var3 = new aj(0, 0);
+          var3 = new IntPoint(0, 0);
           for (var4 = -1; var4 < param0.field_a - 1; var4++) {
             var7 = param0.getTileScreenPosition(0, (byte) 70, var4);
             this.field_b[2 + var4 % 3].draw(var7.field_c + 128, var7.field_a);

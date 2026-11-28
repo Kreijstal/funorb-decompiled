@@ -146,15 +146,15 @@ final class ShuffleAnimation extends EventAnimation {
         int var3 = 0;
         int var4 = 0;
         BattleState var5 = null;
-        ik var6 = null;
+        PlayerContextMenu var6 = null;
         String var7 = null;
-        ik var8 = null;
+        PlayerContextMenu var8 = null;
         String var9 = null;
-        ik var10 = null;
+        PlayerContextMenu var10 = null;
         String var11 = null;
-        ik var12 = null;
+        PlayerContextMenu var12 = null;
         String var13 = null;
-        ik var14 = null;
+        PlayerContextMenu var14 = null;
         try {
           if (1 == param0.field_p) {
             stackIn_3_0 = param0.field_d;
@@ -188,11 +188,11 @@ final class ShuffleAnimation extends EventAnimation {
             var13 = ma.field_k;
             var12.field_a.a(var13, true, 20);
           }
-          NetworkGameClient.field_u.b(true);
-          NetworkGameClient.field_u.a(114, false);
-          NetworkGameClient.field_u.a(param0.field_o, (byte) -127, param0.field_p);
-          NetworkGameClient.field_u.a(21654);
-          NetworkGameClient.field_u.a(-120, param0);
+          NetworkGameClient.field_u.addLobbyInvitationActions(true);
+          NetworkGameClient.field_u.addCurrentGamePlayerActions(114, false);
+          NetworkGameClient.field_u.addPlayerListAndReplyActions(param0.field_o, (byte) -127, param0.field_p);
+          NetworkGameClient.field_u.addReportPlayerAction(21654);
+          NetworkGameClient.field_u.addChatVisibilityActions(-120, param0);
           var14 = NetworkGameClient.field_u;
           var3 = nfa.field_a;
           var4 = jc.field_r;
@@ -231,7 +231,7 @@ final class ShuffleAnimation extends EventAnimation {
           var4 = var3.target.resolveCreatureView(param0 ^ -2147456200, this.screen);
           var4.field_s.tileY = var3.field_m;
           var4.field_s.tileX = var3.field_l;
-          this.screen.b(var4, (CreatureActor) null, true);
+          this.screen.applyCreatureTileEntry(var4, (CreatureActor) null, true);
           var3 = (PlaceCreatureEffect) (this.field_x.effects.nextForward(0));
         }
         this.field_w = false;

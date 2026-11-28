@@ -28,7 +28,7 @@ final class MoveInfoPanel {
         field_n = null;
     }
 
-    final void b(byte param0) {
+    final void handleMoveButtonInput(byte param0) {
         int stackIn_13_0 = 0;
         jj var3;
         int var4;
@@ -41,7 +41,7 @@ final class MoveInfoPanel {
         int var6Lifetime1;
         var9 = BachelorFridge.field_y;
         var10 = this.field_m.field_P;
-        if (!this.field_m.a(var10.field_s, 2)) {
+        if (!this.field_m.isLocalPlayerCreature(var10.field_s, 2)) {
           return;
         }
         var3 = (jj) (this.field_d.children.beginForward((byte) 90));
@@ -73,7 +73,7 @@ final class MoveInfoPanel {
               if (var5 != 0) {
                 if (var10.field_l) {
                   var8 = this.field_m.findQueuedCreatureOrder(var10, true);
-                  this.field_m.a(var10.field_s.rosterSlot, (byte) 126);
+                  this.field_m.cancelQueuedOrder(var10.field_s.rosterSlot, (byte) 126);
                   if (var3.field_zb == var8.moveId) {
                     return;
                   }
@@ -92,7 +92,7 @@ final class MoveInfoPanel {
                 }
                 if (this.field_m.field_M == 2 &&
                   var7 == 4) {
-                  this.field_m.a(16776960, var10.field_s.findMoveSlot(var3.field_zb, (byte) -126));
+                  this.field_m.beginSpecialOrder(16776960, var10.field_s.findMoveSlot(var3.field_zb, (byte) -126));
                   return;
                 }
               }
@@ -115,7 +115,7 @@ final class MoveInfoPanel {
         return;
     }
 
-    private final int a(byte param0, int[] param1) {
+    private final int countAttackAndSpecialMoves(byte param0, int[] param1) {
         int var5 = 0;
         int var3_int = 0;
         int[] var4 = null;
@@ -158,18 +158,18 @@ final class MoveInfoPanel {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean usesLimitedContent(byte param0) {
         PacketBuffer var2;
         boolean stackIn_7_0 = false;
         if (param0 != -24) {
           var2 = (PacketBuffer) null;
-          MoveInfoPanel.a((BattleState) null, 101, (PacketBuffer) null);
+          MoveInfoPanel.decodeBattleCreature((BattleState) null, 101, (PacketBuffer) null);
         }
         stackIn_7_0 = (AttackUpAllAnimation.e(-29919)) || !(ProxySocketConnector.field_f > 0);
         return stackIn_7_0;
     }
 
-    final void b(int param0, int param1, int param2) {
+    final void positionMovePanel(int param0, int param1, int param2) {
         this.field_d.field_rb = param2 - 6;
         if (param0 != -3) {
           field_e = (UiComponent) null;
@@ -181,16 +181,16 @@ final class MoveInfoPanel {
         this.field_h.field_kb = this.field_d.field_kb + 63;
     }
 
-    final void c(int param0, int param1, int param2) {
+    final void positionAndRebuildMovePanel(int param0, int param1, int param2) {
         this.field_d.field_rb = param0 - 22;
         this.field_d.field_kb = param1 - 6;
-        this.a(-106);
+        this.rebuildMoveButtons(-106);
         if (param2 != -40) {
-          this.b((byte) 63);
+          this.handleMoveButtonInput((byte) 63);
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawMovePanel(int param0, int param1, int param2) {
         Sprite stackIn_44_0;
         int stackIn_44_1;
         int stackIn_44_2;
@@ -506,7 +506,7 @@ final class MoveInfoPanel {
                   var28 = al.a(117, var8.field_zb);
                   var12 = 620;
                   var13 = SoundCache.field_a.field_rb;
-                  var14_int = 4 + mk.field_p;
+                  var14_int = 4 + CreatureProfileDialog.field_p;
                   var15_int = gd.field_m + 4;
                   if (!var8.field_yb) {
                     stackIn_175_0 = (var25.field_s.isMoveCoolingDown(0, var8.field_zb)) ? 1 : 0;
@@ -524,7 +524,7 @@ final class MoveInfoPanel {
                     var17 = 1;
                     var16 = 0;
                   }
-                  bi.a(var13, var17 != 0, 20, var28, var14_int, var12, var15_int, var16 != 0, var25.field_s.getAttackDamageMultiplier(var28, -5313));
+                  IconButtonMenuScreen.drawMoveTooltip(var13, var17 != 0, 20, var28, var14_int, var12, var15_int, var16 != 0, var25.field_s.getAttackDamageMultiplier(var28, -5313));
                 }
                 var8 = (jj) (this.field_d.children.nextForward(0));
               }
@@ -533,7 +533,7 @@ final class MoveInfoPanel {
                 0 != var25.field_s.statusId) {
                 var30 = pna.field_zb[var25.field_s.statusId].name;
                 var29 = pna.field_zb[var25.field_s.statusId].description;
-                var13 = mk.field_p + 4;
+                var13 = CreatureProfileDialog.field_p + 4;
                 var14_int = gd.field_m + 4;
                 var15_int = CreatureActor.field_h.maxLineWidth(var29, 200) + 10;
                 if (var15_int + var13 > 620) {
@@ -551,7 +551,7 @@ final class MoveInfoPanel {
                 this.field_h.field_T &&
                 var10 != null) {
                 var31 = al.a(-128, var10.moveId);
-                var12 = mk.field_p + 4;
+                var12 = CreatureProfileDialog.field_p + 4;
                 var13 = gd.field_m + 4;
                 var14 = var31.a((byte) 37);
                 var15 = var31.description;
@@ -598,7 +598,7 @@ final class MoveInfoPanel {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void setListEntryColors(int param0, int param1, int param2, int param3) {
         nja.field_a = param2;
         fa.field_f = param1;
         jc.field_t = param0;
@@ -607,7 +607,7 @@ final class MoveInfoPanel {
         }
     }
 
-    final void a(int param0) {
+    final void rebuildMoveButtons(int param0) {
         int var6_int = 0;
         int stackIn_3_0 = 0;
         int var3;
@@ -631,9 +631,9 @@ final class MoveInfoPanel {
         var3 = stackIn_3_0;
         var4 = 0;
         if (var3 == 0) {
-          var4Lifetime1 = this.a(var12.field_s.field_m, -3);
+          var4Lifetime1 = this.countMovementAbilities(var12.field_s.field_m, -3);
         } else {
-          var4Lifetime1 = this.a((byte) -127, var12.field_s.field_m);
+          var4Lifetime1 = this.countAttackAndSpecialMoves((byte) -127, var12.field_s.field_m);
         }
         this.field_g = new jj[var4Lifetime1];
         var5 = -1;
@@ -653,7 +653,7 @@ final class MoveInfoPanel {
                   var9 = 0;
                 }
                 var5++;
-                this.a((byte) 104, var8_int, var4Lifetime1, var9 != 0, var7_int, var5);
+                this.createMoveButton((byte) 104, var8_int, var4Lifetime1, var9 != 0, var7_int, var5);
               }
             }
           }
@@ -679,7 +679,7 @@ final class MoveInfoPanel {
         }
     }
 
-    private final int a(int[] param0, int param1) {
+    private final int countMovementAbilities(int[] param0, int param1) {
         int var5 = 0;
         int var3_int = 0;
         RuntimeException var3 = null;
@@ -724,7 +724,7 @@ final class MoveInfoPanel {
         }
     }
 
-    final void a(boolean param0) {
+    final void updateMovePanelWidgets(boolean param0) {
         int var2 = 0;
         int var3 = BachelorFridge.field_y;
         if (this.field_m.field_P != null) {
@@ -747,7 +747,7 @@ final class MoveInfoPanel {
         }
     }
 
-    final static BattleCreature a(BattleState param0, int param1, PacketBuffer param2) {
+    final static BattleCreature decodeBattleCreature(BattleState param0, int param1, PacketBuffer param2) {
         int var5 = 0;
         BattleCreature stackIn_11_0 = null;
         boolean stackIn_12_1 = false;
@@ -781,7 +781,7 @@ final class MoveInfoPanel {
           var4.statusTurns = param2.readUnsignedByte(16711935);
           var4.friendly = param2.readUnsignedByte(16711935);
           if (param1 != -51) {
-            MoveInfoPanel.a((byte) 43);
+            MoveInfoPanel.usesLimitedContent((byte) 43);
           }
           for (var5 = 0; 5 > var5; var5++) {
             var4.field_K[var5] = param2.readByte(true);
@@ -816,7 +816,7 @@ final class MoveInfoPanel {
         }
     }
 
-    private final void a(byte param0, int param1, int param2, boolean param3, int param4, int param5) {
+    private final void createMoveButton(byte param0, int param1, int param2, boolean param3, int param4, int param5) {
         int stackIn_39_0 = 0;
         int stackIn_44_0 = 0;
         jj stackIn_52_0 = null;
@@ -928,7 +928,7 @@ final class MoveInfoPanel {
         stackIn_55_0.field_yb = stackIn_56_1;
     }
 
-    final static boolean b(int param0) {
+    final static boolean hasActiveGameOverlay(int param0) {
         int var1;
         boolean stackIn_5_0 = false;
         var1 = -100 / ((param0 + 83) / 43);

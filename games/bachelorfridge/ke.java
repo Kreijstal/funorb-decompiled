@@ -216,8 +216,8 @@ final class ke extends pu {
           PlayerRoster.field_d[36] = ai.field_d.getSoundEffectByName("", "bf_timer_run_out_5sec", -28494);
           PlayerRoster.field_d[37] = ai.field_d.getSoundEffectByName("", "bf_curry_sauce_burn", -28494);
           AirstrikeSpecial.field_r[0] = ai.field_d.getSoundEffectByName("", "bf_main_menu_select", -28494);
-          bi.field_i[0] = ai.field_d.getSoundEffectByName("", "bf_final_door_open", -28494);
-          bi.field_i[1] = ai.field_d.getSoundEffectByName("", "bf_final_door_close", -28494);
+          IconButtonMenuScreen.field_i[0] = ai.field_d.getSoundEffectByName("", "bf_final_door_open", -28494);
+          IconButtonMenuScreen.field_i[1] = ai.field_d.getSoundEffectByName("", "bf_final_door_close", -28494);
           lw.field_f[0] = ai.field_d.getSoundEffectByName("", "bf_heavy_food_step_1", -28494);
           lw.field_f[1] = ai.field_d.getSoundEffectByName("", "bf_heavy_food_step_2", -28494);
           lw.field_f[2] = ai.field_d.getSoundEffectByName("", "bf_heavy_food_step_3", -28494);

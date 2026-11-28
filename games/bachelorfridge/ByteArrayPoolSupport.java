@@ -67,7 +67,7 @@ final class ByteArrayPoolSupport {
 
     final static void a(double param0, int param1, MoveDefinition param2, byte param3, int param4, int param5, int param6) {
         try {
-          bi.a(param6, false, 20, param2, param1, param5, param4, false, param0);
+          IconButtonMenuScreen.drawMoveTooltip(param6, false, 20, param2, param1, param5, param4, false, param0);
           if (param3 != 74) {
             ByteArrayPoolSupport.acquireByteArray(71, -102);
           }

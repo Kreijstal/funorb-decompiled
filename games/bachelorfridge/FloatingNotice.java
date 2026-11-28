@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vca extends IntrusiveNode {
+final class FloatingNotice extends IntrusiveNode {
     static UiComponent field_h;
     private int field_k;
     private int field_o;
@@ -23,14 +23,14 @@ final class vca extends IntrusiveNode {
         }
     }
 
-    final boolean c(byte param0) {
+    final boolean blocksLaterNoticeUpdates(byte param0) {
         int var2 = 11 % ((param0 - 76) / 48);
         return this.field_l < this.field_g.field_p + 20 ? true : false;
     }
 
-    final static void c(boolean param0) {
+    final static void resetLobbyRequestThrottle(boolean param0) {
         if (!param0) {
-          vca.c(true);
+          FloatingNotice.resetLobbyRequestThrottle(true);
           DessertArenaTheme.field_g = f.correctedCurrentTimeMillis((byte) 73);
           qla.field_f = 0;
           return;
@@ -39,7 +39,7 @@ final class vca extends IntrusiveNode {
         qla.field_f = 0;
     }
 
-    private final void a(int param0, int param1, int param2, String param3, BitmapFont param4) {
+    private final void renderTextSprite(int param0, int param1, int param2, String param3, BitmapFont param4) {
         int var6_int = 0;
         int var7 = 0;
         int var8 = 0;
@@ -67,11 +67,11 @@ final class vca extends IntrusiveNode {
         }
     }
 
-    vca(BitmapFont param0, String param1, int param2, int param3, int param4, int param5) {
+    FloatingNotice(BitmapFont param0, String param1, int param2, int param3, int param4, int param5) {
         this(param0, param1, param2, 4096, param3, param4, param5);
     }
 
-    final void a(int param0, int param1, boolean param2) {
+    final void drawAt(int param0, int param1, boolean param2) {
         int var7 = 0;
         int var8 = 0;
         int var6 = 0;
@@ -112,7 +112,7 @@ final class vca extends IntrusiveNode {
         }
     }
 
-    final boolean b(boolean param0) {
+    final boolean advanceAndCheckFinished(boolean param0) {
         int fieldTemp$0 = 0;
         if (!param0) {
           fieldTemp$0 = this.field_l + 1;
@@ -125,32 +125,32 @@ final class vca extends IntrusiveNode {
         return this.field_k + (this.field_n + this.field_o) < fieldTemp$1 ? true : false;
     }
 
-    private vca(BitmapFont param0, String param1, int param2, int param3, int param4, int param5, int param6) {
+    private FloatingNotice(BitmapFont param0, String param1, int param2, int param3, int param4, int param5, int param6) {
         try {
           this.field_o = param5;
           this.field_k = param6;
           this.field_l = 0;
           this.field_n = param4;
-          this.a(param2, param3, -4097, param1, param0);
+          this.renderTextSprite(param2, param3, -4097, param1, param0);
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "vca.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 
-    vca(BitmapFont param0, String param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    FloatingNotice(BitmapFont param0, String param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         try {
           this.field_o = param5;
           this.field_j = param7;
           this.field_k = param6;
           this.field_n = param4;
           this.field_l = 0;
-          this.a(param2, param3, -4097, param1, param0);
+          this.renderTextSprite(param2, param3, -4097, param1, param0);
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "vca.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
     }
 
-    vca(Sprite param0, int param1, int param2, int param3) {
+    FloatingNotice(Sprite param0, int param1, int param2, int param3) {
         try {
           this.field_n = param1;
           this.field_g = param0;

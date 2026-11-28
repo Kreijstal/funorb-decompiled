@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class LevitateSpecial extends SpecialOrder {
-    static jla[] field_p;
+    static GameMenuScreen[] field_p;
     static String field_q;
 
     LevitateSpecial(int param0, BattleCreature param1, CreatureRef param2) {
@@ -43,7 +43,7 @@ final class LevitateSpecial extends SpecialOrder {
             var5 = new LevitateEvent(this.moveId, new CreatureRef(var7));
             var5.effects.addLast(new DamageEffect(new CreatureRef(var4), false, 1, 0, 32), true);
             if (param1 != 3) {
-              field_p = (jla[]) null;
+              field_p = (GameMenuScreen[]) null;
             }
             if (var4.field_o.field_b == 1 ||
               var4.field_o.field_b == 0) {
@@ -69,7 +69,7 @@ final class LevitateSpecial extends SpecialOrder {
     }
 
     static {
-        field_p = new jla[16];
+        field_p = new GameMenuScreen[16];
         field_q = "Drawn";
     }
 }

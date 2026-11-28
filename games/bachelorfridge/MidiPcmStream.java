@@ -708,7 +708,7 @@ final class MidiPcmStream extends PcmStream {
             qna.field_k = 32 * param1;
             hh.field_d = param1;
           }
-          if (param2 != bi.field_g) {
+          if (param2 != IconButtonMenuScreen.field_g) {
             if (param2 != hh.field_d) {
               tj.field_f = new int[param2];
               for (var4Lifetime1 = 0; param2 > var4Lifetime1; var4Lifetime1++) {
@@ -718,7 +718,7 @@ final class MidiPcmStream extends PcmStream {
               tj.field_f = jq.field_k;
             }
             it.field_r = param2 - 1;
-            bi.field_g = param2;
+            IconButtonMenuScreen.field_g = param2;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

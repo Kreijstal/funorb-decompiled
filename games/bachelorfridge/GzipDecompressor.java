@@ -87,7 +87,7 @@ final class GzipDecompressor {
         var11 = BachelorFridge.field_y;
         var3 = 1;
         if (!WidgetTheme.field_l &&
-          bi.field_h == null) {
+          IconButtonMenuScreen.field_h == null) {
           var3 = 0;
         }
         if (0 == gk.field_d &&

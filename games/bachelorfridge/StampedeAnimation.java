@@ -14,7 +14,7 @@ final class StampedeAnimation extends EventAnimation {
     private CreatureActor field_B;
 
     private final void d(int param0) {
-        this.screen.a(-124, this.field_x, this.field_B, this.field_z.field_r);
+        this.screen.moveCreatureByTiles(-124, this.field_x, this.field_B, this.field_z.field_r);
         this.field_B.b(false);
         this.field_B.field_k = 0;
         this.field_B.field_o = 0;
@@ -131,7 +131,7 @@ final class StampedeAnimation extends EventAnimation {
           this.d(0);
           return true;
         }
-        this.screen.field_s.a(this.field_B, 97);
+        this.screen.field_s.centerBoardOnCreature(this.field_B, 97);
         var4 = 74 / ((param0 - 71) / 47);
         var3 = this.field_D * this.field_x - this.field_l;
         if (0 > var3) {

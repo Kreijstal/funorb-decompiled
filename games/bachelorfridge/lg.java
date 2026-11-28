@@ -18,8 +18,8 @@ class lg {
         var2 = BachelorFridge.field_y;
         try {
           cw.field_zb = new IntrusiveNodeHashTable(param0);
-          for (var1_int = 0; var1_int < vca.field_f.length; var1_int++) {
-            cw.field_zb.put((long)vca.field_f[var1_int].toLowerCase().hashCode(), (byte) 104, new ji(var1_int));
+          for (var1_int = 0; var1_int < FloatingNotice.field_f.length; var1_int++) {
+            cw.field_zb.put((long)FloatingNotice.field_f[var1_int].toLowerCase().hashCode(), (byte) 104, new ji(var1_int));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

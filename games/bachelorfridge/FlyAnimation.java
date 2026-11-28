@@ -19,7 +19,7 @@ final class FlyAnimation extends EventAnimation {
     private final void e(byte param0) {
         int var2 = 10 % ((-10 - param0) / 39);
         if (null != this.field_y) {
-          PizzaArenaTheme.a(127, this.field_y);
+          PizzaArenaTheme.removeSoundFromMixer(127, this.field_y);
         }
     }
 
@@ -77,7 +77,7 @@ final class FlyAnimation extends EventAnimation {
 
     FlyAnimation(BattleScreen param0, FlyEvent param1) {
         super(param0, param1);
-        aj var6 = null;
+        IntPoint var6 = null;
         int var4 = 0;
         int var5 = 0;
         try {

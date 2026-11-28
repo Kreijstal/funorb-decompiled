@@ -81,7 +81,7 @@ final class InvincibleAnimation extends EventAnimation {
         if (wt.field_n != null) {
           return true;
         }
-        if (!MoveInfoPanel.b(92)) {
+        if (!MoveInfoPanel.hasActiveGameOverlay(92)) {
           return false;
         }
         return true;

@@ -86,7 +86,7 @@ final class CreaturePoseEffect extends EventEffect {
         IntrusiveDeque var17 = null;
         Object var18 = null;
         int var18_int = 0;
-        ema var18_ref = null;
+        LobbyPlayerEntry var18_ref = null;
         int var19 = 0;
         int[] var20 = null;
         int[] var21 = null;
@@ -104,8 +104,8 @@ final class CreaturePoseEffect extends EventEffect {
           if (SnowAnimation.field_w != null) {
             boolean decompiledFrameRemainder1 = true;
             jj.field_wb.field_u = true;
-            ik.field_i.field_p = 0;
-            var5 = ik.field_i;
+            PlayerContextMenu.field_i.field_p = 0;
+            var5 = PlayerContextMenu.field_i;
             var5.field_sb = 0;
             PlaceCreatureEffect.field_j.field_p = 0;
             var6 = PlaceCreatureEffect.field_j;
@@ -124,32 +124,32 @@ final class CreaturePoseEffect extends EventEffect {
             if (decompiledFrameRemainder1) {
               GzipDecompressor.field_a.field_Z = AccountCreationResultPanel.field_lb.toUpperCase();
               var9 = (2 + ho.field_g.field_sb) / 2;
-              ik.field_i.a(40, 31407, -2 + var9, 0, ho.field_g.field_p - 40);
+              PlayerContextMenu.field_i.a(40, 31407, -2 + var9, 0, ho.field_g.field_p - 40);
               if (SnowAnimation.field_w.field_Pb <= SnowAnimation.field_w.field_Rb) {
-                ik.field_i.field_Z = oia.field_i.toUpperCase();
-                ik.field_i.field_u = false;
+                PlayerContextMenu.field_i.field_Z = oia.field_i.toUpperCase();
+                PlayerContextMenu.field_i.field_u = false;
                 if (var19 != 0) {
-                  ik.field_i.field_Z = pe.field_l.toUpperCase();
-                  ik.field_i.field_u = true;
+                  PlayerContextMenu.field_i.field_Z = pe.field_l.toUpperCase();
+                  PlayerContextMenu.field_i.field_u = true;
                 }
               } else {
-                ik.field_i.field_Z = pe.field_l.toUpperCase();
-                ik.field_i.field_u = true;
+                PlayerContextMenu.field_i.field_Z = pe.field_l.toUpperCase();
+                PlayerContextMenu.field_i.field_u = true;
               }
-              ik.field_i.field_eb = vo.field_b.field_eb;
+              PlayerContextMenu.field_i.field_eb = vo.field_b.field_eb;
               if (DialogMessagePane.field_J > 0) {
                 if (DialogMessagePane.field_J != 1) {
-                  var10_ref_String = lga.a(true, new String[]{Integer.toString(DialogMessagePane.field_J)}, mk.field_y);
+                  var10_ref_String = lga.a(true, new String[]{Integer.toString(DialogMessagePane.field_J)}, CreatureProfileDialog.field_y);
                   if (var19 != 0) {
                     var10_ref_String = mu.field_m;
                   }
                 } else {
                   var10_ref_String = mu.field_m;
                 }
-                ik.field_i.field_Z = ik.field_i.field_Z + "<br>" + var10_ref_String;
+                PlayerContextMenu.field_i.field_Z = PlayerContextMenu.field_i.field_Z + "<br>" + var10_ref_String;
                 if ((16 & MoveEventAnimation.field_v) == 0 &&
                   !w.field_e) {
-                  ik.field_i.field_eb = vo.field_b.field_A;
+                  PlayerContextMenu.field_i.field_eb = vo.field_b.field_A;
                 }
               }
               PlaceCreatureEffect.field_j.a(40, 31407, -var9 + ho.field_g.field_sb, var9, ho.field_g.field_p - 40);
@@ -364,11 +364,11 @@ final class CreaturePoseEffect extends EventEffect {
                   var16 = 0;
                 }
                 var17 = SnowEvent.field_q.field_vb.children;
-                var18_ref = (ema) (var17.beginForward((byte) 90));
+                var18_ref = (LobbyPlayerEntry) (var17.beginForward((byte) 90));
                 scanLoop3: while (true) {
                   boolean decompiledFrameRemainder0 = true;
                   if (var18_ref != null) {
-                    stackOut_133_0 = var18_ref.f((byte) 21);
+                    stackOut_133_0 = var18_ref.isDetachedFromSecondaryList((byte) 21);
                     stackIn_148_0 = stackOut_133_0 ? 1 : 0;
                     stackIn_134_0 = stackOut_133_0;
                     if (var19 != 0) {
@@ -406,7 +406,7 @@ final class CreaturePoseEffect extends EventEffect {
                       }
                     }
                     if (decompiledFrameRemainder0) {
-                      var18_ref = (ema) (var17.nextForward(0));
+                      var18_ref = (LobbyPlayerEntry) (var17.nextForward(0));
                       continue;
                     }
                   }
@@ -459,13 +459,13 @@ final class CreaturePoseEffect extends EventEffect {
             if (0 != jj.field_wb.field_R) {
               rja.a(param3, SnowAnimation.field_w.f((byte) -62), 1);
             }
-            if (ik.field_i.field_R != 0) {
+            if (PlayerContextMenu.field_i.field_R != 0) {
               w.field_e = true;
             }
             if (PlaceCreatureEffect.field_j.field_R != 0) {
               TextFieldValidator.field_f = true;
             }
-            if (0 != vca.field_h.field_R) {
+            if (0 != FloatingNotice.field_h.field_R) {
               w.field_e = false;
             }
             wp.a(false, SnowAnimation.field_w, param3, false);

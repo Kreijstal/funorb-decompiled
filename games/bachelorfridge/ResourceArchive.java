@@ -441,7 +441,7 @@ final class ResourceArchive {
           this.getGroupId((String) null, false);
           return true;
         }
-        if (!cia.field_j) {
+        if (!BattleParticle.field_j) {
           return false;
         }
         throw new IllegalArgumentException(param1 + " " + param2);
@@ -738,7 +738,7 @@ final class ResourceArchive {
         if (param0 < 0 ||
           param0 >= this.field_f.field_j.length ||
           this.field_f.field_j[param0] == 0) {
-          if (cia.field_j) {
+          if (BattleParticle.field_j) {
             throw new IllegalArgumentException(Integer.toString(param0));
           }
           return false;

@@ -81,13 +81,13 @@ final class oba extends k {
     }
 
     final static void d(int param0) {
-        int var1 = pfa.c(26858);
+        int var1 = CreatureDetailsPanel.getMessagePanelWidth(26858);
         int var2 = Bzip2State.a((byte) -71);
         if (param0 != -1488922239) {
           return;
         }
         it.field_s.a(var2 + (lda.field_a << 1), 56, -MidiNote.field_v + RaiseSpecial.field_p, HailSpecial.field_s - lda.field_a, var1 + (MidiNote.field_v << 1));
-        pfa.b(param0 ^ -1488922240);
+        CreatureDetailsPanel.drawMessagePanelRows(param0 ^ -1488922240);
     }
 
     final int[] a(int param0, int param1) {

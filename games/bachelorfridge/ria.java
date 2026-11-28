@@ -10,17 +10,17 @@ final class ria extends gca {
     static UiComponent field_k;
 
     final boolean a(boolean param0, boolean param1) {
-        cia var3 = null;
+        BattleParticle var3 = null;
         int var4 = 0;
         int var5 = BachelorFridge.field_y;
-        cia var3Lifetime1;
+        BattleParticle var3Lifetime1;
         int var4Lifetime1;
         if (param0) {
           this.a(true, false);
-          var3 = (cia) (this.field_j.beginForward((byte) 90));
+          var3 = (BattleParticle) (this.field_j.beginForward((byte) 90));
           while (var3 != null) {
-            var3.b(!param0 ? true : false);
-            var3 = (cia) (this.field_j.nextForward(0));
+            var3.update(!param0 ? true : false);
+            var3 = (BattleParticle) (this.field_j.nextForward(0));
           }
           var4 = ResourceArchive.field_b & 127;
           if (var4 > 32) {
@@ -32,10 +32,10 @@ final class ria extends gca {
           this.e((byte) -104);
           return !this.field_j.isEmpty(12917) ? true : false;
         }
-        var3Lifetime1 = (cia) (this.field_j.beginForward((byte) 90));
+        var3Lifetime1 = (BattleParticle) (this.field_j.beginForward((byte) 90));
         while (var3Lifetime1 != null) {
-          var3Lifetime1.b(!param0 ? true : false);
-          var3Lifetime1 = (cia) (this.field_j.nextForward(0));
+          var3Lifetime1.update(!param0 ? true : false);
+          var3Lifetime1 = (BattleParticle) (this.field_j.nextForward(0));
         }
         var4Lifetime1 = ResourceArchive.field_b & 127;
         if (var4Lifetime1 <= 32 &&
@@ -62,14 +62,14 @@ final class ria extends gca {
 
     private final void e(byte param0) {
         int var3 = 0;
-        cia var4 = null;
+        BattleParticle var4 = null;
         int var2 = DiveBomberAnimation.a(256, WidgetContainer.field_z, -2147483648);
         if (param0 < -80) {
           var3 = DiveBomberAnimation.a(1024, WidgetContainer.field_z, -2147483648);
-          var4 = new cia(var2, 0, var3);
-          var4.a(119, 128, -2);
-          var4.a(0, -15, 0, 0);
-          var4.a(-120, 0);
+          var4 = new BattleParticle(var2, 0, var3);
+          var4.setOpacityAndFadeRate(119, 128, -2);
+          var4.setVelocity(0, -15, 0, 0);
+          var4.setVerticalAcceleration(-120, 0);
           this.field_j.addLast(var4, true);
           return;
         }
@@ -82,13 +82,13 @@ final class ria extends gca {
         int var8 = BachelorFridge.field_y;
         param0 -= 80;
         param2 += 12;
-        cia var4 = (cia) (this.field_j.beginForward((byte) 90));
+        BattleParticle var4 = (BattleParticle) (this.field_j.beginForward((byte) 90));
         while (var4 != null) {
           var5 = 256 - (var4.field_o << 1);
           var6 = this.field_l.field_n * var5 >> 8;
           var7 = var5 * this.field_l.field_o >> 8;
           this.field_l.drawScaledAlpha((var4.field_i >> 4) + param2 - (var6 >> 1), (var4.field_h >> 9) + param0 - (-(var4.field_q >> 5) + (var7 >> 1)), var6, var7, var4.field_o);
-          var4 = (cia) (this.field_j.nextForward(0));
+          var4 = (BattleParticle) (this.field_j.nextForward(0));
         }
         if (param1 > 7) {
           return;

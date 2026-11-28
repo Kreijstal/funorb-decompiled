@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eca extends bi {
+final class RankingsMenu extends IconButtonMenuScreen {
     private BitmapFont field_k;
 
-    final int b(int param0, int param1) {
+    final int getButtonRight(int param0, int param1) {
         int var3;
         int var4;
         var4 = BachelorFridge.field_y;
@@ -27,12 +27,12 @@ final class eca extends bi {
         return 600;
     }
 
-    final int a(int param0, boolean param1) {
+    final int getButtonLeft(int param0, boolean param1) {
         int var3;
         int var4;
         var4 = BachelorFridge.field_y;
         if (!param1) {
-          this.p(97);
+          this.drawRankingsAccountPrompt(97);
         }
         var3 = param0;
         if (var3 == 0) {
@@ -50,12 +50,12 @@ final class eca extends bi {
         throw new IllegalArgumentException();
     }
 
-    public eca() {
+    public RankingsMenu() {
         super(5);
         this.field_k = (BitmapFont) ((Object) jha.field_g);
     }
 
-    final void b(boolean param0, int param1, int param2) {
+    final void drawMenuButton(boolean param0, int param1, int param2) {
         Sprite var12 = null;
         String var13 = null;
         int var5 = 0;
@@ -70,15 +70,15 @@ final class eca extends bi {
         int var10Lifetime1;
         if (param2 != 0) {
           this.field_k = (BitmapFont) null;
-          var12 = this.b(param1, (byte) 81);
+          var12 = this.getButtonIcon(param1, (byte) 81);
           Sprite var11 = var12;
-          var5 = this.d(param1, 26891) ? 1 : 0;
-          var13 = this.d(false, BufferedSocket.field_b[this.field_b][param1]);
+          var5 = this.canUseMenuButton(param1, 26891) ? 1 : 0;
+          var13 = this.getMenuButtonLabel(false, BufferedSocket.field_b[this.field_b][param1]);
           String var6 = var13;
           var7 = fn.field_n;
           var8 = var5 != 0 ? param0 ? 10 : 9 : 8;
-          var9 = this.a(param1, true) + this.b(param1, 40) >> 1;
-          var10 = this.a(param1, (byte) -74) + (this.a(param2 - 119, param1) >> 1);
+          var9 = this.getButtonLeft(param1, true) + this.getButtonRight(param1, 40) >> 1;
+          var10 = this.getButtonTop(param1, (byte) -74) + (this.getButtonHeight(param2 - 119, param1) >> 1);
           if (var5 == 0) {
             var12.drawTransparentWithIntensity(var9 - (var12.field_n >> 1), var10 - 22, 128);
             ((BitmapFont) ((Object) var7)).drawCentred(var13, var9, var10 + 6, var8, -1);
@@ -88,13 +88,13 @@ final class eca extends bi {
           ((BitmapFont) ((Object) var7)).drawCentred(var13, var9, var10 + 6, var8, -1);
           return;
         }
-        Sprite var14 = this.b(param1, (byte) 81);
-        var5Lifetime1 = this.d(param1, 26891) ? 1 : 0;
-        String var15 = this.d(false, BufferedSocket.field_b[this.field_b][param1]);
+        Sprite var14 = this.getButtonIcon(param1, (byte) 81);
+        var5Lifetime1 = this.canUseMenuButton(param1, 26891) ? 1 : 0;
+        String var15 = this.getMenuButtonLabel(false, BufferedSocket.field_b[this.field_b][param1]);
         var7Lifetime1 = fn.field_n;
         var8Lifetime1 = var5Lifetime1 != 0 ? param0 ? 10 : 9 : 8;
-        var9Lifetime1 = this.a(param1, true) + this.b(param1, 40) >> 1;
-        var10Lifetime1 = this.a(param1, (byte) -74) + (this.a(param2 - 119, param1) >> 1);
+        var9Lifetime1 = this.getButtonLeft(param1, true) + this.getButtonRight(param1, 40) >> 1;
+        var10Lifetime1 = this.getButtonTop(param1, (byte) -74) + (this.getButtonHeight(param2 - 119, param1) >> 1);
         if (var5Lifetime1 == 0) {
           var14.drawTransparentWithIntensity(var9Lifetime1 - (var14.field_n >> 1), var10Lifetime1 - 22, 128);
           ((BitmapFont) ((Object) var7Lifetime1)).drawCentred(var15, var9Lifetime1, var10Lifetime1 + 6, var8Lifetime1, -1);
@@ -104,11 +104,11 @@ final class eca extends bi {
         ((BitmapFont) ((Object) var7Lifetime1)).drawCentred(var15, var9Lifetime1, var10Lifetime1 + 6, var8Lifetime1, -1);
     }
 
-    private final void a(int param0, int param1, int param2, String param3, byte param4) {
+    private final void drawRankingCell(int param0, int param1, int param2, String param3, byte param4) {
         int var6_int = 0;
         try {
           if (param4 <= 71) {
-            this.q(-87);
+            this.drawRankingsContent(-87);
           }
           var6_int = oja.field_a[param2] + oja.field_a[1 + param2] >> 1;
           this.field_k.drawCentred(param3, var6_int, param0, param1, -1);
@@ -117,7 +117,7 @@ final class eca extends bi {
         }
     }
 
-    private final String e(byte param0) {
+    private final String drawRankingsTable(byte param0) {
         int var2;
         String[] var3;
         int[] var4;
@@ -143,14 +143,14 @@ final class eca extends bi {
         var3 = ri.field_b.field_k[ClearCreatureStatusEffect.field_i];
         var4 = ri.field_b.field_g[ClearCreatureStatusEffect.field_i];
         var5 = this.field_k.field_u + 108;
-        this.a(0, BuffVendorAnimation.field_z, param0 ^ 9);
+        this.drawRankingColumnHeader(0, BuffVendorAnimation.field_z, param0 ^ 9);
         var6 = 0;
-        this.a(1, BananarangSpecial.field_q, 0);
+        this.drawRankingColumnHeader(1, BananarangSpecial.field_q, 0);
         if (param0 == 9) {
-          this.a(2, aj.field_b, 0);
-          this.a(3, ej.field_n, param0 - 9);
-          this.a(4, es.field_h, 0);
-          this.a(5, LevitateSpecial.field_q, 0);
+          this.drawRankingColumnHeader(2, IntPoint.field_b, 0);
+          this.drawRankingColumnHeader(3, ej.field_n, param0 - 9);
+          this.drawRankingColumnHeader(4, es.field_h, 0);
+          this.drawRankingColumnHeader(5, LevitateSpecial.field_q, 0);
           for (var7 = 0; var7 < 10; var7++) {
             if (null != var3[var7] &&
               !var3[var7].equals("")) {
@@ -161,7 +161,7 @@ final class eca extends bi {
                 var6 = 1;
               }
               var2 = 1;
-              this.a(var28, var5, var4[3 + 4 * var7], 22442, var4[var7 * 4], var4[var7 * 4 + 1], var4[2 + var7 * 4], var8, var7);
+              this.drawRankingRow(var28, var5, var4[3 + 4 * var7], 22442, var4[var7 * 4], var4[var7 * 4 + 1], var4[2 + var7 * 4], var8, var7);
             }
             var5 += 23;
           }
@@ -177,7 +177,7 @@ final class eca extends bi {
               return stackIn_52_0;
             }
             var7Lifetime4 = 3518976;
-            this.a(cha.field_l, var5, ri.field_b.field_l, 22442, ri.field_b.field_j, ri.field_b.field_f, ri.field_b.field_h, var7Lifetime4, -1);
+            this.drawRankingRow(cha.field_l, var5, ri.field_b.field_l, 22442, ri.field_b.field_j, ri.field_b.field_f, ri.field_b.field_h, var7Lifetime4, -1);
             var2 = 1;
           }
           if (var2 == 0) {
@@ -188,10 +188,10 @@ final class eca extends bi {
           return stackIn_57_0;
         }
         this.field_k = (BitmapFont) null;
-        this.a(2, aj.field_b, 0);
-        this.a(3, ej.field_n, param0 - 9);
-        this.a(4, es.field_h, 0);
-        this.a(5, LevitateSpecial.field_q, 0);
+        this.drawRankingColumnHeader(2, IntPoint.field_b, 0);
+        this.drawRankingColumnHeader(3, ej.field_n, param0 - 9);
+        this.drawRankingColumnHeader(4, es.field_h, 0);
+        this.drawRankingColumnHeader(5, LevitateSpecial.field_q, 0);
         for (var7Lifetime1 = 0; var7Lifetime1 < 10; var7Lifetime1++) {
           if (null != var3[var7Lifetime1] &&
             !var3[var7Lifetime1].equals("")) {
@@ -202,7 +202,7 @@ final class eca extends bi {
               var6 = 1;
             }
             var2 = 1;
-            this.a(var11, var5, var4[3 + 4 * var7Lifetime1], 22442, var4[var7Lifetime1 * 4], var4[var7Lifetime1 * 4 + 1], var4[2 + var7Lifetime1 * 4], var8Lifetime1, var7Lifetime1);
+            this.drawRankingRow(var11, var5, var4[3 + 4 * var7Lifetime1], 22442, var4[var7Lifetime1 * 4], var4[var7Lifetime1 * 4 + 1], var4[2 + var7Lifetime1 * 4], var8Lifetime1, var7Lifetime1);
           }
           var5 += 23;
         }
@@ -216,7 +216,7 @@ final class eca extends bi {
         }
         if (ri.field_b.field_f != 0) {
           var7Lifetime2 = 3518976;
-          this.a(cha.field_l, var5, ri.field_b.field_l, 22442, ri.field_b.field_j, ri.field_b.field_f, ri.field_b.field_h, var7Lifetime2, -1);
+          this.drawRankingRow(cha.field_l, var5, ri.field_b.field_l, 22442, ri.field_b.field_j, ri.field_b.field_f, ri.field_b.field_h, var7Lifetime2, -1);
           var2 = 1;
           if (var2 == 0) {
             stackIn_23_0 = gea.field_g;
@@ -228,7 +228,7 @@ final class eca extends bi {
         if (ri.field_b.field_h != 0 ||
           ri.field_b.field_l != 0) {
           var7Lifetime3 = 3518976;
-          this.a(cha.field_l, var5, ri.field_b.field_l, 22442, ri.field_b.field_j, ri.field_b.field_f, ri.field_b.field_h, var7Lifetime3, -1);
+          this.drawRankingRow(cha.field_l, var5, ri.field_b.field_l, 22442, ri.field_b.field_j, ri.field_b.field_f, ri.field_b.field_h, var7Lifetime3, -1);
           var2 = 1;
         }
         if (var2 == 0) {
@@ -239,7 +239,7 @@ final class eca extends bi {
         return stackIn_32_0;
     }
 
-    private final void q(int param0) {
+    private final void drawRankingsContent(int param0) {
         String var5 = null;
         String var6 = null;
         String var7 = null;
@@ -264,7 +264,7 @@ final class eca extends bi {
             return;
           }
           if (null != ri.field_b.field_k) {
-            var6 = this.e((byte) 9);
+            var6 = this.drawRankingsTable((byte) 9);
             var3Lifetime4 = 95 + this.field_k.field_u + 253;
             this.field_k.drawCentred(var6, 320, var3Lifetime4, 3518976, -1);
             return;
@@ -281,7 +281,7 @@ final class eca extends bi {
           return;
         }
         if (null != ri.field_b.field_k) {
-          var9 = this.e((byte) 9);
+          var9 = this.drawRankingsTable((byte) 9);
           var3Lifetime2 = 95 + this.field_k.field_u + 253;
           this.field_k.drawCentred(var9, 320, var3Lifetime2, 3518976, -1);
           return;
@@ -291,31 +291,31 @@ final class eca extends bi {
         this.field_k.drawCentred(var10, 320, var3Lifetime3, 3518976, -1);
     }
 
-    final void l(int param0) {
-        this.i(-12988);
+    final void drawMenu(int param0) {
+        this.drawMenuBackground(-12988);
         InsanoSauceEvent.a(wa.field_l, 40, 16760896, true, 320, false);
         SoftwareRasterizer.fillRoundedRectangleAlpha(40, 60, 560, 335, 20, 0, 80);
         if (param0 != 9) {
           this.field_k = (BitmapFont) null;
           if (AttackUpAllAnimation.e(param0 - 29928)) {
-            this.p(-118);
-            this.c(true);
+            this.drawRankingsAccountPrompt(-118);
+            this.drawEnabledMenuButtons(true);
             return;
           }
-          this.q(1);
-          this.c(true);
+          this.drawRankingsContent(1);
+          this.drawEnabledMenuButtons(true);
           return;
         }
         if (AttackUpAllAnimation.e(param0 - 29928)) {
-          this.p(-118);
-          this.c(true);
+          this.drawRankingsAccountPrompt(-118);
+          this.drawEnabledMenuButtons(true);
           return;
         }
-        this.q(1);
-        this.c(true);
+        this.drawRankingsContent(1);
+        this.drawEnabledMenuButtons(true);
     }
 
-    final Sprite b(int param0, byte param1) {
+    final Sprite getButtonIcon(int param0, byte param1) {
         int var3;
         if (param1 < 62) {
           return (Sprite) null;
@@ -330,7 +330,7 @@ final class eca extends bi {
         return FoodShopPanel.field_g;
     }
 
-    private final void a(String param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    private final void drawRankingRow(String param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         String stackIn_11_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
@@ -359,11 +359,11 @@ final class eca extends bi {
             stackIn_11_0 = Integer.toString(var10_int);
           }
           var11 = stackIn_11_0;
-          this.a(param1, param7, 1, Integer.toString(param4), (byte) 119);
-          this.a(param1, param7, 2, var11, (byte) 109);
-          this.a(param1, param7, 3, param5 + "%", (byte) 81);
-          this.a(param1, param7, 4, param2 + "%", (byte) 73);
-          this.a(param1, param7, 5, param6 + "%", (byte) 121);
+          this.drawRankingCell(param1, param7, 1, Integer.toString(param4), (byte) 119);
+          this.drawRankingCell(param1, param7, 2, var11, (byte) 109);
+          this.drawRankingCell(param1, param7, 3, param5 + "%", (byte) 81);
+          this.drawRankingCell(param1, param7, 4, param2 + "%", (byte) 73);
+          this.drawRankingCell(param1, param7, 5, param6 + "%", (byte) 121);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -379,7 +379,7 @@ final class eca extends bi {
         }
     }
 
-    private final void a(int param0, String param1, int param2) {
+    private final void drawRankingColumnHeader(int param0, String param1, int param2) {
         int var4_int = 0;
         PalettedBitmapFont var5 = null;
         try {
@@ -394,19 +394,19 @@ final class eca extends bi {
         }
     }
 
-    final int a(int param0, int param1) {
+    final int getButtonHeight(int param0, int param1) {
         int var3 = 114 % ((param0 + 64) / 38);
         return 40;
     }
 
-    final int a(int param0, byte param1) {
+    final int getButtonTop(int param0, byte param1) {
         if (param1 >= -38) {
           return -97;
         }
         return 418;
     }
 
-    final boolean c(int param0, int param1) {
+    final boolean isMenuButtonEnabled(int param0, int param1) {
         if (param1 != 19950) {
           return false;
         }
@@ -416,10 +416,10 @@ final class eca extends bi {
         return param0 != 2 ? true : false;
     }
 
-    private final void p(int param0) {
+    private final void drawRankingsAccountPrompt(int param0) {
         this.field_k.drawCentred(BirthDateChatEnableForm.field_E, 320, this.field_k.field_u + 353 + 11, 3518976, -1);
         if (param0 >= -113) {
-          this.a((String) null, -62, 37, -6, 83, 78, 31, -18, -51);
+          this.drawRankingRow((String) null, -62, 37, -6, 83, 78, 31, -18, -51);
         }
     }
 

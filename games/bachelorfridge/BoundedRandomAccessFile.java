@@ -98,7 +98,7 @@ final class BoundedRandomAccessFile {
         Sprite[] var3 = new Sprite[9];
         Sprite[] var2 = var3;
         if (param1 <= -13) {
-          var3[4] = ik.b(64, param0, 2);
+          var3[4] = PlayerContextMenu.createSolidSquareSprite(64, param0, 2);
           return var2;
         }
         return (Sprite[]) null;

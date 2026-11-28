@@ -44,11 +44,11 @@ final class ama extends k {
         }
         if (this.field_h.field_b) {
           var4 = hh.field_d;
-          var5 = bi.field_g;
+          var5 = IconButtonMenuScreen.field_g;
           var29 = new int[var5][var4];
           var30 = this.field_h.b(-108);
           this.a((byte) 106, var29);
-          for (var8 = 0; var8 < bi.field_g; var8++) {
+          for (var8 = 0; var8 < IconButtonMenuScreen.field_g; var8++) {
             var32 = var29[var8];
             var31 = var30[var8];
             var11 = var31[0];
@@ -149,7 +149,7 @@ final class ama extends k {
         var9 = BachelorFridge.field_y;
         try {
           var3_int = hh.field_d;
-          var4 = bi.field_g;
+          var4 = IconButtonMenuScreen.field_g;
           SplitAnimation.a(param1, -5);
           SetTileTerrainEffect.a(it.field_r, 0, wp.field_r, -14702, 0);
           if (this.field_n != null) {

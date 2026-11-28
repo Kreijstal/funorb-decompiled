@@ -25,7 +25,7 @@ class tga extends BoardChange {
         }
         try {
           this.applyToBattle(false, var3.field_h);
-          var3.field_s.d(73);
+          var3.field_s.rebuildTerrainCornerMasks(73);
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "tga.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

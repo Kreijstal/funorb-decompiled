@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lh extends cia {
+final class lh extends BattleParticle {
     static ResourceArchive field_s;
     double field_r;
     static String field_t;

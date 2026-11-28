@@ -391,7 +391,7 @@ class CreatureProfile extends IntrusiveNode {
         }
     }
 
-    final lna createCreatureModel(byte param0) {
+    final CreatureSpriteRenderer createCreatureModel(byte param0) {
         int var6 = BachelorFridge.field_y;
         int[] var9 = new int[5];
         int[] var8 = var9;
@@ -409,7 +409,7 @@ class CreatureProfile extends IntrusiveNode {
           var5++;
           var4 = (ho) (this.field_h.nextForward(0));
         }
-        return new lna(var7[var3[0]], var7[var3[1]], var7[var3[2]], var7[var3[3]], var7[var3[4]], var7[var3[5]], var7[var3[6]], var7[var3[7]], var7[var3[8]], var7[var3[9]], var7[var3[10]]);
+        return new CreatureSpriteRenderer(var7[var3[0]], var7[var3[1]], var7[var3[2]], var7[var3[3]], var7[var3[4]], var7[var3[5]], var7[var3[6]], var7[var3[7]], var7[var3[8]], var7[var3[9]], var7[var3[10]]);
     }
 
     final boolean tryUnlockAbilityWithFood(byte param0, pd param1, int param2) {

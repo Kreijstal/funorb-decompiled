@@ -33,7 +33,7 @@ final class pr {
           throw new RuntimeException("Can only retrieve a full image cache");
         }
         for (var2 = 0; var2 < this.field_b; var2++) {
-          this.field_k[var2] = jla.field_a;
+          this.field_k[var2] = GameMenuScreen.field_a;
         }
         if (param0) {
           this.field_k = (rca[]) null;
@@ -92,7 +92,7 @@ final class pr {
         if (this.field_l == this.field_b) {
           stackIn_18_1 = (this.field_k[param0] == null);
           this.field_m = stackIn_18_1;
-          this.field_k[param0] = jla.field_a;
+          this.field_k[param0] = GameMenuScreen.field_a;
           return this.field_a[param0];
         }
         if (this.field_b == 1) {

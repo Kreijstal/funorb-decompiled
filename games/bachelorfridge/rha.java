@@ -82,7 +82,7 @@ final class rha {
         bu.a(0, BuffVendorSpecial.field_r);
         TriangleRasterizer.useRasterClip();
         SoftwareRasterizer.clear();
-        tc.b(-8144);
+        WidgetRenderStyle.drawDepthSortedModels(-8144);
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_i, SoftwareRasterizer.field_c, 0, -var5 + 256);
           db.b(110);

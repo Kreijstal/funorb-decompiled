@@ -101,7 +101,7 @@ final class dna extends UiComponent {
 
     final static void c(int param0, boolean param1) {
         int var2 = (FullscreenFocusCanvas.field_b - 640) / 2;
-        int var3 = saa.field_b * saa.field_b;
+        int var3 = FridgeInterface.field_b * FridgeInterface.field_b;
         int var4 = var3 - param0 * param0;
         DisableMoveSlotEffect.field_i.a(SoftwareRasterizer.field_c - 124 - 90, 31407, 199, -(199 * var4 / var3) + var2, 90);
         if (param1) {

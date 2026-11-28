@@ -94,7 +94,7 @@ final class Bzip2Decoder {
         var3 = param0.field_l;
         var4 = param0.field_g;
         var5 = param0.field_C;
-        var15 = fs.field_e;
+        var15 = BattleSessionController.field_e;
         var14 = var15;
         var6 = var14;
         var7 = param0.field_w;
@@ -196,7 +196,7 @@ final class Bzip2Decoder {
         param0.field_l = var3;
         param0.field_g = var4;
         param0.field_C = var5;
-        fs.field_e = var6;
+        BattleSessionController.field_e = var6;
         param0.field_w = var7;
         param0.field_p = var8;
         param0.field_E = var9;
@@ -268,8 +268,8 @@ final class Bzip2Decoder {
         var24 = null;
         var25 = null;
         param0.field_v = 1;
-        if (fs.field_e == null) {
-          fs.field_e = new int[param0.field_v * 100000];
+        if (BattleSessionController.field_e == null) {
+          BattleSessionController.field_e = new int[param0.field_v * 100000];
         }
         var26 = 1;
         while (true) {
@@ -440,14 +440,14 @@ final class Bzip2Decoder {
                 param0.field_s[var4] = param0.field_s[var4] + param0.field_s[var4 - 1];
               }
               for (var4 = 0; var4 < var14; var4++) {
-                var1 = (byte)(fs.field_e[var4] & 255);
+                var1 = (byte)(BattleSessionController.field_e[var4] & 255);
                 dupTemp$1 = param0.field_s[var1 & 255];
-                fs.field_e[dupTemp$1] = fs.field_e[dupTemp$1] | var4 << 8;
+                BattleSessionController.field_e[dupTemp$1] = BattleSessionController.field_e[dupTemp$1] | var4 << 8;
                 param0.field_s[var1 & 255] = param0.field_s[var1 & 255] + 1;
               }
-              param0.field_w = fs.field_e[param0.field_r] >> 8;
+              param0.field_w = BattleSessionController.field_e[param0.field_r] >> 8;
               param0.field_g = 0;
-              param0.field_w = fs.field_e[param0.field_w];
+              param0.field_w = BattleSessionController.field_e[param0.field_w];
               param0.field_C = (byte)(param0.field_w & 255);
               param0.field_w = param0.field_w >> 8;
               param0.field_g = param0.field_g + 1;
@@ -511,7 +511,7 @@ final class Bzip2Decoder {
               }
               dupTemp$0 = param0.field_D[var1 & 255] & 255;
               param0.field_t[dupTemp$0] = param0.field_t[dupTemp$0] + 1;
-              fs.field_e[var14] = param0.field_D[var1 & 255] & 255;
+              BattleSessionController.field_e[var14] = param0.field_D[var1 & 255] & 255;
               var14++;
               if (var12 == 0) {
                 var11++;
@@ -568,7 +568,7 @@ final class Bzip2Decoder {
             var1 = param0.field_D[param0.field_I[param0.field_a[0]] & 255];
             param0.field_t[var1 & 255] = param0.field_t[var1 & 255] + var15;
             while (var15 > 0) {
-              fs.field_e[var14] = var1 & 255;
+              BattleSessionController.field_e[var14] = var1 & 255;
               var14++;
               var15--;
             }

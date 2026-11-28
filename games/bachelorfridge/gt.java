@@ -116,8 +116,8 @@ final class gt extends k {
           var13 = 0;
           var14 = this.field_n * hh.field_d >> 12;
           var15 = hh.field_d * this.field_p >> 12;
-          var16 = this.field_m * bi.field_g >> 12;
-          var17 = this.field_k * bi.field_g >> 12;
+          var16 = this.field_m * IconButtonMenuScreen.field_g >> 12;
+          var17 = this.field_k * IconButtonMenuScreen.field_g >> 12;
           if (var17 <= 1) {
             return var47[param0];
           }
@@ -204,10 +204,10 @@ final class gt extends k {
               }
               var22 = 0;
             }
-            if (var24 + var22 <= bi.field_g) {
+            if (var24 + var22 <= IconButtonMenuScreen.field_g) {
               var10 = 0;
             } else {
-              var24 = bi.field_g - var22;
+              var24 = IconButtonMenuScreen.field_g - var22;
             }
             if (hh.field_d != var25) {
               incrementValue$1 = var13;

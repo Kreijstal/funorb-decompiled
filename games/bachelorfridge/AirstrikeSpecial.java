@@ -104,10 +104,10 @@ final class AirstrikeSpecial extends SpecialOrder {
         int var9 = 0;
         int var10 = 0;
         int var11_int = 0;
-        aj[] var11 = null;
+        IntPoint[] var11 = null;
         int var12 = 0;
         int var13 = 0;
-        aj var14_ref_aj = null;
+        IntPoint var14_ref_aj = null;
         int var14 = 0;
         BoardTile var15 = null;
         int var15_int = 0;
@@ -148,7 +148,7 @@ final class AirstrikeSpecial extends SpecialOrder {
             }
             var11_int++;
           }
-          var11 = new aj[var10];
+          var11 = new IntPoint[var10];
           var10Lifetime1 = 0;
           for (var12Lifetime1 = 0; var12Lifetime1 < var6; var12Lifetime1++) {
             for (var13 = 0; var13 < var7; var13++) {
@@ -158,7 +158,7 @@ final class AirstrikeSpecial extends SpecialOrder {
                 if (param0.isTileTerrainTraversable(var14, var15_int, (byte) -127)) {
                   incrementValue$1 = var10Lifetime1;
                   var10Lifetime1++;
-                  var11[incrementValue$1] = new aj(var14, var15_int);
+                  var11[incrementValue$1] = new IntPoint(var14, var15_int);
                 }
               }
             }

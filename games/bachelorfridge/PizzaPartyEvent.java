@@ -5,7 +5,7 @@ final class PizzaPartyEvent extends SpecialEvent {
     int field_r;
     int field_q;
     int field_t;
-    aj[] field_s;
+    IntPoint[] field_s;
     int field_u;
 
     final int[][] d(int param0) {
@@ -48,7 +48,7 @@ final class PizzaPartyEvent extends SpecialEvent {
         super(param0, param1);
         try {
           this.field_u = 0;
-          this.field_s = new aj[6];
+          this.field_s = new IntPoint[6];
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "naa.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -123,7 +123,7 @@ final class PizzaPartyEvent extends SpecialEvent {
     final void a(BattleState param0, int param1) {
         int var3_int = 0;
         int var4 = 0;
-        aj var5 = null;
+        IntPoint var5 = null;
         BoardTile var6 = null;
         int var7 = 0;
         BoardTile stackIn_8_0 = null;
@@ -192,9 +192,9 @@ final class PizzaPartyEvent extends SpecialEvent {
           this.field_t = param0.readUnsignedByte(16711935);
           this.field_u = param0.readUnsignedByte(16711935);
           this.field_r = param0.readUnsignedByte(16711935);
-          this.field_s = new aj[this.field_u];
+          this.field_s = new IntPoint[this.field_u];
           for (var3 = 0; this.field_u > var3; var3++) {
-            this.field_s[var3] = new aj(param0.readUnsignedByte(16711935), param0.readUnsignedByte(16711935));
+            this.field_s[var3] = new IntPoint(param0.readUnsignedByte(16711935), param0.readUnsignedByte(16711935));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

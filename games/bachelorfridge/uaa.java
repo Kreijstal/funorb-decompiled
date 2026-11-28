@@ -140,7 +140,7 @@ final class uaa extends TileEffect {
           }
           var2_ref = (bma) (this.field_h.beginForward((byte) 90));
           while (var2_ref != null) {
-            var2_ref.b(true);
+            var2_ref.update(true);
             if (!(var2_ref.field_h >= 0)) {
               var2_ref.unlink(false);
             }
@@ -153,7 +153,7 @@ final class uaa extends TileEffect {
         }
         var2_refLifetime1 = (bma) (this.field_h.beginForward((byte) 90));
         while (var2_refLifetime1 != null) {
-          var2_refLifetime1.b(true);
+          var2_refLifetime1.update(true);
           if (!(var2_refLifetime1.field_h >= 0)) {
             var2_refLifetime1.unlink(false);
           }
@@ -182,7 +182,7 @@ final class uaa extends TileEffect {
         dt.field_b = new UiComponent("fish", vu.field_p, 168, 90, 73, 34, "Fish");
         ClamsEvent.field_u = new UiComponent("dairy", vu.field_p, 245, 90, 73, 34, "Dairy");
         sea.field_k = new UiComponent("fruitnveg", vu.field_p, 322, 90, 73, 34, "Fruit & Veg");
-        mk.field_h = new UiComponent("drinks", vu.field_p, 399, 90, 73, 34, "Drinks");
+        CreatureProfileDialog.field_h = new UiComponent("drinks", vu.field_p, 399, 90, 73, 34, "Drinks");
         StampedeSpecial.field_q = new UiComponent("readymeal", vu.field_p, 476, 90, 73, 34, "Ready Meal");
         rfa.field_b = new UiComponent("misc", vu.field_p, 553, 90, 73, 34, "Misc.");
         DiskCacheRequest.field_s[3] = ClamsEvent.field_u;
@@ -192,7 +192,7 @@ final class uaa extends TileEffect {
         DiskCacheRequest.field_s[7] = rfa.field_b;
         DiskCacheRequest.field_s[2] = dt.field_b;
         DiskCacheRequest.field_s[1] = qba.field_l;
-        DiskCacheRequest.field_s[5] = mk.field_h;
+        DiskCacheRequest.field_s[5] = CreatureProfileDialog.field_h;
     }
 
     static {

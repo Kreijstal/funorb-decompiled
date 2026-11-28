@@ -8,7 +8,7 @@ final class FloodAnimation extends EventAnimation {
     private FloodEvent field_x;
     private int field_A;
     private int field_w;
-    private aj[] field_v;
+    private IntPoint[] field_v;
     static String field_z;
 
     final boolean isFinished(byte param0) {
@@ -23,13 +23,13 @@ final class FloodAnimation extends EventAnimation {
         }
         int fieldTemp$1 = this.field_A;
         this.field_A = this.field_A + 1;
-        aj var5 = this.field_v[fieldTemp$1];
-        aj var6 = var5;
+        IntPoint var5 = this.field_v[fieldTemp$1];
+        IntPoint var6 = var5;
         pi var3 = new pi(this.screen, var6.field_c, var6.field_a);
         ((TileEffect) ((Object) var3)).a(0);
         this.screen.field_h.tiles[var5.field_c][var5.field_a].field_i = false;
         int var4 = 75 % ((71 - param0) / 47);
-        this.screen.field_s.d(82);
+        this.screen.field_s.rebuildTerrainCornerMasks(82);
         this.field_l = 200 / (this.screen.field_h.width + this.screen.field_h.height);
         if (this.field_l < 1) {
           this.field_l = 1;
@@ -67,7 +67,7 @@ final class FloodAnimation extends EventAnimation {
         RuntimeException var3 = null;
         int var4 = 0;
         int var5 = 0;
-        aj var6 = null;
+        IntPoint var6 = null;
         BattleState var8 = null;
         BattleState var9 = null;
         int var4Lifetime1;
@@ -87,13 +87,13 @@ final class FloodAnimation extends EventAnimation {
             }
           }
           this.field_A = 0;
-          this.field_v = new aj[this.field_w];
+          this.field_v = new IntPoint[this.field_w];
           for (var4Lifetime1 = 0; var4Lifetime1 < var9.width; var4Lifetime1++) {
             for (var5Lifetime1 = 0; var5Lifetime1 < var9.height; var5Lifetime1++) {
               if (var8.tiles[var4Lifetime1][var5Lifetime1].field_i) {
                 fieldTemp$0 = this.field_A;
                 this.field_A = this.field_A + 1;
-                this.field_v[fieldTemp$0] = new aj(var4Lifetime1, var5Lifetime1);
+                this.field_v[fieldTemp$0] = new IntPoint(var4Lifetime1, var5Lifetime1);
               }
             }
           }

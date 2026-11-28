@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ema extends UiComponent {
+final class LobbyPlayerEntry extends UiComponent {
     int field_xb;
     String field_Hb;
     int field_Mb;
@@ -23,7 +23,7 @@ final class ema extends UiComponent {
     long field_Cb;
     static String field_Ab;
 
-    final boolean a(int param0, ema param1) {
+    final boolean ranksAheadOf(int param0, LobbyPlayerEntry param1) {
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
         int stackIn_6_1 = 0;
@@ -70,7 +70,7 @@ final class ema extends UiComponent {
         }
     }
 
-    final boolean f(byte param0) {
+    final boolean isDetachedFromSecondaryList(byte param0) {
         if (param0 == 21) {
           return !this.isSecondaryLinked(0) ? true : false;
         }
@@ -80,7 +80,7 @@ final class ema extends UiComponent {
 
     public static void releaseStatics(int param0) {
         if (param0 != 0) {
-          ema.releaseStatics(56);
+          LobbyPlayerEntry.releaseStatics(56);
           field_Ab = null;
           field_Lb = null;
           return;
@@ -89,7 +89,7 @@ final class ema extends UiComponent {
         field_Lb = null;
     }
 
-    ema(String param0, String param1, long param2) {
+    LobbyPlayerEntry(String param0, String param1, long param2) {
         super(0L, (UiComponent) null);
         CharSequence var6 = null;
         try {
@@ -103,7 +103,7 @@ final class ema extends UiComponent {
         }
     }
 
-    final void a(String param0, int param1, String param2) {
+    final void setNames(String param0, int param1, String param2) {
         CharSequence var5 = null;
         try {
           this.field_Nb = param2;

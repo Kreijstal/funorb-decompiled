@@ -173,7 +173,7 @@ final class pna extends UiComponent {
           bma.field_u = param1;
           ScavengerSpecial.field_s = param10;
           md.field_p = param11;
-          cia.field_f = param4;
+          BattleParticle.field_f = param4;
           if (!param9) {
             return;
           }
@@ -278,13 +278,13 @@ final class pna extends UiComponent {
           CreaturePoseEffect.field_j = new UiComponent(0L, rda.field_a, IterableDualLinkDeque.field_c.toUpperCase());
           pka.field_b = new UiComponent[param3 + 4];
           gd.field_n = new gna[4 + param3][];
-          pka.field_b[0] = new UiComponent(0L, ina.field_n, BitPacketBuffer.field_k);
+          pka.field_b[0] = new UiComponent(0L, AchievementsMenu.field_n, BitPacketBuffer.field_k);
           gd.field_n[0] = new gna[6];
           for (var17_int = 0; var17_int < 5; var17_int++) {
             gd.field_n[0][var17_int + 1] = new gna(0L, HailEvent.field_r, (UiComponent) null, dla.field_k, ut.field_r[var17_int], cc.field_d[var17_int]);
           }
           if (qha.field_c.length >= 2) {
-            pka.field_b[1] = new UiComponent(0L, ina.field_n, gb.field_j);
+            pka.field_b[1] = new UiComponent(0L, AchievementsMenu.field_n, gb.field_j);
             array$0 = new gna[qha.field_c.length + 1];
             gd.field_n[1] = array$0;
             gd.field_n[1][0] = new gna(0L, HailEvent.field_r, (UiComponent) null, dla.field_k, (Sprite) null, WhirlpoolDigest.field_j);
@@ -292,19 +292,19 @@ final class pna extends UiComponent {
               gd.field_n[1][1 + var17_intLifetime1] = new gna(0L, HailEvent.field_r, (UiComponent) null, dla.field_k, (Sprite) null, Integer.toString(qha.field_c[var17_intLifetime1]));
             }
           }
-          pka.field_b[2] = new UiComponent(0L, ina.field_n, SauceOfFlameSpecial.field_q);
+          pka.field_b[2] = new UiComponent(0L, AchievementsMenu.field_n, SauceOfFlameSpecial.field_q);
           gd.field_n[2] = new gna[]{new gna(0L, HailEvent.field_r, (UiComponent) null, dla.field_k, (Sprite) null, WhirlpoolDigest.field_j), new gna(0L, HailEvent.field_r, (UiComponent) null, dla.field_k, EffectBatch.field_k[0], fl.field_l), new gna(0L, HailEvent.field_r, (UiComponent) null, dla.field_k, EffectBatch.field_k[1], vj.field_l)};
           if (bma.field_u > 1) {
-            pka.field_b[3] = new UiComponent(0L, ina.field_n, MassPoisonAnimation.field_w);
+            pka.field_b[3] = new UiComponent(0L, AchievementsMenu.field_n, MassPoisonAnimation.field_w);
             array$1 = new gna[1 + bma.field_u];
             gd.field_n[3] = array$1;
             gd.field_n[3][0] = new gna(0L, HailEvent.field_r, (UiComponent) null, dla.field_k, (Sprite) null, WhirlpoolDigest.field_j);
             for (var17_intLifetime2 = 0; var17_intLifetime2 < bma.field_u; var17_intLifetime2++) {
-              gd.field_n[3][var17_intLifetime2 + 1] = new gna(0L, HailEvent.field_r, (UiComponent) null, dla.field_k, (Sprite) null, cia.field_f[var17_intLifetime2]);
+              gd.field_n[3][var17_intLifetime2 + 1] = new gna(0L, HailEvent.field_r, (UiComponent) null, dla.field_k, (Sprite) null, BattleParticle.field_f[var17_intLifetime2]);
             }
           }
           for (var17_intLifetime3 = 0; var17_intLifetime3 < param3; var17_intLifetime3++) {
-            pka.field_b[4 + var17_intLifetime3] = new UiComponent(0L, ina.field_n, kka.field_k[var17_intLifetime3]);
+            pka.field_b[4 + var17_intLifetime3] = new UiComponent(0L, AchievementsMenu.field_n, kka.field_k[var17_intLifetime3]);
             array$2 = new gna[1 + dda.bitwiseAnd(255, (int) dw.field_g[var17_intLifetime3])];
             gd.field_n[var17_intLifetime3 + 4] = array$2;
             gd.field_n[4 + var17_intLifetime3][0] = new gna(0L, HailEvent.field_r, (UiComponent) null, dla.field_k, (Sprite) null, WhirlpoolDigest.field_j);
@@ -343,7 +343,7 @@ final class pna extends UiComponent {
               }
             }
           }
-          ik.field_i = new UiComponent(0L, vo.field_b);
+          PlayerContextMenu.field_i = new UiComponent(0L, vo.field_b);
           PlaceCreatureEffect.field_j = new UiComponent(0L, vo.field_b);
           cw.field_yb = new UiComponent(0L, rea.field_g);
           cw.field_yb.a(qs.field_m, 16);
@@ -366,11 +366,11 @@ final class pna extends UiComponent {
               }
             }
           }
-          ho.field_g.a(-1, ik.field_i);
+          ho.field_g.a(-1, PlayerContextMenu.field_i);
           ho.field_g.a(-1, PlaceCreatureEffect.field_j);
           ho.field_g.a(-1, cw.field_yb);
-          saa.field_f = new UiComponent(0L, mda.field_c, pe.field_l.toUpperCase());
-          vca.field_h = new UiComponent(0L, sn.field_l, HomingMissileEvent.field_t.toUpperCase());
+          FridgeInterface.field_f = new UiComponent(0L, mda.field_c, pe.field_l.toUpperCase());
+          FloatingNotice.field_h = new UiComponent(0L, sn.field_l, HomingMissileEvent.field_t.toUpperCase());
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

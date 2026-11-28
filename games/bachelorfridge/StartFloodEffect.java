@@ -339,9 +339,9 @@ final class StartFloodEffect extends EventEffect {
             var4Lifetime3++;
           }
           if (2 == BoardChangeAnimation.field_j) {
-            dp.field_o.a(param2, 46, -1, -1);
+            dp.field_o.initializeMenuSelection(param2, 46, -1, -1);
           } else {
-            dp.field_o.a(param2, 90, SetFriendlyEffect.a(mk.field_p, gd.field_m, param1 ^ -128), 0);
+            dp.field_o.initializeMenuSelection(param2, 90, SetFriendlyEffect.a(CreatureProfileDialog.field_p, gd.field_m, param1 ^ -128), 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

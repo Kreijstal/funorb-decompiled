@@ -33,7 +33,7 @@ final class StatusEffectInfo {
             return;
           }
           if (GameClock.isNonnegativeScreenId(OhNoEvent.field_s, 124)) {
-            LevitateSpecial.field_p[OhNoEvent.field_s].j(-5);
+            LevitateSpecial.field_p[OhNoEvent.field_s].onMenuExit(-5);
           }
           ip.a((byte) 22, kaa.field_m);
           OhNoEvent.field_s = kaa.field_m;

@@ -70,7 +70,7 @@ final class AirstrikeAnimation extends EventAnimation {
         rr dupTemp$1 = null;
         int var3_int = 0;
         int var4 = 0;
-        aj[] var5 = null;
+        IntPoint[] var5 = null;
         int stackIn_4_0 = 0;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
@@ -121,7 +121,7 @@ final class AirstrikeAnimation extends EventAnimation {
 
     private final void e(int param0) {
         if (this.field_G != null) {
-          PizzaArenaTheme.a(-95, this.field_G);
+          PizzaArenaTheme.removeSoundFromMixer(-95, this.field_G);
         }
         gka.a(-128, this.field_x);
         int var2 = -114 % ((param0 + 7) / 34);

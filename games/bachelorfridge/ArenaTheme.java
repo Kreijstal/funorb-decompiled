@@ -9,11 +9,11 @@ abstract class ArenaTheme {
     IndexedSprite[] field_b;
     Sprite[] field_a;
 
-    private final IndexedSprite a(int param0, byte param1) {
+    private final IndexedSprite getConnectedTerrainSprite(int param0, byte param1) {
         ArgbSprite discarded$0 = null;
         if (param1 != -78) {
           Sprite var4 = (Sprite) null;
-          discarded$0 = this.a((Sprite) null, (Sprite) null, false, 60);
+          discarded$0 = this.crossfadeTerrainSprites((Sprite) null, (Sprite) null, false, 60);
         }
         if (param0 < 0) {
           return null;
@@ -24,7 +24,7 @@ abstract class ArenaTheme {
         return this.field_b[param0 + 120];
     }
 
-    private final IndexedSprite b(int param0, int param1, int param2) {
+    private final IndexedSprite getTerrainShadowVariant(int param0, int param1, int param2) {
         if (param1 > 5) {
           return null;
         }
@@ -41,7 +41,7 @@ abstract class ArenaTheme {
         return null;
     }
 
-    final void a(BoardView param0, byte param1) {
+    final void drawArenaTerrain(BoardView param0, byte param1) {
         RuntimeException stackIn_31_0 = null;
         StringBuilder stackIn_31_1 = null;
         String stackIn_32_2 = null;
@@ -50,9 +50,9 @@ abstract class ArenaTheme {
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
-        aj var7 = null;
-        aj var8 = null;
-        aj var9 = null;
+        IntPoint var7 = null;
+        IntPoint var8 = null;
+        IntPoint var9 = null;
         int var4Lifetime1;
         int var4Lifetime2;
         int var5Lifetime1;
@@ -60,19 +60,19 @@ abstract class ArenaTheme {
         var6 = BachelorFridge.field_y;
         try {
           if (-1 != param0.field_F) {
-            this.a(param0, -1);
+            this.rebuildFadingTileSprites(param0, -1);
           }
           for (var4 = 0; param0.field_z > var4; var4++) {
             for (var5 = 0; var5 < param0.field_a; var5++) {
               var7 = param0.getTileScreenPosition(var4, (byte) 45, var5);
-              this.a(var5, var4, param0, var7.field_a, var7.field_c, false);
+              this.drawBaseTerrainTile(var5, var4, param0, var7.field_a, var7.field_c, false);
             }
           }
           for (var4Lifetime1 = 0; var4Lifetime1 < 2 + param0.field_z; var4Lifetime1++) {
             for (var5Lifetime1 = 0; var5Lifetime1 < 2 + param0.field_a; var5Lifetime1++) {
               var8 = param0.getTileScreenPosition(var4Lifetime1, (byte) -103, var5Lifetime1);
               if (param0.field_j[var5Lifetime1][var4Lifetime1].terrain == 1) {
-                this.a(var5Lifetime1, false, var8.field_c, var4Lifetime1, param0, -32 + var8.field_a);
+                this.drawConnectedTerrain(var5Lifetime1, false, var8.field_c, var4Lifetime1, param0, -32 + var8.field_a);
               }
             }
           }
@@ -81,9 +81,9 @@ abstract class ArenaTheme {
               var9 = param0.getTileScreenPosition(var4Lifetime2, (byte) 48, var5Lifetime2);
               if (param0.field_I[var5Lifetime2][var4Lifetime2].field_a != -1 &&
                 !param0.field_I[var5Lifetime2][var4Lifetime2].field_d) {
-                this.a(var4Lifetime2, var9, var5Lifetime2, (byte) -35, param0);
+                this.drawTileTerrainWithShadow(var4Lifetime2, var9, var5Lifetime2, (byte) -35, param0);
               }
-              this.a(var5Lifetime2, 79, var4Lifetime2, param0, var9.field_c, var9.field_a);
+              this.drawSpecialTileFeatures(var5Lifetime2, 79, var4Lifetime2, param0, var9.field_c, var9.field_a);
             }
           }
           if (param1 < 97) {
@@ -104,7 +104,7 @@ abstract class ArenaTheme {
         }
     }
 
-    private final void a(BoardView param0, int param1) {
+    private final void rebuildFadingTileSprites(BoardView param0, int param1) {
         int var6 = 0;
         int var3_int = 0;
         IndexedSprite[] var4 = null;
@@ -144,7 +144,7 @@ abstract class ArenaTheme {
             }
             var7 = stackIn_16_0;
             var8 = iw.field_b[var6].toRgbSprite();
-            this.field_c[var6] = this.a(var8, var7, false, var3_int);
+            this.field_c[var6] = this.crossfadeTerrainSprites(var8, var7, false, var3_int);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -161,7 +161,7 @@ abstract class ArenaTheme {
         }
     }
 
-    private final IndexedSprite a(int param0, int param1) {
+    private final IndexedSprite getTerrainTopVariant(int param0, int param1) {
         if (param1 > 5) {
           return null;
         }
@@ -171,7 +171,7 @@ abstract class ArenaTheme {
         return this.field_b[96 + param1];
     }
 
-    private final void a(int param0, aj param1, int param2, byte param3, BoardView param4) {
+    private final void drawTileTerrainWithShadow(int param0, IntPoint param1, int param2, byte param3, BoardView param4) {
         IndexedSprite var9 = null;
         BoardTile var10 = param4.field_i.field_h.tiles[param2][param0];
         int var7 = var10.terrain;
@@ -183,17 +183,17 @@ abstract class ArenaTheme {
           return;
         }
         try {
-          var9 = this.a(var7, param0, param2, (byte) -122, var8, param4.field_i.field_h.field_E);
+          var9 = this.selectTerrainShadow(var7, param0, param2, (byte) -122, var8, param4.field_i.field_h.field_E);
           if (var9 != null) {
             var9.drawWithOpacity(param1.field_c, param1.field_a, 104);
           }
-          this.a(param2, (byte) 100, var8, param0, var7).draw(param1.field_c, param1.field_a);
+          this.selectTerrainSprite(param2, (byte) 100, var8, param0, var7).draw(param1.field_c, param1.field_a);
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "pn.R(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
-    private final IndexedSprite d(int param0, int param1) {
+    private final IndexedSprite getSpecialTileShadow(int param0, int param1) {
         if (param1 == 0) {
           return nca.field_a[15];
         }
@@ -207,7 +207,7 @@ abstract class ArenaTheme {
         return nca.field_a[111];
     }
 
-    private final IndexedSprite b(int param0, int param1) {
+    private final IndexedSprite getTerrain20Shadow(int param0, int param1) {
         if (param0 == ~param1) {
           return nca.field_a[14];
         }
@@ -220,33 +220,33 @@ abstract class ArenaTheme {
         return null;
     }
 
-    private final IndexedSprite a(int param0, int param1, int param2, byte param3, int param4, int param5) {
+    private final IndexedSprite selectTerrainShadow(int param0, int param1, int param2, byte param3, int param4, int param5) {
         if (param0 == 6 ||
           param0 == 8 ||
           10 == param0 ||
           param0 == 12 ||
           param0 == 14) {
-          return this.b(param5, (param2 + param1 * 2) % 4, -85);
+          return this.getTerrainShadowVariant(param5, (param2 + param1 * 2) % 4, -85);
         }
         if (20 == param0) {
-          return this.b(-1, param5);
+          return this.getTerrain20Shadow(-1, param5);
         }
         int var7 = 39 / ((49 - param3) / 58);
         return null;
     }
 
-    void b(BoardView param0, int param1) {
+    void drawArenaBorder(BoardView param0, int param1) {
         IndexedSprite discarded$0 = null;
         try {
           if (param1 != -13319) {
-            discarded$0 = this.a(45, -37, 115, (byte) 34, -102, -47);
+            discarded$0 = this.selectTerrainShadow(45, -37, 115, (byte) 34, -102, -47);
           }
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "pn.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    private final void a(int param0, int param1, int param2, BoardView param3, int param4, int param5) {
+    private final void drawSpecialTileFeatures(int param0, int param1, int param2, BoardView param3, int param4, int param5) {
         int stackIn_32_0 = 0;
         RuntimeException stackIn_49_0 = null;
         StringBuilder stackIn_49_1 = null;
@@ -291,10 +291,10 @@ abstract class ArenaTheme {
                   var9 == 24 ||
                   25 == var9 ||
                   26 == var9) {
-                  this.a(param0, (byte) 83, 0, param2, 20).draw(param4, param5);
+                  this.selectTerrainSprite(param0, (byte) 83, 0, param2, 20).draw(param4, param5);
                 }
               } else {
-                this.d(-79, param3.field_i.field_h.field_E).drawWithOpacity(param4, param5, 104);
+                this.getSpecialTileShadow(-79, param3.field_i.field_h.field_E).drawWithOpacity(param4, param5, 104);
                 this.field_b[103].draw(param4, param5);
               }
             }
@@ -355,7 +355,7 @@ abstract class ArenaTheme {
                       ld.field_l[(param2 + param0) % 7].draw(param4, param5);
                     }
                   } else {
-                    pfa.field_g.draw(param4, -64 + param5);
+                    CreatureDetailsPanel.field_g.draw(param4, -64 + param5);
                   }
                 }
               }
@@ -376,7 +376,7 @@ abstract class ArenaTheme {
         }
     }
 
-    private final ArgbSprite a(Sprite param0, int param1, int param2) {
+    private final ArgbSprite copySpriteWithAlpha(Sprite param0, int param1, int param2) {
         int var7 = 0;
         int var4_int = 0;
         RuntimeException var4 = null;
@@ -396,7 +396,7 @@ abstract class ArenaTheme {
           var4_int = param0.field_v.length;
           if (param2 >= -75) {
             var10 = (BoardView) null;
-            this.a((BoardView) null, (byte) 45);
+            this.drawArenaTerrain((BoardView) null, (byte) 45);
           }
           var5 = new ArgbSprite(param0.field_n, param0.field_o);
           var6 = var5.field_v;
@@ -424,19 +424,19 @@ abstract class ArenaTheme {
         }
     }
 
-    private final void a(int param0, int param1, BoardView param2, int param3, int param4, boolean param5) {
+    private final void drawBaseTerrainTile(int param0, int param1, BoardView param2, int param3, int param4, boolean param5) {
         IndexedSprite discarded$0 = null;
         try {
           if (param5) {
-            discarded$0 = this.a(116, -127, -22);
+            discarded$0 = this.getConnectedTerrainShadow(116, -127, -22);
           }
-          this.c(26728, (param0 + param1 * (param2.field_a + 2)) % 24).draw(param4, param3);
+          this.getBaseTerrainVariant(26728, (param0 + param1 * (param2.field_a + 2)) % 24).draw(param4, param3);
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "pn.K(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
-    final static String a(byte param0, int param1, String[] param2) {
+    final static String getLabelOrUnknown(byte param0, int param1, String[] param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         String stackIn_4_0 = null;
@@ -469,7 +469,7 @@ abstract class ArenaTheme {
         }
     }
 
-    private final ArgbSprite a(Sprite param0, Sprite param1, boolean param2, int param3) {
+    private final ArgbSprite crossfadeTerrainSprites(Sprite param0, Sprite param1, boolean param2, int param3) {
         int var8 = 0;
         ArgbSprite stackIn_5_0 = null;
         ArgbSprite stackIn_7_0 = null;
@@ -497,11 +497,11 @@ abstract class ArenaTheme {
         var15 = BachelorFridge.field_y;
         try {
           if (param1 == null) {
-            stackIn_7_0 = this.a(param0, param3, -108);
+            stackIn_7_0 = this.copySpriteWithAlpha(param0, param3, -108);
             return stackIn_7_0;
           }
           if (param0 == null) {
-            stackIn_5_0 = this.a(param1, 255 - param3, -115);
+            stackIn_5_0 = this.copySpriteWithAlpha(param1, 255 - param3, -115);
             return stackIn_5_0;
           }
           param1.normalizeCanvas();
@@ -570,7 +570,7 @@ abstract class ArenaTheme {
         }
     }
 
-    private final IndexedSprite a(int param0, byte param1, int param2, int param3, int param4) {
+    private final IndexedSprite selectTerrainSprite(int param0, byte param1, int param2, int param3, int param4) {
         int var7 = 0;
         int var6 = 27 / ((-28 - param1) / 40);
         if (param4 != 6 &&
@@ -595,12 +595,12 @@ abstract class ArenaTheme {
             }
             return this.field_b[102];
           }
-          return this.a(21160, (param0 + param3 * 2) % 4);
+          return this.getTerrainTopVariant(21160, (param0 + param3 * 2) % 4);
         }
-        return this.a((byte) -18, (param0 + 2 * param3) % 4);
+        return this.getTerrainUnderlayVariant((byte) -18, (param0 + 2 * param3) % 4);
     }
 
-    private final void a(int param0, boolean param1, int param2, int param3, BoardView param4, int param5) {
+    private final void drawConnectedTerrain(int param0, boolean param1, int param2, int param3, BoardView param4, int param5) {
         int stackIn_5_1 = 0;
         int stackIn_6_2 = 0;
         int stackIn_11_1 = 0;
@@ -651,7 +651,7 @@ abstract class ArenaTheme {
                   } else {
                     stackIn_53_2 = 16;
                   }
-                  var14 = this.a(stackIn_52_1, stackIn_53_2 + (param0 + param3) % 4 * 5, 15392);
+                  var14 = this.getConnectedTerrainShadow(stackIn_52_1, stackIn_53_2 + (param0 + param3) % 4 * 5, 15392);
                   if (var14 != null) {
                     var14.drawWithOpacity(param2, param5, 104);
                   }
@@ -661,7 +661,7 @@ abstract class ArenaTheme {
                   } else {
                     stackIn_59_2 = 0;
                   }
-                  this.a(stackIn_58_1 + stackIn_59_2, (byte) -78).draw(param2, param5);
+                  this.getConnectedTerrainSprite(stackIn_58_1 + stackIn_59_2, (byte) -78).draw(param2, param5);
                 } else {
                   stackIn_42_1 = param4.field_i.field_h.field_E;
                   stackIn_42_2 = param4.field_j[param0][param3].field_k;
@@ -670,7 +670,7 @@ abstract class ArenaTheme {
                   } else {
                     stackIn_43_3 = 16;
                   }
-                  var13 = this.a(stackIn_42_1, stackIn_42_2 + stackIn_43_3, 15392);
+                  var13 = this.getConnectedTerrainShadow(stackIn_42_1, stackIn_42_2 + stackIn_43_3, 15392);
                   if (var13 != null) {
                     var13.drawWithOpacity(param2, param5, 104);
                   }
@@ -679,7 +679,7 @@ abstract class ArenaTheme {
                   } else {
                     stackIn_49_1 = 0;
                   }
-                  this.a(stackIn_49_1 + param4.field_j[param0][param3].field_k, (byte) -78).draw(param2, param5);
+                  this.getConnectedTerrainSprite(stackIn_49_1 + param4.field_j[param0][param3].field_k, (byte) -78).draw(param2, param5);
                 }
               } else {
                 stackIn_24_1 = param4.field_i.field_h.field_E;
@@ -688,7 +688,7 @@ abstract class ArenaTheme {
                 } else {
                   stackIn_25_2 = 16;
                 }
-                var11 = this.a(stackIn_24_1, stackIn_25_2 + 8, 15392);
+                var11 = this.getConnectedTerrainShadow(stackIn_24_1, stackIn_25_2 + 8, 15392);
                 if (var11 != null) {
                   var11.drawWithOpacity(param2, param5, 104);
                 }
@@ -698,7 +698,7 @@ abstract class ArenaTheme {
                 } else {
                   stackIn_30_2 = 0;
                 }
-                var12 = this.a(stackIn_29_1, stackIn_30_2 + 2, 15392);
+                var12 = this.getConnectedTerrainShadow(stackIn_29_1, stackIn_30_2 + 2, 15392);
                 if (var12 != null) {
                   var12.drawWithOpacity(param2, param5, 104);
                 }
@@ -708,13 +708,13 @@ abstract class ArenaTheme {
                 } else {
                   stackIn_35_2 = 0;
                 }
-                this.a(stackIn_34_1 + stackIn_35_2, (byte) -78).draw(param2, param5);
+                this.getConnectedTerrainSprite(stackIn_34_1 + stackIn_35_2, (byte) -78).draw(param2, param5);
                 if (!param4.field_j[param0][param3].field_o) {
                   stackIn_38_1 = 0;
                 } else {
                   stackIn_38_1 = 16;
                 }
-                this.a(stackIn_38_1 + 2, (byte) -78).draw(param2, param5);
+                this.getConnectedTerrainSprite(stackIn_38_1 + 2, (byte) -78).draw(param2, param5);
               }
             } else {
               stackIn_5_1 = param4.field_i.field_h.field_E;
@@ -723,7 +723,7 @@ abstract class ArenaTheme {
               } else {
                 stackIn_6_2 = 16;
               }
-              var9 = this.a(stackIn_5_1, stackIn_6_2 + 4, 15392);
+              var9 = this.getConnectedTerrainShadow(stackIn_5_1, stackIn_6_2 + 4, 15392);
               if (var9 != null) {
                 var9.drawWithOpacity(param2, param5, 104);
               }
@@ -734,7 +734,7 @@ abstract class ArenaTheme {
               } else {
                 stackIn_12_3 = 0;
               }
-              var10 = this.a(stackIn_11_1, stackIn_11_2 + stackIn_12_3, 15392);
+              var10 = this.getConnectedTerrainShadow(stackIn_11_1, stackIn_11_2 + stackIn_12_3, 15392);
               if (var10 != null) {
                 var10.drawWithOpacity(param2, param5, 104);
               }
@@ -744,14 +744,14 @@ abstract class ArenaTheme {
               } else {
                 stackIn_17_2 = 0;
               }
-              this.a(stackIn_16_1 + stackIn_17_2, (byte) -78).draw(param2, param5);
+              this.getConnectedTerrainSprite(stackIn_16_1 + stackIn_17_2, (byte) -78).draw(param2, param5);
               stackIn_19_1 = 1;
               if (!param4.field_j[param0][param3].field_o) {
                 stackIn_20_2 = 0;
               } else {
                 stackIn_20_2 = 16;
               }
-              this.a(stackIn_19_1 + stackIn_20_2, (byte) -78).draw(param2, param5);
+              this.getConnectedTerrainSprite(stackIn_19_1 + stackIn_20_2, (byte) -78).draw(param2, param5);
             }
           }
           if (param4.field_j[param0][param3].terrain == 29) {
@@ -806,7 +806,7 @@ abstract class ArenaTheme {
         }
     }
 
-    private final IndexedSprite c(int param0, int param1) {
+    private final IndexedSprite getBaseTerrainVariant(int param0, int param1) {
         if (param1 < 0) {
           return null;
         }
@@ -819,7 +819,7 @@ abstract class ArenaTheme {
         return this.field_b[param1 + 64];
     }
 
-    private final IndexedSprite a(int param0, int param1, int param2) {
+    private final IndexedSprite getConnectedTerrainShadow(int param0, int param1, int param2) {
         if (param2 != 15392) {
           return (IndexedSprite) null;
         }
@@ -829,13 +829,13 @@ abstract class ArenaTheme {
         return nca.field_a[64 + param1];
     }
 
-    private final IndexedSprite a(byte param0, int param1) {
+    private final IndexedSprite getTerrainUnderlayVariant(byte param0, int param1) {
         if (param1 > 5) {
           return null;
         }
         if (param0 != -18) {
           BoardView var4 = (BoardView) null;
-          this.a(-77, false, -85, -1, (BoardView) null, -104);
+          this.drawConnectedTerrain(-77, false, -85, -1, (BoardView) null, -104);
         }
         return this.field_b[param1 + 88];
     }

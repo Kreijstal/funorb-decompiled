@@ -44,9 +44,9 @@ final class cm extends oka {
     final static void a(int param0, byte param1) {
         int var2 = 0;
         int var3 = 0;
-        fs.field_f = param0;
-        if (saa.field_b != FishRainSpecial.field_t) {
-          var2 = saa.field_b * saa.field_b;
+        BattleSessionController.field_f = param0;
+        if (FridgeInterface.field_b != FishRainSpecial.field_t) {
+          var2 = FridgeInterface.field_b * FridgeInterface.field_b;
           var3 = var2 - FishRainSpecial.field_t * FishRainSpecial.field_t;
           param0 = param0 + (pda.field_p - param0) * var3 / var2;
         }

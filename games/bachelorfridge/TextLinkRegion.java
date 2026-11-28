@@ -102,9 +102,9 @@ final class TextLinkRegion extends IntrusiveNode {
             ShuffleEvent.field_q.drawCentred(lga.a(true, new String[]{RageEvent.field_q}, LevitateAnimation.field_x), var6, 40, 16777215, -1);
             MidiNoteMask.field_f.drawCentred(lga.a(true, new String[]{RageEvent.field_q}, ni.field_k), var6, 60, 16777215, -1);
             ShuffleEvent.field_q.drawCentred(lga.a(true, new String[]{SpecialOrder.field_l}, ra.field_p), var6, 110, 16777215, -1);
-            MidiNoteMask.field_f.drawCentred(lga.a(true, new String[]{SpecialOrder.field_l}, vca.field_i), var6, 130, 16777215, -1);
+            MidiNoteMask.field_f.drawCentred(lga.a(true, new String[]{SpecialOrder.field_l}, FloatingNotice.field_i), var6, 130, 16777215, -1);
             ShuffleEvent.field_q.drawCentred(MatchingFieldValidator.field_g, var6, 180, 16777215, -1);
-            MidiNoteMask.field_f.drawCentred(ema.field_Lb, var6, 200, 16777215, -1);
+            MidiNoteMask.field_f.drawCentred(LobbyPlayerEntry.field_Lb, var6, 200, 16777215, -1);
             sb.a(0, 3, var12, var12.field_p, 0, var12.field_q, 1, 117);
             uea.field_j.bindAsRenderTarget();
             var12.draw(18 - uea.field_j.field_t, -uea.field_j.field_u + 241);
@@ -299,15 +299,15 @@ final class TextLinkRegion extends IntrusiveNode {
               gd.field_m < var1_int + PizzaArenaTheme.field_h.field_p) {
               var2Lifetime5 = (iw.a(InvincibleEvent.field_s << 4, 2047) * 40 >> 16) + 40;
               if (var2Lifetime5 > 0) {
-                if (-PizzaArenaTheme.field_h.field_q + 269 < mk.field_p &&
-                  mk.field_p < 269) {
+                if (-PizzaArenaTheme.field_h.field_q + 269 < CreatureProfileDialog.field_p &&
+                  CreatureProfileDialog.field_p < 269) {
                   PizzaArenaTheme.field_h.drawAdditive(-PizzaArenaTheme.field_h.field_n + 268, -1 + var1_int, var2Lifetime5);
                   PizzaArenaTheme.field_h.drawAdditive(269 - PizzaArenaTheme.field_h.field_n + 1, -1 + var1_int, var2Lifetime5);
                   PizzaArenaTheme.field_h.drawAdditive(-PizzaArenaTheme.field_h.field_n + 269 - 1, var1_int + 1, var2Lifetime5);
                   PizzaArenaTheme.field_h.drawAdditive(269 + (-PizzaArenaTheme.field_h.field_n + 1), var1_int + 1, var2Lifetime5);
                 } else {
-                  if (mk.field_p > 586 &&
-                    mk.field_p < PizzaArenaTheme.field_h.field_q + 586) {
+                  if (CreatureProfileDialog.field_p > 586 &&
+                    CreatureProfileDialog.field_p < PizzaArenaTheme.field_h.field_q + 586) {
                     vs.field_b.drawAdditive(585, var1_int - 1, var2Lifetime5);
                     vs.field_b.drawAdditive(587, -1 + var1_int, var2Lifetime5);
                     vs.field_b.drawAdditive(585, var1_int + 1, var2Lifetime5);
