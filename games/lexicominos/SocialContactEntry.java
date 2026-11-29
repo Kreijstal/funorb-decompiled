@@ -78,7 +78,7 @@ final class SocialContactEntry extends WidgetStyleProperties {
               SpriteGeometry.field_q.writeByte(18, -1);
               SpriteGeometry.field_q.position = SpriteGeometry.field_q.position + 2;
               var10 = SpriteGeometry.field_q.position;
-              var11_ref_String = ArchiveSourceManager.readSavedAppletSettings(RichTextLayout.c(param3 + 16715), (byte) -28);
+              var11_ref_String = ArchiveSourceManager.readSavedAppletSettings(RichTextLayout.getHostApplet(param3 + 16715), (byte) -28);
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
@@ -127,7 +127,7 @@ final class SocialContactEntry extends WidgetStyleProperties {
               AgeValidator.field_m = GameMenuController.field_l;
             } else {
               if (var9Lifetime1 == 248) {
-                ArchiveLoadStep.setAppletStartupMarker((byte) 108, RichTextLayout.c(-14047));
+                ArchiveLoadStep.setAppletStartupMarker((byte) 108, RichTextLayout.getHostApplet(-14047));
                 MusicPatch.field_p = IntHashTable.field_d;
                 ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-88);
                 CheckboxLabelPainter.field_p = false;
@@ -167,7 +167,7 @@ final class SocialContactEntry extends WidgetStyleProperties {
             if (ArchiveSourceManager.field_d == 255) {
               var9_ref_String = IntroAnimationDecoder.field_a.readNullableString((byte) -49);
               if (var9_ref_String != null) {
-                MouseWheelInput.writeAppletSettingsCookie(var9_ref_String, -11971, RichTextLayout.c(-14047));
+                MouseWheelInput.writeAppletSettingsCookie(var9_ref_String, -11971, RichTextLayout.getHostApplet(-14047));
               }
             } else {
               MusicPatch.field_p = IntroAnimationDecoder.field_a.readString(false);
@@ -188,8 +188,8 @@ final class SocialContactEntry extends WidgetStyleProperties {
               stackIn_65_0 = 249;
               return stackIn_65_0;
             }
-            var9Lifetime3 = nj.field_a;
-            nj.field_a = SingleChildWidgetContainer.field_y;
+            var9Lifetime3 = LogoMaterial.field_a;
+            LogoMaterial.field_a = SingleChildWidgetContainer.field_y;
             SingleChildWidgetContainer.field_y = var9Lifetime3;
             CheckboxLabelPainter.field_p = true;
           }

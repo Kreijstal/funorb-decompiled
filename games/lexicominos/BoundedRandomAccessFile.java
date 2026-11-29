@@ -83,7 +83,7 @@ final class BoundedRandomAccessFile {
         if (LoginCredentials.field_b.pollNetwork((byte) 80)) {
           return 0;
         }
-        return EmailFormatValidator.e(0);
+        return EmailFormatValidator.pollAccountServiceHandshake(0);
     }
 
     final void close(boolean param0) throws IOException {

@@ -8,7 +8,7 @@ final class LocalizedGameTextLoader {
     static AudioOutput field_b;
 
     final static void showGameOverlayIfEnabled(int param0) {
-        if (!FullscreenFocusCanvas.a(-17977)) {
+        if (!FullscreenFocusCanvas.isGameOverlayOpen(-17977)) {
           return;
         }
         try {

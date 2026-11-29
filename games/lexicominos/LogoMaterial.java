@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nj {
+final class LogoMaterial {
     static int field_a;
     static String[] field_b;
     int field_c;
@@ -72,7 +72,7 @@ final class nj {
 
     public static void clearStaticReferences(byte param0) {
         if (param0 != -5) {
-          nj.clearStaticReferences((byte) -128);
+          LogoMaterial.clearStaticReferences((byte) -128);
         }
         field_b = null;
     }

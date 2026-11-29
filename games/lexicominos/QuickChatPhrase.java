@@ -136,11 +136,11 @@ final class QuickChatPhrase extends DualLinkNode {
                 var13.field_h = true;
                 var13.unlink((byte) -116);
               } else {
-                HyperlinkWidgetPainter.reportClientError("A1: " + StandardContentDialog.h(-94), (Throwable) null, 1);
+                HyperlinkWidgetPainter.reportClientError("A1: " + StandardContentDialog.formatGamePacketDiagnostics(-94), (Throwable) null, 1);
                 ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-32);
               }
             } else {
-              var12 = (PendingAchievementSubmission) (jl.field_a.beginForward(true));
+              var12 = (PendingAchievementSubmission) (AchievementSubmissionQueue.field_a.beginForward(true));
               if (var12 == null) {
                 ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-125);
                 return;
@@ -229,7 +229,7 @@ final class QuickChatPhrase extends DualLinkNode {
     }
 
     final static void setCurrentAppletStartupMarker(byte param0) {
-        ArchiveLoadStep.setAppletStartupMarker((byte) 88, RichTextLayout.c(-14047));
+        ArchiveLoadStep.setAppletStartupMarker((byte) 88, RichTextLayout.getHostApplet(-14047));
         if (param0 >= -4) {
           field_w = (boolean[]) null;
         }

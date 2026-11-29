@@ -54,14 +54,14 @@ final class DirectByteStorage extends ByteStorage {
         RuntimeException var2 = null;
         var3 = Lexicominos.field_L ? 1 : 0;
         try {
-          ByteStorage.a(param1, 0, true, -123, DialogTransitionPhase.field_a, DisplayNameSelectionPanel.field_D, AlternateBase37LoginCredentials.field_o);
+          ByteStorage.sortRankingRowIndices(param1, 0, true, -123, DialogTransitionPhase.field_a, DisplayNameSelectionPanel.field_D, AlternateBase37LoginCredentials.field_o);
           if (param0 != 83) {
             return;
           }
           for (var2_int = 0; var2_int < AlternateBase37LoginCredentials.field_o; var2_int++) {
             LitMeshRenderer.field_a[var2_int + param1] = var2_int;
           }
-          ByteStorage.a(param1 + param1, param1, false, -93, DropTargetWidgetContainer.field_G, TextLayout.field_d, AlternateBase37LoginCredentials.field_o + param1);
+          ByteStorage.sortRankingRowIndices(param1 + param1, param1, false, -93, DropTargetWidgetContainer.field_G, TextLayout.field_d, AlternateBase37LoginCredentials.field_o + param1);
           if (param1 < AlternateBase37LoginCredentials.field_o) {
             AlternateBase37LoginCredentials.field_o = param1;
           }

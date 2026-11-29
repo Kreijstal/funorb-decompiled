@@ -18,7 +18,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
         BitmapFont var5 = ResizableModalDialog.field_Q;
         if (null != this.field_D) {
-          var5.drawParagraph(ka.field_a, this.field_t + param2, param1 + this.field_o, this.field_j, 20, 16777215, -1, 0, 0, var5.field_G + var5.field_E);
+          var5.drawParagraph(AccountDialogInput.field_a, this.field_t + param2, param1 + this.field_o, this.field_j, 20, 16777215, -1, 0, 0, var5.field_G + var5.field_E);
         }
     }
 
@@ -49,7 +49,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             var3_int = param0.length;
             this.field_D = new String[var3_int];
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
-              this.field_D[var4_int] = AccountRegistrationPanel.a((CharSequence) ((Object) param0[var4_int]), (byte) -126).replace(' ', ' ');
+              this.field_D[var4_int] = AccountRegistrationPanel.formatCanonicalDisplayName((CharSequence) ((Object) param0[var4_int]), (byte) -126).replace(' ', ' ');
             }
             if (param1) {
               field_J = (LoginMethod) null;

@@ -202,7 +202,7 @@ final class MenuSelectionInput {
           this.field_f = 0;
         }
         if (this.field_f == 0 && (this.field_i ||
-          ob.field_c)) {
+          OrbCoinArtwork.field_c)) {
           if (param1 >= 0) {
             if (param1 == this.field_d) {
             }

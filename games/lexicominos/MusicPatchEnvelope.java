@@ -15,7 +15,7 @@ final class MusicPatchEnvelope {
     int field_j;
     static long field_f;
 
-    final static int a(int param0, int param1, int param2) {
+    final static int findOverlayOptionAt(int param0, int param1, int param2) {
         int var3_int = 0;
         int var4 = 0;
         int var5 = 0;
@@ -36,10 +36,10 @@ final class MusicPatchEnvelope {
           while (MouseWheelInput.field_g.length > var3_int) {
             var5 = AccountTextSupport.field_a[var3_int];
             if (var5 >= 0) {
-              var6 = FullscreenStatusDialog.a(MouseWheelInput.field_g[var3_int], true, 0);
+              var6 = FullscreenStatusDialog.measureMenuTextWidth(MouseWheelInput.field_g[var3_int], true, 0);
               var4 = var4 + DisplayMode.field_l;
               var7 = -(var6 >> 1) + CrossfadingMidiPcmStream.field_D;
-              if (HighScoreTable.isPointInsideRectangle(param2, (FullscreenFrameSupport.field_b << 1) + CheckboxLabelPainter.field_g, var4, var6 + (jh.field_e << 1), param0, true, -jh.field_e + var7)) {
+              if (HighScoreTable.isPointInsideRectangle(param2, (FullscreenFrameSupport.field_b << 1) + CheckboxLabelPainter.field_g, var4, var6 + (AppletRuntimeResources.field_e << 1), param0, true, -AppletRuntimeResources.field_e + var7)) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }

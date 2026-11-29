@@ -193,7 +193,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         }
     }
 
-    final static IndexedSprite e(boolean param0) {
+    final static IndexedSprite buildFirstDecodedIndexedSprite(boolean param0) {
         if (param0) {
           return (IndexedSprite) null;
         }

@@ -55,8 +55,8 @@ final class LoginMethod {
           AccountRequestValue.field_d = true;
           StatefulSpriteWidgetStyle.field_w = param2 ? true : false;
           int var3_int = -67 / ((param1 + 72) / 33);
-          jj.field_a = new ProgressMessageDialog(CachedArchiveSource.field_A, FullscreenFocusCanvas.field_c, param0, DualLinkNode.field_k, StatefulSpriteWidgetStyle.field_w);
-          CachedArchiveSource.field_A.showDialog(-14579, jj.field_a);
+          AccountDialogState.field_a = new ProgressMessageDialog(CachedArchiveSource.field_A, FullscreenFocusCanvas.field_c, param0, DualLinkNode.field_k, StatefulSpriteWidgetStyle.field_w);
+          CachedArchiveSource.field_A.showDialog(-14579, AccountDialogState.field_a);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "m.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

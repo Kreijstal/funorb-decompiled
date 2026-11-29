@@ -19,7 +19,7 @@ final class FullscreenExitController {
         if (param0 >= -50) {
           field_b = false;
           AppletCanvasSupport.detachCanvasInputListeners(LitMeshRenderer.field_b, 160);
-          LitMeshRenderer.field_b.exitFullscreen(false, jh.field_a);
+          LitMeshRenderer.field_b.exitFullscreen(false, AppletRuntimeResources.field_a);
           LitMeshRenderer.field_b = null;
           if (null != MouseInputHandler.field_a) {
             MouseInputHandler.field_a.restoreWindowedSize((byte) -110);
@@ -30,7 +30,7 @@ final class FullscreenExitController {
           return;
         }
         AppletCanvasSupport.detachCanvasInputListeners(LitMeshRenderer.field_b, 160);
-        LitMeshRenderer.field_b.exitFullscreen(false, jh.field_a);
+        LitMeshRenderer.field_b.exitFullscreen(false, AppletRuntimeResources.field_a);
         LitMeshRenderer.field_b = null;
         if (null == MouseInputHandler.field_a) {
           CachedArchiveSource.field_y.requestFocus();

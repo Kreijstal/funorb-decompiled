@@ -12,11 +12,11 @@ final class MeshRasterState {
     private static int[] field_b;
     static int field_a;
 
-    private final static void a(int param0, int param1, int param2, int param3) {
+    private final static void setViewportBounds(int param0, int param1, int param2, int param3) {
         int var5 = 0;
         field_f = param2 - param0;
         field_d = param3 - param1;
-        MeshRasterState.c();
+        MeshRasterState.centerProjection();
         if (field_e.length < field_d) {
           field_e = new int[LoginSessionState.roundUpPowerOfTwo(-102, field_d)];
         }
@@ -35,11 +35,11 @@ final class MeshRasterState {
         field_h = null;
     }
 
-    final static void b() {
-        MeshRasterState.a(SoftwareRasterizer.field_g, SoftwareRasterizer.field_c, SoftwareRasterizer.field_e, SoftwareRasterizer.field_h);
+    final static void syncViewportToRasterClip() {
+        MeshRasterState.setViewportBounds(SoftwareRasterizer.field_g, SoftwareRasterizer.field_c, SoftwareRasterizer.field_e, SoftwareRasterizer.field_h);
     }
 
-    private final static void c() {
+    private final static void centerProjection() {
         field_g = field_f / 2;
         field_a = field_d / 2;
     }

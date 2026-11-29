@@ -48,7 +48,7 @@ final class MusicPatchNode extends IntrusiveNode {
         int var1_intLifetime1;
         var4 = Lexicominos.field_L ? 1 : 0;
         try {
-          MeshRasterState.b();
+          MeshRasterState.syncViewportToRasterClip();
           GrowableIntArray.field_e = new int[260];
           ClientConnectionSetup.field_d = 11;
           for (var1_int = 0; var1_int < 256; var1_int++) {

@@ -23,7 +23,7 @@ final class ChatPacketDecoder {
 
     final static PendingAchievementSubmission queueAchievementSubmission(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         PendingAchievementSubmission var8 = new PendingAchievementSubmission(param5, param4, param7, param3, param2, param0);
-        jl.field_a.addLast(param1 - 11680, var8);
+        AchievementSubmissionQueue.field_a.addLast(param1 - 11680, var8);
         if (param1 == 11803) {
           PendingAchievementQuery.writeRequestPacketWithChecksum(param6, var8, 1);
           return var8;

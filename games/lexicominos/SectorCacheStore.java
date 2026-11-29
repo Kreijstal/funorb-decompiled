@@ -432,7 +432,7 @@ final class SectorCacheStore {
           for (var1_intLifetime1 = 0; 32 > var1_intLifetime1; var1_intLifetime1++) {
             PendingRankingRequest.field_i[var1_intLifetime1] = 0L;
           }
-          jj.field_c = 0;
+          AccountDialogState.field_c = 0;
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "dl.C(" + param0 + ')');
         }

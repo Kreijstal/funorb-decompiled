@@ -15,12 +15,12 @@ final class PendingGameQueryQueue {
         RuntimeException var2_ref = null;
         var3 = Lexicominos.field_L ? 1 : 0;
         try {
-          stackIn_3_0 = jl.field_a;
+          stackIn_3_0 = AchievementSubmissionQueue.field_a;
           stackIn_4_1 = !(param0);
           var4 = (PendingAchievementSubmission) (((IntrusiveDeque) (Object) stackIn_3_0).beginForward(stackIn_4_1));
           while (var4 != null) {
             PendingAchievementQuery.writeRequestPacketWithChecksum(param1, var4, 1);
-            var4 = (PendingAchievementSubmission) (jl.field_a.nextForward(2));
+            var4 = (PendingAchievementSubmission) (AchievementSubmissionQueue.field_a.nextForward(2));
           }
           if (param0) {
             return;

@@ -7,7 +7,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     static byte[] field_a;
     java.awt.Frame fullscreenFrame;
 
-    final static void a(int param0, int param1, int param2) {
+    final static void drawStartupLogoSequence(int param0, int param1, int param2) {
         int var3;
         int var4;
         int var5;
@@ -44,7 +44,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           var5 = (250 - PendingIntArrayQuery.field_k << 8) / 50;
         }
         ClientRuntimeException.pushSpriteRasterTarget(BufferedRandomAccessFile.field_d, param1 ^ 144);
-        MeshRasterState.b();
+        MeshRasterState.syncViewportToRasterClip();
         SoftwareRasterizer.clearRaster();
         StartupLogoRenderer.drawStartupLogoMeshes(0);
         if (var5 < 256) {
@@ -180,10 +180,10 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         return;
     }
 
-    public static void b(int param0) {
+    public static void clearFullscreenCanvasSupportReferences(int param0) {
         field_a = null;
         if (param0 != 20) {
-          FullscreenFocusCanvas.a(0);
+          FullscreenFocusCanvas.isGameOverlayOpen(0);
           field_c = null;
           return;
         }
@@ -207,7 +207,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     public final void update(java.awt.Graphics param0) {
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void addRankingRow(int param0, int param1, int param2, int param3, int param4, int param5) {
         int stackIn_7_0 = 0;
         int stackIn_23_0 = 0;
         int var6;
@@ -265,7 +265,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         AlternateBase37LoginCredentials.field_o = AlternateBase37LoginCredentials.field_o + 1;
     }
 
-    final static boolean a(int param0) {
+    final static boolean isGameOverlayOpen(int param0) {
         if (param0 != -17977) {
           field_c = (BitmapFont) null;
           return FieldValidationState.field_e;

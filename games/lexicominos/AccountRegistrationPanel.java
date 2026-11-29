@@ -282,7 +282,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         return "</col></u>";
     }
 
-    final static String a(CharSequence param0, byte param1) {
+    final static String formatCanonicalDisplayName(CharSequence param0, byte param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         String stackIn_5_0 = null;
@@ -328,13 +328,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (param2 != 0) {
             if (1 != param2) {
               if (param2 == 2) {
-                jl.a("conduct.ws", (byte) -45);
+                AchievementSubmissionQueue.requestAccountPage("conduct.ws", (byte) -45);
               }
             } else {
-              jl.a("privacy.ws", (byte) 37);
+              AchievementSubmissionQueue.requestAccountPage("privacy.ws", (byte) 37);
             }
           } else {
-            jl.a("terms.ws", (byte) 80);
+            AchievementSubmissionQueue.requestAccountPage("terms.ws", (byte) 80);
           }
           if (param0 >= 50) {
             return;
@@ -451,7 +451,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
     }
 
-    final static AwtRasterBuffer a(int param0, byte param1, int param2, java.awt.Component param3) {
+    final static AwtRasterBuffer createComponentRasterBuffer(int param0, byte param1, int param2, java.awt.Component param3) {
         try {
           Class var4 = null;
           Throwable var4_ref = null;
@@ -532,7 +532,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (var4 == AccountTextSupport.field_b) {
             return false;
           }
-          if (jj.field_e == var4) {
+          if (AccountDialogState.field_e == var4) {
             return false;
           }
           if (var4 != MusicPatchEnvelope.field_a) {

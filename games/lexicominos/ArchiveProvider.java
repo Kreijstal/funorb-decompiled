@@ -22,7 +22,7 @@ abstract class ArchiveProvider {
 
     abstract byte[] takeGroupData(int param0, boolean param1);
 
-    final static void a(String param0, byte param1) {
+    final static void handleCountryListResponse(String param0, byte param1) {
         try {
           if (param1 < 107) {
             ArchiveProvider.clearDeclaredStaticReferences(-22);

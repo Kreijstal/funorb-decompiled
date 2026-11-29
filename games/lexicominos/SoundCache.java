@@ -78,11 +78,11 @@ final class SoundCache {
           PendingAchievementSubmission.field_m.addLast(103, var1);
           return;
         }
-        SoundCache.a(112);
+        SoundCache.shouldSendAccountPassword(112);
         PendingAchievementSubmission.field_m.addLast(103, var1);
     }
 
-    final static boolean a(int param0) {
+    final static boolean shouldSendAccountPassword(int param0) {
         if (param0 == -2116060060) {
           return !HuffmanCodec.field_c.hasValidationResult(12) ? true : false;
         }
@@ -170,7 +170,7 @@ final class SoundCache {
     public static void clearStaticReferences(byte param0) {
         field_b = null;
         if (param0 != -36) {
-          SoundCache.a(-28);
+          SoundCache.shouldSendAccountPassword(-28);
         }
     }
 

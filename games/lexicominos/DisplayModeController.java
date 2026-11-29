@@ -71,17 +71,17 @@ class DisplayModeController {
         var3 = Lexicominos.field_L ? 1 : 0;
         if (param1 == 2) {
           if (AppletCanvasSupport.field_c <= 0) {
-            if (AccountRequestState.a((byte) -116)) {
+            if (AccountRequestState.isOfflineMode((byte) -116)) {
               var2 = 0;
             } else {
               var2 = 1;
             }
           } else {
             if (MouseInputHandler.field_a == null) {
-              LitMeshRenderer.field_b = GameMenuController.createFullscreenCanvas(0, 640, 480, 0, 0, jh.field_a);
+              LitMeshRenderer.field_b = GameMenuController.createFullscreenCanvas(0, 640, 480, 0, 0, AppletRuntimeResources.field_a);
             } else {
               LitMeshRenderer.field_b = MouseInputHandler.field_a.enterFullscreen((byte) -74);
-              ka.a(2, -27844);
+              AccountDialogInput.notifyAppletResize(2, -27844);
             }
             if (null == LitMeshRenderer.field_b) {
               var2 = 3;
@@ -93,14 +93,14 @@ class DisplayModeController {
         } else {
           field_a = (String) null;
           if (AppletCanvasSupport.field_c <= 0) {
-            if (AccountRequestState.a((byte) -116)) {
+            if (AccountRequestState.isOfflineMode((byte) -116)) {
               var2 = 0;
             } else {
               var2 = 1;
             }
           } else {
             if (MouseInputHandler.field_a == null) {
-              LitMeshRenderer.field_b = GameMenuController.createFullscreenCanvas(0, 640, 480, 0, 0, jh.field_a);
+              LitMeshRenderer.field_b = GameMenuController.createFullscreenCanvas(0, 640, 480, 0, 0, AppletRuntimeResources.field_a);
               if (null == LitMeshRenderer.field_b) {
                 var2 = 3;
               } else {
@@ -109,7 +109,7 @@ class DisplayModeController {
               }
             } else {
               LitMeshRenderer.field_b = MouseInputHandler.field_a.enterFullscreen((byte) -74);
-              ka.a(2, -27844);
+              AccountDialogInput.notifyAppletResize(2, -27844);
               if (null == LitMeshRenderer.field_b) {
                 var2 = 3;
               } else {
@@ -122,7 +122,7 @@ class DisplayModeController {
         if (null != MouseInputHandler.field_a) {
           return;
         }
-        if (!ne.field_c) {
+        if (!LocalizedStartupState.field_c) {
           return;
         }
         GradientPanelPainter.showGameOverlay(var2, param0, (byte) 116);

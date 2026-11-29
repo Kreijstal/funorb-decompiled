@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ResourceArchive {
-    static nj[] field_d;
+    static LogoMaterial[] field_d;
     private ArchiveIndex field_g;
     private ArchiveProvider field_h;
     static int field_a;
@@ -31,7 +31,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_g.field_b.findIndex(-20075, IntrusiveNodeHashTable.a(1048576, var4));
+          var3_int = this.field_g.field_b.findIndex(-20075, IntrusiveNodeHashTable.hashCp1252Text(1048576, var4));
           if (param1 != -89) {
             stackIn_6_0 = -87;
             return stackIn_6_0;
@@ -96,7 +96,7 @@ final class ResourceArchive {
             this.field_c = 26;
           }
           var5 = (CharSequence) ((Object) param0);
-          var4_int = this.field_g.field_c[param2].findIndex(-20075, IntrusiveNodeHashTable.a(param1 ^ -1076540, var5));
+          var4_int = this.field_g.field_c[param2].findIndex(-20075, IntrusiveNodeHashTable.hashCp1252Text(param1 ^ -1076540, var5));
           if (this.validateFileId(true, param2, var4_int)) {
             stackIn_9_0 = var4_int;
             return stackIn_9_0;
@@ -167,7 +167,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_g.field_b.findIndex(-20075, IntrusiveNodeHashTable.a(1048576, var4));
+          var3_int = this.field_g.field_b.findIndex(-20075, IntrusiveNodeHashTable.hashCp1252Text(1048576, var4));
           stackIn_6_0 = this.getGroupLoadPercent((byte) -113, var3_int);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -187,7 +187,7 @@ final class ResourceArchive {
     public static void clearStaticReferences(int param0) {
         field_d = null;
         if (param0 != 1) {
-          field_d = (nj[]) null;
+          field_d = (LogoMaterial[]) null;
         }
     }
 
@@ -300,7 +300,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_g.field_b.findIndex(-20075, IntrusiveNodeHashTable.a(param1 ^ 1059338, var4));
+          var3_int = this.field_g.field_b.findIndex(-20075, IntrusiveNodeHashTable.hashCp1252Text(param1 ^ 1059338, var4));
           if (param1 == 10762) {
             stackIn_8_0 = this.tryLoadGroup(5, var3_int);
             return stackIn_8_0;
@@ -381,13 +381,13 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var6 = (CharSequence) ((Object) param2);
-          var4_int = this.field_g.field_b.findIndex(-20075, IntrusiveNodeHashTable.a(param0 ^ 1048703, var6));
+          var4_int = this.field_g.field_b.findIndex(-20075, IntrusiveNodeHashTable.hashCp1252Text(param0 ^ 1048703, var6));
           if (!this.validateGroupId(var4_int, 127)) {
             stackIn_7_0 = null;
             return (byte[]) (stackIn_7_0);
           }
           var7 = (CharSequence) ((Object) param1);
-          var5 = this.field_g.field_c[var4_int].findIndex(-20075, IntrusiveNodeHashTable.a(param0 + 1048449, var7));
+          var5 = this.field_g.field_c[var4_int].findIndex(-20075, IntrusiveNodeHashTable.hashCp1252Text(param0 + 1048449, var7));
           stackIn_9_0 = this.getFile(var4_int, -27493, var5);
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -478,12 +478,12 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var6 = (CharSequence) ((Object) param1);
-          var4_int = this.field_g.field_b.findIndex(-20075, IntrusiveNodeHashTable.a(param2 ^ -1048577, var6));
+          var4_int = this.field_g.field_b.findIndex(-20075, IntrusiveNodeHashTable.hashCp1252Text(param2 ^ -1048577, var6));
           if (!this.validateGroupId(var4_int, 126)) {
             return false;
           }
           var7 = (CharSequence) ((Object) param0);
-          var5 = this.field_g.field_c[var4_int].findIndex(-20075, IntrusiveNodeHashTable.a(1048576, var7));
+          var5 = this.field_g.field_c[var4_int].findIndex(-20075, IntrusiveNodeHashTable.hashCp1252Text(1048576, var7));
           stackIn_11_0 = this.tryLoadFile(var4_int, (byte) 78, var5);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -523,7 +523,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_g.field_b.findIndex(-20075, IntrusiveNodeHashTable.a(1048576, var4));
+          var3_int = this.field_g.field_b.findIndex(-20075, IntrusiveNodeHashTable.hashCp1252Text(1048576, var4));
           if (var3_int >= 0) {
             return true;
           }
@@ -852,7 +852,7 @@ final class ResourceArchive {
           while (var2_int < param0.length()) {
             var3 = param0.charAt(var2_int);
             if (!GameOverlayRenderer.isAsciiLetter(18670, (char) var3) &&
-              !ne.isAsciiDigit((byte) 94, (char) var3)) {
+              !LocalizedStartupState.isAsciiDigit((byte) 94, (char) var3)) {
               return true;
             }
             var2_int++;

@@ -102,7 +102,7 @@ final class WordTileAnimation extends IntrusiveNode {
         var18 = Lexicominos.field_L ? 1 : 0;
         try {
           if (0 != this.field_h) {
-            var19 = ne.field_b[this.field_h % 32];
+            var19 = LocalizedStartupState.field_b[this.field_h % 32];
             var4 = var19;
             var5 = (AlphaWidgetContainer.field_H.field_p - var19.field_p) / 2;
             var6 = this.field_l.length();

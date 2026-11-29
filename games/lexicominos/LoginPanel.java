@@ -224,7 +224,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   if (this.field_D) {
                     ClientCanvasRenderer.showAccountEntryPanel(0);
                   } else {
-                    ValidationStatusIcon.i(param2 ^ -215531225);
+                    ValidationStatusIcon.requestAccountDialogAction(param2 ^ -215531225);
                   }
                 } else {
                   PendingAchievementQuery.setAccountDialogDismissedStatus((byte) 115);
@@ -326,7 +326,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (this.field_E != null) {
             this.field_E.field_i = (WidgetRenderer) ((Object) var6);
           }
-          this.field_G.field_q = ib.field_i;
+          this.field_G.field_q = DialWidgetPainter.field_i;
           if (this.field_H != null) {
             this.field_H.field_i = (WidgetRenderer) ((Object) var6);
           }
@@ -349,7 +349,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_o = this.field_o + (5 + var7.textHeight(this.field_F, this.field_j - 40, var7.field_E));
           }
           var8 = DequeWidgetContainer.field_y;
-          var9 = LoginCredentials.readRememberedLoginMethod((byte) -31, RichTextLayout.c(-14047));
+          var9 = LoginCredentials.readRememberedLoginMethod((byte) -31, RichTextLayout.getHostApplet(-14047));
           if (var9 == NameSuggestionsPanel.field_J) {
             var8 = GamePacketLengthTable.field_d;
           } else {

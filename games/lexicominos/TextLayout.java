@@ -180,7 +180,7 @@ abstract class TextLayout {
               }
               if (!param3) {
                 stackIn_43_0 = ((var7 & 4) != 0);
-                jl.field_c = stackIn_43_0;
+                AchievementSubmissionQueue.field_c = stackIn_43_0;
                 stackIn_46_0 = ((8 & var7) != 0);
                 RasterState.field_k = stackIn_46_0;
                 if (RasterState.field_k) {
@@ -202,27 +202,27 @@ abstract class TextLayout {
               BufferedRandomAccessFile.field_l = IntroAnimationDecoder.field_a.readUnsignedByte(true);
               AgeValidator.field_m = ConnectedGameState.field_b;
               if (LoginSessionState.field_b.getCredentialKind((byte) 45) == LabeledWidgetContainer.field_M) {
-                NameSuggestionsPanel.field_J.rememberLoginMethod(RichTextLayout.c(-14047), 4096);
+                NameSuggestionsPanel.field_J.rememberLoginMethod(RichTextLayout.getHostApplet(-14047), 4096);
               } else {
                 if (LoginSessionState.field_b.getCredentialKind((byte) 45) == ReflectionCheckReplyWriter.field_a) {
-                  GuestPlayConfirmationForm.field_B.rememberLoginMethod(RichTextLayout.c(-14047), 4096);
+                  GuestPlayConfirmationForm.field_B.rememberLoginMethod(RichTextLayout.getHostApplet(-14047), 4096);
                 }
               }
               CheckboxLabelPainter.field_p = false;
               if (var6 != null) {
-                MouseWheelInput.writeAppletSettingsCookie(var6, -11971, RichTextLayout.c(-14047));
+                MouseWheelInput.writeAppletSettingsCookie(var6, -11971, RichTextLayout.getHostApplet(-14047));
               }
               if (0 >= AppletCanvasSupport.field_c &&
-                !jl.field_c) {
+                !AchievementSubmissionQueue.field_c) {
                 try {
-                  JavaScriptBridge.callWithoutArguments(true, RichTextLayout.c(-14047), "unzap");
+                  JavaScriptBridge.callWithoutArguments(true, RichTextLayout.getHostApplet(-14047), "unzap");
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(RichTextLayout.c(-14047), 22347, "zap", new Object[]{AppletCanvasSupport.decodeBase37DisplayName(MusicPatchEnvelope.field_f, param1 + 62)});
+                  JavaScriptBridge.callWithArguments(RichTextLayout.getHostApplet(-14047), 22347, "zap", new Object[]{AppletCanvasSupport.decodeBase37DisplayName(MusicPatchEnvelope.field_f, param1 + 62)});
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
@@ -267,8 +267,8 @@ abstract class TextLayout {
                 stackIn_93_0 = 3;
                 return stackIn_93_0;
               }
-              var6_intLifetime2 = nj.field_a;
-              nj.field_a = SingleChildWidgetContainer.field_y;
+              var6_intLifetime2 = LogoMaterial.field_a;
+              LogoMaterial.field_a = SingleChildWidgetContainer.field_y;
               CheckboxLabelPainter.field_p = true;
               SingleChildWidgetContainer.field_y = var6_intLifetime2;
             }

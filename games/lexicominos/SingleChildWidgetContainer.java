@@ -127,7 +127,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static int a(int param0, AccountRequestValue param1, AccountRequestValue param2) {
+    final static int pollAccountDetailsValidation(int param0, AccountRequestValue param1, AccountRequestValue param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;
@@ -231,9 +231,9 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static void e(int param0) {
+    final static void runAccountStartupHook(int param0) {
         if (param0 != 0) {
-          SingleChildWidgetContainer.e(-36);
+          SingleChildWidgetContainer.runAccountStartupHook(-36);
         }
     }
 

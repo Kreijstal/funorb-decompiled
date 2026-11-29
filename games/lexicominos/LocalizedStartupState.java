@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ne {
+final class LocalizedStartupState {
     static PacketBuffer field_a;
     static char[] field_d;
     static RgbSprite[] field_b;

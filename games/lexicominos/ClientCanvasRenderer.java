@@ -58,7 +58,7 @@ final class ClientCanvasRenderer {
               }
             } else {
               SoftwareRasterizer.clearRaster();
-              FullscreenFocusCanvas.a(320, 150, 240);
+              FullscreenFocusCanvas.drawStartupLogoSequence(320, 150, 240);
               ClientRasterPresenter.drawRasterToCanvas(0, param2, 0, (byte) -128);
             }
           } else {
@@ -67,7 +67,7 @@ final class ClientCanvasRenderer {
               SectorCacheStore.field_b = false;
               var3_int = 1;
             }
-            StartupProgressRenderer.drawStartupProgressBar(ImageProducerRasterBuffer.getInitialLoadingPercent((byte) 92), (byte) -90, DefaultTextWidgetRenderer.a((byte) 94), var3_int != 0, te.field_E);
+            StartupProgressRenderer.drawStartupProgressBar(ImageProducerRasterBuffer.getInitialLoadingPercent((byte) 92), (byte) -90, DefaultTextWidgetRenderer.getStartupLoadingLabel((byte) 94), var3_int != 0, te.field_E);
           }
           if (param0 == 57) {
             return;
@@ -130,7 +130,7 @@ final class ClientCanvasRenderer {
               }
             } else {
               SoftwareRasterizer.clearRaster();
-              FullscreenFocusCanvas.a(320, 150, 240);
+              FullscreenFocusCanvas.drawStartupLogoSequence(320, 150, 240);
               ClientRasterPresenter.drawRasterToCanvas(0, param2, 0, (byte) -128);
             }
           } else {
@@ -139,7 +139,7 @@ final class ClientCanvasRenderer {
               SectorCacheStore.field_b = false;
               var3_int = 1;
             }
-            StartupProgressRenderer.drawStartupProgressBar(ImageProducerRasterBuffer.getInitialLoadingPercent((byte) 92), (byte) -90, DefaultTextWidgetRenderer.a((byte) 94), var3_int != 0, te.field_E);
+            StartupProgressRenderer.drawStartupProgressBar(ImageProducerRasterBuffer.getInitialLoadingPercent((byte) 92), (byte) -90, DefaultTextWidgetRenderer.getStartupLoadingLabel((byte) 94), var3_int != 0, te.field_E);
           }
           if (param0 == 57) {
             return;

@@ -9,7 +9,7 @@ final class AccountServiceResult {
     boolean field_b;
     int statusCode;
 
-    final static LoginIdentifier a(byte param0, String param1) {
+    final static LoginIdentifier createLoginIdentifier(byte param0, String param1) {
         RuntimeException var2 = null;
         LoginIdentifier stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -36,7 +36,7 @@ final class AccountServiceResult {
         }
     }
 
-    final static void a(int param0, int param1, String param2, String[] param3) {
+    final static void handleAccountValidationReply(int param0, int param1, String param2, String[] param3) {
         RuntimeException var4 = null;
         int var5 = 0;
         String[] var6 = null;
@@ -53,7 +53,7 @@ final class AccountServiceResult {
         try {
           if (param0 != 105) {
             var6 = (String[]) null;
-            AccountServiceResult.a(58, 95, (String) null, (String[]) null);
+            AccountServiceResult.handleAccountValidationReply(58, 95, (String) null, (String[]) null);
           }
           MouseWheelInput.field_c = DelayedGamePacket.field_o;
           if (param1 == 255) {
@@ -95,7 +95,7 @@ final class AccountServiceResult {
         }
     }
 
-    final static void a(int param0) {
+    final static void compactFaceDepthBuckets(int param0) {
         int var2 = 0;
         int var1_int = 0;
         int var3 = 0;

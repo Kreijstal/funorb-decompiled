@@ -24,7 +24,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
     int field_c;
     int field_m;
 
-    final static String a(byte param0) {
+    final static String getStartupLoadingLabel(byte param0) {
         if (PacketBuffer.field_i < 2) {
           return WidgetStyleProperties.field_w;
         }
@@ -38,7 +38,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           return SocketArchiveNetworkClient.field_s;
         }
         if (param0 < 63) {
-          DefaultTextWidgetRenderer.b((byte) -17);
+          DefaultTextWidgetRenderer.clearWidgetPainterSupportReferences((byte) -17);
         }
         if (!DisplayMode.field_h.tryLoadGroupByName("commonui", 10762)) {
           return IsaacRandom.field_e + " - " + DisplayMode.field_h.getGroupLoadPercentByName("commonui", (byte) 118) + "%";
@@ -600,7 +600,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    public static void b(byte param0) {
+    public static void clearWidgetPainterSupportReferences(byte param0) {
         field_h = null;
         field_b = null;
         field_g = null;
@@ -609,7 +609,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           field_s = null;
           return;
         }
-        DefaultTextWidgetRenderer.a((byte) 33);
+        DefaultTextWidgetRenderer.getStartupLoadingLabel((byte) 33);
         field_k = null;
         field_s = null;
     }

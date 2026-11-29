@@ -24,7 +24,7 @@ final class OfflineStartupSupport {
         }
         AccountCreationResultPanel.field_tb = true;
         if (param0 <= -73) {
-          IndexedSpriteState.a((byte) 110, false);
+          IndexedSpriteState.openLoginPanelWithMode((byte) 110, false);
           IntrusiveDequeCursor.field_g = 0;
           return;
         }

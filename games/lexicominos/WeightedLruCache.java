@@ -20,7 +20,7 @@ final class WeightedLruCache {
           ProgressMessageDialog.field_eb = ProgressMessageDialog.field_eb + 1;
           AccountCreationState.field_b = MidiNoteMask.field_i;
           ResourceArchive.field_e = TileDropComponent.field_h;
-          ob.field_c = ResizableModalDialog.field_K;
+          OrbCoinArtwork.field_c = ResizableModalDialog.field_K;
           ResizableModalDialog.field_K = false;
           NetworkGameClient.field_z = ClientRasterPresenter.field_a;
           LoginCredentialsFactory.field_a = GameAppletShell.field_j;

@@ -152,7 +152,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         RuntimeException decompiledCaughtException = null;
         try {
           if (!this.field_ob) {
-            ReflectionCheckRequest.openAppletRelativePage("tochangedisplayname.ws", -109, RichTextLayout.c(-14047));
+            ReflectionCheckRequest.openAppletRelativePage("tochangedisplayname.ws", -109, RichTextLayout.getHostApplet(-14047));
           } else {
             AccountTextSupport.setAccountDialogResult(56, 3);
             this.closeDialog(true);

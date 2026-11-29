@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qc {
+final class MenuLayoutTables {
     static int[][][] field_b;
     static String[] field_e;
     static int[][][] field_f;
@@ -9,7 +9,7 @@ final class qc {
     static int[] field_c;
     static RgbSprite[] field_d;
 
-    final static void a(int param0, int param1, int param2) {
+    final static void startSessionFade(int param0, int param1, int param2) {
         int var3 = -15 % ((-43 - param2) / 61);
         SpriteGeometry.field_v = 0;
         ArchiveProvider.field_a = param1;

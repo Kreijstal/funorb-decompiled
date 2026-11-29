@@ -5,7 +5,7 @@ final class IntrusiveDeque {
     IntrusiveNode sentinel;
     private IntrusiveNode iterationCursor;
 
-    final static void a(int param0, BitmapFont param1, byte param2, BitmapFont param3) {
+    final static void configureOverlayFonts(int param0, BitmapFont param1, byte param2, BitmapFont param3) {
         try {
           int var4_int = 88 % ((35 - param2) / 55);
           DequeWidgetContainer.field_x = param0;
@@ -92,7 +92,7 @@ final class IntrusiveDeque {
           }
           if (param0 != -11) {
             var5 = (BitmapFont) null;
-            IntrusiveDeque.a(56, (BitmapFont) null, (byte) 99, (BitmapFont) null);
+            IntrusiveDeque.configureOverlayFonts(56, (BitmapFont) null, (byte) 99, (BitmapFont) null);
           }
           if (param1 != 1) {
             stackIn_14_0 = var3_int;

@@ -92,11 +92,11 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               AccountCreationResultPanel.field_sb = param2;
               MenuSelectionInput.field_j = param2;
               AccountRequestState.field_f = param0;
-              PendingPayloadRequest.field_i = RichTextLayout.c(-14047);
+              PendingPayloadRequest.field_i = RichTextLayout.getHostApplet(-14047);
               dupTemp$0 = new PlatformTaskDispatcher(param5, param6, param1, true);
-              jh.field_a = dupTemp$0;
+              AppletRuntimeResources.field_a = dupTemp$0;
               TriangleMesh.field_n = dupTemp$0;
-              var8 = jh.field_a.requestThreadStart((Runnable) (this), false, 1);
+              var8 = AppletRuntimeResources.field_a.requestThreadStart((Runnable) (this), false, 1);
               while (true) {
                 if (var8.status == 0) {
                   BufferedSocket.sleepMillis(0, 10L);
@@ -176,7 +176,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               field_o = (RgbSprite[]) null;
             }
             try {
-              JavaScriptBridge.callWithoutArguments(true, RichTextLayout.c(-14047), "loggedout");
+              JavaScriptBridge.callWithoutArguments(true, RichTextLayout.getHostApplet(-14047), "loggedout");
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3 = decompiledCaughtException;
@@ -270,9 +270,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               exception = (Exception) (Object) decompiledCaughtException;
             }
           }
-          if (jh.field_a != null) {
+          if (AppletRuntimeResources.field_a != null) {
             try {
-              jh.field_a.shutdown(-265);
+              AppletRuntimeResources.field_a.shutdown(-265);
             } catch (java.lang.Exception decompiledCaughtParameter2) {
               decompiledCaughtException = decompiledCaughtParameter2;
               exception = (Exception) (Object) decompiledCaughtException;
@@ -368,7 +368,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         }
     }
 
-    final synchronized void f(int param0) {
+    final synchronized void recreateGameCanvas(int param0) {
         Object var2 = null;
         java.awt.Insets var3 = null;
         int var4 = 0;
@@ -604,7 +604,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var3 < var2.length()) {
-                      stackIn_70_0 = ne.isAsciiDigit((byte) 56, var2.charAt(var3));
+                      stackIn_70_0 = LocalizedStartupState.isAsciiDigit((byte) 56, var2.charAt(var3));
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -675,8 +675,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   }
                 }
                 IntrusiveNodeHashTable.recordMaximumHeapMegabytes((byte) 114);
-                this.f(467);
-                TintedButtonPainter.field_B = AccountRegistrationPanel.a(AccountCreationState.field_d, (byte) 99, AccountCreationResultPanel.field_sb, (java.awt.Component) ((Object) CachedArchiveSource.field_y));
+                this.recreateGameCanvas(467);
+                TintedButtonPainter.field_B = AccountRegistrationPanel.createComponentRasterBuffer(AccountCreationState.field_d, (byte) 99, AccountCreationResultPanel.field_sb, (java.awt.Component) ((Object) CachedArchiveSource.field_y));
                 this.initializeClient(false);
                 SecondaryNodeDeque.field_a = TintedButtonPainter.createFrameClock(65476);
                 do {
@@ -690,14 +690,14 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    jj.field_c = SecondaryNodeDeque.field_a.waitAndCountTicks((byte) 91, DualLinkNode.field_h);
+                    AccountDialogState.field_c = SecondaryNodeDeque.field_a.waitAndCountTicks((byte) 91, DualLinkNode.field_h);
                     stackIn_102_0 = 0;
                   }
                   var3 = stackIn_102_0;
                   do {
-                    if (!(var3 < jj.field_c)) {
+                    if (!(var3 < AccountDialogState.field_c)) {
                       this.renderAppletFrame(24344);
-                      AccountRequestState.postAwtWakeupEvent(CachedArchiveSource.field_y, jh.field_a, 50);
+                      AccountRequestState.postAwtWakeupEvent(CachedArchiveSource.field_y, AppletRuntimeResources.field_a, 50);
                       break;
                     }
                     this.processClientTick(1);
@@ -834,7 +834,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
     public final void windowClosed(java.awt.event.WindowEvent param0) {
     }
 
-    public static void e(int param0) {
+    public static void clearAppletRasterReferences(int param0) {
         try {
           field_a = null;
           field_d = null;

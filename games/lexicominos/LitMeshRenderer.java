@@ -20,7 +20,7 @@ final class LitMeshRenderer {
         int stackIn_26_0 = 0;
         int stackIn_29_0 = 0;
         int stackIn_32_0 = 0;
-        nj stackIn_39_0 = null;
+        LogoMaterial stackIn_39_0 = null;
         int stackIn_44_0 = 0;
         int stackIn_48_0 = 0;
         RuntimeException stackIn_53_0 = null;
@@ -37,7 +37,7 @@ final class LitMeshRenderer {
         int var18 = 0;
         int var19 = 0;
         int var20 = 0;
-        nj var21 = null;
+        LogoMaterial var21 = null;
         int var22 = 0;
         int var23 = 0;
         int var24 = 0;
@@ -83,7 +83,7 @@ final class LitMeshRenderer {
             var61 = var45.field_J;
             ArchiveLoadingProgress.groupBucketedFacesByPriority(0, IntegerDequeNode.field_l, 0, var61, 0);
           } else {
-            AccountServiceResult.a(0);
+            AccountServiceResult.compactFaceDepthBuckets(0);
           }
           var55 = new int[param7.field_A];
           var50 = var55;

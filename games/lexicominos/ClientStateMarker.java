@@ -34,7 +34,7 @@ final class ClientStateMarker {
           return true;
         }
         if (null == ModalDialog.field_H) {
-          ModalDialog.field_H = vl.field_a.requestDirectSocket(nj.field_a, (byte) -58, AccountNameAvailabilityValidator.field_n);
+          ModalDialog.field_H = vl.field_a.requestDirectSocket(LogoMaterial.field_a, (byte) -58, AccountNameAvailabilityValidator.field_n);
         }
         if (0 == ModalDialog.field_H.status) {
           return false;
@@ -54,7 +54,7 @@ final class ClientStateMarker {
         int var4 = Lexicominos.field_L ? 1 : 0;
         RgbSprite var1 = new RgbSprite(540, 140);
         ClientRuntimeException.pushSpriteRasterTarget(var1, 6);
-        MeshRasterState.b();
+        MeshRasterState.syncViewportToRasterClip();
         SoftwareRasterizer.clearRaster();
         PendingIntArrayQuery.field_k = 0;
         StartupLogoRenderer.drawStartupLogoMeshes(0);

@@ -117,7 +117,7 @@ final class SocialUpdateHandler {
               NineSliceFrame.applyPackedSocialOptions(var4, (byte) 63);
               return;
             }
-            HyperlinkWidgetPainter.reportClientError("F1: " + StandardContentDialog.h(-124), (Throwable) null, param0 ^ 14);
+            HyperlinkWidgetPainter.reportClientError("F1: " + StandardContentDialog.formatGamePacketDiagnostics(-124), (Throwable) null, param0 ^ 14);
             ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-45);
             if (param0 != 15) {
               SocialUpdateHandler.clearSocialSupportReferences(35);

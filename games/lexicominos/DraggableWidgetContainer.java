@@ -320,7 +320,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         return 'b';
     }
 
-    final static WidgetThemeAndTooltipStyle a(byte param0) {
+    final static WidgetThemeAndTooltipStyle getDefaultWidgetTheme(byte param0) {
         if (param0 >= 107) {
           if (null == SecondaryNodeDeque.field_d) {
             SecondaryNodeDeque.field_d = new WidgetThemeAndTooltipStyle();

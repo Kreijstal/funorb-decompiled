@@ -13,7 +13,7 @@ abstract class IndexedSpriteState {
     static Random field_a;
     static QuickChatParameterType field_d;
 
-    final static void a(byte param0, boolean param1) {
+    final static void openLoginPanelWithMode(byte param0, boolean param1) {
         AppletCanvasSupport.showLoginPanel(param1, false, 37);
         int var2 = -28 / ((-10 - param0) / 47);
     }
@@ -50,7 +50,7 @@ abstract class IndexedSpriteState {
           var9 = LogoRotationTransform.field_b.get(13);
           return PendingControlRequest.field_i[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + IntroAnimationDecoder.field_c[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
         }
-        IndexedSpriteState.a((byte) 75, false);
+        IndexedSpriteState.openLoginPanelWithMode((byte) 75, false);
         var5Lifetime1 = LogoRotationTransform.field_b.get(2);
         var6Lifetime1 = LogoRotationTransform.field_b.get(1);
         var7Lifetime1 = LogoRotationTransform.field_b.get(11);

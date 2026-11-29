@@ -119,7 +119,7 @@ final class ProgressDialog extends ResizableModalDialog {
         try {
           var4_int = 45 / ((62 - param0) / 60);
           if (DequeWidgetContainer.decodeArchivedSpriteSheet(param2, param3, (byte) -45, param1)) {
-            return ResizableModalDialog.e(false);
+            return ResizableModalDialog.buildFirstDecodedIndexedSprite(false);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

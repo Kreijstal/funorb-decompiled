@@ -17,7 +17,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         field_l = null;
     }
 
-    final static IntegerDequeNode a(int param0, int param1, byte param2, int param3, int param4) {
+    final static IntegerDequeNode packWordRectangle(int param0, int param1, byte param2, int param3, int param4) {
         param3 = -param3 + 11;
         if (param2 == 14) {
           return new IntegerDequeNode(-18 + 18 * ((param0 * 12 + param3) * 12 + param1) + param4 - 1);
@@ -101,7 +101,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final static int e(int param0) {
+    final static int pollAccountServiceHandshake(int param0) {
         try {
           int stackIn_13_0 = 0;
           int stackIn_22_0 = 0;

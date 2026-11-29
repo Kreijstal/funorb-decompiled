@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ob extends DisplayModeController {
+final class OrbCoinArtwork extends DisplayModeController {
     static RgbSprite field_e;
     static String[] field_f;
     static boolean field_c;
@@ -50,7 +50,7 @@ final class ob extends DisplayModeController {
           field_f = null;
           return;
         }
-        ob.clearStaticReferences(119);
+        OrbCoinArtwork.clearStaticReferences(119);
         field_e = null;
         field_d = null;
         field_f = null;

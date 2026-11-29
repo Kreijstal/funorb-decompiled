@@ -262,8 +262,8 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         if (!DualLinkNode.field_k) {
           throw new IllegalStateException();
         }
-        if (jj.field_a != null) {
-          jj.field_a.closeDialog(!param0 ? true : false);
+        if (AccountDialogState.field_a != null) {
+          AccountDialogState.field_a.closeDialog(!param0 ? true : false);
         }
         String var1 = AccountTextSupport.getDefaultLoginIdentifier(param0);
         PackedWordDictionary.field_b = new LoginPanel(var1, (String) null, true, false, false);
@@ -332,7 +332,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-95);
             return;
           }
-          HyperlinkWidgetPainter.reportClientError("LR1: " + StandardContentDialog.h(-93), (Throwable) null, 1);
+          HyperlinkWidgetPainter.reportClientError("LR1: " + StandardContentDialog.formatGamePacketDiagnostics(-93), (Throwable) null, 1);
           ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-42);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -407,7 +407,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return;
         }
         try {
-          DelegatingCanvas.a((byte) 108);
+          DelegatingCanvas.loginAfterAccountCreation((byte) 108);
           this.closeDialog(true);
           if (param2 != 215535458) {
             InteractiveWidget var7 = (InteractiveWidget) null;

@@ -98,10 +98,10 @@ final class StripedProgressWidget extends UiWidget {
         return var3;
     }
 
-    public static void e(int param0) {
+    public static void clearBytePoolAndTextReferences(int param0) {
         if (param0 != 344066273) {
           String var2 = (String) null;
-          StripedProgressWidget.a((String) null, 98);
+          StripedProgressWidget.matchesLocalDisplayName((String) null, 98);
         }
         field_L = null;
         field_B = null;
@@ -139,7 +139,7 @@ final class StripedProgressWidget extends UiWidget {
         }
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean matchesLocalDisplayName(String param0, int param1) {
         RuntimeException var2 = null;
         CharSequence var3 = null;
         boolean stackIn_3_0 = false;
@@ -149,7 +149,7 @@ final class StripedProgressWidget extends UiWidget {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 > -86) {
-            StripedProgressWidget.e(-86);
+            StripedProgressWidget.clearBytePoolAndTextReferences(-86);
           }
           var3 = (CharSequence) ((Object) param0);
           stackIn_3_0 = MusicPatchNode.field_t.equals(ProxyAuthenticationRequiredException.normalizeAccountName(var3, (byte) -48));

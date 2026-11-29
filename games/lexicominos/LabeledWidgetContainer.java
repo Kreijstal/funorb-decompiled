@@ -101,7 +101,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    public static void h(int param0) {
+    public static void clearSessionSupportReferences(int param0) {
         field_M = null;
         field_N = null;
         field_G = null;

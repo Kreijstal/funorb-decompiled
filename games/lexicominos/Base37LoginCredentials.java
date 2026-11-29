@@ -43,7 +43,7 @@ class Base37LoginCredentials extends LoginCredentials {
 
     final static void initializeAccountInterface(boolean param0, ResourceArchive param1, byte param2, ResourceArchive param3, ResourceArchive param4) {
         try {
-          HuffmanCodec.field_c = AccountServiceResult.a((byte) -63, "");
+          HuffmanCodec.field_c = AccountServiceResult.createLoginIdentifier((byte) -63, "");
           HuffmanCodec.field_c.setValidationResult((byte) 121, false);
           RasterState.loadCommonInterfaceAssets(param1, param4, param3, (byte) 109);
           if (param2 != 40) {
@@ -59,7 +59,7 @@ class Base37LoginCredentials extends LoginCredentials {
 
     final static AccountRequestValue createPasswordLoginValue(int param0) {
         int var1 = -90 % ((35 - param0) / 37);
-        return new AccountRequestValue(TextLayout.b(25594), SoundCache.a(-2116060060));
+        return new AccountRequestValue(TextLayout.b(25594), SoundCache.shouldSendAccountPassword(-2116060060));
     }
 
     Base37LoginCredentials(long param0, String param1) {

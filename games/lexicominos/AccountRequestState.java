@@ -12,7 +12,7 @@ final class AccountRequestState {
     static RgbSprite field_c;
     static boolean field_e;
 
-    final static void a(int param0, Random param1, int param2) {
+    final static void pickNextGameplayTrack(int param0, Random param1, int param2) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_10_0 = null;
@@ -51,10 +51,10 @@ final class AccountRequestState {
         throw new IllegalStateException();
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isOfflineMode(byte param0) {
         if (param0 > -101) {
           Random var2 = (Random) null;
-          AccountRequestState.a(-45, (Random) null, 72);
+          AccountRequestState.pickNextGameplayTrack(-45, (Random) null, 72);
         }
         return MeshDepthBuckets.field_d;
     }

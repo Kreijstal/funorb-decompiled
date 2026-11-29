@@ -376,7 +376,7 @@ final class RasterState extends IntrusiveNode {
             for (var6 = 0; var5 > var6; var6++) {
               boolean decompiledFrameCompleted0 = true;
               if (param0.field_h == param1.field_i[param3][var6] &&
-                StripedProgressWidget.a(param1.field_j[param3][var6], -98)) {
+                StripedProgressWidget.matchesLocalDisplayName(param1.field_j[param3][var6], -98)) {
                 for (var7 = 0; var4_int > var7; var7++) {
                   if (param1.field_n[param3][var7 + var4_int * var6] != param0.field_m[var7]) {
                     decompiledFrameCompleted0 = false;

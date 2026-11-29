@@ -136,7 +136,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             if (0 != var7) {
               if (var7 >= 128 &&
                 160 > var7) {
-                var8 = ne.field_d[var7 - 128];
+                var8 = LocalizedStartupState.field_d[var7 - 128];
                 if (var8 == 0) {
                   var8 = 63;
                 }

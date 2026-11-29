@@ -64,7 +64,7 @@ final class AppletCanvasSupport {
         if (ProxyAuthenticationRequiredException.field_d != null) {
           return (java.awt.Container) ((Object) ProxyAuthenticationRequiredException.field_d);
         }
-        return (java.awt.Container) ((Object) RichTextLayout.c(-14047));
+        return (java.awt.Container) ((Object) RichTextLayout.getHostApplet(-14047));
     }
 
     final static boolean isAsciiLetterOrDigit(byte param0, char param1) {
@@ -128,7 +128,7 @@ final class AppletCanvasSupport {
           while (param0 != 0L) {
             var7 = param0;
             param0 = param0 / 37L;
-            var9 = jj.field_b[(int)(-(37L * param0) + var7)];
+            var9 = AccountDialogState.field_b[(int)(-(37L * param0) + var7)];
             if (95 == var9) {
               var10 = -1 + var6.length();
               var6.setCharAt(var10, Character.toUpperCase(var6.charAt(var10)));

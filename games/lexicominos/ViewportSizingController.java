@@ -130,7 +130,7 @@ final class ViewportSizingController {
         this.field_k = AccountCreationResultPanel.field_sb;
         this.field_g.resizeViewport(-26278, this.field_i, this.field_a);
         EditableTextField.field_O = false;
-        FullscreenFocusCanvas var2 = GameMenuController.createFullscreenCanvas(0, this.field_i, this.field_a, 0, 0, jh.field_a);
+        FullscreenFocusCanvas var2 = GameMenuController.createFullscreenCanvas(0, this.field_i, this.field_a, 0, 0, AppletRuntimeResources.field_a);
         if (var2 == null) {
           this.restoreWindowedSize((byte) -110);
         }

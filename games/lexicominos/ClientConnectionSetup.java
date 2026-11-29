@@ -55,7 +55,7 @@ final class ClientConnectionSetup {
             IntroAnimationDecoder.field_b = param7;
             SingleChildWidgetContainer.field_y = param2;
             MidiPcmStream.field_F = param13;
-            nj.field_a = param9;
+            LogoMaterial.field_a = param9;
             if (vl.field_a.field_w != null) {
               try {
                 InteractiveWidget.field_y = new BufferedRandomAccessFile(vl.field_a.field_w, 64, 0);

@@ -32,7 +32,7 @@ final class FallingLetterPiece {
         int var7;
         var7 = Lexicominos.field_L ? 1 : 0;
         var2 = 1;
-        var3 = qc.field_b[this.field_i][this.field_b.field_a];
+        var3 = MenuLayoutTables.field_b[this.field_i][this.field_b.field_a];
         var4 = 0;
         if (param0 != -11498) {
           return false;
@@ -69,7 +69,7 @@ final class FallingLetterPiece {
         int var15;
         var13 = Lexicominos.field_L ? 1 : 0;
         if (!param0) {
-          var14 = qc.field_b[this.field_i][this.field_b.field_a];
+          var14 = MenuLayoutTables.field_b[this.field_i][this.field_b.field_a];
           var3 = var14;
           var15 = 0;
           var4 = var15;
@@ -91,8 +91,8 @@ final class FallingLetterPiece {
           if (var4 < 0) {
             var4 += 32;
           }
-          var5_ref_int__ = qc.field_f[this.field_i][var3_int];
-          var6_ref_db = qc.field_d[var4];
+          var5_ref_int__ = MenuLayoutTables.field_f[this.field_i][var3_int];
+          var6_ref_db = MenuLayoutTables.field_d[var4];
           var7 = (-var6_ref_db.field_p + AlphaWidgetContainer.field_H.field_p) / 2;
           for (var8 = 0; var8 < 4; var8++) {
             var9 = this.field_a.field_a * 24 + var5_ref_int__[var8 * 2];
@@ -298,7 +298,7 @@ final class FallingLetterPiece {
         if (param2 != -15) {
           return false;
         }
-        var10 = qc.field_b[this.field_i][param3 % 4];
+        var10 = MenuLayoutTables.field_b[this.field_i][param3 % 4];
         var5 = var10;
         var6 = 0;
         while (true) {
@@ -335,8 +335,8 @@ final class FallingLetterPiece {
           this.field_b.field_a = 0;
           this.field_a.field_a = 5;
           var2_int = 0;
-          for (var3 = 0; var3 < qc.field_b[this.field_i][this.field_b.field_a].length; var3 += 2) {
-            var2_int = Math.min(var2_int, qc.field_b[this.field_i][this.field_b.field_a][var3]);
+          for (var3 = 0; var3 < MenuLayoutTables.field_b[this.field_i][this.field_b.field_a].length; var3 += 2) {
+            var2_int = Math.min(var2_int, MenuLayoutTables.field_b[this.field_i][this.field_b.field_a][var3]);
           }
           this.field_g.field_a = -var2_int + 18;
         } catch (RuntimeException runtimeException) {
@@ -369,8 +369,8 @@ final class FallingLetterPiece {
           this.field_b.field_a = 0;
           this.field_a.field_a = 5;
           var4_int = 0;
-          for (var5 = 0; var5 < qc.field_b[param1][this.field_b.field_a].length; var5 += 2) {
-            var4_int = Math.min(var4_int, qc.field_b[param1][this.field_b.field_a][var5]);
+          for (var5 = 0; var5 < MenuLayoutTables.field_b[param1][this.field_b.field_a].length; var5 += 2) {
+            var4_int = Math.min(var4_int, MenuLayoutTables.field_b[param1][this.field_b.field_a][var5]);
           }
           this.field_g.field_a = -var4_int + 18;
           return;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jh {
+final class AppletRuntimeResources {
     static int field_c;
     static RgbSprite[] field_b;
     static BinaryBitmapFont field_d;

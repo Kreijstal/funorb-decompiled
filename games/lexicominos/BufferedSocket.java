@@ -124,9 +124,9 @@ final class BufferedSocket implements Runnable {
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               StatefulSpriteWidgetStyle.readPackedRankingRow(var15, -95);
               if (var6_intLifetime1 == 0) {
-                FullscreenFocusCanvas.a(GameMenuController.field_a, 0, BitPacketBuffer.field_s, DraggableWidgetContainer.field_I, var6_intLifetime1, AccountRequestState.field_g);
+                FullscreenFocusCanvas.addRankingRow(GameMenuController.field_a, 0, BitPacketBuffer.field_s, DraggableWidgetContainer.field_I, var6_intLifetime1, AccountRequestState.field_g);
               } else {
-                FullscreenFocusCanvas.a(GameMenuController.field_a, 0, BitPacketBuffer.field_s, DraggableWidgetContainer.field_I, var6_intLifetime1, AccountRequestState.field_g);
+                FullscreenFocusCanvas.addRankingRow(GameMenuController.field_a, 0, BitPacketBuffer.field_s, DraggableWidgetContainer.field_I, var6_intLifetime1, AccountRequestState.field_g);
               }
             }
             DirectByteStorage.sortAndLimitRankingEntries((byte) 83, var5);
@@ -142,7 +142,7 @@ final class BufferedSocket implements Runnable {
               var19[0][1 + 4 * var10] = DropTargetWidgetContainer.field_D[var11];
               var19[0][2 + var10 * 4] = FullscreenNoticeType.field_a[var11];
               var19[0][var10 * 4 + 3] = MidiPcmStream.field_N[var11];
-              if (StripedProgressWidget.a(ByteArrayPoolSupport.field_a[var11], -113) &&
+              if (StripedProgressWidget.matchesLocalDisplayName(ByteArrayPoolSupport.field_a[var11], -113) &&
                 FullscreenNoticeType.field_a[var11] + (DropTargetWidgetContainer.field_D[var11] + MidiPcmStream.field_N[var11]) == 0) {
                 var6[0][var10] = null;
                 var10--;
@@ -160,7 +160,7 @@ final class BufferedSocket implements Runnable {
               var19[1][1 + 4 * var14] = DropTargetWidgetContainer.field_D[var11Lifetime1];
               var19[1][2 + 4 * var14] = FullscreenNoticeType.field_a[var11Lifetime1];
               var19[1][var14 * 4 + 3] = MidiPcmStream.field_N[var11Lifetime1];
-              if (StripedProgressWidget.a(ByteArrayPoolSupport.field_a[var11Lifetime1], -101) &&
+              if (StripedProgressWidget.matchesLocalDisplayName(ByteArrayPoolSupport.field_a[var11Lifetime1], -101) &&
                 0 == MidiPcmStream.field_N[var11Lifetime1] + FullscreenNoticeType.field_a[var11Lifetime1] + DropTargetWidgetContainer.field_D[var11Lifetime1]) {
                 var6[1][var14] = null;
                 var14--;

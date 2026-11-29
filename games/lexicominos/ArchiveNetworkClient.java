@@ -44,10 +44,10 @@ abstract class ArchiveNetworkClient {
         int var1;
         int var2;
         var2 = Lexicominos.field_L ? 1 : 0;
-        jj.field_d = null;
+        AccountDialogState.field_d = null;
         AccountRequestValue.field_d = false;
         if (DualLinkNode.field_k) {
-          jj.field_a.showConnectionFailure(15);
+          AccountDialogState.field_a.showConnectionFailure(15);
           if (param0 == 50) {
             return;
           }
@@ -57,13 +57,13 @@ abstract class ArchiveNetworkClient {
         var1 = BufferedRandomAccessFile.field_l;
         if (var1 > 0) {
           if (var1 == 1) {
-            jj.field_d = WordBoardDictionary.field_d;
+            AccountDialogState.field_d = WordBoardDictionary.field_d;
           } else {
-            jj.field_d = MouseInputHandler.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, PendingIntArrayQuery.field_m, false);
+            AccountDialogState.field_d = MouseInputHandler.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, PendingIntArrayQuery.field_m, false);
           }
-          jj.field_d = LoginCredentialsFactory.joinText(new CharSequence[]{(CharSequence) ((Object) jj.field_d), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) StrongCacheEntry.field_u)}, 0);
+          AccountDialogState.field_d = LoginCredentialsFactory.joinText(new CharSequence[]{(CharSequence) ((Object) AccountDialogState.field_d), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) StrongCacheEntry.field_u)}, 0);
         }
-        jj.field_a.closeDialog(true);
+        AccountDialogState.field_a.closeDialog(true);
         vg.a(113);
         if (param0 == 50) {
           return;

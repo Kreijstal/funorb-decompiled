@@ -8,7 +8,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     static RgbSprite field_H;
     int field_E;
 
-    final static void a(byte param0) {
+    final static void requestReconnectOverlay(byte param0) {
         if (IntrusiveDequeCursor.field_g == 10) {
           ClientConnectionSetup.beginReconnectFlow(-128);
           IntrusiveDequeCursor.field_g = 11;

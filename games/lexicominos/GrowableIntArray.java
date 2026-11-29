@@ -75,7 +75,7 @@ final class GrowableIntArray {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
         try {
-          IntrusiveDeque.a(param5, param8, (byte) 115, param0);
+          IntrusiveDeque.configureOverlayFonts(param5, param8, (byte) 115, param0);
           if (param12 != 0) {
             field_b = (String) null;
           }

@@ -16,8 +16,8 @@ final class FieldValidationState {
           AccountRequestValue.field_d = false;
           SectorCacheStore.field_g = false;
           int var3_int = 38 / ((-9 - param1) / 61);
-          if (null != jj.field_a &&
-            jj.field_a.field_D) {
+          if (null != AccountDialogState.field_a &&
+            AccountDialogState.field_a.field_D) {
             var4 = 1;
             if (param0 != 8) {
             } else {
@@ -40,7 +40,7 @@ final class FieldValidationState {
               if (StatefulSpriteWidgetStyle.field_w) {
                 param2 = GradientPanelPainter.field_u;
               }
-              jj.field_a.showResult(-109, param0, param2);
+              AccountDialogState.field_a.showResult(-109, param0, param2);
             }
             if (param0 != 256) {
               if (param0 == 10) {

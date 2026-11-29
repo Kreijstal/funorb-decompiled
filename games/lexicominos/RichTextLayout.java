@@ -73,12 +73,12 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static java.applet.Applet c(int param0) {
+    final static java.applet.Applet getHostApplet(int param0) {
         if (ArchiveSourceManager.field_b != null) {
           return ArchiveSourceManager.field_b;
         }
         if (param0 != -14047) {
-          RichTextLayout.c(7);
+          RichTextLayout.getHostApplet(7);
           return (java.applet.Applet) ((Object) DelayedGamePacket.field_j);
         }
         return (java.applet.Applet) ((Object) DelayedGamePacket.field_j);

@@ -72,7 +72,7 @@ final class vg {
         if (param0 <= 100) {
           field_b = 110;
           if (StandardContentDialog.field_fb == null) {
-            StandardContentDialog.field_fb = new ProgressDialog(CachedArchiveSource.field_A, jj.field_d);
+            StandardContentDialog.field_fb = new ProgressDialog(CachedArchiveSource.field_A, AccountDialogState.field_d);
             CachedArchiveSource.field_A.showDialog(-14579, StandardContentDialog.field_fb);
             return;
           }
@@ -83,7 +83,7 @@ final class vg {
           CachedArchiveSource.field_A.showDialog(-14579, StandardContentDialog.field_fb);
           return;
         }
-        StandardContentDialog.field_fb = new ProgressDialog(CachedArchiveSource.field_A, jj.field_d);
+        StandardContentDialog.field_fb = new ProgressDialog(CachedArchiveSource.field_A, AccountDialogState.field_d);
         CachedArchiveSource.field_A.showDialog(-14579, StandardContentDialog.field_fb);
     }
 

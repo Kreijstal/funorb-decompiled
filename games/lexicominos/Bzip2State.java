@@ -40,7 +40,7 @@ final class Bzip2State {
     static int[] field_G;
     static String field_d;
 
-    final static LoginMethod[] b(byte param0) {
+    final static LoginMethod[] getSupportedLoginMethods(byte param0) {
         int var1 = -103 / ((10 - param0) / 62);
         return new LoginMethod[]{NameSuggestionsPanel.field_J, GuestPlayConfirmationForm.field_B, IntHashTable.field_b};
     }

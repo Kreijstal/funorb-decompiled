@@ -125,10 +125,10 @@ final class GameOverlayRenderer {
                 stackIn_16_0 = SpriteGeometry.field_t.length;
               }
               var7 = stackIn_16_0;
-              if (qc.field_e.length < ByteStorage.field_a.length) {
+              if (MenuLayoutTables.field_e.length < ByteStorage.field_a.length) {
                 stackIn_19_0 = ByteStorage.field_a.length;
               } else {
-                stackIn_19_0 = qc.field_e.length;
+                stackIn_19_0 = MenuLayoutTables.field_e.length;
               }
               var8 = stackIn_19_0;
               if (6 <= var3 &&
@@ -142,10 +142,10 @@ final class GameOverlayRenderer {
               }
               if (var7 + 7 <= var3 &&
                 var8 + (7 + var7) > var3) {
-                if (qc.field_e.length <= -var7 - 7 + var3) {
+                if (MenuLayoutTables.field_e.length <= -var7 - 7 + var3) {
                   stackIn_32_0 = "";
                 } else {
-                  stackIn_32_0 = qc.field_e[-var7 + (-7 + var3)];
+                  stackIn_32_0 = MenuLayoutTables.field_e[-var7 + (-7 + var3)];
                 }
                 var6 = stackIn_32_0;
               }
@@ -155,7 +155,7 @@ final class GameOverlayRenderer {
             }
             stackIn_37_0 = var6;
             stackIn_38_1 = !(var4 < 0);
-            var7Lifetime1 = FullscreenStatusDialog.a(stackIn_37_0, stackIn_38_1, 0);
+            var7Lifetime1 = FullscreenStatusDialog.measureMenuTextWidth(stackIn_37_0, stackIn_38_1, 0);
             var8Lifetime1 = -(var7Lifetime1 >> 1) + CrossfadingMidiPcmStream.field_D;
             if (var4 >= 0) {
               if (RichTextWidget.field_H.field_d != var4) {
@@ -166,7 +166,7 @@ final class GameOverlayRenderer {
               var9 = stackIn_43_0;
               var1_int = var1_int + DisplayMode.field_l;
               if (var9 != null) {
-                var9.drawFrame(var1_int, (FullscreenFrameSupport.field_b << 1) + CheckboxLabelPainter.field_g, var7Lifetime1 + (jh.field_e << 1), var8Lifetime1 - jh.field_e, -1160208572);
+                var9.drawFrame(var1_int, (FullscreenFrameSupport.field_b << 1) + CheckboxLabelPainter.field_g, var7Lifetime1 + (AppletRuntimeResources.field_e << 1), var8Lifetime1 - AppletRuntimeResources.field_e, -1160208572);
               }
               var1_int = var1_int + FullscreenFrameSupport.field_b;
             }

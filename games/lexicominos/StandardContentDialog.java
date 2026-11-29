@@ -20,7 +20,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         field_eb = null;
     }
 
-    final static String h(int param0) {
+    final static String formatGamePacketDiagnostics(int param0) {
         int var2 = 0;
         String var1;
         int var3;
@@ -71,7 +71,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         }
     }
 
-    final static byte[] a(int param0, String param1) {
+    final static byte[] readSharedTextResource(int param0, String param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

@@ -48,7 +48,7 @@ final class TileDropComponent extends IntrusiveNode {
           }
           if (null == param0.field_b) {
           }
-          DisplayNameSelectionPanel.a(param0, 0);
+          DisplayNameSelectionPanel.appendBoundedChatHistory(param0, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

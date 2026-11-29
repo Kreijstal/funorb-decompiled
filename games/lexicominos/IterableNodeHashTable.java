@@ -39,7 +39,7 @@ final class IterableNodeHashTable implements Iterable {
         field_e = null;
     }
 
-    final static boolean a(byte param0) {
+    final static boolean pollKeyboardEvent(byte param0) {
         Object var1 = null;
         Object var1_ref = null;
         Throwable var2 = null;
@@ -51,7 +51,7 @@ final class IterableNodeHashTable implements Iterable {
             return false;
           }
           if (param0 != -72) {
-            IterableNodeHashTable.a((byte) 25);
+            IterableNodeHashTable.pollKeyboardEvent((byte) 25);
           }
           MouseInputHandler.field_b = StrongCacheEntry.field_x[TextFieldValidator.field_h];
           IsaacRandom.field_b = Bzip2State.field_q[TextFieldValidator.field_h];

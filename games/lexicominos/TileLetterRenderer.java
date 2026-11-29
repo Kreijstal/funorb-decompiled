@@ -61,7 +61,7 @@ final class TileLetterRenderer {
           return;
         }
         try {
-          jl.field_a.addLast(param2 + 105, param0);
+          AchievementSubmissionQueue.field_a.addLast(param2 + 105, param0);
           PendingAchievementQuery.writeRequestPacketWithChecksum(param1, param0, 1);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "eh.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');

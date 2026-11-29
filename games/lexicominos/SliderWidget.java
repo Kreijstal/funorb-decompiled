@@ -133,7 +133,7 @@ final class SliderWidget extends InteractiveWidget {
 
     final static void requestClientLoadingOverlay(int param0, int param1, byte param2, BitmapFont param3, int param4, int param5, int param6, int param7, int param8, RgbSprite[] param9, RgbSprite[] param10) {
         try {
-          AlphaWidgetContainer.a((byte) 46);
+          AlphaWidgetContainer.requestReconnectOverlay((byte) 46);
           int var11_int = -27 % ((param2 + 35) / 52);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "wi.D(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + (param9 != null ? "{...}" : "null") + ',' + (param10 != null ? "{...}" : "null") + ')');

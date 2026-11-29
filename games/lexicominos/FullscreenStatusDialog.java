@@ -72,7 +72,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static int a(String param0, boolean param1, int param2) {
+    final static int measureMenuTextWidth(String param0, boolean param1, int param2) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_5_0 = 0;
@@ -179,7 +179,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static String a(boolean param0, boolean param1, int param2, boolean param3) {
+    final static String getSavePromptLeadIn(boolean param0, boolean param1, int param2, boolean param3) {
         int var4 = 0;
         if (param0) {
           var4 += 4;

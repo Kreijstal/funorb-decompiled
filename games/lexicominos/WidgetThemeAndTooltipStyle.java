@@ -29,7 +29,7 @@ final class WidgetThemeAndTooltipStyle {
         int var7_int = 0;
         StatefulSpriteWidgetStyle var6 = null;
         StatefulSpriteWidgetStyle var7 = null;
-        ib discarded$0 = null;
+        DialWidgetPainter discarded$0 = null;
         SliderWidgetPainter discarded$1 = null;
         StatefulSpriteWidgetStyle var8 = null;
         RgbSprite[] var9 = null;
@@ -77,10 +77,10 @@ final class WidgetThemeAndTooltipStyle {
           var6.field_p = 0;
           var7 = new StatefulSpriteWidgetStyle(var4, true);
           var7.field_p = 0;
-          var7.setFrameSpritesForAllStates(ConfirmedEmailAvailabilityValidator.a(8947848, 4), (byte) -112);
-          var7.createStateStyle(false, 1).setFrameSprites((byte) -119, ConfirmedEmailAvailabilityValidator.a(11184810, 4)).setTextColor(2236962, (byte) -86);
+          var7.setFrameSpritesForAllStates(ConfirmedEmailAvailabilityValidator.createSingleTileFrame(8947848, 4), (byte) -112);
+          var7.createStateStyle(false, 1).setFrameSprites((byte) -119, ConfirmedEmailAvailabilityValidator.createSingleTileFrame(11184810, 4)).setTextColor(2236962, (byte) -86);
           this.field_b = (WidgetRenderer) ((Object) new CheckboxLabelPainter(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
-          discarded$0 = new ib(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
+          discarded$0 = new DialWidgetPainter(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new SliderWidgetPainter(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulSpriteWidgetStyle();
           var18.copyStyleTo(var8, false);
@@ -164,14 +164,14 @@ final class WidgetThemeAndTooltipStyle {
             } else {
               var12 = var8;
             }
-            if (ob.field_f == null) {
-              ob.field_f = new String[16];
+            if (OrbCoinArtwork.field_f == null) {
+              OrbCoinArtwork.field_f = new String[16];
             }
-            var11Lifetime1 = this.field_p.wrapText(param3, new int[]{var12}, ob.field_f);
+            var11Lifetime1 = this.field_p.wrapText(param3, new int[]{var12}, OrbCoinArtwork.field_f);
             var10 = var10 + var7 * (-1 + var11Lifetime1);
             var9 = 0;
             for (var13Lifetime2 = 0; var13Lifetime2 < var11Lifetime1; var13Lifetime2++) {
-              var14 = this.field_p.stringWidth(ob.field_f[var13Lifetime2]);
+              var14 = this.field_p.stringWidth(OrbCoinArtwork.field_f[var13Lifetime2]);
               if (var14 > var9) {
                 var9 = var14;
               }

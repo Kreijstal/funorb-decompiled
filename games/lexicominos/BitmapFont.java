@@ -56,7 +56,7 @@ abstract class BitmapFont extends DualLinkNode {
         if (param0 == null) {
           return 0;
         }
-        ob.resizeBuilderWithPadding(0, field_r, (byte) 22, ' ');
+        OrbCoinArtwork.resizeBuilderWithPadding(0, field_r, (byte) 22, ' ');
         var4 = 0;
         var5 = 0;
         var6 = -1;

@@ -75,7 +75,7 @@ final class ClientRuntimeException extends RuntimeException {
     final static void showLoadingProgressDialog(boolean param0, float param1, String param2, boolean param3) {
         try {
           if (null == StandardContentDialog.field_fb) {
-            StandardContentDialog.field_fb = new ProgressDialog(CachedArchiveSource.field_A, jj.field_d);
+            StandardContentDialog.field_fb = new ProgressDialog(CachedArchiveSource.field_A, AccountDialogState.field_d);
             CachedArchiveSource.field_A.showDialog(-14579, StandardContentDialog.field_fb);
           }
           StandardContentDialog.field_fb.setProgress(param0, param2, 125, param1);

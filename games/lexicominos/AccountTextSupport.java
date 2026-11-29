@@ -72,7 +72,7 @@ final class AccountTextSupport {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param2 = ne.replaceCharacter('_', "", param2, (byte) -127);
+          param2 = LocalizedStartupState.replaceCharacter('_', "", param2, (byte) -127);
           var3 = DualLinkDeque.reverseString(param2, (byte) -79);
           if (param0 != 120) {
             var4 = (byte[]) null;

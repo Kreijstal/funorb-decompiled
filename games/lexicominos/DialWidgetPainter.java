@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ib implements WidgetRenderer {
+final class DialWidgetPainter implements WidgetRenderer {
     static IndexedSprite[] field_a;
     static String field_i;
     private int field_k;
@@ -64,10 +64,10 @@ final class ib implements WidgetRenderer {
         if (!param0) {
           return;
         }
-        ib.clearStaticReferences(true);
+        DialWidgetPainter.clearStaticReferences(true);
     }
 
-    final static void a(int param0, int[] param1, int param2, int param3, int param4) {
+    final static void blendFlatHalfOpacitySpan(int param0, int[] param1, int param2, int param3, int param4) {
         int var8 = 0;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -107,7 +107,7 @@ final class ib implements WidgetRenderer {
         }
     }
 
-    ib(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    DialWidgetPainter(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         try {
           this.field_h = param6;
           this.field_k = param5;

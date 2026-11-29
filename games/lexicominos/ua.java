@@ -319,7 +319,7 @@ final class ua {
         try {
           if (HuffmanCodec.field_c.hasValidationResult(12) &&
             !param0.equals(HuffmanCodec.field_c.getIdentifier(false))) {
-            HuffmanCodec.field_c = AccountServiceResult.a((byte) -63, param0);
+            HuffmanCodec.field_c = AccountServiceResult.createLoginIdentifier((byte) -63, param0);
           }
           if (param1 <= 51) {
             field_a = -117;

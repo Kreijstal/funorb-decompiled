@@ -19,7 +19,7 @@ final class OverlayMenuInput {
         try {
           var1_int = 0;
           var2 = 0;
-          while (IterableNodeHashTable.a((byte) -72)) {
+          while (IterableNodeHashTable.pollKeyboardEvent((byte) -72)) {
             RichTextWidget.field_H.handleVerticalNavigation((byte) -43);
             if (RichTextWidget.field_H.isClickOrConfirmRequested(true)) {
               var1_int = 1;
@@ -29,7 +29,7 @@ final class OverlayMenuInput {
             }
             var2 = 1;
           }
-          RichTextWidget.field_H.updatePointerSelection(MusicPatchEnvelope.a(LoginCredentialsFactory.field_a, param0 + 59719, ProxyAuthenticationRequiredException.field_a), MusicPatchEnvelope.a(AccountCreationState.field_b, 29532, ResourceArchive.field_e), param0 ^ -30202);
+          RichTextWidget.field_H.updatePointerSelection(MusicPatchEnvelope.findOverlayOptionAt(LoginCredentialsFactory.field_a, param0 + 59719, ProxyAuthenticationRequiredException.field_a), MusicPatchEnvelope.findOverlayOptionAt(AccountCreationState.field_b, 29532, ResourceArchive.field_e), param0 ^ -30202);
           if (RichTextWidget.field_H.isClickOrConfirmRequested(true)) {
             var1_int = 1;
           }

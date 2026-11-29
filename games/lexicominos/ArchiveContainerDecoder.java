@@ -89,7 +89,7 @@ final class ArchiveContainerDecoder {
         if (param2 != 0) {
           return 118;
         }
-        return ka.a(2);
+        return AccountDialogInput.pollAccountDialogResult(2);
     }
 
     static {

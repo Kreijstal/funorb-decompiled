@@ -403,8 +403,8 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     }
 
     final static void showEmailLoginForm(int param0) {
-        if (null != jj.field_a) {
-          jj.field_a.closeDialog(true);
+        if (null != AccountDialogState.field_a) {
+          AccountDialogState.field_a.closeDialog(true);
         }
         StartupProgressRenderer.field_a = new DisplayNameSelectionPanel();
         PasswordFieldPainter.field_x.replaceContent(122, StartupProgressRenderer.field_a);
@@ -420,21 +420,21 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          qc.field_c[5] = qc.field_c[5] + 43;
-          qc.field_a[5] = new int[]{2};
+          MenuLayoutTables.field_c[5] = MenuLayoutTables.field_c[5] + 43;
+          MenuLayoutTables.field_a[5] = new int[]{2};
           vg.field_d[5] = new GameMenuController(param0, 5);
-          qc.field_a[1] = new int[]{21, 2};
+          MenuLayoutTables.field_a[1] = new int[]{21, 2};
           vg.field_d[1] = new GameMenuController(param0, 1);
           if (param1 < 108) {
             SocketArchiveNetworkClient.clearMenuSupportArrays((byte) 68);
           }
           if (0 < AppletCanvasSupport.field_c &&
-            TriangleMesh.isPlatformFullscreenAvailable(jh.field_a, -104)) {
-            qc.field_a[2] = new int[]{6, 4, 7, 10, 8, 11};
-            qc.field_c[2] = -(43 * qc.field_a[2].length / 2) + 225;
+            TriangleMesh.isPlatformFullscreenAvailable(AppletRuntimeResources.field_a, -104)) {
+            MenuLayoutTables.field_a[2] = new int[]{6, 4, 7, 10, 8, 11};
+            MenuLayoutTables.field_c[2] = -(43 * MenuLayoutTables.field_a[2].length / 2) + 225;
             vg.field_d[2] = new GameMenuController(param0, 2);
-            qc.field_a[14] = new int[]{19, 4, 7, 10, 8, 20};
-            qc.field_c[14] = -(qc.field_a[14].length * 43 / 2) + 225;
+            MenuLayoutTables.field_a[14] = new int[]{19, 4, 7, 10, 8, 20};
+            MenuLayoutTables.field_c[14] = -(MenuLayoutTables.field_a[14].length * 43 / 2) + 225;
             vg.field_d[14] = new GameMenuController(param0, 14);
             return;
           }

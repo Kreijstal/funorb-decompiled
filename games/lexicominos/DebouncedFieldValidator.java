@@ -14,7 +14,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           return MusicPatchEnvelope.field_a;
         }
         if (!(rf.correctedCurrentTimeMillis(0) >= this.field_a + 350L)) {
-          return jj.field_e;
+          return AccountDialogState.field_e;
         }
         if (param0 > 114) {
           return this.evaluateValidationStatus(true);
@@ -142,7 +142,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
             var6 = var6 | 16;
           }
           SpriteGeometry.field_q.writeByte(var6, -1);
-          var7 = ArchiveSourceManager.readSavedAppletSettings(RichTextLayout.c(-14047), (byte) -28);
+          var7 = ArchiveSourceManager.readSavedAppletSettings(RichTextLayout.getHostApplet(-14047), (byte) -28);
           if (var7 == null) {
             var7 = "";
           }

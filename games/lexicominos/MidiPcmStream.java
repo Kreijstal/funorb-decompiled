@@ -625,7 +625,7 @@ final class MidiPcmStream extends PcmStream {
               }
               break;
             }
-            IntrusiveNodeHashTable.a((byte) -126, var4, param0);
+            IntrusiveNodeHashTable.writeGameSubmission((byte) -126, var4, param0);
             var4 = (PendingGameSubmission) (AccountRequestState.field_b.nextForward(2));
           } while (var3 == 0);
           var5 = (PendingIntArrayQuery) (PendingGameQueryQueue.field_a.beginForward(true));
@@ -777,7 +777,7 @@ final class MidiPcmStream extends PcmStream {
           var2 = var28.readUnsignedByte(true);
           if (var2 != 0) {
             if (var2 != 1) {
-              HyperlinkWidgetPainter.reportClientError("HS1: " + StandardContentDialog.h(param0 - 117), (Throwable) null, 1);
+              HyperlinkWidgetPainter.reportClientError("HS1: " + StandardContentDialog.formatGamePacketDiagnostics(param0 - 117), (Throwable) null, 1);
               ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-70);
               if (var26 == 0) {
                 return;
@@ -894,7 +894,7 @@ final class MidiPcmStream extends PcmStream {
                         }
                       }
                       if (var21 != null &&
-                        StripedProgressWidget.a(var21, -105)) {
+                        StripedProgressWidget.matchesLocalDisplayName(var21, -105)) {
                         var8[1][var13] = SliderWidgetPainter.field_c;
                         var9[1][var13] = null;
                         var10[1][var13] = var22;

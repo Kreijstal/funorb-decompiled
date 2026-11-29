@@ -182,7 +182,7 @@ class InteractiveWidget extends UiWidget {
     }
 
     final static void initializeAccountDialogs(int param0) {
-        DequeWidgetContainer.field_z = DraggableWidgetContainer.a((byte) 115);
+        DequeWidgetContainer.field_z = DraggableWidgetContainer.getDefaultWidgetTheme((byte) 115);
         CachedArchiveSource.field_A = new ModalDialogHost();
         if (param0 == 1) {
           AppletCanvasSupport.showLoginPanel(true, true, 37);

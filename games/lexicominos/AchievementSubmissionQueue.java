@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jl {
+final class AchievementSubmissionQueue {
     static IntrusiveDeque field_a;
     static boolean field_c;
     static String[] field_b;
@@ -17,7 +17,7 @@ final class jl {
         field_a = null;
     }
 
-    final static void a(String param0, byte param1) {
+    final static void requestAccountPage(String param0, byte param1) {
         try {
           int var2_int = -48 / ((0 - param1) / 37);
           ArchiveRequest.field_q = param0;

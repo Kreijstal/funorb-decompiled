@@ -9,7 +9,7 @@ final class QuickChatParameterType {
         SpriteGeometry.field_t = null;
         ArchiveProvider.field_b = null;
         FieldValidationState.field_e = false;
-        qc.field_e = null;
+        MenuLayoutTables.field_e = null;
         if (param0 != 9) {
           return;
         }

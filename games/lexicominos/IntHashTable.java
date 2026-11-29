@@ -18,7 +18,7 @@ final class IntHashTable {
         }
         if (var2 >= 128 &&
           160 > var2) {
-          var3 = ne.field_d[-128 + var2];
+          var3 = LocalizedStartupState.field_d[-128 + var2];
           if (var3 == 0) {
             var3 = 63;
           }

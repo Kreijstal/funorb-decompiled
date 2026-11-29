@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ka {
+final class AccountDialogInput {
     static String field_a;
 
-    final static void a(int param0, int param1) {
+    final static void notifyAppletResize(int param0, int param1) {
         try {
           Throwable decompiledCaughtException = null;
           Throwable var2 = null;
           try {
             if (param1 != -27844) {
-              ka.a(-22);
+              AccountDialogInput.pollAccountDialogResult(-22);
             }
-            JavaScriptBridge.callWithArguments(RichTextLayout.c(-14047), 22347, "resizing", new Object[]{new Integer(param0)});
+            JavaScriptBridge.callWithArguments(RichTextLayout.getHostApplet(-14047), 22347, "resizing", new Object[]{new Integer(param0)});
           } catch (java.lang.Throwable decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var2 = decompiledCaughtException;
@@ -29,7 +29,7 @@ final class ka {
         field_a = null;
     }
 
-    final static int a(int param0) {
+    final static int pollAccountDialogResult(int param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -44,7 +44,7 @@ final class ka {
         try {
           CachedArchiveSource.field_A.processPointerInput(NanoFrameTimer.field_g, true, TileFallConstraint.field_m, (byte) 124);
           CachedArchiveSource.field_A.advanceDialogs(true);
-          while (IterableNodeHashTable.a((byte) -72)) {
+          while (IterableNodeHashTable.pollKeyboardEvent((byte) -72)) {
             CachedArchiveSource.field_A.processKeyInput((byte) 86, IsaacRandom.field_b, MouseInputHandler.field_b);
           }
           if (param0 != 2) {

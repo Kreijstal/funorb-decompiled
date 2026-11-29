@@ -110,7 +110,7 @@ class GradientPanelPainter extends DefaultTextWidgetRenderer {
             DefaultTextWidgetRenderer.field_g[0] = 5;
           } else if (ResourceArchive.field_a != 2) {
             if (ResourceArchive.field_a == 3) {
-              if (jh.field_a.privilegedTasksEnabled) {
+              if (AppletRuntimeResources.field_a.privilegedTasksEnabled) {
                 var3_int = PendingControlRequest.wrapBalancedText(CachedArchiveSource.field_r, PendingLookupQuery.field_i, (byte) 91, GameAppletShell.field_m, DequeWidgetContainer.field_x);
               } else {
                 var3_int = PendingControlRequest.wrapBalancedText(CachedArchiveSource.field_r, PendingLookupQuery.field_i, (byte) 91, OverlayMenuInput.field_a, DequeWidgetContainer.field_x);
@@ -183,8 +183,8 @@ class GradientPanelPainter extends DefaultTextWidgetRenderer {
             }
             SpriteGeometry.field_t = new String[var4];
             ArrayBlockSupport.copyObjectRange(CachedArchiveSource.field_r, 0, SpriteGeometry.field_t, 0, var4);
-            qc.field_e = new String[-1 + (-var4 + var3_int)];
-            ArrayBlockSupport.copyObjectRange(CachedArchiveSource.field_r, 1 + var4, qc.field_e, 0, -1 + var3_int - var4);
+            MenuLayoutTables.field_e = new String[-1 + (-var4 + var3_int)];
+            ArrayBlockSupport.copyObjectRange(CachedArchiveSource.field_r, 1 + var4, MenuLayoutTables.field_e, 0, -1 + var3_int - var4);
             var4 = -1;
             var3_int = PendingControlRequest.wrapBalancedText(CachedArchiveSource.field_r, PendingLookupQuery.field_i, (byte) 91, MouseInputHandler.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, SingleChildWidgetContainer.field_z, false), DequeWidgetContainer.field_x);
             for (var5 = 0; var5 < var3_int; var5++) {
@@ -207,8 +207,8 @@ class GradientPanelPainter extends DefaultTextWidgetRenderer {
               stackIn_29_0 = ArchiveProvider.field_b.length;
             }
             var5 = stackIn_29_0;
-            if (qc.field_e.length >= ByteStorage.field_a.length) {
-              stackIn_32_0 = qc.field_e.length;
+            if (MenuLayoutTables.field_e.length >= ByteStorage.field_a.length) {
+              stackIn_32_0 = MenuLayoutTables.field_e.length;
             } else {
               stackIn_32_0 = ByteStorage.field_a.length;
             }
@@ -260,7 +260,7 @@ class GradientPanelPainter extends DefaultTextWidgetRenderer {
           for (var5Lifetime1 = 0; var5Lifetime1 < MouseWheelInput.field_g.length; var5Lifetime1++) {
             stackIn_87_0 = MouseWheelInput.field_g[var5Lifetime1];
             stackIn_88_1 = !(AccountTextSupport.field_a[var5Lifetime1] < 0);
-            var6Lifetime1 = FullscreenStatusDialog.a(stackIn_87_0, stackIn_88_1, 0);
+            var6Lifetime1 = FullscreenStatusDialog.measureMenuTextWidth(stackIn_87_0, stackIn_88_1, 0);
             if (var6Lifetime1 > var3_intLifetime1) {
               var3_intLifetime1 = var6Lifetime1;
             }
@@ -270,15 +270,15 @@ class GradientPanelPainter extends DefaultTextWidgetRenderer {
             var5_ref_String__ = var11;
             for (var6Lifetime2 = 0; var11.length > var6Lifetime2; var6Lifetime2++) {
               var12 = var11[var6Lifetime2];
-              var8Lifetime1 = FullscreenStatusDialog.a(var12, false, 0);
+              var8Lifetime1 = FullscreenStatusDialog.measureMenuTextWidth(var12, false, 0);
               if (var8Lifetime1 > var3_intLifetime1) {
                 var3_intLifetime1 = var8Lifetime1;
               }
             }
-            var5_ref_String__Lifetime1 = qc.field_e;
+            var5_ref_String__Lifetime1 = MenuLayoutTables.field_e;
             for (var6Lifetime2Lifetime1 = 0; var5_ref_String__Lifetime1.length > var6Lifetime2Lifetime1; var6Lifetime2Lifetime1++) {
               var13 = var5_ref_String__Lifetime1[var6Lifetime2Lifetime1];
-              var8Lifetime1Lifetime1 = FullscreenStatusDialog.a(var13, false, 0);
+              var8Lifetime1Lifetime1 = FullscreenStatusDialog.measureMenuTextWidth(var13, false, 0);
               if (var8Lifetime1Lifetime1 > var3_intLifetime1) {
                 var3_intLifetime1 = var8Lifetime1Lifetime1;
               }
@@ -305,13 +305,13 @@ class GradientPanelPainter extends DefaultTextWidgetRenderer {
             if (var7Lifetime1 < 0) {
               var6Lifetime3 = var6Lifetime3 + SocialContactEntry.field_fb;
             } else {
-              var8Lifetime2 = FullscreenStatusDialog.a(MouseWheelInput.field_g[var5Lifetime3], true, 0);
+              var8Lifetime2 = FullscreenStatusDialog.measureMenuTextWidth(MouseWheelInput.field_g[var5Lifetime3], true, 0);
               var9 = -(var8Lifetime2 >> 1) + CrossfadingMidiPcmStream.field_D;
               var6Lifetime3 = var6Lifetime3 + DisplayMode.field_l;
               DisplayNameValidator.field_a[var5Lifetime3] = new int[4];
-              DisplayNameValidator.field_a[var5Lifetime3][0] = -jh.field_e + var9;
+              DisplayNameValidator.field_a[var5Lifetime3][0] = -AppletRuntimeResources.field_e + var9;
               DisplayNameValidator.field_a[var5Lifetime3][1] = var6Lifetime3;
-              DisplayNameValidator.field_a[var5Lifetime3][2] = (jh.field_e << 1) + var8Lifetime2;
+              DisplayNameValidator.field_a[var5Lifetime3][2] = (AppletRuntimeResources.field_e << 1) + var8Lifetime2;
               var6Lifetime3 = var6Lifetime3 + (CheckboxLabelPainter.field_g + DisplayMode.field_l + (FullscreenFrameSupport.field_b << 1));
               DisplayNameValidator.field_a[var5Lifetime3][3] = CheckboxLabelPainter.field_g + (FullscreenFrameSupport.field_b << 1);
             }
@@ -320,7 +320,7 @@ class GradientPanelPainter extends DefaultTextWidgetRenderer {
           if (ResourceArchive.field_a == 2) {
             RichTextWidget.field_H.initializeSelection(0, param1, -1, -1);
           } else {
-            RichTextWidget.field_H.initializeSelection(0, param1, MusicPatchEnvelope.a(AccountCreationState.field_b, 29532, ResourceArchive.field_e), 0);
+            RichTextWidget.field_H.initializeSelection(0, param1, MusicPatchEnvelope.findOverlayOptionAt(AccountCreationState.field_b, 29532, ResourceArchive.field_e), 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

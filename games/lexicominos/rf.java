@@ -210,7 +210,7 @@ final class rf {
               rf.a(48);
             }
             if (0 != param1) {
-              var6 = ne.field_d;
+              var6 = LocalizedStartupState.field_d;
               var2 = var6;
               for (var3 = 0; var3 < var6.length; var3++) {
                 var4 = var6[var3];

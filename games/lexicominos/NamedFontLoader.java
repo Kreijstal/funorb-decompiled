@@ -71,10 +71,10 @@ final class NamedFontLoader {
     final static void processAccountDialogInput(int param0, boolean param1) {
         if (!param1) {
           field_a = (char[]) null;
-          ka.a(2);
+          AccountDialogInput.pollAccountDialogResult(2);
           return;
         }
-        ka.a(2);
+        AccountDialogInput.pollAccountDialogResult(2);
     }
 
     final static PalettedBitmapFont loadCoverageBitmapFontByName(ResourceArchive param0, String param1, String param2, ResourceArchive param3, int param4) {

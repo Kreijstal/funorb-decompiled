@@ -9,7 +9,7 @@ final class IntrusiveNodeHashTable {
     private int field_d;
     private IntrusiveNode field_e;
 
-    final static void a(int param0, boolean param1) {
+    final static void startLoopingSoundEffect(int param0, boolean param1) {
         PcmSampleStream var2;
         PcmSampleStream stackIn_4_0 = null;
         boolean stackIn_5_1 = false;
@@ -130,7 +130,7 @@ final class IntrusiveNodeHashTable {
         field_a = null;
     }
 
-    final static int a(int param0, CharSequence param1) {
+    final static int hashCp1252Text(int param0, CharSequence param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -252,7 +252,7 @@ final class IntrusiveNodeHashTable {
         }
     }
 
-    final static void a(byte param0, PendingGameSubmission param1, int param2) {
+    final static void writeGameSubmission(byte param0, PendingGameSubmission param1, int param2) {
         int var4 = 0;
         BitPacketBuffer var5 = SpriteGeometry.field_q;
         var5.writeCipheredByte(param2, 0);

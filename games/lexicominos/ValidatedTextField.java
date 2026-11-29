@@ -75,8 +75,8 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             BitPacketBuffer var4 = (BitPacketBuffer) null;
             ValidatedTextField.decodeStartupLogoMaterials((BitPacketBuffer) null, -73);
           }
-          if (jj.field_a != null) {
-            jj.field_a.closeDialog(true);
+          if (AccountDialogState.field_a != null) {
+            AccountDialogState.field_a.closeDialog(true);
           }
           PackedWordDictionary.field_b = new LoginPanel(param2, param1, false, true, true);
           PasswordFieldPainter.field_x.replaceContent(120, PackedWordDictionary.field_b);
@@ -85,9 +85,9 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static nj[] decodeStartupLogoMaterials(BitPacketBuffer param0, int param1) {
+    final static LogoMaterial[] decodeStartupLogoMaterials(BitPacketBuffer param0, int param1) {
         int var5 = 0;
-        nj[] stackIn_13_0 = null;
+        LogoMaterial[] stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -95,8 +95,8 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
-        nj[] var4 = null;
-        nj var6 = null;
+        LogoMaterial[] var4 = null;
+        LogoMaterial var6 = null;
         int var6_int = 0;
         int var7 = 0;
         String var8 = null;
@@ -111,10 +111,10 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             var8 = (String) null;
             ValidatedTextField.replaceAccountPanelWithLogin((byte) 101, (String) null, (String) null);
           }
-          var4 = new nj[var3];
+          var4 = new LogoMaterial[var3];
           for (var5 = 0; var5 < var3; var5++) {
             if (MidiPcmStream.readBooleanBit(true, param0)) {
-              var6 = new nj();
+              var6 = new LogoMaterial();
               param0.readBits(24, 26527);
               param0.readBits(24, 26527);
               var6.field_c = param0.readBits(24, 26527);

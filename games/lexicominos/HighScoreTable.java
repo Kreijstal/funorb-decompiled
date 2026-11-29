@@ -70,7 +70,7 @@ final class HighScoreTable extends IntrusiveNode {
           }
           if (!FullscreenExitController.field_b &&
             RankingRequestQueue.field_b > CachedArchiveSource.field_m &&
-            ob.field_c) {
+            OrbCoinArtwork.field_c) {
             CachedArchiveSource.field_m = 0;
             WordTileAnimation.field_r = Base37LoginCredentials.field_e;
             WeightedLruCache.field_g = ProxySocketConnector.field_e;

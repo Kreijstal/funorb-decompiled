@@ -65,7 +65,7 @@ abstract class ByteStorage {
         }
     }
 
-    final static void a(int param0, int param1, boolean param2, int param3, int param4, int param5, int param6) {
+    final static void sortRankingRowIndices(int param0, int param1, boolean param2, int param3, int param4, int param5, int param6) {
         int var11 = 0;
         int incrementValue$0 = 0;
         int stackIn_25_0 = 0;
@@ -121,8 +121,8 @@ abstract class ByteStorage {
                 }
               }
             }
-            ByteStorage.a(param0, param1, param2, -86, param4, var9, var8);
-            ByteStorage.a(param0, var8, param2, -122, var10, param5, param6);
+            ByteStorage.sortRankingRowIndices(param0, param1, param2, -86, param4, var9, var8);
+            ByteStorage.sortRankingRowIndices(param0, var8, param2, -122, var10, param5, param6);
             return;
           }
           for (var7_intLifetime1 = param6 - 1; param1 < var7_intLifetime1; var7_intLifetime1--) {
@@ -143,7 +143,7 @@ abstract class ByteStorage {
         }
     }
 
-    final static void a(int param0, int param1, String param2, String[] param3) {
+    final static void completeAccountCreationRequest(int param0, int param1, String param2, String[] param3) {
         int var5 = 0;
         boolean stackIn_11_0 = false;
         RuntimeException stackIn_15_0 = null;

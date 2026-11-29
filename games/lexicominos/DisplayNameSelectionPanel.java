@@ -195,7 +195,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           vg.field_b = -1;
           if (param1 != 20) {
             ChatMessage var3 = (ChatMessage) null;
-            DisplayNameSelectionPanel.a((ChatMessage) null, -73);
+            DisplayNameSelectionPanel.appendBoundedChatHistory((ChatMessage) null, -73);
           }
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "r.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -236,7 +236,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static void a(ChatMessage param0, int param1) {
+    final static void appendBoundedChatHistory(ChatMessage param0, int param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;

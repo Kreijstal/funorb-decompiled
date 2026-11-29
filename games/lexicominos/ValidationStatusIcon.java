@@ -40,7 +40,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
 
     final String getTooltipText(int param0) {
         if (param0 <= 121) {
-          ValidationStatusIcon.i(55);
+          ValidationStatusIcon.requestAccountDialogAction(55);
           if (this.field_m) {
             return this.field_E.getValidationMessage((byte) 102);
           }
@@ -86,7 +86,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    final static void i(int param0) {
+    final static void requestAccountDialogAction(int param0) {
         if (param0 != -29115) {
           return;
         }
@@ -127,7 +127,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         int var5 = (this.field_j >> 1) + this.field_t + param2;
         int var6 = this.field_o + (param1 + (this.field_v >> 1));
         FieldValidationState var8 = this.field_E.getValidationStatus((byte) 116);
-        if (jj.field_e == var8) {
+        if (AccountDialogState.field_e == var8) {
           var15 = BufferedRandomAccessFile.field_b[0];
           var9 = var15.field_r << 1;
           var10 = var15.field_x << 1;

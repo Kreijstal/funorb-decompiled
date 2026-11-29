@@ -9,7 +9,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     static String field_D;
     private InteractiveWidget field_G;
 
-    final static void b(int param0, int param1) {
+    final static void playSoundEffect(int param0, int param1) {
         if (!(FullscreenNoticeType.field_e >= 0)) {
           return;
         }

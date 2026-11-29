@@ -152,14 +152,14 @@ final class HalfBlendTriangleRasterizer {
                         var18 = -var17 + (MeshRasterState.field_f - 1);
                       }
                       if (var17 >= 0) {
-                        ib.a(var17 + var16Lifetime2, param2, var18, param3, -109);
+                        DialWidgetPainter.blendFlatHalfOpacitySpan(var17 + var16Lifetime2, param2, var18, param3, -109);
                       } else {
-                        ib.a(var16Lifetime2, param2, var17 + var18, param3, -106);
+                        DialWidgetPainter.blendFlatHalfOpacitySpan(var16Lifetime2, param2, var17 + var18, param3, -106);
                       }
                     } else {
                       if (var17 >= 0 &&
                         var17 < MeshRasterState.field_f) {
-                        ib.a(var17 + var16Lifetime2, param2, var18, param3, -74);
+                        DialWidgetPainter.blendFlatHalfOpacitySpan(var17 + var16Lifetime2, param2, var18, param3, -74);
                       }
                     }
                   }
@@ -230,14 +230,14 @@ final class HalfBlendTriangleRasterizer {
                     var17Lifetime1 = -1 + (-var16Lifetime1 + MeshRasterState.field_f);
                   }
                   if (var16Lifetime1 >= 0) {
-                    ib.a(var15Lifetime1 + var16Lifetime1, param2, var17Lifetime1, param3, -94);
+                    DialWidgetPainter.blendFlatHalfOpacitySpan(var15Lifetime1 + var16Lifetime1, param2, var17Lifetime1, param3, -94);
                   } else {
-                    ib.a(var15Lifetime1, param2, var17Lifetime1 + var16Lifetime1, param3, -81);
+                    DialWidgetPainter.blendFlatHalfOpacitySpan(var15Lifetime1, param2, var17Lifetime1 + var16Lifetime1, param3, -81);
                   }
                 } else {
                   if (var16Lifetime1 >= 0 &&
                     var16Lifetime1 < MeshRasterState.field_f) {
-                    ib.a(var15Lifetime1 + var16Lifetime1, param2, var17Lifetime1, param3, -49);
+                    DialWidgetPainter.blendFlatHalfOpacitySpan(var15Lifetime1 + var16Lifetime1, param2, var17Lifetime1, param3, -49);
                   }
                 }
               }

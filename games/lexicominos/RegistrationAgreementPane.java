@@ -22,7 +22,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           if (this.field_E != param4) {
             return;
           }
-          DelegatingCanvas.a((byte) 95);
+          DelegatingCanvas.loginAfterAccountCreation((byte) 95);
           this.field_F.closeDialog(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -80,7 +80,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         return "</col></u>";
     }
 
-    final static String g(int param0) {
+    final static String readServerMessageText(int param0) {
         if (param0 != 0) {
           return (String) null;
         }
@@ -100,17 +100,17 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
             field_C = 110;
           }
           if (param2 == 0) {
-            jl.a("terms.ws", (byte) -95);
+            AchievementSubmissionQueue.requestAccountPage("terms.ws", (byte) -95);
             return;
           }
           if (param2 == 1) {
-            jl.a("privacy.ws", (byte) 102);
+            AchievementSubmissionQueue.requestAccountPage("privacy.ws", (byte) 102);
             return;
           }
           if (param2 != 2) {
             return;
           }
-          jl.a("conduct.ws", (byte) 127);
+          AchievementSubmissionQueue.requestAccountPage("conduct.ws", (byte) 127);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

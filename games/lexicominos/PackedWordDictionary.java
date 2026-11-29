@@ -154,18 +154,18 @@ final class PackedWordDictionary {
             stackIn_5_0 = 0;
             return stackIn_5_0;
           }
-          ne.field_a.payload = param0[param2];
-          ne.field_a.position = param1;
+          LocalizedStartupState.field_a.payload = param0[param2];
+          LocalizedStartupState.field_a.position = param1;
           var5_int = 255 & param3;
           var6 = -1;
           var7 = -1;
           while (var6 < var5_int) {
-            var7 = ne.field_a.readVarInt((byte) -109);
+            var7 = LocalizedStartupState.field_a.readVarInt((byte) -109);
             if (var7 != 0) {
               var6++;
               continue;
             }
-            var6 = var6 + (1 + ne.field_a.readVarInt((byte) -93));
+            var6 = var6 + (1 + LocalizedStartupState.field_a.readVarInt((byte) -93));
           }
           stackIn_12_0 = var7;
           return stackIn_12_0;

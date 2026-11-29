@@ -170,7 +170,7 @@ final class WordBoard {
         while (var3 != null) {
           DualLinkNode.decodePackedWordRectangle(12, var11, var3);
           var5 = var11[2] * var11[3];
-          var6 = ib.field_g[var5] * this.field_l;
+          var6 = DialWidgetPainter.field_g[var5] * this.field_l;
           this.field_a = this.field_a - (var6 << 5);
           this.field_J = this.field_J + var6;
           this.field_R = this.field_R + (var6 << 5);
@@ -483,7 +483,7 @@ final class WordBoard {
               this.field_y = this.field_m.findCompletedBoardWords(this.field_w, 17161);
               this.field_t = this.field_t + this.field_y.size(param0 + 1);
               if (this.field_y.size(param0 + 1) != 0) {
-                GuestPlayConfirmationForm.b(0, 100);
+                GuestPlayConfirmationForm.playSoundEffect(0, 100);
                 this.field_l = this.field_l + this.field_y.size(2);
                 if (BitPacketBuffer.field_l.length <= this.field_l) {
                   this.field_l = BitPacketBuffer.field_l.length - 1;
@@ -557,7 +557,7 @@ final class WordBoard {
                   if (var10 >= 8) {
                     var10 = 7;
                   }
-                  GuestPlayConfirmationForm.b(var10, 100);
+                  GuestPlayConfirmationForm.playSoundEffect(var10, 100);
                 }
                 this.field_n = 50;
                 var10Lifetime1 = 100;
@@ -578,7 +578,7 @@ final class WordBoard {
                     this.field_d = this.field_d + 1;
                     this.field_s = 0;
                     if ((this.field_d & 1) == 1) {
-                      AccountRequestState.a(1000000 + this.field_d * 40000 - 40000, this.field_I, -104);
+                      AccountRequestState.pickNextGameplayTrack(1000000 + this.field_d * 40000 - 40000, this.field_I, -104);
                     }
                   }
                   if (this.field_d == 5) {
@@ -713,7 +713,7 @@ final class WordBoard {
                       if (this.field_F[var5][var6Lifetime1] == 0 &&
                         var3 == 0) {
                         var3 = 1;
-                        GuestPlayConfirmationForm.b(1, 100);
+                        GuestPlayConfirmationForm.playSoundEffect(1, 100);
                       }
                     }
                   }
@@ -730,7 +730,7 @@ final class WordBoard {
                 this.field_n = this.field_n + 1;
                 if ((438 <= this.field_n) &&
                   (decompiledFrameRemainder1 = (-1 == this.field_b))) {
-                  if (AccountRequestState.a((byte) -112)) {
+                  if (AccountRequestState.isOfflineMode((byte) -112)) {
                     stackIn_218_0 = ((MouseWheelInput.field_a | this.field_J) == 0) ? 0 : 6;
                     var5 = stackIn_218_0;
                     this.field_u.startMenuTransition((byte) 88, false, var5, var5);
@@ -835,7 +835,7 @@ final class WordBoard {
             }
             this.setBoardPhase((byte) stackIn_74_1, stackIn_75_2);
             this.field_g = this.field_Q;
-            GuestPlayConfirmationForm.b(8, param0 + 99);
+            GuestPlayConfirmationForm.playSoundEffect(8, param0 + 99);
           }
           this.field_W = this.field_W - 1;
           this.field_R = this.field_R + this.field_g.field_i;
@@ -889,7 +889,7 @@ final class WordBoard {
         if (this.field_h) {
           return;
         }
-        if (AccountRequestState.a((byte) -102)) {
+        if (AccountRequestState.isOfflineMode((byte) -102)) {
           DialogTransitionPhase.field_b.addLast(104, new PendingAchievementSubmission(param2, param1, this.field_U, this.field_P, this.field_W, this.field_N));
         } else {
           ChatPacketDecoder.queueAchievementSubmission(this.field_N, 11803, this.field_W, this.field_P, param1, param2, 4, this.field_U);
@@ -981,7 +981,7 @@ final class WordBoard {
             var12 += 12;
             var11Lifetime1 = var11Lifetime1 + TileFallConstraint.field_h.charWidth('1');
           }
-          this.field_j.addFirst(-111, new FloatingScoreLabel(ib.field_g[var10] * this.field_l, var11Lifetime1, var12));
+          this.field_j.addFirst(-111, new FloatingScoreLabel(DialWidgetPainter.field_g[var10] * this.field_l, var11Lifetime1, var12));
           var4 = (IntegerDequeNode) (this.field_y.nextForward(param0 - 19074));
         }
         stackIn_20_0Lifetime1 = param0;
@@ -1044,7 +1044,7 @@ final class WordBoard {
         int stackIn_38_0Lifetime1;
         int stackIn_38_1Lifetime1;
         var9 = Lexicominos.field_L ? 1 : 0;
-        ob.field_d.draw(0, 0);
+        OrbCoinArtwork.field_d.draw(0, 0);
         if (this.field_g == null) {
           var13 = "LOADING";
           var3_ref_String = "LANGUAGE...";
@@ -1191,7 +1191,7 @@ final class WordBoard {
         if (~this.field_r == ~this.field_J) {
           BitPacketBuffer.field_o[2].setLoopCount(0);
         } else {
-          IntrusiveNodeHashTable.a(2, true);
+          IntrusiveNodeHashTable.startLoopingSoundEffect(2, true);
         }
         if (param0 != 2) {
           this.nextBoundedBoardRandomInt(101, 119);
@@ -1361,7 +1361,7 @@ final class WordBoard {
           var4 = 413 - param0[0] * 24;
           stackIn_4_0 = (param0[2] != 1) ? 0 : 3;
           var5 = stackIn_4_0;
-          jj.field_f[var5].draw(var3_int, var4);
+          AccountDialogState.field_f[var5].draw(var3_int, var4);
           stackIn_7_0 = (param0[2] == 1) ? 0 : 24;
           var6 = stackIn_7_0;
           if (param1 != 371) {
@@ -1379,9 +1379,9 @@ final class WordBoard {
           for (var9 = 1; var9 < (var8 - 1); var9++) {
             var3_int = var3_int + var6;
             var4 = var4 + var7;
-            jj.field_f[1 + var5].draw(var3_int, var4);
+            AccountDialogState.field_f[1 + var5].draw(var3_int, var4);
           }
-          jj.field_f[2 + var5].draw(var3_int + var6, var7 + var4);
+          AccountDialogState.field_f[2 + var5].draw(var3_int + var6, var7 + var4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1523,7 +1523,7 @@ final class WordBoard {
             } else {
               if (var3Lifetime1 == 4) {
                 if (this.field_J > 0 &&
-                  !AccountRequestState.a((byte) -115) &&
+                  !AccountRequestState.isOfflineMode((byte) -115) &&
                   this.field_b == -1 &&
                   !this.field_h) {
                   AccountRequestState.field_d = GrowableIntArray.queueHighScoreSubmission(65526, 9, this.field_i, 3, this.field_f, (byte) 56, this.field_R, new int[]{64 * this.field_J + this.field_m.field_i}, this.field_a);

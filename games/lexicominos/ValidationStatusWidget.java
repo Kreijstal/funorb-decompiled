@@ -38,7 +38,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    final static void g(boolean param0) {
+    final static void configureClientKeyCodeTable(boolean param0) {
         DialogMessagePane.field_K[61] = 27;
         DialogMessagePane.field_K[93] = 43;
         if (!param0) {
@@ -94,12 +94,12 @@ final class ValidationStatusWidget extends RichTextWidget {
         return (String) null;
     }
 
-    public static void a(byte param0) {
+    public static void clearLoginLayoutReferences(byte param0) {
         field_T = null;
         field_R = null;
         field_P = null;
         if (param0 < 64) {
-          ValidationStatusWidget.g(false);
+          ValidationStatusWidget.configureClientKeyCodeTable(false);
         }
     }
 
@@ -121,7 +121,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         FieldValidationState var6Lifetime1;
         var13 = Lexicominos.field_L ? 1 : 0;
         var6 = this.field_N.getValidationStatus((byte) 125);
-        if (var6 != jj.field_e &&
+        if (var6 != AccountDialogState.field_e &&
           BufferedRandomAccessFile.field_q != var6) {
           var5 = this.field_N.getValidationMessage((byte) 100);
           if (var5 == null) {
@@ -139,7 +139,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var8 = (TextWidgetRenderer) ((Object) this.field_i);
         var9 = param2 + this.field_t;
         var10 = var8.getTextOriginY((UiWidget) (this), param0 ^ -20231, param1) + (var8.getTextLayout((UiWidget) (this), (byte) 101).getLayoutHeight(0) >> 1);
-        if (var6Lifetime1 == jj.field_e) {
+        if (var6Lifetime1 == AccountDialogState.field_e) {
           var18 = BufferedRandomAccessFile.field_b[0];
           var11 = var18.field_r << 1;
           var12 = var18.field_x << 1;
