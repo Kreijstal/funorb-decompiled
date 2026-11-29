@@ -12,24 +12,24 @@ final class sa {
     static String field_h;
     static int field_c;
 
-    final static ij[] a(int param0, IntrusiveDeque param1) {
+    final static TileDropComponent[] a(int param0, IntrusiveDeque param1) {
         int incrementValue$0 = 0;
-        ij[] stackIn_17_0 = null;
+        TileDropComponent[] stackIn_17_0 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
         RuntimeException decompiledCaughtException = null;
-        ij[] var2 = null;
+        TileDropComponent[] var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
-        ij var4 = null;
+        TileDropComponent var4 = null;
         mk var5 = null;
         int var6 = 0;
         var6 = Lexicominos.field_L ? 1 : 0;
         try {
-          var2 = new ij[param1.size(2)];
+          var2 = new TileDropComponent[param1.size(2)];
           var3 = param0;
-          var4 = (ij) (param1.beginForward(true));
+          var4 = (TileDropComponent) (param1.beginForward(true));
           while (null != var4) {
             var4.field_i = var3;
             incrementValue$0 = var3;
@@ -57,7 +57,7 @@ final class sa {
               }
               var5 = (mk) (var4.field_k.nextForward(param0 ^ 2));
             }
-            var4 = (ij) (param1.nextForward(2));
+            var4 = (TileDropComponent) (param1.nextForward(2));
           }
           stackIn_17_0 = var2;
           return stackIn_17_0;

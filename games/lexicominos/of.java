@@ -15,10 +15,10 @@ final class of {
         }
     }
 
-    final static IntrusiveDeque a(char[][] param0, int param1, ij param2) {
+    final static IntrusiveDeque a(char[][] param0, int param1, TileDropComponent param2) {
         int var7 = 0;
         int var10 = 0;
-        ij stackIn_12_0 = null;
+        TileDropComponent stackIn_12_0 = null;
         IntrusiveDeque stackIn_20_0 = null;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
@@ -29,20 +29,20 @@ final class of {
         RuntimeException var3 = null;
         int var4 = 0;
         int var5 = 0;
-        ij[] var6 = null;
+        TileDropComponent[] var6 = null;
         int var8 = 0;
-        ij var9 = null;
-        ij var11 = null;
+        TileDropComponent var9 = null;
+        TileDropComponent var11 = null;
         int var12 = 0;
         IntrusiveDeque var13 = null;
-        ij var14 = null;
+        TileDropComponent var14 = null;
         var12 = Lexicominos.field_L ? 1 : 0;
         try {
           var13 = new IntrusiveDeque();
           var13.addLast(param1 ^ 118, param2);
           var4 = param0.length;
           var5 = param0[param1].length;
-          var6 = new ij[var4];
+          var6 = new TileDropComponent[var4];
           for (var7 = 0; var7 < var5; var7++) {
             var8 = -1;
             var9 = param2;
@@ -53,17 +53,17 @@ final class of {
                 if (var10 > 0 &&
                   var6[var10 - 1] != null) {
                   if (var14 != null) {
-                    stackIn_12_0 = var14.a(param1 ^ 23446, var6[-1 + var10]);
+                    stackIn_12_0 = var14.mergeTileComponents(param1 ^ 23446, var6[-1 + var10]);
                   } else {
                     stackIn_12_0 = var6[-1 + var10];
                   }
                   var11 = stackIn_12_0;
                 }
                 if (var11 == null) {
-                  var11 = new ij();
+                  var11 = new TileDropComponent();
                   var13.addLast(111, var11);
                 }
-                var11.a(var9, var7, -1009900016, var10, var10 - var8 - 1);
+                var11.addTileAndFallConstraint(var9, var7, -1009900016, var10, var10 - var8 - 1);
                 var9 = var11;
                 var6[var10] = var11;
                 var8 = var10;

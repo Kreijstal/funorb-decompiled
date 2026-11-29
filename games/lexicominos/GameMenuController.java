@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class sg {
+final class GameMenuController {
     int field_b;
     private int field_j;
     static int field_a;
@@ -20,7 +20,7 @@ final class sg {
     static FullscreenNoticeType field_i;
     static String field_f;
 
-    private final void a(int param0) {
+    private final void handleMenuKeyEvent(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -51,7 +51,7 @@ final class sg {
             }
           }
           if (param0 != -17253) {
-            this.a(true, false);
+            this.initializeMenuSelection(true, false);
           }
           if (this.field_d != 3 &&
             this.field_d != 12 &&
@@ -194,7 +194,7 @@ final class sg {
         try {
           param0.setFocusTraversalKeysEnabled(false);
           if (param1 != 2) {
-            sg.a(false);
+            GameMenuController.isGuestMode(false);
           }
           param0.addKeyListener(AccountNameAvailabilityValidator.field_l);
           param0.addFocusListener(AccountNameAvailabilityValidator.field_l);
@@ -213,7 +213,7 @@ final class sg {
         }
     }
 
-    private final void a(byte param0, int param1, int param2) {
+    private final void drawTutorialControlHighlight(byte param0, int param1, int param2) {
         try {
           SoftwareRasterizer.drawRoundedRectangleOutline(param2, param1, 40, 40, 6, 12845056);
           int var4_int = 22 / ((param0 - 2) / 34);
@@ -225,7 +225,7 @@ final class sg {
         }
     }
 
-    private final void a(boolean param0, int param1) {
+    private final void drawAchievementDetails(boolean param0, int param1) {
         int stackIn_5_0 = 0;
         int stackIn_10_0 = 0;
         int stackIn_16_0 = 0;
@@ -276,10 +276,10 @@ final class sg {
           var8 = 58 + var7;
           if (var5 == 0) {
             KeyboardInputHandler.field_a.drawCentred(ProgressMessageDialog.field_mb, 155, var8, 16711680, -1);
-            this.a(ArchiveIndex.field_u, 0, 91, var8);
+            this.drawBrightnessLimitedSprite(ArchiveIndex.field_u, 0, 91, var8);
           } else {
             KeyboardInputHandler.field_a.drawCentred(ni.field_c, 155, var8, 0, -1);
-            this.a(ef.field_d[this.field_e], 0, 91, var8);
+            this.drawBrightnessLimitedSprite(ef.field_d[this.field_e], 0, 91, var8);
           }
           var8 = var8 + (128 + KeyboardInputHandler.field_a.field_E);
           var9 = hc.field_ib[this.field_e];
@@ -365,7 +365,7 @@ final class sg {
         }
     }
 
-    private final void a(int param0, boolean param1, int param2) {
+    private final void handleMenuOptionInput(int param0, boolean param1, int param2) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int stackIn_187_0 = 0;
@@ -380,8 +380,8 @@ final class sg {
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
-        sg var7 = null;
-        sg var8 = null;
+        GameMenuController var7 = null;
+        GameMenuController var8 = null;
         var6 = Lexicominos.field_L ? 1 : 0;
         try {
           boolean decompiledFrameRemainder0 = true;
@@ -425,7 +425,7 @@ final class sg {
                                 }
                               }
                               var8 = vg.field_d[-1 + this.field_d];
-                              var8.field_c.initializeSelection(0, param1, var8.a(bk.field_b, ResourceArchive.field_e, 640), var4_int);
+                              var8.field_c.initializeSelection(0, param1, var8.findMenuOptionAt(bk.field_b, ResourceArchive.field_e, 640), var4_int);
                             }
                           } else {
                             this.field_k.a((byte) 120, param1, 12, this.field_g);
@@ -466,7 +466,7 @@ final class sg {
                                               MatchingFieldValidator.a(256, 92);
                                             }
                                             if (this.field_c.isPointerHeld(-1)) {
-                                              var4_int = this.a(bk.field_b, ResourceArchive.field_e, (byte) 95);
+                                              var4_int = this.getSliderValueAt(bk.field_b, ResourceArchive.field_e, (byte) 95);
                                               if (0 <= var4_int) {
                                                 MatchingFieldValidator.a(var4_int, 107);
                                               }
@@ -498,7 +498,7 @@ final class sg {
                                                   }
                                                   if (this.field_c.isActivationRequested(0) &&
                                                     param1) {
-                                                    var4_int = this.a(false, ProxyAuthenticationRequiredException.field_a, ef.field_a, -89);
+                                                    var4_int = this.findDifficultySelectorSegmentAt(false, ProxyAuthenticationRequiredException.field_a, ef.field_a, -89);
                                                     if (var4_int != -1) {
                                                       LabeledWidgetContainer.field_I = var4_int;
                                                     }
@@ -556,7 +556,7 @@ final class sg {
                                                 CrossfadingMidiPcmStream.field_n.setVolume(0, 256);
                                               }
                                               if (this.field_c.isPointerHeld(-1)) {
-                                                var4_int = this.a(bk.field_b, ResourceArchive.field_e, (byte) 95);
+                                                var4_int = this.getSliderValueAt(bk.field_b, ResourceArchive.field_e, (byte) 95);
                                                 if (var4_int >= 0) {
                                                   CrossfadingMidiPcmStream.field_n.setVolume(0, var4_int);
                                                 }
@@ -674,7 +674,7 @@ final class sg {
                               }
                             }
                             var7 = vg.field_d[this.field_d + 1];
-                            var7.field_c.initializeSelection(0, param1, var7.a(bk.field_b, ResourceArchive.field_e, 640), var4_int);
+                            var7.field_c.initializeSelection(0, param1, var7.findMenuOptionAt(bk.field_b, ResourceArchive.field_e, 640), var4_int);
                           }
                         } else {
                           this.field_k.a((byte) 119, param1, 13, this.field_g);
@@ -736,20 +736,20 @@ final class sg {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearMenuSupportReferences(int param0) {
         try {
           field_i = null;
           field_f = null;
           field_l = null;
           if (param0 != 0) {
-            sg.b(80);
+            GameMenuController.clearMenuSupportReferences(80);
           }
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "sg.I(" + param0 + ')');
         }
     }
 
-    private final int b(byte param0, int param1) {
+    private final int getMenuOptionY(byte param0, int param1) {
         int stackIn_2_0 = 0;
         int stackIn_8_0 = 0;
         int stackIn_12_0 = 0;
@@ -807,7 +807,7 @@ final class sg {
         }
     }
 
-    private final void b(boolean param0, int param1) {
+    private final void drawAchievementGrid(boolean param0, int param1) {
         int var11 = 0;
         int stackIn_5_0 = 0;
         int stackIn_12_0 = 0;
@@ -930,7 +930,7 @@ final class sg {
         }
     }
 
-    private final boolean a(int param0, int param1) {
+    private final boolean isMenuOptionVisible(int param0, int param1) {
         int discarded$1 = 0;
         RuntimeException var3 = null;
         RuntimeException decompiledCaughtException = null;
@@ -938,7 +938,7 @@ final class sg {
           if (param1 == 0) {
             return true;
           }
-          discarded$1 = this.a((byte) -126, -123);
+          discarded$1 = this.getMenuOptionX((byte) -126, -123);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -947,7 +947,7 @@ final class sg {
         }
     }
 
-    private final int b(int param0, int param1) {
+    private final int getMenuOptionHeight(int param0, int param1) {
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -964,7 +964,7 @@ final class sg {
         }
     }
 
-    final static hc a(byte param0, String param1) {
+    final static hc findSecondaryContactByName(byte param0, String param1) {
         String var2 = null;
         hc var3 = null;
         String var4 = null;
@@ -1027,7 +1027,7 @@ final class sg {
         }
     }
 
-    private final int a(int param0, int param1, byte param2) {
+    private final int getSliderValueAt(int param0, int param1, byte param2) {
         int discarded$1 = 0;
         int var4_int = 0;
         int stackIn_14_0 = 0;
@@ -1038,7 +1038,7 @@ final class sg {
         RuntimeException var4 = null;
         try {
           if (param2 != 95) {
-            discarded$1 = this.a((byte) 81, 21);
+            discarded$1 = this.getMenuOptionX((byte) 81, 21);
           }
           var4_int = GameAppletShell.field_b[param1 * 640 + param0];
           if (param0 < 0 ||
@@ -1073,7 +1073,7 @@ final class sg {
         }
     }
 
-    final void a(boolean param0, boolean param1) {
+    final void initializeMenuSelection(boolean param0, boolean param1) {
         RuntimeException runtimeException = null;
         int var3_int = 0;
         java.awt.Component var4 = null;
@@ -1092,12 +1092,12 @@ final class sg {
           }
           if (!param1) {
             var4 = (java.awt.Component) null;
-            sg.attachKeyboardListeners((java.awt.Component) null, -7);
+            GameMenuController.attachKeyboardListeners((java.awt.Component) null, -7);
           }
           if (this.field_d == 3) {
             var3_int = 1;
           }
-          this.field_c.initializeSelection(0, param0, this.a(bk.field_b, ResourceArchive.field_e, 640), var3_int);
+          this.field_c.initializeSelection(0, param0, this.findMenuOptionAt(bk.field_b, ResourceArchive.field_e, 640), var3_int);
           this.field_h = -1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1107,7 +1107,7 @@ final class sg {
         }
     }
 
-    private final void a(int param0, int param1, int param2, RgbSprite param3, int param4) {
+    private final void drawBrightnessLimitedSpriteWithAlpha(int param0, int param1, int param2, RgbSprite param3, int param4) {
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -1178,7 +1178,7 @@ final class sg {
         }
     }
 
-    private final void a(RgbSprite param0, int param1, int param2, int param3) {
+    private final void drawBrightnessLimitedSprite(RgbSprite param0, int param1, int param2, int param3) {
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
@@ -1247,7 +1247,7 @@ final class sg {
         }
     }
 
-    private final int a(int param0, int param1, int param2) {
+    private final int findMenuOptionAt(int param0, int param1, int param2) {
         int stackIn_6_0 = 0;
         int stackIn_12_0 = 0;
         int stackIn_41_0 = 0;
@@ -1291,24 +1291,24 @@ final class sg {
                 }
                 if (var7 == 0) {
                   for (var8 = 0; var8 < qc.field_a[this.field_d].length; var8++) {
-                    var9 = this.b((byte) -19, var8);
-                    if (this.a(var8, 0) &&
+                    var9 = this.getMenuOptionY((byte) -19, var8);
+                    if (this.isMenuOptionVisible(var8, 0) &&
                       var9 <= var6 &&
-                      var6 < this.b(14638, var8) + var9) {
+                      var6 < this.getMenuOptionHeight(14638, var8) + var9) {
                       stackIn_51_0 = var8;
                       return stackIn_51_0;
                     }
                   }
                 } else {
                   for (var8 = 0; qc.field_a[this.field_d].length > var8; var8++) {
-                    var9 = this.a((byte) 46, var8);
-                    var10 = this.b((byte) -19, var8);
+                    var9 = this.getMenuOptionX((byte) 46, var8);
+                    var10 = this.getMenuOptionY((byte) -19, var8);
                     var11 = gg.field_a[qc.field_a[this.field_d][var8] - 1];
-                    if (this.a(var8, 0) &&
+                    if (this.isMenuOptionVisible(var8, 0) &&
                       var5 >= var9 + var11.field_s &&
                       var5 < var11.field_p + var9 + var11.field_s &&
                       var6 >= var10 &&
-                      var6 < this.b(14638, var8) + var10) {
+                      var6 < this.getMenuOptionHeight(14638, var8) + var10) {
                       stackIn_41_0 = var8;
                       return stackIn_41_0;
                     }
@@ -1332,7 +1332,7 @@ final class sg {
         }
     }
 
-    final void c(int param0) {
+    final void drawMenuContent(int param0) {
         int var8_int = 0;
         int var5 = 0;
         boolean stackIn_14_1 = false;
@@ -1403,12 +1403,12 @@ final class sg {
             this.field_o = 75;
           }
           if (IntrusiveNodeHashTable.field_a[this.field_d] != null) {
-            this.a(IntrusiveNodeHashTable.field_a[this.field_d], 0, 0, 0);
+            this.drawBrightnessLimitedSprite(IntrusiveNodeHashTable.field_a[this.field_d], 0, 0, 0);
           }
           for (var2_int = 0; var2_int < this.field_c.field_h; var2_int++) {
-            if (this.a(var2_int, 0)) {
+            if (this.isMenuOptionVisible(var2_int, 0)) {
               stackIn_14_1 = (this.field_c.field_d == var2_int);
-              this.a(stackIn_14_1, var2_int, 1956587489);
+              this.drawMenuOption(stackIn_14_1, var2_int, 1956587489);
             }
           }
           boolean decompiledFrameRemainder1 = true;
@@ -1434,7 +1434,7 @@ final class sg {
                       var11 = stackIn_88_0;
                       KeyboardInputHandler.field_a.drawString(var9, 66, pa.field_d + (var7 + (24 - pa.field_d) / 2), var11, -1);
                       KeyboardInputHandler.field_a.drawRightAligned(Integer.toString(var19[var8_int] >> 6), 301, pa.field_d + (var7 + (24 - pa.field_d) / 2), var11, -1);
-                      this.a(-(var10.field_u / 2) + var7 + 12, param0 ^ -109, 64, var10, -(var10.field_p / 2) + 36);
+                      this.drawBrightnessLimitedSpriteWithAlpha(-(var10.field_u / 2) + var7 + 12, param0 ^ -109, 64, var10, -(var10.field_p / 2) + 36);
                       var2 = "";
                       KeyboardInputHandler.field_a.drawRightAligned(1 + var8_int + ".", 50, var7 - (-pa.field_d - (24 - pa.field_d) / 2), var11, -1);
                     }
@@ -1446,7 +1446,7 @@ final class sg {
                     var16 = IntHashTable.field_c.field_m.field_h;
                     KeyboardInputHandler.field_a.drawString(var8, 66, var7 + pa.field_d + (-pa.field_d + 24) / 2, 10161935, -1);
                     KeyboardInputHandler.field_a.drawRightAligned(Integer.toString(IntHashTable.field_c.field_J), 301, pa.field_d + var7 + (-pa.field_d + 24) / 2, 10161935, -1);
-                    this.a(12 + var7 - var16.field_u / 2, param0 ^ -102, 64, var16, 36 - var16.field_p / 2);
+                    this.drawBrightnessLimitedSpriteWithAlpha(12 + var7 - var16.field_u / 2, param0 ^ -102, 64, var16, 36 - var16.field_p / 2);
                   }
                   decompiledFrameRemainder0 = false;
                 }
@@ -1600,10 +1600,10 @@ final class sg {
                   }
                 }
               } else {
-                this.a(true, param0 + 73);
+                this.drawAchievementDetails(true, param0 + 73);
               }
             } else {
-              this.a(false, param0 + 35);
+              this.drawAchievementDetails(false, param0 + 35);
             }
           }
           if (null != this.field_m) {
@@ -1619,16 +1619,16 @@ final class sg {
               } else {
                 AlphaWidgetContainer.field_G.draw(50, 213);
                 if (this.field_m.field_A) {
-                  this.a((byte) 66, 215, 53);
+                  this.drawTutorialControlHighlight((byte) 66, 215, 53);
                 }
                 if (this.field_m.field_v) {
-                  this.a((byte) 46, 215, 151);
+                  this.drawTutorialControlHighlight((byte) 46, 215, 151);
                 }
                 if (this.field_m.field_E) {
-                  this.a((byte) -51, 215, 190);
+                  this.drawTutorialControlHighlight((byte) -51, 215, 190);
                 }
                 if (this.field_m.field_O) {
-                  this.a((byte) 90, 215, 229);
+                  this.drawTutorialControlHighlight((byte) 90, 215, 229);
                 }
               }
             } else {
@@ -1646,7 +1646,7 @@ final class sg {
         }
     }
 
-    final void d(int param0) {
+    final void drawMenuBackdropAndBoard(int param0) {
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -1665,15 +1665,15 @@ final class sg {
         int var2_intLifetime2;
         var7 = Lexicominos.field_L ? 1 : 0;
         try {
-          if (ij.field_n[this.field_d] != null) {
-            ij.field_n[this.field_d].draw(0, 0);
+          if (TileDropComponent.field_n[this.field_d] != null) {
+            TileDropComponent.field_n[this.field_d].draw(0, 0);
           }
           if (param0 != 48) {
             field_l = (dg) null;
           }
           boolean decompiledFrameRemainder0 = true;
           if (5 == this.field_d) {
-            this.b(false, 640);
+            this.drawAchievementGrid(false, 640);
           } else {
             if (this.field_d != 7) {
               if (this.field_d != 3 &&
@@ -1713,7 +1713,7 @@ final class sg {
               decompiledFrameRemainder0 = false;
             }
             else {
-              this.b(true, 640);
+              this.drawAchievementGrid(true, 640);
             }
           }
           if (null != this.field_m) {
@@ -1743,7 +1743,7 @@ final class sg {
         }
     }
 
-    private final void a(boolean param0, int param1, int param2) {
+    private final void drawMenuOption(boolean param0, int param1, int param2) {
         int stackIn_10_0 = 0;
         int stackIn_17_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -1762,10 +1762,10 @@ final class sg {
           if (param2 != 1956587489) {
             this.field_b = 65;
           }
-          var4_int = this.b((byte) -19, param1);
+          var4_int = this.getMenuOptionY((byte) -19, param1);
           var5 = qc.field_a[this.field_d][param1];
           if (var5 == 21) {
-            var6_int = this.a(true, ResourceArchive.field_e, bk.field_b, -107);
+            var6_int = this.findDifficultySelectorSegmentAt(true, ResourceArchive.field_e, bk.field_b, -107);
             for (var7 = 0; 4 > var7; var7++) {
               hi.field_b[var7].draw(95 * var7, var4_int);
               stackIn_10_0 = (var7 == 3) ? 2 : var7;
@@ -1794,7 +1794,7 @@ final class sg {
               }
             }
           } else {
-            var6_int = this.a((byte) 46, param1);
+            var6_int = this.getMenuOptionX((byte) 46, param1);
             if (param0) {
               ej.field_b[-1 + var5].draw(var6_int, var4_int);
             }
@@ -1833,13 +1833,13 @@ final class sg {
         }
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean isGuestMode(boolean param0) {
         RuntimeException var1 = null;
         boolean stackIn_3_0 = false;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0) {
-            sg.b(78);
+            GameMenuController.clearMenuSupportReferences(78);
           }
           stackIn_3_0 = DualLinkNode.field_k;
           return stackIn_3_0;
@@ -1850,7 +1850,7 @@ final class sg {
         }
     }
 
-    private final int a(boolean param0, int param1, int param2, int param3) {
+    private final int findDifficultySelectorSegmentAt(boolean param0, int param1, int param2, int param3) {
         int var6 = 0;
         int stackIn_12_0 = 0;
         int stackIn_19_0 = 0;
@@ -1873,7 +1873,7 @@ final class sg {
             param2 < 640 &&
             480 > param1) {
             if (param0) {
-              var5_int = this.a(param2, param1, 640);
+              var5_int = this.findMenuOptionAt(param2, param1, 640);
               if (var5_int == -1 ||
                 21 != qc.field_a[this.field_d][var5_int]) {
                 stackIn_19_0 = -1;
@@ -1913,7 +1913,7 @@ final class sg {
         }
     }
 
-    private final int a(byte param0, int param1) {
+    private final int getMenuOptionX(byte param0, int param1) {
         int stackIn_2_0 = 0;
         int stackIn_10_0 = 0;
         int stackIn_12_0 = 0;
@@ -1978,7 +1978,7 @@ final class sg {
         }
     }
 
-    final void a(byte param0) {
+    final void updateMenuAndBoard(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -1987,11 +1987,11 @@ final class sg {
         try {
           while (IterableNodeHashTable.a((byte) -72)) {
             if (MouseInputHandler.field_b != 13) {
-              this.a(-17253);
+              this.handleMenuKeyEvent(-17253);
               if (this.field_c.field_d == -1) {
                 continue;
               }
-              this.a(param0 ^ -34, false, this.field_c.field_d);
+              this.handleMenuOptionInput(param0 ^ -34, false, this.field_c.field_d);
               continue;
             }
             if (2 == this.field_d) {
@@ -2007,13 +2007,13 @@ final class sg {
             }
             vg.field_d[14].field_g = this.field_d;
           }
-          this.field_c.updatePointerSelection(this.a(ef.field_a, ProxyAuthenticationRequiredException.field_a, 640), this.a(bk.field_b, ResourceArchive.field_e, 640), param0 ^ 49);
+          this.field_c.updatePointerSelection(this.findMenuOptionAt(ef.field_a, ProxyAuthenticationRequiredException.field_a, 640), this.findMenuOptionAt(bk.field_b, ResourceArchive.field_e, 640), param0 ^ 49);
           if (param0 != -88) {
             var4 = (java.awt.Component) null;
-            sg.attachKeyboardListeners((java.awt.Component) null, -97);
+            GameMenuController.attachKeyboardListeners((java.awt.Component) null, -97);
           }
           if (this.field_c.field_d != -1) {
-            this.a(95, true, this.field_c.field_d);
+            this.handleMenuOptionInput(95, true, this.field_c.field_d);
           }
           if (NetworkGameClient.field_z != 0) {
             this.field_j = ProxyAuthenticationRequiredException.field_a;
@@ -2039,7 +2039,7 @@ final class sg {
         }
     }
 
-    sg(Lexicominos param0, int param1) {
+    GameMenuController(Lexicominos param0, int param1) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;

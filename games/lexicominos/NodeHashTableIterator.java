@@ -20,28 +20,28 @@ final class NodeHashTableIterator implements Iterator {
     }
 
     final static void a(char[][] param0, int param1, int[][] param2) {
-        ij var11 = null;
+        TileDropComponent var11 = null;
         IntrusiveDeque var4 = null;
-        ij[] var5 = null;
+        TileDropComponent[] var5 = null;
         int var6 = 0;
-        ij var7 = null;
+        TileDropComponent var7 = null;
         IntrusiveDeque var8 = null;
         mk var9 = null;
         int var10 = Lexicominos.field_L ? 1 : 0;
         try {
-          var11 = new ij();
+          var11 = new TileDropComponent();
           var4 = of.a(param0, 0, var11);
           var5 = sa.a(param1, var4);
           var11.field_q = 0;
           for (var6 = var5.length; var6 > 0; var6--) {
             var7 = var5[0];
-            var7.b(param1 ^ -3, var5);
+            var7.removeFromPriorityHeap(param1 ^ -3, var5);
             var8 = var7.field_k;
             var9 = (mk) (var8.beginForward(true));
             while (var9 != null) {
               if (!(var9.field_k.field_q <= var7.field_q + var9.field_i)) {
                 var9.field_k.field_q = var9.field_i + var7.field_q;
-                var9.field_k.a(120, var5);
+                var9.field_k.siftUpByFallDistance(120, var5);
               }
               var9 = (mk) (var8.nextForward(param1 + 2));
             }
@@ -86,7 +86,7 @@ final class NodeHashTableIterator implements Iterator {
           tf.field_c = ValidatedTextField.p(-124) * param3 / 1000;
           SpriteGeometry.a(param1 ^ param1, param0);
           de.a(0, param0);
-          vf.a(false, param0);
+          WordTileAnimation.loadStartupLogoFinalFrameSlices(false, param0);
           MusicPatchNode.b(-110);
           dg.a(19681);
           mc.field_k = 0 - tf.field_c;

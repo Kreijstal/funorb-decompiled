@@ -58,7 +58,7 @@ final class sj extends IntrusiveNode {
                 }
               }
             }
-            vf.field_r = fk.field_e;
+            WordTileAnimation.field_r = fk.field_e;
             if (param1 == null) {
               if (var2_int != 0) {
                 af.field_b = true;
@@ -72,7 +72,7 @@ final class sj extends IntrusiveNode {
             dj.field_b > CachedArchiveSource.field_m &&
             ob.field_c) {
             CachedArchiveSource.field_m = 0;
-            vf.field_r = fk.field_e;
+            WordTileAnimation.field_r = fk.field_e;
             WeightedLruCache.field_g = ProxySocketConnector.field_e;
           }
           nc.field_p = param1;

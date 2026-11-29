@@ -19,7 +19,7 @@ final class WeightedLruCache {
           ul.field_o = NameSuggestionsPanel.field_I;
           ProgressMessageDialog.field_eb = ProgressMessageDialog.field_eb + 1;
           bk.field_b = MidiNoteMask.field_i;
-          ResourceArchive.field_e = ij.field_h;
+          ResourceArchive.field_e = TileDropComponent.field_h;
           ob.field_c = ResizableModalDialog.field_K;
           ResizableModalDialog.field_K = false;
           NetworkGameClient.field_z = lj.field_a;

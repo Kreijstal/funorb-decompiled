@@ -65,10 +65,10 @@ final class bd extends IntrusiveNode {
           if (param1 != -4584) {
             return;
           }
-          var2 = tl.field_h.beginForward(true);
+          var2 = PieceAxisMotion.field_h.beginForward(true);
           while (var2 != null) {
             AwtRasterBuffer.a(53, param0);
-            var2 = tl.field_h.nextForward(2);
+            var2 = PieceAxisMotion.field_h.nextForward(2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

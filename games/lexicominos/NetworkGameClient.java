@@ -32,7 +32,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         BitPacketBuffer.field_m = param6;
         BoundedRandomAccessFile.field_d = param0;
         ll.field_f = param1;
-        ij.field_l = param3;
+        TileDropComponent.field_l = param3;
         ViewportSizingController.field_e = param5;
         this.initializePacketLengths(7);
         NodeHashTableIterator.clearStaticReferences(0);
@@ -47,27 +47,27 @@ abstract class NetworkGameClient extends GameAppletShell {
     }
 
     private final void j(int param0) {
-        ij.field_o[4] = true;
+        TileDropComponent.field_o[4] = true;
         if (param0 >= -25) {
           this.l(-103);
         }
     }
 
     private final void i(int param0) {
-        ij.field_o[2] = true;
+        TileDropComponent.field_o[2] = true;
         if (param0 != -1) {
           this.field_r = -84;
         }
     }
 
     private final void a(int param0, boolean param1) {
-        ij.field_o[17] = true;
-        ij.field_o[0] = true;
-        ij.field_o[18] = true;
-        ij.field_o[7] = true;
-        ij.field_o[8] = param1;
-        ij.field_o[16] = true;
-        ij.field_o[param0] = true;
+        TileDropComponent.field_o[17] = true;
+        TileDropComponent.field_o[0] = true;
+        TileDropComponent.field_o[18] = true;
+        TileDropComponent.field_o[7] = true;
+        TileDropComponent.field_o[8] = param1;
+        TileDropComponent.field_o[16] = true;
+        TileDropComponent.field_o[param0] = true;
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -258,7 +258,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             eh.field_d = WordBoardDictionary.openStartupResourceArchive(false, BitPacketBuffer.field_m);
           }
           DisplayMode.field_h = ValidatedTextField.a(true, (byte) -98, false, ViewportSizingController.field_e, 1);
-          GzipDecompressor.field_a = ValidatedTextField.a(true, (byte) -15, false, ij.field_l, 1);
+          GzipDecompressor.field_a = ValidatedTextField.a(true, (byte) -15, false, TileDropComponent.field_l, 1);
           ej.field_d = ValidatedTextField.a(true, (byte) -37, false, ll.field_f, 1);
           PacketBuffer.field_i = 2;
           gg.field_d = GzipDecompressor.field_a;
@@ -350,7 +350,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           this.f(param1 ^ -468);
           FallingLetterPiece.attachCanvasInputListeners(CachedArchiveSource.field_y, (byte) 105);
         }
-        if (ij.field_o[8]) {
+        if (TileDropComponent.field_o[8]) {
           ProgressDialog.g(true);
         }
     }
@@ -363,25 +363,25 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (var2 == 0 ||
           var2 == 1) {
-          if (ij.field_o[1]) {
+          if (TileDropComponent.field_o[1]) {
             DirectByteStorage.a((byte) 77, 2);
           }
-          if (ij.field_o[2]) {
+          if (TileDropComponent.field_o[2]) {
             MatchingFieldValidator.a(3, (byte) -39);
           }
-          if (ij.field_o[3]) {
+          if (TileDropComponent.field_o[3]) {
             vh.a(false, 4);
           }
-          if (ij.field_o[4]) {
+          if (TileDropComponent.field_o[4]) {
             MidiPcmStream.f(5, -2212);
           }
-          if (ij.field_o[5]) {
+          if (TileDropComponent.field_o[5]) {
             bd.a(6, -4584);
           }
-          if (ij.field_o[6]) {
+          if (TileDropComponent.field_o[6]) {
             WidgetStateStyle.resendQueuedLookupRequests(7, param0 - 7);
           }
-          if (ij.field_o[8]) {
+          if (TileDropComponent.field_o[8]) {
             ArchiveSourceManager.a((byte) 92);
           }
         }
@@ -662,7 +662,7 @@ abstract class NetworkGameClient extends GameAppletShell {
     }
 
     private final void l(int param0) {
-        ij.field_o[1] = true;
+        TileDropComponent.field_o[1] = true;
         int var2 = 65 % ((62 - param0) / 33);
     }
 
@@ -681,7 +681,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         var2 = ArchiveSourceManager.field_d;
         if (var2 < 64 &&
-          ij.field_o[var2]) {
+          TileDropComponent.field_o[var2]) {
           if (var2 == 0) {
             return;
           }
@@ -727,7 +727,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                             stackIn_30_0 = 0;
                             stackIn_31_1 = (var2 == 12);
                             var3 = qd.a(stackIn_30_0, stackIn_31_1);
-                            ij.a(var3, param0 + 6833);
+                            TileDropComponent.appendUniqueChatMessage(var3, param0 + 6833);
                           }
                         } else {
                           BufferedSocket.a((byte) -127, a.field_c, ig.field_a, jh.field_a);
@@ -768,7 +768,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0 != -47) {
           return;
         }
-        ij.field_o[5] = true;
+        TileDropComponent.field_o[5] = true;
     }
 
     static {

@@ -222,7 +222,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (var4 != 0L &&
             var4 < var2_long) {
             var6_int = (int)(var2_long - var4);
-            ij.field_j = ((var6_int >> 1) + 32000) / var6_int;
+            TileDropComponent.field_j = ((var6_int >> 1) + 32000) / var6_int;
           }
           var6 = this;
           synchronized (var6) {

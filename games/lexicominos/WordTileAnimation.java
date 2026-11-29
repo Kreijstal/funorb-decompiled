@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vf extends IntrusiveNode {
+final class WordTileAnimation extends IntrusiveNode {
     private int field_j;
     private int field_t;
     int field_n;
@@ -16,14 +16,14 @@ final class vf extends IntrusiveNode {
     static String field_s;
     private int field_o;
 
-    final void a(int param0, int param1, int param2) {
-        this.a(param2, (byte) 108, param0 * 24 + this.field_k, this.field_t);
+    final void queueVerticalTileShift(int param0, int param1, int param2) {
+        this.setAnimationTarget(param2, (byte) 108, param0 * 24 + this.field_k, this.field_t);
         if (param1 != 32211) {
-          this.a(88, (byte) -108, 54, -70);
+          this.setAnimationTarget(88, (byte) -108, 54, -70);
         }
     }
 
-    final void a(int param0, byte param1, int param2, int param3) {
+    final void setAnimationTarget(int param0, byte param1, int param2, int param3) {
         int var5 = 82 / ((param1 - 28) / 58);
         this.field_q = this.field_n;
         this.field_t = param3;
@@ -33,7 +33,7 @@ final class vf extends IntrusiveNode {
         this.field_j = param0;
     }
 
-    final void a(int param0, boolean param1) {
+    final void updateAnimationPosition(int param0, boolean param1) {
         if (param0 == 0) {
           this.field_i = this.field_t;
           this.field_n = this.field_k;
@@ -48,19 +48,19 @@ final class vf extends IntrusiveNode {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearWordAnimationSupportReferences(byte param0) {
         if (param0 < -14) {
           field_m = null;
           field_s = null;
           return;
         }
         IntrusiveNode var2 = (IntrusiveNode) null;
-        vf.a((IntrusiveNode) null, -20, (IntrusiveNode) null);
+        WordTileAnimation.insertNodeBefore((IntrusiveNode) null, -20, (IntrusiveNode) null);
         field_m = null;
         field_s = null;
     }
 
-    final static void a(boolean param0, ResourceArchive param1) {
+    final static void loadStartupLogoFinalFrameSlices(boolean param0, ResourceArchive param1) {
         RgbSprite var2 = new RgbSprite(param1.getFileByName((byte) 127, "", "final_frame.jpg"), (java.awt.Component) ((Object) CachedArchiveSource.field_y));
         int var3 = var2.field_p;
         int var4 = var2.field_u;
@@ -82,7 +82,7 @@ final class vf extends IntrusiveNode {
         }
     }
 
-    final void a(int param0, WordBoardDictionary param1, int param2) {
+    final void drawAnimatedWord(int param0, WordBoardDictionary param1, int param2) {
         int var17 = 0;
         RgbSprite var4 = null;
         int var5 = 0;
@@ -138,7 +138,7 @@ final class vf extends IntrusiveNode {
         }
     }
 
-    final static void a(IntrusiveNode param0, int param1, IntrusiveNode param2) {
+    final static void insertNodeBefore(IntrusiveNode param0, int param1, IntrusiveNode param2) {
         RuntimeException var3 = null;
         IntrusiveNode var4 = null;
         RuntimeException stackIn_8_0 = null;
@@ -159,7 +159,7 @@ final class vf extends IntrusiveNode {
             return;
           }
           var4 = (IntrusiveNode) null;
-          vf.a((IntrusiveNode) null, 14, (IntrusiveNode) null);
+          WordTileAnimation.insertNodeBefore((IntrusiveNode) null, 14, (IntrusiveNode) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -181,7 +181,7 @@ final class vf extends IntrusiveNode {
         }
     }
 
-    vf(String param0, int param1, int param2, boolean param3) {
+    WordTileAnimation(String param0, int param1, int param2, boolean param3) {
         try {
           this.field_n = param2;
           this.field_h = param3 ? 32 : 0;

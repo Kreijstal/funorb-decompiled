@@ -15,7 +15,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (DraggableWidgetContainer.field_M != null) {
             ProgressMessageDialog.field_eb = 0;
             MidiNoteMask.field_i = param0.getX();
-            ij.field_h = param0.getY();
+            TileDropComponent.field_h = param0.getY();
             ResizableModalDialog.field_K = true;
           }
           return;
@@ -228,7 +228,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (DraggableWidgetContainer.field_M != null) {
             ProgressMessageDialog.field_eb = 0;
             MidiNoteMask.field_i = -1;
-            ij.field_h = -1;
+            TileDropComponent.field_h = -1;
             ResizableModalDialog.field_K = true;
           }
           return;
@@ -256,7 +256,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (DraggableWidgetContainer.field_M != null) {
             ProgressMessageDialog.field_eb = 0;
             MidiNoteMask.field_i = param0.getX();
-            ij.field_h = param0.getY();
+            TileDropComponent.field_h = param0.getY();
             ResizableModalDialog.field_K = true;
           }
           return;
@@ -309,7 +309,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (DraggableWidgetContainer.field_M != null) {
             ProgressMessageDialog.field_eb = 0;
             MidiNoteMask.field_i = param0.getX();
-            ij.field_h = param0.getY();
+            TileDropComponent.field_h = param0.getY();
             ResizableModalDialog.field_K = true;
           }
           return;

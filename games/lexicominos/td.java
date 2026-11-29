@@ -32,7 +32,7 @@ final class td {
           }
           var4_int = param2.getGroupIdByName(param0, (byte) -89);
           var5 = param2.getFileIdByName(param1, -27964, var4_int);
-          stackIn_3_0 = ij.a(var5, (byte) -117, param2, var4_int);
+          stackIn_3_0 = TileDropComponent.loadRgbSpriteFramesById(var5, (byte) -117, param2, var4_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

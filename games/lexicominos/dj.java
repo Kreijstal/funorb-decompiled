@@ -23,7 +23,7 @@ final class dj {
           if (param0 <= 44) {
             field_c = (IntrusiveDeque) null;
           }
-          stackIn_5_0 = (sg.a((byte) 79, param1) != null);
+          stackIn_5_0 = (GameMenuController.findSecondaryContactByName((byte) 79, param1) != null);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

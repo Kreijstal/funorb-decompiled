@@ -296,7 +296,7 @@ class id extends DefaultTextWidgetRenderer {
             }
             ByteArrayPoolSupport.field_b = stackIn_112_0 + stackIn_113_1;
           }
-          rf.field_c = ij.field_p - (ByteArrayPoolSupport.field_b >> 1);
+          rf.field_c = TileDropComponent.field_p - (ByteArrayPoolSupport.field_b >> 1);
           wd.field_a = new int[MouseWheelInput.field_g.length][];
           var5Lifetime3 = 0;
           var6Lifetime3 = rf.field_c;

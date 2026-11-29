@@ -76,7 +76,7 @@ final class MusicPatchNode extends IntrusiveNode {
         CachedArchiveSource.field_m = 0;
         nc.field_p = null;
         af.field_b = false;
-        vf.field_r = -1;
+        WordTileAnimation.field_r = -1;
         if (param0 != -52) {
           field_n = (RgbSprite) null;
         }

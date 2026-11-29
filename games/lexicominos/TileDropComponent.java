@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ij extends IntrusiveNode {
+final class TileDropComponent extends IntrusiveNode {
     static int field_p;
     static RgbSprite[] field_n;
     IntrusiveDeque field_s;
@@ -13,10 +13,10 @@ final class ij extends IntrusiveNode {
     int field_q;
     static volatile int field_h;
     mk field_t;
-    ij field_m;
-    ij field_r;
+    TileDropComponent field_m;
+    TileDropComponent field_r;
 
-    final static void a(df param0, int param1) {
+    final static void appendUniqueChatMessage(df param0, int param1) {
         int var2_int = 0;
         df var3 = null;
         int var4 = 0;
@@ -44,7 +44,7 @@ final class ij extends IntrusiveNode {
           }
           if (param1 <= 106) {
             var5 = (PacketBuffer) null;
-            ij.readHuffmanCompressedText(5, 11, (PacketBuffer) null);
+            TileDropComponent.readHuffmanCompressedText(5, 11, (PacketBuffer) null);
           }
           if (null == param0.field_b) {
           }
@@ -64,7 +64,7 @@ final class ij extends IntrusiveNode {
         }
     }
 
-    final void b(int param0, ij[] param1) {
+    final void removeFromPriorityHeap(int param0, TileDropComponent[] param1) {
         int stackIn_12_0 = 0;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
@@ -75,15 +75,15 @@ final class ij extends IntrusiveNode {
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
-        ij[] var7 = null;
+        TileDropComponent[] var7 = null;
         var6 = Lexicominos.field_L ? 1 : 0;
         try {
           var3_int = this.field_i * 2 + 1;
           var4 = 1 + var3_int;
           var5 = -1;
           if (param0 != -3) {
-            var7 = (ij[]) null;
-            this.a(-19, (ij[]) null);
+            var7 = (TileDropComponent[]) null;
+            this.siftUpByFallDistance(-19, (TileDropComponent[]) null);
           }
           if (var3_int < param1.length &&
             param1[var3_int] != null) {
@@ -102,7 +102,7 @@ final class ij extends IntrusiveNode {
           }
           if (var5 > -1) {
             param1[this.field_i] = param1[var5];
-            param1[var5].b(-3, param1);
+            param1[var5].removeFromPriorityHeap(-3, param1);
             param1[this.field_i].field_i = this.field_i;
           } else {
             param1[this.field_i] = null;
@@ -123,22 +123,22 @@ final class ij extends IntrusiveNode {
         }
     }
 
-    final ij a(int param0, ij param1) {
+    final TileDropComponent mergeTileComponents(int param0, TileDropComponent param1) {
         RuntimeException var3 = null;
-        ij stackIn_3_0 = null;
-        ij stackIn_7_0 = null;
-        ij stackIn_14_0 = null;
+        TileDropComponent stackIn_3_0 = null;
+        TileDropComponent stackIn_7_0 = null;
+        TileDropComponent stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.field_m != null) {
-            stackIn_3_0 = this.field_m.a(23446, param1);
+            stackIn_3_0 = this.field_m.mergeTileComponents(23446, param1);
             return stackIn_3_0;
           }
           if (param1.field_m != null) {
-            stackIn_7_0 = this.a(23446, param1.field_m);
+            stackIn_7_0 = this.mergeTileComponents(23446, param1.field_m);
             return stackIn_7_0;
           }
           if (param0 != 23446) {
@@ -153,7 +153,7 @@ final class ij extends IntrusiveNode {
           this.field_m = param1;
           this.field_k = null;
           this.unlink((byte) -128);
-          stackIn_14_0 = (ij) (param1);
+          stackIn_14_0 = (TileDropComponent) (param1);
           return stackIn_14_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -190,7 +190,7 @@ final class ij extends IntrusiveNode {
             }
             if (param1 != -22651) {
               var6 = (ResourceArchive) null;
-              ij.a(-74, (byte) 99, (ResourceArchive) null, 63);
+              TileDropComponent.loadRgbSpriteFramesById(-74, (byte) 99, (ResourceArchive) null, 63);
             }
             var4 = new byte[var3_int];
             param2.position = param2.position + ImageProducerRasterBuffer.field_g.a(var3_int, -1, param2.payload, 0, param2.position, var4);
@@ -217,7 +217,7 @@ final class ij extends IntrusiveNode {
         }
     }
 
-    final void a(ij param0, int param1, int param2, int param3, int param4) {
+    final void addTileAndFallConstraint(TileDropComponent param0, int param1, int param2, int param3, int param4) {
         RuntimeException var6 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
@@ -225,11 +225,11 @@ final class ij extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (null != this.field_m) {
-            this.field_m.a(param0, param1, -1009900016, param3, param4);
+            this.field_m.addTileAndFallConstraint(param0, param1, -1009900016, param3, param4);
             return;
           }
           if (null != param0.field_m) {
-            this.a(param0.field_m, param1, -1009900016, param3, param4);
+            this.addTileAndFallConstraint(param0.field_m, param1, -1009900016, param3, param4);
             return;
           }
           this.field_s.addLast(116, new bd((param3 << 16) + param1));
@@ -255,7 +255,7 @@ final class ij extends IntrusiveNode {
         }
     }
 
-    final static RgbSprite[] a(int param0, byte param1, ResourceArchive param2, int param3) {
+    final static RgbSprite[] loadRgbSpriteFramesById(int param0, byte param1, ResourceArchive param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         RgbSprite[] stackIn_4_0 = null;
@@ -284,7 +284,7 @@ final class ij extends IntrusiveNode {
         }
     }
 
-    final void a(int param0, ij[] param1) {
+    final void siftUpByFallDistance(int param0, TileDropComponent[] param1) {
         RuntimeException runtimeException = null;
         int var3_int = 0;
         int var4 = 0;
@@ -331,7 +331,7 @@ final class ij extends IntrusiveNode {
         field_n = null;
     }
 
-    ij() {
+    TileDropComponent() {
         this.field_s = new IntrusiveDeque();
         this.field_k = new IntrusiveDeque();
         this.field_i = -1;

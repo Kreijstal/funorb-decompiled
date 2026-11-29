@@ -89,7 +89,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_25_0;
           }
           if (pd.a(var7, var5, 95)) {
-            stackIn_29_0 = vf.field_s;
+            stackIn_29_0 = WordTileAnimation.field_s;
             return stackIn_29_0;
           }
           if (!ni.a((byte) 120, var5, var7)) {

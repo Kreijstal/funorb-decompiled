@@ -385,15 +385,15 @@ final class WordBoard {
         boolean[] var10_ref_boolean__ = null;
         int var10 = 0;
         int var11_int = 0;
-        vf var11 = null;
+        WordTileAnimation var11 = null;
         boolean[] var12 = null;
         int var13 = 0;
         int[] var14 = null;
         bd var15 = null;
         Object var16 = null;
         Object var17 = null;
-        vf var18 = null;
-        vf var19 = null;
+        WordTileAnimation var18 = null;
+        WordTileAnimation var19 = null;
         int stackIn_173_0Lifetime1;
         int stackIn_173_1Lifetime1;
         int stackIn_193_0Lifetime1;
@@ -452,10 +452,10 @@ final class WordBoard {
             if (this.field_y != null) {
               this.field_n = this.field_n - 1;
               var5 = this.field_n + 50;
-              var18 = (vf) (this.field_B.beginForward(true));
+              var18 = (WordTileAnimation) (this.field_B.beginForward(true));
               while (var18 != null) {
-                var18.a(var5, true);
-                var18 = (vf) (this.field_B.nextForward(param0 ^ 3));
+                var18.updateAnimationPosition(var5, true);
+                var18 = (WordTileAnimation) (this.field_B.nextForward(param0 ^ 3));
               }
               if ((this.field_n == 0)) {
                 this.scoreCompletedWords(-111);
@@ -561,10 +561,10 @@ final class WordBoard {
                 }
                 this.field_n = 50;
                 var10Lifetime1 = 100;
-                var11 = (vf) (this.field_B.beginForward(true));
+                var11 = (WordTileAnimation) (this.field_B.beginForward(true));
                 while (var11 != null) {
-                  var11.a(this.field_y.size(2), 32211, var10Lifetime1);
-                  var11 = (vf) (this.field_B.nextForward(param0 ^ 3));
+                  var11.queueVerticalTileShift(this.field_y.size(2), 32211, var10Lifetime1);
+                  var11 = (WordTileAnimation) (this.field_B.nextForward(param0 ^ 3));
                 }
                 decompiledFrameRemainder0 = false;
               }
@@ -681,10 +681,10 @@ final class WordBoard {
             if (var5 == 3) {
               if (this.field_n > 0) {
                 this.field_n = this.field_n - 1;
-                var19 = (vf) (this.field_B.beginForward(true));
+                var19 = (WordTileAnimation) (this.field_B.beginForward(true));
                 while (var19 != null) {
-                  var19.a(this.field_n, true);
-                  var19 = (vf) (this.field_B.nextForward(2));
+                  var19.updateAnimationPosition(this.field_n, true);
+                  var19 = (WordTileAnimation) (this.field_B.nextForward(2));
                 }
                 decompiledFrameRemainder0 = false;
               }
@@ -900,13 +900,13 @@ final class WordBoard {
         StringBuilder discarded$0 = null;
         int stackIn_6_0 = 0;
         int stackIn_9_0 = 0;
-        vf stackIn_14_0;
-        vf stackIn_14_1;
+        WordTileAnimation stackIn_14_0;
+        WordTileAnimation stackIn_14_1;
         String stackIn_14_2;
         int stackIn_14_3;
         int stackIn_14_4;
-        vf stackIn_15_0 = null;
-        vf stackIn_15_1 = null;
+        WordTileAnimation stackIn_15_0 = null;
+        WordTileAnimation stackIn_15_1 = null;
         boolean stackIn_15_5 = false;
         int stackIn_20_0 = 0;
         int stackIn_20_1 = 0;
@@ -921,7 +921,7 @@ final class WordBoard {
         int var10;
         int var11;
         int var12;
-        vf var13;
+        WordTileAnimation var13;
         int var14;
         int[] var18;
         int var6Lifetime1;
@@ -933,7 +933,7 @@ final class WordBoard {
         int stackIn_20_1Lifetime1;
         var14 = Lexicominos.field_L ? 1 : 0;
         a.a((byte) -123, this.field_y);
-        tl.a(false, this.field_y);
+        PieceAxisMotion.reverseDequeOrder(false, this.field_y);
         var18 = new int[4];
         var3 = 0;
         var4 = (bd) (this.field_y.beginForward(true));
@@ -970,8 +970,8 @@ final class WordBoard {
             stackIn_15_1 = null;
             stackIn_15_5 = true;
           }
-          var13 = new vf(stackIn_14_2, stackIn_14_3, stackIn_14_4, stackIn_15_5);
-          var13.a(50, (byte) -55, var3 * 24 + this.field_M + 266, 371);
+          var13 = new WordTileAnimation(stackIn_14_2, stackIn_14_3, stackIn_14_4, stackIn_15_5);
+          var13.setAnimationTarget(50, (byte) -55, var3 * 24 + this.field_M + 266, 371);
           this.field_B.addFirst(-60, var13);
           var3++;
           if (var18[2] <= 1) {
@@ -1025,7 +1025,7 @@ final class WordBoard {
         int var6;
         int var7;
         int var9;
-        vf var10;
+        WordTileAnimation var10;
         bd var11;
         gd var12;
         String var13;
@@ -1149,10 +1149,10 @@ final class WordBoard {
           var5Lifetime3 = stackIn_46_0 * 4096 / 100;
           BitPacketBuffer.field_l[this.field_l].drawRotated(this.field_o, this.field_V, 0, var5Lifetime3);
         }
-        var10 = (vf) (this.field_B.beginForward(true));
+        var10 = (WordTileAnimation) (this.field_B.beginForward(true));
         while (var10 != null) {
-          var10.a(17517, this.field_m, 0);
-          var10 = (vf) (this.field_B.nextForward(2));
+          var10.drawAnimatedWord(17517, this.field_m, 0);
+          var10 = (WordTileAnimation) (this.field_B.nextForward(2));
         }
         SoftwareRasterizer.setClip(0, 8, 311, 450);
         if (param0 < 46) {
@@ -1166,7 +1166,7 @@ final class WordBoard {
         SoftwareRasterizer.resetClip();
         if (this.field_D) {
           KeyboardInputHandler.field_a.drawString("FPS: " + TextFieldValidator.field_i, 10, 3 * pa.field_d + 20, 0, -1);
-          KeyboardInputHandler.field_a.drawString("LPS: " + ij.field_j, 10, pa.field_d * 4 + 25, 0, -1);
+          KeyboardInputHandler.field_a.drawString("LPS: " + TileDropComponent.field_j, 10, pa.field_d * 4 + 25, 0, -1);
         }
         return;
     }
@@ -1409,7 +1409,7 @@ final class WordBoard {
         StringBuilder stackIn_28_1 = null;
         String stackIn_29_2 = null;
         RuntimeException decompiledCaughtException = null;
-        ij var4 = null;
+        TileDropComponent var4 = null;
         int var4_int = 0;
         RuntimeException var4_ref = null;
         int var5 = 0;
@@ -1422,7 +1422,7 @@ final class WordBoard {
         int var5Lifetime1;
         var9 = Lexicominos.field_L ? 1 : 0;
         try {
-          var4 = (ij) (param0.beginForward(true));
+          var4 = (TileDropComponent) (param0.beginForward(true));
           while (var4 != null) {
             var5 = var4.field_q;
             var6_ref_bd = (bd) (var4.field_s.beginForward(true));
@@ -1430,7 +1430,7 @@ final class WordBoard {
               param2[(var6_ref_bd.field_h >> 16) - var5][vg.bitwiseAnd(65535, var6_ref_bd.field_h)] = var5 * 24;
               var6_ref_bd = (bd) (var4.field_s.nextForward(param3 ^ 11880));
             }
-            var4 = (ij) (param0.nextForward(2));
+            var4 = (TileDropComponent) (param0.nextForward(2));
           }
           if (param3 != 11882) {
             return;
@@ -1483,19 +1483,19 @@ final class WordBoard {
 
     final void updateAndCullWordAnimations(byte param0) {
         int var2;
-        vf var3;
+        WordTileAnimation var3;
         int var4;
         var4 = Lexicominos.field_L ? 1 : 0;
         var2 = -6 / ((-30 - param0) / 36);
-        var3 = (vf) (this.field_B.beginForward(true));
+        var3 = (WordTileAnimation) (this.field_B.beginForward(true));
         while (var3 != null) {
           if (var3.field_i >= 371 &&
             var3.field_n >= (266 - (-this.field_M - 120))) {
             var3.unlink((byte) -121);
           } else {
-            var3.a(17517, this.field_m, -311);
+            var3.drawAnimatedWord(17517, this.field_m, -311);
           }
-          var3 = (vf) (this.field_B.nextForward(2));
+          var3 = (WordTileAnimation) (this.field_B.nextForward(2));
         }
     }
 

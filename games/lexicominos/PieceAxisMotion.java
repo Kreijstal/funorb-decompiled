@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tl {
+final class PieceAxisMotion {
     static IntrusiveDeque field_h;
     int field_b;
     static float field_g;
@@ -11,7 +11,7 @@ final class tl {
     private int field_e;
     int field_c;
 
-    final static void a(boolean param0, IntrusiveDeque param1) {
+    final static void reverseDequeOrder(boolean param0, IntrusiveDeque param1) {
         IntrusiveNode var2 = null;
         RuntimeException var2_ref = null;
         IntrusiveNode var3 = null;
@@ -39,7 +39,7 @@ final class tl {
             return;
           }
           var5 = (IntrusiveDeque) null;
-          tl.a(true, (IntrusiveDeque) null);
+          PieceAxisMotion.reverseDequeOrder(true, (IntrusiveDeque) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -55,15 +55,15 @@ final class tl {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearMotionSupportReference(int param0) {
         field_h = null;
         if (param0 != 3) {
           IntrusiveDeque var2 = (IntrusiveDeque) null;
-          tl.a(false, (IntrusiveDeque) null);
+          PieceAxisMotion.reverseDequeOrder(false, (IntrusiveDeque) null);
         }
     }
 
-    final int a(byte param0, int param1) {
+    final int getAcceleratedMotionStep(byte param0, int param1) {
         int stackIn_4_0 = 0;
         int stackIn_21_0 = 0;
         int var3;
@@ -105,14 +105,14 @@ final class tl {
         return var3Lifetime1;
     }
 
-    final int a(byte param0) {
+    final int getScaledMotionOffset(byte param0) {
         if (param0 != -123) {
           return -123;
         }
         return this.field_c * this.field_b / this.field_f;
     }
 
-    tl(int param0, int param1) {
+    PieceAxisMotion(int param0, int param1) {
         this.field_f = param0;
         this.field_b = param1;
     }

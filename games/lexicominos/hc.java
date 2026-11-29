@@ -124,7 +124,7 @@ final class hc extends ui {
             if (var9Lifetime1 >= 100 &&
               var9Lifetime1 <= 105) {
               WordBoard.field_S = new String[var9Lifetime1 - 100];
-              AgeValidator.field_m = sg.field_l;
+              AgeValidator.field_m = GameMenuController.field_l;
             } else {
               if (var9Lifetime1 == 248) {
                 sa.setAppletStartupMarker((byte) 108, RichTextLayout.c(-14047));
@@ -145,7 +145,7 @@ final class hc extends ui {
               }
             }
           }
-          if (AgeValidator.field_m == sg.field_l) {
+          if (AgeValidator.field_m == GameMenuController.field_l) {
             var9Lifetime2 = 2;
             if (a.b(var9Lifetime2, 10343)) {
               var10Lifetime1 = ig.field_a.readUnsignedShort(-1698573656);

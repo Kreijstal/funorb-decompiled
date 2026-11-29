@@ -3,7 +3,7 @@
  */
 final class vg {
     static byte[][][] field_a;
-    static sg[] field_d;
+    static GameMenuController[] field_d;
     static int field_b;
     static int[] field_c;
 
@@ -92,7 +92,7 @@ final class vg {
     }
 
     static {
-        field_d = new sg[15];
+        field_d = new GameMenuController[15];
         field_c = new int[8192];
         field_b = 0;
     }

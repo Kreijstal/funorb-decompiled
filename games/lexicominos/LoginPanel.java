@@ -22,7 +22,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var3 = (CharSequence) null;
           LoginPanel.parseIntInRadix(-118, (CharSequence) null, -52, true);
         }
-        if (sg.a(false) ||
+        if (GameMenuController.isGuestMode(false) ||
           !(0 >= this.field_G.field_u.length()) &&
           !(0 >= this.field_B.field_u.length())) {
           FallingLetterPiece.setLoginCredentialsAndContinue(this.field_G.field_u, this.field_B.field_u, param0 ^ -111);

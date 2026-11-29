@@ -27,7 +27,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                 this.field_v = this.field_v + 20;
               }
             } else {
-              if (param1 == sg.field_i) {
+              if (param1 == GameMenuController.field_i) {
                 var3 = StandardContentDialog.field_db;
                 this.field_v = this.field_v + 30;
               }

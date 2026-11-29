@@ -6,7 +6,7 @@ final class mk extends IntrusiveNode {
     static String field_l;
     static volatile long field_j;
     static int field_m;
-    ij field_k;
+    TileDropComponent field_k;
     static BinaryBitmapFont field_h;
 
     final static void a(int param0) {
@@ -27,7 +27,7 @@ final class mk extends IntrusiveNode {
         field_h = null;
     }
 
-    mk(int param0, ij param1) {
+    mk(int param0, TileDropComponent param1) {
         try {
           this.field_i = param0;
           this.field_k = param1;

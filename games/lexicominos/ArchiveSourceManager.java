@@ -98,7 +98,7 @@ final class ArchiveSourceManager {
           var9 = ig.field_a;
           var2 = var9.readUnsignedByte(true);
           if (0 == var2) {
-            var3_ref_pb = (pb) (tl.field_h.beginForward(true));
+            var3_ref_pb = (pb) (PieceAxisMotion.field_h.beginForward(true));
             if (var3_ref_pb == null) {
               ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-116);
               return;

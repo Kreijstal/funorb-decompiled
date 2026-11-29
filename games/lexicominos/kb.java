@@ -1635,7 +1635,7 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "create_alert_passcontainsname_partial");
                 if (var2 != null) {
-                  vf.field_s = ni.a((byte) -55, var2);
+                  WordTileAnimation.field_s = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "create_alert_checkname");
                 if (var2 != null) {
@@ -1803,7 +1803,7 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "waitingfor_languages");
                 if (var2 != null) {
-                  sg.field_f = ni.a((byte) -55, var2);
+                  GameMenuController.field_f = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "waitingfor_textures");
                 if (var2 != null) {

@@ -270,11 +270,11 @@ final class StatefulSpriteWidgetStyle extends DefaultTextWidgetRenderer {
           AccountRequestState.field_g = param0.readUnsignedShort(-1698573656) << 5;
           var2_int = param0.readUnsignedByte(true);
           AccountRequestState.field_g = AccountRequestState.field_g + (var2_int >> 3);
-          sg.field_a = 1835008 & var2_int << 18;
-          sg.field_a = sg.field_a + (param0.readUnsignedShort(-1698573656) << 2);
+          GameMenuController.field_a = 1835008 & var2_int << 18;
+          GameMenuController.field_a = GameMenuController.field_a + (param0.readUnsignedShort(-1698573656) << 2);
           var2_intLifetime1 = param0.readUnsignedByte(true);
           DraggableWidgetContainer.field_I = (63 & var2_intLifetime1) << 15;
-          sg.field_a = sg.field_a + (var2_intLifetime1 >> 6);
+          GameMenuController.field_a = GameMenuController.field_a + (var2_intLifetime1 >> 6);
           DraggableWidgetContainer.field_I = DraggableWidgetContainer.field_I + (param0.readUnsignedByte(true) << 7);
           if (param1 != -95) {
             PacketBuffer var3 = (PacketBuffer) null;

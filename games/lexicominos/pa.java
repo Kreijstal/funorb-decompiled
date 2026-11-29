@@ -134,9 +134,9 @@ final class pa {
           }
           var4_ref_StringLifetime1 = var1.readString(false);
           var5 = var1.readString(false);
-          var6 = sg.a((byte) 71, var4_ref_StringLifetime1);
+          var6 = GameMenuController.findSecondaryContactByName((byte) 71, var4_ref_StringLifetime1);
           if (null == var6) {
-            var6 = sg.a((byte) 126, var5);
+            var6 = GameMenuController.findSecondaryContactByName((byte) 126, var5);
             if (var6 != null) {
               pf.field_n.put(var6, (long)ProxyAuthenticationRequiredException.a((CharSequence) ((Object) var4_ref_StringLifetime1), (byte) -48).hashCode(), (byte) 64);
             }
@@ -166,7 +166,7 @@ final class pa {
             break;
           }
           if (null != var7) {
-            vf.a(var7, param0 - 15, var6);
+            WordTileAnimation.insertNodeBefore(var7, param0 - 15, var6);
             if (var8 == 0) {
               return;
             }

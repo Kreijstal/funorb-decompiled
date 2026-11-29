@@ -5,10 +5,10 @@ final class FallingLetterPiece {
     int field_i;
     static int field_d;
     private int[] field_c;
-    tl field_a;
+    PieceAxisMotion field_a;
     char[] field_h;
-    tl field_g;
-    tl field_b;
+    PieceAxisMotion field_g;
+    PieceAxisMotion field_b;
     private boolean field_f;
     private WordBoard field_e;
 
@@ -76,18 +76,18 @@ final class FallingLetterPiece {
           while (var15 < 4) {
             var5 = this.field_c[this.field_i] + var14[1 + 2 * var15];
             var6 = var14[2 * var15];
-            var7 = this.field_a.a((byte) -123) + (149 + 24 * var6);
-            var8 = -this.field_g.a((byte) -123) + 78 - 24 * var5;
+            var7 = this.field_a.getScaledMotionOffset((byte) -123) + (149 + 24 * var6);
+            var8 = -this.field_g.getScaledMotionOffset((byte) -123) + 78 - 24 * var5;
             PackedWordDictionary.drawLetterTile(param1 - 13543, this.field_e.field_m, 0, AlphaWidgetContainer.field_H, this.field_h[var15], var8, var7);
             var15++;
           }
         } else {
           SoftwareRasterizer.setClip(0, 8, 311, 450);
-          var3_int = this.field_b.field_a * this.field_b.field_b + this.field_b.a((byte) -123);
+          var3_int = this.field_b.field_a * this.field_b.field_b + this.field_b.getScaledMotionOffset((byte) -123);
           if (var3_int < 0) {
             var3_int += 128;
           }
-          var4 = this.field_b.a((byte) -123);
+          var4 = this.field_b.getScaledMotionOffset((byte) -123);
           if (var4 < 0) {
             var4 += 32;
           }
@@ -97,23 +97,23 @@ final class FallingLetterPiece {
           for (var8 = 0; var8 < 4; var8++) {
             var9 = this.field_a.field_a * 24 + var5_ref_int__[var8 * 2];
             var10 = this.field_g.field_a * 24 + var5_ref_int__[1 + 2 * var8];
-            var11 = this.field_a.a((byte) -123) + (var9 + 10 + var7);
-            var12 = var7 - this.field_g.a((byte) -123) + 416 - var10;
+            var11 = this.field_a.getScaledMotionOffset((byte) -123) + (var9 + 10 + var7);
+            var12 = var7 - this.field_g.getScaledMotionOffset((byte) -123) + 416 - var10;
             PackedWordDictionary.drawLetterTile(param1 ^ 13560, this.field_e.field_m, 0, var6_ref_db, this.field_h[var8], var12, var11);
           }
           SoftwareRasterizer.resetClip();
         }
         if (param1 != 13551) {
-          this.field_g = (tl) null;
+          this.field_g = (PieceAxisMotion) null;
         }
     }
 
     final boolean updateFallingPiece(boolean param0, boolean param1, boolean param2, boolean param3, boolean param4, byte param5) {
-        tl stackIn_4_0 = null;
+        PieceAxisMotion stackIn_4_0 = null;
         int stackIn_4_1 = 0;
         int stackIn_5_2 = 0;
         int stackIn_13_0 = 0;
-        tl stackIn_19_0 = null;
+        PieceAxisMotion stackIn_19_0 = null;
         int stackIn_19_1 = 0;
         int stackIn_20_2 = 0;
         int stackIn_24_0 = 0;
@@ -146,7 +146,7 @@ final class FallingLetterPiece {
           } else {
             stackIn_5_2 = -this.field_e.field_d;
           }
-          var7 = ((tl) (Object) stackIn_4_0).a((byte) stackIn_4_1, stackIn_5_2);
+          var7 = ((PieceAxisMotion) (Object) stackIn_4_0).getAcceleratedMotionStep((byte) stackIn_4_1, stackIn_5_2);
         }
         if (var7 == 0 &&
           this.field_b.field_c != 0) {
@@ -167,7 +167,7 @@ final class FallingLetterPiece {
           stackIn_19_0 = this.field_a;
           stackIn_19_1 = 115;
           stackIn_20_2 = (param2) ? -1 : 1;
-          var9 = ((tl) (Object) stackIn_19_0).a((byte) stackIn_19_1, stackIn_20_2 * this.field_e.field_d);
+          var9 = ((PieceAxisMotion) (Object) stackIn_19_0).getAcceleratedMotionStep((byte) stackIn_19_1, stackIn_20_2 * this.field_e.field_d);
         }
         if (!param3) {
           stackIn_24_0 = -this.field_e.field_d;
@@ -277,7 +277,7 @@ final class FallingLetterPiece {
           return;
         }
         try {
-          sg.attachKeyboardListeners((java.awt.Component) ((Object) param0), 2);
+          GameMenuController.attachKeyboardListeners((java.awt.Component) ((Object) param0), 2);
           KeyboardInputHandler.attachMouseListeners((byte) 104, (java.awt.Component) ((Object) param0));
           if (null != NanoFrameTimer.field_c) {
             NanoFrameTimer.field_c.attach(true, (java.awt.Component) ((Object) param0));
@@ -323,9 +323,9 @@ final class FallingLetterPiece {
         int var2_int = 0;
         int var3 = 0;
         this.field_c = new int[]{0, 0, 0, 1, 1, 1, 0};
-        this.field_a = new tl(16, 24);
-        this.field_g = new tl(128, 24);
-        this.field_b = new tl(32, 32);
+        this.field_a = new PieceAxisMotion(16, 24);
+        this.field_g = new PieceAxisMotion(128, 24);
+        this.field_b = new PieceAxisMotion(32, 32);
         this.field_f = true;
         try {
           this.field_e = param0;
@@ -355,9 +355,9 @@ final class FallingLetterPiece {
         int var4_int = 0;
         RuntimeException var4 = null;
         this.field_c = new int[]{0, 0, 0, 1, 1, 1, 0};
-        this.field_a = new tl(16, 24);
-        this.field_g = new tl(128, 24);
-        this.field_b = new tl(32, 32);
+        this.field_a = new PieceAxisMotion(16, 24);
+        this.field_g = new PieceAxisMotion(128, 24);
+        this.field_b = new PieceAxisMotion(32, 32);
         this.field_f = true;
         try {
           this.field_e = param0;

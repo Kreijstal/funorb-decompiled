@@ -167,7 +167,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     final static void a(int param0, String param1, float param2) {
         try {
           pb.field_j = param1;
-          tl.field_g = param2;
+          PieceAxisMotion.field_g = param2;
           if (param0 != 16) {
             ModalDialog.e((byte) 114);
           }

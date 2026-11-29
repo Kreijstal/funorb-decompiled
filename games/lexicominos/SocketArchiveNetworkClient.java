@@ -422,9 +422,9 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         try {
           qc.field_c[5] = qc.field_c[5] + 43;
           qc.field_a[5] = new int[]{2};
-          vg.field_d[5] = new sg(param0, 5);
+          vg.field_d[5] = new GameMenuController(param0, 5);
           qc.field_a[1] = new int[]{21, 2};
-          vg.field_d[1] = new sg(param0, 1);
+          vg.field_d[1] = new GameMenuController(param0, 1);
           if (param1 < 108) {
             SocketArchiveNetworkClient.e((byte) 68);
           }
@@ -432,10 +432,10 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             TriangleMesh.a(jh.field_a, -104)) {
             qc.field_a[2] = new int[]{6, 4, 7, 10, 8, 11};
             qc.field_c[2] = -(43 * qc.field_a[2].length / 2) + 225;
-            vg.field_d[2] = new sg(param0, 2);
+            vg.field_d[2] = new GameMenuController(param0, 2);
             qc.field_a[14] = new int[]{19, 4, 7, 10, 8, 20};
             qc.field_c[14] = -(qc.field_a[14].length * 43 / 2) + 225;
-            vg.field_d[14] = new sg(param0, 14);
+            vg.field_d[14] = new GameMenuController(param0, 14);
             return;
           }
           return;

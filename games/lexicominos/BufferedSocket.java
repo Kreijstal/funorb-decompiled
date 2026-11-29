@@ -124,9 +124,9 @@ final class BufferedSocket implements Runnable {
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               StatefulSpriteWidgetStyle.readPackedRankingRow(var15, -95);
               if (var6_intLifetime1 == 0) {
-                FullscreenFocusCanvas.a(sg.field_a, 0, BitPacketBuffer.field_s, DraggableWidgetContainer.field_I, var6_intLifetime1, AccountRequestState.field_g);
+                FullscreenFocusCanvas.a(GameMenuController.field_a, 0, BitPacketBuffer.field_s, DraggableWidgetContainer.field_I, var6_intLifetime1, AccountRequestState.field_g);
               } else {
-                FullscreenFocusCanvas.a(sg.field_a, 0, BitPacketBuffer.field_s, DraggableWidgetContainer.field_I, var6_intLifetime1, AccountRequestState.field_g);
+                FullscreenFocusCanvas.a(GameMenuController.field_a, 0, BitPacketBuffer.field_s, DraggableWidgetContainer.field_I, var6_intLifetime1, AccountRequestState.field_g);
               }
             }
             DirectByteStorage.b((byte) 83, var5);
