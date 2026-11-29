@@ -42,11 +42,11 @@ final class MixedSupport106 {
           stackBooleanLocal14 = false;
           stackBooleanLocal15 = (booleanArgument1) && (!booleanArgument3) && (!LobbyRoomRow.booleanState0202) && (MixedSupport016.sceneWidgetPart013State0001 == null) && (null == ValidationStatusIcon.sceneWidgetPart013State0002);
           ((SceneWidget) (Object) stackSceneWidgetLocal13).performAction1772(stackBooleanLocal14, stackBooleanLocal15);
-          stackSceneWidgetLocal16 = SceneWidgetPart011.sceneWidgetState0115;
+          stackSceneWidgetLocal16 = TabbedPane.sceneWidgetState0115;
           stackBooleanLocal17 = false;
           stackBooleanLocal18 = (booleanArgument1) && (!booleanArgument3) && (LobbyRoomRow.booleanState0202);
           ((SceneWidget) (Object) stackSceneWidgetLocal16).performAction1772(stackBooleanLocal17, stackBooleanLocal18);
-          MixedSupport023.mixedSupport006State0001.sceneWidgetPart011State0001.performAction1574(false);
+          MixedSupport023.mixedSupport006State0001.sceneWidgetPart011State0001.updateTabSelection(false);
           if (IterableNodeCollection.sceneWidgetState0126.integerState0891 != 0) {
             BufferedFile.booleanState0120 = true;
           }
@@ -64,7 +64,7 @@ final class MixedSupport106 {
                   MixedSupport011.booleanArrayState0002[12]) {
                   DelayedInboundPacket.performAction0138(-20861, integerArgument2);
                 } else {
-                  MixedSupport118.booleanState0181 = true;
+                  WidgetStateStyle.booleanState0181 = true;
                 }
               }
             }
@@ -79,11 +79,11 @@ final class MixedSupport106 {
           stackBooleanLocal5 = false;
           stackBooleanLocal6 = (booleanArgument1) && (!booleanArgument3) && (!LobbyRoomRow.booleanState0202) && (MixedSupport016.sceneWidgetPart013State0001 == null) && (null == ValidationStatusIcon.sceneWidgetPart013State0002);
           ((SceneWidget) (Object) stackSceneWidgetLocal4).performAction1772(stackBooleanLocal5, stackBooleanLocal6);
-          stackSceneWidgetLocal7 = SceneWidgetPart011.sceneWidgetState0115;
+          stackSceneWidgetLocal7 = TabbedPane.sceneWidgetState0115;
           stackBooleanLocal8 = false;
           stackBooleanLocal9 = (booleanArgument1) && (!booleanArgument3) && (LobbyRoomRow.booleanState0202);
           ((SceneWidget) (Object) stackSceneWidgetLocal7).performAction1772(stackBooleanLocal8, stackBooleanLocal9);
-          MixedSupport023.mixedSupport006State0001.sceneWidgetPart011State0001.performAction1574(false);
+          MixedSupport023.mixedSupport006State0001.sceneWidgetPart011State0001.updateTabSelection(false);
           if (IterableNodeCollection.sceneWidgetState0126.integerState0891 != 0) {
             BufferedFile.booleanState0120 = true;
           }
@@ -101,19 +101,19 @@ final class MixedSupport106 {
                   if (MixedSupport011.booleanArrayState0002[12]) {
                     DelayedInboundPacket.performAction0138(-20861, integerArgument2);
                   } else {
-                    MixedSupport118.booleanState0181 = true;
+                    WidgetStateStyle.booleanState0181 = true;
                   }
                 } else {
-                  MixedSupport118.booleanState0181 = true;
+                  WidgetStateStyle.booleanState0181 = true;
                 }
               }
             }
           }
         }
         if (0 != DraggableWidgetContainer.sceneWidgetState0109.integerState0891) {
-          if (1 == UiComponentPart002.integerArrayState0014.length &&
-            MixedSupport053.integerState0272 != UiComponentPart002.integerArrayState0014[0]) {
-            MixedSupport053.integerState0272 = UiComponentPart002.integerArrayState0014[0];
+          if (1 == MarkerSliderWidget.integerArrayState0014.length &&
+            MixedSupport053.integerState0272 != MarkerSliderWidget.integerArrayState0014[0]) {
+            MixedSupport053.integerState0272 = MarkerSliderWidget.integerArrayState0014[0];
           }
           ArchiveIndex.performAction0047(Js5ArchiveManager.byteArrayState0017, integerArgument2, true, MixedSupport053.integerState0272, 0, true);
         }
@@ -150,8 +150,8 @@ final class MixedSupport106 {
           while (DualNodeDeque.computeBoolean0027(-128)) {
             MixedSupport005.uiComponentPart016State0001.processKeyInput(MixedSupport146.integerState0931, ArchiveRequestManager.characterState0002, (byte) 123);
           }
-          if (UiComponentPart001.integerState0034 != -1) {
-            integerLocal1 = UiComponentPart001.integerState0034;
+          if (DialWidget.integerState0034 != -1) {
+            integerLocal1 = DialWidget.integerState0034;
             MouseWheelInput.performAction0670(-1, (byte) -120);
             stackIntegerLocal4 = integerLocal1;
             return stackIntegerLocal4;

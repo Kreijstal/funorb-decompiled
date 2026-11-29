@@ -35,7 +35,7 @@ final class DialogMessagePane extends ComponentContainer implements WidgetActiva
         if (integerArgument1 < 106) {
           DialogMessagePane.clearStaticReferences(false);
         }
-        return SceneWidgetPart005.integerState0330;
+        return QuickChatMenu.integerState0330;
     }
 
     public static void clearStaticReferences(boolean booleanArgument1) {
@@ -92,7 +92,7 @@ final class DialogMessagePane extends ComponentContainer implements WidgetActiva
         RuntimeException caughtExceptionLocal11 = null;
         try {
           interactiveComponentLocal1 = new InteractiveComponent(stringArgument2, callbackContract006Argument3);
-          interactiveComponentLocal1.callbackContract004State0006 = (WidgetRenderer) ((Object) new MixedSupport041());
+          interactiveComponentLocal1.callbackContract004State0006 = (WidgetRenderer) ((Object) new FramedButtonPainter());
           integerLocal3 = -2 + this.integerState0108;
           if (integerArgument1 <= 95) {
             stackInteractiveComponentLocal4 = (InteractiveComponent) null;
@@ -140,7 +140,7 @@ final class DialogMessagePane extends ComponentContainer implements WidgetActiva
 
     final static void performAction0372(RawSound rawSoundArgument1, int integerArgument2) {
         try {
-          UiComponentPart001.performAction0057(98, 0, rawSoundArgument1, 128, 128);
+          DialWidget.performAction0057(98, 0, rawSoundArgument1, 128, 128);
           if (integerArgument2 != 22) {
             RawSound rawSoundLocal1 = (RawSound) null;
             DialogMessagePane.performAction0372((RawSound) null, 24);

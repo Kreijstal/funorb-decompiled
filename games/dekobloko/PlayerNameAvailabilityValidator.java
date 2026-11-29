@@ -84,19 +84,19 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
           if (!StandardContentDialog.computeBoolean1242(-30146)) {
             SocketFactory.cipherPacketBufferState0002.writeCipheredByte(9, -4);
             MixedSupport083.booleanState0118 = true;
-            AlphaWidgetContainer.integerState0188 = UiComponentPart009.integerState0149;
+            AlphaWidgetContainer.integerState0188 = CheckboxWidget.integerState0149;
             return;
           }
-          AccountCreationResultPanel.performAction1814(0, -80, true, 2, booleanArgument2, MixedSupport009.stringState0041);
+          AccountCreationResultPanel.performAction1814(0, -80, true, 2, booleanArgument2, StatefulWidgetPainter.stringState0041);
           return;
         }
         if (!StandardContentDialog.computeBoolean1242(-30146)) {
           SocketFactory.cipherPacketBufferState0002.writeCipheredByte(9, -4);
           MixedSupport083.booleanState0118 = true;
-          AlphaWidgetContainer.integerState0188 = UiComponentPart009.integerState0149;
+          AlphaWidgetContainer.integerState0188 = CheckboxWidget.integerState0149;
           return;
         }
-        AccountCreationResultPanel.performAction1814(0, -80, true, 2, booleanArgument2, MixedSupport009.stringState0041);
+        AccountCreationResultPanel.performAction1814(0, -80, true, 2, booleanArgument2, StatefulWidgetPainter.stringState0041);
     }
 
     final String getValidationMessage(String stringArgument1, byte byteArgument2) {

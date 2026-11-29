@@ -19,9 +19,9 @@ final class MixedSupport020 extends HashNode {
     static ResourceArchive resourceArchiveState0003;
     int integerState0120;
 
-    final static void performAction0296(int integerArgument1, int integerArgument2, int integerArgument3, SceneWidgetPart008 sceneWidgetPart008Argument4, boolean booleanArgument5) {
+    final static void performAction0296(int integerArgument1, int integerArgument2, int integerArgument3, VerticalScrollPane sceneWidgetPart008Argument4, boolean booleanArgument5) {
         int integerLocal1 = 0;
-        SceneWidgetPart008 stackSceneWidgetPart008Local2;
+        VerticalScrollPane stackSceneWidgetPart008Local2;
         int stackIntegerLocal3;
         int stackIntegerLocal4;
         int stackIntegerLocal5;
@@ -132,12 +132,12 @@ final class MixedSupport020 extends HashNode {
               }
             }
           }
-          stackSceneWidgetPart008Local2 = (SceneWidgetPart008) (sceneWidgetPart008Argument4);
+          stackSceneWidgetPart008Local2 = (VerticalScrollPane) (sceneWidgetPart008Argument4);
           stackIntegerLocal3 = ComponentContainer.integerState0377 * 2 + 4;
           stackIntegerLocal4 = integerArgument1 * (8 + ComponentContainer.integerState0377 * 4);
           stackIntegerLocal5 = integerArgument2 + 2109;
           stackBooleanLocal6 = (sceneWidgetPart008Argument4 == NetworkSupport005.sceneWidgetPart008State0004);
-          stackIntegerLocal7 = (!((SceneWidgetPart008) (Object) stackSceneWidgetPart008Local2).computeBoolean1124(stackIntegerLocal3, stackIntegerLocal4, stackIntegerLocal5, stackBooleanLocal6, 2, booleanArgument5)) ? 0 : 1;
+          stackIntegerLocal7 = (!((VerticalScrollPane) (Object) stackSceneWidgetPart008Local2).pollScrollPaneInput(stackIntegerLocal3, stackIntegerLocal4, stackIntegerLocal5, stackBooleanLocal6, 2, booleanArgument5)) ? 0 : 1;
           integerLocal58 = stackIntegerLocal7;
           nodeDequeLocal23 = sceneWidgetPart008Argument4.sceneWidgetState0090.nodeDequeState0034;
           objectLocal25 = null;
@@ -243,7 +243,7 @@ final class MixedSupport020 extends HashNode {
               }
               integerLocal41 = 0;
               if (MixedSupport016.sceneWidgetPart013State0001 != null &&
-                SceneWidgetPart005.computeBoolean0716(true) &&
+                QuickChatMenu.computeBoolean0716(true) &&
                 ~sceneWidgetPart012Local26.longState0048 != ~MixedSupport127.longState0050) {
                 if (null != sceneWidgetPart012Local26.sceneWidgetState0124.stringState0598) {
                   integerLocal43 = sceneWidgetPart012Local26.sceneWidgetState0124.computeInteger1770(true) + SecondaryNodeHashTable.integerState0540 * 2;
@@ -438,7 +438,7 @@ final class MixedSupport020 extends HashNode {
                   }
                 }
                 if (sceneWidgetPart008Argument4 == ValidationStatus.sceneWidgetPart008State0006 &&
-                  SceneWidgetPart005.computeBoolean0716(true)) {
+                  QuickChatMenu.computeBoolean0716(true)) {
                   if (integerLocal61 != 0) {
                     objectLocal55 = stringLocal53 + "<br>" + StartupArchiveLoadStep.stringState0405 + (String) (objectLocal42);
                   } else {
@@ -452,7 +452,7 @@ final class MixedSupport020 extends HashNode {
                   }
                 }
                 if (ValidationStatus.sceneWidgetPart008State0006 == sceneWidgetPart008Argument4 &&
-                  !SceneWidgetPart005.computeBoolean0716(true)) {
+                  !QuickChatMenu.computeBoolean0716(true)) {
                   stringLocal44 = MixedSupport016.sceneWidgetPart013State0001.stringState0585;
                   objectLocal55 = (String) (objectLocal55) + "<br>" + NodeHashTableIterator.substituteIndexedPlaceholders(116, MixedSupport065.stringState0279, new String[]{stringLocal44});
                 }
@@ -535,7 +535,7 @@ final class MixedSupport020 extends HashNode {
         try {
           integerLocal10 = MixedSupport036.integerState0221;
           integerLocal12 = 0;
-          if (MixedSupport009.integerState0054 == 2) {
+          if (StatefulWidgetPainter.integerState0054 == 2) {
             longLocal13 = MixedSupport062.correctedCurrentTimeMillis(4) - MixedSupport024.longState0007;
             integerLocal12 = (int)((10999L - longLocal13) / 1000L);
             if (integerLocal12 < 0) {
@@ -558,7 +558,7 @@ final class MixedSupport020 extends HashNode {
               }
             }
             stringLocal17 = EditableTextField.stringArrayState0039[integerLocal14];
-            if (MixedSupport009.integerState0054 == 2 &&
+            if (StatefulWidgetPainter.integerState0054 == 2 &&
               integerLocal12 == 1) {
               if (BirthDateInput.stringArrayState0051.length <= MixedSupport121.stringArrayState0047.length) {
                 stackIntegerLocal1 = MixedSupport121.stringArrayState0047.length;

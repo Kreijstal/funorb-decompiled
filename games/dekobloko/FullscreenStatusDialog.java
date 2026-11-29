@@ -246,7 +246,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException caughtExceptionLocal10 = null;
         try {
           interactiveComponentLocal1 = new InteractiveComponent(stringArgument2, callbackContract006Argument1);
-          interactiveComponentLocal1.callbackContract004State0006 = (WidgetRenderer) ((Object) new MixedSupport041());
+          interactiveComponentLocal1.callbackContract004State0006 = (WidgetRenderer) ((Object) new FramedButtonPainter());
           integerLocal3 = this.integerState0108 - 6;
           this.integerState0108 = this.integerState0108 + 38;
           if (byteArgument3 != -90) {

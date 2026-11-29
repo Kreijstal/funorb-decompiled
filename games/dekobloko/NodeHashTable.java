@@ -97,24 +97,24 @@ final class NodeHashTable implements Iterable {
         String stringLocal2;
         if (MixedSupport020.uiComponentPart012State0001 != null) {
           MixedSupport020.uiComponentPart012State0001.closeDialog(22);
-          MixedSupport118.uiComponentPart005State0001 = new DisplayNameSelectionPanel();
+          WidgetStateStyle.uiComponentPart005State0001 = new DisplayNameSelectionPanel();
           if (integerArgument1 != -31842) {
             stringLocal1 = (String) null;
             NodeHashTable.computeInteger1504(true, (String) null, true);
-            LabeledWidgetContainer.uiComponentPart023State0001.replaceContent(MixedSupport118.uiComponentPart005State0001, (byte) 87);
+            LabeledWidgetContainer.uiComponentPart023State0001.replaceContent(WidgetStateStyle.uiComponentPart005State0001, (byte) 87);
             return;
           }
-          LabeledWidgetContainer.uiComponentPart023State0001.replaceContent(MixedSupport118.uiComponentPart005State0001, (byte) 87);
+          LabeledWidgetContainer.uiComponentPart023State0001.replaceContent(WidgetStateStyle.uiComponentPart005State0001, (byte) 87);
           return;
         }
-        MixedSupport118.uiComponentPart005State0001 = new DisplayNameSelectionPanel();
+        WidgetStateStyle.uiComponentPart005State0001 = new DisplayNameSelectionPanel();
         if (integerArgument1 == -31842) {
-          LabeledWidgetContainer.uiComponentPart023State0001.replaceContent(MixedSupport118.uiComponentPart005State0001, (byte) 87);
+          LabeledWidgetContainer.uiComponentPart023State0001.replaceContent(WidgetStateStyle.uiComponentPart005State0001, (byte) 87);
           return;
         }
         stringLocal2 = (String) null;
         NodeHashTable.computeInteger1504(true, (String) null, true);
-        LabeledWidgetContainer.uiComponentPart023State0001.replaceContent(MixedSupport118.uiComponentPart005State0001, (byte) 87);
+        LabeledWidgetContainer.uiComponentPart023State0001.replaceContent(WidgetStateStyle.uiComponentPart005State0001, (byte) 87);
     }
 
     final static void performAction1498(int integerArgument1) {
@@ -138,7 +138,7 @@ final class NodeHashTable implements Iterable {
         String stackStringLocal6 = null;
         RuntimeException caughtExceptionLocal7 = null;
         try {
-          if (!SceneWidgetPart002.computeBoolean0558(integerArgument2, resourceArchiveArgument3, integerArgument1, 106)) {
+          if (!PopupActionMenu.computeBoolean0558(integerArgument2, resourceArchiveArgument3, integerArgument1, 106)) {
             return null;
           }
           if (byteArgument4 != -46) {

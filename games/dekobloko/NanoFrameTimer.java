@@ -4,7 +4,7 @@
 final class NanoFrameTimer extends FrameTimer {
     private long longState0008;
     static int integerState0153;
-    static SceneWidgetPart008 sceneWidgetPart008State0001;
+    static VerticalScrollPane sceneWidgetPart008State0001;
     static boolean booleanState0028;
     private long[] longArrayState0002;
     private long longState0009;

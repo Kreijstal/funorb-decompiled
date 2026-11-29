@@ -82,14 +82,14 @@ class DualNode extends HashNode {
         return this.longState0003;
     }
 
-    final static void performAction0127(byte byteArgument1, SceneWidgetPart005 sceneWidgetPart005Argument2) {
+    final static void performAction0127(byte byteArgument1, QuickChatMenu sceneWidgetPart005Argument2) {
         if (sceneWidgetPart005Argument2 == null) {
           return;
         }
         try {
           if (byteArgument1 <= 117) {
-            SceneWidgetPart005 sceneWidgetPart005Local1 = (SceneWidgetPart005) null;
-            DualNode.performAction0127((byte) 85, (SceneWidgetPart005) null);
+            QuickChatMenu sceneWidgetPart005Local1 = (QuickChatMenu) null;
+            DualNode.performAction0127((byte) 85, (QuickChatMenu) null);
           }
           SceneWidgetPart007.sceneWidgetPart005State0002 = sceneWidgetPart005Argument2;
           FrameTimer.sceneWidgetState0055.nodeDequeState0034.clear(110);

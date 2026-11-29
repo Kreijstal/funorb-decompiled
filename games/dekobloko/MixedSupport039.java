@@ -121,13 +121,13 @@ final class MixedSupport039 {
           if (!AnimatedTileRegion.computeBoolean1666(-22802)) {
             if (MixedSupport020.fullscreenCanvasState0001 != null &&
               MixedSupport020.fullscreenCanvasState0001.booleanState0156) {
-              MixedSupport118.performAction1548(false);
+              WidgetStateStyle.performAction1548(false);
               MixedSupport124.uiComponentPart016State0003.showDialog((byte) -105, new FullscreenStatusDialog(MixedSupport124.uiComponentPart016State0003, MixedSupport071.mixedSupport080State0002));
             }
             return;
           }
           integerLocal1 = -26 % ((integerArgument1 - 37) / 58);
-          MixedSupport124.uiComponentPart016State0003.processPointerInput(SceneWidgetPart006.integerState0343, true, DualNodeDeque.integerState0016, 29166);
+          MixedSupport124.uiComponentPart016State0003.processPointerInput(VerticalScrollbar.integerState0343, true, DualNodeDeque.integerState0016, 29166);
           MixedSupport124.uiComponentPart016State0003.advanceDialogs(0);
           while (DualNodeDeque.computeBoolean0027(50)) {
             MixedSupport124.uiComponentPart016State0003.processKeyInput(MixedSupport146.integerState0931, ArchiveRequestManager.characterState0002, (byte) 121);

@@ -69,10 +69,10 @@ final class ContextualClientException extends RuntimeException {
           integerLocal2 = CachedArchiveSource.framebufferState0001.integerState0191;
           integerLocal3 = MixedSupport033.sceneWidgetState0024.bitmapFontState0020.textHeight(stringArgument2, 272, MixedSupport033.sceneWidgetState0024.integerState0908);
           integerLocal4 = 7 + integerLocal2 / 2 + (-110 - integerLocal3 / 2);
-          SceneWidgetPart011.sceneWidgetState0115.performAction1764(320, 0, integerLocal4, -(integerLocal4 * 2) - 120 + integerLocal2, (integerLocal1 - 320) / 2);
-          SceneWidgetPart011.sceneWidgetState0115.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(2105376, -20982, 3, SceneWidgetPart011.sceneWidgetState0115.integerState0915, 8421504, 11579568);
-          MixedSupport033.sceneWidgetState0024.performAction1764(SceneWidgetPart011.sceneWidgetState0115.integerState0896 - 24 - 24, 0, 16, SceneWidgetPart011.sceneWidgetState0115.integerState0915 - 20 - 24, 24);
-          UiComponent.sceneWidgetState0009.performAction1764(80, 0, -44 + SceneWidgetPart011.sceneWidgetState0115.integerState0915, 24, 120);
+          TabbedPane.sceneWidgetState0115.performAction1764(320, 0, integerLocal4, -(integerLocal4 * 2) - 120 + integerLocal2, (integerLocal1 - 320) / 2);
+          TabbedPane.sceneWidgetState0115.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(2105376, -20982, 3, TabbedPane.sceneWidgetState0115.integerState0915, 8421504, 11579568);
+          MixedSupport033.sceneWidgetState0024.performAction1764(TabbedPane.sceneWidgetState0115.integerState0896 - 24 - 24, 0, 16, TabbedPane.sceneWidgetState0115.integerState0915 - 20 - 24, 24);
+          UiComponent.sceneWidgetState0009.performAction1764(80, 0, -44 + TabbedPane.sceneWidgetState0115.integerState0915, 24, 120);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "jb.C(" + byteArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ')');
         }

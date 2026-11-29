@@ -10,7 +10,7 @@ final class GameMenuOption {
     int integerState0175;
     int integerState0176;
     static String[] stringArrayState0010;
-    static SceneWidgetPart008 sceneWidgetPart008State0002;
+    static VerticalScrollPane sceneWidgetPart008State0002;
     static int integerState0177;
     int integerState0178;
     static String stringState0144;

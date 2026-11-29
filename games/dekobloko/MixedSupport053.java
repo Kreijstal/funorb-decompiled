@@ -39,24 +39,24 @@ final class MixedSupport053 extends HashNode {
             !(PasswordValidator.integerState0776 < 2))) {
             mixedSupport099Local10 = SceneWidget.mixedSupport099State0001;
             stringLocal11 = NodeHashTableIterator.substituteIndexedPlaceholders(86, GameMenuOption.stringState0145, new String[]{stringArgument4});
-            mixedSupport099Local10.sceneWidgetPart002State0002.performAction0560(stringLocal11, 10, 126);
+            mixedSupport099Local10.sceneWidgetPart002State0002.addTextAction(stringLocal11, 10, 126);
           }
           SceneWidget.mixedSupport099State0001.performAction1233(-119);
           if (booleanArgument2) {
             if (SceneWidget.mixedSupport099State0001.integerState0581 != MixedSupport119.integerState0772) {
               mixedSupport099Local14 = SceneWidget.mixedSupport099State0001;
               stringLocal15 = NodeHashTableIterator.substituteIndexedPlaceholders(86, MixedSupport113.stringState0492, new String[]{stringArgument4});
-              mixedSupport099Local14.sceneWidgetPart002State0002.performAction0560(stringLocal15, 15, integerArgument1 ^ 91);
+              mixedSupport099Local14.sceneWidgetPart002State0002.addTextAction(stringLocal15, 15, integerArgument1 ^ 91);
             } else {
               mixedSupport099Local12 = SceneWidget.mixedSupport099State0001;
               stringLocal13 = NodeHashTableIterator.substituteIndexedPlaceholders(94, MixedSupport035.stringState0166, new String[]{stringArgument4});
-              mixedSupport099Local12.sceneWidgetPart002State0002.performAction0560(stringLocal13, 16, integerArgument1 + 87);
+              mixedSupport099Local12.sceneWidgetPart002State0002.addTextAction(stringLocal13, 16, integerArgument1 + 87);
             }
           }
           mixedSupport099Local16 = SceneWidget.mixedSupport099State0001;
           integerLocal8 = LoginPanel.integerState0276;
           integerLocal9 = TextLineMetrics.integerState0535;
-          mixedSupport099Local16.sceneWidgetPart002State0002.performAction0561(integerLocal9, integerLocal8, 123, integerArgument1, 0);
+          mixedSupport099Local16.sceneWidgetPart002State0002.layoutPopupAtAnchor(integerLocal9, integerLocal8, 123, integerArgument1, 0);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal17) {
           caughtExceptionLocal6 = caughtParameterLocal17;

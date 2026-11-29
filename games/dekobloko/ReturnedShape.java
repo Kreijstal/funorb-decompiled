@@ -204,7 +204,7 @@ final class ReturnedShape {
           for (integerLocal1 = 0; integerLocal1 < args.length; integerLocal1++) {
             ObjectCacheEntry.rgbSpriteArrayState0031[integerLocal1] = new RgbSprite(317, 34);
           }
-          UiComponentPart009.stringArrayState0008 = args;
+          CheckboxWidget.stringArrayState0008 = args;
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal11) {
           caughtExceptionLocal9 = caughtParameterLocal11;

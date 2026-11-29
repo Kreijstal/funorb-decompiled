@@ -16,7 +16,7 @@ final class MixedSupport096 {
         if (integerArgument1 != 2) {
           return (String) null;
         }
-        return SceneWidgetPart011.stringState0525;
+        return TabbedPane.stringState0525;
     }
 
     public static void clearStaticReferences(byte byteArgument1) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class UiComponentPart002 extends InteractiveComponent {
+final class MarkerSliderWidget extends InteractiveComponent {
     private int integerState0047;
     private GrowableIntArray networkSupport006State0001;
     static int[] integerArrayState0013;
@@ -16,11 +16,11 @@ final class UiComponentPart002 extends InteractiveComponent {
         integerArrayState0013 = null;
         if (integerArgument1 > -53) {
           String stringLocal1 = (String) null;
-          UiComponentPart002.computeString0079(-83, (String) null);
+          MarkerSliderWidget.computeString0079(-83, (String) null);
         }
     }
 
-    final int computeInteger0080(int integerArgument1, int integerArgument2) {
+    final int getMarkerPosition(int integerArgument1, int integerArgument2) {
         if (integerArgument2 < 0 ||
           this.networkSupport006State0001.size(126) <= integerArgument2) {
           return -1;
@@ -135,22 +135,22 @@ final class UiComponentPart002 extends InteractiveComponent {
         }
     }
 
-    final int computeInteger0083(int integerArgument1) {
+    final int getSliderMaximum(int integerArgument1) {
         if (integerArgument1 != -15317) {
           String stringLocal1 = (String) null;
-          UiComponentPart002.computeString0079(-69, (String) null);
+          MarkerSliderWidget.computeString0079(-69, (String) null);
         }
         return this.integerState0047;
     }
 
-    final int computeInteger0081(boolean booleanArgument1) {
+    final int getMarkerCount(boolean booleanArgument1) {
         if (!booleanArgument1) {
           return -57;
         }
         return this.networkSupport006State0001.size(-77);
     }
 
-    private UiComponentPart002() throws Throwable {
+    private MarkerSliderWidget() throws Throwable {
         throw new Error();
     }
 

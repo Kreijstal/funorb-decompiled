@@ -16,7 +16,7 @@ final class MixedSupport040 {
 
     final static void performAction0530(int integerArgument1, byte byteArgument2, RawSound rawSoundArgument3) {
         try {
-          UiComponentPart001.performAction0057(103, 0, rawSoundArgument3, 128, integerArgument1);
+          DialWidget.performAction0057(103, 0, rawSoundArgument3, 128, integerArgument1);
           if (byteArgument2 != -89) {
             booleanState0046 = true;
           }

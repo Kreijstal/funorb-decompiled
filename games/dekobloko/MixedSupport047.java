@@ -9,7 +9,7 @@ final class MixedSupport047 {
     static NineSliceSprite mixedSupport015State0002;
     static IndexedSprite[] indexedSpriteArrayState0003;
     static SceneWidget sceneWidgetState0038;
-    static SceneWidgetPart008 sceneWidgetPart008State0003;
+    static VerticalScrollPane sceneWidgetPart008State0003;
     static String stringState0200;
     static String stringState0201;
 
@@ -98,10 +98,10 @@ final class MixedSupport047 {
           if (MixedSupport022.uiComponentPart031State0001 != null) {
             MixedSupport022.uiComponentPart031State0001.uiComponentPart007State0002.setNameSuggestions(32, args);
           }
-          if (null == MixedSupport118.uiComponentPart005State0001) {
+          if (null == WidgetStateStyle.uiComponentPart005State0001) {
             return;
           }
-          MixedSupport118.uiComponentPart005State0001.uiComponentPart007State0001.setNameSuggestions(32, args);
+          WidgetStateStyle.uiComponentPart005State0001.uiComponentPart007State0001.setNameSuggestions(32, args);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal6) {
           caughtExceptionLocal5 = caughtParameterLocal6;

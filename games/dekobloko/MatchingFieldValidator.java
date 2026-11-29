@@ -339,7 +339,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final static void performAction1426(SceneWidget sceneWidgetArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3, SceneWidget sceneWidgetArgument4, SceneWidget sceneWidgetArgument5, boolean booleanArgument6, SceneWidget sceneWidgetArgument7, SceneWidget sceneWidgetArgument8, BitmapFont bitmapFontArgument9, SceneWidget sceneWidgetArgument10, byte byteArgument11, SceneWidgetPart006 sceneWidgetPart006Argument12) {
+    final static void performAction1426(SceneWidget sceneWidgetArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3, SceneWidget sceneWidgetArgument4, SceneWidget sceneWidgetArgument5, boolean booleanArgument6, SceneWidget sceneWidgetArgument7, SceneWidget sceneWidgetArgument8, BitmapFont bitmapFontArgument9, SceneWidget sceneWidgetArgument10, byte byteArgument11, VerticalScrollbar sceneWidgetPart006Argument12) {
         String stackStringLocal1 = null;
         int stackIntegerLocal2 = 0;
         int stackIntegerLocal3 = 0;
@@ -406,7 +406,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           RichTextLayout.sceneWidgetState0021.performAction1768(sceneWidgetState0105, -16834);
           sceneWidgetLocal32 = new SceneWidget(0L, (SceneWidget) null);
           sceneWidgetLocal32.nodeDequeState0034 = new NodeDeque();
-          NanoFrameTimer.sceneWidgetPart008State0001 = new SceneWidgetPart008(0L, sceneWidgetLocal32, sceneWidgetArgument5, sceneWidgetPart006Argument12);
+          NanoFrameTimer.sceneWidgetPart008State0001 = new VerticalScrollPane(0L, sceneWidgetLocal32, sceneWidgetArgument5, sceneWidgetPart006Argument12);
           sceneWidgetState0105.performAction1768(NanoFrameTimer.sceneWidgetPart008State0001, -16834);
           MenuSelectionInput.sceneWidgetState0111 = new SceneWidget(0L, sceneWidgetArgument1);
           sceneWidgetState0105.performAction1768(MenuSelectionInput.sceneWidgetState0111, -16834);
@@ -477,7 +477,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             !MixedSupport144.booleanState0221) {
             return;
           }
-          MixedSupport009.uiComponentPart019State0001 = new BirthDateChatEnableForm(0, 0, 0, 0);
+          StatefulWidgetPainter.uiComponentPart019State0001 = new BirthDateChatEnableForm(0, 0, 0, 0);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal38) {
           caughtExceptionLocal25 = caughtParameterLocal38;

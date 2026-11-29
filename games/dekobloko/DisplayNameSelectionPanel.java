@@ -391,8 +391,8 @@ final class DisplayNameSelectionPanel extends ComponentContainer implements Name
         this.uiComponentPart021State0001.stringState0080 = RichTextLayout.stringState0136;
         this.uiComponentPart021State0001.setFieldValidator(new PlayerNameAvailabilityValidator(this.uiComponentPart021State0001), -5362);
         this.interactiveComponentState0002.booleanState0035 = false;
-        this.interactiveComponentState0002.callbackContract004State0006 = (WidgetRenderer) ((Object) new MixedSupport041());
-        this.interactiveComponentState0001.callbackContract004State0006 = (WidgetRenderer) ((Object) new MixedSupport094());
+        this.interactiveComponentState0002.callbackContract004State0006 = (WidgetRenderer) ((Object) new FramedButtonPainter());
+        this.interactiveComponentState0001.callbackContract004State0006 = (WidgetRenderer) ((Object) new LinkWidgetPainter());
         this.uiComponentPart021State0001.callbackContract004State0006 = (WidgetRenderer) ((Object) new MixedSupport024(10000536));
         int integerLocal3 = 20;
         int integerLocal4 = 4;
@@ -417,7 +417,7 @@ final class DisplayNameSelectionPanel extends ComponentContainer implements Name
         if (!this.canSubmitDisplayName((byte) -29)) {
           return;
         }
-        SceneWidgetPart002.performAction0557(integerArgument1 + 14253, this.uiComponentPart021State0001.stringState0078);
+        PopupActionMenu.performAction0557(integerArgument1 + 14253, this.uiComponentPart021State0001.stringState0078);
         if (integerArgument1 != -14356) {
           integerState0122 = -2;
         }

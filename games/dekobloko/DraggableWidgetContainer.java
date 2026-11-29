@@ -87,16 +87,16 @@ final class DraggableWidgetContainer extends ComponentDecorator {
     final static boolean computeBoolean1486(int integerArgument1) {
         if (integerArgument1 != -1) {
           DraggableWidgetContainer.computeBoolean1486(107);
-          if (!SceneWidgetPart008.booleanState0123) {
+          if (!VerticalScrollPane.booleanState0123) {
             return StandardContentDialog.computeBoolean1242(integerArgument1 - 30145) ? true : false;
           }
-          if (!MixedSupport105.booleanState0153) {
+          if (!MarkerSliderPainter.booleanState0153) {
             return StandardContentDialog.computeBoolean1242(integerArgument1 - 30145) ? true : false;
           }
           return true;
         }
-        if (SceneWidgetPart008.booleanState0123) {
-          if (MixedSupport105.booleanState0153) {
+        if (VerticalScrollPane.booleanState0123) {
+          if (MarkerSliderPainter.booleanState0153) {
             return true;
           }
           return StandardContentDialog.computeBoolean1242(integerArgument1 - 30145) ? true : false;

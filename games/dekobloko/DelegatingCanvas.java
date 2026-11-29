@@ -52,7 +52,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
           cipherPacketBufferLocal17 = LabeledWidgetContainer.cipherPacketBufferState0001;
           integerLocal5 = cipherPacketBufferLocal17.readUnsignedByte((byte) -36);
           if (integerLocal5 == 0) {
-            integerArrayLocal7 = UiComponentPart002.computeIntegerArray0082(56);
+            integerArrayLocal7 = MarkerSliderWidget.computeIntegerArray0082(56);
             integerArrayLocal13 = integerArrayLocal7;
             integerArrayLocal9 = integerArrayLocal13;
             cipherPacketBufferLocal10 = cipherPacketBufferLocal17;
@@ -85,7 +85,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
                   NodeHashTable.performAction1498(115);
                   return;
                 }
-                mixedSupport033Local14.integerArrayState0042 = UiComponentPart002.computeIntegerArray0082(109);
+                mixedSupport033Local14.integerArrayState0042 = MarkerSliderWidget.computeIntegerArray0082(109);
                 mixedSupport033Local14.booleanState0041 = true;
                 mixedSupport033Local14.unlink((byte) 119);
               } else {

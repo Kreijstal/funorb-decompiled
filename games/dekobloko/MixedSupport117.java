@@ -10,7 +10,7 @@ final class MixedSupport117 {
     static String stringState0517;
     static String stringState0518;
 
-    final static void performAction1530(String stringArgument1, int[] integerArrayArgument2, byte byteArgument3, SceneWidgetPart008 sceneWidgetPart008Argument4, SceneWidget sceneWidgetArgument5, String stringArgument6, long longArgument7, int integerArgument8, int integerArgument9) {
+    final static void performAction1530(String stringArgument1, int[] integerArrayArgument2, byte byteArgument3, VerticalScrollPane sceneWidgetPart008Argument4, SceneWidget sceneWidgetArgument5, String stringArgument6, long longArgument7, int integerArgument8, int integerArgument9) {
         try {
           NetworkSupport005.sceneWidgetPart008State0004 = sceneWidgetPart008Argument4;
           SceneWidget.mixedSupport099State0001 = new MixedSupport099(sceneWidgetArgument5, longArgument7, stringArgument1, stringArgument6, integerArgument9, integerArgument8, integerArrayArgument2);
@@ -48,7 +48,7 @@ final class MixedSupport117 {
 
     final static long computeLong1528(int integerArgument1) {
         if (integerArgument1 != -1) {
-          MixedSupport117.performAction1526((String) null, (int[]) null, 24, (SceneWidgetPart008) null, (SceneWidget) null, (String) null, -106L, 12, -60);
+          MixedSupport117.performAction1526((String) null, (int[]) null, 24, (VerticalScrollPane) null, (SceneWidget) null, (String) null, -106L, 12, -60);
         }
         return -MixedSupport095.longState0040 + MixedSupport062.correctedCurrentTimeMillis(4);
     }
@@ -62,7 +62,7 @@ final class MixedSupport117 {
     }
 
     /* Full JVM integer arguments; original narrow signature preserved. */
-    final static void performAction1526(String stringArgument1, int[] integerArrayArgument2, int integerArgument3, SceneWidgetPart008 sceneWidgetPart008Argument4, SceneWidget sceneWidgetArgument5, String stringArgument6, long longArgument7, int integerArgument8, int integerArgument9) {
+    final static void performAction1526(String stringArgument1, int[] integerArrayArgument2, int integerArgument3, VerticalScrollPane sceneWidgetPart008Argument4, SceneWidget sceneWidgetArgument5, String stringArgument6, long longArgument7, int integerArgument8, int integerArgument9) {
         try {
           NetworkSupport005.sceneWidgetPart008State0004 = sceneWidgetPart008Argument4;
           SceneWidget.mixedSupport099State0001 = new MixedSupport099(sceneWidgetArgument5, longArgument7, stringArgument1, stringArgument6, integerArgument9, integerArgument8, integerArrayArgument2);

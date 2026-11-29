@@ -964,6 +964,6 @@ final class MixedSupport063 {
 
     static {
         stringState0269 = "Not yet achieved";
-        integerArrayState0111 = UiComponentPart002.computeIntegerArray0082(26);
+        integerArrayState0111 = MarkerSliderWidget.computeIntegerArray0082(26);
     }
 }

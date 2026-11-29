@@ -217,7 +217,7 @@ final class GameMenuPanel {
         while (DualNodeDeque.computeBoolean0027(-128)) {
           this.mixedSupport116State0002.captureCurrentKey(0);
           if (MixedSupport146.integerState0931 == 13) {
-            SceneWidgetPart008.performAction1129(115);
+            VerticalScrollPane.performAction1129(115);
             SecondaryNodeHashTable.booleanState0121 = false;
             ComponentContainer.renderingSupport007State0006.resetMenuPointerSelection(integerArgument1 - 2825, false);
             return;
@@ -261,7 +261,7 @@ final class GameMenuPanel {
             return;
           }
           if (MixedSupport146.integerState0931 == 13) {
-            SceneWidgetPart008.performAction1129(-26);
+            VerticalScrollPane.performAction1129(-26);
             SceneWidgetPart007.booleanState0114 = false;
             RichTextWidget.performAction1363(false, (byte) -108);
             return;
@@ -273,13 +273,13 @@ final class GameMenuPanel {
             if (MixedSupport146.integerState0931 == 96) {
               MixedSupport036.integerState0222 = (3 + MixedSupport036.integerState0222 - 1) % 3;
               this.mixedSupport116State0002.selectOption(MixedSupport036.integerState0222, (byte) -79);
-              SceneWidgetPart008.performAction1129(124);
+              VerticalScrollPane.performAction1129(124);
               this.mixedSupport116State0002.booleanState0177 = false;
             }
             if (MixedSupport146.integerState0931 == 97) {
               MixedSupport036.integerState0222 = (1 + MixedSupport036.integerState0222) % 3;
               this.mixedSupport116State0002.selectOption(MixedSupport036.integerState0222, (byte) -81);
-              SceneWidgetPart008.performAction1129(117);
+              VerticalScrollPane.performAction1129(117);
               this.mixedSupport116State0002.booleanState0177 = false;
             }
             if (MixedSupport146.integerState0931 == 98) {
@@ -477,7 +477,7 @@ final class GameMenuPanel {
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           SecondaryNodeHashTable.booleanState0121 = false;
           ComponentContainer.renderingSupport007State0006.resetMenuPointerSelection(-1, booleanArgument1);
-          SceneWidgetPart008.performAction1129(123);
+          VerticalScrollPane.performAction1129(123);
           return true;
         }
         if (25 == integerLocal1 &&
@@ -645,10 +645,10 @@ final class GameMenuPanel {
             stackStringLocal7 = MixedSupport063.stringState0269;
           }
           MixedSupport042.performAction0537(stackIntegerLocal4, stackIntegerLocal5, stackIntegerLocal6, stackStringLocal7, 80 + integerLocal8, SceneWidget.renderingSupport009State0007);
-          MixedSupport072.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 271, SceneWidgetPart006.stringState0275, 16777215, integerLocal8 + 500);
+          MixedSupport072.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 271, VerticalScrollbar.stringState0275, 16777215, integerLocal8 + 500);
           MixedSupport072.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 289, NetworkSupport007.stringState0346, 16777215, 500 + integerLocal8);
           if (integerLocal12 == 0) {
-            MixedSupport042.performAction0537(271, 256, 16769088, Integer.toString(MixedSupport094.integerArrayState0178[integerLocal10]), integerLocal8 + 500, DraggableWidgetContainer.renderingSupport009State0005);
+            MixedSupport042.performAction0537(271, 256, 16769088, Integer.toString(LinkWidgetPainter.integerArrayState0178[integerLocal10]), integerLocal8 + 500, DraggableWidgetContainer.renderingSupport009State0005);
             for (integerLocal1 = 0; BirthDateInput.integerArrayState0238[integerLocal10] > integerLocal1; integerLocal1++) {
               MixedSupport111.rgbSpriteState0052.draw(integerLocal1 * 5 + (integerLocal8 + 500), 274);
             }
@@ -678,22 +678,22 @@ final class GameMenuPanel {
         if (integerLocal2 == 20 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ValidatedTextField.performAction1167(false, 6, true);
-          SceneWidgetPart008.performAction1129(124);
+          VerticalScrollPane.performAction1129(124);
           return true;
         }
         if ((integerLocal2 == 13 || !booleanArgument2) &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           LobbyRoomRow.booleanState0203 = false;
           RichTextWidget.performAction1363(booleanArgument2, (byte) -111);
-          SceneWidgetPart008.performAction1129(integerArgument1 ^ -14836);
+          VerticalScrollPane.performAction1129(integerArgument1 ^ -14836);
           return true;
         }
         if (booleanArgument2 &&
-          SceneWidgetPart005.integerState0328 != 0 &&
+          QuickChatMenu.integerState0328 != 0 &&
           this.mixedSupport116State0002.integerState0754 != -1) {
           MixedSupport019.integerState0114 = this.mixedSupport116State0002.integerState0754;
           this.mixedSupport116State0002.selectOption(MixedSupport019.integerState0114, (byte) -109);
-          SceneWidgetPart008.performAction1129(125);
+          VerticalScrollPane.performAction1129(125);
           return true;
         }
         return false;
@@ -827,7 +827,7 @@ final class GameMenuPanel {
           }
           if (13 == MixedSupport146.integerState0931 &&
             this.booleanState0093) {
-            SceneWidgetPart008.performAction1129(27);
+            VerticalScrollPane.performAction1129(27);
             MixedSupport016.performAction0205(true);
             return;
           }
@@ -864,7 +864,7 @@ final class GameMenuPanel {
         rgbSpriteLocal7.draw(-(rgbSpriteLocal7.integerState0254 / 2) + 320, -(rgbSpriteLocal7.integerState0260 / 2) + (45 - (integerLocal6 >> 2)));
         if (this.mixedSupport020State0001 == null &&
           !StandardContentDialog.computeBoolean1242(-30146)) {
-          this.mixedSupport020State0001 = UiComponentPart001.computeMixedSupport0200055(7, 10, (byte) -111, 0);
+          this.mixedSupport020State0001 = DialWidget.computeMixedSupport0200055(7, 10, (byte) -111, 0);
         }
         stackIntegerLocal2 = (AgeValidator.integerState0360 != 3) ? 310 : 305;
         integerLocal8 = stackIntegerLocal2;
@@ -933,7 +933,7 @@ final class GameMenuPanel {
         }
         if (0 < this.integerState0367) {
           this.integerState0367 = this.integerState0367 - 1;
-          SceneWidgetPart008.performAction1129(-65);
+          VerticalScrollPane.performAction1129(-65);
           MixedSupport003.performAction0042((byte) -76);
         }
     }
@@ -947,7 +947,7 @@ final class GameMenuPanel {
         if (20 == integerLocal1 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ValidatedTextField.performAction1167(false, 4, true);
-          SceneWidgetPart008.performAction1129(integerArgument1 + 37);
+          VerticalScrollPane.performAction1129(integerArgument1 + 37);
           return true;
         }
         if (integerLocal1 == 21 &&
@@ -955,7 +955,7 @@ final class GameMenuPanel {
           SceneWidgetPart010.performAction1466(true);
           DebouncedFieldValidator.booleanState0006 = false;
           RichTextWidget.performAction1363(booleanArgument2, (byte) -104);
-          SceneWidgetPart008.performAction1129(integerArgument1 ^ -126);
+          VerticalScrollPane.performAction1129(integerArgument1 ^ -126);
           return true;
         }
         return false;
@@ -1023,7 +1023,7 @@ final class GameMenuPanel {
         MixedSupport051.performAction0606(this, (byte) 95);
         while (DualNodeDeque.computeBoolean0027(-18)) {
           if (MixedSupport146.integerState0931 == 13) {
-            SceneWidgetPart008.performAction1129(integerArgument1 + 8749);
+            VerticalScrollPane.performAction1129(integerArgument1 + 8749);
             LobbyRoomRow.booleanState0203 = false;
             RichTextWidget.performAction1363(false, (byte) -112);
             return;
@@ -1035,13 +1035,13 @@ final class GameMenuPanel {
             if (MixedSupport146.integerState0931 == 96) {
               MixedSupport019.integerState0114 = (MixedSupport019.integerState0114 + 1) % 2;
               this.mixedSupport116State0002.selectOption(MixedSupport019.integerState0114, (byte) -91);
-              SceneWidgetPart008.performAction1129(126);
+              VerticalScrollPane.performAction1129(126);
               this.mixedSupport116State0002.booleanState0177 = false;
             }
             if (MixedSupport146.integerState0931 == 97) {
               MixedSupport019.integerState0114 = (MixedSupport019.integerState0114 + 1) % 2;
               this.mixedSupport116State0002.selectOption(MixedSupport019.integerState0114, (byte) -113);
-              SceneWidgetPart008.performAction1129(integerArgument1 + 8601);
+              VerticalScrollPane.performAction1129(integerArgument1 + 8601);
               this.mixedSupport116State0002.booleanState0177 = false;
             }
             if (MixedSupport146.integerState0931 == 98) {
@@ -1081,7 +1081,7 @@ final class GameMenuPanel {
         int integerLocal7 = this.integerState0367 <= 0 ? 1 : 0;
         int integerLocal8 = 3 <= this.integerState0367 ? this.mixedSupport116State0002.integerState0756 - 1 : this.mixedSupport116State0002.integerState0756;
         for (integerLocal1 = integerLocal7; integerLocal1 < integerLocal8; integerLocal1++) {
-          GameplayControls.performAction1749(this.gameDomainSupport002ArrayState0001[integerLocal1].integerState0175, (byte) 50, MixedSupport094.rgbSpriteArrayState0020, this.gameDomainSupport002ArrayState0001[integerLocal1].integerState0176, this.gameDomainSupport002ArrayState0001[integerLocal1].integerState0178, this.gameDomainSupport002ArrayState0001[integerLocal1].integerState0174 + integerLocal6);
+          GameplayControls.performAction1749(this.gameDomainSupport002ArrayState0001[integerLocal1].integerState0175, (byte) 50, LinkWidgetPainter.rgbSpriteArrayState0020, this.gameDomainSupport002ArrayState0001[integerLocal1].integerState0176, this.gameDomainSupport002ArrayState0001[integerLocal1].integerState0178, this.gameDomainSupport002ArrayState0001[integerLocal1].integerState0174 + integerLocal6);
           integerLocal2 = 16687906;
           if (integerLocal1 == this.mixedSupport116State0002.integerState0754) {
             integerLocal2 = 16777215;
@@ -1105,7 +1105,7 @@ final class GameMenuPanel {
         if (20 == integerLocal1 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ValidatedTextField.performAction1167(false, 5, true);
-          SceneWidgetPart008.performAction1129(-72);
+          VerticalScrollPane.performAction1129(-72);
           return true;
         }
         if ((integerLocal1 == 19 ||
@@ -1124,7 +1124,7 @@ final class GameMenuPanel {
             SceneWidgetPart007.booleanState0114 = false;
           }
           RichTextWidget.performAction1363(booleanArgument1, (byte) -102);
-          SceneWidgetPart008.performAction1129(115);
+          VerticalScrollPane.performAction1129(115);
           return true;
         }
         if (integerArgument2 < 119) {
@@ -1668,7 +1668,7 @@ final class GameMenuPanel {
           }
           integerLocal18 = 16694016;
           if (integerLocal1 != this.mixedSupport116State0002.integerState0754) {
-            GameplayControls.performAction1749(integerLocal9, (byte) 50, MixedSupport094.rgbSpriteArrayState0020, gameDomainSupport002Local6.integerState0176, integerLocal8, integerLocal5 + gameDomainSupport002Local6.integerState0174);
+            GameplayControls.performAction1749(integerLocal9, (byte) 50, LinkWidgetPainter.rgbSpriteArrayState0020, gameDomainSupport002Local6.integerState0176, integerLocal8, integerLocal5 + gameDomainSupport002Local6.integerState0174);
           } else {
             integerLocal18 = 16777215;
             GameplayControls.performAction1749(integerLocal9, (byte) 50, CacheWorkQueue.rgbSpriteArrayState0016, gameDomainSupport002Local6.integerState0176, integerLocal8, integerLocal5 + gameDomainSupport002Local6.integerState0174);
@@ -1717,7 +1717,7 @@ final class GameMenuPanel {
                   if ((1 << gameSessionLocal12.mixedSupport028State0001.integerState0173) - 1 != (gameSessionLocal12.integerState0613 | 1 << gameSessionLocal12.integerState0612)) {
                     stringLocal7 = ResourceArchive.stringState0287;
                   } else {
-                    stringLocal7 = SceneWidgetPart005.stringState0254;
+                    stringLocal7 = QuickChatMenu.stringState0254;
                   }
                 } else {
                   if ((CipherPacketBuffer.integerState0799 & 16) == 0) {
@@ -1792,7 +1792,7 @@ final class GameMenuPanel {
             return;
           }
           if (MixedSupport146.integerState0931 == 13) {
-            SceneWidgetPart008.performAction1129(-77);
+            VerticalScrollPane.performAction1129(-77);
             LoginCredentialPayload.booleanState0048 = false;
             RichTextWidget.performAction1363(false, (byte) -107);
             return;
@@ -1805,13 +1805,13 @@ final class GameMenuPanel {
             if (MixedSupport146.integerState0931 == 96) {
               MixedSupport036.integerState0222 = (-1 + (3 + MixedSupport036.integerState0222)) % 3;
               this.mixedSupport116State0002.selectOption(MixedSupport036.integerState0222, (byte) -113);
-              SceneWidgetPart008.performAction1129(4);
+              VerticalScrollPane.performAction1129(4);
               this.mixedSupport116State0002.booleanState0177 = false;
             }
             if (MixedSupport146.integerState0931 == 97) {
               MixedSupport036.integerState0222 = (MixedSupport036.integerState0222 + 1) % 3;
               this.mixedSupport116State0002.selectOption(MixedSupport036.integerState0222, (byte) -75);
-              SceneWidgetPart008.performAction1129(-117);
+              VerticalScrollPane.performAction1129(-117);
               this.mixedSupport116State0002.booleanState0177 = false;
             }
             if (MixedSupport146.integerState0931 == 98) {
@@ -1876,7 +1876,7 @@ final class GameMenuPanel {
         if (20 == integerLocal1 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ValidatedTextField.performAction1167(false, 8, true);
-          SceneWidgetPart008.performAction1129(-11);
+          VerticalScrollPane.performAction1129(-11);
           return true;
         }
         if ((integerLocal1 == 3 || integerLocal1 == 13 || !booleanArgument1) &&
@@ -1886,15 +1886,15 @@ final class GameMenuPanel {
             LoginPanel.booleanState0066 = false;
           }
           RichTextWidget.performAction1363(booleanArgument1, (byte) -103);
-          SceneWidgetPart008.performAction1129(11);
+          VerticalScrollPane.performAction1129(11);
           return true;
         }
         if (booleanArgument1 &&
-          SceneWidgetPart005.integerState0328 != 0 &&
+          QuickChatMenu.integerState0328 != 0 &&
           this.mixedSupport116State0002.integerState0754 != -1) {
           MixedSupport036.integerState0222 = this.mixedSupport116State0002.integerState0754;
           this.mixedSupport116State0002.selectOption(MixedSupport036.integerState0222, (byte) -103);
-          SceneWidgetPart008.performAction1129(119);
+          VerticalScrollPane.performAction1129(119);
           return true;
         }
         if (byteArgument2 > -41) {
@@ -1969,7 +1969,7 @@ final class GameMenuPanel {
     private final void showNextInstructionPage(int integerArgument1) {
         if (this.integerState0367 < 3) {
           this.integerState0367 = this.integerState0367 + 1;
-          SceneWidgetPart008.performAction1129(120);
+          VerticalScrollPane.performAction1129(120);
           MixedSupport003.performAction0042((byte) -87);
         }
         int integerLocal1 = 116 % ((integerArgument1 - 18) / 61);
@@ -1984,7 +1984,7 @@ final class GameMenuPanel {
         if (17 == integerLocal1 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ComponentContainer.gameSessionState0002.performAction1325(integerArgument1 ^ -77);
-          SceneWidgetPart008.performAction1129(-72);
+          VerticalScrollPane.performAction1129(-72);
           return true;
         }
         if (integerLocal1 == 18 &&
@@ -1995,7 +1995,7 @@ final class GameMenuPanel {
           if (MixedSupport034.booleanState0042) {
             MixedSupport045.performAction0554(false, 0, 11);
           }
-          SceneWidgetPart008.performAction1129(127);
+          VerticalScrollPane.performAction1129(127);
           return true;
         }
         return false;
@@ -2009,7 +2009,7 @@ final class GameMenuPanel {
         MixedSupport051.performAction0606(this, (byte) 95);
         while (DualNodeDeque.computeBoolean0027(10)) {
           if (13 == MixedSupport146.integerState0931) {
-            SceneWidgetPart008.performAction1129(118);
+            VerticalScrollPane.performAction1129(118);
             BucketBoard.booleanState0109 = false;
             RichTextWidget.performAction1363(false, (byte) -117);
             return;
@@ -2027,7 +2027,7 @@ final class GameMenuPanel {
         if (integerLocal3 != 0) {
           return;
         }
-        if (SceneWidgetPart005.integerState0328 != 0) {
+        if (QuickChatMenu.integerState0328 != 0) {
           discarded$0 = this.drawOrSelectAchievementIcon(true, (byte) -51);
         }
     }
@@ -2077,19 +2077,19 @@ final class GameMenuPanel {
         }
         if (integerLocal1 == 1 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
-          SceneWidgetPart008.performAction1129(120);
+          VerticalScrollPane.performAction1129(120);
           BirthDateTextFields.performAction1277(false, false, true);
           return true;
         }
         if (integerLocal1 == 2 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
-          SceneWidgetPart008.performAction1129(40);
+          VerticalScrollPane.performAction1129(40);
           GameplayControls.performAction1752(booleanArgument2, (byte) -73);
           return true;
         }
         if (integerLocal1 == 3 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
-          SceneWidgetPart008.performAction1129(-80);
+          VerticalScrollPane.performAction1129(-80);
           PlayerNameAvailabilityValidator.performAction0825(0, booleanArgument2);
           return true;
         }
@@ -2097,14 +2097,14 @@ final class GameMenuPanel {
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           SecondaryNodeHashTable.booleanState0121 = true;
           MixedSupport033.renderingSupport007State0004 = InteractiveComponent.createInstructionsMenu(booleanArgument2, this.booleanState0093, 640);
-          SceneWidgetPart008.performAction1129(7);
+          VerticalScrollPane.performAction1129(7);
           return true;
         }
         if (integerLocal1 == 5 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ComponentContainer.gameSessionState0002.showTutorialHint((byte) -68);
           MixedSupport016.performAction0205(true);
-          SceneWidgetPart008.performAction1129(116);
+          VerticalScrollPane.performAction1129(116);
           return true;
         }
         integerLocal2 = -97 / ((integerArgument1 + 46) / 55);
@@ -2217,48 +2217,48 @@ final class GameMenuPanel {
           if (MixedSupport020.fullscreenCanvasState0001 == null) {
             HuffmanCodec.performAction0823(2, booleanArgument2);
           } else {
-            MixedSupport118.performAction1548(false);
+            WidgetStateStyle.performAction1548(false);
           }
-          SceneWidgetPart008.performAction1129(119);
+          VerticalScrollPane.performAction1129(119);
           return true;
         }
         if (integerLocal1 == 9 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           LobbyRoomRow.booleanState0203 = true;
           ContentTransitionDialog.renderingSupport007State0002 = NetworkSupport009.createMultiplayerRankingsMenu(booleanArgument2, 415);
-          SceneWidgetPart008.performAction1129(-105);
+          VerticalScrollPane.performAction1129(-105);
           return true;
         }
         if (integerLocal1 == 10 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           SceneWidgetPart007.booleanState0114 = true;
-          MixedSupport020.renderingSupport007State0003 = MixedSupport105.createChallengeHighscoresMenu(-108, booleanArgument2);
-          SceneWidgetPart008.performAction1129(127);
+          MixedSupport020.renderingSupport007State0003 = MarkerSliderPainter.createChallengeHighscoresMenu(-108, booleanArgument2);
+          VerticalScrollPane.performAction1129(127);
           return true;
         }
         if (19 == integerLocal1 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           LoginCredentialPayload.booleanState0048 = true;
           MixedSupport007.renderingSupport007State0001 = FullscreenStatusDialog.createStaminaHighscoresMenu((byte) -80, booleanArgument2);
-          SceneWidgetPart008.performAction1129(-14);
+          VerticalScrollPane.performAction1129(-14);
           return true;
         }
         if (11 == integerLocal1 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           BucketBoard.booleanState0109 = true;
           MixedSupport051.renderingSupport007State0005 = IterableNodeCollection.createAchievementsMenu(MixedSupport088.integerArrayState0172, booleanArgument2, 0, -128);
-          SceneWidgetPart008.performAction1129(114);
+          VerticalScrollPane.performAction1129(114);
           return true;
         }
         if (12 == integerLocal1 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
-          SceneWidgetPart008.performAction1129(-38);
-          MixedSupport118.performAction1548(false);
+          VerticalScrollPane.performAction1129(-38);
+          WidgetStateStyle.performAction1548(false);
           TextHotspotBounds.openQuitPage((byte) -17, DraggableWidgetContainer.computeApplet1485(25144));
         }
         if (integerLocal1 == 13 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
-          SceneWidgetPart008.performAction1129(13);
+          VerticalScrollPane.performAction1129(13);
           MixedSupport016.performAction0205(true);
           return true;
         }
@@ -2269,28 +2269,28 @@ final class GameMenuPanel {
           ComponentContainer.renderingSupport007State0006 = MixedSupport033.computeRenderingSupport0070497(false, false, 0, false, ComponentContainer.gameSessionState0002.booleanState0147, 32357, false, false);
           MixedSupport133.performAction1677((byte) -30);
           MixedSupport023.performAction0341(booleanArgument2, 95);
-          SceneWidgetPart008.performAction1129(126);
+          VerticalScrollPane.performAction1129(126);
           return true;
         }
         if (integerLocal1 == 15 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ComponentContainer.gameSessionState0002.performAction1319(-62);
           MixedSupport016.performAction0205(true);
-          SceneWidgetPart008.performAction1129(124);
+          VerticalScrollPane.performAction1129(124);
           return true;
         }
         if (integerLocal1 == 16 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ComponentContainer.gameSessionState0002.performAction1334(-49);
           MixedSupport016.performAction0205(true);
-          SceneWidgetPart008.performAction1129(-19);
+          VerticalScrollPane.performAction1129(-19);
           return true;
         }
         if (integerLocal1 == 17 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ComponentContainer.gameSessionState0002.performAction1325(-89);
           MixedSupport016.performAction0205(true);
-          SceneWidgetPart008.performAction1129(122);
+          VerticalScrollPane.performAction1129(122);
           return true;
         }
         if (integerLocal1 == 18 &&
@@ -2302,7 +2302,7 @@ final class GameMenuPanel {
             MixedSupport045.performAction0554(false, 0, 11);
           }
           MixedSupport016.performAction0205(true);
-          SceneWidgetPart008.performAction1129(-42);
+          VerticalScrollPane.performAction1129(-42);
           return true;
         }
         return false;
@@ -2356,14 +2356,14 @@ final class GameMenuPanel {
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           SceneWidgetPart007.booleanState0114 = false;
           RichTextWidget.performAction1363(booleanArgument1, (byte) -103);
-          SceneWidgetPart008.performAction1129(122);
+          VerticalScrollPane.performAction1129(122);
           return true;
         }
-        if (booleanArgument1 && SceneWidgetPart005.integerState0328 != 0 &&
+        if (booleanArgument1 && QuickChatMenu.integerState0328 != 0 &&
           this.mixedSupport116State0002.integerState0754 != -1) {
           MixedSupport036.integerState0222 = this.mixedSupport116State0002.integerState0754;
           this.mixedSupport116State0002.selectOption(MixedSupport036.integerState0222, (byte) -112);
-          SceneWidgetPart008.performAction1129(integerArgument2 - 34);
+          VerticalScrollPane.performAction1129(integerArgument2 - 34);
           return true;
         }
         if (integerArgument2 != 1) {

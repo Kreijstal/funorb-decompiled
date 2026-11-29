@@ -242,7 +242,7 @@ final class LabeledWidgetContainer extends ComponentDecorator {
         RgbSprite[] rgbSpriteArrayLocal7 = new RgbSprite[GameMenuOption.integerState0177];
         for (integerLocal1 = 0; integerLocal1 < GameMenuOption.integerState0177; integerLocal1++) {
           integerLocal2 = MixedSupport052.integerArrayState0054[integerLocal1] * MixedSupport123.integerArrayState0208[integerLocal1];
-          byteArrayLocal3 = SceneWidgetPart011.byteArrayArrayState0008[integerLocal1];
+          byteArrayLocal3 = TabbedPane.byteArrayArrayState0008[integerLocal1];
           integerArrayLocal4 = new int[integerLocal2];
           for (integerLocal5 = 0; integerLocal5 < integerLocal2; integerLocal5++) {
             integerArrayLocal4[integerLocal5] = GrowableIntArray.integerArrayState0152[PlayerBoardUpdateQueue.bitwiseAnd((int) byteArrayLocal3[integerLocal5], 255)];

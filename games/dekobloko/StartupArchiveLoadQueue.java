@@ -197,7 +197,7 @@ final class StartupArchiveLoadQueue {
           } else {
             stackIntegerLocal9 = 0;
           }
-          MixedSupport117.performAction1526(stackStringLocal1, (int[]) (stackObjectLocal2), stackIntegerLocal3, (SceneWidgetPart008) (stackObjectLocal4), stackSceneWidgetLocal5, stackStringLocal6, stackLongLocal7, stackIntegerLocal8, stackIntegerLocal9);
+          MixedSupport117.performAction1526(stackStringLocal1, (int[]) (stackObjectLocal2), stackIntegerLocal3, (VerticalScrollPane) (stackObjectLocal4), stackSceneWidgetLocal5, stackStringLocal6, stackLongLocal7, stackIntegerLocal8, stackIntegerLocal9);
           if (0 == mixedSupport056Argument1.integerState0290 &&
             !Js5ArchiveManager.computeBoolean1100(-18163) &&
             MixedSupport016.sceneWidgetPart013State0001 == null &&
@@ -205,11 +205,11 @@ final class StartupArchiveLoadQueue {
             if (!PacketBuffer.booleanState0228) {
               mixedSupport099Local17 = SceneWidget.mixedSupport099State0001;
               stringLocal18 = UsernameLoginCredentials.stringState0629;
-              mixedSupport099Local17.sceneWidgetPart002State0002.performAction0560(stringLocal18, 14, -61);
+              mixedSupport099Local17.sceneWidgetPart002State0002.addTextAction(stringLocal18, 14, -61);
             }
             mixedSupport099Local19 = SceneWidget.mixedSupport099State0001;
             stringLocal20 = MatchingFieldValidator.stringState0471;
-            mixedSupport099Local19.sceneWidgetPart002State0002.performAction0560(stringLocal20, 20, 91);
+            mixedSupport099Local19.sceneWidgetPart002State0002.addTextAction(stringLocal20, 20, 91);
           }
           if (mixedSupport056Argument1.integerState0290 == 1 &&
             !Js5ArchiveManager.computeBoolean1100(-18163) &&
@@ -218,11 +218,11 @@ final class StartupArchiveLoadQueue {
             if (!PacketBuffer.booleanState0228) {
               mixedSupport099Local21 = SceneWidget.mixedSupport099State0001;
               stringLocal22 = EmailLoginCredentials.stringState0376;
-              mixedSupport099Local21.sceneWidgetPart002State0002.performAction0560(stringLocal22, 14, 121);
+              mixedSupport099Local21.sceneWidgetPart002State0002.addTextAction(stringLocal22, 14, 121);
             }
             mixedSupport099Local23 = SceneWidget.mixedSupport099State0001;
             stringLocal24 = MixedSupport028.stringState0139;
-            mixedSupport099Local23.sceneWidgetPart002State0002.performAction0560(stringLocal24, 20, -57);
+            mixedSupport099Local23.sceneWidgetPart002State0002.addTextAction(stringLocal24, 20, -57);
           }
           SceneWidget.mixedSupport099State0001.performAction1233(-92);
           SceneWidget.mixedSupport099State0001.performAction1231(booleanArgument2, 29072);
@@ -232,7 +232,7 @@ final class StartupArchiveLoadQueue {
           mixedSupport099Local25 = SceneWidget.mixedSupport099State0001;
           integerLocal15 = LoginPanel.integerState0276;
           integerLocal16 = TextLineMetrics.integerState0535;
-          mixedSupport099Local25.sceneWidgetPart002State0002.performAction0561(integerLocal16, integerLocal15, 121, 0, 0);
+          mixedSupport099Local25.sceneWidgetPart002State0002.layoutPopupAtAnchor(integerLocal16, integerLocal15, 121, 0, 0);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal26) {
           caughtExceptionLocal13 = caughtParameterLocal26;

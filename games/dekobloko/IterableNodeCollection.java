@@ -33,13 +33,13 @@ final class IterableNodeCollection implements Iterable {
             renderingSupport007Local8.addMenuOption(gameDomainSupport002Local7, 100);
           }
           if (SceneWidgetPart007.booleanState0114) {
-            gameDomainSupport002Local9 = new GameMenuOption(10, SceneWidgetPart006.stringState0276, DefaultTextWidgetRenderer.renderingSupport009State0001);
+            gameDomainSupport002Local9 = new GameMenuOption(10, VerticalScrollbar.stringState0276, DefaultTextWidgetRenderer.renderingSupport009State0001);
             gameDomainSupport002Local9.integerState0174 = -(gameDomainSupport002Local9.integerState0176 / 2) + 320;
             gameDomainSupport002Local9.integerState0178 = 387;
             renderingSupport007Local8.addMenuOption(gameDomainSupport002Local9, 101);
           }
           if (LoginCredentialPayload.booleanState0048) {
-            gameDomainSupport002Local10 = new GameMenuOption(19, SceneWidgetPart006.stringState0276, DefaultTextWidgetRenderer.renderingSupport009State0001);
+            gameDomainSupport002Local10 = new GameMenuOption(19, VerticalScrollbar.stringState0276, DefaultTextWidgetRenderer.renderingSupport009State0001);
             gameDomainSupport002Local10.integerState0178 = 387;
             gameDomainSupport002Local10.integerState0174 = -(gameDomainSupport002Local10.integerState0176 / 2) + 320;
             renderingSupport007Local8.addMenuOption(gameDomainSupport002Local10, 100);
@@ -95,7 +95,7 @@ final class IterableNodeCollection implements Iterable {
     }
 
     final static void performAction1656(int integerArgument1) {
-        MixedSupport144 cachedMixedSupport144Local1 = (MixedSupport144) (MixedSupport118.nodeDequeState0032.removeFirst(-89));
+        MixedSupport144 cachedMixedSupport144Local1 = (MixedSupport144) (WidgetStateStyle.nodeDequeState0032.removeFirst(-89));
         MixedSupport144 mixedSupport144Local2 = cachedMixedSupport144Local1;
         MixedSupport144 mixedSupport144Local3 = cachedMixedSupport144Local1;
         if (integerArgument1 != -9074) {

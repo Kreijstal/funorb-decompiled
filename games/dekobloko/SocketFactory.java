@@ -15,7 +15,7 @@ abstract class SocketFactory {
     final static void performAction1792(byte byteArgument1) {
         if (MixedSupport046.booleanState0053) {
           GameDomainSupport001.performAction0097(true);
-          SceneWidgetPart006.performAction0778(74);
+          VerticalScrollbar.performAction0778(74);
           MixedSupport021.performAction0325(true);
           MixedSupport046.booleanState0053 = false;
           if (byteArgument1 <= 46) {
@@ -38,7 +38,7 @@ abstract class SocketFactory {
         String stackStringLocal5 = null;
         RuntimeException caughtExceptionLocal6 = null;
         try {
-          if (!SceneWidgetPart002.computeBoolean0558(integerArgument4, resourceArchiveArgument1, integerArgument3, 115)) {
+          if (!PopupActionMenu.computeBoolean0558(integerArgument4, resourceArchiveArgument1, integerArgument3, 115)) {
             return null;
           }
           if (integerArgument2 >= -123) {

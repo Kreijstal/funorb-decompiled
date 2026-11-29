@@ -6,7 +6,7 @@ final class SceneWidgetPart010 extends SceneWidget {
     static RgbSprite[] rgbSpriteArrayState0025;
     static int integerState0722;
     SceneWidget sceneWidgetState0107;
-    SceneWidgetPart008 sceneWidgetPart008State0005;
+    VerticalScrollPane sceneWidgetPart008State0005;
     SceneWidget sceneWidgetState0108;
 
     final void performAction1462(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8) {
@@ -114,7 +114,7 @@ final class SceneWidgetPart010 extends SceneWidget {
     }
 
     final static void performAction1468(byte byteArgument1) {
-        MixedSupport118.performAction1548(false);
+        WidgetStateStyle.performAction1548(false);
         if (null != GameDomainSupport004.canvasState0001) {
           SceneWidgetPart012.performAction1609(false, GameDomainSupport004.canvasState0001);
         }
@@ -137,11 +137,11 @@ final class SceneWidgetPart010 extends SceneWidget {
         rgbSpriteArrayState0025 = null;
     }
 
-    SceneWidgetPart010(long longArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3, SceneWidgetPart006 sceneWidgetPart006Argument4, SceneWidget sceneWidgetArgument5, String stringArgument6, String stringArgument7) {
+    SceneWidgetPart010(long longArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3, VerticalScrollbar sceneWidgetPart006Argument4, SceneWidget sceneWidgetArgument5, String stringArgument6, String stringArgument7) {
         super(longArgument1, sceneWidgetArgument2);
         try {
           this.sceneWidgetState0108 = new SceneWidget(0L, (SceneWidget) null);
-          this.sceneWidgetPart008State0005 = new SceneWidgetPart008(0L, this.sceneWidgetState0108, sceneWidgetArgument3, sceneWidgetPart006Argument4);
+          this.sceneWidgetPart008State0005 = new VerticalScrollPane(0L, this.sceneWidgetState0108, sceneWidgetArgument3, sceneWidgetPart006Argument4);
           this.sceneWidgetState0106 = new SceneWidget(0L, sceneWidgetArgument5);
           this.sceneWidgetState0107 = new SceneWidget(0L, sceneWidgetArgument5);
           this.sceneWidgetState0106.stringState0598 = stringArgument6;
@@ -157,7 +157,7 @@ final class SceneWidgetPart010 extends SceneWidget {
     final void performAction1461(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         int integerLocal1 = (this.integerState0896 + integerArgument3) / 2;
         int integerLocal2 = this.integerState0915 - integerArgument2;
-        this.sceneWidgetPart008State0005.performAction1122(6, 0, integerArgument1, 0, -integerArgument3 + integerLocal2, this.integerState0896, integerArgument3);
+        this.sceneWidgetPart008State0005.setScrollPaneBounds(6, 0, integerArgument1, 0, -integerArgument3 + integerLocal2, this.integerState0896, integerArgument3);
         this.sceneWidgetState0106.integerState0903 = integerLocal2;
         if (integerArgument4 != 16) {
           rgbSpriteArrayState0025 = (RgbSprite[]) null;

@@ -91,7 +91,7 @@ final class MixedSupport033 extends HashNode {
           renderingSupport007Local19.addMenuOption(new GameMenuOption(13, MixedSupport083.stringState0355, DefaultTextWidgetRenderer.renderingSupport009State0001), integerArgument6 ^ 32284);
         } else {
           renderingSupport007Local19.addMenuOption(new GameMenuOption(1, NetworkSupport004.stringState0209, DefaultTextWidgetRenderer.renderingSupport009State0001), integerArgument6 - 32232);
-          renderingSupport007Local19.addMenuOption(new GameMenuOption(2, UiComponentPart002.stringState0037, DefaultTextWidgetRenderer.renderingSupport009State0001), integerArgument6 ^ 32281);
+          renderingSupport007Local19.addMenuOption(new GameMenuOption(2, MarkerSliderWidget.stringState0037, DefaultTextWidgetRenderer.renderingSupport009State0001), integerArgument6 ^ 32281);
           renderingSupport007Local19.addMenuOption(new GameMenuOption(3, MixedSupport089.stringState0373, DefaultTextWidgetRenderer.renderingSupport009State0001), 117);
         }
         renderingSupport007Local19.addMenuOption(new GameMenuOption(4, LabeledWidgetContainer.stringState0109, DefaultTextWidgetRenderer.renderingSupport009State0001), 117);
@@ -171,7 +171,7 @@ final class MixedSupport033 extends HashNode {
               if (integerLocal26 > integerLocal20) {
                 integerLocal20 = integerLocal26;
               }
-              integerLocal27 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(SceneWidgetPart005.stringState0254);
+              integerLocal27 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(QuickChatMenu.stringState0254);
               if (integerLocal20 < integerLocal27) {
                 integerLocal20 = integerLocal27;
               }
@@ -293,7 +293,7 @@ final class MixedSupport033 extends HashNode {
     }
 
     final static void performAction0499(int integerArgument1) {
-        MixedSupport094.performAction1203((byte) -100);
+        LinkWidgetPainter.performAction1203((byte) -100);
         ByteArrayPoolSupport.performAction1665(ComponentContainer.integerState0377, MixedSupport139.integerState0855, AlphaWidgetContainer.rgbSpriteArrayState0010[0].integerState0254, GameApplet.integerState0292, SecondaryNodeHashTable.integerState0540, integerArgument1 ^ -110);
         if (integerArgument1 != 18) {
           MixedSupport033.performAction0494(79, true);

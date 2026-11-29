@@ -183,22 +183,22 @@ final class VertexMesh {
             integerLocal21 = (2 + AsyncUrlDownload.sceneWidgetState0093.integerState0896) / 2;
             MixedSupport121.sceneWidgetState0117.performAction1764(-2 + integerLocal21, integerArgument4 ^ 48, -40 + AsyncUrlDownload.sceneWidgetState0093.integerState0915, 40, 0);
             MixedSupport087.sceneWidgetState0091.performAction1764(AsyncUrlDownload.sceneWidgetState0093.integerState0896 - integerLocal21, integerArgument4 - 48, -40 + AsyncUrlDownload.sceneWidgetState0093.integerState0915, 40, integerLocal21);
-            if (UiComponentPart002.integerArrayState0014.length == 1 &&
-              UiComponentPart002.integerArrayState0014[0] == 2) {
+            if (MarkerSliderWidget.integerArrayState0014.length == 1 &&
+              MarkerSliderWidget.integerArrayState0014[0] == 2) {
               integerLocal22 = 0;
             } else {
               integerLocal22 = 0;
               integerLocal23 = 0;
               integerLocal25 = 0;
               while (true) {
-                if (UiComponentPart002.integerArrayState0014.length > integerLocal25) {
+                if (MarkerSliderWidget.integerArrayState0014.length > integerLocal25) {
                   stackIntegerLocal1 = ((MixedSupport070.byteArrayState0011[integerLocal25 / 8] & 1 << (integerLocal25 & 7)) == 0) ? 0 : 1;
                   integerLocal26 = stackIntegerLocal1;
                   if (integerLocal26 != 0) {
                     integerLocal23++;
                   }
                   if (integerLocal26 != 0 &&
-                    UiComponentPart002.integerArrayState0014[integerLocal25] != 2) {
+                    MarkerSliderWidget.integerArrayState0014[integerLocal25] != 2) {
                     integerLocal22 = 1;
                   } else {
                     integerLocal25++;
@@ -258,7 +258,7 @@ final class VertexMesh {
               ComponentDecorator.sceneWidgetState0078.booleanState0212 = true;
               MixedSupport121.sceneWidgetState0117.stringState0598 = SectorCacheStore.stringState0310;
               LobbyRoomRow.booleanState0207 = true;
-              if (MixedSupport009.integerArrayArrayState0004 != null) {
+              if (StatefulWidgetPainter.integerArrayArrayState0004 != null) {
                 MixedSupport046.booleanState0052 = false;
                 if (SceneWidgetNode.byteArrayState0012 == null) {
                   SceneWidgetNode.byteArrayState0012 = new byte[MixedSupport063.integerState0336];
@@ -317,7 +317,7 @@ final class VertexMesh {
           stackBooleanLocal15 = false;
           stackBooleanLocal16 = (booleanArgument2) && (!booleanArgument3) && (NanoFrameTimer.booleanState0028);
           ((SceneWidget) (Object) stackSceneWidgetLocal14).performAction1772(stackBooleanLocal15, stackBooleanLocal16);
-          PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.performAction1574(false);
+          PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.updateTabSelection(false);
           if (integerArgument4 != 48) {
             VertexMesh.performAction1721(49, 2, 67);
           }

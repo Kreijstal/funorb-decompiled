@@ -40,7 +40,7 @@ final class MixedSupport054 {
                   if (MixedSupport121.integerState0778 > 0) {
                     MixedSupport121.integerState0778 = MixedSupport121.integerState0778 - 1;
                   } else {
-                    if (UiComponentPart009.integerState0149 > GuestPlayConfirmationForm.integerState0437) {
+                    if (CheckboxWidget.integerState0149 > GuestPlayConfirmationForm.integerState0437) {
                       if (GuestPlayConfirmationForm.integerState0437 == 0) {
                         SceneWidgetPart012.performAction1612((byte) -40);
                       }
@@ -55,7 +55,7 @@ final class MixedSupport054 {
                   if (MixedSupport121.integerState0778 > 0) {
                     MixedSupport121.integerState0778 = MixedSupport121.integerState0778 - 1;
                   } else {
-                    if (UiComponentPart009.integerState0149 > DelayedInboundPacket.integerState0064) {
+                    if (CheckboxWidget.integerState0149 > DelayedInboundPacket.integerState0064) {
                       if (0 == DelayedInboundPacket.integerState0064) {
                         SceneWidgetPart007.performAction1053(integerArgument2 + 1843, true);
                       }
@@ -71,7 +71,7 @@ final class MixedSupport054 {
                 if (0 < DelayedInboundPacket.integerState0064) {
                   DelayedInboundPacket.integerState0064 = DelayedInboundPacket.integerState0064 - 1;
                 } else {
-                  if (MixedSupport121.integerState0778 < UiComponentPart009.integerState0149) {
+                  if (MixedSupport121.integerState0778 < CheckboxWidget.integerState0149) {
                     if (MixedSupport121.integerState0778 == 0) {
                       SceneWidgetPart007.performAction1053(0, false);
                     }

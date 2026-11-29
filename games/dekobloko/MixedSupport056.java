@@ -60,7 +60,7 @@ final class MixedSupport056 {
             canvasLocal1 = (java.awt.Canvas) null;
             MixedSupport056.performAction0668((java.awt.Canvas) null, (byte) -79);
           }
-          InputAdapter001.attachMouseListeners(-2204, (java.awt.Component) ((Object) canvasArgument1));
+          DialWidgetPainter.attachMouseListeners(-2204, (java.awt.Component) ((Object) canvasArgument1));
           if (MixedSupport127.mouseWheelInputState0001 != null) {
             MixedSupport127.mouseWheelInputState0001.attachToComponent((java.awt.Component) ((Object) canvasArgument1), -63);
           }

@@ -105,7 +105,7 @@ abstract class ObjectCacheEntry extends DualNode {
           }
           longLocal7 = MixedSupport062.correctedCurrentTimeMillis(integerArgument2 + 4);
           if (MixedSupport126.integerState0792 != 0 &&
-            UiComponentPart009.integerState0150 < 0) {
+            CheckboxWidget.integerState0150 < 0) {
             renderingSupport001Local9 = (DelayedInboundPacket) (MixedSupport018.nodeDequeState0006.beginBackward((byte) -98));
             if (renderingSupport001Local9 != null &&
               renderingSupport001Local9.longState0004 < longLocal7) {
@@ -126,14 +126,14 @@ abstract class ObjectCacheEntry extends DualNode {
             ObjectCacheEntry.computeInteger1729(-63);
           }
           while (true) {
-            if (0 > UiComponentPart009.integerState0150) {
+            if (0 > CheckboxWidget.integerState0150) {
               LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;
               if (!MixedSupport098.computeBoolean1219(integerArgument2 + 25973, 1)) {
                 return false;
               }
-              UiComponentPart009.integerState0150 = LabeledWidgetContainer.cipherPacketBufferState0001.readCipheredByte((byte) 81);
+              CheckboxWidget.integerState0150 = LabeledWidgetContainer.cipherPacketBufferState0001.readCipheredByte((byte) 81);
               LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;
-              NetworkSupport012.integerState0759 = integerArrayArgument1[UiComponentPart009.integerState0150];
+              NetworkSupport012.integerState0759 = integerArrayArgument1[CheckboxWidget.integerState0150];
             }
             if (!MixedSupport039.pollInboundPacketPayload((byte) 116)) {
               return false;
@@ -142,8 +142,8 @@ abstract class ObjectCacheEntry extends DualNode {
               GuestPlayConfirmationForm.integerState0438 = GameDomainSupport001.integerState0051;
               GameDomainSupport001.integerState0051 = ComponentContainer.integerState0378;
               ComponentContainer.integerState0378 = HashNode.integerState0070;
-              HashNode.integerState0070 = UiComponentPart009.integerState0150;
-              UiComponentPart009.integerState0150 = -1;
+              HashNode.integerState0070 = CheckboxWidget.integerState0150;
+              CheckboxWidget.integerState0150 = -1;
               return true;
             }
             integerLocal10 = MixedSupport126.integerState0792;
@@ -153,12 +153,12 @@ abstract class ObjectCacheEntry extends DualNode {
                 integerLocal10 = 0;
               }
             }
-            renderingSupport001Local11 = new DelayedInboundPacket(longLocal7 + (long)integerLocal10, UiComponentPart009.integerState0150, new byte[NetworkSupport012.integerState0759]);
+            renderingSupport001Local11 = new DelayedInboundPacket(longLocal7 + (long)integerLocal10, CheckboxWidget.integerState0150, new byte[NetworkSupport012.integerState0759]);
             for (integerLocal2 = 0; NetworkSupport012.integerState0759 > integerLocal2; integerLocal2++) {
               renderingSupport001Local11.byteArrayState0003[integerLocal2] = LabeledWidgetContainer.cipherPacketBufferState0001.payload[integerLocal2];
             }
             MixedSupport018.nodeDequeState0006.addFirst(renderingSupport001Local11, integerArgument2 ^ 2777);
-            UiComponentPart009.integerState0150 = -1;
+            CheckboxWidget.integerState0150 = -1;
           }
         } catch (java.lang.RuntimeException caughtParameterLocal13) {
           caughtExceptionLocal6 = caughtParameterLocal13;

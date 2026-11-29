@@ -88,7 +88,7 @@ abstract class MouseWheelInput {
         if (byteArgument2 >= -101) {
           return;
         }
-        UiComponentPart001.integerState0034 = integerArgument1;
+        DialWidget.integerState0034 = integerArgument1;
     }
 
     final static LoginCredentialPayload createLoginPayloadForIdentifier(boolean booleanArgument1, String stringArgument2, String stringArgument3, int integerArgument4) {

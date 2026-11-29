@@ -43,7 +43,7 @@ final class MixedSupport088 {
     static {
         integerState0545 = 50;
         stringState0370 = "Add friend";
-        integerArrayState0172 = UiComponentPart002.computeIntegerArray0082(-123);
+        integerArrayState0172 = MarkerSliderWidget.computeIntegerArray0082(-123);
         stringState0371 = "Did you know?";
     }
 }

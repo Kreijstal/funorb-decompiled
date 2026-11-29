@@ -145,7 +145,7 @@ final class NodeDeque {
             ArchiveRequest.longArrayState0009[integerLocal1] = 0L;
           }
           for (integerLocal6 = 0; integerLocal6 < 32; integerLocal6++) {
-            SceneWidgetPart006.longArrayState0003[integerLocal6] = 0L;
+            VerticalScrollbar.longArrayState0003[integerLocal6] = 0L;
           }
           ReturnedShapeUpdate.integerState0883 = 0;
           if (!booleanArgument1) {

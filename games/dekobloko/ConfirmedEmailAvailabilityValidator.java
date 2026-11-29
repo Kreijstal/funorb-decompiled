@@ -18,13 +18,13 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           return true;
         }
         if (MixedSupport146.integerState0931 == integerArgument2) {
-          SceneWidgetPart007.sceneWidgetPart005State0002.performAction0717(0);
+          SceneWidgetPart007.sceneWidgetPart005State0002.closeQuickChatSubmenus(0);
           return true;
         }
         if (null == SceneWidgetPart007.sceneWidgetPart005State0002) {
           return false;
         }
-        if (SceneWidgetPart007.sceneWidgetPart005State0002.computeBoolean0715(integerArgument3, 15028, integerArgument1)) {
+        if (SceneWidgetPart007.sceneWidgetPart005State0002.handleQuickChatKey(integerArgument3, 15028, integerArgument1)) {
           return true;
         }
         return false;

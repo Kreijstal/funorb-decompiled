@@ -9,20 +9,20 @@ final class MixedSupport143 {
     static String stringState0602;
     static int[] integerArrayState0256;
 
-    final static SceneWidgetPart005 computeSceneWidgetPart0051780(int[] integerArrayArgument1, SceneWidget sceneWidgetArgument2, byte byteArgument3, SceneWidget sceneWidgetArgument4, SceneWidget sceneWidgetArgument5) {
+    final static QuickChatMenu computeSceneWidgetPart0051780(int[] integerArrayArgument1, SceneWidget sceneWidgetArgument2, byte byteArgument3, SceneWidget sceneWidgetArgument4, SceneWidget sceneWidgetArgument5) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         String[] stringArrayLocal3 = null;
         char[] characterArrayLocal4 = null;
-        SceneWidgetPart005[] sceneWidgetPart005ArrayLocal5 = null;
+        QuickChatMenu[] sceneWidgetPart005ArrayLocal5 = null;
         int integerLocal6 = 0;
         NetworkSupport007 networkSupport007Local7 = null;
         int integerLocal8 = 0;
         char[] characterArrayLocal9 = null;
         char[] characterArrayLocal10 = null;
-        SceneWidgetPart005 stackSceneWidgetPart005Local11 = null;
+        QuickChatMenu stackSceneWidgetPart005Local11 = null;
         Object stackObjectLocal12 = null;
-        SceneWidgetPart005 stackSceneWidgetPart005Local13 = null;
+        QuickChatMenu stackSceneWidgetPart005Local13 = null;
         RuntimeException stackRuntimeExceptionLocal14 = null;
         StringBuilder stackStringBuilderLocal15 = null;
         String stackStringLocal16 = null;
@@ -38,7 +38,7 @@ final class MixedSupport143 {
         integerLocal8 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (byteArgument3 != -127) {
-            stackSceneWidgetPart005Local11 = (SceneWidgetPart005) null;
+            stackSceneWidgetPart005Local11 = (QuickChatMenu) null;
             return stackSceneWidgetPart005Local11;
           }
           integerLocal2 = integerArrayArgument1.length;
@@ -46,7 +46,7 @@ final class MixedSupport143 {
           characterArrayLocal10 = new char[integerLocal2];
           characterArrayLocal9 = characterArrayLocal10;
           characterArrayLocal4 = characterArrayLocal9;
-          sceneWidgetPart005ArrayLocal5 = new SceneWidgetPart005[integerLocal2];
+          sceneWidgetPart005ArrayLocal5 = new QuickChatMenu[integerLocal2];
           integerLocal6 = 49;
           try {
             for (integerLocal1 = 0; integerLocal2 > integerLocal1; integerLocal1++) {
@@ -60,9 +60,9 @@ final class MixedSupport143 {
             caughtExceptionLocal23 = caughtParameterLocal26;
             exceptionLocal25 = (Exception) (Object) caughtExceptionLocal23;
             stackObjectLocal12 = null;
-            return (SceneWidgetPart005) (stackObjectLocal12);
+            return (QuickChatMenu) (stackObjectLocal12);
           }
-          stackSceneWidgetPart005Local13 = new SceneWidgetPart005(0L, sceneWidgetArgument2, sceneWidgetArgument4, sceneWidgetArgument5, sceneWidgetPart005ArrayLocal5, integerArrayArgument1, stringArrayLocal3, characterArrayLocal10);
+          stackSceneWidgetPart005Local13 = new QuickChatMenu(0L, sceneWidgetArgument2, sceneWidgetArgument4, sceneWidgetArgument5, sceneWidgetPart005ArrayLocal5, integerArrayArgument1, stringArrayLocal3, characterArrayLocal10);
           return stackSceneWidgetPart005Local13;
         } catch (java.lang.RuntimeException caughtParameterLocal27) {
           caughtExceptionLocal23 = caughtParameterLocal27;

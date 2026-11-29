@@ -18,13 +18,13 @@ final class MixedSupport004 {
         String stackStringLocal5 = null;
         RuntimeException caughtExceptionLocal6 = null;
         try {
-          if (!SceneWidgetPart002.computeBoolean0558(integerArgument4, resourceArchiveArgument3, integerArgument1, 49)) {
+          if (!PopupActionMenu.computeBoolean0558(integerArgument4, resourceArchiveArgument3, integerArgument1, 49)) {
             return null;
           }
           if (integerArgument2 != 50) {
             MixedSupport004.clearStaticReferences((byte) -13);
           }
-          stackRgbSpriteLocal2 = SceneWidgetPart008.computeRgbSprite1130((byte) 26);
+          stackRgbSpriteLocal2 = VerticalScrollPane.computeRgbSprite1130((byte) 26);
           return stackRgbSpriteLocal2;
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
           caughtExceptionLocal6 = caughtParameterLocal7;

@@ -40,7 +40,7 @@ class RichTextWidget extends InteractiveComponent {
           return;
         }
         if (SceneWidgetPart007.booleanState0114) {
-          MixedSupport020.renderingSupport007State0003 = MixedSupport105.createChallengeHighscoresMenu(-21, booleanArgument1);
+          MixedSupport020.renderingSupport007State0003 = MarkerSliderPainter.createChallengeHighscoresMenu(-21, booleanArgument1);
           return;
         }
         if (LoginCredentialPayload.booleanState0048) {

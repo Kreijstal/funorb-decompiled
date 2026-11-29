@@ -120,7 +120,7 @@ final class MixedSupport145 {
           if (integerLocal1 < integerLocal8) {
             integerLocal1 = integerLocal8;
           }
-          integerLocal9 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(SceneWidgetPart005.stringState0254);
+          integerLocal9 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(QuickChatMenu.stringState0254);
           if (integerLocal1 < integerLocal9) {
             integerLocal1 = integerLocal9;
           }

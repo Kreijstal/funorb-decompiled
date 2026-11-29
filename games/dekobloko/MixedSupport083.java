@@ -88,7 +88,7 @@ final class MixedSupport083 {
             sceneWidgetLocal28 = MixedSupport121.sceneWidgetState0117;
             MixedSupport121.sceneWidgetState0117.integerState0915 = 0;
             sceneWidgetLocal28.integerState0896 = 0;
-            if (SceneWidgetPart005.computeBoolean0716(true)) {
+            if (QuickChatMenu.computeBoolean0716(true)) {
               MixedSupport042.sceneWidgetState0033.stringState0598 = MixedSupport065.stringState0278.toUpperCase();
               integerLocal30 = (2 + AsyncUrlDownload.sceneWidgetState0093.integerState0896) / 2;
               MixedSupport039.sceneWidgetState0030.performAction1764(-2 + integerLocal30, 0, AsyncUrlDownload.sceneWidgetState0093.integerState0915 - 40, 40, 0);
@@ -126,7 +126,7 @@ final class MixedSupport083 {
               stackSceneWidgetLocal1.booleanState0212 = stackBooleanLocal2;
               sceneWidgetLocal29 = MixedSupport087.sceneWidgetState0091;
               integerLocal33 = 2;
-              if (null != MixedSupport009.integerArrayArrayState0004) {
+              if (null != StatefulWidgetPainter.integerArrayArrayState0004) {
                 if (null == SceneWidgetNode.byteArrayState0012) {
                   NodeDequeCursor.booleanArrayState0009 = new boolean[MixedSupport063.integerState0336];
                   SceneWidgetNode.byteArrayState0012 = new byte[MixedSupport063.integerState0336];
@@ -150,9 +150,9 @@ final class MixedSupport083 {
                     integerLocal36 = stackIntegerLocal9;
                     while (true) {
                       stackIntegerLocal3 = integerLocal36;
-                      stackIntegerLocal4 = MixedSupport009.integerArrayArrayState0004.length;
+                      stackIntegerLocal4 = StatefulWidgetPainter.integerArrayArrayState0004.length;
                       if (stackIntegerLocal3 < stackIntegerLocal4) {
-                        integerArrayLocal54 = MixedSupport009.integerArrayArrayState0004[integerLocal36];
+                        integerArrayLocal54 = StatefulWidgetPainter.integerArrayArrayState0004[integerLocal36];
                         integerArrayLocal52 = integerArrayLocal54;
                         integerArrayLocal50 = integerArrayLocal52;
                         integerArrayLocal37 = integerArrayLocal50;
@@ -437,7 +437,7 @@ final class MixedSupport083 {
           stackBooleanLocal21 = false;
           stackBooleanLocal22 = (booleanArgument3) && (!booleanArgument4) && (NanoFrameTimer.booleanState0028);
           ((SceneWidget) (Object) stackSceneWidgetLocal20).performAction1772(stackBooleanLocal21, stackBooleanLocal22);
-          PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.performAction1574(false);
+          PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.updateTabSelection(false);
           if (MixedSupport016.sceneWidgetPart013State0001 != null) {
             if (ComponentDecorator.sceneWidgetState0078.integerState0891 != 0) {
               RegistrationAgreementPane.performAction1032(integerArgument1 ^ 9, integerArgument5, MixedSupport016.sceneWidgetPart013State0001.getRoomId(-76));

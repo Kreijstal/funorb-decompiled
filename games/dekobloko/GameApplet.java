@@ -549,8 +549,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         Object objectLocal6 = null;
         try {
           longLocal2 = MixedSupport062.correctedCurrentTimeMillis(4);
-          longLocal3 = SceneWidgetPart006.longArrayState0003[CachedArchiveSource.integerState0435];
-          SceneWidgetPart006.longArrayState0003[CachedArchiveSource.integerState0435] = longLocal2;
+          longLocal3 = VerticalScrollbar.longArrayState0003[CachedArchiveSource.integerState0435];
+          VerticalScrollbar.longArrayState0003[CachedArchiveSource.integerState0435] = longLocal2;
           CachedArchiveSource.integerState0435 = 31 & 1 + CachedArchiveSource.integerState0435;
           if (longLocal3 != 0L &&
             longLocal3 >= longLocal2) {

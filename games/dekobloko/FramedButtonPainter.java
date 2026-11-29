@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport041 extends DefaultTextWidgetRenderer {
+final class FramedButtonPainter extends DefaultTextWidgetRenderer {
     static int integerState0234;
     private int integerState0235;
     static IndexedSprite[][] indexedSpriteArrayArrayState0002;
@@ -21,7 +21,7 @@ final class MixedSupport041 extends DefaultTextWidgetRenderer {
         integerArrayState0048 = null;
     }
 
-    public MixedSupport041() {
+    public FramedButtonPainter() {
         this(2188450, 2591221, 9543);
     }
 
@@ -39,7 +39,7 @@ final class MixedSupport041 extends DefaultTextWidgetRenderer {
         int integerLocal11 = 0;
         try {
           if (byteArgument4 >= -60) {
-            MixedSupport041.clearDeclaredStaticReferences(-101);
+            FramedButtonPainter.clearDeclaredStaticReferences(-101);
           }
           if (!uiComponentArgument5.booleanState0018) {
             stackIntegerLocal1 = (uiComponentArgument5.isFocused(true)) ? 1 : 0;
@@ -79,7 +79,7 @@ final class MixedSupport041 extends DefaultTextWidgetRenderer {
         }
     }
 
-    private MixedSupport041(int integerArgument1, int integerArgument2, int integerArgument3) {
+    private FramedButtonPainter(int integerArgument1, int integerArgument2, int integerArgument3) {
         this.integerState0236 = integerArgument1;
         this.bitmapFontState0001 = GameMenuOption.bitmapFontState0012;
         this.rgbSpriteArrayState0012 = MixedSupport110.rgbSpriteArrayState0024;

@@ -152,7 +152,7 @@ final class MixedSupport081 {
             stackIntegerLocal5 = (MixedSupport040.booleanState0047) ? 0 : 1;
             integerLocal59 = stackIntegerLocal5;
           } else {
-            if (SceneWidgetPart005.computeBoolean0716(true)) {
+            if (QuickChatMenu.computeBoolean0716(true)) {
               stackIntegerLocal4 = (!sceneWidgetPart013Argument1.booleanState0204) ? 1 : 0;
             } else {
               stackIntegerLocal4 = 0;
@@ -163,7 +163,7 @@ final class MixedSupport081 {
           boolean frameRemainderLocal105 = true;
           integerLocal61 = 0;
           if (booleanArgument2) {
-            frameRemainderLocal104 = !(2 > UiComponentPart002.integerArrayState0014.length);
+            frameRemainderLocal104 = !(2 > MarkerSliderWidget.integerArrayState0014.length);
             if (frameRemainderLocal104) {
               if (booleanArgument2) {
                 stackIntegerLocal6 = (EditableTextField.integerState0720 != -1) ? 1 : 0;
@@ -199,13 +199,13 @@ final class MixedSupport081 {
               stackSceneWidgetPart009Local9.booleanState0217 = stackBooleanLocal10;
             }
             if (AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[0][2].booleanState0211) {
-              if (!SceneWidgetPart005.computeBoolean0716(true)) {
+              if (!QuickChatMenu.computeBoolean0716(true)) {
                 MixedSupport117.stringState0515 = NodeHashTableIterator.substituteIndexedPlaceholders(82, HashNode.stringState0050, new String[]{MixedSupport016.sceneWidgetPart013State0001.stringState0585});
               } else {
                 MixedSupport117.stringState0515 = ComponentContainer.stringState0309;
               }
             }
-            frameRemainderLocal104 = !(2 > UiComponentPart002.integerArrayState0014.length);
+            frameRemainderLocal104 = !(2 > MarkerSliderWidget.integerArrayState0014.length);
             if (frameRemainderLocal104) {
               if (booleanArgument2) {
                 stackIntegerLocal11 = (EditableTextField.integerState0720 != -1) ? 1 : 0;
@@ -228,7 +228,7 @@ final class MixedSupport081 {
           }
           if (frameRemainderLocal104) {
             stackIntegerLocal12 = (!booleanArgument2) ? 0 : -1;
-            for (integerLocal63 = stackIntegerLocal12; integerLocal63 < UiComponentPart002.integerArrayState0014.length; integerLocal63++) {
+            for (integerLocal63 = stackIntegerLocal12; integerLocal63 < MarkerSliderWidget.integerArrayState0014.length; integerLocal63++) {
               if (integerLocal62 != 0) {
                 stackIntegerLocal13 = (EditableTextField.integerState0720 != integerLocal63) ? 1 : 0;
               } else {
@@ -248,7 +248,7 @@ final class MixedSupport081 {
                     }
                   }
                 } else {
-                  integerLocal67 = UiComponentPart002.integerArrayState0014[integerLocal63];
+                  integerLocal67 = MarkerSliderWidget.integerArrayState0014[integerLocal63];
                   if (sceneWidgetPart013Argument1.integerState0840 != integerLocal67) {
                     integerLocal61 = 1;
                     sceneWidgetPart013Argument1.integerState0840 = integerLocal67;
@@ -256,14 +256,14 @@ final class MixedSupport081 {
                 }
               }
               if (!booleanArgument2) {
-                integerLocal67 = UiComponentPart002.integerArrayState0014[integerLocal63];
+                integerLocal67 = MarkerSliderWidget.integerArrayState0014[integerLocal63];
                 stackSceneWidgetPart009Local22 = AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[1][1 + integerLocal63];
                 stackBooleanLocal23 = (sceneWidgetPart013Argument1.integerState0840 == integerLocal67);
                 stackSceneWidgetPart009Local22.booleanState0217 = stackBooleanLocal23;
               } else {
                 if (integerLocal63 == -1) {
                   AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[1][1 + integerLocal63].booleanState0217 = true;
-                  for (integerLocal67 = 0; UiComponentPart002.integerArrayState0014.length > integerLocal67; integerLocal67++) {
+                  for (integerLocal67 = 0; MarkerSliderWidget.integerArrayState0014.length > integerLocal67; integerLocal67++) {
                     cachedSceneWidgetPart009Local1 = AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[1][integerLocal63 + 1];
                     stackSceneWidgetPart009Local14 = cachedSceneWidgetPart009Local1;
                     stackBooleanLocal15 = cachedSceneWidgetPart009Local1.booleanState0217;
@@ -441,7 +441,7 @@ final class MixedSupport081 {
               LobbyRoomRow.booleanState0207 = true;
               if (integerLocal101 == 0 &&
                 integerLocal67 >= 0 &&
-                MixedSupport009.integerArrayArrayState0004 != null && (!booleanArgument2 ||
+                StatefulWidgetPainter.integerArrayArrayState0004 != null && (!booleanArgument2 ||
                 !MixedSupport040.booleanState0047)) {
                 if (null == SceneWidgetNode.byteArrayState0012) {
                   NodeDequeCursor.booleanArrayState0009 = new boolean[MixedSupport063.integerState0336];
@@ -549,7 +549,7 @@ final class MixedSupport081 {
                       }
                     }
                     if (integerLocal72 != 0) {
-                      objectLocal81 = SceneWidgetPart005.stringState0253;
+                      objectLocal81 = QuickChatMenu.stringState0253;
                       if (0 < integerLocal73 &&
                         Sprite.stringArrayArrayState0005 != null &&
                         integerLocal73 <= Sprite.stringArrayArrayState0005.length &&
@@ -593,7 +593,7 @@ final class MixedSupport081 {
                     }
                   }
                   if (integerLocal83 == 0) {
-                    objectLocal80 = NodeHashTableIterator.substituteIndexedPlaceholders(115, UiComponentPart001.stringState0022, new String[]{(String) (objectLocal81)});
+                    objectLocal80 = NodeHashTableIterator.substituteIndexedPlaceholders(115, DialWidget.stringState0022, new String[]{(String) (objectLocal81)});
                   } else {
                     objectLocal80 = ConfirmedEmailAvailabilityValidator.stringState0535 + (String) (objectLocal81);
                   }

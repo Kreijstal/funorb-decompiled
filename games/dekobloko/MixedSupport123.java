@@ -3,7 +3,7 @@
  */
 final class MixedSupport123 {
     static String stringState0539;
-    static SceneWidgetPart006 sceneWidgetPart006State0002;
+    static VerticalScrollbar sceneWidgetPart006State0002;
     static int[] integerArrayState0208;
     static int integerState0787;
     static String stringState0540;
@@ -49,7 +49,7 @@ final class MixedSupport123 {
             }
           } else {
             if (integerLocal5 != 0 &&
-              MixedSupport009.integerState0054 != 2) {
+              StatefulWidgetPainter.integerState0054 != 2) {
               DelayedInboundPacket.performAction0137(false);
             }
           }
@@ -57,7 +57,7 @@ final class MixedSupport123 {
             MixedSupport123.computeInteger1615((byte) 116);
           }
           if (integerLocal6 == 0 &&
-            2 == MixedSupport009.integerState0054) {
+            2 == StatefulWidgetPainter.integerState0054) {
             longLocal7 = MixedSupport062.correctedCurrentTimeMillis(4) - MixedSupport024.longState0007;
             integerLocal8 = (int)((10999L - longLocal7) / 1000L);
             if (0 >= integerLocal8) {

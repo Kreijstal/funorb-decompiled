@@ -192,7 +192,7 @@ final class DelayedInboundPacket extends HashNode {
         LoginCredentialKind.sceneWidgetState0041.performAction1764(AbstractSprite.sceneWidgetState0039.integerState0896 - (!MixedSupport097.booleanState0133 ? 0 : 44 + MixedSupport139.integerState0855), 0, 0, 18, 0);
         int integerLocal1 = 44 / ((-28 - byteArgument1) / 43);
         MixedSupport072.sceneWidgetState0071.performAction1764(MixedSupport139.integerState0855 + 42, 0, 0, 18, -2 + AbstractSprite.sceneWidgetState0039.integerState0896 - MixedSupport139.integerState0855 - 40);
-        GameMenuOption.sceneWidgetPart008State0002.performAction1122(6, 20, MixedSupport139.integerState0855, 0, -20 + AbstractSprite.sceneWidgetState0039.integerState0915, AbstractSprite.sceneWidgetState0039.integerState0896, 2);
+        GameMenuOption.sceneWidgetPart008State0002.setScrollPaneBounds(6, 20, MixedSupport139.integerState0855, 0, -20 + AbstractSprite.sceneWidgetState0039.integerState0915, AbstractSprite.sceneWidgetState0039.integerState0896, 2);
     }
 
     final static void performAction0138(int integerArgument1, int integerArgument2) {

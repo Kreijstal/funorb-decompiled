@@ -76,7 +76,7 @@ final class MixedSupport127 {
             integerLocal11 = 1;
             integerLocal14 = 0;
             while (true) {
-              if (MixedSupport009.integerArrayArrayState0004.length <= integerLocal14) {
+              if (StatefulWidgetPainter.integerArrayArrayState0004.length <= integerLocal14) {
                 if (integerLocal11 == 0) {
                   frameCompletedLocal29 = false;
                   break;
@@ -85,7 +85,7 @@ final class MixedSupport127 {
                 frameCompletedLocal30 = false;
                 break;
               }
-              integerArrayLocal26 = MixedSupport009.integerArrayArrayState0004[integerLocal14];
+              integerArrayLocal26 = StatefulWidgetPainter.integerArrayArrayState0004[integerLocal14];
               integerArrayLocal25 = integerArrayLocal26;
               integerArrayLocal15 = integerArrayLocal25;
               integerLocal17 = 0;
@@ -112,7 +112,7 @@ final class MixedSupport127 {
                 integerLocal28 = integerArrayLocal26[integerLocal18];
                 integerLocal21 = integerArrayLocal15[1 + integerLocal18];
                 if (integerLocal28 == -1) {
-                  if (UiComponentPart002.integerArrayState0014[integerArgument1] != integerLocal21) {
+                  if (MarkerSliderWidget.integerArrayState0014[integerArgument1] != integerLocal21) {
                     break scanLoop1;
                   }
                 } else {
@@ -159,7 +159,7 @@ final class MixedSupport127 {
                 integerArgument4 = integerArgument4 + (255 & MixedSupport107.byteArrayState0026[integerArgument3]);
               } else {
                 integerLocal16 = 0;
-                while (!(UiComponentPart002.integerArrayState0014.length <= integerLocal16)) {
+                while (!(MarkerSliderWidget.integerArrayState0014.length <= integerLocal16)) {
                   if ((MixedSupport070.byteArrayState0011[integerLocal16 / 8] & 1 << (7 & integerLocal16)) == 0) {
                     integerLocal16++;
                     continue;
@@ -176,7 +176,7 @@ final class MixedSupport127 {
               if (integerArgument3 != -1) {
                 stackIntegerLocal4 = -1 + sceneWidgetPart009ArrayLocal24.length;
               } else {
-                stackIntegerLocal4 = UiComponentPart002.integerArrayState0014.length;
+                stackIntegerLocal4 = MarkerSliderWidget.integerArrayState0014.length;
               }
               if (stackIntegerLocal3 >= stackIntegerLocal4) {
                 if (integerLocal27 != 0) {
@@ -201,7 +201,7 @@ final class MixedSupport127 {
                 integerArgument1 = integerLocal17;
               }
               if (integerArgument3 == -1 &&
-                UiComponentPart002.integerArrayState0014.length == 1) {
+                MarkerSliderWidget.integerArrayState0014.length == 1) {
                 integerLocal18 = 1;
               } else {
                 sceneWidgetPart009Local20 = sceneWidgetPart009ArrayLocal12[1 + integerLocal17];
@@ -220,7 +220,7 @@ final class MixedSupport127 {
                   if (integerArgument3 != -1) {
                     stackIntegerLocal5 = (integerLocal17 != (255 & MixedSupport016.sceneWidgetPart013State0001.byteArrayState0032[integerArgument3])) ? 0 : 1;
                   } else {
-                    stackIntegerLocal5 = (MixedSupport016.sceneWidgetPart013State0001.integerState0840 != UiComponentPart002.integerArrayState0014[integerLocal17]) ? 0 : 1;
+                    stackIntegerLocal5 = (MixedSupport016.sceneWidgetPart013State0001.integerState0840 != MarkerSliderWidget.integerArrayState0014[integerLocal17]) ? 0 : 1;
                   }
                   integerLocal18 = stackIntegerLocal5;
                 }

@@ -56,7 +56,7 @@ final class RenderingSupport002 {
         RgbSprite rgbSpriteLocal46;
         RgbSprite rgbSpriteLocal47;
         try {
-          MixedSupport117.performAction1526((String) null, (int[]) null, 90, (SceneWidgetPart008) null, sceneWidgetArgument2, (String) null, 0L, integerArgument3, -1);
+          MixedSupport117.performAction1526((String) null, (int[]) null, 90, (VerticalScrollPane) null, sceneWidgetArgument2, (String) null, 0L, integerArgument3, -1);
           if (0 == integerArgument3) {
             mixedSupport099Local1 = SceneWidget.mixedSupport099State0001;
             rgbSpriteLocal2 = AlphaWidgetContainer.rgbSpriteArrayState0010[0];
@@ -64,21 +64,21 @@ final class RenderingSupport002 {
             rgbSpriteLocal32 = rgbSpriteLocal31;
             rgbSpriteLocal36 = rgbSpriteLocal2;
             stringLocal3 = BufferedFile.stringState0366;
-            mixedSupport099Local1.sceneWidgetPart002State0002.performAction0556(4193, 11, rgbSpriteLocal2, stringLocal3);
+            mixedSupport099Local1.sceneWidgetPart002State0002.addIconAction(4193, 11, rgbSpriteLocal2, stringLocal3);
             mixedSupport099Local4 = SceneWidget.mixedSupport099State0001;
             rgbSpriteLocal5 = AlphaWidgetContainer.rgbSpriteArrayState0010[1];
             rgbSpriteLocal37 = rgbSpriteLocal5;
             rgbSpriteLocal41 = rgbSpriteLocal37;
             rgbSpriteLocal38 = rgbSpriteLocal5;
             stringLocal6 = DialogMessagePane.stringState0122;
-            mixedSupport099Local4.sceneWidgetPart002State0002.performAction0556(4193, 12, rgbSpriteLocal5, stringLocal6);
+            mixedSupport099Local4.sceneWidgetPart002State0002.addIconAction(4193, 12, rgbSpriteLocal5, stringLocal6);
             mixedSupport099Local7 = SceneWidget.mixedSupport099State0001;
             rgbSpriteLocal8 = AlphaWidgetContainer.rgbSpriteArrayState0010[2];
             rgbSpriteLocal39 = rgbSpriteLocal8;
             rgbSpriteLocal42 = rgbSpriteLocal39;
             rgbSpriteLocal40 = rgbSpriteLocal8;
             stringLocal9 = MixedSupport047.stringState0201;
-            mixedSupport099Local7.sceneWidgetPart002State0002.performAction0556(integerArgument1 ^ 4192, 13, rgbSpriteLocal8, stringLocal9);
+            mixedSupport099Local7.sceneWidgetPart002State0002.addIconAction(integerArgument1 ^ 4192, 13, rgbSpriteLocal8, stringLocal9);
           }
           if (integerArgument1 == integerArgument3) {
             mixedSupport099Local10 = SceneWidget.mixedSupport099State0001;
@@ -86,40 +86,40 @@ final class RenderingSupport002 {
             rgbSpriteLocal34 = rgbSpriteLocal33;
             rgbSpriteLocal43 = rgbSpriteLocal33;
             stringLocal11 = DialogMessagePane.stringState0121;
-            mixedSupport099Local10.sceneWidgetPart002State0002.performAction0556(4193, 11, rgbSpriteLocal33, stringLocal11);
+            mixedSupport099Local10.sceneWidgetPart002State0002.addIconAction(4193, 11, rgbSpriteLocal33, stringLocal11);
             mixedSupport099Local12 = SceneWidget.mixedSupport099State0001;
             rgbSpriteLocal13 = AlphaWidgetContainer.rgbSpriteArrayState0010[1];
             rgbSpriteLocal44 = rgbSpriteLocal13;
             rgbSpriteLocal45 = rgbSpriteLocal13;
             stringLocal14 = ReturnedShape.stringState0473;
-            mixedSupport099Local12.sceneWidgetPart002State0002.performAction0556(integerArgument1 ^ 4192, 12, rgbSpriteLocal13, stringLocal14);
+            mixedSupport099Local12.sceneWidgetPart002State0002.addIconAction(integerArgument1 ^ 4192, 12, rgbSpriteLocal13, stringLocal14);
             mixedSupport099Local15 = SceneWidget.mixedSupport099State0001;
             rgbSpriteLocal16 = AlphaWidgetContainer.rgbSpriteArrayState0010[2];
             rgbSpriteLocal46 = rgbSpriteLocal16;
             rgbSpriteLocal47 = rgbSpriteLocal16;
             stringLocal17 = DelegatingCanvas.stringState0125;
-            mixedSupport099Local15.sceneWidgetPart002State0002.performAction0556(4193, 13, rgbSpriteLocal16, stringLocal17);
+            mixedSupport099Local15.sceneWidgetPart002State0002.addIconAction(4193, 13, rgbSpriteLocal16, stringLocal17);
           }
           if (integerArgument3 == 2) {
             mixedSupport099Local18 = SceneWidget.mixedSupport099State0001;
             rgbSpriteLocal35 = AlphaWidgetContainer.rgbSpriteArrayState0010[0];
             stringLocal19 = DekoBlokoClient.stringState0096;
-            mixedSupport099Local18.sceneWidgetPart002State0002.performAction0556(4193, 11, rgbSpriteLocal35, stringLocal19);
+            mixedSupport099Local18.sceneWidgetPart002State0002.addIconAction(4193, 11, rgbSpriteLocal35, stringLocal19);
             mixedSupport099Local20 = SceneWidget.mixedSupport099State0001;
             rgbSpriteLocal21 = AlphaWidgetContainer.rgbSpriteArrayState0010[1];
             stringLocal22 = MixedSupport093.stringState0392;
-            mixedSupport099Local20.sceneWidgetPart002State0002.performAction0556(integerArgument1 ^ 4192, 12, rgbSpriteLocal21, stringLocal22);
+            mixedSupport099Local20.sceneWidgetPart002State0002.addIconAction(integerArgument1 ^ 4192, 12, rgbSpriteLocal21, stringLocal22);
             mixedSupport099Local23 = SceneWidget.mixedSupport099State0001;
             rgbSpriteLocal24 = AlphaWidgetContainer.rgbSpriteArrayState0010[2];
             stringLocal25 = MixedSupport018.stringState0088;
-            mixedSupport099Local23.sceneWidgetPart002State0002.performAction0556(4193, 13, rgbSpriteLocal24, stringLocal25);
+            mixedSupport099Local23.sceneWidgetPart002State0002.addIconAction(4193, 13, rgbSpriteLocal24, stringLocal25);
           }
           mixedSupport099Local26 = SceneWidget.mixedSupport099State0001;
           integerLocal27 = sceneWidgetArgument2.integerState0892;
           integerLocal28 = sceneWidgetArgument2.integerState0886;
           integerLocal29 = sceneWidgetArgument2.integerState0896;
           integerLocal30 = sceneWidgetArgument2.integerState0915;
-          mixedSupport099Local26.sceneWidgetPart002State0002.performAction0561(integerLocal28, integerLocal27, 43, integerLocal30, integerLocal29);
+          mixedSupport099Local26.sceneWidgetPart002State0002.layoutPopupAtAnchor(integerLocal28, integerLocal27, 43, integerLocal30, integerLocal29);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "cg.A(" + integerArgument1 + ',' + (sceneWidgetArgument2 != null ? "{...}" : "null") + ',' + integerArgument3 + ')');
         }
@@ -147,7 +147,7 @@ final class RenderingSupport002 {
         if (GuestPlayConfirmationForm.integerState0437 > 0 &&
           LobbyRoomRow.booleanState0202) {
           SoftwareRaster.darkenRectangleHalf(0, 0, SoftwareRaster.integerState0285, RichTextLayout.sceneWidgetState0021.integerState0886);
-          SceneWidgetPart011.sceneWidgetState0115.performAction1767(integerArgument2 ^ 1141039779, booleanArgument1);
+          TabbedPane.sceneWidgetState0115.performAction1767(integerArgument2 ^ 1141039779, booleanArgument1);
         }
         if ((!(DelayedInboundPacket.integerState0064 <= 0) ||
           !(MixedSupport121.integerState0778 <= 0)) &&

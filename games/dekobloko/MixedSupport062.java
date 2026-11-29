@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class MixedSupport062 {
-    static SceneWidgetPart002 sceneWidgetPart002State0001;
+    static PopupActionMenu sceneWidgetPart002State0001;
     static int[][] integerArrayArrayState0012;
     static RawPcmStream[] rawPcmStreamArrayState0002;
     static String[] stringArrayState0014;

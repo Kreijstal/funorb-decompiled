@@ -128,7 +128,7 @@ final class ProgressDialog extends ResizableModalDialog {
               integerLocal17 = integerLocal2 + integerLocal1 + integerLocal16 / 5 + CipherPacketBuffer.integerState0799 & 127;
               floatLocal12 = (float)integerLocal16 / 255.0f;
               floatLocal9 = (float)integerLocal17 / 128.0f;
-              integerLocal18 = SceneWidgetPart008.computeInteger1120(floatLocal9, floatLocal12, false, floatLocal11);
+              integerLocal18 = VerticalScrollPane.computeInteger1120(floatLocal9, floatLocal12, false, floatLocal11);
               integerArrayLocal22[integerLocal15] = integerLocal18;
               integerLocal15++;
             }

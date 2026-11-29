@@ -72,7 +72,7 @@ abstract class TextLayout {
               stackByteArrayLocal5 = byteArrayLocal1;
               return stackByteArrayLocal5;
             }
-            stackByteArrayLocal4 = SceneWidgetPart006.copyBytes(0, byteArrayLocal1);
+            stackByteArrayLocal4 = VerticalScrollbar.copyBytes(0, byteArrayLocal1);
             return stackByteArrayLocal4;
           }
           if (objectArgument3 instanceof ByteStorage) {

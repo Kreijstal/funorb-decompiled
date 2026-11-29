@@ -268,7 +268,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
     }
 
     final static SceneWidgetPart014 computeSceneWidgetPart0141013(int integerArgument1, boolean booleanArgument2, byte byteArgument3) {
-        SceneWidgetPart008 stackSceneWidgetPart008Local1;
+        VerticalScrollPane stackSceneWidgetPart008Local1;
         int stackIntegerLocal2;
         int stackIntegerLocal3;
         int stackIntegerLocal4;
@@ -314,7 +314,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
           stackIntegerLocal4 = -15230;
           stackBooleanLocal5 = (MixedSupport066.sceneWidgetPart010State0003.sceneWidgetPart008State0005 == NetworkSupport005.sceneWidgetPart008State0004);
           boolean frameRemainderLocal36 = true;
-          integerLocal16 = ((SceneWidgetPart008) (Object) stackSceneWidgetPart008Local1).computeBoolean1124(stackIntegerLocal2, stackIntegerLocal3, stackIntegerLocal4, stackBooleanLocal5, 2, booleanArgument2) ? 1 : 0;
+          integerLocal16 = ((VerticalScrollPane) (Object) stackSceneWidgetPart008Local1).pollScrollPaneInput(stackIntegerLocal2, stackIntegerLocal3, stackIntegerLocal4, stackBooleanLocal5, 2, booleanArgument2) ? 1 : 0;
           nodeDequeLocal18 = MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0108.nodeDequeState0034;
           objectLocal19 = null;
           if (ThemeTips.integerState0351 != 2) {
@@ -425,12 +425,12 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
                         !MixedSupport144.booleanState0221) {
                         if (!PacketBuffer.booleanState0228) {
                           mixedSupport099Local31 = SceneWidget.mixedSupport099State0001;
-                          stringLocal32 = NodeHashTableIterator.substituteIndexedPlaceholders(111, UiComponentPart001.stringState0024, new String[]{stringLocal30});
-                          mixedSupport099Local31.sceneWidgetPart002State0002.performAction0560(stringLocal32, 8, 80);
+                          stringLocal32 = NodeHashTableIterator.substituteIndexedPlaceholders(111, DialWidget.stringState0024, new String[]{stringLocal30});
+                          mixedSupport099Local31.sceneWidgetPart002State0002.addTextAction(stringLocal32, 8, 80);
                         }
                         mixedSupport099Local34 = SceneWidget.mixedSupport099State0001;
                         stringLocal35 = NodeHashTableIterator.substituteIndexedPlaceholders(99, MixedSupport143.stringState0601, new String[]{stringLocal30});
-                        mixedSupport099Local34.sceneWidgetPart002State0002.performAction0560(stringLocal35, 18, 65);
+                        mixedSupport099Local34.sceneWidgetPart002State0002.addTextAction(stringLocal35, 18, 65);
                       }
                     } else if (sceneWidgetPart014Local21.sceneWidgetState0147.booleanState0218 &&
                       integerLocal29 != 0) {
@@ -496,7 +496,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
           if (integerArgument4 != 21828) {
             ComponentDecorator.computeSceneWidgetPart0141013(-121, true, (byte) -35);
           }
-          if (SceneWidgetPart002.computeBoolean0558(integerArgument2, resourceArchiveArgument1, integerArgument3, 78)) {
+          if (PopupActionMenu.computeBoolean0558(integerArgument2, resourceArchiveArgument1, integerArgument3, 78)) {
             stackIndexedSpriteLocal3 = DefaultTextWidgetRenderer.computeIndexedSprite0019(0);
             return stackIndexedSpriteLocal3;
           }

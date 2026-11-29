@@ -86,10 +86,10 @@ abstract class FunOrbClient extends GameApplet {
               if (SceneWidgetPart010.integerState0722 != -1 &&
                 SceneWidgetPart010.integerState0722 != 0) {
                 SceneWidgetPart010.integerState0722 = -1;
-                MixedSupport118.performAction1551((byte) -115);
+                WidgetStateStyle.performAction1551((byte) -115);
               }
               if (!booleanArgument3) {
-                integerLocal17 = MixedSupport118.computeInteger1545(MixedSupport002.computeString0025(-48), this.booleanState0008, MixedSupport096.computeString1212(2), (byte) 55, this.integerState0056, false);
+                integerLocal17 = WidgetStateStyle.computeInteger1545(MixedSupport002.computeString0025(-48), this.booleanState0008, MixedSupport096.computeString1212(2), (byte) 55, this.integerState0056, false);
                 if (-1 != integerLocal17) {
                   if (integerLocal17 != 0) {
                     ArchiveNetworkClient.performAction0345(EditableTextField.stringState0483, 0, integerLocal17);
@@ -223,7 +223,7 @@ abstract class FunOrbClient extends GameApplet {
             discarded$0 = this.processAccountUiActions(stackBooleanLocal4, -41, false);
           } else {
             if (ContentTransitionDialog.integerState0091 >= 10) {
-              if (!UiComponentPart009.computeBoolean0376(480)) {
+              if (!CheckboxWidget.computeBoolean0376(480)) {
                 StrongObjectCacheEntry.performAction1624((byte) -70);
                 return;
               }
@@ -374,7 +374,7 @@ abstract class FunOrbClient extends GameApplet {
             if (SceneWidgetPart010.integerState0722 != -1 &&
               0 != SceneWidgetPart010.integerState0722) {
               SceneWidgetPart010.integerState0722 = -1;
-              MixedSupport118.performAction1551((byte) -116);
+              WidgetStateStyle.performAction1551((byte) -116);
             }
           }
           if (SceneWidgetPart010.integerState0722 == 0 &&
@@ -417,7 +417,7 @@ abstract class FunOrbClient extends GameApplet {
             MixedSupport119.areStartupUiAssetsReady(MenuSelectionInput.resourceArchiveState0021, PcmPlayerService.resourceArchiveState0020, -21, StandardContentDialog.resourceArchiveState0016) &&
             DebouncedFieldValidator.computeBoolean0087(StandardContentDialog.resourceArchiveState0016, -2147483648)) {
             MixedSupport027.performAction0389(-8621);
-            SceneWidgetPart008.performAction1132((byte) 112);
+            VerticalScrollPane.performAction1132((byte) 112);
             RichTextWidget.booleanState0152 = false;
             LoginPanel.stringState0227 = SoftwareFramebuffer.stringState0616;
             DraggableWidgetContainer.performAction1483(MenuSelectionInput.resourceArchiveState0021, StandardContentDialog.resourceArchiveState0016, (byte) 76, UiComponent.booleanState0017, PcmPlayerService.resourceArchiveState0020);
@@ -684,7 +684,7 @@ abstract class FunOrbClient extends GameApplet {
             stackIntegerLocal3 = -1;
             return stackIntegerLocal3;
           }
-          integerLocal8 = MixedSupport118.computeInteger1545(MixedSupport002.computeString0025(integerArgument1 - 68), this.booleanState0008, MixedSupport096.computeString1212(2), (byte) 55, this.integerState0056, true);
+          integerLocal8 = WidgetStateStyle.computeInteger1545(MixedSupport002.computeString0025(integerArgument1 - 68), this.booleanState0008, MixedSupport096.computeString1212(2), (byte) 55, this.integerState0056, true);
           if (-1 == integerLocal8) {
             stackIntegerLocal4 = -1;
             return stackIntegerLocal4;
@@ -917,7 +917,7 @@ abstract class FunOrbClient extends GameApplet {
           integerLocal7 = NetworkSupport012.integerState0759 - 1;
           byteArrayLocal8 = new byte[integerLocal7];
           LabeledWidgetContainer.cipherPacketBufferState0001.readCipheredBytes(-67, byteArrayLocal8, integerLocal7, 0);
-          NetworkSupport002.performAction0175((byte) 84, MixedSupport105.computeString1370(byteArrayLocal8, 2), integerLocal6 != 0, DraggableWidgetContainer.computeApplet1485(25144));
+          NetworkSupport002.performAction0175((byte) 84, MarkerSliderPainter.computeString1370(byteArrayLocal8, 2), integerLocal6 != 0, DraggableWidgetContainer.computeApplet1485(25144));
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal9) {
           caughtExceptionLocal4 = caughtParameterLocal9;
@@ -965,7 +965,7 @@ abstract class FunOrbClient extends GameApplet {
               HashNode.performAction0145(6, -120);
             }
             if (PasswordValidator.booleanArrayState0010[6]) {
-              UiComponentPart009.performAction0377(640, 7);
+              CheckboxWidget.performAction0377(640, 7);
             }
             if (PasswordValidator.booleanArrayState0010[8]) {
               MixedSupport045.performAction0555((byte) -112);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class SceneWidgetPart005 extends SceneWidget {
+final class QuickChatMenu extends SceneWidget {
     private int integerState0321;
     private int integerState0322;
     static RawSound rawSoundState0012;
@@ -15,15 +15,15 @@ final class SceneWidgetPart005 extends SceneWidget {
     static String stringState0253;
     static String stringState0254;
     private int integerState0327;
-    private SceneWidgetPart005[] sceneWidgetPart005ArrayState0001;
+    private QuickChatMenu[] sceneWidgetPart005ArrayState0001;
     static int integerState0328;
     private int integerState0329;
     static int integerState0330;
     static BufferedFile[] bufferedFileArrayState0001;
-    private SceneWidgetPart005 sceneWidgetPart005State0001;
+    private QuickChatMenu sceneWidgetPart005State0001;
     static String stringState0255;
 
-    private final void performAction0712(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+    private final void activateQuickChatItem(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         int integerLocal1;
         int integerLocal2;
         int integerLocal3;
@@ -33,12 +33,12 @@ final class SceneWidgetPart005 extends SceneWidget {
         integerLocal1 = 2 % ((integerArgument3 - 61) / 40);
         if (integerArgument2 != this.integerState0329) {
           if (this.sceneWidgetPart005ArrayState0001[integerArgument2] != null) {
-            this.performAction0717(0);
-            this.performAction0714((byte) 67, 0);
+            this.closeQuickChatSubmenus(0);
+            this.setExpansionTicks((byte) 67, 0);
             this.integerState0329 = integerArgument2;
             this.sceneWidgetPart005State0001 = this.sceneWidgetPart005ArrayState0001[this.integerState0329];
             ReturnedShapeUpdate.performAction1757(107, this.sceneWidgetPart005State0001);
-            this.sceneWidgetPart005State0001.performAction0714((byte) 67, 12);
+            this.sceneWidgetPart005State0001.setExpansionTicks((byte) 67, 12);
           } else {
             if (this.integerArrayState0101[integerArgument2] != -1) {
               integerLocal2 = this.integerArrayState0101[integerArgument2] | 32768;
@@ -61,12 +61,12 @@ final class SceneWidgetPart005 extends SceneWidget {
             }
           }
         } else {
-          this.performAction0717(0);
-          this.performAction0714((byte) 67, 0);
+          this.closeQuickChatSubmenus(0);
+          this.setExpansionTicks((byte) 67, 0);
         }
     }
 
-    final boolean computeBoolean0715(int integerArgument1, int integerArgument2, int integerArgument3) {
+    final boolean handleQuickChatKey(int integerArgument1, int integerArgument2, int integerArgument3) {
         int integerLocal1 = 0;
         int integerLocal2;
         int integerLocal3;
@@ -78,11 +78,11 @@ final class SceneWidgetPart005 extends SceneWidget {
         if (null != this.sceneWidgetPart005State0001) {
           if (integerLocal2 != 0 &&
             this.sceneWidgetPart005State0001.integerState0329 == -1) {
-            this.performAction0717(integerArgument2 - 15028);
-            this.performAction0714((byte) 67, 0);
+            this.closeQuickChatSubmenus(integerArgument2 - 15028);
+            this.setExpansionTicks((byte) 67, 0);
             return true;
           }
-          return this.sceneWidgetPart005State0001.computeBoolean0715(integerArgument1, integerArgument2 ^ 0, integerArgument3);
+          return this.sceneWidgetPart005State0001.handleQuickChatKey(integerArgument1, integerArgument2 ^ 0, integerArgument3);
         }
         if (this.sceneWidgetPart005State0001 == null &&
           this == SceneWidgetPart007.sceneWidgetPart005State0002 &&
@@ -100,7 +100,7 @@ final class SceneWidgetPart005 extends SceneWidget {
           }
           for (integerLocal1 = 0; this.characterArrayState0005.length > integerLocal1; integerLocal1++) {
             if (this.characterArrayState0005[integerLocal1] == integerLocal3) {
-              this.performAction0712(integerArgument1, integerLocal1, 107, integerArgument3);
+              this.activateQuickChatItem(integerArgument1, integerLocal1, 107, integerArgument3);
               return true;
             }
           }
@@ -108,14 +108,14 @@ final class SceneWidgetPart005 extends SceneWidget {
         return false;
     }
 
-    final int computeInteger0719(int integerArgument1) {
+    final int getOpenMenuChainWidth(int integerArgument1) {
         if (integerArgument1 > -87) {
           bufferedFileArrayState0001 = (BufferedFile[]) null;
         }
-        return this.integerState0323 + (null != this.sceneWidgetPart005State0001 ? this.sceneWidgetPart005State0001.computeInteger0719(-119) : 0);
+        return this.integerState0323 + (null != this.sceneWidgetPart005State0001 ? this.sceneWidgetPart005State0001.getOpenMenuChainWidth(-119) : 0);
     }
 
-    private final void performAction0714(byte byteArgument1, int integerArgument2) {
+    private final void setExpansionTicks(byte byteArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -131,14 +131,14 @@ final class SceneWidgetPart005 extends SceneWidget {
         }
     }
 
-    final void performAction0710(int integerArgument1, int integerArgument2, int integerArgument3) {
+    final void updateQuickChatClicks(int integerArgument1, int integerArgument2, int integerArgument3) {
         int integerLocal1 = 0;
         IconLabelWidget sceneWidgetPart009Local2;
         int integerLocal3;
         IconLabelWidget stackSceneWidgetPart009Local4 = null;
         boolean stackBooleanLocal5 = false;
-        SceneWidgetPart005 sceneWidgetPart005Local6;
-        SceneWidgetPart005 sceneWidgetPart005Local7;
+        QuickChatMenu sceneWidgetPart005Local6;
+        QuickChatMenu sceneWidgetPart005Local7;
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (integerArgument3 > -97) {
           stringState0255 = (String) null;
@@ -146,7 +146,7 @@ final class SceneWidgetPart005 extends SceneWidget {
         for (integerLocal1 = 0; integerLocal1 < this.sceneWidgetPart009ArrayState0002.length; integerLocal1++) {
           sceneWidgetPart009Local2 = this.sceneWidgetPart009ArrayState0002[integerLocal1];
           if (sceneWidgetPart009Local2.integerState0891 == 1) {
-            this.performAction0712(integerArgument2, integerLocal1, -90, integerArgument1);
+            this.activateQuickChatItem(integerArgument2, integerLocal1, -90, integerArgument1);
             stackSceneWidgetPart009Local4 = sceneWidgetPart009Local2;
             stackBooleanLocal5 = (integerLocal1 == this.integerState0329);
             stackSceneWidgetPart009Local4.booleanState0217 = stackBooleanLocal5;
@@ -156,15 +156,15 @@ final class SceneWidgetPart005 extends SceneWidget {
           sceneWidgetPart005Local7 = this.sceneWidgetPart005ArrayState0001[this.integerState0329];
           sceneWidgetPart005Local6 = sceneWidgetPart005Local7;
           if (sceneWidgetPart005Local6 != null) {
-            sceneWidgetPart005Local7.performAction0710(integerArgument1, integerArgument2, -99);
+            sceneWidgetPart005Local7.updateQuickChatClicks(integerArgument1, integerArgument2, -99);
           }
         }
         if (this.integerState0324 > 0) {
-          this.performAction0714((byte) 67, this.integerState0324 - 1);
+          this.setExpansionTicks((byte) 67, this.integerState0324 - 1);
         }
     }
 
-    final void performAction0713(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, byte byteArgument5, int integerArgument6) {
+    final void layoutQuickChatMenu(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, byte byteArgument5, int integerArgument6) {
         int integerLocal1;
         int integerLocal2;
         int integerLocal3;
@@ -177,7 +177,7 @@ final class SceneWidgetPart005 extends SceneWidget {
         }
         if (integerArgument6 != this.integerState0327) {
           this.integerState0327 = integerArgument6;
-          this.performAction0714((byte) 67, this.integerState0324);
+          this.setExpansionTicks((byte) 67, this.integerState0324);
         }
         for (integerLocal1 = 0; this.integerState0325 > integerLocal1; integerLocal1++) {
           this.sceneWidgetPart009ArrayState0002[integerLocal1].setBoundsAndLayoutChildren(this.integerState0322, integerArgument1, 0, this.sceneWidgetPart009ArrayState0002[integerLocal1].integerState0903, this.integerState0323, integerArgument4, 500);
@@ -187,11 +187,11 @@ final class SceneWidgetPart005 extends SceneWidget {
           integerLocal4 = this.sceneWidgetPart005ArrayState0001[this.integerState0329].integerState0325;
           for (integerLocal2 = (integerLocal4 + this.integerState0329) * this.integerState0322 + this.integerState0903; integerArgument3 < integerLocal2; integerLocal2 = integerLocal2 - this.integerState0322) {
           }
-          this.sceneWidgetPart005ArrayState0001[this.integerState0329].performAction0713(integerArgument1, this.integerState0323 + integerArgument2, integerLocal2, integerArgument4, (byte) -18, this.sceneWidgetPart009ArrayState0002[this.integerState0329].integerState0886);
+          this.sceneWidgetPart005ArrayState0001[this.integerState0329].layoutQuickChatMenu(integerArgument1, this.integerState0323 + integerArgument2, integerLocal2, integerArgument4, (byte) -18, this.sceneWidgetPart009ArrayState0002[this.integerState0329].integerState0886);
         }
     }
 
-    final boolean computeBoolean0718(int integerArgument1) {
+    final boolean hasQuickChatItemPress(int integerArgument1) {
         int integerLocal1 = 0;
         IconLabelWidget sceneWidgetPart009Local2 = null;
         int integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
@@ -206,12 +206,12 @@ final class SceneWidgetPart005 extends SceneWidget {
         }
         if (integerLocal4 == 0 && -1 != this.integerState0329 &&
           this.sceneWidgetPart005ArrayState0001[this.integerState0329] != null) {
-          integerLocal4 = this.sceneWidgetPart005ArrayState0001[this.integerState0329].computeBoolean0718(-1) ? 1 : 0;
+          integerLocal4 = this.sceneWidgetPart005ArrayState0001[this.integerState0329].hasQuickChatItemPress(-1) ? 1 : 0;
         }
         return integerLocal4 != 0;
     }
 
-    final void performAction0717(int integerArgument1) {
+    final void closeQuickChatSubmenus(int integerArgument1) {
         int integerLocal1 = 0;
         IconLabelWidget sceneWidgetPart009Local2 = null;
         int integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
@@ -223,12 +223,12 @@ final class SceneWidgetPart005 extends SceneWidget {
           sceneWidgetPart009Local2.integerState0891 = 0;
         }
         if (null != this.sceneWidgetPart005State0001) {
-          this.sceneWidgetPart005State0001.performAction0717(0);
+          this.sceneWidgetPart005State0001.closeQuickChatSubmenus(0);
           this.sceneWidgetPart005State0001.unlink((byte) 104);
         }
         this.integerState0329 = -1;
         this.sceneWidgetPart005State0001 = null;
-        this.performAction0714((byte) 67, 12);
+        this.setExpansionTicks((byte) 67, 12);
     }
 
     final static boolean computeBoolean0711(int integerArgument1, int integerArgument2, int integerArgument3, byte byteArgument4) {
@@ -266,7 +266,7 @@ final class SceneWidgetPart005 extends SceneWidget {
         stringState0255 = null;
     }
 
-    SceneWidgetPart005(long longArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3, SceneWidget sceneWidgetArgument4, SceneWidgetPart005[] sceneWidgetPart005ArrayArgument5, int[] integerArrayArgument6, String[] stringArrayArgument7, char[] characterArrayArgument8) {
+    QuickChatMenu(long longArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3, SceneWidget sceneWidgetArgument4, QuickChatMenu[] sceneWidgetPart005ArrayArgument5, int[] integerArrayArgument6, String[] stringArrayArgument7, char[] characterArrayArgument8) {
         super(longArgument1, sceneWidgetArgument2);
         int integerLocal1 = 0;
         RuntimeException stackRuntimeExceptionLocal2 = null;
@@ -323,7 +323,7 @@ final class SceneWidgetPart005 extends SceneWidget {
             }
           }
           this.integerState0321 = this.integerState0321 + (NetworkArchiveRequestManager.rgbSpriteState0044.integerState0254 + 10);
-          this.performAction0714((byte) 67, 12);
+          this.setExpansionTicks((byte) 67, 12);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal25) {
           caughtExceptionLocal17 = caughtParameterLocal25;

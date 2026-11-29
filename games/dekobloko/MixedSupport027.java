@@ -40,11 +40,11 @@ final class MixedSupport027 {
         String stackStringLocal8 = null;
         RuntimeException caughtExceptionLocal9 = null;
         try {
-          if (!SceneWidgetPart002.computeBoolean0558(integerArgument2, resourceArchiveArgument5, integerArgument3, 102)) {
+          if (!PopupActionMenu.computeBoolean0558(integerArgument2, resourceArchiveArgument5, integerArgument3, 102)) {
             return null;
           }
           if (byteArgument4 == -75) {
-            stackRenderingSupport011Local3 = MixedSupport094.computeRenderingSupport0111201(resourceArchiveArgument1.getFile(integerArgument3, 75, integerArgument2), (byte) 25);
+            stackRenderingSupport011Local3 = LinkWidgetPainter.computeRenderingSupport0111201(resourceArchiveArgument1.getFile(integerArgument3, 75, integerArgument2), (byte) 25);
             return stackRenderingSupport011Local3;
           }
           stackRenderingSupport011Local2 = (CoverageBitmapFont) null;

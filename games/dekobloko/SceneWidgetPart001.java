@@ -133,7 +133,7 @@ final class SceneWidgetPart001 extends SceneWidget {
         }
         boolean frameRemainderLocal3 = true;
         this.performAction1772(false, true);
-        if ((SceneWidgetPart005.integerState0328 == 0 ||
+        if ((QuickChatMenu.integerState0328 == 0 ||
           this.integerState0891 != 0) && this.sceneWidgetState0007.integerState0891 == 0) {
           stackBooleanLocal2 = false;
           frameRemainderLocal3 = false;

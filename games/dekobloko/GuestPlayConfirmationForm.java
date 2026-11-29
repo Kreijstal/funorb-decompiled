@@ -15,7 +15,7 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
         this.interactiveComponentState0009 = new InteractiveComponent(MixedSupport057.stringState0246, (WidgetEventListener) null);
         this.interactiveComponentState0008 = new InteractiveComponent(GameMenuOption.stringState0146, (WidgetEventListener) null);
         this.interactiveComponentState0007 = new InteractiveComponent(MixedSupport058.stringState0250, (WidgetEventListener) null);
-        MixedSupport041 mixedSupport041Local1 = new MixedSupport041();
+        FramedButtonPainter mixedSupport041Local1 = new FramedButtonPainter();
         this.interactiveComponentState0009.callbackContract004State0006 = (WidgetRenderer) ((Object) mixedSupport041Local1);
         this.interactiveComponentState0008.callbackContract004State0006 = (WidgetRenderer) ((Object) mixedSupport041Local1);
         this.interactiveComponentState0007.callbackContract004State0006 = (WidgetRenderer) ((Object) mixedSupport041Local1);
@@ -114,7 +114,7 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
           if (RenderingSupport003.rgbSpriteState0017 != null) {
             integerLocal12 = -(RenderingSupport003.rgbSpriteState0017.integerState0260 / 2) + 357;
             integerLocal13 = 0;
-            if (SceneWidgetPart005.integerState0328 != 0 &&
+            if (QuickChatMenu.integerState0328 != 0 &&
               TextLineMetrics.integerState0535 > integerLocal12 &&
               TextLineMetrics.integerState0535 < RenderingSupport003.rgbSpriteState0017.integerState0255 + integerLocal12) {
               if (LoginPanel.integerState0276 > 269 - RenderingSupport003.rgbSpriteState0017.integerState0258 &&
@@ -246,7 +246,7 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
                 EditableTextField.performAction1445(false);
               }
             } else {
-              SceneWidgetPart003.performAction0612(0);
+              LabeledCheckboxWidget.performAction0612(0);
             }
           }
           if (byteArgument1 == 67) {

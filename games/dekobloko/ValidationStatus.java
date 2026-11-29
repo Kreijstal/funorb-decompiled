@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ValidationStatus {
-    static SceneWidgetPart008 sceneWidgetPart008State0006;
+    static VerticalScrollPane sceneWidgetPart008State0006;
     static SceneWidget sceneWidgetState0112;
     static String stringState0524;
 

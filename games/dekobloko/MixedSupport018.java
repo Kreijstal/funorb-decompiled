@@ -32,7 +32,7 @@ final class MixedSupport018 {
           return (IndexedSprite[]) null;
         }
         for (integerLocal1 = 0; integerLocal1 < GameMenuOption.integerState0177; integerLocal1++) {
-          indexedSpriteArrayLocal3[integerLocal1] = new IndexedSprite(MixedSupport029.integerState0181, MixedSupport057.integerState0297, InputAdapter003.integerArrayState0206[integerLocal1], MixedSupport039.integerArrayState0047[integerLocal1], MixedSupport123.integerArrayState0208[integerLocal1], MixedSupport052.integerArrayState0054[integerLocal1], SceneWidgetPart011.byteArrayArrayState0008[integerLocal1], GrowableIntArray.integerArrayState0152);
+          indexedSpriteArrayLocal3[integerLocal1] = new IndexedSprite(MixedSupport029.integerState0181, MixedSupport057.integerState0297, InputAdapter003.integerArrayState0206[integerLocal1], MixedSupport039.integerArrayState0047[integerLocal1], MixedSupport123.integerArrayState0208[integerLocal1], MixedSupport052.integerArrayState0054[integerLocal1], TabbedPane.byteArrayArrayState0008[integerLocal1], GrowableIntArray.integerArrayState0152);
         }
         MixedSupport089.performAction1138(126);
         return indexedSpriteArrayLocal3;
@@ -49,7 +49,7 @@ final class MixedSupport018 {
         RuntimeException runtimeExceptionLocal8 = null;
         integerLocal5 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          integerArrayLocal6 = SceneWidgetPart008.integerArrayState0170;
+          integerArrayLocal6 = VerticalScrollPane.integerArrayState0170;
           integerArrayLocal1 = integerArrayLocal6;
           integerLocal2 = -61 % ((60 - byteArgument1) / 38);
           integerLocal3 = 0;

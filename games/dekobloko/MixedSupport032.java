@@ -200,7 +200,7 @@ final class MixedSupport032 {
                         if (mixedSupport138Argument1.byteState0004 > 0 &&
                           mixedSupport138Argument1.byteArrayState0033 != null) {
                           cachedByteLocal1 = mixedSupport138Argument1.byteArrayState0033[integerLocal16];
-                          SceneWidgetPart008.integerArrayState0170[cachedByteLocal1] = SceneWidgetPart008.integerArrayState0170[cachedByteLocal1] + 1;
+                          VerticalScrollPane.integerArrayState0170[cachedByteLocal1] = VerticalScrollPane.integerArrayState0170[cachedByteLocal1] + 1;
                         }
                         MixedSupport119.integerState0771 = MixedSupport119.integerState0771 + 1;
                         break;
@@ -221,9 +221,9 @@ final class MixedSupport032 {
             null != mixedSupport138Argument1.byteArrayState0033) {
             integerLocal30 = 0;
             integerLocal31 = 0;
-            while (!(SceneWidgetPart008.integerArrayState0170.length <= integerLocal31)) {
-              integerLocal32 = SceneWidgetPart008.integerArrayState0170[integerLocal31];
-              SceneWidgetPart008.integerArrayState0170[integerLocal31] = integerLocal30;
+            while (!(VerticalScrollPane.integerArrayState0170.length <= integerLocal31)) {
+              integerLocal32 = VerticalScrollPane.integerArrayState0170[integerLocal31];
+              VerticalScrollPane.integerArrayState0170[integerLocal31] = integerLocal30;
               integerLocal30 = integerLocal30 + integerLocal32;
               integerLocal31++;
               if (integerLocal27 != 0) {
@@ -299,13 +299,13 @@ final class MixedSupport032 {
           MatchingFieldValidator.rgbSpriteState0051 = new RgbSprite(integerLocal3, 3 * integerLocal4 / 4);
           MatchingFieldValidator.rgbSpriteState0051.bindAsRenderTarget();
           rgbSpriteLocal2.drawOpaque(0, 0);
-          MixedSupport105.rgbSpriteState0046 = new RgbSprite(integerLocal3, -MatchingFieldValidator.rgbSpriteState0051.integerState0255 + integerLocal4);
-          MixedSupport105.rgbSpriteState0046.bindAsRenderTarget();
+          MarkerSliderPainter.rgbSpriteState0046 = new RgbSprite(integerLocal3, -MatchingFieldValidator.rgbSpriteState0051.integerState0255 + integerLocal4);
+          MarkerSliderPainter.rgbSpriteState0046.bindAsRenderTarget();
           rgbSpriteLocal2.drawOpaque(0, -MatchingFieldValidator.rgbSpriteState0051.integerState0255);
           if (byteArgument1 != -113) {
             MixedSupport032.computeIntegerArray0474(16, 35, (byte) 0);
           }
-          MixedSupport105.rgbSpriteState0046.integerState0256 = MatchingFieldValidator.rgbSpriteState0051.integerState0255;
+          MarkerSliderPainter.rgbSpriteState0046.integerState0256 = MatchingFieldValidator.rgbSpriteState0051.integerState0255;
           ByteStorage.performAction1060((byte) -5);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal9) {

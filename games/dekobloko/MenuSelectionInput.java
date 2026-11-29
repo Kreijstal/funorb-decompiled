@@ -274,10 +274,10 @@ final class MenuSelectionInput {
         this.integerState0752 = 0;
         this.integerState0749 = 0;
         this.booleanState0177 = false;
-        if (SceneWidgetPart005.integerState0328 != 0) {
+        if (QuickChatMenu.integerState0328 != 0) {
           this.booleanState0178 = true;
-          this.integerState0755 = SceneWidgetPart005.integerState0328;
-          this.integerState0749 = SceneWidgetPart005.integerState0328;
+          this.integerState0755 = QuickChatMenu.integerState0328;
+          this.integerState0749 = QuickChatMenu.integerState0328;
           this.integerState0754 = integerArgument3;
           this.integerState0750 = FullscreenStatusDialog.integerState0316;
         }
@@ -291,7 +291,7 @@ final class MenuSelectionInput {
         if (integerArgument2 != -20563) {
           return;
         }
-        if (SceneWidgetPart005.integerState0328 == 0 &&
+        if (QuickChatMenu.integerState0328 == 0 &&
           DualNode.integerState0062 == 0) {
           this.integerState0755 = 0;
         }

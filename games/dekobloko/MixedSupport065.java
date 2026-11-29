@@ -21,7 +21,7 @@ final class MixedSupport065 {
         integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (ContentTransitionDialog.integerState0091 >= 10) {
-            if (!UiComponentPart009.computeBoolean0376(480)) {
+            if (!CheckboxWidget.computeBoolean0376(480)) {
               SoftwareRaster.clearRaster();
               GameSession.performAction1300(240, 320, integerArgument3 ^ -21986);
               BirthDateChatEnableForm.performAction1045(1, 0, 0, canvasArgument1);

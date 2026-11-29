@@ -211,14 +211,14 @@ final class MixedSupport068 extends HashNode {
               objectLocal1 = new SectorCacheStore(255, ByteStorage.bufferedFileState0004, new BufferedFile(ModalDialog.platformServiceState0001.boundedRandomAccessFileState0003, 12000, 0), 2097152);
             }
             if (ByteStorage.bufferedFileState0004 != null) {
-              if (SceneWidgetPart005.bufferedFileArrayState0001 == null) {
-                SceneWidgetPart005.bufferedFileArrayState0001 = new BufferedFile[ModalDialog.platformServiceState0001.boundedRandomAccessFileArrayState0001.length];
+              if (QuickChatMenu.bufferedFileArrayState0001 == null) {
+                QuickChatMenu.bufferedFileArrayState0001 = new BufferedFile[ModalDialog.platformServiceState0001.boundedRandomAccessFileArrayState0001.length];
               }
-              if (SceneWidgetPart005.bufferedFileArrayState0001[integerArgument3] == null) {
-                SceneWidgetPart005.bufferedFileArrayState0001[integerArgument3] = new BufferedFile(ModalDialog.platformServiceState0001.boundedRandomAccessFileArrayState0001[integerArgument3], 12000, 0);
+              if (QuickChatMenu.bufferedFileArrayState0001[integerArgument3] == null) {
+                QuickChatMenu.bufferedFileArrayState0001[integerArgument3] = new BufferedFile(ModalDialog.platformServiceState0001.boundedRandomAccessFileArrayState0001[integerArgument3], 12000, 0);
                 ModalDialog.platformServiceState0001.boundedRandomAccessFileArrayState0001[integerArgument3] = null;
               }
-              objectLocal2 = new SectorCacheStore(integerArgument3, ByteStorage.bufferedFileState0004, SceneWidgetPart005.bufferedFileArrayState0001[integerArgument3], 2097152);
+              objectLocal2 = new SectorCacheStore(integerArgument3, ByteStorage.bufferedFileState0004, QuickChatMenu.bufferedFileArrayState0001[integerArgument3], 2097152);
             }
             mixedSupport076Local3 = ProxySocketFactory.js5ArchiveManagerState0001.getArchiveProvider((byte) -86, integerArgument3, (SectorCacheStore) (objectLocal2), (SectorCacheStore) (objectLocal1), booleanArgument4);
             if (booleanArgument6) {

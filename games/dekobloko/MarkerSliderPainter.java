@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport105 implements WidgetRenderer {
+final class MarkerSliderPainter implements WidgetRenderer {
     private int integerState0655;
     private int integerState0656;
     static String stringState0452;
@@ -98,15 +98,15 @@ final class MixedSupport105 implements WidgetRenderer {
         int integerLocal9 = 0;
         int integerLocal10 = 0;
         int integerLocal11 = 0;
-        UiComponentPart002 uiComponentPart002Local12 = null;
+        MarkerSliderWidget uiComponentPart002Local12 = null;
         integerLocal11 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          if (uiComponentArgument5 instanceof UiComponentPart002) {
+          if (uiComponentArgument5 instanceof MarkerSliderWidget) {
             stackUiComponentLocal2 = (UiComponent) (uiComponentArgument5);
           } else {
             stackUiComponentLocal2 = null;
           }
-          uiComponentPart002Local12 = (UiComponentPart002) (stackUiComponentLocal2);
+          uiComponentPart002Local12 = (MarkerSliderWidget) (stackUiComponentLocal2);
           SoftwareRaster.fillRectangle(uiComponentArgument5.integerState0110 + integerArgument2, integerArgument3 + uiComponentArgument5.integerState0104, uiComponentArgument5.integerState0107, uiComponentArgument5.integerState0108, this.integerState0660);
           if (uiComponentPart002Local12 != null) {
           }
@@ -117,8 +117,8 @@ final class MixedSupport105 implements WidgetRenderer {
           if (byteArgument4 > -60) {
             return;
           }
-          for (integerLocal1 = -1 + uiComponentPart002Local12.computeInteger0081(true); integerLocal1 >= 0; integerLocal1--) {
-            SoftwareRaster.fillCircle(uiComponentPart002Local12.computeInteger0080(-1, integerLocal1) * integerLocal8 / uiComponentPart002Local12.computeInteger0083(-15317) + integerLocal9, integerLocal10, this.integerState0658, this.integerState0655);
+          for (integerLocal1 = -1 + uiComponentPart002Local12.getMarkerCount(true); integerLocal1 >= 0; integerLocal1--) {
+            SoftwareRaster.fillCircle(uiComponentPart002Local12.getMarkerPosition(-1, integerLocal1) * integerLocal8 / uiComponentPart002Local12.getSliderMaximum(-15317) + integerLocal9, integerLocal10, this.integerState0658, this.integerState0655);
           }
           if (null == this.bitmapFontState0018) {
             return;
@@ -175,7 +175,7 @@ final class MixedSupport105 implements WidgetRenderer {
         }
     }
 
-    MixedSupport105(BitmapFont bitmapFontArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
+    MarkerSliderPainter(BitmapFont bitmapFontArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
         try {
           this.integerState0657 = integerArgument2;
           this.integerState0658 = integerArgument6;

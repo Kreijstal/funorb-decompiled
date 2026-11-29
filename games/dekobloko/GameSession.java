@@ -528,13 +528,13 @@ final class GameSession {
                       NanoFrameTimer.booleanState0029) {
                       this.queueAchievementNotification(0, -81, 255);
                     }
-                    if (MixedSupport041.integerState0234 >= 2) {
+                    if (FramedButtonPainter.integerState0234 >= 2) {
                       this.queueAchievementNotification(1, 31, 254);
                     }
-                    if (MixedSupport041.integerState0234 >= 3) {
+                    if (FramedButtonPainter.integerState0234 >= 3) {
                       this.queueAchievementNotification(2, integerArgument1 + 98, 253);
                     }
-                    if (MixedSupport041.integerState0234 >= 7) {
+                    if (FramedButtonPainter.integerState0234 >= 7) {
                       this.queueAchievementNotification(3, 63, 252);
                     }
                     if (ByteStorage.integerState0514 >= 2) {
@@ -1047,7 +1047,7 @@ final class GameSession {
                 RichTextLayout.sceneWidgetState0021.integerState0903 > MixedSupport101.integerState0590) {
                 TextLineMetrics.booleanState0119 = true;
               }
-              if (SceneWidgetPart005.integerState0328 != 0 &&
+              if (QuickChatMenu.integerState0328 != 0 &&
                 integerLocal77 <= LoginPanel.integerState0276 &&
                 MixedSupport123.integerState0788 + integerLocal77 > LoginPanel.integerState0276 &&
                 -28 + RichTextLayout.sceneWidgetState0021.integerState0903 <= TextLineMetrics.integerState0535 &&
@@ -1137,7 +1137,7 @@ final class GameSession {
             this.performAction1331(false);
           }
         }
-        if (SceneWidgetPart005.integerState0328 != 0 &&
+        if (QuickChatMenu.integerState0328 != 0 &&
           this.mixedSupport028State0001.booleanState0031 &&
           !this.booleanState0140) {
           this.performAction1324((byte) -13);
@@ -1147,7 +1147,7 @@ final class GameSession {
           MixedSupport023.performAction0341(false, 95);
           return true;
         }
-        if (SceneWidgetPart005.integerState0328 != 0 &&
+        if (QuickChatMenu.integerState0328 != 0 &&
           this.booleanState0145) {
           if (this.integerState0646 >= 0) {
             this.performAction1321(0, -1, this.integerState0624);
@@ -1264,7 +1264,7 @@ final class GameSession {
           if (integerLocal7 < 20) {
             integerLocal8 = 256 * integerLocal7 / 20;
           }
-          MixedSupport105.rgbSpriteState0046.drawWithOpacity(15 + integerLocal1, 10 + integerLocal2, integerLocal3 * integerLocal8 >> 8);
+          MarkerSliderPainter.rgbSpriteState0046.drawWithOpacity(15 + integerLocal1, 10 + integerLocal2, integerLocal3 * integerLocal8 >> 8);
         }
         return;
     }
@@ -1305,7 +1305,7 @@ final class GameSession {
         MixedSupport072.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, integerLocal1 + 260, Integer.toString(integerLocal6), 16777215, 455);
         MixedSupport042.performAction0537(280 + integerLocal1, 256, 16694016, TextFieldValidator.stringState0635, 185, SceneWidget.renderingSupport009State0007);
         MixedSupport072.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, integerLocal1 + 280, Integer.toString(integerLocal7), 16777215, 455);
-        MixedSupport042.performAction0537(integerLocal1 + 300, integerArgument1 ^ 280, 16694016, MixedSupport094.stringState0397, 185, SceneWidget.renderingSupport009State0007);
+        MixedSupport042.performAction0537(integerLocal1 + 300, integerArgument1 ^ 280, 16694016, LinkWidgetPainter.stringState0397, 185, SceneWidget.renderingSupport009State0007);
         MixedSupport072.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 300 + integerLocal1, Integer.toString(integerLocal8), 16777215, 455);
         MixedSupport042.performAction0537(320 + integerLocal1, 256, 16694016, RichTextWidget.stringState0449, 185, SceneWidget.renderingSupport009State0007);
         MixedSupport072.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, integerLocal1 + 320, Integer.toString(integerLocal9), 16777215, 455);
@@ -2522,7 +2522,7 @@ final class GameSession {
           stackIntegerLocal5 = this.mixedSupport028State0001.integerState0166;
           stackBooleanLocal6 = (!this.booleanState0140) && (!this.booleanState0145);
           ComponentContainer.renderingSupport007State0006 = MixedSupport033.computeRenderingSupport0070497(stackBooleanLocal3, stackIntegerLocal4 != 0, stackIntegerLocal5, stackBooleanLocal6, false, 32357, integerLocal8 != 0, true);
-          SceneWidgetPart008.performAction1129(-53);
+          VerticalScrollPane.performAction1129(-53);
           return true;
         }
         if (this.renderingSupport007State0008 != null) {
@@ -2580,11 +2580,11 @@ final class GameSession {
           }
           if (MixedSupport146.integerState0931 >= 1 &&
             8 >= MixedSupport146.integerState0931) {
-            MixedSupport041.integerArrayState0048[1] = MixedSupport041.integerArrayState0048[0];
-            MixedSupport041.integerArrayState0048[0] = MixedSupport146.integerState0931 - 1;
+            FramedButtonPainter.integerArrayState0048[1] = FramedButtonPainter.integerArrayState0048[0];
+            FramedButtonPainter.integerArrayState0048[0] = MixedSupport146.integerState0931 - 1;
             if (!this.booleanState0140) {
               this.booleanState0139 = true;
-              this.mixedSupport028State0001.bucketBoardArrayState0001[0].dominoDescriptor = MixedSupport041.integerArrayState0048[0] + (MixedSupport041.integerArrayState0048[1] << 4);
+              this.mixedSupport028State0001.bucketBoardArrayState0001[0].dominoDescriptor = FramedButtonPainter.integerArrayState0048[0] + (FramedButtonPainter.integerArrayState0048[1] << 4);
               return false;
             }
           }
@@ -3666,14 +3666,14 @@ final class GameSession {
                   integerLocal179 = 480 - 480 * this.integerState0644 * this.integerState0644 / 2500;
                   if (!this.booleanState0147) {
                     if (this.integerState0646 < 0) {
-                      stringLocal104 = NodeHashTableIterator.substituteIndexedPlaceholders(103, UiComponentPart009.stringState0126, new String[]{Integer.toString(this.integerState0624 + 1)});
+                      stringLocal104 = NodeHashTableIterator.substituteIndexedPlaceholders(103, CheckboxWidget.stringState0126, new String[]{Integer.toString(this.integerState0624 + 1)});
                       stringLocal42 = stringLocal104;
                       stringLocal42 = NodeHashTableIterator.substituteIndexedPlaceholders(119, DropTargetWidgetContainer.stringState0252, new String[]{stringLocal104, RegistrationAgreementPane.stringArrayState0021[this.integerState0624]});
                     } else {
                       stringLocal42 = NetworkSupport004.stringState0209;
                     }
                   } else {
-                    stringLocal42 = UiComponentPart002.stringState0037;
+                    stringLocal42 = MarkerSliderWidget.stringState0037;
                   }
                   if (this.integerState0646 < 0) {
                     if (!this.booleanState0147) {
@@ -4209,7 +4209,7 @@ final class GameSession {
               integerLocal54 = 6;
               integerLocal55 = 2;
             }
-            indexedSpriteArrayLocal95 = MixedSupport041.indexedSpriteArrayArrayState0002[integerArgument1];
+            indexedSpriteArrayLocal95 = FramedButtonPainter.indexedSpriteArrayArrayState0002[integerArgument1];
             indexedSpriteArrayLocal67 = indexedSpriteArrayLocal95;
             if (indexedSpriteArrayLocal67 != null) {
               objectLocal50 = indexedSpriteArrayLocal67[integerArgument10 % indexedSpriteArrayLocal95.length];
@@ -4623,7 +4623,7 @@ final class GameSession {
             this.integerArrayState0188[integerArgument6] = this.integerArrayState0188[integerArgument6] - 1;
             if (booleanArgument7 ||
               this.integerArrayState0188[integerArgument6] == 0) {
-              RenderingSupport003.performAction0571(bucketBoardArgument2.integerState0458, bucketBoardArgument2.integerState0446 / 2, (byte) 127, SceneWidgetPart003.rawSoundArrayState0001[this.integerArrayState0188[integerArgument6]]);
+              RenderingSupport003.performAction0571(bucketBoardArgument2.integerState0458, bucketBoardArgument2.integerState0446 / 2, (byte) 127, LabeledCheckboxWidget.rawSoundArrayState0001[this.integerArrayState0188[integerArgument6]]);
             }
             if (this.integerArrayState0188[integerArgument6] == 2) {
               this.nodeDequeArrayState0002[integerArgument6] = ProgressDialog.computeNodeDeque1388(4, -4, 0, 3000, 9, 16, 9, 60);

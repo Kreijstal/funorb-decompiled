@@ -369,7 +369,7 @@ final class NetworkSupport009 {
             }
             if (MixedSupport053.integerState0273 == 1) {
               if (2 == MixedSupport021.asyncTaskState0001.integerState0510) {
-                stackIntegerLocal1 = InputAdapter001.computeInteger0068(0, -1);
+                stackIntegerLocal1 = DialWidgetPainter.computeInteger0068(0, -1);
                 return stackIntegerLocal1;
               }
               if (MixedSupport021.asyncTaskState0001.integerState0510 == 1) {
@@ -390,13 +390,13 @@ final class NetworkSupport009 {
               if (EditableTextField.bufferedSocketState0003.availableBytes(0) > 0) {
                 integerLocal7 = EditableTextField.bufferedSocketState0003.readByteOrEof((byte) 8);
                 if (integerLocal7 != 0) {
-                  stackIntegerLocal3 = InputAdapter001.computeInteger0068(0, integerLocal7);
+                  stackIntegerLocal3 = DialWidgetPainter.computeInteger0068(0, integerLocal7);
                   return stackIntegerLocal3;
                 }
                 MixedSupport053.integerState0273 = MixedSupport053.integerState0273 + 1;
               } else {
                 if (NetworkSupport007.longState0030 < MixedSupport062.correctedCurrentTimeMillis(integerArgument1 ^ 4)) {
-                  stackIntegerLocal2 = InputAdapter001.computeInteger0068(0, -2);
+                  stackIntegerLocal2 = DialWidgetPainter.computeInteger0068(0, -2);
                   return stackIntegerLocal2;
                 }
               }
@@ -414,7 +414,7 @@ final class NetworkSupport009 {
           } catch (java.io.IOException caughtParameterLocal10) {
             caughtExceptionLocal6 = caughtParameterLocal10;
             iOExceptionLocal8 = (IOException) (Object) caughtExceptionLocal6;
-            return InputAdapter001.computeInteger0068(0, -3);
+            return DialWidgetPainter.computeInteger0068(0, -3);
           }
         } catch (RuntimeException | Error uncheckedExceptionLocal11) {
           throw uncheckedExceptionLocal11;

@@ -34,7 +34,7 @@ final class FullscreenCanvas extends java.awt.Canvas implements java.awt.event.F
           if (byteArgument2 != 41) {
             stringState0454 = (String) null;
           }
-          if (!SceneWidgetPart002.computeBoolean0558(integerArgument4, resourceArchiveArgument1, integerArgument3, 56)) {
+          if (!PopupActionMenu.computeBoolean0558(integerArgument4, resourceArchiveArgument1, integerArgument3, 56)) {
             return null;
           }
           stackRenderingSupport009Local2 = SceneWidget.computeRenderingSupport0091773(resourceArchiveArgument5.getFile(integerArgument3, -117, integerArgument4), (byte) -5);
@@ -162,7 +162,7 @@ final class FullscreenCanvas extends java.awt.Canvas implements java.awt.event.F
           MixedSupport101.integerState0590 = PasswordValidator.integerState0775;
           MixedSupport101.booleanState0135 = TranslatedUiText.booleanState0115;
           TranslatedUiText.booleanState0115 = false;
-          SceneWidgetPart005.integerState0328 = SecondaryNodeHashTable.integerState0544;
+          QuickChatMenu.integerState0328 = SecondaryNodeHashTable.integerState0544;
           LoginPanel.integerState0276 = RenderingSupport003.integerState0253;
           TextLineMetrics.integerState0535 = AlternateUsernameLoginCredentials.integerState0597;
           SecondaryNodeHashTable.integerState0544 = 0;

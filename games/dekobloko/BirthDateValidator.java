@@ -160,14 +160,14 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
         int integerLocal4;
         int integerLocal5;
         if (integerArgument2 > 95) {
-          integerLocal1 = UiComponentPart009.integerState0149 * UiComponentPart009.integerState0149;
+          integerLocal1 = CheckboxWidget.integerState0149 * CheckboxWidget.integerState0149;
           integerLocal2 = integerLocal1 - integerArgument1 * integerArgument1;
           IsaacRandom.sceneWidgetState0023.performAction1764(199, 0, 90, -4 + SoftwareRaster.integerState0284 - 210, integerLocal3 - 199 * integerLocal2 / integerLocal1);
           AsyncUrlDownload.sceneWidgetState0093.performAction1764(438, 0, 0, SoftwareRaster.integerState0284 - 124, integerLocal3 + 202 + integerLocal2 * 438 / integerLocal1);
           return;
         }
         stringState0446 = (String) null;
-        integerLocal4 = UiComponentPart009.integerState0149 * UiComponentPart009.integerState0149;
+        integerLocal4 = CheckboxWidget.integerState0149 * CheckboxWidget.integerState0149;
         integerLocal5 = integerLocal4 - integerArgument1 * integerArgument1;
         IsaacRandom.sceneWidgetState0023.performAction1764(199, 0, 90, -4 + SoftwareRaster.integerState0284 - 210, integerLocal3 - 199 * integerLocal5 / integerLocal4);
         AsyncUrlDownload.sceneWidgetState0093.performAction1764(438, 0, 0, SoftwareRaster.integerState0284 - 124, integerLocal3 + 202 + integerLocal5 * 438 / integerLocal4);

@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport009 extends DefaultTextWidgetRenderer {
+final class StatefulWidgetPainter extends DefaultTextWidgetRenderer {
     static BirthDateChatEnableForm uiComponentPart019State0001;
     static String stringState0039;
-    private MixedSupport118 mixedSupport118State0001;
-    private MixedSupport118[] mixedSupport118ArrayState0001;
+    private WidgetStateStyle mixedSupport118State0001;
+    private WidgetStateStyle[] mixedSupport118ArrayState0001;
     static int[][] integerArrayArrayState0004;
     static String stringState0040;
     static int[] integerArrayState0015;
@@ -13,18 +13,18 @@ final class MixedSupport009 extends DefaultTextWidgetRenderer {
     static int integerState0054;
     static String stringState0041;
 
-    private final void performAction0098(byte byteArgument1, MixedSupport009 mixedSupport009Argument2, boolean booleanArgument3) {
-        MixedSupport118 cachedMixedSupport118Local1 = null;
-        MixedSupport118 stackMixedSupport118Local2 = null;
-        MixedSupport118 stackMixedSupport118Local3 = null;
+    private final void copyStateStylesTo(byte byteArgument1, StatefulWidgetPainter mixedSupport009Argument2, boolean booleanArgument3) {
+        WidgetStateStyle cachedMixedSupport118Local1 = null;
+        WidgetStateStyle stackMixedSupport118Local2 = null;
+        WidgetStateStyle stackMixedSupport118Local3 = null;
         RuntimeException stackRuntimeExceptionLocal4 = null;
         StringBuilder stackStringBuilderLocal5 = null;
         String stackStringLocal6 = null;
         RuntimeException caughtExceptionLocal7 = null;
         int integerLocal8 = 0;
         RuntimeException runtimeExceptionLocal9 = null;
-        MixedSupport118 mixedSupport118Local10 = null;
-        MixedSupport118 mixedSupport118Local11 = null;
+        WidgetStateStyle mixedSupport118Local10 = null;
+        WidgetStateStyle mixedSupport118Local11 = null;
         int integerLocal12 = 0;
         int integerLocal13;
         integerLocal12 = DekoBlokoClient.obfuscationControl ? 1 : 0;
@@ -37,13 +37,13 @@ final class MixedSupport009 extends DefaultTextWidgetRenderer {
                 mixedSupport118Local11 = mixedSupport009Argument2.mixedSupport118ArrayState0001[integerLocal8];
                 stackMixedSupport118Local2 = mixedSupport118Local10;
                 if (mixedSupport118Local11 == null) {
-                  cachedMixedSupport118Local1 = new MixedSupport118();
+                  cachedMixedSupport118Local1 = new WidgetStateStyle();
                   mixedSupport009Argument2.mixedSupport118ArrayState0001[integerLocal8] = cachedMixedSupport118Local1;
                   stackMixedSupport118Local3 = cachedMixedSupport118Local1;
                 } else {
                   stackMixedSupport118Local3 = mixedSupport118Local11;
                 }
-                ((MixedSupport118) (Object) stackMixedSupport118Local2).performAction1546(stackMixedSupport118Local3, 1);
+                ((WidgetStateStyle) (Object) stackMixedSupport118Local2).copyStyleTo(stackMixedSupport118Local3, 1);
               } else {
                 mixedSupport009Argument2.mixedSupport118ArrayState0001[integerLocal8] = null;
               }
@@ -67,7 +67,7 @@ final class MixedSupport009 extends DefaultTextWidgetRenderer {
         }
     }
 
-    final void performAction0100(int integerArgument1, RgbSprite[] rgbSpriteArrayArgument2, int integerArgument3) {
+    final void setFrameSpritesForState(int integerArgument1, RgbSprite[] rgbSpriteArrayArgument2, int integerArgument3) {
         int integerLocal1 = 0;
         try {
           if (integerArgument1 <= 97) {
@@ -76,7 +76,7 @@ final class MixedSupport009 extends DefaultTextWidgetRenderer {
           }
           integerLocal1 = integerArgument3;
           if (this.mixedSupport118ArrayState0001[integerLocal1] == null) {
-            this.mixedSupport118ArrayState0001[integerLocal1] = new MixedSupport118();
+            this.mixedSupport118ArrayState0001[integerLocal1] = new WidgetStateStyle();
           }
           this.mixedSupport118ArrayState0001[integerArgument3].rgbSpriteArrayState0027 = rgbSpriteArrayArgument2;
         } catch (RuntimeException runtimeException) {
@@ -84,29 +84,29 @@ final class MixedSupport009 extends DefaultTextWidgetRenderer {
         }
     }
 
-    MixedSupport009(MixedSupport009 mixedSupport009Argument1, boolean booleanArgument2) {
+    StatefulWidgetPainter(StatefulWidgetPainter mixedSupport009Argument1, boolean booleanArgument2) {
         this();
         try {
-          mixedSupport009Argument1.performAction0098((byte) -117, this, booleanArgument2);
+          mixedSupport009Argument1.copyStateStylesTo((byte) -117, this, booleanArgument2);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "bc.<init>(" + (mixedSupport009Argument1 != null ? "{...}" : "null") + ',' + booleanArgument2 + ')');
         }
     }
 
-    public MixedSupport009() {
-        this.mixedSupport118ArrayState0001 = new MixedSupport118[6];
-        this.mixedSupport118State0001 = new MixedSupport118();
-        MixedSupport118 cachedMixedSupport118Local1 = new MixedSupport118();
+    public StatefulWidgetPainter() {
+        this.mixedSupport118ArrayState0001 = new WidgetStateStyle[6];
+        this.mixedSupport118State0001 = new WidgetStateStyle();
+        WidgetStateStyle cachedMixedSupport118Local1 = new WidgetStateStyle();
         this.mixedSupport118ArrayState0001[0] = cachedMixedSupport118Local1;
-        MixedSupport118 mixedSupport118Local2 = cachedMixedSupport118Local1;
-        mixedSupport118Local2.performAction1549((byte) 68);
+        WidgetStateStyle mixedSupport118Local2 = cachedMixedSupport118Local1;
+        mixedSupport118Local2.resetAppearance((byte) 68);
     }
 
-    final MixedSupport118 computeMixedSupport1180099(int integerArgument1, int integerArgument2) {
+    final WidgetStateStyle createStateStyle(int integerArgument1, int integerArgument2) {
         if (integerArgument2 <= 0) {
           uiComponentPart019State0001 = (BirthDateChatEnableForm) null;
         }
-        MixedSupport118 cachedMixedSupport118Local1 = new MixedSupport118();
+        WidgetStateStyle cachedMixedSupport118Local1 = new WidgetStateStyle();
         this.mixedSupport118ArrayState0001[integerArgument1] = cachedMixedSupport118Local1;
         return cachedMixedSupport118Local1;
     }
@@ -174,14 +174,14 @@ final class MixedSupport009 extends DefaultTextWidgetRenderer {
         String stackStringLocal4 = null;
         RuntimeException caughtExceptionLocal5 = null;
         RuntimeException runtimeExceptionLocal6 = null;
-        MixedSupport118 mixedSupport118Local7 = null;
-        MixedSupport118 mixedSupport118Local8 = null;
+        WidgetStateStyle mixedSupport118Local7 = null;
+        WidgetStateStyle mixedSupport118Local8 = null;
         UiComponent uiComponentLocal9 = null;
         InteractiveComponent interactiveComponentLocal10 = null;
-        MixedSupport118 mixedSupport118Local11 = null;
-        MixedSupport118 mixedSupport118Local12 = null;
-        MixedSupport118 mixedSupport118Local13 = null;
-        MixedSupport118 mixedSupport118Local14 = null;
+        WidgetStateStyle mixedSupport118Local11 = null;
+        WidgetStateStyle mixedSupport118Local12 = null;
+        WidgetStateStyle mixedSupport118Local13 = null;
+        WidgetStateStyle mixedSupport118Local14 = null;
         try {
           if (uiComponentArgument5 instanceof InteractiveComponent) {
             stackUiComponentLocal1 = (UiComponent) (uiComponentArgument5);
@@ -194,24 +194,24 @@ final class MixedSupport009 extends DefaultTextWidgetRenderer {
             booleanArgument1 = booleanArgument1 & interactiveComponentLocal10.booleanState0035;
           }
           mixedSupport118Local7 = this.mixedSupport118ArrayState0001[0];
-          this.mixedSupport118State0001.performAction1549((byte) 80);
-          mixedSupport118Local7.performAction1547(this.mixedSupport118State0001, this, 122, integerArgument3, integerArgument2, uiComponentArgument5);
+          this.mixedSupport118State0001.resetAppearance((byte) 80);
+          mixedSupport118Local7.applyStyleOverrides(this.mixedSupport118State0001, this, 122, integerArgument3, integerArgument2, uiComponentArgument5);
           if (interactiveComponentLocal10 != null) {
             if (interactiveComponentLocal10.booleanState0034) {
               mixedSupport118Local11 = this.mixedSupport118ArrayState0001[1];
               if (mixedSupport118Local11 != null) {
-                mixedSupport118Local11.performAction1547(this.mixedSupport118State0001, this, 127, integerArgument3, integerArgument2, uiComponentArgument5);
+                mixedSupport118Local11.applyStyleOverrides(this.mixedSupport118State0001, this, 127, integerArgument3, integerArgument2, uiComponentArgument5);
               }
             }
             if (interactiveComponentLocal10.booleanState0018) {
               mixedSupport118Local12 = this.mixedSupport118ArrayState0001[3];
               if (interactiveComponentLocal10.integerState0109 != 0 &&
                 mixedSupport118Local12 != null) {
-                mixedSupport118Local12.performAction1547(this.mixedSupport118State0001, this, 122, integerArgument3, integerArgument2, uiComponentArgument5);
+                mixedSupport118Local12.applyStyleOverrides(this.mixedSupport118State0001, this, 122, integerArgument3, integerArgument2, uiComponentArgument5);
               } else {
                 mixedSupport118Local8 = this.mixedSupport118ArrayState0001[2];
                 if (mixedSupport118Local8 != null) {
-                  mixedSupport118Local8.performAction1547(this.mixedSupport118State0001, this, 126, integerArgument3, integerArgument2, uiComponentArgument5);
+                  mixedSupport118Local8.applyStyleOverrides(this.mixedSupport118State0001, this, 126, integerArgument3, integerArgument2, uiComponentArgument5);
                 }
               }
             }
@@ -219,16 +219,16 @@ final class MixedSupport009 extends DefaultTextWidgetRenderer {
           if (uiComponentArgument5.isFocused(true)) {
             mixedSupport118Local13 = this.mixedSupport118ArrayState0001[5];
             if (mixedSupport118Local13 != null) {
-              mixedSupport118Local13.performAction1547(this.mixedSupport118State0001, this, 126, integerArgument3, integerArgument2, uiComponentArgument5);
+              mixedSupport118Local13.applyStyleOverrides(this.mixedSupport118State0001, this, 126, integerArgument3, integerArgument2, uiComponentArgument5);
             }
           }
           if (!booleanArgument1) {
             mixedSupport118Local14 = this.mixedSupport118ArrayState0001[4];
             if (mixedSupport118Local14 != null) {
-              mixedSupport118Local14.performAction1547(this.mixedSupport118State0001, this, 124, integerArgument3, integerArgument2, uiComponentArgument5);
+              mixedSupport118Local14.applyStyleOverrides(this.mixedSupport118State0001, this, 124, integerArgument3, integerArgument2, uiComponentArgument5);
             }
           }
-          this.mixedSupport118State0001.performAction1541(-2, uiComponentArgument5, integerArgument2, this, integerArgument3);
+          this.mixedSupport118State0001.drawWidgetStyleLayer(-2, uiComponentArgument5, integerArgument2, this, integerArgument3);
           ByteStorage.performAction1060((byte) -5);
           if (byteArgument4 > -60) {
             uiComponentLocal9 = (UiComponent) null;
@@ -249,12 +249,12 @@ final class MixedSupport009 extends DefaultTextWidgetRenderer {
         }
     }
 
-    final void performAction0101(RgbSprite rgbSpriteArgument1, int integerArgument2) {
+    final void setContentSpriteForAllStates(RgbSprite rgbSpriteArgument1, int integerArgument2) {
         int integerLocal1 = 0;
-        MixedSupport118[] mixedSupport118ArrayLocal2 = null;
-        MixedSupport118 mixedSupport118Local3 = null;
+        WidgetStateStyle[] mixedSupport118ArrayLocal2 = null;
+        WidgetStateStyle mixedSupport118Local3 = null;
         int integerLocal4 = 0;
-        MixedSupport118[] mixedSupport118ArrayLocal5 = null;
+        WidgetStateStyle[] mixedSupport118ArrayLocal5 = null;
         RuntimeException stackRuntimeExceptionLocal6 = null;
         StringBuilder stackStringBuilderLocal7 = null;
         String stackStringLocal8 = null;
@@ -288,12 +288,12 @@ final class MixedSupport009 extends DefaultTextWidgetRenderer {
         }
     }
 
-    final void performAction0103(RgbSprite[] rgbSpriteArrayArgument1, boolean booleanArgument2) {
-        MixedSupport118[] mixedSupport118ArrayLocal1 = null;
+    final void setFrameSpritesForAllStates(RgbSprite[] rgbSpriteArrayArgument1, boolean booleanArgument2) {
+        WidgetStateStyle[] mixedSupport118ArrayLocal1 = null;
         int integerLocal2 = 0;
-        MixedSupport118 mixedSupport118Local3 = null;
+        WidgetStateStyle mixedSupport118Local3 = null;
         int integerLocal4 = 0;
-        MixedSupport118[] mixedSupport118ArrayLocal5 = null;
+        WidgetStateStyle[] mixedSupport118ArrayLocal5 = null;
         RuntimeException stackRuntimeExceptionLocal6 = null;
         StringBuilder stackStringBuilderLocal7 = null;
         String stackStringLocal8 = null;

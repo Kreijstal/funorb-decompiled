@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class SceneWidgetPart006 extends SceneWidget {
+final class VerticalScrollbar extends SceneWidget {
     private int integerState0342;
     private SceneWidget sceneWidgetState0061;
     private SceneWidget sceneWidgetState0062;
@@ -16,7 +16,7 @@ final class SceneWidgetPart006 extends SceneWidget {
     private SceneWidget sceneWidgetState0066;
     static int integerState0343;
 
-    final int computeInteger0774(boolean booleanArgument1, byte byteArgument2, int integerArgument3, int integerArgument4) {
+    final int getScrollOffsetFromThumb(boolean booleanArgument1, byte byteArgument2, int integerArgument3, int integerArgument4) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         if (byteArgument2 != 88) {
@@ -78,7 +78,7 @@ final class SceneWidgetPart006 extends SceneWidget {
         }
     }
 
-    final boolean computeBoolean0780(byte byteArgument1) {
+    final boolean pollLineUp(byte byteArgument1) {
         if (this.sceneWidgetState0061.integerState0891 != 0) {
           this.integerState0342 = 20;
           return true;
@@ -92,7 +92,7 @@ final class SceneWidgetPart006 extends SceneWidget {
             return true;
           }
           if (byteArgument1 != 7) {
-            this.computeBoolean0777((byte) -98);
+            this.pollPageUp((byte) -98);
             return false;
           }
           return false;
@@ -100,11 +100,11 @@ final class SceneWidgetPart006 extends SceneWidget {
         if (byteArgument1 == 7) {
           return false;
         }
-        this.computeBoolean0777((byte) -98);
+        this.pollPageUp((byte) -98);
         return false;
     }
 
-    final boolean computeBoolean0777(byte byteArgument1) {
+    final boolean pollPageUp(byte byteArgument1) {
         if (byteArgument1 >= -59) {
           this.sceneWidgetState0066 = (SceneWidget) null;
         }
@@ -128,13 +128,13 @@ final class SceneWidgetPart006 extends SceneWidget {
         return true;
     }
 
-    final void performAction0771(int integerArgument1, byte byteArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8) {
+    final void setScrollbarBounds(int integerArgument1, byte byteArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8) {
         this.integerState0896 = integerArgument5;
         this.integerState0903 = integerArgument8;
         this.integerState0890 = integerArgument1;
         this.integerState0915 = integerArgument3;
         int integerLocal1 = 91 / ((73 - byteArgument2) / 40);
-        this.performAction0772(integerArgument7, integerArgument4, -91, integerArgument6);
+        this.layoutScrollbar(integerArgument7, integerArgument4, -91, integerArgument6);
     }
 
     final static void performAction0778(int integerArgument1) {
@@ -182,7 +182,7 @@ final class SceneWidgetPart006 extends SceneWidget {
         }
     }
 
-    final boolean computeBoolean0779(byte byteArgument1) {
+    final boolean pollLineDown(byte byteArgument1) {
         if (0 != this.sceneWidgetState0062.integerState0891) {
           this.integerState0342 = 20;
           return true;
@@ -218,7 +218,7 @@ final class SceneWidgetPart006 extends SceneWidget {
         stringState0275 = null;
     }
 
-    SceneWidgetPart006(long longArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3, SceneWidget sceneWidgetArgument4, SceneWidget sceneWidgetArgument5) {
+    VerticalScrollbar(long longArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3, SceneWidget sceneWidgetArgument4, SceneWidget sceneWidgetArgument5) {
         super(longArgument1, (SceneWidget) null);
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
@@ -284,7 +284,7 @@ final class SceneWidgetPart006 extends SceneWidget {
         }
     }
 
-    final void performAction0772(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+    final void layoutScrollbar(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -412,11 +412,11 @@ final class SceneWidgetPart006 extends SceneWidget {
         sceneWidgetLocal19.integerState0890 = 0;
     }
 
-    SceneWidgetPart006(long longArgument1, SceneWidgetPart006 sceneWidgetPart006Argument2) {
+    VerticalScrollbar(long longArgument1, VerticalScrollbar sceneWidgetPart006Argument2) {
         this(longArgument1, sceneWidgetPart006Argument2.sceneWidgetState0061, sceneWidgetPart006Argument2.sceneWidgetState0062, sceneWidgetPart006Argument2.sceneWidgetState0063, sceneWidgetPart006Argument2.sceneWidgetState0066);
     }
 
-    final boolean computeBoolean0776(int integerArgument1) {
+    final boolean pollPageDown(int integerArgument1) {
         if (this.sceneWidgetState0064.integerState0891 != integerArgument1) {
           this.integerState0342 = 20;
           return true;
@@ -437,11 +437,11 @@ final class SceneWidgetPart006 extends SceneWidget {
         return false;
     }
 
-    final boolean computeBoolean0781(byte byteArgument1) {
+    final boolean isThumbHeld(byte byteArgument1) {
         if (byteArgument1 == -2) {
           return this.sceneWidgetState0066.integerState0888 != 0 ? true : false;
         }
-        this.performAction0772(58, -105, -107, 34);
+        this.layoutScrollbar(58, -105, -107, 34);
         return this.sceneWidgetState0066.integerState0888 != 0 ? true : false;
     }
 

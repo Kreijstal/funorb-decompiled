@@ -39,7 +39,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
         StringBuilder stackStringBuilderLocal14 = null;
         String stackStringLocal15 = null;
         RuntimeException caughtExceptionLocal16 = null;
-        MixedSupport041 mixedSupport041Local17 = null;
+        FramedButtonPainter mixedSupport041Local17 = null;
         RuntimeException runtimeExceptionLocal18 = null;
         BitmapFont bitmapFontLocal19 = null;
         String stringLocal20 = null;
@@ -62,7 +62,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
           this.uiComponentPart028State0002 = (EditableTextField) ((Object) new ValidatedTextField("", (WidgetEventListener) (this), 20));
           if (this.booleanState0067) {
             this.interactiveComponentState0005 = new InteractiveComponent(GameAssets.stringState0504, (WidgetEventListener) null);
-            this.interactiveComponentState0003 = new InteractiveComponent(SceneWidgetPart005.stringState0255, (WidgetEventListener) null);
+            this.interactiveComponentState0003 = new InteractiveComponent(QuickChatMenu.stringState0255, (WidgetEventListener) null);
             this.uiComponentPart028State0001.booleanState0035 = false;
           } else {
             this.interactiveComponentState0005 = new InteractiveComponent(GameDomainSupport004.stringState0285, (WidgetEventListener) null);
@@ -84,7 +84,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
           }
           this.uiComponentPart028State0001.callbackContract004State0006 = (WidgetRenderer) ((Object) new MixedSupport024(10000536));
           this.uiComponentPart028State0002.callbackContract004State0006 = (WidgetRenderer) ((Object) new MixedSupport050(10000536));
-          mixedSupport041Local17 = new MixedSupport041();
+          mixedSupport041Local17 = new FramedButtonPainter();
           this.interactiveComponentState0005.callbackContract004State0006 = (WidgetRenderer) ((Object) mixedSupport041Local17);
           if (this.interactiveComponentState0003 != null) {
             this.interactiveComponentState0003.callbackContract004State0006 = (WidgetRenderer) ((Object) mixedSupport041Local17);
@@ -99,9 +99,9 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
           if (!this.booleanState0067) {
             if (this.booleanState0068) {
               this.interactiveComponentState0003.stringState0080 = SectorCacheStore.stringState0312;
-              this.interactiveComponentState0003.callbackContract004State0006 = (WidgetRenderer) ((Object) new MixedSupport094());
+              this.interactiveComponentState0003.callbackContract004State0006 = (WidgetRenderer) ((Object) new LinkWidgetPainter());
             } else {
-              this.interactiveComponentState0003.callbackContract004State0006 = (WidgetRenderer) ((Object) new MixedSupport094());
+              this.interactiveComponentState0003.callbackContract004State0006 = (WidgetRenderer) ((Object) new LinkWidgetPainter());
             }
           } else {
             this.interactiveComponentState0003.stringState0080 = MixedSupport049.stringState0205;
@@ -300,7 +300,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
     }
 
     final static void performAction0630(boolean booleanArgument1, boolean booleanArgument2, int integerArgument3) {
-        SceneWidgetPart008 stackSceneWidgetPart008Local1;
+        VerticalScrollPane stackSceneWidgetPart008Local1;
         int stackIntegerLocal2;
         int stackIntegerLocal3;
         int stackIntegerLocal4;
@@ -332,7 +332,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
           stackIntegerLocal3 = integerArgument3 * ((ComponentContainer.integerState0377 + 2) * 3);
           stackIntegerLocal4 = -15230;
           stackBooleanLocal5 = (NetworkSupport005.sceneWidgetPart008State0004 == RenderingSupport003.sceneWidgetPart010State0001.sceneWidgetPart008State0005);
-          integerLocal10 = ((SceneWidgetPart008) (Object) stackSceneWidgetPart008Local1).computeBoolean1124(stackIntegerLocal2, stackIntegerLocal3, stackIntegerLocal4, stackBooleanLocal5, 2, booleanArgument2) ? 1 : 0;
+          integerLocal10 = ((VerticalScrollPane) (Object) stackSceneWidgetPart008Local1).pollScrollPaneInput(stackIntegerLocal2, stackIntegerLocal3, stackIntegerLocal4, stackBooleanLocal5, 2, booleanArgument2) ? 1 : 0;
           nodeDequeLocal12 = RenderingSupport003.sceneWidgetPart010State0001.sceneWidgetState0108.nodeDequeState0034;
           if (ThemeTips.integerState0351 != 2 &&
             ThemeTips.integerState0351 != 1) {
@@ -400,11 +400,11 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
                 MixedSupport117.performAction1526(sceneWidgetPart014Local14.stringState0603, (int[]) null, 112, RenderingSupport003.sceneWidgetPart010State0001.sceneWidgetPart008State0005, sceneWidgetPart014Local14, sceneWidgetPart014Local14.stringState0606, 0L, -1, -1);
                 mixedSupport099Local24 = SceneWidget.mixedSupport099State0001;
                 stringLocal20 = UsernameLoginCredentials.stringState0630;
-                mixedSupport099Local24.sceneWidgetPart002State0002.performAction0560(stringLocal20, 7, 72);
+                mixedSupport099Local24.sceneWidgetPart002State0002.addTextAction(stringLocal20, 7, 72);
                 mixedSupport099Local25 = SceneWidget.mixedSupport099State0001;
                 integerLocal21 = integerState0276;
                 integerLocal22 = TextLineMetrics.integerState0535;
-                mixedSupport099Local25.sceneWidgetPart002State0002.performAction0561(integerLocal22, integerLocal21, 89, 0, 0);
+                mixedSupport099Local25.sceneWidgetPart002State0002.layoutPopupAtAnchor(integerLocal22, integerLocal21, 89, 0, 0);
               }
               sceneWidgetPart014Local14 = (SceneWidgetPart014) (nodeDequeLocal12.nextBackward(booleanArgument1));
             }
@@ -597,7 +597,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
         try {
           if (interactiveComponentArgument3 != this.interactiveComponentState0005) {
             if (interactiveComponentArgument3 == this.interactiveComponentState0004) {
-              SceneWidgetPart003.performAction0612(0);
+              LabeledCheckboxWidget.performAction0612(0);
             } else {
               if (interactiveComponentArgument3 == this.interactiveComponentState0003) {
                 if (this.booleanState0067) {

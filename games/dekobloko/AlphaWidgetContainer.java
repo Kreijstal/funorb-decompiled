@@ -94,7 +94,7 @@ final class AlphaWidgetContainer extends ComponentDecorator {
             ModalDialog.integerState0073 = ModalDialog.integerState0073 - 1;
           }
           if (!(ModalDialog.integerState0073 <= 0)) {
-            MixedSupport094.performAction1203((byte) -100);
+            LinkWidgetPainter.performAction1203((byte) -100);
           }
           if (byteArgument1 < 51) {
             AlphaWidgetContainer.clearStaticReferences(-58);
@@ -106,7 +106,7 @@ final class AlphaWidgetContainer extends ComponentDecorator {
           ModalDialog.integerState0073 = ModalDialog.integerState0073 - 1;
         }
         if (!(ModalDialog.integerState0073 <= 0)) {
-          MixedSupport094.performAction1203((byte) -100);
+          LinkWidgetPainter.performAction1203((byte) -100);
         }
         if (byteArgument1 >= 51) {
           return;

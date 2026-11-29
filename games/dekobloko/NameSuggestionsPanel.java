@@ -145,7 +145,7 @@ final class NameSuggestionsPanel extends ComponentContainer implements WidgetAct
         RuntimeException caughtExceptionLocal6 = null;
         int integerLocal7 = 0;
         RuntimeException runtimeExceptionLocal8 = null;
-        MixedSupport094 mixedSupport094Local9 = null;
+        LinkWidgetPainter mixedSupport094Local9 = null;
         int integerLocal10 = 0;
         integerLocal10 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
@@ -160,7 +160,7 @@ final class NameSuggestionsPanel extends ComponentContainer implements WidgetAct
             for (integerLocal1 = 0; integerLocal7 > integerLocal1; integerLocal1++) {
               this.stringArrayState0005[integerLocal1] = StrongObjectCacheEntry.computeString1621((CharSequence) ((Object) stringArrayArgument2[integerLocal1]), true).replace(' ', ' ');
             }
-            mixedSupport094Local9 = new MixedSupport094(GameDomainSupport003.bitmapFontState0015, 0, 1);
+            mixedSupport094Local9 = new LinkWidgetPainter(GameDomainSupport003.bitmapFontState0015, 0, 1);
             this.interactiveComponentArrayState0001 = new InteractiveComponent[1 + integerLocal7];
             for (integerLocal2 = 0; integerLocal7 > integerLocal2; integerLocal2++) {
               this.interactiveComponentArrayState0001[integerLocal2] = new InteractiveComponent(this.stringArrayState0005[integerLocal2], (WidgetEventListener) (this));

@@ -205,7 +205,7 @@ final class GameDomainSupport001 {
           AbstractSprite.sceneWidgetState0040 = new SceneWidget(0L, InputAdapter003.sceneWidgetState0110);
           AbstractSprite.sceneWidgetState0040.performAction1766(-125, NameSuggestionsPanel.sceneWidgetState0019);
           rgbSpriteArrayLocal36 = MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument2, "lobby", "button_mouseover");
-          MixedSupport062.sceneWidgetPart002State0001 = new SceneWidgetPart002(MixedSupport005.sceneWidgetState0002, rgbSpriteArrayLocal32, StrongObjectCacheEntry.sceneWidgetState0125, NameSuggestionsPanel.sceneWidgetState0019, 3, 2, MixedSupport063.integerState0335, 3, ComponentContainer.integerState0377);
+          MixedSupport062.sceneWidgetPart002State0001 = new PopupActionMenu(MixedSupport005.sceneWidgetState0002, rgbSpriteArrayLocal32, StrongObjectCacheEntry.sceneWidgetState0125, NameSuggestionsPanel.sceneWidgetState0019, 3, 2, MixedSupport063.integerState0335, 3, ComponentContainer.integerState0377);
           MixedSupport136.sceneWidgetState0128 = new SceneWidget(0L, NameSuggestionsPanel.sceneWidgetState0019);
           MixedSupport136.sceneWidgetState0128.rgbSpriteArrayState0035 = rgbSpriteArrayLocal36;
           MixedSupport136.sceneWidgetState0128.integerState0902 = 1;
@@ -285,7 +285,7 @@ final class GameDomainSupport001 {
           NodeDequeCursor.sceneWidgetState0104.rgbSpriteArrayState0032 = cachedRgbSpriteArrayLocal4;
           NodeDequeCursor.sceneWidgetState0104.rgbSpriteArrayState0036 = cachedRgbSpriteArrayLocal4;
           rgbSpriteArrayLocal37 = MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument2, "lobby", "checkbox");
-          InputAdapter001.sceneWidgetPart003State0001 = new SceneWidgetPart003(0L, rgbSpriteArrayLocal37[1], rgbSpriteArrayLocal37[0], 1, NameSuggestionsPanel.sceneWidgetState0019, (String) null);
+          DialWidgetPainter.sceneWidgetPart003State0001 = new LabeledCheckboxWidget(0L, rgbSpriteArrayLocal37[1], rgbSpriteArrayLocal37[0], 1, NameSuggestionsPanel.sceneWidgetState0019, (String) null);
           TextLayout.sceneWidgetState0011 = new SceneWidget(0L, (SceneWidget) null);
           TextLayout.sceneWidgetState0011.rgbSpriteArrayState0033 = NodeDeque.computeRgbSpriteArray1736(DropTargetWidgetContainer.computeRgbSprite0704(resourceArchiveArgument2, "slideregion", "lobby", 8192), 32169);
           TextLayout.sceneWidgetState0011.rgbSpriteArrayState0035 = NodeDeque.computeRgbSpriteArray1736(DropTargetWidgetContainer.computeRgbSprite0704(resourceArchiveArgument2, "slideregion_mouseover", "lobby", 8192), 32169);
@@ -306,7 +306,7 @@ final class GameDomainSupport001 {
           DisplayNameSelectionPanel.sceneWidgetState0014.rgbSpriteState0067 = DropTargetWidgetContainer.computeRgbSprite0704(resourceArchiveArgument2, "downbutton_mouseover", "lobby", 8192);
           DisplayNameSelectionPanel.sceneWidgetState0014.rgbSpriteState0066 = DropTargetWidgetContainer.computeRgbSprite0704(resourceArchiveArgument2, "downbutton_mouseheld", "lobby", 8192);
           DisplayNameSelectionPanel.sceneWidgetState0014.rgbSpriteState0065 = DropTargetWidgetContainer.computeRgbSprite0704(resourceArchiveArgument2, "downbutton_disabled", "lobby", 8192);
-          MixedSupport123.sceneWidgetPart006State0002 = new SceneWidgetPart006(0L, MixedSupport098.sceneWidgetState0096, DisplayNameSelectionPanel.sceneWidgetState0014, TextLayout.sceneWidgetState0011, IntrusiveNodeHashTable.sceneWidgetState0088);
+          MixedSupport123.sceneWidgetPart006State0002 = new VerticalScrollbar(0L, MixedSupport098.sceneWidgetState0096, DisplayNameSelectionPanel.sceneWidgetState0014, TextLayout.sceneWidgetState0011, IntrusiveNodeHashTable.sceneWidgetState0088);
           DropTargetWidgetContainer.sceneWidgetPart010State0002 = new SceneWidgetPart010(0L, (SceneWidget) null, MixedSupport047.sceneWidgetState0038, MixedSupport123.sceneWidgetPart006State0002, ComponentDecorator.sceneWidgetState0077, (String) null, (String) null);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal41) {

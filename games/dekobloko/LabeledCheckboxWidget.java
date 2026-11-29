@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class SceneWidgetPart003 extends SceneWidget {
+final class LabeledCheckboxWidget extends SceneWidget {
     private SceneWidget sceneWidgetState0043;
     static RawSound[] rawSoundArrayState0001;
     private SceneWidget sceneWidgetState0044;
 
-    SceneWidgetPart003(long longArgument1, RgbSprite rgbSpriteArgument2, RgbSprite rgbSpriteArgument3, int integerArgument4, SceneWidget sceneWidgetArgument5, String stringArgument6) {
+    LabeledCheckboxWidget(long longArgument1, RgbSprite rgbSpriteArgument2, RgbSprite rgbSpriteArgument3, int integerArgument4, SceneWidget sceneWidgetArgument5, String stringArgument6) {
         this(longArgument1, (SceneWidget) null, sceneWidgetArgument5, stringArgument6);
         try {
           this.sceneWidgetState0044.rgbSpriteState0070 = rgbSpriteArgument3;
@@ -32,26 +32,26 @@ final class SceneWidgetPart003 extends SceneWidget {
         LabeledWidgetContainer.uiComponentPart023State0001.replaceContent(MixedSupport022.uiComponentPart031State0001, (byte) 62);
     }
 
-    final int computeInteger0610(int integerArgument1, int integerArgument2) {
+    final int measureLabeledCheckboxWidth(int integerArgument1, int integerArgument2) {
         if (integerArgument2 == -4168) {
           return integerArgument1 + (this.sceneWidgetState0044.computeInteger1770(true) + this.sceneWidgetState0043.computeInteger1770(true));
         }
-        SceneWidgetPart003.discardDeclaredStaticReferences(-106);
+        LabeledCheckboxWidget.discardDeclaredStaticReferences(-106);
         return integerArgument1 + (this.sceneWidgetState0044.computeInteger1770(true) + this.sceneWidgetState0043.computeInteger1770(true));
     }
 
-    final void performAction0609(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
+    final void setLabeledCheckboxBounds(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
         this.performAction1764(integerArgument1, 0, integerArgument3, integerArgument6, integerArgument4);
-        this.performAction0611(integerArgument5, integerArgument2 ^ integerArgument2);
+        this.layoutCheckboxAndLabel(integerArgument5, integerArgument2 ^ integerArgument2);
     }
 
-    private final void performAction0611(int integerArgument1, int integerArgument2) {
+    private final void layoutCheckboxAndLabel(int integerArgument1, int integerArgument2) {
         this.sceneWidgetState0044.performAction1764(this.sceneWidgetState0044.computeInteger1770(true), integerArgument2, 0, this.integerState0915, 0);
         int integerLocal1 = this.sceneWidgetState0044.integerState0896 + integerArgument1;
         this.sceneWidgetState0043.performAction1764(this.integerState0896 - integerLocal1, 0, 0, this.integerState0915, integerLocal1);
     }
 
-    private SceneWidgetPart003(long longArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3, String stringArgument4) {
+    private LabeledCheckboxWidget(long longArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3, String stringArgument4) {
         super(longArgument1, (SceneWidget) null);
         try {
           this.sceneWidgetState0044 = new SceneWidget(0L, sceneWidgetArgument2);
@@ -76,12 +76,12 @@ final class SceneWidgetPart003 extends SceneWidget {
           integerLocal1 = integerArgument1 + integerLocal2;
           return integerLocal1;
         }
-        SceneWidgetPart003.computeInteger0608(-69, (byte) 62);
+        LabeledCheckboxWidget.computeInteger0608(-69, (byte) 62);
         integerLocal3 = integerArgument1 + integerLocal2;
         return integerLocal3;
     }
 
-    SceneWidgetPart003(long longArgument1, SceneWidgetPart003 sceneWidgetPart003Argument2, String stringArgument3) {
+    LabeledCheckboxWidget(long longArgument1, LabeledCheckboxWidget sceneWidgetPart003Argument2, String stringArgument3) {
         this(longArgument1, sceneWidgetPart003Argument2.sceneWidgetState0044, sceneWidgetPart003Argument2.sceneWidgetState0043, stringArgument3);
     }
 

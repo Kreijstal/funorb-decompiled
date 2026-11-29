@@ -47,7 +47,7 @@ abstract class ByteStorage {
           SoftwareRaster.setRasterBuffer(mixedSupport144Local1.integerArrayState0258, mixedSupport144Local1.integerState0926, mixedSupport144Local1.integerState0924);
           SoftwareRaster.setClip(mixedSupport144Local1.integerState0922, mixedSupport144Local1.integerState0921, mixedSupport144Local1.integerState0925, mixedSupport144Local1.integerState0923);
           mixedSupport144Local1.integerArrayState0258 = null;
-          MixedSupport118.nodeDequeState0032.addFirst(mixedSupport144Local1, byteArgument1 ^ -2782);
+          WidgetStateStyle.nodeDequeState0032.addFirst(mixedSupport144Local1, byteArgument1 ^ -2782);
           return;
         }
         MixedSupport144 mixedSupport144Local3 = (MixedSupport144) (MixedSupport018.nodeDequeState0005.removeFirst(byteArgument1 ^ 113));
@@ -57,7 +57,7 @@ abstract class ByteStorage {
         SoftwareRaster.setRasterBuffer(mixedSupport144Local3.integerArrayState0258, mixedSupport144Local3.integerState0926, mixedSupport144Local3.integerState0924);
         SoftwareRaster.setClip(mixedSupport144Local3.integerState0922, mixedSupport144Local3.integerState0921, mixedSupport144Local3.integerState0925, mixedSupport144Local3.integerState0923);
         mixedSupport144Local3.integerArrayState0258 = null;
-        MixedSupport118.nodeDequeState0032.addFirst(mixedSupport144Local3, byteArgument1 ^ -2782);
+        WidgetStateStyle.nodeDequeState0032.addFirst(mixedSupport144Local3, byteArgument1 ^ -2782);
     }
 
     abstract void setBytes(byte[] byteArrayArgument1, boolean booleanArgument2);

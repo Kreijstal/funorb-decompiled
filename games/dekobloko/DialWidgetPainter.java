@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class InputAdapter001 implements WidgetRenderer {
+final class DialWidgetPainter implements WidgetRenderer {
     static String stringState0033;
     private int integerState0040;
     private int integerState0041;
@@ -11,7 +11,7 @@ final class InputAdapter001 implements WidgetRenderer {
     private int integerState0043;
     private int integerState0044;
     private int integerState0045;
-    static SceneWidgetPart003 sceneWidgetPart003State0001;
+    static LabeledCheckboxWidget sceneWidgetPart003State0001;
     private int integerState0046;
 
     public static void clearStaticReferences(byte byteArgument1) {
@@ -29,7 +29,7 @@ final class InputAdapter001 implements WidgetRenderer {
     final static void attachMouseListeners(int integerArgument1, java.awt.Component componentArgument2) {
         try {
           if (integerArgument1 != -2204) {
-            InputAdapter001.clearStaticReferences((byte) 21);
+            DialWidgetPainter.clearStaticReferences((byte) 21);
           }
           componentArgument2.addMouseListener(MixedSupport062.mouseInputState0001);
           componentArgument2.addMouseMotionListener(MixedSupport062.mouseInputState0001);
@@ -47,7 +47,7 @@ final class InputAdapter001 implements WidgetRenderer {
         int integerLocal5 = 0;
         int integerLocal6 = 0;
         int integerLocal7 = 0;
-        UiComponentPart001 uiComponentPart001Local8 = null;
+        DialWidget uiComponentPart001Local8 = null;
         UiComponent stackUiComponentLocal9 = null;
         RuntimeException stackRuntimeExceptionLocal10 = null;
         StringBuilder stackStringBuilderLocal11 = null;
@@ -57,12 +57,12 @@ final class InputAdapter001 implements WidgetRenderer {
         int integerLocal15;
         int integerLocal16;
         try {
-          if (!(uiComponentArgument5 instanceof UiComponentPart001)) {
+          if (!(uiComponentArgument5 instanceof DialWidget)) {
             stackUiComponentLocal9 = null;
           } else {
             stackUiComponentLocal9 = (UiComponent) (uiComponentArgument5);
           }
-          uiComponentPart001Local8 = (UiComponentPart001) (stackUiComponentLocal9);
+          uiComponentPart001Local8 = (DialWidget) (stackUiComponentLocal9);
           if (uiComponentPart001Local8 == null) {
           }
           SoftwareRaster.fillRectangle(integerArgument2 + uiComponentArgument5.integerState0110, integerArgument3 + uiComponentArgument5.integerState0104, uiComponentArgument5.integerState0107, uiComponentArgument5.integerState0108, this.integerState0042);
@@ -198,7 +198,7 @@ final class InputAdapter001 implements WidgetRenderer {
         return -1;
     }
 
-    InputAdapter001(BitmapFont bitmapFontArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8) {
+    DialWidgetPainter(BitmapFont bitmapFontArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8) {
         try {
           this.bitmapFontState0004 = bitmapFontArgument1;
           this.integerState0040 = integerArgument5;

@@ -212,7 +212,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             if (!this.booleanState0226) {
               if (mixedSupport016Argument2.integerState0101 == 5) {
                 uiComponentPart008Local7.addActionButton(StartupArchiveLoadStep.stringState0406, 11, 14);
-                uiComponentPart008Local7.addActionButton(SceneWidgetPart005.stringState0255, 17, 14);
+                uiComponentPart008Local7.addActionButton(QuickChatMenu.stringState0255, 17, 14);
               } else {
                 uiComponentPart008Local7.addActionButton(ModalDialog.stringState0060, -1, 14);
               }
@@ -319,7 +319,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               }
               stringLocal11 = GrowableIntArray.computeString1023(106, mixedSupport056Local7);
               stringLocal12 = stringLocal11 + BitmapFont.escapeMarkup(mixedSupport056Local7.stringState0241);
-              integerLocal13 = SceneWidgetPart011.computeInteger1572(byteArgument1 ^ 4651, mixedSupport056Local7);
+              integerLocal13 = TabbedPane.computeInteger1572(byteArgument1 ^ 4651, mixedSupport056Local7);
               mixedSupport056Local7.sceneWidgetState0049 = new SceneWidget(0L, MixedSupport040.sceneWidgetState0032, stringLocal12);
               integerLocal4 = integerLocal4 + integerArgument2;
               mixedSupport056Local7.sceneWidgetState0049.bitmapFontState0020 = MixedSupport038.bitmapFontState0013;
@@ -370,7 +370,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         if (ProxySocketFactory.booleanState0169) {
           NanoFrameTimer.sceneWidgetPart008State0001.sceneWidgetState0090.integerState0904 = -NanoFrameTimer.sceneWidgetPart008State0001.sceneWidgetState0090.integerState0903 + integerLocal17;
         }
-        NanoFrameTimer.sceneWidgetPart008State0001.performAction1125(2 * integerArgument2 * integerArgument3, true, true, integerArgument2);
+        NanoFrameTimer.sceneWidgetPart008State0001.updateScrollOffset(2 * integerArgument2 * integerArgument3, true, true, integerArgument2);
         stackBooleanLocal1 = (integerLocal17 == NanoFrameTimer.sceneWidgetPart008State0001.sceneWidgetState0090.integerState0903 + NanoFrameTimer.sceneWidgetPart008State0001.sceneWidgetState0090.integerState0904);
         ProxySocketFactory.booleanState0169 = stackBooleanLocal1;
         return (MixedSupport056) (objectLocal2);

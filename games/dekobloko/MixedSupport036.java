@@ -206,11 +206,11 @@ final class MixedSupport036 {
               }
             }
             integerLocal4 = -32 % ((byteArgument1 + 41) / 50);
-            if (null != SceneWidgetPart005.bufferedFileArrayState0001) {
-              for (integerLocal1 = 0; SceneWidgetPart005.bufferedFileArrayState0001.length > integerLocal1; integerLocal1++) {
-                if (SceneWidgetPart005.bufferedFileArrayState0001[integerLocal1] != null) {
+            if (null != QuickChatMenu.bufferedFileArrayState0001) {
+              for (integerLocal1 = 0; QuickChatMenu.bufferedFileArrayState0001.length > integerLocal1; integerLocal1++) {
+                if (QuickChatMenu.bufferedFileArrayState0001[integerLocal1] != null) {
                   try {
-                    SceneWidgetPart005.bufferedFileArrayState0001[integerLocal1].close((byte) 125);
+                    QuickChatMenu.bufferedFileArrayState0001[integerLocal1].close((byte) 125);
                   } catch (java.io.IOException caughtParameterLocal9) {
                     caughtExceptionLocal6 = caughtParameterLocal9;
                     iOExceptionLocal3 = (IOException) (Object) caughtExceptionLocal6;

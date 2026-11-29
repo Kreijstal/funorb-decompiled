@@ -67,7 +67,7 @@ final class DisplayModeController {
         int integerLocal19;
         integerLocal15 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          integerLocal11 = SceneWidgetPart003.computeInteger0608(integerArgument3, (byte) -126);
+          integerLocal11 = LabeledCheckboxWidget.computeInteger0608(integerArgument3, (byte) -126);
           if (EditableTextField.secureRandomState0001 == null) {
             EditableTextField.secureRandomState0001 = new java.security.SecureRandom();
           }

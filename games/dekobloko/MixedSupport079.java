@@ -93,13 +93,13 @@ final class MixedSupport079 {
         return true;
     }
 
-    final static SceneWidgetPart005 computeSceneWidgetPart0051001(SceneWidget sceneWidgetArgument1, SceneWidget sceneWidgetArgument2, MixedSupport003 mixedSupport003Argument3, SceneWidget sceneWidgetArgument4, int integerArgument5) {
+    final static QuickChatMenu computeSceneWidgetPart0051001(SceneWidget sceneWidgetArgument1, SceneWidget sceneWidgetArgument2, MixedSupport003 mixedSupport003Argument3, SceneWidget sceneWidgetArgument4, int integerArgument5) {
         int integerLocal1 = 0;
         Object stackObjectLocal2 = null;
         int stackIntegerLocal3 = 0;
         int stackIntegerLocal4 = 0;
-        SceneWidgetPart005 stackSceneWidgetPart005Local5 = null;
-        SceneWidgetPart005 stackSceneWidgetPart005Local6 = null;
+        QuickChatMenu stackSceneWidgetPart005Local5 = null;
+        QuickChatMenu stackSceneWidgetPart005Local6 = null;
         RuntimeException stackRuntimeExceptionLocal7 = null;
         StringBuilder stackStringBuilderLocal8 = null;
         String stackStringLocal9 = null;
@@ -117,7 +117,7 @@ final class MixedSupport079 {
         String[] stringArrayLocal21 = null;
         char[] characterArrayLocal22 = null;
         int[] integerArrayLocal23 = null;
-        SceneWidgetPart005[] sceneWidgetPart005ArrayLocal24 = null;
+        QuickChatMenu[] sceneWidgetPart005ArrayLocal24 = null;
         int integerLocal25 = 0;
         MixedSupport003 mixedSupport003Local26 = null;
         int integerLocal27 = 0;
@@ -133,7 +133,7 @@ final class MixedSupport079 {
         try {
           if (mixedSupport003Argument3 == null) {
             stackObjectLocal2 = null;
-            return (SceneWidgetPart005) (stackObjectLocal2);
+            return (QuickChatMenu) (stackObjectLocal2);
           }
           if (mixedSupport003Argument3.integerArrayState0004 == null) {
             stackIntegerLocal3 = 0;
@@ -150,7 +150,7 @@ final class MixedSupport079 {
           integerLocal20 = integerLocal17 + integerLocal19;
           stringArrayLocal21 = new String[integerLocal20];
           if (integerArgument5 != 0) {
-            stackSceneWidgetPart005Local5 = (SceneWidgetPart005) null;
+            stackSceneWidgetPart005Local5 = (QuickChatMenu) null;
             return stackSceneWidgetPart005Local5;
           }
           characterArrayLocal34 = new char[integerLocal20];
@@ -159,7 +159,7 @@ final class MixedSupport079 {
           integerArrayLocal33 = new int[integerLocal20];
           integerArrayLocal31 = integerArrayLocal33;
           integerArrayLocal23 = integerArrayLocal31;
-          sceneWidgetPart005ArrayLocal24 = new SceneWidgetPart005[integerLocal20];
+          sceneWidgetPart005ArrayLocal24 = new QuickChatMenu[integerLocal20];
           if (null != mixedSupport003Argument3.integerArrayState0004) {
             for (integerLocal25 = 0; mixedSupport003Argument3.integerArrayState0004.length > integerLocal25; integerLocal25++) {
               mixedSupport003Local26 = ReturnedShapeCache.mixedSupport032State0001.computeMixedSupport0030473(-126, mixedSupport003Argument3.integerArrayState0004[integerLocal25]);
@@ -189,7 +189,7 @@ final class MixedSupport079 {
               }
             }
           }
-          stackSceneWidgetPart005Local6 = new SceneWidgetPart005(0L, sceneWidgetArgument1, sceneWidgetArgument4, sceneWidgetArgument2, sceneWidgetPart005ArrayLocal24, integerArrayLocal33, stringArrayLocal21, characterArrayLocal34);
+          stackSceneWidgetPart005Local6 = new QuickChatMenu(0L, sceneWidgetArgument1, sceneWidgetArgument4, sceneWidgetArgument2, sceneWidgetPart005ArrayLocal24, integerArrayLocal33, stringArrayLocal21, characterArrayLocal34);
           return stackSceneWidgetPart005Local6;
         } catch (java.lang.RuntimeException caughtParameterLocal36) {
           caughtExceptionLocal16 = caughtParameterLocal36;

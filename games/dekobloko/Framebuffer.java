@@ -73,7 +73,7 @@ abstract class Framebuffer {
           MixedSupport123.integerArrayState0208 = new int[GameMenuOption.integerState0177];
           MixedSupport052.integerArrayState0054 = new int[GameMenuOption.integerState0177];
           MixedSupport097.byteArrayArrayState0007 = new byte[GameMenuOption.integerState0177][];
-          SceneWidgetPart011.byteArrayArrayState0008 = new byte[GameMenuOption.integerState0177][];
+          TabbedPane.byteArrayArrayState0008 = new byte[GameMenuOption.integerState0177][];
           packetBufferLocal26.position = -(GameMenuOption.integerState0177 * 8) + (byteArrayArgument2.length - 7);
           MixedSupport029.integerState0181 = packetBufferLocal26.readUnsignedShort(3);
           MixedSupport057.integerState0297 = packetBufferLocal26.readUnsignedShort(3);
@@ -106,7 +106,7 @@ abstract class Framebuffer {
             byteArrayLocal29 = new byte[integerLocal16];
             byteArrayLocal27 = byteArrayLocal29;
             byteArrayLocal17 = byteArrayLocal27;
-            SceneWidgetPart011.byteArrayArrayState0008[integerLocal35] = byteArrayLocal29;
+            TabbedPane.byteArrayArrayState0008[integerLocal35] = byteArrayLocal29;
             byteArrayLocal30 = new byte[integerLocal16];
             byteArrayLocal28 = byteArrayLocal30;
             byteArrayLocal18 = byteArrayLocal28;

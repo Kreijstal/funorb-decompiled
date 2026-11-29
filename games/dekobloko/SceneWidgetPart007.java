@@ -3,10 +3,10 @@
  */
 final class SceneWidgetPart007 extends SceneWidget {
     static boolean booleanState0113;
-    static SceneWidgetPart005 sceneWidgetPart005State0002;
+    static QuickChatMenu sceneWidgetPart005State0002;
     private SceneWidget sceneWidgetState0080;
     private StringBuilder stringBuilderState0003;
-    private SceneWidgetPart003 sceneWidgetPart003State0002;
+    private LabeledCheckboxWidget sceneWidgetPart003State0002;
     private SceneWidget sceneWidgetState0081;
     static int[][] integerArrayArrayState0017;
     private SceneWidget[] sceneWidgetArrayState0003;
@@ -285,7 +285,7 @@ final class SceneWidgetPart007 extends SceneWidget {
 
     final int computeInteger1055(int integerArgument1, boolean booleanArgument2) {
         int integerLocal1 = 0;
-        SceneWidgetPart003 stackSceneWidgetPart003Local2 = null;
+        LabeledCheckboxWidget stackSceneWidgetPart003Local2 = null;
         boolean stackBooleanLocal3 = false;
         SceneWidget stackSceneWidgetLocal4 = null;
         boolean stackBooleanLocal5 = false;
@@ -321,7 +321,7 @@ final class SceneWidgetPart007 extends SceneWidget {
           return -1;
         }
         if (booleanArgument2 &&
-          0 != SceneWidgetPart005.integerState0328 &&
+          0 != QuickChatMenu.integerState0328 &&
           0 == this.integerState0891) {
           return -1;
         }
@@ -358,7 +358,7 @@ final class SceneWidgetPart007 extends SceneWidget {
         BirthDateInput.performAction1700(booleanArgument2, -2);
     }
 
-    SceneWidgetPart007(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, SceneWidget sceneWidgetArgument6, SceneWidget sceneWidgetArgument7, SceneWidget sceneWidgetArgument8, SceneWidget sceneWidgetArgument9, SceneWidgetPart003 sceneWidgetPart003Argument10, SceneWidget sceneWidgetArgument11, String stringArgument12, long longArgument13) {
+    SceneWidgetPart007(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, SceneWidget sceneWidgetArgument6, SceneWidget sceneWidgetArgument7, SceneWidget sceneWidgetArgument8, SceneWidget sceneWidgetArgument9, LabeledCheckboxWidget sceneWidgetPart003Argument10, SceneWidget sceneWidgetArgument11, String stringArgument12, long longArgument13) {
         super(0L, sceneWidgetArgument6);
         StringBuilder discarded$1 = null;
         int integerLocal2 = 0;
@@ -376,13 +376,13 @@ final class SceneWidgetPart007 extends SceneWidget {
         int integerLocal14 = 0;
         SceneWidget[] sceneWidgetArrayLocal15 = null;
         Object stackObjectLocal16;
-        SceneWidgetPart003 stackSceneWidgetPart003Local17;
-        SceneWidgetPart003 stackSceneWidgetPart003Local18;
+        LabeledCheckboxWidget stackSceneWidgetPart003Local17;
+        LabeledCheckboxWidget stackSceneWidgetPart003Local18;
         long stackLongLocal19;
-        SceneWidgetPart003 stackSceneWidgetPart003Local20;
+        LabeledCheckboxWidget stackSceneWidgetPart003Local20;
         Object stackObjectLocal21;
-        SceneWidgetPart003 stackSceneWidgetPart003Local22;
-        SceneWidgetPart003 stackSceneWidgetPart003Local23;
+        LabeledCheckboxWidget stackSceneWidgetPart003Local22;
+        LabeledCheckboxWidget stackSceneWidgetPart003Local23;
         String stackStringLocal24;
         SceneWidget stackSceneWidgetLocal25 = null;
         boolean stackBooleanLocal26 = false;
@@ -404,11 +404,11 @@ final class SceneWidgetPart007 extends SceneWidget {
         RuntimeException caughtExceptionLocal42 = null;
         RuntimeException runtimeExceptionLocal43 = null;
         Object stackObjectLocal44;
-        SceneWidgetPart003 stackSceneWidgetPart003Local45;
-        SceneWidgetPart003 stackSceneWidgetPart003Local46;
+        LabeledCheckboxWidget stackSceneWidgetPart003Local45;
+        LabeledCheckboxWidget stackSceneWidgetPart003Local46;
         Object stackObjectLocal47;
-        SceneWidgetPart003 stackSceneWidgetPart003Local48;
-        SceneWidgetPart003 stackSceneWidgetPart003Local49;
+        LabeledCheckboxWidget stackSceneWidgetPart003Local48;
+        LabeledCheckboxWidget stackSceneWidgetPart003Local49;
         int integerLocal50;
         int integerLocal51;
         int integerLocal52;
@@ -456,7 +456,7 @@ final class SceneWidgetPart007 extends SceneWidget {
                 stackSceneWidgetPart003Local17 = null;
                 stackSceneWidgetPart003Local18 = null;
                 stackLongLocal19 = 0L;
-                stackSceneWidgetPart003Local20 = (SceneWidgetPart003) (sceneWidgetPart003Argument10);
+                stackSceneWidgetPart003Local20 = (LabeledCheckboxWidget) (sceneWidgetPart003Argument10);
                 if (MixedSupport021.integerState0123 < 7) {
                   stackObjectLocal44 = this;
                   stackSceneWidgetPart003Local45 = null;
@@ -474,7 +474,7 @@ final class SceneWidgetPart007 extends SceneWidget {
                 stackSceneWidgetPart003Local49 = null;
                 stackStringLocal24 = NodeHashTable.stringState0505;
               }
-              this.sceneWidgetPart003State0002 = new SceneWidgetPart003(stackLongLocal19, stackSceneWidgetPart003Local20, stackStringLocal24);
+              this.sceneWidgetPart003State0002 = new LabeledCheckboxWidget(stackLongLocal19, stackSceneWidgetPart003Local20, stackStringLocal24);
               this.sceneWidgetState0084.performAction1768(this.sceneWidgetPart003State0002, -16834);
             }
             sceneWidgetArrayLocal15 = new SceneWidget[3];
@@ -561,7 +561,7 @@ final class SceneWidgetPart007 extends SceneWidget {
               integerLocal7 = integerLocal8;
             }
             if (this.sceneWidgetPart003State0002 != null) {
-              integerLocal65 = this.sceneWidgetPart003State0002.computeInteger0610(4, -4168);
+              integerLocal65 = this.sceneWidgetPart003State0002.measureLabeledCheckboxWidth(4, -4168);
               if (integerLocal7 < integerLocal65) {
                 integerLocal7 = integerLocal65;
               }
@@ -576,8 +576,8 @@ final class SceneWidgetPart007 extends SceneWidget {
             this.sceneWidgetState0085.performAction1764(0, 0, integerLocal9, ComponentContainer.integerState0377, 0);
             integerLocal9 = integerLocal9 + (ComponentContainer.integerState0377 + 10);
             if (null != this.sceneWidgetPart003State0002) {
-              integerLocal66 = this.sceneWidgetPart003State0002.computeInteger0610(4, -4168);
-              this.sceneWidgetPart003State0002.performAction0609(integerLocal66, 8, integerLocal9, (integerLocal7 - integerLocal66) / 2 + 13, 4, ComponentContainer.integerState0377);
+              integerLocal66 = this.sceneWidgetPart003State0002.measureLabeledCheckboxWidth(4, -4168);
+              this.sceneWidgetPart003State0002.setLabeledCheckboxBounds(integerLocal66, 8, integerLocal9, (integerLocal7 - integerLocal66) / 2 + 13, 4, ComponentContainer.integerState0377);
               integerLocal9 = integerLocal9 + (10 + ComponentContainer.integerState0377);
             }
             sceneWidgetArrayLocal15[0].performAction1764(integerLocal56, 0, integerLocal9, integerLocal60, 13);

@@ -253,7 +253,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
               ObjectCacheEntry.packetBufferState0008.writeNullCircumfixedString(8, stringLocal31);
               ObjectCacheEntry.packetBufferState0008.writeNullCircumfixedString(8, stringLocal24);
               charSequenceLocal33 = (CharSequence) ((Object) stringArgument7);
-              ObjectCacheEntry.packetBufferState0008.writeNullCircumfixedString(8, MixedSupport009.computeString0102(charSequenceLocal33, 65));
+              ObjectCacheEntry.packetBufferState0008.writeNullCircumfixedString(8, StatefulWidgetPainter.computeString0102(charSequenceLocal33, 65));
               ObjectCacheEntry.packetBufferState0008.writeShort(-1, integerArgument5);
               ObjectCacheEntry.packetBufferState0008.writeByte(true, integerArgument2);
               ObjectCacheEntry.packetBufferState0008.writeByte(true, integerLocal25);
@@ -284,7 +284,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
                 LoginCredentials.setAppletStartupMarker(DraggableWidgetContainer.computeApplet1485(25144), 0);
                 EditableTextField.stringState0483 = SceneWidgetPart012.stringState0533;
                 NodeHashTable.performAction1498(89);
-                SceneWidgetPart006.booleanState0083 = false;
+                VerticalScrollbar.booleanState0083 = false;
                 stackIntegerLocal9 = integerLocal39;
                 return stackIntegerLocal9;
               }
@@ -310,7 +310,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
                   StandardContentDialog.stringArrayState0030[integerLocal1] = LabeledWidgetContainer.cipherPacketBufferState0001.readNullCircumfixedString(true);
                 }
                 NodeHashTable.performAction1498(60);
-                SceneWidgetPart006.booleanState0083 = false;
+                VerticalScrollbar.booleanState0083 = false;
                 stackIntegerLocal10 = integerLocal29 + 100;
                 return stackIntegerLocal10;
               }
@@ -327,24 +327,24 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
               EditableTextField.stringState0483 = LabeledWidgetContainer.cipherPacketBufferState0001.readNullTerminatedString((byte) -38);
             }
             NodeHashTable.performAction1498(105);
-            SceneWidgetPart006.booleanState0083 = false;
+            VerticalScrollbar.booleanState0083 = false;
             stackIntegerLocal11 = HashNode.integerState0070;
             return stackIntegerLocal11;
           }
           if (null == GameSession.bufferedSocketState0002) {
-            if (SceneWidgetPart006.booleanState0083) {
+            if (VerticalScrollbar.booleanState0083) {
               if (30000L < MixedSupport117.computeLong1528(-1)) {
                 EditableTextField.stringState0483 = SectorCacheStore.stringState0311;
               } else {
                 EditableTextField.stringState0483 = MatchingFieldValidator.stringState0470;
               }
-              SceneWidgetPart006.booleanState0083 = false;
+              VerticalScrollbar.booleanState0083 = false;
               stackIntegerLocal12 = 249;
               return stackIntegerLocal12;
             }
             integerLocal41 = MixedSupport052.integerState0270;
             MixedSupport052.integerState0270 = AlphaWidgetContainer.integerState0189;
-            SceneWidgetPart006.booleanState0083 = true;
+            VerticalScrollbar.booleanState0083 = true;
             AlphaWidgetContainer.integerState0189 = integerLocal41;
           }
           stackIntegerLocal13 = -1;

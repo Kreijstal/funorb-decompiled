@@ -18,7 +18,7 @@ final class ReturnedShapeUpdate extends HashNode {
     final static boolean computeBoolean1759(int[] integerArrayArgument1, long longArgument2, String stringArgument3, int integerArgument4, int integerArgument5) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
-        SceneWidgetPart005 sceneWidgetPart005Local3 = null;
+        QuickChatMenu sceneWidgetPart005Local3 = null;
         CharSequence charSequenceLocal4 = null;
         RuntimeException stackRuntimeExceptionLocal5 = null;
         StringBuilder stackStringBuilderLocal6 = null;
@@ -96,7 +96,7 @@ final class ReturnedShapeUpdate extends HashNode {
           if (!FullscreenCanvas.computeBoolean1380(2)) {
             return false;
           }
-          stackIntegerLocal4 = (!SceneWidgetPart008.computeBoolean1121(integerArgument3, 1, integerArgument4)) ? 0 : 1;
+          stackIntegerLocal4 = (!VerticalScrollPane.computeBoolean1121(integerArgument3, 1, integerArgument4)) ? 0 : 1;
           integerLocal2 = stackIntegerLocal4;
           if (MixedSupport146.integerState0931 == 80 ||
             MixedSupport146.integerState0931 == 84) {
@@ -129,7 +129,7 @@ final class ReturnedShapeUpdate extends HashNode {
           if (!FullscreenCanvas.computeBoolean1380(2)) {
             return false;
           }
-          stackIntegerLocal3 = (!SceneWidgetPart008.computeBoolean1121(integerArgument3, 1, integerArgument4)) ? 0 : 1;
+          stackIntegerLocal3 = (!VerticalScrollPane.computeBoolean1121(integerArgument3, 1, integerArgument4)) ? 0 : 1;
           integerLocal2 = stackIntegerLocal3;
           if (MixedSupport146.integerState0931 == 80) {
             LoginCredentials.booleanState0085 = false;
@@ -160,7 +160,7 @@ final class ReturnedShapeUpdate extends HashNode {
         stringState0597 = null;
     }
 
-    final static void performAction1757(int integerArgument1, SceneWidgetPart005 sceneWidgetPart005Argument2) {
+    final static void performAction1757(int integerArgument1, QuickChatMenu sceneWidgetPart005Argument2) {
         try {
           FrameTimer.sceneWidgetState0055.performAction1768(sceneWidgetPart005Argument2, -16834);
           int integerLocal1 = 14 / ((55 - integerArgument1) / 49);

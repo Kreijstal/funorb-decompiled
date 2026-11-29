@@ -80,7 +80,7 @@ final class MixedSupport042 {
         return UiComponent.computeRgbSpriteArray0211(1, -109, integerArgument1, integerArgument3, integerArgument2);
     }
 
-    final static void performAction0538(int integerArgument1, SceneWidgetPart012 sceneWidgetPart012Argument2, SceneWidgetPart008 sceneWidgetPart008Argument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
+    final static void performAction0538(int integerArgument1, SceneWidgetPart012 sceneWidgetPart012Argument2, VerticalScrollPane sceneWidgetPart008Argument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
         MixedSupport099 mixedSupport099Local1 = null;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -99,7 +99,7 @@ final class MixedSupport042 {
           integerLocal3 = integerArgument7;
           integerLocal4 = integerArgument5;
           integerLocal5 = integerArgument1;
-          mixedSupport099Local1.sceneWidgetPart002State0002.performAction0561(integerLocal3, integerLocal2, 101, integerLocal5, integerLocal4);
+          mixedSupport099Local1.sceneWidgetPart002State0002.layoutPopupAtAnchor(integerLocal3, integerLocal2, 101, integerLocal5, integerLocal4);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "fl.C(" + integerArgument1 + ',' + (sceneWidgetPart012Argument2 != null ? "{...}" : "null") + ',' + (sceneWidgetPart008Argument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ',' + integerArgument7 + ')');
         }

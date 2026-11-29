@@ -107,7 +107,7 @@ final class ModalDialogHost extends ComponentDecorator {
         int stackIntegerLocal15;
         boolean stackBooleanLocal16;
         MixedSupport113.performAction1473((byte) 123);
-        if (GameDomainSupport003.rgbSpriteState0020 == SceneWidgetPart011.rgbSpriteState0058) {
+        if (GameDomainSupport003.rgbSpriteState0020 == TabbedPane.rgbSpriteState0058) {
           NetworkSupport004.performAction0600(integerArgument2 - 26499);
         } else {
           if (MixedSupport016.sceneWidgetPart013State0001 != null) {
@@ -135,9 +135,9 @@ final class ModalDialogHost extends ComponentDecorator {
         if (integerArgument2 != -3051) {
           return;
         }
-        if (MixedSupport118.booleanState0181) {
+        if (WidgetStateStyle.booleanState0181) {
           ContextualClientException.performAction0763((byte) 126, ByteArrayPoolSupport.stringState0562);
-          MixedSupport118.booleanState0181 = false;
+          WidgetStateStyle.booleanState0181 = false;
         }
         if (MixedSupport050.booleanState0064) {
           SocketFactory.cipherPacketBufferState0002.writeCipheredByte(58, -4);

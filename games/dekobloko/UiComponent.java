@@ -469,7 +469,7 @@ class UiComponent extends HashNode {
         integerLocal1 = this.isFocused(true) ? 1 : 0;
         if (!booleanArgument2) {
           if (integerLocal1 != 0 &&
-            SceneWidgetPart005.integerState0328 != 0) {
+            QuickChatMenu.integerState0328 != 0) {
             this.blur((byte) -95);
           }
           if (integerArgument4 != 29166) {
@@ -480,8 +480,8 @@ class UiComponent extends HashNode {
           return booleanArgument2;
         }
         if (HuffmanCodec.integerState0353 == 0) {
-          if (SceneWidgetPart005.integerState0328 != 0) {
-            if (this.pointerPressed(TextLineMetrics.integerState0535, LoginPanel.integerState0276, this, SceneWidgetPart005.integerState0328, integerArgument1, integerArgument3, (byte) -55)) {
+          if (QuickChatMenu.integerState0328 != 0) {
+            if (this.pointerPressed(TextLineMetrics.integerState0535, LoginPanel.integerState0276, this, QuickChatMenu.integerState0328, integerArgument1, integerArgument3, (byte) -55)) {
               booleanArgument2 = false;
               if ((integerLocal2 != 0) &&
                 (integerLocal1 != 0)) {
@@ -519,7 +519,7 @@ class UiComponent extends HashNode {
           }
           if (integerLocal2 != 0 &&
             integerLocal1 != 0 &&
-            SceneWidgetPart005.integerState0328 != 0) {
+            QuickChatMenu.integerState0328 != 0) {
             this.blur((byte) -95);
           }
           if (integerArgument4 != 29166) {
@@ -530,8 +530,8 @@ class UiComponent extends HashNode {
           return booleanArgument2;
         }
         if (integerLocal1 == 0) {
-          if (SceneWidgetPart005.integerState0328 != 0 &&
-            this.pointerPressed(TextLineMetrics.integerState0535, LoginPanel.integerState0276, this, SceneWidgetPart005.integerState0328, integerArgument1, integerArgument3, (byte) -55)) {
+          if (QuickChatMenu.integerState0328 != 0 &&
+            this.pointerPressed(TextLineMetrics.integerState0535, LoginPanel.integerState0276, this, QuickChatMenu.integerState0328, integerArgument1, integerArgument3, (byte) -55)) {
             booleanArgument2 = false;
             if (integerLocal2 == 0) {
             }
@@ -562,7 +562,7 @@ class UiComponent extends HashNode {
           }
           if (integerLocal2 != 0 &&
             integerLocal1 != 0 &&
-            SceneWidgetPart005.integerState0328 != 0) {
+            QuickChatMenu.integerState0328 != 0) {
             this.blur((byte) -95);
           }
           if (integerArgument4 != 29166) {
@@ -573,8 +573,8 @@ class UiComponent extends HashNode {
           return booleanArgument2;
         }
         this.handleWheel(MixedSupport101.integerState0590, integerArgument1, HashNode.integerState0069, this, HuffmanCodec.integerState0353, integerArgument3, false);
-        if (SceneWidgetPart005.integerState0328 != 0) {
-          if (this.pointerPressed(TextLineMetrics.integerState0535, LoginPanel.integerState0276, this, SceneWidgetPart005.integerState0328, integerArgument1, integerArgument3, (byte) -55)) {
+        if (QuickChatMenu.integerState0328 != 0) {
+          if (this.pointerPressed(TextLineMetrics.integerState0535, LoginPanel.integerState0276, this, QuickChatMenu.integerState0328, integerArgument1, integerArgument3, (byte) -55)) {
             booleanArgument2 = false;
             if (integerLocal2 != 0) {
               this.blur((byte) -95);
@@ -609,7 +609,7 @@ class UiComponent extends HashNode {
         }
         if (integerLocal2 != 0 &&
           integerLocal1 != 0 &&
-          SceneWidgetPart005.integerState0328 != 0) {
+          QuickChatMenu.integerState0328 != 0) {
           this.blur((byte) -95);
         }
         if (integerArgument4 != 29166) {

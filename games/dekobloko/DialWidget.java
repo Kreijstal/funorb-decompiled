@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class UiComponentPart001 extends InteractiveComponent {
+final class DialWidget extends InteractiveComponent {
     int integerState0032;
     static byte[] byteArrayState0002;
     static String stringState0022;
@@ -74,7 +74,7 @@ final class UiComponentPart001 extends InteractiveComponent {
           stringState0025 = null;
           return;
         }
-        UiComponentPart001.performAction0058((byte) -48);
+        DialWidget.performAction0058((byte) -48);
         stringState0024 = null;
         byteArrayState0002 = null;
         stringState0023 = null;
@@ -130,22 +130,22 @@ final class UiComponentPart001 extends InteractiveComponent {
         }
         SoftwareRaster.setClip(0, 0, 640, 160 - integerLocal9);
         integerLocal10 = 128 * integerLocal9 / 320 + 128;
-        UiComponentPart009.performAction0375((byte) 93, integerLocal8 != 0, rgbSpriteLocal6, -integerLocal9, 256);
+        CheckboxWidget.performAction0375((byte) 93, integerLocal8 != 0, rgbSpriteLocal6, -integerLocal9, 256);
         SoftwareRaster.setClip(0, 160 - integerLocal9, 213, 320 - integerLocal9);
-        UiComponentPart009.performAction0375((byte) 123, integerLocal8 != 0, rgbSpriteLocal6, -integerLocal9, 256);
+        CheckboxWidget.performAction0375((byte) 123, integerLocal8 != 0, rgbSpriteLocal6, -integerLocal9, 256);
         SoftwareRaster.setClip(427, 160 - integerLocal9, 640, 320 - integerLocal9);
-        UiComponentPart009.performAction0375((byte) 121, integerLocal8 != 0, rgbSpriteLocal6, -integerLocal9, 256);
+        CheckboxWidget.performAction0375((byte) 121, integerLocal8 != 0, rgbSpriteLocal6, -integerLocal9, 256);
         SoftwareRaster.setClip(0, -integerLocal9 + 320, 213, 320 + integerLocal9);
-        UiComponentPart009.performAction0375((byte) 92, integerLocal7 != 0, rgbSpriteLocal5, 0, integerLocal10);
+        CheckboxWidget.performAction0375((byte) 92, integerLocal7 != 0, rgbSpriteLocal5, 0, integerLocal10);
         SoftwareRaster.setClip(213, 160 - integerLocal9, 427, integerLocal9 + 160);
-        UiComponentPart009.performAction0375((byte) 91, integerLocal7 != 0, rgbSpriteLocal5, 0, integerLocal10);
+        CheckboxWidget.performAction0375((byte) 91, integerLocal7 != 0, rgbSpriteLocal5, 0, integerLocal10);
         SoftwareRaster.setClip(427, 320 - integerLocal9, 640, 320 + integerLocal9);
-        UiComponentPart009.performAction0375((byte) 91, integerLocal7 != 0, rgbSpriteLocal5, 0, integerLocal10);
+        CheckboxWidget.performAction0375((byte) 91, integerLocal7 != 0, rgbSpriteLocal5, 0, integerLocal10);
         if (byteArgument1 == 84) {
           SoftwareRaster.setClip(213, 160 + integerLocal9, 427, 320 + integerLocal9);
-          UiComponentPart009.performAction0375((byte) 43, integerLocal8 != 0, rgbSpriteLocal6, integerLocal9, 256);
+          CheckboxWidget.performAction0375((byte) 43, integerLocal8 != 0, rgbSpriteLocal6, integerLocal9, 256);
           SoftwareRaster.setClip(0, integerLocal9 + 320, 640, 480);
-          UiComponentPart009.performAction0375((byte) 121, integerLocal8 != 0, rgbSpriteLocal6, integerLocal9, 256);
+          CheckboxWidget.performAction0375((byte) 121, integerLocal8 != 0, rgbSpriteLocal6, integerLocal9, 256);
           SoftwareRaster.resetClip();
           if (!IconLabelWidget.booleanState0151) {
             return;
@@ -161,9 +161,9 @@ final class UiComponentPart001 extends InteractiveComponent {
         }
         stringState0025 = (String) null;
         SoftwareRaster.setClip(213, 160 + integerLocal9, 427, 320 + integerLocal9);
-        UiComponentPart009.performAction0375((byte) 43, integerLocal8 != 0, rgbSpriteLocal6, integerLocal9, 256);
+        CheckboxWidget.performAction0375((byte) 43, integerLocal8 != 0, rgbSpriteLocal6, integerLocal9, 256);
         SoftwareRaster.setClip(0, integerLocal9 + 320, 640, 480);
-        UiComponentPart009.performAction0375((byte) 121, integerLocal8 != 0, rgbSpriteLocal6, integerLocal9, 256);
+        CheckboxWidget.performAction0375((byte) 121, integerLocal8 != 0, rgbSpriteLocal6, integerLocal9, 256);
         SoftwareRaster.resetClip();
         if (!IconLabelWidget.booleanState0151) {
           return;
@@ -186,12 +186,12 @@ final class UiComponentPart001 extends InteractiveComponent {
         BirthDateValidator.performAction1352(PasswordValidator.stringState0527, -128, (String) null);
         if (integerArgument1 >= -6) {
           RawSound rawSoundLocal2 = (RawSound) null;
-          UiComponentPart001.performAction0057(-10, 44, (RawSound) null, 29, -93);
+          DialWidget.performAction0057(-10, 44, (RawSound) null, 29, -93);
           return;
         }
     }
 
-    private UiComponentPart001() throws Throwable {
+    private DialWidget() throws Throwable {
         throw new Error();
     }
 

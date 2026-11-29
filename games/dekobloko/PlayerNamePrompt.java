@@ -25,7 +25,7 @@ final class PlayerNamePrompt extends SceneWidget {
         if (!booleanArgument2) {
           this.sceneWidgetState0046.stringState0598 = this.stringBuilderState0002.toString();
           if (booleanArgument2 &&
-            SceneWidgetPart005.integerState0328 != 0 &&
+            QuickChatMenu.integerState0328 != 0 &&
             this.integerState0891 == 0) {
             this.integerState0268 = 1;
           }
@@ -39,7 +39,7 @@ final class PlayerNamePrompt extends SceneWidget {
           if (!DualNodeDeque.computeBoolean0027(-126)) {
             this.sceneWidgetState0046.stringState0598 = this.stringBuilderState0002.toString();
             if (booleanArgument2 &&
-              SceneWidgetPart005.integerState0328 != 0 &&
+              QuickChatMenu.integerState0328 != 0 &&
               this.integerState0891 == 0) {
               this.integerState0268 = 1;
               if (byteArgument1 != -63) {

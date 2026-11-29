@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class SceneWidgetPart002 extends SceneWidget {
+final class PopupActionMenu extends SceneWidget {
     static int[] integerArrayState0049;
     static String stringState0193;
     private RgbSprite[] rgbSpriteArrayState0014;
@@ -21,7 +21,7 @@ final class SceneWidgetPart002 extends SceneWidget {
     private int integerState0248;
     static int integerState0249;
 
-    final boolean computeBoolean0564(int integerArgument1) {
+    final boolean pollPopupDismissal(int integerArgument1) {
         if (this.integerState0246 != -2) {
           return false;
         }
@@ -33,7 +33,7 @@ final class SceneWidgetPart002 extends SceneWidget {
         return true;
     }
 
-    final int computeInteger0562(int integerArgument1, boolean booleanArgument2) {
+    final int pollPopupAction(int integerArgument1, boolean booleanArgument2) {
         int integerLocal1 = 0;
         int integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         int integerLocal3;
@@ -46,14 +46,14 @@ final class SceneWidgetPart002 extends SceneWidget {
             return this.integerArrayState0050[integerLocal1];
           }
         }
-        if (0 != SceneWidgetPart005.integerState0328) {
+        if (0 != QuickChatMenu.integerState0328) {
           return -1;
         }
         integerLocal3 = -1 / ((integerArgument1 - 52) / 63);
         return this.integerState0246;
     }
 
-    final void performAction0561(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
+    final void layoutPopupAtAnchor(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
         int integerLocal1 = 0;
         int integerLocal2;
         int integerLocal3;
@@ -65,7 +65,7 @@ final class SceneWidgetPart002 extends SceneWidget {
         int integerLocal9;
         integerLocal6 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (0 == this.integerState0243) {
-          this.sceneWidgetPart009ArrayState0001[this.integerState0243] = new IconLabelWidget(0L, (SceneWidget) null, (SceneWidget) null, this.sceneWidgetState0037, (RgbSprite) null, MixedSupport094.stringState0394);
+          this.sceneWidgetPart009ArrayState0001[this.integerState0243] = new IconLabelWidget(0L, (SceneWidget) null, (SceneWidget) null, this.sceneWidgetState0037, (RgbSprite) null, LinkWidgetPainter.stringState0394);
           this.sceneWidgetPart009ArrayState0001[this.integerState0243].integerState0885 = 1;
           this.performAction1768(this.sceneWidgetPart009ArrayState0001[this.integerState0243], -16834);
           this.integerArrayState0050[this.integerState0243] = -1;
@@ -85,7 +85,7 @@ final class SceneWidgetPart002 extends SceneWidget {
         this.performAction1764(integerLocal2, 0, integerLocal5, integerLocal8, integerLocal9);
         if (integerArgument3 < 38) {
           stringLocal7 = (String) null;
-          this.performAction0560((String) null, -17, -15);
+          this.addTextAction((String) null, -17, -15);
         }
         for (integerLocal1 = 0; integerLocal1 < this.integerState0243; integerLocal1++) {
           this.sceneWidgetPart009ArrayState0001[integerLocal1].setBoundsAndLayoutChildren(this.integerState0247, this.integerState0245, this.integerState0244, this.integerState0242 + this.integerState0247 * integerLocal1, -(this.integerState0244 * 2) + integerLocal2, this.integerState0248, 500);
@@ -142,20 +142,20 @@ final class SceneWidgetPart002 extends SceneWidget {
           return;
         }
         FrameTimer.sceneWidgetState0055.performAction1772(false, booleanArgument2);
-        int integerLocal1 = SceneWidgetPart007.sceneWidgetPart005State0002.computeBoolean0718(-1) ? 1 : 0;
-        if (SceneWidgetPart005.integerState0328 != 0 &&
+        int integerLocal1 = SceneWidgetPart007.sceneWidgetPart005State0002.hasQuickChatItemPress(-1) ? 1 : 0;
+        if (QuickChatMenu.integerState0328 != 0 &&
           integerLocal1 == 0) {
           booleanArgument2 = false;
           ProgressDialog.performAction1393(13);
         }
         if (booleanArgument2) {
-          SceneWidgetPart007.sceneWidgetPart005State0002.performAction0710(integerArgument4, integerArgument1, -115);
+          SceneWidgetPart007.sceneWidgetPart005State0002.updateQuickChatClicks(integerArgument4, integerArgument1, -115);
         }
         if (integerLocal1 != 0) {
           FrameTimer.sceneWidgetState0055.performAction1772(false, booleanArgument2);
         }
         int integerLocal2 = -27 % ((byteArgument3 + 66) / 56);
-        int integerLocal3 = SceneWidgetPart007.sceneWidgetPart005State0002.computeInteger0719(-108) + SceneWidgetPart007.sceneWidgetPart005State0002.integerState0892;
+        int integerLocal3 = SceneWidgetPart007.sceneWidgetPart005State0002.getOpenMenuChainWidth(-108) + SceneWidgetPart007.sceneWidgetPart005State0002.integerState0892;
         if (integerLocal3 > 640) {
           MixedSupport073.integerState0416 = MixedSupport073.integerState0416 + 5;
         } else {
@@ -166,7 +166,7 @@ final class SceneWidgetPart002 extends SceneWidget {
         }
     }
 
-    final void performAction0556(int integerArgument1, int integerArgument2, RgbSprite rgbSpriteArgument3, String stringArgument4) {
+    final void addIconAction(int integerArgument1, int integerArgument2, RgbSprite rgbSpriteArgument3, String stringArgument4) {
         this.sceneWidgetPart009ArrayState0001[this.integerState0243] = new IconLabelWidget(0L, (SceneWidget) null, (SceneWidget) null, this.sceneWidgetState0036, rgbSpriteArgument3, stringArgument4);
         this.sceneWidgetPart009ArrayState0001[this.integerState0243].rgbSpriteArrayState0035 = this.rgbSpriteArrayState0014;
         this.sceneWidgetPart009ArrayState0001[this.integerState0243].booleanState0214 = true;
@@ -183,11 +183,11 @@ final class SceneWidgetPart002 extends SceneWidget {
         }
     }
 
-    SceneWidgetPart002(SceneWidgetPart002 sceneWidgetPart002Argument1) {
+    PopupActionMenu(PopupActionMenu sceneWidgetPart002Argument1) {
         this(sceneWidgetPart002Argument1, sceneWidgetPart002Argument1.rgbSpriteArrayState0014, sceneWidgetPart002Argument1.sceneWidgetState0037, sceneWidgetPart002Argument1.sceneWidgetState0036, sceneWidgetPart002Argument1.integerState0244, sceneWidgetPart002Argument1.integerState0245, sceneWidgetPart002Argument1.integerState0248, sceneWidgetPart002Argument1.integerState0242, sceneWidgetPart002Argument1.integerState0247);
     }
 
-    SceneWidgetPart002(SceneWidget sceneWidgetArgument1, RgbSprite[] rgbSpriteArrayArgument2, SceneWidget sceneWidgetArgument3, SceneWidget sceneWidgetArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8, int integerArgument9) {
+    PopupActionMenu(SceneWidget sceneWidgetArgument1, RgbSprite[] rgbSpriteArrayArgument2, SceneWidget sceneWidgetArgument3, SceneWidget sceneWidgetArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8, int integerArgument9) {
         super(0L, sceneWidgetArgument1);
         this.sceneWidgetPart009ArrayState0001 = new IconLabelWidget[256];
         this.integerArrayState0050 = new int[256];
@@ -206,7 +206,7 @@ final class SceneWidgetPart002 extends SceneWidget {
         }
     }
 
-    final void performAction0560(String stringArgument1, int integerArgument2, int integerArgument3) {
+    final void addTextAction(String stringArgument1, int integerArgument2, int integerArgument3) {
         try {
           this.sceneWidgetPart009ArrayState0001[this.integerState0243] = new IconLabelWidget(0L, (SceneWidget) null, (SceneWidget) null, this.sceneWidgetState0036, (RgbSprite) null, stringArgument1);
           this.sceneWidgetPart009ArrayState0001[this.integerState0243].rgbSpriteArrayState0035 = this.rgbSpriteArrayState0014;

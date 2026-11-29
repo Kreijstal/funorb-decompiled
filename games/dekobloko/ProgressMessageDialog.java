@@ -26,7 +26,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           return;
         }
         if (this.booleanState0062) {
-          UiComponentPart001.performAction0060(-73);
+          DialWidget.performAction0060(-73);
           return;
         }
     }
@@ -129,7 +129,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             }
           } else {
             uiComponentPart008Local10.addActionButton(StartupArchiveLoadStep.stringState0406, 11, 14);
-            uiComponentPart008Local10.addActionButton(SceneWidgetPart005.stringState0255, 17, byteArgument1 ^ 62);
+            uiComponentPart008Local10.addActionButton(QuickChatMenu.stringState0255, 17, byteArgument1 ^ 62);
           }
           if (3 != integerArgument3) {
             if (integerArgument3 != 4) {
@@ -141,7 +141,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
                 uiComponentPart008Local10.addActionButton(BirthDateInput.stringState0580, 9, 14);
               }
             } else {
-              uiComponentPart008Local10.addActionButton(UiComponentPart001.stringState0025, 8, 14);
+              uiComponentPart008Local10.addActionButton(DialWidget.stringState0025, 8, 14);
             }
           } else {
             uiComponentPart008Local10.addActionButton(UiComponent.stringState0079, 7, 14);

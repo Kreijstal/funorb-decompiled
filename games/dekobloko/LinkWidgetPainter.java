@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport094 implements WidgetRenderer {
+final class LinkWidgetPainter implements WidgetRenderer {
     private int integerState0570;
     private BitmapFont bitmapFontState0017;
     static String stringState0394;
@@ -32,7 +32,7 @@ final class MixedSupport094 implements WidgetRenderer {
             stackRenderingSupport011Local4 = (CoverageBitmapFont) null;
             return stackRenderingSupport011Local4;
           }
-          renderingSupport011Local1 = new CoverageBitmapFont(byteArrayArgument1, InputAdapter003.integerArrayState0206, MixedSupport039.integerArrayState0047, MixedSupport123.integerArrayState0208, MixedSupport052.integerArrayState0054, GrowableIntArray.integerArrayState0152, SceneWidgetPart011.byteArrayArrayState0008);
+          renderingSupport011Local1 = new CoverageBitmapFont(byteArrayArgument1, InputAdapter003.integerArrayState0206, MixedSupport039.integerArrayState0047, MixedSupport123.integerArrayState0208, MixedSupport052.integerArrayState0054, GrowableIntArray.integerArrayState0152, TabbedPane.byteArrayArrayState0008);
           MixedSupport089.performAction1138(126);
           stackRenderingSupport011Local5 = renderingSupport011Local1;
           return stackRenderingSupport011Local5;
@@ -139,7 +139,7 @@ final class MixedSupport094 implements WidgetRenderer {
                   integerLocal25 = mixedSupport138Argument7.shortArrayState0011[integerLocal23];
                   integerLocal26 = mixedSupport138Argument7.shortArrayState0007[integerLocal23];
                   DropTargetWidgetContainer.integerArrayState0100[integerLocal23] = integerLocal26 * integerLocal20 + (integerLocal17 * integerLocal25 + integerLocal24 * integerLocal14) >> 16;
-                  MixedSupport009.integerArrayState0016[integerLocal23] = integerLocal21 * integerLocal26 + integerLocal15 * integerLocal24 + integerLocal25 * integerLocal18 >> 16;
+                  StatefulWidgetPainter.integerArrayState0016[integerLocal23] = integerLocal21 * integerLocal26 + integerLocal15 * integerLocal24 + integerLocal25 * integerLocal18 >> 16;
                   ArchiveRequest.integerArrayState0205[integerLocal23] = integerLocal25 * integerLocal19 + integerLocal16 * integerLocal24 + integerLocal26 * integerLocal22 >> 16;
                   integerLocal23++;
                   break scanLoop1;
@@ -194,7 +194,7 @@ final class MixedSupport094 implements WidgetRenderer {
                 integerLocal30 = mixedSupport138Argument7.integerArrayState0247[integerLocal28];
                 integerLocal31 = mixedSupport138Argument7.integerArrayState0243[integerLocal28];
                 GameMenuPanel.integerArrayState0122[integerLocal28] = integerLocal14 + (integerLocal23 * integerLocal31 + (integerLocal17 * integerLocal29 + integerLocal30 * integerLocal20) >> 16);
-                UiComponentPart002.integerArrayState0013[integerLocal28] = integerLocal15 + (integerLocal24 * integerLocal31 + integerLocal18 * integerLocal29 + integerLocal30 * integerLocal21 >> 16);
+                MarkerSliderWidget.integerArrayState0013[integerLocal28] = integerLocal15 + (integerLocal24 * integerLocal31 + integerLocal18 * integerLocal29 + integerLocal30 * integerLocal21 >> 16);
                 MixedSupport021.integerArrayState0029[integerLocal28] = integerLocal16 + (integerLocal31 * integerLocal25 + integerLocal22 * integerLocal30 + integerLocal19 * integerLocal29 >> 16);
                 integerLocal28++;
                 if (integerLocal35 != 0) {
@@ -226,7 +226,7 @@ final class MixedSupport094 implements WidgetRenderer {
                 integerLocal25 = mixedSupport138Argument7.shortArrayState0011[integerLocal23];
                 integerLocal26 = mixedSupport138Argument7.shortArrayState0007[integerLocal23];
                 DropTargetWidgetContainer.integerArrayState0100[integerLocal23] = integerLocal26 * integerLocal20 + (integerLocal17 * integerLocal25 + integerLocal24 * integerLocal14) >> 16;
-                MixedSupport009.integerArrayState0016[integerLocal23] = integerLocal21 * integerLocal26 + integerLocal15 * integerLocal24 + integerLocal25 * integerLocal18 >> 16;
+                StatefulWidgetPainter.integerArrayState0016[integerLocal23] = integerLocal21 * integerLocal26 + integerLocal15 * integerLocal24 + integerLocal25 * integerLocal18 >> 16;
                 ArchiveRequest.integerArrayState0205[integerLocal23] = integerLocal25 * integerLocal19 + integerLocal16 * integerLocal24 + integerLocal26 * integerLocal22 >> 16;
                 integerLocal23++;
               } while (integerLocal35 == 0);
@@ -332,7 +332,7 @@ final class MixedSupport094 implements WidgetRenderer {
     final static void performAction1203(byte byteArgument1) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
-        int integerLocal3 = UiComponentPart009.integerState0149 * UiComponentPart009.integerState0149;
+        int integerLocal3 = CheckboxWidget.integerState0149 * CheckboxWidget.integerState0149;
         if (byteArgument1 != -100) {
           return;
         }
@@ -346,7 +346,7 @@ final class MixedSupport094 implements WidgetRenderer {
         }
     }
 
-    public MixedSupport094() {
+    public LinkWidgetPainter() {
         try {
           this.bitmapFontState0017 = GameDomainSupport003.bitmapFontState0015;
           this.integerState0571 = 1;
@@ -356,7 +356,7 @@ final class MixedSupport094 implements WidgetRenderer {
         }
     }
 
-    MixedSupport094(BitmapFont bitmapFontArgument1, int integerArgument2, int integerArgument3) {
+    LinkWidgetPainter(BitmapFont bitmapFontArgument1, int integerArgument2, int integerArgument3) {
         RuntimeException runtimeException = null;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;
@@ -390,12 +390,12 @@ final class MixedSupport094 implements WidgetRenderer {
         String stackStringLocal6 = null;
         RuntimeException caughtExceptionLocal7 = null;
         try {
-          if (!SceneWidgetPart002.computeBoolean0558(integerArgument3, resourceArchiveArgument4, integerArgument1, 38)) {
+          if (!PopupActionMenu.computeBoolean0558(integerArgument3, resourceArchiveArgument4, integerArgument1, 38)) {
             stackObjectLocal2 = null;
             return (IndexedSprite[]) (stackObjectLocal2);
           }
           if (byteArgument2 != 37) {
-            MixedSupport094.performAction1203((byte) 98);
+            LinkWidgetPainter.performAction1203((byte) 98);
           }
           stackIndexedSpriteArrayLocal3 = MixedSupport018.computeIndexedSpriteArray0254(-112);
           return stackIndexedSpriteArrayLocal3;

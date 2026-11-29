@@ -280,7 +280,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         boolean naturalLoopExitLocal16 = false;
         while (!(naturalLoopExitLocal16 = (!(integerLocal5 < GameMenuOption.integerState0177)))) {
           integerLocal6 = MixedSupport052.integerArrayState0054[integerLocal5] * MixedSupport123.integerArrayState0208[integerLocal5];
-          byteArrayLocal14 = SceneWidgetPart011.byteArrayArrayState0008[integerLocal5];
+          byteArrayLocal14 = TabbedPane.byteArrayArrayState0008[integerLocal5];
           stackOut_2_0 = MixedSupport022.booleanArrayState0004[integerLocal5];
           stackIntegerLocal2 = stackOut_2_0 ? 1 : 0;
           stackBooleanLocal1 = stackOut_2_0;

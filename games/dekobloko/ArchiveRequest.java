@@ -60,7 +60,7 @@ abstract class ArchiveRequest extends DualNode {
             MixedSupport020.performAction0298((String) null, 0, MixedSupport061.integerState0332, (String) (objectLocal5), -24503);
           } else {
             stringLocal6 = MixedSupport089.stringState0372;
-            stringLocal6 = UiComponentPart002.computeString0079(107, stringLocal6);
+            stringLocal6 = MarkerSliderWidget.computeString0079(107, stringLocal6);
             stringLocal8 = "";
             stringLocal9 = "|";
             integerLocal10 = TextHotspotBounds.integerState0585;

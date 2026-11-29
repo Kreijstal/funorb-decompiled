@@ -6,7 +6,7 @@ final class GameplayControls {
     static int integerState0859;
     static String stringState0595;
     static byte[][] byteArrayArrayState0011;
-    static SceneWidgetPart005 sceneWidgetPart005State0003;
+    static QuickChatMenu sceneWidgetPart005State0003;
     static String[] stringArrayState0056;
 
     final static void performAction1753(boolean booleanArgument1, int integerArgument2) {
@@ -259,7 +259,7 @@ final class GameplayControls {
         int integerLocal35;
         integerLocal22 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          SceneWidgetPart002.integerArrayState0049 = new int[]{0, integerArgument1, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
+          PopupActionMenu.integerArrayState0049 = new int[]{0, integerArgument1, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
           integerLocal4 = ContextualClientException.mixedSupport138ArrayState0001.length;
           integerArrayLocal24 = new int[integerLocal4];
           integerArrayLocal23 = integerArrayLocal24;
@@ -271,17 +271,17 @@ final class GameplayControls {
             integerLocal9 = mixedSupport138Local7.integerState0849 + mixedSupport138Local7.integerState0851 >> 1;
             integerLocal10 = mixedSupport138Local7.integerState0852 + mixedSupport138Local7.integerState0850 >> 1;
             integerLocal11 = mixedSupport138Local7.integerState0854 + mixedSupport138Local7.integerState0853 >> 1;
-            integerLocal12 = SceneWidgetPart002.integerArrayState0049[9] >> 2;
-            integerLocal13 = SceneWidgetPart002.integerArrayState0049[10] >> 2;
-            integerLocal14 = SceneWidgetPart002.integerArrayState0049[11] >> 2;
+            integerLocal12 = PopupActionMenu.integerArrayState0049[9] >> 2;
+            integerLocal13 = PopupActionMenu.integerArrayState0049[10] >> 2;
+            integerLocal14 = PopupActionMenu.integerArrayState0049[11] >> 2;
             integerLocal16 = integerLocal13 * MixedSupport088.integerArrayState0171[4] + (MixedSupport088.integerArrayState0171[3] * integerLocal12 + integerLocal14 * MixedSupport088.integerArrayState0171[5]) >> 14;
             integerLocal17 = integerLocal12 * MixedSupport088.integerArrayState0171[6] + integerLocal13 * MixedSupport088.integerArrayState0171[7] + MixedSupport088.integerArrayState0171[8] * integerLocal14 >> 14;
             integerLocal18 = integerLocal14 * MixedSupport088.integerArrayState0171[11] + integerLocal13 * MixedSupport088.integerArrayState0171[10] + integerLocal12 * MixedSupport088.integerArrayState0171[9] >> 14;
             integerArrayLocal5[integerLocal6] = integerLocal10 * integerLocal17 + integerLocal9 * integerLocal16 + integerLocal11 * integerLocal18 >> 16;
           }
-          integerLocal27 = SceneWidgetPart002.integerArrayState0049[9] >> 8;
-          integerLocal8 = SceneWidgetPart002.integerArrayState0049[10] >> 8;
-          integerLocal28 = SceneWidgetPart002.integerArrayState0049[11] >> 8;
+          integerLocal27 = PopupActionMenu.integerArrayState0049[9] >> 8;
+          integerLocal8 = PopupActionMenu.integerArrayState0049[10] >> 8;
+          integerLocal28 = PopupActionMenu.integerArrayState0049[11] >> 8;
           integerLocal29 = MixedSupport046.integerState0250 << 4;
           integerLocal30 = 0;
           integerLocal31 = MenuSelectionInput.lookupFixedPointSine(integerLocal29, -58) >> 8;
@@ -316,7 +316,7 @@ final class GameplayControls {
             for (integerLocal3 = 0; 3 > integerLocal3; integerLocal3++) {
               MixedSupport088.integerArrayState0171[integerLocal3] = MixedSupport088.integerArrayState0171[integerLocal3] + NameSuggestionsPanel.integerArrayArrayState0006[integerLocal1][integerLocal3];
             }
-            MixedSupport094.performAction1200(true, SceneWidgetPart002.integerArrayState0049, false, MixedSupport088.integerArrayState0171, true, false, mixedSupport138Local21);
+            LinkWidgetPainter.performAction1200(true, PopupActionMenu.integerArrayState0049, false, MixedSupport088.integerArrayState0171, true, false, mixedSupport138Local21);
             MixedSupport129.performAction1653(mixedSupport138Local21, integerLocal31, integerLocal34, integerLocal30, false, integerLocal19, integerLocal32, integerLocal35);
           }
           return;

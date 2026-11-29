@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class UiComponentPart009 extends InteractiveComponent {
+final class CheckboxWidget extends InteractiveComponent {
     static int integerState0149;
     static int integerState0150;
     static String[] stringArrayState0008;
     static String stringState0126;
 
-    UiComponentPart009(String stringArgument1, WidgetEventListener callbackContract006Argument2, boolean booleanArgument3) {
+    CheckboxWidget(String stringArgument1, WidgetEventListener callbackContract006Argument2, boolean booleanArgument3) {
         this(stringArgument1, callbackContract006Argument2);
         try {
           this.booleanState0034 = booleanArgument3 ? true : false;
@@ -16,7 +16,7 @@ final class UiComponentPart009 extends InteractiveComponent {
         }
     }
 
-    private UiComponentPart009(String stringArgument1, WidgetEventListener callbackContract006Argument2) {
+    private CheckboxWidget(String stringArgument1, WidgetEventListener callbackContract006Argument2) {
         this(stringArgument1, DelayedInboundPacket.networkSupport002State0001.callbackContract004State0001, callbackContract006Argument2);
         try {
           this.callbackContract004State0006 = DelayedInboundPacket.networkSupport002State0001.callbackContract004State0004;
@@ -34,7 +34,7 @@ final class UiComponentPart009 extends InteractiveComponent {
         RuntimeException caughtExceptionLocal6 = null;
         integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          if (rgbSpriteArgument3 != SceneWidgetPart011.rgbSpriteState0058) {
+          if (rgbSpriteArgument3 != TabbedPane.rgbSpriteState0058) {
             if (rgbSpriteArgument3 != null) {
               rgbSpriteArgument3.drawWithIntensity(0, integerArgument4, integerArgument5);
             } else {
@@ -90,7 +90,7 @@ final class UiComponentPart009 extends InteractiveComponent {
             return;
           }
           rgbSpriteLocal3 = (RgbSprite) null;
-          UiComponentPart009.performAction0375((byte) 62, true, (RgbSprite) null, -96, 15);
+          CheckboxWidget.performAction0375((byte) 62, true, (RgbSprite) null, -96, 15);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal6) {
           caughtExceptionLocal5 = caughtParameterLocal6;
@@ -99,7 +99,7 @@ final class UiComponentPart009 extends InteractiveComponent {
         }
     }
 
-    private UiComponentPart009(String stringArgument1, WidgetRenderer callbackContract004Argument2, WidgetEventListener callbackContract006Argument3) {
+    private CheckboxWidget(String stringArgument1, WidgetRenderer callbackContract004Argument2, WidgetEventListener callbackContract006Argument3) {
         super(stringArgument1, callbackContract004Argument2, callbackContract006Argument3);
         try {
           this.callbackContract004State0006 = DelayedInboundPacket.networkSupport002State0001.callbackContract004State0004;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class SceneWidgetPart011 extends SceneWidget {
+final class TabbedPane extends SceneWidget {
     static byte[][] byteArrayArrayState0008;
     private SceneWidget sceneWidgetState0113;
     static SceneWidget sceneWidgetState0114;
@@ -12,7 +12,7 @@ final class SceneWidgetPart011 extends SceneWidget {
     private SceneWidget[] sceneWidgetArrayState0006;
     static SceneWidget sceneWidgetState0115;
 
-    final void performAction1574(boolean booleanArgument1) {
+    final void updateTabSelection(boolean booleanArgument1) {
         int integerLocal1 = 0;
         SceneWidget cachedSceneWidgetLocal2 = null;
         SceneWidget cachedSceneWidgetLocal3 = null;
@@ -31,7 +31,7 @@ final class SceneWidgetPart011 extends SceneWidget {
           }
         }
         if (booleanArgument1) {
-          this.performAction1573(-26, true, -12);
+          this.layoutTabButtonsAndPanes(-26, true, -12);
         }
     }
 
@@ -46,7 +46,7 @@ final class SceneWidgetPart011 extends SceneWidget {
         sceneWidgetState0114 = null;
     }
 
-    SceneWidgetPart011(long longArgument1, SceneWidget sceneWidgetArgument2, String[] stringArrayArgument3, SceneWidget sceneWidgetArgument4, SceneWidget[] sceneWidgetArrayArgument5, int integerArgument6) {
+    TabbedPane(long longArgument1, SceneWidget sceneWidgetArgument2, String[] stringArrayArgument3, SceneWidget sceneWidgetArgument4, SceneWidget[] sceneWidgetArrayArgument5, int integerArgument6) {
         super(longArgument1, (SceneWidget) null);
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
@@ -115,7 +115,7 @@ final class SceneWidgetPart011 extends SceneWidget {
         }
     }
 
-    private final void performAction1573(int integerArgument1, boolean booleanArgument2, int integerArgument3) {
+    private final void layoutTabButtonsAndPanes(int integerArgument1, boolean booleanArgument2, int integerArgument3) {
         SceneWidget cachedSceneWidgetLocal1 = null;
         int integerLocal2;
         int integerLocal3;
@@ -125,7 +125,7 @@ final class SceneWidgetPart011 extends SceneWidget {
         int integerLocal7;
         integerLocal5 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (!booleanArgument2) {
-          this.performAction1571(-2, -35, 12, -28, 52, 1, -110);
+          this.setTabbedPaneBounds(-2, -35, 12, -28, 52, 1, -110);
         }
         for (integerLocal2 = 0; integerLocal2 < this.sceneWidgetArrayState0005.length; integerLocal2++) {
           integerLocal3 = integerLocal2 * this.integerState0896 / this.sceneWidgetArrayState0005.length;
@@ -155,15 +155,15 @@ final class SceneWidgetPart011 extends SceneWidget {
         return MixedSupport025.computeSceneWidget0379((byte) 108);
     }
 
-    final void performAction1571(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
+    final void setTabbedPaneBounds(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
         if (integerArgument7 >= -44) {
-          this.performAction1573(4, true, -41);
+          this.layoutTabButtonsAndPanes(4, true, -41);
         }
         this.integerState0915 = integerArgument1;
         this.integerState0896 = integerArgument3;
         this.integerState0890 = integerArgument6;
         this.integerState0903 = integerArgument2;
-        this.performAction1573(integerArgument4, true, integerArgument5);
+        this.layoutTabButtonsAndPanes(integerArgument4, true, integerArgument5);
     }
 
     final static int computeInteger1572(int integerArgument1, MixedSupport056 mixedSupport056Argument2) {
@@ -202,7 +202,7 @@ final class SceneWidgetPart011 extends SceneWidget {
             }
           }
           if (integerArgument1 != 4636) {
-            SceneWidgetPart011.computeSceneWidget1575((byte) 85);
+            TabbedPane.computeSceneWidget1575((byte) 85);
           }
           stackIntegerLocal3 = integerLocal9;
           return stackIntegerLocal3;

@@ -5,7 +5,7 @@ final class MixedSupport006 {
     static RawSound rawSoundState0001;
     static String stringState0027;
     static String stringState0028;
-    SceneWidgetPart011 sceneWidgetPart011State0001;
+    TabbedPane sceneWidgetPart011State0001;
     static String stringState0029;
     static String stringState0030;
     static String stringState0031;
@@ -72,12 +72,12 @@ final class MixedSupport006 {
     final void performAction0066(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
         int integerLocal1 = 24;
         int integerLocal2 = 5;
-        this.sceneWidgetPart011State0001.performAction1571(integerArgument1, integerArgument5, integerArgument2, integerLocal2, integerLocal1, integerArgument3, -53);
+        this.sceneWidgetPart011State0001.setTabbedPaneBounds(integerArgument1, integerArgument5, integerArgument2, integerLocal2, integerLocal1, integerArgument3, -53);
         if (integerArgument4 < 97) {
           MixedSupport006.performAction0067(127, 8, false, -33);
         }
         EmailValidationError.sceneWidgetState0060.performAction1764(ValidationStatus.sceneWidgetState0112.integerState0896, 0, 0, ComponentContainer.integerState0377, 0);
-        SceneWidgetPart011.sceneWidgetState0114.performAction1764(-2 - MixedSupport139.integerState0855 + (ValidationStatus.sceneWidgetState0112.integerState0896 - 80) - 2, 0, ComponentContainer.integerState0377 + 2, 18, 0);
+        TabbedPane.sceneWidgetState0114.performAction1764(-2 - MixedSupport139.integerState0855 + (ValidationStatus.sceneWidgetState0112.integerState0896 - 80) - 2, 0, ComponentContainer.integerState0377 + 2, 18, 0);
         TextLayout.sceneWidgetState0010.performAction1764(MixedSupport139.integerState0855 + 82, 0, 2 + ComponentContainer.integerState0377, 18, -80 - MixedSupport139.integerState0855 + (ValidationStatus.sceneWidgetState0112.integerState0896 - 2));
         MixedSupport066.sceneWidgetPart010State0003.performAction1462(0, 1, -ComponentContainer.integerState0377 + (ValidationStatus.sceneWidgetState0112.integerState0915 - 22), ComponentContainer.integerState0377 + 22, MixedSupport139.integerState0855, 2, ValidationStatus.sceneWidgetState0112.integerState0896, 20);
         RenderingSupport003.sceneWidgetPart010State0001.performAction1461(MixedSupport139.integerState0855, 20, 2, 16);
@@ -87,9 +87,9 @@ final class MixedSupport006 {
         String[] stringArrayLocal1 = null;
         SceneWidget[] sceneWidgetArrayLocal2 = null;
         try {
-          stringArrayLocal1 = new String[]{stringArgument1, InputAdapter001.stringState0033, ConfirmedEmailAvailabilityValidator.stringState0536};
+          stringArrayLocal1 = new String[]{stringArgument1, DialWidgetPainter.stringState0033, ConfirmedEmailAvailabilityValidator.stringState0536};
           sceneWidgetArrayLocal2 = new SceneWidget[]{sceneWidgetArgument2, ValidationStatus.sceneWidgetState0112, (SceneWidget) ((Object) RenderingSupport003.sceneWidgetPart010State0001)};
-          this.sceneWidgetPart011State0001 = new SceneWidgetPart011(0L, GameMenuOption.sceneWidgetState0022, stringArrayLocal1, MixedSupport035.sceneWidgetState0026, sceneWidgetArrayLocal2, 0);
+          this.sceneWidgetPart011State0001 = new TabbedPane(0L, GameMenuOption.sceneWidgetState0022, stringArrayLocal1, MixedSupport035.sceneWidgetState0026, sceneWidgetArrayLocal2, 0);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ak.<init>(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument2 != null ? "{...}" : "null") + ')');
         }

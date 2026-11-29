@@ -14,7 +14,7 @@ final class MixedSupport089 {
           return;
         }
         InputAdapter003.integerArrayState0206 = null;
-        SceneWidgetPart011.byteArrayArrayState0008 = (byte[][]) null;
+        TabbedPane.byteArrayArrayState0008 = (byte[][]) null;
         MixedSupport052.integerArrayState0054 = null;
         MixedSupport123.integerArrayState0208 = null;
         MixedSupport039.integerArrayState0047 = null;

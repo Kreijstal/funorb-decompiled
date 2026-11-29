@@ -101,17 +101,17 @@ final class MixedSupport070 implements WidgetRenderer {
         int integerLocal8 = 0;
         int integerLocal9 = 0;
         int integerLocal10 = 0;
-        UiComponentPart009 uiComponentPart009Local11 = null;
+        CheckboxWidget uiComponentPart009Local11 = null;
         try {
           if (byteArgument4 > -60) {
             MixedSupport070.clearStaticReferences((byte) -80);
           }
-          if (!(uiComponentArgument5 instanceof UiComponentPart009)) {
+          if (!(uiComponentArgument5 instanceof CheckboxWidget)) {
             stackUiComponentLocal1 = null;
           } else {
             stackUiComponentLocal1 = (UiComponent) (uiComponentArgument5);
           }
-          uiComponentPart009Local11 = (UiComponentPart009) (stackUiComponentLocal1);
+          uiComponentPart009Local11 = (CheckboxWidget) (stackUiComponentLocal1);
           if (uiComponentPart009Local11 != null) {
             booleanArgument1 = booleanArgument1 & uiComponentPart009Local11.booleanState0035;
           }

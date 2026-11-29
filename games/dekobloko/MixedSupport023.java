@@ -145,7 +145,7 @@ final class MixedSupport023 {
         int integerLocal17;
         integerLocal6 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          if (!SceneWidgetPart008.booleanState0123) {
+          if (!VerticalScrollPane.booleanState0123) {
             if (null == MixedSupport025.mixedSupport033State0001) {
               MixedSupport025.mixedSupport033State0001 = NineSliceSprite.computeMixedSupport0330201(4, (byte) -115);
             }
@@ -169,18 +169,18 @@ final class MixedSupport023 {
                 integerArrayLocal8[integerLocal9] = PlayerBoardUpdateQueue.bitwiseAnd(integerArrayLocal13[integerLocal9], ~integerArrayLocal15[integerLocal9]);
                 integerLocal9++;
               }
-              SceneWidgetPart008.booleanState0123 = true;
+              VerticalScrollPane.booleanState0123 = true;
               MixedSupport025.mixedSupport033State0001 = null;
             }
           }
-          if (!MixedSupport105.booleanState0153) {
+          if (!MarkerSliderPainter.booleanState0153) {
             if (null == BirthDateChatEnableForm.mixedSupport113State0001) {
               BirthDateChatEnableForm.mixedSupport113State0001 = MixedSupport126.computeMixedSupport1131628(1, 5, 0, 107);
             }
             if (BirthDateChatEnableForm.mixedSupport113State0001.booleanState0168) {
               integerLocal3 = BirthDateChatEnableForm.mixedSupport113State0001.integerArrayState0202[0];
               BirthDateChatEnableForm.mixedSupport113State0001 = null;
-              MixedSupport105.booleanState0153 = true;
+              MarkerSliderPainter.booleanState0153 = true;
               if (DropTargetWidgetContainer.integerState0319 < integerLocal3) {
                 DropTargetWidgetContainer.integerState0319 = integerLocal3;
               }
@@ -189,8 +189,8 @@ final class MixedSupport023 {
           if (integerArgument1 > -59) {
             MixedSupport023.performAction0341(true, 110);
           }
-          if (SceneWidgetPart008.booleanState0123 &&
-            MixedSupport105.booleanState0153) {
+          if (VerticalScrollPane.booleanState0123 &&
+            MarkerSliderPainter.booleanState0153) {
             MixedSupport039.performAction0528((byte) -125);
             return;
           }

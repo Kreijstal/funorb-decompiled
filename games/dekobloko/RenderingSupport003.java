@@ -243,7 +243,7 @@ final class RenderingSupport003 {
 
     final static void performAction0571(int integerArgument1, int integerArgument2, byte byteArgument3, RawSound rawSoundArgument4) {
         try {
-          UiComponentPart001.performAction0057(80, 0, rawSoundArgument4, integerArgument1, integerArgument2);
+          DialWidget.performAction0057(80, 0, rawSoundArgument4, integerArgument1, integerArgument2);
           if (byteArgument3 != 127) {
             RenderingSupport003.performAction0568((byte) 73);
           }
@@ -258,14 +258,14 @@ final class RenderingSupport003 {
         BirthDateTextFields.stringArrayState0032[17] = MixedSupport128.stringState0555;
         BirthDateTextFields.stringArrayState0032[5] = NineSliceSprite.stringState0073;
         BirthDateTextFields.stringArrayState0032[4] = CacheWorkQueue.stringState0264;
-        BirthDateTextFields.stringArrayState0032[9] = SceneWidgetPart002.stringState0194;
+        BirthDateTextFields.stringArrayState0032[9] = PopupActionMenu.stringState0194;
         BirthDateTextFields.stringArrayState0032[15] = TranslatedUiText.stringState0353;
         BirthDateTextFields.stringArrayState0032[21] = StartupArchiveLoadQueue.stringState0067;
         BirthDateTextFields.stringArrayState0032[11] = SceneWidgetNode.stringState0319;
         BirthDateTextFields.stringArrayState0032[7] = LoginCredentialKind.stringState0203;
         BirthDateTextFields.stringArrayState0032[20] = MixedSupport053.stringState0222;
         BirthDateTextFields.stringArrayState0032[19] = UsernameLoginCredentials.stringState0624;
-        BirthDateTextFields.stringArrayState0032[6] = SceneWidgetPart006.stringState0277;
+        BirthDateTextFields.stringArrayState0032[6] = VerticalScrollbar.stringState0277;
         BirthDateTextFields.stringArrayState0032[13] = MixedSupport139.stringState0593;
         if (byteArgument1 != 123) {
           integerState0251 = 114;

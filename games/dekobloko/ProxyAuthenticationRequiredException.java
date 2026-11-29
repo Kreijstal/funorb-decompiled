@@ -28,7 +28,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
 
     final static void performAction0332(int integerArgument1, String stringArgument2, String stringArgument3, boolean booleanArgument4) {
         try {
-          SceneWidgetPart011.stringState0525 = stringArgument3;
+          TabbedPane.stringState0525 = stringArgument3;
           if (integerArgument1 >= -125) {
             java.awt.Component componentLocal1 = (java.awt.Component) null;
             ProxyAuthenticationRequiredException.attachKeyboardListeners((java.awt.Component) null, true);

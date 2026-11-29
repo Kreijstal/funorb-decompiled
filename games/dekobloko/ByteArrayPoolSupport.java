@@ -34,9 +34,9 @@ final class ByteArrayPoolSupport {
           AccountCreationResultPanel.sceneWidgetState0150.performAction1764(MenuSelectionInput.sceneWidgetState0111.integerState0896 - (integerArgument5 + ContextualClientException.sceneWidgetState0057.integerState0896), 0, 0, integerArgument1, integerArgument5);
           integerLocal4 = integerLocal4 - (integerArgument1 + 2);
           ContextualClientException.sceneWidgetState0057.performAction1764(ContextualClientException.sceneWidgetState0057.integerState0896, 0, 0, integerArgument1, integerArgument5 + AccountCreationResultPanel.sceneWidgetState0150.integerState0896);
-          NanoFrameTimer.sceneWidgetPart008State0001.performAction1122(6, 5, integerArgument2, 5, integerLocal4 - 5, 487 + integerArgument5 + integerArgument2, 2);
-          if (null != MixedSupport009.uiComponentPart019State0001) {
-            MixedSupport009.uiComponentPart019State0001.setBounds(NanoFrameTimer.sceneWidgetPart008State0001.integerState0915, NanoFrameTimer.sceneWidgetPart008State0001.integerState0896, NanoFrameTimer.sceneWidgetPart008State0001.integerState0890, NanoFrameTimer.sceneWidgetPart008State0001.integerState0903, -16555);
+          NanoFrameTimer.sceneWidgetPart008State0001.setScrollPaneBounds(6, 5, integerArgument2, 5, integerLocal4 - 5, 487 + integerArgument5 + integerArgument2, 2);
+          if (null != StatefulWidgetPainter.uiComponentPart019State0001) {
+            StatefulWidgetPainter.uiComponentPart019State0001.setBounds(NanoFrameTimer.sceneWidgetPart008State0001.integerState0915, NanoFrameTimer.sceneWidgetPart008State0001.integerState0896, NanoFrameTimer.sceneWidgetPart008State0001.integerState0890, NanoFrameTimer.sceneWidgetPart008State0001.integerState0903, -16555);
           }
           integerLocal5 = -integerLocal2 + (-integerArgument5 + RichTextLayout.sceneWidgetState0021.integerState0896);
           integerLocal6 = integerLocal5 / 2;

@@ -269,11 +269,11 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           SceneWidget.mixedSupport099State0001.performAction1231(false, 29072);
           mixedSupport099Local1 = SceneWidget.mixedSupport099State0001;
           stringLocal2 = MixedSupport042.stringState0184;
-          mixedSupport099Local1.sceneWidgetPart002State0002.performAction0560(stringLocal2, 5, 68);
+          mixedSupport099Local1.sceneWidgetPart002State0002.addTextAction(stringLocal2, 5, 68);
           mixedSupport099Local6 = SceneWidget.mixedSupport099State0001;
           integerLocal3 = LoginPanel.integerState0276;
           integerLocal4 = TextLineMetrics.integerState0535;
-          mixedSupport099Local6.sceneWidgetPart002State0002.performAction0561(integerLocal4, integerLocal3, 63, 0, 0);
+          mixedSupport099Local6.sceneWidgetPart002State0002.layoutPopupAtAnchor(integerLocal4, integerLocal3, 63, 0, 0);
         }
         LoginPanel.performAction0630(booleanArgument3, booleanArgument2, integerArgument1);
     }
@@ -814,7 +814,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
     }
 
     final static IndexedSprite computeIndexedSprite0019(int integerArgument1) {
-        IndexedSprite indexedSpriteLocal1 = new IndexedSprite(MixedSupport029.integerState0181, MixedSupport057.integerState0297, InputAdapter003.integerArrayState0206[0], MixedSupport039.integerArrayState0047[0], MixedSupport123.integerArrayState0208[0], MixedSupport052.integerArrayState0054[0], SceneWidgetPart011.byteArrayArrayState0008[integerArgument1], GrowableIntArray.integerArrayState0152);
+        IndexedSprite indexedSpriteLocal1 = new IndexedSprite(MixedSupport029.integerState0181, MixedSupport057.integerState0297, InputAdapter003.integerArrayState0206[0], MixedSupport039.integerArrayState0047[0], MixedSupport123.integerArrayState0208[0], MixedSupport052.integerArrayState0054[0], TabbedPane.byteArrayArrayState0008[integerArgument1], GrowableIntArray.integerArrayState0152);
         MixedSupport089.performAction1138(127);
         return indexedSpriteLocal1;
     }

@@ -101,12 +101,12 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
           }
           ((SceneWidget) (Object) stackSceneWidgetLocal4).performAction1764(stackIntegerLocal5 - stackIntegerLocal6, 0, 2 + ComponentContainer.integerState0377, 18, 0);
           RichTextLayout.sceneWidgetState0020.performAction1764(42 + MixedSupport139.integerState0855, 0, ComponentContainer.integerState0377 - integerArgument2, 18, -40 + (-2 + RenderingSupport006.sceneWidgetState0056.integerState0896 - MixedSupport139.integerState0855));
-          ValidationStatus.sceneWidgetPart008State0006.performAction1122(6, ComponentContainer.integerState0377 + 22, MixedSupport139.integerState0855, 0, -2 + (-ComponentContainer.integerState0377 + RenderingSupport006.sceneWidgetState0056.integerState0915) - 20, RenderingSupport006.sceneWidgetState0056.integerState0896, 2);
+          ValidationStatus.sceneWidgetPart008State0006.setScrollPaneBounds(6, ComponentContainer.integerState0377 + 22, MixedSupport139.integerState0855, 0, -2 + (-ComponentContainer.integerState0377 + RenderingSupport006.sceneWidgetState0056.integerState0915) - 20, RenderingSupport006.sceneWidgetState0056.integerState0896, 2);
           ComponentDecorator.sceneWidgetState0078.performAction1764(IsaacRandom.sceneWidgetState0023.integerState0896, 0, -40 + IsaacRandom.sceneWidgetState0023.integerState0915, 40, 0);
           MixedSupport042.sceneWidgetState0033.performAction1764(AsyncUrlDownload.sceneWidgetState0093.integerState0896, 0, 0, 30, 0);
           MixedSupport106.sceneWidgetState0102.performAction1764(AsyncUrlDownload.sceneWidgetState0093.integerState0896, 0, 30, -2 + AsyncUrlDownload.sceneWidgetState0093.integerState0915 - 70, 0);
           integerLocal9 = MixedSupport063.integerState0336 + 3;
-          if (UiComponentPart002.integerArrayState0014.length < 2) {
+          if (MarkerSliderWidget.integerArrayState0014.length < 2) {
             integerLocal9--;
           }
           if (booleanArgument1) {
@@ -124,7 +124,7 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
           integerLocal13 = integerLocal12 + 5 + 2;
           for (integerLocal1 = 0; integerLocal1 < 4 + MixedSupport063.integerState0336; integerLocal1++) {
             if ((1 != integerLocal1 ||
-              !(UiComponentPart002.integerArrayState0014.length < 2)) && (3 != integerLocal1 ||
+              !(MarkerSliderWidget.integerArrayState0014.length < 2)) && (3 != integerLocal1 ||
               !(SceneWidgetPart007.integerState0506 <= 1))) {
               if (!booleanArgument1 &&
                 integerLocal1 == 3) {

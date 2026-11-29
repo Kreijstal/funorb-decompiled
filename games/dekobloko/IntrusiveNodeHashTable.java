@@ -189,7 +189,7 @@ final class IntrusiveNodeHashTable {
               }
             }
             if (frameRemainderLocal22) {
-              if (-1 == SceneWidgetPart008.stringState0368.indexOf(integerLocal21)) {
+              if (-1 == VerticalScrollPane.stringState0368.indexOf(integerLocal21)) {
                 stackEmailValidationErrorLocal7 = DualNode.emailValidationErrorState0001;
                 return stackEmailValidationErrorLocal7;
               }

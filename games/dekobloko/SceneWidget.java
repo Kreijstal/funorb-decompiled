@@ -318,7 +318,7 @@ class SceneWidget extends SceneWidgetNode {
             stackObjectLocal4 = null;
             return (BinaryBitmapFont) (stackObjectLocal4);
           }
-          renderingSupport009Local1 = new BinaryBitmapFont(byteArrayArgument1, InputAdapter003.integerArrayState0206, MixedSupport039.integerArrayState0047, MixedSupport123.integerArrayState0208, MixedSupport052.integerArrayState0054, SceneWidgetPart011.byteArrayArrayState0008);
+          renderingSupport009Local1 = new BinaryBitmapFont(byteArrayArgument1, InputAdapter003.integerArrayState0206, MixedSupport039.integerArrayState0047, MixedSupport123.integerArrayState0208, MixedSupport052.integerArrayState0054, TabbedPane.byteArrayArrayState0008);
           MixedSupport089.performAction1138(127);
           if (byteArgument2 != -5) {
             byteArrayLocal3 = (byte[]) null;
@@ -390,7 +390,7 @@ class SceneWidget extends SceneWidgetNode {
         if (booleanArgument1) {
           this.integerState0893 = -111;
         }
-        SceneWidgetPart002.booleanState0051 = !booleanArgument2 ? true : false;
+        PopupActionMenu.booleanState0051 = !booleanArgument2 ? true : false;
         MixedSupport117.booleanState0179 = !booleanArgument2 ? true : false;
         this.performAction1763(0, (byte) 127, true, SoftwareRaster.integerState0284, SoftwareRaster.integerState0285, 0);
     }
@@ -478,21 +478,21 @@ class SceneWidget extends SceneWidgetNode {
         integerLocal7 = SoftwareRaster.integerState0283;
         SoftwareRaster.intersectClip(this.integerState0892, this.integerState0886, this.integerState0896 + this.integerState0892, this.integerState0915 + this.integerState0886);
         integerLocal8 = 0;
-        if (!SceneWidgetPart002.booleanState0051 &&
+        if (!PopupActionMenu.booleanState0051 &&
           booleanArgument3 &&
-          0 != SceneWidgetPart005.integerState0328 &&
+          0 != QuickChatMenu.integerState0328 &&
           LoginPanel.integerState0276 >= SoftwareRaster.integerState0282 &&
           SoftwareRaster.integerState0281 > LoginPanel.integerState0276 &&
           SoftwareRaster.integerState0280 <= TextLineMetrics.integerState0535 &&
           TextLineMetrics.integerState0535 < SoftwareRaster.integerState0283) {
           this.integerState0897 = -this.integerState0892 + LoginPanel.integerState0276;
           this.integerState0894 = -this.integerState0886 + TextLineMetrics.integerState0535;
-          this.integerState0888 = SceneWidgetPart005.integerState0328;
+          this.integerState0888 = QuickChatMenu.integerState0328;
           integerLocal8 = 1;
-          this.integerState0891 = SceneWidgetPart005.integerState0328;
+          this.integerState0891 = QuickChatMenu.integerState0328;
         } else {
           this.integerState0891 = 0;
-          if (SceneWidgetPart005.integerState0328 != 0) {
+          if (QuickChatMenu.integerState0328 != 0) {
             this.integerState0888 = 0;
           }
         }
@@ -514,7 +514,7 @@ class SceneWidget extends SceneWidgetNode {
           MixedSupport117.booleanState0179 = true;
         }
         if (integerLocal8 != 0) {
-          SceneWidgetPart002.booleanState0051 = true;
+          PopupActionMenu.booleanState0051 = true;
         }
         SoftwareRaster.setClip(integerLocal4, integerLocal5, integerLocal6, integerLocal7);
         if (this.integerState0888 != 0 &&

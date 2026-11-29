@@ -9,7 +9,7 @@ final class NetworkSupport005 extends HashNode {
     int integerState0384;
     static String stringState0313;
     int integerState0385;
-    static SceneWidgetPart008 sceneWidgetPart008State0004;
+    static VerticalScrollPane sceneWidgetPart008State0004;
     int integerState0386;
     int integerState0387;
 
