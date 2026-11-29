@@ -11140,17 +11140,17 @@
       "inputTreeSha256": "c87cb76980b5660673683e3e6e734c7a7bd5e4225fdcd94f7681879dc46c9d00",
       "sources": {
         "files": 311,
-        "sha256": "9f6a66cbcedc31a72e677c6a61e52982808d49b0b4503009750b15e1e4898afd"
+        "sha256": "fcc74bc6bfb6898a9537d4f0ad6c17b53cbd74b5bee7e79a6e37275062eaed87"
       },
       "dictionary": {
         "path": "decompilation/terraphoenix-naming.json",
-        "sha256": "01f036da2a6beadbeec53d849233bb8441113900560460f4911bc8f118e41b52"
+        "sha256": "e2503ee9e18a536d992d4e77f9b2289b90b218554e4b322dcdab1d07071f19fc"
       },
       "readingGuide": {
         "path": "games/terraphoenix/README.md",
-        "sha256": "1c0ee73fd62bcf080e523cf37b59d6faf53b2cb75f468e0804b4a9348073a1fa"
+        "sha256": "50a16052d54f85c916e79afecbe60a054b13e65d1905b24e66774f120e2317b9"
       },
-      "rulesSha256": "ddf63bfbacebe44759551ee5930db920d4d6c661110ce8377f4ef263971a6f56",
+      "rulesSha256": "8bd731dc507c7498573ec0667e6ab17859b91ea33343730ce0f48535a908ed0d",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -13247,7 +13247,7 @@
         },
         "publishedSources": {
           "files": 311,
-          "sha256": "9f6a66cbcedc31a72e677c6a61e52982808d49b0b4503009750b15e1e4898afd"
+          "sha256": "fcc74bc6bfb6898a9537d4f0ad6c17b53cbd74b5bee7e79a6e37275062eaed87"
         }
       },
       "tetralink": {

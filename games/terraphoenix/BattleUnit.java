@@ -1771,28 +1771,28 @@ final class BattleUnit {
               var3 = 8;
             }
             if (this.field_U == 0) {
-              nb.field_f[this.field_e + 72 + var3].drawFlippedHorizontal(0, 0);
+              LoginCredentials.field_f[this.field_e + 72 + var3].drawFlippedHorizontal(0, 0);
             }
             if (this.field_U == 1) {
-              nb.field_f[60 - (-var3 - this.field_e)].drawOpaque(0, 0);
+              LoginCredentials.field_f[60 - (-var3 - this.field_e)].drawOpaque(0, 0);
             }
             if (this.field_U == 2) {
-              nb.field_f[this.field_e + 72 + var3].drawOpaque(0, 0);
+              LoginCredentials.field_f[this.field_e + 72 + var3].drawOpaque(0, 0);
             }
             if (this.field_U == 3) {
-              nb.field_f[this.field_e + 84 + var3].drawOpaque(0, 0);
+              LoginCredentials.field_f[this.field_e + 84 + var3].drawOpaque(0, 0);
             }
             if (this.field_U == 4) {
-              nb.field_f[this.field_e + (96 + var3)].drawOpaque(0, 0);
+              LoginCredentials.field_f[this.field_e + (96 + var3)].drawOpaque(0, 0);
             }
             if (5 == this.field_U) {
-              nb.field_f[this.field_e + (108 + var3)].drawOpaque(0, 0);
+              LoginCredentials.field_f[this.field_e + (108 + var3)].drawOpaque(0, 0);
             }
             if (6 == this.field_U) {
-              nb.field_f[this.field_e + (var3 + 96)].drawFlippedHorizontal(0, 0);
+              LoginCredentials.field_f[this.field_e + (var3 + 96)].drawFlippedHorizontal(0, 0);
             }
             if (this.field_U == 7) {
-              nb.field_f[var3 + 84 + this.field_e].drawFlippedHorizontal(0, 0);
+              LoginCredentials.field_f[var3 + 84 + this.field_e].drawFlippedHorizontal(0, 0);
             }
             var4 = 0;
             if (var8 == 0) {
@@ -1806,28 +1806,28 @@ final class BattleUnit {
             var3 = 8;
           }
           if (this.field_U == 0) {
-            nb.field_f[var3 + 12 + this.field_e].drawFlippedHorizontal(0, 0);
+            LoginCredentials.field_f[var3 + 12 + this.field_e].drawFlippedHorizontal(0, 0);
           }
           if (this.field_U == 1) {
-            nb.field_f[0 + var3 + this.field_e].drawOpaque(0, 0);
+            LoginCredentials.field_f[0 + var3 + this.field_e].drawOpaque(0, 0);
           }
           if (this.field_U == 2) {
-            nb.field_f[this.field_e + 12 + var3].drawOpaque(0, 0);
+            LoginCredentials.field_f[this.field_e + 12 + var3].drawOpaque(0, 0);
           }
           if (this.field_U == 3) {
-            nb.field_f[this.field_e + var3 + 24].drawOpaque(0, 0);
+            LoginCredentials.field_f[this.field_e + var3 + 24].drawOpaque(0, 0);
           }
           if (4 == this.field_U) {
-            nb.field_f[this.field_e + var3 + 36].drawOpaque(0, 0);
+            LoginCredentials.field_f[this.field_e + var3 + 36].drawOpaque(0, 0);
           }
           if (5 == this.field_U) {
-            nb.field_f[this.field_e + (var3 + 48)].drawOpaque(0, 0);
+            LoginCredentials.field_f[this.field_e + (var3 + 48)].drawOpaque(0, 0);
           }
           if (this.field_U == 6) {
-            nb.field_f[this.field_e + 36 + var3].drawFlippedHorizontal(0, 0);
+            LoginCredentials.field_f[this.field_e + 36 + var3].drawFlippedHorizontal(0, 0);
           }
           if (7 == this.field_U) {
-            nb.field_f[this.field_e + (var3 + 24)].drawFlippedHorizontal(0, 0);
+            LoginCredentials.field_f[this.field_e + (var3 + 24)].drawFlippedHorizontal(0, 0);
           }
           var4 = 0;
         }
@@ -2718,7 +2718,7 @@ final class BattleUnit {
                 decompiledFrameRemainder2 = (var7 != 0);
               } else {
                 q.field_Ib = true;
-                ja.field_n = 10;
+                ClientScreenState.field_n = 10;
                 return;
               }
             }
@@ -2735,7 +2735,7 @@ final class BattleUnit {
               if (!(Math.abs(-sj.field_b + var5_intLifetime4) <= 32) ||
                 !(Math.abs(-lg.field_c + var6Lifetime3) <= 32)) {
                 q.field_Ib = true;
-                ja.field_n = 2;
+                ClientScreenState.field_n = 2;
                 return;
               }
             }
@@ -2756,7 +2756,7 @@ final class BattleUnit {
             sj.field_b = (var5_intLifetime2 + sj.field_b * 9) / 10;
             if (!(Math.abs(var5_intLifetime2 - sj.field_b) <= 32) ||
               !(Math.abs(var6Lifetime1 - lg.field_c) <= 32)) {
-              ja.field_n = 10;
+              ClientScreenState.field_n = 10;
               q.field_Ib = true;
               return;
             }
@@ -2783,7 +2783,7 @@ final class BattleUnit {
             10 <= var4Lifetime1 &&
             var4Lifetime1 < 20) {
             this.tile.field_a = true;
-            if (ja.field_n > 0) {
+            if (ClientScreenState.field_n > 0) {
               q.field_Ib = true;
               this.field_A = this.field_A - 1;
               return;
@@ -2820,7 +2820,7 @@ final class BattleUnit {
             lg.field_c = (var5_intLifetime1 + 9 * lg.field_c) / 10;
             if (!(32 >= Math.abs(-sj.field_b + var4Lifetime2)) ||
               !(Math.abs(var5_intLifetime1 - lg.field_c) <= 32)) {
-              ja.field_n = 2;
+              ClientScreenState.field_n = 2;
               q.field_Ib = true;
               return;
             }
@@ -2840,7 +2840,7 @@ final class BattleUnit {
             sj.field_b = (var4Lifetime2Lifetime1 + 9 * sj.field_b) / 10;
             if (!(Math.abs(var4Lifetime2Lifetime1 - sj.field_b) <= 32) ||
               !(Math.abs(-lg.field_c + var5_intLifetime1Lifetime1) <= 32)) {
-              ja.field_n = 10;
+              ClientScreenState.field_n = 10;
               q.field_Ib = true;
               return;
             }
@@ -2914,7 +2914,7 @@ final class BattleUnit {
             }
             return;
           }
-          if (ja.field_n > 0) {
+          if (ClientScreenState.field_n > 0) {
             q.field_Ib = true;
             return;
           }
@@ -4202,10 +4202,10 @@ final class BattleUnit {
             this.field_nb = this.field_Z.field_A;
           }
           if (null != this.field_nb) {
-            this.field_nb.a(0);
+            this.field_nb.refillEquipmentAmmunition(0);
           }
           if (this.field_eb != null) {
-            this.field_eb.a(0);
+            this.field_eb.refillEquipmentAmmunition(0);
           }
           this.field_y = this.field_Z.field_B;
           this.field_I = this.field_Z.field_q;

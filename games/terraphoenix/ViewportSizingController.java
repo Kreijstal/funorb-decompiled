@@ -79,12 +79,12 @@ final class ViewportSizingController {
         if (param0 < 75) {
           this.applyAdaptiveSize((byte) -11);
         }
-        if (var2 != ja.field_j ||
+        if (var2 != ClientScreenState.field_j ||
           var3 != WeightedCacheEntry.field_p) {
           this.field_j.resizeViewport(9887, var3, var2);
         }
         if (this.field_w > 0) {
-          ng.field_v = (this.field_w - ja.field_j) / 2;
+          ng.field_v = (this.field_w - ClientScreenState.field_j) / 2;
         }
     }
 
@@ -156,7 +156,7 @@ final class ViewportSizingController {
     }
 
     final FullscreenFocusCanvas enterFullscreen(int param0) {
-        this.field_m = ja.field_j;
+        this.field_m = ClientScreenState.field_j;
         this.field_e = WeightedCacheEntry.field_p;
         this.field_j.resizeViewport(9887, this.field_p, this.field_u);
         ai.field_h = false;
@@ -192,14 +192,14 @@ final class ViewportSizingController {
           }
           return;
         }
-        if (this.field_w > ja.field_j) {
-          ng.field_v = (this.field_w - ja.field_j) / 2;
+        if (this.field_w > ClientScreenState.field_j) {
+          ng.field_v = (this.field_w - ClientScreenState.field_j) / 2;
         } else {
           if (this.field_w > 0) {
             ng.field_v = 0;
           }
         }
-        if (ja.field_j != this.field_g ||
+        if (ClientScreenState.field_j != this.field_g ||
           this.field_d != WeightedCacheEntry.field_p) {
           this.field_j.resizeViewport(param0 + 9795, this.field_d, this.field_g);
         }

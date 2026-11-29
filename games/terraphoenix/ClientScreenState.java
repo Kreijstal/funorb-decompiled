@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ja extends IntrusiveNode {
+final class ClientScreenState extends IntrusiveNode {
     int field_o;
     static String field_h;
     static int field_j;
@@ -11,14 +11,14 @@ final class ja extends IntrusiveNode {
     static int field_i;
     static BitmapFont field_m;
 
-    final static boolean a(boolean param0) {
+    final static boolean isSavedLoginAvailable(boolean param0) {
         if (!param0) {
-          ja.a('ﾠ', (byte) 38);
+          ClientScreenState.isAllowedDisplayNameCharacter('ﾠ', (byte) 38);
         }
         return ArchiveSourceManager.field_b;
     }
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAllowedDisplayNameCharacter(char param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         char[] var3 = null;
@@ -62,7 +62,7 @@ final class ja extends IntrusiveNode {
         }
     }
 
-    final static void c(byte param0) {
+    final static void pushRasterState(byte param0) {
         aa var1 = (aa) (pb.field_a.removeFirst((byte) 105));
         int var2 = 53 % ((5 - param0) / 43);
         if (var1 == null) {
@@ -72,7 +72,7 @@ final class ja extends IntrusiveNode {
         SquadEquipmentScreen.field_i.addFirst(var1, -16611);
     }
 
-    final static void a(int param0, boolean param1, int param2) {
+    final static void configureClientNotice(int param0, boolean param1, int param2) {
         int stackIn_58_0 = 0;
         int stackIn_61_0 = 0;
         String[] stackIn_68_0 = null;
@@ -234,7 +234,7 @@ final class ja extends IntrusiveNode {
             ArrayBlockSupport.copyObjectRange(ModalDialog.field_F, 0, AccountNameAvailabilityValidator.field_r, 0, var5);
             kj.field_c = new String[-1 + (var4 - var5)];
             ArrayBlockSupport.copyObjectRange(ModalDialog.field_F, 1 + var5, kj.field_c, 0, -1 + var4 - var5);
-            var4 = DebouncedFieldValidator.a(MessageKeys.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, -1, wj.field_b), SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
+            var4 = DebouncedFieldValidator.a(MessageKeys.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, -1, GameLoginFlow.field_b), SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
             var5 = -1;
             for (var6 = 0; var4 > var6; var6++) {
               if (!"<%0>".equals(ModalDialog.field_F[var6])) {
@@ -303,7 +303,7 @@ final class ja extends IntrusiveNode {
               }
               stackIn_73_0[stackIn_73_1] = stackIn_76_2;
             }
-            DropTargetWidgetContainer.field_I = ll.correctedCurrentTimeMillis(1000);
+            DropTargetWidgetContainer.field_I = BrowserCookieSupport.correctedCurrentTimeMillis(1000);
           }
           ai.field_i.field_g = ViewportSizingController.field_l.length;
           var4Lifetime1 = 0;
@@ -347,7 +347,7 @@ final class ja extends IntrusiveNode {
             BufferedRandomAccessFile.field_e = stackIn_112_0 + stackIn_113_1;
           }
           jh.field_m = -(BufferedRandomAccessFile.field_e >> 1) + DiskArchiveRequest.field_E;
-          ll.field_d = new int[rb.field_d.length][];
+          BrowserCookieSupport.field_d = new int[rb.field_d.length][];
           var5Lifetime3 = 0;
           var6Lifetime3 = jh.field_m;
           while (rb.field_d.length > var5Lifetime3) {
@@ -356,21 +356,21 @@ final class ja extends IntrusiveNode {
               var8Lifetime2 = bb.measureSelectedFontTextWidthWithIntGuard(87, true, rb.field_d[var5Lifetime3]);
               var9Lifetime1 = -(var8Lifetime2 >> 1) + nd.field_r;
               var6Lifetime3 = var6Lifetime3 + FullscreenStatusDialog.field_ab;
-              ll.field_d[var5Lifetime3] = new int[4];
-              ll.field_d[var5Lifetime3][0] = -se.field_j + var9Lifetime1;
-              ll.field_d[var5Lifetime3][1] = var6Lifetime3;
-              ll.field_d[var5Lifetime3][2] = var8Lifetime2 + (se.field_j << 1);
+              BrowserCookieSupport.field_d[var5Lifetime3] = new int[4];
+              BrowserCookieSupport.field_d[var5Lifetime3][0] = -se.field_j + var9Lifetime1;
+              BrowserCookieSupport.field_d[var5Lifetime3][1] = var6Lifetime3;
+              BrowserCookieSupport.field_d[var5Lifetime3][2] = var8Lifetime2 + (se.field_j << 1);
               var6Lifetime3 = var6Lifetime3 + (lm.field_d + ((dc.field_b << 1) + FullscreenStatusDialog.field_ab));
-              ll.field_d[var5Lifetime3][3] = (dc.field_b << 1) + lm.field_d;
+              BrowserCookieSupport.field_d[var5Lifetime3][3] = (dc.field_b << 1) + lm.field_d;
             } else {
               var6Lifetime3 = var6Lifetime3 + DelegatingCanvas.field_b;
             }
             var5Lifetime3++;
           }
           if (pe.field_e == 2) {
-            ai.field_i.a(-1, param1, -1, -85);
+            ai.field_i.initializeMenuSelection(-1, param1, -1, -85);
           } else {
-            ai.field_i.a(0, param1, bb.a(-93, MouseWheelInput.field_b, DisplayMode.field_j), -85);
+            ai.field_i.initializeMenuSelection(0, param1, bb.a(-93, MouseWheelInput.field_b, DisplayMode.field_j), -85);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -380,7 +380,7 @@ final class ja extends IntrusiveNode {
         }
     }
 
-    private ja() throws Throwable {
+    private ClientScreenState() throws Throwable {
         throw new Error();
     }
 

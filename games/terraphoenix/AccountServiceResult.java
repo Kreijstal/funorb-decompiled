@@ -125,8 +125,8 @@ final class AccountServiceResult {
           var1_int = param0 ? 1 : 0;
           var2 = 0;
           while (DefaultTextWidgetRenderer.d(1)) {
-            ai.field_i.b((byte) -87);
-            if (ai.field_i.c((byte) -127)) {
+            ai.field_i.handleVerticalSelectionKey((byte) -87);
+            if (ai.field_i.isClickOrConfirmRequested((byte) -127)) {
               var1_int = 1;
             }
             if (lf.field_c != 13) {
@@ -134,8 +134,8 @@ final class AccountServiceResult {
             }
             var2 = 1;
           }
-          ai.field_i.a(bb.a(-88, MouseWheelInput.field_b, DisplayMode.field_j), 127, bb.a(-110, lm.field_c, mm.field_c));
-          if (ai.field_i.c((byte) -118)) {
+          ai.field_i.updatePointerSelection(bb.a(-88, MouseWheelInput.field_b, DisplayMode.field_j), 127, bb.a(-110, lm.field_c, mm.field_c));
+          if (ai.field_i.isClickOrConfirmRequested((byte) -118)) {
             var1_int = 1;
           }
           boolean decompiledFrameRemainder0 = true;
@@ -155,11 +155,11 @@ final class AccountServiceResult {
               else {
                 if (var3 == 0 &&
                   pe.field_e == 2) {
-                  var4 = ll.correctedCurrentTimeMillis(1000) - DropTargetWidgetContainer.field_I;
+                  var4 = BrowserCookieSupport.correctedCurrentTimeMillis(1000) - DropTargetWidgetContainer.field_I;
                   var6 = (int)((-var4 + 10999L) / 1000L);
                   if (var6 <= 0) {
                     var3 = 2;
-                    ja.a(121, true, 5);
+                    ClientScreenState.configureClientNotice(121, true, 5);
                   }
                 }
                 return var3;
@@ -172,11 +172,11 @@ final class AccountServiceResult {
           }
           if (var3 == 0 &&
             pe.field_e == 2) {
-            var4Lifetime1 = ll.correctedCurrentTimeMillis(1000) - DropTargetWidgetContainer.field_I;
+            var4Lifetime1 = BrowserCookieSupport.correctedCurrentTimeMillis(1000) - DropTargetWidgetContainer.field_I;
             var6Lifetime1 = (int)((-var4Lifetime1 + 10999L) / 1000L);
             if (var6Lifetime1 <= 0) {
               var3 = 2;
-              ja.a(121, true, 5);
+              ClientScreenState.configureClientNotice(121, true, 5);
             }
           }
           stackIn_31_0 = var3;

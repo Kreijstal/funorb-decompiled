@@ -29,7 +29,7 @@ final class sl {
           } else {
             if (!sl.a((byte) -40)) {
               SoftwareRasterizer.clearRaster();
-              ResearchScreen.a((byte) -79, 240, 320);
+              ResearchScreen.drawStartupLogoAnimation((byte) -79, 240, 320);
               AccountNameAvailabilityValidator.drawRasterToCanvas(0, param0, 0, (byte) 113);
             } else {
               if (q.field_Jb != 0) {

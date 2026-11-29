@@ -163,9 +163,9 @@ final class RandomAccessCacheFile {
         try {
           SquadMemberProfile.field_j = SquadMemberProfile.field_j + 1;
           if (BufferedSocket.field_k == -1 &&
-            -1 == ll.field_a) {
+            -1 == BrowserCookieSupport.field_a) {
             BufferedSocket.field_k = DisplayMode.field_j;
-            ll.field_a = MouseWheelInput.field_b;
+            BrowserCookieSupport.field_a = MouseWheelInput.field_b;
           }
           boolean decompiledFrameRemainder0 = true;
           if (param1 != null) {
@@ -201,17 +201,17 @@ final class RandomAccessCacheFile {
               ArchiveProvider.field_c = false;
             }
             ea.field_m = BufferedSocket.field_k;
-            lb.field_b = ll.field_a;
+            lb.field_b = BrowserCookieSupport.field_a;
           }
           if (!ArchiveProvider.field_c &&
             MusicPatch.field_l > SquadMemberProfile.field_j &&
-            ja.field_l) {
+            ClientScreenState.field_l) {
             SquadMemberProfile.field_j = 0;
-            lb.field_b = ll.field_a;
+            lb.field_b = BrowserCookieSupport.field_a;
             ea.field_m = BufferedSocket.field_k;
           }
           cc.field_j = param1;
-          ll.field_a = -1;
+          BrowserCookieSupport.field_a = -1;
           var2_intLifetime1 = 92 / ((param0 + 28) / 44);
           if (ArchiveProvider.field_c &&
             SquadMemberProfile.field_j == PacketBuffer.field_l) {

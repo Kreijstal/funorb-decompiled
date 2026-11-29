@@ -81,15 +81,15 @@ final class mh {
           SoftwareRasterizer.drawRectangleOutline(243, 197, 369, 143, 16777215);
           SoftwareRasterizer.fillRectangle(244, 198, 367, 141, 0);
           if (SquadInventory.field_f == null) {
-            if (null != ja.field_m) {
-              ja.field_m.drawParagraph(TextHotspotBounds.field_k, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
+            if (null != ClientScreenState.field_m) {
+              ClientScreenState.field_m.drawParagraph(TextHotspotBounds.field_k, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
             return;
           }
           var6 = SquadInventory.field_f[vi.field_q];
           if (var6 == null) {
-            if (null != ja.field_m) {
-              ja.field_m.drawParagraph(TextHotspotBounds.field_k, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
+            if (null != ClientScreenState.field_m) {
+              ClientScreenState.field_m.drawParagraph(TextHotspotBounds.field_k, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
           } else {
             var6.draw(245, 199);
@@ -106,7 +106,7 @@ final class mh {
               }
             }
           }
-          if (null != ja.field_m) {
+          if (null != ClientScreenState.field_m) {
             var2 = null;
             var5 = 0;
             var3Lifetime1 = var5;
@@ -123,7 +123,7 @@ final class mh {
               var5++;
             }
             if (var2 != null) {
-              ja.field_m.drawParagraph("Screenshot(s) " + (String) (var2) + " is/are the wrong size! Should be " + 365 + "<times>" + 139, 245, 199, 365, 139, 16737843, 0, 1, 1, 0);
+              ClientScreenState.field_m.drawParagraph("Screenshot(s) " + (String) (var2) + " is/are the wrong size! Should be " + 365 + "<times>" + 139, 245, 199, 365, 139, 16737843, 0, 1, 1, 0);
             }
           }
           if (param0 > -52) {

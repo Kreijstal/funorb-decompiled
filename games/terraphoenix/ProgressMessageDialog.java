@@ -79,7 +79,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               var6.addActionButton(8, AccountRegistrationPanel.field_V, (byte) 57);
             }
           } else {
-            var6.addActionButton(7, mi.field_i, (byte) -51);
+            var6.addActionButton(7, TextNameCredentials.field_i, (byte) -51);
           }
           this.replaceContent(var6, -108);
           return;

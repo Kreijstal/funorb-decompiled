@@ -51,14 +51,14 @@ final class sa {
     final static void a(int param0, int param1) {
         RuntimeException var2 = null;
         int var3 = 0;
-        ja var4 = null;
+        ClientScreenState var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = Terraphoenix.field_V;
         try {
-          var4 = (ja) (MusicPatchPcmStream.field_l.beginBackward(9272));
+          var4 = (ClientScreenState) (MusicPatchPcmStream.field_l.beginBackward(9272));
           while (var4 != null) {
             InteractiveWidget.a(var4, 0, param1);
-            var4 = (ja) (MusicPatchPcmStream.field_l.nextBackward((byte) -119));
+            var4 = (ClientScreenState) (MusicPatchPcmStream.field_l.nextBackward((byte) -119));
           }
           if (param0 == -336) {
             return;
@@ -306,7 +306,7 @@ final class sa {
             }
             if (param4) {
               var9.setColor(java.awt.Color.black);
-              var9.fillRect(0, 0, ja.field_j, WeightedCacheEntry.field_p);
+              var9.fillRect(0, 0, ClientScreenState.field_j, WeightedCacheEntry.field_p);
             }
             if (param3 == null) {
               param3 = new java.awt.Color(140, 17, 17);
@@ -328,11 +328,11 @@ final class sa {
               }
               var10.setColor(java.awt.Color.white);
               var10.drawString(param1, (304 - param1.length() * 6) / 2, 22);
-              var9.drawImage(ag.field_a, -152 + ja.field_j / 2, -18 + WeightedCacheEntry.field_p / 2, (java.awt.image.ImageObserver) null);
+              var9.drawImage(ag.field_a, -152 + ClientScreenState.field_j / 2, -18 + WeightedCacheEntry.field_p / 2, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6 = (Exception) (Object) decompiledCaughtException;
-              var7 = -152 + ja.field_j / 2;
+              var7 = -152 + ClientScreenState.field_j / 2;
               var8 = WeightedCacheEntry.field_p / 2 - 18;
               var9.setColor(param3);
               var9.drawRect(var7, var8, 303, 33);
@@ -349,7 +349,7 @@ final class sa {
             }
             var9.setFont(GzipDecompressor.field_e);
             var9.setColor(java.awt.Color.white);
-            var9.drawString(BattleState.field_o, ja.field_j / 2 - 6 * BattleState.field_o.length() / 2, -26 + WeightedCacheEntry.field_p / 2);
+            var9.drawString(BattleState.field_o, ClientScreenState.field_j / 2 - 6 * BattleState.field_o.length() / 2, -26 + WeightedCacheEntry.field_p / 2);
             return;
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

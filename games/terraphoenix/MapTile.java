@@ -400,7 +400,7 @@ final class MapTile {
           this.field_b = FullscreenFocusCanvas.field_f[this.field_b];
         }
         if (this.field_j >= 0) {
-          this.field_j = hb.field_h[this.field_j];
+          this.field_j = NumericNameCredentials.field_h[this.field_j];
           if (this.field_j > -1) {
             this.field_v = nc.field_a[this.field_j];
           }
@@ -808,7 +808,7 @@ final class MapTile {
                     k.field_f.setAsRasterTarget(0);
                   }
                 }
-                if (ll.field_c) {
+                if (BrowserCookieSupport.field_c) {
                   if (this.field_g >= 0) {
                     if (this.field_g % 4 == 0) {
                       var12Lifetime2 = 0;
@@ -904,7 +904,7 @@ final class MapTile {
               }
               ((Sprite) (var9)).drawSilhouette(0, 0, 0);
               k.field_f.setAsRasterTarget(0);
-              hb.field_n = var8 - 124;
+              NumericNameCredentials.field_n = var8 - 124;
               ug.field_b = param0 - 64;
               ((Sprite) (var9)).draw(param0 - 64, -124 + var8);
             }
@@ -1161,7 +1161,7 @@ final class MapTile {
                 }
                 SoftwareRasterizer.fillRectangleAlpha(param0 - 32, -16 + var8Lifetime1, 64, 32, var11_intLifetime1Lifetime2, 128);
               }
-              if (ll.field_c) {
+              if (BrowserCookieSupport.field_c) {
                 if (this.field_g >= 0) {
                   if (this.field_g % 4 != 0) {
                     if (var9Lifetime1 == null) {
@@ -1474,7 +1474,7 @@ final class MapTile {
             }
             ((Sprite) (var9Lifetime1)).drawSilhouette(0, 0, 0);
             k.field_f.setAsRasterTarget(param4 ^ 125);
-            hb.field_n = var8Lifetime1 - 124;
+            NumericNameCredentials.field_n = var8Lifetime1 - 124;
             ug.field_b = -64 + param0;
             ((Sprite) (var9Lifetime1)).draw(param0 - 64, var8Lifetime1 - 124);
           }

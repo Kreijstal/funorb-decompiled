@@ -342,7 +342,7 @@ final class AgeValidator extends TextFieldValidator {
           if (bd.field_k.status == 0) {
             return false;
           }
-          dupTemp$1 = ll.correctedCurrentTimeMillis(1000);
+          dupTemp$1 = BrowserCookieSupport.correctedCurrentTimeMillis(1000);
           bl.field_h = dupTemp$1;
           dm.field_c = dupTemp$1;
           if (1 != bd.field_k.status) {
@@ -359,7 +359,7 @@ final class AgeValidator extends TextFieldValidator {
               wf.field_n = stackIn_12_0;
               BitPacketBuffer.field_r = stackIn_12_0;
               var5.position = 0;
-              EditableTextField.a(BattleProjectile.field_v, -25563, TextFieldValidator.field_l, MessageKeys.field_d, hb.field_i);
+              EditableTextField.a(BattleProjectile.field_v, -25563, TextFieldValidator.field_l, MessageKeys.field_d, NumericNameCredentials.field_i);
               IntHashTable.a(-1, 0);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

@@ -77,7 +77,7 @@ abstract class GameShell extends GameApplet {
         int var4 = qh.field_d - 1;
         byte[] var5 = new byte[var4];
         LevelEditor.field_j.readCipheredBytes(0, var5, var4, 0);
-        PcmResampler.a(dg.a(false), var3 != 0, ll.a(0, var5), param0 + 118);
+        PcmResampler.a(dg.a(false), var3 != 0, BrowserCookieSupport.decodeCp1252Bytes(0, var5), param0 + 118);
     }
 
     final int reconnectAndResendRequests(byte param0) {
@@ -123,7 +123,7 @@ abstract class GameShell extends GameApplet {
         if (q.field_Gb) {
           return -1;
         }
-        int var2 = wj.a(true, 29398, AgeValidator.a(false), pb.a((byte) -47), this.field_o, this.field_r);
+        int var2 = GameLoginFlow.pollGameLogin(true, 29398, AgeValidator.a(false), pb.a((byte) -47), this.field_o, this.field_r);
         if (var2 == -1) {
           return -1;
         }
@@ -144,7 +144,7 @@ abstract class GameShell extends GameApplet {
         }
         k.a(var2, AsyncUrlDownload.field_d, false);
         q.field_Gb = true;
-        ah.field_z = 15000L + ll.correctedCurrentTimeMillis(1000);
+        ah.field_z = 15000L + BrowserCookieSupport.correctedCurrentTimeMillis(1000);
         return var2;
     }
 
@@ -202,7 +202,7 @@ abstract class GameShell extends GameApplet {
             }
           }
           if (var4 == 2) {
-            var5Lifetime1 = BattleProjectile.a(this.field_o, AgeValidator.a(false), cm.a(-125), 3, ab.b(-27737), SquadEquipmentScreen.b(3), pb.a((byte) -47));
+            var5Lifetime1 = BattleProjectile.pollAccountCreation(this.field_o, AgeValidator.a(false), cm.a(-125), 3, ab.b(-27737), SquadEquipmentScreen.getAccountFormName(3), pb.a((byte) -47));
             if (var5Lifetime1 != -1) {
               bi.a(var5Lifetime1, AsyncUrlDownload.field_d, RasterBuffer.field_a, -14);
               RasterBuffer.field_a = null;
@@ -218,7 +218,7 @@ abstract class GameShell extends GameApplet {
             if (param1) {
               q.field_Gb = false;
             } else {
-              var5Lifetime2 = wj.a(false, 29398, AgeValidator.a(false), pb.a((byte) -47), this.field_o, this.field_r);
+              var5Lifetime2 = GameLoginFlow.pollGameLogin(false, 29398, AgeValidator.a(false), pb.a((byte) -47), this.field_o, this.field_r);
               if (var5Lifetime2 != -1) {
                 if (0 == var5Lifetime2) {
                   pf.field_c = SpriteState.field_y;
@@ -234,7 +234,7 @@ abstract class GameShell extends GameApplet {
           }
           if (var4 == 4) {
             if (DelegatingCanvas.field_c) {
-              SquadInventory.a(dg.a(false), true);
+              SquadInventory.clearSessionAndReloadPage(dg.a(false), true);
             } else {
               q.field_Jb = 10;
               ResizableModalDialog.field_R = true;
@@ -252,7 +252,7 @@ abstract class GameShell extends GameApplet {
             StrongCacheEntry.openServerListPage(dg.a(false), -65);
           }
           if (8 == var4) {
-            SquadInventory.a(dg.a(false), true);
+            SquadInventory.clearSessionAndReloadPage(dg.a(false), true);
           }
           if (var4 == 9) {
             MapTile.openSupportPage(23943, dg.a(false));
@@ -342,15 +342,15 @@ abstract class GameShell extends GameApplet {
         if (ra.c((byte) 66)) {
           var3 = 1200 * BitPacketBuffer.getTicksPerSecond((byte) -127);
           if (this.field_q ||
-            !(var3 >= ResearchScreen.a((byte) -5)) &&
-            !(var3 >= wj.a(-127))) {
+            !(var3 >= ResearchScreen.getDialogTop((byte) -5)) &&
+            !(var3 >= GameLoginFlow.getDialogBottom(-127))) {
             this.field_q = false;
             WidgetContainer.g(-17464);
             UiWidget.c((byte) 127);
             k.a(2, DisplayNameSelectionPanel.field_F, false);
             ByteStorage.a((byte) -107);
             q.field_Gb = true;
-            ah.field_z = ll.correctedCurrentTimeMillis(1000) + 15000L;
+            ah.field_z = BrowserCookieSupport.correctedCurrentTimeMillis(1000) + 15000L;
           }
         }
         if (IntrusiveDeque.field_f == -1 ||
@@ -366,7 +366,7 @@ abstract class GameShell extends GameApplet {
           }
           if (-1 != IntrusiveDeque.field_f &&
             IntrusiveDeque.field_f != 0) {
-            ah.field_z = 15000L + ll.correctedCurrentTimeMillis(1000);
+            ah.field_z = 15000L + BrowserCookieSupport.correctedCurrentTimeMillis(1000);
           }
         }
         if (-1 != IntrusiveDeque.field_f &&
@@ -416,7 +416,7 @@ abstract class GameShell extends GameApplet {
         if ((IntrusiveDeque.field_f != -1 &&
           IntrusiveDeque.field_f != 0 ||
           FullscreenNoticeType.a((byte) 91)) &&
-          ah.field_z <= ll.correctedCurrentTimeMillis(1000)) {
+          ah.field_z <= BrowserCookieSupport.correctedCurrentTimeMillis(1000)) {
           q.field_Gb = false;
           if (-1 != IntrusiveDeque.field_f &&
             IntrusiveDeque.field_f != 0) {

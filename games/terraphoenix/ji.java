@@ -55,14 +55,14 @@ final class ji extends IntrusiveNode {
         var4 = Terraphoenix.field_V;
         try {
           var3_int = -param2.field_Mb + param1.field_Mb;
-          if (param1.field_Eb == ml.field_t) {
+          if (param1.field_Eb == AlternateNumericNameCredentials.field_t) {
             var3_int -= 200;
           } else {
             if (param1.field_Eb == null) {
               var3_int += 200;
             }
           }
-          if (param2.field_Eb == ml.field_t) {
+          if (param2.field_Eb == AlternateNumericNameCredentials.field_t) {
             var3_int += 200;
           } else {
             if (null == param2.field_Eb) {
@@ -118,7 +118,7 @@ final class ji extends IntrusiveNode {
             MessageKeys.field_d = param12;
             wa.field_t = param5;
             SoundCache.field_g = param7;
-            hb.field_i = param10;
+            NumericNameCredentials.field_i = param10;
             if (null == SoundCache.field_g.field_m) {
               return;
             }
@@ -191,12 +191,12 @@ final class ji extends IntrusiveNode {
         }
     }
 
-    final static nb a(int param0, String param1, boolean param2, String param3) {
+    final static LoginCredentials a(int param0, String param1, boolean param2, String param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
         CharSequence var7 = null;
-        nb stackIn_4_0 = null;
+        LoginCredentials stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;

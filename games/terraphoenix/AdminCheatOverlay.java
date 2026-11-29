@@ -232,9 +232,9 @@ final class AdminCheatOverlay {
                         param0 = 320;
                         param0 = 32;
                         param2 += 32;
-                        nb.field_d[0].draw(param0, param2 - 16);
+                        LoginCredentials.field_d[0].draw(param0, param2 - 16);
                         param2 = param2 + 13 * (sj.a(16777215, param1 ^ 20, param2, 608, 14, param0 + 48, o.field_a[1], 0) + 1);
-                        nb.field_d[1].draw(param0, param2 - 16);
+                        LoginCredentials.field_d[1].draw(param0, param2 - 16);
                         param2 = param2 + (1 + sj.a(16777215, 20, param2, 608, 14, param0 + 48, o.field_a[2], 0)) * 13;
                         param2 = param2 + 13 * (sj.a(16777215, 20, param2, 608, 14, param0 + 48, o.field_a[3], 0) + 1);
                         param2 = param2 + (sj.a(16777215, 20, param2, 608, 14, param0 + 48, o.field_a[4], 0) + 1) * 13;

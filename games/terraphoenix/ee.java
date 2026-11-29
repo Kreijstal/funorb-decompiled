@@ -318,7 +318,7 @@ final class ee {
             }
             StandardContentDialog.field_gb = 1;
             var3 = var1.readString(-1);
-            ml.field_t = ((String) (var3)).intern();
+            AlternateNumericNameCredentials.field_t = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(-16384);
             ve.a(2, var4);
             return;

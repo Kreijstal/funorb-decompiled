@@ -57,7 +57,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             !ArchiveSourceManager.field_f) {
             IntrusiveNodeHashTable.field_e = true;
             if (AsyncUrlDownload.field_f &&
-              ll.correctedCurrentTimeMillis(1000) - SpriteState.field_x > 1000L) {
+              BrowserCookieSupport.correctedCurrentTimeMillis(1000) - SpriteState.field_x > 1000L) {
               var2 = param0.getClipBounds();
               if (var2 != null) {
                 if (var2.width < AchievementNotification.field_i) {
@@ -305,13 +305,13 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 }
                 oa.recordMaximumHeapMegabytes((byte) -119);
                 this.d(0);
-                k.field_f = bi.a(ja.field_j, -126, WeightedCacheEntry.field_p, (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_G));
+                k.field_f = bi.a(ClientScreenState.field_j, -126, WeightedCacheEntry.field_p, (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_G));
                 this.initializeClient(-120);
                 ea.field_k = qc.a(-1);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (DisplayNameSelectionPanel.field_M != 0L) {
-                    stackIn_103_0 = compareLongs(DisplayNameSelectionPanel.field_M, ll.correctedCurrentTimeMillis(1000));
+                    stackIn_103_0 = compareLongs(DisplayNameSelectionPanel.field_M, BrowserCookieSupport.correctedCurrentTimeMillis(1000));
                     decompiledFrameRemainder0 = (var5 == 0);
                     if ((decompiledFrameRemainder0) &&
                       (stackIn_103_0 <= 0)) {
@@ -506,7 +506,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException decompiledCaughtException = null;
         java.awt.Insets var6 = null;
         try {
-          var2_long = ll.correctedCurrentTimeMillis(param0 + 1000);
+          var2_long = BrowserCookieSupport.correctedCurrentTimeMillis(param0 + 1000);
           var4 = bb.field_f[FullscreenFocusCanvas.field_b];
           bb.field_f[FullscreenFocusCanvas.field_b] = var2_long;
           if (var4 != 0L &&
@@ -523,7 +523,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (50 < fieldTemp$1) {
             IntrusiveNodeHashTable.field_e = true;
             q.field_Db = q.field_Db - 50;
-            DisplayNameSelectionPanel.field_G.setSize(ja.field_j, WeightedCacheEntry.field_p);
+            DisplayNameSelectionPanel.field_G.setSize(ClientScreenState.field_j, WeightedCacheEntry.field_p);
             DisplayNameSelectionPanel.field_G.setVisible(true);
             if (null != ContentTransitionDialog.field_W &&
               MouseWheelInput.field_e == null) {
@@ -552,7 +552,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         Throwable decompiledCaughtException = null;
         Object var6 = null;
         try {
-          var2_long = ll.correctedCurrentTimeMillis(1000);
+          var2_long = BrowserCookieSupport.correctedCurrentTimeMillis(1000);
           var4 = MouseWheelInput.field_d[o.field_b];
           MouseWheelInput.field_d[o.field_b] = var2_long;
           if (var4 != 0L &&
@@ -583,7 +583,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           return;
         }
         try {
-          DisplayNameSelectionPanel.field_M = ll.correctedCurrentTimeMillis(1000);
+          DisplayNameSelectionPanel.field_M = BrowserCookieSupport.correctedCurrentTimeMillis(1000);
           BattleProjectile.sleepMillis((byte) -113, 5000L);
           ModalDialogHost.field_K = null;
           this.shutdownApplet(true, false);
@@ -658,7 +658,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             return;
           }
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) DisplayNameSelectionPanel.field_G));
-          DisplayNameSelectionPanel.field_G.setSize(ja.field_j, WeightedCacheEntry.field_p);
+          DisplayNameSelectionPanel.field_G.setSize(ClientScreenState.field_j, WeightedCacheEntry.field_p);
           DisplayNameSelectionPanel.field_G.setVisible(true);
           if (var2 == ContentTransitionDialog.field_W) {
             var3 = ContentTransitionDialog.field_W.getInsets();
@@ -675,7 +675,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           ProxyAuthenticationRequiredException.field_d = true;
           IntrusiveNodeHashTable.field_e = true;
           ai.field_h = false;
-          SpriteState.field_x = ll.correctedCurrentTimeMillis(1000);
+          SpriteState.field_x = BrowserCookieSupport.correctedCurrentTimeMillis(1000);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -690,7 +690,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           return;
         }
         try {
-          DisplayNameSelectionPanel.field_M = ll.correctedCurrentTimeMillis(1000) + 4000L;
+          DisplayNameSelectionPanel.field_M = BrowserCookieSupport.correctedCurrentTimeMillis(1000) + 4000L;
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "eh.stop()");
         }
@@ -773,7 +773,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               }
               MusicPatchEnvelope.field_f = this;
               ng.field_v = 0;
-              ja.field_j = param4;
+              ClientScreenState.field_j = param4;
               AchievementNotification.field_i = param4;
               WeightedCacheEntry.field_p = param6;
               dj.field_a = param6;

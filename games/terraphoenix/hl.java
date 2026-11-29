@@ -11,8 +11,8 @@ final class hl {
 
     final static void a(byte param0, String param1, String param2) {
         try {
-          if (nb.field_b != null) {
-            nb.field_b.closeDialog((byte) -126);
+          if (LoginCredentials.field_b != null) {
+            LoginCredentials.field_b.closeDialog((byte) -126);
           }
           mb.field_s = new LoginPanel(param2, param1, false, true, true);
           if (param0 != -93) {

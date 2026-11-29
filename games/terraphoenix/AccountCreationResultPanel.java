@@ -126,7 +126,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var5.addListenerButton((byte) 23, (WidgetEventListener) (this), rj.field_e);
             }
             if (3 == param0.statusCode) {
-              var5.addActionButton(7, mi.field_i, (byte) 118);
+              var5.addActionButton(7, TextNameCredentials.field_i, (byte) 118);
             } else {
               if (param0.statusCode == 6) {
                 var5.addActionButton(9, GrowableIntArray.field_b, (byte) -117);

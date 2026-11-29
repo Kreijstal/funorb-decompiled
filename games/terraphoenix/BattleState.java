@@ -309,13 +309,13 @@ final class BattleState {
         }
     }
 
-    final static void a(byte param0) {
+    final static void showFullscreenFocusNotice(byte param0) {
         if (!ValidatedTextField.p(86)) {
           return;
         }
         try {
           int var1_int = -25 / ((param0 - 65) / 50);
-          ja.a(-110, false, 4);
+          ClientScreenState.configureClientNotice(-110, false, 4);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "e.L(" + param0 + ')');
         }
@@ -1241,7 +1241,7 @@ final class BattleState {
                   DisplayMode.field_j <= 354 &&
                   var4 >= 50 &&
                   80 >= var4 &&
-                  var5_ref.field_c < var5_ref.a(true) &&
+                  var5_ref.field_c < var5_ref.getMagazineCapacity(true) &&
                   var5_ref.field_g != 6 &&
                   var5_ref.field_g != 7) {
                   param0.field_Eb = new String[1];
@@ -1250,7 +1250,7 @@ final class BattleState {
                   if (decompiledFrameRemainder0) {
                     var6Lifetime2 = 14;
                     if (var6Lifetime2 <= this.field_q.field_jb) {
-                      var5_ref.a(0);
+                      var5_ref.refillEquipmentAmmunition(0);
                       MusicPatch.playIndexedSoundEffectWithIntGuard(120, od.field_c[var5_ref.field_g].field_n);
                       this.field_q.field_jb = this.field_q.field_jb - var6Lifetime2;
                       this.field_q.updateNearbyEnemyReactions(var6Lifetime2, (byte) -116);
@@ -1328,7 +1328,7 @@ final class BattleState {
                   !(DisplayMode.field_j <= 511) ||
                   var4 < 50 ||
                   var4 > 80 ||
-                  !(var5_refLifetime1.field_c < var5_refLifetime1.a(true)) ||
+                  !(var5_refLifetime1.field_c < var5_refLifetime1.getMagazineCapacity(true)) ||
                   var5_refLifetime1.field_g == 6 ||
                   7 == var5_refLifetime1.field_g) {
                   if (this.field_N == 1) {
@@ -1382,7 +1382,7 @@ final class BattleState {
                       if (this.field_N == 1) {
                         var6Lifetime3 = 14;
                         if (this.field_q.field_jb >= var6Lifetime3) {
-                          var5_refLifetime1.a(0);
+                          var5_refLifetime1.refillEquipmentAmmunition(0);
                           MusicPatch.playIndexedSoundEffectWithIntGuard(25, od.field_c[var5_refLifetime1.field_g].field_n);
                           this.field_q.field_jb = this.field_q.field_jb - var6Lifetime3;
                           this.field_q.updateNearbyEnemyReactions(var6Lifetime3, (byte) -117);
@@ -1397,7 +1397,7 @@ final class BattleState {
                   if (this.field_N == 1) {
                     var6Lifetime3 = 14;
                     if (this.field_q.field_jb >= var6Lifetime3) {
-                      var5_refLifetime1.a(0);
+                      var5_refLifetime1.refillEquipmentAmmunition(0);
                       MusicPatch.playIndexedSoundEffectWithIntGuard(25, od.field_c[var5_refLifetime1.field_g].field_n);
                       this.field_q.field_jb = this.field_q.field_jb - var6Lifetime3;
                       this.field_q.updateNearbyEnemyReactions(var6Lifetime3, (byte) -117);
@@ -1556,7 +1556,7 @@ final class BattleState {
             var4_ref_oh = this.field_q.field_nb;
             if (od.field_c[var4_ref_oh.field_g].field_o > var4_ref_oh.field_c &&
               this.field_q.field_jb >= var3_intLifetime1) {
-              var4_ref_oh.a(0);
+              var4_ref_oh.refillEquipmentAmmunition(0);
               MusicPatch.playIndexedSoundEffectWithIntGuard(73, od.field_c[var4_ref_oh.field_g].field_n);
               this.field_q.field_jb = this.field_q.field_jb - var3_intLifetime1;
               this.field_q.updateNearbyEnemyReactions(var3_intLifetime1, (byte) -111);
@@ -3150,7 +3150,7 @@ final class BattleState {
         int var10Lifetime3;
         var12 = Terraphoenix.field_V;
         try {
-          ja.field_i = 7;
+          ClientScreenState.field_i = 7;
           SquadInventory.field_c = 32;
           ProxyAuthenticationRequiredException.field_g = 20;
           TextHotspotBounds.field_m.bindAsRenderTarget();
@@ -3168,10 +3168,10 @@ final class BattleState {
                   while (true) {
                     stackIn_210_0 = stackIn_209_0.field_Z;
                     if (stackIn_210_0.field_b != null) {
-                      this.units[var6].field_Z.field_b = this.units[var6].field_Z.field_b.a(this.field_e.field_l, param1.field_I, 8);
+                      this.units[var6].field_Z.field_b = this.units[var6].field_Z.field_b.consumeAmmunitionReplacements(this.field_e.field_l, param1.field_I, 8);
                     }
                     if (null != this.units[var6].field_Z.field_A) {
-                      this.units[var6].field_Z.field_A = this.units[var6].field_Z.field_A.a(this.field_e.field_l, param1.field_I, 8);
+                      this.units[var6].field_Z.field_A = this.units[var6].field_Z.field_A.consumeAmmunitionReplacements(this.field_e.field_l, param1.field_I, 8);
                     }
                     while (true) {
                       var6++;
@@ -3205,10 +3205,10 @@ final class BattleState {
                 if (var12 != 0) {
                   while (true) {
                     if (stackIn_210_0.field_b != null) {
-                      this.units[var6].field_Z.field_b = this.units[var6].field_Z.field_b.a(this.field_e.field_l, param1.field_I, 8);
+                      this.units[var6].field_Z.field_b = this.units[var6].field_Z.field_b.consumeAmmunitionReplacements(this.field_e.field_l, param1.field_I, 8);
                     }
                     if (null != this.units[var6].field_Z.field_A) {
-                      this.units[var6].field_Z.field_A = this.units[var6].field_Z.field_A.a(this.field_e.field_l, param1.field_I, 8);
+                      this.units[var6].field_Z.field_A = this.units[var6].field_Z.field_A.consumeAmmunitionReplacements(this.field_e.field_l, param1.field_I, 8);
                     }
                     while (true) {
                       var6++;
@@ -3240,10 +3240,10 @@ final class BattleState {
                         if (this.units[var6].field_Z != null) {
                           if ((param1.field_Bb != 12)) {
                             if (null != this.units[var6].field_Z.field_b) {
-                              this.units[var6].field_Z.field_b = this.units[var6].field_Z.field_b.a(this.field_e.field_l, param1.field_I, 8);
+                              this.units[var6].field_Z.field_b = this.units[var6].field_Z.field_b.consumeAmmunitionReplacements(this.field_e.field_l, param1.field_I, 8);
                             }
                             if ((this.units[var6].field_Z.field_A != null)) {
-                              this.units[var6].field_Z.field_A = this.units[var6].field_Z.field_A.a(this.field_e.field_l, param1.field_I, 8);
+                              this.units[var6].field_Z.field_A = this.units[var6].field_Z.field_A.consumeAmmunitionReplacements(this.field_e.field_l, param1.field_I, 8);
                             }
                           }
                           decompiledFrameRemainder2 = false;
@@ -3386,10 +3386,10 @@ final class BattleState {
                             stackIn_209_0 = this.units[var6];
                             stackIn_210_0 = stackIn_209_0.field_Z;
                             if (stackIn_210_0.field_b != null) {
-                              this.units[var6].field_Z.field_b = this.units[var6].field_Z.field_b.a(this.field_e.field_l, param1.field_I, 8);
+                              this.units[var6].field_Z.field_b = this.units[var6].field_Z.field_b.consumeAmmunitionReplacements(this.field_e.field_l, param1.field_I, 8);
                             }
                             if (null != this.units[var6].field_Z.field_A) {
-                              this.units[var6].field_Z.field_A = this.units[var6].field_Z.field_A.a(this.field_e.field_l, param1.field_I, 8);
+                              this.units[var6].field_Z.field_A = this.units[var6].field_Z.field_A.consumeAmmunitionReplacements(this.field_e.field_l, param1.field_I, 8);
                             }
                           }
                         }
@@ -3399,10 +3399,10 @@ final class BattleState {
                         stackIn_209_0 = this.units[var6];
                         stackIn_210_0 = stackIn_209_0.field_Z;
                         if (stackIn_210_0.field_b != null) {
-                          this.units[var6].field_Z.field_b = this.units[var6].field_Z.field_b.a(this.field_e.field_l, param1.field_I, 8);
+                          this.units[var6].field_Z.field_b = this.units[var6].field_Z.field_b.consumeAmmunitionReplacements(this.field_e.field_l, param1.field_I, 8);
                         }
                         if (null != this.units[var6].field_Z.field_A) {
-                          this.units[var6].field_Z.field_A = this.units[var6].field_Z.field_A.a(this.field_e.field_l, param1.field_I, 8);
+                          this.units[var6].field_Z.field_A = this.units[var6].field_Z.field_A.consumeAmmunitionReplacements(this.field_e.field_l, param1.field_I, 8);
                         }
                       }
                     }
@@ -3515,11 +3515,11 @@ final class BattleState {
                 if ((this.units[var6].field_Z != null) &&
                   (decompiledFrameRemainder0 = (param1.field_Bb != 12))) {
                   if (this.units[var6].field_Z.field_b != null) {
-                    this.units[var6].field_Z.field_b = this.units[var6].field_Z.field_b.a(this.field_e.field_l, param1.field_I, 8);
+                    this.units[var6].field_Z.field_b = this.units[var6].field_Z.field_b.consumeAmmunitionReplacements(this.field_e.field_l, param1.field_I, 8);
                   }
                   decompiledFrameRemainder0 = (this.units[var6].field_Z.field_A != null);
                   if (decompiledFrameRemainder0) {
-                    this.units[var6].field_Z.field_A = this.units[var6].field_Z.field_A.a(this.field_e.field_l, param1.field_I, 8);
+                    this.units[var6].field_Z.field_A = this.units[var6].field_Z.field_A.consumeAmmunitionReplacements(this.field_e.field_l, param1.field_I, 8);
                     decompiledFrameRemainder0 = (var12 != 0);
                   }
                 }
@@ -3972,15 +3972,15 @@ final class BattleState {
                 break;
               }
               if (stackIn_573_0 != null) {
-                var9_ref = hb.field_p[0];
+                var9_ref = NumericNameCredentials.field_p[0];
                 if (var8_ref_dl.unit != null &&
                   ~eg.field_p == ~var7Lifetime1) {
                   if (null != var8_ref_dl.unit.field_Z) {
-                    var9_ref = hb.field_p[2];
+                    var9_ref = NumericNameCredentials.field_p[2];
                   } else {
                     if (1 == var8_ref_dl.unit.field_C) {
                       if (var8_ref_dl.unit.field_k) {
-                        var9_ref = hb.field_p[1];
+                        var9_ref = NumericNameCredentials.field_p[1];
                       }
                     } else {
                       var9_ref = null;
@@ -3989,10 +3989,10 @@ final class BattleState {
                 }
                 if (this.field_L != 0 &&
                   ~eg.field_p == ~var7Lifetime1) {
-                  var9_ref = hb.field_p[1];
+                  var9_ref = NumericNameCredentials.field_p[1];
                 }
                 boolean decompiledFrameRemainder1 = true;
-                if (var9_ref == hb.field_p[1] &&
+                if (var9_ref == NumericNameCredentials.field_p[1] &&
                   this.field_q != null) {
                   var10_int = this.field_q.field_U;
                   var11_int = this.field_q.field_ab;
@@ -4028,7 +4028,7 @@ final class BattleState {
                     this.map.drawOutlinedBattleLabel(-36 + var6Lifetime1 - 48 * var7Lifetime1, 16711680, var4Lifetime1, -2, ta.field_a);
                   }
                 }
-                if (hb.field_p[0] == var9_ref &&
+                if (NumericNameCredentials.field_p[0] == var9_ref &&
                   var7Lifetime1 == eg.field_p && (var8_ref_dl.field_z ||
                   !var8_ref_dl.field_d)) {
                   if (var8_ref_dl.field_v == 4) {
@@ -4054,7 +4054,7 @@ final class BattleState {
               var6Lifetime1Lifetime1 = var6Lifetime1Lifetime1 + 16 * (TextLayout.field_e + ProxySocketConnector.field_i);
               var7Lifetime1Lifetime1 = this.field_q.field_N;
               if (AccountRequestState.field_d > 0) {
-                var8_ref_ci = hb.field_p[3];
+                var8_ref_ci = NumericNameCredentials.field_p[3];
                 var9 = (int)(24.0 + Math.sin(mm.field_f) * 24.0);
                 ve.a(var8_ref_ci, -5353, var7Lifetime1Lifetime1 * 144 + var9, var6Lifetime1Lifetime1 + (-(var7Lifetime1Lifetime1 * 48) - var9), var4Lifetime1Lifetime1 - 24);
                 var9 = (int)(Math.cos(mm.field_f) * 24.0 + 24.0);
@@ -4069,7 +4069,7 @@ final class BattleState {
                 }
                 ((LevelMap) (Object) stackIn_156_0).drawOutlinedBattleLabel(stackIn_156_1, stackIn_157_2, var4Lifetime1Lifetime1, -2, Integer.toString(var10_int));
                 if (var19 != 0) {
-                  var8_ref_ci = hb.field_p[3];
+                  var8_ref_ci = NumericNameCredentials.field_p[3];
                   var9 = (int)(24.0 + Math.sin(mm.field_f) * 24.0);
                   ve.a(var8_ref_ci, -5353, var9 + var7Lifetime1Lifetime1 * 144, -(48 * var7Lifetime1Lifetime1) + (var6Lifetime1Lifetime1 - var9), var4Lifetime1Lifetime1 - 24);
                   var9 = (int)(24.0 + 24.0 * Math.cos(mm.field_f));
@@ -4077,7 +4077,7 @@ final class BattleState {
                   this.map.drawOutlinedBattleLabel(-(48 * var7Lifetime1Lifetime1) + (-24 + var6Lifetime1Lifetime1), 16711680, var4Lifetime1Lifetime1, -2, rj.field_f);
                 }
               } else {
-                var8_ref_ci = hb.field_p[3];
+                var8_ref_ci = NumericNameCredentials.field_p[3];
                 var9 = (int)(24.0 + Math.sin(mm.field_f) * 24.0);
                 ve.a(var8_ref_ci, -5353, var9 + var7Lifetime1Lifetime1 * 144, -(48 * var7Lifetime1Lifetime1) + (var6Lifetime1Lifetime1 - var9), var4Lifetime1Lifetime1 - 24);
                 var9 = (int)(24.0 + 24.0 * Math.cos(mm.field_f));
@@ -4146,7 +4146,7 @@ final class BattleState {
               ic.field_t.draw(0, var8);
               var9 = 0;
               while (7 > var9) {
-                stackIn_753_0 = nb.field_d;
+                stackIn_753_0 = LoginCredentials.field_d;
                 stackIn_753_1 = ~(28 * var9 + 97);
                 stackIn_753_2 = ~this.field_y;
                 if (var19 != 0) {
@@ -4207,15 +4207,15 @@ final class BattleState {
                               }
                             }
                           }
-                          if (0 < ((EquipmentInstance) (var9_refLifetime2)).a(true)) {
-                            var10_int = 73 / ((EquipmentInstance) (var9_refLifetime2)).a(true);
+                          if (0 < ((EquipmentInstance) (var9_refLifetime2)).getMagazineCapacity(true)) {
+                            var10_int = 73 / ((EquipmentInstance) (var9_refLifetime2)).getMagazineCapacity(true);
                             if (var10_int < 1) {
                               var10_int = 1;
                             }
                             if (1 <= var10_int) {
                               var12Lifetime2 = 1;
-                              while (!(var12Lifetime2 > ((EquipmentInstance) (var9_refLifetime2)).a(true))) {
-                                var11_intLifetime1 = (int)(((double)(-var12Lifetime2) + (double)((EquipmentInstance) (var9_refLifetime2)).a(param0) / 2.0) * (double)var10_int + (double)(var8 + 47));
+                              while (!(var12Lifetime2 > ((EquipmentInstance) (var9_refLifetime2)).getMagazineCapacity(true))) {
+                                var11_intLifetime1 = (int)(((double)(-var12Lifetime2) + (double)((EquipmentInstance) (var9_refLifetime2)).getMagazineCapacity(param0) / 2.0) * (double)var10_int + (double)(var8 + 47));
                                 stackIn_329_0 = 314;
                                 stackIn_329_1 = var11_intLifetime1;
                                 stackIn_329_2 = 4;
@@ -4249,13 +4249,13 @@ final class BattleState {
                             AccountRequestState.field_f.drawRightAligned(var10_int + "%", 449, 80 + var8, 16777215, -1);
                             if (6 != ((EquipmentInstance) (var9_refLifetime2)).field_g &&
                               7 != ((EquipmentInstance) (var9_refLifetime2)).field_g &&
-                              ((EquipmentInstance) (var9_refLifetime2)).field_c < ((EquipmentInstance) (var9_refLifetime2)).a(true)) {
-                              nb.field_d[7].draw(324, 50 + var8);
+                              ((EquipmentInstance) (var9_refLifetime2)).field_c < ((EquipmentInstance) (var9_refLifetime2)).getMagazineCapacity(true)) {
+                              LoginCredentials.field_d[7].draw(324, 50 + var8);
                               if (DisplayMode.field_j >= 324 &&
                                 DisplayMode.field_j <= 354 &&
                                 MouseWheelInput.field_b >= var8 + 50 &&
                                 80 + var8 >= MouseWheelInput.field_b) {
-                                nb.field_d[15].draw(324, 50 + var8);
+                                LoginCredentials.field_d[15].draw(324, 50 + var8);
                               }
                               if (((EquipmentInstance) (var9_refLifetime2)).field_c <= 0 &&
                                 mm.field_f <= 3.14) {
@@ -4300,15 +4300,15 @@ final class BattleState {
                             SoftwareRasterizer.drawRectangleOutline(1 + var10_int, var8 + 11, 71, 71, 16711680);
                           }
                         }
-                        if (0 < ((EquipmentInstance) (var9_refLifetime2)).a(true)) {
-                          var11_intLifetime1 = 73 / ((EquipmentInstance) (var9_refLifetime2)).a(true);
+                        if (0 < ((EquipmentInstance) (var9_refLifetime2)).getMagazineCapacity(true)) {
+                          var11_intLifetime1 = 73 / ((EquipmentInstance) (var9_refLifetime2)).getMagazineCapacity(true);
                           if (var11_intLifetime1 < 1) {
                             var11_intLifetime1 = 1;
                           }
                           if (1 <= var11_intLifetime1) {
                             var13Lifetime1 = 1;
-                            while (!(((EquipmentInstance) (var9_refLifetime2)).a(true) < var13Lifetime1)) {
-                              var12Lifetime2 = (int)((double)(var8 + 47) + ((double)(-var13Lifetime1) + (double)((EquipmentInstance) (var9_refLifetime2)).a(true) / 2.0) * (double)var11_intLifetime1);
+                            while (!(((EquipmentInstance) (var9_refLifetime2)).getMagazineCapacity(true) < var13Lifetime1)) {
+                              var12Lifetime2 = (int)((double)(var8 + 47) + ((double)(-var13Lifetime1) + (double)((EquipmentInstance) (var9_refLifetime2)).getMagazineCapacity(true) / 2.0) * (double)var11_intLifetime1);
                               stackIn_426_0 = var10_int + 4;
                               stackIn_426_1 = var12Lifetime2;
                               stackIn_426_2 = 4;
@@ -4333,8 +4333,8 @@ final class BattleState {
                           }
                           if (((EquipmentInstance) (var9_refLifetime2)).field_g != 6 &&
                             ((EquipmentInstance) (var9_refLifetime2)).field_g != 7 &&
-                            ((EquipmentInstance) (var9_refLifetime2)).field_c < ((EquipmentInstance) (var9_refLifetime2)).a(true)) {
-                            nb.field_d[7].draw(478, var8 + 50);
+                            ((EquipmentInstance) (var9_refLifetime2)).field_c < ((EquipmentInstance) (var9_refLifetime2)).getMagazineCapacity(true)) {
+                            LoginCredentials.field_d[7].draw(478, var8 + 50);
                             if (((EquipmentInstance) (var9_refLifetime2)).field_c <= 0 &&
                               3.14 >= mm.field_f) {
                               SoftwareRasterizer.fillRectangleAlpha(478, var8 + 50, 30, 30, 16711680, 128);
@@ -4342,7 +4342,7 @@ final class BattleState {
                                 -464 + (508 + var10_int) >= DisplayMode.field_j &&
                                 MouseWheelInput.field_b >= (var8 + 50) &&
                                 MouseWheelInput.field_b <= (var8 + 80)) {
-                                nb.field_d[15].draw(478, var8 + 50);
+                                LoginCredentials.field_d[15].draw(478, var8 + 50);
                               }
                             }
                           }
@@ -9550,7 +9550,7 @@ final class BattleState {
                 }
                 case 567: {
                     try {
-                        stackIn_568_0 = ja.field_n;
+                        stackIn_568_0 = ClientScreenState.field_n;
                         statePc = 568;
                         continue scanLoop1;
                     } catch (Throwable stateCaught_567) {
@@ -9570,7 +9570,7 @@ final class BattleState {
                         } else {
                             /* Inlined CFG state: 569. */
                             {
-                                ja.field_n = ja.field_n - 1;
+                                ClientScreenState.field_n = ClientScreenState.field_n - 1;
                                 statePc = 571;
                                 continue scanLoop1;
                             }

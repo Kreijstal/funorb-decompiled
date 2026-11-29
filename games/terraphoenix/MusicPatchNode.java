@@ -39,7 +39,7 @@ final class MusicPatchNode extends IntrusiveNode {
     }
 
     final static void a(byte param0, int param1, int param2) {
-        ll.field_a = param1;
+        BrowserCookieSupport.field_a = param1;
         BufferedSocket.field_k = param2;
         if (param0 > -110) {
           MusicPatchNode.clearStaticReferences(-18);
@@ -74,7 +74,7 @@ final class MusicPatchNode extends IntrusiveNode {
           var1_int = jh.field_m;
           var2 = 0;
           if (2 == pe.field_e) {
-            var3_long = -DropTargetWidgetContainer.field_I + ll.correctedCurrentTimeMillis(1000);
+            var3_long = -DropTargetWidgetContainer.field_I + BrowserCookieSupport.correctedCurrentTimeMillis(1000);
             var2 = (int)((10999L - var3_long) / 1000L);
             if (var2 < 0) {
               var2 = 0;

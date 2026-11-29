@@ -44,9 +44,9 @@ final class ByteArrayPoolSupport {
               var10 = var12;
               var6 = var10;
               if (var3 != 1) {
-                var7 = wj.field_c;
+                var7 = GameLoginFlow.field_c;
                 synchronized (var7) {
-                  wj.field_c.decompress(var9, 10, var12);
+                  GameLoginFlow.field_c.decompress(var9, 10, var12);
                 }
               } else {
                 Bzip2Decompressor.decompress(var12, var5_int, param1, var4, 9);

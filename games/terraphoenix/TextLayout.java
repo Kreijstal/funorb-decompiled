@@ -438,7 +438,7 @@ abstract class TextLayout {
           NameSuggestionsPanel.g((byte) -3);
           if (param2.field_I > 0 &&
             param2.field_f != null) {
-            QuickChatMenu.a((byte) 87);
+            QuickChatMenu.clearFacePriorityCounts((byte) 87);
           }
           DisplayNameSelectionPanel.field_I = 0;
           var8 = 0;
@@ -453,11 +453,11 @@ abstract class TextLayout {
             if (var19 == 0) {
               if (stackIn_11_0) {
                 var12 = MusicPatchEnvelope.field_l[var9];
-                var13 = nb.field_c[var9];
+                var13 = LoginCredentials.field_c[var9];
                 var14 = MusicPatchEnvelope.field_l[var10] - var12;
                 var15 = -var12 + MusicPatchEnvelope.field_l[var11];
-                var16 = nb.field_c[var10] - var13;
-                var17 = nb.field_c[var11] - var13;
+                var16 = LoginCredentials.field_c[var10] - var13;
+                var17 = LoginCredentials.field_c[var11] - var13;
               }
               if (!stackIn_11_0 ||
                 !(0 <= -(var16 * var15) + var14 * var17)) {

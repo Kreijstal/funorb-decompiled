@@ -60,7 +60,7 @@ final class fm {
         if (param0 != -32218) {
           return (gd) null;
         }
-        return new gd(SquadEquipmentScreen.b(3), kf.a(false));
+        return new gd(SquadEquipmentScreen.getAccountFormName(3), kf.a(false));
     }
 
     static {

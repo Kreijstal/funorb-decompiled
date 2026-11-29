@@ -440,7 +440,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           }
         }
         if (this.field_B &&
-          ll.correctedCurrentTimeMillis(1000) >= this.field_g) {
+          BrowserCookieSupport.correctedCurrentTimeMillis(1000) >= this.field_g) {
           var2 = (ArchiveRequest) (this.field_q.first((byte) 117));
           while (var2 != null) {
             if (!var2.field_A) {
@@ -455,7 +455,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             }
             var2 = (ArchiveRequest) (this.field_q.next(true));
           }
-          this.field_g = ll.correctedCurrentTimeMillis(1000) + 1000L;
+          this.field_g = BrowserCookieSupport.correctedCurrentTimeMillis(1000) + 1000L;
         }
     }
 

@@ -63,7 +63,7 @@ abstract class FrameTimer {
                 var2_int = param1 - LevelEditor.field_j.position;
               }
               ig.field_e.readFully(LevelEditor.field_j.payload, var2_int, LevelEditor.field_j.position, (byte) 114);
-              dm.field_c = ll.correctedCurrentTimeMillis(1000);
+              dm.field_c = BrowserCookieSupport.correctedCurrentTimeMillis(1000);
               LevelEditor.field_j.position = LevelEditor.field_j.position + var2_int;
               if (param1 > LevelEditor.field_j.position) {
                 return false;

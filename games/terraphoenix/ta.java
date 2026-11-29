@@ -9,12 +9,12 @@ final class ta {
         try {
           DefaultTextWidgetRenderer.field_k = true;
           ok.field_h = param1 ? true : false;
-          nb.field_b = new ProgressMessageDialog(AlphaWidgetContainer.field_I, StrongCacheEntry.field_x, param0, ArchiveSourceManager.field_b, ok.field_h);
+          LoginCredentials.field_b = new ProgressMessageDialog(AlphaWidgetContainer.field_I, StrongCacheEntry.field_x, param0, ArchiveSourceManager.field_b, ok.field_h);
           if (param2 != 10) {
             CharSequence var4 = (CharSequence) null;
             ta.a((CharSequence) null, 126);
           }
-          AlphaWidgetContainer.field_I.showDialog((UiWidget) (nb.field_b), (byte) -1);
+          AlphaWidgetContainer.field_I.showDialog((UiWidget) (LoginCredentials.field_b), (byte) -1);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ta.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

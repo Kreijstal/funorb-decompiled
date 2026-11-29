@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wj {
+final class GameLoginFlow {
     static String field_e;
     static GzipDecompressor field_c;
     static int field_a;
@@ -20,7 +20,7 @@ final class wj {
         field_f = null;
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void tryEnterFullscreen(int param0, boolean param1) {
         int var2;
         int var3;
         var3 = Terraphoenix.field_V;
@@ -31,7 +31,7 @@ final class wj {
             a.field_b = MouseWheelInput.a(480, 640, 0, 0, (byte) 112, DirectByteStorage.field_l);
           } else {
             a.field_b = ab.field_b.enterFullscreen(0);
-            ig.a(2, 12);
+            ig.notifyBrowserOfWindowResize(2, 12);
           }
           if (null != a.field_b) {
             NameSuggestionsPanel.a((byte) -114, a.field_b);
@@ -42,14 +42,14 @@ final class wj {
         }
         if (ab.field_b == null &&
           hf.field_t) {
-          ja.a(param0 ^ 124, param1, var2);
+          ClientScreenState.configureClientNotice(param0 ^ 124, param1, var2);
         }
         if (param0 != 2) {
-          wj.a(8, true);
+          GameLoginFlow.tryEnterFullscreen(8, true);
         }
     }
 
-    final static int a(boolean param0, int param1, String param2, String param3, int param4, boolean param5) {
+    final static int pollGameLogin(boolean param0, int param1, String param2, String param3, int param4, boolean param5) {
         try {
           int stackIn_6_0 = 0;
           int stackIn_32_0 = 0;
@@ -94,12 +94,12 @@ final class wj {
               }
               TextFieldValidator.field_l.position = 0;
               TextFieldValidator.field_l.writeByte(14, 28);
-              TextFieldValidator.field_l.writeByte(NameSuggestionsPanel.field_K.c(0).field_c, -115);
+              TextFieldValidator.field_l.writeByte(NameSuggestionsPanel.field_K.getLoginMethod(0).field_c, -115);
               IntHashTable.a(-1, 0);
               mh.field_a = s.field_c;
             }
             if (param1 != 29398) {
-              wj.a(-111);
+              GameLoginFlow.getDialogBottom(-111);
             }
             if (mh.field_a == s.field_c &&
               FrameTimer.a(-113, 1)) {
@@ -180,8 +180,8 @@ final class wj {
               IntrusiveDeque.field_e = StripedProgressWidget.a((byte) 2, var11);
               MouseInputHandler.field_b = LevelEditor.field_j.readUnsignedByte(-16384);
               mh.field_a = od.field_g;
-              if (NameSuggestionsPanel.field_K.c(0) != rj.field_a) {
-                if (NameSuggestionsPanel.field_K.c(param1 ^ 29398) == hf.field_s) {
+              if (NameSuggestionsPanel.field_K.getLoginMethod(0) != rj.field_a) {
+                if (NameSuggestionsPanel.field_K.getLoginMethod(param1 ^ 29398) == hf.field_s) {
                   GameShell.field_u.rememberLoginMethod(dg.a(false), (byte) 117);
                 }
               } else {
@@ -282,7 +282,7 @@ final class wj {
         return param0 & param1;
     }
 
-    final static int a(int param0) {
+    final static int getDialogBottom(int param0) {
         if (param0 >= -17) {
           field_c = (GzipDecompressor) null;
         }

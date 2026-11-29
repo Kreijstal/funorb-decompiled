@@ -57,7 +57,7 @@ final class kj implements WidgetActionListener {
           PcmResampler.field_e = null;
           DefaultTextWidgetRenderer.field_k = false;
           if (ArchiveSourceManager.field_b) {
-            nb.field_b.showConnectionFailure(54);
+            LoginCredentials.field_b.showConnectionFailure(54);
             return;
           }
           var1 = MouseInputHandler.field_b;
@@ -69,7 +69,7 @@ final class kj implements WidgetActionListener {
             }
             PcmResampler.field_e = bj.a(new CharSequence[]{(CharSequence) ((Object) PcmResampler.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) mm.field_h)}, (byte) -103);
           }
-          nb.field_b.closeDialog((byte) -126);
+          LoginCredentials.field_b.closeDialog((byte) -126);
           RichTextWidget.a(param0 ^ -24476);
           return;
         }
@@ -77,7 +77,7 @@ final class kj implements WidgetActionListener {
         PcmResampler.field_e = null;
         DefaultTextWidgetRenderer.field_k = false;
         if (ArchiveSourceManager.field_b) {
-          nb.field_b.showConnectionFailure(54);
+          LoginCredentials.field_b.showConnectionFailure(54);
         } else {
           var1 = MouseInputHandler.field_b;
           if (var1 > 0) {
@@ -88,7 +88,7 @@ final class kj implements WidgetActionListener {
             }
             PcmResampler.field_e = bj.a(new CharSequence[]{(CharSequence) ((Object) PcmResampler.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) mm.field_h)}, (byte) -103);
           }
-          nb.field_b.closeDialog((byte) -126);
+          LoginCredentials.field_b.closeDialog((byte) -126);
           RichTextWidget.a(param0 ^ -24476);
         }
     }

@@ -828,7 +828,7 @@ final class Archive {
     final static Sprite[] createSolidColorSpriteArray(int param0, int param1) {
         Sprite[] var3 = new Sprite[9];
         Sprite[] var2 = var3;
-        var3[param1] = nb.a(64, param0, 119);
+        var3[param1] = LoginCredentials.createSolidSquareSprite(64, param0, 119);
         return var2;
     }
 

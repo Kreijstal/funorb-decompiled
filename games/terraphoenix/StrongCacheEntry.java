@@ -98,18 +98,18 @@ final class StrongCacheEntry extends WeightedCacheEntry {
     final static Sprite[] a(int param0, int param1, int param2, int param3, int param4) {
         Sprite[] var6 = new Sprite[9];
         Sprite[] var5 = var6;
-        Sprite dupTemp$0 = nb.a(param3, param1, 126);
+        Sprite dupTemp$0 = LoginCredentials.createSolidSquareSprite(param3, param1, 126);
         var6[6] = dupTemp$0;
         var5[3] = dupTemp$0;
         var5[2] = dupTemp$0;
         var5[1] = dupTemp$0;
         var5[0] = dupTemp$0;
-        Sprite dupTemp$1 = nb.a(param3, param4, 123);
+        Sprite dupTemp$1 = LoginCredentials.createSolidSquareSprite(param3, param4, 123);
         var6[8] = dupTemp$1;
         var5[7] = dupTemp$1;
         var5[5] = dupTemp$1;
         if (param2 != 0) {
-          var6[4] = nb.a(64, param2, 118);
+          var6[4] = LoginCredentials.createSolidSquareSprite(64, param2, 118);
           if (param0 < 61) {
             StrongCacheEntry.a(-105, 79, -25, -58, -88);
             return var5;

@@ -39,7 +39,7 @@ final class RichTextLayout extends TextLayout {
         try {
           var8.field_d[0] = -param2.stringWidth(param4) + param3;
           var7.field_d[param4.length()] = param3;
-          hb.a(param2, 0, 114, param4, var8);
+          NumericNameCredentials.computeJustifiedCaretPositions(param2, 0, 114, param4, var8);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "rd.O(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -122,7 +122,7 @@ final class RichTextLayout extends TextLayout {
           var7 = param1.stringWidth(param2);
           var8.field_d[0] = param0 - (var7 >> 1);
           var8.field_d[param2.length()] = param0 + (var7 >> 1);
-          hb.a(param1, 0, 49, param2, var8);
+          NumericNameCredentials.computeJustifiedCaretPositions(param1, 0, 49, param2, var8);
           if (param4 != 960877057) {
             field_t = 59;
           }
@@ -254,7 +254,7 @@ final class RichTextLayout extends TextLayout {
               } else {
                 stackIn_40_1 = 0;
               }
-              hb.a(stackIn_39_0, stackIn_40_1, 43, var14, var15);
+              NumericNameCredentials.computeJustifiedCaretPositions(stackIn_39_0, stackIn_40_1, 43, var14, var15);
             }
             var11 = var11 + param7;
             this.field_f[var13] = var15;
@@ -303,7 +303,7 @@ final class RichTextLayout extends TextLayout {
           var8 = var7;
           var7.field_d[0] = param0;
           var8.field_d[param3.length()] = param1.stringWidth(param3) + param0;
-          hb.a(param1, 0, 59, param3, var8);
+          NumericNameCredentials.computeJustifiedCaretPositions(param1, 0, 59, param3, var8);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "rd.N(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }

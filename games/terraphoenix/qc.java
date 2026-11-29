@@ -106,7 +106,7 @@ final class qc {
           if (a.a(param1, param0 - 136, param2)) {
             return false;
           }
-          if (!EquipmentInstance.a((byte) -88, param2, param1)) {
+          if (!EquipmentInstance.containsNameOrReverseWithoutUnderscores((byte) -88, param2, param1)) {
             return true;
           }
           return false;

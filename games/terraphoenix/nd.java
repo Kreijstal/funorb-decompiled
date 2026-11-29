@@ -110,9 +110,9 @@ final class nd extends IntrusiveNode {
           var21Lifetime1 = -param2[0] + param5[0];
           var22Lifetime1 = -param2[1] + param5[1];
           var23Lifetime1 = -param2[2] + param5[2];
-          var9 = var22Lifetime1 * param2[4] + param2[3] * var21Lifetime1 + param2[5] * var23Lifetime1 >> -hb.field_l + 16;
+          var9 = var22Lifetime1 * param2[4] + param2[3] * var21Lifetime1 + param2[5] * var23Lifetime1 >> -NumericNameCredentials.field_l + 16;
           var11 = param2[10] * var22Lifetime1 + (param2[9] * var21Lifetime1 + var23Lifetime1 * param2[11]) >> 16;
-          var10 = var22Lifetime1 * param2[7] + var21Lifetime1 * param2[6] + var23Lifetime1 * param2[8] >> 16 - hb.field_l;
+          var10 = var22Lifetime1 * param2[7] + var21Lifetime1 * param2[6] + var23Lifetime1 * param2[8] >> 16 - NumericNameCredentials.field_l;
           var21Lifetime2 = ob.field_b;
           var22Lifetime2 = ob.field_c;
           var23Lifetime2 = 0;
@@ -122,8 +122,8 @@ final class nd extends IntrusiveNode {
               var24Lifetime1 = param0.field_D[var23Lifetime2];
               var25Lifetime1 = param0.field_B[var23Lifetime2];
               var26Lifetime1 = param0.field_L[var23Lifetime2];
-              var27Lifetime1 = var9 + (var18 * var26Lifetime1 + (var15 * var25Lifetime1 + var12 * var24Lifetime1) >> 16 - hb.field_l);
-              var28Lifetime1 = var10 + (var24Lifetime1 * var13 + (var16 * var25Lifetime1 + var19 * var26Lifetime1) >> 16 - hb.field_l);
+              var27Lifetime1 = var9 + (var18 * var26Lifetime1 + (var15 * var25Lifetime1 + var12 * var24Lifetime1) >> 16 - NumericNameCredentials.field_l);
+              var28Lifetime1 = var10 + (var24Lifetime1 * var13 + (var16 * var25Lifetime1 + var19 * var26Lifetime1) >> 16 - NumericNameCredentials.field_l);
               var29Lifetime1 = (var20 * var26Lifetime1 + (var25Lifetime1 * var17 + var14 * var24Lifetime1) >> 16) + var11;
               stackIn_62_0 = -51;
               stackIn_62_1 = ~var29Lifetime1;
@@ -140,7 +140,7 @@ final class nd extends IntrusiveNode {
                   gd.field_e[var23Lifetime2] = -2147483648;
                 } else {
                   MusicPatchEnvelope.field_l[var23Lifetime2] = var27Lifetime1 / var29Lifetime1 + var21Lifetime2;
-                  nb.field_c[var23Lifetime2] = var28Lifetime1 / var29Lifetime1 + var22Lifetime2;
+                  LoginCredentials.field_c[var23Lifetime2] = var28Lifetime1 / var29Lifetime1 + var22Lifetime2;
                   gd.field_e[var23Lifetime2] = var29Lifetime1;
                   if (var29Lifetime1 < var7_int) {
                     var7_int = var29Lifetime1;
@@ -150,8 +150,8 @@ final class nd extends IntrusiveNode {
                   }
                 }
                 if (param6) {
-                  TextLayout.field_h[var23Lifetime2] = var27Lifetime1 >> hb.field_l;
-                  AlphaWidgetContainer.field_A[var23Lifetime2] = var28Lifetime1 >> hb.field_l;
+                  TextLayout.field_h[var23Lifetime2] = var27Lifetime1 >> NumericNameCredentials.field_l;
+                  AlphaWidgetContainer.field_A[var23Lifetime2] = var28Lifetime1 >> NumericNameCredentials.field_l;
                   qa.field_a[var23Lifetime2] = var29Lifetime1;
                 }
                 var23Lifetime2++;
@@ -308,8 +308,8 @@ final class nd extends IntrusiveNode {
           if (!ArchiveSourceManager.field_b) {
             throw new IllegalStateException();
           }
-          if (nb.field_b != null) {
-            nb.field_b.closeDialog((byte) -126);
+          if (LoginCredentials.field_b != null) {
+            LoginCredentials.field_b.closeDialog((byte) -126);
           }
           var1 = lk.c(-62);
           mb.field_s = new LoginPanel(var1, (String) null, true, false, false);

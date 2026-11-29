@@ -17,13 +17,13 @@ final class QuickChatMenu {
         field_a = null;
         if (param0 != -3864) {
           Sprite[] var2 = (Sprite[]) null;
-          QuickChatMenu.a(true, (Sprite[]) null);
+          QuickChatMenu.setMembershipSlideshowSprites(true, (Sprite[]) null);
         }
         field_f = null;
         field_d = null;
     }
 
-    final void a(byte param0, int param1) {
+    final void handleHorizontalSelectionKey(byte param0, int param1) {
         this.field_i = 0;
         this.field_e = 0;
         int var3 = 18 / ((-68 - param0) / 54);
@@ -55,7 +55,7 @@ final class QuickChatMenu {
         }
     }
 
-    final boolean c(byte param0) {
+    final boolean isClickOrConfirmRequested(byte param0) {
         boolean stackIn_8_0 = false;
         if (param0 > -116) {
           return false;
@@ -64,7 +64,7 @@ final class QuickChatMenu {
         return stackIn_8_0;
     }
 
-    final static void a(boolean param0, Sprite[] param1) {
+    final static void setMembershipSlideshowSprites(boolean param0, Sprite[] param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
@@ -94,7 +94,7 @@ final class QuickChatMenu {
         }
     }
 
-    final void a(int param0, boolean param1, int param2, int param3) {
+    final void initializeMenuSelection(int param0, boolean param1, int param2, int param3) {
         this.field_j = 0;
         if (param3 != -85) {
           PacketBuffer var6 = (PacketBuffer) null;
@@ -108,7 +108,7 @@ final class QuickChatMenu {
         }
     }
 
-    final static void a(byte param0) {
+    final static void clearFacePriorityCounts(byte param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -143,7 +143,7 @@ final class QuickChatMenu {
         }
     }
 
-    final void b(byte param0) {
+    final void handleVerticalSelectionKey(byte param0) {
         this.field_i = 0;
         this.field_e = 0;
         if (this.field_j == 0) {
@@ -313,7 +313,7 @@ final class QuickChatMenu {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void updatePointerSelection(int param0, int param1, int param2) {
         if (param0 >= this.field_g) {
           throw new IllegalArgumentException();
         }
@@ -341,10 +341,10 @@ final class QuickChatMenu {
           this.field_j = 0;
         }
         if (param1 <= 122) {
-          this.c((byte) 51);
+          this.isClickOrConfirmRequested((byte) 51);
         }
         if (this.field_j == 0 && (this.field_c ||
-          ja.field_l)) {
+          ClientScreenState.field_l)) {
           if (param0 < 0) {
             if (this.field_c) {
               this.field_h = -1;

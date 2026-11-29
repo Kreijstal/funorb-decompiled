@@ -649,7 +649,7 @@ class UiWidget extends IntrusiveNode {
             break;
           }
         }
-        var5 = ml.e(19290);
+        var5 = AlternateNumericNameCredentials.getVisibleTooltipText(19290);
         if (var5 == null) {
           return;
         }
@@ -661,7 +661,7 @@ class UiWidget extends IntrusiveNode {
           ag.a(8468);
           q.field_Jb = 11;
         } else {
-          if (!mi.a((byte) -108)) {
+          if (!TextNameCredentials.a((byte) -108)) {
             ag.a(8468);
             q.field_Jb = 11;
           }

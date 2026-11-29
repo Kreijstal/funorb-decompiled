@@ -8,12 +8,12 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     static int[] field_E;
     int field_F;
 
-    final static nb a(long param0, boolean param1, int param2, String param3, String param4) {
+    final static LoginCredentials a(long param0, boolean param1, int param2, String param3, String param4) {
         RuntimeException var6 = null;
-        ml stackIn_6_0 = null;
-        mi stackIn_8_0 = null;
-        nb stackIn_11_0 = null;
-        hb stackIn_13_0 = null;
+        AlternateNumericNameCredentials stackIn_6_0 = null;
+        TextNameCredentials stackIn_8_0 = null;
+        LoginCredentials stackIn_11_0 = null;
+        NumericNameCredentials stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -23,18 +23,18 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         try {
           if (0L == param0 &&
             param4 != null) {
-            stackIn_8_0 = new mi(param4, param3);
-            return (nb) ((Object) stackIn_8_0);
+            stackIn_8_0 = new TextNameCredentials(param4, param3);
+            return (LoginCredentials) ((Object) stackIn_8_0);
           }
           if (param1) {
-            stackIn_6_0 = new ml(param0, param3);
-            return (nb) ((Object) stackIn_6_0);
+            stackIn_6_0 = new AlternateNumericNameCredentials(param0, param3);
+            return (LoginCredentials) ((Object) stackIn_6_0);
           }
           if (param2 <= -49) {
-            stackIn_13_0 = new hb(param0, param3);
-            return (nb) ((Object) stackIn_13_0);
+            stackIn_13_0 = new NumericNameCredentials(param0, param3);
+            return (LoginCredentials) ((Object) stackIn_13_0);
           }
-          stackIn_11_0 = (nb) null;
+          stackIn_11_0 = (LoginCredentials) null;
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

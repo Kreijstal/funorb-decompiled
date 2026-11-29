@@ -124,7 +124,7 @@ final class kf {
           if (param1 != 117) {
             kf.clearStaticReferences((byte) -79);
           }
-          ll.a(this.field_d, 31536000L, (byte) -126, param0, "jagex-last-login-method");
+          BrowserCookieSupport.writeBrowserCookie(this.field_d, 31536000L, (byte) -126, param0, "jagex-last-login-method");
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "kf.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

@@ -586,11 +586,11 @@ final class LevelEditor {
             this.drawOutlinedEditorLabel(false, "q - view below", var3Lifetime2, 16776960, var2Lifetime2);
           }
           var3Lifetime2 += 14;
-          if (ll.field_c) {
+          if (BrowserCookieSupport.field_c) {
             this.drawOutlinedEditorLabel(false, "w - turn off walls", var3Lifetime2, 65535, var2Lifetime2);
           }
           var3Lifetime2 += 14;
-          if (!ll.field_c) {
+          if (!BrowserCookieSupport.field_c) {
             this.drawOutlinedEditorLabel(false, "w - turn on walls", var3Lifetime2, 16776960, var2Lifetime2);
           }
           var3Lifetime2 += 14;

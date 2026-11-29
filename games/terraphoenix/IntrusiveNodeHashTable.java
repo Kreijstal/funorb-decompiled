@@ -12,7 +12,7 @@ final class IntrusiveNodeHashTable {
 
     final static void a(int param0, Sprite param1) {
         try {
-          ja.c((byte) -52);
+          ClientScreenState.pushRasterState((byte) -52);
           if (param0 != 1) {
             Sprite var3 = (Sprite) null;
             IntrusiveNodeHashTable.a(74, (Sprite) null);

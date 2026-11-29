@@ -12,12 +12,12 @@ final class cm {
         if (param0 < 121) {
           return;
         }
-        if (nb.field_b == null) {
+        if (LoginCredentials.field_b == null) {
           RichTextLayout.field_s = new DisplayNameSelectionPanel();
           bj.field_f.replaceContent(RichTextLayout.field_s, -24);
           return;
         }
-        nb.field_b.closeDialog((byte) -126);
+        LoginCredentials.field_b.closeDialog((byte) -126);
         RichTextLayout.field_s = new DisplayNameSelectionPanel();
         bj.field_f.replaceContent(RichTextLayout.field_s, -24);
     }

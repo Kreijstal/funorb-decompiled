@@ -133,7 +133,7 @@ final class ig {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void notifyBrowserOfWindowResize(int param0, int param1) {
         try {
           Throwable decompiledCaughtException = null;
           Throwable var2 = null;
@@ -155,7 +155,7 @@ final class ig {
         }
     }
 
-    final static Sprite[] a(Archive param0, int param1, String param2, String param3) {
+    final static Sprite[] loadNamedRgbSpriteFrames(Archive param0, int param1, String param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;

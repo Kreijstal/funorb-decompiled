@@ -22,7 +22,7 @@ final class ik {
           var2 = new Sprite(param0.getFileByName("final_frame.jpg", "", -21653), (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_G));
           var3 = var2.field_r;
           var4 = var2.field_t;
-          ja.c((byte) 88);
+          ClientScreenState.pushRasterState((byte) 88);
           AchievementNotification.field_l = new Sprite(var3, var4 * 3 / 4);
           AchievementNotification.field_l.bindAsRenderTarget();
           var2.drawOpaque(0, 0);

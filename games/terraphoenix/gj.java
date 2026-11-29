@@ -40,7 +40,7 @@ final class gj {
         }
     }
 
-    final static void a(boolean param0, int param1, int param2, nb param3, boolean param4) {
+    final static void a(boolean param0, int param1, int param2, LoginCredentials param3, boolean param4) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -61,7 +61,7 @@ final class gj {
           nc.field_c.writeInt(ab.field_g[3], 8959);
           GameApplet.a(9371, nc.field_c);
           nc.field_c.writeShort(-1564407352, param1);
-          param3.a((byte) -2, nc.field_c);
+          param3.writeCredentials((byte) -2, nc.field_c);
           TextFieldValidator.field_l.position = 0;
           if (!param0) {
             TextFieldValidator.field_l.writeByte(16, 18);

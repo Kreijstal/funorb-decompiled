@@ -82,7 +82,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         int var4;
         rh[] var5;
         var4 = Terraphoenix.field_V;
-        var5 = ResearchScreen.c(param0 ^ -71);
+        var5 = ResearchScreen.getQuickChatParameterTypes(param0 ^ -71);
         var2 = var5;
         var3 = 0;
         if (param0 != 33) {
@@ -113,7 +113,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     }
 
     final static void a(int param0, int param1, int param2, int param3, int param4) {
-        ja.c((byte) -120);
+        ClientScreenState.pushRasterState((byte) -120);
         if (param2 != 16105) {
           field_k = (Sprite) null;
         }

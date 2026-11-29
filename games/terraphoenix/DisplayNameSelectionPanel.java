@@ -166,7 +166,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         super(0, 0, 496, 0, (WidgetActionListener) null);
         this.field_J = new ValidatedTextField("", (WidgetEventListener) null, 12);
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(ra.field_l, 0, 0, 0, 0, 16777215, -1, 3, 0, WeightedObjectCache.field_e.field_s, -1, 2147483647, true);
-        UiWidget var2 = new UiWidget(wj.field_f, var1, (WidgetEventListener) null);
+        UiWidget var2 = new UiWidget(GameLoginFlow.field_f, var1, (WidgetEventListener) null);
         this.field_K = new InteractiveWidget(BattleUnit.field_lb, (WidgetEventListener) null);
         this.field_O = new InteractiveWidget(lf.field_d, (WidgetEventListener) null);
         this.field_J.field_x = p.field_g;

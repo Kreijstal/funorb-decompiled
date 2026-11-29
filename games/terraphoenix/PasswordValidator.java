@@ -117,16 +117,16 @@ final class PasswordValidator extends TextFieldValidator {
                     if (var18 == 0) {
                       if (var17 >= 0 &&
                         var17 < ob.field_i) {
-                        ResearchScreen.a(var17 + var16Lifetime2, var18, 15169, param6, param4);
+                        ResearchScreen.fillHalfBlendSpan(var17 + var16Lifetime2, var18, 15169, param6, param4);
                       }
                     } else {
                       if (ob.field_i <= var18 + var17) {
                         var18 = -var17 + ob.field_i - 1;
                       }
                       if (var17 >= 0) {
-                        ResearchScreen.a(var16Lifetime2 + var17, var18, 15169, param6, param4);
+                        ResearchScreen.fillHalfBlendSpan(var16Lifetime2 + var17, var18, 15169, param6, param4);
                       } else {
-                        ResearchScreen.a(var16Lifetime2, var18 + var17, 15169, param6, param4);
+                        ResearchScreen.fillHalfBlendSpan(var16Lifetime2, var18 + var17, 15169, param6, param4);
                       }
                     }
                   }
@@ -171,16 +171,16 @@ final class PasswordValidator extends TextFieldValidator {
                 if (0 == var17Lifetime1) {
                   if (var16Lifetime1 >= 0 &&
                     var16Lifetime1 < ob.field_i) {
-                    ResearchScreen.a(var16Lifetime1 + var15Lifetime1, var17Lifetime1, 15169, param6, param4);
+                    ResearchScreen.fillHalfBlendSpan(var16Lifetime1 + var15Lifetime1, var17Lifetime1, 15169, param6, param4);
                   }
                 } else {
                   if (var16Lifetime1 + var17Lifetime1 >= ob.field_i) {
                     var17Lifetime1 = -var16Lifetime1 + (ob.field_i - 1);
                   }
                   if (var16Lifetime1 < 0) {
-                    ResearchScreen.a(var15Lifetime1, var16Lifetime1 + var17Lifetime1, 15169, param6, param4);
+                    ResearchScreen.fillHalfBlendSpan(var15Lifetime1, var16Lifetime1 + var17Lifetime1, 15169, param6, param4);
                   } else {
-                    ResearchScreen.a(var15Lifetime1 + var16Lifetime1, var17Lifetime1, 15169, param6, param4);
+                    ResearchScreen.fillHalfBlendSpan(var15Lifetime1 + var16Lifetime1, var17Lifetime1, 15169, param6, param4);
                   }
                 }
               }
@@ -340,7 +340,7 @@ final class PasswordValidator extends TextFieldValidator {
     final static void a(int param0, bm param1, int param2, int param3) {
         try {
           FullscreenFocusCanvas.field_a = param1;
-          nb.field_e = param0;
+          LoginCredentials.field_e = param0;
           if (param3 != -1) {
             field_t = (int[]) null;
           }
@@ -395,7 +395,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_16_0;
           }
           if (var7.length() <= 0) {
-            stackIn_31_0 = nb.field_a;
+            stackIn_31_0 = LoginCredentials.field_a;
             return stackIn_31_0;
           }
           if (BufferedRandomAccessFile.a(var5, var7, false)) {
@@ -406,7 +406,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_25_0 = SecondaryNodeDeque.field_b;
             return stackIn_25_0;
           }
-          if (!EquipmentInstance.a((byte) -85, var7, var5)) {
+          if (!EquipmentInstance.containsNameOrReverseWithoutUnderscores((byte) -85, var7, var5)) {
             return ModalDialog.field_M;
           }
           stackIn_29_0 = NanoFrameTimer.field_i;

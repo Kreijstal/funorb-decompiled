@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mi extends nb {
+final class TextNameCredentials extends LoginCredentials {
     private String field_j;
     static Archive field_h;
     static String field_i;
@@ -13,7 +13,7 @@ final class mi extends nb {
         }
     }
 
-    final cm c(int param0) {
+    final cm getLoginMethod(int param0) {
         if (param0 != 0) {
           field_h = (Archive) null;
           return rj.field_a;
@@ -33,11 +33,11 @@ final class mi extends nb {
         field_h = null;
         field_i = null;
         if (param0 != -118) {
-          mi.clearStaticReferences((byte) 116);
+          TextNameCredentials.clearStaticReferences((byte) 116);
         }
     }
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeCredentials(byte param0, PacketBuffer param1) {
         param1.writePrefixedString(this.field_k, -89);
         if (param0 != -2) {
           return;
@@ -49,7 +49,7 @@ final class mi extends nb {
         }
     }
 
-    mi(String param0, String param1) {
+    TextNameCredentials(String param0, String param1) {
         try {
           this.field_j = param1;
           this.field_k = param0;

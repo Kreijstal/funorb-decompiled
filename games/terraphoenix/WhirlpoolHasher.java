@@ -58,7 +58,7 @@ final class WhirlpoolHasher {
         var2 = 0;
         var3 = 0;
         while (var2 < 8) {
-          this.field_a[var2] = fb.bitwiseXor(fb.bitwiseXor(fb.bitwiseXor(fb.bitwiseXor(wj.bitwiseAnd(255L, (long)this.field_b[4 + var3]) << 24, fb.bitwiseXor(wj.bitwiseAnd((long)this.field_b[var3 + 3] << 32, 1095216660480L), fb.bitwiseXor(wj.bitwiseAnd((long)this.field_b[2 + var3] << 40, 280375465082880L), fb.bitwiseXor(wj.bitwiseAnd((long)this.field_b[1 + var3], 255L) << 48, (long)this.field_b[var3] << 56)))), wj.bitwiseAnd((long)this.field_b[var3 + 5], 255L) << 16), wj.bitwiseAnd(65280L, (long)this.field_b[6 + var3] << 8)), wj.bitwiseAnd(255L, (long)this.field_b[var3 + 7]));
+          this.field_a[var2] = fb.bitwiseXor(fb.bitwiseXor(fb.bitwiseXor(fb.bitwiseXor(GameLoginFlow.bitwiseAnd(255L, (long)this.field_b[4 + var3]) << 24, fb.bitwiseXor(GameLoginFlow.bitwiseAnd((long)this.field_b[var3 + 3] << 32, 1095216660480L), fb.bitwiseXor(GameLoginFlow.bitwiseAnd((long)this.field_b[2 + var3] << 40, 280375465082880L), fb.bitwiseXor(GameLoginFlow.bitwiseAnd((long)this.field_b[1 + var3], 255L) << 48, (long)this.field_b[var3] << 56)))), GameLoginFlow.bitwiseAnd((long)this.field_b[var3 + 5], 255L) << 16), GameLoginFlow.bitwiseAnd(65280L, (long)this.field_b[6 + var3] << 8)), GameLoginFlow.bitwiseAnd(255L, (long)this.field_b[var3 + 7]));
           var2++;
           var3 += 8;
         }

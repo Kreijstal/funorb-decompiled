@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class nb {
+abstract class LoginCredentials {
     static int field_e;
     static IndexedSprite[] field_f;
     static Sprite[] field_d;
@@ -10,7 +10,7 @@ abstract class nb {
     static ProgressMessageDialog field_b;
     static String field_a;
 
-    final static Sprite a(int param0, int param1, int param2) {
+    final static Sprite createSolidSquareSprite(int param0, int param1, int param2) {
         int var4 = 0;
         int var5 = Terraphoenix.field_V;
         Sprite var6 = new Sprite(param0, param0);
@@ -33,26 +33,26 @@ abstract class nb {
         qc.a(param0, false, 115);
     }
 
-    final static void a(int param0) {
+    final static void openOfflineLoginPanelAtStage(int param0) {
         if (!ResizableModalDialog.field_R) {
           throw new IllegalStateException();
         }
         wd.field_b = true;
-        nb.a(true, (byte) -126);
+        LoginCredentials.a(true, (byte) -126);
         q.field_Jb = param0;
     }
 
-    abstract void a(byte param0, PacketBuffer param1);
+    abstract void writeCredentials(byte param0, PacketBuffer param1);
 
-    abstract cm c(int param0);
+    abstract cm getLoginMethod(int param0);
 
-    public static void b(int param0) {
+    public static void clearLoginCredentialStatics(int param0) {
         field_a = null;
         field_f = null;
         field_c = null;
         field_b = null;
         if (param0 != 0) {
-          nb.a(25);
+          LoginCredentials.openOfflineLoginPanelAtStage(25);
           field_d = null;
           return;
         }

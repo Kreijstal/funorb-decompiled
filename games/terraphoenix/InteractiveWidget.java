@@ -193,7 +193,7 @@ class InteractiveWidget extends UiWidget {
         }
     }
 
-    final static void a(ja param0, int param1, int param2) {
+    final static void a(ClientScreenState param0, int param1, int param2) {
         BitPacketBuffer var3 = TextFieldValidator.field_l;
         if (param1 != 0) {
           return;

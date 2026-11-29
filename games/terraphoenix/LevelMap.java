@@ -2957,15 +2957,15 @@ final class LevelMap {
                           var14 = this.getTileAtLayer(-124, vf.field_a, var13, IntrusiveNode.field_c);
                           stackIn_89_0 = var14;
                           if (stackIn_89_0 != null) {
-                            var15 = hb.field_p[0];
+                            var15 = NumericNameCredentials.field_p[0];
                             if (null != var14.unit &&
                               ~var13 == ~eg.field_p) {
                               if (null != var14.unit.field_Z) {
-                                var15 = hb.field_p[2];
+                                var15 = NumericNameCredentials.field_p[2];
                               } else {
                                 if (var14.unit.field_C == 1) {
                                   if (var14.unit.field_k) {
-                                    var15 = hb.field_p[1];
+                                    var15 = NumericNameCredentials.field_p[1];
                                   }
                                 } else {
                                   var15 = null;
@@ -2975,19 +2975,19 @@ final class LevelMap {
                             if (this.state != null &&
                               this.state.field_L != 0 &&
                               eg.field_p == var13) {
-                              var15 = hb.field_p[1];
+                              var15 = NumericNameCredentials.field_p[1];
                             }
-                            if (hb.field_p[1] == var15) {
+                            if (NumericNameCredentials.field_p[1] == var15) {
                               ve.a((Sprite) (var15), -5353, var6 + 144 * var13, var6 - var13 * 48, -24 + var5);
                             }
                           } else {
-                            var15 = hb.field_p[0];
+                            var15 = NumericNameCredentials.field_p[0];
                             if (null != this.state &&
                               this.state.field_L != 0 &&
                               var13 == eg.field_p) {
-                              var15 = hb.field_p[1];
+                              var15 = NumericNameCredentials.field_p[1];
                             }
-                            if (hb.field_p[1] == var15) {
+                            if (NumericNameCredentials.field_p[1] == var15) {
                               ve.a((Sprite) (var15), -5353, var6 + 144 * var13, var6 - 48 * var13, var5 - 24);
                             }
                             var16 = null;
@@ -3026,7 +3026,7 @@ final class LevelMap {
                               ((Sprite) (var16)).drawSilhouette(0, 0, 0);
                               k.field_f.setAsRasterTarget(0);
                               ug.field_b = -64 + var5;
-                              hb.field_n = -(48 * eg.field_p) + (-124 + var6);
+                              NumericNameCredentials.field_n = -(48 * eg.field_p) + (-124 + var6);
                               ((Sprite) (var16)).draw(-64 + var5, -124 + var6);
                             }
                           }
@@ -3100,15 +3100,15 @@ final class LevelMap {
                           var14Lifetime2 = this.getTileAtLayer(-124, vf.field_a, var13Lifetime2, IntrusiveNode.field_c);
                           stackIn_89_0Lifetime2 = var14Lifetime2;
                           if (stackIn_89_0Lifetime2 != null) {
-                            var15Lifetime2 = hb.field_p[0];
+                            var15Lifetime2 = NumericNameCredentials.field_p[0];
                             if (null != var14Lifetime2.unit &&
                               ~var13Lifetime2 == ~eg.field_p) {
                               if (null != var14Lifetime2.unit.field_Z) {
-                                var15Lifetime2 = hb.field_p[2];
+                                var15Lifetime2 = NumericNameCredentials.field_p[2];
                               } else {
                                 if (var14Lifetime2.unit.field_C == 1) {
                                   if (var14Lifetime2.unit.field_k) {
-                                    var15Lifetime2 = hb.field_p[1];
+                                    var15Lifetime2 = NumericNameCredentials.field_p[1];
                                   }
                                 } else {
                                   var15Lifetime2 = null;
@@ -3118,19 +3118,19 @@ final class LevelMap {
                             if (this.state != null &&
                               this.state.field_L != 0 &&
                               eg.field_p == var13Lifetime2) {
-                              var15Lifetime2 = hb.field_p[1];
+                              var15Lifetime2 = NumericNameCredentials.field_p[1];
                             }
-                            if (hb.field_p[1] == var15Lifetime2) {
+                            if (NumericNameCredentials.field_p[1] == var15Lifetime2) {
                               ve.a((Sprite) (var15Lifetime2), -5353, var6 + 144 * var13Lifetime2, var6 - var13Lifetime2 * 48, -24 + var5);
                             }
                           } else {
-                            var15Lifetime2 = hb.field_p[0];
+                            var15Lifetime2 = NumericNameCredentials.field_p[0];
                             if (null != this.state &&
                               this.state.field_L != 0 &&
                               var13Lifetime2 == eg.field_p) {
-                              var15Lifetime2 = hb.field_p[1];
+                              var15Lifetime2 = NumericNameCredentials.field_p[1];
                             }
-                            if (hb.field_p[1] == var15Lifetime2) {
+                            if (NumericNameCredentials.field_p[1] == var15Lifetime2) {
                               ve.a((Sprite) (var15Lifetime2), -5353, var6 + 144 * var13Lifetime2, var6 - 48 * var13Lifetime2, var5 - 24);
                             }
                             var16Lifetime2 = null;
@@ -3169,7 +3169,7 @@ final class LevelMap {
                               ((Sprite) (var16Lifetime2)).drawSilhouette(0, 0, 0);
                               k.field_f.setAsRasterTarget(0);
                               ug.field_b = -64 + var5;
-                              hb.field_n = -(48 * eg.field_p) + (-124 + var6);
+                              NumericNameCredentials.field_n = -(48 * eg.field_p) + (-124 + var6);
                               ((Sprite) (var16Lifetime2)).draw(-64 + var5, -124 + var6);
                             }
                           }
@@ -3200,15 +3200,15 @@ final class LevelMap {
                         var14Lifetime1 = this.getTileAtLayer(-124, vf.field_a, var13Lifetime1, IntrusiveNode.field_c);
                         stackIn_89_0Lifetime1 = var14Lifetime1;
                         if (stackIn_89_0Lifetime1 != null) {
-                          var15Lifetime1 = hb.field_p[0];
+                          var15Lifetime1 = NumericNameCredentials.field_p[0];
                           if (null != var14Lifetime1.unit &&
                             ~var13Lifetime1 == ~eg.field_p) {
                             if (null != var14Lifetime1.unit.field_Z) {
-                              var15Lifetime1 = hb.field_p[2];
+                              var15Lifetime1 = NumericNameCredentials.field_p[2];
                             } else {
                               if (var14Lifetime1.unit.field_C == 1) {
                                 if (var14Lifetime1.unit.field_k) {
-                                  var15Lifetime1 = hb.field_p[1];
+                                  var15Lifetime1 = NumericNameCredentials.field_p[1];
                                 }
                               } else {
                                 var15Lifetime1 = null;
@@ -3218,19 +3218,19 @@ final class LevelMap {
                           if (this.state != null &&
                             this.state.field_L != 0 &&
                             eg.field_p == var13Lifetime1) {
-                            var15Lifetime1 = hb.field_p[1];
+                            var15Lifetime1 = NumericNameCredentials.field_p[1];
                           }
-                          if (hb.field_p[1] == var15Lifetime1) {
+                          if (NumericNameCredentials.field_p[1] == var15Lifetime1) {
                             ve.a((Sprite) (var15Lifetime1), -5353, var6 + 144 * var13Lifetime1, var6 - var13Lifetime1 * 48, -24 + var5);
                           }
                         } else {
-                          var15Lifetime1 = hb.field_p[0];
+                          var15Lifetime1 = NumericNameCredentials.field_p[0];
                           if (null != this.state &&
                             this.state.field_L != 0 &&
                             var13Lifetime1 == eg.field_p) {
-                            var15Lifetime1 = hb.field_p[1];
+                            var15Lifetime1 = NumericNameCredentials.field_p[1];
                           }
-                          if (hb.field_p[1] == var15Lifetime1) {
+                          if (NumericNameCredentials.field_p[1] == var15Lifetime1) {
                             ve.a((Sprite) (var15Lifetime1), -5353, var6 + 144 * var13Lifetime1, var6 - 48 * var13Lifetime1, var5 - 24);
                           }
                           var16Lifetime1 = null;
@@ -3269,7 +3269,7 @@ final class LevelMap {
                             ((Sprite) (var16Lifetime1)).drawSilhouette(0, 0, 0);
                             k.field_f.setAsRasterTarget(0);
                             ug.field_b = -64 + var5;
-                            hb.field_n = -(48 * eg.field_p) + (-124 + var6);
+                            NumericNameCredentials.field_n = -(48 * eg.field_p) + (-124 + var6);
                             ((Sprite) (var16Lifetime1)).draw(-64 + var5, -124 + var6);
                           }
                         }
@@ -3289,7 +3289,7 @@ final class LevelMap {
               continue scanLoop1;
             }
             if (null != u.field_a) {
-              u.field_a.draw(ug.field_b, hb.field_n);
+              u.field_a.draw(ug.field_b, NumericNameCredentials.field_n);
             }
             stackIn_189_0 = param0 ? 1 : 0;
             break;

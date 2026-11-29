@@ -31,7 +31,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         try {
           ob.b();
           me.field_m = new int[260];
-          hb.field_l = 11;
+          NumericNameCredentials.field_l = 11;
           for (var1_int = 0; var1_int < 256; var1_int++) {
             var2 = 15.0;
             me.field_m[var1_int] = (int)(255.0 * Math.pow((double)((float)var1_int / 256.0f), var2));

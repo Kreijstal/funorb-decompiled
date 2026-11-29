@@ -75,7 +75,7 @@ final class SquadMemberProfile {
               var2.writeInt(ArchiveRequest.field_v, 8959);
               BattleProjectile.field_l.enqueueWrite(13, 0, (byte) -97, var2.payload);
               StripedProgressWidget.field_N = StripedProgressWidget.field_N + 1;
-              GzipDecompressor.field_b = 30000L + ll.correctedCurrentTimeMillis(1000);
+              GzipDecompressor.field_b = 30000L + BrowserCookieSupport.correctedCurrentTimeMillis(1000);
             }
             if (StripedProgressWidget.field_N == 3) {
               if (BattleProjectile.field_l.available(0) > 0) {
@@ -86,7 +86,7 @@ final class SquadMemberProfile {
                 }
                 StripedProgressWidget.field_N = StripedProgressWidget.field_N + 1;
               } else {
-                if (GzipDecompressor.field_b < ll.correctedCurrentTimeMillis(1000)) {
+                if (GzipDecompressor.field_b < BrowserCookieSupport.correctedCurrentTimeMillis(1000)) {
                   stackIn_26_0 = o.a(-2, (byte) -127);
                   return stackIn_26_0;
                 }
@@ -246,7 +246,7 @@ final class SquadMemberProfile {
     final static void d(int param0) {
         int var1 = LevelEditor.getSharedPanelWidth(-1);
         int var2 = mc.a(55);
-        FullscreenFocusCanvas.field_a.a(var1 + (nb.field_e << 1), vi.field_o - nb.field_e, var2 + (InteractiveWidget.field_D << 1), 0, -InteractiveWidget.field_D + jh.field_m);
+        FullscreenFocusCanvas.field_a.a(var1 + (LoginCredentials.field_e << 1), vi.field_o - LoginCredentials.field_e, var2 + (InteractiveWidget.field_D << 1), 0, -InteractiveWidget.field_D + jh.field_m);
         if (param0 != -6513) {
           field_p = (String) null;
         }
@@ -481,7 +481,7 @@ final class SquadMemberProfile {
           return AccountRequestState.field_g + this.field_n + " " + this.field_z;
         }
         if (this.field_h == 2) {
-          return wj.field_d + this.field_n + " " + this.field_z;
+          return GameLoginFlow.field_d + this.field_n + " " + this.field_z;
         }
         if (this.field_h == 3) {
           return GameKeyHandler.field_c + this.field_n + " " + this.field_z;

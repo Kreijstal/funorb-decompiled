@@ -89,12 +89,12 @@ final class o {
         bj.field_c = null;
         BattleProjectile.field_l = null;
         var2 = lg.field_h;
-        lg.field_h = ml.field_s;
+        lg.field_h = AlternateNumericNameCredentials.field_s;
         StandardContentDialog.field_kb.field_i = StandardContentDialog.field_kb.field_i + 1;
         if (param0 == 51) {
           StandardContentDialog.field_kb.field_l = 2;
           var3 = 58 / ((param1 + 54) / 55);
-          ml.field_s = var2;
+          AlternateNumericNameCredentials.field_s = var2;
           if (StandardContentDialog.field_kb.field_i >= 2 &&
             param0 == 51) {
             return 2;
@@ -111,7 +111,7 @@ final class o {
         if (50 != param0) {
           StandardContentDialog.field_kb.field_l = 1;
           var3Lifetime1 = 58 / ((param1 + 54) / 55);
-          ml.field_s = var2;
+          AlternateNumericNameCredentials.field_s = var2;
           if (StandardContentDialog.field_kb.field_i < 2) {
             if (StandardContentDialog.field_kb.field_i >= 2 &&
               50 == param0) {
@@ -128,7 +128,7 @@ final class o {
         } else {
           StandardContentDialog.field_kb.field_l = 5;
           var3Lifetime1 = 58 / ((param1 + 54) / 55);
-          ml.field_s = var2;
+          AlternateNumericNameCredentials.field_s = var2;
           if (StandardContentDialog.field_kb.field_i >= 2 &&
             param0 == 51) {
             return 2;

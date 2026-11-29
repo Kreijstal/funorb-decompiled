@@ -92,7 +92,7 @@ final class qb {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
-        ja var3 = null;
+        ClientScreenState var3 = null;
         int var4 = 0;
         int var5 = 0;
         int var6_int = 0;
@@ -118,10 +118,10 @@ final class qb {
           var13 = LevelEditor.field_j;
           var15 = var13;
           var2 = var15.readUnsignedByte(param0 ^ -16384);
-          var3 = (ja) (MusicPatchPcmStream.field_l.beginBackward(9272));
+          var3 = (ClientScreenState) (MusicPatchPcmStream.field_l.beginBackward(9272));
           while (var3 != null) {
             if (var3.field_o != var2) {
-              var3 = (ja) (MusicPatchPcmStream.field_l.nextBackward((byte) -119));
+              var3 = (ClientScreenState) (MusicPatchPcmStream.field_l.nextBackward((byte) -119));
               continue;
             }
             break;
@@ -141,9 +141,9 @@ final class qb {
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               fb.a(-20936, var15);
               if (0 != var6_intLifetime1) {
-                BattleMessage.a(var6_intLifetime1, -1, SingleChildWidgetContainer.field_D, hb.field_j, dc.field_a, lb.field_d);
+                BattleMessage.a(var6_intLifetime1, -1, SingleChildWidgetContainer.field_D, NumericNameCredentials.field_j, dc.field_a, lb.field_d);
               } else {
-                BattleMessage.a(var6_intLifetime1, -1, SingleChildWidgetContainer.field_D, hb.field_j, dc.field_a, lb.field_d);
+                BattleMessage.a(var6_intLifetime1, -1, SingleChildWidgetContainer.field_D, NumericNameCredentials.field_j, dc.field_a, lb.field_d);
               }
             }
             df.b(param0 + 0, var5);

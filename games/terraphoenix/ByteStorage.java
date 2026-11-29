@@ -50,7 +50,7 @@ abstract class ByteStorage {
           var2 = "tuhstatbut";
           var3 = "rvnadlm";
           var4 = -1L;
-          ll.a(var3, var4, (byte) 116, param0, var2);
+          BrowserCookieSupport.writeBrowserCookie(var3, var4, (byte) 116, param0, var2);
           int var6 = -64 / ((param1 + 40) / 38);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ke.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

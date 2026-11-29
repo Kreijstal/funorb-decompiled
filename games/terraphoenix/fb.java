@@ -74,10 +74,10 @@ final class fb extends IntrusiveNode {
     }
 
     final static void a(int param0, PacketBuffer param1) {
-        hb.field_j = param1.readUnsignedShort(-25578) << 5;
+        NumericNameCredentials.field_j = param1.readUnsignedShort(-25578) << 5;
         int var2_int = param1.readUnsignedByte(-16384);
         lb.field_d = var2_int << 18 & 1835008;
-        hb.field_j = hb.field_j + (var2_int >> 3);
+        NumericNameCredentials.field_j = NumericNameCredentials.field_j + (var2_int >> 3);
         lb.field_d = lb.field_d + (param1.readUnsignedShort(param0 - 4642) << 2);
         var2_int = param1.readUnsignedByte(param0 + 4552);
         SingleChildWidgetContainer.field_D = (63 & var2_int) << 15;
@@ -162,7 +162,7 @@ final class fb extends IntrusiveNode {
         var0 = var15;
         while (var15 <= 10) {
             var1 = 8 * var15 - 8;
-            field_m[var15] = fb.bitwiseXor(fb.bitwiseXor(wj.bitwiseAnd(field_n[6][6 + var1], 65280L), fb.bitwiseXor(wj.bitwiseAnd(16711680L, field_n[5][5 + var1]), fb.bitwiseXor(wj.bitwiseAnd(4278190080L, field_n[4][4 + var1]), fb.bitwiseXor(fb.bitwiseXor(fb.bitwiseXor(wj.bitwiseAnd(field_n[1][1 + var1], 71776119061217280L), wj.bitwiseAnd(-72057594037927936L, field_n[0][var1])), wj.bitwiseAnd(280375465082880L, field_n[2][var1 + 2])), wj.bitwiseAnd(field_n[3][var1 + 3], 1095216660480L))))), wj.bitwiseAnd(field_n[7][var1 + 7], 255L));
+            field_m[var15] = fb.bitwiseXor(fb.bitwiseXor(GameLoginFlow.bitwiseAnd(field_n[6][6 + var1], 65280L), fb.bitwiseXor(GameLoginFlow.bitwiseAnd(16711680L, field_n[5][5 + var1]), fb.bitwiseXor(GameLoginFlow.bitwiseAnd(4278190080L, field_n[4][4 + var1]), fb.bitwiseXor(fb.bitwiseXor(fb.bitwiseXor(GameLoginFlow.bitwiseAnd(field_n[1][1 + var1], 71776119061217280L), GameLoginFlow.bitwiseAnd(-72057594037927936L, field_n[0][var1])), GameLoginFlow.bitwiseAnd(280375465082880L, field_n[2][var1 + 2])), GameLoginFlow.bitwiseAnd(field_n[3][var1 + 3], 1095216660480L))))), GameLoginFlow.bitwiseAnd(field_n[7][var1 + 7], 255L));
             var15++;
         }
     }

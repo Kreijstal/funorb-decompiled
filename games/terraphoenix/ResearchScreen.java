@@ -130,16 +130,16 @@ final class ResearchScreen {
         }
     }
 
-    final static int a(byte param0) {
+    final static int getDialogTop(byte param0) {
         if (param0 != -5) {
           return -8;
         }
         return InteractiveWidget.field_F;
     }
 
-    public static void b(int param0) {
+    public static void clearResearchScreenStatics(int param0) {
         if (param0 != 6195) {
-          ResearchScreen.c(-99);
+          ResearchScreen.getQuickChatParameterTypes(-99);
         }
         field_h = null;
         field_g = null;
@@ -153,7 +153,7 @@ final class ResearchScreen {
         return this;
     }
 
-    final static void a(int param0, int param1, int param2, int[] param3, int param4) {
+    final static void fillHalfBlendSpan(int param0, int param1, int param2, int[] param3, int param4) {
         int[] var5 = null;
         int var6 = 0;
         int var7 = 0;
@@ -195,7 +195,7 @@ final class ResearchScreen {
         }
     }
 
-    final static rh[] c(int param0) {
+    final static rh[] getQuickChatParameterTypes(int param0) {
         if (param0 > -35) {
           return (rh[]) null;
         }
@@ -791,7 +791,7 @@ final class ResearchScreen {
         }
     }
 
-    final static void a(byte param0, int param1, int param2) {
+    final static void drawStartupLogoAnimation(byte param0, int param1, int param2) {
         int var3;
         int var4;
         int var5;
@@ -816,7 +816,7 @@ final class ResearchScreen {
         }
         if (param0 != -79) {
           var9 = (int[]) null;
-          ResearchScreen.a(-64, -120, 87, (int[]) null, 24);
+          ResearchScreen.fillHalfBlendSpan(-64, -120, 87, (int[]) null, 24);
         }
         IntrusiveNodeHashTable.a(1, StandardContentDialog.field_ib);
         ob.b();
@@ -890,7 +890,7 @@ final class ResearchScreen {
           this.field_i = this.field_i + 1;
           if (this.field_i >= 0) {
             this.field_i = 0;
-            ja.field_i = 3;
+            ClientScreenState.field_i = 3;
           }
           return this;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

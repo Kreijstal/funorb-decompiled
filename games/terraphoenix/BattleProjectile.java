@@ -219,7 +219,7 @@ final class BattleProjectile {
             return this;
           }
           if (-1 != var6.field_j) {
-            var6.field_j = hb.field_h[var6.field_j];
+            var6.field_j = NumericNameCredentials.field_h[var6.field_j];
             if (var6.field_j == -1) {
               if (var6.field_b == -1) {
                 var6.field_v = -1;
@@ -413,7 +413,7 @@ final class BattleProjectile {
           }
           return null;
         }
-        if (ja.field_n > 0) {
+        if (ClientScreenState.field_n > 0) {
           return this;
         }
         var2 = 1;
@@ -726,7 +726,7 @@ final class BattleProjectile {
         return this;
     }
 
-    final static int a(int param0, String param1, boolean param2, int param3, int param4, String param5, String param6) {
+    final static int pollAccountCreation(int param0, String param1, boolean param2, int param3, int param4, String param5, String param6) {
         gd var7 = null;
         RuntimeException var7_ref = null;
         gd var8 = null;
@@ -822,7 +822,7 @@ final class BattleProjectile {
           this.field_s == 3 &&
           !(var8.field_j >= 7)) &&
           100.0 * Math.random() < (double)this.field_o) {
-          var7.field_j = hb.field_h[var7.field_j];
+          var7.field_j = NumericNameCredentials.field_h[var7.field_j];
           if (var8.field_j == -1) {
             if (var8.field_b != -1) {
               var8.field_v = 0;
@@ -1187,10 +1187,10 @@ final class BattleProjectile {
         int var8Lifetime1;
         int var9Lifetime1;
         try {
-          BattleState.field_p = ig.a(param0, 0, "frame_top", "commonui");
-          qb.field_f = ig.a(param0, 0, "frame_bottom", "commonui");
+          BattleState.field_p = ig.loadNamedRgbSpriteFrames(param0, 0, "frame_top", "commonui");
+          qb.field_f = ig.loadNamedRgbSpriteFrames(param0, 0, "frame_bottom", "commonui");
           AchievementNotification.field_o = IntrusiveNodeHashTable.a("jagex_logo_grey", "commonui", param0, param3 + 2039);
-          i.field_c = ig.a(param0, 0, "button", "commonui");
+          i.field_c = ig.loadNamedRgbSpriteFrames(param0, 0, "button", "commonui");
           AccountRequestState.field_c = IterableNodeHashTable.a("validation", (byte) -90, "commonui", param0);
           ra.field_l = (BitmapFont) ((Object) ec.a("commonui", 8192, param1, param0, "arezzo12"));
           WeightedObjectCache.field_e = (BitmapFont) ((Object) ec.a("commonui", 8192, param1, param0, "arezzo14"));
@@ -1214,7 +1214,7 @@ final class BattleProjectile {
           var20[1][var8Lifetime1] = 2394342;
           if (param3 != -2040) {
             String var14 = (String) null;
-            BattleProjectile.a(-71, (String) null, false, 84, -18, (String) null, (String) null);
+            BattleProjectile.pollAccountCreation(-71, (String) null, false, 84, -18, (String) null, (String) null);
           }
           var20[3][var8Lifetime1] = 4767999;
           for (var9 = 0; 3 > var9; var9++) {
@@ -1225,7 +1225,7 @@ final class BattleProjectile {
             }
           }
           var9Lifetime1 = var18.field_t;
-          ja.c((byte) 109);
+          ClientScreenState.pushRasterState((byte) 109);
           var18.bindAsRenderTarget();
           SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.field_k, SoftwareRasterizer.field_j);
           var16 = new Sprite(var9Lifetime1, var9Lifetime1);

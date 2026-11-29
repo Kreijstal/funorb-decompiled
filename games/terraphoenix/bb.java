@@ -144,9 +144,9 @@ final class bb {
             var4 = var3;
             var4 = var3;
           }
-          if (null != hb.field_o &&
-            !hb.field_o.equals(param2.getParameter("session"))) {
-            var4 = hb.field_o;
+          if (null != NumericNameCredentials.field_o &&
+            !NumericNameCredentials.field_o.equals(param2.getParameter("session"))) {
+            var4 = NumericNameCredentials.field_o;
           }
           stackIn_10_0 = MidiPcmStream.rewriteAppletUrlContext(param1, (String) (var4), (String) (var3), false, -1);
           return stackIn_10_0;

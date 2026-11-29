@@ -410,7 +410,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         if (param0 < 77) {
           this.drawWidget(-35, 9, -77, 87);
         }
-        if (ja.a(true) ||
+        if (ClientScreenState.isSavedLoginAvailable(true) ||
           !(this.field_N.text.length() <= 0) &&
           !(this.field_R.text.length() <= 0)) {
           DisplayNameSelectionPanel.a(this.field_R.text, (byte) 75, this.field_N.text);

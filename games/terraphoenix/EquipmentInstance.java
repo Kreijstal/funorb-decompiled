@@ -10,7 +10,7 @@ final class EquipmentInstance {
     static int field_f;
     int field_g;
 
-    final static boolean a(byte param0, String param1, String param2) {
+    final static boolean containsNameOrReverseWithoutUnderscores(byte param0, String param1, String param2) {
         String var3 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;
@@ -48,11 +48,11 @@ final class EquipmentInstance {
         }
     }
 
-    final void a(int param0) {
-        if (this.a(true) > 0) {
-          this.field_c = this.a(true);
+    final void refillEquipmentAmmunition(int param0) {
+        if (this.getMagazineCapacity(true) > 0) {
+          this.field_c = this.getMagazineCapacity(true);
         }
-        if (this.a(true) == 0) {
+        if (this.getMagazineCapacity(true) == 0) {
           this.field_c = 1000;
         }
         if (param0 != 0) {
@@ -60,7 +60,7 @@ final class EquipmentInstance {
         }
     }
 
-    final EquipmentInstance a(SquadInventory param0, SquadInventory param1, int param2) {
+    final EquipmentInstance consumeAmmunitionReplacements(SquadInventory param0, SquadInventory param1, int param2) {
         Object stackIn_10_0 = null;
         Object stackIn_19_0 = null;
         Object stackIn_27_0 = null;
@@ -84,7 +84,7 @@ final class EquipmentInstance {
         try {
           if (param2 != 8) {
             var6 = (SquadInventory) null;
-            this.a((SquadInventory) null, (SquadInventory) null, -102);
+            this.consumeAmmunitionReplacements((SquadInventory) null, (SquadInventory) null, -102);
           }
           boolean decompiledFrameRemainder2 = true;
           if (this.field_a) {
@@ -185,7 +185,7 @@ final class EquipmentInstance {
         }
     }
 
-    final int a(boolean param0) {
+    final int getMagazineCapacity(boolean param0) {
         if (!param0) {
           return -114;
         }
@@ -199,7 +199,7 @@ final class EquipmentInstance {
         field_b = null;
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static Sprite[] buildBeveledNineSliceFrame(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         int stackIn_13_0 = 0;
         int stackIn_24_0 = 0;
         int stackIn_26_0 = 0;

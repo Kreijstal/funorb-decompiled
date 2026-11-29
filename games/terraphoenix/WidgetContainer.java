@@ -368,9 +368,9 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
     }
 
     final static void a(int param0, int param1, int param2) {
-        ja.field_i = 15;
-        wj.field_a = param2;
-        nb.field_g = param0;
+        ClientScreenState.field_i = 15;
+        GameLoginFlow.field_a = param2;
+        LoginCredentials.field_g = param0;
         if (param1 != -25786) {
           WidgetContainer.isAsciiDigit((byte) -77, 'ￎ');
         }

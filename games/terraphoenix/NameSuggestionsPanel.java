@@ -7,7 +7,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
     static String field_H;
     static IntrusiveDeque field_F;
     static int field_J;
-    static nb field_K;
+    static LoginCredentials field_K;
     private String[] field_I;
 
     NameSuggestionsPanel(NameSuggestionListener param0) {
@@ -89,7 +89,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         var4 = Terraphoenix.field_V;
         try {
           if (param0 != -3) {
-            field_K = (nb) null;
+            field_K = (LoginCredentials) null;
           }
           var5 = GrowableIntArray.field_e;
           var1 = var5;
@@ -220,7 +220,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
           if (param2 == 30) {
             return false;
           }
-          field_K = (nb) null;
+          field_K = (LoginCredentials) null;
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

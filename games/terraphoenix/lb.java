@@ -61,7 +61,7 @@ final class lb {
           String var4 = null;
           String var5 = null;
           try {
-            hb.field_o = param0;
+            NumericNameCredentials.field_o = param0;
             try {
               var3 = param1.getParameter("cookieprefix");
               var4 = param1.getParameter("cookiehost");

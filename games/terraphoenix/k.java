@@ -28,8 +28,8 @@ final class k {
         try {
           dj.field_d = false;
           DefaultTextWidgetRenderer.field_k = param2 ? true : false;
-          if (null != nb.field_b) {
-            if (!nb.field_b.field_J) {
+          if (null != LoginCredentials.field_b) {
+            if (!LoginCredentials.field_b.field_J) {
               return;
             }
             if (param0 == 8) {
@@ -53,7 +53,7 @@ final class k {
               if (ok.field_h) {
                 param1 = TextLayout.field_g;
               }
-              nb.field_b.showResult(true, param1, param0);
+              LoginCredentials.field_b.showResult(true, param1, param0);
             }
             if (param0 != 256) {
               if (param0 == 10) {

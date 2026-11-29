@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ml extends hb {
+final class AlternateNumericNameCredentials extends NumericNameCredentials {
     static String field_t;
     static int field_s;
     static String field_r;
 
-    final static String e(int param0) {
+    final static String getVisibleTooltipText(int param0) {
         if (param0 != 19290) {
-          ml.clearStaticReferences((byte) 51);
+          AlternateNumericNameCredentials.clearStaticReferences((byte) 51);
           if (ArchiveProvider.field_c) {
             return null;
           }
@@ -32,7 +32,7 @@ final class ml extends hb {
         return null;
     }
 
-    final cm c(int param0) {
+    final cm getLoginMethod(int param0) {
         if (param0 != 0) {
           field_s = -100;
           return ProgressMessageDialog.field_nb;
@@ -40,7 +40,7 @@ final class ml extends hb {
         return ProgressMessageDialog.field_nb;
     }
 
-    ml(long param0, String param1) {
+    AlternateNumericNameCredentials(long param0, String param1) {
         super(param0, param1);
     }
 

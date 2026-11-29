@@ -64,7 +64,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             if (var2_int >= 0) {
               var3 = 1 + u.field_g & 127;
               if (var3 != BattleUnit.field_V) {
-                ll.field_b[u.field_g] = var2_int;
+                BrowserCookieSupport.field_b[u.field_g] = var2_int;
                 ah.field_E[u.field_g] = (char)0;
                 u.field_g = var3;
               }
@@ -164,7 +164,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
               re.isSupportedCp1252KeyCharacter(-10152, (char) var2_int)) {
               var3 = 127 & u.field_g + 1;
               if (BattleUnit.field_V != var3) {
-                ll.field_b[u.field_g] = -1;
+                BrowserCookieSupport.field_b[u.field_g] = -1;
                 ah.field_E[u.field_g] = (char)var2_int;
                 u.field_g = var3;
               }

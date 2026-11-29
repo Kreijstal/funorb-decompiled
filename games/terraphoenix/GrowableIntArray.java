@@ -332,7 +332,7 @@ final class GrowableIntArray {
             field_h = (String) null;
           }
           MouseWheelInput.field_b = ResearchScreen.mouseY;
-          ja.field_l = sj.field_c;
+          ClientScreenState.field_l = sj.field_c;
           sj.field_c = false;
           DiskArchiveRequest.field_I = MusicPatchNode.field_z;
           mm.field_c = IsaacCipher.field_l;

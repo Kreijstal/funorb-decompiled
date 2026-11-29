@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ll {
+final class BrowserCookieSupport {
     static int field_a;
     static int[] field_b;
     static boolean field_c;
     static int[][] field_d;
 
-    final static String a(int param0, byte[] param1) {
+    final static String decodeCp1252Bytes(int param0, byte[] param1) {
         RuntimeException var2 = null;
         String stackIn_2_0 = null;
         String stackIn_4_0 = null;
@@ -36,27 +36,27 @@ final class ll {
         }
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void initializeHighscoreMenuSelection(byte param0, boolean param1) {
         vi.field_q = 0;
         vi.field_p = ByteStorage.field_c;
         ClientException.field_e = 0;
         ArchiveProvider.field_d = 0;
         ProgressMessageDialog.field_ob = new QuickChatMenu(2);
         if (param0 == 49) {
-          ProgressMessageDialog.field_ob.a(-1, param1, kk.a(param0 + 10423, DisplayMode.field_j, MouseWheelInput.field_b), param0 - 134);
+          ProgressMessageDialog.field_ob.initializeMenuSelection(-1, param1, kk.a(param0 + 10423, DisplayMode.field_j, MouseWheelInput.field_b), param0 - 134);
           return;
         }
     }
 
-    public static void b(int param0) {
+    public static void clearMenuLayoutReferences(int param0) {
         field_d = (int[][]) null;
         field_b = null;
         if (param0 != 1000) {
-          ll.a((byte) -104, false);
+          BrowserCookieSupport.initializeHighscoreMenuSelection((byte) -104, false);
         }
     }
 
-    final static void a(String param0, long param1, byte param2, java.applet.Applet param3, String param4) {
+    final static void writeBrowserCookie(String param0, long param1, byte param2, java.applet.Applet param3, String param4) {
         try {
           RuntimeException stackIn_9_0 = null;
           StringBuilder stackIn_9_1 = null;
@@ -86,7 +86,7 @@ final class ll {
               var8Lifetime2 = var10;
               var8Lifetime3 = var10;
               if (param1 >= 0L) {
-                var8Lifetime4 = var10 + "; Expires=" + WeightedCacheEntry.formatCookieExpiryDate(1000L * param1 + ll.correctedCurrentTimeMillis(1000), -1) + "; Max-Age=" + param1;
+                var8Lifetime4 = var10 + "; Expires=" + WeightedCacheEntry.formatCookieExpiryDate(1000L * param1 + BrowserCookieSupport.correctedCurrentTimeMillis(1000), -1) + "; Max-Age=" + param1;
               } else {
                 var8Lifetime4 = var10 + "; Discard;";
               }
@@ -133,7 +133,7 @@ final class ll {
         if (var1 < MusicPatchNode.field_n) {
           ba.field_i = ba.field_i + (MusicPatchNode.field_n - var1);
           if (param0 != 1000) {
-            ll.correctedCurrentTimeMillis(101);
+            BrowserCookieSupport.correctedCurrentTimeMillis(101);
             MusicPatchNode.field_n = var1;
             return var1 + ba.field_i;
           }
@@ -144,7 +144,7 @@ final class ll {
           MusicPatchNode.field_n = var1;
           return var1 + ba.field_i;
         }
-        ll.correctedCurrentTimeMillis(101);
+        BrowserCookieSupport.correctedCurrentTimeMillis(101);
         MusicPatchNode.field_n = var1;
         return var1 + ba.field_i;
     }

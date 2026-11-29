@@ -129,7 +129,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput((byte) 117)) {
           return null;
         }
-        if ((this.field_c + 350L) > ll.correctedCurrentTimeMillis(1000)) {
+        if ((this.field_c + 350L) > BrowserCookieSupport.correctedCurrentTimeMillis(1000)) {
           return null;
         }
         int var2 = 86 / ((param0 - 40) / 61);
@@ -140,7 +140,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput((byte) 117)) {
           return ab.field_d;
         }
-        if (ll.correctedCurrentTimeMillis(1000) < (350L + this.field_c)) {
+        if (BrowserCookieSupport.correctedCurrentTimeMillis(1000) < (350L + this.field_c)) {
           return kj.field_d;
         }
         if (param0 != -16323) {
@@ -259,7 +259,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (param0 < 11) {
           this.getValidationMessage((byte) -21);
         }
-        this.field_c = ll.correctedCurrentTimeMillis(1000);
+        this.field_c = BrowserCookieSupport.correctedCurrentTimeMillis(1000);
     }
 
     abstract String evaluateValidationMessage(int param0);

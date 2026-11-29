@@ -39,7 +39,7 @@ final class SquadEquipmentScreen {
           this.field_f = this.field_f + 1;
           if (this.field_f >= 0) {
             this.field_f = 0;
-            ja.field_i = 4;
+            ClientScreenState.field_i = 4;
           }
           return this;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -75,7 +75,7 @@ final class SquadEquipmentScreen {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 < 21) {
-            SquadEquipmentScreen.b(48);
+            SquadEquipmentScreen.getAccountFormName(48);
           }
           stackIn_3_0 = AccountRequestState.a(19758, param1, (int)param1.length());
           return stackIn_3_0;
@@ -93,7 +93,7 @@ final class SquadEquipmentScreen {
         }
     }
 
-    final static String b(int param0) {
+    final static String getAccountFormName(int param0) {
         if (param0 != 3) {
           field_c = (Sprite) null;
         }

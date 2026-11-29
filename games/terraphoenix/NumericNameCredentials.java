@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class hb extends nb {
+class NumericNameCredentials extends LoginCredentials {
     static int[] field_h;
     static int field_j;
     static Sprite field_m;
@@ -13,7 +13,7 @@ class hb extends nb {
     static int field_i;
     static int field_n;
 
-    final static int a(GameShell param0, int param1, boolean param2) {
+    final static int pollAccountMenuActions(GameShell param0, int param1, boolean param2) {
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
@@ -40,7 +40,7 @@ class hb extends nb {
         }
     }
 
-    final static void a(BitmapFont param0, int param1, int param2, String param3, TextLineMetrics param4) {
+    final static void computeJustifiedCaretPositions(BitmapFont param0, int param1, int param2, String param3, TextLineMetrics param4) {
         int var7 = 0;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
@@ -106,21 +106,21 @@ class hb extends nb {
         }
     }
 
-    cm c(int param0) {
+    cm getLoginMethod(int param0) {
         if (param0 != 0) {
           GameShell var3 = (GameShell) null;
-          hb.a((GameShell) null, 1, true);
+          NumericNameCredentials.pollAccountMenuActions((GameShell) null, 1, true);
         }
         return hf.field_s;
     }
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeCredentials(byte param0, PacketBuffer param1) {
         try {
           param1.writeLong(this.field_k, 76);
           param1.writeBase38String(-97, this.field_q);
           if (param0 != -2) {
             PacketBuffer var4 = (PacketBuffer) null;
-            this.a((byte) -36, (PacketBuffer) null);
+            this.writeCredentials((byte) -36, (PacketBuffer) null);
           }
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "hb.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -137,7 +137,7 @@ class hb extends nb {
         field_o = null;
     }
 
-    hb(long param0, String param1) {
+    NumericNameCredentials(long param0, String param1) {
         try {
           this.field_q = param1;
           this.field_k = param0;

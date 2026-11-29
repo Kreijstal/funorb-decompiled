@@ -145,8 +145,8 @@ abstract class ResizableModalDialog extends ModalDialog {
           if (!param1) {
             return 0;
           }
-          ProgressMessageDialog.field_ob.a(kk.a(10472, DisplayMode.field_j, MouseWheelInput.field_b), 127, kk.a(10472, mm.field_c, lm.field_c));
-          if (ProgressMessageDialog.field_ob.c((byte) -121)) {
+          ProgressMessageDialog.field_ob.updatePointerSelection(kk.a(10472, DisplayMode.field_j, MouseWheelInput.field_b), 127, kk.a(10472, mm.field_c, lm.field_c));
+          if (ProgressMessageDialog.field_ob.isClickOrConfirmRequested((byte) -121)) {
             if (0 == ProgressMessageDialog.field_ob.field_h) {
               stackIn_61_0 = 3;
               return stackIn_61_0;
@@ -162,8 +162,8 @@ abstract class ResizableModalDialog extends ModalDialog {
               stackIn_81_0 = 0;
               return stackIn_81_0;
             }
-            ProgressMessageDialog.field_ob.a((byte) -125, 0);
-            if (ProgressMessageDialog.field_ob.c((byte) -121)) {
+            ProgressMessageDialog.field_ob.handleHorizontalSelectionKey((byte) -125, 0);
+            if (ProgressMessageDialog.field_ob.isClickOrConfirmRequested((byte) -121)) {
               if (ProgressMessageDialog.field_ob.field_h == 0) {
                 stackIn_73_0 = 3;
                 return stackIn_73_0;
@@ -583,8 +583,8 @@ abstract class ResizableModalDialog extends ModalDialog {
           if (!param1) {
             return 0;
           }
-          ProgressMessageDialog.field_ob.a(kk.a(10472, DisplayMode.field_j, MouseWheelInput.field_b), 127, kk.a(10472, mm.field_c, lm.field_c));
-          if (ProgressMessageDialog.field_ob.c((byte) -121)) {
+          ProgressMessageDialog.field_ob.updatePointerSelection(kk.a(10472, DisplayMode.field_j, MouseWheelInput.field_b), 127, kk.a(10472, mm.field_c, lm.field_c));
+          if (ProgressMessageDialog.field_ob.isClickOrConfirmRequested((byte) -121)) {
             if (0 == ProgressMessageDialog.field_ob.field_h) {
               stackIn_61_0 = 3;
               return stackIn_61_0;
@@ -600,8 +600,8 @@ abstract class ResizableModalDialog extends ModalDialog {
               stackIn_81_0 = 0;
               return stackIn_81_0;
             }
-            ProgressMessageDialog.field_ob.a((byte) -125, 0);
-            if (ProgressMessageDialog.field_ob.c((byte) -121)) {
+            ProgressMessageDialog.field_ob.handleHorizontalSelectionKey((byte) -125, 0);
+            if (ProgressMessageDialog.field_ob.isClickOrConfirmRequested((byte) -121)) {
               if (ProgressMessageDialog.field_ob.field_h == 0) {
                 stackIn_73_0 = 3;
                 return stackIn_73_0;
