@@ -146,10 +146,10 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               }
               if (decompiledFrameRemainder0) {
                 pd.field_l = -1;
-                ResourceArchive.field_k = ll.field_r;
+                ResourceArchive.field_k = HighscoreTableRequest.field_r;
               }
             }
-            if (ll.field_r == ResourceArchive.field_k &&
+            if (HighscoreTableRequest.field_r == ResourceArchive.field_k &&
               ByteArrayPoolSupport.b(-128)) {
               aj.field_w = AccountRequestState.field_a.readLong(-109);
               DirectByteStorage.field_k = AccountRequestState.field_a.readUnsignedByte(false);
@@ -370,7 +370,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         try {
           aj.field_q = param7;
           GameMenuController.field_d = param0;
-          kh.field_d = param5;
+          LevelDefinition.field_d = param5;
           WhirlpoolHasher.field_m = param4;
           pb.field_g = param3;
         } catch (RuntimeException runtimeException) {

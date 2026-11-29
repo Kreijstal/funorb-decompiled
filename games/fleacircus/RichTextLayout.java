@@ -171,7 +171,7 @@ final class RichTextLayout extends TextLayout {
           var12 = new RgbSprite(var17.field_w - 2 * var9Lifetime1, var9Lifetime1);
           var12.bindAsRenderTarget();
           var17.drawOpaque(-var9Lifetime1, 0);
-          ia.a(-125);
+          AwardListRequest.restoreSavedRasterState(-125);
           SoundCache.field_h = new RgbSprite[]{var15, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "j.H(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

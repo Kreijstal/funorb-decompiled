@@ -126,7 +126,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           }
           ResourceArchive.field_c.field_x = 0;
           ResourceArchive.field_c.field_S = 0;
-          ll.d(336);
+          HighscoreTableRequest.renderSelectedLevelPreview(336);
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "vf.K(" + param0 + ')');
         }

@@ -41,7 +41,7 @@ abstract class ByteStorage {
         if (256 > var5) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_d, SoftwareRasterizer.field_k, 0, -var5 + 256);
         }
-        ia.a(-74);
+        AwardListRequest.restoreSavedRasterState(-74);
         if (150 <= vg.field_z) {
           MenuSelectionInput.field_e.drawWithOpacity(var3 + 15, 10 + var4, var5);
         } else {
@@ -136,16 +136,16 @@ abstract class ByteStorage {
     }
 
     final static boolean a(int param0) {
-        fg var1 = null;
+        ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;
         int var3 = 0;
-        fg var4 = null;
+        ReflectionCheckRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         int var2Lifetime1;
         var3 = fleas.field_A ? 1 : 0;
         try {
-          var4 = (fg) (ProxySocketConnector.field_m.beginForward((byte) 47));
+          var4 = (ReflectionCheckRequest) (ProxySocketConnector.field_m.beginForward((byte) 47));
           var1 = var4;
           if (var1 == null) {
             return false;

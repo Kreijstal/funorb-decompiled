@@ -104,14 +104,14 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     final static void a(int param0, int param1) {
         RuntimeException var2 = null;
         int var3 = 0;
-        hg var4 = null;
+        RankingRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = fleas.field_A ? 1 : 0;
         try {
-          var4 = (hg) (ak.field_d.beginForward((byte) 47));
+          var4 = (RankingRequest) (ak.field_d.beginForward((byte) 47));
           while (var4 != null) {
             PcmOutputWorker.a(var4, (byte) 30, param0);
-            var4 = (hg) (ak.field_d.nextForward((byte) -105));
+            var4 = (RankingRequest) (ak.field_d.nextForward((byte) -105));
           }
           if (param1 == 960240129) {
             return;

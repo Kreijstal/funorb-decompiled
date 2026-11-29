@@ -155,7 +155,7 @@ final class pf {
           IntrusiveDeque.field_a = param0;
           d.field_L = true;
           if (IntrusiveDeque.field_a == 0) {
-            var3_int = nb.a(ResourceArchive.field_o, vh.field_l, pb.field_e, sc.field_d, 1);
+            var3_int = nb.wrapTextToWidth(ResourceArchive.field_o, vh.field_l, pb.field_e, sc.field_d, 1);
             var4 = var3_int + 3;
             m.field_c = new int[var4];
             fb.field_d = new String[var4];
@@ -174,7 +174,7 @@ final class pf {
             m.field_c[-1 + var4] = 1;
             ProxyAuthenticationRequiredException.field_e[1] = 5;
           } else if (IntrusiveDeque.field_a == 1) {
-            var3_int = nb.a(ResourceArchive.field_o, vh.field_l, pb.field_e, sc.field_d, 1);
+            var3_int = nb.wrapTextToWidth(ResourceArchive.field_o, vh.field_l, pb.field_e, sc.field_d, 1);
             var4 = 2 + var3_int;
             fb.field_d = new String[var4];
             m.field_c = new int[var4];
@@ -191,10 +191,10 @@ final class pf {
             ProxyAuthenticationRequiredException.field_e[0] = 5;
           } else if (IntrusiveDeque.field_a != 2) {
             if (IntrusiveDeque.field_a == 3) {
-              if (!fg.field_q.privilegedTasksEnabled) {
-                var3_int = nb.a(sa.field_b, vh.field_l, pb.field_e, sc.field_d, 1);
+              if (!ReflectionCheckRequest.field_q.privilegedTasksEnabled) {
+                var3_int = nb.wrapTextToWidth(sa.field_b, vh.field_l, pb.field_e, sc.field_d, 1);
               } else {
-                var3_int = nb.a(aj.field_x, vh.field_l, pb.field_e, sc.field_d, 1);
+                var3_int = nb.wrapTextToWidth(aj.field_x, vh.field_l, pb.field_e, sc.field_d, 1);
               }
               var4 = 2 + var3_int;
               m.field_c = new int[var4];
@@ -211,7 +211,7 @@ final class pf {
               m.field_c[-1 + var4] = 0;
               ProxyAuthenticationRequiredException.field_e[0] = 5;
             } else if (IntrusiveDeque.field_a == 4) {
-              var3_int = nb.a(oc.field_c, vh.field_l, pb.field_e, sc.field_d, 1);
+              var3_int = nb.wrapTextToWidth(oc.field_c, vh.field_l, pb.field_e, sc.field_d, 1);
               var4 = var3_int + 2;
               fb.field_d = new String[var4];
               m.field_c = new int[var4];
@@ -230,7 +230,7 @@ final class pf {
               if (IntrusiveDeque.field_a != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = nb.a(tg.field_a, vh.field_l, pb.field_e, sc.field_d, 1);
+              var3_int = nb.wrapTextToWidth(tg.field_a, vh.field_l, pb.field_e, sc.field_d, 1);
               var4 = var3_int + 3;
               m.field_c = new int[var4];
               fb.field_d = new String[var4];
@@ -250,7 +250,7 @@ final class pf {
               ProxyAuthenticationRequiredException.field_e[1] = 5;
             }
           } else {
-            var3_int = nb.a(ModalDialog.substituteIndexedPlaceholders(WhirlpoolHasher.field_q, new String[]{"<br><%0><br>"}, true), vh.field_l, pb.field_e, sc.field_d, 1);
+            var3_int = nb.wrapTextToWidth(ModalDialog.substituteIndexedPlaceholders(WhirlpoolHasher.field_q, new String[]{"<br><%0><br>"}, true), vh.field_l, pb.field_e, sc.field_d, 1);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(sc.field_d[var5])) {
@@ -267,7 +267,7 @@ final class pf {
             oe.field_c = new String[var3_int - (var4 + 1)];
             ArrayBlockSupport.copyObjectRange(sc.field_d, var4 + 1, oe.field_c, 0, -var4 + (var3_int - 1));
             var4 = -1;
-            var3_int = nb.a(ModalDialog.substituteIndexedPlaceholders(GameAppletShell.field_g, new String[]{"<br><%0><br>"}, true), vh.field_l, pb.field_e, sc.field_d, 1);
+            var3_int = nb.wrapTextToWidth(ModalDialog.substituteIndexedPlaceholders(GameAppletShell.field_g, new String[]{"<br><%0><br>"}, true), vh.field_l, pb.field_e, sc.field_d, 1);
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(sc.field_d[var5])) {
                 continue;

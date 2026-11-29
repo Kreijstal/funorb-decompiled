@@ -25,13 +25,13 @@ final class ql extends IntrusiveNode {
     }
 
     final static void a(int param0, int param1, int param2, int param3) {
-        SoftwareRasterizer.saveClip(si.field_R);
+        SoftwareRasterizer.saveClip(TriangleMesh.field_R);
         int var4 = param3;
         int var5 = param2;
         int var6 = 26 % ((-63 - param1) / 50);
         SoftwareRasterizer.setClip(var4, var5, 16 + var4, 16 + var5);
         se.field_a[param0].drawWithIntensity(-4, -4, 128);
-        SoftwareRasterizer.restoreClip(si.field_R);
+        SoftwareRasterizer.restoreClip(TriangleMesh.field_R);
     }
 
     final static fh a(int param0, int param1) {

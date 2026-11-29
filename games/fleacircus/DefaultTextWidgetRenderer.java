@@ -110,7 +110,7 @@ class DefaultTextWidgetRenderer implements ComponentLayout, TextWidgetRenderer {
               this.field_j.drawString(this.resolveDisplayText(31, param3), this.getUnalignedTextOriginX(param3, param4, true, param1), var12 + this.getUnalignedTextOriginY(param3, param5, param0, -3), param7, param6);
             }
           }
-          ia.a(-99);
+          AwardListRequest.restoreSavedRasterState(-99);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -245,7 +245,7 @@ class DefaultTextWidgetRenderer implements ComponentLayout, TextWidgetRenderer {
             var12 = this.getTextOriginY(param0, param2, (byte) -82) + Math.min(this.getTextAreaHeight(param2, -21), Math.min(var8.field_c, 1 + var7 >= var15.field_c.length ? var8.field_c : var14.field_c[1 + var7].field_a));
             TextHotspotBounds.a((byte) -52, param2.field_u + (param4 + param2.field_y), param4 + param2.field_y, param0 - (-param2.field_z - param2.field_j), param0 + param2.field_z);
             DisplayNameSelectionPanel.field_M.drawRasterLine(param1 ^ 4, var10, var11, var12, this.field_c, var10);
-            ia.a(-69);
+            AwardListRequest.restoreSavedRasterState(-69);
           }
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "e.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
@@ -323,7 +323,7 @@ class DefaultTextWidgetRenderer implements ComponentLayout, TextWidgetRenderer {
             var15 = stackIn_20_0;
             DisplayNameSelectionPanel.field_M.fillTranslucentRectangle(this.field_p >>> 24, var15 - var14, false, this.field_p, var13.field_c, this.field_m + param2 + param0.field_z + (param0.field_n + var13.field_a), this.getUnalignedTextOriginX(param0, var14, true, param5));
           }
-          ia.a(-69);
+          AwardListRequest.restoreSavedRasterState(-69);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

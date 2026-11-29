@@ -335,12 +335,12 @@ final class WidgetTheme {
           if (StandardContentDialog.field_kb == StandardContentDialog.field_ob &&
             param0.equals(IterableNodeHashTable.field_d)) {
             StandardContentDialog.field_kb = ql.field_l;
-            stackIn_11_0 = kh.field_a;
+            stackIn_11_0 = LevelDefinition.field_a;
             return stackIn_11_0;
           }
           StandardContentDialog.field_kb = wi.field_f;
           IterableNodeHashTable.field_d = param0;
-          kh.field_a = null;
+          LevelDefinition.field_a = null;
           stackIn_9_0 = null;
           return (AccountServiceResult) (stackIn_9_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

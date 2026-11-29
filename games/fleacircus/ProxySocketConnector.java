@@ -350,7 +350,7 @@ final class ProxySocketConnector extends SocketConnector {
             return stackIn_3_0;
           }
           if (var2_int > 64) {
-            stackIn_7_0 = hg.field_i;
+            stackIn_7_0 = RankingRequest.field_i;
             return stackIn_7_0;
           }
           if (param0.charAt(0) == 34) {

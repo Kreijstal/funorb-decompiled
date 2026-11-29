@@ -70,7 +70,7 @@ final class ed {
             SecondaryNodeDeque.field_b.tryLoadGroupByName("benefits", -114)) {
             mf.field_b = kl.a(252, ub.field_b, "benefits", "headline");
             wh.field_b = kl.a(252, ub.field_b, "benefits", "blurbpane");
-            vj.field_c = kl.a(252, ub.field_b, "benefits", "button");
+            GameScoreTracker.field_c = kl.a(252, ub.field_b, "benefits", "button");
             sg.field_f = kl.a(252, ub.field_b, "benefits", "signup_text");
             sd.field_c = kl.a(252, ub.field_b, "benefits", "menu_text");
             df.field_b = kl.a(252, ub.field_b, "benefits", "button_frame");
@@ -111,10 +111,10 @@ final class ed {
             SoftwareRasterizer.setRasterBuffer(var27, var2, var3);
             SoftwareRasterizer.restoreClip(ab.field_c);
             ub.field_b = null;
-            GzipDecompressor.field_e = (vj.field_c.field_t - df.field_b.field_t) / 2 + 390;
-            mh.field_w = (vj.field_c.field_w - df.field_b.field_w) / 2 + 434;
-            ha.field_l = (-df.field_b.field_w + vj.field_c.field_w) / 2 + 231;
-            rj.field_o = 390 + (vj.field_c.field_t - df.field_b.field_t) / 2;
+            GzipDecompressor.field_e = (GameScoreTracker.field_c.field_t - df.field_b.field_t) / 2 + 390;
+            mh.field_w = (GameScoreTracker.field_c.field_w - df.field_b.field_w) / 2 + 434;
+            ha.field_l = (-df.field_b.field_w + GameScoreTracker.field_c.field_w) / 2 + 231;
+            rj.field_o = 390 + (GameScoreTracker.field_c.field_t - df.field_b.field_t) / 2;
           }
           if (null == GameAppletShell.field_b) {
             return;
@@ -179,7 +179,7 @@ final class ed {
             var9.draw(0, 0);
             ArchiveSourceManager.field_f = new RgbSprite(640, 480);
             ArchiveSourceManager.field_f.bindAsRenderTarget();
-            pb.field_g.drawRotated(aj.field_q + (pb.field_g.field_x >> 1), (pb.field_g.field_r >> 1) + GameMenuController.field_d, kh.field_d, 4096);
+            pb.field_g.drawRotated(aj.field_q + (pb.field_g.field_x >> 1), (pb.field_g.field_r >> 1) + GameMenuController.field_d, LevelDefinition.field_d, 4096);
             pb.field_g = null;
             ArchiveSourceManager.field_f.trimTransparentBorders();
             SoftwareRasterizer.setRasterBuffer(var28, var2Lifetime1, var3Lifetime1);
@@ -234,9 +234,9 @@ final class ed {
           if (null != ArchiveSourceManager.field_f) {
             ArchiveSourceManager.field_f.draw(0, 0);
           }
-          if (null != vj.field_c &&
+          if (null != GameScoreTracker.field_c &&
             df.field_b != null) {
-            vj.field_c.draw(231, 390);
+            GameScoreTracker.field_c.draw(231, 390);
             var1 = sg.field_f;
             if (LoginPanel.field_G.field_k == 0) {
               var1 = kf.field_i;
@@ -253,10 +253,10 @@ final class ed {
             }
             var2Lifetime4 = stackIn_46_0 + (stackIn_46_1 * WidgetTheme.lookupFixedPointSine(stackIn_46_2, stackIn_46_3 << stackIn_47_4) >> 16);
             if (var2Lifetime4 > 0) {
-              vj.field_c.drawAdditive(230, 389, var2Lifetime4);
-              vj.field_c.drawAdditive(232, 389, var2Lifetime4);
-              vj.field_c.drawAdditive(232, 391, var2Lifetime4);
-              vj.field_c.drawAdditive(230, 391, var2Lifetime4);
+              GameScoreTracker.field_c.drawAdditive(230, 389, var2Lifetime4);
+              GameScoreTracker.field_c.drawAdditive(232, 389, var2Lifetime4);
+              GameScoreTracker.field_c.drawAdditive(232, 391, var2Lifetime4);
+              GameScoreTracker.field_c.drawAdditive(230, 391, var2Lifetime4);
               var1.drawAdditive(1, 1, var2Lifetime4);
               var1.drawAdditive(-1, 1, var2Lifetime4);
               var1.drawAdditive(1, -1, var2Lifetime4);
@@ -268,12 +268,12 @@ final class ed {
             stackIn_53_3 = (LoginPanel.field_G.field_k == 0);
             BufferedRandomAccessFile.a(stackIn_52_0, stackIn_52_1, stackIn_52_2, stackIn_53_3);
           }
-          if (null != vj.field_c &&
+          if (null != GameScoreTracker.field_c &&
             null != df.field_b) {
-            vj.field_c.draw(434, 390);
+            GameScoreTracker.field_c.draw(434, 390);
             sd.field_c.draw(0, 0);
             if (LoginPanel.field_G.field_k == 1) {
-              nj.a(392, 64, vj.field_c.field_w - 4, 436, 7 * vj.field_c.field_t / 12, 1067);
+              nj.a(392, 64, GameScoreTracker.field_c.field_w - 4, 436, 7 * GameScoreTracker.field_c.field_t / 12, 1067);
             }
             stackIn_61_0 = -40;
             stackIn_61_1 = rj.field_o;
@@ -320,8 +320,8 @@ final class ed {
         }
     }
 
-    final static ia a(int param0, int param1) {
-        ia var2 = new ia();
+    final static AwardListRequest a(int param0, int param1) {
+        AwardListRequest var2 = new AwardListRequest();
         if (param0 != 16777215) {
           ed.c(18);
         }
@@ -346,7 +346,7 @@ final class ed {
         if (param0 != 0) {
           return false;
         }
-        stackIn_8_0 = (this == ArchiveRequest.field_w) || (this == ll.field_r) || (this == fh.field_b);
+        stackIn_8_0 = (this == ArchiveRequest.field_w) || (this == HighscoreTableRequest.field_r) || (this == fh.field_b);
         return stackIn_8_0;
     }
 
@@ -369,7 +369,7 @@ final class ed {
             field_b = false;
           }
           ge.field_f.field_v = MenuSelectionInput.field_e.field_t;
-          ia.a(-100);
+          AwardListRequest.restoreSavedRasterState(-100);
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ed.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

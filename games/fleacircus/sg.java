@@ -117,7 +117,7 @@ final class sg {
         var8 = AccountRequestState.field_a;
         var3 = var8.readUnsignedByte(false);
         stackIn_3_0 = (0 != (var3 & 128));
-        ll.field_j = stackIn_3_0;
+        HighscoreTableRequest.field_j = stackIn_3_0;
         d.field_N = 127 & var3;
         gm.field_ob = var8.readUnsignedByte(false);
         ki.field_b = var8.readLong(-83);
@@ -209,7 +209,7 @@ final class sg {
         this.field_l = SecondaryNodeDeque.field_d;
         this.field_g = ki.field_b;
         this.field_b = AgeValidator.field_o;
-        this.field_k = ll.field_j;
+        this.field_k = HighscoreTableRequest.field_j;
         this.field_m = qi.field_d;
         this.field_d = gm.field_ob;
     }

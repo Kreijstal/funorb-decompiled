@@ -22,7 +22,7 @@ final class el extends wi {
             el.b((byte) 28);
           }
           AccountRequestState.a(109, param0);
-          SecondaryNodeDeque.a(ll.field_o, false, false);
+          SecondaryNodeDeque.a(HighscoreTableRequest.field_o, false, false);
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "el.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

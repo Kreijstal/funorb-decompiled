@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nl {
+final class LevelBackgroundSprites {
     static int[] field_a;
     static String[] field_b;
     static RgbSprite[][] field_c;
@@ -19,7 +19,7 @@ final class nl {
         field_c = (RgbSprite[][]) null;
     }
 
-    final static void a(int param0, IntrusiveNode param1, IntrusiveNode param2) {
+    final static void insertNodeBefore(int param0, IntrusiveNode param1, IntrusiveNode param2) {
         try {
           if (param0 < 99) {
             field_b = (String[]) null;
@@ -36,14 +36,14 @@ final class nl {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void drawScrollingTileGuide(int param0, int param1, int param2) {
         param2 = param2 * 16;
-        SoftwareRasterizer.saveClip(si.field_R);
+        SoftwareRasterizer.saveClip(TriangleMesh.field_R);
         param0 = param0 * 16;
         int var3 = -(PacketBuffer.field_j * 2 % 16);
         SoftwareRasterizer.setClip(var3 + param2, param1 + param0, var3 + param2 + 16, 16 + param0);
         SoftwareRasterizer.drawCircleOutline(16 + (param2 + var3), param0 + 4, 8, 13421632);
-        SoftwareRasterizer.restoreClip(si.field_R);
+        SoftwareRasterizer.restoreClip(TriangleMesh.field_R);
     }
 
     final static boolean a(int param0) {

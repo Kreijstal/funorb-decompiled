@@ -127,7 +127,7 @@ final class ud {
             if (tb.field_d == null) {
               return;
             }
-            stackIn_13_0 = fg.field_i;
+            stackIn_13_0 = ReflectionCheckRequest.field_i;
             stackIn_13_1 = null;
             stackIn_13_2 = null;
             stackIn_13_3 = tb.field_d.getCodeBase();

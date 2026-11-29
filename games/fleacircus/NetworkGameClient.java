@@ -99,7 +99,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           al.field_f = StandardContentDialog.field_pb.pollRotation(0);
         }
         if (DiskArchiveRequest.j(32391)) {
-          var3 = DialogMessagePane.f((byte) 85) * 1200;
+          var3 = DialogMessagePane.getTargetFrameRate((byte) 85) * 1200;
           if (this.field_v ||
             !(var3 >= BufferedSocket.a(true)) &&
             !(vg.c(-127) <= var3)) {
@@ -231,7 +231,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             null != IntrusiveNodeHashTable.field_d) {
             stackIn_100_0 = !(of.field_i);
             stackIn_103_1 = !(of.field_i);
-            IntHashTable.a(stackIn_100_0, stackIn_103_1, IntrusiveNodeHashTable.field_d, -22175);
+            IntHashTable.openLoginDialog(stackIn_100_0, stackIn_103_1, IntrusiveNodeHashTable.field_d, -22175);
           }
           if (tg.field_j) {
             ak.a(38);
@@ -250,7 +250,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (10 == ib.field_k) {
           if (CachedArchiveSource.field_y != 0) {
-            TextLayout.field_a = q.a(8192, ll.field_s);
+            TextLayout.field_a = q.a(8192, HighscoreTableRequest.field_s);
           }
           ib.field_k = 11;
         }
@@ -387,7 +387,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                         this.readSessionCookieUpdate(924);
                       } else {
                         if (8 == var2) {
-                          kf.a(AccountRequestState.field_a, -3, pd.field_l, fg.field_q);
+                          kf.a(AccountRequestState.field_a, -3, pd.field_l, ReflectionCheckRequest.field_q);
                         } else {
                           if (16 != var2) {
                             if (var2 != 11 &&
@@ -437,7 +437,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         boolean stackIn_4_1 = false;
         int var2;
         var3 = fleas.field_A ? 1 : 0;
-        if (!nl.a(-118)) {
+        if (!LevelBackgroundSprites.a(-118)) {
           if (ib.field_k >= 10) {
             if (!wh.b(27415)) {
               StripedProgressWidget.a((byte) 35);
@@ -473,7 +473,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var4 = -1 + pd.field_l;
         byte[] var5 = new byte[var4];
         AccountRequestState.field_a.a(111, var4, 0, var5);
-        me.a(BoundedRandomAccessFile.getApplet((byte) -116), param0 ^ 110, ab.a(0, var5), var3 != 0);
+        me.openExternalUrl(BoundedRandomAccessFile.getApplet((byte) -116), param0 ^ 110, ab.decodeCp1252Bytes(0, var5), var3 != 0);
     }
 
     final void configureOptionalPacketHandlers(boolean param0, boolean param1, boolean param2, boolean param3, int param4) {
@@ -578,13 +578,13 @@ abstract class NetworkGameClient extends GameAppletShell {
         this.setBackground(java.awt.Color.black);
         CachedArchiveSource.field_y = this.field_m;
         ek.a(10, CachedArchiveSource.field_y);
-        MusicPatch.a(22986, param2, CachedArchiveSource.field_y, param3, fg.field_q, this.field_p, this.field_n, this.field_o, this.field_u, 5000, this.field_r, this.field_x, 5000, this.field_l);
-        ResourceArchive.initializeArchiveNetworkServices(CachedArchiveSource.field_y, this.field_r, 8737, param2, this.field_u, this.field_n, this.field_p, this.field_l, fg.field_q);
+        MusicPatch.a(22986, param2, CachedArchiveSource.field_y, param3, ReflectionCheckRequest.field_q, this.field_p, this.field_n, this.field_o, this.field_u, 5000, this.field_r, this.field_x, 5000, this.field_l);
+        ResourceArchive.initializeArchiveNetworkServices(CachedArchiveSource.field_y, this.field_r, 8737, param2, this.field_u, this.field_n, this.field_p, this.field_l, ReflectionCheckRequest.field_q);
         vg.initializePunctuationKeyMappings((byte) 32);
         StandardContentDialog.field_pb = of.createMouseWheelInput(-21814);
         aj.a(0, ol.field_e);
         DialogMessagePane.field_M = param5;
-        ll.field_s = param1;
+        HighscoreTableRequest.field_s = param1;
         df.field_a = param0;
         if (param6 != 8) {
           field_w = (String) null;
@@ -592,7 +592,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         ki.field_d = param4;
         IntrusiveNode.field_f = param7;
         this.initializePacketLengths(90);
-        ia.clearStaticReferences(true);
+        AwardListRequest.clearStaticReferences(true);
     }
 
     private final void enablePacketOne(byte param0) {
@@ -749,12 +749,12 @@ abstract class NetworkGameClient extends GameAppletShell {
             df.reloadAppletPage(BoundedRandomAccessFile.getApplet((byte) -88), 10245);
           }
           if (12 == var4) {
-            qg.a(DiskArchiveRequest.i(-114), BoundedRandomAccessFile.getApplet((byte) -56), 0);
+            qg.openAppletRelativeUrl(DiskArchiveRequest.i(-114), BoundedRandomAccessFile.getApplet((byte) -56), 0);
           }
           if (var4 == 13) {
             try {
               if (IntrusiveNode.field_g == null) {
-                IntrusiveNode.field_g = new AsyncUrlDownload(fg.field_q, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+                IntrusiveNode.field_g = new AsyncUrlDownload(ReflectionCheckRequest.field_q, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
               if (IntrusiveNode.field_g.pollDownloadCompletion((byte) 79)) {
                 var12 = IntrusiveNode.field_g.getDownloadedResponse(param1 + 86);

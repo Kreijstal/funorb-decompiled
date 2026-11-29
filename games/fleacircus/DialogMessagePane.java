@@ -121,32 +121,32 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         }
     }
 
-    final static ll a(boolean param0, int param1, int param2, int param3, int param4) {
+    final static HighscoreTableRequest getOrRequestHighscoreTable(boolean param0, int param1, int param2, int param3, int param4) {
         int var6 = fleas.field_A ? 1 : 0;
-        ll var5 = (ll) (ResizableModalDialog.field_S.beginForward((byte) 47));
+        HighscoreTableRequest var5 = (HighscoreTableRequest) (ResizableModalDialog.field_S.beginForward((byte) 47));
         while (var5 != null) {
           if (var5.field_k == param4) {
             return var5;
           }
-          var5 = (ll) (ResizableModalDialog.field_S.nextForward((byte) -105));
+          var5 = (HighscoreTableRequest) (ResizableModalDialog.field_S.nextForward((byte) -105));
         }
-        var5 = new ll();
+        var5 = new HighscoreTableRequest();
         var5.field_k = param4;
         var5.field_t = param2;
         var5.field_q = param3;
         ResizableModalDialog.field_S.addLast(param0, var5);
-        ak.a(-14722, var5, param1);
+        ak.writeHighscoreTableRequest(-14722, var5, param1);
         return var5;
     }
 
-    final static int f(byte param0) {
+    final static int getTargetFrameRate(byte param0) {
         if (param0 <= 8) {
           DialogMessagePane.clearStaticReferences(true);
         }
         return (int)(1000000000L / NodeHashTableIterator.field_f);
     }
 
-    final static void e(byte param0) {
+    final static void recalculateFanAirflowBounds(byte param0) {
         int var1_int = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -176,12 +176,12 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
               me.field_i[var1_int] = 1;
             }
             var5 = var3 * 16;
-            while (qg.a(IntHashTable.field_c[var2][var4], -48)) {
+            while (qg.allowsFanAirflow(IntHashTable.field_c[var2][var4], -48)) {
               var5 -= 16;
               var2--;
             }
             var2Lifetime1 = var3 + 1;
-            while (qg.a(IntHashTable.field_c[var2Lifetime1][var4], -117)) {
+            while (qg.allowsFanAirflow(IntHashTable.field_c[var2Lifetime1][var4], -117)) {
               var2Lifetime1++;
               var7 += 16;
             }

@@ -8,12 +8,12 @@ final class MidiNoteMask extends IntrusiveNode {
     static String field_j;
 
     final static void a(int param0, int param1, int param2, int param3) {
-        SoftwareRasterizer.saveClip(si.field_R);
+        SoftwareRasterizer.saveClip(TriangleMesh.field_R);
         int var4 = param2;
         int var5 = param0;
         SoftwareRasterizer.setClip(var4, var5, 16 + var4, var5 + 16);
         se.field_a[param3].drawOpaque(0, param1);
-        SoftwareRasterizer.restoreClip(si.field_R);
+        SoftwareRasterizer.restoreClip(TriangleMesh.field_R);
     }
 
     MidiNoteMask(byte[] param0) {

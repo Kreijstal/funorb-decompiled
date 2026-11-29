@@ -83,7 +83,7 @@ final class IntrusiveDequeCursor {
           var1 = new uh();
         }
         var1.a(3, SoftwareRasterizer.field_a, SoftwareRasterizer.field_l, SoftwareRasterizer.field_k, SoftwareRasterizer.field_h, SoftwareRasterizer.field_i, SoftwareRasterizer.field_b, SoftwareRasterizer.field_d);
-        fg.field_t.addLast(false, var1);
+        ReflectionCheckRequest.field_t.addLast(false, var1);
         if (param0 < -56) {
           return;
         }

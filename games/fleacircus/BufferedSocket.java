@@ -52,35 +52,35 @@ final class BufferedSocket implements Runnable {
         if ((!(MusicPatch.field_q > 0) ||
           DiskArchiveRequest.c((byte) 68)) && (fleas.field_E == 0 &&
           tj.field_a >= 15)) {
-          oa.a(9, true, 15);
+          oa.switchMenuScreen(9, true, 15);
           decompiledFrameRemainder0 = false;
         }
         else {
-          if (ia.field_m[fleas.field_E].length <= tj.field_a) {
+          if (AwardListRequest.field_m[fleas.field_E].length <= tj.field_a) {
             if (hj.field_a[1] == -1 + MenuSelectionInput.field_l[1] &&
               hj.field_a[0] == -1 + MenuSelectionInput.field_l[0]) {
-              hg.a(-25389, 3, 252, tj.field_a);
+              RankingRequest.unlockAward(-25389, 3, 252, tj.field_a);
             }
             if ((MenuSelectionInput.field_l[1] - 1 == hj.field_a[1] ||
               hj.field_a[0] == -1 + MenuSelectionInput.field_l[0]) &&
               tg.field_g) {
-              hg.a(-25389, 15, 240, tj.field_a);
+              RankingRequest.unlockAward(-25389, 15, 240, tj.field_a);
             }
-            oa.a(9, true, 37);
+            oa.switchMenuScreen(9, true, 37);
           } else {
             ValidatedTextField.field_V = -1;
             if (ProxyAuthenticationRequiredException.field_b > 0) {
-              wi.field_p.a(-119, ProxyAuthenticationRequiredException.field_b);
-              wi.field_p.a(false);
+              wi.field_p.addLevelPoints(-119, ProxyAuthenticationRequiredException.field_b);
+              wi.field_p.bankLevelScore(false);
               ProxyAuthenticationRequiredException.field_b = 0;
             }
             if (tj.field_a == 12 &&
               fleas.field_E == 0 &&
               !EditableTextField.field_U) {
-              hg.a(-25389, 10, 245, tj.field_a);
+              RankingRequest.unlockAward(-25389, 10, 245, tj.field_a);
             }
-            if (tj.field_a >= ia.field_m[fleas.field_E].length) {
-              oa.a(9, true, 41);
+            if (tj.field_a >= AwardListRequest.field_m[fleas.field_E].length) {
+              oa.switchMenuScreen(9, true, 41);
             } else {
               hj.field_a[fleas.field_E] = Math.max(tj.field_a, hj.field_a[fleas.field_E]);
               var3 = new ql(fleas.field_E, -1 + hj.field_a[fleas.field_E], 0, 0, 0, 0);

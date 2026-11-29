@@ -58,11 +58,11 @@ final class Bzip2State {
         return (param2 + (param2 >>> 31)) % param0 + var3Lifetime1;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void registerAnimatedLevelTile(int param0, int param1, int param2, int param3, int param4) {
         GrowableIntArray.field_h[oe.field_a] = param3;
         ArchiveSourceManager.field_e[oe.field_a] = param0;
         PcmResampler.field_c[oe.field_a] = param4;
-        fg.field_u[oe.field_a] = param2;
+        ReflectionCheckRequest.field_u[oe.field_a] = param2;
         ok.field_s[oe.field_a] = 0;
         oe.field_a = oe.field_a + 1;
         if (param1 <= 122) {

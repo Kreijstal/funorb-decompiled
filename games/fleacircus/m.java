@@ -3,7 +3,7 @@
  */
 final class m {
     static volatile int field_a;
-    static ll field_b;
+    static HighscoreTableRequest field_b;
     static int[] field_c;
 
     final static String[] a(char param0, int param1, String param2) {

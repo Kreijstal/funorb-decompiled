@@ -147,7 +147,7 @@ final class ViewportSizingController {
         if (param0 != -7936) {
           this.field_n = -70;
           ContextualRuntimeException.field_h = false;
-          var2 = SecondaryNodeDeque.createFullscreenCanvas(0, this.field_f, 0, fg.field_q, 0, this.field_h);
+          var2 = SecondaryNodeDeque.createFullscreenCanvas(0, this.field_f, 0, ReflectionCheckRequest.field_q, 0, this.field_h);
           if (var2 == null) {
             this.restoreWindowedSize(-121);
             return var2;
@@ -155,7 +155,7 @@ final class ViewportSizingController {
           return var2;
         }
         ContextualRuntimeException.field_h = false;
-        var2Lifetime1 = SecondaryNodeDeque.createFullscreenCanvas(0, this.field_f, 0, fg.field_q, 0, this.field_h);
+        var2Lifetime1 = SecondaryNodeDeque.createFullscreenCanvas(0, this.field_f, 0, ReflectionCheckRequest.field_q, 0, this.field_h);
         if (var2Lifetime1 != null) {
           return var2Lifetime1;
         }

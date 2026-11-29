@@ -42,23 +42,23 @@ final class TextHotspotBounds extends IntrusiveNode {
     }
 
     final static WidgetTheme c(byte param0) {
-        if (null == ll.field_n) {
-          ll.field_n = new WidgetTheme();
-          ll.field_n.initializeWidgetStyles(ug.field_e, true);
-          ll.field_n.field_a = nb.field_c;
-          ll.field_n.field_b = 7697781;
-          ll.field_n.field_k = 14;
-          ll.field_n.field_e = 0;
-          ll.field_n.field_j = 4;
-          ll.field_n.field_f = 2763306;
-          ll.field_n.field_r = 5;
-          ll.field_n.field_c = 6;
+        if (null == HighscoreTableRequest.field_n) {
+          HighscoreTableRequest.field_n = new WidgetTheme();
+          HighscoreTableRequest.field_n.initializeWidgetStyles(ug.field_e, true);
+          HighscoreTableRequest.field_n.field_a = nb.field_c;
+          HighscoreTableRequest.field_n.field_b = 7697781;
+          HighscoreTableRequest.field_n.field_k = 14;
+          HighscoreTableRequest.field_n.field_e = 0;
+          HighscoreTableRequest.field_n.field_j = 4;
+          HighscoreTableRequest.field_n.field_f = 2763306;
+          HighscoreTableRequest.field_n.field_r = 5;
+          HighscoreTableRequest.field_n.field_c = 6;
         }
         if (param0 == 105) {
-          return ll.field_n;
+          return HighscoreTableRequest.field_n;
         }
         TextHotspotBounds.a((byte) 126, -126, -98, 103, -72);
-        return ll.field_n;
+        return HighscoreTableRequest.field_n;
     }
 
     final static void a(byte param0, int param1, boolean param2, MusicTrack param3) {

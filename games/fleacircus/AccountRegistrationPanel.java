@@ -424,7 +424,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
     }
 
-    final static void a(int param0, int param1, si param2, boolean param3, boolean param4) {
+    final static void a(int param0, int param1, TriangleMesh param2, boolean param3, boolean param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_12_0 = false;
         int stackIn_26_0 = 0;

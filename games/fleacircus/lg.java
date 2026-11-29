@@ -17,12 +17,12 @@ final class lg {
     }
 
     final static void a(int param0, int param1, int param2, int param3) {
-        SoftwareRasterizer.saveClip(si.field_R);
+        SoftwareRasterizer.saveClip(TriangleMesh.field_R);
         int var4 = 16 * param3 - 4;
         int var5 = 16 * param1 - 4;
         SoftwareRasterizer.setClip(var4, var5, var4 + 16, var5 + 16);
         se.field_a[param2].drawWithIntensity(param0, -4, 128);
-        SoftwareRasterizer.restoreClip(si.field_R);
+        SoftwareRasterizer.restoreClip(TriangleMesh.field_R);
     }
 
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
@@ -39,7 +39,7 @@ final class lg {
           ok.field_L = param2;
         }
         kk.field_b[DiskArchiveRequest.field_D] = param0;
-        hg.field_q[DiskArchiveRequest.field_D] = param3;
+        RankingRequest.field_q[DiskArchiveRequest.field_D] = param3;
         vh.field_i[DiskArchiveRequest.field_D] = param5;
         int var6 = param5 + param0 + param3;
         int var7 = var6 != 0 ? param0 * 1000 / var6 : 0;

@@ -14,7 +14,7 @@ final class oe {
         }
     }
 
-    final static void a(byte param0, int param1, int param2) {
+    final static void drawLevelPreviewBoard(byte param0, int param1, int param2) {
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
@@ -34,9 +34,9 @@ final class oe {
         try {
           if (param2 >= 0 &&
             param1 >= 0) {
-            var3_int = param1 * se.field_a.length / ia.field_m[fleas.field_E].length;
-            var13 = ia.field_m[param2][param1].field_c;
-            nl.field_c[param2][param1].draw(0, 0);
+            var3_int = param1 * se.field_a.length / AwardListRequest.field_m[fleas.field_E].length;
+            var13 = AwardListRequest.field_m[param2][param1].field_c;
+            LevelBackgroundSprites.field_c[param2][param1].draw(0, 0);
             for (var5 = 39; var5 >= 0; var5--) {
               for (var6 = 20; var6 >= 0; var6--) {
                 var7 = var13[var5][var6];

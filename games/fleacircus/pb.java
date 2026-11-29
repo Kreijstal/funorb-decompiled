@@ -15,7 +15,7 @@ final class pb {
     final static void a(int param0, int param1) {
         int var3 = 0;
         bh var4 = null;
-        ll var5 = null;
+        HighscoreTableRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = fleas.field_A ? 1 : 0;
@@ -28,10 +28,10 @@ final class pb {
             s.a(param1 ^ -4471, param0, var4);
             var4 = (bh) (wi.field_j.nextForward((byte) -105));
           }
-          var5 = (ll) (ResizableModalDialog.field_S.beginForward((byte) 47));
+          var5 = (HighscoreTableRequest) (ResizableModalDialog.field_S.beginForward((byte) 47));
           while (var5 != null) {
-            ak.a(-14722, var5, param0);
-            var5 = (ll) (ResizableModalDialog.field_S.nextForward((byte) -105));
+            ak.writeHighscoreTableRequest(-14722, var5, param0);
+            var5 = (HighscoreTableRequest) (ResizableModalDialog.field_S.nextForward((byte) -105));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

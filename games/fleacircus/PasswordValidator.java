@@ -107,7 +107,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_10_0 = UiComponent.field_t;
             return stackIn_10_0;
           }
-          if (hg.a(var6, 1)) {
+          if (RankingRequest.hasUniformCharactersFromOffset(var6, 1)) {
             stackIn_13_0 = ge.field_b;
             return stackIn_13_0;
           }
@@ -264,7 +264,7 @@ final class PasswordValidator extends TextFieldValidator {
               lj.field_a.drawString(var7, var9Lifetime1, SpriteGeometry.field_y + var1_int, var6, -1);
               var1_int = var1_int + (ge.field_h + GrowableIntArray.field_c + StatefulWidgetPainter.field_t);
             } else {
-              pb.field_e.drawString(var7, var9Lifetime1, var1_int + kh.field_g, var6, -1);
+              pb.field_e.drawString(var7, var9Lifetime1, var1_int + LevelDefinition.field_g, var6, -1);
               var1_int = var1_int + IndexedSpriteState.field_f;
             }
           }

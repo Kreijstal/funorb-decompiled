@@ -31,21 +31,21 @@ abstract class AwtRasterBuffer {
         }
     }
 
-    final static void b(byte param0) {
+    final static void loadCurrentLevelBoard(byte param0) {
         int var1_int = 0;
         int var2 = 0;
         int var3 = fleas.field_A ? 1 : 0;
         try {
-          LabeledWidgetContainer.field_O = ia.field_m[fleas.field_E][tj.field_a].field_f;
+          LabeledWidgetContainer.field_O = AwardListRequest.field_m[fleas.field_E][tj.field_a].field_f;
           if (param0 != 84) {
             field_d = (RgbSprite) null;
           }
           for (var1_int = 0; var1_int < 40; var1_int++) {
             for (var2 = 0; var2 < 21; var2++) {
-              IntHashTable.field_c[var1_int][var2] = ia.field_m[fleas.field_E][tj.field_a].field_c[var1_int][var2];
+              IntHashTable.field_c[var1_int][var2] = AwardListRequest.field_m[fleas.field_E][tj.field_a].field_c[var1_int][var2];
             }
           }
-          fg.a((byte) 13);
+          ReflectionCheckRequest.initializeLevelSimulation((byte) 13);
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "uc.F(" + param0 + ')');
         }

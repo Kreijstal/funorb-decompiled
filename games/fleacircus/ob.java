@@ -26,8 +26,8 @@ final class ob {
           if (jl.field_b[param3] < jl.field_b[param1]) {
             return false;
           }
-          var4 = vh.field_i[param1] + kk.field_b[param1] + hg.field_q[param1];
-          var5 = vh.field_i[param3] + kk.field_b[param3] + hg.field_q[param3];
+          var4 = vh.field_i[param1] + kk.field_b[param1] + RankingRequest.field_q[param1];
+          var5 = vh.field_i[param3] + kk.field_b[param3] + RankingRequest.field_q[param3];
           if (!param2) {
             ob.clearStaticReferences(33);
           }
@@ -51,8 +51,8 @@ final class ob {
         if (uj.field_a[param1] > uj.field_a[param3]) {
           return false;
         }
-        var4Lifetime1 = vh.field_i[param1] + kk.field_b[param1] + hg.field_q[param1];
-        var5Lifetime1 = vh.field_i[param3] + kk.field_b[param3] + hg.field_q[param3];
+        var4Lifetime1 = vh.field_i[param1] + kk.field_b[param1] + RankingRequest.field_q[param1];
+        var5Lifetime1 = vh.field_i[param3] + kk.field_b[param3] + RankingRequest.field_q[param3];
         if (param2) {
           if (var4Lifetime1 < var5Lifetime1) {
             return true;

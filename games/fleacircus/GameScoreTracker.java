@@ -3,12 +3,12 @@
  */
 import java.util.*;
 
-final class vj {
+final class GameScoreTracker {
     int field_b;
     static RgbSprite field_c;
     static String field_a;
 
-    final void a(int param0) {
+    final void queueHighscoreSubmission(int param0) {
         if (param0 <= ~wi.field_b) {
           return;
         }
@@ -18,7 +18,7 @@ final class vj {
         }
     }
 
-    final void a(boolean param0) {
+    final void bankLevelScore(boolean param0) {
         RichTextLayout.field_f = RichTextLayout.field_f ^ this.field_b;
         vh.field_o = vh.field_o ^ RichTextLayout.field_f;
         wi.field_b = wi.field_b + RichTextLayout.field_f;
@@ -34,14 +34,14 @@ final class vj {
         mc.field_b = -65536 & wi.field_b;
     }
 
-    final void a(int param0, int param1) {
+    final void addLevelPoints(int param0, int param1) {
         if (param0 <= -111) {
           RichTextLayout.field_f = RichTextLayout.field_f ^ this.field_b;
           RichTextLayout.field_f = RichTextLayout.field_f + param1;
           RichTextLayout.field_f = RichTextLayout.field_f ^ this.field_b;
           return;
         }
-        this.a(-120, 73);
+        this.addLevelPoints(-120, 73);
         RichTextLayout.field_f = RichTextLayout.field_f ^ this.field_b;
         RichTextLayout.field_f = RichTextLayout.field_f + param1;
         RichTextLayout.field_f = RichTextLayout.field_f ^ this.field_b;
@@ -58,7 +58,7 @@ final class vj {
         field_c = null;
     }
 
-    vj() {
+    GameScoreTracker() {
         fleas.field_L = 0;
         this.field_b = ModalDialog.a((byte) -115, DirectByteStorage.field_j, 65536) << 16;
         this.field_b = this.field_b + ModalDialog.a((byte) -115, DirectByteStorage.field_j, 65536);

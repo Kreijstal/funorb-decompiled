@@ -7,7 +7,7 @@ final class ab {
     static PcmSample field_a;
     static int[] field_c;
 
-    final static String a(int param0, byte[] param1) {
+    final static String decodeCp1252Bytes(int param0, byte[] param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

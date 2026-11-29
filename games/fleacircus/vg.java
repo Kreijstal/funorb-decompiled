@@ -172,9 +172,9 @@ final class vg extends wi {
             }
           }
         }
-        SoftwareRasterizer.saveClip(ia.field_q);
+        SoftwareRasterizer.saveClip(AwardListRequest.field_q);
         this.field_G.drawCentred(this.field_t, (this.field_n >> 1) + this.field_l + this.field_y, this.field_a + (this.field_C + (this.field_d >> 1)) + (this.field_G.field_y >> 1), this.field_F, this.field_x);
-        SoftwareRasterizer.restoreClip(ia.field_q);
+        SoftwareRasterizer.restoreClip(AwardListRequest.field_q);
     }
 
     vg(String param0, int param1, int param2, BitmapFont param3) {

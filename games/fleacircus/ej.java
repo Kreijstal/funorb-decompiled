@@ -64,22 +64,22 @@ final class ej {
             tj.field_a >= 15 && (DiskArchiveRequest.c((byte) 55) ||
             !(MusicPatch.field_q > 0))) {
             ImageProducerRasterBuffer.field_m = ValidatedTextField.field_V;
-            oa.a(7, false, -72);
+            oa.switchMenuScreen(7, false, -72);
             return;
           }
           var1_int = tj.field_a;
-          if (tj.field_a >= nl.field_c[fleas.field_E].length) {
-            var1_int = -1 + nl.field_c[fleas.field_E].length;
+          if (tj.field_a >= LevelBackgroundSprites.field_c[fleas.field_E].length) {
+            var1_int = -1 + LevelBackgroundSprites.field_c[fleas.field_E].length;
           }
-          var2 = DisplayMode.field_e.length * var1_int / ia.field_m[fleas.field_E].length;
+          var2 = DisplayMode.field_e.length * var1_int / AwardListRequest.field_m[fleas.field_E].length;
           if (param0 != -39) {
             return;
           }
           BufferedRandomAccessFile.a(0, DisplayMode.field_e[var2]);
           StripedProgressWidget.field_D.field_k = false;
-          si.field_y.field_k = true;
+          TriangleMesh.field_y.field_k = true;
           EditableTextField.field_U = false;
-          AwtRasterBuffer.b((byte) 84);
+          AwtRasterBuffer.loadCurrentLevelBoard((byte) 84);
           rg.b(4);
           ProxyAuthenticationRequiredException.field_b = 6000;
           fb.field_e = new int[100];

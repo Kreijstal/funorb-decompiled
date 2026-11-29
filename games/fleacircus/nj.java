@@ -259,25 +259,25 @@ final class nj {
         int var1Lifetime1;
         if (param0 == -9340) {
           if (ByteArrayPoolSupport.field_d <= 32) {
-            ia.a(true, 0);
+            AwardListRequest.setSoundEffectVolume(true, 0);
           } else {
             var1 = ByteArrayPoolSupport.field_d % 32;
             if (0 == var1) {
               var1 = 32;
             }
-            ia.a(true, ByteArrayPoolSupport.field_d - var1);
+            AwardListRequest.setSoundEffectVolume(true, ByteArrayPoolSupport.field_d - var1);
           }
           return;
         }
         nj.a(-16);
         if (ByteArrayPoolSupport.field_d <= 32) {
-          ia.a(true, 0);
+          AwardListRequest.setSoundEffectVolume(true, 0);
         } else {
           var1Lifetime1 = ByteArrayPoolSupport.field_d % 32;
           if (0 == var1Lifetime1) {
             var1Lifetime1 = 32;
           }
-          ia.a(true, ByteArrayPoolSupport.field_d - var1Lifetime1);
+          AwardListRequest.setSoundEffectVolume(true, ByteArrayPoolSupport.field_d - var1Lifetime1);
         }
     }
 

@@ -124,9 +124,9 @@ final class d extends InteractiveWidget {
         }
     }
 
-    final static si a(int param0, ih param1) {
+    final static TriangleMesh readPackedTriangleMesh(int param0, ih param1) {
         int var7 = 0;
-        si stackIn_21_0 = null;
+        TriangleMesh stackIn_21_0 = null;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -135,7 +135,7 @@ final class d extends InteractiveWidget {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        si var5 = null;
+        TriangleMesh var5 = null;
         int var6 = 0;
         int var8 = 0;
         int var6Lifetime1;
@@ -147,34 +147,34 @@ final class d extends InteractiveWidget {
           }
           var3 = fb.a((byte) 98, param1) ? 1 : 0;
           var4 = fb.a((byte) 98, param1) ? 1 : 0;
-          var5 = new si();
+          var5 = new TriangleMesh();
           var5.field_w = (short)param1.b(16, (byte) -87);
-          var5.field_n = qg.a((byte) 125, var5.field_n, 16, param1);
-          var5.field_f = qg.a((byte) 125, var5.field_f, 16, param1);
-          var5.field_P = qg.a((byte) 125, var5.field_P, 16, param1);
+          var5.field_n = qg.readPackedShortArray((byte) 125, var5.field_n, 16, param1);
+          var5.field_f = qg.readPackedShortArray((byte) 125, var5.field_f, 16, param1);
+          var5.field_P = qg.readPackedShortArray((byte) 125, var5.field_P, 16, param1);
           var5.field_j = (short)param1.b(16, (byte) -87);
-          var5.field_Q = qg.a((byte) 125, var5.field_Q, 16, param1);
-          var5.field_M = qg.a((byte) 125, var5.field_M, 16, param1);
-          var5.field_N = qg.a((byte) 125, var5.field_N, 16, param1);
+          var5.field_Q = qg.readPackedShortArray((byte) 125, var5.field_Q, 16, param1);
+          var5.field_M = qg.readPackedShortArray((byte) 125, var5.field_M, 16, param1);
+          var5.field_N = qg.readPackedShortArray((byte) 125, var5.field_N, 16, param1);
           if (var3 != 0) {
             var5.field_p = (short)param1.b(16, (byte) -87);
-            var5.field_r = qg.a((byte) 125, var5.field_r, 16, param1);
-            var5.field_K = qg.a((byte) 125, var5.field_K, 16, param1);
-            var5.field_x = qg.a((byte) 125, var5.field_x, 16, param1);
-            var5.field_D = qg.a((byte) 125, var5.field_D, 16, param1);
-            var5.field_F = qg.a((byte) 125, var5.field_F, 16, param1);
-            var5.field_u = qg.a((byte) 125, var5.field_u, 16, param1);
+            var5.field_r = qg.readPackedShortArray((byte) 125, var5.field_r, 16, param1);
+            var5.field_K = qg.readPackedShortArray((byte) 125, var5.field_K, 16, param1);
+            var5.field_x = qg.readPackedShortArray((byte) 125, var5.field_x, 16, param1);
+            var5.field_D = qg.readPackedShortArray((byte) 125, var5.field_D, 16, param1);
+            var5.field_F = qg.readPackedShortArray((byte) 125, var5.field_F, 16, param1);
+            var5.field_u = qg.readPackedShortArray((byte) 125, var5.field_u, 16, param1);
           }
           if (var4 != 0) {
             param1.b(16, (byte) -87);
-            var5.field_E = qg.a((byte) 125, var5.field_E, 16, param1);
-            var5.field_i = qg.a((byte) 125, var5.field_i, 16, param1);
-            var5.field_t = qg.a((byte) 125, var5.field_t, 16, param1);
-            var5.field_q = qg.a((byte) 125, var5.field_q, 16, param1);
-            var5.field_l = qg.a((byte) 125, var5.field_l, 16, param1);
+            var5.field_E = qg.readPackedShortArray((byte) 125, var5.field_E, 16, param1);
+            var5.field_i = qg.readPackedShortArray((byte) 125, var5.field_i, 16, param1);
+            var5.field_t = qg.readPackedShortArray((byte) 125, var5.field_t, 16, param1);
+            var5.field_q = qg.readPackedShortArray((byte) 125, var5.field_q, 16, param1);
+            var5.field_l = qg.readPackedShortArray((byte) 125, var5.field_l, 16, param1);
           }
           if (fb.a((byte) 98, param1)) {
-            var5.field_s = qg.a((byte) 125, var5.field_s, 16, param1);
+            var5.field_s = qg.readPackedShortArray((byte) 125, var5.field_s, 16, param1);
           }
           if (fb.a((byte) 98, param1)) {
             var5.field_J = SecondaryNodeQueue.readPackedByteArray(param1, 8, var5.field_J, 16);
@@ -311,7 +311,7 @@ final class d extends InteractiveWidget {
         RuntimeException var21 = null;
         try {
           bk.a(-5237, param15, param7, param8);
-          hg.a(0, param17, param0, param14, param16);
+          RankingRequest.setTextLayoutMetrics(0, param17, param0, param14, param16);
           GuestPlayConfirmationForm.a(param6, param4, (byte) 83);
           AsyncUrlDownload.a(param11, param2, param5, 443, param3, param19);
           if (param20 != 255) {

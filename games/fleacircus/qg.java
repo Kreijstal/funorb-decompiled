@@ -20,7 +20,7 @@ final class qg {
         field_e = null;
     }
 
-    final static boolean a(char param0, int param1) {
+    final static boolean allowsFanAirflow(char param0, int param1) {
         boolean stackIn_7_0 = false;
         if (param1 >= -38) {
           field_e = (oc) null;
@@ -29,17 +29,17 @@ final class qg {
         return stackIn_7_0;
     }
 
-    final static void a(String param0, java.applet.Applet param1, int param2) {
+    final static void openAppletRelativeUrl(String param0, java.applet.Applet param1, int param2) {
         try {
           java.net.URL var3 = null;
           if (param2 != 0) {
             ih var4 = (ih) null;
-            qg.a((byte) 102, (short[]) null, -60, (ih) null);
+            qg.readPackedShortArray((byte) 102, (short[]) null, -60, (ih) null);
           }
           try {
             var3 = new java.net.URL(param1.getCodeBase(), param0);
             var3 = ib.a(param1, var3, -5441);
-            me.a(param1, param2 - 126, var3.toString(), true);
+            me.openExternalUrl(param1, param2 - 126, var3.toString(), true);
           } catch (Exception exception) {
             exception.printStackTrace();
           }
@@ -50,7 +50,7 @@ final class qg {
         }
     }
 
-    final static short[] a(byte param0, short[] param1, int param2, ih param3) {
+    final static short[] readPackedShortArray(byte param0, short[] param1, int param2, ih param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;

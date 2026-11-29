@@ -10,7 +10,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
     static int field_I;
     static int field_L;
     private InteractiveWidget[] field_M;
-    static si[] field_F;
+    static TriangleMesh[] field_F;
     private NameSuggestionListener field_G;
 
     final boolean handleKey(int param0, int param1, UiComponent param2, char param3) {

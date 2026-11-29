@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hg extends IntrusiveNode {
+final class RankingRequest extends IntrusiveNode {
     int field_j;
     static String field_l;
     static String field_o;
@@ -12,7 +12,7 @@ final class hg extends IntrusiveNode {
     static PcmSample field_k;
     static String[] field_p;
 
-    final static boolean a(String param0, int param1) {
+    final static boolean hasUniformCharactersFromOffset(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -50,7 +50,7 @@ final class hg extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0) {
+    final static void updateScoreVerificationCounters(int param0) {
         int fieldTemp$0 = 0;
         vh.field_o = vh.field_o ^ PacketBuffer.field_j;
         pg.field_d = pg.field_d ^ PacketBuffer.field_j;
@@ -63,7 +63,7 @@ final class hg extends IntrusiveNode {
           }
         }
         if (param0 > -74) {
-          hg.a(15);
+          RankingRequest.updateScoreVerificationCounters(15);
         }
         dh.field_d = dh.field_d - WeightedLruCache.field_f;
         se.field_b = se.field_b + WeightedLruCache.field_f;
@@ -82,31 +82,31 @@ final class hg extends IntrusiveNode {
         field_n = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void unlockAward(int param0, int param1, int param2, int param3) {
         int var4 = 1 << param1;
         if (param0 != -25389) {
-          hg.a(72, -8, -103, 2);
+          RankingRequest.unlockAward(72, -8, -103, 2);
         }
-        if (0 != (kh.field_b & var4)) {
+        if (0 != (LevelDefinition.field_b & var4)) {
           return;
         }
         fleas.field_L = fleas.field_L | var4;
-        kh.field_b = kh.field_b | var4;
+        LevelDefinition.field_b = LevelDefinition.field_b | var4;
         pb.field_f.addLast(false, new kb(param1));
         a.field_e.addLast(false, new hi(param1, param2, lj.field_h, se.field_b, dh.field_d, DefaultTextWidgetRenderer.field_b));
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
-        kh.field_g = param4;
+    final static void setTextLayoutMetrics(int param0, int param1, int param2, int param3, int param4) {
+        LevelDefinition.field_g = param4;
         if (param0 != 0) {
-          hg.a(127);
+          RankingRequest.updateScoreVerificationCounters(127);
         }
         StatefulWidgetPainter.field_t = param1;
         IndexedSpriteState.field_f = param3;
         SpriteGeometry.field_y = param2;
     }
 
-    private hg() throws Throwable {
+    private RankingRequest() throws Throwable {
         throw new Error();
     }
 

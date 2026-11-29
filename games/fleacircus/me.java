@@ -77,7 +77,7 @@ final class me implements ComponentLayout {
         }
     }
 
-    final static void a(java.applet.Applet param0, int param1, String param2, boolean param3) {
+    final static void openExternalUrl(java.applet.Applet param0, int param1, String param2, boolean param3) {
         try {
           java.net.MalformedURLException var4 = null;
           RuntimeException var4_ref = null;
@@ -129,7 +129,7 @@ final class me implements ComponentLayout {
         }
     }
 
-    final static RgbSprite[] b(int param0) {
+    final static RgbSprite[] buildDecodedRgbSprites(int param0) {
         int var3 = 0;
         int var4 = 0;
         byte[] var5 = null;
@@ -151,7 +151,7 @@ final class me implements ComponentLayout {
         return var2;
     }
 
-    final static void a(int param0, int param1, boolean param2) {
+    final static void startMenuTransition(int param0, int param1, boolean param2) {
         ArchiveNetworkClient.field_l = param0;
         mf.field_c = param1;
         vk.field_L = 1;

@@ -289,7 +289,7 @@ final class oc {
             return (RgbSprite[]) (stackIn_2_0);
           }
           if (param3 < -95) {
-            stackIn_7_0 = me.b(120);
+            stackIn_7_0 = me.buildDecodedRgbSprites(120);
             return stackIn_7_0;
           }
           stackIn_5_0 = (RgbSprite[]) null;

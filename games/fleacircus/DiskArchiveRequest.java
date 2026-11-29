@@ -28,7 +28,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         if (param0 > -104) {
           return (String) null;
         }
-        return fg.field_m;
+        return ReflectionCheckRequest.field_m;
     }
 
     public static void resetStaticState(boolean param0) {

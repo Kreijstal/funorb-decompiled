@@ -22,10 +22,10 @@ final class cl {
         int[] var11 = null;
         hi var12 = null;
         ih var13 = null;
-        ia var14 = null;
+        AwardListRequest var14 = null;
         int[] var15 = null;
         Object var16 = null;
-        ia var16_ref = null;
+        AwardListRequest var16_ref = null;
         int[] var17 = null;
         var16 = null;
         var8 = fleas.field_A ? 1 : 0;
@@ -47,7 +47,7 @@ final class cl {
             for (var7 = 0; var6 > var7; var7++) {
               var10[var7] = ((PacketBuffer) ((Object) var5)).readInt((byte) -114);
             }
-            var16_ref = (ia) (rj.field_i.beginForward((byte) 47));
+            var16_ref = (AwardListRequest) (rj.field_i.beginForward((byte) 47));
             if (var16_ref == null) {
               BufferedRandomAccessFile.c(-28354);
               return;
@@ -72,7 +72,7 @@ final class cl {
             BufferedRandomAccessFile.c(-28354);
             return;
           }
-          var14 = (ia) (rj.field_i.beginForward((byte) 47));
+          var14 = (AwardListRequest) (rj.field_i.beginForward((byte) 47));
           if (var14 == null) {
             BufferedRandomAccessFile.c(-28354);
             return;

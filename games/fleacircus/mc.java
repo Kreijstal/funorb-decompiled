@@ -32,7 +32,7 @@ final class mc {
         if (ib.field_k < 20) {
           return true;
         }
-        if (!nl.a(99)) {
+        if (!LevelBackgroundSprites.a(99)) {
           return true;
         }
         if (0 >= nb.field_h) {

@@ -10,7 +10,7 @@ final class PcmStreamMixer extends PcmStream {
     private final void insertListenerByDeadline(IntrusiveNode param0, PcmMixerListener param1) {
         while (true) {
           if (param0 == this.field_p.sentinel) {
-            nl.a(100, param0, param1);
+            LevelBackgroundSprites.insertNodeBefore(100, param0, param1);
             this.field_m = ((PcmMixerListener) (this.field_p.sentinel.field_h)).field_i;
             return;
           }
@@ -20,7 +20,7 @@ final class PcmStreamMixer extends PcmStream {
           }
           break;
         }
-        nl.a(100, param0, param1);
+        LevelBackgroundSprites.insertNodeBefore(100, param0, param1);
         this.field_m = ((PcmMixerListener) (this.field_p.sentinel.field_h)).field_i;
         return;
     }

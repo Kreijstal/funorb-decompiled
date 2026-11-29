@@ -58,14 +58,14 @@ final class kf extends IntrusiveNode {
           String var15 = null;
           String var16 = null;
           int var17 = 0;
-          fg var18 = null;
+          ReflectionCheckRequest var18 = null;
           byte[][] var19 = null;
           String var20 = null;
           byte[][] var21 = null;
           int var13Lifetime1;
           var14 = fleas.field_A ? 1 : 0;
           try {
-            var18 = new fg();
+            var18 = new ReflectionCheckRequest();
             var18.field_k = param0.readUnsignedByte(false);
             var18.field_v = param0.readInt((byte) 126);
             var18.field_w = new byte[var18.field_k][][];

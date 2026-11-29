@@ -87,7 +87,7 @@ class DualLinkNode extends IntrusiveNode {
                 MenuSelectionInput.drawAnimatedTileMarker(var1_intLifetime1, -67, var2Lifetime1Lifetime1);
               }
               for (var2Lifetime1Lifetime2 = 17; var2Lifetime1Lifetime2 > 0; var2Lifetime1Lifetime2--) {
-                nl.a(var1_intLifetime1, -4, var2Lifetime1Lifetime2);
+                LevelBackgroundSprites.drawScrollingTileGuide(var1_intLifetime1, -4, var2Lifetime1Lifetime2);
               }
               var1_intLifetime1Lifetime1 = 4;
               var2Lifetime1Lifetime3 = 19;

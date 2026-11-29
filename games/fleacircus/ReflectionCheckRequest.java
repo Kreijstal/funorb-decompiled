@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fg extends IntrusiveNode {
+final class ReflectionCheckRequest extends IntrusiveNode {
     int[] field_o;
     int field_k;
     static PcmSample field_l;
-    static ia field_x;
+    static AwardListRequest field_x;
     int field_v;
     PlatformTask[] field_s;
     int[] field_r;
@@ -19,7 +19,7 @@ final class fg extends IntrusiveNode {
     PlatformTask[] field_n;
     static String field_m;
 
-    final static void a(byte param0) {
+    final static void initializeLevelSimulation(byte param0) {
         int var2 = 0;
         int var3 = 0;
         int var6 = 0;
@@ -57,20 +57,20 @@ final class fg extends IntrusiveNode {
                 ConfirmedEmailAvailabilityValidator.field_o = 16 + var3 * 16;
               }
               if (8 == var4) {
-                Bzip2State.a(var3, 125, 9, var2, 8);
+                Bzip2State.registerAnimatedLevelTile(var3, 125, 9, var2, 8);
                 ok.field_s[-1 + oe.field_a] = 1;
               }
               if (13 == var4 ||
                 var4 == 27) {
-                Bzip2State.a(var3, 124, 27, var2, 13);
+                Bzip2State.registerAnimatedLevelTile(var3, 124, 27, var2, 13);
               }
               if (var4 == 12 ||
                 var4 == 32) {
-                Bzip2State.a(var3, 127, 32, var2, 12);
+                Bzip2State.registerAnimatedLevelTile(var3, 127, 32, var2, 12);
               }
               if (var4 == 14 ||
                 var4 == 28) {
-                Bzip2State.a(var3, 126, 28, var2, 14);
+                Bzip2State.registerAnimatedLevelTile(var3, 126, 28, var2, 14);
                 rk.field_u[qi.field_f] = var2;
                 kk.field_a[qi.field_f] = var3;
                 me.field_i[qi.field_f] = 0;
@@ -87,11 +87,11 @@ final class fg extends IntrusiveNode {
                   IsaacRandom.field_b = var2;
                   lb.field_m = var3;
                 }
-                Bzip2State.a(var3, 127, 29, var2, 16);
+                Bzip2State.registerAnimatedLevelTile(var3, 127, 29, var2, 16);
               }
               if (var4 == 17 ||
                 var4 == 31) {
-                Bzip2State.a(var3, 126, 31, var2, 17);
+                Bzip2State.registerAnimatedLevelTile(var3, 126, 31, var2, 17);
               }
               var5 = IntHashTable.field_c[var2][var3];
               for (var6 = 0; var6 < 4; var6++) {
@@ -141,7 +141,7 @@ final class fg extends IntrusiveNode {
               }
             }
           }
-          DialogMessagePane.e((byte) 31);
+          DialogMessagePane.recalculateFanAirflowBounds((byte) 31);
           ee.field_h = 6;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -165,7 +165,7 @@ final class fg extends IntrusiveNode {
         field_x = null;
     }
 
-    fg() {
+    ReflectionCheckRequest() {
     }
 
     static {

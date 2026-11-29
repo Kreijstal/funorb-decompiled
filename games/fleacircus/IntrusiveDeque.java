@@ -88,7 +88,7 @@ final class IntrusiveDeque {
         int var5 = 0;
         int var3 = 0;
         int var4 = 0;
-        si var6 = null;
+        TriangleMesh var6 = null;
         int[] var7 = null;
         int var8 = 0;
         ih var9 = null;
@@ -106,20 +106,20 @@ final class IntrusiveDeque {
           var3 = var10.readUnsignedByte(false);
           var10.k(8);
           FullscreenNoticeType.field_a = fleas.a(var10, -6383);
-          NameSuggestionsPanel.field_F = new si[var3];
+          NameSuggestionsPanel.field_F = new TriangleMesh[var3];
           gm.field_kb = new int[var3][];
           for (var4 = 0; var3 > var4; var4++) {
-            NameSuggestionsPanel.field_F[var4] = d.a(-124, var9);
+            NameSuggestionsPanel.field_F[var4] = d.readPackedTriangleMesh(-124, var9);
           }
           var10.m(8);
           var4Lifetime1 = 17 % ((param0 - 75) / 44);
           for (var5 = 0; var3 > var5; var5++) {
             var6 = NameSuggestionsPanel.field_F[var5];
-            var6.a(6, 1, 6, 6, 0);
-            var6.b(-23443);
+            var6.scaleVertices(6, 1, 6, 6, 0);
+            var6.ensureVertexBounds(-23443);
             var7 = new int[]{var6.field_m + var6.field_B >> 1, var6.field_e + var6.field_k >> 1, var6.field_A + var6.field_b >> 1};
             gm.field_kb[var5] = var7;
-            var6.a(-var7[1], -var7[0], -var7[2], (byte) -82);
+            var6.translateVertices(-var7[1], -var7[0], -var7[2], (byte) -82);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

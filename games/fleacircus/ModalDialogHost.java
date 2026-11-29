@@ -29,7 +29,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     public ModalDialogHost() {
-        super(0, 0, ll.field_m, AccountRegistrationPanel.field_Q, (ComponentLayout) null, (WidgetEventListener) null);
+        super(0, 0, HighscoreTableRequest.field_m, AccountRegistrationPanel.field_Q, (ComponentLayout) null, (WidgetEventListener) null);
         this.field_I = new IntrusiveDeque();
     }
 

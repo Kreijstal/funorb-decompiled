@@ -85,9 +85,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               exception = (Exception) (Object) decompiledCaughtException;
             }
           }
-          if (null != fg.field_q) {
+          if (null != ReflectionCheckRequest.field_q) {
             try {
-              fg.field_q.shutdown((byte) 125);
+              ReflectionCheckRequest.field_q.shutdown((byte) 125);
             } catch (java.lang.Exception decompiledCaughtParameter2) {
               decompiledCaughtException = decompiledCaughtParameter2;
               exception = (Exception) (Object) decompiledCaughtException;
@@ -116,7 +116,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     abstract void updateClient(int param0);
 
-    final static int a(ll param0, bh param1, int param2, int param3) {
+    final static int a(HighscoreTableRequest param0, bh param1, int param2, int param3) {
         int stackIn_14_0 = 0;
         int stackIn_37_0 = 0;
         int stackIn_40_0 = 0;
@@ -350,9 +350,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               pf.field_c = this;
               tb.field_d = BoundedRandomAccessFile.getApplet((byte) -61);
               dupTemp$0 = new PlatformTaskDispatcher(param5, param4, param1, true);
-              fg.field_q = dupTemp$0;
-              fg.field_i = dupTemp$0;
-              var8 = fg.field_q.requestThreadStart(param6 ^ 4535, (Runnable) (this), 1);
+              ReflectionCheckRequest.field_q = dupTemp$0;
+              ReflectionCheckRequest.field_i = dupTemp$0;
+              var8 = ReflectionCheckRequest.field_q.requestThreadStart(param6 ^ 4535, (Runnable) (this), 1);
               while (true) {
                 if (var8.status == 0) {
                   vh.sleepMillis(10L, param6 ^ 67);
@@ -698,7 +698,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   do {
                     if (!(ArchiveNetworkClient.field_r > var3)) {
                       this.renderAppletFrame(-11);
-                      aj.postAwtWakeupEvent((byte) -60, ol.field_e, fg.field_q);
+                      aj.postAwtWakeupEvent((byte) -60, ol.field_e, ReflectionCheckRequest.field_q);
                       break;
                     }
                     this.processClientTick(false);
@@ -894,7 +894,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             !NanoFrameTimer.field_l) {
             dh.field_a = lj.correctedCurrentTimeMillis((byte) -20);
             vh.sleepMillis(5000L, -112);
-            fg.field_i = null;
+            ReflectionCheckRequest.field_i = null;
             this.shutdownApplet(false, (byte) 122);
             return;
           }

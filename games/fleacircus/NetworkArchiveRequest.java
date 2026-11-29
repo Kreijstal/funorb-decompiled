@@ -31,22 +31,22 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           StandardContentDialog.field_kb = StandardContentDialog.field_ob;
           if (param1 == 255) {
             stackIn_12_0 = !(ug.field_c >= 13);
-            kh.field_a = DelegatingCanvas.createAccountSuccessResult(stackIn_12_0, (byte) 42);
+            LevelDefinition.field_a = DelegatingCanvas.createAccountSuccessResult(stackIn_12_0, (byte) 42);
             var6 = (String[]) null;
             m.a(-44, (String[]) null);
             return;
           }
           if (param1 < 100) {
-            kh.field_a = DiskCacheWorker.createAccountErrorResult((byte) 36, param1, param0);
+            LevelDefinition.field_a = DiskCacheWorker.createAccountErrorResult((byte) 36, param1, param0);
             return;
           }
           if (105 < param1) {
-            kh.field_a = DiskCacheWorker.createAccountErrorResult((byte) 36, param1, param0);
+            LevelDefinition.field_a = DiskCacheWorker.createAccountErrorResult((byte) 36, param1, param0);
             return;
           }
           var4 = param3;
           m.a(-100, var4);
-          kh.field_a = ha.createAccountSuggestionsResult(param3, -21916);
+          LevelDefinition.field_a = ha.createAccountSuggestionsResult(param3, -21916);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

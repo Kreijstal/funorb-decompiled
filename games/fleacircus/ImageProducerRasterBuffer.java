@@ -112,7 +112,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
             return stackIn_3_0;
           }
           if (~var2_int < param0) {
-            stackIn_6_0 = hg.field_i;
+            stackIn_6_0 = RankingRequest.field_i;
             return stackIn_6_0;
           }
           for (var3 = 0; var2_int > var3; var3++) {

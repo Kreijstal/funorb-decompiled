@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class si {
+final class TriangleMesh {
     short[] field_M;
     short[] field_s;
     static String field_o;
@@ -56,7 +56,7 @@ final class si {
         field_y = null;
     }
 
-    final void b(int param0) {
+    final void ensureVertexBounds(int param0) {
         int var8 = 0;
         int var2;
         int var3;
@@ -113,7 +113,7 @@ final class si {
         this.field_m = var2;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void scaleVertices(int param0, int param1, int param2, int param3, int param4) {
         int var6 = 0;
         int var7 = fleas.field_A ? 1 : 0;
         for (var6 = param4; var6 < this.field_w; var6++) {
@@ -121,10 +121,10 @@ final class si {
           this.field_f[var6] = (short)(param3 * this.field_f[var6] / param1);
           this.field_P[var6] = (short)(this.field_P[var6] * param2 / param1);
         }
-        this.a(78);
+        this.invalidateVertexBounds(78);
     }
 
-    final void a(int param0, int param1, int param2, byte param3) {
+    final void translateVertices(int param0, int param1, int param2, byte param3) {
         int var7 = fleas.field_A ? 1 : 0;
         int var5 = 0;
         int var6 = 15 % ((param3 + 11) / 63);
@@ -134,10 +134,10 @@ final class si {
           this.field_P[var5] = (short)(this.field_P[var5] + param2);
           var5++;
         }
-        this.a(87);
+        this.invalidateVertexBounds(87);
     }
 
-    private final void a(int param0) {
+    private final void invalidateVertexBounds(int param0) {
         if (param0 <= 27) {
           this.field_q = (short[]) null;
         }
@@ -313,7 +313,7 @@ final class si {
         }
     }
 
-    si() {
+    TriangleMesh() {
         this.field_a = false;
         this.field_h = (byte) 0;
     }

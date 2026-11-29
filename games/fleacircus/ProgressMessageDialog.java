@@ -138,7 +138,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        ll var4 = null;
+        HighscoreTableRequest var4 = null;
         long var4_long = 0L;
         int var5 = 0;
         int var6 = 0;
@@ -170,10 +170,10 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           var2 = var28.readUnsignedByte(false);
           if (0 == var2) {
             var3 = var28.readUnsignedShort((byte) 108);
-            var4 = (ll) (ResizableModalDialog.field_S.beginForward((byte) 47));
+            var4 = (HighscoreTableRequest) (ResizableModalDialog.field_S.beginForward((byte) 47));
             while (var4 != null) {
               if (~var3 != ~var4.field_k) {
-                var4 = (ll) (ResizableModalDialog.field_S.nextForward((byte) -105));
+                var4 = (HighscoreTableRequest) (ResizableModalDialog.field_S.nextForward((byte) -105));
                 continue;
               }
               break;
@@ -314,7 +314,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         RuntimeException var6 = null;
         try {
           if (!this.field_nb) {
-            qg.a("tochangedisplayname.ws", BoundedRandomAccessFile.getApplet((byte) -72), 0);
+            qg.openAppletRelativeUrl("tochangedisplayname.ws", BoundedRandomAccessFile.getApplet((byte) -72), 0);
           } else {
             CachedArchiveSource.a((byte) -105, 3);
             this.closeDialog(-22645);

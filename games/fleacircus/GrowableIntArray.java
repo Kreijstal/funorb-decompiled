@@ -216,7 +216,7 @@ final class GrowableIntArray {
             return stackIn_6_0;
           }
           if (var2_int > 255) {
-            stackIn_10_0 = hg.field_i;
+            stackIn_10_0 = RankingRequest.field_i;
             return stackIn_10_0;
           }
           var3 = m.a('.', 114, param0);
@@ -233,7 +233,7 @@ final class GrowableIntArray {
               return stackIn_20_0;
             }
           }
-          stackIn_23_0 = oa.a(var3[var3.length - 1], -23);
+          stackIn_23_0 = oa.rejectNumericEmailDomainLabel(var3[var3.length - 1], -23);
           return stackIn_23_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -265,7 +265,7 @@ final class ib implements ComponentLayout {
             stackIn_56_0 = 123;
             break;
           }
-          nl.a(stackIn_56_0, var7, var6);
+          LevelBackgroundSprites.insertNodeBefore(stackIn_56_0, var7, var6);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

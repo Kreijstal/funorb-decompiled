@@ -174,7 +174,7 @@ final class ek {
         if (param0 != 10) {
           return;
         }
-        sg.field_a = hg.field_p[param1];
+        sg.field_a = RankingRequest.field_p[param1];
         AccountServiceResult.field_a = sa.field_c[param1];
     }
 

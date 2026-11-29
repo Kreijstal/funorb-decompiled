@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt.event.FocusListener {
-    private final static void a(int[] param0, si param1, boolean param2, int[] param3, boolean param4, boolean param5, int param6) {
+    private final static void a(int[] param0, TriangleMesh param1, boolean param2, int[] param3, boolean param4, boolean param5, int param6) {
         int stackIn_68_0 = 0;
         int stackIn_68_1 = 0;
         RuntimeException stackIn_73_0 = null;
@@ -305,7 +305,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         int var1_int = 0;
         int[] var2 = null;
         int var3 = 0;
-        si var4_ref_si = null;
+        TriangleMesh var4_ref_si = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -321,7 +321,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         int var15 = 0;
         int var16 = 0;
         int var17_int = 0;
-        si var17 = null;
+        TriangleMesh var17 = null;
         int var18 = 0;
         int var19 = 0;
         int stackIn_18_0 = 0;
@@ -340,7 +340,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               break;
             }
             var4_ref_si = NameSuggestionsPanel.field_F[var3];
-            var4_ref_si.b(-23443);
+            var4_ref_si.ensureVertexBounds(-23443);
             vi.a(var3, false);
             var5 = var4_ref_si.field_m + var4_ref_si.field_B >> 1;
             var6 = var4_ref_si.field_k + var4_ref_si.field_e >> 1;
@@ -348,9 +348,9 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             var8 = ResizableModalDialog.field_Z[9] >> 2;
             var9 = ResizableModalDialog.field_Z[10] >> 2;
             var10_int = ResizableModalDialog.field_Z[11] >> 2;
-            var11 = var9 * nl.field_a[4] + (var8 * nl.field_a[3] + var10_int * nl.field_a[5]) >> 14;
-            var12 = var8 * nl.field_a[6] + var9 * nl.field_a[7] + nl.field_a[8] * var10_int >> 14;
-            var13 = nl.field_a[11] * var10_int + (var8 * nl.field_a[9] + var9 * nl.field_a[10]) >> 14;
+            var11 = var9 * LevelBackgroundSprites.field_a[4] + (var8 * LevelBackgroundSprites.field_a[3] + var10_int * LevelBackgroundSprites.field_a[5]) >> 14;
+            var12 = var8 * LevelBackgroundSprites.field_a[6] + var9 * LevelBackgroundSprites.field_a[7] + LevelBackgroundSprites.field_a[8] * var10_int >> 14;
+            var13 = LevelBackgroundSprites.field_a[11] * var10_int + (var8 * LevelBackgroundSprites.field_a[9] + var9 * LevelBackgroundSprites.field_a[10]) >> 14;
             var2[var3] = var7 * var13 + (var11 * var5 + var6 * var12) >> 16;
             var3++;
           } while (var19 == 0);
@@ -368,7 +368,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           }
           var10 = 256.0 / Math.sqrt((double)(var8 * var8 + var7 * var7 + var9 * var9));
           if (param0 != -515966495) {
-            KeyboardInputHandler.a((int[]) null, (si) null, false, (int[]) null, true, true, 57);
+            KeyboardInputHandler.a((int[]) null, (TriangleMesh) null, false, (int[]) null, true, true, 57);
           }
           var7 = (int)((double)var7 * var10);
           var8 = (int)((double)var8 * var10);
@@ -403,10 +403,10 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               vi.a(var16, false);
               var18 = 0;
               while (var18 < 3) {
-                nl.field_a[var18] = nl.field_a[var18] + gm.field_kb[var15][var18];
+                LevelBackgroundSprites.field_a[var18] = LevelBackgroundSprites.field_a[var18] + gm.field_kb[var15][var18];
                 var18++;
               }
-              KeyboardInputHandler.a(nl.field_a, var17, false, ResizableModalDialog.field_Z, false, true, 91);
+              KeyboardInputHandler.a(LevelBackgroundSprites.field_a, var17, false, ResizableModalDialog.field_Z, false, true, 91);
               tc.a(var12, var9, var13, var14, param0 ^ -515994062, var8, var7, var17);
               var15++;
               continue scanLoop1;

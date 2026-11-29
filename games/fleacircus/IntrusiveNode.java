@@ -27,7 +27,7 @@ class IntrusiveNode {
           return;
         }
         IntrusiveNode.a((byte) -97, ResourceArchive.field_p);
-        ResourceArchive.field_p.exitFullscreen(fg.field_q, 20401);
+        ResourceArchive.field_p.exitFullscreen(ReflectionCheckRequest.field_q, 20401);
         ResourceArchive.field_p = null;
         if (aa.field_r != null) {
           aa.field_r.restoreWindowedSize(-115);
@@ -116,7 +116,7 @@ class IntrusiveNode {
           if (fm.a(true, param0)) {
             return false;
           }
-          if (hg.a(param0, 1)) {
+          if (RankingRequest.hasUniformCharactersFromOffset(param0, 1)) {
             return false;
           }
           if (NanoFrameTimer.a(false, param0)) {

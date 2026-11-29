@@ -48,7 +48,7 @@ final class rk extends wi {
     }
 
     final void b(byte param0) {
-        SoftwareRasterizer.saveClip(ia.field_q);
+        SoftwareRasterizer.saveClip(AwardListRequest.field_q);
         SoftwareRasterizer.setClip(this.field_l, this.field_a, this.field_n + this.field_l, this.field_a + this.field_d);
         IndexedSprite var2 = this.field_t ? this.field_r : this.field_v;
         var2.draw(this.field_l, this.field_a);
@@ -59,7 +59,7 @@ final class rk extends wi {
         if (null != this.field_x) {
           this.field_x.drawString(this.field_q, this.field_l + var2.field_c + 5, this.field_x.field_N / 2 + (this.field_a + var2.field_a / 2), this.field_y, this.field_z);
         }
-        SoftwareRasterizer.restoreClip(ia.field_q);
+        SoftwareRasterizer.restoreClip(AwardListRequest.field_q);
     }
 
     final static String a(String param0, int param1) {

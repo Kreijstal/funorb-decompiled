@@ -11,7 +11,7 @@ abstract class wi {
     int field_o;
     boolean field_i;
     boolean field_c;
-    static vj field_p;
+    static GameScoreTracker field_p;
     static IntrusiveDeque field_j;
     boolean field_k;
     static String field_m;

@@ -127,7 +127,7 @@ final class ResourceArchive {
             stackIn_35_0 = var11_ref_RuntimeException;
             stackIn_35_1 = new StringBuilder();
             stackIn_36_2 = (param0 != null);
-            throw pf.wrapClientException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(" ").append(param1).append(" ").append(var9.length).append(" ").append(ia.computeCrc32Prefix(true, var9, var9.length)).append(" ").append(ia.computeCrc32Prefix(true, var9, var9.length - 2)).append(" ").append(this.field_m.field_u[param1]).append(" ").append(this.field_m.field_p).toString());
+            throw pf.wrapClientException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(" ").append(param1).append(" ").append(var9.length).append(" ").append(AwardListRequest.computeCrc32Prefix(true, var9, var9.length)).append(" ").append(AwardListRequest.computeCrc32Prefix(true, var9, var9.length - 2)).append(" ").append(this.field_m.field_u[param1]).append(" ").append(this.field_m.field_p).toString());
           }
           if (this.field_d) {
             this.field_g[param1] = null;
@@ -224,7 +224,7 @@ final class ResourceArchive {
                   var18 = var17;
                 }
                 if (this.field_h == 0) {
-                  var7[var18] = kh.storeBytes(false, var39[var17], -137);
+                  var7[var18] = LevelDefinition.storeBytes(false, var39[var17], -137);
                 } else {
                   var7[var18] = var39[var17];
                 }
@@ -237,7 +237,7 @@ final class ResourceArchive {
               var11 = var34[0];
             }
             if (this.field_h == 0) {
-              var7[var11] = kh.storeBytes(false, var36, -137);
+              var7[var11] = LevelDefinition.storeBytes(false, var36, -137);
               return true;
             }
             var7[var11] = var43;
@@ -896,7 +896,7 @@ final class ResourceArchive {
           this.hasGroupName((String) null, ((int[]) (((Object[]) (this.field_g[3]))[7]))[1]);
         }
         if (!this.field_d) {
-          this.field_g[param1] = kh.storeBytes(false, this.field_i.takeGroupData(param1, false), -137);
+          this.field_g[param1] = LevelDefinition.storeBytes(false, this.field_i.takeGroupData(param1, false), -137);
         } else {
           this.field_g[param1] = this.field_i.takeGroupData(param1, false);
         }

@@ -227,7 +227,7 @@ final class WhirlpoolHasher {
     final static void a(boolean param0, boolean param1, int param2) {
         int var3 = -32 / ((-43 - param2) / 32);
         String var4 = (String) null;
-        IntHashTable.a(param1, param0, (String) null, -22175);
+        IntHashTable.openLoginDialog(param1, param0, (String) null, -22175);
     }
 
     private final void processBlock(byte param0) {

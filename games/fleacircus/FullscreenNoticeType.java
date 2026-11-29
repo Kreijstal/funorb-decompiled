@@ -61,7 +61,7 @@ final class FullscreenNoticeType {
         field_b = null;
     }
 
-    final static void c(int param0) {
+    final static void drawGameplayBoard(int param0) {
         int stackIn_85_0 = 0;
         RgbSprite[] stackIn_86_1 = null;
         BitmapFont stackIn_88_0;
@@ -181,11 +181,11 @@ final class FullscreenNoticeType {
         var27 = fleas.field_A ? 1 : 0;
         try {
           var1_int = tj.field_a;
-          if (nl.field_c[fleas.field_E].length <= tj.field_a) {
-            var1_int = nl.field_c[fleas.field_E].length - 1;
+          if (LevelBackgroundSprites.field_c[fleas.field_E].length <= tj.field_a) {
+            var1_int = LevelBackgroundSprites.field_c[fleas.field_E].length - 1;
           }
-          var2 = var1_int * se.field_a.length / ia.field_m[fleas.field_E].length;
-          var8 = nl.field_c[fleas.field_E][var1_int];
+          var2 = var1_int * se.field_a.length / AwardListRequest.field_m[fleas.field_E].length;
+          var8 = LevelBackgroundSprites.field_c[fleas.field_E][var1_int];
           var8.draw(0, 0);
           DualLinkNode.a(111);
           for (var3 = 39; var3 >= 0; var3--) {
@@ -269,10 +269,10 @@ final class FullscreenNoticeType {
               var13_int = mh.field_u + 1;
               aj.field_t[var13_int].drawAdditive(var11, var12_int, 64);
               if (var13_int == 2) {
-                SoftwareRasterizer.saveClip(si.field_R);
+                SoftwareRasterizer.saveClip(TriangleMesh.field_R);
                 SoftwareRasterizer.setClip(4 + var11, var12_int + 4, 4 + var11 + 16, var12_int + 20);
                 se.field_a[var2].drawAdditive(0, 0, 64);
-                SoftwareRasterizer.restoreClip(si.field_R);
+                SoftwareRasterizer.restoreClip(TriangleMesh.field_R);
               }
             }
           }
@@ -354,8 +354,8 @@ final class FullscreenNoticeType {
           ((BitmapFont) (Object) stackIn_106_0).drawString(stackIn_106_1, stackIn_106_2, stackIn_106_3, stackIn_110_4, -1);
           var11Lifetime2 = 100 % ((param0 - 66) / 60);
           var10 = ModalDialog.substituteIndexedPlaceholders(DraggableWidgetContainer.field_G, new String[]{FrameTimer.field_c[fleas.field_E][var1_int]}, true);
-          var12 = ModalDialog.substituteIndexedPlaceholders(fb.field_f, new String[]{Integer.toString(DiskArchiveRequest.field_z), Integer.toString((int) ia.field_m[fleas.field_E][var1_int].field_f)}, true);
-          var13 = ModalDialog.substituteIndexedPlaceholders(ViewportSizingController.field_s, new String[]{Integer.toString(MenuSelectionInput.field_f), Integer.toString((int) ia.field_m[fleas.field_E][var1_int].field_e)}, true);
+          var12 = ModalDialog.substituteIndexedPlaceholders(fb.field_f, new String[]{Integer.toString(DiskArchiveRequest.field_z), Integer.toString((int) AwardListRequest.field_m[fleas.field_E][var1_int].field_f)}, true);
+          var13 = ModalDialog.substituteIndexedPlaceholders(ViewportSizingController.field_s, new String[]{Integer.toString(MenuSelectionInput.field_f), Integer.toString((int) AwardListRequest.field_m[fleas.field_E][var1_int].field_e)}, true);
           var14 = ModalDialog.substituteIndexedPlaceholders(SocketConnector.field_h, new String[]{Integer.toString(wi.field_b)}, true);
           var15 = ModalDialog.substituteIndexedPlaceholders(pd.field_i, new String[]{Integer.toString(RichTextLayout.field_f ^ wi.field_p.field_b)}, true);
           var16 = ve.field_d;
@@ -399,10 +399,10 @@ final class FullscreenNoticeType {
             stackIn_123_0.field_F = stackIn_127_1;
             StripedProgressWidget.field_D.e(-1);
             var23 = (int)(ma.a((double)PacketBuffer.field_j / 25.0, 116) * 64.0 + 64.0);
-            var24_int = (int)(64.0 + nb.a((double)PacketBuffer.field_j / 25.0, -128) * 64.0);
+            var24_int = (int)(64.0 + nb.lookupCosineRadians((double)PacketBuffer.field_j / 25.0, -128) * 64.0);
             SoftwareRasterizer.addRectangleVerticalGradient(4 + StripedProgressWidget.field_D.field_l, StripedProgressWidget.field_D.field_a + 1, StripedProgressWidget.field_D.field_n - 7, StripedProgressWidget.field_D.field_d - 2, 65793 * var23, var24_int * 65793);
             if (DiskArchiveRequest.field_z == 0) {
-              SoftwareRasterizer.saveClip(si.field_R);
+              SoftwareRasterizer.saveClip(TriangleMesh.field_R);
               SoftwareRasterizer.setClip(0, 0, 640, 336);
               var25 = pg.field_f;
               if (var25 > 120) {
@@ -412,24 +412,24 @@ final class FullscreenNoticeType {
               MatchingFieldValidator.field_p.drawWaveText(fi.field_l, 320, var25, 0, 0, PacketBuffer.field_j / 3);
               var26_ref_String = var14 + "   " + ModalDialog.substituteIndexedPlaceholders(fleas.field_I, new String[]{var20}, true);
               MatchingFieldValidator.field_p.drawCentred(ModalDialog.substituteIndexedPlaceholders(var26_ref_String, new String[]{"2"}, true), 320, var25 + MatchingFieldValidator.field_p.field_N, 0, 0);
-              SoftwareRasterizer.restoreClip(si.field_R);
+              SoftwareRasterizer.restoreClip(TriangleMesh.field_R);
             }
           }
-          if (si.field_y.field_k) {
-            stackIn_137_0 = si.field_y.a((byte) 125);
+          if (TriangleMesh.field_y.field_k) {
+            stackIn_137_0 = TriangleMesh.field_y.a((byte) 125);
             stackIn_138_1 = (0 != kc.field_f);
             stackIn_140_0 = stackIn_137_0 & stackIn_138_1;
             stackIn_141_1 = (ab.field_b != 1);
             var22Lifetime1 = stackIn_140_0 & stackIn_141_1 ? 1 : 0;
-            stackIn_143_0 = -3 + si.field_y.field_a;
+            stackIn_143_0 = -3 + TriangleMesh.field_y.field_a;
             if (var22Lifetime1 != 0) {
               stackIn_144_1 = DequeWidgetContainer.field_E;
             } else {
               stackIn_144_1 = a.field_b;
             }
-            RegistrationAgreementPane.a(stackIn_143_0, stackIn_144_1, -45, si.field_y.field_l, si.field_y.field_d + 6, si.field_y.field_n + 1);
-            stackIn_146_0 = si.field_y;
-            stackIn_146_1 = si.field_y.a((byte) 121);
+            RegistrationAgreementPane.a(stackIn_143_0, stackIn_144_1, -45, TriangleMesh.field_y.field_l, TriangleMesh.field_y.field_d + 6, TriangleMesh.field_y.field_n + 1);
+            stackIn_146_0 = TriangleMesh.field_y;
+            stackIn_146_1 = TriangleMesh.field_y.a((byte) 121);
             stackIn_147_2 = (ab.field_b != 1);
             if (stackIn_146_1 & !stackIn_147_2) {
               stackIn_150_1 = 0;
@@ -437,11 +437,11 @@ final class FullscreenNoticeType {
               stackIn_150_1 = 1;
             }
             stackIn_146_0.field_F = stackIn_150_1;
-            si.field_y.e(-1);
+            TriangleMesh.field_y.e(-1);
             if (0 < GzipDecompressor.field_d) {
               var23Lifetime1 = (int)(64.0 + ma.a((double)PacketBuffer.field_j / 25.0, 123) * 64.0);
-              var24_intLifetime1 = (int)(64.0 + 64.0 * nb.a((double)PacketBuffer.field_j / 25.0, -122));
-              SoftwareRasterizer.addRectangleVerticalGradient(4 + si.field_y.field_l, 1 + si.field_y.field_a, si.field_y.field_n - 7, si.field_y.field_d - 2, 65793 * var23Lifetime1, var24_intLifetime1 * 65793);
+              var24_intLifetime1 = (int)(64.0 + 64.0 * nb.lookupCosineRadians((double)PacketBuffer.field_j / 25.0, -122));
+              SoftwareRasterizer.addRectangleVerticalGradient(4 + TriangleMesh.field_y.field_l, 1 + TriangleMesh.field_y.field_a, TriangleMesh.field_y.field_n - 7, TriangleMesh.field_y.field_d - 2, 65793 * var23Lifetime1, var24_intLifetime1 * 65793);
             }
           }
           if (IntHashTable.field_f) {

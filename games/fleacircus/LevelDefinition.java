@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kh {
+final class LevelDefinition {
     char[][] field_c;
     byte field_e;
     static AccountServiceResult field_a;
@@ -57,7 +57,7 @@ final class kh {
         field_a = null;
     }
 
-    kh(byte[] param0) {
+    LevelDefinition(byte[] param0) {
         int var3 = 0;
         int var4 = 0;
         int var2_int = 0;
@@ -92,7 +92,7 @@ final class kh {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void ensureRankingRowCapacity(int param0, int param1, int param2) {
         if (BoundedRandomAccessFile.field_e == null ||
           !(BoundedRandomAccessFile.field_e.length >= param1)) {
           BoundedRandomAccessFile.field_e = new int[param1 * 2];
@@ -105,9 +105,9 @@ final class kh {
           !(param1 <= kk.field_b.length)) {
           kk.field_b = new int[param1 * 2];
         }
-        if (hg.field_q == null ||
-          !(param1 <= hg.field_q.length)) {
-          hg.field_q = new int[param1 * 2];
+        if (RankingRequest.field_q == null ||
+          !(param1 <= RankingRequest.field_q.length)) {
+          RankingRequest.field_q = new int[param1 * 2];
         }
         if (vh.field_i == null ||
           !(vh.field_i.length >= param1)) {
@@ -118,7 +118,7 @@ final class kh {
           uj.field_a = new int[2 * param1];
         }
         if (param2 != 26721) {
-          kh.a(-42, -43, 83);
+          LevelDefinition.ensureRankingRowCapacity(-42, -43, 83);
         }
         if (mh.field_y == null ||
           !(param0 + param1 <= mh.field_y.length)) {

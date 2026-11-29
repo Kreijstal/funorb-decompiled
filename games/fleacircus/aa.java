@@ -51,7 +51,7 @@ class aa extends DefaultTextWidgetRenderer {
           }
           AwtRasterBuffer.field_d.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          ia.a(param0 - 41);
+          AwardListRequest.restoreSavedRasterState(param0 - 41);
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "aa.L(" + param0 + ')');
         }

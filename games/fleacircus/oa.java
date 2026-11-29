@@ -23,7 +23,7 @@ final class oa extends IntrusiveNode {
         throw new Error();
     }
 
-    final static void a(int param0, boolean param1, int param2) {
+    final static void switchMenuScreen(int param0, boolean param1, int param2) {
         int var3;
         int var3Lifetime1;
         if (param0 == 7 &&
@@ -64,7 +64,7 @@ final class oa extends IntrusiveNode {
         AccountNameAvailabilityValidator.e(-6359);
     }
 
-    final static ob a(String param0, int param1) {
+    final static ob rejectNumericEmailDomainLabel(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;

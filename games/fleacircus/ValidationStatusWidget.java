@@ -130,7 +130,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               TextFieldValidator.a(this.field_Q, 45);
             }
             var21.drawRotatedAbout(112, 144, var21.field_x << 4, var21.field_r << 4, -this.field_T << 10, 4096);
-            ia.a(-66);
+            AwardListRequest.restoreSavedRasterState(-66);
             this.field_Q.drawAdditive(var9 - (var21.field_x >> 1), -var21.field_r + var10, 256);
             return;
           }
@@ -174,7 +174,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var25.drawRotatedAbout(112, 144, var25.field_x << 4, var25.field_r << 4, -this.field_T << 10, 4096);
-          ia.a(-66);
+          AwardListRequest.restoreSavedRasterState(-66);
           this.field_Q.drawAdditive(var9Lifetime3 - (var25.field_x >> 1), -var25.field_r + var10Lifetime3, 256);
           return;
         }
@@ -227,7 +227,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var39.drawRotatedAbout(112, 144, var39.field_x << 4, var39.field_r << 4, -this.field_T << 10, 4096);
-          ia.a(-66);
+          AwardListRequest.restoreSavedRasterState(-66);
           this.field_Q.drawAdditive(var9Lifetime1 - (var39.field_x >> 1), -var39.field_r + var10Lifetime1, 256);
           return;
         }
@@ -252,7 +252,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             TextFieldValidator.a(this.field_Q, 45);
           }
           var27.drawRotatedAbout(112, 144, var27.field_x << 4, var27.field_r << 4, -this.field_T << 10, 4096);
-          ia.a(-66);
+          AwardListRequest.restoreSavedRasterState(-66);
           this.field_Q.drawAdditive(var9Lifetime2 - (var27.field_x >> 1), -var27.field_r + var10Lifetime2, 256);
           return;
         }
@@ -291,7 +291,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
         }
         var30.drawRotatedAbout(112, 144, var30.field_x << 4, var30.field_r << 4, -this.field_T << 10, 4096);
-        ia.a(-66);
+        AwardListRequest.restoreSavedRasterState(-66);
         this.field_Q.drawAdditive(var9Lifetime2 - (var30.field_x >> 1), -var30.field_r + var10Lifetime2, 256);
         return;
     }

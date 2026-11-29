@@ -51,13 +51,13 @@ final class StripedProgressWidget extends UiComponent {
           SoftwareRasterizer.drawHorizontalLine(var7 + this.field_N, var6, this.field_N, var12Lifetime1);
           SoftwareRasterizer.drawHorizontalLine(-this.field_N + var7, var6, this.field_N, var12Lifetime1);
         }
-        ia.a(-121);
+        AwardListRequest.restoreSavedRasterState(-121);
         var6Lifetime1 = 83 % ((9 - param2) / 48);
         return var14;
     }
 
     final static void a(int param0, String param1) {
-        fg.field_m = param1;
+        ReflectionCheckRequest.field_m = param1;
         if (param0 != -15493) {
           return;
         }
@@ -160,7 +160,7 @@ final class StripedProgressWidget extends UiComponent {
         if (this.field_I < 65536) {
           TextHotspotBounds.a((byte) -52, var5 + this.field_u, var5 + (this.field_u * this.field_I >> 16), var6 + this.field_j, var6);
           this.drawStripeTexture(this.field_E[1], var6, 0, var5);
-          ia.a(-68);
+          AwardListRequest.restoreSavedRasterState(-68);
         }
     }
 
@@ -252,7 +252,7 @@ final class StripedProgressWidget extends UiComponent {
             SoftwareRasterizer.setPixel(var5, var4, var8 << 8 | var8 | var8 << 16);
           }
         }
-        ia.a(-106);
+        AwardListRequest.restoreSavedRasterState(-106);
         return var3;
     }
 
@@ -287,13 +287,13 @@ final class StripedProgressWidget extends UiComponent {
             param0.draw(var6, param1);
             var6 = var6 + param0.field_w;
           }
-          ia.a(param2 ^ -81);
+          AwardListRequest.restoreSavedRasterState(param2 ^ -81);
           if (SoftwareRasterizer.field_l <= this.field_P.field_w + param3) {
             TextFieldValidator.a(this.field_M, 45);
             param0.draw(-this.field_B, 0);
             param0.draw(this.field_N * 2 - this.field_B, 0);
             this.field_F.drawMultiply(0, 0);
-            ia.a(-70);
+            AwardListRequest.restoreSavedRasterState(-70);
             this.field_M.draw(param3, param1);
           }
           if (var5_int - this.field_P.field_w <= SoftwareRasterizer.field_h) {
@@ -303,7 +303,7 @@ final class StripedProgressWidget extends UiComponent {
             param0.draw(-var7, 0);
             param0.draw(-var7 + this.field_N * 2, 0);
             this.field_P.drawMultiply(0, 0);
-            ia.a(-79);
+            AwardListRequest.restoreSavedRasterState(-79);
             this.field_M.draw(-this.field_P.field_w + var5_int, param1);
             return;
           }

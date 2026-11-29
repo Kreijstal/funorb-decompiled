@@ -12,7 +12,7 @@ final class nb {
     static String field_e;
     static int field_h;
 
-    final static void a(boolean param0) {
+    final static void pollSavedAwardsAndLevelProgress(boolean param0) {
         int var2 = 0;
         int var1_int = 0;
         int var3 = 0;
@@ -25,14 +25,14 @@ final class nb {
           }
           if (!DiskArchiveRequest.c((byte) 65)) {
             if (!IntrusiveDeque.field_b) {
-              if (fg.field_x == null) {
-                fg.field_x = ed.a(16777215, 4);
+              if (ReflectionCheckRequest.field_x == null) {
+                ReflectionCheckRequest.field_x = ed.a(16777215, 4);
               }
-              if (fg.field_x.field_n) {
-                fleas.field_L = fleas.field_L & ~fg.field_x.field_k;
-                kh.field_b = kh.field_b | fg.field_x.field_k;
+              if (ReflectionCheckRequest.field_x.field_n) {
+                fleas.field_L = fleas.field_L & ~ReflectionCheckRequest.field_x.field_k;
+                LevelDefinition.field_b = LevelDefinition.field_b | ReflectionCheckRequest.field_x.field_k;
                 IntrusiveDeque.field_b = true;
-                fg.field_x = null;
+                ReflectionCheckRequest.field_x = null;
               }
             }
             if (mf.field_a != null) {
@@ -75,12 +75,12 @@ final class nb {
         field_a = null;
     }
 
-    final static double a(double param0, int param1) {
+    final static double lookupCosineRadians(double param0, int param1) {
         int var3 = 70 / ((-56 - param1) / 63);
         return tg.field_c[65535 & (int)(32768.0 * param0 / 3.141592653589793)];
     }
 
-    final static int a(String param0, int param1, BitmapFont param2, String[] param3, int param4) {
+    final static int wrapTextToWidth(String param0, int param1, BitmapFont param2, String[] param3, int param4) {
         int var9 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;

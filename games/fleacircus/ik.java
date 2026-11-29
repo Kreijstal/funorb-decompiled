@@ -119,14 +119,14 @@ final class ik extends wi {
         int var4Lifetime1;
         int var6Lifetime1;
         var9 = fleas.field_A ? 1 : 0;
-        SoftwareRasterizer.saveClip(ia.field_q);
+        SoftwareRasterizer.saveClip(AwardListRequest.field_q);
         SoftwareRasterizer.setClip(this.field_l, this.field_a + this.field_D.field_N, this.field_l - (-this.field_n + this.field_P), this.field_a + this.field_d);
         var2 = this.field_D.field_N + this.field_a;
         var3 = 0;
         while (true) {
           if (this.field_z.length <= var3 &&
             this.field_a + this.field_d < var2) {
-            SoftwareRasterizer.restoreClip(ia.field_q);
+            SoftwareRasterizer.restoreClip(AwardListRequest.field_q);
             var3 = -this.field_P + this.field_l + this.field_n;
             var4 = this.field_D.field_N + this.field_a;
             SoftwareRasterizer.fillRectangleAlpha(var3, var4, this.field_P, this.field_d - this.field_D.field_N, this.field_s & BufferedRandomAccessFile.field_a, this.field_s >>> ii.field_b);

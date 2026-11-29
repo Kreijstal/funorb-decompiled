@@ -9,7 +9,7 @@ final class IntHashTable {
     static RgbSprite field_b;
     static char[][] field_c;
 
-    final static void a(boolean param0, boolean param1, String param2, int param3) {
+    final static void openLoginDialog(boolean param0, boolean param1, String param2, int param3) {
         fh.a(-55);
         if (param3 != -22175) {
           return;
@@ -24,12 +24,12 @@ final class IntHashTable {
         }
     }
 
-    final static void a(byte param0, ResourceArchive param1) {
+    final static void preloadStartupLogoAudio(byte param0, ResourceArchive param1) {
         VorbisSample var2 = null;
         try {
           if (param0 < 90) {
             ResourceArchive var3 = (ResourceArchive) null;
-            IntHashTable.a((byte) 103, (ResourceArchive) null);
+            IntHashTable.preloadStartupLogoAudio((byte) 103, (ResourceArchive) null);
           }
           VorbisSample.decodeSetup(param1.getFileByName(0, "", "headers.packvorbis"));
           var2 = VorbisSample.loadByName(param1, "jagex logo2.packvorbis", "");

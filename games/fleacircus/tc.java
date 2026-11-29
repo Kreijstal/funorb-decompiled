@@ -76,7 +76,7 @@ final class tc {
         field_b = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, si param7) {
+    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, TriangleMesh param7) {
         int stackIn_16_0 = 0;
         int[] stackIn_18_0 = null;
         int stackIn_19_1 = 0;
@@ -121,7 +121,7 @@ final class tc {
         int var39 = 0;
         int var40 = 0;
         int[] var41 = null;
-        si var44 = null;
+        TriangleMesh var44 = null;
         int[] var49 = null;
         int[] var54 = null;
         byte[] var60 = null;

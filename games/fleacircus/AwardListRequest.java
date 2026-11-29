@@ -1,9 +1,9 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ia extends IntrusiveNode {
+final class AwardListRequest extends IntrusiveNode {
     static String[] field_s;
-    static kh[][] field_m;
+    static LevelDefinition[][] field_m;
     static int[] field_l;
     static String field_o;
     static int[] field_j;
@@ -15,7 +15,7 @@ final class ia extends IntrusiveNode {
     static int[][] field_p;
     static int[] field_q;
 
-    final static PcmSample a(int param0, int param1, int param2) {
+    final static PcmSample generateSineToneSample(int param0, int param1, int param2) {
         byte[] var4 = null;
         double var5 = 0.0;
         int var7 = 0;
@@ -32,7 +32,7 @@ final class ia extends IntrusiveNode {
           }
           return var3;
         }
-        ia.a(-45);
+        AwardListRequest.restoreSavedRasterState(-45);
         var4Lifetime1 = var3.field_l;
         var5Lifetime1 = 6.283185307179586 * (double)param1 / 22050.0;
         for (var7Lifetime1 = param0 - 1; 0 <= var7Lifetime1; var7Lifetime1--) {
@@ -70,8 +70,8 @@ final class ia extends IntrusiveNode {
         }
     }
 
-    public static void c(boolean param0) {
-        field_m = (kh[][]) null;
+    public static void clearMenuLayoutReferences(boolean param0) {
+        field_m = (LevelDefinition[][]) null;
         field_l = null;
         field_s = null;
         field_o = null;
@@ -83,12 +83,12 @@ final class ia extends IntrusiveNode {
           field_q = null;
           return;
         }
-        ia.clearStaticReferences(true);
+        AwardListRequest.clearStaticReferences(true);
         field_r = null;
         field_q = null;
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void setSoundEffectVolume(boolean param0, int param1) {
         pd var2 = null;
         int var3 = 0;
         boolean stackIn_15_0 = false;
@@ -99,7 +99,7 @@ final class ia extends IntrusiveNode {
         try {
           ByteArrayPoolSupport.field_d = param1;
           if (!param0) {
-            ia.a(17, 35, -72);
+            AwardListRequest.generateSineToneSample(17, 35, -72);
           }
           var2 = (pd) (bk.field_d.beginForward((byte) 47));
           while (var2 != null) {
@@ -137,8 +137,8 @@ final class ia extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0) {
-        uh var1 = (uh) (fg.field_t.removeLast((byte) 100));
+    final static void restoreSavedRasterState(int param0) {
+        uh var1 = (uh) (ReflectionCheckRequest.field_t.removeLast((byte) 100));
         if (param0 > -52) {
           field_q = (int[]) null;
           if (var1 != null) {
@@ -160,13 +160,13 @@ final class ia extends IntrusiveNode {
         throw new IllegalStateException();
     }
 
-    ia() {
+    AwardListRequest() {
         this.field_n = false;
     }
 
     static {
         field_s = new String[]{"Connection lost - attempting to reconnect", "Connection lost - attempting to reconnect.", "Connection lost - attempting to reconnect..", "Connection lost - attempting to reconnect..."};
-        field_m = new kh[2][];
+        field_m = new LevelDefinition[2][];
         field_j = new int[11];
         field_o = "<%0>Slopes:<%1> these come in left and right varieties; fleas can walk up these.";
         field_t = new int[11];

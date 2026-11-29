@@ -126,7 +126,7 @@ final class StatefulWidgetPainter extends DefaultTextWidgetRenderer {
             }
           }
           this.field_r.drawWidgetAppearance(this, param3, 0, param4, param1);
-          ia.a(-85);
+          AwardListRequest.restoreSavedRasterState(-85);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

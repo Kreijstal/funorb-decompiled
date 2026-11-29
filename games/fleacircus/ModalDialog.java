@@ -13,7 +13,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     private int field_K;
 
     final void setCenteredSize(int param0, byte param1, int param2) {
-        this.setBounds(-param2 + ll.field_m >> 1, param2, -param0 + AccountRegistrationPanel.field_Q >> 1, param0, 80);
+        this.setBounds(-param2 + HighscoreTableRequest.field_m >> 1, param2, -param0 + AccountRegistrationPanel.field_Q >> 1, param0, 80);
         if (param1 > -126) {
           field_J = (AudioOutput) null;
         }
@@ -38,7 +38,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     }
 
     ModalDialog(ModalDialogHost param0, int param1, int param2) {
-        super(-param1 + ll.field_m >> 1, -param2 + AccountRegistrationPanel.field_Q >> 1, param1, param2, (ComponentLayout) null);
+        super(-param1 + HighscoreTableRequest.field_m >> 1, -param2 + AccountRegistrationPanel.field_Q >> 1, param1, param2, (ComponentLayout) null);
         try {
           this.field_L = param0;
           this.field_G = false;
@@ -69,7 +69,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, 0, 17344);
         super.drawWidget(-param0 - this.field_z, -param1 - this.field_y, param2, param3);
-        ia.a(-62);
+        AwardListRequest.restoreSavedRasterState(-62);
         ok.field_y.drawWithOpacity(this.field_y + param1, this.field_z + param0, this.field_K);
     }
 

@@ -36,12 +36,12 @@ final class MusicPatchEnvelope {
         if (param0 != 88) {
           field_h = (ResourceArchive) null;
         }
-        SoftwareRasterizer.saveClip(si.field_R);
+        SoftwareRasterizer.saveClip(TriangleMesh.field_R);
         int var4 = param1 * 16;
         int var5 = 16 * param3;
         SoftwareRasterizer.setClip(var4, var5, var4 + 16, var5 + 16);
         se.field_a[param2].drawOpaque(0, 0);
-        SoftwareRasterizer.restoreClip(si.field_R);
+        SoftwareRasterizer.restoreClip(TriangleMesh.field_R);
     }
 
     static {

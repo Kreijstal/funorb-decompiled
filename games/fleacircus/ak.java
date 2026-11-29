@@ -10,7 +10,7 @@ final class ak {
     static StandardContentDialog field_a;
     static String[] field_b;
 
-    final static void a(int param0, ll param1, int param2) {
+    final static void writeHighscoreTableRequest(int param0, HighscoreTableRequest param1, int param2) {
         ih var3 = ud.field_b;
         var3.e(8, param2);
         if (param0 != -14722) {
@@ -77,7 +77,7 @@ final class ak {
         throw new IllegalStateException();
     }
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAsciiLetter(char param0, byte param1) {
         boolean stackIn_10_0 = false;
         if (param1 != 67) {
           field_b = (String[]) null;

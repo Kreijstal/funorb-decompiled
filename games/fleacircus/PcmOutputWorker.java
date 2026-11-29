@@ -52,11 +52,11 @@ final class PcmOutputWorker implements Runnable {
           Object var10 = null;
           ObjectInputStream var11 = null;
           int var12 = 0;
-          fg var13 = null;
+          ReflectionCheckRequest var13 = null;
           java.lang.reflect.Field var15 = null;
           Object var16 = null;
           java.lang.reflect.Field var16_ref = null;
-          fg var17 = null;
+          ReflectionCheckRequest var17 = null;
           Object var18 = null;
           java.lang.reflect.Field var19 = null;
           Object var21 = null;
@@ -72,7 +72,7 @@ final class PcmOutputWorker implements Runnable {
           var22 = null;
           var12 = fleas.field_A ? 1 : 0;
           try {
-            var13 = (fg) (ProxySocketConnector.field_m.beginForward((byte) 47));
+            var13 = (ReflectionCheckRequest) (ProxySocketConnector.field_m.beginForward((byte) 47));
             var17 = var13;
             if (var17 == null) {
               return;
@@ -228,7 +228,7 @@ final class PcmOutputWorker implements Runnable {
         }
     }
 
-    final static void a(hg param0, byte param1, int param2) {
+    final static void a(RankingRequest param0, byte param1, int param2) {
         ih var3 = ud.field_b;
         var3.e(8, param2);
         if (param1 != 30) {

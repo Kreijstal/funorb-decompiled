@@ -46,14 +46,14 @@ final class MusicPatchNode extends IntrusiveNode {
 
     final static void a(int param0, int param1, int[] param2, int param3, int param4, int param5, int param6) {
         try {
-          ia.field_p[param5] = param2;
-          ia.field_t[param5] = param1;
-          ia.field_l[param5] = param3;
-          ia.field_j[param5] = param6;
+          AwardListRequest.field_p[param5] = param2;
+          AwardListRequest.field_t[param5] = param1;
+          AwardListRequest.field_l[param5] = param3;
+          AwardListRequest.field_j[param5] = param6;
           if (param4 > -116) {
             field_y = (String) null;
           }
-          ia.field_r[param5] = param0;
+          AwardListRequest.field_r[param5] = param0;
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "tk.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
