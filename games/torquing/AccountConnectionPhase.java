@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ce {
+final class AccountConnectionPhase {
     static String field_a;
     static boolean field_b;
 
@@ -16,7 +16,7 @@ final class ce {
         throw new IllegalStateException();
     }
 
-    final boolean a(int param0) {
+    final boolean isLoginOrSessionPhase(int param0) {
         if (param0 <= 98) {
           return true;
         }

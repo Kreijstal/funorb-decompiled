@@ -59,7 +59,7 @@ final class je implements WidgetRenderer {
           } else {
             var10 = var10 + (-var8 + param4.height);
           }
-          he.drawClippedDottedRectangle(-2 + var9, var8, var10 + 2, 2, 4 + var7);
+          LoginMethod.drawClippedDottedRectangle(-2 + var9, var8, var10 + 2, 2, 4 + var7);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -133,7 +133,7 @@ final class je implements WidgetRenderer {
         }
     }
 
-    final static void a(byte param0, long[] param1) {
+    final static void releaseShadowMaskRows(byte param0, long[] param1) {
         ii var2 = null;
         RuntimeException var2_ref = null;
         String var3 = null;

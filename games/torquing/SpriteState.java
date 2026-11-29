@@ -11,7 +11,7 @@ abstract class SpriteState extends DualLinkNode {
     int field_v;
     int field_r;
 
-    final static void c(byte param0) {
+    final static void clearContactConstraintScratch(byte param0) {
         int var1_int = 0;
         int var3_int = 0;
         double[] var4_ref_double__ = null;

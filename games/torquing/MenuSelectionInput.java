@@ -479,7 +479,7 @@ final class MenuSelectionInput {
               }
               if (0 == this.field_b) {
                 if (!this.field_k &&
-                  !he.field_a) {
+                  !LoginMethod.field_a) {
                   return;
                 }
                 if (param1 < 0) {
@@ -511,7 +511,7 @@ final class MenuSelectionInput {
               }
               if (0 == this.field_b) {
                 if (!this.field_k &&
-                  !he.field_a) {
+                  !LoginMethod.field_a) {
                   return;
                 }
                 if (param1 < 0) {
@@ -552,7 +552,7 @@ final class MenuSelectionInput {
             this.field_k = true;
             return;
           }
-          if (!he.field_a) {
+          if (!LoginMethod.field_a) {
             return;
           }
           if (param1 < 0) {
@@ -581,7 +581,7 @@ final class MenuSelectionInput {
               }
               if (0 == this.field_b) {
                 if (!this.field_k &&
-                  !he.field_a) {
+                  !LoginMethod.field_a) {
                   return;
                 }
                 if (param1 < 0) {
@@ -621,7 +621,7 @@ final class MenuSelectionInput {
                 this.field_k = true;
               }
             } else {
-              if (he.field_a) {
+              if (LoginMethod.field_a) {
                 if (param1 < 0) {
                   if (this.field_k) {
                     this.field_g = -1;
@@ -651,7 +651,7 @@ final class MenuSelectionInput {
               return;
             }
             if (!this.field_k &&
-              !he.field_a) {
+              !LoginMethod.field_a) {
               return;
             }
             if (param1 < 0) {
@@ -688,7 +688,7 @@ final class MenuSelectionInput {
           }
           this.field_g = -1;
         } else {
-          if (he.field_a) {
+          if (LoginMethod.field_a) {
             if (param1 < 0) {
               if (!this.field_k) {
                 return;

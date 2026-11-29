@@ -38,7 +38,7 @@ final class qj {
                 }
                 if (!wa.field_f &&
                   IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
-                  he.field_a) {
+                  LoginMethod.field_a) {
                   ro.field_w = n.field_t;
                   RandomAccessCacheFile.field_h = k.field_e;
                   IntrusiveNode.field_d = 0;
@@ -65,7 +65,7 @@ final class qj {
                 }
                 if (!wa.field_f &&
                   IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
-                  he.field_a) {
+                  LoginMethod.field_a) {
                   ro.field_w = n.field_t;
                   RandomAccessCacheFile.field_h = k.field_e;
                   IntrusiveNode.field_d = 0;
@@ -89,7 +89,7 @@ final class qj {
               }
               if (!wa.field_f &&
                 IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
-                he.field_a) {
+                LoginMethod.field_a) {
                 ro.field_w = n.field_t;
                 RandomAccessCacheFile.field_h = k.field_e;
                 IntrusiveNode.field_d = 0;
@@ -108,7 +108,7 @@ final class qj {
               }
               if (!wa.field_f &&
                 IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
-                he.field_a) {
+                LoginMethod.field_a) {
                 ro.field_w = n.field_t;
                 RandomAccessCacheFile.field_h = k.field_e;
                 IntrusiveNode.field_d = 0;
@@ -127,7 +127,7 @@ final class qj {
             }
             if (!wa.field_f &&
               IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
-              he.field_a) {
+              LoginMethod.field_a) {
               ro.field_w = n.field_t;
               RandomAccessCacheFile.field_h = k.field_e;
               IntrusiveNode.field_d = 0;
@@ -168,7 +168,7 @@ final class qj {
                 }
                 if (!wa.field_f &&
                   IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
-                  he.field_a) {
+                  LoginMethod.field_a) {
                   ro.field_w = n.field_t;
                   RandomAccessCacheFile.field_h = k.field_e;
                   IntrusiveNode.field_d = 0;
@@ -195,7 +195,7 @@ final class qj {
                 }
                 if (!wa.field_f &&
                   IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
-                  he.field_a) {
+                  LoginMethod.field_a) {
                   ro.field_w = n.field_t;
                   RandomAccessCacheFile.field_h = k.field_e;
                   IntrusiveNode.field_d = 0;
@@ -219,7 +219,7 @@ final class qj {
               }
               if (!wa.field_f &&
                 IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
-                he.field_a) {
+                LoginMethod.field_a) {
                 ro.field_w = n.field_t;
                 RandomAccessCacheFile.field_h = k.field_e;
                 IntrusiveNode.field_d = 0;
@@ -238,7 +238,7 @@ final class qj {
               }
               if (!wa.field_f &&
                 IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
-                he.field_a) {
+                LoginMethod.field_a) {
                 ro.field_w = n.field_t;
                 RandomAccessCacheFile.field_h = k.field_e;
                 IntrusiveNode.field_d = 0;
@@ -257,7 +257,7 @@ final class qj {
             }
             if (!wa.field_f &&
               IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
-              he.field_a) {
+              LoginMethod.field_a) {
               ro.field_w = n.field_t;
               RandomAccessCacheFile.field_h = k.field_e;
               IntrusiveNode.field_d = 0;
@@ -296,7 +296,7 @@ final class qj {
               }
               if (!wa.field_f &&
                 IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
-                he.field_a) {
+                LoginMethod.field_a) {
                 ro.field_w = n.field_t;
                 RandomAccessCacheFile.field_h = k.field_e;
                 IntrusiveNode.field_d = 0;
@@ -323,7 +323,7 @@ final class qj {
               }
               if (!wa.field_f &&
                 IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
-                he.field_a) {
+                LoginMethod.field_a) {
                 ro.field_w = n.field_t;
                 RandomAccessCacheFile.field_h = k.field_e;
                 IntrusiveNode.field_d = 0;
@@ -350,7 +350,7 @@ final class qj {
             }
             if (!wa.field_f &&
               IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
-              he.field_a) {
+              LoginMethod.field_a) {
               ro.field_w = n.field_t;
               RandomAccessCacheFile.field_h = k.field_e;
               IntrusiveNode.field_d = 0;
@@ -376,7 +376,7 @@ final class qj {
             }
             if (!wa.field_f &&
               IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
-              he.field_a) {
+              LoginMethod.field_a) {
               ro.field_w = n.field_t;
               RandomAccessCacheFile.field_h = k.field_e;
               IntrusiveNode.field_d = 0;
@@ -397,7 +397,7 @@ final class qj {
         }
         if (!wa.field_f &&
           IntrusiveNode.field_d < TranslucentSpriteLayer.field_h &&
-          he.field_a) {
+          LoginMethod.field_a) {
           ro.field_w = n.field_t;
           RandomAccessCacheFile.field_h = k.field_e;
           IntrusiveNode.field_d = 0;

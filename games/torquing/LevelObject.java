@@ -6,7 +6,7 @@ final class LevelObject extends LevelEntity {
     int field_r;
     private int field_o;
     private int field_j;
-    private lm field_q;
+    private ShadowCasterShape field_q;
     static IntrusiveDeque field_p;
     LevelObject field_t;
     private int field_k;
@@ -68,11 +68,11 @@ final class LevelObject extends LevelEntity {
         field_p = null;
     }
 
-    final lm createCollisionShape(byte param0) {
+    final ShadowCasterShape createCollisionShape(byte param0) {
         if (param0 > -24) {
           this.field_t = (LevelObject) null;
         }
-        return (lm) ((Object) new ej(this.field_g[0], this.field_g[1], this.field_g[2], (double)this.getHorizontalBoundingRadius(-109)));
+        return (ShadowCasterShape) ((Object) new SphericalShadowCaster(this.field_g[0], this.field_g[1], this.field_g[2], (double)this.getHorizontalBoundingRadius(-109)));
     }
 
     final Model getObjectModel(int param0) {
@@ -424,7 +424,7 @@ final class LevelObject extends LevelEntity {
           this.getObjectModel(-97);
         }
         if (this.isMovingRepulsionObject(25468)) {
-          this.field_g = hl.a(param1, qd.field_h, false, param0 - 6076, false, false, 30.0, 0.0, this.field_a, this.field_g, qd.field_h);
+          this.field_g = LevelPhysicsIntegrator.integrateRollingPose(param1, qd.field_h, false, param0 - 6076, false, false, 30.0, 0.0, this.field_a, this.field_g, qd.field_h);
           this.updateMeshTransformFromPose(0);
           this.field_h.updateTransformedMeshVertices(this.getObjectModel(-2), this.field_f);
         }
@@ -442,7 +442,7 @@ final class LevelObject extends LevelEntity {
         }
         if (3 != this.field_r && (this.field_r < 25 ||
           this.field_r > 31)) {
-          he.a(this.field_a, 0.08, this.field_g, 16777215, 30.0);
+          LoginMethod.resolveInitialTerrainPenetration(this.field_a, 0.08, this.field_g, 16777215, 30.0);
         }
         this.updateMeshTransformFromPose(0);
         this.field_d = null;

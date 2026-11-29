@@ -4,7 +4,7 @@
 final class TextHotspotBounds extends IntrusiveNode {
     int field_n;
     int field_p;
-    static ce field_o;
+    static AccountConnectionPhase field_o;
     int field_q;
     int field_j;
     TextHotspotBounds field_k;
@@ -15,7 +15,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         field_o = null;
         field_l = null;
         if (param0 < 55) {
-          field_o = (ce) null;
+          field_o = (AccountConnectionPhase) null;
         }
     }
 
@@ -83,6 +83,6 @@ final class TextHotspotBounds extends IntrusiveNode {
     }
 
     static {
-        field_o = new ce();
+        field_o = new AccountConnectionPhase();
     }
 }

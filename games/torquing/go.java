@@ -168,16 +168,16 @@ final class go extends am {
         return var3;
     }
 
-    final static he readRememberedLoginMethod(boolean param0, java.applet.Applet param1) {
+    final static LoginMethod readRememberedLoginMethod(boolean param0, java.applet.Applet param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
-        he[] var3 = null;
+        LoginMethod[] var3 = null;
         int var4 = 0;
-        he var5 = null;
+        LoginMethod var5 = null;
         int var6 = 0;
-        he stackIn_4_0 = null;
-        he stackIn_9_0 = null;
-        he stackIn_14_0 = null;
+        LoginMethod stackIn_4_0 = null;
+        LoginMethod stackIn_9_0 = null;
+        LoginMethod stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -200,7 +200,7 @@ final class go extends am {
               return stackIn_14_0;
             }
             var5 = var3[var4];
-            if (!var5.b(0, var2)) {
+            if (!var5.matchesLoginMethod(0, var2)) {
               var4++;
               continue;
             }

@@ -82,7 +82,7 @@ final class NodeHashTableIterator implements Iterator {
           wb.field_t = param0;
           if (!DropTargetWidgetContainer.field_E &&
             MatchingFieldValidator.field_l > lp.field_b &&
-            he.field_a) {
+            LoginMethod.field_a) {
             ll.field_i = ConfirmedEmailAvailabilityValidator.field_n;
             lp.field_b = 0;
             FrameTimer.field_a = nd.field_a;

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class pl extends am {
-    static ce field_s;
+    static AccountConnectionPhase field_s;
     static String field_u;
     static String field_t;
 
@@ -129,6 +129,6 @@ final class pl extends am {
 
     static {
         field_t = "Please check if address is correct";
-        field_s = new ce();
+        field_s = new AccountConnectionPhase();
     }
 }

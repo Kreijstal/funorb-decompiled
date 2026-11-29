@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class jf {
-    static he field_c;
+    static LoginMethod field_c;
     static String field_b;
     private static Sprite field_a;
 
@@ -234,7 +234,7 @@ final class jf {
     }
 
     static {
-        field_c = new he("");
+        field_c = new LoginMethod("");
         field_b = "More suggestions";
         field_a = new Sprite(540, 140);
     }

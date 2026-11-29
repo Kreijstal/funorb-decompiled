@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class mf extends am {
-    static he field_u;
+    static LoginMethod field_u;
     private int field_y;
     private int field_v;
     private int field_x;
@@ -71,7 +71,7 @@ final class mf extends am {
     public static void clearDeclaredStaticReferences(byte param0) {
         field_s = null;
         if (param0 != 21) {
-          field_u = (he) null;
+          field_u = (LoginMethod) null;
         }
         field_u = null;
         field_z = null;
@@ -126,7 +126,7 @@ final class mf extends am {
         int[] var7 = this.field_l.a(param1, 25657);
         int[] var3 = var7;
         if (param0 <= 86) {
-          field_u = (he) null;
+          field_u = (LoginMethod) null;
         }
         if (this.field_l.field_b) {
           var4 = this.b(0, 0, param1);
@@ -156,7 +156,7 @@ final class mf extends am {
 
     static {
         field_z = new double[13];
-        field_u = new he("email");
+        field_u = new LoginMethod("email");
         field_s = "You are not currently logged in to the<nbsp>game.";
     }
 }

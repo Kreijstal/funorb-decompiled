@@ -952,7 +952,7 @@ final class LevelRun {
             ProxySocketConnector.field_i[0] = ProxySocketConnector.field_i[0] + (ProxySocketConnector.field_i[9] * var5_int + (ProxySocketConnector.field_i[6] * var4 + var3 * ProxySocketConnector.field_i[3]) >> 16);
             ProxySocketConnector.field_i[2] = ProxySocketConnector.field_i[2] + (ProxySocketConnector.field_i[11] * var5_int + (var3 * ProxySocketConnector.field_i[5] + var4 * ProxySocketConnector.field_i[8]) >> 16);
           } else {
-            if (!ce.field_b) {
+            if (!AccountConnectionPhase.field_b) {
               ProxySocketConnector.field_i[1] = (int)((double)ProxySocketConnector.field_i[1] + this.field_K);
             }
           }
@@ -1128,7 +1128,7 @@ final class LevelRun {
           this.field_l = this.field_l + 1;
           this.field_s = this.field_U;
           if (MarkerSliderWidget.field_E >= 2 &&
-            ce.field_b) {
+            AccountConnectionPhase.field_b) {
             ProxyAuthenticationRequiredException.field_b = false;
           }
           var2_int = 0;
@@ -1232,15 +1232,15 @@ final class LevelRun {
               continue;
             }
             if (var7_int == 51) {
-              ce.field_b = true;
+              AccountConnectionPhase.field_b = true;
               continue;
             }
             if (38 == var7_int) {
-              ce.field_b = false;
+              AccountConnectionPhase.field_b = false;
               continue;
             }
             if (var7_int == 49) {
-              if (!ce.field_b) {
+              if (!AccountConnectionPhase.field_b) {
                 continue;
               }
               ProxyAuthenticationRequiredException.field_b = true;
@@ -1314,7 +1314,7 @@ final class LevelRun {
             return;
           }
           if (MarkerSliderWidget.field_E >= 2 &&
-            ce.field_b &&
+            AccountConnectionPhase.field_b &&
             !ProxyAuthenticationRequiredException.field_b) {
             return;
           }

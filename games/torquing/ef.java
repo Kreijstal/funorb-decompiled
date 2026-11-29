@@ -4,7 +4,7 @@
 final class ef {
     static int[] field_d;
     static MouseInputHandler field_b;
-    static ce field_a;
+    static AccountConnectionPhase field_a;
     static char[] field_c;
 
     final static void a(int param0, int param1, int param2, int param3, int param4) {

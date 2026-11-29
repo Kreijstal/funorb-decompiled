@@ -189,7 +189,7 @@ final class bd extends am {
         }
     }
 
-    final static void c(int param0) {
+    final static void setContactIntegrationMode(int param0) {
         qd.field_d = param0;
     }
 

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ld implements WidgetRenderer {
-    static ce field_e;
+    static AccountConnectionPhase field_e;
     private int field_h;
     private int field_c;
     static int field_l;
@@ -281,7 +281,7 @@ final class ld implements WidgetRenderer {
     }
 
     static {
-        field_e = new ce();
+        field_e = new AccountConnectionPhase();
         field_b = "6 more worlds";
     }
 }

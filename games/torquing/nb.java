@@ -159,7 +159,7 @@ final class nb extends am {
         ee.a(true);
         qd.b(param0 ^ 1);
         ci.a(0);
-        if (pf.a((byte) -34)) {
+        if (PolygonShadowCaster.hasLoginOrSessionSocket((byte) -34)) {
           wa.field_d.f(121, 1);
           DropTargetWidgetContainer.a((byte) -81, 0);
         }

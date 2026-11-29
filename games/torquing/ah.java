@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 class ah extends qf {
-    static ce field_b;
+    static AccountConnectionPhase field_b;
     static dq field_c;
 
     final static int sampleFixedPointSine(byte param0, int param1) {
@@ -83,6 +83,6 @@ class ah extends qf {
     }
 
     static {
-        field_b = new ce();
+        field_b = new AccountConnectionPhase();
     }
 }

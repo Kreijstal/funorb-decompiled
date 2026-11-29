@@ -189,11 +189,11 @@ final class vf {
               }
               if (!stackIn_13_0 ||
                 !(var17 * var14 - var16 * var15 >= 0)) {
-                var12Lifetime1 = hl.field_b[var9];
+                var12Lifetime1 = LevelPhysicsIntegrator.field_b[var9];
                 if (var12Lifetime1 != -2147483648) {
-                  var13Lifetime1 = hl.field_b[var10];
+                  var13Lifetime1 = LevelPhysicsIntegrator.field_b[var10];
                   if (var13Lifetime1 != -2147483648) {
-                    var14 = hl.field_b[var11];
+                    var14 = LevelPhysicsIntegrator.field_b[var11];
                     if (var14 != -2147483648) {
                       var15 = var14 + var12Lifetime1 - (-var13Lifetime1 + var6);
                       if (var7 < 0) {

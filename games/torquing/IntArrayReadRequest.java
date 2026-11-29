@@ -3,7 +3,7 @@
  */
 final class IntArrayReadRequest extends IntrusiveNode {
     int[] field_k;
-    static he field_l;
+    static LoginMethod field_l;
     boolean field_n;
     int field_m;
     static int field_j;
@@ -33,6 +33,6 @@ final class IntArrayReadRequest extends IntrusiveNode {
     }
 
     static {
-        field_l = new he("usename");
+        field_l = new LoginMethod("usename");
     }
 }

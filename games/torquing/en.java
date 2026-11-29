@@ -3,7 +3,7 @@
  */
 final class en extends d {
     private Object field_u;
-    static ce field_v;
+    static AccountConnectionPhase field_v;
 
     en(Object param0, int param1) {
         super(param1);
@@ -146,6 +146,6 @@ final class en extends d {
     }
 
     static {
-        field_v = new ce();
+        field_v = new AccountConnectionPhase();
     }
 }

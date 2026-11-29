@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pf extends IntrusiveNode implements lm {
+final class PolygonShadowCaster extends IntrusiveNode implements ShadowCasterShape {
     static String field_j;
     private int field_s;
     private int field_o;
@@ -21,7 +21,7 @@ final class pf extends IntrusiveNode implements lm {
     private int field_v;
     private int field_n;
 
-    public final long a(int param0, int param1) {
+    public final long rasterizeShadowRow(int param0, int param1) {
         long var3;
         int var5;
         int var6;
@@ -53,7 +53,7 @@ final class pf extends IntrusiveNode implements lm {
           param1 = param1 - var9;
           var5 = var5 + var9;
           var3 = var3 << var9;
-          if (this.b(var6, var7, var8, this.field_v) == this.field_w) {
+          if (this.computeScaledPlaneMask(var6, var7, var8, this.field_v) == this.field_w) {
             var3 = var3 | (long)((1 << var9) - 1);
           }
         }
@@ -68,7 +68,7 @@ final class pf extends IntrusiveNode implements lm {
             var6Lifetime1 = var6Lifetime1 - this.field_x;
             var7Lifetime1 = var7Lifetime1 - this.field_z;
             var8Lifetime1 = var8Lifetime1 - this.field_k;
-            if (this.b(var6Lifetime1, var7Lifetime1, var8Lifetime1, this.field_v) != this.field_w) {
+            if (this.computeScaledPlaneMask(var6Lifetime1, var7Lifetime1, var8Lifetime1, this.field_v) != this.field_w) {
               continue;
             }
             var3 = var3 + 1L;
@@ -82,18 +82,18 @@ final class pf extends IntrusiveNode implements lm {
           var8Lifetime2 = param0 * (this.field_s - this.field_k) + this.field_v * this.field_m;
           var9Lifetime1 = 64 - var5;
           var3 = var3 << var9Lifetime1;
-          if (this.b(var6Lifetime2, var7Lifetime2, var8Lifetime2, this.field_v) == this.field_w) {
+          if (this.computeScaledPlaneMask(var6Lifetime2, var7Lifetime2, var8Lifetime2, this.field_v) == this.field_w) {
             var3 = var3 | (long)((1 << var9Lifetime1) - 1);
           }
         }
         return var3;
     }
 
-    public final int a(int param0, int param1, int param2) {
-        return ~this.b(param0, param1, param2, 1) != ~this.field_w ? 0 : 2;
+    public final int classifyPointShadow(int param0, int param1, int param2) {
+        return ~this.computeScaledPlaneMask(param0, param1, param2, 1) != ~this.field_w ? 0 : 2;
     }
 
-    private final int b(int param0, int param1, int param2, int param3) {
+    private final int computeScaledPlaneMask(int param0, int param1, int param2, int param3) {
         int var6 = 0;
         int var5;
         int var7;
@@ -109,7 +109,7 @@ final class pf extends IntrusiveNode implements lm {
         return var5;
     }
 
-    public final boolean a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11) {
+    public final boolean castsShadowOnTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11) {
         int var13 = DialogMessagePane.a(param11, (byte) -49, DialogMessagePane.a(param9, (byte) -20, param10));
         param10 = param10 / var13;
         param11 = param11 / var13;
@@ -124,17 +124,17 @@ final class pf extends IntrusiveNode implements lm {
           15.0 > Math.abs(var20)) {
           return false;
         }
-        return (this.a(0, param2, param1, param0) | this.a(0, param5, param4, param3) | this.a(0, param8, param7, param6)) == this.field_w ? true : false;
+        return (this.computePlaneMask(0, param2, param1, param0) | this.computePlaneMask(0, param5, param4, param3) | this.computePlaneMask(0, param8, param7, param6)) == this.field_w ? true : false;
     }
 
-    private final int a(int param0, int param1, int param2, int param3) {
+    private final int computePlaneMask(int param0, int param1, int param2, int param3) {
         int var6 = 0;
         int var5;
         int var7;
         var7 = Torquing.field_u;
         var5 = 0;
         for (var6 = param0; var6 < this.field_n; var6++) {
-          if (0 < qm.a(true, param2, param3, 6 * var6, this.field_p, param1)) {
+          if (0 < qm.classifyPointAgainstPlane(true, param2, param3, 6 * var6, this.field_p, param1)) {
             var5 = var5 + (1 << var6);
           }
         }
@@ -174,12 +174,12 @@ final class pf extends IntrusiveNode implements lm {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean hasLoginOrSessionSocket(byte param0) {
         boolean stackIn_6_0 = false;
         if (param0 >= -5) {
-          pf.clearStaticReferences(16);
+          PolygonShadowCaster.clearStaticReferences(16);
         }
-        stackIn_6_0 = (vk.field_E != null) && (ef.field_a.a(109));
+        stackIn_6_0 = (vk.field_E != null) && (ef.field_a.isLoginOrSessionPhase(109));
         return stackIn_6_0;
     }
 
@@ -187,15 +187,15 @@ final class pf extends IntrusiveNode implements lm {
         return super.toString();
     }
 
-    public final boolean a(lm param0) {
+    public final boolean matchesShape(ShadowCasterShape param0) {
         return this == param0;
     }
 
-    public final boolean a() {
+    public final boolean requiresTriangleShadowTest() {
         return true;
     }
 
-    public final void a(int[] param0, int[] param1, int[] param2, int param3) {
+    public final void prepareTriangleProjection(int[] param0, int[] param1, int[] param2, int param3) {
         try {
           this.field_v = param3;
           this.field_z = param1[1] - param1[2];
@@ -212,7 +212,7 @@ final class pf extends IntrusiveNode implements lm {
         }
     }
 
-    pf(int[] param0, int[] param1, int[] param2) {
+    PolygonShadowCaster(int[] param0, int[] param1, int[] param2) {
         int var6 = 0;
         int var4_int = 0;
         int var5 = 0;
@@ -242,7 +242,7 @@ final class pf extends IntrusiveNode implements lm {
           this.field_p[4] = -((-param0[0] + param0[1]) * (-param2[0] + param2[var5])) + (-param2[0] + param2[1]) * (param0[var5] - param0[0]);
           this.field_p[5] = -((param0[var5] - param0[0]) * (param1[1] - param1[0])) + (param1[var5] - param1[0]) * (-param0[0] + param0[1]);
           SecondaryNodeDequeIterator.a((byte) 49, 3, this.field_p);
-          if (0 > qm.a(true, param1[0] + 12, 1 + param0[0], 0, this.field_p, -12 + param2[0])) {
+          if (0 > qm.classifyPointAgainstPlane(true, param1[0] + 12, 1 + param0[0], 0, this.field_p, -12 + param2[0])) {
             this.field_p[4] = this.field_p[4] * -1;
             this.field_p[5] = this.field_p[5] * -1;
             this.field_p[3] = this.field_p[3] * -1;
@@ -259,7 +259,7 @@ final class pf extends IntrusiveNode implements lm {
             this.field_p[5 + var7] = (param0[var9] - param0[var8]) * -12 - (param1[var9] - param1[var8]) * -1;
             SecondaryNodeDequeIterator.a((byte) 49, 3 + var7, this.field_p);
             var10 = (1 + var6) % var4_int;
-            if (qm.a(true, param1[var10], param0[var10], var7, this.field_p, param2[var10]) < 0) {
+            if (qm.classifyPointAgainstPlane(true, param1[var10], param0[var10], var7, this.field_p, param2[var10]) < 0) {
               this.field_p[var7 + 3] = this.field_p[var7 + 3] * -1;
               this.field_p[4 + var7] = this.field_p[4 + var7] * -1;
               this.field_p[var7 + 5] = this.field_p[var7 + 5] * -1;

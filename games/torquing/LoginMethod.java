@@ -1,20 +1,20 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class he {
+final class LoginMethod {
     static boolean field_a;
     private String field_c;
     static ResourceArchive field_b;
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_b = null;
         if (param0 != -1) {
           String var2 = (String) null;
-          he.pollAccountNameCheck(-37, (String) null);
+          LoginMethod.pollAccountNameCheck(-37, (String) null);
         }
     }
 
-    final static boolean a(Level param0, double param1, double[] param2, int param3, double param4) {
+    final static boolean resolveInitialTerrainPenetration(Level param0, double param1, double[] param2, int param3, double param4) {
         int var9 = 0;
         int stackIn_12_0 = 0;
         RuntimeException stackIn_15_0 = null;
@@ -33,12 +33,12 @@ final class he {
         double[] var15 = null;
         var12 = Torquing.field_u;
         try {
-          TextLineMetrics.a(0.0, param3 - 16777300, param4, param2, param0);
-          ee.a(false, new double[3], param2, param4, param1, 106);
+          TextLineMetrics.refreshLevelCollisionContacts(0.0, param3 - 16777300, param4, param2, param0);
+          ee.assembleContactConstraintMatrices(false, new double[3], param2, param4, param1, 106);
           if (param3 != 16777215) {
             field_b = (ResourceArchive) null;
           }
-          var15 = ll.a(ByteArrayPoolSupport.field_a, vf.field_e, (byte) 121);
+          var15 = ll.solveLinearComplementarity(ByteArrayPoolSupport.field_a, vf.field_e, (byte) 121);
           var14 = var15;
           var13 = var14;
           var7 = var13;
@@ -77,7 +77,7 @@ final class he {
         }
     }
 
-    final boolean b(int param0, String param1) {
+    final boolean matchesLoginMethod(int param0, String param1) {
         RuntimeException var3 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -108,7 +108,7 @@ final class he {
         throw new IllegalStateException();
     }
 
-    he(String param0) {
+    LoginMethod(String param0) {
         try {
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {
@@ -241,7 +241,7 @@ final class he {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 1) {
-            he.a(-116);
+            LoginMethod.clearStaticReferences(-116);
           }
           if (Model.field_o == ByteArrayPoolSupport.field_b) {
             return null;
@@ -274,7 +274,7 @@ final class he {
     final void rememberLoginMethod(java.applet.Applet param0, boolean param1) {
         try {
           if (param1) {
-            he.a(90);
+            LoginMethod.clearStaticReferences(90);
           }
           ni.a((byte) 102, param0, this.field_c, 31536000L, "jagex-last-login-method");
         } catch (RuntimeException runtimeException) {

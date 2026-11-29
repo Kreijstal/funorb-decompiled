@@ -215,7 +215,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_N = new InteractiveWidget(RichTextLayout.field_k, (WidgetEventListener) null);
         this.field_E.field_n = ag.field_d;
         this.field_K.field_n = BufferedRandomAccessFile.field_c;
-        this.field_G.field_n = pf.field_j;
+        this.field_G.field_n = PolygonShadowCaster.field_j;
         this.field_B.field_n = oi.field_a;
         this.field_L.field_n = ShadowMaskContribution.field_j;
         this.field_I.field_n = IsaacPacketBuffer.field_p;
@@ -246,7 +246,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(ug.field_a, var3, 170, this.field_L, ValidationStatusWidget.field_K, true) + 5);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(de.field_b, var3, 170, this.field_E, ConfirmedEmailAvailabilityValidator.field_l, true));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(170, DualLinkNode.field_m, var3, this.field_I, 3);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.width, 25, this.field_F, true, -120 + this.width, 5, ProgressDialog.field_R, 11579568, ce.field_a);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.width, 25, this.field_F, true, -120 + this.width, 5, ProgressDialog.field_R, 11579568, AccountConnectionPhase.field_a);
         this.addChild(var4, -6938);
         var3 = var3 + var4.height;
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(TranslucentSpriteLayer.field_e, 0, 0, 0, 0, 16777215, -1, 0, 0, TranslucentSpriteLayer.field_e.field_x, -1, 2147483647, true);

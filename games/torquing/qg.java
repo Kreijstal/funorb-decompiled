@@ -214,7 +214,7 @@ final class qg extends am {
             gq.field_b = 2147483647;
             ValidatedTextField.field_K = 2147483647;
             ModalDialogHost.field_F = 2147483647;
-            hl.field_a = 2147483647;
+            LevelPhysicsIntegrator.field_a = 2147483647;
             var15 = IntrusiveNode.field_b[var14] * this.field_D + 2048;
             var16 = var15 >> 12;
             var17 = var16 + 1;
@@ -302,11 +302,11 @@ final class qg extends am {
                     var11 = stackIn_33_0;
                   }
                 }
-                if (var11 < hl.field_a) {
+                if (var11 < LevelPhysicsIntegrator.field_a) {
                   ValidatedTextField.field_K = gq.field_b;
                   gq.field_b = ModalDialogHost.field_F;
-                  ModalDialogHost.field_F = hl.field_a;
-                  hl.field_a = var11;
+                  ModalDialogHost.field_F = LevelPhysicsIntegrator.field_a;
+                  LevelPhysicsIntegrator.field_a = var11;
                 } else {
                   if (var11 < ModalDialogHost.field_F) {
                     ValidatedTextField.field_K = gq.field_b;
@@ -335,7 +335,7 @@ final class qg extends am {
                     var3[var14] = ValidatedTextField.field_K;
                   } else {
                     if (var18Lifetime1 == 2) {
-                      var3[var14] = ModalDialogHost.field_F - hl.field_a;
+                      var3[var14] = ModalDialogHost.field_F - LevelPhysicsIntegrator.field_a;
                     }
                   }
                 } else {
@@ -343,7 +343,7 @@ final class qg extends am {
                 }
               }
             } else {
-              var3[var14] = hl.field_a;
+              var3[var14] = LevelPhysicsIntegrator.field_a;
             }
           }
         }

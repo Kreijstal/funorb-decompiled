@@ -137,7 +137,7 @@ abstract class qm {
         }
     }
 
-    final static int a(boolean param0, int param1, int param2, int param3, int[] param4, int param5) {
+    final static int classifyPointAgainstPlane(boolean param0, int param1, int param2, int param3, int[] param4, int param5) {
         int var6_int = 0;
         RuntimeException var6 = null;
         int stackIn_2_0 = 0;

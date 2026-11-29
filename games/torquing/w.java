@@ -30,7 +30,7 @@ class w extends to {
     static ModalDialogHost field_G;
     private String field_L;
     private int field_B;
-    static ce field_cb;
+    static AccountConnectionPhase field_cb;
     private int field_A;
     private Sprite field_y;
     private int field_db;
@@ -270,7 +270,7 @@ class w extends to {
     }
 
     static {
-        field_cb = new ce();
+        field_cb = new AccountConnectionPhase();
         field_gb = "Amazing";
     }
 }

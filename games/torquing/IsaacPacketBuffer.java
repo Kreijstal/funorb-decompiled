@@ -243,7 +243,7 @@ final class IsaacPacketBuffer extends PacketBuffer {
         this.position = (7 + this.field_s) / 8;
     }
 
-    final static void a(int param0, double[] param1) {
+    final static void clampAngularSpeed(int param0, double[] param1) {
         double var4 = 0.0;
         double var2_double = VectorMath3D.dotProduct3(param1, 10, param1, 10);
         if (param0 != 3) {

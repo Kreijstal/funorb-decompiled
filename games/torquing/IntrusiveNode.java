@@ -5,7 +5,7 @@ class IntrusiveNode {
     IntrusiveNode next;
     static String field_i;
     long key;
-    static ce field_c;
+    static AccountConnectionPhase field_c;
     static int field_g;
     IntrusiveNode previous;
     static int field_d;
@@ -71,7 +71,7 @@ class IntrusiveNode {
         field_i = "<col=2>No animals were harmed in the making of this game.</col>";
         field_g = 0;
         field_d = 0;
-        field_c = new ce();
+        field_c = new AccountConnectionPhase();
         field_a = new cd();
     }
 }

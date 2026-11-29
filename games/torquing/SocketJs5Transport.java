@@ -1547,7 +1547,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "tocustomersupport");
                 if (null != var2) {
-                  pf.field_u = SecondaryNodeDeque.a(var2, false);
+                  PolygonShadowCaster.field_u = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "changedisplayname");
                 if (null != var2) {
@@ -1642,7 +1642,7 @@ final class SocketJs5Transport extends Js5Transport {
                   SocketJs5Transport.a(0.4304375648498535f, (byte) 60, true, (String) null);
                 }
                 if (null != var2) {
-                  pf.field_q = SecondaryNodeDeque.a(var2, false);
+                  PolygonShadowCaster.field_q = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "connectionrestored");
                 if (null != var2) {
@@ -1962,7 +1962,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "create_optin_news");
                 if (var2 != null) {
-                  ce.field_a = SecondaryNodeDeque.a(var2, false);
+                  AccountConnectionPhase.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "create_agreeterms");
                 if (null != var2) {
@@ -2046,7 +2046,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "create_email_confirm_tooltip");
                 if (var2 != null) {
-                  pf.field_j = SecondaryNodeDeque.a(var2, false);
+                  PolygonShadowCaster.field_j = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "create_age_tooltip");
                 if (var2 != null) {

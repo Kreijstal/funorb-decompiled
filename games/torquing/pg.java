@@ -5,7 +5,7 @@ final class pg {
     static String field_a;
 
     final static void a(byte param0) {
-        if (SingleChildWidgetContainer.field_z == -pf.field_A + 0) {
+        if (SingleChildWidgetContainer.field_z == -PolygonShadowCaster.field_A + 0) {
           SingleChildWidgetContainer.field_z = SingleChildWidgetContainer.field_z + 1;
           if (param0 == -3) {
             return;
@@ -13,7 +13,7 @@ final class pg {
           field_a = (String) null;
           return;
         }
-        if (SingleChildWidgetContainer.field_z == 250 - pf.field_A) {
+        if (SingleChildWidgetContainer.field_z == 250 - PolygonShadowCaster.field_A) {
           SingleChildWidgetContainer.field_z = SingleChildWidgetContainer.field_z + 1;
           if (param0 == -3) {
             return;

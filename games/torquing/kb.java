@@ -50,7 +50,7 @@ final class kb implements WidgetRenderer {
           if (!param4.isFocused(2)) {
             return;
           }
-          he.drawClippedDottedRectangle(2 + var6_int, param4.height - 4, 2 + var7, 2, param4.width - 4);
+          LoginMethod.drawClippedDottedRectangle(2 + var6_int, param4.height - 4, 2 + var7, 2, param4.width - 4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

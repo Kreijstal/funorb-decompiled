@@ -3,7 +3,7 @@
  */
 abstract class LevelEntity {
     int field_c;
-    lm field_d;
+    ShadowCasterShape field_d;
     SceneMeshBatch field_h;
     int[] field_f;
     static bc field_i;
@@ -34,15 +34,15 @@ abstract class LevelEntity {
         field_e = null;
     }
 
-    abstract lm createCollisionShape(byte param0);
+    abstract ShadowCasterShape createCollisionShape(byte param0);
 
     final void refreshCollisionShape(int param0) {
-        lm var2;
+        ShadowCasterShape var2;
         var2 = this.createCollisionShape((byte) -57);
         if (this.field_d == null) {
           this.field_h.addTerrainShadowCaster(var2);
         } else {
-          if (!this.field_d.a(var2)) {
+          if (!this.field_d.matchesShape(var2)) {
             this.field_h.removeTerrainShadowCaster(this.field_d);
             this.field_h.addTerrainShadowCaster(var2);
           }

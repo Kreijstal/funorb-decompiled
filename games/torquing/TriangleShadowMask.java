@@ -55,7 +55,7 @@ final class TriangleShadowMask {
         }
     }
 
-    final void removeOccluder(lm param0, int param1) {
+    final void removeOccluder(ShadowCasterShape param0, int param1) {
         ShadowMaskContribution var3 = null;
         int var4 = 0;
         RuntimeException stackIn_15_0 = null;
@@ -67,13 +67,13 @@ final class TriangleShadowMask {
         try {
           var3 = (ShadowMaskContribution) (this.field_o.beginBackward(param1 ^ param1));
           while (var3 != null) {
-            if (param0.a(var3.field_m)) {
+            if (param0.matchesShape(var3.field_m)) {
               var3.unlink(0);
               if (var3.field_o != null) {
-                je.a((byte) -43, var3.field_o);
+                je.releaseShadowMaskRows((byte) -43, var3.field_o);
               }
               if (null != this.field_n) {
-                je.a((byte) -43, this.field_n);
+                je.releaseShadowMaskRows((byte) -43, this.field_n);
                 this.field_n = null;
               }
               this.field_j = -1;
@@ -123,7 +123,7 @@ final class TriangleShadowMask {
         }
         if (param0 >= 54) {
           if (null != this.field_n) {
-            var2.field_n = ee.b(-114);
+            var2.field_n = ee.acquireShadowMaskRows(-114);
             ArrayBlockSupport.copyLongArrayRange(this.field_n, 0, var2.field_n, 0, this.field_n.length);
           }
           var2.field_j = this.field_j;
@@ -131,7 +131,7 @@ final class TriangleShadowMask {
         }
         this.copyShadowState((byte) -48);
         if (null != this.field_n) {
-          var2.field_n = ee.b(-114);
+          var2.field_n = ee.acquireShadowMaskRows(-114);
           ArrayBlockSupport.copyLongArrayRange(this.field_n, 0, var2.field_n, 0, this.field_n.length);
         }
         var2.field_j = this.field_j;
@@ -153,7 +153,7 @@ final class TriangleShadowMask {
               if (var2_ref.field_o == null) {
                 var2_ref.rasterizeShapeMask(param0 - 4682);
                 if (var2_ref.field_p) {
-                  je.a((byte) -43, var2_ref.field_o);
+                  je.releaseShadowMaskRows((byte) -43, var2_ref.field_o);
                   var2_ref.unlink(param0 ^ 4803);
                   break regionExit1;
                 }
@@ -163,14 +163,14 @@ final class TriangleShadowMask {
                   this.field_n[var3] = ee.bitwiseOr(this.field_n[var3], var2_ref.field_o[var3]);
                 }
               } else {
-                this.field_n = ee.b(-123);
+                this.field_n = ee.acquireShadowMaskRows(-123);
                 ArrayBlockSupport.copyLongArrayRange(var2_ref.field_o, 0, this.field_n, 0, 64);
               }
             }
             var2_ref = (ShadowMaskContribution) (this.field_o.nextBackward(-24059));
           }
         } else {
-          je.a((byte) -43, this.field_n);
+          je.releaseShadowMaskRows((byte) -43, this.field_n);
           this.field_n = null;
           this.field_j = -1;
           var2_ref = (ShadowMaskContribution) (this.field_o.beginBackward(0));
@@ -179,7 +179,7 @@ final class TriangleShadowMask {
             if (var2_ref.field_o == null) {
               var2_ref.rasterizeShapeMask(param0 - 4682);
               if (var2_ref.field_p) {
-                je.a((byte) -43, var2_ref.field_o);
+                je.releaseShadowMaskRows((byte) -43, var2_ref.field_o);
                 var2_ref.unlink(param0 ^ 4803);
                 decompiledFrameRemainder0 = false;
               }
@@ -190,7 +190,7 @@ final class TriangleShadowMask {
                   this.field_n[var3] = ee.bitwiseOr(this.field_n[var3], var2_ref.field_o[var3]);
                 }
               } else {
-                this.field_n = ee.b(-123);
+                this.field_n = ee.acquireShadowMaskRows(-123);
                 ArrayBlockSupport.copyLongArrayRange(var2_ref.field_o, 0, this.field_n, 0, 64);
               }
             }
@@ -226,7 +226,7 @@ final class TriangleShadowMask {
         tj.field_j = hf.a(var2, 112);
     }
 
-    final void addOccluder(boolean param0, lm param1) {
+    final void addOccluder(boolean param0, ShadowCasterShape param1) {
         int var4 = Torquing.field_u;
         if (this.field_j == 2 &&
           this.field_o.size(false) == 1 &&
@@ -235,14 +235,14 @@ final class TriangleShadowMask {
         }
         ShadowMaskContribution var3 = (ShadowMaskContribution) (this.field_o.beginBackward(0));
         while (var3 != null) {
-          if (param1.a(var3.field_m)) {
+          if (param1.matchesShape(var3.field_m)) {
             return;
           }
           var3 = (ShadowMaskContribution) (this.field_o.nextBackward(-24059));
         }
         this.field_o.addFirst((byte) 54, new ShadowMaskContribution(this, param1));
         if (null != this.field_n) {
-          je.a((byte) -43, this.field_n);
+          je.releaseShadowMaskRows((byte) -43, this.field_n);
           this.field_n = null;
         }
         if (!param0) {
@@ -302,7 +302,7 @@ final class TriangleShadowMask {
         while (var3_ref != null) {
           if (null != var3_ref.field_o &&
             var3_ref.field_o != var5) {
-            je.a((byte) -43, var3_ref.field_o);
+            je.releaseShadowMaskRows((byte) -43, var3_ref.field_o);
           }
           var3_ref = (ShadowMaskContribution) (this.field_o.nextBackward(-24059));
         }

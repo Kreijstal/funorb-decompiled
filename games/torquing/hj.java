@@ -38,7 +38,7 @@ final class hj {
         return var3;
     }
 
-    final static int a(double[] param0, double[] param1, int param2, double[] param3, double param4, double param5, double[] param6, boolean param7, double[] param8, int param9) {
+    final static int computeContactForceResponse(double[] param0, double[] param1, int param2, double[] param3, double param4, double param5, double[] param6, boolean param7, double[] param8, int param9) {
         int var12_int = 0;
         int stackIn_8_0 = 0;
         int stackIn_14_0 = 0;

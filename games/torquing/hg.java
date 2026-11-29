@@ -383,7 +383,7 @@ final class hg {
           }
           var2Lifetime65 = da.a((byte) 117, "gyro_warning");
           if (var2Lifetime65 != null) {
-            hl.field_c = SecondaryNodeDeque.a(var2Lifetime65, false);
+            LevelPhysicsIntegrator.field_c = SecondaryNodeDeque.a(var2Lifetime65, false);
           }
           var2Lifetime66 = da.a((byte) -108, "lookoutfor");
           if (var2Lifetime66 != null) {

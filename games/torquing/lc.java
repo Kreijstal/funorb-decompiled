@@ -283,7 +283,7 @@ final class lc extends ro {
           }
           var30 = rh.a((byte) 114, var1, DelayedPcmStream.field_p, "");
           var30[0].addFlexibleVerticalSpace((byte) -15, 2);
-          var31 = rh.a((byte) 116, var30, var4, hl.field_c);
+          var31 = rh.a((byte) 116, var30, var4, LevelPhysicsIntegrator.field_c);
           var31[0].addFlexibleVerticalSpace((byte) 101, 1);
           var32 = rh.a((byte) 125, var31, var4, IntrusiveNode.field_i);
           var1Lifetime1 = var32;

@@ -18,7 +18,7 @@ final class cp extends kj {
         field_i = null;
         if (param0 != 2092666604) {
           int[] var2 = (int[]) null;
-          cp.a(-67, 118, -41, -44, -77, (double[][]) null, (int[]) null);
+          cp.pivotConstraintTableau(-67, 118, -41, -44, -77, (double[][]) null, (int[]) null);
         }
     }
 
@@ -61,7 +61,7 @@ final class cp extends kj {
         this.field_p = param5;
     }
 
-    final static int a(int param0, int param1, int param2, int param3, int param4, double[][] param5, int[] param6) {
+    final static int pivotConstraintTableau(int param0, int param1, int param2, int param3, int param4, double[][] param5, int[] param6) {
         double[] dupTemp$1 = null;
         int var12 = 0;
         double[] dupTemp$0 = null;

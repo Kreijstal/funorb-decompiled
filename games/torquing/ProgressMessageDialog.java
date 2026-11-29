@@ -149,14 +149,14 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             }
           } else {
             var6.addActionButton(DelayedPcmStream.field_n, 5177, 11);
-            var6.addActionButton(pf.field_q, 5177, 17);
+            var6.addActionButton(PolygonShadowCaster.field_q, 5177, 17);
           }
           if (param0 == 3) {
             var6.addActionButton(dc.field_b, 5177, 7);
           } else {
             if (4 != param0) {
               if (param0 == 6) {
-                var6.addActionButton(pf.field_u, param2 ^ -5434, 9);
+                var6.addActionButton(PolygonShadowCaster.field_u, param2 ^ -5434, 9);
               } else {
                 if (param0 != 9) {
                   this.replaceContent(var6, 33);

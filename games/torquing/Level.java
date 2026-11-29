@@ -348,7 +348,7 @@ final class Level {
 
     final boolean processLevelSceneMeshes(int param0) {
         long var2;
-        lm var4;
+        ShadowCasterShape var4;
         int var4_int;
         TriangleShadowMask var5;
         int var6;
@@ -367,12 +367,12 @@ final class Level {
         }
         if (0 < this.field_a.size(false)) {
           var2 = km.correctedCurrentTimeMillis(-1);
-          var4 = (lm) ((Object) this.field_a.beginBackward(0));
+          var4 = (ShadowCasterShape) ((Object) this.field_a.beginBackward(0));
           while (var4 != null) {
             this.field_g.addTerrainShadowCaster(var4);
             ((IntrusiveNode) ((Object) var4)).unlink(0);
             if (50L >= -var2 + km.correctedCurrentTimeMillis(-1)) {
-              var4 = (lm) ((Object) this.field_a.nextBackward(-24059));
+              var4 = (ShadowCasterShape) ((Object) this.field_a.nextBackward(-24059));
               continue;
             }
             break;
@@ -652,7 +652,7 @@ final class Level {
               }
               var8_ref_int__[var9Lifetime1] = (var16Lifetime1 >> 3) + (var15Lifetime1 << 3) + (ie.bitwiseAnd(var14Lifetime1, 15) << 9);
             }
-            this.field_a.addFirst((byte) 54, new pf(var23, var22, var24));
+            this.field_a.addFirst((byte) 54, new PolygonShadowCaster(var23, var22, var24));
           }
         }
         incrementValue$19 = var2;

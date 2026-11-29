@@ -47,7 +47,7 @@ final class ll extends kj {
         ii.a(var6, var5, var7, this.field_e, var4, 2124, this.field_c, this.field_a);
     }
 
-    final static double[] a(double[][] param0, double[] param1, byte param2) {
+    final static double[] solveLinearComplementarity(double[][] param0, double[] param1, byte param2) {
         int var16 = 0;
         double[] stackIn_11_0 = null;
         int stackIn_31_0 = 0;
@@ -110,7 +110,7 @@ final class ll extends kj {
           }
           if (param2 < 118) {
             var20 = (double[]) null;
-            ll.a((double[][]) null, (double[]) null, (byte) 59);
+            ll.solveLinearComplementarity((double[][]) null, (double[]) null, (byte) 59);
           }
           var10 = 0;
           for (var11 = 1; var3_int > var11; var11++) {
@@ -119,7 +119,7 @@ final class ll extends kj {
             }
           }
           var11 = var10;
-          var12 = cp.a(var7, var10, -53, var3_int * 2, var3_int, var28, var29);
+          var12 = cp.pivotConstraintTableau(var7, var10, -53, var3_int * 2, var3_int, var28, var29);
           do {
             if (var3_int <= var12) {
               stackIn_31_0 = -var3_int + var12;
@@ -152,7 +152,7 @@ final class ll extends kj {
               stackIn_51_0 = null;
               return (double[]) (stackIn_51_0);
             }
-            var12 = cp.a(var7, var10, -127, var13, var3_int, var28, var29);
+            var12 = cp.pivotConstraintTableau(var7, var10, -127, var13, var3_int, var28, var29);
           } while (var3_int * 2 != var12 &&
             Math.abs(var28[var11][var3_int * 2 + 1]) > 1e-15);
           var21 = 0;

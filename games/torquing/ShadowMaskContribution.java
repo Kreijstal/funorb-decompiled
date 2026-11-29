@@ -4,7 +4,7 @@
 final class ShadowMaskContribution extends IntrusiveNode {
     boolean field_p;
     static int[] field_k;
-    lm field_m;
+    ShadowCasterShape field_m;
     static String field_l;
     private TriangleShadowMask field_n;
     static String field_j;
@@ -70,15 +70,15 @@ final class ShadowMaskContribution extends IntrusiveNode {
         int var9;
         int var10;
         var10 = Torquing.field_u;
-        this.field_o = ee.b(-124);
+        this.field_o = ee.acquireShadowMaskRows(-124);
         this.field_p = true;
         var2 = 57;
-        this.field_m.a(this.field_n.field_b, this.field_n.field_h, this.field_n.field_a, -6 + var2);
+        this.field_m.prepareTriangleProjection(this.field_n.field_b, this.field_n.field_h, this.field_n.field_a, -6 + var2);
         var3 = -48 % ((22 - param0) / 54);
         var4 = this.field_n.field_c;
         if (var4 == 2) {
           for (var4 = 0; var4 < 64; var4++) {
-            var5 = this.field_m.a(var2 - var4, var4);
+            var5 = this.field_m.rasterizeShadowRow(var2 - var4, var4);
             if (var5 != 0L) {
               this.field_p = false;
               this.field_o[var4] = var5;
@@ -87,7 +87,7 @@ final class ShadowMaskContribution extends IntrusiveNode {
         } else if (var4 == 3) {
           for (var4 = 0; var4 < 64; var4++) {
             var5 = 1L << 63 - var4;
-            var7 = this.field_m.a(var2 - var4, var4);
+            var7 = this.field_m.rasterizeShadowRow(var2 - var4, var4);
             if (var7 != 0L) {
               this.field_p = false;
               for (var9 = 0; 64 > var9; var9++) {
@@ -99,7 +99,7 @@ final class ShadowMaskContribution extends IntrusiveNode {
           }
         } else if (var4 == 1) {
           for (var4 = 0; var4 < 64; var4++) {
-            var5 = this.field_m.a(var4 - 6, 63 - var4);
+            var5 = this.field_m.rasterizeShadowRow(var4 - 6, 63 - var4);
             if (0L != var5) {
               this.field_p = false;
               this.field_o[var4] = ag.a(var5, -109);
@@ -109,7 +109,7 @@ final class ShadowMaskContribution extends IntrusiveNode {
           if (var4 == 0) {
             for (var4 = 0; 64 > var4; var4++) {
               var5 = 1L << 63 - var4;
-              var7 = this.field_m.a(var4 - 6, 63 - var4);
+              var7 = this.field_m.rasterizeShadowRow(var4 - 6, 63 - var4);
               if (var7 != 0L) {
                 this.field_p = false;
                 for (var9 = 63; 0 <= var9; var9--) {
@@ -124,7 +124,7 @@ final class ShadowMaskContribution extends IntrusiveNode {
         }
     }
 
-    ShadowMaskContribution(TriangleShadowMask param0, lm param1) {
+    ShadowMaskContribution(TriangleShadowMask param0, ShadowCasterShape param1) {
         try {
           this.field_m = param1;
           this.field_n = param0;

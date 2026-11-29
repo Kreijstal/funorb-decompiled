@@ -448,12 +448,12 @@ final class IntHashTable {
                 if (var7_int > var29) {
                   var7_int = var29;
                 }
-                hl.field_b[var23] = var29;
+                LevelPhysicsIntegrator.field_b[var23] = var29;
                 if (var29 > var8) {
                   var8 = var29;
                 }
               } else {
-                hl.field_b[var23] = -2147483648;
+                LevelPhysicsIntegrator.field_b[var23] = -2147483648;
               }
               if (param6) {
                 dj.field_c[var23] = var27 >> oe.field_b;

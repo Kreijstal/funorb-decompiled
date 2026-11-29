@@ -5,7 +5,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     private int field_P;
     private int field_O;
     private int field_W;
-    static ce field_U;
+    static AccountConnectionPhase field_U;
     private int field_R;
     private int field_N;
     private qd field_S;
@@ -230,7 +230,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     }
 
     static {
-        field_U = new ce();
+        field_U = new AccountConnectionPhase();
         field_Q = 0L;
         field_X = new byte[520];
     }

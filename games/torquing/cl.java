@@ -28,13 +28,13 @@ final class cl {
           if (param1) {
             field_c = (String) null;
           }
-          pf.field_A = n.c((byte) 57) * param0 / 1000;
+          PolygonShadowCaster.field_A = n.c((byte) 57) * param0 / 1000;
           TriangleShadowMask.predecodeLogoAudio(param3, 28922);
           le.a(6, param3);
           DelayedPcmStream.a((byte) 66, param3);
           nb.g((byte) 96);
           MenuLayer.a(true);
-          SingleChildWidgetContainer.field_z = 0 - pf.field_A;
+          SingleChildWidgetContainer.field_z = 0 - PolygonShadowCaster.field_A;
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "cl.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

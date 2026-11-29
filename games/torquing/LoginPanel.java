@@ -83,7 +83,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
-        he var9 = null;
+        LoginMethod var9 = null;
         LabeledWidgetContainer var12 = null;
         LabeledWidgetContainer var13 = null;
         try {
@@ -119,7 +119,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             }
           } else {
             this.field_K = new InteractiveWidget(qm.field_b, (WidgetEventListener) null);
-            this.field_B = new InteractiveWidget(pf.field_q, (WidgetEventListener) null);
+            this.field_B = new InteractiveWidget(PolygonShadowCaster.field_q, (WidgetEventListener) null);
             this.field_C.field_x = false;
           }
           this.field_C.renderer = (WidgetRenderer) ((Object) new ig(10000536));

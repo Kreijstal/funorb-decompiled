@@ -188,7 +188,7 @@ final class ee extends am {
         return var3;
     }
 
-    final static long[] b(int param0) {
+    final static long[] acquireShadowMaskRows(int param0) {
         ii var2 = null;
         long[] var3 = null;
         int var4 = 0;
@@ -243,7 +243,7 @@ final class ee extends am {
     public static void g(byte param0) {
         field_t = null;
         if (param0 >= -59) {
-          ee.b(115);
+          ee.acquireShadowMaskRows(115);
         }
     }
 
@@ -848,7 +848,7 @@ final class ee extends am {
         this.field_u = 6;
     }
 
-    final static void a(boolean param0, double[] param1, double[] param2, double param3, double param4, int param5) {
+    final static void assembleContactConstraintMatrices(boolean param0, double[] param1, double[] param2, double param3, double param4, int param5) {
         double[] dupTemp$3 = null;
         double[] dupTemp$4 = null;
         double[] dupTemp$5 = null;
@@ -879,7 +879,7 @@ final class ee extends am {
         try {
           for (var8_int = 0; var8_int < FramedPanelLayer.field_i; var8_int++) {
             TranslucentSpriteLayer.field_f[var8_int] = new double[3];
-            field_t[var8_int] = hj.a(param2, TranslucentSpriteLayer.field_f[var8_int], 0, ie.field_a[var8_int], param4, param3, SpriteBase.field_f[var8_int], param0, param1, var8_int);
+            field_t[var8_int] = hj.computeContactForceResponse(param2, TranslucentSpriteLayer.field_f[var8_int], 0, ie.field_a[var8_int], param4, param3, SpriteBase.field_f[var8_int], param0, param1, var8_int);
             var9_double = Math.sqrt(VectorMath3D.dotProduct3(ie.field_a[var8_int], 0, ie.field_a[var8_int], 0));
             if (0.0 != var9_double) {
               dupTemp$3 = ie.field_a[var8_int];

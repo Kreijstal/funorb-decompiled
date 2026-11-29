@@ -126,7 +126,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             if (!this.field_gb) {
               if (param1.statusCode == 5) {
                 var5.addActionButton(DelayedPcmStream.field_n, 5177, 11);
-                var5.addActionButton(pf.field_q, 5177, 17);
+                var5.addActionButton(PolygonShadowCaster.field_q, 5177, 17);
               } else {
                 var5.addActionButton(qh.field_a, 5177, -1);
               }
@@ -135,7 +135,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             }
             if (param1.statusCode != 3) {
               if (param1.statusCode == 6) {
-                var5.addActionButton(pf.field_u, 5177, 9);
+                var5.addActionButton(PolygonShadowCaster.field_u, 5177, 9);
               }
             } else {
               var5.addActionButton(dc.field_b, 5177, 7);

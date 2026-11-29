@@ -80,11 +80,11 @@ final class ji {
         }
     }
 
-    final static he[] b(int param0) {
+    final static LoginMethod[] b(int param0) {
         if (param0 != 21169) {
           ji.a(62, 89, 53, 27, -116, 49, 64, -111);
         }
-        return new he[]{mf.field_u, IntArrayReadRequest.field_l, jf.field_c};
+        return new LoginMethod[]{mf.field_u, IntArrayReadRequest.field_l, jf.field_c};
     }
 
     final static void a(MeshGeometry param0, int param1) {

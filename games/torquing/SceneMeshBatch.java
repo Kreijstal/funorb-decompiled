@@ -320,7 +320,7 @@ final class SceneMeshBatch {
         return LitModelMesh.scaleHslLightness(param0, param1);
     }
 
-    final void removeTerrainShadowCaster(lm param0) {
+    final void removeTerrainShadowCaster(ShadowCasterShape param0) {
         int var3 = 0;
         TriangleShadowMask[] var2;
         TriangleShadowMask var4;
@@ -541,7 +541,7 @@ final class SceneMeshBatch {
         }
     }
 
-    final void addTerrainShadowCaster(lm param0) {
+    final void addTerrainShadowCaster(ShadowCasterShape param0) {
         boolean[] stackIn_10_0 = null;
         int stackIn_10_1 = 0;
         boolean stackIn_11_2 = false;
@@ -592,7 +592,7 @@ final class SceneMeshBatch {
         for (var13 = 0; var13 < var10; var13++) {
           stackIn_10_0 = var12;
           stackIn_10_1 = var13;
-          stackIn_11_2 = (param0.a(var45[var13], var47[var13], var48[var13]) == 2);
+          stackIn_11_2 = (param0.classifyPointShadow(var45[var13], var47[var13], var48[var13]) == 2);
           stackIn_10_0[stackIn_10_1] = stackIn_11_2;
         }
         var26 = 0;
@@ -613,7 +613,7 @@ final class SceneMeshBatch {
             var24 = var17 * var22 - var19 * var20;
             var25 = var18 * var20 - var17 * var21;
             if (var23 * -1 + var24 * -12 + var25 * 12 > 0) {
-              if (!param0.a() && (var12[var14] ||
+              if (!param0.requiresTriangleShadowTest() && (var12[var14] ||
                 var12[var15] ||
                 var12[var16])) {
                 if (this.field_D[var26] == null) {
@@ -623,7 +623,7 @@ final class SceneMeshBatch {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                if (param0.a(var45[var14], var47[var14], var48[var14], var45[var15], var47[var15], var48[var15], var45[var16], var47[var16], var48[var16], var23, var24, var25)) {
+                if (param0.castsShadowOnTriangle(var45[var14], var47[var14], var48[var14], var45[var15], var47[var15], var48[var15], var45[var16], var47[var16], var48[var16], var23, var24, var25)) {
                   if (this.field_D[var26] == null) {
                     this.field_D[var26] = this.extractMeshTriangle(var26);
                   }

@@ -166,9 +166,9 @@ final class TextLineMetrics {
         return var6.toString();
     }
 
-    final static void a(double param0, int param1, double param2, double[] param3, Level param4) {
+    final static void refreshLevelCollisionContacts(double param0, int param1, double param2, double[] param3, Level param4) {
         try {
-          SpriteState.c((byte) 76);
+          SpriteState.clearContactConstraintScratch((byte) 76);
           param4.collectLevelCollisionContacts(param2, param3, (byte) 37, param0);
           int var7_int = -98 % ((param1 - 5) / 55);
         } catch (RuntimeException runtimeException) {

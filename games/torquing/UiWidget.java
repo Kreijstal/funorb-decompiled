@@ -138,7 +138,7 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static void a(boolean param0, double[] param1, int param2, double param3, double[] param4, double param5, boolean param6, double[] param7, double[] param8, boolean param9) {
+    final static void computeRollingPoseDerivative(boolean param0, double[] param1, int param2, double param3, double[] param4, double param5, boolean param6, double[] param7, double[] param8, boolean param9) {
         int stackIn_20_0 = 0;
         int stackIn_41_0 = 0;
         int stackIn_58_0 = 0;
@@ -186,8 +186,8 @@ class UiWidget extends IntrusiveNode {
           param8[10] = param4[0] / var12_double;
           param8[11] = param4[1] / var12_double;
           param8[12] = param4[2] / var12_double;
-          ee.a(param0, param1, param7, param3, param5, 93);
-          var14 = ll.a(jl.field_O, go.field_w, (byte) 119);
+          ee.assembleContactConstraintMatrices(param0, param1, param7, param3, param5, 93);
+          var14 = ll.solveLinearComplementarity(jl.field_O, go.field_w, (byte) 119);
           if (var14 != null) {
             var15 = 0;
             while (!(var15 >= FramedPanelLayer.field_i)) {
@@ -216,8 +216,8 @@ class UiWidget extends IntrusiveNode {
               var16 = param7;
               var16[4] = 0.0;
               var15_ref_double__[3] = 0.0;
-              ee.a(param0, param1, param7, param3, param5, 74);
-              var14 = ll.a(jl.field_O, go.field_w, (byte) 121);
+              ee.assembleContactConstraintMatrices(param0, param1, param7, param3, param5, 74);
+              var14 = ll.solveLinearComplementarity(jl.field_O, go.field_w, (byte) 121);
               if (var14 != null) {
                 var17_int = 0;
                 while (!(FramedPanelLayer.field_i <= var17_int)) {
@@ -502,7 +502,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 117) {
-            UiWidget.a(false, (double[]) null, -107, -0.28975176104484157, (double[]) null, 0.9414541521016125, false, (double[]) null, (double[]) null, true);
+            UiWidget.computeRollingPoseDerivative(false, (double[]) null, -107, -0.28975176104484157, (double[]) null, 0.9414541521016125, false, (double[]) null, (double[]) null, true);
           }
           if (this.beginDebugTreeEntry(-31866, param0, param2, param3)) {
             this.appendDebugProperties(param0, param3, true, param2);

@@ -6,7 +6,7 @@ final class p extends DualLinkNode {
     private String[] field_r;
     private int[] field_q;
     private int[][] field_s;
-    static ce field_t;
+    static AccountConnectionPhase field_t;
     static Sprite field_w;
     static fn field_x;
     static int field_u;
@@ -177,7 +177,7 @@ final class p extends DualLinkNode {
     }
 
     static {
-        field_t = new ce();
+        field_t = new AccountConnectionPhase();
         field_u = 50;
     }
 }

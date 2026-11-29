@@ -424,7 +424,7 @@ final class PlayerBall extends LevelEntity {
             stackIn_3_0 = this;
             stackIn_3_8 = 0.0;
           }
-          this.field_g = hl.a(stackIn_2_1, stackIn_2_2, stackIn_2_3, stackIn_2_4, stackIn_2_5, stackIn_2_6, stackIn_2_7, stackIn_3_8, this.field_a, this.field_g, this.field_n);
+          this.field_g = LevelPhysicsIntegrator.integrateRollingPose(stackIn_2_1, stackIn_2_2, stackIn_2_3, stackIn_2_4, stackIn_2_5, stackIn_2_6, stackIn_2_7, stackIn_3_8, this.field_a, this.field_g, this.field_n);
           this.field_n[param4] = 0.0;
           this.field_n[1] = 0.0;
           this.field_n[2] = 0.0;
@@ -503,7 +503,7 @@ final class PlayerBall extends LevelEntity {
           this.field_n[2] = 0.0;
           var4[1] = 0.0;
           var5[0] = 0.0;
-          he.a(this.field_a, 0.08, this.field_g, 16777215, 30.0);
+          LoginMethod.resolveInitialTerrainPenetration(this.field_a, 0.08, this.field_g, 16777215, 30.0);
           this.updateMeshTransformFromPose(param1 ^ param1);
           this.field_h.updateTransformedMeshVertices(tp.field_a, this.field_f);
         } catch (RuntimeException runtimeException) {
@@ -511,11 +511,11 @@ final class PlayerBall extends LevelEntity {
         }
     }
 
-    final lm createCollisionShape(byte param0) {
+    final ShadowCasterShape createCollisionShape(byte param0) {
         if (param0 > -24) {
           PlayerBall.clearStaticReferences((byte) -59);
         }
-        return (lm) ((Object) new ej(this.field_g[0], this.field_g[1], this.field_g[2], 30.0));
+        return (ShadowCasterShape) ((Object) new SphericalShadowCaster(this.field_g[0], this.field_g[1], this.field_g[2], 30.0));
     }
 
     PlayerBall() {

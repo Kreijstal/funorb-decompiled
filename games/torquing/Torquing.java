@@ -127,7 +127,7 @@ public final class Torquing extends NetworkGameClient {
           bq.clearStaticReferences((byte) 74);
           hi.clearStaticReferences(2);
           vd.clearStaticReferences(false);
-          hl.clearStaticReferences((byte) -77);
+          LevelPhysicsIntegrator.clearStaticReferences((byte) -77);
           rh.clearStaticReferences((byte) -47);
           FrameTimer.clearStaticReferences(param0 - 132);
           RasterBuffer.a((byte) 84);
@@ -280,7 +280,7 @@ public final class Torquing extends NetworkGameClient {
           wi.clearStaticReferences(-126);
           FloatingLevelText.clearStaticReferences(31238);
           SceneTriangleRenderer.clearStaticReferences();
-          ej.clearStaticReferences();
+          SphericalShadowCaster.clearStaticReferences();
           ug.clearStaticReferences(false);
           LabeledWidgetContainer.clearStaticReferences(0);
           ValidatedTextField.resetStaticState((byte) 121);
@@ -374,9 +374,9 @@ public final class Torquing extends NetworkGameClient {
           ShadowMaskContribution.clearStaticReferences((byte) -128);
           ii.a(param0 ^ -28451);
           up.clearStaticReferences(-108);
-          ce.clearStaticReferences((byte) -55);
+          AccountConnectionPhase.clearStaticReferences((byte) -55);
           ai.clearStaticReferences((byte) 64);
-          he.a(-1);
+          LoginMethod.clearStaticReferences(-1);
           e.clearStaticReferences(true);
           wj.clearDeclaredStaticReferences(false);
           rk.clearStaticReferences(true);
@@ -388,7 +388,7 @@ public final class Torquing extends NetworkGameClient {
           TriangleContactSupport.clearStaticReferences(126);
           ni.clearStaticReferences(-37);
           v.clearStaticReferences((byte) 123);
-          pf.clearStaticReferences(106);
+          PolygonShadowCaster.clearStaticReferences(106);
           mc.clearStaticReferences(5);
           AccountNameAvailabilityValidator.c((byte) -124);
           PasswordValidator.f(-99);
@@ -655,8 +655,8 @@ public final class Torquing extends NetworkGameClient {
                                 vd.field_e.tryLoadAllGroups(param1 - 19273)) {
                                 if (DisplayNameSelectionPanel.field_C.ensureIndexLoaded(-12749) &&
                                   DisplayNameSelectionPanel.field_C.tryLoadAllGroups(param1 ^ 19403)) {
-                                  if (he.field_b.ensureIndexLoaded(-12749) &&
-                                    he.field_b.tryLoadAllGroups(-19375)) {
+                                  if (LoginMethod.field_b.ensureIndexLoaded(-12749) &&
+                                    LoginMethod.field_b.tryLoadAllGroups(-19375)) {
                                     if (wp.field_w > 0 && (!eg.field_t.ensureIndexLoaded(-12749) ||
                                       !eg.field_t.tryLoadAllGroups(param1 - 19273))) {
                                       IsaacPacketBuffer.a(29.0f, -63, c.a(17, pa.field_a, "", pd.field_a, eg.field_t));
@@ -672,7 +672,7 @@ public final class Torquing extends NetworkGameClient {
                                     cf.a(param1 ^ -6539);
                                     return false;
                                   }
-                                  IsaacPacketBuffer.a(28.0f, 101, c.a(17, pa.field_a, "", pd.field_a, he.field_b));
+                                  IsaacPacketBuffer.a(28.0f, 101, c.a(17, pa.field_a, "", pd.field_a, LoginMethod.field_b));
                                   return false;
                                 }
                                 IsaacPacketBuffer.a(27.0f, -72, c.a(17, tf.field_a, "", NetworkArchiveRequest.field_A, DisplayNameSelectionPanel.field_C));
@@ -1065,9 +1065,9 @@ public final class Torquing extends NetworkGameClient {
             cf.a(6639);
             return false;
           }
-          if (null != he.field_b) {
+          if (null != LoginMethod.field_b) {
             IsaacPacketBuffer.a(40.0f, 34, StripedProgressWidget.field_D + " - 0%");
-            var52 = new PacketBuffer(he.field_b.getFileByName(param1 - 18, "levels.tql", ""));
+            var52 = new PacketBuffer(LoginMethod.field_b.getFileByName(param1 - 18, "levels.tql", ""));
             var53 = var52.readString((byte) 126);
             var5Lifetime1 = 0;
             var6 = 1;
@@ -1123,7 +1123,7 @@ public final class Torquing extends NetworkGameClient {
                 wi.field_a[incrementValue$1] = var8Lifetime3;
               }
             }
-            he.field_b = null;
+            LoginMethod.field_b = null;
             cf.a(6639);
             return false;
           }
@@ -2327,7 +2327,7 @@ public final class Torquing extends NetworkGameClient {
           vd.field_e = PlayerBall.openIndexedResourceArchive(-27646, 5);
           EmailValidationError.field_c = PlayerBall.openIndexedResourceArchive(param0 - 54064, 6);
           TooltipPanel.field_l = PlayerBall.openIndexedResourceArchive(-27646, 8);
-          he.field_b = PlayerBall.openIndexedResourceArchive(-27646, 12);
+          LoginMethod.field_b = PlayerBall.openIndexedResourceArchive(-27646, 12);
           eg.field_t = PlayerBall.openIndexedResourceArchive(-27646, 13);
           n.field_q = PlayerBall.openIndexedResourceArchive(-27646, 14);
           kc.a(1, rp.field_d, e.field_b);

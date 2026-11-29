@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class wj extends e {
-    static ce field_i;
+    static AccountConnectionPhase field_i;
     static java.applet.Applet field_g;
     static String field_j;
     static Sprite[] field_h;
@@ -50,6 +50,6 @@ final class wj extends e {
 
     static {
         field_j = "Unfortunately there was a focus problem while setting fullscreen mode. You could try disabling any multiple monitor drivers or window enhancements, if you have any enabled.";
-        field_i = new ce();
+        field_i = new AccountConnectionPhase();
     }
 }

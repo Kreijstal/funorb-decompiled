@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hl {
+final class LevelPhysicsIntegrator {
     static String field_c;
     static int[] field_b;
     static int field_a;
@@ -9,14 +9,14 @@ final class hl {
     public static void clearStaticReferences(byte param0) {
         field_c = null;
         if (param0 > -45) {
-          hl.clearStaticReferences((byte) 46);
+          LevelPhysicsIntegrator.clearStaticReferences((byte) 46);
           field_b = null;
           return;
         }
         field_b = null;
     }
 
-    final static double[] a(double param0, double[] param1, boolean param2, int param3, boolean param4, boolean param5, double param6, double param7, Level param8, double[] param9, double[] param10) {
+    final static double[] integrateRollingPose(double param0, double[] param1, boolean param2, int param3, boolean param4, boolean param5, double param6, double param7, Level param8, double[] param9, double[] param10) {
         int var17 = 0;
         double[] stackIn_3_0 = null;
         double[] stackIn_12_0 = null;
@@ -52,22 +52,22 @@ final class hl {
           var20 = var21;
           var16 = var20;
           ArrayBlockSupport.copyDoubleArrayRange(param9, 0, var16, 0, param9.length);
-          bd.c(0);
+          bd.setContactIntegrationMode(0);
           for (var17 = 0; 4 > var17; var17++) {
-            TextLineMetrics.a(param7, 72, param6, mf.field_z, param8);
-            UiWidget.a(param4, param10, -128, param6, param1, param0, param5, mf.field_z, hf.field_b, param2);
+            TextLineMetrics.refreshLevelCollisionContacts(param7, 72, param6, mf.field_z, param8);
+            UiWidget.computeRollingPoseDerivative(param4, param10, -128, param6, param1, param0, param5, mf.field_z, hf.field_b, param2);
             if (1 != qd.field_d &&
               qd.field_d != 3) {
               VectorMath3D.accumulateScaledVector(param0 / (double)var19[var17], hf.field_b, var21);
               VectorMath3D.addScaledVector(param9, param0 / (double)var15[var17], hf.field_b, mf.field_z);
-              IsaacPacketBuffer.a(param3 ^ -6073, mf.field_z);
+              IsaacPacketBuffer.clampAngularSpeed(param3 ^ -6073, mf.field_z);
               continue;
             }
             VectorMath3D.addScaledVector(mf.field_z, param0, hf.field_b, var21);
             break;
           }
           DraggableWidgetContainer.a((byte) -56, param2, param9, param7);
-          IsaacPacketBuffer.a(3, var21);
+          IsaacPacketBuffer.clampAngularSpeed(3, var21);
           stackIn_12_0 = var16;
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

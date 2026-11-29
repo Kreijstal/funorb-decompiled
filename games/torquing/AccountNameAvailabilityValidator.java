@@ -44,7 +44,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.checkedName = (String) null;
           }
           if (!param1.equals(this.checkedName)) {
-            var4 = he.pollAccountNameCheck(1, param1);
+            var4 = LoginMethod.pollAccountNameCheck(1, param1);
             if (var4 == null) {
               return null;
             }
@@ -340,7 +340,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_6_0;
           }
           if (!param1.equals(this.checkedName)) {
-            var3 = he.pollAccountNameCheck(1, param1);
+            var3 = LoginMethod.pollAccountNameCheck(1, param1);
             if (var3 != null &&
               null == var3.message) {
               this.nameAvailable = var3.success;

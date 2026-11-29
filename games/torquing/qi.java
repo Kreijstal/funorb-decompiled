@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class qi {
-    static ce field_a;
+    static AccountConnectionPhase field_a;
     static String[] field_e;
     static boolean field_c;
     static volatile int field_b;
@@ -54,6 +54,6 @@ final class qi {
     static {
         field_c = true;
         field_b = -1;
-        field_a = new ce();
+        field_a = new AccountConnectionPhase();
     }
 }

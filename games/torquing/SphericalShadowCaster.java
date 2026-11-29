@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ej implements lm {
+final class SphericalShadowCaster implements ShadowCasterShape {
     private double field_f;
     private static double[] field_n;
     private double field_A;
@@ -30,7 +30,7 @@ final class ej implements lm {
     private int field_h;
     private double field_l;
 
-    public final int a(int param0, int param1, int param2) {
+    public final int classifyPointShadow(int param0, int param1, int param2) {
         double var4 = 0.0;
         field_g[0] = (double)param0 - this.field_e;
         field_g[1] = (double)param1 - this.field_v;
@@ -45,7 +45,7 @@ final class ej implements lm {
         return 0;
     }
 
-    public final boolean a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11) {
+    public final boolean castsShadowOnTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11) {
         int stackIn_10_0 = 0;
         double var13;
         double var15;
@@ -118,7 +118,7 @@ final class ej implements lm {
             var38 + var40 <= var36) {
             return true;
           }
-          this.a(param0, param1, param2, param3, param4, param5, param6, param7, param8);
+          this.computeProjectedTriangleDistanceTerms(param0, param1, param2, param3, param4, param5, param6, param7, param8);
           if (!(this.field_y < this.field_A) &&
             !(this.field_c + this.field_l + this.field_y < this.field_A) &&
             !(this.field_t + this.field_k + this.field_y < this.field_A)) {
@@ -156,12 +156,12 @@ final class ej implements lm {
         return super.equals(param0);
     }
 
-    public final boolean a(lm param0) {
-        ej var2;
+    public final boolean matchesShape(ShadowCasterShape param0) {
+        SphericalShadowCaster var2;
         boolean stackIn_7_0 = false;
         boolean decompiledFrameRemainder0 = true;
-        if (param0 instanceof ej) {
-          var2 = (ej) (param0);
+        if (param0 instanceof SphericalShadowCaster) {
+          var2 = (SphericalShadowCaster) (param0);
           if (this.field_e == var2.field_e &&
             this.field_v == var2.field_v &&
             this.field_f == var2.field_f &&
@@ -176,11 +176,11 @@ final class ej implements lm {
         return stackIn_7_0;
     }
 
-    public final boolean a() {
+    public final boolean requiresTriangleShadowTest() {
         return false;
     }
 
-    public final long a(int param0, int param1) {
+    public final long rasterizeShadowRow(int param0, int param1) {
         int var5 = 0;
         long var3;
         this.field_r = param0 * this.field_p + param1 * this.field_h + this.field_x;
@@ -205,7 +205,7 @@ final class ej implements lm {
         return var3;
     }
 
-    public final void a(int[] param0, int[] param1, int[] param2, int param3) {
+    public final void prepareTriangleProjection(int[] param0, int[] param1, int[] param2, int param3) {
         int var8 = 0;
         int[] var12 = new int[12];
         int[] var11 = var12;
@@ -252,7 +252,7 @@ final class ej implements lm {
         this.field_z = param3;
     }
 
-    private final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    private final void computeProjectedTriangleDistanceTerms(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         field_g[0] = (double)(param0 - param6);
         field_g[1] = (double)(param1 - param7);
         field_g[2] = (double)(param2 - param8);
@@ -273,7 +273,7 @@ final class ej implements lm {
         this.field_l = 2.0 * VectorMath3D.dotProduct3(field_g, 6, field_g, 9);
     }
 
-    ej(double param0, double param1, double param2, double param3) {
+    SphericalShadowCaster(double param0, double param1, double param2, double param3) {
         this.field_e = param0;
         this.field_v = param1;
         this.field_f = param2;

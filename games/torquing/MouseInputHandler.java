@@ -112,7 +112,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (ef.field_b != null) {
             jl.field_S = 0;
             SocketJs5Transport.field_u = param0.getX();
-            pf.field_r = param0.getY();
+            PolygonShadowCaster.field_r = param0.getY();
             km.correctedCurrentTimeMillis(-1);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               PlayerBall.field_l = 1;
