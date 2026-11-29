@@ -38,7 +38,7 @@ final class GameDomainSupport001 {
         if (!booleanArgument1) {
           GameDomainSupport001.performAction0092((byte) -17);
         }
-        AccountRegistrationPanel.performAction1598((byte) -121);
+        AccountRegistrationPanel.closePlayerContextMenu((byte) -121);
         ProxyAuthenticationRequiredException.performAction0335(booleanArgument1);
         ChatHistoryAndReportState.sceneWidgetPart007State0001 = null;
         PlayerContextMenu.performAction1230(false);
@@ -154,8 +154,8 @@ final class GameDomainSupport001 {
           sceneWidgetLocal31.integerState0916 = 1;
           TranslatedUiText.sceneWidgetState0086 = new SceneWidget(0L, sceneWidgetLocal28);
           TranslatedUiText.sceneWidgetState0086.rgbSpriteArrayState0033 = TileSpriteRenderer.useFullSpriteBounds((byte) 116, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "heading"));
-          MixedSupport143.sceneWidgetState0146 = new SceneWidget(0L, (SceneWidget) null);
-          MixedSupport143.sceneWidgetState0146.rgbSpriteArrayState0033 = WhirlpoolHasher.computeRgbSpriteArray1346(false, 120, false, 8421504, 4210752, -26198);
+          QuickChatAndWidgetSupport.sceneWidgetState0146 = new SceneWidget(0L, (SceneWidget) null);
+          QuickChatAndWidgetSupport.sceneWidgetState0146.rgbSpriteArrayState0033 = WhirlpoolHasher.computeRgbSpriteArray1346(false, 120, false, 8421504, 4210752, -26198);
           ProxyAuthenticationRequiredException.sceneWidgetState0017 = new SceneWidget(0L, (SceneWidget) null);
           ProxyAuthenticationRequiredException.sceneWidgetState0017.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(1, -20982, 3, 114, 6316128, 6316128);
           MixedSupport005.sceneWidgetState0002 = new SceneWidget(0L, (SceneWidget) null);
@@ -201,9 +201,9 @@ final class GameDomainSupport001 {
           HighscorePlayerNameEntry.sceneWidgetState0110.rgbSpriteArrayState0033 = WhirlpoolHasher.computeRgbSpriteArray1346(false, 16, false, 1513239, 1513239, -26198);
           HighscorePlayerNameEntry.sceneWidgetState0110.integerState0893 = 2;
           MixedSupport036.sceneWidgetState0027 = new SceneWidget(0L, MixedSupport036.sceneWidgetState0028);
-          MixedSupport036.sceneWidgetState0027.performAction1766(-118, NameSuggestionsPanel.sceneWidgetState0019);
+          MixedSupport036.sceneWidgetState0027.inheritDefinedStyleProperties(-118, NameSuggestionsPanel.sceneWidgetState0019);
           AbstractSprite.sceneWidgetState0040 = new SceneWidget(0L, HighscorePlayerNameEntry.sceneWidgetState0110);
-          AbstractSprite.sceneWidgetState0040.performAction1766(-125, NameSuggestionsPanel.sceneWidgetState0019);
+          AbstractSprite.sceneWidgetState0040.inheritDefinedStyleProperties(-125, NameSuggestionsPanel.sceneWidgetState0019);
           rgbSpriteArrayLocal36 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "button_mouseover");
           MixedSupport062.sceneWidgetPart002State0001 = new PopupActionMenu(MixedSupport005.sceneWidgetState0002, rgbSpriteArrayLocal32, StrongObjectCacheEntry.sceneWidgetState0125, NameSuggestionsPanel.sceneWidgetState0019, 3, 2, MixedSupport063.integerState0335, 3, ComponentContainer.integerState0377);
           AchievementPopupEntry.sceneWidgetState0128 = new SceneWidget(0L, NameSuggestionsPanel.sceneWidgetState0019);
@@ -241,7 +241,7 @@ final class GameDomainSupport001 {
           ComponentDecorator.sceneWidgetState0077.integerState0884 = 1;
           MixedSupport078.sceneWidgetState0076 = new SceneWidget(0L, ComponentDecorator.sceneWidgetState0077);
           ProgressMessageDialog.sceneWidgetState0042 = new SceneWidget(0L, ComponentDecorator.sceneWidgetState0077);
-          MixedSupport053.sceneWidgetState0047 = new SceneWidget(0L, MixedSupport021.sceneWidgetState0015);
+          LobbyGameContextSupport.sceneWidgetState0047 = new SceneWidget(0L, MixedSupport021.sceneWidgetState0015);
           AsyncUrlDownload.sceneWidgetState0094 = new SceneWidget(0L, ComponentDecorator.sceneWidgetState0077);
           NodeDequeCursor.sceneWidgetState0104 = new SceneWidget(0L, ComponentDecorator.sceneWidgetState0077);
           MixedSupport073.sceneWidgetState0073 = new SceneWidget(0L, ComponentDecorator.sceneWidgetState0077);
@@ -264,10 +264,10 @@ final class GameDomainSupport001 {
           ProgressMessageDialog.sceneWidgetState0042.rgbSpriteArrayState0033 = TileSpriteRenderer.useFullSpriteBounds((byte) 113, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "redbutton"));
           ProgressMessageDialog.sceneWidgetState0042.rgbSpriteArrayState0035 = TileSpriteRenderer.useFullSpriteBounds((byte) 113, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "redbutton_mouseover"));
           ProgressMessageDialog.sceneWidgetState0042.rgbSpriteArrayState0036 = TileSpriteRenderer.useFullSpriteBounds((byte) 123, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "redbutton_mouseheld"));
-          MixedSupport053.sceneWidgetState0047.rgbSpriteArrayState0033 = TileSpriteRenderer.useFullSpriteBounds((byte) 119, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "backbutton"));
-          MixedSupport053.sceneWidgetState0047.rgbSpriteArrayState0035 = TileSpriteRenderer.useFullSpriteBounds((byte) 117, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "backbutton_mouseover"));
-          MixedSupport053.sceneWidgetState0047.rgbSpriteArrayState0036 = TileSpriteRenderer.useFullSpriteBounds((byte) 120, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "backbutton_mouseheld"));
-          MixedSupport053.sceneWidgetState0047.rgbSpriteArrayState0034 = TileSpriteRenderer.useFullSpriteBounds((byte) 120, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "backbutton_disabled"));
+          LobbyGameContextSupport.sceneWidgetState0047.rgbSpriteArrayState0033 = TileSpriteRenderer.useFullSpriteBounds((byte) 119, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "backbutton"));
+          LobbyGameContextSupport.sceneWidgetState0047.rgbSpriteArrayState0035 = TileSpriteRenderer.useFullSpriteBounds((byte) 117, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "backbutton_mouseover"));
+          LobbyGameContextSupport.sceneWidgetState0047.rgbSpriteArrayState0036 = TileSpriteRenderer.useFullSpriteBounds((byte) 120, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "backbutton_mouseheld"));
+          LobbyGameContextSupport.sceneWidgetState0047.rgbSpriteArrayState0034 = TileSpriteRenderer.useFullSpriteBounds((byte) 120, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "backbutton_disabled"));
           MixedSupport073.sceneWidgetState0073.rgbSpriteArrayState0033 = TileSpriteRenderer.useFullSpriteBounds((byte) 122, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "gameoptionbutton"));
           MixedSupport073.sceneWidgetState0073.rgbSpriteArrayState0035 = TileSpriteRenderer.useFullSpriteBounds((byte) 123, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "gameoptionbutton_mouseover"));
           cachedRgbSpriteArrayLocal2 = TileSpriteRenderer.useFullSpriteBounds((byte) 117, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "gameoptionbutton_active"));

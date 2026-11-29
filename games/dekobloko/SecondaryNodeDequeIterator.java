@@ -54,8 +54,8 @@ final class SecondaryNodeDequeIterator implements Iterator {
           if (null == MixedSupport081.secondaryNodeHashTableState0003) {
             MixedSupport081.secondaryNodeHashTableState0003 = new SecondaryNodeHashTable(64);
           }
-          if (null == MixedSupport054.secondaryNodeHashTableState0001) {
-            MixedSupport054.secondaryNodeHashTableState0001 = new SecondaryNodeHashTable(64);
+          if (null == LobbyPanelTransitions.secondaryNodeHashTableState0001) {
+            LobbyPanelTransitions.secondaryNodeHashTableState0001 = new SecondaryNodeHashTable(64);
           }
           CipherPacketBuffer.nodeDequeState0033 = sceneWidgetArgument2.nodeDequeState0034;
           if (integerArgument1 != 21014) {
@@ -86,7 +86,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           }
           mixedSupport068Local3 = (HighscoreTableRequest) (nodeDequeState0007.beginBackward((byte) -121));
           while (mixedSupport068Local3 != null) {
-            SceneWidgetPart014.writeHighscoreTableRequest(mixedSupport068Local3, integerArgument2, 60);
+            LobbyContactRow.writeHighscoreTableRequest(mixedSupport068Local3, integerArgument2, 60);
             mixedSupport068Local3 = (HighscoreTableRequest) (nodeDequeState0007.nextBackward(true));
           }
           return;

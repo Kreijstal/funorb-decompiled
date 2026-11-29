@@ -57,7 +57,7 @@ final class MixedSupport029 {
 
     final static void drawChatPanelAndOverlay(byte byteArgument1, boolean booleanArgument2) {
         int integerLocal1 = -33 / ((byteArgument1 - 79) / 41);
-        RichTextLayout.sceneWidgetState0021.performAction1767(1141039778, booleanArgument2);
+        RichTextLayout.sceneWidgetState0021.drawWidgetInFullRaster(1141039778, booleanArgument2);
         BirthDateChatEnableForm uiComponentPart019Local2 = StatefulWidgetPainter.uiComponentPart019State0001;
         if (uiComponentPart019Local2 == null) {
           return;
@@ -74,7 +74,7 @@ final class MixedSupport029 {
           LoginProgressSupport.loadStartupLogoAudio((byte) -51, resourceArchiveArgument1);
           StartupArchiveLoadStep.performAction1210(resourceArchiveArgument1, -2);
           QuickChatCategoryArchive.performAction0471((byte) -113, resourceArchiveArgument1);
-          MixedSupport010.performAction0141(-120);
+          ClientThemeSetup.performAction0141(-120);
           GameDomainSupport001.performAction0095(true);
           MixedSupport046.integerState0250 = 0 - GameAssets.integerState0747;
         } catch (RuntimeException runtimeException) {
@@ -96,15 +96,15 @@ final class MixedSupport029 {
         MixedSupport029.findFriendByName((String) null, (byte) -16);
     }
 
-    final static SceneWidgetPart014 findFriendByName(String stringArgument1, byte byteArgument2) {
+    final static LobbyContactRow findFriendByName(String stringArgument1, byte byteArgument2) {
         String stringLocal1 = null;
         int integerLocal2 = 0;
-        SceneWidgetPart014 sceneWidgetPart014Local3 = null;
+        LobbyContactRow sceneWidgetPart014Local3 = null;
         String stringLocal4 = null;
         int integerLocal5 = 0;
         CharSequence charSequenceLocal6 = null;
         CharSequence charSequenceLocal7 = null;
-        SceneWidgetPart014 stackSceneWidgetPart014Local8 = null;
+        LobbyContactRow stackSceneWidgetPart014Local8 = null;
         RuntimeException stackRuntimeExceptionLocal9 = null;
         StringBuilder stackStringBuilderLocal10 = null;
         String stackStringLocal11 = null;
@@ -127,7 +127,7 @@ final class MixedSupport029 {
           if (stringLocal1 == null) {
             return null;
           }
-          sceneWidgetPart014Local3 = (SceneWidgetPart014) (MixedSupport081.secondaryNodeHashTableState0003.get(24710, (long)stringLocal1.hashCode()));
+          sceneWidgetPart014Local3 = (LobbyContactRow) (MixedSupport081.secondaryNodeHashTableState0003.get(24710, (long)stringLocal1.hashCode()));
           while (sceneWidgetPart014Local3 != null) {
             charSequenceLocal7 = (CharSequence) ((Object) sceneWidgetPart014Local3.stringState0606);
             stringLocal4 = ComponentContainer.normalizeAccountName(charSequenceLocal7, (byte) 2);
@@ -135,7 +135,7 @@ final class MixedSupport029 {
               stackSceneWidgetPart014Local8 = sceneWidgetPart014Local3;
               return stackSceneWidgetPart014Local8;
             }
-            sceneWidgetPart014Local3 = (SceneWidgetPart014) (MixedSupport081.secondaryNodeHashTableState0003.nextWithSameKey(-17713));
+            sceneWidgetPart014Local3 = (LobbyContactRow) (MixedSupport081.secondaryNodeHashTableState0003.nextWithSameKey(-17713));
           }
           return null;
         } catch (java.lang.RuntimeException caughtParameterLocal14) {

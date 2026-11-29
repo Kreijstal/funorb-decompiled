@@ -300,7 +300,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         if (LoginPanel.booleanState0066) {
           integerLocal9 -= 12;
         }
-        if (StandardContentDialog.computeBoolean1242(-30146)) {
+        if (StandardContentDialog.isOfflineMode(-30146)) {
           gameDomainSupport002Local6 = new GameMenuOption(20, ProgressDialog.stringState0461, DefaultTextWidgetRenderer.renderingSupport009State0001);
           gameDomainSupport002Local6.integerState0178 = integerLocal9;
           gameDomainSupport002Local6.integerState0174 = -(gameDomainSupport002Local6.integerState0176 / 2) + 320;

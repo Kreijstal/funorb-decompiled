@@ -93,7 +93,7 @@ class SceneWidget extends SceneWidgetNode {
         }
     }
 
-    final void performAction1764(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
+    final void setBoundsAndResetScroll(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
         this.integerState0907 = integerArgument2;
         this.integerState0895 = 0;
         this.integerState0890 = integerArgument5;
@@ -112,14 +112,14 @@ class SceneWidget extends SceneWidgetNode {
         rawSoundState0022 = null;
     }
 
-    final int computeInteger1770(boolean booleanArgument1) {
+    final int measureUnboundedContentWidth(boolean booleanArgument1) {
         if (!booleanArgument1) {
           return -120;
         }
-        return this.computeInteger1761((byte) 84, 2147483647);
+        return this.measureContentWidth((byte) 84, 2147483647);
     }
 
-    private final void performAction1771(boolean booleanArgument1, int integerArgument2, boolean booleanArgument3, boolean booleanArgument4, int integerArgument5, int integerArgument6, boolean booleanArgument7, int integerArgument8, boolean booleanArgument9, boolean booleanArgument10, int integerArgument11) {
+    private final void drawWidgetTree(boolean booleanArgument1, int integerArgument2, boolean booleanArgument3, boolean booleanArgument4, int integerArgument5, int integerArgument6, boolean booleanArgument7, int integerArgument8, boolean booleanArgument9, boolean booleanArgument10, int integerArgument11) {
         boolean stackBooleanLocal1 = false;
         int integerLocal2;
         int integerLocal3;
@@ -295,7 +295,7 @@ class SceneWidget extends SceneWidgetNode {
         if (this.nodeDequeState0034 != null) {
           sceneWidgetLocal15 = (SceneWidget) (this.nodeDequeState0034.beginBackward((byte) -124));
           while (sceneWidgetLocal15 != null) {
-            sceneWidgetLocal15.performAction1771(booleanArgument1, this.integerState0896, booleanArgument3, booleanArgument4, integerLocal9 + this.integerState0892, this.integerState0915, booleanArgument7, this.integerState0886 + integerLocal10, this.booleanState0213, booleanArgument10, -29696);
+            sceneWidgetLocal15.drawWidgetTree(booleanArgument1, this.integerState0896, booleanArgument3, booleanArgument4, integerLocal9 + this.integerState0892, this.integerState0915, booleanArgument7, this.integerState0886 + integerLocal10, this.booleanState0213, booleanArgument10, -29696);
             sceneWidgetLocal15 = (SceneWidget) (this.nodeDequeState0034.nextBackward(true));
           }
         }
@@ -340,7 +340,7 @@ class SceneWidget extends SceneWidgetNode {
         }
     }
 
-    final void performAction1762(byte byteArgument1, int integerArgument2, int integerArgument3, boolean booleanArgument4) {
+    final void layoutVerticalContentAndClampScroll(byte byteArgument1, int integerArgument2, int integerArgument3, boolean booleanArgument4) {
         SceneWidget sceneWidgetLocal1 = null;
         int integerLocal2 = 0;
         int integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
@@ -386,20 +386,20 @@ class SceneWidget extends SceneWidgetNode {
         this(longArgument1, sceneWidgetArgument2, 0, 0, 0, 0, (String) null);
     }
 
-    final void performAction1772(boolean booleanArgument1, boolean booleanArgument2) {
+    final void updateWidgetTreeInput(boolean booleanArgument1, boolean booleanArgument2) {
         if (booleanArgument1) {
           this.integerState0893 = -111;
         }
         PopupActionMenu.booleanState0051 = !booleanArgument2 ? true : false;
-        MixedSupport117.booleanState0179 = !booleanArgument2 ? true : false;
-        this.performAction1763(0, (byte) 127, true, SoftwareRaster.integerState0284, SoftwareRaster.integerState0285, 0);
+        PlayerMenuAndTooltipSupport.booleanState0179 = !booleanArgument2 ? true : false;
+        this.updateWidgetLayoutAndInput(0, (byte) 127, true, SoftwareRaster.integerState0284, SoftwareRaster.integerState0285, 0);
     }
 
-    final void performAction1768(SceneWidget sceneWidgetArgument1, int integerArgument2) {
+    final void addChild(SceneWidget sceneWidgetArgument1, int integerArgument2) {
         try {
           if (integerArgument2 != -16834) {
             SceneWidget sceneWidgetLocal1 = (SceneWidget) null;
-            this.performAction1768((SceneWidget) null, -88);
+            this.addChild((SceneWidget) null, -88);
           }
           if (null == this.nodeDequeState0034) {
             this.nodeDequeState0034 = new NodeDeque();
@@ -410,14 +410,14 @@ class SceneWidget extends SceneWidgetNode {
         }
     }
 
-    final void performAction1774(int integerArgument1) {
+    final void markChildTreeForDrawStateRefresh(int integerArgument1) {
         SceneWidget sceneWidgetLocal1 = null;
         int integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (this.nodeDequeState0034 != null) {
           sceneWidgetLocal1 = (SceneWidget) (this.nodeDequeState0034.beginForward(true));
           while (sceneWidgetLocal1 != null) {
             sceneWidgetLocal1.booleanState0215 = true;
-            sceneWidgetLocal1.performAction1774(-92);
+            sceneWidgetLocal1.markChildTreeForDrawStateRefresh(-92);
             sceneWidgetLocal1 = (SceneWidget) (this.nodeDequeState0034.nextForward(true));
           }
         }
@@ -426,7 +426,7 @@ class SceneWidget extends SceneWidgetNode {
         }
     }
 
-    private final void performAction1763(int integerArgument1, byte byteArgument2, boolean booleanArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
+    private final void updateWidgetLayoutAndInput(int integerArgument1, byte byteArgument2, boolean booleanArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
         boolean stackBooleanLocal1 = false;
         boolean stackBooleanLocal2 = false;
         int integerLocal3;
@@ -496,7 +496,7 @@ class SceneWidget extends SceneWidgetNode {
             this.integerState0888 = 0;
           }
         }
-        stackBooleanLocal1 = (!MixedSupport117.booleanState0179) && (SoftwareRaster.integerState0282 <= HashNode.integerState0069) && (HashNode.integerState0069 < SoftwareRaster.integerState0281) && (SoftwareRaster.integerState0280 <= MixedSupport101.integerState0590) && (MixedSupport101.integerState0590 < SoftwareRaster.integerState0283);
+        stackBooleanLocal1 = (!PlayerMenuAndTooltipSupport.booleanState0179) && (SoftwareRaster.integerState0282 <= HashNode.integerState0069) && (HashNode.integerState0069 < SoftwareRaster.integerState0281) && (SoftwareRaster.integerState0280 <= MixedSupport101.integerState0590) && (MixedSupport101.integerState0590 < SoftwareRaster.integerState0283);
         this.booleanState0211 = stackBooleanLocal1;
         if (0 == DualNode.integerState0062) {
           this.integerState0888 = 0;
@@ -506,12 +506,12 @@ class SceneWidget extends SceneWidgetNode {
         if (null != this.nodeDequeState0034) {
           sceneWidgetLocal9 = (SceneWidget) (this.nodeDequeState0034.beginForward(true));
           while (sceneWidgetLocal9 != null) {
-            sceneWidgetLocal9.performAction1763(this.integerState0892, (byte) 126, booleanArgument3, this.integerState0915, this.integerState0896, this.integerState0886);
+            sceneWidgetLocal9.updateWidgetLayoutAndInput(this.integerState0892, (byte) 126, booleanArgument3, this.integerState0915, this.integerState0896, this.integerState0886);
             sceneWidgetLocal9 = (SceneWidget) (this.nodeDequeState0034.nextForward(true));
           }
         }
         if (this.booleanState0211) {
-          MixedSupport117.booleanState0179 = true;
+          PlayerMenuAndTooltipSupport.booleanState0179 = true;
         }
         if (integerLocal8 != 0) {
           PopupActionMenu.booleanState0051 = true;
@@ -543,14 +543,14 @@ class SceneWidget extends SceneWidgetNode {
         }
     }
 
-    final void performAction1767(int integerArgument1, boolean booleanArgument2) {
-        this.performAction1771(booleanArgument2, SoftwareRaster.integerState0285, false, true, 0, SoftwareRaster.integerState0284, false, 0, false, false, -29696);
+    final void drawWidgetInFullRaster(int integerArgument1, boolean booleanArgument2) {
+        this.drawWidgetTree(booleanArgument2, SoftwareRaster.integerState0285, false, true, 0, SoftwareRaster.integerState0284, false, 0, false, false, -29696);
         if (integerArgument1 != 1141039778) {
           this.rgbSpriteState0069 = (RgbSprite) null;
         }
     }
 
-    final void performAction1766(int integerArgument1, SceneWidget sceneWidgetArgument2) {
+    final void inheritDefinedStyleProperties(int integerArgument1, SceneWidget sceneWidgetArgument2) {
         boolean stackBooleanLocal1 = false;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;
@@ -674,7 +674,7 @@ class SceneWidget extends SceneWidgetNode {
             }
           }
           if (integerArgument1 >= -111) {
-            this.computeInteger1770(true);
+            this.measureUnboundedContentWidth(true);
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
@@ -691,7 +691,7 @@ class SceneWidget extends SceneWidgetNode {
         }
     }
 
-    final void performAction1769(SceneWidget sceneWidgetArgument1, SceneWidget sceneWidgetArgument2, int integerArgument3, int integerArgument4) {
+    final void positionWidgetBelow(SceneWidget sceneWidgetArgument1, SceneWidget sceneWidgetArgument2, int integerArgument3, int integerArgument4) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;
@@ -731,7 +731,7 @@ class SceneWidget extends SceneWidgetNode {
         }
     }
 
-    final int computeInteger1761(byte byteArgument1, int integerArgument2) {
+    final int measureContentWidth(byte byteArgument1, int integerArgument2) {
         SceneWidget sceneWidgetLocal1 = null;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -814,7 +814,7 @@ class SceneWidget extends SceneWidgetNode {
           this.integerState0915 = integerArgument6;
           this.integerState0890 = integerArgument3;
           this.integerState0903 = integerArgument4;
-          this.performAction1766(-119, sceneWidgetArgument2);
+          this.inheritDefinedStyleProperties(-119, sceneWidgetArgument2);
           if (stringArgument7 != null) {
             this.stringState0598 = stringArgument7;
           }

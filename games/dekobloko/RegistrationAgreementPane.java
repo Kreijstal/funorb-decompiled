@@ -100,8 +100,8 @@ final class RegistrationAgreementPane extends ComponentContainer implements Text
         int integerLocal13 = 0;
         int integerLocal14 = 0;
         String stringLocal15 = null;
-        SceneWidgetPart014 sceneWidgetPart014Local16 = null;
-        SceneWidgetPart014 sceneWidgetPart014Local17 = null;
+        LobbyContactRow sceneWidgetPart014Local16 = null;
+        LobbyContactRow sceneWidgetPart014Local17 = null;
         CipherPacketBuffer cipherPacketBufferLocal18 = null;
         CharSequence charSequenceLocal19 = null;
         integerLocal14 = DekoBlokoClient.obfuscationControl ? 1 : 0;
@@ -122,7 +122,7 @@ final class RegistrationAgreementPane extends ComponentContainer implements Text
           }
           RichTextWidget.nodeDequeState0027.beginBackwardFrom(64, sceneWidgetPart014Local17);
           while (true) {
-            sceneWidgetPart014Local16 = (SceneWidgetPart014) (RichTextWidget.nodeDequeState0027.nextBackward(true));
+            sceneWidgetPart014Local16 = (LobbyContactRow) (RichTextWidget.nodeDequeState0027.nextBackward(true));
             if (sceneWidgetPart014Local16 != null) {
               sceneWidgetPart014Local16.integerState0920 = sceneWidgetPart014Local16.integerState0920 - 1;
               continue;

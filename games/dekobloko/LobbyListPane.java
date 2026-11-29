@@ -118,12 +118,12 @@ final class LobbyListPane extends SceneWidget {
         if (null != GameDomainSupport004.canvasState0001) {
           LobbyPlayerRow.performAction1609(false, GameDomainSupport004.canvasState0001);
         }
-        SoftwareFramebuffer.performAction1801(90);
+        SoftwareFramebuffer.clearKeyboardHandlerReference(90);
         ReturnedShape.performAction1428((byte) 0);
         MixedSupport036.performAction0503((byte) 67);
         if (MixedSupport024.computeBoolean0367(false)) {
           SocketFactory.cipherPacketBufferState0002.writeCipheredByte(1, -4);
-          AccountCreationResultPanel.performAction1818(4792, 0);
+          AccountCreationResultPanel.flushOutgoingClientPackets(4792, 0);
         }
         NodeHashTable.performAction1498(80);
         if (byteArgument1 <= 69) {
@@ -146,9 +146,9 @@ final class LobbyListPane extends SceneWidget {
           this.sceneWidgetState0107 = new SceneWidget(0L, sceneWidgetArgument5);
           this.sceneWidgetState0106.stringState0598 = stringArgument6;
           this.sceneWidgetState0107.stringState0598 = stringArgument7;
-          this.performAction1768(this.sceneWidgetPart008State0005, -16834);
-          this.performAction1768(this.sceneWidgetState0106, -16834);
-          this.performAction1768(this.sceneWidgetState0107, -16834);
+          this.addChild(this.sceneWidgetPart008State0005, -16834);
+          this.addChild(this.sceneWidgetState0106, -16834);
+          this.addChild(this.sceneWidgetState0107, -16834);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "s.<init>(" + longArgument1 + ',' + (sceneWidgetArgument2 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument3 != null ? "{...}" : "null") + ',' + (sceneWidgetPart006Argument4 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument5 != null ? "{...}" : "null") + ',' + (stringArgument6 != null ? "{...}" : "null") + ',' + (stringArgument7 != null ? "{...}" : "null") + ')');
         }

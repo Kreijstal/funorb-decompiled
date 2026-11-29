@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class SceneWidgetPart014 extends SceneWidget {
+final class LobbyContactRow extends SceneWidget {
     String stringState0603;
     SceneWidget sceneWidgetState0147;
     static int integerState0919;
@@ -89,7 +89,7 @@ final class SceneWidgetPart014 extends SceneWidget {
         }
     }
 
-    final static void performAction1781(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
+    final static void recolorGreenPixelsInClip(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
         RuntimeException caughtExceptionLocal1 = null;
         int integerLocal2 = 0;
         RuntimeException runtimeExceptionLocal3 = null;
@@ -165,7 +165,7 @@ final class SceneWidgetPart014 extends SceneWidget {
         booleanState0220 = null;
     }
 
-    final static int computeInteger1784(byte byteArgument1, int integerArgument2) {
+    final static int highestOneBit(byte byteArgument1, int integerArgument2) {
         int integerLocal1 = integerArgument2 >>> 1;
         integerLocal1 = integerLocal1 | integerLocal1 >>> 1;
         if (byteArgument1 <= -77) {
@@ -176,7 +176,7 @@ final class SceneWidgetPart014 extends SceneWidget {
           return integerArgument2 & ~integerLocal1;
         }
         HighscoreTableRequest mixedSupport068Local2 = (HighscoreTableRequest) null;
-        SceneWidgetPart014.writeHighscoreTableRequest((HighscoreTableRequest) null, -48, 106);
+        LobbyContactRow.writeHighscoreTableRequest((HighscoreTableRequest) null, -48, 106);
         integerLocal1 = integerLocal1 | integerLocal1 >>> 2;
         integerLocal1 = integerLocal1 | integerLocal1 >>> 4;
         integerLocal1 = integerLocal1 | integerLocal1 >>> 8;
@@ -184,7 +184,7 @@ final class SceneWidgetPart014 extends SceneWidget {
         return integerArgument2 & ~integerLocal1;
     }
 
-    SceneWidgetPart014() {
+    LobbyContactRow() {
         super(0L, (SceneWidget) null);
     }
 

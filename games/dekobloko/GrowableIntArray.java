@@ -43,7 +43,7 @@ final class GrowableIntArray {
               ComponentContainer.integerState0378 = stackIntegerLocal5;
               cipherPacketBufferLocal3.position = 0;
               MixedSupport049.performAction0587(GameTextResources.integerState0356, MixedSupport073.integerState0415, 17, SocketFactory.cipherPacketBufferState0002, BufferedSocket.integerState0662);
-              AccountCreationResultPanel.performAction1818(4792, -1);
+              AccountCreationResultPanel.flushOutgoingClientPackets(4792, -1);
             } catch (java.io.IOException caughtParameterLocal7) {
               caughtExceptionLocal6 = caughtParameterLocal7;
               iOExceptionLocal4 = (IOException) (Object) caughtExceptionLocal6;

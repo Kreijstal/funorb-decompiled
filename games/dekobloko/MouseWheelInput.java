@@ -140,8 +140,8 @@ abstract class MouseWheelInput {
     abstract void attachToComponent(java.awt.Component componentArgument1, int integerArgument2);
 
     final static void performAction0671(int integerArgument1, boolean booleanArgument2) {
-        if (null != MixedSupport117.stringState0515) {
-          IconLabelWidget.drawMouseTooltip(MixedSupport117.stringState0515, -2);
+        if (null != PlayerMenuAndTooltipSupport.stringState0515) {
+          IconLabelWidget.drawMouseTooltip(PlayerMenuAndTooltipSupport.stringState0515, -2);
         }
         if (SceneWidget.mixedSupport099State0001 != null) {
           SceneWidget.mixedSupport099State0001.performAction1222((byte) 39, booleanArgument2);
@@ -150,7 +150,7 @@ abstract class MouseWheelInput {
         if (integerArgument1 != -1) {
           rawSoundState0009 = (RawSound) null;
           if (null != ChatHistoryAndReportState.sceneWidgetPart007State0001) {
-            ChatHistoryAndReportState.sceneWidgetPart007State0001.performAction1767(1141039778, booleanArgument2);
+            ChatHistoryAndReportState.sceneWidgetPart007State0001.drawWidgetInFullRaster(1141039778, booleanArgument2);
             GuestPlayConfirmationForm.performAction0956(booleanArgument2, -123);
             return;
           }
@@ -161,7 +161,7 @@ abstract class MouseWheelInput {
           GuestPlayConfirmationForm.performAction0956(booleanArgument2, -123);
           return;
         }
-        ChatHistoryAndReportState.sceneWidgetPart007State0001.performAction1767(1141039778, booleanArgument2);
+        ChatHistoryAndReportState.sceneWidgetPart007State0001.drawWidgetInFullRaster(1141039778, booleanArgument2);
         GuestPlayConfirmationForm.performAction0956(booleanArgument2, -123);
     }
 

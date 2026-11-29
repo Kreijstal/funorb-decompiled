@@ -263,7 +263,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         String stringLocal2 = null;
         int integerLocal3 = 0;
         int integerLocal4 = 0;
-        SceneWidgetPart014 sceneWidgetPart014Local5 = ComponentDecorator.computeSceneWidgetPart0141013(integerArgument1, booleanArgument2, (byte) 99);
+        LobbyContactRow sceneWidgetPart014Local5 = ComponentDecorator.computeSceneWidgetPart0141013(integerArgument1, booleanArgument2, (byte) 99);
         PlayerContextMenu mixedSupport099Local6;
         if (sceneWidgetPart014Local5 != null) {
           SceneWidget.mixedSupport099State0001.addLobbyPlayerActions(false, 29072);

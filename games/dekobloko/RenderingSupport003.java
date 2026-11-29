@@ -263,7 +263,7 @@ final class RenderingSupport003 {
         BirthDateTextFields.stringArrayState0032[21] = StartupArchiveLoadQueue.stringState0067;
         BirthDateTextFields.stringArrayState0032[11] = SceneWidgetNode.stringState0319;
         BirthDateTextFields.stringArrayState0032[7] = LoginCredentialKind.stringState0203;
-        BirthDateTextFields.stringArrayState0032[20] = MixedSupport053.stringState0222;
+        BirthDateTextFields.stringArrayState0032[20] = LobbyGameContextSupport.stringState0222;
         BirthDateTextFields.stringArrayState0032[19] = UsernameLoginCredentials.stringState0624;
         BirthDateTextFields.stringArrayState0032[6] = VerticalScrollbar.stringState0277;
         BirthDateTextFields.stringArrayState0032[13] = MixedSupport139.stringState0593;

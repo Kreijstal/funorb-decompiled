@@ -25,7 +25,7 @@ final class MixedSupport122 {
     }
 
     final static void updateInGameMenuInput(int integerArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4, boolean booleanArgument5, boolean booleanArgument6, boolean booleanArgument7, int integerArgument8, int integerArgument9, int integerArgument10, int integerArgument11, byte byteArgument12, int integerArgument13, boolean booleanArgument14) {
-        MixedSupport117.stringState0515 = null;
+        PlayerMenuAndTooltipSupport.stringState0515 = null;
         UiComponent.performAction0227(116);
         booleanArgument14 = BucketBoard.handleInGameDialogInput(integerArgument9, -121, integerArgument2, integerArgument11, booleanArgument14, integerArgument10, integerArgument4);
         StandardContentDialog.performAction1240(booleanArgument6, integerArgument13, integerArgument8, booleanArgument7, booleanArgument14, booleanArgument3, booleanArgument5, -1, integerArgument1, integerArgument11);
@@ -33,10 +33,10 @@ final class MixedSupport122 {
         if (byteArgument12 <= 42) {
           stringState0530 = (String) null;
         } else {
-          AccountRegistrationPanel.performAction1593(integerArgument9, booleanArgument14, 0, integerArgument13);
+          AccountRegistrationPanel.updateBottomChatPanel(integerArgument9, booleanArgument14, 0, integerArgument13);
           return;
         }
-        AccountRegistrationPanel.performAction1593(integerArgument9, booleanArgument14, 0, integerArgument13);
+        AccountRegistrationPanel.updateBottomChatPanel(integerArgument9, booleanArgument14, 0, integerArgument13);
     }
 
     final static void performAction1603(int integerArgument1, boolean booleanArgument2) {

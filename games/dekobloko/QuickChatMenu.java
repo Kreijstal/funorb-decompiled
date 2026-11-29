@@ -171,7 +171,7 @@ final class QuickChatMenu extends SceneWidget {
         int integerLocal4;
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         this.integerState0323 = this.integerState0321 + integerArgument1 * 2;
-        this.performAction1764(this.integerState0323, 0, -this.integerState0326 + integerArgument3, this.integerState0326, integerArgument2);
+        this.setBoundsAndResetScroll(this.integerState0323, 0, -this.integerState0326 + integerArgument3, this.integerState0326, integerArgument2);
         if (byteArgument5 != -18) {
           this.integerState0326 = 30;
         }
@@ -237,13 +237,13 @@ final class QuickChatMenu extends SceneWidget {
         }
         if (SceneWidget.mixedSupport099State0001 != null &&
           SceneWidget.mixedSupport099State0001.pollContextMenuDismissal(byteArgument4 - 72)) {
-          AccountRegistrationPanel.performAction1598((byte) -125);
+          AccountRegistrationPanel.closePlayerContextMenu((byte) -125);
           return true;
         }
         if (ChatHistoryAndReportState.sceneWidgetPart007State0001 != null &&
           ChatHistoryAndReportState.sceneWidgetPart007State0001.pollReportKeyboardDismissal(false)) {
           ChatHistoryAndReportState.sceneWidgetPart007State0001 = null;
-          AccountRegistrationPanel.performAction1598((byte) -97);
+          AccountRegistrationPanel.closePlayerContextMenu((byte) -97);
           return true;
         }
         if (LobbyRoomRow.dispatchPlayerNamePromptKey((byte) 119)) {
@@ -316,7 +316,7 @@ final class QuickChatMenu extends SceneWidget {
               objectLocal21 = NetworkArchiveRequestManager.rgbSpriteState0044;
             }
             this.sceneWidgetPart009ArrayState0002[integerLocal1] = new IconLabelWidget(0L, sceneWidgetArgument3, (SceneWidget) null, sceneWidgetArgument4, (RgbSprite) (objectLocal21), stringArrayArgument7[integerLocal1]);
-            this.performAction1768(this.sceneWidgetPart009ArrayState0002[integerLocal1], -16834);
+            this.addChild(this.sceneWidgetPart009ArrayState0002[integerLocal1], -16834);
             integerLocal22 = bitmapFontLocal23.stringWidth(stringArrayArgument7[integerLocal1]);
             if (integerLocal22 > this.integerState0321) {
               this.integerState0321 = integerLocal22;

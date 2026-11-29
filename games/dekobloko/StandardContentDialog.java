@@ -18,14 +18,14 @@ final class StandardContentDialog extends ContentTransitionDialog {
         try {
           super.replaceContent(uiComponentArgument1, (byte) 31);
           if (byteArgument2 < 10) {
-            StandardContentDialog.computeBoolean1242(39);
+            StandardContentDialog.isOfflineMode(39);
           }
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ph.T(" + (uiComponentArgument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ')');
         }
     }
 
-    final static boolean computeBoolean1242(int integerArgument1) {
+    final static boolean isOfflineMode(int integerArgument1) {
         if (integerArgument1 != -30146) {
           StandardContentDialog.performAction1240(false, -84, 71, true, false, false, false, -53, -127, 124);
           return MixedSupport134.booleanState0194;
@@ -63,7 +63,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (booleanArgument6) {
           MixedSupport139.integerState0857 = RichTextLayout.integerState0162;
-          MixedSupport054.performAction0636(booleanArgument6, -1843);
+          LobbyPanelTransitions.advanceLobbyPanelTransitions(booleanArgument6, -1843);
           if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
             QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
           }
@@ -90,7 +90,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             GameplayControls.integerState0859 == SoftwareRaster.integerState0284) {
             if (!booleanArgument6) {
               MixedSupport139.integerState0857 = (-640 + AccountCreationResultPanel.integerState0934) / 2;
-              MixedSupport054.performAction0636(booleanArgument6, -1843);
+              LobbyPanelTransitions.advanceLobbyPanelTransitions(booleanArgument6, -1843);
               if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
                 QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
               }
@@ -114,7 +114,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
               }
             } else {
               MixedSupport139.integerState0857 = RichTextLayout.integerState0162;
-              MixedSupport054.performAction0636(booleanArgument6, -1843);
+              LobbyPanelTransitions.advanceLobbyPanelTransitions(booleanArgument6, -1843);
               if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
                 QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
               }
@@ -152,7 +152,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
                 } else {
                   MixedSupport139.integerState0857 = (-640 + AccountCreationResultPanel.integerState0934) / 2;
                 }
-                MixedSupport054.performAction0636(booleanArgument6, -1843);
+                LobbyPanelTransitions.advanceLobbyPanelTransitions(booleanArgument6, -1843);
                 if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
                   QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
                 }
@@ -186,7 +186,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           if (!booleanArgument6) {
             MixedSupport139.integerState0857 = (-640 + AccountCreationResultPanel.integerState0934) / 2;
-            MixedSupport054.performAction0636(booleanArgument6, -1843);
+            LobbyPanelTransitions.advanceLobbyPanelTransitions(booleanArgument6, -1843);
             if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
               QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
             }
@@ -210,7 +210,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             }
           } else {
             MixedSupport139.integerState0857 = RichTextLayout.integerState0162;
-            MixedSupport054.performAction0636(booleanArgument6, -1843);
+            LobbyPanelTransitions.advanceLobbyPanelTransitions(booleanArgument6, -1843);
             if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
               QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
               MixedSupport121.sceneWidgetState0117.integerState0916 = 1;

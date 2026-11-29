@@ -233,14 +233,14 @@ final class WidgetStateStyle {
             if (DebouncedFieldValidator.mixedSupport132State0001 == StandardContentDialog.mixedSupport132State0009) {
               if (booleanArgument6) {
                 stringLocal26 = (String) null;
-                SceneWidgetPart014.mixedSupport043State0001 = LevelProgressStateRequest.createLoginCredentialPayload(GameAssets.longState0046, stringArgument3, false, (String) null, 0);
+                LobbyContactRow.mixedSupport043State0001 = LevelProgressStateRequest.createLoginCredentialPayload(GameAssets.longState0046, stringArgument3, false, (String) null, 0);
               } else {
-                SceneWidgetPart014.mixedSupport043State0001 = MouseWheelInput.createLoginPayloadForIdentifier(false, stringArgument3, stringArgument1, 9507);
+                LobbyContactRow.mixedSupport043State0001 = MouseWheelInput.createLoginPayloadForIdentifier(false, stringArgument3, stringArgument1, 9507);
               }
               SocketFactory.cipherPacketBufferState0002.position = 0;
               SocketFactory.cipherPacketBufferState0002.writeByte(true, 14);
-              SocketFactory.cipherPacketBufferState0002.writeByte(true, SceneWidgetPart014.mixedSupport043State0001.getLoginCredentialKind(byteArgument4 ^ 37).integerState0261);
-              AccountCreationResultPanel.performAction1818(4792, -1);
+              SocketFactory.cipherPacketBufferState0002.writeByte(true, LobbyContactRow.mixedSupport043State0001.getLoginCredentialKind(byteArgument4 ^ 37).integerState0261);
+              AccountCreationResultPanel.flushOutgoingClientPackets(4792, -1);
               StandardContentDialog.mixedSupport132State0009 = SoftwareFramebuffer.mixedSupport132State0011;
             }
             if (StandardContentDialog.mixedSupport132State0009 == SoftwareFramebuffer.mixedSupport132State0011 &&
@@ -263,7 +263,7 @@ final class WidgetStateStyle {
               MixedSupport098.computeBoolean1219(25973, 8)) {
               Sprite.longState0027 = LabeledWidgetContainer.cipherPacketBufferState0001.readLong((byte) -108);
               LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;
-              PlayerNameAvailabilityValidator.buildLoginRequest(booleanArgument6, SceneWidgetPart014.mixedSupport043State0001, integerArgument5, (byte) 127, booleanArgument2);
+              PlayerNameAvailabilityValidator.buildLoginRequest(booleanArgument6, LobbyContactRow.mixedSupport043State0001, integerArgument5, (byte) 127, booleanArgument2);
               StandardContentDialog.mixedSupport132State0009 = MixedSupport087.mixedSupport132State0007;
             }
             boolean frameRemainderLocal31 = true;
@@ -332,8 +332,8 @@ final class WidgetStateStyle {
               MixedSupport051.stringState0212 = ComponentContainer.normalizeAccountName(charSequenceLocal27, (byte) 2);
               GameDomainSupport001.integerState0052 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -49);
               StandardContentDialog.mixedSupport132State0009 = SoftwareFramebuffer.mixedSupport132State0012;
-              if (SceneWidgetPart014.mixedSupport043State0001.getLoginCredentialKind(18) != StartupArchiveLoadStep.mixedSupport048State0002) {
-                if (SceneWidgetPart014.mixedSupport043State0001.getLoginCredentialKind(18) == MusicTrack.mixedSupport048State0003) {
+              if (LobbyContactRow.mixedSupport043State0001.getLoginCredentialKind(18) != StartupArchiveLoadStep.mixedSupport048State0002) {
+                if (LobbyContactRow.mixedSupport043State0001.getLoginCredentialKind(18) == MusicTrack.mixedSupport048State0003) {
                   RenderingSupport003.mixedSupport061State0002.rememberLoginMethod(-117, DraggableWidgetContainer.computeApplet1485(25144));
                 }
               } else {
@@ -389,7 +389,7 @@ final class WidgetStateStyle {
             }
             if (GameSession.bufferedSocketState0002 == null) {
               if (VerticalScrollbar.booleanState0083) {
-                if (MixedSupport117.computeLong1528(-1) <= 30000L) {
+                if (PlayerMenuAndTooltipSupport.computeLong1528(-1) <= 30000L) {
                   EditableTextField.stringState0483 = MatchingFieldValidator.stringState0470;
                 } else {
                   EditableTextField.stringState0483 = SectorCacheStore.stringState0311;

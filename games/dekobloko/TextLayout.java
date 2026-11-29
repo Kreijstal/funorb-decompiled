@@ -181,7 +181,7 @@ abstract class TextLayout {
           return QuickChatHelpPanel.stringState0058;
         }
         if (!StandardContentDialog.resourceArchiveState0016.tryLoadAllGroups(false)) {
-          return MixedSupport010.stringState0048 + " - " + StandardContentDialog.resourceArchiveState0016.getArchiveLoadPercent((byte) -61) + "%";
+          return ClientThemeSetup.stringState0048 + " - " + StandardContentDialog.resourceArchiveState0016.getArchiveLoadPercent((byte) -61) + "%";
         }
         return TextFieldValidator.stringState0633;
     }

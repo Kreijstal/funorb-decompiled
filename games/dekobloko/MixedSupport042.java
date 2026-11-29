@@ -87,7 +87,7 @@ final class MixedSupport042 {
         int integerLocal4 = 0;
         int integerLocal5 = 0;
         try {
-          MixedSupport117.performAction1526(sceneWidgetPart012Argument2.stringState0532, (int[]) null, 89, sceneWidgetPart008Argument3, sceneWidgetPart012Argument2, sceneWidgetPart012Argument2.stringState0534, sceneWidgetPart012Argument2.longState0048, -1, -1);
+          PlayerMenuAndTooltipSupport.createPlayerContextMenuWithIntegerArgument(sceneWidgetPart012Argument2.stringState0532, (int[]) null, 89, sceneWidgetPart008Argument3, sceneWidgetPart012Argument2, sceneWidgetPart012Argument2.stringState0534, sceneWidgetPart012Argument2.longState0048, -1, -1);
           SceneWidget.mixedSupport099State0001.addLobbyPlayerActions(true, 29072);
           SceneWidget.mixedSupport099State0001.addPlayerContactActions(0, (byte) -43, (int[]) null);
           if (integerArgument6 >= -53) {

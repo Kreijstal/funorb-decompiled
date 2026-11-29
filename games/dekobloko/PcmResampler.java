@@ -162,7 +162,7 @@ final class PcmResampler {
             PcmResampler.computeString0784((String) null, 71, (byte) -56);
           }
           if (3 == integerArgument2) {
-            stackStringLocal3 = NodeHashTableIterator.substituteIndexedPlaceholders(83, MixedSupport010.stringState0046, new String[]{stringArgument1});
+            stackStringLocal3 = NodeHashTableIterator.substituteIndexedPlaceholders(83, ClientThemeSetup.stringState0046, new String[]{stringArgument1});
             return stackStringLocal3;
           }
           if (integerArgument2 == 4) {

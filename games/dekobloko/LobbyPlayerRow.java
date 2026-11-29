@@ -158,20 +158,20 @@ final class LobbyPlayerRow extends SceneWidget {
         }
         AppletPageNavigation.sceneWidgetState0003 = new SceneWidget(0L, (SceneWidget) null);
         if (!ChatHistoryAndReportState.booleanState0133) {
-          AppletPageNavigation.sceneWidgetState0003.performAction1768(AbstractSprite.sceneWidgetState0039, -16834);
+          AppletPageNavigation.sceneWidgetState0003.addChild(AbstractSprite.sceneWidgetState0039, -16834);
           DisplayMode.mixedSupport006State0001 = new LobbySocialTabs(MixedSupport127.stringState0554, AppletPageNavigation.sceneWidgetState0003);
           ValidationStatusIcon.sceneWidgetState0035 = new SceneWidget(0L, (SceneWidget) null);
-          ValidationStatusIcon.sceneWidgetState0035.performAction1768(DisplayMode.mixedSupport006State0001.sceneWidgetPart011State0001, -16834);
-          ValidationStatusIcon.sceneWidgetState0035.performAction1768(IterableNodeCollection.sceneWidgetState0126, -16834);
+          ValidationStatusIcon.sceneWidgetState0035.addChild(DisplayMode.mixedSupport006State0001.sceneWidgetPart011State0001, -16834);
+          ValidationStatusIcon.sceneWidgetState0035.addChild(IterableNodeCollection.sceneWidgetState0126, -16834);
           BirthDateChatEnableForm.performAction1048(5);
           return;
         }
-        AppletPageNavigation.sceneWidgetState0003.performAction1768(DirectByteStorage.sceneWidgetState0034, -16834);
-        AppletPageNavigation.sceneWidgetState0003.performAction1768(AbstractSprite.sceneWidgetState0039, -16834);
+        AppletPageNavigation.sceneWidgetState0003.addChild(DirectByteStorage.sceneWidgetState0034, -16834);
+        AppletPageNavigation.sceneWidgetState0003.addChild(AbstractSprite.sceneWidgetState0039, -16834);
         DisplayMode.mixedSupport006State0001 = new LobbySocialTabs(MixedSupport127.stringState0554, AppletPageNavigation.sceneWidgetState0003);
         ValidationStatusIcon.sceneWidgetState0035 = new SceneWidget(0L, (SceneWidget) null);
-        ValidationStatusIcon.sceneWidgetState0035.performAction1768(DisplayMode.mixedSupport006State0001.sceneWidgetPart011State0001, -16834);
-        ValidationStatusIcon.sceneWidgetState0035.performAction1768(IterableNodeCollection.sceneWidgetState0126, -16834);
+        ValidationStatusIcon.sceneWidgetState0035.addChild(DisplayMode.mixedSupport006State0001.sceneWidgetPart011State0001, -16834);
+        ValidationStatusIcon.sceneWidgetState0035.addChild(IterableNodeCollection.sceneWidgetState0126, -16834);
         BirthDateChatEnableForm.performAction1048(5);
     }
 

@@ -22,7 +22,7 @@ final class BufferedImageRasterBuffer extends Framebuffer {
           writableRasterLocal3 = java.awt.image.Raster.createWritableRaster(((java.awt.image.ColorModel) ((Object) directColorModelLocal2)).createCompatibleSampleModel(this.integerState0190, this.integerState0191), (java.awt.image.DataBuffer) ((Object) dataBufferIntLocal1), (java.awt.Point) null);
           this.imageState0001 = (java.awt.Image) ((Object) new java.awt.image.BufferedImage((java.awt.image.ColorModel) ((Object) directColorModelLocal2), writableRasterLocal3, false, new Hashtable()));
           this.componentState0003 = componentArgument4;
-          this.performAction0420((byte) -97);
+          this.bindFramebufferRaster((byte) -97);
           return;
         }
         java.awt.Graphics graphicsLocal7 = (java.awt.Graphics) null;
@@ -35,7 +35,7 @@ final class BufferedImageRasterBuffer extends Framebuffer {
         writableRasterLocal6 = java.awt.image.Raster.createWritableRaster(((java.awt.image.ColorModel) ((Object) directColorModelLocal5)).createCompatibleSampleModel(this.integerState0190, this.integerState0191), (java.awt.image.DataBuffer) ((Object) dataBufferIntLocal4), (java.awt.Point) null);
         this.imageState0001 = (java.awt.Image) ((Object) new java.awt.image.BufferedImage((java.awt.image.ColorModel) ((Object) directColorModelLocal5), writableRasterLocal6, false, new Hashtable()));
         this.componentState0003 = componentArgument4;
-        this.performAction0420((byte) -97);
+        this.bindFramebufferRaster((byte) -97);
     }
 
     final void drawFramebuffer(byte byteArgument1, java.awt.Graphics graphicsArgument2, int integerArgument3, int integerArgument4) {

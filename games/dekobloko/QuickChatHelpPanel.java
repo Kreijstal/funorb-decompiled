@@ -60,23 +60,23 @@ final class QuickChatHelpPanel extends SceneWidget {
             if (integerLocal23 > integerLocal20) {
               integerLocal20 = integerLocal23;
             }
-            sceneWidgetLocal21.performAction1764(65, 0, integerLocal19, 15, 20);
-            sceneWidgetLocal22.performAction1764(640, 0, integerLocal19, 15, 90);
-            sceneWidgetLocal17.performAction1768(sceneWidgetLocal21, -16834);
-            sceneWidgetLocal17.performAction1768(sceneWidgetLocal22, -16834);
+            sceneWidgetLocal21.setBoundsAndResetScroll(65, 0, integerLocal19, 15, 20);
+            sceneWidgetLocal22.setBoundsAndResetScroll(640, 0, integerLocal19, 15, 90);
+            sceneWidgetLocal17.addChild(sceneWidgetLocal21, -16834);
+            sceneWidgetLocal17.addChild(sceneWidgetLocal22, -16834);
             integerLocal19 += 30;
           }
-          sceneWidgetLocal24.performAction1764(20 + integerLocal20 + 90, 0, 0, 24, 0);
+          sceneWidgetLocal24.setBoundsAndResetScroll(20 + integerLocal20 + 90, 0, 0, 24, 0);
           integerLocal19 += 15;
-          this.performAction1764(sceneWidgetLocal24.integerState0896, 0, 100, integerLocal19 + sceneWidgetLocal24.integerState0915, 100);
-          this.sceneWidgetState0007.performAction1764(15, 0, 5, 15, sceneWidgetLocal24.integerState0896 - 20);
-          sceneWidgetLocal17.performAction1764(this.integerState0896, 0, sceneWidgetLocal24.integerState0915, this.integerState0915 - sceneWidgetLocal24.integerState0915, 0);
-          sceneWidgetLocal18.performAction1764(this.integerState0896, 0, 20, 15, 0);
+          this.setBoundsAndResetScroll(sceneWidgetLocal24.integerState0896, 0, 100, integerLocal19 + sceneWidgetLocal24.integerState0915, 100);
+          this.sceneWidgetState0007.setBoundsAndResetScroll(15, 0, 5, 15, sceneWidgetLocal24.integerState0896 - 20);
+          sceneWidgetLocal17.setBoundsAndResetScroll(this.integerState0896, 0, sceneWidgetLocal24.integerState0915, this.integerState0915 - sceneWidgetLocal24.integerState0915, 0);
+          sceneWidgetLocal18.setBoundsAndResetScroll(this.integerState0896, 0, 20, 15, 0);
           sceneWidgetLocal17.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(2105376, -20982, 3, sceneWidgetLocal17.integerState0915, 8421504, 11579568);
-          sceneWidgetLocal24.performAction1768(this.sceneWidgetState0007, -16834);
-          sceneWidgetLocal17.performAction1768(sceneWidgetLocal18, -16834);
-          this.performAction1768(sceneWidgetLocal24, -16834);
-          this.performAction1768(sceneWidgetLocal17, -16834);
+          sceneWidgetLocal24.addChild(this.sceneWidgetState0007, -16834);
+          sceneWidgetLocal17.addChild(sceneWidgetLocal18, -16834);
+          this.addChild(sceneWidgetLocal24, -16834);
+          this.addChild(sceneWidgetLocal17, -16834);
           this.integerState0890 = -(this.integerState0896 >> 1) + 320;
           integerLocal25 = -(this.integerState0915 >> 1) + 240;
           return;
@@ -132,7 +132,7 @@ final class QuickChatHelpPanel extends SceneWidget {
           QuickChatHelpPanel.splitAnimatedTileRegions((byte) 4, 96, (NodeDeque) null);
         }
         boolean frameRemainderLocal3 = true;
-        this.performAction1772(false, true);
+        this.updateWidgetTreeInput(false, true);
         if ((QuickChatMenu.integerState0328 == 0 ||
           this.integerState0891 != 0) && this.sceneWidgetState0007.integerState0891 == 0) {
           stackBooleanLocal2 = false;

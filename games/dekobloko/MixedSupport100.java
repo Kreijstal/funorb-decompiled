@@ -15,12 +15,12 @@ final class MixedSupport100 {
         Boolean booleanLocal2;
         if (integerArgument1 != 24994) {
           stringState0420 = (String) null;
-          booleanLocal1 = SceneWidgetPart014.booleanState0220;
-          SceneWidgetPart014.booleanState0220 = null;
+          booleanLocal1 = LobbyContactRow.booleanState0220;
+          LobbyContactRow.booleanState0220 = null;
           return booleanLocal1;
         }
-        booleanLocal2 = SceneWidgetPart014.booleanState0220;
-        SceneWidgetPart014.booleanState0220 = null;
+        booleanLocal2 = LobbyContactRow.booleanState0220;
+        LobbyContactRow.booleanState0220 = null;
         return booleanLocal2;
     }
 

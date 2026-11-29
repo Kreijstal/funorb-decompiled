@@ -82,7 +82,7 @@ final class MultiplayerRankingResponses {
             integerLocal13 = 0;
             integerLocal14 = 0;
             while (integerLocal12 > integerLocal13) {
-              integerLocal15 = MixedSupport017.integerArrayState0022[integerLocal13];
+              integerLocal15 = LobbyPanelRenderer.integerArrayState0022[integerLocal13];
               stringArrayArrayLocal10[0][integerLocal14] = ResizableModalDialog.stringArrayState0046[integerLocal15];
               integerArrayArrayLocal11[0][integerLocal14 * 4] = ArchiveIndex.integerArrayState0012[integerLocal15];
               integerArrayArrayLocal11[0][1 + integerLocal14 * 4] = AppletSessionCookie.integerArrayState0173[integerLocal15];
@@ -100,7 +100,7 @@ final class MultiplayerRankingResponses {
             integerLocal17 = 0;
             integerLocal21 = integerLocal17;
             while (integerLocal12 > integerLocal20) {
-              integerLocal22 = MixedSupport017.integerArrayState0022[integerLocal20 + integerLocal8];
+              integerLocal22 = LobbyPanelRenderer.integerArrayState0022[integerLocal20 + integerLocal8];
               stringArrayArrayLocal10[1][integerLocal17] = ResizableModalDialog.stringArrayState0046[integerLocal22];
               integerArrayArrayLocal11[1][integerLocal17 * 4] = ArchiveIndex.integerArrayState0012[integerLocal22];
               integerArrayArrayLocal11[1][1 + 4 * integerLocal17] = AppletSessionCookie.integerArrayState0173[integerLocal22];

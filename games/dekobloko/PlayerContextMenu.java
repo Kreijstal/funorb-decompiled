@@ -67,11 +67,11 @@ final class PlayerContextMenu {
 
     final void performAction1222(byte byteArgument1, boolean booleanArgument2) {
         if (byteArgument1 >= 25) {
-          this.sceneWidgetPart002State0002.performAction1767(1141039778, booleanArgument2);
+          this.sceneWidgetPart002State0002.drawWidgetInFullRaster(1141039778, booleanArgument2);
           return;
         }
         this.performAction1222((byte) 114, true);
-        this.sceneWidgetPart002State0002.performAction1767(1141039778, booleanArgument2);
+        this.sceneWidgetPart002State0002.drawWidgetInFullRaster(1141039778, booleanArgument2);
     }
 
     private final boolean dispatchLobbyContextAction(int integerArgument1, boolean booleanArgument2, int integerArgument3) {
@@ -472,7 +472,7 @@ final class PlayerContextMenu {
         RuntimeException caughtExceptionLocal4 = null;
         String stringLocal5 = null;
         RuntimeException runtimeExceptionLocal6 = null;
-        SceneWidgetPart014 sceneWidgetPart014Local7 = null;
+        LobbyContactRow sceneWidgetPart014Local7 = null;
         int integerLocal8 = 0;
         int[] integerArrayLocal9 = null;
         String stringLocal10 = null;
@@ -510,7 +510,7 @@ final class PlayerContextMenu {
                 if (!PacketBuffer.booleanState0228) {
                   this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(125, DialWidget.stringState0024, new String[]{stringLocal10}), 8, 89);
                 }
-                this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(124, MixedSupport143.stringState0601, new String[]{stringLocal10}), 18, 80);
+                this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(124, QuickChatAndWidgetSupport.stringState0601, new String[]{stringLocal10}), 18, 80);
                 if (integerArrayArgument3 != null) {
                   this.integerArrayState0181 = integerArrayArgument3;
                   this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(99, AccountValidationRequest.stringState0523, new String[]{stringLocal10}), 19, byteArgument2 + 140);

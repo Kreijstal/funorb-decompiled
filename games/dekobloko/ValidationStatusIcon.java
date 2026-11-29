@@ -150,14 +150,14 @@ final class ValidationStatusIcon extends InteractiveComponent {
         }
     }
 
-    final static SceneWidgetPart014 computeSceneWidgetPart0140551(int integerArgument1, String stringArgument2) {
+    final static LobbyContactRow computeSceneWidgetPart0140551(int integerArgument1, String stringArgument2) {
         String stringLocal1 = null;
-        SceneWidgetPart014 sceneWidgetPart014Local2 = null;
+        LobbyContactRow sceneWidgetPart014Local2 = null;
         String stringLocal3 = null;
         int integerLocal4 = 0;
         CharSequence charSequenceLocal5 = null;
         CharSequence charSequenceLocal6 = null;
-        SceneWidgetPart014 stackSceneWidgetPart014Local7 = null;
+        LobbyContactRow stackSceneWidgetPart014Local7 = null;
         RuntimeException stackRuntimeExceptionLocal8 = null;
         StringBuilder stackStringBuilderLocal9 = null;
         String stackStringLocal10 = null;
@@ -165,7 +165,7 @@ final class ValidationStatusIcon extends InteractiveComponent {
         RuntimeException runtimeExceptionLocal12 = null;
         integerLocal4 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          if (null == MixedSupport054.secondaryNodeHashTableState0001) {
+          if (null == LobbyPanelTransitions.secondaryNodeHashTableState0001) {
             return null;
           }
           charSequenceLocal5 = (CharSequence) ((Object) stringArgument2);
@@ -176,7 +176,7 @@ final class ValidationStatusIcon extends InteractiveComponent {
           if (integerArgument1 != -3805) {
             ValidationStatusIcon.clearStaticReferences(106);
           }
-          sceneWidgetPart014Local2 = (SceneWidgetPart014) (MixedSupport054.secondaryNodeHashTableState0001.get(24710, (long)stringLocal1.hashCode()));
+          sceneWidgetPart014Local2 = (LobbyContactRow) (LobbyPanelTransitions.secondaryNodeHashTableState0001.get(24710, (long)stringLocal1.hashCode()));
           while (sceneWidgetPart014Local2 != null) {
             charSequenceLocal6 = (CharSequence) ((Object) sceneWidgetPart014Local2.stringState0606);
             stringLocal3 = ComponentContainer.normalizeAccountName(charSequenceLocal6, (byte) 2);
@@ -187,7 +187,7 @@ final class ValidationStatusIcon extends InteractiveComponent {
               stackSceneWidgetPart014Local7 = sceneWidgetPart014Local2;
               return stackSceneWidgetPart014Local7;
             }
-            sceneWidgetPart014Local2 = (SceneWidgetPart014) (MixedSupport054.secondaryNodeHashTableState0001.nextWithSameKey(-17713));
+            sceneWidgetPart014Local2 = (LobbyContactRow) (LobbyPanelTransitions.secondaryNodeHashTableState0001.nextWithSameKey(-17713));
           }
           return null;
         } catch (java.lang.RuntimeException caughtParameterLocal13) {

@@ -215,7 +215,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
             return stackIntegerLocal2;
           }
           if (StandardContentDialog.mixedSupport132State0009 == DebouncedFieldValidator.mixedSupport132State0001) {
-            SceneWidgetPart014.booleanState0220 = null;
+            LobbyContactRow.booleanState0220 = null;
             SocketFactory.cipherPacketBufferState0002.position = 0;
             if (stringArgument7 == null) {
               ObjectCacheEntry.packetBufferState0008.position = 0;
@@ -268,7 +268,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
               MatchingFieldValidator.writeEncryptedBuffer(AnimatedTileRegion.bigIntegerState0004, RichTextLayout.bigIntegerState0001, SocketFactory.cipherPacketBufferState0002, ObjectCacheEntry.packetBufferState0008, 0);
               SocketFactory.cipherPacketBufferState0002.writeLengthShort(true, -integerLocal27 + SocketFactory.cipherPacketBufferState0002.position);
             }
-            AccountCreationResultPanel.performAction1818(4792, -1);
+            AccountCreationResultPanel.flushOutgoingClientPackets(4792, -1);
             StandardContentDialog.mixedSupport132State0009 = GameTextResources.mixedSupport132State0003;
           }
           if (GameTextResources.mixedSupport132State0003 == StandardContentDialog.mixedSupport132State0009 &&
@@ -290,7 +290,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
               }
               if (99 == integerLocal39) {
                 MixedSupport098.computeBoolean1219(25973, ObjectCacheEntry.computeInteger1729(1));
-                SceneWidgetPart014.booleanState0220 = new Boolean(MixedSupport033.readAccountResponseFlag(LabeledWidgetContainer.cipherPacketBufferState0001, 19));
+                LobbyContactRow.booleanState0220 = new Boolean(MixedSupport033.readAccountResponseFlag(LabeledWidgetContainer.cipherPacketBufferState0001, 19));
                 LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;
               } else {
                 QuickChatPhraseArchive.integerState0759 = -1;
@@ -333,7 +333,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
           }
           if (null == GameSession.bufferedSocketState0002) {
             if (VerticalScrollbar.booleanState0083) {
-              if (30000L < MixedSupport117.computeLong1528(-1)) {
+              if (30000L < PlayerMenuAndTooltipSupport.computeLong1528(-1)) {
                 EditableTextField.stringState0483 = SectorCacheStore.stringState0311;
               } else {
                 EditableTextField.stringState0483 = MatchingFieldValidator.stringState0470;
@@ -693,7 +693,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
               }
               stringLocal10 = stringLocal10 + stringArgument3;
             }
-            CacheWorkQueue.performAction0741(18239, stringLocal10);
+            CacheWorkQueue.logClientError(18239, stringLocal10);
             stringLocal10 = HashNode.computeString0147(0, stringLocal10, "%3a", ":");
             stringLocal10 = HashNode.computeString0147(integerArgument2 - 16408, stringLocal10, "%40", "@");
             stringLocal10 = HashNode.computeString0147(integerArgument2 ^ integerArgument2, stringLocal10, "%26", "&");
@@ -705,7 +705,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
             stackURLLocal2 = null;
             stackURLLocal3 = null;
             stackURLLocal4 = MixedSupport122.appletState0002.getCodeBase();
-            stackStringBuilderLocal5 = new StringBuilder().append("clienterror.ws?c=").append(SceneWidgetPart014.integerState0919).append("&u=");
+            stackStringBuilderLocal5 = new StringBuilder().append("clienterror.ws?c=").append(LobbyContactRow.integerState0919).append("&u=");
             if (Framebuffer.stringState0155 != null) {
               stackURLLocal6 = null;
               stackURLLocal7 = null;

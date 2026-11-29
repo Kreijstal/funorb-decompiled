@@ -30,7 +30,7 @@ final class MixedSupport098 {
         MultiplayerSessionState mixedSupport034Local6 = null;
         Object objectLocal7 = null;
         int integerLocal8 = 0;
-        MixedSupport053 mixedSupport053Local9 = null;
+        LobbyGameContextSupport mixedSupport053Local9 = null;
         CipherPacketBuffer cipherPacketBufferLocal10 = null;
         byte[] byteArrayLocal11 = null;
         integerLocal8 = DekoBlokoClient.obfuscationControl ? 1 : 0;
@@ -41,7 +41,7 @@ final class MixedSupport098 {
             sceneWidgetState0096 = (SceneWidget) null;
           }
           if (integerLocal3 == 0) {
-            mixedSupport053Local9 = (MixedSupport053) (NetworkSupport002.nodeDequeState0002.beginBackward((byte) 80));
+            mixedSupport053Local9 = (LobbyGameContextSupport) (NetworkSupport002.nodeDequeState0002.beginBackward((byte) 80));
             if (mixedSupport053Local9 == null) {
               NodeHashTable.performAction1498(67);
               return;
@@ -120,7 +120,7 @@ final class MixedSupport098 {
             if (integerLocal1 < 0) {
               NodeHashTable.performAction1498(69);
             } else {
-              if (MixedSupport117.computeLong1528(integerArgument1 - 25974) <= 30000L) {
+              if (PlayerMenuAndTooltipSupport.computeLong1528(integerArgument1 - 25974) <= 30000L) {
                 return false;
               }
               NodeHashTable.performAction1498(69);

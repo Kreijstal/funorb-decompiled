@@ -17,7 +17,7 @@ final class HighscorePlayerNameEntry {
         RuntimeException runtimeExceptionLocal1 = null;
         CipherPacketBuffer cipherPacketBufferLocal2 = null;
         int integerLocal3 = 0;
-        SceneWidgetPart014 sceneWidgetPart014Local4 = null;
+        LobbyContactRow sceneWidgetPart014Local4 = null;
         CharSequence charSequenceLocal5 = null;
         String stackStringLocal6 = null;
         String stackStringLocal7 = null;
@@ -277,7 +277,7 @@ final class HighscorePlayerNameEntry {
     }
 
     final static boolean computeBoolean1490(String stringArgument1, int integerArgument2, long longArgument3) {
-        SceneWidgetPart014 sceneWidgetPart014Local1 = null;
+        LobbyContactRow sceneWidgetPart014Local1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         boolean stackBooleanLocal3 = false;
         RuntimeException stackRuntimeExceptionLocal4 = null;

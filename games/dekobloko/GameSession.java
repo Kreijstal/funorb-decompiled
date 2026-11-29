@@ -1015,10 +1015,10 @@ final class GameSession {
           }
           integerLocal76 = stackBooleanLocal13 ? 1 : 0;
           if (integerLocal76 == 0) {
-            if (MixedSupport010.integerState0067 > 1) {
-              MenuBackgroundState.stringState0236 = NodeHashTableIterator.substituteIndexedPlaceholders(96, BirthDateValidator.stringState0445, new String[]{Integer.toString(MixedSupport010.integerState0067)});
+            if (ClientThemeSetup.integerState0067 > 1) {
+              MenuBackgroundState.stringState0236 = NodeHashTableIterator.substituteIndexedPlaceholders(96, BirthDateValidator.stringState0445, new String[]{Integer.toString(ClientThemeSetup.integerState0067)});
             } else {
-              if (MixedSupport010.integerState0067 != 1) {
+              if (ClientThemeSetup.integerState0067 != 1) {
                 MenuBackgroundState.stringState0236 = LobbyPlayerRow.stringState0531;
               } else {
                 MenuBackgroundState.stringState0236 = PlayerBoardUpdateQueue.stringState0324;
@@ -1729,13 +1729,13 @@ final class GameSession {
           integerLocal1 > 0) {
           if (this.booleanState0147) {
             LoginCredentialKind.mixedSupport072State0001 = new HighscoreSubmission(0, 65535, MixedSupport035.integerState0220, LoginPanel.integerState0275, EditableTextField.integerState0716, MixedSupport039.integerState0232, new int[]{8 * integerLocal1 + this.integerState0603});
-            if (!StandardContentDialog.computeBoolean1242(-30146)) {
+            if (!StandardContentDialog.isOfflineMode(-30146)) {
               NetworkArchiveRequestManager.enqueueHighscoreSubmission(3, (byte) 85, LoginCredentialKind.mixedSupport072State0001);
             }
             AppletNavigationContext.booleanState0065 = true;
           } else {
             LoginCredentialKind.mixedSupport072State0001 = new HighscoreSubmission(1, 65534, MixedSupport035.integerState0220, LoginPanel.integerState0275, EditableTextField.integerState0716, MixedSupport039.integerState0232, new int[]{this.integerState0600 + integerLocal1 * 256});
-            if (!StandardContentDialog.computeBoolean1242(-30146)) {
+            if (!StandardContentDialog.isOfflineMode(-30146)) {
               NetworkArchiveRequestManager.enqueueHighscoreSubmission(3, (byte) 85, LoginCredentialKind.mixedSupport072State0001);
             }
             RenderingSupport003.booleanState0056 = true;
@@ -3837,7 +3837,7 @@ final class GameSession {
                 booleanArgument1) {
                 stackIntegerLocal22 = 1;
               } else {
-                if (MixedSupport010.integerState0067 > 0) {
+                if (ClientThemeSetup.integerState0067 > 0) {
                   stackIntegerLocal22 = ((CipherPacketBuffer.integerState0799 & 16) == 0) ? 1 : 0;
                 } else {
                   stackIntegerLocal22 = 0;
@@ -4891,7 +4891,7 @@ final class GameSession {
                     integerLocal67 = (int)Math.floor((double)integerLocal60 * ((double)(integerLocal65 + 1) * doubleLocal48) + 0.5);
                     integerLocal68 = 8192 * returnedShapeLocal74.integerState0691 + integerLocal60 * (integerLocal64 - integerLocal58);
                     integerLocal69 = (int)Math.floor((double)integerLocal60 * ((double)(1 + integerLocal65) * doubleLocal53) * 256.0);
-                    MixedSupport054.performAction0635(114, integerLocal67, integerLocal66, integerLocal60, integerLocal69, integerLocal68);
+                    LobbyPanelTransitions.performAction0635(114, integerLocal67, integerLocal66, integerLocal60, integerLocal69, integerLocal68);
                   }
                 }
               }

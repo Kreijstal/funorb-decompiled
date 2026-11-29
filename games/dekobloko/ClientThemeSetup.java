@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport010 {
+final class ClientThemeSetup {
     static int integerState0066;
     static String stringState0046;
     static BitmapFont bitmapFontState0005;
@@ -10,24 +10,24 @@ final class MixedSupport010 {
     static String stringState0048;
     static String stringState0049;
 
-    final static NetworkSupport002 computeNetworkSupport0020142(boolean booleanArgument1) {
-        if (MixedSupport053.networkSupport002State0002 == null) {
-          MixedSupport053.networkSupport002State0002 = new NetworkSupport002();
-          MixedSupport053.networkSupport002State0002.performAction0179(13421772, MenuBackgroundState.bitmapFontState0015);
-          MixedSupport053.networkSupport002State0002.integerState0086 = 14;
-          MixedSupport053.networkSupport002State0002.bitmapFontState0008 = InterfaceSpriteThemeBuilder.bitmapFontState0006;
-          MixedSupport053.networkSupport002State0002.integerState0081 = 0;
-          MixedSupport053.networkSupport002State0002.integerState0085 = 5;
-          MixedSupport053.networkSupport002State0002.integerState0083 = 7697781;
-          MixedSupport053.networkSupport002State0002.integerState0087 = 2763306;
-          MixedSupport053.networkSupport002State0002.integerState0084 = 6;
-          MixedSupport053.networkSupport002State0002.integerState0082 = 4;
+    final static NetworkSupport002 getSharedUiTheme(boolean booleanArgument1) {
+        if (LobbyGameContextSupport.networkSupport002State0002 == null) {
+          LobbyGameContextSupport.networkSupport002State0002 = new NetworkSupport002();
+          LobbyGameContextSupport.networkSupport002State0002.performAction0179(13421772, MenuBackgroundState.bitmapFontState0015);
+          LobbyGameContextSupport.networkSupport002State0002.integerState0086 = 14;
+          LobbyGameContextSupport.networkSupport002State0002.bitmapFontState0008 = InterfaceSpriteThemeBuilder.bitmapFontState0006;
+          LobbyGameContextSupport.networkSupport002State0002.integerState0081 = 0;
+          LobbyGameContextSupport.networkSupport002State0002.integerState0085 = 5;
+          LobbyGameContextSupport.networkSupport002State0002.integerState0083 = 7697781;
+          LobbyGameContextSupport.networkSupport002State0002.integerState0087 = 2763306;
+          LobbyGameContextSupport.networkSupport002State0002.integerState0084 = 6;
+          LobbyGameContextSupport.networkSupport002State0002.integerState0082 = 4;
         }
         if (booleanArgument1) {
-          return MixedSupport053.networkSupport002State0002;
+          return LobbyGameContextSupport.networkSupport002State0002;
         }
         stringState0048 = (String) null;
-        return MixedSupport053.networkSupport002State0002;
+        return LobbyGameContextSupport.networkSupport002State0002;
     }
 
     public static void clearStaticReferences(byte byteArgument1) {
@@ -50,19 +50,19 @@ final class MixedSupport010 {
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           RasterViewport.syncRasterClip();
-          MixedSupport017.integerArrayState0023 = new int[260];
+          LobbyPanelRenderer.integerArrayState0023 = new int[260];
           if (integerArgument1 > -113) {
-            MixedSupport010.performAction0141(-59);
+            ClientThemeSetup.performAction0141(-59);
           }
           QuickChatPhrase.integerState0503 = 11;
           for (integerLocal1 = 0; 256 > integerLocal1; integerLocal1++) {
             doubleLocal2 = 15.0;
-            MixedSupport017.integerArrayState0023[integerLocal1] = (int)(255.0 * Math.pow((double)((float)integerLocal1 / 256.0f), doubleLocal2));
+            LobbyPanelRenderer.integerArrayState0023[integerLocal1] = (int)(255.0 * Math.pow((double)((float)integerLocal1 / 256.0f), doubleLocal2));
           }
           integerLocal4 = 256;
           integerLocal7 = integerLocal4;
-          while (MixedSupport017.integerArrayState0023.length > integerLocal4) {
-            MixedSupport017.integerArrayState0023[integerLocal4] = 255;
+          while (LobbyPanelRenderer.integerArrayState0023.length > integerLocal4) {
+            LobbyPanelRenderer.integerArrayState0023[integerLocal4] = 255;
             integerLocal4++;
           }
           return;
@@ -73,7 +73,7 @@ final class MixedSupport010 {
         }
     }
 
-    final static void performAction0143(byte[] byteArrayArgument1, int[] integerArrayArgument2, String[] stringArrayArgument3, byte[] byteArrayArgument4, int integerArgument5, String[][] stringArrayArrayArgument6, ResourceArchive resourceArchiveArgument7, int integerArgument8, int integerArgument9, ResourceArchive resourceArchiveArgument10, RgbSprite[][] rgbSpriteArrayArrayArgument11, RgbSprite[][] rgbSpriteArrayArrayArgument12, boolean booleanArgument13, ResourceArchive resourceArchiveArgument14, String[][] stringArrayArrayArgument15) {
+    final static void configureLobbyInterfaceResources(byte[] byteArrayArgument1, int[] integerArrayArgument2, String[] stringArrayArgument3, byte[] byteArrayArgument4, int integerArgument5, String[][] stringArrayArrayArgument6, ResourceArchive resourceArchiveArgument7, int integerArgument8, int integerArgument9, ResourceArchive resourceArchiveArgument10, RgbSprite[][] rgbSpriteArrayArrayArgument11, RgbSprite[][] rgbSpriteArrayArrayArgument12, boolean booleanArgument13, ResourceArchive resourceArchiveArgument14, String[][] stringArrayArrayArgument15) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;
@@ -102,7 +102,7 @@ final class MixedSupport010 {
         try {
           LobbyListPane.performAction1463(integerArgument9 ^ 25206, integerArgument5, rgbSpriteArrayArrayArgument12, byteArrayArgument4, rgbSpriteArrayArrayArgument11, integerArgument8, booleanArgument13, stringArrayArrayArgument15, integerArrayArgument2, byteArrayArgument1, resourceArchiveArgument7, (int[]) null, resourceArchiveArgument10, (IndexedSprite[]) null, stringArrayArgument3, stringArrayArrayArgument6, resourceArchiveArgument14);
           if (integerArgument9 != 25150) {
-            MixedSupport010.clearStaticReferences((byte) 118);
+            ClientThemeSetup.clearStaticReferences((byte) 118);
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal26) {

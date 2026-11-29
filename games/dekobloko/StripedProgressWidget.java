@@ -21,7 +21,7 @@ final class StripedProgressWidget extends UiComponent {
 
     final static void performAction1398(boolean booleanArgument1, int integerArgument2) {
         if (MixedSupport139.sceneWidgetPart004State0001 != null) {
-          MixedSupport139.sceneWidgetPart004State0001.performAction1767(1141039778, booleanArgument1);
+          MixedSupport139.sceneWidgetPart004State0001.drawWidgetInFullRaster(1141039778, booleanArgument1);
         }
         if (integerArgument2 != 4028) {
           StripedProgressWidget.performAction1398(false, 20);

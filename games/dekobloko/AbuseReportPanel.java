@@ -212,7 +212,7 @@ final class AbuseReportPanel extends SceneWidget {
         RuntimeException caughtExceptionLocal11 = null;
         try {
           sceneWidgetLocal1 = new SceneWidget(0L, sceneWidgetArgument1, 0, integerArgument2, integerArgument3, integerArgument5, stringArgument6);
-          sceneWidgetArgument4.performAction1768(sceneWidgetLocal1, -16834);
+          sceneWidgetArgument4.addChild(sceneWidgetLocal1, -16834);
           integerArgument2 += 32;
           stackIntegerLocal3 = integerArgument2;
           return stackIntegerLocal3;
@@ -258,8 +258,8 @@ final class AbuseReportPanel extends SceneWidget {
             integerArrayArrayState0017 = (int[][]) null;
           }
           integerLocal1 = sceneWidgetArgument2.bitmapFontState0020.textHeight(sceneWidgetArgument2.stringState0598, integerArgument5 - sceneWidgetArgument2.integerState0893 * 2, sceneWidgetArgument2.integerState0908);
-          sceneWidgetArgument2.performAction1764(integerArgument5, 0, integerArgument4, integerLocal1, 0);
-          sceneWidgetArgument3.performAction1768(sceneWidgetArgument2, -16834);
+          sceneWidgetArgument2.setBoundsAndResetScroll(integerArgument5, 0, integerArgument4, integerLocal1, 0);
+          sceneWidgetArgument3.addChild(sceneWidgetArgument2, -16834);
           integerArgument4 = integerArgument4 + (integerLocal1 - 0);
           stackIntegerLocal3 = integerArgument4;
           return stackIntegerLocal3;
@@ -291,7 +291,7 @@ final class AbuseReportPanel extends SceneWidget {
         boolean stackBooleanLocal5 = false;
         int integerLocal6;
         integerLocal6 = DekoBlokoClient.obfuscationControl ? 1 : 0;
-        this.performAction1772(false, booleanArgument2);
+        this.updateWidgetTreeInput(false, booleanArgument2);
         if (integerArgument1 != 497) {
           return -95;
         }
@@ -347,14 +347,14 @@ final class AbuseReportPanel extends SceneWidget {
     final static void buildInGameSocialPanels(int integerArgument1, boolean booleanArgument2) {
         PcmResampler.mixedSupport006State0002 = booleanArgument2 ? new LobbySocialTabs(MixedSupport128.stringState0557, MultiplayerRankingTable.sceneWidgetState0012) : new LobbySocialTabs(MixedSupport031.stringState0152, AnimatedTextPopup.sceneWidgetState0056);
         IsaacRandom.sceneWidgetState0023 = new SceneWidget(0L, (SceneWidget) null);
-        IsaacRandom.sceneWidgetState0023.performAction1768(PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001, -16834);
-        IsaacRandom.sceneWidgetState0023.performAction1768(ComponentDecorator.sceneWidgetState0078, -16834);
+        IsaacRandom.sceneWidgetState0023.addChild(PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001, -16834);
+        IsaacRandom.sceneWidgetState0023.addChild(ComponentDecorator.sceneWidgetState0078, -16834);
         MixedSupport083.sceneWidgetState0087 = new SceneWidget((long)integerArgument1, MusicTrack.sceneWidgetState0127);
         MultiplayerRankingTable.sceneWidgetState0013 = new SceneWidget(0L, (SceneWidget) null);
-        MixedSupport083.sceneWidgetState0087.performAction1768(FrameTimer.sceneWidgetState0054, -16834);
-        MixedSupport083.sceneWidgetState0087.performAction1768(MultiplayerRankingTable.sceneWidgetState0013, -16834);
-        MultiplayerRankingTable.sceneWidgetState0013.performAction1768(AbstractSprite.sceneWidgetState0039, -16834);
-        MultiplayerRankingTable.sceneWidgetState0013.performAction1768(GameSession.sceneWidgetState0099, -16834);
+        MixedSupport083.sceneWidgetState0087.addChild(FrameTimer.sceneWidgetState0054, -16834);
+        MixedSupport083.sceneWidgetState0087.addChild(MultiplayerRankingTable.sceneWidgetState0013, -16834);
+        MultiplayerRankingTable.sceneWidgetState0013.addChild(AbstractSprite.sceneWidgetState0039, -16834);
+        MultiplayerRankingTable.sceneWidgetState0013.addChild(GameSession.sceneWidgetState0099, -16834);
         BirthDateInput.performAction1700(booleanArgument2, -2);
     }
 
@@ -431,23 +431,23 @@ final class AbuseReportPanel extends SceneWidget {
           this.longState0031 = longArgument13;
           this.sceneWidgetState0082 = new SceneWidget(0L, sceneWidgetArgument7, MixedSupport128.stringState0556.toUpperCase());
           this.sceneWidgetState0082.integerState0916 = 1;
-          this.performAction1768(this.sceneWidgetState0082, -16834);
+          this.addChild(this.sceneWidgetState0082, -16834);
           this.sceneWidgetState0080 = new SceneWidget(0L, sceneWidgetArgument8);
-          this.sceneWidgetState0082.performAction1768(this.sceneWidgetState0080, -16834);
+          this.sceneWidgetState0082.addChild(this.sceneWidgetState0080, -16834);
           this.sceneWidgetState0084 = new SceneWidget(0L, (SceneWidget) null);
-          this.performAction1768(this.sceneWidgetState0084, -16834);
+          this.addChild(this.sceneWidgetState0084, -16834);
           if (stringArgument12 != null) {
             this.sceneWidgetState0081 = new SceneWidget(0L, sceneWidgetArgument9, StandardContentDialog.stringState0423);
             this.sceneWidgetState0081.integerState0916 = 1;
             this.sceneWidgetState0081.integerState0910 = 11184810;
-            this.sceneWidgetState0084.performAction1768(this.sceneWidgetState0081, -16834);
+            this.sceneWidgetState0084.addChild(this.sceneWidgetState0081, -16834);
             this.sceneWidgetState0083 = new SceneWidget(0L, sceneWidgetArgument9, MixedSupport096.stringState0407);
             this.sceneWidgetState0083.integerState0916 = 1;
             this.sceneWidgetState0083.integerState0910 = 11184810;
-            this.sceneWidgetState0084.performAction1768(this.sceneWidgetState0083, -16834);
+            this.sceneWidgetState0084.addChild(this.sceneWidgetState0083, -16834);
             this.sceneWidgetState0085 = new SceneWidget(0L, sceneWidgetArgument9);
             this.sceneWidgetState0085.integerState0910 = 16764006;
-            this.sceneWidgetState0084.performAction1768(this.sceneWidgetState0085, -16834);
+            this.sceneWidgetState0084.addChild(this.sceneWidgetState0085, -16834);
             this.sceneWidgetState0085.stringState0599 = "|";
             if (!(MixedSupport021.integerState0123 < 5) ||
               !(PasswordValidator.integerState0776 < 2)) {
@@ -475,16 +475,16 @@ final class AbuseReportPanel extends SceneWidget {
                 stackStringLocal24 = NodeHashTable.stringState0505;
               }
               this.sceneWidgetPart003State0002 = new LabeledCheckboxWidget(stackLongLocal19, stackSceneWidgetPart003Local20, stackStringLocal24);
-              this.sceneWidgetState0084.performAction1768(this.sceneWidgetPart003State0002, -16834);
+              this.sceneWidgetState0084.addChild(this.sceneWidgetPart003State0002, -16834);
             }
             sceneWidgetArrayLocal15 = new SceneWidget[3];
             sceneWidgetArrayLocal3 = sceneWidgetArrayLocal15;
             sceneWidgetArrayLocal15[0] = new SceneWidget(0L, (SceneWidget) null);
-            this.sceneWidgetState0084.performAction1768(sceneWidgetArrayLocal15[0], -16834);
+            this.sceneWidgetState0084.addChild(sceneWidgetArrayLocal15[0], -16834);
             sceneWidgetArrayLocal15[1] = new SceneWidget(0L, (SceneWidget) null);
-            this.sceneWidgetState0084.performAction1768(sceneWidgetArrayLocal15[1], -16834);
+            this.sceneWidgetState0084.addChild(sceneWidgetArrayLocal15[1], -16834);
             sceneWidgetArrayLocal15[2] = new SceneWidget(0L, (SceneWidget) null);
-            this.sceneWidgetState0084.performAction1768(sceneWidgetArrayLocal15[2], -16834);
+            this.sceneWidgetState0084.addChild(sceneWidgetArrayLocal15[2], -16834);
             this.sceneWidgetArrayState0003 = new SceneWidget[NetworkArchiveRequestManager.integerState0598];
             for (integerLocal4 = 0; integerLocal4 < NetworkArchiveRequestManager.integerState0598; integerLocal4++) {
               if (BirthDateTextFields.stringArrayState0032[integerLocal4] != null) {
@@ -493,7 +493,7 @@ final class AbuseReportPanel extends SceneWidget {
                 stackSceneWidgetLocal25 = this.sceneWidgetArrayState0003[integerLocal4];
                 stackBooleanLocal26 = (stringArgument12 != null);
                 stackSceneWidgetLocal25.booleanState0212 = stackBooleanLocal26;
-                this.sceneWidgetState0084.performAction1768(this.sceneWidgetArrayState0003[integerLocal4], -16834);
+                this.sceneWidgetState0084.addChild(this.sceneWidgetArrayState0003[integerLocal4], -16834);
               }
             }
             this.stringBuilderState0003 = new StringBuilder(12);
@@ -515,7 +515,7 @@ final class AbuseReportPanel extends SceneWidget {
             }
             for (integerLocal59 = 0; integerLocal59 < NetworkArchiveRequestManager.integerState0598; integerLocal59++) {
               if (this.sceneWidgetArrayState0003[integerLocal59] != null) {
-                integerLocal6 = this.sceneWidgetArrayState0003[integerLocal59].computeInteger1770(true);
+                integerLocal6 = this.sceneWidgetArrayState0003[integerLocal59].measureUnboundedContentWidth(true);
                 if (integerLocal6 > integerLocal56) {
                   integerLocal56 = integerLocal6;
                 }
@@ -556,7 +556,7 @@ final class AbuseReportPanel extends SceneWidget {
               integerLocal60 = integerLocal64;
             }
             integerLocal7 = 3 * integerLocal56 + 26;
-            integerLocal8 = this.sceneWidgetState0082.computeInteger1770(true);
+            integerLocal8 = this.sceneWidgetState0082.measureUnboundedContentWidth(true);
             if (integerLocal8 > integerLocal7) {
               integerLocal7 = integerLocal8;
             }
@@ -566,49 +566,49 @@ final class AbuseReportPanel extends SceneWidget {
                 integerLocal7 = integerLocal65;
               }
             }
-            this.sceneWidgetState0082.performAction1764(13 - (-integerLocal7 - 13), 0, 0, 24, 0);
-            this.sceneWidgetState0080.performAction1764(15, 0, 5, 15, -20 + this.sceneWidgetState0082.integerState0896);
+            this.sceneWidgetState0082.setBoundsAndResetScroll(13 - (-integerLocal7 - 13), 0, 0, 24, 0);
+            this.sceneWidgetState0080.setBoundsAndResetScroll(15, 0, 5, 15, -20 + this.sceneWidgetState0082.integerState0896);
             integerLocal9 = 10;
-            this.sceneWidgetState0081.performAction1764(integerLocal7, 0, integerLocal9, ComponentContainer.integerState0377 * 2, 13);
+            this.sceneWidgetState0081.setBoundsAndResetScroll(integerLocal7, 0, integerLocal9, ComponentContainer.integerState0377 * 2, 13);
             integerLocal9 = integerLocal9 + 2 * ComponentContainer.integerState0377;
-            this.sceneWidgetState0083.performAction1764(integerLocal7, 0, integerLocal9, ComponentContainer.integerState0377 * 2, 13);
+            this.sceneWidgetState0083.setBoundsAndResetScroll(integerLocal7, 0, integerLocal9, ComponentContainer.integerState0377 * 2, 13);
             integerLocal9 = integerLocal9 + (2 * ComponentContainer.integerState0377 + 10);
-            this.sceneWidgetState0085.performAction1764(0, 0, integerLocal9, ComponentContainer.integerState0377, 0);
+            this.sceneWidgetState0085.setBoundsAndResetScroll(0, 0, integerLocal9, ComponentContainer.integerState0377, 0);
             integerLocal9 = integerLocal9 + (ComponentContainer.integerState0377 + 10);
             if (null != this.sceneWidgetPart003State0002) {
               integerLocal66 = this.sceneWidgetPart003State0002.measureLabeledCheckboxWidth(4, -4168);
               this.sceneWidgetPart003State0002.setLabeledCheckboxBounds(integerLocal66, 8, integerLocal9, (integerLocal7 - integerLocal66) / 2 + 13, 4, ComponentContainer.integerState0377);
               integerLocal9 = integerLocal9 + (10 + ComponentContainer.integerState0377);
             }
-            sceneWidgetArrayLocal15[0].performAction1764(integerLocal56, 0, integerLocal9, integerLocal60, 13);
-            sceneWidgetArrayLocal15[1].performAction1764(integerLocal56, 0, integerLocal9, integerLocal60, 13 + (integerLocal56 + 13));
-            sceneWidgetArrayLocal15[2].performAction1764(integerLocal56, 0, integerLocal9, integerLocal60, 2 * integerLocal56 + 13 + 26);
+            sceneWidgetArrayLocal15[0].setBoundsAndResetScroll(integerLocal56, 0, integerLocal9, integerLocal60, 13);
+            sceneWidgetArrayLocal15[1].setBoundsAndResetScroll(integerLocal56, 0, integerLocal9, integerLocal60, 13 + (integerLocal56 + 13));
+            sceneWidgetArrayLocal15[2].setBoundsAndResetScroll(integerLocal56, 0, integerLocal9, integerLocal60, 2 * integerLocal56 + 13 + 26);
             integerLocal10 = integerLocal9;
-            this.sceneWidgetState0084.performAction1764(13 + integerLocal7 + 13, 0, 24, 10 + integerLocal60 + integerLocal10, 0);
+            this.sceneWidgetState0084.setBoundsAndResetScroll(13 + integerLocal7 + 13, 0, 24, 10 + integerLocal60 + integerLocal10, 0);
             this.sceneWidgetState0084.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(2105376, -20982, 3, this.sceneWidgetState0084.integerState0915, 8421504, 11579568);
             integerLocal11 = 13 + integerLocal7 + 13;
             integerLocal12 = 10 + (integerLocal10 + (24 + integerLocal60));
             integerLocal13 = MixedSupport139.computeInteger1726(integerArgument3, -18265, integerLocal11, integerArgument1);
             integerLocal14 = MixedSupport088.computeInteger1136(integerArgument4, 0, integerLocal12, integerArgument2);
-            this.performAction1764(integerLocal11, 0, integerLocal14, integerLocal12, integerLocal13);
+            this.setBoundsAndResetScroll(integerLocal11, 0, integerLocal14, integerLocal12, integerLocal13);
             return;
           }
           this.sceneWidgetState0081 = new SceneWidget(0L, sceneWidgetArgument9, MixedSupport052.stringState0219);
           this.sceneWidgetState0081.integerState0910 = 11184810;
           this.sceneWidgetState0081.integerState0916 = 1;
-          this.sceneWidgetState0084.performAction1768(this.sceneWidgetState0081, -16834);
+          this.sceneWidgetState0084.addChild(this.sceneWidgetState0081, -16834);
           integerLocal2 = 226;
           integerLocal50 = 10;
           integerLocal51 = this.sceneWidgetState0081.bitmapFontState0020.lineCount(this.sceneWidgetState0081.stringState0598, integerLocal2);
-          this.sceneWidgetState0081.performAction1764(integerLocal2, 0, integerLocal50, ComponentContainer.integerState0377 * integerLocal51, 13);
+          this.sceneWidgetState0081.setBoundsAndResetScroll(integerLocal2, 0, integerLocal50, ComponentContainer.integerState0377 * integerLocal51, 13);
           integerLocal50 = integerLocal50 + ComponentContainer.integerState0377 * integerLocal51;
-          this.sceneWidgetState0084.performAction1764(integerLocal2 + 13 + 13, 0, 24, 10 + integerLocal50, 0);
+          this.sceneWidgetState0084.setBoundsAndResetScroll(integerLocal2 + 13 + 13, 0, 24, 10 + integerLocal50, 0);
           this.sceneWidgetState0084.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(2105376, -20982, 3, this.sceneWidgetState0084.integerState0915, 8421504, 11579568);
           integerLocal52 = 26 + integerLocal2;
           integerLocal53 = integerLocal50 + 34;
           integerLocal54 = MixedSupport139.computeInteger1726(integerArgument3, -18265, integerLocal52, integerArgument1);
           integerLocal55 = MixedSupport088.computeInteger1136(integerArgument4, 0, integerLocal53, integerArgument2);
-          this.performAction1764(integerLocal52, 0, integerLocal55, integerLocal53, integerLocal54);
+          this.setBoundsAndResetScroll(integerLocal52, 0, integerLocal55, integerLocal53, integerLocal54);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal67) {
           caughtExceptionLocal42 = caughtParameterLocal67;

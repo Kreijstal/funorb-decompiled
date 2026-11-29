@@ -53,8 +53,8 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     }
 
     final static java.awt.Container computeContainer1829(byte byteArgument1) {
-        if (MixedSupport054.frameState0001 != null) {
-          return (java.awt.Container) ((Object) MixedSupport054.frameState0001);
+        if (LobbyPanelTransitions.frameState0001 != null) {
+          return (java.awt.Container) ((Object) LobbyPanelTransitions.frameState0001);
         }
         if (byteArgument1 <= 123) {
           TextFieldValidator.performAction1828(74);

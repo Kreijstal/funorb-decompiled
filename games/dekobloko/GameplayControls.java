@@ -399,7 +399,7 @@ final class GameplayControls {
         boolean frameRemainderLocal4 = true;
         if (DropTargetWidgetContainer.integerState0319 < 3 && (!(PasswordValidator.integerState0776 >= 2) ||
           !InterfaceSpriteThemeBuilder.booleanArrayState0002[12])) {
-          stackIntegerLocal1 = (StandardContentDialog.computeBoolean1242(-30146)) ? 0 : 1;
+          stackIntegerLocal1 = (StandardContentDialog.isOfflineMode(-30146)) ? 0 : 1;
           integerLocal2 = stackIntegerLocal1;
           stringLocal3 = MixedSupport109.stringState0478;
           AccountCreationResultPanel.performAction1814(integerLocal2, -118, false, 1, booleanArgument1, stringLocal3);

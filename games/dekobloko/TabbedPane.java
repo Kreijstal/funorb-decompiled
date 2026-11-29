@@ -71,13 +71,13 @@ final class TabbedPane extends SceneWidget {
             sceneWidgetLocal13 = new SceneWidget(0L, sceneWidgetArgument2);
             sceneWidgetLocal13.stringState0598 = stringArrayArgument3[integerLocal11];
             this.sceneWidgetArrayState0005[integerLocal11] = sceneWidgetLocal13;
-            this.performAction1768(sceneWidgetLocal13, -16834);
+            this.addChild(sceneWidgetLocal13, -16834);
           }
-          this.performAction1768(this.sceneWidgetState0113, -16834);
+          this.addChild(this.sceneWidgetState0113, -16834);
           integerLocal14 = 0;
           integerLocal15 = integerLocal14;
           while (integerLocal14 < sceneWidgetArrayArgument5.length) {
-            this.sceneWidgetState0113.performAction1768(sceneWidgetArrayArgument5[integerLocal14], -16834);
+            this.sceneWidgetState0113.addChild(sceneWidgetArrayArgument5[integerLocal14], -16834);
             integerLocal14++;
           }
           this.integerState0773 = integerArgument6;
@@ -135,11 +135,11 @@ final class TabbedPane extends SceneWidget {
           this.sceneWidgetArrayState0005[integerLocal2].integerState0896 = integerLocal4 - integerLocal3;
           this.sceneWidgetArrayState0005[integerLocal2].integerState0915 = integerArgument3;
         }
-        this.sceneWidgetState0113.performAction1764(this.integerState0896, 0, integerArgument3, -integerArgument3 + this.integerState0915, 0);
+        this.sceneWidgetState0113.setBoundsAndResetScroll(this.integerState0896, 0, integerArgument3, -integerArgument3 + this.integerState0915, 0);
         integerLocal6 = 0;
         integerLocal7 = integerLocal6;
         while (integerLocal6 < this.sceneWidgetArrayState0006.length) {
-          this.sceneWidgetArrayState0006[integerLocal6].performAction1764(this.sceneWidgetState0113.integerState0896 - 2 * integerArgument1, 0, integerArgument1, -(2 * integerArgument1) + this.sceneWidgetState0113.integerState0915, integerArgument1);
+          this.sceneWidgetArrayState0006[integerLocal6].setBoundsAndResetScroll(this.sceneWidgetState0113.integerState0896 - 2 * integerArgument1, 0, integerArgument1, -(2 * integerArgument1) + this.sceneWidgetState0113.integerState0915, integerArgument1);
           if (integerLocal6 != this.integerState0773) {
             cachedSceneWidgetLocal1 = this.sceneWidgetArrayState0006[integerLocal6];
             cachedSceneWidgetLocal1.integerState0890 = cachedSceneWidgetLocal1.integerState0890 + 10000;

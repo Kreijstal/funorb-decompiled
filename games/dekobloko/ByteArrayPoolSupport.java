@@ -28,12 +28,12 @@ final class ByteArrayPoolSupport {
         try {
           integerLocal2 = integerArgument2 + (2 + (485 + integerArgument5) + 16);
           integerLocal3 = -37 / ((-64 - integerArgument6) / 62);
-          MatchingFieldValidator.sceneWidgetState0105.performAction1764(-6 + integerLocal2, 0, 3, -6 + RichTextLayout.sceneWidgetState0021.integerState0915, 3);
+          MatchingFieldValidator.sceneWidgetState0105.setBoundsAndResetScroll(-6 + integerLocal2, 0, 3, -6 + RichTextLayout.sceneWidgetState0021.integerState0915, 3);
           integerLocal4 = -5 + MatchingFieldValidator.sceneWidgetState0105.integerState0915;
-          MenuSelectionInput.sceneWidgetState0111.performAction1764(2 + (485 + integerArgument5) + integerArgument2, 0, -integerArgument1 + integerLocal4, integerArgument1, 5);
-          AccountCreationResultPanel.sceneWidgetState0150.performAction1764(MenuSelectionInput.sceneWidgetState0111.integerState0896 - (integerArgument5 + ContextualClientException.sceneWidgetState0057.integerState0896), 0, 0, integerArgument1, integerArgument5);
+          MenuSelectionInput.sceneWidgetState0111.setBoundsAndResetScroll(2 + (485 + integerArgument5) + integerArgument2, 0, -integerArgument1 + integerLocal4, integerArgument1, 5);
+          AccountCreationResultPanel.sceneWidgetState0150.setBoundsAndResetScroll(MenuSelectionInput.sceneWidgetState0111.integerState0896 - (integerArgument5 + ContextualClientException.sceneWidgetState0057.integerState0896), 0, 0, integerArgument1, integerArgument5);
           integerLocal4 = integerLocal4 - (integerArgument1 + 2);
-          ContextualClientException.sceneWidgetState0057.performAction1764(ContextualClientException.sceneWidgetState0057.integerState0896, 0, 0, integerArgument1, integerArgument5 + AccountCreationResultPanel.sceneWidgetState0150.integerState0896);
+          ContextualClientException.sceneWidgetState0057.setBoundsAndResetScroll(ContextualClientException.sceneWidgetState0057.integerState0896, 0, 0, integerArgument1, integerArgument5 + AccountCreationResultPanel.sceneWidgetState0150.integerState0896);
           NanoFrameTimer.sceneWidgetPart008State0001.setScrollPaneBounds(6, 5, integerArgument2, 5, integerLocal4 - 5, 487 + integerArgument5 + integerArgument2, 2);
           if (null != StatefulWidgetPainter.uiComponentPart019State0001) {
             StatefulWidgetPainter.uiComponentPart019State0001.setBounds(NanoFrameTimer.sceneWidgetPart008State0001.integerState0915, NanoFrameTimer.sceneWidgetPart008State0001.integerState0896, NanoFrameTimer.sceneWidgetPart008State0001.integerState0890, NanoFrameTimer.sceneWidgetPart008State0001.integerState0903, -16555);
@@ -49,12 +49,12 @@ final class ByteArrayPoolSupport {
               integerLocal8++;
               integerLocal13 = 1 + ((-4 + RichTextLayout.sceneWidgetState0021.integerState0915) * integerLocal8 / (1 + ClientException.integerState0140) - integerLocal9);
               if (integerLocal1 >= 5) {
-                NetworkArchiveRequestManager.sceneWidgetState0098.performAction1764(integerLocal5, 0, integerLocal9, integerLocal13, integerLocal2);
+                NetworkArchiveRequestManager.sceneWidgetState0098.setBoundsAndResetScroll(integerLocal5, 0, integerLocal9, integerLocal13, integerLocal2);
               } else {
-                ClientException.sceneWidgetArrayState0001[integerLocal1].performAction1764(integerLocal5, 0, integerLocal9, integerLocal13, integerLocal2);
-                MusicTrack.sceneWidgetArrayState0007[integerLocal1].performAction1764(-integerArgument5 + integerLocal6, 0, 0, integerLocal13, integerArgument5);
-                NodeHashTable.sceneWidgetArrayState0004[integerLocal1].performAction1764(integerArgument3, 0, integerArgument4, -integerArgument4 + (integerLocal13 - integerArgument4), integerLocal6);
-                CachedArchiveSource.sceneWidgetArrayState0002[integerLocal1].performAction1764(-integerLocal7 + (-integerArgument5 + integerLocal5), 0, integerArgument4, -integerArgument4 + (integerLocal13 - integerArgument4), integerLocal7);
+                ClientException.sceneWidgetArrayState0001[integerLocal1].setBoundsAndResetScroll(integerLocal5, 0, integerLocal9, integerLocal13, integerLocal2);
+                MusicTrack.sceneWidgetArrayState0007[integerLocal1].setBoundsAndResetScroll(-integerArgument5 + integerLocal6, 0, 0, integerLocal13, integerArgument5);
+                NodeHashTable.sceneWidgetArrayState0004[integerLocal1].setBoundsAndResetScroll(integerArgument3, 0, integerArgument4, -integerArgument4 + (integerLocal13 - integerArgument4), integerLocal6);
+                CachedArchiveSource.sceneWidgetArrayState0002[integerLocal1].setBoundsAndResetScroll(-integerLocal7 + (-integerArgument5 + integerLocal5), 0, integerArgument4, -integerArgument4 + (integerLocal13 - integerArgument4), integerLocal7);
               }
             }
           }
@@ -119,12 +119,12 @@ final class ByteArrayPoolSupport {
         if (null != LoginCredentials.byteArrayArrayArrayState0001) {
           for (integerLocal4 = 0; FullscreenNoticeType.integerArrayState0149.length > integerLocal4; integerLocal4++) {
             if (FullscreenNoticeType.integerArrayState0149[integerLocal4] == integerArgument2 &&
-              MixedSupport143.integerArrayState0256[integerLocal4] > 0) {
-              cachedIntegerLocal5 = MixedSupport143.integerArrayState0256[integerLocal4] - 1;
+              QuickChatAndWidgetSupport.integerArrayState0256[integerLocal4] > 0) {
+              cachedIntegerLocal5 = QuickChatAndWidgetSupport.integerArrayState0256[integerLocal4] - 1;
               arrayValue$7 = LoginCredentials.byteArrayArrayArrayState0001[integerLocal4];
-              MixedSupport143.integerArrayState0256[integerLocal4] = cachedIntegerLocal5;
+              QuickChatAndWidgetSupport.integerArrayState0256[integerLocal4] = cachedIntegerLocal5;
               byteArrayLocal8 = arrayValue$7[cachedIntegerLocal5];
-              LoginCredentials.byteArrayArrayArrayState0001[integerLocal4][MixedSupport143.integerArrayState0256[integerLocal4]] = null;
+              LoginCredentials.byteArrayArrayArrayState0001[integerLocal4][QuickChatAndWidgetSupport.integerArrayState0256[integerLocal4]] = null;
               return byteArrayLocal8;
             }
           }

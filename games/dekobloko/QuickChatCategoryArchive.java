@@ -158,11 +158,11 @@ final class QuickChatCategoryArchive {
             if (integerLocal27 == 0) {
               if (stackBooleanLocal2) {
                 integerLocal20 = ReflectionCheckRequest.integerArrayState0137[integerLocal17];
-                integerLocal21 = MixedSupport111.integerArrayState0200[integerLocal17];
+                integerLocal21 = LobbyOptionsArtwork.integerArrayState0200[integerLocal17];
                 integerLocal22 = -integerLocal20 + ReflectionCheckRequest.integerArrayState0137[integerLocal18];
                 integerLocal23 = ReflectionCheckRequest.integerArrayState0137[integerLocal19] - integerLocal20;
-                integerLocal24 = -integerLocal21 + MixedSupport111.integerArrayState0200[integerLocal18];
-                integerLocal25 = MixedSupport111.integerArrayState0200[integerLocal19] - integerLocal21;
+                integerLocal24 = -integerLocal21 + LobbyOptionsArtwork.integerArrayState0200[integerLocal18];
+                integerLocal25 = LobbyOptionsArtwork.integerArrayState0200[integerLocal19] - integerLocal21;
               }
               if (!stackBooleanLocal2 ||
                 !(integerLocal25 * integerLocal22 - integerLocal23 * integerLocal24 >= 0)) {

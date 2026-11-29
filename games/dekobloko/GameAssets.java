@@ -1148,7 +1148,7 @@ final class GameAssets {
           }
           byteArrayLocal182 = GameTextResources.readNamedGameText(-28, "instructions_titles_activatingspecialitems");
           if (byteArrayLocal182 != null) {
-            MixedSupport054.stringState0233 = MarkerSliderPainter.computeString1370(byteArrayLocal182, 2);
+            LobbyPanelTransitions.stringState0233 = MarkerSliderPainter.computeString1370(byteArrayLocal182, 2);
           }
           byteArrayLocal183 = GameTextResources.readNamedGameText(-89, "instructions_piecesarefalling");
           if (null != byteArrayLocal183) {

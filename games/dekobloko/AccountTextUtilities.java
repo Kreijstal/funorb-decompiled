@@ -277,8 +277,8 @@ final class AccountTextUtilities {
         if (booleanArgument1) {
           return;
         }
-        if (null != MixedSupport117.stringState0515) {
-          IconLabelWidget.drawMouseTooltip(MixedSupport117.stringState0515, -2);
+        if (null != PlayerMenuAndTooltipSupport.stringState0515) {
+          IconLabelWidget.drawMouseTooltip(PlayerMenuAndTooltipSupport.stringState0515, -2);
         }
     }
 

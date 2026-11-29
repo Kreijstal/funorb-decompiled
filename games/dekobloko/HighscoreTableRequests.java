@@ -35,7 +35,7 @@ final class HighscoreTableRequests {
           mixedSupport068Local9.integerState0359 = integerArgument5;
           mixedSupport068Local9.integerState0357 = integerArgument3;
           SecondaryNodeDequeIterator.nodeDequeState0007.addFirst(mixedSupport068Local9, 2777);
-          SceneWidgetPart014.writeHighscoreTableRequest(mixedSupport068Local9, integerArgument1, 60);
+          LobbyContactRow.writeHighscoreTableRequest(mixedSupport068Local9, integerArgument1, 60);
           return mixedSupport068Local9;
         }
         HighscoreTableRequests.getOrRequestHighscoreTable(9, false, 66, -99, 40);
@@ -53,7 +53,7 @@ final class HighscoreTableRequests {
         mixedSupport068Local8.integerState0359 = integerArgument5;
         mixedSupport068Local8.integerState0357 = integerArgument3;
         SecondaryNodeDequeIterator.nodeDequeState0007.addFirst(mixedSupport068Local8, 2777);
-        SceneWidgetPart014.writeHighscoreTableRequest(mixedSupport068Local8, integerArgument1, 60);
+        LobbyContactRow.writeHighscoreTableRequest(mixedSupport068Local8, integerArgument1, 60);
         return mixedSupport068Local8;
     }
 

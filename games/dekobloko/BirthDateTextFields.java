@@ -62,7 +62,7 @@ final class BirthDateTextFields extends BirthDateInput {
           }
           if (LoginCredentials.booleanState0085) {
             ContextualClientException.performAction0764(20, integerArgument4, 113, integerArgument2, integerArgument8, integerArgument7, integerArgument7, stringArgument5, integerArgument1);
-            AccountRegistrationPanel.sceneWidgetState0116.performAction1772(false, booleanArgument3);
+            AccountRegistrationPanel.sceneWidgetState0116.updateWidgetTreeInput(false, booleanArgument3);
             if (!booleanArgument3) {
               return;
             }
@@ -196,8 +196,8 @@ final class BirthDateTextFields extends BirthDateInput {
         try {
           super.attachDateValidator((byte) 88, inputAdapter002Argument2);
           if (byteArgument1 < 74) {
-            SceneWidgetPart014 sceneWidgetPart014Local1 = (SceneWidgetPart014) null;
-            BirthDateTextFields.computeBoolean1276((SceneWidgetPart014) null, (SceneWidgetPart014) null, true);
+            LobbyContactRow sceneWidgetPart014Local1 = (LobbyContactRow) null;
+            BirthDateTextFields.computeBoolean1276((LobbyContactRow) null, (LobbyContactRow) null, true);
           }
           this.uiComponentPart028State0003.callbackContract006State0001 = (WidgetEventListener) ((Object) inputAdapter002Argument2);
           this.uiComponentPart028State0004.callbackContract006State0001 = (WidgetEventListener) ((Object) inputAdapter002Argument2);
@@ -207,11 +207,11 @@ final class BirthDateTextFields extends BirthDateInput {
         }
     }
 
-    final static boolean computeBoolean1276(SceneWidgetPart014 sceneWidgetPart014Argument1, SceneWidgetPart014 sceneWidgetPart014Argument2, boolean booleanArgument3) {
+    final static boolean computeBoolean1276(LobbyContactRow sceneWidgetPart014Argument1, LobbyContactRow sceneWidgetPart014Argument2, boolean booleanArgument3) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
-        SceneWidgetPart014 sceneWidgetPart014Local4 = null;
+        LobbyContactRow sceneWidgetPart014Local4 = null;
         RuntimeException stackRuntimeExceptionLocal5 = null;
         StringBuilder stackStringBuilderLocal6 = null;
         String stackStringLocal7 = null;
@@ -221,8 +221,8 @@ final class BirthDateTextFields extends BirthDateInput {
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (booleanArgument3) {
-            sceneWidgetPart014Local4 = (SceneWidgetPart014) null;
-            BirthDateTextFields.computeBoolean1276((SceneWidgetPart014) null, (SceneWidgetPart014) null, true);
+            sceneWidgetPart014Local4 = (LobbyContactRow) null;
+            BirthDateTextFields.computeBoolean1276((LobbyContactRow) null, (LobbyContactRow) null, true);
           }
           integerLocal1 = -sceneWidgetPart014Argument1.integerState0920 + sceneWidgetPart014Argument2.integerState0920;
           if (MixedSupport033.stringState0159 != sceneWidgetPart014Argument2.stringState0604) {

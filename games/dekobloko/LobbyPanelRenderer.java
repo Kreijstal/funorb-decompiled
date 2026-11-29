@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport017 {
+final class LobbyPanelRenderer {
     static boolean booleanState0020;
     static int[] integerArrayState0022;
     static String stringState0087;
@@ -16,7 +16,7 @@ final class MixedSupport017 {
         integerArrayState0022 = null;
     }
 
-    final static void performAction0250(boolean booleanArgument1, int integerArgument2) {
+    final static void drawLobbyPanels(boolean booleanArgument1, int integerArgument2) {
         SceneWidget stackSceneWidgetLocal1 = null;
         int stackIntegerLocal2 = 0;
         boolean stackBooleanLocal3 = false;
@@ -84,31 +84,31 @@ final class MixedSupport017 {
             stackSceneWidgetLocal1 = ValidationStatusIcon.sceneWidgetState0035;
             stackIntegerLocal2 = 1141039778;
             stackBooleanLocal3 = (booleanArgument1) && (!LobbyRoomRow.booleanState0202);
-            ((SceneWidget) (Object) stackSceneWidgetLocal1).performAction1767(stackIntegerLocal2, stackBooleanLocal3);
+            ((SceneWidget) (Object) stackSceneWidgetLocal1).drawWidgetInFullRaster(stackIntegerLocal2, stackBooleanLocal3);
             stackSceneWidgetLocal4 = TextFieldValidator.sceneWidgetState0151;
             stackIntegerLocal5 = integerArgument2 + 1141039778;
             stackBooleanLocal6 = (booleanArgument1) && (!LobbyRoomRow.booleanState0202);
-            ((SceneWidget) (Object) stackSceneWidgetLocal4).performAction1767(stackIntegerLocal5, stackBooleanLocal6);
+            ((SceneWidget) (Object) stackSceneWidgetLocal4).drawWidgetInFullRaster(stackIntegerLocal5, stackBooleanLocal6);
             if (DelayedInboundPacket.integerState0064 > integerArgument2) {
               if (null == LobbyRoomRow.rgbSpriteState0062) {
                 stackSceneWidgetLocal7 = IsaacRandom.sceneWidgetState0023;
                 stackIntegerLocal8 = integerArgument2 ^ 1141039778;
                 stackBooleanLocal9 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
-                ((SceneWidget) (Object) stackSceneWidgetLocal7).performAction1767(stackIntegerLocal8, stackBooleanLocal9);
+                ((SceneWidget) (Object) stackSceneWidgetLocal7).drawWidgetInFullRaster(stackIntegerLocal8, stackBooleanLocal9);
                 stackSceneWidgetLocal10 = AsyncUrlDownload.sceneWidgetState0093;
                 stackIntegerLocal11 = integerArgument2 ^ 1141039778;
                 stackBooleanLocal12 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
-                ((SceneWidget) (Object) stackSceneWidgetLocal10).performAction1767(stackIntegerLocal11, stackBooleanLocal12);
+                ((SceneWidget) (Object) stackSceneWidgetLocal10).drawWidgetInFullRaster(stackIntegerLocal11, stackBooleanLocal12);
               } else {
                 LobbyRoomRow.rgbSpriteState0062.drawOpaque(IsaacRandom.sceneWidgetState0023.integerState0890, 0);
                 stackSceneWidgetLocal13 = IsaacRandom.sceneWidgetState0023;
                 stackIntegerLocal14 = integerArgument2 ^ 1141039778;
                 stackBooleanLocal15 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
-                ((SceneWidget) (Object) stackSceneWidgetLocal13).performAction1767(stackIntegerLocal14, stackBooleanLocal15);
+                ((SceneWidget) (Object) stackSceneWidgetLocal13).drawWidgetInFullRaster(stackIntegerLocal14, stackBooleanLocal15);
                 stackSceneWidgetLocal16 = AsyncUrlDownload.sceneWidgetState0093;
                 stackIntegerLocal17 = integerArgument2 ^ 1141039778;
                 stackBooleanLocal18 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
-                ((SceneWidget) (Object) stackSceneWidgetLocal16).performAction1767(stackIntegerLocal17, stackBooleanLocal18);
+                ((SceneWidget) (Object) stackSceneWidgetLocal16).drawWidgetInFullRaster(stackIntegerLocal17, stackBooleanLocal18);
               }
             } else {
               if (MixedSupport121.integerState0778 > 0) {
@@ -116,21 +116,21 @@ final class MixedSupport017 {
                   stackSceneWidgetLocal25 = IsaacRandom.sceneWidgetState0023;
                   stackIntegerLocal26 = integerArgument2 ^ 1141039778;
                   stackBooleanLocal27 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
-                  ((SceneWidget) (Object) stackSceneWidgetLocal25).performAction1767(stackIntegerLocal26, stackBooleanLocal27);
+                  ((SceneWidget) (Object) stackSceneWidgetLocal25).drawWidgetInFullRaster(stackIntegerLocal26, stackBooleanLocal27);
                   stackSceneWidgetLocal28 = AsyncUrlDownload.sceneWidgetState0093;
                   stackIntegerLocal29 = integerArgument2 ^ 1141039778;
                   stackBooleanLocal30 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
-                  ((SceneWidget) (Object) stackSceneWidgetLocal28).performAction1767(stackIntegerLocal29, stackBooleanLocal30);
+                  ((SceneWidget) (Object) stackSceneWidgetLocal28).drawWidgetInFullRaster(stackIntegerLocal29, stackBooleanLocal30);
                 } else {
                   LobbyRoomRow.rgbSpriteState0062.drawOpaque(IsaacRandom.sceneWidgetState0023.integerState0890, 0);
                   stackSceneWidgetLocal19 = IsaacRandom.sceneWidgetState0023;
                   stackIntegerLocal20 = integerArgument2 ^ 1141039778;
                   stackBooleanLocal21 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
-                  ((SceneWidget) (Object) stackSceneWidgetLocal19).performAction1767(stackIntegerLocal20, stackBooleanLocal21);
+                  ((SceneWidget) (Object) stackSceneWidgetLocal19).drawWidgetInFullRaster(stackIntegerLocal20, stackBooleanLocal21);
                   stackSceneWidgetLocal22 = AsyncUrlDownload.sceneWidgetState0093;
                   stackIntegerLocal23 = integerArgument2 ^ 1141039778;
                   stackBooleanLocal24 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
-                  ((SceneWidget) (Object) stackSceneWidgetLocal22).performAction1767(stackIntegerLocal23, stackBooleanLocal24);
+                  ((SceneWidget) (Object) stackSceneWidgetLocal22).drawWidgetInFullRaster(stackIntegerLocal23, stackBooleanLocal24);
                 }
               }
             }
@@ -140,32 +140,32 @@ final class MixedSupport017 {
           stackSceneWidgetLocal31 = ValidationStatusIcon.sceneWidgetState0035;
           stackIntegerLocal32 = 1141039778;
           stackBooleanLocal33 = (booleanArgument1) && (!LobbyRoomRow.booleanState0202);
-          ((SceneWidget) (Object) stackSceneWidgetLocal31).performAction1767(stackIntegerLocal32, stackBooleanLocal33);
+          ((SceneWidget) (Object) stackSceneWidgetLocal31).drawWidgetInFullRaster(stackIntegerLocal32, stackBooleanLocal33);
           stackSceneWidgetLocal34 = TextFieldValidator.sceneWidgetState0151;
           stackIntegerLocal35 = integerArgument2 + 1141039778;
           stackBooleanLocal36 = (booleanArgument1) && (!LobbyRoomRow.booleanState0202);
-          ((SceneWidget) (Object) stackSceneWidgetLocal34).performAction1767(stackIntegerLocal35, stackBooleanLocal36);
+          ((SceneWidget) (Object) stackSceneWidgetLocal34).drawWidgetInFullRaster(stackIntegerLocal35, stackBooleanLocal36);
         }
         if (DelayedInboundPacket.integerState0064 > integerArgument2) {
           if (null == LobbyRoomRow.rgbSpriteState0062) {
             stackSceneWidgetLocal49 = IsaacRandom.sceneWidgetState0023;
             stackIntegerLocal50 = integerArgument2 ^ 1141039778;
             stackBooleanLocal51 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
-            ((SceneWidget) (Object) stackSceneWidgetLocal49).performAction1767(stackIntegerLocal50, stackBooleanLocal51);
+            ((SceneWidget) (Object) stackSceneWidgetLocal49).drawWidgetInFullRaster(stackIntegerLocal50, stackBooleanLocal51);
             stackSceneWidgetLocal52 = AsyncUrlDownload.sceneWidgetState0093;
             stackIntegerLocal53 = integerArgument2 ^ 1141039778;
             stackBooleanLocal54 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
-            ((SceneWidget) (Object) stackSceneWidgetLocal52).performAction1767(stackIntegerLocal53, stackBooleanLocal54);
+            ((SceneWidget) (Object) stackSceneWidgetLocal52).drawWidgetInFullRaster(stackIntegerLocal53, stackBooleanLocal54);
           } else {
             LobbyRoomRow.rgbSpriteState0062.drawOpaque(IsaacRandom.sceneWidgetState0023.integerState0890, 0);
             stackSceneWidgetLocal55 = IsaacRandom.sceneWidgetState0023;
             stackIntegerLocal56 = integerArgument2 ^ 1141039778;
             stackBooleanLocal57 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
-            ((SceneWidget) (Object) stackSceneWidgetLocal55).performAction1767(stackIntegerLocal56, stackBooleanLocal57);
+            ((SceneWidget) (Object) stackSceneWidgetLocal55).drawWidgetInFullRaster(stackIntegerLocal56, stackBooleanLocal57);
             stackSceneWidgetLocal58 = AsyncUrlDownload.sceneWidgetState0093;
             stackIntegerLocal59 = integerArgument2 ^ 1141039778;
             stackBooleanLocal60 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
-            ((SceneWidget) (Object) stackSceneWidgetLocal58).performAction1767(stackIntegerLocal59, stackBooleanLocal60);
+            ((SceneWidget) (Object) stackSceneWidgetLocal58).drawWidgetInFullRaster(stackIntegerLocal59, stackBooleanLocal60);
           }
         } else {
           if (MixedSupport121.integerState0778 > 0) {
@@ -173,21 +173,21 @@ final class MixedSupport017 {
               stackSceneWidgetLocal37 = IsaacRandom.sceneWidgetState0023;
               stackIntegerLocal38 = integerArgument2 ^ 1141039778;
               stackBooleanLocal39 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
-              ((SceneWidget) (Object) stackSceneWidgetLocal37).performAction1767(stackIntegerLocal38, stackBooleanLocal39);
+              ((SceneWidget) (Object) stackSceneWidgetLocal37).drawWidgetInFullRaster(stackIntegerLocal38, stackBooleanLocal39);
               stackSceneWidgetLocal40 = AsyncUrlDownload.sceneWidgetState0093;
               stackIntegerLocal41 = integerArgument2 ^ 1141039778;
               stackBooleanLocal42 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
-              ((SceneWidget) (Object) stackSceneWidgetLocal40).performAction1767(stackIntegerLocal41, stackBooleanLocal42);
+              ((SceneWidget) (Object) stackSceneWidgetLocal40).drawWidgetInFullRaster(stackIntegerLocal41, stackBooleanLocal42);
             } else {
               LobbyRoomRow.rgbSpriteState0062.drawOpaque(IsaacRandom.sceneWidgetState0023.integerState0890, 0);
               stackSceneWidgetLocal43 = IsaacRandom.sceneWidgetState0023;
               stackIntegerLocal44 = integerArgument2 ^ 1141039778;
               stackBooleanLocal45 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
-              ((SceneWidget) (Object) stackSceneWidgetLocal43).performAction1767(stackIntegerLocal44, stackBooleanLocal45);
+              ((SceneWidget) (Object) stackSceneWidgetLocal43).drawWidgetInFullRaster(stackIntegerLocal44, stackBooleanLocal45);
               stackSceneWidgetLocal46 = AsyncUrlDownload.sceneWidgetState0093;
               stackIntegerLocal47 = integerArgument2 ^ 1141039778;
               stackBooleanLocal48 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
-              ((SceneWidget) (Object) stackSceneWidgetLocal46).performAction1767(stackIntegerLocal47, stackBooleanLocal48);
+              ((SceneWidget) (Object) stackSceneWidgetLocal46).drawWidgetInFullRaster(stackIntegerLocal47, stackBooleanLocal48);
             }
           }
         }

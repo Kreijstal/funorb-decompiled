@@ -197,7 +197,7 @@ final class StartupArchiveLoadQueue {
           } else {
             stackIntegerLocal9 = 0;
           }
-          MixedSupport117.performAction1526(stackStringLocal1, (int[]) (stackObjectLocal2), stackIntegerLocal3, (VerticalScrollPane) (stackObjectLocal4), stackSceneWidgetLocal5, stackStringLocal6, stackLongLocal7, stackIntegerLocal8, stackIntegerLocal9);
+          PlayerMenuAndTooltipSupport.createPlayerContextMenuWithIntegerArgument(stackStringLocal1, (int[]) (stackObjectLocal2), stackIntegerLocal3, (VerticalScrollPane) (stackObjectLocal4), stackSceneWidgetLocal5, stackStringLocal6, stackLongLocal7, stackIntegerLocal8, stackIntegerLocal9);
           if (0 == mixedSupport056Argument1.integerState0290 &&
             !Js5ArchiveManager.computeBoolean1100(-18163) &&
             AccountValidationResult.sceneWidgetPart013State0001 == null &&

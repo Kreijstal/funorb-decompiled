@@ -46,7 +46,7 @@ final class MarkerSliderPainter implements WidgetRenderer {
         GameMenuOption gameDomainSupport002Local5 = null;
         GameMenuPanel renderingSupport007Local6 = new GameMenuPanel(4);
         GameMenuPanel renderingSupport007Local7 = renderingSupport007Local6;
-        if (StandardContentDialog.computeBoolean1242(-30146)) {
+        if (StandardContentDialog.isOfflineMode(-30146)) {
           gameDomainSupport002Local5 = new GameMenuOption(20, ProgressDialog.stringState0461, DefaultTextWidgetRenderer.renderingSupport009State0001);
           gameDomainSupport002Local5.integerState0174 = 320 - gameDomainSupport002Local5.integerState0176 / 2;
           gameDomainSupport002Local5.integerState0178 = 372;

@@ -19,7 +19,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
     final static void performAction1797(int integerArgument1, int integerArgument2, int integerArgument3, boolean booleanArgument4) {
         TextFieldValidator.integerState0937 = integerArgument2;
         AppletNavigationContext.integerState0266 = integerArgument1;
-        MixedSupport143.integerState0918 = integerArgument3;
+        QuickChatAndWidgetSupport.integerState0918 = integerArgument3;
         if (!booleanArgument4) {
           SoftwareFramebuffer.clearDeclaredStaticReferences(-31);
         }
@@ -37,9 +37,9 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
         }
     }
 
-    private final synchronized void performAction1802(int integerArgument1) {
+    private final synchronized void publishFramebufferPixels(int integerArgument1) {
         if (integerArgument1 >= -113) {
-          this.performAction1802(-60);
+          this.publishFramebufferPixels(-60);
         }
         if (null == this.imageConsumerState0001) {
           return;
@@ -63,13 +63,13 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
           this.integerState0191 = integerArgument3;
           this.colorModelState0001 = (java.awt.image.ColorModel) ((Object) new java.awt.image.DirectColorModel(32, 16711680, 65280, 255));
           this.imageState0001 = componentArgument4.createImage((java.awt.image.ImageProducer) (this));
-          this.performAction1802(-117);
+          this.publishFramebufferPixels(-117);
           componentArgument4.prepareImage(this.imageState0001, (java.awt.image.ImageObserver) (this));
-          this.performAction1802(-123);
+          this.publishFramebufferPixels(-123);
           componentArgument4.prepareImage(this.imageState0001, (java.awt.image.ImageObserver) (this));
-          this.performAction1802(byteArgument2 ^ -46);
+          this.publishFramebufferPixels(byteArgument2 ^ -46);
           componentArgument4.prepareImage(this.imageState0001, (java.awt.image.ImageObserver) (this));
-          this.performAction0420((byte) -98);
+          this.bindFramebufferRaster((byte) -98);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "wf.C(" + integerArgument1 + ',' + byteArgument2 + ',' + integerArgument3 + ',' + (componentArgument4 != null ? "{...}" : "null") + ')');
         }
@@ -128,7 +128,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
         }
     }
 
-    final static void performAction1801(int integerArgument1) {
+    final static void clearKeyboardHandlerReference(int integerArgument1) {
         Throwable caughtExceptionLocal1 = null;
         Object objectLocal2 = null;
         if (MixedSupport033.keyboardInputHandlerState0001 != null) {
@@ -171,7 +171,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
         }
     }
 
-    final static boolean computeBoolean1798(boolean booleanArgument1) {
+    final static boolean prepareMembershipBenefitsAssets(boolean booleanArgument1) {
         if (WeightedObjectCache.booleanState0097) {
           return true;
         }
@@ -188,12 +188,12 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
         MixedSupport062.performAction0735(200, rgbSpriteLocal1, StandardContentDialog.stringState0425);
         DropTargetWidgetContainer.performAction0703(103, 92, 2, -2400, 35, 13, 8192, rgbSpriteLocal2, 15);
         FullscreenStatusDialog.performAction0697((byte) -108, rgbSpriteArrayLocal4);
-        AccountCreationResultPanel.performAction1815(rgbSpriteLocal3, 369179521);
+        AccountCreationResultPanel.setMembershipBenefitsLogo(rgbSpriteLocal3, 369179521);
         WeightedObjectCache.booleanState0097 = true;
         return true;
     }
 
-    final static void performAction1799(int integerArgument1) {
+    final static void drainKeyboardEventsToFrameState(int integerArgument1) {
         Object objectLocal1 = null;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -243,7 +243,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
 
     final void drawFramebuffer(byte byteArgument1, java.awt.Graphics graphicsArgument2, int integerArgument3, int integerArgument4) {
         try {
-          this.performAction1802(-127);
+          this.publishFramebufferPixels(-127);
           graphicsArgument2.drawImage(this.imageState0001, integerArgument3, integerArgument4, (java.awt.image.ImageObserver) (this));
           if (byteArgument1 < 38) {
             java.awt.image.ImageConsumer imageConsumerLocal1 = (java.awt.image.ImageConsumer) null;

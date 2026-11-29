@@ -26,7 +26,7 @@ final class IterableNodeCollection implements Iterable {
           renderingSupport007Local8 = new GameMenuPanel(3);
           renderingSupport007Local8.integerArrayState0121 = integerArrayArgument1;
           renderingSupport007Local8.integerState0366 = integerArgument3;
-          if (StandardContentDialog.computeBoolean1242(-30146)) {
+          if (StandardContentDialog.isOfflineMode(-30146)) {
             gameDomainSupport002Local7 = new GameMenuOption(20, ProgressDialog.stringState0461, DefaultTextWidgetRenderer.renderingSupport009State0001);
             gameDomainSupport002Local7.integerState0178 = 387;
             gameDomainSupport002Local7.integerState0174 = 320 - gameDomainSupport002Local7.integerState0176 / 2;
@@ -151,13 +151,13 @@ final class IterableNodeCollection implements Iterable {
             IterableNodeCollection.performAction1658((IndexedSprite[]) null, (byte) 12);
           }
           MixedSupport035.integerState0219 = ArchiveIndex.integerState0021 + integerLocal7;
-          MixedSupport111.integerState0721 = -(QuickChatCategory.integerState0018 >> 1) + MixedSupport070.integerState0402;
-          integerLocal9 = MixedSupport111.integerState0721;
+          LobbyOptionsArtwork.integerState0721 = -(QuickChatCategory.integerState0018 >> 1) + MixedSupport070.integerState0402;
+          integerLocal9 = LobbyOptionsArtwork.integerState0721;
           for (integerLocal1 = 0; integerLocal1 < AlphaWidgetContainer.stringArrayState0012.length; integerLocal1++) {
             integerLocal10 = MixedSupport129.integerArrayState0211[integerLocal1];
             if (integerLocal10 >= 0) {
               if (AccountCreationResultPanel.mixedSupport116State0004.integerState0754 == integerLocal10) {
-                integerLocal11 = MixedSupport053.integerState0271;
+                integerLocal11 = LobbyGameContextSupport.integerState0271;
               } else {
                 integerLocal11 = ArchiveContainerDecoder.integerState0296;
               }

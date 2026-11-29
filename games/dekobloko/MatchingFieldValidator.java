@@ -403,20 +403,20 @@ final class MatchingFieldValidator extends TextFieldValidator {
           rgbSpriteArrayLocal31[4] = rgbSpriteLocal26;
           RichTextLayout.sceneWidgetState0021 = new SceneWidget(0L, sceneWidgetArgument7);
           sceneWidgetState0105 = new SceneWidget(0L, sceneWidgetArgument8);
-          RichTextLayout.sceneWidgetState0021.performAction1768(sceneWidgetState0105, -16834);
+          RichTextLayout.sceneWidgetState0021.addChild(sceneWidgetState0105, -16834);
           sceneWidgetLocal32 = new SceneWidget(0L, (SceneWidget) null);
           sceneWidgetLocal32.nodeDequeState0034 = new NodeDeque();
           NanoFrameTimer.sceneWidgetPart008State0001 = new VerticalScrollPane(0L, sceneWidgetLocal32, sceneWidgetArgument5, sceneWidgetPart006Argument12);
-          sceneWidgetState0105.performAction1768(NanoFrameTimer.sceneWidgetPart008State0001, -16834);
+          sceneWidgetState0105.addChild(NanoFrameTimer.sceneWidgetPart008State0001, -16834);
           MenuSelectionInput.sceneWidgetState0111 = new SceneWidget(0L, sceneWidgetArgument1);
-          sceneWidgetState0105.performAction1768(MenuSelectionInput.sceneWidgetState0111, -16834);
+          sceneWidgetState0105.addChild(MenuSelectionInput.sceneWidgetState0111, -16834);
           AccountCreationResultPanel.sceneWidgetState0150 = new SceneWidget(0L, sceneWidgetArgument3);
           AccountCreationResultPanel.sceneWidgetState0150.bitmapFontState0020 = LevelProgressUpdate.bitmapFontState0013;
-          MenuSelectionInput.sceneWidgetState0111.performAction1768(AccountCreationResultPanel.sceneWidgetState0150, -16834);
-          MenuSelectionInput.sceneWidgetState0111.performAction1774(-25);
+          MenuSelectionInput.sceneWidgetState0111.addChild(AccountCreationResultPanel.sceneWidgetState0150, -16834);
+          MenuSelectionInput.sceneWidgetState0111.markChildTreeForDrawStateRefresh(-25);
           ContextualClientException.sceneWidgetState0057 = new SceneWidget(0L, (SceneWidget) null);
           ContextualClientException.sceneWidgetState0057.rgbSpriteArrayState0033 = rgbSpriteArrayLocal31;
-          MenuSelectionInput.sceneWidgetState0111.performAction1768(ContextualClientException.sceneWidgetState0057, -16834);
+          MenuSelectionInput.sceneWidgetState0111.addChild(ContextualClientException.sceneWidgetState0057, -16834);
           ClientException.sceneWidgetArrayState0001 = new SceneWidget[5];
           MusicTrack.sceneWidgetArrayState0007 = new SceneWidget[5];
           NodeHashTable.sceneWidgetArrayState0004 = new SceneWidget[5];
@@ -451,11 +451,11 @@ final class MatchingFieldValidator extends TextFieldValidator {
                 NodeHashTable.sceneWidgetArrayState0004[integerLocal33].integerState0885 = 1;
                 CachedArchiveSource.sceneWidgetArrayState0002[integerLocal33] = new SceneWidget(0L, ClientNoticeAndMenuFrameState.sceneWidgetState0032);
                 CachedArchiveSource.sceneWidgetArrayState0002[integerLocal33].integerState0885 = 1;
-                ClientException.sceneWidgetArrayState0001[integerLocal33].performAction1768(MusicTrack.sceneWidgetArrayState0007[integerLocal33], -16834);
-                ClientException.sceneWidgetArrayState0001[integerLocal33].performAction1768(NodeHashTable.sceneWidgetArrayState0004[integerLocal33], byteArgument11 - 16937);
-                ClientException.sceneWidgetArrayState0001[integerLocal33].performAction1768(CachedArchiveSource.sceneWidgetArrayState0002[integerLocal33], -16834);
-                ClientException.sceneWidgetArrayState0001[integerLocal33].performAction1774(-64);
-                RichTextLayout.sceneWidgetState0021.performAction1768(ClientException.sceneWidgetArrayState0001[integerLocal33], byteArgument11 ^ -16807);
+                ClientException.sceneWidgetArrayState0001[integerLocal33].addChild(MusicTrack.sceneWidgetArrayState0007[integerLocal33], -16834);
+                ClientException.sceneWidgetArrayState0001[integerLocal33].addChild(NodeHashTable.sceneWidgetArrayState0004[integerLocal33], byteArgument11 - 16937);
+                ClientException.sceneWidgetArrayState0001[integerLocal33].addChild(CachedArchiveSource.sceneWidgetArrayState0002[integerLocal33], -16834);
+                ClientException.sceneWidgetArrayState0001[integerLocal33].markChildTreeForDrawStateRefresh(-64);
+                RichTextLayout.sceneWidgetState0021.addChild(ClientException.sceneWidgetArrayState0001[integerLocal33], byteArgument11 ^ -16807);
                 ClientException.integerState0140 = ClientException.integerState0140 + 1;
               }
               integerLocal33++;
@@ -472,7 +472,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           NetworkArchiveRequestManager.sceneWidgetState0098 = new SceneWidget(0L, sceneWidgetArgument10);
           NetworkArchiveRequestManager.sceneWidgetState0098.stringState0598 = BoundedRandomAccessFile.stringState0231;
-          RichTextLayout.sceneWidgetState0021.performAction1768(NetworkArchiveRequestManager.sceneWidgetState0098, -16834);
+          RichTextLayout.sceneWidgetState0021.addChild(NetworkArchiveRequestManager.sceneWidgetState0098, -16834);
           if (NodeHashTable.computeBoolean1506(-12851) &&
             !RasterStateSnapshot.booleanState0221) {
             return;

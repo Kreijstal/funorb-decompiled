@@ -33,7 +33,7 @@ final class MixedSupport101 {
           if (integerArgument2 != -2141435999) {
             MixedSupport101.computeInteger1269(7, 120, -115);
           }
-          integerLocal2 = MixedSupport111.integerState0721;
+          integerLocal2 = LobbyOptionsArtwork.integerState0721;
           while (AlphaWidgetContainer.stringArrayState0012.length > integerLocal1) {
             integerLocal3 = MixedSupport129.integerArrayState0211[integerLocal1];
             if (integerLocal3 < 0) {

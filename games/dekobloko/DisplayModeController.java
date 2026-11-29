@@ -367,12 +367,12 @@ final class DisplayModeController {
         int integerLocal5;
         int integerLocal6;
         ProxyAuthenticationRequiredException.integerArrayState0030[ValidatedTextField.integerState0556] = integerArgument1;
-        MixedSupport017.integerArrayState0022[ValidatedTextField.integerState0556] = ValidatedTextField.integerState0556;
+        LobbyPanelRenderer.integerArrayState0022[ValidatedTextField.integerState0556] = ValidatedTextField.integerState0556;
         ArchiveIndex.integerArrayState0012[ValidatedTextField.integerState0556] = integerArgument4;
         if (RenderingSupport003.integerState0252 > integerArgument4) {
           BirthDateChatEnableForm.integerState0504 = integerArgument4;
         }
-        if (integerArgument4 <= MixedSupport010.integerState0066) {
+        if (integerArgument4 <= ClientThemeSetup.integerState0066) {
           AppletSessionCookie.integerArrayState0173[ValidatedTextField.integerState0556] = integerArgument2;
           FullscreenNoticeType.integerArrayState0150[ValidatedTextField.integerState0556] = integerArgument5;
           ByteStorage.integerArrayState0157[ValidatedTextField.integerState0556] = integerArgument6;

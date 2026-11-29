@@ -205,7 +205,7 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
         }
         if (null != GameTextResources.sceneWidgetPart001State0001) {
           SoftwareRaster.darkenRectangleHalf(SoftwareRaster.integerState0282, SoftwareRaster.integerState0280, SoftwareRaster.integerState0281 - SoftwareRaster.integerState0282, SoftwareRaster.integerState0283 - SoftwareRaster.integerState0280);
-          GameTextResources.sceneWidgetPart001State0001.performAction1767(1141039778, booleanArgument1);
+          GameTextResources.sceneWidgetPart001State0001.drawWidgetInFullRaster(1141039778, booleanArgument1);
           return;
         }
     }

@@ -112,7 +112,7 @@ final class VerticalScrollPane extends SceneWidget {
           stackIntegerLocal2 = 1;
         }
         integerLocal1 = stackIntegerLocal2;
-        this.sceneWidgetState0090.performAction1762((byte) -94, integerArgument6, this.sceneWidgetState0089.integerState0915, integerLocal1 != 0);
+        this.sceneWidgetState0090.layoutVerticalContentAndClampScroll((byte) -94, integerArgument6, this.sceneWidgetState0089.integerState0915, integerLocal1 != 0);
         this.applyScrollbarInput(integerArgument2, integerArgument5, byteArgument3 ^ 43, false, integerArgument4);
         return integerLocal1 != 0;
     }
@@ -300,10 +300,10 @@ final class VerticalScrollPane extends SceneWidget {
         try {
           this.sceneWidgetState0089 = new SceneWidget(0L, sceneWidgetArgument3);
           this.sceneWidgetPart006State0001 = new VerticalScrollbar(0L, sceneWidgetPart006Argument4);
-          this.performAction1768(this.sceneWidgetState0089, -16834);
-          this.performAction1768(this.sceneWidgetPart006State0001, -16834);
+          this.addChild(this.sceneWidgetState0089, -16834);
+          this.addChild(this.sceneWidgetPart006State0001, -16834);
           this.sceneWidgetState0090 = sceneWidgetArgument2;
-          this.sceneWidgetState0089.performAction1768(sceneWidgetArgument2, -16834);
+          this.sceneWidgetState0089.addChild(sceneWidgetArgument2, -16834);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "nm.<init>(" + longArgument1 + ',' + (sceneWidgetArgument2 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument3 != null ? "{...}" : "null") + ',' + (sceneWidgetPart006Argument4 != null ? "{...}" : "null") + ')');
         }

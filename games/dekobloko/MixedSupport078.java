@@ -14,7 +14,7 @@ final class MixedSupport078 {
     }
 
     final static void performAction0960(int integerArgument1, int integerArgument2, int integerArgument3, boolean booleanArgument4) {
-        MixedSupport117.performAction1529(integerArgument2, -67, integerArgument3, integerArgument1);
+        PlayerMenuAndTooltipSupport.performAction1529(integerArgument2, -67, integerArgument3, integerArgument1);
         EmailLoginCredentials.performAction1146(integerArgument3, -299374302, integerArgument1, integerArgument2);
         MixedSupport039.performAction0527(integerArgument2, integerArgument1, booleanArgument4, integerArgument3);
         if (ComponentContainer.renderingSupport007State0006 != null) {

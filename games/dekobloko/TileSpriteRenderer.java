@@ -56,7 +56,7 @@ final class TileSpriteRenderer {
         RgbSprite rgbSpriteLocal46;
         RgbSprite rgbSpriteLocal47;
         try {
-          MixedSupport117.performAction1526((String) null, (int[]) null, 90, (VerticalScrollPane) null, sceneWidgetArgument2, (String) null, 0L, integerArgument3, -1);
+          PlayerMenuAndTooltipSupport.createPlayerContextMenuWithIntegerArgument((String) null, (int[]) null, 90, (VerticalScrollPane) null, sceneWidgetArgument2, (String) null, 0L, integerArgument3, -1);
           if (0 == integerArgument3) {
             mixedSupport099Local1 = SceneWidget.mixedSupport099State0001;
             rgbSpriteLocal2 = AlphaWidgetContainer.rgbSpriteArrayState0010[0];
@@ -147,13 +147,13 @@ final class TileSpriteRenderer {
         if (GuestPlayConfirmationForm.integerState0437 > 0 &&
           LobbyRoomRow.booleanState0202) {
           SoftwareRaster.darkenRectangleHalf(0, 0, SoftwareRaster.integerState0285, RichTextLayout.sceneWidgetState0021.integerState0886);
-          TabbedPane.sceneWidgetState0115.performAction1767(integerArgument2 ^ 1141039779, booleanArgument1);
+          TabbedPane.sceneWidgetState0115.drawWidgetInFullRaster(integerArgument2 ^ 1141039779, booleanArgument1);
         }
         if ((!(DelayedInboundPacket.integerState0064 <= 0) ||
           !(MixedSupport121.integerState0778 <= 0)) &&
           NanoFrameTimer.booleanState0028) {
           SoftwareRaster.darkenRectangleHalf(0, 0, SoftwareRaster.integerState0285, RichTextLayout.sceneWidgetState0021.integerState0886);
-          MixedSupport083.sceneWidgetState0087.performAction1767(1141039778, booleanArgument1);
+          MixedSupport083.sceneWidgetState0087.drawWidgetInFullRaster(1141039778, booleanArgument1);
         }
         if (integerArgument2 != 1) {
           floatState0002 = 1.5652884244918823f;

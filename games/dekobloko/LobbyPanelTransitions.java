@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport054 {
+final class LobbyPanelTransitions {
     static java.awt.Frame frameState0001;
     static SecondaryNodeHashTable secondaryNodeHashTableState0001;
     static int integerState0277;
     static String stringState0233;
     static RgbSprite rgbSpriteState0019;
 
-    final static void performAction0636(boolean booleanArgument1, int integerArgument2) {
+    final static void advanceLobbyPanelTransitions(boolean booleanArgument1, int integerArgument2) {
         RuntimeException caughtExceptionLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -108,7 +108,7 @@ final class MixedSupport054 {
         integerLocal11 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (integerArgument1 < 59) {
-            MixedSupport054.performAction0636(true, -112);
+            LobbyPanelTransitions.advanceLobbyPanelTransitions(true, -112);
           }
           if (null == AppletNavigationContext.integerArrayState0052 ||
             !(AppletNavigationContext.integerArrayState0052.length > PasswordValidator.integerState0774)) {
@@ -145,7 +145,7 @@ final class MixedSupport054 {
         }
     }
 
-    public static void performAction0634(byte byteArgument1) {
+    public static void clearStaticReferences(byte byteArgument1) {
         secondaryNodeHashTableState0001 = null;
         if (byteArgument1 <= 87) {
           return;

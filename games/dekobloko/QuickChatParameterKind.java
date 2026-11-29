@@ -37,15 +37,15 @@ final class QuickChatParameterKind {
           stackSceneWidgetLocal10 = ValidationStatusIcon.sceneWidgetState0035;
           stackBooleanLocal11 = false;
           stackBooleanLocal12 = (booleanArgument1) && (!booleanArgument3) && (!LobbyRoomRow.booleanState0202) && (null == AccountValidationResult.sceneWidgetPart013State0001) && (ValidationStatusIcon.sceneWidgetPart013State0002 == null);
-          ((SceneWidget) (Object) stackSceneWidgetLocal10).performAction1772(stackBooleanLocal11, stackBooleanLocal12);
+          ((SceneWidget) (Object) stackSceneWidgetLocal10).updateWidgetTreeInput(stackBooleanLocal11, stackBooleanLocal12);
           stackSceneWidgetLocal13 = TextFieldValidator.sceneWidgetState0151;
           stackBooleanLocal14 = false;
           stackBooleanLocal15 = (booleanArgument1) && (!booleanArgument3) && (!LobbyRoomRow.booleanState0202) && (AccountValidationResult.sceneWidgetPart013State0001 == null) && (null == ValidationStatusIcon.sceneWidgetPart013State0002);
-          ((SceneWidget) (Object) stackSceneWidgetLocal13).performAction1772(stackBooleanLocal14, stackBooleanLocal15);
+          ((SceneWidget) (Object) stackSceneWidgetLocal13).updateWidgetTreeInput(stackBooleanLocal14, stackBooleanLocal15);
           stackSceneWidgetLocal16 = TabbedPane.sceneWidgetState0115;
           stackBooleanLocal17 = false;
           stackBooleanLocal18 = (booleanArgument1) && (!booleanArgument3) && (LobbyRoomRow.booleanState0202);
-          ((SceneWidget) (Object) stackSceneWidgetLocal16).performAction1772(stackBooleanLocal17, stackBooleanLocal18);
+          ((SceneWidget) (Object) stackSceneWidgetLocal16).updateWidgetTreeInput(stackBooleanLocal17, stackBooleanLocal18);
           DisplayMode.mixedSupport006State0001.sceneWidgetPart011State0001.updateTabSelection(false);
           if (IterableNodeCollection.sceneWidgetState0126.integerState0891 != 0) {
             BufferedFile.booleanState0120 = true;
@@ -74,15 +74,15 @@ final class QuickChatParameterKind {
           stackSceneWidgetLocal1 = ValidationStatusIcon.sceneWidgetState0035;
           stackBooleanLocal2 = false;
           stackBooleanLocal3 = (booleanArgument1) && (!booleanArgument3) && (!LobbyRoomRow.booleanState0202) && (null == AccountValidationResult.sceneWidgetPart013State0001) && (ValidationStatusIcon.sceneWidgetPart013State0002 == null);
-          ((SceneWidget) (Object) stackSceneWidgetLocal1).performAction1772(stackBooleanLocal2, stackBooleanLocal3);
+          ((SceneWidget) (Object) stackSceneWidgetLocal1).updateWidgetTreeInput(stackBooleanLocal2, stackBooleanLocal3);
           stackSceneWidgetLocal4 = TextFieldValidator.sceneWidgetState0151;
           stackBooleanLocal5 = false;
           stackBooleanLocal6 = (booleanArgument1) && (!booleanArgument3) && (!LobbyRoomRow.booleanState0202) && (AccountValidationResult.sceneWidgetPart013State0001 == null) && (null == ValidationStatusIcon.sceneWidgetPart013State0002);
-          ((SceneWidget) (Object) stackSceneWidgetLocal4).performAction1772(stackBooleanLocal5, stackBooleanLocal6);
+          ((SceneWidget) (Object) stackSceneWidgetLocal4).updateWidgetTreeInput(stackBooleanLocal5, stackBooleanLocal6);
           stackSceneWidgetLocal7 = TabbedPane.sceneWidgetState0115;
           stackBooleanLocal8 = false;
           stackBooleanLocal9 = (booleanArgument1) && (!booleanArgument3) && (LobbyRoomRow.booleanState0202);
-          ((SceneWidget) (Object) stackSceneWidgetLocal7).performAction1772(stackBooleanLocal8, stackBooleanLocal9);
+          ((SceneWidget) (Object) stackSceneWidgetLocal7).updateWidgetTreeInput(stackBooleanLocal8, stackBooleanLocal9);
           DisplayMode.mixedSupport006State0001.sceneWidgetPart011State0001.updateTabSelection(false);
           if (IterableNodeCollection.sceneWidgetState0126.integerState0891 != 0) {
             BufferedFile.booleanState0120 = true;
@@ -112,10 +112,10 @@ final class QuickChatParameterKind {
         }
         if (0 != DraggableWidgetContainer.sceneWidgetState0109.integerState0891) {
           if (1 == MarkerSliderWidget.integerArrayState0014.length &&
-            MixedSupport053.integerState0272 != MarkerSliderWidget.integerArrayState0014[0]) {
-            MixedSupport053.integerState0272 = MarkerSliderWidget.integerArrayState0014[0];
+            LobbyGameContextSupport.integerState0272 != MarkerSliderWidget.integerArrayState0014[0]) {
+            LobbyGameContextSupport.integerState0272 = MarkerSliderWidget.integerArrayState0014[0];
           }
-          ArchiveIndex.performAction0047(Js5ArchiveManager.byteArrayState0017, integerArgument2, true, MixedSupport053.integerState0272, 0, true);
+          ArchiveIndex.performAction0047(Js5ArchiveManager.byteArrayState0017, integerArgument2, true, LobbyGameContextSupport.integerState0272, 0, true);
         }
         if (UiComponent.sceneWidgetState0009.integerState0891 != 0) {
           LobbyRoomRow.booleanState0202 = false;
@@ -199,7 +199,7 @@ final class QuickChatParameterKind {
     }
 
     final static void performAction1385(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
-        MixedSupport053.integerState0271 = integerArgument3;
+        LobbyGameContextSupport.integerState0271 = integerArgument3;
         int integerLocal1 = 22 % ((-8 - integerArgument2) / 37);
         FrameTimer.integerState0320 = integerArgument4;
         ArchiveContainerDecoder.integerState0296 = integerArgument1;

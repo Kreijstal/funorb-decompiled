@@ -417,7 +417,7 @@ final class DisplayNameSelectionPanel extends ComponentContainer implements Name
         if (!this.canSubmitDisplayName((byte) -29)) {
           return;
         }
-        PopupActionMenu.performAction0557(integerArgument1 + 14253, this.uiComponentPart021State0001.stringState0078);
+        PopupActionMenu.beginLoginWithRetainedText(integerArgument1 + 14253, this.uiComponentPart021State0001.stringState0078);
         if (integerArgument1 != -14356) {
           integerState0122 = -2;
         }

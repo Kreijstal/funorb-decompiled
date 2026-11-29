@@ -234,7 +234,7 @@ final class MixedSupport079 {
         if (integerArgument1 != -1) {
           return;
         }
-        MixedSupport033.performAction0494(2, booleanArgument2);
+        MixedSupport033.drawLobbyPanelsAndChat(2, booleanArgument2);
         MixedSupport036.performAction0507(integerArgument1 + 6, booleanArgument2);
     }
 

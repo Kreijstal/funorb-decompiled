@@ -246,16 +246,16 @@ abstract class ModalDialog extends ComponentContainer {
             }
             BirthDateInput.stringArrayState0051 = new String[integerLocal17];
             ArrayBlockSupport.copyObjectRange(VertexMesh.stringArrayState0053, 0, BirthDateInput.stringArrayState0051, 0, integerLocal17);
-            SceneWidgetPart014.stringArrayState0057 = new String[integerLocal15 - (integerLocal17 + 1)];
-            ArrayBlockSupport.copyObjectRange(VertexMesh.stringArrayState0053, integerLocal17 + 1, SceneWidgetPart014.stringArrayState0057, 0, -1 + (-integerLocal17 + integerLocal15));
+            LobbyContactRow.stringArrayState0057 = new String[integerLocal15 - (integerLocal17 + 1)];
+            ArrayBlockSupport.copyObjectRange(VertexMesh.stringArrayState0053, integerLocal17 + 1, LobbyContactRow.stringArrayState0057, 0, -1 + (-integerLocal17 + integerLocal15));
             if (MixedSupport121.stringArrayState0047.length >= BirthDateInput.stringArrayState0051.length) {
               stackIntegerLocal1 = MixedSupport121.stringArrayState0047.length;
             } else {
               stackIntegerLocal1 = BirthDateInput.stringArrayState0051.length;
             }
             integerLocal19 = stackIntegerLocal1;
-            if (ClientException.stringArrayState0006.length < SceneWidgetPart014.stringArrayState0057.length) {
-              stackIntegerLocal2 = SceneWidgetPart014.stringArrayState0057.length;
+            if (ClientException.stringArrayState0006.length < LobbyContactRow.stringArrayState0057.length) {
+              stackIntegerLocal2 = LobbyContactRow.stringArrayState0057.length;
             } else {
               stackIntegerLocal2 = ClientException.stringArrayState0006.length;
             }
@@ -292,10 +292,10 @@ abstract class ModalDialog extends ComponentContainer {
             for (integerLocal40 = 0; integerLocal40 < integerLocal20; integerLocal40++) {
               stackStringArrayLocal6 = EditableTextField.stringArrayState0039;
               stackIntegerLocal7 = 7 - (-integerLocal19 - integerLocal40);
-              if (SceneWidgetPart014.stringArrayState0057.length <= integerLocal40) {
+              if (LobbyContactRow.stringArrayState0057.length <= integerLocal40) {
                 stackStringLocal8 = "";
               } else {
-                stackStringLocal8 = SceneWidgetPart014.stringArrayState0057[integerLocal40];
+                stackStringLocal8 = LobbyContactRow.stringArrayState0057[integerLocal40];
               }
               stackStringArrayLocal6[stackIntegerLocal7] = stackStringLocal8;
             }
@@ -391,7 +391,7 @@ abstract class ModalDialog extends ComponentContainer {
         GameplayControls.performAction1750(TextLineMetrics.integerState0534, integerArgument1 + 190, 3, MixedSupport049.integerState0264, MixedSupport070.integerState0396, integerLocal2, -22981);
         SoftwareRaster.drawVerticalLine(309 + integerArgument1, 117, 242, 263172);
         SoftwareRaster.drawVerticalLine(310 + integerArgument1, 117, 242, 6316128);
-        MixedSupport042.performAction0537(130, integerArgument2 ^ 12362, 16694016, MixedSupport054.stringState0233, 320 + integerArgument1, SceneWidget.renderingSupport009State0007);
+        MixedSupport042.performAction0537(130, integerArgument2 ^ 12362, 16694016, LobbyPanelTransitions.stringState0233, 320 + integerArgument1, SceneWidget.renderingSupport009State0007);
         integerLocal1 = 145;
         MixedSupport121.computeRgbSprite1601(true, 0).drawScaled(320 + integerArgument1, integerLocal1, 18, 18);
         integerLocal1 = integerLocal1 + (16 * EmailDomainLabelValidator.drawOutlinedWrappedText(212, 0, integerLocal1, DelegatingCanvas.stringState0123, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -128, 0, 348 + integerArgument1) + 16);
@@ -436,7 +436,7 @@ abstract class ModalDialog extends ComponentContainer {
     abstract void drawDialogBackground(int integerArgument1, int integerArgument2, int integerArgument3);
 
     final static void performAction0168(byte byteArgument1) {
-        DelayedInboundPacket.networkSupport002State0001 = MixedSupport010.computeNetworkSupport0020142(true);
+        DelayedInboundPacket.networkSupport002State0001 = ClientThemeSetup.getSharedUiTheme(true);
         if (byteArgument1 > -12) {
           characterArrayState0003 = (char[]) null;
         }

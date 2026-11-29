@@ -105,7 +105,7 @@ final class AccountDialogAndChatSupport {
             stringState0464 = (String) null;
           }
           MixedSupport077.longState0029 = longArgument1;
-          MixedSupport017.booleanState0020 = true;
+          LobbyPanelRenderer.booleanState0020 = true;
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "rb.E(" + longArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ')');
         }

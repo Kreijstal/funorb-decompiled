@@ -516,15 +516,15 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
         int integerLocal13 = 0;
         String stringLocal14 = null;
         String stringLocal15 = null;
-        SceneWidgetPart014 sceneWidgetPart014Local16 = null;
-        SceneWidgetPart014 sceneWidgetPart014Local17 = null;
+        LobbyContactRow sceneWidgetPart014Local16 = null;
+        LobbyContactRow sceneWidgetPart014Local17 = null;
         String stringLocal18 = null;
         String stringLocal19 = null;
         int integerLocal20 = 0;
         Object objectLocal21;
         String stringLocal22;
         String stringLocal23;
-        SceneWidgetPart014 sceneWidgetPart014Local24;
+        LobbyContactRow sceneWidgetPart014Local24;
         integerLocal20 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (booleanArgument1) {
@@ -533,8 +533,8 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
           cipherPacketBufferLocal8 = LabeledWidgetContainer.cipherPacketBufferState0001;
           integerLocal10 = cipherPacketBufferLocal8.readUnsignedByte((byte) -25);
           if (integerLocal10 == 0) {
-            if (null == MixedSupport054.secondaryNodeHashTableState0001) {
-              MixedSupport054.secondaryNodeHashTableState0001 = new SecondaryNodeHashTable(128);
+            if (null == LobbyPanelTransitions.secondaryNodeHashTableState0001) {
+              LobbyPanelTransitions.secondaryNodeHashTableState0001 = new SecondaryNodeHashTable(128);
               MixedSupport029.integerState0182 = 0;
             }
             stackIntegerLocal3 = (cipherPacketBufferLocal8.readUnsignedByte((byte) -111) != 1) ? 0 : 1;
@@ -556,12 +556,12 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
             if (null == sceneWidgetPart014Local16) {
               sceneWidgetPart014Local16 = ValidationStatusIcon.computeSceneWidgetPart0140551(-3805, stringLocal18);
               if (null != sceneWidgetPart014Local16) {
-                MixedSupport054.secondaryNodeHashTableState0001.put(sceneWidgetPart014Local16, -1, (long)stringLocal19.hashCode());
+                LobbyPanelTransitions.secondaryNodeHashTableState0001.put(sceneWidgetPart014Local16, -1, (long)stringLocal19.hashCode());
               }
             }
             if (sceneWidgetPart014Local16 == null) {
-              sceneWidgetPart014Local16 = new SceneWidgetPart014();
-              MixedSupport054.secondaryNodeHashTableState0001.put(sceneWidgetPart014Local16, -1, (long)stringLocal19.hashCode());
+              sceneWidgetPart014Local16 = new LobbyContactRow();
+              LobbyPanelTransitions.secondaryNodeHashTableState0001.put(sceneWidgetPart014Local16, -1, (long)stringLocal19.hashCode());
               integerLocal1 = MixedSupport029.integerState0182;
               MixedSupport029.integerState0182 = MixedSupport029.integerState0182 + 1;
               sceneWidgetPart014Local16.integerState0920 = integerLocal1;
@@ -615,7 +615,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
             }
           }
           if (sceneWidgetPart014Local24 == null) {
-            sceneWidgetPart014Local24 = new SceneWidgetPart014();
+            sceneWidgetPart014Local24 = new LobbyContactRow();
             MixedSupport081.secondaryNodeHashTableState0003.put(sceneWidgetPart014Local24, -1, (long)ComponentContainer.normalizeAccountName((CharSequence) ((Object) stringLocal22), (byte) 2).hashCode());
             integerLocal2 = RegistrationAgreementPane.integerState0502;
             RegistrationAgreementPane.integerState0502 = RegistrationAgreementPane.integerState0502 + 1;
@@ -629,7 +629,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
           sceneWidgetPart014Local24.stringState0606 = stringLocal22;
           sceneWidgetPart014Local24.stringState0605 = stringLocal23;
           sceneWidgetPart014Local24.unlink((byte) 125);
-          sceneWidgetPart014Local17 = (SceneWidgetPart014) (RichTextWidget.nodeDequeState0027.beginBackward((byte) 18));
+          sceneWidgetPart014Local17 = (LobbyContactRow) (RichTextWidget.nodeDequeState0027.beginBackward((byte) 18));
           scanLoop1: while (true) {
             boolean frameRemainderLocal25 = true;
             if (sceneWidgetPart014Local17 != null) {
@@ -639,7 +639,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
               frameRemainderLocal25 = (integerLocal20 == 0);
               if ((frameRemainderLocal25) &&
                 (stackBooleanLocal4)) {
-                sceneWidgetPart014Local17 = (SceneWidgetPart014) (RichTextWidget.nodeDequeState0027.nextBackward(true));
+                sceneWidgetPart014Local17 = (LobbyContactRow) (RichTextWidget.nodeDequeState0027.nextBackward(true));
                 continue;
               }
             }

@@ -20,11 +20,11 @@ final class IconLabelWidget extends SceneWidget {
         if (integerArgument2 == 9328) {
           integerLocal1 = -integerArgument1;
           if (null != this.sceneWidgetState0101) {
-            integerLocal1 = this.sceneWidgetState0101.computeInteger1770(true);
+            integerLocal1 = this.sceneWidgetState0101.measureUnboundedContentWidth(true);
           }
           integerLocal2 = -integerArgument1;
           if (null != this.sceneWidgetState0100) {
-            integerLocal2 = this.sceneWidgetState0100.computeInteger1761((byte) 84, -integerLocal1 - integerArgument3 + this.integerState0896 - (integerArgument1 + integerArgument3));
+            integerLocal2 = this.sceneWidgetState0100.measureContentWidth((byte) 84, -integerLocal1 - integerArgument3 + this.integerState0896 - (integerArgument1 + integerArgument3));
           }
           integerLocal3 = integerArgument3 + (integerLocal2 + integerArgument1) + (integerArgument3 + integerLocal1);
           if (integerLocal3 > this.integerState0896) {
@@ -38,13 +38,13 @@ final class IconLabelWidget extends SceneWidget {
             integerArgument3 = integerArgument3 + (-integerLocal3 + this.integerState0896);
           }
           if (this.sceneWidgetState0101 != null) {
-            this.sceneWidgetState0101.performAction1764(integerLocal1, 0, 0, this.integerState0915, integerArgument3);
+            this.sceneWidgetState0101.setBoundsAndResetScroll(integerLocal1, 0, 0, this.integerState0915, integerArgument3);
             this.sceneWidgetState0101.integerState0885 = this.integerState0885;
           }
           if (null == this.sceneWidgetState0100) {
             return;
           }
-          this.sceneWidgetState0100.performAction1764(integerLocal2, 0, 0, this.integerState0915, integerArgument3 - (-integerLocal1 - integerArgument1));
+          this.sceneWidgetState0100.setBoundsAndResetScroll(integerLocal2, 0, 0, this.integerState0915, integerArgument3 - (-integerLocal1 - integerArgument1));
           if (this.sceneWidgetState0101 != null) {
             this.sceneWidgetState0100.integerState0916 = 0;
           } else {
@@ -56,11 +56,11 @@ final class IconLabelWidget extends SceneWidget {
         stringArrayArrayState0007 = (String[][]) null;
         integerLocal4 = -integerArgument1;
         if (null != this.sceneWidgetState0101) {
-          integerLocal4 = this.sceneWidgetState0101.computeInteger1770(true);
+          integerLocal4 = this.sceneWidgetState0101.measureUnboundedContentWidth(true);
         }
         integerLocal5 = -integerArgument1;
         if (null != this.sceneWidgetState0100) {
-          integerLocal5 = this.sceneWidgetState0100.computeInteger1761((byte) 84, -integerLocal4 - integerArgument3 + this.integerState0896 - (integerArgument1 + integerArgument3));
+          integerLocal5 = this.sceneWidgetState0100.measureContentWidth((byte) 84, -integerLocal4 - integerArgument3 + this.integerState0896 - (integerArgument1 + integerArgument3));
         }
         integerLocal6 = integerArgument3 + (integerLocal5 + integerArgument1) + (integerArgument3 + integerLocal4);
         if (integerLocal6 > this.integerState0896) {
@@ -74,13 +74,13 @@ final class IconLabelWidget extends SceneWidget {
           integerArgument3 = integerArgument3 + (-integerLocal6 + this.integerState0896);
         }
         if (this.sceneWidgetState0101 != null) {
-          this.sceneWidgetState0101.performAction1764(integerLocal4, 0, 0, this.integerState0915, integerArgument3);
+          this.sceneWidgetState0101.setBoundsAndResetScroll(integerLocal4, 0, 0, this.integerState0915, integerArgument3);
           this.sceneWidgetState0101.integerState0885 = this.integerState0885;
         }
         if (null == this.sceneWidgetState0100) {
           return;
         }
-        this.sceneWidgetState0100.performAction1764(integerLocal5, 0, 0, this.integerState0915, integerArgument3 - (-integerLocal4 - integerArgument1));
+        this.sceneWidgetState0100.setBoundsAndResetScroll(integerLocal5, 0, 0, this.integerState0915, integerArgument3 - (-integerLocal4 - integerArgument1));
         if (this.sceneWidgetState0101 != null) {
           this.sceneWidgetState0100.integerState0916 = 0;
         } else {
@@ -96,10 +96,10 @@ final class IconLabelWidget extends SceneWidget {
         if (integerArgument3 == 1940) {
           integerLocal1 = -integerArgument2;
           if (this.sceneWidgetState0101 != null) {
-            integerLocal2 = this.sceneWidgetState0101.computeInteger1770(true);
+            integerLocal2 = this.sceneWidgetState0101.measureUnboundedContentWidth(true);
           }
           if (this.sceneWidgetState0100 != null) {
-            integerLocal1 = this.sceneWidgetState0100.computeInteger1770(true);
+            integerLocal1 = this.sceneWidgetState0100.measureUnboundedContentWidth(true);
           }
           return integerArgument1 + integerLocal2 + integerArgument1 + integerArgument2 + integerLocal1;
         }
@@ -107,16 +107,16 @@ final class IconLabelWidget extends SceneWidget {
         IconLabelWidget.drawMouseTooltip((String) null, -28);
         integerLocal3 = -integerArgument2;
         if (this.sceneWidgetState0101 != null) {
-          integerLocal2 = this.sceneWidgetState0101.computeInteger1770(true);
+          integerLocal2 = this.sceneWidgetState0101.measureUnboundedContentWidth(true);
         }
         if (this.sceneWidgetState0100 != null) {
-          integerLocal3 = this.sceneWidgetState0100.computeInteger1770(true);
+          integerLocal3 = this.sceneWidgetState0100.measureUnboundedContentWidth(true);
         }
         return integerArgument1 + integerLocal2 + integerArgument1 + integerArgument2 + integerLocal3;
     }
 
     final void setBoundsAndLayoutChildren(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
-        this.performAction1764(integerArgument5, 0, integerArgument4, integerArgument1, integerArgument3);
+        this.setBoundsAndResetScroll(integerArgument5, 0, integerArgument4, integerArgument1, integerArgument3);
         this.layoutIconAndLabel(integerArgument6, 9328, integerArgument2);
         if (integerArgument7 != 500) {
           IconLabelWidget.computeBoolean1339(84);
@@ -178,14 +178,14 @@ final class IconLabelWidget extends SceneWidget {
           if (rgbSpriteArgument5 != null) {
             this.sceneWidgetState0101 = new SceneWidget(0L, sceneWidgetArgument3);
             this.sceneWidgetState0101.rgbSpriteState0070 = rgbSpriteArgument5;
-            this.performAction1768(this.sceneWidgetState0101, -16834);
+            this.addChild(this.sceneWidgetState0101, -16834);
           }
           if (stringArgument6 != null) {
             this.sceneWidgetState0100 = new SceneWidget(0L, sceneWidgetArgument4, stringArgument6);
-            this.performAction1768(this.sceneWidgetState0100, -16834);
-            this.performAction1774(-65);
+            this.addChild(this.sceneWidgetState0100, -16834);
+            this.markChildTreeForDrawStateRefresh(-65);
           } else {
-            this.performAction1774(-65);
+            this.markChildTreeForDrawStateRefresh(-65);
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal14) {

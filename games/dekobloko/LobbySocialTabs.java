@@ -76,9 +76,9 @@ final class LobbySocialTabs {
         if (integerArgument4 < 97) {
           LobbySocialTabs.drawMembershipBenefitsButton(127, 8, false, -33);
         }
-        EmailValidationError.sceneWidgetState0060.performAction1764(ValidationStatus.sceneWidgetState0112.integerState0896, 0, 0, ComponentContainer.integerState0377, 0);
-        TabbedPane.sceneWidgetState0114.performAction1764(-2 - MixedSupport139.integerState0855 + (ValidationStatus.sceneWidgetState0112.integerState0896 - 80) - 2, 0, ComponentContainer.integerState0377 + 2, 18, 0);
-        TextLayout.sceneWidgetState0010.performAction1764(MixedSupport139.integerState0855 + 82, 0, 2 + ComponentContainer.integerState0377, 18, -80 - MixedSupport139.integerState0855 + (ValidationStatus.sceneWidgetState0112.integerState0896 - 2));
+        EmailValidationError.sceneWidgetState0060.setBoundsAndResetScroll(ValidationStatus.sceneWidgetState0112.integerState0896, 0, 0, ComponentContainer.integerState0377, 0);
+        TabbedPane.sceneWidgetState0114.setBoundsAndResetScroll(-2 - MixedSupport139.integerState0855 + (ValidationStatus.sceneWidgetState0112.integerState0896 - 80) - 2, 0, ComponentContainer.integerState0377 + 2, 18, 0);
+        TextLayout.sceneWidgetState0010.setBoundsAndResetScroll(MixedSupport139.integerState0855 + 82, 0, 2 + ComponentContainer.integerState0377, 18, -80 - MixedSupport139.integerState0855 + (ValidationStatus.sceneWidgetState0112.integerState0896 - 2));
         MixedSupport066.sceneWidgetPart010State0003.setLobbyPaneBounds(0, 1, -ComponentContainer.integerState0377 + (ValidationStatus.sceneWidgetState0112.integerState0915 - 22), ComponentContainer.integerState0377 + 22, MixedSupport139.integerState0855, 2, ValidationStatus.sceneWidgetState0112.integerState0896, 20);
         RenderingSupport003.sceneWidgetPart010State0001.layoutLobbyPaneContents(MixedSupport139.integerState0855, 20, 2, 16);
     }

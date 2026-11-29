@@ -13,9 +13,9 @@ abstract class Framebuffer {
     static PalettedBitmapFont renderingSupport010State0001;
     static int integerState0192;
 
-    final void performAction0420(byte byteArgument1) {
+    final void bindFramebufferRaster(byte byteArgument1) {
         if (byteArgument1 > -82) {
-          this.performAction0420((byte) 23);
+          this.bindFramebufferRaster((byte) 23);
         }
         SoftwareRaster.setRasterBuffer(this.integerArrayState0040, this.integerState0190, this.integerState0191);
     }

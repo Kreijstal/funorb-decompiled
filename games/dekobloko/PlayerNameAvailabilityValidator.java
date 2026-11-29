@@ -81,7 +81,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
         if (integerArgument1 != 0) {
           String stringLocal1 = (String) null;
           PlayerNameAvailabilityValidator.replaceCharacter('_', (String) null, (String) null, -55);
-          if (!StandardContentDialog.computeBoolean1242(-30146)) {
+          if (!StandardContentDialog.isOfflineMode(-30146)) {
             SocketFactory.cipherPacketBufferState0002.writeCipheredByte(9, -4);
             MixedSupport083.booleanState0118 = true;
             AlphaWidgetContainer.integerState0188 = CheckboxWidget.integerState0149;
@@ -90,7 +90,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
           AccountCreationResultPanel.performAction1814(0, -80, true, 2, booleanArgument2, StatefulWidgetPainter.stringState0041);
           return;
         }
-        if (!StandardContentDialog.computeBoolean1242(-30146)) {
+        if (!StandardContentDialog.isOfflineMode(-30146)) {
           SocketFactory.cipherPacketBufferState0002.writeCipheredByte(9, -4);
           MixedSupport083.booleanState0118 = true;
           AlphaWidgetContainer.integerState0188 = CheckboxWidget.integerState0149;
@@ -294,7 +294,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
           }
           MatchingFieldValidator.writeEncryptedBuffer(AnimatedTileRegion.bigIntegerState0004, RichTextLayout.bigIntegerState0001, SocketFactory.cipherPacketBufferState0002, ObjectCacheEntry.packetBufferState0008, 0);
           SocketFactory.cipherPacketBufferState0002.writeLengthShort(true, SocketFactory.cipherPacketBufferState0002.position - integerLocal5);
-          AccountCreationResultPanel.performAction1818(4792, -1);
+          AccountCreationResultPanel.flushOutgoingClientPackets(4792, -1);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal9) {
           caughtExceptionLocal4 = caughtParameterLocal9;

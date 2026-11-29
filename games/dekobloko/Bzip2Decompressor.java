@@ -25,7 +25,7 @@ final class Bzip2Decompressor {
         integerLocal3 = mixedSupport141Argument1.integerState0867;
         integerLocal4 = mixedSupport141Argument1.integerState0864;
         integerLocal5 = mixedSupport141Argument1.integerState0866;
-        integerArrayLocal15 = SceneWidgetPart014.integerArrayState0257;
+        integerArrayLocal15 = LobbyContactRow.integerArrayState0257;
         integerArrayLocal14 = integerArrayLocal15;
         integerArrayLocal6 = integerArrayLocal14;
         integerLocal7 = mixedSupport141Argument1.integerState0871;
@@ -127,7 +127,7 @@ final class Bzip2Decompressor {
         mixedSupport141Argument1.integerState0867 = integerLocal3;
         mixedSupport141Argument1.integerState0864 = integerLocal4;
         mixedSupport141Argument1.integerState0866 = integerLocal5;
-        SceneWidgetPart014.integerArrayState0257 = integerArrayLocal6;
+        LobbyContactRow.integerArrayState0257 = integerArrayLocal6;
         mixedSupport141Argument1.integerState0871 = integerLocal7;
         mixedSupport141Argument1.byteArrayState0034 = byteArrayLocal8;
         mixedSupport141Argument1.integerState0869 = integerLocal9;
@@ -199,8 +199,8 @@ final class Bzip2Decompressor {
         objectLocal26 = null;
         objectLocal27 = null;
         mixedSupport141Argument1.integerState0862 = 1;
-        if (SceneWidgetPart014.integerArrayState0257 == null) {
-          SceneWidgetPart014.integerArrayState0257 = new int[mixedSupport141Argument1.integerState0862 * 100000];
+        if (LobbyContactRow.integerArrayState0257 == null) {
+          LobbyContactRow.integerArrayState0257 = new int[mixedSupport141Argument1.integerState0862 * 100000];
         }
         integerLocal28 = 1;
         while (true) {
@@ -371,14 +371,14 @@ final class Bzip2Decompressor {
                 mixedSupport141Argument1.integerArrayState0253[integerLocal6] = mixedSupport141Argument1.integerArrayState0253[integerLocal6] + mixedSupport141Argument1.integerArrayState0253[integerLocal6 - 1];
               }
               for (integerLocal6 = 0; integerLocal6 < integerLocal16; integerLocal6++) {
-                integerLocal3 = (byte)(SceneWidgetPart014.integerArrayState0257[integerLocal6] & 255);
+                integerLocal3 = (byte)(LobbyContactRow.integerArrayState0257[integerLocal6] & 255);
                 cachedIntegerLocal1 = mixedSupport141Argument1.integerArrayState0253[integerLocal3 & 255];
-                SceneWidgetPart014.integerArrayState0257[cachedIntegerLocal1] = SceneWidgetPart014.integerArrayState0257[cachedIntegerLocal1] | integerLocal6 << 8;
+                LobbyContactRow.integerArrayState0257[cachedIntegerLocal1] = LobbyContactRow.integerArrayState0257[cachedIntegerLocal1] | integerLocal6 << 8;
                 mixedSupport141Argument1.integerArrayState0253[integerLocal3 & 255] = mixedSupport141Argument1.integerArrayState0253[integerLocal3 & 255] + 1;
               }
-              mixedSupport141Argument1.integerState0871 = SceneWidgetPart014.integerArrayState0257[mixedSupport141Argument1.integerState0875] >> 8;
+              mixedSupport141Argument1.integerState0871 = LobbyContactRow.integerArrayState0257[mixedSupport141Argument1.integerState0875] >> 8;
               mixedSupport141Argument1.integerState0864 = 0;
-              mixedSupport141Argument1.integerState0871 = SceneWidgetPart014.integerArrayState0257[mixedSupport141Argument1.integerState0871];
+              mixedSupport141Argument1.integerState0871 = LobbyContactRow.integerArrayState0257[mixedSupport141Argument1.integerState0871];
               mixedSupport141Argument1.integerState0866 = (byte)(mixedSupport141Argument1.integerState0871 & 255);
               mixedSupport141Argument1.integerState0871 = mixedSupport141Argument1.integerState0871 >> 8;
               mixedSupport141Argument1.integerState0864 = mixedSupport141Argument1.integerState0864 + 1;
@@ -442,7 +442,7 @@ final class Bzip2Decompressor {
               }
               cachedIntegerLocal2 = mixedSupport141Argument1.byteArrayState0035[integerLocal3 & 255] & 255;
               mixedSupport141Argument1.integerArrayState0255[cachedIntegerLocal2] = mixedSupport141Argument1.integerArrayState0255[cachedIntegerLocal2] + 1;
-              SceneWidgetPart014.integerArrayState0257[integerLocal16] = mixedSupport141Argument1.byteArrayState0035[integerLocal3 & 255] & 255;
+              LobbyContactRow.integerArrayState0257[integerLocal16] = mixedSupport141Argument1.byteArrayState0035[integerLocal3 & 255] & 255;
               integerLocal16++;
               if (integerLocal14 == 0) {
                 integerLocal13++;
@@ -499,7 +499,7 @@ final class Bzip2Decompressor {
             integerLocal3 = mixedSupport141Argument1.byteArrayState0035[mixedSupport141Argument1.byteArrayState0039[mixedSupport141Argument1.integerArrayState0254[0]] & 255];
             mixedSupport141Argument1.integerArrayState0255[integerLocal3 & 255] = mixedSupport141Argument1.integerArrayState0255[integerLocal3 & 255] + integerLocal17;
             while (integerLocal17 > 0) {
-              SceneWidgetPart014.integerArrayState0257[integerLocal16] = integerLocal3 & 255;
+              LobbyContactRow.integerArrayState0257[integerLocal16] = integerLocal3 & 255;
               integerLocal16++;
               integerLocal17--;
             }

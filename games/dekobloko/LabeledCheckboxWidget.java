@@ -34,21 +34,21 @@ final class LabeledCheckboxWidget extends SceneWidget {
 
     final int measureLabeledCheckboxWidth(int integerArgument1, int integerArgument2) {
         if (integerArgument2 == -4168) {
-          return integerArgument1 + (this.sceneWidgetState0044.computeInteger1770(true) + this.sceneWidgetState0043.computeInteger1770(true));
+          return integerArgument1 + (this.sceneWidgetState0044.measureUnboundedContentWidth(true) + this.sceneWidgetState0043.measureUnboundedContentWidth(true));
         }
         LabeledCheckboxWidget.discardDeclaredStaticReferences(-106);
-        return integerArgument1 + (this.sceneWidgetState0044.computeInteger1770(true) + this.sceneWidgetState0043.computeInteger1770(true));
+        return integerArgument1 + (this.sceneWidgetState0044.measureUnboundedContentWidth(true) + this.sceneWidgetState0043.measureUnboundedContentWidth(true));
     }
 
     final void setLabeledCheckboxBounds(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
-        this.performAction1764(integerArgument1, 0, integerArgument3, integerArgument6, integerArgument4);
+        this.setBoundsAndResetScroll(integerArgument1, 0, integerArgument3, integerArgument6, integerArgument4);
         this.layoutCheckboxAndLabel(integerArgument5, integerArgument2 ^ integerArgument2);
     }
 
     private final void layoutCheckboxAndLabel(int integerArgument1, int integerArgument2) {
-        this.sceneWidgetState0044.performAction1764(this.sceneWidgetState0044.computeInteger1770(true), integerArgument2, 0, this.integerState0915, 0);
+        this.sceneWidgetState0044.setBoundsAndResetScroll(this.sceneWidgetState0044.measureUnboundedContentWidth(true), integerArgument2, 0, this.integerState0915, 0);
         int integerLocal1 = this.sceneWidgetState0044.integerState0896 + integerArgument1;
-        this.sceneWidgetState0043.performAction1764(this.integerState0896 - integerLocal1, 0, 0, this.integerState0915, integerLocal1);
+        this.sceneWidgetState0043.setBoundsAndResetScroll(this.integerState0896 - integerLocal1, 0, 0, this.integerState0915, integerLocal1);
     }
 
     private LabeledCheckboxWidget(long longArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3, String stringArgument4) {
@@ -57,9 +57,9 @@ final class LabeledCheckboxWidget extends SceneWidget {
           this.sceneWidgetState0044 = new SceneWidget(0L, sceneWidgetArgument2);
           this.sceneWidgetState0043 = new SceneWidget(0L, sceneWidgetArgument3);
           this.sceneWidgetState0043.stringState0598 = stringArgument4;
-          this.performAction1768(this.sceneWidgetState0044, -16834);
-          this.performAction1768(this.sceneWidgetState0043, -16834);
-          this.performAction1774(-126);
+          this.addChild(this.sceneWidgetState0044, -16834);
+          this.addChild(this.sceneWidgetState0043, -16834);
+          this.markChildTreeForDrawStateRefresh(-126);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ha.<init>(" + longArgument1 + ',' + (sceneWidgetArgument2 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument3 != null ? "{...}" : "null") + ',' + (stringArgument4 != null ? "{...}" : "null") + ')');
         }

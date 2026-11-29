@@ -181,8 +181,8 @@ final class VertexMesh {
             sceneWidgetLocal20.integerState0896 = 0;
             MixedSupport042.sceneWidgetState0033.stringState0598 = MultiplayerRankingTable.stringState0094.toUpperCase();
             integerLocal21 = (2 + AsyncUrlDownload.sceneWidgetState0093.integerState0896) / 2;
-            MixedSupport121.sceneWidgetState0117.performAction1764(-2 + integerLocal21, integerArgument4 ^ 48, -40 + AsyncUrlDownload.sceneWidgetState0093.integerState0915, 40, 0);
-            MixedSupport087.sceneWidgetState0091.performAction1764(AsyncUrlDownload.sceneWidgetState0093.integerState0896 - integerLocal21, integerArgument4 - 48, -40 + AsyncUrlDownload.sceneWidgetState0093.integerState0915, 40, integerLocal21);
+            MixedSupport121.sceneWidgetState0117.setBoundsAndResetScroll(-2 + integerLocal21, integerArgument4 ^ 48, -40 + AsyncUrlDownload.sceneWidgetState0093.integerState0915, 40, 0);
+            MixedSupport087.sceneWidgetState0091.setBoundsAndResetScroll(AsyncUrlDownload.sceneWidgetState0093.integerState0896 - integerLocal21, integerArgument4 - 48, -40 + AsyncUrlDownload.sceneWidgetState0093.integerState0915, 40, integerLocal21);
             if (MarkerSliderWidget.integerArrayState0014.length == 1 &&
               MarkerSliderWidget.integerArrayState0014[0] == 2) {
               integerLocal22 = 0;
@@ -300,7 +300,7 @@ final class VertexMesh {
                       }
                     }
                   }
-                  MixedSupport117.stringState0515 = "<col=A00000>" + BucketBoard.stringState0336 + "<br>" + PlayerNamePrompt.stringState0216 + (String) (objectLocal24);
+                  PlayerMenuAndTooltipSupport.stringState0515 = "<col=A00000>" + BucketBoard.stringState0336 + "<br>" + PlayerNamePrompt.stringState0216 + (String) (objectLocal24);
                 }
               }
             }
@@ -308,15 +308,15 @@ final class VertexMesh {
           stackSceneWidgetLocal8 = IsaacRandom.sceneWidgetState0023;
           stackBooleanLocal9 = false;
           stackBooleanLocal10 = (booleanArgument2) && (!booleanArgument3) && (!NanoFrameTimer.booleanState0028);
-          ((SceneWidget) (Object) stackSceneWidgetLocal8).performAction1772(stackBooleanLocal9, stackBooleanLocal10);
+          ((SceneWidget) (Object) stackSceneWidgetLocal8).updateWidgetTreeInput(stackBooleanLocal9, stackBooleanLocal10);
           stackSceneWidgetLocal11 = AsyncUrlDownload.sceneWidgetState0093;
           stackBooleanLocal12 = false;
           stackBooleanLocal13 = (booleanArgument2) && (!booleanArgument3) && (!NanoFrameTimer.booleanState0028);
-          ((SceneWidget) (Object) stackSceneWidgetLocal11).performAction1772(stackBooleanLocal12, stackBooleanLocal13);
+          ((SceneWidget) (Object) stackSceneWidgetLocal11).updateWidgetTreeInput(stackBooleanLocal12, stackBooleanLocal13);
           stackSceneWidgetLocal14 = MixedSupport083.sceneWidgetState0087;
           stackBooleanLocal15 = false;
           stackBooleanLocal16 = (booleanArgument2) && (!booleanArgument3) && (NanoFrameTimer.booleanState0028);
-          ((SceneWidget) (Object) stackSceneWidgetLocal14).performAction1772(stackBooleanLocal15, stackBooleanLocal16);
+          ((SceneWidget) (Object) stackSceneWidgetLocal14).updateWidgetTreeInput(stackBooleanLocal15, stackBooleanLocal16);
           PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.updateTabSelection(false);
           if (integerArgument4 != 48) {
             VertexMesh.performAction1721(49, 2, 67);

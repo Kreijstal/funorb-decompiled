@@ -67,7 +67,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           CacheWorkQueue.booleanState0079 = !booleanArgument3;
           if (integerArgument2 >= -70) {
             rgbSpriteLocal1 = (RgbSprite) null;
-            AccountCreationResultPanel.performAction1815((RgbSprite) null, 81);
+            AccountCreationResultPanel.setMembershipBenefitsLogo((RgbSprite) null, 81);
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
@@ -133,7 +133,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         }
     }
 
-    final static void performAction1818(int integerArgument1, int integerArgument2) {
+    final static void flushOutgoingClientPackets(int integerArgument1, int integerArgument2) {
         try {
           IOException iOException = null;
           Throwable caughtExceptionLocal2 = null;
@@ -256,7 +256,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         this.showAccountCreationResult(booleanArgument1, MixedSupport133.createAccountErrorResult(248, DualNodeDeque.stringState0007, -12), false);
     }
 
-    public static void performAction1821(int integerArgument1) {
+    public static void clearAccountCreationPanelStaticReferences(int integerArgument1) {
         midiSynthesizerState0001 = null;
         networkSupport012State0001 = null;
         sceneWidgetState0150 = null;
@@ -277,7 +277,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         return stackBooleanLocal1;
     }
 
-    final static ChatMessage computeMixedSupport0561813(byte byteArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+    final static ChatMessage rebuildChatRowsAndFindHoveredMessage(byte byteArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         boolean stackBooleanLocal1 = false;
         Object objectLocal2;
         int integerLocal3;
@@ -315,7 +315,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             if (mixedSupport056Local7.sceneWidgetState0049 == null ||
               MixedSupport109.booleanState0162) {
               if (null == mixedSupport056Local7.sceneWidgetState0049) {
-                MixedSupport010.integerState0067 = MixedSupport010.integerState0067 + 1;
+                ClientThemeSetup.integerState0067 = ClientThemeSetup.integerState0067 + 1;
               }
               stringLocal11 = GrowableIntArray.computeString1023(106, mixedSupport056Local7);
               stringLocal12 = stringLocal11 + BitmapFont.escapeMarkup(mixedSupport056Local7.stringState0241);
@@ -340,8 +340,8 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         while (integerLocal6 < ChatHistoryState.integerState0317) {
           mixedSupport056Local9 = ChatHistoryAndReportState.mixedSupport056ArrayState0001[integerLocal6];
           if (null != mixedSupport056Local9.sceneWidgetState0049) {
-            NanoFrameTimer.sceneWidgetPart008State0001.sceneWidgetState0090.performAction1768(mixedSupport056Local9.sceneWidgetState0049, -16834);
-            mixedSupport056Local9.sceneWidgetState0049.performAction1764(mixedSupport056Local9.sceneWidgetState0049.computeInteger1770(true), 0, integerLocal15, integerArgument2, integerArgument4);
+            NanoFrameTimer.sceneWidgetPart008State0001.sceneWidgetState0090.addChild(mixedSupport056Local9.sceneWidgetState0049, -16834);
+            mixedSupport056Local9.sceneWidgetState0049.setBoundsAndResetScroll(mixedSupport056Local9.sceneWidgetState0049.measureUnboundedContentWidth(true), 0, integerLocal15, integerArgument2, integerArgument4);
             integerLocal15 = integerLocal15 + integerArgument2;
             if (mixedSupport056Local9.sceneWidgetState0049.integerState0891 != 0) {
               objectLocal2 = mixedSupport056Local9;
@@ -376,7 +376,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         return (ChatMessage) (objectLocal2);
     }
 
-    final static void performAction1815(RgbSprite rgbSpriteArgument1, int integerArgument2) {
+    final static void setMembershipBenefitsLogo(RgbSprite rgbSpriteArgument1, int integerArgument2) {
         try {
           MixedSupport098.rgbSpriteState0040 = rgbSpriteArgument1;
           if (integerArgument2 != 369179521) {

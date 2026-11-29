@@ -676,7 +676,7 @@ final class ResourceArchive {
               WidgetStateStyle.writeAbuseReport(ChatHistoryAndReportState.sceneWidgetPart007State0001.longState0031, integerArgument1, ChatHistoryAndReportState.sceneWidgetPart007State0001.getReportedPlayerName((byte) -96), 97, integerLocal2 != 0, integerLocal1);
             }
             ChatHistoryAndReportState.sceneWidgetPart007State0001 = null;
-            AccountRegistrationPanel.performAction1598((byte) -76);
+            AccountRegistrationPanel.closePlayerContextMenu((byte) -76);
           }
         }
         if (integerArgument2 != 0) {

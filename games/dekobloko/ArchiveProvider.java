@@ -41,14 +41,14 @@ abstract class ArchiveProvider {
           if (LoginCredentials.integerState0348 <= 255) {
             return;
           }
-          if (MixedSupport117.integerState0757 <= 20) {
-            MixedSupport117.integerState0757 = MixedSupport117.integerState0757 + 1;
+          if (PlayerMenuAndTooltipSupport.integerState0757 <= 20) {
+            PlayerMenuAndTooltipSupport.integerState0757 = PlayerMenuAndTooltipSupport.integerState0757 + 1;
             LoginCredentials.integerState0348 = 255;
             return;
           }
           PlayerNameAvailabilityValidator.integerState0354 = PlayerNameAvailabilityValidator.integerState0354 + 1;
           LoginCredentials.integerState0348 = 0;
-          MixedSupport117.integerState0757 = 0;
+          PlayerMenuAndTooltipSupport.integerState0757 = 0;
           if (MixedSupport081.integerArrayState0153.length <= PlayerNameAvailabilityValidator.integerState0354) {
             PlayerNameAvailabilityValidator.integerState0354 = 0;
             return;
@@ -58,14 +58,14 @@ abstract class ArchiveProvider {
         if (LoginCredentials.integerState0348 <= 255) {
           return;
         }
-        if (MixedSupport117.integerState0757 <= 20) {
-          MixedSupport117.integerState0757 = MixedSupport117.integerState0757 + 1;
+        if (PlayerMenuAndTooltipSupport.integerState0757 <= 20) {
+          PlayerMenuAndTooltipSupport.integerState0757 = PlayerMenuAndTooltipSupport.integerState0757 + 1;
           LoginCredentials.integerState0348 = 255;
           return;
         }
         PlayerNameAvailabilityValidator.integerState0354 = PlayerNameAvailabilityValidator.integerState0354 + 1;
         LoginCredentials.integerState0348 = 0;
-        MixedSupport117.integerState0757 = 0;
+        PlayerMenuAndTooltipSupport.integerState0757 = 0;
         if (MixedSupport081.integerArrayState0153.length <= PlayerNameAvailabilityValidator.integerState0354) {
           PlayerNameAvailabilityValidator.integerState0354 = 0;
           return;

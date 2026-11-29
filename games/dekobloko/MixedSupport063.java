@@ -110,7 +110,7 @@ final class MixedSupport063 {
             integerLocal8 = integerArgument4;
             integerLocal9 = integerArgument6;
             for (integerLocal1 = integerArgument7; integerArgument3 > integerLocal1; integerLocal1++) {
-              integerLocal10 = MixedSupport017.integerArrayState0022[integerLocal1];
+              integerLocal10 = LobbyPanelRenderer.integerArrayState0022[integerLocal1];
               if (!booleanArgument2) {
                 stackIntegerLocal3 = NineSliceSprite.integerArrayState0020[integerLocal10];
               } else {
@@ -122,10 +122,10 @@ final class MixedSupport063 {
                   integerLocal9 = integerLocal11;
                 }
               } else {
-                MixedSupport017.integerArrayState0022[integerLocal1] = MixedSupport017.integerArrayState0022[integerLocal7];
+                LobbyPanelRenderer.integerArrayState0022[integerLocal1] = LobbyPanelRenderer.integerArrayState0022[integerLocal7];
                 previousIntegerLocal2 = integerLocal7;
                 integerLocal7++;
-                MixedSupport017.integerArrayState0022[previousIntegerLocal2] = integerLocal10;
+                LobbyPanelRenderer.integerArrayState0022[previousIntegerLocal2] = integerLocal10;
                 if (integerLocal8 > integerLocal11) {
                   integerLocal8 = integerLocal11;
                 }
@@ -137,11 +137,11 @@ final class MixedSupport063 {
           }
           for (integerLocal13 = -1 + integerArgument3; integerLocal13 > integerArgument7; integerLocal13--) {
             for (integerLocal14 = integerArgument7; integerLocal13 > integerLocal14; integerLocal14++) {
-              integerLocal15 = MixedSupport017.integerArrayState0022[integerLocal14];
-              integerLocal16 = MixedSupport017.integerArrayState0022[1 + integerLocal14];
+              integerLocal15 = LobbyPanelRenderer.integerArrayState0022[integerLocal14];
+              integerLocal16 = LobbyPanelRenderer.integerArrayState0022[1 + integerLocal14];
               if (IsaacRandom.computeBoolean0411((byte) 100, booleanArgument2, integerLocal16, integerLocal15)) {
-                MixedSupport017.integerArrayState0022[integerLocal14] = integerLocal16;
-                MixedSupport017.integerArrayState0022[1 + integerLocal14] = integerLocal15;
+                LobbyPanelRenderer.integerArrayState0022[integerLocal14] = integerLocal16;
+                LobbyPanelRenderer.integerArrayState0022[1 + integerLocal14] = integerLocal15;
               }
             }
           }

@@ -112,7 +112,7 @@ abstract class ArchiveNetworkClient {
             if (integerArgument3 == 8) {
               integerArgument3 = 2;
               if (BirthDateInput.booleanState0198) {
-                stringArgument1 = MixedSupport143.stringState0600;
+                stringArgument1 = QuickChatAndWidgetSupport.stringState0600;
               } else {
                 stringArgument1 = MixedSupport024.stringState0115;
               }

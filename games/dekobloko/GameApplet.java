@@ -104,7 +104,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         String stackStringLocal7 = null;
         RuntimeException caughtExceptionLocal8 = null;
         try {
-          if (null != MixedSupport054.frameState0001) {
+          if (null != LobbyPanelTransitions.frameState0001) {
             stackObjectLocal2 = null;
             return (String) (stackObjectLocal2);
           }
@@ -136,7 +136,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         java.applet.AppletContext stackAppletContextLocal4 = null;
         RuntimeException caughtExceptionLocal5 = null;
         try {
-          if (MixedSupport054.frameState0001 != null) {
+          if (LobbyPanelTransitions.frameState0001 != null) {
             stackObjectLocal2 = null;
             return (java.applet.AppletContext) (stackObjectLocal2);
           }
@@ -184,7 +184,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               EmailLoginCredentials.integerState0548 = integerArgument5;
               GzipDecompressor.integerState0436 = integerArgument5;
               AccountValidationRequest.gameAppletState0001 = this;
-              SceneWidgetPart014.integerState0919 = integerArgument7;
+              LobbyContactRow.integerState0919 = integerArgument7;
               MixedSupport122.appletState0002 = DraggableWidgetContainer.computeApplet1485(25144);
               cachedPlatformServiceLocal1 = new PlatformService(integerArgument2, stringArgument1, integerArgument3, booleanArgument4);
               GzipDecompressor.platformServiceState0003 = cachedPlatformServiceLocal1;
@@ -303,14 +303,14 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             ContextualClientException.integerState0339 = ContextualClientException.integerState0339 - 50;
             GameDomainSupport004.canvasState0001.setSize(LabeledWidgetContainer.integerState0133, EmailLoginCredentials.integerState0548);
             GameDomainSupport004.canvasState0001.setVisible(true);
-            boolean sharedTailLocal8 = (null != MixedSupport054.frameState0001 &&
+            boolean sharedTailLocal8 = (null != LobbyPanelTransitions.frameState0001 &&
               NetworkSupport009.frameState0002 == null);
             if (!sharedTailLocal8) {
               GameDomainSupport004.canvasState0001.setLocation(IconLabelWidget.integerState0648, BirthDateTextFields.integerState0592);
               sharedTailLocal8 = (DekoBlokoClient.obfuscationControl);
             }
             if (sharedTailLocal8) {
-              insetsLocal4 = MixedSupport054.frameState0001.getInsets();
+              insetsLocal4 = LobbyPanelTransitions.frameState0001.getInsets();
               GameDomainSupport004.canvasState0001.setLocation(IconLabelWidget.integerState0648 + insetsLocal4.left, BirthDateTextFields.integerState0592 + insetsLocal4.top);
             }
           }
@@ -344,21 +344,21 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             frameRemainderLocal7 = (integerLocal4 != 0);
           }
           if (frameRemainderLocal7) {
-            if (MixedSupport054.frameState0001 == null) {
+            if (LobbyPanelTransitions.frameState0001 == null) {
               if (GameTextResources.appletState0001 != null) {
                 objectLocal2 = GameTextResources.appletState0001;
                 if (integerLocal4 != 0) {
                   objectLocal2 = AccountValidationRequest.gameAppletState0001;
-                  objectLocal2 = MixedSupport054.frameState0001;
+                  objectLocal2 = LobbyPanelTransitions.frameState0001;
                 }
               } else {
                 objectLocal2 = AccountValidationRequest.gameAppletState0001;
                 if (integerLocal4 != 0) {
-                  objectLocal2 = MixedSupport054.frameState0001;
+                  objectLocal2 = LobbyPanelTransitions.frameState0001;
                 }
               }
             } else {
-              objectLocal2 = MixedSupport054.frameState0001;
+              objectLocal2 = LobbyPanelTransitions.frameState0001;
             }
           }
           ((java.awt.Container) (objectLocal2)).setLayout((java.awt.LayoutManager) null);
@@ -366,8 +366,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           ((java.awt.Container) (objectLocal2)).add((java.awt.Component) ((Object) GameDomainSupport004.canvasState0001));
           GameDomainSupport004.canvasState0001.setSize(LabeledWidgetContainer.integerState0133, EmailLoginCredentials.integerState0548);
           GameDomainSupport004.canvasState0001.setVisible(true);
-          if (MixedSupport054.frameState0001 == objectLocal2) {
-            insetsLocal3 = MixedSupport054.frameState0001.getInsets();
+          if (LobbyPanelTransitions.frameState0001 == objectLocal2) {
+            insetsLocal3 = LobbyPanelTransitions.frameState0001.getInsets();
             GameDomainSupport004.canvasState0001.setLocation(insetsLocal3.left + IconLabelWidget.integerState0648, BirthDateTextFields.integerState0592 + insetsLocal3.top);
             if (integerLocal4 != 0) {
               GameDomainSupport004.canvasState0001.setLocation(IconLabelWidget.integerState0648, BirthDateTextFields.integerState0592);
@@ -432,7 +432,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             }
           }
           this.releaseGameResources(124);
-          if (null != MixedSupport054.frameState0001) {
+          if (null != LobbyPanelTransitions.frameState0001) {
             try {
               System.exit(0);
             } catch (java.lang.Throwable caughtParameterLocal10) {
@@ -775,7 +775,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
 
     public final java.net.URL getCodeBase() {
         RuntimeException runtimeExceptionLocal1;
-        if (null != MixedSupport054.frameState0001) {
+        if (null != LobbyPanelTransitions.frameState0001) {
           return null;
         }
         if (null != GameTextResources.appletState0001 &&
@@ -847,7 +847,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         java.net.URL stackURLLocal4 = null;
         RuntimeException caughtExceptionLocal5 = null;
         try {
-          if (MixedSupport054.frameState0001 != null) {
+          if (LobbyPanelTransitions.frameState0001 != null) {
             stackObjectLocal2 = null;
             return (java.net.URL) (stackObjectLocal2);
           }

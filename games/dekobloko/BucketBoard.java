@@ -1015,7 +1015,7 @@ final class BucketBoard {
           if (SceneWidget.mixedSupport099State0001 != null &&
             SceneWidget.mixedSupport099State0001.dispatchSelectedContextAction(booleanArgument5, integerArgument4, integerArgument1, 0, integerArgument6)) {
             booleanArgument5 = false;
-            AccountRegistrationPanel.performAction1598((byte) -78);
+            AccountRegistrationPanel.closePlayerContextMenu((byte) -78);
           }
           MixedSupport079.performAction1002(booleanArgument5, 0, integerArgument6);
           ResourceArchive.pollTextEntryDialog(integerArgument3, 0, booleanArgument5);
@@ -2131,7 +2131,7 @@ final class BucketBoard {
         try {
           EditableTextField.bitmapFontState0019 = bitmapFontArgument3;
           LobbyLabelsAndMode.integerState0568 = integerArgument4;
-          MixedSupport010.bitmapFontState0005 = bitmapFontArgument1;
+          ClientThemeSetup.bitmapFontState0005 = bitmapFontArgument1;
           NetworkArchiveRequest.performAction1247(31004, SoftwareRaster.integerState0285 / 2, SoftwareRaster.integerState0284 / 2);
           LobbyListPane.performAction1460(bitmapFontArgument3.integerState0517, bitmapFontArgument1.integerState0523 + bitmapFontArgument1.integerState0517, (byte) -91, bitmapFontArgument1.integerState0517, bitmapFontArgument3.integerState0517 + bitmapFontArgument3.integerState0523);
           if (!booleanArgument2) {

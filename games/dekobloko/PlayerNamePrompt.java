@@ -21,7 +21,7 @@ final class PlayerNamePrompt extends SceneWidget {
         StringBuilder discarded$4 = null;
         int integerLocal5;
         integerLocal5 = DekoBlokoClient.obfuscationControl ? 1 : 0;
-        this.performAction1772(false, booleanArgument2);
+        this.updateWidgetTreeInput(false, booleanArgument2);
         if (!booleanArgument2) {
           this.sceneWidgetState0046.stringState0598 = this.stringBuilderState0002.toString();
           if (booleanArgument2 &&
@@ -458,20 +458,20 @@ final class PlayerNamePrompt extends SceneWidget {
         this.integerState0268 = 0;
         try {
           this.sceneWidgetState0045 = new SceneWidget(0L, sceneWidgetArgument7, stringArgument5);
-          this.performAction1768(this.sceneWidgetState0045, -16834);
+          this.addChild(this.sceneWidgetState0045, -16834);
           this.sceneWidgetState0046 = new SceneWidget(0L, sceneWidgetArgument8);
           this.sceneWidgetState0046.integerState0910 = 16764006;
-          this.performAction1768(this.sceneWidgetState0046, -16834);
+          this.addChild(this.sceneWidgetState0046, -16834);
           this.sceneWidgetState0046.stringState0599 = "|";
           this.stringBuilderState0002 = new StringBuilder(12);
-          integerLocal11 = this.sceneWidgetState0045.computeInteger1770(true);
-          this.sceneWidgetState0045.performAction1764(integerLocal11, 0, 3, ComponentContainer.integerState0377, 5);
-          this.sceneWidgetState0046.performAction1764(integerLocal11, 0, ComponentContainer.integerState0377 + 3, ComponentContainer.integerState0377, 5);
+          integerLocal11 = this.sceneWidgetState0045.measureUnboundedContentWidth(true);
+          this.sceneWidgetState0045.setBoundsAndResetScroll(integerLocal11, 0, 3, ComponentContainer.integerState0377, 5);
+          this.sceneWidgetState0046.setBoundsAndResetScroll(integerLocal11, 0, ComponentContainer.integerState0377 + 3, ComponentContainer.integerState0377, 5);
           integerLocal13 = 10 + integerLocal11;
           integerLocal14 = 3 + (3 + 2 * ComponentContainer.integerState0377);
           integerLocal15 = MixedSupport139.computeInteger1726(integerArgument3, -18265, integerLocal13, integerArgument1);
           integerLocal16 = MixedSupport088.computeInteger1136(integerArgument4, 0, integerLocal14, integerArgument2);
-          this.performAction1764(integerLocal13, 0, integerLocal16, integerLocal14, integerLocal15);
+          this.setBoundsAndResetScroll(integerLocal13, 0, integerLocal16, integerLocal14, integerLocal15);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal17) {
           caughtExceptionLocal10 = caughtParameterLocal17;

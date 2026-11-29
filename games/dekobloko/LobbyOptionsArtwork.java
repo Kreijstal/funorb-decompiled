@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport111 {
+final class LobbyOptionsArtwork {
     static String stringState0484;
     static RgbSprite rgbSpriteState0052;
     static int[] integerArrayState0200;

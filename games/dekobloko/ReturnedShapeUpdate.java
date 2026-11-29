@@ -39,7 +39,7 @@ final class ReturnedShapeUpdate extends HashNode {
           charSequenceLocal4 = (CharSequence) ((Object) stringArgument3);
           TextLayout.stringState0081 = ComponentContainer.normalizeAccountName(charSequenceLocal4, (byte) 2);
           LoginCredentialPayload.longState0017 = longArgument2;
-          sceneWidgetPart005Local3 = MixedSupport143.computeSceneWidgetPart0051780(integerArrayArgument1, ArchiveIndex.sceneWidgetState0001, (byte) -127, ClientNoticeAndMenuFrameState.sceneWidgetState0031, NodeDequeCursor.sceneWidgetState0103);
+          sceneWidgetPart005Local3 = QuickChatAndWidgetSupport.buildQuickChatPhraseMenu(integerArrayArgument1, ArchiveIndex.sceneWidgetState0001, (byte) -127, ClientNoticeAndMenuFrameState.sceneWidgetState0031, NodeDequeCursor.sceneWidgetState0103);
           DualNode.performAction0127((byte) 120, sceneWidgetPart005Local3);
           return true;
         } catch (java.lang.RuntimeException caughtParameterLocal11) {
@@ -162,7 +162,7 @@ final class ReturnedShapeUpdate extends HashNode {
 
     final static void performAction1757(int integerArgument1, QuickChatMenu sceneWidgetPart005Argument2) {
         try {
-          FrameTimer.sceneWidgetState0055.performAction1768(sceneWidgetPart005Argument2, -16834);
+          FrameTimer.sceneWidgetState0055.addChild(sceneWidgetPart005Argument2, -16834);
           int integerLocal1 = 14 / ((55 - integerArgument1) / 49);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "vm.B(" + integerArgument1 + ',' + (sceneWidgetPart005Argument2 != null ? "{...}" : "null") + ')');

@@ -267,13 +267,13 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
         }
     }
 
-    final static SceneWidgetPart014 computeSceneWidgetPart0141013(int integerArgument1, boolean booleanArgument2, byte byteArgument3) {
+    final static LobbyContactRow computeSceneWidgetPart0141013(int integerArgument1, boolean booleanArgument2, byte byteArgument3) {
         VerticalScrollPane stackSceneWidgetPart008Local1;
         int stackIntegerLocal2;
         int stackIntegerLocal3;
         int stackIntegerLocal4;
         boolean stackBooleanLocal5 = false;
-        SceneWidgetPart014 stackSceneWidgetPart014Local6 = null;
+        LobbyContactRow stackSceneWidgetPart014Local6 = null;
         SceneWidget stackSceneWidgetLocal7 = null;
         String stackStringLocal8 = null;
         SceneWidget stackSceneWidgetLocal9 = null;
@@ -282,13 +282,13 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
         Object stackObjectLocal12 = null;
         Object stackObjectLocal13 = null;
         RuntimeException caughtExceptionLocal14 = null;
-        SceneWidgetPart014 stackOut_20_0;
+        LobbyContactRow stackOut_20_0;
         int integerLocal16 = 0;
         RuntimeException runtimeExceptionLocal17 = null;
         NodeDeque nodeDequeLocal18 = null;
         Object objectLocal19 = null;
         Object objectLocal20 = null;
-        SceneWidgetPart014 sceneWidgetPart014Local21 = null;
+        LobbyContactRow sceneWidgetPart014Local21 = null;
         int integerLocal22 = 0;
         int integerLocal23 = 0;
         int integerLocal24 = 0;
@@ -336,7 +336,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
             EmailValidationError.sceneWidgetState0060.stringState0598 = NodeHashTableIterator.substituteIndexedPlaceholders(98, LobbyRoomRow.stringState0587, new String[]{MixedSupport033.stringState0159});
             MixedSupport066.sceneWidgetPart010State0003.sceneWidgetPart008State0005.sceneWidgetState0089.stringState0598 = null;
             objectLocal20 = null;
-            sceneWidgetPart014Local21 = (SceneWidgetPart014) (nodeDequeLocal18.beginBackward((byte) -108));
+            sceneWidgetPart014Local21 = (LobbyContactRow) (nodeDequeLocal18.beginBackward((byte) -108));
             while (true) {
               if (null != sceneWidgetPart014Local21) {
                 integerLocal22 = 0;
@@ -346,13 +346,13 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
                 if (integerLocal33 == 0) {
                   if (stackSceneWidgetPart014Local6.nodeDequeState0034 == null) {
                     sceneWidgetPart014Local21.sceneWidgetState0147 = new SceneWidget(0L, AbstractSprite.sceneWidgetState0040);
-                    sceneWidgetPart014Local21.performAction1768(sceneWidgetPart014Local21.sceneWidgetState0147, -16834);
+                    sceneWidgetPart014Local21.addChild(sceneWidgetPart014Local21.sceneWidgetState0147, -16834);
                     sceneWidgetPart014Local21.sceneWidgetState0149 = new SceneWidget(0L, MixedSupport036.sceneWidgetState0027);
-                    sceneWidgetPart014Local21.performAction1768(sceneWidgetPart014Local21.sceneWidgetState0149, -16834);
+                    sceneWidgetPart014Local21.addChild(sceneWidgetPart014Local21.sceneWidgetState0149, -16834);
                     sceneWidgetPart014Local21.sceneWidgetState0148 = new SceneWidget(0L, AbstractSprite.sceneWidgetState0040);
-                    sceneWidgetPart014Local21.performAction1768(sceneWidgetPart014Local21.sceneWidgetState0148, -16834);
+                    sceneWidgetPart014Local21.addChild(sceneWidgetPart014Local21.sceneWidgetState0148, -16834);
                     sceneWidgetPart014Local21.sceneWidgetState0149.integerState0916 = 2;
-                    sceneWidgetPart014Local21.performAction1774(-112);
+                    sceneWidgetPart014Local21.markChildTreeForDrawStateRefresh(-112);
                     integerLocal22 = 1;
                   }
                   sceneWidgetPart014Local21.integerState0896 = MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0108.integerState0896;
@@ -372,7 +372,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
                     !sceneWidgetPart014Local21.stringState0605.equals("")) {
                     sceneWidgetPart014Local21.sceneWidgetState0148.integerState0889 = integerLocal25;
                     sceneWidgetPart014Local21.sceneWidgetState0148.rgbSpriteState0070 = DefaultTextWidgetRenderer.rgbSpriteState0001;
-                    sceneWidgetPart014Local21.sceneWidgetState0148.performAction1764(3 + DefaultTextWidgetRenderer.rgbSpriteState0001.integerState0254, 0, integerLocal23, ComponentContainer.integerState0377, 0);
+                    sceneWidgetPart014Local21.sceneWidgetState0148.setBoundsAndResetScroll(3 + DefaultTextWidgetRenderer.rgbSpriteState0001.integerState0254, 0, integerLocal23, ComponentContainer.integerState0377, 0);
                     integerLocal26 = 1;
                   }
                   sceneWidgetPart014Local21.sceneWidgetState0149.integerState0910 = integerLocal24;
@@ -396,7 +396,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
                     stackStringLocal8 = BitmapFont.truncateWithEllipsis(sceneWidgetPart014Local21.sceneWidgetState0147.bitmapFontState0020, sceneWidgetPart014Local21.stringState0606, integerLocal28);
                   }
                   stackSceneWidgetLocal7.stringState0598 = stackStringLocal8;
-                  sceneWidgetPart014Local21.sceneWidgetState0147.performAction1764(integerLocal28, 0, integerLocal23, ComponentContainer.integerState0377, integerLocal27);
+                  sceneWidgetPart014Local21.sceneWidgetState0147.setBoundsAndResetScroll(integerLocal28, 0, integerLocal23, ComponentContainer.integerState0377, integerLocal27);
                   stackSceneWidgetLocal9 = sceneWidgetPart014Local21.sceneWidgetState0149;
                   if (null != sceneWidgetPart014Local21.stringState0604) {
                     stackStringLocal10 = sceneWidgetPart014Local21.stringState0604;
@@ -404,7 +404,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
                     stackStringLocal10 = MixedSupport109.stringState0475;
                   }
                   stackSceneWidgetLocal9.stringState0598 = stackStringLocal10;
-                  sceneWidgetPart014Local21.sceneWidgetState0149.performAction1764(80, 0, integerLocal23, ComponentContainer.integerState0377, sceneWidgetPart014Local21.integerState0896 - 80);
+                  sceneWidgetPart014Local21.sceneWidgetState0149.setBoundsAndResetScroll(80, 0, integerLocal23, ComponentContainer.integerState0377, sceneWidgetPart014Local21.integerState0896 - 80);
                   stackIntegerLocal11 = (sceneWidgetPart014Local21.sceneWidgetState0147.stringState0598.equals(sceneWidgetPart014Local21.stringState0606)) ? 0 : 1;
                   integerLocal29 = stackIntegerLocal11;
                   integerLocal23 = integerLocal23 + ComponentContainer.integerState0377;
@@ -412,13 +412,13 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
                     sceneWidgetPart014Local21.integerState0895 = integerLocal23 - sceneWidgetPart014Local21.integerState0915;
                   }
                   if (integerLocal22 != 0) {
-                    MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0108.performAction1769((SceneWidget) (objectLocal20), sceneWidgetPart014Local21, 2, 0);
+                    MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0108.positionWidgetBelow((SceneWidget) (objectLocal20), sceneWidgetPart014Local21, 2, 0);
                   }
                   if (sceneWidgetPart014Local21.sceneWidgetState0148 == null ||
                     !sceneWidgetPart014Local21.sceneWidgetState0148.booleanState0218) {
                     if (sceneWidgetPart014Local21.integerState0891 != 0) {
                       stringLocal30 = sceneWidgetPart014Local21.stringState0606;
-                      MixedSupport117.performAction1526(stringLocal30, (int[]) null, 101, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetPart008State0005, sceneWidgetPart014Local21, (String) null, 0L, -1, -1);
+                      PlayerMenuAndTooltipSupport.createPlayerContextMenuWithIntegerArgument(stringLocal30, (int[]) null, 101, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetPart008State0005, sceneWidgetPart014Local21, (String) null, 0L, -1, -1);
                       objectLocal19 = sceneWidgetPart014Local21;
                       if (sceneWidgetPart014Local21.stringState0604 != null &&
                         !LoginProgressSupport.isActivePrivateChatRecipient(-103, SceneWidget.mixedSupport099State0001.stringState0418) &&
@@ -429,18 +429,18 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
                           mixedSupport099Local31.sceneWidgetPart002State0002.addTextAction(stringLocal32, 8, 80);
                         }
                         mixedSupport099Local34 = SceneWidget.mixedSupport099State0001;
-                        stringLocal35 = NodeHashTableIterator.substituteIndexedPlaceholders(99, MixedSupport143.stringState0601, new String[]{stringLocal30});
+                        stringLocal35 = NodeHashTableIterator.substituteIndexedPlaceholders(99, QuickChatAndWidgetSupport.stringState0601, new String[]{stringLocal30});
                         mixedSupport099Local34.sceneWidgetPart002State0002.addTextAction(stringLocal35, 18, 65);
                       }
                     } else if (sceneWidgetPart014Local21.sceneWidgetState0147.booleanState0218 &&
                       integerLocal29 != 0) {
-                      MixedSupport117.stringState0515 = sceneWidgetPart014Local21.stringState0606;
+                      PlayerMenuAndTooltipSupport.stringState0515 = sceneWidgetPart014Local21.stringState0606;
                     }
                   } else {
-                    MixedSupport117.stringState0515 = sceneWidgetPart014Local21.stringState0605;
+                    PlayerMenuAndTooltipSupport.stringState0515 = sceneWidgetPart014Local21.stringState0605;
                   }
                   objectLocal20 = sceneWidgetPart014Local21;
-                  sceneWidgetPart014Local21 = (SceneWidgetPart014) (nodeDequeLocal18.nextBackward(true));
+                  sceneWidgetPart014Local21 = (LobbyContactRow) (nodeDequeLocal18.nextBackward(true));
                   continue;
                 }
               } else {
@@ -459,7 +459,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
             }
           }
           stackObjectLocal13 = objectLocal19;
-          return (SceneWidgetPart014) (stackObjectLocal13);
+          return (LobbyContactRow) (stackObjectLocal13);
         } catch (java.lang.RuntimeException caughtParameterLocal37) {
           caughtExceptionLocal14 = caughtParameterLocal37;
           runtimeExceptionLocal17 = caughtExceptionLocal14;

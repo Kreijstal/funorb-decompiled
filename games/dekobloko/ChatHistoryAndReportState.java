@@ -31,9 +31,9 @@ final class ChatHistoryAndReportState {
         RuntimeException caughtExceptionLocal4 = null;
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          MixedSupport063.performAction0750((byte) -33, true, ValidatedTextField.integerState0556, MixedSupport010.integerState0066, integerArgument1, RenderingSupport003.integerState0252, 0);
+          MixedSupport063.performAction0750((byte) -33, true, ValidatedTextField.integerState0556, ClientThemeSetup.integerState0066, integerArgument1, RenderingSupport003.integerState0252, 0);
           for (integerLocal1 = 0; ValidatedTextField.integerState0556 > integerLocal1; integerLocal1++) {
-            MixedSupport017.integerArrayState0022[integerLocal1 + integerArgument1] = integerLocal1;
+            LobbyPanelRenderer.integerArrayState0022[integerLocal1 + integerArgument1] = integerLocal1;
           }
           if (byteArgument2 != 6) {
             byteArrayArrayState0007 = (byte[][]) null;

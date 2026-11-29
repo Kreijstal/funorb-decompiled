@@ -133,7 +133,7 @@ abstract class FunOrbClient extends GameApplet {
               SocketFactory.cipherPacketBufferState0002.writeCipheredByte(17, -4);
             }
             if (integerLocal7 == 11) {
-              SceneWidgetPart014.reloadAppletPage(DraggableWidgetContainer.computeApplet1485(25144), 30307);
+              LobbyContactRow.reloadAppletPage(DraggableWidgetContainer.computeApplet1485(25144), 30307);
             }
             if (integerLocal7 == 12) {
               AppletPageNavigation.openAppletRelativePage(ReturnedShapeUpdate.computeString1760(-30185), -88, DraggableWidgetContainer.computeApplet1485(25144));
@@ -283,7 +283,7 @@ abstract class FunOrbClient extends GameApplet {
             }
             MixedSupport077.displayModeControllerState0001.updateSize(false);
           }
-          SoftwareFramebuffer.performAction1799(19012);
+          SoftwareFramebuffer.drainKeyboardEventsToFrameState(19012);
           FullscreenCanvas.snapshotMouseInput(-2);
           if (!AccountValidationRequest.shouldDrawStartupSequence((byte) -35) &&
             MixedSupport052.integerState0269 != 11) {
@@ -389,9 +389,9 @@ abstract class FunOrbClient extends GameApplet {
             if (0 != AgeValidator.integerState0360) {
               NodeDeque.resourceArchiveState0025 = VertexMesh.computeResourceArchive1719(MixedSupport139.integerState0856, 34);
             }
-            MenuSelectionInput.resourceArchiveState0021 = AccountRegistrationPanel.computeResourceArchive1587(1, integerArgument2 + 131, false, true, TileSpriteRenderer.integerState0112);
-            PcmPlayerService.resourceArchiveState0020 = AccountRegistrationPanel.computeResourceArchive1587(1, 127, false, true, DefaultTextWidgetRenderer.integerState0014);
-            StandardContentDialog.resourceArchiveState0016 = AccountRegistrationPanel.computeResourceArchive1587(1, 113, false, true, ReturnedShape.integerState0697);
+            MenuSelectionInput.resourceArchiveState0021 = AccountRegistrationPanel.openClientResourceArchive(1, integerArgument2 + 131, false, true, TileSpriteRenderer.integerState0112);
+            PcmPlayerService.resourceArchiveState0020 = AccountRegistrationPanel.openClientResourceArchive(1, 127, false, true, DefaultTextWidgetRenderer.integerState0014);
+            StandardContentDialog.resourceArchiveState0016 = AccountRegistrationPanel.openClientResourceArchive(1, 113, false, true, ReturnedShape.integerState0697);
             MixedSupport005.resourceArchiveState0002 = MenuSelectionInput.resourceArchiveState0021;
             ContentTransitionDialog.integerState0091 = 2;
             GameSession.resourceArchiveState0019 = PcmPlayerService.resourceArchiveState0020;
@@ -959,7 +959,7 @@ abstract class FunOrbClient extends GameApplet {
               ArchiveProvider.performAction1165(false, 4);
             }
             if (PasswordValidator.booleanArrayState0010[4]) {
-              MixedSupport143.resendPendingLevelProgressRequests(3, 5);
+              QuickChatAndWidgetSupport.resendPendingLevelProgressRequests(3, 5);
             }
             if (PasswordValidator.booleanArrayState0010[5]) {
               HashNode.performAction0145(6, -120);

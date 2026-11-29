@@ -148,7 +148,7 @@ final class LinkWidgetPainter implements WidgetRenderer {
               }
               if (stackIntegerLocal1 >= stackIntegerLocal2) {
                 ReflectionCheckRequest.integerArrayState0137[integerLocal28] = integerLocal32 / integerLocal34 + integerLocal26;
-                MixedSupport111.integerArrayState0200[integerLocal28] = integerLocal27 + integerLocal33 / integerLocal34;
+                LobbyOptionsArtwork.integerArrayState0200[integerLocal28] = integerLocal27 + integerLocal33 / integerLocal34;
                 if (integerLocal11 > integerLocal34) {
                   integerLocal11 = integerLocal34;
                 }
@@ -339,7 +339,7 @@ final class LinkWidgetPainter implements WidgetRenderer {
         try {
           integerLocal1 = integerLocal3 - ModalDialog.integerState0073 * ModalDialog.integerState0073;
           integerLocal2 = GameSession.integerState0618 + (QuickChatCategory.integerState0017 - GameSession.integerState0618) * integerLocal1 / integerLocal3;
-          RichTextLayout.sceneWidgetState0021.performAction1764(640, byteArgument1 + 100, integerLocal2, 120, MixedSupport139.integerState0857);
+          RichTextLayout.sceneWidgetState0021.setBoundsAndResetScroll(640, byteArgument1 + 100, integerLocal2, 120, MixedSupport139.integerState0857);
           MixedSupport049.performAction0585(QuickChatCategory.integerState0017 - 24, MixedSupport063.integerState0335, 640, SecondaryNodeHashTable.integerState0540, 0, 5, (byte) -107);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "on.C(" + byteArgument1 + ')');

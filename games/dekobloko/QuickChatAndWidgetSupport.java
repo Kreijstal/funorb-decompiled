@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport143 {
+final class QuickChatAndWidgetSupport {
     static String stringState0600;
     static int integerState0918;
     static String stringState0601;
@@ -9,7 +9,7 @@ final class MixedSupport143 {
     static String stringState0602;
     static int[] integerArrayState0256;
 
-    final static QuickChatMenu computeSceneWidgetPart0051780(int[] integerArrayArgument1, SceneWidget sceneWidgetArgument2, byte byteArgument3, SceneWidget sceneWidgetArgument4, SceneWidget sceneWidgetArgument5) {
+    final static QuickChatMenu buildQuickChatPhraseMenu(int[] integerArrayArgument1, SceneWidget sceneWidgetArgument2, byte byteArgument3, SceneWidget sceneWidgetArgument4, SceneWidget sceneWidgetArgument5) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         String[] stringArrayLocal3 = null;
@@ -125,7 +125,7 @@ final class MixedSupport143 {
         }
     }
 
-    final static SceneWidget computeSceneWidget1779(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8, int integerArgument9, int integerArgument10, int integerArgument11, int integerArgument12, BitmapFont bitmapFontArgument13) {
+    final static SceneWidget createFramedLabel(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8, int integerArgument9, int integerArgument10, int integerArgument11, int integerArgument12, BitmapFont bitmapFontArgument13) {
         SceneWidget sceneWidgetLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         SceneWidget sceneWidgetLocal3 = null;
@@ -144,7 +144,7 @@ final class MixedSupport143 {
           sceneWidgetLocal1.integerState0910 = integerArgument3;
           if (integerArgument12 != -24447) {
             sceneWidgetLocal3 = (SceneWidget) null;
-            MixedSupport143.computeSceneWidgetPart0051780((int[]) null, (SceneWidget) null, (byte) -92, (SceneWidget) null, (SceneWidget) null);
+            QuickChatAndWidgetSupport.buildQuickChatPhraseMenu((int[]) null, (SceneWidget) null, (byte) -92, (SceneWidget) null, (SceneWidget) null);
           }
           sceneWidgetLocal1.bitmapFontState0020 = bitmapFontArgument13;
           stackSceneWidgetLocal4 = sceneWidgetLocal1;
@@ -163,7 +163,7 @@ final class MixedSupport143 {
         }
     }
 
-    public static void performAction1776(int integerArgument1) {
+    public static void clearStaticReferences(int integerArgument1) {
         stringState0600 = null;
         if (integerArgument1 == 18) {
           sceneWidgetState0146 = null;
@@ -172,7 +172,7 @@ final class MixedSupport143 {
           stringState0601 = null;
           return;
         }
-        MixedSupport143.resendPendingLevelProgressRequests(-113, -90);
+        QuickChatAndWidgetSupport.resendPendingLevelProgressRequests(-113, -90);
         sceneWidgetState0146 = null;
         integerArrayState0256 = null;
         stringState0602 = null;

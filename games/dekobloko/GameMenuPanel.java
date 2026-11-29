@@ -266,7 +266,7 @@ final class GameMenuPanel {
             RichTextWidget.performAction1363(false, (byte) -108);
             return;
           }
-          if (StandardContentDialog.computeBoolean1242(-30146)) {
+          if (StandardContentDialog.isOfflineMode(-30146)) {
             this.mixedSupport116State0002.handleVerticalNavigation(-38);
           } else {
             this.mixedSupport116State0002.captureCurrentKey(0);
@@ -346,7 +346,7 @@ final class GameMenuPanel {
         if (this.integerState0366 != 0) {
           integerArrayLocal9 = MixedSupport031.computeIntegerArray0419(NodeHashTableIterator.integerArrayState0025, this.integerArrayState0121, (byte) 106);
           integerLocal4 = 304 - (GameDomainSupport004.computeInteger0797(integerArrayLocal9, byteArgument2 + 146) - 1) * 18;
-          if (!AccountRegistrationPanel.computeBoolean1586((byte) 103, integerArrayLocal9)) {
+          if (!AccountRegistrationPanel.containsEnabledOption((byte) 103, integerArrayLocal9)) {
             integerLocal5 -= 20;
           }
           if (MixedSupport004.computeBoolean0053(byteArgument2 + 51, integerArrayLocal9, this.integerArrayState0121)) {
@@ -650,14 +650,14 @@ final class GameMenuPanel {
           if (integerLocal12 == 0) {
             MixedSupport042.performAction0537(271, 256, 16769088, Integer.toString(LinkWidgetPainter.integerArrayState0178[integerLocal10]), integerLocal8 + 500, DraggableWidgetContainer.renderingSupport009State0005);
             for (integerLocal1 = 0; BirthDateInput.integerArrayState0238[integerLocal10] > integerLocal1; integerLocal1++) {
-              MixedSupport111.rgbSpriteState0052.draw(integerLocal1 * 5 + (integerLocal8 + 500), 274);
+              LobbyOptionsArtwork.rgbSpriteState0052.draw(integerLocal1 * 5 + (integerLocal8 + 500), 274);
             }
           } else {
             MixedSupport042.performAction0537(271, 256, 16769088, "???", 500 + integerLocal8, DraggableWidgetContainer.renderingSupport009State0005);
             MixedSupport042.performAction0537(289, 256, 16769088, "???", integerLocal8 + 500, DraggableWidgetContainer.renderingSupport009State0005);
           }
         }
-        if (StandardContentDialog.computeBoolean1242(-30146)) {
+        if (StandardContentDialog.isOfflineMode(-30146)) {
           MixedSupport029.drawOutlinedCenteredText(16777215, integerLocal8 + 320, GzipDecompressor.stringState0327, 360, (byte) 75, DraggableWidgetContainer.renderingSupport009State0005);
         }
         if (AccountDialogAndChatSupport.isPackedBitSet(-80, 5, this.integerArrayState0121)) {
@@ -724,13 +724,13 @@ final class GameMenuPanel {
         rgbSpriteLocal3 = RememberedLoginMethod.rgbSpriteState0021;
         rgbSpriteLocal3.draw(320 - rgbSpriteLocal3.integerState0254 / 2, 45 - rgbSpriteLocal3.integerState0260 / 2 - (integerLocal2 >> 2));
         if (null == this.mixedSupport068State0001 &&
-          !StandardContentDialog.computeBoolean1242(-30146)) {
+          !StandardContentDialog.isOfflineMode(-30146)) {
           this.mixedSupport068State0001 = HighscoreTableRequests.getOrRequestHighscoreTable(3, false, 1, 0, 10);
         }
         integerLocal4 = DelayedInboundPacket.findSubmittedHighscoreRow((byte) 107, LoginCredentialKind.mixedSupport072State0001, MixedSupport036.integerState0222, this.mixedSupport068State0001);
         MixedSupport042.performAction0537(105, 256, 16777215, ReturnedShapeUpdate.stringState0597, integerLocal2 + 125, SceneWidget.renderingSupport009State0007);
         MixedSupport042.performAction0537(105, 256, 16777215, DefaultTextWidgetRenderer.stringState0002, 333 + integerLocal2, SceneWidget.renderingSupport009State0007);
-        HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, MixedSupport117.stringState0516, 16777215, 545 + integerLocal2);
+        HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, PlayerMenuAndTooltipSupport.stringState0516, 16777215, 545 + integerLocal2);
         if (byteArgument1 > -42) {
           return;
         }
@@ -783,7 +783,7 @@ final class GameMenuPanel {
         if (objectLocal5 != null) {
           MixedSupport029.drawOutlinedCenteredText(16777215, 320 + integerLocal2, (String) (objectLocal5), 220, (byte) 75, SceneWidget.renderingSupport009State0007);
         }
-        if (StandardContentDialog.computeBoolean1242(-30146)) {
+        if (StandardContentDialog.isOfflineMode(-30146)) {
           MixedSupport029.drawOutlinedCenteredText(16777215, 320 + integerLocal2, GzipDecompressor.stringState0327, 330, (byte) 75, DraggableWidgetContainer.renderingSupport009State0005);
         } else {
           if (integerLocal17 != 0) {
@@ -863,7 +863,7 @@ final class GameMenuPanel {
         rgbSpriteLocal7 = ArchiveIndex.rgbSpriteState0004;
         rgbSpriteLocal7.draw(-(rgbSpriteLocal7.integerState0254 / 2) + 320, -(rgbSpriteLocal7.integerState0260 / 2) + (45 - (integerLocal6 >> 2)));
         if (this.mixedSupport020State0001 == null &&
-          !StandardContentDialog.computeBoolean1242(-30146)) {
+          !StandardContentDialog.isOfflineMode(-30146)) {
           this.mixedSupport020State0001 = DialWidget.getOrRequestMultiplayerRankingTable(7, 10, (byte) -111, 0);
         }
         stackIntegerLocal2 = (AgeValidator.integerState0360 != 3) ? 310 : 305;
@@ -881,7 +881,7 @@ final class GameMenuPanel {
         }
         boolean frameRemainderLocal21 = true;
         HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, LobbyLabelsAndMode.stringState0391, 16777215, integerLocal6 + integerLocal9);
-        HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, MixedSupport053.stringState0221, 16777215, integerLocal10 + integerLocal6);
+        HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, LobbyGameContextSupport.stringState0221, 16777215, integerLocal10 + integerLocal6);
         HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, AchievementPopupEntry.stringState0583, 16777215, integerLocal6 + integerLocal11);
         HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, GameAssets.stringState0501, 16777215, 545 + integerLocal6);
         integerLocal12 = -1;
@@ -922,7 +922,7 @@ final class GameMenuPanel {
         if (objectLocal13 != null) {
           MixedSupport029.drawOutlinedCenteredText(16777215, 320 + integerLocal6, (String) (objectLocal13), 220, (byte) 75, SceneWidget.renderingSupport009State0007);
         }
-        if (StandardContentDialog.computeBoolean1242(-30146)) {
+        if (StandardContentDialog.isOfflineMode(-30146)) {
           MixedSupport029.drawOutlinedCenteredText(16777215, integerLocal6 + 320, GzipDecompressor.stringState0327, 330, (byte) 75, DraggableWidgetContainer.renderingSupport009State0005);
         }
     }
@@ -1028,7 +1028,7 @@ final class GameMenuPanel {
             RichTextWidget.performAction1363(false, (byte) -112);
             return;
           }
-          if (StandardContentDialog.computeBoolean1242(-30146)) {
+          if (StandardContentDialog.isOfflineMode(-30146)) {
             this.mixedSupport116State0002.handleVerticalNavigation(-31);
           } else {
             this.mixedSupport116State0002.captureCurrentKey(integerArgument1 ^ -8622);
@@ -1550,14 +1550,14 @@ final class GameMenuPanel {
         rgbSpriteLocal3 = KeyboardEventState.rgbSpriteState0074;
         rgbSpriteLocal3.draw(-(rgbSpriteLocal3.integerState0254 / 2) + 320, 45 + (-(rgbSpriteLocal3.integerState0260 / 2) - (integerLocal2 >> 2)));
         if (null == this.mixedSupport068State0001 &&
-          !StandardContentDialog.computeBoolean1242(-30146)) {
+          !StandardContentDialog.isOfflineMode(-30146)) {
           this.mixedSupport068State0001 = HighscoreTableRequests.getOrRequestHighscoreTable(3, false, 1, 1, 10);
         }
         integerLocal4 = -44 / ((63 - integerArgument1) / 44);
         integerLocal5 = DelayedInboundPacket.findSubmittedHighscoreRow((byte) 107, LoginCredentialKind.mixedSupport072State0001, MixedSupport036.integerState0222, this.mixedSupport068State0001);
         MixedSupport042.performAction0537(105, 256, 16777215, ReturnedShapeUpdate.stringState0597, 125 + integerLocal2, SceneWidget.renderingSupport009State0007);
         HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, IntrusiveNodeHashTable.stringState0362, 16777215, integerLocal2 + 400);
-        HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, MixedSupport117.stringState0516, 16777215, 545 + integerLocal2);
+        HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, PlayerMenuAndTooltipSupport.stringState0516, 16777215, 545 + integerLocal2);
         for (integerLocal1 = 0; integerLocal1 < 10; integerLocal1++) {
           integerLocal7 = 16777215;
           HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 130 + integerLocal1 * 20, 1 + integerLocal1 + ".", integerLocal7, integerLocal2 + 115);
@@ -1605,7 +1605,7 @@ final class GameMenuPanel {
         if (null != objectLocal6) {
           MixedSupport029.drawOutlinedCenteredText(16777215, 320 + integerLocal2, (String) (objectLocal6), 220, (byte) 75, SceneWidget.renderingSupport009State0007);
         }
-        if (!StandardContentDialog.computeBoolean1242(-30146)) {
+        if (!StandardContentDialog.isOfflineMode(-30146)) {
           if (integerLocal18 != 0) {
             MixedSupport029.drawOutlinedCenteredText(16777215, integerLocal2 + 320, MixedSupport004.stringState0014, 330, (byte) 75, DraggableWidgetContainer.renderingSupport009State0005);
           }
@@ -1798,7 +1798,7 @@ final class GameMenuPanel {
             return;
           }
           boolean frameRemainderLocal4 = true;
-          if (StandardContentDialog.computeBoolean1242(-30146)) {
+          if (StandardContentDialog.isOfflineMode(-30146)) {
             this.mixedSupport116State0002.handleVerticalNavigation(-113);
           } else {
             this.mixedSupport116State0002.captureCurrentKey(0);

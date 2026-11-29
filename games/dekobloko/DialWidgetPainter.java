@@ -106,7 +106,7 @@ final class DialWidgetPainter implements WidgetRenderer {
     final static int computeInteger0068(int integerArgument1, int integerArgument2) {
         int integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         MixedSupport021.asyncTaskState0001 = null;
-        MixedSupport053.integerState0273 = integerArgument1;
+        LobbyGameContextSupport.integerState0273 = integerArgument1;
         EditableTextField.bufferedSocketState0003 = null;
         int integerLocal2 = StartupArchiveLoadQueue.integerState0099;
         StartupArchiveLoadQueue.integerState0099 = MixedSupport050.integerState0265;

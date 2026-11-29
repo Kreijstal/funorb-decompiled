@@ -121,7 +121,7 @@ final class CacheWorkQueue implements Runnable {
         }
     }
 
-    final static void performAction0741(int integerArgument1, String stringArgument2) {
+    final static void logClientError(int integerArgument1, String stringArgument2) {
         System.out.println("Error: " + HashNode.computeString0147(0, stringArgument2, "\n", "%0a"));
         if (integerArgument1 != 18239) {
           CacheWorkQueue.performAction0740(56, -121, true, -33);
@@ -143,7 +143,7 @@ final class CacheWorkQueue implements Runnable {
           archiveRequestManagerLocal1.integerState0207 = 3;
           if (byteArgument3 != 61) {
             stringLocal3 = (String) null;
-            CacheWorkQueue.performAction0741(109, (String) null);
+            CacheWorkQueue.logClientError(109, (String) null);
           }
           archiveRequestManagerLocal1.mixedSupport069State0001 = mixedSupport069Argument2;
           archiveRequestManagerLocal1.longState0003 = (long)integerArgument1;

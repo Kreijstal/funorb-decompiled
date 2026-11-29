@@ -140,9 +140,9 @@ final class SecondaryNodeHashTable {
         try {
           AccountDialogAndChatSupport.byteArrayState0026 = byteArrayArgument7;
           MixedSupport127.longState0050 = -1L;
-          MixedSupport054.integerState0277 = integerArgument4;
+          LobbyPanelTransitions.integerState0277 = integerArgument4;
           MixedSupport063.integerState0336 = byteArrayArgument7.length;
-          MixedSupport070.byteArrayState0011 = new byte[(MixedSupport054.integerState0277 + 7) / 8];
+          MixedSupport070.byteArrayState0011 = new byte[(LobbyPanelTransitions.integerState0277 + 7) / 8];
           ClientNoticeAndMenuFrameState.booleanState0047 = false;
           ValidationStatusIcon.sceneWidgetPart013State0002 = null;
           AccountValidationResult.sceneWidgetPart013State0001 = null;

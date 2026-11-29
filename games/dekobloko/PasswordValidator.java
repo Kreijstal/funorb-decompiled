@@ -52,7 +52,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackStringLocal9;
           }
           if (this.containsEmailPart(stringArgument1, (byte) 14)) {
-            stackStringLocal10 = MixedSupport010.stringState0049;
+            stackStringLocal10 = ClientThemeSetup.stringState0049;
             return stackStringLocal10;
           }
           if (byteArgument2 != -11) {

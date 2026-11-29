@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport053 extends HashNode {
+final class LobbyGameContextSupport extends HashNode {
     static String stringState0220;
     static String stringState0221;
     static String stringState0222;
@@ -12,11 +12,11 @@ final class MixedSupport053 extends HashNode {
     static NetworkSupport002 networkSupport002State0002;
     static int integerState0273;
 
-    private MixedSupport053() throws Throwable {
+    private LobbyGameContextSupport() throws Throwable {
         throw new Error();
     }
 
-    final static void performAction0622(int integerArgument1, boolean booleanArgument2, LobbyRoomRow sceneWidgetPart013Argument3, String stringArgument4) {
+    final static void openLobbyGameContextMenu(int integerArgument1, boolean booleanArgument2, LobbyRoomRow sceneWidgetPart013Argument3, String stringArgument4) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;
@@ -34,7 +34,7 @@ final class MixedSupport053 extends HashNode {
         String stringLocal15 = null;
         PlayerContextMenu mixedSupport099Local16 = null;
         try {
-          MixedSupport117.performAction1526((String) null, (int[]) null, 105, AccountFormSupport.sceneWidgetPart008State0003, sceneWidgetPart013Argument3, (String) null, 0L, -1, sceneWidgetPart013Argument3.getRoomId(-88));
+          PlayerMenuAndTooltipSupport.createPlayerContextMenuWithIntegerArgument((String) null, (int[]) null, 105, AccountFormSupport.sceneWidgetPart008State0003, sceneWidgetPart013Argument3, (String) null, 0L, -1, sceneWidgetPart013Argument3.getRoomId(-88));
           if (sceneWidgetPart013Argument3.booleanState0204 && (2 == sceneWidgetPart013Argument3.integerState0845 ||
             !(PasswordValidator.integerState0776 < 2))) {
             mixedSupport099Local10 = SceneWidget.mixedSupport099State0001;

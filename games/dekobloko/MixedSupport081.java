@@ -200,9 +200,9 @@ final class MixedSupport081 {
             }
             if (AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[0][2].booleanState0211) {
               if (!QuickChatMenu.computeBoolean0716(true)) {
-                MixedSupport117.stringState0515 = NodeHashTableIterator.substituteIndexedPlaceholders(82, HashNode.stringState0050, new String[]{AccountValidationResult.sceneWidgetPart013State0001.stringState0585});
+                PlayerMenuAndTooltipSupport.stringState0515 = NodeHashTableIterator.substituteIndexedPlaceholders(82, HashNode.stringState0050, new String[]{AccountValidationResult.sceneWidgetPart013State0001.stringState0585});
               } else {
-                MixedSupport117.stringState0515 = ComponentContainer.stringState0309;
+                PlayerMenuAndTooltipSupport.stringState0515 = ComponentContainer.stringState0309;
               }
             }
             frameRemainderLocal104 = !(2 > MarkerSliderWidget.integerArrayState0014.length);
@@ -342,7 +342,7 @@ final class MixedSupport081 {
                 }
                 stringLocal65 = stackStringLocal35;
                 if (stringLocal65 != null) {
-                  MixedSupport117.stringState0515 = stringLocal65;
+                  PlayerMenuAndTooltipSupport.stringState0515 = stringLocal65;
                 }
               }
               stackSceneWidgetPart009Local36 = sceneWidgetPart009Local90;
@@ -370,7 +370,7 @@ final class MixedSupport081 {
                 if (MixedSupport004.integerArrayArrayState0003 != null &&
                   null != MixedSupport004.integerArrayArrayState0003[integerLocal63] &&
                   0 < (MixedSupport004.integerArrayArrayState0003[integerLocal63][integerLocal67] & ~MixedSupport127.integerState0793)) {
-                  integerLocal73 = SceneWidgetPart014.computeInteger1784((byte) -93, ~MixedSupport127.integerState0793 & MixedSupport004.integerArrayArrayState0003[integerLocal63][integerLocal67]);
+                  integerLocal73 = LobbyContactRow.highestOneBit((byte) -93, ~MixedSupport127.integerState0793 & MixedSupport004.integerArrayArrayState0003[integerLocal63][integerLocal67]);
                   integerLocal72 = 1;
                 }
                 if (null != StartupArchiveLoadQueue.booleanArrayArrayState0001 &&
@@ -608,7 +608,7 @@ final class MixedSupport081 {
                   }
                 }
                 if (objectLocal79 != null) {
-                  MixedSupport117.stringState0515 = (String) (objectLocal79);
+                  PlayerMenuAndTooltipSupport.stringState0515 = (String) (objectLocal79);
                 }
               }
               if (!booleanArgument2) {

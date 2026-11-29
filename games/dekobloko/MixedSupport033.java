@@ -296,7 +296,7 @@ final class MixedSupport033 extends HashNode {
         LinkWidgetPainter.performAction1203((byte) -100);
         ByteArrayPoolSupport.performAction1665(ComponentContainer.integerState0377, MixedSupport139.integerState0855, AlphaWidgetContainer.rgbSpriteArrayState0010[0].integerState0254, GameApplet.integerState0292, SecondaryNodeHashTable.integerState0540, integerArgument1 ^ -110);
         if (integerArgument1 != 18) {
-          MixedSupport033.performAction0494(79, true);
+          MixedSupport033.drawLobbyPanelsAndChat(79, true);
         }
     }
 
@@ -315,18 +315,18 @@ final class MixedSupport033 extends HashNode {
         stringState0160 = null;
     }
 
-    final static void performAction0494(int integerArgument1, boolean booleanArgument2) {
+    final static void drawLobbyPanelsAndChat(int integerArgument1, boolean booleanArgument2) {
         if (RichTextLayout.computeBoolean0399((byte) 74)) {
           booleanArgument2 = false;
         }
-        MixedSupport017.performAction0250(booleanArgument2, 0);
+        LobbyPanelRenderer.drawLobbyPanels(booleanArgument2, 0);
         if (LabeledWidgetContainer.booleanState0027) {
           SoftwareRaster.darkenRectangleHalf(PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.integerState0890, PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.integerState0903, PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.integerState0896, PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.integerState0915);
-          PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.performAction1767(integerArgument1 ^ 1141039776, booleanArgument2);
+          PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.drawWidgetInFullRaster(integerArgument1 ^ 1141039776, booleanArgument2);
         }
         MixedSupport029.drawChatPanelAndOverlay((byte) 127, booleanArgument2);
         if (integerArgument1 != 2) {
-          MixedSupport033.performAction0494(123, false);
+          MixedSupport033.drawLobbyPanelsAndChat(123, false);
         }
     }
 

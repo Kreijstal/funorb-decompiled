@@ -88,10 +88,10 @@ final class DraggableWidgetContainer extends ComponentDecorator {
         if (integerArgument1 != -1) {
           DraggableWidgetContainer.computeBoolean1486(107);
           if (!VerticalScrollPane.booleanState0123) {
-            return StandardContentDialog.computeBoolean1242(integerArgument1 - 30145) ? true : false;
+            return StandardContentDialog.isOfflineMode(integerArgument1 - 30145) ? true : false;
           }
           if (!MarkerSliderPainter.booleanState0153) {
-            return StandardContentDialog.computeBoolean1242(integerArgument1 - 30145) ? true : false;
+            return StandardContentDialog.isOfflineMode(integerArgument1 - 30145) ? true : false;
           }
           return true;
         }
@@ -99,9 +99,9 @@ final class DraggableWidgetContainer extends ComponentDecorator {
           if (MarkerSliderPainter.booleanState0153) {
             return true;
           }
-          return StandardContentDialog.computeBoolean1242(integerArgument1 - 30145) ? true : false;
+          return StandardContentDialog.isOfflineMode(integerArgument1 - 30145) ? true : false;
         }
-        if (!StandardContentDialog.computeBoolean1242(integerArgument1 - 30145)) {
+        if (!StandardContentDialog.isOfflineMode(integerArgument1 - 30145)) {
           return false;
         }
         return true;

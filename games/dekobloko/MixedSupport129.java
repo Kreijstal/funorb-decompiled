@@ -115,7 +115,7 @@ final class MixedSupport129 extends HashNode {
             }
             integerLocal69 = stackIntegerLocal1;
             integerLocal31 = integerArgument3 * integerArrayLocal63[integerLocal29] + integerArrayLocal62[integerLocal29] * integerArgument8 + integerArrayLocal64[integerLocal29] * integerArgument6 >> 8;
-            stackIntegerArrayLocal2 = MixedSupport017.integerArrayState0023;
+            stackIntegerArrayLocal2 = LobbyPanelRenderer.integerArrayState0023;
             if (integerLocal31 >= 0) {
               stackIntegerLocal3 = integerLocal31;
             } else {
@@ -160,11 +160,11 @@ final class MixedSupport129 extends HashNode {
             }
             clientExceptionLocal37 = stackClientExceptionLocal7;
             integerLocal38 = ReflectionCheckRequest.integerArrayState0137[integerLocal68];
-            integerLocal39 = MixedSupport111.integerArrayState0200[integerLocal68];
+            integerLocal39 = LobbyOptionsArtwork.integerArrayState0200[integerLocal68];
             integerLocal40 = ReflectionCheckRequest.integerArrayState0137[integerLocal32];
-            integerLocal41 = MixedSupport111.integerArrayState0200[integerLocal32];
+            integerLocal41 = LobbyOptionsArtwork.integerArrayState0200[integerLocal32];
             integerLocal42 = ReflectionCheckRequest.integerArrayState0137[integerLocal33];
-            integerLocal43 = MixedSupport111.integerArrayState0200[integerLocal33];
+            integerLocal43 = LobbyOptionsArtwork.integerArrayState0200[integerLocal33];
             if (integerLocal34 == integerLocal35 &&
               integerLocal36 == integerLocal35) {
               integerLocal44 = integerArrayLocal60[integerLocal34];

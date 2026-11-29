@@ -35,7 +35,7 @@ final class DisplayMode {
           return true;
         }
         if (11 == KeyboardEventState.integerState0931) {
-          if (!MixedSupport017.booleanState0020) {
+          if (!LobbyPanelRenderer.booleanState0020) {
             return false;
           }
           if (AlternateUsernameLoginCredentials.integerState0596 == 2 &&
@@ -59,7 +59,7 @@ final class DisplayMode {
         boolean stackBooleanLocal1 = false;
         boolean stackBooleanLocal2 = false;
         boolean stackBooleanLocal3 = false;
-        if (StandardContentDialog.computeBoolean1242(-30146) && (AccountRegistrationPanel.computeBoolean1586((byte) 38, MixedSupport063.integerArrayState0111) ||
+        if (StandardContentDialog.isOfflineMode(-30146) && (AccountRegistrationPanel.containsEnabledOption((byte) 38, MixedSupport063.integerArrayState0111) ||
           LoginCredentialKind.mixedSupport072State0001 != null ||
           !(DropTargetWidgetContainer.integerState0319 <= 0))) {
           DebouncedFieldValidator.booleanState0006 = true;
@@ -71,7 +71,7 @@ final class DisplayMode {
         }
         DebouncedFieldValidator.booleanState0006 = false;
         EmailLoginCredentials.booleanState0124 = false;
-        if (AccountRegistrationPanel.computeBoolean1586((byte) 64, MixedSupport063.integerArrayState0111)) {
+        if (AccountRegistrationPanel.containsEnabledOption((byte) 64, MixedSupport063.integerArrayState0111)) {
           BucketBoard.booleanState0109 = true;
         }
         if (RenderingSupport003.booleanState0056) {

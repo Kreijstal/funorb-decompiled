@@ -43,10 +43,10 @@ final class MixedSupport021 {
             dualNodeLocal1.unlinkSecondary((byte) 105);
             dualNodeLocal1 = MixedSupport081.secondaryNodeHashTableState0003.next(-112);
           }
-          dualNodeLocal3 = MixedSupport054.secondaryNodeHashTableState0001.first(-9443);
+          dualNodeLocal3 = LobbyPanelTransitions.secondaryNodeHashTableState0001.first(-9443);
           while (dualNodeLocal3 != null) {
             dualNodeLocal3.unlinkSecondary((byte) 100);
-            dualNodeLocal3 = MixedSupport054.secondaryNodeHashTableState0001.next(104);
+            dualNodeLocal3 = LobbyPanelTransitions.secondaryNodeHashTableState0001.next(104);
           }
           ThemeTips.integerState0351 = 0;
         } catch (RuntimeException runtimeException) {

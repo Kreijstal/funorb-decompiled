@@ -236,21 +236,21 @@ final class VerticalScrollbar extends SceneWidget {
         try {
           this.sceneWidgetState0061 = new SceneWidget(0L, sceneWidgetArgument2);
           this.sceneWidgetState0062 = new SceneWidget(0L, sceneWidgetArgument3);
-          this.performAction1768(this.sceneWidgetState0061, -16834);
-          this.performAction1768(this.sceneWidgetState0062, -16834);
+          this.addChild(this.sceneWidgetState0061, -16834);
+          this.addChild(this.sceneWidgetState0062, -16834);
           this.sceneWidgetState0065 = new SceneWidget(0L, (SceneWidget) null);
-          this.performAction1768(this.sceneWidgetState0065, -16834);
+          this.addChild(this.sceneWidgetState0065, -16834);
           this.sceneWidgetState0063 = new SceneWidget(0L, sceneWidgetArgument4);
           this.sceneWidgetState0064 = new SceneWidget(0L, sceneWidgetArgument4);
           sceneWidgetLocal12 = this.sceneWidgetState0063;
           sceneWidgetLocal13 = sceneWidgetLocal12;
           this.sceneWidgetState0064.booleanState0214 = true;
           sceneWidgetLocal13.booleanState0214 = true;
-          this.sceneWidgetState0065.performAction1768(this.sceneWidgetState0063, -16834);
-          this.sceneWidgetState0065.performAction1768(this.sceneWidgetState0064, -16834);
+          this.sceneWidgetState0065.addChild(this.sceneWidgetState0063, -16834);
+          this.sceneWidgetState0065.addChild(this.sceneWidgetState0064, -16834);
           this.sceneWidgetState0066 = new SceneWidget(0L, sceneWidgetArgument5);
           this.sceneWidgetState0066.booleanState0219 = true;
-          this.sceneWidgetState0065.performAction1768(this.sceneWidgetState0066, -16834);
+          this.sceneWidgetState0065.addChild(this.sceneWidgetState0066, -16834);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal14) {
           caughtExceptionLocal10 = caughtParameterLocal14;
