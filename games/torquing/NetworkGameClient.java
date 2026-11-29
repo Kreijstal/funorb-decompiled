@@ -33,7 +33,7 @@ abstract class NetworkGameClient extends GameApplet {
         TooltipPanel.field_p = param1;
         TextFieldValidator.field_k = param5;
         ug.field_b = param4;
-        tp.field_g = param7;
+        MonochromeRowCache.field_g = param7;
         this.initializePacketLengths(11);
         rn.a(-117);
     }
@@ -103,7 +103,7 @@ abstract class NetworkGameClient extends GameApplet {
         NetworkGameClient.m(param0 ^ -104);
         ProxySocketConnector.c(24417);
         if (!DisplayMode.a(param0 ^ -24) &&
-          11 != op.field_i) {
+          11 != CachedTextureProvider.field_i) {
           ra.a((byte) 75);
         }
         if (wb.field_u != null) {
@@ -127,10 +127,10 @@ abstract class NetworkGameClient extends GameApplet {
           DraggableWidgetContainer.field_J == 0) {
           stackIn_22_0 = (DraggableWidgetContainer.field_J != -1) ? 0 : 1;
           var3Lifetime1 = stackIn_22_0;
-          DraggableWidgetContainer.field_J = un.a(0);
+          DraggableWidgetContainer.field_J = TextureMetadata.a(0);
           if (var3Lifetime1 != 0 &&
             0 == DraggableWidgetContainer.field_J &&
-            op.field_i == 11 &&
+            CachedTextureProvider.field_i == 11 &&
             !mk.a((byte) 38)) {
             TriangleContactSupport.finishAccountDialog((byte) -72);
           }
@@ -160,7 +160,7 @@ abstract class NetworkGameClient extends GameApplet {
               }
             }
           } else {
-            if (op.field_i >= 10) {
+            if (CachedTextureProvider.field_i >= 10) {
               InteractiveWidget.h(param0 ^ -107);
               if (DraggableWidgetContainer.field_J != 3) {
                 if (DraggableWidgetContainer.field_J == 4) {
@@ -206,7 +206,7 @@ abstract class NetworkGameClient extends GameApplet {
           if (ImageProducerRasterBuffer.field_i != 0) {
             UnderlinedTextRenderer.field_f = PlayerBall.openIndexedResourceArchive(-27646, b.field_w);
           }
-          lp.field_a = sd.a(true, 1, (byte) -125, tp.field_g, false);
+          lp.field_a = sd.a(true, 1, (byte) -125, MonochromeRowCache.field_g, false);
           eg.field_v = sd.a(true, 1, (byte) -84, ug.field_b, false);
           DottedFocusRenderer.field_a = sd.a(true, 1, (byte) -65, TextFieldValidator.field_k, false);
           UsernameLoginCredentials.field_b = eg.field_v;
@@ -222,7 +222,7 @@ abstract class NetworkGameClient extends GameApplet {
               if (UnderlinedTextRenderer.field_f.tryLoadGroupByName(true, "")) {
                 SocketJs5Transport.loadSharedInterfaceText(7, UnderlinedTextRenderer.field_f);
                 UnderlinedTextRenderer.field_f = null;
-                cf.a(param0 ^ 6648);
+                LruNodeCache.resetFrameTimingHistory(param0 ^ 6648);
               }
             }
           }
@@ -257,7 +257,7 @@ abstract class NetworkGameClient extends GameApplet {
           DottedFocusRenderer.field_a = null;
           lp.field_a = null;
           ne.a((java.applet.Applet) (this), 0);
-          cf.a(6639);
+          LruNodeCache.resetFrameTimingHistory(6639);
           b.field_x = 10;
         }
         if (b.field_x == 10) {
@@ -524,7 +524,7 @@ abstract class NetworkGameClient extends GameApplet {
         }
         if (var2 == 0 ||
           var2 == 1) {
-          if (op.field_i == 11 &&
+          if (CachedTextureProvider.field_i == 11 &&
             DraggableWidgetContainer.field_J == 0) {
             TriangleContactSupport.finishAccountDialog((byte) -95);
           }
@@ -556,7 +556,7 @@ abstract class NetworkGameClient extends GameApplet {
         } else {
           if (b.field_x >= 10) {
             if (pl.b(-115)) {
-              if (op.field_i != 0) {
+              if (CachedTextureProvider.field_i != 0) {
                 RandomAccessCacheFile.a(-16513, AccountIdentifierState.field_g);
               } else {
                 discarded$5 = this.processAccountUiActions(false, false, true);
@@ -690,7 +690,7 @@ abstract class NetworkGameClient extends GameApplet {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = od.pollNewAccountRegistration(wd.a(-19), -124, DialogMessagePane.i(17543), VertexMesh.d((byte) -87), this.field_q, oc.a(false), AccountRegistrationPanel.i(20));
+            var5_intLifetime1 = od.pollNewAccountRegistration(ProceduralTextureGraph.a(-19), -124, DialogMessagePane.i(17543), VertexMesh.d((byte) -87), this.field_q, oc.a(false), AccountRegistrationPanel.i(20));
             if (var5_intLifetime1 != -1) {
               gk.a(-5006, pl.field_u, Model.field_n, var5_intLifetime1);
               pl.field_u = null;
@@ -713,7 +713,7 @@ abstract class NetworkGameClient extends GameApplet {
                   TextFieldValidator.field_f = qd.field_e;
                   TriangleContactSupport.finishAccountDialog((byte) -106);
                   DottedFocusRenderer.field_h = false;
-                  op.field_i = 10;
+                  CachedTextureProvider.field_i = 10;
                 }
               }
             } else {
@@ -722,7 +722,7 @@ abstract class NetworkGameClient extends GameApplet {
           }
           if (var4 == 4) {
             if (!SocketConnector.field_b) {
-              op.field_i = 10;
+              CachedTextureProvider.field_i = 10;
               DottedFocusRenderer.field_h = true;
             } else {
               LoginCredentials.clearSessionCookieAndReload(ip.getCurrentApplet(9), (byte) 108);
@@ -733,10 +733,10 @@ abstract class NetworkGameClient extends GameApplet {
           }
           if (var4 == 6 &&
             r.field_c) {
-            op.field_i = 10;
+            CachedTextureProvider.field_i = 10;
           }
           if (var4 == 7) {
-            tp.openServerListPage(ip.getCurrentApplet(9), -65);
+            MonochromeRowCache.openServerListPage(ip.getCurrentApplet(9), -65);
           }
           if (!param2) {
             this.field_r = 12;
@@ -782,7 +782,7 @@ abstract class NetworkGameClient extends GameApplet {
             }
           }
           if (var4 == 15) {
-            op.field_i = 10;
+            CachedTextureProvider.field_i = 10;
           }
           if (var4 == 16) {
             return 1;

@@ -21,8 +21,8 @@ final class sh {
           while (NanoFrameTimer.pollKeyEvent((byte) -13)) {
             DialogHostState.field_a.processKeyInput(UsernameLoginCredentials.field_f, 24454, ViewportSizingController.field_t);
           }
-          if (param0 != ~om.field_h) {
-            var1_int = om.field_h;
+          if (param0 != ~ColorRowCache.field_h) {
+            var1_int = ColorRowCache.field_h;
             od.b(128, -1);
             stackIn_7_0 = var1_int;
             return stackIn_7_0;

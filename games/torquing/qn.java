@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class qn extends am {
+final class qn extends TextureOperation {
     private int field_B;
     private int[][] field_z;
     private int field_C;
@@ -203,7 +203,7 @@ final class qn extends am {
         int[] var18;
         int[] var19;
         var17 = Torquing.field_u;
-        var19 = this.field_l.a(param1, 25657);
+        var19 = this.field_l.getRow(param1, 25657);
         var18 = var19;
         var3 = var18;
         if (param0 < 86) {

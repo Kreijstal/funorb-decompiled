@@ -9,7 +9,7 @@ final class mk {
     final static boolean a(byte param0) {
         if (param0 != 38) {
           mk.a(true);
-          if (10 > op.field_i) {
+          if (10 > CachedTextureProvider.field_i) {
             return false;
           }
           if (!DottedFocusRenderer.field_h) {
@@ -17,7 +17,7 @@ final class mk {
           }
           return false;
         }
-        if (10 > op.field_i) {
+        if (10 > CachedTextureProvider.field_i) {
           return false;
         }
         if (!DottedFocusRenderer.field_h) {

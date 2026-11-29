@@ -71,7 +71,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
             }
             if (param2) {
               var9.setColor(java.awt.Color.black);
-              var9.fillRect(0, 0, wk.field_d, MouseInputHandler.field_a);
+              var9.fillRect(0, 0, ProceduralTextureArchive.field_d, MouseInputHandler.field_a);
             }
             if (param1 == null) {
               param1 = new java.awt.Color(140, 17, 17);
@@ -91,11 +91,11 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
               var10.setFont(IntHashTable.field_d);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param4, (-(6 * param4.length()) + 304) / 2, 22);
-              var9.drawImage(VertexMesh.field_u, wk.field_d / 2 - 152, -18 + MouseInputHandler.field_a / 2, (java.awt.image.ImageObserver) null);
+              var9.drawImage(VertexMesh.field_u, ProceduralTextureArchive.field_d / 2 - 152, -18 + MouseInputHandler.field_a / 2, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               exception = (Exception) (Object) decompiledCaughtException;
-              var7 = -152 + wk.field_d / 2;
+              var7 = -152 + ProceduralTextureArchive.field_d / 2;
               var8 = MouseInputHandler.field_a / 2 - 18;
               var9.setColor(param1);
               var9.drawRect(var7, var8, 303, 33);
@@ -112,7 +112,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
             }
             var9.setFont(IntHashTable.field_d);
             var9.setColor(java.awt.Color.white);
-            var9.drawString(rh.field_a, wk.field_d / 2 - rh.field_a.length() * 6 / 2, MouseInputHandler.field_a / 2 - 26);
+            var9.drawString(rh.field_a, ProceduralTextureArchive.field_d / 2 - rh.field_a.length() * 6 / 2, MouseInputHandler.field_a / 2 - 26);
             return;
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

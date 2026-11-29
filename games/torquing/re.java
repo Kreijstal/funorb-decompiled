@@ -61,7 +61,7 @@ final class re {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void setTextureSamplingDimensions(int param0, int param1, int param2) {
         int var3_int = 0;
         int var4 = 0;
         ResourceArchive var5 = null;
@@ -301,7 +301,7 @@ final class re {
           }
           this.field_b = var3.next;
           if (param1 != -27392) {
-            re.a(7, 38, 13);
+            re.setTextureSamplingDimensions(7, 38, 13);
           }
           stackIn_9_0 = var3;
           return stackIn_9_0;

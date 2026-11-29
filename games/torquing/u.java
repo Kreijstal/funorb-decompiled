@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class u extends am {
+final class u extends TextureOperation {
     static int[] field_v;
     static PlatformTaskDispatcher field_t;
     static double field_s;
@@ -14,7 +14,7 @@ final class u extends am {
         int[] var4Lifetime1;
         int[] var3Lifetime1;
         if (param0 > 86) {
-          var4 = this.field_l.a(param1, 25657);
+          var4 = this.field_l.getRow(param1, 25657);
           var3 = var4;
           if (this.field_l.field_b) {
             ArrayBlockSupport.fillInts(var4, 0, AccountValidationSupport.field_c, this.field_u);
@@ -22,7 +22,7 @@ final class u extends am {
           return var4;
         }
         this.a((byte) 80, 91);
-        var4Lifetime1 = this.field_l.a(param1, 25657);
+        var4Lifetime1 = this.field_l.getRow(param1, 25657);
         var3Lifetime1 = var4Lifetime1;
         if (this.field_l.field_b) {
           ArrayBlockSupport.fillInts(var4Lifetime1, 0, AccountValidationSupport.field_c, this.field_u);

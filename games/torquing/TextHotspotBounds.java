@@ -74,12 +74,12 @@ final class TextHotspotBounds extends IntrusiveNode {
     }
 
     final static void a(int param0, int param1) {
-        op.field_k = (param0 << 16) / 150;
+        CachedTextureProvider.field_k = (param0 << 16) / 150;
         if (param1 > -123) {
           return;
         }
-        op.field_q = param0 * 400 / 150;
-        op.field_j = param0 * 100 / 150;
+        CachedTextureProvider.field_q = param0 * 400 / 150;
+        CachedTextureProvider.field_j = param0 * 100 / 150;
     }
 
     static {

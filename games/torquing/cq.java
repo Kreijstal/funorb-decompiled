@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cq extends am {
+final class cq extends TextureOperation {
     private int field_x;
     private int field_s;
     static int field_u;
@@ -145,12 +145,12 @@ final class cq extends am {
         if (param0 != -29116) {
           field_w = (Sprite) null;
         }
-        var27 = this.field_r.a(15142, param1);
+        var27 = this.field_r.getRow(15142, param1);
         var19 = var27;
         var17 = var19;
         var3 = var17;
         if (this.field_r.field_b) {
-          var38 = this.c(24066, param1, 0);
+          var38 = this.getColorInputRow(24066, param1, 0);
           var39 = var38[0];
           var40 = var38[1];
           var41 = var38[2];

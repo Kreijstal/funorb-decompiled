@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class qg extends am {
+final class qg extends TextureOperation {
     static String field_v;
     static int field_A;
     private int field_x;
@@ -205,7 +205,7 @@ final class qg extends am {
         if (param0 < 86) {
           qg.initializePunctuationKeyMappings(72);
         }
-        var3 = this.field_l.a(param1, 25657);
+        var3 = this.field_l.getRow(param1, 25657);
         if (this.field_l.field_b) {
           var4 = 2048 + ByteStorage.field_a[param1] * this.field_w;
           var5 = var4 >> 12;

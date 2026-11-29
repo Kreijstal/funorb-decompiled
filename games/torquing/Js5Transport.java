@@ -3,13 +3,13 @@
  */
 abstract class Js5Transport {
     static String[] field_n;
-    gb field_a;
-    gb field_h;
+    DualNodeDeque field_a;
+    DualNodeDeque field_h;
     static k field_p;
     static int field_i;
     static String field_e;
-    gb field_m;
-    gb field_b;
+    DualNodeDeque field_m;
+    DualNodeDeque field_b;
     PacketBuffer field_d;
     int field_l;
     long field_o;
@@ -23,10 +23,10 @@ abstract class Js5Transport {
 
     final int getPriorityRequestCount(byte param0) {
         if (param0 == 0) {
-          return this.field_a.b(param0 ^ -24088) + this.field_h.b(param0 ^ -24088);
+          return this.field_a.size(param0 ^ -24088) + this.field_h.size(param0 ^ -24088);
         }
         this.isPriorityQueueFull(23);
-        return this.field_a.b(param0 ^ -24088) + this.field_h.b(param0 ^ -24088);
+        return this.field_a.size(param0 ^ -24088) + this.field_h.size(param0 ^ -24088);
     }
 
     abstract void attachSocket(Object param0, boolean param1, byte param2);
@@ -42,7 +42,7 @@ abstract class Js5Transport {
         if (param0 == 20) {
           return 20 <= this.getPriorityRequestCount((byte) 0) ? true : false;
         }
-        this.field_a = (gb) null;
+        this.field_a = (DualNodeDeque) null;
         return 20 <= this.getPriorityRequestCount((byte) 0) ? true : false;
     }
 
@@ -71,13 +71,13 @@ abstract class Js5Transport {
           if (this.getPriorityRequestCount((byte) 0) >= 20) {
             throw new RuntimeException();
           }
-          this.field_a.a((byte) 119, var8);
+          this.field_a.addLast((byte) 119, var8);
           return var8;
         }
         if (this.getPrefetchRequestCount(-6292) >= 20) {
           throw new RuntimeException();
         }
-        this.field_m.a((byte) 121, var8);
+        this.field_m.addLast((byte) 121, var8);
         return var8;
     }
 
@@ -95,16 +95,16 @@ abstract class Js5Transport {
         if (param0 != -6292) {
           return -67;
         }
-        return this.field_m.b(param0 ^ 18052) + this.field_b.b(-24088);
+        return this.field_m.size(param0 ^ 18052) + this.field_b.size(-24088);
     }
 
     abstract void close(byte param0);
 
     Js5Transport() {
-        this.field_a = new gb();
-        this.field_h = new gb();
-        this.field_m = new gb();
-        this.field_b = new gb();
+        this.field_a = new DualNodeDeque();
+        this.field_h = new DualNodeDeque();
+        this.field_m = new DualNodeDeque();
+        this.field_b = new DualNodeDeque();
         this.field_d = new PacketBuffer(6);
         this.field_g = 0;
         this.field_k = 0;

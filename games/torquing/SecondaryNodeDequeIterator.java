@@ -79,9 +79,9 @@ final class SecondaryNodeDequeIterator implements Iterator {
           IsaacCipher.field_m.closeDialog(true);
         }
         String var1 = StripedProgressWidget.a(17241);
-        un.field_k = new LoginPanel(var1, (String) null, true, false, false);
+        TextureMetadata.field_k = new LoginPanel(var1, (String) null, true, false, false);
         DialogHostState.field_a.showDialog(hb.field_x, (byte) 82);
-        hb.field_x.replaceContent(un.field_k, 33);
+        hb.field_x.replaceContent(TextureMetadata.field_k, 33);
         if (param0 > 22) {
           hb.field_x.finishResize(0);
           return;

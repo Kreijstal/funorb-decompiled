@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mf extends am {
+final class mf extends TextureOperation {
     static LoginMethod field_u;
     private int field_y;
     private int field_v;
@@ -31,12 +31,12 @@ final class mf extends am {
         if (param0 != -29116) {
           return (int[][]) null;
         }
-        int[][] var20 = this.field_r.a(15142, param1);
+        int[][] var20 = this.field_r.getRow(15142, param1);
         int[][] var15 = var20;
         int[][] var13 = var15;
         int[][] var3 = var13;
         if (this.field_r.field_b) {
-          var28 = this.c(param0 ^ -12218, param1, 0);
+          var28 = this.getColorInputRow(param0 ^ -12218, param1, 0);
           var29 = var28[0];
           var30 = var28[1];
           var31 = var28[2];
@@ -65,7 +65,7 @@ final class mf extends am {
         }
         r.field_c = param0;
         cb.a(false, -27);
-        op.field_i = 0;
+        CachedTextureProvider.field_i = 0;
     }
 
     public static void clearDeclaredStaticReferences(byte param0) {
@@ -123,13 +123,13 @@ final class mf extends am {
         int[] var4 = null;
         int var5 = 0;
         int var6 = Torquing.field_u;
-        int[] var7 = this.field_l.a(param1, 25657);
+        int[] var7 = this.field_l.getRow(param1, 25657);
         int[] var3 = var7;
         if (param0 <= 86) {
           field_u = (LoginMethod) null;
         }
         if (this.field_l.field_b) {
-          var4 = this.b(0, 0, param1);
+          var4 = this.getMonochromeInputRow(0, 0, param1);
           for (var5 = 0; var5 < AccountValidationSupport.field_c; var5++) {
             var7[var5] = (this.field_y * var4[var5] >> 12) + this.field_v;
           }

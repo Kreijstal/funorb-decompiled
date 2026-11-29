@@ -15,7 +15,7 @@ final class nn {
         if (null != NodeHashTableIterator.field_a) {
           return;
         }
-        Js5Transport.field_n = new String[]{vk.field_x, to.field_r, mi.field_u, bq.field_b, w.field_gb, nc.field_b, un.field_f, bl.field_e};
+        Js5Transport.field_n = new String[]{vk.field_x, to.field_r, mi.field_u, bq.field_b, w.field_gb, nc.field_b, TextureMetadata.field_f, bl.field_e};
         if (param0 < -21) {
           NodeHashTableIterator.field_a = new String[]{ld.field_b, hm.field_t, AccountIdentifierState.field_e, HighscorePlayerNameEntry.field_a, TriangleContactSupport.field_j};
           GrowableIntArray.field_d[2] = ai.field_m;
@@ -24,13 +24,13 @@ final class nn {
           hb.field_u[0] = HighscoreTableRequest.field_l.toUpperCase();
           hb.field_u[4] = RichTextLayout.field_j.toUpperCase();
           hb.field_u[10] = l.field_a;
-          hb.field_u[13] = am.field_o;
+          hb.field_u[13] = TextureOperation.field_o;
           hb.field_u[2] = IntHashTable.field_e;
           hb.field_u[6] = cd.field_b.toUpperCase();
           hb.field_u[3] = DelayedPcmStream.field_u.toUpperCase();
           hb.field_u[20] = ae.field_lb + " / " + qe.field_a + " / " + ai.field_m;
           hb.field_u[5] = mi.field_v.toUpperCase();
-          hb.field_u[11] = tp.field_n.toUpperCase();
+          hb.field_u[11] = MonochromeRowCache.field_n.toUpperCase();
           hb.field_u[12] = RasterBuffer.field_b.toUpperCase();
           hb.field_u[1] = RasterBuffer.field_b.toUpperCase();
           hb.field_u[9] = null;
@@ -66,13 +66,13 @@ final class nn {
         hb.field_u[0] = HighscoreTableRequest.field_l.toUpperCase();
         hb.field_u[4] = RichTextLayout.field_j.toUpperCase();
         hb.field_u[10] = l.field_a;
-        hb.field_u[13] = am.field_o;
+        hb.field_u[13] = TextureOperation.field_o;
         hb.field_u[2] = IntHashTable.field_e;
         hb.field_u[6] = cd.field_b.toUpperCase();
         hb.field_u[3] = DelayedPcmStream.field_u.toUpperCase();
         hb.field_u[20] = ae.field_lb + " / " + qe.field_a + " / " + ai.field_m;
         hb.field_u[5] = mi.field_v.toUpperCase();
-        hb.field_u[11] = tp.field_n.toUpperCase();
+        hb.field_u[11] = MonochromeRowCache.field_n.toUpperCase();
         hb.field_u[12] = RasterBuffer.field_b.toUpperCase();
         hb.field_u[1] = RasterBuffer.field_b.toUpperCase();
         hb.field_u[9] = null;

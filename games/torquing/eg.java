@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eg extends am {
+final class eg extends TextureOperation {
     private int field_s;
     static int field_w;
     static int field_x;
@@ -79,7 +79,7 @@ final class eg extends am {
         if (param0 <= 86) {
           eg.clearStaticReferences(-24);
         }
-        var11 = this.field_l.a(param1, 25657);
+        var11 = this.field_l.getRow(param1, 25657);
         var10 = var11;
         var9 = var10;
         var3 = var9;

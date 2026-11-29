@@ -20,7 +20,7 @@ final class in {
           try {
             ScaledVectorShape.field_d = new IsaacPacketBuffer(param5);
             wa.field_d = new IsaacPacketBuffer(param12);
-            tp.field_i = param3;
+            MonochromeRowCache.field_i = param3;
             DisplayMode.field_a = param13;
             if (param10 != 0) {
               in.a(116, false, (String) null, -116, -96, -98, 5, (PlatformTaskDispatcher) null, false, -9, 28, 96L, 103, -78);

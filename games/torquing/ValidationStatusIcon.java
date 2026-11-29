@@ -104,22 +104,22 @@ final class ValidationStatusIcon extends InteractiveWidget {
             return;
           }
           if (param1 % 10L != 0L) {
-            op.sleepIgnoringInterrupts(param1, param0 - 1897);
+            CachedTextureProvider.sleepIgnoringInterrupts(param1, param0 - 1897);
             return;
           }
-          op.sleepIgnoringInterrupts(-1L + param1, 112);
-          op.sleepIgnoringInterrupts(1L, 93);
+          CachedTextureProvider.sleepIgnoringInterrupts(-1L + param1, 112);
+          CachedTextureProvider.sleepIgnoringInterrupts(1L, 93);
           return;
         }
         if (0L >= param1) {
           return;
         }
         if (param1 % 10L != 0L) {
-          op.sleepIgnoringInterrupts(param1, param0 - 1897);
+          CachedTextureProvider.sleepIgnoringInterrupts(param1, param0 - 1897);
           return;
         }
-        op.sleepIgnoringInterrupts(-1L + param1, 112);
-        op.sleepIgnoringInterrupts(1L, 93);
+        CachedTextureProvider.sleepIgnoringInterrupts(-1L + param1, 112);
+        CachedTextureProvider.sleepIgnoringInterrupts(1L, 93);
     }
 
     public static void clearStaticReferences(byte param0) {

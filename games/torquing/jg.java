@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jg extends am {
+final class jg extends TextureOperation {
     static String field_v;
     private int field_s;
     static String field_u;
@@ -71,10 +71,10 @@ final class jg extends am {
         if (param0 <= 86) {
           this.field_s = 60;
         }
-        var8 = this.field_l.a(param1, 25657);
+        var8 = this.field_l.getRow(param1, 25657);
         var3 = var8;
         if (this.field_l.field_b) {
-          var4 = this.b(0, 0, param1);
+          var4 = this.getMonochromeInputRow(0, 0, param1);
           for (var5 = 0; var5 < AccountValidationSupport.field_c; var5++) {
             var6 = var4[var5];
             stackIn_9_0 = var8;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mi extends am {
+final class mi extends TextureOperation {
     private int field_t;
     static String field_v;
     static int field_s;
@@ -52,11 +52,11 @@ final class mi extends am {
         if (param0 <= 86) {
           return (int[]) null;
         }
-        int[] var15 = this.field_l.a(param1, 25657);
+        int[] var15 = this.field_l.getRow(param1, 25657);
         int[] var3 = var15;
         if (this.field_l.field_b) {
-          var25 = this.b(0, 1, param1);
-          var26 = this.b(0, 2, param1);
+          var25 = this.getMonochromeInputRow(0, 1, param1);
+          var26 = this.getMonochromeInputRow(0, 2, param1);
           for (var6 = 0; var6 < AccountValidationSupport.field_c; var6++) {
             var7 = 255 & var25[var6] >> 4;
             var8 = var26[var6] * this.field_t >> 12;
@@ -64,7 +64,7 @@ final class mi extends am {
             var10 = var8 * SingleChildWidgetContainer.field_x[var7] >> 12;
             var11 = var6 + (var9 >> 12) & SingleChildWidgetContainer.field_A;
             var12 = NameSuggestionsPanel.field_I & (var10 >> 12) + param1;
-            var27 = this.b(0, 0, var12);
+            var27 = this.getMonochromeInputRow(0, 0, var12);
             var15[var6] = var27[var11];
           }
         }
@@ -139,13 +139,13 @@ final class mi extends am {
         if (param0 != -29116) {
           field_u = (String) null;
         }
-        int[][] var23 = this.field_r.a(15142, param1);
+        int[][] var23 = this.field_r.getRow(15142, param1);
         int[][] var19 = var23;
         int[][] var18 = var19;
         int[][] var3 = var18;
         if (this.field_r.field_b) {
-          var30 = this.b(0, 1, param1);
-          var31 = this.b(0, 2, param1);
+          var30 = this.getMonochromeInputRow(0, 1, param1);
+          var31 = this.getMonochromeInputRow(0, 2, param1);
           var6 = var23[0];
           var7 = var23[1];
           var8 = var23[2];
@@ -156,7 +156,7 @@ final class mi extends am {
             var13 = SingleChildWidgetContainer.field_x[var10] * var11 >> 12;
             var14 = SingleChildWidgetContainer.field_A & (var12 >> 12) + var9;
             var15 = NameSuggestionsPanel.field_I & param1 + (var13 >> 12);
-            var32 = this.c(24066, var15, 0);
+            var32 = this.getColorInputRow(24066, var15, 0);
             var6[var9] = var32[0][var14];
             var7[var9] = var32[1][var14];
             var8[var9] = var32[2][var14];

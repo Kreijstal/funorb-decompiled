@@ -65,7 +65,7 @@ final class ScaledLine extends ScaledVectorShape {
                 83 != po.field_z &&
                 po.field_z != 81 &&
                 po.field_z != 80) {
-                if (r.field_b[po.field_z] == un.field_i) {
+                if (r.field_b[po.field_z] == TextureMetadata.field_i) {
                   continue;
                 }
                 r.field_b[po.field_z] = rn.field_e;

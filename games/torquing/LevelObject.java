@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class LevelObject extends LevelEntity {
-    static ui field_l;
+    static MonochromeCacheRow field_l;
     int field_r;
     private int field_o;
     private int field_j;
@@ -455,7 +455,7 @@ final class LevelObject extends LevelEntity {
     }
 
     static {
-        field_l = new ui(0, 0);
+        field_l = new MonochromeCacheRow(0, 0);
         field_s = "Orb points: <%0>";
         field_p = new IntrusiveDeque();
     }

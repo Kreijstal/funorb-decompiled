@@ -70,17 +70,17 @@ final class DialogHostState {
         RuntimeException decompiledCaughtException = null;
         try {
           aq.field_c = false;
-          cf.field_f = false;
+          LruNodeCache.field_f = false;
           if (IsaacCipher.field_m != null &&
             IsaacCipher.field_m.field_D) {
             if (param0 == 8) {
               if (!ff.field_a) {
                 param1 = LogoIntroResources.field_c;
               } else {
-                param1 = un.field_a;
+                param1 = TextureMetadata.field_a;
               }
               param0 = 2;
-              un.field_k.setAccountAndClearPassword(-78, eo.field_a);
+              TextureMetadata.field_k.setAccountAndClearPassword(-78, eo.field_a);
             }
             var3_int = 1;
             if (param0 == 10) {
@@ -88,7 +88,7 @@ final class DialogHostState {
               d.d((byte) -77);
             }
             if (var3_int != 0) {
-              if (cf.field_f) {
+              if (LruNodeCache.field_f) {
                 param1 = ff.substituteIndexedPlaceholders(new String[]{param1}, param2 ^ 2, jg.field_w);
               }
               if (ArchiveRequest.field_t) {
@@ -99,7 +99,7 @@ final class DialogHostState {
             if (param0 != 256 &&
               param0 != 10 &&
               !ff.field_a) {
-              un.field_k.clearCredentials(16180);
+              TextureMetadata.field_k.clearCredentials(16180);
             }
           }
           if (param2 == 2) {

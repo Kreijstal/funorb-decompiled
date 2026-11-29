@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class un {
+final class TextureMetadata {
     static LoginPanel field_k;
     static String field_a;
     static String field_c;
@@ -32,7 +32,7 @@ final class un {
         field_b = null;
         field_c = null;
         if (param0 != -13524) {
-          un.clearStaticReferences(40);
+          TextureMetadata.clearStaticReferences(40);
         }
     }
 

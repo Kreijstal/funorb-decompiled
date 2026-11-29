@@ -101,7 +101,7 @@ final class lc extends ro {
         int var8 = 0;
         int var9 = 0;
         int var10 = Torquing.field_u;
-        int[][] var13 = this.field_r.a(15142, param1);
+        int[][] var13 = this.field_r.getRow(15142, param1);
         int[][] var12 = var13;
         int[][] var11 = var12;
         int[][] var3 = var11;
@@ -157,10 +157,10 @@ final class lc extends ro {
           if (param0 < 68) {
             lc.g(6);
           }
-          if (op.field_j > mf.field_t) {
+          if (CachedTextureProvider.field_j > mf.field_t) {
             var7 = nc.field_d[TextFieldValidator.field_h];
             if (var7 != null) {
-              var2_int = (60 + var7.field_w) * mf.field_t / op.field_j;
+              var2_int = (60 + var7.field_w) * mf.field_t / CachedTextureProvider.field_j;
               var3 = var2_int - 30;
               if (!FullscreenFocusCanvas.field_c) {
                 ql.a(256 * (var7.field_w - var3) / 30, 245, var7, 199, -256 * var3 / 30, (byte) -81);

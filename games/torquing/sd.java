@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sd extends am {
+final class sd extends TextureOperation {
     static MenuSelectionInput field_s;
     private int field_t;
     private int field_u;
@@ -31,7 +31,7 @@ final class sd extends am {
         if (param0 <= 86) {
           field_s = (MenuSelectionInput) null;
         }
-        var14 = this.field_l.a(param1, 25657);
+        var14 = this.field_l.getRow(param1, 25657);
         var13 = var14;
         var12 = var13;
         var3 = var12;

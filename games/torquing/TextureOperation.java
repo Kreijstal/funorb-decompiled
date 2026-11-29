@@ -1,25 +1,25 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class am extends IntrusiveNode {
+abstract class TextureOperation extends IntrusiveNode {
     int field_k;
     static String field_q;
     static String field_j;
-    om field_r;
+    ColorRowCache field_r;
     static boolean field_n;
     boolean field_p;
-    am[] field_m;
-    tp field_l;
+    TextureOperation[] field_m;
+    MonochromeRowCache field_l;
     static String field_o;
 
-    void d(byte param0) {
+    void clearRowCaches(byte param0) {
         int var2 = -68 / ((-63 - param0) / 62);
         if (this.field_p) {
-          this.field_l.c(111);
+          this.field_l.clear(111);
           this.field_l = null;
           return;
         }
-        this.field_r.b(-103);
+        this.field_r.clear(-103);
         this.field_r = null;
     }
 
@@ -45,7 +45,7 @@ abstract class am extends IntrusiveNode {
         throw new IllegalStateException("This operation does not have a colour output");
     }
 
-    final int[] b(int param0, int param1, int param2) {
+    final int[] getMonochromeInputRow(int param0, int param1, int param2) {
         if (param0 != 0) {
           return (int[]) null;
         }
@@ -65,14 +65,14 @@ abstract class am extends IntrusiveNode {
               if (-35 + SocketJs5Transport.field_r - 35 > -5) {
                 MouseWheelInput.field_d = MouseWheelInput.field_d - 4;
                 if (param0 < 53) {
-                  am.clearStaticReferences((byte) 72);
+                  TextureOperation.clearStaticReferences((byte) 72);
                   return;
                 }
                 return;
               }
               MouseWheelInput.field_d = MouseWheelInput.field_d + 4;
               if (param0 < 53) {
-                am.clearStaticReferences((byte) 72);
+                TextureOperation.clearStaticReferences((byte) 72);
                 return;
               }
               return;
@@ -81,7 +81,7 @@ abstract class am extends IntrusiveNode {
             if (param0 >= 53) {
               return;
             }
-            am.clearStaticReferences((byte) 72);
+            TextureOperation.clearStaticReferences((byte) 72);
             return;
           }
           ValidationStatusIcon.field_E = ValidationStatusIcon.field_E + ra.field_c;
@@ -89,7 +89,7 @@ abstract class am extends IntrusiveNode {
           if (param0 >= 53) {
             return;
           }
-          am.clearStaticReferences((byte) 72);
+          TextureOperation.clearStaticReferences((byte) 72);
           return;
         }
         hj.field_b = true;
@@ -102,20 +102,20 @@ abstract class am extends IntrusiveNode {
         if (param0 >= 53) {
           return;
         }
-        am.clearStaticReferences((byte) 72);
+        TextureOperation.clearStaticReferences((byte) 72);
     }
 
-    void a(int param0, int param1, int param2) {
+    void initializeRowCaches(int param0, int param1, int param2) {
         int var4 = this.field_k == 255 ? param2 : this.field_k;
         if (this.field_p) {
-          this.field_l = new tp(var4, param2, param0);
+          this.field_l = new MonochromeRowCache(var4, param2, param0);
           if (param1 != 17749) {
             this.a((byte) -76);
             return;
           }
           return;
         }
-        this.field_r = new om(var4, param2, param0);
+        this.field_r = new ColorRowCache(var4, param2, param0);
         if (param1 != 17749) {
           this.a((byte) -76);
           return;
@@ -129,7 +129,7 @@ abstract class am extends IntrusiveNode {
         throw new IllegalStateException("This operation does not have a monochrome output");
     }
 
-    final int[][] c(int param0, int param1, int param2) {
+    final int[][] getColorInputRow(int param0, int param1, int param2) {
         int[] var6 = null;
         int[] var4 = null;
         int[][] var5 = null;
@@ -171,24 +171,24 @@ abstract class am extends IntrusiveNode {
         }
     }
 
-    int e(byte param0) {
+    int getSpriteDependencyId(byte param0) {
         if (param0 < 26) {
-          this.field_l = (tp) null;
+          this.field_l = (MonochromeRowCache) null;
           return -1;
         }
         return -1;
     }
 
-    int f(byte param0) {
+    int getTextureDependencyId(byte param0) {
         if (param0 <= 22) {
-          this.e((byte) -66);
+          this.getSpriteDependencyId((byte) -66);
           return -1;
         }
         return -1;
     }
 
-    am(int param0, boolean param1) {
-        this.field_m = new am[param0];
+    TextureOperation(int param0, boolean param1) {
+        this.field_m = new TextureOperation[param0];
         this.field_p = param1 ? true : false;
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class go extends am {
+final class go extends TextureOperation {
     private int field_t;
     private int field_u;
     static String field_v;
@@ -32,7 +32,7 @@ final class go extends am {
         if (param0 != -29116) {
           this.a((byte) 7, -3);
         }
-        var19 = this.field_r.a(15142, param1);
+        var19 = this.field_r.getRow(15142, param1);
         var18 = var19;
         var17 = var18;
         var3 = var17;
@@ -40,10 +40,10 @@ final class go extends am {
           var5 = AccountValidationSupport.field_c / this.field_u;
           var6 = MatchingFieldValidator.field_o / this.field_t;
           if (0 >= var6) {
-            var4 = this.c(24066, 0, 0);
+            var4 = this.getColorInputRow(24066, 0, 0);
           } else {
             var7_int = param1 % var6;
-            var4 = this.c(param0 + 53182, var7_int * MatchingFieldValidator.field_o / var6, 0);
+            var4 = this.getColorInputRow(param0 + 53182, var7_int * MatchingFieldValidator.field_o / var6, 0);
           }
           var7 = var4[0];
           var8 = var4[1];
@@ -143,15 +143,15 @@ final class go extends am {
         if (param0 < 86) {
           this.field_u = 7;
         }
-        var3 = this.field_l.a(param1, 25657);
+        var3 = this.field_l.getRow(param1, 25657);
         if (this.field_l.field_b) {
           var5 = AccountValidationSupport.field_c / this.field_u;
           var6 = MatchingFieldValidator.field_o / this.field_t;
           if (var6 <= 0) {
-            var4 = this.b(0, 0, 0);
+            var4 = this.getMonochromeInputRow(0, 0, 0);
           } else {
             var7 = param1 % var6;
-            var4 = this.b(0, 0, var7 * MatchingFieldValidator.field_o / var6);
+            var4 = this.getMonochromeInputRow(0, 0, var7 * MatchingFieldValidator.field_o / var6);
           }
           var10 = 0;
           var7Lifetime1 = var10;

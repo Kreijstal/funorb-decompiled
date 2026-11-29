@@ -276,7 +276,7 @@ final class HighscorePlayerNameEntry {
             }
             return;
           }
-          stackIn_175_0 = (cf.field_e + TranslucentSpriteLayer.field_h <= IntrusiveNode.field_d) ? 0 : 1;
+          stackIn_175_0 = (LruNodeCache.field_e + TranslucentSpriteLayer.field_h <= IntrusiveNode.field_d) ? 0 : 1;
           var2Lifetime2 = stackIn_175_0;
           if (param1 != -1) {
             if (wa.field_f) {

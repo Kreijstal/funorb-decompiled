@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gb {
+final class DualNodeDeque {
     static Model field_c;
     private DualLinkNode field_a;
     private DualLinkNode field_b;
 
-    final void a(byte param0, DualLinkNode param1) {
+    final void addLast(byte param0, DualLinkNode param1) {
         if (null != param1.field_j) {
           param1.unlinkSecondary(0);
         }
@@ -23,7 +23,7 @@ final class gb {
         }
     }
 
-    final DualLinkNode c(int param0) {
+    final DualLinkNode nextForward(int param0) {
         DualLinkNode var2 = null;
         DualLinkNode var2Lifetime1;
         if (param0 != 24542) {
@@ -45,7 +45,7 @@ final class gb {
         return null;
     }
 
-    final int b(int param0) {
+    final int size(int param0) {
         int var2 = 0;
         DualLinkNode var3 = null;
         int var4 = Torquing.field_u;
@@ -61,7 +61,7 @@ final class gb {
           return var2;
         }
         DualLinkNode var5 = (DualLinkNode) null;
-        this.a((byte) -124, (DualLinkNode) null);
+        this.addLast((byte) -124, (DualLinkNode) null);
         var2Lifetime1 = 0;
         var3Lifetime1 = this.field_a.field_p;
         while (this.field_a != var3Lifetime1) {
@@ -71,7 +71,7 @@ final class gb {
         return var2Lifetime1;
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode pollFirst(int param0) {
         int var2 = 25 / ((69 - param0) / 55);
         DualLinkNode var3 = this.field_a.field_p;
         if (var3 != this.field_a) {
@@ -81,7 +81,7 @@ final class gb {
         return null;
     }
 
-    final DualLinkNode a(byte param0) {
+    final DualLinkNode beginForward(byte param0) {
         DualLinkNode var2 = this.field_a.field_p;
         if (var2 == this.field_a) {
           this.field_b = null;
@@ -99,7 +99,7 @@ final class gb {
         int var1 = -51 / ((-42 - param0) / 39);
     }
 
-    public gb() {
+    public DualNodeDeque() {
         this.field_a = new DualLinkNode();
         this.field_a.field_p = this.field_a;
         this.field_a.field_j = this.field_a;

@@ -225,7 +225,7 @@ final class ji {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (11 == op.field_i) {
+          if (11 == CachedTextureProvider.field_i) {
             oc.a((byte) 105);
           }
           SocketJs5Transport.a(DraggableWidgetContainer.field_E, (byte) -98, MenuScreen.field_g, ob.field_b);
@@ -297,7 +297,7 @@ final class ji {
     }
 
     final static AccountServiceResult pollAccountCreationResult(boolean param0) {
-        if (bh.field_a == tp.field_h) {
+        if (bh.field_a == MonochromeRowCache.field_h) {
           throw new IllegalStateException();
         }
         if (param0) {
@@ -306,7 +306,7 @@ final class ji {
         if (HighscoreRetrySupport.field_c != bh.field_a) {
           return null;
         }
-        bh.field_a = tp.field_h;
+        bh.field_a = MonochromeRowCache.field_h;
         return ua.field_b;
     }
 

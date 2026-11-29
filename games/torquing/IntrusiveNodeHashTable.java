@@ -20,7 +20,7 @@ final class IntrusiveNodeHashTable {
         }
         r.field_c = true;
         cb.a(true, 73);
-        op.field_i = 0;
+        CachedTextureProvider.field_i = 0;
     }
 
     final IntrusiveNode first(byte param0) {

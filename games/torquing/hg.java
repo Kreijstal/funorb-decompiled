@@ -162,7 +162,7 @@ final class hg {
           }
           var2Lifetime10 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -98, "yourscore");
           if (null != var2Lifetime10) {
-            om.field_e = SecondaryNodeDeque.a(var2Lifetime10, false);
+            ColorRowCache.field_e = SecondaryNodeDeque.a(var2Lifetime10, false);
           }
           var2Lifetime11 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 124, "freegame_completed");
           if (null != var2Lifetime11) {
@@ -419,7 +419,7 @@ final class hg {
           }
           var2Lifetime74 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -26, "powerups_collected");
           if (null != var2Lifetime74) {
-            ka.field_l = SecondaryNodeDeque.a(var2Lifetime74, false);
+            ColorCacheRow.field_l = SecondaryNodeDeque.a(var2Lifetime74, false);
           }
           var2Lifetime75 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 119, "highscores_all");
           if (null != var2Lifetime75) {
@@ -451,7 +451,7 @@ final class hg {
           }
           var2Lifetime82 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -71, "musiccolon");
           if (var2Lifetime82 != null) {
-            am.field_o = SecondaryNodeDeque.a(var2Lifetime82, false);
+            TextureOperation.field_o = SecondaryNodeDeque.a(var2Lifetime82, false);
           }
           var2Lifetime83 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -124, "graphicscolonspace");
           if (var2Lifetime83 != null) {
@@ -475,7 +475,7 @@ final class hg {
           }
           var2Lifetime88 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -122, "bombing_along");
           if (var2Lifetime88 != null) {
-            un.field_f = SecondaryNodeDeque.a(var2Lifetime88, false);
+            TextureMetadata.field_f = SecondaryNodeDeque.a(var2Lifetime88, false);
           }
           var2Lifetime89 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 116, "amazing");
           if (var2Lifetime89 != null) {

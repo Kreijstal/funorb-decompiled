@@ -1,19 +1,19 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class wk implements si {
+class ProceduralTextureArchive implements ProceduralTextureSource {
     static int field_d;
-    private cf field_e;
+    private LruNodeCache field_e;
     static IntrusiveDeque field_a;
     private ResourceArchive field_f;
     private int field_g;
-    private un[] field_b;
+    private TextureMetadata[] field_b;
     private ResourceArchive field_c;
     static int field_h;
 
-    public final un a(int param0, byte param1) {
+    public final TextureMetadata getTextureMetadata(int param0, byte param1) {
         if (param1 != 98) {
-          return (un) null;
+          return (TextureMetadata) null;
         }
         return this.field_b[param0];
     }
@@ -217,55 +217,55 @@ class wk implements si {
         }
     }
 
-    public final boolean a(int param0, int param1) {
-        wd var3;
+    public final boolean areTextureDependenciesReady(int param0, int param1) {
+        ProceduralTextureGraph var3;
         boolean stackIn_6_0 = false;
         if (param1 != 3) {
           return true;
         }
-        var3 = this.a((byte) 100, param0);
-        stackIn_6_0 = (var3 != null) && (var3.a(param1 + 43, this.field_c, (si) (this)));
+        var3 = this.getTextureGraph((byte) 100, param0);
+        stackIn_6_0 = (var3 != null) && (var3.areDependenciesReady(param1 + 43, this.field_c, (ProceduralTextureSource) (this)));
         return stackIn_6_0;
     }
 
-    public final int[] a(byte param0, int param1, boolean param2, float param3, int param4, int param5) {
+    public final int[] renderTexturePixels(byte param0, int param1, boolean param2, float param3, int param4, int param5) {
         if (param0 >= -2) {
           return (int[]) null;
         }
-        return this.a((byte) 52, param4).a(this.field_b[param4].field_e, this.field_c, param1, (double)param3, param2, 0, (si) (this), param5);
+        return this.getTextureGraph((byte) 52, param4).renderPixels(this.field_b[param4].field_e, this.field_c, param1, (double)param3, param2, 0, (ProceduralTextureSource) (this), param5);
     }
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         if (param0 > -63) {
           BitmapFont var2 = (BitmapFont) null;
-          wk.a(102, (Sprite[]) null, (Sprite[]) null, -29, -22, -52, 122, false, 50, -59, -118, (BitmapFont) null, -35, 64, (BitmapFont) null);
+          ProceduralTextureArchive.a(102, (Sprite[]) null, (Sprite[]) null, -29, -22, -52, 122, false, 50, -59, -118, (BitmapFont) null, -35, 64, (BitmapFont) null);
         }
         field_a = null;
     }
 
-    wd a(byte param0, int param1) {
-        DualLinkNode var3 = this.field_e.a((long)param1, 4604);
+    ProceduralTextureGraph getTextureGraph(byte param0, int param1) {
+        DualLinkNode var3 = this.field_e.get((long)param1, 4604);
         if (var3 != null) {
-          return (wd) (var3);
+          return (ProceduralTextureGraph) (var3);
         }
         byte[] var4 = this.field_f.getFlatFile(param1, (byte) 89);
         if (param0 < 19) {
-          this.a(60, (byte) 74);
+          this.getTextureMetadata(60, (byte) 74);
         }
         if (var4 == null) {
           return null;
         }
-        wd var5 = new wd(new PacketBuffer(var4));
-        this.field_e.a((long)param1, var5, 0);
+        ProceduralTextureGraph var5 = new ProceduralTextureGraph(new PacketBuffer(var4));
+        this.field_e.put((long)param1, var5, 0);
         return var5;
     }
 
-    wk(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2) {
-        un stackIn_11_0 = null;
+    ProceduralTextureArchive(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2) {
+        TextureMetadata stackIn_11_0 = null;
         boolean stackIn_12_1 = false;
-        un stackIn_19_0 = null;
+        TextureMetadata stackIn_19_0 = null;
         boolean stackIn_20_1 = false;
-        un stackIn_72_0 = null;
+        TextureMetadata stackIn_72_0 = null;
         boolean stackIn_73_1 = false;
         RuntimeException stackIn_113_0 = null;
         StringBuilder stackIn_113_1 = null;
@@ -297,16 +297,16 @@ class wk implements si {
         int var5Lifetime17;
         int var5Lifetime18;
         int var5Lifetime19;
-        this.field_e = new cf(256);
+        this.field_e = new LruNodeCache(256);
         try {
           this.field_c = param2;
           this.field_f = param1;
           var7 = new PacketBuffer(param0.getFile(0, 100, 0));
           this.field_g = var7.readUnsignedShort(7088);
-          this.field_b = new un[this.field_g];
+          this.field_b = new TextureMetadata[this.field_g];
           for (var5 = 0; var5 < this.field_g; var5++) {
             if (1 == var7.readUnsignedByte((byte) -101)) {
-              this.field_b[var5] = new un();
+              this.field_b[var5] = new TextureMetadata();
             }
           }
           for (var5Lifetime1 = 0; var5Lifetime1 < this.field_g; var5Lifetime1++) {

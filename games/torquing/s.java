@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class s extends am {
+final class s extends TextureOperation {
     static Sprite[] field_t;
     static IndexedSprite[] field_s;
     private ScaledVectorShape[] field_v;
@@ -14,7 +14,7 @@ final class s extends am {
         if (param0 != -23658) {
           field_u = (String) null;
         }
-        ka.a(4, false, (byte) -53);
+        ColorCacheRow.a(4, false, (byte) -53);
     }
 
     final static boolean h(byte param0) {
@@ -25,10 +25,10 @@ final class s extends am {
     }
 
     final int[] a(byte param0, int param1) {
-        int[] var4 = this.field_l.a(param1, 25657);
+        int[] var4 = this.field_l.getRow(param1, 25657);
         int[] var3 = var4;
         if (this.field_l.field_b) {
-          this.a(this.field_l.a(0), -1);
+          this.a(this.field_l.getFullImage(0), -1);
         }
         if (param0 < 86) {
           return (int[]) null;
@@ -70,7 +70,7 @@ final class s extends am {
           }
           var4 = MatchingFieldValidator.field_o;
           nn.a(param0, (byte) -114);
-          om.a(0, 0, SingleChildWidgetContainer.field_A, 0, NameSuggestionsPanel.field_I);
+          ColorRowCache.a(0, 0, SingleChildWidgetContainer.field_A, 0, NameSuggestionsPanel.field_I);
           if (null != this.field_v) {
             for (var5 = 0; var5 < this.field_v.length; var5++) {
               var6 = this.field_v[var5];
@@ -181,12 +181,12 @@ final class s extends am {
         if (param0 != -29116) {
           return (int[][]) null;
         }
-        int[][] var3 = this.field_r.a(15142, param1);
+        int[][] var3 = this.field_r.getRow(15142, param1);
         if (this.field_r.field_b) {
           var4 = AccountValidationSupport.field_c;
           var5 = MatchingFieldValidator.field_o;
           var29 = new int[var5][var4];
-          var30 = this.field_r.a(false);
+          var30 = this.field_r.getFullImage(false);
           this.a(var29, param0 ^ 29115);
           for (var8 = 0; var8 < MatchingFieldValidator.field_o; var8++) {
             var32 = var29[var8];

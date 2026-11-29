@@ -1,27 +1,27 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class op extends wk implements TextureProvider {
+final class CachedTextureProvider extends ProceduralTextureArchive implements TextureProvider {
     private ResourceArchive field_m;
     private ResourceArchive field_p;
     private boolean field_o;
     static int field_k;
-    private cf field_l;
+    private LruNodeCache field_l;
     private int field_n;
     static int field_q;
     static int field_j;
     static int field_i;
 
     public final int[] getTexturePixels(int param0, float param1) {
-        vm var3;
-        vm stackIn_4_0;
+        CachedProceduralTexture var3;
+        CachedProceduralTexture stackIn_4_0;
         Object stackIn_4_1;
         ResourceArchive stackIn_4_2;
         float stackIn_4_3;
         Object stackIn_5_1;
         boolean stackIn_6_4 = false;
         Object stackIn_4_1Lifetime1;
-        var3 = this.b(param0, (byte) -61);
+        var3 = this.getOrLoadTexture(param0, (byte) -61);
         if (var3 == null) {
           return null;
         }
@@ -32,7 +32,7 @@ final class op extends wk implements TextureProvider {
         stackIn_4_3 = param1;
         if (!this.field_o) {
           stackIn_5_1 = this;
-          if (!this.a(param0, (byte) 98).field_h) {
+          if (!this.getTextureMetadata(param0, (byte) 98).field_h) {
             stackIn_6_4 = false;
             decompiledFrameRemainder0 = false;
           }
@@ -43,7 +43,7 @@ final class op extends wk implements TextureProvider {
         if (decompiledFrameRemainder0) {
           stackIn_6_4 = true;
         }
-        return ((vm) (Object) stackIn_4_0).a((si) (this), stackIn_4_2, stackIn_4_3, stackIn_6_4);
+        return ((CachedProceduralTexture) (Object) stackIn_4_0).getOrRenderPixels((ProceduralTextureSource) (this), stackIn_4_2, stackIn_4_3, stackIn_6_4);
     }
 
     final static void a(byte param0, PacketBuffer param1, java.math.BigInteger param2, java.math.BigInteger param3, int param4, byte[] param5, int param6) {
@@ -79,7 +79,7 @@ final class op extends wk implements TextureProvider {
             var8[var9] = mo.field_y.nextInt();
           }
           if (param0 != 20) {
-            op.sleepIgnoringInterrupts(-68L, 80);
+            CachedTextureProvider.sleepIgnoringInterrupts(-68L, 80);
           }
           if (Level.field_c == null ||
             !(var7_int <= Level.field_c.payload.length)) {
@@ -138,9 +138,9 @@ final class op extends wk implements TextureProvider {
         }
     }
 
-    private final vm b(int param0, byte param1) {
+    private final CachedProceduralTexture getOrLoadTexture(int param0, byte param1) {
         byte[] var4 = null;
-        vm var3 = (vm) (this.field_l.a((long)param0, 4604));
+        CachedProceduralTexture var3 = (CachedProceduralTexture) (this.field_l.get((long)param0, 4604));
         byte[] var4Lifetime1;
         if (var3 != null) {
           return var3;
@@ -149,16 +149,16 @@ final class op extends wk implements TextureProvider {
           field_k = -28;
           var4 = this.field_m.getFile(param0, param1 + 161, 0);
           if (var4 != null) {
-            var3 = new vm(new PacketBuffer(var4));
-            this.field_l.a((long)param0, var3, 0);
+            var3 = new CachedProceduralTexture(new PacketBuffer(var4));
+            this.field_l.put((long)param0, var3, 0);
             return var3;
           }
           return null;
         }
         var4Lifetime1 = this.field_m.getFile(param0, param1 + 161, 0);
         if (var4Lifetime1 != null) {
-          var3 = new vm(new PacketBuffer(var4Lifetime1));
-          this.field_l.a((long)param0, var3, 0);
+          var3 = new CachedProceduralTexture(new PacketBuffer(var4Lifetime1));
+          this.field_l.put((long)param0, var3, 0);
           return var3;
         }
         return null;
@@ -173,7 +173,7 @@ final class op extends wk implements TextureProvider {
             Thread.sleep(param0);
             if (param1 < 75) {
               var4 = (byte[]) null;
-              op.a((byte) -95, (PacketBuffer) null, (java.math.BigInteger) null, (java.math.BigInteger) null, 124, (byte[]) null, -48);
+              CachedTextureProvider.a((byte) -95, (PacketBuffer) null, (java.math.BigInteger) null, (java.math.BigInteger) null, 124, (byte[]) null, -48);
               return;
             }
           } catch (java.lang.InterruptedException decompiledCaughtParameter0) {
@@ -188,32 +188,32 @@ final class op extends wk implements TextureProvider {
     }
 
     public final boolean hasTexture(int param0) {
-        return !this.a(param0, (byte) 98).field_g;
+        return !this.getTextureMetadata(param0, (byte) 98).field_g;
     }
 
     public final int getTextureAlphaMode(int param0) {
-        return this.a(param0, (byte) 98).field_j;
+        return this.getTextureMetadata(param0, (byte) 98).field_j;
     }
 
-    final wd a(byte param0, int param1) {
-        vm var3 = null;
-        vm var3Lifetime1;
+    final ProceduralTextureGraph getTextureGraph(byte param0, int param1) {
+        CachedProceduralTexture var3 = null;
+        CachedProceduralTexture var3Lifetime1;
         if (param0 <= 19) {
           field_j = 49;
-          var3 = this.b(param1, (byte) -61);
+          var3 = this.getOrLoadTexture(param1, (byte) -61);
           if (var3 != null) {
             return var3.field_u;
           }
           return null;
         }
-        var3Lifetime1 = this.b(param1, (byte) -61);
+        var3Lifetime1 = this.getOrLoadTexture(param1, (byte) -61);
         if (var3Lifetime1 != null) {
           return var3Lifetime1.field_u;
         }
         return null;
     }
 
-    op(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, int param3, boolean param4) {
+    CachedTextureProvider(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, int param3, boolean param4) {
         super(param1, param0, param2);
         this.field_o = false;
         this.field_n = 50;
@@ -222,21 +222,21 @@ final class op extends wk implements TextureProvider {
           this.field_n = param3;
           this.field_p = param2;
           this.field_o = param4 ? true : false;
-          this.field_l = new cf(this.field_n);
+          this.field_l = new LruNodeCache(this.field_n);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "op.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
     }
 
     public final int getAverageTextureColor(int param0) {
-        return this.a(param0, (byte) 98).field_d & 65535;
+        return this.getTextureMetadata(param0, (byte) 98).field_d & 65535;
     }
 
     public final boolean isTextureSize64(int param0) {
         if (this.field_o) {
           return true;
         }
-        if (!this.a(param0, (byte) 98).field_h) {
+        if (!this.getTextureMetadata(param0, (byte) 98).field_h) {
           return false;
         }
         return true;

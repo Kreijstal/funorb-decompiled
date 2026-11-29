@@ -50,9 +50,9 @@ final class ii extends IntrusiveNode {
           }
           if (10 > b.field_x) {
             var3_int = 0;
-            if (cf.field_c) {
+            if (LruNodeCache.field_c) {
               var3_int = 1;
-              cf.field_c = false;
+              LruNodeCache.field_c = false;
             }
             RegistrationAgreementPane.drawStartupProgressBar(MeshSlotEffect.getStartupArchiveProgress((byte) 49), rd.field_A, var3_int != 0, (byte) 21, ro.b(-126));
             return;
@@ -63,7 +63,7 @@ final class ii extends IntrusiveNode {
             ChecksummedPayloadRequest.drawRasterToCanvas(param0, 0, 0, -109);
             return;
           }
-          if (op.field_i != 0) {
+          if (CachedTextureProvider.field_i != 0) {
             ji.a((byte) -99, param0);
             return;
           }

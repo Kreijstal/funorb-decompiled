@@ -74,7 +74,7 @@ final class ScaledEllipse extends ScaledVectorShape {
           var5 = this.field_k * param0 >> 12;
           var6 = param1 * this.field_i >> 12;
           var7 = param1 * this.field_j >> 12;
-          wd.drawFilledEllipseWithBorder(this.field_c, this.field_e, var4, var7, true, var5, this.field_a, var6);
+          ProceduralTextureGraph.drawFilledEllipseWithBorder(this.field_c, this.field_e, var4, var7, true, var5, this.field_a, var6);
           return;
         }
         ScaledEllipse.drawClippedVerticalLine(98, 26, 121, -55, -62);
@@ -82,7 +82,7 @@ final class ScaledEllipse extends ScaledVectorShape {
         var5Lifetime1 = this.field_k * param0 >> 12;
         var6Lifetime1 = param1 * this.field_i >> 12;
         var7Lifetime1 = param1 * this.field_j >> 12;
-        wd.drawFilledEllipseWithBorder(this.field_c, this.field_e, var4Lifetime1, var7Lifetime1, true, var5Lifetime1, this.field_a, var6Lifetime1);
+        ProceduralTextureGraph.drawFilledEllipseWithBorder(this.field_c, this.field_e, var4Lifetime1, var7Lifetime1, true, var5Lifetime1, this.field_a, var6Lifetime1);
     }
 
     static {

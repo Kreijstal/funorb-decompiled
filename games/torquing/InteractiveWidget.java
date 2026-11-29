@@ -163,13 +163,13 @@ class InteractiveWidget extends UiWidget {
     }
 
     final static void h(int param0) {
-        if (op.field_i == 10) {
+        if (CachedTextureProvider.field_i == 10) {
           LoginCredentialKind.a(114);
-          op.field_i = 11;
+          CachedTextureProvider.field_i = 11;
         } else {
           if (!s.h((byte) 124)) {
             LoginCredentialKind.a(114);
-            op.field_i = 11;
+            CachedTextureProvider.field_i = 11;
           }
         }
         MenuScreen.field_g = true;
@@ -264,7 +264,7 @@ class InteractiveWidget extends UiWidget {
             var3 = param0.substring(0, var2_int);
             var4 = param0.substring(1 + var2_int);
             var5 = 15 / ((param1 - 64) / 33);
-            var6 = ka.validateEmailLocalPart(var3, (byte) -10);
+            var6 = ColorCacheRow.validateEmailLocalPart(var3, (byte) -10);
             if (var6 == null) {
               return SoundCache.a((byte) -97, var4);
             }

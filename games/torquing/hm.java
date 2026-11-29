@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class hm extends am {
+final class hm extends TextureOperation {
     static String field_v;
     static String field_u;
     private int[][] field_w;
@@ -22,12 +22,12 @@ final class hm extends am {
         if (param0 != -29116) {
           this.field_w = (int[][]) null;
         }
-        int[][] var14 = this.field_r.a(param0 + 44258, param1);
+        int[][] var14 = this.field_r.getRow(param0 + 44258, param1);
         int[][] var12 = var14;
         int[][] var11 = var12;
         int[][] var3 = var11;
         if (this.field_r.field_b) {
-          var17 = this.b(param0 + 29116, 0, param1);
+          var17 = this.getMonochromeInputRow(param0 + 29116, 0, param1);
           var6 = var14[0];
           var7 = var14[1];
           var8 = var14[2];
@@ -343,7 +343,7 @@ final class hm extends am {
               stackIn_35_0 = -1;
               return stackIn_35_0;
             }
-            nn.field_c.attachSocket(EmailAvailabilityRequest.field_a, am.field_n, (byte) 124);
+            nn.field_c.attachSocket(EmailAvailabilityRequest.field_a, TextureOperation.field_n, (byte) 124);
             pd.field_c = 0;
             EmailAvailabilityRequest.field_a = null;
             rd.field_x = null;
@@ -428,7 +428,7 @@ final class hm extends am {
           if (param7 != 3) {
             field_s = (int[]) null;
           }
-          wk.a(param3, param2, param6, param9, param1, param8, param10, param0, 112, param11, param5, param4, param1, param10, param4);
+          ProceduralTextureArchive.a(param3, param2, param6, param9, param1, param8, param10, param0, 112, param11, param5, param4, param1, param10, param4);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "hm.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ',' + param9 + ',' + param10 + ',' + param11 + ')');
         }

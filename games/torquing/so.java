@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class so extends am {
+final class so extends TextureOperation {
     static IntrusiveDeque field_t;
     static cd field_s;
     static cd field_u;
@@ -19,7 +19,7 @@ final class so extends am {
         if (param0 <= 86) {
           field_s = (cd) null;
         }
-        int[] var4 = this.field_l.a(param1, 25657);
+        int[] var4 = this.field_l.getRow(param1, 25657);
         int[] var3 = var4;
         if (this.field_l.field_b) {
           ArrayBlockSupport.fillInts(var4, 0, AccountValidationSupport.field_c, ByteStorage.field_a[param1]);

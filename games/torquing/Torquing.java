@@ -86,7 +86,7 @@ public final class Torquing extends NetworkGameClient {
             if (!GzipDecompressor.field_a) {
               return;
             }
-            ka.a(var2_int, param1, (byte) -98);
+            ColorCacheRow.a(var2_int, param1, (byte) -98);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -206,18 +206,18 @@ public final class Torquing extends NetworkGameClient {
           MeshSlotEffect.clearStaticReferences((byte) -64);
           ik.clearStaticReferences((byte) 59);
           ji.clearStaticReferences(param0 - 101);
-          wk.a((byte) -98);
-          cf.clearStaticReferences(1);
-          un.clearStaticReferences(-13524);
-          wd.clearStaticReferences(0);
+          ProceduralTextureArchive.clearStaticReferences((byte) -98);
+          LruNodeCache.clearStaticReferences(1);
+          TextureMetadata.clearStaticReferences(-13524);
+          ProceduralTextureGraph.clearStaticReferences(0);
           SynthesizerVoice.clearStaticReferences();
           VorbisSample.clearStaticReferences();
           VorbisFloor.clearStaticReferences();
           TrackerModule.clearStaticReferences(param0 - 128);
           pn.clearStaticReferences(92);
           hf.a(param0 ^ 8);
-          gb.clearStaticReferences(-89);
-          am.clearStaticReferences((byte) -123);
+          DualNodeDeque.clearStaticReferences(-89);
+          TextureOperation.clearStaticReferences((byte) -123);
           IsaacCipher.clearStaticReferences((byte) 126);
           SocketJs5Transport.d(param0 - 1);
           NetworkArchiveRequest.clearStaticReferences(param0 ^ 4);
@@ -293,8 +293,8 @@ public final class Torquing extends NetworkGameClient {
           TextFieldValidator.clearStaticReferences(param0 - 4);
           bf.clearStaticReferences(3);
           RadialSelectorWidget.clearStaticReferences(true);
-          om.a(param0 - 4);
-          tp.clearStaticReferences(121);
+          ColorRowCache.a(param0 - 4);
+          MonochromeRowCache.clearStaticReferences(121);
           ro.resetStaticState((byte) 123);
           od.clearStaticReferences(11860);
           jf.clearStaticReferences(37);
@@ -400,8 +400,8 @@ public final class Torquing extends NetworkGameClient {
           TextHotspotBounds.clearStaticReferences((byte) 103);
           cd.clearStaticReferences((byte) -11);
           DebouncedFieldValidator.clearDeclaredStaticReferences((byte) 62);
-          ka.clearStaticReferences(101);
-          ui.a(-22677);
+          ColorCacheRow.clearStaticReferences(101);
+          MonochromeCacheRow.a(-22677);
           n.clearStaticReferences(0);
           ScaledVectorShape.clearStaticReferences((byte) -22);
           ScaledLine.clearStaticReferences(-1507);
@@ -494,7 +494,7 @@ public final class Torquing extends NetworkGameClient {
             this.field_t.addFlexibleVerticalSpace((byte) -19, 30);
             this.field_t.appendCenteredText(false, ff.substituteIndexedPlaceholders(new String[]{Integer.toString(param1 + 1)}, 0, DefaultTextWidgetRenderer.field_n));
             this.field_t.addFlexibleVerticalSpace((byte) 120, 40);
-            this.field_t.appendCenteredText(false, ff.substituteIndexedPlaceholders(new String[]{Integer.toString(ie.field_b.field_b[param1]), Integer.toString(MenuScreen.field_k[param1])}, 0, ka.field_l));
+            this.field_t.appendCenteredText(false, ff.substituteIndexedPlaceholders(new String[]{Integer.toString(ie.field_b.field_b[param1]), Integer.toString(MenuScreen.field_k[param1])}, 0, ColorCacheRow.field_l));
             this.field_t.addFlexibleVerticalSpace((byte) 97, 30);
             this.field_t.justifyPanelContents(0);
           }
@@ -626,7 +626,7 @@ public final class Torquing extends NetworkGameClient {
         try {
           nn.a(-98);
           if (rl.field_a != null) {
-            if (tp.field_a == null) {
+            if (MonochromeRowCache.field_a == null) {
               if (ArchiveLoadStage.field_d.ensureIndexLoaded(-12749) &&
                 ArchiveLoadStage.field_d.tryLoadGroupByName(true, "basic")) {
                 if (!ArchiveLoadStage.field_d.tryLoadGroupByName(true, "benefits")) {
@@ -668,8 +668,8 @@ public final class Torquing extends NetworkGameClient {
                                     if (!param0) {
                                       return false;
                                     }
-                                    tp.field_a = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "sphere", (byte) -124);
-                                    cf.a(param1 ^ -6539);
+                                    MonochromeRowCache.field_a = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "sphere", (byte) -124);
+                                    LruNodeCache.resetFrameTimingHistory(param1 ^ -6539);
                                     return false;
                                   }
                                   IsaacPacketBuffer.a(28.0f, 101, c.a(17, pa.field_a, "", pd.field_a, LoginMethod.field_b));
@@ -712,7 +712,7 @@ public final class Torquing extends NetworkGameClient {
               MouseWheelInput.field_c[1] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/score", (byte) -119);
               MouseWheelInput.field_c[4] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/spikes", (byte) -127);
               MouseWheelInput.field_c[5] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/frameRotation", (byte) -122);
-              cf.a(6639);
+              LruNodeCache.resetFrameTimingHistory(6639);
               return false;
             }
             if (MouseWheelInput.field_c[6] == null) {
@@ -721,7 +721,7 @@ public final class Torquing extends NetworkGameClient {
               MouseWheelInput.field_c[8] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/shield", (byte) -121);
               MouseWheelInput.field_c[9] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/letter_t", (byte) -122);
               MouseWheelInput.field_c[10] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/letter_o", (byte) -120);
-              cf.a(6639);
+              LruNodeCache.resetFrameTimingHistory(6639);
               return false;
             }
             if (null == MouseWheelInput.field_c[11]) {
@@ -730,7 +730,7 @@ public final class Torquing extends NetworkGameClient {
               MouseWheelInput.field_c[13] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/letter_u", (byte) -122);
               MouseWheelInput.field_c[14] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/letter_i", (byte) -123);
               MouseWheelInput.field_c[15] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/letter_n", (byte) -126);
-              cf.a(param1 ^ -6539);
+              LruNodeCache.resetFrameTimingHistory(param1 ^ -6539);
               return false;
             }
             if (MouseWheelInput.field_c[16] == null) {
@@ -742,7 +742,7 @@ public final class Torquing extends NetworkGameClient {
               gi.a(MouseWheelInput.field_c[19].field_l, (byte) 13, 31);
               MouseWheelInput.field_c[20] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/skin_ballbearing", (byte) -119);
               gi.a(MouseWheelInput.field_c[20].field_l, (byte) 13, 31);
-              cf.a(6639);
+              LruNodeCache.resetFrameTimingHistory(6639);
               return false;
             }
             if (MouseWheelInput.field_c[21] == null) {
@@ -753,7 +753,7 @@ public final class Torquing extends NetworkGameClient {
               MouseWheelInput.field_c[24] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/skin_orb", (byte) -124);
               gi.a(MouseWheelInput.field_c[24].field_l, (byte) 13, 31);
               ji.a(MouseWheelInput.field_c[24].field_l, -1);
-              cf.a(6639);
+              LruNodeCache.resetFrameTimingHistory(6639);
               return false;
             }
             if (FramedPanelLayer.a(-22426, 0)) {
@@ -785,7 +785,7 @@ public final class Torquing extends NetworkGameClient {
               }
               MouseWheelInput.field_c[30] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "obstacles/traffic_cone", (byte) -123);
               MouseWheelInput.field_c[31] = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "obstacles/traffic_lights_tall", (byte) -121);
-              cf.a(6639);
+              LruNodeCache.resetFrameTimingHistory(6639);
               return false;
             }
             if (IntHashTable.field_c[3] == null) {
@@ -797,15 +797,15 @@ public final class Torquing extends NetworkGameClient {
               IntHashTable.field_c[29] = (LitModelMesh) (MeshGeometry.load(rl.field_a, "", "obstacles/bb_statue").createModel(80, 1365, -1, -12, 12));
               IntHashTable.field_c[30] = (LitModelMesh) (MeshGeometry.load(rl.field_a, "", "obstacles/bb_cone").createModel(80, 1365, -1, -12, 12));
               IntHashTable.field_c[31] = (LitModelMesh) (MeshGeometry.load(rl.field_a, "", "obstacles/bb_lights_tall_nopost").createModel(80, 1365, -1, -12, 12));
-              ka.field_n[31][0] = 0;
-              ka.field_n[31][4] = 0;
-              ka.field_n[31][1] = 16;
-              ka.field_n[31][2] = 8;
-              ka.field_n[31][3] = -101;
-              cf.a(6639);
+              ColorCacheRow.field_n[31][0] = 0;
+              ColorCacheRow.field_n[31][4] = 0;
+              ColorCacheRow.field_n[31][1] = 16;
+              ColorCacheRow.field_n[31][2] = 8;
+              ColorCacheRow.field_n[31][3] = -101;
+              LruNodeCache.resetFrameTimingHistory(6639);
               return false;
             }
-            gb.field_c = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/spikesonly", (byte) -127);
+            DualNodeDeque.field_c = UnderlinedTextRenderer.loadModelByName(rl.field_a, "", "powerups/spikesonly", (byte) -127);
             var3Lifetime1 = MouseWheelInput.field_c[9].field_l.field_m;
             for (var4_intLifetime1 = 10; var4_intLifetime1 <= 16; var4_intLifetime1++) {
               if (MouseWheelInput.field_c[var4_intLifetime1].field_l.field_m.length > var3Lifetime1.length) {
@@ -817,7 +817,7 @@ public final class Torquing extends NetworkGameClient {
             }
             ArrayBlockSupport.a(var3Lifetime1, 0, var3Lifetime1.length, (short) 960);
             rl.field_a = null;
-            cf.a(6639);
+            LruNodeCache.resetFrameTimingHistory(6639);
             return false;
           }
           if (ArchiveLoadStage.field_d != null) {
@@ -838,7 +838,7 @@ public final class Torquing extends NetworkGameClient {
               mk.field_b.setAsRasterTarget(-101);
             }
             ArchiveLoadStage.field_d = null;
-            cf.a(6639);
+            LruNodeCache.resetFrameTimingHistory(6639);
             return false;
           }
           if (null != rg.field_v) {
@@ -961,7 +961,7 @@ public final class Torquing extends NetworkGameClient {
             qd.field_c[2] = MenuScreenState.copyIndexedSpriteWithOffset(-194, -1, GameKeyHandler.field_a[6], -34);
             DelayedPcmStream.field_p = ProgressMessageDialog.a(rg.field_v, "", "scrolled_instructions_keys", param1 + 186);
             AccountRequestState.field_a = ip.loadIndexedSpritesByName(rg.field_v, -116, "", "mb_screenshots");
-            TriangleRasterizer.setTextureProvider(new op(NameSuggestionsPanel.field_D, n.field_q, rg.field_v, 6, false));
+            TriangleRasterizer.setTextureProvider(new CachedTextureProvider(NameSuggestionsPanel.field_D, n.field_q, rg.field_v, 6, false));
             tj.field_n = SectorCacheStore.a("achievements_lrg", param1 + 101, "", rg.field_v);
             var46 = ProgressMessageDialog.a(rg.field_v, "", "glass", 89);
             var46.normalizeCanvas();
@@ -990,7 +990,7 @@ public final class Torquing extends NetworkGameClient {
             }
             rg.field_v = null;
             NameSuggestionsPanel.field_D = null;
-            cf.a(6639);
+            LruNodeCache.resetFrameTimingHistory(6639);
             return false;
           }
           if (null != EmailValidationError.field_c) {
@@ -1022,7 +1022,7 @@ public final class Torquing extends NetworkGameClient {
             ArrayBlockSupport.copyByteRange(var50.data, 0, var5_ref_byte__, 0, var63.length);
             DisplayNameSelectionPanel.field_F[5] = new PcmSample(var50.sampleRate, var63, var50.loopStart, var50.loopEnd, var50.field_l);
             EmailValidationError.field_c = null;
-            cf.a(6639);
+            LruNodeCache.resetFrameTimingHistory(6639);
             return false;
           }
           if (ClientMusicState.field_e != null) {
@@ -1040,7 +1040,7 @@ public final class Torquing extends NetworkGameClient {
             DisplayNameSelectionPanel.field_F[3] = VorbisSample.loadByName(ClientMusicState.field_e, "", "laura_2").decodeAllToPcm();
             DisplayNameSelectionPanel.field_F[2] = VorbisSample.loadByName(ClientMusicState.field_e, "", "laura_3").decodeAllToPcm();
             ClientMusicState.field_e = null;
-            cf.a(6639);
+            LruNodeCache.resetFrameTimingHistory(6639);
             return false;
           }
           if (DisplayNameSelectionPanel.field_C != null) {
@@ -1062,7 +1062,7 @@ public final class Torquing extends NetworkGameClient {
             ResourceArchive.field_k[12] = new TrackerMusicPlayer(TrackerModuleArchiveAccess.loadTrackerModuleByName(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/Torquing_Gameover"));
             DisplayNameSelectionPanel.field_C = null;
             LoginRequestBuilder.field_a = null;
-            cf.a(6639);
+            LruNodeCache.resetFrameTimingHistory(6639);
             return false;
           }
           if (null != LoginMethod.field_b) {
@@ -1124,7 +1124,7 @@ public final class Torquing extends NetworkGameClient {
               }
             }
             LoginMethod.field_b = null;
-            cf.a(6639);
+            LruNodeCache.resetFrameTimingHistory(6639);
             return false;
           }
           if (wp.field_w > 0 &&
@@ -1204,7 +1204,7 @@ public final class Torquing extends NetworkGameClient {
             }
             TriangleShadowMask.field_l = null;
             eg.field_t = null;
-            cf.a(6639);
+            LruNodeCache.resetFrameTimingHistory(6639);
             return false;
           }
           if (!lp.field_f) {
@@ -1235,22 +1235,22 @@ public final class Torquing extends NetworkGameClient {
               TriangleRasterizer.rebuildPaletteWithGamma(1.0f);
             }
             lp.field_f = true;
-            cf.a(param1 ^ -6539);
+            LruNodeCache.resetFrameTimingHistory(param1 ^ -6539);
             return false;
           }
           if (null == ig.field_q) {
             ig.field_q = new Level(8, "ZU##############################55555555################################################5555555555###############################################55######555#############################################555#######55#############################################55########555############################################555########55#############################################555######555##############################################55######55########################################################################################################5555####################################################5555555###########55555#################################555##5555#########55555555###############################55#####55########55#####555##############################555####55########55#######55##############################555##555#######55########55###############################555555########55#########55################################555##########55##55###555############################################5555555###55####################################5#######55555555##################################555555555################################################55555555##########5555########################################5555########555555#########################################55#######555##555#################################555555555#######55#####55################################55555555########555###555#####################################5555########55555555#######################################55#######555555555################################555555555#######55#######################################55555555########################################################################5#############################555########5########555555555############################555555555555########55555555###############################5555555555#############5555#################################55###555##############55################################55#####55#######555555555################################5555##55########55555555##################################555555##############5555###################################555#################55################################################555555555################################5555555555555###55555555##################################55555555555#################55############################################55555######55############################55555##########5555555##################################5555555########55555#555################################55555#555#######55#555#55################################55#555#55#######555#55555################################555#55555########55##555##################################55##555################################################################################################################5########################################################55##################################################555555555###############################################5555555555###############################################555####55#################################################55#################################################################################################################55555###################################################5555555#################################################55555#555################################################55#555#55################################################555#55555#################################################55##555#####################fEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfE0007wQ5Y0cw00");
-            cf.a(6639);
+            LruNodeCache.resetFrameTimingHistory(6639);
             return false;
           }
           if (!ig.field_q.processLevelDecoding(param1 ^ -102)) {
-            cf.a(6639);
+            LruNodeCache.resetFrameTimingHistory(6639);
             return false;
           }
           if (null == hg.field_b) {
             lc.d(param1 ^ 1339942777);
             DelayedPcmStream.field_p = null;
-            cf.a(param1 + 6741);
+            LruNodeCache.resetFrameTimingHistory(param1 + 6741);
             return false;
           }
           if (MenuScreenState.field_f != null) {
@@ -1267,7 +1267,7 @@ public final class Torquing extends NetworkGameClient {
             MenuScreenState.field_f[var3_intLifetime3] = new MenuScreen(this, var3_intLifetime3);
           }
           SpriteBase.field_h = 0;
-          cf.a(6639);
+          LruNodeCache.resetFrameTimingHistory(6639);
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1432,7 +1432,7 @@ public final class Torquing extends NetworkGameClient {
                                   if (9 == var11) {
                                     if (oo.field_b == 2 * GzipDecompressor.field_b) {
                                       ie.field_b.advanceToNextLevel(param0 + 109);
-                                      cf.a(6639);
+                                      LruNodeCache.resetFrameTimingHistory(6639);
                                     } else {
                                       if (250 > oo.field_b) {
                                         if (GzipDecompressor.field_b * 2 < oo.field_b &&
@@ -1499,7 +1499,7 @@ public final class Torquing extends NetworkGameClient {
                             }
                           } else {
                             ie.field_b.advanceToNextLevel(1);
-                            cf.a(6639);
+                            LruNodeCache.resetFrameTimingHistory(6639);
                           }
                         }
                       }
@@ -1560,7 +1560,7 @@ public final class Torquing extends NetworkGameClient {
               }
             }
           } else {
-            am.a(75);
+            TextureOperation.a(75);
             if (hj.field_b) {
               SpriteBase.field_h = -1;
             }
@@ -1572,7 +1572,7 @@ public final class Torquing extends NetworkGameClient {
             if (-var2_long + km.correctedCurrentTimeMillis(param0 ^ 107) >= 2L) {
               return;
             }
-            cf.a(param0 + 6747);
+            LruNodeCache.resetFrameTimingHistory(param0 + 6747);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -2318,7 +2318,7 @@ public final class Torquing extends NetworkGameClient {
           if (null != rd.field_z) {
             hg.a((byte) -77, rd.field_z);
             rd.field_z = null;
-            cf.a(6639);
+            LruNodeCache.resetFrameTimingHistory(6639);
           }
           rl.field_a = PlayerBall.openIndexedResourceArchive(param0 ^ -3280, 1);
           rg.field_v = PlayerBall.openIndexedResourceArchive(-27646, 2);

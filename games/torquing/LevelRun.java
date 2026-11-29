@@ -343,7 +343,7 @@ final class LevelRun {
             this.field_F = this.field_F + (this.field_N << 6);
             var2_int = LevelWorldIndex.field_a[this.field_L];
             if (1 + var2_int != this.field_q) {
-              this.field_i = tp.field_a;
+              this.field_i = MonochromeRowCache.field_a;
               this.field_q = var2_int + 1;
             }
             if (!(MarkerSliderWidget.field_E >= 2) ||
@@ -737,9 +737,9 @@ final class LevelRun {
           if (param0 != 1000) {
             this.field_G = 31;
           }
-          this.field_i = tp.field_a;
+          this.field_i = MonochromeRowCache.field_a;
           this.field_c = 0;
-          this.setPlayerModel((byte) -68, tp.field_a, 1365, 80);
+          this.setPlayerModel((byte) -68, MonochromeRowCache.field_a, 1365, 80);
           this.field_j = this.field_j + this.field_U;
           if (MarkerSliderWidget.field_E < 2) {
             var2_int = this.field_G & 63;
@@ -1639,7 +1639,7 @@ final class LevelRun {
         this.field_w = false;
         this.field_F = 68616224;
         this.field_G = 0;
-        this.field_i = tp.field_a;
+        this.field_i = MonochromeRowCache.field_a;
         this.field_n = 0;
         this.field_v = 0;
         this.field_a = new int[]{0, 0, 0, 65535, 0, 0, 0, 65535, 0, 0, 0, 65535};

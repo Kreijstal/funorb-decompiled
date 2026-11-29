@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wh extends am {
+final class wh extends TextureOperation {
     static int field_x;
     static IndexedSprite[] field_t;
     static String[] field_z;
@@ -103,15 +103,15 @@ final class wh extends am {
         if (param0 != -29116) {
           field_t = (IndexedSprite[]) null;
         }
-        int[][] var29 = this.field_r.a(15142, param1);
+        int[][] var29 = this.field_r.getRow(15142, param1);
         int[][] var23 = var29;
         int[][] var22 = var23;
         int[][] var3 = var22;
         if (!this.field_r.field_b) {
         } else {
-          var40 = this.b(param0 + 29116, 0, NameSuggestionsPanel.field_I & param1 - 1);
-          var5 = this.b(0, 0, param1);
-          var41 = this.b(0, 0, NameSuggestionsPanel.field_I & param1 + 1);
+          var40 = this.getMonochromeInputRow(param0 + 29116, 0, NameSuggestionsPanel.field_I & param1 - 1);
+          var5 = this.getMonochromeInputRow(0, 0, param1);
+          var41 = this.getMonochromeInputRow(0, 0, NameSuggestionsPanel.field_I & param1 + 1);
           var42 = var29[0];
           var43 = var29[1];
           var44 = var29[2];

@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class rg extends am {
+final class rg extends TextureOperation {
     private int field_B;
     static ResourceArchive field_v;
     private int field_A;
@@ -77,13 +77,13 @@ final class rg extends am {
         int[] var26Lifetime1;
         int[][] var48Lifetime1;
         var38 = Torquing.field_u;
-        var3 = this.field_l.a(param1, 25657);
+        var3 = this.field_l.getRow(param1, 25657);
         if (param0 < 86) {
           var39 = (PacketBuffer) null;
           this.a((PacketBuffer) null, 116, -30);
         }
         if (this.field_l.field_b) {
-          var47 = this.field_l.a(0);
+          var47 = this.field_l.getFullImage(0);
           var40 = var47;
           var4 = var40;
           var5 = 0;
@@ -654,7 +654,7 @@ final class rg extends am {
           }
           var44 = 0;
           var13Lifetime1 = var44;
-          while (var44 < ui.field_k) {
+          while (var44 < MonochromeCacheRow.field_k) {
             var14Lifetime1 = ProgressMessageDialog.field_bb[var44];
             var15Lifetime1 = param2.field_G[var14Lifetime1];
             var16 = param2.field_r[var14Lifetime1];

@@ -11,7 +11,7 @@ final class LoginCredentialKind {
         }
         km.a(117);
         ff.field_a = true;
-        cf.field_f = true;
+        LruNodeCache.field_f = true;
         DialogHostState.field_a.closeAllDialogs(21);
         MenuTransitionSupport.showWaitingDialog(MenuLayer.field_a, (byte) -79, false);
     }

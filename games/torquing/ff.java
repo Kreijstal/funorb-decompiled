@@ -42,7 +42,7 @@ final class ff {
             if (var6_int >= 0) {
               stackIn_6_0 = 2 + var6_int;
               for (var5 = stackIn_6_0; var3_int > var5; var5++) {
-                if (ui.isAsciiDigit(-112, param2.charAt(var5))) {
+                if (MonochromeCacheRow.isAsciiDigit(-112, param2.charAt(var5))) {
                   continue;
                 }
                 break;
@@ -75,7 +75,7 @@ final class ff {
               return stackIn_27_0;
             }
             for (var5Lifetime1 = 2 + var8Lifetime1; var5Lifetime1 < var3_int; var5Lifetime1++) {
-              if (ui.isAsciiDigit(57, param2.charAt(var5Lifetime1))) {
+              if (MonochromeCacheRow.isAsciiDigit(57, param2.charAt(var5Lifetime1))) {
                 continue;
               }
               break;

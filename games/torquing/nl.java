@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nl extends am {
+final class nl extends TextureOperation {
     private int field_x;
     static boolean[] field_y;
     private int field_w;
@@ -28,7 +28,7 @@ final class nl extends am {
         int[] var25;
         int[] var26;
         var17 = Torquing.field_u;
-        var18 = this.field_l.a(param1, 25657);
+        var18 = this.field_l.getRow(param1, 25657);
         var3 = var18;
         if (!this.field_l.field_b) {
           if (param0 < 86) {
@@ -37,9 +37,9 @@ final class nl extends am {
           return var18;
         }
         var7 = ff.field_b * this.field_t >> 12;
-        var26 = this.b(0, 0, NameSuggestionsPanel.field_I & -1 + param1);
-        var9 = this.b(0, 0, param1);
-        var25 = this.b(0, 0, param1 + 1 & NameSuggestionsPanel.field_I);
+        var26 = this.getMonochromeInputRow(0, 0, NameSuggestionsPanel.field_I & -1 + param1);
+        var9 = this.getMonochromeInputRow(0, 0, param1);
+        var25 = this.getMonochromeInputRow(0, 0, param1 + 1 & NameSuggestionsPanel.field_I);
         for (var11 = 0; AccountValidationSupport.field_c > var11; var11++) {
           var12 = var7 * (var25[var11] - var26[var11]) >> 12;
           var13 = (-var9[1 + var11 & SingleChildWidgetContainer.field_A] + var9[var11 - 1 & SingleChildWidgetContainer.field_A]) * var7 >> 12;

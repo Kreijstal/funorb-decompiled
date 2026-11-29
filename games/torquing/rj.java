@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rj extends am {
+final class rj extends TextureOperation {
     static String field_y;
     private int field_D;
     private byte[] field_s;
@@ -10,7 +10,7 @@ final class rj extends am {
     private int field_u;
     private int field_C;
     private short[] field_t;
-    static cf field_v;
+    static LruNodeCache field_v;
     private int field_z;
     private short[] field_x;
     static int field_w;
@@ -64,7 +64,7 @@ final class rj extends am {
         var10 = param2 - param5;
         var12 = var12 & 255;
         var11 = -4096 + param1;
-        var15 = cf.field_a[param1];
+        var15 = LruNodeCache.field_a[param1];
         var14 = this.field_s[param4 + var13] & 3;
         if (var14 <= 1) {
           if (0 == var14) {
@@ -181,7 +181,7 @@ final class rj extends am {
     }
 
     final int[] a(byte param0, int param1) {
-        int[] var4 = this.field_l.a(param1, 25657);
+        int[] var4 = this.field_l.getRow(param1, 25657);
         int[] var3 = var4;
         if (param0 < 86) {
           return (int[]) null;
@@ -317,7 +317,7 @@ final class rj extends am {
             if (var13 <= var16) {
               var16 = 0;
             }
-            var14 = cf.field_a[var11];
+            var14 = LruNodeCache.field_a[var11];
             var17 = this.field_s[var15 & 255] & 255;
             var18 = this.field_s[var16 & 255] & 255;
             if (!this.field_B) {
@@ -349,7 +349,7 @@ final class rj extends am {
                 var16 = 0;
               }
               var17 = this.field_s[var15 & 255] & 255;
-              var14 = cf.field_a[var11];
+              var14 = LruNodeCache.field_a[var11];
               var18 = 255 & this.field_s[var16 & 255];
               for (var10 = 0; AccountValidationSupport.field_c > var10; var10++) {
                 var4_int = IntrusiveNode.field_b[var10] * this.field_D;
@@ -371,7 +371,7 @@ final class rj extends am {
                   var16 = 0;
                 }
                 var11 = var11 & 4095;
-                var14 = cf.field_a[var11];
+                var14 = LruNodeCache.field_a[var11];
                 var18 = 255 & this.field_s[var16 & 255];
                 var17 = this.field_s[255 & var15] & 255;
                 if (this.field_B &&
@@ -411,6 +411,6 @@ final class rj extends am {
     }
 
     static {
-        field_v = new cf(16);
+        field_v = new LruNodeCache(16);
     }
 }

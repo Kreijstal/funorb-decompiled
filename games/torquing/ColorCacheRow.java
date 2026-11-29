@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ka extends IntrusiveNode {
+final class ColorCacheRow extends IntrusiveNode {
     int field_m;
     static int[][] field_n;
     int field_k;
@@ -246,7 +246,7 @@ final class ka extends IntrusiveNode {
             }
           }
           if (param2 >= -31) {
-            ka.encodeCp1252Character(true, '+');
+            ColorCacheRow.encodeCp1252Character(true, '+');
           }
           if (2 == go.field_x) {
             var10 = ArchiveIndex.field_k;
@@ -536,7 +536,7 @@ final class ka extends IntrusiveNode {
     final static void a(byte param0) {
         if (param0 > -101) {
           String var2 = (String) null;
-          ka.validateEmailLocalPart((String) null, (byte) 100);
+          ColorCacheRow.validateEmailLocalPart((String) null, (byte) 100);
         }
         od.b(128, 4);
     }
@@ -556,7 +556,7 @@ final class ka extends IntrusiveNode {
         return FloatingLevelText.field_n[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + AchievementStateRequest.field_j[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
     }
 
-    ka(int param0, int param1) {
+    ColorCacheRow(int param0, int param1) {
         this.field_m = param0;
         this.field_k = param1;
     }

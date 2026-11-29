@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tp {
+final class MonochromeRowCache {
     static int field_g;
     static AccountRequestState field_h;
     static int field_i;
@@ -10,7 +10,7 @@ final class tp {
     private int field_l;
     private int field_k;
     private int field_p;
-    private ui[] field_c;
+    private MonochromeCacheRow[] field_c;
     private int[][] field_f;
     static int field_o;
     static long[][] field_e;
@@ -19,15 +19,15 @@ final class tp {
     boolean field_b;
     static Model field_a;
 
-    final int[] a(int param0, int param1) {
+    final int[] getRow(int param0, int param1) {
         boolean stackIn_6_1 = false;
         boolean stackIn_11_1 = false;
-        ui var3;
-        ui var4;
+        MonochromeCacheRow var3;
+        MonochromeCacheRow var4;
         int var5;
         var5 = Torquing.field_u;
         if (param1 != 25657) {
-          this.a(110);
+          this.getFullImage(110);
         }
         if (this.field_k == this.field_p) {
           stackIn_6_1 = (null == this.field_c[param0]);
@@ -47,11 +47,11 @@ final class tp {
         } else {
           this.field_b = true;
           if (this.field_j < this.field_k) {
-            var3 = new ui(param0, this.field_j);
+            var3 = new MonochromeCacheRow(param0, this.field_j);
             this.field_j = this.field_j + 1;
           } else {
-            var4 = (ui) (this.field_d.beginForward(-6938));
-            var3 = new ui(param0, var4.field_j);
+            var4 = (MonochromeCacheRow) (this.field_d.beginForward(-6938));
+            var3 = new MonochromeCacheRow(param0, var4.field_j);
             this.field_c[var4.field_m] = null;
             var4.unlink(0);
           }
@@ -61,7 +61,7 @@ final class tp {
         return this.field_f[var3.field_j];
     }
 
-    final void c(int param0) {
+    final void clear(int param0) {
         int var3 = Torquing.field_u;
         int var2 = 0;
         if (param0 < 97) {
@@ -99,7 +99,7 @@ final class tp {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -51) {
-            tp.createLoginCredentials((byte) -7, true, (String) null, (String) null, 44L);
+            MonochromeRowCache.createLoginCredentials((byte) -7, true, (String) null, (String) null, 44L);
           }
           if (param4 == 0L &&
             param3 != null) {
@@ -132,7 +132,7 @@ final class tp {
         }
     }
 
-    final int[][] a(int param0) {
+    final int[][] getFullImage(int param0) {
         int var2 = 0;
         int var3 = Torquing.field_u;
         if (this.field_k != this.field_p) {
@@ -184,7 +184,7 @@ final class tp {
         }
     }
 
-    tp(int param0, int param1, int param2) {
+    MonochromeRowCache(int param0, int param1, int param2) {
         this.field_l = -1;
         this.field_j = 0;
         this.field_d = new IntrusiveDeque();
@@ -192,7 +192,7 @@ final class tp {
         this.field_p = param1;
         this.field_k = param0;
         this.field_f = new int[this.field_k][param2];
-        this.field_c = new ui[this.field_p];
+        this.field_c = new MonochromeCacheRow[this.field_p];
     }
 
     static {

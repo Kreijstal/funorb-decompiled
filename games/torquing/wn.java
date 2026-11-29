@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wn extends am {
+final class wn extends TextureOperation {
     static EmailValidationError field_s;
 
     public static void clearStaticReferences(int param0) {

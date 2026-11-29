@@ -225,7 +225,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         }
     }
 
-    final static void a(byte param0, double param1) {
+    final static void updateTextureGammaTable(byte param0, double param1) {
         int var3_int = 0;
         int var4 = 0;
         int var5 = Torquing.field_u;
@@ -287,7 +287,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         field_M = null;
         field_H = null;
         if (param0 >= -105) {
-          LoginPanel.a((byte) -24, -0.6311276396635903);
+          LoginPanel.updateTextureGammaTable((byte) -24, -0.6311276396635903);
         }
     }
 
@@ -487,7 +487,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
                   DraggableWidgetContainer.a(2);
                 } else {
                   if (!this.field_F) {
-                    ka.a((byte) -110);
+                    ColorCacheRow.a((byte) -110);
                   } else {
                     VertexMesh.b((byte) 105);
                   }

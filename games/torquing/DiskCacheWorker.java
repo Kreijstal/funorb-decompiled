@@ -3,7 +3,7 @@
  */
 final class DiskCacheWorker implements Runnable {
     static String field_d;
-    private gb field_e;
+    private DualNodeDeque field_e;
     private Thread field_b;
     int field_a;
     private boolean field_c;
@@ -26,7 +26,7 @@ final class DiskCacheWorker implements Runnable {
           var4.field_B = 1;
           var5 = this.field_e;
           synchronized (var5) {
-            var6 = (DiskArchiveRequest) (this.field_e.a((byte) -85));
+            var6 = (DiskArchiveRequest) (this.field_e.beginForward((byte) -85));
             while (var6 != null) {
               if (~(long)param0 == ~var6.field_l &&
                 var6.field_x == param2 &&
@@ -36,7 +36,7 @@ final class DiskCacheWorker implements Runnable {
                 stackIn_9_0 = var4;
                 return stackIn_9_0;
               }
-              var6 = (DiskArchiveRequest) (this.field_e.c(24542));
+              var6 = (DiskArchiveRequest) (this.field_e.nextForward(24542));
             }
           }
           var4.field_A = param2.read(param0, (byte) 85);
@@ -66,7 +66,7 @@ final class DiskCacheWorker implements Runnable {
           if (param1 != 32) {
             this.field_a = -127;
           }
-          this.field_e.a((byte) 118, param0);
+          this.field_e.addLast((byte) 118, param0);
           this.field_a = this.field_a + 1;
           this.field_e.notifyAll();
         }
@@ -136,7 +136,7 @@ final class DiskCacheWorker implements Runnable {
           while (!this.field_c) {
             var2 = this.field_e;
             synchronized (var2) {
-              var7 = (DiskArchiveRequest) (this.field_e.a(127));
+              var7 = (DiskArchiveRequest) (this.field_e.pollFirst(127));
               if (var7 == null) {
                 try {
                   this.field_e.wait();
@@ -268,7 +268,7 @@ final class DiskCacheWorker implements Runnable {
 
     DiskCacheWorker(PlatformTaskDispatcher param0) {
         PlatformTask var2 = null;
-        this.field_e = new gb();
+        this.field_e = new DualNodeDeque();
         this.field_c = false;
         this.field_a = 0;
         try {

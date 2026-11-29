@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ui extends IntrusiveNode {
+final class MonochromeCacheRow extends IntrusiveNode {
     int field_m;
     int field_j;
     static int field_k;
@@ -21,7 +21,7 @@ final class ui extends IntrusiveNode {
     public static void a(int param0) {
         if (param0 != -22677) {
           Object var2 = (Object) null;
-          ui.extractBytes(false, (Object) null, (byte) -121);
+          MonochromeCacheRow.extractBytes(false, (Object) null, (byte) -121);
           field_l = null;
           return;
         }
@@ -77,7 +77,7 @@ final class ui extends IntrusiveNode {
         }
     }
 
-    ui(int param0, int param1) {
+    MonochromeCacheRow(int param0, int param1) {
         this.field_j = param1;
         this.field_m = param0;
     }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qo extends am {
+final class qo extends TextureOperation {
     private int field_u;
     private int field_s;
     static int field_t;
@@ -16,9 +16,9 @@ final class qo extends am {
         if (param0 <= 86) {
           field_t = -29;
         }
-        var3 = this.field_l.a(param1, 25657);
+        var3 = this.field_l.getRow(param1, 25657);
         if (this.field_l.field_b) {
-          var4 = this.b(0, 0, param1);
+          var4 = this.getMonochromeInputRow(0, 0, param1);
           for (var5 = 0; AccountValidationSupport.field_c > var5; var5++) {
             var6 = var4[var5];
             if (this.field_s > var6) {
@@ -71,7 +71,7 @@ final class qo extends am {
         int[] var39;
         int[] var40;
         var15 = Torquing.field_u;
-        var26 = this.field_r.a(15142, param1);
+        var26 = this.field_r.getRow(15142, param1);
         var18 = var26;
         var16 = var18;
         var3 = var16;
@@ -79,7 +79,7 @@ final class qo extends am {
           return (int[][]) null;
         }
         if (this.field_r.field_b) {
-          var37 = this.c(param0 + 53182, param1, 0);
+          var37 = this.getColorInputRow(param0 + 53182, param1, 0);
           var38 = var37[0];
           var39 = var37[1];
           var40 = var37[2];

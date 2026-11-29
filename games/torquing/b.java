@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class b extends am {
+final class b extends TextureOperation {
     static volatile boolean field_v;
     static int field_x;
     static int[] field_u;
@@ -61,7 +61,7 @@ final class b extends am {
         int var4 = 0;
         int var5 = 0;
         int var6 = Torquing.field_u;
-        int[] var7 = this.field_l.a(param1, 25657);
+        int[] var7 = this.field_l.getRow(param1, 25657);
         int[] var3 = var7;
         if (param0 < 86) {
           return (int[]) null;

@@ -284,7 +284,7 @@ final class Level {
                       ol.a(var81, (byte) 101);
                     }
                   }
-                  var41 = ka.field_n[var57.field_r];
+                  var41 = ColorCacheRow.field_n[var57.field_r];
                   var42 = (double)var41[2];
                   if (var42 > 0.0 &&
                     param1[1] >= (double)(var39 + var41[3]) &&

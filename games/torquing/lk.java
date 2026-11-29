@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lk extends am {
+final class lk extends TextureOperation {
     static byte[][] field_t;
     private int field_s;
     private int field_w;
@@ -57,7 +57,7 @@ final class lk extends am {
                   }
                   if (var5 >= 2 &&
                     !param0) {
-                    stackIn_27_0 = am.field_q;
+                    stackIn_27_0 = TextureOperation.field_q;
                     return stackIn_27_0;
                   }
                 }
@@ -110,7 +110,7 @@ final class lk extends am {
         int[] var33;
         int[] var34;
         var15 = Torquing.field_u;
-        var23 = this.field_r.a(15142, param1);
+        var23 = this.field_r.getRow(15142, param1);
         var18 = var23;
         var16 = var18;
         var3 = var16;
@@ -118,7 +118,7 @@ final class lk extends am {
           lk.clearStaticReferences(-110);
         }
         if (this.field_r.field_b) {
-          var31 = this.c(24066, param1, 0);
+          var31 = this.getColorInputRow(24066, param1, 0);
           var32 = var31[0];
           var34 = var31[1];
           var33 = var31[2];

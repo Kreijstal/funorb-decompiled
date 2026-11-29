@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bd extends am {
+final class bd extends TextureOperation {
     static char[] field_t;
     static IntrusiveDeque field_s;
     private int field_v;
@@ -55,7 +55,7 @@ final class bd extends am {
         int var9Lifetime1;
         int var10Lifetime1;
         var11 = Torquing.field_u;
-        var14 = this.field_l.a(param1, 25657);
+        var14 = this.field_l.getRow(param1, 25657);
         var13 = var14;
         var3 = var13;
         if (param0 > 86) {

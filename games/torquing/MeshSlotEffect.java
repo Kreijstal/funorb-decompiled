@@ -42,8 +42,8 @@ final class MeshSlotEffect {
                 ScaledVectorShape.field_d.payload[var5_int] = var4_ref_ai.field_k[var5_int];
               }
               UrlRequest.field_d = IntrusiveNodeHashTable.field_f;
-              IntrusiveNodeHashTable.field_f = wk.field_h;
-              wk.field_h = fa.field_e;
+              IntrusiveNodeHashTable.field_f = ProceduralTextureArchive.field_h;
+              ProceduralTextureArchive.field_h = fa.field_e;
               fa.field_e = var4_ref_ai.field_j;
               return true;
             }
@@ -77,8 +77,8 @@ final class MeshSlotEffect {
             }
             if (wh.field_x == 0) {
               UrlRequest.field_d = IntrusiveNodeHashTable.field_f;
-              IntrusiveNodeHashTable.field_f = wk.field_h;
-              wk.field_h = fa.field_e;
+              IntrusiveNodeHashTable.field_f = ProceduralTextureArchive.field_h;
+              ProceduralTextureArchive.field_h = fa.field_e;
               fa.field_e = ResizableModalDialog.field_E;
               ResizableModalDialog.field_E = -1;
               return true;

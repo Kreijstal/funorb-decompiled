@@ -235,7 +235,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             } else {
               var9_ref_String = ScaledVectorShape.field_d.readNullableString(19);
               if (var9_ref_String != null) {
-                om.writeAppletSettingsCookie((byte) 73, var9_ref_String, ip.getCurrentApplet(9));
+                ColorRowCache.writeAppletSettingsCookie((byte) 73, var9_ref_String, ip.getCurrentApplet(9));
               }
             }
             TrackerModuleArchiveAccess.closeAccountSocket(true);

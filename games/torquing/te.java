@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class te extends am {
+final class te extends TextureOperation {
     private int field_u;
     private int field_s;
     static String field_t;
@@ -44,7 +44,7 @@ final class te extends am {
         if (param0 != -29116) {
           return (int[][]) null;
         }
-        int[][] var37 = this.field_r.a(15142, param1);
+        int[][] var37 = this.field_r.getRow(15142, param1);
         int[][] var29 = var37;
         int[][] var3 = var29;
         if (this.field_r.field_b) {
@@ -56,7 +56,7 @@ final class te extends am {
           var30 = var38;
           var8 = var30;
           for (var9_int = param1 - this.field_u; var9_int <= param1 + this.field_u; var9_int++) {
-            var46 = this.c(24066, NameSuggestionsPanel.field_I & var9_int, 0);
+            var46 = this.getColorInputRow(24066, NameSuggestionsPanel.field_I & var9_int, 0);
             var50 = new int[3][AccountValidationSupport.field_c];
             var12 = 0;
             var13 = 0;
@@ -134,7 +134,7 @@ final class te extends am {
         int var9Lifetime1;
         int var13Lifetime1;
         var14 = Torquing.field_u;
-        var3 = this.field_l.a(param1, 25657);
+        var3 = this.field_l.getRow(param1, 25657);
         if (param0 < 86) {
           return (int[]) null;
         }
@@ -147,7 +147,7 @@ final class te extends am {
           var17 = var19;
           var8 = var17;
           for (var9 = -this.field_u + param1; this.field_u + param1 >= var9; var9++) {
-            var10_ref_int__ = this.b(0, 0, NameSuggestionsPanel.field_I & var9);
+            var10_ref_int__ = this.getMonochromeInputRow(0, 0, NameSuggestionsPanel.field_I & var9);
             var18 = new int[AccountValidationSupport.field_c];
             var16 = var18;
             var11_ref_int__ = var16;

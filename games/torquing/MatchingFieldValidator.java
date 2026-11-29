@@ -114,7 +114,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           ProgressDialog.field_Q = param2;
           ArchiveSourceManager.field_e = param0;
-          ka.field_j = param1;
+          ColorCacheRow.field_j = param1;
           LogoIntroResources.a(-67, SoftwareRasterizer.field_j / 2, SoftwareRasterizer.field_d / 2);
           nb.a(param2.field_s, -108, param0.field_s, param0.field_t + param0.field_s, param2.field_t + param2.field_s);
         } catch (RuntimeException runtimeException) {

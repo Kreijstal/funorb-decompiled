@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wp extends am {
+final class wp extends TextureOperation {
     private int field_s;
     static int field_w;
     private int field_z;
@@ -145,7 +145,7 @@ final class wp extends am {
         int var6Lifetime1;
         int var9Lifetime1;
         var10 = Torquing.field_u;
-        var13 = this.field_l.a(param1, 25657);
+        var13 = this.field_l.getRow(param1, 25657);
         var12 = var13;
         var3 = var12;
         if (param0 < 86) {

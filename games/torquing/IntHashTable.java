@@ -55,7 +55,7 @@ final class IntHashTable {
               }
               if (param3 ||
                 var9 != 0) {
-                LevelEntity.field_i = tp.createLoginCredentials((byte) -51, false, param0, (String) null, qd.field_e);
+                LevelEntity.field_i = MonochromeRowCache.createLoginCredentials((byte) -51, false, param0, (String) null, qd.field_e);
               }
               wa.field_d.position = 0;
               wa.field_d.writeByte(90, 14);
@@ -163,7 +163,7 @@ final class IntHashTable {
               }
               TrackerModule.field_J = false;
               if (null != var6) {
-                om.writeAppletSettingsCookie((byte) -75, var6, ip.getCurrentApplet(9));
+                ColorRowCache.writeAppletSettingsCookie((byte) -75, var6, ip.getCurrentApplet(9));
               }
               regionExit1: {
                 if (!(wp.field_w <= 0) ||
@@ -710,11 +710,11 @@ final class IntHashTable {
         try {
           km.a(30);
           DialogHostState.field_a.closeAllDialogs(63);
-          un.field_k = new LoginPanel(eo.field_a, (String) null, ff.field_a, param0, param2);
+          TextureMetadata.field_k = new LoginPanel(eo.field_a, (String) null, ff.field_a, param0, param2);
           if (param3 != 4805) {
             IntHashTable.a((VertexMesh) null, (byte) 25, false, (int[]) null, (int[]) null, false, true);
           }
-          hb.field_x = new StandardContentDialog(DialogHostState.field_a, un.field_k);
+          hb.field_x = new StandardContentDialog(DialogHostState.field_a, TextureMetadata.field_k);
           DialogHostState.field_a.showDialog(hb.field_x, (byte) 113);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

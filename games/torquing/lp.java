@@ -11,8 +11,8 @@ final class lp {
     static int field_b;
 
     final static java.awt.Container b(int param0) {
-        if (null != un.field_b) {
-          return (java.awt.Container) ((Object) un.field_b);
+        if (null != TextureMetadata.field_b) {
+          return (java.awt.Container) ((Object) TextureMetadata.field_b);
         }
         if (param0 != 20) {
           field_d = (DraggableWidgetContainer) null;

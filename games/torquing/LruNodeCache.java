@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cf {
+final class LruNodeCache {
     static int[] field_a;
     private DualLinkNode field_b;
     static boolean field_f;
@@ -10,15 +10,15 @@ final class cf {
     static int field_g;
     private IntrusiveNodeHashTable field_h;
     private int field_i;
-    private gb field_d;
+    private DualNodeDeque field_d;
 
-    final static void a(int param0) {
+    final static void resetFrameTimingHistory(int param0) {
         int var1_int = 0;
         int var2 = Torquing.field_u;
         int var1_intLifetime1;
         IsaacPacketBuffer.field_q.resetTiming(30752);
         for (var1_int = 0; 32 > var1_int; var1_int++) {
-          ui.field_l[var1_int] = 0L;
+          MonochromeCacheRow.field_l[var1_int] = 0L;
         }
         for (var1_intLifetime1 = 0; var1_intLifetime1 < 32; var1_intLifetime1++) {
           jl.field_V[var1_intLifetime1] = 0L;
@@ -35,12 +35,12 @@ final class cf {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 1) {
-          cf.clearStaticReferences(-90);
+          LruNodeCache.clearStaticReferences(-90);
         }
         field_a = null;
     }
 
-    final void a(long param0, DualLinkNode param1, int param2) {
+    final void put(long param0, DualLinkNode param1, int param2) {
         RuntimeException runtimeException = null;
         DualLinkNode var5 = null;
         RuntimeException stackIn_8_0 = null;
@@ -51,17 +51,17 @@ final class cf {
           if (this.field_i != param2) {
             this.field_i = this.field_i - 1;
           } else {
-            var5 = this.field_d.a(param2 ^ 7);
+            var5 = this.field_d.pollFirst(param2 ^ 7);
             var5.unlink(param2 + 0);
             var5.unlinkSecondary(0);
             if (this.field_b == var5) {
-              var5 = this.field_d.a(-45);
+              var5 = this.field_d.pollFirst(-45);
               var5.unlink(0);
               var5.unlinkSecondary(param2 ^ 0);
             }
           }
           this.field_h.put(false, param0, param1);
-          this.field_d.a((byte) 122, param1);
+          this.field_d.addLast((byte) 122, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -77,21 +77,21 @@ final class cf {
         }
     }
 
-    final DualLinkNode a(long param0, int param1) {
+    final DualLinkNode get(long param0, int param1) {
         if (param1 != 4604) {
           this.field_h = (IntrusiveNodeHashTable) null;
         }
         DualLinkNode var4 = (DualLinkNode) (this.field_h.findByKey(param0, (byte) 89));
         if (var4 != null) {
-          this.field_d.a((byte) 118, var4);
+          this.field_d.addLast((byte) 118, var4);
         }
         return var4;
     }
 
-    cf(int param0) {
+    LruNodeCache(int param0) {
         int var2 = 0;
         this.field_b = new DualLinkNode();
-        this.field_d = new gb();
+        this.field_d = new DualNodeDeque();
         this.field_i = param0;
         for (var2 = 1; var2 + var2 < param0; var2 = var2 + var2) {
         }

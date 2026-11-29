@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kc extends am {
+final class kc extends TextureOperation {
     private int[][] field_s;
     static IntrusiveDeque field_z;
     private int[] field_y;
@@ -204,10 +204,10 @@ final class kc extends am {
         if (param0 <= 86) {
           return (int[]) null;
         }
-        int[] var8 = this.field_l.a(param1, 25657);
+        int[] var8 = this.field_l.getRow(param1, 25657);
         int[] var3 = var8;
         if (this.field_l.field_b) {
-          var5 = this.b(0, 0, param1);
+          var5 = this.getMonochromeInputRow(0, 0, param1);
           for (var6 = 0; var6 < AccountValidationSupport.field_c; var6++) {
             var4 = var5[var6] >> 4;
             if (var4 < 0) {

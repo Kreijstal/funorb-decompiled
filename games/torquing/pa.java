@@ -37,9 +37,9 @@ abstract class pa {
         }
         stackIn_9_0 = (var8.readUnsignedByte((byte) -101) != 1) ? 0 : 1;
         var4 = stackIn_9_0;
-        un.field_c = var8.readString((byte) 125);
+        TextureMetadata.field_c = var8.readString((byte) 125);
         if (var4 == 0) {
-          TranslucentSpriteLayer.field_m = un.field_c;
+          TranslucentSpriteLayer.field_m = TextureMetadata.field_c;
         } else {
           TranslucentSpriteLayer.field_m = var8.readString((byte) 119);
         }

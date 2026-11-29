@@ -66,14 +66,14 @@ final class ViewportSizingController {
           }
           return;
         }
-        if (this.field_x <= wk.field_d) {
+        if (this.field_x <= ProceduralTextureArchive.field_d) {
           if (this.field_x > 0) {
             aq.field_d = 0;
           }
         } else {
-          aq.field_d = (this.field_x - wk.field_d) / 2;
+          aq.field_d = (this.field_x - ProceduralTextureArchive.field_d) / 2;
         }
-        if (wk.field_d != this.field_f ||
+        if (ProceduralTextureArchive.field_d != this.field_f ||
           MouseInputHandler.field_a != this.field_e) {
           this.field_p.resizeViewport(this.field_e, -6714, this.field_f);
         }
@@ -116,7 +116,7 @@ final class ViewportSizingController {
           this.field_g = 21;
         }
         this.field_s = MouseInputHandler.field_a;
-        this.field_u = wk.field_d;
+        this.field_u = ProceduralTextureArchive.field_d;
         this.field_p.resizeViewport(this.field_b, -6714, this.field_r);
         b.field_v = false;
         FullscreenFocusCanvas var2 = UnderlinedTextRenderer.createFullscreenCanvas(this.field_r, this.field_b, ArchiveRequest.field_u, 0, 0, -116);
@@ -233,12 +233,12 @@ final class ViewportSizingController {
             var3 = (int)((float)var2 / this.field_j);
           }
         }
-        if (wk.field_d != var2 ||
+        if (ProceduralTextureArchive.field_d != var2 ||
           var3 != MouseInputHandler.field_a) {
           this.field_p.resizeViewport(var3, -6714, var2);
         }
         if (this.field_x > 0) {
-          aq.field_d = (this.field_x - wk.field_d) / 2;
+          aq.field_d = (this.field_x - ProceduralTextureArchive.field_d) / 2;
         }
     }
 

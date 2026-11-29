@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nb extends am {
+final class nb extends TextureOperation {
     private boolean field_t;
     private boolean field_s;
 
@@ -51,11 +51,11 @@ final class nb extends am {
         if (param0 < 86) {
           return (int[]) null;
         }
-        int[] var7 = this.field_l.a(param1, 25657);
+        int[] var7 = this.field_l.getRow(param1, 25657);
         int[] var3 = var7;
         if (!this.field_l.field_b) {
         } else {
-          var4 = this.b(0, 0, this.field_t ? NameSuggestionsPanel.field_I - param1 : param1);
+          var4 = this.getMonochromeInputRow(0, 0, this.field_t ? NameSuggestionsPanel.field_I - param1 : param1);
           if (!this.field_s) {
             ArrayBlockSupport.copyIntRange(var4, 0, var7, 0, AccountValidationSupport.field_c);
           } else {
@@ -91,7 +91,7 @@ final class nb extends am {
         int[] var24;
         int[][] var26;
         var12 = Torquing.field_u;
-        var21 = this.field_r.a(param0 + 44258, param1);
+        var21 = this.field_r.getRow(param0 + 44258, param1);
         var16 = var21;
         var13 = var16;
         var3 = var13;
@@ -105,7 +105,7 @@ final class nb extends am {
           } else {
             stackIn_6_2 = param1;
           }
-          var26 = this.c(stackIn_5_1, stackIn_6_2, 0);
+          var26 = this.getColorInputRow(stackIn_5_1, stackIn_6_2, 0);
           var22 = var26[0];
           var17 = var22;
           var5 = var17;

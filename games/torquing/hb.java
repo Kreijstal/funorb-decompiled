@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hb extends am {
+final class hb extends TextureOperation {
     static String[] field_u;
     private int field_w;
     static int field_y;
@@ -176,7 +176,7 @@ final class hb extends am {
         int var14;
         int[] var15;
         var14 = Torquing.field_u;
-        var15 = this.field_l.a(param1, 25657);
+        var15 = this.field_l.getRow(param1, 25657);
         var3 = var15;
         if (param0 <= 86) {
           field_s = 59;

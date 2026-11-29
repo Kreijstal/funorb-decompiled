@@ -11,7 +11,7 @@ final class RandomAccessCacheFile {
     static Sprite field_f;
     static Sprite field_b;
     private RandomAccessFile field_a;
-    static si field_g;
+    static ProceduralTextureSource field_g;
 
     final void write(int param0, int param1, int param2, byte[] param3) throws IOException {
         RuntimeException stackIn_7_0 = null;

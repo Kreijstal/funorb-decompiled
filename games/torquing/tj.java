@@ -25,135 +25,135 @@ final class tj extends IntrusiveNode {
         this.field_k = param0;
     }
 
-    final static am a(int param0, int param1) {
+    final static TextureOperation createTextureOperation(int param0, int param1) {
         int var2;
         int var3;
         var3 = Torquing.field_u;
         var2 = param0;
         if (0 == var2) {
-          return (am) ((Object) new u());
+          return (TextureOperation) ((Object) new u());
         }
         if (1 == var2) {
-          return (am) ((Object) new po());
+          return (TextureOperation) ((Object) new po());
         }
         if (var2 == 2) {
-          return (am) ((Object) new wn());
+          return (TextureOperation) ((Object) new wn());
         }
         if (var2 == 3) {
-          return (am) ((Object) new so());
+          return (TextureOperation) ((Object) new so());
         }
         if (var2 == 4) {
-          return (am) ((Object) new qn());
+          return (TextureOperation) ((Object) new qn());
         }
         if (var2 == 5) {
-          return (am) ((Object) new te());
+          return (TextureOperation) ((Object) new te());
         }
         if (var2 == 6) {
-          return (am) ((Object) new qo());
+          return (TextureOperation) ((Object) new qo());
         }
         if (7 == var2) {
-          return (am) ((Object) new ee());
+          return (TextureOperation) ((Object) new ee());
         }
         if (var2 == 8) {
-          return (am) ((Object) new kc());
+          return (TextureOperation) ((Object) new kc());
         }
         if (9 == var2) {
-          return (am) ((Object) new nb());
+          return (TextureOperation) ((Object) new nb());
         }
         if (var2 == 10) {
-          return (am) ((Object) new hm());
+          return (TextureOperation) ((Object) new hm());
         }
         if (11 == var2) {
-          return (am) ((Object) new lk());
+          return (TextureOperation) ((Object) new lk());
         }
         if (12 == var2) {
-          return (am) ((Object) new sd());
+          return (TextureOperation) ((Object) new sd());
         }
         if (var2 == 13) {
-          return (am) ((Object) new b());
+          return (TextureOperation) ((Object) new b());
         }
         if (var2 == 14) {
-          return (am) ((Object) new eg());
+          return (TextureOperation) ((Object) new eg());
         }
         if (var2 == 15) {
-          return (am) ((Object) new qg());
+          return (TextureOperation) ((Object) new qg());
         }
         if (var2 == 16) {
-          return (am) ((Object) new bd());
+          return (TextureOperation) ((Object) new bd());
         }
         if (var2 == 17) {
-          return (am) ((Object) new mo());
+          return (TextureOperation) ((Object) new mo());
         }
         if (var2 == 18) {
-          return (am) ((Object) new lc());
+          return (TextureOperation) ((Object) new lc());
         }
         if (var2 == 19) {
-          return (am) ((Object) new mi());
+          return (TextureOperation) ((Object) new mi());
         }
         if (var2 == 20) {
-          return (am) ((Object) new go());
+          return (TextureOperation) ((Object) new go());
         }
         if (var2 == 21) {
-          return (am) ((Object) new ql());
+          return (TextureOperation) ((Object) new ql());
         }
         if (var2 == 22) {
-          return (am) ((Object) new ea());
+          return (TextureOperation) ((Object) new ea());
         }
         if (var2 == 23) {
-          return (am) ((Object) new ch());
+          return (TextureOperation) ((Object) new ch());
         }
         if (var2 == 24) {
-          return (am) ((Object) new pl());
+          return (TextureOperation) ((Object) new pl());
         }
         if (25 == var2) {
-          return (am) ((Object) new cq());
+          return (TextureOperation) ((Object) new cq());
         }
         if (var2 == 26) {
-          return (am) ((Object) new jg());
+          return (TextureOperation) ((Object) new jg());
         }
         if (var2 == 27) {
-          return (am) ((Object) new wp());
+          return (TextureOperation) ((Object) new wp());
         }
         if (28 == var2) {
-          return (am) ((Object) new rg());
+          return (TextureOperation) ((Object) new rg());
         }
         if (29 == var2) {
-          return (am) ((Object) new s());
+          return (TextureOperation) ((Object) new s());
         }
         if (var2 == 30) {
-          return (am) ((Object) new mf());
+          return (TextureOperation) ((Object) new mf());
         }
         if (var2 == 31) {
-          return (am) ((Object) new hb());
+          return (TextureOperation) ((Object) new hb());
         }
         if (var2 == 32) {
-          return (am) ((Object) new nl());
+          return (TextureOperation) ((Object) new nl());
         }
         if (var2 == 33) {
-          return (am) ((Object) new wh());
+          return (TextureOperation) ((Object) new wh());
         }
         if (var2 == 34) {
-          return (am) ((Object) new rj());
+          return (TextureOperation) ((Object) new rj());
         }
         if (var2 == 35) {
-          return (am) ((Object) new wb());
+          return (TextureOperation) ((Object) new wb());
         }
         if (36 == var2) {
-          return (am) ((Object) new od());
+          return (TextureOperation) ((Object) new od());
         }
         if (37 == var2) {
-          return (am) ((Object) new vk());
+          return (TextureOperation) ((Object) new vk());
         }
         if (var2 == 38) {
-          return (am) ((Object) new rd());
+          return (TextureOperation) ((Object) new rd());
         }
         if (var2 == 39) {
-          return (am) ((Object) new ro());
+          return (TextureOperation) ((Object) new ro());
         }
         if (param1 == 37) {
           return null;
         }
-        return (am) null;
+        return (TextureOperation) null;
     }
 
     static {

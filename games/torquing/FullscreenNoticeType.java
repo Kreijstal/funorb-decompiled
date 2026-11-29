@@ -24,10 +24,10 @@ final class FullscreenNoticeType {
         hg.field_c = true;
         DualLinkNode.field_k = 15000L + km.correctedCurrentTimeMillis(-1);
         if (param0 == 64) {
-          return op.field_i == 11 ? true : false;
+          return CachedTextureProvider.field_i == 11 ? true : false;
         }
         field_a = 82;
-        return op.field_i == 11 ? true : false;
+        return CachedTextureProvider.field_i == 11 ? true : false;
     }
 
     static {

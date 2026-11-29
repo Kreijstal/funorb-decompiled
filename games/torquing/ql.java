@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ql extends am {
+final class ql extends TextureOperation {
     static RotationQuaternion field_u;
     static qd field_s;
     static boolean field_t;
@@ -45,14 +45,14 @@ final class ql extends am {
         int[] var57Lifetime1;
         int[] var58Lifetime1;
         var19 = Torquing.field_u;
-        var31 = this.field_r.a(15142, param1);
+        var31 = this.field_r.getRow(15142, param1);
         var21 = var31;
         var20 = var21;
         var3 = var20;
         if (this.field_r.field_b) {
-          var52 = this.b(0, 2, param1);
-          var50 = this.c(24066, param1, 0);
-          var51 = this.c(24066, param1, 1);
+          var52 = this.getMonochromeInputRow(0, 2, param1);
+          var50 = this.getColorInputRow(24066, param1, 0);
+          var51 = this.getColorInputRow(24066, param1, 1);
           var7 = var31[0];
           var8 = var31[1];
           var9 = var31[2];
@@ -284,14 +284,14 @@ final class ql extends am {
         int[] var14;
         int[] var15;
         var9 = Torquing.field_u;
-        var3 = this.field_l.a(param1, 25657);
+        var3 = this.field_l.getRow(param1, 25657);
         if (param0 <= 86) {
           field_t = false;
         }
         if (this.field_l.field_b) {
-          var14 = this.b(0, 0, param1);
-          var15 = this.b(0, 1, param1);
-          var13 = this.b(0, 2, param1);
+          var14 = this.getMonochromeInputRow(0, 0, param1);
+          var15 = this.getMonochromeInputRow(0, 1, param1);
+          var13 = this.getMonochromeInputRow(0, 2, param1);
           for (var7 = 0; var7 < AccountValidationSupport.field_c; var7++) {
             var8 = var13[var7];
             if (var8 != 4096) {

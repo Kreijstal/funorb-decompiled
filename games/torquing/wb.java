@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wb extends am {
+final class wb extends TextureOperation {
     private int field_s;
     static MouseWheelInput field_u;
     static String field_t;
@@ -180,7 +180,7 @@ final class wb extends am {
             var6 = var12.field_s / 2;
             var12.bindAsRenderTarget();
             TrackerModule.field_O.drawCentred(ff.substituteIndexedPlaceholders(new String[]{Level.field_u}, 0, eo.field_c), var6, 40, 16777215, -1);
-            DelayedPcmStream.field_o.drawCentred(ff.substituteIndexedPlaceholders(new String[]{Level.field_u}, 0, wd.field_r), var6, 60, 16777215, -1);
+            DelayedPcmStream.field_o.drawCentred(ff.substituteIndexedPlaceholders(new String[]{Level.field_u}, 0, ProceduralTextureGraph.field_r), var6, 60, 16777215, -1);
             TrackerModule.field_O.drawCentred(ff.substituteIndexedPlaceholders(new String[]{rj.field_y}, 0, IndexedSpriteLayer.field_c), var6, 110, 16777215, -1);
             DelayedPcmStream.field_o.drawCentred(ff.substituteIndexedPlaceholders(new String[]{rj.field_y}, 0, lc.field_B), var6, 130, 16777215, -1);
             TrackerModule.field_O.drawCentred(rn.field_a, var6, 180, 16777215, -1);
@@ -428,12 +428,12 @@ final class wb extends am {
         int[] var25;
         int stackIn_7_0 = 0;
         var16 = Torquing.field_u;
-        var17 = this.field_l.a(param1, 25657);
+        var17 = this.field_l.getRow(param1, 25657);
         var3 = var17;
         if (this.field_l.field_b) {
-          var25 = this.b(0, 0, NameSuggestionsPanel.field_I & -1 + param1);
-          var5 = this.b(0, 0, param1);
-          var24 = this.b(0, 0, 1 + param1 & NameSuggestionsPanel.field_I);
+          var25 = this.getMonochromeInputRow(0, 0, NameSuggestionsPanel.field_I & -1 + param1);
+          var5 = this.getMonochromeInputRow(0, 0, param1);
+          var24 = this.getMonochromeInputRow(0, 0, 1 + param1 & NameSuggestionsPanel.field_I);
           for (var7 = 0; AccountValidationSupport.field_c > var7; var7++) {
             var8 = this.field_s * (var24[var7] - var25[var7]);
             var9 = this.field_s * (var5[SingleChildWidgetContainer.field_A & 1 + var7] - var5[var7 - 1 & SingleChildWidgetContainer.field_A]);

@@ -4,7 +4,7 @@
 final class ShadowTexture extends DualLinkNode implements TextureProvider {
     private int[] field_s;
     private int field_q;
-    private static cf field_r;
+    private static LruNodeCache field_r;
     private static IntrusiveDeque field_t;
     private static IntrusiveDeque field_u;
 
@@ -21,7 +21,7 @@ final class ShadowTexture extends DualLinkNode implements TextureProvider {
         int[] var9 = null;
         int var10 = 0;
         long var2 = (long)param1;
-        ShadowTexture var4 = (ShadowTexture) (field_r.a(var2, 4604));
+        ShadowTexture var4 = (ShadowTexture) (field_r.get(var2, 4604));
         if (var4 != null) {
           return var4;
         }
@@ -43,7 +43,7 @@ final class ShadowTexture extends DualLinkNode implements TextureProvider {
           for (var10 = var8 - 1; var10 >= 0; var10--) {
             var9[var10] = ShadowTexture.halveRgbChannels(var13[var10]);
           }
-          field_r.a(var2, var4, 0);
+          field_r.put(var2, var4, 0);
           return var4;
         }
         return ShadowTexture.createShadedFlatColorTexture(new long[64], var6);
@@ -234,7 +234,7 @@ final class ShadowTexture extends DualLinkNode implements TextureProvider {
     }
 
     static {
-        field_r = new cf(16);
+        field_r = new LruNodeCache(16);
         field_t = new IntrusiveDeque();
         field_u = new IntrusiveDeque();
     }

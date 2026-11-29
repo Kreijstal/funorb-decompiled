@@ -311,7 +311,7 @@ final class PlayerBall extends LevelEntity {
           var4 = param1.getTerrainModel(-100, true);
           this.field_h = new SceneMeshBatch(3 + var9.length);
           this.field_h.setMeshSlotModel(0, var4);
-          this.field_h.setMeshSlotModel(1, tp.field_a);
+          this.field_h.setMeshSlotModel(1, MonochromeRowCache.field_a);
           if (param0 >= -52) {
             this.enableSpikeAttachment(19);
           }
@@ -460,7 +460,7 @@ final class PlayerBall extends LevelEntity {
             stackIn_2_0 = (Model) null;
             return stackIn_2_0;
           }
-          var3 = new Model(new MeshGeometry(new MeshGeometry[]{param1.field_l, gb.field_c.field_l}, 2));
+          var3 = new Model(new MeshGeometry(new MeshGeometry[]{param1.field_l, DualNodeDeque.field_c.field_l}, 2));
           stackIn_4_0 = var3;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -505,7 +505,7 @@ final class PlayerBall extends LevelEntity {
           var5[0] = 0.0;
           LoginMethod.resolveInitialTerrainPenetration(this.field_a, 0.08, this.field_g, 16777215, 30.0);
           this.updateMeshTransformFromPose(param1 ^ param1);
-          this.field_h.updateTransformedMeshVertices(tp.field_a, this.field_f);
+          this.field_h.updateTransformedMeshVertices(MonochromeRowCache.field_a, this.field_f);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "vg.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

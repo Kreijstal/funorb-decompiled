@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ee extends am {
+final class ee extends TextureOperation {
     static int[] field_t;
     private int field_u;
     static int field_v;
@@ -39,14 +39,14 @@ final class ee extends am {
         int[] var18;
         int[] var10Lifetime1;
         var9 = Torquing.field_u;
-        var10 = this.field_l.a(param1, 25657);
+        var10 = this.field_l.getRow(param1, 25657);
         var3 = var10;
         if (param0 < 86) {
           this.field_u = 108;
         }
         if (this.field_l.field_b) {
-          var17 = this.b(0, 0, param1);
-          var18 = this.b(0, 1, param1);
+          var17 = this.getMonochromeInputRow(0, 0, param1);
+          var18 = this.getMonochromeInputRow(0, 1, param1);
           var8 = this.field_u;
           if (var8 == 1) {
             var10Lifetime1 = var3;
@@ -367,13 +367,13 @@ final class ee extends am {
         if (param0 != -29116) {
           this.field_u = -9;
         }
-        var33 = this.field_r.a(15142, param1);
+        var33 = this.field_r.getRow(15142, param1);
         var24 = var33;
         var23 = var24;
         var3 = var23;
         if (this.field_r.field_b) {
-          var50 = this.c(param0 + 53182, param1, 0);
-          var51 = this.c(param0 + 53182, param1, 1);
+          var50 = this.getColorInputRow(param0 + 53182, param1, 0);
+          var51 = this.getColorInputRow(param0 + 53182, param1, 1);
           var12 = var33[0];
           var13 = var33[1];
           var14 = var33[2];

@@ -39,7 +39,7 @@ final class ResourceArchive {
         if (!param0) {
           return true;
         }
-        stackIn_6_0 = (op.field_i >= 10) && (b.field_x >= 13);
+        stackIn_6_0 = (CachedTextureProvider.field_i >= 10) && (b.field_x >= 13);
         return stackIn_6_0;
     }
 
@@ -223,7 +223,7 @@ final class ResourceArchive {
             param3[1] != 0 ||
             param3[2] != 0 ||
             0 != param3[3])) {
-            var35 = ui.extractBytes(true, this.field_f[param2], (byte) 37);
+            var35 = MonochromeCacheRow.extractBytes(true, this.field_f[param2], (byte) 37);
             var25 = var35;
             var9 = var25;
             var26 = new PacketBuffer(var35);
@@ -231,7 +231,7 @@ final class ResourceArchive {
             decompiledFrameRemainder0 = false;
           }
           else {
-            var9 = ui.extractBytes(false, this.field_f[param2], (byte) 37);
+            var9 = MonochromeCacheRow.extractBytes(false, this.field_f[param2], (byte) 37);
           }
           try {
             var36 = l.decompressArchiveContainer(param0 - 2700, var9);
@@ -449,7 +449,7 @@ final class ResourceArchive {
             throw new RuntimeException("");
           }
           if (this.field_d[param1][param2] != null) {
-            var7 = ui.extractBytes(false, this.field_d[param1][param2], (byte) 37);
+            var7 = MonochromeCacheRow.extractBytes(false, this.field_d[param1][param2], (byte) 37);
             var5 = var7;
             if (var7 == null) {
               throw new RuntimeException("");

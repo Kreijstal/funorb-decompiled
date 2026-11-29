@@ -228,8 +228,8 @@ final class StripedProgressWidget extends UiWidget {
         if (param0 != 17241) {
           field_D = (String) null;
         }
-        if (un.field_k != null) {
-          var1 = un.field_k.getAccountIdentifier(-116);
+        if (TextureMetadata.field_k != null) {
+          var1 = TextureMetadata.field_k.getAccountIdentifier(-116);
         }
         if (0 == var1.length()) {
           var1 = jg.a(true);

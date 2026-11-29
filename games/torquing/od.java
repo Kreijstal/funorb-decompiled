@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class od extends am {
+final class od extends TextureOperation {
     static int[] field_t;
     private int field_x;
     private int field_y;
@@ -10,19 +10,19 @@ final class od extends am {
     static int[] field_s;
     private int field_v;
 
-    final void a(int param0, int param1, int param2) {
+    final void initializeRowCaches(int param0, int param1, int param2) {
         int var4 = 0;
-        super.a(param0, param1, param2);
+        super.initializeRowCaches(param0, param1, param2);
         if (this.field_x >= 0 &&
           null != RandomAccessCacheFile.field_g) {
-          var4 = RandomAccessCacheFile.field_g.a(this.field_x, (byte) 98).field_h ? 64 : 128;
-          this.field_w = RandomAccessCacheFile.field_g.a((byte) -6, var4, false, 1.0f, this.field_x, var4);
+          var4 = RandomAccessCacheFile.field_g.getTextureMetadata(this.field_x, (byte) 98).field_h ? 64 : 128;
+          this.field_w = RandomAccessCacheFile.field_g.renderTexturePixels((byte) -6, var4, false, 1.0f, this.field_x, var4);
           this.field_y = var4;
           this.field_v = var4;
         }
     }
 
-    final int f(byte param0) {
+    final int getTextureDependencyId(byte param0) {
         if (param0 < 22) {
           od.clearStaticReferences(-68);
         }
@@ -88,8 +88,8 @@ final class od extends am {
         this.field_x = -1;
     }
 
-    final void d(byte param0) {
-        super.d((byte) -126);
+    final void clearRowCaches(byte param0) {
+        super.clearRowCaches((byte) -126);
         int var2 = 49 / ((param0 + 63) / 62);
         this.field_w = null;
     }
@@ -102,7 +102,7 @@ final class od extends am {
         RuntimeException var4 = null;
         try {
           if (param1 != 35) {
-            this.f((byte) -99);
+            this.getTextureDependencyId((byte) -99);
           }
           if (param2 == 0) {
             this.field_x = param0.readUnsignedShort(7088);
@@ -135,7 +135,7 @@ final class od extends am {
         if (param0 != 128) {
           od.b(-33, 86);
         }
-        om.field_h = param1;
+        ColorRowCache.field_h = param1;
     }
 
     final int[][] a(int param0, int param1) {
@@ -155,7 +155,7 @@ final class od extends am {
         int[][] var13;
         int[][] var14;
         var11 = Torquing.field_u;
-        var14 = this.field_r.a(param0 ^ -19102, param1);
+        var14 = this.field_r.getRow(param0 ^ -19102, param1);
         var13 = var14;
         var12 = var13;
         var3 = var12;

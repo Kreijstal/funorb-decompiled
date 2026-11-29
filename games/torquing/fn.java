@@ -7,16 +7,16 @@ final class fn {
     static int field_c;
     static String field_a;
 
-    final static am a(int param0, PacketBuffer param1) {
+    final static TextureOperation decodeTextureOperation(int param0, PacketBuffer param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
-        am var3 = null;
+        TextureOperation var3 = null;
         int var4 = 0;
         int var6 = 0;
         int var7 = 0;
-        am stackIn_3_0 = null;
-        am stackIn_8_0 = null;
+        TextureOperation stackIn_3_0 = null;
+        TextureOperation stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -25,11 +25,11 @@ final class fn {
         try {
           param1.readUnsignedByte((byte) -101);
           var2_int = param1.readUnsignedByte((byte) -101);
-          var3 = tj.a(var2_int, 37);
+          var3 = tj.createTextureOperation(var2_int, 37);
           var3.field_k = param1.readUnsignedByte((byte) -101);
           var4 = param1.readUnsignedByte((byte) -101);
           if (param0 >= -46) {
-            stackIn_3_0 = (am) null;
+            stackIn_3_0 = (TextureOperation) null;
             return stackIn_3_0;
           }
           for (var5 = 0; var4 > var5; var5++) {
@@ -65,7 +65,7 @@ final class fn {
         field_a = null;
         if (param0) {
           PacketBuffer var2 = (PacketBuffer) null;
-          fn.a(15, (PacketBuffer) null);
+          fn.decodeTextureOperation(15, (PacketBuffer) null);
         }
     }
 

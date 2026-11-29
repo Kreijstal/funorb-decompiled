@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wd extends DualLinkNode {
-    private am[] field_t;
+final class ProceduralTextureGraph extends DualLinkNode {
+    private TextureOperation[] field_t;
     private int[] field_s;
     private int[] field_q;
     static String field_r;
-    private am field_u;
+    private TextureOperation field_u;
 
     final static boolean a(int param0) {
         int var1 = -8 % ((-70 - param0) / 35);
@@ -20,7 +20,7 @@ final class wd extends DualLinkNode {
         }
     }
 
-    final int[] a(boolean param0, ResourceArchive param1, int param2, double param3, boolean param4, int param5, si param6, int param7) {
+    final int[] renderPixels(boolean param0, ResourceArchive param1, int param2, double param3, boolean param4, int param5, ProceduralTextureSource param6, int param7) {
         int var10_int = 0;
         int var19 = 0;
         int[] stackIn_40_0 = null;
@@ -58,10 +58,10 @@ final class wd extends DualLinkNode {
           RandomAccessCacheFile.field_g = param6;
           ArchiveLoadProgress.field_a = param1;
           for (var10_int = 0; this.field_t.length > var10_int; var10_int++) {
-            this.field_t[var10_int].a(param7, param5 + 17749, param2);
+            this.field_t[var10_int].initializeRowCaches(param7, param5 + 17749, param2);
           }
-          LoginPanel.a((byte) -122, param3);
-          re.a(param2, 0, param7);
+          LoginPanel.updateTextureGammaTable((byte) -122, param3);
+          re.setTextureSamplingDimensions(param2, 0, param7);
           var26 = new int[param7 * param2];
           var10 = var26;
           if (param4) {
@@ -130,7 +130,7 @@ final class wd extends DualLinkNode {
           var27 = 0;
           var15Lifetime1 = var27;
           while (this.field_t.length > var27) {
-            this.field_t[var27].d((byte) -127);
+            this.field_t[var27].clearRowCaches((byte) -127);
             var27++;
           }
           stackIn_40_0 = var10;
@@ -157,22 +157,22 @@ final class wd extends DualLinkNode {
 
     final static void drawFilledEllipseWithBorder(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6, int param7) {
         if (!param4) {
-          wd.clearStaticReferences(23);
+          ProceduralTextureGraph.clearStaticReferences(23);
         }
         if (param5 == param3) {
           lc.a(param1, param2, -123, param7, param6, param5, param0);
         } else {
           if (RasterBuffer.field_e > -param5 + param2) {
-            wk.a(param1, param0, param6, param7, param2, param5, 0, param3);
+            ProceduralTextureArchive.a(param1, param0, param6, param7, param2, param5, 0, param3);
           } else {
             if (qg.field_z < param2 + param5) {
-              wk.a(param1, param0, param6, param7, param2, param5, 0, param3);
+              ProceduralTextureArchive.a(param1, param0, param6, param7, param2, param5, 0, param3);
             } else {
               if (Bzip2State.field_q > -param3 + param7) {
-                wk.a(param1, param0, param6, param7, param2, param5, 0, param3);
+                ProceduralTextureArchive.a(param1, param0, param6, param7, param2, param5, 0, param3);
               } else {
                 if (param3 + param7 > LevelCompletionUpdate.field_p) {
-                  wk.a(param1, param0, param6, param7, param2, param5, 0, param3);
+                  ProceduralTextureArchive.a(param1, param0, param6, param7, param2, param5, 0, param3);
                 } else {
                   ai.a(param6, param0, param2, param5, param7, param1, -128, param3);
                 }
@@ -182,7 +182,7 @@ final class wd extends DualLinkNode {
         }
     }
 
-    final boolean a(int param0, ResourceArchive param1, si param2) {
+    final boolean areDependenciesReady(int param0, ResourceArchive param1, ProceduralTextureSource param2) {
         int var4_int = 0;
         int var6 = 0;
         RuntimeException stackIn_27_0 = null;
@@ -210,7 +210,7 @@ final class wd extends DualLinkNode {
             }
           }
           for (var4_intLifetime1 = 0; this.field_s.length > var4_intLifetime1; var4_intLifetime1++) {
-            if (!param2.a(this.field_s[var4_intLifetime1], 3)) {
+            if (!param2.areTextureDependenciesReady(this.field_s[var4_intLifetime1], 3)) {
               return false;
             }
           }
@@ -236,7 +236,7 @@ final class wd extends DualLinkNode {
         }
     }
 
-    wd(PacketBuffer param0) {
+    ProceduralTextureGraph(PacketBuffer param0) {
         int[] array$2 = null;
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
@@ -254,9 +254,9 @@ final class wd extends DualLinkNode {
         int var9 = 0;
         int var10 = 0;
         int[][] var12 = null;
-        am var13 = null;
-        am var14 = null;
-        am var15 = null;
+        TextureOperation var13 = null;
+        TextureOperation var14 = null;
+        TextureOperation var15 = null;
         int var6Lifetime1;
         int var9Lifetime1;
         int var3Lifetime1;
@@ -267,15 +267,15 @@ final class wd extends DualLinkNode {
           var2_int = param0.readUnsignedByte((byte) -101);
           var3 = 0;
           var4 = 0;
-          this.field_t = new am[var2_int];
+          this.field_t = new TextureOperation[var2_int];
           var12 = new int[var2_int][];
           for (var6 = 0; var2_int > var6; var6++) {
-            var13 = fn.a(-58, param0);
+            var13 = fn.decodeTextureOperation(-58, param0);
             var14 = var13;
-            if (var14.e((byte) 62) >= 0) {
+            if (var14.getSpriteDependencyId((byte) 62) >= 0) {
               var3++;
             }
-            if (0 <= var14.f((byte) 23)) {
+            if (0 <= var14.getTextureDependencyId((byte) 23)) {
               var4++;
             }
             var8 = var14.field_m.length;
@@ -296,8 +296,8 @@ final class wd extends DualLinkNode {
             for (var9Lifetime1 = 0; var9Lifetime1 < var8Lifetime1; var9Lifetime1++) {
               var15.field_m[var9Lifetime1] = this.field_t[var12[var6Lifetime1][var9Lifetime1]];
             }
-            var9Lifetime1Lifetime1 = var15.e((byte) 27);
-            var10 = var15.f((byte) 57);
+            var9Lifetime1Lifetime1 = var15.getSpriteDependencyId((byte) 27);
+            var10 = var15.getTextureDependencyId((byte) 57);
             if (var9Lifetime1Lifetime1 > 0) {
               incrementValue$0 = var3Lifetime1;
               var3Lifetime1++;

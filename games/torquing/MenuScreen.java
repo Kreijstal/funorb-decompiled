@@ -751,14 +751,14 @@ final class MenuScreen {
         int[] var21 = null;
         int[] var22 = null;
         var16 = Torquing.field_u;
-        var3 = (Sprite) (wk.field_a.beginBackward(0));
+        var3 = (Sprite) (ProceduralTextureArchive.field_a.beginBackward(0));
         while (var3 != null) {
           if (~(-var3.field_t + var3.field_u) == ~param1) {
             var3.unlink(0);
-            wk.field_a.addLast((byte) 68, var3);
+            ProceduralTextureArchive.field_a.addLast((byte) 68, var3);
             return var3;
           }
-          var3 = (Sprite) (wk.field_a.nextBackward(-24059));
+          var3 = (Sprite) (ProceduralTextureArchive.field_a.nextBackward(-24059));
           if (var16 == 0) {
             continue;
           }
@@ -840,11 +840,11 @@ final class MenuScreen {
         var14 = 0;
         do {
           if (var20.length <= var14) {
-            if (wk.field_a.size(false) > 2) {
-              wk.field_a.removeFirst((byte) 108);
+            if (ProceduralTextureArchive.field_a.size(false) > 2) {
+              ProceduralTextureArchive.field_a.removeFirst((byte) 108);
             }
             var6.field_u = param1 + var6.field_t;
-            wk.field_a.addLast((byte) 68, var6);
+            ProceduralTextureArchive.field_a.addLast((byte) 68, var6);
             SoftwareRasterizer.setRasterBuffer(var22, var4, var5);
             SoftwareRasterizer.resetClip();
             TriangleRasterizer.setClip(0, 0, param0, 480);
@@ -1400,8 +1400,8 @@ final class MenuScreen {
         qh.field_c.drawString(LevelObject.field_s + var17, 401, var14 - 3 + qh.field_c.field_q, 0, -1);
         var14 = var14 + var13Lifetime1;
         var3Lifetime1 = 401;
-        qh.field_c.drawString(am.field_j, var3Lifetime1, var14 + (-3 + qh.field_c.field_x), 0, -1);
-        var3Lifetime1 = var3Lifetime1 + qh.field_c.stringWidth(am.field_j);
+        qh.field_c.drawString(TextureOperation.field_j, var3Lifetime1, var14 + (-3 + qh.field_c.field_x), 0, -1);
+        var3Lifetime1 = var3Lifetime1 + qh.field_c.stringWidth(TextureOperation.field_j);
         if (var16 != 0) {
           Model.field_r.draw(var3Lifetime1, var14 + 1);
           qh.field_c.drawString(nl.field_u, var3Lifetime1 + Model.field_r.field_s, qh.field_c.field_x + (-3 + var14), 0, -1);
@@ -2523,7 +2523,7 @@ final class MenuScreen {
                 break regionExit1;
               }
             }
-            var11 = om.field_e;
+            var11 = ColorRowCache.field_e;
             qh.field_c.drawString(var11, 148, MatchingFieldValidator.field_m.field_x + 34, 2, -1);
             var12 = Integer.toString(ie.field_b.field_s);
             qh.field_c.drawRightAligned(var12, 517, 34 + MatchingFieldValidator.field_m.field_x, 2, -1);

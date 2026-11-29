@@ -248,7 +248,7 @@ final class LoginMethod {
           }
           if (HighscoreRetrySupport.field_c == Model.field_o &&
             param1.equals(on.field_b)) {
-            Model.field_o = tp.field_h;
+            Model.field_o = MonochromeRowCache.field_h;
             stackIn_8_0 = qi.field_d;
             return stackIn_8_0;
           }

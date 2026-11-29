@@ -165,7 +165,7 @@ final class ArchiveLoadProgress {
             null != param0.field_i) {
             io.b((byte) 78);
           }
-          ui.field_k = 0;
+          MonochromeCacheRow.field_k = 0;
           var8 = 0;
           if (param4 <= 110) {
             field_j = (int[][]) null;
@@ -225,7 +225,7 @@ final class ArchiveLoadProgress {
                           dupTemp$0 = param0.field_i[var8];
                           a.field_f[dupTemp$0] = a.field_f[dupTemp$0] + 1;
                         }
-                        ui.field_k = ui.field_k + 1;
+                        MonochromeCacheRow.field_k = MonochromeCacheRow.field_k + 1;
                         break;
                       }
                     }
@@ -330,7 +330,7 @@ final class ArchiveLoadProgress {
         String stackIn_30_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (tp.field_h != bh.field_a) {
+          if (MonochromeRowCache.field_h != bh.field_a) {
             return false;
           }
           if (param4 != 7013) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pl extends am {
+final class pl extends TextureOperation {
     static AccountConnectionPhase field_s;
     static String field_u;
     static String field_t;
@@ -82,10 +82,10 @@ final class pl extends am {
         if (param0 < 86) {
           this.a((byte) 30, 51);
         }
-        int[] var10 = this.field_l.a(param1, 25657);
+        int[] var10 = this.field_l.getRow(param1, 25657);
         int[] var3 = var10;
         if (this.field_l.field_b) {
-          var4 = this.c(24066, param1, 0);
+          var4 = this.getColorInputRow(24066, param1, 0);
           var5 = var4[0];
           var6 = var4[1];
           var7 = var4[2];
@@ -110,7 +110,7 @@ final class pl extends am {
         AccountIdentifierState.field_a = 0;
         NameSuggestionsPanel.field_E = 0;
         ke.field_c = 0;
-        mf.field_t = op.field_j;
+        mf.field_t = CachedTextureProvider.field_j;
         sd.field_s = new MenuSelectionInput(2);
         sd.field_s.initializeSelection(n.a(n.field_t, false, k.field_e), (byte) 75, param1, -1);
         int var2 = 38 % ((-34 - param0) / 60);

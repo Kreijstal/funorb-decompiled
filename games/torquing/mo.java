@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class mo extends am {
+final class mo extends TextureOperation {
     private int field_s;
     static int[] field_B;
     static int[] field_w;
@@ -38,12 +38,12 @@ final class mo extends am {
         if (param0 != -29116) {
           this.field_u = 7;
         }
-        var20 = this.field_r.a(15142, param1);
+        var20 = this.field_r.getRow(15142, param1);
         var15 = var20;
         var13 = var15;
         var3 = var13;
         if (this.field_r.field_b) {
-          var28 = this.c(24066, param1, 0);
+          var28 = this.getColorInputRow(24066, param1, 0);
           var30 = var28[0];
           var31 = var28[1];
           var29 = var28[2];
@@ -110,8 +110,8 @@ final class mo extends am {
               ef.field_a = TextHotspotBounds.field_o;
               UrlRequest.field_d = !param1 ? -1 : -2;
               IntrusiveNodeHashTable.field_f = !param1 ? -1 : -2;
-              wk.field_h = !param1 ? -1 : -2;
-              IntrusiveNode.a(PlayerBall.field_j, 107, tp.field_i, wa.field_d, SocketConnector.field_d);
+              ProceduralTextureArchive.field_h = !param1 ? -1 : -2;
+              IntrusiveNode.a(PlayerBall.field_j, 107, MonochromeRowCache.field_i, wa.field_d, SocketConnector.field_d);
               DropTargetWidgetContainer.a((byte) -95, -1);
             } catch (IOException iOException) {
               ef.field_a = AlternateUsernameLoginCredentials.field_i;
@@ -149,8 +149,8 @@ final class mo extends am {
         var5 = Torquing.field_u;
         try {
           NameSuggestionsPanel.field_E = NameSuggestionsPanel.field_E + 65536;
-          while (65536 <= rn.a(NameSuggestionsPanel.field_E, (byte) -18, op.field_k)) {
-            NameSuggestionsPanel.field_E = NameSuggestionsPanel.field_E - op.field_k;
+          while (65536 <= rn.a(NameSuggestionsPanel.field_E, (byte) -18, CachedTextureProvider.field_k)) {
+            NameSuggestionsPanel.field_E = NameSuggestionsPanel.field_E - CachedTextureProvider.field_k;
             ke.field_c = ke.field_c + 1;
           }
           var2_int = -1;
@@ -163,23 +163,23 @@ final class mo extends am {
           }
           if (-1 != var2_int) {
             boolean decompiledFrameRemainder0 = true;
-            if (mf.field_t < op.field_q) {
+            if (mf.field_t < CachedTextureProvider.field_q) {
               mf.field_t = mf.field_t + 1;
-              if (mf.field_t > op.field_j && (nc.field_d == null ||
+              if (mf.field_t > CachedTextureProvider.field_j && (nc.field_d == null ||
                 null == nc.field_d[AccountIdentifierState.field_a])) {
                 mf.field_t = mf.field_t - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
-                if (mf.field_t >= op.field_q &&
+                if (mf.field_t >= CachedTextureProvider.field_q &&
                   null == nc.field_d[(1 + AccountIdentifierState.field_a) % var2_int]) {
                   mf.field_t = mf.field_t - 1;
                 }
               }
             }
-            if (op.field_q <= mf.field_t) {
+            if (CachedTextureProvider.field_q <= mf.field_t) {
               TextFieldValidator.field_h = AccountIdentifierState.field_a;
-              mf.field_t = mf.field_t - op.field_q;
+              mf.field_t = mf.field_t - CachedTextureProvider.field_q;
               if (!FullscreenFocusCanvas.field_c) {
                 AccountIdentifierState.field_a = AccountIdentifierState.field_a - 1;
                 if (AccountIdentifierState.field_a < 0) {
@@ -192,7 +192,7 @@ final class mo extends am {
                 }
               }
             }
-            if (mf.field_t > op.field_j) {
+            if (mf.field_t > CachedTextureProvider.field_j) {
               FullscreenFocusCanvas.field_c = true;
             }
           }
@@ -209,26 +209,26 @@ final class mo extends am {
                 wh.field_s < 269) {
                 FullscreenFocusCanvas.field_c = false;
                 var4 = 1;
-                mf.field_t = op.field_q;
+                mf.field_t = CachedTextureProvider.field_q;
               }
               if (wh.field_s > 586 &&
                 wh.field_s < StandardContentDialog.field_db.field_s + 586) {
                 FullscreenFocusCanvas.field_c = true;
                 var4 = 1;
-                mf.field_t = op.field_q;
+                mf.field_t = CachedTextureProvider.field_q;
               }
             }
             if (var4 == 0 &&
-              op.field_j < mf.field_t &&
+              CachedTextureProvider.field_j < mf.field_t &&
               k.field_e > var3 &&
               var3 + StandardContentDialog.field_db.field_t > k.field_e) {
               if (269 - StandardContentDialog.field_db.field_s < n.field_t &&
                 n.field_t < 269) {
-                mf.field_t = op.field_j;
+                mf.field_t = CachedTextureProvider.field_j;
               }
               if (586 < n.field_t &&
                 n.field_t < 586 + StandardContentDialog.field_db.field_s) {
-                mf.field_t = op.field_j;
+                mf.field_t = CachedTextureProvider.field_j;
               }
             }
           }

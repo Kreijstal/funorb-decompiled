@@ -128,15 +128,15 @@ final class SocketJs5Transport extends Js5Transport {
               if (param0 != 20) {
                 field_r = -12;
               }
-              var2 = (NetworkArchiveRequest) (this.field_a.a((byte) -101));
+              var2 = (NetworkArchiveRequest) (this.field_a.beginForward((byte) -101));
               scanLoop1: while (true) {
                 if (null != var2) {
                   this.field_d.position = 0;
                   this.field_d.writeByte(90, 1);
                   this.field_d.writeLong40(var2.field_l, -19642);
                   this.field_q.enqueueWrite(0, this.field_d.payload, (byte) 77, this.field_d.payload.length);
-                  this.field_h.a((byte) 122, var2);
-                  var2 = (NetworkArchiveRequest) (this.field_a.c(param0 + 24522));
+                  this.field_h.addLast((byte) 122, var2);
+                  var2 = (NetworkArchiveRequest) (this.field_a.nextForward(param0 + 24522));
                   if (var16 != 0) {
                     break scanLoop1;
                   }
@@ -144,7 +144,7 @@ final class SocketJs5Transport extends Js5Transport {
                     continue;
                   }
                 }
-                var2 = (NetworkArchiveRequest) (this.field_m.a((byte) -49));
+                var2 = (NetworkArchiveRequest) (this.field_m.beginForward((byte) -49));
                 break;
               }
               while (null != var2) {
@@ -152,8 +152,8 @@ final class SocketJs5Transport extends Js5Transport {
                 this.field_d.writeByte(90, 0);
                 this.field_d.writeLong40(var2.field_l, param0 ^ -19630);
                 this.field_q.enqueueWrite(0, this.field_d.payload, (byte) -101, this.field_d.payload.length);
-                this.field_b.a((byte) 119, var2);
-                var2 = (NetworkArchiveRequest) (this.field_m.c(24542));
+                this.field_b.addLast((byte) 119, var2);
+                var2 = (NetworkArchiveRequest) (this.field_m.nextForward(24542));
                 if (var16 == 0) {
                   continue;
                 }
@@ -271,7 +271,7 @@ final class SocketJs5Transport extends Js5Transport {
                           var12 = (long)var7Lifetime1 + ((long)var6Lifetime1Lifetime1 << 32);
                           var14 = null;
                           if (var11 != 0) {
-                            var14_ref = (NetworkArchiveRequest) (this.field_b.a((byte) -127));
+                            var14_ref = (NetworkArchiveRequest) (this.field_b.beginForward((byte) -127));
                             while (null != var14_ref) {
                               stackIn_125_0 = compareLongs(var14_ref.field_l, var12);
                               if (var16 != 0) {
@@ -283,7 +283,7 @@ final class SocketJs5Transport extends Js5Transport {
                                 decompiledFrameCompleted1 = false;
                                 break;
                               }
-                              var14_ref = (NetworkArchiveRequest) (this.field_b.c(24542));
+                              var14_ref = (NetworkArchiveRequest) (this.field_b.nextForward(24542));
                             }
                             if (decompiledFrameCompleted2) {
                               decompiledFrameRemainder0 = !(decompiledFrameCompleted1);
@@ -292,7 +292,7 @@ final class SocketJs5Transport extends Js5Transport {
                           if ((decompiledFrameRemainder0) &&
                             (decompiledFrameCompleted2) &&
                             (decompiledFrameCompleted1)) {
-                            var14_ref = (NetworkArchiveRequest) (this.field_h.a((byte) -63));
+                            var14_ref = (NetworkArchiveRequest) (this.field_h.beginForward((byte) -63));
                             while (null != var14_ref) {
                               stackIn_125_0 = compareLongs(var14_ref.field_l, var12);
                               if (var16 != 0) {
@@ -303,7 +303,7 @@ final class SocketJs5Transport extends Js5Transport {
                                 var16 == 0) {
                                 break;
                               }
-                              var14_ref = (NetworkArchiveRequest) (this.field_h.c(24542));
+                              var14_ref = (NetworkArchiveRequest) (this.field_h.nextForward(24542));
                               if (var16 == 0) {
                                 continue;
                               }
@@ -441,13 +441,13 @@ final class SocketJs5Transport extends Js5Transport {
             this.field_j = null;
             this.field_c.position = 0;
             scanLoop1: while (true) {
-              var4_ref = (NetworkArchiveRequest) (this.field_h.a(-4));
+              var4_ref = (NetworkArchiveRequest) (this.field_h.pollFirst(-4));
               if (var4_ref != null) {
-                this.field_a.a((byte) 118, var4_ref);
+                this.field_a.addLast((byte) 118, var4_ref);
                 if (var7 != 0) {
                   while (true) {
                     if (var4_ref != null) {
-                      this.field_m.a((byte) 124, var4_ref);
+                      this.field_m.addLast((byte) 124, var4_ref);
                     }
                     break scanLoop1;
                   }
@@ -457,13 +457,13 @@ final class SocketJs5Transport extends Js5Transport {
                 }
               }
               do {
-                var4_ref = (NetworkArchiveRequest) (this.field_b.a(127));
+                var4_ref = (NetworkArchiveRequest) (this.field_b.pollFirst(127));
                 if (var4_ref == null) {
                   if (var7 == 0) {
                     break;
                   }
                 } else {
-                  this.field_m.a((byte) 124, var4_ref);
+                  this.field_m.addLast((byte) 124, var4_ref);
                 }
               } while (var7 == 0);
               break;
@@ -1623,7 +1623,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "invalidpass");
                 if (var2 != null) {
-                  un.field_a = SecondaryNodeDeque.a(var2, false);
+                  TextureMetadata.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "retry");
                 if (var2 != null) {
@@ -2102,7 +2102,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_doublespace");
                 if (var2 != null) {
-                  am.field_q = SecondaryNodeDeque.a(var2, false);
+                  TextureOperation.field_q = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_passchars");
                 if (var2 != null) {
@@ -2382,7 +2382,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "instructions");
                 if (var2 != null) {
-                  tp.field_n = SecondaryNodeDeque.a(var2, false);
+                  MonochromeRowCache.field_n = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "tutorial");
                 if (null != var2) {
@@ -2776,7 +2776,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "orbcoins");
                 if (var2 != null) {
-                  am.field_j = SecondaryNodeDeque.a(var2, false);
+                  TextureOperation.field_j = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "orbpoints_colon");
                 if (null != var2) {
@@ -3228,7 +3228,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mb_full_access_2");
                 if (var2 != null) {
-                  wd.field_r = SecondaryNodeDeque.a(var2, false);
+                  ProceduralTextureGraph.field_r = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mb_achievement_count_1");
                 if (null != var2) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ch extends am {
+final class ch extends TextureOperation {
     private final void d(int param0, int param1, int param2) {
         int var4;
         int var5;
@@ -15,46 +15,46 @@ final class ch extends am {
         if ((double)var6 >= -3.141592653589793 &&
           (double)var6 <= -2.356194490192345) {
           AccountRequestState.field_c = param2;
-          tp.field_o = param1;
+          MonochromeRowCache.field_o = param1;
         } else if ((double)var6 <= -1.5707963267948966 &&
           (double)var6 >= -2.356194490192345) {
           AccountRequestState.field_c = param1;
-          tp.field_o = param2;
+          MonochromeRowCache.field_o = param2;
         } else if (-0.7853981633974483 >= (double)var6 &&
           (double)var6 >= -1.5707963267948966) {
           AccountRequestState.field_c = param1;
-          tp.field_o = AccountValidationSupport.field_c - param2;
+          MonochromeRowCache.field_o = AccountValidationSupport.field_c - param2;
         } else if (var6 <= 0.0f &&
           -0.7853981633974483 <= (double)var6) {
           AccountRequestState.field_c = -param2 + MatchingFieldValidator.field_o;
-          tp.field_o = param1;
+          MonochromeRowCache.field_o = param1;
         } else if (var6 >= 0.0f &&
           (double)var6 <= 0.7853981633974483) {
-          tp.field_o = -param1 + AccountValidationSupport.field_c;
+          MonochromeRowCache.field_o = -param1 + AccountValidationSupport.field_c;
           AccountRequestState.field_c = -param2 + MatchingFieldValidator.field_o;
         } else if (0.7853981633974483 <= (double)var6 &&
           1.5707963267948966 >= (double)var6) {
-          tp.field_o = AccountValidationSupport.field_c - param2;
+          MonochromeRowCache.field_o = AccountValidationSupport.field_c - param2;
           AccountRequestState.field_c = MatchingFieldValidator.field_o - param1;
         } else if ((double)var6 >= 1.5707963267948966 &&
           (double)var6 <= 2.356194490192345) {
           AccountRequestState.field_c = -param1 + MatchingFieldValidator.field_o;
-          tp.field_o = param2;
+          MonochromeRowCache.field_o = param2;
         } else {
           if (2.356194490192345 <= (double)var6) {
             if (!(3.141592653589793 >= (double)var6)) {
-              tp.field_o = tp.field_o & SingleChildWidgetContainer.field_A;
+              MonochromeRowCache.field_o = MonochromeRowCache.field_o & SingleChildWidgetContainer.field_A;
               AccountRequestState.field_c = AccountRequestState.field_c & NameSuggestionsPanel.field_I;
               decompiledFrameRemainder0 = false;
             }
             else {
               AccountRequestState.field_c = param2;
-              tp.field_o = -param1 + AccountValidationSupport.field_c;
+              MonochromeRowCache.field_o = -param1 + AccountValidationSupport.field_c;
             }
           }
         }
         if (decompiledFrameRemainder0) {
-          tp.field_o = tp.field_o & SingleChildWidgetContainer.field_A;
+          MonochromeRowCache.field_o = MonochromeRowCache.field_o & SingleChildWidgetContainer.field_A;
           AccountRequestState.field_c = AccountRequestState.field_c & NameSuggestionsPanel.field_I;
         }
 
@@ -67,13 +67,13 @@ final class ch extends am {
         if (param0 < 86) {
           return (int[]) null;
         }
-        int[] var7 = this.field_l.a(param1, 25657);
+        int[] var7 = this.field_l.getRow(param1, 25657);
         int[] var3 = var7;
         if (this.field_l.field_b) {
           for (var4 = 0; AccountValidationSupport.field_c > var4; var4++) {
             this.d(2048, var4, param1);
-            var5 = this.b(0, 0, AccountRequestState.field_c);
-            var7[var4] = var5[tp.field_o];
+            var5 = this.getMonochromeInputRow(0, 0, AccountRequestState.field_c);
+            var7[var4] = var5[MonochromeRowCache.field_o];
           }
         }
         return var3;
@@ -137,7 +137,7 @@ final class ch extends am {
         int var7 = 0;
         int[][] var14 = null;
         int var9 = Torquing.field_u;
-        int[][] var13 = this.field_r.a(15142, param1);
+        int[][] var13 = this.field_r.getRow(15142, param1);
         int[][] var11 = var13;
         int[][] var10 = var11;
         int[][] var3 = var10;
@@ -150,10 +150,10 @@ final class ch extends am {
           var6 = var13[2];
           for (var7 = 0; var7 < AccountValidationSupport.field_c; var7++) {
             this.d(2048, var7, param1);
-            var14 = this.c(24066, AccountRequestState.field_c, 0);
-            var4[var7] = var14[0][tp.field_o];
-            var5[var7] = var14[1][tp.field_o];
-            var6[var7] = var14[2][tp.field_o];
+            var14 = this.getColorInputRow(24066, AccountRequestState.field_c, 0);
+            var4[var7] = var14[0][MonochromeRowCache.field_o];
+            var5[var7] = var14[1][MonochromeRowCache.field_o];
+            var6[var7] = var14[2][MonochromeRowCache.field_o];
           }
         }
         return var10;

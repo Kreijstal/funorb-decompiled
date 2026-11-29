@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class rd extends am {
+final class rd extends TextureOperation {
     private int field_y;
     private int field_u;
     private int field_B;
@@ -212,10 +212,10 @@ final class rd extends am {
         int var17Lifetime1;
         int var17Lifetime2;
         var27 = Torquing.field_u;
-        var3 = this.field_l.a(param1, 25657);
+        var3 = this.field_l.getRow(param1, 25657);
         if (this.field_l.field_b) {
           var4 = this.field_B >> 1;
-          var31 = this.field_l.a(0);
+          var31 = this.field_l.getFullImage(0);
           var6 = new Random((long)this.field_s);
           for (var7 = 0; this.field_w > var7; var7++) {
             if (this.field_B <= 0) {

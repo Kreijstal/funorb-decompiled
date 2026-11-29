@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vk extends am {
+final class vk extends TextureOperation {
     private int field_D;
     static GameApplet field_B;
     private int field_G;
@@ -87,7 +87,7 @@ final class vk extends am {
         int var10Lifetime1;
         int var10Lifetime2;
         var11 = Torquing.field_u;
-        var12 = this.field_l.a(param1, 25657);
+        var12 = this.field_l.getRow(param1, 25657);
         var3 = var12;
         if (!this.field_l.field_b) {
           if (param0 >= 86) {

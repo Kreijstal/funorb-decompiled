@@ -1,23 +1,23 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class om {
+final class ColorRowCache {
     static int field_h;
     private IntrusiveDeque field_a;
     private int field_i;
     private int[][][] field_d;
     private int field_f;
     private int field_g;
-    private ka[] field_j;
+    private ColorCacheRow[] field_j;
     static String field_e;
     private int field_c;
     boolean field_b;
 
-    final int[][] a(int param0, int param1) {
+    final int[][] getRow(int param0, int param1) {
         boolean stackIn_6_1 = false;
         boolean stackIn_18_1 = false;
-        ka var3;
-        ka var4;
+        ColorCacheRow var3;
+        ColorCacheRow var4;
         int var5;
         var5 = Torquing.field_u;
         if (param0 != 15142) {
@@ -41,11 +41,11 @@ final class om {
         } else {
           this.field_b = true;
           if (this.field_i < this.field_g) {
-            var3 = new ka(param1, this.field_i);
+            var3 = new ColorCacheRow(param1, this.field_i);
             this.field_i = this.field_i + 1;
           } else {
-            var4 = (ka) (this.field_a.beginForward(-6938));
-            var3 = new ka(param1, var4.field_k);
+            var4 = (ColorCacheRow) (this.field_a.beginForward(-6938));
+            var3 = new ColorCacheRow(param1, var4.field_k);
             this.field_j[var4.field_m] = null;
             var4.unlink(param0 - 15142);
           }
@@ -90,7 +90,7 @@ final class om {
               var5Lifetime4 = var8;
               var5Lifetime5 = var8;
               if (0 != param1.length()) {
-                var5Lifetime6 = var8 + "; Expires=" + ka.formatCookieExpiryDate(94608000000L + km.correctedCurrentTimeMillis(-1), -2) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var8 + "; Expires=" + ColorCacheRow.formatCookieExpiryDate(94608000000L + km.correctedCurrentTimeMillis(-1), -2) + "; Max-Age=" + 94608000L;
               } else {
                 var5Lifetime6 = var8 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               }
@@ -126,7 +126,7 @@ final class om {
         }
     }
 
-    final int[][][] a(boolean param0) {
+    final int[][][] getFullImage(boolean param0) {
         int var2 = 0;
         int var3 = Torquing.field_u;
         if (this.field_g != this.field_c) {
@@ -136,7 +136,7 @@ final class om {
           this.field_j[var2] = AccountIdentifierState.field_b;
         }
         if (param0) {
-          this.a(-76, 126);
+          this.getRow(-76, 126);
         }
         return this.field_d;
     }
@@ -144,7 +144,7 @@ final class om {
     final static void a(int param0, int param1, int param2, int param3, int param4) {
         if (param3 != 0) {
           java.applet.Applet var6 = (java.applet.Applet) null;
-          om.writeAppletSettingsCookie((byte) 127, (String) null, (java.applet.Applet) null);
+          ColorRowCache.writeAppletSettingsCookie((byte) 127, (String) null, (java.applet.Applet) null);
         }
         qg.field_z = param2;
         Bzip2State.field_q = param0;
@@ -152,7 +152,7 @@ final class om {
         LevelCompletionUpdate.field_p = param4;
     }
 
-    final void b(int param0) {
+    final void clear(int param0) {
         int var2 = 0;
         int var3 = Torquing.field_u;
         for (var2 = 0; var2 < this.field_g; var2++) {
@@ -173,11 +173,11 @@ final class om {
     public static void a(int param0) {
         field_e = null;
         if (param0 != 0) {
-          om.a(33, -105, -127, 51, -91);
+          ColorRowCache.a(33, -105, -127, 51, -91);
         }
     }
 
-    om(int param0, int param1, int param2) {
+    ColorRowCache(int param0, int param1, int param2) {
         this.field_i = 0;
         this.field_f = -1;
         this.field_a = new IntrusiveDeque();
@@ -185,7 +185,7 @@ final class om {
         this.field_c = param1;
         this.field_g = param0;
         this.field_d = new int[this.field_g][3][param2];
-        this.field_j = new ka[this.field_c];
+        this.field_j = new ColorCacheRow[this.field_c];
     }
 
     static {

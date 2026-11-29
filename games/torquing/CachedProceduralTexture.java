@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vm extends DualLinkNode {
+final class CachedProceduralTexture extends DualLinkNode {
     private int field_t;
     private float field_r;
     private boolean field_s;
     private int[] field_q;
     private boolean field_v;
-    wd field_u;
+    ProceduralTextureGraph field_u;
 
-    vm(PacketBuffer param0) {
-        this.field_u = new wd(param0);
+    CachedProceduralTexture(PacketBuffer param0) {
+        this.field_u = new ProceduralTextureGraph(param0);
         this.field_v = param0.readUnsignedByte((byte) -101) == 1 ? true : false;
         this.field_s = param0.readUnsignedByte((byte) -101) == 1 ? true : false;
         param0.readUnsignedByte((byte) -101);
@@ -31,7 +31,7 @@ final class vm extends DualLinkNode {
         }
     }
 
-    final int[] a(si param0, ResourceArchive param1, float param2, boolean param3) {
+    final int[] getOrRenderPixels(ProceduralTextureSource param0, ResourceArchive param1, float param2, boolean param3) {
         int[] var5;
         int[] var6;
         int[] var7;
@@ -105,7 +105,7 @@ final class vm extends DualLinkNode {
         int var9Lifetime3Lifetime1;
         int var9Lifetime3Lifetime2;
         if (this.field_q == null) {
-          if (!this.field_u.a(69, param1, param0)) {
+          if (!this.field_u.areDependenciesReady(69, param1, param0)) {
             return null;
           }
           if (!param3) {
@@ -114,7 +114,7 @@ final class vm extends DualLinkNode {
             stackIn_6_1 = 64;
           }
           this.field_t = stackIn_6_1;
-          this.field_q = this.field_u.a(this.field_s, param1, this.field_t, (double)param2, true, 0, param0, this.field_t);
+          this.field_q = this.field_u.renderPixels(this.field_s, param1, this.field_t, (double)param2, true, 0, param0, this.field_t);
           this.field_r = param2;
           if (!this.field_v) {
             return this.field_q;
@@ -204,7 +204,7 @@ final class vm extends DualLinkNode {
         if (this.field_r == param2) {
           return this.field_q;
         }
-        if (!this.field_u.a(69, param1, param0)) {
+        if (!this.field_u.areDependenciesReady(69, param1, param0)) {
           return null;
         }
         if (!param3) {
@@ -213,7 +213,7 @@ final class vm extends DualLinkNode {
           stackIn_56_1 = 64;
         }
         this.field_t = stackIn_56_1;
-        this.field_q = this.field_u.a(this.field_s, param1, this.field_t, (double)param2, true, 0, param0, this.field_t);
+        this.field_q = this.field_u.renderPixels(this.field_s, param1, this.field_t, (double)param2, true, 0, param0, this.field_t);
         this.field_r = param2;
         if (!this.field_v) {
           return this.field_q;

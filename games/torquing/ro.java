@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ro extends am {
+class ro extends TextureOperation {
     int[] field_s;
     static String field_t;
     int field_u;
@@ -26,7 +26,7 @@ class ro extends am {
         int[][] var13;
         int[][] var14;
         var11 = Torquing.field_u;
-        var14 = this.field_r.a(15142, param1);
+        var14 = this.field_r.getRow(15142, param1);
         var13 = var14;
         var12 = var13;
         var3 = var12;
@@ -66,7 +66,7 @@ class ro extends am {
         return (int[][]) null;
     }
 
-    final int e(byte param0) {
+    final int getSpriteDependencyId(byte param0) {
         if (param0 <= 26) {
           return -10;
         }
@@ -160,9 +160,9 @@ class ro extends am {
         }
     }
 
-    final void d(byte param0) {
+    final void clearRowCaches(byte param0) {
         int var2 = -128 % ((-63 - param0) / 62);
-        super.d((byte) 91);
+        super.clearRowCaches((byte) 91);
         this.field_s = null;
     }
 
