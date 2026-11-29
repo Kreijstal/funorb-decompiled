@@ -331,7 +331,7 @@ final class InvasionMissionScript extends MissionScript {
               if (var4 < 2) {
                 var6_int = (int)ProxySocketFactory.getHeadingBetweenPoints((double)var3.field_e, (double)this.field_k[var8].field_e, param0 + 17, (double)var3.field_g, (double)this.field_k[var8].field_g);
                 this.field_n = var8;
-                LoginCredentials.a((double)(this.field_k[var8].field_e + 1), 0, (double)(this.field_k[var8].field_g + 1), true, var6_int);
+                LoginCredentials.startScriptedPlayerSequence((double)(this.field_k[var8].field_e + 1), 0, (double)(this.field_k[var8].field_g + 1), true, var6_int);
                 this.field_i = new SceneryObject(AccountSessionSnapshot.field_a, var3, 230, MissionSelectionAndResourceAccess.field_c, 0, false);
                 this.field_i.field_c = var10.field_c;
                 fieldTemp$0 = DualLinkNode.field_o;

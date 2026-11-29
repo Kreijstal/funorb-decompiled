@@ -11,7 +11,7 @@ final class ObjectiveWaypointIndicator {
     static AccountValidationError field_g;
     static int field_b;
 
-    final void b(byte param0) {
+    final void resetFallbackAnchorOnGuardMismatch(byte param0) {
         if (param0 >= -35) {
           this.field_e = -114;
         }

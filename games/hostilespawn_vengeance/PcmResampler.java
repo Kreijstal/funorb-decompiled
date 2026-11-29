@@ -91,7 +91,7 @@ final class PcmResampler {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void drawVisibleEntitiesAndLighting(int param0, int param1) {
         int var2_int = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
@@ -489,10 +489,10 @@ final class PcmResampler {
         return;
     }
 
-    final static void a(int param0, WorldObject param1, int param2, int param3) {
+    final static void checkWorldEffectDrawGuard(int param0, WorldObject param1, int param2, int param3) {
         try {
           if (param3 != 25) {
-            PcmResampler.a(66, -85);
+            PcmResampler.drawVisibleEntitiesAndLighting(66, -85);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "nm.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');

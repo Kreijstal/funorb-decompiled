@@ -564,7 +564,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             MenuWidget.closeGameConnection((byte) 68);
             MenuWidgetNode.updateAccountProgressScreen(true);
             TextIdentifierCredentials.showLoginResult(2, CheckboxWidget.field_G, (byte) 110);
-            PositionalAmbientSoundLoop.b((byte) 111);
+            PositionalAmbientSoundLoop.resetClipLeftOnGuardMismatch((byte) 111);
             ReflectionCheckPacketReader.field_d = true;
             DiskCacheWorker.field_c = CorrectedClientClock.correctedCurrentTimeMillis((byte) 80) + 15000L;
           }

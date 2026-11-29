@@ -199,7 +199,7 @@ abstract class FrameTimer {
         field_c = null;
     }
 
-    final static void a(boolean param0) {
+    final static void drawWeaponsAndAmmoHud(boolean param0) {
         int var10 = 0;
         int stackIn_63_0 = 0;
         int stackIn_65_0;

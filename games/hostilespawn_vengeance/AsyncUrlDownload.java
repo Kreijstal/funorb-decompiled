@@ -237,7 +237,7 @@ final class AsyncUrlDownload implements Runnable {
         }
     }
 
-    final static void a(int param0, WorldObject param1, int[] param2, int param3) {
+    final static void applyProjectileBurstDamage(int param0, WorldObject param1, int[] param2, int param3) {
         int var6 = 0;
         int dupTemp$0 = 0;
         int stackIn_28_0 = 0;
@@ -320,7 +320,7 @@ final class AsyncUrlDownload implements Runnable {
                   var10 == 133 ||
                   var10 == 20 ||
                   22 == var10 ||
-                  var9.a((byte) 54)) &&
+                  var9.usesSpecialImpactHealth((byte) 54)) &&
                   var9.canTakeDamageFrom(param1.field_i, -119)) {
                   if (param1.field_i != 5) {
                     var9.field_I = var9.field_I - 192;
@@ -351,14 +351,14 @@ final class AsyncUrlDownload implements Runnable {
                   }
                   AlphaWidgetContainer.field_F[-1 + LoginPanelAndScoreState.field_c].field_i = 3;
                 }
-                LabeledWidgetContainer.a(var9, -29966);
+                LabeledWidgetContainer.playEntityDefeatSound(var9, -29966);
               }
             }
             param2[param0] = 3;
           }
           if (param3 != 1) {
             var14 = (int[]) null;
-            AsyncUrlDownload.a(69, (WorldObject) null, (int[]) null, -89);
+            AsyncUrlDownload.applyProjectileBurstDamage(69, (WorldObject) null, (int[]) null, -89);
           }
           if (param1.field_e > 0) {
             param1.field_e = param1.field_e + 1;

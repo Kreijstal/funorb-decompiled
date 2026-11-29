@@ -19,7 +19,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         if (param0 == 34) {
           return null;
         }
-        ValidationStatusIcon.a((byte) 60);
+        ValidationStatusIcon.advanceMissionTick((byte) 60);
         return null;
     }
 
@@ -124,7 +124,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         char[] var6 = new char[param0];
         char[] var3 = var6;
         if (param1 != 512) {
-          ValidationStatusIcon.a((byte) -69);
+          ValidationStatusIcon.advanceMissionTick((byte) -69);
         }
         for (var4 = 0; var4 < param0; var4++) {
           var6[var4] = param2;
@@ -154,7 +154,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    final static void a(byte param0) {
+    final static void advanceMissionTick(byte param0) {
         GridPoint dupTemp$0 = null;
         GridPoint dupTemp$1 = null;
         MissionScript stackIn_63_0 = null;
@@ -312,7 +312,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             ScoreLookupAndRoutefindingState.field_c.length != var4) {
             ScoreLookupAndRoutefindingState.field_c = new int[var4];
           }
-          if (ImageProducerRasterBuffer.a(false)) {
+          if (ImageProducerRasterBuffer.hasActiveMissionCountdown(false)) {
             ResizableModalDialog.field_R = ResizableModalDialog.field_R - 1;
           }
           if (0 < MissionSelectAndCp1252Support.field_d) {

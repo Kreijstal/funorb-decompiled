@@ -112,7 +112,7 @@ final class BreachMissionScript extends MissionScript {
                 } else {
                   stackIn_31_1 = 1;
                 }
-                LoginCredentials.a(stackIn_30_0, stackIn_31_1, (double)this.field_e[var3Lifetime1].field_g + 0.5, true, 0);
+                LoginCredentials.startScriptedPlayerSequence(stackIn_30_0, stackIn_31_1, (double)this.field_e[var3Lifetime1].field_g + 0.5, true, 0);
                 this.field_e[var3Lifetime1].field_e = -1;
                 this.field_o = true;
                 var6 = this.field_h[var3Lifetime1].getClampedTileIndex(param0 ^ 3);

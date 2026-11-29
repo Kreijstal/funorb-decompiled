@@ -146,7 +146,7 @@ final class NineSliceFrame {
             if (FieldValidationStatus.field_c == 0) {
               CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
             }
-            BufferedRandomAccessFile.a(3, param2);
+            BufferedRandomAccessFile.awardEntityScore(3, param2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

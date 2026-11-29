@@ -165,7 +165,7 @@ final class HostileRevenantMissionScript extends MissionScript {
           0 > this.field_g) {
           var4Lifetime2 = SocketArchiveNetworkClient.manhattanDistance(var3, (byte) -90, this.field_p);
           if (4 > var4Lifetime2) {
-            LoginCredentials.a((double)(this.field_p.field_e + 1), 0, (double)(this.field_p.field_g + 3), true, 0);
+            LoginCredentials.startScriptedPlayerSequence((double)(this.field_p.field_e + 1), 0, (double)(this.field_p.field_g + 3), true, 0);
             this.field_o = new SceneryObject(AccountSessionSnapshot.field_a, var3, 230, MissionSelectionAndResourceAccess.field_c, 0, false);
             this.field_o.field_c = var11.field_c;
             fieldTemp$2 = DualLinkNode.field_o;

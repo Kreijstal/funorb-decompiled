@@ -71,7 +71,7 @@ final class CheckboxWidget extends InteractiveWidget {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void drawWorldTileOverlays(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var14 = 0;
         int var15 = 0;
         RuntimeException decompiledCaughtException = null;

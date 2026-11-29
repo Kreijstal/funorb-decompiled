@@ -19,7 +19,7 @@ final class PositionalAmbientSoundLoop extends AmbientSoundLoop {
     private int field_t;
     static RgbSprite[] field_g;
 
-    final static void b(byte param0) {
+    final static void resetClipLeftOnGuardMismatch(byte param0) {
         if (param0 < 8) {
           field_n = 51;
         }

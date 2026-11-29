@@ -145,7 +145,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static int k(int param0) {
+    final static int updateRankProgress(int param0) {
         int var1;
         int var2;
         var1 = MidiPcmStream.field_r;
@@ -296,7 +296,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         try {
           PasswordValidator.playTrackAtVolume(true, 256, param1);
           if (param0 != -17) {
-            DisplayNameSelectionPanel.k(-120);
+            DisplayNameSelectionPanel.updateRankProgress(-120);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ij.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

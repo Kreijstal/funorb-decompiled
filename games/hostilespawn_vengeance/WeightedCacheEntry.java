@@ -12,7 +12,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
 
     abstract Object getValue(byte param0);
 
-    final static int d(int param0) {
+    final static int pollOptionMenuInput(int param0) {
         int stackIn_29_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
@@ -93,11 +93,11 @@ abstract class WeightedCacheEntry extends DualLinkNode {
         field_r = null;
         field_u = null;
         if (param0 != 15) {
-          WeightedCacheEntry.d(-119);
+          WeightedCacheEntry.pollOptionMenuInput(-119);
         }
     }
 
-    final static void a(int[] param0, int param1, int param2, WorldObject param3) {
+    final static void advanceHeavyProjectile(int[] param0, int param1, int param2, WorldObject param3) {
         int var26 = 0;
         int dupTemp$0 = 0;
         int stackIn_36_0 = 0;
@@ -178,7 +178,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
               }
               if (var28 > 0 &&
                 20 != var27.field_i &&
-                !var27.a((byte) 54)) {
+                !var27.usesSpecialImpactHealth((byte) 54)) {
                 var29 = 1.0;
                 var24 = var27.field_l.field_a + (double)var27.field_j.field_g;
                 if (var27.field_i == 20) {
@@ -268,7 +268,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
                       }
                     }
                   }
-                  LabeledWidgetContainer.a(var43Lifetime2, -29966);
+                  LabeledWidgetContainer.playEntityDefeatSound(var43Lifetime2, -29966);
                 }
               }
             }

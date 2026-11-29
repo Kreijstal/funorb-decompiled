@@ -47,7 +47,7 @@ final class MusicPatchEnvelope {
           var2 = var1.copy();
           if (param0 != -16183) {
             WorldEntity var5 = (WorldEntity) null;
-            MusicPatchEnvelope.a((byte) -53, (WorldEntity) null, -107);
+            MusicPatchEnvelope.updateSpawnableEnemyState((byte) -53, (WorldEntity) null, -107);
           }
           for (var3 = 0; var3 < 15; var3++) {
             var2.drawSilhouette(-2, -2, 16777215);
@@ -61,7 +61,7 @@ final class MusicPatchEnvelope {
         }
     }
 
-    final static void a(byte param0, WorldEntity param1, int param2) {
+    final static void updateSpawnableEnemyState(byte param0, WorldEntity param1, int param2) {
         RuntimeException stackIn_33_0 = null;
         StringBuilder stackIn_33_1 = null;
         String stackIn_34_2 = null;

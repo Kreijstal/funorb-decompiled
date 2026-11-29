@@ -13,7 +13,7 @@ final class DualLinkDeque implements Iterable {
     static RgbSprite field_b;
     static String field_g;
 
-    final static void a(double param0, int[] param1, WorldObject param2, int param3, int param4, double param5, boolean param6) {
+    final static void advanceProjectileWithCloseRangeDamage(double param0, int[] param1, WorldObject param2, int param3, int param4, double param5, boolean param6) {
         int dupTemp$0 = 0;
         int stackIn_4_0 = 0;
         int stackIn_49_0 = 0;
@@ -141,7 +141,7 @@ final class DualLinkDeque implements Iterable {
                         LinkTextWidgetRenderer.unlockAchievement(246, (byte) -30, 9);
                       }
                     }
-                    LabeledWidgetContainer.a(var19, -29966);
+                    LabeledWidgetContainer.playEntityDefeatSound(var19, -29966);
                     if (1 == PendingByteArrayRead.field_l) {
                       var17Lifetime2 = (int)(24.0 * (-var11 + param5));
                       var18Lifetime1 = (int)(24.0 * (-var13 + param0));
@@ -241,7 +241,7 @@ final class DualLinkDeque implements Iterable {
         return var3 * param1 - (-(var5 * var4) - (var4 * var6 >> 16));
     }
 
-    final static void a(int param0, int param1, int param2, int param3, byte param4) {
+    final static void markTilesAlongLine(int param0, int param1, int param2, int param3, byte param4) {
         RuntimeException decompiledCaughtException = null;
         int var5_int = 0;
         float var5_float = 0.0f;
@@ -263,7 +263,7 @@ final class DualLinkDeque implements Iterable {
         var9 = HostileSpawn.field_I ? 1 : 0;
         try {
           if (param4 != -69) {
-            DualLinkDeque.a(-0.019849789144301654, (int[]) null, (WorldObject) null, 108, -25, 1.6753937786913926, true);
+            DualLinkDeque.advanceProjectileWithCloseRangeDamage(-0.019849789144301654, (int[]) null, (WorldObject) null, 108, -25, 1.6753937786913926, true);
           }
           MusicPatchEnvelope.field_k = true;
           if (param1 == param3) {

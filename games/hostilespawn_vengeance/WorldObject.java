@@ -99,7 +99,7 @@ class WorldObject {
         }
     }
 
-    final boolean a(byte param0) {
+    final boolean usesSpecialImpactHealth(byte param0) {
         if (param0 != 54) {
           MissionMap var3 = (MissionMap) null;
           this.moveWithObjectCollision(-16, -122, (MissionMap) null);
@@ -255,11 +255,11 @@ class WorldObject {
         return;
     }
 
-    final boolean b(int param0) {
+    final boolean isTypeSixEffect(int param0) {
         if (param0 == 6) {
           return 6 == this.field_i ? true : false;
         }
-        this.a((byte) 27);
+        this.usesSpecialImpactHealth((byte) 27);
         return 6 == this.field_i ? true : false;
     }
 

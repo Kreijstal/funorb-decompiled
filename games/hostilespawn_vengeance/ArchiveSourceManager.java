@@ -178,13 +178,13 @@ final class ArchiveSourceManager {
                   var23 != 0 &&
                   var23 != 18) {
                   if (var23 == 23) {
-                    LockdownMissionScript.a(var19, var3, var29, false);
+                    LockdownMissionScript.advanceProjectileThroughCollisionMap(var19, var3, var29, false);
                     break regionExit1;
                   }
                   if (32 != var23) {
                     switch (var23) {
                       case 9:
-                        CursorNodeHashTable.a(var29, var3, (byte) -128, var19);
+                        CursorNodeHashTable.advanceProjectileAgainstEntities(var29, var3, (byte) -128, var19);
                         break regionExit1;
                       case 1:
                         var19.normalizeGridCoordinates(8573);
@@ -293,7 +293,7 @@ final class ArchiveSourceManager {
                                             FrameTimer.advanceProjectileUntilContact(var14, var19, (byte) 29, var29, var3, var16);
                                             break regionExit1;
                                           case 16:
-                                            DelayedPacket.a(var19, (byte) -116, var33, var3, var29, var31);
+                                            DelayedPacket.advanceProjectileAndMarkImpact(var19, (byte) -116, var33, var3, var29, var31);
                                             break regionExit1;
                                           case 17:
                                             var6[var19.field_j.getClampedTileIndex(-4)] = 100;
@@ -315,38 +315,38 @@ final class ArchiveSourceManager {
                                                     MusicPatch.advanceTimedWorldObject(var19, (byte) 70);
                                                   }
                                                 } else {
-                                                  MissionCheckpointState.a(var19, var29, -14808);
+                                                  MissionCheckpointState.updateAreaBlastEffect(var19, var29, -14808);
                                                 }
                                               } else {
-                                                OverlayMenuAndArchiveSetup.a(false, var19, var29);
+                                                OverlayMenuAndArchiveSetup.advanceTimedExplosive(false, var19, var29);
                                               }
                                               break regionExit1;
                                             }
-                                            WeightedCacheEntry.a(var29, var3, 0, var19);
+                                            WeightedCacheEntry.advanceHeavyProjectile(var29, var3, 0, var19);
                                             break regionExit1;
                                         }
                                       }
-                                      DequeWidgetContainer.a(var19, -127);
+                                      DequeWidgetContainer.updateShortLivedDamageEffect(var19, -127);
                                     } else {
-                                      DualLinkDeque.a(var16, var29, var19, var3, var20, var14, false);
+                                      DualLinkDeque.advanceProjectileWithCloseRangeDamage(var16, var29, var19, var3, var20, var14, false);
                                     }
                                   }
                                 } else {
-                                  GameCanvas.a(var3, -11112, var29, var19);
+                                  GameCanvas.advanceContactDamageProjectile(var3, -11112, var29, var19);
                                 }
                               }
                             }
                           } else {
-                            AsyncUrlDownload.a(var3, var19, var29, 1);
+                            AsyncUrlDownload.applyProjectileBurstDamage(var3, var19, var29, 1);
                           }
                           break regionExit1;
                         }
-                        ReflectionCheckRequest.a((byte) 78, var19, var3, var20, var29);
+                        ReflectionCheckRequest.advanceProjectileAndResolveImpact((byte) 78, var19, var3, var20, var29);
                         break regionExit1;
                     }
                   }
                 }
-                LockdownMissionScript.a(var19, var3, var29, false);
+                LockdownMissionScript.advanceProjectileThroughCollisionMap(var19, var3, var29, false);
               }
             }
           }

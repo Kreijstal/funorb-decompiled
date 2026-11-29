@@ -95,7 +95,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
         field_s = null;
     }
 
-    final static void a(byte param0, WorldObject param1, int param2, int param3, int[] param4) {
+    final static void advanceProjectileAndResolveImpact(byte param0, WorldObject param1, int param2, int param3, int[] param4) {
         int dupTemp$0 = 0;
         int stackIn_5_0 = 0;
         int stackIn_36_0 = 0;
@@ -239,7 +239,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
             }
             if (var17 == null) {
               var50 = (WorldEntity) null;
-              LabeledWidgetContainer.a((WorldEntity) null, -29966);
+              LabeledWidgetContainer.playEntityDefeatSound((WorldEntity) null, -29966);
             } else {
               stackIn_60_0 = (param1.field_i == 28) ? 2 : 1;
               var32Lifetime1 = stackIn_60_0;
@@ -280,7 +280,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
                   }
                 }
               }
-              LabeledWidgetContainer.a((WorldEntity) (var17), param0 ^ -30020);
+              LabeledWidgetContainer.playEntityDefeatSound((WorldEntity) (var17), param0 ^ -30020);
             }
           }
           if (param0 != 78) {

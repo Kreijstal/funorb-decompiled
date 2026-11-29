@@ -72,7 +72,7 @@ abstract class LoginCredentials {
         }
     }
 
-    final static void a(double param0, int param1, double param2, boolean param3, int param4) {
+    final static void startScriptedPlayerSequence(double param0, int param1, double param2, boolean param3, int param4) {
         if (param3) {
           WeightedObjectCache.field_b = 0;
           MidiNoteMask.field_i = param2;
@@ -83,7 +83,7 @@ abstract class LoginCredentials {
           HostileSpawn.field_F = 1 == param1 ? true : false;
           return;
         }
-        LoginCredentials.a(-0.43438423387122027, 123, -0.7999001328488745, true, -39);
+        LoginCredentials.startScriptedPlayerSequence(-0.43438423387122027, 123, -0.7999001328488745, true, -39);
         WeightedObjectCache.field_b = 0;
         MidiNoteMask.field_i = param2;
         ClientLookupTables.field_d = WeightedObjectCache.field_i;

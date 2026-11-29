@@ -602,8 +602,8 @@ final class RoutefindingAndMeshBuckets {
                         } else {
                             /* Inlined CFG state: 54. */
                             {
-                                DualLinkDeque.a(var21, var17, var18, var23, (byte) -69);
-                                DualLinkDeque.a(var22, var17, var18, var23, (byte) -69);
+                                DualLinkDeque.markTilesAlongLine(var21, var17, var18, var23, (byte) -69);
+                                DualLinkDeque.markTilesAlongLine(var22, var17, var18, var23, (byte) -69);
                                 var23++;
                                 if (var26 != 0) {
                                     statePc = 59;
@@ -656,8 +656,8 @@ final class RoutefindingAndMeshBuckets {
                         } else {
                             /* Inlined CFG state: 60. */
                             {
-                                DualLinkDeque.a(var23, var17, var18, var19, (byte) -69);
-                                DualLinkDeque.a(var23, var17, var18, var20, (byte) -69);
+                                DualLinkDeque.markTilesAlongLine(var23, var17, var18, var19, (byte) -69);
+                                DualLinkDeque.markTilesAlongLine(var23, var17, var18, var20, (byte) -69);
                                 var23++;
                                 if (var26 != 0) {
                                     statePc = 82;

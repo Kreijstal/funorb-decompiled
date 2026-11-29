@@ -187,13 +187,13 @@ final class QuickChatPhraseArchive {
                             MusicPatchEnvelope.field_l = true;
                           }
                         } else {
-                          RasterAndMixerState.field_g = StripedProgressWidget.a((byte) 114);
+                          RasterAndMixerState.field_g = StripedProgressWidget.getRankPressureLimit((byte) 114);
                           RasterAndMixerState.field_c.playSample(SpriteLoadingAndHighscoreSupport.field_b[20], 100, EncodedNameCredentials.field_i);
                         }
                       } else {
-                        RasterAndMixerState.field_g = RasterAndMixerState.field_g + StripedProgressWidget.a((byte) 109) / 4;
-                        if (RasterAndMixerState.field_g > StripedProgressWidget.a((byte) 108)) {
-                          RasterAndMixerState.field_g = StripedProgressWidget.a((byte) 100);
+                        RasterAndMixerState.field_g = RasterAndMixerState.field_g + StripedProgressWidget.getRankPressureLimit((byte) 109) / 4;
+                        if (RasterAndMixerState.field_g > StripedProgressWidget.getRankPressureLimit((byte) 108)) {
+                          RasterAndMixerState.field_g = StripedProgressWidget.getRankPressureLimit((byte) 100);
                         }
                         RasterAndMixerState.field_c.playSample(SpriteLoadingAndHighscoreSupport.field_b[19], 100, EncodedNameCredentials.field_i);
                       }

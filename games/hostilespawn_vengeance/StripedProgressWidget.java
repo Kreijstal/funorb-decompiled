@@ -15,7 +15,7 @@ final class StripedProgressWidget extends UiWidget {
     private RgbSprite field_D;
     private int field_L;
 
-    final static int a(byte param0) {
+    final static int getRankPressureLimit(byte param0) {
         if (param0 <= 53) {
           return -71;
         }
@@ -107,7 +107,7 @@ final class StripedProgressWidget extends UiWidget {
         GameAppletShell.field_g = null;
         RasterAndMixerState.field_e = false;
         if (param0 >= -49) {
-          StripedProgressWidget.a((byte) 13);
+          StripedProgressWidget.getRankPressureLimit((byte) 13);
         }
         if (MatchingFieldValidator.field_o) {
           AccountServiceResult.field_d.showConnectionFailure(-108);

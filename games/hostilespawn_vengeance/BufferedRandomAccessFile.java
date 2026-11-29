@@ -325,7 +325,7 @@ final class BufferedRandomAccessFile {
         return (java.applet.Applet) ((Object) RegistrationAgreementPane.field_E);
     }
 
-    final static void a(int param0, WorldEntity param1) {
+    final static void awardEntityScore(int param0, WorldEntity param1) {
         try {
           if (param0 != 3) {
             WorldObject var3 = (WorldObject) null;

@@ -34,7 +34,7 @@ class WorldEntity extends WorldObject {
         field_y = null;
     }
 
-    final int a(int param0, boolean param1) {
+    final int getMovementSpeed(int param0, boolean param1) {
         if (param1) {
           return this.field_o;
         }
@@ -122,7 +122,7 @@ class WorldEntity extends WorldObject {
         var9 = HostileSpawn.field_I ? 1 : 0;
         try {
           this.field_i = param3;
-          this.field_C = Base37AccountNames.a(-28, this.field_i);
+          this.field_C = Base37AccountNames.getAttackIntervalForEntityType(-28, this.field_i);
           this.field_j.copyCoordinatesFrom((byte) 46, param5);
           this.field_l.setCoordinates(0.0, 0.0, 1);
           this.field_G = 0;
@@ -287,7 +287,7 @@ class WorldEntity extends WorldObject {
           if (20 == param3) {
             this.field_I = 400;
           }
-          if (this.a((byte) 54)) {
+          if (this.usesSpecialImpactHealth((byte) 54)) {
             this.field_I = 50;
           }
           if (param3 == 125) {

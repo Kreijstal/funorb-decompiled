@@ -2188,7 +2188,7 @@ public final class HostileSpawn extends NetworkGameClient {
             PendingBinarySubmission.field_l = false;
           }
           if (AccountNameAndMenuSupport.isOptionMenuOpen(-23322)) {
-            var2_int = WeightedCacheEntry.d(-83);
+            var2_int = WeightedCacheEntry.pollOptionMenuInput(-83);
             if (var2_int == 2 &&
               ImageProducerRasterBuffer.field_q != null) {
               MissionTextPrompt.attachCanvasInputListeners(15, ImageProducerRasterBuffer.field_q);
@@ -2276,7 +2276,7 @@ public final class HostileSpawn extends NetworkGameClient {
             this.field_G.processMapEditorInput(32);
             return;
           }
-          ValidationStatusIcon.a((byte) -59);
+          ValidationStatusIcon.advanceMissionTick((byte) -59);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -215,7 +215,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void a(WorldObject param0, int param1) {
+    final static void updateShortLivedDamageEffect(WorldObject param0, int param1) {
         int dupTemp$0 = 0;
         int stackIn_54_0 = 0;
         int stackIn_54_1 = 0;
@@ -276,7 +276,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
                     }
                   }
                 }
-                LabeledWidgetContainer.a(var5, -29966);
+                LabeledWidgetContainer.playEntityDefeatSound(var5, -29966);
               }
               var2_int++;
             }
@@ -500,7 +500,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           field_B = null;
           field_y = (RgbSprite[][]) null;
           if (param0 != 75) {
-            DequeWidgetContainer.a((WorldObject) null, 114);
+            DequeWidgetContainer.updateShortLivedDamageEffect((WorldObject) null, 114);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "vd.HB(" + param0 + ')');

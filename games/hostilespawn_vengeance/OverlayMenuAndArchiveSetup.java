@@ -334,7 +334,7 @@ final class OverlayMenuAndArchiveSetup {
         }
     }
 
-    final static void a(boolean param0, WorldObject param1, int[] param2) {
+    final static void advanceTimedExplosive(boolean param0, WorldObject param1, int[] param2) {
         int var8_int = 0;
         int stackIn_30_0 = 0;
         WorldObject stackIn_101_0 = null;

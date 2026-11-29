@@ -45,7 +45,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean isStartupAccountGateReady(int param0) {
         if (param0 != 0) {
           return true;
         }
@@ -137,7 +137,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         field_l = null;
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean hasActiveMissionCountdown(boolean param0) {
         if (param0) {
           return true;
         }

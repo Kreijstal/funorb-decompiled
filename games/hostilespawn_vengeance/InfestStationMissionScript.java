@@ -141,9 +141,9 @@ final class InfestStationMissionScript extends MissionScript {
               if (!this.field_A[var9] &&
                 SocketArchiveNetworkClient.manhattanDistance(var10, (byte) -93, this.field_m[var9]) < 2) {
                 if (1 == var9) {
-                  LoginCredentials.a((double)this.field_m[var9].field_e + 1.5, 1, 1.0 + (double)this.field_m[var9].field_g, true, 192);
+                  LoginCredentials.startScriptedPlayerSequence((double)this.field_m[var9].field_e + 1.5, 1, 1.0 + (double)this.field_m[var9].field_g, true, 192);
                 } else {
-                  LoginCredentials.a(1.5 + (double)this.field_m[var9].field_e, 1, (double)(this.field_m[var9].field_g + 1), true, 192);
+                  LoginCredentials.startScriptedPlayerSequence(1.5 + (double)this.field_m[var9].field_e, 1, (double)(this.field_m[var9].field_g + 1), true, 192);
                 }
                 this.field_q = true;
               }

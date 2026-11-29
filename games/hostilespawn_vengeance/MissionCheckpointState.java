@@ -42,7 +42,7 @@ final class MissionCheckpointState {
         InvasionMissionScript.field_s = 0;
         MedicalMissionScript.field_h = this.field_f;
         AccountNameAvailabilityValidator.field_s = 0;
-        RasterAndMixerState.field_g = StripedProgressWidget.a((byte) 113);
+        RasterAndMixerState.field_g = StripedProgressWidget.getRankPressureLimit((byte) 113);
         MidiPcmStream.field_r = 0;
     }
 
@@ -82,7 +82,7 @@ final class MissionCheckpointState {
         }
     }
 
-    final static void a(WorldObject param0, int[] param1, int param2) {
+    final static void updateAreaBlastEffect(WorldObject param0, int[] param1, int param2) {
         int var8 = 0;
         int dupTemp$0 = 0;
         int stackIn_30_0 = 0;
@@ -113,7 +113,7 @@ final class MissionCheckpointState {
           var3_double = var3_double / (double)var5;
           if (param2 != -14808) {
             var15 = (int[]) null;
-            MissionCheckpointState.a((WorldObject) null, (int[]) null, 42);
+            MissionCheckpointState.updateAreaBlastEffect((WorldObject) null, (int[]) null, 42);
           }
           for (var6 = 0; var6 < var5; var6++) {
             boolean decompiledFrameRemainder0 = true;

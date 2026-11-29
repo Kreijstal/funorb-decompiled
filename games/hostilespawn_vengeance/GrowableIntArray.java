@@ -88,7 +88,7 @@ final class GrowableIntArray {
         return -78;
     }
 
-    final static void a(int param0, WorldEntity param1, GridPoint param2, GridPoint param3, int param4, int param5, double param6, WorldEntity param7, GridPoint param8, double param9) {
+    final static void updateRoamingEnemy(int param0, WorldEntity param1, GridPoint param2, GridPoint param3, int param4, int param5, double param6, WorldEntity param7, GridPoint param8, double param9) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         RuntimeException stackIn_64_0 = null;
@@ -220,7 +220,7 @@ final class GrowableIntArray {
           }
           if (param1.field_I <= 0) {
             param1.switchToDeathSprite((byte) 44);
-            BufferedRandomAccessFile.a(3, param1);
+            BufferedRandomAccessFile.awardEntityScore(3, param1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -281,7 +281,7 @@ final class EntityMovementAndScoreRequests extends IntrusiveNode {
             stackIn_11_0 = 0;
           }
           var12 = stackIn_11_0;
-          var15 = var7.a(3, var12 != 0);
+          var15 = var7.getMovementSpeed(3, var12 != 0);
           var16 = var7.field_E;
           var14 = (int)(24.0 * (-var9.field_a + ((double)(-var8.field_g) + (var5.field_l.field_a + (double)var6.field_g))));
           var17 = var7.field_r;
@@ -318,7 +318,7 @@ final class EntityMovementAndScoreRequests extends IntrusiveNode {
             -1 == MissionSelectionAndResourceAccess.field_c) {
             return;
           }
-          DelayedPacket.a(var17, var16, var8, var11 != 0, var9, param3, var15, 6, var12 != 0, var7, var4_int, var13, var10, 81, 8, var14, var6);
+          DelayedPacket.updateEnemyCombatBehavior(var17, var16, var8, var11 != 0, var9, param3, var15, 6, var12 != 0, var7, var4_int, var13, var10, 81, 8, var14, var6);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

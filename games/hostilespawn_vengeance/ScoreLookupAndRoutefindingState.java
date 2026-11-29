@@ -26,7 +26,7 @@ final class ScoreLookupAndRoutefindingState {
         boolean decompiledFrameRemainder0 = true;
         if (AxisScrollbar.field_Kb >= 20 &&
           MidiNoteMask.isStartupPastInitialLoading(-74) && (!(LoginCredentials.field_a > 0) ||
-          ImageProducerRasterBuffer.b(0))) {
+          ImageProducerRasterBuffer.isStartupAccountGateReady(0))) {
           stackIn_9_0 = false;
           decompiledFrameRemainder0 = false;
         }

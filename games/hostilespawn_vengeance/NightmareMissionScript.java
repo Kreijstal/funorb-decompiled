@@ -136,7 +136,7 @@ final class NightmareMissionScript extends MissionScript {
         super.updateMission(param0 ^ 0);
     }
 
-    final static int c(byte param0) {
+    final static int getEmailAvailabilityReplySize(byte param0) {
         if (param0 > -19) {
           field_s = (PacketBuffer) null;
           return 1;

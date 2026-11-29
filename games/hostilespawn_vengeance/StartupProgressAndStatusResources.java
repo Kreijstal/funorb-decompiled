@@ -106,7 +106,7 @@ final class StartupProgressAndStatusResources {
         }
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3, int param4, int param5, int param6, RgbSprite param7) {
+    final static void rasterizeRotatedSpriteWithAlpha(int param0, int param1, int param2, boolean param3, int param4, int param5, int param6, RgbSprite param7) {
         int incrementValue$6 = 0;
         int incrementValue$7 = 0;
         int incrementValue$8 = 0;

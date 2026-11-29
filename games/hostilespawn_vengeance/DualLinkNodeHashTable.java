@@ -89,11 +89,11 @@ final class DualLinkNodeHashTable {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          FrameTimer.a(false);
+          FrameTimer.drawWeaponsAndAmmoHud(false);
           KeyboardInput.field_d.draw((640 - KeyboardInput.field_d.field_z) / 2, -4 + (-KeyboardInput.field_d.field_A + 480));
           var2_int = (640 - StartupProgressAndMeshMaterials.field_d.field_z) / 2;
           var3 = -StartupProgressAndMeshMaterials.field_d.field_A + 478;
-          var4 = (StartupProgressAndMeshMaterials.field_d.field_z - 4) * DisplayNameSelectionPanel.k(param0 ^ -547) >> 9;
+          var4 = (StartupProgressAndMeshMaterials.field_d.field_z - 4) * DisplayNameSelectionPanel.updateRankProgress(param0 ^ -547) >> 9;
           SoftwareRasterizer.fillRectangle(var2_int + 2, var3 + 3, var4, 2, 16772608);
           StartupProgressAndMeshMaterials.field_d.draw(var2_int, var3);
           ValidationStatusWidget.field_Z.drawString(SavedRasterState.field_k.toUpperCase(), 8, 472, 16776960, -1);
@@ -105,7 +105,7 @@ final class DualLinkNodeHashTable {
           stackIn_2_0 = -11003;
           stackIn_2_1 = Math.max(RasterAndMixerState.field_g, 0);
           if (0 >= SectorCacheStore.field_e) {
-            stackIn_3_2 = StripedProgressWidget.a((byte) 61);
+            stackIn_3_2 = StripedProgressWidget.getRankPressureLimit((byte) 61);
           } else {
             stackIn_3_2 = Math.max(RasterAndMixerState.field_g, DialogMessagePane.field_J);
           }

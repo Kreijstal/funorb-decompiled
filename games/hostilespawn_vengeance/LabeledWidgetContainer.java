@@ -91,7 +91,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         DefaultTextWidgetRenderer.enterFullscreenForNotice(param0, (byte) 91);
     }
 
-    final static void a(WorldEntity param0, int param1) {
+    final static void playEntityDefeatSound(WorldEntity param0, int param1) {
         RuntimeException stackIn_74_0 = null;
         StringBuilder stackIn_74_1 = null;
         String stackIn_75_2 = null;
@@ -188,7 +188,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             return;
           }
           var4 = (WorldEntity) null;
-          LabeledWidgetContainer.a((WorldEntity) null, -68);
+          LabeledWidgetContainer.playEntityDefeatSound((WorldEntity) null, -68);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

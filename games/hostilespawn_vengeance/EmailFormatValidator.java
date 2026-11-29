@@ -46,7 +46,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, WorldObject param1, int param2, int param3) {
+    final static void drawFirstRotatedEffectFrame(int param0, WorldObject param1, int param2, int param3) {
         try {
           AccountServiceResult.field_j[0].drawRotatedAroundCenterSubpixel((double)param2, (double)param0, false, (double)param3 + param1.field_c, 128);
         } catch (RuntimeException runtimeException) {

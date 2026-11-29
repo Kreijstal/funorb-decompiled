@@ -278,7 +278,7 @@ final class MedicalMissionScript extends MissionScript {
         if (AccountTextAndPasswordRules.field_e[1].field_a != 0) {
           var3 = SocketArchiveNetworkClient.manhattanDistance(var4, (byte) -105, SocketArchiveNetworkClient.field_y[1]);
           if (2 > var3) {
-            LoginCredentials.a(0.5 + (double)SocketArchiveNetworkClient.field_y[1].field_e, 1, 1.0 + (double)SocketArchiveNetworkClient.field_y[1].field_g, true, 64);
+            LoginCredentials.startScriptedPlayerSequence(0.5 + (double)SocketArchiveNetworkClient.field_y[1].field_e, 1, 1.0 + (double)SocketArchiveNetworkClient.field_y[1].field_g, true, 64);
             CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
             LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, SocketArchiveNetworkClient.field_y[0]);
             AccountTextAndPasswordRules.field_e[2].field_a = 1;
@@ -303,7 +303,7 @@ final class MedicalMissionScript extends MissionScript {
         }
         var3Lifetime2 = SocketArchiveNetworkClient.manhattanDistance(var4, (byte) -105, SocketArchiveNetworkClient.field_y[1]);
         if (2 > var3Lifetime2) {
-          LoginCredentials.a(0.5 + (double)SocketArchiveNetworkClient.field_y[1].field_e, 1, 1.0 + (double)SocketArchiveNetworkClient.field_y[1].field_g, true, 64);
+          LoginCredentials.startScriptedPlayerSequence(0.5 + (double)SocketArchiveNetworkClient.field_y[1].field_e, 1, 1.0 + (double)SocketArchiveNetworkClient.field_y[1].field_g, true, 64);
           CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
           LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, SocketArchiveNetworkClient.field_y[0]);
           AccountTextAndPasswordRules.field_e[2].field_a = 1;

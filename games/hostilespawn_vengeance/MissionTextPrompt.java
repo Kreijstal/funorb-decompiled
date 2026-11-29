@@ -220,7 +220,7 @@ final class MissionTextPrompt {
           if (!this.field_e) {
             return var6 != 0;
           }
-          LabeledWidgetContainer.field_P.b((byte) -61);
+          LabeledWidgetContainer.field_P.resetFallbackAnchorOnGuardMismatch((byte) -61);
           return var6 != 0;
         }
         if (640 < var2 - 8) {
@@ -232,7 +232,7 @@ final class MissionTextPrompt {
           if (!this.field_e) {
             return var6 != 0;
           }
-          LabeledWidgetContainer.field_P.b((byte) -61);
+          LabeledWidgetContainer.field_P.resetFallbackAnchorOnGuardMismatch((byte) -61);
           return var6 != 0;
         }
         if (8 + (var5 + var3) < 0) {
@@ -244,7 +244,7 @@ final class MissionTextPrompt {
           if (!this.field_e) {
             return var6 != 0;
           }
-          LabeledWidgetContainer.field_P.b((byte) -61);
+          LabeledWidgetContainer.field_P.resetFallbackAnchorOnGuardMismatch((byte) -61);
           return var6 != 0;
         }
         if (-8 + var3 > 480) {
@@ -256,7 +256,7 @@ final class MissionTextPrompt {
           if (!this.field_e) {
             return var6 != 0;
           }
-          LabeledWidgetContainer.field_P.b((byte) -61);
+          LabeledWidgetContainer.field_P.resetFallbackAnchorOnGuardMismatch((byte) -61);
           return var6 != 0;
         }
         if (var6 != 0) {
@@ -266,7 +266,7 @@ final class MissionTextPrompt {
         if (!this.field_e) {
           return var6 != 0;
         }
-        LabeledWidgetContainer.field_P.b((byte) -61);
+        LabeledWidgetContainer.field_P.resetFallbackAnchorOnGuardMismatch((byte) -61);
         return var6 != 0;
     }
 

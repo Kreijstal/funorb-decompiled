@@ -92,7 +92,7 @@ class MenuWidgetNode extends DualLinkNode {
           LogoMeshDecoder.field_d = param0;
           return;
         }
-        if (!ImageProducerRasterBuffer.b(0)) {
+        if (!ImageProducerRasterBuffer.isStartupAccountGateReady(0)) {
           LogoMesh.showAccountModeLoginDialog((byte) -64);
           RememberedLoginMethod.field_c = 11;
           LogoMeshDecoder.field_d = param0;
@@ -122,7 +122,7 @@ class MenuWidgetNode extends DualLinkNode {
             }
             if (var6.field_z > 2) {
               var6.switchToDeathSprite((byte) 74);
-              BufferedRandomAccessFile.a(3, var6);
+              BufferedRandomAccessFile.awardEntityScore(3, var6);
             }
           } else {
             if (var6.field_I <= 0) {

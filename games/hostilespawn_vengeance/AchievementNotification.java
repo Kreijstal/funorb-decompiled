@@ -58,7 +58,7 @@ final class AchievementNotification extends IntrusiveNode {
         GameAppletShell.field_c = AccountNameAndAchievementSupport.normalizeAccountName(false, var2);
     }
 
-    final static void c(int param0) {
+    final static void updateSegmentedEnemyChain(int param0) {
         int var5 = 0;
         WorldEntity stackIn_16_0 = null;
         RuntimeException decompiledCaughtException = null;
@@ -263,7 +263,7 @@ final class AchievementNotification extends IntrusiveNode {
               param5 = 0;
             }
             if (param1) {
-              AchievementNotification.c(14);
+              AchievementNotification.updateSegmentedEnemyChain(14);
             }
             var15Lifetime1 = RasterProjectionViewport.field_e[param5];
             while (param5 < param3) {

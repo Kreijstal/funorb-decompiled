@@ -9,7 +9,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     static int field_b;
     static RgbSprite field_a;
 
-    final static void a(int param0, boolean param1, GridPoint param2, GridPoint param3, int param4, double param5, GridPoint param6, WorldEntity param7, double param8, int param9, int param10) {
+    final static void updateEnemyMovementAndAttack(int param0, boolean param1, GridPoint param2, GridPoint param3, int param4, double param5, GridPoint param6, WorldEntity param7, double param8, int param9, int param10) {
         SubtilePosition dupTemp$0 = null;
         SubtilePosition dupTemp$1 = null;
         SubtilePosition dupTemp$2 = null;

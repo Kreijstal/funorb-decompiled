@@ -24,7 +24,7 @@ final class LockdownMissionScript extends MissionScript {
         return BitWidthAndAppletSessionSupport.field_c;
     }
 
-    final static void a(WorldObject param0, int param1, int[] param2, boolean param3) {
+    final static void advanceProjectileThroughCollisionMap(WorldObject param0, int param1, int[] param2, boolean param3) {
         int fieldTemp$0 = 0;
         int dupTemp$1 = 0;
         int stackIn_10_0 = 0;
@@ -80,7 +80,7 @@ final class LockdownMissionScript extends MissionScript {
         try {
           if (param3) {
             var54 = (int[]) null;
-            LockdownMissionScript.a((WorldObject) null, -67, (int[]) null, true);
+            LockdownMissionScript.advanceProjectileThroughCollisionMap((WorldObject) null, -67, (int[]) null, true);
           }
           var6 = param0.field_i;
           var7 = param0.field_c;
@@ -217,7 +217,7 @@ final class LockdownMissionScript extends MissionScript {
               }
               if (var20 == null) {
                 var55 = (WorldEntity) null;
-                LabeledWidgetContainer.a((WorldEntity) null, -29966);
+                LabeledWidgetContainer.playEntityDefeatSound((WorldEntity) null, -29966);
                 break;
               }
               stackIn_81_0 = (((WorldEntity) (var20)).field_I <= 0) ? 0 : 1;
@@ -303,9 +303,9 @@ final class LockdownMissionScript extends MissionScript {
                 }
                 param0.field_i = 3;
               }
-              LabeledWidgetContainer.a((WorldEntity) (var20), -29966);
+              LabeledWidgetContainer.playEntityDefeatSound((WorldEntity) (var20), -29966);
               if (((WorldEntity) (var20)).field_i != 5 &&
-                !((WorldEntity) (var20)).b(6) &&
+                !((WorldEntity) (var20)).isTypeSixEffect(6) &&
                 ((WorldEntity) (var20)).field_i != 22) {
                 break;
               }
@@ -553,7 +553,7 @@ final class LockdownMissionScript extends MissionScript {
               } else {
                 stackIn_25_1 = 0;
               }
-              LoginCredentials.a(stackIn_24_0, stackIn_25_1, var10, true, var7_intLifetime1);
+              LoginCredentials.startScriptedPlayerSequence(stackIn_24_0, stackIn_25_1, var10, true, var7_intLifetime1);
               SocketArchiveNetworkClient.field_y[var6].field_e = -1;
             }
             if (!MedicalMissionScript.field_h) {

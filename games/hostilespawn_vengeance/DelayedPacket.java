@@ -16,7 +16,7 @@ final class DelayedPacket extends IntrusiveNode {
     static MissionBriefingScreen field_o;
     static boolean field_t;
 
-    final static void a(int param0, int param1, GridPoint param2, boolean param3, SubtilePosition param4, GridPoint param5, int param6, int param7, boolean param8, WorldEntity param9, int param10, int param11, int param12, int param13, int param14, int param15, GridPoint param16) {
+    final static void updateEnemyCombatBehavior(int param0, int param1, GridPoint param2, boolean param3, SubtilePosition param4, GridPoint param5, int param6, int param7, boolean param8, WorldEntity param9, int param10, int param11, int param12, int param13, int param14, int param15, GridPoint param16) {
         int fieldTemp$0 = 0;
         SubtilePosition dupTemp$1 = null;
         SubtilePosition dupTemp$2 = null;
@@ -332,7 +332,7 @@ final class DelayedPacket extends IntrusiveNode {
                           }
                         }
                         param9.switchToDeathSprite((byte) -123);
-                        BufferedRandomAccessFile.a(3, param9);
+                        BufferedRandomAccessFile.awardEntityScore(3, param9);
                       }
                     }
                   }
@@ -891,7 +891,7 @@ final class DelayedPacket extends IntrusiveNode {
         return var5;
     }
 
-    final static void d(int param0) {
+    final static void drawMissionEntryTransition(int param0) {
         int stackIn_4_0;
         int stackIn_4_1;
         int stackIn_4_2;
@@ -962,11 +962,11 @@ final class DelayedPacket extends IntrusiveNode {
           }
         }
         if (param0 > -8) {
-          DelayedPacket.d(-29);
+          DelayedPacket.drawMissionEntryTransition(-29);
         }
     }
 
-    final static void a(WorldObject param0, byte param1, int[] param2, int param3, int[] param4, int[] param5) {
+    final static void advanceProjectileAndMarkImpact(WorldObject param0, byte param1, int[] param2, int param3, int[] param4, int[] param5) {
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -991,7 +991,7 @@ final class DelayedPacket extends IntrusiveNode {
           param0.normalizeGridCoordinates(param1 ^ -8463);
           param0.field_e = 0;
           if (param1 != -116) {
-            DelayedPacket.d(49);
+            DelayedPacket.drawMissionEntryTransition(49);
           }
           var6_int = 0;
           var7 = param0.field_j;
@@ -1097,7 +1097,7 @@ final class DelayedPacket extends IntrusiveNode {
           var4_int = param0.getGroupIdByName((byte) -2, param2);
           if (param1 < 88) {
             var6 = (GridPoint) null;
-            DelayedPacket.a(36, -95, (GridPoint) null, true, (SubtilePosition) null, (GridPoint) null, 63, -21, false, (WorldEntity) null, -5, 22, 60, 105, 79, 88, (GridPoint) null);
+            DelayedPacket.updateEnemyCombatBehavior(36, -95, (GridPoint) null, true, (SubtilePosition) null, (GridPoint) null, 63, -21, false, (WorldEntity) null, -5, 22, 60, 105, 79, 88, (GridPoint) null);
           }
           var5 = param0.getFileIdByName(var4_int, param3, -1);
           stackIn_3_0 = PendingIntegerRecordUpdate.loadRgbSpriteSheet(44, param0, var5, var4_int);

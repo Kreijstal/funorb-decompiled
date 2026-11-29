@@ -8,7 +8,7 @@ final class Base37AccountNames {
     static int field_d;
     static String field_e;
 
-    final static int a(int param0, int param1) {
+    final static int getAttackIntervalForEntityType(int param0, int param1) {
         int var2;
         int var3;
         var3 = HostileSpawn.field_I ? 1 : 0;

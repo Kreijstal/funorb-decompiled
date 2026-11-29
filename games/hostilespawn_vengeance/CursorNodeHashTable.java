@@ -15,7 +15,7 @@ final class CursorNodeHashTable {
         field_b = null;
         if (!param0) {
           WorldObject var2 = (WorldObject) null;
-          CursorNodeHashTable.a((int[]) null, -57, (byte) 5, (WorldObject) null);
+          CursorNodeHashTable.advanceProjectileAgainstEntities((int[]) null, -57, (byte) 5, (WorldObject) null);
         }
         field_h = null;
     }
@@ -88,7 +88,7 @@ final class CursorNodeHashTable {
         return this.next(-1);
     }
 
-    final static void a(int[] param0, int param1, byte param2, WorldObject param3) {
+    final static void advanceProjectileAgainstEntities(int[] param0, int param1, byte param2, WorldObject param3) {
         int var30 = 0;
         int stackIn_39_0 = 0;
         int stackIn_50_0 = 0;
@@ -160,7 +160,7 @@ final class CursorNodeHashTable {
               var15 = var31;
               var32 = var31.field_i;
               if ((0 == var30 ||
-                !(var31.field_I <= 0)) && (!var31.b(6) &&
+                !(var31.field_I <= 0)) && (!var31.isTypeSixEffect(6) &&
                 var32 != 5 &&
                 var32 != 22) && (var32 < 12 ||
                 var32 >= 18)) {
@@ -220,7 +220,7 @@ final class CursorNodeHashTable {
             }
             if (var15 == null) {
               var47 = (WorldEntity) null;
-              LabeledWidgetContainer.a((WorldEntity) null, -29966);
+              LabeledWidgetContainer.playEntityDefeatSound((WorldEntity) null, -29966);
             } else {
               if (((WorldEntity) (var15)).canTakeDamageFrom(param3.field_i, -93) &&
                 ((WorldEntity) (var15)).field_i != 5 &&
@@ -243,9 +243,9 @@ final class CursorNodeHashTable {
               if (((WorldEntity) (var15)).field_I <= 0) {
                 param3.field_i = 3;
               }
-              LabeledWidgetContainer.a((WorldEntity) (var15), -29966);
+              LabeledWidgetContainer.playEntityDefeatSound((WorldEntity) (var15), -29966);
               if ((((WorldEntity) (var15)).field_i == 5 ||
-                ((WorldEntity) (var15)).b(6) ||
+                ((WorldEntity) (var15)).isTypeSixEffect(6) ||
                 ((WorldEntity) (var15)).field_i == 22) &&
                 1 == PendingByteArrayRead.field_l) {
                 RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[11], 100, EncodedNameCredentials.field_i);
@@ -308,7 +308,7 @@ final class CursorNodeHashTable {
         }
         if (param0 != 93) {
           WorldObject var2 = (WorldObject) null;
-          CursorNodeHashTable.a((int[]) null, -43, (byte) 16, (WorldObject) null);
+          CursorNodeHashTable.advanceProjectileAgainstEntities((int[]) null, -43, (byte) 16, (WorldObject) null);
         }
         if (StartupProgressAndStatusResources.field_f == LinkTextWidgetRenderer.field_b) {
           return KerrusDebriefAndSceneryResources.field_a.getEmailAddress((byte) -34);

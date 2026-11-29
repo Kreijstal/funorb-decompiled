@@ -619,7 +619,7 @@ final class BridgeMissionScript extends MissionScript {
           var3Lifetime2 = SocketArchiveNetworkClient.manhattanDistance(var8, (byte) -117, this.field_l);
           if (var3Lifetime2 < 2) {
             this.field_g = true;
-            LoginCredentials.a((double)(this.field_l.field_e + 1), 0, (double)this.field_l.field_g + 1.5, true, 128);
+            LoginCredentials.startScriptedPlayerSequence((double)(this.field_l.field_e + 1), 0, (double)this.field_l.field_g + 1.5, true, 128);
           }
         } else {
           if (StatefulWidgetRenderer.field_t == 9 &&

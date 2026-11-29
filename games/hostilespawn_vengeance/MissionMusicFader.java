@@ -43,7 +43,7 @@ final class MissionMusicFader extends AudioPresetFader {
         this.field_v = 0;
     }
 
-    final static void a(double param0, GridPoint param1, int param2, double param3, WorldEntity param4, int param5, int param6) {
+    final static void applyEnemyContactDamage(double param0, GridPoint param1, int param2, double param3, WorldEntity param4, int param5, int param6) {
         SubtilePosition dupTemp$0 = null;
         SubtilePosition dupTemp$1 = null;
         RuntimeException stackIn_24_0 = null;
@@ -146,7 +146,7 @@ final class MissionMusicFader extends AudioPresetFader {
             param1.field_z = 4;
             param1.field_F = 255;
             MouseInput.applyPlayerPressureEffect(1, 76);
-            LabeledWidgetContainer.a(param1, -29966);
+            LabeledWidgetContainer.playEntityDefeatSound(param1, -29966);
           }
           param0.field_e = param0.field_e + 2;
           if (param0.field_e > 32) {

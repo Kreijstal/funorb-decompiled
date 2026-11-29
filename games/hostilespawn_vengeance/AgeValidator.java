@@ -86,7 +86,7 @@ final class AgeValidator extends TextFieldValidator {
           param3 = (param3 << 4) + (15 & var6_int);
           var7 = param4.field_r << 3;
           param5 = (param5 << 4) + (var7 & 15);
-          StartupProgressAndStatusResources.a(var7, var6_int, param5, false, param3, param0, param2, param4);
+          StartupProgressAndStatusResources.rasterizeRotatedSpriteWithAlpha(var7, var6_int, param5, false, param3, param0, param2, param4);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ld.H(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');
         }
@@ -137,7 +137,7 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int fireSelectedWeapon(int param0, int param1) {
         int dupTemp$0 = 0;
         int dupTemp$1 = 0;
         int stackIn_97_0 = 0;

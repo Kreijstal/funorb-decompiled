@@ -8,7 +8,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     private MatchingFieldValidator field_o;
     private boolean field_s;
 
-    final static void a(int param0, int param1, int param2, WorldObject param3) {
+    final static void checkEffectDrawGuard(int param0, int param1, int param2, WorldObject param3) {
         try {
           int var4_int = 5 % ((89 - param1) / 34);
         } catch (RuntimeException runtimeException) {
@@ -194,7 +194,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                   var39Lifetime2.field_i == 125 &&
                   var19 < 5) {
                   var5.field_c = ProxySocketFactory.getHeadingBetweenPoints((double)var10, (double)LabeledWidgetContainer.field_E.field_e, 16, (double)var11, (double)LabeledWidgetContainer.field_E.field_g);
-                  LoginCredentials.a(81.5, 1, 37.0, true, 64);
+                  LoginCredentials.startScriptedPlayerSequence(81.5, 1, 37.0, true, 64);
                   CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
                 }
                 regionExit1: {
@@ -329,10 +329,10 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                               if (23 != var26 &&
                                 var26 != 28) {
                                 if (var26 == 24) {
-                                  MusicPatchEnvelope.a((byte) 126, var39Lifetime2, var16);
+                                  MusicPatchEnvelope.updateSpawnableEnemyState((byte) 126, var39Lifetime2, var16);
                                 } else {
                                   if (var26 == 2) {
-                                    MissionMusicFader.a(var23, var15_ref_oc, var10, var21, var39Lifetime2, param0 ^ -5, var11);
+                                    MissionMusicFader.applyEnemyContactDamage(var23, var15_ref_oc, var10, var21, var39Lifetime2, param0 ^ -5, var11);
                                   } else {
                                     if (var26 != 25 &&
                                       var26 != 3) {
@@ -353,7 +353,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                                                 var39Lifetime2.field_I = 10;
                                                 var39Lifetime2.field_b = true;
                                                 var39Lifetime2.field_i = 1;
-                                                var39Lifetime2.field_C = Base37AccountNames.a(-28, var39Lifetime2.field_i);
+                                                var39Lifetime2.field_C = Base37AccountNames.getAttackIntervalForEntityType(-28, var39Lifetime2.field_i);
                                               }
                                             } else {
                                               if (var26 == 8) {
@@ -475,7 +475,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                                             }
                                           }
                                         } else {
-                                          ProxyAuthenticationRequiredException.a(var4, false, var6, var15_ref_oc, var16, var23, var40, var39Lifetime2, var21, var11, var10);
+                                          ProxyAuthenticationRequiredException.updateEnemyMovementAndAttack(var4, false, var6, var15_ref_oc, var16, var23, var40, var39Lifetime2, var21, var11, var10);
                                         }
                                       }
                                     } else {
@@ -483,7 +483,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                                         MissionSelectionAndResourceAccess.field_c == -1) {
                                         EntityMovementAndScoreRequests.updateMissionEntityMovement(-97, var13Lifetime1, param1, var40);
                                       } else {
-                                        GrowableIntArray.a(3, var39Lifetime2, var40, var6, var11, var10, var21, var5, var15_ref_oc, var23);
+                                        GrowableIntArray.updateRoamingEnemy(3, var39Lifetime2, var40, var6, var11, var10, var21, var5, var15_ref_oc, var23);
                                       }
                                     }
                                   }
@@ -598,7 +598,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                 var43.field_j.hasSameCoordinates(LabeledWidgetContainer.field_E, -126) &&
                 var17Lifetime1 < 3) {
                 MissionTrackAndProjectileSupport.field_a = 1;
-                LoginCredentials.a(19.0, 0, 32.4, true, 0);
+                LoginCredentials.startScriptedPlayerSequence(19.0, 0, 32.4, true, 0);
                 CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
                 TriangleRasterizer.field_a = true;
               }
@@ -1203,7 +1203,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (SectorCacheStore.field_e > 0 &&
             NameSuggestionsPanel.field_I != 4) {
             SectorCacheStore.field_e = SectorCacheStore.field_e - 1;
-            var6Lifetime1 = StripedProgressWidget.a((byte) 87);
+            var6Lifetime1 = StripedProgressWidget.getRankPressureLimit((byte) 87);
             if (var6Lifetime1 > RasterAndMixerState.field_g) {
               RasterAndMixerState.field_g = RasterAndMixerState.field_g + 1;
             }
@@ -1266,7 +1266,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                 VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[0]]] > 0) {
                 dupTemp$0 = BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[0]];
                 VolumeRampingMidiPcmStream.field_ib[dupTemp$0] = VolumeRampingMidiPcmStream.field_ib[dupTemp$0] - 1;
-                MouseInput.field_a[0] = AgeValidator.a(-44, VolumeRampingMidiPcmStream.field_U[0]);
+                MouseInput.field_a[0] = AgeValidator.fireSelectedWeapon(-44, VolumeRampingMidiPcmStream.field_U[0]);
                 var6Lifetime3 = VolumeRampingMidiPcmStream.field_U[0];
                 ByteArrayPoolSupport.field_i = var6Lifetime3;
               }
@@ -1274,7 +1274,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                 VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[1]]] > 0) {
                 dupTemp$1 = BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[1]];
                 VolumeRampingMidiPcmStream.field_ib[dupTemp$1] = VolumeRampingMidiPcmStream.field_ib[dupTemp$1] - 1;
-                MouseInput.field_a[1] = AgeValidator.a(-11, VolumeRampingMidiPcmStream.field_U[1]);
+                MouseInput.field_a[1] = AgeValidator.fireSelectedWeapon(-11, VolumeRampingMidiPcmStream.field_U[1]);
                 var6Lifetime3 = VolumeRampingMidiPcmStream.field_U[1];
                 ByteArrayPoolSupport.field_i = var6Lifetime3;
               }
@@ -1285,20 +1285,20 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                 if (0 < VolumeRampingMidiPcmStream.field_U[0]) {
                   if (GzipDecompressor.field_c[0] &&
                     VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[0]]] <= 0) {
-                    MouseInput.field_a[0] = AgeValidator.a(-7, 0);
+                    MouseInput.field_a[0] = AgeValidator.fireSelectedWeapon(-7, 0);
                     var6Lifetime3 = 0;
                   }
                   if (GzipDecompressor.field_c[0] &&
                     VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[0]]] > 0) {
                     dupTemp$2 = BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[0]];
                     VolumeRampingMidiPcmStream.field_ib[dupTemp$2] = VolumeRampingMidiPcmStream.field_ib[dupTemp$2] - 1;
-                    MouseInput.field_a[0] = AgeValidator.a(-25, VolumeRampingMidiPcmStream.field_U[0]);
+                    MouseInput.field_a[0] = AgeValidator.fireSelectedWeapon(-25, VolumeRampingMidiPcmStream.field_U[0]);
                     var6Lifetime3 = VolumeRampingMidiPcmStream.field_U[0];
                   }
                 } else {
                   if (GzipDecompressor.field_c[0] &&
                     WeightedObjectCache.field_j < 2) {
-                    MouseInput.field_a[0] = AgeValidator.a(FieldValidationStatus.bitwiseXor(param4, -39), 0);
+                    MouseInput.field_a[0] = AgeValidator.fireSelectedWeapon(FieldValidationStatus.bitwiseXor(param4, -39), 0);
                     if (VolumeRampingMidiPcmStream.field_U[1] == 0) {
                       MouseInput.field_a[1] = MouseInput.field_a[0];
                     }
@@ -1319,20 +1319,20 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                 if (VolumeRampingMidiPcmStream.field_U[1] > 0) {
                   if (GzipDecompressor.field_c[1] &&
                     VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[1]]] <= 0) {
-                    MouseInput.field_a[1] = AgeValidator.a(-104, 0);
+                    MouseInput.field_a[1] = AgeValidator.fireSelectedWeapon(-104, 0);
                     var6Lifetime3 = 0;
                   }
                   if (GzipDecompressor.field_c[1] &&
                     0 < VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[1]]]) {
                     dupTemp$3 = BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[1]];
                     VolumeRampingMidiPcmStream.field_ib[dupTemp$3] = VolumeRampingMidiPcmStream.field_ib[dupTemp$3] - 1;
-                    MouseInput.field_a[1] = AgeValidator.a(param4 - 105, VolumeRampingMidiPcmStream.field_U[1]);
+                    MouseInput.field_a[1] = AgeValidator.fireSelectedWeapon(param4 - 105, VolumeRampingMidiPcmStream.field_U[1]);
                     var6Lifetime3 = VolumeRampingMidiPcmStream.field_U[1];
                   }
                 } else {
                   if (GzipDecompressor.field_c[1] &&
                     WeightedObjectCache.field_j < 2) {
-                    MouseInput.field_a[1] = AgeValidator.a(-104, 0);
+                    MouseInput.field_a[1] = AgeValidator.fireSelectedWeapon(-104, 0);
                     var6Lifetime3 = 0;
                     if (VolumeRampingMidiPcmStream.field_U[0] == 0) {
                       MouseInput.field_a[0] = MouseInput.field_a[1];

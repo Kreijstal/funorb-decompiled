@@ -15,7 +15,7 @@ final class GameCanvas extends java.awt.Canvas {
     static int field_b;
     static float field_a;
 
-    final static void a(int param0, int param1, int[] param2, WorldObject param3) {
+    final static void advanceContactDamageProjectile(int param0, int param1, int[] param2, WorldObject param3) {
         int dupTemp$0 = 0;
         RuntimeException stackIn_126_0 = null;
         StringBuilder stackIn_126_1 = null;
@@ -128,7 +128,7 @@ final class GameCanvas extends java.awt.Canvas {
                             if (var9 == 20) {
                               var8.field_I = var8.field_I - 200;
                             } else {
-                              if (!(!var8.a((byte) 54))) {
+                              if (!(!var8.usesSpecialImpactHealth((byte) 54))) {
                                 var8.field_I = var8.field_I - 200;
                               }
                             }
@@ -166,7 +166,7 @@ final class GameCanvas extends java.awt.Canvas {
                           }
                         }
                       }
-                      LabeledWidgetContainer.a(var8, -29966);
+                      LabeledWidgetContainer.playEntityDefeatSound(var8, -29966);
                     }
                   }
                 }

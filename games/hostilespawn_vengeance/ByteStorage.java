@@ -109,7 +109,7 @@ abstract class ByteStorage {
                         SoftwareRasterizer.fillCircleAlpha(var2, var3, var8_ref_p.field_e * 2, var10, 128 - var8_ref_p.field_e * 4);
                         break regionExit1;
                       case 3:
-                        PcmResampler.a(var2, var8_ref_p, var3, param0 ^ 11187);
+                        PcmResampler.checkWorldEffectDrawGuard(var2, var8_ref_p, var3, param0 ^ 11187);
                         break regionExit1;
                       case 21:
                         PendingHighscoreLookup.drawMuzzleFlash(var2, var3, var8_ref_p, (byte) 107);
@@ -190,7 +190,7 @@ abstract class ByteStorage {
                                         AccountSessionSnapshot.field_m[var11].drawRotatedAroundCenterSubpixel((double)var3, (double)var2, false, var8_ref_p.field_c, 256);
                                         break regionExit1;
                                       case 13:
-                                        EmailFormatValidator.a(var2, var8_ref_p, var3, 128);
+                                        EmailFormatValidator.drawFirstRotatedEffectFrame(var2, var8_ref_p, var3, 128);
                                         break regionExit1;
                                       case 14:
                                         SpriteSheetAndEffectSupport.drawExpandingCircleEffect(var8_ref_p, var2, var3, 2);
@@ -208,7 +208,7 @@ abstract class ByteStorage {
                                   break regionExit1;
                               }
                             }
-                            ConfirmedEmailAvailabilityValidator.a(var2, -110, var3, var8_ref_p);
+                            ConfirmedEmailAvailabilityValidator.checkEffectDrawGuard(var2, -110, var3, var8_ref_p);
                             break regionExit1;
                           }
                         }

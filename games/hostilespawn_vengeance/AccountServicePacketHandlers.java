@@ -218,7 +218,7 @@ final class AccountServicePacketHandlers {
                 return stackIn_36_0;
               }
               if (99 == var9Lifetime1) {
-                GameMenuController.readPendingGameSocketBytes((byte) 33, NightmareMissionScript.c((byte) -79));
+                GameMenuController.readPendingGameSocketBytes((byte) 33, NightmareMissionScript.getEmailAvailabilityReplySize((byte) -79));
                 EmailAvailabilityRequest.field_h = new Boolean(ViewportSizingController.readAccountResponseFlag(0, AsyncUrlDownload.field_g));
                 AsyncUrlDownload.field_g.field_i = 0;
               } else {

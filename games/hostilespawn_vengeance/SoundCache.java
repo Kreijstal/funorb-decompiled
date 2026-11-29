@@ -499,14 +499,14 @@ final class SoundCache {
             } else {
               AmbientSoundLoop.drawEntityShadows((byte) -122);
             }
-            CheckboxWidget.a(var1_int, var2, var11Lifetime1, 28, var12Lifetime1, var14Lifetime1, var13Lifetime1);
+            CheckboxWidget.drawWorldTileOverlays(var1_int, var2, var11Lifetime1, 28, var12Lifetime1, var14Lifetime1, var13Lifetime1);
             NanoFrameTimer.drawSceneryLayer(var4, 0, 1, var3);
             SocketArchiveNetworkClient.drawAnimatedScenery(-15587, var1_int);
             ByteStorage.drawWorldEffects(11178);
-            PcmResampler.a(var1_int, 3);
+            PcmResampler.drawVisibleEntitiesAndLighting(var1_int, 3);
             TextFieldValidator.drawSpawnSpatterEffects(false);
             TileLightingAndSpriteDecoding.drawTerrainLighting(var11Lifetime1, 18, var12Lifetime1, var13Lifetime1, var14Lifetime1, var1_int, var2);
-            DelayedPacket.d(-114);
+            DelayedPacket.drawMissionEntryTransition(-114);
             if (null != LogoMesh.field_I) {
               MissionMap.field_A.drawCentred(LogoMesh.field_I, AchievementPagesAndMeshScratch.field_a, -8 + SpriteBase.field_d, 16772608, 0);
             }
