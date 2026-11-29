@@ -19,12 +19,12 @@ final class DiagonalTileMaskTextureOperation extends TextureOperation {
         field_w = null;
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void setEffectsVolume(boolean param0, int param1) {
         MenuBackdropState.field_c = param1;
         if (!param0) {
           return;
         }
-        DiagonalTileMaskTextureOperation.a(true, 46);
+        DiagonalTileMaskTextureOperation.setEffectsVolume(true, 46);
     }
 
     public DiagonalTileMaskTextureOperation() {
@@ -193,15 +193,15 @@ final class DiagonalTileMaskTextureOperation extends TextureOperation {
         ShapeRasterState.field_d = param0;
     }
 
-    final static void b(int param0) {
+    final static void decreaseMusicVolume(int param0) {
         int var1 = 0;
         int var1Lifetime1;
         if (VertexMesh.field_m <= 20) {
-          InvertTextureOperation.b(-19, 0);
+          InvertTextureOperation.setMusicVolume(-19, 0);
           var1 = -12 % ((40 - param0) / 47);
           return;
         }
-        InvertTextureOperation.b(-60, VertexMesh.field_m - 20);
+        InvertTextureOperation.setMusicVolume(-60, VertexMesh.field_m - 20);
         var1Lifetime1 = -12 % ((40 - param0) / 47);
     }
 

@@ -77,7 +77,7 @@ final class ArchiveIndex {
         try {
           if (param2 != 0) {
             CharSequence var6 = (CharSequence) null;
-            ArchiveIndex.a(-33, (CharSequence) null);
+            ArchiveIndex.getDisplayNameValidationError(-33, (CharSequence) null);
           }
           LevelCompletionUpdate.field_q = AccountValidationSupport.createEmailAvailabilityRequest(-121, "");
           LevelCompletionUpdate.field_q.complete(84, false);
@@ -115,7 +115,7 @@ final class ArchiveIndex {
         }
     }
 
-    final static String a(int param0, CharSequence param1) {
+    final static String getDisplayNameValidationError(int param0, CharSequence param1) {
         RuntimeException var2 = null;
         String stackIn_2_0 = null;
         String stackIn_4_0 = null;

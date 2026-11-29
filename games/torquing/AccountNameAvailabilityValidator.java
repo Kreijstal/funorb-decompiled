@@ -35,7 +35,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var5 = (CharSequence) ((Object) param1);
-          var3 = ArchiveIndex.a(0, var5);
+          var3 = ArchiveIndex.getDisplayNameValidationError(0, var5);
           if (var3 != null) {
             stackIn_3_0 = var3;
             return stackIn_3_0;
@@ -331,7 +331,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param1);
-          if (!RadialSelectorWidget.a(-21369, var4)) {
+          if (!RadialSelectorWidget.isValidDisplayNameWithStandardSpacing(-21369, var4)) {
             stackIn_3_0 = VerticalCoordinateTextureOperation.field_u;
             return stackIn_3_0;
           }

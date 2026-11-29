@@ -85,7 +85,7 @@ final class DialogHostState {
             var3_int = 1;
             if (param0 == 10) {
               var3_int = 0;
-              CacheEntry.d((byte) -77);
+              CacheEntry.showDisplayNameSelection((byte) -77);
             }
             if (var3_int != 0) {
               if (LruNodeCache.field_f) {
@@ -121,7 +121,7 @@ final class DialogHostState {
         }
     }
 
-    final static boolean b(boolean param0) {
+    final static boolean isValidatingAccountName(boolean param0) {
         if (param0) {
           return Model.field_o == ByteArrayPoolSupport.field_b ? true : false;
         }

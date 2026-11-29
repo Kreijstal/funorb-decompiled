@@ -50,7 +50,7 @@ final class CrossedWaveMaskTextureOperation extends TextureOperation {
           return;
         }
         String var2 = (String) null;
-        CrossedWaveMaskTextureOperation.a((String) null, 60, (String) null);
+        CrossedWaveMaskTextureOperation.containsTextOrReverseIgnoringNeedleUnderscores((String) null, 60, (String) null);
         field_x = null;
         field_s = null;
         field_E = null;
@@ -268,7 +268,7 @@ final class CrossedWaveMaskTextureOperation extends TextureOperation {
         }
     }
 
-    final static boolean a(String param0, int param1, String param2) {
+    final static boolean containsTextOrReverseIgnoringNeedleUnderscores(String param0, int param1, String param2) {
         String var3 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;

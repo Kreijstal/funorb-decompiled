@@ -287,13 +287,13 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         if (param0 <= 119) {
           this.handleKey(23, (UiWidget) null, 'ﾚ', -1);
           if (this.canSubmitDisplayName(true)) {
-            RichTextLayout.a((byte) -21, this.field_H.text);
+            RichTextLayout.beginLoginWithSelectedDisplayName((byte) -21, this.field_H.text);
             return;
           }
           return;
         }
         if (this.canSubmitDisplayName(true)) {
-          RichTextLayout.a((byte) -21, this.field_H.text);
+          RichTextLayout.beginLoginWithSelectedDisplayName((byte) -21, this.field_H.text);
           return;
         }
     }

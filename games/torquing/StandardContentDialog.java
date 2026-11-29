@@ -9,7 +9,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
     static int field_bb;
     static int field_Z;
 
-    final static DelayedPcmStream a(int param0, byte param1, PcmStream param2) {
+    final static DelayedPcmStream createDelayedPcmStream(int param0, byte param1, PcmStream param2) {
         RuntimeException var3 = null;
         DelayedPcmStream stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

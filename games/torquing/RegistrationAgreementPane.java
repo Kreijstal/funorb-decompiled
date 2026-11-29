@@ -153,17 +153,17 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
             return;
           }
           if (param2 == 0) {
-            CacheEntry.a("terms.ws", (byte) 31);
+            CacheEntry.queueBrowserPage("terms.ws", (byte) 31);
             return;
           }
           if (1 == param2) {
-            CacheEntry.a("privacy.ws", (byte) 31);
+            CacheEntry.queueBrowserPage("privacy.ws", (byte) 31);
             return;
           }
           if (2 != param2) {
             return;
           }
-          CacheEntry.a("conduct.ws", (byte) 31);
+          CacheEntry.queueBrowserPage("conduct.ws", (byte) 31);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

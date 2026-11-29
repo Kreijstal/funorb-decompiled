@@ -8,21 +8,21 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
     static Sprite[] field_h;
     static IndexedSprite field_k;
 
-    final static void a(int param0) {
+    final static void increaseEffectsVolume(int param0) {
         if (param0 < 26) {
           field_j = (String) null;
           if (MenuBackdropState.field_c < 140) {
-            DiagonalTileMaskTextureOperation.a(false, 20 + MenuBackdropState.field_c);
+            DiagonalTileMaskTextureOperation.setEffectsVolume(false, 20 + MenuBackdropState.field_c);
             return;
           }
-          DiagonalTileMaskTextureOperation.a(false, 160);
+          DiagonalTileMaskTextureOperation.setEffectsVolume(false, 160);
           return;
         }
         if (MenuBackdropState.field_c < 140) {
-          DiagonalTileMaskTextureOperation.a(false, 20 + MenuBackdropState.field_c);
+          DiagonalTileMaskTextureOperation.setEffectsVolume(false, 20 + MenuBackdropState.field_c);
           return;
         }
-        DiagonalTileMaskTextureOperation.a(false, 160);
+        DiagonalTileMaskTextureOperation.setEffectsVolume(false, 160);
     }
 
     public static void clearDeclaredStaticReferences(boolean param0) {

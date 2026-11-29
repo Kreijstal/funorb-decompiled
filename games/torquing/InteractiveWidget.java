@@ -162,13 +162,13 @@ class InteractiveWidget extends UiWidget {
         }
     }
 
-    final static void h(int param0) {
+    final static void enterReconnectLoginStage(int param0) {
         if (CachedTextureProvider.field_i == 10) {
-          LoginCredentialKind.a(114);
+          LoginCredentialKind.beginReconnectLogin(114);
           CachedTextureProvider.field_i = 11;
         } else {
           if (!ShapeRasterTextureOperation.h((byte) 124)) {
-            LoginCredentialKind.a(114);
+            LoginCredentialKind.beginReconnectLogin(114);
             CachedTextureProvider.field_i = 11;
           }
         }
@@ -266,7 +266,7 @@ class InteractiveWidget extends UiWidget {
             var5 = 15 / ((param1 - 64) / 33);
             var6 = ColorCacheRow.validateEmailLocalPart(var3, (byte) -10);
             if (var6 == null) {
-              return SoundCache.a((byte) -97, var4);
+              return SoundCache.validateEmailDomain((byte) -97, var4);
             }
             stackIn_11_0 = var6;
             return stackIn_11_0;

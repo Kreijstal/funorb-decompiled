@@ -81,7 +81,7 @@ abstract class TextLayout {
         return this.field_c.length;
     }
 
-    final static int a(AccountIdentifierState param0, byte param1, AccountIdentifierState param2) {
+    final static int pollAccountDetailsValidation(AccountIdentifierState param0, byte param1, AccountIdentifierState param2) {
         RuntimeException var3 = null;
         AccountIdentifierState var4 = null;
         String var5 = null;
@@ -95,7 +95,7 @@ abstract class TextLayout {
         try {
           if (param1 != 75) {
             var4 = (AccountIdentifierState) null;
-            TextLayout.a((AccountIdentifierState) null, (byte) 17, (AccountIdentifierState) null);
+            TextLayout.pollAccountDetailsValidation((AccountIdentifierState) null, (byte) 17, (AccountIdentifierState) null);
           }
           var5 = (String) null;
           stackIn_3_0 = LabeledWidgetContainer.pollAccountCreationOrValidation(param2, (String) null, -25978, param0, 0, false, 0);

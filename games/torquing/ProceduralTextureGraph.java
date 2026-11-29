@@ -8,7 +8,7 @@ final class ProceduralTextureGraph extends DualLinkNode {
     static String field_r;
     private TextureOperation field_u;
 
-    final static boolean a(int param0) {
+    final static boolean getAccountCreationConsent(int param0) {
         int var1 = -8 % ((-70 - param0) / 35);
         return SpriteBase.field_i;
     }

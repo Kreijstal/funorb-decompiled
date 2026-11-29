@@ -7,11 +7,11 @@ final class InvertTextureOperation extends TextureOperation {
     static int field_t;
     static String[] field_s;
 
-    final static void a(boolean param0, byte param1, boolean param2) {
+    final static void openLoginFormWithOptions(boolean param0, byte param1, boolean param2) {
         String var4 = (String) null;
         IntHashTable.showLoginForm(param0, (String) null, param2, 4805);
         if (param1 != 126) {
-          InvertTextureOperation.a(false, (byte) -96, true);
+          InvertTextureOperation.openLoginFormWithOptions(false, (byte) -96, true);
         }
     }
 
@@ -46,7 +46,7 @@ final class InvertTextureOperation extends TextureOperation {
         return (int[][]) null;
     }
 
-    final static void b(int param0, int param1) {
+    final static void setMusicVolume(int param0, int param1) {
         if (param1 == VertexMesh.field_m) {
           return;
         }
@@ -54,7 +54,7 @@ final class InvertTextureOperation extends TextureOperation {
         if (ClientMusicState.field_c != null) {
           ClientMusicState.field_c.setMasterVolume(64 * param1 / 160);
           if (param0 > -11) {
-            InvertTextureOperation.b(-97, 25);
+            InvertTextureOperation.setMusicVolume(-97, 25);
             return;
           }
           return;
@@ -62,7 +62,7 @@ final class InvertTextureOperation extends TextureOperation {
         if (param0 <= -11) {
           return;
         }
-        InvertTextureOperation.b(-97, 25);
+        InvertTextureOperation.setMusicVolume(-97, 25);
     }
 
     final int[] getMonochromeRow(byte param0, int param1) {
@@ -112,7 +112,7 @@ final class InvertTextureOperation extends TextureOperation {
           if (param1 == 35) {
             return;
           }
-          InvertTextureOperation.b(-102, -67);
+          InvertTextureOperation.setMusicVolume(-102, -67);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

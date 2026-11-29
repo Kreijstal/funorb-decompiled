@@ -751,7 +751,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    final static boolean a(boolean param0, String param1) {
+    final static boolean containsNonAsciiAlphanumeric(boolean param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -782,7 +782,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             stackIn_16_0 = param0;
           }
           if (!stackIn_16_0) {
-            GameApplet.a(true, (String) null);
+            GameApplet.containsNonAsciiAlphanumeric(true, (String) null);
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -489,7 +489,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
                   if (!this.field_F) {
                     ColorCacheRow.a((byte) -110);
                   } else {
-                    VertexMesh.b((byte) 105);
+                    VertexMesh.showGuestPlayConfirmation((byte) 105);
                   }
                 }
               }

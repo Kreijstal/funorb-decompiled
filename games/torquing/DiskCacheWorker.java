@@ -117,7 +117,7 @@ final class DiskCacheWorker implements Runnable {
     public static void a(int param0) {
         field_d = null;
         if (param0 != 2) {
-          DiskCacheWorker.a(-15, 'y');
+          DiskCacheWorker.isAllowedDisplayNameCharacter(-15, 'y');
         }
     }
 
@@ -243,7 +243,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAllowedDisplayNameCharacter(int param0, char param1) {
         if (Character.isISOControl(param1)) {
           return false;
         }

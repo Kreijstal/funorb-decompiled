@@ -2258,35 +2258,35 @@ final class MenuScreen {
                 (decompiledFrameRemainder1)) {
                 var6 = MenuBackdropState.field_c;
                 if (this.field_a.isHomePressed((byte) 110)) {
-                  DiagonalTileMaskTextureOperation.a(false, 0);
+                  DiagonalTileMaskTextureOperation.setEffectsVolume(false, 0);
                 }
                 if (this.field_a.isEndPressed((byte) 106)) {
-                  DiagonalTileMaskTextureOperation.a(false, 160);
+                  DiagonalTileMaskTextureOperation.setEffectsVolume(false, 160);
                 }
                 if (this.field_a.isPointerHeld((byte) -116)) {
                   var7_intLifetime2 = NoisePermutationEntry.field_t + (-152 - EmailValidationError.field_b[this.field_h]);
                   if (var7_intLifetime2 > 0) {
                     if (var7_intLifetime2 >= 160) {
-                      DiagonalTileMaskTextureOperation.a(false, 160);
+                      DiagonalTileMaskTextureOperation.setEffectsVolume(false, 160);
                       if (var11 != 0) {
-                        DiagonalTileMaskTextureOperation.a(false, var7_intLifetime2);
-                        DiagonalTileMaskTextureOperation.a(false, 0);
+                        DiagonalTileMaskTextureOperation.setEffectsVolume(false, var7_intLifetime2);
+                        DiagonalTileMaskTextureOperation.setEffectsVolume(false, 0);
                       }
                     } else {
-                      DiagonalTileMaskTextureOperation.a(false, var7_intLifetime2);
+                      DiagonalTileMaskTextureOperation.setEffectsVolume(false, var7_intLifetime2);
                       if (var11 != 0) {
-                        DiagonalTileMaskTextureOperation.a(false, 0);
+                        DiagonalTileMaskTextureOperation.setEffectsVolume(false, 0);
                       }
                     }
                   } else {
-                    DiagonalTileMaskTextureOperation.a(false, 0);
+                    DiagonalTileMaskTextureOperation.setEffectsVolume(false, 0);
                   }
                 }
                 if (this.field_a.isLeftPressed((byte) 123)) {
-                  HashNoiseTextureOperation.b(69);
+                  HashNoiseTextureOperation.decreaseEffectsVolume(69);
                 }
                 if (this.field_a.isRightPressed(7632)) {
-                  AlternateUsernameLoginCredentials.a(123);
+                  AlternateUsernameLoginCredentials.increaseEffectsVolume(123);
                 }
                 if (var6 == MenuBackdropState.field_c) {
                   break regionExit2;
@@ -2305,37 +2305,37 @@ final class MenuScreen {
               }
               if (decompiledFrameRemainder1) {
                 if (this.field_a.isHomePressed((byte) -116)) {
-                  InvertTextureOperation.b(-47, 0);
+                  InvertTextureOperation.setMusicVolume(-47, 0);
                 }
                 if (this.field_a.isEndPressed((byte) 106)) {
-                  InvertTextureOperation.b(-82, 160);
+                  InvertTextureOperation.setMusicVolume(-82, 160);
                 }
                 if (this.field_a.isPointerHeld((byte) -116)) {
                   var7_intLifetime1 = NoisePermutationEntry.field_t - 152 - EmailValidationError.field_b[this.field_h];
                   if (0 < var7_intLifetime1) {
                     if (var7_intLifetime1 >= 160) {
-                      InvertTextureOperation.b(-94, 160);
+                      InvertTextureOperation.setMusicVolume(-94, 160);
                       if (var11 != 0) {
-                        InvertTextureOperation.b(-17, var7_intLifetime1);
-                        InvertTextureOperation.b(-116, 0);
+                        InvertTextureOperation.setMusicVolume(-17, var7_intLifetime1);
+                        InvertTextureOperation.setMusicVolume(-116, 0);
                       }
                     } else {
-                      InvertTextureOperation.b(-17, var7_intLifetime1);
+                      InvertTextureOperation.setMusicVolume(-17, var7_intLifetime1);
                       if (var11 != 0) {
-                        InvertTextureOperation.b(-116, 0);
+                        InvertTextureOperation.setMusicVolume(-116, 0);
                       }
                     }
                   } else {
-                    InvertTextureOperation.b(-116, 0);
+                    InvertTextureOperation.setMusicVolume(-116, 0);
                   }
                 }
                 if (this.field_a.isLeftPressed((byte) 41)) {
-                  DiagonalTileMaskTextureOperation.b(115);
+                  DiagonalTileMaskTextureOperation.decreaseMusicVolume(115);
                 }
                 if (!this.field_a.isRightPressed(7632)) {
                   break regionExit2;
                 }
-                FramedPanelLayer.d(117);
+                FramedPanelLayer.increaseMusicVolume(117);
                 if (var11 == 0) {
                   break regionExit2;
                 }
@@ -2628,13 +2628,13 @@ final class MenuScreen {
                     stackIn_71_2 = (AchievementUnlockState.field_b != 0);
                     stackIn_73_3 = param0 ^ 95;
                     stackIn_74_4 = (FixedPointTrigSupport.field_b.field_L != 0);
-                    ((PalettedBitmapFont) (Object) stackIn_67_0).drawCentred(FullscreenFocusCanvas.a(stackIn_68_1, stackIn_71_2, stackIn_73_3, stackIn_74_4), 321, 280 + MeshVertexNormal.field_c.field_x + 1, 0, -1);
+                    ((PalettedBitmapFont) (Object) stackIn_67_0).drawCentred(FullscreenFocusCanvas.getSaveResultsSignInPrompt(stackIn_68_1, stackIn_71_2, stackIn_73_3, stackIn_74_4), 321, 280 + MeshVertexNormal.field_c.field_x + 1, 0, -1);
                     stackIn_76_0 = CubicCurveRasterizer.field_c;
                     stackIn_77_1 = (0 != FixedPointTrigSupport.field_b.field_s);
                     stackIn_79_2 = 2;
                     stackIn_80_3 = (FixedPointTrigSupport.field_b.field_L != 0);
                     stackIn_83_4 = (AchievementUnlockState.field_b != 0);
-                    ((PalettedBitmapFont) (Object) stackIn_76_0).drawCentred(BrickPatternTextureOperation.a(stackIn_77_1, stackIn_79_2, stackIn_80_3, stackIn_83_4), 321, 329 + MeshVertexNormal.field_c.field_x, 0, -1);
+                    ((PalettedBitmapFont) (Object) stackIn_76_0).drawCentred(BrickPatternTextureOperation.getDiscardResultsPromptSuffix(stackIn_77_1, stackIn_79_2, stackIn_80_3, stackIn_83_4), 321, 329 + MeshVertexNormal.field_c.field_x, 0, -1);
                     if (var8 == 0) {
                       break regionExit1;
                     }

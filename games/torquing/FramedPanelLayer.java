@@ -10,12 +10,12 @@ final class FramedPanelLayer extends MenuLayer {
     private int field_g;
     static int field_i;
 
-    final static void d(int param0) {
+    final static void increaseMusicVolume(int param0) {
         if (param0 >= 37) {
           if (VertexMesh.field_m < 140) {
-            InvertTextureOperation.b(-36, VertexMesh.field_m + 20);
+            InvertTextureOperation.setMusicVolume(-36, VertexMesh.field_m + 20);
           } else {
-            InvertTextureOperation.b(-108, 160);
+            InvertTextureOperation.setMusicVolume(-108, 160);
           }
           return;
         }

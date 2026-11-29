@@ -20,7 +20,7 @@ final class BrickPatternTextureOperation extends TextureOperation {
     private int field_u;
     private int field_x;
 
-    final static String a(boolean param0, int param1, boolean param2, boolean param3) {
+    final static String getDiscardResultsPromptSuffix(boolean param0, int param1, boolean param2, boolean param3) {
         int var4 = 0;
         if (param3) {
           var4 += 4;
@@ -99,7 +99,7 @@ final class BrickPatternTextureOperation extends TextureOperation {
     final void postDecode(byte param0) {
         this.buildBrickPattern(false);
         if (param0 < 123) {
-          BrickPatternTextureOperation.a(true, -8, false, false);
+          BrickPatternTextureOperation.getDiscardResultsPromptSuffix(true, -8, false, false);
         }
     }
 

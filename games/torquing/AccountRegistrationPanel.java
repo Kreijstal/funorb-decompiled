@@ -103,14 +103,14 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         var6 = Torquing.field_u;
         try {
           if (0 == param2) {
-            CacheEntry.a("terms.ws", (byte) 31);
+            CacheEntry.queueBrowserPage("terms.ws", (byte) 31);
           } else {
             if (1 != param2) {
               if (param2 == 2) {
-                CacheEntry.a("conduct.ws", (byte) 31);
+                CacheEntry.queueBrowserPage("conduct.ws", (byte) 31);
               }
             } else {
-              CacheEntry.a("privacy.ws", (byte) 31);
+              CacheEntry.queueBrowserPage("privacy.ws", (byte) 31);
             }
           }
           if (param0 >= 106) {
@@ -600,7 +600,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
               discarded$2 = this.submitRegistration(-1);
             }
           } else {
-            VertexMesh.b((byte) 105);
+            VertexMesh.showGuestPlayConfirmation((byte) 105);
           }
           if (param0 < -85) {
             return;

@@ -54,7 +54,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         }
     }
 
-    final static String a(boolean param0, boolean param1, int param2, boolean param3) {
+    final static String getSaveResultsSignInPrompt(boolean param0, boolean param1, int param2, boolean param3) {
         int var4;
         var4 = 0;
         if (param1) {

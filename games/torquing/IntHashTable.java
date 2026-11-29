@@ -274,7 +274,7 @@ final class IntHashTable {
         }
     }
 
-    final static EmailValidationError a(int param0, String param1) {
+    final static EmailValidationError getNumericEmailDomainLabelError(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -737,7 +737,7 @@ final class IntHashTable {
         try {
           field_f = null;
           if (param0 <= 3) {
-            IntHashTable.a(56, (String) null);
+            IntHashTable.getNumericEmailDomainLabelError(56, (String) null);
           }
           field_e = null;
           field_d = null;
@@ -751,7 +751,7 @@ final class IntHashTable {
         }
     }
 
-    final static int a(int param0, int param1, boolean param2, int param3) {
+    final static int pollAccountAction(int param0, int param1, boolean param2, int param3) {
         RuntimeException var4 = null;
         int stackIn_4_0 = 0;
         RuntimeException decompiledCaughtException = null;

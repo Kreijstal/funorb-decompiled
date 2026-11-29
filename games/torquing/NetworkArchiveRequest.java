@@ -41,7 +41,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         }
     }
 
-    final static int d(byte param0) {
+    final static int getPointerIdleTicks(byte param0) {
         if (param0 != -97) {
           String var2 = (String) null;
           NetworkArchiveRequest.findIgnoredContactByName((String) null, -50);

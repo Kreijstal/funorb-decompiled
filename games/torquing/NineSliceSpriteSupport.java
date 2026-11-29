@@ -78,7 +78,7 @@ final class NineSliceSpriteSupport {
             var15 = var11 - var9;
             if (param2 != 71) {
               var23 = (String) null;
-              NineSliceSpriteSupport.a(true, (String) null, (String) null);
+              NineSliceSpriteSupport.containsTextOrReverseIgnoringHaystackUnderscores(true, (String) null, (String) null);
             }
             var16 = var12;
             var17 = var13;
@@ -252,7 +252,7 @@ final class NineSliceSpriteSupport {
         field_c = null;
     }
 
-    final static boolean a(boolean param0, String param1, String param2) {
+    final static boolean containsTextOrReverseIgnoringHaystackUnderscores(boolean param0, String param1, String param2) {
         String var3 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;

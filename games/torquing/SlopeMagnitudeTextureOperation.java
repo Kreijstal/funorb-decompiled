@@ -459,12 +459,12 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
         return var17;
     }
 
-    final static void a(String param0, int param1) {
+    final static void setRequestedDisplayName(String param0, int param1) {
         try {
           NormalMapTextureOperation.field_u = param0;
           if (param1 != 390) {
             String var3 = (String) null;
-            SlopeMagnitudeTextureOperation.a((String) null, 6);
+            SlopeMagnitudeTextureOperation.setRequestedDisplayName((String) null, 6);
           }
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "wb.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

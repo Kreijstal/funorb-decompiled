@@ -15,7 +15,7 @@ final class QuickChatParameterKind {
         throw new IllegalStateException();
     }
 
-    final static int b(int param0) {
+    final static int getKeyboardIdleTicks(int param0) {
         int var1 = -3 % ((64 - param0) / 36);
         return ConstantColorTextureOperation.field_w;
     }

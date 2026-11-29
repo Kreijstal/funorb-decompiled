@@ -8,7 +8,7 @@ final class ArchiveFileKeyRequest extends IntrusiveNode {
     int field_k;
 
     final static void showLoginScreen(boolean param0, int param1) {
-        InvertTextureOperation.a(param0, (byte) 126, false);
+        InvertTextureOperation.openLoginFormWithOptions(param0, (byte) 126, false);
         int var2 = -19 / ((28 - param1) / 43);
     }
 

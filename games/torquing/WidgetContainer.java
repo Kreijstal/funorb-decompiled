@@ -9,7 +9,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
     IntrusiveDeque children;
     static int field_x;
 
-    final static void a(String param0, byte param1) {
+    final static void handleCountryListResponse(String param0, byte param1) {
         try {
           if (param1 >= -71) {
             field_x = 53;
@@ -546,7 +546,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
     public static void f(byte param0) {
         if (param0 != 2) {
           String var2 = (String) null;
-          WidgetContainer.a((String) null, (byte) -33);
+          WidgetContainer.handleCountryListResponse((String) null, (byte) -33);
         }
         field_A = null;
     }

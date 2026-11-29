@@ -55,7 +55,7 @@ final class StripePatternTextureOperation extends TextureOperation {
         if (param0 >= -51) {
           return (AccountIdentifierState) null;
         }
-        return new AccountIdentifierState(VertexMesh.d((byte) -77), WavePatternTextureOperation.b(2));
+        return new AccountIdentifierState(VertexMesh.getActiveAccountIdentifier((byte) -77), WavePatternTextureOperation.isAccountNameInputIncomplete(2));
     }
 
     final static void drawTintedHorizontalThreeSlice(int param0, int param1, int param2, boolean param3, int param4, Sprite[] param5) {

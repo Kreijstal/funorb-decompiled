@@ -126,14 +126,14 @@ final class ContactCandidateSupport {
         }
     }
 
-    final static String a(int param0) {
+    final static String readPendingBrowserUrl(int param0) {
         if (param0 <= 100) {
           return (String) null;
         }
         return ScaledVectorShape.field_d.readString((byte) 118);
     }
 
-    final static int b(int param0) {
+    final static int getAccountResponseFlagByteCount(int param0) {
         int var1 = -85 / ((-34 - param0) / 58);
         return 1;
     }

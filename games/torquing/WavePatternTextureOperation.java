@@ -159,11 +159,11 @@ final class WavePatternTextureOperation extends TextureOperation {
         return Level.openIndexedResourceArchive(false, param0, param3, 8505, param4, param1);
     }
 
-    final static boolean b(int param0) {
+    final static boolean isAccountNameInputIncomplete(int param0) {
         if (param0 == 2) {
           return !LevelCompletionUpdate.field_q.isComplete(484) ? true : false;
         }
-        WavePatternTextureOperation.b(107);
+        WavePatternTextureOperation.isAccountNameInputIncomplete(107);
         return !LevelCompletionUpdate.field_q.isComplete(484) ? true : false;
     }
 

@@ -198,7 +198,7 @@ final class ClientMusicState {
         RuntimeException var3_ref = null;
         var5 = Torquing.field_u;
         try {
-          var3 = GrayscaleTintTextureOperation.a(param2, 23, param1);
+          var3 = GrayscaleTintTextureOperation.getDisplayNameFormatError(param2, 23, param1);
           if (param0 >= -92) {
             field_a = (String) null;
           }
@@ -211,7 +211,7 @@ final class ClientMusicState {
             if (var4 >= param1.length()) {
               return null;
             }
-            if (DiskCacheWorker.a(-112, param1.charAt(var4))) {
+            if (DiskCacheWorker.isAllowedDisplayNameCharacter(-112, param1.charAt(var4))) {
               var4++;
               continue;
             }

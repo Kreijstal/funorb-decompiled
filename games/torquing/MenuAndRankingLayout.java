@@ -58,7 +58,7 @@ final class MenuAndRankingLayout {
         field_a = null;
     }
 
-    final static boolean a(CharSequence param0, byte param1, boolean param2) {
+    final static boolean isValidDisplayName(CharSequence param0, byte param1, boolean param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -69,19 +69,19 @@ final class MenuAndRankingLayout {
         RuntimeException decompiledCaughtException = null;
         var4 = Torquing.field_u;
         try {
-          if (!ProgressMessageDialog.a(param0, param2, (byte) 67)) {
+          if (!ProgressMessageDialog.hasValidDisplayNameStructure(param0, param2, (byte) 67)) {
             return false;
           }
           var3_int = 0;
           if (param1 < 97) {
             var5 = (CharSequence) null;
-            MenuAndRankingLayout.a((CharSequence) null, (byte) 7, true);
+            MenuAndRankingLayout.isValidDisplayName((CharSequence) null, (byte) 7, true);
           }
           while (true) {
             if (var3_int >= param0.length()) {
               return true;
             }
-            if (DiskCacheWorker.a(47, param0.charAt(var3_int))) {
+            if (DiskCacheWorker.isAllowedDisplayNameCharacter(47, param0.charAt(var3_int))) {
               var3_int++;
               continue;
             }

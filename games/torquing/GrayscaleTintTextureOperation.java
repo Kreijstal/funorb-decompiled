@@ -15,7 +15,7 @@ final class GrayscaleTintTextureOperation extends TextureOperation {
         this.field_u = 4096;
     }
 
-    final static String a(boolean param0, int param1, CharSequence param2) {
+    final static String getDisplayNameFormatError(boolean param0, int param1, CharSequence param2) {
         int var6 = 0;
         String stackIn_3_0 = null;
         String stackIn_8_0 = null;

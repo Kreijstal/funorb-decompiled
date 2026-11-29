@@ -20,7 +20,7 @@ final class AppletHostSupport {
         return (java.awt.Container) ((Object) AppletContextSupport.getCurrentApplet(9));
     }
 
-    final static String a(CharSequence param0, int param1) {
+    final static String normalizeRegistrationPassword(CharSequence param0, int param1) {
         int var4 = 0;
         int var2_int = 0;
         char[] var3 = null;

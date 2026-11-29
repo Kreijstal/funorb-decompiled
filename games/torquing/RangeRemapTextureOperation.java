@@ -59,7 +59,7 @@ final class RangeRemapTextureOperation extends TextureOperation {
         this.field_y = 2048;
     }
 
-    final static void a(boolean param0) {
+    final static void openSessionLoginForm(boolean param0) {
         if (!DottedFocusRenderer.field_h) {
           throw new IllegalStateException();
         }

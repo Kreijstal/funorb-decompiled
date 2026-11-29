@@ -114,7 +114,7 @@ final class DirectionalLightingTextureOperation extends TextureOperation {
         }
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void applyAccountIdentifierResponseFlag(int param0, boolean param1) {
         LevelCompletionUpdate.field_q.complete(91, param1);
         if (param0 != -2) {
           field_y = (boolean[]) null;
@@ -124,7 +124,7 @@ final class DirectionalLightingTextureOperation extends TextureOperation {
     public static void d(int param0) {
         field_u = null;
         if (param0 > -8) {
-          DirectionalLightingTextureOperation.a(-69, false);
+          DirectionalLightingTextureOperation.applyAccountIdentifierResponseFlag(-69, false);
           field_y = null;
           field_s = null;
           return;

@@ -138,7 +138,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               ContactImpulseSolver.field_c.writePrefixedString(var15, (byte) -72);
               ContactImpulseSolver.field_c.writePrefixedString(var8, (byte) -72);
               var17 = (CharSequence) ((Object) param1);
-              ContactImpulseSolver.field_c.writePrefixedString(AppletHostSupport.a(var17, 109), (byte) -72);
+              ContactImpulseSolver.field_c.writePrefixedString(AppletHostSupport.normalizeRegistrationPassword(var17, 109), (byte) -72);
               ContactImpulseSolver.field_c.writeShort(param6, 109);
               ContactImpulseSolver.field_c.writeByte(90, param4);
               ContactImpulseSolver.field_c.writeByte(90, var9);
@@ -201,7 +201,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 return stackIn_36_0;
               }
               if (var9Lifetime1 == 99) {
-                BufferedSocket.pollPacketBytes(ContactCandidateSupport.b(-92), param2 ^ -25978);
+                BufferedSocket.pollPacketBytes(ContactCandidateSupport.getAccountResponseFlagByteCount(-92), param2 ^ -25978);
                 FootballSkinMesh.field_T = new Boolean(NetworkArchiveRequest.readBooleanByte(ScaledVectorShape.field_d, 28066));
                 ScaledVectorShape.field_d.position = 0;
               } else {

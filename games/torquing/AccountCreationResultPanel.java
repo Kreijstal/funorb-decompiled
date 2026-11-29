@@ -21,7 +21,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           this.onWidgetActivated((byte) 95, (InteractiveWidget) null, 85, -55, 97);
         }
         if (this.field_gb) {
-          InvertTextureOperation.a(false, (byte) 126, true);
+          InvertTextureOperation.openLoginFormWithOptions(false, (byte) 126, true);
           return;
         }
         try {

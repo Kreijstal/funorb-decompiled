@@ -82,7 +82,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           return OutgoingPacketState.buildBorderedNineSliceSprites((byte) -63, 1, 1, 1, param3, 3, param1, param2, param0);
         }
         java.applet.Applet var6 = (java.applet.Applet) null;
-        MouseInputHandler.a(-53, (String) null, (java.applet.Applet) null);
+        MouseInputHandler.openAppletRelativePage(-53, (String) null, (java.applet.Applet) null);
         return OutgoingPacketState.buildBorderedNineSliceSprites((byte) -63, 1, 1, 1, param3, 3, param1, param2, param0);
     }
 
@@ -159,7 +159,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         }
     }
 
-    final static void a(int param0, String param1, java.applet.Applet param2) {
+    final static void openAppletRelativePage(int param0, String param1, java.applet.Applet param2) {
         try {
           java.net.URL var3 = null;
           Exception var3_ref = null;
@@ -177,7 +177,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                 return;
               }
               var3 = RankingRequest.applyAppletSessionSettingsToUrl(var3, param2, (byte) -75);
-              ClippedEllipseRasterizer.a(true, var3.toString(), param2, 3);
+              ClippedEllipseRasterizer.openExternalUrl(true, var3.toString(), param2, 3);
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

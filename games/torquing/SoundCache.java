@@ -140,7 +140,7 @@ final class SoundCache {
         }
     }
 
-    final static EmailValidationError a(byte param0, String param1) {
+    final static EmailValidationError validateEmailDomain(byte param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
@@ -183,7 +183,7 @@ final class SoundCache {
           var5 = 0;
           while (true) {
             if (var4.length <= var5) {
-              stackIn_19_0 = IntHashTable.a(4, var3[-1 + var3.length]);
+              stackIn_19_0 = IntHashTable.getNumericEmailDomainLabelError(4, var3[-1 + var3.length]);
               return stackIn_19_0;
             }
             var6 = var4[var5];

@@ -71,7 +71,7 @@ final class MeshVertexCapacitySupport {
         throw new IllegalStateException();
     }
 
-    final static boolean a(String param0, int param1, String param2) {
+    final static boolean isPasswordAllowedForUsername(String param0, int param1, String param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         RuntimeException stackIn_27_0 = null;
@@ -81,26 +81,26 @@ final class MeshVertexCapacitySupport {
         String stackIn_31_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (GameApplet.a(true, param0)) {
+          if (GameApplet.containsNonAsciiAlphanumeric(true, param0)) {
             return false;
           }
           if (GuestPlayConfirmationForm.isRepeatedCharacterString((byte) -111, param0)) {
             return false;
           }
-          if (RadialSelectorWidget.b(param0, 25326)) {
+          if (RadialSelectorWidget.hasInvalidPasswordLength(param0, 25326)) {
             return false;
           }
           if (param2.length() == 0) {
             return true;
           }
           var3_int = 89 / ((param1 - 59) / 33);
-          if (GzipDecompressor.a(true, param0, param2)) {
+          if (GzipDecompressor.containsTextOrReverse(true, param0, param2)) {
             return false;
           }
-          if (NineSliceSpriteSupport.a(true, param2, param0)) {
+          if (NineSliceSpriteSupport.containsTextOrReverseIgnoringHaystackUnderscores(true, param2, param0)) {
             return false;
           }
-          if (!CrossedWaveMaskTextureOperation.a(param2, 4096, param0)) {
+          if (!CrossedWaveMaskTextureOperation.containsTextOrReverseIgnoringNeedleUnderscores(param2, 4096, param0)) {
             return true;
           }
           return false;

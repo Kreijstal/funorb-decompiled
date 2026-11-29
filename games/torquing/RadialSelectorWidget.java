@@ -12,7 +12,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
     int field_I;
     int field_F;
 
-    final static boolean b(String param0, int param1) {
+    final static boolean hasInvalidPasswordLength(String param0, int param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
@@ -69,7 +69,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         field_H = (EmailValidationError) null;
     }
 
-    final static boolean a(int param0, CharSequence param1) {
+    final static boolean isValidDisplayNameWithStandardSpacing(int param0, CharSequence param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -80,7 +80,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           if (param0 != -21369) {
             field_H = (EmailValidationError) null;
           }
-          stackIn_3_0 = MenuAndRankingLayout.a(param1, (byte) 100, false);
+          stackIn_3_0 = MenuAndRankingLayout.isValidDisplayName(param1, (byte) 100, false);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -114,7 +114,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
               return false;
             }
             var13 = (CharSequence) null;
-            RadialSelectorWidget.a(56, (CharSequence) null);
+            RadialSelectorWidget.isValidDisplayNameWithStandardSpacing(56, (CharSequence) null);
             return false;
           }
           var8_int = param4 - this.field_G - (param1 + this.x);

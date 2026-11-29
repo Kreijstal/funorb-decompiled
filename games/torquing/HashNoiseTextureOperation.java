@@ -46,14 +46,14 @@ final class HashNoiseTextureOperation extends TextureOperation {
         return -((1376312589 + (var4 * var4 * 15731 + 789221) * var4 & 2147483647) / 262144) + 4096;
     }
 
-    final static void b(int param0) {
+    final static void decreaseEffectsVolume(int param0) {
         if (param0 <= 8) {
           field_x = -106;
         }
         if (MenuBackdropState.field_c <= 20) {
-          DiagonalTileMaskTextureOperation.a(false, 0);
+          DiagonalTileMaskTextureOperation.setEffectsVolume(false, 0);
         } else {
-          DiagonalTileMaskTextureOperation.a(false, MenuBackdropState.field_c - 20);
+          DiagonalTileMaskTextureOperation.setEffectsVolume(false, MenuBackdropState.field_c - 20);
         }
     }
 

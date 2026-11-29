@@ -1945,7 +1945,7 @@ public final class Torquing extends NetworkGameClient {
                 PacketReceiveState.field_b = PacketReceiveState.field_b + 1;
                 if (32 == fieldTemp$2) {
                   if (MenuBackdropState.isMenuOverlayVisible(160)) {
-                    RangeRemapTextureOperation.a(true);
+                    RangeRemapTextureOperation.openSessionLoginForm(true);
                   } else {
                     IntrusiveNodeHashTable.returnToLoginScreen(-124);
                   }
@@ -2005,7 +2005,7 @@ public final class Torquing extends NetworkGameClient {
             var3Lifetime2 = this.reconnectAndResendRequests(118);
             if (var3Lifetime2 == 2 && (SpriteBase.field_h != -1 ||
               NineSliceSprite.field_c != -1)) {
-              InteractiveWidget.h(-122);
+              InteractiveWidget.enterReconnectLoginStage(-122);
               return;
             }
           }

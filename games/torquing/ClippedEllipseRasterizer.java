@@ -119,7 +119,7 @@ final class ClippedEllipseRasterizer {
         }
     }
 
-    final static void a(boolean param0, String param1, java.applet.Applet param2, int param3) {
+    final static void openExternalUrl(boolean param0, String param1, java.applet.Applet param2, int param3) {
         try {
           java.net.MalformedURLException var4 = null;
           RuntimeException var4_ref = null;
@@ -141,7 +141,7 @@ final class ClippedEllipseRasterizer {
                 return;
               }
               var5 = (java.applet.Applet) null;
-              ClippedEllipseRasterizer.a(false, (String) null, (java.applet.Applet) null, -43);
+              ClippedEllipseRasterizer.openExternalUrl(false, (String) null, (java.applet.Applet) null, -43);
               return;
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

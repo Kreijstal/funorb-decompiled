@@ -17,7 +17,7 @@ abstract class CacheEntry extends DualLinkNode {
         this.field_t = param0;
     }
 
-    final static void d(byte param0) {
+    final static void showDisplayNameSelection(byte param0) {
         if (IsaacCipher.field_m != null) {
           IsaacCipher.field_m.closeDialog(true);
         }
@@ -30,7 +30,7 @@ abstract class CacheEntry extends DualLinkNode {
         MandelbrotTextureOperation.field_x.replaceContent(UnderlinedTextRenderer.field_g, 33);
     }
 
-    final static void a(String param0, byte param1) {
+    final static void queueBrowserPage(String param0, byte param1) {
         try {
           if (param1 != 31) {
             field_r = (ProgressDialog) null;

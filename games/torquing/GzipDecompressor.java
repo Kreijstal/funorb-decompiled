@@ -10,7 +10,7 @@ final class GzipDecompressor {
     private java.util.zip.Inflater field_d;
     static boolean field_a;
 
-    final static boolean a(boolean param0, String param1, String param2) {
+    final static boolean containsTextOrReverse(boolean param0, String param1, String param2) {
         String var3 = null;
         Sprite var4 = null;
         boolean stackIn_14_0 = false;

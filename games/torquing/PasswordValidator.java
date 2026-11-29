@@ -45,11 +45,11 @@ final class PasswordValidator extends TextFieldValidator {
             this.field_n = (EditableTextField) null;
           }
           var5 = var4;
-          if (RadialSelectorWidget.b(var5, 25326)) {
+          if (RadialSelectorWidget.hasInvalidPasswordLength(var5, 25326)) {
             stackIn_8_0 = MeshTextureMappingSupport.field_b;
             return stackIn_8_0;
           }
-          if (GameApplet.a(true, var5)) {
+          if (GameApplet.containsNonAsciiAlphanumeric(true, var5)) {
             stackIn_12_0 = AchievementStateRequest.field_q;
             return stackIn_12_0;
           }
@@ -65,15 +65,15 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_33_0 = AccountValidationSupport.field_b;
             return stackIn_33_0;
           }
-          if (GzipDecompressor.a(true, var5, var6)) {
+          if (GzipDecompressor.containsTextOrReverse(true, var5, var6)) {
             stackIn_23_0 = MenuAndRankingLayout.field_a;
             return stackIn_23_0;
           }
-          if (NineSliceSpriteSupport.a(true, var6, var5)) {
+          if (NineSliceSpriteSupport.containsTextOrReverseIgnoringHaystackUnderscores(true, var6, var5)) {
             stackIn_26_0 = AchievementStateRequest.field_o;
             return stackIn_26_0;
           }
-          if (!CrossedWaveMaskTextureOperation.a(var6, 4096, var5)) {
+          if (!CrossedWaveMaskTextureOperation.containsTextOrReverseIgnoringNeedleUnderscores(var6, 4096, var5)) {
             stackIn_31_0 = MeshTextureMappingSupport.field_b;
             return stackIn_31_0;
           }
@@ -165,7 +165,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_6_0 = VerticalCoordinateTextureOperation.field_u;
             return stackIn_6_0;
           }
-          if (!MeshVertexCapacitySupport.a(var4, 18, var3)) {
+          if (!MeshVertexCapacitySupport.isPasswordAllowedForUsername(var4, 18, var3)) {
             stackIn_9_0 = VerticalCoordinateTextureOperation.field_u;
             return stackIn_9_0;
           }

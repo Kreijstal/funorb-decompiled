@@ -184,7 +184,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static boolean a(CharSequence param0, boolean param1, byte param2) {
+    final static boolean hasValidDisplayNameStructure(CharSequence param0, boolean param1, byte param2) {
         int var6 = 0;
         RuntimeException stackIn_40_0 = null;
         StringBuilder stackIn_40_1 = null;
@@ -259,7 +259,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           }
           this.field_D = false;
           if (this.field_eb) {
-            SecondaryNodeDequeIterator.a(107);
+            SecondaryNodeDequeIterator.reopenLoginFormWithRememberedIdentifier(107);
             return;
           }
           if (this.field_ab) {
@@ -273,7 +273,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
         this.field_D = false;
         if (this.field_eb) {
-          SecondaryNodeDequeIterator.a(107);
+          SecondaryNodeDequeIterator.reopenLoginFormWithRememberedIdentifier(107);
           return;
         }
         if (!this.field_ab) {
@@ -328,7 +328,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         RuntimeException decompiledCaughtException = null;
         try {
           if (!this.field_Y) {
-            MouseInputHandler.a(0, "tochangedisplayname.ws", AppletContextSupport.getCurrentApplet(9));
+            MouseInputHandler.openAppletRelativePage(0, "tochangedisplayname.ws", AppletContextSupport.getCurrentApplet(9));
           } else {
             TextureSampleOperation.b(128, 3);
             this.closeDialog(true);

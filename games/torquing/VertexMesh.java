@@ -100,7 +100,7 @@ final class VertexMesh {
         this.field_p = var4;
     }
 
-    final static String d(byte param0) {
+    final static String getActiveAccountIdentifier(byte param0) {
         if (RankingRequestQueue.field_a == ByteArrayPoolSupport.field_b) {
           return ContactCandidateSupport.field_a;
         }
@@ -149,7 +149,7 @@ final class VertexMesh {
         this.invalidateBounds((byte) 32);
     }
 
-    final static void b(byte param0) {
+    final static void showGuestPlayConfirmation(byte param0) {
         MandelbrotTextureOperation.field_x.replaceContent(new GuestPlayConfirmationForm(), param0 - 72);
         if (param0 != 105) {
           field_m = 65;

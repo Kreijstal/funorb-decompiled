@@ -5,7 +5,7 @@ final class LoginCredentialKind {
     int field_a;
     static int field_b;
 
-    final static void a(int param0) {
+    final static void beginReconnectLogin(int param0) {
         if (param0 < 106) {
           return;
         }
@@ -97,7 +97,7 @@ final class LoginCredentialKind {
         var9 = Torquing.field_u;
         try {
           if (param1 != 4) {
-            LoginCredentialKind.a(32);
+            LoginCredentialKind.beginReconnectLogin(32);
           }
           param2 = (param2 & 503) >> 7;
           stackIn_6_0 = (param2 >= 2) ? 0 : 1;

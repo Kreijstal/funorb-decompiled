@@ -31,7 +31,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           return;
         }
         if (param0 < 110) {
-          SecondaryNodeDequeIterator.a(-31);
+          SecondaryNodeDequeIterator.reopenLoginFormWithRememberedIdentifier(-31);
         }
         if (param1 - param4 < RasterBuffer.field_e) {
           ClippedEllipseRasterizer.fillClippedEllipse(param5, param1, param4, (byte) 123, param3, param2);
@@ -71,7 +71,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         return this.field_a.sentinel != this.field_c;
     }
 
-    final static void a(int param0) {
+    final static void reopenLoginFormWithRememberedIdentifier(int param0) {
         if (!LocalizedTextFormatter.field_a) {
           throw new IllegalStateException();
         }
