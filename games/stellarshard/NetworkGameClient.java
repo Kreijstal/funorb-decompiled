@@ -138,8 +138,8 @@ abstract class NetworkGameClient extends GameApplet {
               var5_intLifetime2 = SocketArchiveNetworkClient.a(wh.a((byte) 97), this.field_v, this.field_x, tc.c(-5), (byte) 74, false);
               if (var5_intLifetime2 != -1) {
                 if (0 == var5_intLifetime2) {
-                  al.field_b = WhirlpoolHasher.field_a;
-                  db.a(127);
+                  SecondaryNodeQueue.field_b = WhirlpoolHasher.field_a;
+                  SpriteBackedWidgetStyle.finishAccountRequest(127);
                   cg.field_a = false;
                   eg.field_d = 10;
                 } else {
@@ -176,7 +176,7 @@ abstract class NetworkGameClient extends GameApplet {
             DropTargetWidgetContainer.openSupportPage((byte) 99, hf.a((byte) -101));
           }
           if (var4 == 10) {
-            StandardContentDialog.field_fb.f(17, 950);
+            StandardContentDialog.field_fb.writeCipheredByte(17, 950);
           }
           if (11 == var4) {
             ArchiveProvider.reloadAppletPage(63, hf.a((byte) -7));
@@ -283,7 +283,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (param0 == 108) {
           var4 = -1 + ue.field_b;
           var5 = new byte[var4];
-          EditableTextField.field_N.a(var5, true, 0, var4);
+          EditableTextField.field_N.readCipheredBytes(var5, true, 0, var4);
           fk.a(hf.a((byte) -113), var3 != 0, GuestPlayConfirmationForm.a(param0 - 108, var5), (byte) 103);
           return;
         }
@@ -365,7 +365,7 @@ abstract class NetworkGameClient extends GameApplet {
             ModalDialogHost.field_F == 0 &&
             eg.field_d == 11 &&
             !il.e(32525)) {
-            db.a(111);
+            SpriteBackedWidgetStyle.finishAccountRequest(111);
           }
           if (ModalDialogHost.field_F != -1 &&
             ModalDialogHost.field_F != 0) {
@@ -399,7 +399,7 @@ abstract class NetworkGameClient extends GameApplet {
             if (eg.field_d >= 10) {
               pk.a(4);
               if (ModalDialogHost.field_F == 3) {
-                ContentTransitionDialog.a(256, -8440, al.field_a);
+                ContentTransitionDialog.a(256, -8440, SecondaryNodeQueue.field_a);
               } else {
                 if (ModalDialogHost.field_F == 4) {
                   ContentTransitionDialog.a(256, -8440, KeyHandler.field_d);
@@ -586,7 +586,7 @@ abstract class NetworkGameClient extends GameApplet {
 
     private final void readSessionCookieUpdate(boolean param0) {
         int discarded$0 = 0;
-        String var2 = wa.a(-1);
+        String var2 = WeightedObjectCache.readPendingBrowserUrl(-1);
         MouseHandler.writeAppletSessionCookie(hf.a((byte) -70), var2, (byte) 116);
         if (param0) {
           discarded$0 = this.processAccountUiActions(false, false, true);
@@ -600,11 +600,11 @@ abstract class NetworkGameClient extends GameApplet {
         if (param0 != 5) {
           field_t = (String) null;
         }
-        if (!al.field_f.a(true)) {
-          return al.field_f.c(-112);
+        if (!SecondaryNodeQueue.field_f.a(true)) {
+          return SecondaryNodeQueue.field_f.c(-112);
         }
         if (dj.field_a == DiskArchiveRequest.field_E) {
-          return al.field_f.c(param0 - 122);
+          return SecondaryNodeQueue.field_f.c(param0 - 122);
         }
         return FullscreenFocusCanvas.field_a;
     }
@@ -845,7 +845,7 @@ abstract class NetworkGameClient extends GameApplet {
         }
         if (11 == eg.field_d &&
           ModalDialogHost.field_F == 0) {
-          db.a(-113);
+          SpriteBackedWidgetStyle.finishAccountRequest(-113);
         }
         return var2;
     }

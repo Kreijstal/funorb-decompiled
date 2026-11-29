@@ -6,7 +6,7 @@ class EditableTextField extends InteractiveWidget {
     private int field_H;
     private long field_K;
     private int field_M;
-    static ha field_N;
+    static CipheredBitPacketBuffer field_N;
     private boolean field_G;
     private long field_J;
     private int field_F;
@@ -29,7 +29,7 @@ class EditableTextField extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 >= -105) {
-            field_N = (ha) null;
+            field_N = (CipheredBitPacketBuffer) null;
           }
           var5_int = param2.getGroupIdByName(param0, (byte) -118);
           var6 = param2.getFileIdByName(var5_int, param1, (byte) -11);
@@ -182,7 +182,7 @@ class EditableTextField extends InteractiveWidget {
           this.notifyTextChanged(param0 + 0);
         }
         if (param0 != 0) {
-          field_N = (ha) null;
+          field_N = (CipheredBitPacketBuffer) null;
         }
     }
 
@@ -303,9 +303,9 @@ class EditableTextField extends InteractiveWidget {
         n var5 = null;
         int[] var6 = null;
         int var7 = 0;
-        ha var8 = null;
+        CipheredBitPacketBuffer var8 = null;
         int var9 = 0;
-        ha var10 = null;
+        CipheredBitPacketBuffer var10 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -314,17 +314,17 @@ class EditableTextField extends InteractiveWidget {
         int var4Lifetime1;
         var7 = stellarshard.field_B;
         try {
-          var8 = new ha(param1.getFileByName("logo.fo3d", "", (byte) -12));
+          var8 = new CipheredBitPacketBuffer(param1.getFileByName("logo.fo3d", "", (byte) -12));
           var10 = var8;
           var3 = var10.readUnsignedByte(4);
-          var10.j(8);
+          var10.beginBitAccess(8);
           e.field_d = IntrusiveNodeHashTable.a(var10, -1);
           RegistrationAgreementPane.field_B = new n[var3];
           bi.field_s = new int[var3][];
           for (var4 = 0; var4 < var3; var4++) {
             RegistrationAgreementPane.field_B[var4] = ResourceArchive.decodeLogoMesh(16, var8);
           }
-          var10.g((byte) 95);
+          var10.endBitAccess((byte) 95);
           var9 = 0;
           var4Lifetime1 = var9;
           if (param0 <= 4) {

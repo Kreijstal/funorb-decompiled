@@ -82,10 +82,10 @@ final class IntHashTable {
 
     final static boolean b(int param0) {
         if (param0 == 18596) {
-          return !al.field_f.a(true) ? true : false;
+          return !SecondaryNodeQueue.field_f.a(true) ? true : false;
         }
         field_b = (String) null;
-        return !al.field_f.a(true) ? true : false;
+        return !SecondaryNodeQueue.field_f.a(true) ? true : false;
     }
 
     public static void a(byte param0) {

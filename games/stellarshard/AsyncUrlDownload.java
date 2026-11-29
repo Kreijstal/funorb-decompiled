@@ -189,7 +189,7 @@ final class AsyncUrlDownload implements Runnable {
         fk var5_ref_fk = null;
         int[] var6 = null;
         int var8 = 0;
-        ha var10 = null;
+        CipheredBitPacketBuffer var10 = null;
         int[] var11 = null;
         int[] var12 = null;
         var8 = stellarshard.field_B;

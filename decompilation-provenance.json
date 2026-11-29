@@ -11068,17 +11068,17 @@
       "inputTreeSha256": "9d9c98a5028d8eddcf415fce59efe128ac35f26d7fbc0a1a9625a14d0c67274a",
       "sources": {
         "files": 301,
-        "sha256": "77492a1d330ea76b8d9954c9bb3cd7e0ef635e4ee60229cf97bee1c0db077505"
+        "sha256": "57d492bcc6b9bdb0894587bced545f7f1ae89e51baa8117b09829b96e0002d2f"
       },
       "dictionary": {
         "path": "decompilation/stellarshard-naming.json",
-        "sha256": "b4d99b41119981adccc8202d6a075c2cfa6a08a714cbdd96b7be1144d7d55c6c"
+        "sha256": "8174e34e0636afb4c95a17a9a92b2d24082fa3cb77e444d8644b113d0fc9f8d0"
       },
       "readingGuide": {
         "path": "games/stellarshard/README.md",
-        "sha256": "b67234c8afcbf23f490b2648d872bc0859e1a7e90e47a0d83a8cd5e91ce85477"
+        "sha256": "b86ea40f00dfc68af9d10dca29b973beabc4c9831f8c2b702245f6c8fde9d417"
       },
-      "rulesSha256": "86184ca380c8ca8433011eb4cd44be28c97bedf707eba6ee34da66fbf7671141",
+      "rulesSha256": "26e0f056e7a247ed95eacc6f651fc7cfa654bbd33e5083250b0402643ee5a4e4",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -13147,7 +13147,7 @@
         },
         "publishedSources": {
           "files": 301,
-          "sha256": "77492a1d330ea76b8d9954c9bb3cd7e0ef635e4ee60229cf97bee1c0db077505"
+          "sha256": "57d492bcc6b9bdb0894587bced545f7f1ae89e51baa8117b09829b96e0002d2f"
         }
       },
       "sumoblitz": {

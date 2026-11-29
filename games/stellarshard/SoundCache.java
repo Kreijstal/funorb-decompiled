@@ -106,7 +106,7 @@ final class SoundCache {
                 var11_ref_StringLifetime4 = "";
               }
               StandardContentDialog.field_fb.writeString(var11_ref_StringLifetime4, -9799);
-              ha.a(fj.field_l, StandardContentDialog.field_fb, AccountRequestState.field_c, -105, u.field_o);
+              CipheredBitPacketBuffer.writeEncryptedLoginPayload(fj.field_l, StandardContentDialog.field_fb, AccountRequestState.field_c, -105, u.field_o);
               StandardContentDialog.field_fb.backpatchShortLength(-1, -var10 + StandardContentDialog.field_fb.position);
             } else {
               AccountRequestState.field_c.position = 0;
@@ -131,7 +131,7 @@ final class SoundCache {
               StandardContentDialog.field_fb.writeByte(false, 16);
               StandardContentDialog.field_fb.position = StandardContentDialog.field_fb.position + 1;
               var9 = StandardContentDialog.field_fb.position;
-              ha.a(fj.field_l, StandardContentDialog.field_fb, AccountRequestState.field_c, -121, u.field_o);
+              CipheredBitPacketBuffer.writeEncryptedLoginPayload(fj.field_l, StandardContentDialog.field_fb, AccountRequestState.field_c, -121, u.field_o);
               StandardContentDialog.field_fb.backpatchByteLength(StandardContentDialog.field_fb.position - var9, (byte) -94);
             }
             ue.a((byte) -108, -1);

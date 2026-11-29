@@ -130,7 +130,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (null != pk.field_b) {
             StandardContentDialog.field_fb.writePrefixedString(126, pk.field_b);
           }
-          ha.a(fj.field_l, StandardContentDialog.field_fb, AccountRequestState.field_c, -104, u.field_o);
+          CipheredBitPacketBuffer.writeEncryptedLoginPayload(fj.field_l, StandardContentDialog.field_fb, AccountRequestState.field_c, -104, u.field_o);
           StandardContentDialog.field_fb.backpatchShortLength(-1, StandardContentDialog.field_fb.position - var6);
           ue.a((byte) -88, -1);
           return;

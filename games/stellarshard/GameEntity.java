@@ -695,7 +695,7 @@ final class GameEntity {
             } else {
               stackIn_14_2 = null;
               stackIn_14_3 = null;
-              stackIn_14_6 = "" + al.field_b;
+              stackIn_14_6 = "" + SecondaryNodeQueue.field_b;
             }
             var4 = ((PlatformTaskDispatcher) (Object) stackIn_13_0).requestUrlStream(stackIn_13_1, new java.net.URL(stackIn_13_4, ((StringBuilder) (Object) stackIn_13_5).append(stackIn_14_6).append("&v1=").append(PlatformTaskDispatcher.field_g).append("&v2=").append(PlatformTaskDispatcher.field_r).append("&e=").append(var8).toString()));
             var5 = -92 / ((param0 + 65) / 38);
@@ -1952,7 +1952,7 @@ final class GameEntity {
           dupTemp$4 = new ScorePopup(var4, this, var5);
           var15 = dupTemp$4;
           var7_ref_sd = dupTemp$4;
-          hf.field_e[ha.k(-1001)] = var15;
+          hf.field_e[CipheredBitPacketBuffer.findFreeScorePopupSlot(-1001)] = var15;
           if (4 == StripedProgressWidget.field_H &&
             ResizableModalDialog.field_K < 1000) {
             ResizableModalDialog.field_K = ResizableModalDialog.field_K + var4;

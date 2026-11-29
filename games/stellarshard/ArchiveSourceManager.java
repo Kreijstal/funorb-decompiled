@@ -49,7 +49,7 @@ final class ArchiveSourceManager {
           String[] var4 = null;
           int var6 = 0;
           int var7 = 0;
-          ha var8 = null;
+          CipheredBitPacketBuffer var8 = null;
           String var9 = null;
           boolean stackIn_20_0 = false;
           RuntimeException stackIn_23_0 = null;
@@ -74,8 +74,8 @@ final class ArchiveSourceManager {
                 }
               }
               if (!param0) {
-                var8 = (ha) null;
-                ArchiveSourceManager.a((byte) 94, (short[]) null, -37, (ha) null);
+                var8 = (CipheredBitPacketBuffer) null;
+                ArchiveSourceManager.a((byte) 94, (short[]) null, -37, (CipheredBitPacketBuffer) null);
               }
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -157,7 +157,7 @@ final class ArchiveSourceManager {
         }
     }
 
-    final static short[] a(byte param0, short[] param1, int param2, ha param3) {
+    final static short[] a(byte param0, short[] param1, int param2, CipheredBitPacketBuffer param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -176,7 +176,7 @@ final class ArchiveSourceManager {
           if (param0 < 21) {
             field_e = -63;
           }
-          var4_int = param3.e(param2, 8);
+          var4_int = param3.readBits(param2, 8);
           if (var4_int == 0) {
             return null;
           }
@@ -184,11 +184,11 @@ final class ArchiveSourceManager {
             param1.length != var4_int) {
             param1 = new short[var4_int];
           }
-          var5 = param3.e(4, 8);
-          var6 = (short)param3.e(16, 8);
+          var5 = param3.readBits(4, 8);
+          var6 = (short)param3.readBits(16, 8);
           if (0 < var5) {
             for (var7 = 0; var4_int > var7; var7++) {
-              param1[var7] = (short)(var6 + param3.e(var5, 8));
+              param1[var7] = (short)(var6 + param3.readBits(var5, 8));
             }
           } else {
             for (var7 = 0; var7 < var4_int; var7++) {

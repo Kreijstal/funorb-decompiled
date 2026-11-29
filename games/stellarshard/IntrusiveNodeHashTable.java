@@ -116,7 +116,7 @@ final class IntrusiveNodeHashTable {
         return var2;
     }
 
-    final static wh[] a(ha param0, int param1) {
+    final static wh[] a(CipheredBitPacketBuffer param0, int param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -134,7 +134,7 @@ final class IntrusiveNodeHashTable {
         RuntimeException decompiledCaughtException = null;
         var7 = stellarshard.field_B;
         try {
-          var2_int = param0.e(8, 8);
+          var2_int = param0.readBits(8, 8);
           if (0 < var2_int) {
             stackIn_3_0 = null;
             return (wh[]) (stackIn_3_0);
@@ -143,21 +143,21 @@ final class IntrusiveNodeHashTable {
             stackIn_6_0 = (wh[]) null;
             return stackIn_6_0;
           }
-          var3 = param0.e(12, 8);
+          var3 = param0.readBits(12, 8);
           var4 = new wh[var3];
           for (var5 = 0; var5 < var3; var5++) {
             if (!ImageProducerRasterBuffer.a(param0, (byte) -77)) {
-              var6 = param0.e(eh.a(var5 - 1, (byte) -109), param1 ^ -9);
+              var6 = param0.readBits(eh.a(var5 - 1, (byte) -109), param1 ^ -9);
               var4[var5] = var4[var6];
             } else {
               var6_ref_wh = new wh();
-              param0.e(24, 8);
-              param0.e(24, param1 + 9);
-              var6_ref_wh.field_b = param0.e(24, 8);
-              param0.e(9, 8);
-              param0.e(12, 8);
-              param0.e(12, 8);
-              param0.e(12, 8);
+              param0.readBits(24, 8);
+              param0.readBits(24, param1 + 9);
+              var6_ref_wh.field_b = param0.readBits(24, 8);
+              param0.readBits(9, 8);
+              param0.readBits(12, 8);
+              param0.readBits(12, 8);
+              param0.readBits(12, 8);
               var4[var5] = var6_ref_wh;
             }
           }

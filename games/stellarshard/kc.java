@@ -51,10 +51,10 @@ final class kc {
           if (param0 < 18) {
             return;
           }
-          if (cj.field_c > ha.field_w) {
+          if (cj.field_c > CipheredBitPacketBuffer.field_w) {
             var7Lifetime2 = ed.field_a[tc.field_w];
             if (var7Lifetime2 != null) {
-              var2_int = (var7Lifetime2.field_w + 60) * ha.field_w / cj.field_c;
+              var2_int = (var7Lifetime2.field_w + 60) * CipheredBitPacketBuffer.field_w / cj.field_c;
               var3 = -30 + var2_int;
               if (!nj.field_g) {
                 ua.a((-var3 + var7Lifetime2.field_w) * 256 / 30, -256 * var3 / 30, var7Lifetime2, 0, 245, 199);

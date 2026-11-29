@@ -3,7 +3,7 @@
  */
 final class DiskCacheWorker implements Runnable {
     static String field_b;
-    private al field_d;
+    private SecondaryNodeQueue field_d;
     static int field_f;
     private Thread field_g;
     int field_e;
@@ -117,7 +117,7 @@ final class DiskCacheWorker implements Runnable {
             SectorCacheStore var5 = (SectorCacheStore) null;
             this.requestRead((SectorCacheStore) null, 8, 126);
           }
-          this.field_d.a((byte) 127, param1);
+          this.field_d.addLast((byte) 127, param1);
           this.field_e = this.field_e + 1;
           this.field_d.notifyAll();
         }
@@ -152,7 +152,7 @@ final class DiskCacheWorker implements Runnable {
             if (param1 < 30) {
               this.field_a = true;
             }
-            var6 = (DiskArchiveRequest) (this.field_d.a(false));
+            var6 = (DiskArchiveRequest) (this.field_d.first(false));
             while (var6 != null) {
               if (~var6.field_o == ~(long)param2 &&
                 var6.field_B == param0 &&
@@ -162,7 +162,7 @@ final class DiskCacheWorker implements Runnable {
                 stackIn_11_0 = var4;
                 return stackIn_11_0;
               }
-              var6 = (DiskArchiveRequest) (this.field_d.a(-97));
+              var6 = (DiskArchiveRequest) (this.field_d.next(-97));
             }
           }
           var4.field_D = param0.read(true, param2);
@@ -199,7 +199,7 @@ final class DiskCacheWorker implements Runnable {
           while (!this.field_a) {
             var2 = this.field_d;
             synchronized (var2) {
-              var7 = (DiskArchiveRequest) (this.field_d.a((byte) 92));
+              var7 = (DiskArchiveRequest) (this.field_d.removeFirst((byte) 92));
               if (var7 == null) {
                 try {
                   this.field_d.wait();
@@ -255,7 +255,7 @@ final class DiskCacheWorker implements Runnable {
 
     DiskCacheWorker(PlatformTaskDispatcher param0) {
         PlatformTask var2 = null;
-        this.field_d = new al();
+        this.field_d = new SecondaryNodeQueue();
         this.field_e = 0;
         this.field_a = false;
         try {

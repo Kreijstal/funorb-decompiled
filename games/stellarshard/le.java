@@ -355,7 +355,7 @@ final class le extends IntrusiveNode {
           }
           var2Lifetime54 = ImageProducerRasterBuffer.a(false, "phaseshield");
           if (var2Lifetime54 != null) {
-            ha.field_x = GuestPlayConfirmationForm.a(0, var2Lifetime54);
+            CipheredBitPacketBuffer.field_x = GuestPlayConfirmationForm.a(0, var2Lifetime54);
           }
           var2Lifetime55 = ImageProducerRasterBuffer.a(false, "nuke");
           if (null != var2Lifetime55) {

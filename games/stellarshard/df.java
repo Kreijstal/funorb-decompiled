@@ -129,9 +129,9 @@ final class df implements WidgetRenderer {
         int var11 = 0;
         int var12 = 0;
         String var13 = null;
-        ha var14 = null;
+        CipheredBitPacketBuffer var14 = null;
         int var15 = 0;
-        ha var16 = null;
+        CipheredBitPacketBuffer var16 = null;
         int[][] var20 = null;
         int var6_intLifetime1;
         int var9Lifetime1;

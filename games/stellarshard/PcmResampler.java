@@ -160,7 +160,7 @@ final class PcmResampler {
         IsaacRandom.field_d.showDialog((byte) 72, (UiWidget) (PcmOutputWorker.field_d));
     }
 
-    final static void a(int param0, ha param1) {
+    final static void a(int param0, CipheredBitPacketBuffer param1) {
         try {
           int var5 = 0;
           int var10_int = 0;

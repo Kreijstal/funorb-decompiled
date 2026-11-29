@@ -13,8 +13,8 @@ final class ff extends nh {
     }
 
     final static void a(int param0, int param1) {
-        ha var2 = StandardContentDialog.field_fb;
-        var2.f(param1, 950);
+        CipheredBitPacketBuffer var2 = StandardContentDialog.field_fb;
+        var2.writeCipheredByte(param1, 950);
         var2.writeByte(false, param0);
         var2.writeByte(false, 0);
     }
@@ -34,7 +34,7 @@ final class ff extends nh {
         int var6 = 0;
         Exception var7 = null;
         int var8 = 0;
-        ha var9 = null;
+        CipheredBitPacketBuffer var9 = null;
         od var10 = null;
         var8 = stellarshard.field_B;
         var9 = EditableTextField.field_N;
@@ -42,7 +42,7 @@ final class ff extends nh {
         ValidationStatusIcon.field_J = var3 & 127;
         stackIn_3_0 = ((var3 & 128) != 0);
         eh.field_d = stackIn_3_0;
-        ha.field_t = var9.readUnsignedByte(4);
+        CipheredBitPacketBuffer.field_t = var9.readUnsignedByte(4);
         k.field_d = var9.readLong(0);
         if (ValidationStatusIcon.field_J != 2) {
           il.field_w = 0;

@@ -15,14 +15,14 @@ final class jf extends IntrusiveNode {
         int var2 = 0;
         int[] var3 = null;
         int[] var4 = null;
-        ha var5 = null;
+        CipheredBitPacketBuffer var5 = null;
         int var6 = 0;
         int var8 = 0;
         int[] var10 = null;
         int[] var11 = null;
         kl var12 = null;
         he var13 = null;
-        ha var14 = null;
+        CipheredBitPacketBuffer var14 = null;
         he var15 = null;
         var8 = stellarshard.field_B;
         try {

@@ -8,7 +8,7 @@ final class wk {
     private ResourceArchive field_d;
     static vl[] field_b;
     private ResourceArchive field_f;
-    private wa field_e;
+    private WeightedObjectCache field_e;
 
     final static boolean a(int param0) {
         if (param0 < 74) {
@@ -63,7 +63,7 @@ final class wk {
 
     final od a(int param0, int param1) {
         byte[] var4 = null;
-        od var3 = (od) (this.field_e.b((long)param1, (byte) 58));
+        od var3 = (od) (this.field_e.get((long)param1, (byte) 58));
         if (var3 != null) {
           return var3;
         }
@@ -79,7 +79,7 @@ final class wk {
         if (param1 >= 32768) {
           var3.f(20865);
         }
-        this.field_e.a(var3, (long)param1, -22424);
+        this.field_e.put(var3, (long)param1, -22424);
         if (param0 != 32767) {
           field_a = (ResourceArchive) null;
         }

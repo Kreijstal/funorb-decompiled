@@ -27,7 +27,7 @@ final class ta extends IntrusiveNode {
 
     final static void a(boolean param0, int param1) {
         GzipDecompressor.field_b = 0;
-        ha.field_w = cj.field_c;
+        CipheredBitPacketBuffer.field_w = cj.field_c;
         gj.field_v = 0;
         nk.field_c = 0;
         ValidationStatusWidget.field_L = new qd(2);

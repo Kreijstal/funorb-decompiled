@@ -101,7 +101,7 @@ final class eh {
         int var24 = 0;
         int var25 = 0;
         int var26 = 0;
-        ha var28 = null;
+        CipheredBitPacketBuffer var28 = null;
         int var3Lifetime1;
         int var25Lifetime1;
         int var25Lifetime2;

@@ -118,13 +118,13 @@ final class ValidationStatusIcon extends InteractiveWidget {
     }
 
     final static void a(u param0, int param1, byte param2) {
-        ha var3 = null;
+        CipheredBitPacketBuffer var3 = null;
         try {
           if (param2 <= 11) {
             field_F = (String) null;
           }
           var3 = StandardContentDialog.field_fb;
-          var3.f(param1, 950);
+          var3.writeCipheredByte(param1, 950);
           var3.writeByte(false, param0.field_q);
           var3.writeShort(param0.field_n, -115);
         } catch (RuntimeException runtimeException) {

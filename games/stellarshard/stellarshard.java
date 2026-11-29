@@ -663,7 +663,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             wh.field_c = 0;
             ke.field_a = 16777215;
             LabeledWidgetContainer.field_D = 255;
-            al.field_c = 0;
+            SecondaryNodeQueue.field_c = 0;
             AccountCreationResultPanel.field_pb = 512;
             ll.a(16);
             tc.field_r = 0;
@@ -1234,16 +1234,16 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               wh.field_c = 2;
             }
           }
-          if (~al.field_c != ~ke.field_a) {
+          if (~SecondaryNodeQueue.field_c != ~ke.field_a) {
             LabeledWidgetContainer.field_D = LabeledWidgetContainer.field_D - 1;
             if (LabeledWidgetContainer.field_D <= 0) {
               LabeledWidgetContainer.field_D = 255;
-              ke.field_a = al.field_c;
+              ke.field_a = SecondaryNodeQueue.field_c;
             }
           }
-          al.field_c = qi.level % 7 * 6912 + qi.level % 10 * 19 + 851968 * (qi.level % 14);
+          SecondaryNodeQueue.field_c = qi.level % 7 * 6912 + qi.level % 10 * 19 + 851968 * (qi.level % 14);
           if (!DualLinkDequeIterator.field_i) {
-            al.field_c = 858899;
+            SecondaryNodeQueue.field_c = 858899;
           }
           if (StripedProgressWidget.field_H == 1) {
             if (DisplayMode.entities[0].field_g < 1) {
@@ -2882,7 +2882,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           mb.clearStaticReferences(false);
           IntrusiveDeque.clearStaticReferences(true);
           jj.a(param0 + 19045);
-          d.clearStaticReferences();
+          TrackerModulePlayer.clearStaticReferences();
           AudioMixer.clearStaticReferences();
           ag.resetStaticState((byte) 126);
           IntrusiveNode.resetStaticState((byte) -127);
@@ -2891,7 +2891,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           ArchiveSourceManager.resetStaticState((byte) 48);
           BufferedSocket.clearStaticReferences((byte) 89);
           jf.a(-15917);
-          ha.clearStaticReferences(param0 + 244);
+          CipheredBitPacketBuffer.clearStaticReferences(param0 + 244);
           pk.a((byte) 96);
           TriangleRasterizer.clearStaticReferences();
           SpriteState.resetStaticState(-28692);
@@ -2949,7 +2949,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           vd.clearStaticReferences(94);
           kc.clearStaticReferences(true);
           SocketArchiveNetworkClient.clearStaticReferences((byte) 92);
-          al.clearStaticReferences(param0 + 128);
+          SecondaryNodeQueue.clearStaticReferences(param0 + 128);
           NetworkArchiveRequest.clearStaticReferences(param0 ^ -15);
           DiskArchiveRequest.clearStaticReferences(param0 + 186);
           CachedArchiveSource.clearStaticReferences(true);
@@ -2994,7 +2994,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           od.clearDeclaredStaticReferences((byte) 11);
           cm.clearStaticReferences(-118);
           wk.clearStaticReferences((byte) 31);
-          wa.b(0);
+          WeightedObjectCache.clearWeightedCacheReferences(0);
           mc.clearStaticReferences(17913);
           dd.b(-26269);
           pe.clearStaticReferences(param0 ^ -126);
@@ -3275,15 +3275,15 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             lg.field_b = 5883647;
             aj.setTargetFrameRate(50, 11236);
             ConfirmedEmailAvailabilityValidator.a(50, (byte) 63);
-            MouseWheelInput.field_c = new d(oe.field_a);
+            MouseWheelInput.field_c = new TrackerModulePlayer(oe.field_a);
             if (DialogMessagePane.field_L != null) {
               nj.field_o.removeOwnedListener(DialogMessagePane.field_L);
-              DialogMessagePane.field_L.c();
+              DialogMessagePane.field_L.resetWhileDetached();
               nj.field_o.addListener(DialogMessagePane.field_L);
             }
             DialogMessagePane.field_L = MouseWheelInput.field_c;
             nj.field_o.addListener(DialogMessagePane.field_L);
-            DialogMessagePane.field_L.d(IterableNodeHashTable.field_c / 2);
+            DialogMessagePane.field_L.setMasterVolume(IterableNodeHashTable.field_c / 2);
             if (!DualLinkNode.a(-1)) {
               MouseHandler.field_g = ab.a(-5094, 4);
               wh.a(-124);
@@ -4512,7 +4512,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 var11 = 8;
               }
               if (2 == StripedProgressWidget.field_H) {
-                var10 = ha.field_x;
+                var10 = CipheredBitPacketBuffer.field_x;
                 var11 = 10;
               }
               if (3 == StripedProgressWidget.field_H) {

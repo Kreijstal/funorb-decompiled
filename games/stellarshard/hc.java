@@ -165,8 +165,8 @@ final class hc {
 
     final static void a(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, boolean param3, byte param4) {
         try {
-          al.field_f = de.a("", -47);
-          al.field_f.a(false, true);
+          SecondaryNodeQueue.field_f = de.a("", -47);
+          SecondaryNodeQueue.field_f.a(false, true);
           BufferedSocket.a(param0, param2, param1, (byte) -108);
           int var5_int = 37 % ((param4 + 36) / 42);
           pe.b(4);
@@ -249,9 +249,9 @@ final class hc {
           this.field_q = -1;
           var4.field_n = 15658734;
           this.field_e = 3;
-          var4.a((byte) 119, 0).a(param0 ^ -2, 15658734).a((byte) 102, cj.a(7829367, 10066329, 8947848, -17768));
-          var4.a((byte) 10, 1).a((byte) 104, cj.a(13421772, 10066329, 11184810, -17768));
-          var4.a((byte) 115, 3).a((byte) 100, cj.a(10066329, 7829367, 8947848, -17768)).a(1, false).b(-2147483648, 1);
+          var4.a((byte) 119, 0).setTextColor(param0 ^ -2, 15658734).setFrameSprites((byte) 102, cj.a(7829367, 10066329, 8947848, -17768));
+          var4.a((byte) 10, 1).setFrameSprites((byte) 104, cj.a(13421772, 10066329, 11184810, -17768));
+          var4.a((byte) 115, 3).setFrameSprites((byte) 100, cj.a(10066329, 7829367, 8947848, -17768)).setContentHorizontalOffset(1, false).setContentVerticalOffset(-2147483648, 1);
           var5 = new Sprite[9];
           var16 = new ArgbSprite(32, 32);
           var18 = var16;
@@ -259,22 +259,22 @@ final class hc {
             var16.field_z[var7_int] = 1077952576;
           }
           var5[4] = (Sprite) ((Object) var18);
-          var4.a((byte) 116, 4).a((byte) 126, true).a((byte) 120, var5);
-          var4.a((byte) -113, 5).a((byte) 120, FullscreenNoticeType.a(0, 0, 0, 65793, (byte) -80)).a((byte) 124, true).a(-1, -1);
+          var4.a((byte) 116, 4).setReplaceUnderlyingStyle((byte) 126, true).setFrameSprites((byte) 120, var5);
+          var4.a((byte) -113, 5).setFrameSprites((byte) 120, FullscreenNoticeType.a(0, 0, 0, 65793, (byte) -80)).setReplaceUnderlyingStyle((byte) 124, true).setTextColor(-1, -1);
           this.field_b = (WidgetRenderer) ((Object) var4);
           var6 = new tc(var4, true);
           var6.field_h = 0;
           var7 = new tc(var4, true);
           var7.field_h = 0;
           var7.a(-74, he.a((byte) -121, 8947848));
-          var7.a((byte) 120, 1).a((byte) 89, he.a((byte) -120, 11184810)).a(-1, 2236962);
+          var7.a((byte) 120, 1).setFrameSprites((byte) 89, he.a((byte) -120, 11184810)).setTextColor(-1, 2236962);
           this.field_j = (WidgetRenderer) ((Object) new bb(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new hh(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new df(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new tc();
           var17.copyStyleTo(var8, (byte) -34);
-          var8.a((byte) -104, 0).a((byte) 108, cj.a(10066329, 7829367, 15658734, -17768)).a(-1, 1118481).a(false, -1);
-          var8.a((byte) 115, 4).a((byte) 124, true).a((byte) 110, var5);
+          var8.a((byte) -104, 0).setFrameSprites((byte) 108, cj.a(10066329, 7829367, 15658734, -17768)).setTextColor(-1, 1118481).setTextShadow(false, -1);
+          var8.a((byte) 115, 4).setReplaceUnderlyingStyle((byte) 124, true).setFrameSprites((byte) 110, var5);
           this.field_d = (WidgetRenderer) ((Object) var8);
           var9 = new Sprite[9];
           var9[4] = new Sprite(2, 1);

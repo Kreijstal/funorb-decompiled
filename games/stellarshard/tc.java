@@ -2,13 +2,13 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class tc extends DefaultTextWidgetRenderer {
-    private db[] field_x;
+    private SpriteBackedWidgetStyle[] field_x;
     static int field_r;
     static int field_p;
     static int field_v;
     static int field_w;
     static java.applet.Applet field_u;
-    private db field_t;
+    private SpriteBackedWidgetStyle field_t;
     static int[] field_s;
     static String field_q;
 
@@ -22,15 +22,15 @@ final class tc extends DefaultTextWidgetRenderer {
         if (param0 != -5) {
           field_p = -104;
         }
-        if (!al.field_f.a(true)) {
+        if (!SecondaryNodeQueue.field_f.a(true)) {
           return SoundCache.field_c;
         }
         return FullscreenFocusCanvas.field_a;
     }
 
-    final db a(byte param0, int param1) {
+    final SpriteBackedWidgetStyle a(byte param0, int param1) {
         int var3 = -43 % ((param0 - 73) / 41);
-        db dupTemp$0 = new db();
+        SpriteBackedWidgetStyle dupTemp$0 = new SpriteBackedWidgetStyle();
         this.field_x[param1] = dupTemp$0;
         return dupTemp$0;
     }
@@ -67,10 +67,10 @@ final class tc extends DefaultTextWidgetRenderer {
 
     final void a(int param0, Sprite[] param1) {
         int var4 = 0;
-        db[] var3 = null;
-        db var5 = null;
+        SpriteBackedWidgetStyle[] var3 = null;
+        SpriteBackedWidgetStyle var5 = null;
         int var6 = 0;
-        db[] var7 = null;
+        SpriteBackedWidgetStyle[] var7 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -81,7 +81,7 @@ final class tc extends DefaultTextWidgetRenderer {
           var7 = this.field_x;
           var3 = var7;
           if (param0 >= -64) {
-            this.field_t = (db) null;
+            this.field_t = (SpriteBackedWidgetStyle) null;
           }
           for (var4 = 0; var7.length > var4; var4++) {
             var5 = var7[var4];
@@ -148,12 +148,12 @@ final class tc extends DefaultTextWidgetRenderer {
     }
 
     public tc() {
-        this.field_x = new db[6];
-        this.field_t = new db();
-        db dupTemp$0 = new db();
+        this.field_x = new SpriteBackedWidgetStyle[6];
+        this.field_t = new SpriteBackedWidgetStyle();
+        SpriteBackedWidgetStyle dupTemp$0 = new SpriteBackedWidgetStyle();
         this.field_x[0] = dupTemp$0;
-        db var1 = dupTemp$0;
-        var1.a((byte) 62);
+        SpriteBackedWidgetStyle var1 = dupTemp$0;
+        var1.resetStyle((byte) 62);
     }
 
     final void a(int param0, int param1, Sprite[] param2) {
@@ -162,7 +162,7 @@ final class tc extends DefaultTextWidgetRenderer {
         try {
           var4_int = param0;
           if (this.field_x[var4_int] == null) {
-            this.field_x[var4_int] = new db();
+            this.field_x[var4_int] = new SpriteBackedWidgetStyle();
           }
           this.field_x[param0].field_d = param2;
           var4_intLifetime1 = -105 % ((param1 - 56) / 32);
@@ -173,10 +173,10 @@ final class tc extends DefaultTextWidgetRenderer {
 
     final void a(boolean param0, Sprite param1) {
         int var4 = 0;
-        db[] var3 = null;
-        db var5 = null;
+        SpriteBackedWidgetStyle[] var3 = null;
+        SpriteBackedWidgetStyle var5 = null;
         int var6 = 0;
-        db[] var7 = null;
+        SpriteBackedWidgetStyle[] var7 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -217,13 +217,13 @@ final class tc extends DefaultTextWidgetRenderer {
         String stackIn_34_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var6 = null;
-        db var7 = null;
-        db var9 = null;
+        SpriteBackedWidgetStyle var7 = null;
+        SpriteBackedWidgetStyle var9 = null;
         InteractiveWidget var10 = null;
-        db var11 = null;
-        db var12 = null;
-        db var13 = null;
-        db var14 = null;
+        SpriteBackedWidgetStyle var11 = null;
+        SpriteBackedWidgetStyle var12 = null;
+        SpriteBackedWidgetStyle var13 = null;
+        SpriteBackedWidgetStyle var14 = null;
         try {
           if (param3 instanceof InteractiveWidget) {
             stackIn_3_0 = (UiWidget) (param3);
@@ -239,24 +239,24 @@ final class tc extends DefaultTextWidgetRenderer {
             param0 = param0 & var10.field_E;
           }
           var7 = this.field_x[0];
-          this.field_t.a((byte) 76);
-          var7.a(this, this.field_t, param4 ^ 4584, param2, param3, param1);
+          this.field_t.resetStyle((byte) 76);
+          var7.applyStyleOverrides(this, this.field_t, param4 ^ 4584, param2, param3, param1);
           if (var10 != null) {
             if (var10.field_z) {
               var11 = this.field_x[1];
               if (var11 != null) {
-                var11.a(this, this.field_t, 94, param2, param3, param1);
+                var11.applyStyleOverrides(this, this.field_t, 94, param2, param3, param1);
               }
             }
             if (var10.field_q) {
               var12 = this.field_x[3];
               if (var10.field_o != 0 &&
                 var12 != null) {
-                var12.a(this, this.field_t, 126, param2, param3, param1);
+                var12.applyStyleOverrides(this, this.field_t, 126, param2, param3, param1);
               } else {
                 var9 = this.field_x[2];
                 if (var9 != null) {
-                  var9.a(this, this.field_t, param4 ^ -4525, param2, param3, param1);
+                  var9.applyStyleOverrides(this, this.field_t, param4 ^ -4525, param2, param3, param1);
                 }
               }
             }
@@ -264,16 +264,16 @@ final class tc extends DefaultTextWidgetRenderer {
           if (param3.isFocused(0)) {
             var13 = this.field_x[5];
             if (var13 != null) {
-              var13.a(this, this.field_t, 99, param2, param3, param1);
+              var13.applyStyleOverrides(this, this.field_t, 99, param2, param3, param1);
             }
           }
           if (!param0) {
             var14 = this.field_x[4];
             if (var14 != null) {
-              var14.a(this, this.field_t, -122, param2, param3, param1);
+              var14.applyStyleOverrides(this, this.field_t, -122, param2, param3, param1);
             }
           }
-          this.field_t.a(param2, this, param3, param4 - 4547, param1);
+          this.field_t.drawWidgetAppearance(param2, this, param3, param4 - 4547, param1);
           DefaultTextWidgetRenderer.b((byte) -58);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -292,17 +292,17 @@ final class tc extends DefaultTextWidgetRenderer {
 
     private final void a(boolean param0, int param1, tc param2) {
         int var5 = 0;
-        db dupTemp$0 = null;
-        db stackIn_8_0 = null;
-        db stackIn_9_1 = null;
+        SpriteBackedWidgetStyle dupTemp$0 = null;
+        SpriteBackedWidgetStyle stackIn_8_0 = null;
+        SpriteBackedWidgetStyle stackIn_9_1 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         int var4_int = 0;
         RuntimeException var4 = null;
-        db var6 = null;
-        db var7 = null;
+        SpriteBackedWidgetStyle var6 = null;
+        SpriteBackedWidgetStyle var7 = null;
         int var8 = 0;
         var8 = stellarshard.field_B;
         try {
@@ -315,13 +315,13 @@ final class tc extends DefaultTextWidgetRenderer {
                 var7 = param2.field_x[var5];
                 stackIn_8_0 = var6;
                 if (var7 == null) {
-                  dupTemp$0 = new db();
+                  dupTemp$0 = new SpriteBackedWidgetStyle();
                   param2.field_x[var5] = dupTemp$0;
                   stackIn_9_1 = dupTemp$0;
                 } else {
                   stackIn_9_1 = var7;
                 }
-                ((db) (Object) stackIn_8_0).a(stackIn_9_1, true);
+                ((SpriteBackedWidgetStyle) (Object) stackIn_8_0).copyStyleTo(stackIn_9_1, true);
               } else {
                 param2.field_x[var5] = null;
               }

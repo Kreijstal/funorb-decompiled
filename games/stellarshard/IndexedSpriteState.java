@@ -22,7 +22,7 @@ abstract class IndexedSpriteState {
     final static void b(int param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
-        ha var1 = null;
+        CipheredBitPacketBuffer var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;
         int var3 = 0;
@@ -33,7 +33,7 @@ abstract class IndexedSpriteState {
           }
           var1 = StandardContentDialog.field_fb;
           while (wk.b(1816)) {
-            var1.f(8, param0 + 11784);
+            var1.writeCipheredByte(8, param0 + 11784);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
@@ -295,7 +295,7 @@ abstract class IndexedSpriteState {
             }
           }
           var7 = new ScorePopup(-var2_int, param0, 16777215);
-          hf.field_e[ha.k(-1001)] = var7;
+          hf.field_e[CipheredBitPacketBuffer.findFreeScorePopupSlot(-1001)] = var7;
           param0.field_g = 0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

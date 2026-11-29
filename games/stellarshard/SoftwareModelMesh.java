@@ -398,8 +398,8 @@ final class SoftwareModelMesh extends bj {
               }
               if (param1 &&
                 this.isPointInTriangleBounds(IndexedSpriteState.field_f + TriangleRasterizer.field_n, tc.field_v + TriangleRasterizer.field_p, field_v[var9], field_v[var10], field_v[var11], var12, var13, var14_int)) {
-                fieldTemp$13 = db.field_c;
-                db.field_c = db.field_c + 1;
+                fieldTemp$13 = SpriteBackedWidgetStyle.field_c;
+                SpriteBackedWidgetStyle.field_c = SpriteBackedWidgetStyle.field_c + 1;
                 ValidatedTextField.field_Q[fieldTemp$13] = param2;
                 param1 = false;
               }

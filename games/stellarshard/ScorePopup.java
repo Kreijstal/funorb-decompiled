@@ -171,7 +171,7 @@ final class ScorePopup {
             var4 = te.field_b;
           }
           if (this.value == -10) {
-            var4 = ha.field_x;
+            var4 = CipheredBitPacketBuffer.field_x;
           }
           if (this.value == -11) {
             var4 = fc.field_c;

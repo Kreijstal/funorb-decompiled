@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class db {
+final class SpriteBackedWidgetStyle {
     private int field_e;
     Sprite field_b;
     private int field_h;
@@ -13,7 +13,7 @@ final class db {
     Sprite[] field_d;
     private int field_f;
 
-    final db a(byte param0, Sprite[] param1) {
+    final SpriteBackedWidgetStyle setFrameSprites(byte param0, Sprite[] param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -39,15 +39,15 @@ final class db {
         }
     }
 
-    final db a(byte param0, boolean param1) {
+    final SpriteBackedWidgetStyle setReplaceUnderlyingStyle(byte param0, boolean param1) {
         this.field_j = param1 ? true : false;
         if (param0 <= 123) {
-          return (db) null;
+          return (SpriteBackedWidgetStyle) null;
         }
         return this;
     }
 
-    final void a(tc param0, db param1, int param2, int param3, UiWidget param4, int param5) {
+    final void applyStyleOverrides(tc param0, SpriteBackedWidgetStyle param1, int param2, int param3, UiWidget param4, int param5) {
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -60,8 +60,8 @@ final class db {
         RuntimeException var7 = null;
         try {
           if (this.field_j) {
-            param1.a(param3, param0, param4, 2, param5);
-            param1.a((byte) 120);
+            param1.drawWidgetAppearance(param3, param0, param4, 2, param5);
+            param1.resetStyle((byte) 120);
           }
           if (-1 <= this.field_e) {
             param1.field_e = this.field_e;
@@ -113,7 +113,7 @@ final class db {
         }
     }
 
-    final db a(int param0, boolean param1) {
+    final SpriteBackedWidgetStyle setContentHorizontalOffset(int param0, boolean param1) {
         if (param1) {
           this.field_i = -34;
           this.field_i = param0;
@@ -123,7 +123,7 @@ final class db {
         return this;
     }
 
-    final db a(int param0, int param1) {
+    final SpriteBackedWidgetStyle setTextColor(int param0, int param1) {
         if (param0 != -1) {
           this.field_e = 114;
           this.field_e = param1;
@@ -133,16 +133,16 @@ final class db {
         return this;
     }
 
-    final db a(boolean param0, int param1) {
+    final SpriteBackedWidgetStyle setTextShadow(boolean param0, int param1) {
         this.field_h = param1;
         if (param0) {
-          this.a(-120, false);
+          this.setContentHorizontalOffset(-120, false);
           return this;
         }
         return this;
     }
 
-    final static void a(int param0) {
+    final static void finishAccountRequest(int param0) {
         int var1;
         int var2;
         int var3;
@@ -167,7 +167,7 @@ final class db {
         }
     }
 
-    final void a(db param0, boolean param1) {
+    final void copyStyleTo(SpriteBackedWidgetStyle param0, boolean param1) {
         param0.field_f = this.field_f;
         param0.field_d = this.field_d;
         param0.field_b = this.field_b;
@@ -221,7 +221,7 @@ final class db {
         }
     }
 
-    final void a(byte param0) {
+    final void resetStyle(byte param0) {
         if (param0 > 6) {
           this.field_h = -1;
           this.field_e = 0;
@@ -234,7 +234,7 @@ final class db {
         }
     }
 
-    final db b(int param0, int param1) {
+    final SpriteBackedWidgetStyle setContentVerticalOffset(int param0, int param1) {
         if (param0 != -2147483648) {
           this.field_b = (Sprite) null;
           this.field_a = param1;
@@ -244,7 +244,7 @@ final class db {
         return this;
     }
 
-    db() {
+    SpriteBackedWidgetStyle() {
         this.field_b = null;
         this.field_j = false;
         this.field_e = -2;
@@ -255,7 +255,7 @@ final class db {
         this.field_f = -2147483648;
     }
 
-    final void a(int param0, tc param1, UiWidget param2, int param3, int param4) {
+    final void drawWidgetAppearance(int param0, tc param1, UiWidget param2, int param3, int param4) {
         BitmapFont stackIn_19_0 = null;
         String stackIn_19_1 = null;
         int stackIn_20_2 = 0;

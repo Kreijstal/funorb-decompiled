@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class StandardContentDialog extends ContentTransitionDialog {
-    static ha field_fb;
+    static CipheredBitPacketBuffer field_fb;
     static Sprite[] field_hb;
     static PcmStreamMixer field_cb;
     static volatile int field_gb;

@@ -578,7 +578,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(param1 + 101, "error_js5crc");
                 if (var2 != null) {
-                  al.field_a = GuestPlayConfirmationForm.a(0, var2);
+                  SecondaryNodeQueue.field_a = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(118, "error_js5io");
                 if (var2 != null) {
@@ -1999,7 +1999,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(param1 + 113, "login_username");
                 if (null != var2) {
-                  al.field_e = GuestPlayConfirmationForm.a(0, var2);
+                  SecondaryNodeQueue.field_e = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(90, "login_email");
                 if (null != var2) {
@@ -2159,7 +2159,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(param1 ^ 111, "create_alert_email_unavailable");
                 if (null != var2) {
-                  wa.field_b = GuestPlayConfirmationForm.a(0, var2);
+                  WeightedObjectCache.field_b = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(117, "create_alert_invaliddate");
                 if (var2 != null) {
@@ -3105,19 +3105,19 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(92, "reconnect_lost_seq,0");
                 if (null != var2) {
-                  wa.field_e[0] = GuestPlayConfirmationForm.a(0, var2);
+                  WeightedObjectCache.field_e[0] = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(102, "reconnect_lost_seq,1");
                 if (var2 != null) {
-                  wa.field_e[1] = GuestPlayConfirmationForm.a(0, var2);
+                  WeightedObjectCache.field_e[1] = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(param1 ^ 123, "reconnect_lost_seq,2");
                 if (var2 != null) {
-                  wa.field_e[2] = GuestPlayConfirmationForm.a(0, var2);
+                  WeightedObjectCache.field_e[2] = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(param1 + 106, "reconnect_lost_seq,3");
                 if (var2 != null) {
-                  wa.field_e[3] = GuestPlayConfirmationForm.a(0, var2);
+                  WeightedObjectCache.field_e[3] = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(91, "reconnect_lost");
                 if (var2 != null) {
@@ -3229,7 +3229,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(102, "fs_button_tryagain");
                 if (var2 != null) {
-                  ha.field_v = GuestPlayConfirmationForm.a(0, var2);
+                  CipheredBitPacketBuffer.field_v = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(123, "graphics_ui_fs_countdown");
                 if (null != var2) {

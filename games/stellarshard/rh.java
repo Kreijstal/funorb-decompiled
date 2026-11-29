@@ -64,7 +64,7 @@ final class rh {
           var5_int = IntrusiveDequeCursor.bitLength((param4 - param3) * 3, 4);
           var6 = 3 * param3;
           var7 = -10 + var5_int;
-          al.b(false);
+          SecondaryNodeQueue.clearMeshFaceBucketCounts(false);
           if (0 < param1.field_N &&
             null != param1.field_g) {
             nh.c(-83);

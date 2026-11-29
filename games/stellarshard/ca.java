@@ -60,12 +60,12 @@ final class ca {
     }
 
     final static void a(int param0, kl param1, byte param2) {
-        ha var4 = null;
+        CipheredBitPacketBuffer var4 = null;
         int var5 = 0;
         try {
           int var3_int = 112 / ((11 - param2) / 36);
           var4 = StandardContentDialog.field_fb;
-          var4.f(param0, 950);
+          var4.writeCipheredByte(param0, 950);
           var4.position = var4.position + 1;
           var5 = var4.position;
           var4.writeByte(false, 1);

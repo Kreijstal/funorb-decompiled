@@ -30,7 +30,7 @@ final class nf extends IntrusiveNode {
         le var4 = null;
         Object var5 = null;
         int var6 = 0;
-        ha var9 = null;
+        CipheredBitPacketBuffer var9 = null;
         byte[] var13 = null;
         RuntimeException decompiledCaughtException = null;
         var6 = stellarshard.field_B;

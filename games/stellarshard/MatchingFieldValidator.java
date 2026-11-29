@@ -11,15 +11,15 @@ final class MatchingFieldValidator extends TextFieldValidator {
     static String field_n;
 
     final static void a(int param0, nf param1, byte param2) {
-        ha var7 = null;
-        ha var8 = null;
+        CipheredBitPacketBuffer var7 = null;
+        CipheredBitPacketBuffer var8 = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = stellarshard.field_B;
         try {
           var7 = StandardContentDialog.field_fb;
           var8 = var7;
-          var8.f(param0, 950);
+          var8.writeCipheredByte(param0, 950);
           var8.position = var8.position + 1;
           var4 = var8.position;
           var8.writeByte(false, 1);

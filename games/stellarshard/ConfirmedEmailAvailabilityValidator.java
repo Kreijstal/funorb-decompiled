@@ -113,7 +113,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (this.getValidationStatus((byte) 99, param1) != qj.field_c) {
             return oe.field_b;
           }
-          stackIn_7_0 = wa.field_b;
+          stackIn_7_0 = WeightedObjectCache.field_b;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

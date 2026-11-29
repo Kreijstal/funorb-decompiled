@@ -4,7 +4,7 @@
 abstract class MouseWheelInput {
     static boolean field_e;
     static boolean field_b;
-    static d field_c;
+    static TrackerModulePlayer field_c;
     static char[] field_g;
     static Sprite[][] field_d;
     static Sprite field_a;

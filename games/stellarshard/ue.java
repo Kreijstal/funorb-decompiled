@@ -45,7 +45,7 @@ final class ue {
             GzipDecompressor.field_d == LoginPanel.field_O)) {
             if (StandardContentDialog.field_fb.position == 0 &&
               ih.correctedCurrentTimeMillis((byte) -98) > 10000L + t.field_d) {
-              StandardContentDialog.field_fb.f(param1, 950);
+              StandardContentDialog.field_fb.writeCipheredByte(param1, 950);
             }
             var2 = 97 % ((-22 - param0) / 57);
             if (0 < StandardContentDialog.field_fb.position) {

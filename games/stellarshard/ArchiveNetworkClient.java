@@ -2,16 +2,16 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class ArchiveNetworkClient {
-    al field_o;
+    SecondaryNodeQueue field_o;
     static int field_f;
     static int field_n;
     static int field_b;
     static PlatformTaskDispatcher field_d;
     static String[] field_e;
-    al field_q;
+    SecondaryNodeQueue field_q;
     static Sprite field_h;
-    al field_j;
-    al field_k;
+    SecondaryNodeQueue field_j;
+    SecondaryNodeQueue field_k;
     PacketBuffer field_c;
     int field_m;
     long field_l;
@@ -25,7 +25,7 @@ abstract class ArchiveNetworkClient {
         if (param0 > -77) {
           this.isPrefetchQueueFull(-118);
         }
-        return this.field_o.b((byte) -7) + this.field_q.b((byte) -7);
+        return this.field_o.size((byte) -7) + this.field_q.size((byte) -7);
     }
 
     abstract void close(byte param0);
@@ -77,12 +77,12 @@ abstract class ArchiveNetworkClient {
         if (param0 != 0) {
           this.pollNetwork(72);
         }
-        return this.field_j.b((byte) -7) + this.field_k.b((byte) -7);
+        return this.field_j.size((byte) -7) + this.field_k.size((byte) -7);
     }
 
     final static void a(int param0, byte param1, ta param2) {
-        ha var3 = StandardContentDialog.field_fb;
-        var3.f(param0, 950);
+        CipheredBitPacketBuffer var3 = StandardContentDialog.field_fb;
+        var3.writeCipheredByte(param0, 950);
         var3.writeByte(false, param2.field_o);
         if (param1 > -117) {
           return;
@@ -96,7 +96,7 @@ abstract class ArchiveNetworkClient {
 
     final boolean isPriorityQueueFull(int param0) {
         if (param0 != 2) {
-          this.field_k = (al) null;
+          this.field_k = (SecondaryNodeQueue) null;
         }
         return 20 <= this.getPriorityRequestCount((byte) -87) ? true : false;
     }
@@ -114,12 +114,12 @@ abstract class ArchiveNetworkClient {
           if (!(20 > this.getPriorityRequestCount((byte) -92))) {
             throw new RuntimeException();
           }
-          this.field_o.a((byte) 124, var8);
+          this.field_o.addLast((byte) 124, var8);
         } else {
           if (this.getPrefetchRequestCount(0) >= 20) {
             throw new RuntimeException();
           }
-          this.field_j.a((byte) 125, var8);
+          this.field_j.addLast((byte) 125, var8);
         }
         return var8;
     }
@@ -346,10 +346,10 @@ abstract class ArchiveNetworkClient {
     }
 
     ArchiveNetworkClient() {
-        this.field_o = new al();
-        this.field_q = new al();
-        this.field_j = new al();
-        this.field_k = new al();
+        this.field_o = new SecondaryNodeQueue();
+        this.field_q = new SecondaryNodeQueue();
+        this.field_j = new SecondaryNodeQueue();
+        this.field_k = new SecondaryNodeQueue();
         this.field_c = new PacketBuffer(6);
         this.field_p = (byte) 0;
         this.field_i = 0;

@@ -75,11 +75,11 @@ final class DelegatingCanvas extends java.awt.Canvas {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (al.field_f.a(param1) &&
-            !param0.equals(al.field_f.c(-112))) {
-            al.field_f = de.a(param0, -49);
+          if (SecondaryNodeQueue.field_f.a(param1) &&
+            !param0.equals(SecondaryNodeQueue.field_f.c(-112))) {
+            SecondaryNodeQueue.field_f = de.a(param0, -49);
           }
-          stackIn_4_0 = al.field_f;
+          stackIn_4_0 = SecondaryNodeQueue.field_f;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

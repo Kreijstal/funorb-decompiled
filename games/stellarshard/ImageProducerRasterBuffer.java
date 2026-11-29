@@ -68,7 +68,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         }
     }
 
-    final static boolean a(ha param0, byte param1) {
+    final static boolean a(CipheredBitPacketBuffer param0, byte param1) {
         RuntimeException var2 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;
@@ -79,7 +79,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           if (param1 >= -2) {
             field_h = (String[]) null;
           }
-          stackIn_5_0 = (1 == param0.e(1, 8));
+          stackIn_5_0 = (1 == param0.readBits(1, 8));
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

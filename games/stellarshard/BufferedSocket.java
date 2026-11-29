@@ -310,7 +310,7 @@ final class BufferedSocket implements Runnable {
               if (!GameEntity.b(64, 1)) {
                 return false;
               }
-              hk.field_k = EditableTextField.field_N.h((byte) -9);
+              hk.field_k = EditableTextField.field_N.readCipheredByte((byte) -9);
               EditableTextField.field_N.position = 0;
               ue.field_b = param1[hk.field_k];
             }

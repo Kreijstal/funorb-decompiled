@@ -401,7 +401,7 @@ final class n {
         int stackIn_61_0 = 0;
         RuntimeException decompiledCaughtException = null;
         boolean stackOut_53_0;
-        ha var1 = null;
+        CipheredBitPacketBuffer var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;
         Object var3 = null;

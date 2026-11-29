@@ -8,7 +8,7 @@ final class wh {
     static String field_d;
     static Sprite field_a;
 
-    final static byte[] a(int param0, ha param1, byte[] param2, byte param3) {
+    final static byte[] a(int param0, CipheredBitPacketBuffer param1, byte[] param2, byte param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -27,7 +27,7 @@ final class wh {
         var9 = stellarshard.field_B;
         try {
           var4_int = 69 % ((param3 + 61) / 48);
-          var5 = param1.e(param0, 8);
+          var5 = param1.readBits(param0, 8);
           if (0 == var5) {
             stackIn_3_0 = null;
             return (byte[]) (stackIn_3_0);
@@ -36,11 +36,11 @@ final class wh {
             param2.length != var5) {
             param2 = new byte[var5];
           }
-          var6 = param1.e(3, 8);
-          var7 = (byte)param1.e(8, 8);
+          var6 = param1.readBits(3, 8);
+          var7 = (byte)param1.readBits(8, 8);
           if (var6 > 0) {
             for (var8 = 0; var8 < var5; var8++) {
-              param2[var8] = (byte)(var7 + param1.e(var6, 8));
+              param2[var8] = (byte)(var7 + param1.readBits(var6, 8));
             }
           } else {
             for (var8 = 0; var8 < var5; var8++) {

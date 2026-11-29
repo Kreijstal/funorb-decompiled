@@ -112,7 +112,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             var8 = dd.field_h;
           } else {
             if (var9 == ak.field_d) {
-              var8 = al.field_e;
+              var8 = SecondaryNodeQueue.field_e;
             }
           }
           dupTemp$0 = new LabeledWidgetContainer(10, this.field_k, -20 + this.field_p, 25, this.field_Q, false, 80, 3, var7, 16777215, var8);

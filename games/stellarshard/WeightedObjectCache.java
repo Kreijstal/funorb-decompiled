@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wa {
+final class WeightedObjectCache {
     private int field_d;
     static String field_b;
     private IterableNodeHashTable field_a;
@@ -47,33 +47,33 @@ final class wa {
         }
     }
 
-    final static String a(int param0) {
+    final static String readPendingBrowserUrl(int param0) {
         if (param0 != -1) {
           return (String) null;
         }
         return EditableTextField.field_N.readString((byte) 91);
     }
 
-    public static void b(int param0) {
+    public static void clearWeightedCacheReferences(int param0) {
         field_e = null;
         field_b = null;
         if (param0 != 0) {
-          wa.isSupportedCp1252KeyCharacter('\n', (byte) 2);
+          WeightedObjectCache.isSupportedCp1252KeyCharacter('\n', (byte) 2);
         }
     }
 
-    final void a(Object param0, long param1, int param2) {
+    final void put(Object param0, long param1, int param2) {
         try {
           if (param2 != -22424) {
             field_b = (String) null;
           }
-          this.a(-123, 1, param1, param0);
+          this.putWeighted(-123, 1, param1, param0);
         } catch (RuntimeException runtimeException) {
           throw ma.a((Throwable) ((Object) runtimeException), "wa.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
-    private final void a(int param0, int param1, long param2, Object param3) {
+    private final void putWeighted(int param0, int param1, long param2, Object param3) {
         gj var6 = null;
         ld var6_ref = null;
         int var7 = stellarshard.field_B;
@@ -82,13 +82,13 @@ final class wa {
             throw new IllegalStateException();
           }
           if (param0 >= -113) {
-            this.a(-81L, (byte) 23);
+            this.remove(-81L, (byte) 23);
           }
-          this.a(param2, (byte) 110);
+          this.remove(param2, (byte) 110);
           this.field_d = this.field_d - param1;
           while (0 > this.field_d) {
             var6 = (gj) (this.field_f.b((byte) 103));
-            this.a(var6, (byte) 124);
+            this.removeEntry(var6, (byte) 124);
           }
           var6_ref = new ld(param3, param1);
           this.field_a.put((byte) 30, var6_ref, param2);
@@ -99,7 +99,7 @@ final class wa {
         }
     }
 
-    final Object b(long param0, byte param1) {
+    final Object get(long param0, byte param1) {
         ld var6 = null;
         gj var7 = (gj) (this.field_a.get(param0, -1));
         if (var7 == null) {
@@ -134,7 +134,7 @@ final class wa {
         return var5;
     }
 
-    private final void a(gj param0, byte param1) {
+    private final void removeEntry(gj param0, byte param1) {
         if (param1 < 116) {
           return;
         }
@@ -149,17 +149,17 @@ final class wa {
         }
     }
 
-    private final void a(long param0, byte param1) {
+    private final void remove(long param0, byte param1) {
         gj var4 = (gj) (this.field_a.get(param0, -1));
         if (param1 > 106) {
-          this.a(var4, (byte) 118);
+          this.removeEntry(var4, (byte) 118);
           return;
         }
-        wa.b(-119);
-        this.a(var4, (byte) 118);
+        WeightedObjectCache.clearWeightedCacheReferences(-119);
+        this.removeEntry(var4, (byte) 118);
     }
 
-    private wa() throws Throwable {
+    private WeightedObjectCache() throws Throwable {
         throw new Error();
     }
 

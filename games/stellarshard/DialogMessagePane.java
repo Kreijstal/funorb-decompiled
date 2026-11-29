@@ -5,7 +5,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
     private String field_C;
     private int[] field_K;
     static ResourceArchive field_E;
-    static d field_L;
+    static TrackerModulePlayer field_L;
     static String field_D;
     private ProgressMessageDialog field_I;
     static int field_F;

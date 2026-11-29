@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class al {
+final class SecondaryNodeQueue {
     static String field_a;
     static int field_c;
     static long field_b;
@@ -10,7 +10,7 @@ final class al {
     private DualLinkNode field_g;
     static String field_e;
 
-    final int b(byte param0) {
+    final int size(byte param0) {
         int var4 = stellarshard.field_B;
         int var2 = 0;
         DualLinkNode var3 = this.field_d.field_m;
@@ -29,7 +29,7 @@ final class al {
         return var2;
     }
 
-    final DualLinkNode a(byte param0) {
+    final DualLinkNode removeFirst(byte param0) {
         DualLinkNode var2 = this.field_d.field_m;
         if (param0 < 57) {
           field_e = (String) null;
@@ -46,7 +46,7 @@ final class al {
         return null;
     }
 
-    final void a(byte param0, DualLinkNode param1) {
+    final void addLast(byte param0, DualLinkNode param1) {
         try {
           if (param1.field_l != null) {
             param1.unlinkSecondary((byte) 36);
@@ -54,7 +54,7 @@ final class al {
           param1.field_l = this.field_d.field_l;
           param1.field_m = this.field_d;
           if (param0 < 122) {
-            this.a(-109);
+            this.next(-109);
           }
           param1.field_l.field_m = param1;
           param1.field_m.field_l = param1;
@@ -72,7 +72,7 @@ final class al {
         field_e = null;
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode next(int param0) {
         if (param0 > -94) {
           return (DualLinkNode) null;
         }
@@ -85,7 +85,7 @@ final class al {
         return null;
     }
 
-    final static void b(boolean param0) {
+    final static void clearMeshFaceBucketCounts(boolean param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -120,7 +120,7 @@ final class al {
         }
     }
 
-    final DualLinkNode a(boolean param0) {
+    final DualLinkNode first(boolean param0) {
         DualLinkNode var2 = this.field_d.field_m;
         if (var2 == this.field_d) {
           this.field_g = null;
@@ -133,7 +133,7 @@ final class al {
         return (DualLinkNode) null;
     }
 
-    public al() {
+    public SecondaryNodeQueue() {
         this.field_d = new DualLinkNode();
         this.field_d.field_l = this.field_d;
         this.field_d.field_m = this.field_d;

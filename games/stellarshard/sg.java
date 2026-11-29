@@ -86,8 +86,8 @@ final class sg {
           IOException var15 = null;
           RuntimeException var15_ref = null;
           try {
-            EditableTextField.field_N = new ha(param9);
-            StandardContentDialog.field_fb = new ha(param0);
+            EditableTextField.field_N = new CipheredBitPacketBuffer(param9);
+            StandardContentDialog.field_fb = new CipheredBitPacketBuffer(param0);
             il.field_v = param4;
             ProxyAuthenticationRequiredException.field_b = param7;
             t.field_f = param12;

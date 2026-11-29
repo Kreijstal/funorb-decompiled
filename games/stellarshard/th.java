@@ -134,11 +134,11 @@ final class th {
     }
 
     final static void a(int param0, fk param1, int param2) {
-        ha var5 = null;
+        CipheredBitPacketBuffer var5 = null;
         int var4 = 0;
         try {
           var5 = StandardContentDialog.field_fb;
-          var5.f(param0, 950);
+          var5.writeCipheredByte(param0, 950);
           var5.position = var5.position + 1;
           var4 = var5.position;
           var5.writeByte(false, param2);

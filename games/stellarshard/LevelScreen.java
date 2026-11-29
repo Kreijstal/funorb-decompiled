@@ -236,7 +236,7 @@ final class LevelScreen extends ib {
                     !param5)) {
                     if (null != DialogMessagePane.field_L) {
                       nj.field_o.removeOwnedListener(DialogMessagePane.field_L);
-                      DialogMessagePane.field_L.c();
+                      DialogMessagePane.field_L.resetWhileDetached();
                       DialogMessagePane.field_L = null;
                       if (var8 != 0) {
                         DialogMessagePane.field_L = MouseWheelInput.field_c;
@@ -250,7 +250,7 @@ final class LevelScreen extends ib {
                   if (DialogMessagePane.field_L == null) {
                     return;
                   }
-                  DialogMessagePane.field_L.d(IterableNodeHashTable.field_c / 2);
+                  DialogMessagePane.field_L.setMasterVolume(IterableNodeHashTable.field_c / 2);
                   if (var8 == 0) {
                     return;
                   }
@@ -380,12 +380,12 @@ final class LevelScreen extends ib {
                 IterableNodeHashTable.field_c = 10;
                 if (DialogMessagePane.field_L != null) {
                   nj.field_o.removeOwnedListener(DialogMessagePane.field_L);
-                  DialogMessagePane.field_L.c();
+                  DialogMessagePane.field_L.resetWhileDetached();
                   DialogMessagePane.field_L = null;
                 }
               }
               if (null != DialogMessagePane.field_L) {
-                DialogMessagePane.field_L.d(IterableNodeHashTable.field_c / 2);
+                DialogMessagePane.field_L.setMasterVolume(IterableNodeHashTable.field_c / 2);
               }
             }
           }
@@ -607,7 +607,7 @@ final class LevelScreen extends ib {
                           }
                           if (decompiledFrameRemainder0) {
                             nj.field_o.removeOwnedListener(DialogMessagePane.field_L);
-                            DialogMessagePane.field_L.c();
+                            DialogMessagePane.field_L.resetWhileDetached();
                             DialogMessagePane.field_L = null;
                             decompiledFrameRemainder0 = (var4 != 0);
                           }
@@ -1027,7 +1027,7 @@ final class LevelScreen extends ib {
             if (DialogMessagePane.field_L == null) {
               return;
             }
-            DialogMessagePane.field_L.d(IterableNodeHashTable.field_c / 2);
+            DialogMessagePane.field_L.setMasterVolume(IterableNodeHashTable.field_c / 2);
             if (var4 == 0) {
               return;
             }
@@ -1517,7 +1517,7 @@ final class LevelScreen extends ib {
             qj.field_a.drawString(te.field_b, 68 + var2_intLifetime1, var3Lifetime1Lifetime1 + 12, 16777215, -1);
             e.field_g[10].draw(var2_intLifetime1, var3Lifetime1Lifetime1);
             var3Lifetime1Lifetime1 += 40;
-            qj.field_a.drawString(ha.field_x, var2_intLifetime1 + 68, 12 + var3Lifetime1Lifetime1, 16777215, -1);
+            qj.field_a.drawString(CipheredBitPacketBuffer.field_x, var2_intLifetime1 + 68, 12 + var3Lifetime1Lifetime1, 16777215, -1);
             var2_intLifetime1 += 192;
             var3Lifetime1Lifetime2 = var4Lifetime1;
             e.field_g[11].draw(var2_intLifetime1, var3Lifetime1Lifetime2);

@@ -81,11 +81,11 @@ final class ByteArrayPoolSupport {
           field_a = 3;
         }
         if (100 == param0 &&
-          db.field_g > 0) {
-          fieldTemp$0 = db.field_g - 1;
-          db.field_g = db.field_g - 1;
+          SpriteBackedWidgetStyle.field_g > 0) {
+          fieldTemp$0 = SpriteBackedWidgetStyle.field_g - 1;
+          SpriteBackedWidgetStyle.field_g = SpriteBackedWidgetStyle.field_g - 1;
           var2_ref_byte__ = ProgressMessageDialog.field_ib[fieldTemp$0];
-          ProgressMessageDialog.field_ib[db.field_g] = null;
+          ProgressMessageDialog.field_ib[SpriteBackedWidgetStyle.field_g] = null;
           return var2_ref_byte__;
         }
         if (param0 == 5000 &&

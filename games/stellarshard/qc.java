@@ -42,21 +42,21 @@ final class qc {
           }
           if (var2_int != -1) {
             boolean decompiledFrameRemainder0 = true;
-            if (ha.field_w < cj.field_a) {
-              ha.field_w = ha.field_w + 1;
-              if (cj.field_c < ha.field_w && (ed.field_a == null ||
+            if (CipheredBitPacketBuffer.field_w < cj.field_a) {
+              CipheredBitPacketBuffer.field_w = CipheredBitPacketBuffer.field_w + 1;
+              if (cj.field_c < CipheredBitPacketBuffer.field_w && (ed.field_a == null ||
                 null == ed.field_a[nk.field_c])) {
-                ha.field_w = ha.field_w - 1;
+                CipheredBitPacketBuffer.field_w = CipheredBitPacketBuffer.field_w - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
-                if (ha.field_w >= cj.field_a &&
+                if (CipheredBitPacketBuffer.field_w >= cj.field_a &&
                   ed.field_a[(1 + nk.field_c) % var2_int] == null) {
-                  ha.field_w = ha.field_w - 1;
+                  CipheredBitPacketBuffer.field_w = CipheredBitPacketBuffer.field_w - 1;
                 }
               }
             }
-            if (cj.field_a <= ha.field_w) {
+            if (cj.field_a <= CipheredBitPacketBuffer.field_w) {
               tc.field_w = nk.field_c;
               if (nj.field_g) {
                 nk.field_c = nk.field_c + 1;
@@ -69,9 +69,9 @@ final class qc {
                   nk.field_c = nk.field_c + var2_int;
                 }
               }
-              ha.field_w = ha.field_w - cj.field_a;
+              CipheredBitPacketBuffer.field_w = CipheredBitPacketBuffer.field_w - cj.field_a;
             }
-            if (ha.field_w > cj.field_c) {
+            if (CipheredBitPacketBuffer.field_w > cj.field_c) {
               nj.field_g = true;
             }
           }
@@ -85,26 +85,26 @@ final class qc {
                 269 > FullscreenNoticeType.field_b) {
                 nj.field_g = false;
                 var4 = 1;
-                ha.field_w = cj.field_a;
+                CipheredBitPacketBuffer.field_w = cj.field_a;
               }
               if (FullscreenNoticeType.field_b > 586 &&
                 FullscreenNoticeType.field_b < MatchingFieldValidator.field_l.field_v + 586) {
                 var4 = 1;
-                ha.field_w = cj.field_a;
+                CipheredBitPacketBuffer.field_w = cj.field_a;
                 nj.field_g = true;
               }
             }
             if (var4 == 0 &&
-              ha.field_w > cj.field_c &&
+              CipheredBitPacketBuffer.field_w > cj.field_c &&
               KeyHandler.field_a > var3 &&
               MatchingFieldValidator.field_l.field_y + var3 > KeyHandler.field_a) {
               if (ni.field_e > 269 - MatchingFieldValidator.field_l.field_v &&
                 ni.field_e < 269) {
-                ha.field_w = cj.field_c;
+                CipheredBitPacketBuffer.field_w = cj.field_c;
               }
               if (ni.field_e > 586 &&
                 586 + MatchingFieldValidator.field_l.field_v > ni.field_e) {
-                ha.field_w = cj.field_c;
+                CipheredBitPacketBuffer.field_w = cj.field_c;
               }
             }
           }
@@ -289,7 +289,7 @@ final class qc {
                 stellarshard.field_L[var5] = hc.field_m[var5];
               }
               stellarshard.field_L[var4 - 3] = "";
-              stellarshard.field_L[var4 - 2] = ha.field_v;
+              stellarshard.field_L[var4 - 2] = CipheredBitPacketBuffer.field_v;
               RegistrationAgreementPane.field_J[var4 - 2] = 0;
               pk.field_j[0] = 3;
               stellarshard.field_L[var4 - 1] = td.field_a;
