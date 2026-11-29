@@ -1761,7 +1761,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("waitingfor_graphics", 0);
                 if (null != var2) {
-                  td.field_o = mj.a((byte) 5, var2);
+                  LevelImpactEffect.field_o = mj.a((byte) 5, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("waitingfor_models", 0);
                 if (var2 != null) {

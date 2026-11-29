@@ -143,7 +143,7 @@ final class LevelActor {
               var6_intLifetime1 = 0;
               while (true) {
                 if (var6_intLifetime1 < 3) {
-                  sd.field_a.a(hi.a(32, 4, this.field_T) + (var5 - 16), true, var3, hi.a(64, param0 + 4, this.field_T) + (var4 - 32), 0, true);
+                  sd.field_a.spawnLevelActor(hi.a(32, 4, this.field_T) + (var5 - 16), true, var3, hi.a(64, param0 + 4, this.field_T) + (var4 - 32), 0, true);
                   var6_intLifetime1++;
                   if (var7 == 0) {
                     continue;
@@ -187,7 +187,7 @@ final class LevelActor {
             }
           }
           if (var3 != -1) {
-            var6 = sd.field_a.a(var5, true, var3, var4, 0, true);
+            var6 = sd.field_a.spawnLevelActor(var5, true, var3, var4, 0, true);
             if (61 == this.field_Q) {
               var6.field_o = var6.field_o - (double)var6.field_I;
             }
@@ -1922,7 +1922,7 @@ final class LevelActor {
             if (this.field_Q == 9) {
               var3_intLifetime1 = 0;
               while (var3_intLifetime1 < 4) {
-                var4 = sd.field_a.a((int)(this.field_N + (double)(this.field_t / 2)), true, 8, (int)(this.field_o + (double)(this.field_I / 2)), 0, true);
+                var4 = sd.field_a.spawnLevelActor((int)(this.field_N + (double)(this.field_t / 2)), true, 8, (int)(this.field_o + (double)(this.field_I / 2)), 0, true);
                 var5 = (1.0 + Math.random()) / 2.0;
                 var7 = Math.random() * 6.283185307179586;
                 var4.field_l = this.field_l + var5 * ji.a(65535, var7);
@@ -1942,7 +1942,7 @@ final class LevelActor {
               (this.field_Q == 10)) {
               var3_intLifetime1Lifetime1 = 0;
               while (var3_intLifetime1Lifetime1 < 2) {
-                var4Lifetime1 = sd.field_a.a((int)(this.field_N + (double)(this.field_t / 2)), true, 9, (int)(this.field_o + (double)(this.field_I / 2)), 0, true);
+                var4Lifetime1 = sd.field_a.spawnLevelActor((int)(this.field_N + (double)(this.field_t / 2)), true, 9, (int)(this.field_o + (double)(this.field_I / 2)), 0, true);
                 var5Lifetime1 = (1.0 + Math.random()) / 2.0;
                 var7Lifetime1 = Math.random() * 6.283185307179586;
                 var4Lifetime1.field_l = this.field_l + var5Lifetime1 * ji.a(param1 + 65525, var7Lifetime1);
@@ -2140,7 +2140,7 @@ final class LevelActor {
             var4 == 0) {
             if (this.field_J == 2 ||
               this.field_J == 3) {
-              sd.field_a.a((int)(this.field_N + (double)this.field_t), true, 9, (int)((double)this.field_I + this.field_o), 0, true);
+              sd.field_a.spawnLevelActor((int)(this.field_N + (double)this.field_t), true, 9, (int)((double)this.field_I + this.field_o), 0, true);
             }
             var2_int = 36;
             decompiledFrameRemainder0 = false;
@@ -2149,7 +2149,7 @@ final class LevelActor {
           }
           if (decompiledFrameRemainder0) {
             var2_int = 64;
-            sd.field_a.a((int)((double)this.field_t + this.field_N), true, 4, (int)((double)this.field_I + this.field_o), 0, true);
+            sd.field_a.spawnLevelActor((int)((double)this.field_t + this.field_N), true, 4, (int)((double)this.field_I + this.field_o), 0, true);
           }
           if (var2_int != -1) {
             th.a(-27610, 32, ConfirmedEmailAvailabilityValidator.a(112, (int)this.field_o), nl.field_r[var2_int]);

@@ -369,7 +369,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             LabeledWidgetContainer.field_N.position = 0;
             if (100 <= var9Lifetime1 &&
               var9Lifetime1 <= 105) {
-              td.field_m = new String[-100 + var9Lifetime1];
+              LevelImpactEffect.field_m = new String[-100 + var9Lifetime1];
               MarkerSliderWidget.field_O = kc.field_n;
             } else {
               if (248 == var9Lifetime1) {
@@ -397,9 +397,9 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               var10Lifetime1 = LabeledWidgetContainer.field_N.readUnsignedShort(-788751192);
               LabeledWidgetContainer.field_N.position = 0;
               if (NameSuggestionsPanel.a(var10Lifetime1, 5929)) {
-                var11 = td.field_m.length;
+                var11 = LevelImpactEffect.field_m.length;
                 for (var12 = 0; var11 > var12; var12++) {
-                  td.field_m[var12] = LabeledWidgetContainer.field_N.readPrefixedString(-75);
+                  LevelImpactEffect.field_m[var12] = LabeledWidgetContainer.field_N.readPrefixedString(-75);
                 }
                 eg.a((byte) 126);
                 dk.field_b = false;

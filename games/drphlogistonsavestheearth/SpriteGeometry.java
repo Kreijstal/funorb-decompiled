@@ -59,7 +59,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         cj.field_e = null;
         ValidationStatusIcon.field_J = 0;
         ul.field_d = 0;
-        ParticleTrail.field_j = new td[3];
+        ParticleTrail.field_j = new LevelImpactEffect[3];
         if (param0 == -8372) {
           pa.field_c = -100;
           sd.field_a.a(255, 0);
@@ -121,7 +121,7 @@ abstract class SpriteGeometry extends DualLinkNode {
               }
               BufferedSocket.field_a = -150;
               sd.field_a.field_J = 0;
-              sd.field_a.s(86);
+              sd.field_a.resetLevelSession(86);
               return;
             case 6:
               ByteArrayPoolSupport.a(param0 + 8371, true, le.field_e);
@@ -231,7 +231,7 @@ abstract class SpriteGeometry extends DualLinkNode {
                   }
                   BufferedSocket.field_a = -150;
                   sd.field_a.field_J = 0;
-                  sd.field_a.s(86);
+                  sd.field_a.resetLevelSession(86);
                   return;
                 }
                 if (0 >= hb.field_g) {
@@ -247,7 +247,7 @@ abstract class SpriteGeometry extends DualLinkNode {
                   }
                   BufferedSocket.field_a = -150;
                   sd.field_a.field_J = 0;
-                  sd.field_a.s(86);
+                  sd.field_a.resetLevelSession(86);
                   return;
                 }
               }
@@ -261,21 +261,21 @@ abstract class SpriteGeometry extends DualLinkNode {
                 }
                 BufferedSocket.field_a = -150;
                 sd.field_a.field_J = 0;
-                sd.field_a.s(86);
+                sd.field_a.resetLevelSession(86);
                 return;
               }
               if (DiskArchiveRequest.field_K.length > sd.field_a.levelNumber) {
                 sd.field_a.field_G = DiskArchiveRequest.field_K[sd.field_a.levelNumber];
                 BufferedSocket.field_a = -150;
                 sd.field_a.field_J = 0;
-                sd.field_a.s(86);
+                sd.field_a.resetLevelSession(86);
                 return;
               }
               ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
               sd.field_a.d((byte) 98);
               BufferedSocket.field_a = -150;
               sd.field_a.field_J = 0;
-              sd.field_a.s(86);
+              sd.field_a.resetLevelSession(86);
               return;
             case 4:
               ByteArrayPoolSupport.a(-1, true, hi.field_l);
@@ -306,7 +306,7 @@ abstract class SpriteGeometry extends DualLinkNode {
               }
               BufferedSocket.field_a = -150;
               sd.field_a.field_J = 0;
-              sd.field_a.s(86);
+              sd.field_a.resetLevelSession(86);
               return;
             case 6:
               ByteArrayPoolSupport.a(param0 + 8371, true, le.field_e);
@@ -342,7 +342,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         }
         BufferedSocket.field_a = -150;
         sd.field_a.field_J = 0;
-        sd.field_a.s(86);
+        sd.field_a.resetLevelSession(86);
     }
 
     SpriteGeometry() {

@@ -660,9 +660,9 @@ abstract class GameClientShell extends GameAppletShell {
           if (var4 == 1) {
             var5_int = MouseWheelInput.a(fj.f(36), hg.d((byte) -21), (byte) -85);
             if (var5_int != -1) {
-              GrowableIntArray.a(var5_int, td.field_m, MusicPatchNode.field_p, 105);
+              GrowableIntArray.a(var5_int, LevelImpactEffect.field_m, MusicPatchNode.field_p, 105);
               MusicPatchNode.field_p = null;
-              td.field_m = null;
+              LevelImpactEffect.field_m = null;
             }
             var11 = qj.a(-11);
             if (var11 != null) {
@@ -672,9 +672,9 @@ abstract class GameClientShell extends GameAppletShell {
           if (var4 == 2) {
             var5_intLifetime1 = hb.a(-60, DisplayMode.a(false), this.field_u, MatchingFieldValidator.e((byte) 127), MidiPcmStream.getAccountCreationAge(109), IntrusiveDeque.f(-51), ImageProducerRasterBuffer.a(true));
             if (var5_intLifetime1 != -1) {
-              WeightedCacheEntry.completeAccountCreationRequest(var5_intLifetime1, MusicPatchNode.field_p, (byte) 117, td.field_m);
+              WeightedCacheEntry.completeAccountCreationRequest(var5_intLifetime1, MusicPatchNode.field_p, (byte) 117, LevelImpactEffect.field_m);
               MusicPatchNode.field_p = null;
-              td.field_m = null;
+              LevelImpactEffect.field_m = null;
             }
           }
           if (var4 == 3) {

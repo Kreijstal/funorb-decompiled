@@ -226,7 +226,7 @@ final class GameMenuPage {
             return;
           }
           var3_int = 255;
-          var4 = td.field_g[sd.field_a.levelNumber];
+          var4 = LevelImpactEffect.field_g[sd.field_a.levelNumber];
           if (ul.field_d < 100) {
             var3_int = (int)(2.55 * (double)ul.field_d);
           } else {
@@ -474,7 +474,7 @@ final class GameMenuPage {
           this.drawMenuHeaderAndPanel((IndexedSprite) null, 32, 19, -17);
         }
         if (CursorBackedSecondaryDeque.field_d ||
-          td.field_g[sd.field_a.levelNumber] < ul.field_d) {
+          LevelImpactEffect.field_g[sd.field_a.levelNumber] < ul.field_d) {
           ek.a(-80, false, -1);
           ul.field_d = 0;
         }
@@ -953,7 +953,7 @@ final class GameMenuPage {
           field_f = (IndexedSprite[]) null;
         }
         if (0 == (!CursorBackedSecondaryDeque.field_d ? 1 : 0) ||
-          td.field_g[sd.field_a.levelNumber] < ul.field_d) {
+          LevelImpactEffect.field_g[sd.field_a.levelNumber] < ul.field_d) {
           ek.a(-63, false, -1);
           ul.field_d = 0;
         }
@@ -1331,7 +1331,7 @@ final class GameMenuPage {
         }
         stackIn_5_0 = !(CursorBackedSecondaryDeque.field_d);
         if (!stackIn_5_0 ||
-          !(ul.field_d <= td.field_g[sd.field_a.levelNumber])) {
+          !(ul.field_d <= LevelImpactEffect.field_g[sd.field_a.levelNumber])) {
           ek.a(-125, true, -1);
           ul.field_d = 0;
         }
@@ -1342,7 +1342,7 @@ final class GameMenuPage {
           this.field_g = -103;
         }
         if (CursorBackedSecondaryDeque.field_d ||
-          ul.field_d > td.field_g[sd.field_a.levelNumber]) {
+          ul.field_d > LevelImpactEffect.field_g[sd.field_a.levelNumber]) {
           ek.a(-79, false, -1);
           ul.field_d = 0;
         }

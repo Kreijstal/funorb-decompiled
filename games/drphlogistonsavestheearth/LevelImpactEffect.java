@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class td {
+final class LevelImpactEffect {
     static int[] field_g;
     private PcmSampleStream field_b;
     static boolean field_f;
@@ -28,7 +28,7 @@ final class td {
         field_m = null;
     }
 
-    final void a(boolean param0) {
+    final void drawImpactEffect(boolean param0) {
         boolean stackIn_14_1 = false;
         int var2;
         int var3;
@@ -78,12 +78,12 @@ final class td {
         }
     }
 
-    final boolean a(byte param0) {
+    final boolean advanceEffectAndCheckCompletion(byte param0) {
         boolean stackIn_7_1 = false;
         boolean stackIn_14_0 = false;
         this.field_k = this.field_k + 1;
         if (param0 > -98) {
-          td.clearStaticReferences(-106);
+          LevelImpactEffect.clearStaticReferences(-106);
         }
         stackIn_7_1 = (this.field_b == null) || (this.field_b.isSamplePositionOutOfRange());
         boolean decompiledFrameRemainder0 = true;
@@ -99,7 +99,7 @@ final class td {
         return stackIn_14_0;
     }
 
-    td(int param0, int param1, int param2, int param3) {
+    LevelImpactEffect(int param0, int param1, int param2, int param3) {
         int var9 = 0;
         int var8 = 0;
         int var8Lifetime1;

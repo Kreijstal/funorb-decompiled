@@ -95,7 +95,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         var2 = var9;
         var3 = var9.readUnsignedByte(31760);
         stackIn_3_0 = ((128 & var3) != 0);
-        td.field_f = stackIn_3_0;
+        LevelImpactEffect.field_f = stackIn_3_0;
         EditableTextField.field_J = 127 & var3;
         PowerUpPickup.field_o = var9.readUnsignedByte(31760);
         var4 = -87 % ((param1 + 47) / 45);

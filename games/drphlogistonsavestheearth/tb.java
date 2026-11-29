@@ -28,7 +28,7 @@ final class tb {
           return LabeledWidgetContainer.field_J;
         }
         if (!AccountCreationResultPanel.field_Jb.ensureIndexLoaded(0)) {
-          return td.field_o;
+          return LevelImpactEffect.field_o;
         }
         if (!AccountCreationResultPanel.field_Jb.tryLoadGroupByName(255, "commonui")) {
           return sa.field_b + " - " + AccountCreationResultPanel.field_Jb.getGroupLoadPercentByName(10461, "commonui") + "%";

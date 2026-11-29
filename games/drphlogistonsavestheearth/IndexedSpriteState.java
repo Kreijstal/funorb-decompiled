@@ -11,7 +11,7 @@ abstract class IndexedSpriteState {
     static int field_b;
     int field_k;
     int field_a;
-    static td field_e;
+    static LevelImpactEffect field_e;
     static int field_g;
 
     public static void clearStaticReferences(int param0) {

@@ -533,7 +533,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           LevelProjectile.clearStaticReferences(param0);
           PowerUpPickup.clearStaticReferences(9);
           LevelActor.clearActorSharedResources((byte) -114);
-          td.clearStaticReferences(869637800);
+          LevelImpactEffect.clearStaticReferences(869637800);
           ParticleTrail.clearStaticReferences(7268);
           IntrusiveNode.clearStaticReferences(10589);
           MidiPcmStream.clearDeclaredStaticReferences(-921185753);
@@ -927,7 +927,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           boolean decompiledFrameRemainder0 = true;
           if (r.field_d == CursorBackedSecondaryDeque.field_f) {
             if (CursorBackedSecondaryDeque.field_f == -1) {
-              sd.field_a.y(6212);
+              sd.field_a.drawLevelFrame(6212);
               decompiledFrameRemainder0 = (var4 != 0);
             }
             if (decompiledFrameRemainder0) {
@@ -940,10 +940,10 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               if (CursorBackedSecondaryDeque.field_f != -1) {
                 th.field_a[CursorBackedSecondaryDeque.field_f].drawMenuPage(-8448);
                 if (var4 != 0) {
-                  sd.field_a.y(6212);
+                  sd.field_a.drawLevelFrame(6212);
                 }
               } else {
-                sd.field_a.y(6212);
+                sd.field_a.drawLevelFrame(6212);
               }
               SpriteAndRasterEffects.interpolateRasterRows(ue.field_b * 15 + 1);
               SpriteAndRasterEffects.blendRasterRegionWithLuminanceTint(0, 0, 640, 480, 14713896, ue.field_b * 10);
@@ -951,9 +951,9 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
                 lf.field_b = 0;
                 if (r.field_d != -1) {
                   th.field_a[r.field_d].drawMenuPage(-8448);
-                  sd.field_a.y(6212);
+                  sd.field_a.drawLevelFrame(6212);
                 } else {
-                  sd.field_a.y(6212);
+                  sd.field_a.drawLevelFrame(6212);
                 }
                 SpriteAndRasterEffects.interpolateRasterRows(15 * (-ue.field_b + 32 + 1));
                 SpriteAndRasterEffects.blendRasterRegionWithLuminanceTint(0, 0, 640, 480, 22070844, -(10 * ue.field_b) + 320);
@@ -963,10 +963,10 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               if (r.field_d != -1) {
                 th.field_a[r.field_d].drawMenuPage(-8448);
                 if (var4 != 0) {
-                  sd.field_a.y(6212);
+                  sd.field_a.drawLevelFrame(6212);
                 }
               } else {
-                sd.field_a.y(6212);
+                sd.field_a.drawLevelFrame(6212);
               }
               SpriteAndRasterEffects.interpolateRasterRows(15 * (-ue.field_b + 32 + 1));
               SpriteAndRasterEffects.blendRasterRegionWithLuminanceTint(0, 0, 640, 480, 22070844, -(10 * ue.field_b) + 320);
@@ -1048,7 +1048,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               }
             }
             if (CursorBackedSecondaryDeque.field_f == -1) {
-              sd.field_a.r(param0 ^ 8794);
+              sd.field_a.tickLevelSession(param0 ^ 8794);
               if (var3 == 0) {
                 return;
               }
@@ -1088,7 +1088,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           if (!oh.a(param0 + 8755)) {
             MusicPatchEnvelope.field_f = BufferedRandomAccessFile.a(4, (byte) -125);
             if (null != sd.field_a) {
-              LevelActor.field_h = sd.field_a.j((byte) -68);
+              LevelActor.field_h = sd.field_a.buildRunScoreSubmission((byte) -68);
             }
             CursorBackedSecondaryDeque.field_f = hg.field_sb;
             eb.a((byte) 20);
@@ -2067,7 +2067,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
                             aa.field_b = null;
                             return false;
                           }
-                          we.a(ValidatedTextField.formatArchiveGroupLoadingProgress(td.field_o, sa.field_b, 34, "basic", ph.field_b), -118, 48.0f);
+                          we.a(ValidatedTextField.formatArchiveGroupLoadingProgress(LevelImpactEffect.field_o, sa.field_b, 34, "basic", ph.field_b), -118, 48.0f);
                           return false;
                         }
                         we.a(ValidatedTextField.formatArchiveGroupLoadingProgress(ByteStorage.field_d, ij.field_a, 34, "", GuestPlayConfirmationForm.field_P), -127, 45.0f);
@@ -2076,7 +2076,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
                       we.a(ValidatedTextField.formatArchiveGroupLoadingProgress(DefaultTextWidgetRenderer.field_s, CursorBackedSecondaryDeque.field_e, 34, "", mh.field_a), -115, 40.0f);
                       return false;
                     }
-                    we.a(ValidatedTextField.formatArchiveGroupLoadingProgress(td.field_o, sa.field_b, 34, "", kf.field_d), -118, 18.0f);
+                    we.a(ValidatedTextField.formatArchiveGroupLoadingProgress(LevelImpactEffect.field_o, sa.field_b, 34, "", kf.field_d), -118, 18.0f);
                     return false;
                   }
                   we.a(ValidatedTextField.formatArchiveGroupLoadingProgress(AccountCreationResultPanel.field_Fb, r.field_a, 34, "", ArchiveSourceManager.field_a), -105, 13.0f);

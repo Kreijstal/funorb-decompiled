@@ -107,7 +107,7 @@ final class fg {
     fg(boolean param0) {
         this.field_k = PowerUpPickup.field_o;
         this.field_i = MusicPatchPcmStream.field_m;
-        this.field_f = td.field_f;
+        this.field_f = LevelImpactEffect.field_f;
         this.field_a = EditableTextField.field_J;
         this.field_b = ProgressDialog.field_kb;
         this.field_c = fm.field_j;

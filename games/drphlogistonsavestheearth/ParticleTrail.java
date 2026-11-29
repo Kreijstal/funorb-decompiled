@@ -6,7 +6,7 @@ final class ParticleTrail {
     static long field_e;
     static int[] field_b;
     private double[] field_h;
-    static td[] field_j;
+    static LevelImpactEffect[] field_j;
     static boolean[] field_f;
     private double[] field_g;
     static RgbSprite field_l;
@@ -159,7 +159,7 @@ final class ParticleTrail {
     }
 
     static {
-        field_j = new td[3];
+        field_j = new LevelImpactEffect[3];
         field_f = new boolean[112];
         field_b = new int[8192];
         field_c = 0;
