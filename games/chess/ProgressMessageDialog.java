@@ -18,7 +18,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     static int field_Db;
     private boolean field_tb;
 
-    final static void l(int param0) {
+    final static void initializePlayerReportReasonLabels(int param0) {
         MusicPatchPcmStream.field_t = new String[TextHotspotBounds.field_j];
         MusicPatchPcmStream.field_t[5] = EmailSyntaxResult.field_f;
         MusicPatchPcmStream.field_t[11] = GuestPlayConfirmationForm.field_N;
@@ -70,7 +70,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
         this.field_P = false;
         if (this.field_zb) {
-          ProgressMessageDialog.m(10);
+          ProgressMessageDialog.showRestrictedAccountLogin(10);
           var2 = -90 % ((param0 + 67) / 41);
           return;
         }
@@ -200,7 +200,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    private final static void m(int param0) {
+    private final static void showRestrictedAccountLogin(int param0) {
         String var3 = null;
         String var2 = null;
         String var5 = null;
@@ -208,7 +208,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           throw new IllegalStateException();
         }
         if (param0 != 10) {
-          ProgressMessageDialog.m(-26);
+          ProgressMessageDialog.showRestrictedAccountLogin(-26);
           if (null != ArchiveProvider.field_d) {
             ArchiveProvider.field_d.closeDialog((byte) -113);
             var3 = PasswordLoginCredentials.getAccountIdentifierWithFallback((byte) -64);

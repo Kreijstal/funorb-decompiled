@@ -94,7 +94,7 @@ final class IsaacCipher {
         }
     }
 
-    final static void a(int param0, int param1, String param2, int param3, int param4, String param5) {
+    final static void writeLobbyChatPacket(int param0, int param1, String param2, int param3, int param4, String param5) {
         int var7 = 0;
         BitPacketBuffer var8 = EditableTextField.field_U;
         var8.writeCipheredByte(param3, param0 ^ -9832);
@@ -111,7 +111,7 @@ final class IsaacCipher {
           if (param5 == null) {
             var8.writeShort(param4, 119);
           } else {
-            StripedProgressWidget.a(var8, param5, param0 ^ 16701600);
+            StripedProgressWidget.writeCompressedChatText(var8, param5, param0 ^ 16701600);
           }
           var8.backpatchByteLength(-var7 + var8.position, -1);
         } catch (RuntimeException runtimeException) {
@@ -250,7 +250,7 @@ final class IsaacCipher {
         this.field_k = 256;
     }
 
-    final static PcmStreamMixer a(int param0) {
+    final static PcmStreamMixer getSharedPcmMixer(int param0) {
         if (param0 != -27212) {
           byte[] var2 = (byte[]) null;
           IsaacCipher.computeCrc32Prefix((byte[]) null, 98, 120);

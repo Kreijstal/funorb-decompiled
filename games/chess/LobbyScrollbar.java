@@ -113,7 +113,7 @@ final class LobbyScrollbar extends LobbyWidget {
         }
     }
 
-    final static void b(int param0, int param1) {
+    final static void sortAndLimitRankingRows(int param0, int param1) {
         int var2_int = 0;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -126,7 +126,7 @@ final class LobbyScrollbar extends LobbyWidget {
           }
           PendingProgressSubmission.sortRankingRange(ArrayWidgetContainer.field_F, param0 + param0, false, (byte) -118, RoundedTextButton.field_y, AccountRequestState.field_b + param0, param0);
           if (param1 >= -102) {
-            LobbyScrollbar.a(-89, -57, 110);
+            LobbyScrollbar.handleLobbyChatShortcuts(-89, -57, 110);
           }
           if (AccountRequestState.field_b > param0) {
             AccountRequestState.field_b = param0;
@@ -150,7 +150,7 @@ final class LobbyScrollbar extends LobbyWidget {
         }
     }
 
-    final static boolean a(int param0, int param1, int param2) {
+    final static boolean handleLobbyChatShortcuts(int param0, int param1, int param2) {
         int var3 = LobbySelectionState.field_d != null ? 1 : 0;
         if (9 == AccountRequestText.field_a &&
           EncodedNameLoginCredentials.canOpenQuickChatOptions(BufferedSocket.field_s, (byte) -43, WeightedLruCache.field_b, FullscreenFocusCanvas.field_f, LobbyRosterAndInterfaceSupport.field_i)) {
@@ -170,7 +170,7 @@ final class LobbyScrollbar extends LobbyWidget {
         if (AccountRequestText.field_a == 11 &&
           PendingProgressSubmission.field_m) {
           if (AccountRequestText.field_f == 2 &&
-            !SingleChildWidgetContainer.a(IndexedSpriteState.field_e, EmailFormatValidator.field_m, 29712)) {
+            !SingleChildWidgetContainer.isPrivateChatRecipientAvailable(IndexedSpriteState.field_e, EmailFormatValidator.field_m, 29712)) {
             return false;
           }
           if (AccountRequestText.field_f != 2 &&
@@ -178,7 +178,7 @@ final class LobbyScrollbar extends LobbyWidget {
             return false;
           }
           if (SecondaryNodeHashTable.c(false)) {
-            IsaacCipher.a(param0 ^ -17303, AccountRequestText.field_f, IndexedSpriteState.field_e, param1, DirectByteStorage.field_i, (String) null);
+            IsaacCipher.writeLobbyChatPacket(param0 ^ -17303, AccountRequestText.field_f, IndexedSpriteState.field_e, param1, DirectByteStorage.field_i, (String) null);
           }
           return true;
         }

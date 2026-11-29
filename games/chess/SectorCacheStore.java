@@ -25,7 +25,7 @@ final class SectorCacheStore {
         Throwable decompiledCaughtException = null;
         try {
           if (param2 != 59) {
-            SectorCacheStore.a(118);
+            SectorCacheStore.getNoticeContentWidth(118);
           }
           var5 = this.field_a;
           synchronized (var5) {
@@ -184,7 +184,7 @@ final class SectorCacheStore {
         return "" + this.field_g;
     }
 
-    final static boolean a(byte param0, boolean param1) {
+    final static boolean pollLobbySocketConnection(byte param0, boolean param1) {
         try {
           BitPacketBuffer var4 = null;
           BitPacketBuffer var5 = null;
@@ -195,7 +195,7 @@ final class SectorCacheStore {
             return false;
           }
           if (param0 != 68) {
-            SectorCacheStore.a((byte) -72, false);
+            SectorCacheStore.pollLobbySocketConnection((byte) -72, false);
           }
           long dupTemp$0 = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(param0 ^ 70);
           SpriteStateButton.field_t = dupTemp$0;
@@ -228,7 +228,7 @@ final class SectorCacheStore {
         }
     }
 
-    final static int a(int param0) {
+    final static int getNoticeContentWidth(int param0) {
         if (param0 != 5) {
           return -100;
         }

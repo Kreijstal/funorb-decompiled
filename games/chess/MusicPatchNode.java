@@ -46,7 +46,7 @@ final class MusicPatchNode extends IntrusiveNode {
         this.field_K = null;
     }
 
-    final static int d(int param0) {
+    final static int getClientTicksPerSecond(int param0) {
         if (param0 == -31137) {
           return (int)(1000000000L / DropTargetWidgetContainer.field_U);
         }
@@ -84,7 +84,7 @@ final class MusicPatchNode extends IntrusiveNode {
         }
     }
 
-    final static int a(boolean param0) {
+    final static int getContextMenuContentWidth(boolean param0) {
         if (param0) {
           field_I = (String) null;
           return DelayedGamePacket.field_o - LobbyOutputAndQuickChatSupport.field_g;
@@ -101,7 +101,7 @@ final class MusicPatchNode extends IntrusiveNode {
           field_w = null;
           return;
         }
-        MusicPatchNode.a(true);
+        MusicPatchNode.getContextMenuContentWidth(true);
         field_I = null;
         field_G = null;
         field_l = null;

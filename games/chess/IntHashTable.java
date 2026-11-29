@@ -68,7 +68,7 @@ final class IntHashTable {
           DraggableWidgetContainer.field_S = true;
           FrameTimer.field_f = param2;
           if (FrameTimer.field_f == 0) {
-            var3_int = TextFieldValidator.a(AgeValidator.field_m, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
+            var3_int = TextFieldValidator.wrapTextToBalancedLines(AgeValidator.field_m, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
             var4 = 3 + var3_int;
             VertexNormalAccumulator.field_k = new int[var4];
             FramedTextWidgetRenderer.field_g = new String[var4];
@@ -87,7 +87,7 @@ final class IntHashTable {
             VertexNormalAccumulator.field_k[var4 - 1] = 1;
             ContextMenuOverlayState.field_c[1] = 5;
           } else if (FrameTimer.field_f == 1) {
-            var3_int = TextFieldValidator.a(AgeValidator.field_m, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
+            var3_int = TextFieldValidator.wrapTextToBalancedLines(AgeValidator.field_m, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
             var4 = var3_int + 2;
             VertexNormalAccumulator.field_k = new int[var4];
             FramedTextWidgetRenderer.field_g = new String[var4];
@@ -105,9 +105,9 @@ final class IntHashTable {
           } else if (FrameTimer.field_f != 2) {
             if (3 == FrameTimer.field_f) {
               if (MatchingFieldValidator.field_l.privilegedTasksEnabled) {
-                var3_int = TextFieldValidator.a(DefaultTextWidgetRenderer.field_a, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
+                var3_int = TextFieldValidator.wrapTextToBalancedLines(DefaultTextWidgetRenderer.field_a, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
               } else {
-                var3_int = TextFieldValidator.a(Chess.field_D, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
+                var3_int = TextFieldValidator.wrapTextToBalancedLines(Chess.field_D, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
               }
               var4 = 2 + var3_int;
               VertexNormalAccumulator.field_k = new int[var4];
@@ -124,7 +124,7 @@ final class IntHashTable {
               VertexNormalAccumulator.field_k[-1 + var4] = 0;
               ContextMenuOverlayState.field_c[0] = 5;
             } else if (FrameTimer.field_f == 4) {
-              var3_int = TextFieldValidator.a(NineSlicePanelSprites.field_c, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
+              var3_int = TextFieldValidator.wrapTextToBalancedLines(NineSlicePanelSprites.field_c, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
               var4 = var3_int + 2;
               VertexNormalAccumulator.field_k = new int[var4];
               FramedTextWidgetRenderer.field_g = new String[var4];
@@ -143,7 +143,7 @@ final class IntHashTable {
               if (FrameTimer.field_f != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = TextFieldValidator.a(AccountCreationResultPanel.field_Gb, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
+              var3_int = TextFieldValidator.wrapTextToBalancedLines(AccountCreationResultPanel.field_Gb, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
               var4 = 3 + var3_int;
               VertexNormalAccumulator.field_k = new int[var4];
               FramedTextWidgetRenderer.field_g = new String[var4];
@@ -163,7 +163,7 @@ final class IntHashTable {
               ContextMenuOverlayState.field_c[1] = 5;
             }
           } else {
-            var3_int = TextFieldValidator.a(MatchingFieldValidator.substituteIndexedPlaceholders(LoginProgressAndTextSupport.field_a, new String[]{"<br><%0><br>"}, (byte) -110), -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
+            var3_int = TextFieldValidator.wrapTextToBalancedLines(MatchingFieldValidator.substituteIndexedPlaceholders(LoginProgressAndTextSupport.field_a, new String[]{"<br><%0><br>"}, (byte) -110), -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(LoginBootstrapSupport.field_d[var5])) {
@@ -180,7 +180,7 @@ final class IntHashTable {
             EmailFormatValidator.field_p = new String[-var4 + (var3_int - 1)];
             ArrayBlockSupport.copyObjectRange(LoginBootstrapSupport.field_d, 1 + var4, EmailFormatValidator.field_p, 0, var3_int - var4 - 1);
             var4 = -1;
-            var3_int = TextFieldValidator.a(MatchingFieldValidator.substituteIndexedPlaceholders(ConnectionStageAndAccountUiSupport.field_e, new String[]{"<br><%0><br>"}, (byte) -105), -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
+            var3_int = TextFieldValidator.wrapTextToBalancedLines(MatchingFieldValidator.substituteIndexedPlaceholders(ConnectionStageAndAccountUiSupport.field_e, new String[]{"<br><%0><br>"}, (byte) -105), -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(LoginBootstrapSupport.field_d[var5])) {
                 continue;

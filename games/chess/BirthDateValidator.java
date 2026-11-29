@@ -42,7 +42,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
         return ChessMoveRecord.field_g;
     }
 
-    final static void g(int param0) {
+    final static void showConnectionProgressDialog(int param0) {
         LobbyOverlayState.field_e.closeAllDialogs(0);
         if (FieldValidationResult.field_e == null) {
           FieldValidationResult.field_e = new ProgressDialog(LobbyOverlayState.field_e, LobbyChatMenuState.field_g);

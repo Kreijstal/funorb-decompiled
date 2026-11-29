@@ -11,7 +11,7 @@ final class ProxySocketConnector extends SocketConnector {
     static String field_i;
     static String field_j;
 
-    final static double a(double param0, int param1) {
+    final static double sampleSineTable(double param0, int param1) {
         if (param1 != 2278) {
           return 0.29154005432218943;
         }
@@ -149,7 +149,7 @@ final class ProxySocketConnector extends SocketConnector {
             }
             if (param1 != 19525) {
               var6 = (LobbyChatMessage) null;
-              ProxySocketConnector.a((byte) 26, (LobbyChatMessage) null);
+              ProxySocketConnector.formatChatSenderLabel((byte) 26, (LobbyChatMessage) null);
             }
             var3 = param0.substring(0, var2_int);
             var4 = param0.substring(1 + var2_int);
@@ -177,7 +177,7 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    final static String a(byte param0, LobbyChatMessage param1) {
+    final static String formatChatSenderLabel(byte param0, LobbyChatMessage param1) {
         String stackIn_30_0 = null;
         Object stackIn_33_0 = null;
         StringBuilder stackIn_33_1 = null;
@@ -356,7 +356,7 @@ final class ProxySocketConnector extends SocketConnector {
         field_h = null;
         if (param0 != 32768) {
           LobbyChatMessage var2 = (LobbyChatMessage) null;
-          ProxySocketConnector.a((byte) -7, (LobbyChatMessage) null);
+          ProxySocketConnector.formatChatSenderLabel((byte) -7, (LobbyChatMessage) null);
         }
     }
 

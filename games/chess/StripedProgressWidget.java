@@ -23,7 +23,7 @@ final class StripedProgressWidget extends UiWidget {
     private int field_V;
     static FullscreenFocusCanvas field_R;
 
-    final static void a(byte param0, String param1) {
+    final static void setOptionalLoginText(byte param0, String param1) {
         try {
           AlphaWidgetContainer.field_N = param1;
           if (param0 >= -41) {
@@ -130,7 +130,7 @@ final class StripedProgressWidget extends UiWidget {
         field_R = null;
         if (param0 != 850101921) {
           String var2 = (String) null;
-          StripedProgressWidget.a((byte) 93, (String) null);
+          StripedProgressWidget.setOptionalLoginText((byte) 93, (String) null);
         }
     }
 
@@ -193,7 +193,7 @@ final class StripedProgressWidget extends UiWidget {
         return var3;
     }
 
-    final static int a(PacketBuffer param0, String param1, int param2) {
+    final static int writeCompressedChatText(PacketBuffer param0, String param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         byte[] var4 = null;

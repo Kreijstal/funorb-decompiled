@@ -101,7 +101,7 @@ final class AccountCheckboxRenderer implements WidgetRenderer {
     }
 
     final static void openLoginDialogWithBackButton(boolean param0, int param1) {
-        FullscreenAndMenuSupport.a((byte) 123, param0, false);
+        FullscreenAndMenuSupport.openConfiguredLoginDialog((byte) 123, param0, false);
         if (param1 > -121) {
           field_b = (String[]) null;
         }

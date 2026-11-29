@@ -155,7 +155,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           try {
             var6_int = -87 % ((20 - param4) / 61);
             if (null == ArchiveIndex.field_a &&
-              !SectorCacheStore.a((byte) 68, param1)) {
+              !SectorCacheStore.pollLobbySocketConnection((byte) 68, param1)) {
               stackIn_6_0 = -1;
               return stackIn_6_0;
             }
@@ -188,7 +188,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               GameConnectionStage.readIncomingBytes(120, 8)) {
               MarkerSliderRenderer.field_h = GameConnectionStage.field_h.readLong((byte) 116);
               GameConnectionStage.field_h.position = 0;
-              GzipInflater.a(param5, -27359, param1, param0, ModalDialog.field_K);
+              GzipInflater.writeGameLoginHandshake(param5, -27359, param1, param0, ModalDialog.field_K);
               ConnectionStageAndAccountUiSupport.field_f = MusicPatchEnvelope.field_j;
             }
             boolean decompiledFrameRemainder0 = true;

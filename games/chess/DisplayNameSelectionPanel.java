@@ -510,7 +510,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                 if (0 == var12.field_Ub.field_L) {
                   CachedArchiveSource.openLobbyPlayerContextMenu(var12, StartupProgressSupport.field_f, 0, 0, TextHotspotBounds.field_m, param1, false);
                 } else {
-                  HighscoreQuery.a(param3, -109, var12.field_Yb);
+                  HighscoreQuery.writeRemovePlayerTableAction(param3, -109, var12.field_Yb);
                 }
               } else {
                 LobbyActionPackets.a(var12.field_Yb, 16581, param3);

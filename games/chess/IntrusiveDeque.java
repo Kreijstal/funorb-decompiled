@@ -43,7 +43,7 @@ final class IntrusiveDeque {
         if (null != LoginProgressAndTextSupport.field_c) {
           var3 = LoginProgressAndTextSupport.field_c;
           String var1 = var3;
-          StatefulWidgetRenderer.a((byte) -101, MatchingFieldValidator.substituteIndexedPlaceholders(LobbyOutputAndQuickChatSupport.field_a, new String[]{var3}, (byte) -121));
+          StatefulWidgetRenderer.showLobbyNoticeText((byte) -101, MatchingFieldValidator.substituteIndexedPlaceholders(LobbyOutputAndQuickChatSupport.field_a, new String[]{var3}, (byte) -121));
           LoginProgressAndTextSupport.field_c = null;
         }
         if (param0 != -26285) {

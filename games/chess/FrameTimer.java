@@ -9,7 +9,7 @@ abstract class FrameTimer {
     static int field_e;
     static int field_f;
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAllowedAccountNameCharacter(char param0, byte param1) {
         char[] var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -3154,7 +3154,7 @@ abstract class FrameTimer {
           field_a = null;
           field_b = null;
           if (param0 != 6) {
-            FrameTimer.a(']', (byte) -50);
+            FrameTimer.isAllowedAccountNameCharacter(']', (byte) -50);
           }
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "gm.K(" + param0 + ')');

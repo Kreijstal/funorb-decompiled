@@ -115,7 +115,7 @@ abstract class LoginCredentials {
           param1.field_k = false;
           ChessMatchStatsSubmission.field_u = new QuickChatCategoryCache(var3_int, param1, param1);
           ProxyAuthenticationRequiredException.field_b = new QuickChatPhraseCache(var3_int, param1, param1, new QuickChatCacheSupport());
-          var4 = PacketBuffer.a(param2 - 1529624);
+          var4 = PacketBuffer.findRootQuickChatCategory(param2 - 1529624);
           if (var4 == null) {
             var11 = (Throwable) null;
             ClientErrorAndIgnoreListSupport.reportClientError((Throwable) null, (byte) -77, "QC2");

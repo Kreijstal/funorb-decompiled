@@ -111,7 +111,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
               }
               if (LoginCredentialType.field_b > MusicVolumeAndChatState.field_e) {
                 if (MusicVolumeAndChatState.field_e == 0) {
-                  EmailFormatValidator.b((byte) -126);
+                  EmailFormatValidator.initializeLoginLobbyTabs((byte) -126);
                 }
                 MusicVolumeAndChatState.field_e = MusicVolumeAndChatState.field_e + 1;
                 return;

@@ -343,7 +343,7 @@ final class RichTextLayout extends TextLayout {
 
     final static boolean processLobbyOverlayInput(byte param0, int param1, boolean param2, int param3, int param4, int param5, int param6) {
         if (AccountAndLobbyOverlaySupport.isLobbyOverlayActive((byte) 95)) {
-          NumericDateInputWidget.a(param4, param2, param3, -1);
+          NumericDateInputWidget.updateQuickChatOverlayInput(param4, param2, param3, -1);
           if (LobbyMenuAndLeaderboardState.field_d != null &&
             LobbyMenuAndLeaderboardState.field_d.dispatchSelectedContextAction(param5, param2, param4, param1, -11)) {
             ContextMenuOverlayState.closeLobbyContextMenu(-393711775);

@@ -42,7 +42,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    final static IndexedSprite a(String param0, int param1, String param2, ResourceArchive param3) {
+    final static IndexedSprite loadNamedIndexedSprite(String param0, int param1, String param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -354,7 +354,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean hasTutorialStatsButton(int param0) {
         if (param0 != 32359) {
           return false;
         }

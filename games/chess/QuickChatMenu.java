@@ -232,7 +232,7 @@ final class QuickChatMenu extends LobbyWidget {
                 ChessMoveRecord.setContactVisibilityPreference(var6, (byte) -99, 1, param3);
               }
               var8 = (String) null;
-              IsaacCipher.a(9822, ChatAndSpriteState.field_g, FullscreenNoticeType.field_c, param1, var5, (String) null);
+              IsaacCipher.writeLobbyChatPacket(9822, ChatAndSpriteState.field_g, FullscreenNoticeType.field_c, param1, var5, (String) null);
               BufferedSocket.queueQuickChatPhraseToSend(FullscreenNoticeType.field_c, ChatAndSpriteState.field_g, (byte) -54, var5, TextHotspotBounds.field_p);
               ChatAndFontSupport.closeQuickChatMenu(param0 ^ 24);
               DialogMessagePane.h((byte) -120);

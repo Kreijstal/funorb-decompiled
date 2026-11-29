@@ -65,18 +65,18 @@ final class RoundedTextButton extends MatchPointerControl {
           UiWidget.playClientMusicTrack(PasswordValidationSupport.field_b, 0);
         } else {
           if (param1 != 0) {
-            LoginPanel.a(ResourceArchive.field_l[8], 114);
+            LoginPanel.playClientSoundEffect(ResourceArchive.field_l[8], 114);
           } else {
             if (param1 == 1) {
-              LoginPanel.a(ResourceArchive.field_l[3], -65);
+              LoginPanel.playClientSoundEffect(ResourceArchive.field_l[3], -65);
             } else {
               if (param1 == 6) {
-                LoginPanel.a(ResourceArchive.field_l[1], 44);
+                LoginPanel.playClientSoundEffect(ResourceArchive.field_l[1], 44);
               } else {
                 if (param1 == 5) {
-                  LoginPanel.a(ResourceArchive.field_l[1], 44);
+                  LoginPanel.playClientSoundEffect(ResourceArchive.field_l[1], 44);
                 } else {
-                  LoginPanel.a(ResourceArchive.field_l[2], param3 ^ 107);
+                  LoginPanel.playClientSoundEffect(ResourceArchive.field_l[2], param3 ^ 107);
                 }
               }
             }
@@ -200,7 +200,7 @@ final class RoundedTextButton extends MatchPointerControl {
         this.drawRoundedButtonFace(var10Lifetime2, var11Lifetime2, var3Lifetime2, var6Lifetime2, var5Lifetime2, var8Lifetime2, 12054, var4Lifetime2, var7Lifetime2, var2Lifetime2);
     }
 
-    final static boolean a(CharSequence param0, int param1) {
+    final static boolean isValidDisplayName(CharSequence param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;

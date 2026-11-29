@@ -63,7 +63,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_30_0 = StartupArchiveAndPanelStyle.field_e;
             return stackIn_30_0;
           }
-          if (!MatchingFieldValidator.a(var5, -125, var6)) {
+          if (!MatchingFieldValidator.containsNameOrReverseWithoutUnderscores(var5, -125, var6)) {
             return LabeledWidgetContainer.field_T;
           }
           stackIn_34_0 = ArchiveRequest.field_t;

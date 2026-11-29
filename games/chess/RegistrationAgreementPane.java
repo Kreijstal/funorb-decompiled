@@ -119,7 +119,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
                 if (ChatVisibilityAndAccountResultState.getChatVisibilityPreference(-74, var6) == 2) {
                   ChessMoveRecord.setContactVisibilityPreference(var6, (byte) -99, 1, param1);
                 }
-                IsaacCipher.a(9822, ChatAndSpriteState.field_g, FullscreenNoticeType.field_c, param0, -1, var5_ref_String);
+                IsaacCipher.writeLobbyChatPacket(9822, ChatAndSpriteState.field_g, FullscreenNoticeType.field_c, param0, -1, var5_ref_String);
               } else {
                 var14 = (String) null;
                 var13 = (String) null;

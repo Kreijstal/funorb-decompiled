@@ -154,11 +154,11 @@ final class GrowableIntArray {
           }
           for (var2_intLifetime1 = 0; LobbyChatMenuState.field_c > var2_intLifetime1; var2_intLifetime1++) {
             if (param1.field_k == NodeHashTableIterator.field_i[var2_intLifetime1].field_k) {
-              dupTemp$3 = NodeHashTableIterator.field_i[var2_intLifetime1].b(2);
+              dupTemp$3 = NodeHashTableIterator.field_i[var2_intLifetime1].getChatMessageVisibilityLevel(2);
               GzipInflater.field_f[dupTemp$3] = GzipInflater.field_f[dupTemp$3] + 1;
             }
           }
-          dupTemp$0 = param1.b(2);
+          dupTemp$0 = param1.getChatMessageVisibilityLevel(2);
           GzipInflater.field_f[dupTemp$0] = GzipInflater.field_f[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           if (param0 <= 3) {
@@ -167,7 +167,7 @@ final class GrowableIntArray {
           for (var3 = 0; var3 < LobbyChatMenuState.field_c; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (param1.field_k == NodeHashTableIterator.field_i[var3].field_k) {
-              var4 = NodeHashTableIterator.field_i[var3].b(2);
+              var4 = NodeHashTableIterator.field_i[var3].getChatMessageVisibilityLevel(2);
               if (GzipInflater.field_f[var4] > FaceNormal.field_b) {
                 GzipInflater.field_f[var4] = GzipInflater.field_f[var4] - 1;
                 decompiledFrameRemainder0 = false;

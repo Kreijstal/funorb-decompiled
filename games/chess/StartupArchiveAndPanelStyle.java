@@ -27,7 +27,7 @@ final class StartupArchiveAndPanelStyle {
 
     final static void drawNoticePanelFrameAndContent(int param0) {
         int var2 = 0;
-        int var1 = SectorCacheStore.a(5);
+        int var1 = SectorCacheStore.getNoticeContentWidth(5);
         if (param0 > 87) {
           var2 = AccountUiAndPackedDataSupport.getNoticePanelHeight(0);
           IterableNodeHashTable.field_d.drawNineSlicePanelFrame(WidgetAppearance.field_j - ActiveMusicStream.field_m, (ActiveMusicStream.field_m << 1) + var1, var2 + (DisplayMode.field_d << 1), true, -DisplayMode.field_d + ChessMatchStatsSubmission.field_j);

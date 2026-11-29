@@ -278,7 +278,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           var7 = param1.getRequestText((byte) -64);
           var8 = param3.getRequestText((byte) -64);
           if (ArchiveIndex.field_a == null) {
-            var9 = SectorCacheStore.a((byte) 68, false) ? 1 : 0;
+            var9 = SectorCacheStore.pollLobbySocketConnection((byte) 68, false) ? 1 : 0;
             if (var9 == 0) {
               stackIn_9_0 = -1;
               return stackIn_9_0;

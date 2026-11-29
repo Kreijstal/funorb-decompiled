@@ -17,7 +17,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         field_n = null;
     }
 
-    final static void b(byte param0) {
+    final static void initializeLoginLobbyTabs(byte param0) {
         int var1 = -45 % ((param0 + 50) / 58);
         PendingProgressSubmission.field_q = new LobbyWidget(0L, (LobbyWidget) null);
         if (AccountSessionState.field_c) {

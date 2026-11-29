@@ -317,7 +317,7 @@ final class LobbyInterfaceSupport {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void drawHalfBlendFlatTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var9;
         var9 = Chess.field_G;
         if (param6 != 1) {
@@ -426,7 +426,7 @@ final class LobbyInterfaceSupport {
         }
     }
 
-    final static void a(boolean param0, int param1, int param2, int param3) {
+    final static void updateQuickChatMenuPointer(boolean param0, int param1, int param2, int param3) {
         if (!MusicVolumeAndChatState.field_c) {
           return;
         }

@@ -132,7 +132,7 @@ final class ArchiveSourceManager {
         return true;
     }
 
-    final static LobbyWidget b(int param0) {
+    final static LobbyWidget getFriendRosterContent(int param0) {
         if (param0 != 63910) {
           return (LobbyWidget) null;
         }
@@ -166,7 +166,7 @@ final class ArchiveSourceManager {
         }
     }
 
-    final static void a(int param0, int param1, boolean param2) {
+    final static void setMenuTextOffsets(int param0, int param1, boolean param2) {
         if (param2) {
           return;
         }

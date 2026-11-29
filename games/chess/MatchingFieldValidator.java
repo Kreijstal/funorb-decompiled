@@ -180,7 +180,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean a(String param0, int param1, String param2) {
+    final static boolean containsNameOrReverseWithoutUnderscores(String param0, int param1, String param2) {
         String var3 = null;
         String[] var4 = null;
         boolean stackIn_7_0 = false;

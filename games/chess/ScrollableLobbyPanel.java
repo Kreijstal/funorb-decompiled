@@ -91,7 +91,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
         String var12;
         int var6Lifetime1;
         var7 = Chess.field_G;
-        if (null == AccountNameAvailabilityValidator.i(23156)) {
+        if (null == AccountNameAvailabilityValidator.getDisplayedChessMatch(23156)) {
           if (param0 == 0) {
             return;
           }
@@ -99,8 +99,8 @@ final class ScrollableLobbyPanel extends LobbyWidget {
           return;
         }
         var3 = null;
-        AccountNameAvailabilityValidator.i(23156).field_t.rebuildMoveHistoryToPly(field_Fb.field_y, -1);
-        var4 = AccountNameAvailabilityValidator.i(param0 ^ 23156).field_t.field_K;
+        AccountNameAvailabilityValidator.getDisplayedChessMatch(23156).field_t.rebuildMoveHistoryToPly(field_Fb.field_y, -1);
+        var4 = AccountNameAvailabilityValidator.getDisplayedChessMatch(param0 ^ 23156).field_t.field_K;
         if (var4 == null) {
           var5 = -1;
         } else {
@@ -108,10 +108,10 @@ final class ScrollableLobbyPanel extends LobbyWidget {
             if (((ChessBoardState) ((Object) var4)).isCheckmated((byte) 61, 0)) {
               var5 = 1;
             } else {
-              if (!AccountNameAvailabilityValidator.i(param0 ^ 23156).field_B.field_d) {
+              if (!AccountNameAvailabilityValidator.getDisplayedChessMatch(param0 ^ 23156).field_B.field_d) {
                 var5 = -1;
               } else {
-                var5 = BoundedRandomAccessFile.getPlayerRelativeSide(AccountNameAvailabilityValidator.i(param0 + 23156).field_B.field_l, param0 + 0, AccountNameAvailabilityValidator.i(23156).field_B.field_k);
+                var5 = BoundedRandomAccessFile.getPlayerRelativeSide(AccountNameAvailabilityValidator.getDisplayedChessMatch(param0 + 23156).field_B.field_l, param0 + 0, AccountNameAvailabilityValidator.getDisplayedChessMatch(23156).field_B.field_k);
               }
             }
           } else {
@@ -225,7 +225,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
             return;
           }
           if (var2 == 0) {
-            var10 = FullscreenAndMenuSupport.a((byte) 20);
+            var10 = FullscreenAndMenuSupport.allocateAccountFlagReplyValues((byte) 20);
             var16 = var10;
             var14 = var16;
             var3 = var14;
@@ -254,7 +254,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
                 ImageProducerRasterBuffer.closeLobbySocket(65280);
                 return;
               }
-              var13.field_o = FullscreenAndMenuSupport.a((byte) 20);
+              var13.field_o = FullscreenAndMenuSupport.allocateAccountFlagReplyValues((byte) 20);
               var13.field_j = var13.field_o[0];
               var13.field_m = true;
               var13.unlink(-2193);

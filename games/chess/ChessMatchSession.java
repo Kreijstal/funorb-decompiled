@@ -545,7 +545,7 @@ final class ChessMatchSession {
             if (this.field_t.field_j == -1 ||
               this.field_t.field_j == this.field_t.getSelectedSquare(0)) {
               this.field_t.selectSquareAndGenerateMoves(-1, true, -1);
-              LoginPanel.a(ResourceArchive.field_l[5], -103);
+              LoginPanel.playClientSoundEffect(ResourceArchive.field_l[5], -103);
             }
             if (this.field_t.field_j != -1 &&
               -1 != this.field_t.getSelectedSquare(param0 + 1)) {
@@ -555,10 +555,10 @@ final class ChessMatchSession {
                 var2 == var4) {
                 this.advanceMatchMoveCounters(true, 1);
                 this.field_t.selectSquareAndGenerateMoves(this.field_t.field_j, true, param0 + 0);
-                LoginPanel.a(ResourceArchive.field_l[4], -122);
+                LoginPanel.playClientSoundEffect(ResourceArchive.field_l[4], -122);
               } else {
                 if (!this.field_t.field_d[this.field_t.field_j]) {
-                  LoginPanel.a(ResourceArchive.field_l[6], param0 + 23);
+                  LoginPanel.playClientSoundEffect(ResourceArchive.field_l[6], param0 + 23);
                 } else {
                   if (!this.field_t.canSelectedPawnPromote(8)) {
                     this.commitSelectedMove(this.field_t.field_j, 27);
@@ -577,7 +577,7 @@ final class ChessMatchSession {
                 var2 == var4) {
                 this.advanceMatchMoveCounters(true, 1);
                 this.field_t.selectSquareAndGenerateMoves(this.field_t.field_j, true, param0 ^ 0);
-                LoginPanel.a(ResourceArchive.field_l[4], -76);
+                LoginPanel.playClientSoundEffect(ResourceArchive.field_l[4], -76);
               }
             }
           }
@@ -658,7 +658,7 @@ final class ChessMatchSession {
           this.queueMatchStatsSubmission(125);
         }
         int var3 = 16 % ((-38 - param0) / 55);
-        ChessMatchSession var2 = AccountNameAvailabilityValidator.i(23156);
+        ChessMatchSession var2 = AccountNameAvailabilityValidator.getDisplayedChessMatch(23156);
         if (var2 == null) {
           AsyncUrlDownload.field_h = 10;
         } else {
@@ -949,14 +949,14 @@ final class ChessMatchSession {
             MatchingFieldValidator.field_p != null &&
             MatchingFieldValidator.field_p.field_b) {
             if (MatchingFieldValidator.field_p.field_a == MatchingFieldValidator.field_p.field_B.field_f) {
-              LoginPanel.a(ResourceArchive.field_l[9], 125);
+              LoginPanel.playClientSoundEffect(ResourceArchive.field_l[9], 125);
             } else {
-              LoginPanel.a(ResourceArchive.field_l[10], 50);
+              LoginPanel.playClientSoundEffect(ResourceArchive.field_l[10], 50);
             }
             decompiledFrameRemainder0 = false;
           }
           else {
-            LoginPanel.a(ResourceArchive.field_l[9], param0 - 16777133);
+            LoginPanel.playClientSoundEffect(ResourceArchive.field_l[9], param0 - 16777133);
           }
         }
         if (!DefaultTextWidgetRenderer.field_h) {
@@ -1207,7 +1207,7 @@ final class ChessMatchSession {
           this.field_b = stackIn_13_1;
           ScrollableLobbyPanel.field_Fb.field_x = -1;
           if (!this.field_b) {
-            LoginPanel.a(ResourceArchive.field_l[11], 94);
+            LoginPanel.playClientSoundEffect(ResourceArchive.field_l[11], 94);
           }
           this.field_o = 322371584;
           this.field_z = 0;

@@ -793,7 +793,7 @@ class LobbyWidget extends LobbyWidgetNode {
           return;
         }
         String var2 = (String) null;
-        LobbyChatMessage.a(MatchingFieldValidator.field_o, (String) null, 0);
+        LobbyChatMessage.showLoginWithMessage(MatchingFieldValidator.field_o, (String) null, 0);
     }
 
     final static boolean isLocalLobbyTableHost(int param0) {

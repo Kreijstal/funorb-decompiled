@@ -141,8 +141,8 @@ final class IterableNodeHashTable implements Iterable {
           if (param2 != 31) {
             return;
           }
-          ProgressMessageDialog.l(param2 - 25);
-          EmailFormatValidator.b((byte) -108);
+          ProgressMessageDialog.initializePlayerReportReasonLabels(param2 - 25);
+          EmailFormatValidator.initializeLoginLobbyTabs((byte) -108);
           QuickChatCacheSupport.refreshAccountOverlayLayout(106);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

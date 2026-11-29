@@ -62,7 +62,7 @@ final class NineSlicePanelSprites {
         }
     }
 
-    final static String b(byte param0) {
+    final static String updateChatInputLabelAndGetHint(byte param0) {
         String stackIn_3_0 = null;
         String stackIn_65_0 = null;
         Object stackIn_103_0 = null;

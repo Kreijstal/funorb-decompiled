@@ -158,7 +158,7 @@ final class LobbyAndLogoSupport {
           var4_ref_dhLifetime1.field_b.layoutContextMenu(true, var5, 0, var6, 0);
         }
         int var4 = 89 / ((param1 + 25) / 46);
-        KeyboardInputHandler.a((byte) 68, param0, param2);
+        KeyboardInputHandler.updateLobbyIgnoreRoster((byte) 68, param0, param2);
     }
 
     static {

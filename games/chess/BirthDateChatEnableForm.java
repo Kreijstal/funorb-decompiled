@@ -145,7 +145,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
     }
 
     final static void b(boolean param0) {
-        BirthDateValidator.g(124);
+        BirthDateValidator.showConnectionProgressDialog(124);
         if (!param0) {
           field_M = 3L;
           ChessBoardState.setAccountDialogAction(false, 4);

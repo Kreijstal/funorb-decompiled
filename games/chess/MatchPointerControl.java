@@ -23,7 +23,7 @@ abstract class MatchPointerControl {
         }
     }
 
-    final static void a(int param0, int param1, HighscoreQuery param2) {
+    final static void writeHighscoreTableRequestPacket(int param0, int param1, HighscoreQuery param2) {
         BitPacketBuffer var3 = null;
         try {
           var3 = EditableTextField.field_U;
@@ -58,7 +58,7 @@ abstract class MatchPointerControl {
         return false;
     }
 
-    final static void a(int param0, int param1) {
+    final static void updateChatPanelPosition(int param0, int param1) {
         int var3 = 0;
         int var4 = 0;
         int var2 = 101 / ((23 - param1) / 42);

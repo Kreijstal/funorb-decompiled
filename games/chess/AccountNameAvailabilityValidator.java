@@ -75,7 +75,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         this.nameAvailable = false;
     }
 
-    final static ChessMatchSession i(int param0) {
+    final static ChessMatchSession getDisplayedChessMatch(int param0) {
         if (param0 != 23156) {
           return (ChessMatchSession) null;
         }
@@ -85,7 +85,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         return LobbyScrollbar.field_Lb;
     }
 
-    final static int a(boolean param0, int param1) {
+    final static int roundUpToEightBytes(boolean param0, int param1) {
         int var3 = 0;
         int var2 = 0;
         int var3Lifetime1;
@@ -96,12 +96,12 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           var3 = var2 + param1;
           return var3;
         }
-        AccountNameAvailabilityValidator.i(-54);
+        AccountNameAvailabilityValidator.getDisplayedChessMatch(-54);
         var3Lifetime1 = var2 + param1;
         return var3Lifetime1;
     }
 
-    final static void j(int param0) {
+    final static void returnToDefaultLoginScreen(int param0) {
         if (param0 != -3750) {
           return;
         }
@@ -148,7 +148,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         try {
           var3_int = -38 / ((-49 - param0) / 62);
           var5 = (CharSequence) ((Object) param1);
-          if (!RoundedTextButton.a(var5, -1)) {
+          if (!RoundedTextButton.isValidDisplayName(var5, -1)) {
             stackIn_3_0 = AsyncUrlDownload.field_b;
             return stackIn_3_0;
           }

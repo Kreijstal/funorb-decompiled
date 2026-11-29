@@ -125,7 +125,7 @@ final class TextLineMetrics {
           if (!LobbyChatMenuState.field_b &&
             FaceNormal.field_b > var5) {
             var10_int = ChatVisibilityAndAccountResultState.getChatVisibilityPreference(param3 ^ -43, var8_ref_ld.field_k);
-            if (var10_int <= var8_ref_ld.b(2) && (var8_ref_ld.field_d ||
+            if (var10_int <= var8_ref_ld.getChatMessageVisibilityLevel(2) && (var8_ref_ld.field_d ||
               !AccountAndContactSupport.isIgnoredPlayerName(var8_ref_ld.field_i, -19554))) {
               var9 = 1;
             }
@@ -137,7 +137,7 @@ final class TextLineMetrics {
               if (var8_ref_ld.field_f == null) {
                 DisplayNameSelectionPanel.field_O = DisplayNameSelectionPanel.field_O + 1;
               }
-              var10 = ProxySocketConnector.a((byte) -30, var8_ref_ld);
+              var10 = ProxySocketConnector.formatChatSenderLabel((byte) -30, var8_ref_ld);
               var11 = var10 + BitmapFont.escapeMarkup(var8_ref_ld.field_n);
               var12 = ChatColorAndFrameSupport.getChatMessageColor(param3 ^ -9, var8_ref_ld);
               var8_ref_ld.field_f = new LobbyWidget(0L, ModalDialog.field_M, var11);

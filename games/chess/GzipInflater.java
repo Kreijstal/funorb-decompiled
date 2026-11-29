@@ -13,7 +13,7 @@ final class GzipInflater {
     static ReportPlayerPanel field_h;
     static SoftwareModelMesh[] field_c;
 
-    final static void b(int param0, int param1) {
+    final static void writeChatVisibilityPreferences(int param0, int param1) {
         BitPacketBuffer var2 = EditableTextField.field_U;
         var2.writeCipheredByte(param1, param0 + 6324);
         var2.writeByte(2, (byte) 107);
@@ -22,7 +22,7 @@ final class GzipInflater {
           var2.writeByte(BirthDateChatEnableForm.packChatVisibilityPreferences(73), (byte) -88);
           return;
         }
-        GzipInflater.b(27, 37);
+        GzipInflater.writeChatVisibilityPreferences(27, 37);
         var2.writeByte(4, (byte) -71);
         var2.writeByte(BirthDateChatEnableForm.packChatVisibilityPreferences(73), (byte) -88);
     }
@@ -38,7 +38,7 @@ final class GzipInflater {
         return param1 >= 2048 ? ArchiveSourceManager.field_b[4096 - param1] : ArchiveSourceManager.field_b[param1];
     }
 
-    final static void a(boolean param0, int param1, boolean param2, int param3, LoginCredentials param4) {
+    final static void writeGameLoginHandshake(boolean param0, int param1, boolean param2, int param3, LoginCredentials param4) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -131,7 +131,7 @@ final class GzipInflater {
               }
               try {
                 if (param1 >= -19) {
-                  GzipInflater.b(106, 101);
+                  GzipInflater.writeChatVisibilityPreferences(106, 101);
                 }
                 this.field_a.setInput(param2.data, param2.position + 10, -8 - (param2.position + 10 - param2.data.length));
                 this.field_a.inflate(param0);

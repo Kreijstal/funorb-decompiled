@@ -130,10 +130,10 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static int b(int param0) {
+    final static int getContextMenuContentHeight(int param0) {
         if (param0 != 3) {
           String var2 = (String) null;
-          StatefulWidgetRenderer.a((byte) 53, (String) null);
+          StatefulWidgetRenderer.showLobbyNoticeText((byte) 53, (String) null);
           return LobbyMenuAndPiecePreviewResources.field_d;
         }
         return LobbyMenuAndPiecePreviewResources.field_d;
@@ -259,7 +259,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void a(byte param0, String param1) {
+    final static void showLobbyNoticeText(byte param0, String param1) {
         int var2_int = 0;
         int var3 = 0;
         int var4 = 0;

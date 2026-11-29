@@ -679,7 +679,7 @@ final class ChessTextAndInterfaceSupport {
           if (var4 != null) {
             ChatContextAndLeaderboardSupport.openChatMessageContextMenu(var4, -90);
           }
-          var5_ref = NineSlicePanelSprites.b((byte) 93);
+          var5_ref = NineSlicePanelSprites.updateChatInputLabelAndGetHint((byte) 93);
           if (var5_ref != null) {
             ReportPlayerPanel.field_Mb = var5_ref;
           }

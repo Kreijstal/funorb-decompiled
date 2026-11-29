@@ -207,7 +207,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
               var32 = var30 & 65280;
               var33 = (var32 * var28 & 16711796) >>> 8 | (var31 * var28 & -16711780) >>> 8;
               var33 = var33 + 65793 * var29;
-              LobbyInterfaceSupport.a(var22, var26, 8355711 & var33 >> 1, var25, var24, var23, 1, var27);
+              LobbyInterfaceSupport.drawHalfBlendFlatTriangle(var22, var26, 8355711 & var33 >> 1, var25, var24, var23, 1, var27);
             } else {
               var28 = var54[var18];
               var29 = var54[var19];

@@ -157,7 +157,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    final static void g(int param0) {
+    final static void increaseMusicVolume(int param0) {
         if (AlphaWidgetContainer.field_S < 70) {
           MusicVolumeAndChatState.setMusicVolume(AlphaWidgetContainer.field_S + 10, (byte) 105);
         } else {
@@ -212,7 +212,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return this.getValidationStatus((byte) -111, this.field_j.field_v);
     }
 
-    final static int a(String param0, int param1, BitmapFont param2, String[] param3, int param4) {
+    final static int wrapTextToBalancedLines(String param0, int param1, BitmapFont param2, String[] param3, int param4) {
         int var9 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;

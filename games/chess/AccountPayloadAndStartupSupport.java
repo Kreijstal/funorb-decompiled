@@ -29,7 +29,7 @@ final class AccountPayloadAndStartupSupport {
         int var9Lifetime1;
         var10 = Chess.field_G;
         try {
-          var7_int = AccountNameAvailabilityValidator.a(false, param1);
+          var7_int = AccountNameAvailabilityValidator.roundUpToEightBytes(false, param1);
           if (null == ClientContextException.field_j) {
             ClientContextException.field_j = new java.security.SecureRandom();
           }

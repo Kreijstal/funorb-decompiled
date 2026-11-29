@@ -20,7 +20,7 @@ final class LobbyChatMessage {
     static String field_a;
     static int[] field_p;
 
-    final int b(int param0) {
+    final int getChatMessageVisibilityLevel(int param0) {
         if (!this.field_d && (2 != this.field_k ||
           this.field_h <= 0)) {
           if (~NetworkGameClient.field_t == ~this.field_m) {
@@ -35,7 +35,7 @@ final class LobbyChatMessage {
         return 2;
     }
 
-    final static void a(String param0, String param1, int param2) {
+    final static void showLoginWithMessage(String param0, String param1, int param2) {
         try {
           if (null != ArchiveProvider.field_d) {
             ArchiveProvider.field_d.closeDialog((byte) 95);

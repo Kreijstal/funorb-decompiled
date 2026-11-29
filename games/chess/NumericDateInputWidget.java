@@ -25,13 +25,13 @@ final class NumericDateInputWidget extends DateInputWidget {
         return null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void setChatPanelAnchor(int param0, int param1) {
         if (param1 <= 1) {
-          NumericDateInputWidget.a(46, -13);
-          MatchPointerControl.a(param0, -66);
+          NumericDateInputWidget.setChatPanelAnchor(46, -13);
+          MatchPointerControl.updateChatPanelPosition(param0, -66);
           return;
         }
-        MatchPointerControl.a(param0, -66);
+        MatchPointerControl.updateChatPanelPosition(param0, -66);
     }
 
     NumericDateInputWidget(WidgetRenderer param0, boolean param1, int param2, int param3, int param4, int param5) {
@@ -179,14 +179,14 @@ final class NumericDateInputWidget extends DateInputWidget {
         field_S = null;
     }
 
-    final static void a(int param0, boolean param1, int param2, int param3) {
+    final static void updateQuickChatOverlayInput(int param0, boolean param1, int param2, int param3) {
         ClientAudioAndRenderSupport.dismissQuickChatHelpIfRequested((byte) -122, param1);
         if (param3 == -1) {
-          LobbyInterfaceSupport.a(param1, param3 ^ -70, param0, param2);
+          LobbyInterfaceSupport.updateQuickChatMenuPointer(param1, param3 ^ -70, param0, param2);
           return;
         }
         field_U = true;
-        LobbyInterfaceSupport.a(param1, param3 ^ -70, param0, param2);
+        LobbyInterfaceSupport.updateQuickChatMenuPointer(param1, param3 ^ -70, param0, param2);
     }
 
     private final void drawDateFieldLabel(UiWidget param0, int param1, String param2, int param3, int param4) {

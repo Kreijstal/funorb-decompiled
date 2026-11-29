@@ -278,7 +278,7 @@ final class NanoFrameTimer extends FrameTimer {
                     var3_longLifetime2 = ((PacketBuffer) ((Object) var1)).readLong((byte) 116);
                     var24 = ((PacketBuffer) ((Object) var1)).readString(0);
                     var25 = ((PacketBuffer) ((Object) var1)).readString(0);
-                    var7 = MusicPatchPcmStream.a(param0 ^ 134217710, var3_longLifetime2);
+                    var7 = MusicPatchPcmStream.findTablePlayerById(param0 ^ 134217710, var3_longLifetime2);
                     if (var7 == null) {
                       var7 = new LobbyPlayerRow(var24, var25, var3_longLifetime2);
                       CacheEntry.field_v.put(true, var7, var3_longLifetime2);
@@ -298,7 +298,7 @@ final class NanoFrameTimer extends FrameTimer {
                   if (var2 == 19) {
                     var3_longLifetime2 = ((PacketBuffer) ((Object) var1)).readLong((byte) -60);
                     var5Lifetime1 = ((PacketBuffer) ((Object) var1)).readUnsignedByte(param0 - 144);
-                    var23 = MusicPatchPcmStream.a(134217727, var3_longLifetime2);
+                    var23 = MusicPatchPcmStream.findTablePlayerById(134217727, var3_longLifetime2);
                     if (var23 == null) {
                       return;
                     }
@@ -493,7 +493,7 @@ final class NanoFrameTimer extends FrameTimer {
 
     final static void initializeStartupLogoResources(byte param0, PcmStreamMixer param1, int param2, ResourceArchive param3) {
         try {
-          BoundedRandomAccessFile.field_i = param2 * MusicPatchNode.d(-31137) / 1000;
+          BoundedRandomAccessFile.field_i = param2 * MusicPatchNode.getClientTicksPerSecond(-31137) / 1000;
           HighscoreQuery.loadLogoAudio((byte) -103, param3);
           ChessScreenController.loadChessLogoMeshes(-8428, param3);
           ChessReplayButton.loadLogoFinalFrame((byte) 127, param3);

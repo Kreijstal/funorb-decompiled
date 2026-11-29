@@ -209,7 +209,7 @@ final class MusicPatchPcmStream extends PcmStream {
         }
     }
 
-    final static LobbyPlayerRow a(int param0, long param1) {
+    final static LobbyPlayerRow findTablePlayerById(int param0, long param1) {
         if (param0 != 134217727) {
           field_o = (String) null;
           return (LobbyPlayerRow) (CacheEntry.field_v.get(param1, 3000));
@@ -217,7 +217,7 @@ final class MusicPatchPcmStream extends PcmStream {
         return (LobbyPlayerRow) (CacheEntry.field_v.get(param1, 3000));
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void updatePendingLobbyActions(byte param0, boolean param1) {
         int stackIn_5_0;
         int stackIn_5_1;
         int stackIn_5_2;
@@ -257,7 +257,7 @@ final class MusicPatchPcmStream extends PcmStream {
         int var2;
         MultiMarkerSliderWidget.expireLobbyRowTransitions(20579);
         if (param0 != -78) {
-          MusicPatchPcmStream.a((byte) 66, true);
+          MusicPatchPcmStream.updatePendingLobbyActions((byte) 66, true);
         }
         if (LobbyScrollbar.field_Rb == null) {
           var2 = 0;
@@ -275,7 +275,7 @@ final class MusicPatchPcmStream extends PcmStream {
           stackIn_11_11 = (ArchiveSourceManager.field_i) || (DefaultTextWidgetRenderer.field_h);
           ArrayWidgetContainer.updateLobbyFrame(stackIn_5_0, stackIn_5_1, stackIn_5_2, stackIn_5_3, stackIn_5_4, stackIn_5_5, stackIn_5_6, stackIn_5_7, stackIn_6_8, stackIn_9_9 != 0, stackIn_9_10, stackIn_11_11);
         } else {
-          if (DelegatingCanvas.a(param0 + 77, LobbyScrollbar.field_Rb.field_Xb)) {
+          if (DelegatingCanvas.hasAtLeastTwoTablePlayers(param0 + 77, LobbyScrollbar.field_Rb.field_Xb)) {
             var2 = 1;
             stackIn_36_0 = param0 - 46;
             stackIn_36_1 = 15;
@@ -339,7 +339,7 @@ final class MusicPatchPcmStream extends PcmStream {
         field_n = null;
         field_u = null;
         if (param0 < 42) {
-          MusicPatchPcmStream.a((byte) -41, true);
+          MusicPatchPcmStream.updatePendingLobbyActions((byte) -41, true);
           return;
         }
     }

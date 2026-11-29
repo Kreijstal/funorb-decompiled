@@ -61,7 +61,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
           }
           boolean decompiledFrameRemainder0 = true;
           if (param4 != null && (param0 != 2 ||
-            SingleChildWidgetContainer.a(param2, param3, 29712))) {
+            SingleChildWidgetContainer.isPrivateChatRecipientAvailable(param2, param3, 29712))) {
             stackIn_8_0 = true;
             decompiledFrameRemainder0 = false;
           }

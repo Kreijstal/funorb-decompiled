@@ -116,7 +116,7 @@ class PacketBuffer extends IntrusiveNode {
         this.data[fieldTemp$0] = (byte)param0;
     }
 
-    final static boolean a(CharSequence param0, char param1, int param2) {
+    final static boolean canAppendNameCharacter(CharSequence param0, char param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         RuntimeException stackIn_18_0 = null;
@@ -124,7 +124,7 @@ class PacketBuffer extends IntrusiveNode {
         String stackIn_19_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!FrameTimer.a(param1, (byte) -86)) {
+          if (!FrameTimer.isAllowedAccountNameCharacter(param1, (byte) -86)) {
             return false;
           }
           if (param0 == null) {
@@ -306,7 +306,7 @@ class PacketBuffer extends IntrusiveNode {
             param2[var5_int] = this.data[fieldTemp$0];
           }
           if (param1 <= 118) {
-            PacketBuffer.a(68);
+            PacketBuffer.findRootQuickChatCategory(68);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -692,7 +692,7 @@ class PacketBuffer extends IntrusiveNode {
         this.data[param1 - param0 + this.position] = (byte)param0;
     }
 
-    final static QuickChatCategoryDefinition a(int param0) {
+    final static QuickChatCategoryDefinition findRootQuickChatCategory(int param0) {
         int var1_int = 0;
         QuickChatCategoryDefinition var2 = null;
         int var3 = 0;

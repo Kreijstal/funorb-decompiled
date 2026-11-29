@@ -48,7 +48,7 @@ final class PendingAccountFlagQuery extends IntrusiveNode {
           var8 = new AccountCreationResultPanel(LobbyOverlayState.field_e, param3);
           var7 = var8;
           LobbyOverlayState.field_e.showDialog(var8, (byte) -93);
-          if (ValidationStatusIcon.a(32359)) {
+          if (ValidationStatusIcon.hasTutorialStatsButton(32359)) {
             var8.showAccountCreationConnectionFailure(-10896);
           } else {
             ChatVisibilityAndAccountResultState.field_a = null;

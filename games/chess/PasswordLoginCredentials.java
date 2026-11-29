@@ -44,7 +44,7 @@ final class PasswordLoginCredentials extends LoginCredentials {
 
     final static int getBoardVerticalOffset(byte param0) {
         int var2 = 0;
-        ChessMatchSession var1 = AccountNameAvailabilityValidator.i(param0 ^ -23115);
+        ChessMatchSession var1 = AccountNameAvailabilityValidator.getDisplayedChessMatch(param0 ^ -23115);
         int var2Lifetime1;
         int var2Lifetime2;
         if (param0 != -63) {

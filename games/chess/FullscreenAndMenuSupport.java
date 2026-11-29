@@ -93,14 +93,14 @@ final class FullscreenAndMenuSupport {
         }
     }
 
-    final static int[] a(byte param0) {
+    final static int[] allocateAccountFlagReplyValues(byte param0) {
         if (param0 != 20) {
           field_j = (int[]) null;
         }
         return new int[8];
     }
 
-    final static void a(byte param0, boolean param1, boolean param2) {
+    final static void openConfiguredLoginDialog(byte param0, boolean param1, boolean param2) {
         String var4 = (String) null;
         StatefulWidgetRenderer.showLoginDialog(param1, 2, (String) null, param2);
         if (param0 < 78) {

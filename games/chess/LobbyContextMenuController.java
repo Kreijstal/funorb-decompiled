@@ -98,7 +98,7 @@ final class LobbyContextMenuController {
           }
           if (LobbyWidget.isLocalLobbyTableHost(-52)) {
             var9 = LoginCredentialType.findLobbyPlayerById((byte) -86, this.field_j);
-            var4 = MusicPatchPcmStream.a(134217727, this.field_j);
+            var4 = MusicPatchPcmStream.findTablePlayerById(134217727, this.field_j);
             var5 = this.getTargetDisplayName(28);
             if (var4 != null) {
               if (LobbyScrollbar.field_Rb.field_Vb &&
@@ -146,7 +146,7 @@ final class LobbyContextMenuController {
         }
         var8 = LoginCredentialType.findLobbyPlayerById((byte) -86, this.field_j);
         var7 = var8;
-        var4Lifetime1 = MusicPatchPcmStream.a(134217727, this.field_j);
+        var4Lifetime1 = MusicPatchPcmStream.findTablePlayerById(134217727, this.field_j);
         var5 = this.getTargetDisplayName(28);
         if (var4Lifetime1 != null) {
           if (LobbyScrollbar.field_Rb.field_Vb &&
@@ -566,7 +566,7 @@ final class LobbyContextMenuController {
           LobbyActionPackets.a(this.field_j, 16581, param2);
         } else {
           if (param1 == 1) {
-            HighscoreQuery.a(param2, -125, this.field_j);
+            HighscoreQuery.writeRemovePlayerTableAction(param2, -125, this.field_j);
             return true;
           }
           if (param1 == 2) {

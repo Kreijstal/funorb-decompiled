@@ -121,7 +121,7 @@ final class ArchiveLoadingTask {
         CharSequence var6 = null;
         try {
           var6 = (CharSequence) ((Object) param2);
-          if (!AccountRequestState.a(var6, 21257)) {
+          if (!AccountRequestState.isValidAccountName(var6, 21257)) {
             stackIn_3_0 = IntrusiveDequeIterator.field_a;
             return stackIn_3_0;
           }

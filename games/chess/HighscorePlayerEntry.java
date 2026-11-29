@@ -84,7 +84,7 @@ final class HighscorePlayerEntry {
         if (DirectByteStorage.field_h != null) {
           IntrusiveNodeHashTable.a(DirectByteStorage.field_h, (byte) -114);
         }
-        MouseInputHandler.a(76);
+        MouseInputHandler.clearGlobalKeyboardInputHandler(76);
         if (param0 != -25220) {
           field_i = (String) null;
           AccountResultAndMouseInputState.clearMouseInputHandler((byte) -72);

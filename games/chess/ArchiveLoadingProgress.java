@@ -100,7 +100,7 @@ final class ArchiveLoadingProgress {
         return true;
     }
 
-    final static void a(int param0, int param1) {
+    final static void writeNumberedGameServiceRequest(int param0, int param1) {
         BitPacketBuffer var2 = EditableTextField.field_U;
         var2.writeCipheredByte(param1, param0 ^ -117);
         var2.writeByte(1, (byte) 86);
@@ -216,7 +216,7 @@ final class ArchiveLoadingProgress {
           ByteArrayPoolSupport.setSharedMenuLineMetrics(param13, param3, param5, param9, (byte) 66);
           LobbyPlayerRow.a(param19, (byte) -87, param7, param10);
           BoundedRandomAccessFile.configureNoticeChoiceFrames(param4, param12, param1, param8, param11, 4);
-          AccountRequestState.a(param6, param18, (byte) -79);
+          AccountRequestState.setNoticeMenuCenter(param6, param18, (byte) -79);
           LobbyRosterAndInterfaceSupport.setOverlayCenter(param16, (byte) 107, param14, param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

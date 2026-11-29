@@ -115,7 +115,7 @@ final class LogoMaterialRecord {
         if (MusicVolumeAndChatState.field_c) {
           return LobbyOutputAndQuickChatSupport.handleQuickChatMenuKey(83, param3, param2);
         }
-        if (LobbyScrollbar.a(-26057, param3, param2)) {
+        if (LobbyScrollbar.handleLobbyChatShortcuts(-26057, param3, param2)) {
           return true;
         }
         if (param1 != 23012) {

@@ -47,7 +47,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         RuntimeException decompiledCaughtException = null;
         try {
           var6 = (CharSequence) ((Object) param1);
-          if (!AccountRequestState.a(var6, 21257)) {
+          if (!AccountRequestState.isValidAccountName(var6, 21257)) {
             stackIn_3_0 = IntrusiveDequeIterator.field_a;
             return stackIn_3_0;
           }

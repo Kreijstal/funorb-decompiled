@@ -88,7 +88,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         var6 = Chess.field_G;
         try {
           var10 = (CharSequence) ((Object) param2);
-          if (!AccountRequestState.a(var10, 21257)) {
+          if (!AccountRequestState.isValidAccountName(var10, 21257)) {
             stackIn_3_0 = IntrusiveDequeIterator.field_a;
             return stackIn_3_0;
           }

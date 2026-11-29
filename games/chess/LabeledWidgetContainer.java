@@ -16,7 +16,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     public static void c(boolean param0) {
         field_O = null;
         if (param0) {
-          LabeledWidgetContainer.b(false);
+          LabeledWidgetContainer.pollNoticeMenuSelection(false);
           field_P = null;
           field_T = null;
           return;
@@ -25,7 +25,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         field_T = null;
     }
 
-    final static int b(boolean param0) {
+    final static int pollNoticeMenuSelection(boolean param0) {
         int var1_int = 0;
         int var3 = 0;
         int stackIn_11_0 = 0;

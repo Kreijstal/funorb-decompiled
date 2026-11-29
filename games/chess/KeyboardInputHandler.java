@@ -163,7 +163,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         field_a = null;
     }
 
-    final static void a(byte param0, boolean param1, int param2) {
+    final static void updateLobbyIgnoreRoster(byte param0, boolean param1, int param2) {
         ScrollableLobbyPanel stackIn_5_0 = null;
         boolean stackIn_6_1 = false;
         LobbyWidget stackIn_22_0 = null;

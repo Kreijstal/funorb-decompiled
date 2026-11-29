@@ -87,7 +87,7 @@ final class ConnectionStageAndAccountUiSupport {
             !(0 >= AudioAndLogoMaterialSupport.field_d) ||
             !(TypeZeroEncodedNameCredentials.field_t < 2) &&
             ScrollableLobbyPane.field_Jb[12])) {
-            ArchiveLoadingProgress.a(0, param0);
+            ArchiveLoadingProgress.writeNumberedGameServiceRequest(0, param0);
           }
           if (WidgetTextLinkRenderer.field_g.field_L != 0) {
             if (1 == SocketConnector.field_d.length &&
@@ -117,14 +117,14 @@ final class ConnectionStageAndAccountUiSupport {
         }
         if (0 != ImageProducerRasterBuffer.field_l.field_L) {
           if (AlphaWidgetContainer.field_U) {
-            ArchiveLoadingProgress.a(0, param0);
+            ArchiveLoadingProgress.writeNumberedGameServiceRequest(0, param0);
           } else {
             if (0 < AudioAndLogoMaterialSupport.field_d) {
-              ArchiveLoadingProgress.a(0, param0);
+              ArchiveLoadingProgress.writeNumberedGameServiceRequest(0, param0);
             } else {
               if (TypeZeroEncodedNameCredentials.field_t >= 2 &&
                 ScrollableLobbyPane.field_Jb[12]) {
-                ArchiveLoadingProgress.a(0, param0);
+                ArchiveLoadingProgress.writeNumberedGameServiceRequest(0, param0);
               }
             }
           }

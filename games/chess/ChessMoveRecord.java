@@ -15,19 +15,19 @@ final class ChessMoveRecord {
           ChatTextAndNavigationSupport.field_d != param2) {
           ChatTextAndNavigationSupport.field_d = param2;
           EmailFormatValidator.field_l = true;
-          GzipInflater.b(-6446, param3);
+          GzipInflater.writeChatVisibilityPreferences(-6446, param3);
         }
         if (1 == param0 &&
           GuestPlayConfirmationForm.field_Q != param2) {
           GuestPlayConfirmationForm.field_Q = param2;
           EmailFormatValidator.field_l = true;
-          GzipInflater.b(-6446, param3);
+          GzipInflater.writeChatVisibilityPreferences(-6446, param3);
         }
         if (2 == param0 &&
           param2 != WeightedLruCache.field_d) {
           WeightedLruCache.field_d = param2;
           EmailFormatValidator.field_l = true;
-          GzipInflater.b(param1 - 6347, param3);
+          GzipInflater.writeChatVisibilityPreferences(param1 - 6347, param3);
         }
         if (param1 != -99) {
           ChessMoveRecord.clearStaticReferences((byte) 15);

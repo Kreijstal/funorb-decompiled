@@ -46,7 +46,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
     }
 
-    final static void a(byte param0, int param1, int param2, int param3, int param4) {
+    final static void setNoticeFontLineMetrics(byte param0, int param1, int param2, int param3, int param4) {
         SpriteDecodeAndDisplaySupport.field_d = param4;
         HighscoreQuery.field_n = param2;
         StripedProgressWidget.field_S = param1;
@@ -81,7 +81,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         byte[] var5 = var2.field_m;
         if (param0 == -34) {
           for (var6 = param1 - 1; var6 >= 0; var6--) {
-            var5[var6] = (byte)(int)(ProxySocketConnector.a((double)var6 * var3, 2278) * 127.0);
+            var5[var6] = (byte)(int)(ProxySocketConnector.sampleSineTable((double)var6 * var3, 2278) * 127.0);
           }
           return var2;
         }
@@ -118,7 +118,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
           if (DequeWidgetContainer.a(param1, -123, param2)) {
             return false;
           }
-          if (!MatchingFieldValidator.a(param2, -122, param1)) {
+          if (!MatchingFieldValidator.containsNameOrReverseWithoutUnderscores(param2, -122, param1)) {
             return true;
           }
           return false;
@@ -142,7 +142,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean hasAtLeastTwoTablePlayers(int param0, int param1) {
         if (param0 == -1) {
           return param1 >= 2 ? true : false;
         }

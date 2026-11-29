@@ -541,7 +541,7 @@ class UiWidget extends IntrusiveNode {
     }
 
     final static void e(int param0) {
-        LobbyChatMessage.a("", (String) null, 0);
+        LobbyChatMessage.showLoginWithMessage("", (String) null, 0);
         if (param0 < 76) {
           MusicTrack var2 = (MusicTrack) null;
           UiWidget.playClientMusicTrack((MusicTrack) null, 89);

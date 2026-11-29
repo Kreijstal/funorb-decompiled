@@ -6,9 +6,9 @@ final class AccountRequestState {
     static int field_b;
     static int field_c;
 
-    final static void a(int param0, int param1, byte param2) {
+    final static void setNoticeMenuCenter(int param0, int param1, byte param2) {
         if (param2 >= -7) {
-          AccountRequestState.a(22, 55, (byte) 8);
+          AccountRequestState.setNoticeMenuCenter(22, 55, (byte) 8);
         }
         LobbyScrollbar.field_Fb = param0;
         MenuSelectionInput.field_k = param1;
@@ -18,7 +18,7 @@ final class AccountRequestState {
         throw new IllegalStateException();
     }
 
-    final static boolean a(CharSequence param0, int param1) {
+    final static boolean isValidAccountName(CharSequence param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -36,7 +36,7 @@ final class AccountRequestState {
             field_b = 26;
           }
           while (var2_int < param0.length()) {
-            if (!FrameTimer.a(param0.charAt(var2_int), (byte) -68)) {
+            if (!FrameTimer.isAllowedAccountNameCharacter(param0.charAt(var2_int), (byte) -68)) {
               return false;
             }
             var2_int++;

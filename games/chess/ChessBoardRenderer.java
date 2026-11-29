@@ -560,7 +560,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         int[] var8 = var10;
         int var9 = -420 + (int)((-this.field_t + 3.141592653589793) * 400.0 / 3.141592653589793);
         var8[0] = (int)((double)var8[0] - (double)var9 * EditableTextField.sampleCosineTable(-17513, this.field_T));
-        var8[2] = (int)((double)var8[2] - ProxySocketConnector.a(this.field_T, 2278) * (double)var9);
+        var8[2] = (int)((double)var8[2] - ProxySocketConnector.sampleSineTable(this.field_T, 2278) * (double)var9);
         if (this.field_F == null) {
           this.field_F = new RgbSprite(640, 480);
           ChatAndSpriteState.field_e = true;

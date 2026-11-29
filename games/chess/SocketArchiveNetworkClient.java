@@ -31,7 +31,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         field_A = null;
     }
 
-    final static void f(int param0) {
+    final static void resetFrameTiming(int param0) {
         int var1_int = 0;
         int var2 = Chess.field_G;
         int var1_intLifetime1;
@@ -200,7 +200,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static String d(byte param0) {
+    final static String getLoginTextForState(byte param0) {
         if (LobbyWidget.field_ub == DelegatingCanvas.field_a) {
           return BrowserLoginMethod.field_d;
         }
@@ -208,7 +208,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           return BufferedRandomAccessFile.field_e;
         }
         if (param0 > -98) {
-          SocketArchiveNetworkClient.d((byte) 73);
+          SocketArchiveNetworkClient.getLoginTextForState((byte) 73);
         }
         if (!LobbyMenuAndLeaderboardState.field_c.isNameCheckComplete((byte) 107)) {
           return BufferedRandomAccessFile.field_e;

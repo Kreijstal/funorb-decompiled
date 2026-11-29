@@ -58,7 +58,7 @@ final class LobbyMenuAndLeaderboardState {
             for (var6_int = 1; var6_int < var4; var6_int++) {
               StartupProgressSupport.field_d[var6_int] = var13.readString(0);
             }
-            MouseWheelInput.a(var5, var4, (byte) 127);
+            MouseWheelInput.ensureRankingWorkspace(var5, var4, (byte) 127);
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
               StatefulWidgetRenderer.readPackedScoreRow((byte) 20, var15);
               if (var6_intLifetime1 != 0) {
@@ -71,7 +71,7 @@ final class LobbyMenuAndLeaderboardState {
                 AlphaWidgetContainer.a(DebouncedFieldValidator.field_b, (byte) 117, DualLinkNode.field_o, var6_intLifetime1, FrameTimer.field_c, LobbyActionAndBoardResources.field_e);
               }
             }
-            LobbyScrollbar.b(var5, -109);
+            LobbyScrollbar.sortAndLimitRankingRows(var5, -109);
             dupTemp$0 = new String[2][var5];
             var3.field_t = dupTemp$0;
             var6 = dupTemp$0;

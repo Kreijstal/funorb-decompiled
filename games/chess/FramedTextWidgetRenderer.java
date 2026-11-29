@@ -101,7 +101,7 @@ final class FramedTextWidgetRenderer implements WidgetRenderer {
           }
           var4 = (HighscoreQuery) (InteractiveWidget.field_L.beginBackward(-18110));
           while (var4 != null) {
-            MatchPointerControl.a(param1, -90, var4);
+            MatchPointerControl.writeHighscoreTableRequestPacket(param1, -90, var4);
             var4 = (HighscoreQuery) (InteractiveWidget.field_L.nextBackward((byte) -121));
           }
           return;

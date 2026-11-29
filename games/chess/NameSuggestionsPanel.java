@@ -584,7 +584,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             if (param1) {
               return;
             }
-            ImageProducerRasterBuffer.a(126, param2);
+            ImageProducerRasterBuffer.writeLobbyTableOptions(126, param2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

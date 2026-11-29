@@ -272,7 +272,7 @@ final class ChessMatchStatsSubmission extends IntrusiveNode {
         if (param0 >= -87) {
           return;
         }
-        FullscreenAndMenuSupport.a((byte) 112, true, true);
+        FullscreenAndMenuSupport.openConfiguredLoginDialog((byte) 112, true, true);
     }
 
     final static boolean shouldDrawClientFrame(boolean param0) {

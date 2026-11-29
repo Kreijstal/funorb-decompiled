@@ -238,7 +238,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         field_P = null;
     }
 
-    final static void a(PcmSample param0, int param1) {
+    final static void playClientSoundEffect(PcmSample param0, int param1) {
         if (param0 == null) {
           return;
         }
@@ -395,7 +395,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         return this.field_N.field_v;
     }
 
-    final static int c(boolean param0) {
+    final static int pollFullscreenMenuAction(boolean param0) {
         int stackIn_30_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;

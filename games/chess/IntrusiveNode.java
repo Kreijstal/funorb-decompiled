@@ -20,12 +20,12 @@ class IntrusiveNode {
           field_a = null;
           return;
         }
-        IntrusiveNode.b((byte) 36);
+        IntrusiveNode.getLobbyTableListRowsWidget((byte) 36);
         field_i = null;
         field_a = null;
     }
 
-    final static LobbyWidget b(byte param0) {
+    final static LobbyWidget getLobbyTableListRowsWidget(byte param0) {
         if (param0 != 19) {
           field_a = (int[]) null;
           return ConfirmedEmailAvailabilityValidator.getLobbyTableListWidget(param0 ^ -20);

@@ -53,7 +53,7 @@ final class AccountAndMenuSupport {
             AccountAndMenuSupport.configureMenuFontMetrics(-72, -128, (BitmapFont) null, (BitmapFont) null);
           }
           QuickChatMenu.setInterfaceCenter(SoftwareRasterizer.field_h / 2, -104, SoftwareRasterizer.field_c / 2);
-          DelegatingCanvas.a((byte) -116, param3.field_H, param2.field_t + param2.field_H, param3.field_t + param3.field_H, param2.field_H);
+          DelegatingCanvas.setNoticeFontLineMetrics((byte) -116, param3.field_H, param2.field_t + param2.field_H, param3.field_t + param3.field_H, param2.field_H);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "cg.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
@@ -102,7 +102,7 @@ final class AccountAndMenuSupport {
           }
           var6 = stackIn_4_0;
           if (TextLineMetrics.field_g == 0) {
-            var7 = TextFieldValidator.a(var11, -9224, MarkerSliderRenderer.field_d, CachedArchiveSource.field_A, 480);
+            var7 = TextFieldValidator.wrapTextToBalancedLines(var11, -9224, MarkerSliderRenderer.field_d, CachedArchiveSource.field_A, 480);
             var8 = 3 + var7;
             LobbyMenuAndPiecePreviewResources.field_e = new String[var8];
             PasswordLoginCredentials.field_l = new int[var8];
@@ -124,7 +124,7 @@ final class AccountAndMenuSupport {
             if (TextLineMetrics.field_g != 1) {
               throw new IllegalArgumentException();
             }
-            var7 = TextFieldValidator.a(var11, -9224, MarkerSliderRenderer.field_d, CachedArchiveSource.field_A, 480);
+            var7 = TextFieldValidator.wrapTextToBalancedLines(var11, -9224, MarkerSliderRenderer.field_d, CachedArchiveSource.field_A, 480);
             var8 = var7 + 2;
             LobbyMenuAndPiecePreviewResources.field_e = new String[var8];
             PasswordLoginCredentials.field_l = new int[var8];

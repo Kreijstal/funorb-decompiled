@@ -25,7 +25,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           this.field_Ib = (AccountRegistrationPanel) null;
         }
         if (this.field_Jb) {
-          FullscreenAndMenuSupport.a((byte) 95, false, true);
+          FullscreenAndMenuSupport.openConfiguredLoginDialog((byte) 95, false, true);
           return;
         }
         try {

@@ -11,7 +11,7 @@ abstract class MouseWheelInput {
 
     abstract int pollRotation(byte param0);
 
-    final static void a(int param0, int param1, byte param2) {
+    final static void ensureRankingWorkspace(int param0, int param1, byte param2) {
         if (NetworkGameClient.field_A == null ||
           !(param1 <= NetworkGameClient.field_A.length)) {
           NetworkGameClient.field_A = new int[2 * param1];
@@ -297,13 +297,13 @@ abstract class MouseWheelInput {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, byte param6, int param7) {
+    final static void drawPaddedRoundedRectangle(int param0, int param1, int param2, int param3, int param4, int param5, byte param6, int param7) {
         if (param6 == 63) {
           SoftwareRasterizer.fillRoundedRectangleAlpha(-param3 + param2, param1 - param3, param3 * 2 + param7 - param2, -param1 + param4 + param3 * 2, param3, param5, 170);
           SoftwareRasterizer.drawRoundedRectangleOutline(param2 - param3, -param3 + param1, param3 * 2 + param7 - param2, param4 - param1 + 2 * param3, param3, param0);
           return;
         }
-        MouseWheelInput.a(90, -50, (byte) -48);
+        MouseWheelInput.ensureRankingWorkspace(90, -50, (byte) -48);
         SoftwareRasterizer.fillRoundedRectangleAlpha(-param3 + param2, param1 - param3, param3 * 2 + param7 - param2, -param1 + param4 + param3 * 2, param3, param5, 170);
         SoftwareRasterizer.drawRoundedRectangleOutline(param2 - param3, -param3 + param1, param3 * 2 + param7 - param2, param4 - param1 + 2 * param3, param3, param0);
     }

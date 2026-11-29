@@ -96,7 +96,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
     public final void requestTopDownLeftRightResend(java.awt.image.ImageConsumer param0) {
     }
 
-    final static void a(int param0, int param1) {
+    final static void writeLobbyTableOptions(int param0, int param1) {
         BitPacketBuffer var2 = EditableTextField.field_U;
         var2.writeCipheredByte(param1, -68);
         var2.position = var2.position + 1;

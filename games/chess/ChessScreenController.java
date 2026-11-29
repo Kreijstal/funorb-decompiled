@@ -114,8 +114,8 @@ final class ChessScreenController {
         if (var3 == 0) {
           EncodedNameLoginCredentials.a(-7125);
         }
-        if (AccountOverlayLayout.field_b == 2 && (AccountNameAvailabilityValidator.i(23156) == null ||
-          AccountNameAvailabilityValidator.i(23156).field_g &&
+        if (AccountOverlayLayout.field_b == 2 && (AccountNameAvailabilityValidator.getDisplayedChessMatch(23156) == null ||
+          AccountNameAvailabilityValidator.getDisplayedChessMatch(23156).field_g &&
           MultiMarkerSliderWidget.field_T == 0)) {
           if (null == SpriteDecodeAndDisplaySupport.field_a) {
             SpriteDecodeAndDisplaySupport.field_a = new RgbSprite(SoftwareRasterizer.field_h, SoftwareRasterizer.field_c);
@@ -161,11 +161,11 @@ final class ChessScreenController {
           }
         }
         this.drawMenuFrame(var2, -7098);
-        if (AccountNameAvailabilityValidator.i(param0 + 23097) != null &&
+        if (AccountNameAvailabilityValidator.getDisplayedChessMatch(param0 + 23097) != null &&
           (this.field_c == 1 ||
           2 == this.field_c ||
           this.field_c == 11)) {
-          MouseWheelInput.a(16777215, ChessMatchStatsSubmission.field_m[this.field_c] - 50, -100 + (var2 + 320), 10, ChessMatchStatsSubmission.field_m[this.field_c] - 25, 0, (byte) 63, 100 + var2 + 320);
+          MouseWheelInput.drawPaddedRoundedRectangle(16777215, ChessMatchStatsSubmission.field_m[this.field_c] - 50, -100 + (var2 + 320), 10, ChessMatchStatsSubmission.field_m[this.field_c] - 25, 0, (byte) 63, 100 + var2 + 320);
           stackIn_51_0 = 16777215;
           stackIn_51_1 = LeaderboardQuery.field_v;
           stackIn_51_2 = 320 + (var2 - 90);
@@ -173,9 +173,9 @@ final class ChessScreenController {
           stackIn_51_4 = 3;
           stackIn_51_5 = 60;
           stackIn_51_6 = 0;
-          stackIn_51_7 = AccountNameAvailabilityValidator.i(23156).field_e / 50;
+          stackIn_51_7 = AccountNameAvailabilityValidator.getDisplayedChessMatch(23156).field_e / 50;
           stackIn_51_8 = 3;
-          stackIn_51_9 = AccountNameAvailabilityValidator.i(param0 ^ 23119).field_b;
+          stackIn_51_9 = AccountNameAvailabilityValidator.getDisplayedChessMatch(param0 ^ 23119).field_b;
           stackIn_52_10 = (0 == (LobbyPlayerRow.field_Eb / 50 & 1));
           if (stackIn_51_9 | !stackIn_52_10) {
             stackIn_55_9 = 0;
@@ -190,8 +190,8 @@ final class ChessScreenController {
           stackIn_57_4 = 3;
           stackIn_57_5 = 60;
           stackIn_57_6 = 0;
-          stackIn_57_7 = AccountNameAvailabilityValidator.i(23156).field_v / 50;
-          stackIn_57_8 = AccountNameAvailabilityValidator.i(param0 ^ 23119).field_b;
+          stackIn_57_7 = AccountNameAvailabilityValidator.getDisplayedChessMatch(23156).field_v / 50;
+          stackIn_57_8 = AccountNameAvailabilityValidator.getDisplayedChessMatch(param0 ^ 23119).field_b;
           stackIn_58_9 = ((LobbyPlayerRow.field_Eb / 50 & 1) == 0);
           if (stackIn_57_8 | stackIn_58_9) {
             stackIn_61_8 = 32;
@@ -252,7 +252,7 @@ final class ChessScreenController {
                 if (this.field_c != 8) {
                   break scanLoop1;
                 }
-                MouseWheelInput.a(16777215, 155, 50 + var2, 10, ChessMatchStatsSubmission.field_m[this.field_c] - 30, 0, (byte) 63, var2 + 590);
+                MouseWheelInput.drawPaddedRoundedRectangle(16777215, 155, 50 + var2, 10, ChessMatchStatsSubmission.field_m[this.field_c] - 30, 0, (byte) 63, var2 + 590);
                 WeightedLruCache.field_j.drawParagraph(DualLinkDeque.field_d, var2 + 50, 155, 540, 480, 16444375, -1, 0, 0, WeightedLruCache.field_j.field_q);
                 if (var10 == 0) {
                   break scanLoop1;
@@ -275,8 +275,8 @@ final class ChessScreenController {
         }
         SoftwareRasterizer.setRasterBuffer(var14, var6, var7);
         if (null != SpriteDecodeAndDisplaySupport.field_a &&
-          2 == AccountOverlayLayout.field_b && (AccountNameAvailabilityValidator.i(23156) == null ||
-          AccountNameAvailabilityValidator.i(23156).field_g &&
+          2 == AccountOverlayLayout.field_b && (AccountNameAvailabilityValidator.getDisplayedChessMatch(23156) == null ||
+          AccountNameAvailabilityValidator.getDisplayedChessMatch(23156).field_g &&
           MultiMarkerSliderWidget.field_T == 0)) {
           SpriteDecodeAndDisplaySupport.field_a.drawWithOpacity(0, 0, var4 << 1);
         }
@@ -374,15 +374,15 @@ final class ChessScreenController {
         var10 = this.field_e.field_f * ChessMatchStatsSubmission.field_y[this.field_c] + (var7 + var9);
         if (this.field_c == 5) {
           var10 = var9 + (var7 + ChessMatchStatsSubmission.field_y[this.field_c] * (-3 + this.field_e.field_f));
-          MouseWheelInput.a(var5, var7, var6, var3, var10, var4, (byte) 63, var8);
+          MouseWheelInput.drawPaddedRoundedRectangle(var5, var7, var6, var3, var10, var4, (byte) 63, var8);
           var7 = 2 * ChessMatchStatsSubmission.field_y[this.field_c] + var10 - var9;
           var10 = var7 + (var9 + ChessMatchStatsSubmission.field_y[this.field_c]);
-          MouseWheelInput.a(var5, var7, var6, var3, var10, var4, (byte) 63, var8);
+          MouseWheelInput.drawPaddedRoundedRectangle(var5, var7, var6, var3, var10, var4, (byte) 63, var8);
           if (Chess.field_G != 0) {
-            MouseWheelInput.a(var5, var7, var6, var3, var10, var4, (byte) 63, var8);
+            MouseWheelInput.drawPaddedRoundedRectangle(var5, var7, var6, var3, var10, var4, (byte) 63, var8);
           }
         } else {
-          MouseWheelInput.a(var5, var7, var6, var3, var10, var4, (byte) 63, var8);
+          MouseWheelInput.drawPaddedRoundedRectangle(var5, var7, var6, var3, var10, var4, (byte) 63, var8);
         }
     }
 
@@ -876,7 +876,7 @@ final class ChessScreenController {
           var4 != 14 &&
           var4 != 15 &&
           var4 != 32) {
-          LoginPanel.a(ResourceArchive.field_l[0], 59);
+          LoginPanel.playClientSoundEffect(ResourceArchive.field_l[0], 59);
         }
         regionExit1: {
           regionExit2: {
@@ -1312,13 +1312,13 @@ final class ChessScreenController {
                     LoginCredentials.decreaseMusicVolume(false);
                   }
                   if (this.field_e.isRightPressed(97)) {
-                    TextFieldValidator.g(1);
+                    TextFieldValidator.increaseMusicVolume(1);
                   }
                   if (AlphaWidgetContainer.field_S == var5) {
                     break regionExit2;
                   }
                   MusicPatchPcmStream.field_q.field_x = AlphaWidgetContainer.field_S;
-                  LoginPanel.a(ResourceArchive.field_l[0], 18);
+                  LoginPanel.playClientSoundEffect(ResourceArchive.field_l[0], 18);
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -1375,7 +1375,7 @@ final class ChessScreenController {
                   }
                   if (var5Lifetime1 != AudioVolumeAndLobbyText.field_b) {
                     QuickChatParameterType.field_b.field_x = AudioVolumeAndLobbyText.field_b;
-                    LoginPanel.a(ResourceArchive.field_l[0], -77);
+                    LoginPanel.playClientSoundEffect(ResourceArchive.field_l[0], -77);
                   }
                   LobbySelectionState.field_a = AudioVolumeAndLobbyText.field_b;
                   if (var11 == 0) {
@@ -1554,12 +1554,12 @@ final class ChessScreenController {
                       4 != IntrusiveDeque.field_f) {
                       break regionExit2;
                     }
-                    ArchiveSourceManager.a(this.field_c, this.field_c, false);
+                    ArchiveSourceManager.setMenuTextOffsets(this.field_c, this.field_c, false);
                     if (var11 == 0) {
                       break regionExit2;
                     }
                   }
-                  ArchiveSourceManager.a(this.field_c, this.field_c, false);
+                  ArchiveSourceManager.setMenuTextOffsets(this.field_c, this.field_c, false);
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -1648,8 +1648,8 @@ final class ChessScreenController {
             if (var7 != null ||
               var11 != 0) {
               var7.updateSpriteSliderInput((byte) -119);
-              if (null != AccountNameAvailabilityValidator.i(param1 + 23154)) {
-                var7.field_y = AccountNameAvailabilityValidator.i(param1 ^ 23158).field_t.countRecordedMoves((byte) -113);
+              if (null != AccountNameAvailabilityValidator.getDisplayedChessMatch(param1 + 23154)) {
+                var7.field_y = AccountNameAvailabilityValidator.getDisplayedChessMatch(param1 ^ 23158).field_t.countRecordedMoves((byte) -113);
                 if (var7.field_x == -1) {
                   var7.field_x = var7.field_y;
                 }
@@ -1670,12 +1670,12 @@ final class ChessScreenController {
                 var8 = 1;
               }
               if (var7.field_d &&
-                ScrollableLobbyPanel.field_Fb.field_x != AccountNameAvailabilityValidator.i(23156).field_t.field_o) {
+                ScrollableLobbyPanel.field_Fb.field_x != AccountNameAvailabilityValidator.getDisplayedChessMatch(23156).field_t.field_o) {
                 var8 = 1;
               }
               if (var8 != 0) {
-                AccountNameAvailabilityValidator.i(23156).field_t.field_o = ScrollableLobbyPanel.field_Fb.field_x;
-                LoginPanel.a(ResourceArchive.field_l[0], param1 + 122);
+                AccountNameAvailabilityValidator.getDisplayedChessMatch(23156).field_t.field_o = ScrollableLobbyPanel.field_Fb.field_x;
+                LoginPanel.playClientSoundEffect(ResourceArchive.field_l[0], param1 + 122);
               }
             }
           }
@@ -1686,11 +1686,11 @@ final class ChessScreenController {
         if (param0 < 108) {
           this.field_d = 116;
         }
-        if (AccountNameAvailabilityValidator.i(23156) != null &&
+        if (AccountNameAvailabilityValidator.getDisplayedChessMatch(23156) != null &&
           param1 != 0) {
-          AccountNameAvailabilityValidator.i(23156).field_l = param1;
+          AccountNameAvailabilityValidator.getDisplayedChessMatch(23156).field_l = param1;
           AsyncUrlDownload.field_h = -1;
-          AccountNameAvailabilityValidator.i(23156).commitSelectedMove(AccountNameAvailabilityValidator.i(23156).field_u, -111);
+          AccountNameAvailabilityValidator.getDisplayedChessMatch(23156).commitSelectedMove(AccountNameAvailabilityValidator.getDisplayedChessMatch(23156).field_u, -111);
         }
     }
 
@@ -2303,11 +2303,11 @@ final class ChessScreenController {
         int var9Lifetime1;
         boolean decompiledFrameRemainder1 = true;
         var15 = Chess.field_G;
-        if (AccountNameAvailabilityValidator.i(23156) != null) {
+        if (AccountNameAvailabilityValidator.getDisplayedChessMatch(23156) != null) {
           boolean decompiledFrameRemainder0 = true;
-          AccountNameAvailabilityValidator.i(23156).field_t.rebuildMoveHistoryToPly(ScrollableLobbyPanel.field_Fb.field_y, -1);
+          AccountNameAvailabilityValidator.getDisplayedChessMatch(23156).field_t.rebuildMoveHistoryToPly(ScrollableLobbyPanel.field_Fb.field_y, -1);
           var2 = null;
-          var3 = AccountNameAvailabilityValidator.i(param0 + 5234).field_t.field_K;
+          var3 = AccountNameAvailabilityValidator.getDisplayedChessMatch(param0 + 5234).field_t.field_K;
           if (var3 == null) {
             var4 = -1;
             decompiledFrameRemainder0 = (var15 != 0);
@@ -2319,8 +2319,8 @@ final class ChessScreenController {
                 decompiledFrameRemainder0 = (var15 != 0);
               }
               if (decompiledFrameRemainder0) {
-                if (AccountNameAvailabilityValidator.i(23156).field_B.field_d) {
-                  var4 = BoundedRandomAccessFile.getPlayerRelativeSide(AccountNameAvailabilityValidator.i(param0 ^ 7286).field_B.field_l, 0, AccountNameAvailabilityValidator.i(23156).field_B.field_k);
+                if (AccountNameAvailabilityValidator.getDisplayedChessMatch(23156).field_B.field_d) {
+                  var4 = BoundedRandomAccessFile.getPlayerRelativeSide(AccountNameAvailabilityValidator.getDisplayedChessMatch(param0 ^ 7286).field_B.field_l, 0, AccountNameAvailabilityValidator.getDisplayedChessMatch(23156).field_B.field_k);
                   if (var15 != 0) {
                     var4 = -1;
                     var4 = 0;
@@ -2373,7 +2373,7 @@ final class ChessScreenController {
           }
           var5 = ScrollableLobbyPanel.field_Fb;
           if (var5 != null) {
-            var5.field_y = AccountNameAvailabilityValidator.i(23156).field_t.countRecordedMoves((byte) -114);
+            var5.field_y = AccountNameAvailabilityValidator.getDisplayedChessMatch(23156).field_t.countRecordedMoves((byte) -114);
             if (var5.field_x == -1) {
               var5.field_x = var5.field_y;
             }
@@ -2381,7 +2381,7 @@ final class ChessScreenController {
           var6 = PasswordLoginCredentials.getBoardVerticalOffset((byte) -63) * 2 + 435;
           var7 = ChessMatchStatsSubmission.field_m[3] + this.field_e.field_f * ChessMatchStatsSubmission.field_y[this.field_c];
           SoftwareRasterizer.fillRoundedRectangleAlpha(21, 218, 198, var6 - var7, 9, 1, 170);
-          var8 = AccountNameAvailabilityValidator.i(param0 + 5234).field_t.field_L;
+          var8 = AccountNameAvailabilityValidator.getDisplayedChessMatch(param0 + 5234).field_t.field_L;
           if (var8 == null ||
             0 == var8.length) {
             var9 = WeightedLruCache.field_j.field_t + WeightedLruCache.field_j.field_C;
@@ -2408,7 +2408,7 @@ final class ChessScreenController {
             decompiledFrameRemainder1 = (var15 != 0);
           }
           if (decompiledFrameRemainder1) {
-            AccountNameAvailabilityValidator.i(param0 ^ 7286).field_t.drawReplayBoard(true, LobbyPlayerRow.field_Eb, ScrollableLobbyPanel.field_Fb.field_x);
+            AccountNameAvailabilityValidator.getDisplayedChessMatch(param0 ^ 7286).field_t.drawReplayBoard(true, LobbyPlayerRow.field_Eb, ScrollableLobbyPanel.field_Fb.field_x);
             var9Lifetime1 = var8.length;
             var11 = -1 + var9Lifetime1;
             var12 = 256;
@@ -2430,13 +2430,13 @@ final class ChessScreenController {
                 }
               }
               if (decompiledFrameRemainder3) {
-                if (!AccountNameAvailabilityValidator.i(23156).field_b) {
+                if (!AccountNameAvailabilityValidator.getDisplayedChessMatch(23156).field_b) {
                   break;
                 }
                 stackIn_51_0 = param0;
                 stackIn_51_1 = 7286;
               }
-              AccountNameAvailabilityValidator.i(stackIn_51_0 ^ stackIn_51_1).drawMatchChatToggle(param0 - 17921, true);
+              AccountNameAvailabilityValidator.getDisplayedChessMatch(stackIn_51_0 ^ stackIn_51_1).drawMatchChatToggle(param0 - 17921, true);
               break;
             }
           }
@@ -2457,21 +2457,21 @@ final class ChessScreenController {
         ChessBoardRenderer stackIn_10_0 = null;
         boolean stackIn_10_1 = false;
         boolean stackIn_11_2 = false;
-        if (AccountNameAvailabilityValidator.i(param0 ^ 23286) == null) {
+        if (AccountNameAvailabilityValidator.getDisplayedChessMatch(param0 ^ 23286) == null) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 1, 64);
           return;
         }
         if (param0 != 130) {
           field_a = (String) null;
         }
-        boolean decompiledSharedTail0 = !(AccountNameAvailabilityValidator.i(23156).field_g);
+        boolean decompiledSharedTail0 = !(AccountNameAvailabilityValidator.getDisplayedChessMatch(23156).field_g);
         if (!decompiledSharedTail0) {
-          AccountNameAvailabilityValidator.i(23156).field_t.drawProjectedChessBoard(-78);
+          AccountNameAvailabilityValidator.getDisplayedChessMatch(23156).field_t.drawProjectedChessBoard(-78);
           decompiledSharedTail0 = (Chess.field_G != 0);
         }
         if (decompiledSharedTail0) {
-          stackIn_10_0 = AccountNameAvailabilityValidator.i(23156).field_t;
-          stackIn_10_1 = AccountNameAvailabilityValidator.i(23156).shouldFlipOnlineBoard(0);
+          stackIn_10_0 = AccountNameAvailabilityValidator.getDisplayedChessMatch(23156).field_t;
+          stackIn_10_1 = AccountNameAvailabilityValidator.getDisplayedChessMatch(23156).shouldFlipOnlineBoard(0);
           stackIn_11_2 = (IntrusiveDeque.field_f == -1);
           ((ChessBoardRenderer) (Object) stackIn_10_0).drawFlatChessBoard(stackIn_10_1, stackIn_11_2, SettingsTextAndOverlayState.field_a, 0, (byte) -104, true);
         }

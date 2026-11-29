@@ -27,7 +27,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           field_G = null;
           return;
         }
-        SingleChildWidgetContainer.a((String) null, 18L, 28);
+        SingleChildWidgetContainer.isPrivateChatRecipientAvailable((String) null, 18L, 28);
         field_J = null;
         field_E = null;
         field_G = null;
@@ -433,7 +433,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static boolean a(String param0, long param1, int param2) {
+    final static boolean isPrivateChatRecipientAvailable(String param0, long param1, int param2) {
         ContactListRow var4 = null;
         RuntimeException var4_ref = null;
         boolean stackIn_12_0 = false;
@@ -450,7 +450,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             var4.field_Lb != null) {
             return true;
           }
-          stackIn_12_0 = (LobbyScrollbar.field_Rb != null) && (null != MusicPatchPcmStream.a(param2 ^ 134188015, param1));
+          stackIn_12_0 = (LobbyScrollbar.field_Rb != null) && (null != MusicPatchPcmStream.findTablePlayerById(param2 ^ 134188015, param1));
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

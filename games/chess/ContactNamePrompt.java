@@ -59,7 +59,7 @@ final class ContactNamePrompt extends LobbyWidget {
             this.field_Jb.length() > 0) {
             AccountUiAndPackedDataSupport.resizeBuilderWithPadding(' ', this.field_Jb, this.field_Jb.length() - 1, (byte) -105);
           }
-          if (PacketBuffer.a((CharSequence) ((Object) this.field_Jb), LobbyTabbedPanel.field_Ib, -13)) {
+          if (PacketBuffer.canAppendNameCharacter((CharSequence) ((Object) this.field_Jb), LobbyTabbedPanel.field_Ib, -13)) {
             discarded$1 = this.field_Jb.append(LobbyTabbedPanel.field_Ib);
           } else {
             if (0 == this.field_Jb.length() &&

@@ -14,7 +14,7 @@ final class HighscoreQuery extends IntrusiveNode {
         Object var1 = null;
         SavedRasterState var1_refLifetime1;
         if (param0 != 28773) {
-          HighscoreQuery.a(66, -74, -52L);
+          HighscoreQuery.writeRemovePlayerTableAction(66, -74, -52L);
           var1_ref = (SavedRasterState) (DisplayMode.field_a.removeFirst(56));
           if (var1_ref == null) {
             throw new IllegalStateException();
@@ -35,7 +35,7 @@ final class HighscoreQuery extends IntrusiveNode {
         AccountPayloadAndStartupSupport.field_c.addFirst((IntrusiveNode) (var1_refLifetime1), (byte) 105);
     }
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void setNoticeEntryColors(int param0, int param1, int param2, int param3) {
         if (param1 == 7) {
           NineSlicePanelSprites.field_f = param3;
           QuickChatCategoryCache.field_h = param0;
@@ -71,7 +71,7 @@ final class HighscoreQuery extends IntrusiveNode {
         throw new Error();
     }
 
-    final static void a(int param0, int param1, long param2) {
+    final static void writeRemovePlayerTableAction(int param0, int param1, long param2) {
         BitPacketBuffer var4 = EditableTextField.field_U;
         var4.writeCipheredByte(param0, -87);
         var4.position = var4.position + 1;
