@@ -28,7 +28,7 @@ class LoginFieldRenderer extends DefaultTextWidgetRenderer {
           try {
             try {
               var3 = (String) (JavaScriptBridge.callWithoutArguments(param1, "getcookies", true));
-              var4 = UiWidget.a(-89, ';', var3);
+              var4 = UiWidget.splitOnCharacter(-89, ';', var3);
               for (var5 = 0; var4.length > var5; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (var6 >= 0 &&

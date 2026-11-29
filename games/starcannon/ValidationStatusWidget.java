@@ -21,7 +21,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    final static boolean a(ResourceArchive param0, int param1) {
+    final static boolean tryLoadAllArchiveGroups(ResourceArchive param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -55,7 +55,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           return;
         }
         ResourceArchive var2 = (ResourceArchive) null;
-        ValidationStatusWidget.a((ResourceArchive) null, 119);
+        ValidationStatusWidget.tryLoadAllArchiveGroups((ResourceArchive) null, 119);
         field_I = null;
         field_J = null;
     }

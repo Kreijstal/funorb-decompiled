@@ -59,7 +59,7 @@ final class PowerupGuideAndOverlaySupport {
         }
         NameValidationAndMenuSelection.a((byte) 98);
         SpriteAlignmentAndEntityQueue.a(1392);
-        LevelFourAndEmailValidation.a(79);
+        LevelFourAndEmailValidation.closeArchiveConnections(79);
         if (IsaacRandom.b(param0 - 127)) {
           PlayfieldEffect.field_b.writeCipheredByte((byte) 76, 1);
           WhirlpoolHasher.a(0, (byte) 95);

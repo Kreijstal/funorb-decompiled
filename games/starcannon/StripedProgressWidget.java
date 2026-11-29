@@ -264,7 +264,7 @@ final class StripedProgressWidget extends UiWidget {
         if (param3 < 106) {
           field_G = (ProgressMessageDialog) null;
         }
-        return ImageProducerRasterBuffer.a((byte) -78);
+        return ImageProducerRasterBuffer.pollAccountDialogInputResult((byte) -78);
     }
 
     static {

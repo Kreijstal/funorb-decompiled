@@ -10,7 +10,7 @@ final class WeaponInstructionsAndLoginMethod {
     static int[] field_f;
     static FrameTimer field_d;
 
-    final static void a(byte param0) {
+    final static void initializeLogoRasterization(byte param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = 0;
@@ -44,14 +44,14 @@ final class WeaponInstructionsAndLoginMethod {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_f = null;
         field_a = null;
         field_e = null;
         field_d = null;
         field_b = null;
         if (param0 != 11) {
-          WeaponInstructionsAndLoginMethod.a((byte) -118);
+          WeaponInstructionsAndLoginMethod.initializeLogoRasterization((byte) -118);
         }
     }
 

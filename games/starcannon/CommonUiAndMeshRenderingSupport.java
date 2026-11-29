@@ -143,7 +143,7 @@ final class CommonUiAndMeshRenderingSupport {
           if (null != var45.field_u &&
             var45.field_O > 1) {
             var61 = var45.field_u;
-            GraphicsAndResumeMenuLabels.a(0, 0, var61, IsaacRandom.field_h, param1 ^ -65912);
+            GraphicsAndResumeMenuLabels.groupMeshFacesByPriority(0, 0, var61, IsaacRandom.field_h, param1 ^ -65912);
           } else {
             ValidatedTextField.compactFaceDepthBuckets(1);
           }

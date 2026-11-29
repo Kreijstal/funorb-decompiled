@@ -354,7 +354,7 @@ final class ArchiveIndex {
                     }
                   }
                   if (var22 != null &&
-                    ByteArrayPoolSupport.a(var22, 0)) {
+                    ByteArrayPoolSupport.matchesLocalDisplayName(var22, 0)) {
                     var9[1][var14] = AccountIdentifierAndBytePoolState.field_i;
                     var10[1][var14] = null;
                     var11[1][var14] = var23;
@@ -406,7 +406,7 @@ final class ArchiveIndex {
             var7_ref_re.unlink(4);
             return;
           }
-          ClientErrorReportingAndSignupText.a((Throwable) null, "HS1: " + SocketConnector.formatIncomingPacketDiagnostic(-109), (byte) 70);
+          ClientErrorReportingAndSignupText.reportClientError((Throwable) null, "HS1: " + SocketConnector.formatIncomingPacketDiagnostic(-109), (byte) 70);
           SignupAndLowGraphicsResources.a((byte) 27);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

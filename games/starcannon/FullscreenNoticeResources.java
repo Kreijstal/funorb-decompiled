@@ -31,7 +31,7 @@ final class FullscreenNoticeResources extends LoginFieldRenderer {
         }
     }
 
-    final static void a(boolean param0, boolean param1, int param2, int[] param3, MeshVertexData param4, int[] param5, boolean param6) {
+    final static void projectMeshAndBucketFaces(boolean param0, boolean param1, int param2, int[] param3, MeshVertexData param4, int[] param5, boolean param6) {
         int stackIn_60_0 = 0;
         int stackIn_60_1 = 0;
         int stackIn_69_0 = 0;
@@ -296,7 +296,7 @@ final class FullscreenNoticeResources extends LoginFieldRenderer {
         }
     }
 
-    final static int b(int param0, int param1) {
+    final static int nextGameplayRandomInt(int param0, int param1) {
         int stackIn_1_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;

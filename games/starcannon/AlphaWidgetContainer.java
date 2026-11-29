@@ -81,13 +81,13 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             stackIn_6_0 = !(AccountValidationResult.field_a >= 13);
             CanvasAndAudioSetup.field_a = ConfirmedEmailAvailabilityValidator.createAccountSuccessResult(stackIn_6_0, false);
             var5 = (String[]) null;
-            IntHashTable.a((byte) -12, (String[]) null);
+            IntHashTable.publishAccountNameSuggestions((byte) -12, (String[]) null);
             return;
           }
           if (param3 >= 100 &&
             param3 <= 105) {
             var4 = param2;
-            IntHashTable.a((byte) -12, var4);
+            IntHashTable.publishAccountNameSuggestions((byte) -12, var4);
             CanvasAndAudioSetup.field_a = ClientErrorReportingAndSignupText.createAccountSuggestionsResult(param2, 0);
             return;
           }

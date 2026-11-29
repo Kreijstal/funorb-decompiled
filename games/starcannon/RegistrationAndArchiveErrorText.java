@@ -56,7 +56,7 @@ final class RegistrationAndArchiveErrorText {
               decompiledCaughtException = decompiledCaughtParameter0;
               var4 = decompiledCaughtException;
             }
-            RegistrationAndArchiveErrorText.a(816415832, param2);
+            RegistrationAndArchiveErrorText.updateBrowserNavigationLinks(816415832, param2);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
@@ -106,7 +106,7 @@ final class RegistrationAndArchiveErrorText {
         field_e = (long[][]) null;
     }
 
-    final static String a(byte param0, CharSequence param1) {
+    final static String getDisplayNameValidationError(byte param0, CharSequence param1) {
         RuntimeException var2 = null;
         String stackIn_2_0 = null;
         String stackIn_4_0 = null;
@@ -116,7 +116,7 @@ final class RegistrationAndArchiveErrorText {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == -5) {
-            stackIn_4_0 = LoginMethodCookie.a(param0 + 106, false, param1);
+            stackIn_4_0 = LoginMethodCookie.validateAccountName(param0 + 106, false, param1);
             return stackIn_4_0;
           }
           stackIn_2_0 = (String) null;
@@ -135,7 +135,7 @@ final class RegistrationAndArchiveErrorText {
         }
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void updateBrowserNavigationLinks(int param0, java.applet.Applet param1) {
         try {
           RuntimeException stackIn_8_0 = null;
           StringBuilder stackIn_8_1 = null;

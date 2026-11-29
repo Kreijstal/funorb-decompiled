@@ -48,7 +48,7 @@ final class PlayfieldEffect {
         int var5Lifetime1;
         var7 = StarCannon.field_A;
         var2 = 61 % ((param0 - 15) / 43);
-        this.field_f = FullscreenNoticeResources.b(43, 14);
+        this.field_f = FullscreenNoticeResources.nextGameplayRandomInt(43, 14);
         var6 = this.field_h;
         if (1 != var6 &&
           var6 != 2 &&
@@ -596,7 +596,7 @@ final class PlayfieldEffect {
         this.field_g = 0;
         this.field_k = 0;
         if (param5 == 11) {
-          this.field_j = this.field_j + (-16 + FullscreenNoticeResources.b(43, 32));
+          this.field_j = this.field_j + (-16 + FullscreenNoticeResources.nextGameplayRandomInt(43, 32));
         }
     }
 

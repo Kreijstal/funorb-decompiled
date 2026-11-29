@@ -30,14 +30,14 @@ abstract class IndexedSpriteState {
 
     abstract void draw(int param0, int param1);
 
-    final static void b(int param0, int param1) {
+    final static void updateAccountDialogInput(int param0, int param1) {
         if (param1 == 150) {
-          ImageProducerRasterBuffer.a((byte) -78);
+          ImageProducerRasterBuffer.pollAccountDialogInputResult((byte) -78);
           return;
         }
         String var3 = (String) null;
         IndexedSpriteState.setCredentialsAndStartLogin(false, (String) null, (String) null, 49);
-        ImageProducerRasterBuffer.a((byte) -78);
+        ImageProducerRasterBuffer.pollAccountDialogInputResult((byte) -78);
     }
 
     public static void clearStaticReferences(int param0) {

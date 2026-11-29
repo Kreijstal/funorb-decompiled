@@ -127,7 +127,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         super(param0);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void setMenuTextLayoutMetrics(int param0, int param1, int param2, int param3, int param4) {
         if (param0 != -4797) {
           return;
         }
@@ -137,7 +137,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         SingleChildWidgetContainer.field_v = param2;
     }
 
-    final static Sprite[] a(int param0, int param1, byte param2, ResourceArchive param3) {
+    final static Sprite[] loadRgbSpriteFrames(int param0, int param1, byte param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         Sprite[] stackIn_4_0 = null;
@@ -146,11 +146,11 @@ final class ProxyAuthenticationRequiredException extends IOException {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!AccountValidationResult.a((byte) 116, param1, param0, param3)) {
+          if (!AccountValidationResult.decodeArchivedSpriteSheet((byte) 116, param1, param0, param3)) {
             return null;
           }
           var4_int = 20 / ((-39 - param2) / 36);
-          stackIn_4_0 = LoginPanel.i(104);
+          stackIn_4_0 = LoginPanel.buildDecodedRgbSprites(104);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

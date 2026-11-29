@@ -16,7 +16,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     private InteractiveWidget field_y;
     private boolean field_z;
 
-    final static Sprite[] i(int param0) {
+    final static Sprite[] buildDecodedRgbSprites(int param0) {
         int var3 = 0;
         byte[] var10 = null;
         int[] var11 = null;
@@ -327,7 +327,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (param0 != -100) {
           this.field_J = (String) null;
         }
-        if (RichTextLayout.d((byte) 125) ||
+        if (RichTextLayout.isLeaderboardLoginMode((byte) 125) ||
           !(this.field_I.field_k.length() <= 0) &&
           !(this.field_G.field_k.length() <= 0)) {
           BitPacketBuffer.beginCredentialLogin(this.field_I.field_k, this.field_G.field_k, 0);
@@ -428,7 +428,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
     }
 
-    final static String a(boolean param0, CharSequence[] param1) {
+    final static String concatenateText(boolean param0, CharSequence[] param1) {
         RuntimeException var2 = null;
         String stackIn_2_0 = null;
         String stackIn_4_0 = null;

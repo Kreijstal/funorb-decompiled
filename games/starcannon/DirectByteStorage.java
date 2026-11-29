@@ -38,7 +38,7 @@ final class DirectByteStorage extends ByteStorage {
         try {
           if (LoadingTextAndDialogState.field_a.hasValidationResponse(false) &&
             !param0.equals(LoadingTextAndDialogState.field_a.getValidatedIdentifier((byte) 2))) {
-            LoadingTextAndDialogState.field_a = SectorCacheStore.a(param0, 17);
+            LoadingTextAndDialogState.field_a = SectorCacheStore.createAccountValidationState(param0, 17);
           }
           if (param1 == -51) {
             stackIn_7_0 = LoadingTextAndDialogState.field_a;

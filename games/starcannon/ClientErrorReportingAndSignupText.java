@@ -18,7 +18,7 @@ final class ClientErrorReportingAndSignupText {
           return;
         }
         String var2 = (String) null;
-        ClientErrorReportingAndSignupText.a((Throwable) null, (String) null, (byte) 4);
+        ClientErrorReportingAndSignupText.reportClientError((Throwable) null, (String) null, (byte) 4);
         field_a = null;
         field_e = null;
         field_d = null;
@@ -96,7 +96,7 @@ final class ClientErrorReportingAndSignupText {
         }
     }
 
-    final static void a(Throwable param0, String param1, byte param2) {
+    final static void reportClientError(Throwable param0, String param1, byte param2) {
         try {
           PlatformTaskDispatcher stackIn_14_0;
           int stackIn_14_1;
@@ -203,7 +203,7 @@ final class ClientErrorReportingAndSignupText {
         }
     }
 
-    final static void a(int param0, BitmapFont param1, int param2, BitmapFont param3, int param4, HighscoreAndBackdropResources param5, int param6, int param7, int param8, int param9, HighscoreAndBackdropResources param10, int param11, HighscoreAndBackdropResources param12, byte param13, int param14, int param15, int param16, int param17, int param18, int param19, int param20) {
+    final static void configureInterfaceTheme(int param0, BitmapFont param1, int param2, BitmapFont param3, int param4, HighscoreAndBackdropResources param5, int param6, int param7, int param8, int param9, HighscoreAndBackdropResources param10, int param11, HighscoreAndBackdropResources param12, byte param13, int param14, int param15, int param16, int param17, int param18, int param19, int param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -219,13 +219,13 @@ final class ClientErrorReportingAndSignupText {
         RuntimeException var21 = null;
         try {
           SpriteState.a(640, param17, param1, param3);
-          ProxyAuthenticationRequiredException.a(-4797, param16, param19, param8, param15);
+          ProxyAuthenticationRequiredException.setMenuTextLayoutMetrics(-4797, param16, param19, param8, param15);
           if (param13 != -11) {
             field_e = (String) null;
           }
-          DialogFrameAndLogoTiming.a(param0, (byte) -102, param20);
+          DialogFrameAndLogoTiming.setMenuCenter(param0, (byte) -102, param20);
           MenuScreen.configureMenuButtonStyles(param12, param5, param2, -20, param18, param9);
-          RadialSelectorWidget.a(param10, param11, param4, true);
+          RadialSelectorWidget.configureDialogFrameStyle(param10, param11, param4, true);
           RotarySelectorRenderer.setMenuTextLayoutMetrics(param14, param6, (byte) -68, param7);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -266,7 +266,7 @@ final class ClientErrorReportingAndSignupText {
         }
     }
 
-    final static String a(byte param0) {
+    final static String getLoginPasswordText(byte param0) {
         if (DualLinkNode.field_k == MenuScreen.field_a) {
           return MusicTrackData.field_D;
         }

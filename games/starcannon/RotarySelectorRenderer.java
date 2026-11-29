@@ -64,7 +64,7 @@ final class RotarySelectorRenderer implements WidgetRenderer {
         }
     }
 
-    final static DelayedPcmStream a(int param0, int param1, PcmStream param2) {
+    final static DelayedPcmStream createDelayedPcmStream(int param0, int param1, PcmStream param2) {
         RuntimeException var3 = null;
         DelayedPcmStream stackIn_2_0 = null;
         DelayedPcmStream stackIn_4_0 = null;

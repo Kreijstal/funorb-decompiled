@@ -206,7 +206,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
               JavaScriptBridge.evaluate("document.cookie=\"" + var5 + "\"", param2, 790);
             } catch (Throwable throwable) {
             }
-            RegistrationAndArchiveErrorText.a(816415832, param2);
+            RegistrationAndArchiveErrorText.updateBrowserNavigationLinks(816415832, param2);
           } catch (RuntimeException runtimeException) {
             throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "hi.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
           }

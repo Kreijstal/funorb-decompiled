@@ -86,7 +86,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     boolean snapDialogAnimation(int param0) {
         if (param0 >= -121) {
           byte[] var3 = (byte[]) null;
-          ModalDialog.a((byte[]) null, (byte) -3);
+          ModalDialog.createBitmapFontFromDecodedGlyphs((byte[]) null, (byte) -3);
           this.field_A = this.getTargetAlpha(0);
           if (this.field_A != 0) {
             return false;
@@ -243,7 +243,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         return stackIn_45_0;
     }
 
-    final static MusicTrackData a(int param0, int param1, SoundCache param2, byte param3, ResourceArchive param4) {
+    final static MusicTrackData loadMusicTrackById(int param0, int param1, SoundCache param2, byte param3, ResourceArchive param4) {
         byte[] var5 = null;
         RuntimeException var5_ref = null;
         byte[] var6 = null;
@@ -289,7 +289,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
     }
 
-    final static BinaryBitmapFont a(byte[] param0, byte param1) {
+    final static BinaryBitmapFont createBitmapFontFromDecodedGlyphs(byte[] param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         BinaryBitmapFont var3 = null;

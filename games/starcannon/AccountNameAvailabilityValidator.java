@@ -38,7 +38,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param0);
-          if (!RegistrationAgreementPane.a(200, var4)) {
+          if (!RegistrationAgreementPane.isValidDisplayName(200, var4)) {
             stackIn_2_0 = BufferedSocket.field_n;
             return stackIn_2_0;
           }
@@ -136,7 +136,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.getValidationMessage((String) null, false);
           }
           var6 = (CharSequence) ((Object) param0);
-          var3 = RegistrationAndArchiveErrorText.a((byte) -5, var6);
+          var3 = RegistrationAndArchiveErrorText.getDisplayNameValidationError((byte) -5, var6);
           if (var3 != null) {
             stackIn_5_0 = var3;
             return stackIn_5_0;

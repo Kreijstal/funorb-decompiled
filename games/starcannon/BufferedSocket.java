@@ -176,7 +176,7 @@ final class BufferedSocket implements Runnable {
             field_o = (String) null;
           }
           for (var5 = 0; var3 > var5; var5++) {
-            if (UsernameLoginCredentials.a(-2, param0)) {
+            if (UsernameLoginCredentials.readBooleanBit(-2, param0)) {
               var6 = new LastLoginAndArchiveState();
               param0.readBits(8, 24);
               param0.readBits(8, 24);
@@ -293,7 +293,7 @@ final class BufferedSocket implements Runnable {
             decompiledCaughtException = decompiledCaughtParameter4;
             var1_ref = (Exception) (Object) decompiledCaughtException;
             var7 = (String) null;
-            ClientErrorReportingAndSignupText.a((Throwable) ((Object) var1_ref), (String) null, (byte) 126);
+            ClientErrorReportingAndSignupText.reportClientError((Throwable) ((Object) var1_ref), (String) null, (byte) 126);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -427,7 +427,7 @@ final class BufferedSocket implements Runnable {
         if (param4 < 100) {
           field_g = (AccountRegistrationPanel) null;
         }
-        return ArchiveFactoryAndPlayerNameState.a(true, param2, param0, param3, false, param1);
+        return ArchiveFactoryAndPlayerNameState.createResourceArchive(true, param2, param0, param3, false, param1);
     }
 
     private BufferedSocket(java.net.Socket param0, PlatformTaskDispatcher param1, int param2) throws IOException {

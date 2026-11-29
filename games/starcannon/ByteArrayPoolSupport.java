@@ -16,7 +16,7 @@ final class ByteArrayPoolSupport {
     public static void a(byte param0) {
         if (param0 != 40) {
           String var2 = (String) null;
-          ByteArrayPoolSupport.a((String) null, 80);
+          ByteArrayPoolSupport.matchesLocalDisplayName((String) null, 80);
         }
         field_a = null;
         field_d = null;
@@ -26,7 +26,7 @@ final class ByteArrayPoolSupport {
         field_g = null;
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean matchesLocalDisplayName(String param0, int param1) {
         RuntimeException var2 = null;
         CharSequence var3 = null;
         boolean stackIn_3_0 = false;
@@ -39,7 +39,7 @@ final class ByteArrayPoolSupport {
             field_d = (String) null;
           }
           var3 = (CharSequence) ((Object) param0);
-          stackIn_3_0 = IntrusiveDequeIterator.field_e.equals(CheckBoxRenderer.a(125, var3));
+          stackIn_3_0 = IntrusiveDequeIterator.field_e.equals(CheckBoxRenderer.normalizeAccountName(125, var3));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

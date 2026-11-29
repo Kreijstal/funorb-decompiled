@@ -7,7 +7,7 @@ final class PowerupType {
     static String field_b;
     static String field_c;
 
-    final static IndexedSprite a(ResourceArchive param0, String param1, String param2, boolean param3) {
+    final static IndexedSprite loadNamedIndexedSprite(ResourceArchive param0, String param1, String param2, boolean param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -23,7 +23,7 @@ final class PowerupType {
         try {
           var4_int = param0.getGroupIdByName(param1, param3);
           var5 = param0.getFileIdByName(param2, true, var4_int);
-          stackIn_1_0 = MenuScreen.a(var4_int, param0, (byte) 64, var5);
+          stackIn_1_0 = MenuScreen.loadIndexedSpriteById(var4_int, param0, (byte) 64, var5);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

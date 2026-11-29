@@ -53,7 +53,7 @@ final class IntrusiveDequeIterator {
     final IntrusiveNode firstReverseNode(boolean param0) {
         IntrusiveNode var2 = this.field_d.sentinel.previous;
         if (param0) {
-          IntrusiveDequeIterator.a(true, false, 62);
+          IntrusiveDequeIterator.openAccountLoginPanel(true, false, 62);
         }
         if (var2 == this.field_d.sentinel) {
           this.field_b = null;
@@ -76,7 +76,7 @@ final class IntrusiveDequeIterator {
         return null;
     }
 
-    final static void a(boolean param0, boolean param1, int param2) {
+    final static void openAccountLoginPanel(boolean param0, boolean param1, int param2) {
         if (param2 != 2) {
           return;
         }

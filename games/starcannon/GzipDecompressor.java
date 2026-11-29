@@ -108,7 +108,7 @@ final class GzipDecompressor {
             for (var18 = 0; var18 < 3; var18++) {
               PowerupGuideAndOverlaySupport.field_d[var18] = PowerupGuideAndOverlaySupport.field_d[var18] + PcmOutputWorker.field_h[var15][var18];
             }
-            FullscreenNoticeResources.a(false, false, 88, PowerupGuideAndOverlaySupport.field_d, var17, ChatRecordAndNameSuggestionText.field_l, true);
+            FullscreenNoticeResources.projectMeshAndBucketFaces(false, false, 88, PowerupGuideAndOverlaySupport.field_d, var17, ChatRecordAndNameSuggestionText.field_l, true);
             CommonUiAndMeshRenderingSupport.a(var9Lifetime1, param0 ^ -1196711933, var12Lifetime1, var17, var14, var8Lifetime1, var7Lifetime1, var13Lifetime1);
           }
           return;

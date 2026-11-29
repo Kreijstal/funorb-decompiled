@@ -28,7 +28,7 @@ final class IntHashTable {
         }
     }
 
-    final static String a(boolean param0, boolean param1, boolean param2, boolean param3) {
+    final static String getDiscardResultsSuffix(boolean param0, boolean param1, boolean param2, boolean param3) {
         int var4 = 0;
         if (param0) {
           return (String) null;
@@ -45,7 +45,7 @@ final class IntHashTable {
         return DefaultTextWidgetRenderer.field_g[var4];
     }
 
-    final static MusicTrackData a(SoundCache param0, byte param1, String param2, String param3, ResourceArchive param4) {
+    final static MusicTrackData loadMusicTrackByName(SoundCache param0, byte param1, String param2, String param3, ResourceArchive param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -65,7 +65,7 @@ final class IntHashTable {
           var5_int = param4.getGroupIdByName(param3, false);
           var7 = -19 % ((param1 - 3) / 59);
           var6 = param4.getFileIdByName(param2, true, var5_int);
-          stackIn_1_0 = ModalDialog.a(var5_int, var6, param0, (byte) 108, param4);
+          stackIn_1_0 = ModalDialog.loadMusicTrackById(var5_int, var6, param0, (byte) 108, param4);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -124,7 +124,7 @@ final class IntHashTable {
         }
     }
 
-    final static void a(byte param0, String[] param1) {
+    final static void publishAccountNameSuggestions(byte param0, String[] param1) {
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;

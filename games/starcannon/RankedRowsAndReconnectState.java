@@ -8,7 +8,7 @@ final class RankedRowsAndReconnectState {
     static PendingAchievementStatusRequest field_a;
     static String field_b;
 
-    final static int a(int param0, CharSequence param1, int param2) {
+    final static int parseSignedIntInRadix(int param0, CharSequence param1, int param2) {
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
@@ -52,7 +52,7 @@ final class RankedRowsAndReconnectState {
         field_a = null;
     }
 
-    final static java.awt.Frame a(int param0, PlatformTaskDispatcher param1, int param2, int param3, int param4, int param5) {
+    final static java.awt.Frame openFullscreenFrame(int param0, PlatformTaskDispatcher param1, int param2, int param3, int param4, int param5) {
         int var8 = 0;
         Object stackIn_4_0 = null;
         Object stackIn_34_0 = null;

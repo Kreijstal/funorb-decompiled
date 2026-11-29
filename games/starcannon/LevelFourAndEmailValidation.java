@@ -7,7 +7,7 @@ final class LevelFourAndEmailValidation {
     static boolean field_b;
     static String field_a;
 
-    final static PasswordRuleResultAndLinePainter a(String param0, byte param1) {
+    final static PasswordRuleResultAndLinePainter rejectNumericEmailDomainLabel(String param0, byte param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -33,7 +33,7 @@ final class LevelFourAndEmailValidation {
           }
           if (param1 >= -13) {
             var6 = (PacketBuffer) null;
-            LevelFourAndEmailValidation.a((PacketBuffer) null, -44);
+            LevelFourAndEmailValidation.readByteEqualsOne((PacketBuffer) null, -44);
           }
           stackIn_13_0 = NetworkArchiveRequest.field_t;
           return stackIn_13_0;
@@ -51,7 +51,7 @@ final class LevelFourAndEmailValidation {
         }
     }
 
-    final static void a(int param0) {
+    final static void closeArchiveConnections(int param0) {
         try {
           int var1_int = 0;
           IOException iOException = null;
@@ -70,7 +70,7 @@ final class LevelFourAndEmailValidation {
             }
             if (param0 < 52) {
               var4 = (String) null;
-              LevelFourAndEmailValidation.a((String) null, (byte) -52);
+              LevelFourAndEmailValidation.rejectNumericEmailDomainLabel((String) null, (byte) -52);
             }
             if (null != IndexedSpriteState.field_l) {
               try {
@@ -113,7 +113,7 @@ final class LevelFourAndEmailValidation {
         }
     }
 
-    final static boolean a(PacketBuffer param0, int param1) {
+    final static boolean readByteEqualsOne(PacketBuffer param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;

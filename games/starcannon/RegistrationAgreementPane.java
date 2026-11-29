@@ -19,7 +19,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         return "</col></u>";
     }
 
-    final static BinaryBitmapFont a(int param0, ResourceArchive param1, int param2, byte param3, ResourceArchive param4) {
+    final static BinaryBitmapFont loadBitmapFontById(int param0, ResourceArchive param1, int param2, byte param3, ResourceArchive param4) {
         RuntimeException var5 = null;
         BinaryBitmapFont stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -32,10 +32,10 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           if (param3 > -92) {
             RegistrationAgreementPane.clearStaticReferences(32);
           }
-          if (!AccountValidationResult.a((byte) 94, param0, param2, param1)) {
+          if (!AccountValidationResult.decodeArchivedSpriteSheet((byte) 94, param0, param2, param1)) {
             return null;
           }
-          stackIn_6_0 = ModalDialog.a(param4.getFile(param0, true, param2), (byte) -71);
+          stackIn_6_0 = ModalDialog.createBitmapFontFromDecodedGlyphs(param4.getFile(param0, true, param2), (byte) -71);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -167,7 +167,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
     }
 
-    final static boolean a(int param0, CharSequence param1) {
+    final static boolean isValidDisplayName(int param0, CharSequence param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;

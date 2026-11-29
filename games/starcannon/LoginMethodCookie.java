@@ -6,7 +6,7 @@ final class LoginMethodCookie {
     private String field_a;
     static String[] field_c;
 
-    final static String a(int param0, boolean param1, CharSequence param2) {
+    final static String validateAccountName(int param0, boolean param1, CharSequence param2) {
         int var4 = 0;
         String var3 = null;
         int var5 = 0;
@@ -69,7 +69,7 @@ final class LoginMethodCookie {
         }
     }
 
-    final static boolean a(int param0, boolean param1, int param2, int param3) {
+    final static boolean rankingEntryPrecedes(int param0, boolean param1, int param2, int param3) {
         int var4;
         int var5;
         if (param1) {
@@ -102,7 +102,7 @@ final class LoginMethodCookie {
         var4 = RichTextWidget.field_G[param0] + MouseWheelSource.field_f[param0] + WhirlpoolHasher.field_b[param0];
         var5 = RichTextWidget.field_G[param3] + (MouseWheelSource.field_f[param3] + WhirlpoolHasher.field_b[param3]);
         if (param2 != -24153) {
-          LoginMethodCookie.a(93, false, 103, -10);
+          LoginMethodCookie.rankingEntryPrecedes(93, false, 103, -10);
         }
         if (var5 > var4) {
           return true;
@@ -113,7 +113,7 @@ final class LoginMethodCookie {
         return !(param3 <= param0);
     }
 
-    final boolean a(String param0, int param1) {
+    final boolean matchesLoginMethod(String param0, int param1) {
         RuntimeException var3 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -152,7 +152,7 @@ final class LoginMethodCookie {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void playSoundEffect(int param0, int param1, int param2, int param3, int param4) {
         if (param1 == param3) {
           param0 = param0 >> 1;
         }

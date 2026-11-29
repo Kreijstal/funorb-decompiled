@@ -100,7 +100,7 @@ final class PlayfieldEntity extends IntrusiveNode {
             if (param5 > fieldTemp$0 &&
               this.field_r % (-FullscreenFocusCanvas.field_d + 3) == 0) {
               for (var9 = 0; param0 > var9; var9++) {
-                BossSpritesAndAccountHints.a(new PlayfieldEffect(-16 + this.field_f + FullscreenNoticeResources.b(-126, 32), this.field_u + FullscreenNoticeResources.b(64, 32) - 16, FullscreenNoticeResources.b(-126, 64) + 64, 6), -4001);
+                BossSpritesAndAccountHints.a(new PlayfieldEffect(-16 + this.field_f + FullscreenNoticeResources.nextGameplayRandomInt(-126, 32), this.field_u + FullscreenNoticeResources.nextGameplayRandomInt(64, 32) - 16, FullscreenNoticeResources.nextGameplayRandomInt(-126, 64) + 64, 6), -4001);
               }
             }
           }
@@ -217,7 +217,7 @@ final class PlayfieldEntity extends IntrusiveNode {
           if (0 == SpriteState.field_p) {
             SpriteState.field_p = 16;
           }
-          LoginMethodCookie.a(96, 12, 0, 27, 100);
+          LoginMethodCookie.playSoundEffect(96, 12, 0, 27, 100);
         }
     }
 
@@ -284,7 +284,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                   param1[var6].field_p = 16;
                   SpriteState.field_p = 16;
                   UtcCalendarAndPacketHelpers.field_d = 512;
-                  LoginMethodCookie.a(96, 12, 0, 27, 100);
+                  LoginMethodCookie.playSoundEffect(96, 12, 0, 27, 100);
                 }
               }
             }
@@ -308,16 +308,16 @@ final class PlayfieldEntity extends IntrusiveNode {
           } else {
             this.field_j = 0;
             if (this.field_r == 1) {
-              LoginMethodCookie.a(128, 12, 0, 19, 100);
+              LoginMethodCookie.playSoundEffect(128, 12, 0, 19, 100);
             }
             this.field_r = this.field_r + 1;
             if (this.field_r < 128) {
-              BossSpritesAndAccountHints.a(new PlayfieldEffect(-16 + this.field_f + FullscreenNoticeResources.b(65, 32), -16 + this.field_u + FullscreenNoticeResources.b(50, 32), FullscreenNoticeResources.b(-127, 64) + 64), -4001);
-              BossSpritesAndAccountHints.a(new PlayfieldEffect(-24 + this.field_f + FullscreenNoticeResources.b(-126, 48), this.field_u + FullscreenNoticeResources.b(29, 48) - 24, FullscreenNoticeResources.b(47, 64) + 64), -4001);
-              BossSpritesAndAccountHints.a(new PlayfieldEffect(this.field_f + FullscreenNoticeResources.b(117, 64) - 32, this.field_u + FullscreenNoticeResources.b(29, 64) - 32, FullscreenNoticeResources.b(-30, 64) + 64), -4001);
-              BossSpritesAndAccountHints.a(new PlayfieldEffect(-16 + this.field_f + FullscreenNoticeResources.b(91, 32), 16 + this.field_u + FullscreenNoticeResources.b(17, 32), 64 + FullscreenNoticeResources.b(25, 64)), -4001);
-              BossSpritesAndAccountHints.a(new PlayfieldEffect(-24 + (this.field_f + FullscreenNoticeResources.b(-128, 48)), -40 + this.field_u + FullscreenNoticeResources.b(-127, 48), 64 + FullscreenNoticeResources.b(96, 64)), -4001);
-              BossSpritesAndAccountHints.a(new PlayfieldEffect(-16 + (this.field_f + FullscreenNoticeResources.b(119, 32)), this.field_u + FullscreenNoticeResources.b(-126, 32) + 32, FullscreenNoticeResources.b(19, 64) + 64), -4001);
+              BossSpritesAndAccountHints.a(new PlayfieldEffect(-16 + this.field_f + FullscreenNoticeResources.nextGameplayRandomInt(65, 32), -16 + this.field_u + FullscreenNoticeResources.nextGameplayRandomInt(50, 32), FullscreenNoticeResources.nextGameplayRandomInt(-127, 64) + 64), -4001);
+              BossSpritesAndAccountHints.a(new PlayfieldEffect(-24 + this.field_f + FullscreenNoticeResources.nextGameplayRandomInt(-126, 48), this.field_u + FullscreenNoticeResources.nextGameplayRandomInt(29, 48) - 24, FullscreenNoticeResources.nextGameplayRandomInt(47, 64) + 64), -4001);
+              BossSpritesAndAccountHints.a(new PlayfieldEffect(this.field_f + FullscreenNoticeResources.nextGameplayRandomInt(117, 64) - 32, this.field_u + FullscreenNoticeResources.nextGameplayRandomInt(29, 64) - 32, FullscreenNoticeResources.nextGameplayRandomInt(-30, 64) + 64), -4001);
+              BossSpritesAndAccountHints.a(new PlayfieldEffect(-16 + this.field_f + FullscreenNoticeResources.nextGameplayRandomInt(91, 32), 16 + this.field_u + FullscreenNoticeResources.nextGameplayRandomInt(17, 32), 64 + FullscreenNoticeResources.nextGameplayRandomInt(25, 64)), -4001);
+              BossSpritesAndAccountHints.a(new PlayfieldEffect(-24 + (this.field_f + FullscreenNoticeResources.nextGameplayRandomInt(-128, 48)), -40 + this.field_u + FullscreenNoticeResources.nextGameplayRandomInt(-127, 48), 64 + FullscreenNoticeResources.nextGameplayRandomInt(96, 64)), -4001);
+              BossSpritesAndAccountHints.a(new PlayfieldEffect(-16 + (this.field_f + FullscreenNoticeResources.nextGameplayRandomInt(119, 32)), this.field_u + FullscreenNoticeResources.nextGameplayRandomInt(-126, 32) + 32, FullscreenNoticeResources.nextGameplayRandomInt(19, 64) + 64), -4001);
             }
             if (this.field_r > 192) {
               this.field_u = 480;
@@ -329,11 +329,11 @@ final class PlayfieldEntity extends IntrusiveNode {
                   FullscreenCountdownAndTooltipState.field_l = 0;
                   field_w = 0;
                   UtcCalendarAndPacketHelpers.field_c = 0;
-                  LoginMethodCookie.a(255, 12, 0, 32, 100);
+                  LoginMethodCookie.playSoundEffect(255, 12, 0, 32, 100);
                   MenuScreen.field_j = 5;
                   MatchingFieldValidator.field_m = 2;
                   this.field_r = 256;
-                  if (!MouseInput.a(119)) {
+                  if (!MouseInput.isOfflineMode(119)) {
                     ScoreMilestoneState.unlockScoreMilestoneAchievements(true, (byte) -98);
                     HighscoreAndAccountCharacterSupport.a(WhirlpoolHasher.field_l + 3 * ScoreAndInputEventState.field_a, 23820);
                     DialogFrameAndLogoTiming.field_e = DialogFrameAndLogoTiming.field_e - (BitPacketBuffer.field_k << 1);
@@ -346,12 +346,12 @@ final class PlayfieldEntity extends IntrusiveNode {
                     } else {
                       stackIn_30_1 = 6;
                     }
-                    UsernameLoginCredentials.a(stackIn_28_0, stackIn_30_1, false);
+                    UsernameLoginCredentials.transitionToMenu(stackIn_28_0, stackIn_30_1, false);
                   }
                 } else {
                   FullscreenCountdownAndTooltipState.field_l = 0;
-                  LoginMethodCookie.a(96, 12, 0, 22, 100);
-                  LoginMethodCookie.a(255, 12, 0, 44, 100);
+                  LoginMethodCookie.playSoundEffect(96, 12, 0, 22, 100);
+                  LoginMethodCookie.playSoundEffect(255, 12, 0, 44, 100);
                   this.field_f = 320;
                   DraggableWidgetContainer.field_G = 150;
                   this.field_r = 0;
@@ -662,7 +662,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                       this.spawnStandardProjectile(65535, -13, -256, 8 - param1, 48, 1, param2, -120);
                       this.spawnStandardProjectile(65535, -18, -256, param1 - 11, 8, 1, param2, -59);
                       this.spawnStandardProjectile(65535, -18, -256, -param1 + 3, -8, 1, param2, param3 - 15);
-                      LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 3 / 5, 12, 0, 12, 67);
+                      LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l * 3 / 5, 12, 0, 12, 67);
                       this.field_j = 0;
                     }
                   } else {
@@ -672,7 +672,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                         this.spawnProjectileFromShip(-26, 65535, param2, -107, 8, -384, 2, 1, -12 + param1);
                         this.spawnProjectileFromShip(-26, 65535, param2, -119, -8, -384, 2, 1, 3 - param1);
                         this.spawnStandardProjectile(65535, -7, -256, -param1 + 8, 48, 1, param2, param3 - 38);
-                        LoginMethodCookie.a(7 * FullscreenCountdownAndTooltipState.field_l / 10, param3 ^ -64, 0, 11, 67);
+                        LoginMethodCookie.playSoundEffect(7 * FullscreenCountdownAndTooltipState.field_l / 10, param3 ^ -64, 0, 11, 67);
                         this.field_j = 0;
                       }
                     } else {
@@ -684,7 +684,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                           this.spawnStandardProjectile(65535, -22, -256, -2, 24, 1, param2, -118);
                           this.spawnProjectileFromShip(-26, 65535, param2, param3 ^ 74, -8, -384, 2, 1, -param1 + 3);
                           this.spawnStandardProjectile(65535, -7, -256, -param1 + 12, 48, 1, param2, param3 - 30);
-                          LoginMethodCookie.a(7 * FullscreenCountdownAndTooltipState.field_l / 10, 12, 0, 12, 67);
+                          LoginMethodCookie.playSoundEffect(7 * FullscreenCountdownAndTooltipState.field_l / 10, 12, 0, 12, 67);
                           this.field_j = 0;
                         }
                       } else {
@@ -709,7 +709,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                         this.spawnProjectileFromShip(-18, 65535, param2, -112, -8, -384, 2, 1, 3 - param1);
                                         this.spawnProjectileFromShip(-7, 65535, param2, -124, 64, -384, 2, 1, 12 - param1);
                                         this.spawnProjectileFromShip(-6, 65535, param2, -113, 80, -384, 2, 1, -param1 + 14);
-                                        LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l, 12, 0, 11, 50);
+                                        LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l, 12, 0, 11, 50);
                                       }
                                     } else {
                                       if (var6_int != 14) {
@@ -720,7 +720,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                               this.spawnProjectileFromShip(-22, 16776960, param2, -126, -16, -384, 4, 1, -7);
                                               this.spawnProjectileFromShip(-22, 16776960, param2, -122, 16, -384, 4, 1, -2);
                                               this.spawnProjectileFromShip(-18, 16776960, param2, -122, -4, -384, 1, 1, -param1 + 3);
-                                              LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, param3 + 64, 0, 12, 50);
+                                              LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l >> 1, param3 + 64, 0, 12, 50);
                                             }
                                             if (this.field_j >= 5) {
                                               this.field_j = 0;
@@ -732,14 +732,14 @@ final class PlayfieldEntity extends IntrusiveNode {
                                               this.spawnProjectileFromShip(-18, 16776960, param2, param3 ^ 64, -8, -384, 4, 1, 3 - param1);
                                               this.spawnProjectileFromShip(-7, 16776960, param2, -116, 64, -384, 4, 1, 12 - param1);
                                               this.spawnProjectileFromShip(-6, 65535, param2, -126, 80, -384, 2, 1, 14 - param1);
-                                              LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l, 12, 0, 11, 50);
+                                              LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l, 12, 0, 11, 50);
                                             }
                                           } else {
                                             if (var6_int == 17) {
                                               if (this.field_j == 3) {
                                                 this.spawnProjectileFromShip(-22, 16777215, param2, -121, -16, -384, 8, 1, -7);
                                                 this.spawnProjectileFromShip(-22, 16777215, param2, -110, 16, -384, 8, 1, -2);
-                                                LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, param3 ^ -64, 0, 12, 50);
+                                                LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l >> 1, param3 ^ -64, 0, 12, 50);
                                               }
                                               if (this.field_j >= 5) {
                                                 this.field_j = 0;
@@ -751,7 +751,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                                 this.spawnProjectileFromShip(-18, 16777215, param2, -113, -8, -384, 8, 1, 3 - param1);
                                                 this.spawnProjectileFromShip(-7, 16776960, param2, -120, 64, -384, 4, 1, 12 - param1);
                                                 this.spawnProjectileFromShip(-6, 65535, param2, -104, 80, -384, 2, 1, 14 - param1);
-                                                LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l, 12, 0, 11, 50);
+                                                LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l, 12, 0, 11, 50);
                                               }
                                             }
                                           }
@@ -759,7 +759,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                           if (3 == this.field_j) {
                                             this.spawnProjectileFromShip(-22, 65535, param2, -114, -16, -384, 2, 1, -7);
                                             this.spawnProjectileFromShip(-22, 65535, param2, -122, 16, -384, 2, 1, -2);
-                                            LoginMethodCookie.a(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 11, 50);
+                                            LoginMethodCookie.playSoundEffect(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 11, 50);
                                           }
                                           if (this.field_j >= 5) {
                                             this.field_j = 0;
@@ -771,14 +771,14 @@ final class PlayfieldEntity extends IntrusiveNode {
                                             this.spawnProjectileFromShip(-18, 16776960, param2, -121, -8, -384, 4, 1, 3 - param1);
                                             this.spawnProjectileFromShip(-7, 16776960, param2, param3 ^ 88, 64, -384, 4, 1, -param1 + 12);
                                             this.spawnProjectileFromShip(-6, 65535, param2, -105, 80, -384, 1, 1, -param1 + 14);
-                                            LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 5, 12, 0, 12, 50);
+                                            LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l * 4 / 5, 12, 0, 12, 50);
                                           }
                                         }
                                       } else {
                                         if (this.field_j == 3) {
                                           this.spawnProjectileFromShip(-22, 65535, param2, -122, -16, -384, 2, 1, -7);
                                           this.spawnProjectileFromShip(-22, 65535, param2, -107, 16, -384, 2, 1, -2);
-                                          LoginMethodCookie.a(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 12, 50);
+                                          LoginMethodCookie.playSoundEffect(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 12, 50);
                                         }
                                         if (this.field_j >= 5) {
                                           this.field_j = 0;
@@ -790,7 +790,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                           this.spawnProjectileFromShip(-18, 16776960, param2, param3 - 55, -8, -384, 4, 1, 3 - param1);
                                           this.spawnProjectileFromShip(-7, 65535, param2, -109, 64, -384, 2, 1, -param1 + 12);
                                           this.spawnProjectileFromShip(-6, 65535, param2, -119, 80, -384, 1, 1, 14 - param1);
-                                          LoginMethodCookie.a(4 * FullscreenCountdownAndTooltipState.field_l / 5, param3 + 64, 0, 11, 50);
+                                          LoginMethodCookie.playSoundEffect(4 * FullscreenCountdownAndTooltipState.field_l / 5, param3 + 64, 0, 11, 50);
                                         }
                                       }
                                     }
@@ -808,7 +808,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                       this.spawnProjectileFromShip(-18, 65535, param2, -121, -8, -384, 2, 1, 3 - param1);
                                       this.spawnProjectileFromShip(-7, 65535, param2, -126, 64, -384, 2, 1, -param1 + 12);
                                       this.spawnProjectileFromShip(-6, 65535, param2, param3 ^ 67, 80, -384, 2, 1, -param1 + 14);
-                                      LoginMethodCookie.a(9 * FullscreenCountdownAndTooltipState.field_l / 10, param3 ^ -64, 0, 12, 50);
+                                      LoginMethodCookie.playSoundEffect(9 * FullscreenCountdownAndTooltipState.field_l / 10, param3 ^ -64, 0, 12, 50);
                                       this.field_j = 0;
                                     }
                                   }
@@ -822,7 +822,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                     this.spawnProjectileFromShip(-18, 65535, param2, -123, -8, -384, 2, 1, -param1 + 3);
                                     this.spawnProjectileFromShip(-7, 65535, param2, -124, 64, -384, 2, 1, -param1 + 12);
                                     this.spawnProjectileFromShip(-6, 65535, param2, param3 - 56, 80, -384, 2, 1, -param1 + 14);
-                                    LoginMethodCookie.a(9 * FullscreenCountdownAndTooltipState.field_l / 10, 12, 0, 11, 50);
+                                    LoginMethodCookie.playSoundEffect(9 * FullscreenCountdownAndTooltipState.field_l / 10, 12, 0, 11, 50);
                                     this.field_j = 0;
                                   }
                                 }
@@ -836,7 +836,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                   this.spawnProjectileFromShip(-18, 65535, param2, -104, -8, -384, 2, 1, 3 - param1);
                                   this.spawnProjectileFromShip(-7, 65535, param2, -119, 64, -384, 2, 1, -param1 + 12);
                                   this.spawnProjectileFromShip(-6, 65535, param2, -106, 80, -384, 1, 1, 14 - param1);
-                                  LoginMethodCookie.a(4 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 12, 50);
+                                  LoginMethodCookie.playSoundEffect(4 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 12, 50);
                                   this.field_j = 0;
                                 }
                               }
@@ -850,7 +850,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                 this.spawnProjectileFromShip(-18, 65535, param2, -124, -8, -384, 2, 1, 3 - param1);
                                 this.spawnProjectileFromShip(-7, 65535, param2, -128, 64, -384, 1, 1, -param1 + 12);
                                 this.spawnProjectileFromShip(-6, 65535, param2, param3 - 54, 80, -384, 1, 1, -param1 + 14);
-                                LoginMethodCookie.a(4 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 11, 50);
+                                LoginMethodCookie.playSoundEffect(4 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 11, 50);
                                 this.field_j = 0;
                               }
                             }
@@ -862,7 +862,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                               this.spawnProjectileFromShip(-22, 65535, param2, -121, 32, -384, 2, 1, -2);
                               this.spawnProjectileFromShip(-18, 65535, param2, -127, -8, -384, 2, 1, -param1 + 3);
                               this.spawnProjectileFromShip(-7, 65535, param2, -110, 64, -384, 2, 1, 12 - param1);
-                              LoginMethodCookie.a(7 * FullscreenCountdownAndTooltipState.field_l / 10, 12, 0, 12, 50);
+                              LoginMethodCookie.playSoundEffect(7 * FullscreenCountdownAndTooltipState.field_l / 10, 12, 0, 12, 50);
                               this.field_j = 0;
                             }
                           }
@@ -874,7 +874,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                             this.spawnProjectileFromShip(-22, 65535, param2, -114, 32, -384, 2, 1, -2);
                             this.spawnProjectileFromShip(-18, 65535, param2, -125, -8, -384, 2, 1, -param1 + 3);
                             this.spawnStandardProjectile(65535, -7, -256, 12 - param1, 64, 1, param2, -66);
-                            LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 7 / 10, param3 ^ -64, 0, 11, 50);
+                            LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l * 7 / 10, param3 ^ -64, 0, 11, 50);
                             this.field_j = 0;
                           }
                         }
@@ -886,7 +886,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                     this.spawnStandardProjectile(65535, -13, -256, -16 + param1, -32, 1, param2, -66);
                     this.spawnStandardProjectile(65535, -13, -256, -param1 + 8, 32, 1, param2, -113);
                     this.spawnStandardProjectile(65535, -22, -256, -4, 0, 1, param2, param3 - 22);
-                    LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 3 / 5, 12, 0, 11, 67);
+                    LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l * 3 / 5, 12, 0, 11, 67);
                     this.field_j = 0;
                   }
                 }
@@ -894,7 +894,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                 if (5 <= this.field_j) {
                   this.spawnStandardProjectile(65535, -13, -256, param1 - 16, -16, 1, param2, -84);
                   this.spawnStandardProjectile(65535, -13, -256, -param1 + 8, 16, 1, param2, -109);
-                  LoginMethodCookie.a(3 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 12, 75);
+                  LoginMethodCookie.playSoundEffect(3 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 12, 75);
                   this.field_j = 0;
                 }
               }
@@ -907,7 +907,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                 this.spawnStandardProjectile(65535, -22, -256, -4, 0, 1, param2, -106);
               }
               if (this.field_j % 5 == 0) {
-                LoginMethodCookie.a(3 * FullscreenCountdownAndTooltipState.field_l / 5, param3 + 64, 0, 11, 75);
+                LoginMethodCookie.playSoundEffect(3 * FullscreenCountdownAndTooltipState.field_l / 5, param3 + 64, 0, 11, 75);
               }
               if (this.field_j >= 10) {
                 this.field_j = 0;
@@ -921,7 +921,7 @@ final class PlayfieldEntity extends IntrusiveNode {
               this.spawnStandardProjectile(65535, -13, -256, -param1 + 8, 16, 1, param2, -118);
             }
             if ((3 & this.field_j) == 0) {
-              LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 12, 75);
+              LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 12, 75);
             }
             if (8 <= this.field_j) {
               this.field_j = 0;
@@ -990,7 +990,7 @@ final class PlayfieldEntity extends IntrusiveNode {
 
     final static void submitIdentifierAndStartLogin(byte param0, String param1) {
         try {
-          LastLoginAndArchiveState.a(param1, 8192);
+          LastLoginAndArchiveState.setRequestedDisplayName(param1, 8192);
           int var2_int = -81 / ((-14 - param0) / 60);
           AccountSessionAndAchievementIconState.a(false, (byte) 106, LoginScreenState.field_c);
         } catch (RuntimeException runtimeException) {
@@ -1058,7 +1058,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                   this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 0);
                 }
                 if (this.field_j == 4) {
-                  LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 18, 80);
+                  LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 18, 80);
                 }
                 if (this.field_j >= 8) {
                   this.field_j = 0;
@@ -1073,7 +1073,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                         this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
                       }
                       if (3 == this.field_j) {
-                        LoginMethodCookie.a(4 * FullscreenCountdownAndTooltipState.field_l / 7, 12, 0, 18, 80);
+                        LoginMethodCookie.playSoundEffect(4 * FullscreenCountdownAndTooltipState.field_l / 7, 12, 0, 18, 80);
                       }
                       if (this.field_j >= 6) {
                         this.field_j = 0;
@@ -1086,7 +1086,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                               this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, -4);
                               this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                               this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 4);
-                              LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 18, 50);
+                              LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 18, 50);
                             }
                             if (5 == this.field_j) {
                               this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
@@ -1099,7 +1099,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                             if (var6 == 9) {
                               if (2 == this.field_j) {
                                 this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 0);
-                                LoginMethodCookie.a(4 * FullscreenCountdownAndTooltipState.field_l / 7, 12, 0, 16, 50);
+                                LoginMethodCookie.playSoundEffect(4 * FullscreenCountdownAndTooltipState.field_l / 7, 12, 0, 16, 50);
                               }
                               if (this.field_j == 4) {
                                 this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
@@ -1115,7 +1115,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                     this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, -8);
                                     this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                                     this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 8);
-                                    LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l, 12, 0, 18, 100);
+                                    LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l, 12, 0, 18, 100);
                                   }
                                   if (this.field_j == 4) {
                                     this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
@@ -1130,7 +1130,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                       this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -8);
                                       this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                                       this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 8);
-                                      LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 16, 50);
+                                      LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 16, 50);
                                     }
                                     if (4 == this.field_j) {
                                       this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
@@ -1145,7 +1145,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                         this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -8);
                                         this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                                         this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
-                                        LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 17, 50);
+                                        LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 17, 50);
                                       }
                                       if (4 == this.field_j) {
                                         this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
@@ -1164,7 +1164,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                               this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                                               this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
                                               this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 65535, -11, 2, 12);
-                                              LoginMethodCookie.a(4 * FullscreenCountdownAndTooltipState.field_l / 7, 12, 0, 17, 50);
+                                              LoginMethodCookie.playSoundEffect(4 * FullscreenCountdownAndTooltipState.field_l / 7, 12, 0, 17, 50);
                                             }
                                             if (this.field_j == 4) {
                                               this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -12);
@@ -1183,7 +1183,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                                 this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                                                 this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
                                                 this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 65535, -11, 2, 12);
-                                                LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 3 / 7, 12, 0, 16, 100);
+                                                LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l * 3 / 7, 12, 0, 16, 100);
                                               }
                                               if (this.field_j == 4) {
                                                 this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -12);
@@ -1196,7 +1196,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                                 this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 8454143, -11, 4, 6);
                                                 this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 8454143, -11, 4, 10);
                                                 this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 12);
-                                                LoginMethodCookie.a(3 * FullscreenCountdownAndTooltipState.field_l / 7, 12, 0, 16, 50);
+                                                LoginMethodCookie.playSoundEffect(3 * FullscreenCountdownAndTooltipState.field_l / 7, 12, 0, 16, 50);
                                               }
                                               if (this.field_j >= 4) {
                                                 this.field_j = 0;
@@ -1210,7 +1210,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                             this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                                             this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
                                             this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 12);
-                                            LoginMethodCookie.a(4 * FullscreenCountdownAndTooltipState.field_l / 7, 12, 0, 16, 50);
+                                            LoginMethodCookie.playSoundEffect(4 * FullscreenCountdownAndTooltipState.field_l / 7, 12, 0, 16, 50);
                                           }
                                           if (this.field_j == 4) {
                                             this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -12);
@@ -1229,7 +1229,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                           this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                                           this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
                                           this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 12);
-                                          LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 18, 50);
+                                          LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 18, 50);
                                         }
                                         if (4 == this.field_j) {
                                           this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, -12);
@@ -1247,7 +1247,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                               } else {
                                 if (this.field_j == 2) {
                                   this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
-                                  LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 17, 50);
+                                  LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 17, 50);
                                 }
                                 if (4 == this.field_j) {
                                   this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
@@ -1263,7 +1263,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                           if (2 == this.field_j) {
                             this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
                             this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
-                            LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 17, 80);
+                            LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 17, 80);
                           }
                           if (this.field_j == 4) {
                             this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
@@ -1277,7 +1277,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                         if (this.field_j == 2) {
                           this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
                           this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
-                          LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 16, 75);
+                          LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 16, 75);
                         }
                         if (this.field_j == 5) {
                           this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
@@ -1291,7 +1291,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                   } else {
                     if (this.field_j == 2) {
                       this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
-                      LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 3 / 7, 12, 0, 17, 80);
+                      LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l * 3 / 7, 12, 0, 17, 80);
                     }
                     if (4 == this.field_j) {
                       this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
@@ -1302,7 +1302,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                   }
                 } else {
                   if (2 == this.field_j) {
-                    LoginMethodCookie.a(4 * FullscreenCountdownAndTooltipState.field_l / 7, 12, 0, 16, 80);
+                    LoginMethodCookie.playSoundEffect(4 * FullscreenCountdownAndTooltipState.field_l / 7, 12, 0, 16, 80);
                   }
                   if (3 == this.field_j ||
                     this.field_j == 6) {
@@ -1320,7 +1320,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                 this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 0);
               }
               if (this.field_j == 3) {
-                LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 17, 80);
+                LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 17, 80);
               }
               if (this.field_j >= 6) {
                 this.field_j = 0;
@@ -1332,7 +1332,7 @@ final class PlayfieldEntity extends IntrusiveNode {
               this.spawnProjectileAtHorizontalOffset(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 0);
             }
             if (this.field_j == 4) {
-              LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 16, 50);
+              LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l * 4 / 7, 12, 0, 16, 50);
             }
             if (this.field_j >= 8) {
               this.field_j = 0;
@@ -1446,7 +1446,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                 var11_ref_String = "";
               }
               PlayfieldEffect.field_b.writeString(false, var11_ref_String);
-              DialogFrameAndLogoTiming.a(PcmOutputWorker.field_g, PlayfieldEffect.field_b, DelayedPcmStream.field_j, AsyncUrlDownload.field_e, 0);
+              DialogFrameAndLogoTiming.writeEncryptedPayload(PcmOutputWorker.field_g, PlayfieldEffect.field_b, DelayedPcmStream.field_j, AsyncUrlDownload.field_e, 0);
               PlayfieldEffect.field_b.backpatchShortLength((byte) 88, -var10 + PlayfieldEffect.field_b.position);
             } else {
               PcmOutputWorker.field_g.position = 0;
@@ -1471,7 +1471,7 @@ final class PlayfieldEntity extends IntrusiveNode {
               PlayfieldEffect.field_b.writeByte(16, param3 ^ -64);
               PlayfieldEffect.field_b.position = PlayfieldEffect.field_b.position + 1;
               var9 = PlayfieldEffect.field_b.position;
-              DialogFrameAndLogoTiming.a(PcmOutputWorker.field_g, PlayfieldEffect.field_b, DelayedPcmStream.field_j, AsyncUrlDownload.field_e, 0);
+              DialogFrameAndLogoTiming.writeEncryptedPayload(PcmOutputWorker.field_g, PlayfieldEffect.field_b, DelayedPcmStream.field_j, AsyncUrlDownload.field_e, 0);
               PlayfieldEffect.field_b.backpatchByteLength(PlayfieldEffect.field_b.position - var9, 31700);
             }
             WhirlpoolHasher.a(-1, (byte) 95);
@@ -1500,7 +1500,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                 SocketArchiveNetworkClient.field_t = var9Lifetime1;
               } else {
                 NetworkGameClient.pollIncomingPacketBytes(124, WeightedObjectCache.a(true));
-                SolidSpriteFactoryAndAppletState.field_g = new Boolean(LevelFourAndEmailValidation.a(RichTextLayout.field_p, param3 - 6));
+                SolidSpriteFactoryAndAppletState.field_g = new Boolean(LevelFourAndEmailValidation.readByteEqualsOne(RichTextLayout.field_p, param3 - 6));
                 RichTextLayout.field_p.position = 0;
               }
             }
@@ -1694,7 +1694,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                 }
                 if (this.field_j == 4 ||
                   6 == this.field_j) {
-                  LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 3 / 10, 12, 0, 13, 40);
+                  LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l * 3 / 10, 12, 0, 13, 40);
                 }
                 if (this.field_j >= 10) {
                   this.field_j = 0;
@@ -1721,7 +1721,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                   }
                   if (0 == (3 & this.field_j) &&
                     this.field_j > 4) {
-                    LoginMethodCookie.a(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 14, 50);
+                    LoginMethodCookie.playSoundEffect(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 14, 50);
                   }
                   if (this.field_j >= 20) {
                     this.field_j = 0;
@@ -1749,7 +1749,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                       }
                       if (this.field_j == 5 ||
                         10 == this.field_j) {
-                        LoginMethodCookie.a(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 13, 40);
+                        LoginMethodCookie.playSoundEffect(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 13, 40);
                       }
                       if (this.field_j >= 10) {
                         this.field_j = 0;
@@ -1777,7 +1777,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                           }
                           if (this.field_j == 5 ||
                             this.field_j == 10) {
-                            LoginMethodCookie.a(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 15, 60);
+                            LoginMethodCookie.playSoundEffect(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 15, 60);
                           }
                           if (this.field_j >= 10) {
                             this.field_j = 0;
@@ -1807,7 +1807,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                   }
                                   if (this.field_j == 5 ||
                                     this.field_j == 10) {
-                                    LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 13, 30);
+                                    LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 13, 30);
                                   }
                                   if (this.field_j >= 10) {
                                     this.field_j = 0;
@@ -1840,7 +1840,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                             this.spawnProjectileFromShip(-11, 65280, param0, -112, 64, -48, 1, 11, 5 - param3);
                                           }
                                           if (this.field_j == 5) {
-                                            LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 14, 40);
+                                            LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 14, 40);
                                           }
                                           if (5 <= this.field_j) {
                                             this.field_j = 0;
@@ -1870,7 +1870,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                               this.spawnProjectileFromShip(-11, 65280, param0, -105, 64, -48, 1, 11, 5 - param3);
                                             }
                                             if (5 == this.field_j) {
-                                              LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 15, 60);
+                                              LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 15, 60);
                                             }
                                             if (this.field_j >= 5) {
                                               this.field_j = 0;
@@ -1914,7 +1914,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                                 this.spawnProjectileFromShip(-9, 65280, param0, -121, 256, 0, 2, 11, 8 - param3);
                                               }
                                               if (5 == this.field_j) {
-                                                LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 13, 30);
+                                                LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 13, 30);
                                               }
                                               if (this.field_j >= 5) {
                                                 this.field_j = 0;
@@ -1946,7 +1946,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                           this.spawnProjectileFromShip(-11, 65280, param0, -106, 64, -48, 1, 11, 5 - param3);
                                         }
                                         if (this.field_j == 5) {
-                                          LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 13, 30);
+                                          LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 13, 30);
                                         }
                                         if (this.field_j >= 5) {
                                           this.field_j = 0;
@@ -1983,7 +1983,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                       }
                                       if (this.field_j == 5 ||
                                         this.field_j == 10) {
-                                        LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 15, 60);
+                                        LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 15, 60);
                                       }
                                       if (this.field_j >= 10) {
                                         this.field_j = 0;
@@ -2020,7 +2020,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                     }
                                     if (this.field_j == 5 ||
                                       this.field_j == 10) {
-                                      LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 14, 40);
+                                      LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 14, 40);
                                     }
                                     if (this.field_j >= 10) {
                                       this.field_j = 0;
@@ -2046,7 +2046,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                                 }
                                 if (this.field_j == 5 ||
                                   this.field_j == 10) {
-                                  LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 15, 60);
+                                  LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 15, 60);
                                 }
                                 if (10 <= this.field_j) {
                                   this.field_j = 0;
@@ -2071,7 +2071,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                               }
                               if (this.field_j == 5 ||
                                 this.field_j == 10) {
-                                LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 14, 40);
+                                LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l >> 1, 12, 0, 14, 40);
                               }
                               if (this.field_j >= 10) {
                                 this.field_j = 0;
@@ -2093,7 +2093,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                               this.spawnProjectileFromShip(-10, 65280, param0, -111, 96, -32, 2, 11, -param3 + 6);
                             }
                             if (5 == this.field_j) {
-                              LoginMethodCookie.a(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 13, 30);
+                              LoginMethodCookie.playSoundEffect(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 13, 30);
                             }
                             if (this.field_j >= 5) {
                               this.field_j = 0;
@@ -2121,7 +2121,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                         }
                         if (5 == this.field_j ||
                           this.field_j == 10) {
-                          LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 2 / 5, 12, 0, 14, 40);
+                          LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l * 2 / 5, 12, 0, 14, 40);
                         }
                         if (this.field_j >= 10) {
                           this.field_j = 0;
@@ -2143,7 +2143,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                     }
                     if (this.field_j == 5 ||
                       this.field_j == 10) {
-                      LoginMethodCookie.a(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 15, 75);
+                      LoginMethodCookie.playSoundEffect(2 * FullscreenCountdownAndTooltipState.field_l / 5, 12, 0, 15, 75);
                     }
                     if (10 <= this.field_j) {
                       this.field_j = 0;
@@ -2165,7 +2165,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                 this.spawnProjectileFromShip(-13, 16776960, param0, -109, 64, -64, 4, 11, -param3 + 8);
               }
               if (this.field_j % 6 == 0) {
-                LoginMethodCookie.a(3 * FullscreenCountdownAndTooltipState.field_l / 10, 12, 0, 15, 75);
+                LoginMethodCookie.playSoundEffect(3 * FullscreenCountdownAndTooltipState.field_l / 10, 12, 0, 15, 75);
               }
               if (this.field_j >= 40) {
                 this.field_j = 0;
@@ -2180,7 +2180,7 @@ final class PlayfieldEntity extends IntrusiveNode {
             }
             if (this.field_j == 4 ||
               this.field_j == 12) {
-              LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l * 3 / 10, 12, 0, 14, 50);
+              LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l * 3 / 10, 12, 0, 14, 50);
             }
             if (this.field_j >= 16) {
               this.field_j = 0;
@@ -2308,8 +2308,8 @@ final class PlayfieldEntity extends IntrusiveNode {
                                   if (-1 != ValidationStatusWidget.field_L) {
                                     break regionExit1;
                                   }
-                                  AlphaWidgetContainer.field_A[this.field_o % 14].drawAdditive(-12 + var4 + FullscreenNoticeResources.b(-128, 8), this.field_u - (20 - FullscreenNoticeResources.b(-2, 8)), 2 * this.field_o);
-                                  AlphaWidgetContainer.field_A[this.field_o % 14].drawAdditive(-14 + (var4 + FullscreenNoticeResources.b(param0 - 65437, 12)), -22 + (this.field_u + FullscreenNoticeResources.b(34, 12)), this.field_o);
+                                  AlphaWidgetContainer.field_A[this.field_o % 14].drawAdditive(-12 + var4 + FullscreenNoticeResources.nextGameplayRandomInt(-128, 8), this.field_u - (20 - FullscreenNoticeResources.nextGameplayRandomInt(-2, 8)), 2 * this.field_o);
+                                  AlphaWidgetContainer.field_A[this.field_o % 14].drawAdditive(-14 + (var4 + FullscreenNoticeResources.nextGameplayRandomInt(param0 - 65437, 12)), -22 + (this.field_u + FullscreenNoticeResources.nextGameplayRandomInt(34, 12)), this.field_o);
                                   break regionExit1;
                                 case 15:
                                   if (this.field_v > 4) {
@@ -2482,26 +2482,26 @@ final class PlayfieldEntity extends IntrusiveNode {
           this.field_k = 3 + AccountRequestState.field_d;
         }
         if (this.field_q == 10) {
-          if (FullscreenNoticeResources.b(-2, 2) == 0) {
-            this.field_l = FullscreenNoticeResources.b(-128, 3);
+          if (FullscreenNoticeResources.nextGameplayRandomInt(-2, 2) == 0) {
+            this.field_l = FullscreenNoticeResources.nextGameplayRandomInt(-128, 3);
             if (0 == PendingAchievementStatusRequest.field_h &&
               ClientExceptionSupport.field_c >= 6) {
-              this.field_l = FullscreenNoticeResources.b(-127, 7);
+              this.field_l = FullscreenNoticeResources.nextGameplayRandomInt(-127, 7);
             }
             if (PendingAchievementStatusRequest.field_h == 1 &&
               10 <= ClientExceptionSupport.field_c) {
-              this.field_l = FullscreenNoticeResources.b(53, 7);
+              this.field_l = FullscreenNoticeResources.nextGameplayRandomInt(53, 7);
             }
             if (PendingAchievementStatusRequest.field_h == 2 &&
               ClientExceptionSupport.field_c >= 16) {
-              this.field_l = FullscreenNoticeResources.b(7, 7);
+              this.field_l = FullscreenNoticeResources.nextGameplayRandomInt(7, 7);
             }
             if (PendingAchievementStatusRequest.field_h == 3 &&
               ClientExceptionSupport.field_c >= 17) {
-              this.field_l = FullscreenNoticeResources.b(99, 7);
+              this.field_l = FullscreenNoticeResources.nextGameplayRandomInt(99, 7);
             }
           } else {
-            this.field_l = FullscreenNoticeResources.b(-127, 4) + 3;
+            this.field_l = FullscreenNoticeResources.nextGameplayRandomInt(-127, 4) + 3;
           }
           if (this.field_l == 5) {
             this.field_l = 7;

@@ -16,7 +16,7 @@ final class AccountValidationResult {
     static int field_a;
     static String field_d;
 
-    final static boolean a(byte param0, int param1, int param2, ResourceArchive param3) {
+    final static boolean decodeArchivedSpriteSheet(byte param0, int param1, int param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         byte[] var5 = null;
@@ -65,7 +65,7 @@ final class AccountValidationResult {
     final static void b(int param0) {
         ModalDialogHost.field_x = false;
         LoginCredentialType.field_c = false;
-        GraphicsAndResumeMenuLabels.a(param0, 0);
+        GraphicsAndResumeMenuLabels.setAccountDialogResult(param0, 0);
         AlphaWidgetContainer.field_x = AlternateUsernameLoginCredentials.field_k;
         DualLinkNode.field_k = AlternateUsernameLoginCredentials.field_k;
     }

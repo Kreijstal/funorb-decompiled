@@ -80,7 +80,7 @@ final class CheckBoxRenderer implements WidgetRenderer {
         field_f = null;
     }
 
-    final static String a(int param0, CharSequence param1) {
+    final static String normalizeAccountName(int param0, CharSequence param1) {
         int var6 = 0;
         StringBuilder discarded$0 = null;
         Object stackIn_2_0 = null;

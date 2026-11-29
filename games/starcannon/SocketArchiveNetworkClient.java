@@ -34,39 +34,39 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           if (param1 < 85) {
             SocketArchiveNetworkClient.clearStaticReferences((byte) 12);
           }
-          var3 = UsernameLoginCredentials.a(-2, param0) ? 1 : 0;
-          var4 = UsernameLoginCredentials.a(-2, param0) ? 1 : 0;
+          var3 = UsernameLoginCredentials.readBooleanBit(-2, param0) ? 1 : 0;
+          var4 = UsernameLoginCredentials.readBooleanBit(-2, param0) ? 1 : 0;
           var5 = new MeshVertexData();
           var5.field_R = (short)param0.readBits(8, 16);
-          var5.field_J = GraphicsAndResumeMenuLabels.a(16, var5.field_J, -39, param0);
-          var5.field_x = GraphicsAndResumeMenuLabels.a(16, var5.field_x, -118, param0);
-          var5.field_q = GraphicsAndResumeMenuLabels.a(16, var5.field_q, 110, param0);
+          var5.field_J = GraphicsAndResumeMenuLabels.readPackedShortArray(16, var5.field_J, -39, param0);
+          var5.field_x = GraphicsAndResumeMenuLabels.readPackedShortArray(16, var5.field_x, -118, param0);
+          var5.field_q = GraphicsAndResumeMenuLabels.readPackedShortArray(16, var5.field_q, 110, param0);
           var5.field_P = (short)param0.readBits(8, 16);
-          var5.field_z = GraphicsAndResumeMenuLabels.a(16, var5.field_z, 117, param0);
-          var5.field_c = GraphicsAndResumeMenuLabels.a(16, var5.field_c, 123, param0);
-          var5.field_y = GraphicsAndResumeMenuLabels.a(16, var5.field_y, -108, param0);
+          var5.field_z = GraphicsAndResumeMenuLabels.readPackedShortArray(16, var5.field_z, 117, param0);
+          var5.field_c = GraphicsAndResumeMenuLabels.readPackedShortArray(16, var5.field_c, 123, param0);
+          var5.field_y = GraphicsAndResumeMenuLabels.readPackedShortArray(16, var5.field_y, -108, param0);
           if (var3 != 0) {
             var5.field_s = (short)param0.readBits(8, 16);
-            var5.field_N = GraphicsAndResumeMenuLabels.a(16, var5.field_N, -56, param0);
-            var5.field_a = GraphicsAndResumeMenuLabels.a(16, var5.field_a, -97, param0);
-            var5.field_o = GraphicsAndResumeMenuLabels.a(16, var5.field_o, 89, param0);
-            var5.field_Q = GraphicsAndResumeMenuLabels.a(16, var5.field_Q, 106, param0);
-            var5.field_e = GraphicsAndResumeMenuLabels.a(16, var5.field_e, 100, param0);
-            var5.field_m = GraphicsAndResumeMenuLabels.a(16, var5.field_m, -25, param0);
+            var5.field_N = GraphicsAndResumeMenuLabels.readPackedShortArray(16, var5.field_N, -56, param0);
+            var5.field_a = GraphicsAndResumeMenuLabels.readPackedShortArray(16, var5.field_a, -97, param0);
+            var5.field_o = GraphicsAndResumeMenuLabels.readPackedShortArray(16, var5.field_o, 89, param0);
+            var5.field_Q = GraphicsAndResumeMenuLabels.readPackedShortArray(16, var5.field_Q, 106, param0);
+            var5.field_e = GraphicsAndResumeMenuLabels.readPackedShortArray(16, var5.field_e, 100, param0);
+            var5.field_m = GraphicsAndResumeMenuLabels.readPackedShortArray(16, var5.field_m, -25, param0);
           }
           if (var4 != 0) {
             param0.readBits(8, 16);
-            var5.field_A = GraphicsAndResumeMenuLabels.a(16, var5.field_A, 116, param0);
-            var5.field_b = GraphicsAndResumeMenuLabels.a(16, var5.field_b, 104, param0);
-            var5.field_D = GraphicsAndResumeMenuLabels.a(16, var5.field_D, -45, param0);
-            var5.field_G = GraphicsAndResumeMenuLabels.a(16, var5.field_G, -119, param0);
-            var5.field_I = GraphicsAndResumeMenuLabels.a(16, var5.field_I, 89, param0);
+            var5.field_A = GraphicsAndResumeMenuLabels.readPackedShortArray(16, var5.field_A, 116, param0);
+            var5.field_b = GraphicsAndResumeMenuLabels.readPackedShortArray(16, var5.field_b, 104, param0);
+            var5.field_D = GraphicsAndResumeMenuLabels.readPackedShortArray(16, var5.field_D, -45, param0);
+            var5.field_G = GraphicsAndResumeMenuLabels.readPackedShortArray(16, var5.field_G, -119, param0);
+            var5.field_I = GraphicsAndResumeMenuLabels.readPackedShortArray(16, var5.field_I, 89, param0);
           }
-          if (UsernameLoginCredentials.a(-2, param0)) {
-            var5.field_K = GraphicsAndResumeMenuLabels.a(16, var5.field_K, -82, param0);
+          if (UsernameLoginCredentials.readBooleanBit(-2, param0)) {
+            var5.field_K = GraphicsAndResumeMenuLabels.readPackedShortArray(16, var5.field_K, -82, param0);
           }
-          if (UsernameLoginCredentials.a(-2, param0)) {
-            var5.field_u = ChatRecordAndNameSuggestionText.a(16, var5.field_u, param0, true);
+          if (UsernameLoginCredentials.readBooleanBit(-2, param0)) {
+            var5.field_u = ChatRecordAndNameSuggestionText.readPackedByteArray(16, var5.field_u, param0, true);
             var6 = 0;
             var7 = 0;
             while (true) {

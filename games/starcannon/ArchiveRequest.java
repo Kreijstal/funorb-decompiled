@@ -58,7 +58,7 @@ abstract class ArchiveRequest extends DualLinkNode {
     abstract int getProgressPercent(int param0);
 
     final static void g(int param0) {
-        GraphicsAndResumeMenuLabels.a(param0, 0);
+        GraphicsAndResumeMenuLabels.setAccountDialogResult(param0, 0);
     }
 
     final static long encodeBase37AccountName(CharSequence param0, byte param1) {

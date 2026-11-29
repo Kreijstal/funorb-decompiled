@@ -135,7 +135,7 @@ class UiWidget extends IntrusiveNode {
     public static void c(byte param0) {
         field_r = null;
         if (param0 >= -35) {
-          UiWidget.a(125, ':', (String) null);
+          UiWidget.splitOnCharacter(125, ':', (String) null);
         }
     }
 
@@ -280,7 +280,7 @@ class UiWidget extends IntrusiveNode {
         return false;
     }
 
-    final static String[] a(int param0, char param1, String param2) {
+    final static String[] splitOnCharacter(int param0, char param1, String param2) {
         int var7 = 0;
         int incrementValue$1 = 0;
         int var3_int = 0;
@@ -419,7 +419,7 @@ class UiWidget extends IntrusiveNode {
               }
               var3 = var8 + "settings";
               var4 = (String) (JavaScriptBridge.callWithoutArguments(param0, "getcookies", true));
-              var5 = UiWidget.a(param1 - 176, ';', var4);
+              var5 = UiWidget.splitOnCharacter(param1 - 176, ';', var4);
               for (var6 = 0; var5.length > var6; var6++) {
                 var7 = var5[var6].indexOf('=');
                 if (0 <= var7 &&

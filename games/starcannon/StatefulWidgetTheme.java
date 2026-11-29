@@ -205,7 +205,7 @@ final class StatefulWidgetTheme extends DefaultTextWidgetRenderer {
             } else {
               WidgetThemeAndAccountAlphabet.field_n = ChatRecordAndNameSuggestionText.substituteIndexedPlaceholders(InteractiveWidget.field_x, 127, new String[]{Integer.toString(var1)});
             }
-            WidgetThemeAndAccountAlphabet.field_n = LoginPanel.a(true, new CharSequence[]{(CharSequence) ((Object) WidgetThemeAndAccountAlphabet.field_n), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) BufferedSocket.field_f)});
+            WidgetThemeAndAccountAlphabet.field_n = LoginPanel.concatenateText(true, new CharSequence[]{(CharSequence) ((Object) WidgetThemeAndAccountAlphabet.field_n), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) BufferedSocket.field_f)});
           }
           StripedProgressWidget.field_G.closeDialog(3);
           EventQueueAndGameDataSupport.a(-101);

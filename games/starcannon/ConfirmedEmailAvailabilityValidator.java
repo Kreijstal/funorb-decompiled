@@ -116,7 +116,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             }
             return;
           }
-          if (!UtcCalendarAndPacketHelpers.a(100, LogoMeshAndSoftwareDrawing.field_e)) {
+          if (!UtcCalendarAndPacketHelpers.isPlatformFullscreenAvailable(100, LogoMeshAndSoftwareDrawing.field_e)) {
             if (AccountMenuAndOfferState.field_d <= 0) {
               return;
             }
@@ -141,7 +141,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         LabeledWidgetContainer.a(2, new int[]{8, 9, 10, 6}, true);
         IndexedSpriteLoadingAndMenuGraphics.field_a[2] = new MenuScreen(2);
         if (0 < AccountMenuAndOfferState.field_d &&
-          UtcCalendarAndPacketHelpers.a(100, LogoMeshAndSoftwareDrawing.field_e)) {
+          UtcCalendarAndPacketHelpers.isPlatformFullscreenAvailable(100, LogoMeshAndSoftwareDrawing.field_e)) {
           LabeledWidgetContainer.a(1, new int[]{1, 12, 13, 20, 4, 3, 7}, true);
           IndexedSpriteLoadingAndMenuGraphics.field_a[1] = new MenuScreen(1);
           if (AccountMenuAndOfferState.field_d <= 0) {

@@ -8,18 +8,18 @@ final class DialogFrameAndLogoTiming {
     static int field_c;
     static int field_e;
 
-    final static void a(int param0, byte param1, int param2) {
+    final static void setMenuCenter(int param0, byte param1, int param2) {
         GameApplet.field_c = param2;
         int var3 = -34 % ((-3 - param1) / 60);
         CharacterEncodingAndFrameState.field_b = param0;
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isGameSessionConnected(byte param0) {
         ResourceArchive var2;
         boolean stackIn_6_0 = false;
         if (param0 != 57) {
           var2 = (ResourceArchive) null;
-          DialogFrameAndLogoTiming.a((ResourceArchive) null, (ResourceArchive) null, (byte) 66, (ResourceArchive) null);
+          DialogFrameAndLogoTiming.loadCommonUiResources((ResourceArchive) null, (ResourceArchive) null, (byte) 66, (ResourceArchive) null);
         }
         stackIn_6_0 = (null != StartupAndTriangleRenderingSupport.field_b) && (BossMusicAndConnectionState.field_c == IncomingChatAndAccountDialog.field_a);
         return stackIn_6_0;
@@ -33,7 +33,7 @@ final class DialogFrameAndLogoTiming {
         }
     }
 
-    final static void a(ResourceArchive param0, ResourceArchive param1, byte param2, ResourceArchive param3) {
+    final static void loadCommonUiResources(ResourceArchive param0, ResourceArchive param1, byte param2, ResourceArchive param3) {
         Sprite var18 = null;
         IndexedSprite[] var5 = null;
         IndexedSprite[][] var6 = null;
@@ -61,7 +61,7 @@ final class DialogFrameAndLogoTiming {
           LogoMeshAndSoftwareDrawing.field_c = (BitmapFont) ((Object) NodeHashTableWithCursor.loadNamedBitmapFont(param3, "commonui", true, "arezzo14", param1));
           AwtRasterBuffer.field_a = (BitmapFont) ((Object) NodeHashTableWithCursor.loadNamedBitmapFont(param3, "commonui", true, "arezzo14bold", param1));
           var18 = new Sprite(param0.getFileByName("button.gif", (byte) -95, ""), (java.awt.Component) ((Object) DialogMessagePane.field_E));
-          PowerupType.a(param3, "commonui", "dropdown", false);
+          PowerupType.loadNamedIndexedSprite(param3, "commonui", "dropdown", false);
           var5 = IndexedSpriteLoadingAndMenuGraphics.loadIndexedSpriteFramesByName(param3, "screen_options", "commonui", false);
           SpriteBackedWidgetStyle.field_e = new IndexedSprite[4];
           StatefulWidgetTheme.field_u = new IndexedSprite[4];
@@ -107,7 +107,7 @@ final class DialogFrameAndLogoTiming {
         }
     }
 
-    final static void a(PacketBuffer param0, PacketBuffer param1, java.math.BigInteger param2, java.math.BigInteger param3, int param4) {
+    final static void writeEncryptedPayload(PacketBuffer param0, PacketBuffer param1, java.math.BigInteger param2, java.math.BigInteger param3, int param4) {
         try {
           FullscreenStatusDialog.a(param0.payload, param4, param2, param1, param0.position, (byte) 99, param3);
         } catch (RuntimeException runtimeException) {

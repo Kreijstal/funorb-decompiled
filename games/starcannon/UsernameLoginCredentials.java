@@ -8,7 +8,7 @@ class UsernameLoginCredentials extends LoginCredentials {
     static AccountCreationPhaseAndText field_f;
     static int[] field_h;
 
-    final static boolean a(int param0, BitPacketBuffer param1) {
+    final static boolean readBooleanBit(int param0, BitPacketBuffer param1) {
         RuntimeException var2 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;
@@ -35,7 +35,7 @@ class UsernameLoginCredentials extends LoginCredentials {
         }
     }
 
-    final static BinaryBitmapFont a(String param0, ResourceArchive param1, String param2, int param3, ResourceArchive param4) {
+    final static BinaryBitmapFont loadBitmapFontByName(String param0, ResourceArchive param1, String param2, int param3, ResourceArchive param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -56,7 +56,7 @@ class UsernameLoginCredentials extends LoginCredentials {
           }
           var5_int = param1.getGroupIdByName(param0, false);
           var6 = param1.getFileIdByName(param2, true, var5_int);
-          stackIn_3_0 = RegistrationAgreementPane.a(var5_int, param1, var6, (byte) -124, param4);
+          stackIn_3_0 = RegistrationAgreementPane.loadBitmapFontById(var5_int, param1, var6, (byte) -124, param4);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -110,7 +110,7 @@ class UsernameLoginCredentials extends LoginCredentials {
         field_h = null;
     }
 
-    final static void a(int param0, int param1, boolean param2) {
+    final static void transitionToMenu(int param0, int param1, boolean param2) {
         int stackIn_14_0 = 0;
         int stackIn_29_0 = 0;
         int stackIn_45_0 = 0;
@@ -188,7 +188,7 @@ class UsernameLoginCredentials extends LoginCredentials {
         StartupAndTriangleRenderingSupport.field_c = false;
         ArchiveFactoryAndPlayerNameState.field_b = null;
         if (param0 != 104) {
-          UsernameLoginCredentials.a(-82, 126, false);
+          UsernameLoginCredentials.transitionToMenu(-82, 126, false);
         }
     }
 

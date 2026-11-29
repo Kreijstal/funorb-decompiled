@@ -230,7 +230,7 @@ final class HuffmanDecoder {
         if (param0) {
           HuffmanDecoder.clearStaticReferences(true);
         }
-        return ArchiveFactoryAndPlayerNameState.a(true, false, 1, param1, false, true);
+        return ArchiveFactoryAndPlayerNameState.createResourceArchive(true, false, 1, param1, false, true);
     }
 
     private HuffmanDecoder() throws Throwable {
@@ -266,7 +266,7 @@ final class HuffmanDecoder {
             stackIn_7_0 = NodeHashTableWithCursor.field_a;
             return stackIn_7_0;
           }
-          var3 = UiWidget.a(-29, '.', param0);
+          var3 = UiWidget.splitOnCharacter(-29, '.', param0);
           if (var3.length < 2) {
             stackIn_10_0 = AccountValidationResult.field_b;
             return stackIn_10_0;
@@ -278,7 +278,7 @@ final class HuffmanDecoder {
               if (param1 < 108) {
                 field_d = (String) null;
               }
-              stackIn_20_0 = LevelFourAndEmailValidation.a(var3[-1 + var3.length], (byte) -18);
+              stackIn_20_0 = LevelFourAndEmailValidation.rejectNumericEmailDomainLabel(var3[-1 + var3.length], (byte) -18);
               return stackIn_20_0;
             }
             var6 = var4[var5];

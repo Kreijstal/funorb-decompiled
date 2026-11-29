@@ -51,7 +51,7 @@ final class AccountCreationPhaseAndText {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!AccountValidationResult.a((byte) -111, param1, param3, param2)) {
+          if (!AccountValidationResult.decodeArchivedSpriteSheet((byte) -111, param1, param3, param2)) {
             stackIn_2_0 = null;
             return (Sprite[]) (stackIn_2_0);
           }

@@ -8,7 +8,7 @@ final class CanvasAndAudioSetup {
     static int field_d;
     static BufferedRandomAccessFile field_c;
 
-    final static AwtRasterBuffer a(int param0, java.awt.Component param1, int param2, int param3) {
+    final static AwtRasterBuffer createComponentRasterBuffer(int param0, java.awt.Component param1, int param2, int param3) {
         try {
           Class var4 = null;
           Throwable var4_ref = null;
@@ -112,7 +112,7 @@ final class CanvasAndAudioSetup {
           return;
         }
         java.awt.Component var2 = (java.awt.Component) null;
-        CanvasAndAudioSetup.a(24, (java.awt.Component) null, 34, 123);
+        CanvasAndAudioSetup.createComponentRasterBuffer(24, (java.awt.Component) null, 34, 123);
         LoginIdentifier.a(false, param0 + 58);
         LoginScreenState.field_a = 0;
     }

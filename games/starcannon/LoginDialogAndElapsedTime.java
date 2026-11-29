@@ -46,7 +46,7 @@ final class LoginDialogAndElapsedTime {
           ArchiveConnectionAndLogoAudioSupport.a((byte) 115, param3);
           LogoMeshAndSoftwareDrawing.loadStartupLogoMeshes(param3, (byte) 124);
           StandardContentDialog.a(false, param3);
-          WeaponInstructionsAndLoginMethod.a((byte) -68);
+          WeaponInstructionsAndLoginMethod.initializeLogoRasterization((byte) -68);
           FrameTimer.c((byte) -96);
           AccountValidationResult.field_h = -EmailFormatValidator.field_k + param1;
         } catch (RuntimeException runtimeException) {

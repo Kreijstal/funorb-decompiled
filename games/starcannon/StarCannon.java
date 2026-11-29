@@ -1056,8 +1056,8 @@ public final class StarCannon extends NetworkGameClient {
     final void startOrAdvanceGameplayPhase(boolean param0) {
         MouseWheelSource.field_c = MouseWheelSource.field_c + 1;
         FullscreenCountdownAndTooltipState.field_l = 0;
-        LoginMethodCookie.a(96, 12, 0, 23, 100);
-        LoginMethodCookie.a(255, 12, 1200, 45, 100);
+        LoginMethodCookie.playSoundEffect(96, 12, 0, 23, 100);
+        LoginMethodCookie.playSoundEffect(255, 12, 1200, 45, 100);
         if (!param0) {
           this.upgradeCentralCompanion(-66);
         }
@@ -1088,8 +1088,8 @@ public final class StarCannon extends NetworkGameClient {
             AccountRequestState.field_d = AccountRequestState.field_d + 1;
             FullscreenCountdownAndTooltipState.field_l = 0;
             UtcCalendarAndPacketHelpers.field_c = 2;
-            LoginMethodCookie.a(96, 12, 0, 31, 100);
-            LoginMethodCookie.a(255, 12, 1200, 36, 100);
+            LoginMethodCookie.playSoundEffect(96, 12, 0, 31, 100);
+            LoginMethodCookie.playSoundEffect(255, 12, 1200, 36, 100);
           } else {
             if (1 < UtcCalendarAndPacketHelpers.field_c) {
               UtcCalendarAndPacketHelpers.field_c = UtcCalendarAndPacketHelpers.field_c + 1;
@@ -1102,8 +1102,8 @@ public final class StarCannon extends NetworkGameClient {
                 }
               }
               FullscreenCountdownAndTooltipState.field_l = 0;
-              LoginMethodCookie.a(96, param0 + 12, 0, 31, 100);
-              LoginMethodCookie.a(255, 12, 1200, 36, 100);
+              LoginMethodCookie.playSoundEffect(96, param0 + 12, 0, 31, 100);
+              LoginMethodCookie.playSoundEffect(255, 12, 1200, 36, 100);
             }
           }
         } else {
@@ -1112,8 +1112,8 @@ public final class StarCannon extends NetworkGameClient {
           SpriteAlignmentAndEntityQueue.a(-119, new PlayfieldEntity(0, -128, -24, 6));
           SpriteAlignmentAndEntityQueue.a(param0 ^ -124, new PlayfieldEntity(0, -128, 24, 6));
           FullscreenCountdownAndTooltipState.field_l = 0;
-          LoginMethodCookie.a(96, 12, 0, 31, 100);
-          LoginMethodCookie.a(255, 12, 1200, 36, 100);
+          LoginMethodCookie.playSoundEffect(96, 12, 0, 31, 100);
+          LoginMethodCookie.playSoundEffect(255, 12, 1200, 36, 100);
         }
         if (param0 != 0) {
           field_E = 'ﾌ';
@@ -1135,8 +1135,8 @@ public final class StarCannon extends NetworkGameClient {
                 LoginCredentials.field_c = 1;
                 SpriteAlignmentAndEntityQueue.a(param0 ^ 18960, new PlayfieldEntity(0, -128, 0, 13));
                 FullscreenCountdownAndTooltipState.field_l = 0;
-                LoginMethodCookie.a(96, 12, 0, 46, 100);
-                LoginMethodCookie.a(255, param0 ^ -19045, 1200, 38, 100);
+                LoginMethodCookie.playSoundEffect(96, 12, 0, 46, 100);
+                LoginMethodCookie.playSoundEffect(255, param0 ^ -19045, 1200, 38, 100);
                 if (UtcCalendarAndPacketHelpers.field_c == 5) {
                   ProgressMessageDialog.a(249, false, 6);
                 }
@@ -1145,23 +1145,23 @@ public final class StarCannon extends NetworkGameClient {
               PlayfieldEntity.field_w = PlayfieldEntity.field_w + 1;
               FullscreenCountdownAndTooltipState.field_l = 0;
               AccountRequestState.field_d = AccountRequestState.field_d + 1;
-              LoginMethodCookie.a(96, 12, 0, 29, 100);
-              LoginMethodCookie.a(255, 12, 1200, 40, 100);
+              LoginMethodCookie.playSoundEffect(96, 12, 0, 29, 100);
+              LoginMethodCookie.playSoundEffect(255, 12, 1200, 40, 100);
             }
           } else {
             PlayfieldEntity.field_w = 2;
             FullscreenCountdownAndTooltipState.field_l = 0;
             AccountRequestState.field_d = AccountRequestState.field_d + 1;
-            LoginMethodCookie.a(96, 12, 0, 29, 100);
-            LoginMethodCookie.a(255, 12, 1200, 40, 100);
+            LoginMethodCookie.playSoundEffect(96, 12, 0, 29, 100);
+            LoginMethodCookie.playSoundEffect(255, 12, 1200, 40, 100);
           }
         } else {
           PlayfieldEntity.field_w = 1;
           AccountRequestState.field_d = AccountRequestState.field_d + 1;
           SpriteAlignmentAndEntityQueue.a(-121, new PlayfieldEntity(0, -128, 0, 8));
           FullscreenCountdownAndTooltipState.field_l = 0;
-          LoginMethodCookie.a(96, 12, 0, 29, 100);
-          LoginMethodCookie.a(255, param0 ^ -19045, 1200, 40, 100);
+          LoginMethodCookie.playSoundEffect(96, 12, 0, 29, 100);
+          LoginMethodCookie.playSoundEffect(255, param0 ^ -19045, 1200, 40, 100);
         }
     }
 
@@ -1195,8 +1195,8 @@ public final class StarCannon extends NetworkGameClient {
           var2 = 5 + ResourceArchive.field_c[PendingAchievementStatusRequest.field_h];
         }
         regionExit1: {
-          var3 = FullscreenNoticeResources.b(-126, 640);
-          var4 = -64 + FrameTimer.field_e.field_f + FullscreenNoticeResources.b(38, 128);
+          var3 = FullscreenNoticeResources.nextGameplayRandomInt(-126, 640);
+          var4 = -64 + FrameTimer.field_e.field_f + FullscreenNoticeResources.nextGameplayRandomInt(38, 128);
           var5 = null;
           var7 = var2;
           if (var7 != 1 &&
@@ -1208,7 +1208,7 @@ public final class StarCannon extends NetworkGameClient {
             } else {
               if (var7 == 5) {
                 WhirlpoolHasher.field_e = 0;
-                var4 = FullscreenNoticeResources.b(param0 + 129, 128) + (var3 - 64);
+                var4 = FullscreenNoticeResources.nextGameplayRandomInt(param0 + 129, 128) + (var3 - 64);
                 for (var7 = 0; var7 < 5; var7++) {
                   var8 = new PlayfieldEntity(var3, 64 * -var7 - 64, var4, 2);
                   var8.field_h = (PlayfieldEntity) (var5);
@@ -1228,7 +1228,7 @@ public final class StarCannon extends NetworkGameClient {
                   AccountRegistrationPanel.field_y.addLast(param0 ^ -170, var7_ref_bf);
                   FullscreenCountdownAndTooltipState.field_l = 0;
                   Windows1252AndPowerupState.field_c = 2;
-                  LoginMethodCookie.a(255, 12, 0, 41, 100);
+                  LoginMethodCookie.playSoundEffect(255, 12, 0, 41, 100);
                   ArchiveProvider.field_f.removeOwnedListener(ResizableModalDialog.field_P);
                   ResizableModalDialog.field_P.resetWhileDetached();
                   ResizableModalDialog.field_P = ProxySocketConnector.field_h;
@@ -1242,7 +1242,7 @@ public final class StarCannon extends NetworkGameClient {
                   AccountRegistrationPanel.field_y.addLast(69, var7_ref_bfLifetime1);
                   FullscreenCountdownAndTooltipState.field_l = 0;
                   Windows1252AndPowerupState.field_c = 6;
-                  LoginMethodCookie.a(255, 12, 0, 41, 100);
+                  LoginMethodCookie.playSoundEffect(255, 12, 0, 41, 100);
                   ArchiveProvider.field_f.removeOwnedListener(ResizableModalDialog.field_P);
                   ResizableModalDialog.field_P.resetWhileDetached();
                   ResizableModalDialog.field_P = ProxySocketConnector.field_h;
@@ -1272,7 +1272,7 @@ public final class StarCannon extends NetworkGameClient {
                       Windows1252AndPowerupState.field_c = 1 + ResourceArchive.field_c[PendingAchievementStatusRequest.field_h];
                       FullscreenCountdownAndTooltipState.field_l = 0;
                       AccountRequestState.field_d = AccountRequestState.field_d + 1;
-                      LoginMethodCookie.a(255, param0 ^ -244, 0, 41, 100);
+                      LoginMethodCookie.playSoundEffect(255, param0 ^ -244, 0, 41, 100);
                       ArchiveProvider.field_f.removeOwnedListener(ResizableModalDialog.field_P);
                       ResizableModalDialog.field_P.resetWhileDetached();
                       ResizableModalDialog.field_P = ProxySocketConnector.field_h;
@@ -1286,7 +1286,7 @@ public final class StarCannon extends NetworkGameClient {
                   break regionExit1;
                 }
                 WhirlpoolHasher.field_e = 0;
-                var4 = FullscreenNoticeResources.b(-128, 128) + (var3 - 64);
+                var4 = FullscreenNoticeResources.nextGameplayRandomInt(-128, 128) + (var3 - 64);
                 for (var7 = 0; 5 > var7; var7++) {
                   var8 = new PlayfieldEntity(var3, 64 * -var7 - 64, var4, 2);
                   stackIn_71_0 = var8;
@@ -1345,7 +1345,7 @@ public final class StarCannon extends NetworkGameClient {
         PlayfieldEntity var9Lifetime1;
         PlayfieldEntity var8Lifetime2;
         var10 = field_A;
-        var2 = FullscreenNoticeResources.b(-128, 3) + Windows1252AndPowerupState.field_c;
+        var2 = FullscreenNoticeResources.nextGameplayRandomInt(-128, 3) + Windows1252AndPowerupState.field_c;
         if (ResourceArchive.field_c[PendingAchievementStatusRequest.field_h] < var2 &&
           ResourceArchive.field_c[PendingAchievementStatusRequest.field_h] >= Windows1252AndPowerupState.field_c) {
           var2 = ResourceArchive.field_c[PendingAchievementStatusRequest.field_h];
@@ -1353,8 +1353,8 @@ public final class StarCannon extends NetworkGameClient {
         if (param0 != 0) {
           field_C = (String) null;
         }
-        var3 = FullscreenNoticeResources.b(-126, 640);
-        var4 = -64 + (FrameTimer.field_e.field_f + FullscreenNoticeResources.b(91, 128));
+        var3 = FullscreenNoticeResources.nextGameplayRandomInt(-126, 640);
+        var4 = -64 + (FrameTimer.field_e.field_f + FullscreenNoticeResources.nextGameplayRandomInt(91, 128));
         if (var2 == 6 &&
           HighscoreAndBackdropResources.field_g) {
           var2 = 12;
@@ -1389,7 +1389,7 @@ public final class StarCannon extends NetworkGameClient {
                         decompiledFrameCompleted1 = false;
                         break;
                       }
-                      var9 = new PlayfieldEntity(var3, -var8_int * 64 - 64, FullscreenNoticeResources.b(param0 + 76, 128) - 64, 5);
+                      var9 = new PlayfieldEntity(var3, -var8_int * 64 - 64, FullscreenNoticeResources.nextGameplayRandomInt(param0 + 76, 128) - 64, 5);
                       var9.field_h = (PlayfieldEntity) (var7_ref);
                       var9.field_p = true;
                       AccountRegistrationPanel.field_y.addLast(125, var9);
@@ -1417,7 +1417,7 @@ public final class StarCannon extends NetworkGameClient {
                             Windows1252AndPowerupState.field_c = 1 + ResourceArchive.field_c[PendingAchievementStatusRequest.field_h];
                             AccountRequestState.field_d = AccountRequestState.field_d + 1;
                             FullscreenCountdownAndTooltipState.field_l = 0;
-                            LoginMethodCookie.a(255, 12, 0, 41, 100);
+                            LoginMethodCookie.playSoundEffect(255, 12, 0, 41, 100);
                             ArchiveProvider.field_f.removeOwnedListener(ResizableModalDialog.field_P);
                             ResizableModalDialog.field_P.resetWhileDetached();
                             ResizableModalDialog.field_P = ProxySocketConnector.field_h;
@@ -1433,7 +1433,7 @@ public final class StarCannon extends NetworkGameClient {
                       else {
                         var5 = null;
                         WhirlpoolHasher.field_e = 0;
-                        var4 = -64 + var3 + FullscreenNoticeResources.b(-127, 128);
+                        var4 = -64 + var3 + FullscreenNoticeResources.nextGameplayRandomInt(-127, 128);
                         var7 = 0;
                         while (true) {
                           stackIn_82_0 = ~var7;
@@ -1572,7 +1572,7 @@ public final class StarCannon extends NetworkGameClient {
               if (field_z == 5 &&
                 ValidationStatusIcon.field_H == 0) {
                 field_z = 2;
-                UsernameLoginCredentials.a(param0 ^ -312, 2, false);
+                UsernameLoginCredentials.transitionToMenu(param0 ^ -312, 2, false);
               }
             }
           } else {
@@ -1616,7 +1616,7 @@ public final class StarCannon extends NetworkGameClient {
             }
           }
         }
-        if (!MouseInput.a(34)) {
+        if (!MouseInput.isOfflineMode(34)) {
           while (true) {
             var5_ref = (PendingAchievementSubmission) (SecondaryNodeDeque.field_e.removeFirst((byte) 39));
             if (var5_ref == null) {
@@ -1682,7 +1682,7 @@ public final class StarCannon extends NetworkGameClient {
         }
         PowerupType.initializeMenuLabels(false);
         if (param0) {
-          IndexedSpriteState.b(MusicTrackData.field_I, 150);
+          IndexedSpriteState.updateAccountDialogInput(MusicTrackData.field_I, 150);
         }
         if (null == PulseLaserAndInputState.field_c) {
           if (RegistrationAndArchiveErrorText.field_h.ensureIndexLoaded((byte) 118) &&
@@ -1783,9 +1783,9 @@ public final class StarCannon extends NetworkGameClient {
           LoginIdentifier.setLoadingProgress(GzipDecompressor.field_d, -13923, 75.0f);
           this.renderClientFrame((byte) 22);
           var3_ref = new SoundCache(RegistrationAndArchiveErrorText.field_h, AccountNameAvailabilityValidator.field_p);
-          ChatRecordAndNameSuggestionText.field_t = IntHashTable.a(var3_ref, (byte) 84, "music/star cannon level 1 final", "", RichTextLayout.field_l);
-          TextFieldValidator.field_i = IntHashTable.a(var3_ref, (byte) 66, "music/star cannon level 2 final", "", RichTextLayout.field_l);
-          BossMusicAndConnectionState.field_b = IntHashTable.a(var3_ref, (byte) -82, "music/star cannon boss final", "", RichTextLayout.field_l);
+          ChatRecordAndNameSuggestionText.field_t = IntHashTable.loadMusicTrackByName(var3_ref, (byte) 84, "music/star cannon level 1 final", "", RichTextLayout.field_l);
+          TextFieldValidator.field_i = IntHashTable.loadMusicTrackByName(var3_ref, (byte) 66, "music/star cannon level 2 final", "", RichTextLayout.field_l);
+          BossMusicAndConnectionState.field_b = IntHashTable.loadMusicTrackByName(var3_ref, (byte) -82, "music/star cannon boss final", "", RichTextLayout.field_l);
           AccountNameAvailabilityValidator.field_p = null;
           RichTextLayout.field_l = null;
           RegistrationAndArchiveErrorText.field_h = null;
@@ -1929,8 +1929,8 @@ public final class StarCannon extends NetworkGameClient {
         }
         LoginIdentifier.setLoadingProgress(SliderWidget.field_C, -13923, 95.0f);
         this.renderClientFrame((byte) 22);
-        DropTargetWidgetContainer.field_y = UsernameLoginCredentials.a("", ValidationStatusIcon.field_F, "b12", param1 + 1443, BoundedRandomAccessFile.field_c);
-        PowerupDescriptionsAndTypes.field_b = UsernameLoginCredentials.a("", ValidationStatusIcon.field_F, "font", -1, BoundedRandomAccessFile.field_c);
+        DropTargetWidgetContainer.field_y = UsernameLoginCredentials.loadBitmapFontByName("", ValidationStatusIcon.field_F, "b12", param1 + 1443, BoundedRandomAccessFile.field_c);
+        PowerupDescriptionsAndTypes.field_b = UsernameLoginCredentials.loadBitmapFontByName("", ValidationStatusIcon.field_F, "font", -1, BoundedRandomAccessFile.field_c);
         var20 = SecondaryNodeDequeIterator.loadNamedSpriteFrames("screenshots", -105, "", ValidationStatusIcon.field_F);
         ByteStorage.a(DequeWidgetContainer.loadNamedSprite("", 59, "mbfg", ValidationStatusIcon.field_F), -60, GameTitleAndFullscreenText.field_g);
         QuickChatDefinitionCache.a(DequeWidgetContainer.loadNamedSprite("", param1 ^ -1510, "mb_logo", ValidationStatusIcon.field_F), param1 + 1319);
@@ -1997,7 +1997,7 @@ public final class StarCannon extends NetworkGameClient {
         for (var7 = 0; var7 < 8; var7++) {
           IndexedSpriteLoadingAndMenuGraphics.field_a[var7] = new MenuScreen(var7);
         }
-        if (!MouseInput.a(45)) {
+        if (!MouseInput.isOfflineMode(45)) {
           RankedRowsAndReconnectState.field_a = FullscreenAndMenuSpriteState.a(4, (byte) 113);
         }
         ContactListEntry.field_ib = true;
@@ -2112,7 +2112,7 @@ public final class StarCannon extends NetworkGameClient {
           if (0 == BitPacketBuffer.field_k &&
             0 != ValidationStatusIcon.field_H) {
           }
-          if (!MouseInput.a(86)) {
+          if (!MouseInput.isOfflineMode(86)) {
             if (0 >= ValidationStatusIcon.field_H) {
               if (0 < NameSuggestionsPanel.field_C) {
                 var2_int = 2;
@@ -2126,7 +2126,7 @@ public final class StarCannon extends NetworkGameClient {
               var2_int = 6;
             }
           }
-          UsernameLoginCredentials.a(-126, var2_int, false);
+          UsernameLoginCredentials.transitionToMenu(-126, var2_int, false);
         }
         if (DraggableWidgetContainer.field_G > 0) {
           FrameTimer.field_e.field_k = 1;
@@ -2135,7 +2135,7 @@ public final class StarCannon extends NetworkGameClient {
           DraggableWidgetContainer.field_G = DraggableWidgetContainer.field_G - 1;
           if (0 >= DraggableWidgetContainer.field_G) {
             SpriteState.field_p = 0;
-            LoginMethodCookie.a(255, 12, 0, 43, 100);
+            LoginMethodCookie.playSoundEffect(255, 12, 0, 43, 100);
           }
         }
         if (FrameTimer.field_e.field_k <= 0) {
@@ -2165,8 +2165,8 @@ public final class StarCannon extends NetworkGameClient {
             if (SpriteState.field_p > RotarySelectorRenderer.field_l) {
               FullscreenCountdownAndTooltipState.field_l = 0;
               SpriteState.field_p = 0;
-              LoginMethodCookie.a(96, 12, 0, 25, 100);
-              LoginMethodCookie.a(255, 12, 0, 33, 100);
+              LoginMethodCookie.playSoundEffect(96, 12, 0, 25, 100);
+              LoginMethodCookie.playSoundEffect(255, 12, 0, 33, 100);
             }
             for (var2_intLifetime1 = 0; var2_intLifetime1 < 4000; var2_intLifetime1++) {
               if (FullscreenFocusCanvas.field_c[var2_intLifetime1] != null &&
@@ -2239,7 +2239,7 @@ public final class StarCannon extends NetworkGameClient {
                 var6_int = (var2_intLifetime1 + UtcCalendarAndPacketHelpers.field_d - 1) / var2_intLifetime1;
                 var7 = -300 + (var6_int * 20 - (var11.field_i.length - var3) * 1000 / var11.field_j);
                 if (var7 > 0) {
-                  AccountCreationResultPanel.field_tb = RotarySelectorRenderer.a(29723, var7, QuickChatHelpAndProjection.field_a);
+                  AccountCreationResultPanel.field_tb = RotarySelectorRenderer.createDelayedPcmStream(29723, var7, QuickChatHelpAndProjection.field_a);
                   DisplayMode.field_k.addChildStream(AccountCreationResultPanel.field_tb);
                 } else {
                   DisplayMode.field_k.addChildStream(QuickChatHelpAndProjection.field_a);
@@ -2248,8 +2248,8 @@ public final class StarCannon extends NetworkGameClient {
               if (UtcCalendarAndPacketHelpers.field_d <= 0) {
                 UtcCalendarAndPacketHelpers.field_d = 0;
                 FullscreenCountdownAndTooltipState.field_l = 0;
-                LoginMethodCookie.a(255, 12, 0, 34, 100);
-                LoginMethodCookie.a(96, 12, 0, 26, 100);
+                LoginMethodCookie.playSoundEffect(255, 12, 0, 34, 100);
+                LoginMethodCookie.playSoundEffect(96, 12, 0, 26, 100);
                 AccountCreationResultPanel.field_tb = null;
                 QuickChatHelpAndProjection.field_a = null;
               }
@@ -2285,7 +2285,7 @@ public final class StarCannon extends NetworkGameClient {
           var2_refLifetime1.field_u = 448;
         }
         if (AccountServiceResult.field_h > 8) {
-          AccountServiceResult.field_h = FullscreenNoticeResources.b(-6, 4);
+          AccountServiceResult.field_h = FullscreenNoticeResources.nextGameplayRandomInt(-6, 4);
         }
         EmailLoginCredentials.field_j = EmailLoginCredentials.field_j + 3;
         ClientErrorReportingAndSignupText.field_c = ClientErrorReportingAndSignupText.field_c + 1;
@@ -2314,11 +2314,11 @@ public final class StarCannon extends NetworkGameClient {
               WhirlpoolHasher.field_e = -50;
               if (10 == Windows1252AndPowerupState.field_c ||
                 Windows1252AndPowerupState.field_c == 12) {
-                var3Lifetime1 = FullscreenNoticeResources.b(113, 640);
-                var4Lifetime1 = -64 + (FrameTimer.field_e.field_f + FullscreenNoticeResources.b(-126, 128));
+                var3Lifetime1 = FullscreenNoticeResources.nextGameplayRandomInt(113, 640);
+                var4Lifetime1 = -64 + (FrameTimer.field_e.field_f + FullscreenNoticeResources.nextGameplayRandomInt(-126, 128));
                 for (var5_intLifetime1 = 0; var5_intLifetime1 < 5; var5_intLifetime1++) {
                   var6 = new PlayfieldEntity(var3Lifetime1, -var5_intLifetime1 * 64 - 64, var4Lifetime1, 17);
-                  var6.field_o = FullscreenNoticeResources.b(-127, 32);
+                  var6.field_o = FullscreenNoticeResources.nextGameplayRandomInt(-127, 32);
                   AccountRegistrationPanel.field_y.addLast(114, var6);
                 }
               }
@@ -2345,7 +2345,7 @@ public final class StarCannon extends NetworkGameClient {
                 Windows1252AndPowerupState.field_c == 15) {
                 WhirlpoolHasher.field_e = -250;
                 for (var3Lifetime1Lifetime1Lifetime1 = 0; 25 > var3Lifetime1Lifetime1Lifetime1; var3Lifetime1Lifetime1Lifetime1++) {
-                  AccountRegistrationPanel.field_y.addLast(99, new PlayfieldEntity(FullscreenNoticeResources.b(-128, 640), -var3Lifetime1Lifetime1Lifetime1 * 25 - 128, FullscreenNoticeResources.b(60, 128) + FrameTimer.field_e.field_f - 64, 18));
+                  AccountRegistrationPanel.field_y.addLast(99, new PlayfieldEntity(FullscreenNoticeResources.nextGameplayRandomInt(-128, 640), -var3Lifetime1Lifetime1Lifetime1 * 25 - 128, FullscreenNoticeResources.nextGameplayRandomInt(60, 128) + FrameTimer.field_e.field_f - 64, 18));
                 }
               }
               if (4 == Windows1252AndPowerupState.field_c ||
@@ -2354,10 +2354,10 @@ public final class StarCannon extends NetworkGameClient {
                 Windows1252AndPowerupState.field_c == 10 ||
                 Windows1252AndPowerupState.field_c == 12 ||
                 Windows1252AndPowerupState.field_c == 14) {
-                var3Lifetime1Lifetime1Lifetime2 = -300 + (900 * FullscreenNoticeResources.b(45, 2) + 320);
+                var3Lifetime1Lifetime1Lifetime2 = -300 + (900 * FullscreenNoticeResources.nextGameplayRandomInt(45, 2) + 320);
                 for (var4Lifetime1Lifetime1Lifetime1 = 0; var4Lifetime1Lifetime1Lifetime1 < 5; var4Lifetime1Lifetime1Lifetime1++) {
                   var5 = new PlayfieldEntity(var3Lifetime1Lifetime1Lifetime2, 64 * -var4Lifetime1Lifetime1Lifetime1 - 64, var3Lifetime1Lifetime1Lifetime2, 17);
-                  var5.field_o = FullscreenNoticeResources.b(-127, 32);
+                  var5.field_o = FullscreenNoticeResources.nextGameplayRandomInt(-127, 32);
                   AccountRegistrationPanel.field_y.addLast(121, var5);
                 }
               }
@@ -2368,23 +2368,23 @@ public final class StarCannon extends NetworkGameClient {
                 Windows1252AndPowerupState.field_c == 15) {
                 WhirlpoolHasher.field_e = -150;
                 for (var3Lifetime1Lifetime2 = 0; 25 > var3Lifetime1Lifetime2; var3Lifetime1Lifetime2++) {
-                  AccountRegistrationPanel.field_y.addLast(119, new PlayfieldEntity(FullscreenNoticeResources.b(76, 640), -128 + -var3Lifetime1Lifetime2 * 25, -64 + FullscreenNoticeResources.b(-30, 128) + FrameTimer.field_e.field_f, 18));
+                  AccountRegistrationPanel.field_y.addLast(119, new PlayfieldEntity(FullscreenNoticeResources.nextGameplayRandomInt(76, 640), -128 + -var3Lifetime1Lifetime2 * 25, -64 + FullscreenNoticeResources.nextGameplayRandomInt(-30, 128) + FrameTimer.field_e.field_f, 18));
                 }
               }
               if (Windows1252AndPowerupState.field_c == 16) {
                 for (var3Lifetime1Lifetime2Lifetime1 = 48; var3Lifetime1Lifetime2Lifetime1 < 640; var3Lifetime1Lifetime2Lifetime1 += 96) {
                   var4_ref_bf = new PlayfieldEntity(var3Lifetime1Lifetime2Lifetime1, -64 - Math.abs(-320 + var3Lifetime1Lifetime2Lifetime1), var3Lifetime1Lifetime2Lifetime1, 21);
-                  var4_ref_bf.field_o = FullscreenNoticeResources.b(-127, 32);
+                  var4_ref_bf.field_o = FullscreenNoticeResources.nextGameplayRandomInt(-127, 32);
                   AccountRegistrationPanel.field_y.addLast(57, var4_ref_bf);
                 }
               }
               if (Windows1252AndPowerupState.field_c >= 4 &&
                 Windows1252AndPowerupState.field_c <= 14 &&
                 0 == (Windows1252AndPowerupState.field_c & 1)) {
-                var3Lifetime1Lifetime2Lifetime2 = FullscreenNoticeResources.b(-128, 2) * 900 + 20;
+                var3Lifetime1Lifetime2Lifetime2 = FullscreenNoticeResources.nextGameplayRandomInt(-128, 2) * 900 + 20;
                 for (var4Lifetime1Lifetime2 = 0; var4Lifetime1Lifetime2 < 5; var4Lifetime1Lifetime2++) {
                   var5Lifetime1 = new PlayfieldEntity(var3Lifetime1Lifetime2Lifetime2, -var4Lifetime1Lifetime2 * 64 - 64, var3Lifetime1Lifetime2Lifetime2, 17);
-                  var5Lifetime1.field_o = FullscreenNoticeResources.b(-126, 32);
+                  var5Lifetime1.field_o = FullscreenNoticeResources.nextGameplayRandomInt(-126, 32);
                   AccountRegistrationPanel.field_y.addLast(89, var5Lifetime1);
                 }
               }
@@ -2392,16 +2392,16 @@ public final class StarCannon extends NetworkGameClient {
             if (3 == PendingAchievementStatusRequest.field_h && (Windows1252AndPowerupState.field_c == 5 ||
               Windows1252AndPowerupState.field_c == 10)) {
               for (var3Lifetime1Lifetime3 = 0; var3Lifetime1Lifetime3 < 25; var3Lifetime1Lifetime3++) {
-                AccountRegistrationPanel.field_y.addLast(115, new PlayfieldEntity(FullscreenNoticeResources.b(-126, 640), -128 + 25 * -var3Lifetime1Lifetime3, FullscreenNoticeResources.b(8, 128) - (-FrameTimer.field_e.field_f + 64), 18));
+                AccountRegistrationPanel.field_y.addLast(115, new PlayfieldEntity(FullscreenNoticeResources.nextGameplayRandomInt(-126, 640), -128 + 25 * -var3Lifetime1Lifetime3, FullscreenNoticeResources.nextGameplayRandomInt(8, 128) - (-FrameTimer.field_e.field_f + 64), 18));
               }
             }
             if (Windows1252AndPowerupState.field_c == -2 &&
               PendingAchievementStatusRequest.field_h > 0) {
               FullscreenCountdownAndTooltipState.field_l = 0;
-              LoginMethodCookie.a(255, 12, 0, 43, 100);
+              LoginMethodCookie.playSoundEffect(255, 12, 0, 43, 100);
             }
           }
-          DelayedPcmStream.field_n = FullscreenNoticeResources.b(64, 640);
+          DelayedPcmStream.field_n = FullscreenNoticeResources.nextGameplayRandomInt(64, 640);
           if (0 == PendingAchievementStatusRequest.field_h ||
             PendingAchievementStatusRequest.field_h == 3) {
             if (Windows1252AndPowerupState.field_c <= 0) {
@@ -2425,7 +2425,7 @@ public final class StarCannon extends NetworkGameClient {
               Windows1252AndPowerupState.field_c <= 12 &&
               (1 & Windows1252AndPowerupState.field_c) == 0) {
               WeightedObjectCache.field_d = (Windows1252AndPowerupState.field_c >> 1) + 2;
-              BossSpritesAndAccountHints.a(new PlayfieldEffect(FullscreenNoticeResources.b(-127, 640), -156, 0, 128 + FullscreenNoticeResources.b(-127, 256), 16777215, 4), -4001);
+              BossSpritesAndAccountHints.a(new PlayfieldEffect(FullscreenNoticeResources.nextGameplayRandomInt(-127, 640), -156, 0, 128 + FullscreenNoticeResources.nextGameplayRandomInt(-127, 256), 16777215, 4), -4001);
             }
             if (Windows1252AndPowerupState.field_c == 12) {
               AccountCreationPhaseAndText.field_c[1] = 3;
@@ -2519,7 +2519,7 @@ public final class StarCannon extends NetworkGameClient {
             }
             if (4 == Windows1252AndPowerupState.field_c) {
               WeightedObjectCache.field_d = 9;
-              BossSpritesAndAccountHints.a(new PlayfieldEffect(FullscreenNoticeResources.b(-128, 640), -156, 0, FullscreenNoticeResources.b(107, 256) + 128, 16777215, 4), -4001);
+              BossSpritesAndAccountHints.a(new PlayfieldEffect(FullscreenNoticeResources.nextGameplayRandomInt(-128, 640), -156, 0, FullscreenNoticeResources.nextGameplayRandomInt(107, 256) + 128, 16777215, 4), -4001);
             }
             if (Windows1252AndPowerupState.field_c == 5) {
               AccountCreationPhaseAndText.field_c[1] = 8;
@@ -2533,7 +2533,7 @@ public final class StarCannon extends NetworkGameClient {
             }
             if (Windows1252AndPowerupState.field_c == 10) {
               WeightedObjectCache.field_d = 10;
-              BossSpritesAndAccountHints.a(new PlayfieldEffect(FullscreenNoticeResources.b(8, 640), -156, 0, FullscreenNoticeResources.b(-128, 256) + 128, 16777215, 4), -4001);
+              BossSpritesAndAccountHints.a(new PlayfieldEffect(FullscreenNoticeResources.nextGameplayRandomInt(8, 640), -156, 0, FullscreenNoticeResources.nextGameplayRandomInt(-128, 256) + 128, 16777215, 4), -4001);
             }
             if (Windows1252AndPowerupState.field_c == 11) {
               var97 = AccountCreationPhaseAndText.field_c;
@@ -2547,11 +2547,11 @@ public final class StarCannon extends NetworkGameClient {
             }
             if (Windows1252AndPowerupState.field_c == 16) {
               WeightedObjectCache.field_d = 11;
-              BossSpritesAndAccountHints.a(new PlayfieldEffect(FullscreenNoticeResources.b(-8, 640), -156, 0, FullscreenNoticeResources.b(118, 256) + 128, 16777215, 4), -4001);
+              BossSpritesAndAccountHints.a(new PlayfieldEffect(FullscreenNoticeResources.nextGameplayRandomInt(-8, 640), -156, 0, FullscreenNoticeResources.nextGameplayRandomInt(118, 256) + 128, 16777215, 4), -4001);
             }
             if (19 == Windows1252AndPowerupState.field_c) {
               WeightedObjectCache.field_d = 12;
-              BossSpritesAndAccountHints.a(new PlayfieldEffect(FullscreenNoticeResources.b(-128, 640), -156, 0, 128 + FullscreenNoticeResources.b(2, 256), 16777215, 4), -4001);
+              BossSpritesAndAccountHints.a(new PlayfieldEffect(FullscreenNoticeResources.nextGameplayRandomInt(-128, 640), -156, 0, 128 + FullscreenNoticeResources.nextGameplayRandomInt(2, 256), 16777215, 4), -4001);
             }
           }
         }
@@ -2581,7 +2581,7 @@ public final class StarCannon extends NetworkGameClient {
           } else {
             var3Lifetime2 = 500 + DiskArchiveRequest.field_y;
           }
-          var4Lifetime2 = FullscreenNoticeResources.b(-128, 640);
+          var4Lifetime2 = FullscreenNoticeResources.nextGameplayRandomInt(-128, 640);
           DiskArchiveRequest.field_y = var3Lifetime2;
           AccountRegistrationPanel.field_y.addLast(60, new PlayfieldEntity(var4Lifetime2, -32, var4Lifetime2, 10));
         }
@@ -2740,7 +2740,7 @@ public final class StarCannon extends NetworkGameClient {
                 MenuScreen.field_j = 5;
                 MatchingFieldValidator.field_m = 2;
                 var3Lifetime5Lifetime1 = 0;
-                if (MouseInput.a(108)) {
+                if (MouseInput.isOfflineMode(108)) {
                   if (!(NameSuggestionsPanel.field_C <= 0) ||
                     !(0 >= ValidationStatusIcon.field_H)) {
                     var3Lifetime5Lifetime1 = 6;
@@ -2758,7 +2758,7 @@ public final class StarCannon extends NetworkGameClient {
                     var3Lifetime5Lifetime1 = 5;
                   }
                 }
-                UsernameLoginCredentials.a(-106, var3Lifetime5Lifetime1, false);
+                UsernameLoginCredentials.transitionToMenu(-106, var3Lifetime5Lifetime1, false);
               }
             }
           }
@@ -2831,7 +2831,7 @@ public final class StarCannon extends NetworkGameClient {
                   FrameTimer.field_e.field_r = 167;
                 }
               } else {
-                UsernameLoginCredentials.a(-99, 1, false);
+                UsernameLoginCredentials.transitionToMenu(-99, 1, false);
               }
               ScoreMilestoneState.unlockScoreMilestoneAchievements(true, (byte) -87);
               return;
@@ -2944,18 +2944,18 @@ public final class StarCannon extends NetworkGameClient {
     final void increaseShotAcceleration(int param0) {
         MenuScreen.field_j = MenuScreen.field_j + 5;
         FullscreenCountdownAndTooltipState.field_l = 0;
-        LoginMethodCookie.a(96, 12, 0, 28, 100);
+        LoginMethodCookie.playSoundEffect(96, 12, 0, 28, 100);
         if (param0 != -9) {
           return;
         }
-        LoginMethodCookie.a(255, 12, 1200, 37, 100);
+        LoginMethodCookie.playSoundEffect(255, 12, 1200, 37, 100);
     }
 
     final void increaseWeaponLevel(int param0) {
         MatchingFieldValidator.field_m = MatchingFieldValidator.field_m + 1;
         FullscreenCountdownAndTooltipState.field_l = 0;
-        LoginMethodCookie.a(96, param0 - 88, 0, 30, 100);
-        LoginMethodCookie.a(255, param0 ^ 104, 1200, 35, param0);
+        LoginMethodCookie.playSoundEffect(96, param0 - 88, 0, 30, 100);
+        LoginMethodCookie.playSoundEffect(255, param0 ^ 104, 1200, 35, param0);
     }
 
     private final void spawnWaveForModeOne(byte param0) {
@@ -2985,7 +2985,7 @@ public final class StarCannon extends NetworkGameClient {
         PlayfieldEntity var14;
         PlayfieldEntity var15;
         var12 = field_A;
-        var2 = FullscreenNoticeResources.b(param0 - 31, 3) + Windows1252AndPowerupState.field_c;
+        var2 = FullscreenNoticeResources.nextGameplayRandomInt(param0 - 31, 3) + Windows1252AndPowerupState.field_c;
         if (var2 > ResourceArchive.field_c[PendingAchievementStatusRequest.field_h] &&
           Windows1252AndPowerupState.field_c <= ResourceArchive.field_c[PendingAchievementStatusRequest.field_h]) {
           var2 = ResourceArchive.field_c[PendingAchievementStatusRequest.field_h];
@@ -2994,8 +2994,8 @@ public final class StarCannon extends NetworkGameClient {
           this.spawnWaveForModeOne((byte) 51);
         }
         regionExit1: {
-          var3 = FullscreenNoticeResources.b(35, 640);
-          var4 = -64 + FrameTimer.field_e.field_f + FullscreenNoticeResources.b(param0 ^ -39, 128);
+          var3 = FullscreenNoticeResources.nextGameplayRandomInt(35, 640);
+          var4 = -64 + FrameTimer.field_e.field_f + FullscreenNoticeResources.nextGameplayRandomInt(param0 ^ -39, 128);
           var5 = null;
           var10 = var2;
           if (var10 != 0 &&
@@ -3023,7 +3023,7 @@ public final class StarCannon extends NetworkGameClient {
                     if (var10 == 18) {
                       var6 = -64;
                       WhirlpoolHasher.field_e = 0;
-                      if (FullscreenNoticeResources.b(param0 + 31, 2) == 0) {
+                      if (FullscreenNoticeResources.nextGameplayRandomInt(param0 + 31, 2) == 0) {
                         var8 = 24;
                         var7 = 80;
                       } else {
@@ -3079,7 +3079,7 @@ public final class StarCannon extends NetworkGameClient {
                               Windows1252AndPowerupState.field_c = ResourceArchive.field_c[PendingAchievementStatusRequest.field_h] + 1;
                               AccountRequestState.field_d = AccountRequestState.field_d + 1;
                               FullscreenCountdownAndTooltipState.field_l = 0;
-                              LoginMethodCookie.a(255, 12, 0, 41, 100);
+                              LoginMethodCookie.playSoundEffect(255, 12, 0, 41, 100);
                               ArchiveProvider.field_f.removeOwnedListener(ResizableModalDialog.field_P);
                               ResizableModalDialog.field_P.resetWhileDetached();
                               ResizableModalDialog.field_P = ProxySocketConnector.field_h;
@@ -3114,7 +3114,7 @@ public final class StarCannon extends NetworkGameClient {
                     decompiledFrameCompleted0 = false;
                     break;
                   }
-                  var11 = new PlayfieldEntity(var3, -64 + -var10 * 64, FullscreenNoticeResources.b(77, 128) - 64, 5);
+                  var11 = new PlayfieldEntity(var3, -64 + -var10 * 64, FullscreenNoticeResources.nextGameplayRandomInt(77, 128) - 64, 5);
                   var11.field_h = (PlayfieldEntity) (var5);
                   if (3 == var2) {
                     stackIn_82_0 = var11;
@@ -3145,7 +3145,7 @@ public final class StarCannon extends NetworkGameClient {
                     var5 = var15;
                   }
                   if (!var15.field_p) {
-                    var15.field_i = -64 + (var3 + FullscreenNoticeResources.b(-127, 128));
+                    var15.field_i = -64 + (var3 + FullscreenNoticeResources.nextGameplayRandomInt(-127, 128));
                   }
                   AccountRegistrationPanel.field_y.addLast(param0 ^ 22, var15);
                   var10++;
@@ -3162,22 +3162,22 @@ public final class StarCannon extends NetworkGameClient {
           } else {
             var13 = new PlayfieldEntity(var3, -64, var4, 22);
             SpriteAlignmentAndEntityQueue.a(param0 - 207, var13);
-            var13.field_n = FullscreenNoticeResources.b(-128, 16) - 8;
-            var13.field_z = FullscreenNoticeResources.b(-127, 64) + 32;
-            var13.field_l = FullscreenNoticeResources.b(param0 - 219, 36);
-            if (FullscreenNoticeResources.b(26, 2) != 0) {
-              stackIn_47_0 = 640 - FullscreenNoticeResources.b(-128, 128);
+            var13.field_n = FullscreenNoticeResources.nextGameplayRandomInt(-128, 16) - 8;
+            var13.field_z = FullscreenNoticeResources.nextGameplayRandomInt(-127, 64) + 32;
+            var13.field_l = FullscreenNoticeResources.nextGameplayRandomInt(param0 - 219, 36);
+            if (FullscreenNoticeResources.nextGameplayRandomInt(26, 2) != 0) {
+              stackIn_47_0 = 640 - FullscreenNoticeResources.nextGameplayRandomInt(-128, 128);
             } else {
-              stackIn_47_0 = FullscreenNoticeResources.b(param0 - 217, 128);
+              stackIn_47_0 = FullscreenNoticeResources.nextGameplayRandomInt(param0 - 217, 128);
             }
             var11_int = stackIn_47_0;
             var14 = new PlayfieldEntity(var11_int, -128, var4, 22);
             SpriteAlignmentAndEntityQueue.a(-120, var14);
-            var14.field_n = FullscreenNoticeResources.b(51, 16) - 8;
-            var14.field_z = FullscreenNoticeResources.b(-126, 64) + 32;
-            var14.field_l = FullscreenNoticeResources.b(-126, 36);
+            var14.field_n = FullscreenNoticeResources.nextGameplayRandomInt(51, 16) - 8;
+            var14.field_z = FullscreenNoticeResources.nextGameplayRandomInt(-126, 64) + 32;
+            var14.field_l = FullscreenNoticeResources.nextGameplayRandomInt(-126, 36);
             WhirlpoolHasher.field_e = var2 * 30 - (-25 - 50 * WhirlpoolHasher.field_l);
-            AccountRegistrationPanel.field_y.addLast(param0 + 3, new PlayfieldEntity(128 + FullscreenNoticeResources.b(11, 384), -128, FrameTimer.field_e.field_f, 1));
+            AccountRegistrationPanel.field_y.addLast(param0 + 3, new PlayfieldEntity(128 + FullscreenNoticeResources.nextGameplayRandomInt(11, 384), -128, FrameTimer.field_e.field_f, 1));
           }
         }
     }
@@ -3209,7 +3209,7 @@ public final class StarCannon extends NetworkGameClient {
         LoginDialogAndElapsedTime.clearStaticReferences((byte) 103);
         BossMusicAndConnectionState.resetStaticState(-76);
         PowerupAndPendingRequests.clearStaticReferences(30518);
-        LoadingTextAndAchievementArtwork.a(-3);
+        LoadingTextAndAchievementArtwork.clearStaticReferences(-3);
         ArchiveFactoryAndPlayerNameState.clearStaticReferences(-15552);
         ChatRecordAndNameSuggestionText.clearStaticReferences(-113);
         LogoMeshAndSoftwareDrawing.clearStaticReferences(572996488);
@@ -3410,7 +3410,7 @@ public final class StarCannon extends NetworkGameClient {
         MatchingFieldValidator.e((byte) 114);
         FullscreenAndMenuSpriteState.clearStaticReferences((byte) 92);
         TextHotspotBounds.a(false);
-        WeaponInstructionsAndLoginMethod.a(11);
+        WeaponInstructionsAndLoginMethod.clearStaticReferences(11);
         DebouncedFieldValidator.clearStaticReferences(1);
         PasswordRuleResultAndLinePainter.a(false);
         this.field_u = null;
@@ -3712,7 +3712,7 @@ public final class StarCannon extends NetworkGameClient {
                 TextLineMetrics.field_e = 0;
               }
             } else {
-              if (MouseInput.a(77)) {
+              if (MouseInput.isOfflineMode(77)) {
                 field_z = FullscreenStatusDialog.field_ab;
               } else {
                 RankedRowsAndReconnectState.field_a = FullscreenAndMenuSpriteState.a(4, (byte) 113);
@@ -3756,12 +3756,12 @@ public final class StarCannon extends NetworkGameClient {
 
     final static void initializeAccountInterface(ResourceArchive param0, boolean param1, int param2, ResourceArchive param3, ResourceArchive param4) {
         try {
-          LoadingTextAndDialogState.field_a = SectorCacheStore.a("", 15);
+          LoadingTextAndDialogState.field_a = SectorCacheStore.createAccountValidationState("", 15);
           if (param2 != -20169) {
             field_E = 's';
           }
           LoadingTextAndDialogState.field_a.recordValidationResponse(false, false);
-          DialogFrameAndLogoTiming.a(param0, param4, (byte) 95, param3);
+          DialogFrameAndLogoTiming.loadCommonUiResources(param0, param4, (byte) 95, param3);
           BufferedRandomAccessFile.b(30000);
           AlphaWidgetContainer.field_x = AlternateUsernameLoginCredentials.field_k;
           DualLinkNode.field_k = AlternateUsernameLoginCredentials.field_k;
@@ -3795,7 +3795,7 @@ public final class StarCannon extends NetworkGameClient {
         PlayfieldEntity var11Lifetime1;
         int var8Lifetime1Lifetime1;
         var12 = field_A;
-        var2 = FullscreenNoticeResources.b(-127, 3) + Windows1252AndPowerupState.field_c;
+        var2 = FullscreenNoticeResources.nextGameplayRandomInt(-127, 3) + Windows1252AndPowerupState.field_c;
         if (ResourceArchive.field_c[PendingAchievementStatusRequest.field_h] < var2 &&
           Windows1252AndPowerupState.field_c <= ResourceArchive.field_c[PendingAchievementStatusRequest.field_h]) {
           var2 = ResourceArchive.field_c[PendingAchievementStatusRequest.field_h];
@@ -3804,8 +3804,8 @@ public final class StarCannon extends NetworkGameClient {
         boolean decompiledFrameCompleted2 = true;
         boolean decompiledFrameCompleted1 = true;
         boolean decompiledFrameCompleted0 = true;
-        var3 = FullscreenNoticeResources.b(-126, 640);
-        var4 = -64 + FrameTimer.field_e.field_f + FullscreenNoticeResources.b(-127, 128);
+        var3 = FullscreenNoticeResources.nextGameplayRandomInt(-126, 640);
+        var4 = -64 + FrameTimer.field_e.field_f + FullscreenNoticeResources.nextGameplayRandomInt(-127, 128);
         var5 = null;
         var7 = var2;
         if (var7 != 0 &&
@@ -3813,7 +3813,7 @@ public final class StarCannon extends NetworkGameClient {
           if (var7 == 10) {
             WhirlpoolHasher.field_e = 0;
             var7 = -64;
-            if (FullscreenNoticeResources.b(-126, 2) == 0) {
+            if (FullscreenNoticeResources.nextGameplayRandomInt(-126, 2) == 0) {
               var8 = 80;
               var9 = 24;
             } else {
@@ -3850,15 +3850,15 @@ public final class StarCannon extends NetworkGameClient {
                           var7 != 16) {
                           if (13 == var7) {
                             WhirlpoolHasher.field_e = -50;
-                            var7 = FullscreenNoticeResources.b(-126, 180) + 32;
+                            var7 = FullscreenNoticeResources.nextGameplayRandomInt(-126, 180) + 32;
                             AccountRegistrationPanel.field_y.addLast(74, new PlayfieldEntity(var7, -64, var7, 12));
-                            var7 = 608 - FullscreenNoticeResources.b(-128, 180);
+                            var7 = 608 - FullscreenNoticeResources.nextGameplayRandomInt(-128, 180);
                             AccountRegistrationPanel.field_y.addLast(56, new PlayfieldEntity(var7, -64, var7, 12));
                           } else {
                             if (var7 == 17) {
                               WhirlpoolHasher.field_e = -50;
                               AccountRegistrationPanel.field_y.addLast(82, new PlayfieldEntity(32, -64, 32, 21));
-                              if (FullscreenNoticeResources.b(34, 2) == 0) {
+                              if (FullscreenNoticeResources.nextGameplayRandomInt(34, 2) == 0) {
                                 AccountRegistrationPanel.field_y.addLast(91, new PlayfieldEntity(320, -32, 320, 18));
                                 AccountRegistrationPanel.field_y.addLast(67, new PlayfieldEntity(320, -96, 320, 18));
                                 AccountRegistrationPanel.field_y.addLast(79, new PlayfieldEntity(320, -160, 320, 18));
@@ -3890,7 +3890,7 @@ public final class StarCannon extends NetworkGameClient {
                                 Windows1252AndPowerupState.field_c = 1 + ResourceArchive.field_c[PendingAchievementStatusRequest.field_h];
                                 AccountRequestState.field_d = AccountRequestState.field_d + 1;
                                 FullscreenCountdownAndTooltipState.field_l = 0;
-                                LoginMethodCookie.a(255, 12, 0, 41, 100);
+                                LoginMethodCookie.playSoundEffect(255, 12, 0, 41, 100);
                                 ArchiveProvider.field_f.removeOwnedListener(ResizableModalDialog.field_P);
                                 ResizableModalDialog.field_P.resetWhileDetached();
                                 ResizableModalDialog.field_P = ProxySocketConnector.field_h;
@@ -3901,12 +3901,12 @@ public final class StarCannon extends NetworkGameClient {
                           }
                         } else {
                           WhirlpoolHasher.field_e = 100;
-                          AccountRegistrationPanel.field_y.addLast(75, new PlayfieldEntity(var3, -64, -64 + FullscreenNoticeResources.b(-1, 128), 5));
+                          AccountRegistrationPanel.field_y.addLast(75, new PlayfieldEntity(var3, -64, -64 + FullscreenNoticeResources.nextGameplayRandomInt(-1, 128), 5));
                         }
                       } else {
                         WhirlpoolHasher.field_e = 0;
                         var7 = 0;
-                        if (FullscreenNoticeResources.b(62, 2) != 0) {
+                        if (FullscreenNoticeResources.nextGameplayRandomInt(62, 2) != 0) {
                           var9Lifetime1 = -24;
                           var8Lifetime1 = 560;
                         } else {
@@ -3920,7 +3920,7 @@ public final class StarCannon extends NetworkGameClient {
                           var8Lifetime1 = var8Lifetime1 + var9Lifetime1;
                           AccountRegistrationPanel.field_y.addLast(100, var11Lifetime1);
                         }
-                        var8Lifetime1Lifetime1 = 64 + FullscreenNoticeResources.b(100, 512);
+                        var8Lifetime1Lifetime1 = 64 + FullscreenNoticeResources.nextGameplayRandomInt(100, 512);
                         AccountRegistrationPanel.field_y.addLast(95, new PlayfieldEntity(var8Lifetime1Lifetime1, -96, var8Lifetime1Lifetime1, 21));
                       }
                     }
@@ -3964,7 +3964,7 @@ public final class StarCannon extends NetworkGameClient {
               (decompiledFrameCompleted2) &&
               (decompiledFrameCompleted1)) {
               WhirlpoolHasher.field_e = 0;
-              var4 = var3 + FullscreenNoticeResources.b(-24, 128) - 64;
+              var4 = var3 + FullscreenNoticeResources.nextGameplayRandomInt(-24, 128) - 64;
               var7 = 0;
               while (true) {
                 stackIn_58_0 = ~var7;

@@ -110,7 +110,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (var2 != 0) {
             if (var2 != 1) {
               if (2 != var2) {
-                ClientErrorReportingAndSignupText.a((Throwable) null, "A1: " + SocketConnector.formatIncomingPacketDiagnostic(87), (byte) 72);
+                ClientErrorReportingAndSignupText.reportClientError((Throwable) null, "A1: " + SocketConnector.formatIncomingPacketDiagnostic(87), (byte) 72);
                 SignupAndLowGraphicsResources.a((byte) 27);
                 decompiledFrameRemainder0 = (var8 != 0);
               }
@@ -194,7 +194,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (param1 <= 9) {
             field_x = (String) null;
           }
-          stackIn_4_0 = AgeValidator.a(130, var5, param3, var4_int);
+          stackIn_4_0 = AgeValidator.loadFirstRgbSprite(130, var5, param3, var4_int);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -580,7 +580,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
 
     final static void openServerListPage(int param0) {
         try {
-          GraphicsAndResumeMenuLabels.a(4, 0);
+          GraphicsAndResumeMenuLabels.setAccountDialogResult(4, 0);
           if (param0 >= -18) {
             DequeWidgetContainer.openServerListPage((java.applet.Applet) null, 53);
           }
@@ -1120,14 +1120,14 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             if (var4_int != 0) {
               var1.readString(-71);
             }
-            var6 = MouseInput.a(var5_ref_String, 92);
+            var6 = MouseInput.findContactByName(var5_ref_String, 92);
             var7 = var1.readString(-79);
-            var8 = CheckBoxRenderer.a(126, (CharSequence) ((Object) var5_ref_String));
+            var8 = CheckBoxRenderer.normalizeAccountName(126, (CharSequence) ((Object) var5_ref_String));
             if (var8 == null) {
               var8 = var5_ref_String;
             }
             if (var6 == null) {
-              var6 = MouseInput.a(var7, 89);
+              var6 = MouseInput.findContactByName(var7, 89);
               if (var6 != null) {
                 BufferedRandomAccessFile.field_o.put(2, (long)var8.hashCode(), var6);
               }
@@ -1157,7 +1157,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               return;
             }
             if (var2 != 4) {
-              ClientErrorReportingAndSignupText.a((Throwable) null, "F1: " + SocketConnector.formatIncomingPacketDiagnostic(73), (byte) 106);
+              ClientErrorReportingAndSignupText.reportClientError((Throwable) null, "F1: " + SocketConnector.formatIncomingPacketDiagnostic(73), (byte) 106);
               SignupAndLowGraphicsResources.a((byte) 27);
               return;
             }
@@ -1182,12 +1182,12 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (var7_ref == null) {
             var7_ref = DisplayNameSelectionPanel.a(120, var6_ref);
             if (null != var7_ref) {
-              StartupAndTriangleRenderingSupport.field_d.put(2, (long)CheckBoxRenderer.a(107, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode(), var7_ref);
+              StartupAndTriangleRenderingSupport.field_d.put(2, (long)CheckBoxRenderer.normalizeAccountName(107, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode(), var7_ref);
             }
           }
           if (null == var7_ref) {
             var7_ref = new ContactListEntry();
-            StartupAndTriangleRenderingSupport.field_d.put(2, (long)CheckBoxRenderer.a(113, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode(), var7_ref);
+            StartupAndTriangleRenderingSupport.field_d.put(2, (long)CheckBoxRenderer.normalizeAccountName(113, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode(), var7_ref);
             fieldTemp$1 = SignupAndLowGraphicsResources.field_b;
             SignupAndLowGraphicsResources.field_b = SignupAndLowGraphicsResources.field_b + 1;
             var7_ref.field_hb = fieldTemp$1;

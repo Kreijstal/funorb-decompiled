@@ -13,7 +13,7 @@ final class AgeValidator extends TextFieldValidator {
         super(param0);
     }
 
-    final static Sprite a(int param0, int param1, ResourceArchive param2, int param3) {
+    final static Sprite loadFirstRgbSprite(int param0, int param1, ResourceArchive param2, int param3) {
         RuntimeException var4 = null;
         String var5 = null;
         Sprite stackIn_6_0 = null;
@@ -22,14 +22,14 @@ final class AgeValidator extends TextFieldValidator {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!AccountValidationResult.a((byte) -76, param3, param1, param2)) {
+          if (!AccountValidationResult.decodeArchivedSpriteSheet((byte) -76, param3, param1, param2)) {
             return null;
           }
           if (param0 != 130) {
             var5 = (String) null;
-            AgeValidator.a((byte) 118, (String) null);
+            AgeValidator.hasKnownContactName((byte) 118, (String) null);
           }
-          stackIn_6_0 = DualLinkNode.c((byte) 34);
+          stackIn_6_0 = DualLinkNode.createFirstDecodedRgbSprite((byte) 34);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -126,7 +126,7 @@ final class AgeValidator extends TextFieldValidator {
         field_j = null;
     }
 
-    final static boolean a(byte param0, String param1) {
+    final static boolean hasKnownContactName(byte param0, String param1) {
         RuntimeException var2 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;

@@ -10,7 +10,7 @@ final class LoginAccountCreationResources {
     static int field_e;
     static volatile int field_a;
 
-    final static void a(int param0, Sprite[] param1, int param2, int param3, int param4) {
+    final static void drawHorizontalThreeSlice(int param0, Sprite[] param1, int param2, int param3, int param4) {
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -139,7 +139,7 @@ final class LoginAccountCreationResources {
           return;
         }
         Sprite[] var2 = (Sprite[]) null;
-        LoginAccountCreationResources.a(-47, (Sprite[]) null, 85, -18, 75);
+        LoginAccountCreationResources.drawHorizontalThreeSlice(-47, (Sprite[]) null, 85, -18, 75);
         var1.a(SoftwareRasterizer.field_j, SoftwareRasterizer.field_g, SoftwareRasterizer.field_i, SoftwareRasterizer.field_a, SoftwareRasterizer.field_l, SoftwareRasterizer.field_e, SoftwareRasterizer.field_f, false);
         HighscoreAndBackdropResources.field_a.addLast(70, var1);
     }

@@ -22,10 +22,10 @@ final class PasswordErrorAndFrameResources {
         EventQueueAndGameDataSupport.a(-123);
         if (param0 != -64) {
           PasswordErrorAndFrameResources.a((byte) 86);
-          GraphicsAndResumeMenuLabels.a(4, 0);
+          GraphicsAndResumeMenuLabels.setAccountDialogResult(4, 0);
           return;
         }
-        GraphicsAndResumeMenuLabels.a(4, 0);
+        GraphicsAndResumeMenuLabels.setAccountDialogResult(4, 0);
     }
 
     final static void b(int param0) {

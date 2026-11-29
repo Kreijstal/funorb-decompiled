@@ -35,7 +35,7 @@ final class NanoFrameTimer extends FrameTimer {
         return var5;
     }
 
-    final static String a(CharSequence param0, boolean param1) {
+    final static String formatCanonicalDisplayName(CharSequence param0, boolean param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         String stackIn_6_0 = null;

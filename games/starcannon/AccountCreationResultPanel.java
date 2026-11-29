@@ -10,7 +10,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     private boolean field_ob;
     private boolean field_ub;
 
-    final static int a(byte param0, LoginIdentifier param1, LoginIdentifier param2) {
+    final static int pollAccountDetailsValidation(byte param0, LoginIdentifier param1, LoginIdentifier param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;
@@ -65,7 +65,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         RuntimeException var6 = null;
         try {
           if (this.field_ub) {
-            IntrusiveDequeIterator.a(true, false, 2);
+            IntrusiveDequeIterator.openAccountLoginPanel(true, false, 2);
             return;
           }
           StrongCacheEntry.f((byte) -80);

@@ -101,7 +101,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var8_ref = decompiledCaughtException;
-              ClientErrorReportingAndSignupText.a(var8_ref, (String) null, (byte) 126);
+              ClientErrorReportingAndSignupText.reportClientError(var8_ref, (String) null, (byte) 126);
               this.showErrorPage("crash", false);
             }
             return;
@@ -324,7 +324,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 }
                 WeightedCacheEntry.recordMaximumHeapMegabytes((byte) -6);
                 this.e(-121);
-                DisplayNameSelectionPanel.field_y = CanvasAndAudioSetup.a(ArchiveNetworkClient.field_n, (java.awt.Component) ((Object) DialogMessagePane.field_E), DiskCacheWorker.field_d, -21880);
+                DisplayNameSelectionPanel.field_y = CanvasAndAudioSetup.createComponentRasterBuffer(ArchiveNetworkClient.field_n, (java.awt.Component) ((Object) DialogMessagePane.field_E), DiskCacheWorker.field_d, -21880);
                 this.initializeClient(-108);
                 WeaponInstructionsAndLoginMethod.field_d = AccountValidationResult.a(true);
                 do {
@@ -356,7 +356,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } catch (java.lang.Throwable decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var1 = decompiledCaughtException;
-              ClientErrorReportingAndSignupText.a((Throwable) (var1), (String) null, (byte) 118);
+              ClientErrorReportingAndSignupText.reportClientError((Throwable) (var1), (String) null, (byte) 118);
               this.showErrorPage("crash", false);
             }
             this.shutdownApplet(22865, true);

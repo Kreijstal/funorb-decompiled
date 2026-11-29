@@ -52,7 +52,7 @@ final class UtcCalendarAndPacketHelpers {
         }
     }
 
-    final static boolean a(int param0, PlatformTaskDispatcher param1) {
+    final static boolean isPlatformFullscreenAvailable(int param0, PlatformTaskDispatcher param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;

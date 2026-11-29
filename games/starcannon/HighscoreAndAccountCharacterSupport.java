@@ -16,7 +16,7 @@ final class HighscoreAndAccountCharacterSupport {
           NameSuggestionsPanel.field_C = 0;
           return;
         }
-        if (!MouseInput.a(80)) {
+        if (!MouseInput.isOfflineMode(80)) {
           NameSuggestionsPanel.field_C = param0;
           StartupAndTriangleRenderingSupport.field_f = NetworkArchiveRequest.a(1, ScoreAndInputEventState.field_d, MenuScreen.field_d, (BitPacketBuffer.field_k << 2) + WhirlpoolHasher.field_l, new int[]{param0}, param1 - 23899, DialogFrameAndLogoTiming.field_e, 65534, 3);
           return;

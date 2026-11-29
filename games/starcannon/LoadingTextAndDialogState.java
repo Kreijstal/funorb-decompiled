@@ -78,7 +78,7 @@ final class LoadingTextAndDialogState {
             LoadingTextAndDialogState.showClientNotice((byte) 93, (String) null);
           }
           DisplayMode.field_b = param1;
-          GraphicsAndResumeMenuLabels.a(12, 0);
+          GraphicsAndResumeMenuLabels.setAccountDialogResult(12, 0);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "qa.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

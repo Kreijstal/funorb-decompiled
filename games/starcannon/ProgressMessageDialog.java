@@ -25,7 +25,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           if (PowerupDescriptionsAndTypes.field_a) {
             return;
           }
-          if (!MouseInput.a(112)) {
+          if (!MouseInput.isOfflineMode(112)) {
             ReflectionReplyAndUiResources.a(param0, PendingAchievementStatusRequest.field_h, SoundCache.field_d, SpriteBackedWidgetStyle.field_i, SocketConnector.field_a, -1893600464, 4, param2);
             return;
           }
@@ -37,7 +37,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         if (PowerupDescriptionsAndTypes.field_a) {
           return;
         }
-        if (!MouseInput.a(112)) {
+        if (!MouseInput.isOfflineMode(112)) {
           ReflectionReplyAndUiResources.a(param0, PendingAchievementStatusRequest.field_h, SoundCache.field_d, SpriteBackedWidgetStyle.field_i, SocketConnector.field_a, -1893600464, 4, param2);
           return;
         }
@@ -87,7 +87,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.field_hb) {
-            GraphicsAndResumeMenuLabels.a(3, 0);
+            GraphicsAndResumeMenuLabels.setAccountDialogResult(3, 0);
             this.closeDialog(125);
           } else {
             DiskCacheWorker.a("tochangedisplayname.ws", DelayedPacketAndLoginHelpers.getActiveApplet(90), 100);

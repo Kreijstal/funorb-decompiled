@@ -72,7 +72,7 @@ final class RichTextLayout extends TextLayout {
         field_n = null;
     }
 
-    final static void a(boolean param0, LoginCredentials param1, int param2, int param3, boolean param4) {
+    final static void writeLoginPacket(boolean param0, LoginCredentials param1, int param2, int param3, boolean param4) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -91,7 +91,7 @@ final class RichTextLayout extends TextLayout {
           PcmOutputWorker.field_g.writeInt((byte) -71, MenuScreen.field_b[1]);
           PcmOutputWorker.field_g.writeInt((byte) -109, MenuScreen.field_b[2]);
           PcmOutputWorker.field_g.writeInt((byte) -107, MenuScreen.field_b[3]);
-          GraphicsAndResumeMenuLabels.a(PcmOutputWorker.field_g, (byte) -111);
+          GraphicsAndResumeMenuLabels.writeClientRandomSeed(PcmOutputWorker.field_g, (byte) -111);
           PcmOutputWorker.field_g.writeShort(param3, param2 - 306);
           param1.writeCredentials((byte) 69, PcmOutputWorker.field_g);
           PlayfieldEffect.field_b.position = 0;
@@ -126,7 +126,7 @@ final class RichTextLayout extends TextLayout {
           if (null != RegistrationAndArchiveErrorText.field_c) {
             PlayfieldEffect.field_b.writePrefixedString(false, RegistrationAndArchiveErrorText.field_c);
           }
-          DialogFrameAndLogoTiming.a(PcmOutputWorker.field_g, PlayfieldEffect.field_b, DelayedPcmStream.field_j, AsyncUrlDownload.field_e, 0);
+          DialogFrameAndLogoTiming.writeEncryptedPayload(PcmOutputWorker.field_g, PlayfieldEffect.field_b, DelayedPcmStream.field_j, AsyncUrlDownload.field_e, 0);
           PlayfieldEffect.field_b.backpatchShortLength((byte) 88, -var5_int + PlayfieldEffect.field_b.position);
           WhirlpoolHasher.a(-1, (byte) 95);
           return;
@@ -153,7 +153,7 @@ final class RichTextLayout extends TextLayout {
           if (NodeHashTableWithCursor.field_c) {
             return false;
           }
-          return !DialogFrameAndLogoTiming.a((byte) 57) ? true : false;
+          return !DialogFrameAndLogoTiming.isGameSessionConnected((byte) 57) ? true : false;
         }
         if (LoginScreenState.field_a < 10) {
           return false;
@@ -161,7 +161,7 @@ final class RichTextLayout extends TextLayout {
         if (NodeHashTableWithCursor.field_c) {
           return false;
         }
-        return !DialogFrameAndLogoTiming.a((byte) 57) ? true : false;
+        return !DialogFrameAndLogoTiming.isGameSessionConnected((byte) 57) ? true : false;
     }
 
     final void layoutWrappedText(byte param0, BitmapFont param1, int param2, int param3, int param4, int param5, int param6, String param7) {
@@ -306,7 +306,7 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static boolean d(byte param0) {
+    final static boolean isLeaderboardLoginMode(byte param0) {
         int var1 = 62 % ((param0 - 86) / 37);
         return ModalDialogHost.field_x;
     }
@@ -406,12 +406,12 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void configureFullscreenAndInput(boolean param0, int param1) {
         int var2;
         int var2Lifetime1;
         int var2Lifetime2;
         if (0 >= AccountMenuAndOfferState.field_d) {
-          if (MouseInput.a(param1 ^ 421)) {
+          if (MouseInput.isOfflineMode(param1 ^ 421)) {
             var2 = 0;
             if (param1 != 480) {
               field_t = (String) null;

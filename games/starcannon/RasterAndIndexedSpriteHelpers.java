@@ -129,7 +129,7 @@ final class RasterAndIndexedSpriteHelpers {
             stackIn_2_0 = (IndexedSprite[]) null;
             return stackIn_2_0;
           }
-          if (AccountValidationResult.a((byte) 126, param3, param2, param1)) {
+          if (AccountValidationResult.decodeArchivedSpriteSheet((byte) 126, param3, param2, param1)) {
             return DraggableWidgetContainer.h(126);
           }
           return null;
@@ -208,7 +208,7 @@ final class RasterAndIndexedSpriteHelpers {
             for (var8Lifetime1 = param1; var8Lifetime1 < var7_intLifetime1; var8Lifetime1++) {
               var9Lifetime1 = DisplayMode.field_c[var8Lifetime1];
               var10Lifetime1 = DisplayMode.field_c[1 + var8Lifetime1];
-              if (LoginMethodCookie.a(var9Lifetime1, param4, -24153, var10Lifetime1)) {
+              if (LoginMethodCookie.rankingEntryPrecedes(var9Lifetime1, param4, -24153, var10Lifetime1)) {
                 DisplayMode.field_c[var8Lifetime1] = var10Lifetime1;
                 DisplayMode.field_c[var8Lifetime1 + 1] = var9Lifetime1;
               }

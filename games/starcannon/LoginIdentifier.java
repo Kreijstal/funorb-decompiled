@@ -43,7 +43,7 @@ final class LoginIdentifier {
     }
 
     final static void a(boolean param0, int param1) {
-        IntrusiveDequeIterator.a(false, param0, param1 ^ 2);
+        IntrusiveDequeIterator.openAccountLoginPanel(false, param0, param1 ^ 2);
         if (param1 != 0) {
           LoginIdentifier.isFirstReflectionCheckReady(-10);
         }

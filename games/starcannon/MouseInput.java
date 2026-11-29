@@ -140,7 +140,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         }
     }
 
-    final static void a(int param0, PacketBuffer param1, PlatformTaskDispatcher param2, boolean param3) {
+    final static void decodeAndQueueReflectionCheck(int param0, PacketBuffer param1, PlatformTaskDispatcher param2, boolean param3) {
         try {
           int var5 = 0;
           int var11_int = 0;
@@ -298,7 +298,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isOfflineMode(int param0) {
         if (param0 <= 31) {
           return true;
         }
@@ -318,7 +318,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final static ContactListEntry a(String param0, int param1) {
+    final static ContactListEntry findContactByName(String param0, int param1) {
         String var2 = null;
         ContactListEntry var3 = null;
         String var4 = null;
@@ -338,7 +338,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             return null;
           }
           var6 = (CharSequence) ((Object) param0);
-          var2 = CheckBoxRenderer.a(114, var6);
+          var2 = CheckBoxRenderer.normalizeAccountName(114, var6);
           if (var2 == null) {
             var2 = param0;
           }
@@ -349,7 +349,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           }
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_kb);
-            var4 = CheckBoxRenderer.a(117, var7);
+            var4 = CheckBoxRenderer.normalizeAccountName(117, var7);
             if (var4 == null) {
               var4 = var3.field_kb;
             }

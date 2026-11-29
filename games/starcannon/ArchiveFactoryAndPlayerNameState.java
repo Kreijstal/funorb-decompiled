@@ -17,7 +17,7 @@ final class ArchiveFactoryAndPlayerNameState {
         field_b = null;
     }
 
-    final static ResourceArchive a(boolean param0, boolean param1, int param2, int param3, boolean param4, boolean param5) {
+    final static ResourceArchive createResourceArchive(boolean param0, boolean param1, int param2, int param3, boolean param4, boolean param5) {
         try {
           Object var6 = null;
           Object var7 = null;
@@ -70,12 +70,12 @@ final class ArchiveFactoryAndPlayerNameState {
         AccountIdentifierAndBytePoolState.field_i = RichTextLayout.field_p.readString(-104);
         if (param0 == 12000) {
           var3 = (CharSequence) ((Object) AccountIdentifierAndBytePoolState.field_i);
-          IntrusiveDequeIterator.field_e = CheckBoxRenderer.a(param0 - 11877, var3);
+          IntrusiveDequeIterator.field_e = CheckBoxRenderer.normalizeAccountName(param0 - 11877, var3);
           return;
         }
         field_b = (String[]) null;
         CharSequence var2 = (CharSequence) ((Object) AccountIdentifierAndBytePoolState.field_i);
-        IntrusiveDequeIterator.field_e = CheckBoxRenderer.a(param0 - 11877, var2);
+        IntrusiveDequeIterator.field_e = CheckBoxRenderer.normalizeAccountName(param0 - 11877, var2);
     }
 
     static {

@@ -74,8 +74,8 @@ final class BenefitsScreenResources {
             SpriteState.field_z = DequeWidgetContainer.loadNamedSprite("benefits", 71, "menu_text", CalendarAndArchiveResources.field_a);
             KeyboardInput.field_c = DequeWidgetContainer.loadNamedSprite("benefits", 32, "button_frame", CalendarAndArchiveResources.field_a);
             AccountCreationPhaseAndText.field_b = DequeWidgetContainer.loadNamedSprite("benefits", 123, "arrow", CalendarAndArchiveResources.field_a);
-            HighscoreAndBackdropResources.field_b = (BitmapFont) ((Object) UsernameLoginCredentials.a("benefits", CalendarAndArchiveResources.field_a, "large_font", -1, AccountRequestState.field_a));
-            QuickChatHelpAndProjection.field_d = (BitmapFont) ((Object) UsernameLoginCredentials.a("benefits", CalendarAndArchiveResources.field_a, "small_font", -1, AccountRequestState.field_a));
+            HighscoreAndBackdropResources.field_b = (BitmapFont) ((Object) UsernameLoginCredentials.loadBitmapFontByName("benefits", CalendarAndArchiveResources.field_a, "large_font", -1, AccountRequestState.field_a));
+            QuickChatHelpAndProjection.field_d = (BitmapFont) ((Object) UsernameLoginCredentials.loadBitmapFontByName("benefits", CalendarAndArchiveResources.field_a, "small_font", -1, AccountRequestState.field_a));
             var28 = SoftwareRasterizer.field_a;
             var2 = SoftwareRasterizer.field_j;
             var3 = SoftwareRasterizer.field_f;

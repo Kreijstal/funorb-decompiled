@@ -800,7 +800,7 @@ final class ResourceArchive {
           if (param1 > -57) {
             ResourceArchive.clearStaticReferences(-26);
           }
-          if (!AccountValidationResult.a((byte) -106, param3, param2, param4)) {
+          if (!AccountValidationResult.decodeArchivedSpriteSheet((byte) -106, param3, param2, param4)) {
             return null;
           }
           stackIn_6_0 = SocketConnector.createBitmapFontFromDecodedGlyphs(5, param0.getFile(param3, true, param2));

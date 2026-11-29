@@ -17,7 +17,7 @@ final class LastLoginAndArchiveState {
         field_b = null;
     }
 
-    final static void a(String param0, int param1) {
+    final static void setRequestedDisplayName(String param0, int param1) {
         try {
           RegistrationAndArchiveErrorText.field_c = param0;
           if (param1 != 8192) {
@@ -60,7 +60,7 @@ final class LastLoginAndArchiveState {
               return stackIn_12_0;
             }
             var5 = var3[var4];
-            if (!var5.a(var2, -124)) {
+            if (!var5.matchesLoginMethod(var2, -124)) {
               var4++;
               continue;
             }

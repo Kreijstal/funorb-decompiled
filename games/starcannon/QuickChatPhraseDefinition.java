@@ -121,7 +121,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               }
             }
           } else {
-            this.field_t = UiWidget.a(-46, '<', param0.readString(-50));
+            this.field_t = UiWidget.splitOnCharacter(-46, '<', param0.readString(-50));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

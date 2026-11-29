@@ -41,7 +41,7 @@ final class UsernameAndConfirmationResources {
         RuntimeException var21 = null;
         BitmapFont var22 = null;
         try {
-          ClientErrorReportingAndSignupText.a(param14, param18, param5, param11, param0, new HighscoreAndBackdropResources(param17), param10, param8, param9, param7, new HighscoreAndBackdropResources(param16), param2, new HighscoreAndBackdropResources(param13), (byte) -11, param4, param12, param1, param6, param15, param20, param19);
+          ClientErrorReportingAndSignupText.configureInterfaceTheme(param14, param18, param5, param11, param0, new HighscoreAndBackdropResources(param17), param10, param8, param9, param7, new HighscoreAndBackdropResources(param16), param2, new HighscoreAndBackdropResources(param13), (byte) -11, param4, param12, param1, param6, param15, param20, param19);
           if (param3 != 31944) {
             var22 = (BitmapFont) null;
             UsernameAndConfirmationResources.a(99, 83, 77, -44, -89, -63, -125, 91, -84, -62, 14, (BitmapFont) null, 39, (Sprite[]) null, 86, -46, (Sprite[]) null, (Sprite[]) null, (BitmapFont) null, -10, -23);

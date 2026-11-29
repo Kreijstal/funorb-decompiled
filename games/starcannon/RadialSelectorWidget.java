@@ -24,7 +24,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         field_D = (boolean[]) null;
     }
 
-    final static void a(HighscoreAndBackdropResources param0, int param1, int param2, boolean param3) {
+    final static void configureDialogFrameStyle(HighscoreAndBackdropResources param0, int param1, int param2, boolean param3) {
         try {
           FullscreenFocusCanvas.field_g = param1;
           AccountMenuAndOfferState.field_c = param0;
@@ -72,7 +72,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           var3 = var9;
           if (param0) {
             var7 = (HighscoreAndBackdropResources) null;
-            RadialSelectorWidget.a((HighscoreAndBackdropResources) null, 30, 44, true);
+            RadialSelectorWidget.configureDialogFrameStyle((HighscoreAndBackdropResources) null, 30, 44, true);
           }
           var4 = new DisplayMode[var10.length >> 2];
           for (var5 = 0; var4.length > var5; var5++) {

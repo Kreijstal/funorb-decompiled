@@ -24,7 +24,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static void a(byte param0, ChatRecordAndNameSuggestionText param1) {
+    final static void appendChatHistory(byte param0, ChatRecordAndNameSuggestionText param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;
@@ -48,7 +48,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           }
           if (param0 < 34) {
             var6 = (ChatRecordAndNameSuggestionText) null;
-            ImageProducerRasterBuffer.a((byte) 71, (ChatRecordAndNameSuggestionText) null);
+            ImageProducerRasterBuffer.appendChatHistory((byte) 71, (ChatRecordAndNameSuggestionText) null);
           }
           for (var2_intLifetime1 = 0; var2_intLifetime1 < EmailValidationAndDialogState.field_b; var2_intLifetime1++) {
             if (param1.field_q == ProgressDialog.field_bb[var2_intLifetime1].field_q) {
@@ -198,7 +198,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
     ImageProducerRasterBuffer() {
     }
 
-    final static int a(byte param0) {
+    final static int pollAccountDialogInputResult(byte param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int stackIn_6_0 = 0;
@@ -215,7 +215,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           }
           if (AccountNameNormalization.field_a != -1) {
             var1_int = AccountNameNormalization.field_a;
-            GraphicsAndResumeMenuLabels.a(-1, param0 + 78);
+            GraphicsAndResumeMenuLabels.setAccountDialogResult(-1, param0 + 78);
             stackIn_6_0 = var1_int;
             return stackIn_6_0;
           }

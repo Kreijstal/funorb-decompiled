@@ -22,7 +22,7 @@ class DualLinkNode extends IntrusiveNode {
         return new String(var6);
     }
 
-    final static String a(int param0, byte[] param1) {
+    final static String decodeCp1252Bytes(int param0, byte[] param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -57,7 +57,7 @@ class DualLinkNode extends IntrusiveNode {
         field_h = null;
     }
 
-    final static Sprite c(byte param0) {
+    final static Sprite createFirstDecodedRgbSprite(byte param0) {
         int var4_int = 0;
         int var5 = StarCannon.field_A;
         int var1 = AsyncUrlDownload.field_d[0] * CheckBoxWidget.field_C[0];

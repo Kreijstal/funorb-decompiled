@@ -202,7 +202,7 @@ final class HyperlinkRendererAndOfferParameters implements WidgetRenderer {
               decompiledFrameRemainder0 = false;
             }
             else {
-              ClientErrorReportingAndSignupText.a((Throwable) null, "LR1: " + SocketConnector.formatIncomingPacketDiagnostic(59), (byte) 85);
+              ClientErrorReportingAndSignupText.reportClientError((Throwable) null, "LR1: " + SocketConnector.formatIncomingPacketDiagnostic(59), (byte) 85);
               SignupAndLowGraphicsResources.a((byte) 27);
             }
           }

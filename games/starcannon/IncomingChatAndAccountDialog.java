@@ -77,7 +77,7 @@ final class IncomingChatAndAccountDialog {
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
-          ClientErrorReportingAndSignupText.a((Throwable) ((Object) var6), "CC1", (byte) 81);
+          ClientErrorReportingAndSignupText.reportClientError((Throwable) ((Object) var6), "CC1", (byte) 81);
           RichTextLayout.field_o = null;
           EmailLoginCredentials.field_e = null;
           return new ChatRecordAndNameSuggestionText(param1);

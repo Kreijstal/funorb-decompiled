@@ -188,7 +188,7 @@ final class MenuScreen {
                 stackIn_89_1 = false;
                 stackIn_90_2 = (BitPacketBuffer.field_k != 0);
                 stackIn_93_3 = (ValidationStatusIcon.field_H != 0);
-                var8Lifetime1 = ((BinaryBitmapFont) (Object) stackIn_89_0).stringWidth(IntHashTable.a(stackIn_89_1, stackIn_90_2, stackIn_93_3, false)) + 10;
+                var8Lifetime1 = ((BinaryBitmapFont) (Object) stackIn_89_0).stringWidth(IntHashTable.getDiscardResultsSuffix(stackIn_89_1, stackIn_90_2, stackIn_93_3, false)) + 10;
                 if ((320 - (var8Lifetime1 >> 1)) < var4Lifetime1) {
                   var4Lifetime1 = 320 - (var8Lifetime1 >> 1);
                 }
@@ -224,7 +224,7 @@ final class MenuScreen {
           if (var6 > 115) {
             var6 = 115;
           }
-          if (MouseInput.a(108)) {
+          if (MouseInput.isOfflineMode(108)) {
             var8Lifetime1 = DropTargetWidgetContainer.field_y.stringWidth(MenuSelectionInput.field_g);
             if (-5 - (var8Lifetime1 >> 1) + 320 < var4Lifetime1) {
               var4Lifetime1 = -(var8Lifetime1 >> 1) + 320 - 5;
@@ -275,7 +275,7 @@ final class MenuScreen {
                 stackIn_119_1 = false;
                 stackIn_120_2 = (BitPacketBuffer.field_k != 0);
                 stackIn_123_3 = (ValidationStatusIcon.field_H != 0);
-                ((BinaryBitmapFont) (Object) stackIn_119_0).drawCentred(IntHashTable.a(stackIn_119_1, stackIn_120_2, stackIn_123_3, false), 320, var12Lifetime1 * 4 + var11Lifetime1 + 48, 65535, -1);
+                ((BinaryBitmapFont) (Object) stackIn_119_0).drawCentred(IntHashTable.getDiscardResultsSuffix(stackIn_119_1, stackIn_120_2, stackIn_123_3, false), 320, var12Lifetime1 * 4 + var11Lifetime1 + 48, 65535, -1);
               }
               decompiledFrameRemainder0 = false;
             }
@@ -432,7 +432,7 @@ final class MenuScreen {
         int var4;
         var4 = StarCannon.field_A;
         if (this.field_f == 2 &&
-          !MouseInput.a(47)) {
+          !MouseInput.isOfflineMode(47)) {
           if (MeshVertexData.field_B == 96) {
             if (this.field_e.field_k > 0) {
               if (3 != this.field_e.field_k) {
@@ -508,7 +508,7 @@ final class MenuScreen {
     private final int getMenuItemLeft(byte param0, int param1) {
         int var3;
         if (this.field_f == 2 &&
-          !MouseInput.a(108)) {
+          !MouseInput.isOfflineMode(108)) {
           return this.getMenuItemRight(true, param1) - (-KeyboardAndBackdropState.field_c[this.field_f] + AccountTextComparisonAndLayout.field_c[this.field_f]);
         }
         if (this.field_f == 3) {
@@ -644,7 +644,7 @@ final class MenuScreen {
         var9 = StarCannon.field_A;
         if (!param2) {
           var10 = (ResourceArchive) null;
-          MenuScreen.a(37, (ResourceArchive) null, (byte) 99, -66);
+          MenuScreen.loadIndexedSpriteById(37, (ResourceArchive) null, (byte) 99, -66);
         }
         regionExit1: {
           var4 = LoginAndLeaderboardMenuState.field_c[this.field_f][param0];
@@ -653,32 +653,32 @@ final class MenuScreen {
             if (var5 != 1) {
               if (var5 == 5) {
                 if (this.field_e.isActivationRequested(-84)) {
-                  UsernameLoginCredentials.a(-116, 0, param1);
-                  LoginMethodCookie.a(255, 12, 0, 12, 50);
+                  UsernameLoginCredentials.transitionToMenu(-116, 0, param1);
+                  LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
                 }
               } else {
                 if (var5 != 16) {
                   if (var5 == 14) {
                     if (!(!this.field_e.isActivationRequested(-84))) {
-                      UsernameLoginCredentials.a(-123, 4, param1);
+                      UsernameLoginCredentials.transitionToMenu(-123, 4, param1);
                       ProgressDialog.field_cb = this.field_f;
-                      LoginMethodCookie.a(255, 12, 0, 12, 50);
+                      LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
                     }
                     break regionExit1;
                   }
                   if (var5 == 3) {
                     if (!(!this.field_e.isActivationRequested(-84))) {
                       AccountIdentifierAndBytePoolState.field_k = 0;
-                      UsernameLoginCredentials.a(-112, 3, param1);
+                      UsernameLoginCredentials.transitionToMenu(-112, 3, param1);
                       ProgressDialog.field_cb = this.field_f;
-                      LoginMethodCookie.a(255, 12, 0, 12, 50);
+                      LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
                     }
                     break regionExit1;
                   }
                   if (var5 == 6) {
                     if (this.field_e.isActivationRequested(-84)) {
-                      UsernameLoginCredentials.a(-103, ProgressDialog.field_cb, param1);
-                      LoginMethodCookie.a(255, 12, 0, 12, 50);
+                      UsernameLoginCredentials.transitionToMenu(-103, ProgressDialog.field_cb, param1);
+                      LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
                     }
                   } else {
                     if (var5 != 2) {
@@ -688,14 +688,14 @@ final class MenuScreen {
                           if (WhirlpoolHasher.field_l == 3) {
                             WhirlpoolHasher.field_l = 0;
                           }
-                          LoginMethodCookie.a(255, 12, 0, 12, 50);
+                          LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
                         }
                         if (this.field_e.isPreviousOptionRequested(-18433)) {
                           WhirlpoolHasher.field_l = WhirlpoolHasher.field_l - 1;
                           if (WhirlpoolHasher.field_l == -1) {
                             WhirlpoolHasher.field_l = 2;
                           }
-                          LoginMethodCookie.a(255, 12, 0, 12, 50);
+                          LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
                         }
                       } else {
                         if (var5 == 20) {
@@ -704,14 +704,14 @@ final class MenuScreen {
                             if (3 == FullscreenFocusCanvas.field_d) {
                               FullscreenFocusCanvas.field_d = 0;
                             }
-                            LoginMethodCookie.a(255, 12, 0, 12, 50);
+                            LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
                           }
                           if (!(!this.field_e.isPreviousOptionRequested(-18433))) {
                             FullscreenFocusCanvas.field_d = FullscreenFocusCanvas.field_d - 1;
                             if (FullscreenFocusCanvas.field_d == -1) {
                               FullscreenFocusCanvas.field_d = 2;
                             }
-                            LoginMethodCookie.a(255, 12, 0, 12, 50);
+                            LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
                           }
                           break regionExit1;
                         }
@@ -750,7 +750,7 @@ final class MenuScreen {
                             }
                           }
                           if (~var5 != ~LogoMeshAndSoftwareDrawing.field_g) {
-                            LoginMethodCookie.a(255, 12, 0, 12, 50);
+                            LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
                           }
                         } else {
                           if (13 == var5) {
@@ -800,7 +800,7 @@ final class MenuScreen {
                               } else {
                                 PendingHighscoreSubmission.a(0);
                               }
-                              LoginMethodCookie.a(255, 12, 0, 12, 50);
+                              LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
                             }
                           } else {
                             switch (var5) {
@@ -820,38 +820,38 @@ final class MenuScreen {
                                     DisplayMode.field_k.removeChildStream(AccountCreationResultPanel.field_tb);
                                     AccountCreationResultPanel.field_tb = null;
                                   }
-                                  LoginMethodCookie.a(FullscreenCountdownAndTooltipState.field_l, 12, 0, 12, 50);
+                                  LoginMethodCookie.playSoundEffect(FullscreenCountdownAndTooltipState.field_l, 12, 0, 12, 50);
                                 }
                                 DraggableWidgetContainer.field_C = 0;
-                                UsernameLoginCredentials.a(-116, -1, param1);
-                                LoginMethodCookie.a(255, 12, 0, 12, 50);
+                                UsernameLoginCredentials.transitionToMenu(-116, -1, param1);
+                                LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
                                 break;
                               case 9:
                                 if (!this.field_e.isActivationRequested(-84)) {
                                   break;
                                 }
                                 RasterAndIndexedSpriteHelpers.field_a = 1;
-                                LoginMethodCookie.a(255, 12, 0, 12, 50);
+                                LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
                                 break;
                               case 10:
                                 if (!this.field_e.isActivationRequested(-84)) {
                                   break;
                                 }
                                 RasterAndIndexedSpriteHelpers.field_a = 2;
-                                LoginMethodCookie.a(255, 12, 0, 12, 50);
+                                LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
                                 break;
                               case 17:
                                 if (this.field_e.isActivationRequested(-84) &&
                                   this.isMenuItemEnabled((byte) -118, param0)) {
                                   AccountIdentifierAndBytePoolState.field_k = AccountIdentifierAndBytePoolState.field_k - 1;
-                                  LoginMethodCookie.a(255, 12, 0, 12, 50);
+                                  LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
                                 }
                                 break;
                               case 18:
                                 if (this.field_e.isActivationRequested(-84) &&
                                   this.isMenuItemEnabled((byte) -103, param0)) {
                                   AccountIdentifierAndBytePoolState.field_k = AccountIdentifierAndBytePoolState.field_k + 1;
-                                  LoginMethodCookie.a(255, 12, 0, 12, 50);
+                                  LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
                                 }
                                 break;
                               case 11:
@@ -862,7 +862,7 @@ final class MenuScreen {
                                   PendingHighscoreSubmission.a(0);
                                 }
                                 TextLineMetrics.openQuitPage(DelayedPacketAndLoginHelpers.getActiveApplet(113), 337033697);
-                                LoginMethodCookie.a(255, 12, 0, 12, 50);
+                                LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
                                 break;
                               default:
                                 break;
@@ -872,7 +872,7 @@ final class MenuScreen {
                                     PendingHighscoreSubmission.a(0);
                                   }
                                   LoginScreenState.openSubscriptionPage(false, DelayedPacketAndLoginHelpers.getActiveApplet(94));
-                                  LoginMethodCookie.a(255, 12, 0, 12, 50);
+                                  LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
                                 }
                                 break;
                               case 15:
@@ -885,13 +885,13 @@ final class MenuScreen {
                                   } else {
                                     PendingRankingTableRequest.a(this.field_f, (byte) 60, this.field_f);
                                   }
-                                  LoginMethodCookie.a(255, 12, 0, 12, 50);
+                                  LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
                                 }
                                 break;
                               case 8:
                                 if (this.field_e.isActivationRequested(-84)) {
                                   RasterAndIndexedSpriteHelpers.field_a = 0;
-                                  LoginMethodCookie.a(255, 12, 0, 12, 50);
+                                  LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
                                 }
                                 break;
                             }
@@ -900,39 +900,39 @@ final class MenuScreen {
                       }
                     } else {
                       if (this.field_e.isActivationRequested(-84)) {
-                        UsernameLoginCredentials.a(-117, 2, param1);
-                        LoginMethodCookie.a(255, 12, 0, 12, 50);
+                        UsernameLoginCredentials.transitionToMenu(-117, 2, param1);
+                        LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
                       }
                     }
                   }
                 } else {
                   if (this.field_e.isActivationRequested(-84)) {
-                    UsernameLoginCredentials.a(-98, 7, param1);
+                    UsernameLoginCredentials.transitionToMenu(-98, 7, param1);
                     DirectByteStorage.a(0, true);
                     ValidationStatusIcon.field_H = 0;
                     BenefitsScreenResources.field_c = 0;
                     SecondaryNodeDeque.field_e.clear(23505);
                     PasswordErrorAndFrameResources.field_a.clear(23505);
-                    LoginMethodCookie.a(255, 12, 0, 12, 50);
+                    LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
                   }
                 }
               }
             } else {
               if (this.field_e.isActivationRequested(-84)) {
-                UsernameLoginCredentials.a(-126, -1, param1);
+                UsernameLoginCredentials.transitionToMenu(-126, -1, param1);
                 stackIn_72_0 = (AccountMenuAndOfferState.field_d > 0) ? 0 : 7;
                 ProgressDialog.field_cb = stackIn_72_0;
                 if (ProgressDialog.field_cb == 7) {
                   DirectByteStorage.a(0, true);
                 }
-                LoginMethodCookie.a(255, 12, 0, 12, 50);
+                LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
               }
             }
           } else {
             if (this.field_e.isActivationRequested(-84)) {
               LoadingTextAndAchievementArtwork.field_a = null;
               StartupAndTriangleRenderingSupport.field_f = null;
-              UsernameLoginCredentials.a(-98, -1, param1);
+              UsernameLoginCredentials.transitionToMenu(-98, -1, param1);
               stackIn_42_0 = (AccountMenuAndOfferState.field_d <= 0) ? 7 : 0;
               ProgressDialog.field_cb = stackIn_42_0;
               if (ProgressDialog.field_cb == 7) {
@@ -1007,7 +1007,7 @@ final class MenuScreen {
                 ArchiveProvider.field_f.addListener(ResizableModalDialog.field_P);
                 ResizableModalDialog.field_P.a(ByteArrayPoolSupport.field_b);
               }
-              LoginMethodCookie.a(255, 12, 0, 12, 50);
+              LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
             }
           }
         }
@@ -1155,7 +1155,7 @@ final class MenuScreen {
           }
           return;
         }
-        if (!MouseInput.a(33)) {
+        if (!MouseInput.isOfflineMode(33)) {
           DropTargetWidgetContainer.field_y.drawCentred(DisplayMode.field_a, 320, 247 + DropTargetWidgetContainer.field_y.field_p * 5, 65535, -1);
         } else {
           DropTargetWidgetContainer.field_y.drawCentred(DisplayMode.field_a, 320, DropTargetWidgetContainer.field_y.field_p * 4 + 247, 65535, -1);
@@ -1191,7 +1191,7 @@ final class MenuScreen {
         int var3;
         int var3Lifetime1;
         if (this.field_f == 2 &&
-          !MouseInput.a(104)) {
+          !MouseInput.isOfflineMode(104)) {
           if (param1 == 3) {
             param1 = 2;
           }
@@ -1212,7 +1212,7 @@ final class MenuScreen {
           this.updateMenuInput(14);
         }
         if (this.field_f == 4 &&
-          MouseInput.a(40) &&
+          MouseInput.isOfflineMode(40) &&
           param1 == 0) {
           return -10 + AccountTextComparisonAndLayout.field_c[this.field_f];
         }
@@ -1227,7 +1227,7 @@ final class MenuScreen {
         return 630 - AccountTextComparisonAndLayout.field_c[this.field_f] - PowerupDescriptionsAndTypes.field_b.stringWidth(LoginMethodCookie.field_c[LoginAndLeaderboardMenuState.field_c[this.field_f][param1]]);
     }
 
-    final static IndexedSprite a(int param0, ResourceArchive param1, byte param2, int param3) {
+    final static IndexedSprite loadIndexedSpriteById(int param0, ResourceArchive param1, byte param2, int param3) {
         RuntimeException var4 = null;
         IndexedSprite stackIn_5_0 = null;
         IndexedSprite stackIn_7_0 = null;
@@ -1236,7 +1236,7 @@ final class MenuScreen {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!AccountValidationResult.a((byte) -82, param0, param3, param1)) {
+          if (!AccountValidationResult.decodeArchivedSpriteSheet((byte) -82, param0, param3, param1)) {
             return null;
           }
           if (param2 == 64) {
@@ -1288,7 +1288,7 @@ final class MenuScreen {
 
     private final int getMenuItemTop(byte param0, int param1) {
         if (this.field_f == 2 &&
-          !MouseInput.a(60)) {
+          !MouseInput.isOfflineMode(60)) {
           if (param1 < 3) {
             return TooltipAndIndexedSpriteSupport.field_a[this.field_f];
           }
@@ -1366,7 +1366,7 @@ final class MenuScreen {
           return;
         }
         regionExit1: {
-          if (!MouseInput.a(73)) {
+          if (!MouseInput.isOfflineMode(73)) {
             if (LoadingTextAndAchievementArtwork.field_a == null) {
               LoadingTextAndAchievementArtwork.field_a = DisplayNameSelectionPanel.b(3, 1, 1, -84, 10);
             }
@@ -1436,7 +1436,7 @@ final class MenuScreen {
         }
         var4 = 120 - (-var16.field_p - 100);
         var16.drawCentred(var3, 330, var4, 33023, -1);
-        if (MouseInput.a(89)) {
+        if (MouseInput.isOfflineMode(89)) {
           var16.drawCentred(MenuSelectionInput.field_g, 320, 140 + var16.field_p + 120, 33023, -1);
         } else {
           var16.drawParagraph(ReflectionCheckRequest.field_u, this.getMenuItemRight(true, 0), TooltipAndIndexedSpriteSupport.field_a[this.field_f] + HuffmanDecoder.field_c[this.field_f], -AccountTextComparisonAndLayout.field_c[this.field_f] + (620 - KeyboardAndBackdropState.field_c[this.field_f]), 1000, 16777215, -1, 1, 0, var16.field_p + var16.field_q);
@@ -1459,10 +1459,10 @@ final class MenuScreen {
             LoginScreenState.openSubscriptionPage(false, DelayedPacketAndLoginHelpers.getActiveApplet(94));
           }
           if (var2 == 1) {
-            UsernameLoginCredentials.a(-102, 0, false);
+            UsernameLoginCredentials.transitionToMenu(-102, 0, false);
           }
           if (var2 == 2) {
-            UsernameLoginCredentials.a(param0 ^ -109, 0, true);
+            UsernameLoginCredentials.transitionToMenu(param0 ^ -109, 0, true);
           }
         }
         while (LabeledWidgetContainer.e((byte) -81)) {
@@ -1477,7 +1477,7 @@ final class MenuScreen {
             continue;
           }
           if (this.field_f == 1) {
-            UsernameLoginCredentials.a(-107, -1, false);
+            UsernameLoginCredentials.transitionToMenu(-107, -1, false);
             stackIn_21_0 = (AccountMenuAndOfferState.field_d <= 0) ? 7 : 0;
             ProgressDialog.field_cb = stackIn_21_0;
             if (ProgressDialog.field_cb != 7) {
@@ -1492,7 +1492,7 @@ final class MenuScreen {
           if (this.field_f == 7) {
             continue;
           }
-          UsernameLoginCredentials.a(param0 - 128, ProgressDialog.field_cb, false);
+          UsernameLoginCredentials.transitionToMenu(param0 - 128, ProgressDialog.field_cb, false);
         }
         this.field_e.updatePointerSelection(this.findMenuItemAt(LoginPanel.field_B, ResizableModalDialog.field_Q, -24332), this.findMenuItemAt(AgeAndAchievementMenuResources.field_d, PowerupGuideAndOverlaySupport.field_c, -24332), 126);
         stackIn_25_0Lifetime1 = 0;

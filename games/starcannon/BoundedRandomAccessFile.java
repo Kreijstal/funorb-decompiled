@@ -13,7 +13,7 @@ final class BoundedRandomAccessFile {
     private RandomAccessFile field_h;
     static ResourceArchive field_c;
 
-    final static byte[] a(String param0, byte param1) {
+    final static byte[] readLocalizedGameTextBytes(String param0, byte param1) {
         RuntimeException var2 = null;
         byte[] stackIn_2_0 = null;
         byte[] stackIn_4_0 = null;
@@ -61,7 +61,7 @@ final class BoundedRandomAccessFile {
           this.field_h = null;
         }
         if (param0 != 1) {
-          BoundedRandomAccessFile.b(false);
+          BoundedRandomAccessFile.getAccountDisplayName(false);
         }
     }
 
@@ -153,7 +153,7 @@ final class BoundedRandomAccessFile {
             return;
           }
           if (param0 > -93) {
-            BoundedRandomAccessFile.b(false);
+            BoundedRandomAccessFile.getAccountDisplayName(false);
           }
           var4 = var15.readUnsignedByte(7909);
           if (0 != var4) {
@@ -184,7 +184,7 @@ final class BoundedRandomAccessFile {
               var19[0][1 + var10 * 4] = WhirlpoolHasher.field_b[var11];
               var19[0][2 + 4 * var10] = MouseWheelSource.field_f[var11];
               var19[0][4 * var10 + 3] = RichTextWidget.field_G[var11];
-              if (ByteArrayPoolSupport.a(DiskCacheWorker.field_f[var11], 0) &&
+              if (ByteArrayPoolSupport.matchesLocalDisplayName(DiskCacheWorker.field_f[var11], 0) &&
                 0 == WhirlpoolHasher.field_b[var11] + (MouseWheelSource.field_f[var11] + RichTextWidget.field_G[var11])) {
                 var6[0][var10] = null;
                 var10--;
@@ -203,7 +203,7 @@ final class BoundedRandomAccessFile {
               var19[1][1 + 4 * var14] = WhirlpoolHasher.field_b[var11Lifetime1];
               var19[1][2 + 4 * var14] = MouseWheelSource.field_f[var11Lifetime1];
               var19[1][4 * var14 + 3] = RichTextWidget.field_G[var11Lifetime1];
-              if (ByteArrayPoolSupport.a(DiskCacheWorker.field_f[var11Lifetime1], 0) &&
+              if (ByteArrayPoolSupport.matchesLocalDisplayName(DiskCacheWorker.field_f[var11Lifetime1], 0) &&
                 WhirlpoolHasher.field_b[var11Lifetime1] + MouseWheelSource.field_f[var11Lifetime1] + RichTextWidget.field_G[var11Lifetime1] == 0) {
                 var6[1][var14] = null;
                 var14--;
@@ -232,7 +232,7 @@ final class BoundedRandomAccessFile {
         field_c = null;
     }
 
-    final static String b(boolean param0) {
+    final static String getAccountDisplayName(boolean param0) {
         if (AccountIdentifierAndBytePoolState.field_i == null) {
           return "";
         }

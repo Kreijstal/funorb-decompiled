@@ -142,14 +142,14 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             DisplayNameSelectionPanel.clearStaticReferences(false);
           }
           var6 = (CharSequence) ((Object) param1);
-          var2 = CheckBoxRenderer.a(param0 ^ 21, var6);
+          var2 = CheckBoxRenderer.normalizeAccountName(param0 ^ 21, var6);
           if (var2 == null) {
             return null;
           }
           var3 = (ContactListEntry) (StartupAndTriangleRenderingSupport.field_d.getFirstNodeWithMatchingKey((long)var2.hashCode(), 26));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_kb);
-            var4 = CheckBoxRenderer.a(108, var7);
+            var4 = CheckBoxRenderer.normalizeAccountName(108, var7);
             if (var4.equals(var2)) {
               stackIn_19_0 = var3;
               return stackIn_19_0;

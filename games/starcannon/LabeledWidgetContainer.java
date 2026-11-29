@@ -225,7 +225,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             TooltipAndIndexedSpriteSupport.field_a[param0] = 400;
           }
           if (param0 == 2) {
-            if (MouseInput.a(54)) {
+            if (MouseInput.isOfflineMode(54)) {
               TooltipAndIndexedSpriteSupport.field_a[param0] = 360 + HuffmanDecoder.field_c[param0];
               AccountTextComparisonAndLayout.field_c[param0] = 120;
               return;

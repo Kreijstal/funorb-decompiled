@@ -9,7 +9,7 @@ final class GraphicsAndResumeMenuLabels {
     static HuffmanDecoder field_a;
     static long field_c;
 
-    final static void a(int param0, int param1, byte[] param2, int[] param3, int param4) {
+    final static void groupMeshFacesByPriority(int param0, int param1, byte[] param2, int[] param3, int param4) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         byte dupTemp$2 = 0;
@@ -72,7 +72,7 @@ final class GraphicsAndResumeMenuLabels {
         }
     }
 
-    final static void a(PacketBuffer param0, byte param1) {
+    final static void writeClientRandomSeed(PacketBuffer param0, byte param1) {
         try {
           int var4 = 0;
           byte[] var2 = null;
@@ -134,9 +134,9 @@ final class GraphicsAndResumeMenuLabels {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void setAccountDialogResult(int param0, int param1) {
         if (param1 != 0) {
-          GraphicsAndResumeMenuLabels.a(98, 30);
+          GraphicsAndResumeMenuLabels.setAccountDialogResult(98, 30);
         }
         AccountNameNormalization.field_a = param0;
     }
@@ -150,7 +150,7 @@ final class GraphicsAndResumeMenuLabels {
         field_b = null;
     }
 
-    final static short[] a(int param0, short[] param1, int param2, BitPacketBuffer param3) {
+    final static short[] readPackedShortArray(int param0, short[] param1, int param2, BitPacketBuffer param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;

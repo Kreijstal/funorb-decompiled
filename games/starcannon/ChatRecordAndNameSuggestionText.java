@@ -23,7 +23,7 @@ final class ChatRecordAndNameSuggestionText {
     static int field_r;
     static int[] field_l;
 
-    final static byte[] a(int param0, byte[] param1, BitPacketBuffer param2, boolean param3) {
+    final static byte[] readPackedByteArray(int param0, byte[] param1, BitPacketBuffer param2, boolean param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -85,7 +85,7 @@ final class ChatRecordAndNameSuggestionText {
         }
     }
 
-    final static void a(byte param0) {
+    final static void writeReadyReflectionCheckResponses(byte param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
         BitPacketBuffer var1 = null;
@@ -314,7 +314,7 @@ final class ChatRecordAndNameSuggestionText {
           if (TextLayout.field_f != 2) {
             return 0;
           }
-          if (AgeValidator.a((byte) 107, this.field_p)) {
+          if (AgeValidator.hasKnownContactName((byte) 107, this.field_p)) {
             return 1;
           }
           return 0;

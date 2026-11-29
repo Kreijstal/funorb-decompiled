@@ -15,7 +15,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           int var15_int = -85 / ((param5 + 30) / 62);
           Sprite[] var16 = (Sprite[]) null;
           UsernameAndConfirmationResources.a(0, param2, 0, 31944, ClientExceptionSupport.field_a, param12, 480, param7, BufferedSocket.field_m, param1, AccountServiceResult.field_b, param14, param6, param0, param9, param13, (Sprite[]) null, param3, param11, param10, param4);
-          RichTextLayout.a(param8, 480);
+          RichTextLayout.configureFullscreenAndInput(param8, 480);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "qc.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ',' + param10 + ',' + (param11 != null ? "{...}" : "null") + ',' + param12 + ',' + param13 + ',' + (param14 != null ? "{...}" : "null") + ')');
         }
@@ -53,7 +53,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           if (null == param0.field_a) {
           }
-          ImageProducerRasterBuffer.a((byte) 92, param0);
+          ImageProducerRasterBuffer.appendChatHistory((byte) 92, param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -188,7 +188,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               NetworkGameClient.pollIncomingPacketBytes(127, 8)) {
               WeightedCacheEntry.field_o = RichTextLayout.field_p.readLong((byte) 5);
               RichTextLayout.field_p.position = 0;
-              RichTextLayout.a(param3, LoginAndLeaderboardMenuState.field_h, 0, param2, param1);
+              RichTextLayout.writeLoginPacket(param3, LoginAndLeaderboardMenuState.field_h, 0, param2, param1);
               BossMusicAndConnectionState.field_c = DebouncedFieldValidator.field_a;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -248,7 +248,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               }
               AccountIdentifierAndBytePoolState.field_i = RichTextLayout.field_p.readString(-110);
               var11 = (CharSequence) ((Object) AccountIdentifierAndBytePoolState.field_i);
-              IntrusiveDequeIterator.field_e = CheckBoxRenderer.a(param4 ^ -117, var11);
+              IntrusiveDequeIterator.field_e = CheckBoxRenderer.normalizeAccountName(param4 ^ -117, var11);
               RegistrationAgreementPane.field_F = RichTextLayout.field_p.readUnsignedByte(7909);
               BossMusicAndConnectionState.field_c = IncomingChatAndAccountDialog.field_a;
               if (LoginAndLeaderboardMenuState.field_h.getCredentialType((byte) 1) != LoadingTextAndAchievementArtwork.field_d) {

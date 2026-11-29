@@ -73,7 +73,7 @@ final class EventQueueAndGameDataSupport {
               SignupAndLowGraphicsResources.a((byte) 27);
               return;
             }
-            ClientErrorReportingAndSignupText.a((Throwable) null, "A1: " + SocketConnector.formatIncomingPacketDiagnostic(-121), (byte) 74);
+            ClientErrorReportingAndSignupText.reportClientError((Throwable) null, "A1: " + SocketConnector.formatIncomingPacketDiagnostic(-121), (byte) 74);
             SignupAndLowGraphicsResources.a((byte) 27);
           }
           return;
