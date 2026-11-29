@@ -8,7 +8,7 @@ final class PointerAndMeshState {
     static volatile int field_d;
     static boolean[] field_e;
 
-    final static void a(java.awt.Canvas param0, int param1) {
+    final static void drawLoadingProgressToCanvas(java.awt.Canvas param0, int param1) {
         try {
           if (SecondaryLinkDeque.field_e == 11) {
             SpriteGeometry.f(-11);

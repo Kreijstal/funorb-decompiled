@@ -18,7 +18,7 @@ final class AccountAgeAndContactCount {
         EmailFormatValidator.b((byte) -88);
     }
 
-    final static void a(int param0, String param1) {
+    final static void discardCountryListResponse(int param0, String param1) {
         try {
           if (param0 != 564) {
             field_a = (char[]) null;

@@ -110,7 +110,7 @@ class RichTextWidget extends InteractiveWidget {
         field_H = null;
     }
 
-    final static boolean a(int param0) {
+    final static boolean isEmailLoginSelected(int param0) {
         if (param0 != 0) {
           return false;
         }

@@ -176,7 +176,7 @@ final class DialogTransitionPhase {
         return QuickChatPhraseLoader.field_a;
     }
 
-    final static void a(byte param0) {
+    final static void selectLoadingNoticeType(byte param0) {
         if (param0 != -11) {
           DialogTransitionPhase.getLoginPasswordText(64);
         }

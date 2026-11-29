@@ -63,7 +63,7 @@ final class LogoMeshAndViewportState {
         if (param1 == 125) {
           var2 = new AchievementProgressRequest();
           HuffmanDecoder.field_b.addLast(var2, param1 + 27237);
-          GrowableIntArray.b(1, param0);
+          GrowableIntArray.writeAchievementProgressQuery(1, param0);
           return var2;
         }
         return (AchievementProgressRequest) null;

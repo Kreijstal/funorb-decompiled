@@ -48,7 +48,7 @@ class InteractiveWidget extends UiWidget {
         }
     }
 
-    final static boolean a(PlatformTaskDispatcher param0, int param1) {
+    final static boolean isPlatformFullscreenAvailable(PlatformTaskDispatcher param0, int param1) {
         RuntimeException var2 = null;
         PlatformTaskDispatcher var3 = null;
         boolean stackIn_3_0 = false;
@@ -59,7 +59,7 @@ class InteractiveWidget extends UiWidget {
         try {
           if (param1 != -1) {
             var3 = (PlatformTaskDispatcher) null;
-            InteractiveWidget.a((PlatformTaskDispatcher) null, -15);
+            InteractiveWidget.isPlatformFullscreenAvailable((PlatformTaskDispatcher) null, -15);
           }
           stackIn_3_0 = param0.isFullscreenAvailable((byte) -127);
           return stackIn_3_0;
@@ -197,7 +197,7 @@ class InteractiveWidget extends UiWidget {
             return false;
           }
           var6 = (ResourceArchive) null;
-          InteractiveWidget.a((ResourceArchive) null, -100, -63, -51);
+          InteractiveWidget.loadRgbSpriteFramesById((ResourceArchive) null, -100, -63, -51);
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -280,7 +280,7 @@ class InteractiveWidget extends UiWidget {
         }
     }
 
-    final static RgbSprite[] a(ResourceArchive param0, int param1, int param2, int param3) {
+    final static RgbSprite[] loadRgbSpriteFramesById(ResourceArchive param0, int param1, int param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;

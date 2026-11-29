@@ -25,7 +25,7 @@ final class LoginAndSoundState extends AccountResponseAndChatArchive {
         }
     }
 
-    final static String a(CharSequence param0, byte param1) {
+    final static String normalizeAsciiAccountIdentifier(CharSequence param0, byte param1) {
         int var4 = 0;
         int var2_int = 0;
         char[] var3 = null;
@@ -48,7 +48,7 @@ final class LoginAndSoundState extends AccountResponseAndChatArchive {
           }
           if (param1 != -128) {
             var7 = (CharSequence) null;
-            LoginAndSoundState.a((CharSequence) null, (byte) 31);
+            LoginAndSoundState.normalizeAsciiAccountIdentifier((CharSequence) null, (byte) 31);
           }
           var9 = new char[var2_int];
           var8 = var9;

@@ -159,11 +159,11 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               AccountRequestText.showAccountCreationForm(false);
             } else {
               if (param3 == this.field_G) {
-                StartupMusicState.a(4);
+                StartupMusicState.showLoadingProgressWithNoticeType(4);
               }
             }
           } else {
-            RichTextLayout.c(0);
+            RichTextLayout.reopenEmptyAccountLoginForm(0);
           }
           var6_int = 59 % ((param1 + 62) / 32);
           return;

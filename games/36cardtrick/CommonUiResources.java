@@ -65,7 +65,7 @@ final class CommonUiResources {
           QuickChatPhraseDefinition.field_p = (BitmapFont) ((Object) NanoFrameTimer.loadSpriteFontByName("commonui", param2, false, "arezzo14bold", param1));
           var17 = new RgbSprite(param0.getFileByName((byte) 7, "", "button.gif"), (java.awt.Component) ((Object) MarkerSliderRenderer.field_c));
           MenuSelectionState.loadIndexedSpriteByName("dropdown", param1, "commonui", 105);
-          var5 = UiWidget.a("screen_options", "commonui", (byte) 98, param1);
+          var5 = UiWidget.loadIndexedSpriteFramesByName("screen_options", "commonui", (byte) 98, param1);
           PlayerNameAndInterfaceText.field_d = new IndexedSprite[4];
           LeaderboardModeAndSpriteResources.field_b = new IndexedSprite[4];
           LinkButtonRenderer.field_d = new IndexedSprite[4];

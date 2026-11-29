@@ -9,7 +9,7 @@ final class DisplayMode {
     int field_d;
     int field_a;
 
-    final static boolean a(byte param0) {
+    final static boolean isActiveAppletStartupMarkerSet(byte param0) {
         if (param0 > -6) {
           DisplayMode.pollGameSocketConnection(122, false);
           return RegistrationAgreementPane.isAppletStartupMarkerSet(PasswordValidator.getActiveApplet(-122), (byte) -98);
@@ -51,7 +51,7 @@ final class DisplayMode {
               SectorCacheStore.field_f = stackIn_13_0;
               IncomingMessageAndDiscardPrompts.field_a = stackIn_13_0;
               ClientRequestAndOverlayState.field_b = ByteArrayStore.field_a;
-              AccountScreenAndDateResources.a(NetworkArchiveRequest.field_r, false, MouseInputHandler.field_d, AwtRasterBuffer.field_g, InheritableRenderProperties.field_t);
+              AccountScreenAndDateResources.writeClientHandshakePreamble(NetworkArchiveRequest.field_r, false, MouseInputHandler.field_d, AwtRasterBuffer.field_g, InheritableRenderProperties.field_t);
               LoginCredentialType.flushOutgoingGamePackets((byte) -36, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

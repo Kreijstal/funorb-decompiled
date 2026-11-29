@@ -4,7 +4,7 @@
 final class LeaderboardResponseHandler {
     static RgbSprite field_a;
 
-    public static void a(int param0) {
+    public static void clearDeclaredStaticReferences(int param0) {
         if (param0 != -663255224) {
           String var2 = (String) null;
           LeaderboardResponseHandler.passesPasswordRestrictions((String) null, 6, (String) null);
@@ -108,7 +108,7 @@ final class LeaderboardResponseHandler {
           if (SoundPlaybackNode.containsTextOrReverse(param0, -123, param2)) {
             return false;
           }
-          if (ArchiveRequest.a(param2, (byte) -115, param0)) {
+          if (ArchiveRequest.containsNameOrReverseWithoutUnderscores(param2, (byte) -115, param0)) {
             return false;
           }
           if (!DequeWidgetContainer.containsNameOrReverseWithoutUnderscores(param2, param0, -1)) {

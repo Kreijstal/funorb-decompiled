@@ -192,7 +192,7 @@ class OutlinedTextWidgetRenderer extends DefaultTextWidgetRenderer {
         super(param0, 4, 2, 2, 2, param1, -1, 0, 1, param0.field_s, -1, 2147483647, false);
     }
 
-    final static void b(byte param0) {
+    final static void clearGlobalKeyboardInputHandler(byte param0) {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;
@@ -240,7 +240,7 @@ class OutlinedTextWidgetRenderer extends DefaultTextWidgetRenderer {
           try {
             if (false) throw (IOException) null;
             if (var2_int >= 0 &&
-              AccountUiSupport.a((byte) 79) <= 30000L) {
+              AccountUiSupport.getAccountRequestElapsedMillis((byte) 79) <= 30000L) {
               return false;
             }
             GameConnectionCleanup.closeGameConnection((byte) -126);
@@ -258,13 +258,13 @@ class OutlinedTextWidgetRenderer extends DefaultTextWidgetRenderer {
     public static void clearDeclaredStaticReferences(int param0) {
         field_r = null;
         if (param0 != 19017) {
-          OutlinedTextWidgetRenderer.b((byte) -25);
+          OutlinedTextWidgetRenderer.clearGlobalKeyboardInputHandler((byte) -25);
         }
     }
 
     final static void a(int param0, int param1, int param2, int param3, int param4, RgbSprite[] param5, int param6, BitmapFont param7, int param8, RgbSprite[] param9, int param10) {
         try {
-          RankingAndAccountDialogSupport.a(31668);
+          RankingAndAccountDialogSupport.refreshLoginScreenForReconnect(31668);
           if (param2 != -250) {
             OutlinedTextWidgetRenderer.clearDeclaredStaticReferences(-3);
           }

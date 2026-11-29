@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class AccountUiSupport {
-    final static void a(int param0, int param1, int param2, int param3, RgbSprite[] param4, int param5, int param6, int param7, int param8, BitmapFont param9, RgbSprite[] param10, int param11, boolean param12, boolean param13, BitmapFont param14) {
+    final static void configureAccountUiTheme(int param0, int param1, int param2, int param3, RgbSprite[] param4, int param5, int param6, int param7, int param8, BitmapFont param9, RgbSprite[] param10, int param11, boolean param12, boolean param13, BitmapFont param14) {
         try {
           RgbSprite[] var16 = (RgbSprite[]) null;
           ProgressMessageDialog.configureMenuThemeFromSprites(param14, param5, param2, 0, (byte) -120, ProgressMessageDialog.field_jb, param3, param6, 0, param0, 480, (RgbSprite[]) null, param1, param10, param8, param11, param9, PlayerStatsRequestQueue.field_a, param7, CommonUiResources.field_b, param4);
@@ -124,7 +124,7 @@ final class AccountUiSupport {
         }
     }
 
-    final static long a(byte param0) {
+    final static long getAccountRequestElapsedMillis(byte param0) {
         if (param0 != 79) {
           return 102L;
         }
@@ -151,7 +151,7 @@ final class AccountUiSupport {
     final static void initializeDialogHost(int param0) {
         SharedUiTheme.field_a = TextFieldValidator.getSharedUiTheme(true);
         DialogAndTextResources.field_c = new ModalDialogHost();
-        AccountScreenAndDateResources.a(true, (byte) -2, true);
+        AccountScreenAndDateResources.openLoginDialogWithoutPrefill(true, (byte) -2, true);
         if (param0 != 0) {
           String var2 = (String) null;
           AccountUiSupport.setOptionalLoginText(27, (String) null);

@@ -44,7 +44,7 @@ final class LeaderboardSubmissionAndLabels {
             return stackIn_2_0;
           }
           PendingScoreSubmissions.field_b.addLast(var9, 27362);
-          ContactListEntry.a(var9, 3298, param8);
+          ContactListEntry.writeHighscoreSubmission(var9, 3298, param8);
           stackIn_4_0 = var9;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

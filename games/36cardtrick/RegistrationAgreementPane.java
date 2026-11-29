@@ -167,7 +167,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           if (param3 != this.field_F) {
             return;
           }
-          SecondaryNodeDequeIterator.a((byte) 126);
+          SecondaryNodeDequeIterator.beginLoginWithCreatedAccount((byte) 126);
           this.field_K.closeDialog(50);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

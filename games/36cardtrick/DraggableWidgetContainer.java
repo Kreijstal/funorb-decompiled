@@ -315,7 +315,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static ResourceArchive a(boolean param0, int param1, int param2, boolean param3, int param4) {
+    final static ResourceArchive createConfiguredResourceArchive(boolean param0, int param1, int param2, boolean param3, int param4) {
         RuntimeException var5 = null;
         ResourceArchive stackIn_2_0 = null;
         ResourceArchive stackIn_4_0 = null;

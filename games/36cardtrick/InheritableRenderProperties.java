@@ -44,7 +44,7 @@ class InheritableRenderProperties extends AccountUiResourceNode {
     private int field_W;
     private int field_y;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void setOverlayFontMetrics(int param0, int param1, int param2, int param3, int param4) {
         KeyQueueAndRankingState.field_d = param1;
         SoftwareMeshGeometry.field_q = param4;
         if (param3 > -79) {
@@ -246,7 +246,7 @@ class InheritableRenderProperties extends AccountUiResourceNode {
             }
           }
           if (param1 != 1) {
-            InheritableRenderProperties.a(-106, 57, -95, 68, -64);
+            InheritableRenderProperties.setOverlayFontMetrics(-106, 57, -95, 68, -64);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

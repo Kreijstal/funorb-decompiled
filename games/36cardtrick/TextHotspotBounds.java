@@ -12,7 +12,7 @@ final class TextHotspotBounds extends IntrusiveNode {
     int field_g;
     int field_i;
 
-    final static void a(int param0, boolean param1) {
+    final static void setAccountNameValidationResult(int param0, boolean param1) {
         if (param0 != 24988) {
           return;
         }

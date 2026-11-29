@@ -48,7 +48,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
             if (2 == IterableNodeHashTable.field_c) {
               StrongCacheEntry.field_r = new BufferedSocket((java.net.Socket) (ArchiveIndex.field_a.result), AppletSettings.field_b);
               var2 = new PacketBuffer(13);
-              AccountScreenAndDateResources.a(var2, false, ClientProtocolPhase.field_c, RasterStateSnapshot.field_l, PendingAchievementDataRequest.field_h);
+              AccountScreenAndDateResources.writeClientHandshakePreamble(var2, false, ClientProtocolPhase.field_c, RasterStateSnapshot.field_l, PendingAchievementDataRequest.field_h);
               var2.writeByte(-9469, 15);
               var2.writeInt(-246, UsernameLoginAndArchiveState.field_d);
               StrongCacheEntry.field_r.queueWrite(0, (byte) -89, 13, var2.payload);
@@ -91,7 +91,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
         }
     }
 
-    final static void d(int param0) {
+    final static void clearGlobalMouseInputHandler(int param0) {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;

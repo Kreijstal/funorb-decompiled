@@ -12,7 +12,7 @@ final class ContactListEntry extends InheritableRenderProperties {
         super(0L, (InheritableRenderProperties) null);
     }
 
-    final static void a(PendingScoreSubmission param0, int param1, int param2) {
+    final static void writeHighscoreSubmission(PendingScoreSubmission param0, int param1, int param2) {
         BitPacketBuffer var7 = null;
         BitPacketBuffer var8 = null;
         int var4 = 0;
@@ -51,7 +51,7 @@ final class ContactListEntry extends InheritableRenderProperties {
         field_db = null;
         if (param0 != -49) {
           PendingScoreSubmission var2 = (PendingScoreSubmission) null;
-          ContactListEntry.a((PendingScoreSubmission) null, 19, 27);
+          ContactListEntry.writeHighscoreSubmission((PendingScoreSubmission) null, 19, 27);
         }
     }
 

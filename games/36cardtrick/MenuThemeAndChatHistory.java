@@ -248,15 +248,15 @@ final class MenuThemeAndChatHistory {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
         try {
-          StrongCacheEntry.a(param2, (byte) -114, param0, param9);
-          InheritableRenderProperties.a(param15, param8, param10, -112, param11);
-          HuffmanDecoder.a(param6, -2694, param19);
+          StrongCacheEntry.configureMenuFontMetrics(param2, (byte) -114, param0, param9);
+          InheritableRenderProperties.setOverlayFontMetrics(param15, param8, param10, -112, param11);
+          HuffmanDecoder.setPopupMenuCenter(param6, -2694, param19);
           if (param12 != -26024) {
             return;
           }
           StartupMusicState.a(param17, 4, param16, param14, param7, param5);
           ClientRequestAndOverlayState.a(param3, param20, (byte) -106, param4);
-          ButtonRenderer.a(param13, (byte) -90, param18, param1);
+          ButtonRenderer.setMenuTextLayoutMetrics(param13, (byte) -90, param18, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

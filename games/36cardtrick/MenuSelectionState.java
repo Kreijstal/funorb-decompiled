@@ -300,7 +300,7 @@ final class MenuSelectionState {
           var4_int = param1.getGroupIdByName(18659, param2);
           var5 = 1 % ((param3 - 43) / 62);
           var6 = param1.getFileIdByName(var4_int, param0, (byte) 7);
-          stackIn_1_0 = UsernameLoginAndArchiveState.a(var4_int, param1, var6, -8691);
+          stackIn_1_0 = UsernameLoginAndArchiveState.loadFirstIndexedSpriteById(var4_int, param1, var6, -8691);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

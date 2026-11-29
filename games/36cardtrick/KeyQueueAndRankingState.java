@@ -14,7 +14,7 @@ final class KeyQueueAndRankingState {
         }
     }
 
-    final static void a(int param0) {
+    final static void clearMeshFaceBucketCounts(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -70,7 +70,7 @@ final class KeyQueueAndRankingState {
             return stackIn_11_0;
           }
           if (param0 != 22316) {
-            KeyQueueAndRankingState.a(-72);
+            KeyQueueAndRankingState.clearMeshFaceBucketCounts(-72);
           }
           stackIn_15_0 = var3_int;
           return stackIn_15_0;

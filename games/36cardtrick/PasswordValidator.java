@@ -16,13 +16,13 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static MouseWheelInput c(byte param0) {
+    final static MouseWheelInput createMouseWheelInput(byte param0) {
         try {
           Throwable var1 = null;
           MouseWheelInput stackIn_3_0 = null;
           Throwable decompiledCaughtException = null;
           if (param0 != 100) {
-            PasswordValidator.h(-40);
+            PasswordValidator.getKeyboardIdleTicks(-40);
           }
           try {
             stackIn_3_0 = (MouseWheelInput) (Class.forName("MouseWheelHandler").newInstance());
@@ -98,7 +98,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_23_0 = DraggableWidgetContainer.field_F;
             return stackIn_23_0;
           }
-          if (ArchiveRequest.a(var6, (byte) -115, var5)) {
+          if (ArchiveRequest.containsNameOrReverseWithoutUnderscores(var6, (byte) -115, var5)) {
             stackIn_27_0 = LoginDialogState.field_b;
             return stackIn_27_0;
           }
@@ -133,7 +133,7 @@ final class PasswordValidator extends TextFieldValidator {
         return (java.applet.Applet) ((Object) AppletInstance.field_a);
     }
 
-    final static int h(int param0) {
+    final static int getKeyboardIdleTicks(int param0) {
         if (param0 != -1) {
           PasswordValidator.clearStaticReferences((byte) -72);
           return AccountResponseAndChatArchive.field_b;
@@ -252,7 +252,7 @@ final class PasswordValidator extends TextFieldValidator {
           }
           return FullscreenAndLoginResources.field_d[var4];
         }
-        PasswordValidator.c((byte) -75);
+        PasswordValidator.createMouseWheelInput((byte) -75);
         var4Lifetime1 = 0;
         if (param2) {
           var4Lifetime1 += 4;

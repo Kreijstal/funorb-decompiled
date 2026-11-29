@@ -34,7 +34,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         return this.nextNode != this.deque.sentinel;
     }
 
-    final static void a(byte param0) {
+    final static void beginLoginWithCreatedAccount(byte param0) {
         int var1 = 54 / ((param0 - 58) / 42);
         StandardContentDialog.showLoginProgressForCredentials((byte) -118, MenuSelectionState.field_c, PlayerNameAndInterfaceText.field_b, true);
         AchievementQueueAndOverlayResources.field_g = true;

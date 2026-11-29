@@ -76,7 +76,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         super(param0, param1, param2);
     }
 
-    final static int g(byte param0) {
+    final static int getPopupMenuHeight(byte param0) {
         if (param0 != -111) {
           field_R = 8;
           return ClientProtocolPhase.field_e;

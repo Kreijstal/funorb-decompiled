@@ -88,7 +88,7 @@ class DualLinkNode extends IntrusiveNode {
         }
     }
 
-    final static Boolean a(int param0) {
+    final static Boolean takePendingAccountValidationResult(int param0) {
         if (param0 != 59) {
           return (Boolean) null;
         }

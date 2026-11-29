@@ -74,22 +74,22 @@ final class MusicVolumeAndNamedTextResources {
             String var6 = (String) null;
             MusicVolumeAndNamedTextResources.getNamedTextResource((String) null, -37);
           }
-          HighscoreRequest.a(var4, 100, var2, var3, param1);
+          HighscoreRequest.writeExpiringAppletCookie(var4, 100, var2, var3, param1);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "wf.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    public static void a(int param0) {
+    public static void clearDeclaredStaticReferences(int param0) {
         if (param0 != 3) {
-          MusicVolumeAndNamedTextResources.a(-101, -45, 29, 105, 103);
+          MusicVolumeAndNamedTextResources.createColoredNineSliceFrame(-101, -45, 29, 105, 103);
           field_a = null;
           return;
         }
         field_a = null;
     }
 
-    final static RgbSprite[] a(int param0, int param1, int param2, int param3, int param4) {
+    final static RgbSprite[] createColoredNineSliceFrame(int param0, int param1, int param2, int param3, int param4) {
         if (param1 == 1) {
           return ClientExceptionFactory.buildNineSlicePanelSprites(param2, 1, param3, 1, 3, param4, 1, param0, (byte) -22);
         }

@@ -6,7 +6,7 @@ final class AccountReplyAndRasterClipState {
     static QuickChatDynamicCommand field_b;
     static int[] field_a;
 
-    final static void b(byte param0) {
+    final static void drawFpsCounter(byte param0) {
         if (param0 <= 3) {
           AccountReplyAndRasterClipState.clearStaticReferences((byte) -28);
           if (!DequeWidgetContainer.hasAuthenticatedGameConnection(7)) {

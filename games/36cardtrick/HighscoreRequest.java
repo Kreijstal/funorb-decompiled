@@ -154,7 +154,7 @@ final class HighscoreRequest extends IntrusiveNode {
         field_i = null;
     }
 
-    final static void a(long param0, int param1, String param2, String param3, java.applet.Applet param4) {
+    final static void writeExpiringAppletCookie(long param0, int param1, String param2, String param3, java.applet.Applet param4) {
         try {
           RuntimeException stackIn_11_0 = null;
           StringBuilder stackIn_11_1 = null;

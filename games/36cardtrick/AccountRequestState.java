@@ -322,7 +322,7 @@ final class AccountRequestState {
         field_b = null;
     }
 
-    final static void a(byte param0, TrackerMusicPlayer param1) {
+    final static void restartMusicStream(byte param0, TrackerMusicPlayer param1) {
         try {
           ProgressDialog.replaceActiveMusicStream(true, param1, false);
           int var2_int = 57 % ((param0 + 15) / 39);

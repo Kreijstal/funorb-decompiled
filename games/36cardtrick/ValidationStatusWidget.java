@@ -126,7 +126,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               PendingLeaderboardAcknowledgement.field_h.writePrefixedString(744825352, var14);
               PendingLeaderboardAcknowledgement.field_h.writePrefixedString(744825352, var8);
               var15 = (CharSequence) ((Object) param0);
-              PendingLeaderboardAcknowledgement.field_h.writePrefixedString(744825352, LoginAndSoundState.a(var15, (byte) -128));
+              PendingLeaderboardAcknowledgement.field_h.writePrefixedString(744825352, LoginAndSoundState.normalizeAsciiAccountIdentifier(var15, (byte) -128));
               PendingLeaderboardAcknowledgement.field_h.writeShort(param3, 26040);
               PendingLeaderboardAcknowledgement.field_h.writeByte(param5 ^ -9455, param4);
               PendingLeaderboardAcknowledgement.field_h.writeByte(-9469, var9);
@@ -231,7 +231,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
           if (GameConnectionState.field_j == null) {
             if (UiWidget.field_w) {
-              if (AccountUiSupport.a((byte) 79) > 30000L) {
+              if (AccountUiSupport.getAccountRequestElapsedMillis((byte) 79) > 30000L) {
                 FaceNormal.field_a = ImageProducerRasterBuffer.field_k;
               } else {
                 FaceNormal.field_a = FaceNormal.field_f;
@@ -378,7 +378,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var11 = EmailFormatValidator.field_j;
           var2 = var11.readUnsignedByte(param0 ^ -121);
           if (var2 == param0) {
-            var10 = ButtonSpritesAndOverlayState.a(-60);
+            var10 = ButtonSpritesAndOverlayState.createAchievementProgressBuffer(-60);
             var16 = var10;
             var12 = var16;
             var3 = var12;
@@ -417,7 +417,7 @@ final class ValidationStatusWidget extends RichTextWidget {
                 GameConnectionCleanup.closeGameConnection((byte) -126);
                 return;
               }
-              var14.field_p = ButtonSpritesAndOverlayState.a(85);
+              var14.field_p = ButtonSpritesAndOverlayState.createAchievementProgressBuffer(85);
               var14.field_h = var14.field_p[0];
               var14.field_j = true;
               var14.unlink(118);

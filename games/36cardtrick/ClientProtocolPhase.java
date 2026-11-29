@@ -20,7 +20,7 @@ final class ClientProtocolPhase {
           throw new IllegalArgumentException("" + Integer.toString(var2, 16));
         }
         if (param1 != 63) {
-          ClientProtocolPhase.a(0);
+          ClientProtocolPhase.isReconnectLoginFlowActive(0);
         }
         if (var2 >= 128 &&
           var2 < 160) {
@@ -59,7 +59,7 @@ final class ClientProtocolPhase {
         }
     }
 
-    final boolean c(int param0) {
+    final boolean allowsGameServiceRequests(int param0) {
         boolean stackIn_8_0 = false;
         if (param0 != 0) {
           field_b = (String) null;
@@ -68,7 +68,7 @@ final class ClientProtocolPhase {
         return stackIn_8_0;
     }
 
-    final static boolean a(int param0) {
+    final static boolean isReconnectLoginFlowActive(int param0) {
         int var1 = 100 % ((param0 + 57) / 42);
         return DirectByteArrayStore.field_e;
     }

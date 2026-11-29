@@ -5,7 +5,7 @@ final class FullscreenNoticeType {
     static int[] field_b;
     static int field_a;
 
-    final static short a(MeshData param0, int param1, int param2, int param3, byte param4) {
+    final static short findOrAddGridMeshVertex(MeshData param0, int param1, int param2, int param3, byte param4) {
         RuntimeException var5 = null;
         int stackIn_2_0 = 0;
         short stackIn_4_0 = 0;

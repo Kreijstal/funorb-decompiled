@@ -30,7 +30,7 @@ final class CardFaceAndAchievementSupport {
         if (IntrusiveNode.field_b <= 0) {
           return false;
         }
-        if (!NetworkGameClient.b(true)) {
+        if (!NetworkGameClient.returnRequestedBoolean(true)) {
           return true;
         }
         return false;

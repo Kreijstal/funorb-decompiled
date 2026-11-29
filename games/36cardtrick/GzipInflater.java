@@ -40,7 +40,7 @@ final class GzipInflater {
         }
     }
 
-    final static void a(int param0, RgbSprite[] param1, int param2, int param3, int param4, byte param5) {
+    final static void drawTintedThreePieceFrame(int param0, RgbSprite[] param1, int param2, int param3, int param4, byte param5) {
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -99,19 +99,19 @@ final class GzipInflater {
             if (!(var1.indexOf('@') < 0)) {
               var1 = "";
             }
-            return new AccountRequestText(AchievementQueueAndOverlayResources.a((byte) 122), RichTextWidget.a(0));
+            return new AccountRequestText(AchievementQueueAndOverlayResources.a((byte) 122), RichTextWidget.isEmailLoginSelected(0));
           }
-          return new AccountRequestText(AchievementQueueAndOverlayResources.a((byte) 122), RichTextWidget.a(0));
+          return new AccountRequestText(AchievementQueueAndOverlayResources.a((byte) 122), RichTextWidget.isEmailLoginSelected(0));
         }
         var1Lifetime1 = AchievementQueueAndOverlayResources.a((byte) 114);
         if (var1Lifetime1 == null) {
-          return new AccountRequestText(AchievementQueueAndOverlayResources.a((byte) 122), RichTextWidget.a(0));
+          return new AccountRequestText(AchievementQueueAndOverlayResources.a((byte) 122), RichTextWidget.isEmailLoginSelected(0));
         }
         if (var1Lifetime1.indexOf('@') >= 0) {
           var1Lifetime1 = "";
-          return new AccountRequestText(AchievementQueueAndOverlayResources.a((byte) 122), RichTextWidget.a(0));
+          return new AccountRequestText(AchievementQueueAndOverlayResources.a((byte) 122), RichTextWidget.isEmailLoginSelected(0));
         }
-        return new AccountRequestText(AchievementQueueAndOverlayResources.a((byte) 122), RichTextWidget.a(0));
+        return new AccountRequestText(AchievementQueueAndOverlayResources.a((byte) 122), RichTextWidget.isEmailLoginSelected(0));
     }
 
     final static boolean pollKeyboardEvent(byte param0) {
@@ -141,7 +141,7 @@ final class GzipInflater {
         field_c = null;
         if (param0 != -117) {
           RgbSprite[] var2 = (RgbSprite[]) null;
-          GzipInflater.a(120, (RgbSprite[]) null, -103, -3, 58, (byte) 16);
+          GzipInflater.drawTintedThreePieceFrame(120, (RgbSprite[]) null, -103, -3, 58, (byte) 16);
         }
     }
 

@@ -25,7 +25,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         }
     }
 
-    final static void a(BitmapFont param0, byte param1, BitmapFont param2, int param3) {
+    final static void configureMenuFontMetrics(BitmapFont param0, byte param1, BitmapFont param2, int param3) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -37,10 +37,10 @@ final class StrongCacheEntry extends WeightedCacheEntry {
           LoginAndMenuTextResources.field_a = param0;
           AchievementProgressRequest.field_o = param3;
           NetworkGameClient.field_u = param2;
-          HuffmanDecoder.a(SoftwareRasterizer.field_g / 2, -2694, SoftwareRasterizer.field_l / 2);
-          InheritableRenderProperties.a(param2.field_q, param0.field_x + param0.field_q, param2.field_x + param2.field_q, -88, param0.field_q);
+          HuffmanDecoder.setPopupMenuCenter(SoftwareRasterizer.field_g / 2, -2694, SoftwareRasterizer.field_l / 2);
+          InheritableRenderProperties.setOverlayFontMetrics(param2.field_q, param0.field_x + param0.field_q, param2.field_x + param2.field_q, -88, param0.field_q);
           if (param1 != -114) {
-            StrongCacheEntry.a((BitmapFont) null, (byte) -45, (BitmapFont) null, -84);
+            StrongCacheEntry.configureMenuFontMetrics((BitmapFont) null, (byte) -45, (BitmapFont) null, -84);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -106,7 +106,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
             return;
           }
           var7 = -10 + var5_int;
-          KeyQueueAndRankingState.a(param3 ^ -123);
+          KeyQueueAndRankingState.clearMeshFaceBucketCounts(param3 ^ -123);
           if (param2.field_E > 0 &&
             null != param2.field_D) {
             RadialSelectorWidget.clearModelFaceGroupCounts((byte) 124);

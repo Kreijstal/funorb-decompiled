@@ -10,7 +10,7 @@ final class VertexNormal {
     static String field_e;
     int field_d;
 
-    final static int c(int param0) {
+    final static int getMouseIdleTicks(int param0) {
         if (param0 != 0) {
           return -27;
         }

@@ -93,7 +93,7 @@ final class QuickChatDynamicCommand {
           var10 = 256.0 / Math.sqrt((double)(var7Lifetime1 * var7Lifetime1 - (-(var8Lifetime1 * var8Lifetime1) - var9Lifetime1 * var9Lifetime1)));
           var9Lifetime1 = (int)((double)var9Lifetime1 * var10);
           if (param0 < 17) {
-            QuickChatDynamicCommand.a(93);
+            QuickChatDynamicCommand.getPendingRegistrationAge(93);
           }
           var8Lifetime1 = (int)((double)var8Lifetime1 * var10);
           var7Lifetime1 = (int)((double)var7Lifetime1 * var10);
@@ -128,7 +128,7 @@ final class QuickChatDynamicCommand {
         }
     }
 
-    final static int a(int param0) {
+    final static int getPendingRegistrationAge(int param0) {
         if (param0 != 565192680) {
           QuickChatDynamicCommand.drawStartupLogoMeshes(-60);
         }

@@ -18,7 +18,7 @@ final class HuffmanDecoder {
         field_a = null;
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void setPopupMenuCenter(int param0, int param1, int param2) {
         if (param1 != -2694) {
           field_d = -63;
           TextJustification.field_c = param0;

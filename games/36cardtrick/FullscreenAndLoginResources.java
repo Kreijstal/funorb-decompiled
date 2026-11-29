@@ -15,7 +15,7 @@ final class FullscreenAndLoginResources {
     }
 
     final static void a(boolean param0, byte param1) {
-        StandardContentDialog.a(true, (byte) 55, param0);
+        StandardContentDialog.drawAccountDialogBackdrop(true, (byte) 55, param0);
         if (param1 != -8) {
           byte[] var3 = (byte[]) null;
           FullscreenAndLoginResources.copyBytes(116, (byte[]) null);

@@ -38,7 +38,7 @@ final class RasterRestoreAndMusicSupport {
           }
           var5_int = param2.getGroupIdByName(param3 ^ -30526, param4);
           var6 = param2.getFileIdByName(var5_int, param0, (byte) 7);
-          stackIn_4_0 = LoginStatusAndMusicResources.a((byte) 65, var5_int, param2, var6, param1);
+          stackIn_4_0 = LoginStatusAndMusicResources.loadMusicPatchById((byte) 65, var5_int, param2, var6, param1);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -14,7 +14,7 @@ final class StartupMusicState {
         field_a = null;
     }
 
-    final static void a(int param0) {
+    final static void showLoadingProgressWithNoticeType(int param0) {
         FaceNormal.showLoadingProgressDialog((byte) 112);
         PendingLeaderboardAcknowledgement.a(param0, 31888);
     }

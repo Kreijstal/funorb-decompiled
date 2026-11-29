@@ -5,7 +5,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
     static MouseInputHandler field_B;
     static ViewportSizingController field_A;
 
-    final static void j(int param0) {
+    final static void setFallbackTooltipAnchorIfRequested(int param0) {
         if (param0 != -9636) {
           DropTargetWidgetContainer.a(-106, -89, 43);
         }

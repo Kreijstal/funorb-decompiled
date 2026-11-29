@@ -25,7 +25,7 @@ final class WeightedObjectCache {
           }
           var4 = (PendingScoreSubmission) (PendingScoreSubmissions.field_b.beginForward((byte) 74));
           while (var4 != null) {
-            ContactListEntry.a(var4, 3298, param1);
+            ContactListEntry.writeHighscoreSubmission(var4, 3298, param1);
             var4 = (PendingScoreSubmission) (PendingScoreSubmissions.field_b.nextForward((byte) -103));
           }
           var5 = (HighscoreRequest) (SocketConnector.field_a.beginForward((byte) 74));

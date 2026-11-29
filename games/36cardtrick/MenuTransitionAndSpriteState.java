@@ -17,7 +17,7 @@ final class MenuTransitionAndSpriteState {
         field_c = null;
     }
 
-    final static ContactListEntry a(byte param0, String param1) {
+    final static ContactListEntry findContactInPrimaryListByName(byte param0, String param1) {
         int var2_int = 0;
         String var3 = null;
         ContactListEntry var4 = null;

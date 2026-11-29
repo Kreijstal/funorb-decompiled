@@ -68,7 +68,7 @@ final class MarkerSliderRenderer implements WidgetRenderer {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingAchievementRequests(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         int var4 = 0;
@@ -85,7 +85,7 @@ final class MarkerSliderRenderer implements WidgetRenderer {
           var2 = HuffmanDecoder.field_b.beginForward((byte) 74);
           var3 = -54 / ((param1 + 65) / 51);
           while (var2 != null) {
-            GrowableIntArray.b(1, param0);
+            GrowableIntArray.writeAchievementProgressQuery(1, param0);
             var2 = HuffmanDecoder.field_b.nextForward((byte) -104);
           }
           return;

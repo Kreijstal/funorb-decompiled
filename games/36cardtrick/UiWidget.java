@@ -62,7 +62,7 @@ class UiWidget extends IntrusiveNode {
           }
         }
         KeyQueueAndRankingState.field_c = DebouncedFieldValidator.field_c;
-        AppletUrlAndChatText.a(this.getTooltipText((byte) -79), (byte) -111);
+        AppletUrlAndChatText.updateHoverTooltip(this.getTooltipText((byte) -79), (byte) -111);
         if (param0 == -116) {
           return param3;
         }
@@ -290,7 +290,7 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static IndexedSprite[] a(String param0, String param1, byte param2, ResourceArchive param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesByName(String param0, String param1, byte param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -309,7 +309,7 @@ class UiWidget extends IntrusiveNode {
           if (param2 <= 4) {
             UiWidget.writeAppletSettingsCookie((java.applet.Applet) null, 118, (String) null);
           }
-          stackIn_3_0 = FullscreenStatusDialog.a(var5, param3, var4_int, 505437496);
+          stackIn_3_0 = FullscreenStatusDialog.loadIndexedSpriteFramesById(var5, param3, var4_int, 505437496);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -635,7 +635,7 @@ class UiWidget extends IntrusiveNode {
         for (var6_int = 0; var6_int <= var5; var6_int++) {
           this.drawWidget(param0, param2, -1, var6_int);
         }
-        String var6 = NameSuggestionSupport.a((byte) -108);
+        String var6 = NameSuggestionSupport.getActiveHoverTooltipText((byte) -108);
         if (var6 != null) {
           SharedUiTheme.field_a.drawTooltip(ConfirmedEmailAvailabilityValidator.field_k, (byte) -53, var6, ScoreAndDisplayNameResources.field_a);
         }

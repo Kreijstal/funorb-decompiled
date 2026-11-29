@@ -11,7 +11,7 @@ final class ProxySocketConnector extends SocketConnector {
     private java.net.ProxySelector field_e;
     static String field_f;
 
-    final static void a(String[] args, int param1, int param2, String param3) {
+    final static void applyAccountNameLookupResult(String[] args, int param1, int param2, String param3) {
         int var5 = 0;
         int stackIn_11_0 = 0;
         boolean stackIn_12_1 = false;
@@ -274,7 +274,7 @@ final class ProxySocketConnector extends SocketConnector {
         field_f = null;
         if (param0 != 0) {
           String var2 = (String) null;
-          ProxySocketConnector.a((String[]) null, 35, -19, (String) null);
+          ProxySocketConnector.applyAccountNameLookupResult((String[]) null, 35, -19, (String) null);
         }
     }
 

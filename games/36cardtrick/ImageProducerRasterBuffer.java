@@ -54,10 +54,10 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
             return;
           }
           if (SecondaryLinkDeque.field_e != 0) {
-            PointerAndMeshState.a(param0, -125);
+            PointerAndMeshState.drawLoadingProgressToCanvas(param0, -125);
             return;
           }
-          StandardContentDialog.a(false, (byte) 55, param2);
+          StandardContentDialog.drawAccountDialogBackdrop(false, (byte) 55, param2);
           FullscreenAndAccountMessages.drawRasterToCanvas(0, (byte) 115, param0, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -178,7 +178,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static ContactListEntry a(int param0, String param1) {
+    final static ContactListEntry findContactInSecondaryListByName(int param0, String param1) {
         String var2 = null;
         ContactListEntry var3 = null;
         String var4 = null;

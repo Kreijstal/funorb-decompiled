@@ -11,7 +11,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     abstract String evaluateValidationMessage(int param0);
 
-    final static void c(int param0) {
+    final static void beginReconnectLogin(int param0) {
         ModalDialogHost.resetAccountUiFlow(-23687);
         if (param0 >= -107) {
           return;
@@ -117,7 +117,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     public final void recordInputChange(int param0) {
         if (param0 >= -96) {
-          DebouncedFieldValidator.c(58);
+          DebouncedFieldValidator.beginReconnectLogin(58);
           this.field_d = ClientClockAndStartupResources.correctedCurrentTimeMillis(111);
           return;
         }

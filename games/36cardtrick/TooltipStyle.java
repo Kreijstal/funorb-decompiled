@@ -204,7 +204,7 @@ final class TooltipStyle {
           }
           var5[4] = (RgbSprite) ((Object) var18);
           var4.createStyleAtIndex((byte) -1, 4).a(true, (byte) -74).setFrameSprites(var5, true);
-          var4.createStyleAtIndex((byte) -1, 5).setFrameSprites(MusicVolumeAndNamedTextResources.a(0, 1, 0, 0, 65793), true).a(true, (byte) -104).setTextColor(-1, (byte) 73);
+          var4.createStyleAtIndex((byte) -1, 5).setFrameSprites(MusicVolumeAndNamedTextResources.createColoredNineSliceFrame(0, 1, 0, 0, 65793), true).a(true, (byte) -104).setTextColor(-1, (byte) 73);
           this.field_i = (WidgetRenderer) ((Object) var4);
           var6 = new LayeredWidgetRenderer(var4, true);
           var6.field_i = 0;

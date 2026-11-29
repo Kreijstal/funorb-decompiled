@@ -223,13 +223,13 @@ final class UiFontTextWidgetRenderer extends OutlinedTextWidgetRenderer {
     }
 
     final static void updateOverlayFrameBounds(boolean param0) {
-        int var1 = ModalDialog.m(-32749);
+        int var1 = ModalDialog.getPopupMenuWidth(-32749);
         if (param0) {
           field_u = -103;
         }
-        int var2 = ValidatedTextField.g((byte) -111);
+        int var2 = ValidatedTextField.getPopupMenuHeight((byte) -111);
         AchievementQueueAndOverlayResources.field_f.draw((byte) -115, RegistrationAgreementPane.field_E - AchievementSubmission.field_k, var2 + (AchievementSubmission.field_k << 1), GameConnectionState.field_i - ButtonSpritesAndOverlayState.field_d, var1 + (ButtonSpritesAndOverlayState.field_d << 1));
-        KeyboardAndLeaderboardState.a((byte) -100);
+        KeyboardAndLeaderboardState.drawPopupMenuRows((byte) -100);
     }
 
     static {

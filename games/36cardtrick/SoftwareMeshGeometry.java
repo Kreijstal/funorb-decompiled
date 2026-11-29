@@ -64,7 +64,7 @@ final class SoftwareMeshGeometry {
         this.invalidateGeometryBounds(99);
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void rebuildMenuLayoutsAndSprites(int param0, boolean param1) {
         if (param0 != 50) {
           throw new IllegalArgumentException();
         }

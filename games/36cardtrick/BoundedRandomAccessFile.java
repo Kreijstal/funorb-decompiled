@@ -80,7 +80,7 @@ final class BoundedRandomAccessFile {
           var4_int = param2.length();
           var5 = param3.length();
           if (param1 <= 11) {
-            BoundedRandomAccessFile.a(false);
+            BoundedRandomAccessFile.processFullscreenNoticeDialog(false);
           }
           var6 = var4_int;
           var7 = var5 - 1;
@@ -142,14 +142,14 @@ final class BoundedRandomAccessFile {
         }
     }
 
-    final static boolean b(byte param0) {
+    final static boolean isGameServiceConnectionReady(byte param0) {
         if (param0 != -112) {
           return false;
         }
         if (null == GameConnectionState.field_j) {
           return false;
         }
-        if (!ClientRequestAndOverlayState.field_b.c(0)) {
+        if (!ClientRequestAndOverlayState.field_b.allowsGameServiceRequests(0)) {
           return false;
         }
         return true;
@@ -163,7 +163,7 @@ final class BoundedRandomAccessFile {
         this.field_b = param0;
     }
 
-    final static void a(boolean param0) {
+    final static void processFullscreenNoticeDialog(boolean param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;

@@ -9,7 +9,7 @@ class IntrusiveNode {
     static long field_f;
     long key;
 
-    final static void a(byte param0) {
+    final static void setActiveAppletStartupMarker(byte param0) {
         MusicVolumeAndNamedTextResources.setAppletStartupMarker((byte) -96, PasswordValidator.getActiveApplet(param0 ^ -102));
         if (param0 != 18) {
           field_f = 121L;

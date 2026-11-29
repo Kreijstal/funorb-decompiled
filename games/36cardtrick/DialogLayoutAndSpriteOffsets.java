@@ -9,9 +9,9 @@ final class DialogLayoutAndSpriteOffsets {
     static int[] field_e;
     static int[] field_c;
 
-    final static boolean a(boolean param0) {
+    final static boolean canUseAdaptiveViewportSize(boolean param0) {
         if (param0) {
-          DialogLayoutAndSpriteOffsets.a(false);
+          DialogLayoutAndSpriteOffsets.canUseAdaptiveViewportSize(false);
           if (DropTargetWidgetContainer.field_A == null) {
             return false;
           }

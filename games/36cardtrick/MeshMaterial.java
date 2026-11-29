@@ -245,7 +245,7 @@ final class MeshMaterial {
             }
             if (GameConnectionState.field_j == null) {
               if (UiWidget.field_w) {
-                if (AccountUiSupport.a((byte) 79) > 30000L) {
+                if (AccountUiSupport.getAccountRequestElapsedMillis((byte) 79) > 30000L) {
                   FaceNormal.field_a = ImageProducerRasterBuffer.field_k;
                 } else {
                   FaceNormal.field_a = FaceNormal.field_f;

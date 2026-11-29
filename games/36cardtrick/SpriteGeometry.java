@@ -10,7 +10,7 @@ abstract class SpriteGeometry extends DualLinkNode {
     int field_o;
     int field_n;
 
-    final static boolean b(byte param0) {
+    final static boolean shouldPromptForAccountLogin(byte param0) {
         if (param0 != 34) {
           CharSequence var2 = (CharSequence) null;
           SpriteGeometry.parseSignedDecimalInt(false, (CharSequence) null);
@@ -89,7 +89,7 @@ abstract class SpriteGeometry extends DualLinkNode {
 
     final static void f(int param0) {
         if (param0 != -11) {
-          SpriteGeometry.b((byte) 44);
+          SpriteGeometry.shouldPromptForAccountLogin((byte) 44);
         }
     }
 

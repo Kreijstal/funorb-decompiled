@@ -109,7 +109,7 @@ final class KeyboardAndLeaderboardState {
         return var5;
     }
 
-    final static void a(byte param0) {
+    final static void drawPopupMenuRows(byte param0) {
         int var3 = 0;
         int stackIn_19_0 = 0;
         int stackIn_22_0 = 0;

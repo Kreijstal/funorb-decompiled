@@ -224,7 +224,7 @@ final class WidgetStyleDefinition {
           if (param5 != 0) {
             WidgetStyleDefinition.clearStaticReferences(-71);
           }
-          if (DisplayMode.a((byte) -101)) {
+          if (DisplayMode.isActiveAppletStartupMarkerSet((byte) -101)) {
             var8.showAccountCreationConnectionFailure((byte) -42);
             return true;
           }

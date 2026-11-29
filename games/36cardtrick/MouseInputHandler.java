@@ -32,7 +32,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         return true;
     }
 
-    final static void a(int param0, int param1) {
+    final static void setActiveMusicVolume(int param0, int param1) {
         if (param1 != 0) {
           field_f = -41;
           if (LoginCredentialType.field_a != param0) {
@@ -181,7 +181,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         field_b = null;
         field_g = null;
         if (param0 != 98) {
-          MouseInputHandler.a(-47, 60);
+          MouseInputHandler.setActiveMusicVolume(-47, 60);
         }
     }
 

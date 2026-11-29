@@ -6,7 +6,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
     private InteractiveWidget field_Y;
     static int field_X;
 
-    final static IndexedSprite[] a(int param0, ResourceArchive param1, int param2, int param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesById(int param0, ResourceArchive param1, int param2, int param3) {
         RuntimeException var4 = null;
         IndexedSprite[] stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -79,7 +79,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var4 = new InteractiveWidget(param0, param2);
           if (param1 != -29995) {
             var6 = (ResourceArchive) null;
-            FullscreenStatusDialog.a(76, (ResourceArchive) null, 39, 118);
+            FullscreenStatusDialog.loadIndexedSpriteFramesById(76, (ResourceArchive) null, 39, 118);
           }
           var4.field_v = (WidgetRenderer) ((Object) new ButtonRenderer());
           var5 = -6 + this.field_q;
@@ -127,7 +127,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             if (param1 == BufferedRandomAccessFile.field_b) {
               var3 = LoginCredentialType.field_d;
               this.field_q = this.field_q + 10;
-              if (DialogLayoutAndSpriteOffsets.a(false)) {
+              if (DialogLayoutAndSpriteOffsets.canUseAdaptiveViewportSize(false)) {
                 this.field_q = this.field_q + 20;
                 var3 = GameApplet.field_f;
               }

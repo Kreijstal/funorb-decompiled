@@ -8,7 +8,7 @@ final class PcmOutputWorker implements Runnable {
     volatile boolean field_c;
     static MeshMaterial[] field_b;
 
-    final static void a(boolean param0, int param1) {
+    final static void drawAccountDialogLayers(boolean param0, int param1) {
         DialogAndTextResources.field_c.drawAllLayers(0, (byte) -124, 0);
         if (param1 < 35) {
           field_b = (MeshMaterial[]) null;

@@ -258,7 +258,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   if (this.field_E) {
                     SocketArchiveNetworkClient.showBrowserLinkPanel((byte) 74);
                   } else {
-                    DialogTransitionPhase.a((byte) -11);
+                    DialogTransitionPhase.selectLoadingNoticeType((byte) -11);
                   }
                 }
               }
@@ -364,7 +364,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (param0 != 121) {
           this.field_E = false;
         }
-        if (ClientProtocolPhase.a(77) ||
+        if (ClientProtocolPhase.isReconnectLoginFlowActive(77) ||
           !(this.field_J.field_r.length() <= 0) &&
           !(this.field_K.field_r.length() <= 0)) {
           SocketConnector.submitLogin(this.field_J.field_r, this.field_K.field_r, param0 ^ 9);

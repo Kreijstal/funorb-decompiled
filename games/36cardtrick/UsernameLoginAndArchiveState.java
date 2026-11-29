@@ -8,7 +8,7 @@ final class UsernameLoginAndArchiveState {
     static int field_c;
     static String field_b;
 
-    final static IndexedSprite a(int param0, ResourceArchive param1, int param2, int param3) {
+    final static IndexedSprite loadFirstIndexedSpriteById(int param0, ResourceArchive param1, int param2, int param3) {
         RuntimeException var4 = null;
         IndexedSprite stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;

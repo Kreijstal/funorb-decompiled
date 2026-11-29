@@ -17,7 +17,7 @@ final class NameSuggestionSupport {
             var3 = (String) null;
             NameSuggestionSupport.a((String) null, false);
           }
-          stackIn_5_0 = (null != ImageProducerRasterBuffer.a(0, param0));
+          stackIn_5_0 = (null != ImageProducerRasterBuffer.findContactInSecondaryListByName(0, param0));
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -270,9 +270,9 @@ final class NameSuggestionSupport {
         field_a = null;
     }
 
-    final static String a(byte param0) {
+    final static String getActiveHoverTooltipText(byte param0) {
         if (param0 != -108) {
-          NameSuggestionSupport.a((byte) -115);
+          NameSuggestionSupport.getActiveHoverTooltipText((byte) -115);
         }
         if (DebouncedFieldValidator.field_b) {
           return null;

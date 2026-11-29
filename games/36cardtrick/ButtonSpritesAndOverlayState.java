@@ -18,7 +18,7 @@ final class ButtonSpritesAndOverlayState {
         field_c = null;
     }
 
-    final static int[] a(int param0) {
+    final static int[] createAchievementProgressBuffer(int param0) {
         int var1 = -96 / ((21 - param0) / 38);
         return new int[8];
     }

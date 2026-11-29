@@ -27,7 +27,7 @@ final class AchievementProgressRequest extends IntrusiveNode {
         field_n = null;
     }
 
-    final static void a(byte param0, int param1) {
+    final static void playIndexedUiSound(byte param0, int param1) {
         ReflectionCheckRequest.playSoundAtRate(CommonUiResources.field_c[param1], BufferedSocket.field_c[param1], false);
         if (param0 != 111) {
           field_k = (RgbSprite[]) null;

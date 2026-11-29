@@ -12,7 +12,7 @@ final class PendingLeaderboardAcknowledgement extends IntrusiveNode {
     int field_l;
 
     final static void a(byte param0, boolean param1) {
-        AccountScreenAndDateResources.a(param1, (byte) -2, false);
+        AccountScreenAndDateResources.openLoginDialogWithoutPrefill(param1, (byte) -2, false);
         if (param0 != 59) {
           field_g = true;
         }

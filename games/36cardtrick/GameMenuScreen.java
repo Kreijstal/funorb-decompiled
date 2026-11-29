@@ -590,7 +590,7 @@ final class GameMenuScreen {
         if (param2 &&
           var5 != 3 &&
           4 != var5) {
-          AchievementProgressRequest.a((byte) 111, 15);
+          AchievementProgressRequest.playIndexedUiSound((byte) 111, 15);
         }
         regionExit1: {
           var8 = var5;
@@ -763,7 +763,7 @@ final class GameMenuScreen {
                                       if (LoginCredentialType.field_a == var7) {
                                         break regionExit2;
                                       }
-                                      MouseInputHandler.a(var7, 0);
+                                      MouseInputHandler.setActiveMusicVolume(var7, 0);
                                     }
                                   }
                                 } else {

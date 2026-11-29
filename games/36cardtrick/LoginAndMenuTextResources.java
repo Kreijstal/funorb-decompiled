@@ -23,7 +23,7 @@ final class LoginAndMenuTextResources {
 
     final static void a(int param0, int param1, RgbSprite[] param2, boolean param3, int param4, int param5, RgbSprite[] param6, int param7, int param8, int param9, int param10, BitmapFont param11) {
         try {
-          AccountUiSupport.a(param5, param0, param0, param7, param2, param8, param10, param1, param9, param11, param6, param10, true, param3, param11);
+          AccountUiSupport.configureAccountUiTheme(param5, param0, param0, param7, param2, param8, param10, param1, param9, param11, param6, param10, true, param3, param11);
           if (param4 != 9414) {
             field_c = (int[]) null;
           }

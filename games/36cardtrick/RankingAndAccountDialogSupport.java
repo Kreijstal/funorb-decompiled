@@ -234,17 +234,17 @@ final class RankingAndAccountDialogSupport {
         NameSuggestionsPanel.field_F = -2147483648;
     }
 
-    final static void a(int param0) {
+    final static void refreshLoginScreenForReconnect(int param0) {
         if (param0 != 31668) {
           field_e = (AudioOutput) null;
           if (SecondaryLinkDeque.field_e == 10) {
-            DebouncedFieldValidator.c(-128);
+            DebouncedFieldValidator.beginReconnectLogin(-128);
             SecondaryLinkDeque.field_e = 11;
             ValidationResultCode.field_b = true;
             return;
           }
-          if (!NetworkGameClient.b(true)) {
-            DebouncedFieldValidator.c(-128);
+          if (!NetworkGameClient.returnRequestedBoolean(true)) {
+            DebouncedFieldValidator.beginReconnectLogin(-128);
             SecondaryLinkDeque.field_e = 11;
             ValidationResultCode.field_b = true;
             return;
@@ -253,13 +253,13 @@ final class RankingAndAccountDialogSupport {
           return;
         }
         if (SecondaryLinkDeque.field_e == 10) {
-          DebouncedFieldValidator.c(-128);
+          DebouncedFieldValidator.beginReconnectLogin(-128);
           SecondaryLinkDeque.field_e = 11;
           ValidationResultCode.field_b = true;
           return;
         }
-        if (!NetworkGameClient.b(true)) {
-          DebouncedFieldValidator.c(-128);
+        if (!NetworkGameClient.returnRequestedBoolean(true)) {
+          DebouncedFieldValidator.beginReconnectLogin(-128);
           SecondaryLinkDeque.field_e = 11;
           ValidationResultCode.field_b = true;
           return;

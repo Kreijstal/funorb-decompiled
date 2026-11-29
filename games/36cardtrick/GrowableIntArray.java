@@ -38,7 +38,7 @@ final class GrowableIntArray {
         }
     }
 
-    final static void b(int param0, int param1) {
+    final static void writeAchievementProgressQuery(int param0, int param1) {
         BitPacketBuffer var2 = NetworkArchiveRequest.field_r;
         if (param0 != 1) {
           GrowableIntArray.clearStaticReferences(-53);

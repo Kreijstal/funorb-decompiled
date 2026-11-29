@@ -11,7 +11,7 @@ abstract class IndexedSpriteState {
     int field_c;
     static FullscreenNoticeType field_d;
 
-    public static void a(byte param0) {
+    public static void clearDeclaredStaticReferences(byte param0) {
         if (param0 < 3) {
           String var2 = (String) null;
           IndexedSpriteState.replaceAccountContentWithLoginForm((String) null, -12, (String) null);

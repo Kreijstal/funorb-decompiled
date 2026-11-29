@@ -175,7 +175,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 == this.field_H) {
-            RichTextLayout.c(0);
+            RichTextLayout.reopenEmptyAccountLoginForm(0);
           } else {
             if (param3 == this.field_F) {
               this.submitDisplayName(14831);

@@ -168,7 +168,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         this.field_W.field_A = 0;
     }
 
-    final static void c(boolean param0) {
+    final static void resetArchiveConnectionRetryCounters(boolean param0) {
         RichTextWidget.field_H.field_b = 0;
         if (!param0) {
           return;

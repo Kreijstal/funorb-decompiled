@@ -10,7 +10,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     static String[] field_I;
     static int field_G;
 
-    final static int m(int param0) {
+    final static int getPopupMenuWidth(int param0) {
         if (param0 != -32749) {
           return -57;
         }
@@ -41,7 +41,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         field_J = null;
         field_I = null;
         if (param0 != 8736) {
-          ModalDialog.m(111);
+          ModalDialog.getPopupMenuWidth(111);
         }
     }
 

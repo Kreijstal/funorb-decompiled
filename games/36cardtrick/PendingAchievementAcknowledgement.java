@@ -48,14 +48,14 @@ final class PendingAchievementAcknowledgement extends IntrusiveNode {
             if (var3_int != 0) {
               var1.readString(false);
             }
-            var5_ref = MenuTransitionAndSpriteState.a((byte) -118, var4_ref_String);
+            var5_ref = MenuTransitionAndSpriteState.findContactInPrimaryListByName((byte) -118, var4_ref_String);
             var6_ref = var1.readString(false);
             var7_ref = LoginCredentials.normalizeAccountName((byte) 116, (CharSequence) ((Object) var4_ref_String));
             if (null == var7_ref) {
               var7_ref = var4_ref_String;
             }
             if (var5_ref == null) {
-              var5_ref = MenuTransitionAndSpriteState.a((byte) -41, var6_ref);
+              var5_ref = MenuTransitionAndSpriteState.findContactInPrimaryListByName((byte) -41, var6_ref);
               if (null != var5_ref) {
                 IgnoreListState.field_b.put(var5_ref, (long)var7_ref.hashCode(), 6144);
               }
@@ -106,9 +106,9 @@ final class PendingAchievementAcknowledgement extends IntrusiveNode {
           }
           var4_ref_StringLifetime1 = var1.readString(false);
           var5 = var1.readString(false);
-          var6 = ImageProducerRasterBuffer.a(0, var4_ref_StringLifetime1);
+          var6 = ImageProducerRasterBuffer.findContactInSecondaryListByName(0, var4_ref_StringLifetime1);
           if (var6 == null) {
-            var6 = ImageProducerRasterBuffer.a(param0 + 0, var5);
+            var6 = ImageProducerRasterBuffer.findContactInSecondaryListByName(param0 + 0, var5);
             if (null != var6) {
               AsyncUrlDownload.field_d.put(var6, (long)LoginCredentials.normalizeAccountName((byte) 116, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), 6144);
             }

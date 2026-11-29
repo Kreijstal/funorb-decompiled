@@ -11,14 +11,14 @@ final class ButtonRenderer extends DefaultTextWidgetRenderer {
         this(2188450, 2591221, 9543);
     }
 
-    final static void a(int param0, byte param1, int param2, int param3) {
+    final static void setMenuTextLayoutMetrics(int param0, byte param1, int param2, int param3) {
         if (param1 < -86) {
           PlayerStatsRequestQueue.field_a = param0;
           ProgressMessageDialog.field_jb = param3;
           CommonUiResources.field_b = param2;
           return;
         }
-        ButtonRenderer.a(118, (byte) 95, 42, -10);
+        ButtonRenderer.setMenuTextLayoutMetrics(118, (byte) 95, 42, -10);
         PlayerStatsRequestQueue.field_a = param0;
         ProgressMessageDialog.field_jb = param3;
         CommonUiResources.field_b = param2;
@@ -61,7 +61,7 @@ final class ButtonRenderer extends DefaultTextWidgetRenderer {
             var9 = (UiWidget) null;
             this.paintWidget(103, (UiWidget) null, -110, -12, false);
           }
-          GzipInflater.a(param1.field_h, this.field_r, var7, param1.field_o + param0, (-this.field_r[0].field_k + param1.field_q >> 1) + param3 + param1.field_i, (byte) -10);
+          GzipInflater.drawTintedThreePieceFrame(param1.field_h, this.field_r, var7, param1.field_o + param0, (-this.field_r[0].field_k + param1.field_q >> 1) + param3 + param1.field_i, (byte) -10);
           stackIn_18_0 = (param4) ? 16777215 : 7105644;
           var8 = stackIn_18_0;
           this.field_c.drawParagraph(param1.field_r, param1.field_o + param0, -2 + (param3 + param1.field_i), param1.field_h, param1.field_q, var8, -1, 1, 1, this.field_c.field_s);

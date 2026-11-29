@@ -153,7 +153,7 @@ final class AppletUrlAndChatText {
         }
     }
 
-    final static void a(String param0, byte param1) {
+    final static void updateHoverTooltip(String param0, byte param1) {
         int stackIn_16_0 = 0;
         RuntimeException stackIn_39_0 = null;
         StringBuilder stackIn_39_1 = null;

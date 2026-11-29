@@ -629,7 +629,7 @@ class EditableTextField extends InteractiveWidget {
         this.deleteSelection((byte) -56);
     }
 
-    public static void o(int param0) {
+    public static void clearDeclaredStaticReferences(int param0) {
         field_H = null;
         if (param0 != -31141) {
           CharSequence var2 = (CharSequence) null;

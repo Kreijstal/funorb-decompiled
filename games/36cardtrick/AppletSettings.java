@@ -82,7 +82,7 @@ final class AppletSettings {
           if (param1 < 16) {
             field_a = 92;
           }
-          stackIn_3_0 = EmailValidationError.a(false, param0, (byte) 112);
+          stackIn_3_0 = EmailValidationError.hasValidDisplayNameCharacters(false, param0, (byte) 112);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

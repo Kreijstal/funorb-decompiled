@@ -53,7 +53,7 @@ final class ScoreAndDisplayNameResources {
         }
     }
 
-    final static int a(AccountRequestText param0, AccountRequestText param1, int param2) {
+    final static int advanceAccountNameLookup(AccountRequestText param0, AccountRequestText param1, int param2) {
         RuntimeException var3 = null;
         byte[] var4 = null;
         int stackIn_3_0 = 0;
@@ -113,7 +113,7 @@ final class ScoreAndDisplayNameResources {
           }
           CardModelRenderer.field_a.setProgress(param2, param3, param0, (byte) -63);
           SoftwareRasterizer.clearRaster();
-          PcmOutputWorker.a(true, 40);
+          PcmOutputWorker.drawAccountDialogLayers(true, 40);
           if (param1 == 54) {
             return;
           }

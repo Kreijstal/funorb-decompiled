@@ -169,7 +169,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         }
     }
 
-    final static void a(boolean param0, byte param1, boolean param2) {
+    final static void drawAccountDialogBackdrop(boolean param0, byte param1, boolean param2) {
         if (param1 != 55) {
           return;
         }
@@ -178,7 +178,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         } else {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_l, SoftwareRasterizer.field_g, 0, 192);
         }
-        PcmOutputWorker.a(param0, param1 + 62);
+        PcmOutputWorker.drawAccountDialogLayers(param0, param1 + 62);
     }
 
     static {

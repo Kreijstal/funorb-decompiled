@@ -126,7 +126,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static PcmStreamMixer r(int param0) {
+    final static PcmStreamMixer getSharedPcmMixer(int param0) {
         if (param0 != 77) {
           return (PcmStreamMixer) null;
         }
@@ -280,7 +280,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             return;
           }
           if (param1 != -109) {
-            ProgressMessageDialog.r(87);
+            ProgressMessageDialog.getSharedPcmMixer(87);
           }
           stackIn_8_1 = (param2 == 256);
           this.field_qb = stackIn_8_1;

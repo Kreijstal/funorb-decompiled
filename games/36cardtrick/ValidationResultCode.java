@@ -14,7 +14,7 @@ final class ValidationResultCode {
         throw new IllegalStateException();
     }
 
-    final static String b(int param0) {
+    final static String getLocalPlayerDisplayNameOrEmpty(int param0) {
         if (null == PlayerNameAndInterfaceText.field_c) {
           return "";
         }
@@ -39,7 +39,7 @@ final class ValidationResultCode {
         field_a = null;
     }
 
-    final static void a(byte param0) {
+    final static void clearArchiveAndFontReferences(byte param0) {
         CheckboxWidget.field_F = null;
         if (param0 != -12) {
           return;

@@ -8,7 +8,7 @@ final class DiskCacheWorker implements Runnable {
     private Thread field_d;
     private boolean field_c;
 
-    final static void a(int param0) {
+    final static void readAchievementSubmissionReplies(int param0) {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;

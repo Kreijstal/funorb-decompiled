@@ -145,7 +145,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             var6 = (String) null;
             ValidationStatusIcon.openHttpUrlOnWindows((String) null, 104);
           }
-          stackIn_3_0 = InteractiveWidget.a(param1, 117, var4_int, var5);
+          stackIn_3_0 = InteractiveWidget.loadRgbSpriteFramesById(param1, 117, var4_int, var5);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

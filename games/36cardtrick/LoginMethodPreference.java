@@ -143,7 +143,7 @@ final class LoginMethodPreference {
 
     final void rememberLoginMethod(java.applet.Applet param0, int param1) {
         try {
-          HighscoreRequest.a(31536000L, 126, "jagex-last-login-method", this.field_a, param0);
+          HighscoreRequest.writeExpiringAppletCookie(31536000L, 126, "jagex-last-login-method", this.field_a, param0);
           if (param1 != 0) {
             this.field_a = (String) null;
           }

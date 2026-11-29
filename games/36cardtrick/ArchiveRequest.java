@@ -20,7 +20,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         field_k = null;
     }
 
-    final static boolean a(String param0, byte param1, String param2) {
+    final static boolean containsNameOrReverseWithoutUnderscores(String param0, byte param1, String param2) {
         String var3 = null;
         boolean stackIn_8_0 = false;
         RuntimeException stackIn_11_0 = null;

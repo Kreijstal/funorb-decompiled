@@ -62,10 +62,10 @@ final class SecondaryNodeHashTable {
         PcmOutputWorker.exitFullscreenAndRestoreFocus(true);
         if (MarkerSliderRenderer.field_c != null) {
           AccountCreationResultPanel.detachCanvasInputListeners(MarkerSliderRenderer.field_c, (byte) -76);
-          OutlinedTextWidgetRenderer.b((byte) 123);
-          DelayedIncomingPacket.d(param0 ^ param0);
+          OutlinedTextWidgetRenderer.clearGlobalKeyboardInputHandler((byte) 123);
+          DelayedIncomingPacket.clearGlobalMouseInputHandler(param0 ^ param0);
           DialogMessagePane.closeArchiveAndCacheServices((byte) -122);
-          if (BoundedRandomAccessFile.b((byte) -112)) {
+          if (BoundedRandomAccessFile.isGameServiceConnectionReady((byte) -112)) {
             NetworkArchiveRequest.field_r.writeCipheredByte(1, 0);
             LoginCredentialType.flushOutgoingGamePackets((byte) -38, 0);
             GameConnectionCleanup.closeGameConnection((byte) -126);
@@ -74,10 +74,10 @@ final class SecondaryNodeHashTable {
           GameConnectionCleanup.closeGameConnection((byte) -126);
           return;
         }
-        OutlinedTextWidgetRenderer.b((byte) 123);
-        DelayedIncomingPacket.d(param0 ^ param0);
+        OutlinedTextWidgetRenderer.clearGlobalKeyboardInputHandler((byte) 123);
+        DelayedIncomingPacket.clearGlobalMouseInputHandler(param0 ^ param0);
         DialogMessagePane.closeArchiveAndCacheServices((byte) -122);
-        if (!BoundedRandomAccessFile.b((byte) -112)) {
+        if (!BoundedRandomAccessFile.isGameServiceConnectionReady((byte) -112)) {
           GameConnectionCleanup.closeGameConnection((byte) -126);
           return;
         }

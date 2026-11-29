@@ -44,12 +44,12 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     public final void onWidgetActivated(int param0, int param1, int param2, InteractiveWidget param3, int param4) {
         if (this.field_ub) {
-          AccountScreenAndDateResources.a(false, (byte) -2, true);
+          AccountScreenAndDateResources.openLoginDialogWithoutPrefill(false, (byte) -2, true);
           return;
         }
         try {
           int var6_int = -69 / ((param1 + 62) / 32);
-          SecondaryNodeDequeIterator.a((byte) 120);
+          SecondaryNodeDequeIterator.beginLoginWithCreatedAccount((byte) 120);
           this.closeDialog(116);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapException((Throwable) ((Object) runtimeException), "bg.I(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
@@ -78,7 +78,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                   this.field_ub = true;
                   var4 = ValidationStatusWidget.field_N;
                 } else {
-                  IntrusiveNode.a((byte) 18);
+                  IntrusiveNode.setActiveAppletStartupMarker((byte) 18);
                   this.field_ub = true;
                   var4 = ValidationStatusWidget.field_N;
                 }
@@ -205,7 +205,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         return new QuickChatDynamicCommand[]{HighscoreRequest.field_n, ArchiveSourceManager.field_l, NetworkGameClient.field_k, AccountReplyAndRasterClipState.field_b, RegistrationAgreementPane.field_H, RegistrationAgreementPane.field_J, AccountScreenAndDateResources.field_d, DraggableWidgetContainer.field_A, AchievementProgressRequest.field_g, MenuSelectionState.field_a, ClientRequestAndOverlayState.field_a, ChatMessage.field_e, RichTextWidget.field_G, EmailLoginCredentials.field_g};
     }
 
-    final static int a(int param0, int param1, IsaacRandom param2) {
+    final static int nextRandomIntBelowBound(int param0, int param1, IsaacRandom param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;

@@ -113,16 +113,16 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static void c(int param0) {
+    final static void reopenEmptyAccountLoginForm(int param0) {
         if (param0 != 0) {
-          RichTextLayout.c(-117);
+          RichTextLayout.reopenEmptyAccountLoginForm(-117);
         }
         IndexedSpriteState.replaceAccountContentWithLoginForm("", param0 - 23804, (String) null);
     }
 
     public static void clearDeclaredStaticReferences(int param0) {
         if (param0 > -112) {
-          RichTextLayout.c(-70);
+          RichTextLayout.reopenEmptyAccountLoginForm(-70);
         }
         field_k = null;
     }

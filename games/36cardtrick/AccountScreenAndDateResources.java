@@ -7,14 +7,14 @@ final class AccountScreenAndDateResources {
     static String field_a;
     static int field_c;
 
-    final static void a(boolean param0, byte param1, boolean param2) {
+    final static void openLoginDialogWithoutPrefill(boolean param0, byte param1, boolean param2) {
         LoginAndMenuTextResources.openLoginDialog((String) null, param1 ^ -1026, param0, param2);
         if (param1 != -2) {
           field_d = (QuickChatDynamicCommand) null;
         }
     }
 
-    final static void a(PacketBuffer param0, boolean param1, int param2, int param3, int param4) {
+    final static void writeClientHandshakePreamble(PacketBuffer param0, boolean param1, int param2, int param3, int param4) {
         try {
           param0.writeByte(-9469, 12);
           param0.writeShort(17, 26040);
