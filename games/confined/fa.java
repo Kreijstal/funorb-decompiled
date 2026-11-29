@@ -156,9 +156,9 @@ final class fa extends InteractiveWidget {
 
     final static void attachMouseListeners(boolean param0, java.awt.Component param1) {
         try {
-          param1.addMouseListener(tf.field_a);
-          param1.addMouseMotionListener(tf.field_a);
-          param1.addFocusListener(tf.field_a);
+          param1.addMouseListener(EntityMotionSnapshot.field_a);
+          param1.addMouseMotionListener(EntityMotionSnapshot.field_a);
+          param1.addFocusListener(EntityMotionSnapshot.field_a);
           if (param0) {
             field_U = (RgbSprite) null;
           }

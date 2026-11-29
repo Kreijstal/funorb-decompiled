@@ -32,7 +32,7 @@ abstract class LoginCredentials {
         field_f = null;
     }
 
-    abstract si getLoginMethod(byte param0);
+    abstract LoginPacketMethod getLoginMethod(byte param0);
 
     abstract void writeCredentials(PacketBuffer param0, byte param1);
 

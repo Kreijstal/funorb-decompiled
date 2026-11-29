@@ -178,7 +178,7 @@ final class SecondaryNodeDeque {
           if (BeamSoundSource.containsTextOrReverse(param1, (byte) -89, param2)) {
             return false;
           }
-          if (qd.a(param1, param2, false)) {
+          if (TextAndHitTestSupport.containsNameOrReverseWithoutUnderscores(param1, param2, false)) {
             return false;
           }
           if (!DirectByteStorage.a(param1, 0, param2)) {

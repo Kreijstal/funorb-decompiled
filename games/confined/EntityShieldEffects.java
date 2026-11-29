@@ -19,7 +19,7 @@ final class EntityShieldEffects {
     int field_b;
     private DynamicLight field_j;
 
-    final void tickShieldEffects(tf param0, int param1) {
+    final void tickShieldEffects(EntityMotionSnapshot param0, int param1) {
         int stackIn_6_0 = 0;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
@@ -53,7 +53,7 @@ final class EntityShieldEffects {
           }
           if (param0 != null &&
             0 != (this.field_o | this.field_a)) {
-            param0.b(param1 ^ 117);
+            param0.captureEntityMotion(param1 ^ 117);
           }
           this.field_i.field_m = this.field_o >> 7;
           var3_intLifetime1 = this.field_a;
@@ -88,7 +88,7 @@ final class EntityShieldEffects {
         SpatialSoundSource var20 = null;
         int var18 = Confined.field_J ? 1 : 0;
         int var3 = (int)(1024.0 * this.field_n.field_C * this.field_n.field_C);
-        kl var4 = new kl(this.field_n.field_A, this.field_n.field_E, this.field_n.field_t, this.field_n.field_D, 1.0, var3, this.field_f ? ClusterMissileShell.field_gb : ClusterMissileShell.field_cb, param0);
+        ParticleCloud var4 = new ParticleCloud(this.field_n.field_A, this.field_n.field_E, this.field_n.field_t, this.field_n.field_D, 1.0, var3, this.field_f ? ClusterMissileShell.field_gb : ClusterMissileShell.field_cb, param0);
         for (var5 = 0; var3 > var5; var5++) {
           var6 = -0.999 + Math.random() * 0.998;
           var8 = Math.sqrt(1.0 - var6 * var6) * this.field_n.field_C;
@@ -548,7 +548,7 @@ final class EntityShieldEffects {
               if (var7 > 0) {
                 if (!this.field_f) {
                   if (!this.field_h) {
-                    stackIn_19_0 = uc.field_U;
+                    stackIn_19_0 = ClusterMine.field_U;
                   } else {
                     stackIn_19_0 = DiskCacheWorker.field_e;
                   }
@@ -576,7 +576,7 @@ final class EntityShieldEffects {
               if (!this.field_h) {
                 stackIn_30_0 = DropTargetWidgetContainer.field_M;
               } else {
-                stackIn_30_0 = qd.field_c;
+                stackIn_30_0 = TextAndHitTestSupport.field_c;
               }
               stackIn_32_0 = stackIn_30_0[this.field_m >> 1 & 3];
               stackIn_32_1 = var22 - var24;
@@ -685,7 +685,7 @@ final class EntityShieldEffects {
         int stackIn_25_2 = 0;
         int stackIn_29_1 = 0;
         int var7;
-        tf var8;
+        EntityMotionSnapshot var8;
         int var7Lifetime1;
         if (this.field_l) {
           stackIn_4_1 = this.field_a;
@@ -725,8 +725,8 @@ final class EntityShieldEffects {
           this.field_c = stackIn_29_1;
           return param2;
         }
-        var8 = (tf) null;
-        this.tickShieldEffects((tf) null, -72);
+        var8 = (EntityMotionSnapshot) null;
+        this.tickShieldEffects((EntityMotionSnapshot) null, -72);
         var7Lifetime1 = (int)(0.5 + Math.pow(0.5, (double)this.field_b / 4.0) * (double)param3);
         if (0 >= this.field_d) {
           return 0.0;

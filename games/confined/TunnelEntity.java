@@ -1032,16 +1032,16 @@ abstract class TunnelEntity extends DualLinkNode {
         }
     }
 
-    final static fg findSecondaryContactByName(String param0, boolean param1) {
+    final static ContactEntry findSecondaryContactByName(String param0, boolean param1) {
         String var2 = null;
-        fg var3 = null;
+        ContactEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
         Object stackIn_7_0 = null;
         Object stackIn_10_0 = null;
-        fg stackIn_18_0 = null;
+        ContactEntry stackIn_18_0 = null;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -1057,15 +1057,15 @@ abstract class TunnelEntity extends DualLinkNode {
           }
           if (param0.length() == 0) {
             stackIn_7_0 = null;
-            return (fg) (stackIn_7_0);
+            return (ContactEntry) (stackIn_7_0);
           }
           var6 = (CharSequence) ((Object) param0);
           var2 = hh.a(0, var6);
           if (var2 == null) {
             stackIn_10_0 = null;
-            return (fg) (stackIn_10_0);
+            return (ContactEntry) (stackIn_10_0);
           }
-          var3 = (fg) (AccountCreationResultPanel.field_Db.findFirstByKey((long)var2.hashCode(), -1));
+          var3 = (ContactEntry) (AccountCreationResultPanel.field_Db.findFirstByKey((long)var2.hashCode(), -1));
           if (!param1) {
             field_x = (PcmSample) null;
           }
@@ -1076,7 +1076,7 @@ abstract class TunnelEntity extends DualLinkNode {
               stackIn_18_0 = var3;
               return stackIn_18_0;
             }
-            var3 = (fg) (AccountCreationResultPanel.field_Db.findNextByKey(-11));
+            var3 = (ContactEntry) (AccountCreationResultPanel.field_Db.findNextByKey(-11));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

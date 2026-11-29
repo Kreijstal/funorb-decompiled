@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class th extends AcceleratingProjectile {
+final class ConcussionMissile extends AcceleratingProjectile {
     static String[] field_eb;
     static String field_fb;
     private DynamicLight field_db;
     static PcmSample field_bb;
     static volatile boolean field_cb;
 
-    th(GameSession param0, PlayerShip param1) {
+    ConcussionMissile(GameSession param0, PlayerShip param1) {
         super(param0, param1, 0.4, 0.02, 64.0, AccountRegistrationPanel.field_cb);
         this.field_db = new DynamicLight((TunnelEntity) (this));
         try {
@@ -18,7 +18,7 @@ final class th extends AcceleratingProjectile {
         }
     }
 
-    th(GameSession param0, MovingTunnelEntity param1, double[] param2, double param3, double param4, double param5) {
+    ConcussionMissile(GameSession param0, MovingTunnelEntity param1, double[] param2, double param3, double param4, double param5) {
         super(param0, param1, 0.4, 0.02, 8.0, param2, param3, param4, param5, AccountRegistrationPanel.field_cb);
         this.field_db = new DynamicLight((TunnelEntity) (this));
         try {
@@ -35,7 +35,7 @@ final class th extends AcceleratingProjectile {
           field_fb = null;
           return;
         }
-        th.clearDeclaredStaticReferences(97);
+        ConcussionMissile.clearDeclaredStaticReferences(97);
         field_eb = null;
         field_bb = null;
         field_fb = null;
@@ -78,13 +78,13 @@ final class th extends AcceleratingProjectile {
           stackIn_8_0 = (!(param3.field_N * var12 + (var10 * param3.field_H + param3.field_P * var8) > 0.0)) ? 0 : 1;
           var14 = stackIn_8_0;
           if (var14 != 0) {
-            this.drawLitEntityModel(e.field_a, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
+            this.drawLitEntityModel(QuickChatParameterType.field_a, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
           }
           ProjectedSpriteSupport.drawProjectedAdditiveSprite(-(this.field_C * var8) + this.field_E, 0.2 * this.field_C, (byte) -11, 256, this.field_D - this.field_C * var12, -(this.field_C * var10) + this.field_t, wb.field_a, param1, param3);
           if (var14 != 0) {
             return;
           }
-          this.drawLitEntityModel(e.field_a, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
+          this.drawLitEntityModel(QuickChatParameterType.field_a, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

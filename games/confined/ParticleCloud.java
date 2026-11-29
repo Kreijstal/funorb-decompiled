@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kl extends TunnelEntity {
+final class ParticleCloud extends TunnelEntity {
     private int[] field_K;
     private int field_N;
     private int[] field_P;
@@ -49,7 +49,7 @@ final class kl extends TunnelEntity {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != -16420) {
-          kl.clearStaticReferences(119);
+          ParticleCloud.clearStaticReferences(119);
         }
         field_G = null;
         field_R = null;
@@ -88,7 +88,7 @@ final class kl extends TunnelEntity {
         HomingProjectile var38 = null;
         var37 = Confined.field_J ? 1 : 0;
         try {
-          this.c(false);
+          this.advanceParticleCloud(false);
           if (param2 > -5) {
             var38 = (HomingProjectile) null;
             this.onHomingProjectileContact(5, (HomingProjectile) null);
@@ -195,7 +195,7 @@ final class kl extends TunnelEntity {
         return false;
     }
 
-    private final double c(int param0, int param1) {
+    private final double sampleParticleFieldComponent(int param0, int param1) {
         int var4 = 0;
         int var5 = Confined.field_J ? 1 : 0;
         int var3 = 0;
@@ -206,7 +206,7 @@ final class kl extends TunnelEntity {
         return (double)var3 * SocketArchiveNetworkClient.field_r;
     }
 
-    private final void c(boolean param0) {
+    private final void advanceParticleCloud(boolean param0) {
         boolean stackIn_18_1 = false;
         int var2;
         int var3;
@@ -238,9 +238,9 @@ final class kl extends TunnelEntity {
             var10 = this.field_O[var9];
             var12 = this.field_I[var9];
             var14 = this.field_M[var9];
-            var10 = var10 + this.c(0, 0);
-            var12 = var12 + this.c(0, 1);
-            var14 = var14 + this.c(0, 2);
+            var10 = var10 + this.sampleParticleFieldComponent(0, 0);
+            var12 = var12 + this.sampleParticleFieldComponent(0, 1);
+            var14 = var14 + this.sampleParticleFieldComponent(0, 2);
             var16 = 1.0 - var5 * Math.sqrt(var14 * var14 + (var10 * var10 + var12 * var12));
             if (var7 > var16) {
               var16 = var7;
@@ -370,7 +370,7 @@ final class kl extends TunnelEntity {
         return false;
     }
 
-    kl(GameSession param0, double param1, double param2, double param3, double param4, int param5, int[] param6, boolean param7) {
+    ParticleCloud(GameSession param0, double param1, double param2, double param3, double param4, int param5, int[] param6, boolean param7) {
         super(param0, param1, param2, param3, param4);
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;

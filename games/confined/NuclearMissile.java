@@ -3,7 +3,7 @@
  */
 final class NuclearMissile extends AcceleratingProjectile {
     private DynamicLight field_cb;
-    static fi field_bb;
+    static FieldValidationStatus field_bb;
     static String field_fb;
     static String field_hb;
     private double field_gb;
@@ -338,7 +338,7 @@ final class NuclearMissile extends AcceleratingProjectile {
     }
 
     static {
-        field_bb = new fi();
+        field_bb = new FieldValidationStatus();
         field_hb = "You already have 4 nuclear missiles";
         field_fb = "Continue";
         field_db = new byte[520];

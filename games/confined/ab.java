@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ab {
-    static fi field_b;
+    static FieldValidationStatus field_b;
     static int field_a;
 
     final static int a(int param0, int param1, int param2) {
@@ -28,11 +28,11 @@ final class ab {
               var6 = PowerUpPickup.a(param0 ^ -3, ByteArrayPoolSupport.field_c[var3_int], true);
               var4 = var4 + kb.field_b;
               var7 = StandardContentDialog.field_vb - (var6 >> 1);
-              if (qd.a(param1, var4, (GameEffectAndFrameSupport.field_g << 1) + var6, param2, true, -GameEffectAndFrameSupport.field_g + var7, (SocketConnector.field_d << 1) + af.field_Z)) {
+              if (TextAndHitTestSupport.isPointInsideRectangle(param1, var4, (GameEffectAndFrameSupport.field_g << 1) + var6, param2, true, -GameEffectAndFrameSupport.field_g + var7, (SocketConnector.field_d << 1) + BasicMine.field_Z)) {
                 stackIn_7_0 = var5;
                 return stackIn_7_0;
               }
-              var4 = var4 + (kb.field_b + (SocketConnector.field_d << 1) + af.field_Z);
+              var4 = var4 + (kb.field_b + (SocketConnector.field_d << 1) + BasicMine.field_Z);
             }
             var3_int++;
           }
@@ -83,7 +83,7 @@ final class ab {
     final static void a(int param0) {
         cb.field_a.playSample(GameCanvas.field_d, 100, fa.field_S * 48 >> 7);
         if (param0 != 2026) {
-          field_b = (fi) null;
+          field_b = (FieldValidationStatus) null;
         }
     }
 
@@ -96,6 +96,6 @@ final class ab {
 
     static {
         field_a = 0;
-        field_b = new fi();
+        field_b = new FieldValidationStatus();
     }
 }

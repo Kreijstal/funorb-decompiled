@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class on {
+abstract class CanvasRasterBufferFactory {
     static int[] field_f;
     static java.security.SecureRandom field_d;
     static String field_b;
@@ -9,7 +9,7 @@ abstract class on {
     static String[] field_c;
     static int field_a;
 
-    final static AwtRasterBuffer a(java.awt.Component param0, int param1, int param2, int param3) {
+    final static AwtRasterBuffer createComponentRasterBuffer(java.awt.Component param0, int param1, int param2, int param3) {
         try {
           Class var4 = null;
           Throwable var4_ref = null;
@@ -67,7 +67,7 @@ abstract class on {
           field_c = null;
           return;
         }
-        on.clearStaticReferences(-91);
+        CanvasRasterBufferFactory.clearStaticReferences(-91);
         field_f = null;
         field_d = null;
         field_b = null;

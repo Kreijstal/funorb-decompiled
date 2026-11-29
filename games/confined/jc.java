@@ -17,16 +17,16 @@ final class jc {
           if (!ProgressDialog.pollIncomingBytes(1, (byte) -78)) {
             return false;
           }
-          EncodedNameLoginCredentials.field_i = e.field_c.readUnsignedByte(32);
-          e.field_c.position = 0;
+          EncodedNameLoginCredentials.field_i = QuickChatParameterType.field_c.readUnsignedByte(32);
+          QuickChatParameterType.field_c.position = 0;
         }
         if (EncodedNameLoginCredentials.field_i != -2) {
           var1 = -122 / ((param0 + 9) / 57);
           return ProgressDialog.pollIncomingBytes(EncodedNameLoginCredentials.field_i, (byte) 43);
         }
         if (ProgressDialog.pollIncomingBytes(2, (byte) -111)) {
-          EncodedNameLoginCredentials.field_i = e.field_c.readUnsignedShort((byte) 25);
-          e.field_c.position = 0;
+          EncodedNameLoginCredentials.field_i = QuickChatParameterType.field_c.readUnsignedShort((byte) 25);
+          QuickChatParameterType.field_c.position = 0;
           var1Lifetime1 = -122 / ((param0 + 9) / 57);
           return ProgressDialog.pollIncomingBytes(EncodedNameLoginCredentials.field_i, (byte) 43);
         }

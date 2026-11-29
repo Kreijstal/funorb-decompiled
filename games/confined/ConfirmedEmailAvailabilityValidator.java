@@ -6,7 +6,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     static String[] field_k;
     private boolean field_h;
     static boolean field_n;
-    static e field_l;
+    static QuickChatParameterType field_l;
     private MatchingFieldValidator field_j;
     static String field_m;
     static String field_i;
@@ -73,7 +73,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (!param1) {
             ConfirmedEmailAvailabilityValidator.a(false, true, -100, true);
           }
-          stackIn_10_0 = si.field_d;
+          stackIn_10_0 = LoginPacketMethod.field_d;
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -89,20 +89,20 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final fi getValidationStatus(byte param0, String param1) {
+    final FieldValidationStatus getValidationStatus(byte param0, String param1) {
         vj var3 = null;
         RuntimeException var3_ref = null;
-        fi stackIn_2_0 = null;
-        fi stackIn_5_0 = null;
-        fi stackIn_10_0 = null;
-        fi stackIn_15_0 = null;
+        FieldValidationStatus stackIn_2_0 = null;
+        FieldValidationStatus stackIn_5_0 = null;
+        FieldValidationStatus stackIn_10_0 = null;
+        FieldValidationStatus stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 > -44) {
-            stackIn_2_0 = (fi) null;
+            stackIn_2_0 = (FieldValidationStatus) null;
             return stackIn_2_0;
           }
           if (this.field_j.getValidationStatus((byte) -112, param1) == fb.field_e) {
@@ -110,7 +110,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_5_0;
           }
           if (!param1.equals(this.field_o)) {
-            var3 = uc.getOrRefreshEmailValidation(-112, param1);
+            var3 = ClusterMine.getOrRefreshEmailValidation(-112, param1);
             if (!var3.c(17237)) {
               stackIn_10_0 = StatefulWidgetStyle.field_x;
               return stackIn_10_0;
@@ -194,7 +194,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     static {
         field_k = new String[]{null, "To store your progress, you<nbsp>must", "To store your score, you<nbsp>must", "To store your score and progress, you<nbsp>must", "To store your achievements, you<nbsp>must", "To store your achievements and progress, you<nbsp>must", "To store your achievements and score, you<nbsp>must", "To store your achievements, score and progress, you<nbsp>must"};
         field_n = false;
-        field_l = new e(0, 2, 2, 1);
+        field_l = new QuickChatParameterType(0, 2, 2, 1);
         field_i = "Return to Pause Menu";
     }
 }

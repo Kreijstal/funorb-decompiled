@@ -144,7 +144,7 @@ abstract class MouseWheelInput {
               if (var31 != 0) {
                 if (stackIn_59_0 < stackIn_59_1) {
                   stackIn_68_0 = ~var18;
-                  stackIn_68_1 = ~tf.field_m.length;
+                  stackIn_68_1 = ~EntityMotionSnapshot.field_m.length;
                   break scanLoop1;
                 }
                 decompiledFrameRemainder0 = false;
@@ -231,7 +231,7 @@ abstract class MouseWheelInput {
                     break;
                   }
                   stackIn_68_0 = ~var18;
-                  stackIn_68_1 = ~tf.field_m.length;
+                  stackIn_68_1 = ~EntityMotionSnapshot.field_m.length;
                   if (var31 != 0) {
                     break scanLoop1;
                   }
@@ -241,7 +241,7 @@ abstract class MouseWheelInput {
                   var19 = param6.field_E[var18];
                   var20 = param6.field_y[var18];
                   var21Lifetime2 = param6.field_r[var18];
-                  tf.field_m[var18] = var20 * var12 + var9 * var19 + var21Lifetime2 * var15 >> 16;
+                  EntityMotionSnapshot.field_m[var18] = var20 * var12 + var9 * var19 + var21Lifetime2 * var15 >> 16;
                   TextLineMetrics.field_c[var18] = var19 * var10 + (var20 * var13 + var16 * var21Lifetime2) >> 16;
                   LoginPanel.field_R[var18] = var14 * var20 + (var11 * var19 + var17 * var21Lifetime2) >> 16;
                   var18++;

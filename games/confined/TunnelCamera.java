@@ -272,7 +272,7 @@ final class TunnelCamera extends TunnelEntity {
         if (param0 != 10959) {
           this.field_M = -0.7009354851461643;
         }
-        if (!ServerResponseHandlers.a(param0 ^ -10939)) {
+        if (!ServerResponseHandlers.shouldDrawInternalView(param0 ^ -10939)) {
           this.field_O = this.field_D;
           this.field_L = this.field_t;
           this.field_T = this.field_E;
@@ -470,7 +470,7 @@ final class TunnelCamera extends TunnelEntity {
         if (param0 != 3230) {
           this.participatesInEntityCollisions((byte) 61);
         }
-        if (ServerResponseHandlers.a(-111)) {
+        if (ServerResponseHandlers.shouldDrawInternalView(-111)) {
           this.field_A.field_B.field_jb.writeRotationMatrix((byte) 107, var32);
           this.field_N = var32[11];
           this.field_V = var32[6];
@@ -514,7 +514,7 @@ final class TunnelCamera extends TunnelEntity {
           if (param1.field_d != 0 ||
             param1.field_i != 0) {
             for (var2_int = 0; var2_int < SolidFrameFactory.field_a; var2_int++) {
-              var3 = kl.field_R[var2_int];
+              var3 = ParticleCloud.field_R[var2_int];
               if (var3.field_a == 2 &&
                 var3.field_d == param1.field_d &&
                 param1.field_i == var3.field_i) {

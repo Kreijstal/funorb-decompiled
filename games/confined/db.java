@@ -28,7 +28,7 @@ class db extends DefaultTextWidgetRenderer {
     public final void paintWidget(byte param0, int param1, boolean param2, UiWidget param3, int param4) {
         try {
           if (param2) {
-            ea.a(true, param4 + param3.field_m, param1 + param3.field_q, param3.field_z, param3.field_F);
+            FaceNormal.drawBeveledBarFrame(true, param4 + param3.field_m, param1 + param3.field_q, param3.field_z, param3.field_F);
           }
           if (param0 >= -97) {
             db.clearStaticReferences((byte) -16);

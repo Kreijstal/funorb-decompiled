@@ -13,7 +13,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
     private boolean field_f;
     int field_s;
     int field_k;
-    static si field_e;
+    static LoginPacketMethod field_e;
     static String field_t;
     static String field_o;
     int field_b;
@@ -724,7 +724,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
     }
 
     static {
-        field_e = new si(2);
+        field_e = new LoginPacketMethod(2);
         field_o = null;
         field_l = 50;
         field_t = "This creates a powerful#defensive force field#around your ship.";

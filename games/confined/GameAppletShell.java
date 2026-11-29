@@ -32,7 +32,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (rj.field_e == this &&
             !Quaternion.field_b) {
             AccountRequestState.field_f = true;
-            if (si.field_b &&
+            if (LoginPacketMethod.field_b &&
               ri.correctedCurrentTimeMillis(-3) - kj.field_a > 1000L) {
               var2 = param0.getClipBounds();
               if (var2 != null) {
@@ -155,7 +155,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           BoundedRandomAccessFile.field_b = param0 & BoundedRandomAccessFile.field_b + 1;
           var6 = this;
           synchronized (var6) {
-            on.field_e = IsaacRandom.field_f;
+            CanvasRasterBufferFactory.field_e = IsaacRandom.field_f;
           }
           this.updateClient(-1);
           return;
@@ -223,7 +223,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           fb.field_b.addFocusListener((java.awt.event.FocusListener) (this));
           fb.field_b.requestFocus();
           IsaacRandom.field_f = true;
-          on.field_e = true;
+          CanvasRasterBufferFactory.field_e = true;
           AccountRequestState.field_f = true;
           OverlayStateSupport.field_a = false;
           kj.field_a = ri.correctedCurrentTimeMillis(-3);
@@ -500,7 +500,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   if (stackIn_81_0 > stackIn_81_1) {
                     break;
                   }
-                  si.field_b = true;
+                  LoginPacketMethod.field_b = true;
                   break;
                 }
               }
@@ -520,7 +520,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 g.recordMaximumHeapMegabytes(-1);
                 this.recreateGameCanvas(125);
-                RegistrationAgreementPane.field_S = on.a((java.awt.Component) ((Object) fb.field_b), AccountAndLogoSupport.field_b, ChargeCannonProjectile.field_ab, 1359);
+                RegistrationAgreementPane.field_S = CanvasRasterBufferFactory.createComponentRasterBuffer((java.awt.Component) ((Object) fb.field_b), AccountAndLogoSupport.field_b, ChargeCannonProjectile.field_ab, 1359);
                 this.initializeClient(-3998);
                 ProjectileRay.field_gb = ProxySocketConnector.e(1);
                 do {

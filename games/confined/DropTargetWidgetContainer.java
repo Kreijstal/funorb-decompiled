@@ -56,7 +56,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         RuntimeException decompiledCaughtException = null;
         var6 = Confined.field_J ? 1 : 0;
         try {
-          var9 = e.field_c;
+          var9 = QuickChatParameterType.field_c;
           var2 = var9.readUnsignedByte(32);
           if (param0 == var2) {
             var3_ref_pe = (BytePayloadReadRequest) (IntrusiveNodeHashTable.field_e.beginForward(param0 + 38));

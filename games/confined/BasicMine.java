@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class af extends DampedProjectile {
+final class BasicMine extends DampedProjectile {
     static PrimaryNodeDeque field_cb;
     static String field_ab;
     static int field_Z;
@@ -22,7 +22,7 @@ final class af extends DampedProjectile {
         }
     }
 
-    af(GameSession param0, MovingTunnelEntity param1, Quaternion param2) {
+    BasicMine(GameSession param0, MovingTunnelEntity param1, Quaternion param2) {
         super(param0, param1, param2, 0.2, 0.03, 16.0);
         try {
           kj.a(EnemyFighter.field_Hb, 96, param1);
@@ -41,7 +41,7 @@ final class af extends DampedProjectile {
         field_U = null;
     }
 
-    final static java.awt.Frame a(int param0, int param1, int param2, int param3, PlatformTaskDispatcher param4, int param5) {
+    final static java.awt.Frame openFullscreenFrame(int param0, int param1, int param2, int param3, PlatformTaskDispatcher param4, int param5) {
         int var8 = 0;
         Object stackIn_3_0 = null;
         Object stackIn_8_0 = null;
@@ -105,7 +105,7 @@ final class af extends DampedProjectile {
           if (var11.status != 2) {
             return var7;
           }
-          si.exitFullscreenAndDisposeFrame(var7, param4, true);
+          LoginPacketMethod.exitFullscreenAndDisposeFrame(var7, param4, true);
           stackIn_39_0 = null;
           return (java.awt.Frame) (stackIn_39_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

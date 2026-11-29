@@ -44,7 +44,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (!param1) {
             this.checkedName = (String) null;
           }
-          stackIn_18_0 = th.field_fb;
+          stackIn_18_0 = ConcussionMissile.field_fb;
           return stackIn_18_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -96,14 +96,14 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final fi getValidationStatus(byte param0, String param1) {
+    final FieldValidationStatus getValidationStatus(byte param0, String param1) {
         AccountServiceResult var3 = null;
         RuntimeException var3_ref = null;
         PlayerShip var4 = null;
         CharSequence var5 = null;
-        fi stackIn_4_0 = null;
-        fi stackIn_11_0 = null;
-        fi stackIn_16_0 = null;
+        FieldValidationStatus stackIn_4_0 = null;
+        FieldValidationStatus stackIn_11_0 = null;
+        FieldValidationStatus stackIn_16_0 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;

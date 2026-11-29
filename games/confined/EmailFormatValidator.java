@@ -54,7 +54,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           if (param1) {
-            stackIn_7_0 = si.field_d;
+            stackIn_7_0 = LoginPacketMethod.field_d;
             return stackIn_7_0;
           }
           stackIn_5_0 = (String) null;
@@ -73,21 +73,21 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final fi getValidationStatus(byte param0, String param1) {
+    final FieldValidationStatus getValidationStatus(byte param0, String param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
-        fi stackIn_5_0 = null;
-        fi stackIn_9_0 = null;
+        FieldValidationStatus stackIn_5_0 = null;
+        FieldValidationStatus stackIn_9_0 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          stackIn_3_0 = (null != nl.validateEmailAddress(0, param1)) ? 0 : 1;
+          stackIn_3_0 = (null != DialogFrameAndTextSupport.validateEmailAddress(0, param1)) ? 0 : 1;
           var3_int = stackIn_3_0;
           if (param0 > -44) {
-            stackIn_5_0 = (fi) null;
+            stackIn_5_0 = (FieldValidationStatus) null;
             return stackIn_5_0;
           }
           if (var3_int != 0) {

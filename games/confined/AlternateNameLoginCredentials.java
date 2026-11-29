@@ -41,7 +41,7 @@ final class AlternateNameLoginCredentials extends EncodedNameLoginCredentials {
         field_k = null;
     }
 
-    final si getLoginMethod(byte param0) {
+    final LoginPacketMethod getLoginMethod(byte param0) {
         int var2 = 114 % ((param0 - 51) / 57);
         return BufferedSocket.field_c;
     }

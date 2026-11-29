@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class fb {
-    static fi field_e;
+    static FieldValidationStatus field_e;
     static java.awt.Canvas field_b;
     static String[] field_d;
     static vj field_a;
@@ -84,7 +84,7 @@ final class fb {
     }
 
     static {
-        field_e = new fi();
+        field_e = new FieldValidationStatus();
         field_d = new String[10];
     }
 }

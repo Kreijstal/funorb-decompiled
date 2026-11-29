@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class wj extends on {
+abstract class wj extends CanvasRasterBufferFactory {
     wj() {
     }
 }

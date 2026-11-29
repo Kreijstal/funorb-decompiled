@@ -31,13 +31,13 @@ final class MatchStatisticsRequest extends IntrusiveNode {
         int var11Lifetime1;
         var12 = Confined.field_J ? 1 : 0;
         try {
-          var13 = e.field_c;
+          var13 = QuickChatParameterType.field_c;
           var15 = var13;
           var2 = var15.readUnsignedByte(32);
-          var3 = (MatchStatisticsRequest) (uc.field_bb.beginForward(77));
+          var3 = (MatchStatisticsRequest) (ClusterMine.field_bb.beginForward(77));
           while (var3 != null) {
             if (var2 != var3.field_o) {
-              var3 = (MatchStatisticsRequest) (uc.field_bb.nextForward(param0 ^ 2123));
+              var3 = (MatchStatisticsRequest) (ClusterMine.field_bb.nextForward(param0 ^ 2123));
               continue;
             }
             break;
@@ -53,13 +53,13 @@ final class MatchStatisticsRequest extends IntrusiveNode {
             for (var6_int = 1; var6_int < var4; var6_int++) {
               LoginCredentials.field_f[var6_int] = var13.readString(true);
             }
-            fg.a(var5, var4, (byte) -63);
+            ContactEntry.ensureRankingWorkspace(var5, var4, (byte) -63);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               GameMenuOption.decodePackedMatchStatistics(var15, (byte) -45);
               if (0 == var6_intLifetime1) {
-                PowerUpPickup.a(eh.field_R, AccountNameAvailabilityValidator.field_h, var6_intLifetime1, PlayerShip.field_gb, (byte) -127, ll.field_d);
+                PowerUpPickup.a(WidgetStyleProperties.field_R, AccountNameAvailabilityValidator.field_h, var6_intLifetime1, PlayerShip.field_gb, (byte) -127, ll.field_d);
               } else {
-                PowerUpPickup.a(eh.field_R, AccountNameAvailabilityValidator.field_h, var6_intLifetime1, PlayerShip.field_gb, (byte) 74, ll.field_d);
+                PowerUpPickup.a(WidgetStyleProperties.field_R, AccountNameAvailabilityValidator.field_h, var6_intLifetime1, PlayerShip.field_gb, (byte) 74, ll.field_d);
               }
             }
             ArchiveLoadStep.sortMatchStatisticRows(var5, (byte) 117);
@@ -124,7 +124,7 @@ final class MatchStatisticsRequest extends IntrusiveNode {
         if (param0 <= 79) {
           MatchStatisticsRequest.clearMatchStatisticsStatics(true);
         }
-        return null == dn.field_d ? on.field_e : true;
+        return null == dn.field_d ? CanvasRasterBufferFactory.field_e : true;
     }
 
     final static int pollAccountDialogAction(boolean param0, byte param1, int param2, int param3) {

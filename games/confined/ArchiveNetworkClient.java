@@ -89,16 +89,16 @@ abstract class ArchiveNetworkClient {
         }
     }
 
-    final static e findQuickChatParameterType(byte param0, int param1) {
+    final static QuickChatParameterType findQuickChatParameterType(byte param0, int param1) {
         int var3 = 0;
-        e[] var2;
+        QuickChatParameterType[] var2;
         int var4;
-        e[] var5;
+        QuickChatParameterType[] var5;
         var4 = Confined.field_J ? 1 : 0;
         var5 = AcceleratingProjectile.getQuickChatParameterTypes(20253);
         var2 = var5;
         if (param0 <= 123) {
-          return (e) null;
+          return (QuickChatParameterType) null;
         }
         for (var3 = 0; var5.length > var3; var3++) {
           if (param1 == var5[var3].field_e) {

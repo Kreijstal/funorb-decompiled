@@ -10,10 +10,10 @@ final class ProxyAuthenticationRequiredException extends IOException {
 
     final static boolean a(int param0) {
         int var1 = 64 % ((param0 + 52) / 39);
-        if (null == kl.field_G) {
+        if (null == ParticleCloud.field_G) {
           return false;
         }
-        if (SecondaryNodeDeque.field_f == lk.field_d) {
+        if (SecondaryNodeDeque.field_f == AccountConnectionState.field_d) {
           return true;
         }
         return false;

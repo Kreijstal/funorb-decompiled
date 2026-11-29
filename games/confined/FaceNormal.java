@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ea {
+final class FaceNormal {
     int field_c;
     static int field_a;
     int field_d;
@@ -11,11 +11,11 @@ final class ea {
     public static void clearStaticReferences(byte param0) {
         field_e = null;
         if (param0 != 75) {
-          ea.clearStaticReferences((byte) 30);
+          FaceNormal.clearStaticReferences((byte) 30);
         }
     }
 
-    final static void a(boolean param0, int param1, int param2, int param3, int param4) {
+    final static void drawBeveledBarFrame(boolean param0, int param1, int param2, int param3, int param4) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         int var5_int = 0;

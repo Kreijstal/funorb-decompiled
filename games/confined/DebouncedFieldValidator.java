@@ -16,7 +16,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         field_c = null;
     }
 
-    public final fi getValidationStatus(int param0) {
+    public final FieldValidationStatus getValidationStatus(int param0) {
         if (this.hasMissingInput(true)) {
           return NuclearMissile.field_bb;
         }
@@ -115,7 +115,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         this.field_a = ri.correctedCurrentTimeMillis(-3);
     }
 
-    abstract fi evaluateValidationStatus(boolean param0);
+    abstract FieldValidationStatus evaluateValidationStatus(boolean param0);
 
     abstract String evaluateValidationMessage(byte param0);
 

@@ -206,8 +206,8 @@ abstract class ResizableModalDialog extends ModalDialog {
           var8Lifetime1++;
         }
         ValidationStatusWidget.field_Z.draw(-90 + param0 + this.field_F, param2 + 10);
-        nl.a(109, param0 + 5, BossShip.field_nc, this.field_F - 10, 35 + param2);
-        nl.a(124, param0, fi.field_d, this.field_F, -22 + this.field_z + param2);
+        DialogFrameAndTextSupport.drawHorizontalThreeSlice(109, param0 + 5, BossShip.field_nc, this.field_F - 10, 35 + param2);
+        DialogFrameAndTextSupport.drawHorizontalThreeSlice(124, param0, FieldValidationStatus.field_d, this.field_F, -22 + this.field_z + param2);
         var5Lifetime2 = 169;
         var6Lifetime2 = 127;
         var4Lifetime2 = this.field_z - 79;

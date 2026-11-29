@@ -221,7 +221,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         if (!this.field_ub) {
           return;
         }
-        un.c(-18997);
+        EndgameTunnelEffect.showAccountNameInLoginPanel(-18997);
     }
 
     public void onWidgetActivated(int param0, int param1, int param2, InteractiveWidget param3, int param4) {

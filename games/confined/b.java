@@ -392,7 +392,7 @@ final class b implements WidgetRenderer {
                 var18.field_u[var5] = -5;
               }
             }
-            af.field_cb.addLast((IntrusiveNode) (var18), (byte) -82);
+            BasicMine.field_cb.addLast((IntrusiveNode) (var18), (byte) -82);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter5) {
             decompiledCaughtException = decompiledCaughtParameter5;

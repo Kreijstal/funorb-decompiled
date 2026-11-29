@@ -80,7 +80,7 @@ final class SecondaryNodeHashTable {
             SecondaryNodeHashTable.configureMenuFrameStyles((NineSliceFrame) null, (byte) -101, (NineSliceFrame) null, 96, -46, -6);
           }
           db.field_v = param0;
-          nj.field_T = param2;
+          SliderWidget.field_T = param2;
           kb.field_b = param5;
           GameEffectAndFrameSupport.field_g = param4;
         } catch (RuntimeException runtimeException) {

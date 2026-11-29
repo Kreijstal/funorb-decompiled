@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nl {
+final class DialogFrameAndTextSupport {
     static String field_e;
     static String field_d;
     static int field_c;
@@ -60,7 +60,7 @@ final class nl {
         return param0 | param1;
     }
 
-    public static void a(boolean param0) {
+    public static void clearDialogFrameStatics(boolean param0) {
         field_a = null;
         if (!param0) {
           field_e = null;
@@ -68,12 +68,12 @@ final class nl {
           return;
         }
         BitmapFont var2 = (BitmapFont) null;
-        nl.a((BitmapFont) null, -61, (BitmapFont) null, 56);
+        DialogFrameAndTextSupport.configureDialogFontsAndAnchor((BitmapFont) null, -61, (BitmapFont) null, 56);
         field_e = null;
         field_d = null;
     }
 
-    final static void a(int param0, int param1, RgbSprite[] param2, int param3, int param4) {
+    final static void drawHorizontalThreeSlice(int param0, int param1, RgbSprite[] param2, int param3, int param4) {
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -122,7 +122,7 @@ final class nl {
         }
     }
 
-    final static void a(BitmapFont param0, int param1, BitmapFont param2, int param3) {
+    final static void configureDialogFontsAndAnchor(BitmapFont param0, int param1, BitmapFont param2, int param3) {
         try {
           dn.field_f = param2;
           CanvasHostSupport.field_a = param1;

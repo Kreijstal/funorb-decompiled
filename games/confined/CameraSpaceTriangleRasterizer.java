@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class t {
+final class CameraSpaceTriangleRasterizer {
     private static boolean field_a;
     private static int field_i;
     private static int[] field_n;
@@ -25,7 +25,7 @@ final class t {
     private static boolean field_p;
     static int[] field_g;
 
-    private final static void c() {
+    private final static void drawNearPlaneClippedTriangle() {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -236,9 +236,9 @@ final class t {
         field_n = null;
     }
 
-    private final static void a() {
+    private final static void drawProjectedTriangle() {
         if (field_p) {
-          t.c();
+          CameraSpaceTriangleRasterizer.drawNearPlaneClippedTriangle();
           return;
         }
         TriangleRasterizer.field_c = field_a;
@@ -261,7 +261,7 @@ final class t {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int[] param3, int[] param4, int[] param5, int param6, int param7, int param8) {
+    final static void projectAndDrawTriangle(int param0, int param1, int param2, int[] param3, int[] param4, int[] param5, int param6, int param7, int param8) {
         int var12_int = 0;
         Throwable decompiledCaughtException = null;
         int var9 = 0;
@@ -296,14 +296,14 @@ final class t {
           field_u[var12_int] = var15;
         }
         try {
-          t.a(var11 != 0, false, 0);
+          CameraSpaceTriangleRasterizer.cullBackFaceAndDraw(var11 != 0, false, 0);
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var12 = (Exception) (Object) decompiledCaughtException;
         }
     }
 
-    private final static void a(boolean param0, boolean param1, int param2) {
+    private final static void cullBackFaceAndDraw(boolean param0, boolean param1, int param2) {
         int var3;
         int var4;
         int var5;
@@ -369,7 +369,7 @@ final class t {
             field_a = true;
           }
         }
-        t.a();
+        CameraSpaceTriangleRasterizer.drawProjectedTriangle();
     }
 
     static {

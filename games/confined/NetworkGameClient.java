@@ -53,7 +53,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0 != -215) {
           this.attemptReconnect(63);
         }
-        var2 = DynamicLight.a(true, this.field_v, ViewportSizingController.getActiveLoginName(38), this.field_t, mc.a(param0 ^ -199), (byte) -91);
+        var2 = DynamicLight.a(true, this.field_v, ViewportSizingController.getActiveLoginName(38), this.field_t, mc.getAccountServiceIdentifier(param0 ^ -199), (byte) -91);
         if (var2 == -1) {
           return -1;
         }
@@ -141,7 +141,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (!DequeWidgetContainer.g(15214) &&
           IntrusiveNode.field_e != 11) {
-          FullscreenStatusDialog.n(15102);
+          FullscreenStatusDialog.processSystemDialogInput(15102);
         }
         if (null != jc.field_c) {
           ExpandingPulseProjectile.field_cb = jc.field_c.pollRotation(8);
@@ -149,8 +149,8 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (ProxyAuthenticationRequiredException.a(117)) {
           var3 = 1200 * KeyboardInput.a(12398);
           if (this.field_m ||
-            !(var3 >= eh.e(0)) &&
-            !(qk.a((byte) -58) <= var3)) {
+            !(var3 >= WidgetStyleProperties.getTicksSinceKeyboardInput(0)) &&
+            !(qk.getTicksSinceMouseInput((byte) -58) <= var3)) {
             this.field_m = false;
             ProjectedBeam.closeAccountConnection(param0 ^ 6);
             CursorNodeHashTable.b(-4749);
@@ -241,11 +241,11 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (ArchiveIndex.field_c == 1) {
           if (0 != DelayedServerPacket.field_m) {
-            IntrusiveNodeHashTableIterator.field_f = MatchStatisticsRequest.openCachedArchiveById(si.field_h, -14245);
+            IntrusiveNodeHashTableIterator.field_f = MatchStatisticsRequest.openCachedArchiveById(LoginPacketMethod.field_h, -14245);
           }
           BossShip.field_Wb = NuclearMissile.a(ProgressMarkerRequest.field_n, false, true, 1, true);
           field_r = NuclearMissile.a(CanvasHostSupport.field_e, false, true, 1, true);
-          tf.field_k = NuclearMissile.a(TunnelMesh.field_z, false, true, 1, true);
+          EntityMotionSnapshot.field_k = NuclearMissile.a(TunnelMesh.field_z, false, true, 1, true);
           ArchiveIndex.field_c = 2;
           SecondaryNodeHashTable.field_e = BossShip.field_Wb;
         }
@@ -267,13 +267,13 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (ArchiveIndex.field_c == 3 &&
-          TextHotspotBounds.areStartupUiAssetsReady(BossShip.field_Wb, tf.field_k, field_r, param0 ^ 117) &&
-          HighscoresRequest.tryLoadAllArchiveGroups(tf.field_k, -1)) {
+          TextHotspotBounds.areStartupUiAssetsReady(BossShip.field_Wb, EntityMotionSnapshot.field_k, field_r, param0 ^ 117) &&
+          HighscoresRequest.tryLoadAllArchiveGroups(EntityMotionSnapshot.field_k, -1)) {
           GameMenuOption.releaseLoadingBarResources(param0 ^ -4585);
           QuickChatPhraseDefinition.clearStaticReferences(param0 - 228);
           ByteStorage.field_g = false;
           ui.field_b = ClientException.field_d;
-          fi.initializeAccountInterface(tf.field_k, 0, d.field_d, BossShip.field_Wb, field_r);
+          FieldValidationStatus.initializeAccountInterface(EntityMotionSnapshot.field_k, 0, d.field_d, BossShip.field_Wb, field_r);
           if (ArchiveLoadingProgress.field_d ||
             null != je.field_v) {
             stackIn_100_0 = !(ArchiveLoadingProgress.field_d);
@@ -289,8 +289,8 @@ abstract class NetworkGameClient extends GameAppletShell {
             TunnelCamera.field_G = SocketConnector.a(21146);
             LabeledWidgetContainer.field_O = hd.a(58);
           }
-          ProxySocketConnector.a((byte) 122, tf.field_k, TunnelCamera.field_G, LabeledWidgetContainer.field_O);
-          tf.field_k = null;
+          ProxySocketConnector.a((byte) 122, EntityMotionSnapshot.field_k, TunnelCamera.field_G, LabeledWidgetContainer.field_O);
+          EntityMotionSnapshot.field_k = null;
           field_r = null;
           BossShip.field_Wb = null;
           ClientException.a((java.applet.Applet) (this), 3);
@@ -380,7 +380,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 this.readSessionCookieUpdate(31819);
                 break;
               case 16:
-                rc.b(-22889);
+                rc.readLocalDisplayNamePacket(-22889);
                 break;
               default:
                 if (var2 != 11 &&
@@ -407,7 +407,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 TunnelCamera.addChatMessageIfNew(false, var3);
                 break;
               case 8:
-                b.decodeAndQueueReflectionCheck(ki.field_d, -85, e.field_c, EncodedNameLoginCredentials.field_i);
+                b.decodeAndQueueReflectionCheck(ki.field_d, -85, QuickChatParameterType.field_c, EncodedNameLoginCredentials.field_i);
                 break;
               case 6:
                 MatchStatisticsRequest.handleMatchStatisticsResponse(0);
@@ -557,17 +557,17 @@ abstract class NetworkGameClient extends GameAppletShell {
         DelayedServerPacket.field_m = this.field_z;
         WhirlpoolHasher.a(30177, DelayedServerPacket.field_m);
         DisplayMode.initializeGameConnectionState(this.field_C, this.field_y, 5000, DelayedServerPacket.field_m, param0 + 9718, this.field_x, ki.field_d, this.field_n, param4, this.field_s, this.field_A, this.field_B, param1, 5000);
-        ng.a(this.field_A, this.field_n, 24774, this.field_B, DelayedServerPacket.field_m, this.field_C, ki.field_d, this.field_y, param1);
+        ArchiveStartupSupport.initializeArchiveServices(this.field_A, this.field_n, 24774, this.field_B, DelayedServerPacket.field_m, this.field_C, ki.field_d, this.field_y, param1);
         ProjectileRay.initializePunctuationKeyMappings(-66);
         jc.field_c = ValidationStatusIcon.createMouseWheelInput((byte) 110);
         OverlayStateSupport.attachCanvasInputListeners(fb.field_b, (byte) -118);
         TunnelMesh.field_z = param7;
         ProgressMarkerRequest.field_n = param6;
-        si.field_h = param5;
+        LoginPacketMethod.field_h = param5;
         CanvasHostSupport.field_e = param3;
         PlayerEnergyBolt.field_ib = param2;
         this.initializePacketLengths(-1);
-        eh.d(-117);
+        WidgetStyleProperties.d(-117);
     }
 
     final int pollAccountUiActions(boolean param0, int param1) {
@@ -763,7 +763,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (2 == var4) {
-            var5_intLifetime1 = EnemyFighter.pollAccountCreation(mc.a(16), this.field_t, 28406, AccountNameAndFrameSupport.getAccountNameText(1), EmailValidationError.b(8), ViewportSizingController.getActiveLoginName(22), hk.a(-1));
+            var5_intLifetime1 = EnemyFighter.pollAccountCreation(mc.getAccountServiceIdentifier(16), this.field_t, 28406, AccountNameAndFrameSupport.getAccountNameText(1), EmailValidationError.b(8), ViewportSizingController.getActiveLoginName(22), hk.a(-1));
             if (var5_intLifetime1 != -1) {
               RasterStateSnapshot.publishAccountCreationResult(false, var5_intLifetime1, PasswordValidator.field_k, TextLayout.field_g);
               PasswordValidator.field_k = null;
@@ -777,7 +777,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               StartupAssetAndAccountSupport.resetArchiveConnectionCounters((byte) -26);
             }
             if (!param0) {
-              var5_intLifetime2 = DynamicLight.a(false, this.field_v, ViewportSizingController.getActiveLoginName(-123), this.field_t, mc.a(16), (byte) -89);
+              var5_intLifetime2 = DynamicLight.a(false, this.field_v, ViewportSizingController.getActiveLoginName(-123), this.field_t, mc.getAccountServiceIdentifier(16), (byte) -89);
               if (-1 != var5_intLifetime2) {
                 if (var5_intLifetime2 != 0) {
                   HuffmanDecoder.handleGameLoginResult(var5_intLifetime2, (byte) -1, PasswordValidator.field_k);
@@ -872,11 +872,11 @@ abstract class NetworkGameClient extends GameAppletShell {
     }
 
     private final void handleOpenBrowserPagePacket(boolean param0) {
-        int var2 = e.field_c.readUnsignedByte(32);
+        int var2 = QuickChatParameterType.field_c.readUnsignedByte(32);
         int var3 = (var2 & 1) != 0 ? 1 : 0;
         int var4 = EncodedNameLoginCredentials.field_i - 1;
         byte[] var5 = new byte[var4];
-        e.field_c.readCipheredBytes(var5, 0, var4, 0);
+        QuickChatParameterType.field_c.readCipheredBytes(var5, 0, var4, 0);
         AsyncUrlDownload.openExternalUrl(var3 != 0, EmailValidationError.a(0, var5), EmailLoginCredentials.getActiveApplet(param0), (byte) 73);
     }
 

@@ -6,7 +6,7 @@ final class ij extends IntrusiveNode {
     int[] field_n;
     int field_v;
     private boolean[] field_y;
-    static e field_s;
+    static QuickChatParameterType field_s;
     static String[] field_p;
     private int field_x;
     static int[] field_r;
@@ -152,7 +152,7 @@ final class ij extends IntrusiveNode {
     static {
         field_o = "Unpacking models";
         field_p = new String[]{null, "To store your progress, you must log in or create a free account.#Alternatively, click <%0> to discard it and continue.", "To store your score, you must log in or create a free account.#Alternatively, click <%0> to discard it and continue.", "To store your score and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements and score, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements, score and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue."};
-        field_s = new e(10, 2, 2, 0);
+        field_s = new QuickChatParameterType(10, 2, 2, 0);
         field_q = new MenuSelectionInput(1);
         field_u = 20000000L;
     }

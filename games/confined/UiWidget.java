@@ -42,9 +42,9 @@ class UiWidget extends IntrusiveNode {
           field_s = (String[]) null;
         }
         int var3 = CursorNodeHashTable.sampleFixedPointSine(21872, param0);
-        int var4 = si.sampleFixedPointCosine(param0, -127);
+        int var4 = LoginPacketMethod.sampleFixedPointCosine(param0, -127);
         int var5 = CursorNodeHashTable.sampleFixedPointSine(21872, param2);
-        int var6 = si.sampleFixedPointCosine(param2, -128);
+        int var6 = LoginPacketMethod.sampleFixedPointCosine(param2, -128);
         int var7 = (int)((long)var3 * (long)var5 >> 16);
         int var8 = (int)((long)var3 * (long)var6 >> 16);
         int var9 = (int)((long)var4 * (long)var5 >> 16);
@@ -154,7 +154,7 @@ class UiWidget extends IntrusiveNode {
           incrementValue$13 = param0;
           param0--;
           if (incrementValue$13 == 0) {
-            ta.a(113, 76, DraggableWidgetContainer.field_J, 172, si.field_a);
+            ta.a(113, 76, DraggableWidgetContainer.field_J, 172, LoginPacketMethod.field_a);
             ta.a(116, 118, ui.field_a, 124, ic.field_d);
             ta.a(120, 142, ui.field_a, 124, DropTargetWidgetContainer.field_L);
             ta.a(108, 166, ui.field_a, 124, HighscoresRequest.field_x);
@@ -163,7 +163,7 @@ class UiWidget extends IntrusiveNode {
             ta.a(100, 154, ui.field_a, 148, UiTheme.field_r);
             ta.a(116, 178, ui.field_a, 148, r.field_b);
             ta.a(114, 202, ui.field_a, 148, AwtRasterBuffer.field_g);
-            ta.a(115, 400, DraggableWidgetContainer.field_J, 172, si.field_a);
+            ta.a(115, 400, DraggableWidgetContainer.field_J, 172, LoginPacketMethod.field_a);
             MatchingFieldValidator.field_j.draw(448, 148);
             var2_int = WidgetAppearance.field_a.stringWidth(HuffmanDecoder.field_e);
             var3 = (-var2_int + 578) / 2;
@@ -200,7 +200,7 @@ class UiWidget extends IntrusiveNode {
           param0--;
           if (incrementValue$14 == 0) {
             fa.field_U.draw(90, 160);
-            ta.a(121, 204, DraggableWidgetContainer.field_J, 222, si.field_a);
+            ta.a(121, 204, DraggableWidgetContainer.field_J, 222, LoginPacketMethod.field_a);
             ta.a(103, 246, ui.field_a, 174, ic.field_d);
             ta.a(120, 270, ui.field_a, 174, DropTargetWidgetContainer.field_L);
             ta.a(120, 294, ui.field_a, 174, HighscoresRequest.field_x);
@@ -209,7 +209,7 @@ class UiWidget extends IntrusiveNode {
             ta.a(98, 282, ui.field_a, 198, UiTheme.field_r);
             ta.a(117, 306, ui.field_a, 198, r.field_b);
             ta.a(100, 330, ui.field_a, 198, AwtRasterBuffer.field_g);
-            ta.a(106, 528, DraggableWidgetContainer.field_J, 222, si.field_a);
+            ta.a(106, 528, DraggableWidgetContainer.field_J, 222, LoginPacketMethod.field_a);
             CachedArchiveSource.a(7370619, 170, (byte) 55, 294, 294, 154);
             CachedArchiveSource.a(7370619, 154, (byte) 49, 308, 294, 154);
             WidgetAppearance.field_a.drawString(ol.field_b, 316, 160, 9805732, -1);
@@ -232,7 +232,7 @@ class UiWidget extends IntrusiveNode {
             WidgetAppearance.field_a.drawString(RockObstacle.field_U, var3Lifetime1, 270, 4243584, -1);
             CachedArchiveSource.a(2652240, 264, (byte) 34, 546, var2_intLifetime1 + (var3Lifetime1 + 8), 264);
             CachedArchiveSource.a(2652240, 264, (byte) 37, 546, 546, 256);
-            WidgetAppearance.field_a.drawString(sg.field_u, 76, 308, 4243584, -1);
+            WidgetAppearance.field_a.drawString(SkeletalAnimationFrameSet.field_u, 76, 308, 4243584, -1);
           }
           incrementValue$15 = param0;
           param0--;
@@ -293,7 +293,7 @@ class UiWidget extends IntrusiveNode {
           incrementValue$17 = param0;
           param0--;
           if (incrementValue$17 == 0 &&
-            !ll.a(0, 1)) {
+            !ll.drawLockedAchievementPreview(0, 1)) {
             UiTheme.drawPowerUpIcon(false, 64, 3, 96);
             UiTheme.drawPowerUpIcon(false, 129, 11, 76);
             UiTheme.drawPowerUpIcon(false, 194, 6, 96);
@@ -309,7 +309,7 @@ class UiWidget extends IntrusiveNode {
           incrementValue$18 = param0;
           param0--;
           if (0 == incrementValue$18 &&
-            !ll.a(1, 1)) {
+            !ll.drawLockedAchievementPreview(1, 1)) {
             UiTheme.drawPowerUpIcon(false, 64, 12, 76);
             UiTheme.drawPowerUpIcon(false, 129, 5, 96);
             UiTheme.drawPowerUpIcon(false, 194, 17, 76);
@@ -322,7 +322,7 @@ class UiWidget extends IntrusiveNode {
           incrementValue$19 = param0;
           param0--;
           if (incrementValue$19 == 0 &&
-            !ll.a(2, 1)) {
+            !ll.drawLockedAchievementPreview(2, 1)) {
             UiTheme.drawPowerUpIcon(false, 64, 2, 96);
             UiTheme.drawPowerUpIcon(false, 129, 8, 76);
             UiTheme.drawPowerUpIcon(false, 194, 16, 96);
@@ -335,12 +335,12 @@ class UiWidget extends IntrusiveNode {
           incrementValue$20 = param0;
           param0--;
           if (0 == incrementValue$20 &&
-            !ll.a(3, 1)) {
+            !ll.drawLockedAchievementPreview(3, 1)) {
             UiTheme.drawPowerUpIcon(false, 64, 4, 76);
             UiTheme.drawPowerUpIcon(false, 129, 9, 96);
             UiTheme.drawPowerUpIcon(false, 194, 15, 76);
             UiTheme.drawPowerUpIcon(false, 259, 7, 96);
-            WidgetAppearance.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{AwtRasterBuffer.field_g}, on.field_b, 1177), 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{AwtRasterBuffer.field_g}, CanvasRasterBufferFactory.field_b, 1177), 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(NineSliceAndAchievementSupport.field_e, 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(field_D, 132, 188, 412, 60, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(vj.field_b, 152, 253, 412, 60, 4243584, -1, 3, 1, 20);
@@ -348,7 +348,7 @@ class UiWidget extends IntrusiveNode {
           incrementValue$21 = param0;
           param0--;
           if (incrementValue$21 == 0 &&
-            !ll.a(6, 1)) {
+            !ll.drawLockedAchievementPreview(6, 1)) {
             var2_intLifetime3 = 64;
             WidgetAppearance.field_a.drawParagraph(AccountRequestState.field_c, 76, 56, 130, 100, 9805732, -1, 2, 1, 18);
             CachedArchiveSource.a(7370619, 106, (byte) 53, 227, 214, 106);
@@ -371,12 +371,12 @@ class UiWidget extends IntrusiveNode {
             WidgetAppearance.field_a.drawString("55000, 95000, 135000, ...", 400, 12 + var2_intLifetime3, 4243584, -1);
             var2_intLifetime3 += 18;
             var2_intLifetime3 = var2_intLifetime3 + 18 * WidgetAppearance.field_a.drawParagraph(aj.field_b, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18);
-            var2_intLifetime3 = var2_intLifetime3 + 18 * WidgetAppearance.field_a.drawParagraph(af.field_bb, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18);
+            var2_intLifetime3 = var2_intLifetime3 + 18 * WidgetAppearance.field_a.drawParagraph(BasicMine.field_bb, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18);
             var2_intLifetime3 = var2_intLifetime3 + WidgetAppearance.field_a.drawParagraph(EmailFormatValidator.field_i, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18) * 18;
             var2_intLifetime3 = var2_intLifetime3 + WidgetAppearance.field_a.drawParagraph(SectorCacheStore.field_c, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18) * 18;
             var2_intLifetime3 = var2_intLifetime3 + WidgetAppearance.field_a.drawParagraph(MenuSelectionInput.field_d, 76, var2_intLifetime3 - 4, 488, 1000, 9805732, -1, 3, 0, 18) * 18;
             var2_intLifetime3 = var2_intLifetime3 + WidgetAppearance.field_a.drawParagraph(LightningArc.field_rb, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18) * 18;
-            WidgetAppearance.field_a.drawString(lk.field_c, 76, 12 + var2_intLifetime3, 4243584, -1);
+            WidgetAppearance.field_a.drawString(AccountConnectionState.field_c, 76, 12 + var2_intLifetime3, 4243584, -1);
             var2_intLifetime3 += 18;
           }
           return;

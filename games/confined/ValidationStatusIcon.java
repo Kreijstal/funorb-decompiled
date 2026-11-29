@@ -91,7 +91,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
     final void drawWidget(int param0, int param1, byte param2, int param3) {
         int var5;
         int var6;
-        fi var8;
+        FieldValidationStatus var8;
         int var9;
         int var10;
         int var11;
@@ -109,7 +109,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         int var10Lifetime1;
         int var9Lifetime2;
         int var10Lifetime2;
-        fi var8Lifetime1;
+        FieldValidationStatus var8Lifetime1;
         var11 = Confined.field_J ? 1 : 0;
         super.drawWidget(param0, param1, (byte) 54, param3);
         if (param1 != 0) {

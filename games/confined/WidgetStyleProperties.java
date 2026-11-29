@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class eh extends ue {
+class WidgetStyleProperties extends ue {
     private RgbSprite field_F;
     private RgbSprite[] field_O;
     private int field_E;
@@ -44,9 +44,9 @@ class eh extends ue {
     private int field_D;
     private BitmapFont field_I;
 
-    final static int e(int param0) {
+    final static int getTicksSinceKeyboardInput(int param0) {
         if (param0 != 0) {
-          eh.d(69);
+          WidgetStyleProperties.d(69);
         }
         return cg.field_d;
     }
@@ -55,21 +55,21 @@ class eh extends ue {
         field_A = null;
         field_eb = null;
         if (!param0) {
-          eh.clearStaticReferences(false);
+          WidgetStyleProperties.clearStaticReferences(false);
         }
     }
 
     final static void d(int param0) {
         if (param0 > -104) {
-          eh.clearStaticReferences(false);
+          WidgetStyleProperties.clearStaticReferences(false);
         }
     }
 
-    eh(long param0, eh param1) {
+    WidgetStyleProperties(long param0, WidgetStyleProperties param1) {
         this(param0, param1, 0, 0, 0, 0, (String) null);
     }
 
-    private final void a(eh param0, byte param1) {
+    private final void inheritDefinedStyleProperties(WidgetStyleProperties param0, byte param1) {
         RuntimeException stackIn_97_0 = null;
         StringBuilder stackIn_97_1 = null;
         String stackIn_98_2 = null;
@@ -207,7 +207,7 @@ class eh extends ue {
         }
     }
 
-    private eh(long param0, eh param1, int param2, int param3, int param4, int param5, String param6) {
+    private WidgetStyleProperties(long param0, WidgetStyleProperties param1, int param2, int param3, int param4, int param5, String param6) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -230,7 +230,7 @@ class eh extends ue {
         this.field_U = false;
         try {
           this.field_i = param0;
-          this.a(param1, (byte) -121);
+          this.inheritDefinedStyleProperties(param1, (byte) -121);
           if (param6 != null) {
             this.field_bb = param6;
           }

@@ -51,7 +51,7 @@ final class WhirlpoolHasher {
             var8 = 255 & param2[var5_int] << var6 | (param2[var5_int + 1] & 255) >>> 8 - var6;
             if (var8 >= 0 &&
               var8 < 256) {
-              this.field_f[this.field_i] = (byte)nl.bitwiseOr((int) this.field_f[this.field_i], var8 >>> var7);
+              this.field_f[this.field_i] = (byte)DialogFrameAndTextSupport.bitwiseOr((int) this.field_f[this.field_i], var8 >>> var7);
               this.field_i = this.field_i + 1;
               this.field_h = this.field_h + (-var7 + 8);
               if (this.field_h == 512) {
@@ -71,7 +71,7 @@ final class WhirlpoolHasher {
             stackIn_15_0 = 255;
             stackIn_15_1 = param2[var5_int] << var6;
             var8Lifetime1 = stackIn_15_0 & stackIn_15_1;
-            this.field_f[this.field_i] = (byte)nl.bitwiseOr((int) this.field_f[this.field_i], var8Lifetime1 >>> var7);
+            this.field_f[this.field_i] = (byte)DialogFrameAndTextSupport.bitwiseOr((int) this.field_f[this.field_i], var8Lifetime1 >>> var7);
           } else {
             var8Lifetime1 = 0;
           }
@@ -133,7 +133,7 @@ final class WhirlpoolHasher {
         int var8 = 0;
         var8 = Confined.field_J ? 1 : 0;
         try {
-          this.field_f[this.field_i] = (byte)nl.bitwiseOr((int) this.field_f[this.field_i], 128 >>> EmailValidationError.bitwiseAnd(this.field_h, 7));
+          this.field_f[this.field_i] = (byte)DialogFrameAndTextSupport.bitwiseOr((int) this.field_f[this.field_i], 128 >>> EmailValidationError.bitwiseAnd(this.field_h, 7));
           this.field_i = this.field_i + 1;
           if (32 < this.field_i) {
             while (this.field_i < 64) {
@@ -259,7 +259,7 @@ final class WhirlpoolHasher {
     final static void a(int param0, int param1) {
         fb.field_c = TunnelEntity.field_B[param1];
         DelayedServerPacket.field_s = NameSuggestionsPanel.field_L[param1];
-        b.field_k = th.field_eb[param1];
+        b.field_k = ConcussionMissile.field_eb[param1];
         if (param0 != 30177) {
           field_k = (BitmapFont) null;
         }

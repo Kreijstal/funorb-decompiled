@@ -13,8 +13,8 @@ final class EmailLoginCredentials extends LoginCredentials {
           return;
         }
         try {
-          param0.addKeyListener(tf.field_p);
-          param0.addFocusListener(tf.field_p);
+          param0.addKeyListener(EntityMotionSnapshot.field_p);
+          param0.addFocusListener(EntityMotionSnapshot.field_p);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ii.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -42,7 +42,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         return (java.applet.Applet) ((Object) rj.field_e);
     }
 
-    final si getLoginMethod(byte param0) {
+    final LoginPacketMethod getLoginMethod(byte param0) {
         int var2 = 111 % ((51 - param0) / 57);
         return IntrusiveNodeHashTable.field_a;
     }

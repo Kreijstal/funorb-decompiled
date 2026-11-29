@@ -172,7 +172,7 @@ final class EnemyFighter extends EnemyShip {
         double var8 = var3[2 + this.field_Fb];
         this.field_Fb = (3 + this.field_Fb) % var3.length;
         if (this.field_zb == 0) {
-          return (TunnelEntity) ((Object) new th(this.field_A, (MovingTunnelEntity) (this), var12, var4, var6, var8));
+          return (TunnelEntity) ((Object) new ConcussionMissile(this.field_A, (MovingTunnelEntity) (this), var12, var4, var6, var8));
         }
         if (this.field_zb != 1) {
           return (TunnelEntity) ((Object) new ClusterMissile(this.field_A, (MovingTunnelEntity) (this), var12, var4, var6, var8));
@@ -821,7 +821,7 @@ final class EnemyFighter extends EnemyShip {
               ri.a((IntrusiveNode) (this), 0, new PowerUpPickup(this.field_A, this));
             }
             if (!this.field_Rb) {
-              this.field_A.addScore((byte) 50, si.calculateEnemyFighterScoreValue(107, this));
+              this.field_A.addScore((byte) 50, LoginPacketMethod.calculateEnemyFighterScoreValue(107, this));
             }
           }
           if (this.field_Mb <= 2) {
@@ -903,7 +903,7 @@ final class EnemyFighter extends EnemyShip {
               ri.a((IntrusiveNode) (this), 0, new PowerUpPickup(this.field_A, this));
             }
             if (!this.field_Rb) {
-              this.field_A.addScore((byte) 50, si.calculateEnemyFighterScoreValue(107, this));
+              this.field_A.addScore((byte) 50, LoginPacketMethod.calculateEnemyFighterScoreValue(107, this));
             }
             if (this.field_Mb <= 2) {
               this.field_A.field_c = this.field_A.field_c - 1;
@@ -950,7 +950,7 @@ final class EnemyFighter extends EnemyShip {
           ri.a((IntrusiveNode) (this), 0, new PowerUpPickup(this.field_A, this));
         }
         if (!this.field_Rb) {
-          this.field_A.addScore((byte) 50, si.calculateEnemyFighterScoreValue(107, this));
+          this.field_A.addScore((byte) 50, LoginPacketMethod.calculateEnemyFighterScoreValue(107, this));
         }
         if (this.field_Mb <= 2) {
           this.field_A.field_c = this.field_A.field_c - 1;

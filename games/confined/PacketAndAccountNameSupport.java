@@ -6,10 +6,10 @@ import java.io.*;
 final class PacketAndAccountNameSupport {
     static AccountConnectionPhase field_a;
 
-    final static boolean a(fg param0, int param1, fg param2) {
+    final static boolean a(ContactEntry param0, int param1, ContactEntry param2) {
         int var3_int = 0;
         int var4 = 0;
-        fg var5 = null;
+        ContactEntry var5 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
@@ -28,8 +28,8 @@ final class PacketAndAccountNameSupport {
             var3_int -= 200;
           }
           if (param1 != 200) {
-            var5 = (fg) null;
-            PacketAndAccountNameSupport.a((fg) null, -40, (fg) null);
+            var5 = (ContactEntry) null;
+            PacketAndAccountNameSupport.a((ContactEntry) null, -40, (ContactEntry) null);
           }
           if (StageDirector.field_t == param2.field_kb) {
             var3_int += 200;
@@ -62,8 +62,8 @@ final class PacketAndAccountNameSupport {
     final static void queueAccountPageNavigation(int param0, String param1) {
         try {
           if (param0 != -15912) {
-            fg var3 = (fg) null;
-            PacketAndAccountNameSupport.a((fg) null, -108, (fg) null);
+            ContactEntry var3 = (ContactEntry) null;
+            PacketAndAccountNameSupport.a((ContactEntry) null, -108, (ContactEntry) null);
           }
           ArchiveRequest.field_s = param1;
           DefaultTextWidgetRenderer.setPendingAccountAction((byte) -115, 12);
@@ -76,11 +76,11 @@ final class PacketAndAccountNameSupport {
         try {
           Throwable decompiledCaughtException = null;
           IOException var2 = null;
-          fg var3 = null;
+          ContactEntry var3 = null;
           boolean decompiledFrameRemainder0 = true;
-          if (null != kl.field_G) {
+          if (null != ParticleCloud.field_G) {
             if (0 <= param0) {
-              decompiledFrameRemainder0 = (SecondaryNodeDeque.field_f == lk.field_d);
+              decompiledFrameRemainder0 = (SecondaryNodeDeque.field_f == AccountConnectionState.field_d);
               if ((decompiledFrameRemainder0) && (0 == CursorNodeHashTable.field_a.position &&
                 (DiskCacheWorker.field_a + 10000L) < ri.correctedCurrentTimeMillis(-3))) {
                 CursorNodeHashTable.field_a.writeCipheredByte(true, param0);
@@ -94,7 +94,7 @@ final class PacketAndAccountNameSupport {
             if (decompiledFrameRemainder0) {
               if (CursorNodeHashTable.field_a.position > 0) {
                 try {
-                  kl.field_G.queueWrite(CursorNodeHashTable.field_a.position, false, CursorNodeHashTable.field_a.payload, 0);
+                  ParticleCloud.field_G.queueWrite(CursorNodeHashTable.field_a.position, false, CursorNodeHashTable.field_a.payload, 0);
                   DiskCacheWorker.field_a = ri.correctedCurrentTimeMillis(-3);
                 } catch (java.io.IOException decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
@@ -104,8 +104,8 @@ final class PacketAndAccountNameSupport {
                 CursorNodeHashTable.field_a.position = 0;
               }
               if (param1 <= 103) {
-                var3 = (fg) null;
-                PacketAndAccountNameSupport.a((fg) null, -29, (fg) null);
+                var3 = (ContactEntry) null;
+                PacketAndAccountNameSupport.a((ContactEntry) null, -29, (ContactEntry) null);
               }
               return;
             }

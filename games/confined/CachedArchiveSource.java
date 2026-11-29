@@ -509,7 +509,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         if (param1 != 480) {
           return;
         }
-        if (0 >= sg.field_x) {
+        if (0 >= SkeletalAnimationFrameSet.field_x) {
           var2 = (!CachedArchiveSource.a(true)) ? 1 : 0;
         } else {
           if (null == BytePayloadWriteRequest.field_m) {
@@ -526,7 +526,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           }
         }
         if (null == BytePayloadWriteRequest.field_m &&
-          eh.field_gb) {
+          WidgetStyleProperties.field_gb) {
           NanoFrameTimer.a(var2, param0, (byte) -107);
         }
     }

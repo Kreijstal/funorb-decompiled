@@ -6,7 +6,7 @@ abstract class EnemyShip extends MovingTunnelEntity {
     Quaternion field_Eb;
     Quaternion field_tb;
     EntityShieldEffects field_fb;
-    tf field_nb;
+    EntityMotionSnapshot field_nb;
     DynamicLight field_ib;
     double field_qb;
     int field_ob;
@@ -116,7 +116,7 @@ abstract class EnemyShip extends MovingTunnelEntity {
 
     final void shiftWorldOrigin(double param0, byte param1, double param2, double param3) {
         super.shiftWorldOrigin(param0, param1, param2, param3);
-        this.field_nb.a(param0, param3, param2, 100);
+        this.field_nb.shiftSnapshotOrigin(param0, param3, param2, 100);
     }
 
     final static void writeRsaXteaEnvelope(PacketBuffer param0, java.math.BigInteger param1, int param2, int param3, byte[] param4, java.math.BigInteger param5, int param6) {
@@ -142,14 +142,14 @@ abstract class EnemyShip extends MovingTunnelEntity {
         var10 = Confined.field_J ? 1 : 0;
         try {
           var7_int = QuickChatPhraseArchive.alignLengthToEightBytes((byte) 125, param6);
-          if (on.field_d == null) {
-            on.field_d = new java.security.SecureRandom();
+          if (CanvasRasterBufferFactory.field_d == null) {
+            CanvasRasterBufferFactory.field_d = new java.security.SecureRandom();
           }
           var13 = new int[4];
           var12 = var13;
           var8 = var12;
           for (var9 = 0; var9 < 4; var9++) {
-            var8[var9] = on.field_d.nextInt();
+            var8[var9] = CanvasRasterBufferFactory.field_d.nextInt();
           }
           if (null == ArchiveNetworkClient.field_b ||
             !(var7_int <= ArchiveNetworkClient.field_b.payload.length)) {
@@ -226,7 +226,7 @@ abstract class EnemyShip extends MovingTunnelEntity {
         if (param0 != 3008) {
           this.field_db = true;
         }
-        return this.field_nb.a(16777215);
+        return this.field_nb.getPositionAndVelocity(16777215);
     }
 
     final void placeShipOnTunnelPath(int param0, int param1) {
@@ -311,7 +311,7 @@ abstract class EnemyShip extends MovingTunnelEntity {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var9 = af.a(param4, param5, param3, param2, param1, 23221);
+          var9 = BasicMine.openFullscreenFrame(param4, param5, param3, param2, param1, 23221);
           var6 = var9;
           if (var9 == null) {
             stackIn_2_0 = null;
@@ -392,12 +392,12 @@ abstract class EnemyShip extends MovingTunnelEntity {
         this.field_G = this.field_G * 0.998;
         int var3 = -11 / ((param0 - 37) / 43);
         super.updateForTunnelSegment(11878, param1);
-        this.field_nb.c(16777215);
+        this.field_nb.advanceSampledPosition(16777215);
         if (this.field_ob > 0) {
           this.field_ob = this.field_ob - 16;
         }
         if (128 > this.field_ob) {
-          this.field_nb.b(118);
+          this.field_nb.captureEntityMotion(118);
         }
     }
 
@@ -488,7 +488,7 @@ abstract class EnemyShip extends MovingTunnelEntity {
         super(param0, param1, param2, param3, param7, param8);
         this.field_Eb = new Quaternion();
         this.field_tb = new Quaternion();
-        this.field_nb = new tf((MovingTunnelEntity) (this));
+        this.field_nb = new EntityMotionSnapshot((MovingTunnelEntity) (this));
         this.field_ib = new DynamicLight((TunnelEntity) (this));
         this.field_yb = false;
         this.field_eb = null;
@@ -500,7 +500,7 @@ abstract class EnemyShip extends MovingTunnelEntity {
           this.field_K = param4;
           this.field_G = param5;
           this.field_L = param6;
-          this.field_nb.b(118);
+          this.field_nb.captureEntityMotion(118);
           this.field_fb = new EntityShieldEffects((MovingTunnelEntity) (this), false, param9, param10);
           this.field_xb = param11;
           this.field_T = param12;
@@ -599,12 +599,12 @@ abstract class EnemyShip extends MovingTunnelEntity {
         this.field_K = this.field_K * 0.98;
         this.field_G = this.field_G * 0.98;
         super.updateForTunnelSegment(param0, param1);
-        this.field_nb.c(param0 ^ 16765337);
+        this.field_nb.advanceSampledPosition(param0 ^ 16765337);
         if (this.field_wb > 0) {
           this.field_Bb = this.field_Bb - 1;
           if (this.field_Bb == 0) {
             this.field_Bb = this.field_wb;
-            this.field_nb.b(118);
+            this.field_nb.captureEntityMotion(118);
             ri.a((IntrusiveNode) (this), 0, this.createEnergyBolt((byte) 59));
           }
         }
@@ -612,7 +612,7 @@ abstract class EnemyShip extends MovingTunnelEntity {
           this.field_W = this.field_W - 1;
           if (this.field_W == 0) {
             this.field_W = this.field_sb;
-            this.field_nb.b(118);
+            this.field_nb.captureEntityMotion(118);
             ri.a((IntrusiveNode) (this), param0 - 11878, this.createMissile((byte) 96));
           }
         }
@@ -622,12 +622,12 @@ abstract class EnemyShip extends MovingTunnelEntity {
             this.field_jb = 50;
             stackIn_34_1 = 0;
             if (this.field_Ab == 1) {
-              stackIn_35_2 = new af(this.field_A, (MovingTunnelEntity) (this), this.field_Eb);
+              stackIn_35_2 = new BasicMine(this.field_A, (MovingTunnelEntity) (this), this.field_Eb);
             } else {
-              stackIn_35_2 = new uc(this.field_A, (MovingTunnelEntity) (this), this.field_Eb);
+              stackIn_35_2 = new ClusterMine(this.field_A, (MovingTunnelEntity) (this), this.field_Eb);
             }
             ri.a((IntrusiveNode) (this), stackIn_34_1, (IntrusiveNode) (stackIn_35_2));
-            this.field_nb.b(param0 ^ 11792);
+            this.field_nb.captureEntityMotion(param0 ^ 11792);
           }
         } else {
           this.field_jb = this.field_jb - 1;
@@ -636,7 +636,7 @@ abstract class EnemyShip extends MovingTunnelEntity {
           this.field_Q = this.field_Q * 0.92;
           this.field_mb.configureLightningArc(16736448, param0 ^ 11878, 50.0, 0.5);
           if (this.field_mb.selectLightningTarget((LightningArc[]) null, false, this.field_lb)) {
-            this.field_nb.b(param0 - 11760);
+            this.field_nb.captureEntityMotion(param0 - 11760);
             this.field_A.field_F.addLast((IntrusiveNode) (this.field_mb), (byte) -84);
             this.field_Q = this.field_Q + 4.0;
           }
@@ -652,7 +652,7 @@ abstract class EnemyShip extends MovingTunnelEntity {
           }
         }
         if (this.field_ob < 128) {
-          this.field_nb.b(118);
+          this.field_nb.captureEntityMotion(118);
         }
         while (this.field_eb != null) {
           if (this.field_eb.isInactiveFighter(640)) {

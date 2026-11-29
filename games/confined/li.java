@@ -12,10 +12,10 @@ final class li implements WidgetRenderer {
     private int field_b;
     private BitmapFont field_i;
     static String field_f;
-    static sg field_m;
+    static SkeletalAnimationFrameSet field_m;
     private int field_h;
     static String field_n;
-    static e field_k;
+    static QuickChatParameterType field_k;
 
     public final void paintWidget(byte param0, int param1, boolean param2, UiWidget param3, int param4) {
         RuntimeException var6 = null;
@@ -165,6 +165,6 @@ final class li implements WidgetRenderer {
         field_e = "Keep an eye#on your Ready#Energy Meter.#If it runs out,#stop firing and#let it recharge.";
         field_n = "Highscores";
         field_f = "Thank you for playing.";
-        field_k = new e(6, 0, 4, 2);
+        field_k = new QuickChatParameterType(6, 0, 4, 2);
     }
 }

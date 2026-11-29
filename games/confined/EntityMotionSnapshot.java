@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tf {
+final class EntityMotionSnapshot {
     double field_i;
     static int[] field_b;
     private double field_o;
@@ -35,18 +35,18 @@ final class tf {
         }
     }
 
-    final void a(double param0, double param1, double param2, int param3) {
+    final void shiftSnapshotOrigin(double param0, double param1, double param2, int param3) {
         this.field_f = this.field_f - param1;
         this.field_j = this.field_j - param2;
         if (param3 >= 27) {
           this.field_i = this.field_i - param0;
           return;
         }
-        this.c(-77);
+        this.advanceSampledPosition(-77);
         this.field_i = this.field_i - param0;
     }
 
-    final static void a(byte param0, int param1, int param2, int param3) {
+    final static void drawAchievementDetails(byte param0, int param1, int param2, int param3) {
         int var6 = 0;
         String var4 = null;
         int var5 = 0;
@@ -99,15 +99,15 @@ final class tf {
         }
     }
 
-    final double[] a(int param0) {
+    final double[] getPositionAndVelocity(int param0) {
         if (param0 == 16777215) {
           return new double[]{this.field_i, this.field_f, this.field_j, this.field_h, this.field_q, this.field_o};
         }
-        tf.clearStaticReferences(111);
+        EntityMotionSnapshot.clearStaticReferences(111);
         return new double[]{this.field_i, this.field_f, this.field_j, this.field_h, this.field_q, this.field_o};
     }
 
-    final void c(int param0) {
+    final void advanceSampledPosition(int param0) {
         this.field_i = this.field_i + this.field_h;
         if (param0 == 16777215) {
           this.field_f = this.field_f + this.field_q;
@@ -116,7 +116,7 @@ final class tf {
         }
     }
 
-    final void b(int param0) {
+    final void captureEntityMotion(int param0) {
         this.field_q = this.field_l.field_G;
         if (param0 == 118) {
           this.field_o = this.field_l.field_L;
@@ -126,7 +126,7 @@ final class tf {
           this.field_i = this.field_l.field_E;
           return;
         }
-        this.c(66);
+        this.advanceSampledPosition(66);
         this.field_o = this.field_l.field_L;
         this.field_j = this.field_l.field_D;
         this.field_h = this.field_l.field_K;
@@ -134,7 +134,7 @@ final class tf {
         this.field_i = this.field_l.field_E;
     }
 
-    tf(MovingTunnelEntity param0) {
+    EntityMotionSnapshot(MovingTunnelEntity param0) {
         try {
           this.field_l = param0;
         } catch (RuntimeException runtimeException) {

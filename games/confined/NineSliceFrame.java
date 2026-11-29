@@ -42,7 +42,7 @@ final class NineSliceFrame {
         var8 = Confined.field_J ? 1 : 0;
         try {
           boolean decompiledFrameRemainder0 = true;
-          var10 = e.field_c;
+          var10 = QuickChatParameterType.field_c;
           var2 = var10.readUnsignedByte(32);
           var3 = var10.readUnsignedByte(32);
           if (var2 == 0) {

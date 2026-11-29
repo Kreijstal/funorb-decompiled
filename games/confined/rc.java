@@ -25,14 +25,14 @@ final class rc implements WidgetRenderer {
         }
     }
 
-    final static void b(int param0) {
+    final static void readLocalDisplayNamePacket(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
           if (param0 != -22889) {
             rc.a(-14);
           }
-          ConfirmedEmailAvailabilityValidator.field_m = e.field_c.readString(true);
+          ConfirmedEmailAvailabilityValidator.field_m = QuickChatParameterType.field_c.readString(true);
           ProjectedBeam.field_J = hh.a(0, (CharSequence) ((Object) ConfirmedEmailAvailabilityValidator.field_m));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -48,7 +48,7 @@ final class rc implements WidgetRenderer {
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
         RuntimeException decompiledCaughtException = null;
-        nj var6 = null;
+        SliderWidget var6 = null;
         RuntimeException var6_ref = null;
         int var7 = 0;
         int var8 = 0;
@@ -57,12 +57,12 @@ final class rc implements WidgetRenderer {
         int var11 = 0;
         var11 = Confined.field_J ? 1 : 0;
         try {
-          if (param3 instanceof nj) {
+          if (param3 instanceof SliderWidget) {
             stackIn_5_0 = (UiWidget) (param3);
           } else {
             stackIn_5_0 = null;
           }
-          var6 = (nj) (stackIn_5_0);
+          var6 = (SliderWidget) (stackIn_5_0);
           SoftwareRasterizer.fillRectangle(param3.field_q + param1, param4 + param3.field_m, param3.field_F, param3.field_z, this.field_h);
           if (null != var6) {
           }
@@ -73,9 +73,9 @@ final class rc implements WidgetRenderer {
           var8 = param1 - (-param3.field_q - var6.field_S);
           var9 = var6.field_Q + (param4 + param3.field_m);
           SoftwareRasterizer.drawLine(var8, var9, var7 + var8, var9, this.field_j);
-          var10 = -1 + var6.h((byte) 127);
+          var10 = -1 + var6.getTickCount((byte) 127);
           while (var10 >= 0) {
-            SoftwareRasterizer.fillCircle(var6.a((byte) 20, var10) * var7 / var6.i((byte) -96) + var8, var9, this.field_f, this.field_e);
+            SoftwareRasterizer.fillCircle(var6.getTickValue((byte) 20, var10) * var7 / var6.getMaximumValue((byte) -96) + var8, var9, this.field_f, this.field_e);
             var10--;
             if (var11 != 0) {
               return;

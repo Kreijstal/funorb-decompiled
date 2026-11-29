@@ -26,7 +26,7 @@ final class GameCanvas extends java.awt.Canvas implements java.awt.event.FocusLi
           return;
         }
         try {
-          si.exitFullscreenAndDisposeFrame(this.field_e, param1, true);
+          LoginPacketMethod.exitFullscreenAndDisposeFrame(this.field_e, param1, true);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "gj.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

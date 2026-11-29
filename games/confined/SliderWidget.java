@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nj extends InteractiveWidget {
+final class SliderWidget extends InteractiveWidget {
     private GrowableIntArray field_P;
     int field_Q;
     int field_S;
     static NineSliceFrame field_T;
     private int field_R;
 
-    final static GameMenuDialog a(boolean param0, boolean param1, byte param2) {
+    final static GameMenuDialog createHelpNavigationMenu(boolean param0, boolean param1, byte param2) {
         GameMenuDialog var7 = new GameMenuDialog(3);
         GameMenuDialog var8 = var7;
         var8.addOption((byte) -128, new GameMenuOption(20, lh.field_a, WidgetAppearance.field_a));
@@ -21,7 +21,7 @@ final class nj extends InteractiveWidget {
         var7.field_h[1].field_j = -(var7.field_h[1].field_f / 2) + 320;
         var7.field_h[0].field_j = 32;
         if (param2 != -119) {
-          nj.a(false, false, (byte) 58);
+          SliderWidget.createHelpNavigationMenu(false, false, (byte) 58);
         }
         var7.field_h[2].field_j = -32 - var7.field_h[2].field_f + 640;
         GameMenuOption var5 = var7.field_h[0];
@@ -99,20 +99,20 @@ final class nj extends InteractiveWidget {
         }
     }
 
-    final int h(byte param0) {
+    final int getTickCount(byte param0) {
         if (param0 <= 97) {
           field_T = (NineSliceFrame) null;
         }
         return this.field_P.size((byte) 111);
     }
 
-    final int a(byte param0, int param1) {
+    final int getTickValue(byte param0, int param1) {
         if (param1 < 0 ||
           param1 >= this.field_P.size((byte) 111)) {
           return -1;
         }
         if (param0 < 14) {
-          nj.clearDeclaredStaticReferences((byte) 123);
+          SliderWidget.clearDeclaredStaticReferences((byte) 123);
         }
         return this.field_P.get(param1, 27656);
     }
@@ -124,13 +124,13 @@ final class nj extends InteractiveWidget {
         field_T = null;
     }
 
-    private nj() throws Throwable {
+    private SliderWidget() throws Throwable {
         throw new Error();
     }
 
-    final int i(byte param0) {
+    final int getMaximumValue(byte param0) {
         if (param0 != -96) {
-          nj.clearDeclaredStaticReferences((byte) -113);
+          SliderWidget.clearDeclaredStaticReferences((byte) -113);
         }
         return this.field_R;
     }

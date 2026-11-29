@@ -579,7 +579,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                           this.destroyEntity(10797);
                         }
                       } else {
-                        this.a(f.field_b, -103);
+                        this.a(ScaledSpriteFrameFactory.field_b, -103);
                       }
                     }
                   }

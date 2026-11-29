@@ -6,7 +6,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     static int[] field_g;
     private EditableTextField field_e;
 
-    abstract fi getValidationStatus(byte param0, String param1);
+    abstract FieldValidationStatus getValidationStatus(byte param0, String param1);
 
     public final void onTextSubmitted(EditableTextField param0, byte param1) {
         try {
@@ -40,7 +40,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         if (param0 < 101) {
           return true;
         }
-        return sg.isAppletStartupMarkerSet((byte) -111, EmailLoginCredentials.getActiveApplet(false));
+        return SkeletalAnimationFrameSet.isAppletStartupMarkerSet((byte) -111, EmailLoginCredentials.getActiveApplet(false));
     }
 
     TextFieldValidator(EditableTextField param0) {
@@ -58,7 +58,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return this.getValidationMessage(this.field_e.field_B, true);
     }
 
-    final fi evaluateValidationStatus(boolean param0) {
+    final FieldValidationStatus evaluateValidationStatus(boolean param0) {
         if (param0) {
           return this.getValidationStatus((byte) -68, this.field_e.field_B);
         }

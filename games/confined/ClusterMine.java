@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class uc extends DampedProjectile {
+final class ClusterMine extends DampedProjectile {
     static String field_Z;
     static RgbSprite[] field_U;
     static RgbSprite[] field_db;
@@ -44,7 +44,7 @@ final class uc extends DampedProjectile {
         int var3 = Confined.field_J ? 1 : 0;
         int var2Lifetime1;
         if (param0 != 26402) {
-          uc.clearDeclaredStaticReferences(103);
+          ClusterMine.clearDeclaredStaticReferences(103);
         } else {
           this.spawnExplosionEffect((byte) 112, NineSliceFrame.field_a, 1.5);
           this.collectNearestTargets(AccountNameAvailabilityValidator.field_k, false);
@@ -74,7 +74,7 @@ final class uc extends DampedProjectile {
         }
     }
 
-    uc(GameSession param0, MovingTunnelEntity param1, Quaternion param2) {
+    ClusterMine(GameSession param0, MovingTunnelEntity param1, Quaternion param2) {
         super(param0, param1, param2, 0.2, 0.03, 16.0);
         try {
           kj.a(NuclearMissile.field_eb, 96, param1);

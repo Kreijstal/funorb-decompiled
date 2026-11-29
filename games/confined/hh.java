@@ -110,8 +110,8 @@ final class hh {
             ProgressDialog.field_lb[var2_int] = 0;
           }
           for (var2_intLifetime1 = 0; SolidFrameFactory.field_a > var2_intLifetime1; var2_intLifetime1++) {
-            if (~param0.field_a == ~kl.field_R[var2_intLifetime1].field_a) {
-              dupTemp$3 = kl.field_R[var2_intLifetime1].a(-79);
+            if (~param0.field_a == ~ParticleCloud.field_R[var2_intLifetime1].field_a) {
+              dupTemp$3 = ParticleCloud.field_R[var2_intLifetime1].a(-79);
               ProgressDialog.field_lb[dupTemp$3] = ProgressDialog.field_lb[dupTemp$3] + 1;
             }
           }
@@ -121,8 +121,8 @@ final class hh {
           var2_intLifetime2 = 0;
           for (var4 = 0; var4 < SolidFrameFactory.field_a; var4++) {
             boolean decompiledFrameRemainder0 = true;
-            if (param0.field_a == kl.field_R[var4].field_a) {
-              var5 = kl.field_R[var4].a(-97);
+            if (param0.field_a == ParticleCloud.field_R[var4].field_a) {
+              var5 = ParticleCloud.field_R[var4].a(-97);
               if (um.field_b < ProgressDialog.field_lb[var5]) {
                 ProgressDialog.field_lb[var5] = ProgressDialog.field_lb[var5] - 1;
                 decompiledFrameRemainder0 = false;
@@ -131,13 +131,13 @@ final class hh {
             if (decompiledFrameRemainder0) {
               incrementValue$2 = var2_intLifetime2;
               var2_intLifetime2++;
-              kl.field_R[incrementValue$2] = kl.field_R[var4];
+              ParticleCloud.field_R[incrementValue$2] = ParticleCloud.field_R[var4];
             }
           }
           SolidFrameFactory.field_a = var2_intLifetime2;
           fieldTemp$1 = SolidFrameFactory.field_a;
           SolidFrameFactory.field_a = SolidFrameFactory.field_a + 1;
-          kl.field_R[fieldTemp$1] = param0;
+          ParticleCloud.field_R[fieldTemp$1] = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

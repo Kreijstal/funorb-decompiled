@@ -5,7 +5,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
     static String field_e;
     static BufferedRandomAccessFile field_b;
     static int field_f;
-    static e field_g;
+    static QuickChatParameterType field_g;
     static GameMenuDialog field_a;
     static UiTheme field_d;
     static RgbSprite field_c;
@@ -46,7 +46,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         int var2_int = 0;
         int var3 = 0;
         try {
-          if (null != tf.field_p) {
+          if (null != EntityMotionSnapshot.field_p) {
             var2_int = param0.getKeyChar();
             if (var2_int != 0 &&
               var2_int != 65535 &&
@@ -82,7 +82,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         int var3 = 0;
         int var3Lifetime1;
         try {
-          if (null != tf.field_p) {
+          if (null != EntityMotionSnapshot.field_p) {
             cg.field_d = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
@@ -96,7 +96,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             }
             if (ab.field_a >= 0 &&
               var2_int >= 0) {
-              on.field_f[ab.field_a] = var2_int;
+              CanvasRasterBufferFactory.field_f[ab.field_a] = var2_int;
               ab.field_a = 127 & 1 + ab.field_a;
               if (ab.field_a == ResourceArchive.field_g) {
                 ab.field_a = -1;
@@ -147,7 +147,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (tf.field_p != null) {
+          if (EntityMotionSnapshot.field_p != null) {
             cg.field_d = 0;
             var2_int = param0.getKeyCode();
             if (0 <= var2_int &&
@@ -158,7 +158,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             }
             if (ab.field_a >= 0 &&
               0 <= var2_int) {
-              on.field_f[ab.field_a] = ~var2_int;
+              CanvasRasterBufferFactory.field_f[ab.field_a] = ~var2_int;
               ab.field_a = 1 + ab.field_a & 127;
               if (ResourceArchive.field_g == ab.field_a) {
                 ab.field_a = -1;
@@ -200,7 +200,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
 
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
-          if (null != tf.field_p) {
+          if (null != EntityMotionSnapshot.field_p) {
             ab.field_a = -1;
           }
         } catch (RuntimeException runtimeException) {
@@ -213,7 +213,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
 
     static {
         field_e = "Invalid password.";
-        field_g = new e(12, 0, 1, 0);
+        field_g = new QuickChatParameterType(12, 0, 1, 0);
         field_c = new RgbSprite(270, 70);
     }
 }

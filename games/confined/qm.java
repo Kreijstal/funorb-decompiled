@@ -31,7 +31,7 @@ final class qm extends db {
           if (param1 != -2) {
             qm.clearStaticReferences(67);
           }
-          stackIn_3_0 = qd.a('*', param0.field_B.length(), (byte) -118);
+          stackIn_3_0 = TextAndHitTestSupport.repeatCharacter('*', param0.field_B.length(), (byte) -118);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

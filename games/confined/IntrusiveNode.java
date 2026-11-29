@@ -4,7 +4,7 @@
 class IntrusiveNode {
     IntrusiveNode field_a;
     long field_i;
-    static e field_g;
+    static QuickChatParameterType field_g;
     static int field_j;
     IntrusiveNode field_h;
     static DraggableWidgetContainer field_k;
@@ -50,7 +50,7 @@ class IntrusiveNode {
         int var10Lifetime1;
         try {
           BossShip.field_nc = BeamSoundSource.loadNamedRgbSpriteFrames(param3, "frame_top", 1, "commonui");
-          fi.field_d = BeamSoundSource.loadNamedRgbSpriteFrames(param3, "frame_bottom", 1, "commonui");
+          FieldValidationStatus.field_d = BeamSoundSource.loadNamedRgbSpriteFrames(param3, "frame_bottom", 1, "commonui");
           ValidationStatusWidget.field_Z = ProgressMessageDialog.loadNamedRgbSprite(false, "jagex_logo_grey", "commonui", param3);
           LoginCredentials.field_d = BeamSoundSource.loadNamedRgbSpriteFrames(param3, "button", 1, "commonui");
           BytePayloadWriteRequest.field_q = ProgressAndSpriteArchiveSupport.loadNamedSpriteFrames("commonui", -563, param3, "validation");
@@ -63,8 +63,8 @@ class IntrusiveNode {
           var6 = StageDirector.loadIndexedSpriteGroup("commonui", (byte) 90, "screen_options", param3);
           qm.field_B = new IndexedSprite[4];
           FrameTimer.field_d = new IndexedSprite[4];
-          qd.field_b = new IndexedSprite[4];
-          var7 = new IndexedSprite[][]{qd.field_b, qm.field_B, FrameTimer.field_d};
+          TextAndHitTestSupport.field_b = new IndexedSprite[4];
+          var7 = new IndexedSprite[][]{TextAndHitTestSupport.field_b, qm.field_B, FrameTimer.field_d};
           var19 = new int[4][];
           var17 = var19;
           var8 = var17;
@@ -145,7 +145,7 @@ class IntrusiveNode {
     }
 
     static {
-        field_g = new e(14, 0, 4, 1);
+        field_g = new QuickChatParameterType(14, 0, 4, 1);
         field_c = new byte[250][];
         field_b = "Setting course for Earth.";
         field_l = new double[]{0.0, 0.0, 0.0, 0.25, 0.45, 0.55, 0.6, 0.65};

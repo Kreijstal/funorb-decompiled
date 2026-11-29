@@ -107,12 +107,12 @@ final class ll {
         }
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean drawLockedAchievementPreview(int param0, int param1) {
         if ((param1 << param0 & NetworkGameClient.field_o) != 0) {
           return false;
         }
         WidgetAppearance.field_a.drawCentred(CachedTextureProvider.field_b, 320, 100, 9805732, -1);
-        tf.a((byte) 59, param0, 105, NetworkGameClient.field_o);
+        EntityMotionSnapshot.drawAchievementDetails((byte) 59, param0, 105, NetworkGameClient.field_o);
         return true;
     }
 

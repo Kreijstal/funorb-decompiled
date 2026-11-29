@@ -3,7 +3,7 @@
  */
 final class FullscreenStatusDialog extends ResizableModalDialog implements WidgetActivationListener {
     private InteractiveWidget field_hb;
-    static e field_lb;
+    static QuickChatParameterType field_lb;
     static AudioOutput field_ob;
     static RgbSprite[] field_mb;
     static String field_ib;
@@ -30,7 +30,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static void n(int param0) {
+    final static void processSystemDialogInput(int param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -60,7 +60,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static void h(byte param0) {
+    final static void resetTooltipState(byte param0) {
         he.field_f = -1;
         DefaultTextWidgetRenderer.field_o = null;
         DampedProjectile.field_R = false;
@@ -235,7 +235,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
     }
 
     static {
-        field_lb = new e(13, 0, 1, 0);
+        field_lb = new QuickChatParameterType(13, 0, 1, 0);
         field_jb = 0;
         field_ib = "Orb coins: ";
         field_kb = 0;

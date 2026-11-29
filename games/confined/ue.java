@@ -17,7 +17,7 @@ class ue extends DualLinkNode {
 
     final static void a(int param0, int param1, int param2, int param3, int param4) {
         BeamSoundSource.field_z = param2;
-        af.field_Z = param1;
+        BasicMine.field_Z = param1;
         if (param4 != 243) {
           return;
         }

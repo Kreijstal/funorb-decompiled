@@ -113,9 +113,9 @@ final class BossShip extends EnemyShip {
     private final void setBossActionFrame(int param0, int param1) {
         int var3 = 117 / ((param0 - 57) / 56);
         this.field_Xb = param1;
-        this.field_kc = -1 + tf.field_c[this.field_Zb][param1];
+        this.field_kc = -1 + EntityMotionSnapshot.field_c[this.field_Zb][param1];
         if (null != this.field_Fb) {
-          this.field_Fb.field_m = this.field_Xb * 192 / tf.field_b[this.field_Zb];
+          this.field_Fb.field_m = this.field_Xb * 192 / EntityMotionSnapshot.field_b[this.field_Zb];
         }
     }
 
@@ -138,10 +138,10 @@ final class BossShip extends EnemyShip {
           var10 = var9;
           if ((1 << this.field_Zb & 7) != 0) {
             var10.applyAnimationFrame(li.field_m, MovingTunnelEntity.field_H[this.field_Zb][this.field_Qb]);
-            var10.applyAnimationFrame(li.field_m, tf.field_n[this.field_Zb][this.field_Xb]);
+            var10.applyAnimationFrame(li.field_m, EntityMotionSnapshot.field_n[this.field_Zb][this.field_Xb]);
           } else {
             if (this.field_Xb != 0) {
-              var10.applyAnimationFrame(li.field_m, tf.field_n[this.field_Zb][this.field_Xb]);
+              var10.applyAnimationFrame(li.field_m, EntityMotionSnapshot.field_n[this.field_Zb][this.field_Xb]);
             } else {
               var9.applyAnimationFrame(li.field_m, MovingTunnelEntity.field_H[this.field_Zb][this.field_Qb]);
             }
@@ -203,7 +203,7 @@ final class BossShip extends EnemyShip {
         try {
           this.configureTunnelOscillation(Math.random(), param0.field_J.field_b, Math.random(), Math.random(), Math.random(), (byte) 27, Math.random(), param0.field_x.getMinimumRadiusAfterClearance((byte) 78, this.field_C), Math.random());
           this.placeShipOnTunnelPath(param1, -96);
-          this.field_nb.b(118);
+          this.field_nb.captureEntityMotion(118);
           this.field_Zb = param3;
           this.aimAtPlayer(EmailValidationError.field_c[3 * param3], EmailValidationError.field_c[2 + 3 * param3], false, EmailValidationError.field_c[1 + 3 * param3]);
           var7_int = vl.field_c[param3].length / 3;
@@ -342,7 +342,7 @@ final class BossShip extends EnemyShip {
         var2 = var5;
         this.field_Eb.writeRotationMatrix((byte) 91, var7);
         if (this.field_zb == 0) {
-          var3 = new th(this.field_A, (MovingTunnelEntity) (this), var7, vl.field_c[this.field_Zb][this.field_Tb], vl.field_c[this.field_Zb][this.field_Tb + 1], vl.field_c[this.field_Zb][2 + this.field_Tb]);
+          var3 = new ConcussionMissile(this.field_A, (MovingTunnelEntity) (this), var7, vl.field_c[this.field_Zb][this.field_Tb], vl.field_c[this.field_Zb][this.field_Tb + 1], vl.field_c[this.field_Zb][2 + this.field_Tb]);
         } else {
           if (this.field_zb == 1) {
             var3 = new HomingMissile(this.field_A, (MovingTunnelEntity) (this), var7, vl.field_c[this.field_Zb][this.field_Tb], vl.field_c[this.field_Zb][1 + this.field_Tb], vl.field_c[this.field_Zb][this.field_Tb + 2]);
@@ -397,7 +397,7 @@ final class BossShip extends EnemyShip {
           }
           this.field_Kb.field_t = null;
           this.field_Gb.field_t = null;
-          var16 = new ShockwaveBlast((TunnelEntity) (this), 2.0, 0.2, 0.0003, lk.field_e[this.field_Zb]);
+          var16 = new ShockwaveBlast((TunnelEntity) (this), 2.0, 0.2, 0.0003, AccountConnectionState.field_e[this.field_Zb]);
           var16.field_M.field_w = this.field_C * 2.0;
           var16.field_M.field_m = 192;
           ri.a((IntrusiveNode) (this), param0 - 11878, var16);
@@ -443,7 +443,7 @@ final class BossShip extends EnemyShip {
               if ((7 & 1 << this.field_Zb) != 0) {
                 this.setBossActionFrame(115, -1 + this.field_Xb);
               } else {
-                this.setBossActionFrame(param0 - 11752, (this.field_Xb + 1) % tf.field_b[this.field_Zb]);
+                this.setBossActionFrame(param0 - 11752, (this.field_Xb + 1) % EntityMotionSnapshot.field_b[this.field_Zb]);
               }
             }
             decompiledFrameRemainder0 = false;

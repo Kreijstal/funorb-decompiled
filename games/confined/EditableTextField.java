@@ -411,7 +411,7 @@ class EditableTextField extends InteractiveWidget {
           return b.field_k;
         }
         if (!BossShip.field_Wb.ensureIndexLoaded(0)) {
-          return fi.field_b;
+          return FieldValidationStatus.field_b;
         }
         if (!BossShip.field_Wb.tryLoadGroupByName("commonui", 0)) {
           return ByteArrayPoolSupport.field_a + " - " + BossShip.field_Wb.getGroupLoadPercentByName(-8087, "commonui") + "%";
@@ -422,11 +422,11 @@ class EditableTextField extends InteractiveWidget {
         if (!NetworkGameClient.field_r.tryLoadGroupByName("commonui", 0)) {
           return ByteStorage.field_d + " - " + NetworkGameClient.field_r.getGroupLoadPercentByName(param0 - 8087, "commonui") + "%";
         }
-        if (!tf.field_k.ensureIndexLoaded(param0)) {
-          return nl.field_d;
+        if (!EntityMotionSnapshot.field_k.ensureIndexLoaded(param0)) {
+          return DialogFrameAndTextSupport.field_d;
         }
-        if (!tf.field_k.tryLoadAllGroups(25057)) {
-          return GameMenuOption.field_c + " - " + tf.field_k.getArchiveLoadPercent(-123) + "%";
+        if (!EntityMotionSnapshot.field_k.tryLoadAllGroups(25057)) {
+          return GameMenuOption.field_c + " - " + EntityMotionSnapshot.field_k.getArchiveLoadPercent(-123) + "%";
         }
         return LightningArc.field_W;
     }

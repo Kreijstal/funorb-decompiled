@@ -8,14 +8,14 @@ final class InputAndContactSupport {
     final static void snapshotMouseInput(boolean param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
-        var1 = tf.field_a;
+        var1 = EntityMotionSnapshot.field_a;
         synchronized (var1) {
           ExplosionEffect.field_L = ExplosionEffect.field_L + 1;
           Confined.field_I = BytePayloadReadRequest.field_n;
           IndexedSpriteState.field_l = r.field_a;
           RadialSelectorWidget.field_R = EnemyFighter.field_Nb;
-          GameSession.field_D = th.field_cb;
-          th.field_cb = param0;
+          GameSession.field_D = ConcussionMissile.field_cb;
+          ConcussionMissile.field_cb = param0;
           ValidationStatusWidget.field_X = ModalDialogHost.field_K;
           ChargeCannonProjectile.field_hb = EmailValidationError.field_a;
           SoundCache.field_a = ByteStorage.field_f;
@@ -77,15 +77,15 @@ final class InputAndContactSupport {
         field_a = null;
     }
 
-    final static fg findPrimaryContactByName(String param0, int param1) {
+    final static ContactEntry findPrimaryContactByName(String param0, int param1) {
         String var2 = null;
-        fg var3 = null;
+        ContactEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
         Object stackIn_3_0 = null;
-        fg stackIn_15_0 = null;
+        ContactEntry stackIn_15_0 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
@@ -95,14 +95,14 @@ final class InputAndContactSupport {
         try {
           if (null == ij.field_t) {
             stackIn_3_0 = null;
-            return (fg) (stackIn_3_0);
+            return (ContactEntry) (stackIn_3_0);
           }
           var6 = (CharSequence) ((Object) param0);
           var2 = hh.a(param1 + param1, var6);
           if (var2 == null) {
             var2 = param0;
           }
-          var3 = (fg) (ij.field_t.findFirstByKey((long)var2.hashCode(), -1));
+          var3 = (ContactEntry) (ij.field_t.findFirstByKey((long)var2.hashCode(), -1));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_ob);
             var4 = hh.a(param1 + 0, var7);
@@ -113,7 +113,7 @@ final class InputAndContactSupport {
               stackIn_15_0 = var3;
               return stackIn_15_0;
             }
-            var3 = (fg) (ij.field_t.findNextByKey(param1 ^ 114));
+            var3 = (ContactEntry) (ij.field_t.findNextByKey(param1 ^ 114));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

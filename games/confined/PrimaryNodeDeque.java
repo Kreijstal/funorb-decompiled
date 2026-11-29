@@ -5,7 +5,7 @@ final class PrimaryNodeDeque {
     static String field_g;
     static ResourceArchive field_b;
     IntrusiveNode sentinel;
-    static e field_f;
+    static QuickChatParameterType field_f;
     private IntrusiveNode iterationCursor;
     static ResourceArchive field_e;
     static String field_c;
@@ -221,7 +221,7 @@ final class PrimaryNodeDeque {
 
     static {
         field_g = "Waiting for textures";
-        field_f = new e(4, 1, 1, 1);
+        field_f = new QuickChatParameterType(4, 1, 1, 1);
         field_c = "Click to skip";
     }
 }

@@ -76,7 +76,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
               this.field_Q[var5].setBounds(-125, 80, 20 + 16 * var5, 15, 0);
               this.addChild(this.field_Q[var5], 10);
             }
-            this.field_Q[var3_int] = new InteractiveWidget(eh.field_A, (WidgetEventListener) (this));
+            this.field_Q[var3_int] = new InteractiveWidget(WidgetStyleProperties.field_A, (WidgetEventListener) (this));
             this.field_Q[var3_int].field_n = (WidgetRenderer) ((Object) var4);
             if (param0 > -126) {
               field_L = (String[]) null;
@@ -187,7 +187,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           if (param1 == 0) {
             var5 = HomingMissile.field_cb;
             if (this.field_H != null) {
-              var5.drawParagraph(qd.field_a, this.field_q + param3, this.field_m + param0, this.field_F, 20, 16777215, -1, 0, 0, var5.field_C + var5.field_D);
+              var5.drawParagraph(TextAndHitTestSupport.field_a, this.field_q + param3, this.field_m + param0, this.field_F, 20, 16777215, -1, 0, 0, var5.field_C + var5.field_D);
             }
             return;
           }
@@ -196,7 +196,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         if (param1 == 0) {
           var5Lifetime1 = HomingMissile.field_cb;
           if (this.field_H != null) {
-            var5Lifetime1.drawParagraph(qd.field_a, this.field_q + param3, this.field_m + param0, this.field_F, 20, 16777215, -1, 0, 0, var5Lifetime1.field_C + var5Lifetime1.field_D);
+            var5Lifetime1.drawParagraph(TextAndHitTestSupport.field_a, this.field_q + param3, this.field_m + param0, this.field_F, 20, 16777215, -1, 0, 0, var5Lifetime1.field_C + var5Lifetime1.field_D);
           }
           return;
         }
@@ -204,9 +204,9 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
 
     final static void detachMouseListeners(int param0, java.awt.Component param1) {
         try {
-          param1.removeMouseListener(tf.field_a);
-          param1.removeMouseMotionListener(tf.field_a);
-          param1.removeFocusListener(tf.field_a);
+          param1.removeMouseListener(EntityMotionSnapshot.field_a);
+          param1.removeMouseMotionListener(EntityMotionSnapshot.field_a);
+          param1.removeFocusListener(EntityMotionSnapshot.field_a);
           BytePayloadReadRequest.field_n = param0;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ak.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

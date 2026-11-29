@@ -202,7 +202,7 @@ final class EnemyEnergyBolt extends HomingProjectile {
         CipherPacketBuffer var8 = null;
         QuickChatPhraseDefinition var9 = null;
         var7 = Confined.field_J ? 1 : 0;
-        var8 = e.field_c;
+        var8 = QuickChatParameterType.field_c;
         var3 = var8.readUnsignedByte(32);
         stackIn_3_0 = ((128 & var3) != 0);
         AccountAndLogoSupport.field_c = stackIn_3_0;
@@ -211,9 +211,9 @@ final class EnemyEnergyBolt extends HomingProjectile {
         ArchiveRequest.field_x = var8.readLong((byte) -68);
         if (MatchStatisticsRequest.field_m == 2) {
           HighscoreGroup.field_e = var8.readUnsignedShort((byte) 25);
-          qd.field_d = var8.readUnsignedMedium(-112);
+          TextAndHitTestSupport.field_d = var8.readUnsignedMedium(-112);
         } else {
-          qd.field_d = 0;
+          TextAndHitTestSupport.field_d = 0;
           HighscoreGroup.field_e = 0;
         }
         stackIn_9_0 = (param0 != var8.readUnsignedByte(32)) ? 0 : 1;
@@ -239,17 +239,17 @@ final class EnemyEnergyBolt extends HomingProjectile {
             } else {
               stackIn_22_0 = null;
             }
-            lk.field_b = stackIn_22_0;
+            AccountConnectionState.field_b = stackIn_22_0;
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var6 = (Exception) (Object) decompiledCaughtException;
             ShockwaveBlast.reportClientError("CC1", true, (Throwable) ((Object) var6));
             NanoFrameTimer.field_j = null;
-            lk.field_b = null;
+            AccountConnectionState.field_b = null;
           }
         } else {
           NanoFrameTimer.field_j = PacketAndAccountNameSupport.readHuffmanCompressedText(80, var8, param0 - 119);
-          lk.field_b = null;
+          AccountConnectionState.field_b = null;
         }
         return new IncomingChatMessage(param1);
     }

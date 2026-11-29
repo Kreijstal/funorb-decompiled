@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class un {
+final class EndgameTunnelEffect {
     static ResourceArchive field_a;
     static PcmSample field_h;
     static byte[][] field_i;
@@ -12,7 +12,7 @@ final class un {
     private double[] field_f;
     private int field_e;
 
-    final void a(int param0) {
+    final void tickEndgameTunnelEffect(int param0) {
         this.field_c.field_m.field_Y = this.field_c.field_m.field_Y + 0.002;
         if (this.field_c.field_m.field_Y > 1.0) {
           this.field_c.field_m.field_Y = 1.0;
@@ -32,7 +32,7 @@ final class un {
         this.field_g.a(26214, this.field_f, 0.000009765625 * (double)this.field_e);
     }
 
-    public static void d(int param0) {
+    public static void clearEndgameEffectStatics(int param0) {
         field_a = null;
         if (param0 == 1) {
           field_d = null;
@@ -41,21 +41,21 @@ final class un {
           field_h = null;
           return;
         }
-        un.c(21);
+        EndgameTunnelEffect.showAccountNameInLoginPanel(21);
         field_d = null;
         field_i = (byte[][]) null;
         field_b = null;
         field_h = null;
     }
 
-    final static void c(int param0) {
+    final static void showAccountNameInLoginPanel(int param0) {
         CachedArchiveSource.a(param0 ^ 18996, EnemyFighter.field_Jb, (String) null);
         if (param0 != -18997) {
           field_h = (PcmSample) null;
         }
     }
 
-    final void b(int param0) {
+    final void drawEndgameTunnelEffect(int param0) {
         int var2 = 0;
         double var3 = 0.0;
         int var2Lifetime1;
@@ -80,7 +80,7 @@ final class un {
         }
     }
 
-    un(GameSession param0) {
+    EndgameTunnelEffect(GameSession param0) {
         this.field_g = new kn();
         this.field_f = new double[12];
         this.field_e = 0;

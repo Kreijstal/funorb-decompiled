@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class si {
+final class LoginPacketMethod {
     static boolean field_b;
     static String field_a;
     static String[] field_e;
@@ -47,7 +47,7 @@ final class si {
             }
             var1[var2] = new RgbSprite(kb.field_a, LoginCredentials.field_e, DualLinkNode.field_p[var2], ij.field_r[var2], InteractiveWidget.field_I[var2], TextLineMetrics.field_f[var2], var23);
           } else {
-            var16 = un.field_i[var2];
+            var16 = EndgameTunnelEffect.field_i[var2];
             var12 = var16;
             var10 = var12;
             var6 = var10;
@@ -55,7 +55,7 @@ final class si {
             var14 = var18;
             var7_ref_int__ = var14;
             for (var8 = 0; var4 > var8; var8++) {
-              var7_ref_int__[var8] = nl.bitwiseOr(EmailValidationError.bitwiseAnd((int) var16[var8], 255) << 24, AchievementUnlockEvent.field_p[EmailValidationError.bitwiseAnd((int) var22[var8], 255)]);
+              var7_ref_int__[var8] = DialogFrameAndTextSupport.bitwiseOr(EmailValidationError.bitwiseAnd((int) var16[var8], 255) << 24, AchievementUnlockEvent.field_p[EmailValidationError.bitwiseAnd((int) var22[var8], 255)]);
             }
             var1[var2] = (RgbSprite) ((Object) new ArgbSprite(kb.field_a, LoginCredentials.field_e, DualLinkNode.field_p[var2], ij.field_r[var2], InteractiveWidget.field_I[var2], TextLineMetrics.field_f[var2], var18));
           }
@@ -158,7 +158,7 @@ final class si {
             var2_int = var2_int * 2;
           }
           if (param0 <= 60) {
-            si.buildDecodedRgbOrArgbSpriteFrames((byte) 115);
+            LoginPacketMethod.buildDecodedRgbOrArgbSpriteFrames((byte) 115);
           }
           if (0 != param1.field_wb) {
             var2_int = var2_int * 2;
@@ -182,7 +182,7 @@ final class si {
         }
     }
 
-    si(int param0) {
+    LoginPacketMethod(int param0) {
         this.field_c = param0;
     }
 

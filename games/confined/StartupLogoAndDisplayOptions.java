@@ -45,19 +45,19 @@ final class StartupLogoAndDisplayOptions {
           var3 = 0;
           if (var1_int != 0 &&
             0 <= ij.field_q.field_i) {
-            var3 = uc.field_ab[ij.field_q.field_i];
+            var3 = ClusterMine.field_ab[ij.field_q.field_i];
             if (2 == var3 ||
               var3 == 5) {
               FrameTimer.b(15229);
             }
           } else {
             if (var2 != 0 &&
-              2 != ea.field_a) {
+              2 != FaceNormal.field_a) {
               FrameTimer.b(15229);
             }
           }
           if (var3 == 0 &&
-            2 == ea.field_a) {
+            2 == FaceNormal.field_a) {
             var4 = ri.correctedCurrentTimeMillis(-3) - DequeWidgetContainer.field_M;
             var6 = (int)((10999L - var4) / 1000L);
             if (var6 <= 0) {
@@ -145,7 +145,7 @@ final class StartupLogoAndDisplayOptions {
           var6Lifetime1 = GuestPlayConfirmationForm.field_H << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = CursorNodeHashTable.sampleFixedPointSine(21872, var6Lifetime1) >> 8;
-          var9Lifetime1 = si.sampleFixedPointCosine(var6Lifetime1, -125) >> 8;
+          var9Lifetime1 = LoginPacketMethod.sampleFixedPointCosine(var6Lifetime1, -125) >> 8;
           if (IndexedSpriteState.field_l != -1 &&
             -1 != RadialSelectorWidget.field_R) {
             var7Lifetime1 = IndexedSpriteState.field_l - 320;

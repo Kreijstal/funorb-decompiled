@@ -5,7 +5,7 @@ import java.io.*;
 
 final class BufferedSocket implements Runnable {
     private byte[] field_m;
-    static si field_c;
+    static LoginPacketMethod field_c;
     private int field_g;
     private int field_b;
     private int field_k;
@@ -216,7 +216,7 @@ final class BufferedSocket implements Runnable {
           }
           return var1;
         }
-        field_c = (si) null;
+        field_c = (LoginPacketMethod) null;
         if (var1.length() == 0) {
           var1 = NineSliceAndAchievementSupport.getLocalDisplayNameOrEmpty(true);
         }
@@ -328,12 +328,12 @@ final class BufferedSocket implements Runnable {
         Throwable decompiledCaughtException = null;
         Object var2 = null;
         var1 = -87 % ((param0 + 42) / 60);
-        if (tf.field_a == null) {
+        if (EntityMotionSnapshot.field_a == null) {
           return;
         }
-        var2 = tf.field_a;
+        var2 = EntityMotionSnapshot.field_a;
         synchronized (var2) {
-          tf.field_a = null;
+          EntityMotionSnapshot.field_a = null;
         }
         return;
     }
@@ -357,7 +357,7 @@ final class BufferedSocket implements Runnable {
     }
 
     static {
-        field_c = new si(0);
+        field_c = new LoginPacketMethod(0);
         field_l = "Try the arrow keys.";
     }
 }

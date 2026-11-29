@@ -145,12 +145,12 @@ final class IncomingChatMessage {
     }
 
     IncomingChatMessage(boolean param0) {
-        this.field_i = qd.field_d;
+        this.field_i = TextAndHitTestSupport.field_d;
         this.field_j = ArchiveRequest.field_x;
         if (!param0) {
           this.field_h = null;
         } else {
-          this.field_h = lk.field_b;
+          this.field_h = AccountConnectionState.field_b;
         }
         this.field_f = AccountConnectionPhase.field_d;
         this.field_g = AccountAndLogoSupport.field_c;

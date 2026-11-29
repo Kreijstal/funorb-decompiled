@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sg extends DualLinkNode {
+final class SkeletalAnimationFrameSet extends DualLinkNode {
     static boolean field_y;
     private int field_w;
     static String field_s;
@@ -18,7 +18,7 @@ final class sg extends DualLinkNode {
         field_u = null;
     }
 
-    final boolean g(byte param0) {
+    final boolean pollAnimationFrameSet(byte param0) {
         int var6 = 0;
         int var2;
         int var3_int;
@@ -61,7 +61,7 @@ final class sg extends DualLinkNode {
           var6_ref_kg = new PacketBuffer(var27);
           var6_ref_kg.position = 1;
           var7 = var6_ref_kg.readUnsignedShort((byte) 25);
-          var2 = var2 != 0 & un.field_a.tryLoadFlatFile(var7, (byte) -37) ? 1 : 0;
+          var2 = var2 != 0 & EndgameTunnelEffect.field_a.tryLoadFlatFile(var7, (byte) -37) ? 1 : 0;
           var13++;
         }
         if (var2 == 0) {
@@ -87,7 +87,7 @@ final class sg extends DualLinkNode {
             break;
           }
           if (var10 == null) {
-            var10 = new ij(var9, un.field_a.getFlatFile(var9, (byte) 125));
+            var10 = new ij(var9, EndgameTunnelEffect.field_a.getFlatFile(var9, (byte) 125));
             var3.addLast((IntrusiveNode) (var10), (byte) -112);
           }
           this.field_t[var28[var6]] = new SkeletalAnimationFrame(var29, (ij) (var10));
@@ -154,7 +154,7 @@ final class sg extends DualLinkNode {
         }
     }
 
-    final static void f(byte param0) {
+    final static void prepareRunHighscoreSubmission(byte param0) {
         if (param0 < 85) {
           field_y = true;
         }
@@ -174,14 +174,14 @@ final class sg extends DualLinkNode {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void scaleFrameTranslations(int param0, int param1, int param2, int param3) {
         this.field_t[param2].scaleTranslationTracks(param3, param0);
         if (param1 != 61) {
-          this.a(-114, 7, -56, 63);
+          this.scaleFrameTranslations(-114, 7, -56, 63);
         }
     }
 
-    sg(int param0) {
+    SkeletalAnimationFrameSet(int param0) {
         this.field_w = param0;
     }
 

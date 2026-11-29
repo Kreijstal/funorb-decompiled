@@ -62,7 +62,7 @@ final class ServerResponseHandlers {
           if (param0 != -10964) {
             field_b = (String) null;
           }
-          var28 = e.field_c;
+          var28 = QuickChatParameterType.field_c;
           var2 = var28.readUnsignedByte(32);
           if (var2 == 0) {
             var3 = var28.readUnsignedShort((byte) 25);
@@ -242,7 +242,7 @@ final class ServerResponseHandlers {
           var23 = null;
           var12 = Confined.field_J ? 1 : 0;
           try {
-            var13 = (ReflectionCheckRequest) (af.field_cb.beginForward(26));
+            var13 = (ReflectionCheckRequest) (BasicMine.field_cb.beginForward(26));
             var17 = var13;
             if (var17 == null) {
               return;
@@ -410,12 +410,12 @@ final class ServerResponseHandlers {
         if (param0 < 6) {
           ServerResponseHandlers.clearStaticReferences((byte) 101);
         }
-        String var1 = mc.a(16);
+        String var1 = mc.getAccountServiceIdentifier(16);
         if (var1 != null &&
           var1.indexOf('@') >= 0) {
           var1 = "";
         }
-        return new AccountTextValue(mc.a(16), HomingProjectile.l(50));
+        return new AccountTextValue(mc.getAccountServiceIdentifier(16), HomingProjectile.l(50));
     }
 
     final static void handleProgressRecordResponse(byte param0) {
@@ -443,7 +443,7 @@ final class ServerResponseHandlers {
           if (param0 <= 85) {
             field_b = (String) null;
           }
-          var13 = e.field_c;
+          var13 = QuickChatParameterType.field_c;
           var2 = var13.readUnsignedByte(32);
           if (var2 == 0) {
             var11 = EntityShieldEffects.newEmptyProgressValues(16317);
@@ -499,7 +499,7 @@ final class ServerResponseHandlers {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean shouldDrawInternalView(int param0) {
         boolean stackIn_7_0 = false;
         if (param0 >= -73) {
           ServerResponseHandlers.resetOpeningStory(-115);

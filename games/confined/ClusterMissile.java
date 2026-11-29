@@ -102,7 +102,7 @@ final class ClusterMissile extends AcceleratingProjectile {
     }
 
     ClusterMissile(GameSession param0, PlayerShip param1) {
-        super(param0, param1, 0.4, 0.02, 64.0, un.field_h);
+        super(param0, param1, 0.4, 0.02, 64.0, EndgameTunnelEffect.field_h);
         this.field_bb = new DynamicLight((TunnelEntity) (this));
         try {
           kj.a(BytePayloadReadRequest.field_o, 96, param1);
@@ -170,7 +170,7 @@ final class ClusterMissile extends AcceleratingProjectile {
     }
 
     ClusterMissile(GameSession param0, MovingTunnelEntity param1, double[] param2, double param3, double param4, double param5) {
-        super(param0, param1, 0.4, 0.02, 16.0, param2, param3, param4, param5, un.field_h);
+        super(param0, param1, 0.4, 0.02, 16.0, param2, param3, param4, param5, EndgameTunnelEffect.field_h);
         this.field_bb = new DynamicLight((TunnelEntity) (this));
         try {
           kj.a(BytePayloadReadRequest.field_o, 96, param1);

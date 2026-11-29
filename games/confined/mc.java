@@ -43,7 +43,7 @@ final class mc {
         }
     }
 
-    final static String a(int param0) {
+    final static String getAccountServiceIdentifier(int param0) {
         if (ModalDialog.field_Q == ValidatedTextField.field_fb) {
           return GameMenuDialog.field_o;
         }

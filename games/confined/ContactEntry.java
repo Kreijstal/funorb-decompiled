@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fg extends eh {
+final class ContactEntry extends WidgetStyleProperties {
     static String field_nb;
     static PcmSample field_mb;
     String field_ob;
@@ -21,7 +21,7 @@ final class fg extends eh {
         field_mb = null;
     }
 
-    final static void a(int param0, int param1, byte param2) {
+    final static void ensureRankingWorkspace(int param0, int param1, byte param2) {
         int var3;
         if (null == FullscreenNoticeType.field_a ||
           !(FullscreenNoticeType.field_a.length >= param1)) {
@@ -275,8 +275,8 @@ final class fg extends eh {
         mc.field_c = 0;
     }
 
-    fg() {
-        super(0L, (eh) null);
+    ContactEntry() {
+        super(0L, (WidgetStyleProperties) null);
     }
 
     static {

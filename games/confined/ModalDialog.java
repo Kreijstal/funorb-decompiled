@@ -11,7 +11,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     boolean field_H;
     static String field_X;
     static String field_S;
-    static e field_R;
+    static QuickChatParameterType field_R;
     static boolean field_P;
     static AccountRequestState field_Q;
 
@@ -243,6 +243,6 @@ abstract class ModalDialog extends DequeWidgetContainer {
         field_S = "Owing to your splendid heroism,#the human race is set to become#the most powerful force in the galaxy.";
         field_P = false;
         field_X = "Next power-up attractor: Level <%0>";
-        field_R = new e(15, 0, 1, 0);
+        field_R = new QuickChatParameterType(15, 0, 1, 0);
     }
 }

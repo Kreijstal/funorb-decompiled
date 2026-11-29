@@ -626,7 +626,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime1 = ChargeCannonProjectile.readLocalizedGameTextBytes("keycode_energyweapon2", (byte) 87);
           if (var2Lifetime1 != null) {
-            nl.field_b = var2Lifetime1[0] & 255;
+            DialogFrameAndTextSupport.field_b = var2Lifetime1[0] & 255;
           }
           var2Lifetime2 = ChargeCannonProjectile.readLocalizedGameTextBytes("keycode_energyweapon3", (byte) 85);
           if (var2Lifetime2 != null) {
@@ -861,7 +861,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime59 = ChargeCannonProjectile.readLocalizedGameTextBytes("homingAlienShots", (byte) 101);
           if (null != var2Lifetime59) {
-            ng.field_a = EmailValidationError.a(0, var2Lifetime59);
+            ArchiveStartupSupport.field_a = EmailValidationError.a(0, var2Lifetime59);
           }
           var2Lifetime60 = ChargeCannonProjectile.readLocalizedGameTextBytes("gameOver", (byte) 100);
           if (null != var2Lifetime60) {
@@ -869,7 +869,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime61 = ChargeCannonProjectile.readLocalizedGameTextBytes("shieldLost", (byte) 97);
           if (null != var2Lifetime61) {
-            fg.field_nb = EmailValidationError.a(0, var2Lifetime61);
+            ContactEntry.field_nb = EmailValidationError.a(0, var2Lifetime61);
           }
           var2Lifetime62 = ChargeCannonProjectile.readLocalizedGameTextBytes("confined", (byte) 83);
           if (var2Lifetime62 != null) {
@@ -993,7 +993,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime92 = ChargeCannonProjectile.readLocalizedGameTextBytes("ctrl", (byte) 63);
           if (var2Lifetime92 != null) {
-            si.field_a = EmailValidationError.a(0, var2Lifetime92);
+            LoginPacketMethod.field_a = EmailValidationError.a(0, var2Lifetime92);
           }
           var2Lifetime93 = ChargeCannonProjectile.readLocalizedGameTextBytes("startingControls", (byte) 119);
           if (null != var2Lifetime93) {
@@ -1049,7 +1049,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime106 = ChargeCannonProjectile.readLocalizedGameTextBytes("pressArrowsToReturnToKeyboardControl", (byte) 66);
           if (null != var2Lifetime106) {
-            sg.field_u = EmailValidationError.a(0, var2Lifetime106);
+            SkeletalAnimationFrameSet.field_u = EmailValidationError.a(0, var2Lifetime106);
           }
           var2Lifetime107 = ChargeCannonProjectile.readLocalizedGameTextBytes("instructions_ShieldMeter", (byte) 45);
           if (var2Lifetime107 != null) {
@@ -1137,7 +1137,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime128 = ChargeCannonProjectile.readLocalizedGameTextBytes("instructions_LightningCannon", (byte) 94);
           if (var2Lifetime128 != null) {
-            on.field_b = EmailValidationError.a(0, var2Lifetime128);
+            CanvasRasterBufferFactory.field_b = EmailValidationError.a(0, var2Lifetime128);
           }
           var2Lifetime129 = ChargeCannonProjectile.readLocalizedGameTextBytes("instructions_PowerUpAttractor", (byte) 115);
           if (var2Lifetime129 != null) {
@@ -1165,7 +1165,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime135 = ChargeCannonProjectile.readLocalizedGameTextBytes("dataSheet_NuclearMissiles", (byte) 77);
           if (null != var2Lifetime135) {
-            af.field_bb = EmailValidationError.a(0, var2Lifetime135);
+            BasicMine.field_bb = EmailValidationError.a(0, var2Lifetime135);
           }
           var2Lifetime136 = ChargeCannonProjectile.readLocalizedGameTextBytes("dataSheet_OtherMissiles", (byte) 71);
           if (null != var2Lifetime136) {
@@ -1185,7 +1185,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime140 = ChargeCannonProjectile.readLocalizedGameTextBytes("youDropPowerUpsIfYouDie", (byte) 118);
           if (var2Lifetime140 != null) {
-            lk.field_c = EmailValidationError.a(0, var2Lifetime140);
+            AccountConnectionState.field_c = EmailValidationError.a(0, var2Lifetime140);
           }
           var2Lifetime141 = ChargeCannonProjectile.readLocalizedGameTextBytes("thisPageWillBeUnlockedOnAchievement", (byte) 82);
           if (null != var2Lifetime141) {
@@ -1193,7 +1193,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime142 = ChargeCannonProjectile.readLocalizedGameTextBytes("difficultyNormal", (byte) 56);
           if (var2Lifetime142 != null) {
-            uc.field_Z = EmailValidationError.a(0, var2Lifetime142);
+            ClusterMine.field_Z = EmailValidationError.a(0, var2Lifetime142);
           }
           var2Lifetime143 = ChargeCannonProjectile.readLocalizedGameTextBytes("difficultyHard", (byte) 107);
           if (var2Lifetime143 != null) {
@@ -1225,7 +1225,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime150 = ChargeCannonProjectile.readLocalizedGameTextBytes("devQuoteMiniboss", (byte) 119);
           if (var2Lifetime150 != null) {
-            lk.field_a = EmailValidationError.a(0, var2Lifetime150);
+            AccountConnectionState.field_a = EmailValidationError.a(0, var2Lifetime150);
           }
           var2Lifetime151 = ChargeCannonProjectile.readLocalizedGameTextBytes("normalDifficulty", (byte) 113);
           if (null != var2Lifetime151) {
@@ -1297,7 +1297,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime168 = ChargeCannonProjectile.readLocalizedGameTextBytes("youAlreadyHaveLightningCannon", (byte) 103);
           if (null != var2Lifetime168) {
-            f.field_b = EmailValidationError.a(0, var2Lifetime168);
+            ScaledSpriteFrameFactory.field_b = EmailValidationError.a(0, var2Lifetime168);
           }
           var2Lifetime169 = ChargeCannonProjectile.readLocalizedGameTextBytes("wingPod", (byte) 124);
           if (null != var2Lifetime169) {

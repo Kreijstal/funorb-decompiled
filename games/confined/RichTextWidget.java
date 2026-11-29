@@ -266,7 +266,7 @@ class RichTextWidget extends InteractiveWidget {
         try {
           var1_int = uh.field_c;
           var2 = 0;
-          if (2 == ea.field_a) {
+          if (2 == FaceNormal.field_a) {
             var3_long = ri.correctedCurrentTimeMillis(-3) - DequeWidgetContainer.field_M;
             var2 = (int)((10999L - var3_long) / 1000L);
             if (var2 < 0) {
@@ -285,7 +285,7 @@ class RichTextWidget extends InteractiveWidget {
               }
             }
             var6 = ByteArrayPoolSupport.field_c[var3];
-            if (2 == ea.field_a &&
+            if (2 == FaceNormal.field_a &&
               var2 == 1) {
               if (UiWidget.field_s.length > jc.field_d.length) {
                 stackIn_17_0 = UiWidget.field_s.length;
@@ -293,8 +293,8 @@ class RichTextWidget extends InteractiveWidget {
                 stackIn_17_0 = jc.field_d.length;
               }
               var7 = stackIn_17_0;
-              if (ArchiveProvider.field_e.length <= tf.field_d.length) {
-                stackIn_20_0 = tf.field_d.length;
+              if (ArchiveProvider.field_e.length <= EntityMotionSnapshot.field_d.length) {
+                stackIn_20_0 = EntityMotionSnapshot.field_d.length;
               } else {
                 stackIn_20_0 = ArchiveProvider.field_e.length;
               }
@@ -310,10 +310,10 @@ class RichTextWidget extends InteractiveWidget {
               }
               if (var7 + 7 <= var3 &&
                 var3 < 7 + var7 + var8) {
-                if (-var7 + (var3 - 7) >= tf.field_d.length) {
+                if (-var7 + (var3 - 7) >= EntityMotionSnapshot.field_d.length) {
                   stackIn_33_0 = "";
                 } else {
-                  stackIn_33_0 = tf.field_d[-var7 + var3 - 7];
+                  stackIn_33_0 = EntityMotionSnapshot.field_d[-var7 + var3 - 7];
                 }
                 var6 = stackIn_33_0;
               }
@@ -331,11 +331,11 @@ class RichTextWidget extends InteractiveWidget {
               if (var4 != ij.field_q.field_i) {
                 stackIn_43_0 = db.field_v;
               } else {
-                stackIn_43_0 = nj.field_T;
+                stackIn_43_0 = SliderWidget.field_T;
               }
               var9 = stackIn_43_0;
               if (var9 != null) {
-                var9.drawFrame(var1_int, -GameEffectAndFrameSupport.field_g + var8Lifetime1, (byte) 103, (SocketConnector.field_d << 1) + af.field_Z, (GameEffectAndFrameSupport.field_g << 1) + var7Lifetime1);
+                var9.drawFrame(var1_int, -GameEffectAndFrameSupport.field_g + var8Lifetime1, (byte) 103, (SocketConnector.field_d << 1) + BasicMine.field_Z, (GameEffectAndFrameSupport.field_g << 1) + var7Lifetime1);
               }
               var1_int = var1_int + SocketConnector.field_d;
             }
@@ -344,7 +344,7 @@ class RichTextWidget extends InteractiveWidget {
               var1_int = var1_int + ChargeCannonProjectile.field_bb;
             } else {
               dn.field_f.drawString(var6, var8Lifetime1, var1_int + BeamSoundSource.field_z, var5, -1);
-              var1_int = var1_int + (SocketConnector.field_d + kb.field_b + af.field_Z);
+              var1_int = var1_int + (SocketConnector.field_d + kb.field_b + BasicMine.field_Z);
             }
           }
           return;

@@ -176,7 +176,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     private final boolean isFieldReadyForRegistration(byte param0, FieldValidatorProvider param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        fi var4 = null;
+        FieldValidationStatus var4 = null;
         int var5 = 0;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
@@ -242,7 +242,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_Y = new InteractiveWidget(HighscoresRequest.field_m, (WidgetEventListener) null);
         this.field_R.field_C = DebouncedFieldValidator.field_b;
         this.field_U.field_C = p.field_a;
-        this.field_W.field_C = tf.field_g;
+        this.field_W.field_C = EntityMotionSnapshot.field_g;
         this.field_H.field_C = ModalDialog.field_O;
         this.field_X.field_C = DualLinkNode.field_m;
         this.field_V.field_C = StartupLogoMesh.field_D;

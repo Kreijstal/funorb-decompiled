@@ -12,7 +12,7 @@ final class DisplayMode {
     static int[] field_d;
     static PcmSample field_b;
     static int[] field_i;
-    static e field_e;
+    static QuickChatParameterType field_e;
     static int field_f;
     static double[][] field_a;
 
@@ -30,7 +30,7 @@ final class DisplayMode {
             if (param4 != 9737) {
               return;
             }
-            e.field_c = new CipherPacketBuffer(param2);
+            QuickChatParameterType.field_c = new CipherPacketBuffer(param2);
             CursorNodeHashTable.field_a = new CipherPacketBuffer(param13);
             ProxyAuthenticationRequiredException.field_b = param7;
             RichTextWidget.field_W = param8;
@@ -40,7 +40,7 @@ final class DisplayMode {
             OverlayStateSupport.field_b = param11;
             mc.field_a = param9;
             ChargeCannonProjectile.field_db = param0;
-            af.field_ab = param1;
+            BasicMine.field_ab = param1;
             WeightedCacheEntry.field_s = param10;
             qa.field_c = param3;
             if (null != IndexedSpriteState.field_k.field_n) {
@@ -102,7 +102,7 @@ final class DisplayMode {
         field_e = null;
         field_d = null;
         if (param0 < 102) {
-          field_e = (e) null;
+          field_e = (QuickChatParameterType) null;
         }
         field_b = null;
         field_i = null;
@@ -115,7 +115,7 @@ final class DisplayMode {
           field_d[var0] = 65793 * var0;
         }
         field_i = new int[16384];
-        field_e = new e(2, 4, 4, 0);
+        field_e = new QuickChatParameterType(2, 4, 4, 0);
         field_a = new double[][]{null, null, null, null, new double[]{-472.0, -288.0, 576.0, 472.0, -288.0, 576.0}, new double[]{0.0, 628.0, -392.0}, new double[]{-160.0, -32.0, -372.0, 160.0, -32.0, -372.0}, new double[]{-400.0, 0.0, 64.0, 400.0, 0.0, 64.0}, null, new double[]{0.0, 0.0, 140.0}, new double[]{0.0, -34.0, 214.0}, new double[]{0.0, 0.0, 140.0}, new double[]{0.0, 0.0, -120.0}};
     }
 }

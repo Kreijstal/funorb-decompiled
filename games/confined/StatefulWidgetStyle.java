@@ -5,7 +5,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
     private WidgetAppearance field_v;
     static DefaultTextWidgetRenderer field_y;
     static PrimaryNodeDeque field_w;
-    static fi field_x;
+    static FieldValidationStatus field_x;
     private WidgetAppearance[] field_B;
     static String field_u;
     static String field_z;
@@ -161,7 +161,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
     public static void clearStaticReferences(int param0) {
         field_w = null;
         if (param0 <= 103) {
-          field_x = (fi) null;
+          field_x = (FieldValidationStatus) null;
         }
         field_u = null;
         field_z = null;
@@ -365,7 +365,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
     }
 
     static {
-        field_x = new fi();
+        field_x = new FieldValidationStatus();
         field_z = "Congratulations. #You have done well.";
         field_u = "Unpacking music";
     }

@@ -7,7 +7,7 @@ final class rn {
     static BitmapFont field_e;
     static String field_d;
     static String field_b;
-    static e field_a;
+    static QuickChatParameterType field_a;
     private static String field_z;
 
     public static void clearStaticReferences(byte param0) {
@@ -23,6 +23,6 @@ final class rn {
         field_z = "rn.A(";
         field_b = "You already have 20 concussion missiles";
         field_d = "To Highscores";
-        field_a = new e(1, 2, 2, 0);
+        field_a = new QuickChatParameterType(1, 2, 2, 0);
     }
 }

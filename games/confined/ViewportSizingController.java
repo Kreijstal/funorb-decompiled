@@ -82,7 +82,7 @@ final class ViewportSizingController {
         if (dn.field_d != null) {
           return;
         }
-        if (sg.field_x <= 0) {
+        if (SkeletalAnimationFrameSet.field_x <= 0) {
           this.field_n = false;
         }
         if (this.field_n) {
@@ -121,7 +121,7 @@ final class ViewportSizingController {
         if (param0 >= -112) {
           field_q = (String) null;
         }
-        stackIn_6_0 = (this.field_m <= RegistrationAgreementPane.field_H) && (0 < sg.field_x);
+        stackIn_6_0 = (this.field_m <= RegistrationAgreementPane.field_H) && (0 < SkeletalAnimationFrameSet.field_x);
         return stackIn_6_0;
     }
 
@@ -134,7 +134,7 @@ final class ViewportSizingController {
         RuntimeException decompiledCaughtException = null;
         var3 = Confined.field_J ? 1 : 0;
         try {
-          var4 = (ReflectionCheckRequest) (af.field_cb.beginForward(-115));
+          var4 = (ReflectionCheckRequest) (BasicMine.field_cb.beginForward(-115));
           var1 = var4;
           if (var1 == null) {
             return false;

@@ -98,19 +98,19 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final fi getValidationStatus(byte param0, String param1) {
+    final FieldValidationStatus getValidationStatus(byte param0, String param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        fi stackIn_2_0 = null;
-        fi stackIn_8_0 = null;
-        fi stackIn_12_0 = null;
+        FieldValidationStatus stackIn_2_0 = null;
+        FieldValidationStatus stackIn_8_0 = null;
+        FieldValidationStatus stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 > -44) {
-            stackIn_2_0 = (fi) null;
+            stackIn_2_0 = (FieldValidationStatus) null;
             return stackIn_2_0;
           }
           if (this.field_l instanceof FieldValidatorProvider) {
@@ -149,7 +149,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         RuntimeException var1_ref = null;
         var4 = Confined.field_J ? 1 : 0;
         try {
-          var1 = tf.field_p;
+          var1 = EntityMotionSnapshot.field_p;
           synchronized (var1) {
             ic.field_b = lh.field_b;
             cg.field_d = cg.field_d + 1;
@@ -160,7 +160,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
               ab.field_a = ResourceArchive.field_g;
             } else {
               while (ResourceArchive.field_g != ab.field_a) {
-                var2 = on.field_f[ResourceArchive.field_g];
+                var2 = CanvasRasterBufferFactory.field_f[ResourceArchive.field_g];
                 ResourceArchive.field_g = 1 + ResourceArchive.field_g & 127;
                 if (0 <= var2) {
                   mc.field_e[var2] = true;

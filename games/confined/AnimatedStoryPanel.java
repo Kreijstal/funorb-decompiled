@@ -857,8 +857,8 @@ final class AnimatedStoryPanel {
               }
               if (decompiledSharedTail0) {
                 var10 = (-170 + this.field_a) / 4;
-                if (uc.field_db.length > var10) {
-                  uc.field_db[var10].drawScaledAdditive(0, 0, 104, 104, 256);
+                if (ClusterMine.field_db.length > var10) {
+                  ClusterMine.field_db[var10].drawScaledAdditive(0, 0, 104, 104, 256);
                 }
               }
               var10 = 0;
@@ -882,10 +882,10 @@ final class AnimatedStoryPanel {
                       var18 = -((-this.field_a + var11_int) * 70) + var13_int;
                     } else {
                       var20 = this.field_a - var11_int;
-                      decompiledFrameRemainder0 = !(uc.field_db.length <= var20);
+                      decompiledFrameRemainder0 = !(ClusterMine.field_db.length <= var20);
                       if (decompiledFrameRemainder0) {
                         var18 = var13_int;
-                        var15_ref_nf = uc.field_db[var20];
+                        var15_ref_nf = ClusterMine.field_db[var20];
                         var19_int = 80;
                         var16 = var12;
                         var17_int = var14;
@@ -1071,7 +1071,7 @@ final class AnimatedStoryPanel {
                 if (var25Lifetime2 != 3 &&
                   var25Lifetime2 != 6) {
                   if (4 > var25Lifetime2) {
-                    var34 = uc.field_U[var25Lifetime2];
+                    var34 = ClusterMine.field_U[var25Lifetime2];
                   } else {
                     var34 = DiskCacheWorker.field_e[-4 + var25Lifetime2];
                   }

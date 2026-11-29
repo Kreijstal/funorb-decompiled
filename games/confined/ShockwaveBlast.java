@@ -16,7 +16,7 @@ final class ShockwaveBlast extends ExplosionEffect {
             return false;
           }
           if (null == mg.field_a) {
-            mg.field_a = IndexedSpriteState.field_k.requestDirectSocket(WeightedCacheEntry.field_s, -90, af.field_ab);
+            mg.field_a = IndexedSpriteState.field_k.requestDirectSocket(WeightedCacheEntry.field_s, -90, BasicMine.field_ab);
           }
           if (mg.field_a.status == 0) {
             return false;
@@ -25,22 +25,22 @@ final class ShockwaveBlast extends ExplosionEffect {
           DiskCacheWorker.field_a = dupTemp$0;
           SoundCache.field_b = dupTemp$0;
           if (mg.field_a.status != 1) {
-            lk.field_d = NetworkGameClient.field_q;
+            AccountConnectionState.field_d = NetworkGameClient.field_q;
           } else {
             try {
-              kl.field_G = new BufferedSocket((java.net.Socket) (mg.field_a.result), IndexedSpriteState.field_k);
-              var4 = e.field_c;
+              ParticleCloud.field_G = new BufferedSocket((java.net.Socket) (mg.field_a.result), IndexedSpriteState.field_k);
+              var4 = QuickChatParameterType.field_c;
               var5 = var4;
               CursorNodeHashTable.field_a.position = 0;
               ProxyAuthenticationRequiredException.field_c = !param0 ? -1 : -2;
               AsyncUrlDownload.field_c = !param0 ? -1 : -2;
               qm.field_y = !param0 ? -1 : -2;
-              lk.field_d = si.field_g;
+              AccountConnectionState.field_d = LoginPacketMethod.field_g;
               var5.position = 0;
               StageDirector.writeConnectionHandshakeHeader(ProxyAuthenticationRequiredException.field_b, CursorNodeHashTable.field_a, InteractiveWidget.field_M, (byte) 40, qa.field_c);
               PacketAndAccountNameSupport.flushOutgoingPackets(-1, 116);
             } catch (IOException iOException) {
-              lk.field_d = NetworkGameClient.field_q;
+              AccountConnectionState.field_d = NetworkGameClient.field_q;
             }
           }
           mg.field_a = null;
@@ -259,7 +259,7 @@ final class ShockwaveBlast extends ExplosionEffect {
           }
           var9 = Math.sqrt(var7 * var7 + (var5 * var5 + var3_double * var3_double));
           var11 = -var9 + (this.field_C + param1.field_C);
-          var13 = (1.0 - this.field_K / (double)uc.field_db.length) * this.field_Q;
+          var13 = (1.0 - this.field_K / (double)ClusterMine.field_db.length) * this.field_Q;
           if (param1.field_C > var11) {
             var13 = var13 * (var11 / param1.field_C);
           }

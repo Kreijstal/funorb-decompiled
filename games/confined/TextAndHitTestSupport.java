@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qd {
+final class TextAndHitTestSupport {
     static int field_d;
     static String field_a;
     static RgbSprite[] field_c;
     static IndexedSprite[] field_b;
 
-    final static String a(char param0, int param1, byte param2) {
+    final static String repeatCharacter(char param0, int param1, byte param2) {
         int var4 = 0;
         int var5 = Confined.field_J ? 1 : 0;
         char[] var6 = new char[param1];
@@ -19,7 +19,7 @@ final class qd {
           }
           return new String(var6);
         }
-        qd.a(12, -41, -37, -115, false, -55, -83);
+        TextAndHitTestSupport.isPointInsideRectangle(12, -41, -37, -115, false, -55, -83);
         for (var4Lifetime1 = 0; param1 > var4Lifetime1; var4Lifetime1++) {
           var6[var4Lifetime1] = param0;
         }
@@ -35,9 +35,9 @@ final class qd {
         }
     }
 
-    final static boolean a(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6) {
+    final static boolean isPointInsideRectangle(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6) {
         if (!param4) {
-          qd.a('ﾏ', 69, (byte) -113);
+          TextAndHitTestSupport.repeatCharacter('ﾏ', 69, (byte) -113);
           if (param0 < param5) {
             return false;
           }
@@ -67,7 +67,7 @@ final class qd {
         return false;
     }
 
-    final static boolean a(String param0, String param1, boolean param2) {
+    final static boolean containsNameOrReverseWithoutUnderscores(String param0, String param1, boolean param2) {
         String var3 = null;
         boolean stackIn_8_0 = false;
         RuntimeException stackIn_11_0 = null;

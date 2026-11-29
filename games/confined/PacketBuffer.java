@@ -78,9 +78,9 @@ class PacketBuffer extends IntrusiveNode {
         int fieldTemp$1 = 0;
         int fieldTemp$0 = 0;
         int stackIn_11_0 = 0;
-        fg stackIn_57_0 = null;
+        ContactEntry stackIn_57_0 = null;
         int stackIn_57_1 = 0;
-        fg stackIn_57_2 = null;
+        ContactEntry stackIn_57_2 = null;
         RuntimeException decompiledCaughtException = null;
         CipherPacketBuffer var1 = null;
         RuntimeException var1_ref = null;
@@ -90,17 +90,17 @@ class PacketBuffer extends IntrusiveNode {
         int var4 = 0;
         String var4_ref_String = null;
         String var5 = null;
-        fg var5_ref = null;
-        fg var6 = null;
+        ContactEntry var5_ref = null;
+        ContactEntry var6 = null;
         String var6_ref = null;
-        fg var7 = null;
+        ContactEntry var7 = null;
         String var7_ref = null;
         int var8 = 0;
         Object var3Lifetime1;
         String var4_ref_StringLifetime1;
         var8 = Confined.field_J ? 1 : 0;
         try {
-          var1 = e.field_c;
+          var1 = QuickChatParameterType.field_c;
           var2 = var1.readUnsignedByte(param0 + 84);
           if (0 == var2) {
             if (null == ij.field_t) {
@@ -126,7 +126,7 @@ class PacketBuffer extends IntrusiveNode {
               }
             }
             if (null == var5_ref) {
-              var5_ref = new fg();
+              var5_ref = new ContactEntry();
               ij.field_t.put((long)var7_ref.hashCode(), var5_ref, param0 ^ -71);
               fieldTemp$1 = Confined.field_E;
               Confined.field_E = Confined.field_E + 1;
@@ -182,7 +182,7 @@ class PacketBuffer extends IntrusiveNode {
             }
           }
           if (var6 == null) {
-            var6 = new fg();
+            var6 = new ContactEntry();
             AccountCreationResultPanel.field_Db.put((long)hh.a(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6, 117);
             fieldTemp$0 = RichTextLayout.field_k;
             RichTextLayout.field_k = RichTextLayout.field_k + 1;
@@ -195,7 +195,7 @@ class PacketBuffer extends IntrusiveNode {
           var6.field_kb = (String) (var3Lifetime1);
           var6.field_ob = var4_ref_StringLifetime1;
           var6.unlink(true);
-          var7 = (fg) (ExpandingPulseProjectile.field_fb.beginForward(56));
+          var7 = (ContactEntry) (ExpandingPulseProjectile.field_fb.beginForward(56));
           scanLoop1: while (true) {
             if (var7 != null) {
               stackIn_57_0 = var6;
@@ -205,7 +205,7 @@ class PacketBuffer extends IntrusiveNode {
                 break scanLoop1;
               }
               if (PacketAndAccountNameSupport.a(stackIn_57_0, stackIn_57_1, stackIn_57_2)) {
-                var7 = (fg) (ExpandingPulseProjectile.field_fb.nextForward(param0 ^ -2169));
+                var7 = (ContactEntry) (ExpandingPulseProjectile.field_fb.nextForward(param0 ^ -2169));
                 continue;
               }
             }

@@ -33,7 +33,7 @@ class DualLinkNode extends IntrusiveNode {
             field_p = (int[]) null;
           }
           if (mc.decodeSpriteSheetFromArchive(param2, param1, param3, (byte) 119)) {
-            return si.buildDecodedRgbOrArgbSpriteFrames((byte) -9);
+            return LoginPacketMethod.buildDecodedRgbOrArgbSpriteFrames((byte) -9);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

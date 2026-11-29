@@ -106,15 +106,15 @@ final class ProgressDialog extends ResizableModalDialog {
           int var3_int = 0;
           IOException var3 = null;
           Throwable decompiledCaughtException = null;
-          if (e.field_c.position >= param0) {
+          if (QuickChatParameterType.field_c.position >= param0) {
             return true;
           }
-          if (null == kl.field_G) {
+          if (null == ParticleCloud.field_G) {
             return false;
           }
           var2 = -103 % ((param1 + 39) / 37);
           try {
-            var3_int = kl.field_G.availableBytes((byte) -79);
+            var3_int = ParticleCloud.field_G.availableBytes((byte) -79);
             if (0 >= var3_int) {
               if (0 > var3_int) {
                 ProjectedBeam.closeAccountConnection(125);
@@ -126,16 +126,16 @@ final class ProgressDialog extends ResizableModalDialog {
               ProjectedBeam.closeAccountConnection(125);
               return false;
             }
-            if (-e.field_c.position + param0 < var3_int) {
-              var3_int = param0 - e.field_c.position;
+            if (-QuickChatParameterType.field_c.position + param0 < var3_int) {
+              var3_int = param0 - QuickChatParameterType.field_c.position;
             }
-            kl.field_G.readFully(e.field_c.payload, -77, var3_int, e.field_c.position);
+            ParticleCloud.field_G.readFully(QuickChatParameterType.field_c.payload, -77, var3_int, QuickChatParameterType.field_c.position);
             SoundCache.field_b = ri.correctedCurrentTimeMillis(-3);
-            e.field_c.position = e.field_c.position + var3_int;
-            if (param0 > e.field_c.position) {
+            QuickChatParameterType.field_c.position = QuickChatParameterType.field_c.position + var3_int;
+            if (param0 > QuickChatParameterType.field_c.position) {
               return false;
             }
-            e.field_c.position = 0;
+            QuickChatParameterType.field_c.position = 0;
             return true;
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;

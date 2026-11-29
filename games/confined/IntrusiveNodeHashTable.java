@@ -5,7 +5,7 @@ import java.util.*;
 
 final class IntrusiveNodeHashTable implements Iterable {
     int field_i;
-    static si field_a;
+    static LoginPacketMethod field_a;
     IntrusiveNode[] field_j;
     static boolean field_k;
     private IntrusiveNode field_g;
@@ -86,7 +86,7 @@ final class IntrusiveNodeHashTable implements Iterable {
 
     static {
         field_c = new int[]{0, 64, 256, 128};
-        field_a = new si(3);
+        field_a = new LoginPacketMethod(3);
         field_b = "Name";
         field_e = new PrimaryNodeDeque();
         field_d = "Unfortunately your configuration doesn't support fullscreen mode. You could try restarting your browser and using the signed applet.";

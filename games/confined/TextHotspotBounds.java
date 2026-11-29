@@ -6,7 +6,7 @@ final class TextHotspotBounds extends IntrusiveNode {
     TextHotspotBounds field_s;
     int field_m;
     int field_n;
-    static fi field_q;
+    static FieldValidationStatus field_q;
     int field_w;
     int field_r;
     static String field_v;
@@ -104,7 +104,7 @@ final class TextHotspotBounds extends IntrusiveNode {
     }
 
     static {
-        field_q = new fi();
+        field_q = new FieldValidationStatus();
         field_v = "Fullscreen";
         field_p = new String[]{"Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"};
     }

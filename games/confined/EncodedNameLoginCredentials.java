@@ -28,7 +28,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
         }
     }
 
-    si getLoginMethod(byte param0) {
+    LoginPacketMethod getLoginMethod(byte param0) {
         int var2 = -9 % ((51 - param0) / 57);
         return DefaultTextWidgetRenderer.field_e;
     }
@@ -80,12 +80,12 @@ class EncodedNameLoginCredentials extends LoginCredentials {
           var8 = param2.getText(-75);
           var11_ref_StringLifetime2 = var8;
           var11_ref_StringLifetime3 = var8;
-          if (null == kl.field_G &&
+          if (null == ParticleCloud.field_G &&
             !ShockwaveBlast.pollAccountConnection(false, (byte) 17)) {
             stackIn_5_0 = -1;
             return stackIn_5_0;
           }
-          if (lk.field_d == si.field_g) {
+          if (AccountConnectionState.field_d == LoginPacketMethod.field_g) {
             CursorNodeHashTable.field_a.position = 0;
             IntArrayReadRequest.field_o = null;
             if (param1 == null) {
@@ -138,65 +138,65 @@ class EncodedNameLoginCredentials extends LoginCredentials {
               CursorNodeHashTable.field_a.backpatchShortLength(-var10 + CursorNodeHashTable.field_a.position, -109);
             }
             PacketAndAccountNameSupport.flushOutgoingPackets(-1, 123);
-            lk.field_d = ReflectionCheckRequest.field_p;
+            AccountConnectionState.field_d = ReflectionCheckRequest.field_p;
           }
-          if (ReflectionCheckRequest.field_p == lk.field_d &&
+          if (ReflectionCheckRequest.field_p == AccountConnectionState.field_d &&
             ProgressDialog.pollIncomingBytes(1, (byte) -119)) {
-            var9Lifetime1 = e.field_c.readUnsignedByte(32);
-            e.field_c.position = 0;
+            var9Lifetime1 = QuickChatParameterType.field_c.readUnsignedByte(32);
+            QuickChatParameterType.field_c.position = 0;
             if (var9Lifetime1 >= 100 &&
               var9Lifetime1 <= 105) {
-              lk.field_d = LabeledWidgetContainer.field_M;
+              AccountConnectionState.field_d = LabeledWidgetContainer.field_M;
               TextLayout.field_g = new String[var9Lifetime1 - 100];
             } else {
               if (248 == var9Lifetime1) {
                 gb.setAppletStartupMarker((byte) -94, EmailLoginCredentials.getActiveApplet(false));
                 PasswordValidator.field_k = StrongCacheEntry.field_y;
                 ProjectedBeam.closeAccountConnection(115);
-                sg.field_y = false;
+                SkeletalAnimationFrameSet.field_y = false;
                 stackIn_29_0 = var9Lifetime1;
                 return stackIn_29_0;
               }
               if (99 == var9Lifetime1) {
                 ProgressDialog.pollIncomingBytes(QuickChatPhraseDefinition.c(-30316), (byte) 16);
-                IntArrayReadRequest.field_o = new Boolean(DraggableWidgetContainer.a((byte) -73, e.field_c));
-                e.field_c.position = 0;
+                IntArrayReadRequest.field_o = new Boolean(DraggableWidgetContainer.a((byte) -73, QuickChatParameterType.field_c));
+                QuickChatParameterType.field_c.position = 0;
               } else {
                 Confined.field_F = var9Lifetime1;
                 field_i = -1;
-                lk.field_d = rf.field_c;
+                AccountConnectionState.field_d = rf.field_c;
               }
             }
           }
-          if (lk.field_d == LabeledWidgetContainer.field_M) {
+          if (AccountConnectionState.field_d == LabeledWidgetContainer.field_M) {
             var9Lifetime2 = 2;
             if (ProgressDialog.pollIncomingBytes(var9Lifetime2, (byte) -126)) {
-              var10Lifetime1 = e.field_c.readUnsignedShort((byte) 25);
-              e.field_c.position = 0;
+              var10Lifetime1 = QuickChatParameterType.field_c.readUnsignedShort((byte) 25);
+              QuickChatParameterType.field_c.position = 0;
               if (ProgressDialog.pollIncomingBytes(var10Lifetime1, (byte) 49)) {
                 var11 = TextLayout.field_g.length;
                 for (var12 = 0; var11 > var12; var12++) {
-                  TextLayout.field_g[var12] = e.field_c.readPrefixedString((byte) 31);
+                  TextLayout.field_g[var12] = QuickChatParameterType.field_c.readPrefixedString((byte) 31);
                 }
                 ProjectedBeam.closeAccountConnection(103);
-                sg.field_y = false;
+                SkeletalAnimationFrameSet.field_y = false;
                 stackIn_42_0 = var11 + 100;
                 return stackIn_42_0;
               }
             }
           }
-          if (lk.field_d == rf.field_c &&
+          if (AccountConnectionState.field_d == rf.field_c &&
             jc.a(-77)) {
             if (Confined.field_F == 255) {
-              var9_ref_String = e.field_c.readNullableString((byte) 102);
+              var9_ref_String = QuickChatParameterType.field_c.readNullableString((byte) 102);
               if (var9_ref_String != null) {
                 ConfirmedEmailAvailabilityValidator.writeAppletSettingsCookie(var9_ref_String, EmailLoginCredentials.getActiveApplet(false), -1);
               }
             } else {
-              PasswordValidator.field_k = e.field_c.readString(true);
+              PasswordValidator.field_k = QuickChatParameterType.field_c.readString(true);
             }
             ProjectedBeam.closeAccountConnection(106);
-            sg.field_y = false;
+            SkeletalAnimationFrameSet.field_y = false;
             stackIn_52_0 = Confined.field_F;
             return stackIn_52_0;
           }
@@ -204,20 +204,20 @@ class EncodedNameLoginCredentials extends LoginCredentials {
             stackIn_55_0 = 33;
             return stackIn_55_0;
           }
-          if (kl.field_G == null) {
-            if (sg.field_y) {
+          if (ParticleCloud.field_G == null) {
+            if (SkeletalAnimationFrameSet.field_y) {
               if (LabeledWidgetContainer.h(112) <= 30000L) {
                 PasswordValidator.field_k = ExplosionEffect.field_G;
               } else {
                 PasswordValidator.field_k = HomingProjectile.field_S;
               }
-              sg.field_y = false;
+              SkeletalAnimationFrameSet.field_y = false;
               stackIn_63_0 = 249;
               return stackIn_63_0;
             }
             var9Lifetime3 = WeightedCacheEntry.field_s;
             WeightedCacheEntry.field_s = OverlayStateSupport.field_b;
-            sg.field_y = true;
+            SkeletalAnimationFrameSet.field_y = true;
             OverlayStateSupport.field_b = var9Lifetime3;
           }
           stackIn_65_0 = -1;
@@ -264,7 +264,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
         int var21_int = 0;
         RuntimeException var21 = null;
         try {
-          nl.a(param0, param7, param17, 2);
+          DialogFrameAndTextSupport.configureDialogFontsAndAnchor(param0, param7, param17, 2);
           ue.a(param5, param11, param2, param9, 243);
           RasterStateSnapshot.setAccountDialogCenter(param15, (byte) -12, param18);
           var21_int = -30 % ((-19 - param12) / 55);

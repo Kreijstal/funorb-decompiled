@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class e {
+final class QuickChatParameterType {
     int field_e;
     static CipherPacketBuffer field_c;
     static MeshData field_a;
     static String field_d;
     int field_b;
 
-    final static void a(PrimaryNodeDeque param0, byte param1) {
+    final static void sortBeamsByDepth(PrimaryNodeDeque param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         ProjectedBeam var3 = null;
@@ -78,7 +78,7 @@ final class e {
     public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 <= 52) {
-          e.clearStaticReferences(26);
+          QuickChatParameterType.clearStaticReferences(26);
           field_d = null;
           field_c = null;
           return;
@@ -87,7 +87,7 @@ final class e {
         field_c = null;
     }
 
-    e(int param0, int param1, int param2, int param3) {
+    QuickChatParameterType(int param0, int param1, int param2, int param3) {
         this.field_b = param3;
         this.field_e = param0;
     }

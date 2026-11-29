@@ -134,10 +134,10 @@ final class TrackerModule {
                 if (0 >= var5) {
                   return null;
                 }
-                stackIn_36_0 = f.field_c;
+                stackIn_36_0 = ScaledSpriteFrameFactory.field_c;
                 return stackIn_36_0;
               }
-              stackIn_21_0 = f.field_c;
+              stackIn_21_0 = ScaledSpriteFrameFactory.field_c;
               return stackIn_21_0;
             }
             stackIn_16_0 = StandardContentDialog.field_wb;

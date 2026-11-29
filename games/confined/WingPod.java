@@ -4,7 +4,7 @@
 final class WingPod extends MovingTunnelEntity {
     static TrackerPlayback field_R;
     static int[] field_V;
-    tf field_Z;
+    EntityMotionSnapshot field_Z;
     EntityShieldEffects field_ab;
     static int field_W;
     private int field_bb;
@@ -94,7 +94,7 @@ final class WingPod extends MovingTunnelEntity {
         if (param0 != 3008) {
           this.canBeHitByProjectileRay(-47);
         }
-        return this.field_Z.a(param0 + 16774207);
+        return this.field_Z.getPositionAndVelocity(param0 + 16774207);
     }
 
     final static void a(byte param0, boolean param1) {
@@ -116,7 +116,7 @@ final class WingPod extends MovingTunnelEntity {
 
     final void shiftWorldOrigin(double param0, byte param1, double param2, double param3) {
         super.shiftWorldOrigin(param0, param1, param2, param3);
-        this.field_Z.a(param0, param3, param2, 70);
+        this.field_Z.shiftSnapshotOrigin(param0, param3, param2, 70);
     }
 
     final void dispatchEntityCollision(TunnelEntity param0, int param1) {
@@ -140,7 +140,7 @@ final class WingPod extends MovingTunnelEntity {
 
     WingPod(GameSession param0, PlayerShip param1, int param2) {
         super(param0, param1.field_E, param1.field_t, -0.1 + (-param1.field_C + param1.field_D), 0.1, 0.01);
-        this.field_Z = new tf((MovingTunnelEntity) (this));
+        this.field_Z = new EntityMotionSnapshot((MovingTunnelEntity) (this));
         this.field_U = 0;
         this.field_T = new double[3];
         this.field_X = new LightningArc((TunnelEntity) (this), ki.field_a);
@@ -150,7 +150,7 @@ final class WingPod extends MovingTunnelEntity {
           this.field_G = param1.field_G;
           this.field_bb = param2;
           this.field_K = param1.field_K;
-          this.field_Z.b(118);
+          this.field_Z.captureEntityMotion(118);
           this.field_ab = new EntityShieldEffects((MovingTunnelEntity) (this), true, false, param1.field_Bb.field_b - 4);
           if (param1.field_Bb.field_b <= 8) {
             this.field_ab.field_d = 0;
@@ -228,7 +228,7 @@ final class WingPod extends MovingTunnelEntity {
             } else {
               cb.field_b = b.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, GameCanvas.field_g, param0 + 32751);
             }
-            cb.field_b = BufferedRandomAccessFile.a(11739, new CharSequence[]{(CharSequence) ((Object) cb.field_b), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) f.field_a)});
+            cb.field_b = BufferedRandomAccessFile.a(11739, new CharSequence[]{(CharSequence) ((Object) cb.field_b), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ScaledSpriteFrameFactory.field_a)});
           }
           ki.field_c.closeDialog(10);
           AccountTextValue.showProgressNotice(param0 + 31574);
@@ -388,7 +388,7 @@ final class WingPod extends MovingTunnelEntity {
           this.field_G = this.field_G * var11Lifetime2;
         }
         super.updateForTunnelSegment(param0, param1);
-        this.field_Z.c(16777215);
+        this.field_Z.advanceSampledPosition(16777215);
         this.field_ab.tickShieldEffects(this.field_Z, 3);
         if (this.field_A.field_B.field_Gb <= 0) {
           if (this.field_U > 0) {

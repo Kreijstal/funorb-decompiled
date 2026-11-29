@@ -85,7 +85,7 @@ final class GrowableIntArray {
           var41 = var50;
           var8 = var41;
           var65 = new int[param5.field_g];
-          var64 = tf.field_m;
+          var64 = EntityMotionSnapshot.field_m;
           var63 = TextLineMetrics.field_c;
           var62 = LoginPanel.field_R;
           if (param1 <= 46) {
@@ -125,19 +125,19 @@ final class GrowableIntArray {
             var15Lifetime1 = param5.field_z[var14Lifetime1];
             var16 = param5.field_m[var14Lifetime1];
             var17 = param5.field_J[var14Lifetime1];
-            if (tf.field_m.length <= param5.field_j[var14Lifetime1]) {
+            if (EntityMotionSnapshot.field_m.length <= param5.field_j[var14Lifetime1]) {
               stackIn_26_0 = -1;
             } else {
               stackIn_26_0 = param5.field_j[var14Lifetime1];
             }
             var18 = stackIn_26_0;
-            if (param5.field_l[var14Lifetime1] >= tf.field_m.length) {
+            if (param5.field_l[var14Lifetime1] >= EntityMotionSnapshot.field_m.length) {
               stackIn_29_0 = -1;
             } else {
               stackIn_29_0 = param5.field_l[var14Lifetime1];
             }
             var19 = stackIn_29_0;
-            if (param5.field_o[var14Lifetime1] < tf.field_m.length) {
+            if (param5.field_o[var14Lifetime1] < EntityMotionSnapshot.field_m.length) {
               stackIn_32_0 = param5.field_o[var14Lifetime1];
             } else {
               stackIn_32_0 = -1;
@@ -233,11 +233,11 @@ final class GrowableIntArray {
           if (null != KeyboardInput.field_b) {
             try {
               KeyboardInput.field_b.seek((byte) 123, 0L);
-              KeyboardInput.field_b.write(24, (byte) 9, e.field_c.position, e.field_c.payload);
+              KeyboardInput.field_b.write(24, (byte) 9, QuickChatParameterType.field_c.position, QuickChatParameterType.field_c.payload);
             } catch (Exception exception) {
             }
           }
-          e.field_c.position = e.field_c.position + 24;
+          QuickChatParameterType.field_c.position = QuickChatParameterType.field_c.position + 24;
           if (param0 != 1607962024) {
             field_f = (FullscreenNoticeType) null;
           }

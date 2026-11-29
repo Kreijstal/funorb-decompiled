@@ -52,7 +52,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
-        e var7 = null;
+        QuickChatParameterType var7 = null;
         int var9 = 0;
         var9 = Confined.field_J ? 1 : 0;
         try {
@@ -171,7 +171,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         int var3 = Confined.field_J ? 1 : 0;
         if (null != this.field_s) {
           for (var2 = 0; this.field_s.length > var2; var2++) {
-            this.field_s[var2] = nl.bitwiseOr(this.field_s[var2], 32768);
+            this.field_s[var2] = DialogFrameAndTextSupport.bitwiseOr(this.field_s[var2], 32768);
           }
         }
         if (param0 != 0) {

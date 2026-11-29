@@ -33,11 +33,11 @@ final class GameMenuOption {
         try {
           AccountNameAvailabilityValidator.field_h = param0.readUnsignedShort((byte) 25) << 5;
           var2_int = param0.readUnsignedByte(32);
-          eh.field_R = (7 & var2_int) << 18;
+          WidgetStyleProperties.field_R = (7 & var2_int) << 18;
           AccountNameAvailabilityValidator.field_h = AccountNameAvailabilityValidator.field_h + (var2_int >> 3);
-          eh.field_R = eh.field_R + (param0.readUnsignedShort((byte) 25) << 2);
+          WidgetStyleProperties.field_R = WidgetStyleProperties.field_R + (param0.readUnsignedShort((byte) 25) << 2);
           var2_intLifetime1 = param0.readUnsignedByte(32);
-          eh.field_R = eh.field_R + (var2_intLifetime1 >> 6);
+          WidgetStyleProperties.field_R = WidgetStyleProperties.field_R + (var2_intLifetime1 >> 6);
           ll.field_d = var2_intLifetime1 << 15 & 2064384;
           ll.field_d = ll.field_d + (param0.readUnsignedByte(32) << 7);
           var2_intLifetime2 = param0.readUnsignedByte(32);

@@ -13,7 +13,7 @@ final class ValidationStatusWidget extends RichTextWidget {
 
     final void drawWidget(int param0, int param1, byte param2, int param3) {
         String var5;
-        fi var6;
+        FieldValidationStatus var6;
         int var13;
         Object var17;
         Object var23;
@@ -37,8 +37,8 @@ final class ValidationStatusWidget extends RichTextWidget {
         int var11Lifetime2;
         int var12Lifetime1;
         int var12Lifetime2;
-        fi var6Lifetime1;
-        fi var6Lifetime2;
+        FieldValidationStatus var6Lifetime1;
+        FieldValidationStatus var6Lifetime2;
         var17 = null;
         var23 = null;
         var13 = Confined.field_J ? 1 : 0;
@@ -50,7 +50,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var5 = this.field_cb;
           }
         } else {
-          var5 = lk.field_f;
+          var5 = AccountConnectionState.field_f;
         }
         if (!var5.equals(this.field_B)) {
           this.field_B = var5;

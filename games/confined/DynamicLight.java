@@ -49,12 +49,12 @@ final class DynamicLight extends IntrusiveNode {
             if (param5 > -68) {
               field_s = (String[]) null;
             }
-            if (null == kl.field_G &&
+            if (null == ParticleCloud.field_G &&
               !ShockwaveBlast.pollAccountConnection(param0, (byte) 17)) {
               stackIn_6_0 = -1;
               return stackIn_6_0;
             }
-            if (si.field_g == lk.field_d) {
+            if (LoginPacketMethod.field_g == AccountConnectionState.field_d) {
               if (param0) {
                 var10 = (String) null;
                 PacketBuffer.field_o = g.createLoginCredentials(-26547, DequeCursor.field_d, false, (String) null, param2);
@@ -65,61 +65,61 @@ final class DynamicLight extends IntrusiveNode {
               CursorNodeHashTable.field_a.writeByte(93, 14);
               CursorNodeHashTable.field_a.writeByte(90, PacketBuffer.field_o.getLoginMethod((byte) -42).field_c);
               PacketAndAccountNameSupport.flushOutgoingPackets(-1, 111);
-              lk.field_d = ModalDialog.field_U;
+              AccountConnectionState.field_d = ModalDialog.field_U;
             }
-            if (lk.field_d == ModalDialog.field_U &&
+            if (AccountConnectionState.field_d == ModalDialog.field_U &&
               ProgressDialog.pollIncomingBytes(1, (byte) 118)) {
-              var6_int = e.field_c.readUnsignedByte(32);
+              var6_int = QuickChatParameterType.field_c.readUnsignedByte(32);
               if (var6_int == 0) {
-                lk.field_d = PacketAndAccountNameSupport.field_a;
+                AccountConnectionState.field_d = PacketAndAccountNameSupport.field_a;
               } else {
-                lk.field_d = DequeWidgetContainer.field_J;
+                AccountConnectionState.field_d = DequeWidgetContainer.field_J;
                 Confined.field_F = var6_int;
                 EncodedNameLoginCredentials.field_i = -1;
               }
-              e.field_c.position = 0;
+              QuickChatParameterType.field_c.position = 0;
             }
-            if (lk.field_d == PacketAndAccountNameSupport.field_a &&
+            if (AccountConnectionState.field_d == PacketAndAccountNameSupport.field_a &&
               ProgressDialog.pollIncomingBytes(8, (byte) -120)) {
-              uh.field_b = e.field_c.readLong((byte) -68);
-              e.field_c.position = 0;
+              uh.field_b = QuickChatParameterType.field_c.readLong((byte) -68);
+              QuickChatParameterType.field_c.position = 0;
               wb.writeLoginPacket(param3, PacketBuffer.field_o, param0, 25444, param1);
-              lk.field_d = ValidationStatusWidget.field_ab;
+              AccountConnectionState.field_d = ValidationStatusWidget.field_ab;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (lk.field_d == ValidationStatusWidget.field_ab &&
+            if (AccountConnectionState.field_d == ValidationStatusWidget.field_ab &&
               ProgressDialog.pollIncomingBytes(1, (byte) 8)) {
-              var6_intLifetime1 = e.field_c.readUnsignedByte(32);
+              var6_intLifetime1 = QuickChatParameterType.field_c.readUnsignedByte(32);
               WeightedObjectCache.field_e = null;
-              e.field_c.position = 0;
+              QuickChatParameterType.field_c.position = 0;
               Confined.field_F = var6_intLifetime1;
               if (var6_intLifetime1 != 0 &&
                 var6_intLifetime1 != 1) {
                 if (var6_intLifetime1 != 8) {
-                  lk.field_d = DequeWidgetContainer.field_J;
+                  AccountConnectionState.field_d = DequeWidgetContainer.field_J;
                   EncodedNameLoginCredentials.field_i = -1;
                   decompiledFrameRemainder0 = false;
                 }
                 else {
                   ProjectedBeam.closeAccountConnection(109);
-                  sg.field_y = false;
+                  SkeletalAnimationFrameSet.field_y = false;
                   stackIn_34_0 = var6_intLifetime1;
                   return stackIn_34_0;
                 }
               }
               if (decompiledFrameRemainder0) {
-                lk.field_d = BoundedRandomAccessFile.field_a;
+                AccountConnectionState.field_d = BoundedRandomAccessFile.field_a;
                 EncodedNameLoginCredentials.field_i = -1;
               }
             }
-            if (BoundedRandomAccessFile.field_a == lk.field_d &&
+            if (BoundedRandomAccessFile.field_a == AccountConnectionState.field_d &&
               jc.a(-72)) {
-              DequeCursor.field_d = e.field_c.readLong((byte) -68);
-              e.field_c.readUnsignedByte(32);
-              e.field_c.readUnsignedByte(32);
-              sg.field_x = e.field_c.readUnsignedShort((byte) 25);
-              var6 = e.field_c.readNullableString((byte) 102);
-              var7 = e.field_c.readUnsignedByte(32);
+              DequeCursor.field_d = QuickChatParameterType.field_c.readLong((byte) -68);
+              QuickChatParameterType.field_c.readUnsignedByte(32);
+              QuickChatParameterType.field_c.readUnsignedByte(32);
+              SkeletalAnimationFrameSet.field_x = QuickChatParameterType.field_c.readUnsignedShort((byte) 25);
+              var6 = QuickChatParameterType.field_c.readNullableString((byte) 102);
+              var7 = QuickChatParameterType.field_c.readUnsignedByte(32);
               if (0 != (var7 & 1)) {
                 GrowableIntArray.readInstallationIdBytes(1607962024);
               }
@@ -132,20 +132,20 @@ final class DynamicLight extends IntrusiveNode {
                 }
               }
               if (RichTextWidget.field_W) {
-                e.field_c.readUnsignedByte(32);
-                e.field_c.readUnsignedByte(32);
-                e.field_c.readInt((byte) 51);
-                hd.field_b = e.field_c.readUnsignedShort((byte) 25);
+                QuickChatParameterType.field_c.readUnsignedByte(32);
+                QuickChatParameterType.field_c.readUnsignedByte(32);
+                QuickChatParameterType.field_c.readInt((byte) 51);
+                hd.field_b = QuickChatParameterType.field_c.readUnsignedShort((byte) 25);
                 ExplosionEffect.field_F = new byte[hd.field_b];
                 for (var8 = 0; var8 < hd.field_b; var8++) {
-                  ExplosionEffect.field_F[var8] = e.field_c.readByte(true);
+                  ExplosionEffect.field_F[var8] = QuickChatParameterType.field_c.readByte(true);
                 }
               }
-              ConfirmedEmailAvailabilityValidator.field_m = e.field_c.readString(true);
+              ConfirmedEmailAvailabilityValidator.field_m = QuickChatParameterType.field_c.readString(true);
               var11 = (CharSequence) ((Object) ConfirmedEmailAvailabilityValidator.field_m);
               ProjectedBeam.field_J = hh.a(0, var11);
-              field_q = e.field_c.readUnsignedByte(32);
-              lk.field_d = SecondaryNodeDeque.field_f;
+              field_q = QuickChatParameterType.field_c.readUnsignedByte(32);
+              AccountConnectionState.field_d = SecondaryNodeDeque.field_f;
               if (PacketBuffer.field_o.getLoginMethod((byte) -113) != IntrusiveNodeHashTable.field_a) {
                 if (PacketBuffer.field_o.getLoginMethod((byte) 126) == DefaultTextWidgetRenderer.field_e) {
                   CachedArchiveSource.field_n.rememberLoginMethod(EmailLoginCredentials.getActiveApplet(false), (byte) 49);
@@ -153,11 +153,11 @@ final class DynamicLight extends IntrusiveNode {
               } else {
                 RegistrationAgreementPane.field_T.rememberLoginMethod(EmailLoginCredentials.getActiveApplet(false), (byte) 49);
               }
-              sg.field_y = false;
+              SkeletalAnimationFrameSet.field_y = false;
               if (var6 != null) {
                 ConfirmedEmailAvailabilityValidator.writeAppletSettingsCookie(var6, EmailLoginCredentials.getActiveApplet(false), -1);
               }
-              if (sg.field_x <= 0 &&
+              if (SkeletalAnimationFrameSet.field_x <= 0 &&
                 !EditableTextField.field_W) {
                 try {
                   JavaScriptBridge.callWithoutArguments(93, "unzap", EmailLoginCredentials.getActiveApplet(false));
@@ -173,49 +173,49 @@ final class DynamicLight extends IntrusiveNode {
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               }
-              if (sg.field_x > 0) {
+              if (SkeletalAnimationFrameSet.field_x > 0) {
                 d.field_d = true;
               }
               CursorNodeHashTable.field_a.setCipherSeed(HighscoreGroup.field_c, -55);
               for (var8Lifetime1 = 0; 4 > var8Lifetime1; var8Lifetime1++) {
                 HighscoreGroup.field_c[var8Lifetime1] = HighscoreGroup.field_c[var8Lifetime1] + 50;
               }
-              e.field_c.setCipherSeed(HighscoreGroup.field_c, -121);
+              QuickChatParameterType.field_c.setCipherSeed(HighscoreGroup.field_c, -121);
               stackIn_76_0 = Confined.field_F;
               return stackIn_76_0;
             }
-            if (DequeWidgetContainer.field_J == lk.field_d &&
+            if (DequeWidgetContainer.field_J == AccountConnectionState.field_d &&
               jc.a(-93)) {
               ProjectedBeam.closeAccountConnection(113);
               if (Confined.field_F == 7 &&
-                !sg.field_y) {
-                sg.field_y = true;
+                !SkeletalAnimationFrameSet.field_y) {
+                SkeletalAnimationFrameSet.field_y = true;
                 stackIn_82_0 = -1;
                 return stackIn_82_0;
               }
               if (7 == Confined.field_F) {
                 Confined.field_F = 3;
               }
-              PasswordValidator.field_k = e.field_c.readString(true);
-              sg.field_y = false;
+              PasswordValidator.field_k = QuickChatParameterType.field_c.readString(true);
+              SkeletalAnimationFrameSet.field_y = false;
               stackIn_87_0 = Confined.field_F;
               return stackIn_87_0;
             }
-            if (kl.field_G == null) {
-              if (sg.field_y) {
+            if (ParticleCloud.field_G == null) {
+              if (SkeletalAnimationFrameSet.field_y) {
                 if (30000L < LabeledWidgetContainer.h(124)) {
                   PasswordValidator.field_k = HomingProjectile.field_S;
                 } else {
                   PasswordValidator.field_k = ExplosionEffect.field_G;
                 }
-                sg.field_y = false;
+                SkeletalAnimationFrameSet.field_y = false;
                 stackIn_95_0 = 3;
                 return stackIn_95_0;
               }
               var6_intLifetime2 = WeightedCacheEntry.field_s;
               WeightedCacheEntry.field_s = OverlayStateSupport.field_b;
               OverlayStateSupport.field_b = var6_intLifetime2;
-              sg.field_y = true;
+              SkeletalAnimationFrameSet.field_y = true;
             }
             stackIn_98_0 = -1;
             return stackIn_98_0;

@@ -35,11 +35,11 @@ final class GameSession {
     double field_H;
     boolean field_t;
     int field_h;
-    kl field_a;
+    ParticleCloud field_a;
     boolean field_i;
     boolean field_y;
     boolean field_M;
-    un field_K;
+    EndgameTunnelEffect field_K;
     StageDirector field_J;
     private int field_G;
     private SecondaryNodeDeque field_k;
@@ -151,8 +151,8 @@ final class GameSession {
           }
           var6 = (LightningArc) (this.field_F.nextForward(2123));
         }
-        e.a(this.field_b, (byte) -121);
-        e.a(this.field_F, (byte) 123);
+        QuickChatParameterType.sortBeamsByDepth(this.field_b, (byte) -121);
+        QuickChatParameterType.sortBeamsByDepth(this.field_F, (byte) 123);
         var2 = (ProjectedBeam) (this.field_b.beginForward(param0 - 22095));
         var3 = (ProjectedBeam) (this.field_F.beginForward(116));
         while (var2 != null) {
@@ -289,7 +289,7 @@ final class GameSession {
           this.field_a.field_z) {
           this.field_a = null;
         }
-        if (ServerResponseHandlers.a(-85)) {
+        if (ServerResponseHandlers.shouldDrawInternalView(-85)) {
           var8Lifetime1 = (TunnelEntity) (this.field_g.beginBackward(false));
           while (var8Lifetime1 != null) {
             var8Lifetime1.drawOffscreenIndicator(this.field_m, false);
@@ -330,7 +330,7 @@ final class GameSession {
         ProjectileRay var2Lifetime1;
         ProjectileRay var3Lifetime1;
         if (param0 != 134217727) {
-          this.field_a = (kl) null;
+          this.field_a = (ParticleCloud) null;
         }
         do {
           var2 = (ProjectileRay) (this.field_b.beginBackward(false));
@@ -447,8 +447,8 @@ final class GameSession {
           if (var35 < 7) {
             PolygonScanlineRasterizer.addPolygonEdges(var41, var34Lifetime1 + var35 * var34Lifetime1, var34Lifetime1);
           }
-          var36 = (-this.field_L + 100) * uc.field_db.length / 100;
-          uc.field_db[var36].drawScaledAdditiveWithinScanlineMask(var24 - var26, -var26 + var25, 2 * var26, 2 * var26, (1 + var35) * var27 / 8);
+          var36 = (-this.field_L + 100) * ClusterMine.field_db.length / 100;
+          ClusterMine.field_db[var36].drawScaledAdditiveWithinScanlineMask(var24 - var26, -var26 + var25, 2 * var26, 2 * var26, (1 + var35) * var27 / 8);
         }
     }
 
@@ -953,7 +953,7 @@ final class GameSession {
           break;
         }
         if (param0 >= -18) {
-          this.field_a = (kl) null;
+          this.field_a = (ParticleCloud) null;
         }
         var3Lifetime1 = (TunnelEntity) (this.field_g.beginForward(-124));
         while (var3Lifetime1 != null) {
@@ -1346,7 +1346,7 @@ final class GameSession {
           }
         }
         if (null != this.field_K) {
-          this.field_K.a(46);
+          this.field_K.tickEndgameTunnelEffect(46);
         }
         var33 = (SpatialSoundSource) (this.field_z.beginForward(41));
         while (var33 != null) {

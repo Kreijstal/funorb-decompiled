@@ -547,7 +547,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
             this.field_W = param1.findTargetInDirection(this.field_K / var7_double, this.field_G / var7_double, this.field_L / var7_double, false);
           }
           this.field_bb = 1.0 * param3;
-          ProgressMarkerRequest.a((int)(param3 * 96.0), 109, fg.field_mb, param1);
+          ProgressMarkerRequest.a((int)(param3 * 96.0), 109, ContactEntry.field_mb, param1);
           this.field_eb = new SpatialSoundSource((TunnelEntity) (this), LightningArc.field_pb);
           this.field_eb.field_w = 8.0 * this.field_bb;
         } catch (RuntimeException runtimeException) {

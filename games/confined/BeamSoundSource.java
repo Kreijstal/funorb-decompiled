@@ -77,7 +77,7 @@ final class BeamSoundSource extends SpatialSoundSource {
         Throwable var2 = null;
         boolean stackIn_7_0 = false;
         Throwable decompiledCaughtException = null;
-        var1_ref = tf.field_p;
+        var1_ref = EntityMotionSnapshot.field_p;
         synchronized (var1_ref) {
           if (ic.field_b == lh.field_b) {
             return false;

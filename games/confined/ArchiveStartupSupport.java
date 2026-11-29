@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ng {
+final class ArchiveStartupSupport {
     static String field_a;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, PlatformTaskDispatcher param6, String param7, int param8) {
+    final static void initializeArchiveServices(int param0, int param1, int param2, int param3, int param4, int param5, PlatformTaskDispatcher param6, String param7, int param8) {
         try {
           AgeValidator.field_k = param1;
           ViewportSizingController.field_c = param4;
@@ -16,7 +16,7 @@ final class ng {
           RegistrationAgreementPane.field_L = param5;
           if (param2 != 24774) {
             ResourceArchive var10 = (ResourceArchive) null;
-            ng.a((ResourceArchive) null, 105, (ResourceArchive) null);
+            ArchiveStartupSupport.setAnimationResourceArchives((ResourceArchive) null, 105, (ResourceArchive) null);
           }
           IntRecordWriteRequest.field_s = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           IncomingChatMessage.field_l = new DiskCacheWorker(param6);
@@ -31,10 +31,10 @@ final class ng {
         field_a = null;
     }
 
-    final static void a(ResourceArchive param0, int param1, ResourceArchive param2) {
+    final static void setAnimationResourceArchives(ResourceArchive param0, int param1, ResourceArchive param2) {
         try {
           rn.field_f = param2;
-          un.field_a = param0;
+          EndgameTunnelEffect.field_a = param0;
           if (param1 != -15518) {
             field_a = (String) null;
           }

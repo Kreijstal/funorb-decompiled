@@ -106,11 +106,11 @@ final class ByteArrayPoolSupport {
         byte[] var3Lifetime1Lifetime2;
         byte[] var3Lifetime2Lifetime1;
         if (param0 == 100) {
-          if (fi.field_c > 0) {
-            fieldTemp$31 = fi.field_c - 1;
-            fi.field_c = fi.field_c - 1;
+          if (FieldValidationStatus.field_c > 0) {
+            fieldTemp$31 = FieldValidationStatus.field_c - 1;
+            FieldValidationStatus.field_c = FieldValidationStatus.field_c - 1;
             var2_ref_byte__ = SecondaryNodeDeque.field_d[fieldTemp$31];
-            SecondaryNodeDeque.field_d[fi.field_c] = null;
+            SecondaryNodeDeque.field_d[FieldValidationStatus.field_c] = null;
             return var2_ref_byte__;
           }
           if (param0 != 5000) {
@@ -356,8 +356,8 @@ final class ByteArrayPoolSupport {
 
     final static void detachKeyboardListeners(java.awt.Component param0, byte param1) {
         try {
-          param0.removeKeyListener(tf.field_p);
-          param0.removeFocusListener(tf.field_p);
+          param0.removeKeyListener(EntityMotionSnapshot.field_p);
+          param0.removeFocusListener(EntityMotionSnapshot.field_p);
           int var2_int = -9 / ((param1 - 20) / 56);
           ab.field_a = -1;
         } catch (RuntimeException runtimeException) {

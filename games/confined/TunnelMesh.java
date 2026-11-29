@@ -222,7 +222,7 @@ final class TunnelMesh {
           var17.position = -2 + param1.length;
           BossShip.field_hc = var17.readUnsignedShort((byte) 25);
           rj.field_f = new byte[BossShip.field_hc][];
-          un.field_i = new byte[BossShip.field_hc][];
+          EndgameTunnelEffect.field_i = new byte[BossShip.field_hc][];
           DualLinkNode.field_p = new int[BossShip.field_hc];
           ij.field_r = new int[BossShip.field_hc];
           TextLineMetrics.field_f = new int[BossShip.field_hc];
@@ -267,7 +267,7 @@ final class TunnelMesh {
             var21 = new byte[var7];
             var19 = var21;
             var9 = var19;
-            un.field_i[var4Lifetime5] = var21;
+            EndgameTunnelEffect.field_i[var4Lifetime5] = var21;
             var10 = 0;
             var11 = var17.readUnsignedByte(32);
             if ((1 & var11) == 0) {
@@ -804,38 +804,38 @@ final class TunnelMesh {
             var21 = -this.field_v[1 + param0][var6] + this.field_v[param0][var6];
             var23 = this.field_n[param0][var6] - this.field_n[1 + param0][var6];
             if (var19 * (-(var11 * (var17 + var23)) + var13 * (var21 + var15)) >= 0.0) {
-              t.field_h[0] = var7[2] + (var7[0] - var7[1]);
-              t.field_g[0] = -var8[1] + (var8[2] + var8[0]);
-              t.field_o[0] = -var9[1] + var9[0] + var9[2];
-              t.field_h[1] = var7[2];
-              t.field_g[1] = var8[2];
-              t.field_o[1] = var9[2];
-              t.field_h[2] = var7[0];
-              t.field_g[2] = var8[0];
-              t.field_o[2] = var9[0];
-              t.a(0, 2, var4_int, new int[]{var7[0], var7[1], var7[2]}, new int[]{var8[0], var8[1], var8[2]}, new int[]{var9[0], var9[1], var9[2]}, var10[0], var10[1], var10[2]);
-              t.field_h[0] = var7[3];
-              t.field_g[0] = var8[3];
-              t.field_o[0] = var9[3];
-              t.a(0, 2, var4_int, new int[]{var7[2], var7[3], var7[0]}, new int[]{var8[2], var8[3], var8[0]}, new int[]{var9[2], var9[3], var9[0]}, var10[2], var10[3], var10[0]);
+              CameraSpaceTriangleRasterizer.field_h[0] = var7[2] + (var7[0] - var7[1]);
+              CameraSpaceTriangleRasterizer.field_g[0] = -var8[1] + (var8[2] + var8[0]);
+              CameraSpaceTriangleRasterizer.field_o[0] = -var9[1] + var9[0] + var9[2];
+              CameraSpaceTriangleRasterizer.field_h[1] = var7[2];
+              CameraSpaceTriangleRasterizer.field_g[1] = var8[2];
+              CameraSpaceTriangleRasterizer.field_o[1] = var9[2];
+              CameraSpaceTriangleRasterizer.field_h[2] = var7[0];
+              CameraSpaceTriangleRasterizer.field_g[2] = var8[0];
+              CameraSpaceTriangleRasterizer.field_o[2] = var9[0];
+              CameraSpaceTriangleRasterizer.projectAndDrawTriangle(0, 2, var4_int, new int[]{var7[0], var7[1], var7[2]}, new int[]{var8[0], var8[1], var8[2]}, new int[]{var9[0], var9[1], var9[2]}, var10[0], var10[1], var10[2]);
+              CameraSpaceTriangleRasterizer.field_h[0] = var7[3];
+              CameraSpaceTriangleRasterizer.field_g[0] = var8[3];
+              CameraSpaceTriangleRasterizer.field_o[0] = var9[3];
+              CameraSpaceTriangleRasterizer.projectAndDrawTriangle(0, 2, var4_int, new int[]{var7[2], var7[3], var7[0]}, new int[]{var8[2], var8[3], var8[0]}, new int[]{var9[2], var9[3], var9[0]}, var10[2], var10[3], var10[0]);
             } else {
-              t.field_h[0] = var7[3];
-              t.field_g[0] = var8[3];
-              t.field_o[0] = var9[3];
-              t.field_h[1] = var7[1] + var7[3] - var7[0];
-              t.field_g[1] = -var8[0] + (var8[1] + var8[3]);
-              t.field_o[1] = var9[1] - (-var9[3] + var9[0]);
-              t.field_h[2] = var7[0];
-              t.field_g[2] = var8[0];
-              t.field_o[2] = var9[0];
-              t.a(0, 2, var4_int, new int[]{var7[3], var7[0], var7[1]}, new int[]{var8[3], var8[0], var8[1]}, new int[]{var9[3], var9[0], var9[1]}, var10[3], var10[0], var10[1]);
-              t.field_h[1] = var7[2];
-              t.field_g[1] = var8[2];
-              t.field_o[1] = var9[2];
-              t.field_h[2] = var7[3] + (var7[1] - var7[2]);
-              t.field_g[2] = -var8[2] + (var8[1] + var8[3]);
-              t.field_o[2] = -var9[2] + (var9[1] + var9[3]);
-              t.a(0, 2, var4_int, new int[]{var7[1], var7[2], var7[3]}, new int[]{var8[1], var8[2], var8[3]}, new int[]{var9[1], var9[2], var9[3]}, var10[1], var10[2], var10[3]);
+              CameraSpaceTriangleRasterizer.field_h[0] = var7[3];
+              CameraSpaceTriangleRasterizer.field_g[0] = var8[3];
+              CameraSpaceTriangleRasterizer.field_o[0] = var9[3];
+              CameraSpaceTriangleRasterizer.field_h[1] = var7[1] + var7[3] - var7[0];
+              CameraSpaceTriangleRasterizer.field_g[1] = -var8[0] + (var8[1] + var8[3]);
+              CameraSpaceTriangleRasterizer.field_o[1] = var9[1] - (-var9[3] + var9[0]);
+              CameraSpaceTriangleRasterizer.field_h[2] = var7[0];
+              CameraSpaceTriangleRasterizer.field_g[2] = var8[0];
+              CameraSpaceTriangleRasterizer.field_o[2] = var9[0];
+              CameraSpaceTriangleRasterizer.projectAndDrawTriangle(0, 2, var4_int, new int[]{var7[3], var7[0], var7[1]}, new int[]{var8[3], var8[0], var8[1]}, new int[]{var9[3], var9[0], var9[1]}, var10[3], var10[0], var10[1]);
+              CameraSpaceTriangleRasterizer.field_h[1] = var7[2];
+              CameraSpaceTriangleRasterizer.field_g[1] = var8[2];
+              CameraSpaceTriangleRasterizer.field_o[1] = var9[2];
+              CameraSpaceTriangleRasterizer.field_h[2] = var7[3] + (var7[1] - var7[2]);
+              CameraSpaceTriangleRasterizer.field_g[2] = -var8[2] + (var8[1] + var8[3]);
+              CameraSpaceTriangleRasterizer.field_o[2] = -var9[2] + (var9[1] + var9[3]);
+              CameraSpaceTriangleRasterizer.projectAndDrawTriangle(0, 2, var4_int, new int[]{var7[1], var7[2], var7[3]}, new int[]{var8[1], var8[2], var8[3]}, new int[]{var9[1], var9[2], var9[3]}, var10[1], var10[2], var10[3]);
             }
             var5 = var6;
           }

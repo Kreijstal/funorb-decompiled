@@ -156,7 +156,7 @@ abstract class FrameTimer {
         if (param0 != 15229) {
           field_e = (PcmSample) null;
         }
-        tf.field_d = null;
+        EntityMotionSnapshot.field_d = null;
         jc.field_d = null;
         AccountServiceResult.field_h = false;
     }

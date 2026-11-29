@@ -62,10 +62,10 @@ final class StripedProgressWidget extends UiWidget {
           if (!NetworkGameClient.field_r.tryLoadGroupByName("commonui", 0)) {
             return 60;
           }
-          if (!tf.field_k.ensureIndexLoaded(0)) {
+          if (!EntityMotionSnapshot.field_k.ensureIndexLoaded(0)) {
             return 70;
           }
-          if (!tf.field_k.tryLoadAllGroups(25057)) {
+          if (!EntityMotionSnapshot.field_k.tryLoadAllGroups(25057)) {
             return 80;
           }
         } else {
@@ -92,10 +92,10 @@ final class StripedProgressWidget extends UiWidget {
           if (!NetworkGameClient.field_r.tryLoadGroupByName("commonui", 0)) {
             return 80;
           }
-          if (!tf.field_k.ensureIndexLoaded(0)) {
+          if (!EntityMotionSnapshot.field_k.ensureIndexLoaded(0)) {
             return 82;
           }
-          if (!tf.field_k.tryLoadAllGroups(param0 + 24948)) {
+          if (!EntityMotionSnapshot.field_k.tryLoadAllGroups(param0 + 24948)) {
             return 86;
           }
         }

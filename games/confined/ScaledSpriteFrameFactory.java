@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class f {
+final class ScaledSpriteFrameFactory {
     static String field_b;
     static String field_a;
     static String field_c;
 
-    final static RgbSprite[] a(int param0, RgbSprite[] param1, int param2) {
+    final static RgbSprite[] buildScaledEffectFrames(int param0, RgbSprite[] param1, int param2) {
         int var4 = 0;
         RgbSprite[] var3 = null;
         RuntimeException var3_ref = null;
@@ -48,13 +48,13 @@ final class f {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearEffectFrameSupportStatics(int param0) {
         field_b = null;
         field_a = null;
         field_c = null;
         if (param0 != -12435) {
           RgbSprite[] var2 = (RgbSprite[]) null;
-          f.a(-105, (RgbSprite[]) null, 93);
+          ScaledSpriteFrameFactory.buildScaledEffectFrames(-105, (RgbSprite[]) null, 93);
         }
     }
 

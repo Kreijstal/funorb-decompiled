@@ -159,7 +159,7 @@ final class BytePayloadReadRequest extends IntrusiveNode {
           if (param1 >= -63) {
             field_o = (PcmSample) null;
           }
-          if (SecondaryNodeDeque.field_f != lk.field_d) {
+          if (SecondaryNodeDeque.field_f != AccountConnectionState.field_d) {
             return false;
           }
           var2_long = ri.correctedCurrentTimeMillis(-3);
@@ -170,9 +170,9 @@ final class BytePayloadReadRequest extends IntrusiveNode {
               var4_ref_hc.field_r < var2_long) {
               var4_ref_hc.unlink(true);
               EncodedNameLoginCredentials.field_i = var4_ref_hc.field_q.length;
-              e.field_c.position = 0;
+              QuickChatParameterType.field_c.position = 0;
               for (var5_int = 0; var5_int < EncodedNameLoginCredentials.field_i; var5_int++) {
-                e.field_c.payload[var5_int] = var4_ref_hc.field_q[var5_int];
+                QuickChatParameterType.field_c.payload[var5_int] = var4_ref_hc.field_q[var5_int];
               }
               ProxyAuthenticationRequiredException.field_c = AsyncUrlDownload.field_c;
               AsyncUrlDownload.field_c = qm.field_y;
@@ -197,12 +197,12 @@ final class BytePayloadReadRequest extends IntrusiveNode {
         try {
           while (true) {
             if (stackIn_18_0 < 0) {
-              e.field_c.position = 0;
+              QuickChatParameterType.field_c.position = 0;
               if (!ProgressDialog.pollIncomingBytes(1, (byte) -113)) {
                 return false;
               }
-              GuestPlayConfirmationForm.field_S = e.field_c.readCipheredByte(-1);
-              e.field_c.position = 0;
+              GuestPlayConfirmationForm.field_S = QuickChatParameterType.field_c.readCipheredByte(-1);
+              QuickChatParameterType.field_c.position = 0;
               EncodedNameLoginCredentials.field_i = param0[GuestPlayConfirmationForm.field_S];
             }
             if (!jc.a(-111)) {
@@ -225,7 +225,7 @@ final class BytePayloadReadRequest extends IntrusiveNode {
             }
             var5 = new DelayedServerPacket((long)var4 + var2_long, GuestPlayConfirmationForm.field_S, new byte[EncodedNameLoginCredentials.field_i]);
             for (var6 = 0; var6 < EncodedNameLoginCredentials.field_i; var6++) {
-              var5.field_q[var6] = e.field_c.payload[var6];
+              var5.field_q[var6] = QuickChatParameterType.field_c.payload[var6];
             }
             StatefulWidgetStyle.field_w.addLast((IntrusiveNode) (var5), (byte) -93);
             GuestPlayConfirmationForm.field_S = -1;

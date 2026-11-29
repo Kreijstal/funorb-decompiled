@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MeshData extends on {
+final class MeshData extends CanvasRasterBufferFactory {
     short[] field_U;
     oh[] field_I;
     short[] field_p;
@@ -12,7 +12,7 @@ final class MeshData extends on {
     private int[] field_J;
     short[] field_g;
     private short[] field_o;
-    ea[] field_u;
+    FaceNormal[] field_u;
     int[] field_S;
     private byte[] field_l;
     int[] field_q;
@@ -607,7 +607,7 @@ final class MeshData extends on {
         this.clearGeometryCaches();
     }
 
-    final void applyAnimationFrame(sg param0, int param1) {
+    final void applyAnimationFrame(SkeletalAnimationFrameSet param0, int param1) {
         int var5 = 0;
         int var6 = 0;
         this.buildSkinGroups();
@@ -633,7 +633,7 @@ final class MeshData extends on {
     }
 
     final void calculateNormals() {
-        ea dupTemp$0 = null;
+        FaceNormal dupTemp$0 = null;
         int var1;
         int var2;
         int var3;
@@ -649,7 +649,7 @@ final class MeshData extends on {
         int var13;
         int var14;
         int var15;
-        ea var16;
+        FaceNormal var16;
         oh var17;
         oh var18;
         oh var19;
@@ -700,9 +700,9 @@ final class MeshData extends on {
               if (var15 != 0) {
                 if (var15 == 1) {
                   if (this.field_u == null) {
-                    this.field_u = new ea[this.field_t];
+                    this.field_u = new FaceNormal[this.field_t];
                   }
-                  dupTemp$0 = new ea();
+                  dupTemp$0 = new FaceNormal();
                   this.field_u[var1Lifetime1] = dupTemp$0;
                   var16 = dupTemp$0;
                   var16.field_d = var11;

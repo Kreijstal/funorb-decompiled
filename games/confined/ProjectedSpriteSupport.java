@@ -93,18 +93,18 @@ final class ProjectedSpriteSupport {
     final static boolean isAccountConnectionReady(boolean param0) {
         if (param0) {
           field_d = (char[]) null;
-          if (null == kl.field_G) {
+          if (null == ParticleCloud.field_G) {
             return false;
           }
-          if (lk.field_d.hasActiveConnection(-128)) {
+          if (AccountConnectionState.field_d.hasActiveConnection(-128)) {
             return true;
           }
           return false;
         }
-        if (null == kl.field_G) {
+        if (null == ParticleCloud.field_G) {
           return false;
         }
-        if (lk.field_d.hasActiveConnection(-128)) {
+        if (AccountConnectionState.field_d.hasActiveConnection(-128)) {
           return true;
         }
         return false;

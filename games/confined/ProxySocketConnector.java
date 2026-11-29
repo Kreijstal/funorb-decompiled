@@ -9,7 +9,7 @@ final class ProxySocketConnector extends SocketConnector {
     static double[] field_g;
     private java.net.ProxySelector field_j;
     static PcmSample field_f;
-    static e field_i;
+    static QuickChatParameterType field_i;
 
     public static void clearStaticReferences(int param0) {
         int var1 = 13 / ((param0 + 72) / 34);
@@ -383,7 +383,7 @@ final class ProxySocketConnector extends SocketConnector {
           var12.addOption((byte) -78, new GameMenuOption(14, NetworkArchiveRequest.field_C, WidgetAppearance.field_a));
           if (!param0) {
             var12.addOption((byte) -116, new GameMenuOption(2, AlternateNameLoginCredentials.field_k, WidgetAppearance.field_a));
-            var12.addOption((byte) -53, new GameMenuOption(3, ea.field_e, WidgetAppearance.field_a));
+            var12.addOption((byte) -53, new GameMenuOption(3, FaceNormal.field_e, WidgetAppearance.field_a));
             var12.addOption((byte) -80, new GameMenuOption(4, StandardContentDialog.field_ub, WidgetAppearance.field_a));
           } else {
             if (!StartupLogoAndDisplayOptions.field_a &&
@@ -419,7 +419,7 @@ final class ProxySocketConnector extends SocketConnector {
           var12.addOption((byte) -113, var19);
           var7 = 1;
           if (param0 &&
-            sg.field_x <= 0) {
+            SkeletalAnimationFrameSet.field_x <= 0) {
             var7 = 0;
           }
           if (var7 != 0) {
@@ -439,7 +439,7 @@ final class ProxySocketConnector extends SocketConnector {
           var12.addOption((byte) -63, new GameMenuOption(1, AccountNameAndFrameSupport.field_d, WidgetAppearance.field_a));
           if (!param0) {
             var12.addOption((byte) -116, new GameMenuOption(2, AlternateNameLoginCredentials.field_k, WidgetAppearance.field_a));
-            var12.addOption((byte) -53, new GameMenuOption(3, ea.field_e, WidgetAppearance.field_a));
+            var12.addOption((byte) -53, new GameMenuOption(3, FaceNormal.field_e, WidgetAppearance.field_a));
             var12.addOption((byte) -80, new GameMenuOption(4, StandardContentDialog.field_ub, WidgetAppearance.field_a));
             var31 = new GameMenuOption(7, AwtRasterBuffer.field_h, WidgetAppearance.field_a);
             var32 = new GameMenuOption(8, mg.field_d, WidgetAppearance.field_a);
@@ -459,7 +459,7 @@ final class ProxySocketConnector extends SocketConnector {
             var12.addOption((byte) -113, var33);
             var7 = 1;
             if (param0 &&
-              sg.field_x <= 0) {
+              SkeletalAnimationFrameSet.field_x <= 0) {
               var7 = 0;
             }
             if (var7 != 0) {
@@ -503,7 +503,7 @@ final class ProxySocketConnector extends SocketConnector {
               var12.addOption((byte) -113, var22);
               var7 = 1;
               if (param0 &&
-                sg.field_x <= 0) {
+                SkeletalAnimationFrameSet.field_x <= 0) {
                 var7 = 0;
               }
               if (var7 != 0) {
@@ -558,7 +558,7 @@ final class ProxySocketConnector extends SocketConnector {
                 var12.addOption((byte) -113, var30);
                 var7 = 1;
                 if (param0 &&
-                  sg.field_x <= 0) {
+                  SkeletalAnimationFrameSet.field_x <= 0) {
                   var7 = 0;
                 }
                 if (var7 != 0) {
@@ -593,7 +593,7 @@ final class ProxySocketConnector extends SocketConnector {
                 var12.addOption((byte) -113, var25);
                 var7 = 1;
                 if (param0 &&
-                  sg.field_x <= 0) {
+                  SkeletalAnimationFrameSet.field_x <= 0) {
                   var7 = 0;
                 }
                 if (var7 != 0) {
@@ -680,7 +680,7 @@ final class ProxySocketConnector extends SocketConnector {
 
     static {
         field_g = new double[]{0.0, -4.0, 96.0};
-        field_i = new e(11, 0, 1, 2);
+        field_i = new QuickChatParameterType(11, 0, 1, 2);
     }
 
     @SuppressWarnings("unchecked")

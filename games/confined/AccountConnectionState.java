@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lk {
+final class AccountConnectionState {
     static String field_f;
     static String field_a;
     static AccountConnectionPhase field_d;
@@ -20,7 +20,7 @@ final class lk {
           field_b = null;
           return;
         }
-        lk.clearStaticReferences(true);
+        AccountConnectionState.clearStaticReferences(true);
         field_b = null;
     }
 

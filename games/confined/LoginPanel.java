@@ -279,11 +279,11 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           this.field_T.field_C = vl.field_a;
           if (null != this.field_P) {
-            this.field_P.field_C = eh.field_eb;
+            this.field_P.field_C = WidgetStyleProperties.field_eb;
           }
           if (!this.field_W) {
             if (this.field_L) {
-              this.field_U.field_C = nl.field_a;
+              this.field_U.field_C = DialogFrameAndTextSupport.field_a;
               this.field_U.field_n = (WidgetRenderer) ((Object) new hk());
             } else {
               this.field_U.field_n = (WidgetRenderer) ((Object) new hk());

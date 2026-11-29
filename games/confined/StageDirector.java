@@ -235,8 +235,8 @@ final class StageDirector {
           NineSliceAndAchievementSupport.recordAchievementUnlock(param0 - 43498, 238, 17);
         }
         if (this.field_o > 24) {
-          this.field_i.field_K = new un(this.field_i);
-          sg.f((byte) 122);
+          this.field_i.field_K = new EndgameTunnelEffect(this.field_i);
+          SkeletalAnimationFrameSet.prepareRunHighscoreSubmission((byte) 122);
           if (!this.field_i.field_v) {
             NineSliceAndAchievementSupport.recordAchievementUnlock(-30867, 237, 18);
           }

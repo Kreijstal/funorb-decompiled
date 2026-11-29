@@ -282,7 +282,7 @@ final class GameMenuDialog {
         var3 = DiskCacheWorker.a(WingPod.field_W, var2, 113, TunnelMesh.field_J);
         WidgetAppearance.field_a.drawString(IntrusiveNodeHashTable.field_b, 125, 29 + this.field_c, 4243584, -1);
         WidgetAppearance.field_a.drawRightAligned(ArchiveProvider.field_d, 400, 29 + this.field_c, 4243584, -1);
-        WidgetAppearance.field_a.drawRightAligned(e.field_d, 545, this.field_c + 29, 4243584, -1);
+        WidgetAppearance.field_a.drawRightAligned(QuickChatParameterType.field_d, 545, this.field_c + 29, 4243584, -1);
         for (var4_int = 0; var4_int < 10; var4_int++) {
           var5 = 4243584;
           if (var3 == var4_int) {
@@ -321,7 +321,7 @@ final class GameMenuDialog {
                 }
               }
             } else {
-              var4 = kl.field_H;
+              var4 = ParticleCloud.field_H;
             }
             if (var3 < 0 &&
               null != TunnelMesh.field_J &&
@@ -349,7 +349,7 @@ final class GameMenuDialog {
           WidgetAppearance.field_a.drawCentred(IncomingChatMessage.field_b, 320, this.field_c + 259, 4243584, -1);
         } else {
           if (var5Lifetime1 != 0) {
-            WidgetAppearance.field_a.drawCentred(sg.field_s, 320, 259 + this.field_c, 4243584, -1);
+            WidgetAppearance.field_a.drawCentred(SkeletalAnimationFrameSet.field_s, 320, 259 + this.field_c, 4243584, -1);
           }
         }
         return;
@@ -609,7 +609,7 @@ final class GameMenuDialog {
         }
         int var2 = this.drawOrSelectAchievementIcons(false, (byte) 121);
         if (var2 >= 0) {
-          tf.a((byte) 59, var2, this.field_c, this.field_l);
+          EntityMotionSnapshot.drawAchievementDetails((byte) 59, var2, this.field_c, this.field_l);
         } else {
           WidgetAppearance.field_a.drawCentred(InteractiveWidget.field_J, 320, this.field_c + 36, 4243584, -1);
         }
@@ -618,7 +618,7 @@ final class GameMenuDialog {
         }
         if (var2 == 5 &&
           0 != (32 & this.field_l)) {
-          WidgetAppearance.field_a.drawCentred(lk.field_a, 320, this.field_c + 190, 4243584, -1);
+          WidgetAppearance.field_a.drawCentred(AccountConnectionState.field_a, 320, this.field_c + 190, 4243584, -1);
         }
     }
 
@@ -654,7 +654,7 @@ final class GameMenuDialog {
             var8 += 133;
           }
           if (var7.field_d == 4) {
-            var9 = WidgetAppearance.field_a.stringWidth(uc.field_Z);
+            var9 = WidgetAppearance.field_a.stringWidth(ClusterMine.field_Z);
             var10 = WidgetAppearance.field_a.stringWidth(ContentTransitionDialog.field_pb);
             if (var9 < var10) {
               var9 = var10;
@@ -891,7 +891,7 @@ final class GameMenuDialog {
             } else {
               if (4 == var3.field_d) {
                 var8 = WidgetAppearance.field_a.stringWidth(StandardContentDialog.field_ub);
-                var9 = WidgetAppearance.field_a.stringWidth(uc.field_Z);
+                var9 = WidgetAppearance.field_a.stringWidth(ClusterMine.field_Z);
                 var10 = WidgetAppearance.field_a.stringWidth(ContentTransitionDialog.field_pb);
                 if (var10 > var9) {
                   var9 = var10;
@@ -939,7 +939,7 @@ final class GameMenuDialog {
                 }
               } else {
                 if (!ProjectedSpriteSupport.field_c) {
-                  stackIn_37_0 = uc.field_Z;
+                  stackIn_37_0 = ClusterMine.field_Z;
                 } else {
                   stackIn_37_0 = ContentTransitionDialog.field_pb;
                 }
@@ -1154,7 +1154,7 @@ final class GameMenuDialog {
         if (2 == var3 &&
           this.field_p.isActivationRequested((byte) 55)) {
           IntrusiveNodeHashTable.field_k = true;
-          EmailValidationError.field_b = nj.a(param1, this.field_a, (byte) -119);
+          EmailValidationError.field_b = SliderWidget.createHelpNavigationMenu(param1, this.field_a, (byte) -119);
           this.playActivationSound((byte) -124);
           return true;
         }

@@ -146,7 +146,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, WhirlpoolHasher.field_k, un.field_d, false, false);
+        super(param0, WhirlpoolHasher.field_k, EndgameTunnelEffect.field_d, false, false);
         try {
           this.field_Hb = param1;
         } catch (RuntimeException runtimeException) {

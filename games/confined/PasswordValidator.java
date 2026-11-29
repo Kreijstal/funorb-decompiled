@@ -27,14 +27,14 @@ final class PasswordValidator extends TextFieldValidator {
         field_j = null;
     }
 
-    final fi getValidationStatus(byte param0, String param1) {
+    final FieldValidationStatus getValidationStatus(byte param0, String param1) {
         String var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
-        fi stackIn_4_0 = null;
-        fi stackIn_8_0 = null;
-        fi stackIn_11_0 = null;
-        fi stackIn_13_0 = null;
+        FieldValidationStatus stackIn_4_0 = null;
+        FieldValidationStatus stackIn_8_0 = null;
+        FieldValidationStatus stackIn_11_0 = null;
+        FieldValidationStatus stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -164,21 +164,21 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_17_0;
           }
           if (var6.length() <= 0) {
-            stackIn_20_0 = si.field_f;
+            stackIn_20_0 = LoginPacketMethod.field_f;
             return stackIn_20_0;
           }
           if (BeamSoundSource.containsTextOrReverse(var6, (byte) 96, var5)) {
-            stackIn_24_0 = fg.field_pb;
+            stackIn_24_0 = ContactEntry.field_pb;
             return stackIn_24_0;
           }
-          if (qd.a(var6, var5, false)) {
+          if (TextAndHitTestSupport.containsNameOrReverseWithoutUnderscores(var6, var5, false)) {
             stackIn_28_0 = ValidatedTextField.field_eb;
             return stackIn_28_0;
           }
           if (!DirectByteStorage.a(var6, 0, var5)) {
             return EnemyEnergyBolt.field_bb;
           }
-          stackIn_32_0 = fg.field_pb;
+          stackIn_32_0 = ContactEntry.field_pb;
           return stackIn_32_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

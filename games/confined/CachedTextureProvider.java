@@ -49,7 +49,7 @@ final class CachedTextureProvider implements TextureProvider {
           ProjectedBeam.closeAccountConnection(120);
           return;
         }
-        CipherPacketBuffer var2 = e.field_c;
+        CipherPacketBuffer var2 = QuickChatParameterType.field_c;
         var2.readInt((byte) 72);
         var2.readInt((byte) 40);
         var2.readInt((byte) 100);
@@ -76,12 +76,12 @@ final class CachedTextureProvider implements TextureProvider {
         if (param0 != -58) {
           CachedTextureProvider.a((byte) -7);
         }
-        if (null == tf.field_p) {
+        if (null == EntityMotionSnapshot.field_p) {
           return;
         }
-        var1 = tf.field_p;
+        var1 = EntityMotionSnapshot.field_p;
         synchronized (var1) {
-          tf.field_p = null;
+          EntityMotionSnapshot.field_p = null;
         }
     }
 

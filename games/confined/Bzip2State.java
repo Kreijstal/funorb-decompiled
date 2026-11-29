@@ -16,7 +16,7 @@ final class Bzip2State {
     int[] field_x;
     int field_t;
     byte[] field_A;
-    static e field_o;
+    static QuickChatParameterType field_o;
     int field_F;
     int field_E;
     byte[] field_I;
@@ -46,7 +46,7 @@ final class Bzip2State {
         if (ui.field_c != null) {
           ui.field_c.freezeNormalProgressAnimation((byte) 127);
         }
-        FullscreenStatusDialog.h((byte) -107);
+        FullscreenStatusDialog.resetTooltipState((byte) -107);
         if (param0 < -99) {
           return;
         }
@@ -83,7 +83,7 @@ final class Bzip2State {
     }
 
     static {
-        field_o = new e(7, 0, 1, 1);
+        field_o = new QuickChatParameterType(7, 0, 1, 1);
         field_b = null;
         field_j = "The alien inhabitants have some highly advanced#technology - but unlike us, they have yet#to master long-distance space travel.";
     }

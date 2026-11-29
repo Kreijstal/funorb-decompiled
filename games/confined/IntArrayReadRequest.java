@@ -27,8 +27,8 @@ final class IntArrayReadRequest extends IntrusiveNode {
 
     final static void buildNextPaletteChunk(int param0) {
         if (Quaternion.field_h > 0) {
-          TriangleRasterizer.buildColorPaletteRange(nl.field_c, nl.field_c + 64);
-          nl.field_c = 64 + nl.field_c & 511;
+          TriangleRasterizer.buildColorPaletteRange(DialogFrameAndTextSupport.field_c, DialogFrameAndTextSupport.field_c + 64);
+          DialogFrameAndTextSupport.field_c = 64 + DialogFrameAndTextSupport.field_c & 511;
           Quaternion.field_h = Quaternion.field_h - 64;
         }
         if (param0 != 511) {

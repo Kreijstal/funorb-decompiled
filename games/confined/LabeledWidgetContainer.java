@@ -7,7 +7,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     static int[] field_T;
     private boolean field_L;
     private int field_U;
-    static e field_N;
+    static QuickChatParameterType field_N;
     private int field_K;
     static int field_O;
     private BitmapFont field_P;
@@ -131,7 +131,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
 
     static {
         field_S = new long[1000];
-        field_N = new e(8, 0, 4, 1);
+        field_N = new QuickChatParameterType(8, 0, 4, 1);
         field_M = new AccountConnectionPhase();
     }
 }

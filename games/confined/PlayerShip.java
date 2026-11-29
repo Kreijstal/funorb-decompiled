@@ -9,7 +9,7 @@ final class PlayerShip extends MovingTunnelEntity {
     private Quaternion field_Jb;
     int field_yb;
     EntityShieldEffects field_Bb;
-    tf field_Lb;
+    EntityMotionSnapshot field_Lb;
     int field_R;
     int field_Hb;
     int field_ib;
@@ -142,7 +142,7 @@ final class PlayerShip extends MovingTunnelEntity {
         this.field_Jb = new Quaternion();
         this.field_yb = 2;
         this.field_Bb = new EntityShieldEffects((MovingTunnelEntity) (this), true, false, 8);
-        this.field_Lb = new tf((MovingTunnelEntity) (this));
+        this.field_Lb = new EntityMotionSnapshot((MovingTunnelEntity) (this));
         this.field_Hb = 65536;
         this.field_Rb = true;
         this.field_R = 0;
@@ -194,7 +194,7 @@ final class PlayerShip extends MovingTunnelEntity {
           this.field_Cb.field_m = 12;
           this.field_Bb.field_d = 0;
           this.field_L = 0.0;
-          this.field_Lb.b(118);
+          this.field_Lb.captureEntityMotion(118);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -608,7 +608,7 @@ final class PlayerShip extends MovingTunnelEntity {
           this.field_L = (this.field_L + var3[11] * 0.01) * 0.95;
           this.field_K = (this.field_K + var3[9] * 0.01) * 0.95;
           super.updateForTunnelSegment(param0, param1);
-          this.field_Lb.c(16777215);
+          this.field_Lb.advanceSampledPosition(16777215);
           var10 = mc.field_e[82] ? 1 : 0;
           if (!this.field_vb ||
             !this.field_Fb ||
@@ -629,7 +629,7 @@ final class PlayerShip extends MovingTunnelEntity {
               if (this.field_Hb >= var11) {
                 this.field_A.field_v = true;
                 this.field_A.field_t = true;
-                this.field_Lb.b(118);
+                this.field_Lb.captureEntityMotion(118);
                 stackIn_150_0 = this;
                 stackIn_150_1 = 0;
                 stackIn_150_2 = null;
@@ -820,7 +820,7 @@ final class PlayerShip extends MovingTunnelEntity {
                     break regionExit1;
                   }
                   if (stackIn_189_0 != null) {
-                    var14_ref_h.field_Z.b(118);
+                    var14_ref_h.field_Z.captureEntityMotion(118);
                     var12++;
                     stackIn_196_0 = this;
                     stackIn_196_1 = 0;
@@ -892,7 +892,7 @@ final class PlayerShip extends MovingTunnelEntity {
                 16 <= this.field_fb) {
                 this.field_A.field_t = true;
                 this.field_A.field_v = true;
-                this.field_Lb.b(118);
+                this.field_Lb.captureEntityMotion(118);
                 stackIn_241_0 = this;
                 stackIn_241_1 = 0;
                 stackIn_241_2 = null;
@@ -948,7 +948,7 @@ final class PlayerShip extends MovingTunnelEntity {
             if (this.field_eb &&
               !this.field_A.field_M &&
               !this.field_Mb &&
-              mc.field_e[nl.field_b]) {
+              mc.field_e[DialogFrameAndTextSupport.field_b]) {
               stackIn_273_0 = 1;
             } else {
               stackIn_273_0 = 0;
@@ -962,7 +962,7 @@ final class PlayerShip extends MovingTunnelEntity {
                 if (null != this.field_Y) {
                   break regionExit2;
                 }
-                this.field_Y = new SpatialSoundSource((TunnelEntity) (this), th.field_bb, 1, true);
+                this.field_Y = new SpatialSoundSource((TunnelEntity) (this), ConcussionMissile.field_bb, 1, true);
                 if (var32 == 0) {
                   break regionExit2;
                 }
@@ -974,7 +974,7 @@ final class PlayerShip extends MovingTunnelEntity {
                 this.field_lb >= 16) {
                 this.field_A.field_v = true;
                 this.field_A.field_t = true;
-                this.field_Lb.b(118);
+                this.field_Lb.captureEntityMotion(118);
                 stackIn_298_0 = this;
                 stackIn_298_1 = 0;
                 stackIn_298_2 = null;
@@ -1109,7 +1109,7 @@ final class PlayerShip extends MovingTunnelEntity {
             }
             if (decompiledFrameCompleted2) {
               if (this.field_Q > 0) {
-                this.field_Lb.b(118);
+                this.field_Lb.captureEntityMotion(118);
                 this.field_Hb = this.field_Hb - 256 * this.field_Q;
                 if (this.field_Hb < 0) {
                   this.field_Hb = 0;
@@ -1139,7 +1139,7 @@ final class PlayerShip extends MovingTunnelEntity {
                     break;
                   }
                   if (stackIn_527_0 != null) {
-                    var19.field_Z.b(param0 ^ 11792);
+                    var19.field_Z.captureEntityMotion(param0 ^ 11792);
                     var19.transformLocalPointToWorld(false, var3, 0, ProxySocketConnector.field_g);
                     var19.field_Q.configureStraightBeam(RasterStateSnapshot.field_o, var11, var19.field_T[2], var14, var12_double, ProgressMessageDialog.field_sb, rn.field_c, var19.field_T[0], false, var19.field_T[1]);
                     if (null != var19.field_Q.field_Q) {
@@ -1174,7 +1174,7 @@ final class PlayerShip extends MovingTunnelEntity {
                   if (this.field_S.selectLightningTarget((LightningArc[]) null, false, 10.0)) {
                     this.field_A.field_t = true;
                     var11 += 4;
-                    this.field_Lb.b(118);
+                    this.field_Lb.captureEntityMotion(118);
                     this.field_S.field_Q.field_m = 48;
                     this.field_A.field_F.addLast((IntrusiveNode) (this.field_S), (byte) 116);
                   }
@@ -1192,7 +1192,7 @@ final class PlayerShip extends MovingTunnelEntity {
                         var13.field_X.field_Q.field_m = 32;
                         this.field_A.field_t = true;
                         this.field_A.field_F.addLast((IntrusiveNode) (var13.field_X), (byte) -95);
-                        var13.field_Z.b(118);
+                        var13.field_Z.captureEntityMotion(118);
                         var11++;
                       }
                     }
@@ -1221,7 +1221,7 @@ final class PlayerShip extends MovingTunnelEntity {
                         (decompiledFrameRemainder0 = !(!mc.field_e[PcmOutputWorker.field_f])) &&
                         (decompiledFrameRemainder0 = !(this.field_A.field_P)) &&
                         (decompiledFrameRemainder0 = (0 == this.field_A.field_L))) {
-                        this.field_Lb.b(118);
+                        this.field_Lb.captureEntityMotion(118);
                         ri.a((IntrusiveNode) (this), 0, new NuclearMissile(this.field_A, this));
                         this.field_ob = 16;
                         this.field_A.field_P = true;
@@ -1229,7 +1229,7 @@ final class PlayerShip extends MovingTunnelEntity {
                         decompiledFrameRemainder0 = (var32 != 0);
                       }
                       if (decompiledFrameRemainder0) {
-                        this.field_Lb.b(118);
+                        this.field_Lb.captureEntityMotion(118);
                         ri.a((IntrusiveNode) (this), 0, new ClusterMissile(this.field_A, this));
                         this.field_zb = this.field_zb - 1;
                         this.field_ob = 16;
@@ -1237,21 +1237,21 @@ final class PlayerShip extends MovingTunnelEntity {
                       }
                     }
                     if (decompiledFrameRemainder0) {
-                      this.field_Lb.b(118);
+                      this.field_Lb.captureEntityMotion(118);
                       ri.a((IntrusiveNode) (this), 0, new HomingMissile(this.field_A, this));
                       this.field_tb = this.field_tb - 1;
                       this.field_ob = 16;
                       if (var32 != 0) {
-                        this.field_Lb.b(118);
-                        ri.a((IntrusiveNode) (this), 0, new th(this.field_A, this));
+                        this.field_Lb.captureEntityMotion(118);
+                        ri.a((IntrusiveNode) (this), 0, new ConcussionMissile(this.field_A, this));
                         this.field_ob = 16;
                         this.field_ub = this.field_ub - 1;
                         this.field_ob = this.field_ob - 1;
                       }
                     }
                   } else {
-                    this.field_Lb.b(118);
-                    ri.a((IntrusiveNode) (this), 0, new th(this.field_A, this));
+                    this.field_Lb.captureEntityMotion(118);
+                    ri.a((IntrusiveNode) (this), 0, new ConcussionMissile(this.field_A, this));
                     this.field_ob = 16;
                     this.field_ub = this.field_ub - 1;
                     if (var32 != 0) {
@@ -1285,7 +1285,7 @@ final class PlayerShip extends MovingTunnelEntity {
                       while (true) {
                         if (stackIn_524_0 != stackIn_524_1) {
                           stackIn_527_0 = this.field_Nb[var11];
-                          ((tf) (Object) stackIn_527_0.field_Z).b(118);
+                          ((EntityMotionSnapshot) (Object) stackIn_527_0.field_Z).captureEntityMotion(118);
                         }
                         var11++;
                         break regionExit3;
@@ -1310,7 +1310,7 @@ final class PlayerShip extends MovingTunnelEntity {
                   }
                 }
                 if (!(128 <= this.field_Kb)) {
-                  this.field_Lb.b(param0 ^ 11792);
+                  this.field_Lb.captureEntityMotion(param0 ^ 11792);
                   var11 = 0;
                   while (var11 < 5) {
                     if (var32 != 0) {
@@ -1320,7 +1320,7 @@ final class PlayerShip extends MovingTunnelEntity {
                     stackIn_524_1 = this.field_Nb[var11];
                     if (stackIn_524_0 != stackIn_524_1) {
                       stackIn_527_0 = this.field_Nb[var11];
-                      ((tf) (Object) stackIn_527_0.field_Z).b(118);
+                      ((EntityMotionSnapshot) (Object) stackIn_527_0.field_Z).captureEntityMotion(118);
                     }
                     var11++;
                   }
@@ -1329,7 +1329,7 @@ final class PlayerShip extends MovingTunnelEntity {
               }
             }
             while (true) {
-              ((tf) (Object) stackIn_527_0.field_Z).b(118);
+              ((EntityMotionSnapshot) (Object) stackIn_527_0.field_Z).captureEntityMotion(118);
               do {
                 var11++;
                 if (var32 != 0) {
@@ -1416,7 +1416,7 @@ final class PlayerShip extends MovingTunnelEntity {
     final void shiftWorldOrigin(double param0, byte param1, double param2, double param3) {
         try {
           super.shiftWorldOrigin(param0, param1, param2, param3);
-          this.field_Lb.a(param0, param3, param2, 47);
+          this.field_Lb.shiftSnapshotOrigin(param0, param3, param2, 47);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "dj.MB(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
@@ -1665,7 +1665,7 @@ final class PlayerShip extends MovingTunnelEntity {
           DelayedServerPacket.field_u = null;
           ArchiveIndex.field_a = 0;
           StartupLogoAndDisplayOptions.field_a = true;
-          sg.f((byte) 99);
+          SkeletalAnimationFrameSet.prepareRunHighscoreSubmission((byte) 99);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -2043,7 +2043,7 @@ final class PlayerShip extends MovingTunnelEntity {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 3008) {
-            stackIn_4_0 = this.field_Lb.a(16777215);
+            stackIn_4_0 = this.field_Lb.getPositionAndVelocity(16777215);
             return stackIn_4_0;
           }
           stackIn_2_0 = (double[]) null;
@@ -2136,7 +2136,7 @@ final class PlayerShip extends MovingTunnelEntity {
             this.field_jb.writeRotationMatrix((byte) 114, var7Lifetime1);
             se.a(param3, false, var7Lifetime1, true, 0.015625 * (double)this.field_lb, param1, this);
           }
-          var7_int = ServerResponseHandlers.a(-123) ? 1 : 0;
+          var7_int = ServerResponseHandlers.shouldDrawInternalView(-123) ? 1 : 0;
           if (this.field_N &&
             var7_int == 0) {
             return;

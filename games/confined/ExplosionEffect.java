@@ -50,7 +50,7 @@ class ExplosionEffect extends TunnelEntity {
         this.field_J = (int)this.field_K;
         if (param0 != 11878) {
           this.updateForTunnelSegment(96, -128);
-          if (this.field_J < uc.field_db.length) {
+          if (this.field_J < ClusterMine.field_db.length) {
             return;
           }
           this.field_z = true;
@@ -60,7 +60,7 @@ class ExplosionEffect extends TunnelEntity {
           }
           return;
         }
-        if (this.field_J < uc.field_db.length) {
+        if (this.field_J < ClusterMine.field_db.length) {
           return;
         }
         this.field_z = true;
@@ -104,7 +104,7 @@ class ExplosionEffect extends TunnelEntity {
           this.field_I.field_t = this.field_E;
           this.field_I.field_o = this.field_t;
           this.field_I.field_p = this.field_D;
-          this.field_I.field_u = this.field_C * (this.field_C * (64.0 / (double)uc.field_db.length)) * ((double)uc.field_db.length - this.field_K);
+          this.field_I.field_u = this.field_C * (this.field_C * (64.0 / (double)ClusterMine.field_db.length)) * ((double)ClusterMine.field_db.length - this.field_K);
           int var3_int = -113 % ((-2 - param1) / 62);
           param0.addLast((IntrusiveNode) (this.field_I), (byte) -108);
         } catch (RuntimeException runtimeException) {
@@ -133,7 +133,7 @@ class ExplosionEffect extends TunnelEntity {
           if (param2 >= -5) {
             field_G = (String) null;
           }
-          this.drawAdditiveEntitySprite(-13, uc.field_db[this.field_J], param1, param3);
+          this.drawAdditiveEntitySprite(-13, ClusterMine.field_db[this.field_J], param1, param3);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ka.QA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -366,7 +366,7 @@ class ExplosionEffect extends TunnelEntity {
         this.field_K = 0.0;
         this.field_I = new DynamicLight((TunnelEntity) (this));
         try {
-          this.field_O = (double)uc.field_db.length / (Math.pow(param4, 0.3333333333333333) * 64.0);
+          this.field_O = (double)ClusterMine.field_db.length / (Math.pow(param4, 0.3333333333333333) * 64.0);
           if (param5 == null) {
             return;
           }
