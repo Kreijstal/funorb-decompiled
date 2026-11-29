@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pn {
+final class SpriteAlphaBuffers {
     static String field_c;
     static String field_a;
     static byte[][] field_b;
@@ -14,7 +14,7 @@ final class pn {
           field_c = null;
           return;
         }
-        pn.clearStaticReferences(-85);
+        SpriteAlphaBuffers.clearStaticReferences(-85);
         field_a = null;
         field_b = (byte[][]) null;
         field_c = null;

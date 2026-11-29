@@ -51,7 +51,7 @@ final class MenuScreenState {
         if (param0 != -14225) {
           return 0;
         }
-        return -WidgetVisualStyle.field_a + bh.field_b;
+        return -WidgetVisualStyle.field_a + RankingRequestQueue.field_b;
     }
 
     public static void clearStaticReferences(byte param0) {

@@ -157,7 +157,7 @@ final class ViewportSizingController {
               ProxySocketConnector.field_j = ToneCurveTextureOperation.a((byte) -84, (CharSequence) ((Object) var6));
             }
           }
-          fa.field_c = param0;
+          AchievementUnlockState.field_c = param0;
           VertexMesh.field_o = param2;
           ModalDialogHost.field_G = param5;
           ModalDialogHost.field_H = new Sprite[param3.length];

@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gi {
+final class MeshScalingSupport {
     static int[] field_a;
     static String field_b;
     static int field_d;
     static int field_c;
 
-    final static void a(MeshGeometry param0, byte param1, int param2) {
+    final static void scaleMeshToRadius(MeshGeometry param0, byte param1, int param2) {
         RuntimeException var3 = null;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
@@ -33,14 +33,14 @@ final class gi {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         if (param0 == 78) {
           field_a = null;
           field_b = null;
           return;
         }
         MeshGeometry var2 = (MeshGeometry) null;
-        gi.a((MeshGeometry) null, (byte) -88, -91);
+        MeshScalingSupport.scaleMeshToRadius((MeshGeometry) null, (byte) -88, -91);
         field_a = null;
         field_b = null;
     }

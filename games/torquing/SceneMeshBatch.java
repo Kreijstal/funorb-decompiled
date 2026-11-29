@@ -1028,9 +1028,9 @@ final class SceneMeshBatch {
     }
 
     final static void applyDirectionalLighting(Model param0, int param1, int param2, int param3, int param4, int param5) {
-        dd dupTemp$0 = null;
-        dd dupTemp$1 = null;
-        dd dupTemp$2 = null;
+        MeshVertexNormal dupTemp$0 = null;
+        MeshVertexNormal dupTemp$1 = null;
+        MeshVertexNormal dupTemp$2 = null;
         int stackIn_56_0 = 0;
         MeshGeometry var6;
         MeshRenderCache var7;
@@ -1055,13 +1055,13 @@ final class SceneMeshBatch {
         int var31;
         int var32;
         int var33;
-        dd var34_ref_dd;
+        MeshVertexNormal var34_ref_dd;
         int var34;
         int var35;
         LitModelMesh var39;
-        dd var43;
-        dd var44;
-        dd var45;
+        MeshVertexNormal var43;
+        MeshVertexNormal var44;
+        MeshVertexNormal var45;
         int[] var56;
         int[] var57;
         int[] var58;
@@ -1086,8 +1086,8 @@ final class SceneMeshBatch {
         int var26Lifetime1Lifetime2;
         int var26Lifetime1Lifetime3;
         int var27Lifetime1Lifetime1;
-        dd var34_ref_ddLifetime1;
-        dd var34_ref_ddLifetime2;
+        MeshVertexNormal var34_ref_ddLifetime1;
+        MeshVertexNormal var34_ref_ddLifetime2;
         var6 = param0.field_l;
         if (var6 == null) {
           return;
@@ -1160,7 +1160,7 @@ final class SceneMeshBatch {
         var61 = var6.field_E;
         var19 = var6.field_f;
         if (var6.field_l == null) {
-          var6.field_l = new dd[var19];
+          var6.field_l = new MeshVertexNormal[var19];
           for (var20 = 0; var20 < var14; var20++) {
             if (var6.field_j == null ||
               var6.field_j[var20] == 0) {
@@ -1192,7 +1192,7 @@ final class SceneMeshBatch {
                   var32 = var32 * 256 / var33;
                   var34_ref_dd = var6.field_l[var21];
                   if (var34_ref_dd == null) {
-                    dupTemp$0 = new dd();
+                    dupTemp$0 = new MeshVertexNormal();
                     var6.field_l[var21] = dupTemp$0;
                     var34_ref_dd = dupTemp$0;
                   }
@@ -1202,7 +1202,7 @@ final class SceneMeshBatch {
                   var34_ref_dd.field_f = var34_ref_dd.field_f + 1;
                   var34_ref_ddLifetime1 = var6.field_l[var22];
                   if (var34_ref_ddLifetime1 == null) {
-                    dupTemp$1 = new dd();
+                    dupTemp$1 = new MeshVertexNormal();
                     var6.field_l[var22] = dupTemp$1;
                     var34_ref_ddLifetime1 = dupTemp$1;
                   }
@@ -1212,7 +1212,7 @@ final class SceneMeshBatch {
                   var34_ref_ddLifetime1.field_f = var34_ref_ddLifetime1.field_f + 1;
                   var34_ref_ddLifetime2 = var6.field_l[var23];
                   if (var34_ref_ddLifetime2 == null) {
-                    dupTemp$2 = new dd();
+                    dupTemp$2 = new MeshVertexNormal();
                     var6.field_l[var23] = dupTemp$2;
                     var34_ref_ddLifetime2 = dupTemp$2;
                   }

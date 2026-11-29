@@ -330,7 +330,7 @@ final class ArchiveLoadProgress {
         String stackIn_30_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (MonochromeRowCache.field_h != bh.field_a) {
+          if (MonochromeRowCache.field_h != RankingRequestQueue.field_a) {
             return false;
           }
           if (param4 != 7013) {
@@ -344,7 +344,7 @@ final class ArchiveLoadProgress {
             decompiledSharedTail0 = (Torquing.field_u != 0);
           }
           if (decompiledSharedTail0) {
-            bh.field_a = ByteArrayPoolSupport.field_b;
+            RankingRequestQueue.field_a = ByteArrayPoolSupport.field_b;
             SpriteBase.field_i = param3;
             ThemedButtonRenderer.field_u = param6;
             ol.field_a = param5;

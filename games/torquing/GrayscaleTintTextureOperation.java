@@ -67,10 +67,10 @@ final class GrayscaleTintTextureOperation extends TextureOperation {
                 if (var5 <= 0) {
                   return null;
                 }
-                stackIn_34_0 = cc.field_b;
+                stackIn_34_0 = LevelFileLoadState.field_b;
                 return stackIn_34_0;
               }
-              stackIn_18_0 = cc.field_b;
+              stackIn_18_0 = LevelFileLoadState.field_b;
               return stackIn_18_0;
             }
             stackIn_13_0 = GameKeyHandler.field_b;

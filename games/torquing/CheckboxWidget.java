@@ -97,7 +97,7 @@ final class CheckboxWidget extends InteractiveWidget {
     private CheckboxWidget(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
-          this.renderer = ah.field_c.field_i;
+          this.renderer = IncomingPacketSupport.field_c.field_i;
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "ok.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -139,9 +139,9 @@ final class CheckboxWidget extends InteractiveWidget {
     }
 
     private CheckboxWidget(String param0, WidgetEventListener param1) {
-        this(param0, ah.field_c.field_k, param1);
+        this(param0, IncomingPacketSupport.field_c.field_k, param1);
         try {
-          this.renderer = ah.field_c.field_i;
+          this.renderer = IncomingPacketSupport.field_c.field_i;
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "ok.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

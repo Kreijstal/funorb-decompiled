@@ -175,7 +175,7 @@ final class DirectionalLightingTextureOperation extends TextureOperation {
         Sprite var4 = null;
         int var5 = Torquing.field_u;
         int var1 = PasswordValidator.field_o[0] * MenuScreenState.field_b[0];
-        byte[] var2 = pn.field_b[0];
+        byte[] var2 = SpriteAlphaBuffers.field_b[0];
         int[] var3 = new int[var1];
         Sprite var4Lifetime1;
         for (var4_int = 0; var1 > var4_int; var4_int++) {

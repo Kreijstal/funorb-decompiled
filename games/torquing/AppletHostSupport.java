@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lp {
+final class AppletHostSupport {
     static DraggableWidgetContainer field_d;
     static boolean[] field_e;
     static int[] field_g;
@@ -10,7 +10,7 @@ final class lp {
     static boolean field_f;
     static int field_b;
 
-    final static java.awt.Container b(int param0) {
+    final static java.awt.Container getActiveCanvasHost(int param0) {
         if (null != TextureMetadata.field_b) {
           return (java.awt.Container) ((Object) TextureMetadata.field_b);
         }
@@ -76,24 +76,24 @@ final class lp {
         }
     }
 
-    final static int[] a(int param0, boolean param1, int param2) {
-        int var3 = ah.sampleFixedPointSine((byte) 127, param0);
+    final static int[] createPitchYawTransform(int param0, boolean param1, int param2) {
+        int var3 = IncomingPacketSupport.sampleFixedPointSine((byte) 127, param0);
         int var4 = SocketConnector.b(2048, param0);
-        int var5 = ah.sampleFixedPointSine((byte) 127, param2);
+        int var5 = IncomingPacketSupport.sampleFixedPointSine((byte) 127, param2);
         int var6 = SocketConnector.b(2048, param2);
         int var7 = (int)((long)var3 * (long)var5 >> 16);
         int var8 = (int)((long)var3 * (long)var6 >> 16);
         if (param1) {
-          lp.b(25);
+          AppletHostSupport.getActiveCanvasHost(25);
         }
         int var9 = (int)((long)var5 * (long)var4 >> 16);
         int var10 = (int)((long)var6 * (long)var4 >> 16);
         return new int[]{0, 0, 0, var6, 0, var5, var7, var4, -var8, -var9, var3, var10};
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 != 0) {
-          lp.b(67);
+          AppletHostSupport.getActiveCanvasHost(67);
         }
         field_e = null;
         field_a = null;

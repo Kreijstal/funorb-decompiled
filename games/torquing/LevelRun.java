@@ -154,7 +154,7 @@ final class LevelRun {
         try {
           var10 = new LevelCompletionUpdate(0, this.field_L, this.field_N, this.field_S, this.field_F, this.field_G);
           if (!UnderlinedTextRenderer.isGuestSession((byte) 77)) {
-            le.queueLevelCompletionUpdate((byte) 83, 5, var10);
+            IntroLogoMeshLoader.queueLevelCompletionUpdate((byte) 83, 5, var10);
           } else {
             ArchiveSourceManager.field_l.addFirst((byte) 54, var10);
           }
@@ -248,8 +248,8 @@ final class LevelRun {
               }
             }
           }
-          dd.field_d = dd.field_d | this.field_z;
-          if (dd.field_d == 255) {
+          MeshVertexNormal.field_d = MeshVertexNormal.field_d | this.field_z;
+          if (MeshVertexNormal.field_d == 255) {
             if (!FramedPanelLayer.a(-22426, 0)) {
               this.awardAchievement(15, (byte) 30, 240);
             } else {
@@ -818,11 +818,11 @@ final class LevelRun {
             LevelRun.createIndexedSpriteLayer((IndexedSprite) null, 34);
           }
           var4_int = 1 << param0;
-          if ((var4_int & fa.field_b) != 0) {
+          if ((var4_int & AchievementUnlockState.field_b) != 0) {
             return;
           }
           SocketConnector.field_f = SocketConnector.field_f | var4_int;
-          fa.field_b = fa.field_b | var4_int;
+          AchievementUnlockState.field_b = AchievementUnlockState.field_b | var4_int;
           this.field_B.addFirst((byte) 54, new AchievementUnlockEvent(param0));
           if (!this.field_t) {
             var5 = new AchievementProgressUpdate(param0, param2, this.field_N, this.field_S, this.field_F, this.field_G);
@@ -997,17 +997,17 @@ final class LevelRun {
             DiagonalTileMaskTextureOperation.field_w.drawWithOpacity(-DiagonalTileMaskTextureOperation.field_w.field_s + 640, 0, 162);
             var3_ref_String = NormalMapTextureOperation.a(this.field_k, (byte) -119);
             if (this.field_d != AccountTextFieldRenderer.field_q) {
-              dd.field_c.drawRightAligned(var3_ref_String, 628, 23, 16711680, -1);
+              MeshVertexNormal.field_c.drawRightAligned(var3_ref_String, 628, 23, 16711680, -1);
               if (10000 > this.field_k &&
                 !this.field_J) {
                 if (this.field_v == 0) {
-                  dd.field_c.drawCentred(var3_ref_String, 344, 262, 16711680, -1);
+                  MeshVertexNormal.field_c.drawCentred(var3_ref_String, 344, 262, 16711680, -1);
                 } else {
-                  dd.field_c.drawCentred(var3_ref_String, 258, 224, 16711680, -1);
+                  MeshVertexNormal.field_c.drawCentred(var3_ref_String, 258, 224, 16711680, -1);
                 }
               }
             }
-            stackIn_60_0 = dd.field_c;
+            stackIn_60_0 = MeshVertexNormal.field_c;
             stackIn_60_1 = Integer.toString(Math.abs(this.field_U));
             stackIn_60_2 = 628;
             stackIn_60_3 = 67;
@@ -1021,7 +1021,7 @@ final class LevelRun {
             var5_intLifetime2 = 528;
             while (8 > var4Lifetime2) {
               boolean decompiledFrameRemainder0 = true;
-              if ((dd.field_d >> var4Lifetime2 & 1) == 0 && ((1 & this.field_z >> var4Lifetime2) == 0 ||
+              if ((MeshVertexNormal.field_d >> var4Lifetime2 & 1) == 0 && ((1 & this.field_z >> var4Lifetime2) == 0 ||
                 this.field_k % 1000 >= 500)) {
                 SoftwareRasterizer.fillRectangleAlpha(var5_intLifetime2, 118, RandomAccessCacheFile.field_c[var4Lifetime2].field_w, RandomAccessCacheFile.field_c[var4Lifetime2].field_u, 16777215, 118);
                 RandomAccessCacheFile.field_c[var4Lifetime2 + 8].drawWithOpacity(var5_intLifetime2, 118, 81);
@@ -1039,7 +1039,7 @@ final class LevelRun {
             if (this.field_w) {
               FramedPanelLayer.field_f.draw(553, 143);
             }
-            dd.field_c.drawString(this.field_T, 538, 102, 16711680, -1);
+            MeshVertexNormal.field_c.drawString(this.field_T, 538, 102, 16711680, -1);
           }
           if (this.field_r > 0) {
             var3Lifetime2 = (this.field_r - 1) / 1000;
@@ -1651,7 +1651,7 @@ final class LevelRun {
         try {
           this.field_o = 50456792;
           this.field_A = param0;
-          dd.field_d = 0;
+          MeshVertexNormal.field_d = 0;
           SocketConnector.field_f = 0;
           this.field_M = -1046390103;
           this.field_G = this.field_G + (param1 + (param1 << 6));

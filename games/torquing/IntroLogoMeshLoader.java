@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class le {
+final class IntroLogoMeshLoader {
     final static void loadIntroLogoMeshes(int param0, ResourceArchive param1) {
         int var3 = 0;
         int var4 = 0;
@@ -33,7 +33,7 @@ final class le {
           var11.endBitAccess(-128);
           if (param0 != 6) {
             var8 = (LevelCompletionUpdate) null;
-            le.queueLevelCompletionUpdate((byte) -43, -40, (LevelCompletionUpdate) null);
+            IntroLogoMeshLoader.queueLevelCompletionUpdate((byte) -43, -40, (LevelCompletionUpdate) null);
           }
           var10 = 0;
           var4Lifetime1 = var10;

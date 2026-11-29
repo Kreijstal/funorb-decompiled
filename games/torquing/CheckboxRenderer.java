@@ -150,16 +150,16 @@ final class CheckboxRenderer implements WidgetRenderer {
                     if (var27 != 1) {
                       if (2 != var27) {
                         if (var27 == 3) {
-                          var24 = dj.a(param6, param8, var26_int, var30, var26_int, var25, var25, param5, var26_int, 1, var26_int);
+                          var24 = MeshTextureMappingSupport.findOrAddTextureTriangle(param6, param8, var26_int, var30, var26_int, var25, var25, param5, var26_int, 1, var26_int);
                         }
                       } else {
-                        var24 = dj.a(param6, param8, var25, var30, var26_int, var25, var26_int, param5, var26_int, 1, var25);
+                        var24 = MeshTextureMappingSupport.findOrAddTextureTriangle(param6, param8, var25, var30, var26_int, var25, var26_int, param5, var26_int, 1, var25);
                       }
                     } else {
-                      var24 = dj.a(param6, param8, var26_int, var30, var25, var26_int, var25, param5, var25, 1, var26_int);
+                      var24 = MeshTextureMappingSupport.findOrAddTextureTriangle(param6, param8, var26_int, var30, var25, var26_int, var25, param5, var25, 1, var26_int);
                     }
                   } else {
-                    var24 = dj.a(param6, param8, var25, var30, var25, var26_int, var26_int, param5, var25, 1, var25);
+                    var24 = MeshTextureMappingSupport.findOrAddTextureTriangle(param6, param8, var25, var30, var25, var26_int, var26_int, param5, var25, 1, var25);
                   }
                 }
                 ReflectionCheckRequest.a(param9, -27226, 1);

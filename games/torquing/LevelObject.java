@@ -264,7 +264,7 @@ final class LevelObject extends LevelEntity {
               } else {
                 if (var9 == 4) {
                   param0.enableSpikes((byte) 122);
-                  param0.field_e.addFirst((byte) 54, new FloatingLevelText(gi.field_b, var7, var8, 3));
+                  param0.field_e.addFirst((byte) 54, new FloatingLevelText(MeshScalingSupport.field_b, var7, var8, 3));
                   DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[9]);
                 } else {
                   if (var9 == 5) {
@@ -303,7 +303,7 @@ final class LevelObject extends LevelEntity {
                               return;
                             }
                             param0.addRunScore((byte) 113, 1000);
-                            param0.field_e.addFirst((byte) 54, new FloatingLevelText(nc.field_c, var7, var8, 3));
+                            param0.field_e.addFirst((byte) 54, new FloatingLevelText(ScrollingCircleRenderer.field_c, var7, var8, 3));
                             param0.setPlayerModel((byte) -68, MouseWheelInput.field_c[this.field_r], 1092, 72);
                             param0.field_i = MouseWheelInput.field_c[this.field_r];
                             param0.field_z = param0.field_z | 1 << param0.field_d.id;

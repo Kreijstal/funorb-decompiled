@@ -101,7 +101,7 @@ final class VertexMesh {
     }
 
     final static String d(byte param0) {
-        if (bh.field_a == ByteArrayPoolSupport.field_b) {
+        if (RankingRequestQueue.field_a == ByteArrayPoolSupport.field_b) {
           return ol.field_a;
         }
         if (!LevelCompletionUpdate.field_q.isComplete(484)) {

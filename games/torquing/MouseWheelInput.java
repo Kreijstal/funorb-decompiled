@@ -93,10 +93,10 @@ abstract class MouseWheelInput {
 
     final static k[] c(int param0) {
         if (param0 == 0) {
-          return new k[]{SocketJs5Transport.field_t, NanoFrameTimer.field_k, cc.field_a, Js5Transport.field_p, eo.field_b, ActiveSampleStreamNode.field_k, ValidatedTextField.field_L, DiskArchiveRequest.field_z, AccountIdentifierState.field_d, LevelCompletionUpdate.field_r, HighscoreRetrySupport.field_a, aq.field_a, ip.field_a, ShapeRasterState.field_f};
+          return new k[]{SocketJs5Transport.field_t, NanoFrameTimer.field_k, LevelFileLoadState.field_a, Js5Transport.field_p, eo.field_b, ActiveSampleStreamNode.field_k, ValidatedTextField.field_L, DiskArchiveRequest.field_z, AccountIdentifierState.field_d, LevelCompletionUpdate.field_r, HighscoreRetrySupport.field_a, aq.field_a, ip.field_a, ShapeRasterState.field_f};
         }
         field_d = -64;
-        return new k[]{SocketJs5Transport.field_t, NanoFrameTimer.field_k, cc.field_a, Js5Transport.field_p, eo.field_b, ActiveSampleStreamNode.field_k, ValidatedTextField.field_L, DiskArchiveRequest.field_z, AccountIdentifierState.field_d, LevelCompletionUpdate.field_r, HighscoreRetrySupport.field_a, aq.field_a, ip.field_a, ShapeRasterState.field_f};
+        return new k[]{SocketJs5Transport.field_t, NanoFrameTimer.field_k, LevelFileLoadState.field_a, Js5Transport.field_p, eo.field_b, ActiveSampleStreamNode.field_k, ValidatedTextField.field_L, DiskArchiveRequest.field_z, AccountIdentifierState.field_d, LevelCompletionUpdate.field_r, HighscoreRetrySupport.field_a, aq.field_a, ip.field_a, ShapeRasterState.field_f};
     }
 
     abstract void attach(byte param0, java.awt.Component param1);

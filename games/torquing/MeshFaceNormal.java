@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bl {
+final class MeshFaceNormal {
     static int field_d;
     int field_c;
     int field_f;

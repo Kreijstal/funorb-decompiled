@@ -287,7 +287,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         this.field_db.setColours(4210752, 2121792, (byte) 125);
         if (param0 == -20041) {
           var2 = new DialogMessagePane(this, this.field_cb, Model.field_j);
-          var2.addActionButton(pn.field_c, 5177, 15);
+          var2.addActionButton(SpriteAlphaBuffers.field_c, 5177, 15);
           this.replaceContent(var2, 33);
           return;
         }

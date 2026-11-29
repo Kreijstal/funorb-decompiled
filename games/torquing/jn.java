@@ -8,9 +8,9 @@ final class jn {
     static String field_d;
 
     final static void a(int param0, int param1, int param2) {
-        if (null == uk.field_a ||
-          !(param2 <= uk.field_a.length)) {
-          uk.field_a = new int[2 * param2];
+        if (null == SecondaryNodeHashTable.field_a ||
+          !(param2 <= SecondaryNodeHashTable.field_a.length)) {
+          SecondaryNodeHashTable.field_a = new int[2 * param2];
         }
         if (AccountNameAvailabilityValidator.field_o == null ||
           !(param2 <= AccountNameAvailabilityValidator.field_o.length)) {
@@ -35,9 +35,9 @@ final class jn {
           !(param2 <= ji.field_a.length)) {
           ji.field_a = new int[param2 * 2];
         }
-        if (lp.field_g == null ||
-          !(param2 + param0 <= lp.field_g.length)) {
-          lp.field_g = new int[2 * (param2 + param0)];
+        if (AppletHostSupport.field_g == null ||
+          !(param2 + param0 <= AppletHostSupport.field_g.length)) {
+          AppletHostSupport.field_g = new int[2 * (param2 + param0)];
         }
         if (null == TileTextureOperation.field_s ||
           !(param2 <= TileTextureOperation.field_s.length)) {
@@ -143,7 +143,7 @@ final class jn {
               var5 = TooltipPanel.field_c;
             } else {
               if (var4 != DottedFocusRenderer.field_g.field_g) {
-                var5 = cc.field_c;
+                var5 = LevelFileLoadState.field_c;
               } else {
                 var5 = TriangleContactSupport.field_l;
               }

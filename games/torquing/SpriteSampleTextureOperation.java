@@ -83,11 +83,11 @@ class SpriteSampleTextureOperation extends TextureOperation {
           }
           return DelegatingCanvas.field_b;
         }
-        if (!lp.field_a.ensureIndexLoaded(-12749)) {
+        if (!AppletHostSupport.field_a.ensureIndexLoaded(-12749)) {
           return ArchiveSourceManager.field_i;
         }
-        if (!lp.field_a.tryLoadGroupByName(true, "commonui")) {
-          return MenuSelectionInput.field_d + " - " + lp.field_a.getGroupLoadPercentByName((byte) 102, "commonui") + "%";
+        if (!AppletHostSupport.field_a.tryLoadGroupByName(true, "commonui")) {
+          return MenuSelectionInput.field_d + " - " + AppletHostSupport.field_a.getGroupLoadPercentByName((byte) 102, "commonui") + "%";
         }
         if (param0 > -93) {
           field_t = (String) null;

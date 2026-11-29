@@ -247,7 +247,7 @@ final class ArchiveConnectionSupport {
         EmailAvailabilityRequest.field_a = null;
         RandomLineTextureOperation.field_x = null;
         var2 = LevelObject.field_u;
-        LevelObject.field_u = gi.field_c;
+        LevelObject.field_u = MeshScalingSupport.field_c;
         if (param0 == 51) {
           ArchiveClientState.field_c.field_k = 2;
         } else {
@@ -258,7 +258,7 @@ final class ArchiveConnectionSupport {
           }
         }
         ArchiveClientState.field_c.field_g = ArchiveClientState.field_c.field_g + 1;
-        gi.field_c = var2;
+        MeshScalingSupport.field_c = var2;
         if (param1 >= -27) {
           field_a = (String) null;
         }

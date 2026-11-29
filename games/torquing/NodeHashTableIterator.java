@@ -36,10 +36,10 @@ final class NodeHashTableIterator implements Iterator {
           if (SpriteSheetLoader.field_a == -1 &&
             ConfirmedEmailAvailabilityValidator.field_n == -1) {
             ConfirmedEmailAvailabilityValidator.field_n = k.field_e;
-            SpriteSheetLoader.field_a = n.field_t;
+            SpriteSheetLoader.field_a = NoisePermutationEntry.field_t;
           }
           boolean decompiledFrameRemainder0 = true;
-          lp.field_b = lp.field_b + 1;
+          AppletHostSupport.field_b = AppletHostSupport.field_b + 1;
           if (param0 != null) {
             decompiledFrameRemainder0 = !(param0.equals(SlopeMagnitudeTextureOperation.field_t));
           } else {
@@ -47,8 +47,8 @@ final class NodeHashTableIterator implements Iterator {
           }
           if (decompiledFrameRemainder0) {
             if (!DropTargetWidgetContainer.field_E) {
-              if (lp.field_b >= MatchingFieldValidator.field_l) {
-                stackIn_16_0 = (lp.field_b < TooltipPanel.field_g + MatchingFieldValidator.field_l) ? 1 : 0;
+              if (AppletHostSupport.field_b >= MatchingFieldValidator.field_l) {
+                stackIn_16_0 = (AppletHostSupport.field_b < TooltipPanel.field_g + MatchingFieldValidator.field_l) ? 1 : 0;
               } else {
                 stackIn_16_0 = 0;
               }
@@ -57,15 +57,15 @@ final class NodeHashTableIterator implements Iterator {
             }
             var2_int = stackIn_16_0;
             if (param0 == null) {
-              lp.field_b = 0;
+              AppletHostSupport.field_b = 0;
             } else {
               if (DropTargetWidgetContainer.field_E) {
-                lp.field_b = MatchingFieldValidator.field_l;
+                AppletHostSupport.field_b = MatchingFieldValidator.field_l;
               } else {
                 if (var2_int != 0) {
-                  lp.field_b = MatchingFieldValidator.field_l;
+                  AppletHostSupport.field_b = MatchingFieldValidator.field_l;
                 } else {
-                  lp.field_b = 0;
+                  AppletHostSupport.field_b = 0;
                 }
               }
             }
@@ -81,16 +81,16 @@ final class NodeHashTableIterator implements Iterator {
           }
           SlopeMagnitudeTextureOperation.field_t = param0;
           if (!DropTargetWidgetContainer.field_E &&
-            MatchingFieldValidator.field_l > lp.field_b &&
+            MatchingFieldValidator.field_l > AppletHostSupport.field_b &&
             LoginMethod.field_a) {
             ScaledRectangle.field_i = ConfirmedEmailAvailabilityValidator.field_n;
-            lp.field_b = 0;
+            AppletHostSupport.field_b = 0;
             FrameTimer.field_a = SpriteSheetLoader.field_a;
           }
           if (DropTargetWidgetContainer.field_E &&
-            PacketBuffer.field_m == lp.field_b) {
+            PacketBuffer.field_m == AppletHostSupport.field_b) {
             DropTargetWidgetContainer.field_E = false;
-            lp.field_b = 0;
+            AppletHostSupport.field_b = 0;
           }
           SpriteSheetLoader.field_a = param1;
           ConfirmedEmailAvailabilityValidator.field_n = -1;

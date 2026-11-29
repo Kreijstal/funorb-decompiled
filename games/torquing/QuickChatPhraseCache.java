@@ -9,7 +9,7 @@ final class QuickChatPhraseCache {
     static DiskCacheWorker field_a;
 
     final static void initializeDialogHost(int param0) {
-        ah.field_c = AudioService.a((byte) 35);
+        IncomingPacketSupport.field_c = AudioService.a((byte) 35);
         DialogHostState.field_a = new ModalDialogHost();
         InvertTextureOperation.a(true, (byte) 126, true);
         if (param0 != 1) {

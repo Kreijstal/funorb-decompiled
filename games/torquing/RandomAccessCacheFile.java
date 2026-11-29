@@ -279,7 +279,7 @@ final class RandomAccessCacheFile {
         if (param0 != -16513) {
           RandomAccessCacheFile.a(28, -38, 8, -108, 43, -40, 73);
         }
-        sh.b(0);
+        AccountDialogInput.pollAccountDialogResult(0);
     }
 
     final void seek(int param0, long param1) throws IOException {

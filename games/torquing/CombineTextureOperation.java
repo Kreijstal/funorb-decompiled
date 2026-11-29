@@ -786,7 +786,7 @@ final class CombineTextureOperation extends TextureOperation {
           if (param0 == null) {
             return null;
           }
-          var2 = new CoverageBitmapFont(param0, PacketBuffer.field_o, LabeledWidgetContainer.field_G, MenuScreenState.field_b, PasswordValidator.field_o, SelectiveColorScaleTextureOperation.field_y, pn.field_b);
+          var2 = new CoverageBitmapFont(param0, PacketBuffer.field_o, LabeledWidgetContainer.field_G, MenuScreenState.field_b, PasswordValidator.field_o, SelectiveColorScaleTextureOperation.field_y, SpriteAlphaBuffers.field_b);
           if (param1 != 7028) {
             CombineTextureOperation.a(false);
           }

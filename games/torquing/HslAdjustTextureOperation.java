@@ -154,8 +154,8 @@ final class HslAdjustTextureOperation extends TextureOperation {
             ke.field_c = ke.field_c + 1;
           }
           var2_int = -1;
-          if (nc.field_d != null) {
-            var2_int = nc.field_d.length;
+          if (ScrollingCircleRenderer.field_d != null) {
+            var2_int = ScrollingCircleRenderer.field_d.length;
           } else {
             if (ModalDialogHost.field_H != null) {
               var2_int = ModalDialogHost.field_H.length;
@@ -165,14 +165,14 @@ final class HslAdjustTextureOperation extends TextureOperation {
             boolean decompiledFrameRemainder0 = true;
             if (RangeRemapTextureOperation.field_t < CachedTextureProvider.field_q) {
               RangeRemapTextureOperation.field_t = RangeRemapTextureOperation.field_t + 1;
-              if (RangeRemapTextureOperation.field_t > CachedTextureProvider.field_j && (nc.field_d == null ||
-                null == nc.field_d[AccountIdentifierState.field_a])) {
+              if (RangeRemapTextureOperation.field_t > CachedTextureProvider.field_j && (ScrollingCircleRenderer.field_d == null ||
+                null == ScrollingCircleRenderer.field_d[AccountIdentifierState.field_a])) {
                 RangeRemapTextureOperation.field_t = RangeRemapTextureOperation.field_t - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
                 if (RangeRemapTextureOperation.field_t >= CachedTextureProvider.field_q &&
-                  null == nc.field_d[(1 + AccountIdentifierState.field_a) % var2_int]) {
+                  null == ScrollingCircleRenderer.field_d[(1 + AccountIdentifierState.field_a) % var2_int]) {
                   RangeRemapTextureOperation.field_t = RangeRemapTextureOperation.field_t - 1;
                 }
               }
@@ -222,12 +222,12 @@ final class HslAdjustTextureOperation extends TextureOperation {
               CachedTextureProvider.field_j < RangeRemapTextureOperation.field_t &&
               k.field_e > var3 &&
               var3 + StandardContentDialog.field_db.field_t > k.field_e) {
-              if (269 - StandardContentDialog.field_db.field_s < n.field_t &&
-                n.field_t < 269) {
+              if (269 - StandardContentDialog.field_db.field_s < NoisePermutationEntry.field_t &&
+                NoisePermutationEntry.field_t < 269) {
                 RangeRemapTextureOperation.field_t = CachedTextureProvider.field_j;
               }
-              if (586 < n.field_t &&
-                n.field_t < 586 + StandardContentDialog.field_db.field_s) {
+              if (586 < NoisePermutationEntry.field_t &&
+                NoisePermutationEntry.field_t < 586 + StandardContentDialog.field_db.field_s) {
                 RangeRemapTextureOperation.field_t = CachedTextureProvider.field_j;
               }
             }
@@ -235,7 +235,7 @@ final class HslAdjustTextureOperation extends TextureOperation {
           if (!param1) {
             return 0;
           }
-          WavePatternTextureOperation.field_s.updatePointerSelection(true, n.a(n.field_t, false, k.field_e), n.a(NormalMapTextureOperation.field_s, false, IntrusiveDequeCursor.field_c));
+          WavePatternTextureOperation.field_s.updatePointerSelection(true, NoisePermutationEntry.findMembershipButtonAtPoint(NoisePermutationEntry.field_t, false, k.field_e), NoisePermutationEntry.findMembershipButtonAtPoint(NormalMapTextureOperation.field_s, false, IntrusiveDequeCursor.field_c));
           if (WavePatternTextureOperation.field_s.isClickOrConfirmRequested((byte) -60)) {
             if (WavePatternTextureOperation.field_s.field_g == 0) {
               stackIn_63_0 = 3;

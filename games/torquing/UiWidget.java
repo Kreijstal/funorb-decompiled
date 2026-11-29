@@ -77,7 +77,7 @@ class UiWidget extends IntrusiveNode {
           if (param0) {
             if (0 != AccountIdentifierState.field_g &&
               var5_int != 0) {
-              this.handleWheel(AccountIdentifierState.field_g, param3, param2, n.field_t, this, param1, k.field_e);
+              this.handleWheel(AccountIdentifierState.field_g, param3, param2, NoisePermutationEntry.field_t, this, param1, k.field_e);
             }
             if (0 != DualLinkNode.field_o) {
               if (!this.pointerPressed(DualLinkNode.field_o, param1, param2, IntrusiveDequeCursor.field_c, NormalMapTextureOperation.field_s, this, (byte) 73)) {
@@ -93,13 +93,13 @@ class UiWidget extends IntrusiveNode {
             }
             if ((MouseInputHandler.field_d == 0) &&
               (WidgetVisualStyle.field_b != 0)) {
-              this.pointerReleased(param2, param1, n.field_t, (byte) 111, this, k.field_e);
-              var6 = lp.field_d;
+              this.pointerReleased(param2, param1, NoisePermutationEntry.field_t, (byte) 111, this, k.field_e);
+              var6 = AppletHostSupport.field_d;
               if (var6 != null) {
                 if (var6.listener instanceof WidgetDropListener) {
                   ((WidgetDropListener) (var6.listener)).widgetDropped(3139, var6, (DropTargetWidgetContainer) null);
                 }
-                lp.field_d = null;
+                AppletHostSupport.field_d = null;
               }
               if ((var7 != 0) && (var5_int != 0 &&
                 DualLinkNode.field_o != 0)) {
@@ -335,7 +335,7 @@ class UiWidget extends IntrusiveNode {
           FrameTimer.field_a = -1;
           int var1_int = -127 % ((param0 - 73) / 47);
           ScaledRectangle.field_i = -1;
-          lp.field_b = 0;
+          AppletHostSupport.field_b = 0;
           SlopeMagnitudeTextureOperation.field_t = null;
           DropTargetWidgetContainer.field_E = false;
         } catch (RuntimeException runtimeException) {
@@ -368,7 +368,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           var6 = -42 % ((param0 + 28) / 43);
-          var5_int = this.containsPointer(k.field_e, n.field_t, param3, param2, 72) ? 1 : 0;
+          var5_int = this.containsPointer(k.field_e, NoisePermutationEntry.field_t, param3, param2, 72) ? 1 : 0;
           stackIn_4_0 = (this.field_s) ? 0 : 1;
           if (stackIn_4_0 == var5_int) {
             this.field_s = var5_int != 0;
@@ -530,7 +530,7 @@ class UiWidget extends IntrusiveNode {
     }
 
     UiWidget(String param0, WidgetEventListener param1) {
-        this(param0, ah.field_c.field_n, param1);
+        this(param0, IncomingPacketSupport.field_c.field_n, param1);
     }
 
     int getMaximumRenderLayer(byte param0) {
@@ -659,7 +659,7 @@ class UiWidget extends IntrusiveNode {
           }
           var5 = ShadowMaskContribution.getHoveredControlTooltip(0);
           if (null != var5) {
-            ah.field_c.drawTooltip(FrameTimer.field_a, var5, ScaledRectangle.field_i, 105);
+            IncomingPacketSupport.field_c.drawTooltip(FrameTimer.field_a, var5, ScaledRectangle.field_i, 105);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

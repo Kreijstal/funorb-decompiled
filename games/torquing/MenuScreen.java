@@ -156,9 +156,9 @@ final class MenuScreen {
                 if (this.field_a.field_k &&
                   var21 != var18 &&
                   var21 <= var19 &&
-                  n.field_t >= -3 + var20 &&
+                  NoisePermutationEntry.field_t >= -3 + var20 &&
                   k.field_e >= (-2 + param1) &&
-                  n.field_t < (FullscreenStatusDialog.field_N.charWidth((char)(49 + var21)) + (var20 + 3)) &&
+                  NoisePermutationEntry.field_t < (FullscreenStatusDialog.field_N.charWidth((char)(49 + var21)) + (var20 + 3)) &&
                   k.field_e < (24 + FullscreenStatusDialog.field_N.field_t + (param1 + 6))) {
                   this.drawHighlightedRoundedPanel(15000804, -3 + var20, 11184810, 82, 8 + (FullscreenStatusDialog.field_N.field_t + 24), 6 + FullscreenStatusDialog.field_N.charWidth((char)(var21 + 49)), 1052688, param1 - 2);
                 } else if (~var21 != ~var18 &&
@@ -214,10 +214,10 @@ final class MenuScreen {
               }
               if (this.field_a.field_k &&
                 param0 &&
-                n.field_t >= var13 &&
+                NoisePermutationEntry.field_t >= var13 &&
                 param1 <= k.field_e &&
                 k.field_e < (var14 + param1) &&
-                n.field_t < (MatchingFieldValidator.field_m.stringWidth(GrowableIntArray.field_d[var15]) + var13)) {
+                NoisePermutationEntry.field_t < (MatchingFieldValidator.field_m.stringWidth(GrowableIntArray.field_d[var15]) + var13)) {
                 var16 = 9;
               }
               var17 = MatchingFieldValidator.field_m.stringWidth(GrowableIntArray.field_d[var15]);
@@ -293,9 +293,9 @@ final class MenuScreen {
             if (var13 != var16) {
               if (!this.field_a.field_k ||
                 var14 < var16 ||
-                !(n.field_t >= (var15 - 3)) ||
+                !(NoisePermutationEntry.field_t >= (var15 - 3)) ||
                 !((-3 + param1) <= k.field_e) ||
-                !(n.field_t < (var15 + var17_ref_t.field_s + 3)) ||
+                !(NoisePermutationEntry.field_t < (var15 + var17_ref_t.field_s + 3)) ||
                 !(3 + (var17_ref_t.field_u + param1) > k.field_e)) {
                 if (var14 >= var16) {
                   this.drawHighlightedRoundedPanel(14211288, var15 - 3, 8947848, 111, var17_ref_t.field_u + 6, 6 + var17_ref_t.field_s, 8947848, -3 + param1);
@@ -334,7 +334,7 @@ final class MenuScreen {
         }
         boolean decompiledSharedTail0 = (var9 != null);
         if (!decompiledSharedTail0) {
-          var14_ref_t = dj.field_a[Model.field_p[var8]];
+          var14_ref_t = MeshTextureMappingSupport.field_a[Model.field_p[var8]];
           stackIn_130_0 = var14_ref_t;
           stackIn_130_1 = var13;
           stackIn_130_2 = param1;
@@ -508,8 +508,8 @@ final class MenuScreen {
             }
           }
         }
-        if ((decompiledFrameRemainder0) && (decompiledFrameCompleted1) && (param2 > -8 + lp.field_c &&
-          param2 < MatchingFieldValidator.field_m.field_x + lp.field_c + 8)) {
+        if ((decompiledFrameRemainder0) && (decompiledFrameCompleted1) && (param2 > -8 + AppletHostSupport.field_c &&
+          param2 < MatchingFieldValidator.field_m.field_x + AppletHostSupport.field_c + 8)) {
           if ((InvertTextureOperation.field_v - 8) < param0 &&
             InvertTextureOperation.field_v + FullscreenStatusDialog.field_N.charWidth('<') > param0) {
             return -1;
@@ -563,7 +563,7 @@ final class MenuScreen {
                     }
                   } else {
                     var12Lifetime1 = Model.field_p[ThemedButtonRenderer.field_q[this.field_h][var9Lifetime1]];
-                    var13 = dj.field_a[var12Lifetime1];
+                    var13 = MeshTextureMappingSupport.field_a[var12Lifetime1];
                     if (param0 < (var8Lifetime1Lifetime1 + var13.field_v)) {
                       return -1;
                     }
@@ -714,7 +714,7 @@ final class MenuScreen {
           var3 = 2;
         }
         if (this.field_h != 11) {
-          this.field_a.initializeSelection(this.findOptionAt(n.field_t, 126, k.field_e), (byte) 83, param1, var3);
+          this.field_a.initializeSelection(this.findOptionAt(NoisePermutationEntry.field_t, 126, k.field_e), (byte) 83, param1, var3);
         }
         this.field_i = 0;
         this.field_e = -1;
@@ -791,8 +791,8 @@ final class MenuScreen {
         do {
           if (!(var8.field_y > var9)) {
             IntArrayReadRequest.field_j = var7.getViewPresetIndex(false);
-            VectorMath3D.buildFixedPointRotation(ne.field_a, AccountNameAvailabilityValidator.field_m[IntArrayReadRequest.field_j]);
-            ResizableModalDialog.field_L.copyPositionTo(true, ne.field_a);
+            VectorMath3D.buildFixedPointRotation(HuffmanDecoder.field_a, AccountNameAvailabilityValidator.field_m[IntArrayReadRequest.field_j]);
+            ResizableModalDialog.field_L.copyPositionTo(true, HuffmanDecoder.field_a);
             var9 = ArchiveLoadProgress.field_j[IntArrayReadRequest.field_j][0];
             var10 = ArchiveLoadProgress.field_j[IntArrayReadRequest.field_j][1];
             break;
@@ -801,12 +801,12 @@ final class MenuScreen {
           var9++;
         } while (var16 == 0);
         var11 = ArchiveLoadProgress.field_j[IntArrayReadRequest.field_j][2];
-        ne.field_a[1] = ne.field_a[1] + (ne.field_a[10] * var11 + (ne.field_a[7] * var10 + var9 * ne.field_a[4]) >> 16);
-        ne.field_a[0] = ne.field_a[0] + (ne.field_a[9] * var11 + ne.field_a[3] * var9 + ne.field_a[6] * var10 >> 16);
-        ne.field_a[2] = ne.field_a[2] + (ne.field_a[11] * var11 + (var10 * ne.field_a[8] + var9 * ne.field_a[5]) >> 16);
-        ne.field_a[10] = ne.field_a[10] << 2;
-        ne.field_a[11] = ne.field_a[11] << 2;
-        ne.field_a[9] = ne.field_a[9] << 2;
+        HuffmanDecoder.field_a[1] = HuffmanDecoder.field_a[1] + (HuffmanDecoder.field_a[10] * var11 + (HuffmanDecoder.field_a[7] * var10 + var9 * HuffmanDecoder.field_a[4]) >> 16);
+        HuffmanDecoder.field_a[0] = HuffmanDecoder.field_a[0] + (HuffmanDecoder.field_a[9] * var11 + HuffmanDecoder.field_a[3] * var9 + HuffmanDecoder.field_a[6] * var10 >> 16);
+        HuffmanDecoder.field_a[2] = HuffmanDecoder.field_a[2] + (HuffmanDecoder.field_a[11] * var11 + (var10 * HuffmanDecoder.field_a[8] + var9 * HuffmanDecoder.field_a[5]) >> 16);
+        HuffmanDecoder.field_a[10] = HuffmanDecoder.field_a[10] << 2;
+        HuffmanDecoder.field_a[11] = HuffmanDecoder.field_a[11] << 2;
+        HuffmanDecoder.field_a[9] = HuffmanDecoder.field_a[9] << 2;
         ResizableModalDialog.field_L.refreshShadowCasterShape(1);
         SoftwareRasterizer.setClip(0, 0, 160, 120);
         var12 = LevelWorldIndex.field_a[param1];
@@ -820,7 +820,7 @@ final class MenuScreen {
           ChatMessage.field_h[var12].drawScaled(0, 0, 160, 120);
         }
         TriangleRasterizer.setClip(0, 0, 160, 120);
-        var8.renderScene(ne.field_a);
+        var8.renderScene(HuffmanDecoder.field_a);
         if (var7.field_k != null) {
           var18 = var7.field_k;
           var14 = 0;
@@ -883,8 +883,8 @@ final class MenuScreen {
         if ((this.field_h == 2 ||
           this.field_h == 3) &&
           (decompiledFrameRemainder0 = (1 == DualLinkNode.field_o)) &&
-          (decompiledFrameRemainder0 = !(IntrusiveDequeCursor.field_c <= -8 + lp.field_c)) &&
-          (decompiledFrameRemainder0 = !((8 + (MatchingFieldValidator.field_m.field_x + lp.field_c)) <= IntrusiveDequeCursor.field_c))) {
+          (decompiledFrameRemainder0 = !(IntrusiveDequeCursor.field_c <= -8 + AppletHostSupport.field_c)) &&
+          (decompiledFrameRemainder0 = !((8 + (MatchingFieldValidator.field_m.field_x + AppletHostSupport.field_c)) <= IntrusiveDequeCursor.field_c))) {
           if ((!((-8 + InvertTextureOperation.field_v) < NormalMapTextureOperation.field_s) ||
             !(NormalMapTextureOperation.field_s < (InvertTextureOperation.field_v + FullscreenStatusDialog.field_N.charWidth('<')))) &&
             (decompiledFrameRemainder0 = !(-8 + ClientMusicState.field_f >= NormalMapTextureOperation.field_s)) &&
@@ -981,7 +981,7 @@ final class MenuScreen {
           this.field_j = NormalMapTextureOperation.field_s;
           this.field_b = IntrusiveDequeCursor.field_c;
         }
-        this.field_a.updatePointerSelection(true, this.findOptionAt(n.field_t, 88, k.field_e), this.findOptionAt(NormalMapTextureOperation.field_s, 126, IntrusiveDequeCursor.field_c));
+        this.field_a.updatePointerSelection(true, this.findOptionAt(NoisePermutationEntry.field_t, 88, k.field_e), this.findOptionAt(NormalMapTextureOperation.field_s, 126, IntrusiveDequeCursor.field_c));
         if (param0 != 60) {
           return;
         }
@@ -1067,7 +1067,7 @@ final class MenuScreen {
             this.field_h == 2)) {
             ClientMusicState.field_f = -2147483648;
             InvertTextureOperation.field_v = -2147483648;
-            lp.field_c = -2147483648;
+            AppletHostSupport.field_c = -2147483648;
             decompiledFrameRemainder0 = (var8 == 0);
           }
           if (decompiledFrameRemainder0) {
@@ -1125,13 +1125,13 @@ final class MenuScreen {
                 while (var5 < 8) {
                   var6_ref_t = ArchiveLoadStage.field_b[var5];
                   stackIn_71_0 = var4 - 3;
-                  stackIn_71_1 = n.field_t;
+                  stackIn_71_1 = NoisePermutationEntry.field_t;
                   if (var8 != 0) {
                     decompiledFrameCompleted1 = false;
                     break;
                   }
                   if (stackIn_71_0 <= stackIn_71_1 &&
-                    n.field_t < 3 + var6_ref_t.field_s + var4) {
+                    NoisePermutationEntry.field_t < 3 + var6_ref_t.field_s + var4) {
                     var3 = var5;
                   }
                   var4 = var4 + (10 + var6_ref_t.field_s);
@@ -1150,14 +1150,14 @@ final class MenuScreen {
                 var6 = 168;
                 var7 = 0;
                 while (var5 > var7) {
-                  stackIn_81_0 = ~n.field_t;
+                  stackIn_81_0 = ~NoisePermutationEntry.field_t;
                   stackIn_81_1 = ~(var6 - 3);
                   if (var8 != 0) {
                     decompiledFrameCompleted0 = false;
                     break;
                   }
                   if (stackIn_81_0 <= stackIn_81_1 &&
-                    n.field_t < var6 + (FullscreenStatusDialog.field_N.charWidth((char)(var7 + 49)) + 3)) {
+                    NoisePermutationEntry.field_t < var6 + (FullscreenStatusDialog.field_N.charWidth((char)(var7 + 49)) + 3)) {
                     var3 = var7 + 10;
                   }
                   var6 += 40;
@@ -1226,7 +1226,7 @@ final class MenuScreen {
           this.drawMenuOption(false, 21, -18, 62);
         }
         if (!param0) {
-          stackIn_5_0 = fa.field_b;
+          stackIn_5_0 = AchievementUnlockState.field_b;
         } else {
           stackIn_5_0 = SocketConnector.field_f;
         }
@@ -1289,8 +1289,8 @@ final class MenuScreen {
                 }
               }
               if (decompiledFrameRemainder0) {
-                if (var3 <= n.field_t &&
-                  n.field_t <= (var3 + 32) &&
+                if (var3 <= NoisePermutationEntry.field_t &&
+                  NoisePermutationEntry.field_t <= (var3 + 32) &&
                   k.field_e >= var4 &&
                   k.field_e <= 32 + var4) {
                   SoftwareRasterizer.drawRoundedRectangleOutline(-2 + var3, var4 - 2, 36, 36, 6, 8421504);
@@ -1349,7 +1349,7 @@ final class MenuScreen {
         FullscreenStatusDialog.field_Q.drawCentred(k.field_b[var7], 320, 202, 0, -1);
         stackIn_68_0 = ((var5 & 1 << var7) == 0) ? 0 : 1;
         var12Lifetime1 = stackIn_68_0;
-        var13Lifetime1 = 3 * dd.field_c.field_x / 2;
+        var13Lifetime1 = 3 * MeshVertexNormal.field_c.field_x / 2;
         var14 = 208;
         stackIn_70_0 = CubicCurveRasterizer.field_c;
         if (var12Lifetime1 != 0) {
@@ -1357,7 +1357,7 @@ final class MenuScreen {
         } else {
           stackIn_71_1 = TooltipPanel.field_t;
         }
-        ((PalettedBitmapFont) (Object) stackIn_70_0).drawCentred(stackIn_71_1, 321, 1 + var14 + dd.field_c.field_x, 1, -1);
+        ((PalettedBitmapFont) (Object) stackIn_70_0).drawCentred(stackIn_71_1, 321, 1 + var14 + MeshVertexNormal.field_c.field_x, 1, -1);
         if (var12Lifetime1 != 0) {
           AchievementUnlockEvent.field_n[var7].draw(256, 30 + var14);
           if (var19 != 0) {
@@ -1381,7 +1381,7 @@ final class MenuScreen {
           }
         }
         var14 = var14 + (FullscreenStatusDialog.field_N.field_x + 46);
-        var15 = cn.field_a[var7];
+        var15 = AchievementRequirements.field_a[var7];
         if (var7 == 14 &&
           (1 << var7 & var5) == 0) {
           stackIn_83_0 = 1;
@@ -1392,7 +1392,7 @@ final class MenuScreen {
         if (var16 != 0) {
           var15 = WeightedLruCache.field_f;
         }
-        CubicCurveRasterizer.field_c.drawParagraph(var15, 65, var14 - 3, 184, 1000, 0, -1, 0, 0, (3 + dd.field_c.field_x * 3) / 2);
+        CubicCurveRasterizer.field_c.drawParagraph(var15, 65, var14 - 3, 184, 1000, 0, -1, 0, 0, (3 + MeshVertexNormal.field_c.field_x * 3) / 2);
         var17 = Integer.toString(100 * ef.field_d[var7]);
         if (var16 != 0) {
           var17 = MenuLayer.field_b;
@@ -2057,7 +2057,7 @@ final class MenuScreen {
                   var7_int = 2;
                 }
                 SectorCacheStore.field_e = var7_int;
-                oo.field_b = 0;
+                PacketReceiveState.field_b = 0;
                 DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
                 if (var11 == 0) {
                   break regionExit2;
@@ -2264,7 +2264,7 @@ final class MenuScreen {
                   DiagonalTileMaskTextureOperation.a(false, 160);
                 }
                 if (this.field_a.isPointerHeld((byte) -116)) {
-                  var7_intLifetime2 = n.field_t + (-152 - EmailValidationError.field_b[this.field_h]);
+                  var7_intLifetime2 = NoisePermutationEntry.field_t + (-152 - EmailValidationError.field_b[this.field_h]);
                   if (var7_intLifetime2 > 0) {
                     if (var7_intLifetime2 >= 160) {
                       DiagonalTileMaskTextureOperation.a(false, 160);
@@ -2311,7 +2311,7 @@ final class MenuScreen {
                   InvertTextureOperation.b(-82, 160);
                 }
                 if (this.field_a.isPointerHeld((byte) -116)) {
-                  var7_intLifetime1 = n.field_t - 152 - EmailValidationError.field_b[this.field_h];
+                  var7_intLifetime1 = NoisePermutationEntry.field_t - 152 - EmailValidationError.field_b[this.field_h];
                   if (0 < var7_intLifetime1) {
                     if (var7_intLifetime1 >= 160) {
                       InvertTextureOperation.b(-94, 160);
@@ -2363,7 +2363,7 @@ final class MenuScreen {
                 break regionExit2;
               }
               var7 = MandelbrotTextureOperation.field_u[20];
-              var8Lifetime1 = n.field_t;
+              var8Lifetime1 = NoisePermutationEntry.field_t;
               var9Lifetime1 = -(MatchingFieldValidator.field_m.stringWidth(var7) >> 1) + 320;
               var10Lifetime1 = 0;
               while (var10Lifetime1 < GrowableIntArray.field_d.length) {
@@ -2492,7 +2492,7 @@ final class MenuScreen {
           StripedProgressWidget.field_F = 6;
         }
         k.a(StripedProgressWidget.field_F, 1);
-        nc.a(StripedProgressWidget.field_F, true);
+        ScrollingCircleRenderer.drawScrollingCircleClusters(StripedProgressWidget.field_F, true);
         var9 = ArchiveClientState.field_a[this.field_h];
         var2_ref_af__ = var9;
         var3 = 0;
@@ -2542,7 +2542,7 @@ final class MenuScreen {
                 stackIn_36_1 = (0 != ie.field_b.field_s);
                 stackIn_38_2 = 100;
                 stackIn_39_3 = (ie.field_b.field_L != 0);
-                stackIn_42_4 = (fa.field_b != 0);
+                stackIn_42_4 = (AchievementUnlockState.field_b != 0);
                 stackIn_43_0 = ((PalettedBitmapFont) (Object) stackIn_35_0).drawParagraph(ProxyAuthenticationRequiredException.getSaveResultsLoginPromptWithIntGuard(stackIn_36_1, stackIn_38_2, stackIn_39_3, stackIn_42_4), 135, 169 - FullscreenStatusDialog.field_N.field_x, 370, 1000, 0, -1, 1, 0, FullscreenStatusDialog.field_N.field_x);
                 break;
               }
@@ -2567,7 +2567,7 @@ final class MenuScreen {
             while (var4Lifetime2 < hg.field_b.length) {
               var5_ref_uf = hg.field_b[var4Lifetime2];
               var5_ref_uf.drawPanel(47, -116, var3);
-              dd.field_c.drawRightAligned(var4Lifetime2 + 1 + "/" + hg.field_b.length, 573, var3 + (var5_ref_uf.field_k - 3), 8421504, -1);
+              MeshVertexNormal.field_c.drawRightAligned(var4Lifetime2 + 1 + "/" + hg.field_b.length, 573, var3 + (var5_ref_uf.field_k - 3), 8421504, -1);
               var3 = var3 + var5_ref_uf.field_k;
               var4Lifetime2++;
               if (var8 != 0) {
@@ -2616,25 +2616,25 @@ final class MenuScreen {
                 if (this.field_h != 6 &&
                   this.field_h != 8) {
                   if (7 == this.field_h) {
-                    CubicCurveRasterizer.field_c.drawCentred(RangeRemapTextureOperation.field_s, 321, 1 + (dd.field_c.field_x + 167), 0, -1);
+                    CubicCurveRasterizer.field_c.drawCentred(RangeRemapTextureOperation.field_s, 321, 1 + (MeshVertexNormal.field_c.field_x + 167), 0, -1);
                     stackIn_58_0 = CubicCurveRasterizer.field_c;
                     stackIn_59_1 = (0 != ie.field_b.field_s);
                     stackIn_61_2 = 0;
                     stackIn_62_3 = (ie.field_b.field_L != 0);
-                    stackIn_65_4 = (fa.field_b != 0);
-                    ((PalettedBitmapFont) (Object) stackIn_58_0).drawCentred(SpriteSheetDecoder.a(stackIn_59_1, stackIn_61_2, stackIn_62_3, stackIn_65_4), 321, 190 + dd.field_c.field_x + 1, 0, -1);
+                    stackIn_65_4 = (AchievementUnlockState.field_b != 0);
+                    ((PalettedBitmapFont) (Object) stackIn_58_0).drawCentred(SpriteSheetDecoder.a(stackIn_59_1, stackIn_61_2, stackIn_62_3, stackIn_65_4), 321, 190 + MeshVertexNormal.field_c.field_x + 1, 0, -1);
                     stackIn_67_0 = CubicCurveRasterizer.field_c;
                     stackIn_68_1 = (ie.field_b.field_s != 0);
-                    stackIn_71_2 = (fa.field_b != 0);
+                    stackIn_71_2 = (AchievementUnlockState.field_b != 0);
                     stackIn_73_3 = param0 ^ 95;
                     stackIn_74_4 = (ie.field_b.field_L != 0);
-                    ((PalettedBitmapFont) (Object) stackIn_67_0).drawCentred(FullscreenFocusCanvas.a(stackIn_68_1, stackIn_71_2, stackIn_73_3, stackIn_74_4), 321, 280 + dd.field_c.field_x + 1, 0, -1);
+                    ((PalettedBitmapFont) (Object) stackIn_67_0).drawCentred(FullscreenFocusCanvas.a(stackIn_68_1, stackIn_71_2, stackIn_73_3, stackIn_74_4), 321, 280 + MeshVertexNormal.field_c.field_x + 1, 0, -1);
                     stackIn_76_0 = CubicCurveRasterizer.field_c;
                     stackIn_77_1 = (0 != ie.field_b.field_s);
                     stackIn_79_2 = 2;
                     stackIn_80_3 = (ie.field_b.field_L != 0);
-                    stackIn_83_4 = (fa.field_b != 0);
-                    ((PalettedBitmapFont) (Object) stackIn_76_0).drawCentred(BrickPatternTextureOperation.a(stackIn_77_1, stackIn_79_2, stackIn_80_3, stackIn_83_4), 321, 329 + dd.field_c.field_x, 0, -1);
+                    stackIn_83_4 = (AchievementUnlockState.field_b != 0);
+                    ((PalettedBitmapFont) (Object) stackIn_76_0).drawCentred(BrickPatternTextureOperation.a(stackIn_77_1, stackIn_79_2, stackIn_80_3, stackIn_83_4), 321, 329 + MeshVertexNormal.field_c.field_x, 0, -1);
                     if (var8 == 0) {
                       break regionExit1;
                     }
@@ -2715,7 +2715,7 @@ final class MenuScreen {
             }
             if (2 > var2Lifetime2 ||
               !(StripePatternTextureOperation.field_w <= 0)) {
-              var16 = bl.field_g;
+              var16 = MeshFaceNormal.field_g;
               var6 = var16;
               if (UnderlinedTextRenderer.isGuestSession((byte) 81)) {
                 var6 = var16 + " " + IsaacCipher.field_i;
@@ -2723,7 +2723,7 @@ final class MenuScreen {
             }
           }
           if (var2Lifetime2 > (var5Lifetime1 + 10)) {
-            var6 = dd.field_b;
+            var6 = MeshVertexNormal.field_b;
             if (UnderlinedTextRenderer.isGuestSession((byte) 115)) {
               var6 = WidgetVisualStyle.field_j;
             }
@@ -2758,7 +2758,7 @@ final class MenuScreen {
             if (decompiledFrameRemainder1) {
               StripePatternTextureOperation.field_w = 1;
               CombineTextureOperation.field_s = false;
-              lp.field_f = false;
+              AppletHostSupport.field_f = false;
               decompiledFrameRemainder1 = (var4 != 0);
             }
           }
@@ -3056,7 +3056,7 @@ final class MenuScreen {
               var4 = AchievementProgressUpdate.field_o;
             }
           }
-          CubicCurveRasterizer.field_c.drawParagraph(n.field_r, 130, 13 + param0 + 220, 380, 1000, 0, -1, 1, 0, CubicCurveRasterizer.field_c.field_x * 3 / 2);
+          CubicCurveRasterizer.field_c.drawParagraph(NoisePermutationEntry.field_r, 130, 13 + param0 + 220, 380, 1000, 0, -1, 1, 0, CubicCurveRasterizer.field_c.field_x * 3 / 2);
           stackIn_34_0 = param0;
           stackIn_34_1 = 90;
         }

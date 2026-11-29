@@ -236,7 +236,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           if (param1 != DebouncedFieldValidator.field_a) {
             for (var3_int = 0; var3_int < 256; var3_int++) {
               var4 = (int)(Math.pow((double)var3_int / 255.0, param1) * 255.0);
-              uk.field_b[var3_int] = 255 >= var4 ? var4 : 255;
+              SecondaryNodeHashTable.field_b[var3_int] = 255 >= var4 ? var4 : 255;
             }
             DebouncedFieldValidator.field_a = param1;
           }

@@ -38,7 +38,7 @@ final class Model extends IntrusiveNode {
             var5.faceVertexC = ConstantMonochromeTextureOperation.a(32681, var5.faceVertexC, var3Lifetime1);
             var5.field_j = ProgressMessageDialog.a(-6058, var5.field_j, 0, var3Lifetime1);
             if (null != var5.field_D) {
-              var5.field_D = cc.a(var3Lifetime1, (byte) 127, var5.field_D);
+              var5.field_D = LevelFileLoadState.copyBytePrefix(var3Lifetime1, (byte) 127, var5.field_D);
             }
             var5.field_m = qi.a(var3Lifetime1, var5.field_m, (byte) 60);
             var4 = model.field_q;
@@ -49,7 +49,7 @@ final class Model extends IntrusiveNode {
           if (null != var5.field_u &&
             var5.field_u.length > var5.field_k) {
             var3Lifetime2 = var5.field_k;
-            var5.field_s = cc.a(var3Lifetime2, (byte) 23, var5.field_s);
+            var5.field_s = LevelFileLoadState.copyBytePrefix(var3Lifetime2, (byte) 23, var5.field_s);
             var5.field_u = qi.a(var3Lifetime2, var5.field_u, (byte) 60);
             var5.field_n = qi.a(var3Lifetime2, var5.field_n, (byte) 60);
             var5.field_x = qi.a(var3Lifetime2, var5.field_x, (byte) 60);

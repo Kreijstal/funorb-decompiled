@@ -37,7 +37,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           if ((!(this.field_C instanceof InteractiveWidget) ||
             ((InteractiveWidget) (this.field_C)).field_x) &&
             this.field_l == 1) {
-            var5_int = n.field_t - this.field_K - param3;
+            var5_int = NoisePermutationEntry.field_t - this.field_K - param3;
             var6 = k.field_e + (-this.field_G - param2);
             if (this.x != var5_int ||
               this.y != var6) {
@@ -248,7 +248,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           if (param0 == 1) {
             this.field_K = -param1 + param4 - this.x;
             this.field_G = -param2 + param3 - this.y;
-            lp.field_d = this;
+            AppletHostSupport.field_d = this;
           }
           this.field_l = param0;
           return true;

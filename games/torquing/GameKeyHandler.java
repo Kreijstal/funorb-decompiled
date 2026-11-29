@@ -93,7 +93,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             var2_int >= 0) {
             BufferedSocket.field_i[MandelbrotTextureOperation.field_y] = var2_int;
             MandelbrotTextureOperation.field_y = MandelbrotTextureOperation.field_y + 1 & 127;
-            if (n.field_w == MandelbrotTextureOperation.field_y) {
+            if (NoisePermutationEntry.field_w == MandelbrotTextureOperation.field_y) {
               MandelbrotTextureOperation.field_y = -1;
             }
           }
@@ -151,7 +151,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
               var2_int >= 0) {
               BufferedSocket.field_i[MandelbrotTextureOperation.field_y] = ~var2_int;
               MandelbrotTextureOperation.field_y = 127 & 1 + MandelbrotTextureOperation.field_y;
-              if (MandelbrotTextureOperation.field_y == n.field_w) {
+              if (MandelbrotTextureOperation.field_y == NoisePermutationEntry.field_w) {
                 MandelbrotTextureOperation.field_y = -1;
               }
             }

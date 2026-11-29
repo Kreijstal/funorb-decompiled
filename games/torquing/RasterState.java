@@ -36,7 +36,7 @@ final class RasterState extends IntrusiveNode {
           }
           CrossGradientTextureOperation.configureInterfaceFrameSpacing(param17, param3, param13, param10, param2, true);
           on.a(param16, param4, param12, (byte) -58);
-          bh.a(param6, (byte) 23, param14, param5);
+          RankingRequestQueue.a(param6, (byte) 23, param14, param5);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

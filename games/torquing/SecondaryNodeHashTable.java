@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class uk {
+final class SecondaryNodeHashTable {
     static int[] field_a;
     static int[] field_b;
     private DualLinkNode field_f;
@@ -9,7 +9,7 @@ final class uk {
     private DualLinkNode[] field_c;
     private long field_d;
 
-    final DualLinkNode b(int param0) {
+    final DualLinkNode findNextByKey(int param0) {
         DualLinkNode var2;
         DualLinkNode var3;
         int var4;
@@ -34,7 +34,7 @@ final class uk {
         return var3;
     }
 
-    final DualLinkNode a(long param0, int param1) {
+    final DualLinkNode get(long param0, int param1) {
         DualLinkNode var4;
         int var5_int;
         DualLinkNode var5;
@@ -60,11 +60,11 @@ final class uk {
         return var5;
     }
 
-    final void a(DualLinkNode param0, long param1, int param2) {
+    final void put(DualLinkNode param0, long param1, int param2) {
         DualLinkNode var5 = null;
         try {
           if (param2 != 0) {
-            this.a(-67L, 6);
+            this.get(-67L, 6);
           }
           if (param0.field_j != null) {
             param0.unlinkSecondary(0);
@@ -80,7 +80,7 @@ final class uk {
         }
     }
 
-    final static boolean a(boolean param0, int param1) {
+    final static boolean hasSingleBitSetOrZero(boolean param0, int param1) {
         if (!param0) {
           return param1 == (-param1 & param1) ? true : false;
         }
@@ -96,7 +96,7 @@ final class uk {
         }
     }
 
-    uk(int param0) {
+    SecondaryNodeHashTable(int param0) {
         int var2 = 0;
         DualLinkNode dupTemp$0 = null;
         DualLinkNode var3 = null;

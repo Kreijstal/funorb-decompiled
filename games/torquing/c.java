@@ -89,9 +89,9 @@ final class c {
         if (param0 != 24852) {
           Torquing var2 = (Torquing) null;
           c.a((Torquing) null, -37);
-          return pa.field_b;
+          return MeshDataBase.field_b;
         }
-        return pa.field_b;
+        return MeshDataBase.field_b;
     }
 
     final static ScaledRectangle readScaledRectangle(int param0, PacketBuffer param1) {

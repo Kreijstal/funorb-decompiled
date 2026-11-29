@@ -10,14 +10,14 @@ final class km {
           aq.field_c = false;
           TextureSampleOperation.b(128, -1);
           Model.field_o = MonochromeRowCache.field_h;
-          bh.field_a = MonochromeRowCache.field_h;
+          RankingRequestQueue.field_a = MonochromeRowCache.field_h;
           return;
         }
         field_a = (String) null;
         aq.field_c = false;
         TextureSampleOperation.b(128, -1);
         Model.field_o = MonochromeRowCache.field_h;
-        bh.field_a = MonochromeRowCache.field_h;
+        RankingRequestQueue.field_a = MonochromeRowCache.field_h;
     }
 
     final static void a(byte param0, int param1) {

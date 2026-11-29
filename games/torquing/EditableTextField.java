@@ -360,7 +360,7 @@ class EditableTextField extends InteractiveWidget {
         this.field_F = false;
         this.field_D = -1;
         try {
-          this.renderer = ah.field_c.field_g;
+          this.renderer = IncomingPacketSupport.field_c.field_g;
           this.field_I = param2;
           this.setText(true, param0, true);
           this.field_J = true;
@@ -411,7 +411,7 @@ class EditableTextField extends InteractiveWidget {
           if (this.field_l == 1) {
             if (this.renderer instanceof TextWidgetRenderer) {
               var7 = (TextWidgetRenderer) ((Object) this.renderer);
-              var6 = var7.findTextOffsetAtScreenPosition(k.field_e, -1, (UiWidget) (this), n.field_t, param2, param3);
+              var6 = var7.findTextOffsetAtScreenPosition(k.field_e, -1, (UiWidget) (this), NoisePermutationEntry.field_t, param2, param3);
               if (var6 != -1) {
                 if (this.field_F &&
                   this.field_D > var6 &&
@@ -631,7 +631,7 @@ class EditableTextField extends InteractiveWidget {
         try {
           if (super.pointerPressed(param0, param1, param2, param3, param4, param5, (byte) 70) &&
             this.renderer instanceof TextWidgetRenderer) {
-            var8_int = ((TextWidgetRenderer) ((Object) this.renderer)).findTextOffsetAtScreenPosition(k.field_e, -1, (UiWidget) (this), n.field_t, param2, param1);
+            var8_int = ((TextWidgetRenderer) ((Object) this.renderer)).findTextOffsetAtScreenPosition(k.field_e, -1, (UiWidget) (this), NoisePermutationEntry.field_t, param2, param1);
             stackIn_5_1 = -94;
             if (var8_int != -1) {
               stackIn_6_2 = var8_int;

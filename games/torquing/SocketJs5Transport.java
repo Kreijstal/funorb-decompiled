@@ -1527,7 +1527,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "pleasetryagain");
                 if (var2 != null) {
-                  pn.field_a = SecondaryNodeDeque.a(var2, false);
+                  SpriteAlphaBuffers.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "pleasereenterpass");
                 if (null != var2) {
@@ -1958,7 +1958,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_select_alternative");
                 if (var2 != null) {
-                  ai.field_l = SecondaryNodeDeque.a(var2, false);
+                  DelayedIncomingPacket.field_l = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_optin_news");
                 if (var2 != null) {
@@ -2098,7 +2098,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_nameleadingspace");
                 if (var2 != null) {
-                  cc.field_b = SecondaryNodeDeque.a(var2, false);
+                  LevelFileLoadState.field_b = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_doublespace");
                 if (var2 != null) {
@@ -2114,7 +2114,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_passlength");
                 if (var2 != null) {
-                  dj.field_b = SecondaryNodeDeque.a(var2, false);
+                  MeshTextureMappingSupport.field_b = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_passcontainsname");
                 if (null != var2) {
@@ -2286,7 +2286,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waitingfor_levels");
                 if (var2 != null) {
-                  pa.field_a = SecondaryNodeDeque.a(var2, false);
+                  MeshDataBase.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waitingfor_extradata");
                 if (null != var2) {
@@ -2342,7 +2342,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loading_textures");
                 if (null != var2) {
-                  mb.field_c = SecondaryNodeDeque.a(var2, false);
+                  ByteArrayPoolStorage.field_c = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loading_animations");
                 if (var2 != null) {
@@ -2568,7 +2568,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "returntogame");
                 if (var2 != null) {
-                  pn.field_c = SecondaryNodeDeque.a(var2, false);
+                  SpriteAlphaBuffers.field_c = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "endgameresign");
                 if (null != var2) {
@@ -2696,7 +2696,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unreachedlevel_cannotplayreason");
                 if (null != var2) {
-                  dd.field_b = SecondaryNodeDeque.a(var2, false);
+                  MeshVertexNormal.field_b = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unreachedlevel_cannotplayreason_shorter");
                 if (var2 != null) {
@@ -2704,7 +2704,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unreachedworld_cannotplayreason");
                 if (var2 != null) {
-                  bl.field_g = SecondaryNodeDeque.a(var2, false);
+                  MeshFaceNormal.field_g = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "memberslevel_name");
                 if (null != var2) {
@@ -2732,7 +2732,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unreachedlevel_logintip");
                 if (null != var2) {
-                  mb.field_a = SecondaryNodeDeque.a(var2, false);
+                  ByteArrayPoolStorage.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "memberslevel_logintip");
                 if (var2 != null) {
@@ -3252,7 +3252,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "hs_friend_tip");
                 if (var2 != null) {
-                  n.field_r = SecondaryNodeDeque.a(var2, false);
+                  NoisePermutationEntry.field_r = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "hs_friend_tip_multi");
                 if (var2 != null) {
@@ -3348,33 +3348,33 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin2,1");
                 if (null != var2) {
-                  n.field_s[1] = SecondaryNodeDeque.a(var2, false);
+                  NoisePermutationEntry.field_s[1] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin2,2");
                 if (null != var2) {
-                  n.field_s[2] = SecondaryNodeDeque.a(var2, false);
+                  NoisePermutationEntry.field_s[2] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin2,3");
                 if (null != var2) {
-                  n.field_s[3] = SecondaryNodeDeque.a(var2, false);
+                  NoisePermutationEntry.field_s[3] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin2,4");
                 if (null != var2) {
-                  n.field_s[4] = SecondaryNodeDeque.a(var2, false);
+                  NoisePermutationEntry.field_s[4] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin2,5");
                 if (null != var2) {
-                  n.field_s[5] = SecondaryNodeDeque.a(var2, false);
+                  NoisePermutationEntry.field_s[5] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin2,6");
                 if (null != var2) {
-                  n.field_s[6] = SecondaryNodeDeque.a(var2, false);
+                  NoisePermutationEntry.field_s[6] = SecondaryNodeDeque.a(var2, false);
                 }
             }
             void loadLoginPromptsAndSubscriptionText() throws java.lang.RuntimeException {
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin2,7");
                 if (null != var2) {
-                  n.field_s[7] = SecondaryNodeDeque.a(var2, false);
+                  NoisePermutationEntry.field_s[7] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mustlogin3,1");
                 if (var2 != null) {
@@ -3470,55 +3470,55 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,0");
                 if (null != var2) {
-                  rl.field_b[0] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[0] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,1");
                 if (var2 != null) {
-                  rl.field_b[1] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[1] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,2");
                 if (var2 != null) {
-                  rl.field_b[2] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[2] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,3");
                 if (null != var2) {
-                  rl.field_b[3] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[3] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,4");
                 if (null != var2) {
-                  rl.field_b[4] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[4] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,5");
                 if (var2 != null) {
-                  rl.field_b[5] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[5] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,6");
                 if (var2 != null) {
-                  rl.field_b[6] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[6] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,7");
                 if (var2 != null) {
-                  rl.field_b[7] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[7] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,8");
                 if (var2 != null) {
-                  rl.field_b[8] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[8] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,9");
                 if (null != var2) {
-                  rl.field_b[9] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[9] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,10");
                 if (var2 != null) {
-                  rl.field_b[10] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[10] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,11");
                 if (null != var2) {
-                  rl.field_b[11] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[11] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "subscription_cost_monthly,12");
                 if (var2 != null) {
-                  rl.field_b[12] = SecondaryNodeDeque.a(var2, false);
+                  MembershipPriceTable.field_b[12] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "sentence_separator");
                 if (null != var2) {

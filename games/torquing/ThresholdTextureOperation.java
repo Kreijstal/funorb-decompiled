@@ -188,7 +188,7 @@ final class ThresholdTextureOperation extends TextureOperation {
             var9 = param3;
             var10 = param5;
             for (var11 = param4; var11 < param6; var11++) {
-              var12 = lp.field_g[var11];
+              var12 = AppletHostSupport.field_g[var11];
               if (param2) {
                 stackIn_26_0 = AccountNameAvailabilityValidator.field_o[var12];
               } else {
@@ -200,10 +200,10 @@ final class ThresholdTextureOperation extends TextureOperation {
                   var10 = var13;
                 }
               } else {
-                lp.field_g[var11] = lp.field_g[var8];
+                AppletHostSupport.field_g[var11] = AppletHostSupport.field_g[var8];
                 incrementValue$0 = var8;
                 var8++;
-                lp.field_g[incrementValue$0] = var12;
+                AppletHostSupport.field_g[incrementValue$0] = var12;
                 if (var9 > var13) {
                   var9 = var13;
                 }
@@ -215,11 +215,11 @@ final class ThresholdTextureOperation extends TextureOperation {
           }
           for (var7_intLifetime1 = -1 + param6; var7_intLifetime1 > param4; var7_intLifetime1--) {
             for (var8Lifetime1 = param4; var7_intLifetime1 > var8Lifetime1; var8Lifetime1++) {
-              var9Lifetime1 = lp.field_g[var8Lifetime1];
-              var10Lifetime1 = lp.field_g[1 + var8Lifetime1];
+              var9Lifetime1 = AppletHostSupport.field_g[var8Lifetime1];
+              var10Lifetime1 = AppletHostSupport.field_g[1 + var8Lifetime1];
               if (MouseWheelInput.a(param2, var10Lifetime1, 0, var9Lifetime1)) {
-                lp.field_g[var8Lifetime1] = var10Lifetime1;
-                lp.field_g[var8Lifetime1 + 1] = var9Lifetime1;
+                AppletHostSupport.field_g[var8Lifetime1] = var10Lifetime1;
+                AppletHostSupport.field_g[var8Lifetime1 + 1] = var9Lifetime1;
               }
             }
           }

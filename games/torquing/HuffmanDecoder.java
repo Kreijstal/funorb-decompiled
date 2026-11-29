@@ -3,13 +3,13 @@
  */
 import java.util.*;
 
-final class ne {
+final class HuffmanDecoder {
     private int[] field_c;
     static int[] field_d;
     static Calendar field_b;
     static int[] field_a;
 
-    final int a(byte[] param0, boolean param1, int param2, byte[] param3, int param4, int param5) {
+    final int decodeHuffmanBytes(byte[] param0, boolean param1, int param2, byte[] param3, int param4, int param5) {
         int dupTemp$0 = 0;
         int incrementValue$1 = 0;
         int dupTemp$2 = 0;
@@ -215,7 +215,7 @@ final class ne {
         }
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void checkAppletUsernameParameter(java.applet.Applet param0, int param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         CharSequence var3 = null;
@@ -258,7 +258,7 @@ final class ne {
         field_d = null;
     }
 
-    private ne() throws Throwable {
+    private HuffmanDecoder() throws Throwable {
         throw new Error();
     }
 

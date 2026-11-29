@@ -153,7 +153,7 @@ class RichTextWidget extends InteractiveWidget {
           int var5_int = -86 % ((param0 + 28) / 43);
           this.field_F = null;
           if (this.field_s) {
-            var6 = -this.x - param3 + n.field_t;
+            var6 = -this.x - param3 + NoisePermutationEntry.field_t;
             var7 = k.field_e + (-param2 - this.y);
             this.field_F = this.findHotspotAt(var6, false, var7);
           }

@@ -114,9 +114,9 @@ final class ProceduralTextureGraph extends DualLinkNode {
               if (var22 < 0) {
                 var22 = 0;
               }
-              var20 = uk.field_b[var20];
-              var21 = uk.field_b[var21];
-              var22 = uk.field_b[var22];
+              var20 = SecondaryNodeHashTable.field_b[var20];
+              var21 = SecondaryNodeHashTable.field_b[var21];
+              var22 = SecondaryNodeHashTable.field_b[var22];
               var23 = var22 + ((var21 << 8) + (var20 << 16));
               if (var23 != 0) {
                 var23 = var23 | -16777216;
@@ -174,7 +174,7 @@ final class ProceduralTextureGraph extends DualLinkNode {
                 if (param3 + param7 > LevelCompletionUpdate.field_p) {
                   ProceduralTextureArchive.a(param1, param0, param6, param7, param2, param5, 0, param3);
                 } else {
-                  ai.a(param6, param0, param2, param5, param7, param1, -128, param3);
+                  DelayedIncomingPacket.a(param6, param0, param2, param5, param7, param1, -128, param3);
                 }
               }
             }

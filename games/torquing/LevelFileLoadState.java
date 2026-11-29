@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cc {
+final class LevelFileLoadState {
     static String field_b;
     static k field_a;
     static int field_c;
@@ -14,7 +14,7 @@ final class cc {
         field_a = null;
     }
 
-    final static byte[] a(int param0, byte param1, byte[] param2) {
+    final static byte[] copyBytePrefix(int param0, byte param1, byte[] param2) {
         byte[] var3 = null;
         RuntimeException var3_ref = null;
         byte[] var4 = null;

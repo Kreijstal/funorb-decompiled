@@ -13,7 +13,7 @@ final class mk {
             return false;
           }
           if (!DottedFocusRenderer.field_h) {
-            return !oo.a(16158) ? true : false;
+            return !PacketReceiveState.isGameSessionConnected(16158) ? true : false;
           }
           return false;
         }
@@ -21,13 +21,13 @@ final class mk {
           return false;
         }
         if (!DottedFocusRenderer.field_h) {
-          return !oo.a(16158) ? true : false;
+          return !PacketReceiveState.isGameSessionConnected(16158) ? true : false;
         }
         return false;
     }
 
     final static void a(boolean param0) {
-        WidgetVisualStyle.field_j = dd.field_b + LogoIntroResources.field_b + TriangleShadowMask.field_f + LogoIntroResources.field_b + mb.field_a;
+        WidgetVisualStyle.field_j = MeshVertexNormal.field_b + LogoIntroResources.field_b + TriangleShadowMask.field_f + LogoIntroResources.field_b + ByteArrayPoolStorage.field_a;
         if (!param0) {
           field_b = (RasterBuffer) null;
         }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class pa {
+abstract class MeshDataBase {
     static LoginCredentialKind field_d;
     static int field_b;
     static String field_a;
@@ -25,10 +25,10 @@ abstract class pa {
         var3 = var8.readUnsignedByte((byte) -101);
         stackIn_3_0 = ((var3 & 128) != 0);
         ArchiveIndex.field_a = stackIn_3_0;
-        n.field_u = var3 & 127;
+        NoisePermutationEntry.field_u = var3 & 127;
         FullscreenNoticeType.field_a = var8.readUnsignedByte((byte) -101);
         ReflectionCheckRequest.field_r = var8.readLong(9);
-        if (n.field_u != 2) {
+        if (NoisePermutationEntry.field_u != 2) {
           RasterState.field_n = 0;
           ShapeLineRasterizer.field_b = 0;
         } else {
@@ -43,11 +43,11 @@ abstract class pa {
         } else {
           TranslucentSpriteLayer.field_m = var8.readString((byte) 119);
         }
-        if (n.field_u == 1) {
+        if (NoisePermutationEntry.field_u == 1) {
           var8.readUnsignedShort(7088);
           var8.readString((byte) 125);
         } else {
-          if (n.field_u == 4) {
+          if (NoisePermutationEntry.field_u == 4) {
             var8.readUnsignedShort(7088);
             var8.readString((byte) 125);
           }

@@ -67,7 +67,7 @@ final class EmailFormatValidator extends TextFieldValidator {
               var4 = 1;
               var5 = 1;
             }
-            HslAdjustTextureOperation.field_B = lp.a(var4 * var2, false, var5 * var2);
+            HslAdjustTextureOperation.field_B = AppletHostSupport.createPitchYawTransform(var4 * var2, false, var5 * var2);
             return;
           }
           if (param1 != 8) {
@@ -91,7 +91,7 @@ final class EmailFormatValidator extends TextFieldValidator {
               var4 = 1;
               var5 = 1;
             }
-            HslAdjustTextureOperation.field_B = lp.a(var4 * var2, false, var5 * var2);
+            HslAdjustTextureOperation.field_B = AppletHostSupport.createPitchYawTransform(var4 * var2, false, var5 * var2);
             return;
           }
           var5Lifetime2 = -1;
@@ -116,7 +116,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             var4Lifetime2 = 1;
             var5Lifetime2 = 1;
           }
-          HslAdjustTextureOperation.field_B = lp.a(var4Lifetime2 * var2, false, var5Lifetime2 * var2);
+          HslAdjustTextureOperation.field_B = AppletHostSupport.createPitchYawTransform(var4Lifetime2 * var2, false, var5Lifetime2 * var2);
           return;
         }
         if (var3 < 105) {
@@ -176,7 +176,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           var4Lifetime1 = 1;
           var5Lifetime1 = 1;
         }
-        HslAdjustTextureOperation.field_B = lp.a(var4Lifetime1 * var2, false, var5Lifetime1 * var2);
+        HslAdjustTextureOperation.field_B = AppletHostSupport.createPitchYawTransform(var4Lifetime1 * var2, false, var5Lifetime1 * var2);
     }
 
     EmailFormatValidator(EditableTextField param0) {

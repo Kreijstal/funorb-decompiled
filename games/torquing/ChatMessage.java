@@ -27,7 +27,7 @@ final class ChatMessage {
           if (~this.field_g == ~ke.field_b) {
             return 1;
           }
-          if (cn.field_b != 2) {
+          if (AchievementRequirements.field_b != 2) {
             return 0;
           }
           if (!LevelRun.hasNameListEntry((byte) 83, this.field_e)) {
@@ -42,7 +42,7 @@ final class ChatMessage {
           if (~this.field_g == ~ke.field_b) {
             return 1;
           }
-          if (cn.field_b != 2) {
+          if (AchievementRequirements.field_b != 2) {
             return 0;
           }
           if (!LevelRun.hasNameListEntry((byte) 83, this.field_e)) {
@@ -56,7 +56,7 @@ final class ChatMessage {
         if (~this.field_g == ~ke.field_b) {
           return 1;
         }
-        if (cn.field_b != 2) {
+        if (AchievementRequirements.field_b != 2) {
           return 0;
         }
         if (LevelRun.hasNameListEntry((byte) 83, this.field_e)) {
@@ -77,7 +77,7 @@ final class ChatMessage {
         this.field_b = RasterState.field_n;
         this.field_k = ShapeLineRasterizer.field_b;
         this.field_e = TranslucentSpriteLayer.field_m;
-        this.field_f = n.field_u;
+        this.field_f = NoisePermutationEntry.field_u;
         this.field_d = FullscreenNoticeType.field_a;
         this.field_i = ArchiveIndex.field_a;
         if (param0) {

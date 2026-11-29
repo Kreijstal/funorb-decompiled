@@ -20,7 +20,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != null &&
-            param0.length() >= fa.field_d) {
+            param0.length() >= AchievementUnlockState.field_d) {
             if (param0.length() > Js5Transport.field_i) {
               return true;
             }
@@ -203,7 +203,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           if (param0 <= 0) {
             throw new IllegalArgumentException();
           }
-          if (uk.a(false, param0)) {
+          if (SecondaryNodeHashTable.hasSingleBitSetOrZero(false, param0)) {
             stackIn_5_0 = (int)((4294967295L & (long)param2.nextInt()) * (long)param0 >> 32);
             return stackIn_5_0;
           }

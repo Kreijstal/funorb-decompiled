@@ -108,7 +108,7 @@ final class DialWidgetRenderer implements WidgetRenderer {
           var2 = var1.readUnsignedByte((byte) -101);
           if (var2 == 0) {
             if (RotationQuaternion.field_c == null) {
-              RotationQuaternion.field_c = new uk(128);
+              RotationQuaternion.field_c = new SecondaryNodeHashTable(128);
               ArchiveLoadProgress.field_d = 0;
             }
             stackIn_14_0 = (var1.readUnsignedByte((byte) -101) != 1) ? 0 : 1;
@@ -126,12 +126,12 @@ final class DialWidgetRenderer implements WidgetRenderer {
             if (var5 == null) {
               var5 = NetworkArchiveRequest.a(var6, 0);
               if (null != var5) {
-                RotationQuaternion.field_c.a(var5, (long)var7.hashCode(), 0);
+                RotationQuaternion.field_c.put(var5, (long)var7.hashCode(), 0);
               }
             }
             if (null == var5) {
               var5 = new ae();
-              RotationQuaternion.field_c.a(var5, (long)var7.hashCode(), 0);
+              RotationQuaternion.field_c.put(var5, (long)var7.hashCode(), 0);
               fieldTemp$0 = ArchiveLoadProgress.field_d;
               ArchiveLoadProgress.field_d = ArchiveLoadProgress.field_d + 1;
               var5.field_kb = fieldTemp$0;
@@ -142,14 +142,14 @@ final class DialWidgetRenderer implements WidgetRenderer {
           }
           if (var2 != 1) {
             if (var2 == 2) {
-              if (cn.field_b == 1) {
-                cn.field_b = 2;
+              if (AchievementRequirements.field_b == 1) {
+                AchievementRequirements.field_b = 2;
               }
               return;
             }
             if (3 == var2) {
-              if (cn.field_b == 2) {
-                cn.field_b = 1;
+              if (AchievementRequirements.field_b == 2) {
+                AchievementRequirements.field_b = 1;
               }
               return;
             }
@@ -158,15 +158,15 @@ final class DialWidgetRenderer implements WidgetRenderer {
               TrackerModuleArchiveAccess.closeAccountSocket(true);
               return;
             }
-            cn.field_b = 1;
+            AchievementRequirements.field_b = 1;
             var3 = var1.readString((byte) 116);
             RankingRequest.field_m = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte((byte) -101);
             ThemedButtonRenderer.applyPackedChatFilters(var4, 64);
             return;
           }
-          if (sh.field_a == null) {
-            sh.field_a = new uk(128);
+          if (AccountDialogInput.field_a == null) {
+            AccountDialogInput.field_a = new SecondaryNodeHashTable(128);
             UrlRequest.field_g = 0;
           }
           var3Lifetime1 = var1.readString((byte) 124);
@@ -179,12 +179,12 @@ final class DialWidgetRenderer implements WidgetRenderer {
           if (null == var6_ref) {
             var6_ref = qm.a(var5_ref, (byte) 45);
             if (var6_ref != null) {
-              sh.field_a.a(var6_ref, (long)AccountNameNormalizer.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), 114).hashCode(), 0);
+              AccountDialogInput.field_a.put(var6_ref, (long)AccountNameNormalizer.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), 114).hashCode(), 0);
             }
           }
           if (null == var6_ref) {
             var6_ref = new ae();
-            sh.field_a.a(var6_ref, (long)AccountNameNormalizer.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), 118).hashCode(), 0);
+            AccountDialogInput.field_a.put(var6_ref, (long)AccountNameNormalizer.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), 118).hashCode(), 0);
             fieldTemp$1 = UrlRequest.field_g;
             UrlRequest.field_g = UrlRequest.field_g + 1;
             var6_ref.field_kb = fieldTemp$1;

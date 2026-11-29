@@ -46,7 +46,7 @@ final class PasswordValidator extends TextFieldValidator {
           }
           var5 = var4;
           if (RadialSelectorWidget.b(var5, 25326)) {
-            stackIn_8_0 = dj.field_b;
+            stackIn_8_0 = MeshTextureMappingSupport.field_b;
             return stackIn_8_0;
           }
           if (GameApplet.a(true, var5)) {
@@ -74,7 +74,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_26_0;
           }
           if (!CrossedWaveMaskTextureOperation.a(var6, 4096, var5)) {
-            stackIn_31_0 = dj.field_b;
+            stackIn_31_0 = MeshTextureMappingSupport.field_b;
             return stackIn_31_0;
           }
           stackIn_29_0 = jn.field_a;

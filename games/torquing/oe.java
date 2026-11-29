@@ -68,7 +68,7 @@ final class oe {
         if (param2) {
           return;
         }
-        ScrollingCircleCluster var4 = new ScrollingCircleCluster(ClampTextureOperation.field_t, bl.field_d);
+        ScrollingCircleCluster var4 = new ScrollingCircleCluster(ClampTextureOperation.field_t, MeshFaceNormal.field_d);
         ScrollingCircleCluster var3 = var4;
         if (param0) {
           var4.field_l = -var4.field_s[0] + param1 << 2;

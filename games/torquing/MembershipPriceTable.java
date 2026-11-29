@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rl {
+final class MembershipPriceTable {
     static ResourceArchive field_a;
     static String[] field_b;
     private static String field_z;

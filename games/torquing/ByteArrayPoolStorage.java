@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mb {
+final class ByteArrayPoolStorage {
     static byte[][] field_b;
     static String field_c;
     static String field_a;
@@ -14,7 +14,7 @@ final class mb {
           field_b = (byte[][]) null;
           return;
         }
-        mb.clearStaticReferences((byte) 97);
+        ByteArrayPoolStorage.clearStaticReferences((byte) 97);
         field_c = null;
         field_a = null;
         field_b = (byte[][]) null;

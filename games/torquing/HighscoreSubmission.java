@@ -126,7 +126,7 @@ final class HighscoreSubmission extends IntrusiveNode {
     }
 
     final static boolean isAchievementUnlocked(boolean param0, int param1) {
-        if ((fa.field_b & 1 << param1) != 0) {
+        if ((AchievementUnlockState.field_b & 1 << param1) != 0) {
           return true;
         }
         if (ViewportSizingController.field_w[param1] == -1) {

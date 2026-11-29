@@ -41,8 +41,8 @@ final class TextHotspotBounds extends IntrusiveNode {
         }
         while (TriangleShadowMask.field_g > var2) {
           var3 = PasswordValidator.field_o[var2] * MenuScreenState.field_b[var2];
-          var20 = pn.field_b[var2];
-          if (!lp.field_e[var2]) {
+          var20 = SpriteAlphaBuffers.field_b[var2];
+          if (!AppletHostSupport.field_e[var2]) {
             var9 = new int[var3];
             var21 = var9;
             for (var6_int = 0; var6_int < var3; var6_int++) {

@@ -43,9 +43,9 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
     final LoginCredentialKind getCredentialKind(boolean param0) {
         if (param0) {
           field_j = (String) null;
-          return pa.field_d;
+          return MeshDataBase.field_d;
         }
-        return pa.field_d;
+        return MeshDataBase.field_d;
     }
 
     static {

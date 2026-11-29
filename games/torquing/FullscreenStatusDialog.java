@@ -34,7 +34,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           if (AgeValidator.field_l == param1) {
             var3 = ScaledLine.field_h;
           } else {
-            if (bl.field_b == param1) {
+            if (MeshFaceNormal.field_b == param1) {
               this.height = this.height + 10;
               var3 = AlternateUsernameLoginCredentials.field_j;
               if (AchievementStateRequest.a(-116)) {
@@ -109,7 +109,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
     }
 
     final static byte[] b(int param0, int param1) {
-        n var2;
+        NoisePermutationEntry var2;
         byte[] var3;
         Random var4;
         int var5;
@@ -124,7 +124,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         if (param0 != 10758) {
           FullscreenStatusDialog.clearDeclaredStaticReferences(-52);
         }
-        var2 = (n) (PerlinNoiseTextureOperation.field_v.get((long)param1, 4604));
+        var2 = (NoisePermutationEntry) (PerlinNoiseTextureOperation.field_v.get((long)param1, 4604));
         if (var2 == null) {
           var11 = new byte[512];
           var10 = var11;
@@ -141,7 +141,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             var3[511 - var5Lifetime1] = (byte) var8;
             var3[var6] = (byte) var8;
           }
-          var2 = new n(var11);
+          var2 = new NoisePermutationEntry(var11);
           PerlinNoiseTextureOperation.field_v.put((long)param1, var2, 0);
         }
         return var2.field_v;

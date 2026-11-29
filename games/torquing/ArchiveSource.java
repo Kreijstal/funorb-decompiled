@@ -15,11 +15,11 @@ abstract class ArchiveSource {
         int var4 = 0;
         String var8 = null;
         int var5 = Torquing.field_u;
-        String var6 = "(" + UrlRequest.field_d + " " + IntrusiveNodeHashTable.field_f + " " + ProceduralTextureArchive.field_h + ") " + fa.field_e;
+        String var6 = "(" + UrlRequest.field_d + " " + IntrusiveNodeHashTable.field_f + " " + ProceduralTextureArchive.field_h + ") " + AchievementUnlockState.field_e;
         String var1 = var6;
-        if (param0 > ~oo.field_a) {
+        if (param0 > ~PacketReceiveState.field_a) {
           var1 = var6 + ":";
-          for (var2 = 0; var2 < oo.field_a; var2++) {
+          for (var2 = 0; var2 < PacketReceiveState.field_a; var2++) {
             var7 = var1 + ' ';
             var3 = ScaledVectorShape.field_d.payload[var2] & 255;
             var4 = var3 >> 4;

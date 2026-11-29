@@ -83,7 +83,7 @@ final class ArchiveIndex {
           LevelCompletionUpdate.field_q.complete(84, false);
           IntrusiveDequeCursor.a(param4, true, param3, param1);
           QuickChatPhraseCache.initializeDialogHost(1);
-          bh.field_a = MonochromeRowCache.field_h;
+          RankingRequestQueue.field_a = MonochromeRowCache.field_h;
           Model.field_o = MonochromeRowCache.field_h;
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "fd.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');

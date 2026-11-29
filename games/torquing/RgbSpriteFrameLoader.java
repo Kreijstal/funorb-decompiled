@@ -21,7 +21,7 @@ final class RgbSpriteFrameLoader {
           if (param0 != -5006) {
             field_a = true;
           }
-          bh.field_a = HighscoreRetrySupport.field_c;
+          RankingRequestQueue.field_a = HighscoreRetrySupport.field_c;
           if (255 != param3) {
             if (param3 < 100) {
               FullscreenOverlayInput.field_b = ArchiveConnectionSupport.createAccountErrorResult(param3, param1, -1);
@@ -36,7 +36,7 @@ final class RgbSpriteFrameLoader {
           }
           stackIn_12_0 = 90;
           stackIn_13_1 = !(13 <= ShapeLineRasterizer.field_d);
-          FullscreenOverlayInput.field_b = pa.createAccountSuccessResult(stackIn_12_0, stackIn_13_1);
+          FullscreenOverlayInput.field_b = MeshDataBase.createAccountSuccessResult(stackIn_12_0, stackIn_13_1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

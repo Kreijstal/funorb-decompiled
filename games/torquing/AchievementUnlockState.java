@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fa {
+final class AchievementUnlockState {
     static int field_e;
     static int field_d;
     static boolean field_a;
@@ -17,7 +17,7 @@ final class fa {
           ArchiveConnectionProgress.sendArchiveFileKeyRequest(var4, true, param0);
           return var4;
         }
-        fa.queueArchiveFileKeyRequest(5, -19, -58, -17);
+        AchievementUnlockState.queueArchiveFileKeyRequest(5, -19, -58, -17);
         var4.field_k = param1;
         var4.field_l = param3;
         ae.field_nb.addFirst((byte) 54, var4);
@@ -32,13 +32,13 @@ final class fa {
         RuntimeException var2 = null;
         var3 = Torquing.field_u;
         try {
-          var4 = (RankingRequest) (bh.field_c.beginBackward(param1 + 21386));
+          var4 = (RankingRequest) (RankingRequestQueue.field_c.beginBackward(param1 + 21386));
           if (param1 != -21386) {
             return;
           }
           while (var4 != null) {
             RankingRequestWriter.sendRankingRequest(true, param0, var4);
-            var4 = (RankingRequest) (bh.field_c.nextBackward(param1 - 2673));
+            var4 = (RankingRequest) (RankingRequestQueue.field_c.nextBackward(param1 - 2673));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

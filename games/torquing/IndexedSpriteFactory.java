@@ -15,7 +15,7 @@ final class IndexedSpriteFactory {
     }
 
     final static IndexedSprite buildFirstDecodedIndexedSprite(byte param0) {
-        IndexedSprite var1 = new IndexedSprite(GuestPlayConfirmationForm.field_E, NineSliceSpriteSupport.field_d, PacketBuffer.field_o[0], LabeledWidgetContainer.field_G[0], MenuScreenState.field_b[0], PasswordValidator.field_o[0], pn.field_b[0], SelectiveColorScaleTextureOperation.field_y);
+        IndexedSprite var1 = new IndexedSprite(GuestPlayConfirmationForm.field_E, NineSliceSpriteSupport.field_d, PacketBuffer.field_o[0], LabeledWidgetContainer.field_G[0], MenuScreenState.field_b[0], PasswordValidator.field_o[0], SpriteAlphaBuffers.field_b[0], SelectiveColorScaleTextureOperation.field_y);
         TileTextureOperation.clearDecodedSpriteData(0);
         if (param0 < -59) {
           return var1;

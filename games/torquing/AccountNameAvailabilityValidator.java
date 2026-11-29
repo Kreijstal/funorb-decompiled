@@ -87,7 +87,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           String var3 = (String) null;
           AccountNameAvailabilityValidator.formatArchiveLoadingProgress((String) null, (ResourceArchive) null, (String) null, (byte) -45);
         }
-        Torquing.field_w = in.field_a[param1];
+        Torquing.field_w = GameConnectionSetup.field_a[param1];
         DelegatingCanvas.field_b = oc.field_a[param1];
     }
 

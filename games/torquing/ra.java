@@ -63,7 +63,7 @@ final class ra {
           if (TranslucentSpriteLayer.field_i != null &&
             TranslucentSpriteLayer.field_i.focusLost) {
             ug.a(-116);
-            w.field_G.showDialog(new FullscreenStatusDialog(w.field_G, bl.field_b), (byte) 100);
+            w.field_G.showDialog(new FullscreenStatusDialog(w.field_G, MeshFaceNormal.field_b), (byte) 100);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

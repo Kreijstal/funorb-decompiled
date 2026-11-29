@@ -138,7 +138,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               jb.field_c.writePrefixedString(var15, (byte) -72);
               jb.field_c.writePrefixedString(var8, (byte) -72);
               var17 = (CharSequence) ((Object) param1);
-              jb.field_c.writePrefixedString(lp.a(var17, 109), (byte) -72);
+              jb.field_c.writePrefixedString(AppletHostSupport.a(var17, 109), (byte) -72);
               jb.field_c.writeShort(param6, 109);
               jb.field_c.writeByte(90, param4);
               jb.field_c.writeByte(90, var9);
@@ -205,9 +205,9 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 jl.field_T = new Boolean(NetworkArchiveRequest.a(ScaledVectorShape.field_d, 28066));
                 ScaledVectorShape.field_d.position = 0;
               } else {
-                fa.field_e = var9Lifetime1;
-                ef.field_a = ah.field_b;
-                oo.field_a = -1;
+                AchievementUnlockState.field_e = var9Lifetime1;
+                ef.field_a = IncomingPacketSupport.field_b;
+                PacketReceiveState.field_a = -1;
               }
             }
           }
@@ -228,9 +228,9 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               }
             }
           }
-          if (ef.field_a == ah.field_b &&
-            ah.a(param2 + 25980)) {
-            if (fa.field_e != 255) {
+          if (ef.field_a == IncomingPacketSupport.field_b &&
+            IncomingPacketSupport.isIncomingPayloadReady(param2 + 25980)) {
+            if (AchievementUnlockState.field_e != 255) {
               ColorToGrayscaleTextureOperation.field_u = ScaledVectorShape.field_d.readString((byte) 124);
             } else {
               var9_ref_String = ScaledVectorShape.field_d.readNullableString(19);
@@ -240,7 +240,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             }
             TrackerModuleArchiveAccess.closeAccountSocket(true);
             TrackerModule.field_J = false;
-            stackIn_57_0 = fa.field_e;
+            stackIn_57_0 = AchievementUnlockState.field_e;
             return stackIn_57_0;
           }
           if (CrossedWaveMaskTextureOperation.field_E == null) {

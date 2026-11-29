@@ -17,9 +17,9 @@ final class MeshSlotEffect {
         RuntimeException decompiledCaughtException = null;
         long var2_long = 0L;
         RuntimeException var2 = null;
-        ai var4_ref_ai = null;
+        DelayedIncomingPacket var4_ref_ai = null;
         int var4 = 0;
-        ai var5 = null;
+        DelayedIncomingPacket var5 = null;
         int var7 = 0;
         var7 = Torquing.field_u;
         try {
@@ -32,19 +32,19 @@ final class MeshSlotEffect {
           }
           if (NormalMapTextureOperation.field_x != 0 &&
             ResizableModalDialog.field_E < 0) {
-            var4_ref_ai = (ai) (qe.field_c.beginBackward(param1 - 21));
+            var4_ref_ai = (DelayedIncomingPacket) (DelayedPacketQueue.field_c.beginBackward(param1 - 21));
             if (var4_ref_ai != null &&
               var4_ref_ai.field_n < var2_long) {
               var4_ref_ai.unlink(0);
-              oo.field_a = var4_ref_ai.field_k.length;
+              PacketReceiveState.field_a = var4_ref_ai.field_k.length;
               ScaledVectorShape.field_d.position = 0;
-              for (var5_int = 0; var5_int < oo.field_a; var5_int++) {
+              for (var5_int = 0; var5_int < PacketReceiveState.field_a; var5_int++) {
                 ScaledVectorShape.field_d.payload[var5_int] = var4_ref_ai.field_k[var5_int];
               }
               UrlRequest.field_d = IntrusiveNodeHashTable.field_f;
               IntrusiveNodeHashTable.field_f = ProceduralTextureArchive.field_h;
-              ProceduralTextureArchive.field_h = fa.field_e;
-              fa.field_e = var4_ref_ai.field_j;
+              ProceduralTextureArchive.field_h = AchievementUnlockState.field_e;
+              AchievementUnlockState.field_e = var4_ref_ai.field_j;
               return true;
             }
           }
@@ -70,16 +70,16 @@ final class MeshSlotEffect {
               }
               ResizableModalDialog.field_E = ScaledVectorShape.field_d.readCipheredOpcode(true);
               ScaledVectorShape.field_d.position = 0;
-              oo.field_a = param0[ResizableModalDialog.field_E];
+              PacketReceiveState.field_a = param0[ResizableModalDialog.field_E];
             }
-            if (!ah.a(param1 ^ 23)) {
+            if (!IncomingPacketSupport.isIncomingPayloadReady(param1 ^ 23)) {
               return false;
             }
             if (NormalMapTextureOperation.field_x == 0) {
               UrlRequest.field_d = IntrusiveNodeHashTable.field_f;
               IntrusiveNodeHashTable.field_f = ProceduralTextureArchive.field_h;
-              ProceduralTextureArchive.field_h = fa.field_e;
-              fa.field_e = ResizableModalDialog.field_E;
+              ProceduralTextureArchive.field_h = AchievementUnlockState.field_e;
+              AchievementUnlockState.field_e = ResizableModalDialog.field_E;
               ResizableModalDialog.field_E = -1;
               return true;
             }
@@ -90,11 +90,11 @@ final class MeshSlotEffect {
                 var4 = 0;
               }
             }
-            var5 = new ai((long)var4 + var2_long, ResizableModalDialog.field_E, new byte[oo.field_a]);
-            for (var6 = 0; oo.field_a > var6; var6++) {
+            var5 = new DelayedIncomingPacket((long)var4 + var2_long, ResizableModalDialog.field_E, new byte[PacketReceiveState.field_a]);
+            for (var6 = 0; PacketReceiveState.field_a > var6; var6++) {
               var5.field_k[var6] = ScaledVectorShape.field_d.payload[var6];
             }
-            qe.field_c.addFirst((byte) 54, var5);
+            DelayedPacketQueue.field_c.addFirst((byte) 54, var5);
             ResizableModalDialog.field_E = -1;
             stackIn_20_0 = ResizableModalDialog.field_E;
           }
@@ -158,10 +158,10 @@ final class MeshSlotEffect {
           return 0;
         }
         if (0 == ImageProducerRasterBuffer.field_i) {
-          if (!lp.field_a.ensureIndexLoaded(-12749)) {
+          if (!AppletHostSupport.field_a.ensureIndexLoaded(-12749)) {
             return 20;
           }
-          if (!lp.field_a.tryLoadGroupByName(true, "commonui")) {
+          if (!AppletHostSupport.field_a.tryLoadGroupByName(true, "commonui")) {
             return 40;
           }
           if (!CrossGradientTextureOperation.field_v.ensureIndexLoaded(-12749)) {
@@ -188,10 +188,10 @@ final class MeshSlotEffect {
               return 29;
             }
           }
-          if (!lp.field_a.ensureIndexLoaded(-12749)) {
+          if (!AppletHostSupport.field_a.ensureIndexLoaded(-12749)) {
             return 43;
           }
-          if (!lp.field_a.tryLoadGroupByName(true, "commonui")) {
+          if (!AppletHostSupport.field_a.tryLoadGroupByName(true, "commonui")) {
             return 57;
           }
           if (!CrossGradientTextureOperation.field_v.ensureIndexLoaded(-12749)) {

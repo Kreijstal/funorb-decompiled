@@ -92,7 +92,7 @@ final class DialogHostState {
                 param1 = LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{param1}, param2 ^ 2, ThresholdTextureOperation.field_w);
               }
               if (ArchiveRequest.field_t) {
-                param1 = pn.field_a;
+                param1 = SpriteAlphaBuffers.field_a;
               }
               IsaacCipher.field_m.showResult(param0, param1, param2 ^ -259);
             }

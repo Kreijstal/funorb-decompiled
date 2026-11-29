@@ -67,9 +67,9 @@ final class IntHashTable {
               BufferedSocket.a(1, 0)) {
               var6_intLifetime1 = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
               if (0 != var6_intLifetime1) {
-                oo.field_a = -1;
+                PacketReceiveState.field_a = -1;
                 ef.field_a = DialWidgetRenderer.field_e;
-                fa.field_e = var6_intLifetime1;
+                AchievementUnlockState.field_e = var6_intLifetime1;
               }
               if (0 == var6_intLifetime1 ||
                 var9 != 0) {
@@ -87,7 +87,7 @@ final class IntHashTable {
             if (ef.field_a == qi.field_a &&
               BufferedSocket.a(1, 0)) {
               var6_intLifetime2 = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
-              fa.field_e = var6_intLifetime2;
+              AchievementUnlockState.field_e = var6_intLifetime2;
               ScaledVectorShape.field_d.position = 0;
               NormalMapTextureOperation.field_u = null;
               if (var6_intLifetime2 != 0 &&
@@ -99,18 +99,18 @@ final class IntHashTable {
                   return stackIn_51_0;
                 }
                 ef.field_a = DialWidgetRenderer.field_e;
-                oo.field_a = -1;
+                PacketReceiveState.field_a = -1;
                 if (var9 != 0) {
                   ef.field_a = QuickChatPhrase.field_t;
-                  oo.field_a = -1;
+                  PacketReceiveState.field_a = -1;
                 }
               } else {
                 ef.field_a = QuickChatPhrase.field_t;
-                oo.field_a = -1;
+                PacketReceiveState.field_a = -1;
               }
             }
             if (QuickChatPhrase.field_t == ef.field_a &&
-              ah.a(2)) {
+              IncomingPacketSupport.isIncomingPayloadReady(2)) {
               ShapeRasterState.field_e = ScaledVectorShape.field_d.readLong(param2 + 44);
               MarkerSliderWidget.field_E = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
               ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
@@ -148,7 +148,7 @@ final class IntHashTable {
               if (decompiledFrameCompleted0) {
                 IntrusiveDequeCursor.field_e = ScaledVectorShape.field_d.readString((byte) 126);
                 AchievementUnlockEvent.field_j = AccountNameNormalizer.normalizeAccountName((CharSequence) ((Object) IntrusiveDequeCursor.field_e), param2 + 82);
-                pa.field_c = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
+                MeshDataBase.field_c = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
                 ef.field_a = w.field_cb;
               }
               if (LevelEntity.field_i.getCredentialKind(false) != ResizableModalDialog.field_J) {
@@ -204,24 +204,24 @@ final class IntHashTable {
                 TextureSampleOperation.field_s[var8] = TextureSampleOperation.field_s[var8] + 50;
                 var8++;
               } while (var9 == 0);
-              stackIn_118_0 = fa.field_e;
+              stackIn_118_0 = AchievementUnlockState.field_e;
               return stackIn_118_0;
             }
             if (DialWidgetRenderer.field_e == ef.field_a &&
-              ah.a(2)) {
+              IncomingPacketSupport.isIncomingPayloadReady(2)) {
               TrackerModuleArchiveAccess.closeAccountSocket(true);
-              if (7 == fa.field_e &&
+              if (7 == AchievementUnlockState.field_e &&
                 !TrackerModule.field_J) {
                 TrackerModule.field_J = true;
                 stackIn_137_0 = -1;
                 return stackIn_137_0;
               }
-              if (fa.field_e == 7) {
-                fa.field_e = 3;
+              if (AchievementUnlockState.field_e == 7) {
+                AchievementUnlockState.field_e = 3;
               }
               ColorToGrayscaleTextureOperation.field_u = ScaledVectorShape.field_d.readString((byte) 125);
               TrackerModule.field_J = false;
-              stackIn_135_0 = fa.field_e;
+              stackIn_135_0 = AchievementUnlockState.field_e;
               return stackIn_135_0;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -456,8 +456,8 @@ final class IntHashTable {
                 LevelPhysicsIntegrator.field_b[var23] = -2147483648;
               }
               if (param6) {
-                dj.field_c[var23] = var27 >> oe.field_b;
-                gi.field_a[var23] = var28 >> oe.field_b;
+                MeshTextureMappingSupport.field_c[var23] = var27 >> oe.field_b;
+                MeshScalingSupport.field_a[var23] = var28 >> oe.field_b;
                 ShadowMaskContribution.field_k[var23] = var29;
               }
               var23++;
@@ -478,7 +478,7 @@ final class IntHashTable {
                 var24 = param0.field_N[var23];
                 var25 = param0.field_v[var23];
                 var26 = param0.field_w[var23];
-                in.field_b[var23] = (var18 * var26 + var12 * var24 + var25 * var15 >> 16) + var9;
+                GameConnectionSetup.field_b[var23] = (var18 * var26 + var12 * var24 + var25 * var15 >> 16) + var9;
                 PasswordFieldRenderer.field_s[var23] = var10 + (var19 * var26 + (var25 * var16 + var13 * var24) >> 16);
                 CrossedWaveMaskTextureOperation.field_z[var23] = var11 + (var24 * var14 + var25 * var17 + var26 * var20 >> 16);
                 var24 = param0.field_L[var23];
@@ -759,7 +759,7 @@ final class IntHashTable {
           if (param3 != 32) {
             IntHashTable.a((String) null, (String) null, (byte) -26, false, true, 109);
           }
-          stackIn_4_0 = sh.b(0);
+          stackIn_4_0 = AccountDialogInput.pollAccountDialogResult(0);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

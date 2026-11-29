@@ -124,10 +124,10 @@ final class ProxySocketConnector extends SocketConnector {
           }
           MouseInputHandler.field_d = SliderScaleRenderer.field_f;
           jl.field_S = jl.field_S + 1;
-          n.field_t = qi.field_b;
+          NoisePermutationEntry.field_t = qi.field_b;
           k.field_e = SliderScaleRenderer.field_b;
-          LoginMethod.field_a = n.field_x;
-          n.field_x = false;
+          LoginMethod.field_a = NoisePermutationEntry.field_x;
+          NoisePermutationEntry.field_x = false;
           DualLinkNode.field_o = PlayerBall.field_l;
           NormalMapTextureOperation.field_s = SocketJs5Transport.field_u;
           IntrusiveDequeCursor.field_c = PolygonShadowCaster.field_r;

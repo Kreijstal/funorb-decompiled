@@ -26,7 +26,7 @@ final class ResourceArchive {
           param1 < 0 ||
           param2 >= this.field_e.field_h.length ||
           param1 >= this.field_e.field_h[param2]) {
-          if (fa.field_a) {
+          if (AchievementUnlockState.field_a) {
             throw new IllegalArgumentException(param2 + " " + param1);
           }
           return false;
@@ -557,7 +557,7 @@ final class ResourceArchive {
           this.field_e.field_h[param1] != 0) {
           return true;
         }
-        if (fa.field_a) {
+        if (AchievementUnlockState.field_a) {
           throw new IllegalArgumentException(Integer.toString(param1));
         }
         return false;

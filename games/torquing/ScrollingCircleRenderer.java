@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nc {
+final class ScrollingCircleRenderer {
     static int field_a;
     static String field_c;
     static String field_b;
     static Sprite[] field_d;
 
-    final static void a(int param0, boolean param1) {
+    final static void drawScrollingCircleClusters(int param0, boolean param1) {
         ScrollingCircleCluster var2 = null;
         int var3 = 0;
         int var4 = Torquing.field_u;
@@ -31,7 +31,7 @@ final class nc {
             var2 = (ScrollingCircleCluster) (StandardContentDialog.field_Y.nextBackward(-24059));
           }
           if (!param1) {
-            nc.clearStaticReferences(-39);
+            ScrollingCircleRenderer.clearStaticReferences(-39);
             return;
           }
         } catch (RuntimeException runtimeException) {

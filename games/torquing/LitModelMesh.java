@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class LitModelMesh extends bk {
+final class LitModelMesh extends LitMeshBase {
     int[] field_i;
     int[] field_s;
     int[] field_f;
@@ -135,13 +135,13 @@ final class LitModelMesh extends bk {
         int var10;
         int var11;
         int var12;
-        dd var13;
+        MeshVertexNormal var13;
         int var14;
         int var15;
         int var16;
         int[] var17;
-        bl var18;
-        bl var19;
+        MeshFaceNormal var18;
+        MeshFaceNormal var19;
         int[] var20;
         int var9Lifetime1;
         int var10Lifetime1;

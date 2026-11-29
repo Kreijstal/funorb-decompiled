@@ -82,7 +82,7 @@ final class TileTextureOperation extends TextureOperation {
         }
         MenuScreenState.field_b = null;
         SelectiveColorScaleTextureOperation.field_y = null;
-        pn.field_b = (byte[][]) null;
+        SpriteAlphaBuffers.field_b = (byte[][]) null;
         PacketBuffer.field_o = null;
         PasswordValidator.field_o = null;
     }

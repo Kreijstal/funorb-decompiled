@@ -174,7 +174,7 @@ final class NormalMapTextureOperation extends TextureOperation {
               TrackerModuleArchiveAccess.closeAccountSocket(true);
               return;
             }
-            var5_int = -var10.position + oo.field_a;
+            var5_int = -var10.position + PacketReceiveState.field_a;
             var12 = var4_ref_h.field_k;
             var11 = var12;
             var6 = var11;

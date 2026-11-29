@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qe {
+final class DelayedPacketQueue {
     static IntrusiveDeque field_c;
     static char[] field_b;
     static String field_a;

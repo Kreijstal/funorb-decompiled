@@ -12,8 +12,8 @@ final class ShadowMaskContribution extends IntrusiveNode {
 
     final static String getHoveredControlTooltip(int param0) {
         if (!DropTargetWidgetContainer.field_E &&
-          lp.field_b >= MatchingFieldValidator.field_l &&
-          MatchingFieldValidator.field_l + TooltipPanel.field_g > lp.field_b) {
+          AppletHostSupport.field_b >= MatchingFieldValidator.field_l &&
+          MatchingFieldValidator.field_l + TooltipPanel.field_g > AppletHostSupport.field_b) {
           return SlopeMagnitudeTextureOperation.field_t;
         }
         if (param0 == 0) {

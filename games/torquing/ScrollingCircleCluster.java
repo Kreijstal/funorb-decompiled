@@ -49,7 +49,7 @@ final class ScrollingCircleCluster extends IntrusiveNode {
               return true;
             }
           }
-          var2Lifetime1 = qe.field_b;
+          var2Lifetime1 = DelayedPacketQueue.field_b;
           for (var3Lifetime1 = 0; var2Lifetime1.length > var3Lifetime1; var3Lifetime1++) {
             var4Lifetime1 = var2Lifetime1[var3Lifetime1];
             if (var4Lifetime1 == param0) {

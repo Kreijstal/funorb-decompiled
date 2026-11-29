@@ -151,17 +151,17 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         RuntimeException decompiledCaughtException = null;
         try {
           super.pointerReleased(param0, param1, param2, (byte) 124, param4, param5);
-          var8 = lp.field_d;
+          var8 = AppletHostSupport.field_d;
           if (var8 != null &&
             this.containsPointer(param5, param2, param1, param0, 121)) {
             if (!(this.listener instanceof WidgetDropListener)) {
               if (var8.listener instanceof WidgetDropListener) {
                 ((WidgetDropListener) (var8.listener)).widgetDropped(3139, var8, this);
-                lp.field_d = null;
+                AppletHostSupport.field_d = null;
               }
             } else {
               ((WidgetDropListener) (this.listener)).widgetDropped(3139, var8, this);
-              lp.field_d = null;
+              AppletHostSupport.field_d = null;
             }
           }
           if (param3 > 109) {

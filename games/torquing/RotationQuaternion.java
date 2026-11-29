@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class RotationQuaternion {
-    static uk field_c;
+    static SecondaryNodeHashTable field_c;
     double field_e;
     double field_b;
     double field_d;

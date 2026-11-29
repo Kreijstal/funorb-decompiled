@@ -16,7 +16,7 @@ final class TextLineMetrics {
             field_d = 19;
           }
           Bzip2State.field_F = param0;
-          gi.field_d = param6;
+          MeshScalingSupport.field_d = param6;
           NormalMapTextureOperation.field_w = param3;
           DiskArchiveRequest.field_y = param5;
           EmailAvailabilityRequest.field_d = param2;

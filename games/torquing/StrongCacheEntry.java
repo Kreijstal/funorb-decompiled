@@ -41,10 +41,10 @@ final class StrongCacheEntry extends CacheEntry {
         try {
           var14 = ScaledVectorShape.field_d;
           var2 = var14.readUnsignedByte((byte) -101);
-          var3_ref = (RankingRequest) (bh.field_c.beginBackward(0));
+          var3_ref = (RankingRequest) (RankingRequestQueue.field_c.beginBackward(0));
           while (var3_ref != null) {
             if (var2 != var3_ref.field_j) {
-              var3_ref = (RankingRequest) (bh.field_c.nextBackward(-24059));
+              var3_ref = (RankingRequest) (RankingRequestQueue.field_c.nextBackward(-24059));
               continue;
             }
             break;
@@ -79,7 +79,7 @@ final class StrongCacheEntry extends CacheEntry {
             var9 = 0;
             var10 = 0;
             while (var9 < var8) {
-              var11 = lp.field_g[var9];
+              var11 = AppletHostSupport.field_g[var9];
               var6[0][var10] = IterableNodeHashTable.field_d[var11];
               var18[0][4 * var10] = AccountNameAvailabilityValidator.field_o[var11];
               var18[0][var10 * 4 + 1] = NormalMapTextureOperation.field_y[var11];
@@ -97,7 +97,7 @@ final class StrongCacheEntry extends CacheEntry {
             var13 = 0;
             var10Lifetime1 = var13;
             while (var9Lifetime1 < var8) {
-              var11Lifetime1 = lp.field_g[var9Lifetime1 + var5];
+              var11Lifetime1 = AppletHostSupport.field_g[var9Lifetime1 + var5];
               var6[1][var13] = IterableNodeHashTable.field_d[var11Lifetime1];
               var18[1][var13 * 4] = AccountNameAvailabilityValidator.field_o[var11Lifetime1];
               var18[1][4 * var13 + 1] = NormalMapTextureOperation.field_y[var11Lifetime1];

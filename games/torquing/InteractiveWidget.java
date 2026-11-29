@@ -78,7 +78,7 @@ class InteractiveWidget extends UiWidget {
     }
 
     InteractiveWidget(String param0, WidgetEventListener param1) {
-        this(param0, ah.field_c.field_k, param1);
+        this(param0, IncomingPacketSupport.field_c.field_k, param1);
     }
 
     InteractiveWidget(String param0, WidgetRenderer param1, WidgetEventListener param2) {
@@ -185,11 +185,11 @@ class InteractiveWidget extends UiWidget {
           int var5_int = 5 % ((param0 + 28) / 43);
           if (this.field_l != 0 &&
             this.field_l != MouseInputHandler.field_d) {
-            if (this.containsPointer(k.field_e, n.field_t, param3, param2, 119) &&
+            if (this.containsPointer(k.field_e, NoisePermutationEntry.field_t, param3, param2, 119) &&
               MouseInputHandler.field_d == 0) {
-              this.activateFromInput(this.field_l, -param2 + k.field_e, -1, n.field_t - param3);
+              this.activateFromInput(this.field_l, -param2 + k.field_e, -1, NoisePermutationEntry.field_t - param3);
             }
-            this.pointerReleased(param2, param3, n.field_t, (byte) 120, param1, k.field_e);
+            this.pointerReleased(param2, param3, NoisePermutationEntry.field_t, (byte) 120, param1, k.field_e);
           }
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "lg.P(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
@@ -337,7 +337,7 @@ class InteractiveWidget extends UiWidget {
         this.field_y = true;
         this.field_z = false;
         this.field_x = true;
-        this.renderer = ah.field_c.field_a;
+        this.renderer = IncomingPacketSupport.field_c.field_a;
     }
 
     static {

@@ -39,7 +39,7 @@ abstract class FullscreenOverlayInput {
             }
             var2 = 1;
           }
-          DottedFocusRenderer.field_g.updatePointerSelection(true, ShapeRasterState.findOverlayOptionAt(16452, n.field_t, k.field_e), ShapeRasterState.findOverlayOptionAt(16452, NormalMapTextureOperation.field_s, IntrusiveDequeCursor.field_c));
+          DottedFocusRenderer.field_g.updatePointerSelection(true, ShapeRasterState.findOverlayOptionAt(16452, NoisePermutationEntry.field_t, k.field_e), ShapeRasterState.findOverlayOptionAt(16452, NormalMapTextureOperation.field_s, IntrusiveDequeCursor.field_c));
           if (DottedFocusRenderer.field_g.isClickOrConfirmRequested((byte) -60)) {
             var1_int = 1;
           }

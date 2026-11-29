@@ -297,16 +297,16 @@ final class ji {
     }
 
     final static AccountServiceResult pollAccountCreationResult(boolean param0) {
-        if (bh.field_a == MonochromeRowCache.field_h) {
+        if (RankingRequestQueue.field_a == MonochromeRowCache.field_h) {
           throw new IllegalStateException();
         }
         if (param0) {
           return (AccountServiceResult) null;
         }
-        if (HighscoreRetrySupport.field_c != bh.field_a) {
+        if (HighscoreRetrySupport.field_c != RankingRequestQueue.field_a) {
           return null;
         }
-        bh.field_a = MonochromeRowCache.field_h;
+        RankingRequestQueue.field_a = MonochromeRowCache.field_h;
         return FullscreenOverlayInput.field_b;
     }
 

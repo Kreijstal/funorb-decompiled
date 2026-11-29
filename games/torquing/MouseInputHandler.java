@@ -20,7 +20,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (null != ef.field_b) {
             jl.field_S = 0;
             SliderScaleRenderer.field_f = 0;
-            n.field_x = true;
+            NoisePermutationEntry.field_x = true;
             var2_int = param0.getModifiers();
             if ((var2_int & 4) != 0) {
             }
@@ -61,7 +61,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           jl.field_S = 0;
           qi.field_b = param0.getX();
           SliderScaleRenderer.field_b = param0.getY();
-          n.field_x = true;
+          NoisePermutationEntry.field_x = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -122,7 +122,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               SliderScaleRenderer.field_f = 2;
             }
             var2_int = param0.getModifiers();
-            n.field_x = true;
+            NoisePermutationEntry.field_x = true;
             if ((var2_int & 4) != 0) {
             }
             if (0 != (var2_int & 16)) {
@@ -216,7 +216,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             jl.field_S = 0;
             qi.field_b = -1;
             SliderScaleRenderer.field_b = -1;
-            n.field_x = true;
+            NoisePermutationEntry.field_x = true;
           }
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "ul.mouseExited(" + (param0 != null ? "{...}" : "null") + ')');
@@ -229,7 +229,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             jl.field_S = 0;
             qi.field_b = param0.getX();
             SliderScaleRenderer.field_b = param0.getY();
-            n.field_x = true;
+            NoisePermutationEntry.field_x = true;
           }
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "ul.mouseDragged(" + (param0 != null ? "{...}" : "null") + ')');
@@ -249,7 +249,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           jl.field_S = 0;
           qi.field_b = param0.getX();
           SliderScaleRenderer.field_b = param0.getY();
-          n.field_x = true;
+          NoisePermutationEntry.field_x = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

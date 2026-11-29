@@ -138,7 +138,7 @@ final class hg {
           }
           var2Lifetime4 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 106, "spikes");
           if (null != var2Lifetime4) {
-            gi.field_b = SecondaryNodeDeque.a(var2Lifetime4, false);
+            MeshScalingSupport.field_b = SecondaryNodeDeque.a(var2Lifetime4, false);
           }
           var2Lifetime5 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -59, "gyro");
           if (var2Lifetime5 != null) {
@@ -150,7 +150,7 @@ final class hg {
           }
           var2Lifetime7 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -79, "skin");
           if (null != var2Lifetime7) {
-            nc.field_c = SecondaryNodeDeque.a(var2Lifetime7, false);
+            ScrollingCircleRenderer.field_c = SecondaryNodeDeque.a(var2Lifetime7, false);
           }
           var2Lifetime8 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -43, "unknown_quantity");
           if (null != var2Lifetime8) {
@@ -246,72 +246,72 @@ final class hg {
           }
           var2Lifetime31 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -62, "achievement_criteria,0");
           if (var2Lifetime31 != null) {
-            cn.field_a[0] = SecondaryNodeDeque.a(var2Lifetime31, false);
+            AchievementRequirements.field_a[0] = SecondaryNodeDeque.a(var2Lifetime31, false);
           }
           var2Lifetime32 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -49, "achievement_criteria,1");
           if (null != var2Lifetime32) {
-            cn.field_a[1] = SecondaryNodeDeque.a(var2Lifetime32, false);
+            AchievementRequirements.field_a[1] = SecondaryNodeDeque.a(var2Lifetime32, false);
           }
           var2Lifetime33 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 109, "achievement_criteria,2");
           if (var2Lifetime33 != null) {
-            cn.field_a[2] = SecondaryNodeDeque.a(var2Lifetime33, false);
+            AchievementRequirements.field_a[2] = SecondaryNodeDeque.a(var2Lifetime33, false);
           }
           var2Lifetime34 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 125, "achievement_criteria,3");
           if (var2Lifetime34 != null) {
-            cn.field_a[3] = SecondaryNodeDeque.a(var2Lifetime34, false);
+            AchievementRequirements.field_a[3] = SecondaryNodeDeque.a(var2Lifetime34, false);
           }
           var2Lifetime35 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 113, "achievement_criteria,4");
           if (var2Lifetime35 != null) {
-            cn.field_a[4] = SecondaryNodeDeque.a(var2Lifetime35, false);
+            AchievementRequirements.field_a[4] = SecondaryNodeDeque.a(var2Lifetime35, false);
           }
           var2Lifetime36 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 116, "achievement_criteria,5");
           if (null != var2Lifetime36) {
-            cn.field_a[5] = SecondaryNodeDeque.a(var2Lifetime36, false);
+            AchievementRequirements.field_a[5] = SecondaryNodeDeque.a(var2Lifetime36, false);
           }
           var2Lifetime37 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 108, "achievement_criteria,6");
           var3 = -99 / ((20 - param0) / 43);
           if (null != var2Lifetime37) {
-            cn.field_a[6] = SecondaryNodeDeque.a(var2Lifetime37, false);
+            AchievementRequirements.field_a[6] = SecondaryNodeDeque.a(var2Lifetime37, false);
           }
           var2Lifetime38 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -112, "achievement_criteria,7");
           if (var2Lifetime38 != null) {
-            cn.field_a[7] = SecondaryNodeDeque.a(var2Lifetime38, false);
+            AchievementRequirements.field_a[7] = SecondaryNodeDeque.a(var2Lifetime38, false);
           }
           var2Lifetime39 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 119, "achievement_criteria,8");
           if (null != var2Lifetime39) {
-            cn.field_a[8] = SecondaryNodeDeque.a(var2Lifetime39, false);
+            AchievementRequirements.field_a[8] = SecondaryNodeDeque.a(var2Lifetime39, false);
           }
           var2Lifetime40 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 111, "achievement_criteria,9");
           if (var2Lifetime40 != null) {
-            cn.field_a[9] = SecondaryNodeDeque.a(var2Lifetime40, false);
+            AchievementRequirements.field_a[9] = SecondaryNodeDeque.a(var2Lifetime40, false);
           }
           var2Lifetime41 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 127, "achievement_criteria,10");
           if (null != var2Lifetime41) {
-            cn.field_a[10] = SecondaryNodeDeque.a(var2Lifetime41, false);
+            AchievementRequirements.field_a[10] = SecondaryNodeDeque.a(var2Lifetime41, false);
           }
           var2Lifetime42 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 106, "achievement_criteria,11");
           if (var2Lifetime42 != null) {
-            cn.field_a[11] = SecondaryNodeDeque.a(var2Lifetime42, false);
+            AchievementRequirements.field_a[11] = SecondaryNodeDeque.a(var2Lifetime42, false);
           }
           var2Lifetime43 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 104, "achievement_criteria,12");
           if (null != var2Lifetime43) {
-            cn.field_a[12] = SecondaryNodeDeque.a(var2Lifetime43, false);
+            AchievementRequirements.field_a[12] = SecondaryNodeDeque.a(var2Lifetime43, false);
           }
           var2Lifetime44 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 117, "achievement_criteria,13");
           if (var2Lifetime44 != null) {
-            cn.field_a[13] = SecondaryNodeDeque.a(var2Lifetime44, false);
+            AchievementRequirements.field_a[13] = SecondaryNodeDeque.a(var2Lifetime44, false);
           }
           var2Lifetime45 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 121, "achievement_criteria,14");
           if (null != var2Lifetime45) {
-            cn.field_a[14] = SecondaryNodeDeque.a(var2Lifetime45, false);
+            AchievementRequirements.field_a[14] = SecondaryNodeDeque.a(var2Lifetime45, false);
           }
           var2Lifetime46 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 115, "achievement_criteria,15");
           if (null != var2Lifetime46) {
-            cn.field_a[15] = SecondaryNodeDeque.a(var2Lifetime46, false);
+            AchievementRequirements.field_a[15] = SecondaryNodeDeque.a(var2Lifetime46, false);
           }
           var2Lifetime47 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -48, "achievement_criteria,16");
           if (null != var2Lifetime47) {
-            cn.field_a[16] = SecondaryNodeDeque.a(var2Lifetime47, false);
+            AchievementRequirements.field_a[16] = SecondaryNodeDeque.a(var2Lifetime47, false);
           }
           var2Lifetime48 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -54, "powerup_descriptions,0");
           if (null != var2Lifetime48) {
@@ -427,11 +427,11 @@ final class hg {
           }
           var2Lifetime76 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -55, "highscores_mine");
           if (var2Lifetime76 != null) {
-            qe.field_a = SecondaryNodeDeque.a(var2Lifetime76, false);
+            DelayedPacketQueue.field_a = SecondaryNodeDeque.a(var2Lifetime76, false);
           }
           var2Lifetime77 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -64, "highscores_besteach");
           if (var2Lifetime77 != null) {
-            ai.field_m = SecondaryNodeDeque.a(var2Lifetime77, false);
+            DelayedIncomingPacket.field_m = SecondaryNodeDeque.a(var2Lifetime77, false);
           }
           var2Lifetime78 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 107, "graphics_low");
           if (null != var2Lifetime78) {
@@ -483,11 +483,11 @@ final class hg {
           }
           var2Lifetime90 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 106, "circuitous_route");
           if (null != var2Lifetime90) {
-            nc.field_b = SecondaryNodeDeque.a(var2Lifetime90, false);
+            ScrollingCircleRenderer.field_b = SecondaryNodeDeque.a(var2Lifetime90, false);
           }
           var2Lifetime91 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -29, "leap_of_faith");
           if (var2Lifetime91 != null) {
-            bl.field_e = SecondaryNodeDeque.a(var2Lifetime91, false);
+            MeshFaceNormal.field_e = SecondaryNodeDeque.a(var2Lifetime91, false);
           }
           var2Lifetime92 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -30, "mustlogin,0");
           if (var2Lifetime92 != null) {

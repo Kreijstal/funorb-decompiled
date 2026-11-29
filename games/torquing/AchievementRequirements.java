@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cn {
+final class AchievementRequirements {
     static String[] field_a;
     static int field_b;
     private static String field_z;

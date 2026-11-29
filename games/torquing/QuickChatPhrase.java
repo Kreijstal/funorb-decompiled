@@ -125,7 +125,7 @@ final class QuickChatPhrase extends DualLinkNode {
         Sprite[] var1 = new Sprite[TriangleShadowMask.field_g];
         for (var2 = 0; TriangleShadowMask.field_g > var2; var2++) {
           var3 = PasswordValidator.field_o[var2] * MenuScreenState.field_b[var2];
-          var4 = pn.field_b[var2];
+          var4 = SpriteAlphaBuffers.field_b[var2];
           var5 = new int[var3];
           for (var6 = 0; var6 < var3; var6++) {
             var5[var6] = SelectiveColorScaleTextureOperation.field_y[ie.bitwiseAnd(255, (int) var4[var6])];

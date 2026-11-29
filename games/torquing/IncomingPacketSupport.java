@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ah extends qf {
+class IncomingPacketSupport extends qf {
     static AccountConnectionPhase field_b;
     static WidgetTheme field_c;
 
@@ -45,40 +45,40 @@ class ah extends qf {
         return stackIn_5_0;
     }
 
-    final static boolean a(int param0) {
-        if (oo.field_a == -1) {
+    final static boolean isIncomingPayloadReady(int param0) {
+        if (PacketReceiveState.field_a == -1) {
           if (!BufferedSocket.a(1, 0)) {
             return false;
           }
-          oo.field_a = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
+          PacketReceiveState.field_a = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
           ScaledVectorShape.field_d.position = 0;
         }
-        if (oo.field_a == -2) {
+        if (PacketReceiveState.field_a == -2) {
           if (!BufferedSocket.a(2, 0)) {
             return false;
           }
-          oo.field_a = ScaledVectorShape.field_d.readUnsignedShort(7088);
+          PacketReceiveState.field_a = ScaledVectorShape.field_d.readUnsignedShort(7088);
           ScaledVectorShape.field_d.position = 0;
         }
         if (param0 == 2) {
-          return BufferedSocket.a(oo.field_a, 0);
+          return BufferedSocket.a(PacketReceiveState.field_a, 0);
         }
         return true;
     }
 
-    final static String c(int param0) {
+    final static String getRequestedPolicyPage(int param0) {
         if (param0 != 2048) {
-          ah.sampleFixedPointSine((byte) -71, 109);
+          IncomingPacketSupport.sampleFixedPointSine((byte) -71, 109);
           return IntrusiveNodeHashTable.field_c;
         }
         return IntrusiveNodeHashTable.field_c;
     }
 
-    public static void b(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_b = null;
         field_c = null;
         if (param0 != 1) {
-          ah.sampleFixedPointSine((byte) -16, 95);
+          IncomingPacketSupport.sampleFixedPointSine((byte) -16, 95);
         }
     }
 

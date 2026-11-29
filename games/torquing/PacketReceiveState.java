@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class oo {
+abstract class PacketReceiveState {
     static int field_a;
     static int field_b;
 
@@ -12,7 +12,7 @@ abstract class oo {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isGameSessionConnected(int param0) {
         if (param0 != 16158) {
           return false;
         }

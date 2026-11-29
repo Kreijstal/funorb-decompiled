@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sh {
-    static uk field_a;
+final class AccountDialogInput {
+    static SecondaryNodeHashTable field_a;
 
-    final static int b(int param0) {
+    final static int pollAccountDialogResult(int param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -39,7 +39,7 @@ final class sh {
             stackIn_18_0 = 1;
             return stackIn_18_0;
           }
-          if (bh.field_a != ByteArrayPoolSupport.field_b) {
+          if (RankingRequestQueue.field_a != ByteArrayPoolSupport.field_b) {
             return -1;
           }
           stackIn_22_0 = 2;

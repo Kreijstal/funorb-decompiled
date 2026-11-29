@@ -123,8 +123,8 @@ final class MandelbrotTextureOperation extends TextureOperation {
     }
 
     final static void a(int param0, int param1, boolean param2, int param3, int param4, int param5) {
-        uk.field_a[PlayerBall.field_o] = param5;
-        lp.field_g[PlayerBall.field_o] = PlayerBall.field_o;
+        SecondaryNodeHashTable.field_a[PlayerBall.field_o] = param5;
+        AppletHostSupport.field_g[PlayerBall.field_o] = PlayerBall.field_o;
         AccountNameAvailabilityValidator.field_o[PlayerBall.field_o] = param0;
         if (param0 > ActiveSampleStreamNode.field_l) {
           ShapeRasterState.field_g = param0;

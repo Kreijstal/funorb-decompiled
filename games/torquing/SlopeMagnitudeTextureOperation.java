@@ -35,7 +35,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
           } else {
             stackIn_4_0 = 74;
             stackIn_5_1 = !(ShapeLineRasterizer.field_d >= 13);
-            qi.field_d = pa.createAccountSuccessResult(stackIn_4_0, stackIn_5_1);
+            qi.field_d = MeshDataBase.createAccountSuccessResult(stackIn_4_0, stackIn_5_1);
             var6 = (String[]) null;
             AccountValidationSupport.updateNameSuggestionPanels(102, (String[]) null);
           }
@@ -172,7 +172,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             SoftwareRasterizer.saveClip(HslAdjustTextureOperation.field_w);
             var11 = new Sprite(StandardContentDialog.field_db.field_s + 4, 4 + StandardContentDialog.field_db.field_t);
             var11.bindAsRenderTarget();
-            StandardContentDialog.field_db.drawGrayModulated(2, 2, fa.field_c);
+            StandardContentDialog.field_db.drawGrayModulated(2, 2, AchievementUnlockState.field_c);
             MandelbrotTextureOperation.expandSpriteOutline(0, false, var11, var11.field_t, var11.field_s, 1, 0, 2);
             StandardContentDialog.field_db = var11;
             QuickChatPhrase.field_w = StandardContentDialog.field_db.copyMirroredHorizontally();
@@ -190,7 +190,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             var12.draw(18 - mk.field_a.field_v, -mk.field_a.field_r + 241);
             for (var7 = 0; ScrollingCircleCluster.field_k.length > var7; var7++) {
               ModalDialogHost.field_H[var7].bindAsRenderTarget();
-              DelayedPcmStream.field_o.drawParagraph(ScrollingCircleCluster.field_k[var7], 3, 3, ModalDialogHost.field_H[var7].field_s - 6, ModalDialogHost.field_H[var7].field_t - 6, fa.field_c, -1, 1, 1, DelayedPcmStream.field_o.field_t + DelayedPcmStream.field_o.field_x);
+              DelayedPcmStream.field_o.drawParagraph(ScrollingCircleCluster.field_k[var7], 3, 3, ModalDialogHost.field_H[var7].field_s - 6, ModalDialogHost.field_H[var7].field_t - 6, AchievementUnlockState.field_c, -1, 1, 1, DelayedPcmStream.field_o.field_t + DelayedPcmStream.field_o.field_x);
               MandelbrotTextureOperation.expandSpriteOutline(0, false, ModalDialogHost.field_H[var7], ModalDialogHost.field_H[var7].field_t, ModalDialogHost.field_H[var7].field_s, 1, 0, 3);
             }
             ScrollingCircleCluster.field_k = null;
@@ -203,7 +203,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             LabeledWidgetContainer.field_E = 231 + (CrossedWaveMaskTextureOperation.field_s.field_s - ThresholdTextureOperation.field_t.field_s) / 2;
             MenuSelectionInput.field_j = (-ThresholdTextureOperation.field_t.field_s + CrossedWaveMaskTextureOperation.field_s.field_s) / 2 + 434;
             ScaledEllipse.field_h = 390 + (-ThresholdTextureOperation.field_t.field_t + CrossedWaveMaskTextureOperation.field_s.field_t) / 2;
-            nc.field_a = 390 + (CrossedWaveMaskTextureOperation.field_s.field_t - ThresholdTextureOperation.field_t.field_t) / 2;
+            ScrollingCircleRenderer.field_a = 390 + (CrossedWaveMaskTextureOperation.field_s.field_t - ThresholdTextureOperation.field_t.field_t) / 2;
           }
           if (param0 != -1) {
             field_u = (MouseWheelInput) null;
@@ -217,7 +217,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             var2Lifetime1 = SoftwareRasterizer.field_j;
             var3Lifetime1 = SoftwareRasterizer.field_d;
             SoftwareRasterizer.saveClip(HslAdjustTextureOperation.field_w);
-            var14 = LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{rl.field_b[ProxySocketConnector.field_j]}, 0, HighscoreSubmission.field_t);
+            var14 = LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{MembershipPriceTable.field_b[ProxySocketConnector.field_j]}, 0, HighscoreSubmission.field_t);
             var5 = TrackerModule.field_O.maxLineWidth(var14, WidgetContainer.field_x);
             var6Lifetime1 = TrackerModule.field_O.textHeight(var14, WidgetContainer.field_x, TrackerModule.field_O.field_x + TrackerModule.field_O.field_t);
             var7Lifetime1 = (-var5 + WidgetContainer.field_x) / 2 + EmailAvailabilityRequest.field_d;
@@ -232,7 +232,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
               var5 = var5 + var9_int * 2;
               Bzip2State.field_F.field_w = Bzip2State.field_F.field_w + var9_int * 2;
               EmailAvailabilityRequest.field_d = EmailAvailabilityRequest.field_d + var9_int;
-              gi.field_d = gi.field_d - var9_int;
+              MeshScalingSupport.field_d = MeshScalingSupport.field_d - var9_int;
               Bzip2State.field_F.field_v = Bzip2State.field_F.field_v + var9_int;
             }
             if (var5 + var7Lifetime1 > Bzip2State.field_F.field_w) {
@@ -241,7 +241,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
               var5 = var5 + 2 * var9_intLifetime1;
               EmailAvailabilityRequest.field_d = EmailAvailabilityRequest.field_d + var9_intLifetime1;
               var7Lifetime1 = var7Lifetime1 + var9_intLifetime1;
-              gi.field_d = gi.field_d - var9_intLifetime1;
+              MeshScalingSupport.field_d = MeshScalingSupport.field_d - var9_intLifetime1;
               Bzip2State.field_F.field_v = Bzip2State.field_F.field_v + var9_intLifetime1;
             }
             if (var8 < 0) {
@@ -271,7 +271,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             var9.draw(0, 0);
             MouseWheelInput.field_b = new Sprite(640, 480);
             MouseWheelInput.field_b.bindAsRenderTarget();
-            Bzip2State.field_F.drawRotated((Bzip2State.field_F.field_w >> 1) + gi.field_d, Torquing.field_x + (Bzip2State.field_F.field_u >> 1), LevelObject.field_n, 4096);
+            Bzip2State.field_F.drawRotated((Bzip2State.field_F.field_w >> 1) + MeshScalingSupport.field_d, Torquing.field_x + (Bzip2State.field_F.field_u >> 1), LevelObject.field_n, 4096);
             Bzip2State.field_F = null;
             MouseWheelInput.field_b.trimTransparentBorders();
             SoftwareRasterizer.setRasterBuffer(var28, var2Lifetime1, var3Lifetime1);
@@ -365,7 +365,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             if (WavePatternTextureOperation.field_s.field_g == 1) {
               TextLineMetrics.a(-4 + CrossedWaveMaskTextureOperation.field_s.field_s, CrossedWaveMaskTextureOperation.field_s.field_t * 7 / 12, 436, (byte) 16, 64, 392);
             }
-            stackIn_66_0 = nc.field_a;
+            stackIn_66_0 = ScrollingCircleRenderer.field_a;
             stackIn_66_1 = MenuSelectionInput.field_j;
             stackIn_66_2 = 0;
             stackIn_67_3 = (1 == WavePatternTextureOperation.field_s.field_g);
@@ -379,15 +379,15 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
               k.field_e < StandardContentDialog.field_db.field_t + var1_int) {
               var2Lifetime5 = (cd.a(-118, ke.field_c << 4) * 40 >> 16) + 40;
               if (0 < var2Lifetime5) {
-                if (n.field_t > -StandardContentDialog.field_db.field_s + 269 &&
-                  n.field_t < 269) {
+                if (NoisePermutationEntry.field_t > -StandardContentDialog.field_db.field_s + 269 &&
+                  NoisePermutationEntry.field_t < 269) {
                   StandardContentDialog.field_db.drawAdditive(-1 - StandardContentDialog.field_db.field_w + 269, var1_int - 1, var2Lifetime5);
                   StandardContentDialog.field_db.drawAdditive(-StandardContentDialog.field_db.field_w + 270, -1 + var1_int, var2Lifetime5);
                   StandardContentDialog.field_db.drawAdditive(-1 + (269 - StandardContentDialog.field_db.field_w), var1_int + 1, var2Lifetime5);
                   StandardContentDialog.field_db.drawAdditive(-StandardContentDialog.field_db.field_w + 269 + 1, 1 + var1_int, var2Lifetime5);
                 } else {
-                  if (n.field_t > 586 &&
-                    n.field_t < StandardContentDialog.field_db.field_s + 586) {
+                  if (NoisePermutationEntry.field_t > 586 &&
+                    NoisePermutationEntry.field_t < StandardContentDialog.field_db.field_s + 586) {
                     QuickChatPhrase.field_w.drawAdditive(585, var1_int - 1, var2Lifetime5);
                     QuickChatPhrase.field_w.drawAdditive(587, var1_int - 1, var2Lifetime5);
                     QuickChatPhrase.field_w.drawAdditive(585, 1 + var1_int, var2Lifetime5);

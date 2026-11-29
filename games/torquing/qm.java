@@ -88,7 +88,7 @@ abstract class qm {
         RuntimeException var2_ref = null;
         var5 = Torquing.field_u;
         try {
-          if (null == sh.field_a) {
+          if (null == AccountDialogInput.field_a) {
             return null;
           }
           if (param0 == null) {
@@ -108,7 +108,7 @@ abstract class qm {
             stackIn_13_0 = null;
             return (ae) (stackIn_13_0);
           }
-          var3 = (ae) (sh.field_a.a((long)var2.hashCode(), param1 ^ -8));
+          var3 = (ae) (AccountDialogInput.field_a.get((long)var2.hashCode(), param1 ^ -8));
           while (true) {
             if (var3 == null) {
               return null;
@@ -116,7 +116,7 @@ abstract class qm {
             var7 = (CharSequence) ((Object) var3.field_ob);
             var4 = AccountNameNormalizer.normalizeAccountName(var7, param1 + 68);
             if (!var4.equals(var2)) {
-              var3 = (ae) (sh.field_a.b(-1));
+              var3 = (ae) (AccountDialogInput.field_a.findNextByKey(-1));
               continue;
             }
             break;

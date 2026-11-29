@@ -18,7 +18,7 @@ final class DisplayMode {
           if (!ResourceArchive.isClientStartupReady(true)) {
             return true;
           }
-          if (pa.field_c <= 0) {
+          if (MeshDataBase.field_c <= 0) {
             return false;
           }
           if (!ShapeRasterTextureOperation.h((byte) 52)) {
@@ -32,7 +32,7 @@ final class DisplayMode {
         if (!ResourceArchive.isClientStartupReady(true)) {
           return true;
         }
-        if (pa.field_c <= 0) {
+        if (MeshDataBase.field_c <= 0) {
           return false;
         }
         if (!ShapeRasterTextureOperation.h((byte) 52)) {

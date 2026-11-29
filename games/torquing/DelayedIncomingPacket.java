@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ai extends IntrusiveNode {
+final class DelayedIncomingPacket extends IntrusiveNode {
     long field_n;
     int field_j;
     static String field_l;
@@ -12,7 +12,7 @@ final class ai extends IntrusiveNode {
         field_l = null;
         field_m = null;
         if (param0 != 64) {
-          ai.clearStaticReferences((byte) -51);
+          DelayedIncomingPacket.clearStaticReferences((byte) -51);
           return;
         }
     }
@@ -177,7 +177,7 @@ final class ai extends IntrusiveNode {
         }
     }
 
-    ai(long param0, int param1, byte[] param2) {
+    DelayedIncomingPacket(long param0, int param1, byte[] param2) {
         try {
           this.field_k = param2;
           this.field_j = param1;

@@ -28,9 +28,9 @@ final class LogoIntroResources {
           if (param1) {
             field_c = (String) null;
           }
-          PolygonShadowCaster.field_A = n.c((byte) 57) * param0 / 1000;
+          PolygonShadowCaster.field_A = NoisePermutationEntry.getTargetFramesPerSecond((byte) 57) * param0 / 1000;
           TriangleShadowMask.predecodeLogoAudio(param3, 28922);
-          le.loadIntroLogoMeshes(6, param3);
+          IntroLogoMeshLoader.loadIntroLogoMeshes(6, param3);
           DelayedPcmStream.loadIntroFinalFrameSections((byte) 66, param3);
           FlipTextureOperation.initializeLogoRasterization((byte) 96);
           MenuLayer.buildStartupLogoGlowSprite(true);

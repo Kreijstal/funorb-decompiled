@@ -420,7 +420,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
     }
 
     final static String i(int param0) {
-        if (bh.field_a == ByteArrayPoolSupport.field_b) {
+        if (RankingRequestQueue.field_a == ByteArrayPoolSupport.field_b) {
           return ThemedButtonRenderer.field_u;
         }
         if (Model.field_o == ByteArrayPoolSupport.field_b) {

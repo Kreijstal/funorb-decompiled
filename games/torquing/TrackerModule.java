@@ -36,7 +36,7 @@ final class TrackerModule {
     static BitmapFont field_O;
     private int field_r;
     int[] field_j;
-    static ne field_u;
+    static HuffmanDecoder field_u;
     int[] field_x;
     int[] field_I;
     int[][] field_g;

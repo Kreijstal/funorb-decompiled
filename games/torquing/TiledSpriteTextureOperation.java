@@ -140,13 +140,13 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
         try {
           SoftwareRasterizer.drawRectangleOutline(243, 197, 369, 143, 16777215);
           SoftwareRasterizer.fillRectangle(244, 198, 367, 141, 0);
-          if (null == nc.field_d) {
+          if (null == ScrollingCircleRenderer.field_d) {
             if (null != DelayedPcmStream.field_o) {
               DelayedPcmStream.field_o.drawParagraph(MenuScreenState.field_e, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
             return;
           }
-          var6 = nc.field_d[AccountIdentifierState.field_a];
+          var6 = ScrollingCircleRenderer.field_d[AccountIdentifierState.field_a];
           if (var6 == null) {
             if (DelayedPcmStream.field_o != null) {
               DelayedPcmStream.field_o.drawParagraph(MenuScreenState.field_e, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
@@ -158,7 +158,7 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
             TiledSpriteTextureOperation.g(6);
           }
           if (CachedTextureProvider.field_j > RangeRemapTextureOperation.field_t) {
-            var7 = nc.field_d[TextFieldValidator.field_h];
+            var7 = ScrollingCircleRenderer.field_d[TextFieldValidator.field_h];
             if (var7 != null) {
               var2_int = (60 + var7.field_w) * RangeRemapTextureOperation.field_t / CachedTextureProvider.field_j;
               var3 = var2_int - 30;
@@ -173,8 +173,8 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
             var2 = null;
             var5 = 0;
             var3Lifetime1 = var5;
-            while (var5 < nc.field_d.length) {
-              var8 = nc.field_d[var5];
+            while (var5 < ScrollingCircleRenderer.field_d.length) {
+              var8 = ScrollingCircleRenderer.field_d[var5];
               if (var8 != null && (var8.field_w != 365 ||
                 var8.field_u != 139)) {
                 if (var2 != null) {
@@ -292,7 +292,7 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
           var1Lifetime1[var32.length - 1].finishPanelLayout(102);
           var33 = NineSliceSpriteSupport.appendTooltipEntry((byte) -122, var32, var4, DebouncedFieldValidator.field_c);
           var1Lifetime2 = var33;
-          ModalDialogHost.a(0, dd.field_c.field_x, var33, (byte) -58);
+          ModalDialogHost.a(0, MeshVertexNormal.field_c.field_x, var33, (byte) -58);
           FullscreenNoticeType.field_e = new Sprite[ViewportSizingController.field_n.length];
           TriangleRasterizer.field_g = 30;
           var34 = var2;
@@ -358,13 +358,13 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
               }
               var38 = NineSliceSpriteSupport.appendTooltipEntry((byte) 111, var1Lifetime2, var16_ref_t, ViewportSizingController.field_n[var10]);
               var1Lifetime2 = var38;
-              ModalDialogHost.a(0, dd.field_c.field_x, var38, (byte) -58);
+              ModalDialogHost.a(0, MeshVertexNormal.field_c.field_x, var38, (byte) -58);
             }
           }
           var1Lifetime2[-1 + var1Lifetime2.length].finishPanelLayout(param0 ^ -1339942758);
           var39 = NineSliceSpriteSupport.appendTooltipEntry((byte) -110, var1Lifetime2, var4, NameSuggestionsPanel.field_G);
           var1Lifetime3 = var39;
-          ModalDialogHost.a(0, dd.field_c.field_x, var39, (byte) -58);
+          ModalDialogHost.a(0, MeshVertexNormal.field_c.field_x, var39, (byte) -58);
           var40 = new Model(new MeshGeometry(8, 2, 2));
           var40.field_q = new MeshRenderCache(2);
           var40.field_l.findOrAddVertex(-60, -60, 0);
@@ -407,7 +407,7 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
             var11.renderScene(new int[]{0, 0, -1024, 65535, 0, 0, 0, 65535, 0, 0, 0, 65535});
             var41 = NineSliceSpriteSupport.appendTooltipEntry((byte) 120, var1Lifetime3, var15, ClientException.field_d[var3[var14Lifetime2]]);
             var1Lifetime3 = var41;
-            ModalDialogHost.a(0, dd.field_c.field_x, var41, (byte) -58);
+            ModalDialogHost.a(0, MeshVertexNormal.field_c.field_x, var41, (byte) -58);
           }
           var1Lifetime3[var1Lifetime3.length - 1].justifyPanelContents(0);
           hg.field_b = var1Lifetime3;

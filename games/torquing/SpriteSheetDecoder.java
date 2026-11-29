@@ -51,9 +51,9 @@ final class SpriteSheetDecoder {
           AlphaWidgetContainer.field_G = new byte[TriangleShadowMask.field_g][];
           PacketBuffer.field_o = new int[TriangleShadowMask.field_g];
           PasswordValidator.field_o = new int[TriangleShadowMask.field_g];
-          pn.field_b = new byte[TriangleShadowMask.field_g][];
+          SpriteAlphaBuffers.field_b = new byte[TriangleShadowMask.field_g][];
           LabeledWidgetContainer.field_G = new int[TriangleShadowMask.field_g];
-          lp.field_e = new boolean[TriangleShadowMask.field_g];
+          AppletHostSupport.field_e = new boolean[TriangleShadowMask.field_g];
           MenuScreenState.field_b = new int[TriangleShadowMask.field_g];
           var17.position = -(8 * TriangleShadowMask.field_g) - 7 + param1.length;
           GuestPlayConfirmationForm.field_E = var17.readUnsignedShort(7088);
@@ -90,7 +90,7 @@ final class SpriteSheetDecoder {
             var20 = new byte[var7];
             var18 = var20;
             var8 = var18;
-            pn.field_b[var4Lifetime5] = var20;
+            SpriteAlphaBuffers.field_b[var4Lifetime5] = var20;
             var21 = new byte[var7];
             var19 = var21;
             var9 = var19;
@@ -138,7 +138,7 @@ final class SpriteSheetDecoder {
                 }
               }
             }
-            lp.field_e[var4Lifetime5] = var10 != 0;
+            AppletHostSupport.field_e[var4Lifetime5] = var10 != 0;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -166,7 +166,7 @@ final class SpriteSheetDecoder {
         if (param2) {
           var4++;
         }
-        return n.field_s[var4];
+        return NoisePermutationEntry.field_s[var4];
     }
 
     final static void a(int param0, java.awt.Canvas param1) {

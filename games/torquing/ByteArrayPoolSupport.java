@@ -85,8 +85,8 @@ final class ByteArrayPoolSupport {
           if (CachedArchiveSource.field_q > 0) {
             fieldTemp$18 = CachedArchiveSource.field_q - 1;
             CachedArchiveSource.field_q = CachedArchiveSource.field_q - 1;
-            var2_ref_byte__Lifetime5 = mb.field_b[fieldTemp$18];
-            mb.field_b[CachedArchiveSource.field_q] = null;
+            var2_ref_byte__Lifetime5 = ByteArrayPoolStorage.field_b[fieldTemp$18];
+            ByteArrayPoolStorage.field_b[CachedArchiveSource.field_q] = null;
             return var2_ref_byte__Lifetime5;
           }
           if (5000 == param1 &&
@@ -125,8 +125,8 @@ final class ByteArrayPoolSupport {
           CachedArchiveSource.field_q > 0) {
           fieldTemp$2 = CachedArchiveSource.field_q - 1;
           CachedArchiveSource.field_q = CachedArchiveSource.field_q - 1;
-          var2_ref_byte__Lifetime1 = mb.field_b[fieldTemp$2];
-          mb.field_b[CachedArchiveSource.field_q] = null;
+          var2_ref_byte__Lifetime1 = ByteArrayPoolStorage.field_b[fieldTemp$2];
+          ByteArrayPoolStorage.field_b[CachedArchiveSource.field_q] = null;
           return var2_ref_byte__Lifetime1;
         }
         if (5000 != param1) {
@@ -224,7 +224,7 @@ final class ByteArrayPoolSupport {
           return;
         }
         try {
-          gi.field_c = param3;
+          MeshScalingSupport.field_c = param3;
           TextFieldValidator.field_g = param2;
           GrowableIntArray.field_a = param4;
           CrossGradientTextureOperation.field_x = param5;

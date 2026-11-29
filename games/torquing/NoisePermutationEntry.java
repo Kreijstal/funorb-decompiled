@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class n extends DualLinkNode {
+final class NoisePermutationEntry extends DualLinkNode {
     static String field_r;
     static int field_u;
     static int field_w;
@@ -20,7 +20,7 @@ final class n extends DualLinkNode {
         field_q = null;
     }
 
-    n(byte[] param0) {
+    NoisePermutationEntry(byte[] param0) {
         try {
           this.field_v = param0;
         } catch (RuntimeException runtimeException) {
@@ -28,7 +28,7 @@ final class n extends DualLinkNode {
         }
     }
 
-    final static int a(int param0, boolean param1, int param2) {
+    final static int findMembershipButtonAtPoint(int param0, boolean param1, int param2) {
         if (ThresholdTextureOperation.field_t == null) {
           return -1;
         }
@@ -40,8 +40,8 @@ final class n extends DualLinkNode {
         }
         if (param0 >= MenuSelectionInput.field_j &&
           param0 < MenuSelectionInput.field_j + ThresholdTextureOperation.field_t.field_s &&
-          param2 >= nc.field_a &&
-          nc.field_a + ThresholdTextureOperation.field_t.field_t > param2) {
+          param2 >= ScrollingCircleRenderer.field_a &&
+          ScrollingCircleRenderer.field_a + ThresholdTextureOperation.field_t.field_t > param2) {
           return 1;
         }
         if (!param1) {
@@ -51,9 +51,9 @@ final class n extends DualLinkNode {
         return -1;
     }
 
-    final static int c(byte param0) {
+    final static int getTargetFramesPerSecond(byte param0) {
         if (param0 != 57) {
-          n.clearStaticReferences(-55);
+          NoisePermutationEntry.clearStaticReferences(-55);
           return (int)(1000000000L / CrossGradientTextureOperation.field_u);
         }
         return (int)(1000000000L / CrossGradientTextureOperation.field_u);

@@ -15,12 +15,12 @@ final class ArchiveClientState {
         if (null != NodeHashTableIterator.field_a) {
           return;
         }
-        Js5Transport.field_n = new String[]{CrossedWaveMaskTextureOperation.field_x, to.field_r, PolarDisplacementTextureOperation.field_u, bq.field_b, w.field_gb, nc.field_b, TextureMetadata.field_f, bl.field_e};
+        Js5Transport.field_n = new String[]{CrossedWaveMaskTextureOperation.field_x, to.field_r, PolarDisplacementTextureOperation.field_u, bq.field_b, w.field_gb, ScrollingCircleRenderer.field_b, TextureMetadata.field_f, MeshFaceNormal.field_e};
         if (param0 < -21) {
           NodeHashTableIterator.field_a = new String[]{DialWidgetRenderer.field_b, ColorGradientTextureOperation.field_t, AccountIdentifierState.field_e, HighscorePlayerNameEntry.field_a, TriangleContactSupport.field_j};
-          GrowableIntArray.field_d[2] = ai.field_m;
+          GrowableIntArray.field_d[2] = DelayedIncomingPacket.field_m;
           GrowableIntArray.field_d[0] = ae.field_lb;
-          GrowableIntArray.field_d[1] = qe.field_a;
+          GrowableIntArray.field_d[1] = DelayedPacketQueue.field_a;
           MandelbrotTextureOperation.field_u[0] = HighscoreTableRequest.field_l.toUpperCase();
           MandelbrotTextureOperation.field_u[4] = RichTextLayout.field_j.toUpperCase();
           MandelbrotTextureOperation.field_u[10] = l.field_a;
@@ -28,7 +28,7 @@ final class ArchiveClientState {
           MandelbrotTextureOperation.field_u[2] = IntHashTable.field_e;
           MandelbrotTextureOperation.field_u[6] = cd.field_b.toUpperCase();
           MandelbrotTextureOperation.field_u[3] = DelayedPcmStream.field_u.toUpperCase();
-          MandelbrotTextureOperation.field_u[20] = ae.field_lb + " / " + qe.field_a + " / " + ai.field_m;
+          MandelbrotTextureOperation.field_u[20] = ae.field_lb + " / " + DelayedPacketQueue.field_a + " / " + DelayedIncomingPacket.field_m;
           MandelbrotTextureOperation.field_u[5] = PolarDisplacementTextureOperation.field_v.toUpperCase();
           MandelbrotTextureOperation.field_u[11] = MonochromeRowCache.field_n.toUpperCase();
           MandelbrotTextureOperation.field_u[12] = RasterBuffer.field_b.toUpperCase();
@@ -60,9 +60,9 @@ final class ArchiveClientState {
         }
         field_c = (Js5Transport) null;
         NodeHashTableIterator.field_a = new String[]{DialWidgetRenderer.field_b, ColorGradientTextureOperation.field_t, AccountIdentifierState.field_e, HighscorePlayerNameEntry.field_a, TriangleContactSupport.field_j};
-        GrowableIntArray.field_d[2] = ai.field_m;
+        GrowableIntArray.field_d[2] = DelayedIncomingPacket.field_m;
         GrowableIntArray.field_d[0] = ae.field_lb;
-        GrowableIntArray.field_d[1] = qe.field_a;
+        GrowableIntArray.field_d[1] = DelayedPacketQueue.field_a;
         MandelbrotTextureOperation.field_u[0] = HighscoreTableRequest.field_l.toUpperCase();
         MandelbrotTextureOperation.field_u[4] = RichTextLayout.field_j.toUpperCase();
         MandelbrotTextureOperation.field_u[10] = l.field_a;
@@ -70,7 +70,7 @@ final class ArchiveClientState {
         MandelbrotTextureOperation.field_u[2] = IntHashTable.field_e;
         MandelbrotTextureOperation.field_u[6] = cd.field_b.toUpperCase();
         MandelbrotTextureOperation.field_u[3] = DelayedPcmStream.field_u.toUpperCase();
-        MandelbrotTextureOperation.field_u[20] = ae.field_lb + " / " + qe.field_a + " / " + ai.field_m;
+        MandelbrotTextureOperation.field_u[20] = ae.field_lb + " / " + DelayedPacketQueue.field_a + " / " + DelayedIncomingPacket.field_m;
         MandelbrotTextureOperation.field_u[5] = PolarDisplacementTextureOperation.field_v.toUpperCase();
         MandelbrotTextureOperation.field_u[11] = MonochromeRowCache.field_n.toUpperCase();
         MandelbrotTextureOperation.field_u[12] = RasterBuffer.field_b.toUpperCase();
@@ -117,7 +117,7 @@ final class ArchiveClientState {
           }
           var4_int = -1;
           for (var5 = param2; param3 > var5; var5++) {
-            var4_int = var4_int >>> 8 ^ ne.field_d[(var4_int ^ param1[var5]) & 255];
+            var4_int = var4_int >>> 8 ^ HuffmanDecoder.field_d[(var4_int ^ param1[var5]) & 255];
           }
           var4_int = ~var4_int;
           stackIn_7_0 = var4_int;

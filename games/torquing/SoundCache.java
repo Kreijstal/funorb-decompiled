@@ -359,7 +359,7 @@ final class SoundCache {
             stackIn_2_0 = null;
             return (BinaryBitmapFont) (stackIn_2_0);
           }
-          var2 = new BinaryBitmapFont(param1, PacketBuffer.field_o, LabeledWidgetContainer.field_G, MenuScreenState.field_b, PasswordValidator.field_o, pn.field_b);
+          var2 = new BinaryBitmapFont(param1, PacketBuffer.field_o, LabeledWidgetContainer.field_G, MenuScreenState.field_b, PasswordValidator.field_o, SpriteAlphaBuffers.field_b);
           if (param0 != -9) {
             var3 = (byte[]) null;
             SoundCache.createBinaryBitmapFont((byte) 17, (byte[]) null);

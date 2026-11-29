@@ -1,19 +1,19 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class MeshGeometry extends pa {
+class MeshGeometry extends MeshDataBase {
     private byte[] field_L;
     private short[] field_H;
     private int[] field_i;
     short[] field_A;
-    bl[] field_J;
+    MeshFaceNormal[] field_J;
     int[] field_E;
     int[] faceVertexC;
     private byte[] field_t;
     short[] field_x;
     byte[] field_D;
     short[] field_u;
-    dd[] field_l;
+    MeshVertexNormal[] field_l;
     private int[] field_p;
     int faceCount;
     int[] faceVertexB;
@@ -25,7 +25,7 @@ class MeshGeometry extends pa {
     private byte[] field_Q;
     short[] field_m;
     private byte[] field_v;
-    dd[] field_h;
+    MeshVertexNormal[] field_h;
     byte[] field_s;
     private int[][] field_R;
     private short[] field_N;
@@ -420,12 +420,12 @@ class MeshGeometry extends pa {
         this.clearGeometryCaches();
     }
 
-    final bk createModel(int param0, int param1, int param2, int param3, int param4) {
-        return (bk) ((Object) new LitModelMesh(this, param0, param1, param2, param3, param4));
+    final LitMeshBase createModel(int param0, int param1, int param2, int param3, int param4) {
+        return (LitMeshBase) ((Object) new LitModelMesh(this, param0, param1, param2, param3, param4));
     }
 
     final void calculateNormals() {
-        bl dupTemp$0 = null;
+        MeshFaceNormal dupTemp$0 = null;
         int var1;
         int var2;
         int var3;
@@ -441,17 +441,17 @@ class MeshGeometry extends pa {
         int var13;
         int var14;
         int var15;
-        bl var16;
-        dd var17;
-        dd var18;
-        dd var19;
+        MeshFaceNormal var16;
+        MeshVertexNormal var17;
+        MeshVertexNormal var18;
+        MeshVertexNormal var19;
         int var1Lifetime1;
         if (this.field_l != null) {
           return;
         }
-        this.field_l = new dd[this.field_F];
+        this.field_l = new MeshVertexNormal[this.field_F];
         for (var1 = 0; var1 < this.field_F; var1++) {
-          this.field_l[var1] = new dd();
+          this.field_l[var1] = new MeshVertexNormal();
         }
         var1Lifetime1 = 0;
         while (true) {
@@ -492,9 +492,9 @@ class MeshGeometry extends pa {
               if (var15 != 0) {
                 if (var15 == 1) {
                   if (this.field_J == null) {
-                    this.field_J = new bl[this.faceCount];
+                    this.field_J = new MeshFaceNormal[this.faceCount];
                   }
-                  dupTemp$0 = new bl();
+                  dupTemp$0 = new MeshFaceNormal();
                   this.field_J[var1Lifetime1] = dupTemp$0;
                   var16 = dupTemp$0;
                   var16.field_c = var11;
