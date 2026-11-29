@@ -495,7 +495,7 @@ final class SectorCacheStore {
           }
           var2 = var13.readUnsignedByte(-126);
           if (var2 == 0) {
-            var11 = jj.b((byte) -24);
+            var11 = jj.createAchievementStateWords((byte) -24);
             var17 = var11;
             var14 = var17;
             var3 = var14;
@@ -527,7 +527,7 @@ final class SectorCacheStore {
                 ob.b(-107);
                 return;
               }
-              var16_ref.field_o = jj.b((byte) -24);
+              var16_ref.field_o = jj.createAchievementStateWords((byte) -24);
               var16_ref.field_i = true;
               var16_ref.field_m = var16_ref.field_o[0];
               var16_ref.unlink(true);

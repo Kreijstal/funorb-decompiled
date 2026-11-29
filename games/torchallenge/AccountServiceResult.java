@@ -263,7 +263,7 @@ final class AccountServiceResult {
             for (var18 = 0; var18 < 3; var18++) {
               PacketBuffer.field_n[var18] = PacketBuffer.field_n[var18] + ok.field_d[var15][var18];
             }
-            rj.a((byte) -77, false, PacketBuffer.field_n, var17Lifetime1, true, false, sf.field_b);
+            rj.projectMeshAndBucketFaces((byte) -77, false, PacketBuffer.field_n, var17Lifetime1, true, false, sf.field_b);
             ul.a(var7Lifetime1, var8Lifetime1, var13Lifetime1, var14, var12Lifetime1, var17Lifetime1, var9Lifetime1, -16711780);
           }
           return;

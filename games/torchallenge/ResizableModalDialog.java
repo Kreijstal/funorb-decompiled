@@ -238,7 +238,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           return;
         }
         try {
-          MidiPcmStream.field_O = new LoginPanel(TextLayout.field_b, (String) null, eb.field_m, param2, param0);
+          MidiPcmStream.field_O = new LoginPanel(TextLayout.field_b, (String) null, SavedGameLoadRequest.field_m, param2, param0);
           LabeledWidgetContainer.field_K = new StandardContentDialog(LoginCredentials.field_b, MidiPcmStream.field_O);
           LoginCredentials.field_b.showDialog((byte) 88, (UiComponent) (LabeledWidgetContainer.field_K));
         } catch (RuntimeException runtimeException) {
@@ -337,7 +337,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           if (param1 < 25) {
             ResizableModalDialog.e(-94, -6, -17);
           }
-          var5 = SpriteLoader.a(-128, param0, param2, param3);
+          var5 = SpriteLoader.loadSpriteFramesByName(-128, param0, param2, param3);
           var4 = var5;
           var5[3].fullHeight = var5[3].storedHeight;
           var5[1].fullWidth = var5[1].storedWidth;
@@ -417,7 +417,7 @@ abstract class ResizableModalDialog extends ModalDialog {
 
     final static void a(byte param0, PcmStreamMixer param1, int param2, ResourceArchive param3) {
         try {
-          vk.field_h = param2 * ol.b(-128) / 1000;
+          vk.field_h = param2 * ol.getConfiguredTickRate(-128) / 1000;
           GameApplet.a(0, param3);
           TowerLevelSession.loadStartupLogoMeshesAndMaterials(-2681, param3);
           SoundCache.splitSpriteIntoVerticalPanels(true, param3);
@@ -547,7 +547,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           return;
         }
         try {
-          MidiPcmStream.field_O = new LoginPanel(TextLayout.field_b, (String) null, eb.field_m, param2, param0);
+          MidiPcmStream.field_O = new LoginPanel(TextLayout.field_b, (String) null, SavedGameLoadRequest.field_m, param2, param0);
           LabeledWidgetContainer.field_K = new StandardContentDialog(LoginCredentials.field_b, MidiPcmStream.field_O);
           LoginCredentials.field_b.showDialog((byte) 88, (UiComponent) (LabeledWidgetContainer.field_K));
         } catch (RuntimeException runtimeException) {

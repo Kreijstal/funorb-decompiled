@@ -24,7 +24,7 @@ final class wh {
         }
         PcmSample var3 = TowerLevelSession.field_c[param1][param0];
         int var4 = wc.field_c[param1][param0];
-        ol.a(-127, var3, var4);
+        ol.playSoundEffectAtRate(-127, var3, var4);
     }
 
     final static int a(byte param0, CharSequence param1) {

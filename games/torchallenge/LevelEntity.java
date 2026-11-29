@@ -634,7 +634,7 @@ final class LevelEntity {
           var3 = BufferedSocket.field_p.field_z - this.field_z;
           var4 = var3 * var3 + var2_int * var2_int;
           var4 = var4 << 8;
-          var4 = de.a(107, var4);
+          var4 = SpriteDecodeAndPreviewSupport.approximateSquareRootFixed8(107, var4);
           var4 = var4 >> 12;
           var5 = 96;
           var7 = 39 / ((-23 - param0) / 60);
@@ -1231,7 +1231,7 @@ final class LevelEntity {
                       hf.field_c = 0;
                       fh.field_d = 0;
                       vd.field_b = true;
-                      dk.field_a = 0;
+                      TooltipAndWidgetTheme.field_a = 0;
                       GameKeyHandler.field_b = false;
                     }
                     BufferedSocket.field_p.field_db = BufferedSocket.field_p.field_db - 1;
@@ -1794,7 +1794,7 @@ final class LevelEntity {
                 13 != this.field_L) {
                 this.setAdjacentTowerPassageBlocked((byte) -19, false);
               }
-              aj.a((byte) -101, this, this.field_y);
+              AccountAndRankingSupport.removeEnemyFromTileIndex((byte) -101, this, this.field_y);
               this.y = this.field_f;
               this.x = this.field_r;
               kf.a(this, this.field_y, param1 ^ 8);
@@ -1859,14 +1859,14 @@ final class LevelEntity {
               }
             }
           }
-          if (dk.field_a >= 4) {
+          if (TooltipAndWidgetTheme.field_a >= 4) {
             if (hf.field_c == 0) {
               GameKeyHandler.field_b = true;
               vd.field_b = true;
               hf.field_c = 250;
             }
             fh.field_d = 0;
-            dk.field_a = 4;
+            TooltipAndWidgetTheme.field_a = 4;
             if (hf.field_c > 0) {
               hf.field_c = hf.field_c - 1;
             }
@@ -1878,7 +1878,7 @@ final class LevelEntity {
                 ConfirmedEmailAvailabilityValidator.field_w[0][0] = 0;
               }
               fh.field_d = 0;
-              dk.field_a = 0;
+              TooltipAndWidgetTheme.field_a = 0;
             }
           }
           if (this.field_L != 0 &&
@@ -2173,7 +2173,7 @@ final class LevelEntity {
                     this.field_Q = this.field_Q + 1;
                   }
                 }
-                aj.a((byte) -94, this, this.field_y);
+                AccountAndRankingSupport.removeEnemyFromTileIndex((byte) -94, this, this.field_y);
                 if (this.type == 0) {
                   this.applyPlayerHorizontalInput(12);
                 } else if (this.type != 22) {
@@ -2265,7 +2265,7 @@ final class LevelEntity {
               (decompiledFrameRemainder2) &&
               (decompiledFrameRemainder1) &&
               (decompiledFrameRemainder0)) {
-              aj.a((byte) -94, this, this.field_y);
+              AccountAndRankingSupport.removeEnemyFromTileIndex((byte) -94, this, this.field_y);
               this.applyGravityAndResolveVerticalCollision(true, false);
               if (0 == this.type) {
                 this.applyPlayerHorizontalInput(12);
@@ -2312,7 +2312,7 @@ final class LevelEntity {
               (decompiledFrameRemainder2) &&
               (decompiledFrameRemainder1)) {
               this.field_D = this.field_D + 1;
-              aj.a((byte) -106, this, this.field_y);
+              AccountAndRankingSupport.removeEnemyFromTileIndex((byte) -106, this, this.field_y);
               if (!BufferedSocket.field_p.field_ab &&
                 this.field_h < MenuFontResources.field_f) {
                 this.field_h = this.field_h + 1;
@@ -2384,7 +2384,7 @@ final class LevelEntity {
                 }
               }
               if (vg.a(this.type, -1)) {
-                aj.a((byte) -123, this, this.field_y);
+                AccountAndRankingSupport.removeEnemyFromTileIndex((byte) -123, this, this.field_y);
               }
               var3_int = this.field_D;
               this.applyGravityAndResolveVerticalCollision(true, false);
@@ -2487,7 +2487,7 @@ final class LevelEntity {
           if (decompiledFrameRemainder10) {
             if (!this.field_cb ||
               !this.field_q) {
-              aj.a((byte) -102, this, this.field_y);
+              AccountAndRankingSupport.removeEnemyFromTileIndex((byte) -102, this, this.field_y);
               discarded$2 = this.moveVerticallyWithRockCollision(120, 1);
               discarded$3 = this.advanceDefeatedEntityHorizontalMotion(false);
               kf.a(this, this.field_y, 8);
@@ -2763,7 +2763,7 @@ final class LevelEntity {
                 }
                 fh.field_d = 0;
                 GameKeyHandler.field_b = false;
-                dk.field_a = 0;
+                TooltipAndWidgetTheme.field_a = 0;
                 hf.field_c = 0;
                 ResourceArchive.field_b = 0;
               }
@@ -4772,7 +4772,7 @@ final class LevelEntity {
                           var4 = 0;
                           while (true) {
                             if (var4 < 5) {
-                              stackIn_100_0 = bl.field_O[1][var4];
+                              stackIn_100_0 = MarkerSliderWidget.field_O[1][var4];
                               stackIn_100_1 = this.field_y;
                               if (var5 == 0) {
                                 if (stackIn_100_0 == stackIn_100_1) {
@@ -4844,11 +4844,11 @@ final class LevelEntity {
                           if (stackIn_127_0 >= stackIn_127_1 ||
                             var5 != 0) {
                             rj.field_d = ResourceArchive.field_k;
-                            eb.field_n = true;
+                            SavedGameLoadRequest.field_n = true;
                           }
                           if (BufferedSocket.field_p != null &&
                             BufferedSocket.field_p.field_n &&
-                            eb.field_n &&
+                            SavedGameLoadRequest.field_n &&
                             BufferedSocket.field_p.field_L == 0) {
                             if (cl.field_z) {
                               if (2 != vj.field_c) {
@@ -6173,7 +6173,7 @@ final class LevelEntity {
             return;
           }
           this.field_db = MusicPatchNode.field_C[var3_int][this.variant];
-          this.field_nb = de.field_c[var3_int][this.variant];
+          this.field_nb = SpriteDecodeAndPreviewSupport.field_c[var3_int][this.variant];
           this.field_K = mh.field_c[var3_int][this.variant];
           this.field_M = ck.field_a[var3_int];
           this.field_cb = DefaultTextWidgetRenderer.field_l[var3_int];
@@ -7074,7 +7074,7 @@ final class LevelEntity {
                 var9 = var8 - var9;
                 var10 = 1;
               }
-              var11 = dk.field_c[-8 + this.type][var9];
+              var11 = TooltipAndWidgetTheme.field_c[-8 + this.type][var9];
               var13 = 1;
             }
             if (this.type == 15) {
@@ -7136,7 +7136,7 @@ final class LevelEntity {
             if (var13 != 0) {
               if (var10 != 0) {
                 if (GameScreen.field_i == null) {
-                  GameScreen.field_i = new Sprite(dk.field_c[0][0].fullWidth, dk.field_c[0][0].fullHeight);
+                  GameScreen.field_i = new Sprite(TooltipAndWidgetTheme.field_c[0][0].fullWidth, TooltipAndWidgetTheme.field_c[0][0].fullHeight);
                 }
                 SoftwareRasterizer.saveClip(bf.field_l);
                 GameScreen.field_i.bindAsRenderTarget();
@@ -7194,7 +7194,7 @@ final class LevelEntity {
                         stackIn_132_1 = var6;
                         stackIn_132_2 = ((Sprite) (var11)).fullHeight;
                         stackIn_132_3 = 4;
-                        stackIn_133_4 = (de.field_d % 8 == 0);
+                        stackIn_133_4 = (SpriteDecodeAndPreviewSupport.field_d % 8 == 0);
                         rd.a(stackIn_132_0, stackIn_132_1, stackIn_132_2, stackIn_132_3, stackIn_133_4, 4, -1012815519, ((Sprite) (var11)).fullWidth, var4_int, 10);
                       }
                     }
@@ -7205,7 +7205,7 @@ final class LevelEntity {
                     stackIn_132_1 = var6;
                     stackIn_132_2 = ((Sprite) (var11)).fullHeight;
                     stackIn_132_3 = 4;
-                    stackIn_133_4 = (de.field_d % 8 == 0);
+                    stackIn_133_4 = (SpriteDecodeAndPreviewSupport.field_d % 8 == 0);
                     rd.a(stackIn_132_0, stackIn_132_1, stackIn_132_2, stackIn_132_3, stackIn_133_4, 4, -1012815519, ((Sprite) (var11)).fullWidth, var4_int, 10);
                   }
                 }
@@ -7232,14 +7232,14 @@ final class LevelEntity {
                   stackIn_156_1 = var6;
                   stackIn_156_2 = ec.field_a[4].fullHeight;
                   stackIn_156_3 = 4;
-                  stackIn_157_4 = (0 == de.field_d % 8);
+                  stackIn_157_4 = (0 == SpriteDecodeAndPreviewSupport.field_d % 8);
                   rd.a(stackIn_156_0, stackIn_156_1, stackIn_156_2, stackIn_156_3, stackIn_157_4, 4, -1012815519, ec.field_a[4].fullWidth, var4_int, 2);
                   if (var19 != 0) {
                     stackIn_163_0 = p.field_f[e.b((byte) 57, 10)];
                     stackIn_163_1 = var6 + (ec.field_a[5].fullWidth >> 2);
                     stackIn_163_2 = ec.field_a[5].fullHeight >> 1;
                     stackIn_163_3 = 4;
-                    stackIn_164_4 = (0 == de.field_d % 8);
+                    stackIn_164_4 = (0 == SpriteDecodeAndPreviewSupport.field_d % 8);
                     rd.a(stackIn_163_0, stackIn_163_1, stackIn_163_2, stackIn_163_3, stackIn_164_4, 4, -1012815519, ec.field_a[5].fullWidth >> 1, (ec.field_a[5].fullWidth >> 2) + var4_int, 2);
                   }
                 }
@@ -7248,7 +7248,7 @@ final class LevelEntity {
                 stackIn_163_1 = var6 + (ec.field_a[5].fullWidth >> 2);
                 stackIn_163_2 = ec.field_a[5].fullHeight >> 1;
                 stackIn_163_3 = 4;
-                stackIn_164_4 = (0 == de.field_d % 8);
+                stackIn_164_4 = (0 == SpriteDecodeAndPreviewSupport.field_d % 8);
                 rd.a(stackIn_163_0, stackIn_163_1, stackIn_163_2, stackIn_163_3, stackIn_164_4, 4, -1012815519, ec.field_a[5].fullWidth >> 1, (ec.field_a[5].fullWidth >> 2) + var4_int, 2);
               }
             }
@@ -8784,7 +8784,7 @@ final class LevelEntity {
           } else {
             bi.field_f = true;
           }
-          aj.a((byte) -105, this, this.field_y);
+          AccountAndRankingSupport.removeEnemyFromTileIndex((byte) -105, this, this.field_y);
           discarded$2 = this.moveVerticallyWithRockCollision(-125, 1);
           if (this.field_a == 0) {
             this.field_a = 1;
@@ -9623,7 +9623,7 @@ final class LevelEntity {
           if (!param0.field_Y &&
             var9 != 0 &&
             param0.field_G <= 0) {
-            param0.field_db = param0.field_db - ((dk.field_a >> 1) + var11);
+            param0.field_db = param0.field_db - ((TooltipAndWidgetTheme.field_a >> 1) + var11);
             stackIn_84_0 = param0.field_z;
             stackIn_84_1 = param0.field_I;
             stackIn_85_2 = !(param1);
@@ -9675,7 +9675,7 @@ final class LevelEntity {
             }
             param0.field_G = param0.field_G + 10;
             if (GameKeyHandler.field_b) {
-              param0.field_db = param0.field_db - (-(dk.field_a >> 1) + dk.field_a);
+              param0.field_db = param0.field_db - (-(TooltipAndWidgetTheme.field_a >> 1) + TooltipAndWidgetTheme.field_a);
             }
             param0.field_Y = true;
             if (param0.type == 28 && (fh.field_e == 1 ||
@@ -9699,7 +9699,7 @@ final class LevelEntity {
             decompiledSharedTail0 = (var12 != 0);
           }
           if (decompiledSharedTail0) {
-            param0.field_Q = (1 + (dk.field_a >> 1)) * (this.field_a * 10) + this.field_Q * var6 * this.field_a;
+            param0.field_Q = (1 + (TooltipAndWidgetTheme.field_a >> 1)) * (this.field_a * 10) + this.field_Q * var6 * this.field_a;
           }
           stackIn_187_0 = (param0.field_Q >= 0) ? 1 : -1;
           var6Lifetime1 = stackIn_187_0;
@@ -9707,7 +9707,7 @@ final class LevelEntity {
             param0.field_Q = 128 * var6Lifetime1;
           }
           if (GameKeyHandler.field_b) {
-            param0.field_Q = param0.field_Q + (-(dk.field_a >> 1) + dk.field_a) * this.field_a * 10;
+            param0.field_Q = param0.field_Q + (-(TooltipAndWidgetTheme.field_a >> 1) + TooltipAndWidgetTheme.field_a) * this.field_a * 10;
           }
           if (param2 &&
             !param0.field_Y && (28 != param0.type &&
@@ -9729,9 +9729,9 @@ final class LevelEntity {
           }
           if (param0.field_db <= 0) {
             EmailLoginCredentials.a(param0, 0);
-            if (4 > dk.field_a) {
+            if (4 > TooltipAndWidgetTheme.field_a) {
               ResourceArchive.field_b = ResourceArchive.field_b + 25;
-              dk.field_a = dk.field_a + 1;
+              TooltipAndWidgetTheme.field_a = TooltipAndWidgetTheme.field_a + 1;
             }
             discarded$0 = this.setCameraRelativeEntityColumn((byte) -31, param0);
             if (param0.field_cb) {
@@ -9838,7 +9838,7 @@ final class LevelEntity {
           }
           this.field_db = 3 + var2_int / var3;
           this.field_K = bf.field_f[vj.field_c];
-          this.field_M = eb.field_s[vj.field_c];
+          this.field_M = SavedGameLoadRequest.field_s[vj.field_c];
           MenuFontResources.field_f = NetworkArchiveRequest.field_E[vj.field_c];
           AsyncUrlDownload.a(MenuFontResources.field_f, this.field_M, 73);
           this.field_C = UiComponent.field_n[vj.field_c];

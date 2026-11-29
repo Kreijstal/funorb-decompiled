@@ -10,8 +10,8 @@ final class gi {
     static FullscreenFocusCanvas field_d;
 
     final static java.applet.Applet b(int param0) {
-        if (null != aj.field_g) {
-          return aj.field_g;
+        if (null != AccountAndRankingSupport.field_g) {
+          return AccountAndRankingSupport.field_g;
         }
         if (param0 != 12476) {
           field_d = (FullscreenFocusCanvas) null;

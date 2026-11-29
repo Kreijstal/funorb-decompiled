@@ -139,7 +139,7 @@ final class WidgetStyleLayer {
           gi.field_c = true;
           RandomAccessCacheFile.field_c = param1;
           if (param0 == ~RandomAccessCacheFile.field_c) {
-            var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, aj.field_b, FullscreenNoticeType.field_c);
+            var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, AccountAndRankingSupport.field_b, FullscreenNoticeType.field_c);
             var4 = 3 + var3_int;
             MusicPatchNode.field_s = new int[var4];
             MatchingFieldValidator.field_s = new String[var4];
@@ -158,7 +158,7 @@ final class WidgetStyleLayer {
             MusicPatchNode.field_s[-1 + var4] = 1;
             ProgressDialog.field_db[1] = 5;
           } else if (RandomAccessCacheFile.field_c == 1) {
-            var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, aj.field_b, FullscreenNoticeType.field_c);
+            var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, AccountAndRankingSupport.field_b, FullscreenNoticeType.field_c);
             var4 = 2 + var3_int;
             MatchingFieldValidator.field_s = new String[var4];
             MusicPatchNode.field_s = new int[var4];
@@ -176,9 +176,9 @@ final class WidgetStyleLayer {
           } else if (RandomAccessCacheFile.field_c != 2) {
             if (3 == RandomAccessCacheFile.field_c) {
               if (!ArchiveRequest.field_u.privilegedTasksEnabled) {
-                var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, aj.field_b, GameClientBase.field_z);
+                var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, AccountAndRankingSupport.field_b, GameClientBase.field_z);
               } else {
-                var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, aj.field_b, cj.field_a);
+                var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, AccountAndRankingSupport.field_b, cj.field_a);
               }
               var4 = var3_int + 2;
               MatchingFieldValidator.field_s = new String[var4];
@@ -195,7 +195,7 @@ final class WidgetStyleLayer {
               MusicPatchNode.field_s[-1 + var4] = 0;
               ProgressDialog.field_db[0] = 5;
             } else if (RandomAccessCacheFile.field_c == 4) {
-              var3_int = StatefulWidgetStyle.wrapBalancedText(~param0, pf.field_c, wf.field_e, aj.field_b, RadialSelectorWidget.field_T);
+              var3_int = StatefulWidgetStyle.wrapBalancedText(~param0, pf.field_c, wf.field_e, AccountAndRankingSupport.field_b, RadialSelectorWidget.field_T);
               var4 = 2 + var3_int;
               MatchingFieldValidator.field_s = new String[var4];
               MusicPatchNode.field_s = new int[var4];
@@ -214,7 +214,7 @@ final class WidgetStyleLayer {
               if (RandomAccessCacheFile.field_c != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, aj.field_b, ClientException.field_d);
+              var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, AccountAndRankingSupport.field_b, ClientException.field_d);
               var4 = 3 + var3_int;
               MatchingFieldValidator.field_s = new String[var4];
               MusicPatchNode.field_s = new int[var4];
@@ -234,7 +234,7 @@ final class WidgetStyleLayer {
               ProgressDialog.field_db[1] = 5;
             }
           } else {
-            var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, aj.field_b, ni.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, MenuFontResources.field_b));
+            var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, AccountAndRankingSupport.field_b, ni.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, MenuFontResources.field_b));
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(wf.field_e[var5])) {
@@ -250,7 +250,7 @@ final class WidgetStyleLayer {
             ArrayBlockSupport.copyObjectRange(wf.field_e, 0, ji.field_n, 0, var4);
             FrameTimer.field_c = new String[-1 + (var3_int - var4)];
             ArrayBlockSupport.copyObjectRange(wf.field_e, var4 + 1, FrameTimer.field_c, 0, -var4 + var3_int - 1);
-            var3_int = StatefulWidgetStyle.wrapBalancedText(~param0, pf.field_c, wf.field_e, aj.field_b, ni.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, BufferedSocket.field_q));
+            var3_int = StatefulWidgetStyle.wrapBalancedText(~param0, pf.field_c, wf.field_e, AccountAndRankingSupport.field_b, ni.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, BufferedSocket.field_q));
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(wf.field_e[var5])) {

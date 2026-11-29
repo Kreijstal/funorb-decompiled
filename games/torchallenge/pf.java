@@ -7,7 +7,7 @@ final class pf {
     static int field_e;
     static BitmapFont field_c;
     static int[] field_g;
-    static dk field_f;
+    static TooltipAndWidgetTheme field_f;
     static Sprite[] field_a;
 
     final static int a(int param0, int param1, int param2) {

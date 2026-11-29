@@ -110,7 +110,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           DraggableWidgetContainer.field_N.bindAsRenderTarget();
           ie.field_f[vj.field_c][0].drawTransparent(var2Lifetime3, var3Lifetime3);
           IterableNodeHashTable.field_h = new Sprite(ie.field_f[vj.field_c][1].fullWidth, ie.field_f[vj.field_c][1].fullHeight);
-          ac.field_a = new Sprite(ie.field_f[vj.field_c][1].fullWidth, ie.field_f[vj.field_c][1].fullHeight);
+          LoginAndClientSupport.field_a = new Sprite(ie.field_f[vj.field_c][1].fullWidth, ie.field_f[vj.field_c][1].fullHeight);
           IterableNodeHashTable.field_h.bindAsRenderTarget();
           ie.field_f[vj.field_c][1].drawBlendedTowardColor(0, 0, 0, 47211);
         }

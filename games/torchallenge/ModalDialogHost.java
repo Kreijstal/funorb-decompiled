@@ -64,7 +64,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           var9 = var8 - (var8 << 1) + var5 - var3;
           rj.a(2, var2, var3, ba.field_b, var1_int);
           ji.field_p = new Sprite[9];
-          var12 = de.field_a;
+          var12 = SpriteDecodeAndPreviewSupport.field_a;
           for (var15 = 0; var15 < 9; var15++) {
             var16 = var15;
             if (var16 != 0 &&

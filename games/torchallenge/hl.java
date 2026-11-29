@@ -239,7 +239,7 @@ final class hl {
           int var4_int = -83 % ((param2 + 5) / 60);
           ec.field_c = param1;
           pf.field_c = param0;
-          aj.field_b = param3;
+          AccountAndRankingSupport.field_b = param3;
           ok.a(SoftwareRasterizer.width / 2, SoftwareRasterizer.height / 2, (byte) -128);
           qc.a((byte) -48, param0.field_t + param0.field_K, param0.field_t, param1.field_K + param1.field_t, param1.field_t);
         } catch (RuntimeException runtimeException) {

@@ -189,7 +189,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         try {
           var3 = null;
           if (EditableTextField.field_P != param1) {
-            if (de.field_b == param1) {
+            if (SpriteDecodeAndPreviewSupport.field_b == param1) {
               this.field_l = this.field_l + 10;
               var3 = RadialSelectorWidget.field_T;
               if (FullscreenStatusDialog.g((byte) 94)) {

@@ -24,7 +24,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         RuntimeException var4_ref = null;
         try {
           if (SectorCacheStore.field_d != null) {
-            ac.a(false, param3, param0, param2, 1048576);
+            LoginAndClientSupport.transitionToMusicTrack(false, param3, param0, param2, 1048576);
           }
           if (SectorCacheStore.field_a != null) {
             var4 = PasswordValidator.field_o;

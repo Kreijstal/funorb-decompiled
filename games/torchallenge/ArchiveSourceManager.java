@@ -142,7 +142,7 @@ final class ArchiveSourceManager {
         }
         if (!param0) {
           WhirlpoolHasher.field_q = EmailLoginCredentials.readHuffmanCompressedText(var9, -77, 80);
-          eb.field_k = null;
+          SavedGameLoadRequest.field_k = null;
           return new bf(param0);
         }
         var5 = var9.readUnsignedShort(false);
@@ -154,12 +154,12 @@ final class ArchiveSourceManager {
           } else {
             stackIn_24_0 = var10.field_x;
           }
-          eb.field_k = stackIn_24_0;
+          SavedGameLoadRequest.field_k = stackIn_24_0;
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
           WhirlpoolHasher.a("CC1", (Throwable) ((Object) var6), (byte) -80);
-          eb.field_k = null;
+          SavedGameLoadRequest.field_k = null;
           WhirlpoolHasher.field_q = null;
         }
         return new bf(param0);

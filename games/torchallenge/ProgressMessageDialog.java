@@ -57,7 +57,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             return;
           }
           if (this.field_ob) {
-            DiskArchiveRequest.c(false);
+            DiskArchiveRequest.showLoginWithRememberedAddress(false);
             return;
           }
           return;
@@ -69,7 +69,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         if (!this.field_ob) {
           return;
         }
-        DiskArchiveRequest.c(false);
+        DiskArchiveRequest.showLoginWithRememberedAddress(false);
     }
 
     final void showConnectionFailure(int param0) {
@@ -185,7 +185,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               var6.addActionButton(8, 2083, le.field_d);
             }
           } else {
-            var6.addActionButton(7, 2083, aj.field_a);
+            var6.addActionButton(7, 2083, AccountAndRankingSupport.field_a);
           }
           this.replaceContent(0, var6);
           return;

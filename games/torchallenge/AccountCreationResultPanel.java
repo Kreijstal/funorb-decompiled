@@ -153,7 +153,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(9, 2083, qc.field_b);
               }
             } else {
-              var5.addActionButton(7, 2083, aj.field_a);
+              var5.addActionButton(7, 2083, AccountAndRankingSupport.field_a);
             }
           } else {
             if (param1.field_c) {

@@ -368,7 +368,7 @@ final class MusicPatchPcmStream extends PcmStream {
         field_p = null;
     }
 
-    final static SocketConnector a(int param0, String param1, int param2) {
+    final static SocketConnector createProxySocketConnector(int param0, String param1, int param2) {
         ProxySocketConnector var3 = null;
         RuntimeException var3_ref = null;
         ProxySocketConnector stackIn_3_0 = null;

@@ -11,7 +11,7 @@ final class ue extends IntrusiveNode {
     final static void a(tc param0, int param1, int param2) {
         pa var3 = null;
         try {
-          var3 = dk.field_s;
+          var3 = TooltipAndWidgetTheme.field_s;
           var3.d(25, param2);
           var3.writeByte(param1, (byte) 122);
           var3.writeByte(0, (byte) 122);

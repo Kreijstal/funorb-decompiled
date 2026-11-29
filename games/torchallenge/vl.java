@@ -21,7 +21,7 @@ final class vl {
 
     final static void b(byte param0) {
         LoginPanel.i(126);
-        eb.field_m = true;
+        SavedGameLoadRequest.field_m = true;
         StatefulWidgetStyle.field_y = true;
         int var1 = 45 / ((-48 - param0) / 48);
         LoginCredentials.field_b.closeAllDialogs(8389905);

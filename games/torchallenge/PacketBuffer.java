@@ -206,28 +206,28 @@ class PacketBuffer extends IntrusiveNode {
               stackIn_5_0 = -1;
               return stackIn_5_0;
             }
-            if (InteractiveWidget.field_A == aj.field_c) {
+            if (InteractiveWidget.field_A == AccountAndRankingSupport.field_c) {
               if (!param1) {
                 TextLineMetrics.field_c = IntrusiveDequeCursor.createLoginCredentialsFromText(param3, true, param4, false);
               } else {
                 var10 = (String) null;
-                TextLineMetrics.field_c = ac.a(IsaacRandom.field_j, (String) null, 122, param3, false);
+                TextLineMetrics.field_c = LoginAndClientSupport.createLoginCredentials(IsaacRandom.field_j, (String) null, 122, param3, false);
               }
-              dk.field_s.position = 0;
-              dk.field_s.writeByte(14, (byte) 122);
-              dk.field_s.writeByte(TextLineMetrics.field_c.getCredentialKind(true).field_a, (byte) 122);
+              TooltipAndWidgetTheme.field_s.position = 0;
+              TooltipAndWidgetTheme.field_s.writeByte(14, (byte) 122);
+              TooltipAndWidgetTheme.field_s.writeByte(TextLineMetrics.field_c.getCredentialKind(true).field_a, (byte) 122);
               nb.a(-1, -1);
-              aj.field_c = TextLineMetrics.field_a;
+              AccountAndRankingSupport.field_c = TextLineMetrics.field_a;
             }
-            if (TextLineMetrics.field_a == aj.field_c &&
+            if (TextLineMetrics.field_a == AccountAndRankingSupport.field_c &&
               ProgressDialog.a((byte) 124, 1)) {
               var6_int = id.field_b.readUnsignedByte(-115);
               if (var6_int != 0) {
                 TowerPassageAndCombatState.field_g = var6_int;
                 PcmOutputWorker.field_i = -1;
-                aj.field_c = qc.field_f;
+                AccountAndRankingSupport.field_c = qc.field_f;
               } else {
-                aj.field_c = BufferedCacheFile.field_n;
+                AccountAndRankingSupport.field_c = BufferedCacheFile.field_n;
               }
               id.field_b.position = 0;
             }
@@ -235,15 +235,15 @@ class PacketBuffer extends IntrusiveNode {
               stackIn_20_0 = -1;
               return stackIn_20_0;
             }
-            if (aj.field_c == BufferedCacheFile.field_n &&
+            if (AccountAndRankingSupport.field_c == BufferedCacheFile.field_n &&
               ProgressDialog.a((byte) 105, 8)) {
               lh.field_u = id.field_b.readLong(-125);
               id.field_b.position = 0;
               DisplayNameSelectionPanel.a(param2, false, param1, TextLineMetrics.field_c, param0);
-              aj.field_c = ViewportSizingController.field_s;
+              AccountAndRankingSupport.field_c = ViewportSizingController.field_s;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (ViewportSizingController.field_s == aj.field_c &&
+            if (ViewportSizingController.field_s == AccountAndRankingSupport.field_c &&
               ProgressDialog.a((byte) 80, 1)) {
               var6_intLifetime1 = id.field_b.readUnsignedByte(-97);
               le.field_c = null;
@@ -253,7 +253,7 @@ class PacketBuffer extends IntrusiveNode {
                 1 != var6_intLifetime1) {
                 if (8 != var6_intLifetime1) {
                   PcmOutputWorker.field_i = -1;
-                  aj.field_c = qc.field_f;
+                  AccountAndRankingSupport.field_c = qc.field_f;
                   decompiledFrameRemainder0 = false;
                 }
                 else {
@@ -264,11 +264,11 @@ class PacketBuffer extends IntrusiveNode {
                 }
               }
               if (decompiledFrameRemainder0) {
-                aj.field_c = le.field_a;
+                AccountAndRankingSupport.field_c = le.field_a;
                 PcmOutputWorker.field_i = -1;
               }
             }
-            if (le.field_a == aj.field_c &&
+            if (le.field_a == AccountAndRankingSupport.field_c &&
               NodeHashTableIterator.a((byte) 113)) {
               IsaacRandom.field_j = id.field_b.readLong(-87);
               RichTextLayout.field_g = id.field_b.readUnsignedByte(-108);
@@ -301,7 +301,7 @@ class PacketBuffer extends IntrusiveNode {
               var12 = (CharSequence) ((Object) LevelDecoder.field_a);
               WhirlpoolHasher.field_i = EmailFormatValidator.a(var12, (byte) 21);
               DraggableWidgetContainer.field_H = id.field_b.readUnsignedByte(-89);
-              aj.field_c = qc.field_d;
+              AccountAndRankingSupport.field_c = qc.field_d;
               if (TextLineMetrics.field_c.getCredentialKind(true) == AccountCreationResultPanel.field_Db) {
                 sd.field_e.rememberLoginMethod(gi.b(12476), param5);
               } else {
@@ -332,7 +332,7 @@ class PacketBuffer extends IntrusiveNode {
               if (UiComponent.field_o > 0) {
                 LoginPanel.field_S = true;
               }
-              dk.field_s.a((byte) 61, ProgressMessageDialog.field_rb);
+              TooltipAndWidgetTheme.field_s.a((byte) 61, ProgressMessageDialog.field_rb);
               for (var8Lifetime1 = 0; var8Lifetime1 < 4; var8Lifetime1++) {
                 ProgressMessageDialog.field_rb[var8Lifetime1] = ProgressMessageDialog.field_rb[var8Lifetime1] + 50;
               }
@@ -340,7 +340,7 @@ class PacketBuffer extends IntrusiveNode {
               stackIn_79_0 = TowerPassageAndCombatState.field_g;
               return stackIn_79_0;
             }
-            if (aj.field_c == qc.field_f &&
+            if (AccountAndRankingSupport.field_c == qc.field_f &&
               NodeHashTableIterator.a((byte) 90)) {
               ob.b(-92);
               if (7 == TowerPassageAndCombatState.field_g &&
@@ -360,7 +360,7 @@ class PacketBuffer extends IntrusiveNode {
             if (MenuFontResources.field_a == null) {
               if (ck.field_b) {
                 if (ProxySocketConnector.e(92) > 30000L) {
-                  SecondaryNodeDequeIterator.field_c = aj.field_d;
+                  SecondaryNodeDequeIterator.field_c = AccountAndRankingSupport.field_d;
                 } else {
                   SecondaryNodeDequeIterator.field_c = FullscreenStatusDialog.field_ib;
                 }

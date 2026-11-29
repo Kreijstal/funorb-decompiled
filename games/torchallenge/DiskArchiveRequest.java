@@ -48,7 +48,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         }
     }
 
-    final static void c(boolean param0) {
+    final static void showLoginWithRememberedAddress(boolean param0) {
         String var2 = (String) null;
         DropTargetWidgetContainer.a((String) null, -105, GameKeyHandler.field_d);
         if (param0) {
@@ -56,7 +56,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         }
     }
 
-    final static Boolean d(byte param0) {
+    final static Boolean takeAccountValidationReply(byte param0) {
         Boolean var1 = NanoFrameTimer.field_k;
         NanoFrameTimer.field_k = null;
         if (param0 != -48) {
@@ -65,7 +65,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         return var1;
     }
 
-    final static BinaryBitmapFont a(ResourceArchive param0, int param1, int param2, ResourceArchive param3, int param4) {
+    final static BinaryBitmapFont loadBitmapFontById(ResourceArchive param0, int param1, int param2, ResourceArchive param3, int param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         Object stackIn_2_0 = null;
@@ -77,7 +77,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!SpriteLoader.a(160, param0, param2, param1)) {
+          if (!SpriteLoader.decodeSpriteSheetFromArchive(160, param0, param2, param1)) {
             stackIn_2_0 = null;
             return (BinaryBitmapFont) (stackIn_2_0);
           }

@@ -126,13 +126,13 @@ final class IntrusiveDeque {
             null != sf.field_a &&
             sf.field_a.ensureIndexLoaded(-7957) &&
             sf.field_a.tryLoadGroupByName(5, "benefits")) {
-            IntrusiveNode.field_b = qk.a("benefits", "headline", IterableNodeHashTable.field_c, 0);
-            me.field_e = qk.a("benefits", "blurbpane", IterableNodeHashTable.field_c, 0);
-            NodeHashTableIterator.field_b = qk.a("benefits", "button", IterableNodeHashTable.field_c, 0);
-            GzipDecoder.field_b = qk.a("benefits", "signup_text", IterableNodeHashTable.field_c, 0);
-            SocketConnector.field_h = qk.a("benefits", "menu_text", IterableNodeHashTable.field_c, 0);
-            ub.field_e = qk.a("benefits", "button_frame", IterableNodeHashTable.field_c, 0);
-            le.field_e = qk.a("benefits", "arrow", IterableNodeHashTable.field_c, 0);
+            IntrusiveNode.field_b = qk.loadRgbSpriteByName("benefits", "headline", IterableNodeHashTable.field_c, 0);
+            me.field_e = qk.loadRgbSpriteByName("benefits", "blurbpane", IterableNodeHashTable.field_c, 0);
+            NodeHashTableIterator.field_b = qk.loadRgbSpriteByName("benefits", "button", IterableNodeHashTable.field_c, 0);
+            GzipDecoder.field_b = qk.loadRgbSpriteByName("benefits", "signup_text", IterableNodeHashTable.field_c, 0);
+            SocketConnector.field_h = qk.loadRgbSpriteByName("benefits", "menu_text", IterableNodeHashTable.field_c, 0);
+            ub.field_e = qk.loadRgbSpriteByName("benefits", "button_frame", IterableNodeHashTable.field_c, 0);
+            le.field_e = qk.loadRgbSpriteByName("benefits", "arrow", IterableNodeHashTable.field_c, 0);
             ValidationStatusIcon.field_R = (BitmapFont) ((Object) FullscreenFocusCanvas.a(IterableNodeHashTable.field_c, sf.field_a, "benefits", "large_font", false));
             StripedProgressWidget.field_G = (BitmapFont) ((Object) FullscreenFocusCanvas.a(IterableNodeHashTable.field_c, sf.field_a, "benefits", "small_font", false));
             var28 = SoftwareRasterizer.pixels;
@@ -371,7 +371,7 @@ final class IntrusiveDeque {
         }
     }
 
-    final static PcmStreamMixer b(int param0) {
+    final static PcmStreamMixer getSharedPcmMixer(int param0) {
         if (param0 != -944) {
           return (PcmStreamMixer) null;
         }

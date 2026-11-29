@@ -118,7 +118,7 @@ final class ba {
         id.field_b.readUnsignedByte(-117);
     }
 
-    final static void a(byte[] param0, int param1) {
+    final static void decodeIndexedSpriteSheet(byte[] param0, int param1) {
         byte dupTemp$0 = 0;
         byte dupTemp$1 = 0;
         int stackIn_22_0 = 0;

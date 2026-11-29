@@ -9,15 +9,15 @@ final class TowerWallArtwork {
     static int[][][] field_e;
     static int[] field_f;
 
-    final static void b(int param0, int param1) {
-        pa var2 = dk.field_s;
+    final static void writeLoadAchievementStateRequest(int param0, int param1) {
+        pa var2 = TooltipAndWidgetTheme.field_s;
         var2.d(25, param1);
         if (param0 == 9245) {
           var2.writeByte(1, (byte) 122);
           var2.writeByte(2, (byte) 122);
           return;
         }
-        TowerWallArtwork.b(-81, -34);
+        TowerWallArtwork.writeLoadAchievementStateRequest(-81, -34);
         var2.writeByte(1, (byte) 122);
         var2.writeByte(2, (byte) 122);
     }

@@ -32,7 +32,7 @@ final class MusicPatchNode extends IntrusiveNode {
     static int[][] field_C;
     static String field_E;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int[] param12, int param13, int param14, int param15, int param16) {
+    final static void rasterizeHalfBlendedRgbTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int[] param12, int param13, int param14, int param15, int param16) {
         int var17_int = 0;
         int var18 = 0;
         int var19 = 0;
@@ -376,7 +376,7 @@ final class MusicPatchNode extends IntrusiveNode {
         this.field_k = null;
     }
 
-    final static byte[] a(String param0, boolean param1) {
+    final static byte[] readLocalizedGameTextBytes(String param0, boolean param1) {
         RuntimeException var2 = null;
         byte[] stackIn_2_0 = null;
         byte[] stackIn_4_0 = null;
@@ -405,7 +405,7 @@ final class MusicPatchNode extends IntrusiveNode {
         }
     }
 
-    final static String[] a(String param0, char param1, int param2) {
+    final static String[] splitOnCharacter(String param0, char param1, int param2) {
         int var7 = 0;
         int incrementValue$1 = 0;
         int var3_int = 0;

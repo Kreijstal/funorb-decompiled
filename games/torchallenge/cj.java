@@ -27,7 +27,7 @@ final class cj {
             field_g = 35;
           }
           var4 = -1L;
-          oh.a(var4, var3, param1, var2, 0);
+          oh.writeBrowserCookie(var4, var3, param1, var2, 0);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "cj.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -54,7 +54,7 @@ final class cj {
             }
           }
           if (PasswordValidator.field_p &&
-            aj.field_h) {
+            AccountAndRankingSupport.field_h) {
             pi.field_f = pi.field_f + 128;
             var1_int = 5;
             ae.field_z = ae.field_z + 64;

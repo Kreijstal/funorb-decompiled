@@ -132,8 +132,8 @@ final class Bzip2Decompressor {
         var24 = null;
         var25 = null;
         param0.field_d = 1;
-        if (bl.field_T == null) {
-          bl.field_T = new int[param0.field_d * 100000];
+        if (MarkerSliderWidget.field_T == null) {
+          MarkerSliderWidget.field_T = new int[param0.field_d * 100000];
         }
         var26 = 1;
         while (true) {
@@ -304,14 +304,14 @@ final class Bzip2Decompressor {
                 param0.field_z[var4] = param0.field_z[var4] + param0.field_z[var4 - 1];
               }
               for (var4 = 0; var4 < var14; var4++) {
-                var1 = (byte)(bl.field_T[var4] & 255);
+                var1 = (byte)(MarkerSliderWidget.field_T[var4] & 255);
                 dupTemp$1 = param0.field_z[var1 & 255];
-                bl.field_T[dupTemp$1] = bl.field_T[dupTemp$1] | var4 << 8;
+                MarkerSliderWidget.field_T[dupTemp$1] = MarkerSliderWidget.field_T[dupTemp$1] | var4 << 8;
                 param0.field_z[var1 & 255] = param0.field_z[var1 & 255] + 1;
               }
-              param0.field_k = bl.field_T[param0.field_u] >> 8;
+              param0.field_k = MarkerSliderWidget.field_T[param0.field_u] >> 8;
               param0.field_x = 0;
-              param0.field_k = bl.field_T[param0.field_k];
+              param0.field_k = MarkerSliderWidget.field_T[param0.field_k];
               param0.field_C = (byte)(param0.field_k & 255);
               param0.field_k = param0.field_k >> 8;
               param0.field_x = param0.field_x + 1;
@@ -375,7 +375,7 @@ final class Bzip2Decompressor {
               }
               dupTemp$0 = param0.field_j[var1 & 255] & 255;
               param0.field_p[dupTemp$0] = param0.field_p[dupTemp$0] + 1;
-              bl.field_T[var14] = param0.field_j[var1 & 255] & 255;
+              MarkerSliderWidget.field_T[var14] = param0.field_j[var1 & 255] & 255;
               var14++;
               if (var12 == 0) {
                 var11++;
@@ -432,7 +432,7 @@ final class Bzip2Decompressor {
             var1 = param0.field_j[param0.field_A[param0.field_c[0]] & 255];
             param0.field_p[var1 & 255] = param0.field_p[var1 & 255] + var15;
             while (var15 > 0) {
-              bl.field_T[var14] = var1 & 255;
+              MarkerSliderWidget.field_T[var14] = var1 & 255;
               var14++;
               var15--;
             }
@@ -461,7 +461,7 @@ final class Bzip2Decompressor {
         var3 = param0.field_a;
         var4 = param0.field_x;
         var5 = param0.field_C;
-        var15 = bl.field_T;
+        var15 = MarkerSliderWidget.field_T;
         var14 = var15;
         var6 = var14;
         var7 = param0.field_k;
@@ -563,7 +563,7 @@ final class Bzip2Decompressor {
         param0.field_a = var3;
         param0.field_x = var4;
         param0.field_C = var5;
-        bl.field_T = var6;
+        MarkerSliderWidget.field_T = var6;
         param0.field_k = var7;
         param0.field_f = var8;
         param0.field_D = var9;

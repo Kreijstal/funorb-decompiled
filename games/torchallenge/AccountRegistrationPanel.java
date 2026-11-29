@@ -78,7 +78,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var2 = Integer.parseInt(this.field_S.field_v);
         } catch (NumberFormatException numberFormatException) {
         }
-        return eb.a(this.field_Q.field_v, this.field_W.field_D, this.field_X.field_v, 193, this, var2, this.field_cb.field_v);
+        return SavedGameLoadRequest.a(this.field_Q.field_v, this.field_W.field_D, this.field_X.field_v, 193, this, var2, this.field_cb.field_v);
     }
 
     final static CoverageBitmapFont a(int param0, ResourceArchive param1, int param2, ResourceArchive param3, byte param4) {
@@ -97,8 +97,8 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             stackIn_2_0 = (CoverageBitmapFont) null;
             return stackIn_2_0;
           }
-          if (SpriteLoader.a(param4 ^ 229, param1, param0, param2)) {
-            stackIn_7_0 = gb.a(param4 ^ -28934, param3.getFile(param0, param2, param4 - 69));
+          if (SpriteLoader.decodeSpriteSheetFromArchive(param4 ^ 229, param1, param0, param2)) {
+            stackIn_7_0 = gb.createBitmapFontFromDecodedGlyphs(param4 ^ -28934, param3.getFile(param0, param2, param4 - 69));
             return stackIn_7_0;
           }
           stackIn_5_0 = null;
@@ -418,7 +418,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (SpriteLoader.field_c == var4) {
             return false;
           }
-          if (bl.field_S == var4) {
+          if (MarkerSliderWidget.field_S == var4) {
             return false;
           }
           if (var4 != mh.field_b) {

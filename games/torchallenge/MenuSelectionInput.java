@@ -31,7 +31,7 @@ final class MenuSelectionInput {
           if (param3 != 17) {
             field_f = -112;
           }
-          if (!SpriteLoader.a(param3 ^ 177, param2, param1, param0)) {
+          if (!SpriteLoader.decodeSpriteSheetFromArchive(param3 ^ 177, param2, param1, param0)) {
             return null;
           }
           stackIn_6_0 = WeightedCacheEntry.buildDecodedRgbSpriteFrames(param3 ^ 221);
@@ -226,19 +226,19 @@ final class MenuSelectionInput {
           tc.c(-119);
           pa.f((byte) 109);
           if (WhirlpoolHasher.a(20422)) {
-            dk.field_s.d(25, 1);
+            TooltipAndWidgetTheme.field_s.d(25, 1);
             nb.a(0, -1);
           }
           ob.b(-95);
           return;
         }
-        BufferedCacheFile.a((byte) -100, LabeledWidgetContainer.field_P);
+        BufferedCacheFile.detachCanvasInputListeners((byte) -100, LabeledWidgetContainer.field_P);
         var1Lifetime1 = 0 / ((-30 - param0) / 53);
         cg.a((byte) -102);
         tc.c(-119);
         pa.f((byte) 109);
         if (WhirlpoolHasher.a(20422)) {
-          dk.field_s.d(25, 1);
+          TooltipAndWidgetTheme.field_s.d(25, 1);
           nb.a(0, -1);
         }
         ob.b(-95);

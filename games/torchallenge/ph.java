@@ -38,19 +38,19 @@ final class ph implements WidgetRenderer {
         int var9 = 0;
         int var11 = 0;
         UiComponent var12 = null;
-        bl var13 = null;
+        MarkerSliderWidget var13 = null;
         var11 = TorChallenge.field_F ? 1 : 0;
         try {
           if (param3 != 97) {
             var12 = (UiComponent) null;
             this.paintWidget((UiComponent) null, 19, 73, (byte) 52, true);
           }
-          if (param0 instanceof bl) {
+          if (param0 instanceof MarkerSliderWidget) {
             stackIn_6_0 = (UiComponent) (param0);
           } else {
             stackIn_6_0 = null;
           }
-          var13 = (bl) (stackIn_6_0);
+          var13 = (MarkerSliderWidget) (stackIn_6_0);
           SoftwareRasterizer.fillRectangle(param2 + param0.field_m, param1 + param0.field_i, param0.field_p, param0.field_l, this.field_j);
           if (var13 == null) {
           }
@@ -58,8 +58,8 @@ final class ph implements WidgetRenderer {
           var8 = param0.field_m + (param2 + var13.field_W);
           var9 = var13.field_Y + (param1 + param0.field_i);
           SoftwareRasterizer.drawLine(var8, var9, var7 + var8, var9, this.field_n);
-          for (var10 = -1 + var13.d(true); var10 >= 0; var10--) {
-            SoftwareRasterizer.fillCircle(var8 + var7 * var13.a(-20, var10) / var13.a(-1), var9, this.field_k, this.field_c);
+          for (var10 = -1 + var13.getMarkerCount(true); var10 >= 0; var10--) {
+            SoftwareRasterizer.fillCircle(var8 + var7 * var13.getMarkerPosition(-20, var10) / var13.getTrackRange(-1), var9, this.field_k, this.field_c);
           }
           if (this.field_l != null) {
             this.field_l.drawCentred(var13.field_v, var7 / 2 + var8, this.field_l.field_G + (var9 + var13.field_Y), this.field_g, this.field_i);

@@ -44,7 +44,7 @@ final class ji extends IntrusiveNode {
     final static void a(byte param0, int param1, ue param2) {
         pa var3 = null;
         try {
-          var3 = dk.field_s;
+          var3 = TooltipAndWidgetTheme.field_s;
           var3.d(25, param1);
           if (param0 <= 17) {
             ue var4 = (ue) null;
@@ -64,8 +64,8 @@ final class ji extends IntrusiveNode {
           this.field_v = param4;
           this.field_w = param6;
           this.field_i = param3;
-          fieldTemp$0 = sa.field_a;
-          sa.field_a = sa.field_a + 1;
+          fieldTemp$0 = LoadingStatusAndSavePackets.field_a;
+          LoadingStatusAndSavePackets.field_a = LoadingStatusAndSavePackets.field_a + 1;
           this.field_l = fieldTemp$0 & 65535;
           this.field_t = param1;
           this.field_o = param0;

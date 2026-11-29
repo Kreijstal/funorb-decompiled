@@ -64,7 +64,7 @@ class DualLinkNode extends IntrusiveNode {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!SpriteLoader.a(160, param3, param1, param2)) {
+          if (!SpriteLoader.decodeSpriteSheetFromArchive(160, param3, param1, param2)) {
             return null;
           }
           if (param0 != 61) {

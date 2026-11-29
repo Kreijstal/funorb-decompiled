@@ -48,10 +48,10 @@ final class jh {
           return false;
         }
         if (NameSuggestionsPanel.field_N) {
-          if (null == eb.field_l) {
+          if (null == SavedGameLoadRequest.field_l) {
             return true;
           }
-          if (!GameClientBase.p(-67)) {
+          if (!GameClientBase.isOfflineMode(-67)) {
             return false;
           }
           if (vh.field_d == null) {
@@ -59,7 +59,7 @@ final class jh {
           }
           return false;
         }
-        if (!GameClientBase.p(-67)) {
+        if (!GameClientBase.isOfflineMode(-67)) {
           return false;
         }
         if (vh.field_d != null) {

@@ -114,7 +114,7 @@ final class NodeHashTableIterator implements Iterator {
         }
     }
 
-    final static void a(int param0, boolean param1, int param2, int param3, vg param4) {
+    final static void bucketVisibleMeshFacesByDepth(int param0, boolean param1, int param2, int param3, vg param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_10_0 = false;
         int stackIn_23_0 = 0;
@@ -154,7 +154,7 @@ final class NodeHashTableIterator implements Iterator {
         int var14Lifetime1;
         var20 = TorChallenge.field_F ? 1 : 0;
         try {
-          var5_int = sa.bitLength((byte) 119, 3 * (param3 - param2));
+          var5_int = LoadingStatusAndSavePackets.bitLength((byte) 119, 3 * (param3 - param2));
           var6 = param2 * 3;
           var7 = -10 + var5_int;
           qc.b(0);

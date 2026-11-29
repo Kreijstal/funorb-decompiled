@@ -142,7 +142,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var7 = var8;
           var1 = var7;
           var2 = mh.a(122, SingleChildWidgetContainer.field_C, "font", "");
-          ProxySocketConnector.field_p = id.a(var10, var2, 256);
+          ProxySocketConnector.field_p = id.createBitmapFontFromGlyphSprites(var10, var2, 256);
           var3 = vh.a(var2, 2, 33, var10, 16301089, 8015912);
           ArchiveIndex.field_x = (BitmapFont) ((Object) var3);
           if (param0 < 101) {
@@ -265,7 +265,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var5 = this.field_m + param1 + (this.field_p >> 1);
         var6 = (this.field_l >> 1) + this.field_i + param0;
         var8 = this.field_O.getValidationStatus(-53);
-        if (bl.field_S != var8 &&
+        if (MarkerSliderWidget.field_S != var8 &&
           jh.field_c != var8) {
           if (SpriteLoader.field_c == var8) {
             var14 = ub.field_f[2];

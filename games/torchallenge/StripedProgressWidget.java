@@ -38,7 +38,7 @@ final class StripedProgressWidget extends UiComponent {
         try {
           var4 = (eh) (FullscreenStatusDialog.field_cb.first((byte) -43));
           while (var4 != null) {
-            sa.a((byte) 61, param1, var4);
+            LoadingStatusAndSavePackets.writeSaveGameUpdatePacket((byte) 61, param1, var4);
             var4 = (eh) (FullscreenStatusDialog.field_cb.next(param0 + 26175));
           }
           if (param0 != -26445) {
@@ -46,7 +46,7 @@ final class StripedProgressWidget extends UiComponent {
           }
           var2 = StatefulWidgetStyle.field_w.first((byte) 111);
           while (var2 != null) {
-            EmailLoginCredentials.a(param1, -117);
+            EmailLoginCredentials.writeLoadSavedGameRequest(param1, -117);
             var2 = StatefulWidgetStyle.field_w.next(-270);
           }
           return;

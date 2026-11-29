@@ -25,7 +25,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          stackIn_3_0 = (null != aj.a(param1, true)) ? 0 : 1;
+          stackIn_3_0 = (null != AccountAndRankingSupport.validateEmailAddress(param1, true)) ? 0 : 1;
           var3_int = stackIn_3_0;
           if (param0 != 24) {
             EmailFormatValidator.f(-25);
@@ -191,7 +191,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           return;
         }
         try {
-          c.a(sa.field_b, 127, hk.field_d, LabeledWidgetContainer.field_G);
+          c.a(LoadingStatusAndSavePackets.field_b, 127, hk.field_d, LabeledWidgetContainer.field_G);
           IntrusiveDequeCursor.drawRasterToCanvas(0, 0, param1, param0 + 20895);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "il.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

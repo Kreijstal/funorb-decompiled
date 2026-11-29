@@ -240,14 +240,14 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           int var5Lifetime1;
           var6 = TorChallenge.field_F ? 1 : 0;
           try {
-            if (!GameClientBase.p(-87) &&
+            if (!GameClientBase.isOfflineMode(-87) &&
               UiComponent.field_o > 0) {
               stackIn_8_0 = 0;
             } else {
               stackIn_8_0 = 1;
             }
             var1_int = stackIn_8_0;
-            eb.field_n = false;
+            SavedGameLoadRequest.field_n = false;
             ContentTransitionDialog.field_kb = (int[][][]) null;
             vk.field_i = null;
             hk.field_b = false;

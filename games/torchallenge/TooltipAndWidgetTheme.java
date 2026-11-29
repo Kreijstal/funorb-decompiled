@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dk {
+final class TooltipAndWidgetTheme {
     WidgetRenderer field_l;
     int field_k;
     BitmapFont field_t;
@@ -23,16 +23,16 @@ final class dk {
     int field_o;
     WidgetRenderer field_m;
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final void fillStyledRectangleAlpha(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         if (param0 == 4) {
           SoftwareRasterizer.fillRectangleAlpha(param5, param4, param1, param3, param2, param6);
           return;
         }
-        this.a(121, -123, (byte) 22, 3, -114, 122);
+        this.drawStyledLine(121, -123, (byte) 22, 3, -114, 122);
         SoftwareRasterizer.fillRectangleAlpha(param5, param4, param1, param3, param2, param6);
     }
 
-    private final void a(String param0, int param1, int param2, int param3) {
+    private final void drawWrappedTooltip(String param0, int param1, int param2, int param3) {
         RuntimeException stackIn_29_0 = null;
         StringBuilder stackIn_29_1 = null;
         String stackIn_30_2 = null;
@@ -111,28 +111,28 @@ final class dk {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_g = null;
         field_s = null;
         field_c = (Sprite[][]) null;
         field_d = null;
         if (param0 != 23592) {
           java.awt.Component var2 = (java.awt.Component) null;
-          dk.a(16, (java.awt.Component) null, -10, -28);
+          TooltipAndWidgetTheme.createComponentRasterBuffer(16, (java.awt.Component) null, -10, -28);
         }
     }
 
-    final void a(int param0, int param1, byte param2, int param3, int param4, int param5) {
+    final void drawStyledLine(int param0, int param1, byte param2, int param3, int param4, int param5) {
         if (param2 < -85) {
           SoftwareRasterizer.drawLine(param3, param1, param0, param5, param4);
           return;
         }
         String var8 = (String) null;
-        this.a((String) null, 29, 47, -117);
+        this.drawWrappedTooltip((String) null, 29, 47, -117);
         SoftwareRasterizer.drawLine(param3, param1, param0, param5, param4);
     }
 
-    final void a(int param0, String param1, int param2, int param3) {
+    final void drawTooltip(int param0, String param1, int param2, int param3) {
         int var5_int = 0;
         RuntimeException var5 = null;
         RuntimeException stackIn_6_0 = null;
@@ -142,10 +142,10 @@ final class dk {
         try {
           var5_int = -1 % ((16 - param3) / 48);
           if (this.field_j) {
-            this.a(param1, param2, param0, 1);
+            this.drawWrappedTooltip(param1, param2, param0, 1);
             return;
           }
-          this.b(param2, param1, param0, -103);
+          this.drawSingleLineTooltip(param2, param1, param0, -103);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -161,7 +161,7 @@ final class dk {
         }
     }
 
-    final void a(BitmapFont param0, int param1) {
+    final void buildDefaultWidgetStyles(BitmapFont param0, int param1) {
         DefaultTextWidgetRenderer var18 = null;
         StatefulWidgetStyle var4 = null;
         Sprite[] var5 = null;
@@ -187,7 +187,7 @@ final class dk {
         try {
           if (param1 != -22373) {
             BitmapFont var16 = (BitmapFont) null;
-            this.a((BitmapFont) null, 22);
+            this.buildDefaultWidgetStyles((BitmapFont) null, 22);
           }
           var18 = new DefaultTextWidgetRenderer(param0, 2, 2, 2236962, 1, 1, 1, 2 + param0.field_K + param0.field_x);
           this.field_q = (WidgetRenderer) ((Object) var18);
@@ -222,8 +222,8 @@ final class dk {
           var6.field_e = 0;
           var7 = new StatefulWidgetStyle(var4, true);
           var7.field_e = 0;
-          var7.setFrameSpritesForAllStates((byte) 107, rj.a(39, 8947848));
-          var7.createAppearanceForState(1, -27140).setFrameSprites((byte) -76, rj.a(54, 11184810)).setTextColor(-764, 2236962);
+          var7.setFrameSpritesForAllStates((byte) 107, rj.createSolidCenterFrame(39, 8947848));
+          var7.createAppearanceForState(1, -27140).setFrameSprites((byte) -76, rj.createSolidCenterFrame(54, 11184810)).setTextColor(-764, 2236962);
           this.field_l = (WidgetRenderer) ((Object) new mc(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new RadialSelectorRenderer(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new ph(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
@@ -261,7 +261,7 @@ final class dk {
         }
     }
 
-    final static RasterBuffer a(int param0, java.awt.Component param1, int param2, int param3) {
+    final static RasterBuffer createComponentRasterBuffer(int param0, java.awt.Component param1, int param2, int param3) {
         try {
           Class var4 = null;
           Throwable var4_ref = null;
@@ -310,7 +310,7 @@ final class dk {
         }
     }
 
-    private final void b(int param0, String param1, int param2, int param3) {
+    private final void drawSingleLineTooltip(int param0, String param1, int param2, int param3) {
         int var5_int = 0;
         int var7 = 0;
         int var8 = 0;
@@ -335,7 +335,7 @@ final class dk {
         }
     }
 
-    public dk() {
+    public TooltipAndWidgetTheme() {
         this.field_j = true;
     }
 

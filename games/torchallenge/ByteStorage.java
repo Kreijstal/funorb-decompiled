@@ -59,10 +59,10 @@ abstract class ByteStorage {
         }
     }
 
-    final static dk b(int param0) {
+    final static TooltipAndWidgetTheme b(int param0) {
         if (pf.field_f == null) {
-          pf.field_f = new dk();
-          pf.field_f.a(RasterBuffer.field_g, -22373);
+          pf.field_f = new TooltipAndWidgetTheme();
+          pf.field_f.buildDefaultWidgetStyles(RasterBuffer.field_g, -22373);
           pf.field_f.field_e = 7697781;
           pf.field_f.field_r = 5;
           pf.field_f.field_o = 4;
@@ -319,7 +319,7 @@ abstract class ByteStorage {
                 stackIn_82_1 = var11Lifetime1 + param1;
                 stackIn_82_2 = mb.field_d[0].fullHeight;
                 stackIn_82_3 = 4;
-                stackIn_83_4 = (0 == de.field_d % 8);
+                stackIn_83_4 = (0 == SpriteDecodeAndPreviewSupport.field_d % 8);
                 rd.a(stackIn_82_0, stackIn_82_1, stackIn_82_2, stackIn_82_3, stackIn_83_4, 4, -1012815519, mb.field_d[0].fullWidth, param0 + var10Lifetime1, 2);
                 var10Lifetime1 = var10Lifetime1 + (1 + var12Lifetime1);
                 continue;
@@ -355,7 +355,7 @@ abstract class ByteStorage {
                 stackIn_101_1 = (ec.field_a[1].fullWidth >> 2) + var11Lifetime2;
                 stackIn_101_2 = ec.field_a[1].fullHeight >> 1;
                 stackIn_101_3 = 4;
-                stackIn_102_4 = (0 == de.field_d % 8);
+                stackIn_102_4 = (0 == SpriteDecodeAndPreviewSupport.field_d % 8);
                 rd.a(stackIn_101_0, stackIn_101_1, stackIn_101_2, stackIn_101_3, stackIn_102_4, 4, -1012815519, ec.field_a[1].fullWidth >> 1, var10Lifetime2 + (ec.field_a[1].fullWidth >> 2), 2);
               }
               var10Lifetime2 = var10Lifetime2 + (ec.field_a[1].storedWidth + 1);
@@ -394,7 +394,7 @@ abstract class ByteStorage {
               stackIn_118_1 = var11Lifetime3Lifetime1;
               stackIn_118_2 = mb.field_d[1].fullHeight;
               stackIn_118_3 = 4;
-              stackIn_119_4 = (de.field_d % 8 == 0);
+              stackIn_119_4 = (SpriteDecodeAndPreviewSupport.field_d % 8 == 0);
               rd.a(stackIn_118_0, stackIn_118_1, stackIn_118_2, stackIn_118_3, stackIn_119_4, 4, -1012815519, mb.field_d[1].fullWidth, var22Lifetime1, 2);
               var22Lifetime1 = var22Lifetime1 + (1 + var21Lifetime1);
             }
@@ -461,7 +461,7 @@ abstract class ByteStorage {
           if ((0 == param4 ||
             param4 == 2) &&
             param3) {
-            TorChallenge.field_E = be.a(GameKeyHandler.field_b, dk.field_a, vj.field_c, param1 + ValidatedTextField.field_eb[vj.field_c][1], ValidatedTextField.field_eb[vj.field_c][0] + param0, 25, TorChallenge.field_E, hf.field_c);
+            TorChallenge.field_E = be.a(GameKeyHandler.field_b, TooltipAndWidgetTheme.field_a, vj.field_c, param1 + ValidatedTextField.field_eb[vj.field_c][1], ValidatedTextField.field_eb[vj.field_c][0] + param0, 25, TorChallenge.field_E, hf.field_c);
             return;
           }
           return;

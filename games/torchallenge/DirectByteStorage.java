@@ -213,7 +213,7 @@ final class DirectByteStorage extends ByteStorage {
           }
           if (param2 &&
             !PasswordValidator.field_p &&
-            !GameClientBase.p(-113)) {
+            !GameClientBase.isOfflineMode(-113)) {
             wj.field_b.addLast(new eh(hf.field_d), -50);
           }
           return;

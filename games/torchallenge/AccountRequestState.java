@@ -28,11 +28,11 @@ final class AccountRequestState {
           var14_int = AccountServiceResult.field_j[0];
           var15 = AccountServiceResult.field_j[1];
           var16 = var14_int - param0 >> 1;
-          if (null == de.field_a) {
-            de.field_a = new Sprite(var14_int, var15);
+          if (null == SpriteDecodeAndPreviewSupport.field_a) {
+            SpriteDecodeAndPreviewSupport.field_a = new Sprite(var14_int, var15);
           }
           var17 = -param4 + var15 >> 1;
-          de.field_a.bindAsRenderTarget();
+          SpriteDecodeAndPreviewSupport.field_a.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
           GzipDecoder.drawNineSlice(param8, param4, param0, (byte) -96, var17, var16);
           SoftwareRasterizer.fillRoundedRectangleAlpha(param7 + var16, param6 + var17, param5, param12, param1, 9186335, 240);
@@ -42,7 +42,7 @@ final class AccountRequestState {
           MatchingFieldValidator.field_n.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
           SoftwareRasterizer.fillRoundedRectangle(param3 + var16, param2 + var17, param9, param10, param11, 16777215);
-          de.field_a.bindAsRenderTarget();
+          SpriteDecodeAndPreviewSupport.field_a.bindAsRenderTarget();
           od.b(MatchingFieldValidator.field_n, 0, 0, 0, param13);
           SectorCacheStore.field_f.bindAsTarget(-97);
         } catch (RuntimeException runtimeException) {

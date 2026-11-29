@@ -62,7 +62,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         return var6 != 0;
     }
 
-    final static vi a(String param0, byte param1) {
+    final static vi validateEmailLocalPart(String param0, byte param1) {
         vi stackIn_4_0 = null;
         vi stackIn_8_0 = null;
         vi stackIn_13_0 = null;
@@ -120,7 +120,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
           var3Lifetime1 = 0;
           if (param1 != 104) {
             var7 = (String) null;
-            StrongCacheEntry.a((String) null, (byte) -97);
+            StrongCacheEntry.validateEmailLocalPart((String) null, (byte) -97);
           }
           for (var4Lifetime1 = 0; var4Lifetime1 < var2_int; var4Lifetime1++) {
             boolean decompiledFrameRemainder0 = true;
@@ -220,13 +220,13 @@ final class StrongCacheEntry extends WeightedCacheEntry {
     final boolean usesSoftReference(int param0) {
         if (param0 != 1024) {
           String var3 = (String) null;
-          StrongCacheEntry.a((String) null, (byte) -106);
+          StrongCacheEntry.validateEmailLocalPart((String) null, (byte) -106);
           return false;
         }
         return false;
     }
 
-    final static String a(int param0, byte[] param1) {
+    final static String decodeCp1252Bytes(int param0, byte[] param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

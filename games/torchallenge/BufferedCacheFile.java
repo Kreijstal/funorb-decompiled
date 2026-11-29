@@ -400,12 +400,12 @@ final class BufferedCacheFile {
         this.flush(true);
         if (param0 != -57) {
           java.awt.Canvas var3 = (java.awt.Canvas) null;
-          BufferedCacheFile.a((byte) 19, (java.awt.Canvas) null);
+          BufferedCacheFile.detachCanvasInputListeners((byte) 19, (java.awt.Canvas) null);
         }
         this.field_j.close((byte) 47);
     }
 
-    final static void a(byte param0, java.awt.Canvas param1) {
+    final static void detachCanvasInputListeners(byte param0, java.awt.Canvas param1) {
         int var2_int = 0;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;

@@ -41,8 +41,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               decompiledFrameRemainder0 = (var4 != 0);
             }
             if (decompiledFrameRemainder0) {
-              if (aj.field_g != null) {
-                var2 = aj.field_g;
+              if (AccountAndRankingSupport.field_g != null) {
+                var2 = AccountAndRankingSupport.field_g;
                 if (var4 != 0) {
                   var2 = GameKeyHandler.field_c;
                   var2 = nk.field_d;
@@ -76,7 +76,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           c.field_a = true;
           GrowableIntArray.field_d = true;
           WeightedLruCache.field_f = true;
-          sa.field_c = false;
+          LoadingStatusAndSavePackets.field_c = false;
           hc.field_R = ol.correctedCurrentTimeMillis(256);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -199,8 +199,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               }
               if (decompiledFrameRemainder3) {
                 var1 = GameKeyHandler.field_c;
-                if (null != aj.field_g) {
-                  var1 = aj.field_g;
+                if (null != AccountAndRankingSupport.field_g) {
+                  var1 = AccountAndRankingSupport.field_g;
                 }
                 var2_ref = PlatformTaskDispatcher.field_o;
                 if (null != var2_ref) {
@@ -213,9 +213,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 }
                 AccountServiceResult.recordMaximumHeapMegabytes((byte) 88);
                 this.e(-87);
-                SectorCacheStore.field_f = dk.a(SocketArchiveNetworkClient.field_v, (java.awt.Component) ((Object) LabeledWidgetContainer.field_P), -124, sd.field_c);
+                SectorCacheStore.field_f = TooltipAndWidgetTheme.createComponentRasterBuffer(SocketArchiveNetworkClient.field_v, (java.awt.Component) ((Object) LabeledWidgetContainer.field_P), -124, sd.field_c);
                 this.initializeGame(-117);
-                hl.field_b = ac.a(true);
+                hl.field_b = LoginAndClientSupport.createGameClock(true);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (vd.field_a != 0L) {
@@ -332,7 +332,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   return;
                 }
               }
-              sa.field_c = true;
+              LoadingStatusAndSavePackets.field_c = true;
             }
             return;
           }
@@ -390,7 +390,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          aj.field_g = param0;
+          AccountAndRankingSupport.field_g = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -417,9 +417,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             stackIn_2_0 = null;
             return (java.net.URL) (stackIn_2_0);
           }
-          if (aj.field_g != null &&
-            aj.field_g != this) {
-            stackIn_8_0 = aj.field_g.getDocumentBase();
+          if (AccountAndRankingSupport.field_g != null &&
+            AccountAndRankingSupport.field_g != this) {
+            stackIn_8_0 = AccountAndRankingSupport.field_g.getDocumentBase();
             return stackIn_8_0;
           }
           stackIn_10_0 = super.getDocumentBase();
@@ -662,9 +662,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             stackIn_4_0 = null;
             return (java.applet.AppletContext) (stackIn_4_0);
           }
-          if (aj.field_g != null &&
-            this != aj.field_g) {
-            stackIn_12_0 = aj.field_g.getAppletContext();
+          if (AccountAndRankingSupport.field_g != null &&
+            this != AccountAndRankingSupport.field_g) {
+            stackIn_12_0 = AccountAndRankingSupport.field_g.getAppletContext();
             return stackIn_12_0;
           }
           stackIn_14_0 = super.getAppletContext();
@@ -681,9 +681,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         if (gi.field_b != null) {
           return null;
         }
-        if (null != aj.field_g &&
-          this != aj.field_g) {
-          return aj.field_g.getCodeBase();
+        if (null != AccountAndRankingSupport.field_g &&
+          this != AccountAndRankingSupport.field_g) {
+          return AccountAndRankingSupport.field_g.getCodeBase();
         }
         return super.getCodeBase();
     }
@@ -703,8 +703,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             }
             StandardContentDialog.field_rb = true;
           }
-          if (aj.field_g != null) {
-            aj.field_g.destroy();
+          if (AccountAndRankingSupport.field_g != null) {
+            AccountAndRankingSupport.field_g.destroy();
           }
           if (param0 != 0) {
             field_p = true;
@@ -841,9 +841,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             stackIn_2_0 = null;
             return (String) (stackIn_2_0);
           }
-          if (null != aj.field_g &&
-            this != aj.field_g) {
-            stackIn_10_0 = aj.field_g.getParameter(param0);
+          if (null != AccountAndRankingSupport.field_g &&
+            this != AccountAndRankingSupport.field_g) {
+            stackIn_10_0 = AccountAndRankingSupport.field_g.getParameter(param0);
             return stackIn_10_0;
           }
           stackIn_12_0 = super.getParameter(param0);

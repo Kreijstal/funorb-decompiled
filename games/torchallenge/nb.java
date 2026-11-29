@@ -194,25 +194,25 @@ final class nb {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
           if (MenuFontResources.field_a != null && (param0 < 0 ||
-            qc.field_d == aj.field_c)) {
-            if (param1 == ~dk.field_s.position &&
+            qc.field_d == AccountAndRankingSupport.field_c)) {
+            if (param1 == ~TooltipAndWidgetTheme.field_s.position &&
               ol.correctedCurrentTimeMillis(param1 + 257) > (AccountNameAvailabilityValidator.field_q + 10000L)) {
-              dk.field_s.d(25, param0);
+              TooltipAndWidgetTheme.field_s.d(25, param0);
             }
-            if (0 < dk.field_s.position) {
+            if (0 < TooltipAndWidgetTheme.field_s.position) {
               try {
-                MenuFontResources.field_a.enqueueWrite(dk.field_s.position, 0, (byte) 113, dk.field_s.payload);
+                MenuFontResources.field_a.enqueueWrite(TooltipAndWidgetTheme.field_s.position, 0, (byte) 113, TooltipAndWidgetTheme.field_s.payload);
                 AccountNameAvailabilityValidator.field_q = ol.correctedCurrentTimeMillis(256);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
                 ob.b(-125);
               }
-              dk.field_s.position = 0;
+              TooltipAndWidgetTheme.field_s.position = 0;
             }
             return;
           }
-          dk.field_s.position = 0;
+          TooltipAndWidgetTheme.field_s.position = 0;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
         } catch (Throwable decompiledCheckedException) {

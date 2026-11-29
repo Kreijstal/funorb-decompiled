@@ -16,7 +16,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     private InteractiveWidget field_J;
 
     final static void i(int param0) {
-        eb.field_m = false;
+        SavedGameLoadRequest.field_m = false;
         hl.field_e = false;
         fk.a(true, -1);
         eh.field_p = mg.field_c;
@@ -51,7 +51,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           var2 = ji.field_q.first((byte) -49);
           while (var2 != null) {
-            TowerWallArtwork.b(9245, param0);
+            TowerWallArtwork.writeLoadAchievementStateRequest(9245, param0);
             var2 = ji.field_q.next(-270);
           }
           return;

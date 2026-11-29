@@ -86,7 +86,7 @@ final class ae extends IntrusiveNode {
         pa var5 = null;
         int var4 = 0;
         try {
-          var5 = dk.field_s;
+          var5 = TooltipAndWidgetTheme.field_s;
           var5.d(25, param0);
           var5.position = var5.position + 1;
           var4 = var5.position;

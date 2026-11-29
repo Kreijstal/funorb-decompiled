@@ -14,7 +14,7 @@ final class MidiNoteMask extends IntrusiveNode {
     static int[] field_i;
     static Sprite[] field_n;
 
-    final static Sprite[] a(ResourceArchive param0, String param1, int param2, String param3) {
+    final static Sprite[] loadRgbOrArgbSpriteFramesByName(ResourceArchive param0, String param1, int param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -33,7 +33,7 @@ final class MidiNoteMask extends IntrusiveNode {
           }
           var4_int = param0.getGroupIdByName(param1, 73);
           var5 = param0.getFileIdByName(var4_int, param3, (byte) 116);
-          stackIn_3_0 = bl.a(var5, var4_int, param0, param2 ^ 2147483647);
+          stackIn_3_0 = MarkerSliderWidget.loadRgbOrArgbSpriteFramesById(var5, var4_int, param0, param2 ^ 2147483647);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -80,27 +80,27 @@ final class MidiNoteMask extends IntrusiveNode {
           }
           dupTemp$1 = ol.correctedCurrentTimeMillis(256);
           AccountNameAvailabilityValidator.field_q = dupTemp$1;
-          ac.field_e = dupTemp$1;
+          LoginAndClientSupport.field_e = dupTemp$1;
           if (MatchingFieldValidator.field_o.status != 1) {
-            aj.field_c = pf.field_b;
+            AccountAndRankingSupport.field_c = pf.field_b;
           } else {
             try {
               MenuFontResources.field_a = new BufferedSocket((java.net.Socket) (MatchingFieldValidator.field_o.result), vl.field_a);
-              dk.field_s.position = 0;
+              TooltipAndWidgetTheme.field_s.position = 0;
               var4 = id.field_b;
               var5 = var4;
-              aj.field_c = InteractiveWidget.field_A;
+              AccountAndRankingSupport.field_c = InteractiveWidget.field_A;
               var5.position = 0;
               stackIn_11_0 = (param1) ? -2 : -1;
               ul.field_j = stackIn_11_0;
               RadialSelectorWidget.field_X = stackIn_11_0;
               NodeHashTableIterator.field_i = stackIn_11_0;
-              hl.a(dk.field_s, 12, ph.field_e, NetworkArchiveRequest.field_y, mh.field_a);
+              hl.a(TooltipAndWidgetTheme.field_s, 12, ph.field_e, NetworkArchiveRequest.field_y, mh.field_a);
               nb.a(-1, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;
-              aj.field_c = pf.field_b;
+              AccountAndRankingSupport.field_c = pf.field_b;
               MatchingFieldValidator.field_o = null;
               return true;
             }

@@ -122,12 +122,12 @@ class RichTextWidget extends InteractiveWidget {
               }
             }
             if (FullscreenStatusDialog.field_jb == 2) {
-              bl.field_V = new BufferedSocket((java.net.Socket) (ContentTransitionDialog.field_cb.result), rc.field_t);
+              MarkerSliderWidget.field_V = new BufferedSocket((java.net.Socket) (ContentTransitionDialog.field_cb.result), rc.field_t);
               var2 = new PacketBuffer(13);
               hl.a(var2, 12, vk.field_j, MouseInputHandler.field_d, ArchiveNetworkClient.field_r);
               var2.writeByte(15, (byte) 122);
               var2.writeInt(mg.field_e, false);
-              bl.field_V.enqueueWrite(13, 0, (byte) 120, var2.payload);
+              MarkerSliderWidget.field_V.enqueueWrite(13, 0, (byte) 120, var2.payload);
               FullscreenStatusDialog.field_jb = FullscreenStatusDialog.field_jb + 1;
               EmailFormatValidator.field_m = 30000L + ol.correctedCurrentTimeMillis(256);
             }
@@ -136,8 +136,8 @@ class RichTextWidget extends InteractiveWidget {
               return stackIn_22_0;
             }
             if (FullscreenStatusDialog.field_jb == 3) {
-              if (bl.field_V.availableBytes(0) > 0) {
-                var1_int = bl.field_V.readByteOrEof(0);
+              if (MarkerSliderWidget.field_V.availableBytes(0) > 0) {
+                var1_int = MarkerSliderWidget.field_V.readByteOrEof(0);
                 if (var1_int != 0) {
                   stackIn_31_0 = WeightedLruCache.a(var1_int, true);
                   return stackIn_31_0;
@@ -153,8 +153,8 @@ class RichTextWidget extends InteractiveWidget {
             if (FullscreenStatusDialog.field_jb != 4) {
               return -1;
             }
-            gb.field_d.attachSocket(NodeHashTableIterator.field_f, bl.field_V, (byte) 115);
-            bl.field_V = null;
+            gb.field_d.attachSocket(NodeHashTableIterator.field_f, MarkerSliderWidget.field_V, (byte) 115);
+            MarkerSliderWidget.field_V = null;
             FullscreenStatusDialog.field_jb = 0;
             ContentTransitionDialog.field_cb = null;
             stackIn_36_0 = 0;

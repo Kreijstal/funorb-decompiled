@@ -287,7 +287,7 @@ final class IntrusiveDequeCursor {
             var7 = (CharSequence) ((Object) param2);
             var4_long = TextLayout.encodeBase37AccountName(var7, -1);
           }
-          stackIn_7_0 = ac.a(var4_long, (String) (var6), -12, param0, param3);
+          stackIn_7_0 = LoginAndClientSupport.createLoginCredentials(var4_long, (String) (var6), -12, param0, param3);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

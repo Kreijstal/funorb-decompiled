@@ -289,7 +289,7 @@ final class hb {
 
     final void rememberLoginMethod(java.applet.Applet param0, boolean param1) {
         try {
-          oh.a(31536000L, this.field_e, param0, "jagex-last-login-method", 0);
+          oh.writeBrowserCookie(31536000L, this.field_e, param0, "jagex-last-login-method", 0);
           if (param1) {
             field_f = 78;
           }

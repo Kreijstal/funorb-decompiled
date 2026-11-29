@@ -14,7 +14,7 @@ final class hf implements WidgetRenderer {
         if (param0 != 4) {
           return true;
         }
-        stackIn_6_0 = (MenuFontResources.field_a != null) && (qc.field_d == aj.field_c);
+        stackIn_6_0 = (MenuFontResources.field_a != null) && (qc.field_d == AccountAndRankingSupport.field_c);
         return stackIn_6_0;
     }
 
@@ -88,7 +88,7 @@ final class hf implements WidgetRenderer {
         if (0 != (var3 & jj.field_c)) {
           return;
         }
-        ac.field_d = ac.field_d ^ 4;
+        LoginAndClientSupport.field_d = LoginAndClientSupport.field_d ^ 4;
         ae.field_z = ae.field_z ^ 4;
         jj.field_c = jj.field_c | var3;
         eh.field_l = eh.field_l | var3;

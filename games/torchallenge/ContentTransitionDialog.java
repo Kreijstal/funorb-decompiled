@@ -21,7 +21,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         int var2 = 0;
         String var1Lifetime1;
         int var2Lifetime1;
-        if (!eb.field_m) {
+        if (!SavedGameLoadRequest.field_m) {
           throw new IllegalStateException();
         }
         if (IntrusiveNode.field_c == null) {
@@ -96,7 +96,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           }
           return super.advanceDialogAnimation(1);
         }
-        if (this.field_mb != ac.field_c) {
+        if (this.field_mb != LoginAndClientSupport.field_c) {
           if (param0 != 1) {
             return false;
           }
@@ -158,7 +158,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           return;
         }
         this.field_lb = 0;
-        this.field_mb = ac.field_c;
+        this.field_mb = LoginAndClientSupport.field_c;
         this.installContent(this.field_ib, param0 ^ 18744);
         this.field_ib = null;
         this.field_eb.field_H = param0;
@@ -169,7 +169,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           super.finishResize(param0);
           return;
         }
-        if (this.field_mb != ac.field_c) {
+        if (this.field_mb != LoginAndClientSupport.field_c) {
           this.setCenteredSize(0, this.field_ib.field_l + 12 + this.field_gb, 12 + this.field_ib.field_p);
           this.installContent(this.field_ib, 18744);
         } else {

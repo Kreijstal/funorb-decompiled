@@ -222,7 +222,7 @@ final class ul extends IntrusiveNode {
     final static void a(int param0, ji param1, int param2) {
         int var5 = 0;
         int var6 = TorChallenge.field_F ? 1 : 0;
-        pa var7 = dk.field_s;
+        pa var7 = TooltipAndWidgetTheme.field_s;
         pa var8 = var7;
         var8.d(25, param2);
         var8.position = var8.position + 1;

@@ -32,7 +32,7 @@ final class hc extends InteractiveWidget {
         if (var8 == null) {
           return;
         }
-        ol.a(-120, var8, var9);
+        ol.playSoundEffectAtRate(-120, var8, var9);
     }
 
     final static void a(PacketBuffer param0, byte param1) {

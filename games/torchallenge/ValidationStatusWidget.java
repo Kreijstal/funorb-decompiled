@@ -140,7 +140,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var37 = null;
         var13 = TorChallenge.field_F ? 1 : 0;
         var6 = this.field_bb.getValidationStatus(105);
-        if (bl.field_S == var6) {
+        if (MarkerSliderWidget.field_S == var6) {
           var17 = hb.field_h;
           if (!var17.equals(this.field_v)) {
             this.field_v = var17;
@@ -151,7 +151,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var41 = (TextWidgetRenderer) ((Object) this.field_q);
           var9 = this.field_m + param1;
           var10 = var41.getTextOriginY((UiComponent) (this), 3, param0) + (var41.getTextLayout(102, (UiComponent) (this)).getLayoutHeight((byte) -63) >> 1);
-          if (var6 != bl.field_S &&
+          if (var6 != MarkerSliderWidget.field_S &&
             jh.field_c != var6) {
             if (SpriteLoader.field_c == var6) {
               var19 = ub.field_f[2];
@@ -197,7 +197,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var43 = (TextWidgetRenderer) ((Object) this.field_q);
           var9Lifetime1 = this.field_m + param1;
           var10Lifetime1 = var43.getTextOriginY((UiComponent) (this), 3, param0) + (var43.getTextLayout(102, (UiComponent) (this)).getLayoutHeight((byte) -63) >> 1);
-          if (var6 != bl.field_S &&
+          if (var6 != MarkerSliderWidget.field_S &&
             jh.field_c != var6) {
             if (SpriteLoader.field_c == var6) {
               var38 = ub.field_f[2];
@@ -246,7 +246,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var42 = (TextWidgetRenderer) ((Object) this.field_q);
         var9Lifetime2 = this.field_m + param1;
         var10Lifetime2 = var42.getTextOriginY((UiComponent) (this), 3, param0) + (var42.getTextLayout(102, (UiComponent) (this)).getLayoutHeight((byte) -63) >> 1);
-        if (var6Lifetime1 == bl.field_S) {
+        if (var6Lifetime1 == MarkerSliderWidget.field_S) {
           var25 = ub.field_f[0];
           var16Lifetime1 = var25;
           var11Lifetime2 = var25.fullWidth << 1;

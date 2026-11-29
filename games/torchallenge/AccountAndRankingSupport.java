@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aj {
+final class AccountAndRankingSupport {
     static ResourceArchive field_f;
     static String field_a;
     static String[] field_e;
@@ -12,7 +12,7 @@ final class aj {
     static java.applet.Applet field_g;
     static int field_b;
 
-    final static int a(byte param0, LevelEntity param1, int param2) {
+    final static int removeEnemyFromTileIndex(byte param0, LevelEntity param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -61,7 +61,7 @@ final class aj {
         }
     }
 
-    final static vi a(String param0, boolean param1) {
+    final static vi validateEmailAddress(String param0, boolean param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
@@ -88,9 +88,9 @@ final class aj {
             }
             var3 = param0.substring(0, var2_int);
             var4 = param0.substring(var2_int + 1);
-            var5 = StrongCacheEntry.a(var3, (byte) 104);
+            var5 = StrongCacheEntry.validateEmailLocalPart(var3, (byte) 104);
             if (var5 == null) {
-              stackIn_15_0 = pl.a(var4, 96);
+              stackIn_15_0 = pl.validateEmailDomain(var4, 96);
               return stackIn_15_0;
             }
             stackIn_13_0 = var5;
@@ -112,7 +112,7 @@ final class aj {
         }
     }
 
-    final static void c(int param0) {
+    final static void readRankingResponse(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -232,7 +232,7 @@ final class aj {
         field_c = null;
     }
 
-    final static void b(int param0) {
+    final static void pollSavedGameAndAchievementReplies(int param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
@@ -244,10 +244,10 @@ final class aj {
           if (param0 != 3) {
             field_g = (java.applet.Applet) null;
           }
-          if (!GameClientBase.p(-82)) {
+          if (!GameClientBase.isOfflineMode(-82)) {
             if (!NameSuggestionsPanel.field_N) {
               if (null == AccountInputValue.field_g) {
-                AccountInputValue.field_g = be.a(4, 31315);
+                AccountInputValue.field_g = be.requestAchievementState(4, 31315);
               }
               if (AccountInputValue.field_g.field_i) {
                 eh.field_l = eh.field_l & ~AccountInputValue.field_g.field_m;
@@ -256,35 +256,35 @@ final class aj {
                 NameSuggestionsPanel.field_N = true;
               }
             }
-            if (eb.field_l != null &&
-              eb.field_l.field_j) {
+            if (SavedGameLoadRequest.field_l != null &&
+              SavedGameLoadRequest.field_l.field_j) {
               if (SocketConnector.field_a &&
-                null != eb.field_l.field_q &&
+                null != SavedGameLoadRequest.field_l.field_q &&
                 null != hf.field_d) {
-                vl.a(eb.field_l.field_q, 10);
+                vl.a(SavedGameLoadRequest.field_l.field_q, 10);
                 if (null != hf.field_d) {
                   FrameTimer.a((byte) 121);
                 }
                 if (!PasswordValidator.field_p &&
-                  !GameClientBase.p(param0 ^ -99)) {
+                  !GameClientBase.isOfflineMode(param0 ^ -99)) {
                   wj.field_b.addLast(new eh(hf.field_d), -55);
                 }
                 if (vh.field_d == null) {
                   SocketConnector.field_a = false;
                 }
               } else if (SocketConnector.field_a &&
-                null == eb.field_l.field_q &&
+                null == SavedGameLoadRequest.field_l.field_q &&
                 hf.field_d != null) {
                 FrameTimer.a((byte) 123);
                 if (!PasswordValidator.field_p &&
-                  !GameClientBase.p(-86)) {
+                  !GameClientBase.isOfflineMode(-86)) {
                   wj.field_b.addLast(new eh(hf.field_d), -82);
                 }
                 if (vh.field_d == null) {
                   SocketConnector.field_a = false;
                 }
               } else {
-                hf.field_d = eb.field_l.field_q;
+                hf.field_d = SavedGameLoadRequest.field_l.field_q;
                 if (SocketConnector.field_a) {
                   SocketConnector.field_a = false;
                 }
@@ -295,7 +295,7 @@ final class aj {
                   }
                 }
               }
-              eb.field_l = null;
+              SavedGameLoadRequest.field_l = null;
             }
           }
           if (vh.field_d != null) {
@@ -313,12 +313,12 @@ final class aj {
             }
             if (var1_intLifetime1 != 0) {
               vh.field_d = null;
-              if (eb.field_l == null &&
+              if (SavedGameLoadRequest.field_l == null &&
                 !SocketConnector.field_a) {
                 MouseInputHandler.b((byte) 115);
                 return;
               }
-              if (eb.field_l != null) {
+              if (SavedGameLoadRequest.field_l != null) {
                 return;
               }
               SocketConnector.field_a = false;

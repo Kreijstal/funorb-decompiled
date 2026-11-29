@@ -23,7 +23,7 @@ final class mg {
         pa var5 = null;
         int var4 = 0;
         try {
-          var5 = dk.field_s;
+          var5 = TooltipAndWidgetTheme.field_s;
           var5.d(25, param2);
           var5.position = var5.position + 1;
           if (param0 >= -125) {
@@ -83,12 +83,12 @@ final class mg {
         int var4Lifetime1;
         if (param0) {
           var4 = bf.field_d[param1][param2];
-          ol.a(-123, var3, var4);
+          ol.playSoundEffectAtRate(-123, var3, var4);
           return;
         }
         mg.a(true, -93, -2);
         var4Lifetime1 = bf.field_d[param1][param2];
-        ol.a(-123, var3, var4Lifetime1);
+        ol.playSoundEffectAtRate(-123, var3, var4Lifetime1);
     }
 
     static {

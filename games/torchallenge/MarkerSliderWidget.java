@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bl extends InteractiveWidget {
+final class MarkerSliderWidget extends InteractiveWidget {
     int field_Y;
     private GrowableIntArray field_R;
     static rj field_S;
@@ -31,7 +31,7 @@ final class bl extends InteractiveWidget {
         var14 = TorChallenge.field_F ? 1 : 0;
         try {
           if (param2 != -81) {
-            this.a(58, 19);
+            this.getMarkerPosition(58, 19);
           }
           if (!super.pointerPressed(param0, param1, param2 ^ 0, param3, param4, param5, param6)) {
             return false;
@@ -80,7 +80,7 @@ final class bl extends InteractiveWidget {
         }
     }
 
-    final static Sprite[] a(int param0, int param1, ResourceArchive param2, int param3) {
+    final static Sprite[] loadRgbOrArgbSpriteFramesById(int param0, int param1, ResourceArchive param2, int param3) {
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
         Sprite[] stackIn_5_0 = null;
@@ -90,12 +90,12 @@ final class bl extends InteractiveWidget {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!SpriteLoader.a(160, param2, param1, param0)) {
+          if (!SpriteLoader.decodeSpriteSheetFromArchive(160, param2, param1, param0)) {
             stackIn_2_0 = null;
             return (Sprite[]) (stackIn_2_0);
           }
           if (param3 == 2147483647) {
-            stackIn_7_0 = de.a(true);
+            stackIn_7_0 = SpriteDecodeAndPreviewSupport.buildDecodedRgbOrArgbSprites(true);
             return stackIn_7_0;
           }
           stackIn_5_0 = (Sprite[]) null;
@@ -114,7 +114,7 @@ final class bl extends InteractiveWidget {
         }
     }
 
-    final int a(int param0, int param1) {
+    final int getMarkerPosition(int param0, int param1) {
         if (param1 < 0) {
           return -1;
         }
@@ -125,14 +125,14 @@ final class bl extends InteractiveWidget {
         return -1;
     }
 
-    final int d(boolean param0) {
+    final int getMarkerCount(boolean param0) {
         if (!param0) {
           return 97;
         }
         return this.field_R.size(!param0 ? true : false);
     }
 
-    private bl() throws Throwable {
+    private MarkerSliderWidget() throws Throwable {
         throw new Error();
     }
 
@@ -169,22 +169,22 @@ final class bl extends InteractiveWidget {
         }
     }
 
-    final int a(int param0) {
+    final int getTrackRange(int param0) {
         if (param0 != -1) {
-          this.d(false);
+          this.getMarkerCount(false);
           return this.field_Z;
         }
         return this.field_Z;
     }
 
-    public static void e(boolean param0) {
+    public static void clearSliderSharedResources(boolean param0) {
         field_T = null;
         field_O = (int[][]) null;
         field_V = null;
         field_S = null;
         field_Q = null;
         if (param0) {
-          bl.integerPower(-63, (byte) 27, -118);
+          MarkerSliderWidget.integerPower(-63, (byte) 27, -118);
         }
     }
 

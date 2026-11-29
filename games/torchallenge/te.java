@@ -40,7 +40,7 @@ final class te {
             var3_int = 1;
             if (param1 == 8) {
               param1 = 2;
-              if (eb.field_m) {
+              if (SavedGameLoadRequest.field_m) {
                 param2 = ContentTransitionDialog.field_fb;
               } else {
                 param2 = k.field_f;
@@ -62,7 +62,7 @@ final class te {
             }
             if (param1 != 256 &&
               param1 != 10 &&
-              !eb.field_m) {
+              !SavedGameLoadRequest.field_m) {
               MidiPcmStream.field_O.clearCredentials(~param0);
               return;
             }
@@ -129,7 +129,7 @@ final class te {
           return;
         }
         try {
-          var3 = dk.field_s;
+          var3 = TooltipAndWidgetTheme.field_s;
           var3.d(25, param0);
           var3.writeByte(param2.field_p, (byte) 122);
           var3.writeShort(param2.field_o, (byte) 106);

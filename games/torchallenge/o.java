@@ -488,10 +488,10 @@ final class o extends IntrusiveNode {
               var9.setColor(java.awt.Color.white);
               var9.drawString(param4, (304 - 6 * param4.length()) / 2 + var7, var8 + 22);
             }
-            if (dk.field_d != null) {
+            if (TooltipAndWidgetTheme.field_d != null) {
               var9.setFont(hh.field_a);
               var9.setColor(java.awt.Color.white);
-              var9.drawString(dk.field_d, sd.field_c / 2 - dk.field_d.length() * 6 / 2, SocketArchiveNetworkClient.field_v / 2 - 26);
+              var9.drawString(TooltipAndWidgetTheme.field_d, sd.field_c / 2 - TooltipAndWidgetTheme.field_d.length() * 6 / 2, SocketArchiveNetworkClient.field_v / 2 - 26);
             }
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

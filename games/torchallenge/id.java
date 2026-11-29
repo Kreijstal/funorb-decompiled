@@ -9,7 +9,7 @@ final class id {
     static pa field_b;
     static Random field_a;
 
-    final static String a(CharSequence param0, boolean param1) {
+    final static String getDisplayNameCandidateError(CharSequence param0, boolean param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -36,7 +36,7 @@ final class id {
         }
     }
 
-    final static BinaryBitmapFont a(byte[] param0, IndexedSprite[] param1, int param2) {
+    final static BinaryBitmapFont createBitmapFontFromGlyphSprites(byte[] param0, IndexedSprite[] param1, int param2) {
         int var8 = 0;
         BinaryBitmapFont stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
@@ -123,7 +123,7 @@ final class id {
         field_c = null;
     }
 
-    final static void a(int param0) {
+    final static void resetFrameTiming(int param0) {
         int var1_int = 0;
         int var2 = TorChallenge.field_F ? 1 : 0;
         int var1_intLifetime1;

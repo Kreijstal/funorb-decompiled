@@ -139,7 +139,7 @@ final class RandomAccessCacheFile {
         }
     }
 
-    final static void a(boolean param0, String param1) {
+    final static void submitDisplayName(boolean param0, String param1) {
         try {
           TowerLevelSession.setPendingDisplayName(param1, 10);
           if (!param0) {
@@ -209,7 +209,7 @@ final class RandomAccessCacheFile {
         }
     }
 
-    final static vg a(pa param0, byte param1) {
+    final static vg decodeLogoMesh(pa param0, byte param1) {
         int var7 = 0;
         vg stackIn_24_0 = null;
         RuntimeException stackIn_27_0 = null;

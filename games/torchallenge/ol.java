@@ -12,7 +12,7 @@ final class ol {
     static String[] field_b;
     static TowerSceneRenderer field_g;
 
-    final static int b(int param0) {
+    final static int getConfiguredTickRate(int param0) {
         if (param0 > -115) {
           return 44;
         }
@@ -31,7 +31,7 @@ final class ol {
         }
     }
 
-    final static e a(int param0, PcmSample param1, int param2) {
+    final static e playSoundEffectAtRate(int param0, PcmSample param1, int param2) {
         RuntimeException var3 = null;
         PcmSample var4 = null;
         e stackIn_3_0 = null;
@@ -42,7 +42,7 @@ final class ol {
         try {
           if (param0 > -116) {
             var4 = (PcmSample) null;
-            ol.a(-70, (PcmSample) null, -27);
+            ol.playSoundEffectAtRate(-70, (PcmSample) null, -27);
           }
           stackIn_3_0 = AsyncUrlDownload.a(RawPcmStream.createForPlaybackRate(param1, 100, param2), 6222);
           return stackIn_3_0;
@@ -110,7 +110,7 @@ final class ol {
         }
     }
 
-    final static boolean a(byte param0, PlatformTaskDispatcher param1) {
+    final static boolean isPlatformFullscreenAvailable(byte param0, PlatformTaskDispatcher param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -119,7 +119,7 @@ final class ol {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -119) {
-            ol.b(-70);
+            ol.getConfiguredTickRate(-70);
           }
           stackIn_3_0 = param1.isFullscreenAvailable((byte) -76);
           return stackIn_3_0;

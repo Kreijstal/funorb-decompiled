@@ -99,7 +99,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     }
 
     final static void a(int param0, byte param1, ae param2) {
-        pa var3 = dk.field_s;
+        pa var3 = TooltipAndWidgetTheme.field_s;
         var3.d(param1 ^ 3, param0);
         var3.writeByte(5, (byte) 122);
         var3.writeByte(0, (byte) 122);

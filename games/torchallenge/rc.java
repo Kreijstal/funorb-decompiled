@@ -378,7 +378,7 @@ class rc extends DualLinkNode {
           var1_int = 0;
           var2 = 0;
           var3 = 0;
-          if (GameClientBase.p(-115)) {
+          if (GameClientBase.isOfflineMode(-115)) {
             var4 = eh.field_l;
             if (var7 != 0) {
               var4 = jj.field_c;
@@ -387,7 +387,7 @@ class rc extends DualLinkNode {
             var4 = jj.field_c;
           }
           ae.field_z = ae.field_z ^ 32;
-          ac.field_d = ac.field_d ^ 32;
+          LoginAndClientSupport.field_d = LoginAndClientSupport.field_d ^ 32;
           if (!LoginCredentials.isBitSet(0, var4, 121) &&
             0 < LoginPanel.field_N &&
             0 < ByteStorage.field_f &&

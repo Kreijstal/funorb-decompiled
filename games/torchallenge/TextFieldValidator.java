@@ -18,14 +18,14 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           if (param0 <= 23) {
             field_j = -62;
           }
-          var1 = dk.field_s;
-          while (de.a(-1)) {
+          var1 = TooltipAndWidgetTheme.field_s;
+          while (SpriteDecodeAndPreviewSupport.isFirstReflectionCheckReady(-1)) {
             var1.d(25, 8);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
             hb.a(var1, -95);
-            dk.field_s.patchByteLength(var1.position - var2, -111);
+            TooltipAndWidgetTheme.field_s.patchByteLength(var1.position - var2, -111);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -71,7 +71,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
                 return stackIn_16_0;
               }
             } else {
-              if (bl.field_Q.indexOf(var5) == -1) {
+              if (MarkerSliderWidget.field_Q.indexOf(var5) == -1) {
                 stackIn_19_0 = CachedArchiveSource.field_g;
                 return stackIn_19_0;
               }

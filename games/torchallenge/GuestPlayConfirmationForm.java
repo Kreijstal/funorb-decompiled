@@ -90,7 +90,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         MidiNoteMask.field_m = false;
         NetworkArchiveRequest.field_B = 0;
         TowerSceneRenderer.field_q = false;
-        dk.field_a = 0;
+        TooltipAndWidgetTheme.field_a = 0;
         ah.field_i = false;
         InteractiveWidget.field_I = 0;
         ni.field_b = false;
@@ -126,7 +126,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         pi.field_c = null;
         id.field_d = (int[][]) null;
         wj.field_a = 0;
-        eb.field_n = false;
+        SavedGameLoadRequest.field_n = false;
         DropTargetWidgetContainer.field_F = 0;
         ii.field_e = false;
         ArchiveProvider.field_a = false;
@@ -301,7 +301,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     final void drawWidget(int param0, int param1, boolean param2, int param3) {
         int var5 = this.field_m + param1;
         int var6 = this.field_i + param0;
-        RasterBuffer.field_g.drawParagraph(dk.field_g, 20 + var5, var6 + 20, -40 + this.field_p, this.field_l - 50, 16777215, -1, 1, 0, RasterBuffer.field_g.field_x);
+        RasterBuffer.field_g.drawParagraph(TooltipAndWidgetTheme.field_g, 20 + var5, var6 + 20, -40 + this.field_p, this.field_l - 50, 16777215, -1, 1, 0, RasterBuffer.field_g.field_x);
         super.drawWidget(param0, param1, param2, param3);
     }
 

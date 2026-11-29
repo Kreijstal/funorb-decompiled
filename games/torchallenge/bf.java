@@ -110,7 +110,7 @@ final class bf {
         if (!param0) {
           this.field_j = null;
         } else {
-          this.field_j = eb.field_k;
+          this.field_j = SavedGameLoadRequest.field_k;
         }
         this.field_h = GuestPlayConfirmationForm.field_K;
         this.field_n = WhirlpoolHasher.field_q;

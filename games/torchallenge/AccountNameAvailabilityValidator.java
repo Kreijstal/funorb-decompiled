@@ -32,7 +32,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param1);
-          if (!SpriteLoader.a(param0 ^ -7343, var4)) {
+          if (!SpriteLoader.isValidDisplayName(param0 ^ -7343, var4)) {
             stackIn_2_0 = SpriteLoader.field_c;
             return stackIn_2_0;
           }
@@ -104,7 +104,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           var5 = (CharSequence) ((Object) param0);
-          var3 = id.a(var5, false);
+          var3 = id.getDisplayNameCandidateError(var5, false);
           if (var3 != null) {
             stackIn_6_0 = var3;
             return stackIn_6_0;

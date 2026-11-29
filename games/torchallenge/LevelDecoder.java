@@ -44,11 +44,11 @@ final class LevelDecoder {
           return var2_ref_byte__;
         }
         if (param0 == 5000 &&
-          0 < bl.field_P) {
-          fieldTemp$4 = bl.field_P - 1;
-          bl.field_P = bl.field_P - 1;
+          0 < MarkerSliderWidget.field_P) {
+          fieldTemp$4 = MarkerSliderWidget.field_P - 1;
+          MarkerSliderWidget.field_P = MarkerSliderWidget.field_P - 1;
           var2_ref_byte__Lifetime1 = nk.field_b[fieldTemp$4];
-          nk.field_b[bl.field_P] = null;
+          nk.field_b[MarkerSliderWidget.field_P] = null;
           return var2_ref_byte__Lifetime1;
         }
         if (param0 == 30000 &&
@@ -199,8 +199,8 @@ final class LevelDecoder {
                 BufferedSocket.field_p = ea.field_g[var5Lifetime2Lifetime1];
               }
               if (15 == ea.field_g[var5Lifetime2Lifetime1].type) {
-                bl.field_O[0][var14] = var12;
-                bl.field_O[1][var14] = var5Lifetime2Lifetime1;
+                MarkerSliderWidget.field_O[0][var14] = var12;
+                MarkerSliderWidget.field_O[1][var14] = var5Lifetime2Lifetime1;
                 ea.field_g[var5Lifetime2Lifetime1].variant = var15;
                 if (0 < (pi.field_d[vj.field_c][ea.field_e] & 1 << -(var6 * ea.field_e) + var15)) {
                   ea.field_g[var5Lifetime2Lifetime1].field_nb = true;
@@ -232,7 +232,7 @@ final class LevelDecoder {
                 TowerPassageAndCombatState.field_c[var5Lifetime2Lifetime2][var17] = -1;
               }
             }
-            ch.a(bl.field_O[0], bl.field_O[1], 0);
+            ch.a(MarkerSliderWidget.field_O[0], MarkerSliderWidget.field_O[1], 0);
             return;
           }
           return;
@@ -262,7 +262,7 @@ final class LevelDecoder {
         IntrusiveNode.a(var16[1], var16[2], var16[6] + var16[8], 74, var16[3], param0, var6);
         GameApplet.screens[2] = new GameScreen(2, be.field_e);
         if (0 < UiComponent.field_o &&
-          ol.a((byte) -119, ArchiveRequest.field_u)) {
+          ol.isPlatformFullscreenAvailable((byte) -119, ArchiveRequest.field_u)) {
           var17 = TextLayout.field_d[1];
           var8 = new int[]{1, 12, 13, 4, 31, 3, 7};
           IntrusiveNode.a(var17[1], var17[2], var17[6] + var17[8], 118, var17[3], 1, var8);

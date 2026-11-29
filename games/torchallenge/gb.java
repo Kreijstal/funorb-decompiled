@@ -20,7 +20,7 @@ final class gb {
         }
     }
 
-    final static CoverageBitmapFont a(int param0, byte[] param1) {
+    final static CoverageBitmapFont createBitmapFontFromDecodedGlyphs(int param0, byte[] param1) {
         CoverageBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         Object stackIn_2_0 = null;
@@ -55,7 +55,7 @@ final class gb {
         }
     }
 
-    final static vi a(int param0, String param1) {
+    final static vi rejectNumericEmailDomainLabel(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;

@@ -11,7 +11,7 @@ final class pl {
     static int[] field_b;
     static int[] field_e;
 
-    final static vi a(String param0, int param1) {
+    final static vi validateEmailDomain(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
@@ -41,7 +41,7 @@ final class pl {
             stackIn_7_0 = DraggableWidgetContainer.field_I;
             return stackIn_7_0;
           }
-          var3 = MusicPatchNode.a(param0, '.', -60);
+          var3 = MusicPatchNode.splitOnCharacter(param0, '.', -60);
           if (var3.length < 2) {
             stackIn_11_0 = EditableTextField.field_W;
             return stackIn_11_0;
@@ -54,7 +54,7 @@ final class pl {
           var5 = 0;
           while (true) {
             if (var5 >= var4.length) {
-              stackIn_22_0 = gb.a(param1 - 209, var3[-1 + var3.length]);
+              stackIn_22_0 = gb.rejectNumericEmailDomainLabel(param1 - 209, var3[-1 + var3.length]);
               return stackIn_22_0;
             }
             var6 = var4[var5];

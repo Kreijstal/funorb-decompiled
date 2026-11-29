@@ -96,12 +96,12 @@ final class AlternateNumericLoginCredentials extends NumericLoginCredentials {
         PcmSample var1 = cj.field_h[10];
         if (param0 >= 122) {
           var2 = MusicPatchEnvelope.field_g[10];
-          ol.a(-118, var1, var2);
+          ol.playSoundEffectAtRate(-118, var1, var2);
           return;
         }
         field_j = (Sprite) null;
         var2Lifetime1 = MusicPatchEnvelope.field_g[10];
-        ol.a(-118, var1, var2Lifetime1);
+        ol.playSoundEffectAtRate(-118, var1, var2Lifetime1);
     }
 
     final static void queueAccountPageAction(String param0, byte param1) {

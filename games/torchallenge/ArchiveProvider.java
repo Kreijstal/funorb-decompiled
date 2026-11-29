@@ -3,7 +3,7 @@
  */
 abstract class ArchiveProvider {
     static String field_f;
-    static dk field_e;
+    static TooltipAndWidgetTheme field_e;
     static String[] field_d;
     static String field_c;
     static int[] field_b;

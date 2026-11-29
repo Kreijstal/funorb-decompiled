@@ -154,7 +154,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           return mh.field_b;
         }
         if (ol.correctedCurrentTimeMillis(256) < this.field_a + 350L) {
-          return bl.field_S;
+          return MarkerSliderWidget.field_S;
         }
         int var2 = -47 / ((param0 - 33) / 61);
         return this.evaluateValidationStatus((byte) 109);

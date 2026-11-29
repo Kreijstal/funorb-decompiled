@@ -68,8 +68,8 @@ final class EmailLoginCredentials extends LoginCredentials {
         return (DefaultTextWidgetRenderer) null;
     }
 
-    final static void a(int param0, int param1) {
-        pa var2 = dk.field_s;
+    final static void writeLoadSavedGameRequest(int param0, int param1) {
+        pa var2 = TooltipAndWidgetTheme.field_s;
         var2.d(25, param0);
         var2.writeByte(1, (byte) 122);
         var2.writeByte(0, (byte) 122);
@@ -165,15 +165,15 @@ final class EmailLoginCredentials extends LoginCredentials {
         }
     }
 
-    final static eb b(int param0, int param1) {
-        eb var2 = new eb();
+    final static SavedGameLoadRequest requestSavedGameLoad(int param0, int param1) {
+        SavedGameLoadRequest var2 = new SavedGameLoadRequest();
         StatefulWidgetStyle.field_w.addLast(var2, param1 ^ 6153);
         if (param1 == -6262) {
-          EmailLoginCredentials.a(param0, -122);
+          EmailLoginCredentials.writeLoadSavedGameRequest(param0, -122);
           return var2;
         }
         EmailLoginCredentials.clearStaticReferences(83);
-        EmailLoginCredentials.a(param0, -122);
+        EmailLoginCredentials.writeLoadSavedGameRequest(param0, -122);
         return var2;
     }
 

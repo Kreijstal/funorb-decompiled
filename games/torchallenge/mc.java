@@ -32,7 +32,7 @@ final class mc implements WidgetRenderer {
           return;
         }
         jh.field_a = null;
-        if (eb.field_m) {
+        if (SavedGameLoadRequest.field_m) {
           IntrusiveNode.field_c.showConnectionFailure(13);
         } else {
           var1 = DraggableWidgetContainer.field_H;

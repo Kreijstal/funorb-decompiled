@@ -1,33 +1,33 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ac {
+final class LoginAndClientSupport {
     static Sprite field_a;
     static int field_d;
     static long field_e;
     static p field_c;
     static String field_b;
 
-    final static void a(java.math.BigInteger param0, byte param1, PacketBuffer param2, java.math.BigInteger param3, PacketBuffer param4) {
+    final static void writeEncryptedCredentialPayload(java.math.BigInteger param0, byte param1, PacketBuffer param2, java.math.BigInteger param3, PacketBuffer param4) {
         try {
           lc.a(0, param4, 0, param2.payload, param2.position, param3, param0);
           if (param1 != -105) {
             MusicTrack var6 = (MusicTrack) null;
-            ac.a(true, 15, (MusicTrack) null, true, -63);
+            LoginAndClientSupport.transitionToMusicTrack(true, 15, (MusicTrack) null, true, -63);
           }
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "ac.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static FrameTimer a(boolean param0) {
+    final static FrameTimer createGameClock(boolean param0) {
         if (!param0) {
           return (FrameTimer) null;
         }
         return (FrameTimer) ((Object) new NanoFrameTimer());
     }
 
-    final static void a(int param0) {
+    final static void resetArchiveConnectionErrors(int param0) {
         if (param0 >= -106) {
           return;
         }
@@ -35,7 +35,7 @@ final class ac {
         gb.field_d.field_b = 0;
     }
 
-    final static void a(boolean param0, int param1, MusicTrack param2, boolean param3, int param4) {
+    final static void transitionToMusicTrack(boolean param0, int param1, MusicTrack param2, boolean param3, int param4) {
         RuntimeException var5 = null;
         CrossfadingMidiPcmStream stackIn_2_0;
         int stackIn_2_1;
@@ -72,7 +72,7 @@ final class ac {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_b = null;
         if (param0 <= -50) {
           field_c = null;
@@ -80,12 +80,12 @@ final class ac {
           return;
         }
         MusicTrack var2 = (MusicTrack) null;
-        ac.a(true, -1, (MusicTrack) null, true, -127);
+        LoginAndClientSupport.transitionToMusicTrack(true, -1, (MusicTrack) null, true, -127);
         field_c = null;
         field_a = null;
     }
 
-    final static LoginCredentials a(long param0, String param1, int param2, String param3, boolean param4) {
+    final static LoginCredentials createLoginCredentials(long param0, String param1, int param2, String param3, boolean param4) {
         int var6_int = 0;
         RuntimeException var6 = null;
         AlternateNumericLoginCredentials stackIn_6_0 = null;

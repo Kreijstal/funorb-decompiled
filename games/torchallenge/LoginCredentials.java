@@ -49,7 +49,7 @@ abstract class LoginCredentials {
         AsyncUrlDownload.field_c = new String[37][];
         AsyncUrlDownload.field_c[5] = new String[]{ImageProducerRasterBuffer.field_o};
         AsyncUrlDownload.field_c[13] = new String[]{sd.field_f};
-        AsyncUrlDownload.field_c[14] = new String[]{ac.field_b};
+        AsyncUrlDownload.field_c[14] = new String[]{LoginAndClientSupport.field_b};
         AsyncUrlDownload.field_c[7] = new String[]{cl.field_w};
         AsyncUrlDownload.field_c[15] = new String[]{AccountServiceResult.field_f};
         int var1 = 106 / ((31 - param0) / 53);
@@ -60,7 +60,7 @@ abstract class LoginCredentials {
         AsyncUrlDownload.field_c[0] = new String[]{ModalDialogHost.field_M};
         AsyncUrlDownload.field_c[12] = new String[]{DequeWidgetContainer.field_H};
         AsyncUrlDownload.field_c[3] = new String[]{DebouncedFieldValidator.field_g};
-        AsyncUrlDownload.field_c[1] = new String[]{eb.field_i};
+        AsyncUrlDownload.field_c[1] = new String[]{SavedGameLoadRequest.field_i};
         AsyncUrlDownload.field_c[11] = new String[]{ResourceArchive.field_d};
         AsyncUrlDownload.field_c[17] = new String[]{ik.field_e};
         AsyncUrlDownload.field_c[20] = new String[]{wf.field_f, rc.field_q};

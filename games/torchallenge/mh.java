@@ -64,7 +64,7 @@ final class mh {
           return;
         }
         try {
-          sa.field_b = param0;
+          LoadingStatusAndSavePackets.field_b = param0;
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "mh.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

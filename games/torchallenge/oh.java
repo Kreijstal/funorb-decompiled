@@ -20,7 +20,7 @@ final class oh {
         field_d = null;
     }
 
-    final static void a(long param0, String param1, java.applet.Applet param2, String param3, int param4) {
+    final static void writeBrowserCookie(long param0, String param1, java.applet.Applet param2, String param3, int param4) {
         try {
           RuntimeException stackIn_9_0 = null;
           StringBuilder stackIn_9_1 = null;
@@ -100,7 +100,7 @@ final class oh {
         var2 = var6;
         if (param0 < 122) {
           var5 = (String) null;
-          oh.a(-4L, (String) null, (java.applet.Applet) null, (String) null, 93);
+          oh.writeBrowserCookie(-4L, (String) null, (java.applet.Applet) null, (String) null, 93);
         }
         for (var3 = 0; var3 < var6.length; var3++) {
           if (var6[var3].field_i == param1) {
@@ -141,9 +141,9 @@ final class oh {
                 var10 = var10 ^ 285L;
             }
             var12 = var2 ^ var10;
-            field_b[0][var0] = rj.a(rj.a(var4 << 8, rj.a(rj.a(rj.a(rj.a(rj.a(var2 << 56, var2 << 48), var6 << 40), var2 << 32), var10 << 24), var8 << 16)), var12);
+            field_b[0][var0] = rj.bitwiseOrLong(rj.bitwiseOrLong(var4 << 8, rj.bitwiseOrLong(rj.bitwiseOrLong(rj.bitwiseOrLong(rj.bitwiseOrLong(rj.bitwiseOrLong(var2 << 56, var2 << 48), var6 << 40), var2 << 32), var10 << 24), var8 << 16)), var12);
             for (var14 = 1; var14 < 8; var14++) {
-                field_b[var14][var0] = rj.a(field_b[-1 + var14][var0] << 56, field_b[var14 - 1][var0] >>> 8);
+                field_b[var14][var0] = rj.bitwiseOrLong(field_b[-1 + var14][var0] << 56, field_b[var14 - 1][var0] >>> 8);
             }
             var0++;
         }

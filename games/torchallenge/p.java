@@ -103,7 +103,7 @@ final class p {
         int var7 = 0;
         var7 = TorChallenge.field_F ? 1 : 0;
         try {
-          if (qc.field_d != aj.field_c) {
+          if (qc.field_d != AccountAndRankingSupport.field_c) {
             return false;
           }
           if (param0 != 16) {

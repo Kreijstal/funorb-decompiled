@@ -37,11 +37,11 @@ final class vj {
         int var8Lifetime1;
         int var9Lifetime1;
         try {
-          SocketArchiveNetworkClient.field_s = SpriteLoader.a(-128, "frame_top", "commonui", param3);
-          AccountInputValue.field_e = SpriteLoader.a(-127, "frame_bottom", "commonui", param3);
-          rj.field_a = qk.a("commonui", "jagex_logo_grey", param3, 0);
-          ae.field_v = SpriteLoader.a(param2 ^ -23127, "button", "commonui", param3);
-          ub.field_f = MidiNoteMask.a(param3, "commonui", 0, "validation");
+          SocketArchiveNetworkClient.field_s = SpriteLoader.loadSpriteFramesByName(-128, "frame_top", "commonui", param3);
+          AccountInputValue.field_e = SpriteLoader.loadSpriteFramesByName(-127, "frame_bottom", "commonui", param3);
+          rj.field_a = qk.loadRgbSpriteByName("commonui", "jagex_logo_grey", param3, 0);
+          ae.field_v = SpriteLoader.loadSpriteFramesByName(param2 ^ -23127, "button", "commonui", param3);
+          ub.field_f = MidiNoteMask.loadRgbOrArgbSpriteFramesByName(param3, "commonui", 0, "validation");
           GameApplet.field_f = (BitmapFont) ((Object) TextLineMetrics.a(param0, "commonui", param3, "arezzo12", 0));
           RasterBuffer.field_g = (BitmapFont) ((Object) TextLineMetrics.a(param0, "commonui", param3, "arezzo14", param2 ^ param2));
           MusicPatchNode.field_H = (BitmapFont) ((Object) TextLineMetrics.a(param0, "commonui", param3, "arezzo14bold", param2 - 23081));

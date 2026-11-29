@@ -104,7 +104,7 @@ final class be {
               var15 = -1;
             }
             var16 = var9Lifetime1 / var14;
-            ac.field_a.bindAsRenderTarget();
+            LoginAndClientSupport.field_a.bindAsRenderTarget();
             if (var15 < 0) {
               var16 = var12 - var16;
               var8_int = var10;
@@ -136,7 +136,7 @@ final class be {
               var18 = 2 * (var18 * var20Lifetime1) / 250;
             }
             SoftwareRasterizer.setClip(param4, param3, var18 + param4, var19 + param3);
-            ac.field_a.drawTransparentWithOpacity(param4, param3, var8_int);
+            LoginAndClientSupport.field_a.drawTransparentWithOpacity(param4, param3, var8_int);
             SoftwareRasterizer.restoreClip(ArchiveRequest.field_w);
           }
           stackIn_28_0 = param6;
@@ -170,13 +170,13 @@ final class be {
         return new AccountInputValue(ModalDialogHost.h(16), ProxySocketConnector.d(125));
     }
 
-    final static ql a(int param0, int param1) {
+    final static ql requestAchievementState(int param0, int param1) {
         ql var2 = new ql();
         if (param1 != 31315) {
           field_e = (TorChallenge) null;
         }
         ji.field_q.addLast(var2, -77);
-        TowerWallArtwork.b(9245, param0);
+        TowerWallArtwork.writeLoadAchievementStateRequest(9245, param0);
         return var2;
     }
 

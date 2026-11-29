@@ -13,7 +13,7 @@ final class ik {
         int var3;
         var3 = TorChallenge.field_F ? 1 : 0;
         if (UiComponent.field_o <= 0) {
-          if (GameClientBase.p(-110)) {
+          if (GameClientBase.isOfflineMode(-110)) {
             var2 = 0;
             if (param1 != -27055) {
               ik.clearStaticReferences(false);
@@ -37,7 +37,7 @@ final class ik {
           if (null == gi.field_d) {
             var2 = 3;
           } else {
-            SpriteLoader.a(gi.field_d, false);
+            SpriteLoader.attachCanvasInputListeners(gi.field_d, false);
             var2 = 2;
           }
         }

@@ -44,7 +44,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               WeightedLruCache.field_f = false;
               var3_int = 1;
             }
-            o.drawStartupProgressBar(TowerSceneRenderer.getStartupGraphicsPercent(param1 ^ 24), param1 + 278, var3_int != 0, MusicPatchNode.field_l, sa.a(true));
+            o.drawStartupProgressBar(TowerSceneRenderer.getStartupGraphicsPercent(param1 ^ 24), param1 + 278, var3_int != 0, MusicPatchNode.field_l, LoadingStatusAndSavePackets.getLoadingStatusMessage(true));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -269,7 +269,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               }
               var9 = "tuhstatbut";
               var3 = (String) (JavaScriptBridge.callWithoutArguments("getcookies", param1, 20511));
-              var4 = MusicPatchNode.a(var3, ';', -26);
+              var4 = MusicPatchNode.splitOnCharacter(var3, ';', -26);
               for (var5 = 0; var5 < var4.length; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (var6 >= 0 &&
@@ -403,7 +403,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         if (!this.canSubmitDisplayName((byte) 62)) {
           return;
         }
-        RandomAccessCacheFile.a(true, this.field_P.field_v);
+        RandomAccessCacheFile.submitDisplayName(true, this.field_P.field_v);
         if (param0 != 17945) {
           field_M = (Sprite[]) null;
         }
@@ -519,16 +519,16 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           hc.a(DelegatingCanvas.field_e, (byte) -13);
           DelegatingCanvas.field_e.writeShort(param0, (byte) 106);
           param3.writeCredentials(DelegatingCanvas.field_e, -76);
-          dk.field_s.position = 0;
+          TooltipAndWidgetTheme.field_s.position = 0;
           if (param2) {
-            dk.field_s.writeByte(18, (byte) 122);
+            TooltipAndWidgetTheme.field_s.writeByte(18, (byte) 122);
           } else {
-            dk.field_s.writeByte(16, (byte) 122);
+            TooltipAndWidgetTheme.field_s.writeByte(16, (byte) 122);
           }
-          dk.field_s.position = dk.field_s.position + 2;
-          var5_int = dk.field_s.position;
-          dk.field_s.writeInt(NumericLoginCredentials.field_c, false);
-          dk.field_s.writeLong(true, wh.field_c);
+          TooltipAndWidgetTheme.field_s.position = TooltipAndWidgetTheme.field_s.position + 2;
+          var5_int = TooltipAndWidgetTheme.field_s.position;
+          TooltipAndWidgetTheme.field_s.writeInt(NumericLoginCredentials.field_c, false);
+          TooltipAndWidgetTheme.field_s.writeLong(true, wh.field_c);
           var6 = 0;
           if (LoginPanel.field_S) {
             var6 = var6 | 1;
@@ -542,17 +542,17 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           if (le.field_c != null) {
             var6 = var6 | 16;
           }
-          dk.field_s.writeByte(var6, (byte) 122);
+          TooltipAndWidgetTheme.field_s.writeByte(var6, (byte) 122);
           var7 = GameKeyHandler.readSavedAppletSettings(gi.b(12476), 121);
           if (var7 == null) {
             var7 = "";
           }
-          dk.field_s.writeString(var7, (byte) 94);
+          TooltipAndWidgetTheme.field_s.writeString(var7, (byte) 94);
           if (le.field_c != null) {
-            dk.field_s.writePrefixedString((byte) 27, le.field_c);
+            TooltipAndWidgetTheme.field_s.writePrefixedString((byte) 27, le.field_c);
           }
-          ac.a(mb.field_a, (byte) -105, DelegatingCanvas.field_e, FrameTimer.field_f, dk.field_s);
-          dk.field_s.patchShortLength(-var5_int + dk.field_s.position, (byte) -40);
+          LoginAndClientSupport.writeEncryptedCredentialPayload(mb.field_a, (byte) -105, DelegatingCanvas.field_e, FrameTimer.field_f, TooltipAndWidgetTheme.field_s);
+          TooltipAndWidgetTheme.field_s.patchShortLength(-var5_int + TooltipAndWidgetTheme.field_s.position, (byte) -40);
           nb.a(-1, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

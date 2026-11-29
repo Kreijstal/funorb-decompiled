@@ -1,24 +1,24 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class de {
+final class SpriteDecodeAndPreviewSupport {
     static Sprite field_a;
     static FullscreenNoticeType field_b;
     static boolean[][] field_c;
     static int field_d;
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_a = null;
         field_b = null;
         if (param0 < 24) {
-          de.a(57);
+          SpriteDecodeAndPreviewSupport.isFirstReflectionCheckReady(57);
           field_c = (boolean[][]) null;
           return;
         }
         field_c = (boolean[][]) null;
     }
 
-    final static Sprite[] a(boolean param0) {
+    final static Sprite[] buildDecodedRgbOrArgbSprites(boolean param0) {
         Sprite[] var1;
         int var2;
         int var3;
@@ -88,7 +88,7 @@ final class de {
         return var1;
     }
 
-    final static boolean a(int param0) {
+    final static boolean isFirstReflectionCheckReady(int param0) {
         int var2 = 0;
         gh var1 = null;
         RuntimeException var1_ref = null;
@@ -123,7 +123,7 @@ final class de {
         }
     }
 
-    final static void b(int param0) {
+    final static void syncCharacterPreviewAnimation(int param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         boolean[] var2 = null;
@@ -176,7 +176,7 @@ final class de {
         }
     }
 
-    final static boolean a(int param0, ResourceArchive param1) {
+    final static boolean tryLoadAllArchiveGroups(int param0, ResourceArchive param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         boolean stackIn_1_0 = false;
@@ -202,7 +202,7 @@ final class de {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int approximateSquareRootFixed8(int param0, int param1) {
         int var2;
         int var3;
         var3 = TorChallenge.field_F ? 1 : 0;
@@ -262,7 +262,7 @@ final class de {
             }
           }
         } else {
-          de.a(-50);
+          SpriteDecodeAndPreviewSupport.isFirstReflectionCheckReady(-50);
           if (param1 == 0) {
             return 0;
           }

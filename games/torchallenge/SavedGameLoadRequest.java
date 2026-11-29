@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eb extends IntrusiveNode {
+final class SavedGameLoadRequest extends IntrusiveNode {
     static int[] field_k;
     boolean field_j;
     static boolean field_n;
@@ -11,7 +11,7 @@ final class eb extends IntrusiveNode {
     static String field_i;
     static char[] field_r;
     static boolean field_o;
-    static eb field_l;
+    static SavedGameLoadRequest field_l;
     static boolean field_m;
 
     final static boolean a(String param0, boolean param1, String param2, int param3, AccountRegistrationPanel param4, int param5, String param6) {
@@ -35,7 +35,7 @@ final class eb extends IntrusiveNode {
           }
           if (param3 != 193) {
             var8 = (String) null;
-            eb.a((String) null, false, (String) null, -40, (AccountRegistrationPanel) null, -123, (String) null);
+            SavedGameLoadRequest.a((String) null, false, (String) null, -40, (AccountRegistrationPanel) null, -123, (String) null);
           }
           var9 = new AccountCreationResultPanel(LoginCredentials.field_b, param4);
           var7 = var9;
@@ -96,7 +96,7 @@ final class eb extends IntrusiveNode {
         field_p = null;
     }
 
-    eb() {
+    SavedGameLoadRequest() {
     }
 
     static {

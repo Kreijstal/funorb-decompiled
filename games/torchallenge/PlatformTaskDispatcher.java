@@ -314,7 +314,7 @@ final class PlatformTaskDispatcher implements Runnable {
                     }
                     try {
                       if (false) throw (ProxyAuthenticationRequiredException) null;
-                      var8.result = MusicPatchPcmStream.a(var8.firstInt, (String) (var8.argument), -111).openSocket((byte) 112);
+                      var8.result = MusicPatchPcmStream.createProxySocketConnector(var8.firstInt, (String) (var8.argument), -111).openSocket((byte) 112);
                     } catch (ProxyAuthenticationRequiredException decompiledCaughtParameter2) {
                       decompiledCaughtException = decompiledCaughtParameter2;
                       var3_ref3 = (ProxyAuthenticationRequiredException) (Object) decompiledCaughtException;

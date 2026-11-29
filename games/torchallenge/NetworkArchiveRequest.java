@@ -58,7 +58,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         Object var5 = null;
         int var6 = 0;
         byte[] var8 = null;
-        eb var9 = null;
+        SavedGameLoadRequest var9 = null;
         pa var10 = null;
         byte[] var11 = null;
         byte[] var12 = null;
@@ -69,7 +69,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           var10 = id.field_b;
           var2 = var10.readUnsignedByte(-99);
           if (var2 == 0) {
-            var9 = (eb) (StatefulWidgetStyle.field_w.first((byte) -71));
+            var9 = (SavedGameLoadRequest) (StatefulWidgetStyle.field_w.first((byte) -71));
             if (var9 == null) {
               ob.b(-128);
               return;
@@ -151,7 +151,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           var2 = 68 / ((param0 + 12) / 39);
           var3 = 5;
           if (null != vk.field_i &&
-            eb.field_n) {
+            SavedGameLoadRequest.field_n) {
             var7 = vk.field_i;
             var9 = var7;
             var1_int = qk.a(-1, var9.x, var9.y, -1, 123, BufferedSocket.field_p.y, -1, BufferedSocket.field_p.x);

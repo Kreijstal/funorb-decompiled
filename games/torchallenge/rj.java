@@ -13,14 +13,14 @@ final class rj {
     static int[] field_e;
     static char[] field_h;
 
-    final static Sprite[] a(int param0, int param1) {
+    final static Sprite[] createSolidCenterFrame(int param0, int param1) {
         Sprite[] var2 = null;
         RuntimeException var2_ref = null;
         Sprite[] stackIn_4_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 < 19) {
-            rj.a((byte) -37, false, (int[]) null, (vg) null, false, true, (int[]) null);
+            rj.projectMeshAndBucketFaces((byte) -37, false, (int[]) null, (vg) null, false, true, (int[]) null);
           }
           var2 = new Sprite[9];
           var2[4] = e.createSolidColorSquare(param1, 64, (byte) -95);
@@ -33,7 +33,7 @@ final class rj {
         }
     }
 
-    final static void a(byte param0, boolean param1, int[] param2, vg param3, boolean param4, boolean param5, int[] param6) {
+    final static void projectMeshAndBucketFaces(byte param0, boolean param1, int[] param2, vg param3, boolean param4, boolean param5, int[] param6) {
         int stackIn_65_0 = 0;
         int stackIn_65_1 = 0;
         int stackIn_74_0 = 0;
@@ -102,7 +102,7 @@ final class rj {
           var28 = param6[10] >> 2;
           var12 = param2[4] * var22 + param2[3] * var21 + param2[5] * var23 >> 14;
           if (param0 >= -20) {
-            rj.a((byte) -82, false, (int[]) null, (vg) null, true, true, (int[]) null);
+            rj.projectMeshAndBucketFaces((byte) -82, false, (int[]) null, (vg) null, true, true, (int[]) null);
           }
           var29 = param6[11] >> 2;
           var13 = var26 * param2[5] + (param2[4] * var25 + param2[3] * var24) >> 14;
@@ -244,7 +244,7 @@ final class rj {
             stackIn_74_1 = param5 ? 1 : 0;
             break;
           }
-          NodeHashTableIterator.a(stackIn_74_0, stackIn_74_1 != 0, var7_int, var8, param3);
+          NodeHashTableIterator.bucketVisibleMeshFacesByDepth(stackIn_74_0, stackIn_74_1 != 0, var7_int, var8, param3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -272,7 +272,7 @@ final class rj {
         }
     }
 
-    final static void a(int param0, int param1, boolean param2, int param3, boolean param4, int param5, int param6, int param7, String param8, int param9, long param10, boolean param11, int param12, PlatformTaskDispatcher param13) {
+    final static void initializeGameConnectionState(int param0, int param1, boolean param2, int param3, boolean param4, int param5, int param6, int param7, String param8, int param9, long param10, boolean param11, int param12, PlatformTaskDispatcher param13) {
         try {
           RuntimeException stackIn_13_0 = null;
           StringBuilder stackIn_13_1 = null;
@@ -284,7 +284,7 @@ final class rj {
           RuntimeException var15_ref = null;
           try {
             id.field_b = new pa(param5);
-            dk.field_s = new pa(param1);
+            TooltipAndWidgetTheme.field_s = new pa(param1);
             vl.field_a = param13;
             LoginPanel.field_S = param2;
             wh.field_c = param10;
@@ -346,7 +346,7 @@ final class rj {
         }
     }
 
-    static long a(long param0, long param1) {
+    static long bitwiseOrLong(long param0, long param1) {
         long stackIn_1_0 = 0L;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;

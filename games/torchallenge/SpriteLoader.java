@@ -10,7 +10,7 @@ final class SpriteLoader {
     static String field_b;
     static int field_g;
 
-    final static boolean a(int param0, ResourceArchive param1, int param2, int param3) {
+    final static boolean decodeSpriteSheetFromArchive(int param0, ResourceArchive param1, int param2, int param3) {
         byte[] var4 = null;
         RuntimeException var4_ref = null;
         byte[] var5 = null;
@@ -24,7 +24,7 @@ final class SpriteLoader {
           if (var5 == null) {
             return false;
           }
-          ba.a(var5, 0);
+          ba.decodeIndexedSpriteSheet(var5, 0);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -40,7 +40,7 @@ final class SpriteLoader {
         }
     }
 
-    final static Sprite[] a(int param0, String param1, String param2, ResourceArchive param3) {
+    final static Sprite[] loadSpriteFramesByName(int param0, String param1, String param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -87,7 +87,7 @@ final class SpriteLoader {
         }
     }
 
-    final static boolean a(int param0, CharSequence param1) {
+    final static boolean isValidDisplayName(int param0, CharSequence param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -126,7 +126,7 @@ final class SpriteLoader {
         field_c = null;
     }
 
-    final static void a(java.awt.Canvas param0, boolean param1) {
+    final static void attachCanvasInputListeners(java.awt.Canvas param0, boolean param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;

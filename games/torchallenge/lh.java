@@ -163,7 +163,7 @@ final class lh extends DualLinkNode {
               }
             }
           } else {
-            this.field_z = MusicPatchNode.a(param1.readString(false), '<', -33);
+            this.field_z = MusicPatchNode.splitOnCharacter(param1.readString(false), '<', -33);
           }
           if (param2 != -817) {
             stackIn_19_0 = (k) null;

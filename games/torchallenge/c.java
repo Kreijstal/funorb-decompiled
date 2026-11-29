@@ -152,7 +152,7 @@ final class c {
         var5 = TorChallenge.field_F ? 1 : 0;
         try {
           var1_int = 5;
-          if (!GameClientBase.p(-88)) {
+          if (!GameClientBase.isOfflineMode(-88)) {
             stackIn_7_0 = (UiComponent.field_o <= 0) ? 1 : 0;
           } else {
             stackIn_7_0 = 1;
@@ -182,7 +182,7 @@ final class c {
                 var3Lifetime1 > 0) {
                 pa.field_s[ok.field_b][1 + var3Lifetime1] = false;
               }
-              if (aj.field_h) {
+              if (AccountAndRankingSupport.field_h) {
                 pa.field_s[ok.field_b][var3Lifetime1 + 1] = true;
               }
             }
@@ -195,8 +195,8 @@ final class c {
               DequeWidgetContainer.field_I[var3Lifetime2] = true;
             }
             if (PasswordValidator.field_p &&
-              aj.field_h) {
-              ac.field_d = ac.field_d + 64;
+              AccountAndRankingSupport.field_h) {
+              LoginAndClientSupport.field_d = LoginAndClientSupport.field_d + 64;
               pi.field_a = pi.field_a + 128;
               DequeWidgetContainer.field_I[var3Lifetime2] = false;
             }

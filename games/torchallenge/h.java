@@ -81,7 +81,7 @@ final class h {
         }
         PcmSample var2 = cg.field_a[param0];
         int var3 = hb.field_b[param0];
-        ol.a(-127, var2, var3);
+        ol.playSoundEffectAtRate(-127, var2, var3);
     }
 
     final void a(int param0, int param1, int param2, int param3, int param4) {

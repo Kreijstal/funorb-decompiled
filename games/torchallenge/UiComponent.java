@@ -42,7 +42,7 @@ class UiComponent extends IntrusiveNode {
             this.blur(6064);
           }
         } else {
-          if (bl.field_X != 0) {
+          if (MarkerSliderWidget.field_X != 0) {
             if (var5 == 0) {
               if (ArchiveNetworkClient.field_n == 0) {
                 if (0 != wh.field_e) {
@@ -130,7 +130,7 @@ class UiComponent extends IntrusiveNode {
               WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
-            this.handleWheel(0, bl.field_X, param0, ConfirmedEmailAvailabilityValidator.field_u, this, ph.field_d, param2);
+            this.handleWheel(0, MarkerSliderWidget.field_X, param0, ConfirmedEmailAvailabilityValidator.field_u, this, ph.field_d, param2);
           }
           if (ArchiveNetworkClient.field_n == 0) {
             if (0 != wh.field_e) {
@@ -590,7 +590,7 @@ class UiComponent extends IntrusiveNode {
         if (var5 == null) {
           return;
         }
-        ArchiveProvider.field_e.a(ul.field_n, var5, bi.field_h, -45);
+        ArchiveProvider.field_e.drawTooltip(ul.field_n, var5, bi.field_h, -45);
     }
 
     boolean takeFocus(UiComponent param0, int param1) {

@@ -48,7 +48,7 @@ final class ij extends fk {
         if (gi.field_d == null) {
           return;
         }
-        BufferedCacheFile.a((byte) 116, gi.field_d);
+        BufferedCacheFile.detachCanvasInputListeners((byte) 116, gi.field_d);
         if (param0 < -77) {
           gi.field_d.a(ArchiveRequest.field_u, -69);
           gi.field_d = null;

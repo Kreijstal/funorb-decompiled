@@ -56,7 +56,7 @@ final class ie {
           if (ea.isAsciiLetterOrDigit(param1, -124)) {
             return true;
           }
-          var6 = eb.field_r;
+          var6 = SavedGameLoadRequest.field_r;
           var2 = var6;
           for (var3 = 0; var3 < var6.length; var3++) {
             var4 = var6[var3];

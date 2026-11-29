@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sa {
+final class LoadingStatusAndSavePackets {
     static volatile boolean field_c;
     static String field_b;
     static int field_a;
 
     final static void a(int param0) {
         if (param0 != 0) {
-          sa.a(41);
+          LoadingStatusAndSavePackets.a(41);
         }
     }
 
-    final static String a(boolean param0) {
+    final static String getLoadingStatusMessage(boolean param0) {
         if (NameSuggestionsPanel.field_K < 2) {
           return AccountCreationResultPanel.field_Ab;
         }
@@ -46,18 +46,18 @@ final class sa {
         return lh.field_y;
     }
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_b = null;
         if (param0 <= 92) {
-          sa.a(40);
+          LoadingStatusAndSavePackets.a(40);
         }
     }
 
-    final static void a(byte param0, int param1, eh param2) {
+    final static void writeSaveGameUpdatePacket(byte param0, int param1, eh param2) {
         pa var5 = null;
         int var4 = 0;
         try {
-          var5 = dk.field_s;
+          var5 = TooltipAndWidgetTheme.field_s;
           var5.d(25, param1);
           var5.position = var5.position + 1;
           var4 = var5.position;
@@ -101,7 +101,7 @@ final class sa {
           var2 += 4;
         }
         if (param0 <= 59) {
-          sa.a(true);
+          LoadingStatusAndSavePackets.getLoadingStatusMessage(true);
         }
         if (4 <= param1) {
           var2 += 2;

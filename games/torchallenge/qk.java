@@ -78,7 +78,7 @@ final class qk extends kg {
         }
     }
 
-    final static Sprite a(String param0, String param1, ResourceArchive param2, int param3) {
+    final static Sprite loadRgbSpriteByName(String param0, String param1, ResourceArchive param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -97,7 +97,7 @@ final class qk extends kg {
             qk.d((byte) -119);
           }
           var5 = param2.getFileIdByName(var4_int, param1, (byte) 115);
-          stackIn_3_0 = jj.a((byte) 62, param2, var4_int, var5);
+          stackIn_3_0 = jj.loadFirstRgbSpriteById((byte) 62, param2, var4_int, var5);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
