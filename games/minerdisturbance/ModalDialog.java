@@ -99,8 +99,8 @@ abstract class ModalDialog extends DequeWidgetContainer {
         int var2 = 0;
         int var4 = 0;
         int var5 = MinerDisturbance.field_ab;
-        cm var6 = (cm) (ce.field_a.beginForward(94));
-        cm var1 = var6;
+        AchievementPopupEntry var6 = (AchievementPopupEntry) (MineAchievementMenu.field_a.beginForward(94));
+        AchievementPopupEntry var1 = var6;
         int var2Lifetime1;
         int var2Lifetime2;
         int var4Lifetime1;
@@ -109,10 +109,10 @@ abstract class ModalDialog extends DequeWidgetContainer {
           var3 = tf.field_a;
           if (var3 < 100) {
             var2 = 480 + (32 + (-var3 / 2 - 38));
-            var4 = ce.field_d.maxLineWidth(CipherPacketBuffer.field_A[var6.field_s], 640);
+            var4 = MineAchievementMenu.field_d.maxLineWidth(CipherPacketBuffer.field_A[var6.field_s], 640);
             ArchiveIndex.drawNineSliceFrame(var2 - 10, 60, -var4 + 570, var4 + 60, (byte) 60, he.field_b);
             nj.field_c[var6.field_s].drawQuarterSize(590, var2);
-            ce.field_d.drawRightAligned(CipherPacketBuffer.field_A[var6.field_s], 582, var2 + ce.field_d.field_I, 1, -1);
+            MineAchievementMenu.field_d.drawRightAligned(CipherPacketBuffer.field_A[var6.field_s], 582, var2 + MineAchievementMenu.field_d.field_I, 1, -1);
             if (param0 >= -79) {
               ModalDialog.startTrackedMineBeep(37, 30);
               return;
@@ -121,10 +121,10 @@ abstract class ModalDialog extends DequeWidgetContainer {
           }
           if (var3 >= 250) {
             var2Lifetime1 = -123 - (-(var3 / 2) - 480) - 58;
-            var4Lifetime1 = ce.field_d.maxLineWidth(CipherPacketBuffer.field_A[var6.field_s], 640);
+            var4Lifetime1 = MineAchievementMenu.field_d.maxLineWidth(CipherPacketBuffer.field_A[var6.field_s], 640);
             ArchiveIndex.drawNineSliceFrame(var2Lifetime1 - 10, 60, -var4Lifetime1 + 570, var4Lifetime1 + 60, (byte) 60, he.field_b);
             nj.field_c[var6.field_s].drawQuarterSize(590, var2Lifetime1);
-            ce.field_d.drawRightAligned(CipherPacketBuffer.field_A[var6.field_s], 582, var2Lifetime1 + ce.field_d.field_I, 1, -1);
+            MineAchievementMenu.field_d.drawRightAligned(CipherPacketBuffer.field_A[var6.field_s], 582, var2Lifetime1 + MineAchievementMenu.field_d.field_I, 1, -1);
             if (param0 >= -79) {
               ModalDialog.startTrackedMineBeep(37, 30);
               return;
@@ -132,10 +132,10 @@ abstract class ModalDialog extends DequeWidgetContainer {
             return;
           }
           var2Lifetime2 = 424;
-          var4Lifetime2 = ce.field_d.maxLineWidth(CipherPacketBuffer.field_A[var6.field_s], 640);
+          var4Lifetime2 = MineAchievementMenu.field_d.maxLineWidth(CipherPacketBuffer.field_A[var6.field_s], 640);
           ArchiveIndex.drawNineSliceFrame(var2Lifetime2 - 10, 60, -var4Lifetime2 + 570, var4Lifetime2 + 60, (byte) 60, he.field_b);
           nj.field_c[var6.field_s].drawQuarterSize(590, var2Lifetime2);
-          ce.field_d.drawRightAligned(CipherPacketBuffer.field_A[var6.field_s], 582, var2Lifetime2 + ce.field_d.field_I, 1, -1);
+          MineAchievementMenu.field_d.drawRightAligned(CipherPacketBuffer.field_A[var6.field_s], 582, var2Lifetime2 + MineAchievementMenu.field_d.field_I, 1, -1);
         }
         if (param0 < -79) {
           return;

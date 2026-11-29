@@ -35,9 +35,9 @@ final class im {
         RuntimeException decompiledCaughtException = null;
         long var2_long = 0L;
         RuntimeException var2 = null;
-        jn var4_ref_jn = null;
+        RankingResponseHandler var4_ref_jn = null;
         int var4 = 0;
-        jn var5 = null;
+        RankingResponseHandler var5 = null;
         int var7 = 0;
         var7 = MinerDisturbance.field_ab;
         try {
@@ -47,7 +47,7 @@ final class im {
           var2_long = sf.correctedCurrentTimeMillis((byte) 116);
           if (SecondaryNodeDeque.field_f != param1 &&
             qh.field_a < 0) {
-            var4_ref_jn = (jn) (mc.field_m.beginForward(74));
+            var4_ref_jn = (RankingResponseHandler) (mc.field_m.beginForward(74));
             if (var4_ref_jn != null &&
               var2_long > var4_ref_jn.field_o) {
               var4_ref_jn.unlink(34);
@@ -91,7 +91,7 @@ final class im {
                 var4 = 0;
               }
             }
-            var5 = new jn((long)var4 + var2_long, qh.field_a, new byte[PlaceRockEditorTool.field_d]);
+            var5 = new RankingResponseHandler((long)var4 + var2_long, qh.field_a, new byte[PlaceRockEditorTool.field_d]);
             for (var6 = 0; PlaceRockEditorTool.field_d > var6; var6++) {
               var5.field_s[var6] = kj.field_a.payload[var6];
             }
@@ -113,12 +113,12 @@ final class im {
     }
 
     final static void a(byte param0) {
-        AccountRequestState.field_c = sl.e(105);
+        AccountRequestState.field_c = AchievementSubmission.e(105);
         if (param0 != 79) {
           return;
         }
         mb.field_b = new ModalDialogHost();
-        ie.a(true, true, -57);
+        MineDebrisParticles.a(true, true, -57);
     }
 
     final static boolean a(String param0, int param1, String param2) {
@@ -132,7 +132,7 @@ final class im {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          var3 = PlaceIronOreEditorTool.a(param2, 0);
+          var3 = PlaceIronOreEditorTool.reverseString(param2, 0);
           if (~param0.indexOf(param2) == param1 &&
             param0.indexOf(var3) == -1) {
             stackIn_12_0 = (param0.startsWith(param2)) || (param0.startsWith(var3)) || (param0.endsWith(param2)) || (param0.endsWith(var3));
@@ -163,7 +163,7 @@ final class im {
         if (param0 <= 103) {
           return (sj[]) null;
         }
-        return new sj[]{ak.field_b, hj.field_e, ToggleEndGameScreenAction.field_d};
+        return new sj[]{ak.field_b, ArchiveLoadRequirement.field_e, ToggleEndGameScreenAction.field_d};
     }
 
     final static void a(int param0, byte[] param1) {
@@ -235,11 +235,11 @@ final class im {
             MusicPatchEnvelope.field_e[var4Lifetime3] = var17.readUnsignedShort(-118);
           }
           var17.position = -(var3 * 3) + (3 + (-(sc.field_d * 8) + param1.length) - 7);
-          af.field_p = new int[var3];
+          SavedDataReadRequest.field_p = new int[var3];
           for (var4Lifetime4 = 1; var4Lifetime4 < var3; var4Lifetime4++) {
-            af.field_p[var4Lifetime4] = var17.readUnsignedMedium(71);
-            if (af.field_p[var4Lifetime4] == 0) {
-              af.field_p[var4Lifetime4] = 1;
+            SavedDataReadRequest.field_p[var4Lifetime4] = var17.readUnsignedMedium(71);
+            if (SavedDataReadRequest.field_p[var4Lifetime4] == 0) {
+              SavedDataReadRequest.field_p[var4Lifetime4] = 1;
             }
           }
           var17.position = 0;

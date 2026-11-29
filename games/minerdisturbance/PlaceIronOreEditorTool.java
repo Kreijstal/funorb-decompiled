@@ -76,7 +76,7 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
         }
     }
 
-    final static String a(String param0, int param1) {
+    final static String reverseString(String param0, int param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -147,12 +147,12 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
               stackIn_6_0 = -1;
               return stackIn_6_0;
             }
-            if (GuestPlayConfirmationForm.field_Q == cm.field_p) {
+            if (GuestPlayConfirmationForm.field_Q == AchievementPopupEntry.field_p) {
               if (param4) {
                 var10 = (String) null;
-                PlaceGoldOreEditorTool.field_d = qg.createLoginCredentials(ne.field_Q, param5, 0, (String) null, false);
+                PlaceGoldOreEditorTool.field_d = qg.createLoginCredentials(MarkerSlider.field_Q, param5, 0, (String) null, false);
               } else {
-                PlaceGoldOreEditorTool.field_d = sl.createLoginCredentialsFromText((byte) 86, param3, param5, false);
+                PlaceGoldOreEditorTool.field_d = AchievementSubmission.createLoginCredentialsFromText((byte) 86, param3, param5, false);
               }
               sn.field_c.position = 0;
               sn.field_c.writeByte(14, 25564);
@@ -176,7 +176,7 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
               IntrusiveDeque.a(0, 8)) {
               MusicPatchPcmStream.field_s = kj.field_a.readLong(81);
               kj.field_a.position = 0;
-              cm.a((byte) 6, param4, param0, PlaceGoldOreEditorTool.field_d, param2);
+              AchievementPopupEntry.a((byte) 6, param4, param0, PlaceGoldOreEditorTool.field_d, param2);
               GuestPlayConfirmationForm.field_Q = MenuSelectionInput.field_m;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -207,7 +207,7 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
             }
             if (GuestPlayConfirmationForm.field_Q == wi.field_s &&
               kj.b(-9319)) {
-              ne.field_Q = kj.field_a.readLong(71);
+              MarkerSlider.field_Q = kj.field_a.readLong(71);
               AgeValidator.field_j = kj.field_a.readUnsignedByte((byte) -54);
               kj.field_a.readUnsignedByte((byte) -54);
               PlaceMythEditorTool.field_a = kj.field_a.readUnsignedShort(-96);
@@ -243,7 +243,7 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
                 ak.field_b.rememberLoginMethod(RichTextLayout.getActiveApplet(-122), 447616545);
               } else {
                 if (PlaceGoldOreEditorTool.field_d.getCredentialKind(0) == kl.field_a) {
-                  hj.field_e.rememberLoginMethod(RichTextLayout.getActiveApplet(-116), 447616545);
+                  ArchiveLoadRequirement.field_e.rememberLoginMethod(RichTextLayout.getActiveApplet(-116), 447616545);
                 }
               }
               FrameTimer.field_c = false;
@@ -260,7 +260,7 @@ final class PlaceIronOreEditorTool implements MineEditorAction {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments("zap", RichTextLayout.getActiveApplet(-111), 16715, new Object[]{StrongCacheValueEntry.decodeBase37DisplayName(ne.field_Q, 95)});
+                  JavaScriptBridge.callWithArguments("zap", RichTextLayout.getActiveApplet(-111), 16715, new Object[]{StrongCacheValueEntry.decodeBase37DisplayName(MarkerSlider.field_Q, 95)});
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hj {
+final class ArchiveLoadRequirement {
     String field_l;
     static sj field_e;
     String field_g;
@@ -119,7 +119,7 @@ final class hj {
         field_i = null;
         field_a = null;
         if (param0) {
-          hj.clearStaticReferences(false);
+          ArchiveLoadRequirement.clearStaticReferences(false);
         }
         field_c = null;
         field_b = null;
@@ -131,7 +131,7 @@ final class hj {
         field_f = null;
     }
 
-    private hj() throws Throwable {
+    private ArchiveLoadRequirement() throws Throwable {
         throw new Error();
     }
 

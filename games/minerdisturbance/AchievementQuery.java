@@ -18,7 +18,7 @@ final class AchievementQuery extends IntrusiveNode {
         int var8 = 0;
         int[] var9 = null;
         int[] var10 = null;
-        sl var11 = null;
+        AchievementSubmission var11 = null;
         AchievementQuery var12 = null;
         CipherPacketBuffer var13 = null;
         AchievementQuery var14 = null;
@@ -50,7 +50,7 @@ final class AchievementQuery extends IntrusiveNode {
             return;
           }
           if (var2 == 1) {
-            var11 = (sl) (MineEditorShortcut.field_v.beginForward(101));
+            var11 = (AchievementSubmission) (MineEditorShortcut.field_v.beginForward(101));
             if (var11 == null) {
               si.a(param0 + 14908);
               return;
@@ -59,7 +59,7 @@ final class AchievementQuery extends IntrusiveNode {
             return;
           }
           if (var2 != 2) {
-            MidiPcmStream.a((Throwable) null, param0 ^ -15004, "A1: " + hj.a((byte) 116));
+            MidiPcmStream.a((Throwable) null, param0 ^ -15004, "A1: " + ArchiveLoadRequirement.a((byte) 116));
             si.a(-110);
             return;
           }

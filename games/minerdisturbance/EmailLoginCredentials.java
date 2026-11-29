@@ -162,12 +162,12 @@ final class EmailLoginCredentials extends LoginCredentials {
             if (3 != AlphaWidgetContainer.field_J &&
               8 != AlphaWidgetContainer.field_J) {
               if ((5 == AlphaWidgetContainer.field_J)) {
-                ce.a(EditableTextField.field_L, false, false, true);
+                MineAchievementMenu.updateAchievementGridSelection(EditableTextField.field_L, false, false, true);
               }
               decompiledFrameRemainder0 = false;
             }
             else {
-              ce.a(EditableTextField.field_L, false, false, false);
+              MineAchievementMenu.updateAchievementGridSelection(EditableTextField.field_L, false, false, false);
             }
           }
           fa.field_e = false;

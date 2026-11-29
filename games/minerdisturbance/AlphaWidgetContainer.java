@@ -107,7 +107,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
               PlaceEffluviumOreEditorTool.field_d[var18] = PlaceEffluviumOreEditorTool.field_d[var18] + pa.field_b[var15][var18];
             }
             MineHintPopup.projectMeshAndBucketFaces(var17, -363953584, EncodedNameLoginCredentials.field_g, PlaceEffluviumOreEditorTool.field_d, true, false, false);
-            sl.drawLitMeshFaces(-1, var8Lifetime1, var12Lifetime1, var7Lifetime1, var17, var13Lifetime1, var9Lifetime1, var14);
+            AchievementSubmission.drawLitMeshFaces(-1, var8Lifetime1, var12Lifetime1, var7Lifetime1, var17, var13Lifetime1, var9Lifetime1, var14);
             var15++;
           }
           return;
@@ -153,7 +153,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     }
 
     final static void a(int param0, int param1) {
-        dm.field_j = param0;
+        ArchiveLoadProgress.field_j = param0;
         if (param1 != 3) {
           field_K = 80;
         }

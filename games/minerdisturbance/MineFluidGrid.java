@@ -150,7 +150,7 @@ final class MineFluidGrid {
           var23 = new int[var20.length];
           var22 = var23;
           var4 = var22;
-          stackIn_7_0 = (MineTile.field_u < MineTile.field_N[cm.field_o]) ? 0 : 1;
+          stackIn_7_0 = (MineTile.field_u < MineTile.field_N[AchievementPopupEntry.field_o]) ? 0 : 1;
           var5 = stackIn_7_0;
           for (var6 = -2 + MineTile.field_t * 4; var6 >= -4 + MineTile.field_H * 4; var6--) {
             var7 = var6 >> 2;
@@ -1484,8 +1484,8 @@ final class MineFluidGrid {
             if (param4 != 17761) {
               MineFluidGrid.clearStaticReferences(-117);
             }
-            var10Lifetime1 = jb.field_o[cm.field_o];
-            var11Lifetime1 = PlaceSnowEditorTool.field_b[cm.field_o];
+            var10Lifetime1 = jb.field_o[AchievementPopupEntry.field_o];
+            var11Lifetime1 = PlaceSnowEditorTool.field_b[AchievementPopupEntry.field_o];
             for (var12Lifetime1 = param2 * 4; var12Lifetime1 <= 4 + 4 * param0; var12Lifetime1++) {
               for (var13Lifetime1 = param3 * 4; var13Lifetime1 >= 4 * param1 + 4; var13Lifetime1--) {
                 var7_intLifetime1 = -ToggleEndGameScreenAction.field_c + var12Lifetime1 * 8;

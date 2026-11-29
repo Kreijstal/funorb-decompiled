@@ -15,7 +15,7 @@ final class kb {
         field_e = null;
     }
 
-    final static String a(int param0, boolean param1, char param2) {
+    final static String repeatCharacter(int param0, boolean param1, char param2) {
         int var4 = 0;
         int var5 = MinerDisturbance.field_ab;
         char[] var6 = new char[param0];

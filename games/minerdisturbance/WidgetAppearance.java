@@ -24,10 +24,10 @@ final class WidgetAppearance {
         RuntimeException var2 = null;
         var4 = MinerDisturbance.field_ab;
         try {
-          var5 = (wb) (hj.field_k.beginForward(102));
+          var5 = (wb) (ArchiveLoadRequirement.field_k.beginForward(102));
           while (var5 != null) {
             CanvasSupport.a(-20680, param1, var5);
-            var5 = (wb) (hj.field_k.nextForward((byte) 56));
+            var5 = (wb) (ArchiveLoadRequirement.field_k.nextForward((byte) 56));
           }
           var3 = -120 % ((14 - param0) / 44);
           var6 = (HighscoreRequest) (sj.field_g.beginForward(77));

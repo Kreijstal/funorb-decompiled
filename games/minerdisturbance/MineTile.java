@@ -58,7 +58,7 @@ final class MineTile {
     }
 
     private final static void resetMineGenerationState() {
-        field_H = 24 * field_N[cm.field_o];
+        field_H = 24 * field_N[AchievementPopupEntry.field_o];
         field_T = -1;
         field_F = (int)(Math.random() * 10000.0) + 100000 ^ 238298623;
     }
@@ -167,7 +167,7 @@ final class MineTile {
           var3 = field_f * 32 - ClientException.field_d;
           MineTile.getHiddenRelicSprite().draw(var2, var3);
         }
-        if (cm.field_o == 0) {
+        if (AchievementPopupEntry.field_o == 0) {
           return;
         }
         var2Lifetime1 = ToggleEndGameScreenAction.field_c / 32;
@@ -517,7 +517,7 @@ final class MineTile {
         int var30Lifetime1Lifetime1;
         int var35Lifetime1Lifetime1;
         MineTile.drawWormLayers(param0, param1, false);
-        stackIn_3_0 = (cm.field_o != 1) ? 0 : 1;
+        stackIn_3_0 = (AchievementPopupEntry.field_o != 1) ? 0 : 1;
         var2 = stackIn_3_0;
         var3 = MineTile.selectAndDrawMinerSprite(param0, param1, var2 != 0);
         var4 = ToggleEndGameScreenAction.field_c / 32;
@@ -538,9 +538,9 @@ final class MineTile {
         }
         var8 = 512 - ToggleEndGameScreenAction.field_c;
         var9 = -ClientException.field_d;
-        hj.field_h.draw(var8, var9);
+        ArchiveLoadRequirement.field_h.draw(var8, var9);
         field_O.drawVisibleMineFluids(var5, var6, var4, var7, 17761, field_I);
-        var10 = cm.field_o;
+        var10 = AchievementPopupEntry.field_o;
         var11 = null;
         var12 = null;
         var13 = null;
@@ -551,7 +551,7 @@ final class MineTile {
         var41 = field_p[var10];
         for (var16 = var6 - 1; var16 <= var7 + 1; var16++) {
           var17 = var16 / 24 % field_h.length;
-          var18 = field_h[cm.field_o][var17];
+          var18 = field_h[AchievementPopupEntry.field_o][var17];
           if (var17 >= field_h.length - 1) {
             stackIn_16_0 = 0;
           } else {
@@ -559,7 +559,7 @@ final class MineTile {
             stackIn_16_0 = var17;
           }
           var19 = stackIn_16_0;
-          var20 = field_h[cm.field_o][var19];
+          var20 = field_h[AchievementPopupEntry.field_o][var19];
           var21 = var18 >> 16 & 255;
           var22 = var18 >> 8 & 255;
           var23 = var18 & 255;
@@ -811,21 +811,21 @@ final class MineTile {
                   }
                   var36 = var32 - 16;
                   if (var36 * var36 > 1) {
-                    field_j[cm.field_o][var34].drawGrayModulated(var8Lifetime1 + param0, var9Lifetime1 + param1, var35);
+                    field_j[AchievementPopupEntry.field_o][var34].drawGrayModulated(var8Lifetime1 + param0, var9Lifetime1 + param1, var35);
                   }
                   var34 = 0;
                   if (var16 == (var33 + 1) / 2 - 1) {
                     var34 = var32 % 2 + 1;
                     if (var32 <= 16) {
-                      field_x[cm.field_o][var34].drawGrayModulated(var8Lifetime1 + param0, var9Lifetime1 + param1, var35);
+                      field_x[AchievementPopupEntry.field_o][var34].drawGrayModulated(var8Lifetime1 + param0, var9Lifetime1 + param1, var35);
                       if (var34 == 2) {
-                        field_x[cm.field_o][0].drawGrayModulated(var8Lifetime1 + param0, var9Lifetime1 + param1 - 32, var35);
+                        field_x[AchievementPopupEntry.field_o][0].drawGrayModulated(var8Lifetime1 + param0, var9Lifetime1 + param1 - 32, var35);
                       }
                     } else {
                       var34 += 3;
-                      field_x[cm.field_o][var34].drawGrayModulated(var8Lifetime1 + param0, var9Lifetime1 + param1, var35);
+                      field_x[AchievementPopupEntry.field_o][var34].drawGrayModulated(var8Lifetime1 + param0, var9Lifetime1 + param1, var35);
                       if (var34 == 5) {
-                        field_x[cm.field_o][3].drawGrayModulated(var8Lifetime1 + param0, var9Lifetime1 + param1 - 32, var35);
+                        field_x[AchievementPopupEntry.field_o][3].drawGrayModulated(var8Lifetime1 + param0, var9Lifetime1 + param1 - 32, var35);
                       }
                     }
                   }
@@ -879,7 +879,7 @@ final class MineTile {
           }
         }
         MineTile.drawWormLayers(param0, param1, true);
-        nd.field_d.a((byte) -19);
+        nd.field_d.drawDebrisParticles((byte) -19);
         MineTile.drawTileLighting(param0, param1);
         MineTile.drawMinerLightingAndForeground(param0, param1, var3);
     }
@@ -895,7 +895,7 @@ final class MineTile {
           field_I[param0][param1 + 1].field_a) {
           param2.field_r = param2.field_r - 1;
           if (param2.field_r == 999) {
-            ne.playMineSound(20, -101);
+            MarkerSlider.playMineSound(20, -101);
             SocketArchiveNetworkClient.field_p[EmailAvailabilityQuery.findFreeMineEntitySlot((byte) 96)] = new MineEntity(param0, param1, 8);
             lj.field_r = lj.field_r + 10;
             ProgressMessageDialog.field_sb = ProgressMessageDialog.field_sb - 10;
@@ -911,7 +911,7 @@ final class MineTile {
               boolean decompiledFrameRemainder0 = true;
               if (param2.field_r >= 1000) {
                 if (field_O.displaceWaterForFallingTile(param0, true, param1)) {
-                  ne.playMineSound(19, 29);
+                  MarkerSlider.playMineSound(19, 29);
                 }
                 param2.field_a = false;
                 param2.field_S = false;
@@ -1198,7 +1198,7 @@ final class MineTile {
               var7 = var13;
               var13.adjustColourChannels(40, 40, 80);
               var13.draw(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
-              if (ce.field_b % 20 < 10) {
+              if (MineAchievementMenu.field_b % 20 < 10) {
                 var13.drawTransparentWithIntensity(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4, 160);
               }
             }
@@ -1227,7 +1227,7 @@ final class MineTile {
               var7 = var12_ref;
               var12_ref.adjustColourChannels(40, 40, 80);
               var12_ref.draw(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
-              if (ce.field_b % 20 < 10) {
+              if (MineAchievementMenu.field_b % 20 < 10) {
                 var12_ref.drawTransparentWithIntensity(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4, 160);
               }
             }
@@ -1857,7 +1857,7 @@ final class MineTile {
               SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 8, var15Lifetime1, 16722703, 1562103);
               SoftwareRasterizer.resetClip();
               if (var16 < var15Lifetime1 / 2 &&
-                ce.field_b % 10 < 5) {
+                MineAchievementMenu.field_b % 10 < 5) {
                 rf.field_d.drawGrayModulated(0, 0, 16711680);
               } else {
                 rf.field_d.draw(0, 0);
@@ -1986,15 +1986,15 @@ final class MineTile {
         int var0Lifetime1Lifetime1;
         field_t = 0;
         field_H = 0;
-        field_I = new MineTile[32][24 * field_N[cm.field_o]];
+        field_I = new MineTile[32][24 * field_N[AchievementPopupEntry.field_o]];
         for (var0 = 0; var0 < 32; var0++) {
-          for (var1 = 0; var1 < 24 * field_N[cm.field_o]; var1++) {
+          for (var1 = 0; var1 < 24 * field_N[AchievementPopupEntry.field_o]; var1++) {
             field_I[var0][var1] = new MineTile();
           }
         }
         field_u = -1;
         MineTile.resetMineGenerationState();
-        field_O = new MineFluidGrid(32, 24 * field_N[cm.field_o]);
+        field_O = new MineFluidGrid(32, 24 * field_N[AchievementPopupEntry.field_o]);
         MineTile.generateNextMineSection();
         MineTile.generateNextMineSection();
         if (qe.field_b[10]) {
@@ -2037,22 +2037,22 @@ final class MineTile {
         int var3;
         int var4;
         var0 = 0;
-        if (field_u != field_N[cm.field_o]) {
+        if (field_u != field_N[AchievementPopupEntry.field_o]) {
           if (field_u == -1) {
             field_u = field_u + 1;
           } else {
             field_u = field_u + (int)(Math.random() * 3.0 + 1.0);
-            if (field_u < field_N[cm.field_o]) {
-              if (cm.field_o == 1 &&
+            if (field_u < field_N[AchievementPopupEntry.field_o]) {
+              if (AchievementPopupEntry.field_o == 1 &&
                 field_T < 0 &&
-                field_u >= field_N[cm.field_o] - 3) {
+                field_u >= field_N[AchievementPopupEntry.field_o] - 3) {
                 field_T = BufferedSocket.a((byte) -73, 5);
                 field_o = 16 - (BufferedSocket.a((byte) -73, 16) - 8);
                 field_f = field_t + BufferedSocket.a((byte) -73, 24);
                 var0 = 1;
               }
             } else {
-              field_u = field_N[cm.field_o];
+              field_u = field_N[AchievementPopupEntry.field_o];
               if (BufferedRandomAccessFile.field_h < 2000) {
                 fn.unlockMineAchievement(31, 224, 3);
               }
@@ -2060,11 +2060,11 @@ final class MineTile {
           }
         }
         field_H = field_H + 24;
-        if (field_u == field_N[cm.field_o]) {
-          BufferedRandomAccessFile.a(cm.field_o, false);
+        if (field_u == field_N[AchievementPopupEntry.field_o]) {
+          BufferedRandomAccessFile.a(AchievementPopupEntry.field_o, false);
         }
         if (ProgressMessageDialog.field_sb > 0 &&
-          field_u == field_N[cm.field_o] &&
+          field_u == field_N[AchievementPopupEntry.field_o] &&
           ValidatedTextField.field_V) {
           fn.unlockMineAchievement(10, 245, 3);
           if (a.field_c == 0) {
@@ -2076,7 +2076,7 @@ final class MineTile {
         MineTile.populateGeneratedMineRows(var1);
         PlaceSilverOreEditorTool.field_e = field_I;
         MineGridAndClientState.field_b = field_I;
-        if (field_u != field_N[cm.field_o] &&
+        if (field_u != field_N[AchievementPopupEntry.field_o] &&
           d.field_b &&
           ValidatedTextField.field_V) {
           if (field_u > 1) {
@@ -2410,7 +2410,7 @@ final class MineTile {
         if (AgeValidator.field_j < 2) {
           return;
         }
-        var0 = ne.getGameScoreMultiplier(false);
+        var0 = MarkerSlider.getGameScoreMultiplier(false);
         var1 = 0;
         for (var2 = 31; var2 >= 0; var2--) {
           for (var3 = field_t - 1; var3 >= 0; var3--) {
@@ -2459,13 +2459,13 @@ final class MineTile {
         int var10;
         int var11;
         var1 = (int)(Math.random() * 32.0);
-        var2 = WidgetStyleProperties.getMineDepthProfile(cm.field_o, -1, field_u);
+        var2 = WidgetStyleProperties.getMineDepthProfile(AchievementPopupEntry.field_o, -1, field_u);
         for (var3 = 1; var3 < 31; var3++) {
           for (var4 = 0; var4 < 24; var4++) {
             regionExit1: {
               var5 = var4 + param0;
               field_I[var3][var5].resetTileForGeneration();
-              if (field_u != field_N[cm.field_o]) {
+              if (field_u != field_N[AchievementPopupEntry.field_o]) {
                 var6 = 1;
                 if (Math.random() * 500.0 < (double)var2.field_d) {
                   var6 = 0;
@@ -2706,7 +2706,7 @@ final class MineTile {
               if (var7 >= var5 / 2 &&
                 var5 != 0) {
                 field_I[var4][var7].field_b = true;
-                if (cm.field_o == 1) {
+                if (AchievementPopupEntry.field_o == 1) {
                   field_I[var4][var7].field_v = true;
                 }
               } else {
@@ -2788,7 +2788,7 @@ final class MineTile {
         field_m = field_m + 1;
         field_l = field_l + 0.1;
         if (EmailValidationError.a(18740, 0) &&
-          cm.field_o == 0 &&
+          AchievementPopupEntry.field_o == 0 &&
           a.field_c >= (field_F ^ 238298623) &&
           !field_J &&
           ValidatedTextField.field_V &&
@@ -2796,7 +2796,7 @@ final class MineTile {
           field_u < 20) {
           field_D = (hf.field_t + 24) * 32;
           field_J = true;
-          BufferedRandomAccessFile.a(cm.field_o, false);
+          BufferedRandomAccessFile.a(AchievementPopupEntry.field_o, false);
         }
         if (field_J &&
           (field_m & 1) == 0) {
@@ -2816,14 +2816,14 @@ final class MineTile {
               field_I[var2][var0].field_b = false;
               field_I[var2][var0].field_S = false;
               field_I[var2][var0].field_U = -1;
-              nd.field_d.a((var0 - 1) * 32, var2 * 32, false, var0 * 32, var2 * 32);
+              nd.field_d.spawnDebrisBetweenPoints((var0 - 1) * 32, var2 * 32, false, var0 * 32, var2 * 32);
               lj.field_r = lj.field_r + 10;
               ProgressMessageDialog.field_sb = ProgressMessageDialog.field_sb - 10;
               var1 = 1;
             }
           }
           if (var1 != 0) {
-            ne.playMineSound(21, 30);
+            MarkerSlider.playMineSound(21, 30);
           }
         }
         var0Lifetime1 = ClientException.field_d / 32 - field_W;
@@ -2847,7 +2847,7 @@ final class MineTile {
                 if (var6 >= var3_int / 2 &&
                   var3_int != 0) {
                   field_I[var2Lifetime1][var6].field_b = true;
-                  if (cm.field_o == 1) {
+                  if (AchievementPopupEntry.field_o == 1) {
                     field_I[var2Lifetime1][var6].field_v = true;
                   }
                 } else {
@@ -2930,7 +2930,7 @@ final class MineTile {
                           field_O.getGasTrailIntensity(-126, var2Lifetime2 << 2, var3_intLifetime2 << 2) > 50) {
                           MineHintAndSpriteState.queueMineHintIfEligible(true, 0, var2Lifetime2 * 32, var3_intLifetime2 * 32);
                         }
-                        if (cm.field_o == 1) {
+                        if (AchievementPopupEntry.field_o == 1) {
                           if (!ByteStorage.a(24, 11764)) {
                             if (field_I[var3_intLifetime2][var2Lifetime2].field_A) {
                               if (MineTile.hasWaterAtTileOffset(var3_intLifetime2, var2Lifetime2, 1, 1)) {
@@ -3050,7 +3050,7 @@ final class MineTile {
             }
           }
         }
-        if (field_u >= field_N[cm.field_o] &&
+        if (field_u >= field_N[AchievementPopupEntry.field_o] &&
           !field_J) {
           field_O.tickLavaAndHeatDamage(true, field_I);
         }
@@ -3059,7 +3059,7 @@ final class MineTile {
         field_W = 0;
         field_M = 0;
         var4Lifetime3 = 0;
-        stackIn_185_0 = (cm.field_o != 0) ? 0 : 1;
+        stackIn_185_0 = (AchievementPopupEntry.field_o != 0) ? 0 : 1;
         var5Lifetime3 = stackIn_185_0;
         for (var6Lifetime2 = 0; var6Lifetime2 < field_t; var6Lifetime2++) {
           var2Lifetime4 = 0;
@@ -3138,7 +3138,7 @@ final class MineTile {
           field_I[var1 + 1][var2].field_b) {
           field_I[var1 + 1][var2].field_b = false;
         }
-        var3 = WidgetStyleProperties.getMineDepthProfile(cm.field_o, -1, field_u);
+        var3 = WidgetStyleProperties.getMineDepthProfile(AchievementPopupEntry.field_o, -1, field_u);
         var4 = 9;
         if (var3.field_h) {
           var4 = 19;

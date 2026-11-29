@@ -52,7 +52,7 @@ final class SpriteFrameLoader {
     final static Sprite[] createSolidCenterNineSlice(byte param0, int param1) {
         Sprite[] var3 = new Sprite[9];
         Sprite[] var2 = var3;
-        var3[4] = hb.createSolidSquareSprite(64, 32768, param1);
+        var3[4] = QuickChatPhraseRepository.createSolidSquareSprite(64, 32768, param1);
         if (param0 == 126) {
           return var2;
         }

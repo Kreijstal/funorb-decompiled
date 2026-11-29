@@ -87,7 +87,7 @@ final class CsvAndClientPacketSupport {
         return stackIn_50_0;
     }
 
-    final static void a(byte param0, sl param1, int param2) {
+    final static void a(byte param0, AchievementSubmission param1, int param2) {
         int var4 = 0;
         CipherPacketBuffer var5 = sn.field_c;
         if (param0 != 5) {
@@ -185,8 +185,8 @@ final class CsvAndClientPacketSupport {
           field_e = null;
           return;
         }
-        sl var2 = (sl) null;
-        CsvAndClientPacketSupport.a((byte) 10, (sl) null, 95);
+        AchievementSubmission var2 = (AchievementSubmission) null;
+        CsvAndClientPacketSupport.a((byte) 10, (AchievementSubmission) null, 95);
         field_c = null;
         field_d = null;
         field_h = null;

@@ -100,7 +100,7 @@ final class mc {
               this.field_j[7] = 2;
               this.field_j[3] = 2;
               var7[16] = false;
-              ne.playMineSound(2, param1 + 76);
+              MarkerSlider.playMineSound(2, param1 + 76);
               return;
             }
           } else {
@@ -126,7 +126,7 @@ final class mc {
               this.field_j[0] = 2;
               var4 = 1;
               var7[3] = false;
-              ne.playMineSound(2, 39);
+              MarkerSlider.playMineSound(2, 39);
               return;
             }
           }
@@ -226,19 +226,19 @@ final class mc {
             if (param2 == 12) {
               if (!qe.field_b[12]) {
                 if (var5Lifetime2 != 0) {
-                  kj.a(ne.getGameScoreMultiplier(false) * 2, -22156);
+                  kj.a(MarkerSlider.getGameScoreMultiplier(false) * 2, -22156);
                 }
               } else {
-                kj.a(ne.getGameScoreMultiplier(false) / 2, -22156);
+                kj.a(MarkerSlider.getGameScoreMultiplier(false) / 2, -22156);
               }
             } else {
               if (param2 == 13) {
                 if (!qe.field_b[13]) {
                   if (var5Lifetime2 != 0) {
-                    kj.a(3 * ne.getGameScoreMultiplier(false), -22156);
+                    kj.a(3 * MarkerSlider.getGameScoreMultiplier(false), -22156);
                   }
                 } else {
-                  kj.a(ne.getGameScoreMultiplier(false) / 3, -22156);
+                  kj.a(MarkerSlider.getGameScoreMultiplier(false) / 3, -22156);
                 }
               }
             }
@@ -262,7 +262,7 @@ final class mc {
             this.field_j[param2] = 2;
           }
         }
-        ne.playMineSound(2, 63);
+        MarkerSlider.playMineSound(2, 63);
     }
 
     private final void a(boolean param0, byte param1, String param2, int param3, boolean param4, boolean param5, boolean param6, int param7) {
@@ -377,17 +377,17 @@ final class mc {
         }
         if (qe.field_b[12] &&
           qe.field_b[13]) {
-          if (ne.getGameScoreMultiplier(false) != 6) {
+          if (MarkerSlider.getGameScoreMultiplier(false) != 6) {
             kj.a(6, -22156);
           }
         } else {
           if (!qe.field_b[12]) {
             if (qe.field_b[13] &&
-              ne.getGameScoreMultiplier(false) != 3) {
+              MarkerSlider.getGameScoreMultiplier(false) != 3) {
               kj.a(3, -22156);
             }
           } else {
-            if (2 != ne.getGameScoreMultiplier(false)) {
+            if (2 != MarkerSlider.getGameScoreMultiplier(false)) {
               kj.a(2, param0 ^ 22157);
             }
           }
@@ -960,7 +960,7 @@ final class mc {
             if (var13_int == 0) {
               this.field_h.bindAsRenderTarget();
               SoftwareRasterizer.clearRaster();
-              stackIn_70_0 = ce.field_d;
+              stackIn_70_0 = MineAchievementMenu.field_d;
               stackIn_70_1 = Integer.toString(var10Lifetime1 * 100);
               stackIn_70_2 = 10;
               stackIn_70_3 = 17;
@@ -1002,7 +1002,7 @@ final class mc {
         stackIn_92_0 = this;
         stackIn_92_3 = new StringBuilder().append(MusicPatchPcmStream.field_t);
         if (!sc.field_b) {
-          stackIn_93_4 = ie.field_a;
+          stackIn_93_4 = MineDebrisParticles.field_a;
         } else {
           stackIn_93_4 = gm.field_b;
         }
@@ -1089,7 +1089,7 @@ final class mc {
                                                     RichTextWidget.field_K[19].drawOpaque(487, 326);
                                                     var13_ref = DialogMessagePane.field_K;
                                                   } else {
-                                                    var13_ref = ne.field_R[ah.field_f];
+                                                    var13_ref = MarkerSlider.field_R[ah.field_f];
                                                   }
                                                 }
                                               } else {
@@ -1106,7 +1106,7 @@ final class mc {
                                           }
                                         } else {
                                           RichTextWidget.field_K[14].drawOpaque(487, 326);
-                                          var13_ref = jn.field_p;
+                                          var13_ref = RankingResponseHandler.field_p;
                                         }
                                       } else {
                                         RichTextWidget.field_K[13].drawOpaque(487, 326);
@@ -1154,12 +1154,12 @@ final class mc {
             }
           }
           if (var13_ref != null) {
-            stackIn_155_0 = ce.field_d;
+            stackIn_155_0 = MineAchievementMenu.field_d;
             stackIn_155_1 = var13_ref;
             stackIn_155_2 = 205;
             stackIn_155_3 = 327;
             stackIn_155_4 = 384;
-            if (ne.field_R[ah.field_f] == var13_ref) {
+            if (MarkerSlider.field_R[ah.field_f] == var13_ref) {
               stackIn_156_5 = 0;
             } else {
               stackIn_156_5 = RichTextWidget.field_K[13].field_x + 20;
@@ -1168,14 +1168,14 @@ final class mc {
           }
           var14 = PrintMineValueAction.field_a;
           if (var12 >= 0) {
-            var14.drawRightAligned(oa.substituteIndexedPlaceholders((byte) -77, af.field_r, new String[]{Integer.toString(this.field_g[var12] * 100)}), 462, 418, 1, -1);
+            var14.drawRightAligned(oa.substituteIndexedPlaceholders((byte) -77, SavedDataReadRequest.field_r, new String[]{Integer.toString(this.field_g[var12] * 100)}), 462, 418, 1, -1);
           }
           if (this.field_y > 0 &&
             this.field_y % 10 < 5) {
-            var14.drawString(oa.substituteIndexedPlaceholders((byte) -73, ne.field_M, new String[]{Integer.toString(100 * this.field_f)}), 52 + var7Lifetime2, 418, 16711680, -1);
+            var14.drawString(oa.substituteIndexedPlaceholders((byte) -73, MarkerSlider.field_M, new String[]{Integer.toString(100 * this.field_f)}), 52 + var7Lifetime2, 418, 16711680, -1);
             return;
           }
-          var14.drawString(oa.substituteIndexedPlaceholders((byte) -126, ne.field_M, new String[]{Integer.toString(this.field_f * 100)}), 52 + var7Lifetime2, 418, 1, -1);
+          var14.drawString(oa.substituteIndexedPlaceholders((byte) -126, MarkerSlider.field_M, new String[]{Integer.toString(this.field_f * 100)}), 52 + var7Lifetime2, 418, 1, -1);
         }
         return;
     }
@@ -1215,7 +1215,7 @@ final class mc {
             this.field_f = 6;
           }
           kj.a(1, -22156);
-          if (ah.field_f != cm.field_o) {
+          if (ah.field_f != AchievementPopupEntry.field_o) {
             for (var3_int = 0; var3_int < 21; var3_int++) {
               qe.field_b[var3_int] = false;
             }
@@ -1227,10 +1227,10 @@ final class mc {
               if (qe.field_b[var5]) {
                 this.field_f = this.field_f - this.field_g[var5];
                 if (var5 == 12) {
-                  kj.a(2 * ne.getGameScoreMultiplier(false), -22156);
+                  kj.a(2 * MarkerSlider.getGameScoreMultiplier(false), -22156);
                 }
                 if (13 == var5) {
-                  kj.a(ne.getGameScoreMultiplier(false) * 3, -22156);
+                  kj.a(MarkerSlider.getGameScoreMultiplier(false) * 3, -22156);
                 }
               }
               var5++;

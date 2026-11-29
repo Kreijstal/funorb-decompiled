@@ -127,12 +127,12 @@ final class qh implements WidgetRenderer {
             var4 = LoginPanel.a(-95, param1);
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!ra.a(118, var4.charAt(0)) &&
-                !ra.a(117, var4.charAt(-1 + var4.length()))) {
+              if (!ra.isAccountNameSeparator(118, var4.charAt(0)) &&
+                !ra.isAccountNameSeparator(117, var4.charAt(-1 + var4.length()))) {
                 var5 = 0;
                 for (var6 = 0; var6 < param1.length(); var6++) {
                   var7 = param1.charAt(var6);
-                  if (!ra.a(116, (char) var7)) {
+                  if (!ra.isAccountNameSeparator(116, (char) var7)) {
                     var5 = 0;
                   } else {
                     var5++;

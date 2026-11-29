@@ -82,11 +82,11 @@ class DualLinkNode extends IntrusiveNode {
             DualLinkNode.createEmailAvailabilityQuery(-123, (String) null);
           }
           for (var1_int = 0; var1_int < 25; var1_int++) {
-            if (dn.field_t[var1_int] != null) {
-              if (dn.field_t[var1_int].isSamplePositionOutOfRange()) {
-                dn.field_t[var1_int] = null;
+            if (MineDebrisParticle.field_t[var1_int] != null) {
+              if (MineDebrisParticle.field_t[var1_int].isSamplePositionOutOfRange()) {
+                MineDebrisParticle.field_t[var1_int] = null;
               } else {
-                kf.a(dn.field_t[var1_int], (byte) -113);
+                kf.a(MineDebrisParticle.field_t[var1_int], (byte) -113);
               }
             }
             if (gl.field_u[var1_int] != null) {

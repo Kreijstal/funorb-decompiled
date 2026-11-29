@@ -8,7 +8,7 @@ final class ra {
     static int field_b;
     static String field_a;
 
-    final static boolean a(byte param0, char param1) {
+    final static boolean isAsciiLetter(byte param0, char param1) {
         if (param0 != 121) {
           field_e = (String[]) null;
           if (param1 < 65) {
@@ -52,7 +52,7 @@ final class ra {
         return false;
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAccountNameSeparator(int param0, char param1) {
         if (param0 <= 115) {
           field_d = (String) null;
           if (160 == param1) {
@@ -114,7 +114,7 @@ final class ra {
         ra.a(120, (byte) -99);
     }
 
-    final static boolean a(byte param0, CharSequence param1) {
+    final static boolean isValidDisplayName(byte param0, CharSequence param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -123,7 +123,7 @@ final class ra {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == -38) {
-            stackIn_4_0 = bi.a(false, false, param1);
+            stackIn_4_0 = bi.hasValidDisplayNameCharacters(false, false, param1);
             return stackIn_4_0;
           }
           return false;

@@ -165,13 +165,13 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               stackIn_15_0 = var6;
               stackIn_15_1 = -1;
               if (this.field_nb) {
-                stackIn_16_2 = af.field_s;
+                stackIn_16_2 = SavedDataReadRequest.field_s;
               } else {
                 stackIn_16_2 = WeightedLruCache.field_d;
               }
               ((DialogMessagePane) (Object) stackIn_15_0).addActionButton(stackIn_15_1, stackIn_16_2, -89);
             } else {
-              var6.addListenerButton(af.field_s, 95, (WidgetEventListener) (this));
+              var6.addListenerButton(SavedDataReadRequest.field_s, 95, (WidgetEventListener) (this));
             }
           } else {
             var6.addActionButton(11, EncodedNameLoginCredentials.field_i, -89);

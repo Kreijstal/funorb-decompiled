@@ -28,15 +28,15 @@ final class fl implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var11 = 0;
-        ne var12 = null;
+        MarkerSlider var12 = null;
         var11 = MinerDisturbance.field_ab;
         try {
-          if (param2 instanceof ne) {
+          if (param2 instanceof MarkerSlider) {
             stackIn_4_0 = (UiWidget) (param2);
           } else {
             stackIn_4_0 = null;
           }
-          var12 = (ne) (stackIn_4_0);
+          var12 = (MarkerSlider) (stackIn_4_0);
           SoftwareRasterizer.fillRectangle(param1 + param2.field_u, param3 + param2.field_t, param2.field_v, param2.field_q, this.field_l);
           if (param0 != 12088) {
             return;
@@ -47,8 +47,8 @@ final class fl implements WidgetRenderer {
           var8 = param1 + (param2.field_u + var12.field_J);
           var9 = var12.field_P + (param2.field_t + param3);
           SoftwareRasterizer.drawLine(var8, var9, var8 + var7, var9, this.field_m);
-          for (var10 = var12.m(22302) - 1; var10 >= 0; var10--) {
-            SoftwareRasterizer.fillCircle(var7 * var12.a(var10, true) / var12.a((byte) -84) + var8, var9, this.field_a, this.field_i);
+          for (var10 = var12.getMarkerCount(22302) - 1; var10 >= 0; var10--) {
+            SoftwareRasterizer.fillCircle(var7 * var12.getMarkerValue(var10, true) / var12.getMarkerRangeMaximum((byte) -84) + var8, var9, this.field_a, this.field_i);
           }
           if (this.field_k != null) {
             this.field_k.drawCentred(var12.field_s, var7 / 2 + var8, var12.field_P + (this.field_k.field_G + var9), this.field_e, this.field_g);

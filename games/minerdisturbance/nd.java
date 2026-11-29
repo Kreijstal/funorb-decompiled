@@ -4,7 +4,7 @@
 final class nd {
     static String field_a;
     static boolean field_e;
-    static ie field_d;
+    static MineDebrisParticles field_d;
     static int field_b;
     static java.awt.Frame field_f;
     static String[][] field_c;
@@ -99,7 +99,7 @@ final class nd {
 
     static {
         field_a = "Munched and Crunched";
-        field_d = new ie();
+        field_d = new MineDebrisParticles();
         field_b = 0;
         field_c = new String[][]{new String[]{"Double-tap mining: To damage rocks, strike them once. If there is nothing below them they will collapse. Once a rock is damaged, strike it again to clear it."}};
     }

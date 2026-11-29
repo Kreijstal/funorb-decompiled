@@ -46,7 +46,7 @@ final class a {
         try {
           param2 = ValidatedTextField.replaceCharacter('_', (byte) 75, param2, "");
           var4 = 123 % ((param0 - 59) / 55);
-          var3 = PlaceIronOreEditorTool.a(param1, 0);
+          var3 = PlaceIronOreEditorTool.reverseString(param1, 0);
           stackIn_5_0 = (param2.indexOf(param1) != -1) || (param2.indexOf(var3) != -1);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

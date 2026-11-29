@@ -29,7 +29,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         }
     }
 
-    final static EmailAvailabilityQuery a(String param0, byte param1) {
+    final static EmailAvailabilityQuery getOrCreateEmailAvailabilityQuery(String param0, byte param1) {
         RuntimeException var2 = null;
         String var3 = null;
         EmailAvailabilityQuery stackIn_6_0 = null;
@@ -40,7 +40,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         try {
           if (param1 >= -126) {
             var3 = (String) null;
-            FullscreenFocusCanvas.a((String) null, (byte) 111);
+            FullscreenFocusCanvas.getOrCreateEmailAvailabilityQuery((String) null, (byte) 111);
           }
           if (PcmResampler.field_f.isComplete(0) &&
             !param0.equals(PcmResampler.field_f.getRequestedEmail(false))) {

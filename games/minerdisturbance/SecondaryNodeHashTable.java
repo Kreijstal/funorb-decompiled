@@ -35,7 +35,7 @@ final class SecondaryNodeHashTable {
     final static void a(int param0) {
         AccountRegistrationPanel.field_N = null;
         MusicPatchNode.field_C = false;
-        ce.field_c = null;
+        MineAchievementMenu.field_c = null;
         if (param0 == -22126) {
           MouseWheelInput.field_g = null;
           field_f = null;

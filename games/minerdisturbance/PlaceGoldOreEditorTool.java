@@ -33,7 +33,7 @@ final class PlaceGoldOreEditorTool implements MineEditorAction {
         Exception var6 = null;
         int var7 = 0;
         CipherPacketBuffer var8 = null;
-        fc var9 = null;
+        QuickChatPhrase var9 = null;
         var7 = MinerDisturbance.field_ab;
         var8 = kj.field_a;
         var3 = var8.readUnsignedByte((byte) -54);
@@ -73,8 +73,8 @@ final class PlaceGoldOreEditorTool implements MineEditorAction {
         }
         var5 = var8.readUnsignedShort(param1 ^ 50);
         try {
-          var9 = AsyncUrlDownload.field_b.a(param1 ^ -25461, var5);
-          MineEditorTools.field_c = var9.f(1);
+          var9 = AsyncUrlDownload.field_b.getQuickChatPhrase(param1 ^ -25461, var5);
+          MineEditorTools.field_c = var9.getPhrasePreviewText(1);
           if (CrossfadingMidiPcmStream.field_x.equals(ti.field_J)) {
             stackIn_22_0 = null;
           } else {

@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ce {
+final class MineAchievementMenu {
     static BinaryBitmapFont field_d;
     static int field_b;
     static IntrusiveDeque field_a;
     static String[] field_c;
 
-    final static void a(int param0, boolean param1, boolean param2, boolean param3) {
+    final static void updateAchievementGridSelection(int param0, boolean param1, boolean param2, boolean param3) {
         int var12 = 0;
         int[] stackIn_4_0 = null;
         int stackIn_11_0 = 0;
@@ -118,7 +118,7 @@ final class ce {
         }
     }
 
-    final static void a(int param0) {
+    final static void initializeMineMenuPages(int param0) {
         int[] var2 = new int[]{14, 1, 5, 6, 12, 2, 3, 4};
         int[] var1 = var2;
         WidgetAppearance.field_i[4] = new MineMenuPage(4, var1, 10, 200, kb.field_c == 2 ? 350 : 320, 270, 270 / var2.length, true, 1);
@@ -133,10 +133,10 @@ final class ce {
         WidgetAppearance.field_i[2] = new MineMenuPage(2, var1, 320, 372, 640, param0, 600 / (var5.length - 2), false, 1);
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int multiplyFixedPoint16(int param0, int param1, int param2) {
         int var3 = param1 >> 16;
         if (param0 != 4316) {
-          ce.a(32, 8, 19);
+          MineAchievementMenu.multiplyFixedPoint16(32, 8, 19);
         }
         int var4 = param1 & 65535;
         int var5 = param2 >> 16;

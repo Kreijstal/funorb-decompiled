@@ -89,10 +89,10 @@ final class sj {
         try {
           var3_int = 0;
           var4 = lj.field_p;
-          while (var3_int < ne.field_K.length) {
+          while (var3_int < MarkerSlider.field_K.length) {
             var5 = IsaacRandom.field_m[var3_int];
             if (0 <= var5) {
-              var6 = PlaceBouldersEditorTool.a(ne.field_K[var3_int], true, -15388);
+              var6 = PlaceBouldersEditorTool.a(MarkerSlider.field_K[var3_int], true, -15388);
               var7 = -(var6 >> 1) + PlaceRockEditorTool.field_e;
               var4 = var4 + SpriteState.field_z;
               if (InteractiveWidget.a(103, var4, nk.field_u + (sn.field_d << 1), var7 - FillWaterEditorTool.field_a, param0, (FillWaterEditorTool.field_a << 1) + var6, param2)) {

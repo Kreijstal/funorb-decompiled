@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ne extends InteractiveWidget {
+final class MarkerSlider extends InteractiveWidget {
     static Sprite[] field_O;
     private GrowableIntArray field_I;
     private int field_N;
@@ -13,14 +13,14 @@ final class ne extends InteractiveWidget {
     static String field_M;
     int field_P;
 
-    public static void a(int param0) {
+    public static void clearMenuTextAndArtwork(int param0) {
         field_K = null;
         field_O = null;
         field_R = null;
         field_L = null;
         field_M = null;
         if (param0 != 2) {
-          ne.isMineAchievementUnlocked((byte) 76, -30);
+          MarkerSlider.isMineAchievementUnlocked((byte) 76, -30);
         }
     }
 
@@ -49,7 +49,7 @@ final class ne extends InteractiveWidget {
               var2 = param0.getDocumentBase().getFile();
               var3 = var2.indexOf('?');
               if (param1 != 30433) {
-                ne.getGameScoreMultiplier(false);
+                MarkerSlider.getGameScoreMultiplier(false);
               }
               var4 = "reload.ws";
               if (var3 >= 0) {
@@ -83,9 +83,9 @@ final class ne extends InteractiveWidget {
         }
     }
 
-    final int a(byte param0) {
+    final int getMarkerRangeMaximum(byte param0) {
         if (param0 != -84) {
-          ne.a(-91);
+          MarkerSlider.clearMenuTextAndArtwork(-91);
           return this.field_N;
         }
         return this.field_N;
@@ -96,12 +96,12 @@ final class ne extends InteractiveWidget {
         int var2 = 45 % ((-17 - param1) / 46);
     }
 
-    final int m(int param0) {
+    final int getMarkerCount(int param0) {
         if (param0 == 22302) {
           return this.field_I.size(5717);
         }
         java.applet.Applet var3 = (java.applet.Applet) null;
-        ne.reloadAppletPage((java.applet.Applet) null, 18);
+        MarkerSlider.reloadAppletPage((java.applet.Applet) null, 18);
         return this.field_I.size(5717);
     }
 
@@ -188,7 +188,7 @@ final class ne extends InteractiveWidget {
         }
     }
 
-    final static boolean a(int param0, char[] param1, PacketBuffer param2, byte param3) {
+    final static boolean matchesDelimiterAtBufferedPosition(int param0, char[] param1, PacketBuffer param2, byte param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -234,7 +234,7 @@ final class ne extends InteractiveWidget {
               (param3 < -3)) {
               break scanLoop1;
             }
-            ne.getGameScoreMultiplier(false);
+            MarkerSlider.getGameScoreMultiplier(false);
             break;
           }
           param2.position = var4_int;
@@ -259,7 +259,7 @@ final class ne extends InteractiveWidget {
         }
     }
 
-    private ne() throws Throwable {
+    private MarkerSlider() throws Throwable {
         throw new Error();
     }
 
@@ -273,7 +273,7 @@ final class ne extends InteractiveWidget {
         return DiskCacheWorker.isBitSet(param1, sj.field_d, -827843803);
     }
 
-    final int a(int param0, boolean param1) {
+    final int getMarkerValue(int param0, boolean param1) {
         if (0 > param0) {
           return -1;
         }

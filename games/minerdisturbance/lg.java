@@ -468,7 +468,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "login");
                 if (var2 != null) {
-                  dn.field_n = FullscreenStatusDialog.a(var2, -128);
+                  MineDebrisParticle.field_n = FullscreenStatusDialog.a(var2, -128);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "INSTRUCTION,0,0");
                 if (null != var2) {
@@ -775,521 +775,521 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,0,0");
                 if (null != var2) {
-                  sl.field_u[0][0] = FullscreenStatusDialog.a(var2, 85);
+                  AchievementSubmission.field_u[0][0] = FullscreenStatusDialog.a(var2, 85);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,0,1");
                 if (var2 != null) {
-                  sl.field_u[0][1] = FullscreenStatusDialog.a(var2, -119);
+                  AchievementSubmission.field_u[0][1] = FullscreenStatusDialog.a(var2, -119);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,0,2");
                 if (null != var2) {
-                  sl.field_u[0][2] = FullscreenStatusDialog.a(var2, -122);
+                  AchievementSubmission.field_u[0][2] = FullscreenStatusDialog.a(var2, -122);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,0,3");
                 if (null != var2) {
-                  sl.field_u[0][3] = FullscreenStatusDialog.a(var2, 102);
+                  AchievementSubmission.field_u[0][3] = FullscreenStatusDialog.a(var2, 102);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,0,4");
                 if (null != var2) {
-                  sl.field_u[0][4] = FullscreenStatusDialog.a(var2, 66);
+                  AchievementSubmission.field_u[0][4] = FullscreenStatusDialog.a(var2, 66);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,0,5");
                 if (null != var2) {
-                  sl.field_u[0][5] = FullscreenStatusDialog.a(var2, -119);
+                  AchievementSubmission.field_u[0][5] = FullscreenStatusDialog.a(var2, -119);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,0,6");
                 if (null != var2) {
-                  sl.field_u[0][6] = FullscreenStatusDialog.a(var2, -123);
+                  AchievementSubmission.field_u[0][6] = FullscreenStatusDialog.a(var2, -123);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,0,7");
                 if (null != var2) {
-                  sl.field_u[0][7] = FullscreenStatusDialog.a(var2, -124);
+                  AchievementSubmission.field_u[0][7] = FullscreenStatusDialog.a(var2, -124);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,0,8");
                 if (null != var2) {
-                  sl.field_u[0][8] = FullscreenStatusDialog.a(var2, -128);
+                  AchievementSubmission.field_u[0][8] = FullscreenStatusDialog.a(var2, -128);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,0,9");
                 if (var2 != null) {
-                  sl.field_u[0][9] = FullscreenStatusDialog.a(var2, 26);
+                  AchievementSubmission.field_u[0][9] = FullscreenStatusDialog.a(var2, 26);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,1,0");
                 if (var2 != null) {
-                  sl.field_u[1][0] = FullscreenStatusDialog.a(var2, -1);
+                  AchievementSubmission.field_u[1][0] = FullscreenStatusDialog.a(var2, -1);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,1,1");
                 if (null != var2) {
-                  sl.field_u[1][1] = FullscreenStatusDialog.a(var2, -125);
+                  AchievementSubmission.field_u[1][1] = FullscreenStatusDialog.a(var2, -125);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,1,2");
                 if (var2 != null) {
-                  sl.field_u[1][2] = FullscreenStatusDialog.a(var2, -122);
+                  AchievementSubmission.field_u[1][2] = FullscreenStatusDialog.a(var2, -122);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,1,3");
                 if (var2 != null) {
-                  sl.field_u[1][3] = FullscreenStatusDialog.a(var2, 49);
+                  AchievementSubmission.field_u[1][3] = FullscreenStatusDialog.a(var2, 49);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,1,4");
                 if (null != var2) {
-                  sl.field_u[1][4] = FullscreenStatusDialog.a(var2, 4);
+                  AchievementSubmission.field_u[1][4] = FullscreenStatusDialog.a(var2, 4);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,1,5");
                 if (null != var2) {
-                  sl.field_u[1][5] = FullscreenStatusDialog.a(var2, -119);
+                  AchievementSubmission.field_u[1][5] = FullscreenStatusDialog.a(var2, -119);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,1,6");
                 if (var2 != null) {
-                  sl.field_u[1][6] = FullscreenStatusDialog.a(var2, -122);
+                  AchievementSubmission.field_u[1][6] = FullscreenStatusDialog.a(var2, -122);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,1,7");
                 if (var2 != null) {
-                  sl.field_u[1][7] = FullscreenStatusDialog.a(var2, -128);
+                  AchievementSubmission.field_u[1][7] = FullscreenStatusDialog.a(var2, -128);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,1,8");
                 if (null != var2) {
-                  sl.field_u[1][8] = FullscreenStatusDialog.a(var2, -118);
+                  AchievementSubmission.field_u[1][8] = FullscreenStatusDialog.a(var2, -118);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,2,0");
                 if (null != var2) {
-                  sl.field_u[2][0] = FullscreenStatusDialog.a(var2, 8);
+                  AchievementSubmission.field_u[2][0] = FullscreenStatusDialog.a(var2, 8);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,2,1");
                 if (null != var2) {
-                  sl.field_u[2][1] = FullscreenStatusDialog.a(var2, -128);
+                  AchievementSubmission.field_u[2][1] = FullscreenStatusDialog.a(var2, -128);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,2,2");
                 if (null != var2) {
-                  sl.field_u[2][2] = FullscreenStatusDialog.a(var2, 82);
+                  AchievementSubmission.field_u[2][2] = FullscreenStatusDialog.a(var2, 82);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,2,3");
                 if (var2 != null) {
-                  sl.field_u[2][3] = FullscreenStatusDialog.a(var2, -119);
+                  AchievementSubmission.field_u[2][3] = FullscreenStatusDialog.a(var2, -119);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,2,4");
                 if (null != var2) {
-                  sl.field_u[2][4] = FullscreenStatusDialog.a(var2, 2);
+                  AchievementSubmission.field_u[2][4] = FullscreenStatusDialog.a(var2, 2);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,2,5");
                 if (var2 != null) {
-                  sl.field_u[2][5] = FullscreenStatusDialog.a(var2, -120);
+                  AchievementSubmission.field_u[2][5] = FullscreenStatusDialog.a(var2, -120);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,2,6");
                 if (null != var2) {
-                  sl.field_u[2][6] = FullscreenStatusDialog.a(var2, -121);
+                  AchievementSubmission.field_u[2][6] = FullscreenStatusDialog.a(var2, -121);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,3,0");
                 if (var2 != null) {
-                  sl.field_u[3][0] = FullscreenStatusDialog.a(var2, -122);
+                  AchievementSubmission.field_u[3][0] = FullscreenStatusDialog.a(var2, -122);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,3,1");
                 if (var2 != null) {
-                  sl.field_u[3][1] = FullscreenStatusDialog.a(var2, -118);
+                  AchievementSubmission.field_u[3][1] = FullscreenStatusDialog.a(var2, -118);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,3,2");
                 if (null != var2) {
-                  sl.field_u[3][2] = FullscreenStatusDialog.a(var2, -121);
+                  AchievementSubmission.field_u[3][2] = FullscreenStatusDialog.a(var2, -121);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,3,3");
                 if (null != var2) {
-                  sl.field_u[3][3] = FullscreenStatusDialog.a(var2, 65);
+                  AchievementSubmission.field_u[3][3] = FullscreenStatusDialog.a(var2, 65);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,3,4");
                 if (var2 != null) {
-                  sl.field_u[3][4] = FullscreenStatusDialog.a(var2, 30);
+                  AchievementSubmission.field_u[3][4] = FullscreenStatusDialog.a(var2, 30);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,3,5");
                 if (var2 != null) {
-                  sl.field_u[3][5] = FullscreenStatusDialog.a(var2, -120);
+                  AchievementSubmission.field_u[3][5] = FullscreenStatusDialog.a(var2, -120);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,3,6");
                 if (null != var2) {
-                  sl.field_u[3][6] = FullscreenStatusDialog.a(var2, -125);
+                  AchievementSubmission.field_u[3][6] = FullscreenStatusDialog.a(var2, -125);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,3,7");
                 if (null != var2) {
-                  sl.field_u[3][7] = FullscreenStatusDialog.a(var2, 114);
+                  AchievementSubmission.field_u[3][7] = FullscreenStatusDialog.a(var2, 114);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,3,8");
                 if (var2 != null) {
-                  sl.field_u[3][8] = FullscreenStatusDialog.a(var2, -118);
+                  AchievementSubmission.field_u[3][8] = FullscreenStatusDialog.a(var2, -118);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,3,9");
                 if (null != var2) {
-                  sl.field_u[3][9] = FullscreenStatusDialog.a(var2, 83);
+                  AchievementSubmission.field_u[3][9] = FullscreenStatusDialog.a(var2, 83);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,4,0");
                 if (null != var2) {
-                  sl.field_u[4][0] = FullscreenStatusDialog.a(var2, -125);
+                  AchievementSubmission.field_u[4][0] = FullscreenStatusDialog.a(var2, -125);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,4,1");
                 if (var2 != null) {
-                  sl.field_u[4][1] = FullscreenStatusDialog.a(var2, -125);
+                  AchievementSubmission.field_u[4][1] = FullscreenStatusDialog.a(var2, -125);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,4,2");
                 if (var2 != null) {
-                  sl.field_u[4][2] = FullscreenStatusDialog.a(var2, -125);
+                  AchievementSubmission.field_u[4][2] = FullscreenStatusDialog.a(var2, -125);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,4,3");
                 if (null != var2) {
-                  sl.field_u[4][3] = FullscreenStatusDialog.a(var2, -121);
+                  AchievementSubmission.field_u[4][3] = FullscreenStatusDialog.a(var2, -121);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,4,4");
                 if (var2 != null) {
-                  sl.field_u[4][4] = FullscreenStatusDialog.a(var2, 95);
+                  AchievementSubmission.field_u[4][4] = FullscreenStatusDialog.a(var2, 95);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,4,5");
                 if (null != var2) {
-                  sl.field_u[4][5] = FullscreenStatusDialog.a(var2, -120);
+                  AchievementSubmission.field_u[4][5] = FullscreenStatusDialog.a(var2, -120);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,4,6");
                 if (null != var2) {
-                  sl.field_u[4][6] = FullscreenStatusDialog.a(var2, -125);
+                  AchievementSubmission.field_u[4][6] = FullscreenStatusDialog.a(var2, -125);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,5,0");
                 if (null != var2) {
-                  sl.field_u[5][0] = FullscreenStatusDialog.a(var2, -5);
+                  AchievementSubmission.field_u[5][0] = FullscreenStatusDialog.a(var2, -5);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,5,1");
                 if (null != var2) {
-                  sl.field_u[5][1] = FullscreenStatusDialog.a(var2, -124);
+                  AchievementSubmission.field_u[5][1] = FullscreenStatusDialog.a(var2, -124);
                 }
             }
             void loadDeathMessagesTutorialAndVolcanoText() throws java.lang.RuntimeException {
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,5,2");
                 if (var2 != null) {
-                  sl.field_u[5][2] = FullscreenStatusDialog.a(var2, 54);
+                  AchievementSubmission.field_u[5][2] = FullscreenStatusDialog.a(var2, 54);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,5,3");
                 if (null != var2) {
-                  sl.field_u[5][3] = FullscreenStatusDialog.a(var2, -119);
+                  AchievementSubmission.field_u[5][3] = FullscreenStatusDialog.a(var2, -119);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,5,4");
                 if (var2 != null) {
-                  sl.field_u[5][4] = FullscreenStatusDialog.a(var2, 7);
+                  AchievementSubmission.field_u[5][4] = FullscreenStatusDialog.a(var2, 7);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,5,5");
                 if (null != var2) {
-                  sl.field_u[5][5] = FullscreenStatusDialog.a(var2, -128);
+                  AchievementSubmission.field_u[5][5] = FullscreenStatusDialog.a(var2, -128);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,5,6");
                 if (null != var2) {
-                  sl.field_u[5][6] = FullscreenStatusDialog.a(var2, 80);
+                  AchievementSubmission.field_u[5][6] = FullscreenStatusDialog.a(var2, 80);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,5,7");
                 if (var2 != null) {
-                  sl.field_u[5][7] = FullscreenStatusDialog.a(var2, -119);
+                  AchievementSubmission.field_u[5][7] = FullscreenStatusDialog.a(var2, -119);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,5,8");
                 if (var2 != null) {
-                  sl.field_u[5][8] = FullscreenStatusDialog.a(var2, 7);
+                  AchievementSubmission.field_u[5][8] = FullscreenStatusDialog.a(var2, 7);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,6,0");
                 if (var2 != null) {
-                  sl.field_u[6][0] = FullscreenStatusDialog.a(var2, -126);
+                  AchievementSubmission.field_u[6][0] = FullscreenStatusDialog.a(var2, -126);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,6,1");
                 if (var2 != null) {
-                  sl.field_u[6][1] = FullscreenStatusDialog.a(var2, -128);
+                  AchievementSubmission.field_u[6][1] = FullscreenStatusDialog.a(var2, -128);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,6,2");
                 if (null != var2) {
-                  sl.field_u[6][2] = FullscreenStatusDialog.a(var2, -120);
+                  AchievementSubmission.field_u[6][2] = FullscreenStatusDialog.a(var2, -120);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,6,3");
                 if (var2 != null) {
-                  sl.field_u[6][3] = FullscreenStatusDialog.a(var2, 38);
+                  AchievementSubmission.field_u[6][3] = FullscreenStatusDialog.a(var2, 38);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,6,4");
                 if (null != var2) {
-                  sl.field_u[6][4] = FullscreenStatusDialog.a(var2, 94);
+                  AchievementSubmission.field_u[6][4] = FullscreenStatusDialog.a(var2, 94);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,6,5");
                 if (var2 != null) {
-                  sl.field_u[6][5] = FullscreenStatusDialog.a(var2, 120);
+                  AchievementSubmission.field_u[6][5] = FullscreenStatusDialog.a(var2, 120);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,6,6");
                 if (null != var2) {
-                  sl.field_u[6][6] = FullscreenStatusDialog.a(var2, 82);
+                  AchievementSubmission.field_u[6][6] = FullscreenStatusDialog.a(var2, 82);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,6,7");
                 if (var2 != null) {
-                  sl.field_u[6][7] = FullscreenStatusDialog.a(var2, -126);
+                  AchievementSubmission.field_u[6][7] = FullscreenStatusDialog.a(var2, -126);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,6,8");
                 if (null != var2) {
-                  sl.field_u[6][8] = FullscreenStatusDialog.a(var2, -126);
+                  AchievementSubmission.field_u[6][8] = FullscreenStatusDialog.a(var2, -126);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,6,9");
                 if (null != var2) {
-                  sl.field_u[6][9] = FullscreenStatusDialog.a(var2, -121);
+                  AchievementSubmission.field_u[6][9] = FullscreenStatusDialog.a(var2, -121);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,6,10");
                 if (var2 != null) {
-                  sl.field_u[6][10] = FullscreenStatusDialog.a(var2, -118);
+                  AchievementSubmission.field_u[6][10] = FullscreenStatusDialog.a(var2, -118);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,6,11");
                 if (var2 != null) {
-                  sl.field_u[6][11] = FullscreenStatusDialog.a(var2, -128);
+                  AchievementSubmission.field_u[6][11] = FullscreenStatusDialog.a(var2, -128);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,7,0");
                 if (null != var2) {
-                  sl.field_u[7][0] = FullscreenStatusDialog.a(var2, -123);
+                  AchievementSubmission.field_u[7][0] = FullscreenStatusDialog.a(var2, -123);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,7,1");
                 if (var2 != null) {
-                  sl.field_u[7][1] = FullscreenStatusDialog.a(var2, 29);
+                  AchievementSubmission.field_u[7][1] = FullscreenStatusDialog.a(var2, 29);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,7,2");
                 if (null != var2) {
-                  sl.field_u[7][2] = FullscreenStatusDialog.a(var2, 107);
+                  AchievementSubmission.field_u[7][2] = FullscreenStatusDialog.a(var2, 107);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,7,3");
                 if (var2 != null) {
-                  sl.field_u[7][3] = FullscreenStatusDialog.a(var2, -126);
+                  AchievementSubmission.field_u[7][3] = FullscreenStatusDialog.a(var2, -126);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,7,4");
                 if (var2 != null) {
-                  sl.field_u[7][4] = FullscreenStatusDialog.a(var2, 6);
+                  AchievementSubmission.field_u[7][4] = FullscreenStatusDialog.a(var2, 6);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,7,5");
                 if (null != var2) {
-                  sl.field_u[7][5] = FullscreenStatusDialog.a(var2, 87);
+                  AchievementSubmission.field_u[7][5] = FullscreenStatusDialog.a(var2, 87);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,7,6");
                 if (null != var2) {
-                  sl.field_u[7][6] = FullscreenStatusDialog.a(var2, 50);
+                  AchievementSubmission.field_u[7][6] = FullscreenStatusDialog.a(var2, 50);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,7,7");
                 if (var2 != null) {
-                  sl.field_u[7][7] = FullscreenStatusDialog.a(var2, 84);
+                  AchievementSubmission.field_u[7][7] = FullscreenStatusDialog.a(var2, 84);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,7,8");
                 if (null != var2) {
-                  sl.field_u[7][8] = FullscreenStatusDialog.a(var2, 42);
+                  AchievementSubmission.field_u[7][8] = FullscreenStatusDialog.a(var2, 42);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,8,0");
                 if (null != var2) {
-                  sl.field_u[8][0] = FullscreenStatusDialog.a(var2, -126);
+                  AchievementSubmission.field_u[8][0] = FullscreenStatusDialog.a(var2, -126);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,8,1");
                 if (var2 != null) {
-                  sl.field_u[8][1] = FullscreenStatusDialog.a(var2, -123);
+                  AchievementSubmission.field_u[8][1] = FullscreenStatusDialog.a(var2, -123);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,8,2");
                 if (null != var2) {
-                  sl.field_u[8][2] = FullscreenStatusDialog.a(var2, 110);
+                  AchievementSubmission.field_u[8][2] = FullscreenStatusDialog.a(var2, 110);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,8,3");
                 if (null != var2) {
-                  sl.field_u[8][3] = FullscreenStatusDialog.a(var2, 19);
+                  AchievementSubmission.field_u[8][3] = FullscreenStatusDialog.a(var2, 19);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,8,4");
                 if (null != var2) {
-                  sl.field_u[8][4] = FullscreenStatusDialog.a(var2, 27);
+                  AchievementSubmission.field_u[8][4] = FullscreenStatusDialog.a(var2, 27);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,8,5");
                 if (var2 != null) {
-                  sl.field_u[8][5] = FullscreenStatusDialog.a(var2, -118);
+                  AchievementSubmission.field_u[8][5] = FullscreenStatusDialog.a(var2, -118);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,8,6");
                 if (null != var2) {
-                  sl.field_u[8][6] = FullscreenStatusDialog.a(var2, -120);
+                  AchievementSubmission.field_u[8][6] = FullscreenStatusDialog.a(var2, -120);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,8,7");
                 if (var2 != null) {
-                  sl.field_u[8][7] = FullscreenStatusDialog.a(var2, -127);
+                  AchievementSubmission.field_u[8][7] = FullscreenStatusDialog.a(var2, -127);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,8,8");
                 if (null != var2) {
-                  sl.field_u[8][8] = FullscreenStatusDialog.a(var2, 82);
+                  AchievementSubmission.field_u[8][8] = FullscreenStatusDialog.a(var2, 82);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,8,9");
                 if (null != var2) {
-                  sl.field_u[8][9] = FullscreenStatusDialog.a(var2, 10);
+                  AchievementSubmission.field_u[8][9] = FullscreenStatusDialog.a(var2, 10);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,8,10");
                 if (null != var2) {
-                  sl.field_u[8][10] = FullscreenStatusDialog.a(var2, 99);
+                  AchievementSubmission.field_u[8][10] = FullscreenStatusDialog.a(var2, 99);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,9,0");
                 if (var2 != null) {
-                  sl.field_u[9][0] = FullscreenStatusDialog.a(var2, -125);
+                  AchievementSubmission.field_u[9][0] = FullscreenStatusDialog.a(var2, -125);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,9,1");
                 if (var2 != null) {
-                  sl.field_u[9][1] = FullscreenStatusDialog.a(var2, -122);
+                  AchievementSubmission.field_u[9][1] = FullscreenStatusDialog.a(var2, -122);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,9,2");
                 if (var2 != null) {
-                  sl.field_u[9][2] = FullscreenStatusDialog.a(var2, 18);
+                  AchievementSubmission.field_u[9][2] = FullscreenStatusDialog.a(var2, 18);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,9,3");
                 if (null != var2) {
-                  sl.field_u[9][3] = FullscreenStatusDialog.a(var2, 12);
+                  AchievementSubmission.field_u[9][3] = FullscreenStatusDialog.a(var2, 12);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,9,4");
                 if (var2 != null) {
-                  sl.field_u[9][4] = FullscreenStatusDialog.a(var2, -120);
+                  AchievementSubmission.field_u[9][4] = FullscreenStatusDialog.a(var2, -120);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,9,5");
                 if (var2 != null) {
-                  sl.field_u[9][5] = FullscreenStatusDialog.a(var2, -119);
+                  AchievementSubmission.field_u[9][5] = FullscreenStatusDialog.a(var2, -119);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,9,6");
                 if (null != var2) {
-                  sl.field_u[9][6] = FullscreenStatusDialog.a(var2, 49);
+                  AchievementSubmission.field_u[9][6] = FullscreenStatusDialog.a(var2, 49);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,10,0");
                 if (null != var2) {
-                  sl.field_u[10][0] = FullscreenStatusDialog.a(var2, 86);
+                  AchievementSubmission.field_u[10][0] = FullscreenStatusDialog.a(var2, 86);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,10,1");
                 if (null != var2) {
-                  sl.field_u[10][1] = FullscreenStatusDialog.a(var2, 106);
+                  AchievementSubmission.field_u[10][1] = FullscreenStatusDialog.a(var2, 106);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,10,2");
                 if (var2 != null) {
-                  sl.field_u[10][2] = FullscreenStatusDialog.a(var2, -124);
+                  AchievementSubmission.field_u[10][2] = FullscreenStatusDialog.a(var2, -124);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,10,3");
                 if (var2 != null) {
-                  sl.field_u[10][3] = FullscreenStatusDialog.a(var2, -10);
+                  AchievementSubmission.field_u[10][3] = FullscreenStatusDialog.a(var2, -10);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,10,4");
                 if (null != var2) {
-                  sl.field_u[10][4] = FullscreenStatusDialog.a(var2, 46);
+                  AchievementSubmission.field_u[10][4] = FullscreenStatusDialog.a(var2, 46);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,10,5");
                 if (var2 != null) {
-                  sl.field_u[10][5] = FullscreenStatusDialog.a(var2, -124);
+                  AchievementSubmission.field_u[10][5] = FullscreenStatusDialog.a(var2, -124);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,10,6");
                 if (null != var2) {
-                  sl.field_u[10][6] = FullscreenStatusDialog.a(var2, -118);
+                  AchievementSubmission.field_u[10][6] = FullscreenStatusDialog.a(var2, -118);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,10,7");
                 if (null != var2) {
-                  sl.field_u[10][7] = FullscreenStatusDialog.a(var2, 105);
+                  AchievementSubmission.field_u[10][7] = FullscreenStatusDialog.a(var2, 105);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,10,8");
                 if (var2 != null) {
-                  sl.field_u[10][8] = FullscreenStatusDialog.a(var2, -124);
+                  AchievementSubmission.field_u[10][8] = FullscreenStatusDialog.a(var2, -124);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,11,0");
                 if (null != var2) {
-                  sl.field_u[11][0] = FullscreenStatusDialog.a(var2, -126);
+                  AchievementSubmission.field_u[11][0] = FullscreenStatusDialog.a(var2, -126);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,11,1");
                 if (var2 != null) {
-                  sl.field_u[11][1] = FullscreenStatusDialog.a(var2, -120);
+                  AchievementSubmission.field_u[11][1] = FullscreenStatusDialog.a(var2, -120);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,11,2");
                 if (null != var2) {
-                  sl.field_u[11][2] = FullscreenStatusDialog.a(var2, 102);
+                  AchievementSubmission.field_u[11][2] = FullscreenStatusDialog.a(var2, 102);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,11,3");
                 if (null != var2) {
-                  sl.field_u[11][3] = FullscreenStatusDialog.a(var2, -118);
+                  AchievementSubmission.field_u[11][3] = FullscreenStatusDialog.a(var2, -118);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,11,4");
                 if (var2 != null) {
-                  sl.field_u[11][4] = FullscreenStatusDialog.a(var2, -127);
+                  AchievementSubmission.field_u[11][4] = FullscreenStatusDialog.a(var2, -127);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,11,5");
                 if (null != var2) {
-                  sl.field_u[11][5] = FullscreenStatusDialog.a(var2, 65);
+                  AchievementSubmission.field_u[11][5] = FullscreenStatusDialog.a(var2, 65);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,11,6");
                 if (var2 != null) {
-                  sl.field_u[11][6] = FullscreenStatusDialog.a(var2, -125);
+                  AchievementSubmission.field_u[11][6] = FullscreenStatusDialog.a(var2, -125);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,11,7");
                 if (var2 != null) {
-                  sl.field_u[11][7] = FullscreenStatusDialog.a(var2, 74);
+                  AchievementSubmission.field_u[11][7] = FullscreenStatusDialog.a(var2, 74);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,11,8");
                 if (var2 != null) {
-                  sl.field_u[11][8] = FullscreenStatusDialog.a(var2, -123);
+                  AchievementSubmission.field_u[11][8] = FullscreenStatusDialog.a(var2, -123);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,12,0");
                 if (null != var2) {
-                  sl.field_u[12][0] = FullscreenStatusDialog.a(var2, -128);
+                  AchievementSubmission.field_u[12][0] = FullscreenStatusDialog.a(var2, -128);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,12,1");
                 if (var2 != null) {
-                  sl.field_u[12][1] = FullscreenStatusDialog.a(var2, 106);
+                  AchievementSubmission.field_u[12][1] = FullscreenStatusDialog.a(var2, 106);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,12,2");
                 if (null != var2) {
-                  sl.field_u[12][2] = FullscreenStatusDialog.a(var2, -119);
+                  AchievementSubmission.field_u[12][2] = FullscreenStatusDialog.a(var2, -119);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,12,3");
                 if (null != var2) {
-                  sl.field_u[12][3] = FullscreenStatusDialog.a(var2, 108);
+                  AchievementSubmission.field_u[12][3] = FullscreenStatusDialog.a(var2, 108);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,12,4");
                 if (null != var2) {
-                  sl.field_u[12][4] = FullscreenStatusDialog.a(var2, 119);
+                  AchievementSubmission.field_u[12][4] = FullscreenStatusDialog.a(var2, 119);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,12,5");
                 if (null != var2) {
-                  sl.field_u[12][5] = FullscreenStatusDialog.a(var2, 18);
+                  AchievementSubmission.field_u[12][5] = FullscreenStatusDialog.a(var2, 18);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,12,6");
                 if (var2 != null) {
-                  sl.field_u[12][6] = FullscreenStatusDialog.a(var2, 50);
+                  AchievementSubmission.field_u[12][6] = FullscreenStatusDialog.a(var2, 50);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,13,0");
                 if (null != var2) {
-                  sl.field_u[13][0] = FullscreenStatusDialog.a(var2, -122);
+                  AchievementSubmission.field_u[13][0] = FullscreenStatusDialog.a(var2, -122);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,13,1");
                 if (var2 != null) {
-                  sl.field_u[13][1] = FullscreenStatusDialog.a(var2, 77);
+                  AchievementSubmission.field_u[13][1] = FullscreenStatusDialog.a(var2, 77);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,13,2");
                 if (null != var2) {
-                  sl.field_u[13][2] = FullscreenStatusDialog.a(var2, 102);
+                  AchievementSubmission.field_u[13][2] = FullscreenStatusDialog.a(var2, 102);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,13,3");
                 if (null != var2) {
-                  sl.field_u[13][3] = FullscreenStatusDialog.a(var2, -124);
+                  AchievementSubmission.field_u[13][3] = FullscreenStatusDialog.a(var2, -124);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,13,4");
                 if (null != var2) {
-                  sl.field_u[13][4] = FullscreenStatusDialog.a(var2, 73);
+                  AchievementSubmission.field_u[13][4] = FullscreenStatusDialog.a(var2, 73);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,13,5");
                 if (var2 != null) {
-                  sl.field_u[13][5] = FullscreenStatusDialog.a(var2, -122);
+                  AchievementSubmission.field_u[13][5] = FullscreenStatusDialog.a(var2, -122);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,13,6");
                 if (var2 != null) {
-                  sl.field_u[13][6] = FullscreenStatusDialog.a(var2, 49);
+                  AchievementSubmission.field_u[13][6] = FullscreenStatusDialog.a(var2, 49);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,14,0");
                 if (null != var2) {
-                  sl.field_u[14][0] = FullscreenStatusDialog.a(var2, 1);
+                  AchievementSubmission.field_u[14][0] = FullscreenStatusDialog.a(var2, 1);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,14,1");
                 if (null != var2) {
-                  sl.field_u[14][1] = FullscreenStatusDialog.a(var2, 18);
+                  AchievementSubmission.field_u[14][1] = FullscreenStatusDialog.a(var2, 18);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,14,2");
                 if (var2 != null) {
-                  sl.field_u[14][2] = FullscreenStatusDialog.a(var2, -122);
+                  AchievementSubmission.field_u[14][2] = FullscreenStatusDialog.a(var2, -122);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,14,3");
                 if (var2 != null) {
-                  sl.field_u[14][3] = FullscreenStatusDialog.a(var2, -118);
+                  AchievementSubmission.field_u[14][3] = FullscreenStatusDialog.a(var2, -118);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,14,4");
                 if (var2 != null) {
-                  sl.field_u[14][4] = FullscreenStatusDialog.a(var2, 122);
+                  AchievementSubmission.field_u[14][4] = FullscreenStatusDialog.a(var2, 122);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,14,5");
                 if (null != var2) {
-                  sl.field_u[14][5] = FullscreenStatusDialog.a(var2, -126);
+                  AchievementSubmission.field_u[14][5] = FullscreenStatusDialog.a(var2, -126);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathCauseCrushed");
                 if (var2 != null) {
@@ -1521,7 +1521,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialOre6,1,0");
                 if (null != var2) {
-                  af.field_n[1][0] = FullscreenStatusDialog.a(var2, 49);
+                  SavedDataReadRequest.field_n[1][0] = FullscreenStatusDialog.a(var2, 49);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialEyes,0,0");
                 if (null != var2) {
@@ -1561,7 +1561,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialFreezingWater,1,0");
                 if (null != var2) {
-                  jn.field_t[1][0] = FullscreenStatusDialog.a(var2, -126);
+                  RankingResponseHandler.field_t[1][0] = FullscreenStatusDialog.a(var2, -126);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialSnowMelting,1,0");
                 if (var2 != null) {
@@ -1793,7 +1793,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopGreaseProofSuit");
                 if (var2 != null) {
-                  jn.field_p = FullscreenStatusDialog.a(var2, -126);
+                  RankingResponseHandler.field_p = FullscreenStatusDialog.a(var2, -126);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopWoolyJumper");
                 if (var2 != null) {
@@ -1817,19 +1817,19 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopWelcome,0");
                 if (var2 != null) {
-                  ne.field_R[0] = FullscreenStatusDialog.a(var2, 124);
+                  MarkerSlider.field_R[0] = FullscreenStatusDialog.a(var2, 124);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopWelcome,1");
                 if (var2 != null) {
-                  ne.field_R[1] = FullscreenStatusDialog.a(var2, -120);
+                  MarkerSlider.field_R[1] = FullscreenStatusDialog.a(var2, -120);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "cost");
                 if (var2 != null) {
-                  af.field_r = FullscreenStatusDialog.a(var2, -127);
+                  SavedDataReadRequest.field_r = FullscreenStatusDialog.a(var2, -127);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "gold");
                 if (null != var2) {
-                  ne.field_M = FullscreenStatusDialog.a(var2, -128);
+                  MarkerSlider.field_M = FullscreenStatusDialog.a(var2, -128);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "pressSpace");
                 if (var2 != null) {
@@ -1991,7 +1991,7 @@ final class lg {
             stackIn_5_0 = null;
             return (PalettedBitmapFont) (stackIn_5_0);
           }
-          var2 = new PalettedBitmapFont(param0, bg.field_d, EmailLoginCredentials.field_e, qk.field_b, MusicPatchEnvelope.field_e, af.field_p, ClientException.field_b);
+          var2 = new PalettedBitmapFont(param0, bg.field_d, EmailLoginCredentials.field_e, qk.field_b, MusicPatchEnvelope.field_e, SavedDataReadRequest.field_p, ClientException.field_b);
           LoginCredentialKind.clearSpriteDecodeBuffers((byte) 70);
           stackIn_7_0 = var2;
           return stackIn_7_0;

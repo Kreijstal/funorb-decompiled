@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hb {
+final class QuickChatPhraseRepository {
     static volatile int field_b;
     private ResourceArchive field_d;
     static ResourceArchive field_e;
     private ResourceArchive field_a;
     private WeightedLruCache field_c;
 
-    final fc a(int param0, int param1) {
+    final QuickChatPhrase getQuickChatPhrase(int param0, int param1) {
         byte[] var4 = null;
-        fc var3 = (fc) (this.field_c.getCachedValueAndRefreshRecency((long)param1, (byte) 95));
+        QuickChatPhrase var3 = (QuickChatPhrase) (this.field_c.getCachedValueAndRefreshRecency((long)param1, (byte) 95));
         if (var3 != null) {
           return var3;
         }
@@ -19,18 +19,18 @@ final class hb {
         } else {
           var4 = this.field_a.getFile(false, 1, param1);
         }
-        var3 = new fc();
+        var3 = new QuickChatPhrase();
         if (var4 != null) {
-          var3.a(param0 + 7307, new PacketBuffer(var4));
+          var3.decodePhrase(param0 + 7307, new PacketBuffer(var4));
         }
         if (32768 <= param1) {
-          var3.g(60);
+          var3.markLinkedPhrasesGlobal(60);
         }
         this.field_c.putUnitWeightCacheValue(6565, (long)param1, var3);
         if (param0 == 25461) {
           return var3;
         }
-        return (fc) null;
+        return (QuickChatPhrase) null;
     }
 
     public static void clearStaticReferences(int param0) {
@@ -54,7 +54,7 @@ final class hb {
         return (Sprite) null;
     }
 
-    private hb() throws Throwable {
+    private QuickChatPhraseRepository() throws Throwable {
         throw new Error();
     }
 

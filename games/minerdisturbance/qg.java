@@ -5,7 +5,7 @@ import java.io.*;
 
 final class qg implements WidgetRenderer {
     static int[] field_n;
-    static dm field_d;
+    static ArchiveLoadProgress field_d;
     private int field_i;
     private int field_j;
     private int field_k;
@@ -147,7 +147,7 @@ final class qg implements WidgetRenderer {
             kj.field_a = new CipherPacketBuffer(param9);
             sn.field_c = new CipherPacketBuffer(param12);
             ProxySocketConnector.field_h = param6;
-            cm.field_q = param3;
+            AchievementPopupEntry.field_q = param3;
             NameSuggestionsPanel.field_L = param11;
             sj.field_c = param13;
             PrintMineValueAction.field_b = param0;

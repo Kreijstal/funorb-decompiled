@@ -166,12 +166,12 @@ class UiWidget extends IntrusiveNode {
     final static pf f(int param0) {
         String var1 = null;
         if (param0 == 0) {
-          var1 = fc.b((byte) 121);
+          var1 = QuickChatPhrase.b((byte) 121);
           if (var1 != null &&
             var1.indexOf('@') >= 0) {
             var1 = "";
           }
-          return new pf(fc.b((byte) 126), PcmOutputWorker.a((byte) -110));
+          return new pf(QuickChatPhrase.b((byte) 126), PcmOutputWorker.a((byte) -110));
         }
         return (pf) null;
     }

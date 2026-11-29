@@ -60,7 +60,7 @@ final class PcmOutputWorker implements Runnable {
             stackIn_6_0 = -1;
             return stackIn_6_0;
           }
-          if (GuestPlayConfirmationForm.field_Q == cm.field_p) {
+          if (GuestPlayConfirmationForm.field_Q == AchievementPopupEntry.field_p) {
             IsaacRandom.field_a = null;
             sn.field_c.position = 0;
             if (param5 != null) {
@@ -115,9 +115,9 @@ final class PcmOutputWorker implements Runnable {
               sn.field_c.backpatchByteLength(-1, sn.field_c.position - var9);
             }
             ArchiveSourceManager.a((byte) -114, -1);
-            GuestPlayConfirmationForm.field_Q = jn.field_r;
+            GuestPlayConfirmationForm.field_Q = RankingResponseHandler.field_r;
           }
-          if (GuestPlayConfirmationForm.field_Q == jn.field_r &&
+          if (GuestPlayConfirmationForm.field_Q == RankingResponseHandler.field_r &&
             IntrusiveDeque.a(0, 1)) {
             var9Lifetime1 = kj.field_a.readUnsignedByte((byte) -54);
             kj.field_a.position = 0;

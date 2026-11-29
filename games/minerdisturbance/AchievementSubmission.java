@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sl extends IntrusiveNode {
+final class AchievementSubmission extends IntrusiveNode {
     int field_p;
     static BitmapFont field_q;
     int field_o;
@@ -87,7 +87,7 @@ final class sl extends IntrusiveNode {
           var64 = new int[param4.field_g];
           var62 = fb.field_b;
           if (param0 != -1) {
-            sl.e(-76);
+            AchievementSubmission.e(-76);
           }
           var63 = sf.field_a;
           var61 = h.field_a;
@@ -235,7 +235,7 @@ final class sl extends IntrusiveNode {
         }
         if (param0 <= 91) {
           SoftwareMesh var2 = (SoftwareMesh) null;
-          sl.drawLitMeshFaces(24, -111, 101, 55, (SoftwareMesh) null, -25, -121, -35);
+          AchievementSubmission.drawLitMeshFaces(24, -111, 101, 55, (SoftwareMesh) null, -25, -121, -35);
         }
         return Bzip2State.field_v;
     }
@@ -255,7 +255,7 @@ final class sl extends IntrusiveNode {
         try {
           var4_long = 0L;
           if (param0 != 86) {
-            sl.e(78);
+            AchievementSubmission.e(78);
           }
           var6 = null;
           if (param1.indexOf('@') == -1) {
@@ -286,7 +286,7 @@ final class sl extends IntrusiveNode {
         }
     }
 
-    sl(int param0, int param1, int param2, int param3, int param4, int param5) {
+    AchievementSubmission(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_t = param2;
         this.field_s = param3;
         this.field_p = param1;

@@ -13,7 +13,7 @@ final class NamedRgbSpriteLoader {
         String stackIn_36_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (bi.a(0, param2)) {
+          if (bi.containsNonAsciiAlphanumeric(0, param2)) {
             return false;
           }
           if (nj.isRepeatedCharacterString(param2, (byte) 120)) {

@@ -23,9 +23,9 @@ final class dl {
     final static String formatUnlockedAchievementBits(byte param0) {
         if (param0 > -8) {
           field_a = (String) null;
-          return bi.a(sj.field_d, true);
+          return bi.formatHexWordArray(sj.field_d, true);
         }
-        return bi.a(sj.field_d, true);
+        return bi.formatHexWordArray(sj.field_d, true);
     }
 
     final static String readHuffmanCompressedText(PacketBuffer param0, int param1, int param2) {

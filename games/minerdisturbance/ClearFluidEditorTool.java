@@ -33,7 +33,7 @@ final class ClearFluidEditorTool implements MineEditorAction {
           var4 = ClientException.field_b[var2];
           var5 = new int[var3];
           for (var6 = 0; var3 > var6; var6++) {
-            var5[var6] = af.field_p[c.bitwiseAnd((int) var4[var6], 255)];
+            var5[var6] = SavedDataReadRequest.field_p[c.bitwiseAnd((int) var4[var6], 255)];
           }
           var1[var2] = new Sprite(pf.field_c, wd.field_a, bg.field_d[var2], EmailLoginCredentials.field_e[var2], qk.field_b[var2], MusicPatchEnvelope.field_e[var2], var5);
         }
@@ -54,7 +54,7 @@ final class ClearFluidEditorTool implements MineEditorAction {
         RuntimeException var3 = null;
         var4 = MinerDisturbance.field_ab;
         try {
-          if (af.field_u >= 10) {
+          if (SavedDataReadRequest.field_u >= 10) {
             if (UiWidget.j(-63)) {
               if (fh.field_b != 0) {
                 IsaacRandom.a(-752960408, param1);

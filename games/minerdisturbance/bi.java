@@ -7,7 +7,7 @@ final class bi extends IntrusiveNode {
     int field_o;
     static int field_q;
 
-    final static boolean a(boolean param0, boolean param1, CharSequence param2) {
+    final static boolean hasValidDisplayNameCharacters(boolean param0, boolean param1, CharSequence param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -43,7 +43,7 @@ final class bi extends IntrusiveNode {
         }
     }
 
-    final static boolean a(int param0, String param1) {
+    final static boolean containsNonAsciiAlphanumeric(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -56,7 +56,7 @@ final class bi extends IntrusiveNode {
         try {
           for (var2_int = param0; var2_int < param1.length(); var2_int++) {
             var3 = param1.charAt(var2_int);
-            if (!ra.a((byte) 121, (char) var3) &&
+            if (!ra.isAsciiLetter((byte) 121, (char) var3) &&
               !ArchiveIndex.isAsciiDigit((char) var3, (byte) -68)) {
               return true;
             }
@@ -81,9 +81,9 @@ final class bi extends IntrusiveNode {
         boolean stackIn_6_0 = false;
         if (param0 != -11) {
           var2 = (CharSequence) null;
-          bi.a(false, true, (CharSequence) null);
+          bi.hasValidDisplayNameCharacters(false, true, (CharSequence) null);
         }
-        stackIn_6_0 = (fh.field_b >= 10) && (13 <= af.field_u);
+        stackIn_6_0 = (fh.field_b >= 10) && (13 <= SavedDataReadRequest.field_u);
         return stackIn_6_0;
     }
 
@@ -91,7 +91,7 @@ final class bi extends IntrusiveNode {
         throw new Error();
     }
 
-    final static String a(int[] param0, boolean param1) {
+    final static String formatHexWordArray(int[] param0, boolean param1) {
         int var3 = 0;
         StringBuilder discarded$2 = null;
         StringBuilder discarded$3 = null;

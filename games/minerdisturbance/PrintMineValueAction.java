@@ -16,12 +16,12 @@ final class PrintMineValueAction implements MineEditorAction {
         }
         var1_ref = MidiPcmStream.field_O;
         synchronized (var1_ref) {
-          if (dn.field_w == BufferedSocket.field_d) {
+          if (MineDebrisParticle.field_w == BufferedSocket.field_d) {
             return false;
           }
-          lj.field_t = ContentTransitionDialog.field_ib[dn.field_w];
-          ud.field_c = hj.field_n[dn.field_w];
-          dn.field_w = 127 & 1 + dn.field_w;
+          lj.field_t = ContentTransitionDialog.field_ib[MineDebrisParticle.field_w];
+          ud.field_c = ArchiveLoadRequirement.field_n[MineDebrisParticle.field_w];
+          MineDebrisParticle.field_w = 127 & 1 + MineDebrisParticle.field_w;
           stackIn_7_0 = true;
         }
         return stackIn_7_0;

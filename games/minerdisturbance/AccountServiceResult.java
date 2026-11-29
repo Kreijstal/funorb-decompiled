@@ -33,23 +33,23 @@ final class AccountServiceResult {
     }
 
     final static void a(byte param0, boolean param1) {
-        ie.a(param1, false, 81);
+        MineDebrisParticles.a(param1, false, 81);
         if (param0 > -100) {
           AccountServiceResult.a(false);
         }
     }
 
-    final static void b(int param0) {
+    final static void flushDeferredAchievementSubmissions(int param0) {
         RuntimeException var1 = null;
         int var2 = 0;
-        sl var3 = null;
+        AchievementSubmission var3 = null;
         RuntimeException decompiledCaughtException = null;
         var2 = MinerDisturbance.field_ab;
         try {
-          var3 = (sl) (ArchiveProvider.field_c.beginForward(88));
+          var3 = (AchievementSubmission) (ArchiveProvider.field_c.beginForward(88));
           while (var3 != null) {
-            GuestPlayConfirmationForm.a(4, (byte) -90, var3);
-            var3 = (sl) (ArchiveProvider.field_c.nextForward((byte) 56));
+            GuestPlayConfirmationForm.queueAchievementSubmission(4, (byte) -90, var3);
+            var3 = (AchievementSubmission) (ArchiveProvider.field_c.nextForward((byte) 56));
           }
           if (param0 == 4) {
             return;
@@ -146,8 +146,8 @@ final class AccountServiceResult {
               HighscoreRequest.field_s = stackIn_9_0;
               rd.field_a = stackIn_9_0;
               ud.field_a = stackIn_9_0;
-              GuestPlayConfirmationForm.field_Q = cm.field_p;
-              ClearRockEditorTool.a(cm.field_q, sn.field_c, sj.field_c, ii.field_a, -80);
+              GuestPlayConfirmationForm.field_Q = AchievementPopupEntry.field_p;
+              ClearRockEditorTool.a(AchievementPopupEntry.field_q, sn.field_c, sj.field_c, ii.field_a, -80);
               ArchiveSourceManager.a((byte) 124, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

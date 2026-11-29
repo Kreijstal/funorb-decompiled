@@ -21,7 +21,7 @@ final class IntHashTable {
         if (param0 != 858) {
           field_d = -63;
         }
-        return hj.field_f;
+        return ArchiveLoadRequirement.field_f;
     }
 
     final static void a(boolean param0, String param1, int param2) {

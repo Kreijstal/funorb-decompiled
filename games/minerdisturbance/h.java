@@ -288,7 +288,7 @@ final class h {
         int var6 = 0;
         int[] var7 = null;
         byte[] var8 = null;
-        af var9 = null;
+        SavedDataReadRequest var9 = null;
         CipherPacketBuffer var10 = null;
         byte[] var11 = null;
         byte[] var12 = null;
@@ -301,7 +301,7 @@ final class h {
           }
           var2 = var10.readUnsignedByte((byte) -54);
           if (0 == var2) {
-            var9 = (af) (MineHintAndSpriteState.field_b.beginForward(108));
+            var9 = (SavedDataReadRequest) (MineHintAndSpriteState.field_b.beginForward(108));
             if (var9 == null) {
               si.a(-37);
               return;
@@ -342,7 +342,7 @@ final class h {
               var4_ref_hf.unlink(34);
               return;
             }
-            MidiPcmStream.a((Throwable) null, 1, "A1: " + hj.a((byte) 118));
+            MidiPcmStream.a((Throwable) null, 1, "A1: " + ArchiveLoadRequirement.a((byte) 118));
             si.a(-56);
           }
           return;

@@ -106,7 +106,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_6_0;
           }
           if (!param0.equals(this.field_l)) {
-            var3 = FullscreenFocusCanvas.a(param0, (byte) -128);
+            var3 = FullscreenFocusCanvas.getOrCreateEmailAvailabilityQuery(param0, (byte) -128);
             if (!var3.isComplete(0)) {
               stackIn_11_0 = RichTextLayout.field_o;
               return stackIn_11_0;

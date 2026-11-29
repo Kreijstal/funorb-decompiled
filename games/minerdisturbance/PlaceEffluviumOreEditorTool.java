@@ -52,7 +52,7 @@ final class PlaceEffluviumOreEditorTool implements MineEditorAction {
               JavaScriptBridge.evaluate(param1, "document.cookie=\"" + var6Lifetime4 + "\"", (byte) -106);
             } catch (Throwable throwable) {
             }
-            ie.a(param1, true);
+            MineDebrisParticles.a(param1, true);
           } catch (RuntimeException runtimeException) {
             throw lj.wrapClientException((Throwable) ((Object) runtimeException), "tk.D(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
           }

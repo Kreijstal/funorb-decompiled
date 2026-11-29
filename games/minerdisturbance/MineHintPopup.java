@@ -190,7 +190,7 @@ final class MineHintPopup extends IntrusiveNode {
                 }
                 if (param5) {
                   DecodedSpriteFrames.field_b[var23Lifetime2] = var27Lifetime1 >> MineMenuPage.field_d;
-                  dm.field_d[var23Lifetime2] = var28Lifetime1 >> MineMenuPage.field_d;
+                  ArchiveLoadProgress.field_d[var23Lifetime2] = var28Lifetime1 >> MineMenuPage.field_d;
                   TextLayout.field_d[var23Lifetime2] = var29Lifetime1;
                 }
                 var23Lifetime2++;
@@ -430,7 +430,7 @@ final class MineHintPopup extends IntrusiveNode {
           if (!d.field_b) {
             return;
           }
-          var2_int = ce.field_d.field_I + (ce.field_d.field_E - 2);
+          var2_int = MineAchievementMenu.field_d.field_I + (MineAchievementMenu.field_d.field_E - 2);
           if (350 + this.field_A > 470) {
           }
           if (this.field_D > 0 &&
@@ -558,8 +558,8 @@ final class MineHintPopup extends IntrusiveNode {
               } else {
                 var7 = 360;
               }
-              ce.field_d.drawParagraph(this.field_t[var13Lifetime1], -var7 + 360 + var10Lifetime2, var12Lifetime2 + var9Lifetime2 * var2_int + var11Lifetime2 - ce.field_d.field_I, var7, 480, 1, -1, 0, 0, var2_int);
-              var9Lifetime2 = var9Lifetime2 + ce.field_d.lineCount(this.field_t[var13Lifetime1], var7);
+              MineAchievementMenu.field_d.drawParagraph(this.field_t[var13Lifetime1], -var7 + 360 + var10Lifetime2, var12Lifetime2 + var9Lifetime2 * var2_int + var11Lifetime2 - MineAchievementMenu.field_d.field_I, var7, 480, 1, -1, 0, 0, var2_int);
+              var9Lifetime2 = var9Lifetime2 + MineAchievementMenu.field_d.lineCount(this.field_t[var13Lifetime1], var7);
               var13Lifetime1++;
               continue;
             }
@@ -600,16 +600,16 @@ final class MineHintPopup extends IntrusiveNode {
             }
           }
           if (this.field_B) {
-            ce.field_d.drawString(ByteStorage.field_b, var10Lifetime2, (1 + var9Lifetime2) * var2_int + var11Lifetime2 + var12Lifetime2, 1, -1);
+            MineAchievementMenu.field_d.drawString(ByteStorage.field_b, var10Lifetime2, (1 + var9Lifetime2) * var2_int + var11Lifetime2 + var12Lifetime2, 1, -1);
             if (var28 != 0) {
-              ce.field_d.drawString(CenterCameraOnMinerAction.field_a, var10Lifetime2, var12Lifetime2 + (var11Lifetime2 + var2_int * (var9Lifetime2 + 1)), 1, -1);
-              ce.field_d.drawRightAligned(qe.field_d, -15 + (var10Lifetime2 + var7 + var13Lifetime1), var11Lifetime2 - (-(var2_int * (var9Lifetime2 + 1)) - var12Lifetime2), 1, -1);
-              ce.field_d.drawRightAligned(Integer.toString(this.field_q / 100), var13Lifetime1 + (var7 + var10Lifetime2), var11Lifetime2 - (-(var2_int * (1 + var9Lifetime2)) - var12Lifetime2), 1, -1);
+              MineAchievementMenu.field_d.drawString(CenterCameraOnMinerAction.field_a, var10Lifetime2, var12Lifetime2 + (var11Lifetime2 + var2_int * (var9Lifetime2 + 1)), 1, -1);
+              MineAchievementMenu.field_d.drawRightAligned(qe.field_d, -15 + (var10Lifetime2 + var7 + var13Lifetime1), var11Lifetime2 - (-(var2_int * (var9Lifetime2 + 1)) - var12Lifetime2), 1, -1);
+              MineAchievementMenu.field_d.drawRightAligned(Integer.toString(this.field_q / 100), var13Lifetime1 + (var7 + var10Lifetime2), var11Lifetime2 - (-(var2_int * (1 + var9Lifetime2)) - var12Lifetime2), 1, -1);
             }
           } else {
-            ce.field_d.drawString(CenterCameraOnMinerAction.field_a, var10Lifetime2, var12Lifetime2 + (var11Lifetime2 + var2_int * (var9Lifetime2 + 1)), 1, -1);
-            ce.field_d.drawRightAligned(qe.field_d, -15 + (var10Lifetime2 + var7 + var13Lifetime1), var11Lifetime2 - (-(var2_int * (var9Lifetime2 + 1)) - var12Lifetime2), 1, -1);
-            ce.field_d.drawRightAligned(Integer.toString(this.field_q / 100), var13Lifetime1 + (var7 + var10Lifetime2), var11Lifetime2 - (-(var2_int * (1 + var9Lifetime2)) - var12Lifetime2), 1, -1);
+            MineAchievementMenu.field_d.drawString(CenterCameraOnMinerAction.field_a, var10Lifetime2, var12Lifetime2 + (var11Lifetime2 + var2_int * (var9Lifetime2 + 1)), 1, -1);
+            MineAchievementMenu.field_d.drawRightAligned(qe.field_d, -15 + (var10Lifetime2 + var7 + var13Lifetime1), var11Lifetime2 - (-(var2_int * (var9Lifetime2 + 1)) - var12Lifetime2), 1, -1);
+            MineAchievementMenu.field_d.drawRightAligned(Integer.toString(this.field_q / 100), var13Lifetime1 + (var7 + var10Lifetime2), var11Lifetime2 - (-(var2_int * (1 + var9Lifetime2)) - var12Lifetime2), 1, -1);
           }
           if (var8 != 0) {
             var14Lifetime1 = 0;
@@ -682,10 +682,10 @@ final class MineHintPopup extends IntrusiveNode {
           if (PasswordValidator.field_i[param0].length == 1) {
             this.field_t = PasswordValidator.field_i[param0][0];
             if (var10 != 0) {
-              this.field_t = PasswordValidator.field_i[param0][cm.field_o];
+              this.field_t = PasswordValidator.field_i[param0][AchievementPopupEntry.field_o];
             }
           } else {
-            this.field_t = PasswordValidator.field_i[param0][cm.field_o];
+            this.field_t = PasswordValidator.field_i[param0][AchievementPopupEntry.field_o];
           }
           if (null == this.field_t) {
             return;
@@ -696,7 +696,7 @@ final class MineHintPopup extends IntrusiveNode {
           this.field_s = param0;
           this.field_D = param1;
           this.field_B = param3;
-          var5_int = ce.field_d.field_I + (ce.field_d.field_E - 2);
+          var5_int = MineAchievementMenu.field_d.field_I + (MineAchievementMenu.field_d.field_E - 2);
           var6 = 360;
           if (this.field_s == 9 ||
             this.field_s == 2 ||
@@ -715,14 +715,14 @@ final class MineHintPopup extends IntrusiveNode {
                 var7 > 1) {
                 var6 = 320;
               }
-              this.field_A = this.field_A + ce.field_d.lineCount(this.field_t[var7], var6);
+              this.field_A = this.field_A + MineAchievementMenu.field_d.lineCount(this.field_t[var7], var6);
               var7++;
               continue;
             }
             break;
           }
           if (decompiledNaturalLoopExit0) {
-            this.field_A = this.field_A + ce.field_d.lineCount(SocketArchiveNetworkClient.field_v, var6);
+            this.field_A = this.field_A + MineAchievementMenu.field_d.lineCount(SocketArchiveNetworkClient.field_v, var6);
             this.field_A = this.field_A * var5_int;
             this.field_A = this.field_A + 10;
             if (this.field_B) {

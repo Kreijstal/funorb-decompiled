@@ -67,7 +67,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 this.var3 = 0;
             }
             void loadLoginLobbyAndChatText() throws java.lang.RuntimeException {
-                hb.field_e = param1;
+                QuickChatPhraseRepository.field_e = param1;
                 var2 = PasswordValidator.a(-127, "loginm3");
                 if (var2 != null) {
                   StripedProgressWidget.field_K = FullscreenStatusDialog.a(var2, -126);
@@ -1088,7 +1088,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(param0 - 9216, "justplay");
                 if (null != var2) {
-                  hj.field_a = FullscreenStatusDialog.a(var2, -121);
+                  ArchiveLoadRequirement.field_a = FullscreenStatusDialog.a(var2, -121);
                 }
                 var2 = PasswordValidator.a(param0 - 9362, "justplay_excl");
                 if (null != var2) {
@@ -1156,7 +1156,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(param0 - 9386, "retry");
                 if (var2 != null) {
-                  af.field_s = FullscreenStatusDialog.a(var2, 121);
+                  SavedDataReadRequest.field_s = FullscreenStatusDialog.a(var2, 121);
                 }
                 var2 = PasswordValidator.a(-119, "back");
                 if (null != var2) {
@@ -1564,7 +1564,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(22, "create_password_confirm_tooltip");
                 if (var2 != null) {
-                  sl.field_v = FullscreenStatusDialog.a(var2, 67);
+                  AchievementSubmission.field_v = FullscreenStatusDialog.a(var2, 67);
                 }
                 var2 = PasswordValidator.a(90, "create_email_tooltip");
                 if (null != var2) {
@@ -2065,7 +2065,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
             void loadMatchDisplayAndMembershipText() throws java.lang.RuntimeException {
                 var2 = PasswordValidator.a(-104, "off");
                 if (var2 != null) {
-                  ie.field_a = FullscreenStatusDialog.a(var2, -120);
+                  MineDebrisParticles.field_a = FullscreenStatusDialog.a(var2, -120);
                 }
                 var2 = PasswordValidator.a(75, "previous");
                 if (var2 != null) {
@@ -2593,19 +2593,19 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.a(param0 - 9386, "members_expansion_benefits,0");
                 if (null != var2) {
-                  af.field_o[0] = FullscreenStatusDialog.a(var2, -125);
+                  SavedDataReadRequest.field_o[0] = FullscreenStatusDialog.a(var2, -125);
                 }
                 var2 = PasswordValidator.a(param0 - 9221, "members_expansion_benefits,1");
                 if (var2 != null) {
-                  af.field_o[1] = FullscreenStatusDialog.a(var2, -118);
+                  SavedDataReadRequest.field_o[1] = FullscreenStatusDialog.a(var2, -118);
                 }
                 var2 = PasswordValidator.a(18, "members_expansion_benefits,2");
                 if (var2 != null) {
-                  af.field_o[2] = FullscreenStatusDialog.a(var2, 7);
+                  SavedDataReadRequest.field_o[2] = FullscreenStatusDialog.a(var2, 7);
                 }
                 var2 = PasswordValidator.a(57, "members_expansion_price_top");
                 if (null != var2) {
-                  dn.field_s = FullscreenStatusDialog.a(var2, param0 ^ -9302);
+                  MineDebrisParticle.field_s = FullscreenStatusDialog.a(var2, param0 ^ -9302);
                 }
                 var2 = PasswordValidator.a(-125, "members_expansion_price_bottom");
                 if (var2 != null) {
@@ -3053,7 +3053,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 if (null != var2) {
                   FullscreenStatusDialog.a(var2, 43);
                 }
-                hb.field_e = null;
+                QuickChatPhraseRepository.field_e = null;
             }
             void run() {
                 var3 = MinerDisturbance.field_ab;

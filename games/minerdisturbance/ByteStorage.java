@@ -12,7 +12,7 @@ abstract class ByteStorage {
         if (ValidatedTextField.field_X[param0]) {
           return true;
         }
-        if (!d.hasSeenMineHint(param0, cm.field_o, (byte) 68)) {
+        if (!d.hasSeenMineHint(param0, AchievementPopupEntry.field_o, (byte) 68)) {
           return false;
         }
         return true;

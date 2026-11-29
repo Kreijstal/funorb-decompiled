@@ -38,8 +38,8 @@ final class RadialSelectorWidget extends InteractiveWidget {
           while (PrintMineValueAction.b((byte) 76)) {
             mb.field_b.processKeyInput((byte) -65, lj.field_t, ud.field_c);
           }
-          if (dm.field_j != -1) {
-            var1_int = dm.field_j;
+          if (ArchiveLoadProgress.field_j != -1) {
+            var1_int = ArchiveLoadProgress.field_j;
             AlphaWidgetContainer.a(-1, 3);
             stackIn_10_0 = var1_int;
             return stackIn_10_0;

@@ -373,7 +373,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_P.field_n = DialogMessagePane.field_I;
         this.field_M.field_n = lg.field_b;
         this.field_J.field_n = UiWidget.field_C;
-        this.field_O.field_n = sl.field_v;
+        this.field_O.field_n = AchievementSubmission.field_v;
         this.field_Q.field_n = SocketArchiveNetworkClient.field_t;
         this.field_V.field_n = ig.field_a;
         this.field_I.setFieldValidator(new AccountNameAvailabilityValidator(this.field_I), 1048576);
@@ -402,7 +402,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(170, MidiPcmStream.field_E, var3, this.field_O, -100, DirectByteStorage.field_d));
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(170, SpriteState.field_w, var3, this.field_I, -100, PcmResampler.field_c));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(EmailLoginCredentials.field_j, this.field_Q, 170, var3, 105);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_v - 90, 25, this.field_V, true, -120 + this.field_v, 5, sl.field_q, 11579568, mc.field_x);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_v - 90, 25, this.field_V, true, -120 + this.field_v, 5, AchievementSubmission.field_q, 11579568, mc.field_x);
         this.addChild(-1, var4);
         var3 = var3 + var4.field_q;
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(FinishEditingAction.field_d, 0, 0, 0, 0, 16777215, -1, 0, 0, FinishEditingAction.field_d.field_I, -1, 2147483647, true);
@@ -491,7 +491,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
               var2 = 0;
             }
           }
-          for (var3 = 0; var3 < ne.field_K.length; var3++) {
+          for (var3 = 0; var3 < MarkerSlider.field_K.length; var3++) {
             var4 = IsaacRandom.field_m[var3];
             if (0 <= var4) {
               if (var4 == PlaceIceEditorTool.field_a.field_e) {
@@ -502,13 +502,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             } else {
               var5 = SoftwareMesh.field_K;
             }
-            var6 = ne.field_K[var3];
+            var6 = MarkerSlider.field_K[var3];
             if (ti.field_M == 2 &&
               var2 == 1) {
-              if (MouseWheelInput.field_g.length >= ce.field_c.length) {
+              if (MouseWheelInput.field_g.length >= MineAchievementMenu.field_c.length) {
                 stackIn_19_0 = MouseWheelInput.field_g.length;
               } else {
-                stackIn_19_0 = ce.field_c.length;
+                stackIn_19_0 = MineAchievementMenu.field_c.length;
               }
               var7 = stackIn_19_0;
               if (var3 >= 6 &&

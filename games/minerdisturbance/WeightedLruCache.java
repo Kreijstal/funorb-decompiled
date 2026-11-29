@@ -57,7 +57,7 @@ final class WeightedLruCache {
           var3 = (MineHintPopup) (LoginCredentialKind.field_c.beginForward(81));
           if (var3.hasFinishedEntering(param0 ^ 19)) {
             LoginCredentialKind.field_c.removeFirst(63854);
-            MusicPatch.recordMineHintAcknowledgement(-8, cm.field_o, var3.field_s);
+            MusicPatch.recordMineHintAcknowledgement(-8, AchievementPopupEntry.field_o, var3.field_s);
             var2 = 1;
           }
           var5 = (MineHintPopup) (LoginCredentialKind.field_c.beginForward(param0 + 92));
@@ -76,7 +76,7 @@ final class WeightedLruCache {
           if (var4.hasFinishedEntering(param0 - 19)) {
             DebouncedFieldValidator.field_b.removeFirst(63854);
             var2 = 1;
-            MusicPatch.recordMineHintAcknowledgement(109, cm.field_o, var4.field_s);
+            MusicPatch.recordMineHintAcknowledgement(109, AchievementPopupEntry.field_o, var4.field_s);
           }
           var1 = (MineHintPopup) (DebouncedFieldValidator.field_b.beginForward(96));
         }

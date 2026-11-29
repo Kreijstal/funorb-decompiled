@@ -43,7 +43,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             var3_int = param1.length;
             this.field_O = new String[var3_int];
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
-              this.field_O[var4_int] = dn.a((CharSequence) ((Object) param1[var4_int]), false).replace(' ', ' ');
+              this.field_O[var4_int] = MineDebrisParticle.formatBase37DisplayName((CharSequence) ((Object) param1[var4_int]), false).replace(' ', ' ');
             }
             var4 = new nc(FinishEditingAction.field_d, 0, 1);
             var5 = -58 % ((-20 - param0) / 54);

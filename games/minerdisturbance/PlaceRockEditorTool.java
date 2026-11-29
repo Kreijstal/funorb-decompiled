@@ -51,30 +51,30 @@ final class PlaceRockEditorTool implements MineEditorAction {
         ViewportSizingController.field_h = param1;
         var2 = param1;
         if (4 == var2) {
-          ne.playMineSound(3, param0 ^ 70);
+          MarkerSlider.playMineSound(3, param0 ^ 70);
         } else {
           if (var2 == 2) {
-            ne.playMineSound(7, -96);
+            MarkerSlider.playMineSound(7, -96);
           } else {
             if (var2 == 1) {
-              ne.playMineSound(6, param0 - 63);
+              MarkerSlider.playMineSound(6, param0 - 63);
             } else {
               if (var2 == 11) {
-                ne.playMineSound(6, param0 - 63);
+                MarkerSlider.playMineSound(6, param0 - 63);
               } else {
                 if (var2 == 7) {
                   ValidatedTextField.field_V = false;
-                  ne.playMineSound(4, -90);
+                  MarkerSlider.playMineSound(4, -90);
                 } else {
                   if (var2 == 10) {
                     ValidatedTextField.field_V = false;
-                    ne.playMineSound(4, -90);
+                    MarkerSlider.playMineSound(4, -90);
                   } else {
                     if (3 == var2) {
-                      ne.playMineSound(4, -90);
+                      MarkerSlider.playMineSound(4, -90);
                     } else {
                       if (12 == var2) {
-                        ne.playMineSound(4, -90);
+                        MarkerSlider.playMineSound(4, -90);
                       }
                     }
                   }
@@ -83,7 +83,7 @@ final class PlaceRockEditorTool implements MineEditorAction {
             }
           }
         }
-        cm.field_r = 0;
+        AchievementPopupEntry.field_r = 0;
         return;
     }
 

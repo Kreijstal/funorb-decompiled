@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ie {
+final class MineDebrisParticles {
     private IntrusiveDeque field_c;
     static String field_a;
     private Random field_d;
@@ -56,7 +56,7 @@ final class ie {
         }
     }
 
-    final void a(int param0, int param1, boolean param2, int param3, int param4) {
+    final void spawnDebrisBetweenPoints(int param0, int param1, boolean param2, int param3, int param4) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int var6;
@@ -67,15 +67,15 @@ final class ie {
           for (var6 = 0; var6 < 5; var6++) {
             fieldTemp$0 = this.field_b;
             this.field_b = this.field_b + 1;
-            this.field_c.addLast((byte) -126, new dn(fieldTemp$0, ValidatedTextField.a(32, -21937, this.field_d) + param4, param3 + ValidatedTextField.a(32, -21937, this.field_d), param1 + ValidatedTextField.a(32, -21937, this.field_d), param0 + ValidatedTextField.a(32, -21937, this.field_d)));
+            this.field_c.addLast((byte) -126, new MineDebrisParticle(fieldTemp$0, ValidatedTextField.a(32, -21937, this.field_d) + param4, param3 + ValidatedTextField.a(32, -21937, this.field_d), param1 + ValidatedTextField.a(32, -21937, this.field_d), param0 + ValidatedTextField.a(32, -21937, this.field_d)));
           }
           return;
         }
-        this.a((byte) 47);
+        this.drawDebrisParticles((byte) 47);
         for (var6Lifetime1 = 0; var6Lifetime1 < 5; var6Lifetime1++) {
           fieldTemp$1 = this.field_b;
           this.field_b = this.field_b + 1;
-          this.field_c.addLast((byte) -126, new dn(fieldTemp$1, ValidatedTextField.a(32, -21937, this.field_d) + param4, param3 + ValidatedTextField.a(32, -21937, this.field_d), param1 + ValidatedTextField.a(32, -21937, this.field_d), param0 + ValidatedTextField.a(32, -21937, this.field_d)));
+          this.field_c.addLast((byte) -126, new MineDebrisParticle(fieldTemp$1, ValidatedTextField.a(32, -21937, this.field_d) + param4, param3 + ValidatedTextField.a(32, -21937, this.field_d), param1 + ValidatedTextField.a(32, -21937, this.field_d), param0 + ValidatedTextField.a(32, -21937, this.field_d)));
         }
     }
 
@@ -85,27 +85,27 @@ final class ie {
         bb.a(19931, param0, (String) null, param1);
     }
 
-    final void a(int param0) {
+    final void updateDebrisParticles(int param0) {
         int var4 = MinerDisturbance.field_ab;
-        dn var5 = (dn) (this.field_c.beginForward(69));
+        MineDebrisParticle var5 = (MineDebrisParticle) (this.field_c.beginForward(69));
         while (var5 != null) {
-          if (var5.a((byte) -126)) {
+          if (var5.advanceAndCheckExpiry((byte) -126)) {
             var5.unlink(34);
           }
-          var5 = (dn) (this.field_c.nextForward((byte) 56));
+          var5 = (MineDebrisParticle) (this.field_c.nextForward((byte) 56));
         }
         int var3 = 21 % ((93 - param0) / 33);
     }
 
-    final void a(byte param0) {
+    final void drawDebrisParticles(byte param0) {
         int var3 = MinerDisturbance.field_ab;
-        dn var4 = (dn) (this.field_c.beginForward(84));
+        MineDebrisParticle var4 = (MineDebrisParticle) (this.field_c.beginForward(84));
         while (var4 != null) {
-          var4.a(110);
-          var4 = (dn) (this.field_c.nextForward((byte) 56));
+          var4.drawRotatedDebris(110);
+          var4 = (MineDebrisParticle) (this.field_c.nextForward((byte) 56));
         }
         if (param0 != -19) {
-          this.a((byte) 99);
+          this.drawDebrisParticles((byte) 99);
           return;
         }
     }
@@ -146,22 +146,22 @@ final class ie {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 != 5) {
           StringBuilder var2 = (StringBuilder) null;
-          ie.resizeBuilderWithPadding((StringBuilder) null, '@', 48, (byte) 21);
+          MineDebrisParticles.resizeBuilderWithPadding((StringBuilder) null, '@', 48, (byte) 21);
         }
     }
 
-    final void c(int param0) {
+    final void clearDebrisParticles(int param0) {
         this.field_c.clear((byte) 55);
         if (param0 != -29727) {
-          this.a((byte) -30);
+          this.drawDebrisParticles((byte) -30);
         }
     }
 
-    ie() {
+    MineDebrisParticles() {
         this.field_c = new IntrusiveDeque();
         this.field_d = new Random();
     }

@@ -13,8 +13,8 @@ final class qa {
         return sf.correctedCurrentTimeMillis((byte) -23) - PlaceSnowEditorTool.field_c;
     }
 
-    final static sl a(int param0, int param1, int param2, int param3, byte param4, int param5, int param6, int param7) {
-        sl var8 = new sl(param2, param6, param3, param0, param7, param1);
+    final static AchievementSubmission submitMineAchievement(int param0, int param1, int param2, int param3, byte param4, int param5, int param6, int param7) {
+        AchievementSubmission var8 = new AchievementSubmission(param2, param6, param3, param0, param7, param1);
         if (param4 == 56) {
           MineEditorShortcut.field_v.addLast((byte) -98, var8);
           CsvAndClientPacketSupport.a((byte) 5, var8, param5);

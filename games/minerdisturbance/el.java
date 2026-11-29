@@ -23,7 +23,7 @@ final class el {
         }
     }
 
-    final static Sprite a(int param0, int param1, ResourceArchive param2, int param3) {
+    final static Sprite loadFirstRgbSpriteById(int param0, int param1, ResourceArchive param2, int param3) {
         RuntimeException var4 = null;
         Object stackIn_4_0 = null;
         Sprite stackIn_6_0 = null;
@@ -36,7 +36,7 @@ final class el {
             el.a(115, 46);
           }
           if (Bzip2State.decodeSpriteSheetFromArchive(param0, param3 + 256, param1, param2)) {
-            stackIn_6_0 = ti.a(0);
+            stackIn_6_0 = ti.buildFirstDecodedRgbSprite(0);
             return stackIn_6_0;
           }
           stackIn_4_0 = null;

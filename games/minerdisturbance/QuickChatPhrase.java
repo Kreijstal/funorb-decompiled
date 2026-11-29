@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fc extends DualLinkNode {
+final class QuickChatPhrase extends DualLinkNode {
     private String[] field_w;
     int[] field_y;
     private int[][] field_v;
     private int[] field_x;
     static long field_u;
 
-    private final void a(int param0, byte param1, PacketBuffer param2) {
+    private final void decodePhraseField(int param0, byte param1, PacketBuffer param2) {
         int[] array$0 = null;
         int var8 = 0;
         RuntimeException stackIn_23_0 = null;
@@ -76,7 +76,7 @@ final class fc extends DualLinkNode {
     final static void a(boolean param0) {
         int var1 = 0;
         if (param0) {
-          fc.b((byte) -36);
+          QuickChatPhrase.b((byte) -36);
         }
         if (EmailLoginCredentials.field_f > 32) {
           var1 = EmailLoginCredentials.field_f % 32;
@@ -105,7 +105,7 @@ final class fc extends DualLinkNode {
         return ViewportSizingController.field_a;
     }
 
-    final String f(int param0) {
+    final String getPhrasePreviewText(int param0) {
         int var3 = 0;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -123,7 +123,7 @@ final class fc extends DualLinkNode {
         return var2.toString();
     }
 
-    final void a(int param0, PacketBuffer param1) {
+    final void decodePhrase(int param0, PacketBuffer param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -136,13 +136,13 @@ final class fc extends DualLinkNode {
           while (true) {
             var3_int = param1.readUnsignedByte((byte) -54);
             if (var3_int != 0) {
-              this.a(var3_int, (byte) 119, param1);
+              this.decodePhraseField(var3_int, (byte) 119, param1);
               continue;
             }
             break;
           }
           if (param0 != 32768) {
-            fc.b((byte) -29);
+            QuickChatPhrase.b((byte) -29);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -159,12 +159,12 @@ final class fc extends DualLinkNode {
         }
     }
 
-    final void g(int param0) {
+    final void markLinkedPhrasesGlobal(int param0) {
         int var2 = 0;
         int var3 = MinerDisturbance.field_ab;
         if (param0 != 60) {
           PacketBuffer var4 = (PacketBuffer) null;
-          this.a(80, (PacketBuffer) null);
+          this.decodePhrase(80, (PacketBuffer) null);
         }
         if (null != this.field_y) {
           for (var2 = 0; this.field_y.length > var2; var2++) {
@@ -173,9 +173,9 @@ final class fc extends DualLinkNode {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void setGameMusicVolume(int param0, byte param1) {
         if (param1 <= 35) {
-          fc.a(-84, (byte) 24);
+          QuickChatPhrase.setGameMusicVolume(-84, (byte) 24);
         }
         NetworkArchiveRequest.field_J = param0;
         if (null != km.field_a) {
@@ -186,7 +186,7 @@ final class fc extends DualLinkNode {
         }
     }
 
-    fc() {
+    QuickChatPhrase() {
     }
 
     static {

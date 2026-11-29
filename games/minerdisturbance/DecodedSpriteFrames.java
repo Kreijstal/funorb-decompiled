@@ -36,7 +36,7 @@ final class DecodedSpriteFrames {
             var10 = new int[var3];
             var22 = var10;
             for (var6 = 0; var6 < var3; var6++) {
-              var10[var6] = af.field_p[c.bitwiseAnd(255, (int) var21[var6])];
+              var10[var6] = SavedDataReadRequest.field_p[c.bitwiseAnd(255, (int) var21[var6])];
             }
             var1[var2] = new Sprite(pf.field_c, wd.field_a, bg.field_d[var2], EmailLoginCredentials.field_e[var2], qk.field_b[var2], MusicPatchEnvelope.field_e[var2], var22);
           } else {
@@ -48,7 +48,7 @@ final class DecodedSpriteFrames {
             var13 = var17;
             var6_ref_int__ = var13;
             for (var7 = 0; var3 > var7; var7++) {
-              var6_ref_int__[var7] = SpriteState.bitwiseOr(af.field_p[c.bitwiseAnd(255, (int) var21[var7])], c.bitwiseAnd(-16777216, var16[var7] << 24));
+              var6_ref_int__[var7] = SpriteState.bitwiseOr(SavedDataReadRequest.field_p[c.bitwiseAnd(255, (int) var21[var7])], c.bitwiseAnd(-16777216, var16[var7] << 24));
             }
             var1[var2] = (Sprite) ((Object) new ArgbSprite(pf.field_c, wd.field_a, bg.field_d[var2], EmailLoginCredentials.field_e[var2], qk.field_b[var2], MusicPatchEnvelope.field_e[var2], var17));
           }

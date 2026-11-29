@@ -15,7 +15,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         RuntimeException var2 = null;
         try {
           if (MidiPcmStream.field_O != null) {
-            hb.field_b = 0;
+            QuickChatPhraseRepository.field_b = 0;
             var2_int = param0.getKeyCode();
             if (0 <= var2_int &&
               d.field_d.length > var2_int) {
@@ -27,7 +27,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               var2_int >= 0) {
               FillGasEditorTool.field_b[MusicPatchNode.field_H] = ~var2_int;
               MusicPatchNode.field_H = 127 & 1 + MusicPatchNode.field_H;
-              if (dm.field_b == MusicPatchNode.field_H) {
+              if (ArchiveLoadProgress.field_b == MusicPatchNode.field_H) {
                 MusicPatchNode.field_H = -1;
               }
             }
@@ -107,9 +107,9 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             if (0 != var2_int && var2_int != 65535 &&
               FinishEditingAction.isSupportedCp1252KeyCharacter(93, (char) var2_int)) {
               var3 = 127 & 1 + MidiNoteMask.field_n;
-              if (var3 != dn.field_w) {
+              if (var3 != MineDebrisParticle.field_w) {
                 ContentTransitionDialog.field_ib[MidiNoteMask.field_n] = -1;
-                hj.field_n[MidiNoteMask.field_n] = (char)var2_int;
+                ArchiveLoadRequirement.field_n[MidiNoteMask.field_n] = (char)var2_int;
                 MidiNoteMask.field_n = var3;
               }
             }
@@ -133,7 +133,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           if (null == MidiPcmStream.field_O) {
             return;
           }
-          hb.field_b = 0;
+          QuickChatPhraseRepository.field_b = 0;
           var2_int = param0.getKeyCode();
           if (var2_int >= 0 &&
             d.field_d.length > var2_int) {
@@ -148,15 +148,15 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             var2_int >= 0) {
             FillGasEditorTool.field_b[MusicPatchNode.field_H] = var2_int;
             MusicPatchNode.field_H = 127 & MusicPatchNode.field_H + 1;
-            if (MusicPatchNode.field_H == dm.field_b) {
+            if (MusicPatchNode.field_H == ArchiveLoadProgress.field_b) {
               MusicPatchNode.field_H = -1;
             }
           }
           if (0 <= var2_int) {
             var3 = MidiNoteMask.field_n + 1 & 127;
-            if (var3 != dn.field_w) {
+            if (var3 != MineDebrisParticle.field_w) {
               ContentTransitionDialog.field_ib[MidiNoteMask.field_n] = var2_int;
-              hj.field_n[MidiNoteMask.field_n] = (char)0;
+              ArchiveLoadRequirement.field_n[MidiNoteMask.field_n] = (char)0;
               MidiNoteMask.field_n = var3;
             }
           }

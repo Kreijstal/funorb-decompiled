@@ -26,9 +26,9 @@ final class ge {
           if (param2) {
             for (var3_int = 0; var3_int < 25; var3_int++) {
               if (MineFluidGrid.field_l[var3_int] == param0 &&
-                null != dn.field_t[var3_int]) {
-                kf.a(dn.field_t[var3_int], (byte) -114);
-                dn.field_t[var3_int] = null;
+                null != MineDebrisParticle.field_t[var3_int]) {
+                kf.a(MineDebrisParticle.field_t[var3_int], (byte) -114);
+                MineDebrisParticle.field_t[var3_int] = null;
                 return;
               }
             }
@@ -80,7 +80,7 @@ final class ge {
           if (param1 != -569) {
             field_d = (String) null;
           }
-          var2 = new CoverageBitmapFont(param0, bg.field_d, EmailLoginCredentials.field_e, qk.field_b, MusicPatchEnvelope.field_e, af.field_p, ClientException.field_b);
+          var2 = new CoverageBitmapFont(param0, bg.field_d, EmailLoginCredentials.field_e, qk.field_b, MusicPatchEnvelope.field_e, SavedDataReadRequest.field_p, ClientException.field_b);
           LoginCredentialKind.clearSpriteDecodeBuffers((byte) -111);
           stackIn_6_0 = var2;
           return stackIn_6_0;

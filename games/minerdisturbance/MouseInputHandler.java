@@ -336,11 +336,11 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         var2 = MinerDisturbance.field_ab;
         try {
           for (var1_int = 0; var1_int < 25; var1_int++) {
-            if (dn.field_t[var1_int] != null) {
-              if (dn.field_t[var1_int].isSamplePositionOutOfRange()) {
-                dn.field_t[var1_int] = null;
+            if (MineDebrisParticle.field_t[var1_int] != null) {
+              if (MineDebrisParticle.field_t[var1_int].isSamplePositionOutOfRange()) {
+                MineDebrisParticle.field_t[var1_int] = null;
               } else {
-                TextLineMetrics.registerSoundEffectStream(1963987425, dn.field_t[var1_int]);
+                TextLineMetrics.registerSoundEffectStream(1963987425, MineDebrisParticle.field_t[var1_int]);
               }
             }
             if (gl.field_u[var1_int] != null) {

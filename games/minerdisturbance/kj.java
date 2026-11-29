@@ -41,7 +41,7 @@ final class kj {
           for (var2 = 0; var2 < 35; var2++) {
             ValidatedTextField.field_X[var2] = false;
           }
-          jn.a(0);
+          RankingResponseHandler.resetMineHintHistory(0);
           ja.field_u = 150;
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "kj.B(" + param0 + ')');

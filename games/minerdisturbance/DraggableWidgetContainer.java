@@ -34,14 +34,14 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           if (param0 > -88) {
             return;
           }
-          var2 = (sa) (hj.field_b.beginForward(61));
+          var2 = (sa) (ArchiveLoadRequirement.field_b.beginForward(61));
           while (var2 != null) {
             if (var2.field_p.isLinked(123)) {
               var2.field_n.setVolume(EmailLoginCredentials.field_f * var2.field_q + 128 >> 8);
             } else {
               var2.unlink(34);
             }
-            var2 = (sa) (hj.field_b.nextForward((byte) 56));
+            var2 = (sa) (ArchiveLoadRequirement.field_b.nextForward((byte) 56));
           }
           if (GameAppletShell.field_c == null) {
             return;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jn extends IntrusiveNode {
+final class RankingResponseHandler extends IntrusiveNode {
     byte[] field_s;
     long field_o;
     static ae field_r;
@@ -10,7 +10,7 @@ final class jn extends IntrusiveNode {
     static String field_p;
     static String[][] field_t;
 
-    final static void a(int param0) {
+    final static void resetMineHintHistory(int param0) {
         PlaceMythEditorTool.field_c = new MineHintHistory();
         if (null == GrowableIntArray.field_j) {
           return;
@@ -22,7 +22,7 @@ final class jn extends IntrusiveNode {
         SpriteFrameLoader.saveMineHintHistory(-30833);
     }
 
-    final static void a(byte param0) {
+    final static void handleRankingResponse(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -78,7 +78,7 @@ final class jn extends IntrusiveNode {
                 WhirlpoolHasher.a(fl.field_c, PlaceEffluviumOreEditorTool.field_h, var6_intLifetime1, true, ah.field_b, ArchiveProvider.field_b);
               }
             }
-            si.a(var5, -14391);
+            si.sortRankingRows(var5, -14391);
             var6 = new String[2][var5];
             var18 = new int[2][4 * var5];
             var8 = fb.field_c;
@@ -129,7 +129,7 @@ final class jn extends IntrusiveNode {
         }
     }
 
-    final static Sprite a(String param0, int param1, String param2, ResourceArchive param3) {
+    final static Sprite loadNamedRgbSprite(String param0, int param1, String param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -146,11 +146,11 @@ final class jn extends IntrusiveNode {
         try {
           if (param1 != -29553) {
             var6 = (ResourceArchive) null;
-            jn.a((String) null, -42, (String) null, (ResourceArchive) null);
+            RankingResponseHandler.loadNamedRgbSprite((String) null, -42, (String) null, (ResourceArchive) null);
           }
           var4_int = param3.getGroupIdByName(-118, param2);
           var5 = param3.getFileIdByName(param0, var4_int, param1 ^ 29451);
-          stackIn_3_0 = el.a(var5, var4_int, param3, 2);
+          stackIn_3_0 = el.loadFirstRgbSpriteById(var5, var4_int, param3, 2);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -185,7 +185,7 @@ final class jn extends IntrusiveNode {
         field_t = (String[][]) null;
     }
 
-    jn(long param0, int param1, byte[] param2) {
+    RankingResponseHandler(long param0, int param1, byte[] param2) {
         try {
           this.field_s = param2;
           this.field_o = param0;

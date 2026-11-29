@@ -98,7 +98,7 @@ final class MembershipExpansionPanel {
           ArchiveProvider.a(var5, 127);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, var5.field_y, var5.field_C / 2, 16180917, 16306250);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, var5.field_C / 2, var5.field_y, var5.field_C, 16306250, 15568919);
-          var6 = dn.field_s;
+          var6 = MineDebrisParticle.field_s;
           var7 = sn.field_e;
           this.a((byte) 116, 0.5f, var5, var13, DualLinkNode.field_r, -16, var5.field_y, var6, var5.field_C, 0);
           this.a((byte) 113, 0.5f, var5, var13, DualLinkNode.field_r, 20, var5.field_y, var7, var5.field_C, 0);
@@ -281,7 +281,7 @@ final class MembershipExpansionPanel {
           AccountCreationResultPanel.field_xb.tryLoadGroupByName(false, "arialish12") &&
           AccountCreationResultPanel.field_xb.tryLoadGroupByName(false, "pump32")) {
           RegistrationAgreementPane.field_K = SoftwareMesh.loadNamedIndexedSprite("members_expansion_screen", wk.field_c, "frame", (byte) -77);
-          ah.field_d = jn.a("arrow", -29553, "members_expansion_screen", wk.field_c);
+          ah.field_d = RankingResponseHandler.loadNamedRgbSprite("arrow", -29553, "members_expansion_screen", wk.field_c);
           MineDepthProfile.field_m = rd.loadNamedBinaryBitmapFont("arialish12", -102, AccountCreationResultPanel.field_xb, wk.field_c, "");
           DualLinkNode.field_r = EmailLoginCredentials.loadNamedCoverageBitmapFont(AccountCreationResultPanel.field_xb, (byte) 125, "pump32", "", wk.field_c);
           DisplaySupport.field_c = bb.a("benefit_orbs", wk.field_c, -115, "members_expansion_screen");
@@ -327,9 +327,9 @@ final class MembershipExpansionPanel {
         this.field_a.draw(16, 302);
         MineDepthProfile.field_m.drawParagraph(this.field_j[this.field_s], 9, 257, 622, 33, 16754688, -1, 1, 1, 0);
         DisplaySupport.field_c.draw(30, 330);
-        MineDepthProfile.field_m.drawParagraph(af.field_o[0], 17, 428, 111, 35, 16754688, -1, 1, 1, 0);
-        MineDepthProfile.field_m.drawParagraph(af.field_o[1], 138, 428, 111, 35, 16754688, -1, 1, 1, 0);
-        MineDepthProfile.field_m.drawParagraph(af.field_o[2], 259, 428, 111, 35, 16754688, -1, 1, 1, 0);
+        MineDepthProfile.field_m.drawParagraph(SavedDataReadRequest.field_o[0], 17, 428, 111, 35, 16754688, -1, 1, 1, 0);
+        MineDepthProfile.field_m.drawParagraph(SavedDataReadRequest.field_o[1], 138, 428, 111, 35, 16754688, -1, 1, 1, 0);
+        MineDepthProfile.field_m.drawParagraph(SavedDataReadRequest.field_o[2], 259, 428, 111, 35, 16754688, -1, 1, 1, 0);
         ClientException.field_f.draw(508 + (127 - ClientException.field_f.field_x) / 2, 315);
         if (0 == this.field_c.field_e) {
           PcmResampler.field_g[0].draw(508, 299);
@@ -505,7 +505,7 @@ final class MembershipExpansionPanel {
         int var4Lifetime1;
         var6 = MinerDisturbance.field_ab;
         this.field_f = this.field_f + 65536;
-        while (ce.a(4316, this.field_f, IntrusiveNodeHashTable.field_d) >= 65536) {
+        while (MineAchievementMenu.multiplyFixedPoint16(4316, this.field_f, IntrusiveNodeHashTable.field_d) >= 65536) {
           this.field_t = this.field_t + 1;
           this.field_f = this.field_f - IntrusiveNodeHashTable.field_d;
         }

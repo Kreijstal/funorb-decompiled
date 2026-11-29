@@ -10,7 +10,7 @@ final class MineHintAndSpriteState {
     final static void queueMineHintIfEligible(boolean param0, int param1, int param2, int param3) {
         int var5;
         var5 = MinerDisturbance.field_ab;
-        if (!MineHintHistory.field_b[param1][cm.field_o]) {
+        if (!MineHintHistory.field_b[param1][AchievementPopupEntry.field_o]) {
           return;
         }
         if (!param0) {
@@ -19,7 +19,7 @@ final class MineHintAndSpriteState {
         if (!ValidatedTextField.field_X[param1] &&
           ValidatedTextField.field_V &&
           sc.field_b &&
-          !d.hasSeenMineHint(param1, cm.field_o, (byte) 68)) {
+          !d.hasSeenMineHint(param1, AchievementPopupEntry.field_o, (byte) 68)) {
           boolean decompiledFrameRemainder0 = true;
           if (0 <= param3 &&
             param2 >= 0 &&

@@ -463,7 +463,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
         try {
           PlaceEffluviumOreEditorTool.writeAppletSessionCookie("", param1, (byte) -3);
-          ne.reloadAppletPage(param1, 30433);
+          MarkerSlider.reloadAppletPage(param1, 30433);
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "kn.SB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

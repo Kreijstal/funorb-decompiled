@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dn extends IntrusiveNode {
+final class MineDebrisParticle extends IntrusiveNode {
     static String field_s;
     static String field_n;
     static int field_w;
@@ -13,7 +13,7 @@ final class dn extends IntrusiveNode {
     static RawPcmStream[] field_t;
     private int field_p;
 
-    final boolean a(byte param0) {
+    final boolean advanceAndCheckExpiry(byte param0) {
         int var2;
         int var3;
         int var2Lifetime1;
@@ -69,7 +69,7 @@ final class dn extends IntrusiveNode {
         return true;
     }
 
-    final static String a(CharSequence param0, boolean param1) {
+    final static String formatBase37DisplayName(CharSequence param0, boolean param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         String stackIn_6_0 = null;
@@ -114,7 +114,7 @@ final class dn extends IntrusiveNode {
         field_n = null;
     }
 
-    final static void a(ResourceArchive param0, byte param1) {
+    final static void loadFinalFrameArtwork(ResourceArchive param0, byte param1) {
         Sprite var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -155,7 +155,7 @@ final class dn extends IntrusiveNode {
         }
     }
 
-    final void a(int param0) {
+    final void drawRotatedDebris(int param0) {
         int var2 = -ToggleEndGameScreenAction.field_c + (this.field_p >> 4);
         int var3 = 56 % ((param0 - 21) / 42);
         int var4 = -ClientException.field_d + (this.field_o >> 4);
@@ -179,7 +179,7 @@ final class dn extends IntrusiveNode {
         try {
           if (param6 != -14543) {
             var9 = (String) null;
-            dn.a((String) null, true, -124, (String) null, (String) null, -122, 43);
+            MineDebrisParticle.a((String) null, true, -124, (String) null, (String) null, -122, 43);
           }
           var7 = new pf(param3);
           var8 = new pf(param0);
@@ -211,7 +211,7 @@ final class dn extends IntrusiveNode {
         }
     }
 
-    dn(int param0, int param1, int param2, int param3, int param4) {
+    MineDebrisParticle(int param0, int param1, int param2, int param3, int param4) {
         this.field_o = param2 << 4;
         this.field_v = param4 - param2 << 4;
         this.field_q = param0;

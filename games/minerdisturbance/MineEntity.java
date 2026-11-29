@@ -322,9 +322,9 @@ final class MineEntity {
                 PlaceWalrusEditorTool.field_d[4 + this.field_g].draw(-16 + var2_int, var3);
               } else {
                 if (this.field_b < 250) {
-                  ne.field_O[this.field_b * 5 / 250].draw(var2_int, var3);
+                  MarkerSlider.field_O[this.field_b * 5 / 250].draw(var2_int, var3);
                 } else {
-                  ne.field_O[4].draw(var2_int, var3);
+                  MarkerSlider.field_O[4].draw(var2_int, var3);
                 }
               }
             } else {
@@ -620,11 +620,11 @@ final class MineEntity {
           if (this.field_l > 32) {
             if (var2_int != 0 &&
               !this.field_e) {
-              ne.playMineSound(44, 58);
+              MarkerSlider.playMineSound(44, 58);
             } else {
               if (var2_int == 0 &&
                 this.field_e) {
-                ne.playMineSound(45, 69);
+                MarkerSlider.playMineSound(45, 69);
               }
             }
             this.field_l = 0;
@@ -1075,7 +1075,7 @@ final class MineEntity {
               var2_int = 1;
             }
           }
-          var3Lifetime1 = ne.getGameScoreMultiplier(false);
+          var3Lifetime1 = MarkerSlider.getGameScoreMultiplier(false);
           if ((this.isGemstone((byte) 122) ||
             this.field_h >= 12) && this.field_h < 15) {
             if (12 <= this.field_h &&
@@ -1097,7 +1097,7 @@ final class MineEntity {
                   fn.unlockMineAchievement(9, 246, 3);
                 }
                 this.field_h = 4;
-                stackIn_196_0 = (cm.field_o != 1) ? 0 : 1;
+                stackIn_196_0 = (AchievementPopupEntry.field_o != 1) ? 0 : 1;
                 var4Lifetime1Lifetime1 = stackIn_196_0;
                 for (var5Lifetime8 = 0; var5Lifetime8 < 21; var5Lifetime8++) {
                   if ((var4Lifetime1Lifetime1 != 0 ||
@@ -1124,41 +1124,41 @@ final class MineEntity {
               }
               var4Lifetime1Lifetime1 = 0;
               if (0 == this.field_h) {
-                ne.playMineSound(12, 91);
+                MarkerSlider.playMineSound(12, 91);
                 var4Lifetime1Lifetime1 = var3Lifetime1 * 100;
               }
               if (this.field_h == 1) {
                 var4Lifetime1Lifetime1 = 250 * var3Lifetime1;
-                ne.playMineSound(13, -124);
+                MarkerSlider.playMineSound(13, -124);
               }
               if (2 == this.field_h) {
                 var4Lifetime1Lifetime1 = 500 * var3Lifetime1;
-                ne.playMineSound(14, -77);
+                MarkerSlider.playMineSound(14, -77);
               }
               if (this.field_h == 3) {
-                ne.playMineSound(15, 98);
+                MarkerSlider.playMineSound(15, 98);
                 var4Lifetime1Lifetime1 = var3Lifetime1 * 750;
               }
               if (this.field_h == 4) {
                 var4Lifetime1Lifetime1 = var3Lifetime1 * 2500;
-                ne.playMineSound(16, -69);
+                MarkerSlider.playMineSound(16, -69);
               }
               if (this.field_h == 5) {
-                ne.playMineSound(61, -69);
+                MarkerSlider.playMineSound(61, -69);
                 var4Lifetime1Lifetime1 = var3Lifetime1 * 1000;
               }
               if (ValidatedTextField.field_V) {
                 if (MineEditorShortcut.field_s > 0) {
                   eb.field_b = eb.field_b + var4Lifetime1Lifetime1;
                   if (eb.field_b > 100000 &&
-                    cm.field_o == 1) {
+                    AchievementPopupEntry.field_o == 1) {
                     fn.unlockMineAchievement(19, 236, 3);
                   }
                 }
                 if (!LoginCredentials.field_c) {
                   eb.field_e = eb.field_e + var4Lifetime1Lifetime1;
                   if (eb.field_e > 100000 &&
-                    1 == cm.field_o) {
+                    1 == AchievementPopupEntry.field_o) {
                     fn.unlockMineAchievement(21, 234, 3);
                   }
                 }
@@ -1256,7 +1256,7 @@ final class MineEntity {
                 var5Lifetime1 = stackIn_246_0;
                 if (this.field_l > 32) {
                   if (var5Lifetime1 != 0) {
-                    ne.playMineSound(BufferedSocket.a((byte) -73, 4) + 37, -96);
+                    MarkerSlider.playMineSound(BufferedSocket.a((byte) -73, 4) + 37, -96);
                   }
                   this.field_l = -10;
                 }
@@ -1363,7 +1363,7 @@ final class MineEntity {
                         MidiPcmStream.field_X = MidiPcmStream.field_X + var15;
                       }
                     }
-                    ne.playMineSound(BufferedSocket.a((byte) -73, 4) + 37, 122);
+                    MarkerSlider.playMineSound(BufferedSocket.a((byte) -73, 4) + 37, 122);
                     stackIn_320_0 = null;
                     return (MineEntity) (stackIn_320_0);
                   }
@@ -1429,7 +1429,7 @@ final class MineEntity {
             }
             if (0 == this.field_g &&
               this.field_b > 250) {
-              ne.playMineSound(8, -74);
+              MarkerSlider.playMineSound(8, -74);
               MouseWheelInput.field_b = true;
               if (this.field_h == 16) {
                 this.field_h = 6;
@@ -1581,7 +1581,7 @@ final class MineEntity {
                   }
                 }
               }
-              if (1 == cm.field_o) {
+              if (1 == AchievementPopupEntry.field_o) {
                 for (var9Lifetime1Lifetime1 = var5Lifetime2Lifetime1; var6Lifetime2Lifetime1 > var9Lifetime1Lifetime1; var9Lifetime1Lifetime1++) {
                   for (var10Lifetime1Lifetime1 = var7Lifetime2Lifetime1; var10Lifetime1Lifetime1 < var8Lifetime1Lifetime1; var10Lifetime1Lifetime1++) {
                     if (!MineTile.field_O.hasOilAtSubtile(var9Lifetime1Lifetime1, var10Lifetime1Lifetime1, (byte) 61)) {
@@ -1607,7 +1607,7 @@ final class MineEntity {
             this.field_b = this.field_b + 1;
             if (this.field_g == 0 &&
               this.field_b > 250) {
-              ne.playMineSound(8, 109);
+              MarkerSlider.playMineSound(8, 109);
               this.field_b = 0;
               this.field_g = 1;
               var4Lifetime4 = 2;
@@ -1642,7 +1642,7 @@ final class MineEntity {
             this.field_b = this.field_b + 1;
             if (0 == this.field_g &&
               this.field_b > 250) {
-              ne.playMineSound(8, -115);
+              MarkerSlider.playMineSound(8, -115);
               this.field_g = 1;
               this.field_b = 0;
               var4Lifetime5 = 2;
@@ -1678,7 +1678,7 @@ final class MineEntity {
             this.field_b = this.field_b + 1;
             if (this.field_g == 0 &&
               this.field_b > 250) {
-              ne.playMineSound(8, 120);
+              MarkerSlider.playMineSound(8, 120);
               this.field_g = 1;
               this.field_b = 0;
               var4Lifetime6 = 2;
@@ -1718,7 +1718,7 @@ final class MineEntity {
             this.field_b = this.field_b + 1;
             if (this.field_g == 0 &&
               this.field_b > 250) {
-              ne.playMineSound(33, -69);
+              MarkerSlider.playMineSound(33, -69);
               this.field_g = 1;
               this.field_b = 0;
               var4Lifetime7 = NanoFrameTimer.field_k - this.field_n;

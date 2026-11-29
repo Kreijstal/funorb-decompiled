@@ -26,7 +26,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             field_L = (String) null;
           }
           param0 = ValidatedTextField.replaceCharacter('_', (byte) 75, param0, "");
-          var3 = PlaceIronOreEditorTool.a(param0, 0);
+          var3 = PlaceIronOreEditorTool.reverseString(param0, 0);
           stackIn_7_0 = (param1.indexOf(param0) != -1) || (param1.indexOf(var3) != -1);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -145,8 +145,8 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         try {
           var2 = new IntrusiveDeque();
           while (param0.payload.length > param0.position) {
-            var3_int = af.a(param0, var2, -113);
-            if (!ne.a(var3_int, SocketArchiveNetworkClient.field_q, param0, (byte) -87)) {
+            var3_int = SavedDataReadRequest.readDelimitedField(param0, var2, -113);
+            if (!MarkerSlider.matchesDelimiterAtBufferedPosition(var3_int, SocketArchiveNetworkClient.field_q, param0, (byte) -87)) {
               continue;
             }
             param0.position = param0.position + (SocketArchiveNetworkClient.field_q.length - 1);
@@ -213,7 +213,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_N = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(sl.field_q, 0, 0, 0, 0, 16777215, -1, 3, 0, FinishEditingAction.field_d.field_I, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(AchievementSubmission.field_q, 0, 0, 0, 0, 16777215, -1, 3, 0, FinishEditingAction.field_d.field_I, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(BufferedRandomAccessFile.field_l, var1, (WidgetEventListener) null);
         this.field_P = new InteractiveWidget(he.field_c, (WidgetEventListener) null);
         this.field_J = new InteractiveWidget(u.field_b, (WidgetEventListener) null);

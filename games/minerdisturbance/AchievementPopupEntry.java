@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cm extends IntrusiveNode {
+final class AchievementPopupEntry extends IntrusiveNode {
     static ae field_p;
     int field_s;
     static int field_r;
@@ -92,7 +92,7 @@ final class cm extends IntrusiveNode {
         return rd.isAppletStartupMarkerSet((byte) 27, RichTextLayout.getActiveApplet(-118));
     }
 
-    cm(int param0) {
+    AchievementPopupEntry(int param0) {
         this.field_s = param0;
     }
 

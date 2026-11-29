@@ -18,11 +18,11 @@ final class sf {
         long var1 = System.currentTimeMillis();
         if (ArchiveRequest.field_A <= var1) {
           ArchiveRequest.field_A = var1;
-          return var1 + fc.field_u;
+          return var1 + QuickChatPhrase.field_u;
         }
-        fc.field_u = fc.field_u + (-var1 + ArchiveRequest.field_A);
+        QuickChatPhrase.field_u = QuickChatPhrase.field_u + (-var1 + ArchiveRequest.field_A);
         ArchiveRequest.field_A = var1;
-        return var1 + fc.field_u;
+        return var1 + QuickChatPhrase.field_u;
     }
 
     static {

@@ -18,10 +18,10 @@ final class EmailAvailabilityQuery {
         int var9Lifetime1;
         DisplayMode.field_e = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("frame_top", param0, "commonui", (byte) 126);
         PlaceBonesEditorTool.field_d = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("frame_bottom", param0, "commonui", (byte) 118);
-        fh.field_a = jn.a("jagex_logo_grey", param2 - 29571, "commonui", param0);
+        fh.field_a = RankingResponseHandler.loadNamedRgbSprite("jagex_logo_grey", param2 - 29571, "commonui", param0);
         FullscreenNoticeType.field_a = NamedRgbSpriteLoader.loadNamedRgbSpriteFrames("button", param0, "commonui", (byte) 109);
         AccountServiceResult.field_g = NamedSpriteLoader.loadNamedRgbOrArgbSpriteFrames("validation", param0, 10, "commonui");
-        sl.field_q = (BitmapFont) ((Object) EmailLoginCredentials.loadNamedCoverageBitmapFont(param3, (byte) 125, "commonui", "arezzo12", param0));
+        AchievementSubmission.field_q = (BitmapFont) ((Object) EmailLoginCredentials.loadNamedCoverageBitmapFont(param3, (byte) 125, "commonui", "arezzo12", param0));
         FinishEditingAction.field_d = (BitmapFont) ((Object) EmailLoginCredentials.loadNamedCoverageBitmapFont(param3, (byte) 125, "commonui", "arezzo14", param0));
         Bzip2State.field_g = (BitmapFont) ((Object) EmailLoginCredentials.loadNamedCoverageBitmapFont(param3, (byte) 125, "commonui", "arezzo14bold", param0));
         Sprite var17 = new Sprite(param1.getFileByName("", param2 ^ 18, "button.gif"), (java.awt.Component) ((Object) ef.field_c));

@@ -1018,7 +1018,7 @@ final class MidiPcmStream extends PcmStream {
             if (kf.field_a == null) {
               stackIn_13_2 = null;
               stackIn_13_3 = null;
-              stackIn_13_6 = "" + jn.field_n;
+              stackIn_13_6 = "" + RankingResponseHandler.field_n;
             } else {
               stackIn_13_2 = null;
               stackIn_13_3 = null;

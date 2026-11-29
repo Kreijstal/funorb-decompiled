@@ -67,9 +67,9 @@ final class pe extends WidgetStyleProperties {
           AudioOutput.configureAudio(param7, param4, 10);
           mj.field_o = AudioOutput.createOutput(param0, param5, 0, param1);
           im.field_b = AudioOutput.createOutput(param0, param5, 1, param2);
-          hj.field_f = new PcmStreamMixer();
+          ArchiveLoadRequirement.field_f = new PcmStreamMixer();
           mj.field_p = param2 * 1000 / param7;
-          im.field_b.setRootStream(hj.field_f);
+          im.field_b.setRootStream(ArchiveLoadRequirement.field_f);
           km.field_a = param6;
           km.field_a.setMasterVolume((byte) -127, NetworkArchiveRequest.field_J);
           mj.field_o.setRootStream(km.field_a);

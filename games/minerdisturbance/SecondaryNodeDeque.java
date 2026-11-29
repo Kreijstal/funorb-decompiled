@@ -11,7 +11,7 @@ final class SecondaryNodeDeque implements Iterable {
     static boolean field_b;
     static int field_c;
 
-    final static Sprite c(int param0) {
+    final static Sprite buildFirstDecodedRgbOrArgbSprite(int param0) {
         int var5_int = 0;
         int var6 = 0;
         int var1;
@@ -32,7 +32,7 @@ final class SecondaryNodeDeque implements Iterable {
         if (!ContentTransitionDialog.field_gb[0]) {
           var8 = new int[var1];
           for (var5_int = 0; var1 > var5_int; var5_int++) {
-            var8[var5_int] = af.field_p[c.bitwiseAnd(255, (int) var16[var5_int])];
+            var8[var5_int] = SavedDataReadRequest.field_p[c.bitwiseAnd(255, (int) var16[var5_int])];
           }
           var3 = new Sprite(pf.field_c, wd.field_a, bg.field_d[0], EmailLoginCredentials.field_e[0], qk.field_b[0], MusicPatchEnvelope.field_e[0], var8);
         } else {
@@ -41,7 +41,7 @@ final class SecondaryNodeDeque implements Iterable {
           var11 = var13;
           var5 = var11;
           for (var6 = 0; var6 < var1; var6++) {
-            var5[var6] = SpriteState.bitwiseOr(c.bitwiseAnd(255, (int) var17[var6]) << 24, af.field_p[c.bitwiseAnd((int) var16[var6], 255)]);
+            var5[var6] = SpriteState.bitwiseOr(c.bitwiseAnd(255, (int) var17[var6]) << 24, SavedDataReadRequest.field_p[c.bitwiseAnd((int) var16[var6], 255)]);
           }
           var3 = new ArgbSprite(pf.field_c, wd.field_a, bg.field_d[0], EmailLoginCredentials.field_e[0], qk.field_b[0], MusicPatchEnvelope.field_e[0], var13);
         }

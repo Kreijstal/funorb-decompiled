@@ -88,14 +88,14 @@ final class ti extends InteractiveWidget {
         }
     }
 
-    final static Sprite a(int param0) {
+    final static Sprite buildFirstDecodedRgbSprite(int param0) {
         int var4_int = 0;
         int var5 = MinerDisturbance.field_ab;
         int var1 = qk.field_b[0] * MusicPatchEnvelope.field_e[0];
         byte[] var2 = ClientException.field_b[0];
         int[] var3 = new int[var1];
         for (var4_int = param0; var1 > var4_int; var4_int++) {
-          var3[var4_int] = af.field_p[c.bitwiseAnd(255, (int) var2[var4_int])];
+          var3[var4_int] = SavedDataReadRequest.field_p[c.bitwiseAnd(255, (int) var2[var4_int])];
         }
         Sprite var4 = new Sprite(pf.field_c, wd.field_a, bg.field_d[0], EmailLoginCredentials.field_e[0], qk.field_b[0], MusicPatchEnvelope.field_e[0], var3);
         LoginCredentialKind.clearSpriteDecodeBuffers((byte) -106);

@@ -17,11 +17,11 @@ final class fi {
         try {
           kc.field_d = param3 * ViewportSizingController.getTickRate((byte) -116) / 1000;
           gn.a(param1, (byte) -101);
-          hj.a(param1, 347664612);
+          ArchiveLoadRequirement.a(param1, 347664612);
           if (param0 <= 94) {
             field_a = (boolean[]) null;
           }
-          dn.a(param1, (byte) 29);
+          MineDebrisParticle.loadFinalFrameArtwork(param1, (byte) 29);
           ul.a(8);
           ii.a(140);
           mn.field_x = 0 - kc.field_d;

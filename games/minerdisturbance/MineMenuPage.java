@@ -168,10 +168,10 @@ final class MineMenuPage {
                                       } else {
                                         if (var5 == 6) {
                                           if (this.field_o.isHomePressed(-96)) {
-                                            fc.a(0, (byte) 97);
+                                            QuickChatPhrase.setGameMusicVolume(0, (byte) 97);
                                           }
                                           if (this.field_o.isEndPressed(98)) {
-                                            fc.a(256, (byte) 89);
+                                            QuickChatPhrase.setGameMusicVolume(256, (byte) 89);
                                           }
                                           if (this.field_o.isPointerHeld((byte) 77)) {
                                             var5 = 8;
@@ -181,12 +181,12 @@ final class MineMenuPage {
                                             var6 = -var5 - 134 + nk.field_w;
                                             if (var6 > 0) {
                                               if (144 <= var6) {
-                                                fc.a(256, (byte) 62);
+                                                QuickChatPhrase.setGameMusicVolume(256, (byte) 62);
                                               } else {
-                                                fc.a(256 * var6 / 144, (byte) 68);
+                                                QuickChatPhrase.setGameMusicVolume(256 * var6 / 144, (byte) 68);
                                               }
                                             } else {
-                                              fc.a(0, (byte) 54);
+                                              QuickChatPhrase.setGameMusicVolume(0, (byte) 54);
                                             }
                                           }
                                           if (this.field_o.isLeftPressed(-95)) {
@@ -249,7 +249,7 @@ final class MineMenuPage {
                                                             }
                                                           }
                                                           if (this.field_o.isLeftPressed(112)) {
-                                                            fc.a(false);
+                                                            QuickChatPhrase.a(false);
                                                           }
                                                           if (!(!this.field_o.isRightPressed((byte) 127))) {
                                                             PlaceIceEditorTool.b(60);
@@ -281,12 +281,12 @@ final class MineMenuPage {
                                                   }
                                                   if (decompiledFrameRemainder0) {
                                                     if (nd.a(ah.field_f, param0 ^ 469) ||
-                                                      ne.isMineAchievementUnlocked((byte) 10, 27)) {
-                                                      cm.field_n = cm.field_n + 1;
+                                                      MarkerSlider.isMineAchievementUnlocked((byte) 10, 27)) {
+                                                      AchievementPopupEntry.field_n = AchievementPopupEntry.field_n + 1;
                                                     }
                                                     if (!d.field_c) {
                                                       sc.field_b = false;
-                                                      if (0 == cm.field_n) {
+                                                      if (0 == AchievementPopupEntry.field_n) {
                                                         sc.field_b = true;
                                                         if (sc.field_b) {
                                                           stackIn_209_0 = !(AgeValidator.g(122));
@@ -364,7 +364,7 @@ final class MineMenuPage {
                               var4 = (!kj.a(false)) ? 2 : 7;
                             } else {
                               var4 = 2;
-                              MembershipExpansionPanel.initializeExpansionMenuSelection(cm.field_o, (byte) -93);
+                              MembershipExpansionPanel.initializeExpansionMenuSelection(AchievementPopupEntry.field_o, (byte) -93);
                             }
                             PlaceEffluviumOreEditorTool.field_a = true;
                           }
@@ -861,9 +861,9 @@ final class MineMenuPage {
             if (!jb.drawAchievementGridWithIntGuard(stackIn_37_0, stackIn_37_1, stackIn_37_2, stackIn_37_3, stackIn_38_4) &&
               kj.a(false)) {
               if (this.field_n != 8) {
-                ce.field_d.drawParagraph(kc.field_c, 170 - param2, 230, 300, 60, 1, -1, 1, 0, 0);
+                MineAchievementMenu.field_d.drawParagraph(kc.field_c, 170 - param2, 230, 300, 60, 1, -1, 1, 0, 0);
               } else {
-                ce.field_d.drawParagraph(ArchiveProvider.field_d, 220 - param2, 320, 200, 60, 1, -1, 1, 0, 0);
+                MineAchievementMenu.field_d.drawParagraph(ArchiveProvider.field_d, 220 - param2, 320, 200, 60, 1, -1, 1, 0, 0);
               }
             }
           }
@@ -927,11 +927,11 @@ final class MineMenuPage {
         }
         ha.field_a.draw(param3 - (-320 + (ha.field_a.field_x >> 1)), 15);
         var7Lifetime1 = 390;
-        var8 = ce.field_d.field_E + ce.field_d.field_I - 2;
+        var8 = MineAchievementMenu.field_d.field_E + MineAchievementMenu.field_d.field_I - 2;
         var9 = PrintMineValueAction.field_a.field_E + PrintMineValueAction.field_a.field_I;
         var10 = param1;
         for (var11 = 0; var19.length > var11; var11++) {
-          var10 = var10 + ce.field_d.lineCount(var19[var11], var7Lifetime1);
+          var10 = var10 + MineAchievementMenu.field_d.lineCount(var19[var11], var7Lifetime1);
         }
         var10 = var10 * var8;
         var10 = var10 + (4 + var9);
@@ -960,22 +960,22 @@ final class MineMenuPage {
               if (var12 != 0) {
                 if (var12 != 1) {
                   if (var12 != 2) {
-                    var13 = ce.field_d.wrapText(var19[var12], ti.field_N, MineEntity.field_a);
+                    var13 = MineAchievementMenu.field_d.wrapText(var19[var12], ti.field_N, MineEntity.field_a);
                     for (var14 = 0; var14 < var13; var14++) {
-                      ce.field_d.drawString(MineEntity.field_a[var14], var6 - (-var7Lifetime1 + ti.field_N[var14]), var11Lifetime1, 1, -1);
+                      MineAchievementMenu.field_d.drawString(MineEntity.field_a[var14], var6 - (-var7Lifetime1 + ti.field_N[var14]), var11Lifetime1, 1, -1);
                       var11Lifetime1 = var11Lifetime1 + var8;
                     }
                   } else {
-                    var11Lifetime1 = var11Lifetime1 + var8 * ce.field_d.drawParagraph(var19[var12], var6, var11Lifetime1 - ce.field_d.field_I, var7Lifetime1, 480, 1, -1, 0, 0, var8);
+                    var11Lifetime1 = var11Lifetime1 + var8 * MineAchievementMenu.field_d.drawParagraph(var19[var12], var6, var11Lifetime1 - MineAchievementMenu.field_d.field_I, var7Lifetime1, 480, 1, -1, 0, 0, var8);
                     var11Lifetime1 = var11Lifetime1 + var8;
                     FillGasEditorTool.field_a.draw(var6, var11Lifetime1);
                   }
                 } else {
-                  var11Lifetime1 = var11Lifetime1 + ce.field_d.drawParagraph(var19[var12], var6 + 40, -ce.field_d.field_I + var11Lifetime1, var7Lifetime1 - 40, 480, 1, -1, 0, 0, var8) * var8;
+                  var11Lifetime1 = var11Lifetime1 + MineAchievementMenu.field_d.drawParagraph(var19[var12], var6 + 40, -MineAchievementMenu.field_d.field_I + var11Lifetime1, var7Lifetime1 - 40, 480, 1, -1, 0, 0, var8) * var8;
                   var11Lifetime1 = var11Lifetime1 + var8;
                 }
               } else {
-                ce.field_d.drawParagraph(var19[var12], var6, var11Lifetime1 - ce.field_d.field_I, 40, 480, 1, -1, 0, 0, var8);
+                MineAchievementMenu.field_d.drawParagraph(var19[var12], var6, var11Lifetime1 - MineAchievementMenu.field_d.field_I, 40, 480, 1, -1, 0, 0, var8);
               }
             }
           } else if (param0 == 2) {
@@ -1005,7 +1005,7 @@ final class MineMenuPage {
                 } else {
                   var14 += 0;
                 }
-                var15 = ce.field_d.drawParagraph(var19[var13], var14, var11Lifetime1 - ce.field_d.field_I, var7Lifetime1 / 3, 480, 1, -1, 0, 0, var8);
+                var15 = MineAchievementMenu.field_d.drawParagraph(var19[var13], var14, var11Lifetime1 - MineAchievementMenu.field_d.field_I, var7Lifetime1 / 3, 480, 1, -1, 0, 0, var8);
                 var12 = Math.max(var12, var15);
                 if (2 == var13 ||
                   6 == var13) {
@@ -1013,7 +1013,7 @@ final class MineMenuPage {
                   var12 = 0;
                 }
               } else {
-                var11Lifetime1 = var11Lifetime1 + (1 + ce.field_d.drawParagraph(var19[var13], var6, -ce.field_d.field_I + var11Lifetime1, var7Lifetime1, 480, 1, -1, 0, 0, var8)) * var8;
+                var11Lifetime1 = var11Lifetime1 + (1 + MineAchievementMenu.field_d.drawParagraph(var19[var13], var6, -MineAchievementMenu.field_d.field_I + var11Lifetime1, var7Lifetime1, 480, 1, -1, 0, 0, var8)) * var8;
               }
             }
           } else if (param0 != 4 &&
@@ -1029,7 +1029,7 @@ final class MineMenuPage {
               var6 -= 32;
             }
             for (var13 = 0; var13 < var19.length; var13++) {
-              var11Lifetime1 = var11Lifetime1 + ce.field_d.drawParagraph(var19[var13], var12, var11Lifetime1 - ce.field_d.field_I, var7Lifetime1, 480, 1, -1, 0, 0, var8) * var8;
+              var11Lifetime1 = var11Lifetime1 + MineAchievementMenu.field_d.drawParagraph(var19[var13], var12, var11Lifetime1 - MineAchievementMenu.field_d.field_I, var7Lifetime1, 480, 1, -1, 0, 0, var8) * var8;
             }
           } else if (4 == param0) {
             var7Lifetime1 -= 32;
@@ -1039,14 +1039,14 @@ final class MineMenuPage {
             var30 = var18;
             while (var12 < 2) {
               var18[var12] = -15 + var11Lifetime1;
-              var11Lifetime1 = var11Lifetime1 + ce.field_d.drawParagraph(var19[var12], 5 + var6, -ce.field_d.field_I + var11Lifetime1, var7Lifetime1, 480, 1, -1, 0, 0, var8) * var8;
+              var11Lifetime1 = var11Lifetime1 + MineAchievementMenu.field_d.drawParagraph(var19[var12], 5 + var6, -MineAchievementMenu.field_d.field_I + var11Lifetime1, var7Lifetime1, 480, 1, -1, 0, 0, var8) * var8;
               var11Lifetime1 = var11Lifetime1 + var8;
               var12++;
             }
             var6 -= 32;
             var7Lifetime1 += 32;
             while (var12 < var19.length) {
-              var11Lifetime1 = var11Lifetime1 + var8 * ce.field_d.drawParagraph(var19[var12], var6, -ce.field_d.field_I + var11Lifetime1, var7Lifetime1, 480, 1, -1, 0, 0, var8);
+              var11Lifetime1 = var11Lifetime1 + var8 * MineAchievementMenu.field_d.drawParagraph(var19[var12], var6, -MineAchievementMenu.field_d.field_I + var11Lifetime1, var7Lifetime1, 480, 1, -1, 0, 0, var8);
               var12++;
             }
             fl.field_j[8].c(-1 + var6, var30[0]);
@@ -1061,7 +1061,7 @@ final class MineMenuPage {
               break regionExit1;
             }
             var12 = 0;
-            var11Lifetime1 = var11Lifetime1 + ce.field_d.drawParagraph(var19[var12], var6, var11Lifetime1 - ce.field_d.field_I, var7Lifetime1, 480, 1, -1, 0, 0, var8) * var8;
+            var11Lifetime1 = var11Lifetime1 + MineAchievementMenu.field_d.drawParagraph(var19[var12], var6, var11Lifetime1 - MineAchievementMenu.field_d.field_I, var7Lifetime1, 480, 1, -1, 0, 0, var8) * var8;
             var7Lifetime1 -= 32;
             var6 += 32;
             var12++;
@@ -1072,7 +1072,7 @@ final class MineMenuPage {
             var13_ref_int__ = var17;
             while (var12 < 5) {
               var17[-1 + var12] = -15 + var11Lifetime1;
-              var14 = ce.field_d.drawParagraph(var19[var12], 5 + var6, var11Lifetime1 - ce.field_d.field_I, var7Lifetime1, 480, 1, -1, 0, 0, var8);
+              var14 = MineAchievementMenu.field_d.drawParagraph(var19[var12], 5 + var6, var11Lifetime1 - MineAchievementMenu.field_d.field_I, var7Lifetime1, 480, 1, -1, 0, 0, var8);
               if (var14 == 1) {
                 var14++;
               }
@@ -1378,7 +1378,7 @@ final class MineMenuPage {
         if (var6 == 12) {
           stackIn_19_0 = new StringBuilder().append(var20);
           if (kf.field_d == null) {
-            stackIn_20_1 = ie.field_a;
+            stackIn_20_1 = MineDebrisParticles.field_a;
           } else {
             stackIn_20_1 = gm.field_b;
           }
@@ -1387,7 +1387,7 @@ final class MineMenuPage {
         if (19 == var6) {
           stackIn_24_0 = new StringBuilder().append(var9Lifetime2);
           if (!sc.field_b) {
-            stackIn_25_1 = ie.field_a;
+            stackIn_25_1 = MineDebrisParticles.field_a;
           } else {
             stackIn_25_1 = gm.field_b;
           }
@@ -1827,7 +1827,7 @@ final class MineMenuPage {
         }
         AccountRequestState.a(stackIn_46_0, var9 + var8 / 2, param3 - 121, 109);
         this.drawHighscoreRows(param3 ^ 110, var5, var8, sn.field_b[var5], var9, param2);
-        ce.field_d.drawParagraph(LabeledWidgetContainer.field_N, 0 - param0 + 130 + var6Lifetime1, 310, 380, 30, 1, -1, 1, 1, 0);
+        MineAchievementMenu.field_d.drawParagraph(LabeledWidgetContainer.field_N, 0 - param0 + 130 + var6Lifetime1, 310, 380, 30, 1, -1, 1, 1, 0);
         return;
     }
 
@@ -1865,7 +1865,7 @@ final class MineMenuPage {
             if (null != param3.field_p) {
               var7_int = 0;
               var8_ref_String__ = param3.field_p[param5];
-              var9 = ce.field_d;
+              var9 = MineAchievementMenu.field_d;
               if (var8_ref_String__ != null) {
                 stackIn_8_0 = (DisplayMode.field_a != param1) ? 0 : 1;
                 var10_int = stackIn_8_0;
@@ -2074,13 +2074,13 @@ final class MineMenuPage {
           return;
         }
         ArchiveIndex.drawNineSliceFrame(var4, var6 + 30, var3 - 20, 40 + var5, (byte) 80, IndexedSpriteState.field_d);
-        int var7 = ce.field_d.field_I + ce.field_d.field_E;
+        int var7 = MineAchievementMenu.field_d.field_I + MineAchievementMenu.field_d.field_E;
         var4 += 50;
         DisplaySupport.field_b.drawCentred(si.field_e, 320 + param0, var4, 0, -1);
         var4 = var4 + var7;
-        ce.field_d.drawParagraph(AwtRasterBuffer.field_j, var3 + 10, var4, -20 + var5, 300, 0, -1, 1, 0, 14);
+        MineAchievementMenu.field_d.drawParagraph(AwtRasterBuffer.field_j, var3 + 10, var4, -20 + var5, 300, 0, -1, 1, 0, 14);
         ArchiveIndex.drawNineSliceFrame(285, 90, var3 - 20, var5 + 40, (byte) 47, IndexedSpriteState.field_d);
-        ce.field_d.drawParagraph(MineEditorTools.field_a, var3 + 10, 310, var5 - 20, 300, 0, -1, 1, 0, 14);
+        MineAchievementMenu.field_d.drawParagraph(MineEditorTools.field_a, var3 + 10, 310, var5 - 20, 300, 0, -1, 1, 0, 14);
     }
 
     private final void a(int param0, int param1) {
@@ -2091,7 +2091,7 @@ final class MineMenuPage {
         String var5 = ae.field_b;
         int var6 = 176 + DisplaySupport.field_b.field_I;
         DisplaySupport.field_b.drawCentred(var5, var3 + (-param1 + 640) + 320, var6, 16689702, -1);
-        ce.field_d.drawParagraph(ArchiveProvider.field_d, var3 + (130 - param1) + 640, 260, 380, 30, 1, -1, 1, 1, 0);
+        MineAchievementMenu.field_d.drawParagraph(ArchiveProvider.field_d, var3 + (130 - param1) + 640, 260, 380, 30, 1, -1, 1, 1, 0);
     }
 
     private final void drawCenteredOutlinedMenuText(int param0, int param1, int param2, BinaryBitmapFont param3, int param4, int param5, String param6, int param7, boolean param8) {

@@ -5,7 +5,7 @@ import java.io.*;
 
 final class AsyncUrlDownload implements Runnable {
     private java.net.URL field_h;
-    static hb field_b;
+    static QuickChatPhraseRepository field_b;
     private PlatformTask field_d;
     private PlatformTask field_j;
     static String[][] field_i;
@@ -189,7 +189,7 @@ final class AsyncUrlDownload implements Runnable {
     final static void setMineEditorFont(int param0, BitmapFont param1) {
         try {
           if (param0 != -673) {
-            field_b = (hb) null;
+            field_b = (QuickChatPhraseRepository) null;
           }
           wi.field_A = param1;
         } catch (RuntimeException runtimeException) {

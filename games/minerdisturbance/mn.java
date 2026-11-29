@@ -22,7 +22,7 @@ final class mn extends gk {
         RuntimeException decompiledCaughtException = null;
         try {
           var3_int = 2 / ((0 - param1) / 33);
-          stackIn_1_0 = kb.a(param0.field_s.length(), false, '*');
+          stackIn_1_0 = kb.repeatCharacter(param0.field_s.length(), false, '*');
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

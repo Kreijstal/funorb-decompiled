@@ -155,7 +155,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             if (this.field_O) {
               stackIn_19_1 = null;
               stackIn_19_2 = null;
-              stackIn_19_3 = hj.field_a;
+              stackIn_19_3 = ArchiveLoadRequirement.field_a;
             } else {
               stackIn_19_1 = null;
               stackIn_19_2 = null;
@@ -166,7 +166,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               this.field_J = new InteractiveWidget(u.field_a, (WidgetEventListener) (this));
             }
           } else {
-            this.field_S = new InteractiveWidget(af.field_s, (WidgetEventListener) null);
+            this.field_S = new InteractiveWidget(SavedDataReadRequest.field_s, (WidgetEventListener) null);
             this.field_Q = new InteractiveWidget(o.field_b, (WidgetEventListener) null);
             this.field_P.field_E = false;
           }
@@ -202,7 +202,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var8 = MouseWheelInput.field_c;
           var9 = ModalDialogHost.readRememberedLoginMethod(28, RichTextLayout.getActiveApplet(-83));
           if (var9 != ak.field_b) {
-            if (var9 == hj.field_e) {
+            if (var9 == ArchiveLoadRequirement.field_e) {
               var8 = FillWaterEditorTool.field_b;
             }
           } else {
@@ -311,13 +311,13 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     final static void p(int param0) {
         int var1 = 0;
         if (NetworkArchiveRequest.field_J <= 32) {
-          fc.a(0, (byte) 44);
+          QuickChatPhrase.setGameMusicVolume(0, (byte) 44);
         } else {
           var1 = NetworkArchiveRequest.field_J % 32;
           if (var1 == 0) {
             var1 = 32;
           }
-          fc.a(-var1 + NetworkArchiveRequest.field_J, (byte) 112);
+          QuickChatPhrase.setGameMusicVolume(-var1 + NetworkArchiveRequest.field_J, (byte) 112);
         }
         if (param0 < 1) {
           java.awt.Canvas var2 = (java.awt.Canvas) null;
@@ -358,14 +358,14 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var2_int = 0;
           var3 = param1.length();
           while (var3 > var2_int) {
-            if (ra.a(122, param1.charAt(var2_int))) {
+            if (ra.isAccountNameSeparator(122, param1.charAt(var2_int))) {
               var2_int++;
               continue;
             }
             break;
           }
           while (var2_int < var3) {
-            if (ra.a(122, param1.charAt(-1 + var3))) {
+            if (ra.isAccountNameSeparator(122, param1.charAt(-1 + var3))) {
               var3--;
               continue;
             }

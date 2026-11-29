@@ -1,19 +1,19 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dm {
+final class ArchiveLoadProgress {
     static int field_j;
     float field_c;
     private int field_e;
     static int field_b;
-    private hj[] field_h;
-    static af field_f;
+    private ArchiveLoadRequirement[] field_h;
+    static SavedDataReadRequest field_f;
     static int[] field_d;
     private int field_i;
     String field_g;
     private int field_a;
 
-    private final void a(hj param0, int param1, int param2) {
+    private final void updateDisplayedLoadProgress(ArchiveLoadRequirement param0, int param1, int param2) {
         float var4_float = 0.0f;
         RuntimeException var4 = null;
         RuntimeException stackIn_6_0 = null;
@@ -45,7 +45,7 @@ final class dm {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 20583) {
-          dm.clearStaticReferences(-62);
+          ArchiveLoadProgress.clearStaticReferences(-62);
           field_f = null;
           field_d = null;
           return;
@@ -54,10 +54,10 @@ final class dm {
         field_d = null;
     }
 
-    final boolean a(boolean param0) {
-        hj var2;
+    final boolean pollArchiveRequirements(boolean param0) {
+        ArchiveLoadRequirement var2;
         int var3;
-        hj var4;
+        ArchiveLoadRequirement var4;
         var3 = MinerDisturbance.field_ab;
         if (!param0) {
           return true;
@@ -66,24 +66,24 @@ final class dm {
           var4 = this.field_h[this.field_e];
           var2 = var4;
           if (!var4.field_j.ensureIndexLoaded((byte) 102)) {
-            this.a(var4, 100, 0);
+            this.updateDisplayedLoadProgress(var4, 100, 0);
             return false;
           }
           if (0 <= var4.field_d &&
             !var4.field_j.tryLoadGroup(var4.field_d, 0)) {
-            this.a(var2, 100, var4.field_j.getGroupLoadPercent(var4.field_d, true));
+            this.updateDisplayedLoadProgress(var2, 100, var4.field_j.getGroupLoadPercent(var4.field_d, true));
             return false;
           }
           if (null != var4.field_g &&
             !var4.field_j.tryLoadGroupByName(false, var4.field_g)) {
-            this.a(var2, 100, var4.field_j.getGroupLoadPercentByName(var4.field_g, -128));
+            this.updateDisplayedLoadProgress(var2, 100, var4.field_j.getGroupLoadPercentByName(var4.field_g, -128));
             return false;
           }
           if (var4.field_d < 0 &&
             var4.field_g == null &&
             var4.field_l != null &&
             !var4.field_j.tryLoadAllGroups(-1)) {
-            this.a(var2, 100, var4.field_j.getArchiveLoadPercent(-14858));
+            this.updateDisplayedLoadProgress(var2, 100, var4.field_j.getArchiveLoadPercent(-14858));
             return false;
           }
           this.field_e = this.field_e + 1;
@@ -91,7 +91,7 @@ final class dm {
         return true;
     }
 
-    private dm() throws Throwable {
+    private ArchiveLoadProgress() throws Throwable {
         throw new Error();
     }
 

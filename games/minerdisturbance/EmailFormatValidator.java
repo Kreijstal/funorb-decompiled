@@ -62,7 +62,7 @@ final class EmailFormatValidator extends TextFieldValidator {
     }
 
     final static String g(int param0) {
-        if (af.field_u < 2) {
+        if (SavedDataReadRequest.field_u < 2) {
           return GrowableIntArray.field_f;
         }
         if (null != PacketBuffer.field_r) {
@@ -71,11 +71,11 @@ final class EmailFormatValidator extends TextFieldValidator {
           }
           return ProxySocketConnector.field_g;
         }
-        if (!hj.field_i.ensureIndexLoaded((byte) 111)) {
+        if (!ArchiveLoadRequirement.field_i.ensureIndexLoaded((byte) 111)) {
           return ul.field_d;
         }
-        if (!hj.field_i.tryLoadGroupByName(false, "commonui")) {
-          return ShowMinerAndLightAction.field_c + " - " + hj.field_i.getGroupLoadPercentByName("commonui", param0 + 22834) + "%";
+        if (!ArchiveLoadRequirement.field_i.tryLoadGroupByName(false, "commonui")) {
+          return ShowMinerAndLightAction.field_c + " - " + ArchiveLoadRequirement.field_i.getGroupLoadPercentByName("commonui", param0 + 22834) + "%";
         }
         if (!SoftwareMesh.field_r.ensureIndexLoaded((byte) 99)) {
           return GameCanvas.field_a;

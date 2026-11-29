@@ -69,17 +69,17 @@ final class PlaceSilverOreEditorTool implements MineEditorAction {
         try {
           var1 = MidiPcmStream.field_O;
           synchronized (var1) {
-            dn.field_w = BufferedSocket.field_d;
-            hb.field_b = hb.field_b + 1;
+            MineDebrisParticle.field_w = BufferedSocket.field_d;
+            QuickChatPhraseRepository.field_b = QuickChatPhraseRepository.field_b + 1;
             if (MusicPatchNode.field_H < 0) {
               for (var2 = 0; var2 < 112; var2++) {
                 GuestPlayConfirmationForm.field_O[var2] = false;
               }
-              MusicPatchNode.field_H = dm.field_b;
+              MusicPatchNode.field_H = ArchiveLoadProgress.field_b;
             } else {
-              while (dm.field_b != MusicPatchNode.field_H) {
-                var2 = FillGasEditorTool.field_b[dm.field_b];
-                dm.field_b = dm.field_b + 1 & 127;
+              while (ArchiveLoadProgress.field_b != MusicPatchNode.field_H) {
+                var2 = FillGasEditorTool.field_b[ArchiveLoadProgress.field_b];
+                ArchiveLoadProgress.field_b = ArchiveLoadProgress.field_b + 1 & 127;
                 if (var2 < 0) {
                   GuestPlayConfirmationForm.field_O[~var2] = false;
                   continue;

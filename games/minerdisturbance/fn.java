@@ -22,7 +22,7 @@ final class fn extends IntrusiveNode {
           IOException var1 = null;
           PacketBuffer var2 = null;
           if (!param0) {
-            fn.a(-74, -57);
+            fn.requestSavedData(-74, -57);
           }
           if (4 <= CenterCameraOnMinerAction.field_c.field_o) {
             if (CenterCameraOnMinerAction.field_c.field_j == -1) {
@@ -235,10 +235,10 @@ final class fn extends IntrusiveNode {
           if (var2 == 1) {
             var3Lifetime1 = var27.readUnsignedShort(param0 - 89);
             var27.readLong(99);
-            var4 = (wb) (hj.field_k.beginForward(71));
+            var4 = (wb) (ArchiveLoadRequirement.field_k.beginForward(71));
             while (var4 != null) {
               if (~var4.field_w != ~var3Lifetime1) {
-                var4 = (wb) (hj.field_k.nextForward((byte) 56));
+                var4 = (wb) (ArchiveLoadRequirement.field_k.nextForward((byte) 56));
                 continue;
               }
               break;
@@ -250,7 +250,7 @@ final class fn extends IntrusiveNode {
             var4.unlink(34);
             return;
           }
-          MidiPcmStream.a((Throwable) null, 1, "HS1: " + hj.a((byte) 68));
+          MidiPcmStream.a((Throwable) null, 1, "HS1: " + ArchiveLoadRequirement.a((byte) 68));
           si.a(-108);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -300,14 +300,14 @@ final class fn extends IntrusiveNode {
         var3Lifetime1 = var7;
         var4Lifetime2 = param0;
         var3Lifetime1[var4Lifetime2 >> 5] = SpriteState.bitwiseOr(var7[var4Lifetime2 >> 5], 1 << c.bitwiseAnd(var4Lifetime2, 31));
-        ce.field_a.addLast((byte) 40, new cm(param0));
+        MineAchievementMenu.field_a.addLast((byte) 40, new AchievementPopupEntry(param0));
         if (!kj.a(false) &&
           ResizableModalDialog.q(89)) {
-          qa.a(PlaceIceEditorTool.field_b, PlaceBouldersEditorTool.field_b, param0, pe.field_sb, (byte) 56, 4, param1, GrowableIntArray.field_b);
+          qa.submitMineAchievement(PlaceIceEditorTool.field_b, PlaceBouldersEditorTool.field_b, param0, pe.field_sb, (byte) 56, 4, param1, GrowableIntArray.field_b);
           FullscreenNoticeType.field_d = gk.requestAchievementFlags(4, 1);
           return;
         }
-        ArchiveProvider.field_c.addLast((byte) -116, new sl(param0, param1, pe.field_sb, PlaceIceEditorTool.field_b, GrowableIntArray.field_b, PlaceBouldersEditorTool.field_b));
+        ArchiveProvider.field_c.addLast((byte) -116, new AchievementSubmission(param0, param1, pe.field_sb, PlaceIceEditorTool.field_b, GrowableIntArray.field_b, PlaceBouldersEditorTool.field_b));
         return;
     }
 
@@ -324,8 +324,8 @@ final class fn extends IntrusiveNode {
         if (25 == sj.field_f) {
           sj.field_f = 0;
         }
-        dn.field_t[sj.field_f] = RawPcmStream.createForPlaybackRate(PlaceIronOreEditorTool.field_a[18], param1, EmailLoginCredentials.field_f);
-        TextLineMetrics.registerSoundEffectStream(1963987425, dn.field_t[sj.field_f]);
+        MineDebrisParticle.field_t[sj.field_f] = RawPcmStream.createForPlaybackRate(PlaceIronOreEditorTool.field_a[18], param1, EmailLoginCredentials.field_f);
+        TextLineMetrics.registerSoundEffectStream(1963987425, MineDebrisParticle.field_t[sj.field_f]);
         MineFluidGrid.field_l[sj.field_f] = param0;
     }
 
@@ -355,11 +355,11 @@ final class fn extends IntrusiveNode {
         }
     }
 
-    final static af a(int param0, int param1) {
-        af var2 = new af();
+    final static SavedDataReadRequest requestSavedData(int param0, int param1) {
+        SavedDataReadRequest var2 = new SavedDataReadRequest();
         MineHintAndSpriteState.field_b.addLast((byte) 47, var2);
         if (param0 != 0) {
-          return (af) null;
+          return (SavedDataReadRequest) null;
         }
         NanoFrameTimer.a(param1, 1);
         return var2;

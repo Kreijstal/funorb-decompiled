@@ -38,15 +38,15 @@ final class PlaceWalrusEditorTool implements MineEditorAction {
 
     final static int a(int param0) {
         int var1;
-        if (2 > af.field_u) {
+        if (2 > SavedDataReadRequest.field_u) {
           return 0;
         }
         var1 = 78 % ((-29 - param0) / 54);
         if (0 == kb.field_c) {
-          if (!hj.field_i.ensureIndexLoaded((byte) 125)) {
+          if (!ArchiveLoadRequirement.field_i.ensureIndexLoaded((byte) 125)) {
             return 20;
           }
-          if (!hj.field_i.tryLoadGroupByName(false, "commonui")) {
+          if (!ArchiveLoadRequirement.field_i.tryLoadGroupByName(false, "commonui")) {
             return 40;
           }
           if (!SoftwareMesh.field_r.ensureIndexLoaded((byte) 89)) {
@@ -74,10 +74,10 @@ final class PlaceWalrusEditorTool implements MineEditorAction {
             return 29;
           }
         }
-        if (!hj.field_i.ensureIndexLoaded((byte) 94)) {
+        if (!ArchiveLoadRequirement.field_i.ensureIndexLoaded((byte) 94)) {
           return 43;
         }
-        if (!hj.field_i.tryLoadGroupByName(false, "commonui")) {
+        if (!ArchiveLoadRequirement.field_i.tryLoadGroupByName(false, "commonui")) {
           return 57;
         }
         if (!SoftwareMesh.field_r.ensureIndexLoaded((byte) 104)) {

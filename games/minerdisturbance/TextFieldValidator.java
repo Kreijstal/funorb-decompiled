@@ -175,7 +175,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
               return;
             }
             if (var2 != 4) {
-              MidiPcmStream.a((Throwable) null, 1, "F1: " + hj.a((byte) 104));
+              MidiPcmStream.a((Throwable) null, 1, "F1: " + ArchiveLoadRequirement.a((byte) 104));
               si.a(-26);
               if (param0) {
                 TextFieldValidator.a((byte) 60);

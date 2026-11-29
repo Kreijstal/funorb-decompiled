@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class af extends IntrusiveNode {
+final class SavedDataReadRequest extends IntrusiveNode {
     static String field_s;
     byte[] field_t;
     static int field_u;
@@ -11,7 +11,7 @@ final class af extends IntrusiveNode {
     static String[][] field_n;
     static String field_r;
 
-    af() {
+    SavedDataReadRequest() {
     }
 
     public static void clearDeclaredStaticReferences(int param0) {
@@ -27,7 +27,7 @@ final class af extends IntrusiveNode {
         field_s = null;
     }
 
-    final static int a(PacketBuffer param0, IntrusiveDeque param1, int param2) {
+    final static int readDelimitedField(PacketBuffer param0, IntrusiveDeque param1, int param2) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -55,7 +55,7 @@ final class af extends IntrusiveNode {
               var5 = param0.readUnsignedByte((byte) -54);
               if ((~MenuSelectionInput.field_l != ~var5 ||
                 var4 != 0) &&
-                (!ne.a(var5, SocketArchiveNetworkClient.field_q, param0, (byte) -99) ||
+                (!MarkerSlider.matchesDelimiterAtBufferedPosition(var5, SocketArchiveNetworkClient.field_q, param0, (byte) -99) ||
                 var4 != 0)) {
                 if (var5 != el.field_d) {
                   discarded$0 = var8.append((char)var5);
@@ -67,7 +67,7 @@ final class af extends IntrusiveNode {
                     throw new RuntimeException("Unterminated quote!");
                   }
                   var6 = param0.readByte(4);
-                  if (!ne.a(var6, SocketArchiveNetworkClient.field_q, param0, (byte) -81) &&
+                  if (!MarkerSlider.matchesDelimiterAtBufferedPosition(var6, SocketArchiveNetworkClient.field_q, param0, (byte) -81) &&
                     MenuSelectionInput.field_l != var6) {
                     if (var6 == el.field_d) {
                       discarded$1 = var8.append((char)var6);
@@ -89,7 +89,7 @@ final class af extends IntrusiveNode {
             break;
           }
           if (param2 > -58) {
-            af.clearDeclaredStaticReferences(127);
+            SavedDataReadRequest.clearDeclaredStaticReferences(127);
           }
           param1.addLast((byte) -105, new lj(var8.toString()));
           stackIn_30_0 = var5;

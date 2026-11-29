@@ -61,7 +61,7 @@ final class GrowableIntArray {
           return (IndexedSprite[]) null;
         }
         for (var2 = 0; var2 < sc.field_d; var2++) {
-          var1[var2] = new IndexedSprite(pf.field_c, wd.field_a, bg.field_d[var2], EmailLoginCredentials.field_e[var2], qk.field_b[var2], MusicPatchEnvelope.field_e[var2], ClientException.field_b[var2], af.field_p);
+          var1[var2] = new IndexedSprite(pf.field_c, wd.field_a, bg.field_d[var2], EmailLoginCredentials.field_e[var2], qk.field_b[var2], MusicPatchEnvelope.field_e[var2], ClientException.field_b[var2], SavedDataReadRequest.field_p);
         }
         LoginCredentialKind.clearSpriteDecodeBuffers((byte) -76);
         return var1;

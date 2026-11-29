@@ -398,15 +398,15 @@ class PacketBuffer extends IntrusiveNode {
 
     final static void a(int param0) {
         if (!kj.a(false) &&
-          null == dm.field_f) {
-          dm.field_f = fn.a(0, 6);
+          null == ArchiveLoadProgress.field_f) {
+          ArchiveLoadProgress.field_f = fn.requestSavedData(0, 6);
         }
         if (param0 != 6) {
           field_n = (PalettedBitmapFont) null;
         }
         if (!si.field_a &&
-          null != dm.field_f && dm.field_f.field_q) {
-          fn.decodeMineHintHistory(dm.field_f.field_t, true);
+          null != ArchiveLoadProgress.field_f && ArchiveLoadProgress.field_f.field_q) {
+          fn.decodeMineHintHistory(ArchiveLoadProgress.field_f.field_t, true);
           si.field_a = true;
           GrowableIntArray.field_j.mergeSeenHintFlags(35, PlaceMythEditorTool.field_c);
           SpriteFrameLoader.saveMineHintHistory(param0 - 30839);

@@ -51,7 +51,7 @@ final class PlaceBouldersEditorTool implements MineEditorAction {
 
     final static boolean b(byte param0) {
         int var1 = -4 / ((58 - param0) / 61);
-        if (20 > af.field_u) {
+        if (20 > SavedDataReadRequest.field_u) {
           return true;
         }
         if (!bi.a(-11)) {

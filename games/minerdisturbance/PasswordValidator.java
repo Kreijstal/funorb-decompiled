@@ -18,7 +18,7 @@ final class PasswordValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = 87 / ((param0 + 43) / 60);
-          stackIn_1_0 = hb.field_e.getFileByName(param1, 0, "");
+          stackIn_1_0 = QuickChatPhraseRepository.field_e.getFileByName(param1, 0, "");
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -65,7 +65,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_6_0 = MineGridAndClientState.field_a;
             return stackIn_6_0;
           }
-          if (bi.a(0, var5)) {
+          if (bi.containsNonAsciiAlphanumeric(0, var5)) {
             stackIn_9_0 = ArchiveSourceManager.field_b;
             return stackIn_9_0;
           }

@@ -39,7 +39,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           field_xb = (ResourceArchive) null;
         }
         if (this.field_zb) {
-          ie.a(false, true, -84);
+          MineDebrisParticles.a(false, true, -84);
           return;
         }
         try {

@@ -97,7 +97,7 @@ abstract class ArchiveRequest extends DualLinkNode {
               decompiledFrameRemainder0 = false;
             }
             else {
-              MidiPcmStream.a((Throwable) null, 1, "LR1: " + hj.a((byte) 55));
+              MidiPcmStream.a((Throwable) null, 1, "LR1: " + ArchiveLoadRequirement.a((byte) 55));
               si.a(param0 ^ 1);
             }
           }
