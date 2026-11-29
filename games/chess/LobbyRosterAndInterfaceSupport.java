@@ -97,7 +97,7 @@ final class LobbyRosterAndInterfaceSupport {
         }
     }
 
-    final static ContactListRow a(boolean param0, int param1, int param2) {
+    final static ContactListRow updateLobbyFriendRoster(boolean param0, int param1, int param2) {
         ScrollableLobbyPanel stackIn_4_0 = null;
         boolean stackIn_5_1 = false;
         LobbyWidget stackIn_46_0 = null;
@@ -166,7 +166,7 @@ final class LobbyRosterAndInterfaceSupport {
                   if (null == var7.field_I) {
                     var7.field_Mb = new LobbyWidget(0L, QuickChatParameterType.field_f);
                     var7.addChildWidget((byte) 127, var7.field_Mb);
-                    var7.field_Jb = new LobbyWidget(0L, sk.field_v);
+                    var7.field_Jb = new LobbyWidget(0L, TypeZeroEncodedNameCredentials.field_v);
                     var7.addChildWidget((byte) 127, var7.field_Jb);
                     var7.field_Eb = new LobbyWidget(0L, QuickChatParameterType.field_f);
                     var7.addChildWidget((byte) 123, var7.field_Eb);
@@ -307,7 +307,7 @@ final class LobbyRosterAndInterfaceSupport {
             field_e = (String) null;
           }
           ArchiveLoadingProgress.configureInterfaceTheme(CacheEntry.field_w, param9, param11, param1, param13, param1, param6, IntrusiveNode.field_f, new NineSlicePanelSprites(param7), param2, ChessScreenTransitionSupport.field_c, new NineSlicePanelSprites(param3), param10, param2, SettingsTextAndOverlayState.field_b, param11, AccountPayloadAndStartupSupport.field_d, (byte) -123, param5, LobbyInterfaceSupport.field_b);
-          AccountAndMenuSupport.a((byte) -25, param8, param0, param14, param12);
+          AccountAndMenuSupport.configureNoticeMenuChoices((byte) -25, param8, param0, param14, param12);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

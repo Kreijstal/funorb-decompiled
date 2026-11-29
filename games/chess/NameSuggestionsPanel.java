@@ -11,7 +11,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
     private String[] field_O;
     private InteractiveWidget[] field_R;
 
-    final static void a(LobbyTableRow param0, boolean param1, int param2, boolean param3) {
+    final static void updateLobbyGameOptionControls(LobbyTableRow param0, boolean param1, int param2, boolean param3) {
         LobbyTextIconWidget dupTemp$0 = null;
         int var17_int = 0;
         int var24 = 0;
@@ -361,7 +361,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                   }
                 }
               }
-              if (sk.field_t >= 2 &&
+              if (TypeZeroEncodedNameCredentials.field_t >= 2 &&
                 ScrollableLobbyPane.field_Jb[12]) {
                 var11 = 0;
                 var13 = 0;
@@ -397,7 +397,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                   StartupArchiveAndPanelStyle.field_d[var17_int] = false;
                 }
                 SpriteDecodeAndDisplaySupport.a(var9, -78, 0, -1, var7, -1, param0, param1);
-                if (sk.field_t >= 2 &&
+                if (TypeZeroEncodedNameCredentials.field_t >= 2 &&
                   ScrollableLobbyPane.field_Jb[12]) {
                   MatchPointerControl.field_g = true;
                 }

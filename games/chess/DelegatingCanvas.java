@@ -97,7 +97,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         String stackIn_31_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (RichTextLayout.a(param2, (byte) -29)) {
+          if (RichTextLayout.containsNonAsciiAlphanumeric(param2, (byte) -29)) {
             return false;
           }
           if (LobbyScrollbar.hasUniformCharacters(param2, (byte) 94)) {

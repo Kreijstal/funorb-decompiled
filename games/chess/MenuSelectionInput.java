@@ -392,7 +392,7 @@ final class MenuSelectionInput {
             return stackIn_28_0;
           }
           if (11 == param0) {
-            stackIn_32_0 = MatchingFieldValidator.substituteIndexedPlaceholders(sk.field_o, new String[]{param2}, (byte) -64);
+            stackIn_32_0 = MatchingFieldValidator.substituteIndexedPlaceholders(TypeZeroEncodedNameCredentials.field_o, new String[]{param2}, (byte) -64);
             return stackIn_32_0;
           }
           if (param0 == 12) {

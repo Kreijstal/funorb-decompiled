@@ -17,7 +17,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         field_n = null;
     }
 
-    final static void i(int param0) {
+    final static void updateRematchMenuLabel(int param0) {
         int var2 = Chess.field_G;
         if (param0 <= -9) {
           if (MatchingFieldValidator.field_p.field_m) {
@@ -83,7 +83,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         ModalDialogHost.field_R[36] = WhirlpoolAndBrowserSupport.field_U;
     }
 
-    final static void h(int param0) {
+    final static void returnToLoginScreen(int param0) {
         if (param0 != 12082) {
           return;
         }
@@ -180,7 +180,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void writeCancelTableAction(int param0, int param1, int param2) {
         BitPacketBuffer var3 = EditableTextField.field_U;
         var3.writeCipheredByte(param0, -83);
         var3.writeByte(3, (byte) 83);
@@ -191,9 +191,9 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static LobbyWidget j(int param0) {
+    final static LobbyWidget getLobbyTableListWidget(int param0) {
         if (param0 != -1) {
-          ConfirmedEmailAvailabilityValidator.a(33, 69, -51);
+          ConfirmedEmailAvailabilityValidator.writeCancelTableAction(33, 69, -51);
           return RichTextWidget.field_S.field_Kb;
         }
         return RichTextWidget.field_S.field_Kb;

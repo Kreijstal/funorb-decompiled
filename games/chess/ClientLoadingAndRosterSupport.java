@@ -31,7 +31,7 @@ final class ClientLoadingAndRosterSupport {
           }
           ContactRosterAndTextSupport.field_e = param0.field_I;
           AudioAndLogoMaterialSupport.field_e = param1.field_I;
-          ArchiveRequest.d((byte) -42);
+          ArchiveRequest.clearContactRosters((byte) -42);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "il.B(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

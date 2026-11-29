@@ -43,7 +43,7 @@ final class QuickChatMenu extends LobbyWidget {
         return stackIn_6_0;
     }
 
-    final static void f(byte param0) {
+    final static void drawNoticeMenuContent(byte param0) {
         int var3 = 0;
         int stackIn_17_0 = 0;
         String stackIn_23_0 = null;
@@ -147,7 +147,7 @@ final class QuickChatMenu extends LobbyWidget {
             }
           }
           if (param0 <= 88) {
-            QuickChatMenu.a(35, true);
+            QuickChatMenu.drawLobbyPanelsAndChat(35, true);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -233,7 +233,7 @@ final class QuickChatMenu extends LobbyWidget {
               }
               var8 = (String) null;
               IsaacCipher.a(9822, ChatAndSpriteState.field_g, FullscreenNoticeType.field_c, param1, var5, (String) null);
-              BufferedSocket.a(FullscreenNoticeType.field_c, ChatAndSpriteState.field_g, (byte) -54, var5, TextHotspotBounds.field_p);
+              BufferedSocket.queueQuickChatPhraseToSend(FullscreenNoticeType.field_c, ChatAndSpriteState.field_g, (byte) -54, var5, TextHotspotBounds.field_p);
               ChatAndFontSupport.closeQuickChatMenu(param0 ^ 24);
               DialogMessagePane.h((byte) -120);
             }
@@ -486,7 +486,7 @@ final class QuickChatMenu extends LobbyWidget {
         return false;
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void drawLobbyPanelsAndChat(int param0, boolean param1) {
         if (param0 > -18) {
           QuickChatMenu.isAsciiDigit(42, 'ￖ');
         }
@@ -498,10 +498,10 @@ final class QuickChatMenu extends LobbyWidget {
           SoftwareRasterizer.darkenRectangleHalf(LobbySessionSupport.field_f.field_a.field_mb, LobbySessionSupport.field_f.field_a.field_V, LobbySessionSupport.field_f.field_a.field_M, LobbySessionSupport.field_f.field_a.field_pb);
           LobbySessionSupport.field_f.field_a.drawWidgetFromRoot(false, param1);
         }
-        SecondaryNodeDeque.a(16384, param1);
+        SecondaryNodeDeque.drawLobbyChatAndAgeForm(16384, param1);
     }
 
-    final static void k(int param0) {
+    final static void drawStartupLogoMeshes(int param0) {
         int var15 = 0;
         int var17_int = 0;
         int var18 = 0;
@@ -547,7 +547,7 @@ final class QuickChatMenu extends LobbyWidget {
           for (var3 = 0; var3 < var1_int; var3++) {
             var4_ref_em = LobbyWidgetNode.field_v[var3];
             var4_ref_em.computeMeshBoundsIfNeeded(32767);
-            SecondaryNodeDeque.a((byte) 25, var3);
+            SecondaryNodeDeque.updateStartupLogoMeshTransform((byte) 25, var3);
             var5 = var4_ref_em.field_K + var4_ref_em.field_P >> 1;
             var6 = var4_ref_em.field_v + var4_ref_em.field_I >> 1;
             var7 = var4_ref_em.field_n + var4_ref_em.field_x >> 1;
@@ -592,12 +592,12 @@ final class QuickChatMenu extends LobbyWidget {
             }
             var2[var16] = -2147483648;
             var17 = LobbyWidgetNode.field_v[var16];
-            SecondaryNodeDeque.a((byte) 25, var16);
+            SecondaryNodeDeque.updateStartupLogoMeshTransform((byte) 25, var16);
             for (var18 = 0; var18 < 3; var18++) {
               ArchiveProvider.field_b[var18] = ArchiveProvider.field_b[var18] + ByteArrayPoolSupport.field_a[var15][var18];
             }
             LoginMethodsAndMeshSupport.projectMeshAndBucketFaces(false, QuickChatCacheSupport.field_c, (byte) -98, ArchiveProvider.field_b, false, var17, true);
-            AlphaWidgetContainer.a(var8Lifetime1, var17, var14, var9Lifetime1, 29521, var12Lifetime1, var13Lifetime1, var7Lifetime1);
+            AlphaWidgetContainer.drawDepthSortedMeshFaces(var8Lifetime1, var17, var14, var9Lifetime1, 29521, var12Lifetime1, var13Lifetime1, var7Lifetime1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

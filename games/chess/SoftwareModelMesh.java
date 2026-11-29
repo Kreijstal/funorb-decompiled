@@ -336,7 +336,7 @@ final class SoftwareModelMesh extends ModelMeshBase {
           }
         }
         if (field_r) {
-          BufferedSocket.a(field_l, 0, 0, field_L, var7 - 1);
+          BufferedSocket.sortPairedIntArraysDescending(field_l, 0, 0, field_L, var7 - 1);
           if (this.field_u == null) {
             for (var8Lifetime2 = 0; var8Lifetime2 < var7; var8Lifetime2++) {
               this.drawFace(field_L[var8Lifetime2]);

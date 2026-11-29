@@ -68,7 +68,7 @@ final class AccountAndMenuSupport {
         return stackIn_9_0;
     }
 
-    final static void a(byte param0, String param1, int param2, boolean param3, boolean param4) {
+    final static void configureNoticeMenuChoices(byte param0, String param1, int param2, boolean param3, boolean param4) {
         String stackIn_4_0 = null;
         String stackIn_25_0 = null;
         int stackIn_25_1 = 0;
@@ -170,7 +170,7 @@ final class AccountAndMenuSupport {
             LobbyMenuAndPiecePreviewResources.field_d = stackIn_38_0 + stackIn_39_1;
           }
           LobbyTabLayout.field_c = LobbyScrollbar.field_Fb - (LobbyMenuAndPiecePreviewResources.field_d >> 1);
-          StatefulWidgetRenderer.field_u.initializeSelection(0, EditableTextField.a((byte) 107, BufferedSocket.field_k, ClientAudioAndRenderSupport.field_b), param4, 0);
+          StatefulWidgetRenderer.field_u.initializeSelection(0, EditableTextField.getNoticeMenuRowAtPoint((byte) 107, BufferedSocket.field_k, ClientAudioAndRenderSupport.field_b), param4, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -198,12 +198,12 @@ final class AccountAndMenuSupport {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearMenuAndChatCodecReferences(int param0) {
         field_b = (byte[][]) null;
         field_c = null;
         if (param0 != 1) {
           String var2 = (String) null;
-          AccountAndMenuSupport.a((byte) 53, (String) null, 88, true, false);
+          AccountAndMenuSupport.configureNoticeMenuChoices((byte) 53, (String) null, 88, true, false);
         }
     }
 

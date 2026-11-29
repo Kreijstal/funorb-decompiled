@@ -9,12 +9,12 @@ final class LobbyTabLayout {
     final static void a(byte param0) {
         if (param0 < 21) {
           LobbyTabLayout.a((byte) -89);
-          BufferedSocket.b(68);
-          ArchiveIndex.a((byte) 19);
+          BufferedSocket.advanceChatPanelTransition(68);
+          ArchiveIndex.advanceAccountPanelAnimation((byte) 19);
           return;
         }
-        BufferedSocket.b(68);
-        ArchiveIndex.a((byte) 19);
+        BufferedSocket.advanceChatPanelTransition(68);
+        ArchiveIndex.advanceAccountPanelAnimation((byte) 19);
     }
 
     final void layoutLobbyTabContents(int param0, int param1, int param2, int param3, boolean param4) {

@@ -170,7 +170,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static void b(int param0, int param1, int param2, int param3) {
+    final static void writeBirthDateSubmission(int param0, int param1, int param2, int param3) {
         ProxySocketConnector.field_h.position = 0;
         ProxySocketConnector.field_h.writeByte(12, (byte) 65);
         ProxySocketConnector.field_h.writeInt(EncodedNameLoginCredentials.field_d.nextInt(), (byte) -81);
@@ -222,7 +222,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static void a(int param0, ScrollableLobbyPanel param1, boolean param2, int param3, int param4) {
+    final static void updateLobbyPlayerRows(int param0, ScrollableLobbyPanel param1, boolean param2, int param3, int param4) {
         int var27_int = 0;
         ScrollableLobbyPanel stackIn_40_0 = null;
         boolean stackIn_41_1 = false;
@@ -343,7 +343,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             if (var12.field_I == null) {
               var12.field_Ob = new LobbyWidget(0L, QuickChatParameterType.field_f);
               var12.addChildWidget((byte) 127, var12.field_Ob);
-              var12.field_Kb = new LobbyWidget(0L, sk.field_v);
+              var12.field_Kb = new LobbyWidget(0L, TypeZeroEncodedNameCredentials.field_v);
               if (AccountSessionState.field_c) {
                 var12.addChildWidget((byte) 123, var12.field_Kb);
               }
@@ -433,7 +433,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                     var12.field_Gb.field_db = ScrollableLobbyPane.field_Eb;
                   } else {
                     var12.field_Ob.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(ChessMatchStatsSubmission.field_x, new String[]{var20}, (byte) -110);
-                    var12.field_Gb.field_db = sk.field_s;
+                    var12.field_Gb.field_db = TypeZeroEncodedNameCredentials.field_s;
                     var12.field_Ub.field_db = ChessScreenAndThemeSupport.field_e;
                   }
                 }

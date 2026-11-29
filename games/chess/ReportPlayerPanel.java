@@ -152,7 +152,7 @@ final class ReportPlayerPanel extends LobbyWidget {
             this.field_Eb.addChildWidget((byte) 125, this.field_Ib);
             this.field_Ib.field_S = "|";
             if (!(5 > StandardContentDialog.field_rb) ||
-              !(sk.field_t < 2)) {
+              !(TypeZeroEncodedNameCredentials.field_t < 2)) {
               regionExit1: {
                 stackIn_7_0 = this;
                 stackIn_7_1 = null;
@@ -163,7 +163,7 @@ final class ReportPlayerPanel extends LobbyWidget {
                   stackIn_7_0Lifetime1 = this;
                   stackIn_7_1Lifetime1 = null;
                   stackIn_7_2Lifetime1 = null;
-                  if (sk.field_t < 2) {
+                  if (TypeZeroEncodedNameCredentials.field_t < 2) {
                     stackIn_8_0 = this;
                     stackIn_8_1 = null;
                     stackIn_8_2 = null;
@@ -723,7 +723,7 @@ final class ReportPlayerPanel extends LobbyWidget {
                   stackIn_69_0 = -3;
                   break;
                 }
-                if (!(stackIn_69_0 < ~sk.field_t) &&
+                if (!(stackIn_69_0 < ~TypeZeroEncodedNameCredentials.field_t) &&
                   ScrollableLobbyPane.field_Jb[12]) {
                   var10 = 2;
                 }
@@ -836,7 +836,7 @@ final class ReportPlayerPanel extends LobbyWidget {
                   stackIn_131_0 = -3;
                   break;
                 }
-                if (stackIn_131_0 >= ~sk.field_t &&
+                if (stackIn_131_0 >= ~TypeZeroEncodedNameCredentials.field_t &&
                   ScrollableLobbyPane.field_Jb[12]) {
                   var16 = 0;
                 }
@@ -970,7 +970,7 @@ final class ReportPlayerPanel extends LobbyWidget {
           var5_int = -71 % ((-3 - param1) / 54);
           if (null != LobbyScrollbar.field_Rb) {
             if (LobbyAssetsAndRequests.field_d.field_L != 0) {
-              ConfirmedEmailAvailabilityValidator.a(param4, LobbyScrollbar.field_Rb.getLobbyTableId((byte) -80), 28113);
+              ConfirmedEmailAvailabilityValidator.writeCancelTableAction(param4, LobbyScrollbar.field_Rb.getLobbyTableId((byte) -80), 28113);
             }
             if (ChessScreenController.field_g.field_L != 0) {
               SocketArchiveNetworkClient.field_w = true;
@@ -981,7 +981,7 @@ final class ReportPlayerPanel extends LobbyWidget {
             if (BufferedSocket.field_d.field_L != 0) {
               LobbyOverlayState.field_a = false;
             }
-            NameSuggestionsPanel.a(LobbyScrollbar.field_Rb, false, param4, true);
+            NameSuggestionsPanel.updateLobbyGameOptionControls(LobbyScrollbar.field_Rb, false, param4, true);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

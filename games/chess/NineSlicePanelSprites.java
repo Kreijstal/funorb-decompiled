@@ -92,7 +92,7 @@ final class NineSlicePanelSprites {
           }
           if (ChatAndSpriteState.field_g == 2 &&
             !BrowserLoginMethod.b((byte) 75)) {
-            boolean decompiledSharedTail0 = !(RichTextLayout.a(PasswordLoginCredentials.field_f, 75));
+            boolean decompiledSharedTail0 = !(RichTextLayout.hasFriendWithName(PasswordLoginCredentials.field_f, 75));
             if (!decompiledSharedTail0) {
               var2 = MatchingFieldValidator.substituteIndexedPlaceholders(StrongCacheEntry.field_x, new String[]{FullscreenNoticeType.field_c}, (byte) -57);
               decompiledSharedTail0 = (var10 != 0);
@@ -102,7 +102,7 @@ final class NineSlicePanelSprites {
             }
             if (MusicVolumeAndChatState.field_c) {
               BufferedRandomAccessFile.addLocalChatMessage((String) null, (String) null, 2, 0, (String) (var2), false);
-              MusicPatch.a(-98);
+              MusicPatch.closeActiveQuickChatMenu(-98);
             }
           }
           if (var2 == null &&
@@ -111,7 +111,7 @@ final class NineSlicePanelSprites {
             var2 = SecondaryNodeHashTable.field_e;
           }
           if (var2 != null) {
-            TextLineMetrics.a((String) (var2), 0, -1, (String) null, AccountNameAvailabilityValidator.field_l);
+            TextLineMetrics.setChatHeaderText((String) (var2), 0, -1, (String) null, AccountNameAvailabilityValidator.field_l);
           } else {
             var3 = LobbyWidget.field_J;
             var3 = DiskCacheWorker.a(-11307, var3);
@@ -184,7 +184,7 @@ final class NineSlicePanelSprites {
                 }
               }
             }
-            TextLineMetrics.a(var4 + BitmapFont.escapeMarkup(ChatTextAndNavigationSupport.field_c.toString()), var7, -1, var5, TextFieldValidator.field_i[var6]);
+            TextLineMetrics.setChatHeaderText(var4 + BitmapFont.escapeMarkup(ChatTextAndNavigationSupport.field_c.toString()), var7, -1, var5, TextFieldValidator.field_i[var6]);
             if (!SingleChildWidgetContainer.field_L) {
               AccountResultAndMouseInputState.field_c.field_F = false;
             }

@@ -19,7 +19,7 @@ class DualLinkNode extends IntrusiveNode {
 
     final static LoginCredentials createLoginCredentials(boolean param0, String param1, byte param2, String param3, long param4) {
         RuntimeException var6 = null;
-        sk stackIn_5_0 = null;
+        TypeZeroEncodedNameCredentials stackIn_5_0 = null;
         PasswordLoginCredentials stackIn_7_0 = null;
         EncodedNameLoginCredentials stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
@@ -35,7 +35,7 @@ class DualLinkNode extends IntrusiveNode {
             return (LoginCredentials) ((Object) stackIn_7_0);
           }
           if (param0) {
-            stackIn_5_0 = new sk(param4, param1);
+            stackIn_5_0 = new TypeZeroEncodedNameCredentials(param4, param1);
             return (LoginCredentials) ((Object) stackIn_5_0);
           }
           if (param2 <= 32) {
@@ -117,7 +117,7 @@ class DualLinkNode extends IntrusiveNode {
                   var4 = stackIn_77_0;
                   stackIn_81_0 = -7093;
                   stackIn_82_1 = (param3) && (ChessMatchStatsSubmission.shouldDrawClientFrame(true)) && (var4 == 0);
-                  DebouncedFieldValidator.a(stackIn_81_0, stackIn_82_1);
+                  DebouncedFieldValidator.drawLobbyLayers(stackIn_81_0, stackIn_82_1);
                 }
               } else {
                 if (ClientContextException.field_e.length <= param1) {
@@ -130,7 +130,7 @@ class DualLinkNode extends IntrusiveNode {
                     var4 = stackIn_95_0;
                     stackIn_99_0 = -7093;
                     stackIn_100_1 = (param3) && (ChessMatchStatsSubmission.shouldDrawClientFrame(true)) && (var4 == 0);
-                    DebouncedFieldValidator.a(stackIn_99_0, stackIn_100_1);
+                    DebouncedFieldValidator.drawLobbyLayers(stackIn_99_0, stackIn_100_1);
                   }
                 } else {
                   ClientContextException.field_e[param1].drawChessScreen((byte) 59);
@@ -143,7 +143,7 @@ class DualLinkNode extends IntrusiveNode {
                     var4 = stackIn_112_0;
                     stackIn_116_0 = -7093;
                     stackIn_117_1 = (param3) && (ChessMatchStatsSubmission.shouldDrawClientFrame(true)) && (var4 == 0);
-                    DebouncedFieldValidator.a(stackIn_116_0, stackIn_117_1);
+                    DebouncedFieldValidator.drawLobbyLayers(stackIn_116_0, stackIn_117_1);
                   }
                 }
               }
@@ -156,13 +156,13 @@ class DualLinkNode extends IntrusiveNode {
                     var4 = 0;
                     stackIn_14_0 = -7093;
                     stackIn_15_1 = (param3) && (ChessMatchStatsSubmission.shouldDrawClientFrame(true)) && (var4 == 0);
-                    DebouncedFieldValidator.a(stackIn_14_0, stackIn_15_1);
+                    DebouncedFieldValidator.drawLobbyLayers(stackIn_14_0, stackIn_15_1);
                   } else {
                     stackIn_22_0 = (!SingleChildWidgetContainer.field_L) ? 0 : 1;
                     var4 = stackIn_22_0;
                     stackIn_26_0 = -7093;
                     stackIn_27_1 = (param3) && (ChessMatchStatsSubmission.shouldDrawClientFrame(true)) && (var4 == 0);
-                    DebouncedFieldValidator.a(stackIn_26_0, stackIn_27_1);
+                    DebouncedFieldValidator.drawLobbyLayers(stackIn_26_0, stackIn_27_1);
                   }
                 }
               } else {
@@ -182,7 +182,7 @@ class DualLinkNode extends IntrusiveNode {
                   var4 = stackIn_39_0;
                   stackIn_43_0 = -7093;
                   stackIn_44_1 = (param3) && (ChessMatchStatsSubmission.shouldDrawClientFrame(true)) && (var4 == 0);
-                  DebouncedFieldValidator.a(stackIn_43_0, stackIn_44_1);
+                  DebouncedFieldValidator.drawLobbyLayers(stackIn_43_0, stackIn_44_1);
                   if (param2 != -86) {
                     DualLinkNode.drawCurrentChessScreen(true, -111, (byte) 19, true);
                   }
@@ -198,7 +198,7 @@ class DualLinkNode extends IntrusiveNode {
                   var4 = stackIn_58_0;
                   stackIn_62_0 = -7093;
                   stackIn_63_1 = (param3) && (ChessMatchStatsSubmission.shouldDrawClientFrame(true)) && (var4 == 0);
-                  DebouncedFieldValidator.a(stackIn_62_0, stackIn_63_1);
+                  DebouncedFieldValidator.drawLobbyLayers(stackIn_62_0, stackIn_63_1);
                 }
               }
             }

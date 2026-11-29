@@ -42,7 +42,7 @@ final class BufferedSocket implements Runnable {
           }
           if (param2 != -87) {
             var7 = (int[]) null;
-            BufferedSocket.a((int[]) null, 27, -70, (int[]) null, -84);
+            BufferedSocket.sortPairedIntArraysDescending((int[]) null, 27, -70, (int[]) null, -84);
           }
           while (0 < param1) {
             var5_int = this.field_j.read(param0, param3, param1);
@@ -186,7 +186,7 @@ final class BufferedSocket implements Runnable {
           return 0;
         }
         if (param0 != 0) {
-          BufferedSocket.a((String) null, 112, (byte) -30, -125, -34L);
+          BufferedSocket.queueQuickChatPhraseToSend((String) null, 112, (byte) -30, -125, -34L);
         }
         return this.field_j.available();
     }
@@ -228,7 +228,7 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static void a(int param0, ResourceArchive param1, ResourceArchive param2, ResourceArchive param3) {
+    final static void loadSharedInterfaceAssets(int param0, ResourceArchive param1, ResourceArchive param2, ResourceArchive param3) {
         IndexedSprite[] var14 = null;
         int var11_int = 0;
         RgbSprite var15 = null;
@@ -311,10 +311,10 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static void a(String param0, int param1, byte param2, int param3, long param4) {
+    final static void queueQuickChatPhraseToSend(String param0, int param1, byte param2, int param3, long param4) {
         try {
           if (param2 != -54) {
-            BufferedSocket.b(50);
+            BufferedSocket.advanceChatPanelTransition(50);
           }
           PendingProgressSubmission.field_m = true;
           DirectByteStorage.field_i = param3;
@@ -326,7 +326,7 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static void b(int param0) {
+    final static void advanceChatPanelTransition(int param0) {
         int var1 = -2 / ((-19 - param0) / 49);
         if (Chess.field_E != EncodedNameLoginCredentials.field_j.field_i) {
           VertexNormalAccumulator.field_a = VertexNormalAccumulator.field_a + (-Chess.field_E + EncodedNameLoginCredentials.field_j.field_i);
@@ -336,7 +336,7 @@ final class BufferedSocket implements Runnable {
           CachedArchiveSource.field_F = CachedArchiveSource.field_F - 1;
         }
         if (CachedArchiveSource.field_F > 0) {
-          DebouncedFieldValidator.a((byte) -89);
+          DebouncedFieldValidator.layoutChatPanelTransition((byte) -89);
         }
     }
 
@@ -397,7 +397,7 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static void a(int[] param0, int param1, int param2, int[] param3, int param4) {
+    final static void sortPairedIntArraysDescending(int[] param0, int param1, int param2, int[] param3, int param4) {
         int var10 = 0;
         int stackIn_5_0 = 0;
         RuntimeException stackIn_18_0 = null;
@@ -443,12 +443,12 @@ final class BufferedSocket implements Runnable {
             param0[var6] = var7;
             param3[param4] = param3[var6];
             param3[var6] = var8;
-            BufferedSocket.a(param0, param1, 0, param3, var6 - 1);
-            BufferedSocket.a(param0, var6 + 1, 0, param3, param4);
+            BufferedSocket.sortPairedIntArraysDescending(param0, param1, 0, param3, var6 - 1);
+            BufferedSocket.sortPairedIntArraysDescending(param0, var6 + 1, 0, param3, param4);
           }
           if (param2 != 0) {
             var14 = (int[]) null;
-            BufferedSocket.a((int[]) null, 112, -123, (int[]) null, 20);
+            BufferedSocket.sortPairedIntArraysDescending((int[]) null, 112, -123, (int[]) null, 20);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

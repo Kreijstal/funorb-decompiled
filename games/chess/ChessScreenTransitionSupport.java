@@ -274,7 +274,7 @@ final class ChessScreenTransitionSupport {
           ChatAndSpriteState.field_b = 0;
         }
         if (DropTargetWidgetContainer.field_P) {
-          TextLineMetrics.a(param0 + 31645);
+          TextLineMetrics.closeLobbyInputOverlays(param0 + 31645);
           AccountCheckboxRenderer.clearLobbyRosterState(true);
           LobbyScrollbar.field_Lb = null;
           DropTargetWidgetContainer.field_P = false;

@@ -613,7 +613,7 @@ final class ChessTextAndInterfaceSupport {
         }
     }
 
-    final static void a(int param0, int param1, boolean param2, int param3) {
+    final static void updateChatPanelInputAndRows(int param0, int param1, boolean param2, int param3) {
         LobbyWidget stackIn_36_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var4_int = 0;
@@ -635,7 +635,7 @@ final class ChessTextAndInterfaceSupport {
           if (CachedArchiveSource.field_F <= 0) {
             return;
           }
-          DebouncedFieldValidator.a((byte) -89);
+          DebouncedFieldValidator.layoutChatPanelTransition((byte) -89);
           AccountNameAvailabilityValidator.field_m.updateRootWidgetInput(param2, (byte) 88);
           if (AccountRegistrationPanel.field_O != null) {
             boolean decompiledSharedTail0 = !(!LobbyChatMenuState.field_b);
@@ -675,7 +675,7 @@ final class ChessTextAndInterfaceSupport {
           if (stackIn_36_0.field_L != 0) {
             GzipInflater.field_h = new ReportPlayerPanel(ContentTransitionDialog.field_jb.field_U, ContentTransitionDialog.field_jb.field_wb, ContentTransitionDialog.field_jb.field_M, ContentTransitionDialog.field_jb.field_pb, param3, ToggleCheckboxWidget.field_P, PendingProgressSubmission.field_s, SectorCacheStore.field_b, EditableTextField.field_P, QuickChatCategoryCache.field_g, MarkerSliderRenderer.field_k, (String) null, 0L);
           }
-          var4 = TextLineMetrics.a(BirthDateValidator.field_g, param1, SoundCache.field_g, param0 ^ -6836);
+          var4 = TextLineMetrics.updateChatHistoryRows(BirthDateValidator.field_g, param1, SoundCache.field_g, param0 ^ -6836);
           if (var4 != null) {
             ChatContextAndLeaderboardSupport.openChatMessageContextMenu(var4, -90);
           }

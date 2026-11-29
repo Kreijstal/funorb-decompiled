@@ -286,7 +286,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         if (param0 != -23) {
           return;
         }
-        QuickChatMenu.a(param0 ^ 13, param1);
+        QuickChatMenu.drawLobbyPanelsAndChat(param0 ^ 13, param1);
         LogoMaterialRecord.a((byte) -119, param1);
     }
 

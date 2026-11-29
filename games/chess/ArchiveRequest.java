@@ -139,7 +139,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         }
     }
 
-    final static void d(byte param0) {
+    final static void clearContactRosters(byte param0) {
         DualLinkNode var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;

@@ -113,7 +113,7 @@ class EditableTextField extends InteractiveWidget {
             param2 = "";
           }
           if (param0 != 0) {
-            EditableTextField.a((byte) 44, 60, -34);
+            EditableTextField.getNoticeMenuRowAtPoint((byte) 44, 60, -34);
           }
           this.field_v = param2;
           var4_int = param2.length();
@@ -291,7 +291,7 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static int a(byte param0, int param1, int param2) {
+    final static int getNoticeMenuRowAtPoint(byte param0, int param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -336,7 +336,7 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static double a(int param0, double param1) {
+    final static double sampleCosineTable(int param0, double param1) {
         if (param0 != -17513) {
           field_U = (BitPacketBuffer) null;
         }
@@ -512,7 +512,7 @@ class EditableTextField extends InteractiveWidget {
           ((TextFieldListener) (this.field_p)).onTextChanged(this, 10999);
         }
         if (param0 != 63) {
-          EditableTextField.a((byte) 32, -122, 110);
+          EditableTextField.getNoticeMenuRowAtPoint((byte) 32, -122, 110);
         }
     }
 
@@ -541,7 +541,7 @@ class EditableTextField extends InteractiveWidget {
           }
         }
         if (param3 != 0) {
-          EditableTextField.a(95, 0.2911132497082521);
+          EditableTextField.sampleCosineTable(95, 0.2911132497082521);
         }
     }
 

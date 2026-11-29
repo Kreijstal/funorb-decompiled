@@ -48,7 +48,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(int param0, LogoMeshData param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void drawDepthSortedMeshFaces(int param0, LogoMeshData param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int stackIn_18_0 = 0;
         int[] stackIn_20_0 = null;
         int stackIn_21_1 = 0;
@@ -271,14 +271,14 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           var7.drawWithOpacity(this.field_u + param3, param0 + this.field_r, this.field_R);
           if (param2 > -80) {
             LogoMeshData var6 = (LogoMeshData) null;
-            AlphaWidgetContainer.a(-25, (LogoMeshData) null, -102, -7, -85, 43, 21, 65);
+            AlphaWidgetContainer.drawDepthSortedMeshFaces(-25, (LogoMeshData) null, -102, -7, -85, 43, 21, 65);
           }
           return;
         }
         this.field_M.drawWidget(param0 + this.field_r, param1, -108, param3 + this.field_u);
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void drawSlidingLobbyPanels(int param0, boolean param1) {
         if (param0 != -1) {
           field_T = -61;
         }
@@ -312,7 +312,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
         if (param0 < 90) {
           var2 = (LogoMeshData) null;
-          AlphaWidgetContainer.a(40, (LogoMeshData) null, 32, -29, 40, -127, 89, -102);
+          AlphaWidgetContainer.drawDepthSortedMeshFaces(40, (LogoMeshData) null, 32, -29, 40, -127, 89, -102);
         }
         if (RichTextWidget.field_V == 0) {
           if (!ReflectionCheckRequest.field_m.ensureIndexLoaded((byte) 123)) {

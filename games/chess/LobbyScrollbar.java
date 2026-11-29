@@ -153,7 +153,7 @@ final class LobbyScrollbar extends LobbyWidget {
     final static boolean a(int param0, int param1, int param2) {
         int var3 = LobbySelectionState.field_d != null ? 1 : 0;
         if (9 == AccountRequestText.field_a &&
-          EncodedNameLoginCredentials.a(BufferedSocket.field_s, (byte) -43, WeightedLruCache.field_b, FullscreenFocusCanvas.field_f, LobbyRosterAndInterfaceSupport.field_i)) {
+          EncodedNameLoginCredentials.canOpenQuickChatOptions(BufferedSocket.field_s, (byte) -43, WeightedLruCache.field_b, FullscreenFocusCanvas.field_f, LobbyRosterAndInterfaceSupport.field_i)) {
           if (BufferedSocket.field_s != 2 &&
             var3 != 0) {
             return false;

@@ -202,7 +202,7 @@ final class LobbyContextMenuController {
           return true;
         }
         if (param0 == 18) {
-          ArchiveIndex.a(this.field_i, this.field_j, 112);
+          ArchiveIndex.openPrivateQuickChat(this.field_i, this.field_j, 112);
           return true;
         }
         if (param0 == 11) {
@@ -218,7 +218,7 @@ final class LobbyContextMenuController {
           return true;
         }
         if (param0 == 14) {
-          BirthDateChatEnableForm.n(-66);
+          BirthDateChatEnableForm.enableLobbyChatInput(-66);
           return true;
         }
         if (param0 == 20) {
@@ -570,11 +570,11 @@ final class LobbyContextMenuController {
             return true;
           }
           if (param1 == 2) {
-            TextLineMetrics.a(param2, 3, this.field_d);
+            TextLineMetrics.writeAcceptTableInvitation(param2, 3, this.field_d);
             return true;
           }
           if (param1 == 3) {
-            ConfirmedEmailAvailabilityValidator.a(param2, this.field_d, param0 ^ 32284);
+            ConfirmedEmailAvailabilityValidator.writeCancelTableAction(param2, this.field_d, param0 ^ 32284);
             return true;
           }
           if (10 == param1) {

@@ -67,7 +67,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!EncodedNameLoginCredentials.a(param2, (byte) -43, param3, param1, param0)) {
+          if (!EncodedNameLoginCredentials.canOpenQuickChatOptions(param2, (byte) -43, param3, param1, param0)) {
             return false;
           }
           if (1 == param2) {

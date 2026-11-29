@@ -695,7 +695,7 @@ final class ChessMatchSession {
           this.field_f > 0) {
           VertexNormalAccumulator.field_e = new ChessMatchStatsSubmission(36, 65499, this.field_o, this.field_x, this.field_z, this.field_s, new int[]{this.field_f});
           if (!PcmOutputWorker.a(-3)) {
-            RegistrationAgreementPane.a(VertexNormalAccumulator.field_e, -124, 3);
+            RegistrationAgreementPane.queueHighscoreSubmission(VertexNormalAccumulator.field_e, -124, 3);
           }
         }
         if (param0 <= 101) {
@@ -968,7 +968,7 @@ final class ChessMatchSession {
           WhirlpoolHasher.applyMatchButtonStyle(PasswordLoginCredentials.field_d, param0 - 16777215);
           PasswordLoginCredentials.field_d.drawButtonForPointerState((byte) 126);
         }
-        if (sk.field_t >= 2 &&
+        if (TypeZeroEncodedNameCredentials.field_t >= 2 &&
           ByteArrayPoolSupport.field_c) {
           ClientOverlayAndReplySupport.field_b.drawString("FPS: " + LobbyAndLogoSupport.field_a, 0, ClientOverlayAndReplySupport.field_b.field_q, 1, -1);
         }
@@ -1136,7 +1136,7 @@ final class ChessMatchSession {
           }
           this.field_B.markMatchFinished((byte) 93, this.field_B.field_f);
         }
-        if (2 <= sk.field_t) {
+        if (2 <= TypeZeroEncodedNameCredentials.field_t) {
         }
         boolean decompiledFrameRemainder0 = true;
         this.updateMatchChatToggle(param1, -2);

@@ -98,7 +98,7 @@ final class IntrusiveDequeIterator {
         }
     }
 
-    final IntrusiveNode b(byte param0) {
+    final IntrusiveNode nextForward(byte param0) {
         IntrusiveNode var2 = this.field_c;
         if (var2 == this.field_b.sentinel) {
           this.field_c = null;
@@ -149,7 +149,7 @@ final class IntrusiveDequeIterator {
         }
     }
 
-    final IntrusiveNode c(int param0) {
+    final IntrusiveNode beginBackward(int param0) {
         IntrusiveNode var2 = this.field_b.sentinel.previous;
         if (param0 != -20229) {
           return (IntrusiveNode) null;
@@ -175,7 +175,7 @@ final class IntrusiveDequeIterator {
         return (IntrusiveNode) null;
     }
 
-    final IntrusiveNode a(byte param0) {
+    final IntrusiveNode beginForward(byte param0) {
         IntrusiveNode var2 = this.field_b.sentinel.next;
         if (var2 != this.field_b.sentinel) {
           this.field_c = var2.next;

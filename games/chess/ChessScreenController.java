@@ -439,10 +439,10 @@ final class ChessScreenController {
               if (param1 == ~param2.length()) {
                 var5Lifetime6 = var7 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
                 if (Chess.field_G != 0) {
-                  var5Lifetime6 = var5Lifetime6 + "; Expires=" + sk.formatCookieExpiryDate(5, 94608000000L + ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2)) + "; Max-Age=" + 94608000L;
+                  var5Lifetime6 = var5Lifetime6 + "; Expires=" + TypeZeroEncodedNameCredentials.formatCookieExpiryDate(5, 94608000000L + ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2)) + "; Max-Age=" + 94608000L;
                 }
               } else {
-                var5Lifetime6 = var5Lifetime6 + "; Expires=" + sk.formatCookieExpiryDate(5, 94608000000L + ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2)) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var5Lifetime6 + "; Expires=" + TypeZeroEncodedNameCredentials.formatCookieExpiryDate(5, 94608000000L + ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2)) + "; Max-Age=" + 94608000L;
               }
               JavaScriptBridge.evaluate((byte) -81, "document.cookie=\"" + var5Lifetime6 + "\"", param0);
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
@@ -1309,7 +1309,7 @@ final class ChessScreenController {
                     }
                   }
                   if (this.field_e.isLeftPressed(-97)) {
-                    LoginCredentials.a(false);
+                    LoginCredentials.decreaseMusicVolume(false);
                   }
                   if (this.field_e.isRightPressed(97)) {
                     TextFieldValidator.g(1);
@@ -1743,7 +1743,7 @@ final class ChessScreenController {
         if (!LobbyPlayerRow.field_bc &&
           !ContextMenuOverlayState.field_a) {
           while (true) {
-            if (MusicPatch.d(18954)) {
+            if (MusicPatch.pollInputKeyEvent(18954)) {
               this.processMenuKeyboardInput((byte) 101);
               if (var3 == 0) {
                 continue;

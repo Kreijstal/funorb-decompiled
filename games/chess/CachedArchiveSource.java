@@ -424,7 +424,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           }
           if (null == ArchiveIndex.field_a) {
             if (DirectByteStorage.field_f) {
-              if (ValidationStatusWidget.i((byte) -121) > 30000L) {
+              if (ValidationStatusWidget.getLoginRequestElapsedMillis((byte) -121) > 30000L) {
                 LoginBootstrapSupport.field_c = MultiMarkerSliderWidget.field_Q;
                 if (var13 != 0) {
                   LoginBootstrapSupport.field_c = QuickChatParameterAndSpriteSupport.field_b;

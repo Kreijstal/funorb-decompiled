@@ -81,7 +81,7 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean hasFriendWithName(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
@@ -296,7 +296,7 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean containsNonAsciiAlphanumeric(String param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -341,7 +341,7 @@ final class RichTextLayout extends TextLayout {
         field_i = null;
     }
 
-    final static boolean a(byte param0, int param1, boolean param2, int param3, int param4, int param5, int param6) {
+    final static boolean processLobbyOverlayInput(byte param0, int param1, boolean param2, int param3, int param4, int param5, int param6) {
         if (AccountAndLobbyOverlaySupport.isLobbyOverlayActive((byte) 95)) {
           NumericDateInputWidget.a(param4, param2, param3, -1);
           if (LobbyMenuAndLeaderboardState.field_d != null &&

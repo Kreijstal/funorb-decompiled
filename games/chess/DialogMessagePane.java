@@ -53,7 +53,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
     public static void a(int param0) {
         field_M = null;
         if (param0 <= 39) {
-          DialogMessagePane.i((byte) -58);
+          DialogMessagePane.processFullscreenDialogInput((byte) -58);
           field_T = null;
           return;
         }
@@ -105,7 +105,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         }
     }
 
-    final static void g(byte param0) {
+    final static void layoutLoginInterface(byte param0) {
         int var1 = 0;
         int var2 = 0;
         int var3 = 0;
@@ -193,7 +193,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         }
     }
 
-    final static void i(byte param0) {
+    final static void processFullscreenDialogInput(byte param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -212,7 +212,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             return;
           }
           DropTargetWidgetContainer.field_V.advanceDialogs((byte) 64);
-          while (MusicPatch.d(18954)) {
+          while (MusicPatch.pollInputKeyEvent(18954)) {
             DropTargetWidgetContainer.field_V.processKeyInput(LobbyTabbedPanel.field_Ib, -110, AccountRequestText.field_a);
           }
           return;

@@ -38,7 +38,7 @@ final class LobbyAndLogoSupport {
           TriangleRasterizer.useRasterClip();
           SoftwareRasterizer.clearRaster();
           LobbyActionAndBoardResources.field_a = 0;
-          QuickChatMenu.k(9);
+          QuickChatMenu.drawStartupLogoMeshes(9);
           var2 = var1.copy();
           for (var3 = 0; var3 < 15; var3++) {
             var2.drawSilhouette(-2, -2, 16777215);
@@ -145,7 +145,7 @@ final class LobbyAndLogoSupport {
         String var5_ref_String = null;
         int var5 = 0;
         int var6 = 0;
-        ContactListRow var3 = LobbyRosterAndInterfaceSupport.a(param0, param2, -128);
+        ContactListRow var3 = LobbyRosterAndInterfaceSupport.updateLobbyFriendRoster(param0, param2, -128);
         LobbyContextMenuController var4_ref_dhLifetime1;
         if (var3 != null) {
           LobbyMenuAndLeaderboardState.field_d.addPlayerTableActions(0, false);

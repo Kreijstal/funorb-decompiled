@@ -104,7 +104,7 @@ final class GameConnectionStage {
           try {
             if (false) throw (IOException) null;
             if (0 <= var2_int &&
-              ValidationStatusWidget.i((byte) -128) <= 30000L) {
+              ValidationStatusWidget.getLoginRequestElapsedMillis((byte) -128) <= 30000L) {
               return false;
             }
             ImageProducerRasterBuffer.closeLobbySocket(65280);

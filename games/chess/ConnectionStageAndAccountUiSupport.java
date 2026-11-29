@@ -85,7 +85,7 @@ final class ConnectionStageAndAccountUiSupport {
           }
           if (0 != ImageProducerRasterBuffer.field_l.field_L && (AlphaWidgetContainer.field_U ||
             !(0 >= AudioAndLogoMaterialSupport.field_d) ||
-            !(sk.field_t < 2) &&
+            !(TypeZeroEncodedNameCredentials.field_t < 2) &&
             ScrollableLobbyPane.field_Jb[12])) {
             ArchiveLoadingProgress.a(0, param0);
           }
@@ -122,7 +122,7 @@ final class ConnectionStageAndAccountUiSupport {
             if (0 < AudioAndLogoMaterialSupport.field_d) {
               ArchiveLoadingProgress.a(0, param0);
             } else {
-              if (sk.field_t >= 2 &&
+              if (TypeZeroEncodedNameCredentials.field_t >= 2 &&
                 ScrollableLobbyPane.field_Jb[12]) {
                 ArchiveLoadingProgress.a(0, param0);
               }

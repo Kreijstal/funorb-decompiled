@@ -79,7 +79,7 @@ final class LobbyTableRow extends LobbyWidget {
         this.field_sc = new byte[param0];
     }
 
-    final boolean a(int param0, LobbyTableRow param1) {
+    final boolean sortsBeforeLobbyTable(int param0, LobbyTableRow param1) {
         int stackIn_9_0 = 0;
         int stackIn_15_0 = 0;
         int stackIn_18_0 = 0;
@@ -192,7 +192,7 @@ final class LobbyTableRow extends LobbyWidget {
         AccountSessionState.setAppletStartupMarker(ArrayWidgetContainer.getActiveApplet(81), (byte) -12);
     }
 
-    final boolean m(int param0) {
+    final boolean isTableOutsideSecondaryList(int param0) {
         if (param0 == -23901) {
           return !this.isSecondaryLinked(-4) ? true : false;
         }

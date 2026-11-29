@@ -274,7 +274,7 @@ final class IntrusiveDeque {
         LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ModelResourceBase.field_f);
         TriangleRasterizer.useRasterClip();
         SoftwareRasterizer.clearRaster();
-        QuickChatMenu.k(9);
+        QuickChatMenu.drawStartupLogoMeshes(9);
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_h, SoftwareRasterizer.field_c, 0, -var5 + 256);
         }

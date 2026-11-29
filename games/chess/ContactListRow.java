@@ -74,7 +74,7 @@ final class ContactListRow extends LobbyWidget {
         try {
           LobbyOverlayState.field_e.processPointerInput(-120, IndexedSpriteState.field_d, AwtRasterBuffer.field_h, true);
           LobbyOverlayState.field_e.advanceDialogs((byte) 70);
-          while (MusicPatch.d(param0 ^ -19010)) {
+          while (MusicPatch.pollInputKeyEvent(param0 ^ -19010)) {
             LobbyOverlayState.field_e.processKeyInput(LobbyTabbedPanel.field_Ib, 57, AccountRequestText.field_a);
           }
           if (AccountOverlayLayout.field_a != -1) {

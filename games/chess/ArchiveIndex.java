@@ -23,7 +23,7 @@ final class ArchiveIndex {
     IntHashTable field_e;
     static MeshData field_i;
 
-    final static void a(byte param0) {
+    final static void advanceAccountPanelAnimation(byte param0) {
         int var2;
         var2 = Chess.field_G;
         if (MusicVolumeAndChatState.field_e <= 0) {
@@ -47,7 +47,7 @@ final class ArchiveIndex {
           ByteStorage.a(AccountRequestState.field_c, true);
         }
         if (param0 != 19) {
-          ArchiveIndex.a((byte) -39);
+          ArchiveIndex.advanceAccountPanelAnimation((byte) -39);
         }
     }
 
@@ -55,7 +55,7 @@ final class ArchiveIndex {
         field_a = null;
         field_i = null;
         if (param0 <= 81) {
-          ArchiveIndex.a((String) null, 126L, -28);
+          ArchiveIndex.openPrivateQuickChat((String) null, 126L, -28);
         }
         field_d = null;
         field_n = null;
@@ -280,7 +280,7 @@ final class ArchiveIndex {
         }
     }
 
-    final static void a(String param0, long param1, int param2) {
+    final static void openPrivateQuickChat(String param0, long param1, int param2) {
         CharSequence var5 = null;
         try {
           ChatAndSpriteState.field_g = 2;

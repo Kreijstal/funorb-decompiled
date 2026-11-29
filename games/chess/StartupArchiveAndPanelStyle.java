@@ -31,7 +31,7 @@ final class StartupArchiveAndPanelStyle {
         if (param0 > 87) {
           var2 = AccountUiAndPackedDataSupport.getNoticePanelHeight(0);
           IterableNodeHashTable.field_d.drawNineSlicePanelFrame(WidgetAppearance.field_j - ActiveMusicStream.field_m, (ActiveMusicStream.field_m << 1) + var1, var2 + (DisplayMode.field_d << 1), true, -DisplayMode.field_d + ChessMatchStatsSubmission.field_j);
-          QuickChatMenu.f((byte) 118);
+          QuickChatMenu.drawNoticeMenuContent((byte) 118);
           return;
         }
     }

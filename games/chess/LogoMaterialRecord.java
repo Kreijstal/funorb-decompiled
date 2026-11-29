@@ -15,12 +15,12 @@ final class LogoMaterialRecord {
           param1 = false;
         }
         if (param0 == -119) {
-          AlphaWidgetContainer.a(-1, param1);
+          AlphaWidgetContainer.drawSlidingLobbyPanels(-1, param1);
           DraggableWidgetContainer.drawQuickChatMenuOverlay((byte) 100);
           return;
         }
         LogoMaterialRecord.resetStaticState(108);
-        AlphaWidgetContainer.a(-1, param1);
+        AlphaWidgetContainer.drawSlidingLobbyPanels(-1, param1);
         DraggableWidgetContainer.drawQuickChatMenuOverlay((byte) 100);
     }
 
@@ -121,12 +121,12 @@ final class LogoMaterialRecord {
         if (param1 != 23012) {
           field_f = (String) null;
           if (!NanoFrameTimer.field_o) {
-            return RegistrationAgreementPane.b(param0, param2, -101);
+            return RegistrationAgreementPane.handleChatTextKey(param0, param2, -101);
           }
           return false;
         }
         if (!NanoFrameTimer.field_o) {
-          return RegistrationAgreementPane.b(param0, param2, -101);
+          return RegistrationAgreementPane.handleChatTextKey(param0, param2, -101);
         }
         return false;
     }

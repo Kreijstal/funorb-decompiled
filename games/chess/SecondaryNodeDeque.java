@@ -12,7 +12,7 @@ final class SecondaryNodeDeque implements Iterable {
     static int field_g;
     static int field_f;
 
-    final static void a(byte param0, int param1) {
+    final static void updateStartupLogoMeshTransform(byte param0, int param1) {
         int var2;
         int var3;
         int var4;
@@ -200,15 +200,15 @@ final class SecondaryNodeDeque implements Iterable {
         field_b = null;
     }
 
-    final static LobbyWidget a(int param0) {
+    final static LobbyWidget getLobbyTableRows(int param0) {
         if (param0 != 11520) {
           SecondaryNodeDeque.clearStaticReferences(-30);
-          return BirthDateChatEnableForm.k(110);
+          return BirthDateChatEnableForm.getLobbyGameRowsWidget(110);
         }
-        return BirthDateChatEnableForm.k(110);
+        return BirthDateChatEnableForm.getLobbyGameRowsWidget(110);
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void drawLobbyChatAndAgeForm(int param0, boolean param1) {
         AccountNameAvailabilityValidator.field_m.drawWidgetFromRoot(false, param1);
         BirthDateChatEnableForm var2 = AccountRegistrationPanel.field_O;
         if (param0 == 16384) {

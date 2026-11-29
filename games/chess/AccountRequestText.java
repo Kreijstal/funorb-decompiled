@@ -141,7 +141,7 @@ final class AccountRequestText {
                   var13++;
                 }
                 SpriteDecodeAndDisplaySupport.a(-1, -43, 0, -1, LobbySessionSupport.field_e, -1, LobbySelectionState.field_d, true);
-                if (!(2 > sk.field_t) &&
+                if (!(2 > TypeZeroEncodedNameCredentials.field_t) &&
                   ScrollableLobbyPane.field_Jb[12]) {
                   MatchPointerControl.field_g = true;
                 }
@@ -169,7 +169,7 @@ final class AccountRequestText {
                       }
                     }
                   }
-                  ReportPlayerPanel.field_Mb = "<col=A00000>" + sk.field_q + "<br>" + ChessBoardAndInterfaceAssets.field_b + (String) (var9);
+                  ReportPlayerPanel.field_Mb = "<col=A00000>" + TypeZeroEncodedNameCredentials.field_q + "<br>" + ChessBoardAndInterfaceAssets.field_b + (String) (var9);
                 }
               }
             } else {
@@ -224,7 +224,7 @@ final class AccountRequestText {
                 QuickChatMenuSupport.a((byte) 72, param1);
               }
             }
-            NameSuggestionsPanel.a(LobbySelectionState.field_d, true, param1, true);
+            NameSuggestionsPanel.updateLobbyGameOptionControls(LobbySelectionState.field_d, true, param1, true);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

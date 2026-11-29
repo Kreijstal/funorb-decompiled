@@ -414,7 +414,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             LoginPanel.exitFullscreenFrame((java.awt.Frame) null, (PlatformTaskDispatcher) null, -94);
           }
           var2 = 0;
-          while (MusicPatch.d(18954)) {
+          while (MusicPatch.pollInputKeyEvent(18954)) {
             AccountRegistrationPanel.field_R.handleVerticalNavigation((byte) -42);
             if (AccountRegistrationPanel.field_R.isClickOrConfirmRequested((byte) 101)) {
               var1_int = 1;

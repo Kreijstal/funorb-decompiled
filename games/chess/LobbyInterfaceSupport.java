@@ -105,9 +105,9 @@ final class LobbyInterfaceSupport {
           BirthDateChatEnableForm.field_I = 11;
           SoundCache.field_g = 15;
           QuickChatPhraseCache.field_e = 2;
-          var7 = LoginCredentials.a(0, param0, "largefont", param2, "lobby");
-          WeightedLruCache.field_k = LoginCredentials.a(0, param0, "generalfont", param2, "lobby");
-          MatchPointerControl.field_a = LoginCredentials.a(param3 ^ -105, param0, "chatfont", param2, "lobby");
+          var7 = LoginCredentials.loadBitmapFontByName(0, param0, "largefont", param2, "lobby");
+          WeightedLruCache.field_k = LoginCredentials.loadBitmapFontByName(0, param0, "generalfont", param2, "lobby");
+          MatchPointerControl.field_a = LoginCredentials.loadBitmapFontByName(param3 ^ -105, param0, "chatfont", param2, "lobby");
           var7.setInlineSprites(var5, var24);
           WeightedLruCache.field_k.setInlineSprites(var5, var24);
           MatchPointerControl.field_a.setInlineSprites(var5, var24);
@@ -176,8 +176,8 @@ final class LobbyInterfaceSupport {
           LobbyPlayerRow.field_Tb = new LobbyWidget(0L, EditableTextField.field_P);
           LobbyPlayerRow.field_Tb.field_Ab = ClientLoadingAndRosterSupport.createGradientPanelSprites(0, 1513239, 16, false, false, 1513239);
           LobbyPlayerRow.field_Tb.field_z = 2;
-          sk.field_v = new LobbyWidget(0L, LobbyFrameAndArchiveSupport.field_c);
-          sk.field_v.inheritDefinedStyleProperties(MarkerSliderRenderer.field_k, -2147483648);
+          TypeZeroEncodedNameCredentials.field_v = new LobbyWidget(0L, LobbyFrameAndArchiveSupport.field_c);
+          TypeZeroEncodedNameCredentials.field_v.inheritDefinedStyleProperties(MarkerSliderRenderer.field_k, -2147483648);
           QuickChatParameterType.field_f = new LobbyWidget(0L, LobbyPlayerRow.field_Tb);
           QuickChatParameterType.field_f.inheritDefinedStyleProperties(MarkerSliderRenderer.field_k, param3 ^ 2147483543);
           var16 = HighscorePlayerEntry.loadSpriteFramesByName(param0, "button_mouseover", 2993, "lobby");
@@ -434,7 +434,7 @@ final class LobbyInterfaceSupport {
         int var4 = LobbyTextIconWidget.field_Fb.hasActiveQuickChatSelection(-90) ? 1 : 0;
         if (QuickChatCacheSupport.field_d != 0 &&
           var4 == 0) {
-          MusicPatch.a(-88);
+          MusicPatch.closeActiveQuickChatMenu(-88);
           param0 = false;
         }
         if (param0) {

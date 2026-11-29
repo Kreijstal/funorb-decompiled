@@ -159,7 +159,7 @@ final class MultiMarkerSliderWidget extends InteractiveWidget {
               var1_ref.field_Hb = var1_ref.field_Hb - 1;
               if (var1_ref.field_Hb == 0) {
                 var1_ref.field_jc = 0;
-                if (var1_ref.m(-23901)) {
+                if (var1_ref.isTableOutsideSecondaryList(-23901)) {
                   var1_ref.unlink(-2193);
                 }
               }

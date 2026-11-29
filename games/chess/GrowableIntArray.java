@@ -270,7 +270,7 @@ final class GrowableIntArray {
         try {
           DirectByteStorage.createPlayerActionContextWithIntGuard(0L, (String) null, -103, LobbyWidget.field_zb, -1, param1, (int[]) null, param1.getLobbyTableId((byte) -82), (String) null);
           if (param1.field_Vb && (param1.field_Mb == 2 ||
-            !(2 > sk.field_t))) {
+            !(2 > TypeZeroEncodedNameCredentials.field_t))) {
             var9 = LobbyMenuAndLeaderboardState.field_d;
             var10 = MatchingFieldValidator.substituteIndexedPlaceholders(LobbyActionAndBoardResources.field_h, new String[]{param0}, (byte) -43);
             var9.field_b.addContextMenuItem((byte) -12, var10, 10);

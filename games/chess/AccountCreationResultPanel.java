@@ -29,7 +29,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return;
         }
         try {
-          FullscreenNoticeType.a(-128);
+          FullscreenNoticeType.startLoginWithPendingAccountDetails(-128);
           this.closeDialog((byte) -114);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "vd.DA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');

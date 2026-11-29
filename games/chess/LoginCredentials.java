@@ -12,7 +12,7 @@ abstract class LoginCredentials {
         return param0 ^ param1;
     }
 
-    final static void a(boolean param0) {
+    final static void decreaseMusicVolume(boolean param0) {
         if (param0) {
           return;
         }
@@ -30,7 +30,7 @@ abstract class LoginCredentials {
         field_b = null;
     }
 
-    final static BinaryBitmapFont a(int param0, ResourceArchive param1, String param2, ResourceArchive param3, String param4) {
+    final static BinaryBitmapFont loadBitmapFontByName(int param0, ResourceArchive param1, String param2, ResourceArchive param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -84,7 +84,7 @@ abstract class LoginCredentials {
 
     abstract void writeCredentials(PacketBuffer param0, byte param1);
 
-    final static void a(BitmapFont param0, ResourceArchive param1, int param2) {
+    final static void initializeQuickChatResources(BitmapFont param0, ResourceArchive param1, int param2) {
         int var8 = 0;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;

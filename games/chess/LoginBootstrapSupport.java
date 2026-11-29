@@ -65,7 +65,7 @@ final class LoginBootstrapSupport {
         try {
           LobbyMenuAndLeaderboardState.field_c = AccountAndClientServiceSupport.createAccountNameCheck(true, "");
           LobbyMenuAndLeaderboardState.field_c.completeNameCheck(false, -1730123902);
-          BufferedSocket.a(param3 ^ 86, param4, param1, param0);
+          BufferedSocket.loadSharedInterfaceAssets(param3 ^ 86, param4, param1, param0);
           ChessMatchStatsSubmission.initializeWidgetThemeAndDialogHost((byte) -128);
           MidiPcmStream.field_A = DropTargetWidgetContainer.field_T;
           if (param3 != 0) {

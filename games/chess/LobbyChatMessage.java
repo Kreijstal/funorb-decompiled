@@ -27,7 +27,7 @@ final class LobbyChatMessage {
             return 1;
           }
           if (param0 == field_g &&
-            RichTextLayout.a(this.field_i, 76)) {
+            RichTextLayout.hasFriendWithName(this.field_i, 76)) {
             return 1;
           }
           return 0;

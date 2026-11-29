@@ -15,7 +15,7 @@ final class LobbyOutputAndQuickChatSupport {
 
     final static boolean handleQuickChatMenuKey(int param0, int param1, int param2) {
         if (AccountRequestText.field_a == 13) {
-          MusicPatch.a(-87);
+          MusicPatch.closeActiveQuickChatMenu(-87);
           return true;
         }
         if (102 == AccountRequestText.field_a) {

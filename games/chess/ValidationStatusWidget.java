@@ -365,7 +365,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    final static long i(byte param0) {
+    final static long getLoginRequestElapsedMillis(byte param0) {
         int var1 = 40 % ((-84 - param0) / 36);
         return -GrowableIntArray.field_d + ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
     }

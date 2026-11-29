@@ -221,7 +221,7 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static void a(MusicTrack param0, int param1) {
+    final static void playClientMusicTrack(MusicTrack param0, int param1) {
         try {
           FramedTextWidgetRenderer.field_a.playTrack(false, param0, param1 + 113);
           if (param1 != 0) {
@@ -544,7 +544,7 @@ class UiWidget extends IntrusiveNode {
         LobbyChatMessage.a("", (String) null, 0);
         if (param0 < 76) {
           MusicTrack var2 = (MusicTrack) null;
-          UiWidget.a((MusicTrack) null, 89);
+          UiWidget.playClientMusicTrack((MusicTrack) null, 89);
         }
     }
 
@@ -589,7 +589,7 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int getDaysInMonth(int param0, int param1, int param2) {
         if (param2 != 8308) {
           return -18;
         }

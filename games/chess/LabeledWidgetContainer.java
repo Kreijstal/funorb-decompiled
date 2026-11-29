@@ -36,14 +36,14 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         var3 = Chess.field_G;
         try {
           var1_int = 0;
-          while (MusicPatch.d(18954)) {
+          while (MusicPatch.pollInputKeyEvent(18954)) {
             StatefulWidgetRenderer.field_u.handleVerticalNavigation((byte) 123);
             if (!StatefulWidgetRenderer.field_u.isClickOrConfirmRequested((byte) 66)) {
               continue;
             }
             var1_int = 1;
           }
-          StatefulWidgetRenderer.field_u.updatePointerSelection(EditableTextField.a((byte) 107, TextHotspotBounds.field_m, StartupProgressSupport.field_f), 99, EditableTextField.a((byte) 107, BufferedSocket.field_k, ClientAudioAndRenderSupport.field_b));
+          StatefulWidgetRenderer.field_u.updatePointerSelection(EditableTextField.getNoticeMenuRowAtPoint((byte) 107, TextHotspotBounds.field_m, StartupProgressSupport.field_f), 99, EditableTextField.getNoticeMenuRowAtPoint((byte) 107, BufferedSocket.field_k, ClientAudioAndRenderSupport.field_b));
           if (StatefulWidgetRenderer.field_u.isClickOrConfirmRequested((byte) 55)) {
             var1_int = 1;
           }

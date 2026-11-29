@@ -28,7 +28,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         ByteArrayPoolSupport.field_d = new LobbyWidget(0L, (LobbyWidget) null);
         ByteArrayPoolSupport.field_d.addChildWidget((byte) 124, LoginPanel.field_W.field_a);
         ByteArrayPoolSupport.field_d.addChildWidget((byte) 123, LobbyTableRow.field_cc);
-        DialogMessagePane.g((byte) -128);
+        DialogMessagePane.layoutLoginInterface((byte) -128);
     }
 
     final static byte[] copyBytes(int param0, byte[] param1) {

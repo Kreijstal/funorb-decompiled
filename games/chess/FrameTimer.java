@@ -279,7 +279,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("mu_x_withdrew_request", -124);
                 if (var2 != null) {
-                  sk.field_o = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  TypeZeroEncodedNameCredentials.field_o = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("mu_x_removed", -104);
                 if (null != var2) {
@@ -671,7 +671,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("accept", -83);
                 if (var2 != null) {
-                  sk.field_s = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  TypeZeroEncodedNameCredentials.field_s = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("reject", -119);
                 if (null != var2) {
@@ -991,7 +991,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("gameopt_novalidcombos", -94);
                 if (var2 != null) {
-                  sk.field_q = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  TypeZeroEncodedNameCredentials.field_q = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("gameopt_pleasetrychanging", -110);
                 if (null != var2) {
@@ -1869,7 +1869,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("waitingfor_instruments", -118);
                 if (null != var2) {
-                  sk.field_u = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  TypeZeroEncodedNameCredentials.field_u = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 if (param1 >= -27) {
                   field_b = (LobbyWidget) null;

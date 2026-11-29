@@ -21,7 +21,7 @@ final class QuickChatCacheSupport implements QuickChatPhraseCacheMarker {
     }
 
     final static void refreshAccountOverlayLayout(int param0) {
-        DebouncedFieldValidator.a((byte) -89);
+        DebouncedFieldValidator.layoutChatPanelTransition((byte) -89);
         int var1 = -107 % ((param0 + 14) / 54);
         AccountOverlayLayout.layoutAccountOverlayWidgets(LobbyAssetsAndRequests.field_e, -128, StrongCacheEntry.field_z[0].field_v, BirthDateValidator.field_g, DiskCacheWorker.field_e, SoundCache.field_g);
     }

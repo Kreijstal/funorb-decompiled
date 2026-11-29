@@ -62,7 +62,7 @@ final class RoundedTextButton extends MatchPointerControl {
         if (0 != param0) {
           LobbySelectionState.field_a = AudioVolumeAndLobbyText.field_b;
           ClientAudioAndRenderSupport.setMasterVolumeFromLevel(80, AudioVolumeAndLobbyText.field_b / 3);
-          UiWidget.a(PasswordValidationSupport.field_b, 0);
+          UiWidget.playClientMusicTrack(PasswordValidationSupport.field_b, 0);
         } else {
           if (param1 != 0) {
             LoginPanel.a(ResourceArchive.field_l[8], 114);

@@ -46,7 +46,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
         return SingleChildWidgetContainer.field_H;
     }
 
-    final static boolean a(int param0, byte param1, String param2, long param3, int[] param4) {
+    final static boolean canOpenQuickChatOptions(int param0, byte param1, String param2, long param3, int[] param4) {
         RuntimeException var6 = null;
         boolean stackIn_8_0 = false;
         RuntimeException stackIn_11_0 = null;
@@ -138,7 +138,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
         }
     }
 
-    final static boolean a(byte param0, String param1) {
+    final static boolean containsCurrentPassword(byte param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         boolean stackIn_6_0 = false;
@@ -180,7 +180,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
         int var2 = Chess.field_G;
         if (param0 != -7125) {
           String var3 = (String) null;
-          EncodedNameLoginCredentials.a((byte) -38, (String) null);
+          EncodedNameLoginCredentials.containsCurrentPassword((byte) -38, (String) null);
           if (AsyncUrlDownload.field_h == 0) {
             TriangleRasterizer.field_m = true;
             return;

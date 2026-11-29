@@ -143,17 +143,17 @@ final class FieldValidationResult {
           while (var12 != null) {
             var13 = 0;
             if (var12.field_I == null) {
-              var12.field_Qb = new LobbyWidget(0L, sk.field_v);
+              var12.field_Qb = new LobbyWidget(0L, TypeZeroEncodedNameCredentials.field_v);
               stackIn_11_0 = param4 | param1;
               var14 = stackIn_11_0;
               var12.addChildWidget((byte) 127, var12.field_Qb);
               var12.field_Qb.field_fb = 1;
               var12.field_uc = new LobbyWidget(0L, QuickChatParameterType.field_f);
               var12.addChildWidget((byte) 125, var12.field_uc);
-              var12.field_Zb = new LobbyWidget(0L, sk.field_v);
+              var12.field_Zb = new LobbyWidget(0L, TypeZeroEncodedNameCredentials.field_v);
               var12.addChildWidget((byte) 126, var12.field_Zb);
               var12.field_Zb.field_z = 0;
-              var12.field_nc = new LobbyWidget(0L, sk.field_v);
+              var12.field_nc = new LobbyWidget(0L, TypeZeroEncodedNameCredentials.field_v);
               var12.addChildWidget((byte) 125, var12.field_nc);
               var12.field_nc.field_z = 0;
               var12.field_tc = new LobbyWidget(0L, QuickChatParameterType.field_f);
@@ -166,7 +166,7 @@ final class FieldValidationResult {
               if (AccountSessionState.field_c) {
                 stackIn_14_1 = null;
                 stackIn_14_2 = null;
-                stackIn_14_4 = sk.field_v;
+                stackIn_14_4 = TypeZeroEncodedNameCredentials.field_v;
               } else {
                 stackIn_14_1 = null;
                 stackIn_14_2 = null;
@@ -212,7 +212,7 @@ final class FieldValidationResult {
               if (!AccountSessionState.field_c) {
                 stackIn_33_1 = null;
                 stackIn_33_2 = null;
-                stackIn_33_4 = sk.field_v;
+                stackIn_33_4 = TypeZeroEncodedNameCredentials.field_v;
               } else {
                 stackIn_33_1 = null;
                 stackIn_33_2 = null;
@@ -309,7 +309,7 @@ final class FieldValidationResult {
             var12.field_M = LobbyWidget.field_zb.field_Kb.field_M;
             var31 = 0;
             var32 = var12.field_Gb;
-            if (!var12.m(-23901)) {
+            if (!var12.isTableOutsideSecondaryList(-23901)) {
               boolean decompiledFrameRemainder1 = true;
               if (var12.field_Vb) {
                 if (var12.field_pc >= 0) {
@@ -550,7 +550,7 @@ final class FieldValidationResult {
             }
             boolean decompiledFrameRemainder0 = true;
             if (var12.field_L != 0) {
-              if (var12.m(-23901)) {
+              if (var12.isTableOutsideSecondaryList(-23901)) {
                 var12 = (LobbyTableRow) (var8.nextBackward((byte) -126));
                 continue;
               }
@@ -562,7 +562,7 @@ final class FieldValidationResult {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  TextLineMetrics.a(param0, 3, var12.getLobbyTableId((byte) -125));
+                  TextLineMetrics.writeAcceptTableInvitation(param0, 3, var12.getLobbyTableId((byte) -125));
                 }
               } else {
                 GrowableIntArray.openLobbyTableContextMenu(var32, var12, (byte) 94, param6);

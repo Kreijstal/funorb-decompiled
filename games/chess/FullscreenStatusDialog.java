@@ -22,7 +22,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           if (param4 == -24221) {
             return;
           }
-          FullscreenStatusDialog.a(true, false);
+          FullscreenStatusDialog.advanceLobbyPanelTransitions(true, false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -38,7 +38,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static void a(boolean param0, boolean param1) {
+    final static void advanceLobbyPanelTransitions(boolean param0, boolean param1) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -234,7 +234,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         try {
           this.field_P = false;
           if (!param0) {
-            FullscreenStatusDialog.a(false, true);
+            FullscreenStatusDialog.advanceLobbyPanelTransitions(false, true);
           }
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "ge.J(" + param0 + ')');

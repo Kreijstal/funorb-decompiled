@@ -158,13 +158,13 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (ValidatedTextField.field_ab) {
           return -1;
         }
-        var2 = DropTargetWidgetContainer.a(this.field_y, true, ImageProducerRasterBuffer.getLoginPasswordText(1633075718), SocketArchiveNetworkClient.d((byte) -99), (byte) 113, this.field_z);
+        var2 = DropTargetWidgetContainer.pollGameLoginRequest(this.field_y, true, ImageProducerRasterBuffer.getLoginPasswordText(1633075718), SocketArchiveNetworkClient.d((byte) -99), (byte) 113, this.field_z);
         if (var2 == -1) {
           return -1;
         }
         if (param0 != var2 &&
           var2 != 1) {
-          if (!sk.field_p) {
+          if (!TypeZeroEncodedNameCredentials.field_p) {
             this.showErrorPage("reconnect", -58);
           }
           LobbyContextMenuController.enterAccountProgressStage(12);
@@ -319,22 +319,22 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0) {
           field_t = 121L;
         }
-        sk.field_r[12] = -1;
-        sk.field_r[17] = -1;
-        sk.field_r[2] = -2;
-        sk.field_r[3] = -1;
-        sk.field_r[11] = -1;
-        sk.field_r[5] = -1;
-        sk.field_r[6] = -2;
-        sk.field_r[8] = -2;
-        sk.field_r[10] = -1;
-        sk.field_r[7] = -1;
-        sk.field_r[18] = 1;
-        sk.field_r[13] = -1;
-        sk.field_r[16] = -1;
-        sk.field_r[9] = -1;
-        sk.field_r[1] = 16;
-        sk.field_r[4] = -1;
+        TypeZeroEncodedNameCredentials.field_r[12] = -1;
+        TypeZeroEncodedNameCredentials.field_r[17] = -1;
+        TypeZeroEncodedNameCredentials.field_r[2] = -2;
+        TypeZeroEncodedNameCredentials.field_r[3] = -1;
+        TypeZeroEncodedNameCredentials.field_r[11] = -1;
+        TypeZeroEncodedNameCredentials.field_r[5] = -1;
+        TypeZeroEncodedNameCredentials.field_r[6] = -2;
+        TypeZeroEncodedNameCredentials.field_r[8] = -2;
+        TypeZeroEncodedNameCredentials.field_r[10] = -1;
+        TypeZeroEncodedNameCredentials.field_r[7] = -1;
+        TypeZeroEncodedNameCredentials.field_r[18] = 1;
+        TypeZeroEncodedNameCredentials.field_r[13] = -1;
+        TypeZeroEncodedNameCredentials.field_r[16] = -1;
+        TypeZeroEncodedNameCredentials.field_r[9] = -1;
+        TypeZeroEncodedNameCredentials.field_r[1] = 16;
+        TypeZeroEncodedNameCredentials.field_r[4] = -1;
     }
 
     private final void enableDefaultPacketHandlers(boolean param0, byte param1) {
@@ -415,7 +415,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         ReflectionCheckRequest.snapshotPointerInput(true);
         if (!PasswordValidator.h(30065) &&
           11 != StripedProgressWidget.field_Q) {
-          DialogMessagePane.i((byte) 114);
+          DialogMessagePane.processFullscreenDialogInput((byte) 114);
         }
         if (GuestPlayConfirmationForm.field_L != null) {
           ReflectionCheckRequest.field_p = GuestPlayConfirmationForm.field_L.pollRotation((byte) -91);
@@ -674,7 +674,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (param0 < 95) {
             return -100;
           }
-          var4 = DebouncedFieldValidator.a((byte) 93, ReflectionCheckRequest.field_p, param1, RichTextWidget.field_V);
+          var4 = DebouncedFieldValidator.pollPendingAccountDialogAction((byte) 93, ReflectionCheckRequest.field_p, param1, RichTextWidget.field_V);
           if (var4 == 0) {
             throw new IllegalStateException();
           }
@@ -707,7 +707,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             if (param2) {
               ValidatedTextField.field_ab = false;
             } else {
-              var5_intLifetime2 = DropTargetWidgetContainer.a(this.field_y, false, ImageProducerRasterBuffer.getLoginPasswordText(1633075718), SocketArchiveNetworkClient.d((byte) -119), (byte) 82, this.field_z);
+              var5_intLifetime2 = DropTargetWidgetContainer.pollGameLoginRequest(this.field_y, false, ImageProducerRasterBuffer.getLoginPasswordText(1633075718), SocketArchiveNetworkClient.d((byte) -119), (byte) 82, this.field_z);
               if (var5_intLifetime2 != -1) {
                 if (0 != var5_intLifetime2) {
                   IntrusiveDeque.handleGameLoginResult(var5_intLifetime2, LoginBootstrapSupport.field_c, (byte) 81);

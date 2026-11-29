@@ -35,7 +35,7 @@ final class ToggleCheckboxWidget extends InteractiveWidget {
               DequeWidgetContainer.field_D) {
               stackIn_29_0 = -7093;
               stackIn_30_1 = (param1) && (ChessMatchStatsSubmission.shouldDrawClientFrame(true));
-              DebouncedFieldValidator.a(stackIn_29_0, stackIn_30_1);
+              DebouncedFieldValidator.drawLobbyLayers(stackIn_29_0, stackIn_30_1);
             }
             return;
           }
@@ -44,7 +44,7 @@ final class ToggleCheckboxWidget extends InteractiveWidget {
             DequeWidgetContainer.field_D) {
             stackIn_37_0 = -7093;
             stackIn_38_1 = (param1) && (ChessMatchStatsSubmission.shouldDrawClientFrame(true));
-            DebouncedFieldValidator.a(stackIn_37_0, stackIn_38_1);
+            DebouncedFieldValidator.drawLobbyLayers(stackIn_37_0, stackIn_38_1);
           }
           return;
         }
@@ -54,7 +54,7 @@ final class ToggleCheckboxWidget extends InteractiveWidget {
             DequeWidgetContainer.field_D) {
             stackIn_10_0 = -7093;
             stackIn_11_1 = (param1) && (ChessMatchStatsSubmission.shouldDrawClientFrame(true));
-            DebouncedFieldValidator.a(stackIn_10_0, stackIn_11_1);
+            DebouncedFieldValidator.drawLobbyLayers(stackIn_10_0, stackIn_11_1);
           }
           return;
         }
@@ -67,7 +67,7 @@ final class ToggleCheckboxWidget extends InteractiveWidget {
         }
         stackIn_19_0 = -7093;
         stackIn_20_1 = (param1) && (ChessMatchStatsSubmission.shouldDrawClientFrame(true));
-        DebouncedFieldValidator.a(stackIn_19_0, stackIn_20_1);
+        DebouncedFieldValidator.drawLobbyLayers(stackIn_19_0, stackIn_20_1);
     }
 
     final void activateFromInput(int param0, boolean param1, int param2, int param3) {

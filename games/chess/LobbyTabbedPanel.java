@@ -13,7 +13,7 @@ final class LobbyTabbedPanel extends LobbyWidget {
     static SecondaryNodeHashTable field_Mb;
 
     final static boolean a(boolean param0) {
-        sk.field_p = param0 ? true : false;
+        TypeZeroEncodedNameCredentials.field_p = param0 ? true : false;
         DequeWidgetContainer.field_E = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2) + 15000L;
         return StripedProgressWidget.field_Q == 11 ? true : false;
     }

@@ -9,14 +9,14 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     private long field_a;
     static int field_f;
 
-    final static int a(byte param0, int param1, boolean param2, int param3) {
+    final static int pollPendingAccountDialogAction(byte param0, int param1, boolean param2, int param3) {
         if (param0 <= 51) {
           return 108;
         }
         return ContactListRow.pollAccountDialogAction((byte) -76);
     }
 
-    final static void a(byte param0) {
+    final static void layoutChatPanelTransition(byte param0) {
         int var1 = 0;
         int var2 = 0;
         int var3 = 0;
@@ -49,7 +49,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (!param0) {
           return this.evaluateValidationMessage(47);
         }
-        DebouncedFieldValidator.a(-51, false);
+        DebouncedFieldValidator.drawLobbyLayers(-51, false);
         return this.evaluateValidationMessage(47);
     }
 
@@ -64,7 +64,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     abstract FieldValidationResult evaluateValidationStatus(int param0);
 
-    final static void a(int param0, boolean param1) {
+    final static void drawLobbyLayers(int param0, boolean param1) {
         if (param0 != -7093) {
           return;
         }

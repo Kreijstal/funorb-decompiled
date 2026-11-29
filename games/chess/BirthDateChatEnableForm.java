@@ -18,7 +18,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           return;
         }
         try {
-          DisplayNameSelectionPanel.b(this.field_J.getDay(false), this.field_J.getMonthIndex(-1), 0, this.field_J.getYear(82));
+          DisplayNameSelectionPanel.writeBirthDateSubmission(this.field_J.getDay(false), this.field_J.getMonthIndex(-1), 0, this.field_J.getYear(82));
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "jg.DA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
@@ -34,7 +34,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         ChatAndFontSupport.field_a.drawString(NoticeStyleAndSpriteSupport.field_b, this.field_u + (param3 + 4), ChatAndFontSupport.field_a.field_C + (this.field_r + (param0 + 4)), 16777215, -1);
     }
 
-    final static void n(int param0) {
+    final static void enableLobbyChatInput(int param0) {
         SingleChildWidgetContainer.field_L = true;
         if (param0 >= -50) {
           return;
@@ -85,9 +85,9 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         this.refreshLayout((byte) 113);
     }
 
-    final static LobbyWidget k(int param0) {
+    final static LobbyWidget getLobbyGameRowsWidget(int param0) {
         if (param0 <= 57) {
-          BirthDateChatEnableForm.n(-68);
+          BirthDateChatEnableForm.enableLobbyChatInput(-68);
           return LobbyWidget.field_zb.field_Kb;
         }
         return LobbyWidget.field_zb.field_Kb;

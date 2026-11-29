@@ -19,7 +19,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         field_N = null;
         if (param0 != 5849) {
           String var2 = (String) null;
-          DropTargetWidgetContainer.a(-34, true, (String) null, (String) null, (byte) -54, true);
+          DropTargetWidgetContainer.pollGameLoginRequest(-34, true, (String) null, (String) null, (byte) -54, true);
         }
     }
 
@@ -61,7 +61,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static String a(String param0, String param1, String param2, ResourceArchive param3, byte param4) {
+    final static String formatNamedArchiveGroupProgress(String param0, String param1, String param2, ResourceArchive param3, byte param4) {
         RuntimeException var5 = null;
         String var6 = null;
         String stackIn_5_0 = null;
@@ -79,7 +79,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         try {
           if (param4 < 15) {
             var6 = (String) null;
-            DropTargetWidgetContainer.a(74, true, (String) null, (String) null, (byte) 108, true);
+            DropTargetWidgetContainer.pollGameLoginRequest(74, true, (String) null, (String) null, (byte) 108, true);
           }
           if (!param3.ensureIndexLoaded((byte) 125)) {
             stackIn_5_0 = (String) (param0);
@@ -119,7 +119,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static int a(int param0, boolean param1, String param2, String param3, byte param4, boolean param5) {
+    final static int pollGameLoginRequest(int param0, boolean param1, String param2, String param3, byte param4, boolean param5) {
         try {
           int stackIn_6_0 = 0;
           int stackIn_31_0 = 0;
@@ -221,7 +221,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               AccountReplyFraming.pollLengthPrefixedAccountReply(false)) {
               MarkerSliderRenderer.field_i = GameConnectionStage.field_h.readLong((byte) 123);
               NoticeStyleAndSpriteSupport.field_g = param2;
-              sk.field_t = GameConnectionStage.field_h.readUnsignedByte(-79);
+              TypeZeroEncodedNameCredentials.field_t = GameConnectionStage.field_h.readUnsignedByte(-79);
               StandardContentDialog.field_rb = GameConnectionStage.field_h.readUnsignedByte(-113);
               AudioAndLogoMaterialSupport.field_d = GameConnectionStage.field_h.readUnsignedShort(674914976);
               var7_ref_String = GameConnectionStage.field_h.readNullableString(true);
@@ -314,7 +314,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             }
             if (ArchiveIndex.field_a == null) {
               if (DirectByteStorage.field_f) {
-                if (ValidationStatusWidget.i((byte) 17) > 30000L) {
+                if (ValidationStatusWidget.getLoginRequestElapsedMillis((byte) 17) > 30000L) {
                   LoginBootstrapSupport.field_c = MultiMarkerSliderWidget.field_Q;
                 } else {
                   LoginBootstrapSupport.field_c = QuickChatParameterAndSpriteSupport.field_b;

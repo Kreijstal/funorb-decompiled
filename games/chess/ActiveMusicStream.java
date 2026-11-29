@@ -21,7 +21,7 @@ final class ActiveMusicStream extends IntrusiveNode {
           if (param0 < 1) {
             return false;
           }
-          if (UiWidget.a(param3, param1, param2 ^ -16806) >= param0) {
+          if (UiWidget.getDaysInMonth(param3, param1, param2 ^ -16806) >= param0) {
             return true;
           }
           return false;
@@ -29,7 +29,7 @@ final class ActiveMusicStream extends IntrusiveNode {
         if (param0 < 1) {
           return false;
         }
-        if (UiWidget.a(param3, param1, param2 ^ -16806) >= param0) {
+        if (UiWidget.getDaysInMonth(param3, param1, param2 ^ -16806) >= param0) {
           return true;
         }
         return false;

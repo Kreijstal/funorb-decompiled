@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class sk extends EncodedNameLoginCredentials {
+final class TypeZeroEncodedNameCredentials extends EncodedNameLoginCredentials {
     static Random field_n;
     static boolean field_p;
     static String field_o;
@@ -14,7 +14,7 @@ final class sk extends EncodedNameLoginCredentials {
     static LobbyWidget field_v;
     static int field_t;
 
-    sk(long param0, String param1) {
+    TypeZeroEncodedNameCredentials(long param0, String param1) {
         super(param0, param1);
     }
 

@@ -41,7 +41,7 @@ final class ContactNamePrompt extends LobbyWidget {
           return this.field_Gb;
         }
         while (true) {
-          if (!MusicPatch.d(18954)) {
+          if (!MusicPatch.pollInputKeyEvent(18954)) {
             this.field_Fb.field_db = this.field_Jb.toString();
             if (!param1) {
               return this.field_Gb;

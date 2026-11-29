@@ -172,7 +172,7 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 != 1) {
-            ArrayWidgetContainer.e((byte) 117);
+            ArrayWidgetContainer.isClientScreenReady((byte) 117);
           }
           if (this.beginDebugTreeEntry(param1, param0, param2, param3 - 90)) {
             this.appendDebugProperties(param0, param2, param1, false);
@@ -370,7 +370,7 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
         }
     }
 
-    final static boolean e(byte param0) {
+    final static boolean isClientScreenReady(byte param0) {
         PendingProgressSubmission var2;
         boolean stackIn_7_0 = false;
         if (param0 != 55) {
@@ -381,7 +381,7 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
         return stackIn_7_0;
     }
 
-    public static void j(int param0) {
+    public static void clearLobbyContainerReferences(int param0) {
         field_G = null;
         field_H = null;
         if (param0 != 0) {
@@ -573,7 +573,7 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6, int param7, boolean param8, boolean param9, boolean param10, boolean param11) {
+    final static void updateLobbyFrame(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6, int param7, boolean param8, boolean param9, boolean param10, boolean param11) {
         LobbyFrameAndArchiveSupport.updateLobbyInterfaceFrame(param11, param10, false, param3, param4, param7, param6, param9, param2, param5, param8, 16777215, param1, 16777215);
         if (param0 >= -102) {
           field_D = (IntrusiveDeque) null;

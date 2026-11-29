@@ -9,7 +9,7 @@ final class FullscreenNoticeType {
     static String field_f;
     static String[] field_a;
 
-    final static void a(ResourceArchive param0, boolean param1, ResourceArchive param2, byte param3) {
+    final static void initializeLobbyChatResources(ResourceArchive param0, boolean param1, ResourceArchive param2, byte param3) {
         try {
           CachedArchiveSource.initializeChatWidgets(ContextMenuOverlayState.field_b, LobbyPlayerRow.field_Tb, LobbyFrameAndArchiveSupport.field_c, ContentTransitionDialog.field_eb, Bzip2State.field_o, EditableTextField.field_P, ChessMatchState.field_o, GameConnectionStage.field_d, param1, false, MarkerSliderRenderer.field_k, MatchPointerControl.field_a);
           StrongCacheEntry.field_z = HighscorePlayerEntry.loadSpriteFramesByName(param2, "chatfilter", 2993, "lobby");
@@ -17,10 +17,10 @@ final class FullscreenNoticeType {
           BitPacketBuffer.field_x[1] = ViewportSizingController.field_g;
           if (param3 <= 70) {
             ResourceArchive var5 = (ResourceArchive) null;
-            FullscreenNoticeType.a((ResourceArchive) null, false, (ResourceArchive) null, (byte) 17);
+            FullscreenNoticeType.initializeLobbyChatResources((ResourceArchive) null, false, (ResourceArchive) null, (byte) 17);
           }
           BitPacketBuffer.field_x[0] = ModalDialogHost.field_Q;
-          LoginCredentials.a(WeightedLruCache.field_k, param0, 1513239);
+          LoginCredentials.initializeQuickChatResources(WeightedLruCache.field_k, param0, 1513239);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "ij.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
@@ -36,13 +36,13 @@ final class FullscreenNoticeType {
           field_e = null;
           return;
         }
-        FullscreenNoticeType.a(28);
+        FullscreenNoticeType.startLoginWithPendingAccountDetails(28);
         field_a = null;
         field_c = null;
         field_e = null;
     }
 
-    final static void a(int param0) {
+    final static void startLoginWithPendingAccountDetails(int param0) {
         LoginProgressAndTextSupport.showLoginProgressForCredentials(true, MatchingFieldValidator.field_o, -5136, NumericDateInputWidget.field_Q);
         if (param0 > -127) {
           field_d = (String) null;

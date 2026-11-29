@@ -133,7 +133,7 @@ final class ArchiveLoadingTask {
             stackIn_11_0 = AccountRequestState.field_a;
             return stackIn_11_0;
           }
-          if (RichTextLayout.a(param2, 54)) {
+          if (RichTextLayout.hasFriendWithName(param2, 54)) {
             stackIn_14_0 = MatchingFieldValidator.substituteIndexedPlaceholders(LoginProgressAndTextSupport.field_b, new String[]{param2}, (byte) -108);
             return stackIn_14_0;
           }

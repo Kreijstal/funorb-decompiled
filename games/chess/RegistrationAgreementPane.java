@@ -21,7 +21,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         return "<u=2164A2><col=2164A2>";
     }
 
-    public static void c(boolean param0) {
+    public static void clearDialogFrameStatics(boolean param0) {
         field_L = null;
         field_N = null;
         if (!param0) {
@@ -33,7 +33,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           return;
         }
         ChessMatchStatsSubmission var2 = (ChessMatchStatsSubmission) null;
-        RegistrationAgreementPane.a((ChessMatchStatsSubmission) null, -29, 127);
+        RegistrationAgreementPane.queueHighscoreSubmission((ChessMatchStatsSubmission) null, -29, 127);
         field_O = null;
         field_M = null;
         field_P = (LobbyTextIconWidget[][]) null;
@@ -41,7 +41,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         field_R = null;
     }
 
-    final static void a(ChessMatchStatsSubmission param0, int param1, int param2) {
+    final static void queueHighscoreSubmission(ChessMatchStatsSubmission param0, int param1, int param2) {
         try {
           MultiMarkerSliderWidget.field_O.addFirst((IntrusiveNode) (param0), (byte) 114);
           if (param1 > -58) {
@@ -53,7 +53,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
     }
 
-    final static boolean b(int param0, int param1, int param2) {
+    final static boolean handleChatTextKey(int param0, int param1, int param2) {
         StringBuilder discarded$0 = null;
         int var3;
         int var4;
@@ -110,7 +110,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           } else {
             if (ChatTextAndNavigationSupport.field_c.length() > 0) {
               var5_ref_String = ChatTextAndNavigationSupport.field_c.toString();
-              if (!EncodedNameLoginCredentials.a((byte) -125, var5_ref_String)) {
+              if (!EncodedNameLoginCredentials.containsCurrentPassword((byte) -125, var5_ref_String)) {
                 var6 = ChatAndSpriteState.field_g;
                 if (var6 == 0 &&
                   LobbyScrollbar.field_Rb != null) {
@@ -288,7 +288,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
         try {
           if (param0 == this.field_T) {
-            FullscreenNoticeType.a(-128);
+            FullscreenNoticeType.startLoginWithPendingAccountDetails(-128);
             this.field_K.closeDialog((byte) -123);
           }
         } catch (RuntimeException runtimeException) {
@@ -357,7 +357,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
             LoginMethodsAndMeshSupport.selectLegalDocument("terms.ws", (byte) -118);
           }
           if (param1 != -108) {
-            RegistrationAgreementPane.b(55, 20, -68);
+            RegistrationAgreementPane.handleChatTextKey(55, 20, -68);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

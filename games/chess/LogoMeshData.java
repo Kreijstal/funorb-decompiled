@@ -110,7 +110,7 @@ final class LogoMeshData {
         field_r = null;
     }
 
-    final static void a(int param0, int param1, boolean param2, int param3, int param4, boolean param5, boolean param6, int param7, boolean param8, boolean param9) {
+    final static void updateLobbyPanelLayoutAndInput(int param0, int param1, boolean param2, int param3, int param4, boolean param5, boolean param6, int param7, boolean param8, boolean param9) {
         int var11;
         var11 = Chess.field_G;
         if (!param2 && (SoftwareRasterizer.field_h != PcmOutputWorker.field_d ||
@@ -122,7 +122,7 @@ final class LogoMeshData {
             if (LobbySelectionState.field_d != null) {
               LobbyContextMenu.layoutLobbyInterface(122, true);
             } else {
-              DialogMessagePane.g((byte) -127);
+              DialogMessagePane.layoutLoginInterface((byte) -127);
             }
           }
         }
@@ -131,7 +131,7 @@ final class LogoMeshData {
         } else {
           ReflectionCheckRequest.field_x = (PcmOutputWorker.field_d - 640) / 2;
         }
-        FullscreenStatusDialog.a(false, param2);
+        FullscreenStatusDialog.advanceLobbyPanelTransitions(false, param2);
         if (param1 != 2) {
           field_m = (String[]) null;
         }
@@ -154,10 +154,10 @@ final class LogoMeshData {
         } else {
           LobbySelectionState.field_c.field_Jb.field_db = null;
           ArrayWidgetContainer.field_G.field_tb = true;
-          DisplayNameSelectionPanel.a(21487, LobbySelectionState.field_c, param9, param7, param3);
+          DisplayNameSelectionPanel.updateLobbyPlayerRows(21487, LobbySelectionState.field_c, param9, param7, param3);
         }
         FieldValidationResult.updateLobbyGameRows(param7, param4, param9, (byte) -68, param0, param3, param8);
-        DisplayNameSelectionPanel.a(param1 + 21485, RichTextWidget.field_S, param9, param7, param3);
+        DisplayNameSelectionPanel.updateLobbyPlayerRows(param1 + 21485, RichTextWidget.field_S, param9, param7, param3);
         DelegatingCanvas.field_c = DelegatingCanvas.field_c + 1;
     }
 

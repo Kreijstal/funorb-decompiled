@@ -56,7 +56,7 @@ final class MusicPatch extends IntrusiveNode {
     public static void c(byte param0) {
         field_j = null;
         if (param0 != -101) {
-          MusicPatch.a(14);
+          MusicPatch.closeActiveQuickChatMenu(14);
         }
         field_m = null;
         field_t = null;
@@ -657,7 +657,7 @@ final class MusicPatch extends IntrusiveNode {
         }
     }
 
-    final static boolean d(int param0) {
+    final static boolean pollInputKeyEvent(int param0) {
         Object var1 = null;
         Object var1_ref = null;
         Throwable var2 = null;
@@ -681,12 +681,12 @@ final class MusicPatch extends IntrusiveNode {
         return stackIn_7_0;
     }
 
-    final static void a(int param0) {
+    final static void closeActiveQuickChatMenu(int param0) {
         if (MusicVolumeAndChatState.field_c) {
           ChatAndFontSupport.closeQuickChatMenu(0);
         }
         if (param0 > -70) {
-          MusicPatch.a(89);
+          MusicPatch.closeActiveQuickChatMenu(89);
         }
     }
 

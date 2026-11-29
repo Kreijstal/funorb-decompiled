@@ -62,7 +62,7 @@ final class FaceNormal {
           param1.unlink(-2193);
           var2 = (LobbyTableRow) (BitPacketBuffer.field_t.beginBackward(-18110));
           while (var2 != null) {
-            if (var2.a(-7, param1)) {
+            if (var2.sortsBeforeLobbyTable(-7, param1)) {
               var2 = (LobbyTableRow) (BitPacketBuffer.field_t.nextBackward((byte) -114));
               continue;
             }

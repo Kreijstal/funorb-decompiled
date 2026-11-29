@@ -40,7 +40,7 @@ final class TextLineMetrics {
         field_b = null;
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void writeAcceptTableInvitation(int param0, int param1, int param2) {
         BitPacketBuffer var3 = EditableTextField.field_U;
         var3.writeCipheredByte(param0, -109);
         var3.writeByte(param1, (byte) -79);
@@ -48,7 +48,7 @@ final class TextLineMetrics {
         var3.writeShort(param2, 116);
     }
 
-    final static void a(String param0, int param1, int param2, String param3, int param4) {
+    final static void setChatHeaderText(String param0, int param1, int param2, String param3, int param4) {
         try {
           BoundedRandomAccessFile.field_f.field_S = param3;
           BoundedRandomAccessFile.field_f.field_ib = param4;
@@ -66,7 +66,7 @@ final class TextLineMetrics {
         }
     }
 
-    final static void a(int param0) {
+    final static void closeLobbyInputOverlays(int param0) {
         ContextMenuOverlayState.closeLobbyContextMenu(param0 - 393711775);
         PendingAccountFlagQuery.a(param0 ^ 16777215);
         GzipInflater.field_h = null;
@@ -76,7 +76,7 @@ final class TextLineMetrics {
     final int getRightX(boolean param0) {
         int stackIn_7_0 = 0;
         if (param0) {
-          TextLineMetrics.a(117, 25, -75, -73);
+          TextLineMetrics.updateChatHistoryRows(117, 25, -75, -73);
         }
         if (null != this.field_i &&
           0 != this.field_i.length) {
@@ -93,7 +93,7 @@ final class TextLineMetrics {
         this.field_e = param1;
     }
 
-    final static LobbyChatMessage a(int param0, int param1, int param2, int param3) {
+    final static LobbyChatMessage updateChatHistoryRows(int param0, int param1, int param2, int param3) {
         boolean stackIn_50_0 = false;
         Object var4;
         int var5;
@@ -116,7 +116,7 @@ final class TextLineMetrics {
         var4 = null;
         var5 = 0;
         if (param3 != 8) {
-          TextLineMetrics.a(71, 83, -95);
+          TextLineMetrics.writeAcceptTableInvitation(71, 83, -95);
         }
         var6 = 0;
         for (var7 = LobbyChatMenuState.field_c - 1; var7 >= 0; var7--) {

@@ -39,7 +39,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_8_0 = LabeledWidgetContainer.field_T;
             return stackIn_8_0;
           }
-          if (RichTextLayout.a(var5, (byte) -29)) {
+          if (RichTextLayout.containsNonAsciiAlphanumeric(var5, (byte) -29)) {
             stackIn_12_0 = ChessTextAndInterfaceSupport.field_a;
             return stackIn_12_0;
           }
