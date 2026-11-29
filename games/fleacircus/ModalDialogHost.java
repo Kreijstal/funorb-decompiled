@@ -8,12 +8,12 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     private IntrusiveDeque field_I;
     static int[] field_F;
 
-    final static void d(byte param0) {
+    final static void saveClientRandomSeed(byte param0) {
         try {
-          if (ge.field_d != null) {
+          if (FleaHorizontalMotionState.field_d != null) {
             try {
-              ge.field_d.seek(-107, 0L);
-              ge.field_d.write(AccountRequestState.field_a.position, AccountRequestState.field_a.payload, 24, (byte) -23);
+              FleaHorizontalMotionState.field_d.seek(-107, 0L);
+              FleaHorizontalMotionState.field_d.write(AccountRequestState.field_a.position, AccountRequestState.field_a.payload, 24, (byte) -23);
             } catch (Exception exception) {
             }
           }

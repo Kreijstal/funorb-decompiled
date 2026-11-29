@@ -321,14 +321,14 @@ final class ProxySocketConnector extends SocketConnector {
         field_p = null;
     }
 
-    final static ob a(String param0, byte param1) {
-        ob stackIn_3_0 = null;
-        ob stackIn_7_0 = null;
-        ob stackIn_12_0 = null;
+    final static EmailValidationError validateEmailLocalPart(String param0, byte param1) {
+        EmailValidationError stackIn_3_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_12_0 = null;
         int stackIn_21_0 = 0;
-        ob stackIn_26_0 = null;
-        ob stackIn_42_0 = null;
-        ob stackIn_47_0 = null;
+        EmailValidationError stackIn_26_0 = null;
+        EmailValidationError stackIn_42_0 = null;
+        EmailValidationError stackIn_47_0 = null;
         RuntimeException stackIn_54_0 = null;
         StringBuilder stackIn_54_1 = null;
         String stackIn_55_2 = null;

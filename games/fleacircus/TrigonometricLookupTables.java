@@ -14,7 +14,7 @@ final class TrigonometricLookupTables {
     static AudioOutput field_i;
     static DefaultTextWidgetRenderer field_e;
 
-    final static int a(LoginHandshakeValue param0, int param1, LoginHandshakeValue param2) {
+    final static int pollAccountDetailsValidation(LoginHandshakeValue param0, int param1, LoginHandshakeValue param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_2_0 = 0;

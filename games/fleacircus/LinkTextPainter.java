@@ -139,13 +139,13 @@ final class LinkTextPainter implements ComponentLayout {
         int var1 = -93 / ((param0 + 66) / 37);
         RgbSprite[] var2 = new RgbSprite[UsernameLoginCredentials.field_l];
         for (var3 = 0; UsernameLoginCredentials.field_l > var3; var3++) {
-          var4 = NameSuggestionsPanel.field_H[var3] * ob.field_a[var3];
+          var4 = NameSuggestionsPanel.field_H[var3] * EmailValidationError.field_a[var3];
           var5 = ArchiveLoadProgress.field_d[var3];
           var6 = new int[var4];
           for (var7 = 0; var4 > var7; var7++) {
             var6[var7] = MouseInputHandler.field_d[KeyboardSnapshotSupport.bitwiseAnd((int) var5[var7], 255)];
           }
-          var2[var3] = new RgbSprite(DefaultTextWidgetRenderer.field_e, ArchiveSourceManager.field_k, BeveledMenuButton.field_I[var3], b.field_b[var3], NameSuggestionsPanel.field_H[var3], ob.field_a[var3], var6);
+          var2[var3] = new RgbSprite(DefaultTextWidgetRenderer.field_e, ArchiveSourceManager.field_k, BeveledMenuButton.field_I[var3], PlayerDisplayNameState.field_b[var3], NameSuggestionsPanel.field_H[var3], EmailValidationError.field_a[var3], var6);
         }
         EditableTextField.clearDecodedSpriteSheetBuffers(-28210);
         return var2;
@@ -161,7 +161,7 @@ final class LinkTextPainter implements ComponentLayout {
     }
 
     public LinkTextPainter() {
-        this.field_j = ug.field_e;
+        this.field_j = LoginTimingState.field_e;
         this.field_h = 1;
         this.field_d = 1;
     }

@@ -72,7 +72,7 @@ final class Bzip2State {
 
     final static String getStartupLoadingMessage(int param0) {
         if (MarkerSliderPainter.field_k < 2) {
-          return cl.field_a;
+          return AwardServiceSupport.field_a;
         }
         if (HighscorePlayerEntry.field_a != null) {
           if (!HighscorePlayerEntry.field_a.ensureIndexLoaded((byte) -98)) {
@@ -99,7 +99,7 @@ final class Bzip2State {
           return IterableNodeHashTable.field_h;
         }
         if (!LoginCredentials.field_d.tryLoadAllGroups(-75)) {
-          return ob.field_b + " - " + LoginCredentials.field_d.getArchiveLoadPercent((byte) -43) + "%";
+          return EmailValidationError.field_b + " - " + LoginCredentials.field_d.getArchiveLoadPercent((byte) -43) + "%";
         }
         return RichTextWidget.field_L;
     }

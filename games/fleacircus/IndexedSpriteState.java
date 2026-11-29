@@ -28,7 +28,7 @@ abstract class IndexedSpriteState {
     public static void clearRankingSupportReferences(int param0) {
         field_i = null;
         if (param0 < 44) {
-          IndexedSpriteState.b(91);
+          IndexedSpriteState.getNameCheckReplyLength(91);
           field_b = null;
           return;
         }
@@ -37,7 +37,7 @@ abstract class IndexedSpriteState {
 
     abstract void draw(int param0, int param1);
 
-    final static int b(int param0) {
+    final static int getNameCheckReplyLength(int param0) {
         if (param0 < 34) {
           return 54;
         }

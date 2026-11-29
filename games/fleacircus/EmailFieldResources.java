@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ff {
+final class EmailFieldResources {
     static String field_a;
     static RgbSprite[] field_b;
     private static String field_z;
@@ -10,7 +10,7 @@ final class ff {
         field_a = null;
         field_b = null;
         if (param0 < 49) {
-          ff.clearStaticReferences((byte) -78);
+          EmailFieldResources.clearStaticReferences((byte) -78);
         }
     }
 

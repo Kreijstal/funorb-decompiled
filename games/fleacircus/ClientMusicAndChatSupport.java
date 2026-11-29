@@ -31,14 +31,14 @@ final class ClientMusicAndChatSupport {
         }
         BoundedRandomAccessFile.field_e[DiskArchiveRequest.field_D] = param1;
         PasswordTextPainter.field_y[DiskArchiveRequest.field_D] = DiskArchiveRequest.field_D;
-        jl.field_b[DiskArchiveRequest.field_D] = param2;
+        RankingScoreColumn.field_b[DiskArchiveRequest.field_D] = param2;
         if (AppletSettingsSupport.field_a > param2) {
           AccountCreationStage.field_f = param2;
         }
         if (!(ArchiveConnectionState.field_u >= param2)) {
           FadingTooltip.field_L = param2;
         }
-        kk.field_b[DiskArchiveRequest.field_D] = param0;
+        RankingRatioNumeratorColumn.field_b[DiskArchiveRequest.field_D] = param0;
         RankingRequest.field_q[DiskArchiveRequest.field_D] = param3;
         PendingControlRequest.field_i[DiskArchiveRequest.field_D] = param5;
         int var6 = param5 + param0 + param3;
@@ -69,7 +69,7 @@ final class ClientMusicAndChatSupport {
           }
           if (param0.field_b != param1 ||
             0 != param0.field_e) {
-            for (var2_int = 0; var2_int < qb.field_a; var2_int++) {
+            for (var2_int = 0; var2_int < LevelProgressRequests.field_a; var2_int++) {
               var3 = BeveledMenuButton.field_H[var2_int];
               if (2 == var3.field_j &&
                 var3.field_b == param0.field_b &&

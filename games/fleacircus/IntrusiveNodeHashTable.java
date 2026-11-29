@@ -59,7 +59,7 @@ final class IntrusiveNodeHashTable {
         return var5;
     }
 
-    final static LoginMethodCookie[] a(byte param0) {
+    final static LoginMethodCookie[] getLoginIdentifierTypes(byte param0) {
         if (param0 == -116) {
           return new LoginMethodCookie[]{LabeledWidgetContainer.field_F, LoginPacketSupport.field_b, SecondaryNodeQueue.field_a};
         }

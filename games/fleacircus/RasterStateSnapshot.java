@@ -318,7 +318,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
           }
           var2Lifetime1 = AlphaWidgetContainer.readLocalizedGameTextResource(0, "loading_patches");
           if (null != var2Lifetime1) {
-            kk.field_c = Cp1252TextDecoder.decodeCp1252Bytes(0, var2Lifetime1);
+            RankingRatioNumeratorColumn.field_c = Cp1252TextDecoder.decodeCp1252Bytes(0, var2Lifetime1);
           }
           var2Lifetime2 = AlphaWidgetContainer.readLocalizedGameTextResource(0, "level_names,0,0");
           if (null != var2Lifetime2) {
@@ -606,7 +606,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
           }
           var2Lifetime73 = AlphaWidgetContainer.readLocalizedGameTextResource(0, "END_OF_FREE_GAME");
           if (null != var2Lifetime73) {
-            nc.field_b = Cp1252TextDecoder.decodeCp1252Bytes(0, var2Lifetime73);
+            TypeDescriptorResolver.field_b = Cp1252TextDecoder.decodeCp1252Bytes(0, var2Lifetime73);
           }
           var2Lifetime74 = AlphaWidgetContainer.readLocalizedGameTextResource(0, "achievement_names,0");
           if (var2Lifetime74 != null) {
@@ -922,7 +922,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
           }
           var2Lifetime152 = AlphaWidgetContainer.readLocalizedGameTextResource(0, "INSTRUCTIONS_TITLES_2");
           if (null != var2Lifetime152) {
-            pb.field_h = Cp1252TextDecoder.decodeCp1252Bytes(0, var2Lifetime152);
+            GameAudioResources.field_h = Cp1252TextDecoder.decodeCp1252Bytes(0, var2Lifetime152);
           }
           var2Lifetime153 = AlphaWidgetContainer.readLocalizedGameTextResource(0, "INSTRUCTIONS_TITLES_3");
           if (var2Lifetime153 != null) {
@@ -982,7 +982,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
           }
           var2Lifetime167 = AlphaWidgetContainer.readLocalizedGameTextResource(0, "INSTRUCTIONS_BODIES_2_7");
           if (var2Lifetime167 != null) {
-            cl.field_c = Cp1252TextDecoder.decodeCp1252Bytes(0, var2Lifetime167);
+            AwardServiceSupport.field_c = Cp1252TextDecoder.decodeCp1252Bytes(0, var2Lifetime167);
           }
           var2Lifetime168 = AlphaWidgetContainer.readLocalizedGameTextResource(0, "INSTRUCTIONS_BODIES_2_8");
           if (var2Lifetime168 != null) {
@@ -1062,7 +1062,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
           }
           var2Lifetime187 = AlphaWidgetContainer.readLocalizedGameTextResource(0, "INSTRUCTIONS_BODIES_5_6");
           if (null != var2Lifetime187) {
-            cj.field_a = Cp1252TextDecoder.decodeCp1252Bytes(0, var2Lifetime187);
+            LoginFormSupport.field_a = Cp1252TextDecoder.decodeCp1252Bytes(0, var2Lifetime187);
           }
           var2Lifetime188 = AlphaWidgetContainer.readLocalizedGameTextResource(0, "INSTRUCTIONS_BODIES_6_1");
           if (null != var2Lifetime188) {

@@ -33,7 +33,7 @@ final class ClientShutdownSupport {
           StrongCacheEntry.closeArchiveAndCacheServices((byte) 60);
           if (VolumeSlider.isGameSocketLoggedIn((byte) 127)) {
             OutgoingPacketState.field_b.writeCipheredByte(8, 1);
-            SingleChildWidgetContainer.b((byte) 41, 0);
+            SingleChildWidgetContainer.flushOutgoingGamePackets((byte) 41, 0);
             BufferedRandomAccessFile.closeGameSocket(-28354);
             return;
           }
@@ -48,7 +48,7 @@ final class ClientShutdownSupport {
           return;
         }
         OutgoingPacketState.field_b.writeCipheredByte(8, 1);
-        SingleChildWidgetContainer.b((byte) 41, 0);
+        SingleChildWidgetContainer.flushOutgoingGamePackets((byte) 41, 0);
         BufferedRandomAccessFile.closeGameSocket(-28354);
     }
 

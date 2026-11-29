@@ -480,7 +480,7 @@ final class DiskCacheWorker implements Runnable {
           }
           OutlinedTextPainter.field_s = param2;
           ProxySocketConnector.field_j = param0;
-          SecondaryNodeDeque.a(HighscoreTableRequest.field_o, false, param1);
+          SecondaryNodeDeque.showLoginProgressDialog(HighscoreTableRequest.field_o, false, param1);
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "af.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

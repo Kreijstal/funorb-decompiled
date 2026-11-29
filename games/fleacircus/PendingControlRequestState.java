@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class al {
+final class PendingControlRequestState {
     static IntrusiveDeque field_e;
     static String field_c;
     static int field_f;
@@ -54,10 +54,10 @@ final class al {
 
     final static QuickChatParameterType[] getQuickChatParameterTypes(boolean param0) {
         if (param0) {
-          return new QuickChatParameterType[]{TextLayout.field_d, PcmOutputWorker.field_b, AccountRequestState.field_d, CachedArchiveSource.field_h, StripedProgressWidget.field_A, DisplayMode.field_h, qi.field_b, IntrusiveNodeHashTable.field_b, ArchiveRequest.field_t, TrigonometricLookupTables.field_f, RecentAwardUnlock.field_l, DebouncedFieldValidator.field_b, LoginCredentials.field_a, ReconnectDialogSupport.field_a};
+          return new QuickChatParameterType[]{TextLayout.field_d, PcmOutputWorker.field_b, AccountRequestState.field_d, CachedArchiveSource.field_h, StripedProgressWidget.field_A, DisplayMode.field_h, ArchiveContainerDecoder.field_b, IntrusiveNodeHashTable.field_b, ArchiveRequest.field_t, TrigonometricLookupTables.field_f, RecentAwardUnlock.field_l, DebouncedFieldValidator.field_b, LoginCredentials.field_a, ReconnectDialogSupport.field_a};
         }
         field_f = -27;
-        return new QuickChatParameterType[]{TextLayout.field_d, PcmOutputWorker.field_b, AccountRequestState.field_d, CachedArchiveSource.field_h, StripedProgressWidget.field_A, DisplayMode.field_h, qi.field_b, IntrusiveNodeHashTable.field_b, ArchiveRequest.field_t, TrigonometricLookupTables.field_f, RecentAwardUnlock.field_l, DebouncedFieldValidator.field_b, LoginCredentials.field_a, ReconnectDialogSupport.field_a};
+        return new QuickChatParameterType[]{TextLayout.field_d, PcmOutputWorker.field_b, AccountRequestState.field_d, CachedArchiveSource.field_h, StripedProgressWidget.field_A, DisplayMode.field_h, ArchiveContainerDecoder.field_b, IntrusiveNodeHashTable.field_b, ArchiveRequest.field_t, TrigonometricLookupTables.field_f, RecentAwardUnlock.field_l, DebouncedFieldValidator.field_b, LoginCredentials.field_a, ReconnectDialogSupport.field_a};
     }
 
     final static boolean canUseAdaptiveSize(int param0) {

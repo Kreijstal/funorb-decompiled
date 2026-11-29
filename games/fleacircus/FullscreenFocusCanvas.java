@@ -47,7 +47,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var3 = -16 % ((param1 - 18) / 62);
           var7 = (CharSequence) ((Object) param0);
-          var2 = uk.normalizeAccountName(0, var7);
+          var2 = AppletCookieSupport.normalizeAccountName(0, var7);
           if (var2 == null) {
             var2 = param0;
           }
@@ -57,7 +57,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               return null;
             }
             var8 = (CharSequence) ((Object) var4.field_jb);
-            var5 = uk.normalizeAccountName(102, var8);
+            var5 = AppletCookieSupport.normalizeAccountName(102, var8);
             if (var5 == null) {
               var5 = var4.field_jb;
             }

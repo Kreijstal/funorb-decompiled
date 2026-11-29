@@ -43,11 +43,11 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               if (param1.statusCode == 248) {
                 if (param2) {
                   this.field_vb = true;
-                  var4 = al.field_a;
+                  var4 = PendingControlRequestState.field_a;
                 } else {
-                  ii.recordAppletStartupMarker(116);
+                  ClientErrorFormatting.recordAppletStartupMarker(116);
                   this.field_vb = true;
-                  var4 = al.field_a;
+                  var4 = PendingControlRequestState.field_a;
                 }
               }
             } else {
@@ -103,7 +103,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         if (param0 >= -3) {
           return;
         }
-        this.showAccountCreationResult((byte) 58, DiskCacheWorker.createAccountErrorResult((byte) 36, 248, al.field_a), true);
+        this.showAccountCreationResult((byte) 58, DiskCacheWorker.createAccountErrorResult((byte) 36, 248, PendingControlRequestState.field_a), true);
     }
 
     final boolean advanceDialogAnimation(int param0) {
@@ -139,7 +139,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, AlternateUsernameLoginCredentials.field_o, pb.field_b, false, false);
+        super(param0, AlternateUsernameLoginCredentials.field_o, GameAudioResources.field_b, false, false);
         try {
           this.field_ub = param1;
         } catch (RuntimeException runtimeException) {

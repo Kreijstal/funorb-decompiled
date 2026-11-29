@@ -13,7 +13,7 @@ abstract class ArchiveProvider {
         if (Character.isISOControl(param1)) {
           return false;
         }
-        if (ii.isAsciiLetterOrDigit(1, param1)) {
+        if (ClientErrorFormatting.isAsciiLetterOrDigit(1, param1)) {
           return true;
         }
         if (param1 != (char)param0 &&
@@ -44,7 +44,7 @@ abstract class ArchiveProvider {
               var2_int = param0 - AccountRequestState.field_a.position;
             }
             ChatMessage.field_h.readFully(var2_int, AccountRequestState.field_a.payload, AccountRequestState.field_a.position, false);
-            ug.field_d = CorrectedClock.correctedCurrentTimeMillis((byte) -128);
+            LoginTimingState.field_d = CorrectedClock.correctedCurrentTimeMillis((byte) -128);
             AccountRequestState.field_a.position = AccountRequestState.field_a.position + var2_int;
             if (AccountRequestState.field_a.position < param0) {
               return false;
@@ -55,7 +55,7 @@ abstract class ArchiveProvider {
           try {
             if (false) throw (IOException) null;
             if (var2_int >= 0 &&
-              ContextualRuntimeException.b(115) <= 30000L) {
+              ContextualRuntimeException.getGameConnectionElapsedMillis(115) <= 30000L) {
               return false;
             }
             BufferedRandomAccessFile.closeGameSocket(-28354);
@@ -108,7 +108,7 @@ abstract class ArchiveProvider {
               if (!param0) {
                 stackIn_24_0 = LoginCredentialType.field_a[var12];
               } else {
-                stackIn_24_0 = jl.field_b[var12];
+                stackIn_24_0 = RankingScoreColumn.field_b[var12];
               }
               var13 = stackIn_24_0;
               if (var7_int >= var13) {
@@ -133,7 +133,7 @@ abstract class ArchiveProvider {
             for (var8Lifetime1 = param1; var8Lifetime1 < var7_intLifetime1; var8Lifetime1++) {
               var9Lifetime1 = PasswordTextPainter.field_y[var8Lifetime1];
               var10Lifetime1 = PasswordTextPainter.field_y[1 + var8Lifetime1];
-              if (ob.a(param0, var9Lifetime1, true, var10Lifetime1)) {
+              if (EmailValidationError.rankingEntryPrecedes(param0, var9Lifetime1, true, var10Lifetime1)) {
                 PasswordTextPainter.field_y[var8Lifetime1] = var10Lifetime1;
                 PasswordTextPainter.field_y[1 + var8Lifetime1] = var9Lifetime1;
               }

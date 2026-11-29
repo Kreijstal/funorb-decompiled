@@ -28,9 +28,9 @@ final class ClientNoticeContent {
           while (SecondaryNodeDeque.pollKeyboardEvent(-111)) {
             AccountDialogState.field_a.processKeyInput(GrowableIntArray.field_b, (byte) -37, FireworkParticle.field_a);
           }
-          if (-1 != cl.field_b) {
-            var1_int = cl.field_b;
-            CachedArchiveSource.a((byte) -105, -1);
+          if (-1 != AwardServiceSupport.field_b) {
+            var1_int = AwardServiceSupport.field_b;
+            CachedArchiveSource.queueAccountInterfaceAction((byte) -105, -1);
             stackIn_7_0 = var1_int;
             return stackIn_7_0;
           }

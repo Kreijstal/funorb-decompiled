@@ -140,9 +140,9 @@ final class ArchiveLoadStep {
           if (var44.field_J != null &&
             1 < var44.field_h) {
             var60 = var44.field_J;
-            DropTargetWidgetContainer.groupBucketedFacesByPriority(0, 0, var60, ge.field_e, 0);
+            DropTargetWidgetContainer.groupBucketedFacesByPriority(0, 0, var60, FleaHorizontalMotionState.field_e, 0);
           } else {
-            pb.compactFaceDepthBuckets((byte) 124);
+            GameAudioResources.compactFaceDepthBuckets((byte) 124);
           }
           var54 = new int[param7.field_p];
           var49 = var54;

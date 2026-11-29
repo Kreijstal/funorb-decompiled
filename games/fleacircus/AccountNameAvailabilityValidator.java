@@ -66,10 +66,10 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean c(byte param0) {
+    final static boolean hasOpenFullscreenDialog(byte param0) {
         boolean stackIn_6_0 = false;
         if (param0 != -5) {
-          AccountNameAvailabilityValidator.c((byte) -24);
+          AccountNameAvailabilityValidator.hasOpenFullscreenDialog((byte) -24);
         }
         stackIn_6_0 = (null != GzipDecompressor.field_a) && (null != GzipDecompressor.field_a.getTopOpenDialog(-63));
         return stackIn_6_0;

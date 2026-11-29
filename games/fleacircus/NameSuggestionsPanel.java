@@ -97,7 +97,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             if (ArchiveConnectionState.field_r == 2) {
               ResizableModalDialog.field_M = new BufferedSocket((java.net.Socket) (FireworkBurst.field_a.result), PasswordTextPainter.field_x);
               var2 = new PacketBuffer(13);
-              ob.a(FrameTimer.field_d, ArchiveLoadProgress.field_b, (byte) -19, b.field_a, var2);
+              EmailValidationError.writeConnectionHandshakeHeader(FrameTimer.field_d, ArchiveLoadProgress.field_b, (byte) -19, PlayerDisplayNameState.field_a, var2);
               var2.writeByte(-11, 15);
               var2.writeInt(CurrentLevelState.field_c, (byte) -28);
               ResizableModalDialog.field_M.enqueueWrite((byte) -92, 13, 0, var2.payload);
@@ -209,7 +209,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         if (param3 != 0) {
           return;
         }
-        BitmapFont var5 = ug.field_e;
+        BitmapFont var5 = LoginTimingState.field_e;
         if (this.field_K != null) {
           var5.drawParagraph(ArchiveConnectionState.field_s, param1 + this.field_y, this.field_z + param0, this.field_u, 20, 16777215, -1, 0, 0, var5.field_H + var5.field_K);
         }
@@ -235,9 +235,9 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             var3_int = param0.length;
             this.field_K = new String[var3_int];
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
-              this.field_K[var4_int] = al.formatCanonicalDisplayName((CharSequence) ((Object) param0[var4_int]), (byte) 111).replace(' ', ' ');
+              this.field_K[var4_int] = PendingControlRequestState.formatCanonicalDisplayName((CharSequence) ((Object) param0[var4_int]), (byte) 111).replace(' ', ' ');
             }
-            var4 = new LinkTextPainter(ug.field_e, 0, 1);
+            var4 = new LinkTextPainter(LoginTimingState.field_e, 0, 1);
             this.field_M = new InteractiveWidget[var3_int + 1];
             for (var5 = 0; var5 < var3_int; var5++) {
               this.field_M[var5] = new InteractiveWidget(this.field_K[var5], (WidgetEventListener) (this));

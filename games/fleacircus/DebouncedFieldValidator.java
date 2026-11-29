@@ -16,7 +16,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (param0) {
           field_h = (MidiPcmStream) null;
           if (this.hasMissingInput(true)) {
-            return uk.field_b;
+            return AppletCookieSupport.field_b;
           }
           if (!((350L + this.field_c) <= CorrectedClock.correctedCurrentTimeMillis((byte) -31))) {
             return AppletSettingsSupport.field_b;
@@ -24,7 +24,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           return this.evaluateValidationStatus((byte) -8);
         }
         if (this.hasMissingInput(true)) {
-          return uk.field_b;
+          return AppletCookieSupport.field_b;
         }
         if (!((350L + this.field_c) <= CorrectedClock.correctedCurrentTimeMillis((byte) -31))) {
           return AppletSettingsSupport.field_b;

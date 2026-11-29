@@ -84,9 +84,9 @@ final class HighscorePlayerEntry {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean requestConnectionAndCheckReady(byte param0) {
         int var1 = -34 / ((-35 - param0) / 60);
-        return uk.requestConnectionAndCheckReady(15000);
+        return AppletCookieSupport.requestConnectionAndCheckReady(15000);
     }
 
     public static void clearMembershipBenefitsReferences(int param0) {

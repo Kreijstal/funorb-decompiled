@@ -7,7 +7,7 @@ final class MidiNoteMask extends IntrusiveNode {
     static int field_k;
     static String field_j;
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void drawClippedSpriteFrame(int param0, int param1, int param2, int param3) {
         SoftwareRasterizer.saveClip(TriangleMesh.field_R);
         int var4 = param2;
         int var5 = param0;

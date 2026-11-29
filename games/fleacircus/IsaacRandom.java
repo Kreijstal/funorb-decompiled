@@ -16,7 +16,7 @@ final class IsaacRandom {
     private int field_g;
     private int field_k;
 
-    final static void a(boolean param0, String param1, String param2) {
+    final static void submitLoginCredentials(boolean param0, String param1, String param2) {
         try {
           DiskCacheWorker.beginLoginWithCredentials(param2, param0, param1, (byte) 50);
         } catch (RuntimeException runtimeException) {
@@ -198,7 +198,7 @@ final class IsaacRandom {
         boolean stackIn_9_0 = false;
         if (!param0) {
           var2 = (String) null;
-          IsaacRandom.a(false, (String) null, (String) null);
+          IsaacRandom.submitLoginCredentials(false, (String) null, (String) null);
         }
         stackIn_9_0 = (MenuControl.field_b != 0) || (fleas.field_L != 0) || (LevelUnlockState.field_a[1] != 0) || (LevelUnlockState.field_a[0] != 0);
         return stackIn_9_0;

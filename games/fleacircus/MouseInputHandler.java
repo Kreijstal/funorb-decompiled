@@ -42,7 +42,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           return;
         }
         try {
-          qb.writeLevelProgressUpdate(param2, (byte) 105, param0);
+          LevelProgressRequests.writeLevelProgressUpdate(param2, (byte) 105, param0);
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "rd.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

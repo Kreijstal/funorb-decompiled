@@ -32,15 +32,15 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         super.finishResize(param0);
     }
 
-    final static void a(ResourceArchive param0, ResourceArchive param1, boolean param2, byte param3, ResourceArchive param4) {
+    final static void initializeAccountInterface(ResourceArchive param0, ResourceArchive param1, boolean param2, byte param3, ResourceArchive param4) {
         try {
-          AwtRasterBuffer.field_c = DraggableWidgetContainer.a((byte) 68, "");
+          AwtRasterBuffer.field_c = DraggableWidgetContainer.createAccountNameValidationResult((byte) 68, "");
           AwtRasterBuffer.field_c.complete(false, 10518);
           RichTextLayout.loadCommonInterfaceAssets(param4, param1, param3 ^ 31756, param0);
           if (param3 != 28) {
             ContentTransitionDialog.createSolidSquareSprite(2, -119, 119);
           }
-          GzipDecompressor.a(-125);
+          GzipDecompressor.initializeAccountDialogHost(-125);
           StandardContentDialog.field_kb = LevelProgressUpdate.field_l;
           WeightedCacheEntry.field_v = LevelProgressUpdate.field_l;
         } catch (RuntimeException runtimeException) {

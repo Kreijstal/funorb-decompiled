@@ -13,7 +13,7 @@ final class QuickChatParameterType {
     final static void resetLoginDialogState(int param0) {
         SectorCacheStore.field_c = false;
         MouseWheelInput.field_d = false;
-        CachedArchiveSource.a((byte) -105, -1);
+        CachedArchiveSource.queueAccountInterfaceAction((byte) -105, -1);
         if (param0 == -55) {
           WeightedCacheEntry.field_v = LevelProgressUpdate.field_l;
           StandardContentDialog.field_kb = LevelProgressUpdate.field_l;

@@ -62,7 +62,7 @@ final class StripedProgressWidget extends UiComponent {
           return;
         }
         try {
-          CachedArchiveSource.a((byte) -105, 12);
+          CachedArchiveSource.queueAccountInterfaceAction((byte) -105, 12);
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "lk.HA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -189,7 +189,7 @@ final class StripedProgressWidget extends UiComponent {
             }
             var2 = 1;
           }
-          TutorialAndNoticeDrawing.field_a.updatePointerSelection(105, AccountDialogSupport.findNoticeOptionAt(pb.field_d, ob.field_e, 96), AccountDialogSupport.findNoticeOptionAt(WeightedLruCache.field_f, LoginCredentials.field_b, 115));
+          TutorialAndNoticeDrawing.field_a.updatePointerSelection(105, AccountDialogSupport.findNoticeOptionAt(GameAudioResources.field_d, EmailValidationError.field_e, 96), AccountDialogSupport.findNoticeOptionAt(WeightedLruCache.field_f, LoginCredentials.field_b, 115));
           if (TutorialAndNoticeDrawing.field_a.isActivationRequested(-46)) {
             var1_int = 1;
           }
@@ -322,7 +322,7 @@ final class StripedProgressWidget extends UiComponent {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isConnectionAllowed(int param0) {
         int var1 = 2 / ((param0 + 62) / 39);
         return true;
     }

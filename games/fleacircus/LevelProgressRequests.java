@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qb {
+final class LevelProgressRequests {
     static int field_a;
 
     final static void writeLevelProgressUpdate(int param0, byte param1, LevelProgressUpdate param2) {

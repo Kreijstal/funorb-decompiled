@@ -137,7 +137,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
                   var24Lifetime1 = param1.field_c[var23Lifetime2];
                   var25Lifetime1 = param1.field_I[var23Lifetime2];
                   var26Lifetime1 = param1.field_z[var23Lifetime2];
-                  al.field_b[var23Lifetime2] = var9 + (var25Lifetime1 * var15 + (var12 * var24Lifetime1 + var18 * var26Lifetime1) >> 16);
+                  PendingControlRequestState.field_b[var23Lifetime2] = var9 + (var25Lifetime1 * var15 + (var12 * var24Lifetime1 + var18 * var26Lifetime1) >> 16);
                   ValidationStatusIcon.field_N[var23Lifetime2] = (var25Lifetime1 * var16 + (var13 * var24Lifetime1 + var26Lifetime1 * var19) >> 16) + var10;
                   IsaacRandom.field_i[var23Lifetime2] = (var14 * var24Lifetime1 + (var25Lifetime1 * var17 + var26Lifetime1 * var20) >> 16) + var11;
                   var24Lifetime1 = param1.field_g[var23Lifetime2];
@@ -341,7 +341,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             }
             var4_ref_si = NameSuggestionsPanel.field_F[var3];
             var4_ref_si.ensureVertexBounds(-23443);
-            vi.updateStartupLogoMeshTransform(var3, false);
+            GuestProgressText.updateStartupLogoMeshTransform(var3, false);
             var5 = var4_ref_si.field_m + var4_ref_si.field_B >> 1;
             var6 = var4_ref_si.field_k + var4_ref_si.field_e >> 1;
             var7 = var4_ref_si.field_b + var4_ref_si.field_A >> 1;
@@ -400,7 +400,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               }
               var2[var16] = -2147483648;
               var17 = NameSuggestionsPanel.field_F[var16];
-              vi.updateStartupLogoMeshTransform(var16, false);
+              GuestProgressText.updateStartupLogoMeshTransform(var16, false);
               var18 = 0;
               while (var18 < 3) {
                 LevelBackgroundSprites.field_a[var18] = LevelBackgroundSprites.field_a[var18] + ContactEntry.field_kb[var15][var18];

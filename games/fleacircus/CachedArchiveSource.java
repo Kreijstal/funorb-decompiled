@@ -26,11 +26,11 @@ final class CachedArchiveSource extends ArchiveProvider {
     private boolean field_k;
     private long field_w;
 
-    final static void a(byte param0, int param1) {
+    final static void queueAccountInterfaceAction(byte param0, int param1) {
         if (param0 != -105) {
           field_h = (QuickChatParameterType) null;
         }
-        cl.field_b = param1;
+        AwardServiceSupport.field_b = param1;
     }
 
     final ArchiveIndex loadIndex(int param0) {
@@ -270,12 +270,12 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    final static void a(java.math.BigInteger param0, int param1, PacketBuffer param2, PacketBuffer param3, java.math.BigInteger param4) {
+    final static void writeEncryptedLoginPayload(java.math.BigInteger param0, int param1, PacketBuffer param2, PacketBuffer param3, java.math.BigInteger param4) {
         try {
           if (param1 >= -104) {
             field_v = (String) null;
           }
-          qi.a(param4, param2.position, 0, param2.payload, param3, param0, (byte) -60);
+          ArchiveContainerDecoder.writeLoginEncryptionBlock(param4, param2.position, 0, param2.payload, param3, param0, (byte) -60);
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "cg.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -520,12 +520,12 @@ final class CachedArchiveSource extends ArchiveProvider {
         return var4;
     }
 
-    public static void b(int param0) {
+    public static void clearArchiveAndAccountSupportReferences(int param0) {
         field_h = null;
         field_v = null;
         if (param0 != 1) {
           java.math.BigInteger var2 = (java.math.BigInteger) null;
-          CachedArchiveSource.a((java.math.BigInteger) null, -72, (PacketBuffer) null, (PacketBuffer) null, (java.math.BigInteger) null);
+          CachedArchiveSource.writeEncryptedLoginPayload((java.math.BigInteger) null, -72, (PacketBuffer) null, (PacketBuffer) null, (java.math.BigInteger) null);
         }
     }
 

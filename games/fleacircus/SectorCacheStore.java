@@ -392,7 +392,7 @@ final class SectorCacheStore {
           if (param0 != -1) {
             field_c = true;
           }
-          if (AccountNameAvailabilityValidator.c((byte) -5)) {
+          if (AccountNameAvailabilityValidator.hasOpenFullscreenDialog((byte) -5)) {
             GzipDecompressor.field_a.processPointerInput(SocketConnector.field_d, param0 + 41, true, TutorialAndNoticeDrawing.field_b);
             GzipDecompressor.field_a.advanceDialogs(true);
             while (SecondaryNodeDeque.pollKeyboardEvent(-113)) {

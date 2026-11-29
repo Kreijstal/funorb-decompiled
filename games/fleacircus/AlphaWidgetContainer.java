@@ -3,9 +3,9 @@
  */
 final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     int field_F;
-    static ob field_H;
+    static EmailValidationError field_H;
     static IntrusiveDeque field_E;
-    static ob field_G;
+    static EmailValidationError field_G;
 
     AlphaWidgetContainer(UiComponent param0) {
         super(param0.field_y, param0.field_z, param0.field_u, param0.field_j, (ComponentLayout) null, (WidgetEventListener) null);
@@ -107,7 +107,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 0) {
-            field_G = (ob) null;
+            field_G = (EmailValidationError) null;
           }
           stackIn_3_0 = ProxyAuthenticationRequiredException.field_c.getFileByName(0, param1, "");
           return stackIn_3_0;
@@ -132,7 +132,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         if (ProxyAuthenticationRequiredException.field_g != null) {
           ProxyAuthenticationRequiredException.field_g.freezeNormalProgressAnimation(100);
           if (!param0) {
-            field_H = (ob) null;
+            field_H = (EmailValidationError) null;
             ValidatedTextField.resetTooltipTracking(-33);
             return;
           }
@@ -143,7 +143,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           ValidatedTextField.resetTooltipTracking(-33);
           return;
         }
-        field_H = (ob) null;
+        field_H = (EmailValidationError) null;
         ValidatedTextField.resetTooltipTracking(-33);
     }
 
@@ -181,7 +181,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     }
 
     static {
-        field_H = new ob();
-        field_G = new ob();
+        field_H = new EmailValidationError();
+        field_G = new EmailValidationError();
     }
 }

@@ -26,7 +26,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
 
     final void drawWidget(int param0, int param1, boolean param2, int param3) {
         if (null != this.field_O) {
-          ug.field_e.drawParagraph(this.field_O, 20 + this.field_y + param1, 15 + this.field_z + param0, -40 + this.field_u, this.field_j, 16777215, -1, 1, 0, ug.field_e.field_H);
+          LoginTimingState.field_e.drawParagraph(this.field_O, 20 + this.field_y + param1, 15 + this.field_z + param0, -40 + this.field_u, this.field_j, 16777215, -1, 1, 0, LoginTimingState.field_e.field_H);
         }
         if (this.field_N != null) {
           SoftwareRasterizer.drawHorizontalLine(param1 + 10, param0 + 134, this.field_u - 20, 4210752);
@@ -35,10 +35,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     }
 
     private final void submitLogin(byte param0) {
-        if (NanoFrameTimer.c((byte) 39) ||
+        if (NanoFrameTimer.isReconnectLogin((byte) 39) ||
           !(this.field_H.field_i.length() <= 0) &&
           !(0 >= this.field_J.field_i.length())) {
-          IsaacRandom.a(false, this.field_H.field_i, this.field_J.field_i);
+          IsaacRandom.submitLoginCredentials(false, this.field_H.field_i, this.field_J.field_i);
         }
         if (param0 != -32) {
           this.field_P = false;
@@ -111,7 +111,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void applyPackedChatModeSettings(int param0, int param1) {
         DisplayNameSelectionPanel.field_K = (param1 & 48) >> 4;
         if (DisplayNameSelectionPanel.field_K > 2) {
           DisplayNameSelectionPanel.field_K = 2;
@@ -147,7 +147,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         BitmapFont var6 = MatchingFieldValidator.field_p;
         BitmapFont var7 = var6;
         if (param0) {
-          var2 = (RecentAwardUnlock) (pb.field_f.beginForward((byte) 47));
+          var2 = (RecentAwardUnlock) (GameAudioResources.field_f.beginForward((byte) 47));
           if (var2 == null) {
           } else {
             var4 = AchievementUnlockRequest.field_q;
@@ -212,10 +212,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   if (this.field_K) {
                     QuickChatPhraseRepository.showAccountNoticeInLoginDialog(param3 ^ 232);
                   } else {
-                    BufferedSocket.g(param3 ^ 252);
+                    BufferedSocket.queueAccountInterfaceAction(param3 ^ 252);
                   }
                 } else {
-                  vi.c((byte) -124);
+                  GuestProgressText.queueLoginDialogAlternateAction((byte) -124);
                 }
               }
             } else {
@@ -331,7 +331,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_L.field_m = ModalDialog.field_F;
           }
           this.field_z = 15;
-          var7 = ug.field_e;
+          var7 = LoginTimingState.field_e;
           if (this.field_O != null) {
             this.field_z = this.field_z + (var7.textHeight(this.field_O, this.field_u - 40, var7.field_H) + 5);
           }

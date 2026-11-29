@@ -117,7 +117,7 @@ final class ResourceArchive {
             var9 = MouseWheelInput.extractBytes(false, this.field_g[param1], false);
           }
           try {
-            var36 = qi.decompressArchiveContainer(var9, -22518);
+            var36 = ArchiveContainerDecoder.decompressArchiveContainer(var9, -22518);
             var27 = var36;
             var23 = var27;
             var43 = var23;
@@ -708,7 +708,7 @@ final class ResourceArchive {
           if (param2 != 8737) {
             field_p = (FullscreenFocusCanvas) null;
           }
-          b.field_a = param0;
+          PlayerDisplayNameState.field_a = param0;
           PasswordTextPainter.field_x = param8;
           CurrentLevelState.field_c = param7;
           BufferedSocket.field_k = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());

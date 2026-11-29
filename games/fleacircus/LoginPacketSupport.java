@@ -30,7 +30,7 @@ final class LoginPacketSupport {
           }
           var2 = EmailLoginCredentials.field_i.beginForward((byte) 47);
           while (var2 != null) {
-            ki.writeAwardListRequest(param1, 1);
+            AwardListRequests.writeAwardListRequest(param1, 1);
             var2 = EmailLoginCredentials.field_i.nextForward((byte) -105);
           }
           return;
@@ -54,9 +54,9 @@ final class LoginPacketSupport {
         try {
           GouraudSpanRenderer.field_a[0] = ResizableModalDialog.field_R.nextInt();
           GouraudSpanRenderer.field_a[1] = ResizableModalDialog.field_R.nextInt();
-          GouraudSpanRenderer.field_a[2] = (int)(ug.field_a >> 32);
+          GouraudSpanRenderer.field_a[2] = (int)(LoginTimingState.field_a >> 32);
           LoginBufferState.field_i.position = 0;
-          GouraudSpanRenderer.field_a[3] = (int)ug.field_a;
+          GouraudSpanRenderer.field_a[3] = (int)LoginTimingState.field_a;
           LoginBufferState.field_i.writeInt(GouraudSpanRenderer.field_a[0], (byte) -23);
           LoginBufferState.field_i.writeInt(GouraudSpanRenderer.field_a[1], (byte) -100);
           LoginBufferState.field_i.writeInt(GouraudSpanRenderer.field_a[2], (byte) -96);
@@ -97,9 +97,9 @@ final class LoginPacketSupport {
           if (null != MusicPatch.field_p) {
             OutgoingPacketState.field_b.writePrefixedString(MusicPatch.field_p, (byte) -87);
           }
-          CachedArchiveSource.a(LoginRsaModulus.field_c, -111, LoginBufferState.field_i, OutgoingPacketState.field_b, MusicPatchEnvelope.field_k);
+          CachedArchiveSource.writeEncryptedLoginPayload(LoginRsaModulus.field_c, -111, LoginBufferState.field_i, OutgoingPacketState.field_b, MusicPatchEnvelope.field_k);
           OutgoingPacketState.field_b.backpatchShortLength((byte) 119, -var6 + OutgoingPacketState.field_b.position);
-          SingleChildWidgetContainer.b((byte) 41, -1);
+          SingleChildWidgetContainer.flushOutgoingGamePackets((byte) 41, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

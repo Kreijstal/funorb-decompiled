@@ -56,8 +56,8 @@ final class SpriteSheetDecoder {
           DebouncedFieldValidator.field_i = new boolean[UsernameLoginCredentials.field_l];
           ArchiveLoadProgress.field_d = new byte[UsernameLoginCredentials.field_l][];
           NameSuggestionsPanel.field_H = new int[UsernameLoginCredentials.field_l];
-          ob.field_a = new int[UsernameLoginCredentials.field_l];
-          b.field_b = new int[UsernameLoginCredentials.field_l];
+          EmailValidationError.field_a = new int[UsernameLoginCredentials.field_l];
+          PlayerDisplayNameState.field_b = new int[UsernameLoginCredentials.field_l];
           var17.position = -(UsernameLoginCredentials.field_l * 8) + (-7 + param0.length);
           DefaultTextWidgetRenderer.field_e = var17.readUnsignedShort((byte) 75);
           ArchiveSourceManager.field_k = var17.readUnsignedShort((byte) -49);
@@ -66,13 +66,13 @@ final class SpriteSheetDecoder {
             BeveledMenuButton.field_I[var4] = var16.readUnsignedShort((byte) 62);
           }
           for (var4Lifetime1 = 0; UsernameLoginCredentials.field_l > var4Lifetime1; var4Lifetime1++) {
-            b.field_b[var4Lifetime1] = var17.readUnsignedShort((byte) -124);
+            PlayerDisplayNameState.field_b[var4Lifetime1] = var17.readUnsignedShort((byte) -124);
           }
           for (var4Lifetime2 = 0; var4Lifetime2 < UsernameLoginCredentials.field_l; var4Lifetime2++) {
             NameSuggestionsPanel.field_H[var4Lifetime2] = var17.readUnsignedShort((byte) 106);
           }
           for (var4Lifetime3 = 0; var4Lifetime3 < UsernameLoginCredentials.field_l; var4Lifetime3++) {
-            ob.field_a[var4Lifetime3] = var17.readUnsignedShort((byte) -74);
+            EmailValidationError.field_a[var4Lifetime3] = var17.readUnsignedShort((byte) -74);
           }
           var17.position = -(UsernameLoginCredentials.field_l * 8) + param0.length - (7 + (-1 + var3) * 3);
           MouseInputHandler.field_d = new int[var3];
@@ -85,7 +85,7 @@ final class SpriteSheetDecoder {
           var17.position = 0;
           for (var4Lifetime5 = 0; UsernameLoginCredentials.field_l > var4Lifetime5; var4Lifetime5++) {
             var5 = NameSuggestionsPanel.field_H[var4Lifetime5];
-            var6 = ob.field_a[var4Lifetime5];
+            var6 = EmailValidationError.field_a[var4Lifetime5];
             var7 = var6 * var5;
             var20 = new byte[var7];
             var18 = var20;

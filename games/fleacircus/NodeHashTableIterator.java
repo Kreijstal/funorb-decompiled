@@ -45,7 +45,7 @@ final class NodeHashTableIterator implements Iterator {
         this.field_e = null;
     }
 
-    final static void a(byte param0) {
+    final static void showEmptyLoginForm(byte param0) {
         if (param0 >= -40) {
           return;
         }

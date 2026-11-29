@@ -24,7 +24,7 @@ final class FullscreenNoticeType {
         var8 = fleas.field_A ? 1 : 0;
         var1 = new RgbSprite[UsernameLoginCredentials.field_l];
         for (var2 = 0; UsernameLoginCredentials.field_l > var2; var2++) {
-          var3 = NameSuggestionsPanel.field_H[var2] * ob.field_a[var2];
+          var3 = NameSuggestionsPanel.field_H[var2] * EmailValidationError.field_a[var2];
           var20 = ArchiveLoadProgress.field_d[var2];
           if (!DebouncedFieldValidator.field_i[var2]) {
             var9 = new int[var3];
@@ -32,7 +32,7 @@ final class FullscreenNoticeType {
             for (var6_int = 0; var6_int < var3; var6_int++) {
               var9[var6_int] = MouseInputHandler.field_d[KeyboardSnapshotSupport.bitwiseAnd((int) var20[var6_int], 255)];
             }
-            var1[var2] = new RgbSprite(DefaultTextWidgetRenderer.field_e, ArchiveSourceManager.field_k, BeveledMenuButton.field_I[var2], b.field_b[var2], NameSuggestionsPanel.field_H[var2], ob.field_a[var2], var21);
+            var1[var2] = new RgbSprite(DefaultTextWidgetRenderer.field_e, ArchiveSourceManager.field_k, BeveledMenuButton.field_I[var2], PlayerDisplayNameState.field_b[var2], NameSuggestionsPanel.field_H[var2], EmailValidationError.field_a[var2], var21);
           } else {
             var22 = NetworkGameClient.field_t[var2];
             var16 = new int[var3];
@@ -41,7 +41,7 @@ final class FullscreenNoticeType {
             for (var7 = 0; var3 > var7; var7++) {
               var6[var7] = TextLayout.bitwiseOr(MouseInputHandler.field_d[KeyboardSnapshotSupport.bitwiseAnd(255, (int) var20[var7])], KeyboardSnapshotSupport.bitwiseAnd((int) var22[var7], 255) << 24);
             }
-            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(DefaultTextWidgetRenderer.field_e, ArchiveSourceManager.field_k, BeveledMenuButton.field_I[var2], b.field_b[var2], NameSuggestionsPanel.field_H[var2], ob.field_a[var2], var16));
+            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(DefaultTextWidgetRenderer.field_e, ArchiveSourceManager.field_k, BeveledMenuButton.field_I[var2], PlayerDisplayNameState.field_b[var2], NameSuggestionsPanel.field_H[var2], EmailValidationError.field_a[var2], var16));
           }
         }
         if (param0 >= -127) {
@@ -206,7 +206,7 @@ final class FullscreenNoticeType {
           }
           for (var9 = 0; AccountDialogState.field_b > var9; var9++) {
             if (1 != WidgetTheme.field_o[var9] &&
-              cl.field_d[var9] == 0) {
+              AwardServiceSupport.field_d[var9] == 0) {
               if (ModalDialog.field_H == 0) {
                 VolumeSlider.field_s[ViewportSizingController.field_t[var9]].draw(-2 + FleaPositionState.field_a[var9], -2 + ReconnectOverlaySupport.field_b[var9]);
               } else {
@@ -277,10 +277,10 @@ final class FullscreenNoticeType {
             }
           }
           for (var9Lifetime5 = 0; ArchiveSourceManager.field_h > var9Lifetime5; var9Lifetime5++) {
-            var10_intLifetime1 = -(4 * (PacketBuffer.field_j - nc.field_a[var9Lifetime5])) + 256;
+            var10_intLifetime1 = -(4 * (PacketBuffer.field_j - TypeDescriptorResolver.field_a[var9Lifetime5])) + 256;
             if (0 <= var10_intLifetime1 &&
               var10_intLifetime1 <= 255) {
-              var11Lifetime1 = 10 + (PacketBuffer.field_j - nc.field_a[var9Lifetime5]) * 2;
+              var11Lifetime1 = 10 + (PacketBuffer.field_j - TypeDescriptorResolver.field_a[var9Lifetime5]) * 2;
               var12_intLifetime1 = CorrectedClock.field_c[var9Lifetime5] * 16;
               var12_intLifetime1 = var12_intLifetime1 - var11Lifetime1 / 2;
               var13_intLifetime1 = 16 * ClientNoticeContent.field_e[var9Lifetime5];
@@ -289,8 +289,8 @@ final class FullscreenNoticeType {
             }
           }
           var9Lifetime6 = QuickChatPhraseDefinition.field_t[2].field_t + 365;
-          nc.field_d.drawOpaque(0, 0);
-          nc.field_d.drawFlippedHorizontal(320, 0);
+          TypeDescriptorResolver.field_d.drawOpaque(0, 0);
+          TypeDescriptorResolver.field_d.drawFlippedHorizontal(320, 0);
           stackIn_85_0 = SingleChildWidgetContainer.field_C.field_a;
           if (PasswordTextPainter.field_u == 1) {
             stackIn_86_1 = DequeWidgetContainer.field_E;
@@ -299,7 +299,7 @@ final class FullscreenNoticeType {
           }
           RegistrationAgreementPane.drawNineSliceFrame(stackIn_85_0, stackIn_86_1, 93, SingleChildWidgetContainer.field_C.field_l, SingleChildWidgetContainer.field_C.field_d, SingleChildWidgetContainer.field_C.field_n);
           QuickChatPhraseDefinition.field_t[2].draw(132, 367);
-          MidiNoteMask.a(371, 0, 136, var2);
+          MidiNoteMask.drawClippedSpriteFrame(371, 0, 136, var2);
           stackIn_88_0 = MatchingFieldValidator.field_p;
           stackIn_88_1 = DelayedInboundPacket.field_p.toLowerCase();
           stackIn_88_2 = 7 + (SingleChildWidgetContainer.field_C.field_l + 5);
@@ -445,8 +445,8 @@ final class FullscreenNoticeType {
             }
           }
           if (IntHashTable.field_f) {
-            for (var22Lifetime2 = ob.field_c.length - 1; var22Lifetime2 >= 1; var22Lifetime2--) {
-              ob.field_c[var22Lifetime2].drawTooltip(-105);
+            for (var22Lifetime2 = EmailValidationError.field_c.length - 1; var22Lifetime2 >= 1; var22Lifetime2--) {
+              EmailValidationError.field_c[var22Lifetime2].drawTooltip(-105);
             }
           }
           TutorialAndNoticeDrawing.drawTutorialGuidance(7);
@@ -478,7 +478,7 @@ final class FullscreenNoticeType {
             var24 = FireworkParticle.field_f[var22Lifetime4];
             var6Lifetime1 = 240;
             var5Lifetime1 = 320;
-            var6Lifetime1 = var6Lifetime1 - nc.field_d.field_t / 2;
+            var6Lifetime1 = var6Lifetime1 - TypeDescriptorResolver.field_d.field_t / 2;
             var25Lifetime1 = var23Lifetime2 * var24.field_x / 50;
             var26Lifetime1 = var23Lifetime2 * var24.field_r / 50;
             var24.drawScaledAdditive(var5Lifetime1 - var25Lifetime1 / 2, var6Lifetime1 - var26Lifetime1 / 2, var25Lifetime1, var26Lifetime1, 128);
@@ -554,12 +554,12 @@ final class FullscreenNoticeType {
         if (param0 != 64) {
           FullscreenNoticeType.buildDecodedRgbOrArgbSprites(-31);
         }
-        String var1 = vi.getAccountServiceIdentifier((byte) -55);
+        String var1 = GuestProgressText.getAccountServiceIdentifier((byte) -55);
         if (var1 != null &&
           0 <= var1.indexOf('@')) {
           var1 = "";
         }
-        return new LoginHandshakeValue(vi.getAccountServiceIdentifier((byte) -55), GrowableIntArray.isAccountServiceNameLookupPending(param0 - 5999));
+        return new LoginHandshakeValue(GuestProgressText.getAccountServiceIdentifier((byte) -55), GrowableIntArray.isAccountServiceNameLookupPending(param0 - 5999));
     }
 
     static {

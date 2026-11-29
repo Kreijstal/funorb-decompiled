@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ge {
+final class FleaHorizontalMotionState {
     static FullscreenNoticeType field_c;
     static int[] field_a;
     static int[] field_e;
@@ -11,7 +11,7 @@ final class ge {
     static int field_g;
     static RgbSprite field_f;
 
-    final static void a(int param0) {
+    final static void initializeReflectionCheckQueue(int param0) {
         if (param0 <= 118) {
           return;
         }

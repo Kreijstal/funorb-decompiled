@@ -57,7 +57,7 @@ final class ViewportSizingController {
         if (var3 <= this.field_q) {
           if (this.field_a <= var3) {
             if (!(this.field_v > 0.0f)) {
-              if (var2 != ki.field_a) {
+              if (var2 != AwardListRequests.field_a) {
                 this.field_p.resizeViewport(var3, param0 - 1001, var2);
               } else {
                 if (ContactEntry.field_nb != var3) {
@@ -65,7 +65,7 @@ final class ViewportSizingController {
                 }
               }
               if (this.field_o > 0) {
-                field_u = (-ki.field_a + this.field_o) / 2;
+                field_u = (-AwardListRequests.field_a + this.field_o) / 2;
               }
               if (param0 != -61) {
                 this.field_q = 84;
@@ -75,7 +75,7 @@ final class ViewportSizingController {
             var4 = (int)((float)var3 * this.field_v + 0.5f);
             if (var4 > var2) {
               var3 = (int)((float)var2 / this.field_v);
-              if (var2 != ki.field_a) {
+              if (var2 != AwardListRequests.field_a) {
                 this.field_p.resizeViewport(var3, param0 - 1001, var2);
               } else {
                 if (ContactEntry.field_nb != var3) {
@@ -84,13 +84,13 @@ final class ViewportSizingController {
               }
             } else {
               if (var2 <= var4) {
-                if (var2 != ki.field_a ||
+                if (var2 != AwardListRequests.field_a ||
                   ContactEntry.field_nb != var3) {
                   this.field_p.resizeViewport(var3, param0 - 1001, var2);
                 }
               } else {
                 var2 = var4;
-                if (var2 != ki.field_a) {
+                if (var2 != AwardListRequests.field_a) {
                   this.field_p.resizeViewport(var3, param0 - 1001, var2);
                 } else {
                   if (ContactEntry.field_nb != var3) {
@@ -100,7 +100,7 @@ final class ViewportSizingController {
               }
             }
             if (this.field_o > 0) {
-              field_u = (-ki.field_a + this.field_o) / 2;
+              field_u = (-AwardListRequests.field_a + this.field_o) / 2;
             }
             if (param0 == -61) {
               return;
@@ -122,7 +122,7 @@ final class ViewportSizingController {
             }
           }
         }
-        if (var2 != ki.field_a) {
+        if (var2 != AwardListRequests.field_a) {
           this.field_p.resizeViewport(var3, param0 - 1001, var2);
         } else {
           if (ContactEntry.field_nb != var3) {
@@ -130,7 +130,7 @@ final class ViewportSizingController {
           }
         }
         if (this.field_o > 0) {
-          field_u = (-ki.field_a + this.field_o) / 2;
+          field_u = (-AwardListRequests.field_a + this.field_o) / 2;
         }
         if (param0 == -61) {
           return;
@@ -141,7 +141,7 @@ final class ViewportSizingController {
     final FullscreenFocusCanvas enterFullscreen(int param0) {
         FullscreenFocusCanvas var2 = null;
         FullscreenFocusCanvas var2Lifetime1;
-        this.field_c = ki.field_a;
+        this.field_c = AwardListRequests.field_a;
         this.field_b = ContactEntry.field_nb;
         this.field_p.resizeViewport(this.field_h, param0 + 6874, this.field_f);
         if (param0 != -7936) {
@@ -187,14 +187,14 @@ final class ViewportSizingController {
           var2 = -56 / ((param0 - 24) / 47);
           return;
         }
-        if (ki.field_a < this.field_o) {
-          field_u = (-ki.field_a + this.field_o) / 2;
+        if (AwardListRequests.field_a < this.field_o) {
+          field_u = (-AwardListRequests.field_a + this.field_o) / 2;
         } else {
           if (this.field_o > 0) {
             field_u = 0;
           }
         }
-        if (ki.field_a == this.field_x &&
+        if (AwardListRequests.field_a == this.field_x &&
           this.field_i == ContactEntry.field_nb) {
           return;
         }

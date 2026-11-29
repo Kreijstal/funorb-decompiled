@@ -97,13 +97,13 @@ final class LevelDefinition {
           !(BoundedRandomAccessFile.field_e.length >= param1)) {
           BoundedRandomAccessFile.field_e = new int[param1 * 2];
         }
-        if (null == jl.field_b ||
-          !(param1 <= jl.field_b.length)) {
-          jl.field_b = new int[param1 * 2];
+        if (null == RankingScoreColumn.field_b ||
+          !(param1 <= RankingScoreColumn.field_b.length)) {
+          RankingScoreColumn.field_b = new int[param1 * 2];
         }
-        if (null == kk.field_b ||
-          !(param1 <= kk.field_b.length)) {
-          kk.field_b = new int[param1 * 2];
+        if (null == RankingRatioNumeratorColumn.field_b ||
+          !(param1 <= RankingRatioNumeratorColumn.field_b.length)) {
+          RankingRatioNumeratorColumn.field_b = new int[param1 * 2];
         }
         if (RankingRequest.field_q == null ||
           !(param1 <= RankingRequest.field_q.length)) {

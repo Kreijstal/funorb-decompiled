@@ -37,7 +37,7 @@ final class AccountCreationStage {
         if (!param0) {
           field_d = (IntrusiveDeque) null;
         }
-        String var6 = "(" + IntrusiveNodeHashTable.field_j + " " + EmailLoginCredentials.field_k + " " + vi.field_a + ") " + CanvasRasterSupport.field_a;
+        String var6 = "(" + IntrusiveNodeHashTable.field_j + " " + EmailLoginCredentials.field_k + " " + GuestProgressText.field_a + ") " + CanvasRasterSupport.field_a;
         String var1 = var6;
         if (SoundEffectPlayback.field_l > 0) {
           var1 = var6 + ":";
@@ -167,7 +167,7 @@ final class AccountCreationStage {
               OutgoingPacketState.field_b.writeByte(-11, 16);
               OutgoingPacketState.field_b.position = OutgoingPacketState.field_b.position + 1;
               var9 = OutgoingPacketState.field_b.position;
-              CachedArchiveSource.a(LoginRsaModulus.field_c, -120, LoginBufferState.field_i, OutgoingPacketState.field_b, MusicPatchEnvelope.field_k);
+              CachedArchiveSource.writeEncryptedLoginPayload(LoginRsaModulus.field_c, -120, LoginBufferState.field_i, OutgoingPacketState.field_b, MusicPatchEnvelope.field_k);
               OutgoingPacketState.field_b.backpatchByteLength((byte) -31, OutgoingPacketState.field_b.position - var9);
             } else {
               var9 = 0;
@@ -180,7 +180,7 @@ final class AccountCreationStage {
               LoginBufferState.field_i.writePrefixedString(var14, (byte) 61);
               LoginBufferState.field_i.writePrefixedString(var8, (byte) -113);
               var15 = (CharSequence) ((Object) param5);
-              LoginBufferState.field_i.writePrefixedString(qb.normalizeAsciiAccountIdentifier(var15, (byte) -76), (byte) 75);
+              LoginBufferState.field_i.writePrefixedString(LevelProgressRequests.normalizeAsciiAccountIdentifier(var15, (byte) -76), (byte) 75);
               LoginBufferState.field_i.writeShort((byte) 111, param4);
               LoginBufferState.field_i.writeByte(param1 - 15032, param0);
               LoginBufferState.field_i.writeByte(-11, var9);
@@ -192,10 +192,10 @@ final class AccountCreationStage {
                 var11_ref_StringLifetime4 = "";
               }
               OutgoingPacketState.field_b.writeString(param1 - 15147, var11_ref_StringLifetime4);
-              CachedArchiveSource.a(LoginRsaModulus.field_c, -126, LoginBufferState.field_i, OutgoingPacketState.field_b, MusicPatchEnvelope.field_k);
+              CachedArchiveSource.writeEncryptedLoginPayload(LoginRsaModulus.field_c, -126, LoginBufferState.field_i, OutgoingPacketState.field_b, MusicPatchEnvelope.field_k);
               OutgoingPacketState.field_b.backpatchShortLength((byte) 121, -var10 + OutgoingPacketState.field_b.position);
             }
-            SingleChildWidgetContainer.b((byte) 41, -1);
+            SingleChildWidgetContainer.flushOutgoingGamePackets((byte) 41, -1);
             ResourceArchive.field_k = GouraudSpanRenderer.field_c;
           }
           if (ResourceArchive.field_k == GouraudSpanRenderer.field_c &&
@@ -204,7 +204,7 @@ final class AccountCreationStage {
             AccountRequestState.field_a.position = 0;
             if (100 <= var9Lifetime1 &&
               var9Lifetime1 <= 105) {
-              ResourceArchive.field_k = u.field_b;
+              ResourceArchive.field_k = StartupAudioTiming.field_b;
               ArchiveLoadStep.field_e = new String[var9Lifetime1 - 100];
             } else {
               if (248 == var9Lifetime1) {
@@ -220,13 +220,13 @@ final class AccountCreationStage {
                 SoundEffectPlayback.field_l = -1;
                 CanvasRasterSupport.field_a = var9Lifetime1;
               } else {
-                ArchiveProvider.ensureIncomingBytes(IndexedSpriteState.b(param1 ^ 15059), true);
+                ArchiveProvider.ensureIncomingBytes(IndexedSpriteState.getNameCheckReplyLength(param1 ^ 15059), true);
                 InteractiveWidget.field_A = new Boolean(LoginBufferState.readBooleanByte(AccountRequestState.field_a, 16448));
                 AccountRequestState.field_a.position = 0;
               }
             }
           }
-          if (u.field_b == ResourceArchive.field_k) {
+          if (StartupAudioTiming.field_b == ResourceArchive.field_k) {
             var9Lifetime2 = 2;
             if (ArchiveProvider.ensureIncomingBytes(var9Lifetime2, true)) {
               var10Lifetime1 = AccountRequestState.field_a.readUnsignedShort((byte) -111);
@@ -260,7 +260,7 @@ final class AccountCreationStage {
           }
           if (ChatMessage.field_h == null) {
             if (OutlinedTextPainter.field_q) {
-              if (ContextualRuntimeException.b(param1 ^ 15050) <= 30000L) {
+              if (ContextualRuntimeException.getGameConnectionElapsedMillis(param1 ^ 15050) <= 30000L) {
                 QuickChatParameterType.field_a = FramedCheckboxPainter.field_d;
               } else {
                 QuickChatParameterType.field_a = FadingTooltip.field_B;
@@ -302,11 +302,11 @@ final class AccountCreationStage {
         }
     }
 
-    final static void a(int param0) {
+    final static void beginGuestPlayWithProgressDialog(int param0) {
         FullscreenStatusDialog.showLoadingProgressDialog(-125);
-        CachedArchiveSource.a((byte) -105, 4);
+        CachedArchiveSource.queueAccountInterfaceAction((byte) -105, 4);
         if (param0 <= 37) {
-          AccountCreationStage.a(50);
+          AccountCreationStage.beginGuestPlayWithProgressDialog(50);
         }
     }
 

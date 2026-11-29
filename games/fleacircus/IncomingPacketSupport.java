@@ -41,8 +41,8 @@ final class IncomingPacketSupport {
                 AccountRequestState.field_a.payload[var5_int] = var4_ref_ha.field_r[var5_int];
               }
               IntrusiveNodeHashTable.field_j = EmailLoginCredentials.field_k;
-              EmailLoginCredentials.field_k = vi.field_a;
-              vi.field_a = CanvasRasterSupport.field_a;
+              EmailLoginCredentials.field_k = GuestProgressText.field_a;
+              GuestProgressText.field_a = CanvasRasterSupport.field_a;
               CanvasRasterSupport.field_a = var4_ref_ha.field_n;
               return true;
             }
@@ -66,8 +66,8 @@ final class IncomingPacketSupport {
             }
             if (RichTextWidget.field_P == 0) {
               IntrusiveNodeHashTable.field_j = EmailLoginCredentials.field_k;
-              EmailLoginCredentials.field_k = vi.field_a;
-              vi.field_a = CanvasRasterSupport.field_a;
+              EmailLoginCredentials.field_k = GuestProgressText.field_a;
+              GuestProgressText.field_a = CanvasRasterSupport.field_a;
               CanvasRasterSupport.field_a = HighscorePlayerEntry.field_h;
               HighscorePlayerEntry.field_h = -1;
               return true;

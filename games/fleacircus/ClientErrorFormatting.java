@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class ii {
+final class ClientErrorFormatting {
     static String field_a;
     static int field_b;
 
@@ -133,7 +133,7 @@ final class ii {
 
     final static void recordAppletStartupMarker(int param0) {
         if (param0 <= 111) {
-          ii.isAsciiLetterOrDigit(11, '\002');
+          ClientErrorFormatting.isAsciiLetterOrDigit(11, '\002');
           ImageProducerRasterBuffer.setAppletStartupMarker(14, BoundedRandomAccessFile.getApplet((byte) -54));
           return;
         }
@@ -149,7 +149,7 @@ final class ii {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 12969) {
-            ii.resetStaticState(77);
+            ClientErrorFormatting.resetStaticState(77);
           }
           stackIn_3_0 = ArchiveProvider.canParseIntInRadix(param1, true, 0, 10);
           return stackIn_3_0;
@@ -187,7 +187,7 @@ final class ii {
             if (param0 == -88) {
               return;
             }
-            ii.isAsciiLetterOrDigit(-2, 'D');
+            ClientErrorFormatting.isAsciiLetterOrDigit(-2, 'D');
             return;
           }
           FadingTooltip.field_x.closeDialog(-22645);
@@ -198,7 +198,7 @@ final class ii {
         if (param0 == -88) {
           return;
         }
-        ii.isAsciiLetterOrDigit(-2, 'D');
+        ClientErrorFormatting.isAsciiLetterOrDigit(-2, 'D');
     }
 
     static {

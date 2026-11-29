@@ -89,11 +89,11 @@ final class QuickChatPhraseRepository {
           ProxySocketConnector.field_l = 0;
           CorrectedClock.field_c = new int[100];
           GzipDecompressor.field_d = -1;
-          nc.field_a = new int[100];
+          TypeDescriptorResolver.field_a = new int[100];
           ArchiveSourceManager.field_h = 0;
           PasswordTextPainter.field_u = 1;
           for (var3 = 0; 100 > var3; var3++) {
-            nc.field_a[var3] = -1000;
+            TypeDescriptorResolver.field_a[var3] = -1000;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nc {
+final class TypeDescriptorResolver {
     static RgbSprite field_d;
     static String field_c;
     static int[] field_a;

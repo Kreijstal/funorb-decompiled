@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ob {
+final class EmailValidationError {
     static FadingTooltip[] field_c;
     static int[] field_a;
     static int field_e;
     static ResourceArchive field_d;
     static String field_b;
 
-    final static boolean a(boolean param0, int param1, boolean param2, int param3) {
+    final static boolean rankingEntryPrecedes(boolean param0, int param1, boolean param2, int param3) {
         int var4;
         int var5;
         int var4Lifetime1;
@@ -20,16 +20,16 @@ final class ob {
           if (LoginCredentialType.field_a[param3] < LoginCredentialType.field_a[param1]) {
             return false;
           }
-          if (jl.field_b[param1] < jl.field_b[param3]) {
+          if (RankingScoreColumn.field_b[param1] < RankingScoreColumn.field_b[param3]) {
             return true;
           }
-          if (jl.field_b[param3] < jl.field_b[param1]) {
+          if (RankingScoreColumn.field_b[param3] < RankingScoreColumn.field_b[param1]) {
             return false;
           }
-          var4 = PendingControlRequest.field_i[param1] + kk.field_b[param1] + RankingRequest.field_q[param1];
-          var5 = PendingControlRequest.field_i[param3] + kk.field_b[param3] + RankingRequest.field_q[param3];
+          var4 = PendingControlRequest.field_i[param1] + RankingRatioNumeratorColumn.field_b[param1] + RankingRequest.field_q[param1];
+          var5 = PendingControlRequest.field_i[param3] + RankingRatioNumeratorColumn.field_b[param3] + RankingRequest.field_q[param3];
           if (!param2) {
-            ob.clearStaticReferences(33);
+            EmailValidationError.clearStaticReferences(33);
           }
           if (var4 < var5) {
             return true;
@@ -39,10 +39,10 @@ final class ob {
           }
           return !(param1 >= param3);
         }
-        if (jl.field_b[param1] < jl.field_b[param3]) {
+        if (RankingScoreColumn.field_b[param1] < RankingScoreColumn.field_b[param3]) {
           return true;
         }
-        if (jl.field_b[param3] < jl.field_b[param1]) {
+        if (RankingScoreColumn.field_b[param3] < RankingScoreColumn.field_b[param1]) {
           return false;
         }
         if (LoginCredentialType.field_a[param3] > LoginCredentialType.field_a[param1]) {
@@ -51,8 +51,8 @@ final class ob {
         if (LoginCredentialType.field_a[param1] > LoginCredentialType.field_a[param3]) {
           return false;
         }
-        var4Lifetime1 = PendingControlRequest.field_i[param1] + kk.field_b[param1] + RankingRequest.field_q[param1];
-        var5Lifetime1 = PendingControlRequest.field_i[param3] + kk.field_b[param3] + RankingRequest.field_q[param3];
+        var4Lifetime1 = PendingControlRequest.field_i[param1] + RankingRatioNumeratorColumn.field_b[param1] + RankingRequest.field_q[param1];
+        var5Lifetime1 = PendingControlRequest.field_i[param3] + RankingRatioNumeratorColumn.field_b[param3] + RankingRequest.field_q[param3];
         if (param2) {
           if (var4Lifetime1 < var5Lifetime1) {
             return true;
@@ -62,7 +62,7 @@ final class ob {
           }
           return !(param1 >= param3);
         }
-        ob.clearStaticReferences(33);
+        EmailValidationError.clearStaticReferences(33);
         if (var4Lifetime1 < var5Lifetime1) {
           return true;
         }
@@ -75,7 +75,7 @@ final class ob {
         return true;
     }
 
-    final static void a(int param0, int param1, byte param2, int param3, PacketBuffer param4) {
+    final static void writeConnectionHandshakeHeader(int param0, int param1, byte param2, int param3, PacketBuffer param4) {
         try {
           param4.writeByte(-11, 12);
           param4.writeShort((byte) -103, 17);

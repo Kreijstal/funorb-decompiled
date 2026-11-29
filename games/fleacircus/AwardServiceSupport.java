@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cl {
+final class AwardServiceSupport {
     static String field_c;
     static IntrusiveDeque field_e;
     static String field_a;
@@ -36,7 +36,7 @@ final class cl {
           }
           var2 = var13.readUnsignedByte(false);
           if (var2 == 0) {
-            var11 = ContextualRuntimeException.a((byte) -112);
+            var11 = ContextualRuntimeException.createAwardResultArray((byte) -112);
             var17 = var11;
             var15 = var17;
             var3 = var15;
@@ -77,7 +77,7 @@ final class cl {
             BufferedRandomAccessFile.closeGameSocket(-28354);
             return;
           }
-          var14.field_i = ContextualRuntimeException.a((byte) -121);
+          var14.field_i = ContextualRuntimeException.createAwardResultArray((byte) -121);
           var14.field_n = true;
           var14.field_k = var14.field_i[0];
           var14.unlink(-1);
@@ -97,7 +97,7 @@ final class cl {
           field_e = null;
           return;
         }
-        cl.handleAwardServiceResponse((byte) -43);
+        AwardServiceSupport.handleAwardServiceResponse((byte) -43);
         field_d = null;
         field_a = null;
         field_c = null;

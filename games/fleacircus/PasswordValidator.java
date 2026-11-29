@@ -7,7 +7,7 @@ final class PasswordValidator extends TextFieldValidator {
     private EditableTextField field_n;
     static int field_q;
 
-    final static boolean a(String param0, int param1, String param2, boolean param3, AccountRegistrationPanel param4, int param5, String param6) {
+    final static boolean beginAccountCreation(String param0, int param1, String param2, boolean param3, AccountRegistrationPanel param4, int param5, String param6) {
         int var7_int = 0;
         RuntimeException var7 = null;
         AccountCreationResultPanel var8 = null;
@@ -34,7 +34,7 @@ final class PasswordValidator extends TextFieldValidator {
           }
           WeightedCacheEntry.field_v = MenuControl.field_f;
           LoginProtocolState.field_b = param3;
-          ug.field_c = param1;
+          LoginTimingState.field_c = param1;
           WeightedLruCache.field_e = param0;
           UsernameLoginCredentials.field_j = param2;
           BoundedRandomAccessFile.field_b = null;
@@ -99,7 +99,7 @@ final class PasswordValidator extends TextFieldValidator {
             return null;
           }
           var6 = var4;
-          if (NanoFrameTimer.a(false, var6)) {
+          if (NanoFrameTimer.hasInvalidPasswordLength(false, var6)) {
             stackIn_6_0 = PendingControlRequest.field_k;
             return stackIn_6_0;
           }
@@ -108,7 +108,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_10_0;
           }
           if (RankingRequest.hasUniformCharactersFromOffset(var6, 1)) {
-            stackIn_13_0 = ge.field_b;
+            stackIn_13_0 = FleaHorizontalMotionState.field_b;
             return stackIn_13_0;
           }
           if (this.containsEmailComponent(0, param1)) {
@@ -208,8 +208,8 @@ final class PasswordValidator extends TextFieldValidator {
             var7 = ClientNoticeContent.field_d[var4];
             if (IntrusiveDeque.field_a == 2 &&
               var2 == 1) {
-              if (RichTextLayout.field_o.length < uk.field_a.length) {
-                stackIn_18_0 = uk.field_a.length;
+              if (RichTextLayout.field_o.length < AppletCookieSupport.field_a.length) {
+                stackIn_18_0 = AppletCookieSupport.field_a.length;
               } else {
                 stackIn_18_0 = RichTextLayout.field_o.length;
               }
@@ -250,21 +250,21 @@ final class PasswordValidator extends TextFieldValidator {
             if (var5 >= 0) {
               var1_int = var1_int + GrowableIntArray.field_c;
               if (TutorialAndNoticeDrawing.field_a.field_k == var5) {
-                stackIn_44_0 = ub.field_a;
+                stackIn_44_0 = MembershipAssets.field_a;
               } else {
                 stackIn_44_0 = FleaPositionState.field_b;
               }
               var10 = stackIn_44_0;
               if (var10 != null) {
-                var10.draw(-AccountRequestState.field_c + var9Lifetime1, 0, var8Lifetime1 + (AccountRequestState.field_c << 1), StatefulWidgetPainter.field_t + (ge.field_h << 1), var1_int);
+                var10.draw(-AccountRequestState.field_c + var9Lifetime1, 0, var8Lifetime1 + (AccountRequestState.field_c << 1), StatefulWidgetPainter.field_t + (FleaHorizontalMotionState.field_h << 1), var1_int);
               }
-              var1_int = var1_int + ge.field_h;
+              var1_int = var1_int + FleaHorizontalMotionState.field_h;
             }
             if (var5 >= 0) {
               CorrectedClock.field_a.drawString(var7, var9Lifetime1, SpriteGeometry.field_y + var1_int, var6, -1);
-              var1_int = var1_int + (ge.field_h + GrowableIntArray.field_c + StatefulWidgetPainter.field_t);
+              var1_int = var1_int + (FleaHorizontalMotionState.field_h + GrowableIntArray.field_c + StatefulWidgetPainter.field_t);
             } else {
-              pb.field_e.drawString(var7, var9Lifetime1, var1_int + LevelDefinition.field_g, var6, -1);
+              GameAudioResources.field_e.drawString(var7, var9Lifetime1, var1_int + LevelDefinition.field_g, var6, -1);
               var1_int = var1_int + IndexedSpriteState.field_f;
             }
           }

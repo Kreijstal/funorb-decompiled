@@ -232,7 +232,7 @@ final class HuffmanDecoder {
           }
           WeightedCacheEntry.field_v = StandardContentDialog.field_ob;
           if (param2 == 255) {
-            stackIn_12_0 = !(13 <= ug.field_c);
+            stackIn_12_0 = !(13 <= LoginTimingState.field_c);
             BoundedRandomAccessFile.field_b = DelegatingCanvas.createAccountSuccessResult(stackIn_12_0, (byte) 42);
             return;
           }

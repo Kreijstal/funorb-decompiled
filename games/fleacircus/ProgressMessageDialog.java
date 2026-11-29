@@ -23,7 +23,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           ReconnectDialogSupport.showReconnectLoginDialog((byte) -6);
         } else {
           if (this.field_mb) {
-            cj.a(param0 + 22645);
+            LoginFormSupport.returnToLoginForm(param0 + 22645);
           }
         }
     }
@@ -125,7 +125,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static void o(int param0) {
+    final static void handleHighscoreResponsePacket(int param0) {
         int var8_int = 0;
         String[][] dupTemp$0 = null;
         long[][] dupTemp$1 = null;
@@ -185,7 +185,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             var5 = var28.readUnsignedByte(false);
             if (0 != var5) {
               var6 = var4.field_q;
-              MusicPatchEnvelope.field_n[0].field_b = b.field_e;
+              MusicPatchEnvelope.field_n[0].field_b = PlayerDisplayNameState.field_e;
               MusicPatchEnvelope.field_n[0].field_e = null;
               MusicPatchEnvelope.field_n[0].field_i = false;
               var7 = var4.field_t;
@@ -234,7 +234,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
                   }
                   if (var21 != null &&
                     SoundCache.matchesLocalDisplayName(var21, (byte) 7)) {
-                    var8[1][var13] = b.field_e;
+                    var8[1][var13] = PlayerDisplayNameState.field_e;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;
                     var13++;
@@ -286,7 +286,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             BufferedRandomAccessFile.closeGameSocket(-28354);
           }
           if (param0 != -24021) {
-            ProgressMessageDialog.o(-33);
+            ProgressMessageDialog.handleHighscoreResponsePacket(-33);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -316,7 +316,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           if (!this.field_nb) {
             FleaPositionState.openAppletRelativeUrl("tochangedisplayname.ws", BoundedRandomAccessFile.getApplet((byte) -72), 0);
           } else {
-            CachedArchiveSource.a((byte) -105, 3);
+            CachedArchiveSource.queueAccountInterfaceAction((byte) -105, 3);
             this.closeDialog(-22645);
           }
           if (param3 != 248) {

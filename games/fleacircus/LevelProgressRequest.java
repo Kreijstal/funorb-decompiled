@@ -39,7 +39,7 @@ final class LevelProgressRequest extends IntrusiveNode {
           var3_int = param0.length();
           if (var3_int >= 1 &&
             var3_int <= 12) {
-            var4 = uk.normalizeAccountName(53, param0);
+            var4 = AppletCookieSupport.normalizeAccountName(53, param0);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!TextFieldValidator.isAccountNameSeparator(var4.charAt(0), param2 - 4) &&

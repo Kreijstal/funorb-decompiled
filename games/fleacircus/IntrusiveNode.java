@@ -119,7 +119,7 @@ class IntrusiveNode {
           if (RankingRequest.hasUniformCharactersFromOffset(param0, 1)) {
             return false;
           }
-          if (NanoFrameTimer.a(false, param0)) {
+          if (NanoFrameTimer.hasInvalidPasswordLength(false, param0)) {
             return false;
           }
           if (~param1.length() == param2) {

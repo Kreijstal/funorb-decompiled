@@ -27,7 +27,7 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static int a(int param0, int param1, String param2, String param3, byte param4, String param5, boolean param6) {
+    final static int pollAccountCreation(int param0, int param1, String param2, String param3, byte param4, String param5, boolean param6) {
         LoginHandshakeValue var7 = null;
         RuntimeException var7_ref = null;
         LoginHandshakeValue var8 = null;
@@ -121,7 +121,7 @@ final class RichTextLayout extends TextLayout {
         int var8Lifetime1;
         int var9Lifetime1;
         RasterStateSnapshot.field_m = ArchiveLoadProgress.loadBitmapSpriteFramesByName("frame_top", "commonui", param0, 101);
-        ki.field_c = ArchiveLoadProgress.loadBitmapSpriteFramesByName("frame_bottom", "commonui", param0, 85);
+        AwardListRequests.field_c = ArchiveLoadProgress.loadBitmapSpriteFramesByName("frame_bottom", "commonui", param0, 85);
         if (param2 != 31760) {
           return;
         }
@@ -130,7 +130,7 @@ final class RichTextLayout extends TextLayout {
           SoundCache.field_h = ArchiveLoadProgress.loadBitmapSpriteFramesByName("button", "commonui", param0, 61);
           GameMenuController.field_h = AccountDialogSupport.loadNamedBitmapSpriteFrames("validation", param0, (byte) 7, "commonui");
           AccountDialogState.field_c = (BitmapFont) ((Object) LevelProgressRequest.loadAlphaBitmapFontByName(param0, param1, "commonui", "arezzo12", (byte) 82));
-          ug.field_e = (BitmapFont) ((Object) LevelProgressRequest.loadAlphaBitmapFontByName(param0, param1, "commonui", "arezzo14", (byte) 82));
+          LoginTimingState.field_e = (BitmapFont) ((Object) LevelProgressRequest.loadAlphaBitmapFontByName(param0, param1, "commonui", "arezzo14", (byte) 82));
           AlternateUsernameLoginCredentials.field_o = (BitmapFont) ((Object) LevelProgressRequest.loadAlphaBitmapFontByName(param0, param1, "commonui", "arezzo14bold", (byte) 82));
           var17 = new RgbSprite(param3.getFileByName(0, "", "button.gif"), (java.awt.Component) ((Object) AppletCanvasState.field_e));
           SocketConnector.loadFirstIndexedSpriteByName("dropdown", param0, (byte) -42, "commonui");
@@ -154,7 +154,7 @@ final class RichTextLayout extends TextLayout {
             var14 = var6[var9];
             IndexedSprite[] var10 = var14;
             for (var11_int = 0; var11_int < var14.length; var11_int++) {
-              var14[var11_int] = uk.copyIndexedSpriteWithPalette((byte) 84, var19[var11_int], var5[var9]);
+              var14[var11_int] = AppletCookieSupport.copyIndexedSpriteWithPalette((byte) 84, var19[var11_int], var5[var9]);
             }
           }
           var9Lifetime1 = var17.field_t;

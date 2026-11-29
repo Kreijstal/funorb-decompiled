@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vi {
+final class GuestProgressText {
     static String field_c;
     static int field_a;
     static String field_b;
@@ -222,10 +222,10 @@ final class vi {
         field_c = null;
     }
 
-    final static void c(byte param0) {
-        CachedArchiveSource.a((byte) -105, 17);
+    final static void queueLoginDialogAlternateAction(byte param0) {
+        CachedArchiveSource.queueAccountInterfaceAction((byte) -105, 17);
         if (param0 >= -77) {
-          vi.getAccountServiceIdentifier((byte) -17);
+          GuestProgressText.getAccountServiceIdentifier((byte) -17);
         }
     }
 

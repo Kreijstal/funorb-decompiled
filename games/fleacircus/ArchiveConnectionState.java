@@ -36,10 +36,10 @@ class ArchiveConnectionState extends DualLinkNode {
             var10 = var6;
             var8 = var10;
             var2 = var8;
-            if (null != ge.field_d) {
+            if (null != FleaHorizontalMotionState.field_d) {
               try {
-                ge.field_d.seek(param1 ^ 14, 0L);
-                ge.field_d.readFully(631, var9);
+                FleaHorizontalMotionState.field_d.seek(param1 ^ 14, 0L);
+                FleaHorizontalMotionState.field_d.readFully(631, var9);
                 for (var3_int = 0; var3_int < 24; var3_int++) {
                   if (var10[var3_int] == 0) {
                     continue;
@@ -118,7 +118,7 @@ class ArchiveConnectionState extends DualLinkNode {
             stackIn_2_0 = null;
             return (BinaryBitmapFont) (stackIn_2_0);
           }
-          var2 = new BinaryBitmapFont(param0, BeveledMenuButton.field_I, b.field_b, NameSuggestionsPanel.field_H, ob.field_a, ArchiveLoadProgress.field_d);
+          var2 = new BinaryBitmapFont(param0, BeveledMenuButton.field_I, PlayerDisplayNameState.field_b, NameSuggestionsPanel.field_H, EmailValidationError.field_a, ArchiveLoadProgress.field_d);
           EditableTextField.clearDecodedSpriteSheetBuffers(-28210);
           if (param1) {
             ArchiveConnectionState.getLoginPasswordText(105);

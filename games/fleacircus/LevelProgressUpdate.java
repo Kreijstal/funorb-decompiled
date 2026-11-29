@@ -43,7 +43,7 @@ final class LevelProgressUpdate extends IntrusiveNode {
         if (param0 != -22471) {
           field_l = (AccountRequestState) null;
         }
-        var5 = al.getQuickChatParameterTypes(true);
+        var5 = PendingControlRequestState.getQuickChatParameterTypes(true);
         var2 = var5;
         for (var3 = 0; var3 < var5.length; var3++) {
           if (var5[var3].field_d == param1) {

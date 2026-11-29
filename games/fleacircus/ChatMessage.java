@@ -64,7 +64,7 @@ final class ChatMessage {
           if (Character.isISOControl(param0)) {
             return false;
           }
-          if (ii.isAsciiLetterOrDigit(param1 + 96, param0)) {
+          if (ClientErrorFormatting.isAsciiLetterOrDigit(param1 + 96, param0)) {
             return true;
           }
           var2 = MidiPcmStream.field_m;
@@ -120,7 +120,7 @@ final class ChatMessage {
         HighscoreTableRequest.field_j = stackIn_3_0;
         MarkerSlider.field_N = 127 & var3;
         ContactEntry.field_ob = var8.readUnsignedByte(false);
-        ki.field_b = var8.readLong(-83);
+        AwardListRequests.field_b = var8.readLong(-83);
         if (MarkerSlider.field_N == 2) {
           AgeValidator.field_o = var8.readUnsignedShort((byte) -60);
           WidgetTheme.field_t = var8.readUnsignedMedium(true);
@@ -132,9 +132,9 @@ final class ChatMessage {
         var4 = stackIn_9_0;
         PcmResampler.field_e = var8.readString(0);
         if (var4 == 0) {
-          qi.field_d = PcmResampler.field_e;
+          ArchiveContainerDecoder.field_d = PcmResampler.field_e;
         } else {
-          qi.field_d = var8.readString(0);
+          ArchiveContainerDecoder.field_d = var8.readString(0);
         }
         if (MarkerSlider.field_N == 1 ||
           MarkerSlider.field_N == 4) {
@@ -149,7 +149,7 @@ final class ChatMessage {
           try {
             var9 = DisplayNameSelectionPanel.field_F.getPhraseDefinition(32768, var5);
             SecondaryNodeDeque.field_d = var9.getPhrasePreviewText((byte) 103);
-            if (qi.field_d.equals(b.field_e)) {
+            if (ArchiveContainerDecoder.field_d.equals(PlayerDisplayNameState.field_e)) {
               stackIn_24_0 = null;
             } else {
               stackIn_24_0 = var9.field_z;
@@ -207,10 +207,10 @@ final class ChatMessage {
         this.field_j = MarkerSlider.field_N;
         this.field_e = WidgetTheme.field_t;
         this.field_l = SecondaryNodeDeque.field_d;
-        this.field_g = ki.field_b;
+        this.field_g = AwardListRequests.field_b;
         this.field_b = AgeValidator.field_o;
         this.field_k = HighscoreTableRequest.field_j;
-        this.field_m = qi.field_d;
+        this.field_m = ArchiveContainerDecoder.field_d;
         this.field_d = ContactEntry.field_ob;
     }
 

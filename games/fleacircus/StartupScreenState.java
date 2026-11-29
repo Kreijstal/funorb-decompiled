@@ -32,13 +32,13 @@ final class StartupScreenState {
         if (MarkerSliderPainter.field_k < 20) {
           return true;
         }
-        if (!LevelBackgroundSprites.a(99)) {
+        if (!LevelBackgroundSprites.isClientReadyForGameplay(99)) {
           return true;
         }
         if (0 >= AccountDialogState.field_h) {
           return false;
         }
-        if (!StripedProgressWidget.a(95)) {
+        if (!StripedProgressWidget.isConnectionAllowed(95)) {
           return true;
         }
         return false;

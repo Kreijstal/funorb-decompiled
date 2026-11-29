@@ -111,8 +111,8 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static void g(int param0) {
-        CachedArchiveSource.a((byte) -105, param0);
+    final static void queueAccountInterfaceAction(int param0) {
+        CachedArchiveSource.queueAccountInterfaceAction((byte) -105, param0);
     }
 
     public final void run() {
@@ -415,12 +415,12 @@ final class BufferedSocket implements Runnable {
         try {
           var4 = (LevelProgressUpdate) (LoginBufferState.field_d.beginForward((byte) 47));
           while (var4 != null) {
-            qb.writeLevelProgressUpdate(param0, (byte) 90, var4);
+            LevelProgressRequests.writeLevelProgressUpdate(param0, (byte) 90, var4);
             var4 = (LevelProgressUpdate) (LoginBufferState.field_d.nextForward((byte) -105));
           }
           var5 = (LevelProgressRequest) (StripedProgressWidget.field_O.beginForward((byte) 47));
           if (param1 != -1115925337) {
-            BufferedSocket.g(-22);
+            BufferedSocket.queueAccountInterfaceAction(-22);
           }
           while (var5 != null) {
             MouseInputHandler.writeLevelProgressRequest(param0, var5, (byte) -118);

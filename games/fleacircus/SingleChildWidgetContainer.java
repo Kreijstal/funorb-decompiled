@@ -81,7 +81,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
         return var2;
     }
 
-    final static void b(byte param0, int param1) {
+    final static void flushOutgoingGamePackets(byte param0, int param1) {
         try {
           Throwable decompiledCaughtException = null;
           IOException var2 = null;

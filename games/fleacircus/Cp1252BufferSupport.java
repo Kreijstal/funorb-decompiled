@@ -27,7 +27,7 @@ final class Cp1252BufferSupport {
           }
           var2 = ByteStorage.field_a.beginForward((byte) 47);
           while (var2 != null) {
-            UsernameLoginCredentials.a(0, param1);
+            UsernameLoginCredentials.writePendingDataQueryRequest(0, param1);
             var2 = ByteStorage.field_a.nextForward((byte) -105);
           }
           return;
@@ -97,7 +97,7 @@ final class Cp1252BufferSupport {
         int var3 = fleas.field_A ? 1 : 0;
         IndexedSprite[] var1 = new IndexedSprite[UsernameLoginCredentials.field_l];
         for (var2 = param0; UsernameLoginCredentials.field_l > var2; var2++) {
-          var1[var2] = new IndexedSprite(DefaultTextWidgetRenderer.field_e, ArchiveSourceManager.field_k, BeveledMenuButton.field_I[var2], b.field_b[var2], NameSuggestionsPanel.field_H[var2], ob.field_a[var2], ArchiveLoadProgress.field_d[var2], MouseInputHandler.field_d);
+          var1[var2] = new IndexedSprite(DefaultTextWidgetRenderer.field_e, ArchiveSourceManager.field_k, BeveledMenuButton.field_I[var2], PlayerDisplayNameState.field_b[var2], NameSuggestionsPanel.field_H[var2], EmailValidationError.field_a[var2], ArchiveLoadProgress.field_d[var2], MouseInputHandler.field_d);
         }
         EditableTextField.clearDecodedSpriteSheetBuffers(-28210);
         return var1;

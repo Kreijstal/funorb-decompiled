@@ -62,21 +62,21 @@ final class LoginProtocolState {
         int var9_intLifetime3;
         var10 = fleas.field_A ? 1 : 0;
         try {
-          if (null != ub.field_b &&
-            ub.field_b.ensureIndexLoaded((byte) -121) &&
-            ub.field_b.tryLoadGroupByName("benefits", -127) &&
+          if (null != MembershipAssets.field_b &&
+            MembershipAssets.field_b.ensureIndexLoaded((byte) -121) &&
+            MembershipAssets.field_b.tryLoadGroupByName("benefits", -127) &&
             null != SecondaryNodeDeque.field_b &&
             SecondaryNodeDeque.field_b.ensureIndexLoaded((byte) -122) &&
             SecondaryNodeDeque.field_b.tryLoadGroupByName("benefits", -114)) {
-            FireworkEmitter.field_b = TutorialHintText.loadFirstBitmapSpriteByName(252, ub.field_b, "benefits", "headline");
-            LoginMethodCookie.field_b = TutorialHintText.loadFirstBitmapSpriteByName(252, ub.field_b, "benefits", "blurbpane");
-            GameScoreTracker.field_c = TutorialHintText.loadFirstBitmapSpriteByName(252, ub.field_b, "benefits", "button");
-            ChatMessage.field_f = TutorialHintText.loadFirstBitmapSpriteByName(252, ub.field_b, "benefits", "signup_text");
-            LoginBufferState.field_c = TutorialHintText.loadFirstBitmapSpriteByName(252, ub.field_b, "benefits", "menu_text");
-            TooltipState.field_b = TutorialHintText.loadFirstBitmapSpriteByName(252, ub.field_b, "benefits", "button_frame");
-            MouseWheelInput.field_f = TutorialHintText.loadFirstBitmapSpriteByName(252, ub.field_b, "benefits", "arrow");
-            LevelProgressUpdate.field_k = (BitmapFont) ((Object) ub.loadBinaryBitmapFontByName("benefits", ub.field_b, "large_font", SecondaryNodeDeque.field_b, 32));
-            DropTargetWidgetContainer.field_H = (BitmapFont) ((Object) ub.loadBinaryBitmapFontByName("benefits", ub.field_b, "small_font", SecondaryNodeDeque.field_b, 32));
+            FireworkEmitter.field_b = TutorialHintText.loadFirstBitmapSpriteByName(252, MembershipAssets.field_b, "benefits", "headline");
+            LoginMethodCookie.field_b = TutorialHintText.loadFirstBitmapSpriteByName(252, MembershipAssets.field_b, "benefits", "blurbpane");
+            GameScoreTracker.field_c = TutorialHintText.loadFirstBitmapSpriteByName(252, MembershipAssets.field_b, "benefits", "button");
+            ChatMessage.field_f = TutorialHintText.loadFirstBitmapSpriteByName(252, MembershipAssets.field_b, "benefits", "signup_text");
+            LoginBufferState.field_c = TutorialHintText.loadFirstBitmapSpriteByName(252, MembershipAssets.field_b, "benefits", "menu_text");
+            TooltipState.field_b = TutorialHintText.loadFirstBitmapSpriteByName(252, MembershipAssets.field_b, "benefits", "button_frame");
+            MouseWheelInput.field_f = TutorialHintText.loadFirstBitmapSpriteByName(252, MembershipAssets.field_b, "benefits", "arrow");
+            LevelProgressUpdate.field_k = (BitmapFont) ((Object) MembershipAssets.loadBinaryBitmapFontByName("benefits", MembershipAssets.field_b, "large_font", SecondaryNodeDeque.field_b, 32));
+            DropTargetWidgetContainer.field_H = (BitmapFont) ((Object) MembershipAssets.loadBinaryBitmapFontByName("benefits", MembershipAssets.field_b, "small_font", SecondaryNodeDeque.field_b, 32));
             var27 = SoftwareRasterizer.field_a;
             var2 = SoftwareRasterizer.field_d;
             var3 = SoftwareRasterizer.field_k;
@@ -110,7 +110,7 @@ final class LoginProtocolState {
             FireworkBurst.tintGreenPixelsAmber(0, 64, SoftwareRasterizer.field_d, 0, SoftwareRasterizer.field_k * 2 / 3, 1067);
             SoftwareRasterizer.setRasterBuffer(var27, var2, var3);
             SoftwareRasterizer.restoreClip(Cp1252TextDecoder.field_c);
-            ub.field_b = null;
+            MembershipAssets.field_b = null;
             GzipDecompressor.field_e = (GameScoreTracker.field_c.field_t - TooltipState.field_b.field_t) / 2 + 390;
             PasswordTextPainter.field_w = (GameScoreTracker.field_c.field_w - TooltipState.field_b.field_w) / 2 + 434;
             DelayedInboundPacket.field_l = (-TooltipState.field_b.field_w + GameScoreTracker.field_c.field_w) / 2 + 231;
@@ -119,7 +119,7 @@ final class LoginProtocolState {
           if (null == GameAppletShell.field_b) {
             return;
           }
-          if (pb.field_g != null &&
+          if (GameAudioResources.field_g != null &&
             null != LevelProgressUpdate.field_k) {
             var28 = SoftwareRasterizer.field_a;
             var2Lifetime1 = SoftwareRasterizer.field_d;
@@ -135,52 +135,52 @@ final class LoginProtocolState {
             var6Lifetime1 += 6;
             if (0 > var7Lifetime1) {
               var9_int = -var7Lifetime1;
-              pb.field_g.field_x = pb.field_g.field_x + var9_int * 2;
-              pb.field_g.field_q = pb.field_g.field_q + var9_int;
+              GameAudioResources.field_g.field_x = GameAudioResources.field_g.field_x + var9_int * 2;
+              GameAudioResources.field_g.field_q = GameAudioResources.field_g.field_q + var9_int;
               var7Lifetime1 = var7Lifetime1 + var9_int;
               MidiPcmStream.field_V = MidiPcmStream.field_V + var9_int;
               var5 = var5 + var9_int * 2;
               QuickChatPhraseDefinition.field_q = QuickChatPhraseDefinition.field_q - var9_int;
             }
             var8 -= 3;
-            if (pb.field_g.field_x < var5 + var7Lifetime1) {
-              var9_intLifetime1 = -pb.field_g.field_x + var5 + var7Lifetime1;
+            if (GameAudioResources.field_g.field_x < var5 + var7Lifetime1) {
+              var9_intLifetime1 = -GameAudioResources.field_g.field_x + var5 + var7Lifetime1;
               MidiPcmStream.field_V = MidiPcmStream.field_V + var9_intLifetime1;
-              pb.field_g.field_x = pb.field_g.field_x + 2 * var9_intLifetime1;
+              GameAudioResources.field_g.field_x = GameAudioResources.field_g.field_x + 2 * var9_intLifetime1;
               var5 = var5 + var9_intLifetime1 * 2;
               var7Lifetime1 = var7Lifetime1 + var9_intLifetime1;
               QuickChatPhraseDefinition.field_q = QuickChatPhraseDefinition.field_q - var9_intLifetime1;
-              pb.field_g.field_q = pb.field_g.field_q + var9_intLifetime1;
+              GameAudioResources.field_g.field_q = GameAudioResources.field_g.field_q + var9_intLifetime1;
             }
             if (var8 < 0) {
               var9_intLifetime2 = -var8;
-              pb.field_g.field_r = pb.field_g.field_r + var9_intLifetime2 * 2;
-              pb.field_g.field_v = pb.field_g.field_v + var9_intLifetime2;
+              GameAudioResources.field_g.field_r = GameAudioResources.field_g.field_r + var9_intLifetime2 * 2;
+              GameAudioResources.field_g.field_v = GameAudioResources.field_g.field_v + var9_intLifetime2;
               GameMenuController.field_d = GameMenuController.field_d - var9_intLifetime2;
               IterableNodeHashTable.field_i = IterableNodeHashTable.field_i + var9_intLifetime2;
               var6Lifetime1 = var6Lifetime1 + var9_intLifetime2 * 2;
               var8 = var8 + var9_intLifetime2;
             }
-            if (pb.field_g.field_r < var8 + var6Lifetime1) {
-              var9_intLifetime3 = var6Lifetime1 + (var8 - pb.field_g.field_r);
-              pb.field_g.field_v = pb.field_g.field_v + var9_intLifetime3;
+            if (GameAudioResources.field_g.field_r < var8 + var6Lifetime1) {
+              var9_intLifetime3 = var6Lifetime1 + (var8 - GameAudioResources.field_g.field_r);
+              GameAudioResources.field_g.field_v = GameAudioResources.field_g.field_v + var9_intLifetime3;
               var6Lifetime1 = var6Lifetime1 + var9_intLifetime3 * 2;
               var8 = var8 + var9_intLifetime3;
               GameMenuController.field_d = GameMenuController.field_d - var9_intLifetime3;
               IterableNodeHashTable.field_i = IterableNodeHashTable.field_i + var9_intLifetime3;
-              pb.field_g.field_r = pb.field_g.field_r + var9_intLifetime3 * 2;
+              GameAudioResources.field_g.field_r = GameAudioResources.field_g.field_r + var9_intLifetime3 * 2;
             }
-            pb.field_g.normalizeCanvas();
-            var9 = new RgbSprite(pb.field_g.field_x, pb.field_g.field_r);
+            GameAudioResources.field_g.normalizeCanvas();
+            var9 = new RgbSprite(GameAudioResources.field_g.field_x, GameAudioResources.field_g.field_r);
             var9.bindAsRenderTarget();
             LevelProgressUpdate.field_k.drawParagraph(var14, MidiPcmStream.field_V, IterableNodeHashTable.field_i, WhirlpoolHasher.field_m, HighscoreSubmission.field_l, 16777215, -1, 1, 1, LevelProgressUpdate.field_k.field_H + LevelProgressUpdate.field_k.field_K);
             AlternateUsernameLoginCredentials.expandSpriteOutline(0, var9, var9.field_x, var9.field_r, 1, -14, 3, 0);
-            pb.field_g.bindAsRenderTarget();
+            GameAudioResources.field_g.bindAsRenderTarget();
             var9.draw(0, 0);
             ArchiveSourceManager.field_f = new RgbSprite(640, 480);
             ArchiveSourceManager.field_f.bindAsRenderTarget();
-            pb.field_g.drawRotated(QuickChatPhraseDefinition.field_q + (pb.field_g.field_x >> 1), (pb.field_g.field_r >> 1) + GameMenuController.field_d, LevelDefinition.field_d, 4096);
-            pb.field_g = null;
+            GameAudioResources.field_g.drawRotated(QuickChatPhraseDefinition.field_q + (GameAudioResources.field_g.field_x >> 1), (GameAudioResources.field_g.field_r >> 1) + GameMenuController.field_d, LevelDefinition.field_d, 4096);
+            GameAudioResources.field_g = null;
             ArchiveSourceManager.field_f.trimTransparentBorders();
             SoftwareRasterizer.setRasterBuffer(var28, var2Lifetime1, var3Lifetime1);
             SoftwareRasterizer.restoreClip(Cp1252TextDecoder.field_c);
@@ -222,8 +222,8 @@ final class LoginProtocolState {
             ArchiveRequest.field_s = null;
           }
           SoftwareRasterizer.saveClip(Cp1252TextDecoder.field_c);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, LevelProgressRequest.field_j, pb.field_i);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, LevelProgressRequest.field_j, pb.field_i);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, LevelProgressRequest.field_j, GameAudioResources.field_i);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, LevelProgressRequest.field_j, GameAudioResources.field_i);
           if (null != FireworkEmitter.field_b) {
             FireworkEmitter.field_b.draw(0, 0);
           }
@@ -326,7 +326,7 @@ final class LoginProtocolState {
           LoginProtocolState.drawMembershipBenefitsScreen(18);
         }
         EmailLoginCredentials.field_i.addLast(false, var2);
-        ki.writeAwardListRequest(param1, 1);
+        AwardListRequests.writeAwardListRequest(param1, 1);
         return var2;
     }
 
@@ -341,7 +341,7 @@ final class LoginProtocolState {
         throw new IllegalStateException();
     }
 
-    final boolean b(int param0) {
+    final boolean acceptsGameConnectionTraffic(int param0) {
         boolean stackIn_8_0 = false;
         if (param0 != 0) {
           return false;
@@ -362,13 +362,13 @@ final class LoginProtocolState {
           MenuSelectionInput.field_e = new RgbSprite(var3, 3 * var4 / 4);
           MenuSelectionInput.field_e.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
-          ge.field_f = new RgbSprite(var3, -MenuSelectionInput.field_e.field_t + var4);
-          ge.field_f.bindAsRenderTarget();
+          FleaHorizontalMotionState.field_f = new RgbSprite(var3, -MenuSelectionInput.field_e.field_t + var4);
+          FleaHorizontalMotionState.field_f.bindAsRenderTarget();
           var2.drawOpaque(0, -MenuSelectionInput.field_e.field_t);
           if (param1 >= -27) {
             field_b = false;
           }
-          ge.field_f.field_v = MenuSelectionInput.field_e.field_t;
+          FleaHorizontalMotionState.field_f.field_v = MenuSelectionInput.field_e.field_t;
           AwardListRequest.restoreSavedRasterState(-100);
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "ed.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

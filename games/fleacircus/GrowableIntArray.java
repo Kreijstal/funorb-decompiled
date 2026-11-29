@@ -34,7 +34,7 @@ final class GrowableIntArray {
           }
           dupTemp$1 = CorrectedClock.correctedCurrentTimeMillis((byte) -47);
           WidgetTheme.field_n = dupTemp$1;
-          ug.field_d = dupTemp$1;
+          LoginTimingState.field_d = dupTemp$1;
           if (1 != DebouncedFieldValidator.field_e.status) {
             ResourceArchive.field_k = NetworkGameClient.field_q;
           } else {
@@ -48,9 +48,9 @@ final class GrowableIntArray {
               stackIn_13_0 = (!param1) ? -1 : -2;
               IntrusiveNodeHashTable.field_j = stackIn_13_0;
               EmailLoginCredentials.field_k = stackIn_13_0;
-              vi.field_a = stackIn_13_0;
-              ob.a(cj.field_b, RichTextLayout.field_g, (byte) -127, InteractiveWidget.field_E, OutgoingPacketState.field_b);
-              SingleChildWidgetContainer.b((byte) 41, -1);
+              GuestProgressText.field_a = stackIn_13_0;
+              EmailValidationError.writeConnectionHandshakeHeader(LoginFormSupport.field_b, RichTextLayout.field_g, (byte) -127, InteractiveWidget.field_E, OutgoingPacketState.field_b);
+              SingleChildWidgetContainer.flushOutgoingGamePackets((byte) 41, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;
@@ -73,7 +73,7 @@ final class GrowableIntArray {
           MeshMaterial.showConnectionLostNotice(-17634);
           HighscoreSubmission.field_t = 11;
         } else {
-          if (!StripedProgressWidget.a(-109)) {
+          if (!StripedProgressWidget.isConnectionAllowed(-109)) {
             MeshMaterial.showConnectionLostNotice(-17634);
             HighscoreSubmission.field_t = 11;
           }
@@ -187,20 +187,20 @@ final class GrowableIntArray {
         this.field_e = this.field_e - 1;
     }
 
-    final static ob validateEmailDomain(String param0, int param1) {
+    final static EmailValidationError validateEmailDomain(String param0, int param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
         String[] var4 = null;
         String var6 = null;
-        ob var7 = null;
+        EmailValidationError var7 = null;
         int var8 = 0;
-        ob stackIn_6_0 = null;
-        ob stackIn_10_0 = null;
-        ob stackIn_14_0 = null;
-        ob stackIn_20_0 = null;
-        ob stackIn_23_0 = null;
+        EmailValidationError stackIn_6_0 = null;
+        EmailValidationError stackIn_10_0 = null;
+        EmailValidationError stackIn_14_0 = null;
+        EmailValidationError stackIn_20_0 = null;
+        EmailValidationError stackIn_23_0 = null;
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
         String stackIn_27_2 = null;
@@ -227,7 +227,7 @@ final class GrowableIntArray {
           var4 = var3;
           for (var5 = 0; var4.length > var5; var5++) {
             var6 = var4[var5];
-            var7 = ImageProducerRasterBuffer.a(param1 - 31656, var6);
+            var7 = ImageProducerRasterBuffer.validateEmailDomainLabel(param1 - 31656, var6);
             if (var7 != null) {
               stackIn_20_0 = var7;
               return stackIn_20_0;

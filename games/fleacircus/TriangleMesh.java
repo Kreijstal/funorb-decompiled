@@ -213,16 +213,16 @@ final class TriangleMesh {
             var3 = -(MouseWheelInput.field_f.field_r / 2) + 357;
             var4 = 0;
             if (ProxySocketConnector.field_r != 0 &&
-              var3 < ob.field_e &&
-              var3 + MouseWheelInput.field_f.field_t > ob.field_e) {
-              if (269 - MouseWheelInput.field_f.field_w < pb.field_d &&
-                pb.field_d < 269) {
+              var3 < EmailValidationError.field_e &&
+              var3 + MouseWheelInput.field_f.field_t > EmailValidationError.field_e) {
+              if (269 - MouseWheelInput.field_f.field_w < GameAudioResources.field_d &&
+                GameAudioResources.field_d < 269) {
                 BufferedSocket.field_i = ByteStorage.field_g;
                 var4 = 1;
                 SecondaryNodeDequeIterator.field_i = false;
               }
-              if (pb.field_d > 586 &&
-                pb.field_d < MouseWheelInput.field_f.field_w + 586) {
+              if (GameAudioResources.field_d > 586 &&
+                GameAudioResources.field_d < MouseWheelInput.field_f.field_w + 586) {
                 SecondaryNodeDequeIterator.field_i = true;
                 var4 = 1;
                 BufferedSocket.field_i = ByteStorage.field_g;
@@ -247,7 +247,7 @@ final class TriangleMesh {
             return stackIn_59_0;
           }
           if (param1) {
-            LoginPanel.field_G.updatePointerSelection(109, ProxyAuthenticationRequiredException.findMembershipButtonAt(ob.field_e, false, pb.field_d), ProxyAuthenticationRequiredException.findMembershipButtonAt(LoginCredentials.field_b, false, WeightedLruCache.field_f));
+            LoginPanel.field_G.updatePointerSelection(109, ProxyAuthenticationRequiredException.findMembershipButtonAt(EmailValidationError.field_e, false, GameAudioResources.field_d), ProxyAuthenticationRequiredException.findMembershipButtonAt(LoginCredentials.field_b, false, WeightedLruCache.field_f));
             if (LoginPanel.field_G.isActivationRequested(-78)) {
               if (LoginPanel.field_G.field_k == 0) {
                 stackIn_64_0 = 3;

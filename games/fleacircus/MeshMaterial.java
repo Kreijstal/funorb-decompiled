@@ -13,7 +13,7 @@ final class MeshMaterial {
         MouseWheelInput.field_d = true;
         NetworkArchiveRequest.field_D = true;
         AccountDialogState.field_a.closeAllDialogs(-106);
-        SecondaryNodeDeque.a(ReconnectOverlaySupport.field_c, false, false);
+        SecondaryNodeDeque.showLoginProgressDialog(ReconnectOverlaySupport.field_c, false, false);
     }
 
     public static void clearStaticReferences(byte param0) {

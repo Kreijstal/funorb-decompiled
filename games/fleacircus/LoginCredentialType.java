@@ -9,7 +9,7 @@ final class LoginCredentialType {
     static int[] field_a;
     static String field_d;
 
-    final static boolean a(int param0) {
+    final static boolean getAccountCreationCheckboxValue(int param0) {
         if (param0 != -2477) {
           field_d = (String) null;
         }

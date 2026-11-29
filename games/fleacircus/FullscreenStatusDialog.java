@@ -121,12 +121,12 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             if (param1 == ClientNoticeContent.field_g) {
               this.field_j = this.field_j + 10;
               var3 = HuffmanDecoder.field_c;
-              if (al.canUseAdaptiveSize(-83)) {
+              if (PendingControlRequestState.canUseAdaptiveSize(-83)) {
                 this.field_j = this.field_j + 20;
                 var3 = PcmOutputWorker.field_e;
               }
             } else {
-              if (param1 == ge.field_c) {
+              if (param1 == FleaHorizontalMotionState.field_c) {
                 this.field_j = this.field_j + 30;
                 var3 = TrigonometricLookupTables.field_a;
               }

@@ -9,16 +9,16 @@ final class SoundEffectPlayback extends IntrusiveNode {
     static int field_l;
     IntrusiveNode field_n;
 
-    final static ob validateEmailAddress(int param0, String param1) {
+    final static EmailValidationError validateEmailAddress(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
         String var4 = null;
-        ob var5 = null;
-        ob stackIn_4_0 = null;
-        ob stackIn_9_0 = null;
-        ob stackIn_12_0 = null;
-        ob stackIn_14_0 = null;
+        EmailValidationError var5 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_9_0 = null;
+        EmailValidationError stackIn_12_0 = null;
+        EmailValidationError stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -36,7 +36,7 @@ final class SoundEffectPlayback extends IntrusiveNode {
             }
             var3 = param1.substring(0, var2_int);
             var4 = param1.substring(1 + var2_int);
-            var5 = ProxySocketConnector.a(var3, (byte) 113);
+            var5 = ProxySocketConnector.validateEmailLocalPart(var3, (byte) 113);
             if (var5 == null) {
               stackIn_14_0 = GrowableIntArray.validateEmailDomain(var4, 31592);
               return stackIn_14_0;
@@ -95,7 +95,7 @@ final class SoundEffectPlayback extends IntrusiveNode {
           if (!param1) {
             field_i = (String) null;
           }
-          var2 = new CoverageBitmapFont(param0, BeveledMenuButton.field_I, b.field_b, NameSuggestionsPanel.field_H, ob.field_a, MouseInputHandler.field_d, ArchiveLoadProgress.field_d);
+          var2 = new CoverageBitmapFont(param0, BeveledMenuButton.field_I, PlayerDisplayNameState.field_b, NameSuggestionsPanel.field_H, EmailValidationError.field_a, MouseInputHandler.field_d, ArchiveLoadProgress.field_d);
           EditableTextField.clearDecodedSpriteSheetBuffers(-28210);
           stackIn_6_0 = var2;
           return stackIn_6_0;

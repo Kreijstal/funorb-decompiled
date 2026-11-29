@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ki {
+final class AwardListRequests {
     static String field_e;
     static long field_b;
     static int field_a;
@@ -18,7 +18,7 @@ final class ki {
     public static void clearAwardListSupportReferences(byte param0) {
         field_c = null;
         if (param0 >= -70) {
-          ki.writeAwardListRequest(-51, 44);
+          AwardListRequests.writeAwardListRequest(-51, 44);
           field_e = null;
           return;
         }

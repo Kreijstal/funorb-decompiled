@@ -11,12 +11,12 @@ final class ContextualRuntimeException extends RuntimeException {
     static RgbSprite[] field_g;
     Throwable field_e;
 
-    final static long b(int param0) {
+    final static long getGameConnectionElapsedMillis(int param0) {
         if (param0 <= 86) {
           field_a = (String) null;
-          return CorrectedClock.correctedCurrentTimeMillis((byte) -35) - ug.field_d;
+          return CorrectedClock.correctedCurrentTimeMillis((byte) -35) - LoginTimingState.field_d;
         }
-        return CorrectedClock.correctedCurrentTimeMillis((byte) -35) - ug.field_d;
+        return CorrectedClock.correctedCurrentTimeMillis((byte) -35) - LoginTimingState.field_d;
     }
 
     public static void clearStaticReferences(int param0) {
@@ -28,7 +28,7 @@ final class ContextualRuntimeException extends RuntimeException {
         field_b = null;
     }
 
-    final static int[] a(byte param0) {
+    final static int[] createAwardResultArray(byte param0) {
         if (param0 > -109) {
           ContextualRuntimeException.increaseSoundEffectVolume(7);
           return new int[8];
@@ -47,7 +47,7 @@ final class ContextualRuntimeException extends RuntimeException {
         if (param0 == -32) {
           return;
         }
-        ContextualRuntimeException.a((byte) 30);
+        ContextualRuntimeException.createAwardResultArray((byte) 30);
     }
 
     final static int countSetBits(int param0, int param1) {

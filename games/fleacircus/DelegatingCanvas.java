@@ -6,15 +6,15 @@ final class DelegatingCanvas extends java.awt.Canvas {
     private java.awt.Component delegateComponent;
     static String field_c;
 
-    public static void a(byte param0) {
+    public static void clearAccountResultResources(byte param0) {
         field_b = null;
         if (param0 > -85) {
-          DelegatingCanvas.a(40);
+          DelegatingCanvas.pollArchiveNetwork(40);
         }
         field_c = null;
     }
 
-    final static int a(int param0) {
+    final static int pollArchiveNetwork(int param0) {
         ByteArrayPoolSupport.field_e.pollArchiveSources(-23608);
         if (!BufferedSocket.field_k.pollNetwork((byte) 66)) {
           return NameSuggestionsPanel.pollArchiveConnectionHandshake(125);

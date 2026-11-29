@@ -170,7 +170,7 @@ final class ReconnectDialogSupport {
     }
 
     final static void selectLocalizedStartupMessages(int param0, int param1) {
-        cl.field_a = AppletCanvasState.field_b[param1];
+        AwardServiceSupport.field_a = AppletCanvasState.field_b[param1];
         if (param0 != 10) {
           return;
         }

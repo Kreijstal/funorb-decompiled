@@ -90,15 +90,15 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
     ImageProducerRasterBuffer() {
     }
 
-    final static ob a(int param0, String param1) {
+    final static EmailValidationError validateEmailDomainLabel(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
         int var5 = 0;
-        ob stackIn_3_0 = null;
-        ob stackIn_6_0 = null;
-        ob stackIn_15_0 = null;
-        ob stackIn_19_0 = null;
+        EmailValidationError stackIn_3_0 = null;
+        EmailValidationError stackIn_6_0 = null;
+        EmailValidationError stackIn_15_0 = null;
+        EmailValidationError stackIn_19_0 = null;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -174,7 +174,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           var2 = "tuhstatbut";
           var3 = "rvnadlm";
           var4 = -1L;
-          uk.writeBrowserCookie(var3, var4, 0, param1, var2);
+          AppletCookieSupport.writeBrowserCookie(var3, var4, 0, param1, var2);
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "bj.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

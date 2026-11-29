@@ -22,7 +22,7 @@ final class PasswordTextPainter extends OutlinedTextPainter {
     }
 
     PasswordTextPainter(int param0) {
-        this(ug.field_e, param0);
+        this(LoginTimingState.field_e, param0);
     }
 
     private PasswordTextPainter(BitmapFont param0, int param1) {

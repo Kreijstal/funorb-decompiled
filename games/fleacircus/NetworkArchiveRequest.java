@@ -11,7 +11,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     int field_y;
     static String field_x;
 
-    final static void a(String param0, int param1, boolean param2, String[] param3) {
+    final static void handleAccountValidationReply(String param0, int param1, boolean param2, String[] param3) {
         String[] var4 = null;
         RuntimeException var4_ref = null;
         int var5 = 0;
@@ -30,10 +30,10 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           }
           StandardContentDialog.field_kb = StandardContentDialog.field_ob;
           if (param1 == 255) {
-            stackIn_12_0 = !(ug.field_c >= 13);
+            stackIn_12_0 = !(LoginTimingState.field_c >= 13);
             LevelDefinition.field_a = DelegatingCanvas.createAccountSuccessResult(stackIn_12_0, (byte) 42);
             var6 = (String[]) null;
-            NoticeActionState.a(-44, (String[]) null);
+            NoticeActionState.publishAccountNameSuggestions(-44, (String[]) null);
             return;
           }
           if (param1 < 100) {
@@ -45,7 +45,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             return;
           }
           var4 = param3;
-          NoticeActionState.a(-100, var4);
+          NoticeActionState.publishAccountNameSuggestions(-100, var4);
           LevelDefinition.field_a = DelayedInboundPacket.createAccountSuggestionsResult(param3, -21916);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -68,7 +68,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         }
     }
 
-    public static void i(int param0) {
+    public static void clearAccountDialogReferences(int param0) {
         if (param0 == 105) {
           field_B = null;
           field_z = null;
@@ -76,7 +76,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           return;
         }
         String[] var2 = (String[]) null;
-        NetworkArchiveRequest.a((String) null, 1, true, (String[]) null);
+        NetworkArchiveRequest.handleAccountValidationReply((String) null, 1, true, (String[]) null);
         field_B = null;
         field_z = null;
         field_x = null;

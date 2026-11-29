@@ -81,7 +81,7 @@ final class ArchiveIndex {
         int var13Lifetime1Lifetime1;
         var16 = fleas.field_A ? 1 : 0;
         try {
-          var17 = new PacketBuffer(qi.decompressArchiveContainer(param0, -22518));
+          var17 = new PacketBuffer(ArchiveContainerDecoder.decompressArchiveContainer(param0, -22518));
           var4 = var17.readUnsignedByte(false);
           if (var4 >= 5 &&
             var4 <= 7) {

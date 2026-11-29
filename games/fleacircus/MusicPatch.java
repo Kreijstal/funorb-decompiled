@@ -94,9 +94,9 @@ final class MusicPatch extends IntrusiveNode {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearOptionalLoginText(int param0) {
         if (param0 != -24464) {
-          MusicPatch.a((byte) 13);
+          MusicPatch.getStartupPcmStreamMixer((byte) 13);
         }
         field_p = null;
     }
@@ -127,10 +127,10 @@ final class MusicPatch extends IntrusiveNode {
             InteractiveWidget.field_E = param2;
             Cp1252TextDecoder.field_d = param5;
             EditableTextField.field_P = param11;
-            cj.field_b = param10;
+            LoginFormSupport.field_b = param10;
             if (null != DiskCacheWorker.field_f.field_k) {
               try {
-                ge.field_d = new BufferedRandomAccessFile(DiskCacheWorker.field_f.field_k, 64, 0);
+                FleaHorizontalMotionState.field_d = new BufferedRandomAccessFile(DiskCacheWorker.field_f.field_k, 64, 0);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 var15 = (IOException) (Object) decompiledCaughtException;
@@ -671,7 +671,7 @@ final class MusicPatch extends IntrusiveNode {
         }
     }
 
-    final static PcmStreamMixer a(byte param0) {
+    final static PcmStreamMixer getStartupPcmStreamMixer(byte param0) {
         if (param0 > -6) {
           field_p = (String) null;
         }

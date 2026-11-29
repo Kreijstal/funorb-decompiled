@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cj {
+final class LoginFormSupport {
     static int field_b;
     static String field_a;
 
-    final static void a(int param0) {
+    final static void returnToLoginForm(int param0) {
         String var2 = null;
         String var2Lifetime1;
         if (param0 == 0) {
@@ -13,7 +13,7 @@ final class cj {
           NameSuggestionsPanel.replaceAccountContentWithLoginForm(-1, PendingBinarySubmission.field_o, (String) null);
           return;
         }
-        cj.a(47);
+        LoginFormSupport.returnToLoginForm(47);
         var2Lifetime1 = (String) null;
         NameSuggestionsPanel.replaceAccountContentWithLoginForm(-1, PendingBinarySubmission.field_o, (String) null);
     }

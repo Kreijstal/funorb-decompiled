@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kk {
+final class RankingRatioNumeratorColumn {
     static String field_c;
     static int[] field_a;
     static int[] field_b;

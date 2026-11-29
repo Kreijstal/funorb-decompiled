@@ -120,7 +120,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             field_Y = 0.266666013076163;
           }
           SecondaryNodeDeque.field_b = param0;
-          ub.field_b = param2;
+          MembershipAssets.field_b = param2;
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "bc.CA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

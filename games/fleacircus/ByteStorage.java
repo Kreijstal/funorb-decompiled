@@ -72,7 +72,7 @@ abstract class ByteStorage {
           if (20 > var6Lifetime1) {
             var7Lifetime1 = var6Lifetime1 * 256 / 20;
           }
-          ge.field_f.drawWithOpacity(15 + var3, 10 + var4, var7Lifetime1 * var5 >> 8);
+          FleaHorizontalMotionState.field_f.drawWithOpacity(15 + var3, 10 + var4, var7Lifetime1 * var5 >> 8);
         }
         return;
     }
@@ -105,7 +105,7 @@ abstract class ByteStorage {
             stackIn_6_0 = SecondaryNodeQueue.field_a;
             return stackIn_6_0;
           }
-          var3 = IntrusiveNodeHashTable.a((byte) -116);
+          var3 = IntrusiveNodeHashTable.getLoginIdentifierTypes((byte) -116);
           var4 = 0;
           while (true) {
             if (var3.length <= var4) {

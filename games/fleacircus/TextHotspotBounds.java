@@ -44,7 +44,7 @@ final class TextHotspotBounds extends IntrusiveNode {
     final static WidgetTheme getDefaultWidgetTheme(byte param0) {
         if (null == HighscoreTableRequest.field_n) {
           HighscoreTableRequest.field_n = new WidgetTheme();
-          HighscoreTableRequest.field_n.initializeWidgetStyles(ug.field_e, true);
+          HighscoreTableRequest.field_n.initializeWidgetStyles(LoginTimingState.field_e, true);
           HighscoreTableRequest.field_n.field_a = AccountDialogState.field_c;
           HighscoreTableRequest.field_n.field_b = 7697781;
           HighscoreTableRequest.field_n.field_k = 14;

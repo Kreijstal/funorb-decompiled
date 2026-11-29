@@ -22,7 +22,7 @@ final class AgeValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param1);
-          if (!ii.isDecimalInteger(12969, var4)) {
+          if (!ClientErrorFormatting.isDecimalInteger(12969, var4)) {
             stackIn_3_0 = LabeledWidgetContainer.field_K;
             return stackIn_3_0;
           }

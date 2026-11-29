@@ -261,10 +261,10 @@ class UiComponent extends IntrusiveNode {
             this.blur(-1);
           }
         } else {
-          if (al.field_f == 0) {
+          if (PendingControlRequestState.field_f == 0) {
             regionExit1: {
               if (ProxySocketConnector.field_r != 0) {
-                if (this.pointerPressed(param0, true, ob.field_e, this, pb.field_d, ProxySocketConnector.field_r, param3)) {
+                if (this.pointerPressed(param0, true, EmailValidationError.field_e, this, GameAudioResources.field_d, ProxySocketConnector.field_r, param3)) {
                   param2 = false;
                 } else {
                   if (var5 != 0) {
@@ -316,9 +316,9 @@ class UiComponent extends IntrusiveNode {
             }
           } else {
             if (var5 != 0) {
-              this.handleWheel(param0, this, LoginCredentials.field_b, -31628, WeightedLruCache.field_f, param3, al.field_f);
+              this.handleWheel(param0, this, LoginCredentials.field_b, -31628, WeightedLruCache.field_f, param3, PendingControlRequestState.field_f);
               if (ProxySocketConnector.field_r != 0) {
-                if (this.pointerPressed(param0, true, ob.field_e, this, pb.field_d, ProxySocketConnector.field_r, param3)) {
+                if (this.pointerPressed(param0, true, EmailValidationError.field_e, this, GameAudioResources.field_d, ProxySocketConnector.field_r, param3)) {
                   param2 = false;
                 } else {
                   this.blur(-1);
@@ -385,7 +385,7 @@ class UiComponent extends IntrusiveNode {
               return param2;
             }
             if (ProxySocketConnector.field_r != 0) {
-              if (this.pointerPressed(param0, true, ob.field_e, this, pb.field_d, ProxySocketConnector.field_r, param3)) {
+              if (this.pointerPressed(param0, true, EmailValidationError.field_e, this, GameAudioResources.field_d, ProxySocketConnector.field_r, param3)) {
                 param2 = false;
               } else {
               }
@@ -443,7 +443,7 @@ class UiComponent extends IntrusiveNode {
         RgbSprite var4;
         int var5;
         var5 = fleas.field_A ? 1 : 0;
-        var1 = ob.field_a[0] * NameSuggestionsPanel.field_H[0];
+        var1 = EmailValidationError.field_a[0] * NameSuggestionsPanel.field_H[0];
         var2 = ArchiveLoadProgress.field_d[0];
         var3 = new int[var1];
         var4_int = 0;
@@ -455,7 +455,7 @@ class UiComponent extends IntrusiveNode {
           }
           break;
         }
-        var4 = new RgbSprite(DefaultTextWidgetRenderer.field_e, ArchiveSourceManager.field_k, BeveledMenuButton.field_I[0], b.field_b[0], NameSuggestionsPanel.field_H[0], ob.field_a[0], var3);
+        var4 = new RgbSprite(DefaultTextWidgetRenderer.field_e, ArchiveSourceManager.field_k, BeveledMenuButton.field_I[0], PlayerDisplayNameState.field_b[0], NameSuggestionsPanel.field_H[0], EmailValidationError.field_a[0], var3);
         EditableTextField.clearDecodedSpriteSheetBuffers(-28210);
         if (param0 > 75) {
           return var4;

@@ -22,7 +22,7 @@ final class VolumeSlider extends MenuControl {
             VolumeSlider.isGameSocketLoggedIn((byte) 28);
           }
           AccountRequestState.setOptionalLoginText(109, param0);
-          SecondaryNodeDeque.a(HighscoreTableRequest.field_o, false, false);
+          SecondaryNodeDeque.showLoginProgressDialog(HighscoreTableRequest.field_o, false, false);
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "el.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -42,7 +42,7 @@ final class VolumeSlider extends MenuControl {
         if (ChatMessage.field_h == null) {
           return false;
         }
-        if (ResourceArchive.field_k.b(0)) {
+        if (ResourceArchive.field_k.acceptsGameConnectionTraffic(0)) {
           return true;
         }
         return false;
@@ -73,7 +73,7 @@ final class VolumeSlider extends MenuControl {
           if (var6 == null) {
             FriendNameIndex.field_d = 2;
           } else {
-            if (ii.isDecimalInteger(12969, (CharSequence) ((Object) var6))) {
+            if (ClientErrorFormatting.isDecimalInteger(12969, (CharSequence) ((Object) var6))) {
               FriendNameIndex.field_d = MenuSelectionInput.parseDecimalInt((CharSequence) ((Object) var6), -9816);
             } else {
               FriendNameIndex.field_d = 2;
@@ -81,7 +81,7 @@ final class VolumeSlider extends MenuControl {
           }
           LevelProgressRequest.field_j = param5;
           SecondaryNodeDequeIterator.field_e = param3;
-          pb.field_i = param1;
+          GameAudioResources.field_i = param1;
           ArchiveLoadProgress.field_h = new RgbSprite[param4.length];
           for (var7 = 0; param4.length > var7; var7++) {
             ArchiveLoadProgress.field_h[var7] = new RgbSprite(317, 34);

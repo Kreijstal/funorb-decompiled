@@ -110,7 +110,7 @@ final class SecondaryNodeDeque implements Iterable {
         }
     }
 
-    final static void a(String param0, boolean param1, boolean param2) {
+    final static void showLoginProgressDialog(String param0, boolean param1, boolean param2) {
         try {
           SectorCacheStore.field_c = true;
           OutgoingPacketState.field_c = param2 ? true : false;

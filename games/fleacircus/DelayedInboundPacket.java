@@ -13,7 +13,7 @@ final class DelayedInboundPacket extends IntrusiveNode {
     static PcmSample field_o;
     static boolean field_k;
 
-    final static void a(int param0) {
+    final static void handleLoginFlagClearPacket(int param0) {
         DialControlPainter.field_i = false;
         if (param0 != -17288) {
           field_k = true;

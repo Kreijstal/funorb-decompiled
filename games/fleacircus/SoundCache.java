@@ -117,7 +117,7 @@ final class SoundCache {
             return false;
           }
           var3 = (CharSequence) ((Object) param0);
-          stackIn_4_0 = LocalPlayerNameState.field_a.equals(uk.normalizeAccountName(98, var3));
+          stackIn_4_0 = LocalPlayerNameState.field_a.equals(AppletCookieSupport.normalizeAccountName(98, var3));
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

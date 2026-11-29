@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class b {
+final class PlayerDisplayNameState {
     static String field_e;
     static int field_a;
     static int[] field_d;
     static String field_c;
     static int[] field_b;
 
-    final static int a(int param0) {
+    final static int getAccountCreationAge(int param0) {
         if (param0 != 14638) {
           return -31;
         }
-        return ug.field_c;
+        return LoginTimingState.field_c;
     }
 
     public static void clearStaticReferences(int param0) {
@@ -20,7 +20,7 @@ final class b {
         field_c = null;
         field_e = null;
         if (param0 != 2) {
-          b.clearStaticReferences(-97);
+          PlayerDisplayNameState.clearStaticReferences(-97);
           field_b = null;
           return;
         }

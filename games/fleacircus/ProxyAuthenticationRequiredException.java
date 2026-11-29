@@ -62,13 +62,13 @@ final class ProxyAuthenticationRequiredException extends IOException {
     }
 
     final static String getCurrentPlayerDisplayName(int param0) {
-        if (b.field_e == null) {
+        if (PlayerDisplayNameState.field_e == null) {
           return "";
         }
         if (param0 != 10158) {
           field_d = -125;
         }
-        return b.field_e;
+        return PlayerDisplayNameState.field_e;
     }
 
     final static void padSpriteToFourPixelGrid(RgbSprite param0, byte param1) {

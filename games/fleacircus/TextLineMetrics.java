@@ -38,9 +38,9 @@ final class TextLineMetrics {
         if (param0 != 15) {
           TextLineMetrics.clearStaticReferences((byte) -9);
         }
-        b.field_e = AccountRequestState.field_a.readString(0);
-        CharSequence var2 = (CharSequence) ((Object) b.field_e);
-        LocalPlayerNameState.field_a = uk.normalizeAccountName(param0 - 127, var2);
+        PlayerDisplayNameState.field_e = AccountRequestState.field_a.readString(0);
+        CharSequence var2 = (CharSequence) ((Object) PlayerDisplayNameState.field_e);
+        LocalPlayerNameState.field_a = AppletCookieSupport.normalizeAccountName(param0 - 127, var2);
     }
 
     public static void clearStaticReferences(byte param0) {

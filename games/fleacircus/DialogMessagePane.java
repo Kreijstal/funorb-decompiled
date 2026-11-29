@@ -32,7 +32,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             }
             var7 = this.field_I[var6_int];
             if (var7 != -1) {
-              CachedArchiveSource.a((byte) -105, this.field_I[var6_int]);
+              CachedArchiveSource.queueAccountInterfaceAction((byte) -105, this.field_I[var6_int]);
             } else {
               this.field_L.closeDialog(-22645);
             }
@@ -164,9 +164,9 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           if (param0 != 31) {
             DialogMessagePane.clearStaticReferences(false);
           }
-          for (var1_int = 0; var1_int < qi.field_f; var1_int++) {
+          for (var1_int = 0; var1_int < ArchiveContainerDecoder.field_f; var1_int++) {
             var3 = SpriteToggleButton.field_u[var1_int];
-            var4 = kk.field_a[var1_int];
+            var4 = RankingRatioNumeratorColumn.field_a[var1_int];
             var2 = -1 + var3;
             var8 = 16 * var4 + 16;
             var7 = 16 * var3 + 20;

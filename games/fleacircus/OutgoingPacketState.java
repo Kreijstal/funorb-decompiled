@@ -111,7 +111,7 @@ final class OutgoingPacketState {
           try {
             var3 = "";
             if (param1 != null) {
-              var3 = ii.formatCompactExceptionTrace(41, param1);
+              var3 = ClientErrorFormatting.formatCompactExceptionTrace(41, param1);
             }
             if (param0 != null) {
               if (param1 != null) {
@@ -207,8 +207,8 @@ final class OutgoingPacketState {
           if (var2 > LoginBufferState.field_f) {
             LoginBufferState.field_f = var2;
           }
-          ContextualRuntimeException.field_g = new RgbSprite[b.field_d.length];
-          AccountCreationResultPanel.field_tb = new RgbSprite[b.field_d.length];
+          ContextualRuntimeException.field_g = new RgbSprite[PlayerDisplayNameState.field_d.length];
+          AccountCreationResultPanel.field_tb = new RgbSprite[PlayerDisplayNameState.field_d.length];
           var3 = -15 % ((-48 - param0) / 60);
           var4 = 0;
           while (var4 < ContextualRuntimeException.field_g.length) {

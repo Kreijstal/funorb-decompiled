@@ -25,7 +25,7 @@ final class NanoFrameTimer extends FrameTimer {
 
     final static String formatPageCount(byte param0, int param1, int param2) {
         if (param0 != 85) {
-          NanoFrameTimer.c((byte) -64);
+          NanoFrameTimer.isReconnectLogin((byte) -64);
         }
         return param1 + "/" + param2;
     }
@@ -86,14 +86,14 @@ final class NanoFrameTimer extends FrameTimer {
         return var4;
     }
 
-    final static boolean c(byte param0) {
+    final static boolean isReconnectLogin(byte param0) {
         if (param0 != 39) {
           field_m = 21;
         }
         return MouseWheelInput.field_d;
     }
 
-    final static boolean a(boolean param0, String param1) {
+    final static boolean hasInvalidPasswordLength(boolean param0, String param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
@@ -132,7 +132,7 @@ final class NanoFrameTimer extends FrameTimer {
         }
         if (param0 != 12445) {
           String var3 = (String) null;
-          NanoFrameTimer.a(true, (String) null);
+          NanoFrameTimer.hasInvalidPasswordLength(true, (String) null);
         }
     }
 

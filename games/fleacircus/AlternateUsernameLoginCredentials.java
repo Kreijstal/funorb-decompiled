@@ -46,7 +46,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
             return null;
           }
           var7 = (CharSequence) ((Object) param1);
-          var2 = uk.normalizeAccountName(-100, var7);
+          var2 = AppletCookieSupport.normalizeAccountName(-100, var7);
           if (var2 == null) {
             stackIn_10_0 = null;
             return (ContactEntry) (stackIn_10_0);
@@ -55,7 +55,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
           var4 = 98 % ((-92 - param0) / 33);
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_jb);
-            var5 = uk.normalizeAccountName(99, var8);
+            var5 = AppletCookieSupport.normalizeAccountName(99, var8);
             if (var5.equals(var2)) {
               stackIn_17_0 = var3;
               return stackIn_17_0;
@@ -90,8 +90,8 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
           for (var1_int = 0; var1_int < 40; var1_int++) {
             FleaPositionState.field_a[var1_int] = SpriteToggleButton.field_s;
             ReconnectOverlaySupport.field_b[var1_int] = ConfirmedEmailAvailabilityValidator.field_o;
-            ge.field_a[var1_int] = -4;
-            cl.field_d[var1_int] = 0;
+            FleaHorizontalMotionState.field_a[var1_int] = -4;
+            AwardServiceSupport.field_d[var1_int] = 0;
             WidgetTheme.field_o[var1_int] = 0;
             AccountDialogState.field_b = 0;
             FleaPositionState.field_c = 149;

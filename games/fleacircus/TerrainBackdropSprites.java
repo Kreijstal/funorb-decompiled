@@ -22,7 +22,7 @@ final class TerrainBackdropSprites {
             field_c = (GzipDecompressor) null;
           }
           if (!param2) {
-            stackIn_6_0 = pb.field_e.stringWidth(param1);
+            stackIn_6_0 = GameAudioResources.field_e.stringWidth(param1);
             return stackIn_6_0;
           }
           stackIn_4_0 = CorrectedClock.field_a.stringWidth(param1);
@@ -151,7 +151,7 @@ final class TerrainBackdropSprites {
             }
             if (param3) {
               var9.setColor(java.awt.Color.black);
-              var9.fillRect(0, 0, ki.field_a, ContactEntry.field_nb);
+              var9.fillRect(0, 0, AwardListRequests.field_a, ContactEntry.field_nb);
             }
             if (param1 == null) {
               param1 = new java.awt.Color(140, 17, 17);
@@ -173,11 +173,11 @@ final class TerrainBackdropSprites {
               var10.setFont(FullscreenStatusDialog.field_bb);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param2, (304 - 6 * param2.length()) / 2, 22);
-              var9.drawImage(ProgressMessageDialog.field_kb, -152 + ki.field_a / 2, -18 + ContactEntry.field_nb / 2, (java.awt.image.ImageObserver) null);
+              var9.drawImage(ProgressMessageDialog.field_kb, -152 + AwardListRequests.field_a / 2, -18 + ContactEntry.field_nb / 2, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6 = (Exception) (Object) decompiledCaughtException;
-              var7 = ki.field_a / 2 - 152;
+              var7 = AwardListRequests.field_a / 2 - 152;
               var8 = ContactEntry.field_nb / 2 - 18;
               var9.setColor(param1);
               var9.drawRect(var7, var8, 303, 33);
@@ -189,10 +189,10 @@ final class TerrainBackdropSprites {
               var9.setColor(java.awt.Color.white);
               var9.drawString(param2, var7 + (304 - 6 * param2.length()) / 2, var8 + 22);
             }
-            if (null != vi.field_b) {
+            if (null != GuestProgressText.field_b) {
               var9.setFont(FullscreenStatusDialog.field_bb);
               var9.setColor(java.awt.Color.white);
-              var9.drawString(vi.field_b, ki.field_a / 2 - 6 * vi.field_b.length() / 2, -26 + ContactEntry.field_nb / 2);
+              var9.drawString(GuestProgressText.field_b, AwardListRequests.field_a / 2 - 6 * GuestProgressText.field_b.length() / 2, -26 + ContactEntry.field_nb / 2);
             }
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

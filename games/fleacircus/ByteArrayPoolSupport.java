@@ -165,9 +165,9 @@ final class ByteArrayPoolSupport {
         return new byte[param1];
     }
 
-    final static void a(int param0) {
+    final static void handleControlRequestAcknowledgement(int param0) {
         BitPacketBuffer var2 = null;
-        PendingControlRequest var1 = (PendingControlRequest) (al.field_e.beginForward((byte) 47));
+        PendingControlRequest var1 = (PendingControlRequest) (PendingControlRequestState.field_e.beginForward((byte) 47));
         BitPacketBuffer var2Lifetime1;
         if (param0 > -5) {
           ByteArrayPoolSupport.clearStaticReferences(126);

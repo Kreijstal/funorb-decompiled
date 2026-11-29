@@ -80,7 +80,7 @@ final class LoginMethodCookie {
           return;
         }
         try {
-          uk.writeBrowserCookie(this.field_a, 31536000L, 0, param1, "jagex-last-login-method");
+          AppletCookieSupport.writeBrowserCookie(this.field_a, 31536000L, 0, param1, "jagex-last-login-method");
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "wh.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

@@ -6,7 +6,7 @@ final class RankingRequest extends IntrusiveNode {
     static String field_l;
     static String field_o;
     int field_m;
-    static ob field_i;
+    static EmailValidationError field_i;
     static int[] field_q;
     static PcmSample field_n;
     static PcmSample field_k;
@@ -54,12 +54,12 @@ final class RankingRequest extends IntrusiveNode {
         int fieldTemp$0 = 0;
         PendingControlRequest.field_o = PendingControlRequest.field_o ^ PacketBuffer.field_j;
         Cp1252BufferSupport.field_d = Cp1252BufferSupport.field_d ^ PacketBuffer.field_j;
-        if (null != pb.field_f.beginForward((byte) 47)) {
+        if (null != GameAudioResources.field_f.beginForward((byte) 47)) {
           fieldTemp$0 = AchievementUnlockRequest.field_q + 1;
           AchievementUnlockRequest.field_q = AchievementUnlockRequest.field_q + 1;
           if (fieldTemp$0 == 335) {
             AchievementUnlockRequest.field_q = 0;
-            pb.field_f.removeFirst(-22033);
+            GameAudioResources.field_f.removeFirst(-22033);
           }
         }
         if (param0 > -74) {
@@ -92,7 +92,7 @@ final class RankingRequest extends IntrusiveNode {
         }
         fleas.field_L = fleas.field_L | var4;
         LevelDefinition.field_b = LevelDefinition.field_b | var4;
-        pb.field_f.addLast(false, new RecentAwardUnlock(param1));
+        GameAudioResources.field_f.addLast(false, new RecentAwardUnlock(param1));
         LevelSelectionArtwork.field_e.addLast(false, new AchievementUnlockRequest(param1, param2, CorrectedClock.field_h, TerrainBackdropSprites.field_b, ReconnectOverlaySupport.field_d, DefaultTextWidgetRenderer.field_b));
     }
 
@@ -113,7 +113,7 @@ final class RankingRequest extends IntrusiveNode {
     static {
         field_l = "Menu";
         field_o = "Start level";
-        field_i = new ob();
+        field_i = new EmailValidationError();
         field_p = new String[]{"Waiting for text", "Warte auf Text", "En attente du texte", "Aguardando textos", "Op tekst wachten", "Esperando a texto"};
     }
 }

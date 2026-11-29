@@ -26,7 +26,7 @@ class OutlinedTextPainter extends DefaultTextWidgetRenderer {
     }
 
     OutlinedTextPainter(int param0) {
-        this(ug.field_e, param0);
+        this(LoginTimingState.field_e, param0);
     }
 
     final static void renderStartupLogoGlow(byte param0) {

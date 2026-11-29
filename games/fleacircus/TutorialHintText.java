@@ -8,7 +8,7 @@ final class TutorialHintText {
     static String[] field_a;
 
     final static IndexedSprite takeFirstDecodedIndexedSprite(int param0) {
-        IndexedSprite var1 = new IndexedSprite(DefaultTextWidgetRenderer.field_e, ArchiveSourceManager.field_k, BeveledMenuButton.field_I[0], b.field_b[0], NameSuggestionsPanel.field_H[0], ob.field_a[0], ArchiveLoadProgress.field_d[0], MouseInputHandler.field_d);
+        IndexedSprite var1 = new IndexedSprite(DefaultTextWidgetRenderer.field_e, ArchiveSourceManager.field_k, BeveledMenuButton.field_I[0], PlayerDisplayNameState.field_b[0], NameSuggestionsPanel.field_H[0], EmailValidationError.field_a[0], ArchiveLoadProgress.field_d[0], MouseInputHandler.field_d);
         EditableTextField.clearDecodedSpriteSheetBuffers(-28210);
         int var2 = -70 / ((param0 - 76) / 39);
         return var1;

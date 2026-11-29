@@ -252,8 +252,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             AppletCanvasState.field_e.getParent().remove((java.awt.Component) ((Object) AppletCanvasState.field_e));
           }
           boolean decompiledFrameRemainder0 = true;
-          if (ug.field_b != null) {
-            var2 = ug.field_b;
+          if (LoginTimingState.field_b != null) {
+            var2 = LoginTimingState.field_b;
             decompiledFrameRemainder0 = (var5 != 0);
           }
           if (decompiledFrameRemainder0) {
@@ -281,7 +281,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
           AppletCanvasState.field_e = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) AppletCanvasState.field_e));
-          AppletCanvasState.field_e.setSize(ki.field_a, ContactEntry.field_nb);
+          AppletCanvasState.field_e.setSize(AwardListRequests.field_a, ContactEntry.field_nb);
           var3 = 81 % ((param0 - 53) / 56);
           AppletCanvasState.field_e.setVisible(true);
           if (var2 == WeightedCacheEntry.field_t) {
@@ -344,7 +344,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               ContactEntry.field_nb = param2;
               FriendNameIndex.field_c = param2;
               AlternateUsernameLoginCredentials.field_p = 0;
-              ki.field_a = param0;
+              AwardListRequests.field_a = param0;
               NanoFrameTimer.field_m = param0;
               ViewportSizingController.field_u = 0;
               GameAppletSupport.field_c = this;
@@ -501,10 +501,10 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (50 < fieldTemp$1) {
             NineSliceFrame.field_b = NineSliceFrame.field_b - 50;
             RichTextLayout.field_e = true;
-            AppletCanvasState.field_e.setSize(ki.field_a, ContactEntry.field_nb);
+            AppletCanvasState.field_e.setSize(AwardListRequests.field_a, ContactEntry.field_nb);
             AppletCanvasState.field_e.setVisible(true);
             if (WeightedCacheEntry.field_t != null &&
-              null == ug.field_b) {
+              null == LoginTimingState.field_b) {
               var6 = WeightedCacheEntry.field_t.getInsets();
               AppletCanvasState.field_e.setLocation(ViewportSizingController.field_u + var6.left, AlternateUsernameLoginCredentials.field_p + var6.top);
               if (fleas.field_A) {
@@ -618,7 +618,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
-                      if (ii.isDecimalInteger(12969, (CharSequence) ((Object) var4)) &&
+                      if (ClientErrorFormatting.isDecimalInteger(12969, (CharSequence) ((Object) var4)) &&
                         !(MenuSelectionInput.parseDecimalInt((CharSequence) ((Object) var4), -9816) >= 10)) {
                         this.showErrorPage(-6469, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
@@ -677,7 +677,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 AppletSettingsSupport.recordMaximumHeapMegabytes(8216);
                 this.recreateGameCanvas(116);
-                ArchiveProvider.field_b = RecentAwardUnlock.createComponentRasterBuffer((java.awt.Component) ((Object) AppletCanvasState.field_e), ki.field_a, ContactEntry.field_nb, 1024);
+                ArchiveProvider.field_b = RecentAwardUnlock.createComponentRasterBuffer((java.awt.Component) ((Object) AppletCanvasState.field_e), AwardListRequests.field_a, ContactEntry.field_nb, 1024);
                 this.initializeClient((byte) -14);
                 SpriteSheetDecoder.field_b = SecondaryNodeDeque.createFrameClock(0);
                 do {
@@ -867,8 +867,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (param0) {
             this.windowActivated((java.awt.event.WindowEvent) null);
           }
-          var4 = ub.field_c[TextFieldValidator.field_l];
-          ub.field_c[TextFieldValidator.field_l] = var2_long;
+          var4 = MembershipAssets.field_c[TextFieldValidator.field_l];
+          MembershipAssets.field_c[TextFieldValidator.field_l] = var2_long;
           TextFieldValidator.field_l = 31 & 1 + TextFieldValidator.field_l;
           if (var4 != 0L &&
             var2_long > var4) {

@@ -31,7 +31,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var6 = new LabeledWidgetContainer(20, param4, 120 + param3, 25, param1, false, 120, 3, ug.field_e, 16777215, param2);
+          var6 = new LabeledWidgetContainer(20, param4, 120 + param3, 25, param1, false, 120, 3, LoginTimingState.field_e, 16777215, param2);
           this.addChild((UiComponent) (var6), (byte) -85);
           var7 = new ValidationStatusIcon(((FieldValidatorProvider) ((Object) param1)).getFieldValidator((byte) 21));
           this.addChild((UiComponent) (var7), (byte) -29);
@@ -69,7 +69,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var6 = new LabeledWidgetContainer(20, param3, param1 + 120, 25, param4, false, 120, 3, ug.field_e, 16777215, param2);
+          var6 = new LabeledWidgetContainer(20, param3, param1 + 120, 25, param4, false, 120, 3, LoginTimingState.field_e, 16777215, param2);
           this.addChild((UiComponent) (var6), (byte) -66);
           if (param0 > -27) {
             this.field_R = (InteractiveWidget) null;
@@ -138,7 +138,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (var4 == AppletSettingsSupport.field_b) {
             return false;
           }
-          if (var4 != uk.field_b) {
+          if (var4 != AppletCookieSupport.field_b) {
             return true;
           }
           return false;
@@ -270,7 +270,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             decompiledCaughtException = decompiledCaughtParameter0;
             numberFormatException = (NumberFormatException) (Object) decompiledCaughtException;
           }
-          stackIn_10_0 = PasswordValidator.a(this.field_K.field_i, var2_int, this.field_F.field_i, this.field_T.field_G, this, -122, this.field_U.field_i);
+          stackIn_10_0 = PasswordValidator.beginAccountCreation(this.field_K.field_i, var2_int, this.field_F.field_i, this.field_T.field_G, this, -122, this.field_U.field_i);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
           decompiledCaughtException = decompiledCaughtParameter1;
@@ -294,7 +294,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String stackIn_17_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var8 = new LabeledWidgetContainer(20, param2, param6 + 120, 25, param0, false, 120, 3, ug.field_e, 16777215, param3);
+          var8 = new LabeledWidgetContainer(20, param2, param6 + 120, 25, param0, false, 120, 3, LoginTimingState.field_e, 16777215, param3);
           this.addChild((UiComponent) (var8), (byte) -42);
           if (param5 != -86) {
             stackIn_2_0 = 108;
@@ -523,7 +523,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
                         if (param2.field_h > 0 &&
                           null != param2.field_J) {
                           dupTemp$0 = param2.field_J[var8];
-                          ge.field_e[dupTemp$0] = ge.field_e[dupTemp$0] + 1;
+                          FleaHorizontalMotionState.field_e[dupTemp$0] = FleaHorizontalMotionState.field_e[dupTemp$0] + 1;
                         }
                         IntrusiveDeque.field_d = IntrusiveDeque.field_d + 1;
                         break;
@@ -544,9 +544,9 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             null != param2.field_J) {
             var8Lifetime1 = 0;
             var9Lifetime1 = 0;
-            while (!(var9Lifetime1 >= ge.field_e.length)) {
-              var10Lifetime1 = ge.field_e[var9Lifetime1];
-              ge.field_e[var9Lifetime1] = var8Lifetime1;
+            while (!(var9Lifetime1 >= FleaHorizontalMotionState.field_e.length)) {
+              var10Lifetime1 = FleaHorizontalMotionState.field_e[var9Lifetime1];
+              FleaHorizontalMotionState.field_e[var9Lifetime1] = var8Lifetime1;
               var8Lifetime1 = var8Lifetime1 + var10Lifetime1;
               var9Lifetime1++;
               if (var19 != 0) {
@@ -594,7 +594,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           this.field_K.field_m = TooltipState.field_c;
           this.field_U.field_m = ImageProducerRasterBuffer.field_i;
           this.field_H.field_m = CachedArchiveSource.field_v;
-          this.field_F.field_m = nc.field_c;
+          this.field_F.field_m = TypeDescriptorResolver.field_c;
           this.field_M.field_m = LevelSelectionArtwork.field_h;
           this.field_S.field_m = ViewportSizingController.field_k;
           this.field_T.field_m = ByteArrayPoolSupport.field_f;
@@ -618,8 +618,8 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           this.field_F.field_p = (ComponentLayout) ((Object) dupTemp$1);
           var2 = ModalDialog.substituteIndexedPlaceholders(MidiPcmStream.field_v, new String[]{this.getLinkOpenMarkup(11579568), this.getLinkCloseMarkup((byte) 49)}, true);
           var3 = 20;
-          var3 = var3 + this.addLabeledField(-61, 170, ff.field_a, var3, this.field_U);
-          var3 = var3 + (this.addLabeledFieldWithValidationMessage(this.field_H, 20, var3, b.field_c, "", (byte) -86, 170) + 5);
+          var3 = var3 + this.addLabeledField(-61, 170, EmailFieldResources.field_a, var3, this.field_U);
+          var3 = var3 + (this.addLabeledFieldWithValidationMessage(this.field_H, 20, var3, PlayerDisplayNameState.field_c, "", (byte) -86, 170) + 5);
           var3 = var3 + this.addLabeledField(-93, 170, LoginCredentials.field_g, var3, this.field_F);
           var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(MouseXState.field_c, ByteStorage.field_f, 170, var3, -19983, this.field_M) + 5);
           var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(LinkTextPainter.field_a, InteractiveWidget.field_J, 170, var3, -19983, this.field_K));
@@ -627,7 +627,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var4 = new LabeledWidgetContainer(46, var3, this.field_u - 90, 25, this.field_T, true, -120 + this.field_u, 5, AccountDialogState.field_c, 11579568, NoticeFrameSetup.field_a);
           this.addChild((UiComponent) (var4), (byte) -101);
           var3 = var3 + var4.field_j;
-          var5 = new DefaultTextWidgetRenderer(ug.field_e, 0, 0, 0, 0, 16777215, -1, 0, 0, ug.field_e.field_H, -1, 2147483647, true);
+          var5 = new DefaultTextWidgetRenderer(LoginTimingState.field_e, 0, 0, 0, 0, 16777215, -1, 0, 0, LoginTimingState.field_e.field_H, -1, 2147483647, true);
           this.field_J = new RichTextWidget(var2, var5);
           this.field_J.field_m = "";
           this.field_J.setHotspotTooltip(0, TextLineMetrics.field_f, 0);

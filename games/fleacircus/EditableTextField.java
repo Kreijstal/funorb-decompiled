@@ -48,8 +48,8 @@ class EditableTextField extends InteractiveWidget {
         }
         BeveledMenuButton.field_I = null;
         MouseInputHandler.field_d = null;
-        ob.field_a = null;
-        b.field_b = null;
+        EmailValidationError.field_a = null;
+        PlayerDisplayNameState.field_b = null;
     }
 
     final void drawWidget(int param0, int param1, boolean param2, int param3) {

@@ -14,20 +14,20 @@ final class GzipDecompressor {
         this(-1, 1000000, 1000000);
     }
 
-    final static int a(boolean param0, int param1, int param2, int param3) {
+    final static int pollGuestAccountDialog(boolean param0, int param1, int param2, int param3) {
         if (param2 != 10) {
-          GzipDecompressor.a(109);
+          GzipDecompressor.initializeAccountDialogHost(109);
           return ClientNoticeContent.pollAccountInterfaceInput(-122);
         }
         return ClientNoticeContent.pollAccountInterfaceInput(-122);
     }
 
-    final static void a(int param0) {
+    final static void initializeAccountDialogHost(int param0) {
         DisplayNameSelectionPanel.field_M = TextHotspotBounds.getDefaultWidgetTheme((byte) 105);
         AccountDialogState.field_a = new ModalDialogHost();
         WhirlpoolHasher.openLoginForm(true, true, 30);
         if (param0 >= -53) {
-          GzipDecompressor.a(true, 123, -100, 21);
+          GzipDecompressor.pollGuestAccountDialog(true, 123, -100, 21);
         }
     }
 

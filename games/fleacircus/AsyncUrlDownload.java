@@ -228,9 +228,9 @@ final class AsyncUrlDownload implements Runnable {
         }
         try {
           AccountRequestState.field_c = param2;
-          ge.field_h = param0;
+          FleaHorizontalMotionState.field_h = param0;
           FleaPositionState.field_b = param1;
-          ub.field_a = param4;
+          MembershipAssets.field_a = param4;
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "sk.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');
         }

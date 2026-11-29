@@ -16,7 +16,7 @@ class UsernameLoginCredentials extends LoginCredentials {
         return AccountServiceResult.field_i;
     }
 
-    final static void a(int param0, int param1) {
+    final static void writePendingDataQueryRequest(int param0, int param1) {
         BitPacketBuffer var2 = OutgoingPacketState.field_b;
         var2.writeCipheredByte(param0 + 8, param1);
         var2.writeByte(-11, 1);
@@ -58,7 +58,7 @@ class UsernameLoginCredentials extends LoginCredentials {
           for (var2_int = 0; 3 > var2_int; var2_int++) {
             ProgressMessageDialog.field_ob[var2_int] = 0;
           }
-          for (var2_intLifetime1 = 0; var2_intLifetime1 < qb.field_a; var2_intLifetime1++) {
+          for (var2_intLifetime1 = 0; var2_intLifetime1 < LevelProgressRequests.field_a; var2_intLifetime1++) {
             if (~param0.field_j == ~BeveledMenuButton.field_H[var2_intLifetime1].field_j) {
               dupTemp$3 = BeveledMenuButton.field_H[var2_intLifetime1].getChatHistoryCategory(0);
               ProgressMessageDialog.field_ob[dupTemp$3] = ProgressMessageDialog.field_ob[dupTemp$3] + 1;
@@ -70,7 +70,7 @@ class UsernameLoginCredentials extends LoginCredentials {
             field_h = (LoginProtocolState) null;
           }
           var2_intLifetime2 = 0;
-          for (var3 = 0; qb.field_a > var3; var3++) {
+          for (var3 = 0; LevelProgressRequests.field_a > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (param0.field_j == BeveledMenuButton.field_H[var3].field_j) {
               var4 = BeveledMenuButton.field_H[var3].getChatHistoryCategory(0);
@@ -85,9 +85,9 @@ class UsernameLoginCredentials extends LoginCredentials {
               BeveledMenuButton.field_H[incrementValue$2] = BeveledMenuButton.field_H[var3];
             }
           }
-          qb.field_a = var2_intLifetime2;
-          fieldTemp$1 = qb.field_a;
-          qb.field_a = qb.field_a + 1;
+          LevelProgressRequests.field_a = var2_intLifetime2;
+          fieldTemp$1 = LevelProgressRequests.field_a;
+          LevelProgressRequests.field_a = LevelProgressRequests.field_a + 1;
           BeveledMenuButton.field_H[fieldTemp$1] = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

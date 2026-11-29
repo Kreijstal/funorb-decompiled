@@ -64,13 +64,13 @@ final class PendingBinarySubmission extends IntrusiveNode {
         AccountNameAvailabilityValidator.refreshLevelSelectionEntries(-6359);
     }
 
-    final static ob rejectNumericEmailDomainLabel(String param0, int param1) {
+    final static EmailValidationError rejectNumericEmailDomainLabel(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
-        ob stackIn_11_0 = null;
+        EmailValidationError stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;

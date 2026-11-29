@@ -13,7 +13,7 @@ final class SpriteToggleButton extends MenuControl {
     static int[] field_u;
     BitmapFont field_x;
 
-    final static int e(int param0) {
+    final static int getStartupAudioBufferMillis(int param0) {
         if (param0 != 24089) {
           return 10;
         }

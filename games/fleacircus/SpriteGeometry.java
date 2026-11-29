@@ -27,14 +27,14 @@ abstract class SpriteGeometry extends DualLinkNode {
         return OutgoingPacketState.buildBeveledNineSliceFrame(param3, 3, param2 + 7558, 1, 1, param4, param1, 1, param0);
     }
 
-    final static String f(int param0) {
+    final static String readIncomingPacketString(int param0) {
         if (param0 != -15040) {
           return (String) null;
         }
         return AccountRequestState.field_a.readString(param0 + 15040);
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void completeAccountNameCheck(boolean param0, int param1) {
         AwtRasterBuffer.field_c.complete(param0, 10518);
         if (param1 <= 43) {
           SpriteGeometry.buildStandardBeveledFrame(19, 19, 119, 12, 2);

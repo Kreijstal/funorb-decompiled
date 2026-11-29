@@ -181,8 +181,8 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
           MenuSelectionInput.field_c = WeightedLruCache.field_a;
           WeightedLruCache.field_a = false;
           ProxySocketConnector.field_r = CheckboxWidget.field_O;
-          pb.field_d = ClientNoticeContent.field_b;
-          ob.field_e = CrossfadingMidiPcmStream.field_s;
+          GameAudioResources.field_d = ClientNoticeContent.field_b;
+          EmailValidationError.field_e = CrossfadingMidiPcmStream.field_s;
           CheckboxWidget.field_O = 0;
         }
         if (param0 != 28003) {
@@ -319,7 +319,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         try {
           if (AwtRasterBuffer.field_c.isComplete(-48) &&
             !param0.equals(AwtRasterBuffer.field_c.getCheckedName(param1 - 16954))) {
-            AwtRasterBuffer.field_c = DraggableWidgetContainer.a((byte) 68, param0);
+            AwtRasterBuffer.field_c = DraggableWidgetContainer.createAccountNameValidationResult((byte) 68, param0);
           }
           if (param1 != -1) {
             var3 = (PlatformTaskDispatcher) null;

@@ -36,7 +36,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var10 = new LabeledWidgetContainer(20, param2, 120 + param4, 25, param6, false, 120, 3, ug.field_e, 16777215, param1);
+          var10 = new LabeledWidgetContainer(20, param2, 120 + param4, 25, param6, false, 120, 3, LoginTimingState.field_e, 16777215, param1);
           this.addChild((UiComponent) (var10), (byte) -107);
           if (param3 != 109) {
             stackIn_2_0 = 12;
@@ -111,7 +111,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (ComponentLayout) null);
         this.field_I = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(AccountDialogState.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, ug.field_e.field_H, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(AccountDialogState.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, LoginTimingState.field_e.field_H, -1, 2147483647, true);
         UiComponent var2 = new UiComponent(GameMenuController.field_c, var1, (WidgetEventListener) null);
         this.field_J = new InteractiveWidget(DefaultTextWidgetRenderer.field_g, (WidgetEventListener) null);
         this.field_L = new InteractiveWidget(MouseXState.field_d, (WidgetEventListener) null);
@@ -163,7 +163,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             this.submitDisplayName(115);
           }
           if (this.field_L == param4) {
-            NodeHashTableIterator.a((byte) -121);
+            NodeHashTableIterator.showEmptyLoginForm((byte) -121);
             return;
           }
           if (this.field_J != param4) {

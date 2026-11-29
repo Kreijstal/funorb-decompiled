@@ -46,7 +46,7 @@ final class LevelBackgroundSprites {
         SoftwareRasterizer.restoreClip(TriangleMesh.field_R);
     }
 
-    final static boolean a(int param0) {
+    final static boolean isClientReadyForGameplay(int param0) {
         int var1 = -65 % ((-26 - param0) / 59);
         if (HighscoreSubmission.field_t < 10) {
           return false;

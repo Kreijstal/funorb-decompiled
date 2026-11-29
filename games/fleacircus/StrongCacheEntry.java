@@ -60,7 +60,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
           }
           var4 = var15.readUnsignedByte(false);
           if (var4 != 0) {
-            SocketConnector.field_c[0] = b.field_e;
+            SocketConnector.field_c[0] = PlayerDisplayNameState.field_e;
             var5 = var3.field_j;
             for (var6_int = 1; var4 > var6_int; var6_int++) {
               SocketConnector.field_c[var6_int] = var13.readString(0);
@@ -83,12 +83,12 @@ final class StrongCacheEntry extends WeightedCacheEntry {
             while (var8 > var9) {
               var11 = PasswordTextPainter.field_y[var9];
               var6[0][var10] = SocketConnector.field_c[var11];
-              var19[0][var10 * 4] = jl.field_b[var11];
-              var19[0][1 + var10 * 4] = kk.field_b[var11];
+              var19[0][var10 * 4] = RankingScoreColumn.field_b[var11];
+              var19[0][1 + var10 * 4] = RankingRatioNumeratorColumn.field_b[var11];
               var19[0][4 * var10 + 2] = RankingRequest.field_q[var11];
               var19[0][4 * var10 + 3] = PendingControlRequest.field_i[var11];
               if (SoundCache.matchesLocalDisplayName(SocketConnector.field_c[var11], (byte) 7) &&
-                kk.field_b[var11] + RankingRequest.field_q[var11] + PendingControlRequest.field_i[var11] == 0) {
+                RankingRatioNumeratorColumn.field_b[var11] + RankingRequest.field_q[var11] + PendingControlRequest.field_i[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -101,12 +101,12 @@ final class StrongCacheEntry extends WeightedCacheEntry {
             while (var9Lifetime1 < var8) {
               var11Lifetime1 = PasswordTextPainter.field_y[var5 + var9Lifetime1];
               var6[1][var14] = SocketConnector.field_c[var11Lifetime1];
-              var19[1][var14 * 4] = jl.field_b[var11Lifetime1];
-              var19[1][var14 * 4 + 1] = kk.field_b[var11Lifetime1];
+              var19[1][var14 * 4] = RankingScoreColumn.field_b[var11Lifetime1];
+              var19[1][var14 * 4 + 1] = RankingRatioNumeratorColumn.field_b[var11Lifetime1];
               var19[1][4 * var14 + 2] = RankingRequest.field_q[var11Lifetime1];
               var19[1][3 + 4 * var14] = PendingControlRequest.field_i[var11Lifetime1];
               if (SoundCache.matchesLocalDisplayName(SocketConnector.field_c[var11Lifetime1], (byte) 7) &&
-                0 == PendingControlRequest.field_i[var11Lifetime1] + (RankingRequest.field_q[var11Lifetime1] + kk.field_b[var11Lifetime1])) {
+                0 == PendingControlRequest.field_i[var11Lifetime1] + (RankingRequest.field_q[var11Lifetime1] + RankingRatioNumeratorColumn.field_b[var11Lifetime1])) {
                 var6[1][var14] = null;
                 var14--;
               }

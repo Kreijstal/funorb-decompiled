@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class u {
+final class StartupAudioTiming {
     static LoginProtocolState field_b;
     static int field_a;
     private static String field_z;

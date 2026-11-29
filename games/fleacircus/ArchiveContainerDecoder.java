@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qi {
+final class ArchiveContainerDecoder {
     static QuickChatParameterType field_b;
     static String field_d;
     static String field_e;
@@ -9,7 +9,7 @@ final class qi {
     static int field_f;
     static String field_a;
 
-    final static void a(java.math.BigInteger param0, int param1, int param2, byte[] param3, PacketBuffer param4, java.math.BigInteger param5, byte param6) {
+    final static void writeLoginEncryptionBlock(java.math.BigInteger param0, int param1, int param2, byte[] param3, PacketBuffer param4, java.math.BigInteger param5, byte param6) {
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -135,7 +135,7 @@ final class qi {
         try {
           if (param1 != -22518) {
             var9 = (byte[]) null;
-            qi.decompressArchiveContainer((byte[]) null, -34);
+            ArchiveContainerDecoder.decompressArchiveContainer((byte[]) null, -34);
           }
           var10 = new PacketBuffer(param0);
           var3 = var10.readUnsignedByte(false);

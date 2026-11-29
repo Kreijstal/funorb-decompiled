@@ -74,7 +74,7 @@ final class HighscoreSubmission extends IntrusiveNode {
           var3_int = param2.length();
           if (1 <= var3_int &&
             var3_int <= 12) {
-            var4 = uk.normalizeAccountName(12, param2);
+            var4 = AppletCookieSupport.normalizeAccountName(12, param2);
             if (var4 != null &&
               1 <= var4.length()) {
               if (TextFieldValidator.isAccountNameSeparator(var4.charAt(0), -108)) {

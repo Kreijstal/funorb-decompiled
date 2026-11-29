@@ -67,7 +67,7 @@ final class NoticeActionState {
         field_c = null;
     }
 
-    final static void a(int param0, String[] param1) {
+    final static void publishAccountNameSuggestions(int param0, String[] param1) {
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;

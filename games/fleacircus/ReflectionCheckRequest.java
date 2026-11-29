@@ -35,7 +35,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
           MenuSelectionInput.field_f = 0;
           var1_int = 61 % ((param0 + 43) / 47);
           DiskArchiveRequest.field_z = 0;
-          qi.field_f = 0;
+          ArchiveContainerDecoder.field_f = 0;
           RecentAwardUnlock.field_i = 0;
           DualLinkNode.field_o = 0;
           PasswordValidator.field_q = 0;
@@ -71,10 +71,10 @@ final class ReflectionCheckRequest extends IntrusiveNode {
               if (var4 == 14 ||
                 var4 == 28) {
                 Bzip2State.registerAnimatedLevelTile(var3, 126, 28, var2, 14);
-                SpriteToggleButton.field_u[qi.field_f] = var2;
-                kk.field_a[qi.field_f] = var3;
-                LinkTextPainter.field_i[qi.field_f] = 0;
-                qi.field_f = qi.field_f + 1;
+                SpriteToggleButton.field_u[ArchiveContainerDecoder.field_f] = var2;
+                RankingRatioNumeratorColumn.field_a[ArchiveContainerDecoder.field_f] = var3;
+                LinkTextPainter.field_i[ArchiveContainerDecoder.field_f] = 0;
+                ArchiveContainerDecoder.field_f = ArchiveContainerDecoder.field_f + 1;
               }
               if (16 == var4 ||
                 var4 == 29) {

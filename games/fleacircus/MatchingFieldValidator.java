@@ -31,7 +31,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             if (var3 != null) {
               if (var3.getValidationStatus(false) == SocketConnector.field_b &&
                 !param1.equals(this.field_n.field_i)) {
-                stackIn_5_0 = al.field_c;
+                stackIn_5_0 = PendingControlRequestState.field_c;
                 return stackIn_5_0;
               }
               stackIn_7_0 = var3.getValidationMessage(126);
@@ -39,7 +39,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             }
           }
           if (!param1.equals(this.field_n.field_i)) {
-            stackIn_11_0 = al.field_c;
+            stackIn_11_0 = PendingControlRequestState.field_c;
             return stackIn_11_0;
           }
           var3_int = -127 / ((24 - param0) / 46);

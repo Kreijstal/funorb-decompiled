@@ -162,7 +162,7 @@ final class MarkerSliderPainter implements ComponentLayout {
             }
             var5_ref = FullscreenFocusCanvas.findIgnoredContactByName(var4_ref_String, (byte) -47);
             var6_ref = var1.readString(0);
-            var7_ref = uk.normalizeAccountName(-109, (CharSequence) ((Object) var4_ref_String));
+            var7_ref = AppletCookieSupport.normalizeAccountName(-109, (CharSequence) ((Object) var4_ref_String));
             if (null == var7_ref) {
               var7_ref = var4_ref_String;
             }
@@ -178,7 +178,7 @@ final class MarkerSliderPainter implements ComponentLayout {
               fieldTemp$1 = NameSuggestionsPanel.field_I;
               NameSuggestionsPanel.field_I = NameSuggestionsPanel.field_I + 1;
               var5_ref.field_mb = fieldTemp$1;
-              cl.field_e.addLast(false, var5_ref);
+              AwardServiceSupport.field_e.addLast(false, var5_ref);
             }
             var5_ref.field_jb = var4_ref_String;
             return;
@@ -208,7 +208,7 @@ final class MarkerSliderPainter implements ComponentLayout {
             var3 = var1.readString(0);
             LoginPanel.field_F = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(false);
-            LoginPanel.a(18398, var4);
+            LoginPanel.applyPackedChatModeSettings(18398, var4);
             return;
           }
           if (null == FriendNameIndex.field_b) {
@@ -225,12 +225,12 @@ final class MarkerSliderPainter implements ComponentLayout {
           if (var6 == null) {
             var6 = AlternateUsernameLoginCredentials.findFriendByName((byte) -126, var5);
             if (null != var6) {
-              FriendNameIndex.field_b.put(var6, -1, (long)uk.normalizeAccountName(-127, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
+              FriendNameIndex.field_b.put(var6, -1, (long)AppletCookieSupport.normalizeAccountName(-127, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
             }
           }
           if (null == var6) {
             var6 = new ContactEntry();
-            FriendNameIndex.field_b.put(var6, -1, (long)uk.normalizeAccountName(41, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
+            FriendNameIndex.field_b.put(var6, -1, (long)AppletCookieSupport.normalizeAccountName(41, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
             fieldTemp$0 = Bzip2State.field_A;
             Bzip2State.field_A = Bzip2State.field_A + 1;
             var6.field_mb = fieldTemp$0;

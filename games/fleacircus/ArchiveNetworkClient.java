@@ -25,11 +25,11 @@ abstract class ArchiveNetworkClient {
 
     abstract void close(int param0);
 
-    final static void a(int param0, String param1) {
+    final static void discardCountryListResponse(int param0, String param1) {
         try {
           if (param0 != 61) {
             String var3 = (String) null;
-            ArchiveNetworkClient.a(86, (String) null);
+            ArchiveNetworkClient.discardCountryListResponse(86, (String) null);
           }
         } catch (RuntimeException runtimeException) {
           throw GameAppletSupport.wrapClientException((Throwable) ((Object) runtimeException), "w.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

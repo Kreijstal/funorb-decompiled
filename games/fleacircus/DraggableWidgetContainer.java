@@ -174,7 +174,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static AccountNameCheck a(byte param0, String param1) {
+    final static AccountNameCheck createAccountNameValidationResult(byte param0, String param1) {
         RuntimeException var2 = null;
         AccountNameCheck stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

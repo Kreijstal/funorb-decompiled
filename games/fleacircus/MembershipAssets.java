@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ub {
+final class MembershipAssets {
     static ResourceArchive field_b;
     static NineSliceFrame field_a;
     static long[] field_c;
@@ -20,7 +20,7 @@ final class ub {
           var4 = param2.getFlatFile(param0, 0);
           var3 = var4;
           if (param1 > -84) {
-            ub.clearStaticReferences(82);
+            MembershipAssets.clearStaticReferences(82);
           }
           if (var4 != null) {
             stackIn_6_0 = new MusicPatch(var4);

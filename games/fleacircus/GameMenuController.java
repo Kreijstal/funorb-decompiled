@@ -141,12 +141,12 @@ final class GameMenuController {
                 }
                 if (((MenuControl.field_p != null)) &&
                   ((var7 == -1))) {
-                  var3.drawString(b.field_e, 180, var8, 16711680, -1);
+                  var3.drawString(PlayerDisplayNameState.field_e, 180, var8, 16711680, -1);
                   var3.drawRightAligned(Integer.toString(MenuControl.field_b), 500, var8, 16711680, -1);
                 }
                 break regionExit1;
               }
-              var2 = qi.field_e;
+              var2 = ArchiveContainerDecoder.field_e;
             }
           } else {
             var2 = HighscoreSubmission.field_n;
@@ -158,7 +158,7 @@ final class GameMenuController {
           this.drawHighscores(73);
         }
         if (!DiskArchiveRequest.isOfflineMode((byte) 32)) {
-          AccountNameCheck.field_d.drawParagraph(qi.field_a, 195, -31 + AwardListRequest.field_j[2], 250, 100, 0, -1, 1, 0, AccountNameCheck.field_d.field_N);
+          AccountNameCheck.field_d.drawParagraph(ArchiveContainerDecoder.field_a, 195, -31 + AwardListRequest.field_j[2], 250, 100, 0, -1, 1, 0, AccountNameCheck.field_d.field_N);
         } else {
           var3.drawParagraph(KeyboardSnapshotSupport.field_b, 190, AwardListRequest.field_j[2] - 120, 260, 100, 0, -1, 1, 0, var3.field_N);
         }
@@ -186,11 +186,11 @@ final class GameMenuController {
         int discarded$0 = 0;
         int var3;
         var3 = fleas.field_A ? 1 : 0;
-        for (var2 = 0; b.field_d.length > var2; var2++) {
-          dupTemp$1 = b.field_d[var2] + (2 + var2);
-          b.field_d[var2] = dupTemp$1;
+        for (var2 = 0; PlayerDisplayNameState.field_d.length > var2; var2++) {
+          dupTemp$1 = PlayerDisplayNameState.field_d[var2] + (2 + var2);
+          PlayerDisplayNameState.field_d[var2] = dupTemp$1;
           if (dupTemp$1 > 640) {
-            b.field_d[var2] = -400;
+            PlayerDisplayNameState.field_d[var2] = -400;
             ContextualRuntimeException.field_g[var2] = ValidationStatusIcon.field_O[this.pickUnusedMenuSpriteIndex(param0 + 399)];
           }
           dupTemp$2 = ByteStorage.field_h[var2] - (2 + var2);
@@ -226,7 +226,7 @@ final class GameMenuController {
         int discarded$0 = 0;
         int var2 = 150;
         MatchingFieldValidator.field_p.drawWaveText(HighscoreSubmission.field_u[0], 320, var2 + 2 * MatchingFieldValidator.field_p.field_N, 0, -1, PacketBuffer.field_j / 3);
-        MatchingFieldValidator.field_p.drawWaveText(DiskArchiveRequest.isOfflineMode((byte) 111) ? nc.field_b : HighscoreSubmission.field_u[1], 320, var2 + (int)((double)MatchingFieldValidator.field_p.field_N * 3.5), 0, -1, PacketBuffer.field_j / 3);
+        MatchingFieldValidator.field_p.drawWaveText(DiskArchiveRequest.isOfflineMode((byte) 111) ? TypeDescriptorResolver.field_b : HighscoreSubmission.field_u[1], 320, var2 + (int)((double)MatchingFieldValidator.field_p.field_N * 3.5), 0, -1, PacketBuffer.field_j / 3);
         ResizableModalDialog.field_P.draw((640 - ResizableModalDialog.field_P.field_w) / 2, var2 + MatchingFieldValidator.field_p.field_N * 4);
         MatchingFieldValidator.field_p.drawCentred(SocketConnector.field_h + MenuControl.field_b, 320, 200 + var2, 0, -1);
         AccountRegistrationPanel.field_L.updateFireworkBursts(50, 100, 0, -4575, 380);
@@ -275,7 +275,7 @@ final class GameMenuController {
             stackIn_16_0 = 1;
           }
           var7 = stackIn_16_0;
-          var8 = vi.getGuestProgressSummary(param0 ^ -2780, var6 != 0, var5 != 0, var7 != 0);
+          var8 = GuestProgressText.getGuestProgressSummary(param0 ^ -2780, var6 != 0, var5 != 0, var7 != 0);
           if (var8 == null) {
             var8 = "";
           }
@@ -284,7 +284,7 @@ final class GameMenuController {
           var10.drawCentred(PendingGameDataQuery.getGuestProgressActionLabel(var6 != 0, -121, var7 != 0, var5 != 0), 320, 90 + (var3 + 3 * var4 + 10), 0, -1);
           var10.drawParagraph(FullscreenStatusDialog.getGuestProgressSignInPrompt(param0 - 2634, var6 != 0, var7 != 0, var5 != 0), 160, 90 + var4 * 4 + (var3 + 10), 320, 100, 0, -1, 1, 0, var10.field_N);
         } else {
-          var10.drawCentred(nc.field_b, 320, 240, 0, -1);
+          var10.drawCentred(TypeDescriptorResolver.field_b, 320, 240, 0, -1);
           AccountRegistrationPanel.field_L.updateFireworkBursts(50, 100, 0, param0 - 7333, 380);
           ClientNoticeContent.field_a.updateFireworkBursts(50, 100, 0, param0 ^ -6937, 380);
           GzipDecompressor.field_b.updateFireworkBursts(50, 100, 0, -4575, 380);
@@ -420,7 +420,7 @@ final class GameMenuController {
           var11 = 200;
           var11 += 60;
           StripedProgressWidget.field_Q.drawParagraph(NameSuggestionsPanel.field_J[var8], 100, var11, 320, 100, 0, -1, 0, 0, StripedProgressWidget.field_Q.field_N - 7);
-          var12 = ii.field_a + 100 * ArchiveIndex.field_c[var8];
+          var12 = ClientErrorFormatting.field_a + 100 * ArchiveIndex.field_c[var8];
           var4Lifetime1 = 100;
           var15.drawString(var12, 100, AwardListRequest.field_j[4] - (int)((double)var15.field_N * 1.5), 0, -1);
           var11 = var11 + var9Lifetime2;
@@ -443,7 +443,7 @@ final class GameMenuController {
             ((RgbSprite) (Object) stackIn_70_0).draw(420, 252);
           }
         } else {
-          var15.drawParagraph(al.field_d, 165, 200, 310, 100, 0, -1, 1, 0, var15.field_N);
+          var15.drawParagraph(PendingControlRequestState.field_d, 165, 200, 310, 100, 0, -1, 1, 0, var15.field_N);
           if (DiskArchiveRequest.isOfflineMode((byte) 90)) {
             var15.drawParagraph(KeyboardSnapshotSupport.field_b, 165, 280, 310, 100, 0, -1, 1, 0, var15.field_N);
           }
@@ -465,9 +465,9 @@ final class GameMenuController {
         var5 = fleas.field_A ? 1 : 0;
         ResourceArchive.field_c.field_a = 100;
         if (this.field_i != 1) {
-          qi.field_c.drawOpaque(0, 0);
+          ArchiveContainerDecoder.field_c.drawOpaque(0, 0);
           for (var2_int = 0; var2_int < ContextualRuntimeException.field_g.length; var2_int++) {
-            ContextualRuntimeException.field_g[var2_int].draw(b.field_d[var2_int], 200 + var2_int * 5);
+            ContextualRuntimeException.field_g[var2_int].draw(PlayerDisplayNameState.field_d[var2_int], 200 + var2_int * 5);
             AccountCreationResultPanel.field_tb[var2_int].drawFlippedHorizontal(ByteStorage.field_h[var2_int], 200 + 5 * var2_int);
           }
         } else {
@@ -874,7 +874,7 @@ final class GameMenuController {
                               ClientMusicAndChatSupport.setMusicVolume(-99, 256);
                             }
                             if (this.field_b.isLeftPressed(96)) {
-                              nc.decreaseMusicVolume((byte) -102);
+                              TypeDescriptorResolver.decreaseMusicVolume((byte) -102);
                             }
                             if (this.field_b.isRightPressed(-23670)) {
                               DualLinkNode.increaseMusicVolume((byte) 93);
@@ -1156,7 +1156,7 @@ final class GameMenuController {
         this.advanceScrollingMenuSprites(-400);
         if (this.field_i == 7) {
           stackIn_4_0 = 26;
-          stackIn_5_1 = (HighscorePlayerEntry.a((byte) 78)) ? false : true;
+          stackIn_5_1 = (HighscorePlayerEntry.requestConnectionAndCheckReady((byte) 78)) ? false : true;
           var2 = TriangleMesh.updateMembershipSlides(stackIn_4_0, stackIn_5_1);
           if (var2 == 3) {
             if (null != ResourceArchive.field_p) {
@@ -1226,7 +1226,7 @@ final class GameMenuController {
           }
           PendingBinarySubmission.switchMenuScreen(ImageProducerRasterBuffer.field_m, false, 126);
         }
-        this.field_b.updatePointerSelection(112, this.findMenuOptionAt(pb.field_d, ob.field_e, (byte) 41), this.findMenuOptionAt(WeightedLruCache.field_f, LoginCredentials.field_b, (byte) 103));
+        this.field_b.updatePointerSelection(112, this.findMenuOptionAt(GameAudioResources.field_d, EmailValidationError.field_e, (byte) 41), this.findMenuOptionAt(WeightedLruCache.field_f, LoginCredentials.field_b, (byte) 103));
         if (param0 != 26) {
           this.drawMenuPreviewSprite(-77, 70);
         }
@@ -1234,8 +1234,8 @@ final class GameMenuController {
           this.handleMenuOptionInput(true, (byte) -99, this.field_b.field_k);
         }
         if (ProxySocketConnector.field_r != 0) {
-          this.field_g = pb.field_d;
-          this.field_e = ob.field_e;
+          this.field_g = GameAudioResources.field_d;
+          this.field_e = EmailValidationError.field_e;
         }
     }
 
@@ -1384,7 +1384,7 @@ final class GameMenuController {
           boolean decompiledFrameRemainder0 = true;
           if (SocketArchiveNetworkClient.field_s == 1) {
             QuickChatPhraseDefinition.field_t[2].draw(105, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][1] - 2);
-            MidiNoteMask.a(AgeValidator.field_s[SocketArchiveNetworkClient.field_s][1] + 2, 0, 109, var4);
+            MidiNoteMask.drawClippedSpriteFrame(AgeValidator.field_s[SocketArchiveNetworkClient.field_s][1] + 2, 0, 109, var4);
             QuickChatPhraseDefinition.field_t[3].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][2] + 1);
             QuickChatPhraseDefinition.field_t[4].draw(116, 1 + AgeValidator.field_s[SocketArchiveNetworkClient.field_s][2]);
             for (var5 = 4; var5 <= 6; var5++) {
@@ -1396,7 +1396,7 @@ final class GameMenuController {
             if (2 == SocketArchiveNetworkClient.field_s) {
               QuickChatPhraseDefinition.field_t[1].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][1] + 3);
               QuickChatPhraseDefinition.field_t[2].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][2] + 3);
-              MidiNoteMask.a(AgeValidator.field_s[SocketArchiveNetworkClient.field_s][2] + 7, 0, 99, var4);
+              MidiNoteMask.drawClippedSpriteFrame(AgeValidator.field_s[SocketArchiveNetworkClient.field_s][2] + 7, 0, 99, var4);
               QuickChatPhraseDefinition.field_t[3].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][3] + 3);
               QuickChatPhraseDefinition.field_t[11].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][4] + 12);
               QuickChatPhraseDefinition.field_t[5].draw(95, 3 + AgeValidator.field_s[SocketArchiveNetworkClient.field_s][4]);

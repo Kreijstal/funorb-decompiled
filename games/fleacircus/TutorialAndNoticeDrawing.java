@@ -27,7 +27,7 @@ final class TutorialAndNoticeDrawing {
             stackIn_5_0 = (PalettedBitmapFont) null;
             return stackIn_5_0;
           }
-          var2 = new PalettedBitmapFont(param1, BeveledMenuButton.field_I, b.field_b, NameSuggestionsPanel.field_H, ob.field_a, MouseInputHandler.field_d, ArchiveLoadProgress.field_d);
+          var2 = new PalettedBitmapFont(param1, BeveledMenuButton.field_I, PlayerDisplayNameState.field_b, NameSuggestionsPanel.field_H, EmailValidationError.field_a, MouseInputHandler.field_d, ArchiveLoadProgress.field_d);
           EditableTextField.clearDecodedSpriteSheetBuffers(-28210);
           stackIn_7_0 = var2;
           return stackIn_7_0;
@@ -357,7 +357,7 @@ final class TutorialAndNoticeDrawing {
 
     final static void configureOverlayFontsAndLayout(int param0, int param1, BitmapFont param2, BitmapFont param3) {
         try {
-          pb.field_e = param3;
+          GameAudioResources.field_e = param3;
           if (param0 != -5237) {
             field_b = -126;
           }
