@@ -48,11 +48,11 @@ final class PcmOutputWorker implements Runnable {
           int var1_int = 0;
           IOException var1 = null;
           PacketBuffer var2 = null;
-          if (LoginAndLeaderboardMenuState.field_b.field_p >= 4) {
-            if (-1 == LoginAndLeaderboardMenuState.field_b.field_d) {
+          if (SecondaryNodeQueueWithCursor.field_b.field_p >= 4) {
+            if (-1 == SecondaryNodeQueueWithCursor.field_b.field_d) {
               return 3;
             }
-            if (LoginAndLeaderboardMenuState.field_b.field_d != -2) {
+            if (SecondaryNodeQueueWithCursor.field_b.field_d != -2) {
               return 1;
             }
             return 4;
@@ -103,7 +103,7 @@ final class PcmOutputWorker implements Runnable {
               stackIn_38_0 = -1;
               return stackIn_38_0;
             }
-            LoginAndLeaderboardMenuState.field_b.attachSocket(AccountCreationResultPanel.field_sb, 65, SecondaryNodeDeque.field_g);
+            SecondaryNodeQueueWithCursor.field_b.attachSocket(AccountCreationResultPanel.field_sb, 65, SecondaryNodeDeque.field_g);
             KeyboardInput.field_a = 0;
             AccountTextComparisonAndLayout.field_d = null;
             AccountCreationResultPanel.field_sb = null;

@@ -84,12 +84,12 @@ final class RegistrationAndArchiveErrorText {
     }
 
     final static void a(int param0) {
-        LoginAndLeaderboardMenuState.field_b.field_p = 0;
+        SecondaryNodeQueueWithCursor.field_b.field_p = 0;
         if (param0 != -30294) {
           java.applet.Applet var2 = (java.applet.Applet) null;
           RegistrationAndArchiveErrorText.writeAppletSettingsCookie((String) null, -127, (java.applet.Applet) null);
         }
-        LoginAndLeaderboardMenuState.field_b.field_d = 0;
+        SecondaryNodeQueueWithCursor.field_b.field_d = 0;
     }
 
     public static void clearStaticReferences(int param0) {

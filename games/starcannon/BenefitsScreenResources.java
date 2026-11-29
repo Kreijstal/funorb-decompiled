@@ -104,8 +104,8 @@ final class BenefitsScreenResources {
               LoginCredentials.a(0, 0, 3, ValidationStatusWidget.field_I[var7].field_v, false, 1, ValidationStatusWidget.field_I[var7], ValidationStatusWidget.field_I[var7].field_u);
             }
             ReflectionCheckRequest.field_t = null;
-            LoginAndLeaderboardMenuState.field_a = PendingHighscoreSubmission.field_f.copy();
-            LoginAndLeaderboardMenuState.field_a.bindAsRenderTarget();
+            SecondaryNodeQueueWithCursor.field_a = PendingHighscoreSubmission.field_f.copy();
+            SecondaryNodeQueueWithCursor.field_a.bindAsRenderTarget();
             ReflectionReplyAndUiResources.a(0, SoftwareRasterizer.field_j, 2 * SoftwareRasterizer.field_f / 3, 0, 64, true);
             SoftwareRasterizer.setRasterBuffer(var28, var2, var3);
             SoftwareRasterizer.restoreClip(GameTitleAndFullscreenText.field_b);
@@ -191,7 +191,7 @@ final class BenefitsScreenResources {
             var3Lifetime2 = SoftwareRasterizer.field_f;
             SoftwareRasterizer.saveClip(GameTitleAndFullscreenText.field_b);
             var16 = new Sprite(412, 43);
-            var17 = ChatRecordAndNameSuggestionText.substituteIndexedPlaceholders(LoginAndLeaderboardMenuState.field_f, -115, new String[]{ArchiveRequest.field_q});
+            var17 = ChatRecordAndNameSuggestionText.substituteIndexedPlaceholders(SecondaryNodeQueueWithCursor.field_f, -115, new String[]{ArchiveRequest.field_q});
             ArchiveRequest.field_q = null;
             var16.bindAsRenderTarget();
             QuickChatHelpAndProjection.field_d.drawParagraph(var17, 3, 3, var16.field_u - 6, var16.field_v - 6, 16777215, -1, 0, 1, QuickChatHelpAndProjection.field_d.field_q + QuickChatHelpAndProjection.field_d.field_p);
@@ -239,7 +239,7 @@ final class BenefitsScreenResources {
             PasswordHintAndPopupResources.field_a.draw(231, 390);
             var2_ref_hl = PendingHighscoreSubmission.field_f;
             if (0 == EventQueueAndGameDataSupport.field_a.field_k) {
-              var2_ref_hl = LoginAndLeaderboardMenuState.field_a;
+              var2_ref_hl = SecondaryNodeQueueWithCursor.field_a;
             }
             var2_ref_hl.draw(0, 0);
             stackIn_48_0 = 40;

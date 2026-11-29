@@ -117,7 +117,7 @@ final class MenuScreen {
         var6 = 480;
         var7 = 0;
         var8 = 0;
-        while (var8 < LoginAndLeaderboardMenuState.field_c[this.field_f].length) {
+        while (var8 < SecondaryNodeQueueWithCursor.field_c[this.field_f].length) {
           var9 = this.getMenuItemRight(true, var8);
           stackIn_22_0 = ~var4Lifetime1;
           stackIn_22_1 = ~var9;
@@ -152,7 +152,7 @@ final class MenuScreen {
                 if (var7 < this.getMenuItemTop((byte) -119, 1) + (this.getMenuItemHeight(-104, 1) + (DropTargetWidgetContainer.field_y.field_p + DropTargetWidgetContainer.field_y.field_q) + 5)) {
                   var7 = 5 + this.getMenuItemTop((byte) -120, 1) + (this.getMenuItemHeight(-115, 1) - (-DropTargetWidgetContainer.field_y.field_p - DropTargetWidgetContainer.field_y.field_q));
                 }
-                var8Lifetime1 = 10 + DropTargetWidgetContainer.field_y.stringWidth(LoginAndLeaderboardMenuState.field_e);
+                var8Lifetime1 = 10 + DropTargetWidgetContainer.field_y.stringWidth(SecondaryNodeQueueWithCursor.field_e);
                 if (var4Lifetime1 > (320 - (var8Lifetime1 >> 1))) {
                   var4Lifetime1 = -(var8Lifetime1 >> 1) + 320;
                 }
@@ -177,7 +177,7 @@ final class MenuScreen {
                 stackIn_79_3 = true;
                 stackIn_80_4 = (BitPacketBuffer.field_k != 0);
                 stackIn_83_5 = (0 != ValidationStatusIcon.field_H);
-                var8Lifetime1 = stackIn_79_0 + ((BinaryBitmapFont) (Object) stackIn_79_1).stringWidth(IntHashTable.getSaveResultsLoginPrompt(stackIn_79_2, stackIn_79_3, stackIn_80_4, stackIn_83_5));
+                var8Lifetime1 = stackIn_79_0 + ((BinaryBitmapFont) (Object) stackIn_79_1).stringWidth(IntHashTable.getDiscardOptionLeadIn(stackIn_79_2, stackIn_79_3, stackIn_80_4, stackIn_83_5));
                 if (var4Lifetime1 > -(var8Lifetime1 >> 1) + 320) {
                   var4Lifetime1 = 320 - (var8Lifetime1 >> 1);
                 }
@@ -258,7 +258,7 @@ final class MenuScreen {
               if ((this.field_f == 6)) {
                 var11Lifetime1 = 200 + PowerupDescriptionsAndTypes.field_b.field_p;
                 var12Lifetime1 = 4 + (PowerupDescriptionsAndTypes.field_b.field_r + PowerupDescriptionsAndTypes.field_b.field_q);
-                DropTargetWidgetContainer.field_y.drawCentred(LoginAndLeaderboardMenuState.field_e, 320, var11Lifetime1, 65535, -1);
+                DropTargetWidgetContainer.field_y.drawCentred(SecondaryNodeQueueWithCursor.field_e, 320, var11Lifetime1, 65535, -1);
                 stackIn_107_0 = DropTargetWidgetContainer.field_y;
                 stackIn_107_1 = false;
                 stackIn_108_2 = (ValidationStatusIcon.field_H != 0);
@@ -270,7 +270,7 @@ final class MenuScreen {
                 stackIn_113_2 = true;
                 stackIn_114_3 = (BitPacketBuffer.field_k != 0);
                 stackIn_117_4 = (0 != ValidationStatusIcon.field_H);
-                ((BinaryBitmapFont) (Object) stackIn_113_0).drawCentred(IntHashTable.getSaveResultsLoginPrompt(stackIn_113_1, stackIn_113_2, stackIn_114_3, stackIn_117_4), 320, 24 + (var12Lifetime1 * 3 + var11Lifetime1), 65535, -1);
+                ((BinaryBitmapFont) (Object) stackIn_113_0).drawCentred(IntHashTable.getDiscardOptionLeadIn(stackIn_113_1, stackIn_113_2, stackIn_114_3, stackIn_117_4), 320, 24 + (var12Lifetime1 * 3 + var11Lifetime1), 65535, -1);
                 stackIn_119_0 = DropTargetWidgetContainer.field_y;
                 stackIn_119_1 = false;
                 stackIn_120_2 = (BitPacketBuffer.field_k != 0);
@@ -520,7 +520,7 @@ final class MenuScreen {
           var3 = -88 % ((14 - param0) / 61);
           return KeyboardAndBackdropState.field_c[this.field_f];
         }
-        return this.getMenuItemRight(true, param1) + PowerupDescriptionsAndTypes.field_b.stringWidth(LoginMethodCookie.field_c[LoginAndLeaderboardMenuState.field_c[this.field_f][param1]]) + 20;
+        return this.getMenuItemRight(true, param1) + PowerupDescriptionsAndTypes.field_b.stringWidth(LoginMethodCookie.field_c[SecondaryNodeQueueWithCursor.field_c[this.field_f][param1]]) + 20;
     }
 
     private final void drawMenuItem(boolean param0, boolean param1, int param2) {
@@ -545,7 +545,7 @@ final class MenuScreen {
         var5 = this.getMenuItemRight(param0, param2);
         stackIn_3_0 = (!param1) ? 33023 : 16777215;
         var6 = stackIn_3_0;
-        var7 = LoginAndLeaderboardMenuState.field_c[this.field_f][param2];
+        var7 = SecondaryNodeQueueWithCursor.field_c[this.field_f][param2];
         var8 = LoginMethodCookie.field_c[var7];
         if (19 == var7) {
           if (WhirlpoolHasher.field_l == 0) {
@@ -647,7 +647,7 @@ final class MenuScreen {
           MenuScreen.loadIndexedSpriteById(37, (ResourceArchive) null, (byte) 99, -66);
         }
         regionExit1: {
-          var4 = LoginAndLeaderboardMenuState.field_c[this.field_f][param0];
+          var4 = SecondaryNodeQueueWithCursor.field_c[this.field_f][param0];
           var5 = var4;
           if (var5 != 0) {
             if (var5 != 1) {
@@ -1204,7 +1204,7 @@ final class MenuScreen {
         }
         if (2 == this.field_f) {
           if (param1 != 0) {
-            return -AccountTextComparisonAndLayout.field_c[this.field_f] + (630 - PowerupDescriptionsAndTypes.field_b.stringWidth(LoginMethodCookie.field_c[LoginAndLeaderboardMenuState.field_c[this.field_f][param1]]));
+            return -AccountTextComparisonAndLayout.field_c[this.field_f] + (630 - PowerupDescriptionsAndTypes.field_b.stringWidth(LoginMethodCookie.field_c[SecondaryNodeQueueWithCursor.field_c[this.field_f][param1]]));
           }
           return AccountTextComparisonAndLayout.field_c[this.field_f] - 10;
         }
@@ -1224,7 +1224,7 @@ final class MenuScreen {
           this.field_f != 5) {
           return AccountTextComparisonAndLayout.field_c[this.field_f];
         }
-        return 630 - AccountTextComparisonAndLayout.field_c[this.field_f] - PowerupDescriptionsAndTypes.field_b.stringWidth(LoginMethodCookie.field_c[LoginAndLeaderboardMenuState.field_c[this.field_f][param1]]);
+        return 630 - AccountTextComparisonAndLayout.field_c[this.field_f] - PowerupDescriptionsAndTypes.field_b.stringWidth(LoginMethodCookie.field_c[SecondaryNodeQueueWithCursor.field_c[this.field_f][param1]]);
     }
 
     final static IndexedSprite loadIndexedSpriteById(int param0, ResourceArchive param1, byte param2, int param3) {
@@ -1317,7 +1317,7 @@ final class MenuScreen {
         if (param2 != -24332) {
           field_k = (String) null;
         }
-        for (var4 = 0; LoginAndLeaderboardMenuState.field_c[this.field_f].length > var4; var4++) {
+        for (var4 = 0; SecondaryNodeQueueWithCursor.field_c[this.field_f].length > var4; var4++) {
           var5 = this.getMenuItemTop((byte) -123, var4);
           stackIn_15_0 = this.isMenuItemEnabled((byte) -87, var4);
           if (stackIn_15_0 &&
@@ -1335,7 +1335,7 @@ final class MenuScreen {
         this.field_i = -1;
         this.field_g = -1;
         this.field_f = param0;
-        this.field_e = new MenuSelectionInput(LoginAndLeaderboardMenuState.field_c[param0].length);
+        this.field_e = new MenuSelectionInput(SecondaryNodeQueueWithCursor.field_c[param0].length);
     }
 
     private final void drawHighscoreTable(int param0) {

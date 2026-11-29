@@ -3,7 +3,7 @@
  */
 final class DiskCacheWorker implements Runnable {
     static LoginCredentialType field_e;
-    private LoginAndLeaderboardMenuState field_a;
+    private SecondaryNodeQueueWithCursor field_a;
     private Thread field_g;
     private boolean field_c;
     int field_h;
@@ -317,7 +317,7 @@ final class DiskCacheWorker implements Runnable {
 
     DiskCacheWorker(PlatformTaskDispatcher param0) {
         PlatformTask var2 = null;
-        this.field_a = new LoginAndLeaderboardMenuState();
+        this.field_a = new SecondaryNodeQueueWithCursor();
         this.field_h = 0;
         this.field_c = false;
         try {

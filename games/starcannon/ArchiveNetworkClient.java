@@ -4,14 +4,14 @@
 import java.util.*;
 
 abstract class ArchiveNetworkClient {
-    LoginAndLeaderboardMenuState field_m;
+    SecondaryNodeQueueWithCursor field_m;
     static WidgetThemeAndAccountAlphabet field_j;
     static int field_n;
     static int field_h;
     static String field_c;
-    LoginAndLeaderboardMenuState field_i;
-    LoginAndLeaderboardMenuState field_o;
-    LoginAndLeaderboardMenuState field_k;
+    SecondaryNodeQueueWithCursor field_i;
+    SecondaryNodeQueueWithCursor field_o;
+    SecondaryNodeQueueWithCursor field_k;
     PacketBuffer field_g;
     long field_e;
     int field_l;
@@ -27,7 +27,7 @@ abstract class ArchiveNetworkClient {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -79) {
-            this.field_o = (LoginAndLeaderboardMenuState) null;
+            this.field_o = (SecondaryNodeQueueWithCursor) null;
           }
           stackIn_4_0 = this.field_o.size((byte) 122) + this.field_k.size((byte) 126);
           return stackIn_4_0;
@@ -2822,7 +2822,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = BaseMenuWidgetStyle.loadNamedTextResourceBytes("mb_including_gamename", 117);
                 if (var2 != null) {
-                  LoginAndLeaderboardMenuState.field_f = DualLinkNode.decodeCp1252Bytes(param0 ^ 72, var2);
+                  SecondaryNodeQueueWithCursor.field_f = DualLinkNode.decodeCp1252Bytes(param0 ^ 72, var2);
                 }
                 var2 = BaseMenuWidgetStyle.loadNamedTextResourceBytes("mb_full_access_1", -114);
                 if (var2 != null) {
@@ -2946,7 +2946,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = BaseMenuWidgetStyle.loadNamedTextResourceBytes("mustlogin1", param0 - 134);
                 if (var2 != null) {
-                  LoginAndLeaderboardMenuState.field_e = DualLinkNode.decodeCp1252Bytes(117, var2);
+                  SecondaryNodeQueueWithCursor.field_e = DualLinkNode.decodeCp1252Bytes(117, var2);
                 }
                 var2 = BaseMenuWidgetStyle.loadNamedTextResourceBytes("mustlogin2,1", -79);
                 if (null != var2) {
@@ -3259,10 +3259,10 @@ abstract class ArchiveNetworkClient {
     }
 
     ArchiveNetworkClient() {
-        this.field_m = new LoginAndLeaderboardMenuState();
-        this.field_i = new LoginAndLeaderboardMenuState();
-        this.field_o = new LoginAndLeaderboardMenuState();
-        this.field_k = new LoginAndLeaderboardMenuState();
+        this.field_m = new SecondaryNodeQueueWithCursor();
+        this.field_i = new SecondaryNodeQueueWithCursor();
+        this.field_o = new SecondaryNodeQueueWithCursor();
+        this.field_k = new SecondaryNodeQueueWithCursor();
         this.field_g = new PacketBuffer(6);
         this.field_b = (byte) 0;
         this.field_p = 0;

@@ -20,9 +20,9 @@ final class LeaderboardFilterAndInputState {
           ContactListEntry.field_fb = param0;
           DirectByteStorage.field_f = param2;
           SecondaryNodeDequeIterator.field_b = param3;
-          LoginAndLeaderboardMenuState.field_b = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
+          SecondaryNodeQueueWithCursor.field_b = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           ScoreSubmissionAndVictoryText.field_j = new DiskCacheWorker(param2);
-          LoginScreenState.field_b = new ArchiveSourceManager(LoginAndLeaderboardMenuState.field_b, ScoreSubmissionAndVictoryText.field_j);
+          LoginScreenState.field_b = new ArchiveSourceManager(SecondaryNodeQueueWithCursor.field_b, ScoreSubmissionAndVictoryText.field_j);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "hj.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ',' + param8 + ')');
         }

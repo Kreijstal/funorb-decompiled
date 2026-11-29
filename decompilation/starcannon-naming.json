@@ -1230,10 +1230,10 @@
     {
       "symbol": "C:jh",
       "originalName": "jh",
-      "to": "LoginAndLeaderboardMenuState",
-      "evidence": "Stores pending credentials, the leaderboard menu work arrays, and prompts for an unauthenticated player.",
+      "to": "SecondaryNodeQueueWithCursor",
+      "evidence": "Owns a circular secondary-link sentinel and traversal cursor, and implements queue insertion, removal and counting.",
       "confidence": "reviewed",
-      "renamedSymbol": "C:LoginAndLeaderboardMenuState"
+      "renamedSymbol": "C:SecondaryNodeQueueWithCursor"
     },
     {
       "symbol": "C:ji",
@@ -4790,10 +4790,10 @@
     {
       "symbol": "M:dl.b(ZZZZ)Ljava/lang/String;",
       "originalName": "b",
-      "to": "getSaveResultsLoginPrompt",
-      "evidence": "Source-purpose review: Selects the localized save-results login prompt for the supplied options.",
+      "to": "getDiscardOptionLeadIn",
+      "evidence": "Source-purpose review: Selects the introductory line for the discard option below the save-results login requirement.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:IntHashTable.getSaveResultsLoginPrompt(ZZZZ)Ljava/lang/String;"
+      "renamedSymbol": "M:IntHashTable.getDiscardOptionLeadIn(ZZZZ)Ljava/lang/String;"
     },
     {
       "symbol": "M:e.a(ILjava/lang/String;)Ljava/io/File;",
@@ -8057,7 +8057,7 @@
       "to": "beginForward",
       "evidence": "Source-purpose review: Returns the first secondary node and stores its successor as the iteration cursor.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:LoginAndLeaderboardMenuState.beginForward(B)LDualLinkNode;"
+      "renamedSymbol": "M:SecondaryNodeQueueWithCursor.beginForward(B)LDualLinkNode;"
     },
     {
       "symbol": "M:jh.a(BZ)Z",
@@ -8065,7 +8065,7 @@
       "to": "pollAccountSocketConnection",
       "evidence": "Source-purpose review: Queues an account socket request when needed and checks whether it has completed.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:LoginAndLeaderboardMenuState.pollAccountSocketConnection(BZ)Z"
+      "renamedSymbol": "M:SecondaryNodeQueueWithCursor.pollAccountSocketConnection(BZ)Z"
     },
     {
       "symbol": "M:jh.a(I)Luh;",
@@ -8073,7 +8073,7 @@
       "to": "nextForward",
       "evidence": "Source-purpose review: Returns the current secondary node and advances the cursor, clearing it at the sentinel.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:LoginAndLeaderboardMenuState.nextForward(I)LDualLinkNode;"
+      "renamedSymbol": "M:SecondaryNodeQueueWithCursor.nextForward(I)LDualLinkNode;"
     },
     {
       "symbol": "M:jh.a(ILuh;)V",
@@ -8081,7 +8081,7 @@
       "to": "addLast",
       "evidence": "Source-purpose review: Unlinks the node from its old secondary list and inserts it before the sentinel.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:LoginAndLeaderboardMenuState.addLast(ILDualLinkNode;)V"
+      "renamedSymbol": "M:SecondaryNodeQueueWithCursor.addLast(ILDualLinkNode;)V"
     },
     {
       "symbol": "M:jh.a(IZ)V",
@@ -8089,7 +8089,7 @@
       "to": "selectLocalizedLoadingMessages",
       "evidence": "Source-purpose review: Selects loading message entries from the requested language index.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:LoginAndLeaderboardMenuState.selectLocalizedLoadingMessages(IZ)V"
+      "renamedSymbol": "M:SecondaryNodeQueueWithCursor.selectLocalizedLoadingMessages(IZ)V"
     },
     {
       "symbol": "M:jh.b(B)I",
@@ -8097,7 +8097,7 @@
       "to": "size",
       "evidence": "Source-purpose review: Counts secondary-list nodes by walking from the sentinel successor back to the sentinel.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:LoginAndLeaderboardMenuState.size(B)I"
+      "renamedSymbol": "M:SecondaryNodeQueueWithCursor.size(B)I"
     },
     {
       "symbol": "M:jh.b(I)V",
@@ -8105,7 +8105,7 @@
       "to": "clearLoginAndLeaderboardReferences",
       "evidence": "Source-purpose review: Releases the shared login and leaderboard state during shutdown.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:LoginAndLeaderboardMenuState.clearLoginAndLeaderboardReferences(I)V"
+      "renamedSymbol": "M:SecondaryNodeQueueWithCursor.clearLoginAndLeaderboardReferences(I)V"
     },
     {
       "symbol": "M:jh.c(I)Luh;",
@@ -8113,7 +8113,7 @@
       "to": "removeFirst",
       "evidence": "Source-purpose review: Returns and unlinks the first secondary node if the list is nonempty.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:LoginAndLeaderboardMenuState.removeFirst(I)LDualLinkNode;"
+      "renamedSymbol": "M:SecondaryNodeQueueWithCursor.removeFirst(I)LDualLinkNode;"
     },
     {
       "symbol": "M:ji.a(IIIII)V",
@@ -16965,9 +16965,9 @@
     },
     {
       "symbol": "C:jh",
-      "renamedSymbol": "C:LoginAndLeaderboardMenuState",
+      "renamedSymbol": "C:SecondaryNodeQueueWithCursor",
       "originalName": "jh",
-      "renamedName": "LoginAndLeaderboardMenuState",
+      "renamedName": "SecondaryNodeQueueWithCursor",
       "declaration": {
         "file": "jh.java",
         "start": 69,
@@ -23312,7 +23312,7 @@
     },
     {
       "symbol": "F:ef.field_a:Ljh;",
-      "renamedSymbol": "F:DiskCacheWorker.field_a:LLoginAndLeaderboardMenuState;",
+      "renamedSymbol": "F:DiskCacheWorker.field_a:LSecondaryNodeQueueWithCursor;",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -23752,7 +23752,7 @@
     },
     {
       "symbol": "F:eh.field_i:Ljh;",
-      "renamedSymbol": "F:ArchiveNetworkClient.field_i:LLoginAndLeaderboardMenuState;",
+      "renamedSymbol": "F:ArchiveNetworkClient.field_i:LSecondaryNodeQueueWithCursor;",
       "originalName": "field_i",
       "renamedName": "field_i",
       "declaration": {
@@ -23774,7 +23774,7 @@
     },
     {
       "symbol": "F:eh.field_k:Ljh;",
-      "renamedSymbol": "F:ArchiveNetworkClient.field_k:LLoginAndLeaderboardMenuState;",
+      "renamedSymbol": "F:ArchiveNetworkClient.field_k:LSecondaryNodeQueueWithCursor;",
       "originalName": "field_k",
       "renamedName": "field_k",
       "declaration": {
@@ -23796,7 +23796,7 @@
     },
     {
       "symbol": "F:eh.field_m:Ljh;",
-      "renamedSymbol": "F:ArchiveNetworkClient.field_m:LLoginAndLeaderboardMenuState;",
+      "renamedSymbol": "F:ArchiveNetworkClient.field_m:LSecondaryNodeQueueWithCursor;",
       "originalName": "field_m",
       "renamedName": "field_m",
       "declaration": {
@@ -23818,7 +23818,7 @@
     },
     {
       "symbol": "F:eh.field_o:Ljh;",
-      "renamedSymbol": "F:ArchiveNetworkClient.field_o:LLoginAndLeaderboardMenuState;",
+      "renamedSymbol": "F:ArchiveNetworkClient.field_o:LSecondaryNodeQueueWithCursor;",
       "originalName": "field_o",
       "renamedName": "field_o",
       "declaration": {
@@ -28449,7 +28449,7 @@
     },
     {
       "symbol": "F:jh.field_a:Lhl;",
-      "renamedSymbol": "F:LoginAndLeaderboardMenuState.field_a:LSprite;",
+      "renamedSymbol": "F:SecondaryNodeQueueWithCursor.field_a:LSprite;",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -28460,7 +28460,7 @@
     },
     {
       "symbol": "F:jh.field_b:Leh;",
-      "renamedSymbol": "F:LoginAndLeaderboardMenuState.field_b:LArchiveNetworkClient;",
+      "renamedSymbol": "F:SecondaryNodeQueueWithCursor.field_b:LArchiveNetworkClient;",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -28471,7 +28471,7 @@
     },
     {
       "symbol": "F:jh.field_c:[[I",
-      "renamedSymbol": "F:LoginAndLeaderboardMenuState.field_c:[[I",
+      "renamedSymbol": "F:SecondaryNodeQueueWithCursor.field_c:[[I",
       "originalName": "field_c",
       "renamedName": "field_c",
       "declaration": {
@@ -28482,7 +28482,7 @@
     },
     {
       "symbol": "F:jh.field_d:Z",
-      "renamedSymbol": "F:LoginAndLeaderboardMenuState.field_d:Z",
+      "renamedSymbol": "F:SecondaryNodeQueueWithCursor.field_d:Z",
       "originalName": "field_d",
       "renamedName": "field_d",
       "declaration": {
@@ -28493,7 +28493,7 @@
     },
     {
       "symbol": "F:jh.field_e:Ljava/lang/String;",
-      "renamedSymbol": "F:LoginAndLeaderboardMenuState.field_e:Ljava/lang/String;",
+      "renamedSymbol": "F:SecondaryNodeQueueWithCursor.field_e:Ljava/lang/String;",
       "originalName": "field_e",
       "renamedName": "field_e",
       "declaration": {
@@ -28504,7 +28504,7 @@
     },
     {
       "symbol": "F:jh.field_f:Ljava/lang/String;",
-      "renamedSymbol": "F:LoginAndLeaderboardMenuState.field_f:Ljava/lang/String;",
+      "renamedSymbol": "F:SecondaryNodeQueueWithCursor.field_f:Ljava/lang/String;",
       "originalName": "field_f",
       "renamedName": "field_f",
       "declaration": {
@@ -28515,7 +28515,7 @@
     },
     {
       "symbol": "F:jh.field_g:Luh;",
-      "renamedSymbol": "F:LoginAndLeaderboardMenuState.field_g:LDualLinkNode;",
+      "renamedSymbol": "F:SecondaryNodeQueueWithCursor.field_g:LDualLinkNode;",
       "originalName": "field_g",
       "renamedName": "field_g",
       "declaration": {
@@ -28526,7 +28526,7 @@
     },
     {
       "symbol": "F:jh.field_h:Lhh;",
-      "renamedSymbol": "F:LoginAndLeaderboardMenuState.field_h:LLoginCredentials;",
+      "renamedSymbol": "F:SecondaryNodeQueueWithCursor.field_h:LLoginCredentials;",
       "originalName": "field_h",
       "renamedName": "field_h",
       "declaration": {
@@ -28537,7 +28537,7 @@
     },
     {
       "symbol": "F:jh.field_i:Luh;",
-      "renamedSymbol": "F:LoginAndLeaderboardMenuState.field_i:LDualLinkNode;",
+      "renamedSymbol": "F:SecondaryNodeQueueWithCursor.field_i:LDualLinkNode;",
       "originalName": "field_i",
       "renamedName": "field_i",
       "declaration": {
@@ -60767,7 +60767,7 @@
     },
     {
       "symbol": "L:dl.b(ZZZZ)Ljava/lang/String;#0",
-      "renamedSymbol": "L:IntHashTable.getSaveResultsLoginPrompt(ZZZZ)Ljava/lang/String;#0",
+      "renamedSymbol": "L:IntHashTable.getDiscardOptionLeadIn(ZZZZ)Ljava/lang/String;#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -88168,7 +88168,7 @@
     },
     {
       "symbol": "L:jh.a(B)Luh;#0",
-      "renamedSymbol": "L:LoginAndLeaderboardMenuState.beginForward(B)LDualLinkNode;#0",
+      "renamedSymbol": "L:SecondaryNodeQueueWithCursor.beginForward(B)LDualLinkNode;#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -88179,7 +88179,7 @@
     },
     {
       "symbol": "L:jh.a(B)Luh;#1",
-      "renamedSymbol": "L:LoginAndLeaderboardMenuState.beginForward(B)LDualLinkNode;#1",
+      "renamedSymbol": "L:SecondaryNodeQueueWithCursor.beginForward(B)LDualLinkNode;#1",
       "originalName": "var2Lifetime1",
       "renamedName": "var2Lifetime1",
       "declaration": {
@@ -88190,7 +88190,7 @@
     },
     {
       "symbol": "L:jh.a(BZ)Z#0",
-      "renamedSymbol": "L:LoginAndLeaderboardMenuState.pollAccountSocketConnection(BZ)Z#0",
+      "renamedSymbol": "L:SecondaryNodeQueueWithCursor.pollAccountSocketConnection(BZ)Z#0",
       "originalName": "dupTemp$1",
       "renamedName": "dupTemp$1",
       "declaration": {
@@ -88201,7 +88201,7 @@
     },
     {
       "symbol": "L:jh.a(BZ)Z#1",
-      "renamedSymbol": "L:LoginAndLeaderboardMenuState.pollAccountSocketConnection(BZ)Z#1",
+      "renamedSymbol": "L:SecondaryNodeQueueWithCursor.pollAccountSocketConnection(BZ)Z#1",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -88212,7 +88212,7 @@
     },
     {
       "symbol": "L:jh.a(BZ)Z#2",
-      "renamedSymbol": "L:LoginAndLeaderboardMenuState.pollAccountSocketConnection(BZ)Z#2",
+      "renamedSymbol": "L:SecondaryNodeQueueWithCursor.pollAccountSocketConnection(BZ)Z#2",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -88223,7 +88223,7 @@
     },
     {
       "symbol": "L:jh.a(BZ)Z#3",
-      "renamedSymbol": "L:LoginAndLeaderboardMenuState.pollAccountSocketConnection(BZ)Z#3",
+      "renamedSymbol": "L:SecondaryNodeQueueWithCursor.pollAccountSocketConnection(BZ)Z#3",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -88234,7 +88234,7 @@
     },
     {
       "symbol": "L:jh.a(BZ)Z#4",
-      "renamedSymbol": "L:LoginAndLeaderboardMenuState.pollAccountSocketConnection(BZ)Z#4",
+      "renamedSymbol": "L:SecondaryNodeQueueWithCursor.pollAccountSocketConnection(BZ)Z#4",
       "originalName": "stackIn_11_0",
       "renamedName": "stackIn_11_0",
       "declaration": {
@@ -88245,7 +88245,7 @@
     },
     {
       "symbol": "L:jh.a(BZ)Z#5",
-      "renamedSymbol": "L:LoginAndLeaderboardMenuState.pollAccountSocketConnection(BZ)Z#5",
+      "renamedSymbol": "L:SecondaryNodeQueueWithCursor.pollAccountSocketConnection(BZ)Z#5",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -88256,7 +88256,7 @@
     },
     {
       "symbol": "L:jh.a(BZ)Z#6",
-      "renamedSymbol": "L:LoginAndLeaderboardMenuState.pollAccountSocketConnection(BZ)Z#6",
+      "renamedSymbol": "L:SecondaryNodeQueueWithCursor.pollAccountSocketConnection(BZ)Z#6",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -88267,7 +88267,7 @@
     },
     {
       "symbol": "L:jh.a(BZ)Z#7",
-      "renamedSymbol": "L:LoginAndLeaderboardMenuState.pollAccountSocketConnection(BZ)Z#7",
+      "renamedSymbol": "L:SecondaryNodeQueueWithCursor.pollAccountSocketConnection(BZ)Z#7",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -88278,7 +88278,7 @@
     },
     {
       "symbol": "L:jh.a(BZ)Z#8",
-      "renamedSymbol": "L:LoginAndLeaderboardMenuState.pollAccountSocketConnection(BZ)Z#8",
+      "renamedSymbol": "L:SecondaryNodeQueueWithCursor.pollAccountSocketConnection(BZ)Z#8",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -88289,7 +88289,7 @@
     },
     {
       "symbol": "L:jh.a(I)Luh;#0",
-      "renamedSymbol": "L:LoginAndLeaderboardMenuState.nextForward(I)LDualLinkNode;#0",
+      "renamedSymbol": "L:SecondaryNodeQueueWithCursor.nextForward(I)LDualLinkNode;#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -88300,7 +88300,7 @@
     },
     {
       "symbol": "L:jh.a(I)Luh;#1",
-      "renamedSymbol": "L:LoginAndLeaderboardMenuState.nextForward(I)LDualLinkNode;#1",
+      "renamedSymbol": "L:SecondaryNodeQueueWithCursor.nextForward(I)LDualLinkNode;#1",
       "originalName": "var2Lifetime1",
       "renamedName": "var2Lifetime1",
       "declaration": {
@@ -88311,7 +88311,7 @@
     },
     {
       "symbol": "L:jh.a(ILuh;)V#0",
-      "renamedSymbol": "L:LoginAndLeaderboardMenuState.addLast(ILDualLinkNode;)V#0",
+      "renamedSymbol": "L:SecondaryNodeQueueWithCursor.addLast(ILDualLinkNode;)V#0",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -88322,7 +88322,7 @@
     },
     {
       "symbol": "L:jh.b(B)I#0",
-      "renamedSymbol": "L:LoginAndLeaderboardMenuState.size(B)I#0",
+      "renamedSymbol": "L:SecondaryNodeQueueWithCursor.size(B)I#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -88333,7 +88333,7 @@
     },
     {
       "symbol": "L:jh.b(B)I#1",
-      "renamedSymbol": "L:LoginAndLeaderboardMenuState.size(B)I#1",
+      "renamedSymbol": "L:SecondaryNodeQueueWithCursor.size(B)I#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -88344,7 +88344,7 @@
     },
     {
       "symbol": "L:jh.c(I)Luh;#0",
-      "renamedSymbol": "L:LoginAndLeaderboardMenuState.removeFirst(I)LDualLinkNode;#0",
+      "renamedSymbol": "L:SecondaryNodeQueueWithCursor.removeFirst(I)LDualLinkNode;#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -159712,9 +159712,9 @@
     },
     {
       "symbol": "M:dl.b(ZZZZ)Ljava/lang/String;",
-      "renamedSymbol": "M:IntHashTable.getSaveResultsLoginPrompt(ZZZZ)Ljava/lang/String;",
+      "renamedSymbol": "M:IntHashTable.getDiscardOptionLeadIn(ZZZZ)Ljava/lang/String;",
       "originalName": "b",
-      "renamedName": "getSaveResultsLoginPrompt",
+      "renamedName": "getDiscardOptionLeadIn",
       "declaration": {
         "file": "dl.java",
         "start": 3283,
@@ -165509,9 +165509,9 @@
     },
     {
       "symbol": "M:jh.<init>()V",
-      "renamedSymbol": "M:LoginAndLeaderboardMenuState.<init>()V",
+      "renamedSymbol": "M:SecondaryNodeQueueWithCursor.<init>()V",
       "originalName": "jh",
-      "renamedName": "LoginAndLeaderboardMenuState",
+      "renamedName": "SecondaryNodeQueueWithCursor",
       "declaration": {
         "file": "jh.java",
         "start": 5289,
@@ -165520,7 +165520,7 @@
     },
     {
       "symbol": "M:jh.a(B)Luh;",
-      "renamedSymbol": "M:LoginAndLeaderboardMenuState.beginForward(B)LDualLinkNode;",
+      "renamedSymbol": "M:SecondaryNodeQueueWithCursor.beginForward(B)LDualLinkNode;",
       "originalName": "a",
       "renamedName": "beginForward",
       "declaration": {
@@ -165531,7 +165531,7 @@
     },
     {
       "symbol": "M:jh.a(BZ)Z",
-      "renamedSymbol": "M:LoginAndLeaderboardMenuState.pollAccountSocketConnection(BZ)Z",
+      "renamedSymbol": "M:SecondaryNodeQueueWithCursor.pollAccountSocketConnection(BZ)Z",
       "originalName": "a",
       "renamedName": "pollAccountSocketConnection",
       "declaration": {
@@ -165542,7 +165542,7 @@
     },
     {
       "symbol": "M:jh.a(I)Luh;",
-      "renamedSymbol": "M:LoginAndLeaderboardMenuState.nextForward(I)LDualLinkNode;",
+      "renamedSymbol": "M:SecondaryNodeQueueWithCursor.nextForward(I)LDualLinkNode;",
       "originalName": "a",
       "renamedName": "nextForward",
       "declaration": {
@@ -165553,7 +165553,7 @@
     },
     {
       "symbol": "M:jh.a(ILuh;)V",
-      "renamedSymbol": "M:LoginAndLeaderboardMenuState.addLast(ILDualLinkNode;)V",
+      "renamedSymbol": "M:SecondaryNodeQueueWithCursor.addLast(ILDualLinkNode;)V",
       "originalName": "a",
       "renamedName": "addLast",
       "declaration": {
@@ -165564,7 +165564,7 @@
     },
     {
       "symbol": "M:jh.a(IZ)V",
-      "renamedSymbol": "M:LoginAndLeaderboardMenuState.selectLocalizedLoadingMessages(IZ)V",
+      "renamedSymbol": "M:SecondaryNodeQueueWithCursor.selectLocalizedLoadingMessages(IZ)V",
       "originalName": "a",
       "renamedName": "selectLocalizedLoadingMessages",
       "declaration": {
@@ -165575,7 +165575,7 @@
     },
     {
       "symbol": "M:jh.b(B)I",
-      "renamedSymbol": "M:LoginAndLeaderboardMenuState.size(B)I",
+      "renamedSymbol": "M:SecondaryNodeQueueWithCursor.size(B)I",
       "originalName": "b",
       "renamedName": "size",
       "declaration": {
@@ -165586,7 +165586,7 @@
     },
     {
       "symbol": "M:jh.b(I)V",
-      "renamedSymbol": "M:LoginAndLeaderboardMenuState.clearLoginAndLeaderboardReferences(I)V",
+      "renamedSymbol": "M:SecondaryNodeQueueWithCursor.clearLoginAndLeaderboardReferences(I)V",
       "originalName": "b",
       "renamedName": "clearLoginAndLeaderboardReferences",
       "declaration": {
@@ -165597,7 +165597,7 @@
     },
     {
       "symbol": "M:jh.c(I)Luh;",
-      "renamedSymbol": "M:LoginAndLeaderboardMenuState.removeFirst(I)LDualLinkNode;",
+      "renamedSymbol": "M:SecondaryNodeQueueWithCursor.removeFirst(I)LDualLinkNode;",
       "originalName": "c",
       "renamedName": "removeFirst",
       "declaration": {
@@ -186552,7 +186552,7 @@
     },
     {
       "symbol": "P:dl.b(ZZZZ)Ljava/lang/String;#0",
-      "renamedSymbol": "P:IntHashTable.getSaveResultsLoginPrompt(ZZZZ)Ljava/lang/String;#0",
+      "renamedSymbol": "P:IntHashTable.getDiscardOptionLeadIn(ZZZZ)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -186563,7 +186563,7 @@
     },
     {
       "symbol": "P:dl.b(ZZZZ)Ljava/lang/String;#1",
-      "renamedSymbol": "P:IntHashTable.getSaveResultsLoginPrompt(ZZZZ)Ljava/lang/String;#1",
+      "renamedSymbol": "P:IntHashTable.getDiscardOptionLeadIn(ZZZZ)Ljava/lang/String;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -186574,7 +186574,7 @@
     },
     {
       "symbol": "P:dl.b(ZZZZ)Ljava/lang/String;#2",
-      "renamedSymbol": "P:IntHashTable.getSaveResultsLoginPrompt(ZZZZ)Ljava/lang/String;#2",
+      "renamedSymbol": "P:IntHashTable.getDiscardOptionLeadIn(ZZZZ)Ljava/lang/String;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -186585,7 +186585,7 @@
     },
     {
       "symbol": "P:dl.b(ZZZZ)Ljava/lang/String;#3",
-      "renamedSymbol": "P:IntHashTable.getSaveResultsLoginPrompt(ZZZZ)Ljava/lang/String;#3",
+      "renamedSymbol": "P:IntHashTable.getDiscardOptionLeadIn(ZZZZ)Ljava/lang/String;#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -203272,7 +203272,7 @@
     },
     {
       "symbol": "P:jh.a(B)Luh;#0",
-      "renamedSymbol": "P:LoginAndLeaderboardMenuState.beginForward(B)LDualLinkNode;#0",
+      "renamedSymbol": "P:SecondaryNodeQueueWithCursor.beginForward(B)LDualLinkNode;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -203283,7 +203283,7 @@
     },
     {
       "symbol": "P:jh.a(BZ)Z#0",
-      "renamedSymbol": "P:LoginAndLeaderboardMenuState.pollAccountSocketConnection(BZ)Z#0",
+      "renamedSymbol": "P:SecondaryNodeQueueWithCursor.pollAccountSocketConnection(BZ)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -203294,7 +203294,7 @@
     },
     {
       "symbol": "P:jh.a(BZ)Z#1",
-      "renamedSymbol": "P:LoginAndLeaderboardMenuState.pollAccountSocketConnection(BZ)Z#1",
+      "renamedSymbol": "P:SecondaryNodeQueueWithCursor.pollAccountSocketConnection(BZ)Z#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -203305,7 +203305,7 @@
     },
     {
       "symbol": "P:jh.a(I)Luh;#0",
-      "renamedSymbol": "P:LoginAndLeaderboardMenuState.nextForward(I)LDualLinkNode;#0",
+      "renamedSymbol": "P:SecondaryNodeQueueWithCursor.nextForward(I)LDualLinkNode;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -203316,7 +203316,7 @@
     },
     {
       "symbol": "P:jh.a(ILuh;)V#0",
-      "renamedSymbol": "P:LoginAndLeaderboardMenuState.addLast(ILDualLinkNode;)V#0",
+      "renamedSymbol": "P:SecondaryNodeQueueWithCursor.addLast(ILDualLinkNode;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -203327,7 +203327,7 @@
     },
     {
       "symbol": "P:jh.a(ILuh;)V#1",
-      "renamedSymbol": "P:LoginAndLeaderboardMenuState.addLast(ILDualLinkNode;)V#1",
+      "renamedSymbol": "P:SecondaryNodeQueueWithCursor.addLast(ILDualLinkNode;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -203338,7 +203338,7 @@
     },
     {
       "symbol": "P:jh.a(IZ)V#0",
-      "renamedSymbol": "P:LoginAndLeaderboardMenuState.selectLocalizedLoadingMessages(IZ)V#0",
+      "renamedSymbol": "P:SecondaryNodeQueueWithCursor.selectLocalizedLoadingMessages(IZ)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -203349,7 +203349,7 @@
     },
     {
       "symbol": "P:jh.a(IZ)V#1",
-      "renamedSymbol": "P:LoginAndLeaderboardMenuState.selectLocalizedLoadingMessages(IZ)V#1",
+      "renamedSymbol": "P:SecondaryNodeQueueWithCursor.selectLocalizedLoadingMessages(IZ)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -203360,7 +203360,7 @@
     },
     {
       "symbol": "P:jh.b(B)I#0",
-      "renamedSymbol": "P:LoginAndLeaderboardMenuState.size(B)I#0",
+      "renamedSymbol": "P:SecondaryNodeQueueWithCursor.size(B)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -203371,7 +203371,7 @@
     },
     {
       "symbol": "P:jh.b(I)V#0",
-      "renamedSymbol": "P:LoginAndLeaderboardMenuState.clearLoginAndLeaderboardReferences(I)V#0",
+      "renamedSymbol": "P:SecondaryNodeQueueWithCursor.clearLoginAndLeaderboardReferences(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -203382,7 +203382,7 @@
     },
     {
       "symbol": "P:jh.c(I)Luh;#0",
-      "renamedSymbol": "P:LoginAndLeaderboardMenuState.removeFirst(I)LDualLinkNode;#0",
+      "renamedSymbol": "P:SecondaryNodeQueueWithCursor.removeFirst(I)LDualLinkNode;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -234373,7 +234373,7 @@
       "original": "StarCannon.java",
       "renamed": "StarCannon.java",
       "inputSha256": "5d7953b92a66316b6cb55430c1cf34597ffd73f1b8b9d3789659d962af38ef0a",
-      "outputSha256": "a509930fd3620bdfe444c55aca886e33d02e34f771bc232f1d28fdd020e0ac86",
+      "outputSha256": "cee45c8461adb55f947f22c752879f2d61ab1c1eed1882f36cf0880a741b71fb",
       "edits": [
         {
           "start": 76,
@@ -252907,7 +252907,7 @@
           "end": 127517,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 127518,
@@ -259282,7 +259282,7 @@
       "original": "ad.java",
       "renamed": "LabeledWidgetContainer.java",
       "inputSha256": "03683e31ec8ac7bdc3d4848bb5bf112f4e66838ce82b2994e660e54c3b227c4c",
-      "outputSha256": "25af16dde7b5024ad26a863dc660d9c1510e40425053f5267375c1b8fc29ebe4",
+      "outputSha256": "06c11a91546a0635783d13fad9aca8990dff9806499e836bdb2a9ce1ce3b3f8c",
       "edits": [
         {
           "start": 50,
@@ -259534,7 +259534,7 @@
           "end": 5685,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 5753,
@@ -260307,7 +260307,7 @@
       "original": "ag.java",
       "renamed": "NetworkGameClient.java",
       "inputSha256": "7893b95b276efcb955eaf2be9adf86196f858315a327f63e8606b70f902e2ae1",
-      "outputSha256": "b42f31d5c9a8cc8615b3fe9b8a5e26825911fda84cbaebc91f120863261d3fa3",
+      "outputSha256": "fe5c17e5279f325e69d9d3209ba2fc0c27fa7dafa9c94130e47329eda1b8d91e",
       "edits": [
         {
           "start": 72,
@@ -262855,7 +262855,7 @@
           "end": 16581,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 16582,
@@ -270295,7 +270295,7 @@
       "original": "bf.java",
       "renamed": "PlayfieldEntity.java",
       "inputSha256": "962e46241ac11d2229e6efe5e1b31073d32e1d0e314213a4e440650e3d6b9a9b",
-      "outputSha256": "6c62af09c8ff0080ee4e41e78f43ad66da4579ccc22120ec45d389ce544dfae4",
+      "outputSha256": "f0484c0fe5cb40efad35eb10fe454b9d5661da39d1933df165aeb964cf2bdaed",
       "edits": [
         {
           "start": 50,
@@ -270701,7 +270701,7 @@
           "end": 7563,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 7572,
@@ -274480,7 +274480,7 @@
           "end": 70877,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 70878,
@@ -282154,7 +282154,7 @@
       "original": "cf.java",
       "renamed": "ConfirmedEmailAvailabilityValidator.java",
       "inputSha256": "ed2f8c1d2160b89714412a52dc65ed43b1efc2569cd8eddce66526997dc037b2",
-      "outputSha256": "a528b6fbed2f4cf23059e3ca289b84becb963b1db9a0cfa899af11f299bcfee8",
+      "outputSha256": "b036aa827ad639f963409421e692315d1db6ff4b3861dca3555000ade78c1d6e",
       "edits": [
         {
           "start": 50,
@@ -282420,7 +282420,7 @@
           "end": 3215,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 3317,
@@ -283426,7 +283426,7 @@
       "original": "ck.java",
       "renamed": "PcmOutputWorker.java",
       "inputSha256": "43dc56bec2446263a46aef0c465e29805feb14c0334922fef4aaf5a35ee57786",
-      "outputSha256": "88b9e14b7fb745a4781a2dee3d4f41be16458a55dc7eba6752497ac47691df2a",
+      "outputSha256": "f3af4b48defe45654da08caa12194ca7b51640441d84da5445722ba77e0c2f11",
       "edits": [
         {
           "start": 69,
@@ -283524,21 +283524,21 @@
           "end": 1377,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 1424,
           "end": 1426,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 1500,
           "end": 1502,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 1637,
@@ -283909,7 +283909,7 @@
           "end": 3282,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 3291,
@@ -288206,7 +288206,7 @@
       "original": "dl.java",
       "renamed": "IntHashTable.java",
       "inputSha256": "eef2ab07dafc3e9a66109f6bdc69fae90440f8075192ee73f4406833c3f11607",
-      "outputSha256": "080cab58e4c7f4c7a73cdaebf4b3815a70f875ec669609ef19c88c81cd9c4e82",
+      "outputSha256": "fbc6cf664f2d36d3f65a3446018b9a29cab84f52b6a84a3cdc22fd210757c1f9",
       "edits": [
         {
           "start": 50,
@@ -288332,7 +288332,7 @@
           "end": 3284,
           "symbol": "M:dl.b(ZZZZ)Ljava/lang/String;",
           "original": "b",
-          "renamed": "getSaveResultsLoginPrompt"
+          "renamed": "getDiscardOptionLeadIn"
         },
         {
           "start": 3609,
@@ -289014,7 +289014,7 @@
       "original": "eb.java",
       "renamed": "BenefitsScreenResources.java",
       "inputSha256": "b761b45135678c0ec6cfa5938063db6223ee36d40336e7a6ae517688b875b6b6",
-      "outputSha256": "671beb8794ac9ffe1ed1f073a0d752f5f828f71072b52d4d20e4ab621ca04533",
+      "outputSha256": "cf6a6944dc42273b8fa2837382118c52e0592efdfd80cf28e869a2237289646b",
       "edits": [
         {
           "start": 50,
@@ -289931,7 +289931,7 @@
           "end": 4267,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 4278,
@@ -289952,7 +289952,7 @@
           "end": 4308,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 4317,
@@ -290883,7 +290883,7 @@
           "end": 8553,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 8582,
@@ -291485,7 +291485,7 @@
           "end": 10851,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 10899,
@@ -293155,7 +293155,7 @@
       "original": "ef.java",
       "renamed": "DiskCacheWorker.java",
       "inputSha256": "25fa5e4bb67faf9dbac365c7b909c2bbde687807db39e74fc454db7a7444263d",
-      "outputSha256": "e8bfef4d3b2a566c2ccdbe8fbed106891d19b0b706c44cf9a3753049ebcb1c5c",
+      "outputSha256": "999e4e194970cc86d958e562fb506f67a766ca34abb52790c3c96461487b800c",
       "edits": [
         {
           "start": 50,
@@ -293176,7 +293176,7 @@
           "end": 111,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 283,
@@ -293694,7 +293694,7 @@
           "end": 11609,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 11707,
@@ -294200,7 +294200,7 @@
       "original": "eh.java",
       "renamed": "ArchiveNetworkClient.java",
       "inputSha256": "a2bc8f7982fccdeb11bd6bbb282f92d84a7df269db880dc7f42a5eb30423e4ba",
-      "outputSha256": "32a22bfa96ee87045766324d108cf5ee22ff62a06100d1736a33a113894d3aa2",
+      "outputSha256": "8cf5d3bcdc724e5f19d1dfff2f02795fe550251d58e4710ea86c50687a7f2e08",
       "edits": [
         {
           "start": 74,
@@ -294214,7 +294214,7 @@
           "end": 85,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 106,
@@ -294228,21 +294228,21 @@
           "end": 199,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 213,
           "end": 215,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 229,
           "end": 231,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 245,
@@ -294277,7 +294277,7 @@
           "end": 627,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 684,
@@ -314556,7 +314556,7 @@
           "end": 106945,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 106956,
@@ -315557,7 +315557,7 @@
           "end": 111875,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 111886,
@@ -317456,28 +317456,28 @@
           "end": 124253,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 124284,
           "end": 124286,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 124317,
           "end": 124319,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 124350,
           "end": 124352,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 124383,
@@ -317535,7 +317535,7 @@
       "original": "ej.java",
       "renamed": "StrongCacheEntry.java",
       "inputSha256": "f25bd6bf9632bc4d994309140c1687af3e9d000f2986493ebabf940e5311110a",
-      "outputSha256": "afa6a9e5fce43ba790d0f83c50086e7ed85e34f2cc855dc36574bb2599b251fb",
+      "outputSha256": "4502e55612072c01369709b507c70ffa157145b261da3a5d3144dd25e0cd1ee4",
       "edits": [
         {
           "start": 50,
@@ -317724,21 +317724,21 @@
           "end": 1404,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 1436,
           "end": 1438,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 1457,
           "end": 1459,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 1491,
@@ -317752,35 +317752,35 @@
           "end": 1536,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 1632,
           "end": 1634,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 1780,
           "end": 1782,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 1816,
           "end": 1818,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 1837,
           "end": 1839,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 1873,
@@ -317794,42 +317794,42 @@
           "end": 1920,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 2024,
           "end": 2026,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 2135,
           "end": 2137,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 2245,
           "end": 2247,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 2279,
           "end": 2281,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 2300,
           "end": 2302,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 2334,
@@ -317843,42 +317843,42 @@
           "end": 2379,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 2485,
           "end": 2487,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 2596,
           "end": 2598,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 2710,
           "end": 2712,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 2752,
           "end": 2754,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 2938,
           "end": 2940,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 3043,
@@ -333491,7 +333491,7 @@
       "original": "hj.java",
       "renamed": "LeaderboardFilterAndInputState.java",
       "inputSha256": "78dae24171ae18eec6daf5c1c07f13235f27b90d3f8feb475481925c0da39861",
-      "outputSha256": "3b9622806118f8641d0dac78ef4646bc54601a3cdec175cdfff386b6638fe75f",
+      "outputSha256": "d80eacb836d666f77c179325e44b59fd479f7270e3bab273432eb96844b1004e",
       "edits": [
         {
           "start": 50,
@@ -333582,7 +333582,7 @@
           "end": 665,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 677,
@@ -333631,7 +333631,7 @@
           "end": 773,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 783,
@@ -344552,16 +344552,16 @@
     },
     {
       "original": "jh.java",
-      "renamed": "LoginAndLeaderboardMenuState.java",
+      "renamed": "SecondaryNodeQueueWithCursor.java",
       "inputSha256": "b39cb9ebf34f88fca725ae400a9e9bfd83e53f4dbaebdaeee7437d702324be57",
-      "outputSha256": "4c5bae43324bbc90cf18328cf3eb850874b6b7542fb64adf58b2652ecd958234",
+      "outputSha256": "7c7b2d69b0d3c53cbf543395b6ea2edfd8721dbd728067ff7f5e371625ddb3d6",
       "edits": [
         {
           "start": 69,
           "end": 71,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 140,
@@ -344610,7 +344610,7 @@
           "end": 566,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 567,
@@ -345268,7 +345268,7 @@
           "end": 5291,
           "symbol": "M:jh.<init>()V",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 5323,
@@ -346420,7 +346420,7 @@
       "original": "jl.java",
       "renamed": "MenuScreen.java",
       "inputSha256": "108da62551c91e2b290616fea4045f8fc06b9fd46b9e419db3ef8afbf05d66fa",
-      "outputSha256": "395580ec06ffe110e4d915a703b8d9cc2569654ad79a42d0fbdfb9d6ebb7b50a",
+      "outputSha256": "2a3c5211dfb2eccbc4b06acfeab728ef6a48d71567c0afa57aede81c728b0e46",
       "edits": [
         {
           "start": 50,
@@ -346623,7 +346623,7 @@
           "end": 3517,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 3572,
@@ -346756,7 +346756,7 @@
           "end": 4942,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 5297,
@@ -346847,7 +346847,7 @@
           "end": 6271,
           "symbol": "M:dl.b(ZZZZ)Ljava/lang/String;",
           "original": "b",
-          "renamed": "getSaveResultsLoginPrompt"
+          "renamed": "getDiscardOptionLeadIn"
         },
         {
           "start": 6672,
@@ -347099,7 +347099,7 @@
           "end": 9855,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 9930,
@@ -347190,7 +347190,7 @@
           "end": 10569,
           "symbol": "M:dl.b(ZZZZ)Ljava/lang/String;",
           "original": "b",
-          "renamed": "getSaveResultsLoginPrompt"
+          "renamed": "getDiscardOptionLeadIn"
         },
         {
           "start": 10724,
@@ -348436,7 +348436,7 @@
           "end": 20833,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 20902,
@@ -348471,7 +348471,7 @@
           "end": 21491,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 21538,
@@ -348850,7 +348850,7 @@
           "end": 24478,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 24653,
@@ -351738,7 +351738,7 @@
           "end": 46405,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 46469,
@@ -351822,7 +351822,7 @@
           "end": 47011,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 47069,
@@ -352032,7 +352032,7 @@
           "end": 50000,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 50070,
@@ -352088,7 +352088,7 @@
           "end": 50565,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 50621,
@@ -363148,7 +363148,7 @@
       "original": "lj.java",
       "renamed": "RegistrationAndArchiveErrorText.java",
       "inputSha256": "5260e380fb35986627b29861fc39b964f005cd7e0facf7f331509d2380b21731",
-      "outputSha256": "c22d76dcf7be23536f43f8c5f40b6fa0b9f2c40d546d36d92b681aa28cf400de",
+      "outputSha256": "43e7a4c7f46f4d9b1e307a27306ca9feba45ca802d7879314016214e9379a387",
       "edits": [
         {
           "start": 50,
@@ -363253,7 +363253,7 @@
           "end": 3429,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 3556,
@@ -363274,7 +363274,7 @@
           "end": 3630,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 3682,
@@ -385473,7 +385473,7 @@
       "original": "qc.java",
       "renamed": "FullscreenFocusCanvas.java",
       "inputSha256": "f59a772e1428bb42d6cfab48e915943ea492c99e76a6cbe9b08bd139c945bbf2",
-      "outputSha256": "bbf0544b7c664b8d56892787a272e9649089fc94cfff9bbf437deeb3c59317c7",
+      "outputSha256": "fc5c38cc4a342ee254b151900bc8c99b281e844d8ed5ea76984d219dbe2f850c",
       "edits": [
         {
           "start": 50,
@@ -385900,7 +385900,7 @@
           "end": 5796,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 5797,
@@ -385928,7 +385928,7 @@
           "end": 5992,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 6003,
@@ -385949,7 +385949,7 @@
           "end": 6124,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 6135,
@@ -386019,7 +386019,7 @@
           "end": 6305,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 6314,
@@ -386278,7 +386278,7 @@
           "end": 7210,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 7254,
@@ -386572,7 +386572,7 @@
           "end": 8863,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 8909,
@@ -386782,7 +386782,7 @@
           "end": 9650,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 9659,
@@ -386803,7 +386803,7 @@
           "end": 9709,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 9718,
@@ -386922,7 +386922,7 @@
           "end": 10090,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 10142,
@@ -417520,7 +417520,7 @@
       "original": "vf.java",
       "renamed": "LevelFourAndEmailValidation.java",
       "inputSha256": "16f6407d6fa6c1f55b0a5531008c7d73cdea29aa4382b98175a52786fc294628",
-      "outputSha256": "7b210a150ee383c194a5c19d2acf3d18743b220e39834c637c3ae515adf4716d",
+      "outputSha256": "47416980799ccdda5f99603f159b3282be76ac9af9b8af3574cde32fedee7686",
       "edits": [
         {
           "start": 69,
@@ -417618,14 +417618,14 @@
           "end": 2041,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 2067,
           "end": 2069,
           "symbol": "C:jh",
           "original": "jh",
-          "renamed": "LoginAndLeaderboardMenuState"
+          "renamed": "SecondaryNodeQueueWithCursor"
         },
         {
           "start": 2078,
@@ -428764,10 +428764,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/starcannon"
     },
-    "rulesSha256": "650f97c4f0d9d2a87290bf2f5789ce924922931eac97edfd74673d06354ef70e",
+    "rulesSha256": "0bf06d4278e03e5d528e1b4d7ff6c90db2f275cb2bcea31ca9bbe6f20bb7d4ce",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "62d58dee4b5bd30b4448218ec4c4d9343522e4b4bdf5dd76d9dedff97892ea7c",
-    "outputTreeSha256": "02fe5be9443686b4994cd7dcb3499b86fa403264d3d9e1dd56f7800894d542c3",
+    "outputTreeSha256": "5e4c5159e2885119a2d2248b2b83cc39e17bf208b1bb33bbe73193a10d4ad372",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

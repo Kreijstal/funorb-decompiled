@@ -3280,7 +3280,7 @@ public final class StarCannon extends NetworkGameClient {
         LoginCredentialType.clearStaticReferences((byte) -104);
         LoginCredentials.a((byte) -22);
         SocketArchiveNetworkClient.clearStaticReferences((byte) -98);
-        LoginAndLeaderboardMenuState.clearLoginAndLeaderboardReferences(126);
+        SecondaryNodeQueueWithCursor.clearLoginAndLeaderboardReferences(126);
         NetworkArchiveRequest.clearDeclaredStaticReferences((byte) 108);
         DiskArchiveRequest.clearDeclaredStaticReferences(-64);
         CachedArchiveSource.clearStaticReferences((byte) 113);

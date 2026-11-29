@@ -151,20 +151,20 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           int var8Lifetime1;
           try {
             if (StartupAndTriangleRenderingSupport.field_b == null &&
-              !LoginAndLeaderboardMenuState.pollAccountSocketConnection((byte) -68, param3)) {
+              !SecondaryNodeQueueWithCursor.pollAccountSocketConnection((byte) -68, param3)) {
               stackIn_4_0 = -1;
               return stackIn_4_0;
             }
             if (BossMusicAndConnectionState.field_c == Windows1252AndPowerupState.field_b) {
               if (!param3) {
-                LoginAndLeaderboardMenuState.field_h = DelayedPacketAndLoginHelpers.createLoginCredentialsFromText(false, (byte) -49, param5, param0);
+                SecondaryNodeQueueWithCursor.field_h = DelayedPacketAndLoginHelpers.createLoginCredentialsFromText(false, (byte) -49, param5, param0);
               } else {
                 var10 = (String) null;
-                LoginAndLeaderboardMenuState.field_h = ArchiveRequest.createLoginCredentials(param0, -66, BoundedRandomAccessFile.field_a, (String) null, false);
+                SecondaryNodeQueueWithCursor.field_h = ArchiveRequest.createLoginCredentials(param0, -66, BoundedRandomAccessFile.field_a, (String) null, false);
               }
               PlayfieldEffect.field_b.position = 0;
               PlayfieldEffect.field_b.writeByte(14, -51);
-              PlayfieldEffect.field_b.writeByte(LoginAndLeaderboardMenuState.field_h.getCredentialType((byte) 1).field_j, -92);
+              PlayfieldEffect.field_b.writeByte(SecondaryNodeQueueWithCursor.field_h.getCredentialType((byte) 1).field_j, -92);
               WhirlpoolHasher.flushPendingGamePackets(-1, (byte) 95);
               BossMusicAndConnectionState.field_c = GameTitleAndFullscreenText.field_d;
             }
@@ -188,7 +188,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               NetworkGameClient.pollIncomingPacketBytes(127, 8)) {
               WeightedCacheEntry.field_o = RichTextLayout.field_p.readLong((byte) 5);
               RichTextLayout.field_p.position = 0;
-              RichTextLayout.writeLoginPacket(param3, LoginAndLeaderboardMenuState.field_h, 0, param2, param1);
+              RichTextLayout.writeLoginPacket(param3, SecondaryNodeQueueWithCursor.field_h, 0, param2, param1);
               BossMusicAndConnectionState.field_c = DebouncedFieldValidator.field_a;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -232,7 +232,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
                 stackIn_43_0 = ((8 & var7) != 0);
                 WeightedObjectCache.field_g = stackIn_43_0;
                 stackIn_46_0 = ((4 & var7) != 0);
-                LoginAndLeaderboardMenuState.field_d = stackIn_46_0;
+                SecondaryNodeQueueWithCursor.field_d = stackIn_46_0;
                 if (!WeightedObjectCache.field_g) {
                 }
               }
@@ -251,8 +251,8 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               IntrusiveDequeIterator.field_e = CheckBoxRenderer.normalizeAccountName(param4 ^ -117, var11);
               RegistrationAgreementPane.field_F = RichTextLayout.field_p.readUnsignedByte(7909);
               BossMusicAndConnectionState.field_c = IncomingChatAndAccountDialog.field_a;
-              if (LoginAndLeaderboardMenuState.field_h.getCredentialType((byte) 1) != LoadingTextAndAchievementArtwork.field_d) {
-                if (LoginAndLeaderboardMenuState.field_h.getCredentialType((byte) 1) == ScoreAndInputEventState.field_b) {
+              if (SecondaryNodeQueueWithCursor.field_h.getCredentialType((byte) 1) != LoadingTextAndAchievementArtwork.field_d) {
+                if (SecondaryNodeQueueWithCursor.field_h.getCredentialType((byte) 1) == ScoreAndInputEventState.field_b) {
                   SecondaryNodeDeque.field_b.rememberLoginMethod(DelayedPacketAndLoginHelpers.getActiveApplet(119), true);
                 }
               } else {
@@ -263,7 +263,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
                 RegistrationAndArchiveErrorText.writeAppletSettingsCookie(var6, 118, DelayedPacketAndLoginHelpers.getActiveApplet(param4 + 81));
               }
               if (AccountMenuAndOfferState.field_d <= 0 &&
-                !LoginAndLeaderboardMenuState.field_d) {
+                !SecondaryNodeQueueWithCursor.field_d) {
                 try {
                   JavaScriptBridge.callWithoutArguments(DelayedPacketAndLoginHelpers.getActiveApplet(param4 + 89), "unzap", true);
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {

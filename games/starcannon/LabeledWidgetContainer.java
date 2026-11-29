@@ -152,7 +152,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         int var6Lifetime1;
         var10 = StarCannon.field_A;
         try {
-          LoginAndLeaderboardMenuState.field_c[param0] = param1;
+          SecondaryNodeQueueWithCursor.field_c[param0] = param1;
           var3_int = 0;
           var4 = PowerupDescriptionsAndTypes.field_b;
           var5_ref_int__ = param1;

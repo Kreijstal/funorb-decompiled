@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class LoginAndLeaderboardMenuState {
+final class SecondaryNodeQueueWithCursor {
     static boolean field_d;
     static String field_f;
     static LoginCredentials field_h;
@@ -24,7 +24,7 @@ final class LoginAndLeaderboardMenuState {
           field_h = null;
           return;
         }
-        LoginAndLeaderboardMenuState.selectLocalizedLoadingMessages(107, false);
+        SecondaryNodeQueueWithCursor.selectLocalizedLoadingMessages(107, false);
         field_a = null;
         field_c = (int[][]) null;
         field_h = null;
@@ -183,7 +183,7 @@ final class LoginAndLeaderboardMenuState {
         return null;
     }
 
-    public LoginAndLeaderboardMenuState() {
+    public SecondaryNodeQueueWithCursor() {
         this.field_i = new DualLinkNode();
         this.field_i.secondaryPrevious = this.field_i;
         this.field_i.secondaryNext = this.field_i;

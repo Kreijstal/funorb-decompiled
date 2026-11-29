@@ -62,8 +62,8 @@ final class LevelFourAndEmailValidation {
           IOException var2 = null;
           var3 = StarCannon.field_A;
           try {
-            if (null != LoginAndLeaderboardMenuState.field_b) {
-              LoginAndLeaderboardMenuState.field_b.close(-4628);
+            if (null != SecondaryNodeQueueWithCursor.field_b) {
+              SecondaryNodeQueueWithCursor.field_b.close(-4628);
             }
             if (ScoreSubmissionAndVictoryText.field_j != null) {
               ScoreSubmissionAndVictoryText.field_j.shutdown(6843);

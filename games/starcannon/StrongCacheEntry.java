@@ -49,53 +49,53 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         var2 = ReflectionCheckRequest.field_s;
         ReflectionCheckRequest.field_s = SecondaryNodeDequeIterator.field_b;
         if (param1 == 51) {
-          LoginAndLeaderboardMenuState.field_b.field_d = 2;
-          LoginAndLeaderboardMenuState.field_b.field_p = LoginAndLeaderboardMenuState.field_b.field_p + 1;
+          SecondaryNodeQueueWithCursor.field_b.field_d = 2;
+          SecondaryNodeQueueWithCursor.field_b.field_p = SecondaryNodeQueueWithCursor.field_b.field_p + 1;
           SecondaryNodeDequeIterator.field_b = var2;
-          if (param0 <= LoginAndLeaderboardMenuState.field_b.field_p &&
+          if (param0 <= SecondaryNodeQueueWithCursor.field_b.field_p &&
             param1 == 51) {
             return 2;
           }
-          if (LoginAndLeaderboardMenuState.field_b.field_p >= 2 &&
+          if (SecondaryNodeQueueWithCursor.field_b.field_p >= 2 &&
             param1 == 50) {
             return 5;
           }
         } else {
           if (50 != param1) {
-            LoginAndLeaderboardMenuState.field_b.field_d = 1;
-            LoginAndLeaderboardMenuState.field_b.field_p = LoginAndLeaderboardMenuState.field_b.field_p + 1;
+            SecondaryNodeQueueWithCursor.field_b.field_d = 1;
+            SecondaryNodeQueueWithCursor.field_b.field_p = SecondaryNodeQueueWithCursor.field_b.field_p + 1;
             SecondaryNodeDequeIterator.field_b = var2;
-            if (param0 <= LoginAndLeaderboardMenuState.field_b.field_p &&
+            if (param0 <= SecondaryNodeQueueWithCursor.field_b.field_p &&
               param1 == 51) {
               return 2;
             }
-            if (LoginAndLeaderboardMenuState.field_b.field_p >= 2 &&
+            if (SecondaryNodeQueueWithCursor.field_b.field_p >= 2 &&
               param1 == 50) {
               return 5;
             }
-            if (LoginAndLeaderboardMenuState.field_b.field_p >= 4) {
+            if (SecondaryNodeQueueWithCursor.field_b.field_p >= 4) {
               return 1;
             }
             return -1;
           }
-          LoginAndLeaderboardMenuState.field_b.field_d = 5;
-          LoginAndLeaderboardMenuState.field_b.field_p = LoginAndLeaderboardMenuState.field_b.field_p + 1;
+          SecondaryNodeQueueWithCursor.field_b.field_d = 5;
+          SecondaryNodeQueueWithCursor.field_b.field_p = SecondaryNodeQueueWithCursor.field_b.field_p + 1;
           SecondaryNodeDequeIterator.field_b = var2;
-          if (param0 <= LoginAndLeaderboardMenuState.field_b.field_p) {
+          if (param0 <= SecondaryNodeQueueWithCursor.field_b.field_p) {
             if (param1 == 51) {
               return 2;
             }
-            if (LoginAndLeaderboardMenuState.field_b.field_p >= 2 &&
+            if (SecondaryNodeQueueWithCursor.field_b.field_p >= 2 &&
               param1 == 50) {
               return 5;
             }
-            if (LoginAndLeaderboardMenuState.field_b.field_p >= 4) {
+            if (SecondaryNodeQueueWithCursor.field_b.field_p >= 4) {
               return 1;
             }
             return -1;
           }
-          if (LoginAndLeaderboardMenuState.field_b.field_p < 2) {
-            if (LoginAndLeaderboardMenuState.field_b.field_p >= 4) {
+          if (SecondaryNodeQueueWithCursor.field_b.field_p < 2) {
+            if (SecondaryNodeQueueWithCursor.field_b.field_p >= 4) {
               return 1;
             }
             return -1;
@@ -104,7 +104,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
             return 5;
           }
         }
-        if (LoginAndLeaderboardMenuState.field_b.field_p < 4) {
+        if (SecondaryNodeQueueWithCursor.field_b.field_p < 4) {
           return -1;
         }
         return 1;

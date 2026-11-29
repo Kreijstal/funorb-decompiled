@@ -100,7 +100,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     }
 
     final static void e(byte param0) {
-        LoginAndLeaderboardMenuState.field_c[4] = new int[]{5};
+        SecondaryNodeQueueWithCursor.field_c[4] = new int[]{5};
         if (param0 >= -64) {
           field_s = (String) null;
           IndexedSpriteLoadingAndMenuGraphics.field_a[4] = new MenuScreen(4);

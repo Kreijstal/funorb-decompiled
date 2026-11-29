@@ -520,7 +520,7 @@ abstract class NetworkGameClient extends GameApplet {
         var10.dispose();
         this.setBackground(java.awt.Color.black);
         InstructionsAndAchievementResources.field_b = this.field_n;
-        LoginAndLeaderboardMenuState.selectLocalizedLoadingMessages(InstructionsAndAchievementResources.field_b, param4);
+        SecondaryNodeQueueWithCursor.selectLocalizedLoadingMessages(InstructionsAndAchievementResources.field_b, param4);
         ProxyAuthenticationRequiredException.initializeGameConnectionState(this.field_u, InstructionsAndAchievementResources.field_b, 5000, LogoMeshAndSoftwareDrawing.field_e, param6, 22692, this.field_l, this.field_s, this.field_w, this.field_v, this.field_p, 5000, param0, this.field_q);
         LeaderboardFilterAndInputState.initializeArchiveServices(InstructionsAndAchievementResources.field_b, this.field_p, LogoMeshAndSoftwareDrawing.field_e, this.field_q, 78, this.field_w, param0, this.field_u, this.field_v);
         AccountCreationPhaseAndText.initializePunctuationKeyMappings(4039);

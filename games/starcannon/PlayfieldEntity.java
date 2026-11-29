@@ -223,7 +223,7 @@ final class PlayfieldEntity extends IntrusiveNode {
 
     final static int pollArchiveDownloadState(int param0) {
         LoginScreenState.field_b.pollArchiveSources((byte) -71);
-        if (!LoginAndLeaderboardMenuState.field_b.pollNetwork((byte) -62)) {
+        if (!SecondaryNodeQueueWithCursor.field_b.pollNetwork((byte) -62)) {
           return PcmOutputWorker.a((byte) 125);
         }
         if (param0 != 0) {
@@ -1416,7 +1416,7 @@ final class PlayfieldEntity extends IntrusiveNode {
           var13 = param5.getIdentifier(123);
           var8 = param4.getIdentifier(123);
           if (StartupAndTriangleRenderingSupport.field_b == null &&
-            !LoginAndLeaderboardMenuState.pollAccountSocketConnection((byte) -68, false)) {
+            !SecondaryNodeQueueWithCursor.pollAccountSocketConnection((byte) -68, false)) {
             stackIn_4_0 = -1;
             return stackIn_4_0;
           }
