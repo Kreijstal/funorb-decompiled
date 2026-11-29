@@ -41,7 +41,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
         try {
           TextLayout.disposeClientFrames(-11449);
           if (AwtRasterBuffer.field_f != null) {
-            ValidationStatusIcon.a(AwtRasterBuffer.field_f, (byte) -117);
+            ValidationStatusIcon.detachCanvasInputListeners(AwtRasterBuffer.field_f, (byte) -117);
             AwtRasterBuffer.field_f.exitFullscreen((byte) -107, TextAccountCredentials.field_k);
           }
           if (param0) {
@@ -384,7 +384,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           if (ResourceArchive.isMessageDialogActive(false)) {
             CanvasInputAndNoticeSupport.configureNoticePanelFrame(15, NodeHashTableIterator.field_e, 15, -3);
           } else {
-            if (FullscreenNoticeType.a((byte) 90)) {
+            if (FullscreenNoticeType.refreshConnectionLostTimeout((byte) 90)) {
               stackIn_50_0 = param0 + 25905;
               if (null != AwtRasterBuffer.field_f) {
                 stackIn_51_1 = true;
@@ -430,7 +430,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           if (AwtRasterBuffer.field_f != null &&
             AwtRasterBuffer.field_f.focusLost) {
             SocialContactEntry.exitFullscreen(3591);
-            NameSuggestionsPanel.k(param0 - 15241);
+            NameSuggestionsPanel.configureActiveClientNotice(param0 - 15241);
           }
           stackIn_9_1 = 99;
           stackIn_10_2 = (null != AwtRasterBuffer.field_f);
@@ -464,7 +464,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
                   if ((var2_int == 1 ||
                     var2_int == 2)) {
                     if (AwtRasterBuffer.field_f != null) {
-                      ValidationStatusIcon.a(AwtRasterBuffer.field_f, (byte) 47);
+                      ValidationStatusIcon.detachCanvasInputListeners(AwtRasterBuffer.field_f, (byte) 47);
                       AwtRasterBuffer.field_f.exitFullscreen((byte) -107, TextAccountCredentials.field_k);
                       AwtRasterBuffer.field_f = null;
                     }
@@ -537,7 +537,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
                       if (ResourceArchive.isMessageDialogActive(false)) {
                         PasswordValidator.transitionFromGuestPlayToLogin(param0 ^ -15328);
                       } else {
-                        DialogMessagePane.b(false);
+                        DialogMessagePane.openLoginFromGuestPlayWithAccountOption(false);
                       }
                       ArchiveShutdownAndResponseSupport.field_e = 2;
                     }
@@ -546,7 +546,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
                       if (GameMenuAndGuestPlaySupport.isGuestPlay(false)) {
                         MouseInputHandler.field_b = HighscoreSubmissionAndStartupSupport.field_c;
                       } else {
-                        IntrusiveNodeHashTable.a(false);
+                        IntrusiveNodeHashTable.requestProgressMarkersIfNeeded(false);
                         if (null != DebouncedFieldValidator.field_f) {
                           DebouncedFieldValidator.field_f.submitScoreIfEligible((byte) 4);
                         }
@@ -557,7 +557,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
                         MouseInputHandler.field_b = ArchiveRetryAndInputState.field_c;
                         BytePayloadReadRequest.a((byte) -101, MouseInputHandler.field_b);
                         if (ResourceArchive.isMessageDialogActive(false)) {
-                          AlphaWidgetContainer.a((byte) 122, false);
+                          AlphaWidgetContainer.configureGameNoticeDisplay((byte) 122, false);
                         }
                       }
                       ArchiveShutdownAndResponseSupport.field_e = 3;
@@ -572,8 +572,8 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
                 }
               }
             } else {
-              IntrusiveNodeHashTable.a(false);
-              IntrusiveDeque.a(false, 31645);
+              IntrusiveNodeHashTable.requestProgressMarkersIfNeeded(false);
+              IntrusiveDeque.updateAchievementUiAndSyncProgress(false, 31645);
               if (this.isGameplaySessionReady(0) &&
                 FrameTimer.field_b <= 0) {
                 if (ArchiveRetryAndInputState.field_c == 6) {
@@ -587,14 +587,14 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
             }
           }
           stackIn_130_0 = (MouseInputHandler.field_b == 6) || (MouseInputHandler.field_b == 10);
-          IntrusiveDeque.a(stackIn_130_0, 31645);
+          IntrusiveDeque.updateAchievementUiAndSyncProgress(stackIn_130_0, 31645);
           if (ResourceArchive.isMessageDialogActive(false)) {
             var2_intLifetime1 = NoticeAndStartupArtwork.pollClientNoticeAction(5);
             if (var2_intLifetime1 == 2) {
               SocialContactEntry.exitFullscreen(3591);
             } else {
               if (var2_intLifetime1 == 3) {
-                AlphaWidgetContainer.a((byte) 122, true);
+                AlphaWidgetContainer.configureGameNoticeDisplay((byte) 122, true);
               } else {
                 if (var2_intLifetime1 == 4) {
                   ClientNoticeAndMenuTransitions.beginMenuPageTransition(0, 0, 0);
@@ -608,7 +608,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           if (param0 != 15245) {
             field_E = (String) null;
           }
-          while (ValidationStatusIcon.a(GameMenuAndGuestPlaySupport.field_c, (byte) 125)) {
+          while (ValidationStatusIcon.pollIncomingGamePacket(GameMenuAndGuestPlaySupport.field_c, (byte) 125)) {
             this.dispatchCommonPacket(-28710);
           }
           SocketConnector.flushGamePackets((byte) -71, 0);
@@ -631,7 +631,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
         RuntimeException var2 = null;
         try {
           if (null != BufferedRandomAccessFile.field_j) {
-            ModalDialog.a(-9585, BufferedRandomAccessFile.field_j);
+            ModalDialog.loadLocalizedGameText(-9585, BufferedRandomAccessFile.field_j);
             BufferedRandomAccessFile.field_j = null;
             ViewportSizingController.resetFrameTiming((byte) 103);
           }
@@ -703,47 +703,47 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
                               return false;
                             }
                             if (decompiledFrameRemainder0) {
-                              ResourceArchive.setLoadingStatus(KeyboardInputHandler.a(TextFieldValidator.field_j, "basic", LogoMeshMaterial.field_a, 1, MenuAndReconnectSupport.field_i), -24119, 59.0f);
+                              ResourceArchive.setLoadingStatus(KeyboardInputHandler.formatArchiveGroupLoadingProgress(TextFieldValidator.field_j, "basic", LogoMeshMaterial.field_a, 1, MenuAndReconnectSupport.field_i), -24119, 59.0f);
                               return false;
                             }
                           }
                           if (decompiledFrameRemainder0) {
-                            ResourceArchive.setLoadingStatus(KeyboardInputHandler.a(TextFieldValidator.field_j, "basic", LogoMeshMaterial.field_a, param0 - 35, MenuAndReconnectSupport.field_i), -24119, 58.0f);
+                            ResourceArchive.setLoadingStatus(KeyboardInputHandler.formatArchiveGroupLoadingProgress(TextFieldValidator.field_j, "basic", LogoMeshMaterial.field_a, param0 - 35, MenuAndReconnectSupport.field_i), -24119, 58.0f);
                             return false;
                           }
                         }
                         if (decompiledFrameRemainder0) {
-                          ResourceArchive.setLoadingStatus(KeyboardInputHandler.a(TextFieldValidator.field_j, "basic", LogoMeshMaterial.field_a, 1, MenuAndReconnectSupport.field_i), -24119, 56.0f);
+                          ResourceArchive.setLoadingStatus(KeyboardInputHandler.formatArchiveGroupLoadingProgress(TextFieldValidator.field_j, "basic", LogoMeshMaterial.field_a, 1, MenuAndReconnectSupport.field_i), -24119, 56.0f);
                           return false;
                         }
                       }
                       if (decompiledFrameRemainder0) {
-                        ResourceArchive.setLoadingStatus(KeyboardInputHandler.a(ActiveSoundEffect.field_k, "", PacketBuffer.field_f, param0 ^ 37, TutorialAndRasterBlendSupport.field_a), param0 - 24155, 55.0f);
+                        ResourceArchive.setLoadingStatus(KeyboardInputHandler.formatArchiveGroupLoadingProgress(ActiveSoundEffect.field_k, "", PacketBuffer.field_f, param0 ^ 37, TutorialAndRasterBlendSupport.field_a), param0 - 24155, 55.0f);
                         return false;
                       }
                     }
                     if (decompiledFrameRemainder0) {
-                      ResourceArchive.setLoadingStatus(KeyboardInputHandler.a(ProgressMessageDialog.field_fb, "", MouseAndClearanceState.field_e, 1, DiskCacheWorker.field_b), param0 - 24155, 51.0f);
+                      ResourceArchive.setLoadingStatus(KeyboardInputHandler.formatArchiveGroupLoadingProgress(ProgressMessageDialog.field_fb, "", MouseAndClearanceState.field_e, 1, DiskCacheWorker.field_b), param0 - 24155, 51.0f);
                       return false;
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    ResourceArchive.setLoadingStatus(KeyboardInputHandler.a(ActiveSoundEffect.field_k, "", LogoMeshMaterial.field_a, 1, MenuAndReconnectSupport.field_i), param0 - 24155, 50.0f);
+                    ResourceArchive.setLoadingStatus(KeyboardInputHandler.formatArchiveGroupLoadingProgress(ActiveSoundEffect.field_k, "", LogoMeshMaterial.field_a, 1, MenuAndReconnectSupport.field_i), param0 - 24155, 50.0f);
                     return false;
                   }
                 }
                 if (decompiledFrameRemainder0) {
-                  ResourceArchive.setLoadingStatus(KeyboardInputHandler.a(RiverAssetsAndShutdownSupport.field_b, "", RasterCanvasAndPointerSupport.field_a, 1, NodeHashTableIterator.field_a), -24119, 35.0f);
+                  ResourceArchive.setLoadingStatus(KeyboardInputHandler.formatArchiveGroupLoadingProgress(RiverAssetsAndShutdownSupport.field_b, "", RasterCanvasAndPointerSupport.field_a, 1, NodeHashTableIterator.field_a), -24119, 35.0f);
                   return false;
                 }
               }
               if (decompiledFrameRemainder0) {
-                ResourceArchive.setLoadingStatus(KeyboardInputHandler.a(CheckboxPainter.field_d, "", ClientNoticeTextResources.field_b, 1, ButtonWidget.field_y), -24119, 25.0f);
+                ResourceArchive.setLoadingStatus(KeyboardInputHandler.formatArchiveGroupLoadingProgress(CheckboxPainter.field_d, "", ClientNoticeTextResources.field_b, 1, ButtonWidget.field_y), -24119, 25.0f);
                 return false;
               }
             }
             if (decompiledFrameRemainder0) {
-              ResourceArchive.setLoadingStatus(KeyboardInputHandler.a(HighscoreAndMeshSupport.field_a, "", ClientNoticeTextResources.field_b, 1, ButtonWidget.field_y), param0 ^ -24083, 15.0f);
+              ResourceArchive.setLoadingStatus(KeyboardInputHandler.formatArchiveGroupLoadingProgress(HighscoreAndMeshSupport.field_a, "", ClientNoticeTextResources.field_b, 1, ButtonWidget.field_y), param0 ^ -24083, 15.0f);
               return false;
             }
           }
@@ -795,8 +795,8 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           VineParticle.buildTutorialHintSprites(-106);
           ClientNoticeAndMenuTransitions.allocateAchievementPanelBuffers((byte) -31);
           if (!GameMenuAndGuestPlaySupport.isGuestPlay(false)) {
-            FullscreenStatusDialog.field_S = PcmResampler.a(41, 10, 3, 1, -46);
-            IntrusiveNodeHashTable.a(false);
+            FullscreenStatusDialog.field_S = PcmResampler.getOrRequestHighscoreTable(41, 10, 3, 1, -46);
+            IntrusiveNodeHashTable.requestProgressMarkersIfNeeded(false);
           }
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

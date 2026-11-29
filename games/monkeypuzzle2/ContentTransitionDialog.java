@@ -204,7 +204,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         return super.advanceDialogAnimation(-23913);
     }
 
-    final static String a(byte param0, boolean param1, CharSequence param2) {
+    final static String getAccountNameStructureError(byte param0, boolean param1, CharSequence param2) {
         String stackIn_3_0 = null;
         String stackIn_8_0 = null;
         String stackIn_13_0 = null;
@@ -234,13 +234,13 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           var3_int = param2.length();
           if (var3_int >= 1 &&
             12 >= var3_int) {
-            var4 = BoundedRandomAccessFile.a((byte) 109, param2);
+            var4 = BoundedRandomAccessFile.normalizeAccountName((byte) 109, param2);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!GameMenuAndGuestPlaySupport.isAccountNameSeparator(-61, var4.charAt(0)) &&
                 !GameMenuAndGuestPlaySupport.isAccountNameSeparator(-57, var4.charAt(-1 + var4.length()))) {
                 if (param0 > -92) {
-                  ContentTransitionDialog.a((byte) 28, false, (CharSequence) null);
+                  ContentTransitionDialog.getAccountNameStructureError((byte) 28, false, (CharSequence) null);
                 }
                 var5 = 0;
                 var6 = 0;
@@ -395,7 +395,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         }
     }
 
-    final static void a(byte param0, int param1, String param2) {
+    final static void handleGameLoginResult(byte param0, int param1, String param2) {
         int var3_int = 0;
         RuntimeException stackIn_28_0 = null;
         StringBuilder stackIn_28_1 = null;

@@ -164,7 +164,7 @@ class MenuAndReconnectSupport extends DualLinkNode {
         }
         if (null != ShortValueWriteRequest.field_f) {
           ShortValueWriteRequest.field_f.closeDialog((byte) -75);
-          var1 = DebouncedFieldValidator.b(0);
+          var1 = DebouncedFieldValidator.getReconnectAccountIdentifier(0);
           NoticeAndStartupArtwork.field_e = new LoginPanel(var1, (String) null, true, false, false);
           if (param0 == 28) {
             VineParticle.field_j.showDialog((byte) -54, StripedProgressWidget.field_C);
@@ -178,7 +178,7 @@ class MenuAndReconnectSupport extends DualLinkNode {
           StripedProgressWidget.field_C.finishResize(-21);
           return;
         }
-        var1Lifetime1 = DebouncedFieldValidator.b(0);
+        var1Lifetime1 = DebouncedFieldValidator.getReconnectAccountIdentifier(0);
         NoticeAndStartupArtwork.field_e = new LoginPanel(var1Lifetime1, (String) null, true, false, false);
         if (param0 != 28) {
           field_i = (String) null;

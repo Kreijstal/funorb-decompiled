@@ -214,7 +214,7 @@ class ButtonWidget extends UiWidget {
         }
     }
 
-    final static void i(int param0) {
+    final static void acknowledgeShortValueWrite(int param0) {
         GamePacketBuffer var3 = null;
         ShortValueWriteRequest var1 = (ShortValueWriteRequest) (CanvasInputAndNoticeSupport.field_a.beginBackward((byte) -117));
         int var2 = -29 % ((-53 - param0) / 58);
@@ -235,7 +235,7 @@ class ButtonWidget extends UiWidget {
         field_z = null;
         field_y = null;
         if (param0 > -26) {
-          ButtonWidget.i(28);
+          ButtonWidget.acknowledgeShortValueWrite(28);
         }
     }
 

@@ -148,7 +148,7 @@ final class UnderlinedLinkPainter implements WidgetRenderer {
           EmailQueryState.field_a = ProxySocketConnector.createAvailabilityQuery(-66, "");
           EmailQueryState.field_a.complete(16564, false);
           SharedInterfaceAssets.loadCommonInterfaceAssets(param2, param0, param4, param3 - 3249767);
-          GrowableIntArray.a(-2);
+          GrowableIntArray.initializeAccountDialogs(-2);
           LogoMeshMaterial.field_c = HighscoreSubmissionAndStartupSupport.field_a;
           BufferedRandomAccessFile.field_d = HighscoreSubmissionAndStartupSupport.field_a;
         } catch (RuntimeException runtimeException) {

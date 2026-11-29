@@ -63,7 +63,7 @@ final class ArchiveConnectionSupport {
             if (WidgetStyleProperties.field_T == 2) {
               ProxyAuthenticationRequiredException.field_a = new BufferedSocket((java.net.Socket) (ArchiveSocketRequestState.field_a.result), ArchiveLoadStage.field_g);
               var2 = new PacketBuffer(13);
-              LoginPanel.a(VineAndMusicSupport.field_d, var2, SocketArchiveNetworkClient.field_q, false, SocialContactEntry.field_eb);
+              LoginPanel.writeUpdateHandshakeHeader(VineAndMusicSupport.field_d, var2, SocketArchiveNetworkClient.field_q, false, SocialContactEntry.field_eb);
               var2.writeByte(15, -49152);
               var2.writeInt(param0 - 803539347, BytePayloadRequest.field_f);
               ProxyAuthenticationRequiredException.field_a.enqueueWrite(var2.payload, 0, (byte) 93, 13);

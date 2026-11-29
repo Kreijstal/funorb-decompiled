@@ -38,7 +38,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param0);
-          if (!AccountNameAndNoticeHitTesting.a(var4, false)) {
+          if (!AccountNameAndNoticeHitTesting.isValidDisplayName(var4, false)) {
             stackIn_2_0 = IsaacRandom.field_h;
             return stackIn_2_0;
           }
@@ -146,7 +146,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var6 = (CharSequence) ((Object) param1);
-          var3 = QuickChatPhraseDefinition.a((byte) 122, var6);
+          var3 = QuickChatPhraseDefinition.getDisplayNameFormatError((byte) 122, var6);
           if (var3 != null) {
             stackIn_3_0 = var3;
             return stackIn_3_0;

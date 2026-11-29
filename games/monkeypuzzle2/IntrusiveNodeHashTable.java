@@ -24,7 +24,7 @@ final class IntrusiveNodeHashTable {
         field_d = null;
     }
 
-    final static void a(boolean param0) {
+    final static void requestProgressMarkersIfNeeded(boolean param0) {
         if (GameMenuAndGuestPlaySupport.isGuestPlay(param0)) {
           return;
         }

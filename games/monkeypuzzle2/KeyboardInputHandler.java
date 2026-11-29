@@ -133,7 +133,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         }
     }
 
-    final static String a(ResourceArchive param0, String param1, String param2, int param3, String param4) {
+    final static String formatArchiveGroupLoadingProgress(ResourceArchive param0, String param1, String param2, int param3, String param4) {
         RuntimeException var5 = null;
         String stackIn_2_0 = null;
         String stackIn_5_0 = null;

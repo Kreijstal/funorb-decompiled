@@ -235,7 +235,7 @@ final class GameMenuPage {
                     stackIn_66_1 = -88;
                     stackIn_67_2 = (0 != FrameTimer.field_b);
                     stackIn_70_3 = (DebouncedFieldValidator.field_f.field_A != 0);
-                    ((BinaryBitmapFont) (Object) stackIn_66_0).drawCentred(AccountRequestState.a(stackIn_66_1, stackIn_67_2, stackIn_70_3, false), 320, 20 + (var4Lifetime1 + var5Lifetime1 * 3), 1, -1);
+                    ((BinaryBitmapFont) (Object) stackIn_66_0).drawCentred(AccountRequestState.getAlternativeButtonPromptPrefix(stackIn_66_1, stackIn_67_2, stackIn_70_3, false), 320, 20 + (var4Lifetime1 + var5Lifetime1 * 3), 1, -1);
                     stackIn_72_0 = var3_ref_vk;
                     stackIn_73_1 = (DebouncedFieldValidator.field_f.field_A != 0);
                     stackIn_75_2 = 122;
@@ -435,7 +435,7 @@ final class GameMenuPage {
         int[] var19;
         var14 = MonkeyPuzzle2.field_F ? 1 : 0;
         if (FullscreenStatusDialog.field_S == null) {
-          FullscreenStatusDialog.field_S = PcmResampler.a(41, 10, 3, 1, -114);
+          FullscreenStatusDialog.field_S = PcmResampler.getOrRequestHighscoreTable(41, 10, 3, 1, -114);
         }
         if (param0 < 39) {
           var15 = (Throwable) null;
@@ -1216,7 +1216,7 @@ final class GameMenuPage {
                   break;
                 }
               }
-              AlphaWidgetContainer.a((byte) 122, param1);
+              AlphaWidgetContainer.configureGameNoticeDisplay((byte) 122, param1);
               if (var8 == 0) {
                 break;
               }

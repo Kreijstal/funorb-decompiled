@@ -10,7 +10,7 @@ final class RiverAssetsAndShutdownSupport {
     final static void shutdownClientServices(int param0) {
         ArchiveNetworkClient.exitFullscreenAndRestoreWindow((byte) 102);
         if (IntHashTable.field_e != null) {
-          ValidationStatusIcon.a(IntHashTable.field_e, (byte) -118);
+          ValidationStatusIcon.detachCanvasInputListeners(IntHashTable.field_e, (byte) -118);
         }
         GameSocketAndFontSupport.clearSharedInputHandler(true);
         MatchingFieldValidator.clearSharedMouseHandler(false);

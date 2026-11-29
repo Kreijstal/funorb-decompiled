@@ -289,7 +289,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
     QuickChatPhraseDefinition() {
     }
 
-    final static String a(byte param0, CharSequence param1) {
+    final static String getDisplayNameFormatError(byte param0, CharSequence param1) {
         RuntimeException var2 = null;
         CharSequence var3 = null;
         String stackIn_3_0 = null;
@@ -300,7 +300,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         try {
           if (param0 != 122) {
             var3 = (CharSequence) null;
-            QuickChatPhraseDefinition.a((byte) -13, (CharSequence) null);
+            QuickChatPhraseDefinition.getDisplayNameFormatError((byte) -13, (CharSequence) null);
           }
           stackIn_3_0 = VineParticle.getDisplayNameValidationError(false, param1, 17212);
           return stackIn_3_0;

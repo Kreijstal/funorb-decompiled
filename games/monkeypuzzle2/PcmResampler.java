@@ -153,7 +153,7 @@ final class PcmResampler {
         }
     }
 
-    final static HighscoreTableRequest a(int param0, int param1, int param2, int param3, int param4) {
+    final static HighscoreTableRequest getOrRequestHighscoreTable(int param0, int param1, int param2, int param3, int param4) {
         int var7 = MonkeyPuzzle2.field_F ? 1 : 0;
         HighscoreTableRequest var5 = (HighscoreTableRequest) (AsyncUrlDownload.field_d.beginBackward((byte) -117));
         int var6 = -26 / ((11 - param4) / 54);
@@ -172,7 +172,7 @@ final class PcmResampler {
         return var5;
     }
 
-    final static byte[] a(byte param0, String param1) {
+    final static byte[] readLocalizedGameTextBytes(byte param0, String param1) {
         RuntimeException var2 = null;
         byte[] stackIn_2_0 = null;
         byte[] stackIn_4_0 = null;

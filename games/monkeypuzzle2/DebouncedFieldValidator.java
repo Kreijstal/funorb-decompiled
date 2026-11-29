@@ -23,7 +23,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         return (FieldValidationState) null;
     }
 
-    final static String b(int param0) {
+    final static String getReconnectAccountIdentifier(int param0) {
         String var1 = "";
         if (null != NoticeAndStartupArtwork.field_e) {
           var1 = NoticeAndStartupArtwork.field_e.getAccountIdentifier(32);

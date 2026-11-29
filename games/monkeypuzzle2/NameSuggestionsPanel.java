@@ -12,14 +12,14 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
     static String field_B;
     static String field_G;
 
-    final static void k(int param0) {
+    final static void configureActiveClientNotice(int param0) {
         if (!ResourceArchive.isMessageDialogActive(false)) {
           return;
         }
         SingleChildWidgetContainer.configureClientNotice(-95, false, param0);
     }
 
-    final static void a(int param0, byte param1) {
+    final static void unpackContactFilterSettings(int param0, byte param1) {
         GzipDecompressor.field_c = param0 >> 4 & 3;
         int var2 = 51 / ((param1 + 78) / 35);
         if (!(GzipDecompressor.field_c <= 2)) {
@@ -54,7 +54,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
             var3_int = param0.length;
             this.field_C = new String[var3_int];
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
-              this.field_C[var4_int] = IntrusiveDeque.a((byte) 83, (CharSequence) ((Object) param0[var4_int])).replace(' ', ' ');
+              this.field_C[var4_int] = IntrusiveDeque.formatCanonicalDisplayName((byte) 83, (CharSequence) ((Object) param0[var4_int])).replace(' ', ' ');
             }
             var4 = new UnderlinedLinkPainter(ButtonWidget.field_z, 0, 1);
             this.field_A = new ButtonWidget[var3_int + 1];

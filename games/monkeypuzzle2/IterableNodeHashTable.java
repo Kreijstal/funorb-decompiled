@@ -72,7 +72,7 @@ final class IterableNodeHashTable implements Iterable {
         return (Iterator) ((Object) new NodeHashTableIterator(this));
     }
 
-    final static void a(int param0) {
+    final static void showAccountRegistrationForm(int param0) {
         ResizableModalDialog.field_F = new AccountRegistrationPanel();
         if (param0 == 0) {
           StripedProgressWidget.field_C.replaceContent((byte) 121, ResizableModalDialog.field_F);
@@ -126,7 +126,7 @@ final class IterableNodeHashTable implements Iterable {
     public static void b(int param0) {
         field_b = null;
         if (param0 < 16) {
-          IterableNodeHashTable.a(24);
+          IterableNodeHashTable.showAccountRegistrationForm(24);
         }
     }
 
@@ -134,7 +134,7 @@ final class IterableNodeHashTable implements Iterable {
         IntrusiveNode var5 = null;
         try {
           if (!param1) {
-            IterableNodeHashTable.a(27);
+            IterableNodeHashTable.showAccountRegistrationForm(27);
           }
           if (param2.next != null) {
             param2.unlink(-19822);

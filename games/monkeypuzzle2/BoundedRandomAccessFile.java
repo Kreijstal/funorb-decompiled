@@ -76,7 +76,7 @@ final class BoundedRandomAccessFile {
           this.field_a.write(param2, param0, param3);
           if (param1 != 68) {
             CharSequence var6 = (CharSequence) null;
-            BoundedRandomAccessFile.a((byte) -58, (CharSequence) null);
+            BoundedRandomAccessFile.normalizeAccountName((byte) -58, (CharSequence) null);
           }
           this.field_i = this.field_i + (long)param3;
         } catch (RuntimeException runtimeException) {
@@ -84,7 +84,7 @@ final class BoundedRandomAccessFile {
         }
     }
 
-    final static String a(byte param0) {
+    final static String getActiveAccountEmail(byte param0) {
         if (BufferedRandomAccessFile.field_d == ConnectionAndSpriteSupport.field_b) {
           return LevelArchiveAndAudioSupport.field_b;
         }
@@ -117,7 +117,7 @@ final class BoundedRandomAccessFile {
         }
     }
 
-    final static void a(boolean param0, int param1, java.applet.Applet param2, String param3) {
+    final static void openExternalUrl(boolean param0, int param1, java.applet.Applet param2, String param3) {
         try {
           java.net.MalformedURLException var4 = null;
           RuntimeException var4_ref = null;
@@ -139,7 +139,7 @@ final class BoundedRandomAccessFile {
                 return;
               }
               var5 = (CharSequence) null;
-              BoundedRandomAccessFile.a((byte) -97, (CharSequence) null);
+              BoundedRandomAccessFile.normalizeAccountName((byte) -97, (CharSequence) null);
               return;
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -179,12 +179,12 @@ final class BoundedRandomAccessFile {
         field_f = (float[][]) null;
         field_e = null;
         if (param0 != -77) {
-          BoundedRandomAccessFile.a((byte) -78);
+          BoundedRandomAccessFile.getActiveAccountEmail((byte) -78);
           return;
         }
     }
 
-    final static String a(byte param0, CharSequence param1) {
+    final static String normalizeAccountName(byte param0, CharSequence param1) {
         int var6 = 0;
         StringBuilder discarded$0 = null;
         String stackIn_6_0 = null;

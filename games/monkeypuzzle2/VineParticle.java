@@ -250,7 +250,7 @@ final class VineParticle extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         var5 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          var3 = ContentTransitionDialog.a((byte) -123, param0, param1);
+          var3 = ContentTransitionDialog.getAccountNameStructureError((byte) -123, param0, param1);
           if (var3 != null) {
             stackIn_3_0 = var3;
             return stackIn_3_0;

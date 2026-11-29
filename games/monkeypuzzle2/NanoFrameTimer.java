@@ -130,7 +130,7 @@ final class NanoFrameTimer extends FrameTimer {
         return var4;
     }
 
-    final static java.net.URL a(java.applet.Applet param0, byte param1, java.net.URL param2) {
+    final static java.net.URL applyAppletContextToNavigationUrl(java.applet.Applet param0, byte param1, java.net.URL param2) {
         Object var3 = null;
         Object var4 = null;
         java.net.URL stackIn_2_0 = null;

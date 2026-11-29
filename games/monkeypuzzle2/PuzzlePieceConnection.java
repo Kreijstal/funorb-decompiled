@@ -394,8 +394,8 @@ final class PuzzlePieceConnection extends IntrusiveNode {
         }
     }
 
-    final static void a(boolean param0) {
-        ChatMessage.b(-16);
+    final static void showProgressAndEnterGuestPlay(boolean param0) {
+        ChatMessage.showProgressNotice(-16);
         MouseInputHandler.queueAccountDialogAction(4, param0);
     }
 

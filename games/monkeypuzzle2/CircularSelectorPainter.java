@@ -50,7 +50,7 @@ final class CircularSelectorPainter implements WidgetRenderer {
             TextAccountCredentials.field_i = SecondaryNodeHashTable.joinText(new CharSequence[]{(CharSequence) ((Object) TextAccountCredentials.field_i), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) VineDistanceConstraint.field_n)}, (byte) -125);
           }
           ShortValueWriteRequest.field_f.closeDialog((byte) -75);
-          ChatMessage.b(34);
+          ChatMessage.showProgressNotice(34);
         }
     }
 

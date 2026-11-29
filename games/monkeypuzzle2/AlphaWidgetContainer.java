@@ -7,7 +7,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     static String field_E;
     static int field_D;
 
-    final static boolean a(String param0, String param1, byte param2) {
+    final static boolean containsTextOrReverseIgnoringUnderscores(String param0, String param1, byte param2) {
         String var3 = null;
         int var4 = 0;
         boolean stackIn_5_0 = false;
@@ -81,7 +81,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         this.field_F = 256;
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void configureGameNoticeDisplay(byte param0, boolean param1) {
         int var2 = 0;
         BinaryBitmapFont var3 = null;
         int var4 = MonkeyPuzzle2.field_F ? 1 : 0;

@@ -51,12 +51,12 @@ abstract class ModalDialog extends WidgetContainer {
         }
     }
 
-    final static void d(byte param0) {
+    final static void showReconnectAccountDialog(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
           if (param0 != -117) {
-            ModalDialog.a(-20);
+            ModalDialog.getMouseIdleTicks(-20);
           }
           RememberedLoginMethod.resetAccountFlowState(-1);
           MonkeyPuzzleGame.field_L = true;
@@ -97,7 +97,7 @@ abstract class ModalDialog extends WidgetContainer {
         }
     }
 
-    final static int a(int param0) {
+    final static int getMouseIdleTicks(int param0) {
         RuntimeException var1 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
@@ -170,7 +170,7 @@ abstract class ModalDialog extends WidgetContainer {
         }
     }
 
-    final static void a(int param0, ResourceArchive param1) {
+    final static void loadLocalizedGameText(int param0, ResourceArchive param1) {
         RuntimeException stackIn_144_0 = null;
         StringBuilder stackIn_144_1 = null;
         String stackIn_145_2 = null;
@@ -217,162 +217,162 @@ abstract class ModalDialog extends WidgetContainer {
         byte[] var2Lifetime38;
         try {
           SectorCacheStore.field_b = param1;
-          var2 = PcmResampler.a((byte) 76, "score_colon_space");
+          var2 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "score_colon_space");
           if (null != var2) {
             TextLineMetrics.decodeCp1252Bytes(var2, (byte) 112);
           }
-          var2Lifetime1 = PcmResampler.a((byte) 76, "instructions_1");
+          var2Lifetime1 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "instructions_1");
           if (var2Lifetime1 != null) {
             BytePayloadRequest.field_j = TextLineMetrics.decodeCp1252Bytes(var2Lifetime1, (byte) 111);
           }
-          var2Lifetime2 = PcmResampler.a((byte) 76, "instructions_2");
+          var2Lifetime2 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "instructions_2");
           if (null != var2Lifetime2) {
             WeightedObjectCache.field_a = TextLineMetrics.decodeCp1252Bytes(var2Lifetime2, (byte) -104);
           }
-          var2Lifetime3 = PcmResampler.a((byte) 76, "tips,0");
+          var2Lifetime3 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "tips,0");
           if (var2Lifetime3 != null) {
             AgeValidator.field_n[0] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime3, (byte) 68);
           }
-          var2Lifetime4 = PcmResampler.a((byte) 76, "tips,1");
+          var2Lifetime4 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "tips,1");
           if (null != var2Lifetime4) {
             AgeValidator.field_n[1] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime4, (byte) 100);
           }
-          var2Lifetime5 = PcmResampler.a((byte) 76, "tips,2");
+          var2Lifetime5 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "tips,2");
           if (null != var2Lifetime5) {
             AgeValidator.field_n[2] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime5, (byte) 66);
           }
-          var2Lifetime6 = PcmResampler.a((byte) 76, "tips,3");
+          var2Lifetime6 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "tips,3");
           if (null != var2Lifetime6) {
             AgeValidator.field_n[3] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime6, (byte) -36);
           }
-          var2Lifetime7 = PcmResampler.a((byte) 76, "tips,4");
+          var2Lifetime7 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "tips,4");
           if (null != var2Lifetime7) {
             AgeValidator.field_n[4] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime7, (byte) 100);
           }
-          var2Lifetime8 = PcmResampler.a((byte) 76, "notShowingTips");
+          var2Lifetime8 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "notShowingTips");
           if (var2Lifetime8 != null) {
             TrackerMusicModule.field_I = TextLineMetrics.decodeCp1252Bytes(var2Lifetime8, (byte) -57);
           }
-          var2Lifetime9 = PcmResampler.a((byte) 76, "youHaveSeen");
+          var2Lifetime9 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "youHaveSeen");
           if (null != var2Lifetime9) {
             AccountCreationResultPanel.field_kb = TextLineMetrics.decodeCp1252Bytes(var2Lifetime9, (byte) -44);
           }
-          var2Lifetime10 = PcmResampler.a((byte) 76, "wellDone");
+          var2Lifetime10 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "wellDone");
           if (null != var2Lifetime10) {
             TextFieldValidator.field_h = TextLineMetrics.decodeCp1252Bytes(var2Lifetime10, (byte) -87);
           }
-          var2Lifetime11 = PcmResampler.a((byte) 76, "youScored");
+          var2Lifetime11 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "youScored");
           if (var2Lifetime11 != null) {
             HighscoreAndMeshSupport.field_b = TextLineMetrics.decodeCp1252Bytes(var2Lifetime11, (byte) -66);
           }
-          var2Lifetime12 = PcmResampler.a((byte) 76, "pressEnter");
+          var2Lifetime12 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "pressEnter");
           if (null != var2Lifetime12) {
             GuestPlayConfirmationForm.field_A = TextLineMetrics.decodeCp1252Bytes(var2Lifetime12, (byte) 77);
           }
-          var2Lifetime13 = PcmResampler.a((byte) 76, "levelComplete");
+          var2Lifetime13 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "levelComplete");
           if (null != var2Lifetime13) {
             ArchiveShutdownAndResponseSupport.field_d = TextLineMetrics.decodeCp1252Bytes(var2Lifetime13, (byte) -109);
           }
-          var2Lifetime14 = PcmResampler.a((byte) 76, "speedBonus");
+          var2Lifetime14 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "speedBonus");
           if (var2Lifetime14 != null) {
             PcmOutputWorker.field_a = TextLineMetrics.decodeCp1252Bytes(var2Lifetime14, (byte) 122);
           }
-          var2Lifetime15 = PcmResampler.a((byte) 76, "cancel");
+          var2Lifetime15 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "cancel");
           if (null != var2Lifetime15) {
             TextLineMetrics.decodeCp1252Bytes(var2Lifetime15, (byte) 119);
           }
-          var2Lifetime16 = PcmResampler.a((byte) 76, "close");
+          var2Lifetime16 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "close");
           if (var2Lifetime16 != null) {
             TextLineMetrics.decodeCp1252Bytes(var2Lifetime16, (byte) -41);
           }
-          var2Lifetime17 = PcmResampler.a((byte) 76, "members");
+          var2Lifetime17 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "members");
           if (var2Lifetime17 != null) {
             TextLineMetrics.decodeCp1252Bytes(var2Lifetime17, (byte) 105);
           }
-          var2Lifetime18 = PcmResampler.a((byte) 76, "tipsColon");
+          var2Lifetime18 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "tipsColon");
           if (var2Lifetime18 != null) {
             HuffmanDecoder.field_c = TextLineMetrics.decodeCp1252Bytes(var2Lifetime18, (byte) -80);
           }
-          var2Lifetime19 = PcmResampler.a((byte) 76, "achievement_names,0");
+          var2Lifetime19 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "achievement_names,0");
           if (var2Lifetime19 != null) {
             SocialContactEntry.field_hb[0] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime19, (byte) -44);
           }
-          var2Lifetime20 = PcmResampler.a((byte) 76, "achievement_names,1");
+          var2Lifetime20 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "achievement_names,1");
           if (null != var2Lifetime20) {
             SocialContactEntry.field_hb[1] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime20, (byte) 94);
           }
-          var2Lifetime21 = PcmResampler.a((byte) 76, "achievement_names,2");
+          var2Lifetime21 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "achievement_names,2");
           if (null != var2Lifetime21) {
             SocialContactEntry.field_hb[2] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime21, (byte) -68);
           }
-          var2Lifetime22 = PcmResampler.a((byte) 76, "achievement_names,3");
+          var2Lifetime22 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "achievement_names,3");
           if (null != var2Lifetime22) {
             SocialContactEntry.field_hb[3] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime22, (byte) 89);
           }
-          var2Lifetime23 = PcmResampler.a((byte) 76, "achievement_names,4");
+          var2Lifetime23 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "achievement_names,4");
           if (null != var2Lifetime23) {
             SocialContactEntry.field_hb[4] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime23, (byte) 122);
           }
-          var2Lifetime24 = PcmResampler.a((byte) 76, "achievement_names,5");
+          var2Lifetime24 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "achievement_names,5");
           if (null != var2Lifetime24) {
             SocialContactEntry.field_hb[5] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime24, (byte) -107);
           }
-          var2Lifetime25 = PcmResampler.a((byte) 76, "achievement_names,6");
+          var2Lifetime25 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "achievement_names,6");
           if (null != var2Lifetime25) {
             SocialContactEntry.field_hb[6] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime25, (byte) -89);
           }
-          var2Lifetime26 = PcmResampler.a((byte) 76, "achievement_names,7");
+          var2Lifetime26 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "achievement_names,7");
           if (var2Lifetime26 != null) {
             SocialContactEntry.field_hb[7] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime26, (byte) 85);
           }
-          var2Lifetime27 = PcmResampler.a((byte) 76, "achievement_names,8");
+          var2Lifetime27 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "achievement_names,8");
           if (null != var2Lifetime27) {
             SocialContactEntry.field_hb[8] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime27, (byte) -28);
           }
-          var2Lifetime28 = PcmResampler.a((byte) 76, "achievement_names,9");
+          var2Lifetime28 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "achievement_names,9");
           if (null != var2Lifetime28) {
             SocialContactEntry.field_hb[9] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime28, (byte) 70);
           }
-          var2Lifetime29 = PcmResampler.a((byte) 76, "achievement_criteria,0");
+          var2Lifetime29 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "achievement_criteria,0");
           if (null != var2Lifetime29) {
             PuzzlePiece.field_r[0] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime29, (byte) 87);
           }
-          var2Lifetime30 = PcmResampler.a((byte) 76, "achievement_criteria,1");
+          var2Lifetime30 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "achievement_criteria,1");
           if (null != var2Lifetime30) {
             PuzzlePiece.field_r[1] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime30, (byte) -122);
           }
-          var2Lifetime31 = PcmResampler.a((byte) 76, "achievement_criteria,2");
+          var2Lifetime31 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "achievement_criteria,2");
           if (null != var2Lifetime31) {
             PuzzlePiece.field_r[2] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime31, (byte) 92);
           }
-          var2Lifetime32 = PcmResampler.a((byte) 76, "achievement_criteria,3");
+          var2Lifetime32 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "achievement_criteria,3");
           if (var2Lifetime32 != null) {
             PuzzlePiece.field_r[3] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime32, (byte) 84);
           }
-          var2Lifetime33 = PcmResampler.a((byte) 76, "achievement_criteria,4");
+          var2Lifetime33 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "achievement_criteria,4");
           if (var2Lifetime33 != null) {
             PuzzlePiece.field_r[4] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime33, (byte) 65);
           }
-          var2Lifetime34 = PcmResampler.a((byte) 76, "achievement_criteria,5");
+          var2Lifetime34 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "achievement_criteria,5");
           if (param0 != -9585) {
             return;
           }
           if (null != var2Lifetime34) {
             PuzzlePiece.field_r[5] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime34, (byte) 125);
           }
-          var2Lifetime35 = PcmResampler.a((byte) 76, "achievement_criteria,6");
+          var2Lifetime35 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "achievement_criteria,6");
           if (var2Lifetime35 != null) {
             PuzzlePiece.field_r[6] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime35, (byte) -33);
           }
-          var2Lifetime36 = PcmResampler.a((byte) 76, "achievement_criteria,7");
+          var2Lifetime36 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "achievement_criteria,7");
           if (var2Lifetime36 != null) {
             PuzzlePiece.field_r[7] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime36, (byte) -115);
           }
-          var2Lifetime37 = PcmResampler.a((byte) 76, "achievement_criteria,8");
+          var2Lifetime37 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "achievement_criteria,8");
           if (null != var2Lifetime37) {
             PuzzlePiece.field_r[8] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime37, (byte) -106);
           }
-          var2Lifetime38 = PcmResampler.a((byte) 76, "achievement_criteria,9");
+          var2Lifetime38 = PcmResampler.readLocalizedGameTextBytes((byte) 76, "achievement_criteria,9");
           if (null != var2Lifetime38) {
             PuzzlePiece.field_r[9] = TextLineMetrics.decodeCp1252Bytes(var2Lifetime38, (byte) 95);
           }
@@ -428,7 +428,7 @@ abstract class ModalDialog extends WidgetContainer {
         }
     }
 
-    final static void l(int param0) {
+    final static void handleContactListUpdate(int param0) {
         int fieldTemp$1 = 0;
         int fieldTemp$0 = 0;
         int stackIn_11_0 = 0;
@@ -467,14 +467,14 @@ abstract class ModalDialog extends WidgetContainer {
             if (var4_int != 0) {
               var1.readString(-1);
             }
-            var6_ref = RegistrationAgreementPane.a(var5_ref_String, -1684349368);
+            var6_ref = RegistrationAgreementPane.findIgnoredContactByName(var5_ref_String, -1684349368);
             var7_ref = var1.readString(-1);
-            var8_ref = BoundedRandomAccessFile.a((byte) 115, (CharSequence) ((Object) var5_ref_String));
+            var8_ref = BoundedRandomAccessFile.normalizeAccountName((byte) 115, (CharSequence) ((Object) var5_ref_String));
             if (null == var8_ref) {
               var8_ref = var5_ref_String;
             }
             if (null == var6_ref) {
-              var6_ref = RegistrationAgreementPane.a(var7_ref, -1684349368);
+              var6_ref = RegistrationAgreementPane.findIgnoredContactByName(var7_ref, -1684349368);
               if (var6_ref != null) {
                 HighscoreAndArchiveState.field_b.put(var6_ref, (long)var8_ref.hashCode(), -90);
               }
@@ -512,7 +512,7 @@ abstract class ModalDialog extends WidgetContainer {
             var4 = var1.readString(-1);
             NameSuggestionsPanel.field_G = ((String) (var4)).intern();
             var5 = var1.readUnsignedByte((byte) 114);
-            NameSuggestionsPanel.a(var5, (byte) -117);
+            NameSuggestionsPanel.unpackContactFilterSettings(var5, (byte) -117);
             return;
           }
           if (null == IntrusiveDeque.field_a) {
@@ -525,16 +525,16 @@ abstract class ModalDialog extends WidgetContainer {
           }
           var5_ref_StringLifetime1 = var1.readString(-1);
           var6 = var1.readString(-1);
-          var7 = BufferedRandomAccessFile.a(var5_ref_StringLifetime1, -1);
+          var7 = BufferedRandomAccessFile.findFriendByName(var5_ref_StringLifetime1, -1);
           if (var7 == null) {
-            var7 = BufferedRandomAccessFile.a(var6, -1);
+            var7 = BufferedRandomAccessFile.findFriendByName(var6, -1);
             if (var7 != null) {
-              IntrusiveDeque.field_a.put(var7, (long)BoundedRandomAccessFile.a((byte) 123, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode(), -101);
+              IntrusiveDeque.field_a.put(var7, (long)BoundedRandomAccessFile.normalizeAccountName((byte) 123, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode(), -101);
             }
           }
           if (null == var7) {
             var7 = new SocialContactEntry();
-            IntrusiveDeque.field_a.put(var7, (long)BoundedRandomAccessFile.a((byte) 109, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode(), -98);
+            IntrusiveDeque.field_a.put(var7, (long)BoundedRandomAccessFile.normalizeAccountName((byte) 109, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode(), -98);
             fieldTemp$0 = StartupLogoAndLoginSupport.field_f;
             StartupLogoAndLoginSupport.field_f = StartupLogoAndLoginSupport.field_f + 1;
             var7.field_gb = fieldTemp$0;

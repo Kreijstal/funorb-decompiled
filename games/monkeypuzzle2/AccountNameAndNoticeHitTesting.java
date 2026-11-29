@@ -14,7 +14,7 @@ final class AccountNameAndNoticeHitTesting {
         }
     }
 
-    final static String a(CharSequence param0, int param1) {
+    final static String normalizeRegistrationPassword(CharSequence param0, int param1) {
         int var4 = 0;
         int var2_int = 0;
         char[] var3 = null;
@@ -70,7 +70,7 @@ final class AccountNameAndNoticeHitTesting {
         }
     }
 
-    final static boolean a(CharSequence param0, boolean param1) {
+    final static boolean isValidDisplayName(CharSequence param0, boolean param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -81,7 +81,7 @@ final class AccountNameAndNoticeHitTesting {
           if (param1) {
             AccountNameAndNoticeHitTesting.findNoticeActionAt(111, (byte) -112, -29);
           }
-          stackIn_3_0 = EditableTextField.a(false, param0, (byte) 20);
+          stackIn_3_0 = EditableTextField.hasValidDisplayNameCharacters(false, param0, (byte) 20);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

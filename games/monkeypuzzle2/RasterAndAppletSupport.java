@@ -126,7 +126,7 @@ final class RasterAndAppletSupport {
         }
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void checkAppletUsernameParameter(java.applet.Applet param0, int param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         CharSequence var3 = null;
@@ -160,7 +160,7 @@ final class RasterAndAppletSupport {
         }
     }
 
-    final static boolean a(char param0, boolean param1) {
+    final static boolean isAsciiLetter(char param0, boolean param1) {
         int[] var3;
         boolean stackIn_10_0 = false;
         if (param1) {
@@ -176,7 +176,7 @@ final class RasterAndAppletSupport {
 
     final static void a(int param0) {
         if (param0 <= 5) {
-          RasterAndAppletSupport.a('\026', false);
+          RasterAndAppletSupport.isAsciiLetter('\026', false);
         }
         ModalDialog.field_B = false;
         MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);

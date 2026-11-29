@@ -75,7 +75,7 @@ final class ValidationStatusIcon extends ButtonWidget {
         return null;
     }
 
-    final static boolean a(int[] param0, byte param1) {
+    final static boolean pollIncomingGamePacket(int[] param0, byte param1) {
         int var5_int = 0;
         int var6 = 0;
         RuntimeException stackIn_40_0 = null;
@@ -164,7 +164,7 @@ final class ValidationStatusIcon extends ButtonWidget {
         }
     }
 
-    final static void a(java.awt.Canvas param0, byte param1) {
+    final static void detachCanvasInputListeners(java.awt.Canvas param0, byte param1) {
         int var2_int = 0;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
@@ -193,7 +193,7 @@ final class ValidationStatusIcon extends ButtonWidget {
         }
     }
 
-    final static void a(String param0, String param1, byte param2) {
+    final static void showLoginForm(String param0, String param1, byte param2) {
         try {
           int var3_int = -14 % ((16 - param2) / 63);
           if (ShortValueWriteRequest.field_f != null) {
@@ -211,7 +211,7 @@ final class ValidationStatusIcon extends ButtonWidget {
           this.field_D = this.field_D + 1;
           if (param3 >= -13) {
             int[] var6 = (int[]) null;
-            ValidationStatusIcon.a((int[]) null, (byte) -48);
+            ValidationStatusIcon.pollIncomingGamePacket((int[]) null, (byte) -48);
           }
           super.updatePointer(param0, param1, param2, (byte) -44);
         } catch (RuntimeException runtimeException) {
@@ -219,7 +219,7 @@ final class ValidationStatusIcon extends ButtonWidget {
         }
     }
 
-    final static boolean c(byte param0) {
+    final static boolean hasOpenAccountOverlay(byte param0) {
         boolean stackIn_6_0 = false;
         if (param0 >= -23) {
           field_C = (float[]) null;

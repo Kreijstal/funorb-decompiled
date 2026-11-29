@@ -482,7 +482,7 @@ final class ActiveSoundEffect extends IntrusiveNode {
         field_e = null;
     }
 
-    final static void a(PacketBuffer param0, PlatformTaskDispatcher param1, int param2, int param3) {
+    final static void decodeAndQueueReflectionCheck(PacketBuffer param0, PlatformTaskDispatcher param1, int param2, int param3) {
         try {
           int var5 = 0;
           int var11_int = 0;

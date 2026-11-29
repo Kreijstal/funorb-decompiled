@@ -54,7 +54,7 @@ final class DiscreteSliderWidget extends ButtonWidget {
 
     final static AccountFormTextValue getEmailQueryState(int param0) {
         int var1 = -66 % ((param0 - 51) / 60);
-        return new AccountFormTextValue(BoundedRandomAccessFile.a((byte) -69), EmailQueryState.isEmailQueryPending((byte) -121));
+        return new AccountFormTextValue(BoundedRandomAccessFile.getActiveAccountEmail((byte) -69), EmailQueryState.isEmailQueryPending((byte) -121));
     }
 
     final int getMarkerCount(boolean param0) {

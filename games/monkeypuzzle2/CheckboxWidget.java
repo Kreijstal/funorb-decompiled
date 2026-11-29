@@ -7,7 +7,7 @@ final class CheckboxWidget extends ButtonWidget {
     static IntrusiveDeque field_C;
     static int field_B;
 
-    final static boolean a(byte param0, String param1) {
+    final static boolean hasFriendWithName(byte param0, String param1) {
         RuntimeException var2 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;
@@ -18,7 +18,7 @@ final class CheckboxWidget extends ButtonWidget {
           if (param0 <= 84) {
             field_B = 72;
           }
-          stackIn_5_0 = (null != BufferedRandomAccessFile.a(param1, -1));
+          stackIn_5_0 = (null != BufferedRandomAccessFile.findFriendByName(param1, -1));
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -148,7 +148,7 @@ final class CheckboxWidget extends ButtonWidget {
           }
           if (param1 != -101) {
             var5 = (String) null;
-            CheckboxWidget.a((byte) -42, (String) null);
+            CheckboxWidget.hasFriendWithName((byte) -42, (String) null);
           }
           try {
             if (param0 == null) {

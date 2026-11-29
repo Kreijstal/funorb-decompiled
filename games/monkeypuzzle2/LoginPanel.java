@@ -76,7 +76,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         }
     }
 
-    final static void a(int param0, PacketBuffer param1, int param2, boolean param3, int param4) {
+    final static void writeUpdateHandshakeHeader(int param0, PacketBuffer param1, int param2, boolean param3, int param4) {
         param1.writeByte(12, -49152);
         param1.writeShort(17, 93);
         if (param3) {
@@ -95,7 +95,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         field_K = null;
         if (param0 != 98) {
           PacketBuffer var2 = (PacketBuffer) null;
-          LoginPanel.a(10, (PacketBuffer) null, 41, false, -90);
+          LoginPanel.writeUpdateHandshakeHeader(10, (PacketBuffer) null, 41, false, -90);
         }
         field_E = null;
         field_J = null;
@@ -361,7 +361,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           }
           if (this.field_I != param4) {
             if (param4 == this.field_D) {
-              IterableNodeHashTable.a(0);
+              IterableNodeHashTable.showAccountRegistrationForm(0);
             } else {
               if (this.field_C == param4) {
                 if (!this.field_z) {
@@ -397,7 +397,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         if (!param0) {
           field_E = (String) null;
         }
-        if (AchievementNoticeAndErrorSupport.a(91) ||
+        if (AchievementNoticeAndErrorSupport.isReconnectLogin(91) ||
           !(this.field_L.field_s.length() <= 0) &&
           !(0 >= this.field_H.field_s.length())) {
           WhirlpoolHasher.openLoginWithCredentials((byte) 87, this.field_L.field_s, this.field_H.field_s);

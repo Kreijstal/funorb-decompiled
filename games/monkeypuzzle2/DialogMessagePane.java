@@ -96,7 +96,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param3) {
-            DialogMessagePane.b(true);
+            DialogMessagePane.openLoginFromGuestPlayWithAccountOption(true);
           }
           if (param1 == 0L &&
             param4 != null) {
@@ -129,7 +129,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         }
     }
 
-    final static void b(boolean param0) {
+    final static void openLoginFromGuestPlayWithAccountOption(boolean param0) {
         if (param0) {
           field_D = (int[]) null;
         }
@@ -137,7 +137,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
           throw new IllegalStateException();
         }
         ConnectionAndSpriteSupport.field_c = true;
-        ChatMessage.a((byte) -60, true);
+        ChatMessage.openLoginWithDefaultOptions((byte) -60, true);
         ProgressMarkerRequest.field_g = 0;
     }
 

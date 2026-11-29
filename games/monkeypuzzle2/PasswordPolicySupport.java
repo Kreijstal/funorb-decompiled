@@ -26,7 +26,7 @@ final class PasswordPolicySupport {
         String stackIn_32_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (AccountRegistrationPanel.a(4826, param2)) {
+          if (AccountRegistrationPanel.containsNonAsciiAlphanumeric(4826, param2)) {
             return false;
           }
           if (MenuSelectionController.hasUniformCharacters(param2, false)) {
@@ -42,7 +42,7 @@ final class PasswordPolicySupport {
             return false;
           }
           var3_int = -121 % ((param1 - 42) / 59);
-          if (AlphaWidgetContainer.a(param2, param0, (byte) -84)) {
+          if (AlphaWidgetContainer.containsTextOrReverseIgnoringUnderscores(param2, param0, (byte) -84)) {
             return false;
           }
           if (!HighscoreSubmissionAndStartupSupport.containsTextOrReverseIgnoringSeparators(95, param0, param2)) {

@@ -925,7 +925,7 @@ final class ResourceArchive {
               }
               HighscoreAndMeshSupport.field_e = MonkeyPuzzle2.field_D.readString(-1);
               var12 = (CharSequence) ((Object) HighscoreAndMeshSupport.field_e);
-              DiskCacheWorker.field_f = BoundedRandomAccessFile.a((byte) 109, var12);
+              DiskCacheWorker.field_f = BoundedRandomAccessFile.normalizeAccountName((byte) 109, var12);
               AlphaWidgetContainer.field_G = MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
               TooltipAndWidgetTheme.field_h = QuickChatPhraseArchive.field_b;
               if (IntrusiveDeque.field_b.getCredentialKind(false) != QuickChatParameterType.field_a) {

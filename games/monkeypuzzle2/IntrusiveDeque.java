@@ -380,7 +380,7 @@ final class IntrusiveDeque {
         IntrusiveNode var2 = null;
         IntrusiveNode var2Lifetime1;
         if (param0 != -117) {
-          IntrusiveDeque.a(false, 11);
+          IntrusiveDeque.updateAchievementUiAndSyncProgress(false, 11);
           var2 = this.sentinel.previous;
           if (this.sentinel == var2) {
             this.iterationCursor = null;
@@ -453,7 +453,7 @@ final class IntrusiveDeque {
         }
     }
 
-    final static String b(boolean param0) {
+    final static String getQueuedAccountPage(boolean param0) {
         if (!param0) {
           field_d = (String) null;
           return DebouncedFieldValidator.field_b;
@@ -461,7 +461,7 @@ final class IntrusiveDeque {
         return DebouncedFieldValidator.field_b;
     }
 
-    final static String a(byte param0, CharSequence param1) {
+    final static String formatCanonicalDisplayName(byte param0, CharSequence param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         byte[] var3 = null;
@@ -495,7 +495,7 @@ final class IntrusiveDeque {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void updateAchievementUiAndSyncProgress(boolean param0, int param1) {
         int stackIn_8_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;

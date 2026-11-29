@@ -29,7 +29,7 @@ final class ChatMessage {
           if (2 != VineAndMenuLayoutSupport.field_b) {
             return 0;
           }
-          if (!CheckboxWidget.a((byte) 119, this.field_h)) {
+          if (!CheckboxWidget.hasFriendWithName((byte) 119, this.field_h)) {
             return 0;
           }
           return 1;
@@ -43,7 +43,7 @@ final class ChatMessage {
         if (2 != VineAndMenuLayoutSupport.field_b) {
           return 0;
         }
-        if (CheckboxWidget.a((byte) 119, this.field_h)) {
+        if (CheckboxWidget.hasFriendWithName((byte) 119, this.field_h)) {
           return 1;
         }
         return 0;
@@ -84,7 +84,7 @@ final class ChatMessage {
         }
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void openLoginWithDefaultOptions(byte param0, boolean param1) {
         AppletAndLocalizedTextSupport.showLoginDialogWithOptions((byte) 91, false, param1);
         if (param0 == -60) {
           return;
@@ -101,7 +101,7 @@ final class ChatMessage {
         ChatMessage.clearStaticReferences(-3);
     }
 
-    final static void b(int param0) {
+    final static void showProgressNotice(int param0) {
         int var1 = -60 / ((param0 + 76) / 35);
         VineParticle.field_j.closeAllDialogs(121);
         if (PendingGameProgressWrite.field_f == null) {

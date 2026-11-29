@@ -38,7 +38,7 @@ final class GameSocketAndFontSupport {
               ActiveSoundEffect.field_l = stackIn_10_0;
               TooltipAndWidgetTheme.field_h = WidgetStyleProperties.field_r;
               var2_ref_hb.position = 0;
-              LoginPanel.a(NoticeAndStartupArtwork.field_a, SectorCacheStore.field_c, LoginCredentials.field_c, false, SpriteFontAndIntroLayoutSupport.field_a);
+              LoginPanel.writeUpdateHandshakeHeader(NoticeAndStartupArtwork.field_a, SectorCacheStore.field_c, LoginCredentials.field_c, false, SpriteFontAndIntroLayoutSupport.field_a);
               SocketConnector.flushGamePackets((byte) -71, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

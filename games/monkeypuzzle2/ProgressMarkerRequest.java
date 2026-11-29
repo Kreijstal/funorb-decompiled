@@ -100,8 +100,8 @@ final class ProgressMarkerRequest extends IntrusiveNode {
             try {
               var3 = new java.net.URL(param0.getCodeBase(), param2);
               var4 = -27 % ((param1 - 23) / 44);
-              var3 = NanoFrameTimer.a(param0, (byte) 106, var3);
-              BoundedRandomAccessFile.a(true, 12430, param0, var3.toString());
+              var3 = NanoFrameTimer.applyAppletContextToNavigationUrl(param0, (byte) 106, var3);
+              BoundedRandomAccessFile.openExternalUrl(true, 12430, param0, var3.toString());
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

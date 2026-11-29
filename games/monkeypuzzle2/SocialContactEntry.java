@@ -232,7 +232,7 @@ final class SocialContactEntry extends WidgetStyleProperties {
     }
 
     final static void exitFullscreen(int param0) {
-        ValidationStatusIcon.a(AwtRasterBuffer.field_f, (byte) -125);
+        ValidationStatusIcon.detachCanvasInputListeners(AwtRasterBuffer.field_f, (byte) -125);
         if (param0 != 3591) {
           field_eb = -116;
         }

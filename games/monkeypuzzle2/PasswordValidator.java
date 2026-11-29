@@ -68,7 +68,7 @@ final class PasswordValidator extends TextFieldValidator {
           throw new IllegalStateException();
         }
         ConnectionAndSpriteSupport.field_c = true;
-        ChatMessage.a((byte) -60, false);
+        ChatMessage.openLoginWithDefaultOptions((byte) -60, false);
         int var1 = -79 % ((21 - param0) / 46);
         ProgressMarkerRequest.field_g = 0;
     }
@@ -116,7 +116,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_8_0 = ClientException.field_a;
             return stackIn_8_0;
           }
-          if (AccountRegistrationPanel.a(param0 ^ 4827, var5)) {
+          if (AccountRegistrationPanel.containsNonAsciiAlphanumeric(param0 ^ 4827, var5)) {
             stackIn_11_0 = LoginPanel.field_E;
             return stackIn_11_0;
           }
@@ -136,7 +136,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_23_0 = GameApplet.field_b;
             return stackIn_23_0;
           }
-          if (AlphaWidgetContainer.a(var5, var6, (byte) 66)) {
+          if (AlphaWidgetContainer.containsTextOrReverseIgnoringUnderscores(var5, var6, (byte) 66)) {
             stackIn_27_0 = DequeCursor.field_d;
             return stackIn_27_0;
           }

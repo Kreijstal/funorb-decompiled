@@ -160,7 +160,7 @@ final class SoundCache {
         return this.loadMusicSample((int[]) null, 34, param0, param1);
     }
 
-    final static void a(int param0) {
+    final static void showLoginWithRegistrationCredentials(int param0) {
         PcmOutputWorker.showLoginDialogWithCredentials(true, -125, ClientRasterAndVectorSupport.field_c, LevelArchiveAndAudioSupport.field_b);
         RegistrationAgreementPane.field_F = true;
         if (param0 < 42) {

@@ -204,7 +204,7 @@ final class NineSliceFrame {
         return (int)(1000000000L / LogoMeshMaterial.field_d);
     }
 
-    final static TooltipAndWidgetTheme b(int param0) {
+    final static TooltipAndWidgetTheme getDefaultAccountWidgetStyle(int param0) {
         if (param0 != -11451) {
           return (TooltipAndWidgetTheme) null;
         }

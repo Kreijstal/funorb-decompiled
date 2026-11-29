@@ -31,17 +31,17 @@ final class NodeHashTableIterator implements Iterator {
         this.field_i = null;
     }
 
-    final static AccountFormTextValue a(byte param0) {
-        String var1 = GuestPlayConfirmationForm.d((byte) -56);
+    final static AccountFormTextValue getDisplayNameLookupState(byte param0) {
+        String var1 = GuestPlayConfirmationForm.getActiveAccountName((byte) -56);
         if (var1 != null &&
           0 <= var1.indexOf('@')) {
           var1 = "";
         }
         if (param0 > 90) {
-          return new AccountFormTextValue(GuestPlayConfirmationForm.d((byte) -56), EmailFormatValidator.f(20));
+          return new AccountFormTextValue(GuestPlayConfirmationForm.getActiveAccountName((byte) -56), EmailFormatValidator.isDisplayNameLookupPending(20));
         }
         field_g = (String) null;
-        return new AccountFormTextValue(GuestPlayConfirmationForm.d((byte) -56), EmailFormatValidator.f(20));
+        return new AccountFormTextValue(GuestPlayConfirmationForm.getActiveAccountName((byte) -56), EmailFormatValidator.isDisplayNameLookupPending(20));
     }
 
     final static void queueAccountPageAction(String param0, boolean param1) {
@@ -119,14 +119,14 @@ final class NodeHashTableIterator implements Iterator {
         if (224 > DistortionFalloffTables.field_e) {
           SoundEffectsAndAccountTextSupport.setSoundEffectVolume(param0 + 17332, DistortionFalloffTables.field_e + 32);
           if (param0 != -17076) {
-            NodeHashTableIterator.a((byte) -100);
+            NodeHashTableIterator.getDisplayNameLookupState((byte) -100);
             return;
           }
           return;
         }
         SoundEffectsAndAccountTextSupport.setSoundEffectVolume(256, 256);
         if (param0 != -17076) {
-          NodeHashTableIterator.a((byte) -100);
+          NodeHashTableIterator.getDisplayNameLookupState((byte) -100);
           return;
         }
     }

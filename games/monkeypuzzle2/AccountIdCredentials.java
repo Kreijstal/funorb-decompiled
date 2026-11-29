@@ -59,7 +59,7 @@ class AccountIdCredentials extends LoginCredentials {
             AccountIdCredentials.matchesLocalDisplayName(-28, (String) null);
           }
           var4 = (CharSequence) ((Object) param1);
-          stackIn_3_0 = DiskCacheWorker.field_f.equals(BoundedRandomAccessFile.a((byte) 104, var4));
+          stackIn_3_0 = DiskCacheWorker.field_f.equals(BoundedRandomAccessFile.normalizeAccountName((byte) 104, var4));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

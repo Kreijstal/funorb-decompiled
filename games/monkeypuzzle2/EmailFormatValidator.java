@@ -74,7 +74,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean f(int param0) {
+    final static boolean isDisplayNameLookupPending(int param0) {
         if (param0 != 20) {
           field_p = (String) null;
         }

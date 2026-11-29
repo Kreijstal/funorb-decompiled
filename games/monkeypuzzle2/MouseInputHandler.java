@@ -195,7 +195,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               RasterAndAppletSupport.field_a.writePrefixedString(var14, param2 ^ 103);
               RasterAndAppletSupport.field_a.writePrefixedString(var8, -64);
               var15 = (CharSequence) ((Object) param6);
-              RasterAndAppletSupport.field_a.writePrefixedString(AccountNameAndNoticeHitTesting.a(var15, 20), 122);
+              RasterAndAppletSupport.field_a.writePrefixedString(AccountNameAndNoticeHitTesting.normalizeRegistrationPassword(var15, 20), 122);
               RasterAndAppletSupport.field_a.writeShort(param0, 127);
               RasterAndAppletSupport.field_a.writeByte(param5, param2 - 49151);
               RasterAndAppletSupport.field_a.writeByte(var9, -49152);

@@ -16,7 +16,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         return "</col></u>";
     }
 
-    final static SocialContactEntry a(String param0, int param1) {
+    final static SocialContactEntry findIgnoredContactByName(String param0, int param1) {
         String var2 = null;
         SocialContactEntry var3 = null;
         String var4 = null;
@@ -38,18 +38,18 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
             return (SocialContactEntry) (stackIn_3_0);
           }
           var7 = (CharSequence) ((Object) param0);
-          var2 = BoundedRandomAccessFile.a((byte) 119, var7);
+          var2 = BoundedRandomAccessFile.normalizeAccountName((byte) 119, var7);
           if (var2 == null) {
             var2 = param0;
           }
           if (param1 != -1684349368) {
             var6 = (String) null;
-            RegistrationAgreementPane.a((String) null, -90);
+            RegistrationAgreementPane.findIgnoredContactByName((String) null, -90);
           }
           var3 = (SocialContactEntry) (HighscoreAndArchiveState.field_b.findFirstByKey((long)var2.hashCode(), false));
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_db);
-            var4 = BoundedRandomAccessFile.a((byte) 108, var8);
+            var4 = BoundedRandomAccessFile.normalizeAccountName((byte) 108, var8);
             if (var4 == null) {
               var4 = var3.field_db;
             }
@@ -131,7 +131,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         RuntimeException var6 = null;
         try {
           if (this.field_D == param4) {
-            SoundCache.a(108);
+            SoundCache.showLoginWithRegistrationCredentials(108);
             this.field_C.closeDialog((byte) -75);
           }
           if (param3 != 7) {

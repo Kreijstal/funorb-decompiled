@@ -67,7 +67,7 @@ final class GrowableIntArray {
         field_d = null;
         field_e = null;
         if (param0 >= -78) {
-          GrowableIntArray.a(-14);
+          GrowableIntArray.initializeAccountDialogs(-14);
         }
     }
 
@@ -99,11 +99,11 @@ final class GrowableIntArray {
         return this.field_c + 1;
     }
 
-    final static void a(int param0) {
-        GzipDecompressor.field_b = NineSliceFrame.b(-11451);
+    final static void initializeAccountDialogs(int param0) {
+        GzipDecompressor.field_b = NineSliceFrame.getDefaultAccountWidgetStyle(-11451);
         VineParticle.field_j = new ModalDialogHost();
         if (param0 != -2) {
-          GrowableIntArray.a(-67);
+          GrowableIntArray.initializeAccountDialogs(-67);
         }
         AppletAndLocalizedTextSupport.showLoginDialogWithOptions((byte) 91, true, true);
     }
@@ -374,7 +374,7 @@ final class GrowableIntArray {
         int var4;
         var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         if (param0 <= 34) {
-          GrowableIntArray.a(118);
+          GrowableIntArray.initializeAccountDialogs(118);
         }
         var3 = this.field_h.length;
         while (var3 <= param1) {

@@ -7,13 +7,13 @@ final class FullscreenNoticeType {
     static String field_a;
     static String field_d;
 
-    final static boolean a(byte param0) {
+    final static boolean refreshConnectionLostTimeout(byte param0) {
         SecondaryNodeDequeIterator.field_a = true;
         ProgressMessageDialog.field_ab = 15000L + ClientClockAndRandomSupport.correctedCurrentTimeMillis(0);
         if (param0 > 75) {
           return ProgressMarkerRequest.field_g == 11 ? true : false;
         }
-        FullscreenNoticeType.a((byte) 72);
+        FullscreenNoticeType.refreshConnectionLostTimeout((byte) 72);
         return ProgressMarkerRequest.field_g == 11 ? true : false;
     }
 

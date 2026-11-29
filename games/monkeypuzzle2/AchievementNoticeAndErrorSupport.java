@@ -43,7 +43,7 @@ final class AchievementNoticeAndErrorSupport {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isReconnectLogin(int param0) {
         int var1 = 51 % ((5 - param0) / 32);
         return LoginCredentialKind.field_a;
     }

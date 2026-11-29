@@ -36,7 +36,7 @@ final class NoticeLayoutAndBrowserLinks {
           try {
             try {
               var4 = param1.getCodeBase();
-              var3 = NanoFrameTimer.a(param1, (byte) 113, var4).getFile();
+              var3 = NanoFrameTimer.applyAppletContextToNavigationUrl(param1, (byte) 113, var4).getFile();
               JavaScriptBridge.callWithArguments(126, "updatelinks", param1, new Object[]{"home", var3 + "home.ws"});
               JavaScriptBridge.callWithArguments(124, "updatelinks", param1, new Object[]{"gamelist", var3 + "togamelist.ws"});
               JavaScriptBridge.callWithArguments(124, "updatelinks", param1, new Object[]{"serverlist", var3 + "toserverlist.ws"});

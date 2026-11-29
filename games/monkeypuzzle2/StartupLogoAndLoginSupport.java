@@ -21,7 +21,7 @@ final class StartupLogoAndLoginSupport {
 
     final static void showLoginForRegistrationEmail(int param0) {
         String var2 = (String) null;
-        ValidationStatusIcon.a(LevelArchiveAndAudioSupport.field_b, (String) null, (byte) -53);
+        ValidationStatusIcon.showLoginForm(LevelArchiveAndAudioSupport.field_b, (String) null, (byte) -53);
         if (param0 != 1) {
           field_c = (String) null;
         }

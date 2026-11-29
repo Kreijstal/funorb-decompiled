@@ -60,7 +60,7 @@ final class TrackerMusicModule {
         }
         HighscoreAndMeshSupport.field_e = MonkeyPuzzle2.field_D.readString(-1);
         CharSequence var2 = (CharSequence) ((Object) HighscoreAndMeshSupport.field_e);
-        DiskCacheWorker.field_f = BoundedRandomAccessFile.a((byte) 112, var2);
+        DiskCacheWorker.field_f = BoundedRandomAccessFile.normalizeAccountName((byte) 112, var2);
     }
 
     private final void loadPendingInstrumentSamples(int param0) {

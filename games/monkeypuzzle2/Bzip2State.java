@@ -72,7 +72,7 @@ final class Bzip2State {
                 var4Lifetime2 = var4Lifetime2 + var2.substring(var3);
               }
               var6 = new java.net.URL(param0.getCodeBase(), var4Lifetime2);
-              param0.getAppletContext().showDocument(NanoFrameTimer.a(param0, (byte) 97, var6), "_self");
+              param0.getAppletContext().showDocument(NanoFrameTimer.applyAppletContextToNavigationUrl(param0, (byte) 97, var6), "_self");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

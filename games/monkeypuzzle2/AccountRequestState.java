@@ -5,7 +5,7 @@ final class AccountRequestState {
     static String field_b;
     static int field_a;
 
-    final static String a(int param0, boolean param1, boolean param2, boolean param3) {
+    final static String getAlternativeButtonPromptPrefix(int param0, boolean param1, boolean param2, boolean param3) {
         int var4 = 0;
         int var4Lifetime1;
         if (param0 < -35) {
@@ -21,7 +21,7 @@ final class AccountRequestState {
           }
           return SharedInterfaceAssets.field_d[var4];
         }
-        AccountRequestState.a(-28, false, true, true);
+        AccountRequestState.getAlternativeButtonPromptPrefix(-28, false, true, true);
         var4Lifetime1 = 0;
         if (param1) {
           var4Lifetime1 += 4;

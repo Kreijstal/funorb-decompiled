@@ -17,7 +17,7 @@ final class ConnectionAndSpriteSupport {
     final static void enterConnectionLostState(byte param0) {
         if (ProgressMarkerRequest.field_g == 10 ||
           !PreviousPageTextSupport.a(12931)) {
-          ModalDialog.d((byte) -117);
+          ModalDialog.showReconnectAccountDialog((byte) -117);
           ProgressMarkerRequest.field_g = 11;
         }
         SharedInterfaceAssets.field_e = true;

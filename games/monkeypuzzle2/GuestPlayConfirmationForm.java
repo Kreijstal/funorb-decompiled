@@ -50,7 +50,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         }
     }
 
-    final static String d(byte param0) {
+    final static String getActiveAccountName(byte param0) {
         if (BufferedRandomAccessFile.field_d == ConnectionAndSpriteSupport.field_b) {
           return LabeledWidgetContainer.field_F;
         }
@@ -81,10 +81,10 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           } else {
             if (this.field_G != param4) {
               if (param4 == this.field_B) {
-                PuzzlePieceConnection.a(true);
+                PuzzlePieceConnection.showProgressAndEnterGuestPlay(true);
               }
             } else {
-              IterableNodeHashTable.a(0);
+              IterableNodeHashTable.showAccountRegistrationForm(0);
             }
           }
           if (param3 != 7) {

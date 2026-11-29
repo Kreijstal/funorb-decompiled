@@ -45,7 +45,7 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    final static void b(int param0) {
+    final static void resetAchievementProgressUi(int param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -380,7 +380,7 @@ final class BufferedRandomAccessFile {
         var7 = MonkeyPuzzle2.field_F ? 1 : 0;
         if (param0 != -109) {
           var8 = (String) null;
-          BufferedRandomAccessFile.a((String) null, 104);
+          BufferedRandomAccessFile.findFriendByName((String) null, 104);
         }
         if (this.field_a != -1L) {
           if (this.field_g != this.field_a) {
@@ -446,11 +446,11 @@ final class BufferedRandomAccessFile {
         }
         this.field_h = param1;
         if (param0 < 82) {
-          BufferedRandomAccessFile.b(-87);
+          BufferedRandomAccessFile.resetAchievementProgressUi(-87);
         }
     }
 
-    final static SocialContactEntry a(String param0, int param1) {
+    final static SocialContactEntry findFriendByName(String param0, int param1) {
         String var2 = null;
         SocialContactEntry var3 = null;
         String var4 = null;
@@ -478,7 +478,7 @@ final class BufferedRandomAccessFile {
             return (SocialContactEntry) (stackIn_7_0);
           }
           var6 = (CharSequence) ((Object) param0);
-          var2 = BoundedRandomAccessFile.a((byte) 109, var6);
+          var2 = BoundedRandomAccessFile.normalizeAccountName((byte) 109, var6);
           if (param1 != -1) {
             stackIn_10_0 = (SocialContactEntry) null;
             return stackIn_10_0;
@@ -489,7 +489,7 @@ final class BufferedRandomAccessFile {
           var3 = (SocialContactEntry) (IntrusiveDeque.field_a.findFirstByKey((long)var2.hashCode(), false));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_db);
-            var4 = BoundedRandomAccessFile.a((byte) 126, var7);
+            var4 = BoundedRandomAccessFile.normalizeAccountName((byte) 126, var7);
             if (var4.equals(var2)) {
               stackIn_20_0 = var3;
               return stackIn_20_0;

@@ -1997,7 +1997,7 @@ final class MonkeyPuzzleGame {
           }
           this.field_fb = new int[WidgetContainer.field_w.length];
           ArrayBlockSupport.copyIntRange(WidgetContainer.field_w, 0, this.field_fb, 0, this.field_fb.length);
-          BufferedRandomAccessFile.b(-112);
+          BufferedRandomAccessFile.resetAchievementProgressUi(-112);
           ProxyAuthenticationRequiredException.field_b = null;
           dupTemp$0 = RasterStateSnapshot.findLowestPieceTop(-2147483648);
           this.field_W = dupTemp$0;
