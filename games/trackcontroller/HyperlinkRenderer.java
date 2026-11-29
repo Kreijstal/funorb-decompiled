@@ -81,7 +81,7 @@ final class HyperlinkRenderer implements WidgetRenderer {
     }
 
     public HyperlinkRenderer() {
-        this.field_e = gk.field_c;
+        this.field_e = RankingResponseHandler.field_c;
         this.field_c = 1;
         this.field_f = 1;
     }

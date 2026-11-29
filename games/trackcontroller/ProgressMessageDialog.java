@@ -93,7 +93,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements ButtonLis
         RuntimeException decompiledCaughtException = null;
         try {
           if (!this.field_jb) {
-            gk.a("tochangedisplayname.ws", CachedArchiveSource.b((byte) 77), -110);
+            RankingResponseHandler.openAppletRelativePage("tochangedisplayname.ws", CachedArchiveSource.b((byte) 77), -110);
           } else {
             ProxySocketConnector.b(3, (byte) -42);
             this.closeDialog(20252);
@@ -141,7 +141,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements ButtonLis
           this.field_eb = (StripedProgressWidget) null;
           this.field_E = false;
           if (this.field_hb) {
-            SecondaryNodeDequeIterator.a((byte) 111);
+            SecondaryNodeDequeIterator.showAccountRegistrationForm((byte) 111);
             return;
           }
           if (this.field_kb) {
@@ -152,7 +152,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements ButtonLis
         }
         this.field_E = false;
         if (this.field_hb) {
-          SecondaryNodeDequeIterator.a((byte) 111);
+          SecondaryNodeDequeIterator.showAccountRegistrationForm((byte) 111);
           return;
         }
         if (this.field_kb) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ba {
+final class GameServiceMode {
     static String field_e;
     static int[] field_a;
     static long field_f;
@@ -13,7 +13,7 @@ final class ba {
         throw new IllegalStateException();
     }
 
-    final static int a(int param0, boolean param1, String param2, String param3, String param4, int param5, int param6) {
+    final static int pollAccountCreation(int param0, boolean param1, String param2, String param3, String param4, int param5, int param6) {
         LoginIdentifier var7 = null;
         RuntimeException var7_ref = null;
         LoginIdentifier var8 = null;
@@ -32,7 +32,7 @@ final class ba {
           var8 = new LoginIdentifier(param3);
           if (param6 != 0) {
             var9 = (String) null;
-            ba.a((String) null, true);
+            GameServiceMode.hasUniformCharacters((String) null, true);
           }
           stackIn_3_0 = MovingBlock.pollAccountCreationOrLookupRequest(param2, param1, param5, var7, param0, param6 + 92, var8);
           return stackIn_3_0;
@@ -62,7 +62,7 @@ final class ba {
         }
     }
 
-    final static boolean a(String param0, boolean param1) {
+    final static boolean hasUniformCharacters(String param0, boolean param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -99,7 +99,7 @@ final class ba {
         }
     }
 
-    final boolean a(int param0) {
+    final boolean allowsGameServiceRequests(int param0) {
         boolean stackIn_8_0 = false;
         if (param0 != 0) {
           return false;
@@ -108,7 +108,7 @@ final class ba {
         return stackIn_8_0;
     }
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_c = null;
         field_a = null;
         field_b = null;
@@ -116,7 +116,7 @@ final class ba {
         field_e = null;
         if (param0 <= 104) {
           String var2 = (String) null;
-          ba.a(-84, true, (String) null, (String) null, (String) null, 4, 89);
+          GameServiceMode.pollAccountCreation(-84, true, (String) null, (String) null, (String) null, 4, 89);
         }
     }
 

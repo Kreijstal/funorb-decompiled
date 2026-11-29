@@ -268,7 +268,7 @@ final class RichTextLayout extends TextLayout {
           }
           MidiVoice.field_E.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          GameShell.m(124);
+          GameShell.restoreRasterState(124);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "cj.R(" + param0 + ')');
         }

@@ -3,7 +3,7 @@
  */
 final class SoundCache {
     private Archive field_b;
-    static ba field_a;
+    static GameServiceMode field_a;
     private NodeHashTable field_d;
     private Archive field_e;
     static int field_c;

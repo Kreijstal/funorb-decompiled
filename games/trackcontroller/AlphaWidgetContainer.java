@@ -31,7 +31,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         if (param3 == 29221) {
           SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) -12, var6);
           this.field_B.drawWidget(param0, 0, 0, param3 + 0);
-          GameShell.m(param3 - 29294);
+          GameShell.restoreRasterState(param3 - 29294);
           var6.drawTransparentWithOpacity(this.field_p + param1, this.field_m + param2, this.field_H);
           return;
         }
@@ -62,7 +62,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
               if (param2 > 105) {
                 MouseWheelInput.field_c = ArchiveSourceManager.createAccountErrorResult((byte) 54, param2, param0);
               } else {
-                MouseWheelInput.field_c = qg.createAccountSuggestionsResult(param1, 91);
+                MouseWheelInput.field_c = ChatHistoryUpdates.createAccountSuggestionsResult(param1, 91);
               }
             }
           } else {

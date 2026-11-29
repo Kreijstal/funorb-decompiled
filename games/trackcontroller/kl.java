@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class kl {
-    static ba field_a;
+    static GameServiceMode field_a;
     static String field_b;
     private static String field_z;
 
@@ -18,7 +18,7 @@ final class kl {
 
     static {
         field_z = "kl.A(";
-        field_a = new ba();
+        field_a = new GameServiceMode();
         field_b = "Confirm Email:";
     }
 }

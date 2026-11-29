@@ -625,7 +625,7 @@ class PacketBuffer extends IntrusiveNode {
           var2 = var20;
           for (var3 = 0; var1_int > var3; var3++) {
             var4_ref_pf = ef.field_a[var3];
-            var4_ref_pf.b(14702);
+            var4_ref_pf.ensureMeshBounds(14702);
             MouseWheelInput.a((byte) -103, var3);
             var5 = var4_ref_pf.field_i + var4_ref_pf.field_u >> 1;
             var6 = var4_ref_pf.field_n + var4_ref_pf.field_p >> 1;
@@ -633,9 +633,9 @@ class PacketBuffer extends IntrusiveNode {
             var8 = ByteArrayPoolSupport.field_a[9] >> 2;
             var9 = ByteArrayPoolSupport.field_a[10] >> 2;
             var10_int = ByteArrayPoolSupport.field_a[11] >> 2;
-            var11 = var10_int * ba.field_a[5] + (ba.field_a[4] * var9 + ba.field_a[3] * var8) >> 14;
-            var12 = var10_int * ba.field_a[8] + (ba.field_a[7] * var9 + var8 * ba.field_a[6]) >> 14;
-            var13 = ba.field_a[10] * var9 + ba.field_a[9] * var8 + var10_int * ba.field_a[11] >> 14;
+            var11 = var10_int * GameServiceMode.field_a[5] + (GameServiceMode.field_a[4] * var9 + GameServiceMode.field_a[3] * var8) >> 14;
+            var12 = var10_int * GameServiceMode.field_a[8] + (GameServiceMode.field_a[7] * var9 + var8 * GameServiceMode.field_a[6]) >> 14;
+            var13 = GameServiceMode.field_a[10] * var9 + GameServiceMode.field_a[9] * var8 + var10_int * GameServiceMode.field_a[11] >> 14;
             var2[var3] = var7 * var13 + (var12 * var6 + var11 * var5) >> 16;
           }
           var3Lifetime1 = ByteArrayPoolSupport.field_a[9] >> 8;
@@ -676,9 +676,9 @@ class PacketBuffer extends IntrusiveNode {
             var17 = ef.field_a[var16];
             MouseWheelInput.a((byte) -107, var16);
             for (var18 = 0; var18 < 3; var18++) {
-              ba.field_a[var18] = ba.field_a[var18] + kc.field_c[var15][var18];
+              GameServiceMode.field_a[var18] = GameServiceMode.field_a[var18] + kc.field_c[var15][var18];
             }
-            oj.projectMeshAndQueueFaces(9, true, false, var17, ba.field_a, ByteArrayPoolSupport.field_a, false);
+            oj.projectMeshAndQueueFaces(9, true, false, var17, GameServiceMode.field_a, ByteArrayPoolSupport.field_a, false);
             SpriteBackedWidgetStyle.a(var13Lifetime1, var7Lifetime1, (byte) 3, var9Lifetime1, var14, var8Lifetime1, var12Lifetime1, var17);
           }
           return;

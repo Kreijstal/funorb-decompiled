@@ -34,7 +34,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var10 = new LabeledWidgetContainer(20, param2, param1 + 120, 25, param3, false, 120, 3, gk.field_c, 16777215, param6);
+          var10 = new LabeledWidgetContainer(20, param2, param1 + 120, 25, param3, false, 120, 3, RankingResponseHandler.field_c, 16777215, param6);
           this.addChild(false, var10);
           if (param4 != 19753) {
             DisplayNameSelectionPanel.j(-14);
@@ -131,7 +131,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_K = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(fk.field_a, 0, 0, 0, 0, 16777215, -1, 3, 0, gk.field_c.field_G, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(fk.field_a, 0, 0, 0, 0, 16777215, -1, 3, 0, RankingResponseHandler.field_c.field_G, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(qd.field_a, var1, (WidgetEventListener) null);
         this.field_F = new ButtonWidget(WeightedObjectCache.field_a, (WidgetEventListener) null);
         this.field_H = new ButtonWidget(ta.field_a, (WidgetEventListener) null);

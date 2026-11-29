@@ -7,7 +7,7 @@ final class ka {
     static int[] field_f;
     static String field_e;
     static int field_c;
-    static ba field_b;
+    static GameServiceMode field_b;
 
     final static String decodeCp1252String(int param0, int param1, byte[] param2, int param3) {
         int var6 = 0;
@@ -89,12 +89,12 @@ final class ka {
             var4 = r.normalizeAccountName(param0, param2 ^ 11133);
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!GuestPlayConfirmationForm.a(var4.charAt(0), -33) &&
-                !GuestPlayConfirmationForm.a(var4.charAt(-1 + var4.length()), param2 ^ 33)) {
+              if (!GuestPlayConfirmationForm.isAccountNameSeparator(var4.charAt(0), -33) &&
+                !GuestPlayConfirmationForm.isAccountNameSeparator(var4.charAt(-1 + var4.length()), param2 ^ 33)) {
                 var5 = 0;
                 for (var6 = 0; var6 < param0.length(); var6++) {
                   var7 = param0.charAt(var6);
-                  if (!GuestPlayConfirmationForm.a((char) var7, -33)) {
+                  if (!GuestPlayConfirmationForm.isAccountNameSeparator((char) var7, -33)) {
                     var5 = 0;
                   } else {
                     var5++;
@@ -133,7 +133,7 @@ final class ka {
         field_e = null;
         field_b = null;
         if (!param0) {
-          field_b = (ba) null;
+          field_b = (GameServiceMode) null;
         }
         field_d = null;
     }
@@ -141,6 +141,6 @@ final class ka {
     static {
         field_d = new IntrusiveDeque();
         field_e = "Show my scores only.";
-        field_b = new ba();
+        field_b = new GameServiceMode();
     }
 }

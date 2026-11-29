@@ -120,7 +120,7 @@ final class SocialContactEntry extends InheritableWidgetStyle {
           ud.a(-119);
           if (param3.field_a > 0 &&
             null != param3.field_x) {
-            AccountServiceResult.a((byte) 125);
+            AccountServiceResult.clearMeshFaceBucketCounts((byte) 125);
           }
           InheritableWidgetStyle.field_Q = 0;
           var9 = 0;
@@ -174,7 +174,7 @@ final class SocialContactEntry extends InheritableWidgetStyle {
                         stackIn_39_0Lifetime1 = var17 << 4;
                         stackIn_39_1Lifetime1 = var18;
                         var19 = stackIn_39_0Lifetime1 + stackIn_39_1Lifetime1;
-                        gk.field_b[var19] = var9;
+                        RankingResponseHandler.field_b[var19] = var9;
                         rf.field_a[var17] = 1 + var18;
                         if (param3.field_a > 0 &&
                           null != param3.field_x) {

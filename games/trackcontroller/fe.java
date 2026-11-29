@@ -125,18 +125,18 @@ final class fe extends ButtonWidget {
           ef.field_a = new Model[var3];
           kc.field_c = new int[var3][];
           for (var4 = 0; var4 < var3; var4++) {
-            ef.field_a[var4] = GuestPlayConfirmationForm.a(var9, false);
+            ef.field_a[var4] = GuestPlayConfirmationForm.decodePackedLogoMesh(var9, false);
           }
           var11.endBitAccess((byte) -106);
           var10 = 0;
           var4Lifetime1 = var10;
           while (var10 < var3) {
             var5 = ef.field_a[var10];
-            var5.a(6, 1, (byte) 117, 6, 6);
-            var5.b(param0 - 15642);
+            var5.scaleVertices(6, 1, (byte) 117, 6, 6);
+            var5.ensureMeshBounds(param0 - 15642);
             var6 = new int[]{var5.field_u + var5.field_i >> 1, var5.field_p + var5.field_n >> 1, var5.field_k + var5.field_w >> 1};
             kc.field_c[var10] = var6;
-            var5.a(-var6[2], (byte) 123, -var6[0], -var6[1]);
+            var5.translateVertices(-var6[2], (byte) 123, -var6[0], -var6[1]);
             var10++;
           }
           return;

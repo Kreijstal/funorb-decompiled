@@ -450,7 +450,7 @@ class UiWidget extends IntrusiveNode {
         for (var5_int = param0; var5_int <= var4; var5_int++) {
           this.drawWidget(var5_int, param1, param2, 29221);
         }
-        String var5 = qg.b(32);
+        String var5 = ChatHistoryUpdates.getHoveredTooltipText(32);
         if (var5 != null) {
           EditableTextField.field_O.drawTooltip((byte) -86, r.field_j, PendingHighscoreSubmission.field_m, var5);
         }

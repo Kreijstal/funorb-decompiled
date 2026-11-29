@@ -7,7 +7,7 @@ final class md {
     static int[] keyQueue;
     static String field_c;
     static double field_a;
-    static ba field_e;
+    static GameServiceMode field_e;
 
     final static void writeLoginPacket(LoginCredentials param0, int param1, boolean param2, int param3, boolean param4) {
         RuntimeException stackIn_22_0 = null;
@@ -120,6 +120,6 @@ final class md {
         field_c = "To Customer Support";
         field_f = "Create a free Account";
         field_a = Math.atan2(1.0, 0.0);
-        field_e = new ba();
+        field_e = new GameServiceMode();
     }
 }

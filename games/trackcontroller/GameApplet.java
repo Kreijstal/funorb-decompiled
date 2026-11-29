@@ -71,7 +71,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           if (f.field_c == this &&
             !jk.field_a) {
-            DebouncedFieldValidator.field_a = qg.correctedCurrentTimeMillis(false);
+            DebouncedFieldValidator.field_a = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
             MidiInstrumentNoteUsage.sleepMillis(5000L, false);
             field_f = null;
             this.shutdownApplet(-121, false);
@@ -134,7 +134,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             stackIn_13_0 = LabeledWidgetContainer.field_Q.getRequestedName((byte) 63);
             return stackIn_13_0;
           }
-          stackIn_15_0 = qg.field_c;
+          stackIn_15_0 = ChatHistoryUpdates.field_c;
           return stackIn_15_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -224,7 +224,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           vj.field_b = true;
           WeightedObjectCacheEntry.field_q = true;
           mj.field_c = false;
-          SecondaryNodeDeque.field_c = qg.correctedCurrentTimeMillis(false);
+          SecondaryNodeDeque.field_c = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -344,7 +344,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             !jk.field_a) {
             WeightedObjectCacheEntry.field_q = true;
             if (ButtonWidget.field_F &&
-              -SecondaryNodeDeque.field_c + qg.correctedCurrentTimeMillis(false) > 1000L) {
+              -SecondaryNodeDeque.field_c + ChatHistoryUpdates.correctedCurrentTimeMillis(false) > 1000L) {
               var2 = param0.getClipBounds();
               if (var2 != null) {
                 if (kb.field_b > var2.width) {
@@ -400,7 +400,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           if (this == f.field_c &&
             !jk.field_a) {
-            DebouncedFieldValidator.field_a = 4000L + qg.correctedCurrentTimeMillis(false);
+            DebouncedFieldValidator.field_a = 4000L + ChatHistoryUpdates.correctedCurrentTimeMillis(false);
             return;
           }
           return;
@@ -581,7 +581,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (0L != DebouncedFieldValidator.field_a) {
-                    stackIn_97_0 = compareLongs(DebouncedFieldValidator.field_a, qg.correctedCurrentTimeMillis(false));
+                    stackIn_97_0 = compareLongs(DebouncedFieldValidator.field_a, ChatHistoryUpdates.correctedCurrentTimeMillis(false));
                     decompiledFrameRemainder0 = (var5 == 0);
                     if ((decompiledFrameRemainder0) &&
                       (stackIn_97_0 <= 0)) {
@@ -589,7 +589,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    DebouncedFieldValidator.field_f = MidiInstrumentNoteUsage.field_i.waitAndCountTicks((byte) 120, ba.field_f);
+                    DebouncedFieldValidator.field_f = MidiInstrumentNoteUsage.field_i.waitAndCountTicks((byte) 120, GameServiceMode.field_f);
                     stackIn_97_0 = 0;
                   }
                   var3 = stackIn_97_0;
@@ -667,7 +667,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         Throwable decompiledCaughtException = null;
         Object var6 = null;
         try {
-          var2_long = qg.correctedCurrentTimeMillis(false);
+          var2_long = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
           var4 = ai.field_g[RegistrationAgreementPane.field_G];
           ai.field_g[RegistrationAgreementPane.field_G] = var2_long;
           if (param0 != 8865) {
@@ -848,7 +848,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException decompiledCaughtException = null;
         java.awt.Insets var6 = null;
         try {
-          var2_long = qg.correctedCurrentTimeMillis(false);
+          var2_long = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
           var4 = BufferedSocket.field_a[ai.field_f];
           BufferedSocket.field_a[ai.field_f] = var2_long;
           if (param0 != 57) {

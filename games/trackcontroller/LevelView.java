@@ -21,7 +21,7 @@ final class LevelView extends LevelGrid {
     private int field_A;
     private TrackAnimationParticle field_p;
 
-    final void a(boolean param0) {
+    final void drawAnimatedLevelView(boolean param0) {
         int var2 = 0;
         int var3 = TrackController.field_F ? 1 : 0;
         CachedArchiveSource.field_x = param0 ? true : false;
@@ -41,7 +41,7 @@ final class LevelView extends LevelGrid {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, byte param4, int[] param5, int param6, int[] param7, int param8, int param9, int param10, int param11) {
+    final static void blitTiledRaster(int param0, int param1, int param2, int param3, byte param4, int[] param5, int param6, int[] param7, int param8, int param9, int param10, int param11) {
         int var14 = 0;
         int var15 = 0;
         RuntimeException stackIn_19_0 = null;
@@ -61,7 +61,7 @@ final class LevelView extends LevelGrid {
           var13 = param9;
           if (param4 != -64) {
             var17 = (int[]) null;
-            LevelView.a(-30, -95, 92, -104, (byte) 105, (int[]) null, 27, (int[]) null, -25, 18, -33, 60);
+            LevelView.blitTiledRaster(-30, -95, 92, -104, (byte) 105, (int[]) null, 27, (int[]) null, -25, 18, -33, 60);
           }
           for (var14 = -param2; var14 < 0; var14++) {
             for (var15 = -param6; var15 < 0; var15++) {
@@ -218,13 +218,13 @@ final class LevelView extends LevelGrid {
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    private final void chooseTrackExitDirection(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var9 = TrackController.field_F ? 1 : 0;
         if (param3 > -39) {
-          this.a(false);
+          this.drawAnimatedLevelView(false);
         }
         int var8 = e.field_a[this.tileFlags[this.field_u][this.field_D]] & (param6 | param4 | param1);
-        var8 = this.b(var8, this.field_D, 16384, this.field_u);
+        var8 = this.selectTrackExitMask(var8, this.field_D, 16384, this.field_u);
         if (param4 == var8) {
           this.field_s = param2;
         } else {
@@ -244,7 +244,7 @@ final class LevelView extends LevelGrid {
         this(param0.floorKind, param0.tileFlags, param0.targetLayout, param1, param2, true);
     }
 
-    final void c(byte param0) {
+    final void randomizeTrackJunctionChoices(byte param0) {
         int var3 = 0;
         short[] var4 = null;
         int var5 = 0;
@@ -315,19 +315,19 @@ final class LevelView extends LevelGrid {
             if (var3 == 4096) {
               this.field_F = 512;
               this.field_D = this.field_D - 1;
-              this.a(2048, 8, 4096, -41, 1, 16384, 32);
+              this.chooseTrackExitDirection(2048, 8, 4096, -41, 1, 16384, 32);
               return;
             }
             if (var3 == 8192) {
               this.field_D = this.field_D + 1;
               this.field_F = 256;
-              this.a(2048, 4, 8192, -48, 1, 16384, 16);
+              this.chooseTrackExitDirection(2048, 4, 8192, -48, 1, 16384, 16);
               return;
             }
             if (16384 == var3) {
               this.field_u = this.field_u - 1;
               this.field_F = 128;
-              this.a(8192, 8, 16384, -123, 2, 4096, 4);
+              this.chooseTrackExitDirection(8192, 8, 16384, -123, 2, 4096, 4);
               return;
             }
             if (var3 != 2048) {
@@ -335,7 +335,7 @@ final class LevelView extends LevelGrid {
             }
             this.field_F = 1024;
             this.field_u = this.field_u + 1;
-            this.a(8192, 32, 2048, -66, 2, 4096, 16);
+            this.chooseTrackExitDirection(8192, 32, 2048, -66, 2, 4096, 16);
             return;
           }
           this.field_G = 13;
@@ -345,7 +345,7 @@ final class LevelView extends LevelGrid {
         return;
     }
 
-    private final int b(int param0, int param1, int param2, int param3) {
+    private final int selectTrackExitMask(int param0, int param1, int param2, int param3) {
         int incrementValue$0 = 0;
         int stackIn_25_0 = 0;
         int stackIn_27_0 = 0;

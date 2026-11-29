@@ -7,7 +7,7 @@ final class ArchiveLoadingStage {
     String field_f;
     String field_b;
     int field_h;
-    static ba field_d;
+    static GameServiceMode field_d;
     static String field_e;
     static Archive field_a;
 
@@ -240,7 +240,7 @@ final class ArchiveLoadingStage {
     }
 
     static {
-        field_d = new ba();
+        field_d = new GameServiceMode();
         field_e = "Return to game";
     }
 }

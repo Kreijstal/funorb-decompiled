@@ -20,7 +20,7 @@ final class AccountRequestState {
           field_a = (String) null;
           if (null == uj.field_c) {
             uj.field_c = new WidgetThemeAndTooltipStyle();
-            uj.field_c.initializeDefaultWidgetTheme(13421772, gk.field_c);
+            uj.field_c.initializeDefaultWidgetTheme(13421772, RankingResponseHandler.field_c);
             uj.field_c.field_m = 0;
             uj.field_c.field_p = 6;
             uj.field_c.field_c = fk.field_a;
@@ -37,7 +37,7 @@ final class AccountRequestState {
           return uj.field_c;
         }
         uj.field_c = new WidgetThemeAndTooltipStyle();
-        uj.field_c.initializeDefaultWidgetTheme(13421772, gk.field_c);
+        uj.field_c.initializeDefaultWidgetTheme(13421772, RankingResponseHandler.field_c);
         uj.field_c.field_m = 0;
         uj.field_c.field_p = 6;
         uj.field_c.field_c = fk.field_a;

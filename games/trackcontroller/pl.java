@@ -268,11 +268,11 @@ final class pl {
               }
               incrementValue$1 = var6;
               var6++;
-              param2 = gk.field_b[incrementValue$1];
+              param2 = RankingResponseHandler.field_b[incrementValue$1];
               dupTemp$2 = param4[param2];
               dupTemp$3 = param0[dupTemp$2];
               param0[dupTemp$2] = dupTemp$3 + 1;
-              gk.field_b[dupTemp$3] = param2;
+              RankingResponseHandler.field_b[dupTemp$3] = param2;
             }
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

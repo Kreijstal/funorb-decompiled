@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qg {
+final class ChatHistoryUpdates {
     static String field_b;
     static String field_c;
     static String field_a;
 
-    final static String b(int param0) {
+    final static String getHoveredTooltipText(int param0) {
         if (!MenuSelectionState.field_j && ModalDialogHost.field_H >= ib.field_d &&
           !(PendingReflectionCheck.field_r + ib.field_d <= ModalDialogHost.field_H)) {
           return ClientException.field_f;
@@ -15,14 +15,14 @@ final class qg {
           return null;
         }
         q var2 = (q) null;
-        qg.a((q) null, true);
+        ChatHistoryUpdates.appendUniqueChatMessage((q) null, true);
         return null;
     }
 
-    public static void b(boolean param0) {
+    public static void clearFullscreenAndQuitText(boolean param0) {
         if (param0) {
           q var2 = (q) null;
-          qg.a((q) null, false);
+          ChatHistoryUpdates.appendUniqueChatMessage((q) null, false);
         }
         field_b = null;
         field_c = null;
@@ -73,10 +73,10 @@ final class qg {
         }
     }
 
-    final static void a(int param0) {
+    final static void lowerVolumeToPreviousStep(int param0) {
         int var1 = 0;
         if (param0 <= 10) {
-          qg.a(-17);
+          ChatHistoryUpdates.lowerVolumeToPreviousStep(-17);
         }
         if (kc.field_b <= 32) {
           qd.a(false, 0);
@@ -89,7 +89,7 @@ final class qg {
         }
     }
 
-    final static void a(q param0, boolean param1) {
+    final static void appendUniqueChatMessage(q param0, boolean param1) {
         int var2_int = 0;
         q var3 = null;
         int var4 = 0;
@@ -119,7 +119,7 @@ final class qg {
           }
           if (null == param0.field_i) {
           }
-          AccountServiceResult.a(param0, (byte) 94);
+          AccountServiceResult.appendBoundedChatHistory(param0, (byte) 94);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

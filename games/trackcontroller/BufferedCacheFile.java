@@ -222,7 +222,7 @@ final class BufferedCacheFile {
         if (param0 != -14496) {
           BufferedCacheFile.clearStaticReferences(-115);
         }
-        return (int)(1000000000L / ba.field_f);
+        return (int)(1000000000L / GameServiceMode.field_f);
     }
 
     private final void flush(int param0) throws IOException {

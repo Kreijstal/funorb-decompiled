@@ -57,7 +57,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static void g(int param0) {
+    final static void releaseKeyHandler(int param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         if (param0 != 95) {
@@ -71,9 +71,9 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    public static void h(int param0) {
+    public static void clearPasswordValidatorReferences(int param0) {
         if (param0 != 256) {
-          PasswordValidator.a(-68, 'ﾥ');
+          PasswordValidator.isAllowedNameCharacter(-68, 'ﾥ');
         }
         field_n = null;
         field_p = null;
@@ -81,7 +81,7 @@ final class PasswordValidator extends TextFieldValidator {
         field_r = null;
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAllowedNameCharacter(int param0, char param1) {
         char[] var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -181,7 +181,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean a(String param0, String param1, byte param2) {
+    final static boolean containsNameOrReverseWithoutUnderscores(String param0, String param1, byte param2) {
         String var3 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;
@@ -256,7 +256,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_11_0 = LoginIdentifier.field_a;
             return stackIn_11_0;
           }
-          if (ba.a(var5, false)) {
+          if (GameServiceMode.hasUniformCharacters(var5, false)) {
             stackIn_14_0 = mj.field_a;
             return stackIn_14_0;
           }
@@ -276,7 +276,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_25_0 = fe.field_J;
             return stackIn_25_0;
           }
-          if (!PasswordValidator.a(var5, var6, (byte) 103)) {
+          if (!PasswordValidator.containsNameOrReverseWithoutUnderscores(var5, var6, (byte) 103)) {
             return ClientException.field_c;
           }
           stackIn_29_0 = qd.field_c;
@@ -305,12 +305,12 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean a(int param0, boolean param1) {
+    final static boolean isResourceSelectionEnabled(int param0, boolean param1) {
         if (-1 == param0) {
           return true;
         }
         if (!param1) {
-          PasswordValidator.h(85);
+          PasswordValidator.clearPasswordValidatorReferences(85);
         }
         return (Model.field_U & 1 << param0) != 0 ? true : false;
     }

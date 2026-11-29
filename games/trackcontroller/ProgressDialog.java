@@ -68,7 +68,7 @@ final class ProgressDialog extends ResizableModalDialog {
           for (var3 = 0; var2.length > var3; var3++) {
             var4 = var2[var3];
             if (var4 != null) {
-              var4.c((byte) 93);
+              var4.randomizeTrackJunctionChoices((byte) 93);
             }
           }
           return;
@@ -244,7 +244,7 @@ final class ProgressDialog extends ResizableModalDialog {
           }
           if (var3 == 0 &&
             TextFieldValidator.field_h == 2) {
-            var4 = qg.correctedCurrentTimeMillis(false) - fe.field_N;
+            var4 = ChatHistoryUpdates.correctedCurrentTimeMillis(false) - fe.field_N;
             var6 = (int)((10999L - var4) / 1000L);
             if (var6 <= 0) {
               var3 = 2;

@@ -454,7 +454,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               var15 = stackIn_20_0;
               EditableTextField.field_O.fillWidgetRectangleAlpha(var13.field_c + this.field_h + param1 - (-param5.field_m - param5.field_A), 10066329, -var14 + var15, this.field_j >>> 24, this.field_j, var13.field_f, this.getUnalignedTextOriginX(var14, param0, param5, (byte) -33));
             }
-            GameShell.m(-85);
+            GameShell.restoreRasterState(-85);
             return;
           }
           return;
@@ -552,7 +552,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           if (param6 != -114) {
             return;
           }
-          GameShell.m(67);
+          GameShell.restoreRasterState(67);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -638,7 +638,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             var12 = stackIn_3_0 + Math.min(stackIn_3_1, Math.min(stackIn_3_2, stackIn_4_3));
             SecondaryNodeQueueWithCursor.pushRasterClip(param1.field_p + param4, param3 + param1.field_m, param3 + (param1.field_m + param1.field_u), (byte) -69, param4 + param1.field_p + param1.field_x);
             EditableTextField.field_O.drawWidgetLine(94, var10, var12, this.field_c, var11, var10);
-            GameShell.m(88);
+            GameShell.restoreRasterState(88);
           }
           if (param2 >= -73) {
             var13 = (UiWidget) null;

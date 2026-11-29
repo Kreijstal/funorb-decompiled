@@ -229,7 +229,7 @@ final class ActiveLevel extends LevelGrid {
               this.field_Y = this.field_Y - this.field_Y % 26;
             }
           }
-          if (PasswordValidator.a(0, true)) {
+          if (PasswordValidator.isResourceSelectionEnabled(0, true)) {
             this.field_W = this.field_W + 1;
           }
           this.field_t = -this.field_Y;
@@ -294,7 +294,7 @@ final class ActiveLevel extends LevelGrid {
           } else {
             this.unlockAchievement(244, 11, -5383);
           }
-          if (PasswordValidator.a(0, true) &&
+          if (PasswordValidator.isResourceSelectionEnabled(0, true) &&
             20 == this.field_W) {
             this.unlockAchievement(243, 12, param0 - 5630);
           }
@@ -723,7 +723,7 @@ final class ActiveLevel extends LevelGrid {
           var3 = ContentTransitionDialog.clickX - 467;
           var4_int = ArchiveSourceManager.clickY - 138;
           if (0 <= var3 &&
-            26 + ba.field_b.field_G > var4_int &&
+            26 + GameServiceMode.field_b.field_G > var4_int &&
             var3 < 156 &&
             var4_int >= 0) {
             si.playIndexedSoundEffectWithIntGuard(-68, 5);
@@ -733,7 +733,7 @@ final class ActiveLevel extends LevelGrid {
           }
           var4_intLifetime1 = ArchiveSourceManager.clickY - 178;
           if (var3 >= 0 &&
-            26 + ba.field_b.field_G > var4_intLifetime1 &&
+            26 + GameServiceMode.field_b.field_G > var4_intLifetime1 &&
             156 > var3 &&
             var4_intLifetime1 >= 0) {
             si.playIndexedSoundEffectWithIntGuard(-68, 5);
@@ -1277,7 +1277,7 @@ final class ActiveLevel extends LevelGrid {
         cl.a(NameSuggestionsPanel.field_L, 457, 124, 10, 176, 4);
         DisplayNameSelectionPanel.font.drawString(AccountServiceResult.field_d, 471, 40, 5, -1);
         DisplayNameSelectionPanel.font.drawRightAligned(Integer.toString(this.field_T), 622, 40, 5, -1);
-        DisplayNameSelectionPanel.font.drawString(ba.field_e, 471, 66, 5, -1);
+        DisplayNameSelectionPanel.font.drawString(GameServiceMode.field_e, 471, 66, 5, -1);
         DisplayNameSelectionPanel.font.drawRightAligned(Integer.toString(this.field_q >> 1), 622, 66, 5, -1);
         DisplayNameSelectionPanel.font.drawString(WeightedObjectCache.field_c, 471, 92, 5, -1);
         DisplayNameSelectionPanel.font.drawRightAligned(Integer.toString(this.field_X >> 1), 622, 92, 5, -1);
@@ -1343,7 +1343,7 @@ final class ActiveLevel extends LevelGrid {
           if (DiskCacheWorker.a(param1, (byte) 89)) {
             return false;
           }
-          if (ba.a(param1, false)) {
+          if (GameServiceMode.hasUniformCharacters(param1, false)) {
             return false;
           }
           if (ac.hasInvalidPasswordLength(param1, -23797)) {
@@ -1361,7 +1361,7 @@ final class ActiveLevel extends LevelGrid {
           if (ButtonWidget.a(19438, param2, param1)) {
             return false;
           }
-          if (!PasswordValidator.a(param1, param2, (byte) 100)) {
+          if (!PasswordValidator.containsNameOrReverseWithoutUnderscores(param1, param2, (byte) 100)) {
             return true;
           }
           return false;
@@ -1410,7 +1410,7 @@ final class ActiveLevel extends LevelGrid {
           var2_int = kf.mouseX - 467;
           var3 = fg.mouseY - 138;
           if (var2_int >= 0) {
-            if (26 + ba.field_b.field_G > var3) {
+            if (26 + GameServiceMode.field_b.field_G > var3) {
               if (var2_int < 156) {
                 if (var3 >= 0) {
                   UiWidget.field_t.drawTransparent(0, 0);
@@ -1428,7 +1428,7 @@ final class ActiveLevel extends LevelGrid {
           }
           var3 = fg.mouseY - 178;
           if (var2_int >= 0) {
-            if (var3 < ba.field_b.field_G + 26) {
+            if (var3 < GameServiceMode.field_b.field_G + 26) {
               if (var2_int < 156) {
                 if (var3 >= 0) {
                   ModalDialogHost.field_K.drawTransparent(0, 0);
@@ -1447,10 +1447,10 @@ final class ActiveLevel extends LevelGrid {
             WhirlpoolDigest.field_o.drawTransparent(0, 0);
           }
         } else {
-          this.field_u.a(true);
+          this.field_u.drawAnimatedLevelView(true);
           this.drawLevelCompletionAchievements(-111);
           var2_int = Math.min(255, -this.field_v + this.tickCount << 2);
-          this.a(467, (byte) -121, (this.tickCount - this.field_v << 2) + 229);
+          this.drawTrackGoalPanel(467, (byte) -121, (this.tickCount - this.field_v << 2) + 229);
           var3 = 255 - var2_int;
           IndexedSpriteState.field_d.drawTransparent(0, -this.field_v + this.tickCount << 2);
           if (var3 > 0) {
@@ -1470,7 +1470,7 @@ final class ActiveLevel extends LevelGrid {
             var5 = this.field_b / 3 % 4;
             stackIn_44_0 = this.field_l;
             if (!this.field_K &&
-              !PasswordValidator.a(0, true)) {
+              !PasswordValidator.isResourceSelectionEnabled(0, true)) {
               stackIn_46_1 = 0;
             } else {
               stackIn_46_1 = 32;

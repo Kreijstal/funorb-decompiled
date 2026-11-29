@@ -10,7 +10,7 @@ final class ij implements WidgetRenderer {
     private int field_b;
     private int field_c;
     private int field_h;
-    static ba field_j;
+    static GameServiceMode field_j;
     private int field_l;
     private int field_e;
     private int field_m;
@@ -99,7 +99,7 @@ final class ij implements WidgetRenderer {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         if (param0 != 13809) {
-          field_j = (ba) null;
+          field_j = (GameServiceMode) null;
         }
         if (ConfirmedEmailAvailabilityValidator.mouseHandler != null) {
           var1 = ConfirmedEmailAvailabilityValidator.mouseHandler;
@@ -123,7 +123,7 @@ final class ij implements WidgetRenderer {
 
     final static boolean alwaysTrue(int param0) {
         if (param0 != 1) {
-          field_j = (ba) null;
+          field_j = (GameServiceMode) null;
           return true;
         }
         return true;
@@ -197,7 +197,7 @@ final class ij implements WidgetRenderer {
     final static void a(byte param0) {
         int var1 = 0;
         if (param0 > -83) {
-          field_j = (ba) null;
+          field_j = (GameServiceMode) null;
         }
         if (224 > kc.field_b) {
           var1 = kc.field_b % 32;
@@ -431,7 +431,7 @@ final class ij implements WidgetRenderer {
               }
               stackIn_38_0[stackIn_38_1] = stackIn_39_2;
             }
-            fe.field_N = qg.correctedCurrentTimeMillis(false);
+            fe.field_N = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
           }
           GzipDecompressor.field_f.field_i = ac.field_c.length;
           var3_intLifetime1 = 0;
@@ -474,7 +474,7 @@ final class ij implements WidgetRenderer {
             EmailValidationResult.field_b = stackIn_110_0 + stackIn_111_1;
           }
           if (param0 < 48) {
-            field_j = (ba) null;
+            field_j = (GameServiceMode) null;
           }
           MovingBlock.field_q = ViewportSizingController.field_q - (EmailValidationResult.field_b >> 1);
           ud.field_a = new int[LabeledWidgetContainer.field_I.length][];
@@ -530,6 +530,6 @@ final class ij implements WidgetRenderer {
     }
 
     static {
-        field_j = new ba();
+        field_j = new GameServiceMode();
     }
 }

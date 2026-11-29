@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class EmailFormatValidator extends TextFieldValidator {
-    static ba field_m;
+    static GameServiceMode field_m;
     static String field_n;
 
     EmailFormatValidator(EditableTextField param0) {
@@ -14,12 +14,12 @@ final class EmailFormatValidator extends TextFieldValidator {
           return PendingAchievementQuery.field_n;
         }
         if (param0 != 0) {
-          field_m = (ba) null;
+          field_m = (GameServiceMode) null;
           if (IntHashTable.field_b == ProgressDialog.field_X) {
             return WeightedObjectCacheEntry.field_p;
           }
           if (LabeledWidgetContainer.field_Q.hasValidationResponse((byte) 121)) {
-            return qg.field_c;
+            return ChatHistoryUpdates.field_c;
           }
           return WeightedObjectCacheEntry.field_p;
         }
@@ -27,7 +27,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           return WeightedObjectCacheEntry.field_p;
         }
         if (LabeledWidgetContainer.field_Q.hasValidationResponse((byte) 121)) {
-          return qg.field_c;
+          return ChatHistoryUpdates.field_c;
         }
         return WeightedObjectCacheEntry.field_p;
     }
@@ -47,7 +47,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             stackIn_2_0 = (ud) null;
             return stackIn_2_0;
           }
-          stackIn_6_0 = (MidiVoice.a(param1, -125) != null) ? 0 : 1;
+          stackIn_6_0 = (MidiVoice.validateEmailAddress(param1, -125) != null) ? 0 : 1;
           var3_int = stackIn_6_0;
           if (var3_int != 0) {
             return TrackController.field_G;
@@ -86,7 +86,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 426) {
-            field_m = (ba) null;
+            field_m = (GameServiceMode) null;
           }
           if (this.getValidationStatus(-124, param0) != ef.field_b) {
             stackIn_6_0 = DiskArchiveStore.field_a;
@@ -209,6 +209,6 @@ final class EmailFormatValidator extends TextFieldValidator {
 
     static {
         field_n = "Prev page";
-        field_m = new ba();
+        field_m = new GameServiceMode();
     }
 }

@@ -35,7 +35,7 @@ abstract class LevelGrid {
         for (var5 = 0; this.floorKind.length > var5; var5++) {
           var6 = this.field_a;
           for (var7 = 0; var7 < this.floorKind[0].length; var7++) {
-            this.a(var6, var4, 0, (int) this.floorKind[var5][var7]);
+            this.drawAnimatedTrackSprite(var6, var4, 0, (int) this.floorKind[var5][var7]);
             var8 = -65 & this.tileFlags[var5][var7];
             if (var8 >= 7 &&
               var8 < 38) {
@@ -50,7 +50,7 @@ abstract class LevelGrid {
                   ii.tileSprites[50].drawTransparent(var6, var4);
                 }
                 var9 = this.field_b / 3 % 4;
-                if (PasswordValidator.a(0, param2) &&
+                if (PasswordValidator.isResourceSelectionEnabled(0, param2) &&
                   this.field_b != 0) {
                   SocketArchiveRequestConnection.avatarSprites[32 + this.field_l][var9].drawTransparent(var6, var4);
                 } else {
@@ -62,7 +62,7 @@ abstract class LevelGrid {
           }
           var4 += 26;
         }
-        this.a(467, (byte) -117, 229 + param1);
+        this.drawTrackGoalPanel(467, (byte) -117, 229 + param1);
     }
 
     final void setGrids(int[][] param0, byte param1, int[][] param2, byte[][] param3) {
@@ -92,7 +92,7 @@ abstract class LevelGrid {
             this.floorKind = new byte[param3.length][param3[0].length];
           }
           if (param1 != 50) {
-            this.a(-69, 10, -15, -70);
+            this.drawAnimatedTrackSprite(-69, 10, -15, -70);
           }
           if (param0.length != 0) {
             this.tileFlags = new int[param0.length][param0[0].length];
@@ -153,7 +153,7 @@ abstract class LevelGrid {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearLevelGridReferences(byte param0) {
         field_e = null;
         if (param0 != 107) {
           String var2 = (String) null;
@@ -172,7 +172,7 @@ abstract class LevelGrid {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void drawAnimatedTrackSprite(int param0, int param1, int param2, int param3) {
         int var5;
         int var6;
         regionExit1: {
@@ -213,7 +213,7 @@ abstract class LevelGrid {
         this.tickCount = this.tickCount + 1;
     }
 
-    final static PendingAchievementQuery a(int param0, int param1) {
+    final static PendingAchievementQuery queueAchievementQuery(int param0, int param1) {
         PendingAchievementQuery var2 = new PendingAchievementQuery();
         if (param1 > -89) {
           return (PendingAchievementQuery) null;
@@ -223,7 +223,7 @@ abstract class LevelGrid {
         return var2;
     }
 
-    final static void b(byte param0) {
+    final static void checkResetGuard(byte param0) {
         if (param0 != -51) {
           field_n = -45;
         }
@@ -240,7 +240,7 @@ abstract class LevelGrid {
         return var2;
     }
 
-    final void a(int param0, byte param1, int param2) {
+    final void drawTrackGoalPanel(int param0, byte param1, int param2) {
         int var6 = 0;
         int var8 = 0;
         Sprite var4;

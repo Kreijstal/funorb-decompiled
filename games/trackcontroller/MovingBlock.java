@@ -46,13 +46,13 @@ final class MovingBlock extends IntrusiveNode {
               return;
             }
             if (LevelView.field_C.position == 0 &&
-              qg.correctedCurrentTimeMillis(false) > GrowableIntArray.field_f + 10000L) {
+              ChatHistoryUpdates.correctedCurrentTimeMillis(false) > GrowableIntArray.field_f + 10000L) {
               LevelView.field_C.writeCipheredByte(param1, param0 + 8);
             }
             if (0 < LevelView.field_C.position) {
               try {
                 r.field_i.enqueueWrite(param0 - 124, LevelView.field_C.payload, LevelView.field_C.position, 0);
-                GrowableIntArray.field_f = qg.correctedCurrentTimeMillis(false);
+                GrowableIntArray.field_f = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
@@ -159,7 +159,7 @@ final class MovingBlock extends IntrusiveNode {
             stackIn_5_0 = -1;
             return stackIn_5_0;
           }
-          if (SoundCache.field_a == gk.field_a) {
+          if (SoundCache.field_a == RankingResponseHandler.field_a) {
             SpriteBackedWidgetStyle.field_c = null;
             LevelView.field_C.position = 0;
             if (param0 == null) {

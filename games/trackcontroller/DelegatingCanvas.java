@@ -34,7 +34,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         LoginPanel.field_N = 0;
     }
 
-    final static void a(boolean param0, java.awt.Canvas param1) {
+    final static void attachCanvasInputListeners(boolean param0, java.awt.Canvas param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -42,7 +42,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            DelegatingCanvas.a(-20, 81, -51);
+            DelegatingCanvas.buildFixedPointRotationMatrix(-20, 81, -51);
           }
           InheritableWidgetStyle.attachKeyboardListeners(82, (java.awt.Component) ((Object) param1));
           PendingByteArrayWrite.attachMouseListeners((byte) -125, (java.awt.Component) ((Object) param1));
@@ -73,7 +73,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
     }
 
-    final static int[] a(int param0, int param1, int param2) {
+    final static int[] buildFixedPointRotationMatrix(int param0, int param1, int param2) {
         int var9 = 0;
         int var10 = 0;
         int var3 = TextLineMetrics.sampleFixedPointSine(param2, (byte) -47);
@@ -87,7 +87,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
           var10 = (int)((long)var4 * (long)var6 >> 16);
           return new int[]{0, 0, 0, var6, 0, var5, var7, var4, -var8, -var9, var3, var10};
         }
-        DelegatingCanvas.a(-86, 13, 8);
+        DelegatingCanvas.buildFixedPointRotationMatrix(-86, 13, 8);
         var9 = (int)((long)var5 * (long)var4 >> 16);
         var10 = (int)((long)var4 * (long)var6 >> 16);
         return new int[]{0, 0, 0, var6, 0, var5, var7, var4, -var8, -var9, var3, var10};
@@ -101,7 +101,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
     }
 
-    final static String[] a(String param0, char param1, byte param2) {
+    final static String[] splitStringOnCharacter(String param0, char param1, byte param2) {
         int var7 = 0;
         int incrementValue$1 = 0;
         int var3_int = 0;
@@ -121,7 +121,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         var9 = TrackController.field_F ? 1 : 0;
         try {
           var10 = (CharSequence) ((Object) param0);
-          var3_int = GuestPlayConfirmationForm.a(var10, param1, 11109);
+          var3_int = GuestPlayConfirmationForm.countCharacterOccurrences(var10, param1, 11109);
           var4 = new String[1 + var3_int];
           var5 = 0;
           var6 = 0;

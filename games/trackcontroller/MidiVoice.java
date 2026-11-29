@@ -28,7 +28,7 @@ final class MidiVoice extends IntrusiveNode {
     int field_r;
     int field_D;
 
-    final static void a(java.math.BigInteger param0, java.math.BigInteger param1, int param2, byte[] param3, int param4, byte param5, PacketBuffer param6) {
+    final static void writeEncryptedCredentialBlock(java.math.BigInteger param0, java.math.BigInteger param1, int param2, byte[] param3, int param4, byte param5, PacketBuffer param6) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -122,7 +122,7 @@ final class MidiVoice extends IntrusiveNode {
         }
     }
 
-    final void e(int param0) {
+    final void clearSampleReferences(int param0) {
         this.field_l = null;
         this.field_n = null;
         int var2 = -87 / ((-49 - param0) / 34);
@@ -130,7 +130,7 @@ final class MidiVoice extends IntrusiveNode {
         this.field_B = null;
     }
 
-    final static EmailValidationResult a(String param0, int param1) {
+    final static EmailValidationResult validateEmailAddress(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
@@ -155,7 +155,7 @@ final class MidiVoice extends IntrusiveNode {
             }
             if (param1 > -106) {
               var6 = (BitmapFont) null;
-              MidiVoice.a((BitmapFont) null, 98, -93, (BitmapFont) null);
+              MidiVoice.configureOverlayFonts((BitmapFont) null, 98, -93, (BitmapFont) null);
             }
             var3 = param0.substring(0, var2_int);
             var4 = param0.substring(var2_int + 1);
@@ -195,7 +195,7 @@ final class MidiVoice extends IntrusiveNode {
         field_E = null;
     }
 
-    final static void a(BitmapFont param0, int param1, int param2, BitmapFont param3) {
+    final static void configureOverlayFonts(BitmapFont param0, int param1, int param2, BitmapFont param3) {
         try {
           FullscreenNoticeType.field_b = param0;
           r.field_k = param3;

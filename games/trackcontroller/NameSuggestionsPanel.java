@@ -66,7 +66,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements ButtonL
         if (param0 != 0) {
           return;
         }
-        BitmapFont var5 = gk.field_c;
+        BitmapFont var5 = RankingResponseHandler.field_c;
         if (null != this.field_D) {
           var5.drawParagraph(RichTextWidget.field_K, this.field_p + param1, this.field_m + param2, this.field_x, 20, 16777215, -1, 0, 0, var5.field_u + var5.field_G);
         }
@@ -199,7 +199,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements ButtonL
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
               this.field_D[var4_int] = QuickChatPhraseDefinition.formatCanonicalDisplayName((byte) 100, (CharSequence) ((Object) param0[var4_int])).replace(' ', ' ');
             }
-            var4 = new HyperlinkRenderer(gk.field_c, 0, 1);
+            var4 = new HyperlinkRenderer(RankingResponseHandler.field_c, 0, 1);
             this.field_K = new ButtonWidget[1 + var3_int];
             if (param1 != -58) {
               var7 = (PacketBuffer) null;

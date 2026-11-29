@@ -15,7 +15,7 @@ final class qd {
           DraggableWidgetContainer.field_P.setMasterVolume(16384, param1);
         }
         if (SocketArchiveRequestConnection.field_n != null) {
-          SocketArchiveRequestConnection.field_n.a(param1, -65);
+          SocketArchiveRequestConnection.field_n.setMasterVolume(param1, -65);
           if (param0) {
             var3 = (byte[]) null;
             qd.copyBytes((byte[]) null, (byte) 113);

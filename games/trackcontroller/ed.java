@@ -43,7 +43,7 @@ final class ed extends ButtonWidget {
             stackIn_5_0 = !(SocketArchiveRequestConnection.field_o >= 13);
             ByteStorage.field_c = PackedTrackCellDirection.createAccountSuccessResult(stackIn_5_0, -21017);
             var7 = (String[]) null;
-            gk.a((String[]) null, (byte) -93);
+            RankingResponseHandler.publishAccountNameSuggestions((String[]) null, (byte) -93);
             return;
           }
           if (100 > param1) {
@@ -55,8 +55,8 @@ final class ed extends ButtonWidget {
             return;
           }
           var5 = args;
-          gk.a(var5, (byte) -98);
-          ByteStorage.field_c = qg.createAccountSuggestionsResult(args, 74);
+          RankingResponseHandler.publishAccountNameSuggestions(var5, (byte) -98);
+          ByteStorage.field_c = ChatHistoryUpdates.createAccountSuggestionsResult(args, 74);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

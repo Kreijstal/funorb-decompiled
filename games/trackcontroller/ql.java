@@ -71,7 +71,7 @@ final class ql extends HighlightedTextWidgetRenderer {
     }
 
     ql(int param0) {
-        this(gk.field_c, param0);
+        this(RankingResponseHandler.field_c, param0);
     }
 
     private ql(BitmapFont param0, int param1) {

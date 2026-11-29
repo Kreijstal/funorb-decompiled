@@ -4,12 +4,12 @@
 final class GuestPlayConfirmationForm extends DequeWidgetContainer implements ButtonListener {
     private ButtonWidget field_E;
     private ButtonWidget field_C;
-    static ba field_D;
+    static GameServiceMode field_D;
     static int field_F;
     private ButtonWidget field_G;
     static java.awt.Frame field_H;
 
-    final static Model a(BitPacketBuffer param0, boolean param1) {
+    final static Model decodePackedLogoMesh(BitPacketBuffer param0, boolean param1) {
         int stackIn_28_0 = 0;
         int stackIn_28_1 = 0;
         Model stackIn_35_0 = null;
@@ -110,13 +110,13 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
         }
     }
 
-    final static boolean a(char param0, int param1) {
+    final static boolean isAccountNameSeparator(char param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_16_0 = false;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -33) {
-            GuestPlayConfirmationForm.a((BitPacketBuffer) null, true);
+            GuestPlayConfirmationForm.decodePackedLogoMesh((BitPacketBuffer) null, true);
           }
           stackIn_16_0 = (param0 == 160) || (param0 == 32) || (param0 == 95) || (param0 == 45);
           return stackIn_16_0;
@@ -1175,7 +1175,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "invaliduserorpass");
                 if (var2 != null) {
-                  ba.field_d = ta.decodeCp1252Bytes(32200, var2);
+                  GameServiceMode.field_d = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "pleasetryagain");
                 if (var2 != null) {
@@ -2343,7 +2343,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "unreachedlevel_name");
                 if (var2 != null) {
-                  qg.field_a = ta.decodeCp1252Bytes(32200, var2);
+                  ChatHistoryUpdates.field_a = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "unreachedlevel_cannotplayreason");
                 if (var2 != null) {
@@ -2996,7 +2996,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "mustlogin1");
                 if (var2 != null) {
-                  qg.field_b = ta.decodeCp1252Bytes(32200, var2);
+                  ChatHistoryUpdates.field_b = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "mustlogin2,1");
                 if (var2 != null) {
@@ -3120,55 +3120,55 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "subscription_cost_monthly,0");
                 if (var2 != null) {
-                  ba.field_c[0] = ta.decodeCp1252Bytes(32200, var2);
+                  GameServiceMode.field_c[0] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "subscription_cost_monthly,1");
                 if (null != var2) {
-                  ba.field_c[1] = ta.decodeCp1252Bytes(32200, var2);
+                  GameServiceMode.field_c[1] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "subscription_cost_monthly,2");
                 if (null != var2) {
-                  ba.field_c[2] = ta.decodeCp1252Bytes(32200, var2);
+                  GameServiceMode.field_c[2] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "subscription_cost_monthly,3");
                 if (null != var2) {
-                  ba.field_c[3] = ta.decodeCp1252Bytes(32200, var2);
+                  GameServiceMode.field_c[3] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "subscription_cost_monthly,4");
                 if (var2 != null) {
-                  ba.field_c[4] = ta.decodeCp1252Bytes(32200, var2);
+                  GameServiceMode.field_c[4] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "subscription_cost_monthly,5");
                 if (null != var2) {
-                  ba.field_c[5] = ta.decodeCp1252Bytes(32200, var2);
+                  GameServiceMode.field_c[5] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "subscription_cost_monthly,6");
                 if (var2 != null) {
-                  ba.field_c[6] = ta.decodeCp1252Bytes(32200, var2);
+                  GameServiceMode.field_c[6] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "subscription_cost_monthly,7");
                 if (var2 != null) {
-                  ba.field_c[7] = ta.decodeCp1252Bytes(32200, var2);
+                  GameServiceMode.field_c[7] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "subscription_cost_monthly,8");
                 if (null != var2) {
-                  ba.field_c[8] = ta.decodeCp1252Bytes(32200, var2);
+                  GameServiceMode.field_c[8] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "subscription_cost_monthly,9");
                 if (null != var2) {
-                  ba.field_c[9] = ta.decodeCp1252Bytes(32200, var2);
+                  GameServiceMode.field_c[9] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "subscription_cost_monthly,10");
                 if (var2 != null) {
-                  ba.field_c[10] = ta.decodeCp1252Bytes(32200, var2);
+                  GameServiceMode.field_c[10] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "subscription_cost_monthly,11");
                 if (var2 != null) {
-                  ba.field_c[11] = ta.decodeCp1252Bytes(32200, var2);
+                  GameServiceMode.field_c[11] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "subscription_cost_monthly,12");
                 if (null != var2) {
-                  ba.field_c[12] = ta.decodeCp1252Bytes(32200, var2);
+                  GameServiceMode.field_c[12] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "sentence_separator");
                 if (var2 != null) {
@@ -3241,7 +3241,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
         }
     }
 
-    final static int a(CharSequence param0, char param1, int param2) {
+    final static int countCharacterOccurrences(CharSequence param0, char param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -3290,7 +3290,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
         }
     }
 
-    final static boolean j(int param0) {
+    final static boolean getPendingRegistrationOptIn(int param0) {
         RuntimeException var1 = null;
         boolean stackIn_4_0 = false;
         RuntimeException decompiledCaughtException = null;
@@ -3307,12 +3307,12 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
         }
     }
 
-    public static void b(boolean param0) {
+    public static void clearStaticReferences(boolean param0) {
         try {
           field_D = null;
           field_H = null;
           if (param0) {
-            GuestPlayConfirmationForm.j(105);
+            GuestPlayConfirmationForm.getPendingRegistrationOptIn(105);
           }
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "sf.B(" + param0 + ')');
@@ -3328,7 +3328,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
         try {
           var5_int = param1 + this.field_p;
           var6 = this.field_m + param2;
-          gk.field_c.drawParagraph(we.field_a, var5_int + 20, 20 + var6, this.field_x - 40, -50 + this.field_u, 16777215, -1, 1, 0, gk.field_c.field_G);
+          RankingResponseHandler.field_c.drawParagraph(we.field_a, var5_int + 20, 20 + var6, this.field_x - 40, -50 + this.field_u, 16777215, -1, 1, 0, RankingResponseHandler.field_c.field_G);
           super.drawWidget(param0, param1, param2, param3 + 0);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "sf.E(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
@@ -3379,6 +3379,6 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
     }
 
     static {
-        field_D = new ba();
+        field_D = new GameServiceMode();
     }
 }

@@ -225,7 +225,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             pa.idleTicks = 0;
             LabeledWidgetContainer.pressX = param0.getX();
             GameShell.pressY = param0.getY();
-            qg.correctedCurrentTimeMillis(false);
+            ChatHistoryUpdates.correctedCurrentTimeMillis(false);
             if (javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               wf.pendingClick = 2;
               ContentTransitionDialog.liveMouseButton = 2;

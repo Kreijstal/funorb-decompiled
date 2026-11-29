@@ -30,7 +30,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         }
     }
 
-    public static void b(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         try {
           field_b = null;
           if (param0 <= 41) {
@@ -41,7 +41,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         }
     }
 
-    final static void b(int param0) {
+    final static void handleContactListPacket(int param0) {
         int fieldTemp$1 = 0;
         int fieldTemp$0 = 0;
         int stackIn_15_0 = 0;
@@ -80,14 +80,14 @@ final class SecondaryNodeDequeIterator implements Iterator {
             if (var3_int != 0) {
               var1.readString(0);
             }
-            var5_ref = AccountServiceResult.a((byte) 125, var4_ref_String);
+            var5_ref = AccountServiceResult.findIgnoredPlayerByName((byte) 125, var4_ref_String);
             var6_ref = var1.readString(0);
             var7_ref = r.normalizeAccountName((CharSequence) ((Object) var4_ref_String), -11133);
             if (var7_ref == null) {
               var7_ref = var4_ref_String;
             }
             if (var5_ref == null) {
-              var5_ref = AccountServiceResult.a((byte) 124, var6_ref);
+              var5_ref = AccountServiceResult.findIgnoredPlayerByName((byte) 124, var6_ref);
               if (var5_ref != null) {
                 InheritableWidgetStyle.field_cb.put(var5_ref, (long)var7_ref.hashCode(), param0 ^ -182);
               }
@@ -210,7 +210,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         }
     }
 
-    final static void a(byte param0) {
+    final static void showAccountRegistrationForm(byte param0) {
         RuntimeException runtimeException = null;
         String var1 = null;
         RuntimeException decompiledCaughtException = null;
@@ -269,12 +269,12 @@ final class SecondaryNodeDequeIterator implements Iterator {
         try {
           if (LoginPanel.field_N == 10 ||
             !ij.alwaysTrue(1)) {
-            AccountServiceResult.a(-27958);
+            AccountServiceResult.restartLoginForRegistration(-27958);
             LoginPanel.field_N = 11;
           }
           GrowableIntArray.field_i = true;
           if (param0 != -28717) {
-            SecondaryNodeDequeIterator.b(-61);
+            SecondaryNodeDequeIterator.handleContactListPacket(-61);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

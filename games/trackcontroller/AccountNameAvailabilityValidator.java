@@ -129,10 +129,10 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
               if (SavedRasterState.field_o) {
                 param2 = GzipDecompressor.field_e;
               } else {
-                param2 = ba.field_d;
+                param2 = GameServiceMode.field_d;
               }
               param1 = 2;
-              LevelView.field_y.setAccountAndClearPassword((byte) 114, qg.field_c);
+              LevelView.field_y.setAccountAndClearPassword((byte) 114, ChatHistoryUpdates.field_c);
             }
             if (param1 == 10) {
               pl.showDisplayNameSelection(0);
@@ -250,7 +250,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             try {
               var2 = "tuhstatbut";
               var3 = (String) (JavaScriptBridge.callWithoutArguments((byte) -29, "getcookies", param1));
-              var4 = DelegatingCanvas.a(var3, ';', (byte) -46);
+              var4 = DelegatingCanvas.splitStringOnCharacter(var3, ';', (byte) -46);
               for (var5 = 0; var5 < var4.length; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (0 <= var6 &&

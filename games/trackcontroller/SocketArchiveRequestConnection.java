@@ -87,7 +87,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               stackIn_9_0 = 76;
               return stackIn_9_0;
             }
-            if (SoundCache.field_a == gk.field_a) {
+            if (SoundCache.field_a == RankingResponseHandler.field_a) {
               if (param1) {
                 var10 = (String) null;
                 AccountNameAvailabilityValidator.field_o = ie.createLoginCredentials(ClientException.field_e, param3, false, (String) null, (byte) -119);
@@ -493,7 +493,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               }
             }
             this.field_d = 0;
-            this.field_j = qg.correctedCurrentTimeMillis(false);
+            this.field_j = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter3) {
             decompiledCaughtException = decompiledCaughtParameter3;
@@ -542,7 +542,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
           NetworkArchiveRequest var2Lifetime1;
           var16 = TrackController.field_F ? 1 : 0;
           if (null != this.field_q) {
-            var2_long = qg.correctedCurrentTimeMillis(false);
+            var2_long = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
             var4 = (int)(-this.field_j + var2_long);
             if (200 < var4) {
               var4 = 200;

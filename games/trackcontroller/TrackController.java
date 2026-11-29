@@ -160,7 +160,7 @@ public final class TrackController extends GameShell {
     }
 
     final void shutdown(int param0) {
-        IntrusiveNode.a(false);
+        IntrusiveNode.disposeAudioOutputs(false);
         if (param0 != -24452) {
           this.shutdown(-78);
         }
@@ -305,7 +305,7 @@ public final class TrackController extends GameShell {
         uk.b(10);
         od.clearStaticReferences(8192);
         we.clearStaticReferences((byte) 57);
-        GameShell.n(-8511);
+        GameShell.clearGameShellReferences(-8511);
         ClientException.clearStaticReferences((byte) -96);
         GameApplet.b((byte) -91);
         AsyncUrlDownload.clearStaticReferences(17);
@@ -315,7 +315,7 @@ public final class TrackController extends GameShell {
         e.clearStaticReferences(-1102);
         qf.clearStaticReferences((byte) 98);
         PacketBuffer.clearBufferStatics(3);
-        qg.b(false);
+        ChatHistoryUpdates.clearFullscreenAndQuitText(false);
         ai.clearStaticReferences((byte) 116);
         o.clearQuickChatClassReference((byte) 88);
         uj.clearStaticReferences(param0 ^ 105);
@@ -366,18 +366,18 @@ public final class TrackController extends GameShell {
         ProgressDialog.discardDeclaredStaticReferences(4210752);
         ProgressMessageDialog.clearStaticReferences((byte) 105);
         AccountRegistrationPanel.resetStaticState(false);
-        GuestPlayConfirmationForm.b(false);
+        GuestPlayConfirmationForm.clearStaticReferences(false);
         LoginPanel.clearStaticReferences(false);
         DisplayNameSelectionPanel.clearStaticReferences(-122);
         LoginIdentifier.clearStaticReferences(61);
         WidgetThemeAndTooltipStyle.clearWidgetThemeReferences(3);
         mj.clearStaticReferences(-2069072125);
         ab.resetStaticState((byte) 98);
-        gk.a(69);
+        RankingResponseHandler.clearStaticReferences(69);
         DualLinkNode.clearDeclaredStaticReferences(-126);
         IndexedSpriteState.releaseStatics((byte) 111);
         SpriteState.clearStaticReferences((byte) 12);
-        LevelGrid.a((byte) 107);
+        LevelGrid.clearLevelGridReferences((byte) 107);
         MovingBlock.clearStaticReferences((byte) 41);
         TrackAnimationParticle.clearStaticReferences((byte) 105);
         SynthesizerVoice.clearStaticReferences();
@@ -483,7 +483,7 @@ public final class TrackController extends GameShell {
         ProxySocketConnector.clearStaticReferences(true);
         kl.clearStaticReferences(119);
         NodeHashTableIterator.a(31399);
-        SecondaryNodeDequeIterator.b((byte) 52);
+        SecondaryNodeDequeIterator.clearStaticReferences((byte) 52);
         PendingRankingTableRequest.clearStaticReferences((byte) -121);
         LeaderboardPlayerName.clearStaticReferences(10);
         PcmSoundEffectVolumeEntry.clearStaticReferences((byte) 111);
@@ -501,9 +501,9 @@ public final class TrackController extends GameShell {
         PendingAchievementQuery.resetStaticState(0);
         PendingAchievementSubmission.clearStaticReferences(29211);
         AccountRequestState.releaseStatics(-128);
-        AccountServiceResult.b(71);
+        AccountServiceResult.clearStaticReferences(71);
         AccountNameValidationResult.clearStaticReferences(-75);
-        ba.a((byte) 113);
+        GameServiceMode.clearStaticReferences((byte) 113);
         DelayedInboundPacket.clearStaticReferences(param0 - 202);
         DialogMessagePane.clearStaticReferences(112);
         LoginMethod.clearStaticReferences(-113);
@@ -516,7 +516,7 @@ public final class TrackController extends GameShell {
         SpriteBackedWidgetStyle.clearStaticReferences(param0 ^ param0);
         TextLineMetrics.c(20300);
         AccountNameAvailabilityValidator.clearDeclaredStaticReferences((byte) -127);
-        PasswordValidator.h(256);
+        PasswordValidator.clearPasswordValidatorReferences(256);
         EmailFormatValidator.clearDeclaredStaticReferences(param0 ^ 105);
         ConfirmedEmailAvailabilityValidator.clearDeclaredStaticReferences((byte) 69);
         MatchingFieldValidator.clearDeclaredStaticReferences(112);
@@ -572,7 +572,7 @@ public final class TrackController extends GameShell {
             return;
           }
           if (!ProgressMessageDialog.s(109)) {
-            BufferedCacheFile.field_e = LevelGrid.a(4, -124);
+            BufferedCacheFile.field_e = LevelGrid.queueAchievementQuery(4, -124);
             AccountRegistrationPanel.field_G = PendingProgressSubmission.createAndQueueProgressQuery(5, -1, 0, 1);
           }
         }
@@ -674,7 +674,7 @@ public final class TrackController extends GameShell {
           this.dispatchCommonPacket((byte) 85);
         }
         MovingBlock.flushPendingGamePackets(-1, 0);
-        if (IntrusiveNode.c(72)) {
+        if (IntrusiveNode.isGameSessionConnected(72)) {
           var2Lifetime1 = this.reconnectAndResendRequests((byte) 103);
           if (2 == var2Lifetime1) {
             SecondaryNodeDequeIterator.a(-28717);
@@ -709,7 +709,7 @@ public final class TrackController extends GameShell {
         MidiPlayer var2 = new MidiPlayer();
         var2.setChannelInitialProgram(false, 128, 9);
         GameScreenMenuLayout.initializeMidiAudioOutput(15, true, 22050, rg.field_c, (java.awt.Component) ((Object) QuickChatPhraseCache.field_f), var2);
-        this.a(-1, true, true, false, true);
+        this.configureGamePacketTypes(-1, true, true, false, true);
         int var3 = 10 / ((param0 - 61) / 61);
         AccountNameValidationResult.field_a = 1;
         ContentTransitionDialog.field_db = 5;
@@ -800,7 +800,7 @@ public final class TrackController extends GameShell {
               }
               if (LoginPanel.field_D.ensureIndexLoaded(param0 - 374) &&
                 LoginPanel.field_D.tryLoadAllGroups((byte) 48)) {
-                if (PasswordValidator.a(0, true) && (!ArchiveLoadingStage.field_a.ensureIndexLoaded(-115) ||
+                if (PasswordValidator.isResourceSelectionEnabled(0, true) && (!ArchiveLoadingStage.field_a.ensureIndexLoaded(-115) ||
                   !ArchiveLoadingStage.field_a.tryLoadGroupByName("halloween", (byte) -3))) {
                   ud.a(param0 ^ 339, 11.0f, wf.a("halloween", LabeledWidgetContainer.field_K, gj.field_e, ArchiveLoadingStage.field_a, param0 ^ 479));
                   return false;
@@ -856,7 +856,7 @@ public final class TrackController extends GameShell {
                             ((PalettedBitmapFont) (var5_ref_oh)).field_M[7][1] = 16711680;
                             ((PalettedBitmapFont) (var5_ref_oh)).field_M[8][1] = 15252224;
                             ((PalettedBitmapFont) (var5_ref_oh)).field_M[8][2] = 0;
-                            ba.field_b = (BitmapFont) ((Object) uk.loadBitmapFontByName("comic12", RichTextWidget.field_L, fb.field_b, "", 8));
+                            GameServiceMode.field_b = (BitmapFont) ((Object) uk.loadBitmapFontByName("comic12", RichTextWidget.field_L, fb.field_b, "", 8));
                             GameApplet.field_c = (BitmapFont) ((Object) uk.loadBitmapFontByName("kartika13", RichTextWidget.field_L, fb.field_b, "", -43));
                             RichTextWidget.field_L = null;
                             fb.field_b = null;
@@ -1072,7 +1072,7 @@ public final class TrackController extends GameShell {
           }
           stackIn_90_0Lifetime1 = 0;
           stackIn_90_1Lifetime1 = 1;
-          if (PasswordValidator.a(stackIn_90_0Lifetime1, stackIn_90_1Lifetime1 != 0)) {
+          if (PasswordValidator.isResourceSelectionEnabled(stackIn_90_0Lifetime1, stackIn_90_1Lifetime1 != 0)) {
             stackIn_93_0 = "halloween";
           } else {
             stackIn_93_0 = "";
@@ -1105,7 +1105,7 @@ public final class TrackController extends GameShell {
           cl.a(var25, 0, var8_ref_qj.field_v, 0, var8_ref_qj.field_s, param0 ^ 471);
           var8_ref_qj.drawTransparent(0, 0);
           IndexedSpriteState.field_d = ab.a("", -15383, "exhibit", ArchiveLoadingStage.field_a);
-          var8Lifetime2 = ba.field_b.field_G + 26;
+          var8Lifetime2 = GameServiceMode.field_b.field_G + 26;
           dupTemp$1 = new Sprite(156, var8Lifetime2);
           ai.field_a = dupTemp$1;
           var27 = dupTemp$1;
@@ -1136,19 +1136,19 @@ public final class TrackController extends GameShell {
           var27.bindAsRenderTarget();
           cl.a(QuickChatParameterType.field_a, 0, var8Lifetime2, 0, 156, 4);
           DisplayNameSelectionPanel.font.drawCentred(NineSliceFrame.field_d, 78, DisplayNameSelectionPanel.font.field_G, 0, -1);
-          ba.field_b.drawCentred(LoginMethod.field_d, 78, ba.field_b.field_G + DisplayNameSelectionPanel.font.field_G, 15252224, -1);
+          GameServiceMode.field_b.drawCentred(LoginMethod.field_d, 78, GameServiceMode.field_b.field_G + DisplayNameSelectionPanel.font.field_G, 15252224, -1);
           var28.bindAsRenderTarget();
           cl.a(QuickChatParameterType.field_a, 0, var8Lifetime2, 0, 156, 4);
           DisplayNameSelectionPanel.font.drawCentred(NineSliceFrame.field_d, 78, DisplayNameSelectionPanel.font.field_G, 1, -1);
-          ba.field_b.drawCentred(LoginMethod.field_d, 78, DisplayNameSelectionPanel.font.field_G + ba.field_b.field_G, 15252224, -1);
+          GameServiceMode.field_b.drawCentred(LoginMethod.field_d, 78, DisplayNameSelectionPanel.font.field_G + GameServiceMode.field_b.field_G, 15252224, -1);
           var11.bindAsRenderTarget();
           cl.a(QuickChatParameterType.field_a, 0, var8Lifetime2, 0, 156, 4);
           DisplayNameSelectionPanel.font.drawCentred(ca.field_d, 78, DisplayNameSelectionPanel.font.field_G, 0, -1);
-          ba.field_b.drawCentred(PendingAchievementQuery.field_i, 78, ba.field_b.field_G + DisplayNameSelectionPanel.font.field_G, 15252224, -1);
+          GameServiceMode.field_b.drawCentred(PendingAchievementQuery.field_i, 78, GameServiceMode.field_b.field_G + DisplayNameSelectionPanel.font.field_G, 15252224, -1);
           var12.bindAsRenderTarget();
           cl.a(QuickChatParameterType.field_a, 0, var8Lifetime2, 0, 156, 4);
           DisplayNameSelectionPanel.font.drawCentred(ca.field_d, 78, DisplayNameSelectionPanel.font.field_G, 1, -1);
-          ba.field_b.drawCentred(PendingAchievementQuery.field_i, 78, DisplayNameSelectionPanel.font.field_G + ba.field_b.field_G, 15252224, -1);
+          GameServiceMode.field_b.drawCentred(PendingAchievementQuery.field_i, 78, DisplayNameSelectionPanel.font.field_G + GameServiceMode.field_b.field_G, 15252224, -1);
           ia.field_b.setAsRasterTarget(-91);
           ArchiveLoadingStage.field_a = null;
           SpriteBackedWidgetStyle.resetFrameTimingHistory(param0 - 407);

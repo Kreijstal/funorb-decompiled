@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ca {
-    static ba field_b;
+    static GameServiceMode field_b;
     static int[] field_c;
     static String[] field_a;
     static String field_d;
@@ -13,7 +13,7 @@ final class ca {
         field_c = null;
         field_a = null;
         if (param0 < 116) {
-          field_b = (ba) null;
+          field_b = (GameServiceMode) null;
         }
     }
 
@@ -49,7 +49,7 @@ final class ca {
     }
 
     static {
-        field_b = new ba();
+        field_b = new GameServiceMode();
         field_d = "Restart Level";
     }
 }

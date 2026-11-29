@@ -29,7 +29,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         var9 = TrackController.field_F ? 1 : 0;
         try {
           if (param1 == 1) {
-            this.field_s = DelegatingCanvas.a(param0.readString(0), '<', (byte) -94);
+            this.field_s = DelegatingCanvas.splitStringOnCharacter(param0.readString(0), '<', (byte) -94);
           } else {
             if (2 == param1) {
               var4_int = param0.readUnsignedByte(16383);
@@ -262,7 +262,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
           return false;
         }
         ka.field_a = true;
-        ProgressDialog.field_eb = qg.correctedCurrentTimeMillis(false) + 15000L;
+        ProgressDialog.field_eb = ChatHistoryUpdates.correctedCurrentTimeMillis(false) + 15000L;
         return LoginPanel.field_N == 11 ? true : false;
     }
 

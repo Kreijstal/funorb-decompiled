@@ -61,7 +61,7 @@ final class r extends IntrusiveNode {
           var2_int = 0;
           var3 = param0.length();
           while (var2_int < var3) {
-            if (GuestPlayConfirmationForm.a(param0.charAt(var2_int), -33)) {
+            if (GuestPlayConfirmationForm.isAccountNameSeparator(param0.charAt(var2_int), -33)) {
               var2_int++;
               continue;
             }
@@ -72,7 +72,7 @@ final class r extends IntrusiveNode {
             return stackIn_10_0;
           }
           while (var2_int < var3) {
-            if (GuestPlayConfirmationForm.a(param0.charAt(var3 - 1), param1 ^ 11100)) {
+            if (GuestPlayConfirmationForm.isAccountNameSeparator(param0.charAt(var3 - 1), param1 ^ 11100)) {
               var3--;
               continue;
             }
@@ -89,7 +89,7 @@ final class r extends IntrusiveNode {
           var5 = new StringBuilder(var4);
           for (var6 = var2_int; var6 < var3; var6++) {
             var7 = param0.charAt(var6);
-            if (PasswordValidator.a(-19050, (char) var7)) {
+            if (PasswordValidator.isAllowedNameCharacter(-19050, (char) var7)) {
               var8 = WeightedObjectCacheEntry.normalizeAccountNameCharacter(true, (char) var7);
               if (var8 != 0) {
                 discarded$0 = var5.append((char) var8);

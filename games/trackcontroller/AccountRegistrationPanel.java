@@ -92,7 +92,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_x, 25, this.field_O, true, -120 + this.field_x, 5, fk.field_a, 11579568, GameKeyHandler.field_c);
         this.addChild(false, var4);
         var3 = var3 + var4.field_u;
-        DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(gk.field_c, 0, 0, 0, 0, 16777215, -1, 0, 0, gk.field_c.field_G, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(RankingResponseHandler.field_c, 0, 0, 0, 0, 16777215, -1, 0, 0, RankingResponseHandler.field_c.field_G, -1, 2147483647, true);
         this.field_D = new RichTextWidget(var2, var5);
         this.field_D.field_n = "";
         this.field_D.setHotspotTooltip((byte) -85, bb.field_a, 0);
@@ -153,7 +153,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var10 = new LabeledWidgetContainer(20, param6, param4 + 120, 25, param3, false, 120, 3, gk.field_c, 16777215, param2);
+          var10 = new LabeledWidgetContainer(20, param6, param4 + 120, 25, param3, false, 120, 3, RankingResponseHandler.field_c, 16777215, param2);
           this.addChild(false, var10);
           var9 = new ValidationStatusWidget(((FieldValidatorProvider) ((Object) param3)).getFieldValidator((byte) -124), param0, 126, var10.field_u + param6, param4 + 50, param1);
           var9.field_l = (WidgetEventListener) (this);
@@ -250,7 +250,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             var7 = (UiWidget) null;
             discarded$1 = this.addLabeledFieldWithValidationMessage((String) null, -19, (String) null, (UiWidget) null, 97, 110, -67);
           }
-          var6 = new LabeledWidgetContainer(20, param3, param0 + 120, 25, param4, false, 120, 3, gk.field_c, 16777215, param1);
+          var6 = new LabeledWidgetContainer(20, param3, param0 + 120, 25, param4, false, 120, 3, RankingResponseHandler.field_c, 16777215, param1);
           this.addChild(false, var6);
           stackIn_3_0 = var6.field_u;
           return stackIn_3_0;
@@ -384,7 +384,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var9 = new LabeledWidgetContainer(20, param3, param1 + 120, 25, param2, false, 120, 3, gk.field_c, 16777215, param4);
+          var9 = new LabeledWidgetContainer(20, param3, param1 + 120, 25, param2, false, 120, 3, RankingResponseHandler.field_c, 16777215, param4);
           this.addChild(false, var9);
           var8 = 121 % ((param0 + 14) / 57);
           var7 = new ValidationStatusIcon(((FieldValidatorProvider) ((Object) param2)).getFieldValidator((byte) -70));

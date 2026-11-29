@@ -23,7 +23,7 @@ final class cl {
           if (param1 >= -64) {
             field_a = -73;
           }
-          GameShell.m(26);
+          GameShell.restoreRasterState(26);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "cl.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

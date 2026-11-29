@@ -225,7 +225,7 @@ final class StatefulWidgetTheme extends DefaultTextWidgetRenderer {
             }
           }
           this.field_p.drawWidgetAppearance(param4, param2, param1, -16711924, this);
-          GameShell.m(35);
+          GameShell.restoreRasterState(35);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

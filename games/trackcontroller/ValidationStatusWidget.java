@@ -130,7 +130,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) -110, this.field_P);
           }
           var14.drawRotatedAbout(112, 144, var14.field_s << 4, var14.field_v << 4, -this.field_Q << 10, 4096);
-          GameShell.m(57);
+          GameShell.restoreRasterState(57);
           this.field_P.drawAdditiveWithIntensity(-(var14.field_s >> 1) + var9, var10 - var14.field_v, 256);
         }
     }

@@ -54,7 +54,7 @@ final class StripedProgressWidget extends UiWidget {
               SoftwareRasterizer.setPixel(var5, var4, var8 | var8 << 8 | var8 << 16);
             }
           }
-          GameShell.m(96);
+          GameShell.restoreRasterState(96);
           return var3;
         }
         Sprite discarded$0 = this.createStripeTexture(73, true, -4);
@@ -69,7 +69,7 @@ final class StripedProgressWidget extends UiWidget {
             SoftwareRasterizer.setPixel(var5Lifetime1, var4Lifetime1, var8Lifetime1 | var8Lifetime1 << 8 | var8Lifetime1 << 16);
           }
         }
-        GameShell.m(96);
+        GameShell.restoreRasterState(96);
         return var3;
     }
 
@@ -96,7 +96,7 @@ final class StripedProgressWidget extends UiWidget {
           if (this.field_J < 65536) {
             SecondaryNodeQueueWithCursor.pushRasterClip(var5 + (this.field_x * this.field_J >> 16), var6, var6 + this.field_u, (byte) -41, this.field_x + var5);
             this.drawStripeTexture(this.field_Q[1], -70, var5, var6);
-            GameShell.m(param3 ^ -29281);
+            GameShell.restoreRasterState(param3 ^ -29281);
           }
           return;
         }
@@ -127,13 +127,13 @@ final class StripedProgressWidget extends UiWidget {
           for (var6 = -this.field_M + param2; var5_int > var6; var6 = var6 + param0.field_t) {
             param0.drawTransparent(var6, param3);
           }
-          GameShell.m(40);
+          GameShell.restoreRasterState(40);
           if (SoftwareRasterizer.clipLeft <= param2 + this.field_O.field_t) {
             SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) -72, this.field_G);
             param0.drawTransparent(-this.field_M, 0);
             param0.drawTransparent(2 * this.field_K - this.field_M, 0);
             this.field_R.drawMultiply(0, 0);
-            GameShell.m(53);
+            GameShell.restoreRasterState(53);
             this.field_G.drawTransparent(param2, param3);
           }
           if (var5_int - this.field_O.field_t > SoftwareRasterizer.clipRight) {
@@ -145,7 +145,7 @@ final class StripedProgressWidget extends UiWidget {
           param0.drawTransparent(-var7, 0);
           param0.drawTransparent(-var7 + this.field_K * 2, 0);
           this.field_O.drawMultiply(0, 0);
-          GameShell.m(-122);
+          GameShell.restoreRasterState(-122);
           this.field_G.drawTransparent(var5_int - this.field_O.field_t, param3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -194,7 +194,7 @@ final class StripedProgressWidget extends UiWidget {
             SoftwareRasterizer.drawHorizontalLine(var7 + this.field_K, var6, this.field_K, var12Lifetime1);
             SoftwareRasterizer.drawHorizontalLine(-this.field_K + var7, var6, this.field_K, var12Lifetime1);
           }
-          GameShell.m(-88);
+          GameShell.restoreRasterState(-88);
           return var14;
         }
         return (Sprite) null;

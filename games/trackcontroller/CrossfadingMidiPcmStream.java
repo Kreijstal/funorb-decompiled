@@ -6,7 +6,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
     private int[] field_s;
     private boolean field_q;
     private MidiFile field_y;
-    static ba field_C;
+    static GameServiceMode field_C;
     private MidiPlayer field_A;
     private MidiPlayer field_w;
     private int field_m;
@@ -21,7 +21,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
     private MidiFile field_x;
     static int field_p;
 
-    private final void a(int param0, int param1, MidiPlayer param2, int param3) {
+    private final void configurePlaybackGainAndTiming(int param0, int param1, MidiPlayer param2, int param3) {
         try {
           param2.setChannelGain(param0, (byte) -116, param1);
           param2.setMidiTimeScale(0, param3);
@@ -38,7 +38,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         return 2;
     }
 
-    final synchronized void a(int param0, int param1) {
+    final synchronized void setMasterVolume(int param0, int param1) {
         this.field_u = param0;
         if (param1 > -45) {
           int[] var4 = (int[]) null;
@@ -256,7 +256,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         }
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3) {
+    final static Sprite[] buildColoredWidgetSprites(int param0, int param1, int param2, int param3) {
         if (param3 != 1) {
           CrossfadingMidiPcmStream.clearStaticReferences(52);
         }
@@ -272,7 +272,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         field_n = null;
     }
 
-    final synchronized void a(boolean param0, int param1, boolean param2, int param3, MidiFile param4, int param5) {
+    final synchronized void switchTrack(boolean param0, int param1, boolean param2, int param3, MidiFile param4, int param5) {
         boolean stackIn_21_1 = false;
         int stackIn_35_0 = 0;
         MidiPlayer stackIn_45_0 = null;
@@ -301,7 +301,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               this.field_x = param4;
               if (param4 != null) {
                 this.field_w.startMidiPlayback(param4, 14526, false);
-                this.a(param5, -1, this.field_w, param3);
+                this.configurePlaybackGainAndTiming(param5, -1, this.field_w, param3);
               }
             } else {
               if (this.field_y != null) {
@@ -310,7 +310,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               this.field_y = param4;
               if (param4 != null) {
                 this.field_r.startMidiPlayback(param4, 14526, false);
-                this.a(param5, -1, this.field_r, param3);
+                this.configurePlaybackGainAndTiming(param5, -1, this.field_r, param3);
               }
             }
             return;
@@ -319,12 +319,12 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           this.field_q = stackIn_21_1;
           if (param4 == this.field_x) {
             this.field_v = param1;
-            this.a(param5, -1, this.field_w, param3);
+            this.configurePlaybackGainAndTiming(param5, -1, this.field_w, param3);
             return;
           }
           if (param4 == this.field_y) {
             this.field_v = -param1;
-            this.a(param5, -1, this.field_r, param3);
+            this.configurePlaybackGainAndTiming(param5, -1, this.field_r, param3);
             return;
           }
           if (this.field_x != null) {
@@ -351,7 +351,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               stackIn_54_2 = 14526;
               stackIn_55_3 = !(param0);
               ((MidiPlayer) (Object) stackIn_54_0).startMidiPlayback(stackIn_54_1, stackIn_54_2, stackIn_55_3);
-              this.a(param5, -1, this.field_r, param3);
+              this.configurePlaybackGainAndTiming(param5, -1, this.field_r, param3);
             }
             this.field_v = -param1;
           } else {
@@ -365,7 +365,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               stackIn_45_2 = 14526;
               stackIn_46_3 = !(param0);
               ((MidiPlayer) (Object) stackIn_45_0).startMidiPlayback(stackIn_45_1, stackIn_45_2, stackIn_46_3);
-              this.a(param5, -1, this.field_w, param3);
+              this.configurePlaybackGainAndTiming(param5, -1, this.field_w, param3);
             }
             this.field_v = param1;
           }
@@ -393,7 +393,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
     }
 
     static {
-        field_C = new ba();
+        field_C = new GameServiceMode();
         field_n = new QuickChatParameterType(7, 0, 1, 1);
     }
 }

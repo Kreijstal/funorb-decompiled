@@ -66,7 +66,7 @@ final class LoginIdentifier {
                 field_a = (String) null;
               }
               var3 = (String) (JavaScriptBridge.callWithoutArguments((byte) -92, "getcookies", param2));
-              var4 = DelegatingCanvas.a(var3, ';', (byte) -98);
+              var4 = DelegatingCanvas.splitStringOnCharacter(var3, ';', (byte) -98);
               for (var5 = 0; var4.length > var5; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (var6 >= 0 &&

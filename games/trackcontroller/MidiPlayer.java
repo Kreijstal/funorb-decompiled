@@ -749,7 +749,7 @@ final class MidiPlayer extends PcmStream {
           param4.field_w = AudioOutput.field_h / 100;
           if (0 <= param4.field_v && (null == param4.field_l ||
             param4.field_l.isSamplePositionOutOfRange())) {
-            param4.e(-95);
+            param4.clearSampleReferences(-95);
             param4.unlink(-35);
             if (param4.field_F > 0) {
               if (param4 != this.field_n[param4.field_D][param4.field_F]) {
@@ -837,7 +837,7 @@ final class MidiPlayer extends PcmStream {
           if (param4.field_l.hasRemainingRampFrames()) {
             this.field_G.field_o.addChildStream(param4.field_l);
           }
-          param4.e(param3 - 100);
+          param4.clearSampleReferences(param3 - 100);
           if (param4.field_v >= 0) {
             param4.unlink(param3 ^ -62);
             if (param4.field_F > 0 &&
@@ -886,7 +886,7 @@ final class MidiPlayer extends PcmStream {
               if (var3.field_l.hasRemainingRampFrames()) {
                 this.field_G.field_o.addChildStream(var3.field_l);
               }
-              var3.e(83);
+              var3.clearSampleReferences(83);
             }
             if (var3.field_v < 0) {
               this.field_L[var3.field_D][var3.field_i] = null;

@@ -160,7 +160,7 @@ final class PendingByteArrayWrite extends IntrusiveNode {
         if (null != QuickChatPhraseCache.field_f) {
           r.detachCanvasInputListeners(param0 - 14051, QuickChatPhraseCache.field_f);
         }
-        PasswordValidator.g(95);
+        PasswordValidator.releaseKeyHandler(95);
         ij.releaseMouseInputHandler(13809);
         ValidationStatusWidget.k(10228);
         if (wf.a(-28510)) {

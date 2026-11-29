@@ -228,11 +228,11 @@ final class LoginMethod {
               var2.writeInt(false, StatefulWidgetTheme.field_r);
               QuickChatPhraseDefinition.field_u.enqueueWrite(-128, var2.payload, 13, 0);
               rf.field_c = rf.field_c + 1;
-              ma.field_b = qg.correctedCurrentTimeMillis(false) + 30000L;
+              ma.field_b = ChatHistoryUpdates.correctedCurrentTimeMillis(false) + 30000L;
             }
             if (rf.field_c == 3) {
               if (0 >= QuickChatPhraseDefinition.field_u.availableBytes(0)) {
-                if (ma.field_b < qg.correctedCurrentTimeMillis(false)) {
+                if (ma.field_b < ChatHistoryUpdates.correctedCurrentTimeMillis(false)) {
                   stackIn_35_0 = AsyncUrlDownload.recordArchiveSocketFailureAndRotatePort(116, -2);
                   return stackIn_35_0;
                 }

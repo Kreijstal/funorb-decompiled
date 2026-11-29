@@ -374,8 +374,8 @@ final class GameScreen {
                     if (var4 == var7 &&
                       he.field_f[this.field_c] != null) {
                       var12 = he.field_f[this.field_c];
-                      var12.a(468 + var12.field_a, var12.field_f + 26 * (1 + var7), 0, 4);
-                      var12.a(104 + var12.field_a, 26 * (1 + var7) + var12.field_f, 0, 3);
+                      var12.drawAnimatedTrackSprite(468 + var12.field_a, var12.field_f + 26 * (1 + var7), 0, 4);
+                      var12.drawAnimatedTrackSprite(104 + var12.field_a, 26 * (1 + var7) + var12.field_f, 0, 3);
                     }
                   }
                   var6 += 26;
@@ -1033,7 +1033,7 @@ final class GameScreen {
         if (0 != (PendingAchievementQuery.field_l & 1 << param0)) {
           return true;
         }
-        stackIn_9_0 = (param0 != 12) || (PasswordValidator.a(0, true));
+        stackIn_9_0 = (param0 != 12) || (PasswordValidator.isResourceSelectionEnabled(0, true));
         return stackIn_9_0;
     }
 
@@ -1109,7 +1109,7 @@ final class GameScreen {
           cl.a(NameSuggestionsPanel.field_L, 457, GameScreenMenuLayout.field_f[this.field_c].length * 26 + 20, 219, 176, param0 ^ -5);
         }
         if (null != he.field_f[this.field_c]) {
-          he.field_f[this.field_c].a(true);
+          he.field_f[this.field_c].drawAnimatedLevelView(true);
         }
         if (this.field_c == 12 ||
           13 == this.field_c) {
@@ -1180,7 +1180,7 @@ final class GameScreen {
                         }
                         DisplayNameSelectionPanel.font.drawParagraph(var4_ref_String, 100, 67, 156, 234, 0, -1, 1, 1, 26);
                       } else {
-                        GrowableIntArray.field_b.a(100, (byte) -127, 67);
+                        GrowableIntArray.field_b.drawTrackGoalPanel(100, (byte) -127, 67);
                         IndexedSpriteState.field_d.drawTransparent(-367, -162);
                       }
                       cl.a(NameSuggestionsPanel.field_L, 566, 46, 57, 46, param0 + 5);
@@ -1201,7 +1201,7 @@ final class GameScreen {
                         var11 = var9[var10];
                         var12Lifetime1 = var11.name;
                         if (var11.levelIndex > (ArchiveIndex.field_i + 1)) {
-                          var12Lifetime1 = qg.field_a;
+                          var12Lifetime1 = ChatHistoryUpdates.field_a;
                         }
                         var13 = 0;
                         if (var11 == GrowableIntArray.field_b) {
@@ -1228,7 +1228,7 @@ final class GameScreen {
                     break scanLoop1;
                   }
                   UiWidget.field_z[0].drawTransparent(-UiWidget.field_z[0].field_t + 640 >> 1, 1);
-                  DisplayNameSelectionPanel.font.drawCentred(qg.field_b, 320, DisplayNameSelectionPanel.font.field_G + 154, 5, -1);
+                  DisplayNameSelectionPanel.font.drawCentred(ChatHistoryUpdates.field_b, 320, DisplayNameSelectionPanel.font.field_G + 154, 5, -1);
                   stackIn_99_0 = DisplayNameSelectionPanel.font;
                   stackIn_100_1 = (0 != IntHashTable.field_e);
                   stackIn_103_2 = (0 != ValidationStatusIcon.field_L.score);
@@ -1238,7 +1238,7 @@ final class GameScreen {
                   stackIn_109_1 = (0 != ValidationStatusIcon.field_L.score);
                   stackIn_112_2 = (IntHashTable.field_e != 0);
                   stackIn_115_3 = (ValidationStatusIcon.field_L.score != 0);
-                  ((BitmapFont) (Object) stackIn_108_0).drawCentred(IntrusiveNode.a(stackIn_109_1, stackIn_112_2, stackIn_115_3, 12105912), 320, DisplayNameSelectionPanel.font.field_G + 258, 5, -1);
+                  ((BitmapFont) (Object) stackIn_108_0).drawCentred(IntrusiveNode.getDiscardResultsSuffix(stackIn_109_1, stackIn_112_2, stackIn_115_3, 12105912), 320, DisplayNameSelectionPanel.font.field_G + 258, 5, -1);
                   stackIn_117_0 = DisplayNameSelectionPanel.font;
                   stackIn_118_1 = (ValidationStatusIcon.field_L.score != 0);
                   stackIn_120_2 = -98;
@@ -1564,7 +1564,7 @@ final class GameScreen {
                                                                     ij.a((byte) -109);
                                                                   }
                                                                   if (this.field_e.isLeftKeyPressed((byte) 11)) {
-                                                                    qg.a(13);
+                                                                    ChatHistoryUpdates.lowerVolumeToPreviousStep(13);
                                                                   }
                                                                 }
                                                               }

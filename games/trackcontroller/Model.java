@@ -48,7 +48,7 @@ final class Model {
     int[] field_f;
     short[] field_G;
 
-    final void a(int param0, int param1, byte param2, int param3, int param4) {
+    final void scaleVertices(int param0, int param1, byte param2, int param3, int param4) {
         int var6 = 0;
         int var8 = TrackController.field_F ? 1 : 0;
         for (var6 = 0; this.field_q > var6; var6++) {
@@ -57,7 +57,7 @@ final class Model {
           this.field_S[var6] = (short)(param0 * this.field_S[var6] / param1);
         }
         int var7 = -31 / ((param2 - 43) / 48);
-        this.a((byte) -84);
+        this.invalidateBounds((byte) -84);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -70,7 +70,7 @@ final class Model {
         }
     }
 
-    private final void a(byte param0) {
+    private final void invalidateBounds(byte param0) {
         this.field_F = false;
         int var2 = -65 / ((18 - param0) / 46);
     }
@@ -95,7 +95,7 @@ final class Model {
         }
     }
 
-    final void a(int param0, byte param1, int param2, int param3) {
+    final void translateVertices(int param0, byte param1, int param2, int param3) {
         int var5 = 0;
         int var6 = TrackController.field_F ? 1 : 0;
         for (var5 = 0; this.field_q > var5; var5++) {
@@ -103,11 +103,11 @@ final class Model {
           this.field_o[var5] = (short)(this.field_o[var5] + param3);
           this.field_S[var5] = (short)(this.field_S[var5] + param0);
         }
-        this.a((byte) -40);
+        this.invalidateBounds((byte) -40);
         if (param1 >= 100) {
           return;
         }
-        this.a((byte) -59);
+        this.invalidateBounds((byte) -59);
     }
 
     Model() {
@@ -115,7 +115,7 @@ final class Model {
         this.field_a = (byte) 0;
     }
 
-    final void b(int param0) {
+    final void ensureMeshBounds(int param0) {
         int var2;
         int var3;
         int var4;

@@ -3,7 +3,7 @@
  */
 final class PackedTrackCellDirection extends IntrusiveNode {
     static EmailValidationResult field_j;
-    static ba field_m;
+    static GameServiceMode field_m;
     int field_l;
     static String field_k;
     static boolean field_i;
@@ -53,7 +53,7 @@ final class PackedTrackCellDirection extends IntrusiveNode {
 
     static {
         field_j = new EmailValidationResult();
-        field_m = new ba();
+        field_m = new GameServiceMode();
         field_k = "We closed the connection because the game was left unattended for 20 minutes. Please feel free to reconnect immediately if you are there.";
     }
 }

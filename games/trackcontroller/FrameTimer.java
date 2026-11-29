@@ -72,7 +72,7 @@ abstract class FrameTimer {
           if (AccountCreationResultPanel.field_rb == null) {
             var3Lifetime1 = 3;
           } else {
-            DelegatingCanvas.a(true, AccountCreationResultPanel.field_rb);
+            DelegatingCanvas.attachCanvasInputListeners(true, AccountCreationResultPanel.field_rb);
             var3Lifetime1 = 2;
           }
         } else {
@@ -81,7 +81,7 @@ abstract class FrameTimer {
           if (AccountCreationResultPanel.field_rb == null) {
             var3Lifetime1 = 3;
           } else {
-            DelegatingCanvas.a(true, AccountCreationResultPanel.field_rb);
+            DelegatingCanvas.attachCanvasInputListeners(true, AccountCreationResultPanel.field_rb);
             var3Lifetime1 = 2;
           }
         }

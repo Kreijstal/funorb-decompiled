@@ -11,7 +11,7 @@ class IntrusiveNode {
     IntrusiveNode next;
     long key;
 
-    final static boolean c(int param0) {
+    final static boolean isGameSessionConnected(int param0) {
         boolean stackIn_7_0 = false;
         if (param0 < 2) {
           return false;
@@ -22,7 +22,7 @@ class IntrusiveNode {
 
     final boolean isLinked(int param0) {
         if (param0 != 10000536) {
-          IntrusiveNode.a(20, 32, 14, (byte) -49, 34);
+          IntrusiveNode.drawWidgetHighlight(20, 32, 14, (byte) -49, 34);
         }
         if (null == this.previous) {
           return false;
@@ -30,7 +30,7 @@ class IntrusiveNode {
         return true;
     }
 
-    final static String a(boolean param0, boolean param1, boolean param2, int param3) {
+    final static String getDiscardResultsSuffix(boolean param0, boolean param1, boolean param2, int param3) {
         int var4 = 0;
         if (param1) {
           var4 += 4;
@@ -47,7 +47,7 @@ class IntrusiveNode {
         return field_c[var4];
     }
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4) {
+    final static void drawWidgetHighlight(int param0, int param1, int param2, byte param3, int param4) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         int var5_int = 0;
@@ -85,7 +85,7 @@ class IntrusiveNode {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void disposeAudioOutputs(boolean param0) {
         if (param0) {
           field_a = (String) null;
         }

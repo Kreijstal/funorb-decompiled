@@ -9,31 +9,31 @@ final class AccountServiceResult {
     String[] suggestions;
     int statusCode;
 
-    final static void a(int param0) {
+    final static void restartLoginForRegistration(int param0) {
         PendingBytePairRequest.resetAccountLoginState(640);
         SavedRasterState.field_o = true;
         TrackAnimationParticle.field_i = true;
         AlphaWidgetContainer.field_E.closeAllDialogs(24910);
         MidiPlayer.showAccountLoginDialog(oj.field_c, false, -16257);
         if (param0 != -27958) {
-          AccountServiceResult.b((byte) -82);
+          AccountServiceResult.clearLoadingBarResources((byte) -82);
         }
     }
 
-    public static void b(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 <= 6) {
-          AccountServiceResult.a((byte) -57);
+          AccountServiceResult.clearMeshFaceBucketCounts((byte) -57);
         }
         field_d = null;
     }
 
-    final static void b(byte param0) {
+    final static void clearLoadingBarResources(byte param0) {
         int var1 = 82 % ((param0 - 2) / 59);
         WeightedObjectCache.field_i = null;
         SpriteBackedButtonRenderer.field_s = null;
     }
 
-    final static SocialContactEntry a(byte param0, String param1) {
+    final static SocialContactEntry findIgnoredPlayerByName(byte param0, String param1) {
         String var2 = null;
         SocialContactEntry var3 = null;
         String var4 = null;
@@ -91,7 +91,7 @@ final class AccountServiceResult {
         }
     }
 
-    final static void a(byte param0) {
+    final static void clearMeshFaceBucketCounts(byte param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -126,7 +126,7 @@ final class AccountServiceResult {
         }
     }
 
-    final static void a(q param0, byte param1) {
+    final static void appendBoundedChatHistory(q param0, byte param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;

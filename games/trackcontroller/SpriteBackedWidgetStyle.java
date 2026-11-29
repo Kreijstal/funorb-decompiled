@@ -241,7 +241,7 @@ final class SpriteBackedWidgetStyle {
           var44 = 0;
           var13Lifetime1 = var44;
           while (InheritableWidgetStyle.field_Q > var44) {
-            var14Lifetime1 = gk.field_b[var44];
+            var14Lifetime1 = RankingResponseHandler.field_b[var44];
             var15Lifetime1 = param7.field_O[var14Lifetime1];
             var16 = param7.field_g[var14Lifetime1];
             var17 = param7.field_d[var14Lifetime1];

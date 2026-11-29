@@ -96,7 +96,7 @@ abstract class MouseWheelInput {
             var5 = 1;
             var4 = 1;
           }
-          ba.field_a = DelegatingCanvas.a(var5 * var2, 0, var2 * var4);
+          GameServiceMode.field_a = DelegatingCanvas.buildFixedPointRotationMatrix(var5 * var2, 0, var2 * var4);
           return;
         }
         var3Lifetime1 = fb.field_a;
@@ -205,7 +205,7 @@ abstract class MouseWheelInput {
                 var5Lifetime1 = 1;
                 var4Lifetime1 = 1;
               }
-              ba.field_a = DelegatingCanvas.a(var5Lifetime1 * var2, 0, var2 * var4Lifetime1);
+              GameServiceMode.field_a = DelegatingCanvas.buildFixedPointRotationMatrix(var5Lifetime1 * var2, 0, var2 * var4Lifetime1);
               return;
             }
             var3Lifetime1 = -var3Lifetime1 + 120;
@@ -256,7 +256,7 @@ abstract class MouseWheelInput {
           var5Lifetime1 = 1;
           var4Lifetime1 = 1;
         }
-        ba.field_a = DelegatingCanvas.a(var5Lifetime1 * var2, 0, var2 * var4Lifetime1);
+        GameServiceMode.field_a = DelegatingCanvas.buildFixedPointRotationMatrix(var5Lifetime1 * var2, 0, var2 * var4Lifetime1);
         return;
     }
 

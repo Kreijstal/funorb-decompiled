@@ -102,14 +102,14 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     public final void recordInputChange(int param0) {
         int var2 = 68 / ((-9 - param0) / 50);
-        this.field_b = qg.correctedCurrentTimeMillis(false);
+        this.field_b = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
     }
 
     public final ud getValidationStatus(byte param0) {
         if (this.hasMissingInput(24685)) {
           return c.field_a;
         }
-        if (!(qg.correctedCurrentTimeMillis(false) >= this.field_b + 350L)) {
+        if (!(ChatHistoryUpdates.correctedCurrentTimeMillis(false) >= this.field_b + 350L)) {
           return DiskArchiveRequest.field_x;
         }
         int var2 = 35 / ((param0 - 55) / 49);
@@ -129,7 +129,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput(24685)) {
           return null;
         }
-        if (qg.correctedCurrentTimeMillis(false) < 350L + this.field_b) {
+        if (ChatHistoryUpdates.correctedCurrentTimeMillis(false) < 350L + this.field_b) {
           return null;
         }
         if (param0 == 15914) {

@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gk {
+final class RankingResponseHandler {
     static BitmapFont field_c;
     static int[] field_b;
-    static ba field_a;
+    static GameServiceMode field_a;
 
-    final static void a(String param0, java.applet.Applet param1, int param2) {
+    final static void openAppletRelativePage(String param0, java.applet.Applet param1, int param2) {
         try {
           java.net.URL var3 = null;
           RuntimeException stackIn_8_0 = null;
@@ -28,7 +28,7 @@ final class gk {
               var3_ref.printStackTrace();
             }
             if (param2 > -103) {
-              field_a = (ba) null;
+              field_a = (GameServiceMode) null;
             }
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -56,17 +56,17 @@ final class gk {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_c = null;
         if (param0 < 67) {
           String[] var2 = (String[]) null;
-          gk.a((String[]) null, (byte) 65);
+          RankingResponseHandler.publishAccountNameSuggestions((String[]) null, (byte) 65);
         }
         field_a = null;
         field_b = null;
     }
 
-    final static void a(byte param0) {
+    final static void handleRankingResponsePacket(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -175,7 +175,7 @@ final class gk {
         }
     }
 
-    final static void a(String[] args, byte param1) {
+    final static void publishAccountNameSuggestions(String[] args, byte param1) {
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -186,7 +186,7 @@ final class gk {
             DropTargetWidgetContainer.field_H.field_N.setNameSuggestions(args, (byte) -58);
           }
           if (param1 >= -24) {
-            gk.a(117);
+            RankingResponseHandler.clearStaticReferences(117);
           }
           if (null != HyperlinkRenderer.field_d) {
             HyperlinkRenderer.field_d.field_I.setNameSuggestions(args, (byte) -58);
@@ -208,6 +208,6 @@ final class gk {
 
     static {
         field_b = new int[16384];
-        field_a = new ba();
+        field_a = new GameServiceMode();
     }
 }

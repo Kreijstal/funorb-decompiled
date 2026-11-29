@@ -8,7 +8,7 @@ class HighlightedTextWidgetRenderer extends DefaultTextWidgetRenderer {
     public final void paintWidget(int param0, UiWidget param1, int param2, boolean param3, int param4) {
         try {
           if (param3) {
-            IntrusiveNode.a(param1.field_x, param2 + param1.field_m, param1.field_u, (byte) -22, param1.field_p + param4);
+            IntrusiveNode.drawWidgetHighlight(param1.field_x, param2 + param1.field_m, param1.field_u, (byte) -22, param1.field_p + param4);
           }
           super.paintWidget(param0, param1, param2, param3, param4);
         } catch (RuntimeException runtimeException) {
@@ -52,7 +52,7 @@ class HighlightedTextWidgetRenderer extends DefaultTextWidgetRenderer {
     }
 
     HighlightedTextWidgetRenderer(int param0) {
-        this(gk.field_c, param0);
+        this(RankingResponseHandler.field_c, param0);
     }
 
     static {

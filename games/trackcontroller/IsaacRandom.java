@@ -153,7 +153,7 @@ final class IsaacRandom {
 
     final static void a(boolean param0, String param1, String param2, byte param3) {
         try {
-          qg.field_c = param2;
+          ChatHistoryUpdates.field_c = param2;
           ValidatedTextField.field_T = param1;
           MidiPlayer.showAccountLoginDialog(ProgressDialog.field_Z, param0, param3 - 16152);
           if (param3 != -105) {

@@ -69,7 +69,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.field_E.field_y = (WidgetRenderer) ((Object) new SpriteBackedButtonRenderer());
           var7 = PendingProgressSubmission.substituteIndexedPlaceholders((byte) -81, new String[]{this.getAgreementLinkOpeningTag(0), this.getAgreementLinkClosingTag(11844)}, qd.field_b);
           var3 = 20;
-          var4 = new DefaultTextWidgetRenderer(gk.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, gk.field_c.field_G, -1, 2147483647, true);
+          var4 = new DefaultTextWidgetRenderer(RankingResponseHandler.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, RankingResponseHandler.field_c.field_G, -1, 2147483647, true);
           this.field_F = new RichTextWidget(var7, var4);
           this.field_F.field_n = "";
           this.field_F.setHotspotTooltip((byte) 58, bb.field_a, 0);
@@ -183,7 +183,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           if (SoundCache.field_a != ka.field_b) {
             return false;
           }
-          var2_long = qg.correctedCurrentTimeMillis(param1);
+          var2_long = ChatHistoryUpdates.correctedCurrentTimeMillis(param1);
           if (s.field_b != 0 &&
             AccountRegistrationPanel.field_K < 0) {
             var4_ref_wa = (DelayedInboundPacket) (MeshMaterial.field_f.first(2));

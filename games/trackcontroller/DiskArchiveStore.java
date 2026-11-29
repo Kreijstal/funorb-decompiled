@@ -29,7 +29,7 @@ final class DiskArchiveStore {
         RuntimeException var21 = null;
         NineSliceFrame var22 = null;
         try {
-          MidiVoice.a(param7, 2, param2, param0);
+          MidiVoice.configureOverlayFonts(param7, 2, param2, param0);
           vb.a(param1, param16, -74, param11, param5);
           jk.a(param20, -114, param12);
           MidiInstrumentEnvelope.configureSharedChoiceFrames(param8, param10, param17, -97, param13, param14);
@@ -99,7 +99,7 @@ final class DiskArchiveStore {
                 var2_int = -HyperlinkRenderer.field_a.position + param0;
               }
               r.field_i.readFully(HyperlinkRenderer.field_a.payload, 0, var2_int, HyperlinkRenderer.field_a.position);
-              he.field_a = qg.correctedCurrentTimeMillis(false);
+              he.field_a = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
               HyperlinkRenderer.field_a.position = HyperlinkRenderer.field_a.position + var2_int;
               if (HyperlinkRenderer.field_a.position < param0) {
                 return false;

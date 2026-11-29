@@ -40,14 +40,14 @@ final class NetworkArchiveRequest extends AsyncRequest {
         PacketBuffer.a((byte) -78);
         if (256 > var5) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.stride, SoftwareRasterizer.field_k, 0, -var5 + 256);
-          GameShell.m(119);
+          GameShell.restoreRasterState(119);
           if (150 <= fb.field_a) {
             AsyncUrlDownload.field_d.drawTransparentWithOpacity(var3 + 15, 10 + var4, var5);
           } else {
             PendingReflectionCheck.field_l.drawHalfSize(var3, var4);
           }
         } else {
-          GameShell.m(119);
+          GameShell.restoreRasterState(119);
           if (150 <= fb.field_a) {
             AsyncUrlDownload.field_d.drawTransparentWithOpacity(var3 + 15, 10 + var4, var5);
             var6 = fb.field_a - 125;

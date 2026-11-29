@@ -175,7 +175,7 @@ final class ma implements WidgetRenderer {
         try {
           var6_int = param1.field_p + param4;
           var7 = param1.field_m + param2;
-          IntrusiveNode.a(param1.field_x, var7, param1.field_u, (byte) -77, var6_int);
+          IntrusiveNode.drawWidgetHighlight(param1.field_x, var7, param1.field_u, (byte) -77, var6_int);
           if (param0 != -24969) {
             return;
           }

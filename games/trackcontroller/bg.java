@@ -66,7 +66,7 @@ final class bg {
               var9 = param0.getParameter("cookieprefix");
               var3 = var9 + "settings";
               var4 = (String) (JavaScriptBridge.callWithoutArguments((byte) -77, "getcookies", param0));
-              var5 = DelegatingCanvas.a(var4, ';', (byte) -64);
+              var5 = DelegatingCanvas.splitStringOnCharacter(var4, ';', (byte) -64);
               for (var6 = 0; var5.length > var6; var6++) {
                 var7 = var5[var6].indexOf('=');
                 if (0 <= var7 &&

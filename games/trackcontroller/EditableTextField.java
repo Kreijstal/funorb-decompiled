@@ -26,7 +26,7 @@ class EditableTextField extends ButtonWidget {
         int var5_int = 0;
         RuntimeException var5 = null;
         try {
-          this.field_I = qg.correctedCurrentTimeMillis(false);
+          this.field_I = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
           var5_int = -37 % ((param0 - 17) / 51);
           if (param1 != 60 &&
             62 != param1) {
@@ -215,7 +215,7 @@ class EditableTextField extends ButtonWidget {
             stackIn_7_2 = var8_int;
           }
           this.moveCaret(stackIn_6_1, stackIn_7_2);
-          var8_long = qg.correctedCurrentTimeMillis(false);
+          var8_long = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
           stackIn_10_1 = !(-this.field_R + var8_long >= 250L);
           this.field_K = stackIn_10_1;
           if (this.field_K) {
@@ -257,7 +257,7 @@ class EditableTextField extends ButtonWidget {
             if (this.field_Q != this.field_N) {
               var8.paintSelection(param1, param2, this.field_Q, -84, this.field_N, (UiWidget) (this));
             }
-            var6 = qg.correctedCurrentTimeMillis(false);
+            var6 = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
             if (500L > (var6 - this.field_I) % 1000L) {
               var8.paintCaret(this.field_Q, (UiWidget) (this), param3 ^ -29312, param2, param1);
             }
@@ -500,8 +500,8 @@ class EditableTextField extends ButtonWidget {
             var4 = r.normalizeAccountName(param0, -11133);
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!GuestPlayConfirmationForm.a(var4.charAt(0), -33) &&
-                !GuestPlayConfirmationForm.a(var4.charAt(var4.length() - 1), -33)) {
+              if (!GuestPlayConfirmationForm.isAccountNameSeparator(var4.charAt(0), -33) &&
+                !GuestPlayConfirmationForm.isAccountNameSeparator(var4.charAt(var4.length() - 1), -33)) {
                 var5 = 0;
                 if (param2 != 1236) {
                   stackIn_21_0 = (String) null;
@@ -509,7 +509,7 @@ class EditableTextField extends ButtonWidget {
                 }
                 for (var6 = 0; var6 < param0.length(); var6++) {
                   var7 = param0.charAt(var6);
-                  if (!GuestPlayConfirmationForm.a((char) var7, param2 ^ -1269)) {
+                  if (!GuestPlayConfirmationForm.isAccountNameSeparator((char) var7, param2 ^ -1269)) {
                     var5 = 0;
                   } else {
                     var5++;
@@ -572,7 +572,7 @@ class EditableTextField extends ButtonWidget {
                 this.field_Q = var6;
               }
             }
-            this.field_I = qg.correctedCurrentTimeMillis(false);
+            this.field_I = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -608,7 +608,7 @@ class EditableTextField extends ButtonWidget {
           this.field_J = param2;
           this.setText(true, param0, -74);
           this.field_P = true;
-          this.field_I = qg.correctedCurrentTimeMillis(false);
+          this.field_I = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "lb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

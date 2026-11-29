@@ -124,7 +124,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, 20, 0);
           super.drawWidget(param0, -param1 - this.field_p, -param2 - this.field_m, param3);
-          GameShell.m(119);
+          GameShell.restoreRasterState(119);
           CachedArchiveSource.field_p.drawTransparentWithOpacity(param1 + this.field_p, param2 + this.field_m, this.field_G);
           return;
         }
@@ -134,7 +134,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, 20, 0);
           super.drawWidget(param0, -param1 - this.field_p, -param2 - this.field_m, param3);
-          GameShell.m(119);
+          GameShell.restoreRasterState(119);
           CachedArchiveSource.field_p.drawTransparentWithOpacity(param1 + this.field_p, param2 + this.field_m, this.field_G);
           return;
         }
@@ -144,7 +144,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, 20, 0);
           super.drawWidget(param0, -param1 - this.field_p, -param2 - this.field_m, param3);
-          GameShell.m(119);
+          GameShell.restoreRasterState(119);
           CachedArchiveSource.field_p.drawTransparentWithOpacity(param1 + this.field_p, param2 + this.field_m, this.field_G);
           return;
         }
@@ -152,7 +152,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, 20, 0);
         super.drawWidget(param0, -param1 - this.field_p, -param2 - this.field_m, param3);
-        GameShell.m(119);
+        GameShell.restoreRasterState(119);
         CachedArchiveSource.field_p.drawTransparentWithOpacity(param1 + this.field_p, param2 + this.field_m, this.field_G);
     }
 

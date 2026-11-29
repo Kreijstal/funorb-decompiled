@@ -14,7 +14,7 @@ final class PendingRankingTableRequest extends IntrusiveNode {
     static int[] field_j;
 
     final static void setTargetFrameRate(int param0, int param1) {
-        ba.field_f = 1000000000L / (long)param1;
+        GameServiceMode.field_f = 1000000000L / (long)param1;
         if (param0 > -103) {
           PendingAchievementSubmission var3 = (PendingAchievementSubmission) null;
           PendingRankingTableRequest.enqueueAndWriteAchievementSubmission(-55, (byte) 107, (PendingAchievementSubmission) null);
