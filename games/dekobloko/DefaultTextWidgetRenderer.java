@@ -822,7 +822,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
     protected DefaultTextWidgetRenderer() {
     }
 
-    final static void performAction0007(int integerArgument1, int integerArgument2, RawSound rawSoundArgument3, int integerArgument4, int integerArgument5) {
+    final static void playSoundAtCentOffset(int integerArgument1, int integerArgument2, RawSound rawSoundArgument3, int integerArgument4, int integerArgument5) {
         int integerLocal1 = 0;
         try {
           integerLocal1 = (int)(0.5 + (double)(integerArgument5 * rawSoundArgument3.integerState0794) * Math.pow(2.0, 0.0008333333333333334 * (double)integerArgument1) / (double)PcmPlayer.integerState0209);

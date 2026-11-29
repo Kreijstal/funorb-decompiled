@@ -36,7 +36,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         int integerLocal13 = 0;
         RuntimeException runtimeExceptionLocal14 = null;
         try {
-          BucketBoard.performAction0973(bitmapFontArgument8, true, bitmapFontArgument3, integerArgument9);
+          BucketBoard.configureClientNoticeFonts(bitmapFontArgument8, true, bitmapFontArgument3, integerArgument9);
           integerLocal13 = 80 % ((integerArgument13 + 81) / 39);
           LobbyListPane.performAction1460(integerArgument7, integerArgument21, (byte) -91, integerArgument1, integerArgument17);
           NetworkArchiveRequest.performAction1247(31004, integerArgument16, integerArgument15);

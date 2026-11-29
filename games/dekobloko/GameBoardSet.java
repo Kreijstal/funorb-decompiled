@@ -77,7 +77,7 @@ final class GameBoardSet {
         for (integerLocal1 = 0; integerLocal1 < this.integerState0173; integerLocal1++) {
           bucketBoardLocal2 = this.bucketBoardArrayState0001[integerLocal1];
           if (bucketBoardLocal2 != null) {
-            bucketBoardLocal2.performAction0990(-9897);
+            bucketBoardLocal2.clearFallingPieceWithAnimation(-9897);
           }
         }
     }

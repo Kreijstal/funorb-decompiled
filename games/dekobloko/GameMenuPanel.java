@@ -2264,7 +2264,7 @@ final class GameMenuPanel {
         }
         if (integerLocal1 == 14 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
-          ComponentContainer.gameSessionState0002.performAction1324((byte) 100);
+          ComponentContainer.gameSessionState0002.finishSinglePlayerSession((byte) 100);
           HighscoreTableRequests.booleanState0005 = false;
           ComponentContainer.renderingSupport007State0006 = MixedSupport033.computeRenderingSupport0070497(false, false, 0, false, ComponentContainer.gameSessionState0002.booleanState0147, 32357, false, false);
           MixedSupport133.performAction1677((byte) -30);

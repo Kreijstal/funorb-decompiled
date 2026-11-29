@@ -23,7 +23,7 @@ final class MixedSupport065 {
           if (ContentTransitionDialog.integerState0091 >= 10) {
             if (!CheckboxWidget.hasStartupLogoIntroElapsed(480)) {
               SoftwareRaster.clearRaster();
-              GameSession.performAction1300(240, 320, integerArgument3 ^ -21986);
+              GameSession.drawStartupLogoAnimation(240, 320, integerArgument3 ^ -21986);
               BirthDateChatEnableForm.performAction1045(1, 0, 0, canvasArgument1);
             } else {
               if (MixedSupport052.integerState0269 != 0) {
