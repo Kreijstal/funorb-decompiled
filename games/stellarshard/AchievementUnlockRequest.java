@@ -40,7 +40,7 @@ final class AchievementUnlockRequest extends IntrusiveNode {
         if (param0 < 70) {
           return (PcmStreamMixer) null;
         }
-        return ok.field_b;
+        return AccountFlowDefaults.field_b;
     }
 
     AchievementUnlockRequest(int param0, int param1, int param2, int param3, int param4, int param5) {

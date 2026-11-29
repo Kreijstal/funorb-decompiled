@@ -125,7 +125,7 @@ final class MenuSelectionState {
             MenuSelectionState.openSubscriptionPage((java.applet.Applet) null, (byte) -109);
           }
           var5 = param0.getFileIdByName(var4_int, param1, (byte) -11);
-          stackIn_3_0 = vc.a(param0, var5, var4_int, -2);
+          stackIn_3_0 = ArchiveLoadStep.loadFirstRgbSpriteById(param0, var5, var4_int, -2);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

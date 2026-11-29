@@ -450,7 +450,7 @@ final class SoftwareModelMesh extends bj {
           }
         }
         if (field_T) {
-          q.a(1, 0, field_y, field_f, var7 - 1);
+          MembershipPreviewState.sortKeyValueRangeDescending(1, 0, field_y, field_f, var7 - 1);
           if (this.field_C == null) {
             for (var8Lifetime2 = 0; var8Lifetime2 < var7; var8Lifetime2++) {
               this.drawFace(field_f[var8Lifetime2]);

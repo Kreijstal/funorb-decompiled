@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kc {
+final class MembershipScreenshotPreview {
     static String[] field_a;
     static int field_b;
     static String field_c;
@@ -14,7 +14,7 @@ final class kc {
         field_a = null;
     }
 
-    final static void a(int param0) {
+    final static void drawMembershipScreenshotPreview(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2_int = 0;
@@ -33,8 +33,8 @@ final class kc {
           SoftwareRasterizer.drawRectangleOutline(243, 197, 369, 143, 16777215);
           SoftwareRasterizer.fillRectangle(244, 198, 367, 141, 0);
           if (NineSliceRenderer.field_a == null) {
-            if (fj.field_f != null) {
-              fj.field_f.drawParagraph(fl.field_c, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
+            if (ArchiveLoadingProgress.field_f != null) {
+              ArchiveLoadingProgress.field_f.drawParagraph(fl.field_c, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
             return;
           }
@@ -42,8 +42,8 @@ final class kc {
           var7 = var6;
           var7Lifetime1 = var6;
           if (var6 == null) {
-            if (fj.field_f != null) {
-              fj.field_f.drawParagraph(fl.field_c, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
+            if (ArchiveLoadingProgress.field_f != null) {
+              ArchiveLoadingProgress.field_f.drawParagraph(fl.field_c, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
           } else {
             var6.draw(245, 199);
@@ -56,14 +56,14 @@ final class kc {
             if (var7Lifetime2 != null) {
               var2_int = (var7Lifetime2.field_w + 60) * CipheredBitPacketBuffer.field_w / cj.field_c;
               var3 = -30 + var2_int;
-              if (!nj.field_g) {
+              if (!ChatMessage.field_g) {
                 LoginCredentialKind.drawSpriteWithHorizontalOpacityGradient((-var3 + var7Lifetime2.field_w) * 256 / 30, -256 * var3 / 30, var7Lifetime2, 0, 245, 199);
               } else {
                 LoginCredentialKind.drawSpriteWithHorizontalOpacityGradient(var3 * -256 / 30, 256 * (-var3 + var7Lifetime2.field_w) / 30, var7Lifetime2, 0, 245, 199);
               }
             }
           }
-          if (fj.field_f != null) {
+          if (ArchiveLoadingProgress.field_f != null) {
             var2 = null;
             var5 = 0;
             var3Lifetime1 = var5;
@@ -82,7 +82,7 @@ final class kc {
             if (var2 == null) {
               return;
             }
-            fj.field_f.drawParagraph("Screenshot(s) " + (String) (var2) + " is/are the wrong size! Should be " + 365 + "<times>" + 139, 245, 199, 365, 139, 16737843, 0, 1, 1, 0);
+            ArchiveLoadingProgress.field_f.drawParagraph("Screenshot(s) " + (String) (var2) + " is/are the wrong size! Should be " + 365 + "<times>" + 139, 245, 199, 365, 139, 16737843, 0, 1, 1, 0);
             return;
           }
           return;

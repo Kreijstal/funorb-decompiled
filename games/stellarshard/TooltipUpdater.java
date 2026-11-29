@@ -44,7 +44,7 @@ final class TooltipUpdater {
             decompiledFrameRemainder0 = (null == PendingRankingTableRequest.field_m);
           }
           if (decompiledFrameRemainder0) {
-            if (!wk.field_c) {
+            if (!QuickChatPhraseLoader.field_c) {
               if (BufferedRandomAccessFile.field_g <= ArchiveRequest.field_v) {
                 stackIn_17_0 = (ArchiveRequest.field_v < BufferedRandomAccessFile.field_g + NameSuggestionsPanel.field_D) ? 1 : 0;
               } else {
@@ -57,7 +57,7 @@ final class TooltipUpdater {
             if (param0 == null) {
               ArchiveRequest.field_v = 0;
             } else {
-              if (wk.field_c) {
+              if (QuickChatPhraseLoader.field_c) {
                 ArchiveRequest.field_v = BufferedRandomAccessFile.field_g;
               } else {
                 if (var2_int == 0) {
@@ -70,25 +70,25 @@ final class TooltipUpdater {
             LoginIdentifier.field_f = TextLayout.field_b;
             if (param0 == null) {
               if (var2_int != 0) {
-                wk.field_c = true;
+                QuickChatPhraseLoader.field_c = true;
               }
             } else {
-              wk.field_c = false;
+              QuickChatPhraseLoader.field_c = false;
             }
-            h.field_c = ClientException.field_c;
+            LoginCredentialsFactory.field_c = ClientException.field_c;
           }
-          if (!wk.field_c &&
+          if (!QuickChatPhraseLoader.field_c &&
             BufferedRandomAccessFile.field_g > ArchiveRequest.field_v &&
             NineSliceFrame.field_a) {
             LoginIdentifier.field_f = TextLayout.field_b;
             ArchiveRequest.field_v = 0;
-            h.field_c = ClientException.field_c;
+            LoginCredentialsFactory.field_c = ClientException.field_c;
           }
           PendingRankingTableRequest.field_m = param0;
-          if (wk.field_c &&
-            ArchiveRequest.field_v == td.field_b) {
+          if (QuickChatPhraseLoader.field_c &&
+            ArchiveRequest.field_v == AccountDialogInput.field_b) {
             ArchiveRequest.field_v = 0;
-            wk.field_c = false;
+            QuickChatPhraseLoader.field_c = false;
           }
           TextLayout.field_b = -1;
           ClientException.field_c = -1;

@@ -106,7 +106,7 @@ final class SoundCache {
                 var11_ref_StringLifetime4 = "";
               }
               StandardContentDialog.field_fb.writeString(var11_ref_StringLifetime4, -9799);
-              CipheredBitPacketBuffer.writeEncryptedLoginPayload(fj.field_l, StandardContentDialog.field_fb, AccountRequestState.field_c, -105, PendingRankingRequest.field_o);
+              CipheredBitPacketBuffer.writeEncryptedLoginPayload(ArchiveLoadingProgress.field_l, StandardContentDialog.field_fb, AccountRequestState.field_c, -105, PendingRankingRequest.field_o);
               StandardContentDialog.field_fb.backpatchShortLength(-1, -var10 + StandardContentDialog.field_fb.position);
             } else {
               AccountRequestState.field_c.position = 0;
@@ -131,7 +131,7 @@ final class SoundCache {
               StandardContentDialog.field_fb.writeByte(false, 16);
               StandardContentDialog.field_fb.position = StandardContentDialog.field_fb.position + 1;
               var9 = StandardContentDialog.field_fb.position;
-              CipheredBitPacketBuffer.writeEncryptedLoginPayload(fj.field_l, StandardContentDialog.field_fb, AccountRequestState.field_c, -121, PendingRankingRequest.field_o);
+              CipheredBitPacketBuffer.writeEncryptedLoginPayload(ArchiveLoadingProgress.field_l, StandardContentDialog.field_fb, AccountRequestState.field_c, -121, PendingRankingRequest.field_o);
               StandardContentDialog.field_fb.backpatchByteLength(StandardContentDialog.field_fb.position - var9, (byte) -94);
             }
             ue.a((byte) -108, -1);
@@ -156,7 +156,7 @@ final class SoundCache {
               }
               if (var9Lifetime1 == 99) {
                 GameEntity.readPendingGameSocketBytes(64, IntrusiveDequeCursor.getAccountReplyHeaderLength(1));
-                SliderWidget.field_M = new Boolean(h.a(EditableTextField.field_N, 31184));
+                SliderWidget.field_M = new Boolean(LoginCredentialsFactory.readBooleanByte(EditableTextField.field_N, 31184));
                 EditableTextField.field_N.position = 0;
               } else {
                 GzipDecompressor.field_d = DualLinkDeque.field_c;
@@ -199,7 +199,7 @@ final class SoundCache {
           }
           if (null == ob.field_b) {
             if (PendingRankingListRequest.field_u) {
-              if (tk.b(127) > 30000L) {
+              if (MembershipOfferUi.getLoginElapsedMillis(127) > 30000L) {
                 NodeHashTableIterator.field_a = AchievementRecorder.field_a;
               } else {
                 NodeHashTableIterator.field_a = wb.field_h;

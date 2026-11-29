@@ -206,7 +206,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
             if (var7 == -1) {
               this.field_I.closeDialog(3);
             } else {
-              rh.a(this.field_K[var6_int], (byte) -72);
+              MeshDepthBuckets.setPendingAccountDialogAction(this.field_K[var6_int], (byte) -72);
             }
             break;
           }

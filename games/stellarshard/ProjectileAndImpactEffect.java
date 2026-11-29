@@ -83,7 +83,7 @@ final class ProjectileAndImpactEffect {
                   var30 = new ProjectileAndImpactEffect(this);
                   var30.field_b = 0;
                   var30.field_f = 6;
-                  wk.field_b[RankingRequestState.findFreeParticleSlot(-101)] = var30;
+                  QuickChatPhraseLoader.field_b[RankingRequestState.findFreeParticleSlot(-101)] = var30;
                   this.field_a = (var12 * (var26Lifetime1 / var10) - var14) / (var12 * var12 / var10 + var10);
                   var3.velocityY = (var28Lifetime1 / var10 * var12 - var16) / (var12 * var12 / var10 + var10);
                   this.field_j = (-(this.field_a * var12) + var26Lifetime1) / var10;
@@ -112,7 +112,7 @@ final class ProjectileAndImpactEffect {
                     if (var35 > 128) {
                       var35 = 128;
                     }
-                    ll.field_c.playSample(sb.field_e[40], 100, SessionInputState.field_h * var35 / 50);
+                    TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[40], 100, SessionInputState.field_h * var35 / 50);
                   }
                   if (5 < this.field_p ||
                     this.field_l > 100) {
@@ -346,7 +346,7 @@ final class ProjectileAndImpactEffect {
               }
               var4 = RewardAndProjectileSupport.findLastFreeProjectileSlot(true);
               if (var4 > -1) {
-                wk.field_b[var4] = var3;
+                QuickChatPhraseLoader.field_b[var4] = var3;
               }
             }
           }

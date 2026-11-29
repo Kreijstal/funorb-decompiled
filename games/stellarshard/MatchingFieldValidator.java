@@ -119,7 +119,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             DisplayMode.entities[var1_int] = null;
           }
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 3000; var1_intLifetime1++) {
-            wk.field_b[var1_intLifetime1] = null;
+            QuickChatPhraseLoader.field_b[var1_intLifetime1] = null;
           }
           for (var1_intLifetime2 = 0; var1_intLifetime2 < 1000; var1_intLifetime2++) {
             EmailLoginCredentials.field_e[var1_intLifetime2] = null;

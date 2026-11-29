@@ -22,7 +22,7 @@ final class vd {
         try {
           var1_int = 0;
           var2 = 0;
-          while (PcmResampler.c(55)) {
+          while (PcmResampler.pollKeyboardEvent(55)) {
             LoginCredentialKind.field_i.updateSelectionFromUpDownKeys(0);
             if (LoginCredentialKind.field_i.isSelectionActivated(-107)) {
               var1_int = 1;
@@ -52,7 +52,7 @@ final class vd {
           }
           if (var3 == 0 &&
             NetworkGameClient.field_s == 2) {
-            var4 = ih.correctedCurrentTimeMillis((byte) -98) - MusicTrackDefinition.field_p;
+            var4 = ClientClock.correctedCurrentTimeMillis((byte) -98) - MusicTrackDefinition.field_p;
             var6 = (int)((-var4 + 10999L) / 1000L);
             if (0 >= var6) {
               NineSliceFrame.configureSessionMenu(5, true, 0);
@@ -91,7 +91,7 @@ final class vd {
         return (char)var2;
     }
 
-    final static void a(nj param0, int param1) {
+    final static void a(ChatMessage param0, int param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;
@@ -117,17 +117,17 @@ final class vd {
           }
           for (var2_intLifetime1 = 0; SectorCacheStore.field_g > var2_intLifetime1; var2_intLifetime1++) {
             if (IterableNodeHashTable.field_d[var2_intLifetime1].field_p == param0.field_p) {
-              dupTemp$3 = IterableNodeHashTable.field_d[var2_intLifetime1].a((byte) 95);
+              dupTemp$3 = IterableNodeHashTable.field_d[var2_intLifetime1].getChatRetentionPriority((byte) 95);
               OverlayUiTheme.field_d[dupTemp$3] = OverlayUiTheme.field_d[dupTemp$3] + 1;
             }
           }
-          dupTemp$0 = param0.a((byte) 90);
+          dupTemp$0 = param0.getChatRetentionPriority((byte) 90);
           OverlayUiTheme.field_d[dupTemp$0] = OverlayUiTheme.field_d[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           for (var3 = 0; var3 < SectorCacheStore.field_g; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (param0.field_p == IterableNodeHashTable.field_d[var3].field_p) {
-              var4 = IterableNodeHashTable.field_d[var3].a((byte) 105);
+              var4 = IterableNodeHashTable.field_d[var3].getChatRetentionPriority((byte) 105);
               if (RichTextLayout.field_q < OverlayUiTheme.field_d[var4]) {
                 OverlayUiTheme.field_d[var4] = OverlayUiTheme.field_d[var4] - 1;
                 decompiledFrameRemainder0 = false;

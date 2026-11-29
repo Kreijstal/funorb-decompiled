@@ -108,9 +108,9 @@ final class CachedArchiveSource extends ArchiveProvider {
           try {
             if (var5 != null &&
               var18.length > 2) {
-              nj.field_q.reset();
-              nj.field_q.update(var5, 0, -2 + var18.length);
-              var6_int = (int)nj.field_q.getValue();
+              ChatMessage.field_q.reset();
+              ChatMessage.field_q.update(var5, 0, -2 + var18.length);
+              var6_int = (int)ChatMessage.field_q.getValue();
               if (var6_int != this.field_k.field_l[param1]) {
                 throw new RuntimeException();
               }
@@ -159,9 +159,9 @@ final class CachedArchiveSource extends ArchiveProvider {
         try {
           if (var5 != null &&
             2 < var18.length) {
-            nj.field_q.reset();
-            nj.field_q.update(var5, 0, var18.length - 2);
-            var6_int = (int)nj.field_q.getValue();
+            ChatMessage.field_q.reset();
+            ChatMessage.field_q.update(var5, 0, var18.length - 2);
+            var6_int = (int)ChatMessage.field_q.getValue();
             if (var6_int != this.field_k.field_l[param1]) {
               throw new RuntimeException();
             }
@@ -498,7 +498,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           return;
         }
         if (this.field_n &&
-          ih.correctedCurrentTimeMillis((byte) -98) >= this.field_D) {
+          ClientClock.correctedCurrentTimeMillis((byte) -98) >= this.field_D) {
           var2 = (ArchiveRequest) (this.field_f.first((byte) 104));
           while (var2 != null) {
             if (!var2.field_w) {
@@ -513,7 +513,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             }
             var2 = (ArchiveRequest) (this.field_f.next((byte) 118));
           }
-          this.field_D = 1000L + ih.correctedCurrentTimeMillis((byte) -98);
+          this.field_D = 1000L + ClientClock.correctedCurrentTimeMillis((byte) -98);
         }
     }
 

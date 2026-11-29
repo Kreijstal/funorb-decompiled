@@ -55,7 +55,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
             GameApplet.field_e = 0;
             oc.field_b = param0.getX();
             ContentTransitionDialog.field_R = param0.getY();
-            ih.correctedCurrentTimeMillis((byte) -98);
+            ClientClock.correctedCurrentTimeMillis((byte) -98);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               tg.field_b = 1;
               MenuRowController.field_g = 1;
@@ -220,7 +220,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
             if (param2 < 109) {
               field_b = (int[]) null;
             }
-            rl.a(param0, (byte) 15);
+            rl.updateBrowserNavigationLinks(param0, (byte) 15);
           } catch (RuntimeException runtimeException) {
             throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "be.B(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
           }

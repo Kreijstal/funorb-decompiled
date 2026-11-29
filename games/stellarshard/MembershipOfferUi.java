@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tk {
+final class MembershipOfferUi {
     static String field_a;
     static Sprite field_c;
     static int field_b;
 
-    final static void a(int param0) {
+    final static void returnFromAccountCreationToLogin(int param0) {
         String var1 = null;
         if (SoundCache.field_a) {
           if (ModalDialogHost.field_G != null) {
@@ -23,7 +23,7 @@ final class tk {
         throw new IllegalStateException();
     }
 
-    final static void a(boolean param0, int param1, int param2, int param3) {
+    final static void drawMembershipTabWithHighlight(boolean param0, int param1, int param2, int param3) {
         int var4;
         if (param3 > -101) {
           return;
@@ -46,17 +46,17 @@ final class tk {
         te.a(30, param2, param1, var4, 80, 0, ModalDialog.field_F, 0, (byte) -102);
     }
 
-    final static long b(int param0) {
+    final static long getLoginElapsedMillis(int param0) {
         if (param0 < 124) {
           return 12L;
         }
-        return ih.correctedCurrentTimeMillis((byte) -98) - PacketBuffer.field_o;
+        return ClientClock.correctedCurrentTimeMillis((byte) -98) - PacketBuffer.field_o;
     }
 
     public static void clearStaticReferences(byte param0) {
         field_a = null;
         if (param0 != -86) {
-          tk.clearStaticReferences((byte) -52);
+          MembershipOfferUi.clearStaticReferences((byte) -52);
           field_c = null;
           return;
         }

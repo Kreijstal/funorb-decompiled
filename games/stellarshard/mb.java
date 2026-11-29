@@ -49,31 +49,31 @@ final class mb {
           var16 = new PacketBuffer(param1);
           var17 = var16;
           var17.position = -2 + param1.length;
-          sb.field_b = var17.readUnsignedShort((byte) 40);
-          ih.field_d = new int[sb.field_b];
-          ih.field_b = new byte[sb.field_b][];
-          vc.field_b = new int[sb.field_b];
-          DisplayNameSelectionPanel.field_D = new byte[sb.field_b][];
-          ArchiveGroupLoadingStatus.field_c = new int[sb.field_b];
-          LoginCredentials.field_c = new boolean[sb.field_b];
-          RasterBuffer.field_c = new int[sb.field_b];
-          var17.position = param1.length + (-7 - sb.field_b * 8);
+          DualLinkHashTable.field_b = var17.readUnsignedShort((byte) 40);
+          ClientClock.field_d = new int[DualLinkHashTable.field_b];
+          ClientClock.field_b = new byte[DualLinkHashTable.field_b][];
+          ArchiveLoadStep.field_b = new int[DualLinkHashTable.field_b];
+          DisplayNameSelectionPanel.field_D = new byte[DualLinkHashTable.field_b][];
+          ArchiveGroupLoadingStatus.field_c = new int[DualLinkHashTable.field_b];
+          LoginCredentials.field_c = new boolean[DualLinkHashTable.field_b];
+          RasterBuffer.field_c = new int[DualLinkHashTable.field_b];
+          var17.position = param1.length + (-7 - DualLinkHashTable.field_b * 8);
           StripedProgressWidget.field_G = var17.readUnsignedShort((byte) 86);
           wd.field_b = var17.readUnsignedShort((byte) 39);
           var3 = 1 + (var17.readUnsignedByte(4) & 255);
-          for (var4 = 0; sb.field_b > var4; var4++) {
+          for (var4 = 0; DualLinkHashTable.field_b > var4; var4++) {
             ArchiveGroupLoadingStatus.field_c[var4] = var16.readUnsignedShort((byte) 30);
           }
-          for (var4Lifetime1 = 0; sb.field_b > var4Lifetime1; var4Lifetime1++) {
+          for (var4Lifetime1 = 0; DualLinkHashTable.field_b > var4Lifetime1; var4Lifetime1++) {
             RasterBuffer.field_c[var4Lifetime1] = var17.readUnsignedShort((byte) 95);
           }
-          for (var4Lifetime2 = 0; sb.field_b > var4Lifetime2; var4Lifetime2++) {
-            vc.field_b[var4Lifetime2] = var17.readUnsignedShort((byte) 30);
+          for (var4Lifetime2 = 0; DualLinkHashTable.field_b > var4Lifetime2; var4Lifetime2++) {
+            ArchiveLoadStep.field_b[var4Lifetime2] = var17.readUnsignedShort((byte) 30);
           }
-          for (var4Lifetime3 = 0; var4Lifetime3 < sb.field_b; var4Lifetime3++) {
-            ih.field_d[var4Lifetime3] = var17.readUnsignedShort((byte) 83);
+          for (var4Lifetime3 = 0; var4Lifetime3 < DualLinkHashTable.field_b; var4Lifetime3++) {
+            ClientClock.field_d[var4Lifetime3] = var17.readUnsignedShort((byte) 83);
           }
-          var17.position = -(3 * (-1 + var3)) + param1.length + (-7 - sb.field_b * 8);
+          var17.position = -(3 * (-1 + var3)) + param1.length + (-7 - DualLinkHashTable.field_b * 8);
           ObjectCacheEntry.field_w = new int[var3];
           for (var4Lifetime4 = 1; var3 > var4Lifetime4; var4Lifetime4++) {
             ObjectCacheEntry.field_w[var4Lifetime4] = var17.readUnsignedMedium(true);
@@ -82,14 +82,14 @@ final class mb {
             }
           }
           var17.position = param0;
-          for (var4Lifetime5 = 0; sb.field_b > var4Lifetime5; var4Lifetime5++) {
-            var5 = vc.field_b[var4Lifetime5];
-            var6 = ih.field_d[var4Lifetime5];
+          for (var4Lifetime5 = 0; DualLinkHashTable.field_b > var4Lifetime5; var4Lifetime5++) {
+            var5 = ArchiveLoadStep.field_b[var4Lifetime5];
+            var6 = ClientClock.field_d[var4Lifetime5];
             var7 = var6 * var5;
             var20 = new byte[var7];
             var18 = var20;
             var8 = var18;
-            ih.field_b[var4Lifetime5] = var20;
+            ClientClock.field_b[var4Lifetime5] = var20;
             var21 = new byte[var7];
             var19 = var21;
             var9 = var19;
@@ -125,7 +125,7 @@ final class mb {
               if ((2 & var11) != 0) {
                 for (var12 = 0; var12 < var5; var12++) {
                   for (var13 = 0; var13 < var6; var13++) {
-                    dupTemp$1 = var17.readByte(ih.bitwiseXor(param0, 102));
+                    dupTemp$1 = var17.readByte(ClientClock.bitwiseXor(param0, 102));
                     var9[var12 + var13 * var5] = dupTemp$1;
                     var14 = dupTemp$1;
                     stackIn_37_0 = var10;

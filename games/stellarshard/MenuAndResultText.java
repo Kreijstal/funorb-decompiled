@@ -72,13 +72,13 @@ final class MenuAndResultText {
           if (param0) {
             var4++;
           }
-          return td.field_c[var4];
+          return AccountDialogInput.field_c[var4];
         }
         var4 += 2;
         if (param0) {
           var4++;
         }
-        return td.field_c[var4];
+        return AccountDialogInput.field_c[var4];
     }
 
     static {

@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class td {
+final class AccountDialogInput {
     static int field_d;
     static int field_b;
     static String field_e;
     static String[] field_c;
     static String field_a;
 
-    final static int a(byte param0) {
+    final static int pollAccountDialogInputResult(byte param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -21,14 +21,14 @@ final class td {
         RuntimeException decompiledCaughtException = null;
         var2 = stellarshard.field_B;
         try {
-          IsaacRandom.field_d.processPointerInput(true, (byte) -123, ll.field_d, SectorCacheStore.field_c);
+          IsaacRandom.field_d.processPointerInput(true, (byte) -123, TextLinkRenderer.field_d, SectorCacheStore.field_c);
           IsaacRandom.field_d.advanceDialogs((byte) -127);
-          while (PcmResampler.c(123)) {
+          while (PcmResampler.pollKeyboardEvent(123)) {
             IsaacRandom.field_d.processKeyInput(SectorCacheStore.field_f, AccountRequestState.field_b, true);
           }
           if (-1 != ByteArrayPoolSupport.field_a) {
             var1_int = ByteArrayPoolSupport.field_a;
-            rh.a(-1, (byte) -72);
+            MeshDepthBuckets.setPendingAccountDialogAction(-1, (byte) -72);
             stackIn_7_0 = var1_int;
             return stackIn_7_0;
           }

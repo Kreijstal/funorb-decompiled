@@ -65,14 +65,14 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
     }
 
     final static AccountServiceResult pollAccountCreationResult(int param0) {
-        if (ok.field_a == IndexedSpriteState.field_l) {
+        if (AccountFlowDefaults.field_a == IndexedSpriteState.field_l) {
           throw new IllegalStateException();
         }
         if (param0 != 0) {
           return (AccountServiceResult) null;
         }
         if (PendingRankingListRequest.field_m == IndexedSpriteState.field_l) {
-          IndexedSpriteState.field_l = ok.field_a;
+          IndexedSpriteState.field_l = AccountFlowDefaults.field_a;
           return DelegatingCanvas.field_d;
         }
         return null;
@@ -421,17 +421,17 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_C.setFieldValidator((byte) -2, new AgeValidator(this.field_C));
         this.field_I.field_E = false;
         this.field_I.field_u = (WidgetRenderer) ((Object) new SpriteButtonRenderer());
-        this.field_J.field_u = (WidgetRenderer) ((Object) new ll());
+        this.field_J.field_u = (WidgetRenderer) ((Object) new TextLinkRenderer());
         this.field_N.field_u = (WidgetRenderer) ((Object) new vg(10000536));
         vg dupTemp$0 = new vg(10000536);
         this.field_K.field_u = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_H.field_u = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_C.field_u = (WidgetRenderer) ((Object) new vg(10000536));
-        this.field_D.field_u = (WidgetRenderer) ((Object) new kf());
+        this.field_D.field_u = (WidgetRenderer) ((Object) new IconCheckboxRenderer());
         il dupTemp$1 = new il(10000536);
         this.field_B.field_u = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_G.field_u = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = h.substituteIndexedPlaceholders(PendingRankingTableRequest.field_v, 0, new String[]{this.getLinkOpenMarkup(120), this.getLinkCloseMarkup((byte) 100)});
+        String var2 = LoginCredentialsFactory.substituteIndexedPlaceholders(PendingRankingTableRequest.field_v, 0, new String[]{this.getLinkOpenMarkup(120), this.getLinkCloseMarkup((byte) 100)});
         int var3 = 20;
         var3 = var3 + this.addLabeledField(-31909, t.field_b, this.field_H, var3, 170);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage("", var3, LocalizedTextAndPacketSupport.field_a, this.field_K, 170, 20, -2) + 5);

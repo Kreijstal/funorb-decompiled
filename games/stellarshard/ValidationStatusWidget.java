@@ -107,7 +107,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           StandardContentDialog.field_fb.position = StandardContentDialog.field_fb.position + 2;
           var6 = StandardContentDialog.field_fb.position;
           StandardContentDialog.field_fb.writeInt(0, t.field_f);
-          StandardContentDialog.field_fb.writeLong((byte) 127, od.field_z);
+          StandardContentDialog.field_fb.writeLong((byte) 127, QuickChatPhrase.field_z);
           var7 = 0;
           if (TextLineMetrics.field_f) {
             var7 = var7 | 1;
@@ -130,7 +130,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (null != SessionInputState.field_b) {
             StandardContentDialog.field_fb.writePrefixedString(126, SessionInputState.field_b);
           }
-          CipheredBitPacketBuffer.writeEncryptedLoginPayload(fj.field_l, StandardContentDialog.field_fb, AccountRequestState.field_c, -104, PendingRankingRequest.field_o);
+          CipheredBitPacketBuffer.writeEncryptedLoginPayload(ArchiveLoadingProgress.field_l, StandardContentDialog.field_fb, AccountRequestState.field_c, -104, PendingRankingRequest.field_o);
           StandardContentDialog.field_fb.backpatchShortLength(-1, StandardContentDialog.field_fb.position - var6);
           ue.a((byte) -88, -1);
           return;
@@ -485,7 +485,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (!StandardContentDialog.field_db.ensureIndexLoaded((byte) -36)) {
             return RichTextWidget.field_I;
           }
-          return kf.field_d;
+          return IconCheckboxRenderer.field_d;
         }
         if (!TextFieldValidator.field_i.ensureIndexLoaded((byte) -36)) {
           return lg.field_e;

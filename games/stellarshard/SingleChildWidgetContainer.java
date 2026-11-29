@@ -113,7 +113,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         if (param0 != 16608) {
           SingleChildWidgetContainer.clearStaticReferences(58);
         }
-        rh.a(17, (byte) -72);
+        MeshDepthBuckets.setPendingAccountDialogAction(17, (byte) -72);
     }
 
     final boolean handleWheel(int param0, int param1, UiWidget param2, int param3, int param4, int param5, int param6) {

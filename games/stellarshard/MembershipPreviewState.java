@@ -1,22 +1,22 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class q {
+final class MembershipPreviewState {
     static int field_a;
     static Sprite field_b;
     static AsyncUrlDownload field_d;
     static int field_c;
 
-    public static void a(byte param0) {
+    public static void clearMembershipPreviewReferences(byte param0) {
         field_b = null;
         field_d = null;
         if (param0 != 84) {
           Sprite[] var2 = (Sprite[]) null;
-          q.a(-104, (Sprite[]) null);
+          MembershipPreviewState.setMembershipSlideshowSprites(-104, (Sprite[]) null);
         }
     }
 
-    final static void a(int param0, int param1, int[] param2, int[] param3, int param4) {
+    final static void sortKeyValueRangeDescending(int param0, int param1, int[] param2, int[] param3, int param4) {
         int var10 = 0;
         int stackIn_5_0 = 0;
         RuntimeException stackIn_17_0 = null;
@@ -62,12 +62,12 @@ final class q {
             param2[var6] = var7;
             param3[param4] = param3[var6];
             param3[var6] = var8;
-            q.a(1, param1, param2, param3, var6 - 1);
-            q.a(param0 + 0, var6 + 1, param2, param3, param4);
+            MembershipPreviewState.sortKeyValueRangeDescending(1, param1, param2, param3, var6 - 1);
+            MembershipPreviewState.sortKeyValueRangeDescending(param0 + 0, var6 + 1, param2, param3, param4);
           }
           if (param0 != 1) {
             var14 = (int[]) null;
-            q.a(-111, -13, (int[]) null, (int[]) null, 22);
+            MembershipPreviewState.sortKeyValueRangeDescending(-111, -13, (int[]) null, (int[]) null, 22);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -90,7 +90,7 @@ final class q {
         }
     }
 
-    final static void a(int param0, Sprite[] param1) {
+    final static void setMembershipSlideshowSprites(int param0, Sprite[] param1) {
         RuntimeException var2 = null;
         int[] var3 = null;
         RuntimeException stackIn_9_0 = null;
@@ -101,7 +101,7 @@ final class q {
           NineSliceRenderer.field_a = param1;
           if (param0 <= 58) {
             var3 = (int[]) null;
-            q.a(84, -14, (int[]) null, (int[]) null, 119);
+            MembershipPreviewState.sortKeyValueRangeDescending(84, -14, (int[]) null, (int[]) null, 119);
           }
           if (NineSliceRenderer.field_a != null &&
             param1.length < 3) {

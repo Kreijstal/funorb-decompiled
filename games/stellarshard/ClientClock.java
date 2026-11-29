@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ih {
+final class ClientClock {
     static int[] field_d;
     static byte[][] field_b;
     static int[] field_c;
     static LoginHandshakeStage field_a;
     static int[] field_e;
 
-    final static int b(int param0, int param1) {
+    final static int lookupFixedPointSine(int param0, int param1) {
         if (param1 != 64763) {
           return 81;
         }
@@ -26,7 +26,7 @@ final class ih {
           bh.field_c = var1;
           return IntrusiveNode.field_a + var1;
         }
-        ih.clearStaticReferences(-100);
+        ClientClock.clearStaticReferences(-100);
         var1Lifetime1 = System.currentTimeMillis();
         if (!(bh.field_c <= var1Lifetime1)) {
           IntrusiveNode.field_a = IntrusiveNode.field_a + (bh.field_c - var1Lifetime1);
@@ -39,7 +39,7 @@ final class ih {
         return param0 ^ param1;
     }
 
-    final static void b(byte param0) {
+    final static void exitFullscreenAndRestoreCanvas(byte param0) {
         if (RichTextLayout.field_f == null) {
           return;
         }
@@ -53,7 +53,7 @@ final class ih {
         MenuSelectionState.field_j.requestFocus();
     }
 
-    final static boolean b(int param0) {
+    final static boolean isGameSessionConnected(int param0) {
         if (param0 != 12871) {
           field_a = (LoginHandshakeStage) null;
           if (null == ob.field_b) {

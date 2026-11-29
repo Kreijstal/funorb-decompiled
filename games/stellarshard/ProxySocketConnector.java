@@ -233,7 +233,7 @@ final class ProxySocketConnector extends SocketConnector {
         if (param1 > -7) {
           return;
         }
-        vc.a((byte) -78, param0, true);
+        ArchiveLoadStep.drawDialogBackdropAndLayers((byte) -78, param0, true);
     }
 
     ProxySocketConnector() {

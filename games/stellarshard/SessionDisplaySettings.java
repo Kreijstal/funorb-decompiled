@@ -1,19 +1,19 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ke {
+final class SessionDisplaySettings {
     static FullscreenNoticeType field_c;
     static int field_b;
     static int field_a;
 
-    final static void a(int param0) {
+    final static void refreshActiveSessionMenu(int param0) {
         if (!PrimaryContactEntry.isSessionMenuActive((byte) -21)) {
           return;
         }
         NineSliceFrame.configureSessionMenu(param0, false, 0);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
+    final static void drawHalfBlendedGouraudTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
         int var17 = stellarshard.field_B;
         int var16 = -36 / ((57 - param7) / 40);
         if (param12 >= param1) {
@@ -39,19 +39,19 @@ final class ke {
         NineSliceFrame.rasterizeHalfBlendedRgbTriangle(param13, param0, SoftwareRasterizer.field_a, param5, param3, param11, param10, param1, param6, param12, param8, param2, (byte) 127, param9, param14, param15, param4);
     }
 
-    final static void a(int param0, int param1) {
+    final static void selectLocalizedStartupLabels(int param0, int param1) {
         IntrusiveDequeCursor.field_d = MenuRowController.field_h[param1];
         RichTextWidget.field_I = GuestPlayConfirmationForm.field_E[param1];
-        kf.field_d = TooltipState.field_f[param1];
+        IconCheckboxRenderer.field_d = TooltipState.field_f[param1];
         if (param0 <= 33) {
-          ke.a(110, 60);
+          SessionDisplaySettings.selectLocalizedStartupLabels(110, 60);
         }
     }
 
     public static void clearStaticReferences(boolean param0) {
         field_c = null;
         if (param0) {
-          ke.clearStaticReferences(false);
+          SessionDisplaySettings.clearStaticReferences(false);
         }
     }
 

@@ -3,8 +3,8 @@
  */
 public abstract class GameApplet extends java.applet.Applet implements Runnable, java.awt.event.FocusListener, java.awt.event.WindowListener {
     static java.applet.Applet field_c;
-    static sb field_k;
-    static sb field_n;
+    static DualLinkHashTable field_k;
+    static DualLinkHashTable field_n;
     boolean field_g;
     static AudioMixer field_h;
     static char[] field_i;
@@ -43,7 +43,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 return;
               }
               lg.field_d = param3;
-              td.field_d = param2;
+              AccountDialogInput.field_d = param2;
               HuffmanTextDecoder.field_d = param2;
               ProxySocketConnector.field_j = this;
               SliderRenderer.field_c = 0;
@@ -352,7 +352,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         Throwable decompiledCaughtException = null;
         Object var6 = null;
         try {
-          var2_long = ih.correctedCurrentTimeMillis((byte) -98);
+          var2_long = ClientClock.correctedCurrentTimeMillis((byte) -98);
           var4 = FrameTimingHistory.field_c[qi.field_b];
           FrameTimingHistory.field_c[qi.field_b] = var2_long;
           if (var4 != 0L &&
@@ -492,13 +492,13 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 }
                 k.recordMaximumHeapMegabytes(3);
                 this.recreateGameCanvas(31178);
-                RichTextLayout.field_h = OverlayUiTheme.createComponentRasterBuffer((java.awt.Component) ((Object) MenuSelectionState.field_j), false, TextFieldValidator.field_j, td.field_d);
+                RichTextLayout.field_h = OverlayUiTheme.createComponentRasterBuffer((java.awt.Component) ((Object) MenuSelectionState.field_j), false, TextFieldValidator.field_j, AccountDialogInput.field_d);
                 this.initializeClient(true);
                 NetworkGameClient.field_u = EmailFormatValidator.f(-17887);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (SoundCache.field_h != 0L) {
-                    stackIn_96_0 = compareLongs(ih.correctedCurrentTimeMillis((byte) -98), SoundCache.field_h);
+                    stackIn_96_0 = compareLongs(ClientClock.correctedCurrentTimeMillis((byte) -98), SoundCache.field_h);
                     decompiledFrameRemainder0 = (var5 == 0);
                     if ((decompiledFrameRemainder0) &&
                       (stackIn_96_0 >= 0)) {
@@ -596,7 +596,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
           MenuSelectionState.field_j = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) MenuSelectionState.field_j));
-          MenuSelectionState.field_j.setSize(TextFieldValidator.field_j, td.field_d);
+          MenuSelectionState.field_j.setSize(TextFieldValidator.field_j, AccountDialogInput.field_d);
           MenuSelectionState.field_j.setVisible(true);
           if (DualLinkNode.field_q == var2) {
             var3 = DualLinkNode.field_q.getInsets();
@@ -616,7 +616,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             return;
           }
           ProxyAuthenticationRequiredException.field_d = false;
-          AgeValidator.field_m = ih.correctedCurrentTimeMillis((byte) -98);
+          AgeValidator.field_m = ClientClock.correctedCurrentTimeMillis((byte) -98);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -734,7 +734,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             !NineSliceFrame.field_b) {
             DropTargetWidgetContainer.field_F = true;
             if (ContentTransitionDialog.field_ab &&
-              ih.correctedCurrentTimeMillis((byte) -98) - AgeValidator.field_m > 1000L) {
+              ClientClock.correctedCurrentTimeMillis((byte) -98) - AgeValidator.field_m > 1000L) {
               var2 = param0.getClipBounds();
               if (var2 != null) {
                 if (var2.width < LabeledWidgetContainer.field_H) {
@@ -826,7 +826,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (param0 != 56) {
             return;
           }
-          var2_long = ih.correctedCurrentTimeMillis((byte) -98);
+          var2_long = ClientClock.correctedCurrentTimeMillis((byte) -98);
           var4 = vg.field_t[KeyboardMappingSupport.field_b];
           vg.field_t[KeyboardMappingSupport.field_b] = var2_long;
           KeyboardMappingSupport.field_b = KeyboardMappingSupport.field_b + 1 & 31;
@@ -838,7 +838,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (fieldTemp$1 > 50) {
             StartupAndAchievementQueries.field_a = StartupAndAchievementQueries.field_a - 50;
             DropTargetWidgetContainer.field_F = true;
-            MenuSelectionState.field_j.setSize(TextFieldValidator.field_j, td.field_d);
+            MenuSelectionState.field_j.setSize(TextFieldValidator.field_j, AccountDialogInput.field_d);
             MenuSelectionState.field_j.setVisible(true);
             boolean decompiledSharedTail0 = (null != DualLinkNode.field_q &&
               LoginPanel.field_L == null);
@@ -866,7 +866,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           if (this == ProxySocketConnector.field_j &&
             !NineSliceFrame.field_b) {
-            SoundCache.field_h = ih.correctedCurrentTimeMillis((byte) -98);
+            SoundCache.field_h = ClientClock.correctedCurrentTimeMillis((byte) -98);
             MusicTrackDefinition.sleepMillis((byte) -127, 5000L);
             ArchiveNetworkClient.field_d = null;
             this.shutdownApplet(-1, false);
@@ -886,7 +886,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           return;
         }
         try {
-          SoundCache.field_h = 4000L + ih.correctedCurrentTimeMillis((byte) -98);
+          SoundCache.field_h = 4000L + ClientClock.correctedCurrentTimeMillis((byte) -98);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "ac.stop()");
         }

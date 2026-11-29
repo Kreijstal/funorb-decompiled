@@ -58,7 +58,7 @@ final class NineSliceFrame {
             }
             if (cj.field_a <= CipheredBitPacketBuffer.field_w) {
               StatefulSpriteWidgetRenderer.field_w = nk.field_c;
-              if (nj.field_g) {
+              if (ChatMessage.field_g) {
                 nk.field_c = nk.field_c + 1;
                 if (var2_int <= nk.field_c) {
                   nk.field_c = nk.field_c - var2_int;
@@ -72,7 +72,7 @@ final class NineSliceFrame {
               CipheredBitPacketBuffer.field_w = CipheredBitPacketBuffer.field_w - cj.field_a;
             }
             if (CipheredBitPacketBuffer.field_w > cj.field_c) {
-              nj.field_g = true;
+              ChatMessage.field_g = true;
             }
           }
           if (MatchingFieldValidator.field_l != null) {
@@ -83,7 +83,7 @@ final class NineSliceFrame {
               oc.field_e < MatchingFieldValidator.field_l.field_y + var3) {
               if (-MatchingFieldValidator.field_l.field_v + 269 < FullscreenNoticeType.field_b &&
                 269 > FullscreenNoticeType.field_b) {
-                nj.field_g = false;
+                ChatMessage.field_g = false;
                 var4 = 1;
                 CipheredBitPacketBuffer.field_w = cj.field_a;
               }
@@ -91,7 +91,7 @@ final class NineSliceFrame {
                 FullscreenNoticeType.field_b < MatchingFieldValidator.field_l.field_v + 586) {
                 var4 = 1;
                 CipheredBitPacketBuffer.field_w = cj.field_a;
-                nj.field_g = true;
+                ChatMessage.field_g = true;
               }
             }
             if (var4 == 0 &&
@@ -124,7 +124,7 @@ final class NineSliceFrame {
           }
           stackIn_72_0 = 107;
           while (true) {
-            if (!PcmResampler.c(stackIn_72_0)) {
+            if (!PcmResampler.pollKeyboardEvent(stackIn_72_0)) {
               stackIn_86_0 = 0;
               return stackIn_86_0;
             }
@@ -202,7 +202,7 @@ final class NineSliceFrame {
           PcmResampler.field_g = true;
           NetworkGameClient.field_s = param0;
           if (NetworkGameClient.field_s == 0) {
-            var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, ValidationStatusIcon.field_G);
+            var3_int = ChatMessage.wrapBalancedText(IntrusiveNode.field_d, LoginInterfaceSupport.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, ValidationStatusIcon.field_G);
             var4 = 3 + var3_int;
             RegistrationAgreementPane.field_J = new int[var4];
             stellarshard.field_L = new String[var4];
@@ -217,11 +217,11 @@ final class NineSliceFrame {
             stellarshard.field_L[-2 + var4] = AgeValidator.field_l;
             RegistrationAgreementPane.field_J[-2 + var4] = 0;
             SessionInputState.field_j[0] = 4;
-            stellarshard.field_L[-1 + var4] = td.field_a;
+            stellarshard.field_L[-1 + var4] = AccountDialogInput.field_a;
             RegistrationAgreementPane.field_J[var4 - 1] = 1;
             SessionInputState.field_j[1] = 5;
           } else if (NetworkGameClient.field_s == 1) {
-            var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, ValidationStatusIcon.field_G);
+            var3_int = ChatMessage.wrapBalancedText(IntrusiveNode.field_d, LoginInterfaceSupport.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, ValidationStatusIcon.field_G);
             var4 = 2 + var3_int;
             stellarshard.field_L = new String[var4];
             RegistrationAgreementPane.field_J = new int[var4];
@@ -233,15 +233,15 @@ final class NineSliceFrame {
               stellarshard.field_L[var5] = WidgetThemeAndTooltipStyle.field_m[var5];
             }
             stellarshard.field_L[-2 + var4] = "";
-            stellarshard.field_L[var4 - 1] = td.field_a;
+            stellarshard.field_L[var4 - 1] = AccountDialogInput.field_a;
             RegistrationAgreementPane.field_J[var4 - 1] = 0;
             SessionInputState.field_j[0] = 5;
           } else if (NetworkGameClient.field_s != 2) {
             if (NetworkGameClient.field_s == 3) {
               if (DebouncedFieldValidator.field_d.privilegedTasksEnabled) {
-                var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, ModalDialogHost.field_E);
+                var3_int = ChatMessage.wrapBalancedText(IntrusiveNode.field_d, LoginInterfaceSupport.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, ModalDialogHost.field_E);
               } else {
-                var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, StrongObjectCacheEntry.field_D);
+                var3_int = ChatMessage.wrapBalancedText(IntrusiveNode.field_d, LoginInterfaceSupport.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, StrongObjectCacheEntry.field_D);
               }
               var4 = var3_int + 2;
               stellarshard.field_L = new String[var4];
@@ -254,11 +254,11 @@ final class NineSliceFrame {
                 stellarshard.field_L[var5] = WidgetThemeAndTooltipStyle.field_m[var5];
               }
               stellarshard.field_L[var4 - 2] = "";
-              stellarshard.field_L[-1 + var4] = td.field_a;
+              stellarshard.field_L[-1 + var4] = AccountDialogInput.field_a;
               RegistrationAgreementPane.field_J[var4 - 1] = 0;
               SessionInputState.field_j[0] = 5;
             } else if (NetworkGameClient.field_s == 4) {
-              var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, MeshFaceMaterial.field_d);
+              var3_int = ChatMessage.wrapBalancedText(IntrusiveNode.field_d, LoginInterfaceSupport.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, MeshFaceMaterial.field_d);
               var4 = var3_int + 2;
               RegistrationAgreementPane.field_J = new int[var4];
               stellarshard.field_L = new String[var4];
@@ -270,14 +270,14 @@ final class NineSliceFrame {
                 stellarshard.field_L[var5] = WidgetThemeAndTooltipStyle.field_m[var5];
               }
               stellarshard.field_L[var4 - 2] = "";
-              stellarshard.field_L[var4 - 1] = td.field_a;
+              stellarshard.field_L[var4 - 1] = AccountDialogInput.field_a;
               RegistrationAgreementPane.field_J[-1 + var4] = 0;
               SessionInputState.field_j[0] = 5;
             } else {
               if (NetworkGameClient.field_s != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, SliderRenderer.field_k);
+              var3_int = ChatMessage.wrapBalancedText(IntrusiveNode.field_d, LoginInterfaceSupport.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, SliderRenderer.field_k);
               var4 = var3_int + 3;
               stellarshard.field_L = new String[var4];
               RegistrationAgreementPane.field_J = new int[var4];
@@ -292,12 +292,12 @@ final class NineSliceFrame {
               stellarshard.field_L[var4 - 2] = CipheredBitPacketBuffer.field_v;
               RegistrationAgreementPane.field_J[var4 - 2] = 0;
               SessionInputState.field_j[0] = 3;
-              stellarshard.field_L[var4 - 1] = td.field_a;
+              stellarshard.field_L[var4 - 1] = AccountDialogInput.field_a;
               RegistrationAgreementPane.field_J[-1 + var4] = 1;
               SessionInputState.field_j[1] = 5;
             }
           } else {
-            var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, h.substituteIndexedPlaceholders(le.field_q, 0, new String[]{"<br><%0><br>"}));
+            var3_int = ChatMessage.wrapBalancedText(IntrusiveNode.field_d, LoginInterfaceSupport.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, LoginCredentialsFactory.substituteIndexedPlaceholders(le.field_q, 0, new String[]{"<br><%0><br>"}));
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(WidgetThemeAndTooltipStyle.field_m[var5])) {
@@ -313,7 +313,7 @@ final class NineSliceFrame {
             ArrayBlockSupport.copyObjectRange(WidgetThemeAndTooltipStyle.field_m, 0, RichTextLayout.field_g, 0, var4);
             ArchiveNetworkClient.field_e = new String[-var4 + (var3_int - 1)];
             ArrayBlockSupport.copyObjectRange(WidgetThemeAndTooltipStyle.field_m, var4 + 1, ArchiveNetworkClient.field_e, 0, var3_int + (-var4 - 1));
-            var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, h.substituteIndexedPlaceholders(DraggableWidgetContainer.field_K, 0, new String[]{"<br><%0><br>"}));
+            var3_int = ChatMessage.wrapBalancedText(IntrusiveNode.field_d, LoginInterfaceSupport.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, LoginCredentialsFactory.substituteIndexedPlaceholders(DraggableWidgetContainer.field_K, 0, new String[]{"<br><%0><br>"}));
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(WidgetThemeAndTooltipStyle.field_m[var5])) {
@@ -356,7 +356,7 @@ final class NineSliceFrame {
             RegistrationAgreementPane.field_J[3] = 1;
             stellarshard.field_L[2] = ProjectileAndImpactEffect.field_i;
             stellarshard.field_L[5] = "";
-            stellarshard.field_L[4] = tk.field_a;
+            stellarshard.field_L[4] = MembershipOfferUi.field_a;
             stellarshard.field_L[3] = ArchiveProvider.field_c;
             for (var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {
               stackIn_60_0 = stellarshard.field_L;
@@ -380,7 +380,7 @@ final class NineSliceFrame {
               }
               stackIn_66_0[stackIn_66_1] = stackIn_67_2;
             }
-            MusicTrackDefinition.field_p = ih.correctedCurrentTimeMillis((byte) -98);
+            MusicTrackDefinition.field_p = ClientClock.correctedCurrentTimeMillis((byte) -98);
           }
           LoginCredentialKind.field_i.field_i = SessionInputState.field_j.length;
           var3_intLifetime1 = 0;
@@ -413,7 +413,7 @@ final class NineSliceFrame {
             }
           }
           HuffmanTextDecoder.field_e = DualLinkDequeIterator.field_b + var3_intLifetime1 - (var3_intLifetime1 >> 1);
-          od.field_r = -(var3_intLifetime1 >> 1) + DualLinkDequeIterator.field_b;
+          QuickChatPhrase.field_r = -(var3_intLifetime1 >> 1) + DualLinkDequeIterator.field_b;
           fl.field_a = LoginCredentialKind.field_i.field_i * (Base37LoginCredentials.field_h + Base37LoginCredentials.field_f << 1);
           for (var4Lifetime2 = 0; var4Lifetime2 < stellarshard.field_L.length; var4Lifetime2++) {
             stackIn_110_0 = fl.field_a;

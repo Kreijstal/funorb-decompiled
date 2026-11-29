@@ -8,8 +8,8 @@ final class ByteArrayPoolSupport {
         if (param0 < 12) {
           ByteArrayPoolSupport.acquireByteArray(-95, true);
         }
-        od.field_v.field_i = 0;
-        od.field_v.field_g = 0;
+        QuickChatPhrase.field_v.field_i = 0;
+        QuickChatPhrase.field_v.field_g = 0;
     }
 
     final static PrimaryContactEntry findPrimaryContactByName(String param0, byte param1) {
@@ -38,7 +38,7 @@ final class ByteArrayPoolSupport {
           if (var2 == null) {
             var2 = param0;
           }
-          var3 = (PrimaryContactEntry) (GameApplet.field_n.a((long)var2.hashCode(), param1 - 18));
+          var3 = (PrimaryContactEntry) (GameApplet.field_n.get((long)var2.hashCode(), param1 - 18));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_rb);
             var4 = Base37LoginCredentials.normalizeAccountName(var7, false);
@@ -49,7 +49,7 @@ final class ByteArrayPoolSupport {
               stackIn_17_0 = var3;
               return stackIn_17_0;
             }
-            var3 = (PrimaryContactEntry) (GameApplet.field_n.a(true));
+            var3 = (PrimaryContactEntry) (GameApplet.field_n.nextMatchingKey(true));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

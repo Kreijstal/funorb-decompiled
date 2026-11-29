@@ -196,7 +196,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             gf.a(EmailLoginCredentials.getActiveApplet((byte) -6), "tochangedisplayname.ws", 16729);
             return;
           }
-          rh.a(3, (byte) -72);
+          MeshDepthBuckets.setPendingAccountDialogAction(3, (byte) -72);
           this.closeDialog(3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -222,7 +222,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
         this.field_G = false;
         if (this.field_eb) {
-          tk.a(param0 ^ -16);
+          MembershipOfferUi.returnFromAccountCreationToLogin(param0 ^ -16);
           if (param0 != 3) {
             var3 = (InteractiveWidget) null;
             this.onWidgetActivated(-54, 36, (InteractiveWidget) null, false, -76);
@@ -238,7 +238,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           }
           return;
         }
-        sb.a(91);
+        DualLinkHashTable.returnToRememberedLoginForm(91);
         if (param0 == 3) {
           return;
         }
@@ -249,9 +249,9 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     final static int a(int param0, int param1, boolean param2, boolean param3) {
         if (param3) {
           ProgressMessageDialog.m(-106);
-          return td.a((byte) -103);
+          return AccountDialogInput.pollAccountDialogInputResult((byte) -103);
         }
-        return td.a((byte) -103);
+        return AccountDialogInput.pollAccountDialogInputResult((byte) -103);
     }
 
     final static PrimaryContactEntry a(boolean param0, String param1) {
@@ -288,7 +288,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           if (var2 == null) {
             return null;
           }
-          var3 = (PrimaryContactEntry) (GameApplet.field_k.a((long)var2.hashCode(), -119));
+          var3 = (PrimaryContactEntry) (GameApplet.field_k.get((long)var2.hashCode(), -119));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_rb);
             var4 = Base37LoginCredentials.normalizeAccountName(var7, false);
@@ -296,7 +296,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               stackIn_19_0 = var3;
               return stackIn_19_0;
             }
-            var3 = (PrimaryContactEntry) (GameApplet.field_k.a(true));
+            var3 = (PrimaryContactEntry) (GameApplet.field_k.nextMatchingKey(true));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

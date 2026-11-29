@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class od extends DualLinkNode {
+final class QuickChatPhrase extends DualLinkNode {
     private int[] field_t;
     static ArchiveNetworkClient field_v;
     static int field_r;
@@ -14,7 +14,7 @@ final class od extends DualLinkNode {
     static String[] field_w;
     static int[] field_s;
 
-    final void f(int param0) {
+    final void markResponsesAsGlobal(int param0) {
         int var2 = 0;
         int var3 = stellarshard.field_B;
         if (this.field_y != null) {
@@ -23,22 +23,22 @@ final class od extends DualLinkNode {
           }
         }
         if (param0 != 20865) {
-          od.clearDeclaredStaticReferences((byte) -65);
+          QuickChatPhrase.clearDeclaredStaticReferences((byte) -65);
         }
     }
 
     final static String formatCookieExpiryDate(int param0, long param1) {
-        fj.field_k.setTime(new Date(param1));
-        int var3 = fj.field_k.get(7);
-        int var4 = fj.field_k.get(5);
-        int var5 = fj.field_k.get(2);
-        int var6 = fj.field_k.get(1);
-        int var7 = fj.field_k.get(11);
+        ArchiveLoadingProgress.field_k.setTime(new Date(param1));
+        int var3 = ArchiveLoadingProgress.field_k.get(7);
+        int var4 = ArchiveLoadingProgress.field_k.get(5);
+        int var5 = ArchiveLoadingProgress.field_k.get(2);
+        int var6 = ArchiveLoadingProgress.field_k.get(1);
+        int var7 = ArchiveLoadingProgress.field_k.get(11);
         if (param0 != 10) {
-          od.clearDeclaredStaticReferences((byte) 71);
+          QuickChatPhrase.clearDeclaredStaticReferences((byte) 71);
         }
-        int var8 = fj.field_k.get(12);
-        int var9 = fj.field_k.get(13);
+        int var8 = ArchiveLoadingProgress.field_k.get(12);
+        int var9 = ArchiveLoadingProgress.field_k.get(13);
         return rl.field_c[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + ng.field_a[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
     }
 
@@ -56,7 +56,7 @@ final class od extends DualLinkNode {
         return stackIn_13_0;
     }
 
-    final void a(PacketBuffer param0, int param1) {
+    final void decodeQuickChatPhrase(PacketBuffer param0, int param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -69,7 +69,7 @@ final class od extends DualLinkNode {
           while (true) {
             var3_int = param0.readUnsignedByte(4);
             if (var3_int != 0) {
-              this.a(param0, -11682, var3_int);
+              this.decodePhraseField(param0, -11682, var3_int);
               continue;
             }
             break;
@@ -101,7 +101,7 @@ final class od extends DualLinkNode {
         field_s = null;
     }
 
-    final String e(int param0) {
+    final String formatPhrasePreview(int param0) {
         int var3 = 0;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -119,7 +119,7 @@ final class od extends DualLinkNode {
         return var2.toString();
     }
 
-    private final void a(PacketBuffer param0, int param1, int param2) {
+    private final void decodePhraseField(PacketBuffer param0, int param1, int param2) {
         int[] array$0 = null;
         int var8 = 0;
         RuntimeException stackIn_23_0 = null;
@@ -169,7 +169,7 @@ final class od extends DualLinkNode {
           }
           if (param1 != -11682) {
             var10 = (PacketBuffer) null;
-            this.a((PacketBuffer) null, 76, -96);
+            this.decodePhraseField((PacketBuffer) null, 76, -96);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -186,7 +186,7 @@ final class od extends DualLinkNode {
         }
     }
 
-    od() {
+    QuickChatPhrase() {
     }
 
     static {

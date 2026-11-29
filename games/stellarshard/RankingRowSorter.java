@@ -49,7 +49,7 @@ final class RankingRowSorter {
             var9 = param6;
             var10 = param2;
             for (var11 = param0; param3 > var11; var11++) {
-              var12 = fj.field_b[var11];
+              var12 = ArchiveLoadingProgress.field_b[var11];
               if (!param5) {
                 stackIn_23_0 = ArchiveSourceManager.field_h[var12];
               } else {
@@ -61,13 +61,13 @@ final class RankingRowSorter {
                   var10 = var13;
                 }
               } else {
-                fj.field_b[var11] = fj.field_b[var8];
+                ArchiveLoadingProgress.field_b[var11] = ArchiveLoadingProgress.field_b[var8];
                 if (var9 > var13) {
                   var9 = var13;
                 }
                 incrementValue$0 = var8;
                 var8++;
-                fj.field_b[incrementValue$0] = var12;
+                ArchiveLoadingProgress.field_b[incrementValue$0] = var12;
               }
             }
             RankingRowSorter.sortRankingRowRange(param0, param1 ^ 0, var9, var8, param4, param5, param6);
@@ -76,11 +76,11 @@ final class RankingRowSorter {
           }
           for (var7_intLifetime1 = param3 - 1; var7_intLifetime1 > param0; var7_intLifetime1--) {
             for (var8Lifetime1 = param0; var8Lifetime1 < var7_intLifetime1; var8Lifetime1++) {
-              var9Lifetime1 = fj.field_b[var8Lifetime1];
-              var10Lifetime1 = fj.field_b[var8Lifetime1 + 1];
+              var9Lifetime1 = ArchiveLoadingProgress.field_b[var8Lifetime1];
+              var10Lifetime1 = ArchiveLoadingProgress.field_b[var8Lifetime1 + 1];
               if (EmailLoginCredentials.rankingRowPrecedes(var10Lifetime1, param5, var9Lifetime1, (byte) 41)) {
-                fj.field_b[var8Lifetime1] = var10Lifetime1;
-                fj.field_b[1 + var8Lifetime1] = var9Lifetime1;
+                ArchiveLoadingProgress.field_b[var8Lifetime1] = var10Lifetime1;
+                ArchiveLoadingProgress.field_b[1 + var8Lifetime1] = var9Lifetime1;
               }
             }
           }

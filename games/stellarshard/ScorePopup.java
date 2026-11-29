@@ -153,7 +153,7 @@ final class ScorePopup {
             var4 = PendingProgressReply.field_l;
           }
           if (this.value == -4) {
-            var4 = td.field_e;
+            var4 = AccountDialogInput.field_e;
           }
           if (this.value == -5) {
             var4 = SocketConnector.field_f;
@@ -165,7 +165,7 @@ final class ScorePopup {
             var4 = WhirlpoolHasher.field_e;
           }
           if (this.value == -8) {
-            var4 = pe.field_a;
+            var4 = LoginInterfaceSupport.field_a;
           }
           if (this.value == -9) {
             var4 = te.field_b;

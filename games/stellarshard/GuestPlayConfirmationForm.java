@@ -116,7 +116,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
             this.field_I = (InteractiveWidget) null;
           }
           if (param2 == this.field_F) {
-            ll.c(32270);
+            TextLinkRenderer.returnToEmptyLoginForm(32270);
             return;
           }
           if (param2 == this.field_D) {

@@ -1,15 +1,15 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ok {
+final class AccountFlowDefaults {
     static AccountRequestState field_a;
     static li field_c;
     static PcmStreamMixer field_b;
 
-    final static void a(byte param0, nj param1) {
+    final static void appendUniqueChatMessage(byte param0, ChatMessage param1) {
         int var3 = 0;
         int var2_int = 0;
-        nj var4 = null;
+        ChatMessage var4 = null;
         int var5 = 0;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
@@ -51,7 +51,7 @@ final class ok {
         }
     }
 
-    final static wb a(String param0, int param1) {
+    final static wb validateEmailLocalPart(String param0, int param1) {
         wb stackIn_3_0 = null;
         wb stackIn_7_0 = null;
         wb stackIn_13_0 = null;
@@ -86,7 +86,7 @@ final class ok {
           }
           if (param0.charAt(0) == 34) {
             if (param0.charAt(-1 + var2_int) != 34) {
-              stackIn_13_0 = h.field_a;
+              stackIn_13_0 = LoginCredentialsFactory.field_a;
               return stackIn_13_0;
             }
             var3 = 0;
@@ -95,7 +95,7 @@ final class ok {
               if (var5 != 92) {
                 if (var5 == 34 &&
                   var3 == 0) {
-                  stackIn_26_0 = h.field_a;
+                  stackIn_26_0 = LoginCredentialsFactory.field_a;
                   return stackIn_26_0;
                 }
                 var3 = 0;
@@ -118,13 +118,13 @@ final class ok {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                stackIn_40_0 = h.field_a;
+                stackIn_40_0 = LoginCredentialsFactory.field_a;
                 return stackIn_40_0;
               }
             }
             if (decompiledFrameRemainder0) {
               if (-1 == TextLayout.field_c.indexOf(var5Lifetime1)) {
-                stackIn_45_0 = h.field_a;
+                stackIn_45_0 = LoginCredentialsFactory.field_a;
                 return stackIn_45_0;
               }
               var3Lifetime1 = 0;
@@ -159,9 +159,9 @@ final class ok {
         field_b = null;
     }
 
-    final static int a(byte param0) {
+    final static int getSessionMenuWidth(byte param0) {
         int var1 = -110 % ((76 - param0) / 49);
-        return -od.field_r + HuffmanTextDecoder.field_e;
+        return -QuickChatPhrase.field_r + HuffmanTextDecoder.field_e;
     }
 
     static {

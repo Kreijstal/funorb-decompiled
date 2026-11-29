@@ -32,7 +32,7 @@ abstract class IndexedSpriteState {
             field_h = (BitmapFont) null;
           }
           var1 = StandardContentDialog.field_fb;
-          while (wk.b(1816)) {
+          while (QuickChatPhraseLoader.isFirstReflectionCheckReady(1816)) {
             var1.writeCipheredByte(8, param0 + 11784);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
@@ -197,7 +197,7 @@ abstract class IndexedSpriteState {
             7 >= param0.field_c ||
             !(param0.field_c < 13) &&
             !(param0.field_c >= 16)) && MouseWheelInput.field_e) {
-            ll.field_c.playSample(sb.field_e[32], 100, 2 * SessionInputState.field_h);
+            TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[32], 100, 2 * SessionInputState.field_h);
           }
           SpriteButtonRenderer.recordCollectedComponent(param0.field_c, 6);
           if (0 <= TooltipState.field_e &&
@@ -218,12 +218,12 @@ abstract class IndexedSpriteState {
             StripedProgressWidget.field_H = 1;
             stellarshard.field_U[10] = stellarshard.field_U[10] + 1;
             if (MouseWheelInput.field_e) {
-              ll.field_c.playSample(sb.field_e[31], 100, SessionInputState.field_h * 2);
+              TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[31], 100, SessionInputState.field_h * 2);
             }
           }
           if (9 == param0.field_c) {
             if (MouseWheelInput.field_e) {
-              ll.field_c.playSample(sb.field_e[28], 100, 2 * SessionInputState.field_h);
+              TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[28], 100, 2 * SessionInputState.field_h);
             }
             InteractiveWidget.field_D = 255;
             for (var4 = 0; var4 < 256; var4++) {
@@ -239,7 +239,7 @@ abstract class IndexedSpriteState {
               var8.field_n = -3;
               var8.field_q = 16777215;
               var6.field_d = 65280;
-              wk.field_b[RankingRequestState.findFreeParticleSlot(-30)] = var6;
+              QuickChatPhraseLoader.field_b[RankingRequestState.findFreeParticleSlot(-30)] = var6;
             }
             stellarshard.field_U[12] = stellarshard.field_U[12] + 1;
           }
@@ -252,7 +252,7 @@ abstract class IndexedSpriteState {
             StripedProgressWidget.field_H = 2;
             stellarshard.field_U[11] = stellarshard.field_U[11] + 1;
             if (MouseWheelInput.field_e) {
-              ll.field_c.playSample(sb.field_e[30], 100, SessionInputState.field_h * 2);
+              TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[30], 100, SessionInputState.field_h * 2);
             }
           }
           if (11 == param0.field_c) {
@@ -260,7 +260,7 @@ abstract class IndexedSpriteState {
             gh.field_b = 1500;
             StripedProgressWidget.field_H = 3;
             if (MouseWheelInput.field_e) {
-              ll.field_c.playSample(sb.field_e[29], 100, 2 * SessionInputState.field_h);
+              TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[29], 100, 2 * SessionInputState.field_h);
             }
           }
           if (12 == param0.field_c) {
@@ -269,7 +269,7 @@ abstract class IndexedSpriteState {
             StripedProgressWidget.field_H = 4;
             stellarshard.field_U[13] = stellarshard.field_U[13] + 1;
             if (MouseWheelInput.field_e) {
-              ll.field_c.playSample(sb.field_e[0], 100, SessionInputState.field_h * 2);
+              TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[0], 100, SessionInputState.field_h * 2);
             }
           }
           if (param0.field_c == 13) {
@@ -291,7 +291,7 @@ abstract class IndexedSpriteState {
               AchievementRecorder.recordAchievementEarned(242, 13, 1);
             }
             if (MouseWheelInput.field_e) {
-              ll.field_c.playSample(sb.field_e[41], 100, 3 * SessionInputState.field_h);
+              TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[41], 100, 3 * SessionInputState.field_h);
             }
           }
           var7 = new ScorePopup(-var2_int, param0, 16777215);

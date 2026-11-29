@@ -46,7 +46,7 @@ final class DualLinkDeque implements Iterable {
         int var7Lifetime2;
         String var8Lifetime1;
         AccountNameAvailabilityValidator.field_n[BufferedSocket.field_b] = param5;
-        fj.field_b[BufferedSocket.field_b] = BufferedSocket.field_b;
+        ArchiveLoadingProgress.field_b[BufferedSocket.field_b] = BufferedSocket.field_b;
         GuestPlayConfirmationForm.field_B[BufferedSocket.field_b] = param1;
         if (param1 < PendingRankingListRequest.field_q) {
           PendingProgressQuery.field_k = param1;
@@ -56,7 +56,7 @@ final class DualLinkDeque implements Iterable {
             }
             PcmOutputWorker.field_g[BufferedSocket.field_b] = param4;
             wb.field_e[BufferedSocket.field_b] = param3;
-            vc.field_f[BufferedSocket.field_b] = param2;
+            ArchiveLoadStep.field_f[BufferedSocket.field_b] = param2;
             var6 = param4 - (-param3 - param2);
             if (var6 != 0) {
               stackIn_8_0 = 1000 * param4 / var6;
@@ -72,7 +72,7 @@ final class DualLinkDeque implements Iterable {
             }
             PcmOutputWorker.field_g[BufferedSocket.field_b] = param4;
             wb.field_e[BufferedSocket.field_b] = param3;
-            vc.field_f[BufferedSocket.field_b] = param2;
+            ArchiveLoadStep.field_f[BufferedSocket.field_b] = param2;
             var6 = param4 - (-param3 - param2);
             if (var6 != 0) {
               stackIn_24_0 = 1000 * param4 / var6;
@@ -97,7 +97,7 @@ final class DualLinkDeque implements Iterable {
           }
           PcmOutputWorker.field_g[BufferedSocket.field_b] = param4;
           wb.field_e[BufferedSocket.field_b] = param3;
-          vc.field_f[BufferedSocket.field_b] = param2;
+          ArchiveLoadStep.field_f[BufferedSocket.field_b] = param2;
           var6Lifetime1 = param4 - (-param3 - param2);
           if (var6Lifetime1 != 0) {
             stackIn_57_0 = 1000 * param4 / var6Lifetime1;
@@ -122,7 +122,7 @@ final class DualLinkDeque implements Iterable {
         }
         PcmOutputWorker.field_g[BufferedSocket.field_b] = param4;
         wb.field_e[BufferedSocket.field_b] = param3;
-        vc.field_f[BufferedSocket.field_b] = param2;
+        ArchiveLoadStep.field_f[BufferedSocket.field_b] = param2;
         var6Lifetime2 = param4 - (-param3 - param2);
         if (var6Lifetime2 != 0) {
           stackIn_41_0 = 1000 * param4 / var6Lifetime2;
@@ -145,19 +145,19 @@ final class DualLinkDeque implements Iterable {
         try {
           StartupLogoMesh.field_d = param1;
           StrongObjectCacheEntry.field_C = param2;
-          ll.field_b = param3;
+          TextLinkRenderer.field_b = param3;
           PrimaryContactEntry.field_nb = param5;
           LoginCredentials.field_b = param7;
           l.field_b = param8;
-          vc.field_g = param6;
+          ArchiveLoadStep.field_g = param6;
           DelayedInboundPacket.field_p = param4;
           if (param0 < 39) {
             byte[] var10 = (byte[]) null;
             DualLinkDeque.computeCrc32Prefix(7, (byte[]) null, -15);
           }
-          od.field_v = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
+          QuickChatPhrase.field_v = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           MenuRowController.field_k = new DiskCacheWorker(param4);
-          mc.field_c = new ArchiveSourceManager(od.field_v, MenuRowController.field_k);
+          mc.field_c = new ArchiveSourceManager(QuickChatPhrase.field_v, MenuRowController.field_k);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "bg.E(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
         }

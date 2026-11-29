@@ -142,7 +142,7 @@ final class PasswordValidator extends TextFieldValidator {
 
     final static li[] e(byte param0) {
         if (param0 == 33) {
-          return new li[]{LoginCredentialKind.field_a, RankingRowSorter.field_d, il.field_u, WidgetContainer.field_z, WidgetContainer.field_A, ok.field_c, CheckboxRenderer.field_m, FullscreenFocusCanvas.field_b, kf.field_a, ConfirmedEmailAvailabilityValidator.field_n, ModalDialog.field_C, DualLinkDequeIterator.field_f, MouseHandler.field_c, tf.field_b};
+          return new li[]{LoginCredentialKind.field_a, RankingRowSorter.field_d, il.field_u, WidgetContainer.field_z, WidgetContainer.field_A, AccountFlowDefaults.field_c, CheckboxRenderer.field_m, FullscreenFocusCanvas.field_b, IconCheckboxRenderer.field_a, ConfirmedEmailAvailabilityValidator.field_n, ModalDialog.field_C, DualLinkDequeIterator.field_f, MouseHandler.field_c, tf.field_b};
         }
         return (li[]) null;
     }
@@ -223,7 +223,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_9_0;
           }
           if (fl.a(var6, (byte) 19)) {
-            stackIn_13_0 = pe.field_b;
+            stackIn_13_0 = LoginInterfaceSupport.field_b;
             return stackIn_13_0;
           }
           if (this.containsEmailComponent(-1, param1)) {

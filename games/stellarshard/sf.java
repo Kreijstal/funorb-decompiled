@@ -29,7 +29,7 @@ final class sf {
     final static void a(String param0, int param1) {
         try {
           PendingProgressSubmission.field_o = param0;
-          rh.a(param1, (byte) -72);
+          MeshDepthBuckets.setPendingAccountDialogAction(param1, (byte) -72);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "sf.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

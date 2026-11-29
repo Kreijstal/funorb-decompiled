@@ -212,7 +212,7 @@ final class MusicTrackDefinition {
           this.field_y = new byte[256][];
           ArrayBlockSupport.fillInts(this.field_l, 0, 256, 64);
           for (var5Lifetime1 = 0; 256 > var5Lifetime1; var5Lifetime1++) {
-            this.field_y[var5Lifetime1] = sb.field_i;
+            this.field_y[var5Lifetime1] = DualLinkHashTable.field_i;
           }
           for (var5Lifetime2 = 0; this.field_z > var5Lifetime2; var5Lifetime2++) {
             this.field_l[var5Lifetime2] = param0.readUnsignedByte(4) + 1;

@@ -294,7 +294,7 @@ final class WhirlpoolHasher {
             stackIn_2_0 = null;
             return (BinaryBitmapFont) (stackIn_2_0);
           }
-          var2 = new BinaryBitmapFont(param0, ArchiveGroupLoadingStatus.field_c, RasterBuffer.field_c, vc.field_b, ih.field_d, ih.field_b);
+          var2 = new BinaryBitmapFont(param0, ArchiveGroupLoadingStatus.field_c, RasterBuffer.field_c, ArchiveLoadStep.field_b, ClientClock.field_d, ClientClock.field_b);
           ResizableModalDialog.f((byte) -128);
           if (param1 != 1) {
             WhirlpoolHasher.a((byte) 22);

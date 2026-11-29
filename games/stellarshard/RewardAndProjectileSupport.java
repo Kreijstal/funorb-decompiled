@@ -159,7 +159,7 @@ final class RewardAndProjectileSupport {
               stackIn_11_0 = -1;
               return stackIn_11_0;
             }
-            if (wk.field_b[var1_int] != null) {
+            if (QuickChatPhraseLoader.field_b[var1_int] != null) {
               var1_int--;
               continue;
             }

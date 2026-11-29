@@ -118,7 +118,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             }
             if (var3_int != 0) {
               if (SpriteState.field_r) {
-                param2 = h.substituteIndexedPlaceholders(AlphaWidgetContainer.field_F, 0, new String[]{param2});
+                param2 = LoginCredentialsFactory.substituteIndexedPlaceholders(AlphaWidgetContainer.field_F, 0, new String[]{param2});
               }
               if (ArchiveGroupLoadingStatus.field_a) {
                 param2 = RegistrationAgreementPane.field_E;
@@ -167,7 +167,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             this.field_Q.field_A = -((this.field_U << 8) / this.field_V) + 256;
             return super.advanceDialogAnimation(true);
           }
-          this.field_X = fj.field_i;
+          this.field_X = ArchiveLoadingProgress.field_i;
           this.resizeDialog(this.field_S, 12 + this.field_Y.field_p, (byte) -97, this.field_Z + 12 + this.field_Y.field_t);
           this.field_Q.field_A = 0;
           this.field_U = 0;
@@ -197,7 +197,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           this.field_Q.field_A = -((this.field_U << 8) / this.field_V) + 256;
           return super.advanceDialogAnimation(true);
         }
-        this.field_X = fj.field_i;
+        this.field_X = ArchiveLoadingProgress.field_i;
         this.resizeDialog(this.field_S, 12 + this.field_Y.field_p, (byte) -97, this.field_Z + 12 + this.field_Y.field_t);
         this.field_Q.field_A = 0;
         this.field_U = 0;
@@ -220,7 +220,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         UiWidget var4 = null;
         try {
           this.field_Y = param0;
-          if (fj.field_i == this.field_X) {
+          if (ArchiveLoadingProgress.field_i == this.field_X) {
             this.resizeDialog(this.field_S, this.field_Y.field_p + 12, (byte) -97, this.field_Z + (12 + this.field_Y.field_t));
             this.field_U = 0;
           } else {

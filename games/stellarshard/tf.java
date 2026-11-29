@@ -7,15 +7,15 @@ abstract class tf {
     static li field_b;
 
     final static void a(int param0) {
-        int var1 = ok.a((byte) 125);
+        int var1 = AccountFlowDefaults.getSessionMenuWidth((byte) 125);
         int var2 = BoundedRandomAccessFile.b((byte) 98);
         if (param0 == 0) {
-          HighscoreResponseHandler.field_a.drawFrame(true, var1 + (PacketBuffer.field_q << 1), var2 + (DirectByteStorage.field_h << 1), RichTextWidget.field_F - DirectByteStorage.field_h, -PacketBuffer.field_q + od.field_r);
+          HighscoreResponseHandler.field_a.drawFrame(true, var1 + (PacketBuffer.field_q << 1), var2 + (DirectByteStorage.field_h << 1), RichTextWidget.field_F - DirectByteStorage.field_h, -PacketBuffer.field_q + QuickChatPhrase.field_r);
           PendingProgressSubmission.drawSessionMenuOptions(true);
           return;
         }
         tf.clearStaticReferences(-92);
-        HighscoreResponseHandler.field_a.drawFrame(true, var1 + (PacketBuffer.field_q << 1), var2 + (DirectByteStorage.field_h << 1), RichTextWidget.field_F - DirectByteStorage.field_h, -PacketBuffer.field_q + od.field_r);
+        HighscoreResponseHandler.field_a.drawFrame(true, var1 + (PacketBuffer.field_q << 1), var2 + (DirectByteStorage.field_h << 1), RichTextWidget.field_F - DirectByteStorage.field_h, -PacketBuffer.field_q + QuickChatPhrase.field_r);
         PendingProgressSubmission.drawSessionMenuOptions(true);
     }
 

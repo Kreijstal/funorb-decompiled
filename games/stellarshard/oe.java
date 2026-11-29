@@ -62,7 +62,7 @@ final class oe {
           if (2 != var11.status) {
             return var7;
           }
-          kf.exitFullscreenFrame(var7, param5 + 16711936, param0);
+          IconCheckboxRenderer.exitFullscreenFrame(var7, param5 + 16711936, param0);
           stackIn_34_0 = null;
           return (java.awt.Frame) (stackIn_34_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

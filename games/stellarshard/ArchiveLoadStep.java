@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class vc {
+final class ArchiveLoadStep {
     static int[] field_b;
     String field_j;
     static long field_a;
@@ -25,7 +25,7 @@ final class vc {
         field_f = null;
     }
 
-    final static Sprite a(ResourceArchive param0, int param1, int param2, int param3) {
+    final static Sprite loadFirstRgbSpriteById(ResourceArchive param0, int param1, int param2, int param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -36,7 +36,7 @@ final class vc {
             field_a = 32L;
           }
           if (ProxyAuthenticationRequiredException.a(param0, (byte) -5, param2, param1)) {
-            return vg.c((byte) -118);
+            return vg.buildFirstDecodedRgbSprite((byte) -118);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -53,9 +53,9 @@ final class vc {
         }
     }
 
-    final static void a(byte param0, boolean param1, boolean param2) {
+    final static void drawDialogBackdropAndLayers(byte param0, boolean param1, boolean param2) {
         if (param0 >= -61) {
-          vc.a((byte) 54);
+          ArchiveLoadStep.pollArchiveConnectionHandshake((byte) 54);
           if (!param2) {
             SoftwareRasterizer.clearRaster();
             PendingProgressQuery.drawDialogLayers(param2, (byte) -98);
@@ -74,7 +74,7 @@ final class vc {
         PendingProgressQuery.drawDialogLayers(param2, (byte) -98);
     }
 
-    final static int a(byte param0) {
+    final static int pollArchiveConnectionHandshake(byte param0) {
         try {
           int stackIn_15_0 = 0;
           int stackIn_25_0 = 0;
@@ -86,63 +86,63 @@ final class vc {
           IOException var1 = null;
           int var2 = 0;
           PacketBuffer var3 = null;
-          if (4 <= od.field_v.field_i) {
-            if (od.field_v.field_g == -1) {
+          if (4 <= QuickChatPhrase.field_v.field_i) {
+            if (QuickChatPhrase.field_v.field_g == -1) {
               return 3;
             }
-            if (-2 == od.field_v.field_g) {
+            if (-2 == QuickChatPhrase.field_v.field_g) {
               return 4;
             }
             return 1;
           }
           try {
-            if (kc.field_b == 0) {
-              DraggableWidgetContainer.field_A = DelayedInboundPacket.field_p.requestDirectSocket(field_g, (byte) 34, ll.field_b);
-              kc.field_b = kc.field_b + 1;
+            if (MembershipScreenshotPreview.field_b == 0) {
+              DraggableWidgetContainer.field_A = DelayedInboundPacket.field_p.requestDirectSocket(field_g, (byte) 34, TextLinkRenderer.field_b);
+              MembershipScreenshotPreview.field_b = MembershipScreenshotPreview.field_b + 1;
             }
-            if (kc.field_b == 1) {
+            if (MembershipScreenshotPreview.field_b == 1) {
               if (DraggableWidgetContainer.field_A.status == 2) {
                 stackIn_15_0 = StatefulSpriteWidgetRenderer.recordArchiveConnectionFailure(-1, (byte) 127);
                 return stackIn_15_0;
               }
               if (1 == DraggableWidgetContainer.field_A.status) {
-                kc.field_b = kc.field_b + 1;
+                MembershipScreenshotPreview.field_b = MembershipScreenshotPreview.field_b + 1;
               }
             }
-            if (kc.field_b == 2) {
+            if (MembershipScreenshotPreview.field_b == 2) {
               k.field_b = new BufferedSocket((java.net.Socket) (DraggableWidgetContainer.field_A.result), DelayedInboundPacket.field_p);
               var3 = new PacketBuffer(13);
               AccountNameValidationResult.writeUpdateServerHandshake(PrimaryContactEntry.field_nb, false, LoginCredentials.field_b, var3, StrongObjectCacheEntry.field_C);
               var3.writeByte(false, 15);
               var3.writeInt(0, StartupLogoMesh.field_d);
               k.field_b.enqueueWrite(var3.payload, 0, 120, 13);
-              kc.field_b = kc.field_b + 1;
-              fj.field_j = ih.correctedCurrentTimeMillis((byte) -98) + 30000L;
+              MembershipScreenshotPreview.field_b = MembershipScreenshotPreview.field_b + 1;
+              ArchiveLoadingProgress.field_j = ClientClock.correctedCurrentTimeMillis((byte) -98) + 30000L;
             }
             var1_int = 23 / ((param0 + 55) / 60);
-            if (kc.field_b == 3) {
+            if (MembershipScreenshotPreview.field_b == 3) {
               if (k.field_b.availableBytes(-95) > 0) {
                 var2 = k.field_b.readByteOrEof(0);
                 if (var2 != 0) {
                   stackIn_28_0 = StatefulSpriteWidgetRenderer.recordArchiveConnectionFailure(var2, (byte) 125);
                   return stackIn_28_0;
                 }
-                kc.field_b = kc.field_b + 1;
+                MembershipScreenshotPreview.field_b = MembershipScreenshotPreview.field_b + 1;
               } else {
-                if (fj.field_j < ih.correctedCurrentTimeMillis((byte) -98)) {
+                if (ArchiveLoadingProgress.field_j < ClientClock.correctedCurrentTimeMillis((byte) -98)) {
                   stackIn_25_0 = StatefulSpriteWidgetRenderer.recordArchiveConnectionFailure(-2, (byte) 126);
                   return stackIn_25_0;
                 }
               }
             }
-            if (4 != kc.field_b) {
+            if (4 != MembershipScreenshotPreview.field_b) {
               stackIn_34_0 = -1;
               return stackIn_34_0;
             }
-            od.field_v.attachSocket(ScorePopup.field_i, k.field_b, 70);
+            QuickChatPhrase.field_v.attachSocket(ScorePopup.field_i, k.field_b, 70);
             DraggableWidgetContainer.field_A = null;
             k.field_b = null;
-            kc.field_b = 0;
+            MembershipScreenshotPreview.field_b = 0;
             stackIn_32_0 = 0;
             return stackIn_32_0;
           } catch (java.io.IOException decompiledCaughtParameter0) {
@@ -157,7 +157,7 @@ final class vc {
         }
     }
 
-    private vc() throws Throwable {
+    private ArchiveLoadStep() throws Throwable {
         throw new Error();
     }
 

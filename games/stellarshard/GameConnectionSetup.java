@@ -3,18 +3,18 @@
  */
 import java.io.*;
 
-final class sg {
+final class GameConnectionSetup {
     static Quaternion field_a;
     static String field_b;
     static String field_d;
     static String[] field_c;
 
-    final static void a(int param0, int param1) {
-        td.a((byte) -108);
+    final static void processStartupAccountDialogInput(int param0, int param1) {
+        AccountDialogInput.pollAccountDialogInputResult((byte) -108);
         int var2 = -79 % ((param0 + 20) / 51);
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isAccountCreationActive(byte param0) {
         if (param0 < 18) {
           return false;
         }
@@ -39,7 +39,7 @@ final class sg {
           }
           if (PendingRankingListRequest.field_m == DiskArchiveRequest.field_E &&
             param1.equals(SoundCache.field_c)) {
-            DiskArchiveRequest.field_E = ok.field_a;
+            DiskArchiveRequest.field_E = AccountFlowDefaults.field_a;
             stackIn_9_0 = NineSliceRenderer.field_d;
             return stackIn_9_0;
           }
@@ -75,7 +75,7 @@ final class sg {
         field_d = null;
     }
 
-    final static void a(int param0, int param1, String param2, int param3, PlatformTaskDispatcher param4, int param5, int param6, boolean param7, long param8, int param9, int param10, int param11, int param12, boolean param13) {
+    final static void initializeGameConnectionState(int param0, int param1, String param2, int param3, PlatformTaskDispatcher param4, int param5, int param6, boolean param7, long param8, int param9, int param10, int param11, int param12, boolean param13) {
         try {
           RuntimeException stackIn_15_0 = null;
           StringBuilder stackIn_15_1 = null;
@@ -93,13 +93,13 @@ final class sg {
             t.field_f = param12;
             TextLineMetrics.field_f = param13;
             ue.field_d = param10;
-            h.field_d = param3;
+            LoginCredentialsFactory.field_d = param3;
             SliderRenderer.field_j = param2;
-            od.field_z = param8;
+            QuickChatPhrase.field_z = param8;
             LabeledWidgetContainer.field_E = param5;
             ByteStorage.field_b = param11;
             if (param6 <= 72) {
-              sg.a((byte) 88);
+              GameConnectionSetup.isAccountCreationActive((byte) 88);
             }
             wd.field_a = param1;
             if (il.field_v.field_e == null) {

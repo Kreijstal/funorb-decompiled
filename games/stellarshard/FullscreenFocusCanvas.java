@@ -15,7 +15,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
 
     final void exitFullscreen(PlatformTaskDispatcher param0, int param1) {
         try {
-          kf.exitFullscreenFrame(this.fullscreenFrame, 16711935, param0);
+          IconCheckboxRenderer.exitFullscreenFrame(this.fullscreenFrame, 16711935, param0);
           if (param1 > -10) {
             java.awt.event.FocusEvent var4 = (java.awt.event.FocusEvent) null;
             this.focusGained((java.awt.event.FocusEvent) null);

@@ -80,7 +80,7 @@ final class AccountUiStep {
               var5Lifetime4 = var8;
               var5Lifetime5 = var8;
               if (param2.length() != 0) {
-                var5Lifetime6 = var8 + "; Expires=" + od.formatCookieExpiryDate(10, 94608000000L + ih.correctedCurrentTimeMillis((byte) -98)) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var8 + "; Expires=" + QuickChatPhrase.formatCookieExpiryDate(10, 94608000000L + ClientClock.correctedCurrentTimeMillis((byte) -98)) + "; Max-Age=" + 94608000L;
               } else {
                 var5Lifetime6 = var8 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               }
@@ -89,7 +89,7 @@ final class AccountUiStep {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3 = decompiledCaughtException;
             }
-            rl.a(param1, (byte) 15);
+            rl.updateBrowserNavigationLinks(param1, (byte) 15);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

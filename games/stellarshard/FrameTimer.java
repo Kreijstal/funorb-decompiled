@@ -128,7 +128,7 @@ abstract class FrameTimer {
               FrameTimer.replaceCharacter((String) null, 'ￛ', (String) null, -48);
             }
             FrameTimingHistory.field_e = FrameTimingHistory.field_e + 1;
-            FullscreenNoticeType.field_a = q.field_c;
+            FullscreenNoticeType.field_a = MembershipPreviewState.field_c;
             if (GuestPlayConfirmationForm.field_H < 0) {
               for (var2 = 0; var2 < 112; var2++) {
                 WidgetStyleProperties.field_jb[var2] = false;
@@ -145,7 +145,7 @@ abstract class FrameTimer {
                 WidgetStyleProperties.field_jb[var2] = true;
               }
             }
-            q.field_c = l.field_h;
+            MembershipPreviewState.field_c = l.field_h;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

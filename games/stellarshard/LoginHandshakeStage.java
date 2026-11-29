@@ -107,7 +107,7 @@ final class LoginHandshakeStage {
 
     final static void configureOverlayFonts(BitmapFont param0, BitmapFont param1, int param2, int param3) {
         try {
-          pe.field_c = param1;
+          LoginInterfaceSupport.field_c = param1;
           AccountRegistrationPanel.field_E = param0;
           if (param3 >= -99) {
             CharSequence var5 = (CharSequence) null;

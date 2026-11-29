@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kf implements WidgetRenderer {
+final class IconCheckboxRenderer implements WidgetRenderer {
     static String field_c;
     static li field_a;
     static String field_d;
@@ -35,7 +35,7 @@ final class kf implements WidgetRenderer {
           param0.dispose();
           if (param1 != 16711935) {
             var5 = (StartupLogoMesh) null;
-            kf.a(-121, 1, -112, -24, -75, 3, (StartupLogoMesh) null, -21);
+            IconCheckboxRenderer.drawLitStartupMeshFaces(-121, 1, -112, -24, -75, 3, (StartupLogoMesh) null, -21);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -58,7 +58,7 @@ final class kf implements WidgetRenderer {
         }
     }
 
-    final static int a(int param0) {
+    final static int getTicksSinceKeyboardInput(int param0) {
         if (param0 != 65280) {
           field_c = (String) null;
         }
@@ -75,7 +75,7 @@ final class kf implements WidgetRenderer {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, StartupLogoMesh param6, int param7) {
+    final static void drawLitStartupMeshFaces(int param0, int param1, int param2, int param3, int param4, int param5, StartupLogoMesh param6, int param7) {
         int stackIn_15_0 = 0;
         int[] stackIn_17_0 = null;
         int stackIn_18_1 = 0;
@@ -217,11 +217,11 @@ final class kf implements WidgetRenderer {
             }
             var21 = stackIn_37_0;
             var22 = Base37LoginCredentials.field_d[var15Lifetime1];
-            var23 = od.field_s[var15Lifetime1];
+            var23 = QuickChatPhrase.field_s[var15Lifetime1];
             var24 = Base37LoginCredentials.field_d[var16];
-            var25 = od.field_s[var16];
+            var25 = QuickChatPhrase.field_s[var16];
             var26 = Base37LoginCredentials.field_d[var17];
-            var27 = od.field_s[var17];
+            var27 = QuickChatPhrase.field_s[var17];
             if (var18 == var19 &&
               var19 == var20) {
               var28 = var55[var18];
@@ -258,7 +258,7 @@ final class kf implements WidgetRenderer {
               var38 = var38 + var32 * 65793;
               var37 = var37 + 65793 * var31;
               var39 = var39 + 65793 * var33;
-              ke.a(255 & var38, var25, (var37 & 65430) >> 8, var38 >> 16, var26, 255 & var39, var39 >> 16, 10, var27, var37 >> 16, 255 & var38 >> 8, var22, var23, var24, (65386 & var39) >> 8, 255 & var37);
+              SessionDisplaySettings.drawHalfBlendedGouraudTriangle(255 & var38, var25, (var37 & 65430) >> 8, var38 >> 16, var26, 255 & var39, var39 >> 16, 10, var27, var37 >> 16, 255 & var38 >> 8, var22, var23, var24, (65386 & var39) >> 8, 255 & var37);
             }
             var44++;
           }
@@ -316,7 +316,7 @@ final class kf implements WidgetRenderer {
         }
     }
 
-    final static String b(int param0) {
+    final static String getPendingExternalUrl(int param0) {
         if (param0 != -940626896) {
           field_c = (String) null;
         }

@@ -423,7 +423,7 @@ final class StartupLogoMesh {
           var2 = var1.readUnsignedByte(4);
           if (var2 == 0) {
             if (GameApplet.field_n == null) {
-              GameApplet.field_n = new sb(128);
+              GameApplet.field_n = new DualLinkHashTable(128);
               stellarshard.field_T = 0;
             }
             stackIn_12_0 = (var1.readUnsignedByte(4) != 1) ? 0 : 1;
@@ -441,12 +441,12 @@ final class StartupLogoMesh {
             if (var5_ref == null) {
               var5_ref = ByteArrayPoolSupport.findPrimaryContactByName(var6_ref, (byte) -98);
               if (var5_ref != null) {
-                GameApplet.field_n.a(var5_ref, (long)var7_ref.hashCode(), 1);
+                GameApplet.field_n.put(var5_ref, (long)var7_ref.hashCode(), 1);
               }
             }
             if (null == var5_ref) {
               var5_ref = new PrimaryContactEntry();
-              GameApplet.field_n.a(var5_ref, (long)var7_ref.hashCode(), 1);
+              GameApplet.field_n.put(var5_ref, (long)var7_ref.hashCode(), 1);
               fieldTemp$1 = stellarshard.field_T;
               stellarshard.field_T = stellarshard.field_T + 1;
               var5_ref.field_ob = fieldTemp$1;
@@ -484,7 +484,7 @@ final class StartupLogoMesh {
             return;
           }
           if (GameApplet.field_k == null) {
-            GameApplet.field_k = new sb(128);
+            GameApplet.field_k = new DualLinkHashTable(128);
             ProxySocketConnector.field_i = 0;
           }
           var3Lifetime1 = var1.readString((byte) 83);
@@ -497,12 +497,12 @@ final class StartupLogoMesh {
           if (var6 == null) {
             var6 = ProgressMessageDialog.a(true, var5);
             if (var6 != null) {
-              GameApplet.field_k.a(var6, (long)Base37LoginCredentials.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), false).hashCode(), 1);
+              GameApplet.field_k.put(var6, (long)Base37LoginCredentials.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), false).hashCode(), 1);
             }
           }
           if (null == var6) {
             var6 = new PrimaryContactEntry();
-            GameApplet.field_k.a(var6, (long)Base37LoginCredentials.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), false).hashCode(), 1);
+            GameApplet.field_k.put(var6, (long)Base37LoginCredentials.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), false).hashCode(), 1);
             fieldTemp$0 = ProxySocketConnector.field_i;
             ProxySocketConnector.field_i = ProxySocketConnector.field_i + 1;
             var6.field_ob = fieldTemp$0;

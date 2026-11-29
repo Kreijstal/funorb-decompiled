@@ -10,7 +10,7 @@ final class t {
     static String field_c;
 
     final static void a(boolean param0) {
-        ih.b((byte) 108);
+        ClientClock.exitFullscreenAndRestoreCanvas((byte) 108);
         if (MenuSelectionState.field_j != null) {
           CheckboxWidget.detachCanvasInputListeners(-26621, MenuSelectionState.field_j);
         }

@@ -25,7 +25,7 @@ abstract class SpriteState extends DualLinkNode {
           if (!sf.b(false)) {
             if (RichTextLayout.field_f != null &&
               RichTextLayout.field_f.focusLost) {
-              ih.b((byte) -25);
+              ClientClock.exitFullscreenAndRestoreCanvas((byte) -25);
               SingleChildWidgetContainer.field_z.showDialog((byte) -111, (UiWidget) (new FullscreenStatusDialog(SingleChildWidgetContainer.field_z, SliderWidget.field_K)));
             }
             return;
@@ -35,7 +35,7 @@ abstract class SpriteState extends DualLinkNode {
             return;
           }
           SingleChildWidgetContainer.field_z.advanceDialogs((byte) -127);
-          while (PcmResampler.c(119)) {
+          while (PcmResampler.pollKeyboardEvent(119)) {
             SingleChildWidgetContainer.field_z.processKeyInput(SectorCacheStore.field_f, AccountRequestState.field_b, true);
           }
           return;

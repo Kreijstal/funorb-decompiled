@@ -120,7 +120,7 @@ abstract class RasterBuffer {
                   ContentTransitionDialog.field_P[var24Lifetime2] = -2147483648;
                 } else {
                   Base37LoginCredentials.field_d[var24Lifetime2] = var22Lifetime2 + var28Lifetime1 / var30Lifetime1;
-                  od.field_s[var24Lifetime2] = var23Lifetime2 + var29Lifetime1 / var30Lifetime1;
+                  QuickChatPhrase.field_s[var24Lifetime2] = var23Lifetime2 + var29Lifetime1 / var30Lifetime1;
                   if (var7_int > var30Lifetime1) {
                     var7_int = var30Lifetime1;
                   }
@@ -131,7 +131,7 @@ abstract class RasterBuffer {
                 }
                 if (param4) {
                   aa.field_c[var24Lifetime2] = var28Lifetime1 >> IndexedSpriteLoader.field_e;
-                  kf.field_b[var24Lifetime2] = var29Lifetime1 >> IndexedSpriteLoader.field_e;
+                  IconCheckboxRenderer.field_b[var24Lifetime2] = var29Lifetime1 >> IndexedSpriteLoader.field_e;
                   MouseHandler.field_b[var24Lifetime2] = var30Lifetime1;
                 }
                 var24Lifetime2++;
@@ -154,7 +154,7 @@ abstract class RasterBuffer {
                   var25Lifetime1Lifetime1 = param0.field_O[var24Lifetime2];
                   var26Lifetime1Lifetime1 = param0.field_B[var24Lifetime2];
                   var27Lifetime1Lifetime1 = param0.field_w[var24Lifetime2];
-                  ih.field_e[var24Lifetime2] = (var19 * var27Lifetime1Lifetime1 + var13 * var25Lifetime1Lifetime1 + var16 * var26Lifetime1Lifetime1 >> 16) + var10;
+                  ClientClock.field_e[var24Lifetime2] = (var19 * var27Lifetime1Lifetime1 + var13 * var25Lifetime1Lifetime1 + var16 * var26Lifetime1Lifetime1 >> 16) + var10;
                   SavedRasterState.field_k[var24Lifetime2] = (var27Lifetime1Lifetime1 * var20 + (var17 * var26Lifetime1Lifetime1 + var25Lifetime1Lifetime1 * var14) >> 16) + var11;
                   wb.field_g[var24Lifetime2] = (var27Lifetime1Lifetime1 * var21 + (var25Lifetime1Lifetime1 * var15 + var26Lifetime1Lifetime1 * var18) >> 16) + var12;
                   var25Lifetime1Lifetime1 = param0.field_A[var24Lifetime2];
@@ -216,7 +216,7 @@ abstract class RasterBuffer {
             stackIn_69_0 = param6 ? 1 : 0;
             break;
           }
-          rh.a(stackIn_69_0 != 0, param0, (byte) -115, var7_int, var8);
+          MeshDepthBuckets.bucketVisibleMeshFacesByDepth(stackIn_69_0 != 0, param0, (byte) -115, var7_int, var8);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

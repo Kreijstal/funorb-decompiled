@@ -13,7 +13,7 @@ final class TooltipState {
     final static String getVisibleTooltip(int param0) {
         if (param0 != -1) {
           TooltipState.getVisibleTooltip(31);
-          if (wk.field_c) {
+          if (QuickChatPhraseLoader.field_c) {
             return null;
           }
           if (BufferedRandomAccessFile.field_g > ArchiveRequest.field_v) {
@@ -24,7 +24,7 @@ final class TooltipState {
           }
           return null;
         }
-        if (wk.field_c) {
+        if (QuickChatPhraseLoader.field_c) {
           return null;
         }
         if (BufferedRandomAccessFile.field_g > ArchiveRequest.field_v) {

@@ -23,7 +23,7 @@ final class AlternateBase37LoginCredentials extends Base37LoginCredentials {
         super(param0, param1);
     }
 
-    final static nj readChatMessagePacket(boolean param0, byte param1) {
+    final static ChatMessage readChatMessagePacket(boolean param0, byte param1) {
         boolean stackIn_3_0 = false;
         int stackIn_9_0 = 0;
         int[] stackIn_23_0 = null;
@@ -35,7 +35,7 @@ final class AlternateBase37LoginCredentials extends Base37LoginCredentials {
         Exception var7 = null;
         int var8 = 0;
         CipheredBitPacketBuffer var9 = null;
-        od var10 = null;
+        QuickChatPhrase var10 = null;
         var8 = stellarshard.field_B;
         var9 = EditableTextField.field_N;
         var3 = var9.readUnsignedByte(4);
@@ -72,12 +72,12 @@ final class AlternateBase37LoginCredentials extends Base37LoginCredentials {
         if (!param0) {
           IntrusiveDequeCursor.field_b = ni.readHuffmanCompressedText(false, 80, var9);
           NanoFrameTimer.field_k = null;
-          return new nj(param0);
+          return new ChatMessage(param0);
         }
         var6 = var9.readUnsignedShort((byte) 62);
         try {
-          var10 = PcmResampler.field_e.a(32767, var6);
-          IntrusiveDequeCursor.field_b = var10.e(0);
+          var10 = PcmResampler.field_e.getQuickChatPhrase(32767, var6);
+          IntrusiveDequeCursor.field_b = var10.formatPhrasePreview(0);
           if (!oe.field_d.equals(ArchiveProvider.field_b)) {
             stackIn_23_0 = var10.field_y;
           } else {
@@ -90,9 +90,9 @@ final class AlternateBase37LoginCredentials extends Base37LoginCredentials {
           GameEntity.reportClientError(-105, "CC1", (Throwable) ((Object) var7));
           NanoFrameTimer.field_k = null;
           IntrusiveDequeCursor.field_b = null;
-          return new nj(param0);
+          return new ChatMessage(param0);
         }
-        return new nj(param0);
+        return new ChatMessage(param0);
     }
 
     static {

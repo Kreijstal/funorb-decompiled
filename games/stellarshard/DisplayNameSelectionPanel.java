@@ -105,7 +105,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         this.field_E.setFieldValidator((byte) -2, new AccountNameAvailabilityValidator(this.field_E));
         this.field_H.field_E = false;
         this.field_H.field_u = (WidgetRenderer) ((Object) new SpriteButtonRenderer());
-        this.field_G.field_u = (WidgetRenderer) ((Object) new ll());
+        this.field_G.field_u = (WidgetRenderer) ((Object) new TextLinkRenderer());
         this.field_E.field_u = (WidgetRenderer) ((Object) new vg(10000536));
         int var3 = 20;
         int var4 = 4;
@@ -208,7 +208,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
               this.submitDisplayName((byte) 120);
             }
           } else {
-            ll.c(32270);
+            TextLinkRenderer.returnToEmptyLoginForm(32270);
           }
           if (!param3) {
             return;

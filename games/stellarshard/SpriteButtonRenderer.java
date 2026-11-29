@@ -46,7 +46,7 @@ final class SpriteButtonRenderer extends DefaultTextWidgetRenderer {
           if (Character.isISOControl(param0)) {
             return false;
           }
-          if (od.isAsciiLetterOrDigit(param0, false)) {
+          if (QuickChatPhrase.isAsciiLetterOrDigit(param0, false)) {
             return true;
           }
           if (param0 != 45 &&
@@ -61,7 +61,7 @@ final class SpriteButtonRenderer extends DefaultTextWidgetRenderer {
         if (Character.isISOControl(param0)) {
           return false;
         }
-        if (od.isAsciiLetterOrDigit(param0, false)) {
+        if (QuickChatPhrase.isAsciiLetterOrDigit(param0, false)) {
           return true;
         }
         if (param0 == 45) {
@@ -116,7 +116,7 @@ final class SpriteButtonRenderer extends DefaultTextWidgetRenderer {
               if (param2 < 0L) {
                 var7Lifetime4 = var9 + "; Discard;";
               } else {
-                var7Lifetime4 = var9 + "; Expires=" + od.formatCookieExpiryDate(10, param2 * 1000L + ih.correctedCurrentTimeMillis((byte) -98)) + "; Max-Age=" + param2;
+                var7Lifetime4 = var9 + "; Expires=" + QuickChatPhrase.formatCookieExpiryDate(10, param2 * 1000L + ClientClock.correctedCurrentTimeMillis((byte) -98)) + "; Max-Age=" + param2;
               }
               if (param1 != 38) {
                 SpriteButtonRenderer.recordCollectedComponent(58, 43);

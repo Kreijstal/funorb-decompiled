@@ -31,7 +31,7 @@ final class BoundedRandomAccessFile {
             field_f = (String[]) null;
           }
           for (var2_int = 0; var2_int < BufferedSocket.field_b; var2_int++) {
-            fj.field_b[param0 + var2_int] = var2_int;
+            ArchiveLoadingProgress.field_b[param0 + var2_int] = var2_int;
           }
           RankingRowSorter.sortRankingRowRange(param0, 1, PendingProgressQuery.field_k, BufferedSocket.field_b + param0, param0 + param0, false, FrameTimingHistory.field_b);
           if (param0 < BufferedSocket.field_b) {

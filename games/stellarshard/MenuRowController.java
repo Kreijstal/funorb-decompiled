@@ -41,7 +41,7 @@ abstract class MenuRowController {
         } else {
           this.activateMenuRow(424, param3);
         }
-        rl.field_b = h.field_b;
+        rl.field_b = LoginCredentialsFactory.field_b;
     }
 
     void drawMenu(byte param0) {

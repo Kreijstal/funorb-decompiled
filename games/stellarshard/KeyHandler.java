@@ -218,7 +218,7 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
               return null;
             }
           }
-          stackIn_13_0 = h.field_a;
+          stackIn_13_0 = LoginCredentialsFactory.field_a;
           return stackIn_13_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

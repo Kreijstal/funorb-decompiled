@@ -94,9 +94,9 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           if (!this.field_P) {
             if (this.field_N) {
               this.field_J.field_x = LoginCredentialKind.field_f;
-              this.field_J.field_u = (WidgetRenderer) ((Object) new ll());
+              this.field_J.field_u = (WidgetRenderer) ((Object) new TextLinkRenderer());
             } else {
-              this.field_J.field_u = (WidgetRenderer) ((Object) new ll());
+              this.field_J.field_u = (WidgetRenderer) ((Object) new TextLinkRenderer());
             }
           } else {
             this.field_J.field_x = AchievementUnlockRequest.field_q;
@@ -393,7 +393,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         if (param0 <= 50) {
           return;
         }
-        if (sg.a((byte) 102) ||
+        if (GameConnectionSetup.isAccountCreationActive((byte) 102) ||
           !(this.field_Q.field_m.length() <= 0) &&
           !(this.field_K.field_m.length() <= 0)) {
           NanoFrameTimer.a(this.field_K.field_m, this.field_Q.field_m, true);

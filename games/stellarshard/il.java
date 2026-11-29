@@ -62,7 +62,7 @@ final class il extends vg {
             return false;
           }
           if (!OverlayUiTheme.field_a) {
-            return !ih.b(12871) ? true : false;
+            return !ClientClock.isGameSessionConnected(12871) ? true : false;
           }
           return false;
         }
@@ -70,7 +70,7 @@ final class il extends vg {
           return false;
         }
         if (!OverlayUiTheme.field_a) {
-          return !ih.b(12871) ? true : false;
+          return !ClientClock.isGameSessionConnected(12871) ? true : false;
         }
         return false;
     }

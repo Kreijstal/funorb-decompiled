@@ -44,10 +44,10 @@ final class DiskCacheWorker implements Runnable {
     final static void a(int param0) {
         if (param0 != 3) {
           field_f = 37;
-          rh.a(4, (byte) -72);
+          MeshDepthBuckets.setPendingAccountDialogAction(4, (byte) -72);
           return;
         }
-        rh.a(4, (byte) -72);
+        MeshDepthBuckets.setPendingAccountDialogAction(4, (byte) -72);
     }
 
     final DiskArchiveRequest requestWrite(SectorCacheStore param0, int param1, int param2, byte[] param3) {

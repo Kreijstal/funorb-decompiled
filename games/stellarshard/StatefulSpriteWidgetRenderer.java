@@ -117,31 +117,31 @@ final class StatefulSpriteWidgetRenderer extends DefaultTextWidgetRenderer {
         if (param1 < 124) {
           field_q = (String) null;
         }
-        kc.field_b = 0;
+        MembershipScreenshotPreview.field_b = 0;
         k.field_b = null;
         DraggableWidgetContainer.field_A = null;
-        var2 = ll.field_b;
-        ll.field_b = l.field_b;
-        od.field_v.field_i = od.field_v.field_i + 1;
+        var2 = TextLinkRenderer.field_b;
+        TextLinkRenderer.field_b = l.field_b;
+        QuickChatPhrase.field_v.field_i = QuickChatPhrase.field_v.field_i + 1;
         if (param0 == 51) {
-          od.field_v.field_g = 2;
+          QuickChatPhrase.field_v.field_g = 2;
         } else {
           if (param0 != 50) {
-            od.field_v.field_g = 1;
+            QuickChatPhrase.field_v.field_g = 1;
           } else {
-            od.field_v.field_g = 5;
+            QuickChatPhrase.field_v.field_g = 5;
           }
         }
         l.field_b = var2;
-        if (od.field_v.field_i >= 2 &&
+        if (QuickChatPhrase.field_v.field_i >= 2 &&
           51 == param0) {
           return 2;
         }
-        if (2 <= od.field_v.field_i &&
+        if (2 <= QuickChatPhrase.field_v.field_i &&
           param0 == 50) {
           return 5;
         }
-        if (od.field_v.field_i >= 4) {
+        if (QuickChatPhrase.field_v.field_i >= 4) {
           return 1;
         }
         return -1;

@@ -169,9 +169,9 @@ final class WidgetThemeAndTooltipStyle {
           SecondaryNodeQueue.field_f.setValidationResponse(false, true);
           BufferedSocket.a(param0, param2, param1, (byte) -108);
           int var5_int = 37 % ((param4 + 36) / 42);
-          pe.b(4);
-          DiskArchiveRequest.field_E = ok.field_a;
-          IndexedSpriteState.field_l = ok.field_a;
+          LoginInterfaceSupport.initializeLoginInterface(4);
+          DiskArchiveRequest.field_E = AccountFlowDefaults.field_a;
+          IndexedSpriteState.field_l = AccountFlowDefaults.field_a;
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "hc.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }

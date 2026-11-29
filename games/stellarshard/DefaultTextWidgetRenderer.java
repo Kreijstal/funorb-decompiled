@@ -219,14 +219,14 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         return this.field_a.field_N + this.field_a.field_r;
     }
 
-    final static boolean b(int param0) {
+    final static boolean startReconnectWindow(int param0) {
         ResourceArchive.field_c = true;
         if (param0 == -4) {
-          vc.field_a = 15000L + ih.correctedCurrentTimeMillis((byte) -98);
+          ArchiveLoadStep.field_a = 15000L + ClientClock.correctedCurrentTimeMillis((byte) -98);
           return RankingRequestState.field_d == 11 ? true : false;
         }
         field_l = (String) null;
-        vc.field_a = 15000L + ih.correctedCurrentTimeMillis((byte) -98);
+        ArchiveLoadStep.field_a = 15000L + ClientClock.correctedCurrentTimeMillis((byte) -98);
         return RankingRequestState.field_d == 11 ? true : false;
     }
 
@@ -469,8 +469,8 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           int var3 = 0;
           var3 = stellarshard.field_B;
           try {
-            if (od.field_v != null) {
-              od.field_v.close((byte) 112);
+            if (QuickChatPhrase.field_v != null) {
+              QuickChatPhrase.field_v.close((byte) 112);
             }
             if (MenuRowController.field_k != null) {
               MenuRowController.field_k.shutdown((byte) -103);
@@ -722,7 +722,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         Object var1 = null;
         SavedRasterState var1_refLifetime1;
         if (param0 != -58) {
-          DefaultTextWidgetRenderer.b(46);
+          DefaultTextWidgetRenderer.startReconnectWindow(46);
           var1_ref = (SavedRasterState) (HuffmanTextDecoder.field_g.removeLast((byte) -111));
           if (var1_ref == null) {
             throw new IllegalStateException();

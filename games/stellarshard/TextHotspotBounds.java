@@ -263,7 +263,7 @@ final class TextHotspotBounds extends IntrusiveNode {
               RichTextLayout.field_u[var18] = RichTextLayout.field_u[var18] + bi.field_s[var15][var18];
             }
             RasterBuffer.a(var17, (byte) -116, RichTextLayout.field_u, true, false, GzipDecompressor.field_a, false);
-            kf.a(-62, var8Lifetime1, var13Lifetime1, var7Lifetime1, var12Lifetime1, var14, var17, var9Lifetime1);
+            IconCheckboxRenderer.drawLitStartupMeshFaces(-62, var8Lifetime1, var13Lifetime1, var7Lifetime1, var12Lifetime1, var14, var17, var9Lifetime1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -133,7 +133,7 @@ final class ViewportSizingController {
           }
         }
         if (this.field_j == TextFieldValidator.field_j &&
-          this.field_r == td.field_d) {
+          this.field_r == AccountDialogInput.field_d) {
           return;
         }
         this.field_q.resizeViewport((byte) 71, this.field_r, this.field_j);
@@ -167,7 +167,7 @@ final class ViewportSizingController {
         }
         if (!(this.field_n > 0.0f)) {
           if (TextFieldValidator.field_j != var2 ||
-            var3 != td.field_d) {
+            var3 != AccountDialogInput.field_d) {
             this.field_q.resizeViewport((byte) 71, var3, var2);
           }
           if (param0 != -15) {
@@ -189,7 +189,7 @@ final class ViewportSizingController {
         if (TextFieldValidator.field_j != var2) {
           this.field_q.resizeViewport((byte) 71, var3, var2);
         } else {
-          if (var3 != td.field_d) {
+          if (var3 != AccountDialogInput.field_d) {
             this.field_q.resizeViewport((byte) 71, var3, var2);
           }
         }

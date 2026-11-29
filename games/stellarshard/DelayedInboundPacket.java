@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class DelayedInboundPacket extends IntrusiveNode {
-    static fj field_n;
+    static ArchiveLoadingProgress field_n;
     static PlatformTaskDispatcher field_p;
     long field_m;
     byte[] field_l;
@@ -33,13 +33,13 @@ final class DelayedInboundPacket extends IntrusiveNode {
         mc.field_c.pollArchiveSources((byte) -123);
         if (param0 != 0) {
           field_p = (PlatformTaskDispatcher) null;
-          if (!od.field_v.pollNetwork(26348)) {
-            return vc.a((byte) 35);
+          if (!QuickChatPhrase.field_v.pollNetwork(26348)) {
+            return ArchiveLoadStep.pollArchiveConnectionHandshake((byte) 35);
           }
           return 0;
         }
-        if (!od.field_v.pollNetwork(26348)) {
-          return vc.a((byte) 35);
+        if (!QuickChatPhrase.field_v.pollNetwork(26348)) {
+          return ArchiveLoadStep.pollArchiveConnectionHandshake((byte) 35);
         }
         return 0;
     }

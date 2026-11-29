@@ -208,9 +208,9 @@ class UiWidget extends IntrusiveNode {
             this.updatePointer(param2, false, param3, this);
             var5 = this.isFocused(0) ? 1 : 0;
             if (param0) {
-              if (ke.field_b != 0 &&
+              if (SessionDisplaySettings.field_b != 0 &&
                 var5 != 0) {
-                this.handleWheel(param2, KeyHandler.field_a, this, ni.field_e, 63, ke.field_b, param3);
+                this.handleWheel(param2, KeyHandler.field_a, this, ni.field_e, 63, SessionDisplaySettings.field_b, param3);
                 if (gh.field_c != 0) {
                   if (this.pointerPressed(this, FullscreenNoticeType.field_b, gh.field_c, oc.field_e, param3, (byte) 88, param2)) {
                     param0 = false;
@@ -357,7 +357,7 @@ class UiWidget extends IntrusiveNode {
           this.updatePointer(param2, false, param3, this);
           var5 = this.isFocused(0) ? 1 : 0;
           if (param0) {
-            if (ke.field_b == 0) {
+            if (SessionDisplaySettings.field_b == 0) {
               if (gh.field_c != 0) {
                 if (!this.pointerPressed(this, FullscreenNoticeType.field_b, gh.field_c, oc.field_e, param3, (byte) 88, param2)) {
                   if (var5 != 0) {
@@ -431,7 +431,7 @@ class UiWidget extends IntrusiveNode {
               TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
               return param0;
             }
-            this.handleWheel(param2, KeyHandler.field_a, this, ni.field_e, 63, ke.field_b, param3);
+            this.handleWheel(param2, KeyHandler.field_a, this, ni.field_e, 63, SessionDisplaySettings.field_b, param3);
             if (gh.field_c != 0) {
               if (this.pointerPressed(this, FullscreenNoticeType.field_b, gh.field_c, oc.field_e, param3, (byte) 88, param2)) {
                 param0 = false;
@@ -719,7 +719,7 @@ class UiWidget extends IntrusiveNode {
         if (var5 == null) {
           return;
         }
-        StartupLogoMesh.field_i.drawTooltip(var5, h.field_c, LoginIdentifier.field_f, (byte) 127);
+        StartupLogoMesh.field_i.drawTooltip(var5, LoginCredentialsFactory.field_c, LoginIdentifier.field_f, (byte) 127);
     }
 
     StringBuilder appendDebugTree(int param0, boolean param1, StringBuilder param2, Hashtable param3) {
@@ -908,17 +908,17 @@ class UiWidget extends IntrusiveNode {
             }
             if (null == wb.field_e) {
               wb.field_e = new int[param1 * 2];
-              if (null == vc.field_f ||
-                !(param1 <= vc.field_f.length)) {
-                vc.field_f = new int[param1 * 2];
+              if (null == ArchiveLoadStep.field_f ||
+                !(param1 <= ArchiveLoadStep.field_f.length)) {
+                ArchiveLoadStep.field_f = new int[param1 * 2];
               }
               if (null == ArchiveSourceManager.field_h ||
                 !(param1 <= ArchiveSourceManager.field_h.length)) {
                 ArchiveSourceManager.field_h = new int[param1 * 2];
               }
-              if (fj.field_b == null ||
-                !(fj.field_b.length >= param1 + param2)) {
-                fj.field_b = new int[2 * (param1 + param2)];
+              if (ArchiveLoadingProgress.field_b == null ||
+                !(ArchiveLoadingProgress.field_b.length >= param1 + param2)) {
+                ArchiveLoadingProgress.field_b = new int[2 * (param1 + param2)];
               }
               if (null == ProjectileAndImpactEffect.field_s ||
                 !(param1 <= ProjectileAndImpactEffect.field_s.length)) {
@@ -926,17 +926,17 @@ class UiWidget extends IntrusiveNode {
               }
             } else {
               if (param1 <= wb.field_e.length) {
-                if (null == vc.field_f ||
-                  !(param1 <= vc.field_f.length)) {
-                  vc.field_f = new int[param1 * 2];
+                if (null == ArchiveLoadStep.field_f ||
+                  !(param1 <= ArchiveLoadStep.field_f.length)) {
+                  ArchiveLoadStep.field_f = new int[param1 * 2];
                 }
                 if (null == ArchiveSourceManager.field_h ||
                   !(param1 <= ArchiveSourceManager.field_h.length)) {
                   ArchiveSourceManager.field_h = new int[param1 * 2];
                 }
-                if (fj.field_b == null ||
-                  !(fj.field_b.length >= param1 + param2)) {
-                  fj.field_b = new int[2 * (param1 + param2)];
+                if (ArchiveLoadingProgress.field_b == null ||
+                  !(ArchiveLoadingProgress.field_b.length >= param1 + param2)) {
+                  ArchiveLoadingProgress.field_b = new int[2 * (param1 + param2)];
                 }
                 if (null == ProjectileAndImpactEffect.field_s ||
                   !(param1 <= ProjectileAndImpactEffect.field_s.length)) {
@@ -944,17 +944,17 @@ class UiWidget extends IntrusiveNode {
                 }
               } else {
                 wb.field_e = new int[param1 * 2];
-                if (null == vc.field_f ||
-                  !(param1 <= vc.field_f.length)) {
-                  vc.field_f = new int[param1 * 2];
+                if (null == ArchiveLoadStep.field_f ||
+                  !(param1 <= ArchiveLoadStep.field_f.length)) {
+                  ArchiveLoadStep.field_f = new int[param1 * 2];
                 }
                 if (null == ArchiveSourceManager.field_h ||
                   !(param1 <= ArchiveSourceManager.field_h.length)) {
                   ArchiveSourceManager.field_h = new int[param1 * 2];
                 }
-                if (fj.field_b == null ||
-                  !(fj.field_b.length >= param1 + param2)) {
-                  fj.field_b = new int[2 * (param1 + param2)];
+                if (ArchiveLoadingProgress.field_b == null ||
+                  !(ArchiveLoadingProgress.field_b.length >= param1 + param2)) {
+                  ArchiveLoadingProgress.field_b = new int[2 * (param1 + param2)];
                 }
                 if (null == ProjectileAndImpactEffect.field_s ||
                   !(param1 <= ProjectileAndImpactEffect.field_s.length)) {
@@ -972,17 +972,17 @@ class UiWidget extends IntrusiveNode {
                 !(param1 <= wb.field_e.length)) {
                 wb.field_e = new int[param1 * 2];
               }
-              if (null == vc.field_f ||
-                !(param1 <= vc.field_f.length)) {
-                vc.field_f = new int[param1 * 2];
+              if (null == ArchiveLoadStep.field_f ||
+                !(param1 <= ArchiveLoadStep.field_f.length)) {
+                ArchiveLoadStep.field_f = new int[param1 * 2];
               }
               if (null == ArchiveSourceManager.field_h ||
                 !(param1 <= ArchiveSourceManager.field_h.length)) {
                 ArchiveSourceManager.field_h = new int[param1 * 2];
               }
-              if (fj.field_b == null ||
-                !(fj.field_b.length >= param1 + param2)) {
-                fj.field_b = new int[2 * (param1 + param2)];
+              if (ArchiveLoadingProgress.field_b == null ||
+                !(ArchiveLoadingProgress.field_b.length >= param1 + param2)) {
+                ArchiveLoadingProgress.field_b = new int[2 * (param1 + param2)];
               }
               if (null == ProjectileAndImpactEffect.field_s ||
                 !(param1 <= ProjectileAndImpactEffect.field_s.length)) {
@@ -996,17 +996,17 @@ class UiWidget extends IntrusiveNode {
               }
               if (null == wb.field_e) {
                 wb.field_e = new int[param1 * 2];
-                if (null == vc.field_f ||
-                  !(param1 <= vc.field_f.length)) {
-                  vc.field_f = new int[param1 * 2];
+                if (null == ArchiveLoadStep.field_f ||
+                  !(param1 <= ArchiveLoadStep.field_f.length)) {
+                  ArchiveLoadStep.field_f = new int[param1 * 2];
                 }
                 if (null == ArchiveSourceManager.field_h ||
                   !(param1 <= ArchiveSourceManager.field_h.length)) {
                   ArchiveSourceManager.field_h = new int[param1 * 2];
                 }
-                if (fj.field_b == null ||
-                  !(fj.field_b.length >= param1 + param2)) {
-                  fj.field_b = new int[2 * (param1 + param2)];
+                if (ArchiveLoadingProgress.field_b == null ||
+                  !(ArchiveLoadingProgress.field_b.length >= param1 + param2)) {
+                  ArchiveLoadingProgress.field_b = new int[2 * (param1 + param2)];
                 }
                 if (null == ProjectileAndImpactEffect.field_s ||
                   !(param1 <= ProjectileAndImpactEffect.field_s.length)) {
@@ -1014,17 +1014,17 @@ class UiWidget extends IntrusiveNode {
                 }
               } else {
                 if (param1 <= wb.field_e.length) {
-                  if (null == vc.field_f ||
-                    !(param1 <= vc.field_f.length)) {
-                    vc.field_f = new int[param1 * 2];
+                  if (null == ArchiveLoadStep.field_f ||
+                    !(param1 <= ArchiveLoadStep.field_f.length)) {
+                    ArchiveLoadStep.field_f = new int[param1 * 2];
                   }
                   if (null == ArchiveSourceManager.field_h ||
                     !(param1 <= ArchiveSourceManager.field_h.length)) {
                     ArchiveSourceManager.field_h = new int[param1 * 2];
                   }
-                  if (fj.field_b == null ||
-                    !(fj.field_b.length >= param1 + param2)) {
-                    fj.field_b = new int[2 * (param1 + param2)];
+                  if (ArchiveLoadingProgress.field_b == null ||
+                    !(ArchiveLoadingProgress.field_b.length >= param1 + param2)) {
+                    ArchiveLoadingProgress.field_b = new int[2 * (param1 + param2)];
                   }
                   if (null == ProjectileAndImpactEffect.field_s ||
                     !(param1 <= ProjectileAndImpactEffect.field_s.length)) {
@@ -1032,17 +1032,17 @@ class UiWidget extends IntrusiveNode {
                   }
                 } else {
                   wb.field_e = new int[param1 * 2];
-                  if (null == vc.field_f ||
-                    !(param1 <= vc.field_f.length)) {
-                    vc.field_f = new int[param1 * 2];
+                  if (null == ArchiveLoadStep.field_f ||
+                    !(param1 <= ArchiveLoadStep.field_f.length)) {
+                    ArchiveLoadStep.field_f = new int[param1 * 2];
                   }
                   if (null == ArchiveSourceManager.field_h ||
                     !(param1 <= ArchiveSourceManager.field_h.length)) {
                     ArchiveSourceManager.field_h = new int[param1 * 2];
                   }
-                  if (fj.field_b == null ||
-                    !(fj.field_b.length >= param1 + param2)) {
-                    fj.field_b = new int[2 * (param1 + param2)];
+                  if (ArchiveLoadingProgress.field_b == null ||
+                    !(ArchiveLoadingProgress.field_b.length >= param1 + param2)) {
+                    ArchiveLoadingProgress.field_b = new int[2 * (param1 + param2)];
                   }
                   if (null == ProjectileAndImpactEffect.field_s ||
                     !(param1 <= ProjectileAndImpactEffect.field_s.length)) {
@@ -1075,17 +1075,17 @@ class UiWidget extends IntrusiveNode {
           !(param1 <= wb.field_e.length)) {
           wb.field_e = new int[param1 * 2];
         }
-        if (null == vc.field_f ||
-          !(param1 <= vc.field_f.length)) {
-          vc.field_f = new int[param1 * 2];
+        if (null == ArchiveLoadStep.field_f ||
+          !(param1 <= ArchiveLoadStep.field_f.length)) {
+          ArchiveLoadStep.field_f = new int[param1 * 2];
         }
         if (null == ArchiveSourceManager.field_h ||
           !(param1 <= ArchiveSourceManager.field_h.length)) {
           ArchiveSourceManager.field_h = new int[param1 * 2];
         }
-        if (fj.field_b == null ||
-          !(fj.field_b.length >= param1 + param2)) {
-          fj.field_b = new int[2 * (param1 + param2)];
+        if (ArchiveLoadingProgress.field_b == null ||
+          !(ArchiveLoadingProgress.field_b.length >= param1 + param2)) {
+          ArchiveLoadingProgress.field_b = new int[2 * (param1 + param2)];
         }
         if (null == ProjectileAndImpactEffect.field_s ||
           !(param1 <= ProjectileAndImpactEffect.field_s.length)) {

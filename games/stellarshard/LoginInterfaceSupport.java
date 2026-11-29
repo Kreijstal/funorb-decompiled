@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pe {
+final class LoginInterfaceSupport {
     static String field_b;
     static BitmapFont field_c;
     static String field_a;
 
-    final static void b(int param0) {
+    final static void initializeLoginInterface(int param0) {
         StartupLogoMesh.field_i = nk.a(-20);
         IsaacRandom.field_d = new ModalDialogHost();
         LoginHandshakeStage.showLoginPanel(true, true, param0);
     }
 
-    final static void c(int param0) {
+    final static void handleRankingAcknowledgement(int param0) {
         PendingRankingRequest var1 = (PendingRankingRequest) (ByteStorage.field_c.beginForward(-103));
         if (var1 == null) {
           IntrusiveDeque.c(-2290);

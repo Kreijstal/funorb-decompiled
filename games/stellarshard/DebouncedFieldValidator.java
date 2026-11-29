@@ -14,7 +14,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (param0 != -28036) {
           return (OverlayUiTheme) null;
         }
-        if (350L + this.field_c <= ih.correctedCurrentTimeMillis((byte) -98)) {
+        if (350L + this.field_c <= ClientClock.correctedCurrentTimeMillis((byte) -98)) {
           return this.evaluateValidationStatus((byte) -119);
         }
         return HighscoreResponseHandler.field_c;
@@ -36,7 +36,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     abstract OverlayUiTheme evaluateValidationStatus(byte param0);
 
     public final void recordInputChange(int param0) {
-        this.field_c = ih.correctedCurrentTimeMillis((byte) -98);
+        this.field_c = ClientClock.correctedCurrentTimeMillis((byte) -98);
         if (param0 >= -81) {
           this.getValidationMessage(-83);
         }
@@ -47,9 +47,9 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         String var8 = null;
         int var9 = stellarshard.field_B;
         param6 += 24;
-        int var7_int = 48 + l.field_f.stringWidth(gf.field_b) + nj.field_f[param1];
-        if (!(l.field_f.stringWidth(param0) <= -nj.field_f[param1] + (var7_int - 48))) {
-          var7_int = 48 + (l.field_f.stringWidth(param0) + nj.field_f[param1]);
+        int var7_int = 48 + l.field_f.stringWidth(gf.field_b) + ChatMessage.field_f[param1];
+        if (!(l.field_f.stringWidth(param0) <= -ChatMessage.field_f[param1] + (var7_int - 48))) {
+          var7_int = 48 + (l.field_f.stringWidth(param0) + ChatMessage.field_f[param1]);
         }
         AchievementNotification.field_n[0].draw(param4 - var7_int / 2, -(AchievementNotification.field_n[0].field_x / 2) + (2 + param6) + (-(l.field_f.field_N / 2) + 2));
         SoftwareRasterizer.setClip(-(var7_int / 2) + (param4 + AchievementNotification.field_n[0].field_w), 0, -AchievementNotification.field_n[2].field_w + param4 + var7_int / 2, 480);
@@ -58,11 +58,11 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
         SoftwareRasterizer.resetClip();
         AchievementNotification.field_n[2].draw(-AchievementNotification.field_n[2].field_w + (param4 + var7_int / 2), 2 + (param6 - (-2 + l.field_f.field_N / 2)) - AchievementNotification.field_n[0].field_x / 2);
-        if (!(nj.field_f[param1] <= 0)) {
-          SoftwareRasterizer.addRadialGlow(param4 - (var7_int / 2 - 12) << 4, param6 + 2 - (l.field_f.field_N / 2 - 2) << 4, 512, nj.field_f[param1] * 4, ModalDialogHost.field_I);
-          SoftwareRasterizer.addRadialGlow(-14 + (var7_int / 2 + param4) << 4, -(l.field_f.field_N / 2) + 2 + param6 + 2 << 4, 512, nj.field_f[param1] * 4, ModalDialogHost.field_I);
-          SoftwareRasterizer.addRadialGlow(param4 - (var7_int / 2 - 12) << 4, -(l.field_f.field_N / 2) + (2 + param6 + 2) << 4, 256, nj.field_f[param1] * 2, ModalDialogHost.field_B);
-          SoftwareRasterizer.addRadialGlow(-14 + (var7_int / 2 + param4) << 4, 2 - l.field_f.field_N / 2 + (2 + param6) << 4, 256, nj.field_f[param1] * 2, ModalDialogHost.field_B);
+        if (!(ChatMessage.field_f[param1] <= 0)) {
+          SoftwareRasterizer.addRadialGlow(param4 - (var7_int / 2 - 12) << 4, param6 + 2 - (l.field_f.field_N / 2 - 2) << 4, 512, ChatMessage.field_f[param1] * 4, ModalDialogHost.field_I);
+          SoftwareRasterizer.addRadialGlow(-14 + (var7_int / 2 + param4) << 4, -(l.field_f.field_N / 2) + 2 + param6 + 2 << 4, 512, ChatMessage.field_f[param1] * 4, ModalDialogHost.field_I);
+          SoftwareRasterizer.addRadialGlow(param4 - (var7_int / 2 - 12) << 4, -(l.field_f.field_N / 2) + (2 + param6 + 2) << 4, 256, ChatMessage.field_f[param1] * 2, ModalDialogHost.field_B);
+          SoftwareRasterizer.addRadialGlow(-14 + (var7_int / 2 + param4) << 4, 2 - l.field_f.field_N / 2 + (2 + param6) << 4, 256, ChatMessage.field_f[param1] * 2, ModalDialogHost.field_B);
         }
         if (param3) {
           return;
@@ -85,7 +85,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           if (this.hasMissingInput((byte) 79)) {
             return null;
           }
-          if (ih.correctedCurrentTimeMillis((byte) -98) >= (this.field_c + 350L)) {
+          if (ClientClock.correctedCurrentTimeMillis((byte) -98) >= (this.field_c + 350L)) {
             return this.evaluateValidationMessage((byte) 36);
           }
           return null;
@@ -93,7 +93,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput((byte) 79)) {
           return null;
         }
-        if (ih.correctedCurrentTimeMillis((byte) -98) >= (this.field_c + 350L)) {
+        if (ClientClock.correctedCurrentTimeMillis((byte) -98) >= (this.field_c + 350L)) {
           return this.evaluateValidationMessage((byte) 36);
         }
         return null;

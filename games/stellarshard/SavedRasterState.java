@@ -21,18 +21,18 @@ final class SavedRasterState extends IntrusiveNode {
         int[] var5 = null;
         int var6 = 0;
         int var7 = stellarshard.field_B;
-        Sprite[] var1 = new Sprite[sb.field_b];
+        Sprite[] var1 = new Sprite[DualLinkHashTable.field_b];
         if (param0) {
           return (Sprite[]) null;
         }
-        for (var2 = 0; sb.field_b > var2; var2++) {
-          var3 = vc.field_b[var2] * ih.field_d[var2];
-          var4 = ih.field_b[var2];
+        for (var2 = 0; DualLinkHashTable.field_b > var2; var2++) {
+          var3 = ArchiveLoadStep.field_b[var2] * ClientClock.field_d[var2];
+          var4 = ClientClock.field_b[var2];
           var5 = new int[var3];
           for (var6 = 0; var6 < var3; var6++) {
             var5[var6] = ObjectCacheEntry.field_w[DirectByteStorage.bitwiseAnd((int) var4[var6], 255)];
           }
-          var1[var2] = new Sprite(StripedProgressWidget.field_G, wd.field_b, ArchiveGroupLoadingStatus.field_c[var2], RasterBuffer.field_c[var2], vc.field_b[var2], ih.field_d[var2], var5);
+          var1[var2] = new Sprite(StripedProgressWidget.field_G, wd.field_b, ArchiveGroupLoadingStatus.field_c[var2], RasterBuffer.field_c[var2], ArchiveLoadStep.field_b[var2], ClientClock.field_d[var2], var5);
         }
         ResizableModalDialog.f((byte) -45);
         return var1;
@@ -51,7 +51,7 @@ final class SavedRasterState extends IntrusiveNode {
         if (65536L > (long)param1) {
           if (256L > (long)param1) {
             if (param1 >= 0) {
-              return ih.field_c[param1] >> 12;
+              return ClientClock.field_c[param1] >> 12;
             }
             if (param0 > -109) {
               SavedRasterState.containsPointInRectangle(-41, 68, -104, (byte) 100, -86, 92, 34);
@@ -60,37 +60,37 @@ final class SavedRasterState extends IntrusiveNode {
           }
           if ((long)param1 >= 4096L) {
             if ((long)param1 >= 16384L) {
-              return ih.field_c[param1 >> 8] >> 8;
+              return ClientClock.field_c[param1 >> 8] >> 8;
             }
-            return ih.field_c[param1 >> 6] >> 9;
+            return ClientClock.field_c[param1 >> 6] >> 9;
           }
           if ((long)param1 < 1024L) {
-            return ih.field_c[param1 >> 2] >> 11;
+            return ClientClock.field_c[param1 >> 2] >> 11;
           }
-          return ih.field_c[param1 >> 4] >> 10;
+          return ClientClock.field_c[param1 >> 4] >> 10;
         }
         if (16777216L <= (long)param1) {
           if (268435456L <= (long)param1) {
             if ((long)param1 >= 1073741824L) {
-              return ih.field_c[param1 >> 24];
+              return ClientClock.field_c[param1 >> 24];
             }
-            return ih.field_c[param1 >> 22] >> 1;
+            return ClientClock.field_c[param1 >> 22] >> 1;
           }
           if ((long)param1 >= 67108864L) {
-            return ih.field_c[param1 >> 20] >> 2;
+            return ClientClock.field_c[param1 >> 20] >> 2;
           }
-          return ih.field_c[param1 >> 18] >> 3;
+          return ClientClock.field_c[param1 >> 18] >> 3;
         }
         if ((long)param1 < 1048576L) {
           if ((long)param1 >= 262144L) {
-            return ih.field_c[param1 >> 12] >> 6;
+            return ClientClock.field_c[param1 >> 12] >> 6;
           }
-          return ih.field_c[param1 >> 10] >> 7;
+          return ClientClock.field_c[param1 >> 10] >> 7;
         }
         if (4194304L > (long)param1) {
-          return ih.field_c[param1 >> 14] >> 5;
+          return ClientClock.field_c[param1 >> 14] >> 5;
         }
-        return ih.field_c[param1 >> 16] >> 4;
+        return ClientClock.field_c[param1 >> 16] >> 4;
     }
 
     final void captureRasterState(int param0, int param1, int param2, int param3, int[] param4, int param5, int param6, int param7) {

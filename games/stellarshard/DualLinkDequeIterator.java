@@ -115,7 +115,7 @@ final class DualLinkDequeIterator implements Iterator {
           if (Character.isISOControl(param1)) {
             return false;
           }
-          if (od.isAsciiLetterOrDigit(param1, false)) {
+          if (QuickChatPhrase.isAsciiLetterOrDigit(param1, false)) {
             return true;
           }
           var10 = Base37LoginCredentials.field_e;

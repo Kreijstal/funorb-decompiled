@@ -10,7 +10,7 @@ final class PcmResampler {
     private int[][] field_i;
     static String field_f;
     static Sprite[] field_a;
-    static wk field_e;
+    static QuickChatPhraseLoader field_e;
     private int field_c;
     private int field_b;
 
@@ -27,10 +27,10 @@ final class PcmResampler {
         if (!param0) {
           return;
         }
-        rh.a(4, (byte) -72);
+        MeshDepthBuckets.setPendingAccountDialogAction(4, (byte) -72);
     }
 
-    final static boolean c(int param0) {
+    final static boolean pollKeyboardEvent(int param0) {
         Object var1 = null;
         Object var1_ref = null;
         Throwable var2 = null;
@@ -41,7 +41,7 @@ final class PcmResampler {
         }
         var1_ref = SessionInputState.field_e;
         synchronized (var1_ref) {
-          if (FullscreenNoticeType.field_a == q.field_c) {
+          if (FullscreenNoticeType.field_a == MembershipPreviewState.field_c) {
             return false;
           }
           SectorCacheStore.field_f = sf.field_d[FullscreenNoticeType.field_a];

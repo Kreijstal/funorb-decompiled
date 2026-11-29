@@ -54,8 +54,8 @@ final class StrongObjectCacheEntry extends ObjectCacheEntry {
         if (param0 != -111) {
           return;
         }
-        wk.field_c = false;
-        h.field_c = -1;
+        QuickChatPhraseLoader.field_c = false;
+        LoginCredentialsFactory.field_c = -1;
         LoginIdentifier.field_f = -1;
         PendingRankingTableRequest.field_m = null;
         ArchiveRequest.field_v = 0;

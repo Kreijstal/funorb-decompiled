@@ -118,11 +118,11 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             }
           }
           DualLinkDequeIterator.field_i = false;
-          ll.a(16);
+          TextLinkRenderer.resetTitleAnimation(16);
           StripedProgressWidget.field_H = 0;
           var2_int = -73 % ((param0 - 31) / 34);
           if (MouseWheelInput.field_e) {
-            ll.field_c.playSample(sb.field_e[19], 100, SessionInputState.field_h * 2);
+            TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[19], 100, SessionInputState.field_h * 2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -141,7 +141,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             0.004 > Math.random()) {
             var2_int = (int)(9.0 * Math.random()) + 42;
             if (MouseWheelInput.field_e) {
-              ll.field_c.playSample(sb.field_e[var2_int], 50 + (int)(Math.random() * 50.0), 2 * SessionInputState.field_h);
+              TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[var2_int], 50 + (int)(Math.random() * 50.0), 2 * SessionInputState.field_h);
             }
           }
           if (param0 != 50) {
@@ -241,9 +241,9 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               }
               var27 = 0;
               while (var27 < 25) {
-                var28_double = nj.field_l[var27] * (double)this.field_P[var25] + ((double)this.field_P[var24] * nj.field_e[var27] + (double)this.field_P[var23] * nj.field_b[var27]) + (double)this.field_P[var26] * nj.field_h[var27];
-                var30_double = nj.field_h[var27] * (double)this.field_N[var26] + (nj.field_b[var27] * (double)this.field_N[var23] + (double)this.field_N[var24] * nj.field_e[var27] + nj.field_l[var27] * (double)this.field_N[var25]);
-                var32_double = nj.field_l[var27] * (double)this.field_S[var25] + (nj.field_e[var27] * (double)this.field_S[var24] + nj.field_b[var27] * (double)this.field_S[var23]) + nj.field_h[var27] * (double)this.field_S[var26];
+                var28_double = ChatMessage.field_l[var27] * (double)this.field_P[var25] + ((double)this.field_P[var24] * ChatMessage.field_e[var27] + (double)this.field_P[var23] * ChatMessage.field_b[var27]) + (double)this.field_P[var26] * ChatMessage.field_h[var27];
+                var30_double = ChatMessage.field_h[var27] * (double)this.field_N[var26] + (ChatMessage.field_b[var27] * (double)this.field_N[var23] + (double)this.field_N[var24] * ChatMessage.field_e[var27] + ChatMessage.field_l[var27] * (double)this.field_N[var25]);
+                var32_double = ChatMessage.field_l[var27] * (double)this.field_S[var25] + (ChatMessage.field_e[var27] * (double)this.field_S[var24] + ChatMessage.field_b[var27] * (double)this.field_S[var23]) + ChatMessage.field_h[var27] * (double)this.field_S[var26];
                 var34 = 384.0 / Math.sqrt(var32_double * var32_double + (var28_double * var28_double + var30_double * var30_double));
                 var36 = var34 * var28_double;
                 var38 = var34 * var30_double;
@@ -330,7 +330,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           }
           if (DualLinkDequeIterator.field_e != null &&
             DualLinkDequeIterator.field_e.focusLost) {
-            ke.a(4);
+            SessionDisplaySettings.refreshActiveSessionMenu(4);
             CheckboxWidget.detachCanvasInputListeners(-26621, DualLinkDequeIterator.field_e);
             DualLinkDequeIterator.field_e.exitFullscreen(DebouncedFieldValidator.field_d, -57);
             MenuSelectionState.field_j.requestFocus();
@@ -390,7 +390,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               }
               if (decompiledFrameRemainder0) {
                 if (!PrimaryContactEntry.isSessionMenuActive((byte) -21)) {
-                  if (wk.a(113)) {
+                  if (QuickChatPhraseLoader.checkGameReconnectWindow(113)) {
                     stackIn_81_1 = 0;
                     stackIn_82_2 = (null != DualLinkDequeIterator.field_e);
                     var2_int = AlphaWidgetContainer.a((NetworkGameClient) (this), stackIn_81_1, stackIn_82_2);
@@ -540,10 +540,10 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           do {
             if (!(var5 < HighscoreResponseHandler.field_e.length)) {
               this.field_H = new Quaternion();
-              sg.field_a.setAxisAngle(1.0, 0.0, 0.0, (byte) -20, 1.0);
-              this.field_H.a(sg.field_a, 19);
-              sg.field_a.setAxisAngle(0.0, 0.0, 1.0, (byte) -20, 0.5);
-              this.field_H.a(sg.field_a, 103);
+              GameConnectionSetup.field_a.setAxisAngle(1.0, 0.0, 0.0, (byte) -20, 1.0);
+              this.field_H.a(GameConnectionSetup.field_a, 19);
+              GameConnectionSetup.field_a.setAxisAngle(0.0, 0.0, 1.0, (byte) -20, 0.5);
+              this.field_H.a(GameConnectionSetup.field_a, 103);
               MatchingFieldValidator.field_m = new Sprite(80, 160);
               MatchingFieldValidator.field_m.bindAsRenderTarget();
               var5 = 0;
@@ -654,18 +654,18 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             AudioMixer.configureAudio(stackIn_62_0, stackIn_62_1 != 0, 10);
             GameApplet.field_h = AudioMixer.createOutput(DebouncedFieldValidator.field_d, (java.awt.Component) ((Object) MenuSelectionState.field_j), 0, 512);
             PacketBuffer.field_m = AudioMixer.createOutput(DebouncedFieldValidator.field_d, (java.awt.Component) ((Object) MenuSelectionState.field_j), 1, 22050);
-            ll.field_c = new PcmStreamMixer();
-            nj.field_o = new PcmStreamMixer();
-            GameApplet.field_h.setRootStream(ll.field_c);
-            PacketBuffer.field_m.setRootStream(nj.field_o);
+            TextLinkRenderer.field_c = new PcmStreamMixer();
+            ChatMessage.field_o = new PcmStreamMixer();
+            GameApplet.field_h.setRootStream(TextLinkRenderer.field_c);
+            PacketBuffer.field_m.setRootStream(ChatMessage.field_o);
             MouseWheelInput.field_e = param0;
             DualLinkDequeIterator.field_i = false;
             MeshFaceMaterial.field_c = 0;
-            ke.field_a = 16777215;
+            SessionDisplaySettings.field_a = 16777215;
             LabeledWidgetContainer.field_D = 255;
             SecondaryNodeQueue.field_c = 0;
             AccountCreationResultPanel.field_pb = 512;
-            ll.a(16);
+            TextLinkRenderer.resetTitleAnimation(16);
             StatefulSpriteWidgetRenderer.field_r = 0;
             qi.level = 0;
             TriangleRasterizer.setTextureProvider((TextureProvider) (this));
@@ -719,7 +719,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             TooltipState.field_e = 3;
           }
           AccountServiceResult.field_h = 0;
-          q.field_a = qi.level;
+          MembershipPreviewState.field_a = qi.level;
           EmailDomainLabelValidator.field_a = 0;
           PendingRankingTableRequest.field_p = PendingRankingTableRequest.field_p - NineSliceRenderer.field_b;
           return;
@@ -917,10 +917,10 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           }
           if (null != IsaacRandom.field_j) {
             if (!DualLinkDequeIterator.field_i) {
-              sg.field_a.setAxisAngle(1.0, 0.0, 0.0, (byte) -20, 0.001);
-              this.field_H.a(sg.field_a, -127);
-              sg.field_a.setAxisAngle(0.0, 0.0, 1.0, (byte) -20, 0.0005);
-              this.field_H.a(sg.field_a, -125);
+              GameConnectionSetup.field_a.setAxisAngle(1.0, 0.0, 0.0, (byte) -20, 0.001);
+              this.field_H.a(GameConnectionSetup.field_a, -127);
+              GameConnectionSetup.field_a.setAxisAngle(0.0, 0.0, 1.0, (byte) -20, 0.0005);
+              this.field_H.a(GameConnectionSetup.field_a, -125);
             }
             if (null != ObjectCacheEntry.field_r &&
               og.field_a <= 0) {
@@ -994,9 +994,9 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                   stackIn_134_1 = var2_int;
                   if (var15 == 0) {
                     if (stackIn_134_0 == stackIn_134_1) {
-                      nj.field_f[var2_int] = nj.field_f[var2_int] * 15 + 64 >> 4;
+                      ChatMessage.field_f[var2_int] = ChatMessage.field_f[var2_int] * 15 + 64 >> 4;
                     } else {
-                      nj.field_f[var2_int] = 0 + nj.field_f[var2_int] * 15 >> 4;
+                      ChatMessage.field_f[var2_int] = 0 + ChatMessage.field_f[var2_int] * 15 >> 4;
                     }
                     var2_int++;
                     continue;
@@ -1061,9 +1061,9 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                   break;
                 }
                 if (stackIn_176_0 != stackIn_176_1) {
-                  nj.field_f[var2_int] = 0 + 15 * nj.field_f[var2_int] >> 4;
+                  ChatMessage.field_f[var2_int] = 0 + 15 * ChatMessage.field_f[var2_int] >> 4;
                 } else {
-                  nj.field_f[var2_int] = 64 + nj.field_f[var2_int] * 15 >> 4;
+                  ChatMessage.field_f[var2_int] = 64 + ChatMessage.field_f[var2_int] * 15 >> 4;
                 }
                 var2_int++;
               }
@@ -1083,9 +1083,9 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                   break;
                 }
                 if (stackIn_191_0 != stackIn_191_1) {
-                  nj.field_f[var2_int] = nj.field_f[var2_int] * 15 - 0 >> 4;
+                  ChatMessage.field_f[var2_int] = ChatMessage.field_f[var2_int] * 15 - 0 >> 4;
                 } else {
-                  nj.field_f[var2_int] = 64 + nj.field_f[var2_int] * 15 >> 4;
+                  ChatMessage.field_f[var2_int] = 64 + ChatMessage.field_f[var2_int] * 15 >> 4;
                 }
                 var2_int++;
               }
@@ -1106,9 +1106,9 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                   break;
                 }
                 if (stackIn_205_0 != stackIn_205_1) {
-                  nj.field_f[var3] = 0 + 15 * nj.field_f[var3] >> 4;
+                  ChatMessage.field_f[var3] = 0 + 15 * ChatMessage.field_f[var3] >> 4;
                 } else {
-                  nj.field_f[var3] = nj.field_f[var3] * 15 + 64 >> 4;
+                  ChatMessage.field_f[var3] = ChatMessage.field_f[var3] * 15 + 64 >> 4;
                 }
                 var3++;
               }
@@ -1133,9 +1133,9 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                   break;
                 }
                 if (stackIn_225_0 == stackIn_225_1) {
-                  nj.field_f[var3] = 15 * nj.field_f[var3] + 64 >> 4;
+                  ChatMessage.field_f[var3] = 15 * ChatMessage.field_f[var3] + 64 >> 4;
                 } else {
-                  nj.field_f[var3] = 15 * nj.field_f[var3] + 0 >> 4;
+                  ChatMessage.field_f[var3] = 15 * ChatMessage.field_f[var3] + 0 >> 4;
                 }
                 var3++;
               }
@@ -1154,7 +1154,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           if (null != IsaacRandom.field_j &&
             DualLinkDequeIterator.field_i) {
             boolean decompiledNaturalLoopExit1 = false;
-            while (!(decompiledNaturalLoopExit1 = (!PcmResampler.c(103)))) {
+            while (!(decompiledNaturalLoopExit1 = (!PcmResampler.pollKeyboardEvent(103)))) {
               stackIn_270_0 = SectorCacheStore.field_f;
               stackIn_270_1 = 13;
               if (var15 == 0) {
@@ -1204,7 +1204,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               MeshFaceMaterial.field_c = 1;
               AccountCreationResultPanel.field_pb = 0;
               if (MouseWheelInput.field_e) {
-                ll.field_c.playSample(sb.field_e[36], 100, SessionInputState.field_h * 2);
+                TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[36], 100, SessionInputState.field_h * 2);
               }
             }
           }
@@ -1227,18 +1227,18 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             if (1 == AccountCreationResultPanel.field_pb &&
               MouseWheelInput.field_e &&
               !DualLinkDequeIterator.field_i) {
-              ll.field_c.playSample(sb.field_e[37], 100, SessionInputState.field_h * 2);
+              TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[37], 100, SessionInputState.field_h * 2);
             }
             if (AccountCreationResultPanel.field_pb > 250) {
               AccountCreationResultPanel.field_pb = 0;
               MeshFaceMaterial.field_c = 2;
             }
           }
-          if (~SecondaryNodeQueue.field_c != ~ke.field_a) {
+          if (~SecondaryNodeQueue.field_c != ~SessionDisplaySettings.field_a) {
             LabeledWidgetContainer.field_D = LabeledWidgetContainer.field_D - 1;
             if (LabeledWidgetContainer.field_D <= 0) {
               LabeledWidgetContainer.field_D = 255;
-              ke.field_a = SecondaryNodeQueue.field_c;
+              SessionDisplaySettings.field_a = SecondaryNodeQueue.field_c;
             }
           }
           SecondaryNodeQueue.field_c = qi.level % 7 * 6912 + qi.level % 10 * 19 + 851968 * (qi.level % 14);
@@ -1317,7 +1317,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               dupTemp$4.velocityX = dupTemp$4.velocityX + 0.05 * Math.sin(2.0 * (3.141592653589793 * (double)DisplayMode.entities[0].heading) / 256.0);
               if (MouseWheelInput.field_e &&
                 og.field_a <= 0) {
-                ll.field_c.playSample(sb.field_e[0], 100, SessionInputState.field_h / 4);
+                TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[0], 100, SessionInputState.field_h / 4);
                 og.field_a = 5;
               }
               var2_int = 3;
@@ -1333,7 +1333,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                   var4_ref_vl.field_k = DisplayMode.entities[0].y + var4_ref_vl.field_a * 4.0;
                   var4_ref_vl.field_a = var4_ref_vl.field_a + DisplayMode.entities[0].velocityY;
                   var4_ref_vl.field_j = var4_ref_vl.field_j + DisplayMode.entities[0].velocityX;
-                  wk.field_b[RankingRequestState.findFreeParticleSlot(-71)] = var4_ref_vl;
+                  QuickChatPhraseLoader.field_b[RankingRequestState.findFreeParticleSlot(-71)] = var4_ref_vl;
                   var5++;
                   if (var15 == 0) {
                     continue;
@@ -1352,7 +1352,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 var4_ref_vlLifetime2.field_k = 4.0 * var4_ref_vlLifetime2.field_a + DisplayMode.entities[0].y;
                 var4_ref_vlLifetime2.field_j = var4_ref_vlLifetime2.field_j + DisplayMode.entities[0].velocityX;
                 var4_ref_vlLifetime2.field_a = var4_ref_vlLifetime2.field_a + DisplayMode.entities[0].velocityY;
-                wk.field_b[RankingRequestState.findFreeParticleSlot(-53)] = var4_ref_vlLifetime2;
+                QuickChatPhraseLoader.field_b[RankingRequestState.findFreeParticleSlot(-53)] = var4_ref_vlLifetime2;
                 var5++;
                 if (var15 != 0) {
                   decompiledFrameCompleted12 = false;
@@ -1392,7 +1392,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 dupTemp$8.velocityX = dupTemp$8.velocityX - 0.1 * Math.sin((double)DisplayMode.entities[0].heading * 3.141592653589793 * 2.0 / 256.0);
                 if (MouseWheelInput.field_e &&
                   og.field_a <= 0) {
-                  ll.field_c.playSample(sb.field_e[35], 100, SessionInputState.field_h / 2);
+                  TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[35], 100, SessionInputState.field_h / 2);
                   og.field_a = 7;
                 }
               }
@@ -1431,7 +1431,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 var4_ref_vlLifetime1.field_k = var4_ref_vlLifetime1.field_a * 4.0 + DisplayMode.entities[0].y;
                 var4_ref_vlLifetime1.field_a = var4_ref_vlLifetime1.field_a + DisplayMode.entities[0].velocityY;
                 var4_ref_vlLifetime1.field_j = var4_ref_vlLifetime1.field_j + DisplayMode.entities[0].velocityX;
-                wk.field_b[RankingRequestState.findFreeParticleSlot(-87)] = var4_ref_vlLifetime1;
+                QuickChatPhraseLoader.field_b[RankingRequestState.findFreeParticleSlot(-87)] = var4_ref_vlLifetime1;
                 var5++;
               }
               if ((decompiledFrameCompleted11) &&
@@ -1465,7 +1465,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                   var4_ref_vlLifetime1Lifetime1.field_j = var4_ref_vlLifetime1Lifetime1.field_j + DisplayMode.entities[0].velocityX * 0.8;
                   var4_ref_vlLifetime1Lifetime1.field_c = DisplayMode.entities[0].x;
                   var4_ref_vlLifetime1Lifetime1.field_k = DisplayMode.entities[0].y;
-                  wk.field_b[RankingRequestState.findFreeParticleSlot(-67)] = var4_ref_vlLifetime1Lifetime1;
+                  QuickChatPhraseLoader.field_b[RankingRequestState.findFreeParticleSlot(-67)] = var4_ref_vlLifetime1Lifetime1;
                   var5 += 32;
                 }
               }
@@ -1498,9 +1498,9 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                   }
                   ((PcmSampleStream) (Object) stackIn_484_0).rampScaledVolume(stackIn_484_1, stackIn_485_2);
                   if (var15 != 0) {
-                    ObjectCacheEntry.field_r = PcmSampleStream.createForPlaybackRate(sb.field_e[0], 100, 0);
+                    ObjectCacheEntry.field_r = PcmSampleStream.createForPlaybackRate(DualLinkHashTable.field_e[0], 100, 0);
                     ObjectCacheEntry.field_r.setLoopCount(-1);
-                    ll.field_c.addChildStream(ObjectCacheEntry.field_r);
+                    TextLinkRenderer.field_c.addChildStream(ObjectCacheEntry.field_r);
                     stackIn_491_0 = ObjectCacheEntry.field_r;
                     stackIn_491_1 = 10;
                     if (MouseWheelInput.field_e) {
@@ -1512,9 +1512,9 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                   }
                 }
               } else {
-                ObjectCacheEntry.field_r = PcmSampleStream.createForPlaybackRate(sb.field_e[0], 100, 0);
+                ObjectCacheEntry.field_r = PcmSampleStream.createForPlaybackRate(DualLinkHashTable.field_e[0], 100, 0);
                 ObjectCacheEntry.field_r.setLoopCount(-1);
-                ll.field_c.addChildStream(ObjectCacheEntry.field_r);
+                TextLinkRenderer.field_c.addChildStream(ObjectCacheEntry.field_r);
                 stackIn_491_0 = ObjectCacheEntry.field_r;
                 stackIn_491_1 = 10;
                 if (MouseWheelInput.field_e) {
@@ -1636,7 +1636,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                     if (DisplayMode.entities[0].field_i > 0) {
                       break regionExit1;
                     }
-                    ll.field_c.playSample(sb.field_e[27], 100, 2 * SessionInputState.field_h);
+                    TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[27], 100, 2 * SessionInputState.field_h);
                     if (var15 == 0) {
                       break regionExit1;
                     }
@@ -1657,7 +1657,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                     if (0 < DisplayMode.entities[0].field_i) {
                       break regionExit1;
                     }
-                    ll.field_c.playSample(sb.field_e[38], 100, SessionInputState.field_h * 2);
+                    TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[38], 100, SessionInputState.field_h * 2);
                     if (var15 == 0) {
                       break regionExit1;
                     }
@@ -1677,7 +1677,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                     if (DisplayMode.entities[0].field_i > 0) {
                       break regionExit1;
                     }
-                    ll.field_c.playSample(sb.field_e[33], 100, SessionInputState.field_h * 2);
+                    TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[33], 100, SessionInputState.field_h * 2);
                     if (var15 == 0) {
                       break regionExit1;
                     }
@@ -1696,7 +1696,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                     if (DisplayMode.entities[0].field_i > 0) {
                       break regionExit1;
                     }
-                    ll.field_c.playSample(sb.field_e[1], 100, SessionInputState.field_h * 2);
+                    TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[1], 100, SessionInputState.field_h * 2);
                     if (var15 == 0) {
                       break regionExit1;
                     }
@@ -1714,7 +1714,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                     if (DisplayMode.entities[0].field_i > 0) {
                       break regionExit1;
                     }
-                    ll.field_c.playSample(sb.field_e[21], 100, 2 * SessionInputState.field_h);
+                    TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[21], 100, 2 * SessionInputState.field_h);
                     if (var15 == 0) {
                       break regionExit1;
                     }
@@ -1731,7 +1731,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                     if (0 < PendingProgressQuery.field_o) {
                       break regionExit1;
                     }
-                    ll.field_c.playSample(sb.field_e[24], 100, 2 * SessionInputState.field_h);
+                    TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[24], 100, 2 * SessionInputState.field_h);
                     PendingProgressQuery.field_o = 3;
                     if (var15 == 0) {
                       break regionExit1;
@@ -1748,7 +1748,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                     if (0 < DisplayMode.entities[0].field_i) {
                       break regionExit1;
                     }
-                    ll.field_c.playSample(sb.field_e[39], 100, SessionInputState.field_h * 2);
+                    TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[39], 100, SessionInputState.field_h * 2);
                     if (var15 == 0) {
                       break regionExit1;
                     }
@@ -1763,7 +1763,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                     if (DisplayMode.entities[0].field_i > 0) {
                       break regionExit1;
                     }
-                    ll.field_c.playSample(sb.field_e[22], 100, 2 * SessionInputState.field_h);
+                    TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[22], 100, 2 * SessionInputState.field_h);
                     if (var15 == 0) {
                       break regionExit1;
                     }
@@ -1777,7 +1777,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                     if (DisplayMode.entities[0].field_i > 0) {
                       break regionExit1;
                     }
-                    ll.field_c.playSample(sb.field_e[34], 100, 2 * SessionInputState.field_h);
+                    TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[34], 100, 2 * SessionInputState.field_h);
                     if (var15 == 0) {
                       break regionExit1;
                     }
@@ -1790,7 +1790,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                     if (PendingProgressQuery.field_o > 0) {
                       break regionExit1;
                     }
-                    ll.field_c.playSample(sb.field_e[20], 100, SessionInputState.field_h * 2);
+                    TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[20], 100, SessionInputState.field_h * 2);
                     PendingProgressQuery.field_o = (int)(Math.random() * 10.0) + 15;
                     if (var15 == 0) {
                       break regionExit1;
@@ -1803,7 +1803,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                     if (PendingProgressQuery.field_o > 0) {
                       break regionExit1;
                     }
-                    ll.field_c.playSample(sb.field_e[7], 100, 2 * SessionInputState.field_h);
+                    TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[7], 100, 2 * SessionInputState.field_h);
                     PendingProgressQuery.field_o = 5;
                     if (var15 == 0) {
                       break regionExit1;
@@ -1811,7 +1811,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                   }
                   if (MouseWheelInput.field_e &&
                     DisplayMode.entities[0].field_i == -1) {
-                    ll.field_c.playSample(sb.field_e[25], 100, SessionInputState.field_h * 2);
+                    TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[25], 100, SessionInputState.field_h * 2);
                   }
                 }
                 if (DisplayMode.entities[0].field_i <= 0) {
@@ -1852,7 +1852,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                           1 == AccountRegistrationPanel.field_F) {
                           var2_ref.field_q = 8421631;
                         }
-                        wk.field_b[RankingRequestState.findFreeParticleSlot(-109)] = var2_ref;
+                        QuickChatPhraseLoader.field_b[RankingRequestState.findFreeParticleSlot(-109)] = var2_ref;
                         var4 += 4;
                       }
                       decompiledFrameRemainder20 = !(decompiledFrameCompleted9);
@@ -1876,7 +1876,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                           var2_refLifetime2.field_j = var2_refLifetime2.field_j + DisplayMode.entities[0].velocityX;
                           var2_refLifetime2.field_a = var2_refLifetime2.field_a + DisplayMode.entities[0].velocityY;
                           var2_refLifetime2.field_p = 1;
-                          wk.field_b[RankingRequestState.findFreeParticleSlot(-91)] = var2_refLifetime2;
+                          QuickChatPhraseLoader.field_b[RankingRequestState.findFreeParticleSlot(-91)] = var2_refLifetime2;
                           var2_refLifetime2.field_q = 16728128;
                           var2_refLifetime2.field_n = TooltipState.field_e;
                           stackIn_993_0 = ~Math.abs(var4);
@@ -1930,7 +1930,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                               AccountRegistrationPanel.field_F % 2 == 1) {
                               var2_refLifetime2.field_q = 8421631;
                             }
-                            wk.field_b[RankingRequestState.findFreeParticleSlot(-51)] = var2_refLifetime2;
+                            QuickChatPhraseLoader.field_b[RankingRequestState.findFreeParticleSlot(-51)] = var2_refLifetime2;
                             var4 += 2;
                           }
                           decompiledFrameRemainder20 = false;
@@ -1972,7 +1972,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                                 var2_refLifetime2.field_q = 16711680;
                                 var2_refLifetime2.field_d = 16777088;
                               }
-                              wk.field_b[RankingRequestState.findFreeParticleSlot(-67)] = var2_refLifetime2;
+                              QuickChatPhraseLoader.field_b[RankingRequestState.findFreeParticleSlot(-67)] = var2_refLifetime2;
                               var2_refLifetime2.field_n = TooltipState.field_e;
                               var2_refLifetime2.field_l = 5;
                               var4++;
@@ -1995,7 +1995,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                               var2_refLifetime2.field_p = 1;
                               var4 = RankingRequestState.findFreeParticleSlot(-36);
                               if (var4 != -1) {
-                                wk.field_b[var4] = var2_refLifetime2;
+                                QuickChatPhraseLoader.field_b[var4] = var2_refLifetime2;
                               }
                               var2_refLifetime2.field_n = TooltipState.field_e;
                               decompiledFrameRemainder20 = false;
@@ -2015,7 +2015,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                                   var2_refLifetime2.field_p = 1;
                                   var2_refLifetime2.field_a = var2_refLifetime2.field_a + DisplayMode.entities[0].velocityY;
                                   var2_refLifetime2.field_q = 65280 + (Math.abs(var4) * 255 / 30 << 16 & 16771312);
-                                  wk.field_b[RankingRequestState.findFreeParticleSlot(-54)] = var2_refLifetime2;
+                                  QuickChatPhraseLoader.field_b[RankingRequestState.findFreeParticleSlot(-54)] = var2_refLifetime2;
                                   var2_refLifetime2.field_n = TooltipState.field_e;
                                   var4++;
                                 }
@@ -2036,7 +2036,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                                     var2_refLifetime2.field_a = var2_refLifetime2.field_a + DisplayMode.entities[0].velocityY;
                                     var2_refLifetime2.field_q = 16776960;
                                     var2_refLifetime2.field_j = var2_refLifetime2.field_j + DisplayMode.entities[0].velocityX;
-                                    wk.field_b[RankingRequestState.findFreeParticleSlot(-113)] = var2_refLifetime2;
+                                    QuickChatPhraseLoader.field_b[RankingRequestState.findFreeParticleSlot(-113)] = var2_refLifetime2;
                                     var2_refLifetime2.field_n = TooltipState.field_e;
                                     var4 += 4;
                                     if (var15 != 0) {
@@ -2073,7 +2073,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                                       var2_refLifetime2.field_q = 255;
                                       var2_refLifetime2.field_p = 2;
                                       var2_refLifetime2.field_j = var2_refLifetime2.field_j + DisplayMode.entities[0].velocityX / 5.0;
-                                      wk.field_b[RankingRequestState.findFreeParticleSlot(-71)] = var2_refLifetime2;
+                                      QuickChatPhraseLoader.field_b[RankingRequestState.findFreeParticleSlot(-71)] = var2_refLifetime2;
                                       var2_refLifetime2.field_n = TooltipState.field_e;
                                       var4++;
                                     }
@@ -2103,7 +2103,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                                       var2_refLifetime2.field_q = 49407;
                                       var2_refLifetime2.field_d = 8454143;
                                       var2_refLifetime2.field_j = var2_refLifetime2.field_j + DisplayMode.entities[0].velocityX / 5.0;
-                                      wk.field_b[RankingRequestState.findFreeParticleSlot(-40)] = var2_refLifetime2;
+                                      QuickChatPhraseLoader.field_b[RankingRequestState.findFreeParticleSlot(-40)] = var2_refLifetime2;
                                       var2_refLifetime2.field_n = TooltipState.field_e;
                                       var2_refLifetime2.field_l = 5;
                                       var4++;
@@ -2134,7 +2134,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                                       var2_refLifetime2.field_j = var2_refLifetime2.field_j + DisplayMode.entities[0].velocityX / 5.0;
                                       var2_refLifetime2.field_a = var2_refLifetime2.field_a + DisplayMode.entities[0].velocityY / 5.0;
                                       var2_refLifetime2.field_d = 8454143;
-                                      wk.field_b[RankingRequestState.findFreeParticleSlot(-112)] = var2_refLifetime2;
+                                      QuickChatPhraseLoader.field_b[RankingRequestState.findFreeParticleSlot(-112)] = var2_refLifetime2;
                                       var2_refLifetime2.field_n = TooltipState.field_e;
                                       var2_refLifetime2.field_l = 5;
                                       var4++;
@@ -2158,7 +2158,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                                         var2_refLifetime2.field_p = 2;
                                         var2_refLifetime2.field_m = 1;
                                         var2_refLifetime2.field_a = var2_refLifetime2.field_a + DisplayMode.entities[0].velocityY;
-                                        wk.field_b[RankingRequestState.findFreeParticleSlot(-80)] = var2_refLifetime2;
+                                        QuickChatPhraseLoader.field_b[RankingRequestState.findFreeParticleSlot(-80)] = var2_refLifetime2;
                                         var4++;
                                       }
                                       decompiledFrameRemainder20 = false;
@@ -2177,7 +2177,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                                           var2_refLifetime2.field_k = 8.0 * var2_refLifetime2.field_a + DisplayMode.entities[0].y;
                                           var2_refLifetime2.field_p = 1;
                                           var2_refLifetime2.field_c = 8.0 * var2_refLifetime2.field_j + DisplayMode.entities[0].x;
-                                          wk.field_b[RankingRequestState.findFreeParticleSlot(-70)] = var2_refLifetime2;
+                                          QuickChatPhraseLoader.field_b[RankingRequestState.findFreeParticleSlot(-70)] = var2_refLifetime2;
                                           var2_refLifetime2.field_l = 1001;
                                           var2_refLifetime2.field_n = TooltipState.field_e;
                                           var4 += 4;
@@ -2217,7 +2217,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                                           var2_refLifetime2.field_d = 16777215;
                                           var2_refLifetime2.field_c = (double)var4 * var2_refLifetime2.field_a * (double)var3 / 10.0 + (var2_refLifetime2.field_j * 2.0 + DisplayMode.entities[0].x);
                                           var2_refLifetime2.field_k = DisplayMode.entities[0].y + var2_refLifetime2.field_a * 2.0 - var2_refLifetime2.field_j * (double)var4 * (double)var3 / 10.0;
-                                          wk.field_b[RankingRequestState.findFreeParticleSlot(-75)] = var2_refLifetime2;
+                                          QuickChatPhraseLoader.field_b[RankingRequestState.findFreeParticleSlot(-75)] = var2_refLifetime2;
                                           var2_refLifetime2.field_l = 6;
                                           var2_refLifetime2.field_n = TooltipState.field_e;
                                           stackIn_981_0Lifetime2 = var4;
@@ -2263,7 +2263,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                           decompiledFrameCompleted5 = false;
                           break;
                         }
-                        if (!PcmResampler.c(89)) {
+                        if (!PcmResampler.pollKeyboardEvent(89)) {
                           decompiledFrameCompleted4 = false;
                           break;
                         }
@@ -2310,7 +2310,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                       var2_refLifetime1.field_q = 8421631;
                       var2_refLifetime1.field_p = 2;
                     }
-                    wk.field_b[RankingRequestState.findFreeParticleSlot(-27)] = var2_refLifetime1;
+                    QuickChatPhraseLoader.field_b[RankingRequestState.findFreeParticleSlot(-27)] = var2_refLifetime1;
                   }
                 }
               }
@@ -2323,7 +2323,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             decompiledFrameRemainder17 = (stackIn_981_0Lifetime1 != 0);
             if ((decompiledFrameRemainder17) &&
               (decompiledFrameRemainder17 = (IsaacRandom.field_j == null))) {
-              while (PcmResampler.c(89)) {
+              while (PcmResampler.pollKeyboardEvent(89)) {
                 stackIn_1026_0 = ~SectorCacheStore.field_f;
                 if (var15 != 0) {
                   decompiledFrameCompleted2 = false;
@@ -2453,7 +2453,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                   var7 = 160 - var6 * 32;
                   if (var7 > 0 &&
                     MouseWheelInput.field_e) {
-                    ll.field_c.playSample(sb.field_e[46], var7, SessionInputState.field_h * 6);
+                    TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[46], var7, SessionInputState.field_h * 6);
                   }
                 }
               }
@@ -2490,18 +2490,18 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 EmailDomainLabelValidator.field_a = EmailDomainLabelValidator.field_a + var9Lifetime1;
                 if (!(256 >= EmailDomainLabelValidator.field_a)) {
                   if (MouseWheelInput.field_e) {
-                    ll.field_c.playSample(sb.field_e[13], var9Lifetime1, SessionInputState.field_h * 64 / 50);
+                    TextLinkRenderer.field_c.playSample(DualLinkHashTable.field_e[13], var9Lifetime1, SessionInputState.field_h * 64 / 50);
                   }
                   EmailDomainLabelValidator.field_a = 0;
                 }
               }
             }
             ArchiveNetworkClient.field_b = ArchiveNetworkClient.field_b - var2_int;
-            tk.field_b = tk.field_b - var3;
-            sg.field_a.setAxisAngle(1.0, 0.0, 0.0, (byte) -20, 0.001 * (double)var3);
-            this.field_H.a(sg.field_a, -125);
-            sg.field_a.setAxisAngle(0.0, 0.0, 1.0, (byte) -20, 0.001 * (double)(-var2_int));
-            this.field_H.a(sg.field_a, -126);
+            MembershipOfferUi.field_b = MembershipOfferUi.field_b - var3;
+            GameConnectionSetup.field_a.setAxisAngle(1.0, 0.0, 0.0, (byte) -20, 0.001 * (double)var3);
+            this.field_H.a(GameConnectionSetup.field_a, -125);
+            GameConnectionSetup.field_a.setAxisAngle(0.0, 0.0, 1.0, (byte) -20, 0.001 * (double)(-var2_int));
+            this.field_H.a(GameConnectionSetup.field_a, -126);
             var5 = 0;
             break;
           }
@@ -2518,7 +2518,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 stackIn_1168_1 = -2048;
                 if (var15 != 0) {
                   if (stackIn_1168_0 < stackIn_1168_1) {
-                    stackIn_1220_0 = wk.field_b[var5];
+                    stackIn_1220_0 = QuickChatPhraseLoader.field_b[var5];
                     decompiledFrameRemainder18 = false;
                   }
                   decompiledFrameRemainder21 = !(decompiledFrameRemainder18);
@@ -2552,13 +2552,13 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                     decompiledFrameCompleted0 = false;
                     break;
                   }
-                  stackIn_1220_0 = wk.field_b[var5];
+                  stackIn_1220_0 = QuickChatPhraseLoader.field_b[var5];
                   if (var15 != 0) {
                     break;
                   }
                   if (stackIn_1220_0 != null &&
-                    5 == wk.field_b[var5].field_f) {
-                    wk.field_b[var5] = null;
+                    5 == QuickChatPhraseLoader.field_b[var5].field_f) {
+                    QuickChatPhraseLoader.field_b[var5] = null;
                   }
                   var5++;
                 }
@@ -2577,19 +2577,19 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                     }
                     stackIn_1258_0 = null;
                     stackIn_1217_0 = stackIn_1258_0;
-                    stackIn_1217_1 = wk.field_b[var5];
+                    stackIn_1217_1 = QuickChatPhraseLoader.field_b[var5];
                   } while (stackIn_1217_0 == stackIn_1217_1);
-                  stackIn_1220_0 = wk.field_b[var5];
+                  stackIn_1220_0 = QuickChatPhraseLoader.field_b[var5];
                 }
               }
               var5 = 0;
               while (3000 > var5) {
                 stackIn_1217_0 = null;
-                stackIn_1217_1 = wk.field_b[var5];
+                stackIn_1217_1 = QuickChatPhraseLoader.field_b[var5];
                 if (var15 != 0) {
                   while (true) {
                     if (stackIn_1217_0 != stackIn_1217_1) {
-                      stackIn_1220_0 = wk.field_b[var5];
+                      stackIn_1220_0 = QuickChatPhraseLoader.field_b[var5];
                       ((ProjectileAndImpactEffect) (Object) stackIn_1220_0).offsetForCameraScroll(var3, var2_int, param0);
                     }
                     var5++;
@@ -2597,7 +2597,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                   }
                 }
                 if (stackIn_1217_0 != stackIn_1217_1) {
-                  wk.field_b[var5] = wk.field_b[var5].tickProjectileEffect((byte) -126);
+                  QuickChatPhraseLoader.field_b[var5] = QuickChatPhraseLoader.field_b[var5].tickProjectileEffect((byte) -126);
                 }
                 var5++;
                 if (var15 == 0) {
@@ -2639,9 +2639,9 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                   break scanLoop3;
                 }
                 stackIn_1217_0 = stackIn_1258_0;
-                stackIn_1217_1 = wk.field_b[var5];
+                stackIn_1217_1 = QuickChatPhraseLoader.field_b[var5];
                 if (stackIn_1217_0 != stackIn_1217_1) {
-                  stackIn_1220_0 = wk.field_b[var5];
+                  stackIn_1220_0 = QuickChatPhraseLoader.field_b[var5];
                   ((ProjectileAndImpactEffect) (Object) stackIn_1220_0).offsetForCameraScroll(var3, var2_int, param0);
                 }
                 var5++;
@@ -2692,7 +2692,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             }
           }
           boolean decompiledNaturalLoopExit0 = false;
-          while (!(decompiledNaturalLoopExit0 = (!PcmResampler.c(79)))) {
+          while (!(decompiledNaturalLoopExit0 = (!PcmResampler.pollKeyboardEvent(79)))) {
             stackIn_1305_0 = null;
             stackIn_1305_1 = IsaacRandom.field_j;
             if (var15 == 0) {
@@ -2860,7 +2860,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           t.resetStaticState(param0 ^ 6079);
           wi.clearStaticReferences((byte) -93);
           PacketBuffer.clearStaticReferences((byte) -14);
-          ih.clearStaticReferences(38858);
+          ClientClock.clearStaticReferences(38858);
           te.clearStaticReferences((byte) -84);
           AchievementRecorder.clearStaticReferences(121);
           ArchiveGroupLoadingStatus.resetStaticState(true);
@@ -2868,14 +2868,14 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           LocalizedTextAndPacketSupport.clearStaticReferences(false);
           qj.clearStaticReferences((byte) -69);
           hd.clearStaticReferences((byte) -41);
-          nj.a(param0 ^ 49);
+          ChatMessage.clearChatSupportReferences(param0 ^ 49);
           cj.clearStaticReferences(0);
           NineSliceRenderer.clearStaticReferences(param0 + 30);
           KeyboardMappingSupport.clearKeyboardMappingReferences(false);
           sf.clearStaticReferences(false);
           FrameTimer.clearStaticReferences(-1);
           RasterBuffer.b((byte) 82);
-          fj.clearStaticReferences((byte) 59);
+          ArchiveLoadingProgress.clearStaticReferences((byte) 59);
           FullscreenFocusCanvas.clearStaticReferences((byte) 88);
           ViewportSizingController.clearStaticReferences(0);
           ProjectileAndImpactEffect.clearStaticReferences(-118);
@@ -2905,7 +2905,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           MenuSelectionState.clearStaticReferences(54);
           HighscoreResponseHandler.clearStaticReferences((byte) 5);
           k.clearStaticReferences((byte) 98);
-          h.resetStaticState((byte) 45);
+          LoginCredentialsFactory.resetStaticState((byte) 45);
           ModalDialogHost.clearStaticReferences((byte) 77);
           AccountCreationResultPanel.clearStaticReferences(true);
           StandardContentDialog.clearDeclaredStaticReferences(7694);
@@ -2932,10 +2932,10 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           IndexedSpriteState.a(1);
           ve.clearStaticReferences(-9746);
           bi.clearStaticReferences(0);
-          tk.clearStaticReferences((byte) -86);
+          MembershipOfferUi.clearStaticReferences((byte) -86);
           jd.clearStaticReferences(-126);
           MenuRowController.clearStaticReferences(0);
-          ok.clearStaticReferences((byte) -30);
+          AccountFlowDefaults.clearStaticReferences((byte) -30);
           if (param0 != -128) {
             this.enterFullscreen((byte) 47);
           }
@@ -2947,14 +2947,14 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           DisplayMode.a(-3323);
           ClippedTriangleRenderer.clearStaticReferences();
           vd.clearStaticReferences(94);
-          kc.clearStaticReferences(true);
+          MembershipScreenshotPreview.clearStaticReferences(true);
           SocketArchiveNetworkClient.clearStaticReferences((byte) 92);
           SecondaryNodeQueue.clearStaticReferences(param0 + 128);
           NetworkArchiveRequest.clearStaticReferences(param0 ^ -15);
           DiskArchiveRequest.clearStaticReferences(param0 + 186);
           CachedArchiveSource.clearStaticReferences(true);
           BoundedRandomAccessFile.a((byte) 37);
-          rh.a(param0 + 26);
+          MeshDepthBuckets.clearDepthBucketSupportReferences(param0 + 26);
           ArchiveRequest.e(param0 + 16512);
           IsaacRandom.clearStaticReferences(124);
           tg.clearStaticReferences((byte) 0);
@@ -2963,12 +2963,12 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           MeshFaceMaterial.clearMaterialSupportReferences(-1);
           StartupLogoMesh.clearLogoMeshSupportReferences((byte) -11);
           fl.clearStaticReferences(43);
-          ke.clearStaticReferences(false);
+          SessionDisplaySettings.clearStaticReferences(false);
           ng.clearStaticReferences((byte) -60);
           RankingRequestState.clearStaticReferences(-89);
           aa.clearStaticReferences((byte) 77);
           WidgetStyleProperties.clearDeclaredStaticReferences(-16412);
-          sb.clearStaticReferences((byte) 105);
+          DualLinkHashTable.clearStaticReferences((byte) 105);
           DelegatingCanvas.clearStaticReferences((byte) -92);
           TooltipState.clearStaticReferences(186);
           IntHashTable.clearIntHashTableSupportReferences((byte) 104);
@@ -2988,16 +2988,16 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           ModalDialog.clearStaticReferences((byte) -29);
           WidgetContainer.d((byte) 109);
           IntrusiveDequeCursor.clearStaticReferences(param0 ^ -72);
-          q.a((byte) 84);
+          MembershipPreviewState.clearMembershipPreviewReferences((byte) 84);
           oc.clearStaticReferences(0);
           MenuAndResultText.clearStaticReferences((byte) -56);
-          od.clearDeclaredStaticReferences((byte) 11);
+          QuickChatPhrase.clearDeclaredStaticReferences((byte) 11);
           FlightControlTextAndShipSprites.clearStaticReferences(-118);
-          wk.clearStaticReferences((byte) 31);
+          QuickChatPhraseLoader.clearStaticReferences((byte) 31);
           WeightedObjectCache.clearWeightedCacheReferences(0);
           mc.clearStaticReferences(17913);
           HuffmanTextDecoder.clearHuffmanSupportReferences(-26269);
-          pe.clearStaticReferences(param0 ^ -126);
+          LoginInterfaceSupport.clearStaticReferences(param0 ^ -126);
           FrameTimingHistory.resetStaticState((byte) 125);
           SocketConnector.clearStaticReferences((byte) 64);
           NanoFrameTimer.d(23805);
@@ -3020,7 +3020,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           RadialSelectorWidget.clearStaticReferences(param0 ^ -128);
           SliderWidget.clearStaticReferences((byte) 105);
           SoundFilter.clearStaticReferences();
-          sg.clearStaticReferences(-29297);
+          GameConnectionSetup.clearStaticReferences(-29297);
           RichTextLayout.clearStaticReferences((byte) 117);
           DirectByteStorage.c(-17002);
           GrowableIntArray.resetStaticState(true);
@@ -3032,22 +3032,22 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           ObjectCacheEntry.clearDeclaredStaticReferences((byte) -66);
           StrongObjectCacheEntry.clearStaticReferences(param0 + 13566);
           ProxySocketConnector.clearDeclaredStaticReferences((byte) 55);
-          td.clearStaticReferences((byte) -17);
+          AccountDialogInput.clearStaticReferences((byte) -17);
           NodeHashTableIterator.clearStaticReferences((byte) 3);
           DualLinkDequeIterator.a(false);
           PendingRankingRequest.clearStaticReferences(540);
           SpriteButtonRenderer.resetStaticState(true);
-          ll.b(512);
+          TextLinkRenderer.clearLinkRendererSupportReferences(512);
           vg.clearDeclaredStaticReferences(-7392);
           il.resetStaticState(param0 ^ 5634);
-          kf.clearStaticReferences((byte) 63);
+          IconCheckboxRenderer.clearStaticReferences((byte) 63);
           AlphaWidgetContainer.clearDeclaredStaticReferences(-80);
           PendingRankingTableRequest.clearStaticReferences(false);
           PendingHighscoreSubmission.clearHighscoreSubmissionReferences(65535);
           uf.clearStaticReferences((byte) 43);
           PrimaryContactEntry.releaseDeclaredStaticReferences(-30900);
           PendingRankingListRequest.clearStaticReferences(true);
-          vc.clearStaticReferences(-1);
+          ArchiveLoadStep.clearStaticReferences(-1);
           PendingProgressReply.clearStaticReferences((byte) -82);
           PendingProgressSubmission.clearProgressSubmissionReferences((byte) -106);
           PendingProgressQuery.clearStaticReferences(54);
@@ -3132,11 +3132,11 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         try {
           TooltipUpdater.checkCleanupGuard((byte) -70);
           if (param0) {
-            sg.a(116, ke.field_b);
+            GameConnectionSetup.processStartupAccountDialogInput(116, SessionDisplaySettings.field_b);
           }
           if (mf.field_b != null) {
-            if (wk.field_a.ensureIndexLoaded((byte) -36) &&
-              wk.field_a.tryLoadAllGroups((byte) -111)) {
+            if (QuickChatPhraseLoader.field_a.ensureIndexLoaded((byte) -36) &&
+              QuickChatPhraseLoader.field_a.tryLoadAllGroups((byte) -111)) {
               if (mf.field_b.ensureIndexLoaded((byte) -36) &&
                 mf.field_b.tryLoadAllGroups((byte) -111)) {
                 if (PacketBuffer.field_n.ensureIndexLoaded((byte) -36) &&
@@ -3157,78 +3157,78 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                           this.renderClientFrame(-20880);
                           var3 = new PcmResampler(22050, AudioMixer.field_m);
                           if (!SessionInputState.isSessionFlagSet(-12663, 0)) {
-                            sb.field_e = new PcmSample[41];
+                            DualLinkHashTable.field_e = new PcmSample[41];
                             if (var11 != 0) {
-                              sb.field_e = new PcmSample[61];
+                              DualLinkHashTable.field_e = new PcmSample[61];
                             }
                           } else {
-                            sb.field_e = new PcmSample[61];
+                            DualLinkHashTable.field_e = new PcmSample[61];
                           }
-                          sb.field_e[0] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "afterburner").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[1] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "bounce-gun").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[2] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "collision_asteroid").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[3] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "collision_ice").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[4] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "collision_iron").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[5] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "combined-homer_loop_1000ms").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[6] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "combined-shooter_loop_1000ms").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[7] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "dual-laser_loop_100ms").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[8] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "enemy_shoot").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[9] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "explosion_asteroid_large").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[10] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "explosion_asteroid_medium").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[11] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "explosion_asteroid_small").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[12] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "explosion_enemy").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[13] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "explosion_ice_large").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[14] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "explosion_ice_medium").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[15] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "explosion_ice_small").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[16] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "explosion_iron_large").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[17] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "explosion_iron_medium").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[18] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "explosion_iron_small").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[19] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "explosion_player").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[20] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "flame-cannon_loop_300-500ms").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[21] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "heavy-cannon").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[22] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "hex-cannon_70ms_loop").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[23] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "homing_loop_200ms").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[24] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "laser_70ms_loop").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[25] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "mega-laser_loop_500ms").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[26] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "mine_loop_200ms").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[27] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "narrowgun").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[28] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "nuke_explosion").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[29] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "powerup_invulnerability").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[30] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "powerup_phase_shield").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[31] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "powerup_shield").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[32] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "powerup_weapon").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[33] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "quad-cannon").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[34] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "super-cannon").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[35] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "thruster").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[36] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "title_explosion").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[37] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "title_shinesound").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[38] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "trigun").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[39] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "wavegun").toPcmSample().resample((PcmResampler) (var3));
-                          sb.field_e[40] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "hit").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[0] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "afterburner").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[1] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "bounce-gun").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[2] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "collision_asteroid").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[3] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "collision_ice").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[4] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "collision_iron").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[5] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "combined-homer_loop_1000ms").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[6] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "combined-shooter_loop_1000ms").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[7] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "dual-laser_loop_100ms").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[8] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "enemy_shoot").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[9] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "explosion_asteroid_large").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[10] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "explosion_asteroid_medium").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[11] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "explosion_asteroid_small").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[12] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "explosion_enemy").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[13] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "explosion_ice_large").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[14] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "explosion_ice_medium").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[15] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "explosion_ice_small").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[16] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "explosion_iron_large").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[17] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "explosion_iron_medium").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[18] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "explosion_iron_small").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[19] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "explosion_player").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[20] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "flame-cannon_loop_300-500ms").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[21] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "heavy-cannon").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[22] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "hex-cannon_70ms_loop").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[23] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "homing_loop_200ms").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[24] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "laser_70ms_loop").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[25] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "mega-laser_loop_500ms").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[26] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "mine_loop_200ms").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[27] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "narrowgun").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[28] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "nuke_explosion").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[29] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "powerup_invulnerability").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[30] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "powerup_phase_shield").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[31] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "powerup_shield").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[32] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "powerup_weapon").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[33] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "quad-cannon").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[34] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "super-cannon").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[35] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "thruster").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[36] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "title_explosion").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[37] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "title_shinesound").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[38] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "trigun").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[39] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "wavegun").toPcmSample().resample((PcmResampler) (var3));
+                          DualLinkHashTable.field_e[40] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "hit").toPcmSample().resample((PcmResampler) (var3));
                           if (SessionInputState.isSessionFlagSet(-12663, 0)) {
-                            sb.field_e[41] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "collect_ghost").toPcmSample().resample((PcmResampler) (var3));
-                            sb.field_e[42] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "eerie_creak1").toPcmSample().resample((PcmResampler) (var3));
-                            sb.field_e[43] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "eerie_creak2").toPcmSample().resample((PcmResampler) (var3));
-                            sb.field_e[44] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "eerie_creak3").toPcmSample().resample((PcmResampler) (var3));
-                            sb.field_e[45] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "eerie_creak4").toPcmSample().resample((PcmResampler) (var3));
-                            sb.field_e[46] = VorbisSample.loadByName(mf.field_b, "", "heartbeat").decodeAllToPcm().resample((PcmResampler) (var3));
-                            sb.field_e[47] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "howling1").toPcmSample().resample((PcmResampler) (var3));
-                            sb.field_e[48] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "howling2").toPcmSample().resample((PcmResampler) (var3));
-                            sb.field_e[49] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "howling3").toPcmSample().resample((PcmResampler) (var3));
-                            sb.field_e[50] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "howling4").toPcmSample().resample((PcmResampler) (var3));
-                            sb.field_e[51] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "static2").toPcmSample().resample((PcmResampler) (var3));
-                            sb.field_e[52] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "static3").toPcmSample().resample((PcmResampler) (var3));
-                            sb.field_e[53] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "static4").toPcmSample().resample((PcmResampler) (var3));
-                            sb.field_e[54] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "trans1").toPcmSample().resample((PcmResampler) (var3));
-                            sb.field_e[55] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "trans2").toPcmSample().resample((PcmResampler) (var3));
-                            sb.field_e[56] = SynthesizedSoundEffect.loadByName(wk.field_a, "", "trans3").toPcmSample().resample((PcmResampler) (var3));
-                            sb.field_e[57] = VorbisSample.loadByName(mf.field_b, "", "cyber_laugh1").decodeAllToPcm().resample((PcmResampler) (var3));
-                            sb.field_e[58] = VorbisSample.loadByName(mf.field_b, "", "cyber_laugh2").decodeAllToPcm().resample((PcmResampler) (var3));
-                            sb.field_e[59] = VorbisSample.loadByName(mf.field_b, "", "cyber_laugh4").decodeAllToPcm().resample((PcmResampler) (var3));
-                            sb.field_e[60] = VorbisSample.loadByName(mf.field_b, "", "cyber_laugh5_rev").decodeAllToPcm().resample((PcmResampler) (var3));
+                            DualLinkHashTable.field_e[41] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "collect_ghost").toPcmSample().resample((PcmResampler) (var3));
+                            DualLinkHashTable.field_e[42] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "eerie_creak1").toPcmSample().resample((PcmResampler) (var3));
+                            DualLinkHashTable.field_e[43] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "eerie_creak2").toPcmSample().resample((PcmResampler) (var3));
+                            DualLinkHashTable.field_e[44] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "eerie_creak3").toPcmSample().resample((PcmResampler) (var3));
+                            DualLinkHashTable.field_e[45] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "eerie_creak4").toPcmSample().resample((PcmResampler) (var3));
+                            DualLinkHashTable.field_e[46] = VorbisSample.loadByName(mf.field_b, "", "heartbeat").decodeAllToPcm().resample((PcmResampler) (var3));
+                            DualLinkHashTable.field_e[47] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "howling1").toPcmSample().resample((PcmResampler) (var3));
+                            DualLinkHashTable.field_e[48] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "howling2").toPcmSample().resample((PcmResampler) (var3));
+                            DualLinkHashTable.field_e[49] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "howling3").toPcmSample().resample((PcmResampler) (var3));
+                            DualLinkHashTable.field_e[50] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "howling4").toPcmSample().resample((PcmResampler) (var3));
+                            DualLinkHashTable.field_e[51] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "static2").toPcmSample().resample((PcmResampler) (var3));
+                            DualLinkHashTable.field_e[52] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "static3").toPcmSample().resample((PcmResampler) (var3));
+                            DualLinkHashTable.field_e[53] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "static4").toPcmSample().resample((PcmResampler) (var3));
+                            DualLinkHashTable.field_e[54] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "trans1").toPcmSample().resample((PcmResampler) (var3));
+                            DualLinkHashTable.field_e[55] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "trans2").toPcmSample().resample((PcmResampler) (var3));
+                            DualLinkHashTable.field_e[56] = SynthesizedSoundEffect.loadByName(QuickChatPhraseLoader.field_a, "", "trans3").toPcmSample().resample((PcmResampler) (var3));
+                            DualLinkHashTable.field_e[57] = VorbisSample.loadByName(mf.field_b, "", "cyber_laugh1").decodeAllToPcm().resample((PcmResampler) (var3));
+                            DualLinkHashTable.field_e[58] = VorbisSample.loadByName(mf.field_b, "", "cyber_laugh2").decodeAllToPcm().resample((PcmResampler) (var3));
+                            DualLinkHashTable.field_e[59] = VorbisSample.loadByName(mf.field_b, "", "cyber_laugh4").decodeAllToPcm().resample((PcmResampler) (var3));
+                            DualLinkHashTable.field_e[60] = VorbisSample.loadByName(mf.field_b, "", "cyber_laugh5_rev").decodeAllToPcm().resample((PcmResampler) (var3));
                           }
-                          var4_ref2 = new SoundCache(wk.field_a, mf.field_b);
-                          wk.field_a = null;
+                          var4_ref2 = new SoundCache(QuickChatPhraseLoader.field_a, mf.field_b);
+                          QuickChatPhraseLoader.field_a = null;
                           mf.field_b = null;
                           if (SessionInputState.isSessionFlagSet(-12663, 0)) {
                             oe.field_a = LevelScreen.loadTrackerModuleByName(576, var4_ref2, "music/Stellar_Shard_Halloween", PacketBuffer.field_n, "");
@@ -3260,7 +3260,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               AccountPasswordRules.setStartupProgress((byte) -90, 10.0f, ArchiveGroupLoadingStatus.formatArchiveGroupLoadingProgress("", PcmResampler.field_f, mf.field_b, (byte) 51, MenuSelectionState.field_e));
               return;
             }
-            AccountPasswordRules.setStartupProgress((byte) -71, 8.0f, ArchiveGroupLoadingStatus.formatArchiveGroupLoadingProgress("", SavedRasterState.field_o, wk.field_a, (byte) 51, WidgetThemeAndTooltipStyle.field_k));
+            AccountPasswordRules.setStartupProgress((byte) -71, 8.0f, ArchiveGroupLoadingStatus.formatArchiveGroupLoadingProgress("", SavedRasterState.field_o, QuickChatPhraseLoader.field_a, (byte) 51, WidgetThemeAndTooltipStyle.field_k));
             return;
           }
           if (bh.field_a == null) {
@@ -3277,12 +3277,12 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             ConfirmedEmailAvailabilityValidator.a(50, (byte) 63);
             MouseWheelInput.field_c = new TrackerModulePlayer(oe.field_a);
             if (DialogMessagePane.field_L != null) {
-              nj.field_o.removeOwnedListener(DialogMessagePane.field_L);
+              ChatMessage.field_o.removeOwnedListener(DialogMessagePane.field_L);
               DialogMessagePane.field_L.resetWhileDetached();
-              nj.field_o.addListener(DialogMessagePane.field_L);
+              ChatMessage.field_o.addListener(DialogMessagePane.field_L);
             }
             DialogMessagePane.field_L = MouseWheelInput.field_c;
-            nj.field_o.addListener(DialogMessagePane.field_L);
+            ChatMessage.field_o.addListener(DialogMessagePane.field_L);
             DialogMessagePane.field_L.setMasterVolume(IterableNodeHashTable.field_c / 2);
             if (!DualLinkNode.a(-1)) {
               MouseHandler.field_g = StartupAndAchievementQueries.queueAchievementQuery(-5094, 4);
@@ -3387,7 +3387,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             if (OverlayUiTheme.field_c == 11) {
               var3 = MeshData.load(AchievementNotification.field_m, "", "player");
               var4_int = 3;
-              rh.field_b = (MeshData) (var3);
+              MeshDepthBuckets.field_b = (MeshData) (var3);
             }
             if (12 == OverlayUiTheme.field_c) {
               var3 = MeshData.load(AchievementNotification.field_m, "", "shooter");
@@ -3489,7 +3489,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             ValidatedTextField.field_R = MenuSelectionState.loadNamedRgbSprite(bh.field_a, "lar", "", (byte) 93);
             aa.field_b = MenuSelectionState.loadNamedRgbSprite(bh.field_a, "central_iceblock", "", (byte) 81);
             AccountServiceResult.a("", (byte) -32, bh.field_a, "menu");
-            rh.field_a = new Sprite[12];
+            MeshDepthBuckets.field_a = new Sprite[12];
             var3 = null;
             var4_intLifetime1 = 0;
             boolean decompiledNaturalLoopExit1 = false;
@@ -3508,12 +3508,12 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 if (var4_intLifetime1 == 9) {
                   var3 = AccountServiceResult.a("", (byte) 119, bh.field_a, "anim_shatter4");
                 }
-                rh.field_a[var4_intLifetime1 - 0] = (Sprite) (((Object[]) (var3))[0]);
-                rh.field_a[var4_intLifetime1 + 1] = (Sprite) (((Object[]) (var3))[1]);
-                rh.field_a[2 + var4_intLifetime1] = (Sprite) (((Object[]) (var3))[2]);
-                rh.field_a[var4_intLifetime1 + 0].trimTransparentBorders();
-                rh.field_a[1 + var4_intLifetime1].trimTransparentBorders();
-                rh.field_a[2 + var4_intLifetime1].trimTransparentBorders();
+                MeshDepthBuckets.field_a[var4_intLifetime1 - 0] = (Sprite) (((Object[]) (var3))[0]);
+                MeshDepthBuckets.field_a[var4_intLifetime1 + 1] = (Sprite) (((Object[]) (var3))[1]);
+                MeshDepthBuckets.field_a[2 + var4_intLifetime1] = (Sprite) (((Object[]) (var3))[2]);
+                MeshDepthBuckets.field_a[var4_intLifetime1 + 0].trimTransparentBorders();
+                MeshDepthBuckets.field_a[1 + var4_intLifetime1].trimTransparentBorders();
+                MeshDepthBuckets.field_a[2 + var4_intLifetime1].trimTransparentBorders();
                 var4_intLifetime1 += 3;
                 continue;
               }
@@ -3587,9 +3587,9 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           ScorePopup.configureMembershipOfferArtwork(MenuSelectionState.loadNamedRgbSprite(bh.field_a, "mbfg", "", (byte) 104), (byte) 60, "Stellar Shard");
           NodeHashTableIterator.a(-8039, MenuSelectionState.loadNamedRgbSprite(bh.field_a, "smalllogo", "", (byte) 124));
           te.a(8, 129, 1500, 0, MenuSelectionState.loadNamedRgbSprite(bh.field_a, "mbpb", "", (byte) 124), 40, 134, 97, 0);
-          q.a(118, (Sprite[]) (var3));
+          MembershipPreviewState.setMembershipSlideshowSprites(118, (Sprite[]) (var3));
           SpriteState.field_u = null;
-          ArchiveNetworkClient.a(192, sg.field_c, 0, (java.applet.Applet) (this), -1, 16777215);
+          ArchiveNetworkClient.a(192, GameConnectionSetup.field_c, 0, (java.applet.Applet) (this), -1, 16777215);
           var4_ref = new Sprite(128, 128);
           mf.field_a = new Sprite[64];
           var5 = 0;
@@ -4063,7 +4063,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             } else {
               stackIn_12_2 = LoginCredentialKind.field_b;
             }
-            rl.a((java.awt.Canvas) (stackIn_11_0), stackIn_11_1, stackIn_12_2);
+            rl.drawStartupFrame((java.awt.Canvas) (stackIn_11_0), stackIn_11_1, stackIn_12_2);
             return;
           }
           if (!EmailLoginCredentials.field_f) {
@@ -4106,14 +4106,14 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           if (0 > ArchiveNetworkClient.field_b) {
             ArchiveNetworkClient.field_b = ArchiveNetworkClient.field_b + 640;
           }
-          if (0 > tk.field_b) {
-            tk.field_b = tk.field_b + 480;
+          if (0 > MembershipOfferUi.field_b) {
+            MembershipOfferUi.field_b = MembershipOfferUi.field_b + 480;
           }
           if (ArchiveNetworkClient.field_b >= 640) {
             ArchiveNetworkClient.field_b = ArchiveNetworkClient.field_b - 640;
           }
-          if (tk.field_b >= 480) {
-            tk.field_b = tk.field_b - 480;
+          if (MembershipOfferUi.field_b >= 480) {
+            MembershipOfferUi.field_b = MembershipOfferUi.field_b - 480;
           }
           this.drawProjectedSpaceBackground(param0 ^ -20914);
           if (null != this.field_F &&
@@ -4179,8 +4179,8 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               boolean decompiledNaturalLoopExit0 = false;
               while (!(decompiledNaturalLoopExit0 = (var3 >= 3000))) {
                 if (var20 == 0) {
-                  if (wk.field_b[var3] != null) {
-                    wk.field_b[var3].drawProjectileEffect(-57, this.field_G);
+                  if (QuickChatPhraseLoader.field_b[var3] != null) {
+                    QuickChatPhraseLoader.field_b[var3].drawProjectileEffect(-57, this.field_G);
                   }
                   var3++;
                   continue;
@@ -4410,7 +4410,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               ProxyAuthenticationRequiredException.field_c != 3 &&
               ProxyAuthenticationRequiredException.field_c != 2)) {
               if (MeshFaceMaterial.field_c == 0 &&
-                rh.field_a == null) {
+                MeshDepthBuckets.field_a == null) {
                 ValidatedTextField.field_R = null;
                 MeshFaceMaterial.field_c = 2;
                 AccountCreationResultPanel.field_pb = 0;
@@ -4423,10 +4423,10 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 ValidatedTextField.field_R.a(0, 128, 310 + AccountCreationResultPanel.field_pb, (byte) -119, 90);
               }
               if (MeshFaceMaterial.field_c == 1) {
-                rh.field_a[AccountCreationResultPanel.field_pb / 3].a(0, 128, 310, (byte) 82, 90);
+                MeshDepthBuckets.field_a[AccountCreationResultPanel.field_pb / 3].a(0, 128, 310, (byte) 82, 90);
               }
               if (MeshFaceMaterial.field_c == 2) {
-                rh.field_a = null;
+                MeshDepthBuckets.field_a = null;
                 DelayedInboundPacket.field_k[0].a(0, 128, 310, (byte) -120, 90);
                 DelayedInboundPacket.field_k[AccountCreationResultPanel.field_pb / 2].a(0, 128, 310, (byte) 37, 90);
               }
@@ -4435,17 +4435,17 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               }
             }
             if (DualLinkDequeIterator.field_i) {
-              var5 = h.substituteIndexedPlaceholders(hh.field_d, 0, new String[]{"" + qi.level});
-              var6_intLifetime3 = nj.field_f[0];
-              nj.field_f[0] = qi.level * 64 / 50;
-              if (nj.field_f[0] > 63) {
-                nj.field_f[0] = 63;
+              var5 = LoginCredentialsFactory.substituteIndexedPlaceholders(hh.field_d, 0, new String[]{"" + qi.level});
+              var6_intLifetime3 = ChatMessage.field_f[0];
+              ChatMessage.field_f[0] = qi.level * 64 / 50;
+              if (ChatMessage.field_f[0] > 63) {
+                ChatMessage.field_f[0] = 63;
               }
               DebouncedFieldValidator.a(var5, 0, -1, false, 480, 16777215, 0);
-              nj.field_f[0] = 64 * te.field_c / 250000;
+              ChatMessage.field_f[0] = 64 * te.field_c / 250000;
               var5Lifetime2 = FrameTimingHistory.field_f + te.field_c;
-              if (nj.field_f[0] > 63) {
-                nj.field_f[0] = 63;
+              if (ChatMessage.field_f[0] > 63) {
+                ChatMessage.field_f[0] = 63;
               }
               DebouncedFieldValidator.a(var5Lifetime2, 0, -1, false, 160, 16777215, 0);
               var5Lifetime3 = CheckboxRenderer.field_f;
@@ -4464,7 +4464,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 var7_ref = PendingProgressReply.field_l;
               }
               if (4 == TooltipState.field_e) {
-                var7_ref = td.field_e;
+                var7_ref = AccountDialogInput.field_e;
               }
               if (TooltipState.field_e == 5) {
                 var7_ref = SocketConnector.field_f;
@@ -4508,7 +4508,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               var10 = null;
               var11 = -1;
               if (StripedProgressWidget.field_H == 1) {
-                var10 = pe.field_a;
+                var10 = LoginInterfaceSupport.field_a;
                 var11 = 8;
               }
               if (2 == StripedProgressWidget.field_H) {
@@ -4675,7 +4675,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 TooltipState.field_g[var11].draw(var9Lifetime3Lifetime1, 400);
                 qj.field_a.drawRightAligned((String) (var10), 18 + var9Lifetime3Lifetime1, 453, 16777215, -1);
               }
-              nj.field_f[0] = var6_intLifetime3;
+              ChatMessage.field_f[0] = var6_intLifetime3;
               if (this.field_J > 0) {
                 var5Lifetime4 = DualLinkNode.field_k;
               }
@@ -4749,14 +4749,14 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             }
             if (PrimaryContactEntry.isSessionMenuActive((byte) -21)) {
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, 128);
-              SoftwareRasterizer.fillRectangle(-(ok.a((byte) 126) / 2) + 320 - 19, -16 - BoundedRandomAccessFile.b((byte) -114) / 2 + 240 - 5, ok.a((byte) 125) + 6 + 32, BoundedRandomAccessFile.b((byte) 121) + 10 + 32, 0);
+              SoftwareRasterizer.fillRectangle(-(AccountFlowDefaults.getSessionMenuWidth((byte) 126) / 2) + 320 - 19, -16 - BoundedRandomAccessFile.b((byte) -114) / 2 + 240 - 5, AccountFlowDefaults.getSessionMenuWidth((byte) 125) + 6 + 32, BoundedRandomAccessFile.b((byte) 121) + 10 + 32, 0);
               IsaacRandom.a(28, 256, 28, RadialSelectorWidget.field_P);
             }
             if (hd.field_b) {
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 150, 480, 0, 64);
               SoftwareRasterizer.drawRectangleOutline(0, 0, 150, 480, 16777215);
             }
-            if (DefaultTextWidgetRenderer.b(param0 ^ 20876) &&
+            if (DefaultTextWidgetRenderer.startReconnectWindow(param0 ^ 20876) &&
               !PrimaryContactEntry.isSessionMenuActive((byte) -21)) {
               if (null != DualLinkDequeIterator.field_e) {
                 stackIn_511_0 = true;
@@ -4823,7 +4823,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             RichTextWidget.g(-33);
           }
           bh.field_a = ContentTransitionDialog.a(1, 1);
-          wk.field_a = ContentTransitionDialog.a(1, 2);
+          QuickChatPhraseLoader.field_a = ContentTransitionDialog.a(1, 2);
           var2_int = 122 / ((-3 - param0) / 34);
           mf.field_b = ContentTransitionDialog.a(1, 3);
           PacketBuffer.field_n = ContentTransitionDialog.a(1, 4);

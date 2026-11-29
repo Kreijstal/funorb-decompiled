@@ -135,20 +135,20 @@ abstract class ResizableModalDialog extends ModalDialog {
     }
 
     final static void f(byte param0) {
-        ih.field_b = (byte[][]) null;
+        ClientClock.field_b = (byte[][]) null;
         ArchiveGroupLoadingStatus.field_c = null;
         if (param0 <= -33) {
-          ih.field_d = null;
+          ClientClock.field_d = null;
           ObjectCacheEntry.field_w = null;
           RasterBuffer.field_c = null;
-          vc.field_b = null;
+          ArchiveLoadStep.field_b = null;
           return;
         }
         field_K = 80;
-        ih.field_d = null;
+        ClientClock.field_d = null;
         ObjectCacheEntry.field_w = null;
         RasterBuffer.field_c = null;
-        vc.field_b = null;
+        ArchiveLoadStep.field_b = null;
     }
 
     final void resizeDialog(int param0, int param1, byte param2, int param3) {

@@ -3,12 +3,12 @@
  */
 import java.util.*;
 
-final class fj {
+final class ArchiveLoadingProgress {
     float field_a;
     static Calendar field_k;
     String field_g;
     private int field_e;
-    private vc[] field_d;
+    private ArchiveLoadStep[] field_d;
     private int field_c;
     private int field_h;
     static AccountPasswordRules field_i;
@@ -17,7 +17,7 @@ final class fj {
     static int[] field_b;
     static long field_j;
 
-    private final void a(int param0, vc param1, byte param2) {
+    private final void updateArchiveProgress(int param0, ArchiveLoadStep param1, byte param2) {
         int var4_int = 0;
         RuntimeException var4 = null;
         float var5 = 0.0f;
@@ -49,31 +49,31 @@ final class fj {
         }
     }
 
-    final boolean a(boolean param0) {
+    final boolean pollArchiveLoadSteps(boolean param0) {
         int var3;
-        vc var4;
+        ArchiveLoadStep var4;
         var3 = stellarshard.field_B;
         while (this.field_c > this.field_h) {
           var4 = this.field_d[this.field_h];
           if (!var4.field_e.ensureIndexLoaded((byte) -36)) {
-            this.a(0, var4, (byte) -68);
+            this.updateArchiveProgress(0, var4, (byte) -68);
             return false;
           }
           if (0 <= var4.field_i &&
             !var4.field_e.tryLoadGroup(var4.field_i, (byte) 123)) {
-            this.a(var4.field_e.getGroupLoadPercent(var4.field_i, 0), var4, (byte) -106);
+            this.updateArchiveProgress(var4.field_e.getGroupLoadPercent(var4.field_i, 0), var4, (byte) -106);
             return false;
           }
           if (var4.field_j != null &&
             !var4.field_e.tryLoadGroupByName(var4.field_j, (byte) -109)) {
-            this.a(var4.field_e.getGroupLoadPercentByName(0, var4.field_j), var4, (byte) 60);
+            this.updateArchiveProgress(var4.field_e.getGroupLoadPercentByName(0, var4.field_j), var4, (byte) 60);
             return false;
           }
           if (var4.field_i < 0 &&
             var4.field_j == null &&
             null != var4.field_c &&
             !var4.field_e.tryLoadAllGroups((byte) -111)) {
-            this.a(var4.field_e.getArchiveLoadPercent((byte) 1), var4, (byte) 68);
+            this.updateArchiveProgress(var4.field_e.getArchiveLoadPercent((byte) 1), var4, (byte) 68);
             return false;
           }
           this.field_h = this.field_h + 1;
@@ -81,7 +81,7 @@ final class fj {
         if (param0) {
           return true;
         }
-        this.a(false);
+        this.pollArchiveLoadSteps(false);
         return true;
     }
 
@@ -94,11 +94,11 @@ final class fj {
           field_k = null;
           return;
         }
-        fj.clearStaticReferences((byte) -58);
+        ArchiveLoadingProgress.clearStaticReferences((byte) -58);
         field_k = null;
     }
 
-    private fj() throws Throwable {
+    private ArchiveLoadingProgress() throws Throwable {
         throw new Error();
     }
 

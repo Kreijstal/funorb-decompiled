@@ -6,7 +6,7 @@ final class rl {
     static String[] field_c;
     static int field_b;
 
-    final static void a(int param0, PacketBuffer param1, java.math.BigInteger param2, java.math.BigInteger param3, byte[] param4, int param5, int param6) {
+    final static void writeHybridEncryptedPayload(int param0, PacketBuffer param1, java.math.BigInteger param2, java.math.BigInteger param3, byte[] param4, int param5, int param6) {
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -98,7 +98,7 @@ final class rl {
         }
     }
 
-    final static void a(java.awt.Canvas param0, int param1, boolean param2) {
+    final static void drawStartupFrame(java.awt.Canvas param0, int param1, boolean param2) {
         int var4 = 0;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
@@ -118,7 +118,7 @@ final class rl {
           } else {
             if (gh.b((byte) 105)) {
               if (RankingRequestState.field_d == 0) {
-                vc.a((byte) -121, param2, false);
+                ArchiveLoadStep.drawDialogBackdropAndLayers((byte) -121, param2, false);
                 RichTextLayout.drawRasterToCanvas(param0, 0, 0, (byte) -24);
               } else {
                 ByteStorage.a(param0, param1 - 101);
@@ -151,7 +151,7 @@ final class rl {
         field_c = null;
     }
 
-    final static void a(java.applet.Applet param0, byte param1) {
+    final static void updateBrowserNavigationLinks(java.applet.Applet param0, byte param1) {
         try {
           String var3 = null;
           java.net.URL var4 = null;
@@ -198,7 +198,7 @@ final class rl {
         }
     }
 
-    final static int a(CharSequence param0, byte param1) {
+    final static int hashCp1252Text(CharSequence param0, byte param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

@@ -50,7 +50,7 @@ abstract class ByteStorage {
             var3 = param1.substring(0, var2_int);
             var4 = param1.substring(var2_int + 1);
             var6 = 35 % ((param0 - 58) / 48);
-            var5 = ok.a(var3, 1);
+            var5 = AccountFlowDefaults.validateEmailLocalPart(var3, 1);
             if (var5 == null) {
               return ScorePopup.validateEmailDomain((byte) -96, var4);
             }

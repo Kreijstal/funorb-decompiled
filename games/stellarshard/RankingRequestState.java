@@ -29,7 +29,7 @@ final class RankingRequestState {
             RankingRequestState.clearStaticReferences(12);
           }
           for (var1_int = 0; var1_int < 3000; var1_int++) {
-            if (null == wk.field_b[var1_int]) {
+            if (null == QuickChatPhraseLoader.field_b[var1_int]) {
               stackIn_8_0 = var1_int;
               return stackIn_8_0;
             }

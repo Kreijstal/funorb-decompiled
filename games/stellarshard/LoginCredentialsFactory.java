@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class h {
+final class LoginCredentialsFactory {
     static wb field_a;
     static int field_d;
     static int field_c;
@@ -117,7 +117,7 @@ final class h {
         }
     }
 
-    final static boolean a(PacketBuffer param0, int param1) {
+    final static boolean readBooleanByte(PacketBuffer param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -150,7 +150,7 @@ final class h {
         }
     }
 
-    final static LoginCredentials a(String param0, byte param1, boolean param2, String param3) {
+    final static LoginCredentials createLoginCredentialsFromText(String param0, byte param1, boolean param2, String param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
@@ -167,7 +167,7 @@ final class h {
           var4_long = 0L;
           if (param1 > -95) {
             var7 = (PacketBuffer) null;
-            h.a((PacketBuffer) null, 24);
+            LoginCredentialsFactory.readBooleanByte((PacketBuffer) null, 24);
           }
           var6 = null;
           if (param3.indexOf('@') != -1) {
@@ -205,7 +205,7 @@ final class h {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendQueuedSavedDataRequests(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         String var4 = null;
@@ -226,7 +226,7 @@ final class h {
           }
           if (param0 > -25) {
             var4 = (String) null;
-            h.a((String) null, (byte) 67, false, (String) null);
+            LoginCredentialsFactory.createLoginCredentialsFromText((String) null, (byte) 67, false, (String) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

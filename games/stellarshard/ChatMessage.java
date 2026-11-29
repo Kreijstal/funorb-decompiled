@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class nj {
+final class ChatMessage {
     private long field_r;
     private String field_n;
     int field_a;
@@ -24,7 +24,7 @@ final class nj {
     static double[] field_l;
     static String field_s;
 
-    final static int a(int param0, BitmapFont param1, String[] param2, byte param3, String param4) {
+    final static int wrapBalancedText(int param0, BitmapFont param1, String[] param2, byte param3, String param4) {
         int var9 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -120,7 +120,7 @@ final class nj {
         }
     }
 
-    final int a(byte param0) {
+    final int getChatRetentionPriority(byte param0) {
         int var2;
         if (!this.field_d && (this.field_p != 2 ||
           this.field_c <= 0)) {
@@ -137,7 +137,7 @@ final class nj {
         return 2;
     }
 
-    public static void a(int param0) {
+    public static void clearChatSupportReferences(int param0) {
         field_h = null;
         field_f = null;
         field_s = null;
@@ -147,12 +147,12 @@ final class nj {
         field_b = null;
         if (param0 >= -6) {
           String var2 = (String) null;
-          nj.a(115, (BitmapFont) null, (String[]) null, (byte) -113, (String) null);
+          ChatMessage.wrapBalancedText(115, (BitmapFont) null, (String[]) null, (byte) -113, (String) null);
         }
         field_e = null;
     }
 
-    nj(boolean param0) {
+    ChatMessage(boolean param0) {
         this.field_c = CipheredBitPacketBuffer.field_t;
         this.field_a = Bzip2State.field_y;
         if (param0) {

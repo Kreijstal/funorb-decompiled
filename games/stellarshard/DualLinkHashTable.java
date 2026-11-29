@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sb {
+final class DualLinkHashTable {
     static IndexedSprite[] field_c;
     static PcmSample[] field_e;
     private int field_d;
@@ -26,13 +26,13 @@ final class sb {
         field_i = null;
     }
 
-    final static void a(int param0) {
+    final static void returnToRememberedLoginForm(int param0) {
         String var2 = (String) null;
         AccountRegistrationPanel.a((String) null, field_a, 107);
         int var1 = -82 % ((44 - param0) / 45);
     }
 
-    final DualLinkNode a(boolean param0) {
+    final DualLinkNode nextMatchingKey(boolean param0) {
         DualLinkNode var2;
         DualLinkNode var3;
         int var4;
@@ -59,7 +59,7 @@ final class sb {
           this.field_g = this.field_g.field_m;
           return var3;
         }
-        this.a(true);
+        this.nextMatchingKey(true);
         var2Lifetime1 = this.field_f[(int)((long)(-1 + this.field_d) & this.field_h)];
         while (true) {
           if (this.field_g == var2Lifetime1) {
@@ -77,7 +77,7 @@ final class sb {
         return var3Lifetime1;
     }
 
-    sb(int param0) {
+    DualLinkHashTable(int param0) {
         int var2 = 0;
         DualLinkNode dupTemp$0 = null;
         DualLinkNode var3 = null;
@@ -92,7 +92,7 @@ final class sb {
         }
     }
 
-    final DualLinkNode a(long param0, int param1) {
+    final DualLinkNode get(long param0, int param1) {
         DualLinkNode var5 = null;
         int var6 = stellarshard.field_B;
         this.field_h = param0;
@@ -113,7 +113,7 @@ final class sb {
         return (DualLinkNode) null;
     }
 
-    final void a(DualLinkNode param0, long param1, int param2) {
+    final void put(DualLinkNode param0, long param1, int param2) {
         DualLinkNode var5 = null;
         try {
           if (null != param0.field_l) {

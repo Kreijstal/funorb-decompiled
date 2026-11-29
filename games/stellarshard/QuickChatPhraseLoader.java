@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wk {
+final class QuickChatPhraseLoader {
     static String field_g;
     static boolean field_c;
     static ResourceArchive field_a;
@@ -10,11 +10,11 @@ final class wk {
     private ResourceArchive field_f;
     private WeightedObjectCache field_e;
 
-    final static boolean a(int param0) {
+    final static boolean checkGameReconnectWindow(int param0) {
         if (param0 < 74) {
           field_a = (ResourceArchive) null;
         }
-        return DefaultTextWidgetRenderer.b(-4);
+        return DefaultTextWidgetRenderer.startReconnectWindow(-4);
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -26,7 +26,7 @@ final class wk {
         field_b = null;
     }
 
-    final static boolean b(int param0) {
+    final static boolean isFirstReflectionCheckReady(int param0) {
         int var2 = 0;
         lb var1 = null;
         RuntimeException var1_ref = null;
@@ -61,9 +61,9 @@ final class wk {
         }
     }
 
-    final od a(int param0, int param1) {
+    final QuickChatPhrase getQuickChatPhrase(int param0, int param1) {
         byte[] var4 = null;
-        od var3 = (od) (this.field_e.get((long)param1, (byte) 58));
+        QuickChatPhrase var3 = (QuickChatPhrase) (this.field_e.get((long)param1, (byte) 58));
         if (var3 != null) {
           return var3;
         }
@@ -72,12 +72,12 @@ final class wk {
         } else {
           var4 = this.field_d.getFile(32767 & param1, 16, 1);
         }
-        var3 = new od();
+        var3 = new QuickChatPhrase();
         if (var4 != null) {
-          var3.a(new PacketBuffer(var4), 745);
+          var3.decodeQuickChatPhrase(new PacketBuffer(var4), 745);
         }
         if (param1 >= 32768) {
-          var3.f(20865);
+          var3.markResponsesAsGlobal(20865);
         }
         this.field_e.put(var3, (long)param1, -22424);
         if (param0 != 32767) {
@@ -86,7 +86,7 @@ final class wk {
         return var3;
     }
 
-    private wk() throws Throwable {
+    private QuickChatPhraseLoader() throws Throwable {
         throw new Error();
     }
 

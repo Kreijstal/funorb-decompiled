@@ -63,17 +63,17 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         int[] var21;
         byte[] var22;
         var8 = stellarshard.field_B;
-        var1 = new Sprite[sb.field_b];
-        for (var2 = 0; sb.field_b > var2; var2++) {
-          var3 = vc.field_b[var2] * ih.field_d[var2];
-          var20 = ih.field_b[var2];
+        var1 = new Sprite[DualLinkHashTable.field_b];
+        for (var2 = 0; DualLinkHashTable.field_b > var2; var2++) {
+          var3 = ArchiveLoadStep.field_b[var2] * ClientClock.field_d[var2];
+          var20 = ClientClock.field_b[var2];
           if (!LoginCredentials.field_c[var2]) {
             var9 = new int[var3];
             var21 = var9;
             for (var6_int = 0; var3 > var6_int; var6_int++) {
               var9[var6_int] = ObjectCacheEntry.field_w[DirectByteStorage.bitwiseAnd((int) var20[var6_int], 255)];
             }
-            var1[var2] = new Sprite(StripedProgressWidget.field_G, wd.field_b, ArchiveGroupLoadingStatus.field_c[var2], RasterBuffer.field_c[var2], vc.field_b[var2], ih.field_d[var2], var21);
+            var1[var2] = new Sprite(StripedProgressWidget.field_G, wd.field_b, ArchiveGroupLoadingStatus.field_c[var2], RasterBuffer.field_c[var2], ArchiveLoadStep.field_b[var2], ClientClock.field_d[var2], var21);
           } else {
             var22 = DisplayNameSelectionPanel.field_D[var2];
             var16 = new int[var3];
@@ -82,7 +82,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             for (var7 = 0; var7 < var3; var7++) {
               var6[var7] = DialogMessagePane.bitwiseOr(ObjectCacheEntry.field_w[DirectByteStorage.bitwiseAnd(255, (int) var20[var7])], DirectByteStorage.bitwiseAnd((int) var22[var7], 255) << 24);
             }
-            var1[var2] = (Sprite) ((Object) new ArgbSprite(StripedProgressWidget.field_G, wd.field_b, ArchiveGroupLoadingStatus.field_c[var2], RasterBuffer.field_c[var2], vc.field_b[var2], ih.field_d[var2], var16));
+            var1[var2] = (Sprite) ((Object) new ArgbSprite(StripedProgressWidget.field_G, wd.field_b, ArchiveGroupLoadingStatus.field_c[var2], RasterBuffer.field_c[var2], ArchiveLoadStep.field_b[var2], ClientClock.field_d[var2], var16));
           }
         }
         if (param0 <= 85) {

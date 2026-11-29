@@ -52,7 +52,7 @@ final class PendingProgressSubmission extends IntrusiveNode {
             field_r = (PacketBuffer) null;
           }
           if (NetworkGameClient.field_s == 2) {
-            var3_long = -MusicTrackDefinition.field_p + ih.correctedCurrentTimeMillis((byte) -98);
+            var3_long = -MusicTrackDefinition.field_p + ClientClock.correctedCurrentTimeMillis((byte) -98);
             var2 = (int)((10999L - var3_long) / 1000L);
             if (0 > var2) {
               var2 = 0;
@@ -125,7 +125,7 @@ final class PendingProgressSubmission extends IntrusiveNode {
               var1_int = var1_int + Base37LoginCredentials.field_h;
             }
             if (var4 < 0) {
-              pe.field_c.drawString(var6, var8Lifetime1, var1_int + mc.field_a, var5, -1);
+              LoginInterfaceSupport.field_c.drawString(var6, var8Lifetime1, var1_int + mc.field_a, var5, -1);
               var1_int = var1_int + l.field_e;
             } else {
               AccountRegistrationPanel.field_E.drawString(var6, var8Lifetime1, var1_int + RadialSelectorWidget.field_M, var5, -1);

@@ -130,7 +130,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.checkedName = (String) null;
           }
           if (!param1.equals(this.checkedName)) {
-            var3 = sg.pollAccountNameCheck((byte) -127, param1);
+            var3 = GameConnectionSetup.pollAccountNameCheck((byte) -127, param1);
             if (var3 != null &&
               var3.message == null) {
               this.nameAvailable = var3.success;
@@ -181,7 +181,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           if (!param1.equals(this.checkedName)) {
-            var4_ref_ml = sg.pollAccountNameCheck((byte) -124, param1);
+            var4_ref_ml = GameConnectionSetup.pollAccountNameCheck((byte) -124, param1);
             if (var4_ref_ml == null) {
               return null;
             }
@@ -196,7 +196,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_14_0;
           }
           var4 = -120 / ((20 - param0) / 40);
-          stackIn_16_0 = rh.field_c;
+          stackIn_16_0 = MeshDepthBuckets.field_c;
           return stackIn_16_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

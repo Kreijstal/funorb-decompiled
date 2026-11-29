@@ -16,7 +16,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         UiWidget var4 = null;
         try {
           var3 = null;
-          if (param1 == ke.field_c) {
+          if (param1 == SessionDisplaySettings.field_c) {
             var3 = StrongObjectCacheEntry.field_D;
           } else {
             if (param1 == SliderWidget.field_K) {
@@ -40,7 +40,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var4.field_w = 0;
           var4.field_u = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(RankingRowSorter.field_c, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
           this.addChild(4, var4);
-          this.field_P = this.createCloseButton(-120, (WidgetEventListener) (this), td.field_a);
+          this.field_P = this.createCloseButton(-120, (WidgetEventListener) (this), AccountDialogInput.field_a);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

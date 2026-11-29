@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rh {
+final class MeshDepthBuckets {
     static String field_c;
     static Sprite[] field_a;
     static MeshData field_b;
 
-    public static void a(int param0) {
+    public static void clearDepthBucketSupportReferences(int param0) {
         field_c = null;
         field_b = null;
         if (param0 > -61) {
@@ -19,7 +19,7 @@ final class rh {
         }
     }
 
-    final static void a(boolean param0, StartupLogoMesh param1, byte param2, int param3, int param4) {
+    final static void bucketVisibleMeshFacesByDepth(boolean param0, StartupLogoMesh param1, byte param2, int param3, int param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_13_0 = false;
         int stackIn_32_0 = 0;
@@ -59,7 +59,7 @@ final class rh {
         var19 = stellarshard.field_B;
         try {
           if (param2 != -115) {
-            rh.a(true, (StartupLogoMesh) null, (byte) 64, 68, 93);
+            MeshDepthBuckets.bucketVisibleMeshFacesByDepth(true, (StartupLogoMesh) null, (byte) 64, 68, 93);
           }
           var5_int = IntrusiveDequeCursor.bitLength((param4 - param3) * 3, 4);
           var6 = 3 * param3;
@@ -82,11 +82,11 @@ final class rh {
             if (var19 == 0) {
               if (stackIn_13_0) {
                 var12 = Base37LoginCredentials.field_d[var9];
-                var13 = od.field_s[var9];
+                var13 = QuickChatPhrase.field_s[var9];
                 var14 = Base37LoginCredentials.field_d[var10] - var12;
                 var15 = Base37LoginCredentials.field_d[var11] - var12;
-                var16 = -var13 + od.field_s[var10];
-                var17 = -var13 + od.field_s[var11];
+                var16 = -var13 + QuickChatPhrase.field_s[var10];
+                var17 = -var13 + QuickChatPhrase.field_s[var11];
               }
               if (!stackIn_13_0 ||
                 !(var17 * var14 - var16 * var15 >= 0)) {
@@ -172,7 +172,7 @@ final class rh {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void setPendingAccountDialogAction(int param0, byte param1) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {

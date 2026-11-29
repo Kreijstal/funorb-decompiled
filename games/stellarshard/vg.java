@@ -23,7 +23,7 @@ class vg extends DefaultTextWidgetRenderer {
         this(WidgetStyleProperties.field_V, param0);
     }
 
-    final static Sprite c(byte param0) {
+    final static Sprite buildFirstDecodedRgbSprite(byte param0) {
         int var1 = 0;
         byte[] var2 = null;
         int[] var3 = null;
@@ -31,13 +31,13 @@ class vg extends DefaultTextWidgetRenderer {
         Sprite var4 = null;
         int var5 = stellarshard.field_B;
         if (param0 <= -80) {
-          var1 = vc.field_b[0] * ih.field_d[0];
-          var2 = ih.field_b[0];
+          var1 = ArchiveLoadStep.field_b[0] * ClientClock.field_d[0];
+          var2 = ClientClock.field_b[0];
           var3 = new int[var1];
           for (var4_int = 0; var1 > var4_int; var4_int++) {
             var3[var4_int] = ObjectCacheEntry.field_w[DirectByteStorage.bitwiseAnd(255, (int) var2[var4_int])];
           }
-          var4 = new Sprite(StripedProgressWidget.field_G, wd.field_b, ArchiveGroupLoadingStatus.field_c[0], RasterBuffer.field_c[0], vc.field_b[0], ih.field_d[0], var3);
+          var4 = new Sprite(StripedProgressWidget.field_G, wd.field_b, ArchiveGroupLoadingStatus.field_c[0], RasterBuffer.field_c[0], ArchiveLoadStep.field_b[0], ClientClock.field_d[0], var3);
           ResizableModalDialog.f((byte) -73);
           return var4;
         }

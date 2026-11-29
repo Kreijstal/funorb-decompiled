@@ -71,7 +71,7 @@ final class MeshFaceMaterial {
 
     final static String getPendingAccountPassword(byte param0) {
         if (IndexedSpriteState.field_l == AccountUiStep.field_a) {
-          return kc.field_c;
+          return MembershipScreenshotPreview.field_c;
         }
         if (param0 < 79) {
           MeshFaceMaterial.queueSingleValueProgressQuery(-83);

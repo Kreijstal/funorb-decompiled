@@ -4,7 +4,7 @@
 import java.util.*;
 
 final class IterableNodeHashTable implements Iterable {
-    static nj[] field_d;
+    static ChatMessage[] field_d;
     static String field_g;
     private IntrusiveNode field_f;
     int field_b;
@@ -13,7 +13,7 @@ final class IterableNodeHashTable implements Iterable {
     static int field_c;
 
     final static void showLoginWithRememberedCredentials(byte param0) {
-        AccountNameValidationResult.showLoginDialogWithCredentials(12, kc.field_c, true, sb.field_a);
+        AccountNameValidationResult.showLoginDialogWithCredentials(12, MembershipScreenshotPreview.field_c, true, DualLinkHashTable.field_a);
         ArchiveGroupLoadingStatus.field_a = true;
         if (param0 <= 62) {
           String var2 = (String) null;

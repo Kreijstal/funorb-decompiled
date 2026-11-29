@@ -110,7 +110,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        ll var4 = null;
+        TextLinkRenderer var4 = null;
         int var6 = 0;
         var6 = stellarshard.field_B;
         try {
@@ -125,7 +125,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
             if (param0 != 2178) {
               field_G = 43;
             }
-            var4 = new ll(WidgetStyleProperties.field_V, 0, 1);
+            var4 = new TextLinkRenderer(WidgetStyleProperties.field_V, 0, 1);
             this.field_C = new InteractiveWidget[1 + var3_int];
             for (var5 = 0; var5 < var3_int; var5++) {
               this.field_C[var5] = new InteractiveWidget(this.field_E[var5], (WidgetEventListener) (this));

@@ -158,7 +158,7 @@ final class SpriteBackedWidgetStyle {
             if (var2 == 1) {
               ValidationStatusIcon.field_F = DisplayNameSelectionPanel.field_C;
             } else {
-              ValidationStatusIcon.field_F = h.substituteIndexedPlaceholders(MouseHandler.field_e, 0, new String[]{Integer.toString(var2)});
+              ValidationStatusIcon.field_F = LoginCredentialsFactory.substituteIndexedPlaceholders(MouseHandler.field_e, 0, new String[]{Integer.toString(var2)});
             }
             ValidationStatusIcon.field_F = ModalDialogHost.a(new CharSequence[]{(CharSequence) ((Object) ValidationStatusIcon.field_F), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) SocketConnector.field_a)}, (byte) 127);
           }

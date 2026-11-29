@@ -22,7 +22,7 @@ final class wd {
         String stackIn_25_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (ok.field_a != IndexedSpriteState.field_l) {
+          if (AccountFlowDefaults.field_a != IndexedSpriteState.field_l) {
             return false;
           }
           var8 = new AccountCreationResultPanel(IsaacRandom.field_d, param6);
@@ -34,13 +34,13 @@ final class wd {
             var8.showAccountCreationConnectionFailure(87);
             return true;
           }
-          sb.field_a = param3;
+          DualLinkHashTable.field_a = param3;
           IndexedSpriteState.field_l = AccountUiStep.field_a;
           PendingRankingRequest.field_k = param0;
           PasswordValidator.field_p = param5;
           DelegatingCanvas.field_d = null;
           GameEntity.field_o = param1;
-          kc.field_c = param4;
+          MembershipScreenshotPreview.field_c = param4;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

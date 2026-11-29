@@ -94,9 +94,9 @@ final class AchievementNotification extends IntrusiveNode {
     final static void resetAccountFlowState(int param0) {
         ProgressMessageDialog.field_db = false;
         SoundCache.field_a = false;
-        rh.a(param0, (byte) -72);
-        DiskArchiveRequest.field_E = ok.field_a;
-        IndexedSpriteState.field_l = ok.field_a;
+        MeshDepthBuckets.setPendingAccountDialogAction(param0, (byte) -72);
+        DiskArchiveRequest.field_E = AccountFlowDefaults.field_a;
+        IndexedSpriteState.field_l = AccountFlowDefaults.field_a;
     }
 
     final static String formatBase37DisplayName(CharSequence param0, boolean param1) {

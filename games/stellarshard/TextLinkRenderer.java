@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ll implements WidgetRenderer {
+final class TextLinkRenderer implements WidgetRenderer {
     private int field_f;
     private int field_e;
     private BitmapFont field_a;
@@ -9,7 +9,7 @@ final class ll implements WidgetRenderer {
     static PcmStreamMixer field_c;
     static int field_d;
 
-    final static void c(int param0) {
+    final static void returnToEmptyLoginForm(int param0) {
         String var2 = (String) null;
         AccountRegistrationPanel.a((String) null, "", 99);
         if (param0 != 32270) {
@@ -17,16 +17,16 @@ final class ll implements WidgetRenderer {
         }
     }
 
-    public ll() {
+    public TextLinkRenderer() {
         this.field_f = 1;
         this.field_a = WidgetStyleProperties.field_V;
         this.field_e = 1;
     }
 
-    public static void b(int param0) {
+    public static void clearLinkRendererSupportReferences(int param0) {
         field_c = null;
         if (param0 != 512) {
-          ll.c(-17);
+          TextLinkRenderer.returnToEmptyLoginForm(-17);
         }
     }
 
@@ -93,7 +93,7 @@ final class ll implements WidgetRenderer {
         }
     }
 
-    ll(BitmapFont param0, int param1, int param2) {
+    TextLinkRenderer(BitmapFont param0, int param1, int param2) {
         try {
           this.field_f = param2;
           this.field_a = param0;
@@ -103,7 +103,7 @@ final class ll implements WidgetRenderer {
         }
     }
 
-    final static void a(int param0) {
+    final static void resetTitleAnimation(int param0) {
         AccountCreationResultPanel.field_pb = 512;
         if (param0 != 16) {
           field_d = 114;

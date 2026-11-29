@@ -20,7 +20,7 @@ class Base37LoginCredentials extends LoginCredentials {
         if (param0 == ~LoginIdentifier.field_c.status) {
           return false;
         }
-        dupTemp$2 = ih.correctedCurrentTimeMillis((byte) -98);
+        dupTemp$2 = ClientClock.correctedCurrentTimeMillis((byte) -98);
         t.field_d = dupTemp$2;
         PacketBuffer.field_o = dupTemp$2;
         if (LoginIdentifier.field_c.status != 1) {

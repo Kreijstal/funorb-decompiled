@@ -59,7 +59,7 @@ final class DirectByteStorage extends ByteStorage {
             stackIn_2_0 = null;
             return (CoverageBitmapFont) (stackIn_2_0);
           }
-          var2 = new CoverageBitmapFont(param1, ArchiveGroupLoadingStatus.field_c, RasterBuffer.field_c, vc.field_b, ih.field_d, ObjectCacheEntry.field_w, ih.field_b);
+          var2 = new CoverageBitmapFont(param1, ArchiveGroupLoadingStatus.field_c, RasterBuffer.field_c, ArchiveLoadStep.field_b, ClientClock.field_d, ObjectCacheEntry.field_w, ClientClock.field_b);
           if (param0 != 2376) {
             field_g = (Sprite[]) null;
           }

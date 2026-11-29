@@ -43,12 +43,12 @@ final class EmailDomainLabelValidator {
             if (var4 == 45) {
               if (0 == var3 ||
                 var3 == -1 + var2_int) {
-                stackIn_17_0 = h.field_a;
+                stackIn_17_0 = LoginCredentialsFactory.field_a;
                 return stackIn_17_0;
               }
             } else {
               if (PasswordValidator.field_m.indexOf(var4) == -1) {
-                stackIn_21_0 = h.field_a;
+                stackIn_21_0 = LoginCredentialsFactory.field_a;
                 return stackIn_21_0;
               }
             }

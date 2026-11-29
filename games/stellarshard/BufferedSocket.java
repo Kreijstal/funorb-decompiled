@@ -44,8 +44,8 @@ final class BufferedSocket implements Runnable {
         IndexedSprite[] var5 = bf.a("screen_options", (byte) 37, "commonui", param2);
         StripedProgressWidget.field_F = new IndexedSprite[4];
         LoginCredentialKind.field_c = new IndexedSprite[4];
-        sb.field_c = new IndexedSprite[4];
-        IndexedSprite[][] var6 = new IndexedSprite[][]{sb.field_c, LoginCredentialKind.field_c, StripedProgressWidget.field_F};
+        DualLinkHashTable.field_c = new IndexedSprite[4];
+        IndexedSprite[][] var6 = new IndexedSprite[][]{DualLinkHashTable.field_c, LoginCredentialKind.field_c, StripedProgressWidget.field_F};
         int[][] var19 = new int[4][];
         int[][] var16 = var19;
         int[][] var7 = var16;
@@ -282,7 +282,7 @@ final class BufferedSocket implements Runnable {
           if (GzipDecompressor.field_d != LoginPanel.field_O) {
             return false;
           }
-          var2_long = ih.correctedCurrentTimeMillis((byte) -98);
+          var2_long = ClientClock.correctedCurrentTimeMillis((byte) -98);
           if (PendingRankingTableRequest.field_n != 0 &&
             PendingRankingTableRequest.field_k < 0) {
             var4_ref_fa = (DelayedInboundPacket) (TextLineMetrics.field_e.beginForward(-103));
