@@ -17,7 +17,7 @@ final class MixedSupport051 {
           MixedSupport070.integerState0396 = 0;
           StartupArchiveLoadQueue.performAction0199((byte) 71);
           if (0 == MixedSupport070.integerState0396 % 20) {
-            RenderingSupport002.performAction0247(true);
+            TileSpriteRenderer.performAction0247(true);
             return;
           }
           return;
@@ -26,7 +26,7 @@ final class MixedSupport051 {
         if (0 != MixedSupport070.integerState0396 % 20) {
           return;
         }
-        RenderingSupport002.performAction0247(true);
+        TileSpriteRenderer.performAction0247(true);
     }
 
     final static void performAction0601(byte byteArgument1) {
@@ -47,10 +47,10 @@ final class MixedSupport051 {
         MixedSupport035.rgbSpriteArrayArrayState0006[0][2].drawScaled(108 + integerArgument1, integerLocal1 + 36, 18, 18);
         MixedSupport035.rgbSpriteArrayArrayState0006[0][2].drawScaled(integerArgument1 + 126, 36 + integerLocal1, 18, 18);
         ComponentDecorator.rgbSpriteState0034.draw(156 + integerArgument1, 10 + integerLocal1);
-        RenderingSupport002.performAction0243(0, 2, 6, 230 + integerArgument1, 36 + integerLocal1, 3, -2);
-        RenderingSupport002.performAction0243(0, 2, 12, integerArgument1 + 230, integerLocal1 + 18, 3, -1);
-        RenderingSupport002.performAction0243(0, 2, 8, integerArgument1 + 230, integerLocal1, 3, -1);
-        RenderingSupport002.performAction0243(0, 2, 1, integerArgument1 + 248, integerLocal1 + 36, 2, -2);
+        TileSpriteRenderer.drawHalfSizeMaskedTile(0, 2, 6, 230 + integerArgument1, 36 + integerLocal1, 3, -2);
+        TileSpriteRenderer.drawHalfSizeMaskedTile(0, 2, 12, integerArgument1 + 230, integerLocal1 + 18, 3, -1);
+        TileSpriteRenderer.drawHalfSizeMaskedTile(0, 2, 8, integerArgument1 + 230, integerLocal1, 3, -1);
+        TileSpriteRenderer.drawHalfSizeMaskedTile(0, 2, 1, integerArgument1 + 248, integerLocal1 + 36, 2, -2);
         integerLocal1 = integerLocal1 + (54 + (AgeValidator.integerState0360 == 1 ? 8 : 16));
         MixedSupport035.rgbSpriteArrayArrayState0006[3][1].drawScaled(82 + integerArgument1, integerLocal1, 18, 18);
         integerLocal1 = integerLocal1 + MixedSupport045.computeInteger0552(140, 0, integerLocal1, EditableTextField.stringState0480, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, 110 + integerArgument1) * 16;

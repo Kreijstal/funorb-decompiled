@@ -23,7 +23,7 @@ final class GameBoardSet {
     static String stringState0140;
     int integerState0173;
 
-    final int computeInteger0403(int integerArgument1) {
+    final int pickPenaltyTile(int integerArgument1) {
         if (integerArgument1 != 6) {
           this.bucketBoardArrayState0001 = (BucketBoard[]) null;
         }
@@ -64,7 +64,7 @@ final class GameBoardSet {
         DualNode.integerArrayState0018[44] = 71;
     }
 
-    final void performAction0401(int integerArgument1, byte byteArgument2) {
+    final void finishGameWithWinner(int integerArgument1, byte byteArgument2) {
         int integerLocal1 = 0;
         BucketBoard bucketBoardLocal2;
         int integerLocal3;

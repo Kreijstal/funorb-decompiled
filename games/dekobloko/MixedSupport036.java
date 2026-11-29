@@ -47,7 +47,7 @@ final class MixedSupport036 {
         if (RichTextLayout.computeBoolean0399((byte) 80)) {
           booleanArgument2 = false;
         }
-        RenderingSupport002.performAction0249(booleanArgument2, 1);
+        TileSpriteRenderer.performAction0249(booleanArgument2, 1);
         MixedSupport126.performAction1626((byte) 54);
         if (integerArgument1 != 5) {
           stringState0167 = (String) null;

@@ -13,7 +13,7 @@ final class RenderingSupport003 {
     static volatile boolean booleanState0055;
     static boolean booleanState0056;
 
-    final static int computeInteger0572(BucketBoard bucketBoardArgument1, int integerArgument2) {
+    final static int getBoardFillTier(BucketBoard bucketBoardArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         int stackIntegerLocal2 = 0;
         int stackIntegerLocal3 = 0;
@@ -38,7 +38,7 @@ final class RenderingSupport003 {
           integerLocal10 = 10000 / bucketBoardArgument1.boardWidth;
           if (integerArgument2 <= 14) {
             bucketBoardLocal13 = (BucketBoard) null;
-            RenderingSupport003.computeInteger0572((BucketBoard) null, 96);
+            RenderingSupport003.getBoardFillTier((BucketBoard) null, 96);
           }
           for (integerLocal11 = bucketBoardArgument1.integerState0473; bucketBoardArgument1.boardHeight > integerLocal11; integerLocal11++) {
             for (integerLocal1 = 0; bucketBoardArgument1.boardWidth > integerLocal1; integerLocal1++) {

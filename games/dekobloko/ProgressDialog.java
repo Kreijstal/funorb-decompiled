@@ -24,7 +24,7 @@ final class ProgressDialog extends ResizableModalDialog {
         animatedTileRegionLocal2.integerState0811 = integerArgument7;
         nodeDequeLocal1.addFirst(animatedTileRegionLocal2, 2777);
         int integerLocal3 = -11 / ((integerArgument8 - 10) / 35);
-        animatedTileRegionLocal2.performAction1667(11976, integerArgument4);
+        animatedTileRegionLocal2.splitRegionAboveAnimationThreshold(11976, integerArgument4);
         return nodeDequeLocal1;
     }
 
@@ -231,10 +231,10 @@ final class ProgressDialog extends ResizableModalDialog {
                     integerLocal28 = 0;
                     integerLocal33 = integerLocal28;
                     while (integerLocal20 > integerLocal28) {
-                      classArrayLocal23[integerLocal28] = RenderingSupport002.resolveTypeDescriptor(stringArrayLocal21[integerLocal28], (byte) -122);
+                      classArrayLocal23[integerLocal28] = TileSpriteRenderer.resolveTypeDescriptor(stringArrayLocal21[integerLocal28], (byte) -122);
                       integerLocal28++;
                     }
-                    mixedSupport071Local29.asyncTaskArrayState0001[integerLocal1] = platformServiceArgument2.requestDeclaredMethod(-10962, stringLocal19, RenderingSupport002.resolveTypeDescriptor(stringLocal31, (byte) -108), classArrayLocal23);
+                    mixedSupport071Local29.asyncTaskArrayState0001[integerLocal1] = platformServiceArgument2.requestDeclaredMethod(-10962, stringLocal19, TileSpriteRenderer.resolveTypeDescriptor(stringLocal31, (byte) -108), classArrayLocal23);
                     mixedSupport071Local29.byteArrayArrayArrayState0002[integerLocal1] = byteArrayArrayLocal32;
                   }
                 } else {
@@ -248,7 +248,7 @@ final class ProgressDialog extends ResizableModalDialog {
                   }
                   mixedSupport071Local29.integerArrayState0138[integerLocal1] = integerLocal13;
                   mixedSupport071Local29.integerArrayState0136[integerLocal1] = integerLocal20;
-                  mixedSupport071Local29.asyncTaskArrayState0002[integerLocal1] = platformServiceArgument2.requestDeclaredField(false, stringLocal26, RenderingSupport002.resolveTypeDescriptor(stringLocal27, (byte) 9));
+                  mixedSupport071Local29.asyncTaskArrayState0002[integerLocal1] = platformServiceArgument2.requestDeclaredField(false, stringLocal26, TileSpriteRenderer.resolveTypeDescriptor(stringLocal27, (byte) 9));
                 }
               } catch (java.lang.ClassNotFoundException caughtParameterLocal34) {
                 caughtExceptionLocal11 = caughtParameterLocal34;

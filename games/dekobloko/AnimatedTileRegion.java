@@ -19,7 +19,7 @@ final class AnimatedTileRegion extends HashNode {
     static long[][] longArrayArrayState0002;
     static String stringState0566;
 
-    final void performAction1667(int integerArgument1, int integerArgument2) {
+    final void splitRegionAboveAnimationThreshold(int integerArgument1, int integerArgument2) {
         IndexedSprite stackIndexedSpriteLocal1 = null;
         IndexedSprite stackIndexedSpriteLocal2 = null;
         IndexedSprite stackIndexedSpriteLocal3 = null;
@@ -306,14 +306,14 @@ final class AnimatedTileRegion extends HashNode {
             }
           }
         }
-        this.performAction1669((byte) 116);
-        animatedTileRegionLocal25.performAction1669((byte) -110);
+        this.trimEmptyRegionEdges((byte) 116);
+        animatedTileRegionLocal25.trimEmptyRegionEdges((byte) -110);
         animatedTileRegionLocal25.previous = this.previous;
         animatedTileRegionLocal25.next = (HashNode) (this);
         animatedTileRegionLocal25.next.previous = (HashNode) ((Object) animatedTileRegionLocal25);
         animatedTileRegionLocal25.previous.next = (HashNode) ((Object) animatedTileRegionLocal25);
-        this.performAction1667(11976, integerArgument2);
-        animatedTileRegionLocal25.performAction1667(integerArgument1, integerArgument2);
+        this.splitRegionAboveAnimationThreshold(11976, integerArgument2);
+        animatedTileRegionLocal25.splitRegionAboveAnimationThreshold(integerArgument1, integerArgument2);
     }
 
     final static boolean computeBoolean1668(byte byteArgument1) {
@@ -343,7 +343,7 @@ final class AnimatedTileRegion extends HashNode {
         return stackBooleanLocal1;
     }
 
-    private final void performAction1669(byte byteArgument1) {
+    private final void trimEmptyRegionEdges(byte byteArgument1) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         IndexedSprite stackIndexedSpriteLocal3 = null;

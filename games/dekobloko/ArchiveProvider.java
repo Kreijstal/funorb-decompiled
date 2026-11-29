@@ -82,10 +82,10 @@ abstract class ArchiveProvider {
         RuntimeException runtimeExceptionLocal5 = null;
         integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          networkSupport005Local3 = (AchievementSubmission) (RenderingSupport002.nodeDequeState0004.beginBackward((byte) -112));
+          networkSupport005Local3 = (AchievementSubmission) (TileSpriteRenderer.nodeDequeState0004.beginBackward((byte) -112));
           while (networkSupport005Local3 != null) {
             MixedSupport070.performAction0912(integerArgument2, -15016, networkSupport005Local3);
-            networkSupport005Local3 = (AchievementSubmission) (RenderingSupport002.nodeDequeState0004.nextBackward(true));
+            networkSupport005Local3 = (AchievementSubmission) (TileSpriteRenderer.nodeDequeState0004.nextBackward(true));
           }
           if (booleanArgument1) {
             ArchiveProvider.performAction1165(true, -48);

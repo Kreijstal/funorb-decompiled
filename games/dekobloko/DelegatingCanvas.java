@@ -70,7 +70,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
             mixedSupport033Local15.unlink((byte) 112);
           } else {
             if (integerLocal5 == 1) {
-              networkSupport005Local16 = (AchievementSubmission) (RenderingSupport002.nodeDequeState0004.beginBackward((byte) -66));
+              networkSupport005Local16 = (AchievementSubmission) (TileSpriteRenderer.nodeDequeState0004.beginBackward((byte) -66));
               if (networkSupport005Local16 == null) {
                 NodeHashTable.performAction1498(127);
                 return;

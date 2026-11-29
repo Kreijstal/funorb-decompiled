@@ -172,7 +172,7 @@ class RichTextWidget extends InteractiveComponent {
 
     final static void performAction1359(float floatArgument1, int integerArgument2, String stringArgument3) {
         try {
-          RenderingSupport002.floatState0002 = floatArgument1;
+          TileSpriteRenderer.floatState0002 = floatArgument1;
           LoginPanel.stringState0227 = stringArgument3;
           int integerLocal1 = 79 / ((-18 - integerArgument2) / 58);
         } catch (RuntimeException runtimeException) {

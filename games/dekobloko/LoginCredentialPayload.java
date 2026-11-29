@@ -114,10 +114,10 @@ abstract class LoginCredentialPayload {
         } else {
           integerLocal1 = integerLocal1 + Bzip2State.floorDivideByPositiveDivisor(23841, 80, integerArgument4 * 18 + 40);
         }
-        RenderingSupport002.performAction0243(integerArgument1, 2, 5, integerArgument2 + 18, integerArgument3 + 73, -2, -2);
-        RenderingSupport002.performAction0243(integerArgument1, 2, 12, 18 + integerArgument2, integerArgument3 + 55, -2, -1);
-        RenderingSupport002.performAction0243(integerArgument1, 2, 8, 18 + integerArgument2, 36 + (integerArgument3 + 1), -2, -1);
-        RenderingSupport002.performAction0243(integerArgument1, 2, 2, integerArgument2, 1 + integerArgument3 + 72, -1, -2);
+        TileSpriteRenderer.drawHalfSizeMaskedTile(integerArgument1, 2, 5, integerArgument2 + 18, integerArgument3 + 73, -2, -2);
+        TileSpriteRenderer.drawHalfSizeMaskedTile(integerArgument1, 2, 12, 18 + integerArgument2, integerArgument3 + 55, -2, -1);
+        TileSpriteRenderer.drawHalfSizeMaskedTile(integerArgument1, 2, 8, 18 + integerArgument2, 36 + (integerArgument3 + 1), -2, -1);
+        TileSpriteRenderer.drawHalfSizeMaskedTile(integerArgument1, 2, 2, integerArgument2, 1 + integerArgument3 + 72, -1, -2);
         MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument1][2].drawScaled(integerArgument2 - 18, 72 + integerArgument3, 18, 18);
         MixedSupport035.rgbSpriteArrayArrayState0006[integerArgument1][2].drawScaled(-36 + integerArgument2, integerArgument3 + 72, 18, 18);
         integerLocal5 = 16 / ((59 - integerArgument6) / 43);

@@ -91,7 +91,7 @@ final class ReturnedShape {
           }
           TextHotspotBounds.uiComponentPart026State0001.setProgress(booleanArgument2, floatArgument3, 4210752, stringArgument4);
           SoftwareRaster.clearRaster();
-          RenderingSupport002.performAction0248(true, integerArgument1 + 106);
+          TileSpriteRenderer.performAction0248(true, integerArgument1 + 106);
           if (integerArgument1 != 12) {
             mixedSupport106State0009 = (QuickChatParameterKind) null;
           }

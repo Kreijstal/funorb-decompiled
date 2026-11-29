@@ -49,7 +49,7 @@ final class MixedSupport033 extends HashNode {
         }
     }
 
-    final static GameMenuPanel computeRenderingSupport0070497(boolean booleanArgument1, boolean booleanArgument2, int integerArgument3, boolean booleanArgument4, boolean booleanArgument5, int integerArgument6, boolean booleanArgument7, boolean booleanArgument8) {
+    final static GameMenuPanel buildGameMenu(boolean booleanArgument1, boolean booleanArgument2, int integerArgument3, boolean booleanArgument4, boolean booleanArgument5, int integerArgument6, boolean booleanArgument7, boolean booleanArgument8) {
         GameMenuPanel stackRenderingSupport007Local1 = null;
         boolean stackBooleanLocal2 = false;
         GameMenuPanel stackRenderingSupport007Local3 = null;
@@ -99,7 +99,7 @@ final class MixedSupport033 extends HashNode {
           renderingSupport007Local19.addMenuOption(new GameMenuOption(5, BirthDateInput.stringState0581, DefaultTextWidgetRenderer.renderingSupport009State0001), 119);
         }
         if (integerArgument6 != 32357) {
-          MixedSupport033.computeRenderingSupport0070497(false, true, 98, true, false, 42, false, false);
+          MixedSupport033.buildGameMenu(false, true, 98, true, false, 42, false, false);
         }
         gameDomainSupport002Local10 = new GameMenuOption(6, MixedSupport101.stringState0434, DefaultTextWidgetRenderer.renderingSupport009State0001);
         gameDomainSupport002Local11 = new GameMenuOption(7, MixedSupport040.stringState0179, DefaultTextWidgetRenderer.renderingSupport009State0001);
@@ -200,7 +200,7 @@ final class MixedSupport033 extends HashNode {
         return renderingSupport007Local19;
     }
 
-    final static int computeInteger0495(BucketBoard bucketBoardArgument1, BucketBoard bucketBoardArgument2, int integerArgument3, byte byteArgument4) {
+    final static int getRelativeBoardFillTier(BucketBoard bucketBoardArgument1, BucketBoard bucketBoardArgument2, int integerArgument3, byte byteArgument4) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -215,10 +215,10 @@ final class MixedSupport033 extends HashNode {
         RuntimeException caughtExceptionLocal12 = null;
         try {
           if (byteArgument4 != -119) {
-            MixedSupport033.computeRenderingSupport0070497(false, true, -83, false, false, 55, true, true);
+            MixedSupport033.buildGameMenu(false, true, -83, false, false, 55, true, true);
           }
-          integerLocal1 = RenderingSupport003.computeInteger0572(bucketBoardArgument1, byteArgument4 ^ -54);
-          integerLocal3 = RenderingSupport003.computeInteger0572(bucketBoardArgument2, 40);
+          integerLocal1 = RenderingSupport003.getBoardFillTier(bucketBoardArgument1, byteArgument4 ^ -54);
+          integerLocal3 = RenderingSupport003.getBoardFillTier(bucketBoardArgument2, 40);
           if (2 + integerLocal1 <= integerLocal3) {
             stackIntegerLocal6 = 3;
             return stackIntegerLocal6;
@@ -261,7 +261,7 @@ final class MixedSupport033 extends HashNode {
         RuntimeException caughtExceptionLocal8 = null;
         try {
           if (integerArgument1 != -11079) {
-            MixedSupport033.computeRenderingSupport0070497(false, false, 6, true, true, -105, true, true);
+            MixedSupport033.buildGameMenu(false, false, 6, true, true, -105, true, true);
           }
           if (AccountFieldStatusIndicator.mixedSupport004State0003 == ModalDialogHost.mixedSupport004State0001) {
             stackObjectLocal2 = null;

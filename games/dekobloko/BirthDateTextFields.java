@@ -384,7 +384,7 @@ final class BirthDateTextFields extends BirthDateInput {
           for (integerLocal4 = 0; integerLocal4 < 8; integerLocal4++) {
             integerArrayLocal1[integerLocal4] = 0;
           }
-          MixedSupport087.performAction1134(ComponentContainer.gameSessionState0002.computeInteger1323(booleanArgument3), LevelProgressStateRequest.musicTrackArrayArrayState0001[0][0], true);
+          MixedSupport087.performAction1134(ComponentContainer.gameSessionState0002.getGameMusicVariant(booleanArgument3), LevelProgressStateRequest.musicTrackArrayArrayState0001[0][0], true);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "pn.V(" + booleanArgument1 + ',' + booleanArgument2 + ',' + booleanArgument3 + ')');
         }

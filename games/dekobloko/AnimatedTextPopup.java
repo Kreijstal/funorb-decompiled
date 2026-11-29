@@ -239,7 +239,7 @@ final class AnimatedTextPopup extends HashNode {
               stackIntegerLocal10 = integerLocal52;
               stackIntegerLocal11 = integerLocal53;
               stackBooleanLocal12 = !(integerLocal1 >= integerLocal20);
-              RenderingSupport002.performAction0245((RgbSprite) (stackObjectLocal4), (IndexedSprite) (stackObjectLocal5), stackIntegerLocal6, stackIntegerLocal7, stackIntegerLocal8, stackIntegerLocal9, stackIntegerLocal10, stackIntegerLocal11, stackBooleanLocal12, false, integerLocal55, -1);
+              TileSpriteRenderer.drawProjectedTileQuad((RgbSprite) (stackObjectLocal4), (IndexedSprite) (stackObjectLocal5), stackIntegerLocal6, stackIntegerLocal7, stackIntegerLocal8, stackIntegerLocal9, stackIntegerLocal10, stackIntegerLocal11, stackBooleanLocal12, false, integerLocal55, -1);
             } else {
               if (integerLocal48 < integerLocal35) {
                 integerLocal35 = integerLocal48;

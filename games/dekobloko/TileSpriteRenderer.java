@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class RenderingSupport002 {
+final class TileSpriteRenderer {
     static int integerState0112;
     static NodeDeque nodeDequeState0004;
     static float floatState0002;
@@ -160,7 +160,7 @@ final class RenderingSupport002 {
         }
     }
 
-    final static void performAction0243(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
+    final static void drawHalfSizeMaskedTile(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -199,7 +199,7 @@ final class RenderingSupport002 {
         try {
           if (byteArgument1 < 112) {
             sceneWidgetLocal5 = (SceneWidget) null;
-            RenderingSupport002.performAction0244(-46, (SceneWidget) null, 53);
+            TileSpriteRenderer.performAction0244(-46, (SceneWidget) null, 53);
           }
           for (integerLocal1 = 0; rgbSpriteArrayArgument2.length > integerLocal1; integerLocal1++) {
             rgbSpriteLocal3 = rgbSpriteArrayArgument2[integerLocal1];
@@ -224,7 +224,7 @@ final class RenderingSupport002 {
         }
     }
 
-    final static void performAction0245(RgbSprite rgbSpriteArgument1, IndexedSprite indexedSpriteArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8, boolean booleanArgument9, boolean booleanArgument10, int integerArgument11, int integerArgument12) {
+    final static void drawProjectedTileQuad(RgbSprite rgbSpriteArgument1, IndexedSprite indexedSpriteArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8, boolean booleanArgument9, boolean booleanArgument10, int integerArgument11, int integerArgument12) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3;
@@ -322,7 +322,7 @@ final class RenderingSupport002 {
         MixedSupport005.uiComponentPart016State0001.drawAllLayers(0, 0, (byte) -72);
     }
 
-    final static RgbSprite computeRgbSprite0242(int integerArgument1, int integerArgument2, int integerArgument3) {
+    final static RgbSprite buildMaskedTileSprite(int integerArgument1, int integerArgument2, int integerArgument3) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = 0;

@@ -1983,7 +1983,7 @@ final class GameMenuPanel {
         }
         if (17 == integerLocal1 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
-          ComponentContainer.gameSessionState0002.performAction1325(integerArgument1 ^ -77);
+          ComponentContainer.gameSessionState0002.sendRematchRequest(integerArgument1 ^ -77);
           VerticalScrollPane.performAction1129(-72);
           return true;
         }
@@ -2266,7 +2266,7 @@ final class GameMenuPanel {
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ComponentContainer.gameSessionState0002.finishSinglePlayerSession((byte) 100);
           HighscoreTableRequests.booleanState0005 = false;
-          ComponentContainer.renderingSupport007State0006 = MixedSupport033.computeRenderingSupport0070497(false, false, 0, false, ComponentContainer.gameSessionState0002.booleanState0147, 32357, false, false);
+          ComponentContainer.renderingSupport007State0006 = MixedSupport033.buildGameMenu(false, false, 0, false, ComponentContainer.gameSessionState0002.booleanState0147, 32357, false, false);
           MixedSupport133.performAction1677((byte) -30);
           DisplayMode.performAction0341(booleanArgument2, 95);
           VerticalScrollPane.performAction1129(126);
@@ -2274,21 +2274,21 @@ final class GameMenuPanel {
         }
         if (integerLocal1 == 15 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
-          ComponentContainer.gameSessionState0002.performAction1319(-62);
+          ComponentContainer.gameSessionState0002.sendDrawRequest(-62);
           AccountValidationResult.performAction0205(true);
           VerticalScrollPane.performAction1129(124);
           return true;
         }
         if (integerLocal1 == 16 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
-          ComponentContainer.gameSessionState0002.performAction1334(-49);
+          ComponentContainer.gameSessionState0002.sendResignRequest(-49);
           AccountValidationResult.performAction0205(true);
           VerticalScrollPane.performAction1129(-19);
           return true;
         }
         if (integerLocal1 == 17 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
-          ComponentContainer.gameSessionState0002.performAction1325(-89);
+          ComponentContainer.gameSessionState0002.sendRematchRequest(-89);
           AccountValidationResult.performAction0205(true);
           VerticalScrollPane.performAction1129(122);
           return true;

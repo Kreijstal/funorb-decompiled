@@ -129,7 +129,7 @@ final class QuickChatHelpPanel extends SceneWidget {
         boolean stackBooleanLocal2 = false;
         if (integerArgument1 != -1) {
           nodeDequeLocal1 = (NodeDeque) null;
-          QuickChatHelpPanel.performAction0157((byte) 4, 96, (NodeDeque) null);
+          QuickChatHelpPanel.splitAnimatedTileRegions((byte) 4, 96, (NodeDeque) null);
         }
         boolean frameRemainderLocal3 = true;
         this.performAction1772(false, true);
@@ -144,7 +144,7 @@ final class QuickChatHelpPanel extends SceneWidget {
         return stackBooleanLocal2;
     }
 
-    final static void performAction0157(byte byteArgument1, int integerArgument2, NodeDeque nodeDequeArgument3) {
+    final static void splitAnimatedTileRegions(byte byteArgument1, int integerArgument2, NodeDeque nodeDequeArgument3) {
         int integerLocal1 = 0;
         AnimatedTileRegion animatedTileRegionLocal2 = null;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -159,7 +159,7 @@ final class QuickChatHelpPanel extends SceneWidget {
           }
           animatedTileRegionLocal2 = (AnimatedTileRegion) (nodeDequeArgument3.beginBackward((byte) -119));
           while (animatedTileRegionLocal2 != null) {
-            animatedTileRegionLocal2.performAction1667(11976, integerArgument2);
+            animatedTileRegionLocal2.splitRegionAboveAnimationThreshold(11976, integerArgument2);
             animatedTileRegionLocal2 = (AnimatedTileRegion) (nodeDequeArgument3.nextBackward(true));
           }
           return;

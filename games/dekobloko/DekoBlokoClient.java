@@ -361,7 +361,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                     if (IterableNodeCollection.booleanState0193) {
                       GameDomainSupport001.performAction0097(true);
                       SectorCacheStore.performAction0903(true);
-                      ComponentContainer.renderingSupport007State0006 = MixedSupport033.computeRenderingSupport0070497(false, false, 0, false, false, 32357, false, false);
+                      ComponentContainer.renderingSupport007State0006 = MixedSupport033.buildGameMenu(false, false, 0, false, false, 32357, false, false);
                       DisplayMode.performAction0341(false, 126);
                       MixedSupport133.performAction1677((byte) -124);
                       LoginCredentialPayload.booleanState0049 = false;
@@ -517,7 +517,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                     } else {
                       musicTrackArrayLocal50 = IsaacRandom.musicTrackArrayState0001;
                     }
-                    MixedSupport087.performAction1134(gameSessionLocal47.computeInteger1323(true), musicTrackArrayLocal50[0], true);
+                    MixedSupport087.performAction1134(gameSessionLocal47.getGameMusicVariant(true), musicTrackArrayLocal50[0], true);
                     continue scanLoop2;
                   }
                   if (HashNode.integerState0070 == 60) {
@@ -550,7 +550,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                       stackObjectLocal13 = objectLocal29;
                       stackBooleanLocal14 = (~integerLocal27 == ~((GameSession) (objectLocal26)).integerState0612);
                       ((BucketBoard) stackObjectLocal13).decodeMultiplayerSnapshot(stackBooleanLocal14, LabeledWidgetContainer.cipherPacketBufferState0001, (byte) 118);
-                      ((GameSession) (objectLocal26)).performAction1317(true, (BucketBoard) (objectLocal29), 600, 200, ((BucketBoard) (objectLocal29)).livesRemaining, integerLocal27, false);
+                      ((GameSession) (objectLocal26)).advanceBucketShatterAnimation(true, (BucketBoard) (objectLocal29), 600, 200, ((BucketBoard) (objectLocal29)).livesRemaining, integerLocal27, false);
                       if (((GameSession) (objectLocal26)).integerState0612 != integerLocal27) {
                         continue scanLoop2;
                       }
@@ -746,7 +746,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                         }
                         integerLocal30++;
                       }
-                      ((GameSession) (objectLocal26)).mixedSupport028State0001.performAction0401(integerLocal27, (byte) -70);
+                      ((GameSession) (objectLocal26)).mixedSupport028State0001.finishGameWithWinner(integerLocal27, (byte) -70);
                       ((GameSession) (objectLocal26)).queueMatchResultBanner(100);
                       if (((GameSession) (objectLocal26)).integerState0612 >= 0) {
                         AccountValidationResult.performAction0205(true);
@@ -818,7 +818,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                       if (LoginCredentialPayload.booleanState0049) {
                         AccountCreationResultPanel.performAction1814(1, -99, false, 0, true, MixedSupport004.stringState0017);
                       }
-                      ComponentContainer.renderingSupport007State0006 = MixedSupport033.computeRenderingSupport0070497(false, false, 0, false, false, 32357, false, false);
+                      ComponentContainer.renderingSupport007State0006 = MixedSupport033.buildGameMenu(false, false, 0, false, false, 32357, false, false);
                       DisplayMode.performAction0341(false, 96);
                       IterableNodeCollection.booleanState0193 = false;
                       LoginCredentialPayload.booleanState0049 = false;
@@ -1124,7 +1124,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                       break;
                     }
                     if (stackBooleanLocal5) {
-                      integerLocal20 = ComponentContainer.gameSessionState0002.computeBoolean1333(false) ? 1 : 0;
+                      integerLocal20 = ComponentContainer.gameSessionState0002.handleGameKeyboardInput(false) ? 1 : 0;
                       continue;
                     }
                     break;
@@ -1196,11 +1196,11 @@ public final class DekoBlokoClient extends FunOrbClient {
               }
               if (MixedSupport034.booleanState0042 &&
                 integerLocal12 != 0) {
-                UiComponent.gameSessionState0001.computeBoolean1333(false);
+                UiComponent.gameSessionState0001.handleGameKeyboardInput(false);
               }
               if (LoginCredentialPayload.booleanState0049 &&
                 integerLocal12 != 0) {
-                ComponentContainer.gameSessionState0002.computeBoolean1333(false);
+                ComponentContainer.gameSessionState0002.handleGameKeyboardInput(false);
               }
             }
           }
@@ -1502,7 +1502,7 @@ public final class DekoBlokoClient extends FunOrbClient {
           WhirlpoolHasher.clearStaticReferences(-20007);
           SynthesizerVoice.clearStaticReferences();
           MixedSupport040.clearStaticReferences(25988);
-          RenderingSupport002.resetStaticState(124);
+          TileSpriteRenderer.resetStaticState(124);
           MixedSupport013.clearStaticReferences((byte) 92);
           MixedSupport145.performAction1789(1);
           LabeledWidgetContainer.clearStaticReferences(-121);
@@ -2531,7 +2531,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                   sceneWidgetPart013Local46.booleanState0201 &&
                   (sceneWidgetPart013Local46.booleanState0205 ||
                   sceneWidgetPart013Local46.booleanState0200)) {
-                  RenderingSupport002.performAction0241(sceneWidgetPart013Local46.getRoomId(-36), (byte) -9, integerArgument6);
+                  TileSpriteRenderer.performAction0241(sceneWidgetPart013Local46.getRoomId(-36), (byte) -9, integerArgument6);
                 } else {
                   MixedSupport045.performAction0554(false, sceneWidgetPart013Local46.getRoomId(-87), integerArgument6);
                 }
@@ -2707,7 +2707,7 @@ public final class DekoBlokoClient extends FunOrbClient {
             }
             InterfaceSpriteThemeBuilder.configureInterfaceThemeFromSprites(320, LinkWidgetPainter.rgbSpriteArrayState0020, Framebuffer.renderingSupport010State0001, true, SceneWidgetNode.renderingSupport010State0002, 20, integerArgument1, 4, 1, 20, 20, 20, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, 14, 480, 240, CacheWorkQueue.rgbSpriteArrayState0016, 32, 16, 0, 5);
             FrameTimer.performAction0709(LinkWidgetPainter.rgbSpriteArrayState0020, SceneWidgetNode.renderingSupport010State0002, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, 320, 20, 0, 32, 20, 240, 4, 5, 20, Framebuffer.renderingSupport010State0001, CacheWorkQueue.rgbSpriteArrayState0016, 1, 14, 10406, 0, 16, 20);
-            ComponentContainer.renderingSupport007State0006 = MixedSupport033.computeRenderingSupport0070497(false, false, 0, false, false, 32357, false, false);
+            ComponentContainer.renderingSupport007State0006 = MixedSupport033.buildGameMenu(false, false, 0, false, false, 32357, false, false);
             FunOrbClient.setTargetFrameRate(50, -27096);
             CachedArchiveSource.performAction0945((byte) 86, 50);
             MixedSupport004.performAction0051(integerArgument1 + 4, 50);

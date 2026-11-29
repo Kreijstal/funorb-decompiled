@@ -29,7 +29,7 @@ final class MixedSupport127 {
         if (integerArgument3 <= 39) {
           return;
         }
-        RenderingSupport002.performAction0248(booleanArgument1, 91);
+        TileSpriteRenderer.performAction0248(booleanArgument1, 91);
     }
 
     final static void performAction1630(int integerArgument1, boolean booleanArgument2, boolean booleanArgument3, int integerArgument4) {

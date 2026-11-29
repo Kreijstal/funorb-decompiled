@@ -87,7 +87,7 @@ final class PlayerContextMenu {
             return true;
           }
           if (integerArgument3 == 2) {
-            RenderingSupport002.performAction0241(this.integerState0581, (byte) -9, integerArgument1);
+            TileSpriteRenderer.performAction0241(this.integerState0581, (byte) -9, integerArgument1);
             return true;
           }
           if (integerArgument3 == 3) {

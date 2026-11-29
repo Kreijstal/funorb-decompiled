@@ -481,7 +481,7 @@ final class GameAssets {
           }
           byteArrayLocal16 = GameTextResources.readNamedGameText(-77, "press_esc_to_accept");
           if (byteArrayLocal16 != null) {
-            RenderingSupport002.stringState0086 = MarkerSliderPainter.computeString1370(byteArrayLocal16, 2);
+            TileSpriteRenderer.stringState0086 = MarkerSliderPainter.computeString1370(byteArrayLocal16, 2);
           }
           byteArrayLocal17 = GameTextResources.readNamedGameText(-112, "keycode_rotateleft");
           if (null != byteArrayLocal17) {

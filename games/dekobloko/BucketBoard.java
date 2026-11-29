@@ -110,7 +110,7 @@ final class BucketBoard {
         return integerLocal2;
     }
 
-    private final boolean computeBoolean0995(int integerArgument1) {
+    private final boolean tryRotateFallingPieceClockwise(int integerArgument1) {
         int[] integerArrayLocal1 = null;
         int previousIntegerLocal2 = 0;
         int integerLocal3 = 0;
@@ -256,7 +256,7 @@ final class BucketBoard {
         return;
     }
 
-    private final int computeInteger0991(int integerArgument1) {
+    private final int getFallingPieceTimeLimit(int integerArgument1) {
         int integerLocal1 = 95 % ((integerArgument1 - 43) / 54);
         return 80 + this.dropIntervalTicks * this.boardHeight;
     }
@@ -292,8 +292,8 @@ final class BucketBoard {
         return integerLocal1;
     }
 
-    final static void performAction0972(int integerArgument1, boolean booleanArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, boolean booleanArgument7, int integerArgument8, boolean booleanArgument9, boolean booleanArgument10, boolean booleanArgument11, boolean booleanArgument12) {
-        MixedSupport122.performAction1602(16777215, integerArgument3, booleanArgument7, integerArgument8, booleanArgument11, booleanArgument12, booleanArgument2, 16777215, integerArgument1, integerArgument5, integerArgument4, (byte) 103, integerArgument6, booleanArgument9);
+    final static void updateInGameMenusAndDialogs(int integerArgument1, boolean booleanArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, boolean booleanArgument7, int integerArgument8, boolean booleanArgument9, boolean booleanArgument10, boolean booleanArgument11, boolean booleanArgument12) {
+        MixedSupport122.updateInGameMenuInput(16777215, integerArgument3, booleanArgument7, integerArgument8, booleanArgument11, booleanArgument12, booleanArgument2, 16777215, integerArgument1, integerArgument5, integerArgument4, (byte) 103, integerArgument6, booleanArgument9);
         if (!booleanArgument10) {
           BucketBoard.clearStaticReferences(-50);
         }
@@ -314,7 +314,7 @@ final class BucketBoard {
         }
     }
 
-    private final int computeInteger0978(boolean booleanArgument1, int integerArgument2, int integerArgument3, BucketBoard bucketBoardArgument4, boolean booleanArgument5, int integerArgument6, int integerArgument7, int integerArgument8, ReturnedShapeCache returnedShapeCacheArgument9, boolean booleanArgument10, byte byteArgument11) {
+    private final int markConnectedGroupForClearing(boolean booleanArgument1, int integerArgument2, int integerArgument3, BucketBoard bucketBoardArgument4, boolean booleanArgument5, int integerArgument6, int integerArgument7, int integerArgument8, ReturnedShapeCache returnedShapeCacheArgument9, boolean booleanArgument10, byte byteArgument11) {
         int previousIntegerLocal1 = 0;
         int previousIntegerLocal2 = 0;
         int stackIntegerLocal3 = 0;
@@ -360,7 +360,7 @@ final class BucketBoard {
             (integerLocal19 & -1879048193) == 23) {
             if (-2 == integerArgument6) {
               for (integerLocal22 = 0; integerLocal22 < 7; integerLocal22++) {
-                integerLocal21 = integerLocal21 + this.computeInteger0978(booleanArgument1, integerArgument2, integerArgument3, bucketBoardArgument4, booleanArgument5, integerLocal22, integerArgument7, integerArgument8, returnedShapeCacheArgument9, booleanArgument10, (byte) 111);
+                integerLocal21 = integerLocal21 + this.markConnectedGroupForClearing(booleanArgument1, integerArgument2, integerArgument3, bucketBoardArgument4, booleanArgument5, integerLocal22, integerArgument7, integerArgument8, returnedShapeCacheArgument9, booleanArgument10, (byte) 111);
               }
             }
             stackIntegerLocal4 = integerLocal21;
@@ -601,7 +601,7 @@ final class BucketBoard {
           }
         }
         if (obfuscationGuard != -1674843007) {
-          BucketBoard.computeBoolean0968(50, -101, 127, 94, false, 20, 66);
+          BucketBoard.handleInGameDialogInput(50, -101, 127, 94, false, 20, 66);
         }
         if (forceDrop != 0) {
           if (0 != this.forcedDropCountdown &&
@@ -633,7 +633,7 @@ final class BucketBoard {
         ReturnedShape returnedShapeLocal2;
         int integerLocal3;
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
-        this.performAction0985(0);
+        this.playReturnedShapeSound(0);
         for (integerLocal1 = 0; this.integerState0465 > integerLocal1; integerLocal1++) {
           if (this.returnedShapeArrayState0001[integerLocal1].integerState0692 != 0) {
             continue;
@@ -722,7 +722,7 @@ final class BucketBoard {
           this.integerArrayState0144 = new int[this.pieceWidth * this.pieceHeight];
           this.activePieceCells = new int[this.pieceWidth * this.pieceHeight];
           if (integerArgument1 <= 73) {
-            this.performAction0976(false);
+            this.stopFallingPiece(false);
           }
           this.integerArrayState0147 = new int[this.pieceWidth * this.pieceHeight];
           for (integerLocal6 = 0; this.pieceHeight * this.pieceWidth > integerLocal6; integerLocal6++) {
@@ -779,7 +779,7 @@ final class BucketBoard {
           }
           this.dropCountdown = stackIntegerLocal1;
           this.grounded = false;
-          this.forcedDropCountdown = this.computeInteger0991(123);
+          this.forcedDropCountdown = this.getFallingPieceTimeLimit(123);
           this.deepestPieceCenterY2 = this.getPieceCenterY2(32);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal18) {
@@ -951,13 +951,13 @@ final class BucketBoard {
     }
 
     private final void rotateClockwise(int integerArgument1) {
-        if (this.computeBoolean0995(21200)) {
+        if (this.tryRotateFallingPieceClockwise(21200)) {
           return;
         }
         if ((this.horizontalParity | this.verticalParity) != integerArgument1) {
           this.verticalParity = -this.verticalParity;
           this.horizontalParity = -this.horizontalParity;
-          if (this.computeBoolean0995(integerArgument1 ^ 21200)) {
+          if (this.tryRotateFallingPieceClockwise(integerArgument1 ^ 21200)) {
             return;
           }
           this.verticalParity = -this.verticalParity;
@@ -983,7 +983,7 @@ final class BucketBoard {
         return 0;
     }
 
-    final boolean computeBoolean0993(int integerArgument1) {
+    final boolean hasRemainingSpecialTiles(int integerArgument1) {
         int integerLocal1 = 0;
         int integerLocal2;
         int integerLocal3;
@@ -1003,12 +1003,12 @@ final class BucketBoard {
         }
         if (integerArgument1 != -22477) {
           bucketBoardLocal5 = (BucketBoard) null;
-          this.performAction0974((ReturnedShapeCache) null, 112, true, (BucketBoard) null);
+          this.resolveBoardAfterPlacement((ReturnedShapeCache) null, 112, true, (BucketBoard) null);
         }
         return false;
     }
 
-    final static boolean computeBoolean0968(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, boolean booleanArgument5, int integerArgument6, int integerArgument7) {
+    final static boolean handleInGameDialogInput(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, boolean booleanArgument5, int integerArgument6, int integerArgument7) {
         int integerLocal1 = -122 / ((integerArgument2 + 36) / 55);
         if (RichTextLayout.computeBoolean0399((byte) 69)) {
           CacheWorkQueue.performAction0740(-93, integerArgument7, booleanArgument5, integerArgument6);
@@ -1024,7 +1024,7 @@ final class BucketBoard {
         return booleanArgument5;
     }
 
-    final void performAction0976(boolean booleanArgument1) {
+    final void stopFallingPiece(boolean booleanArgument1) {
         if (booleanArgument1) {
           return;
         }
@@ -1034,7 +1034,7 @@ final class BucketBoard {
         this.integerState0454 = 0;
     }
 
-    final void performAction0974(ReturnedShapeCache returnedShapeCacheArgument1, int integerArgument2, boolean booleanArgument3, BucketBoard bucketBoardArgument4) {
+    final void resolveBoardAfterPlacement(ReturnedShapeCache returnedShapeCacheArgument1, int integerArgument2, boolean booleanArgument3, BucketBoard bucketBoardArgument4) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int discarded$4 = 0;
@@ -1128,7 +1128,7 @@ final class BucketBoard {
                 MixedSupport049.integerState0263 = 0;
                 integerLocal16 = 0;
                 for (integerLocal17 = 0; integerLocal17 < this.boardHeight * this.boardWidth; integerLocal17++) {
-                  integerLocal18 = this.computeInteger0978(true, 2, 4, bucketBoardArgument4, true, -1, integerLocal17, 1, returnedShapeCacheArgument1, false, (byte) 71);
+                  integerLocal18 = this.markConnectedGroupForClearing(true, 2, 4, bucketBoardArgument4, true, -1, integerLocal17, 1, returnedShapeCacheArgument1, false, (byte) 71);
                   if (integerLocal18 > 0) {
                     if (this.booleanState0108) {
                       if (this.areMarkedTilesTShaped(-101, integerLocal18)) {
@@ -1279,7 +1279,7 @@ final class BucketBoard {
             MixedSupport049.integerState0263 = 0;
             integerLocal16 = 0;
             for (integerLocal17 = 0; integerLocal17 < this.boardHeight * this.boardWidth; integerLocal17++) {
-              integerLocal18 = this.computeInteger0978(true, 2, 4, bucketBoardArgument4, true, -1, integerLocal17, 1, returnedShapeCacheArgument1, false, (byte) 71);
+              integerLocal18 = this.markConnectedGroupForClearing(true, 2, 4, bucketBoardArgument4, true, -1, integerLocal17, 1, returnedShapeCacheArgument1, false, (byte) 71);
               if (integerLocal18 > 0) {
                 if (this.booleanState0108) {
                   if (this.areMarkedTilesTShaped(-101, integerLocal18)) {
@@ -1362,12 +1362,12 @@ final class BucketBoard {
               for (integerLocal35 = -1 + this.boardWidth; integerLocal35 >= 0; integerLocal35--) {
                 integerLocal37 = this.settledCells[integerLocal17];
                 if (integerLocal37 == 25) {
-                  discarded$4 = this.computeInteger0978(false, 2, 1, bucketBoardArgument4, false, -2, this.boardWidth + integerLocal17, 3, returnedShapeCacheArgument1, false, (byte) 109);
-                  this.performAction0983(-1, this.boardWidth + integerLocal17, false);
+                  discarded$4 = this.markConnectedGroupForClearing(false, 2, 1, bucketBoardArgument4, false, -2, this.boardWidth + integerLocal17, 3, returnedShapeCacheArgument1, false, (byte) 109);
+                  this.activateAdjacentSpecialTile(-1, this.boardWidth + integerLocal17, false);
                 }
                 if (27 == integerLocal37) {
-                  discarded$5 = this.computeInteger0978(true, 2, 1, bucketBoardArgument4, true, -2, this.boardWidth + integerLocal17, 3, returnedShapeCacheArgument1, false, (byte) -99);
-                  this.performAction0983(-1, integerLocal17 + this.boardWidth, false);
+                  discarded$5 = this.markConnectedGroupForClearing(true, 2, 1, bucketBoardArgument4, true, -2, this.boardWidth + integerLocal17, 3, returnedShapeCacheArgument1, false, (byte) -99);
+                  this.activateAdjacentSpecialTile(-1, integerLocal17 + this.boardWidth, false);
                 }
                 integerLocal17--;
               }
@@ -1378,11 +1378,11 @@ final class BucketBoard {
                 integerLocal48 = this.settledCells[integerLocal17];
                 if (integerLocal48 == 25 &&
                   (this.settledCells[integerLocal17 + this.boardWidth] & 1879048192) == 0) {
-                  discarded$2 = this.computeInteger0978(false, 1, 1, bucketBoardArgument4, false, -1, integerLocal17 + this.boardWidth, 3, returnedShapeCacheArgument1, false, (byte) 123);
+                  discarded$2 = this.markConnectedGroupForClearing(false, 1, 1, bucketBoardArgument4, false, -1, integerLocal17 + this.boardWidth, 3, returnedShapeCacheArgument1, false, (byte) 123);
                 }
                 if (integerLocal48 == 27 &&
                   0 == (this.settledCells[this.boardWidth + integerLocal17] & 1879048192)) {
-                  discarded$3 = this.computeInteger0978(false, 1, 1, bucketBoardArgument4, true, -1, this.boardWidth + integerLocal17, 3, returnedShapeCacheArgument1, false, (byte) 72);
+                  discarded$3 = this.markConnectedGroupForClearing(false, 1, 1, bucketBoardArgument4, true, -1, this.boardWidth + integerLocal17, 3, returnedShapeCacheArgument1, false, (byte) 72);
                 }
                 integerLocal17--;
               }
@@ -1481,7 +1481,7 @@ final class BucketBoard {
                 integerLocal38 == 1) {
                 integerLocal40 = 1 << (7 & integerLocal36);
                 if (0 != (integerLocal16 & integerLocal40)) {
-                  integerLocal17 = integerLocal17 + this.computeInteger0978(true, integerLocal38, 1, bucketBoardArgument4, false, -1, integerLocal18, 3, returnedShapeCacheArgument1, true, (byte) -72);
+                  integerLocal17 = integerLocal17 + this.markConnectedGroupForClearing(true, integerLocal38, 1, bucketBoardArgument4, false, -1, integerLocal18, 3, returnedShapeCacheArgument1, true, (byte) -72);
                 }
               }
             }
@@ -1609,7 +1609,7 @@ final class BucketBoard {
         }
     }
 
-    private final void performAction0985(int integerArgument1) {
+    private final void playReturnedShapeSound(int integerArgument1) {
         if (integerArgument1 != 0) {
           this.integerState0496 = -32;
         }
@@ -1734,7 +1734,7 @@ final class BucketBoard {
         }
         if (integerArgument1 != 30968) {
           BucketBoard bucketBoardLocal2 = (BucketBoard) null;
-          this.performAction0974((ReturnedShapeCache) null, -76, false, (BucketBoard) null);
+          this.resolveBoardAfterPlacement((ReturnedShapeCache) null, -76, false, (BucketBoard) null);
         }
     }
 
@@ -1754,7 +1754,7 @@ final class BucketBoard {
         return integerArgument4;
     }
 
-    private final void performAction0983(int integerArgument1, int integerArgument2, boolean booleanArgument3) {
+    private final void activateAdjacentSpecialTile(int integerArgument1, int integerArgument2, boolean booleanArgument3) {
         int integerLocal1;
         integerLocal1 = this.settledCells[integerArgument2];
         if (booleanArgument3) {
@@ -1794,7 +1794,7 @@ final class BucketBoard {
         }
     }
 
-    private final boolean computeBoolean0998(int integerArgument1) {
+    private final boolean tryRotateFallingPieceCounterclockwise(int integerArgument1) {
         int[] integerArrayLocal1 = null;
         int previousIntegerLocal2 = 0;
         int integerLocal3 = 0;
@@ -1870,7 +1870,7 @@ final class BucketBoard {
         return true;
     }
 
-    final int computeInteger0963(int integerArgument1, byte byteArgument2, int integerArgument3) {
+    final int getFallingTileVerticalOffsetAt(int integerArgument1, byte byteArgument2, int integerArgument3) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -2205,7 +2205,7 @@ final class BucketBoard {
         }
     }
 
-    final boolean computeBoolean0987(int integerArgument1) {
+    final boolean hasReadyReturnedShapeOrAchievement(int integerArgument1) {
         int integerLocal1 = -106 % ((integerArgument1 + 22) / 51);
         if (this.integerState0465 > 0 &&
           this.returnedShapeArrayState0001[0].integerState0691 == 0) {
@@ -2399,7 +2399,7 @@ final class BucketBoard {
 
     private final void rotateCounterClockwise(boolean booleanArgument1) {
         boolean discarded$0 = false;
-        if (this.computeBoolean0998(0)) {
+        if (this.tryRotateFallingPieceCounterclockwise(0)) {
           return;
         }
         if (booleanArgument1) {
@@ -2408,7 +2408,7 @@ final class BucketBoard {
         if ((this.horizontalParity | this.verticalParity) != 0) {
           this.horizontalParity = -this.horizontalParity;
           this.verticalParity = -this.verticalParity;
-          if (this.computeBoolean0998(0)) {
+          if (this.tryRotateFallingPieceCounterclockwise(0)) {
             return;
           }
           this.horizontalParity = -this.horizontalParity;
@@ -2421,7 +2421,7 @@ final class BucketBoard {
         int discarded$1 = 0;
         int integerLocal3 = this.settledCells[integerArgument2];
         if (integerArgument4 != (-1879048193 & integerLocal3)) {
-          this.performAction0983(7 & integerArgument4, integerArgument2, false);
+          this.activateAdjacentSpecialTile(7 & integerArgument4, integerArgument2, false);
         } else {
           if ((integerLocal3 & 1879048192) < 1879048192) {
             integerLocal3 = integerLocal3 + 268435456;
@@ -2433,7 +2433,7 @@ final class BucketBoard {
         }
         if (byteArgument3 != -44) {
           ReturnedShapeCache returnedShapeCacheLocal4 = (ReturnedShapeCache) null;
-          discarded$1 = this.computeInteger0978(true, 26, -7, (BucketBoard) null, true, 84, -39, 24, (ReturnedShapeCache) null, false, (byte) -94);
+          discarded$1 = this.markConnectedGroupForClearing(true, 26, -7, (BucketBoard) null, true, 84, -39, 24, (ReturnedShapeCache) null, false, (byte) -94);
         }
         return integerArgument1;
     }
@@ -2482,7 +2482,7 @@ final class BucketBoard {
         return this.integerState0450 + (this.integerState0488 + this.integerState0475) + (this.integerState0493 + this.integerState0466) - (-this.integerState0494 - this.integerState0464);
     }
 
-    final int computeInteger0992(int integerArgument1) {
+    final int pickPackedShapeColors(int integerArgument1) {
         int integerLocal1 = 0;
         if (1 <= this.integerState0471) {
           integerLocal1++;
@@ -2501,7 +2501,7 @@ final class BucketBoard {
         return integerLocal3 + (integerLocal2 << 4);
     }
 
-    final void performAction0997(int integerArgument1) {
+    final void tickBoardAnimationsAndAudio(int integerArgument1) {
         ReturnedShape discarded$0 = null;
         int stackIntegerLocal2 = 0;
         int stackIntegerLocal3 = 0;
@@ -2678,7 +2678,7 @@ final class BucketBoard {
         if (integerArgument1 != -21142) {
           this.updateGroundedAfterMovement(13);
         }
-        stackIntegerLocal2 = (!this.computeBoolean0987(-124)) ? 0 : 1;
+        stackIntegerLocal2 = (!this.hasReadyReturnedShapeOrAchievement(-124)) ? 0 : 1;
         integerLocal22 = stackIntegerLocal2;
         while (this.integerState0465 > 0) {
           if (this.returnedShapeArrayState0001[0].integerState0692 >= 13) {
@@ -2695,7 +2695,7 @@ final class BucketBoard {
             this.playRandomizedBoardSound(false);
           }
           if (this.integerState0496 == 322) {
-            this.performAction0985(0);
+            this.playReturnedShapeSound(0);
           }
           this.integerState0496 = this.integerState0496 + 1;
           if (335 == this.integerState0496) {
@@ -2703,7 +2703,7 @@ final class BucketBoard {
             this.nodeDequeState0017.removeLast(integerArgument1 + 21146);
           }
         }
-        stackIntegerLocal5 = (!this.computeBoolean0987(integerArgument1 ^ 21190)) ? 0 : 1;
+        stackIntegerLocal5 = (!this.hasReadyReturnedShapeOrAchievement(integerArgument1 ^ 21190)) ? 0 : 1;
         integerLocal23 = stackIntegerLocal5;
         if (integerLocal20 != 0 &&
           18 < this.integerState0442) {

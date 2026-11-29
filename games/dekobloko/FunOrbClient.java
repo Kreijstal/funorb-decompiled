@@ -389,7 +389,7 @@ abstract class FunOrbClient extends GameApplet {
             if (0 != AgeValidator.integerState0360) {
               NodeDeque.resourceArchiveState0025 = VertexMesh.computeResourceArchive1719(MixedSupport139.integerState0856, 34);
             }
-            MenuSelectionInput.resourceArchiveState0021 = AccountRegistrationPanel.computeResourceArchive1587(1, integerArgument2 + 131, false, true, RenderingSupport002.integerState0112);
+            MenuSelectionInput.resourceArchiveState0021 = AccountRegistrationPanel.computeResourceArchive1587(1, integerArgument2 + 131, false, true, TileSpriteRenderer.integerState0112);
             PcmPlayerService.resourceArchiveState0020 = AccountRegistrationPanel.computeResourceArchive1587(1, 127, false, true, DefaultTextWidgetRenderer.integerState0014);
             StandardContentDialog.resourceArchiveState0016 = AccountRegistrationPanel.computeResourceArchive1587(1, 113, false, true, ReturnedShape.integerState0697);
             MixedSupport005.resourceArchiveState0002 = MenuSelectionInput.resourceArchiveState0021;
@@ -744,7 +744,7 @@ abstract class FunOrbClient extends GameApplet {
           MixedSupport049.integerState0262 = integerArgument1;
           DefaultTextWidgetRenderer.integerState0014 = integerArgument7;
           MixedSupport139.integerState0856 = integerArgument4;
-          RenderingSupport002.integerState0112 = integerArgument5;
+          TileSpriteRenderer.integerState0112 = integerArgument5;
           ReturnedShape.integerState0697 = integerArgument6;
           this.initializePacketLengths(true);
           AsyncUrlDownload.performAction1170((byte) 13);

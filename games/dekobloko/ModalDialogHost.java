@@ -130,7 +130,7 @@ final class ModalDialogHost extends ComponentDecorator {
           stackBooleanLocal14 = true;
           stackIntegerLocal15 = integerLocal1;
           stackBooleanLocal16 = (50 >= MixedSupport101.integerState0589) ? false : true;
-          BucketBoard.performAction0972(stackIntegerLocal5, stackBooleanLocal6, stackIntegerLocal7, stackIntegerLocal8, stackIntegerLocal9, stackIntegerLocal10, stackBooleanLocal11, stackIntegerLocal12, stackBooleanLocal13, stackBooleanLocal14, stackIntegerLocal15 != 0, stackBooleanLocal16);
+          BucketBoard.updateInGameMenusAndDialogs(stackIntegerLocal5, stackBooleanLocal6, stackIntegerLocal7, stackIntegerLocal8, stackIntegerLocal9, stackIntegerLocal10, stackBooleanLocal11, stackIntegerLocal12, stackBooleanLocal13, stackBooleanLocal14, stackIntegerLocal15 != 0, stackBooleanLocal16);
         }
         if (integerArgument2 != -3051) {
           return;
