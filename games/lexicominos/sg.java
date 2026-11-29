@@ -14,7 +14,7 @@ final class sg {
     private int field_e;
     private Lexicominos field_k;
     private MenuSelectionInput field_c;
-    fc field_m;
+    WordBoard field_m;
     int field_g;
     private int field_n;
     static FullscreenNoticeType field_i;
@@ -590,7 +590,7 @@ final class sg {
                                       }
                                     } else {
                                       if (this.field_c.isActivationRequested(0)) {
-                                        IntHashTable.field_c.a((byte) 99, 4);
+                                        IntHashTable.field_c.setBoardPhase((byte) 99, 4);
                                         BitPacketBuffer.field_o[2].setLoopCount(0);
                                         if (!AccountRequestState.a((byte) -118)) {
                                           stackIn_191_0 = this.field_k;
@@ -707,7 +707,7 @@ final class sg {
               }
               if (!TextLayout.field_a) {
                 if (IntHashTable.field_c != null &&
-                  !IntHashTable.field_c.a((byte) 94)) {
+                  !IntHashTable.field_c.isBoardRoundFinished((byte) 94)) {
                   this.field_k.a((byte) -105, param1, -1, 2);
                 } else {
                   DraggableWidgetContainer.field_N = null;
@@ -716,7 +716,7 @@ final class sg {
                     oe.field_a = 0;
                   }
                   AccountRequestState.field_d = null;
-                  IntHashTable.field_c = new fc(this.field_k, id.field_w[rg.field_b], new Random());
+                  IntHashTable.field_c = new WordBoard(this.field_k, id.field_w[rg.field_b], new Random());
                   this.field_k.a((byte) 126, param1, -1, 2);
                   AccountRequestState.a(960000, IntHashTable.field_c.field_I, -128);
                 }
@@ -912,7 +912,7 @@ final class sg {
               }
               if (this.field_h == var11) {
                 if (var12 != 0) {
-                  fc.field_e[var11].drawQuarterSizeAveraged(var13, var14);
+                  WordBoard.field_e[var11].drawQuarterSizeAveraged(var13, var14);
                 } else {
                   DebouncedFieldValidator.field_b.drawQuarterSizeAveraged(var13, var14);
                 }
@@ -1636,7 +1636,7 @@ final class sg {
                 InteractiveWidget.field_A[1].draw(0, this.field_m.field_M);
               }
             }
-            this.field_m.c((byte) -109);
+            this.field_m.updateAndCullWordAnimations((byte) -109);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1688,7 +1688,7 @@ final class sg {
                 } else {
                   var2_int = 18;
                   var3 = 40;
-                  var8 = oj.field_c;
+                  var8 = WordBoardDictionary.field_c;
                   for (var5 = 0; var5 < var8.length; var5++) {
                     var12 = var8[var5];
                     var3 = var3 + var2_int * jh.field_d.drawParagraph(var12, 12, var3 - jh.field_d.field_E, 278, 1000, 0, -1, 0, 0, var2_int);
@@ -1717,7 +1717,7 @@ final class sg {
             }
           }
           if (null != this.field_m) {
-            this.field_m.d(50);
+            this.field_m.drawWordBoard(50);
             if (this.field_d == 11) {
               SoftwareRasterizer.setClip(0, 8, 311, 450);
               var2_intLifetime1 = -300 + (-88 + this.field_m.field_r);
@@ -1725,7 +1725,7 @@ final class sg {
                 var2_intLifetime1 = 200;
               }
               eh.a(0, SocketConnector.field_c, 10 + 24 * ((12 - sj.field_l.length()) / 2), 0, sj.field_l, var2_intLifetime1);
-              eh.a(0, SocketConnector.field_c, 10 + (-eb.field_a.length() + 12) / 2 * 24, 0, eb.field_a, 24 + var2_intLifetime1);
+              eh.a(0, SocketConnector.field_c, 10 + (-PackedWordDictionary.field_a.length() + 12) / 2 * 24, 0, PackedWordDictionary.field_a, 24 + var2_intLifetime1);
               eh.a(0, SocketConnector.field_c, 10 + 24 * ((-td.field_g.length() + 12) / 2), param0 - 48, td.field_g, 48 + var2_intLifetime1);
               var11 = (gd) (this.field_m.field_j.beginForward(true));
               while (var11 != null) {
@@ -2021,8 +2021,8 @@ final class sg {
           }
           if (null != this.field_m) {
             TextLayout.field_a = false;
-            this.field_m.e(1);
-            if (this.field_m.a((byte) 94)) {
+            this.field_m.advanceBoardTick(1);
+            if (this.field_m.isBoardRoundFinished((byte) 94)) {
               this.field_b = this.field_b + 1;
             }
             if (this.field_b >= 250 &&

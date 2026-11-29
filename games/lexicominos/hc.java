@@ -123,7 +123,7 @@ final class hc extends ui {
             ig.field_a.position = 0;
             if (var9Lifetime1 >= 100 &&
               var9Lifetime1 <= 105) {
-              fc.field_S = new String[var9Lifetime1 - 100];
+              WordBoard.field_S = new String[var9Lifetime1 - 100];
               AgeValidator.field_m = sg.field_l;
             } else {
               if (var9Lifetime1 == 248) {
@@ -151,9 +151,9 @@ final class hc extends ui {
               var10Lifetime1 = ig.field_a.readUnsignedShort(-1698573656);
               ig.field_a.position = 0;
               if (a.b(var10Lifetime1, 10343)) {
-                var11 = fc.field_S.length;
+                var11 = WordBoard.field_S.length;
                 for (var12 = 0; var12 < var11; var12++) {
-                  fc.field_S[var12] = ig.field_a.readPrefixedString(0);
+                  WordBoard.field_S[var12] = ig.field_a.readPrefixedString(0);
                 }
                 ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-36);
                 fb.field_p = false;

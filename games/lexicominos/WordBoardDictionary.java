@@ -3,9 +3,9 @@
  */
 import java.util.*;
 
-final class oj {
+final class WordBoardDictionary {
     static String field_d;
-    private eb field_a;
+    private PackedWordDictionary field_a;
     static int[] field_l;
     boolean field_e;
     RgbSprite field_h;
@@ -17,7 +17,7 @@ final class oj {
     String field_k;
     static int[] field_j;
 
-    final static void a(byte param0) {
+    final static void clearMeshDepthBuckets(byte param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -51,16 +51,16 @@ final class oj {
         }
     }
 
-    final static ResourceArchive a(boolean param0, int param1) {
+    final static ResourceArchive openStartupResourceArchive(boolean param0, int param1) {
         if (param0) {
-          oj.a(false, 68);
+          WordBoardDictionary.openStartupResourceArchive(false, 68);
         }
         return il.a(true, 12317, false, param1, false, 1);
     }
 
-    final void a(fc param0, int param1, char[] param2) {
+    final void chooseFallingPieceLetters(WordBoard param0, int param1, char[] param2) {
         try {
-          this.field_a.a(param2, param0.field_I, true, 256);
+          this.field_a.generatePieceLetters(param2, param0.field_I, true, 256);
           if (param1 != 0) {
             field_j = (int[]) null;
           }
@@ -69,7 +69,7 @@ final class oj {
         }
     }
 
-    private final void a(int[] param0, boolean param1, char[] param2) {
+    private final void findLineWordLengths(int[] param0, boolean param1, char[] param2) {
         int var5_int = 0;
         int var6 = 0;
         int var7 = 0;
@@ -96,7 +96,7 @@ final class oj {
         try {
           var4_int = param2.length;
           for (var5_int = 0; var5_int < var4_int; var5_int++) {
-            param0[var5_int] = this.field_a.a(param2, (byte) 106, var5_int);
+            param0[var5_int] = this.field_a.findWordLengthAtOffset(param2, (byte) 106, var5_int);
           }
           if (param1) {
             return;
@@ -148,17 +148,17 @@ final class oj {
         }
     }
 
-    public static void b(byte param0) {
+    public static void clearWordBoardSupportReferences(byte param0) {
         field_c = null;
         if (param0 != -26) {
-          oj.a(false, -114);
+          WordBoardDictionary.openStartupResourceArchive(false, -114);
         }
         field_d = null;
         field_l = null;
         field_j = null;
     }
 
-    final IntrusiveDeque a(char[][] param0, int param1) {
+    final IntrusiveDeque findCompletedBoardWords(char[][] param0, int param1) {
         int var5_int = 0;
         IntrusiveDeque stackIn_24_0 = null;
         RuntimeException stackIn_27_0 = null;
@@ -192,7 +192,7 @@ final class oj {
           var10 = var13;
           var4 = var10;
           for (var5_int = 0; param0.length > var5_int; var5_int++) {
-            this.a(var16, false, param0[var5_int]);
+            this.findLineWordLengths(var16, false, param0[var5_int]);
             for (var6 = 0; var16.length > var6; var6++) {
               if (var16[var6] != 0) {
                 var11.addLast(121, EmailFormatValidator.a(var5_int, var16[var6], (byte) 14, var6, 1));
@@ -207,7 +207,7 @@ final class oj {
             for (var7 = 0; param0.length > var7; var7++) {
               var5[var7] = param0[param0.length - 1 - var7][var6Lifetime1];
             }
-            this.a(var20, false, var18);
+            this.findLineWordLengths(var20, false, var18);
             var12 = 0;
             var7Lifetime1 = var12;
             while (var12 < var18.length) {
@@ -219,7 +219,7 @@ final class oj {
           }
           if (param1 != 17161) {
             var9 = (char[]) null;
-            this.a((int[]) null, true, (char[]) null);
+            this.findLineWordLengths((int[]) null, true, (char[]) null);
           }
           stackIn_24_0 = var3;
           return stackIn_24_0;
@@ -237,7 +237,7 @@ final class oj {
         }
     }
 
-    oj(ResourceArchive param0, ResourceArchive param1, eb param2) {
+    WordBoardDictionary(ResourceArchive param0, ResourceArchive param1, PackedWordDictionary param2) {
         int stackIn_11_0 = 0;
         boolean stackIn_18_1 = false;
         BinaryBitmapFont stackIn_21_1 = null;

@@ -27,7 +27,7 @@ final class sc {
               } else {
                 param2 = DropTargetWidgetContainer.field_C;
               }
-              eb.field_b.setAccountAndClearPassword(3, AwtRasterBuffer.field_d);
+              PackedWordDictionary.field_b.setAccountAndClearPassword(3, AwtRasterBuffer.field_d);
             }
             if (param0 == 10) {
               var4 = 0;
@@ -37,7 +37,7 @@ final class sc {
               if (SectorCacheStore.field_g) {
                 param2 = MouseInputHandler.substituteIndexedPlaceholders(new String[]{param2}, Lexicominos.field_F, false);
               }
-              if (lh.field_w) {
+              if (StatefulSpriteWidgetStyle.field_w) {
                 param2 = id.field_u;
               }
               jj.field_a.showResult(-109, param0, param2);
@@ -49,7 +49,7 @@ final class sc {
               if (DualLinkNode.field_k) {
                 return;
               }
-              eb.field_b.clearCredentials((byte) -100);
+              PackedWordDictionary.field_b.clearCredentials((byte) -100);
             }
           }
         } catch (RuntimeException runtimeException) {

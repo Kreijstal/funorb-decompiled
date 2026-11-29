@@ -76,7 +76,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var5 = 1;
               var4 = 1;
             }
-            oj.field_l = ad.a(false, var4 * var2, var2 * var5);
+            WordBoardDictionary.field_l = ad.a(false, var4 * var2, var2 * var5);
             return;
           }
           if (120 > var3) {
@@ -135,7 +135,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           var5Lifetime1 = 1;
           var4Lifetime1 = 1;
         }
-        oj.field_l = ad.a(false, var4Lifetime1 * var2, var2 * var5Lifetime1);
+        WordBoardDictionary.field_l = ad.a(false, var4Lifetime1 * var2, var2 * var5Lifetime1);
     }
 
     final boolean advanceDialogAnimation(byte param0) {
@@ -266,9 +266,9 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           jj.field_a.closeDialog(!param0 ? true : false);
         }
         String var1 = ni.a(param0);
-        eb.field_b = new LoginPanel(var1, (String) null, true, false, false);
+        PackedWordDictionary.field_b = new LoginPanel(var1, (String) null, true, false, false);
         CachedArchiveSource.field_A.showDialog(-14579, di.field_x);
-        di.field_x.replaceContent(126, eb.field_b);
+        di.field_x.replaceContent(126, PackedWordDictionary.field_b);
         di.field_x.finishResize(!param0 ? true : false);
     }
 

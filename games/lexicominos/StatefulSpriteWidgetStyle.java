@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lh extends DefaultTextWidgetRenderer {
+final class StatefulSpriteWidgetStyle extends DefaultTextWidgetRenderer {
     private n[] field_v;
     static int field_u;
     static boolean field_w;
@@ -87,7 +87,7 @@ final class lh extends DefaultTextWidgetRenderer {
         }
     }
 
-    public lh() {
+    public StatefulSpriteWidgetStyle() {
         this.field_v = new n[6];
         this.field_t = new n();
         n dupTemp$0 = new n();
@@ -96,7 +96,7 @@ final class lh extends DefaultTextWidgetRenderer {
         var1.a(109);
     }
 
-    private final void a(boolean param0, lh param1, int param2) {
+    private final void copyStateStylesTo(boolean param0, StatefulSpriteWidgetStyle param1, int param2) {
         int var4_int = 0;
         n dupTemp$0 = null;
         n stackIn_8_0 = null;
@@ -151,7 +151,7 @@ final class lh extends DefaultTextWidgetRenderer {
         }
     }
 
-    final void a(RgbSprite[] param0, byte param1) {
+    final void setFrameSpritesForAllStates(RgbSprite[] param0, byte param1) {
         int var4 = 0;
         n[] var3 = null;
         n var5 = null;
@@ -190,23 +190,23 @@ final class lh extends DefaultTextWidgetRenderer {
         }
     }
 
-    lh(lh param0, boolean param1) {
+    StatefulSpriteWidgetStyle(StatefulSpriteWidgetStyle param0, boolean param1) {
         this();
         try {
-          param0.a(param1, this, 6);
+          param0.copyStateStylesTo(param1, this, 6);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "lh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean shouldContinueClientStartup(int param0) {
         boolean stackIn_9_0 = false;
         if (param0 != -24921) {
           field_w = false;
         }
         boolean decompiledFrameRemainder0 = true;
         if (PacketBuffer.field_i >= 20 &&
-          ha.a(126) && (!(BufferedRandomAccessFile.field_l > 0) ||
+          FallingLetterPiece.isMainUiReady(126) && (!(BufferedRandomAccessFile.field_l > 0) ||
           DualLinkNode.d(true))) {
           stackIn_9_0 = false;
           decompiledFrameRemainder0 = false;
@@ -217,7 +217,7 @@ final class lh extends DefaultTextWidgetRenderer {
         return stackIn_9_0;
     }
 
-    final void a(int param0, RgbSprite param1) {
+    final void setBackgroundSpriteForAllStates(int param0, RgbSprite param1) {
         n[] var7 = null;
         int var4 = 0;
         n var5 = null;
@@ -237,7 +237,7 @@ final class lh extends DefaultTextWidgetRenderer {
         }
     }
 
-    final n a(boolean param0, int param1) {
+    final n createStateStyle(boolean param0, int param1) {
         if (param0) {
           return (n) null;
         }
@@ -246,7 +246,7 @@ final class lh extends DefaultTextWidgetRenderer {
         return dupTemp$0;
     }
 
-    final void a(RgbSprite[] param0, boolean param1, int param2) {
+    final void setFrameSpritesForState(RgbSprite[] param0, boolean param1, int param2) {
         int var4_int = 0;
         try {
           var4_int = param2;
@@ -262,7 +262,7 @@ final class lh extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void a(PacketBuffer param0, int param1) {
+    final static void readPackedRankingRow(PacketBuffer param0, int param1) {
         int var2_int = 0;
         int var2_intLifetime1;
         int var2_intLifetime2;
@@ -278,7 +278,7 @@ final class lh extends DefaultTextWidgetRenderer {
           DraggableWidgetContainer.field_I = DraggableWidgetContainer.field_I + (param0.readUnsignedByte(true) << 7);
           if (param1 != -95) {
             PacketBuffer var3 = (PacketBuffer) null;
-            lh.a((PacketBuffer) null, 6);
+            StatefulSpriteWidgetStyle.readPackedRankingRow((PacketBuffer) null, 6);
           }
           var2_intLifetime2 = param0.readUnsignedByte(true);
           DraggableWidgetContainer.field_I = DraggableWidgetContainer.field_I + (var2_intLifetime2 >> 1);

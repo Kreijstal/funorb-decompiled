@@ -87,10 +87,10 @@ final class MusicPatchNode extends IntrusiveNode {
         int var4;
         int var5;
         if (!param1) {
-          if (oj.field_j[param3] < oj.field_j[param2]) {
+          if (WordBoardDictionary.field_j[param3] < WordBoardDictionary.field_j[param2]) {
             return true;
           }
-          if (oj.field_j[param3] > oj.field_j[param2]) {
+          if (WordBoardDictionary.field_j[param3] > WordBoardDictionary.field_j[param2]) {
             return false;
           }
           if (DisplayMode.field_g[param3] < DisplayMode.field_g[param2]) {
@@ -106,10 +106,10 @@ final class MusicPatchNode extends IntrusiveNode {
           if (DisplayMode.field_g[param3] > DisplayMode.field_g[param2]) {
             return false;
           }
-          if (oj.field_j[param2] > oj.field_j[param3]) {
+          if (WordBoardDictionary.field_j[param2] > WordBoardDictionary.field_j[param3]) {
             return true;
           }
-          if (oj.field_j[param3] > oj.field_j[param2]) {
+          if (WordBoardDictionary.field_j[param3] > WordBoardDictionary.field_j[param2]) {
             return false;
           }
         }

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 class id extends DefaultTextWidgetRenderer {
-    static oj[] field_w;
+    static WordBoardDictionary[] field_w;
     static int field_v;
     static String field_u;
     static String field_t;
@@ -332,7 +332,7 @@ class id extends DefaultTextWidgetRenderer {
 
     public static void clearStaticReferences(byte param0) {
         if (param0 != 96) {
-          field_w = (oj[]) null;
+          field_w = (WordBoardDictionary[]) null;
         }
         field_t = null;
         field_u = null;

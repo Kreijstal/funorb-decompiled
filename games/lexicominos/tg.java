@@ -50,21 +50,21 @@ final class tg extends IntrusiveNode {
           gd.field_m.writeBytes(param5, param6, 255, param1);
           gd.field_m.padZerosTo(var7_int, (byte) 82);
           gd.field_m.encryptXtea(-661454965, var13);
-          if (null == fc.field_z ||
-            !(fc.field_z.payload.length >= 100)) {
-            fc.field_z = new PacketBuffer(100);
+          if (null == WordBoard.field_z ||
+            !(WordBoard.field_z.payload.length >= 100)) {
+            WordBoard.field_z = new PacketBuffer(100);
           }
-          fc.field_z.position = 0;
-          fc.field_z.writeByte(10, -1);
+          WordBoard.field_z.position = 0;
+          WordBoard.field_z.writeByte(10, -1);
           var11 = 0;
           var9Lifetime1 = var11;
           while (var11 < 4) {
-            fc.field_z.writeInt(var13[var11], -32287);
+            WordBoard.field_z.writeInt(var13[var11], -32287);
             var11++;
           }
-          fc.field_z.writeShort(112, param1);
-          fc.field_z.applyRsa(param3 ^ -11, param2, param0);
-          param4.writeBytes(0, fc.field_z.payload, param3 + 171, fc.field_z.position);
+          WordBoard.field_z.writeShort(112, param1);
+          WordBoard.field_z.applyRsa(param3 ^ -11, param2, param0);
+          param4.writeBytes(0, WordBoard.field_z.payload, param3 + 171, WordBoard.field_z.position);
           param4.writeBytes(0, gd.field_m.payload, 255, gd.field_m.position);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -87,7 +87,7 @@ class bl {
               var2 = 3;
             } else {
               var2 = 2;
-              ha.a(ff.field_b, (byte) 65);
+              FallingLetterPiece.attachCanvasInputListeners(ff.field_b, (byte) 65);
             }
           }
         } else {
@@ -105,7 +105,7 @@ class bl {
                 var2 = 3;
               } else {
                 var2 = 2;
-                ha.a(ff.field_b, (byte) 65);
+                FallingLetterPiece.attachCanvasInputListeners(ff.field_b, (byte) 65);
               }
             } else {
               ff.field_b = MouseInputHandler.field_a.enterFullscreen((byte) -74);
@@ -114,7 +114,7 @@ class bl {
                 var2 = 3;
               } else {
                 var2 = 2;
-                ha.a(ff.field_b, (byte) 65);
+                FallingLetterPiece.attachCanvasInputListeners(ff.field_b, (byte) 65);
               }
             }
           }

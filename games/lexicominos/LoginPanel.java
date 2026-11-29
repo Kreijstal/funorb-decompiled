@@ -25,7 +25,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (sg.a(false) ||
           !(0 >= this.field_G.field_u.length()) &&
           !(0 >= this.field_B.field_u.length())) {
-          ha.a(this.field_G.field_u, this.field_B.field_u, param0 ^ -111);
+          FallingLetterPiece.setLoginCredentialsAndContinue(this.field_G.field_u, this.field_B.field_u, param0 ^ -111);
         }
     }
 

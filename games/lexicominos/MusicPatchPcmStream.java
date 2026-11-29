@@ -271,7 +271,7 @@ final class MusicPatchPcmStream extends PcmStream {
           if (param0 != 22) {
             return;
           }
-          LoginPanel.field_L.processPointerInput(ha.field_d, true, wc.field_a, (byte) 124);
+          LoginPanel.field_L.processPointerInput(FallingLetterPiece.field_d, true, wc.field_a, (byte) 124);
           LoginPanel.field_L.advanceDialogs(true);
           while (IterableNodeHashTable.a((byte) -72)) {
             LoginPanel.field_L.processKeyInput((byte) 86, IsaacRandom.field_b, MouseInputHandler.field_b);

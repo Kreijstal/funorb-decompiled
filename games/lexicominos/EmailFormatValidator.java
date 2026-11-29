@@ -138,7 +138,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             if (gj.field_t == 2) {
               ContentTransitionDialog.field_X = new BufferedSocket((java.net.Socket) (lj.field_b.result), sa.field_g);
               var2 = new PacketBuffer(13);
-              la.a((byte) -48, ni.field_e, var2, fc.field_q, qd.field_b);
+              la.a((byte) -48, ni.field_e, var2, WordBoard.field_q, qd.field_b);
               var2.writeByte(15, ~param0);
               var2.writeInt(AsyncUrlDownload.field_e, -32287);
               ContentTransitionDialog.field_X.queueWrite(var2.payload, 13, 111, 0);

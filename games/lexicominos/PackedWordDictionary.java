@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class eb {
+final class PackedWordDictionary {
     static int[] field_d;
     private byte[][] field_i;
     private byte[][] field_e;
@@ -14,7 +14,7 @@ final class eb {
     int field_g;
     String[][] field_c;
 
-    final void a(PacketBuffer param0, byte param1) {
+    final void decodePackedWordTables(PacketBuffer param0, byte param1) {
         byte[] array$2 = null;
         byte[] array$1 = null;
         byte[] array$0 = null;
@@ -78,9 +78,9 @@ final class eb {
         }
     }
 
-    final static String c(byte param0) {
+    final static String getVisibleTooltip(byte param0) {
         if (param0 <= 72) {
-          eb.a((byte) -10);
+          PackedWordDictionary.buildFirstDecodedRgbSprite((byte) -10);
         }
         if (af.field_b) {
           return null;
@@ -94,7 +94,7 @@ final class eb {
         return null;
     }
 
-    private final boolean a(int param0, byte[][] param1, byte param2) {
+    private final boolean isDictionaryTerminal(int param0, byte[][] param1, byte param2) {
         int var4_int = 0;
         RuntimeException var4 = null;
         boolean stackIn_3_0 = false;
@@ -120,7 +120,7 @@ final class eb {
         }
     }
 
-    final static RgbSprite a(byte param0) {
+    final static RgbSprite buildFirstDecodedRgbSprite(byte param0) {
         int var4_int = 0;
         int var6 = Lexicominos.field_L ? 1 : 0;
         int var1 = bd.field_m[0] * pb.field_h[0];
@@ -135,7 +135,7 @@ final class eb {
         return var4;
     }
 
-    private final int a(byte[][] param0, int param1, int param2, byte param3) {
+    private final int findDictionaryTransition(byte[][] param0, int param1, int param2, byte param3) {
         int var5_int = 0;
         int var6 = 0;
         int var7 = 0;
@@ -183,7 +183,7 @@ final class eb {
         }
     }
 
-    final void a(char[] param0, Random param1, boolean param2, int param3) {
+    final void generatePieceLetters(char[] param0, Random param1, boolean param2, int param3) {
         boolean discarded$1 = false;
         int var8 = 0;
         int stackIn_8_0 = 0;
@@ -226,7 +226,7 @@ final class eb {
                         } else {
                             /* Inlined CFG state: 2. */
                             {
-                                discarded$1 = this.a(20, (byte[][]) null, (byte) -51);
+                                discarded$1 = this.isDictionaryTerminal(20, (byte[][]) null, (byte) -51);
                                 statePc = 3;
                                 continue scanLoop1;
                             }
@@ -234,7 +234,7 @@ final class eb {
                     } catch (Throwable stateCaught_1) {
                         statePc = ((Object) stateCaught_1 instanceof RuntimeException ? 16 : -1);
                         if (statePc == -1) {
-                            throw eb.<RuntimeException>throwUnchecked(stateCaught_1);
+                            throw PackedWordDictionary.<RuntimeException>throwUnchecked(stateCaught_1);
                         }
                         caughtException = stateCaught_1;
                         continue scanLoop1;
@@ -255,7 +255,7 @@ final class eb {
                     } catch (Throwable stateCaught_3) {
                         statePc = ((Object) stateCaught_3 instanceof RuntimeException ? 16 : -1);
                         if (statePc == -1) {
-                            throw eb.<RuntimeException>throwUnchecked(stateCaught_3);
+                            throw PackedWordDictionary.<RuntimeException>throwUnchecked(stateCaught_3);
                         }
                         caughtException = stateCaught_3;
                         continue scanLoop1;
@@ -277,7 +277,7 @@ final class eb {
                     } catch (Throwable stateCaught_7) {
                         statePc = ((Object) stateCaught_7 instanceof RuntimeException ? 16 : -1);
                         if (statePc == -1) {
-                            throw eb.<RuntimeException>throwUnchecked(stateCaught_7);
+                            throw PackedWordDictionary.<RuntimeException>throwUnchecked(stateCaught_7);
                         }
                         caughtException = stateCaught_7;
                         continue scanLoop1;
@@ -292,7 +292,7 @@ final class eb {
                     } catch (Throwable stateCaught_8) {
                         statePc = ((Object) stateCaught_8 instanceof RuntimeException ? 16 : -1);
                         if (statePc == -1) {
-                            throw eb.<RuntimeException>throwUnchecked(stateCaught_8);
+                            throw PackedWordDictionary.<RuntimeException>throwUnchecked(stateCaught_8);
                         }
                         caughtException = stateCaught_8;
                         continue scanLoop1;
@@ -303,7 +303,7 @@ final class eb {
                         if (param0.length <= var6) {
                             /* Inlined CFG state: 14. */
                             {
-                                if (!this.a(param0, 28)) {
+                                if (!this.passesGeneratedLetterFilter(param0, 28)) {
                                     statePc = 7;
                                 } else {
                                     statePc = 23;
@@ -337,7 +337,7 @@ final class eb {
                     } catch (Throwable stateCaught_9) {
                         statePc = ((Object) stateCaught_9 instanceof RuntimeException ? 16 : -1);
                         if (statePc == -1) {
-                            throw eb.<RuntimeException>throwUnchecked(stateCaught_9);
+                            throw PackedWordDictionary.<RuntimeException>throwUnchecked(stateCaught_9);
                         }
                         caughtException = stateCaught_9;
                         continue scanLoop1;
@@ -354,7 +354,7 @@ final class eb {
                     } catch (Throwable stateCaught_13) {
                         statePc = ((Object) stateCaught_13 instanceof RuntimeException ? 16 : -1);
                         if (statePc == -1) {
-                            throw eb.<RuntimeException>throwUnchecked(stateCaught_13);
+                            throw PackedWordDictionary.<RuntimeException>throwUnchecked(stateCaught_13);
                         }
                         caughtException = stateCaught_13;
                         continue scanLoop1;
@@ -423,22 +423,22 @@ final class eb {
         }
     }
 
-    final static void a(int param0, oj param1, int param2, RgbSprite param3, char param4, int param5, int param6) {
+    final static void drawLetterTile(int param0, WordBoardDictionary param1, int param2, RgbSprite param3, char param4, int param5, int param6) {
         try {
           cg.a(param1.field_f, param3, param2, param5, (byte) -72, param1.field_b, param6, param4);
           if (param0 <= 3) {
             RgbSprite var8 = (RgbSprite) null;
-            eb.a(121, (oj) null, 17, (RgbSprite) null, 'ﾍ', 59, 10);
+            PackedWordDictionary.drawLetterTile(121, (WordBoardDictionary) null, 17, (RgbSprite) null, 'ﾍ', 59, 10);
           }
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "eb.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 
-    public static void b(byte param0) {
+    public static void clearDictionarySupportReferences(byte param0) {
         if (param0 != -100) {
           RgbSprite var2 = (RgbSprite) null;
-          eb.a(-23, (oj) null, -39, (RgbSprite) null, 'ﾡ', 117, 22);
+          PackedWordDictionary.drawLetterTile(-23, (WordBoardDictionary) null, -39, (RgbSprite) null, 'ﾡ', 117, 22);
         }
         field_a = null;
         field_f = null;
@@ -446,7 +446,7 @@ final class eb {
         field_d = null;
     }
 
-    private final boolean a(char[] param0, int param1) {
+    private final boolean passesGeneratedLetterFilter(char[] param0, int param1) {
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
         String stackIn_27_2 = null;
@@ -465,9 +465,9 @@ final class eb {
           for (var3_int = 0; var3_int < -2 + param0.length; var3_int++) {
             var4 = 1;
             for (var5 = var3_int; param0.length > var5; var5++) {
-              var4 = this.a(this.field_i, 1, var4, ua.encodeCp1252Character(true, param0[var5]));
+              var4 = this.findDictionaryTransition(this.field_i, 1, var4, ua.encodeCp1252Character(true, param0[var5]));
               if (var4 != 0) {
-                if (!this.a(var4, this.field_i, (byte) -61)) {
+                if (!this.isDictionaryTerminal(var4, this.field_i, (byte) -61)) {
                   continue;
                 }
                 return false;
@@ -478,9 +478,9 @@ final class eb {
           for (var3_intLifetime1 = -1 + param0.length; var3_intLifetime1 >= 2; var3_intLifetime1--) {
             var4Lifetime1 = 1;
             for (var5Lifetime1 = var3_intLifetime1; var5Lifetime1 >= 0; var5Lifetime1--) {
-              var4Lifetime1 = this.a(this.field_i, 1, var4Lifetime1, ua.encodeCp1252Character(true, param0[var5Lifetime1]));
+              var4Lifetime1 = this.findDictionaryTransition(this.field_i, 1, var4Lifetime1, ua.encodeCp1252Character(true, param0[var5Lifetime1]));
               if (var4Lifetime1 != 0) {
-                if (this.a(var4Lifetime1, this.field_i, (byte) -35)) {
+                if (this.isDictionaryTerminal(var4Lifetime1, this.field_i, (byte) -35)) {
                   return false;
                 }
                 continue;
@@ -504,7 +504,7 @@ final class eb {
         }
     }
 
-    final int a(char[] param0, byte param1, int param2) {
+    final int findWordLengthAtOffset(char[] param0, byte param1, int param2) {
         int var6 = 0;
         int var4_int = 0;
         RuntimeException var4 = null;
@@ -526,9 +526,9 @@ final class eb {
             if (param0[var6] != 0) {
               var7 = ua.encodeCp1252Character(true, param0[var6]);
             }
-            var5 = this.a(this.field_e, 1, var5, (byte) var7);
+            var5 = this.findDictionaryTransition(this.field_e, 1, var5, (byte) var7);
             if (var5 != 0) {
-              if (this.a(var5, this.field_e, (byte) -113)) {
+              if (this.isDictionaryTerminal(var5, this.field_e, (byte) -113)) {
                 var4_int = 1 + (-param2 + var6);
               }
               continue;
@@ -552,13 +552,13 @@ final class eb {
         }
     }
 
-    eb(int param0, int param1) {
+    PackedWordDictionary(int param0, int param1) {
         this.field_h = new byte[257][];
         this.field_c = new String[param1][2];
         this.field_g = param0;
     }
 
-    final static int d(byte param0) {
+    final static int getStartupProgressLabelWidth(byte param0) {
         if (param0 != -6) {
           return 81;
         }

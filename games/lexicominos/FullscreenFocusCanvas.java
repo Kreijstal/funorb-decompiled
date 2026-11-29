@@ -231,7 +231,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             stackIn_23_0 = 1000 * param5 / var6;
           }
           var7 = stackIn_23_0;
-          oj.field_j[pf.field_o] = var7;
+          WordBoardDictionary.field_j[pf.field_o] = var7;
           if (TextLayout.field_d > var7) {
             TextLayout.field_d = var7;
           }
@@ -255,7 +255,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           stackIn_7_0 = 1000 * param5 / var6Lifetime1;
         }
         var7Lifetime1 = stackIn_7_0;
-        oj.field_j[pf.field_o] = var7Lifetime1;
+        WordBoardDictionary.field_j[pf.field_o] = var7Lifetime1;
         if (TextLayout.field_d > var7Lifetime1) {
           TextLayout.field_d = var7Lifetime1;
         }

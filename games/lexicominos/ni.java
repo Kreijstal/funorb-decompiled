@@ -37,8 +37,8 @@ final class ni {
 
     final static String a(boolean param0) {
         String var1 = "";
-        if (eb.field_b != null) {
-          var1 = eb.field_b.getAccountIdentifier((byte) -74);
+        if (PackedWordDictionary.field_b != null) {
+          var1 = PackedWordDictionary.field_b.getAccountIdentifier((byte) -74);
         }
         if (!param0) {
           if (var1.length() == 0) {

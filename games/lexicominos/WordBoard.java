@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class fc {
+final class WordBoard {
     static PacketBuffer field_z;
     String field_C;
     private StringBuilder field_X;
@@ -35,12 +35,12 @@ final class fc {
     private int field_c;
     private int field_H;
     Random field_I;
-    private ha field_g;
+    private FallingLetterPiece field_g;
     int field_d;
     char[][] field_w;
     private int field_K;
-    oj field_m;
-    ha field_Q;
+    WordBoardDictionary field_m;
+    FallingLetterPiece field_Q;
     int field_M;
     IntrusiveDeque field_j;
     boolean field_E;
@@ -55,108 +55,108 @@ final class fc {
     private int field_L;
     private int field_p;
 
-    private final void a(boolean param0) {
+    private final void applyScriptedBoardSetup(boolean param0) {
         int var2;
         int var3;
         var3 = Lexicominos.field_L ? 1 : 0;
         if (!param0) {
-          this.b((byte) 119);
+          this.drawBoardStatusPanel((byte) 119);
         }
         regionExit1: {
           var2 = oe.field_a;
           if (0 != var2) {
             switch (var2) {
               case 1:
-                this.a(new String[]{"RU", "TO", "SE", "SE", "XXO", "XXN"}, (byte) -100, 0, "NOTT");
+                this.setScriptedBoardAndPiece(new String[]{"RU", "TO", "SE", "SE", "XXO", "XXN"}, (byte) -100, 0, "NOTT");
                 break;
               case 3:
-                this.a(new String[]{"  F", "  EX", "   CHO", "   REK", "   HUS", "   ERY", "  AQXX", "  LXXX"}, (byte) -117, 0, "ETTE");
+                this.setScriptedBoardAndPiece(new String[]{"  F", "  EX", "   CHO", "   REK", "   HUS", "   ERY", "  AQXX", "  LXXX"}, (byte) -117, 0, "ETTE");
                 break;
               case 4:
-                this.a(new String[]{" MISS", " ENTS", " AWKS", " CHOS", "SXXXX"}, (byte) 14, 0, "ACHE");
+                this.setScriptedBoardAndPiece(new String[]{" MISS", " ENTS", " AWKS", " CHOS", "SXXXX"}, (byte) 14, 0, "ACHE");
                 break;
               case 5:
-                this.a(new String[]{" T", " A", " KX", "  RROR", "  ILLS", "  TARE", "  RIAL", " EXXXX", " AXXXX", " LXXXX"}, (byte) 68, 0, "ESST");
+                this.setScriptedBoardAndPiece(new String[]{" T", " A", " KX", "  RROR", "  ILLS", "  TARE", "  RIAL", " EXXXX", " AXXXX", " LXXXX"}, (byte) 68, 0, "ESST");
                 break;
               case 10:
-                this.a(new String[]{"  POSTLES", "  IFELESS", "  IAISONS", "  LLUSIVE", " NQ", " OX", " LX", " EX", " UX", " MX"}, (byte) -113, 0, "ALLI");
+                this.setScriptedBoardAndPiece(new String[]{"  POSTLES", "  IFELESS", "  IAISONS", "  LLUSIVE", " NQ", " OX", " LX", " EX", " UX", " MX"}, (byte) -113, 0, "ALLI");
                 break;
               default:
                 switch (var2) {
                   case 11:
-                    this.a(new String[]{" L", " I", " T", " T", " O", " RX", "  POSTLES", "  IFELESS", "  IAISONS", "  LLUSIVE", " NQ", " OX", " LX", " EX", " UX", " MX"}, (byte) 54, 0, "ALLI");
+                    this.setScriptedBoardAndPiece(new String[]{" L", " I", " T", " T", " O", " RX", "  POSTLES", "  IFELESS", "  IAISONS", "  LLUSIVE", " NQ", " OX", " LX", " EX", " UX", " MX"}, (byte) 54, 0, "ALLI");
                     break;
                   case 13:
-                    this.a(new String[]{"   XP  XP", " IED IED IED"}, (byte) -107, 0, "PPPP");
+                    this.setScriptedBoardAndPiece(new String[]{"   XP  XP", " IED IED IED"}, (byte) -107, 0, "PPPP");
                     break;
                   case 14:
-                    this.a(new String[]{" XP  P", " X IECE", " IECE IECE"}, (byte) 125, 0, "PPPP");
+                    this.setScriptedBoardAndPiece(new String[]{" XP  P", " X IECE", " IECE IECE"}, (byte) 125, 0, "PPPP");
                     break;
                   case 17:
-                    this.a(new String[]{"  PI", "  X", " XP NOCHLE", " X INOCHLE", " INOCHLE X"}, (byte) 29, 0, "PPPP");
+                    this.setScriptedBoardAndPiece(new String[]{"  PI", "  X", " XP NOCHLE", " X INOCHLE", " INOCHLE X"}, (byte) 29, 0, "PPPP");
                     break;
                   case 21:
-                    this.a(new String[]{" KUNKSU", "   USK NKSX", " SK NKSK  X", " X SKUN S X"}, (byte) -9, 0, "SSSS");
+                    this.setScriptedBoardAndPiece(new String[]{" KUNKSU", "   USK NKSX", " SK NKSK  X", " X SKUN S X"}, (byte) -9, 0, "SSSS");
                     break;
                   case 22:
-                    this.a(new String[]{"TETANU E", "   UDUK DOM", " UD KEDOM", "D KEDOM"}, (byte) -125, 0, "SSSS");
+                    this.setScriptedBoardAndPiece(new String[]{"TETANU E", "   UDUK DOM", " UD KEDOM", "D KEDOM"}, (byte) -125, 0, "SSSS");
                     break;
                   case 23:
-                    this.a(new String[]{" STR    HT", "  SSTRENG H", "X  TRENGTHT", "X X STRENG H"}, (byte) 50, 0, "ENGT");
+                    this.setScriptedBoardAndPiece(new String[]{" STR    HT", "  SSTRENG H", "X  TRENGTHT", "X X STRENG H"}, (byte) 50, 0, "ENGT");
                     break;
                   default:
                     oe.field_a = oe.field_a + 1;
                     break regionExit1;
                   case 25:
-                    this.a(new String[]{"    KSK", " KSKUN SXXX", "S UNKSU   X", "XX USK NKSX", "XSK NKSK  X", "XX SKUN S X"}, (byte) -115, 0, "SKUN");
+                    this.setScriptedBoardAndPiece(new String[]{"    KSK", " KSKUN SXXX", "S UNKSU   X", "XX USK NKSX", "XSK NKSK  X", "XX SKUN S X"}, (byte) -115, 0, "SKUN");
                     break;
                   case 24:
-                    this.a(new String[]{"       XXXX", " KS    S  X", "S UNKSU   X", "XX USK NKSX", "XSK NKSK", "XX SKUN S"}, (byte) 2, 0, "KUNK");
+                    this.setScriptedBoardAndPiece(new String[]{"       XXXX", " KS    S  X", "S UNKSU   X", "XX USK NKSX", "XSK NKSK", "XX SKUN S"}, (byte) 2, 0, "KUNK");
                     break;
                   case 20:
-                    this.a(new String[]{"  ASLAI", "SL INA", " XXSL INE", "  X  XPI CE"}, (byte) 17, 0, "NNNN");
+                    this.setScriptedBoardAndPiece(new String[]{"  ASLAI", "SL INA", " XXSL INE", "  X  XPI CE"}, (byte) 17, 0, "NNNN");
                     break;
                   case 19:
-                    this.a(new String[]{"P EDI", "XXXP EDI", "  XXXXP EDE", "     XXXPI D"}, (byte) -112, 0, "IIII");
+                    this.setScriptedBoardAndPiece(new String[]{"P EDI", "XXXP EDI", "  XXXXP EDE", "     XXXPI D"}, (byte) -112, 0, "IIII");
                     break;
                   case 18:
-                    this.a(new String[]{"P EI", "XXP EI", " XXXP EI", "   XXXP E"}, (byte) 11, 0, "IIII");
+                    this.setScriptedBoardAndPiece(new String[]{"P EI", "XXP EI", " XXXP EI", "   XXXP E"}, (byte) 11, 0, "IIII");
                     break;
                   case 16:
-                    this.a(new String[]{"    JP", " JP J RIESTS", " J RIESTS J", " RIESTS J"}, (byte) -128, 0, "PPPP");
+                    this.setScriptedBoardAndPiece(new String[]{"    JP", " JP J RIESTS", " J RIESTS J", " RIESTS J"}, (byte) -128, 0, "PPPP");
                     break;
                   case 15:
-                    this.a(new String[]{" XP   P", " X IECES", " IECES IECES"}, (byte) -101, 0, "PPPP");
+                    this.setScriptedBoardAndPiece(new String[]{" XP   P", " X IECES", " IECES IECES"}, (byte) -101, 0, "PPPP");
                     break;
                   case 12:
-                    this.a(new String[]{"  XXX XXX", "  X P X P", " IE  IE  IE"}, (byte) -128, 0, "PPPP");
+                    this.setScriptedBoardAndPiece(new String[]{"  XXX XXX", "  X P X P", " IE  IE  IE"}, (byte) -128, 0, "PPPP");
                     break;
                 }
                 break;
               case 9:
-                this.a(new String[]{" L", " I", " M", " I", " TX", "  XCEEDS", "  IEHARD", "  EXICON", "  NDOORS", " NX", " EX", " AX", " GX", " EX"}, (byte) -101, 0, "EDLI");
+                this.setScriptedBoardAndPiece(new String[]{" L", " I", " M", " I", " TX", "  XCEEDS", "  IEHARD", "  EXICON", "  NDOORS", " NX", " EX", " AX", " GX", " EX"}, (byte) -101, 0, "EDLI");
                 break;
               case 8:
-                this.a(new String[]{"  XCEEDS", "  IEHARD", "  EXICON", "  NDOORS", " NX", " EX", " AX", " GX", " EX"}, (byte) -121, 0, "EDLI");
+                this.setScriptedBoardAndPiece(new String[]{"  XCEEDS", "  IEHARD", "  EXICON", "  NDOORS", " NX", " EX", " AX", " GX", " EX"}, (byte) -121, 0, "EDLI");
                 break;
               case 7:
-                this.a(new String[]{" S", " T", " E", " AX", "  IMITS", "  AINTS", "  RITES", "  AISIN", " IX", " TX", " E", " S"}, (byte) -121, 0, "LSWR");
+                this.setScriptedBoardAndPiece(new String[]{" S", " T", " E", " AX", "  IMITS", "  AINTS", "  RITES", "  AISIN", " IX", " TX", " E", " S"}, (byte) -121, 0, "LSWR");
                 break;
               case 6:
-                this.a(new String[]{" PECIE", " EDEMA", " DDITY", " ORPID", "HXXXXX", "EXXXXX"}, (byte) -102, 0, "SOOT");
+                this.setScriptedBoardAndPiece(new String[]{" PECIE", " EDEMA", " DDITY", " ORPID", "HXXXXX", "EXXXXX"}, (byte) -102, 0, "SOOT");
                 break;
               case 2:
-                this.a(new String[]{"FAI", "EAS", "ART", "RAI"}, (byte) 117, 0, "LYYL");
+                this.setScriptedBoardAndPiece(new String[]{"FAI", "EAS", "ART", "RAI"}, (byte) 117, 0, "LYYL");
                 break;
             }
           } else {
-            this.a(new String[]{"XU", "TO", "SE", "SE", "XXO", "XXN"}, (byte) 110, 0, "NOTT");
+            this.setScriptedBoardAndPiece(new String[]{"XU", "TO", "SE", "SE", "XXO", "XXN"}, (byte) 110, 0, "NOTT");
           }
           oe.field_a = oe.field_a + 1;
         }
     }
 
-    private final void c(int param0) {
+    private final void scoreCompletedWords(int param0) {
         bd var3;
         int var4;
         int var5;
@@ -176,24 +176,24 @@ final class fc {
           this.field_R = this.field_R + (var6 << 5);
           if (5 != var5) {
             if (var5 == 6) {
-              this.a((byte) -107, 254, 1);
+              this.recordWordAchievement((byte) -107, 254, 1);
             } else {
               if (7 == var5) {
-                this.a((byte) -107, 253, 2);
+                this.recordWordAchievement((byte) -107, 253, 2);
               } else {
                 if (var5 >= 8) {
-                  this.a((byte) -107, 252, 3);
+                  this.recordWordAchievement((byte) -107, 252, 3);
                 }
               }
             }
           } else {
-            this.a((byte) -107, 255, 0);
+            this.recordWordAchievement((byte) -107, 255, 0);
           }
           var3 = (bd) (this.field_y.nextForward(2));
         }
     }
 
-    final void b(int param0, int param1) {
+    final void loadChallengeBoard(int param0, int param1) {
         int var8 = 0;
         int var3 = 0;
         int var5 = 0;
@@ -237,7 +237,7 @@ final class fc {
           this.field_w[0][3] = (char)73;
           this.field_w[1][2] = bj.field_a.charAt(2);
           this.field_w[2][2] = bj.field_a.charAt(1);
-          this.field_g = new ha(this, 6, new char[]{bj.field_a.charAt(0), (char)65, (char)72, (char)76});
+          this.field_g = new FallingLetterPiece(this, 6, new char[]{bj.field_a.charAt(0), (char)65, (char)72, (char)76});
         } else {
           if (param1 == 1) {
             var29 = this.field_w;
@@ -257,7 +257,7 @@ final class fc {
             this.field_w[1][6] = (char)84;
             this.field_w[1][11] = (char)69;
             this.field_w[1][5] = (char)72;
-            this.field_g = new ha(this, 4, new char[]{(char)83, (char)80, (char)82, StripedProgressWidget.field_L.charAt(2)});
+            this.field_g = new FallingLetterPiece(this, 4, new char[]{(char)83, (char)80, (char)82, StripedProgressWidget.field_L.charAt(2)});
           } else {
             if (param1 == 2) {
               var28 = this.field_w;
@@ -288,7 +288,7 @@ final class fc {
               this.field_w[3][3] = c.field_n.charAt(0);
               this.field_w[3][4] = c.field_n.charAt(1);
               this.field_w[3][5] = c.field_n.charAt(2);
-              this.field_g = new ha(this, 3, new char[]{c.field_n.charAt(4), c.field_n.charAt(3), (char)67, (char)80});
+              this.field_g = new FallingLetterPiece(this, 3, new char[]{c.field_n.charAt(4), c.field_n.charAt(3), (char)67, (char)80});
             } else {
               if (param1 == 3) {
                 var15 = new String[]{"NZ          ", " ST      NO ", " DTCCG  IA E", "  O  FA EQNO", " OKSG NTA S ", "SM    B  ED ", "RT    LS D  ", " P AN  LCW  ", " RS AD LTZ  ", "  L  LHA AXF", "  L    ECZ  ", "  SI  LWMLE ", "   C GW TPS ", "ESJSI DO NB ", "E  SD  W Z  ", "DE AWO ORRST", "LP  B ZDDICN"};
@@ -297,8 +297,8 @@ final class fc {
                   stackIn_27_0 = var15.length;
                   stackIn_27_1 = var5;
                   if (stackIn_27_0 <= stackIn_27_1) {
-                    this.field_g = new ha(this, 1, new char[]{(char)68, (char)87, (char)73, (char)78});
-                    this.field_Q = new ha(this, 6, new char[]{(char)84, (char)66, (char)86, (char)83});
+                    this.field_g = new FallingLetterPiece(this, 1, new char[]{(char)68, (char)87, (char)73, (char)78});
+                    this.field_Q = new FallingLetterPiece(this, 6, new char[]{(char)84, (char)66, (char)86, (char)83});
                     decompiledFrameCompleted0 = false;
                     break;
                   }
@@ -328,14 +328,14 @@ final class fc {
         }
     }
 
-    final int a(int param0, int param1) {
+    final int nextBoundedBoardRandomInt(int param0, int param1) {
         if (param0 != -2) {
           this.field_f = 49;
         }
         return rh.a(param0 ^ -14817, this.field_I, param1);
     }
 
-    final void e(int param0) {
+    final void advanceBoardTick(int param0) {
         int fieldTemp$0 = 0;
         StringBuilder discarded$2 = null;
         StringBuilder discarded$1 = null;
@@ -414,7 +414,7 @@ final class fc {
         if (param0 != 1) {
           return;
         }
-        this.b(2);
+        this.advanceScoreDisplayAndBoardEffects(2);
         if (null != this.field_G.beginForward(true)) {
           fieldTemp$0 = this.field_H + 1;
           this.field_H = this.field_H + 1;
@@ -458,10 +458,10 @@ final class fc {
                 var18 = (vf) (this.field_B.nextForward(param0 ^ 3));
               }
               if ((this.field_n == 0)) {
-                this.c(-111);
-                this.f(19076);
+                this.scoreCompletedWords(-111);
+                this.queueClearedWordAnimations(19076);
                 this.field_n = 50;
-                this.a((byte) 99, 3);
+                this.setBoardPhase((byte) 99, 3);
               }
               decompiledFrameRemainder1 = false;
             }
@@ -480,7 +480,7 @@ final class fc {
                   discarded$1 = this.field_X.append('|');
                 }
               }
-              this.field_y = this.field_m.a(this.field_w, 17161);
+              this.field_y = this.field_m.findCompletedBoardWords(this.field_w, 17161);
               this.field_t = this.field_t + this.field_y.size(param0 + 1);
               if (this.field_y.size(param0 + 1) != 0) {
                 GuestPlayConfirmationForm.b(0, 100);
@@ -489,26 +489,26 @@ final class fc {
                   this.field_l = BitPacketBuffer.field_l.length - 1;
                 }
                 if (this.field_l >= 3) {
-                  this.a((byte) -107, 251, 4);
+                  this.recordWordAchievement((byte) -107, 251, 4);
                 }
                 if (this.field_l >= 4) {
-                  this.a((byte) -107, 250, 5);
+                  this.recordWordAchievement((byte) -107, 250, 5);
                 }
                 if (5 <= this.field_l) {
-                  this.a((byte) -107, 249, 6);
+                  this.recordWordAchievement((byte) -107, 249, 6);
                 }
                 if (6 <= this.field_l) {
-                  this.a((byte) -107, 248, 7);
+                  this.recordWordAchievement((byte) -107, 248, 7);
                 }
                 this.field_c = this.field_c + 1;
                 if (this.field_c >= 3) {
-                  this.a((byte) -107, 247, 8);
+                  this.recordWordAchievement((byte) -107, 247, 8);
                 }
                 if (this.field_c >= 4) {
-                  this.a((byte) -107, 246, 9);
+                  this.recordWordAchievement((byte) -107, 246, 9);
                 }
                 if (this.field_c >= 5) {
-                  this.a((byte) -107, 245, 10);
+                  this.recordWordAchievement((byte) -107, 245, 10);
                 }
                 var5 = 2147483647;
                 var6Lifetime2 = -2147483648;
@@ -570,7 +570,7 @@ final class fc {
               }
               else {
                 this.field_c = 0;
-                this.field_Q = new ha(this);
+                this.field_Q = new FallingLetterPiece(this);
                 this.field_L = 0;
                 if (this.field_d < 16) {
                   var5 = (this.field_t >> 3) + 1;
@@ -582,18 +582,18 @@ final class fc {
                     }
                   }
                   if (this.field_d == 5) {
-                    this.a((byte) -107, 244, 11);
+                    this.recordWordAchievement((byte) -107, 244, 11);
                   } else {
                     if (10 != this.field_d) {
                       if (this.field_d == 15) {
-                        this.a((byte) -107, 242, 13);
+                        this.recordWordAchievement((byte) -107, 242, 13);
                       } else {
                         if (20 == this.field_d) {
-                          this.a((byte) -107, 241, 14);
+                          this.recordWordAchievement((byte) -107, 241, 14);
                         }
                       }
                     } else {
-                      this.a((byte) -107, 243, 12);
+                      this.recordWordAchievement((byte) -107, 243, 12);
                     }
                   }
                 }
@@ -632,7 +632,7 @@ final class fc {
                   if ((32768 & sc.field_g) == 0 &&
                     this.field_k) {
                     if (fg.field_b) {
-                      this.a((byte) 99, 1);
+                      this.setBoardPhase((byte) 99, 1);
                       decompiledFrameCompleted3 = false;
                       break;
                     }
@@ -662,12 +662,12 @@ final class fc {
                         if (var6Lifetime3 == 0) {
                           break scanLoop1;
                         }
-                        this.a((byte) -107, 240, 15);
+                        this.recordWordAchievement((byte) -107, 240, 15);
                         break scanLoop1;
                       }
                     }
                   }
-                  this.a((byte) 99, 1);
+                  this.setBoardPhase((byte) 99, 1);
                   decompiledFrameCompleted2 = false;
                   break;
                 }
@@ -701,7 +701,7 @@ final class fc {
                       decompiledFrameCompleted1 = false;
                       break;
                     }
-                    this.a((byte) 99, 2);
+                    this.setBoardPhase((byte) 99, 2);
                     decompiledFrameCompleted0 = false;
                     break;
                   }
@@ -826,14 +826,14 @@ final class fc {
           }
           if ((-1 == this.field_b ||
             this.field_J == 0) &&
-            !this.field_g.a(this.field_A, this.field_O, this.field_v, this.field_E, this.field_x, (byte) -93)) {
+            !this.field_g.updateFallingPiece(this.field_A, this.field_O, this.field_v, this.field_E, this.field_x, (byte) -93)) {
             stackIn_74_1 = 99;
-            if (!this.field_g.b(param0 ^ -11497)) {
+            if (!this.field_g.lockLettersIntoBoard(param0 ^ -11497)) {
               stackIn_75_2 = 4;
             } else {
               stackIn_75_2 = 2;
             }
-            this.a((byte) stackIn_74_1, stackIn_75_2);
+            this.setBoardPhase((byte) stackIn_74_1, stackIn_75_2);
             this.field_g = this.field_Q;
             GuestPlayConfirmationForm.b(8, param0 + 99);
           }
@@ -845,10 +845,10 @@ final class fc {
 
     }
 
-    final boolean a(byte param0) {
+    final boolean isBoardRoundFinished(byte param0) {
         boolean stackIn_9_0 = false;
         if (param0 != 94) {
-          this.a((byte) 70);
+          this.isBoardRoundFinished((byte) 70);
         }
         boolean decompiledFrameRemainder0 = true;
         if (this.field_K != 4 && (-1 == this.field_b ||
@@ -865,14 +865,14 @@ final class fc {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != -265) {
-          fc.clearStaticReferences(-122);
+          WordBoard.clearStaticReferences(-122);
         }
         field_e = null;
         field_z = null;
         field_S = null;
     }
 
-    private final void a(byte param0, int param1, int param2) {
+    private final void recordWordAchievement(byte param0, int param1, int param2) {
         if (0 <= this.field_b) {
           return;
         }
@@ -896,7 +896,7 @@ final class fc {
         }
     }
 
-    private final void f(int param0) {
+    private final void queueClearedWordAnimations(int param0) {
         StringBuilder discarded$0 = null;
         int stackIn_6_0 = 0;
         int stackIn_9_0 = 0;
@@ -1005,7 +1005,7 @@ final class fc {
         return;
     }
 
-    final void d(int param0) {
+    final void drawWordBoard(int param0) {
         int var8 = 0;
         RgbSprite stackIn_5_0 = null;
         int stackIn_7_0 = 0;
@@ -1086,7 +1086,7 @@ final class fc {
                   if (SingleChildWidgetContainer.field_B) {
                     var14Lifetime1.draw(var5Lifetime1, var3 - this.field_F[var4Lifetime1][var6Lifetime1]);
                   } else {
-                    eb.a(89, this.field_m, 0, var14Lifetime1, this.field_w[var4Lifetime1][var6Lifetime1], -this.field_F[var4Lifetime1][var6Lifetime1] + var3, var5Lifetime1);
+                    PackedWordDictionary.drawLetterTile(89, this.field_m, 0, var14Lifetime1, this.field_w[var4Lifetime1][var6Lifetime1], -this.field_F[var4Lifetime1][var6Lifetime1] + var3, var5Lifetime1);
                   }
                 } else {
                   if (var7Lifetime1 > 0) {
@@ -1129,7 +1129,7 @@ final class fc {
             }
           }
         }
-        this.field_g.a(true, 13551);
+        this.field_g.drawActiveOrPreviewPiece(true, 13551);
         stackIn_38_0Lifetime1 = -3;
         stackIn_38_1Lifetime1 = ~this.field_K;
         if (stackIn_38_0Lifetime1 == stackIn_38_1Lifetime1 &&
@@ -1138,7 +1138,7 @@ final class fc {
           var11 = (bd) (this.field_y.beginForward(true));
           while (var11 != null) {
             DualLinkNode.a(12, var19, var11);
-            this.a(var19, 371);
+            this.drawMatchedWordFrame(var19, 371);
             var11 = (bd) (this.field_y.nextForward(2));
           }
           if (25 < this.field_n) {
@@ -1171,7 +1171,7 @@ final class fc {
         return;
     }
 
-    final void b(int param0) {
+    final void advanceScoreDisplayAndBoardEffects(int param0) {
         int var2 = 0;
         int var3 = Lexicominos.field_L ? 1 : 0;
         gd var2_ref_gd = (gd) (this.field_j.beginForward(true));
@@ -1194,11 +1194,11 @@ final class fc {
           IntrusiveNodeHashTable.a(2, true);
         }
         if (param0 != 2) {
-          this.a(101, 119);
+          this.nextBoundedBoardRandomInt(101, 119);
         }
     }
 
-    private final void a(String[] param0, byte param1, int param2, String param3) {
+    private final void setScriptedBoardAndPiece(String[] param0, byte param1, int param2, String param3) {
         int var8 = 0;
         int stackIn_3_0 = 0;
         int stackIn_3_1 = 0;
@@ -1219,7 +1219,7 @@ final class fc {
         int stackIn_3_1Lifetime1;
         var10 = Lexicominos.field_L ? 1 : 0;
         try {
-          this.field_g = new ha(this, param2, new char[]{param3.charAt(0), param3.charAt(1), param3.charAt(2), param3.charAt(3)});
+          this.field_g = new FallingLetterPiece(this, param2, new char[]{param3.charAt(0), param3.charAt(1), param3.charAt(2), param3.charAt(3)});
           var5_int = 0;
           while (true) {
             stackIn_3_0 = ~param0.length;
@@ -1261,7 +1261,7 @@ final class fc {
         }
     }
 
-    final void b(byte param0) {
+    final void drawBoardStatusPanel(byte param0) {
         int var3;
         int var4;
         int var5;
@@ -1288,9 +1288,9 @@ final class fc {
           this.field_L % 10 < 5) {
           SoftwareRasterizer.fillRectangle(0, 0, 640, 480, 16777215);
         }
-        this.field_Q.a(false, 13551);
+        this.field_Q.drawActiveOrPreviewPiece(false, 13551);
         SoftwareRasterizer.resetClip();
-        this.c((byte) 72);
+        this.updateAndCullWordAnimations((byte) 72);
         SoftwareRasterizer.setClip(60, 266 + this.field_M + 120, 252, 450);
         PasswordValidator.field_m.draw(0, 0);
         if (param0 <= 54) {
@@ -1336,7 +1336,7 @@ final class fc {
         }
     }
 
-    private final void a(int[] param0, int param1) {
+    private final void drawMatchedWordFrame(int[] param0, int param1) {
         int var9 = 0;
         int stackIn_4_0 = 0;
         int stackIn_7_0 = 0;
@@ -1366,7 +1366,7 @@ final class fc {
           var6 = stackIn_7_0;
           if (param1 != 371) {
             var11 = (String) null;
-            this.a((String[]) null, (byte) 53, 106, (String) null);
+            this.setScriptedBoardAndPiece((String[]) null, (byte) 53, 106, (String) null);
           }
           stackIn_12_0 = (param0[3] != 1) ? 24 : 0;
           var7 = stackIn_12_0;
@@ -1397,7 +1397,7 @@ final class fc {
         }
     }
 
-    final static void a(IntrusiveDeque param0, char[][] param1, int[][] param2, int param3) {
+    final static void applyTileDropOffsets(IntrusiveDeque param0, char[][] param1, int[][] param2, int param3) {
         int var7 = 0;
         int stackIn_11_0 = 0;
         int stackIn_11_1 = 0;
@@ -1481,7 +1481,7 @@ final class fc {
         }
     }
 
-    final void c(byte param0) {
+    final void updateAndCullWordAnimations(byte param0) {
         int var2;
         vf var3;
         int var4;
@@ -1499,7 +1499,7 @@ final class fc {
         }
     }
 
-    final void a(byte param0, int param1) {
+    final void setBoardPhase(byte param0, int param1) {
         int var3;
         int var4;
         int var3Lifetime1;
@@ -1513,7 +1513,7 @@ final class fc {
         }
         this.field_K = param1;
         if (param0 != 99) {
-          this.c(26);
+          this.scoreCompletedWords(26);
         }
         var3Lifetime1 = this.field_K;
         if (var3Lifetime1 != 1) {
@@ -1545,7 +1545,7 @@ final class fc {
         return;
     }
 
-    fc(Lexicominos param0, oj param1, Random param2) {
+    WordBoard(Lexicominos param0, WordBoardDictionary param1, Random param2) {
         this.field_C = "";
         this.field_X = new StringBuilder(266);
         this.field_T = false;
@@ -1576,10 +1576,10 @@ final class fc {
           this.field_i = 2162904;
           this.field_I = param2;
           this.field_R = 268870237 + param1.field_i;
-          this.field_g = new ha(this);
-          this.field_Q = new ha(this);
+          this.field_g = new FallingLetterPiece(this);
+          this.field_Q = new FallingLetterPiece(this);
           if (vb.field_i >= 2) {
-            this.a(true);
+            this.applyScriptedBoardSetup(true);
           }
           MouseWheelInput.field_a = 0;
           fg.field_b = false;

@@ -97,9 +97,9 @@ final class rg {
             var8 = RadialSelectorWidget.field_M[9] >> 2;
             var9 = RadialSelectorWidget.field_M[10] >> 2;
             var10_int = RadialSelectorWidget.field_M[11] >> 2;
-            var11 = var10_int * oj.field_l[5] + var8 * oj.field_l[3] + var9 * oj.field_l[4] >> 14;
-            var12 = var8 * oj.field_l[6] + oj.field_l[7] * var9 + oj.field_l[8] * var10_int >> 14;
-            var13 = var8 * oj.field_l[9] + (oj.field_l[10] * var9 + var10_int * oj.field_l[11]) >> 14;
+            var11 = var10_int * WordBoardDictionary.field_l[5] + var8 * WordBoardDictionary.field_l[3] + var9 * WordBoardDictionary.field_l[4] >> 14;
+            var12 = var8 * WordBoardDictionary.field_l[6] + WordBoardDictionary.field_l[7] * var9 + WordBoardDictionary.field_l[8] * var10_int >> 14;
+            var13 = var8 * WordBoardDictionary.field_l[9] + (WordBoardDictionary.field_l[10] * var9 + var10_int * WordBoardDictionary.field_l[11]) >> 14;
             var2[var3] = var7 * var13 + var12 * var6 + var5 * var11 >> 16;
           }
           var3Lifetime1 = RadialSelectorWidget.field_M[9] >> 8;
@@ -137,9 +137,9 @@ final class rg {
             var17 = RadialSelectorWidget.field_J[var16];
             AccountCreationResultPanel.b(var16, -114);
             for (var18 = 0; var18 < 3; var18++) {
-              oj.field_l[var18] = oj.field_l[var18] + uj.field_f[var15][var18];
+              WordBoardDictionary.field_l[var18] = WordBoardDictionary.field_l[var18] + uj.field_f[var15][var18];
             }
-            MouseInputHandler.a(oj.field_l, true, RadialSelectorWidget.field_M, false, false, var17, (byte) -58);
+            MouseInputHandler.a(WordBoardDictionary.field_l, true, RadialSelectorWidget.field_M, false, false, var17, (byte) -58);
             ff.a(var13Lifetime1, var7Lifetime1, var8Lifetime1, var12Lifetime1, var14, var9Lifetime1, (byte) -116, var17);
           }
           return;

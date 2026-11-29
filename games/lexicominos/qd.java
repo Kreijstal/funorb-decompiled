@@ -81,7 +81,7 @@ final class qd {
         }
         if (!param1) {
           oe.field_b = ij.readHuffmanCompressedText(80, -22651, var8);
-          eb.field_d = null;
+          PackedWordDictionary.field_d = null;
           return new df(param1);
         }
         var5 = var8.readUnsignedShort(-1698573656);
@@ -93,12 +93,12 @@ final class qd {
           } else {
             stackIn_22_0 = var9.field_r;
           }
-          eb.field_d = stackIn_22_0;
+          PackedWordDictionary.field_d = stackIn_22_0;
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
           uj.a("CC1", (Throwable) ((Object) var6), 1);
-          eb.field_d = null;
+          PackedWordDictionary.field_d = null;
           oe.field_b = null;
           return new df(param1);
         }

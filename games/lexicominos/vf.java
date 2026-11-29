@@ -82,7 +82,7 @@ final class vf extends IntrusiveNode {
         }
     }
 
-    final void a(int param0, oj param1, int param2) {
+    final void a(int param0, WordBoardDictionary param1, int param2) {
         int var17 = 0;
         RgbSprite var4 = null;
         int var5 = 0;
@@ -112,7 +112,7 @@ final class vf extends IntrusiveNode {
             var13 = 24.0 * Math.cos(var7);
             var15 = 24.0 * Math.sin(var7);
             for (var17 = 0; var6 > var17; var17++) {
-              eb.a(29, param1, 0, var4, this.field_l.charAt(var17), (int)Math.round(var11), (int)Math.round(var9));
+              PackedWordDictionary.drawLetterTile(29, param1, 0, var4, this.field_l.charAt(var17), (int)Math.round(var11), (int)Math.round(var9));
               var11 = var11 + var15;
               var9 = var9 + var13;
             }

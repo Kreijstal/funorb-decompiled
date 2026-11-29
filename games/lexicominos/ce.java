@@ -323,19 +323,19 @@ final class ce {
           }
           var2Lifetime39 = ArchiveIndex.a("instructions_p3,0", true);
           if (null != var2Lifetime39) {
-            oj.field_c[0] = ni.a((byte) -55, var2Lifetime39);
+            WordBoardDictionary.field_c[0] = ni.a((byte) -55, var2Lifetime39);
           }
           var2Lifetime40 = ArchiveIndex.a("instructions_p3,1", true);
           if (var2Lifetime40 != null) {
-            oj.field_c[1] = ni.a((byte) -55, var2Lifetime40);
+            WordBoardDictionary.field_c[1] = ni.a((byte) -55, var2Lifetime40);
           }
           var2Lifetime41 = ArchiveIndex.a("instructions_p3,2", true);
           if (var2Lifetime41 != null) {
-            oj.field_c[2] = ni.a((byte) -55, var2Lifetime41);
+            WordBoardDictionary.field_c[2] = ni.a((byte) -55, var2Lifetime41);
           }
           var2Lifetime42 = ArchiveIndex.a("instructions_p3,3", true);
           if (var2Lifetime42 != null) {
-            oj.field_c[3] = ni.a((byte) -55, var2Lifetime42);
+            WordBoardDictionary.field_c[3] = ni.a((byte) -55, var2Lifetime42);
           }
           var2Lifetime43 = ArchiveIndex.a("instructions_p4,0", true);
           if (null != var2Lifetime43) {
@@ -393,7 +393,7 @@ final class ce {
           }
           var2Lifetime54 = ArchiveIndex.a("OF", true);
           if (null != var2Lifetime54) {
-            eb.field_a = ni.a((byte) -55, var2Lifetime54);
+            PackedWordDictionary.field_a = ni.a((byte) -55, var2Lifetime54);
           }
           stackIn_257_0 = "TUTORIAL";
           stackIn_258_1 = !(param0);

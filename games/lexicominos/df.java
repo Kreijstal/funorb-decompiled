@@ -137,7 +137,7 @@ final class df {
         this.field_k = WhirlpoolHasher.field_c;
         this.field_g = kb.field_a;
         if (param0) {
-          this.field_b = eb.field_d;
+          this.field_b = PackedWordDictionary.field_d;
         } else {
           this.field_b = null;
         }

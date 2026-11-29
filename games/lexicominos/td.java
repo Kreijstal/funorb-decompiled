@@ -86,7 +86,7 @@ final class td {
           var2_long = rf.correctedCurrentTimeMillis(0);
           if (0 != sc.field_f &&
             0 > RichTextLayout.field_r) {
-            stackIn_12_0 = eb.field_f;
+            stackIn_12_0 = PackedWordDictionary.field_f;
             stackIn_13_1 = !(param1);
             var4_ref_c = (c) (((IntrusiveDeque) (Object) stackIn_12_0).beginForward(stackIn_13_1));
             if (var4_ref_c != null &&
@@ -136,7 +136,7 @@ final class td {
             for (var6 = 0; a.field_c > var6; var6++) {
               var5.field_h[var6] = ig.field_a.payload[var6];
             }
-            eb.field_f.addLast(125, var5);
+            PackedWordDictionary.field_f.addLast(125, var5);
             RichTextLayout.field_r = -1;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

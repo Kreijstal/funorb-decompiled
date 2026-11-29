@@ -46,7 +46,7 @@ final class NodeHashTableIterator implements Iterator {
               var9 = (mk) (var8.nextForward(param1 + 2));
             }
           }
-          fc.a(var4, param0, param2, 11882);
+          WordBoard.applyTileDropOffsets(var4, param0, param2, 11882);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "vk.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

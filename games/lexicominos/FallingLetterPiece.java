@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ha {
+final class FallingLetterPiece {
     int field_i;
     static int field_d;
     private int[] field_c;
@@ -10,9 +10,9 @@ final class ha {
     tl field_g;
     tl field_b;
     private boolean field_f;
-    private fc field_e;
+    private WordBoard field_e;
 
-    final static void a(String param0, String param1, int param2) {
+    final static void setLoginCredentialsAndContinue(String param0, String param1, int param2) {
         if (param2 >= -58) {
           return;
         }
@@ -23,7 +23,7 @@ final class ha {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean lockLettersIntoBoard(int param0) {
         int var2;
         int[] var3;
         int var4;
@@ -50,7 +50,7 @@ final class ha {
         return var2 != 0;
     }
 
-    final void a(boolean param0, int param1) {
+    final void drawActiveOrPreviewPiece(boolean param0, int param1) {
         int[] var3;
         int var3_int;
         int var4;
@@ -78,7 +78,7 @@ final class ha {
             var6 = var14[2 * var15];
             var7 = this.field_a.a((byte) -123) + (149 + 24 * var6);
             var8 = -this.field_g.a((byte) -123) + 78 - 24 * var5;
-            eb.a(param1 - 13543, this.field_e.field_m, 0, AlphaWidgetContainer.field_H, this.field_h[var15], var8, var7);
+            PackedWordDictionary.drawLetterTile(param1 - 13543, this.field_e.field_m, 0, AlphaWidgetContainer.field_H, this.field_h[var15], var8, var7);
             var15++;
           }
         } else {
@@ -99,7 +99,7 @@ final class ha {
             var10 = this.field_g.field_a * 24 + var5_ref_int__[1 + 2 * var8];
             var11 = this.field_a.a((byte) -123) + (var9 + 10 + var7);
             var12 = var7 - this.field_g.a((byte) -123) + 416 - var10;
-            eb.a(param1 ^ 13560, this.field_e.field_m, 0, var6_ref_db, this.field_h[var8], var12, var11);
+            PackedWordDictionary.drawLetterTile(param1 ^ 13560, this.field_e.field_m, 0, var6_ref_db, this.field_h[var8], var12, var11);
           }
           SoftwareRasterizer.resetClip();
         }
@@ -108,7 +108,7 @@ final class ha {
         }
     }
 
-    final boolean a(boolean param0, boolean param1, boolean param2, boolean param3, boolean param4, byte param5) {
+    final boolean updateFallingPiece(boolean param0, boolean param1, boolean param2, boolean param3, boolean param4, byte param5) {
         tl stackIn_4_0 = null;
         int stackIn_4_1 = 0;
         int stackIn_5_2 = 0;
@@ -200,7 +200,7 @@ final class ha {
             }
             var16Lifetime2 = (4 + var15 + this.field_b.field_a) % 4;
             if (this.field_f &&
-              this.a(this.field_g.field_a, this.field_a.field_a, (byte) -15, var16Lifetime2)) {
+              this.canPlacePieceAt(this.field_g.field_a, this.field_a.field_a, (byte) -15, var16Lifetime2)) {
               this.field_b.field_c = this.field_b.field_c + var15 * (1 - this.field_b.field_f);
               this.field_b.field_a = var16Lifetime2;
               var11 = var11 - var15;
@@ -216,8 +216,8 @@ final class ha {
               this.field_a.field_c = this.field_a.field_c + var16Lifetime1;
               continue;
             }
-            if (this.a(this.field_g.field_a, var15Lifetime1 + this.field_a.field_a, (byte) -15, this.field_b.field_a) && (0 == this.field_g.field_c ||
-              this.a(this.field_g.field_a + 1, var15Lifetime1 + this.field_a.field_a, (byte) -15, this.field_b.field_a))) {
+            if (this.canPlacePieceAt(this.field_g.field_a, var15Lifetime1 + this.field_a.field_a, (byte) -15, this.field_b.field_a) && (0 == this.field_g.field_c ||
+              this.canPlacePieceAt(this.field_g.field_a + 1, var15Lifetime1 + this.field_a.field_a, (byte) -15, this.field_b.field_a))) {
               var13 = var13 - var15Lifetime1;
               var12 = 0;
               this.field_a.field_c = this.field_a.field_c + (1 - this.field_a.field_f) * var15Lifetime1;
@@ -242,9 +242,9 @@ final class ha {
               var14 = var14 + var15Lifetime2;
               continue;
             }
-            if (this.a(this.field_g.field_a - 1, this.field_a.field_a, (byte) -15, this.field_b.field_a)) {
+            if (this.canPlacePieceAt(this.field_g.field_a - 1, this.field_a.field_a, (byte) -15, this.field_b.field_a)) {
               if (this.field_a.field_c != 0 &&
-                !this.a(this.field_g.field_a - 1, this.field_a.field_a + rf.a(this.field_a.field_c, 47), (byte) -15, this.field_b.field_a)) {
+                !this.canPlacePieceAt(this.field_g.field_a - 1, this.field_a.field_a + rf.a(this.field_a.field_c, 47), (byte) -15, this.field_b.field_a)) {
                 break scanLoop1;
               }
               this.field_g.field_a = this.field_g.field_a - 1;
@@ -261,18 +261,18 @@ final class ha {
         return stackIn_72_0;
     }
 
-    final static boolean a(int param0) {
+    final static boolean isMainUiReady(int param0) {
         java.awt.Canvas var2;
         boolean stackIn_6_0 = false;
         if (param0 <= 43) {
           var2 = (java.awt.Canvas) null;
-          ha.a((java.awt.Canvas) null, (byte) 124);
+          FallingLetterPiece.attachCanvasInputListeners((java.awt.Canvas) null, (byte) 124);
         }
         stackIn_6_0 = (ta.field_g >= 10) && (PacketBuffer.field_i >= 13);
         return stackIn_6_0;
     }
 
-    final static void a(java.awt.Canvas param0, byte param1) {
+    final static void attachCanvasInputListeners(java.awt.Canvas param0, byte param1) {
         if (param1 <= 41) {
           return;
         }
@@ -287,7 +287,7 @@ final class ha {
         }
     }
 
-    private final boolean a(int param0, int param1, byte param2, int param3) {
+    private final boolean canPlacePieceAt(int param0, int param1, byte param2, int param3) {
         int[] var5;
         int var6;
         int var7;
@@ -319,7 +319,7 @@ final class ha {
         return false;
     }
 
-    ha(fc param0) {
+    FallingLetterPiece(WordBoard param0) {
         int var2_int = 0;
         int var3 = 0;
         this.field_c = new int[]{0, 0, 0, 1, 1, 1, 0};
@@ -330,8 +330,8 @@ final class ha {
         try {
           this.field_e = param0;
           this.field_h = new char[4];
-          param0.field_m.a(param0, 0, this.field_h);
-          this.field_i = param0.a(-2, 7);
+          param0.field_m.chooseFallingPieceLetters(param0, 0, this.field_h);
+          this.field_i = param0.nextBoundedBoardRandomInt(-2, 7);
           this.field_b.field_a = 0;
           this.field_a.field_a = 5;
           var2_int = 0;
@@ -344,7 +344,7 @@ final class ha {
         }
     }
 
-    ha(fc param0, int param1, char[] param2) {
+    FallingLetterPiece(WordBoard param0, int param1, char[] param2) {
         int var5 = 0;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;

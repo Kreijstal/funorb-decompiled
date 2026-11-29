@@ -76,8 +76,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           try {
             try {
               if (null != c.field_j) {
-                lh.field_u = lh.field_u + 1;
-                if (3 > lh.field_u) {
+                StatefulSpriteWidgetStyle.field_u = StatefulSpriteWidgetStyle.field_u + 1;
+                if (3 > StatefulSpriteWidgetStyle.field_u) {
                   this.getAppletContext().showDocument(this.getDocumentBase(), "_self");
                   return;
                 }

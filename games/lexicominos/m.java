@@ -53,9 +53,9 @@ final class m {
     final static void a(String param0, int param1, boolean param2) {
         try {
           gb.field_d = true;
-          lh.field_w = param2 ? true : false;
+          StatefulSpriteWidgetStyle.field_w = param2 ? true : false;
           int var3_int = -67 / ((param1 + 72) / 33);
-          jj.field_a = new ProgressMessageDialog(CachedArchiveSource.field_A, FullscreenFocusCanvas.field_c, param0, DualLinkNode.field_k, lh.field_w);
+          jj.field_a = new ProgressMessageDialog(CachedArchiveSource.field_A, FullscreenFocusCanvas.field_c, param0, DualLinkNode.field_k, StatefulSpriteWidgetStyle.field_w);
           CachedArchiveSource.field_A.showDialog(-14579, jj.field_a);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "m.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');

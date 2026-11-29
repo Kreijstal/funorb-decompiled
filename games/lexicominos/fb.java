@@ -118,9 +118,9 @@ final class fb implements WidgetRenderer {
           !(param2 <= MidiPcmStream.field_N.length)) {
           MidiPcmStream.field_N = new int[param2 * 2];
         }
-        if (null == oj.field_j ||
-          !(oj.field_j.length >= param2)) {
-          oj.field_j = new int[2 * param2];
+        if (null == WordBoardDictionary.field_j ||
+          !(WordBoardDictionary.field_j.length >= param2)) {
+          WordBoardDictionary.field_j = new int[2 * param2];
         }
         if (param0 != -107) {
           return;

@@ -34,12 +34,12 @@ class cf extends DualLinkNode {
         return true;
     }
 
-    final static void a(fc param0, byte param1) {
+    final static void a(WordBoard param0, byte param1) {
         try {
           NodeHashTableIterator.a(param0.field_w, 0, param0.field_F);
           if (param1 != 50) {
-            fc var3 = (fc) null;
-            cf.a((fc) null, (byte) -22);
+            WordBoard var3 = (WordBoard) null;
+            cf.a((WordBoard) null, (byte) -22);
           }
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "cf.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

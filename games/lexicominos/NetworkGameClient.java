@@ -28,7 +28,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         ProgressDialog.a(this.field_D, this.field_s, DebouncedFieldValidator.field_e, jh.field_a, this.field_r, (byte) -92, param7, this.field_q, this.field_B);
         ValidationStatusWidget.g(false);
         NanoFrameTimer.field_c = bl.createMouseWheelInput(115);
-        ha.a(CachedArchiveSource.field_y, (byte) 76);
+        FallingLetterPiece.attachCanvasInputListeners(CachedArchiveSource.field_y, (byte) 76);
         BitPacketBuffer.field_m = param6;
         BoundedRandomAccessFile.field_d = param0;
         ll.field_f = param1;
@@ -90,7 +90,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int discarded$3 = 0;
         int discarded$4 = 0;
         int var3 = Lexicominos.field_L ? 1 : 0;
-        if (ha.a(118)) {
+        if (FallingLetterPiece.isMainUiReady(118)) {
           discarded$1 = this.processAccountUiActions(false, 0, null != ff.field_b ? true : false);
         } else {
           if (10 > PacketBuffer.field_i) {
@@ -153,7 +153,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         AccountCreationResultPanel.j(param1 ^ 6);
         bf.b((byte) -21);
-        if (!lh.b(param1 ^ 24920) &&
+        if (!StatefulSpriteWidgetStyle.shouldContinueClientStartup(param1 ^ 24920) &&
           ta.field_g != 11) {
           MusicPatchPcmStream.a((byte) 22);
         }
@@ -255,7 +255,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (1 == PacketBuffer.field_i) {
           if (DebouncedFieldValidator.field_e != 0) {
-            eh.field_d = oj.a(false, BitPacketBuffer.field_m);
+            eh.field_d = WordBoardDictionary.openStartupResourceArchive(false, BitPacketBuffer.field_m);
           }
           DisplayMode.field_h = ValidatedTextField.a(true, (byte) -98, false, ViewportSizingController.field_e, 1);
           GzipDecompressor.field_a = ValidatedTextField.a(true, (byte) -15, false, ij.field_l, 1);
@@ -313,7 +313,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (PacketBuffer.field_i == 10) {
           if (DebouncedFieldValidator.field_e != 0) {
-            ModalDialogHost.field_C = oj.a(false, BoundedRandomAccessFile.field_d);
+            ModalDialogHost.field_C = WordBoardDictionary.openStartupResourceArchive(false, BoundedRandomAccessFile.field_d);
           }
           PacketBuffer.field_i = 11;
         }
@@ -348,7 +348,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           EditableTextField.field_O) {
           jd.a(CachedArchiveSource.field_y, 160);
           this.f(param1 ^ -468);
-          ha.a(CachedArchiveSource.field_y, (byte) 105);
+          FallingLetterPiece.attachCanvasInputListeners(CachedArchiveSource.field_y, (byte) 105);
         }
         if (ij.field_o[8]) {
           ProgressDialog.g(true);
@@ -546,9 +546,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (1 == var4) {
             var5_int = SingleChildWidgetContainer.a(0, fk.a(85), qd.a(false));
             if (var5_int != -1) {
-              AccountServiceResult.a(105, var5_int, MusicPatch.field_p, fc.field_S);
+              AccountServiceResult.a(105, var5_int, MusicPatch.field_p, WordBoard.field_S);
               MusicPatch.field_p = null;
-              fc.field_S = null;
+              WordBoard.field_S = null;
             }
             var11 = ModalDialog.e((byte) -117);
             if (var11 != null) {
@@ -558,8 +558,8 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (var4 == 2) {
             var5_intLifetime1 = il.a(this.field_A, dg.a(false), IntHashTable.b(param1 ^ 1), TextLayout.b(25594), tf.a((byte) -101), 103, a.c(true));
             if (var5_intLifetime1 != -1) {
-              ByteStorage.a(var5_intLifetime1, -6258, MusicPatch.field_p, fc.field_S);
-              fc.field_S = null;
+              ByteStorage.a(var5_intLifetime1, -6258, MusicPatch.field_p, WordBoard.field_S);
+              WordBoard.field_S = null;
               MusicPatch.field_p = null;
             }
           }

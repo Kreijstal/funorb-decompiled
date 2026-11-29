@@ -116,7 +116,7 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "ticketing_oneunread");
                 if (null != var2) {
-                  oj.field_d = ni.a((byte) -55, var2);
+                  WordBoardDictionary.field_d = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "ticketing_xunread");
                 if (var2 != null) {

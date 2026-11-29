@@ -104,7 +104,7 @@ abstract class ByteStorage {
               if (param2) {
                 stackIn_25_0 = DisplayMode.field_g[var12];
               } else {
-                stackIn_25_0 = oj.field_j[var12];
+                stackIn_25_0 = WordBoardDictionary.field_j[var12];
               }
               var13 = stackIn_25_0;
               if (var13 <= var7_int) {

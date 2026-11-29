@@ -88,7 +88,7 @@ final class he {
           var5_int = kb.bitLength((-param3 + param0) * 3, 16);
           var6 = param3 * 3;
           var7 = var5_int - 10;
-          oj.a((byte) 102);
+          WordBoardDictionary.clearMeshDepthBuckets((byte) 102);
           if (param2 < 103) {
             return;
           }

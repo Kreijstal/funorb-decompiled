@@ -5,7 +5,7 @@ final class IntHashTable {
     private int[] field_a;
     static m field_b;
     static String field_d;
-    static fc field_c;
+    static WordBoard field_c;
 
     final static char decodeCp1252Byte(byte param0, byte param1) {
         int var3 = 0;
@@ -29,7 +29,7 @@ final class IntHashTable {
 
     public static void clearStaticReferences(boolean param0) {
         if (!param0) {
-          field_c = (fc) null;
+          field_c = (WordBoard) null;
         }
         field_d = null;
         field_b = null;

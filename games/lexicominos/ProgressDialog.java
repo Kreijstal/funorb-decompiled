@@ -17,7 +17,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
         try {
           ni.field_e = param1;
-          fc.field_q = param6;
+          WordBoard.field_q = param6;
           DelegatingCanvas.field_c = param7;
           sa.field_g = param3;
           AsyncUrlDownload.field_e = param4;

@@ -108,24 +108,24 @@ abstract class SpriteGeometry extends DualLinkNode {
         }
     }
 
-    final static eb[] a(ResourceArchive param0, boolean param1) {
+    final static PackedWordDictionary[] a(ResourceArchive param0, boolean param1) {
         int var8 = 0;
-        eb[] var2 = null;
+        PackedWordDictionary[] var2 = null;
         RuntimeException var2_ref = null;
         PacketBuffer var3 = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
-        eb var7 = null;
+        PackedWordDictionary var7 = null;
         int var9 = 0;
-        eb[] stackIn_10_0 = null;
+        PackedWordDictionary[] stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         var9 = Lexicominos.field_L ? 1 : 0;
         try {
-          var2 = new eb[64];
+          var2 = new PackedWordDictionary[64];
           if (!param1) {
             field_q = (BitPacketBuffer) null;
           }
@@ -134,13 +134,13 @@ abstract class SpriteGeometry extends DualLinkNode {
             var4 = var3.readUnsignedByte(true);
             var5 = var3.readUnsignedShort(-1698573656);
             var6 = var3.readUnsignedByte(true);
-            var7 = new eb(var4, var3.readUnsignedShort(-1698573656));
+            var7 = new PackedWordDictionary(var4, var3.readUnsignedShort(-1698573656));
             var2[var7.field_g] = var7;
             for (var8 = 0; var8 < var7.field_c.length; var8++) {
               var7.field_c[var8][0] = var3.readString(false);
               var7.field_c[var8][1] = var3.readString(false);
             }
-            var7.a(new PacketBuffer(param0.getFile(var5, -27493, var6)), (byte) 96);
+            var7.decodePackedWordTables(new PacketBuffer(param0.getFile(var5, -27493, var6)), (byte) 96);
           }
           stackIn_10_0 = var2;
           return stackIn_10_0;

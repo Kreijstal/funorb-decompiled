@@ -57,7 +57,7 @@ abstract class ArchiveNetworkClient {
         var1 = BufferedRandomAccessFile.field_l;
         if (var1 > 0) {
           if (var1 == 1) {
-            jj.field_d = oj.field_d;
+            jj.field_d = WordBoardDictionary.field_d;
           } else {
             jj.field_d = MouseInputHandler.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, mc.field_m, false);
           }
