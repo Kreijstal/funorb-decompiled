@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class of {
+final class StartupLogoAndDisplayOptions {
     static long[] field_c;
     static int[] field_b;
     static boolean field_a;
@@ -14,7 +14,7 @@ final class of {
         }
     }
 
-    final static int a(int param0) {
+    final static int pollDisplayOptionsAction(int param0) {
         int var1_int = 0;
         int var2 = 0;
         int var7 = 0;
@@ -74,14 +74,14 @@ final class of {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void drawStartupLogoMeshes(boolean param0) {
         int var15 = 0;
         int var17_int = 0;
         int var18 = 0;
         int var1_int = 0;
         int[] var2 = null;
         int var3 = 0;
-        rm var4_ref_rm = null;
+        StartupLogoMesh var4_ref_rm = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -95,14 +95,14 @@ final class of {
         int var13 = 0;
         int var14 = 0;
         int var16 = 0;
-        rm var17 = null;
+        StartupLogoMesh var17 = null;
         int var19 = 0;
         int[] var20 = null;
         int[] var21 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
-        rm var17Lifetime1;
-        rm var17Lifetime2;
+        StartupLogoMesh var17Lifetime1;
+        StartupLogoMesh var17Lifetime2;
         int var3Lifetime1;
         int var5Lifetime1;
         int var6Lifetime1;
@@ -123,7 +123,7 @@ final class of {
             var4_ref_rm = Confined.field_K[var3];
             var17 = var4_ref_rm;
             var17Lifetime2 = var4_ref_rm;
-            var4_ref_rm.b(27915);
+            var4_ref_rm.computeBoundsIfNeeded(27915);
             QuickChatPhraseArchive.updateStartupLogoMeshRotation(var3, 91);
             var5 = var4_ref_rm.field_I + var4_ref_rm.field_O >> 1;
             var6 = var4_ref_rm.field_L + var4_ref_rm.field_e >> 1;
@@ -176,8 +176,8 @@ final class of {
             for (var18 = 0; 3 > var18; var18++) {
               ProgressMarkerRequest.field_m[var18] = ProgressMarkerRequest.field_m[var18] + AccountServiceResult.field_b[var15][var18];
             }
-            MouseWheelInput.a(AccountNameAndFrameSupport.field_c, 109, false, ProgressMarkerRequest.field_m, false, true, var17Lifetime1);
-            GrowableIntArray.a(var8Lifetime1, 126, var14, var12Lifetime1, var9Lifetime1, var17Lifetime1, var7Lifetime1, var13Lifetime1);
+            MouseWheelInput.projectMeshAndBucketFaces(AccountNameAndFrameSupport.field_c, 109, false, ProgressMarkerRequest.field_m, false, true, var17Lifetime1);
+            GrowableIntArray.drawLitMeshFaces(var8Lifetime1, 126, var14, var12Lifetime1, var9Lifetime1, var17Lifetime1, var7Lifetime1, var13Lifetime1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

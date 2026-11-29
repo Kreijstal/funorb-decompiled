@@ -207,7 +207,7 @@ final class WhirlpoolHasher {
         var2 = 0;
         var3 = 0;
         while (var2 < 8) {
-          this.field_d[var2] = pa.bitwiseXor(SocketArchiveNetworkClient.bitwiseAnd((long)this.field_f[var3 + 7], 255L), pa.bitwiseXor(SocketArchiveNetworkClient.bitwiseAnd(65280L, (long)this.field_f[var3 + 6] << 8), pa.bitwiseXor(pa.bitwiseXor(SocketArchiveNetworkClient.bitwiseAnd((long)this.field_f[4 + var3], 255L) << 24, pa.bitwiseXor(pa.bitwiseXor(SocketArchiveNetworkClient.bitwiseAnd(255L, (long)this.field_f[2 + var3]) << 40, pa.bitwiseXor(SocketArchiveNetworkClient.bitwiseAnd((long)this.field_f[1 + var3], 255L) << 48, (long)this.field_f[var3] << 56)), SocketArchiveNetworkClient.bitwiseAnd(255L, (long)this.field_f[3 + var3]) << 32)), SocketArchiveNetworkClient.bitwiseAnd(16711680L, (long)this.field_f[var3 + 5] << 16))));
+          this.field_d[var2] = ProjectedSpriteSupport.bitwiseXor(SocketArchiveNetworkClient.bitwiseAnd((long)this.field_f[var3 + 7], 255L), ProjectedSpriteSupport.bitwiseXor(SocketArchiveNetworkClient.bitwiseAnd(65280L, (long)this.field_f[var3 + 6] << 8), ProjectedSpriteSupport.bitwiseXor(ProjectedSpriteSupport.bitwiseXor(SocketArchiveNetworkClient.bitwiseAnd((long)this.field_f[4 + var3], 255L) << 24, ProjectedSpriteSupport.bitwiseXor(ProjectedSpriteSupport.bitwiseXor(SocketArchiveNetworkClient.bitwiseAnd(255L, (long)this.field_f[2 + var3]) << 40, ProjectedSpriteSupport.bitwiseXor(SocketArchiveNetworkClient.bitwiseAnd((long)this.field_f[1 + var3], 255L) << 48, (long)this.field_f[var3] << 56)), SocketArchiveNetworkClient.bitwiseAnd(255L, (long)this.field_f[3 + var3]) << 32)), SocketArchiveNetworkClient.bitwiseAnd(16711680L, (long)this.field_f[var3 + 5] << 16))));
           var2++;
           var3 += 8;
         }
@@ -215,7 +215,7 @@ final class WhirlpoolHasher {
           dupTemp$0 = this.field_g[var2Lifetime1];
           arrayValue$1 = this.field_d[var2Lifetime1];
           this.field_l[var2Lifetime1] = dupTemp$0;
-          this.field_b[var2Lifetime1] = pa.bitwiseXor(arrayValue$1, dupTemp$0);
+          this.field_b[var2Lifetime1] = ProjectedSpriteSupport.bitwiseXor(arrayValue$1, dupTemp$0);
         }
         if (param0 != 6704) {
           var7 = (byte[]) null;
@@ -227,7 +227,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_a[var3Lifetime1] = pa.bitwiseXor(this.field_a[var3Lifetime1], StripedProgressWidget.field_T[var4][EmailValidationError.bitwiseAnd(255, (int)(this.field_l[EmailValidationError.bitwiseAnd(-var4 + var3Lifetime1, 7)] >>> var5))]);
+              this.field_a[var3Lifetime1] = ProjectedSpriteSupport.bitwiseXor(this.field_a[var3Lifetime1], StripedProgressWidget.field_T[var4][EmailValidationError.bitwiseAnd(255, (int)(this.field_l[EmailValidationError.bitwiseAnd(-var4 + var3Lifetime1, 7)] >>> var5))]);
               var5 -= 8;
               var4++;
             }
@@ -235,14 +235,14 @@ final class WhirlpoolHasher {
           for (var3Lifetime1Lifetime1 = 0; var3Lifetime1Lifetime1 < 8; var3Lifetime1Lifetime1++) {
             this.field_l[var3Lifetime1Lifetime1] = this.field_a[var3Lifetime1Lifetime1];
           }
-          this.field_l[0] = pa.bitwiseXor(this.field_l[0], StripedProgressWidget.field_V[var2Lifetime2]);
+          this.field_l[0] = ProjectedSpriteSupport.bitwiseXor(this.field_l[0], StripedProgressWidget.field_V[var2Lifetime2]);
           for (var3Lifetime1Lifetime2 = 0; var3Lifetime1Lifetime2 < 8; var3Lifetime1Lifetime2++) {
             this.field_a[var3Lifetime1Lifetime2] = this.field_l[var3Lifetime1Lifetime2];
             var8 = 0;
             var4Lifetime1 = var8;
             var5Lifetime1 = 56;
             while (8 > var8) {
-              this.field_a[var3Lifetime1Lifetime2] = pa.bitwiseXor(this.field_a[var3Lifetime1Lifetime2], StripedProgressWidget.field_T[var8][EmailValidationError.bitwiseAnd((int)(this.field_b[EmailValidationError.bitwiseAnd(-var8 + var3Lifetime1Lifetime2, 7)] >>> var5Lifetime1), 255)]);
+              this.field_a[var3Lifetime1Lifetime2] = ProjectedSpriteSupport.bitwiseXor(this.field_a[var3Lifetime1Lifetime2], StripedProgressWidget.field_T[var8][EmailValidationError.bitwiseAnd((int)(this.field_b[EmailValidationError.bitwiseAnd(-var8 + var3Lifetime1Lifetime2, 7)] >>> var5Lifetime1), 255)]);
               var8++;
               var5Lifetime1 -= 8;
             }
@@ -252,7 +252,7 @@ final class WhirlpoolHasher {
           }
         }
         for (var2Lifetime3 = 0; var2Lifetime3 < 8; var2Lifetime3++) {
-          this.field_g[var2Lifetime3] = pa.bitwiseXor(this.field_g[var2Lifetime3], pa.bitwiseXor(this.field_b[var2Lifetime3], this.field_d[var2Lifetime3]));
+          this.field_g[var2Lifetime3] = ProjectedSpriteSupport.bitwiseXor(this.field_g[var2Lifetime3], ProjectedSpriteSupport.bitwiseXor(this.field_b[var2Lifetime3], this.field_d[var2Lifetime3]));
         }
     }
 

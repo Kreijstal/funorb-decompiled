@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class ShockwaveBlast extends ka {
+final class ShockwaveBlast extends ExplosionEffect {
     private double field_R;
     static String field_H;
     private double field_Q;
@@ -296,7 +296,7 @@ final class ShockwaveBlast extends ka {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int[] param5, int param6, int param7, byte param8) {
+    final static void rasterizeHalfBlendTriangle(int param0, int param1, int param2, int param3, int param4, int[] param5, int param6, int param7, byte param8) {
         RuntimeException stackIn_77_0 = null;
         StringBuilder stackIn_77_1 = null;
         String stackIn_78_2 = null;
@@ -403,16 +403,16 @@ final class ShockwaveBlast extends ka {
                     if (var18 == 0) {
                       if (var17 >= 0 &&
                         var17 < TriangleRasterizer.field_e) {
-                        DiskArchiveRequest.a(param5, param1, var16Lifetime2 + var17, var18, 87);
+                        DiskArchiveRequest.fillHalfBlendSpan(param5, param1, var16Lifetime2 + var17, var18, 87);
                       }
                     } else {
                       if (var17 + var18 >= TriangleRasterizer.field_e) {
                         var18 = TriangleRasterizer.field_e - (var17 + 1);
                       }
                       if (0 > var17) {
-                        DiskArchiveRequest.a(param5, param1, var16Lifetime2, var18 + var17, 87);
+                        DiskArchiveRequest.fillHalfBlendSpan(param5, param1, var16Lifetime2, var18 + var17, 87);
                       } else {
-                        DiskArchiveRequest.a(param5, param1, var17 + var16Lifetime2, var18, 87);
+                        DiskArchiveRequest.fillHalfBlendSpan(param5, param1, var17 + var16Lifetime2, var18, 87);
                       }
                     }
                   }
@@ -454,16 +454,16 @@ final class ShockwaveBlast extends ka {
                 if (0 == var17Lifetime1) {
                   if (0 <= var16Lifetime1 &&
                     TriangleRasterizer.field_e > var16Lifetime1) {
-                    DiskArchiveRequest.a(param5, param1, var15Lifetime1 + var16Lifetime1, var17Lifetime1, 87);
+                    DiskArchiveRequest.fillHalfBlendSpan(param5, param1, var15Lifetime1 + var16Lifetime1, var17Lifetime1, 87);
                   }
                 } else {
                   if (TriangleRasterizer.field_e <= var17Lifetime1 + var16Lifetime1) {
                     var17Lifetime1 = TriangleRasterizer.field_e - var16Lifetime1 - 1;
                   }
                   if (var16Lifetime1 < 0) {
-                    DiskArchiveRequest.a(param5, param1, var15Lifetime1, var17Lifetime1 + var16Lifetime1, 87);
+                    DiskArchiveRequest.fillHalfBlendSpan(param5, param1, var15Lifetime1, var17Lifetime1 + var16Lifetime1, 87);
                   } else {
-                    DiskArchiveRequest.a(param5, param1, var16Lifetime1 + var15Lifetime1, var17Lifetime1, param8 - 25);
+                    DiskArchiveRequest.fillHalfBlendSpan(param5, param1, var16Lifetime1 + var15Lifetime1, var17Lifetime1, param8 - 25);
                   }
                 }
               }

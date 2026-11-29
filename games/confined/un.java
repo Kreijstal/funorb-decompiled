@@ -87,7 +87,7 @@ final class un {
         try {
           this.field_c = param0;
           param0.field_M = true;
-          rm.field_f = new AnimatedStoryPanel(100);
+          StartupLogoMesh.field_f = new AnimatedStoryPanel(100);
           KeyboardInput.field_f = 0;
           DelegatingCanvas.field_a = true;
           DelayedServerPacket.field_u = AccountRequestState.field_e;

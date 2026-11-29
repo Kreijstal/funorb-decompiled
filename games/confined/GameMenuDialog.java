@@ -938,7 +938,7 @@ final class GameMenuDialog {
                   var11_ref_String = ((String) (Object) stackIn_43_0).toUpperCase();
                 }
               } else {
-                if (!pa.field_c) {
+                if (!ProjectedSpriteSupport.field_c) {
                   stackIn_37_0 = uc.field_Z;
                 } else {
                   stackIn_37_0 = ContentTransitionDialog.field_pb;
@@ -1166,8 +1166,8 @@ final class GameMenuDialog {
         }
         if (4 == var3 && (this.field_p.isPreviousOptionRequested((byte) -121) ||
           this.field_p.isNextOptionRequested((byte) 36))) {
-          stackIn_20_0 = !(pa.field_c);
-          pa.field_c = stackIn_20_0;
+          stackIn_20_0 = !(ProjectedSpriteSupport.field_c);
+          ProjectedSpriteSupport.field_c = stackIn_20_0;
           this.playActivationSound((byte) -127);
         }
         if (var3 == 5 && (this.field_p.isPreviousOptionRequested((byte) 4) ||

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pa {
+final class ProjectedSpriteSupport {
     static int field_b;
     static char[] field_d;
     static boolean field_c;
@@ -12,7 +12,7 @@ final class pa {
         return param0 ^ param1;
     }
 
-    final static void a(double param0, double param1, byte param2, int param3, double param4, double param5, RgbSprite param6, double param7, TunnelCamera param8) {
+    final static void drawProjectedAdditiveSprite(double param0, double param1, byte param2, int param3, double param4, double param5, RgbSprite param6, double param7, TunnelCamera param8) {
         double var14_double = 0.0;
         RuntimeException var14 = null;
         double var16 = 0.0;
@@ -90,7 +90,7 @@ final class pa {
         }
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean isAccountConnectionReady(boolean param0) {
         if (param0) {
           field_d = (char[]) null;
           if (null == kl.field_G) {

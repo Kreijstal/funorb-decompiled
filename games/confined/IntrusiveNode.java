@@ -59,7 +59,7 @@ class IntrusiveNode {
           int var4_int = -4 % ((68 - param1) / 50);
           WhirlpoolHasher.field_k = (BitmapFont) ((Object) ej.a("arezzo14bold", param3, param2, "commonui", 0));
           var5 = new RgbSprite(param0.getFileByName(110, "button.gif", ""), (java.awt.Component) ((Object) fb.field_b));
-          TunnelEntity.a(param3, "commonui", "dropdown", (byte) 112);
+          TunnelEntity.loadNamedIndexedSprite(param3, "commonui", "dropdown", (byte) 112);
           var6 = StageDirector.loadIndexedSpriteGroup("commonui", (byte) 90, "screen_options", param3);
           qm.field_B = new IndexedSprite[4];
           FrameTimer.field_d = new IndexedSprite[4];

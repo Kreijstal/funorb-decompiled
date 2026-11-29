@@ -161,7 +161,7 @@ final class sg extends DualLinkNode {
         if (TunnelMesh.field_J == null) {
           if (HighscoresRequest.field_v.field_h <= 0) {
           } else {
-            if (!pa.field_c) {
+            if (!ProjectedSpriteSupport.field_c) {
               TunnelMesh.field_J = new bj(0, 65535, HighscoresRequest.field_v.field_B.field_yb + GameMenuOption.field_h, HighscoresRequest.field_v.field_J.field_o + ArchiveIndex.field_g, -HighscoresRequest.field_v.field_h + d.field_a, rc.field_i, new int[]{-1 + (HighscoresRequest.field_v.field_J.field_o + HighscoresRequest.field_v.field_h * 25)});
             } else {
               TunnelMesh.field_J = new bj(1, 65534, GameMenuOption.field_h + HighscoresRequest.field_v.field_B.field_yb, ArchiveIndex.field_g + HighscoresRequest.field_v.field_J.field_o, -HighscoresRequest.field_v.field_h + d.field_a, rc.field_i, new int[]{HighscoresRequest.field_v.field_J.field_o + (HighscoresRequest.field_v.field_h * 25 - 1)});

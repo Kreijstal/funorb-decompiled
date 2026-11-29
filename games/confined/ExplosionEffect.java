@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ka extends TunnelEntity {
+class ExplosionEffect extends TunnelEntity {
     private double field_O;
     private DynamicLight field_I;
     static int field_P;
@@ -31,7 +31,7 @@ class ka extends TunnelEntity {
         return false;
     }
 
-    ka(TunnelEntity param0, double param1, PcmSample param2) {
+    ExplosionEffect(TunnelEntity param0, double param1, PcmSample param2) {
         this(param0.field_A, param0.field_E, param0.field_t, param0.field_D, param0.field_C * param1, param2);
     }
 
@@ -133,13 +133,13 @@ class ka extends TunnelEntity {
           if (param2 >= -5) {
             field_G = (String) null;
           }
-          this.a(-13, uc.field_db[this.field_J], param1, param3);
+          this.drawAdditiveEntitySprite(-13, uc.field_db[this.field_J], param1, param3);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ka.QA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static String a(ResourceArchive param0, String param1, int param2, String param3) {
+    final static String formatArchiveLoadStatus(ResourceArchive param0, String param1, int param2, String param3) {
         RuntimeException var4 = null;
         String stackIn_2_0 = null;
         String stackIn_6_0 = null;
@@ -197,14 +197,14 @@ class ka extends TunnelEntity {
         }
     }
 
-    final static boolean k(int param0) {
+    final static boolean isDisplayOptionsOpen(int param0) {
         if (param0 != -58) {
           return true;
         }
         return AccountServiceResult.field_h;
     }
 
-    final static String a(CharSequence param0, int param1) {
+    final static String normalizeRegistrationPassword(CharSequence param0, int param1) {
         int var4 = 0;
         int var2_int = 0;
         char[] var3 = null;
@@ -353,7 +353,7 @@ class ka extends TunnelEntity {
         }
     }
 
-    ka(GameSession param0, double param1, double param2, double param3, double param4, PcmSample param5) {
+    ExplosionEffect(GameSession param0, double param1, double param2, double param3, double param4, PcmSample param5) {
         super(param0, param1, param2, param3, param4);
         RuntimeException var11 = null;
         RuntimeException stackIn_7_0 = null;
@@ -425,7 +425,7 @@ class ka extends TunnelEntity {
         }
     }
 
-    final static boolean h(byte param0) {
+    final static boolean refreshIdleDeadlineAndCheckLoading(byte param0) {
         WeightedObjectCache.field_h = true;
         int var1 = -51 / ((param0 - 22) / 43);
         ClientException.field_e = ri.correctedCurrentTimeMillis(-3) + 15000L;

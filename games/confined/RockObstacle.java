@@ -50,14 +50,14 @@ final class RockObstacle extends MovingTunnelEntity {
           if (!(0.0 >= this.field_S)) {
             return 0.0;
           }
-          this.d(10797);
+          this.destroyEntity(10797);
           return -this.field_S;
         }
         this.field_S = this.field_S - param2;
         if (!(0.0 >= this.field_S)) {
           return 0.0;
         }
-        this.d(10797);
+        this.destroyEntity(10797);
         return -this.field_S;
     }
 
@@ -72,12 +72,12 @@ final class RockObstacle extends MovingTunnelEntity {
         double var12;
         double var14;
         int var16;
-        ka var18;
-        ka var19;
+        ExplosionEffect var18;
+        ExplosionEffect var19;
         var16 = Confined.field_J ? 1 : 0;
         if (this.field_V >= 2) {
           if (GameSession.field_I) {
-            var18 = this.a((byte) 120, DialogMessagePane.field_U, 1.0);
+            var18 = this.spawnExplosionEffect((byte) 120, DialogMessagePane.field_U, 1.0);
             var18.field_M.field_m = 96 >> this.field_V;
           }
         } else {
@@ -113,7 +113,7 @@ final class RockObstacle extends MovingTunnelEntity {
             }
           }
           if (GameSession.field_I) {
-            var19 = this.a((byte) 120, DialogMessagePane.field_U, 1.0);
+            var19 = this.spawnExplosionEffect((byte) 120, DialogMessagePane.field_U, 1.0);
             var19.field_M.field_m = 96 >> this.field_V;
           }
         }
@@ -151,7 +151,7 @@ final class RockObstacle extends MovingTunnelEntity {
           if (param2 > -5) {
             this.field_Q = (Quaternion) null;
           }
-          this.a(DisplayNameSelectionPanel.field_R[this.field_V][this.field_R], this.field_W, param4, (byte) 64, param1, param0, param3, 128);
+          this.drawLitEntityModel(DisplayNameSelectionPanel.field_R[this.field_V][this.field_R], this.field_W, param4, (byte) 64, param1, param0, param3, 128);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "u.QA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }

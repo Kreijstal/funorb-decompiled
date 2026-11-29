@@ -149,7 +149,7 @@ final class BossShip extends EnemyShip {
           if (param2 > -5) {
             return;
           }
-          this.a(this.field_ob, var10, 27902, this.field_Eb, 128, param4, param1, param3, param0);
+          this.drawEntityModelWithFade(this.field_ob, var10, 27902, this.field_Eb, 128, param4, param1, param3, param0);
           this.field_fb.drawProjectedShieldEffects(param3, param1, (byte) 125);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -390,7 +390,7 @@ final class BossShip extends EnemyShip {
               var9 = Math.random() * 6.283185307179586;
               var11 = Math.sin(var9) * var7;
               var13_double = Math.cos(var9) * var7;
-              ri.a((IntrusiveNode) (this), 0, new ka(this.field_A, this.field_E + var11, var13_double + this.field_t, this.field_D + var5, 0.5, (PcmSample) null));
+              ri.a((IntrusiveNode) (this), 0, new ExplosionEffect(this.field_A, this.field_E + var11, var13_double + this.field_t, this.field_D + var5, 0.5, (PcmSample) null));
             }
             this.tickEnemyShipMotion((byte) -24, param1);
             return;
@@ -485,7 +485,7 @@ final class BossShip extends EnemyShip {
             }
           }
         }
-        this.a(this.field_bc, this.field_A.field_B, 0.08, this.field_Eb, vl.field_c[this.field_Zb], -105);
+        this.steerHardpointDirectionsTowardTarget(this.field_bc, this.field_A.field_B, 0.08, this.field_Eb, vl.field_c[this.field_Zb], -105);
         if (!this.field_ac) {
           this.field_S = false;
           if (this.field_Sb <= 0) {
@@ -576,7 +576,7 @@ final class BossShip extends EnemyShip {
             var21 = new double[12];
             this.field_Eb.writeRotationMatrix((byte) 95, var21);
             for (var12 = 0; vl.field_c[this.field_Zb].length > var12; var12 += 3) {
-              this.a(false, var21, var12, vl.field_c[this.field_Zb]);
+              this.transformLocalPointToWorld(false, var21, var12, vl.field_c[this.field_Zb]);
               this.field_ib.field_t = rn.field_c;
               this.field_ib.field_o = RasterStateSnapshot.field_o;
               this.field_ib.field_p = ProgressMessageDialog.field_sb;
@@ -595,7 +595,7 @@ final class BossShip extends EnemyShip {
         double var2;
         double var4;
         if (0 == this.field_fc &&
-          !of.field_a) {
+          !StartupLogoAndDisplayOptions.field_a) {
           this.field_fc = 200;
           this.field_cc.removeSpatialSound(128);
           this.field_cc = null;

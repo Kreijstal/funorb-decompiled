@@ -72,20 +72,20 @@ abstract class HomingProjectile extends MovingTunnelEntity {
         double var5 = this.field_K / var3;
         double var7 = this.field_G / var3;
         double var9 = this.field_L / var3;
-        if (this.a(var9, this.field_W, var5, 1, var7)) {
-          dupTemp$0 = this.a(var5, var7, var9, false);
+        if (this.isTargetGoneOrBehind(var9, this.field_W, var5, 1, var7)) {
+          dupTemp$0 = this.findTargetInDirection(var5, var7, var9, false);
           this.field_W = dupTemp$0;
           if (dupTemp$0 == null) {
             super.updateForTunnelSegment(param0, param1);
             return;
           }
-          this.b(this.field_W, (byte) 106);
-          this.a(true, this.field_Y, 27871);
+          this.computeTargetVelocityCorrection(this.field_W, (byte) 106);
+          this.applyVelocityCorrection(true, this.field_Y, 27871);
           super.updateForTunnelSegment(param0, param1);
           return;
         }
-        this.b(this.field_W, (byte) 106);
-        this.a(true, this.field_Y, 27871);
+        this.computeTargetVelocityCorrection(this.field_W, (byte) 106);
+        this.applyVelocityCorrection(true, this.field_Y, 27871);
         super.updateForTunnelSegment(param0, param1);
     }
 
@@ -229,7 +229,7 @@ abstract class HomingProjectile extends MovingTunnelEntity {
         if (param0 != 256) {
           return;
         }
-        this.d(param0 ^ 11053);
+        this.destroyEntity(param0 ^ 11053);
     }
 
     void onHomingProjectileContact(int param0, HomingProjectile param1) {
@@ -296,13 +296,13 @@ abstract class HomingProjectile extends MovingTunnelEntity {
           this.field_Q = this.field_Q + 1;
           return;
         }
-        this.a(param0, 0.0, -77);
+        this.resolveMovingEntityCollision(param0, 0.0, -77);
         param0.applyDamage(14170, false, this.field_V);
         if (param1 >= -122) {
           return;
         }
         try {
-          this.d(10797);
+          this.destroyEntity(10797);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "hf.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

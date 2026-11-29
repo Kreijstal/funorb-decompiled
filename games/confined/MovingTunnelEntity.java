@@ -14,7 +14,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
     static String field_F;
     double field_L;
 
-    private final int a(int param0, double[] param1) {
+    private final int findLargestValueIndex(int param0, double[] param1) {
         int var6 = 0;
         double var3_double = 0.0;
         int var5 = 0;
@@ -61,7 +61,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
 
     void onMovingEntityContact(boolean param0, MovingTunnelEntity param1) {
         try {
-          this.a(param1, 1.0, -85);
+          this.resolveMovingEntityCollision(param1, 1.0, -85);
           if (!param0) {
             this.field_K = 1.2037409437819238;
           }
@@ -70,7 +70,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         }
     }
 
-    final TunnelEntity a(double param0, double param1, double param2, boolean param3) {
+    final TunnelEntity findTargetInDirection(double param0, double param1, double param2, boolean param3) {
         Object var9;
         Object var10;
         int var11;
@@ -112,7 +112,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           }
           if (var9 != null && (var10 == null ||
             -((TunnelEntity) (var9)).field_D + this.field_D < ((TunnelEntity) (var10)).field_D - this.field_D)) {
-            this.b((TunnelEntity) (var9), -16654);
+            this.considerDirectionalTarget((TunnelEntity) (var9), -16654);
             var12.startForwardAt((IntrusiveNode) (var9), 0);
             var16_ref = (TunnelEntity) (var12.nextNode(0));
             if (var16_ref == null) {
@@ -124,7 +124,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
             var9 = null;
             continue;
           }
-          this.b((TunnelEntity) (var10), -16654);
+          this.considerDirectionalTarget((TunnelEntity) (var10), -16654);
           var12.startBackwardAt((IntrusiveNode) (var10), 6);
           var15 = (TunnelEntity) (var12.previousNode(-78));
           if (var15 == null) {
@@ -147,7 +147,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         this.field_E = this.field_E + this.field_K;
     }
 
-    private final void b(TunnelEntity param0, int param1) {
+    private final void considerDirectionalTarget(TunnelEntity param0, int param1) {
         double var3_double = 0.0;
         double var5 = 0.0;
         double var7 = 0.0;
@@ -162,7 +162,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         try {
           if (param1 != -16654) {
             var13 = (TunnelEntity) null;
-            this.b((TunnelEntity) null, (byte) 14);
+            this.computeTargetVelocityCorrection((TunnelEntity) null, (byte) 14);
           }
           if (!param0.field_z) {
             if (!param0.canBeTargetedBy(true, (TunnelEntity) (this))) {
@@ -227,7 +227,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         }
     }
 
-    final boolean a(double param0, TunnelEntity param1, double param2, int param3, double param4) {
+    final boolean isTargetGoneOrBehind(double param0, TunnelEntity param1, double param2, int param3, double param4) {
         double[] var9 = null;
         RuntimeException var9_ref = null;
         double var10 = 0.0;
@@ -305,7 +305,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         try {
           this.applyDamage(14170, false, param0.field_u);
           if (param1 <= 122) {
-            this.a(-1.6274644343931168, -0.5484616269360983, 0.8200691142147363, true);
+            this.findTargetInDirection(-1.6274644343931168, -0.5484616269360983, 0.8200691142147363, true);
           }
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ee.P(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -334,7 +334,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         }
     }
 
-    final void b(TunnelEntity param0, byte param1) {
+    final void computeTargetVelocityCorrection(TunnelEntity param0, byte param1) {
         double[] var20 = null;
         double[] var19 = null;
         double[] var18 = null;
@@ -373,7 +373,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           }
           tf.field_e = var8 * var10Lifetime1 - var16;
           IndexedSpriteState.field_f = -var12 + var4 * var10Lifetime1;
-          pa.field_a = var6 * var10Lifetime1 - var14;
+          ProjectedSpriteSupport.field_a = var6 * var10Lifetime1 - var14;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ee.GA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -388,7 +388,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         }
     }
 
-    final void a(MovingTunnelEntity param0, double param1, int param2) {
+    final void resolveMovingEntityCollision(MovingTunnelEntity param0, double param1, int param2) {
         double var19 = 0.0;
         double var21 = 0.0;
         double var5_double = -this.field_E + param0.field_E;
@@ -442,7 +442,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         }
     }
 
-    final void a(Quaternion param0, boolean param1) {
+    final void steerRotationTowardCorrection(Quaternion param0, boolean param1) {
         double stackIn_10_0 = 0.0;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
@@ -477,10 +477,10 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           var8 = var29[11];
           if (!param1) {
             var26 = (Quaternion) null;
-            this.a((Quaternion) null, true);
+            this.steerRotationTowardCorrection((Quaternion) null, true);
           }
           var10 = IndexedSpriteState.field_f;
-          var12 = pa.field_a;
+          var12 = ProjectedSpriteSupport.field_a;
           var14 = tf.field_e;
           var16 = Math.sqrt(var14 * var14 + (var12 * var12 + var10 * var10));
           if (0.01 > var16) {
@@ -546,7 +546,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         }
     }
 
-    final void a(boolean param0, double param1, int param2) {
+    final void applyVelocityCorrection(boolean param0, double param1, int param2) {
         double var5;
         double var7;
         double var9;
@@ -554,11 +554,11 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         TunnelEntity var13;
         double var11Lifetime1;
         var5 = IndexedSpriteState.field_f;
-        var7 = pa.field_a;
+        var7 = ProjectedSpriteSupport.field_a;
         var9 = tf.field_e;
         if (param2 != 27871) {
           var13 = (TunnelEntity) null;
-          this.b((TunnelEntity) null, 22);
+          this.considerDirectionalTarget((TunnelEntity) null, 22);
         }
         var11 = var9 * var9 + (var7 * var7 + var5 * var5);
         if (var11 >= param1 * param1) {
@@ -585,7 +585,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         }
     }
 
-    final static void a(ResourceArchive param0, byte param1) {
+    final static void loadStartupFinalFrameSlices(ResourceArchive param0, byte param1) {
         RgbSprite var2 = null;
         int var3 = 0;
         int var4 = 0;
@@ -610,7 +610,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         }
     }
 
-    final void a(TunnelEntity[] param0, boolean param1) {
+    final void collectNearestTargets(TunnelEntity[] param0, boolean param1) {
         int var6_int = 0;
         int var9 = 0;
         int incrementValue$0 = 0;
@@ -720,7 +720,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
                   if (var4 != var17) {
                     break;
                   }
-                  var4 = this.a(0, var30);
+                  var4 = this.findLargestValueIndex(0, var30);
                   break;
                 }
               }
@@ -754,7 +754,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
                 param0[var22] = (TunnelEntity) (var21);
                 var30[var22] = var15Lifetime1;
                 if (var22 == var4) {
-                  var4 = this.a(0, var30);
+                  var4 = this.findLargestValueIndex(0, var30);
                   break;
                 }
                 var23.startBackwardAt((IntrusiveNode) (var7), 6);
@@ -815,7 +815,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         }
     }
 
-    final void a(MovingTunnelEntity param0, int param1) {
+    final void computeContactVelocityCorrection(MovingTunnelEntity param0, int param1) {
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -852,7 +852,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           if (0.1 > var9Lifetime1) {
             var9Lifetime1 = 0.1;
           }
-          pa.field_a = var9Lifetime1 * var5 - var13;
+          ProjectedSpriteSupport.field_a = var9Lifetime1 * var5 - var13;
           IndexedSpriteState.field_f = -var11 + var9Lifetime1 * var3_double;
           tf.field_e = var9Lifetime1 * var7 - var15;
           return;

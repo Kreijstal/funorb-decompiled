@@ -32,16 +32,16 @@ final class HomingMissile extends AcceleratingProjectile {
           var5 = this.field_K / var3;
           var7 = this.field_G / var3;
           var9 = this.field_L / var3;
-          if (!this.a(var9, this.field_eb, var5, 1, var7)) {
-            this.b(this.field_eb, (byte) 106);
-            this.a(this.field_ab, true);
+          if (!this.isTargetGoneOrBehind(var9, this.field_eb, var5, 1, var7)) {
+            this.computeTargetVelocityCorrection(this.field_eb, (byte) 106);
+            this.steerRotationTowardCorrection(this.field_ab, true);
           } else {
             this.field_eb.removeMissileTargetLock((byte) -119);
-            this.field_eb = this.a(var5, var7, var9, false);
+            this.field_eb = this.findTargetInDirection(var5, var7, var9, false);
             if (null != this.field_eb) {
               this.field_eb.addMissileTargetLock(17086);
-              this.b(this.field_eb, (byte) 106);
-              this.a(this.field_ab, true);
+              this.computeTargetVelocityCorrection(this.field_eb, (byte) 106);
+              this.steerRotationTowardCorrection(this.field_ab, true);
             }
           }
         }
@@ -93,18 +93,18 @@ final class HomingMissile extends AcceleratingProjectile {
           this.drawInTunnel((PrimaryNodeDeque) null, 0.183731807417079, -74, (TunnelCamera) null, (DynamicLight) null);
           if (null != this.field_eb) {
             this.field_eb.removeMissileTargetLock((byte) -125);
-            fl.a(this.a(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
+            fl.a(this.spawnExpandingBlast(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
             return;
           }
-          fl.a(this.a(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
+          fl.a(this.spawnExpandingBlast(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
           return;
         }
         if (null == this.field_eb) {
-          fl.a(this.a(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
+          fl.a(this.spawnExpandingBlast(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
           return;
         }
         this.field_eb.removeMissileTargetLock((byte) -125);
-        fl.a(this.a(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
+        fl.a(this.spawnExpandingBlast(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
     }
 
     HomingMissile(GameSession param0, PlayerShip param1) {
@@ -115,7 +115,7 @@ final class HomingMissile extends AcceleratingProjectile {
           var4 = new double[12];
           double[] var3 = var4;
           this.field_ab.writeRotationMatrix((byte) 81, var4);
-          this.field_eb = param1.a(var4[9], var4[10], var4[11], false);
+          this.field_eb = param1.findTargetInDirection(var4[9], var4[10], var4[11], false);
           if (null != this.field_eb) {
             this.field_eb.addMissileTargetLock(17086);
           }
@@ -137,7 +137,7 @@ final class HomingMissile extends AcceleratingProjectile {
     }
 
     final static void i(byte param0) {
-        if (!ka.k(-58)) {
+        if (!ExplosionEffect.isDisplayOptionsOpen(-58)) {
           return;
         }
         if (param0 != -29) {
@@ -183,13 +183,13 @@ final class HomingMissile extends AcceleratingProjectile {
           stackIn_7_0 = (!(var12 * param3.field_N + (param3.field_H * var10 + param3.field_P * var8) > 0.0)) ? 0 : 1;
           var14 = stackIn_7_0;
           if (var14 != 0) {
-            this.a(WingPod.field_Y, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
+            this.drawLitEntityModel(WingPod.field_Y, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
           }
-          pa.a(-(this.field_C * var8 * 0.8) + this.field_E, 0.2 * this.field_C, (byte) -11, 256, this.field_D - var12 * this.field_C * 0.8, this.field_t - 0.8 * (var10 * this.field_C), wb.field_a, param1, param3);
+          ProjectedSpriteSupport.drawProjectedAdditiveSprite(-(this.field_C * var8 * 0.8) + this.field_E, 0.2 * this.field_C, (byte) -11, 256, this.field_D - var12 * this.field_C * 0.8, this.field_t - 0.8 * (var10 * this.field_C), wb.field_a, param1, param3);
           if (var14 != 0) {
             return;
           }
-          this.a(WingPod.field_Y, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
+          this.drawLitEntityModel(WingPod.field_Y, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

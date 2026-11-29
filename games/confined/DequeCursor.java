@@ -184,7 +184,7 @@ final class DequeCursor {
           if (param0 != -37) {
             DequeCursor.openStartupLogin((byte) -35);
           }
-          var7 = pa.field_d;
+          var7 = ProjectedSpriteSupport.field_d;
           var2Lifetime1 = var7;
           var8 = 0;
           var3Lifetime1 = var8;

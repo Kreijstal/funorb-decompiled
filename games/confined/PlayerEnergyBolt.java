@@ -95,7 +95,7 @@ final class PlayerEnergyBolt extends HomingProjectile {
             if (0.001 > var12_double) {
               var12_double = 0.001;
             }
-            this.field_W = param1.a(this.field_K / var12_double, this.field_G / var12_double, this.field_L / var12_double, false);
+            this.field_W = param1.findTargetInDirection(this.field_K / var12_double, this.field_G / var12_double, this.field_L / var12_double, false);
           }
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "cf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
@@ -105,7 +105,7 @@ final class PlayerEnergyBolt extends HomingProjectile {
     final void handleDestruction(int param0) {
         this.field_C = !this.field_gb ? 0.1 : 0.2;
         if (param0 == 26402) {
-          this.a((byte) -95, !this.field_gb ? ProxySocketConnector.field_f : DequeCursor.field_f, 3.0);
+          this.spawnExplosionEffect((byte) -95, !this.field_gb ? ProxySocketConnector.field_f : DequeCursor.field_f, 3.0);
           return;
         }
     }
@@ -180,7 +180,7 @@ final class PlayerEnergyBolt extends HomingProjectile {
           var16 = param1 - this.field_t;
           var18 = param5 - this.field_D;
           if (0.010000000000000002 > var14 * var14 + var16 * var16 + var18 * var18) {
-            this.d(10797);
+            this.destroyEntity(10797);
             return;
           }
           return;
@@ -191,7 +191,7 @@ final class PlayerEnergyBolt extends HomingProjectile {
         if (!(0.010000000000000002 > var14Lifetime1 * var14Lifetime1 + var16Lifetime1 * var16Lifetime1 + var18Lifetime1 * var18Lifetime1)) {
           return;
         }
-        this.d(10797);
+        this.destroyEntity(10797);
     }
 
     final void drawInTunnel(PrimaryNodeDeque param0, double param1, int param2, TunnelCamera param3, DynamicLight param4) {
@@ -227,11 +227,11 @@ final class PlayerEnergyBolt extends HomingProjectile {
           }
           this.field_C = stackIn_10_1;
           if (this.field_gb) {
-            stackIn_13_1 = rm.field_K;
+            stackIn_13_1 = StartupLogoMesh.field_K;
           } else {
             stackIn_13_1 = aa.field_b[(14 & this.field_hb) >> 2];
           }
-          this.a(stackIn_13_1, var7_int, param3, (byte) 91, param1);
+          this.drawAdditiveEntitySpriteWithIntensity(stackIn_13_1, var7_int, param3, (byte) 91, param1);
           this.field_C = var8;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

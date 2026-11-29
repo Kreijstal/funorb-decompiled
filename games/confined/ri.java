@@ -53,7 +53,7 @@ final class ri {
         if (param0 <= 101) {
           return;
         }
-        if (pa.a(false)) {
+        if (ProjectedSpriteSupport.isAccountConnectionReady(false)) {
           CursorNodeHashTable.field_a.writeCipheredByte(true, 1);
           tb.a(0, 125);
         }

@@ -216,11 +216,11 @@ final class ClusterMissile extends AcceleratingProjectile {
           stackIn_7_0 = (!(param3.field_N * var12 + (param3.field_H * var10 + param3.field_P * var8) > 0.0)) ? 0 : 1;
           var14 = stackIn_7_0;
           if (var14 != 0) {
-            this.a(GameSession.field_f, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
+            this.drawLitEntityModel(GameSession.field_f, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
           }
-          pa.a(-(this.field_C * var8) + this.field_E, 0.4 * this.field_C, (byte) -11, 256, -(this.field_C * var12) + this.field_D, this.field_t - this.field_C * var10, wb.field_a, param1, param3);
+          ProjectedSpriteSupport.drawProjectedAdditiveSprite(-(this.field_C * var8) + this.field_E, 0.4 * this.field_C, (byte) -11, 256, -(this.field_C * var12) + this.field_D, this.field_t - this.field_C * var10, wb.field_a, param1, param3);
           if (var14 == 0) {
-            this.a(GameSession.field_f, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
+            this.drawLitEntityModel(GameSession.field_f, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -252,8 +252,8 @@ final class ClusterMissile extends AcceleratingProjectile {
     final void handleDestruction(int param0) {
         int var2 = 0;
         int var3 = Confined.field_J ? 1 : 0;
-        fl.a(this.a((byte) 108, StripedProgressWidget.field_J, 1.5), 4);
-        this.a(mg.field_b, false);
+        fl.a(this.spawnExplosionEffect((byte) 108, StripedProgressWidget.field_J, 1.5), 4);
+        this.collectNearestTargets(mg.field_b, false);
         for (var2 = 0; var2 < 5; var2++) {
           ri.a((IntrusiveNode) (this), param0 - 26402, new ClusterMissileShell(this.field_A, (MovingTunnelEntity) (this), this.field_ab, mg.field_b[var2]));
         }

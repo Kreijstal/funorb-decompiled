@@ -8,7 +8,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
     int field_z;
     byte[] field_C;
 
-    final static boolean a(int param0, CipherPacketBuffer param1) {
+    final static boolean readBooleanBit(int param0, CipherPacketBuffer param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
@@ -34,7 +34,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         }
     }
 
-    final static void a(int[] param0, int param1, int param2, int param3, int param4) {
+    final static void fillHalfBlendSpan(int[] param0, int param1, int param2, int param3, int param4) {
         int[] var5 = null;
         int var6 = 0;
         int var7 = 0;

@@ -10,7 +10,7 @@ final class nh {
         Object var1 = null;
         var1 = tf.field_a;
         synchronized (var1) {
-          ka.field_L = ka.field_L + 1;
+          ExplosionEffect.field_L = ExplosionEffect.field_L + 1;
           Confined.field_I = pe.field_n;
           IndexedSpriteState.field_l = r.field_a;
           RadialSelectorWidget.field_R = EnemyFighter.field_Nb;

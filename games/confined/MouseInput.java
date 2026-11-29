@@ -8,7 +8,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
     public final synchronized void mouseExited(java.awt.event.MouseEvent param0) {
         try {
           if (null != tf.field_a) {
-            ka.field_L = 0;
+            ExplosionEffect.field_L = 0;
             r.field_a = -1;
             EnemyFighter.field_Nb = -1;
             th.field_cb = true;
@@ -35,7 +35,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         RuntimeException decompiledCaughtException = null;
         try {
           if (null != tf.field_a) {
-            ka.field_L = 0;
+            ExplosionEffect.field_L = 0;
             pe.field_n = 0;
             th.field_cb = true;
             var2_int = param0.getModifiers();
@@ -71,7 +71,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
     public final synchronized void mouseEntered(java.awt.event.MouseEvent param0) {
         try {
           if (null != tf.field_a) {
-            ka.field_L = 0;
+            ExplosionEffect.field_L = 0;
             r.field_a = param0.getX();
             EnemyFighter.field_Nb = param0.getY();
             th.field_cb = true;
@@ -84,7 +84,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
     public final synchronized void mouseMoved(java.awt.event.MouseEvent param0) {
         try {
           if (null != tf.field_a) {
-            ka.field_L = 0;
+            ExplosionEffect.field_L = 0;
             r.field_a = param0.getX();
             EnemyFighter.field_Nb = param0.getY();
             th.field_cb = true;
@@ -113,7 +113,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         RuntimeException decompiledCaughtException = null;
         try {
           if (null != tf.field_a) {
-            ka.field_L = 0;
+            ExplosionEffect.field_L = 0;
             EmailValidationError.field_a = param0.getX();
             ByteStorage.field_f = param0.getY();
             ri.correctedCurrentTimeMillis(-3);
@@ -178,7 +178,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           if (tf.field_a == null) {
             return;
           }
-          ka.field_L = 0;
+          ExplosionEffect.field_L = 0;
           r.field_a = param0.getX();
           EnemyFighter.field_Nb = param0.getY();
           th.field_cb = true;

@@ -45,7 +45,7 @@ final class WingPod extends MovingTunnelEntity {
         if (this.field_N) {
           return;
         }
-        this.a(512, true, param1, (byte) 44, NineSliceAndAchievementSupport.field_d, this.field_A.field_B.field_jb, param3, param4, param0, this.field_U);
+        this.drawModelWithSilhouetteBlend(512, true, param1, (byte) 44, NineSliceAndAchievementSupport.field_d, this.field_A.field_B.field_jb, param3, param4, param0, this.field_U);
         if (param2 >= -5) {
           return;
         }
@@ -109,7 +109,7 @@ final class WingPod extends MovingTunnelEntity {
         StandardContentDialog.field_tb = 3001;
         HighscoresRequest.field_v.field_J.field_o = 1;
         HighscoresRequest.field_v.field_y = false;
-        rm.field_f = null;
+        StartupLogoMesh.field_f = null;
         HighscoresRequest.field_v.field_J.configureCurrentStage(12631, true);
         HighscoresRequest.field_v.field_l = -HighscoresRequest.field_v.field_x.field_r[HighscoresRequest.field_v.field_x.field_t];
     }
@@ -240,7 +240,7 @@ final class WingPod extends MovingTunnelEntity {
           DynamicLight var3 = (DynamicLight) null;
           this.drawInTunnel((PrimaryNodeDeque) null, -0.7945570901746162, -12, (TunnelCamera) null, (DynamicLight) null);
         }
-        ka var2 = this.a((byte) -116, MouseWheelInput.field_a, 2.0);
+        ExplosionEffect var2 = this.spawnExplosionEffect((byte) -116, MouseWheelInput.field_a, 2.0);
         var2.field_M.field_w = this.field_C * 4.0;
         this.field_A.field_B.field_Nb[this.field_bb] = null;
         UiTheme.queueEntityHudMessage(db.field_u, (TunnelEntity) (this), param0 - 26281, false);

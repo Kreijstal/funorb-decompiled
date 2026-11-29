@@ -46,15 +46,15 @@ final class uc extends DampedProjectile {
         if (param0 != 26402) {
           uc.clearDeclaredStaticReferences(103);
         } else {
-          this.a((byte) 112, NineSliceFrame.field_a, 1.5);
-          this.a(AccountNameAvailabilityValidator.field_k, false);
+          this.spawnExplosionEffect((byte) 112, NineSliceFrame.field_a, 1.5);
+          this.collectNearestTargets(AccountNameAvailabilityValidator.field_k, false);
           for (var2 = 0; var2 < 5; var2++) {
             ri.a((IntrusiveNode) (this), 0, new ClusterMissileShell(this.field_A, (MovingTunnelEntity) (this), this.field_S, AccountNameAvailabilityValidator.field_k[var2]));
           }
           return;
         }
-        this.a((byte) 112, NineSliceFrame.field_a, 1.5);
-        this.a(AccountNameAvailabilityValidator.field_k, false);
+        this.spawnExplosionEffect((byte) 112, NineSliceFrame.field_a, 1.5);
+        this.collectNearestTargets(AccountNameAvailabilityValidator.field_k, false);
         for (var2Lifetime1 = 0; var2Lifetime1 < 5; var2Lifetime1++) {
           ri.a((IntrusiveNode) (this), 0, new ClusterMissileShell(this.field_A, (MovingTunnelEntity) (this), this.field_S, AccountNameAvailabilityValidator.field_k[var2Lifetime1]));
         }
@@ -65,7 +65,7 @@ final class uc extends DampedProjectile {
           return;
         }
         try {
-          this.a(DiskArchiveRequest.field_A, this.field_S, param4, (byte) 64, param1, param0, param3, 128);
+          this.drawLitEntityModel(DiskArchiveRequest.field_A, this.field_S, param4, (byte) 64, param1, param0, param3, 128);
           if (param2 >= -5) {
             this.handleDestruction(118);
           }

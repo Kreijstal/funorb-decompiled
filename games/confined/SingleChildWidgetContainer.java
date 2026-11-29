@@ -353,7 +353,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             CanvasHostSupport.field_d[var1_int] = 0L;
           }
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 32; var1_intLifetime1++) {
-            of.field_c[var1_intLifetime1] = 0L;
+            StartupLogoAndDisplayOptions.field_c[var1_intLifetime1] = 0L;
           }
           Confined.field_D = 0;
         } catch (RuntimeException runtimeException) {

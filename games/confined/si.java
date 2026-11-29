@@ -39,7 +39,7 @@ final class si {
         for (var2 = 0; var2 < BossShip.field_hc; var2++) {
           var4 = InteractiveWidget.field_I[var2] * TextLineMetrics.field_f[var2];
           var22 = rj.field_f[var2];
-          if (!pa.field_e[var2]) {
+          if (!ProjectedSpriteSupport.field_e[var2]) {
             var11 = new int[var4];
             var23 = var11;
             for (var7 = 0; var7 < var4; var7++) {

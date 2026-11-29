@@ -1054,7 +1054,7 @@ final class AnimatedStoryPanel {
             var26 = (double)this.field_a * 0.6 / (double)DequeWidgetContainer.field_I[var25Lifetime2] + d.field_c[var25Lifetime2] - var17;
             var28 = var19 + var11 * (Math.cos(var26) * (double)DequeWidgetContainer.field_I[var25Lifetime2]);
             var30 = Math.sin(var26) * (double)DequeWidgetContainer.field_I[var25Lifetime2] * var15 + 52.0;
-            var32 = (double)of.field_b[var25Lifetime2] * var9;
+            var32 = (double)StartupLogoAndDisplayOptions.field_b[var25Lifetime2] * var9;
             var22Lifetime1 = (int)(-var32 + var30);
             var21Lifetime2 = (int)(var28 - var32);
             var23Lifetime1 = (int)(1.0 + (var32 + var28));

@@ -92,7 +92,7 @@ final class QuickChatPhraseArchive {
             var5 = 1;
             var6 = 1;
           }
-          ProgressMarkerRequest.field_m = UiWidget.a(var3 * var5, (byte) 122, var3 * var6);
+          ProgressMarkerRequest.field_m = UiWidget.createPitchYawTransform(var3 * var5, (byte) 122, var3 * var6);
           return;
         }
         if (var4 < 105) {
@@ -145,7 +145,7 @@ final class QuickChatPhraseArchive {
             var5Lifetime1 = 1;
             var6Lifetime1 = 1;
           }
-          ProgressMarkerRequest.field_m = UiWidget.a(var3 * var5Lifetime1, (byte) 122, var3 * var6Lifetime1);
+          ProgressMarkerRequest.field_m = UiWidget.createPitchYawTransform(var3 * var5Lifetime1, (byte) 122, var3 * var6Lifetime1);
           return;
         }
         if (var4 >= 120) {
@@ -197,7 +197,7 @@ final class QuickChatPhraseArchive {
             var5Lifetime2 = 1;
             var6Lifetime2 = 1;
           }
-          ProgressMarkerRequest.field_m = UiWidget.a(var3 * var5Lifetime2, (byte) 122, var3 * var6Lifetime2);
+          ProgressMarkerRequest.field_m = UiWidget.createPitchYawTransform(var3 * var5Lifetime2, (byte) 122, var3 * var6Lifetime2);
           return;
         }
         var4 = -var4 + 120;
@@ -250,7 +250,7 @@ final class QuickChatPhraseArchive {
           var5Lifetime3 = 1;
           var6Lifetime3 = 1;
         }
-        ProgressMarkerRequest.field_m = UiWidget.a(var3Lifetime1 * var5Lifetime3, (byte) 122, var3Lifetime1 * var6Lifetime3);
+        ProgressMarkerRequest.field_m = UiWidget.createPitchYawTransform(var3Lifetime1 * var5Lifetime3, (byte) 122, var3Lifetime1 * var6Lifetime3);
         return;
     }
 

@@ -159,7 +159,7 @@ abstract class ArchiveNetworkClient {
         EnemyEnergyBolt.pushSpriteRasterTarget(ResourceArchive.field_a, -8409);
         TriangleRasterizer.useRasterClip();
         SoftwareRasterizer.clearRaster();
-        of.a(false);
+        StartupLogoAndDisplayOptions.drawStartupLogoMeshes(false);
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_g, SoftwareRasterizer.field_l, 0, -var5 + 256);
           StripedProgressWidget.b(false);

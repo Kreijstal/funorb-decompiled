@@ -565,7 +565,7 @@ abstract class EnemyShip extends MovingTunnelEntity {
         var9 = Confined.field_J ? 1 : 0;
         if (this.field_A.field_y ||
           null != this.field_A.field_K) {
-          this.d(10797);
+          this.destroyEntity(10797);
         }
         this.field_fb.tickShieldEffects(this.field_nb, param0 - 11875);
         if (this.field_yb) {
@@ -589,8 +589,8 @@ abstract class EnemyShip extends MovingTunnelEntity {
           }
         } else {
           this.field_V = this.field_V + 1;
-          this.b((TunnelEntity) (this.field_A.field_B), (byte) 106);
-          this.a(false, this.field_T, param0 + 15993);
+          this.computeTargetVelocityCorrection((TunnelEntity) (this.field_A.field_B), (byte) 106);
+          this.applyVelocityCorrection(false, this.field_T, param0 + 15993);
         }
         if (this.field_gb) {
           this.turnShipAxisToward(this.field_K, false, -0.05 + this.field_L, this.field_G);

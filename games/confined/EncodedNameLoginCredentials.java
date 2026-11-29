@@ -122,14 +122,14 @@ class EncodedNameLoginCredentials extends LoginCredentials {
               ByteStorage.field_c.writePrefixedString(var14, (byte) 45);
               ByteStorage.field_c.writePrefixedString(var8, (byte) 105);
               var15 = (CharSequence) ((Object) param1);
-              ByteStorage.field_c.writePrefixedString(ka.a(var15, 23617), (byte) 75);
+              ByteStorage.field_c.writePrefixedString(ExplosionEffect.normalizeRegistrationPassword(var15, 23617), (byte) 75);
               ByteStorage.field_c.writeShort(param0, 8);
               ByteStorage.field_c.writeByte(114, param4);
               ByteStorage.field_c.writeByte(117, var9);
               CursorNodeHashTable.field_a.writeByte(101, 18);
               CursorNodeHashTable.field_a.position = CursorNodeHashTable.field_a.position + 2;
               var10 = CursorNodeHashTable.field_a.position;
-              var11_ref_StringLifetime4 = pa.readSavedAppletSettings(EmailLoginCredentials.getActiveApplet(false), 59);
+              var11_ref_StringLifetime4 = ProjectedSpriteSupport.readSavedAppletSettings(EmailLoginCredentials.getActiveApplet(false), 59);
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
@@ -207,7 +207,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
           if (kl.field_G == null) {
             if (sg.field_y) {
               if (LabeledWidgetContainer.h(112) <= 30000L) {
-                PasswordValidator.field_k = ka.field_G;
+                PasswordValidator.field_k = ExplosionEffect.field_G;
               } else {
                 PasswordValidator.field_k = HomingProjectile.field_S;
               }

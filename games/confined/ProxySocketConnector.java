@@ -386,7 +386,7 @@ final class ProxySocketConnector extends SocketConnector {
             var12.addOption((byte) -53, new GameMenuOption(3, ea.field_e, WidgetAppearance.field_a));
             var12.addOption((byte) -80, new GameMenuOption(4, StandardContentDialog.field_ub, WidgetAppearance.field_a));
           } else {
-            if (!of.field_a &&
+            if (!StartupLogoAndDisplayOptions.field_a &&
               null == HighscoresRequest.field_v.field_K) {
               var12.addOption((byte) -71, new GameMenuOption(2, AlternateNameLoginCredentials.field_k, WidgetAppearance.field_a));
               var15 = new GameMenuOption(5, qa.field_e, WidgetAppearance.field_a);
@@ -484,7 +484,7 @@ final class ProxySocketConnector extends SocketConnector {
               }
             }
           } else {
-            if (of.field_a) {
+            if (StartupLogoAndDisplayOptions.field_a) {
               var20 = new GameMenuOption(7, AwtRasterBuffer.field_h, WidgetAppearance.field_a);
               var21 = new GameMenuOption(8, mg.field_d, WidgetAppearance.field_a);
               var22 = new GameMenuOption(9, TunnelEntity.field_u, WidgetAppearance.field_a);
@@ -664,8 +664,8 @@ final class ProxySocketConnector extends SocketConnector {
           return;
         }
         try {
-          MouseWheelInput.a(26613, param1);
-          MovingTunnelEntity.a(param1, (byte) 70);
+          MouseWheelInput.loadStartupLogoMeshes(26613, param1);
+          MovingTunnelEntity.loadStartupFinalFrameSlices(param1, (byte) 70);
           SecondaryNodeHashTable.initializeLogoGammaTable(126);
           AccountAndLogoSupport.buildStartupLogoGlowSprite((byte) -85);
           GuestPlayConfirmationForm.field_H = 0 - mg.field_g;

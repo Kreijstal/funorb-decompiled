@@ -147,8 +147,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         Object var6 = null;
         try {
           var2_long = ri.correctedCurrentTimeMillis(param0 ^ -30);
-          var4 = of.field_c[BoundedRandomAccessFile.field_b];
-          of.field_c[BoundedRandomAccessFile.field_b] = var2_long;
+          var4 = StartupLogoAndDisplayOptions.field_c[BoundedRandomAccessFile.field_b];
+          StartupLogoAndDisplayOptions.field_c[BoundedRandomAccessFile.field_b] = var2_long;
           if (var4 != 0L &&
             var2_long <= var4) {
           }

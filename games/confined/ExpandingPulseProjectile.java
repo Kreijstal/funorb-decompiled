@@ -20,7 +20,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
           this.field_C = var14;
         } else {
           this.field_C = 0.01;
-          this.d(10797);
+          this.destroyEntity(10797);
         }
     }
 
@@ -193,7 +193,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
           this.field_eb.field_w = 8.0 * this.field_bb;
         } else {
           this.field_bb = 0.0;
-          this.d(10797);
+          this.destroyEntity(10797);
         }
     }
 
@@ -544,7 +544,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
             if (var7_double < 0.001) {
               var7_double = 0.001;
             }
-            this.field_W = param1.a(this.field_K / var7_double, this.field_G / var7_double, this.field_L / var7_double, false);
+            this.field_W = param1.findTargetInDirection(this.field_K / var7_double, this.field_G / var7_double, this.field_L / var7_double, false);
           }
           this.field_bb = 1.0 * param3;
           ProgressMarkerRequest.a((int)(param3 * 96.0), 109, fg.field_mb, param1);

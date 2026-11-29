@@ -240,7 +240,7 @@ final class StageDirector {
           if (!this.field_i.field_v) {
             NineSliceAndAchievementSupport.recordAchievementUnlock(-30867, 237, 18);
           }
-          if (pa.field_c) {
+          if (ProjectedSpriteSupport.field_c) {
             NineSliceAndAchievementSupport.recordAchievementUnlock(param0 - 43498, 249, 6);
           }
           if (this.field_i.field_B.field_ab < 4) {
@@ -269,13 +269,13 @@ final class StageDirector {
             var4 = 100;
           } else {
             var3 = 20;
-            stackIn_36_0 = (pa.field_c) ? 1000 : 600;
+            stackIn_36_0 = (ProjectedSpriteSupport.field_c) ? 1000 : 600;
             var4 = stackIn_36_0;
             this.field_c = false;
           }
         } else {
           if (0 == (3 & this.field_o)) {
-            stackIn_28_0 = (!pa.field_c) ? 600 : 1000;
+            stackIn_28_0 = (!ProjectedSpriteSupport.field_c) ? 600 : 1000;
             var4 = stackIn_28_0;
           } else {
             var3 = 50;

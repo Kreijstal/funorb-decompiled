@@ -78,13 +78,13 @@ final class th extends AcceleratingProjectile {
           stackIn_8_0 = (!(param3.field_N * var12 + (var10 * param3.field_H + param3.field_P * var8) > 0.0)) ? 0 : 1;
           var14 = stackIn_8_0;
           if (var14 != 0) {
-            this.a(e.field_a, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
+            this.drawLitEntityModel(e.field_a, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
           }
-          pa.a(-(this.field_C * var8) + this.field_E, 0.2 * this.field_C, (byte) -11, 256, this.field_D - this.field_C * var12, -(this.field_C * var10) + this.field_t, wb.field_a, param1, param3);
+          ProjectedSpriteSupport.drawProjectedAdditiveSprite(-(this.field_C * var8) + this.field_E, 0.2 * this.field_C, (byte) -11, 256, this.field_D - this.field_C * var12, -(this.field_C * var10) + this.field_t, wb.field_a, param1, param3);
           if (var14 != 0) {
             return;
           }
-          this.a(e.field_a, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
+          this.drawLitEntityModel(e.field_a, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -145,11 +145,11 @@ final class th extends AcceleratingProjectile {
 
     final void handleDestruction(int param0) {
         if (param0 == 26402) {
-          fl.a(this.a(param0 - 28786, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
+          fl.a(this.spawnExpandingBlast(param0 - 28786, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
           return;
         }
         field_fb = (String) null;
-        fl.a(this.a(param0 - 28786, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
+        fl.a(this.spawnExpandingBlast(param0 - 28786, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
     }
 
     static {

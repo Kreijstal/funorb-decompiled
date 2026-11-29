@@ -21,7 +21,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (hh.a(param0 ^ 13676) ||
           !(this.field_T.field_B.length() <= 0) &&
           !(this.field_X.field_B.length() <= 0)) {
-          rm.a(this.field_T.field_B, (byte) 38, this.field_X.field_B);
+          StartupLogoMesh.submitLoginFields(this.field_T.field_B, (byte) 38, this.field_X.field_B);
         }
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rm {
+final class StartupLogoMesh {
     int[] field_N;
     int[] field_i;
     byte[] field_P;
@@ -45,7 +45,7 @@ final class rm {
     private boolean field_p;
     byte field_A;
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void translateVertices(int param0, int param1, int param2, int param3) {
         int var5 = 0;
         int var6 = Confined.field_J ? 1 : 0;
         int var5Lifetime1;
@@ -55,10 +55,10 @@ final class rm {
           this.field_F[var5] = (short)(this.field_F[var5] + param1);
         }
         var5Lifetime1 = 104 % ((67 - param2) / 37);
-        this.a((byte) 67);
+        this.invalidateBounds((byte) 67);
     }
 
-    final void b(int param0) {
+    final void computeBoundsIfNeeded(int param0) {
         int var8 = 0;
         int var2;
         int var3;
@@ -115,7 +115,7 @@ final class rm {
         this.field_L = var3;
     }
 
-    final static void a(String param0, byte param1, String param2) {
+    final static void submitLoginFields(String param0, byte param1, String param2) {
         try {
           bj.a(false, param2, 14451, param0);
           if (param1 != 38) {
@@ -135,14 +135,14 @@ final class rm {
         field_D = null;
     }
 
-    private final void a(byte param0) {
+    private final void invalidateBounds(byte param0) {
         if (param0 != 67) {
-          this.a(-14, 92, -74, (byte) 120, -21);
+          this.scaleVertices(-14, 92, -74, (byte) 120, -21);
         }
         this.field_p = false;
     }
 
-    final void a(int param0, int param1, int param2, byte param3, int param4) {
+    final void scaleVertices(int param0, int param1, int param2, byte param3, int param4) {
         int var6 = 0;
         int var7 = Confined.field_J ? 1 : 0;
         for (var6 = 0; this.field_b > var6; var6++) {
@@ -152,12 +152,12 @@ final class rm {
         }
         if (param3 != 56) {
           String var8 = (String) null;
-          rm.a((String) null, (byte) -76, (String) null);
+          StartupLogoMesh.submitLoginFields((String) null, (byte) -76, (String) null);
         }
-        this.a((byte) 67);
+        this.invalidateBounds((byte) 67);
     }
 
-    rm() {
+    StartupLogoMesh() {
         this.field_A = (byte) 0;
         this.field_p = false;
     }

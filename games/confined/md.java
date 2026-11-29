@@ -12,7 +12,7 @@ final class md {
           field_a = 92;
         }
         StandardContentDialog.field_tb = 0;
-        rm.field_f = new AnimatedStoryPanel(0);
+        StartupLogoMesh.field_f = new AnimatedStoryPanel(0);
         DelayedServerPacket.field_u = PrimaryNodeDeque.field_c;
         KeyboardInput.field_f = -1;
     }

@@ -16,7 +16,7 @@ final class af extends DampedProjectile {
           return;
         }
         try {
-          this.a(ri.field_c, this.field_S, param4, (byte) 64, param1, param0, param3, 128);
+          this.drawLitEntityModel(ri.field_c, this.field_S, param4, (byte) 64, param1, param0, param3, 128);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "af.QA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -123,7 +123,7 @@ final class af extends DampedProjectile {
     }
 
     final void handleDestruction(int param0) {
-        this.a((byte) -123, Quaternion.field_g, 1.5);
+        this.spawnExplosionEffect((byte) -123, Quaternion.field_g, 1.5);
         if (param0 != 26402) {
           this.handleDestruction(55);
         }

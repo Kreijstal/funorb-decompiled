@@ -316,7 +316,7 @@ final class GameSession {
         if (param0 != 50) {
           this.field_P = true;
         }
-        if (!of.field_a) {
+        if (!StartupLogoAndDisplayOptions.field_a) {
           this.field_h = this.field_h + param1;
           ArchiveIndex.field_g = ArchiveIndex.field_g + param1;
         }
@@ -1263,7 +1263,7 @@ final class GameSession {
           }
           var2_ref_pm = (TunnelEntity) (this.field_g.nextForward(param0 ^ 2123));
         }
-        if (!of.field_a &&
+        if (!StartupLogoAndDisplayOptions.field_a &&
           null != this.field_Q &&
           this.field_Q.field_z) {
           this.field_Q = null;

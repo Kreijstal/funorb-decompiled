@@ -42,7 +42,7 @@ abstract class MouseWheelInput {
         }
     }
 
-    final static void a(int[] param0, int param1, boolean param2, int[] param3, boolean param4, boolean param5, rm param6) {
+    final static void projectMeshAndBucketFaces(int[] param0, int param1, boolean param2, int[] param3, boolean param4, boolean param5, StartupLogoMesh param6) {
         int stackIn_59_0 = 0;
         int stackIn_59_1 = 0;
         int stackIn_68_0 = 0;
@@ -372,7 +372,7 @@ abstract class MouseWheelInput {
             break;
           }
           if (stackIn_14_0 < stackIn_14_1) {
-            MouseWheelInput.a(35, (ResourceArchive) null);
+            MouseWheelInput.loadStartupLogoMeshes(35, (ResourceArchive) null);
           }
           stackIn_18_0 = StageDirector.field_k;
           return stackIn_18_0;
@@ -402,7 +402,7 @@ abstract class MouseWheelInput {
         }
     }
 
-    final static void a(int param0, ResourceArchive param1) {
+    final static void loadStartupLogoMeshes(int param0, ResourceArchive param1) {
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -411,7 +411,7 @@ abstract class MouseWheelInput {
         RuntimeException var2_ref = null;
         int var3 = 0;
         int var4 = 0;
-        rm var5 = null;
+        StartupLogoMesh var5 = null;
         int[] var6 = null;
         int var7 = 0;
         var7 = Confined.field_J ? 1 : 0;
@@ -420,7 +420,7 @@ abstract class MouseWheelInput {
           var3 = var2.readUnsignedByte(param0 ^ 26581);
           var2.beginBitAccess(8);
           AccountAndLogoSupport.field_a = EditableTextField.a(var2, 31662);
-          Confined.field_K = new rm[var3];
+          Confined.field_K = new StartupLogoMesh[var3];
           AccountServiceResult.field_b = new int[var3][];
           var4 = 0;
           do {
@@ -437,11 +437,11 @@ abstract class MouseWheelInput {
           var4 = 0;
           while (var3 > var4) {
             var5 = Confined.field_K[var4];
-            var5.a(6, 1, 6, (byte) 56, 6);
-            var5.b(27915);
+            var5.scaleVertices(6, 1, 6, (byte) 56, 6);
+            var5.computeBoundsIfNeeded(27915);
             var6 = new int[]{var5.field_I + var5.field_O >> 1, var5.field_L + var5.field_e >> 1, var5.field_t + var5.field_s >> 1};
             AccountServiceResult.field_b[var4] = var6;
-            var5.a(-var6[1], -var6[2], 117, -var6[0]);
+            var5.translateVertices(-var6[1], -var6[2], 117, -var6[0]);
             var4++;
             if (var7 != 0) {
               return;

@@ -151,7 +151,7 @@ final class ClusterMissileShell extends AcceleratingProjectile {
     }
 
     final void handleDestruction(int param0) {
-        ka var2 = this.a((byte) -126, kj.field_b, 1.5);
+        ExplosionEffect var2 = this.spawnExplosionEffect((byte) -126, kj.field_b, 1.5);
         if (param0 != 26402) {
           ClusterMissileShell.clearDeclaredStaticReferences(42);
         }
@@ -192,11 +192,11 @@ final class ClusterMissileShell extends AcceleratingProjectile {
           stackIn_5_0 = (!(var8 * param3.field_P + param3.field_H * var10 + param3.field_N * var12 > 0.0)) ? 0 : 1;
           var14 = stackIn_5_0;
           if (var14 != 0) {
-            this.a(ArchiveProvider.field_a, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
+            this.drawLitEntityModel(ArchiveProvider.field_a, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
           }
-          pa.a(this.field_E - var8 * this.field_C, 0.2 * this.field_C, (byte) -11, 256, -(var12 * this.field_C) + this.field_D, this.field_t - this.field_C * var10, wb.field_a, param1, param3);
+          ProjectedSpriteSupport.drawProjectedAdditiveSprite(this.field_E - var8 * this.field_C, 0.2 * this.field_C, (byte) -11, 256, -(var12 * this.field_C) + this.field_D, this.field_t - this.field_C * var10, wb.field_a, param1, param3);
           if (var14 == 0) {
-            this.a(ArchiveProvider.field_a, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
+            this.drawLitEntityModel(ArchiveProvider.field_a, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
           }
           if (param2 > -5) {
             this.field_ib = (TunnelEntity) null;
@@ -299,16 +299,16 @@ final class ClusterMissileShell extends AcceleratingProjectile {
           var5 = this.field_K / var3;
           var7 = this.field_G / var3;
           var9 = this.field_L / var3;
-          if (this.a(var9, this.field_ib, var5, 1, var7)) {
-            dupTemp$1 = this.a(var5, var7, var9, false);
+          if (this.isTargetGoneOrBehind(var9, this.field_ib, var5, 1, var7)) {
+            dupTemp$1 = this.findTargetInDirection(var5, var7, var9, false);
             this.field_ib = dupTemp$1;
             if (null != dupTemp$1) {
-              this.b(this.field_ib, (byte) 106);
-              this.a(this.field_ab, true);
+              this.computeTargetVelocityCorrection(this.field_ib, (byte) 106);
+              this.steerRotationTowardCorrection(this.field_ab, true);
             }
           } else {
-            this.b(this.field_ib, (byte) 106);
-            this.a(this.field_ab, true);
+            this.computeTargetVelocityCorrection(this.field_ib, (byte) 106);
+            this.steerRotationTowardCorrection(this.field_ab, true);
           }
         }
         if (param0 != 11878) {

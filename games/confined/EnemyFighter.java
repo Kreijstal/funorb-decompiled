@@ -296,7 +296,7 @@ final class EnemyFighter extends EnemyShip {
             this.field_Sb == 4)) {
             var8 = new double[12];
             this.field_Eb.writeRotationMatrix((byte) 110, var8);
-            this.a(false, var8, 0, mc.field_b);
+            this.transformLocalPointToWorld(false, var8, 0, mc.field_b);
             this.field_ib.field_o = RasterStateSnapshot.field_o;
             this.field_ib.field_t = rn.field_c;
             this.field_ib.field_p = ProgressMessageDialog.field_sb;
@@ -709,7 +709,7 @@ final class EnemyFighter extends EnemyShip {
           if (this.field_N) {
             return;
           }
-          this.a(this.field_ob, QuickChatPhraseArchive.field_c[this.field_Sb], 27902, this.field_Eb, 512, param4, param1, param3, param0);
+          this.drawEntityModelWithFade(this.field_ob, QuickChatPhraseArchive.field_c[this.field_Sb], 27902, this.field_Eb, 512, param4, param1, param3, param0);
           if (param2 >= -5) {
             var28 = (DynamicLight) null;
             this.drawInTunnel((PrimaryNodeDeque) null, 0.8438752622488864, -63, (TunnelCamera) null, (DynamicLight) null);
@@ -778,18 +778,18 @@ final class EnemyFighter extends EnemyShip {
 
     final void handleDestruction(int param0) {
         int var4;
-        ka var6;
+        ExplosionEffect var6;
         int stackIn_17_0 = 0;
         int stackIn_76_0 = 0;
         int stackIn_107_0 = 0;
         int var3;
-        ka var7;
+        ExplosionEffect var7;
         int var3Lifetime1;
         int var3Lifetime2;
         var4 = Confined.field_J ? 1 : 0;
         if (param0 != 26402) {
           this.createEnergyBolt((byte) -69);
-          var6 = this.a((byte) -71, ic.field_c[this.field_Sb], 1.5);
+          var6 = this.spawnExplosionEffect((byte) -71, ic.field_c[this.field_Sb], 1.5);
           var6.field_M.field_w = this.field_C * 2.0;
           if (this.field_A.field_K == null) {
             while (null != this.field_Tb) {
@@ -806,7 +806,7 @@ final class EnemyFighter extends EnemyShip {
               }
               break;
             }
-            if (!pa.field_c) {
+            if (!ProjectedSpriteSupport.field_c) {
               var3 = this.field_Kb[0] ? 1 : 0;
               this.field_Kb[0] = false;
             } else {
@@ -841,7 +841,7 @@ final class EnemyFighter extends EnemyShip {
           }
           return;
         }
-        var7 = this.a((byte) -71, ic.field_c[this.field_Sb], 1.5);
+        var7 = this.spawnExplosionEffect((byte) -71, ic.field_c[this.field_Sb], 1.5);
         var7.field_M.field_w = this.field_C * 2.0;
         if (this.field_A.field_K != null) {
           if (this.field_Mb > 2) {
@@ -888,7 +888,7 @@ final class EnemyFighter extends EnemyShip {
               }
               break;
             }
-            if (!pa.field_c) {
+            if (!ProjectedSpriteSupport.field_c) {
               var3Lifetime1 = this.field_Kb[0] ? 1 : 0;
               this.field_Kb[0] = false;
             } else {
@@ -935,7 +935,7 @@ final class EnemyFighter extends EnemyShip {
           }
           break;
         }
-        if (!pa.field_c) {
+        if (!ProjectedSpriteSupport.field_c) {
           var3Lifetime2 = this.field_Kb[0] ? 1 : 0;
           this.field_Kb[0] = false;
         } else {

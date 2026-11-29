@@ -81,7 +81,7 @@ final class bj extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0) {
-            stackIn_6_0 = (TunnelEntity.a(param1, true) != null);
+            stackIn_6_0 = (TunnelEntity.findSecondaryContactByName(param1, true) != null);
             return stackIn_6_0;
           }
           return true;

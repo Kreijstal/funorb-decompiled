@@ -174,9 +174,9 @@ class PacketBuffer extends IntrusiveNode {
           }
           var4_ref_StringLifetime1 = var1.readString(true);
           var5 = var1.readString(true);
-          var6 = TunnelEntity.a(var4_ref_StringLifetime1, true);
+          var6 = TunnelEntity.findSecondaryContactByName(var4_ref_StringLifetime1, true);
           if (var6 == null) {
-            var6 = TunnelEntity.a(var5, true);
+            var6 = TunnelEntity.findSecondaryContactByName(var5, true);
             if (var6 != null) {
               AccountCreationResultPanel.field_Db.put((long)hh.a(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6, 123);
             }

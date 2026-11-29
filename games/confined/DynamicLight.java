@@ -136,9 +136,9 @@ final class DynamicLight extends IntrusiveNode {
                 e.field_c.readUnsignedByte(32);
                 e.field_c.readInt((byte) 51);
                 hd.field_b = e.field_c.readUnsignedShort((byte) 25);
-                ka.field_F = new byte[hd.field_b];
+                ExplosionEffect.field_F = new byte[hd.field_b];
                 for (var8 = 0; var8 < hd.field_b; var8++) {
-                  ka.field_F[var8] = e.field_c.readByte(true);
+                  ExplosionEffect.field_F[var8] = e.field_c.readByte(true);
                 }
               }
               ConfirmedEmailAvailabilityValidator.field_m = e.field_c.readString(true);
@@ -206,7 +206,7 @@ final class DynamicLight extends IntrusiveNode {
                 if (30000L < LabeledWidgetContainer.h(124)) {
                   PasswordValidator.field_k = HomingProjectile.field_S;
                 } else {
-                  PasswordValidator.field_k = ka.field_G;
+                  PasswordValidator.field_k = ExplosionEffect.field_G;
                 }
                 sg.field_y = false;
                 stackIn_95_0 = 3;

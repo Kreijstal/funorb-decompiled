@@ -307,7 +307,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (ArchiveIndex.field_c == 11) {
           if (UiWidget.field_u != null && (!UiWidget.field_u.ensureIndexLoaded(param0 ^ 110) ||
             !UiWidget.field_u.tryLoadAllGroups(25057))) {
-            jc.a(ka.a(UiWidget.field_u, DelayedServerPacket.field_s, -12, b.field_k), 10265, 0.0f);
+            jc.a(ExplosionEffect.formatArchiveLoadStatus(UiWidget.field_u, DelayedServerPacket.field_s, -12, b.field_k), 10265, 0.0f);
             decompiledFrameRemainder0 = false;
           }
           else {

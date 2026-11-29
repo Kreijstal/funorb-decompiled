@@ -34,9 +34,9 @@ abstract class DampedProjectile extends MovingTunnelEntity {
           return;
         }
         try {
-          this.a(param1, 1.0, -67);
+          this.resolveMovingEntityCollision(param1, 1.0, -67);
           param1.applyDamage(14170, false, this.field_Y);
-          this.d(10797);
+          this.destroyEntity(10797);
           if (param0 < 98) {
             this.field_Y = 0.723536474622876;
           }
@@ -84,7 +84,7 @@ abstract class DampedProjectile extends MovingTunnelEntity {
     }
 
     final void resolveTunnelWallContact(int param0, double param1, double param2, double param3, double param4, double param5, double param6) {
-        this.d(10797);
+        this.destroyEntity(10797);
         if (param0 != 256) {
           ShockwaveBlast var15 = (ShockwaveBlast) null;
           this.onShockwaveContact(-82, (ShockwaveBlast) null);
@@ -254,7 +254,7 @@ abstract class DampedProjectile extends MovingTunnelEntity {
 
     final double applyDamage(int param0, boolean param1, double param2) {
         param2 = param2 - 4.0;
-        this.d(param0 - 3373);
+        this.destroyEntity(param0 - 3373);
         if (param0 == 14170) {
           return !(param2 < 0.0) ? param2 : 0.0;
         }

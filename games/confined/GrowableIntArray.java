@@ -11,7 +11,7 @@ final class GrowableIntArray {
     static String field_a;
     static int[] field_c;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, rm param5, int param6, int param7) {
+    final static void drawLitMeshFaces(int param0, int param1, int param2, int param3, int param4, StartupLogoMesh param5, int param6, int param7) {
         int stackIn_17_0 = 0;
         int[] stackIn_19_0 = null;
         int stackIn_20_1 = 0;
@@ -57,7 +57,7 @@ final class GrowableIntArray {
         int var40 = 0;
         int[] var41 = null;
         int var44 = 0;
-        rm var45 = null;
+        StartupLogoMesh var45 = null;
         int[] var50 = null;
         int[] var55 = null;
         byte[] var61 = null;

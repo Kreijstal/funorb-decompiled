@@ -16,7 +16,7 @@ final class EnemyEnergyBolt extends HomingProjectile {
           if (param2 >= -5) {
             field_ab = (String) null;
           }
-          this.a(89, DraggableWidgetContainer.field_O[(15 & this.field_db) >> 2], param1, param3);
+          this.drawAdditiveEntitySprite(89, DraggableWidgetContainer.field_O[(15 & this.field_db) >> 2], param1, param3);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "vm.QA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -39,7 +39,7 @@ final class EnemyEnergyBolt extends HomingProjectile {
           DynamicLight var3 = (DynamicLight) null;
           this.drawInTunnel((PrimaryNodeDeque) null, -0.40409225463452153, 117, (TunnelCamera) null, (DynamicLight) null);
         }
-        this.a((byte) -120, FrameTimer.field_e, 3.0);
+        this.spawnExplosionEffect((byte) -120, FrameTimer.field_e, 3.0);
     }
 
     final void updateForTunnelSegment(int param0, int param1) {

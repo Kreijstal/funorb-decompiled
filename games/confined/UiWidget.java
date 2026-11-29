@@ -37,7 +37,7 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static int[] a(int param0, byte param1, int param2) {
+    final static int[] createPitchYawTransform(int param0, byte param1, int param2) {
         if (param1 <= 118) {
           field_s = (String[]) null;
         }
@@ -533,7 +533,7 @@ class UiWidget extends IntrusiveNode {
 
     void drawWidget(int param0, int param1, byte param2, int param3) {
         if (param2 <= 36) {
-          UiWidget.a(-117, (byte) 85, 62);
+          UiWidget.createPitchYawTransform(-117, (byte) 85, 62);
         }
         if (param1 == 0 &&
           null != this.field_n) {

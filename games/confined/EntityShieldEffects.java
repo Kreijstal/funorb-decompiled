@@ -40,7 +40,7 @@ final class EntityShieldEffects {
               this.field_o = 0;
             }
           } else {
-            if (pa.field_c) {
+            if (ProjectedSpriteSupport.field_c) {
               var3_int = 16;
             } else {
               stackIn_6_0 = (this.field_f) ? 32 : 0;
@@ -396,7 +396,7 @@ final class EntityShieldEffects {
           return this.absorbDamageWithShield(param0 + 1600765283, param1, param3, (int)(param3 * 4096.0), param2);
         }
         if (param0 == this.field_c) {
-          this.field_n.d(param0 ^ 10797);
+          this.field_n.destroyEntity(param0 ^ 10797);
         }
         return param3;
     }

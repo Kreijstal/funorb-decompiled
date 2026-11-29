@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 public final class Confined extends NetworkGameClient {
-    static rm[] field_K;
+    static StartupLogoMesh[] field_K;
     static int field_I;
     static int field_D;
     static String field_G;
@@ -65,7 +65,7 @@ public final class Confined extends NetworkGameClient {
           DualLinkNode.b(9898);
           IntrusiveNode.a(14);
           DynamicLight.clearStaticReferences(false);
-          ka.resetStaticState(0);
+          ExplosionEffect.resetStaticState(0);
           MeshData.clearStaticReferences();
           TunnelCamera.clearTunnelCameraGlobals(78);
           SoftwareModelMesh.clearStaticReferences();
@@ -183,7 +183,7 @@ public final class Confined extends NetworkGameClient {
           DefaultTextWidgetRenderer.b(param0 - 193);
           ki.clearStaticReferences(false);
           he.clearStaticReferences((byte) 105);
-          rm.clearStaticReferences(param0 - 192);
+          StartupLogoMesh.clearStaticReferences(param0 - 192);
           kj.clearStaticReferences(-30357);
           cb.clearStaticReferences((byte) 26);
           fl.clearStaticReferences(-20562);
@@ -195,7 +195,7 @@ public final class Confined extends NetworkGameClient {
           nh.a(false);
           ReflectionCheckRequest.clearStaticReferences(false);
           ByteArrayPoolSupport.clearStaticReferences((byte) 101);
-          pa.clearStaticReferences((byte) -90);
+          ProjectedSpriteSupport.clearStaticReferences((byte) -90);
           b.a(-110);
           StatefulWidgetStyle.clearStaticReferences(109);
           li.clearStaticReferences(1);
@@ -213,7 +213,7 @@ public final class Confined extends NetworkGameClient {
           CanvasHostSupport.clearStaticReferences((byte) -48);
           QuickChatPhraseArchive.clearStaticReferences(-108);
           WeightedObjectCache.clearStaticReferences(param0 - 182);
-          of.clearStaticReferences((byte) 99);
+          StartupLogoAndDisplayOptions.clearStaticReferences((byte) 99);
           HuffmanDecoder.clearStaticReferences(true);
           mc.resetStaticState((byte) 58);
           qa.clearStaticReferences(param0 ^ -234);
@@ -526,7 +526,7 @@ public final class Confined extends NetworkGameClient {
               !(HighscoresRequest.field_v.field_x.field_r[HighscoresRequest.field_v.field_x.field_t] > HighscoresRequest.field_v.field_B.field_D)) {
               if (((8192 & HighscoresRequest.field_v.field_J.field_q) != 0) &&
                 (null == HighscoresRequest.field_v.field_Q) &&
-                (!of.field_a) &&
+                (!StartupLogoAndDisplayOptions.field_a) &&
                 ((EnemyShip.field_rb & 32) == 0)) {
                 TunnelCamera.field_I.drawCentred(ng.field_a, 320, 40, 7381104, -1);
                 if (var23 != 0) {
@@ -631,27 +631,27 @@ public final class Confined extends NetworkGameClient {
               StandardContentDialog.field_tb < 2850) {
               var18Lifetime1 = var18Lifetime1 + (-2800 + StandardContentDialog.field_tb) * (2850 - StandardContentDialog.field_tb) * 127 / 625;
             }
-            TunnelEntity.b(var18Lifetime1, 3);
+            TunnelEntity.drawModelSilhouetteGlow(var18Lifetime1, 3);
             WhirlpoolHasher.field_e.field_z = var17;
           }
           if (DelayedServerPacket.field_u != null &&
             (KeyboardInput.field_f & 32) == 0) {
             WidgetAppearance.field_a.drawRightAligned(DelayedServerPacket.field_u, 632, 364, 16777215, -1);
           }
-          if (of.field_a &&
+          if (StartupLogoAndDisplayOptions.field_a &&
             0 == (32 & ArchiveIndex.field_a)) {
             TunnelCamera.field_I.drawCentred(qk.field_b, 320, 196, 16777215, -1);
           }
-          if (pa.field_b >= 0 &&
-            0 == (32 & pa.field_b)) {
+          if (ProjectedSpriteSupport.field_b >= 0 &&
+            0 == (32 & ProjectedSpriteSupport.field_b)) {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 376, 16711680, 32);
             TunnelCamera.field_I.drawCentred(fg.field_nb, 320, 76, 16744576, -1);
           }
           boolean decompiledFrameRemainder1 = true;
           SoftwareRasterizer.field_l = 480;
           SoftwareRasterizer.resetClip();
-          if (rm.field_f != null) {
-            rm.field_f.drawStoryPanel((byte) 121);
+          if (StartupLogoMesh.field_f != null) {
+            StartupLogoMesh.field_f.drawStoryPanel((byte) 121);
             decompiledFrameRemainder1 = (var23 != 0);
           }
           if (decompiledFrameRemainder1) {
@@ -777,7 +777,7 @@ public final class Confined extends NetworkGameClient {
           if (vl.field_b) {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, 256 - AnimatedStoryPanel.field_i);
           }
-          boolean decompiledSharedTail0 = !(ka.k(-58));
+          boolean decompiledSharedTail0 = !(ExplosionEffect.isDisplayOptionsOpen(-58));
           if (!decompiledSharedTail0) {
             SoftwareRasterizer.darkenRectangleHalf(0, 0, 640, 480);
             SoftwareRasterizer.fillRectangleAlpha(-30 - GameSession.getDialogContentWidth(param0 ^ 43292) / 2 + 320, 240 - IntrusiveNodeHashTable.a(true) / 2 - 20, 60 + GameSession.getDialogContentWidth(24860), IntrusiveNodeHashTable.a(true) + 40, 0, 150);
@@ -785,7 +785,7 @@ public final class Confined extends NetworkGameClient {
             decompiledSharedTail0 = (var23 != 0);
           }
           if ((decompiledSharedTail0) &&
-            (ka.h((byte) 92))) {
+            (ExplosionEffect.refreshIdleDeadlineAndCheckLoading((byte) 92))) {
             ArchiveProvider.a((byte) -108, var3 != 0);
           }
           if (0 < FullscreenNoticeType.field_e) {
@@ -845,18 +845,18 @@ public final class Confined extends NetworkGameClient {
             Bzip2State.a((byte) -102);
             jc.a(ij.field_o, param0 ^ -10312, 50.0f);
             this.renderClientFrame(param0 ^ -51295);
-            IsaacRandom.field_d = MeshData.load(ka.field_N, "", "player/ship");
+            IsaacRandom.field_d = MeshData.load(ExplosionEffect.field_N, "", "player/ship");
             var2_double = 0.3 / (double)IsaacRandom.field_d.scaleToRadius(153);
             GameMenuDialog.scaleArrayInPlace((byte) -100, var2_double, AlphaWidgetContainer.field_J);
             GameMenuDialog.scaleArrayInPlace((byte) -92, var2_double, OverlayStateSupport.field_c);
             GameMenuDialog.scaleArrayInPlace((byte) -86, var2_double, FrameTimer.field_b);
-            NineSliceAndAchievementSupport.field_d = MeshData.load(ka.field_N, "", "player/wingpod");
+            NineSliceAndAchievementSupport.field_d = MeshData.load(ExplosionEffect.field_N, "", "player/wingpod");
             var2_doubleLifetime2 = 0.1 / (double)NineSliceAndAchievementSupport.field_d.scaleToRadius(51);
             GameMenuDialog.scaleArrayInPlace((byte) -99, var2_doubleLifetime2, ProxySocketConnector.field_g);
-            DisplayNameSelectionPanel.field_R[0][0] = MeshData.load(ka.field_N, "", "rocks/0");
-            DisplayNameSelectionPanel.field_R[0][1] = MeshData.load(ka.field_N, "", "rocks/1");
-            DisplayNameSelectionPanel.field_R[0][2] = MeshData.load(ka.field_N, "", "rocks/2");
-            DisplayNameSelectionPanel.field_R[0][3] = MeshData.load(ka.field_N, "", "rocks/3");
+            DisplayNameSelectionPanel.field_R[0][0] = MeshData.load(ExplosionEffect.field_N, "", "rocks/0");
+            DisplayNameSelectionPanel.field_R[0][1] = MeshData.load(ExplosionEffect.field_N, "", "rocks/1");
+            DisplayNameSelectionPanel.field_R[0][2] = MeshData.load(ExplosionEffect.field_N, "", "rocks/2");
+            DisplayNameSelectionPanel.field_R[0][3] = MeshData.load(ExplosionEffect.field_N, "", "rocks/3");
             var4 = 0;
             while (var4 < 4) {
               DisplayNameSelectionPanel.field_R[0][var4].scaleToRadius(51);
@@ -872,33 +872,33 @@ public final class Confined extends NetworkGameClient {
           if (null == e.field_a) {
             jc.a(ij.field_o, 10265, 53.0f);
             this.renderClientFrame(51200);
-            e.field_a = MeshData.load(ka.field_N, "", "missiles/concussion");
+            e.field_a = MeshData.load(ExplosionEffect.field_N, "", "missiles/concussion");
             e.field_a.scaleToRadius(204);
-            WingPod.field_Y = MeshData.load(ka.field_N, "", "missiles/homing");
+            WingPod.field_Y = MeshData.load(ExplosionEffect.field_N, "", "missiles/homing");
             WingPod.field_Y.scaleToRadius(204);
-            GameSession.field_f = MeshData.load(ka.field_N, "", "missiles/cluster");
+            GameSession.field_f = MeshData.load(ExplosionEffect.field_N, "", "missiles/cluster");
             GameSession.field_f.scaleToRadius(204);
-            ArchiveProvider.field_a = MeshData.load(ka.field_N, "", "missiles/cluster-shell");
+            ArchiveProvider.field_a = MeshData.load(ExplosionEffect.field_N, "", "missiles/cluster-shell");
             ArchiveProvider.field_a.scaleToRadius(102);
-            RockObstacle.field_T = MeshData.load(ka.field_N, "", "missiles/nuclear");
+            RockObstacle.field_T = MeshData.load(ExplosionEffect.field_N, "", "missiles/nuclear");
             RockObstacle.field_T.scaleToRadius(256);
-            ri.field_c = MeshData.load(ka.field_N, "", "mines/basic");
+            ri.field_c = MeshData.load(ExplosionEffect.field_N, "", "mines/basic");
             ri.field_c.scaleToRadius(25);
-            DiskArchiveRequest.field_A = MeshData.load(ka.field_N, "", "mines/cluster");
+            DiskArchiveRequest.field_A = MeshData.load(ExplosionEffect.field_N, "", "mines/cluster");
             DiskArchiveRequest.field_A.scaleToRadius(25);
-            QuickChatPhraseArchive.field_c[0] = MeshData.load(ka.field_N, "", "aliens/flying-saucer");
-            QuickChatPhraseArchive.field_c[1] = MeshData.load(ka.field_N, "", "aliens/flying-saucer-2");
-            QuickChatPhraseArchive.field_c[2] = MeshData.load(ka.field_N, "", "aliens/flying-saucer-3");
-            QuickChatPhraseArchive.field_c[3] = MeshData.load(ka.field_N, "", "aliens/flying-saucer-4");
-            QuickChatPhraseArchive.field_c[4] = MeshData.load(ka.field_N, "", "aliens/flying-saucer-armed");
-            QuickChatPhraseArchive.field_c[5] = MeshData.load(ka.field_N, "", "aliens/flying-saucer-armed-2");
-            QuickChatPhraseArchive.field_c[6] = MeshData.load(ka.field_N, "", "aliens/flying-saucer-armed-3");
-            QuickChatPhraseArchive.field_c[7] = MeshData.load(ka.field_N, "", "aliens/flying-saucer-armed-4");
-            QuickChatPhraseArchive.field_c[8] = MeshData.load(ka.field_N, "", "aliens/electrocuter");
-            QuickChatPhraseArchive.field_c[9] = MeshData.load(ka.field_N, "", "aliens/swarmer");
-            QuickChatPhraseArchive.field_c[10] = MeshData.load(ka.field_N, "", "aliens/swarmer-2");
-            QuickChatPhraseArchive.field_c[11] = MeshData.load(ka.field_N, "", "aliens/swarmer-3");
-            QuickChatPhraseArchive.field_c[12] = MeshData.load(ka.field_N, "", "aliens/swarmer-4");
+            QuickChatPhraseArchive.field_c[0] = MeshData.load(ExplosionEffect.field_N, "", "aliens/flying-saucer");
+            QuickChatPhraseArchive.field_c[1] = MeshData.load(ExplosionEffect.field_N, "", "aliens/flying-saucer-2");
+            QuickChatPhraseArchive.field_c[2] = MeshData.load(ExplosionEffect.field_N, "", "aliens/flying-saucer-3");
+            QuickChatPhraseArchive.field_c[3] = MeshData.load(ExplosionEffect.field_N, "", "aliens/flying-saucer-4");
+            QuickChatPhraseArchive.field_c[4] = MeshData.load(ExplosionEffect.field_N, "", "aliens/flying-saucer-armed");
+            QuickChatPhraseArchive.field_c[5] = MeshData.load(ExplosionEffect.field_N, "", "aliens/flying-saucer-armed-2");
+            QuickChatPhraseArchive.field_c[6] = MeshData.load(ExplosionEffect.field_N, "", "aliens/flying-saucer-armed-3");
+            QuickChatPhraseArchive.field_c[7] = MeshData.load(ExplosionEffect.field_N, "", "aliens/flying-saucer-armed-4");
+            QuickChatPhraseArchive.field_c[8] = MeshData.load(ExplosionEffect.field_N, "", "aliens/electrocuter");
+            QuickChatPhraseArchive.field_c[9] = MeshData.load(ExplosionEffect.field_N, "", "aliens/swarmer");
+            QuickChatPhraseArchive.field_c[10] = MeshData.load(ExplosionEffect.field_N, "", "aliens/swarmer-2");
+            QuickChatPhraseArchive.field_c[11] = MeshData.load(ExplosionEffect.field_N, "", "aliens/swarmer-3");
+            QuickChatPhraseArchive.field_c[12] = MeshData.load(ExplosionEffect.field_N, "", "aliens/swarmer-4");
             var2_doubleLifetime1 = 0.5 / (double)QuickChatPhraseArchive.field_c[0].scaleToRadius(256);
             GameMenuDialog.scaleArrayInPlace((byte) -97, var2_doubleLifetime1, mc.field_b);
             QuickChatPhraseArchive.field_c[1].scaleToRadius(256);
@@ -950,13 +950,13 @@ public final class Confined extends NetworkGameClient {
             }
             var4Lifetime1Lifetime1 = stackIn_31_0;
             while (var4Lifetime1Lifetime1 < 4) {
-              gg.field_n[var4Lifetime1Lifetime1] = MeshData.load(ka.field_N, "", gg.field_p[var4Lifetime1Lifetime1]);
+              gg.field_n[var4Lifetime1Lifetime1] = MeshData.load(ExplosionEffect.field_N, "", gg.field_p[var4Lifetime1Lifetime1]);
               var4Lifetime1Lifetime1++;
               if (var7 != 0) {
                 return;
               }
             }
-            ka.field_N = null;
+            ExplosionEffect.field_N = null;
             SingleChildWidgetContainer.g(-4258);
             return;
           }
@@ -1048,7 +1048,7 @@ public final class Confined extends NetworkGameClient {
             do {
               if (14 <= var3) {
                 aa.field_b = BeamSoundSource.loadNamedRgbSpriteFrames(ih.field_d, "player_shot", 1, "");
-                rm.field_K = ProgressMessageDialog.a(false, "power_shot", "", ih.field_d);
+                StartupLogoMesh.field_K = ProgressMessageDialog.a(false, "power_shot", "", ih.field_d);
                 DraggableWidgetContainer.field_O = BeamSoundSource.loadNamedRgbSpriteFrames(ih.field_d, "enemy_shot", 1, "");
                 jc.a(GrowableIntArray.field_a, 10265, 76.0f);
                 this.renderClientFrame(51200);
@@ -1219,7 +1219,7 @@ public final class Confined extends NetworkGameClient {
           }
           HighscoresRequest.setTickRate(param0 + 183, 50);
           if (param0 != -95) {
-            field_K = (rm[]) null;
+            field_K = (StartupLogoMesh[]) null;
           }
           DampedProjectile.a((byte) -35, 50);
           TriangleRasterizer.setClip(0, 0, 640, 376);
@@ -1421,8 +1421,8 @@ public final class Confined extends NetworkGameClient {
           if (FullscreenNoticeType.field_e > 0) {
             FullscreenNoticeType.field_e = FullscreenNoticeType.field_e - 1;
           }
-          if (ka.k(-58)) {
-            var2_int = of.a(5);
+          if (ExplosionEffect.isDisplayOptionsOpen(-58)) {
+            var2_int = StartupLogoAndDisplayOptions.pollDisplayOptionsAction(5);
             if (var2_int == 2) {
               StatefulWidgetStyle.exitFullscreenCanvas(4);
             }
@@ -1434,7 +1434,7 @@ public final class Confined extends NetworkGameClient {
             }
             return;
           }
-          if (ka.h((byte) -70)) {
+          if (ExplosionEffect.refreshIdleDeadlineAndCheckLoading((byte) -70)) {
             stackIn_80_1 = (null != dn.field_d);
             var2_intLifetime1 = this.pollAccountUiActions(stackIn_80_1, 30116);
             if (var2_intLifetime1 == 1) {
@@ -1461,9 +1461,9 @@ public final class Confined extends NetworkGameClient {
               HighscoresRequest.field_v.stopSceneSoundSources(-87);
               HighscoresRequest.field_v = new GameSession();
               EnemyShip.field_rb = -1;
-              pa.field_b = -1;
+              ProjectedSpriteSupport.field_b = -1;
               DelegatingCanvas.field_a = false;
-              of.field_a = false;
+              StartupLogoAndDisplayOptions.field_a = false;
               var2_intLifetime2 = 0;
               while (var2_intLifetime2 < 10) {
                 fb.field_d[var2_intLifetime2] = null;
@@ -1480,7 +1480,7 @@ public final class Confined extends NetworkGameClient {
           if (!vl.field_b &&
             !HighscoresRequest.field_v.field_y &&
             null == HighscoresRequest.field_v.field_K &&
-            !of.field_a &&
+            !StartupLogoAndDisplayOptions.field_a &&
             Quaternion.field_e == null &&
             !MatchStatisticsRequest.a((byte) 91)) {
             Quaternion.field_e = ProxySocketConnector.a(true, (byte) 55);
@@ -1561,7 +1561,7 @@ public final class Confined extends NetworkGameClient {
                 continue;
               }
               if (HighscoresRequest.field_v.field_K != null ||
-                of.field_a) {
+                StartupLogoAndDisplayOptions.field_a) {
                 if (SpatialSoundSource.field_r != 83 &&
                   84 != SpatialSoundSource.field_r &&
                   13 != SpatialSoundSource.field_r) {
@@ -1580,7 +1580,7 @@ public final class Confined extends NetworkGameClient {
             if (null != Quaternion.field_e &&
               !HighscoresRequest.field_v.field_y &&
               null == HighscoresRequest.field_v.field_K &&
-              !of.field_a) {
+              !StartupLogoAndDisplayOptions.field_a) {
               return;
             }
             stackIn_214_0 = param0;
@@ -1596,7 +1596,7 @@ public final class Confined extends NetworkGameClient {
             KeyboardInput.field_f == 320) {
             DelayedServerPacket.field_u = null;
           }
-          if (of.field_a) {
+          if (StartupLogoAndDisplayOptions.field_a) {
             ArchiveIndex.field_a = ArchiveIndex.field_a + 1;
           }
           if (ej.field_b &&
@@ -1615,12 +1615,12 @@ public final class Confined extends NetworkGameClient {
           HighscoresRequest.field_v.tickGameSession(0);
           CanvasHostSupport.field_b = true;
           EnemyShip.field_rb = 63 & EnemyShip.field_rb + 1;
-          if ((pa.field_b < 0) &&
+          if ((ProjectedSpriteSupport.field_b < 0) &&
             (decompiledFrameRemainder0 = !(HighscoresRequest.field_v.field_i)) &&
             (decompiledFrameRemainder0 = !(HighscoresRequest.field_v.field_B.field_z)) &&
             (decompiledFrameRemainder0 = !(HighscoresRequest.field_v.field_B.field_Bb.field_b <= 8)) &&
             (decompiledFrameRemainder0 = (HighscoresRequest.field_v.field_B.field_Bb.field_d == 0))) {
-            pa.field_b = 0;
+            ProjectedSpriteSupport.field_b = 0;
             cb.field_a.playSample(aj.field_a, 100, AnimatedStoryPanel.field_i * (fa.field_S * 6) >> 11);
             EnemyShip.field_rb = -1;
             var2_intLifetime3 = HighscoresRequest.field_v.field_J.field_o;
@@ -1639,7 +1639,7 @@ public final class Confined extends NetworkGameClient {
               (HighscoresRequest.field_v.field_B.field_Bb.field_b > 8) &&
               HighscoresRequest.field_v.field_B.field_Bb.field_d == 0);
             if (!decompiledSharedTail0) {
-              pa.field_b = -1;
+              ProjectedSpriteSupport.field_b = -1;
               if (HighscoresRequest.field_v.field_d &&
                 !HighscoresRequest.field_v.field_B.field_z) {
                 NineSliceAndAchievementSupport.recordAchievementUnlock(-30867, 236, 19);
@@ -1648,8 +1648,8 @@ public final class Confined extends NetworkGameClient {
               decompiledSharedTail0 = (var3 != 0);
             }
             if (decompiledSharedTail0) {
-              pa.field_b = 63 & 1 + pa.field_b;
-              if (pa.field_b == 0) {
+              ProjectedSpriteSupport.field_b = 63 & 1 + ProjectedSpriteSupport.field_b;
+              if (ProjectedSpriteSupport.field_b == 0) {
                 cb.field_a.playSample(aj.field_a, 100, AnimatedStoryPanel.field_i * fa.field_S * 6 >> 11);
               }
               EnemyShip.field_rb = -1;
@@ -1660,8 +1660,8 @@ public final class Confined extends NetworkGameClient {
             EnemyShip.field_rb = -1;
           }
           if (ej.field_b &&
-            null != rm.field_f) {
-            rm.field_f.tickStoryPanel(-1671);
+            null != StartupLogoMesh.field_f) {
+            StartupLogoMesh.field_f.tickStoryPanel(-1671);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

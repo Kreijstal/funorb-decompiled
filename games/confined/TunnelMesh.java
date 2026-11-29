@@ -227,7 +227,7 @@ final class TunnelMesh {
           ij.field_r = new int[BossShip.field_hc];
           TextLineMetrics.field_f = new int[BossShip.field_hc];
           InteractiveWidget.field_I = new int[BossShip.field_hc];
-          pa.field_e = new boolean[BossShip.field_hc];
+          ProjectedSpriteSupport.field_e = new boolean[BossShip.field_hc];
           var17.position = -(8 * BossShip.field_hc) + param1.length - 7;
           kb.field_a = var17.readUnsignedShort((byte) 25);
           LoginCredentials.field_e = var17.readUnsignedShort((byte) 25);
@@ -311,7 +311,7 @@ final class TunnelMesh {
                 }
               }
             }
-            pa.field_e[var4Lifetime5] = var10 != 0;
+            ProjectedSpriteSupport.field_e[var4Lifetime5] = var10 != 0;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

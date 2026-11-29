@@ -65,7 +65,7 @@ final class AccountAndLogoSupport {
           int var2 = -113 / ((param0 - 32) / 49);
           SoftwareRasterizer.clearRaster();
           GuestPlayConfirmationForm.field_H = 0;
-          of.a(false);
+          StartupLogoAndDisplayOptions.drawStartupLogoMeshes(false);
           var3 = var1.copy();
           for (var4 = 0; var4 < 15; var4++) {
             var3.drawSilhouette(-2, -2, 16777215);

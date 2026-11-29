@@ -9,9 +9,9 @@ final class qk {
     final static int a(byte param0) {
         if (param0 != -58) {
           qk.clearStaticReferences(9);
-          return ka.field_L;
+          return ExplosionEffect.field_L;
         }
-        return ka.field_L;
+        return ExplosionEffect.field_L;
     }
 
     public static void clearStaticReferences(int param0) {

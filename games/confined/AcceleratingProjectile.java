@@ -145,9 +145,9 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
           return;
         }
         try {
-          this.a(param1, 0.0, -85);
+          this.resolveMovingEntityCollision(param1, 0.0, -85);
           param1.applyDamage(14170, param0, this.field_X);
-          this.d(10797);
+          this.destroyEntity(10797);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ah.SA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -347,7 +347,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
         double var16 = param1 - this.field_t;
         double var18 = param5 - this.field_D;
         if (this.field_C * this.field_C * 0.25 > var18 * var18 + (var14 * var14 + var16 * var16)) {
-          this.d(10797);
+          this.destroyEntity(10797);
         }
     }
 
@@ -392,7 +392,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
         super.updateForTunnelSegment(param0, param1);
         this.field_V = this.field_V + 1;
         if (this.field_V == 120) {
-          this.d(10797);
+          this.destroyEntity(10797);
         }
     }
 
@@ -439,7 +439,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
             return;
           }
           this.resolveMissileImpact(false, param1);
-          param1.d(10797);
+          param1.destroyEntity(10797);
           var3_int = -57 % ((14 - param0) / 53);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

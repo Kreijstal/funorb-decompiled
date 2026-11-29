@@ -26,10 +26,10 @@ final class UiTheme {
     int field_v;
     static java.applet.Applet field_k;
 
-    final static rm decodePackedLogoMesh(int param0, CipherPacketBuffer param1) {
+    final static StartupLogoMesh decodePackedLogoMesh(int param0, CipherPacketBuffer param1) {
         int var7 = 0;
-        rm stackIn_13_0 = null;
-        rm stackIn_26_0 = null;
+        StartupLogoMesh stackIn_13_0 = null;
+        StartupLogoMesh stackIn_26_0 = null;
         RuntimeException stackIn_29_0 = null;
         StringBuilder stackIn_29_1 = null;
         String stackIn_30_2 = null;
@@ -38,7 +38,7 @@ final class UiTheme {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        rm var5 = null;
+        StartupLogoMesh var5 = null;
         int var6 = 0;
         int var8 = 0;
         var8 = Confined.field_J ? 1 : 0;
@@ -47,9 +47,9 @@ final class UiTheme {
           if (var2_int > 0) {
             throw new IllegalStateException("" + var2_int);
           }
-          var3 = DiskArchiveRequest.a(37, param1) ? 1 : 0;
-          var4 = DiskArchiveRequest.a(-128, param1) ? 1 : 0;
-          var5 = new rm();
+          var3 = DiskArchiveRequest.readBooleanBit(37, param1) ? 1 : 0;
+          var4 = DiskArchiveRequest.readBooleanBit(-128, param1) ? 1 : 0;
+          var5 = new StartupLogoMesh();
           var5.field_b = (short)param1.readBits(16, 0);
           var5.field_x = AccountTextValue.readPackedShortArray(param0 ^ 30035, param1, var5.field_x, 16);
           var5.field_v = AccountTextValue.readPackedShortArray(0, param1, var5.field_v, 16);
@@ -75,14 +75,14 @@ final class UiTheme {
             var5.field_G = AccountTextValue.readPackedShortArray(0, param1, var5.field_G, 16);
             var5.field_C = AccountTextValue.readPackedShortArray(0, param1, var5.field_C, 16);
           }
-          if (DiskArchiveRequest.a(-127, param1)) {
+          if (DiskArchiveRequest.readBooleanBit(-127, param1)) {
             var5.field_a = AccountTextValue.readPackedShortArray(param0 - 30035, param1, var5.field_a, 16);
           }
           if (param0 != 30035) {
-            stackIn_13_0 = (rm) null;
+            stackIn_13_0 = (StartupLogoMesh) null;
             return stackIn_13_0;
           }
-          if (DiskArchiveRequest.a(119, param1)) {
+          if (DiskArchiveRequest.readBooleanBit(119, param1)) {
             var5.field_P = DiskCacheWorker.a(var5.field_P, (byte) -126, param1, 16);
             var6 = 0;
             for (var7 = 0; var5.field_P.length > var7; var7++) {

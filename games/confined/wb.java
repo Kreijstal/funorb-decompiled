@@ -84,7 +84,7 @@ final class wb {
             var6 = var6 | 16;
           }
           CursorNodeHashTable.field_a.writeByte(124, var6);
-          var7 = pa.readSavedAppletSettings(EmailLoginCredentials.getActiveApplet(false), 59);
+          var7 = ProjectedSpriteSupport.readSavedAppletSettings(EmailLoginCredentials.getActiveApplet(false), 59);
           if (null == var7) {
             var7 = "";
           }
@@ -154,7 +154,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("loginm2", (byte) 127);
                 if (var2 != null) {
-                  ka.field_G = EmailValidationError.a(0, var2);
+                  ExplosionEffect.field_G = EmailValidationError.a(0, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("loginm1", (byte) 84);
                 if (var2 != null) {
@@ -1656,7 +1656,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("create_age_tooltip", (byte) 33);
                 if (null != var2) {
-                  rm.field_D = EmailValidationError.a(param0 - 6, var2);
+                  StartupLogoMesh.field_D = EmailValidationError.a(param0 - 6, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("create_optin_news_tooltip", (byte) 52);
                 if (var2 != null) {

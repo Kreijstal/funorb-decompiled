@@ -16,7 +16,7 @@ final class ChargeCannonProjectile extends HomingProjectile {
 
     final void drawInTunnel(PrimaryNodeDeque param0, double param1, int param2, TunnelCamera param3, DynamicLight param4) {
         try {
-          this.a(-116, ImageProducerRasterBuffer.field_o[(this.field_eb & 15) >> 1], param1, param3);
+          this.drawAdditiveEntitySprite(-116, ImageProducerRasterBuffer.field_o[(this.field_eb & 15) >> 1], param1, param3);
           if (param2 >= -5) {
             field_bb = 59;
           }
@@ -82,7 +82,7 @@ final class ChargeCannonProjectile extends HomingProjectile {
             if (0.001 > var7_double) {
               var7_double = 0.001;
             }
-            this.field_W = param1.a(this.field_K / var7_double, this.field_G / var7_double, this.field_L / var7_double, false);
+            this.field_W = param1.findTargetInDirection(this.field_K / var7_double, this.field_G / var7_double, this.field_L / var7_double, false);
           }
           ProgressMarkerRequest.a((int)(param3 * 96.0), -125, EnemyEnergyBolt.field_cb, param1);
           new SpatialSoundSource((TunnelEntity) (this), WidgetAppearance.field_k).field_w = 8.0 * param3;
@@ -143,9 +143,9 @@ final class ChargeCannonProjectile extends HomingProjectile {
           }
           this.field_ib = param0.applyDamage(14170, true, this.field_ib);
           if (0.00001 > this.field_ib) {
-            this.a(param0, 0.0, -101);
+            this.resolveMovingEntityCollision(param0, 0.0, -101);
             param0.applyDamage(14170, false, this.field_V);
-            this.d(10797);
+            this.destroyEntity(10797);
           }
           if (param1 >= -122) {
             var4 = (LightningArc) null;

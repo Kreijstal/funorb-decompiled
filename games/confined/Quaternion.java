@@ -21,25 +21,25 @@ final class Quaternion {
         }
         if (param7 <= param2) {
           if (param4 > param2) {
-            ShockwaveBlast.a(param4, param6, param2, param7, param5, SoftwareRasterizer.field_h, param0, param1, (byte) 112);
+            ShockwaveBlast.rasterizeHalfBlendTriangle(param4, param6, param2, param7, param5, SoftwareRasterizer.field_h, param0, param1, (byte) 112);
             return;
           }
           if (param4 <= param7) {
-            ShockwaveBlast.a(param2, param6, param7, param4, param0, SoftwareRasterizer.field_h, param1, param5, (byte) 112);
+            ShockwaveBlast.rasterizeHalfBlendTriangle(param2, param6, param7, param4, param0, SoftwareRasterizer.field_h, param1, param5, (byte) 112);
             return;
           }
-          ShockwaveBlast.a(param2, param6, param4, param7, param5, SoftwareRasterizer.field_h, param1, param0, (byte) 112);
+          ShockwaveBlast.rasterizeHalfBlendTriangle(param2, param6, param4, param7, param5, SoftwareRasterizer.field_h, param1, param0, (byte) 112);
           return;
         }
         if (param7 < param4) {
-          ShockwaveBlast.a(param4, param6, param7, param2, param1, SoftwareRasterizer.field_h, param0, param5, (byte) 112);
+          ShockwaveBlast.rasterizeHalfBlendTriangle(param4, param6, param7, param2, param1, SoftwareRasterizer.field_h, param0, param5, (byte) 112);
           return;
         }
         if (param2 >= param4) {
-          ShockwaveBlast.a(param7, param6, param2, param4, param0, SoftwareRasterizer.field_h, param5, param1, (byte) 112);
+          ShockwaveBlast.rasterizeHalfBlendTriangle(param7, param6, param2, param4, param0, SoftwareRasterizer.field_h, param5, param1, (byte) 112);
           return;
         }
-        ShockwaveBlast.a(param7, param6, param4, param2, param1, SoftwareRasterizer.field_h, param5, param0, (byte) 112);
+        ShockwaveBlast.rasterizeHalfBlendTriangle(param7, param6, param4, param2, param1, SoftwareRasterizer.field_h, param5, param0, (byte) 112);
     }
 
     final void scaleRotationAngle(double param0, byte param1) {
