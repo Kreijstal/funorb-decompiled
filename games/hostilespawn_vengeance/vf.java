@@ -28,7 +28,7 @@ final class vf extends InteractiveWidget {
             }
             return;
           }
-          GuestPlayConfirmationForm.field_F.processPointerInput(im.field_f, param0 + 8800, true, ModalDialog.field_H);
+          GuestPlayConfirmationForm.field_F.processPointerInput(ModalDialogUiState.field_f, param0 + 8800, true, ModalDialog.field_H);
           GuestPlayConfirmationForm.field_F.advanceDialogs((byte) 114);
           while (AlphaWidgetContainer.e((byte) 125)) {
             GuestPlayConfirmationForm.field_F.processKeyInput(InfestStationMissionScript.field_e, SpriteBase.field_e, 80);

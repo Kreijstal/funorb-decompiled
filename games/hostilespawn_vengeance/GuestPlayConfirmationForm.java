@@ -17,10 +17,10 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             return 0;
           }
           if (nl.field_c == 0) {
-            if (!im.field_c.ensureIndexLoaded(-15879)) {
+            if (!ModalDialogUiState.field_c.ensureIndexLoaded(-15879)) {
               return 20;
             }
-            if (!im.field_c.tryLoadGroupByName(-8088, "commonui")) {
+            if (!ModalDialogUiState.field_c.tryLoadGroupByName(-8088, "commonui")) {
               return 40;
             }
             if (!RichTextLayout.field_m.ensureIndexLoaded(-15879)) {
@@ -54,10 +54,10 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             return 0;
           }
           if (nl.field_c == 0) {
-            if (!im.field_c.ensureIndexLoaded(-15879)) {
+            if (!ModalDialogUiState.field_c.ensureIndexLoaded(-15879)) {
               return 20;
             }
-            if (!im.field_c.tryLoadGroupByName(-8088, "commonui")) {
+            if (!ModalDialogUiState.field_c.tryLoadGroupByName(-8088, "commonui")) {
               return 40;
             }
             if (!RichTextLayout.field_m.ensureIndexLoaded(-15879)) {
@@ -75,10 +75,10 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             return 100;
           }
           if (GameCanvas.field_d == null) {
-            if (!im.field_c.ensureIndexLoaded(-15879)) {
+            if (!ModalDialogUiState.field_c.ensureIndexLoaded(-15879)) {
               return 43;
             }
-            if (!im.field_c.tryLoadGroupByName(-8088, "commonui")) {
+            if (!ModalDialogUiState.field_c.tryLoadGroupByName(-8088, "commonui")) {
               return 57;
             }
             if (!RichTextLayout.field_m.ensureIndexLoaded(-15879)) {
@@ -105,10 +105,10 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             return 29;
           }
         }
-        if (!im.field_c.ensureIndexLoaded(-15879)) {
+        if (!ModalDialogUiState.field_c.ensureIndexLoaded(-15879)) {
           return 43;
         }
-        if (!im.field_c.tryLoadGroupByName(-8088, "commonui")) {
+        if (!ModalDialogUiState.field_c.tryLoadGroupByName(-8088, "commonui")) {
           return 57;
         }
         if (!RichTextLayout.field_m.ensureIndexLoaded(-15879)) {
@@ -218,7 +218,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               ResourceArchive.showAccountCreationForm(62);
             }
           } else {
-            fa.a(5109);
+            RememberedLoginMethod.requestGuestLogin(5109);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

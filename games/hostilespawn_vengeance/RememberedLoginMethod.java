@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fa {
+final class RememberedLoginMethod {
     private String field_b;
     static int field_a;
     static RgbSprite field_e;
     static int field_c;
     static RgbSprite[] field_d;
 
-    final boolean a(int param0, String param1) {
+    final boolean matchesValue(int param0, String param1) {
         RuntimeException var3 = null;
         String var4 = null;
         boolean stackIn_3_0 = false;
@@ -19,7 +19,7 @@ final class fa {
         try {
           if (param0 != 0) {
             var4 = (String) null;
-            this.a(87, (String) null);
+            this.matchesValue(87, (String) null);
           }
           stackIn_3_0 = this.field_b.equals(param1);
           return stackIn_3_0;
@@ -37,7 +37,7 @@ final class fa {
         }
     }
 
-    final static int a(String[] args, int param1, int param2, BitmapFont param3, String param4) {
+    final static int wrapMenuText(String[] args, int param1, int param2, BitmapFont param3, String param4) {
         int var9 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -148,7 +148,7 @@ final class fa {
         throw new IllegalStateException();
     }
 
-    fa(String param0) {
+    RememberedLoginMethod(String param0) {
         try {
           this.field_b = param0;
         } catch (RuntimeException runtimeException) {
@@ -164,7 +164,7 @@ final class fa {
         field_e = null;
     }
 
-    final static void a(int param0) {
+    final static void requestGuestLogin(int param0) {
         String var2 = (String) null;
         DisplayMode.a(false, (String) null, "");
         if (param0 != 5109) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class km extends PanelTextWidgetRenderer {
+final class PasswordTextWidgetRenderer extends PanelTextWidgetRenderer {
     static RgbSprite[] field_y;
     static RgbSprite field_z;
     static RgbSprite[] field_A;
@@ -72,7 +72,7 @@ final class km extends PanelTextWidgetRenderer {
           var3.writeByte(param1 ^ -19780, param0.field_l);
           if (param1 != -19746) {
             var4 = (String) null;
-            km.a((String) null, true, -0.6628716588020325f, (byte) -73);
+            PasswordTextWidgetRenderer.a((String) null, true, -0.6628716588020325f, (byte) -73);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -102,14 +102,14 @@ final class km extends PanelTextWidgetRenderer {
     final static void a(String param0, boolean param1, float param2, byte param3) {
         try {
           if (null == QuickChatPhraseDefinition.field_t) {
-            QuickChatPhraseDefinition.field_t = new ProgressDialog(im.field_e, GameAppletShell.field_g);
-            im.field_e.showDialog(QuickChatPhraseDefinition.field_t, 98);
+            QuickChatPhraseDefinition.field_t = new ProgressDialog(ModalDialogUiState.field_e, GameAppletShell.field_g);
+            ModalDialogUiState.field_e.showDialog(QuickChatPhraseDefinition.field_t, 98);
           }
           QuickChatPhraseDefinition.field_t.setProgress(param2, param1, 127, param0);
           SoftwareRasterizer.clearRaster();
           if (param3 <= 122) {
             int[] var5 = (int[]) null;
-            km.a((byte) -37, 35, -17, (int[]) null, 25, -125, (byte) 42, 124, 121, 123, 63);
+            PasswordTextWidgetRenderer.a((byte) -37, 35, -17, (int[]) null, 25, -125, (byte) 42, 124, 121, 123, 63);
           }
           AmbientSoundLoop.drawModalDialogLayers((byte) 80, true);
         } catch (RuntimeException runtimeException) {
@@ -117,7 +117,7 @@ final class km extends PanelTextWidgetRenderer {
         }
     }
 
-    km(int param0) {
+    PasswordTextWidgetRenderer(int param0) {
         this(PendingScoreSubmission.field_s, param0);
     }
 
@@ -132,7 +132,7 @@ final class km extends PanelTextWidgetRenderer {
         try {
           if (param1 != 3) {
             var4 = (RgbSprite[]) null;
-            km.a(-66, -3, -19, (RgbSprite[]) null, -48, -1);
+            PasswordTextWidgetRenderer.a(-66, -3, -19, (RgbSprite[]) null, -48, -1);
           }
           stackIn_3_0 = ValidationStatusIcon.buildCharacterFilledString(param0.field_n.length(), 512, '*');
           return stackIn_3_0;
@@ -263,7 +263,7 @@ final class km extends PanelTextWidgetRenderer {
         }
     }
 
-    private km(BitmapFont param0, int param1) {
+    private PasswordTextWidgetRenderer(BitmapFont param0, int param1) {
         super(param0, param1);
     }
 

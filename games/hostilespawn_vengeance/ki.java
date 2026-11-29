@@ -34,8 +34,8 @@ final class ki {
         try {
           try {
             var9 = GameAppletShell.field_h.getGraphics();
-            if (vh.field_d == null) {
-              vh.field_d = new java.awt.Font("Helvetica", 1, 13);
+            if (NineSliceFrame.field_d == null) {
+              NineSliceFrame.field_d = new java.awt.Font("Helvetica", 1, 13);
             }
             if (param0) {
               var9.setColor(java.awt.Color.black);
@@ -55,7 +55,7 @@ final class ki {
               var10.setColor(java.awt.Color.black);
               var10.drawRect(1, 1, 301, 31);
               var10.fillRect(param1 * 3 + 2, 2, 300 - param1 * 3, 30);
-              var10.setFont(vh.field_d);
+              var10.setFont(NineSliceFrame.field_d);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param2, (-(6 * param2.length()) + 304) / 2, 22);
               var9.drawImage(MissionMusicFader.field_y, -152 + ByteArrayPoolSupport.field_h / 2, SpriteGeometry.field_s / 2 - 18, (java.awt.image.ImageObserver) null);
@@ -70,13 +70,13 @@ final class ki {
               var9.setColor(java.awt.Color.black);
               var9.drawRect(var7 + 1, 1 + var8, 301, 31);
               var9.fillRect(param1 * 3 + (var7 + 2), 2 + var8, -(3 * param1) + 300, 30);
-              var9.setFont(vh.field_d);
+              var9.setFont(NineSliceFrame.field_d);
               var9.setColor(java.awt.Color.white);
               var9.drawString(param2, (304 - param2.length() * 6) / 2 + var7, var8 + 22);
             }
             var6 = 50 % ((param4 + 62) / 50);
             if (IntrusiveNodeHashTable.field_e != null) {
-              var9.setFont(vh.field_d);
+              var9.setFont(NineSliceFrame.field_d);
               var9.setColor(java.awt.Color.white);
               var9.drawString(IntrusiveNodeHashTable.field_e, ByteArrayPoolSupport.field_h / 2 - IntrusiveNodeHashTable.field_e.length() * 6 / 2, SpriteGeometry.field_s / 2 - 26);
             }

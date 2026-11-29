@@ -14,7 +14,7 @@ final class ScoreLookupAndRoutefindingState {
         var4.field_l = param2;
         var4.field_h = new int[param3];
         ThemedButtonRenderer.field_B.addLast(var4, 103);
-        km.a(var4, param0 - 19874, param1);
+        PasswordTextWidgetRenderer.a(var4, param0 - 19874, param1);
         return var4;
     }
 

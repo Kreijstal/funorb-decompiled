@@ -186,9 +186,9 @@ final class PcmResampler {
                   if (var12 > 4) {
                     var12 = 4;
                   }
-                  if (null != aa.field_d &&
-                    var12 < aa.field_d.length) {
-                    aa.field_d[var12].a(true, 128, (int)var8.field_c, var10, var11);
+                  if (null != BitWidthAndAppletSessionSupport.field_d &&
+                    var12 < BitWidthAndAppletSessionSupport.field_d.length) {
+                    BitWidthAndAppletSessionSupport.field_d[var12].a(true, 128, (int)var8.field_c, var10, var11);
                   }
                 }
                 if (0 <= InfestStationMissionScript.field_v &&

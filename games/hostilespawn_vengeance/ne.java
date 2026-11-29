@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ne extends IntrusiveNode {
-    static vh field_j;
+    static NineSliceFrame field_j;
     int field_l;
     static int field_o;
     int field_h;
@@ -14,7 +14,7 @@ final class ne extends IntrusiveNode {
     static String field_p;
     int field_r;
 
-    final static RgbSprite[] a(int param0, ResourceArchive param1, int param2, int param3) {
+    final static RgbSprite[] loadRgbSpriteSheet(int param0, ResourceArchive param1, int param2, int param3) {
         RuntimeException var4 = null;
         RgbSprite[] stackIn_5_0 = null;
         RgbSprite[] stackIn_7_0 = null;
@@ -46,7 +46,7 @@ final class ne extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void drawAchievementIconStrip(int param0, int param1, int param2) {
         int var9 = 0;
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
@@ -97,7 +97,7 @@ final class ne extends IntrusiveNode {
             } else {
               VerticalScrollbar.field_Kb[var5].drawScaled(var6 - 6, var7 - 6, var8, var8);
             }
-            ValidationStatusWidget.field_Z.drawCentred(il.field_b[var5].toUpperCase(), var3_int, param1 - 8, 16776960, -1);
+            ValidationStatusWidget.field_Z.drawCentred(AchievementNamesAndMissionText.field_b[var5].toUpperCase(), var3_int, param1 - 8, 16776960, -1);
             ValidationStatusWidget.field_Z.drawParagraph(DualLinkNodeDeque.field_g[var5].toUpperCase(), var3_int - 130, param1 + 24, 260, 100, 16777215, -1, 1, 0, 12);
             return;
           }
@@ -109,7 +109,7 @@ final class ne extends IntrusiveNode {
         }
     }
 
-    final static RgbSprite a(RgbSprite param0, byte param1) {
+    final static RgbSprite copySpriteMirroredHorizontally(RgbSprite param0, byte param1) {
         ArgbSprite var2 = null;
         RuntimeException var2_ref = null;
         ArgbSprite var3 = null;
@@ -121,7 +121,7 @@ final class ne extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 > -4) {
-            field_j = (vh) null;
+            field_j = (NineSliceFrame) null;
           }
           if (!(param0 instanceof ArgbSprite)) {
             stackIn_5_0 = param0.copyMirroredHorizontally();

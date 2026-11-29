@@ -287,7 +287,7 @@ class EditableTextField extends InteractiveWidget {
           var2 = (String) null;
           EditableTextField.rewriteAppletUrlContext(false, (java.net.URL) null, (String) null, 120, (String) null);
         }
-        stackIn_7_0 = (fa.field_c >= 10) && (!DirectByteStorage.field_k) && (!ConnectionAndRoutefindingState.isGameConnectionEstablished(50));
+        stackIn_7_0 = (RememberedLoginMethod.field_c >= 10) && (!DirectByteStorage.field_k) && (!ConnectionAndRoutefindingState.isGameConnectionEstablished(50));
         return stackIn_7_0;
     }
 

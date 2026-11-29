@@ -293,7 +293,7 @@ final class BoundedRandomAccessFile {
               if (7 == ImageProducerRasterBuffer.field_k) {
                 ImageProducerRasterBuffer.field_k = 3;
               }
-              km.field_x = AsyncUrlDownload.field_g.readString(32);
+              PasswordTextWidgetRenderer.field_x = AsyncUrlDownload.field_g.readString(32);
               AlphaWidgetContainer.field_C = false;
               stackIn_90_0 = ImageProducerRasterBuffer.field_k;
               return stackIn_90_0;
@@ -301,9 +301,9 @@ final class BoundedRandomAccessFile {
             if (UiWidget.field_t == null) {
               if (AlphaWidgetContainer.field_C) {
                 if (m.a(true) <= 30000L) {
-                  km.field_x = IntrusiveDequeCursor.field_d;
+                  PasswordTextWidgetRenderer.field_x = IntrusiveDequeCursor.field_d;
                 } else {
-                  km.field_x = DropTargetWidgetContainer.field_H;
+                  PasswordTextWidgetRenderer.field_x = DropTargetWidgetContainer.field_H;
                 }
                 AlphaWidgetContainer.field_C = false;
                 stackIn_97_0 = 3;

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class AccountConnectionPhase {
-    static fa field_b;
+    static RememberedLoginMethod field_b;
     static RgbSprite field_c;
     static int[][] field_a;
 
@@ -27,7 +27,7 @@ final class AccountConnectionPhase {
           field_a = (int[][]) null;
           return;
         }
-        field_b = (fa) null;
+        field_b = (RememberedLoginMethod) null;
         field_b = null;
         field_c = null;
         field_a = (int[][]) null;
@@ -61,7 +61,7 @@ final class AccountConnectionPhase {
     }
 
     static {
-        field_b = new fa("email");
+        field_b = new RememberedLoginMethod("email");
         field_a = new int[][]{new int[]{25, 40, 45, 45, 95, 70, 35, 90, 90, 60}, new int[]{60, 120, 90, 100, 90, 205, 150, 150, 130, 180}};
     }
 }

@@ -6,7 +6,7 @@ final class wh {
     static RgbSprite field_e;
     static WorldObject[] field_b;
     static boolean field_f;
-    static fa field_c;
+    static RememberedLoginMethod field_c;
     static CoverageBitmapFont field_d;
 
     public static void clearStaticReferences(int param0) {
@@ -20,10 +20,10 @@ final class wh {
         field_c = null;
     }
 
-    final static void b(int param0) {
+    final static void drawFullscreenDialog(int param0) {
         int var1 = NetworkArchiveRequest.getFullscreenOverlayWidth(0);
         int var2 = LinkTextWidgetRenderer.getFullscreenOverlayHeight((byte) -1);
-        ne.field_j.a(var1 + (QuickChatPhraseArchive.field_a << 1), s.field_g - QuickChatPhraseArchive.field_g, var2 + (QuickChatPhraseArchive.field_g << 1), hg.field_f - QuickChatPhraseArchive.field_a, 5);
+        ne.field_j.drawFrame(var1 + (QuickChatPhraseArchive.field_a << 1), s.field_g - QuickChatPhraseArchive.field_g, var2 + (QuickChatPhraseArchive.field_g << 1), hg.field_f - QuickChatPhraseArchive.field_a, 5);
         DiskArchiveRequest.d((byte) -93);
         if (param0 <= 99) {
           field_e = (RgbSprite) null;
@@ -93,6 +93,6 @@ final class wh {
 
     static {
         field_a = "Unpacking music";
-        field_c = new fa("usename");
+        field_c = new RememberedLoginMethod("usename");
     }
 }

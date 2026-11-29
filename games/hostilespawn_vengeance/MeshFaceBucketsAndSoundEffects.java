@@ -95,7 +95,7 @@ final class MeshFaceBucketsAndSoundEffects {
             field_c = (PcmSample[]) null;
           }
           if (MissionSelectionAndResourceAccess.decodeSpriteSheetFromArchive(2884, param0, param3, param2)) {
-            return rf.a(-58);
+            return LabeledCheckboxRenderer.buildFirstDecodedRgbSprite(-58);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

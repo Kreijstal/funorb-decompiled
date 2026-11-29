@@ -31,7 +31,7 @@ final class MissionMusicFader extends AudioPresetFader {
         }
         IndexedSprite[] var1 = new IndexedSprite[AsyncUrlDownload.field_c];
         for (var2 = 0; AsyncUrlDownload.field_c > var2; var2++) {
-          var1[var2] = new IndexedSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[var2], LabeledWidgetContainer.field_O[var2], TextInputField.field_X[var2], ConfirmedEmailAvailabilityValidator.field_r[var2], StartupResourceLoadTracker.field_e[var2], WhirlpoolHasher.field_d);
+          var1[var2] = new IndexedSprite(RadialSelectorRenderer.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[var2], LabeledWidgetContainer.field_O[var2], TextInputField.field_X[var2], ConfirmedEmailAvailabilityValidator.field_r[var2], StartupResourceLoadTracker.field_e[var2], WhirlpoolHasher.field_d);
         }
         PendingByteArrayRead.clearSpriteDecodeStaging(113);
         return var1;

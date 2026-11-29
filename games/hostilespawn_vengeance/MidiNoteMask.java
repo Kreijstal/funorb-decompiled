@@ -12,7 +12,7 @@ final class MidiNoteMask extends IntrusiveNode {
         if (param0 >= -44) {
           field_k = (String) null;
         }
-        stackIn_6_0 = (fa.field_c >= 10) && (AxisScrollbar.field_Kb >= 13);
+        stackIn_6_0 = (RememberedLoginMethod.field_c >= 10) && (AxisScrollbar.field_Kb >= 13);
         return stackIn_6_0;
     }
 
@@ -214,7 +214,7 @@ final class MidiNoteMask extends IntrusiveNode {
           vg.field_e[incrementValue$9] = new MissionTextPrompt(ValidationStatusIcon.field_G, 1850, 1104, 200, 12, true);
           incrementValue$10 = var1;
           var1++;
-          vg.field_e[incrementValue$10] = new MissionTextPrompt(rf.field_q, 2210, 850, 160, 13, true);
+          vg.field_e[incrementValue$10] = new MissionTextPrompt(LabeledCheckboxRenderer.field_q, 2210, 850, 160, 13, true);
           incrementValue$11 = var1;
           var1++;
           vg.field_e[incrementValue$11] = new MissionTextPrompt(PendingServerRequest.field_k, 2210, 850, 160, 14, true);

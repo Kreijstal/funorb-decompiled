@@ -21,7 +21,7 @@ final class LockdownMissionScript extends MissionScript {
         if (StatefulWidgetRenderer.field_t == 10) {
           return QuickChatPhraseArchive.field_f;
         }
-        return aa.field_c;
+        return BitWidthAndAppletSessionSupport.field_c;
     }
 
     final static void a(WorldObject param0, int param1, int[] param2, boolean param3) {
@@ -396,7 +396,7 @@ final class LockdownMissionScript extends MissionScript {
           for (var6 = 0; var6 < var3; var6++) {
             var5[var6] = WhirlpoolHasher.field_d[PcmOutputWorker.bitwiseAnd((int) var4[var6], 255)];
           }
-          var1[var2] = new RgbSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[var2], LabeledWidgetContainer.field_O[var2], TextInputField.field_X[var2], ConfirmedEmailAvailabilityValidator.field_r[var2], var5);
+          var1[var2] = new RgbSprite(RadialSelectorRenderer.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[var2], LabeledWidgetContainer.field_O[var2], TextInputField.field_X[var2], ConfirmedEmailAvailabilityValidator.field_r[var2], var5);
         }
         if (param0 != 14) {
           field_d = true;

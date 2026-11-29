@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class im {
+final class ModalDialogUiState {
     static String field_b;
     static RgbSprite[] field_a;
     static ModalDialogHost field_e;
@@ -19,7 +19,7 @@ final class im {
         field_e = null;
         field_d = null;
         if (param0 != -14986) {
-          im.clearStaticReferences(-24);
+          ModalDialogUiState.clearStaticReferences(-24);
         }
     }
 

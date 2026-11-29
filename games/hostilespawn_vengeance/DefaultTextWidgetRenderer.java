@@ -410,7 +410,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             ImageProducerRasterBuffer.field_q = KeyboardInput.createFullscreenCanvas(640, (byte) -114, GamePacketDiagnostics.field_b, 0, 480, 0);
           }
           if (ImageProducerRasterBuffer.field_q != null) {
-            ea.attachCanvasInputListeners(ImageProducerRasterBuffer.field_q, 0);
+            CanvasInputAndScoreSubmissionSupport.attachCanvasInputListeners(ImageProducerRasterBuffer.field_q, 0);
             var2 = 2;
           } else {
             var2 = 3;

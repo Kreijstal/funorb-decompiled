@@ -71,11 +71,11 @@ final class ByteArrayPoolSupport {
         }
         if (param1 == 100 &&
           RichTextLayout.field_i > 0) {
-          fieldTemp$4 = rf.field_i;
+          fieldTemp$4 = LabeledCheckboxRenderer.field_i;
           fieldTemp$5 = RichTextLayout.field_i - 1;
           RichTextLayout.field_i = RichTextLayout.field_i - 1;
           var2_ref_byte__ = fieldTemp$4[fieldTemp$5];
-          rf.field_i[RichTextLayout.field_i] = null;
+          LabeledCheckboxRenderer.field_i[RichTextLayout.field_i] = null;
           return var2_ref_byte__;
         }
         if (param1 == 5000 &&

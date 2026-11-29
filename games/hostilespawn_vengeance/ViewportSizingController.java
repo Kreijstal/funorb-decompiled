@@ -254,10 +254,10 @@ final class ViewportSizingController {
                   (!(param1 + 24 < j.field_c)) &&
                   (!(CachedArchiveSource.field_m > 24 + param4))) {
                   if (var10.field_h >= 0 &&
-                    var10.field_h < rf.field_s.length) {
-                    LogoMesh.field_I = rf.field_s[var10.field_h];
+                    var10.field_h < LabeledCheckboxRenderer.field_s.length) {
+                    LogoMesh.field_I = LabeledCheckboxRenderer.field_s[var10.field_h];
                   } else {
-                    LogoMesh.field_I = rf.field_s[0];
+                    LogoMesh.field_I = LabeledCheckboxRenderer.field_s[0];
                   }
                   SpriteBase.field_d = 8 + param4;
                   lh.field_a = param1;

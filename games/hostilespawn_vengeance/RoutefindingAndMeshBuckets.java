@@ -89,8 +89,8 @@ final class RoutefindingAndMeshBuckets {
                                     /* Inlined CFG state: 5. */
                                     {
                                         ik.field_b = true;
-                                        fieldTemp$0 = aa.field_f + 1;
-                                        aa.field_f = aa.field_f + 1;
+                                        fieldTemp$0 = BitWidthAndAppletSessionSupport.field_f + 1;
+                                        BitWidthAndAppletSessionSupport.field_f = BitWidthAndAppletSessionSupport.field_f + 1;
                                         if (fieldTemp$0 >= 10) {
                                             statePc = 10;
                                         } else {
@@ -137,7 +137,7 @@ final class RoutefindingAndMeshBuckets {
                 }
                 case 10: {
                     try {
-                        aa.field_f = 0;
+                        BitWidthAndAppletSessionSupport.field_f = 0;
                         var1_int = AccountSessionSnapshot.field_a.field_d;
                         var2 = AccountSessionSnapshot.field_a.field_a;
                         var3 = AccountSessionSnapshot.field_a.field_n;

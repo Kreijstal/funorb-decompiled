@@ -168,7 +168,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
         EmailFormatValidator.field_r = true;
         MidiPcmStream.openAccountLoginForm(false, -23960);
-        fa.field_c = param0;
+        RememberedLoginMethod.field_c = param0;
     }
 
     final static boolean a(int param0, int param1) {

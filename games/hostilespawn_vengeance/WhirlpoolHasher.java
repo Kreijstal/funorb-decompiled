@@ -9,7 +9,7 @@ final class WhirlpoolHasher {
     private long[] field_k;
     private int field_b;
     private long[] field_h;
-    static je field_j;
+    static DisplayModeEnumerator field_j;
     private byte[] field_a;
     private long[] field_g;
     private long[] field_c;
@@ -329,6 +329,6 @@ final class WhirlpoolHasher {
     }
 
     static {
-        field_j = new je();
+        field_j = new DisplayModeEnumerator();
     }
 }

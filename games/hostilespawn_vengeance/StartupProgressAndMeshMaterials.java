@@ -101,7 +101,7 @@ final class StartupProgressAndMeshMaterials {
           var4 = new LogoMeshMaterial[var3];
           for (var5 = 0; var5 < var3; var5++) {
             if (!PacketBuffer.readBooleanBit((byte) 124, param1)) {
-              var6 = param1.readBits(aa.a(4, var5 - 1), true);
+              var6 = param1.readBits(BitWidthAndAppletSessionSupport.getIntegerBitWidth(4, var5 - 1), true);
               var4[var5] = var4[var6];
             } else {
               var6_ref_u = new LogoMeshMaterial();

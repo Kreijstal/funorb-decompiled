@@ -38,8 +38,8 @@ final class ReflectionCheckRequest extends IntrusiveNode {
           if (DropTargetWidgetContainer.field_I != MembershipExpansionPanel.field_q) {
             return false;
           }
-          var8 = new AccountCreationResultPanel(im.field_e, param0);
-          im.field_e.showDialog(var8, param5 ^ -8686);
+          var8 = new AccountCreationResultPanel(ModalDialogUiState.field_e, param0);
+          ModalDialogUiState.field_e.showDialog(var8, param5 ^ -8686);
           if (SingleChildWidgetContainer.i(-1)) {
             var8.showAccountCreationConnectionFailure(-104);
             return true;

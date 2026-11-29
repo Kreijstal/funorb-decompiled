@@ -50,7 +50,7 @@ final class MissionTextPrompt {
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          ea.detachKeyboardListeners(1, (java.awt.Component) ((Object) param1));
+          CanvasInputAndScoreSubmissionSupport.detachKeyboardListeners(1, (java.awt.Component) ((Object) param1));
           var2_int = 111 / ((param0 + 52) / 39);
           RegistrationAgreementPane.detachMouseListeners((java.awt.Component) ((Object) param1), -100);
           if (null == TickedSliderRenderer.field_b) {

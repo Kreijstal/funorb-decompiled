@@ -28,7 +28,7 @@ final class EntityMovementAndScoreRequests extends IntrusiveNode {
           String var5Lifetime3;
           String var5Lifetime4;
           try {
-            vh.field_c = param0;
+            NineSliceFrame.field_c = param0;
             try {
               var3 = param1.getParameter("cookieprefix");
               var5 = var3;
@@ -75,16 +75,16 @@ final class EntityMovementAndScoreRequests extends IntrusiveNode {
         }
     }
 
-    final static fa readRememberedLoginMethod(java.applet.Applet param0, byte param1) {
+    final static RememberedLoginMethod readRememberedLoginMethod(java.applet.Applet param0, byte param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
-        fa[] var3 = null;
+        RememberedLoginMethod[] var3 = null;
         int var4 = 0;
-        fa var5 = null;
+        RememberedLoginMethod var5 = null;
         int var6 = 0;
-        fa stackIn_3_0 = null;
-        fa stackIn_10_0 = null;
-        fa stackIn_13_0 = null;
+        RememberedLoginMethod stackIn_3_0 = null;
+        RememberedLoginMethod stackIn_10_0 = null;
+        RememberedLoginMethod stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -107,7 +107,7 @@ final class EntityMovementAndScoreRequests extends IntrusiveNode {
               return stackIn_13_0;
             }
             var5 = var3[var4];
-            if (!var5.a(0, var2)) {
+            if (!var5.matchesValue(0, var2)) {
               var4++;
               continue;
             }
@@ -139,7 +139,7 @@ final class EntityMovementAndScoreRequests extends IntrusiveNode {
         try {
           var4 = (PendingScoreSubmission) (ib.field_a.beginForward(-48));
           while (var4 != null) {
-            ea.writeHighscoreSubmission(var4, param1, 70);
+            CanvasInputAndScoreSubmissionSupport.writeHighscoreSubmission(var4, param1, 70);
             var4 = (PendingScoreSubmission) (ib.field_a.nextForward(12684));
           }
           if (param0 != -21) {

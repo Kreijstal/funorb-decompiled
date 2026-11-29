@@ -1100,7 +1100,7 @@ final class DelayedPacket extends IntrusiveNode {
             DelayedPacket.a(36, -95, (GridPoint) null, true, (SubtilePosition) null, (GridPoint) null, 63, -21, false, (WorldEntity) null, -5, 22, 60, 105, 79, 88, (GridPoint) null);
           }
           var5 = param0.getFileIdByName(var4_int, param3, -1);
-          stackIn_3_0 = ne.a(44, param0, var5, var4_int);
+          stackIn_3_0 = ne.loadRgbSpriteSheet(44, param0, var5, var4_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

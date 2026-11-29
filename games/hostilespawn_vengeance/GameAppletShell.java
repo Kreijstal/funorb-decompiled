@@ -210,7 +210,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             SectorCacheStore.field_d = IntHashTable.field_e;
             IntHashTable.field_e = param0;
             LogoMesh.field_o = StartupLogoAndProgressDisplay.field_d;
-            HudTextAndScoreLookupSupport.field_a = rf.field_o;
+            HudTextAndScoreLookupSupport.field_a = LabeledCheckboxRenderer.field_o;
             HuffmanDecoder.field_b = LockdownMissionScript.field_l;
             StartupLogoAndProgressDisplay.field_d = 0;
             ProxySocketFactory.field_m = cg.field_d;
@@ -514,7 +514,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         }
     }
 
-    final static void configureSessionSelectionUi(BitmapFont param0, int param1, BitmapFont param2, vh param3, int param4, int param5, vh param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, vh param16, int param17, int param18, int param19, int param20) {
+    final static void configureSessionSelectionUi(BitmapFont param0, int param1, BitmapFont param2, NineSliceFrame param3, int param4, int param5, NineSliceFrame param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, NineSliceFrame param16, int param17, int param18, int param19, int param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -780,7 +780,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 InteractiveWidget.recordMaximumHeapMegabytes(1048576);
                 this.b(-54);
-                TormentMissionScript.field_n = rf.a(ByteArrayPoolSupport.field_h, (java.awt.Component) ((Object) field_h), SpriteGeometry.field_s, false);
+                TormentMissionScript.field_n = LabeledCheckboxRenderer.createAwtRasterBuffer(ByteArrayPoolSupport.field_h, (java.awt.Component) ((Object) field_h), SpriteGeometry.field_s, false);
                 this.initializeGame(-4323);
                 InvasionMissionScript.field_v = BridgeMissionScript.createNanoFrameTimer(false);
                 do {

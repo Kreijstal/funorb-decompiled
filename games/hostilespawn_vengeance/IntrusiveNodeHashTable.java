@@ -30,16 +30,16 @@ final class IntrusiveNodeHashTable implements Iterable {
         var5 = HostileSpawn.field_I ? 1 : 0;
         try {
           for (var2_int = 0; 3 > var2_int; var2_int++) {
-            ra.field_i[var2_int] = 0;
+            RadialSelectorRenderer.field_i[var2_int] = 0;
           }
           for (var2_intLifetime1 = 0; TrackedSoundNode.field_i > var2_intLifetime1; var2_intLifetime1++) {
             if (param0.field_f == DraggableWidgetContainer.field_J[var2_intLifetime1].field_f) {
               dupTemp$3 = DraggableWidgetContainer.field_J[var2_intLifetime1].getRetentionPriority(false);
-              ra.field_i[dupTemp$3] = ra.field_i[dupTemp$3] + 1;
+              RadialSelectorRenderer.field_i[dupTemp$3] = RadialSelectorRenderer.field_i[dupTemp$3] + 1;
             }
           }
           dupTemp$0 = param0.getRetentionPriority(param1);
-          ra.field_i[dupTemp$0] = ra.field_i[dupTemp$0] + 1;
+          RadialSelectorRenderer.field_i[dupTemp$0] = RadialSelectorRenderer.field_i[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           if (param1) {
             IntrusiveNodeHashTable.b(-18);
@@ -48,8 +48,8 @@ final class IntrusiveNodeHashTable implements Iterable {
             boolean decompiledFrameRemainder0 = true;
             if (DraggableWidgetContainer.field_J[var3].field_f == param0.field_f) {
               var4 = DraggableWidgetContainer.field_J[var3].getRetentionPriority(false);
-              if (ra.field_i[var4] > PendingByteArrayRead.field_n) {
-                ra.field_i[var4] = ra.field_i[var4] - 1;
+              if (RadialSelectorRenderer.field_i[var4] > PendingByteArrayRead.field_n) {
+                RadialSelectorRenderer.field_i[var4] = RadialSelectorRenderer.field_i[var4] - 1;
                 decompiledFrameRemainder0 = false;
               }
             }
@@ -104,7 +104,7 @@ final class IntrusiveNodeHashTable implements Iterable {
         }
         String var1 = BufferedRandomAccessFile.b(-104);
         ib.field_e = new LoginPanel(var1, (String) null, true, false, false);
-        im.field_e.showDialog(ThemedButtonRenderer.field_s, 86);
+        ModalDialogUiState.field_e.showDialog(ThemedButtonRenderer.field_s, 86);
         ThemedButtonRenderer.field_s.replaceContent(ib.field_e, (byte) 110);
         ThemedButtonRenderer.field_s.finishResize(param0 ^ -108);
     }

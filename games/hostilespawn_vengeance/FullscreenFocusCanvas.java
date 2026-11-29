@@ -99,14 +99,14 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         if (!param1) {
           MidiPcmStream.field_r = MidiPcmStream.field_r + param0;
           TrackedSoundNode.field_k = TrackedSoundNode.field_k - param0;
-          if (0 >= rf.field_f) {
+          if (0 >= LabeledCheckboxRenderer.field_f) {
           }
           return;
         }
         FullscreenFocusCanvas.clearStaticReferences((byte) -119);
         MidiPcmStream.field_r = MidiPcmStream.field_r + param0;
         TrackedSoundNode.field_k = TrackedSoundNode.field_k - param0;
-        if (0 >= rf.field_f) {
+        if (0 >= LabeledCheckboxRenderer.field_f) {
         }
     }
 

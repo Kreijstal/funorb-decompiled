@@ -62,7 +62,7 @@ final class m extends IntrusiveNode {
             DualLinkNodeHashTable.field_c = param3;
             SubtilePosition.field_c = param0;
             MissionSelectionAndResourceAccess.field_b = param5;
-            ea.field_c = param6;
+            CanvasInputAndScoreSubmissionSupport.field_c = param6;
             ArchiveIndex.field_g = param13;
             PanelTextWidgetRenderer.field_u = param1;
             if (PendingByteArrayRead.field_k.field_q != null) {

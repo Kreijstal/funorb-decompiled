@@ -206,12 +206,12 @@ final class lb {
             AsyncUrlDownload.field_g.field_i = 0;
             if (var9Lifetime1 >= 100 &&
               105 >= var9Lifetime1) {
-              ea.field_a = new String[var9Lifetime1 - 100];
+              CanvasInputAndScoreSubmissionSupport.field_a = new String[var9Lifetime1 - 100];
               HuffmanDecoder.field_a = StartupProgressAndMeshMaterials.field_b;
             } else {
               if (var9Lifetime1 == 248) {
                 RichTextWidget.setAppletStartupMarker(BufferedRandomAccessFile.getActiveApplet(-1), 0);
-                km.field_x = ArchiveSourceManager.field_g;
+                PasswordTextWidgetRenderer.field_x = ArchiveSourceManager.field_g;
                 MenuWidget.closeGameConnection((byte) 119);
                 AlphaWidgetContainer.field_C = false;
                 stackIn_36_0 = var9Lifetime1;
@@ -234,9 +234,9 @@ final class lb {
               var10Lifetime1 = AsyncUrlDownload.field_g.readUnsignedShort(8);
               AsyncUrlDownload.field_g.field_i = 0;
               if (GameMenuController.readPendingGameSocketBytes((byte) 33, var10Lifetime1)) {
-                var11 = ea.field_a.length;
+                var11 = CanvasInputAndScoreSubmissionSupport.field_a.length;
                 for (var12 = 0; var12 < var11; var12++) {
-                  ea.field_a[var12] = AsyncUrlDownload.field_g.readCircumfixedString(-31298);
+                  CanvasInputAndScoreSubmissionSupport.field_a[var12] = AsyncUrlDownload.field_g.readCircumfixedString(-31298);
                 }
                 MenuWidget.closeGameConnection((byte) 98);
                 AlphaWidgetContainer.field_C = false;
@@ -253,7 +253,7 @@ final class lb {
                 ResourceArchive.writeSettingsCookie((byte) 98, BufferedRandomAccessFile.getActiveApplet(-1), var9_ref_String);
               }
             } else {
-              km.field_x = AsyncUrlDownload.field_g.readString(32);
+              PasswordTextWidgetRenderer.field_x = AsyncUrlDownload.field_g.readString(32);
             }
             MenuWidget.closeGameConnection((byte) 84);
             AlphaWidgetContainer.field_C = false;
@@ -263,9 +263,9 @@ final class lb {
           if (null == UiWidget.field_t) {
             if (AlphaWidgetContainer.field_C) {
               if (m.a(true) <= 30000L) {
-                km.field_x = IntrusiveDequeCursor.field_d;
+                PasswordTextWidgetRenderer.field_x = IntrusiveDequeCursor.field_d;
               } else {
-                km.field_x = DropTargetWidgetContainer.field_H;
+                PasswordTextWidgetRenderer.field_x = DropTargetWidgetContainer.field_H;
               }
               AlphaWidgetContainer.field_C = false;
               stackIn_65_0 = 249;

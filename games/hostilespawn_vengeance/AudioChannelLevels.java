@@ -23,7 +23,7 @@ final class AudioChannelLevels {
           if (DirectByteStorage.field_k) {
             EmailFormatValidator.field_r = true;
             MidiPcmStream.openAccountLoginForm(true, -23960);
-            fa.field_c = 0;
+            RememberedLoginMethod.field_c = 0;
             return;
           }
           throw new IllegalStateException();
@@ -31,7 +31,7 @@ final class AudioChannelLevels {
         if (DirectByteStorage.field_k) {
           EmailFormatValidator.field_r = true;
           MidiPcmStream.openAccountLoginForm(true, -23960);
-          fa.field_c = 0;
+          RememberedLoginMethod.field_c = 0;
           return;
         }
         throw new IllegalStateException();

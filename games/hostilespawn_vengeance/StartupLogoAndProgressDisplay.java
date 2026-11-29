@@ -9,20 +9,20 @@ final class StartupLogoAndProgressDisplay {
     static volatile int field_d;
 
     final static void showProgressOverlay(byte param0) {
-        im.field_e.closeAllDialogs((byte) 32);
+        ModalDialogUiState.field_e.closeAllDialogs((byte) 32);
         if (param0 < -83) {
           if (QuickChatPhraseDefinition.field_t == null) {
-            QuickChatPhraseDefinition.field_t = new ProgressDialog(im.field_e, GameAppletShell.field_g);
+            QuickChatPhraseDefinition.field_t = new ProgressDialog(ModalDialogUiState.field_e, GameAppletShell.field_g);
           }
-          im.field_e.showDialog(QuickChatPhraseDefinition.field_t, 108);
+          ModalDialogUiState.field_e.showDialog(QuickChatPhraseDefinition.field_t, 108);
           return;
         }
         java.awt.Component var2 = (java.awt.Component) null;
         StartupLogoAndProgressDisplay.attachMouseListeners((java.awt.Component) null, (byte) 101);
         if (QuickChatPhraseDefinition.field_t == null) {
-          QuickChatPhraseDefinition.field_t = new ProgressDialog(im.field_e, GameAppletShell.field_g);
+          QuickChatPhraseDefinition.field_t = new ProgressDialog(ModalDialogUiState.field_e, GameAppletShell.field_g);
         }
-        im.field_e.showDialog(QuickChatPhraseDefinition.field_t, 108);
+        ModalDialogUiState.field_e.showDialog(QuickChatPhraseDefinition.field_t, 108);
     }
 
     final static void drawStartupLogoAnimation(byte param0, int param1, int param2) {
@@ -56,14 +56,14 @@ final class StartupLogoAndProgressDisplay {
         if (StartupAudioAndSamplePlayback.field_e > 200) {
           var5 = (-StartupAudioAndSamplePlayback.field_e + 250 << 8) / 50;
         }
-        RasterAndKeyboardOperations.pushSpriteRaster(il.field_f, -120);
+        RasterAndKeyboardOperations.pushSpriteRaster(AchievementNamesAndMissionText.field_f, -120);
         RasterProjectionViewport.useRasterClip();
         SoftwareRasterizer.clearRaster();
         StartupLogoMeshRenderer.drawStartupLogoMeshes(-45);
         if (var5 >= 256) {
           RasterAndMixerState.popRasterState(false);
           if (150 > StartupAudioAndSamplePlayback.field_e) {
-            il.field_f.drawHalfSize(var3, var4);
+            AchievementNamesAndMissionText.field_f.drawHalfSize(var3, var4);
           } else {
             NightmareMissionScript.field_C.drawWithOpacity(var3 + 15, 10 + var4, var5);
           }
@@ -127,7 +127,7 @@ final class StartupLogoAndProgressDisplay {
           }
           return;
         }
-        il.field_f.drawHalfSize(var3, var4);
+        AchievementNamesAndMissionText.field_f.drawHalfSize(var3, var4);
         var6Lifetime2 = StartupAudioAndSamplePlayback.field_e - 125;
         if (var6Lifetime2 <= 0) {
           if (param0 != 11) {

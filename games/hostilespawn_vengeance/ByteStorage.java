@@ -260,9 +260,9 @@ abstract class ByteStorage {
             var4 = var3;
             var4 = var3;
           }
-          if (vh.field_c != null &&
-            !vh.field_c.equals(param0.getParameter("session"))) {
-            var4 = vh.field_c;
+          if (NineSliceFrame.field_c != null &&
+            !NineSliceFrame.field_c.equals(param0.getParameter("session"))) {
+            var4 = NineSliceFrame.field_c;
           }
           if (param1) {
             stackIn_11_0 = EditableTextField.rewriteAppletUrlContext(true, param2, (String) (var3), -1, (String) (var4));

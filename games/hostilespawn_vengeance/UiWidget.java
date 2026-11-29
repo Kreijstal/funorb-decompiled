@@ -48,7 +48,7 @@ class UiWidget extends IntrusiveNode {
           regionExit1: {
             var17 = StartupResourceLoadTracker.field_e[0];
             if (EntityMovementAndScoreRequests.field_k[0]) {
-              var16 = vh.field_a[0];
+              var16 = NineSliceFrame.field_a[0];
               var5_ref_int__ = new int[var1];
               var6 = 0;
               while (var6 < var1) {
@@ -59,7 +59,7 @@ class UiWidget extends IntrusiveNode {
                 }
                 break;
               }
-              var3 = new ArgbSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var5_ref_int__);
+              var3 = new ArgbSprite(RadialSelectorRenderer.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var5_ref_int__);
               if (var7 == 0) {
                 break regionExit1;
               }
@@ -74,14 +74,14 @@ class UiWidget extends IntrusiveNode {
               }
               break;
             }
-            var3 = new RgbSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var9);
+            var3 = new RgbSprite(RadialSelectorRenderer.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var9);
           }
         } else {
           regionExit2: {
             field_k = 78;
             var15 = StartupResourceLoadTracker.field_e[0];
             if (EntityMovementAndScoreRequests.field_k[0]) {
-              var14 = vh.field_a[0];
+              var14 = NineSliceFrame.field_a[0];
               var5_ref_int__ = new int[var1];
               var6 = 0;
               while (var6 < var1) {
@@ -92,7 +92,7 @@ class UiWidget extends IntrusiveNode {
                 }
                 break;
               }
-              var3 = new ArgbSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var5_ref_int__);
+              var3 = new ArgbSprite(RadialSelectorRenderer.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var5_ref_int__);
               if (var7 == 0) {
                 break regionExit2;
               }
@@ -107,7 +107,7 @@ class UiWidget extends IntrusiveNode {
               }
               break;
             }
-            var3 = new RgbSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var9);
+            var3 = new RgbSprite(RadialSelectorRenderer.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var9);
           }
         }
         PendingByteArrayRead.clearSpriteDecodeStaging(121);

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class StartupAudioAndSamplePlayback {
-    static vh field_c;
+    static NineSliceFrame field_c;
     static ResourceArchive field_a;
     static String field_b;
     static int field_e;

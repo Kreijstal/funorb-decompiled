@@ -354,7 +354,7 @@ final class HostileRevenantMissionScript extends MissionScript {
         } else {
           this.field_d = null;
         }
-        this.field_m = new MissionTextPrompt(je.field_b, 24 * this.field_k.field_e, 24 + this.field_k.field_g * 24);
+        this.field_m = new MissionTextPrompt(DisplayModeEnumerator.field_b, 24 * this.field_k.field_e, 24 + this.field_k.field_g * 24);
         CrossfadingMidiPcmStream.selectObjectiveWaypoint(3, 1);
         this.field_g = -1;
         this.field_s = false;

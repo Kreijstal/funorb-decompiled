@@ -21,14 +21,14 @@ final class PendingAchievementScoreLookup extends IntrusiveNode {
         field_n = null;
     }
 
-    final static boolean c(int param0) {
+    final static boolean hasPendingEmailAvailabilityRequest(int param0) {
         if (param0 != 8) {
           return false;
         }
         return !KerrusDebriefAndSceneryResources.field_a.isComplete((byte) -102) ? true : false;
     }
 
-    final static void a(int param0, RgbSprite[] param1, boolean param2, int param3, int param4, int param5) {
+    final static void drawNineSliceFrame(int param0, RgbSprite[] param1, boolean param2, int param3, int param4, int param5) {
         int var21 = 0;
         int stackIn_9_0 = 0;
         int stackIn_12_0 = 0;
@@ -202,14 +202,14 @@ final class PendingAchievementScoreLookup extends IntrusiveNode {
         this.field_m = param0;
     }
 
-    final static void a(int param0, int param1, PacketBuffer param2, int param3, int param4) {
+    final static void writeProtocolHandshakeHeader(int param0, int param1, PacketBuffer param2, int param3, int param4) {
         try {
           param2.writeByte(param4 - 4023, 12);
           param2.writeShort((byte) -113, 17);
           param2.writeShort((byte) -110, param0);
           if (param4 != 4122) {
             RgbSprite[] var6 = (RgbSprite[]) null;
-            PendingAchievementScoreLookup.a(84, (RgbSprite[]) null, false, 109, 3, -79);
+            PendingAchievementScoreLookup.drawNineSliceFrame(84, (RgbSprite[]) null, false, 109, 3, -79);
           }
           param2.writeShort((byte) -128, param1);
           param2.writeByte(122, param3);

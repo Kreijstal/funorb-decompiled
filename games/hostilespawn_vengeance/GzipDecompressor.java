@@ -73,7 +73,7 @@ final class GzipDecompressor {
 
     final static void releaseStartupProgressGraphics(int param0) {
         MissionMusicFader.field_y = null;
-        vh.field_d = null;
+        NineSliceFrame.field_d = null;
         if (param0 != 1) {
           field_c = (boolean[]) null;
         }

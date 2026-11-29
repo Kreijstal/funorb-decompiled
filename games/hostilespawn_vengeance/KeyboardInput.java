@@ -174,10 +174,10 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         int var1_intLifetime1;
         var2 = HostileSpawn.field_I ? 1 : 0;
         try {
-          im.field_e.processPointerInput(PendingIntegerArrayRequest.field_n, 8799, true, mf.field_b);
-          im.field_e.advanceDialogs((byte) 114);
+          ModalDialogUiState.field_e.processPointerInput(PendingIntegerArrayRequest.field_n, 8799, true, mf.field_b);
+          ModalDialogUiState.field_e.advanceDialogs((byte) 114);
           while (AlphaWidgetContainer.e((byte) -79)) {
-            im.field_e.processKeyInput(InfestStationMissionScript.field_e, SpriteBase.field_e, 80);
+            ModalDialogUiState.field_e.processKeyInput(InfestStationMissionScript.field_e, SpriteBase.field_e, 80);
           }
           if (WeightedObjectCache.field_a != -1) {
             var1_int = WeightedObjectCache.field_a;

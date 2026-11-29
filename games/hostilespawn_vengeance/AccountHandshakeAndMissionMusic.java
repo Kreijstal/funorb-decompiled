@@ -75,7 +75,7 @@ final class AccountHandshakeAndMissionMusic {
             if (TextLayout.field_e == 2) {
               MenuSelectionInput.field_g = new BufferedSocket((java.net.Socket) (PasswordValidator.field_o.result), AccountServiceResult.field_k);
               var2 = new PacketBuffer(13);
-              PendingAchievementScoreLookup.a(ProxyAuthenticationRequiredException.field_c, TextHotspotBounds.field_s, var2, ByteStorage.field_a, 4122);
+              PendingAchievementScoreLookup.writeProtocolHandshakeHeader(ProxyAuthenticationRequiredException.field_c, TextHotspotBounds.field_s, var2, ByteStorage.field_a, 4122);
               var2.writeByte(87, 15);
               var2.writeInt(ik.field_a, 25251);
               MenuSelectionInput.field_g.queueWrite(13, var2.field_n, (byte) -70, 0);

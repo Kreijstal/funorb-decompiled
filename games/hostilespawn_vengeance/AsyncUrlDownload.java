@@ -199,7 +199,7 @@ final class AsyncUrlDownload implements Runnable {
         LogoMeshMaterial.field_f[0] = NanoFrameTimer.field_l;
         LogoMeshMaterial.field_f[2] = NanoFrameTimer.field_h;
         LogoMeshMaterial.field_f[6] = ArchiveNetworkClient.field_o;
-        LogoMeshMaterial.field_f[3] = il.field_d;
+        LogoMeshMaterial.field_f[3] = AchievementNamesAndMissionText.field_d;
         LogoMeshMaterial.field_f[7] = FullscreenStatusDialog.field_bb;
         LogoMeshMaterial.field_f[15] = IntrusiveNodeHashTable.field_d;
         LogoMeshMaterial.field_f[13] = ArchiveIndex.field_s;
@@ -214,7 +214,7 @@ final class AsyncUrlDownload implements Runnable {
         }
         LogoMeshMaterial.field_f[17] = DualLinkDeque.field_d;
         LogoMeshMaterial.field_f[32] = CheckboxWidgetRenderer.field_c;
-        LogoMeshMaterial.field_f[22] = il.field_d;
+        LogoMeshMaterial.field_f[22] = AchievementNamesAndMissionText.field_d;
         LogoMeshMaterial.field_f[26] = FullscreenNoticeType.field_e;
         LogoMeshMaterial.field_f[25] = TickCounterAndSoundEffects.field_b;
         LogoMeshMaterial.field_f[33] = AccountSessionSnapshot.field_h;

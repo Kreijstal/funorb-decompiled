@@ -124,7 +124,7 @@ final class SubtilePosition {
           }
           var5 = (PendingScoreLookup) (ThemedButtonRenderer.field_B.beginForward(-47));
           while (var5 != null) {
-            km.a(var5, -19746, param1);
+            PasswordTextWidgetRenderer.a(var5, -19746, param1);
             var5 = (PendingScoreLookup) (ThemedButtonRenderer.field_B.nextForward(12684));
           }
           return;

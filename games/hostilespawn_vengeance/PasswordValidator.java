@@ -61,7 +61,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_23_0 = MeshFaceBucketsAndSoundEffects.field_e;
             return stackIn_23_0;
           }
-          if (vh.a(var7, 29360, var6)) {
+          if (NineSliceFrame.containsTextOrReverseIgnoringUnderscores(var7, 29360, var6)) {
             stackIn_26_0 = StartupLogoAndProgressDisplay.field_c;
             return stackIn_26_0;
           }

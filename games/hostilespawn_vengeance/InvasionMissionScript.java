@@ -406,7 +406,7 @@ final class InvasionMissionScript extends MissionScript {
         this.field_n = -1;
         this.field_m = 0;
         this.field_o = new MissionTextPrompt(CrossfadingMidiPcmStream.field_E, 0, 0, 200);
-        this.field_r = new MissionTextPrompt(ea.field_b, param0, 0, 200);
+        this.field_r = new MissionTextPrompt(CanvasInputAndScoreSubmissionSupport.field_b, param0, 0, 200);
         this.field_l = false;
         CrossfadingMidiPcmStream.selectObjectiveWaypoint(15, 1);
         LabeledWidgetContainer.field_E.setCoordinates(-1, 8360, -1);

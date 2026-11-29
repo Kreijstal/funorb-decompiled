@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vh {
+final class NineSliceFrame {
     private RgbSprite[] field_b;
     static java.awt.Font field_d;
     static byte[][] field_a;
@@ -169,14 +169,14 @@ final class vh {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
-        PendingAchievementScoreLookup.a(param0, this.field_b, false, param2, param1, param3);
+    final void drawFrame(int param0, int param1, int param2, int param3, int param4) {
+        PendingAchievementScoreLookup.drawNineSliceFrame(param0, this.field_b, false, param2, param1, param3);
         if (param4 != 5) {
           field_d = (java.awt.Font) null;
         }
     }
 
-    final static boolean a(String param0, int param1, String param2) {
+    final static boolean containsTextOrReverseIgnoringUnderscores(String param0, int param1, String param2) {
         String var3 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;
@@ -214,7 +214,7 @@ final class vh {
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void resendPendingScoreAndArrayRequests(byte param0, int param1) {
         int var2_int = 0;
         IntrusiveNode var3 = null;
         int var4 = 0;
@@ -251,7 +251,7 @@ final class vh {
         field_a = (byte[][]) null;
     }
 
-    vh(RgbSprite[] param0) {
+    NineSliceFrame(RgbSprite[] param0) {
         try {
           this.field_b = param0;
         } catch (RuntimeException runtimeException) {

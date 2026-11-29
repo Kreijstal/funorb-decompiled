@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class LogoMeshMaterial {
-    static je field_d;
+    static DisplayModeEnumerator field_d;
     static String field_c;
     int field_i;
     static String field_g;
@@ -137,7 +137,7 @@ final class LogoMeshMaterial {
 
     static {
         field_c = "Opens the pause console, which also provides you with a map.";
-        field_d = new je();
+        field_d = new DisplayModeEnumerator();
         field_g = "Enter the name you'd prefer. This is the name displayed to other players.";
         RgbSprite discarded$0 = new RgbSprite(640, 480);
         field_a = "Create a free account to start using this feature";

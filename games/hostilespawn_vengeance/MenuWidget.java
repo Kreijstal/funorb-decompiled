@@ -319,9 +319,9 @@ class MenuWidget extends MenuWidgetNode {
         var22 = var20 + this.field_J;
         var23 = var21 + this.field_ob;
         if (!this.field_B) {
-          PendingAchievementScoreLookup.a(this.field_qb, var17, false, this.field_sb, this.field_mb, this.field_K);
+          PendingAchievementScoreLookup.drawNineSliceFrame(this.field_qb, var17, false, this.field_sb, this.field_mb, this.field_K);
         } else {
-          PendingAchievementScoreLookup.a(param5, var17, false, param10, param1, param7);
+          PendingAchievementScoreLookup.drawNineSliceFrame(param5, var17, false, param10, param1, param7);
         }
         if (var18 != null) {
           var24_int = var22 + this.field_K;

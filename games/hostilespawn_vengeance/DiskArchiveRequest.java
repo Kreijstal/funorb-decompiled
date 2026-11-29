@@ -58,7 +58,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         String stackIn_32_0 = null;
         int stackIn_37_0 = 0;
         boolean stackIn_38_1 = false;
-        vh stackIn_43_0 = null;
+        NineSliceFrame stackIn_43_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -70,7 +70,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         String var7 = null;
         int var8 = 0;
         int var9 = 0;
-        vh var10 = null;
+        NineSliceFrame var10 = null;
         int var11 = 0;
         int var8Lifetime1;
         int var9Lifetime1;
@@ -147,7 +147,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
               }
               var10 = stackIn_43_0;
               if (var10 != null) {
-                var10.a((PendingScoreSubmission.field_l << 1) + var8Lifetime1, var1_int, RasterAndMixerState.field_d + (ProxyAuthenticationRequiredException.field_b << 1), -PendingScoreSubmission.field_l + var9Lifetime1, 5);
+                var10.drawFrame((PendingScoreSubmission.field_l << 1) + var8Lifetime1, var1_int, RasterAndMixerState.field_d + (ProxyAuthenticationRequiredException.field_b << 1), -PendingScoreSubmission.field_l + var9Lifetime1, 5);
               }
               var1_int = var1_int + ProxyAuthenticationRequiredException.field_b;
             }

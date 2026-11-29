@@ -5,7 +5,7 @@ class MidiPcmStream extends PcmStream {
     private int[] field_L;
     static int field_r;
     private int[] field_F;
-    static fa field_S;
+    static RememberedLoginMethod field_S;
     private MidiFileReader field_G;
     private int[] field_u;
     int[] field_H;
@@ -1316,6 +1316,6 @@ class MidiPcmStream extends PcmStream {
     static {
         field_r = 0;
         field_A = "<col=ffffff>Pistol</col><br>If one of your weapons runs out of ammo, you will revert to using your pistol. This weapon has unlimited ammo, but a slow rate of fire, so try not to rely on it. Keep ammo stocked for the better weapons.";
-        field_S = new fa("");
+        field_S = new RememberedLoginMethod("");
     }
 }

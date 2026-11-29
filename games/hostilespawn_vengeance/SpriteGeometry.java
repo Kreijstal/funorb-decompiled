@@ -26,12 +26,12 @@ abstract class SpriteGeometry extends DualLinkNode {
         if (param0 != 750938499) {
           field_x = (RgbSprite[]) null;
           if (KerrusDebriefAndSceneryResources.field_a.isComplete((byte) -70)) {
-            return rf.field_e;
+            return LabeledCheckboxRenderer.field_e;
           }
           return EncodedNameCredentials.field_g;
         }
         if (KerrusDebriefAndSceneryResources.field_a.isComplete((byte) -70)) {
-          return rf.field_e;
+          return LabeledCheckboxRenderer.field_e;
         }
         return EncodedNameCredentials.field_g;
     }

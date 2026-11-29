@@ -15,7 +15,7 @@ final class LeaderboardRankingState {
         RuntimeException var2 = null;
         var4 = HostileSpawn.field_I ? 1 : 0;
         try {
-          MedicalMissionScript.a(rf.field_c, SingleChildWidgetContainer.field_z, 1512033985, true, param1, 0, ReflectionCheckPacketReader.field_f);
+          MedicalMissionScript.a(LabeledCheckboxRenderer.field_c, SingleChildWidgetContainer.field_z, 1512033985, true, param1, 0, ReflectionCheckPacketReader.field_f);
           for (var2_int = 0; var2_int < SingleChildWidgetContainer.field_z; var2_int++) {
             PasswordValidator.field_s[var2_int + param1] = var2_int;
           }

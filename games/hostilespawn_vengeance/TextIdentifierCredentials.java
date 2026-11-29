@@ -29,7 +29,7 @@ final class TextIdentifierCredentials extends LoginCredentials {
                 param1 = LinkTextWidgetRenderer.field_i;
               }
               param0 = 2;
-              ib.field_e.setAccountAndClearPassword(rf.field_e, 10000536);
+              ib.field_e.setAccountAndClearPassword(LabeledCheckboxRenderer.field_e, 10000536);
             }
             if (10 == param0) {
               var3_int = 0;
@@ -287,10 +287,10 @@ final class TextIdentifierCredentials extends LoginCredentials {
 
     final static s b(boolean param0) {
         if (!param0) {
-          return new s(CursorNodeHashTable.a((byte) 93), PendingAchievementScoreLookup.c(8));
+          return new s(CursorNodeHashTable.a((byte) 93), PendingAchievementScoreLookup.hasPendingEmailAvailabilityRequest(8));
         }
         field_h = (RgbSprite) null;
-        return new s(CursorNodeHashTable.a((byte) 93), PendingAchievementScoreLookup.c(8));
+        return new s(CursorNodeHashTable.a((byte) 93), PendingAchievementScoreLookup.hasPendingEmailAvailabilityRequest(8));
     }
 
     public static void clearStaticReferences(byte param0) {

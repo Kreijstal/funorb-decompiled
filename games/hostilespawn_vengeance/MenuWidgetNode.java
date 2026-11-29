@@ -86,15 +86,15 @@ class MenuWidgetNode extends DualLinkNode {
     }
 
     final static void updateAccountProgressScreen(boolean param0) {
-        if (fa.field_c == 10) {
+        if (RememberedLoginMethod.field_c == 10) {
           LogoMesh.showAccountModeLoginDialog((byte) -64);
-          fa.field_c = 11;
+          RememberedLoginMethod.field_c = 11;
           LogoMeshDecoder.field_d = param0;
           return;
         }
         if (!ImageProducerRasterBuffer.b(0)) {
           LogoMesh.showAccountModeLoginDialog((byte) -64);
-          fa.field_c = 11;
+          RememberedLoginMethod.field_c = 11;
           LogoMeshDecoder.field_d = param0;
           return;
         }

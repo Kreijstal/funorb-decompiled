@@ -8,7 +8,7 @@ final class oa {
     static int[] field_c;
     static QuickChatParameterType field_g;
     static String field_h;
-    static je field_k;
+    static DisplayModeEnumerator field_k;
     static int field_f;
     static RgbSprite field_i;
     static WorldObject field_d;
@@ -68,7 +68,7 @@ final class oa {
           var11 = 1;
           var9 = 16;
           var22 = 200 * (-param2.field_e + 32) / 32;
-          km.a((byte) var10, var7, var5, ni.field_c, var9, var6, (byte) var11, param0 + 17752, var4_int, var22, var8);
+          PasswordTextWidgetRenderer.a((byte) var10, var7, var5, ni.field_c, var9, var6, (byte) var11, param0 + 17752, var4_int, var22, var8);
           var23 = (int)((double)var8 / 1.3);
           var24 = (int)((double)var9 / 1.3);
           DualLinkNodeDeque.drawTaperedGradientStroke((byte) var10, HostileSpawn.field_E, (byte) var11, var23, var4_int, var5, var7, var24, var22, var6, 9233);
@@ -93,7 +93,7 @@ final class oa {
           }
           var9 = new PendingScoreSubmission(param2, param6, param4, param3, param7, param8, param0);
           ib.field_a.addLast(var9, 117);
-          ea.writeHighscoreSubmission(var9, param1, 62);
+          CanvasInputAndScoreSubmissionSupport.writeHighscoreSubmission(var9, param1, 62);
           stackIn_4_0 = var9;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -168,7 +168,7 @@ final class oa {
         field_c = new int[8192];
         field_h = "More suggestions";
         field_g = new QuickChatParameterType(14, 0, 4, 1);
-        field_k = new je();
+        field_k = new DisplayModeEnumerator();
         field_d = new WorldObject();
         field_a = 0;
     }

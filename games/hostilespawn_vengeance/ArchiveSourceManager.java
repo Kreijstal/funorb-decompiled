@@ -509,7 +509,7 @@ final class ArchiveSourceManager {
           if (Character.isISOControl(param0)) {
             return false;
           }
-          if (rf.isAsciiLetterOrDigit(param1, param0)) {
+          if (LabeledCheckboxRenderer.isAsciiLetterOrDigit(param1, param0)) {
             return true;
           }
           var6 = PlanetsideMissionScript.field_g;

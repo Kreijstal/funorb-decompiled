@@ -9,10 +9,10 @@ final class StartupCanvasAndEntityShadows {
 
     final static void drawStartupProgressToCanvas(java.awt.Canvas param0, boolean param1) {
         try {
-          if (fa.field_c == 11) {
+          if (RememberedLoginMethod.field_c == 11) {
             StartupCanvasAndEntityShadows.clearDeclaredStaticReferences(95);
           }
-          km.a(HighscorePlayerNameEntry.field_c, LogoMeshDecoder.field_d, bl.field_f, (byte) 125);
+          PasswordTextWidgetRenderer.a(HighscorePlayerNameEntry.field_c, LogoMeshDecoder.field_d, bl.field_f, (byte) 125);
           if (param1) {
             field_c = (String) null;
           }

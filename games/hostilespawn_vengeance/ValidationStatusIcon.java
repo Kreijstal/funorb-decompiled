@@ -288,8 +288,8 @@ final class ValidationStatusIcon extends InteractiveWidget {
             CrossfadingMidiPcmStream.field_v.setInputGain(PcmOutputWorker.moveFloatTowardTarget((byte) -96, SceneryObject.field_O, var1_floatLifetime1, 0.07000000029802322f));
           }
           var1_floatLifetime2 = CrossfadingMidiPcmStream.field_v.getFeedbackGain();
-          if (var1_floatLifetime2 != ea.field_d) {
-            CrossfadingMidiPcmStream.field_v.setFeedbackGain(PcmOutputWorker.moveFloatTowardTarget((byte) -73, ea.field_d, var1_floatLifetime2, 0.009999999776482582f));
+          if (var1_floatLifetime2 != CanvasInputAndScoreSubmissionSupport.field_d) {
+            CrossfadingMidiPcmStream.field_v.setFeedbackGain(PcmOutputWorker.moveFloatTowardTarget((byte) -73, CanvasInputAndScoreSubmissionSupport.field_d, var1_floatLifetime2, 0.009999999776482582f));
           }
           var1_floatLifetime3 = CrossfadingMidiPcmStream.field_v.getDampingTimeMicros();
           if (var1_floatLifetime3 != UiWidget.field_w) {
@@ -334,8 +334,8 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (0 < DualLinkNodeDeque.field_d) {
             DualLinkNodeDeque.field_d = DualLinkNodeDeque.field_d - 1;
           }
-          if (rf.field_f > 0) {
-            rf.field_f = rf.field_f - 1;
+          if (LabeledCheckboxRenderer.field_f > 0) {
+            LabeledCheckboxRenderer.field_f = LabeledCheckboxRenderer.field_f - 1;
           }
           if (param0 >= -22) {
             return;
@@ -366,12 +366,12 @@ final class ValidationStatusIcon extends InteractiveWidget {
               EmailAvailabilityRequest.usesPlanetMissionSoundtrack((byte) 30)) {
               SceneryObject.field_O = 0.5f;
               GameCanvas.field_a = 1.0f;
-              ea.field_d = 0.6000000238418579f;
+              CanvasInputAndScoreSubmissionSupport.field_d = 0.6000000238418579f;
               ContactListEntry.field_Jb = 0.800000011920929f;
               UiWidget.field_w = 10.0f;
               BreachMissionScript.field_n = 0.30000001192092896f;
             } else {
-              ea.field_d = 0.5f;
+              CanvasInputAndScoreSubmissionSupport.field_d = 0.5f;
               UiWidget.field_w = 30.0f;
               ContactListEntry.field_Jb = 0.8999999761581421f;
               BreachMissionScript.field_n = 0.20000000298023224f;

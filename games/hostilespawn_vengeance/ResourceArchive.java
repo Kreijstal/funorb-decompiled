@@ -315,7 +315,7 @@ final class ResourceArchive {
             ki.drawStartupProgressBar(var3_int != 0, GuestPlayConfirmationForm.getAccountUiResourceLoadPercent(96), StartupStatusAndCursorSupport.getStartupStatusMessage(74), GameMenuController.field_A, (byte) 44);
           } else {
             if (ArchiveProvider.a(27301)) {
-              if (fa.field_c == 0) {
+              if (RememberedLoginMethod.field_c == 0) {
                 MenuWidgetNode.drawOverlayScene(false, param2, (byte) 28);
                 DualLinkDeque.drawRasterToCanvas(0, param1, (byte) -78, 0);
               } else {

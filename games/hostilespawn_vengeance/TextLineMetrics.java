@@ -37,7 +37,7 @@ final class TextLineMetrics {
         IntHashTable.field_d[SingleChildWidgetContainer.field_z] = param0;
         PasswordValidator.field_s[SingleChildWidgetContainer.field_z] = SingleChildWidgetContainer.field_z;
         TileLightingAndSpriteDecoding.field_d[SingleChildWidgetContainer.field_z] = param1;
-        if (!(param1 <= rf.field_c)) {
+        if (!(param1 <= LabeledCheckboxRenderer.field_c)) {
           ConnectionAndRoutefindingState.field_a = param1;
         }
         if (!(ReflectionCheckPacketReader.field_f <= param1)) {

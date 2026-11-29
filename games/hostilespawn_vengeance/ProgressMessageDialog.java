@@ -173,7 +173,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               ((DialogMessagePane) (Object) stackIn_14_0).addActionButton(stackIn_14_1, stackIn_14_2, stackIn_15_3);
             }
           } else {
-            var6.addActionButton(param1 + 22753, 11, im.field_b);
+            var6.addActionButton(param1 + 22753, 11, ModalDialogUiState.field_b);
             var6.addActionButton(22770, 17, AsyncUrlDownload.field_k);
           }
           if (param0 != 3) {

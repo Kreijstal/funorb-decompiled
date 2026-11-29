@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ea {
+final class CanvasInputAndScoreSubmissionSupport {
     static String field_b;
     static String[] field_f;
     static int field_c;
@@ -36,7 +36,7 @@ final class ea {
             return;
           }
           var3 = (java.awt.Canvas) null;
-          ea.attachCanvasInputListeners((java.awt.Canvas) null, 44);
+          CanvasInputAndScoreSubmissionSupport.attachCanvasInputListeners((java.awt.Canvas) null, 44);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -57,7 +57,7 @@ final class ea {
           param1.removeKeyListener(ByteStorage.field_c);
           if (param0 != 1) {
             java.awt.Component var3 = (java.awt.Component) null;
-            ea.detachKeyboardListeners(-106, (java.awt.Component) null);
+            CanvasInputAndScoreSubmissionSupport.detachKeyboardListeners(-106, (java.awt.Component) null);
           }
           param1.removeFocusListener(ByteStorage.field_c);
           StartupLogoMeshRenderer.field_b = -1;

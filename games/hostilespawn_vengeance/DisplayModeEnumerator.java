@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class je {
+final class DisplayModeEnumerator {
     static String field_b;
     static int[] field_a;
 
@@ -9,14 +9,14 @@ final class je {
         throw new IllegalStateException();
     }
 
-    public static void a(int param0) {
+    public static void clearDisplayModeEnumerationStatics(int param0) {
         if (param0 > 12) {
           field_a = null;
           field_b = null;
           return;
         }
         PlatformTaskDispatcher var2 = (PlatformTaskDispatcher) null;
-        je.enumerateDisplayModes((PlatformTaskDispatcher) null, 44);
+        DisplayModeEnumerator.enumerateDisplayModes((PlatformTaskDispatcher) null, 44);
         field_a = null;
         field_b = null;
     }

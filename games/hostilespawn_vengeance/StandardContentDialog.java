@@ -60,7 +60,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           cg.field_b = 0;
           AccountNameAvailabilityValidator.field_o = false;
           MusicPatchPcmStream.field_l = false;
-          ClientLookupTables.field_d = km.field_A;
+          ClientLookupTables.field_d = PasswordTextWidgetRenderer.field_A;
           TextLineMetrics.field_d = 26;
           nl.field_d = 0;
           DialogMessagePane.field_J = 0;

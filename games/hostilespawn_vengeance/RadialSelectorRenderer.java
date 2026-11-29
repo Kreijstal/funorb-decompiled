@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ra implements WidgetRenderer {
+final class RadialSelectorRenderer implements WidgetRenderer {
     static CoverageBitmapFont field_e;
     static String field_f;
     private int field_m;
@@ -30,7 +30,7 @@ final class ra implements WidgetRenderer {
         field_b = null;
     }
 
-    final static void a(int param0, int[] param1, int param2, WorldEntity param3, int[] param4) {
+    final static void updateTwoTileObstacle(int param0, int[] param1, int param2, WorldEntity param3, int[] param4) {
         RuntimeException var5 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -56,7 +56,7 @@ final class ra implements WidgetRenderer {
           if (param0 == 1) {
             return;
           }
-          ra.clearStaticReferences(115);
+          RadialSelectorRenderer.clearStaticReferences(115);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -148,7 +148,7 @@ final class ra implements WidgetRenderer {
         }
     }
 
-    ra(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    RadialSelectorRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         try {
           this.field_k = param2;
           this.field_d = param3;

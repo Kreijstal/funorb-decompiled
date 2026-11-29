@@ -65,12 +65,12 @@ final class SceneryObject extends WorldEntity {
     final static void initializeSharedWidgetResources(boolean param0) {
         GamePacketDiagnostics.field_e = MissionStatisticsAndMenuDefaults.getDefaultWidgetTheme(11);
         if (!param0) {
-          im.field_e = new ModalDialogHost();
+          ModalDialogUiState.field_e = new ModalDialogHost();
           RoutefindingAndMeshBuckets.openAccountLoginForm(true, true, param0);
           return;
         }
         SceneryObject.clearDeclaredStaticReferences(46);
-        im.field_e = new ModalDialogHost();
+        ModalDialogUiState.field_e = new ModalDialogHost();
         RoutefindingAndMeshBuckets.openAccountLoginForm(true, true, param0);
     }
 

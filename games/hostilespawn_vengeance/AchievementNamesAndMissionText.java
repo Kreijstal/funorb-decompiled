@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class il {
+final class AchievementNamesAndMissionText {
     static RgbSprite field_f;
     static String field_d;
     static RgbSprite[] field_c;
@@ -19,7 +19,7 @@ final class il {
           field_b = null;
           return;
         }
-        il.clearStaticReferences(-15);
+        AchievementNamesAndMissionText.clearStaticReferences(-15);
         field_b = null;
     }
 

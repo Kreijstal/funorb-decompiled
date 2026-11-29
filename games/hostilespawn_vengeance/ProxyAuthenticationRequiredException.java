@@ -398,7 +398,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           DualLinkNodeDeque.field_a = PendingScoreSubmission.a((byte) 33, "commonui", param3, "frame_top");
           RadialSelectorWidget.field_G = PendingScoreSubmission.a((byte) 33, "commonui", param3, "frame_bottom");
           TextInputField.field_ab = MouseInput.a("commonui", 116, "jagex_logo_grey", param3);
-          km.field_y = PendingScoreSubmission.a((byte) 33, "commonui", param3, "button");
+          PasswordTextWidgetRenderer.field_y = PendingScoreSubmission.a((byte) 33, "commonui", param3, "button");
           MenuWidgetNode.field_u = DelayedPacket.loadNamedRgbSprites(param3, 113, "commonui", "validation");
           AlphaWidgetContainer.field_G = (BitmapFont) ((Object) ScrollableMenuPane.loadNamedColorBitmapFont(param3, -107, "arezzo12", param1, "commonui"));
           PendingScoreSubmission.field_s = (BitmapFont) ((Object) ScrollableMenuPane.loadNamedColorBitmapFont(param3, 25, "arezzo14", param1, "commonui"));
@@ -443,7 +443,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           var12.bindAsRenderTarget();
           var17.drawOpaque(-var9Lifetime1, param0);
           RasterAndMixerState.popRasterState(false);
-          km.field_y = new RgbSprite[]{var15, var12, var11};
+          PasswordTextWidgetRenderer.field_y = new RgbSprite[]{var15, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ab.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

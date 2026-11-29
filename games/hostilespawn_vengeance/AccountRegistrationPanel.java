@@ -310,7 +310,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_M.field_h = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_F.field_h = (WidgetRenderer) ((Object) new PanelTextWidgetRenderer(10000536));
         this.field_G.field_h = (WidgetRenderer) ((Object) new CheckboxWidgetRenderer());
-        km dupTemp$1 = new km(10000536);
+        PasswordTextWidgetRenderer dupTemp$1 = new PasswordTextWidgetRenderer(10000536);
         this.field_U.field_h = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_E.field_h = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = vg.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup(0), this.getLinkCloseMarkup(true)}, 26, DebouncedFieldValidator.field_e);

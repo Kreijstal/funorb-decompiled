@@ -240,7 +240,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var5.addListenerButton((WidgetEventListener) (this), FullscreenNoticeType.field_e, 30);
             } else {
               if (param0.statusCode == 5) {
-                var5.addActionButton(22770, 11, im.field_b);
+                var5.addActionButton(22770, 11, ModalDialogUiState.field_b);
                 var5.addActionButton(22770, 17, AsyncUrlDownload.field_k);
               } else {
                 var5.addActionButton(22770, -1, hg.field_d);

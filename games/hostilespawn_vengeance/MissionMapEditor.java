@@ -412,7 +412,7 @@ final class MissionMapEditor {
           LeaderboardRankingState.field_c = new boolean[2 * param0];
         }
         ReflectionCheckPacketReader.field_f = 2147483647;
-        rf.field_c = -2147483648;
+        LabeledCheckboxRenderer.field_c = -2147483648;
         DualLinkNodeDeque.field_e = 2147483647;
         ConnectionAndRoutefindingState.field_a = -2147483648;
         SingleChildWidgetContainer.field_z = 0;

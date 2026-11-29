@@ -138,7 +138,7 @@ final class QuickChatPhraseArchive {
                           if (var12 != 2) {
                             if (var12 == 4) {
                               if (om.field_b) {
-                                DualLinkNodeDeque.field_g[18] = vg.substituteIndexedPlaceholders(new String[]{il.field_b[18]}, 82, TextInputField.field_Y);
+                                DualLinkNodeDeque.field_g[18] = vg.substituteIndexedPlaceholders(new String[]{AchievementNamesAndMissionText.field_b[18]}, 82, TextInputField.field_Y);
                                 vg.field_e = new MissionTextPrompt[1];
                                 TextLineMetrics.field_h = true;
                                 vg.field_e[0] = new MissionTextPrompt(AudioPresetFader.field_k, 24 * var17.field_j.field_e, var17.field_j.field_g + 3);
@@ -243,10 +243,10 @@ final class QuickChatPhraseArchive {
         }
         try {
           PendingScoreLookup.resetAccountFlowState(param2 ^ 0);
-          im.field_e.closeAllDialogs((byte) 32);
-          ib.field_e = new LoginPanel(rf.field_e, (String) null, MatchingFieldValidator.field_o, param1, param0);
-          ThemedButtonRenderer.field_s = new StandardContentDialog(im.field_e, ib.field_e);
-          im.field_e.showDialog(ThemedButtonRenderer.field_s, param2 ^ -116);
+          ModalDialogUiState.field_e.closeAllDialogs((byte) 32);
+          ib.field_e = new LoginPanel(LabeledCheckboxRenderer.field_e, (String) null, MatchingFieldValidator.field_o, param1, param0);
+          ThemedButtonRenderer.field_s = new StandardContentDialog(ModalDialogUiState.field_e, ib.field_e);
+          ModalDialogUiState.field_e.showDialog(ThemedButtonRenderer.field_s, param2 ^ -116);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ac.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

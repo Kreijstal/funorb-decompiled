@@ -189,7 +189,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
         try {
-          GameAppletShell.configureSessionSelectionUi(param20, param2, param3, new vh(param11), param6, param8, new vh(param12), param13, param1, param9, param18, param0, param19, param14, param5, param15 ^ 4686, new vh(param10), param17, param7, param16, param4);
+          GameAppletShell.configureSessionSelectionUi(param20, param2, param3, new NineSliceFrame(param11), param6, param8, new NineSliceFrame(param12), param13, param1, param9, param18, param0, param19, param14, param5, param15 ^ 4686, new NineSliceFrame(param10), param17, param7, param16, param4);
           if (param15 != 7662) {
             field_N = (QuickChatParameterType) null;
           }
@@ -313,7 +313,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
-        fa var9 = null;
+        RememberedLoginMethod var9 = null;
         LabeledWidgetContainer var12 = null;
         LabeledWidgetContainer var13 = null;
         try {
@@ -353,7 +353,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_O.field_D = false;
           }
           this.field_O.field_h = (WidgetRenderer) ((Object) new PanelTextWidgetRenderer(10000536));
-          this.field_L.field_h = (WidgetRenderer) ((Object) new km(10000536));
+          this.field_L.field_h = (WidgetRenderer) ((Object) new PasswordTextWidgetRenderer(10000536));
           var6 = new ThemedButtonRenderer();
           this.field_K.field_h = (WidgetRenderer) ((Object) var6);
           if (null != this.field_R) {

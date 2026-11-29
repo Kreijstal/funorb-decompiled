@@ -174,7 +174,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           var9 = 16;
           var10 = 1;
           var16 = (32 - param2.field_e) * 200 / 32;
-          km.a((byte) var10, var7, var5, ni.field_c, var9, var6, (byte) var11, 112, var4_int, var16, var8);
+          PasswordTextWidgetRenderer.a((byte) var10, var7, var5, ni.field_c, var9, var6, (byte) var11, 112, var4_int, var16, var8);
           var17 = (int)((double)var8 / 1.0);
           var18 = (int)((double)var9 / 1.2);
           DualLinkNodeDeque.drawTaperedGradientStroke((byte) var10, wk.field_d, (byte) var11, var17, var4_int, var5, var7, var18, var16, var6, 9233);

@@ -100,7 +100,7 @@ final class StartupResourceLoadTracker {
           if (param2 != 0) {
             field_d = -123;
           }
-          if (vh.a(param1, param2 ^ 29360, param0)) {
+          if (NineSliceFrame.containsTextOrReverseIgnoringUnderscores(param1, param2 ^ 29360, param0)) {
             return false;
           }
           if (!MissionBriefingScreen.containsNameOrReversedName(false, param1, param0)) {

@@ -228,7 +228,7 @@ final class BreachMissionScript extends MissionScript {
         }
         this.field_i = new MissionTextPrompt[2];
         for (var2Lifetime1 = 0; var2Lifetime1 < 2; var2Lifetime1++) {
-          this.field_i[var2Lifetime1] = new MissionTextPrompt(ra.field_f, 0, 0, 200, false);
+          this.field_i[var2Lifetime1] = new MissionTextPrompt(RadialSelectorRenderer.field_f, 0, 0, 200, false);
         }
         CrossfadingMidiPcmStream.selectObjectiveWaypoint(9, 1);
         LabeledWidgetContainer.field_E.setCoordinates(-1, 8360, -1);

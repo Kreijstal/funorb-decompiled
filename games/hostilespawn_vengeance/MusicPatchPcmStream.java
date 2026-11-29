@@ -1232,7 +1232,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("reloadgame", 24);
                 if (var2 != null) {
-                  im.field_b = PcmResampler.decodeCp1252Bytes(123, var2);
+                  ModalDialogUiState.field_b = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("toserverlist", 24);
                 if (var2 != null) {
@@ -2074,7 +2074,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("instructions", 24);
                 if (var2 != null) {
-                  il.field_d = PcmResampler.decodeCp1252Bytes(126, var2);
+                  AchievementNamesAndMissionText.field_d = PcmResampler.decodeCp1252Bytes(126, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("tutorial", 24);
                 if (null != var2) {

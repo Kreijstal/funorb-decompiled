@@ -11,7 +11,7 @@ final class wk {
     static RgbSprite field_a;
     static String field_e;
 
-    final static AccountSessionSnapshot a(boolean param0, boolean param1) {
+    final static AccountSessionSnapshot readChatMessage(boolean param0, boolean param1) {
         boolean stackIn_3_0 = false;
         int stackIn_11_0 = 0;
         int[] stackIn_24_0 = null;
@@ -100,7 +100,7 @@ final class wk {
         field_a = null;
     }
 
-    final static PendingIntegerArrayRequest a(int param0, int param1) {
+    final static PendingIntegerArrayRequest queueIntegerArrayRequest(int param0, int param1) {
         PendingIntegerArrayRequest var2 = new PendingIntegerArrayRequest();
         DelayedPacket.field_h.addLast(var2, 88);
         if (param1 == -2178) {
@@ -139,7 +139,7 @@ final class wk {
           if (param0 == 192) {
             return;
           }
-          wk.a(61, -59);
+          wk.queueIntegerArrayRequest(61, -59);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

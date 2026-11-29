@@ -7,7 +7,7 @@ abstract class MouseWheelInput {
     static String field_b;
     static int field_d;
 
-    final static void a(int param0, int param1, int param2, vh param3) {
+    final static void a(int param0, int param1, int param2, NineSliceFrame param3) {
         try {
           QuickChatPhraseArchive.field_a = param2;
           if (param1 <= 123) {
@@ -69,8 +69,8 @@ abstract class MouseWheelInput {
     }
 
     final static void b(byte param0) {
-        if (im.field_e != null) {
-          im.field_e.snapAndPruneDialogs(-115);
+        if (ModalDialogUiState.field_e != null) {
+          ModalDialogUiState.field_e.snapAndPruneDialogs(-115);
           if (null != QuickChatPhraseDefinition.field_t) {
             QuickChatPhraseDefinition.field_t.freezeNormalProgressAnimation((byte) -79);
           }

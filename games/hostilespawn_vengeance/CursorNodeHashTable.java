@@ -313,7 +313,7 @@ final class CursorNodeHashTable {
         if (ki.field_f == LinkTextWidgetRenderer.field_b) {
           return KerrusDebriefAndSceneryResources.field_a.getEmailAddress((byte) -34);
         }
-        return rf.field_e;
+        return LabeledCheckboxRenderer.field_e;
     }
 
     CursorNodeHashTable(int param0) {

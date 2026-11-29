@@ -144,7 +144,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         try {
           if (MeshFaceBucketsAndSoundEffects.field_b != null) {
             ArchiveSourceManager.field_o = 0;
-            rf.field_o = param0.getX();
+            LabeledCheckboxRenderer.field_o = param0.getX();
             LockdownMissionScript.field_l = param0.getY();
             hn.correctedCurrentTimeMillis((byte) 80);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {

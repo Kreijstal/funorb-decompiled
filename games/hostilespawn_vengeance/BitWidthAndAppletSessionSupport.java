@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aa {
+final class BitWidthAndAppletSessionSupport {
     static int field_a;
     static int field_f;
     static java.lang.reflect.Method field_e;
@@ -9,7 +9,7 @@ final class aa {
     static RgbSprite[] field_d;
     static RgbSprite field_b;
 
-    final static int a(int param0, int param1) {
+    final static int getIntegerBitWidth(int param0, int param1) {
         int var2;
         int var2Lifetime1;
         if (0 == param1) {
@@ -66,15 +66,15 @@ final class aa {
         return var2Lifetime1;
     }
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isBasicAccountNameCharacter(char param0, byte param1) {
         if (Character.isISOControl(param0)) {
           return false;
         }
-        if (rf.isAsciiLetterOrDigit(true, param0)) {
+        if (LabeledCheckboxRenderer.isAsciiLetterOrDigit(true, param0)) {
           return true;
         }
         if (param1 != 108) {
-          aa.a(94, -75);
+          BitWidthAndAppletSessionSupport.getIntegerBitWidth(94, -75);
           if (45 == param0) {
             return true;
           }
@@ -114,7 +114,7 @@ final class aa {
         field_d = null;
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void clearAppletSessionAndReload(java.applet.Applet param0, int param1) {
         try {
           EntityMovementAndScoreRequests.writeAppletSessionCookie("", param0, (byte) 51);
           if (param1 != 2429) {

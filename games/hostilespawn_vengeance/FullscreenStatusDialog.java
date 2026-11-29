@@ -134,7 +134,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var18 = var17;
           var18.field_i = param1.length - 2;
           AsyncUrlDownload.field_c = var18.readUnsignedShort(8);
-          vh.field_a = new byte[AsyncUrlDownload.field_c][];
+          NineSliceFrame.field_a = new byte[AsyncUrlDownload.field_c][];
           StartupResourceLoadTracker.field_e = new byte[AsyncUrlDownload.field_c][];
           ScrollableMenuPane.field_Jb = new int[AsyncUrlDownload.field_c];
           ConfirmedEmailAvailabilityValidator.field_r = new int[AsyncUrlDownload.field_c];
@@ -146,7 +146,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           LabeledWidgetContainer.field_O = new int[AsyncUrlDownload.field_c];
           EntityMovementAndScoreRequests.field_k = new boolean[AsyncUrlDownload.field_c];
           var18.field_i = -(AsyncUrlDownload.field_c * 8) + (-7 + param1.length);
-          ra.field_a = var18.readUnsignedShort(param0 + 26877);
+          RadialSelectorRenderer.field_a = var18.readUnsignedShort(param0 + 26877);
           GameCanvas.field_e = var18.readUnsignedShort(8);
           var3 = 1 + (255 & var18.readUnsignedByte(32270));
           for (var4 = 0; AsyncUrlDownload.field_c > var4; var4++) {
@@ -181,7 +181,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             var22 = new byte[var7];
             var20 = var22;
             var9 = var20;
-            vh.field_a[var4Lifetime5] = var22;
+            NineSliceFrame.field_a[var4Lifetime5] = var22;
             var10 = 0;
             var11 = var18.readUnsignedByte(32270);
             if ((1 & var11) == 0) {

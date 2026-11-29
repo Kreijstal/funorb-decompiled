@@ -118,7 +118,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
             return null;
           }
           if (0 == param4) {
-            var10 = je.enumerateDisplayModes(param3, 2);
+            var10 = DisplayModeEnumerator.enumerateDisplayModes(param3, 2);
             var6 = var10;
             if (var6 == null) {
               stackIn_8_0 = null;

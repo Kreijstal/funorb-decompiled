@@ -162,7 +162,7 @@ final class LogoMesh {
         if (param0 != -64) {
           return;
         }
-        im.field_e.closeAllDialogs((byte) 32);
+        ModalDialogUiState.field_e.closeAllDialogs((byte) 32);
         TileLightingAndSpriteDecoding.showLoginDialog(false, (byte) -37, PendingByteArrayRead.field_h);
     }
 
@@ -191,7 +191,7 @@ final class LogoMesh {
           }
           var3_int = 48 / ((20 - param1) / 39);
           for (var4 = 0; var4 < param0.length(); var4++) {
-            if (!aa.a(param0.charAt(var4), (byte) 108)) {
+            if (!BitWidthAndAppletSessionSupport.isBasicAccountNameCharacter(param0.charAt(var4), (byte) 108)) {
               return false;
             }
           }
@@ -266,7 +266,7 @@ final class LogoMesh {
         }
         WidgetTheme.field_b = true;
         DiskCacheWorker.field_c = 15000L + hn.correctedCurrentTimeMillis((byte) 80);
-        return 11 == fa.field_c ? true : false;
+        return 11 == RememberedLoginMethod.field_c ? true : false;
     }
 
     private final void invalidateVertexBounds(byte param0) {

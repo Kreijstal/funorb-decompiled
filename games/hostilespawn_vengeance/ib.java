@@ -139,7 +139,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("menu_title__level_set", (byte) -128);
                 if (var2 != null) {
-                  il.field_e = PcmResampler.decodeCp1252Bytes(125, var2);
+                  AchievementNamesAndMissionText.field_e = PcmResampler.decodeCp1252Bytes(125, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("menu_title_mission_select", (byte) -127);
                 if (var2 != null) {
@@ -303,174 +303,174 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,0", (byte) -124);
                 if (null != var2) {
-                  il.field_b[0] = PcmResampler.decodeCp1252Bytes(125, var2);
+                  AchievementNamesAndMissionText.field_b[0] = PcmResampler.decodeCp1252Bytes(125, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,1", (byte) -119);
                 if (null != var2) {
-                  il.field_b[1] = PcmResampler.decodeCp1252Bytes(125, var2);
+                  AchievementNamesAndMissionText.field_b[1] = PcmResampler.decodeCp1252Bytes(125, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,2", (byte) -121);
                 if (var2 != null) {
-                  il.field_b[2] = PcmResampler.decodeCp1252Bytes(127, var2);
+                  AchievementNamesAndMissionText.field_b[2] = PcmResampler.decodeCp1252Bytes(127, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,3", (byte) -121);
                 if (var2 != null) {
-                  il.field_b[3] = PcmResampler.decodeCp1252Bytes(123, var2);
+                  AchievementNamesAndMissionText.field_b[3] = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,4", (byte) -119);
                 if (null != var2) {
-                  il.field_b[4] = PcmResampler.decodeCp1252Bytes(123, var2);
+                  AchievementNamesAndMissionText.field_b[4] = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,5", (byte) -122);
                 if (var2 != null) {
-                  il.field_b[5] = PcmResampler.decodeCp1252Bytes(126, var2);
+                  AchievementNamesAndMissionText.field_b[5] = PcmResampler.decodeCp1252Bytes(126, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,6", (byte) -126);
                 if (var2 != null) {
-                  il.field_b[6] = PcmResampler.decodeCp1252Bytes(126, var2);
+                  AchievementNamesAndMissionText.field_b[6] = PcmResampler.decodeCp1252Bytes(126, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,7", (byte) -123);
                 if (null != var2) {
-                  il.field_b[7] = PcmResampler.decodeCp1252Bytes(126, var2);
+                  AchievementNamesAndMissionText.field_b[7] = PcmResampler.decodeCp1252Bytes(126, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,8", (byte) -121);
                 if (null != var2) {
-                  il.field_b[8] = PcmResampler.decodeCp1252Bytes(122, var2);
+                  AchievementNamesAndMissionText.field_b[8] = PcmResampler.decodeCp1252Bytes(122, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,9", (byte) -122);
                 if (param1 < 26) {
                   field_e = (LoginPanel) null;
                 }
                 if (var2 != null) {
-                  il.field_b[9] = PcmResampler.decodeCp1252Bytes(125, var2);
+                  AchievementNamesAndMissionText.field_b[9] = PcmResampler.decodeCp1252Bytes(125, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,10", (byte) -127);
                 if (var2 != null) {
-                  il.field_b[10] = PcmResampler.decodeCp1252Bytes(126, var2);
+                  AchievementNamesAndMissionText.field_b[10] = PcmResampler.decodeCp1252Bytes(126, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,11", (byte) -121);
                 if (null != var2) {
-                  il.field_b[11] = PcmResampler.decodeCp1252Bytes(122, var2);
+                  AchievementNamesAndMissionText.field_b[11] = PcmResampler.decodeCp1252Bytes(122, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,12", (byte) -121);
                 if (var2 != null) {
-                  il.field_b[12] = PcmResampler.decodeCp1252Bytes(123, var2);
+                  AchievementNamesAndMissionText.field_b[12] = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,13", (byte) -128);
                 if (var2 != null) {
-                  il.field_b[13] = PcmResampler.decodeCp1252Bytes(123, var2);
+                  AchievementNamesAndMissionText.field_b[13] = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,14", (byte) -120);
                 if (var2 != null) {
-                  il.field_b[14] = PcmResampler.decodeCp1252Bytes(127, var2);
+                  AchievementNamesAndMissionText.field_b[14] = PcmResampler.decodeCp1252Bytes(127, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,15", (byte) -123);
                 if (null != var2) {
-                  il.field_b[15] = PcmResampler.decodeCp1252Bytes(124, var2);
+                  AchievementNamesAndMissionText.field_b[15] = PcmResampler.decodeCp1252Bytes(124, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,16", (byte) -121);
                 if (null != var2) {
-                  il.field_b[16] = PcmResampler.decodeCp1252Bytes(123, var2);
+                  AchievementNamesAndMissionText.field_b[16] = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,17", (byte) -119);
                 if (var2 != null) {
-                  il.field_b[17] = PcmResampler.decodeCp1252Bytes(126, var2);
+                  AchievementNamesAndMissionText.field_b[17] = PcmResampler.decodeCp1252Bytes(126, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,18", (byte) -128);
                 if (var2 != null) {
-                  il.field_b[18] = PcmResampler.decodeCp1252Bytes(124, var2);
+                  AchievementNamesAndMissionText.field_b[18] = PcmResampler.decodeCp1252Bytes(124, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,19", (byte) -119);
                 if (null != var2) {
-                  il.field_b[19] = PcmResampler.decodeCp1252Bytes(127, var2);
+                  AchievementNamesAndMissionText.field_b[19] = PcmResampler.decodeCp1252Bytes(127, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,20", (byte) -121);
                 if (null != var2) {
-                  il.field_b[20] = PcmResampler.decodeCp1252Bytes(127, var2);
+                  AchievementNamesAndMissionText.field_b[20] = PcmResampler.decodeCp1252Bytes(127, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,21", (byte) -121);
                 if (null != var2) {
-                  il.field_b[21] = PcmResampler.decodeCp1252Bytes(127, var2);
+                  AchievementNamesAndMissionText.field_b[21] = PcmResampler.decodeCp1252Bytes(127, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,22", (byte) -121);
                 if (null != var2) {
-                  il.field_b[22] = PcmResampler.decodeCp1252Bytes(124, var2);
+                  AchievementNamesAndMissionText.field_b[22] = PcmResampler.decodeCp1252Bytes(124, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,23", (byte) -119);
                 if (null != var2) {
-                  il.field_b[23] = PcmResampler.decodeCp1252Bytes(125, var2);
+                  AchievementNamesAndMissionText.field_b[23] = PcmResampler.decodeCp1252Bytes(125, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,24", (byte) -124);
                 if (var2 != null) {
-                  il.field_b[24] = PcmResampler.decodeCp1252Bytes(123, var2);
+                  AchievementNamesAndMissionText.field_b[24] = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,25", (byte) -128);
                 if (var2 != null) {
-                  il.field_b[25] = PcmResampler.decodeCp1252Bytes(123, var2);
+                  AchievementNamesAndMissionText.field_b[25] = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,26", (byte) -120);
                 if (null != var2) {
-                  il.field_b[26] = PcmResampler.decodeCp1252Bytes(125, var2);
+                  AchievementNamesAndMissionText.field_b[26] = PcmResampler.decodeCp1252Bytes(125, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,27", (byte) -128);
                 if (null != var2) {
-                  il.field_b[27] = PcmResampler.decodeCp1252Bytes(124, var2);
+                  AchievementNamesAndMissionText.field_b[27] = PcmResampler.decodeCp1252Bytes(124, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,28", (byte) -120);
                 if (null != var2) {
-                  il.field_b[28] = PcmResampler.decodeCp1252Bytes(125, var2);
+                  AchievementNamesAndMissionText.field_b[28] = PcmResampler.decodeCp1252Bytes(125, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,29", (byte) -122);
                 if (var2 != null) {
-                  il.field_b[29] = PcmResampler.decodeCp1252Bytes(123, var2);
+                  AchievementNamesAndMissionText.field_b[29] = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,30", (byte) -128);
                 if (null != var2) {
-                  il.field_b[30] = PcmResampler.decodeCp1252Bytes(127, var2);
+                  AchievementNamesAndMissionText.field_b[30] = PcmResampler.decodeCp1252Bytes(127, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,31", (byte) -125);
                 if (var2 != null) {
-                  il.field_b[31] = PcmResampler.decodeCp1252Bytes(127, var2);
+                  AchievementNamesAndMissionText.field_b[31] = PcmResampler.decodeCp1252Bytes(127, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,32", (byte) -124);
                 if (var2 != null) {
-                  il.field_b[32] = PcmResampler.decodeCp1252Bytes(127, var2);
+                  AchievementNamesAndMissionText.field_b[32] = PcmResampler.decodeCp1252Bytes(127, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,33", (byte) -126);
                 if (null != var2) {
-                  il.field_b[33] = PcmResampler.decodeCp1252Bytes(125, var2);
+                  AchievementNamesAndMissionText.field_b[33] = PcmResampler.decodeCp1252Bytes(125, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,34", (byte) -128);
                 if (null != var2) {
-                  il.field_b[34] = PcmResampler.decodeCp1252Bytes(123, var2);
+                  AchievementNamesAndMissionText.field_b[34] = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,35", (byte) -128);
                 if (null != var2) {
-                  il.field_b[35] = PcmResampler.decodeCp1252Bytes(126, var2);
+                  AchievementNamesAndMissionText.field_b[35] = PcmResampler.decodeCp1252Bytes(126, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,36", (byte) -121);
                 if (var2 != null) {
-                  il.field_b[36] = PcmResampler.decodeCp1252Bytes(124, var2);
+                  AchievementNamesAndMissionText.field_b[36] = PcmResampler.decodeCp1252Bytes(124, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,37", (byte) -121);
                 if (var2 != null) {
-                  il.field_b[37] = PcmResampler.decodeCp1252Bytes(124, var2);
+                  AchievementNamesAndMissionText.field_b[37] = PcmResampler.decodeCp1252Bytes(124, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,38", (byte) -124);
                 if (null != var2) {
-                  il.field_b[38] = PcmResampler.decodeCp1252Bytes(125, var2);
+                  AchievementNamesAndMissionText.field_b[38] = PcmResampler.decodeCp1252Bytes(125, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,39", (byte) -127);
                 if (null != var2) {
-                  il.field_b[39] = PcmResampler.decodeCp1252Bytes(123, var2);
+                  AchievementNamesAndMissionText.field_b[39] = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,40", (byte) -128);
                 if (var2 != null) {
-                  il.field_b[40] = PcmResampler.decodeCp1252Bytes(126, var2);
+                  AchievementNamesAndMissionText.field_b[40] = PcmResampler.decodeCp1252Bytes(126, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_names,41", (byte) -120);
                 if (null != var2) {
-                  il.field_b[41] = PcmResampler.decodeCp1252Bytes(123, var2);
+                  AchievementNamesAndMissionText.field_b[41] = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("achievement_criteria,0", (byte) -121);
                 if (null != var2) {
@@ -850,7 +850,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("tut6", (byte) -123);
                 if (var2 != null) {
-                  rf.field_q = PcmResampler.decodeCp1252Bytes(122, var2);
+                  LabeledCheckboxRenderer.field_q = PcmResampler.decodeCp1252Bytes(122, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("tut5", (byte) -120);
                 if (null != var2) {
@@ -902,31 +902,31 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("gunname,0", (byte) -127);
                 if (null != var2) {
-                  rf.field_s[0] = PcmResampler.decodeCp1252Bytes(126, var2);
+                  LabeledCheckboxRenderer.field_s[0] = PcmResampler.decodeCp1252Bytes(126, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("gunname,1", (byte) -123);
                 if (var2 != null) {
-                  rf.field_s[1] = PcmResampler.decodeCp1252Bytes(122, var2);
+                  LabeledCheckboxRenderer.field_s[1] = PcmResampler.decodeCp1252Bytes(122, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("gunname,2", (byte) -122);
                 if (null != var2) {
-                  rf.field_s[2] = PcmResampler.decodeCp1252Bytes(126, var2);
+                  LabeledCheckboxRenderer.field_s[2] = PcmResampler.decodeCp1252Bytes(126, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("gunname,3", (byte) -128);
                 if (var2 != null) {
-                  rf.field_s[3] = PcmResampler.decodeCp1252Bytes(124, var2);
+                  LabeledCheckboxRenderer.field_s[3] = PcmResampler.decodeCp1252Bytes(124, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("gunname,4", (byte) -126);
                 if (null != var2) {
-                  rf.field_s[4] = PcmResampler.decodeCp1252Bytes(124, var2);
+                  LabeledCheckboxRenderer.field_s[4] = PcmResampler.decodeCp1252Bytes(124, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("gunname,5", (byte) -123);
                 if (var2 != null) {
-                  rf.field_s[5] = PcmResampler.decodeCp1252Bytes(122, var2);
+                  LabeledCheckboxRenderer.field_s[5] = PcmResampler.decodeCp1252Bytes(122, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("gunname,6", (byte) -120);
                 if (var2 != null) {
-                  rf.field_s[6] = PcmResampler.decodeCp1252Bytes(123, var2);
+                  LabeledCheckboxRenderer.field_s[6] = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("powerup_name,0", (byte) -126);
                 if (null != var2) {
@@ -1092,7 +1092,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("kerrus_intro", (byte) -127);
                 if (null != var2) {
-                  il.field_a = PcmResampler.decodeCp1252Bytes(126, var2);
+                  AchievementNamesAndMissionText.field_a = PcmResampler.decodeCp1252Bytes(126, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("vengeance_intro", (byte) -125);
                 if (var2 != null) {
@@ -1120,7 +1120,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("V1_lift_fixed", (byte) -119);
                 if (var2 != null) {
-                  im.field_d = PcmResampler.decodeCp1252Bytes(123, var2);
+                  ModalDialogUiState.field_d = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("oV1_findlift", (byte) -120);
                 if (var2 != null) {
@@ -1160,11 +1160,11 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("oV2_reachlift", (byte) -127);
                 if (null != var2) {
-                  aa.field_c = PcmResampler.decodeCp1252Bytes(123, var2);
+                  BitWidthAndAppletSessionSupport.field_c = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("V3_after_earthquake", (byte) -128);
                 if (null != var2) {
-                  ra.field_f = PcmResampler.decodeCp1252Bytes(126, var2);
+                  RadialSelectorRenderer.field_f = PcmResampler.decodeCp1252Bytes(126, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("V3_notice_vent", (byte) -126);
                 if (null != var2) {
@@ -1280,7 +1280,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("V7_nowleave", (byte) -120);
                 if (null != var2) {
-                  ea.field_b = PcmResampler.decodeCp1252Bytes(124, var2);
+                  CanvasInputAndScoreSubmissionSupport.field_b = PcmResampler.decodeCp1252Bytes(124, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("oV7_findcharges", (byte) -119);
                 if (var2 != null) {
@@ -1316,7 +1316,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("V10_escape", (byte) -121);
                 if (var2 != null) {
-                  je.field_b = PcmResampler.decodeCp1252Bytes(124, var2);
+                  DisplayModeEnumerator.field_b = PcmResampler.decodeCp1252Bytes(124, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("V10_stellar", (byte) -122);
                 if (var2 != null) {

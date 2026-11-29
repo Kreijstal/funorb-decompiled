@@ -18,7 +18,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         RuntimeException var6 = null;
         try {
           if (this.field_H == param3) {
-            fa.a(5109);
+            RememberedLoginMethod.requestGuestLogin(5109);
           } else {
             if (this.field_E == param3) {
               this.submitDisplayName(496);

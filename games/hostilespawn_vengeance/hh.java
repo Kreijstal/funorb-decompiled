@@ -55,7 +55,7 @@ final class hh {
           TextInputField.field_U = true;
           MenuSelectionInput.field_e = param1;
           if (MenuSelectionInput.field_e == 0) {
-            var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 113, WeightedCacheEntry.field_u, ne.field_p);
+            var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, 113, WeightedCacheEntry.field_u, ne.field_p);
             var4 = var3_int + 3;
             FullscreenNoticeType.field_b = new int[var4];
             ByteArrayPoolSupport.field_d = new String[var4];
@@ -74,7 +74,7 @@ final class hh {
             FullscreenNoticeType.field_b[var4 - 1] = 1;
             FullscreenFocusCanvas.field_k[1] = 5;
           } else if (MenuSelectionInput.field_e == 1) {
-            var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 105, WeightedCacheEntry.field_u, ne.field_p);
+            var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, 105, WeightedCacheEntry.field_u, ne.field_p);
             var4 = var3_int + 2;
             ByteArrayPoolSupport.field_d = new String[var4];
             FullscreenNoticeType.field_b = new int[var4];
@@ -92,9 +92,9 @@ final class hh {
           } else if (2 != MenuSelectionInput.field_e) {
             if (MenuSelectionInput.field_e == 3) {
               if (GamePacketDiagnostics.field_b.privilegedTasksEnabled) {
-                var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 98, WeightedCacheEntry.field_u, ClientContextException.field_e);
+                var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, 98, WeightedCacheEntry.field_u, ClientContextException.field_e);
               } else {
-                var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 50, WeightedCacheEntry.field_u, MissionMusicFader.field_z);
+                var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, 50, WeightedCacheEntry.field_u, MissionMusicFader.field_z);
               }
               var4 = var3_int + 2;
               ByteArrayPoolSupport.field_d = new String[var4];
@@ -111,7 +111,7 @@ final class hh {
               FullscreenNoticeType.field_b[-1 + var4] = 0;
               FullscreenFocusCanvas.field_k[0] = 5;
             } else if (4 == MenuSelectionInput.field_e) {
-              var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, param0 ^ 119, WeightedCacheEntry.field_u, StatefulWidgetRenderer.field_y);
+              var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, param0 ^ 119, WeightedCacheEntry.field_u, StatefulWidgetRenderer.field_y);
               var4 = 2 + var3_int;
               FullscreenNoticeType.field_b = new int[var4];
               ByteArrayPoolSupport.field_d = new String[var4];
@@ -130,7 +130,7 @@ final class hh {
               if (5 != MenuSelectionInput.field_e) {
                 throw new IllegalArgumentException();
               }
-              var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 62, WeightedCacheEntry.field_u, InteractiveWidget.field_y);
+              var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, 62, WeightedCacheEntry.field_u, InteractiveWidget.field_y);
               var4 = 3 + var3_int;
               ByteArrayPoolSupport.field_d = new String[var4];
               FullscreenNoticeType.field_b = new int[var4];
@@ -150,7 +150,7 @@ final class hh {
               FullscreenFocusCanvas.field_k[1] = 5;
             }
           } else {
-            var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 53, WeightedCacheEntry.field_u, vg.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 + 108, ImageProducerRasterBuffer.field_l));
+            var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, 53, WeightedCacheEntry.field_u, vg.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 + 108, ImageProducerRasterBuffer.field_l));
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(GamePacketDiagnostics.field_c[var5])) {
@@ -166,7 +166,7 @@ final class hh {
             ArrayBlockSupport.copyObjectRange(GamePacketDiagnostics.field_c, 0, EmailFormatValidator.field_o, 0, var4);
             WorldObject.field_k = new String[-1 - var4 + var3_int];
             ArrayBlockSupport.copyObjectRange(GamePacketDiagnostics.field_c, 1 + var4, WorldObject.field_k, 0, -var4 + (var3_int - 1));
-            var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, param0 ^ 102, WeightedCacheEntry.field_u, vg.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 ^ 70, MeshFaceBucketsAndSoundEffects.field_d));
+            var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, param0 ^ 102, WeightedCacheEntry.field_u, vg.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 ^ 70, MeshFaceBucketsAndSoundEffects.field_d));
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(GamePacketDiagnostics.field_c[var5])) {

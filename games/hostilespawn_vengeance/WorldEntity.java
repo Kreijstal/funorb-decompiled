@@ -1056,11 +1056,11 @@ class WorldEntity extends WorldObject {
             }
           }
           if (this.field_i == 128) {
-            this.field_H = im.field_a;
+            this.field_H = ModalDialogUiState.field_a;
             this.field_u = DisplayMode.field_a;
           } else {
             if (129 == this.field_i) {
-              this.field_H = im.field_a;
+              this.field_H = ModalDialogUiState.field_a;
               this.field_u = BreachMissionScript.field_d;
             } else {
               if (this.field_i == 130) {

@@ -38,9 +38,9 @@ final class TileLightingAndSpriteDecoding {
             for (var6 = 0; var6 < var3; var6++) {
               var10[var6] = WhirlpoolHasher.field_d[PcmOutputWorker.bitwiseAnd((int) var21[var6], 255)];
             }
-            var1[var2] = new RgbSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[var2], LabeledWidgetContainer.field_O[var2], TextInputField.field_X[var2], ConfirmedEmailAvailabilityValidator.field_r[var2], var22);
+            var1[var2] = new RgbSprite(RadialSelectorRenderer.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[var2], LabeledWidgetContainer.field_O[var2], TextInputField.field_X[var2], ConfirmedEmailAvailabilityValidator.field_r[var2], var22);
           } else {
-            var15 = vh.field_a[var2];
+            var15 = NineSliceFrame.field_a[var2];
             var11 = var15;
             var9 = var11;
             var5 = var9;
@@ -50,7 +50,7 @@ final class TileLightingAndSpriteDecoding {
             for (var7 = 0; var7 < var3; var7++) {
               var6_ref_int__[var7] = AccountValidationError.bitwiseOr(PcmOutputWorker.bitwiseAnd(-16777216, var15[var7] << 24), WhirlpoolHasher.field_d[PcmOutputWorker.bitwiseAnd((int) var21[var7], 255)]);
             }
-            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[var2], LabeledWidgetContainer.field_O[var2], TextInputField.field_X[var2], ConfirmedEmailAvailabilityValidator.field_r[var2], var17));
+            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(RadialSelectorRenderer.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[var2], LabeledWidgetContainer.field_O[var2], TextInputField.field_X[var2], ConfirmedEmailAvailabilityValidator.field_r[var2], var17));
           }
         }
         if (param0 != 26627) {
@@ -198,7 +198,7 @@ final class TileLightingAndSpriteDecoding {
                 var35[var7_int] <= 31 ||
                 var35[var7_int] >= 38 &&
                 39 >= var35[var7_int]) {
-                var27 = fa.field_d[var35[var7_int]];
+                var27 = RememberedLoginMethod.field_d[var35[var7_int]];
               }
               if (var21 <= 0 &&
                 var22 <= 0 &&
@@ -345,8 +345,8 @@ final class TileLightingAndSpriteDecoding {
           if (param1 > -19) {
             field_b = -46;
           }
-          AccountServiceResult.field_d = new ProgressMessageDialog(im.field_e, ProgressDialog.field_eb, param2, MatchingFieldValidator.field_o, DirectByteStorage.field_i);
-          im.field_e.showDialog(AccountServiceResult.field_d, 101);
+          AccountServiceResult.field_d = new ProgressMessageDialog(ModalDialogUiState.field_e, ProgressDialog.field_eb, param2, MatchingFieldValidator.field_o, DirectByteStorage.field_i);
+          ModalDialogUiState.field_e.showDialog(AccountServiceResult.field_d, 101);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "qa.G(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

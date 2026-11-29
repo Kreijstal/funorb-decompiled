@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rf implements WidgetRenderer {
+final class LabeledCheckboxRenderer implements WidgetRenderer {
     private int field_g;
     static int field_f;
     private int field_h;
@@ -22,7 +22,7 @@ final class rf implements WidgetRenderer {
     static byte[][] field_i;
     private int field_p;
 
-    final static AwtRasterBuffer a(int param0, java.awt.Component param1, int param2, boolean param3) {
+    final static AwtRasterBuffer createAwtRasterBuffer(int param0, java.awt.Component param1, int param2, boolean param3) {
         try {
           Class var4 = null;
           Throwable var4_ref = null;
@@ -106,7 +106,7 @@ final class rf implements WidgetRenderer {
           SoftwareRasterizer.drawRectangleShadow(var8, var9, this.field_a, this.field_k, 5592405);
           SoftwareRasterizer.fillRectangle(var8, var9, this.field_a, this.field_k, var7);
           if (param2 != 15430) {
-            rf.isAsciiLetterOrDigit(true, '\0');
+            LabeledCheckboxRenderer.isAsciiLetterOrDigit(true, '\0');
           }
           if (var11.field_A) {
             SoftwareRasterizer.drawLine(var8, var9, this.field_a + var8, this.field_k + var9, 1);
@@ -132,7 +132,7 @@ final class rf implements WidgetRenderer {
         }
     }
 
-    final static RgbSprite a(int param0) {
+    final static RgbSprite buildFirstDecodedRgbSprite(int param0) {
         int var4_int = 0;
         RgbSprite var4 = null;
         int var5 = HostileSpawn.field_I ? 1 : 0;
@@ -145,15 +145,15 @@ final class rf implements WidgetRenderer {
           for (var4_int = 0; var1 > var4_int; var4_int++) {
             var3[var4_int] = WhirlpoolHasher.field_d[PcmOutputWorker.bitwiseAnd((int) var7[var4_int], 255)];
           }
-          var4 = new RgbSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var3);
+          var4 = new RgbSprite(RadialSelectorRenderer.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var3);
           PendingByteArrayRead.clearSpriteDecodeStaging(92);
           return var4;
         }
-        rf.clearStaticReferences(-63);
+        LabeledCheckboxRenderer.clearStaticReferences(-63);
         for (var4_intLifetime1 = 0; var1 > var4_intLifetime1; var4_intLifetime1++) {
           var3[var4_intLifetime1] = WhirlpoolHasher.field_d[PcmOutputWorker.bitwiseAnd((int) var7[var4_intLifetime1], 255)];
         }
-        var4Lifetime1 = new RgbSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var3);
+        var4Lifetime1 = new RgbSprite(RadialSelectorRenderer.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var3);
         PendingByteArrayRead.clearSpriteDecodeStaging(92);
         return var4Lifetime1;
     }
@@ -207,7 +207,7 @@ final class rf implements WidgetRenderer {
         return true;
     }
 
-    rf(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    LabeledCheckboxRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         this.field_p = 1;
         this.field_b = 1;
         try {

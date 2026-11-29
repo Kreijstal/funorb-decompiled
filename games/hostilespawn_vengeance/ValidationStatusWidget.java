@@ -15,7 +15,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     static int[] field_W;
     static int[] field_U;
     private FieldValidator field_Y;
-    static vh field_N;
+    static NineSliceFrame field_N;
 
     final String getTooltipText(int param0) {
         if (param0 == 34) {

@@ -291,7 +291,7 @@ final class MembershipExpansionPanel {
     }
 
     private final int findButtonAtPoint(int param0, int param1, int param2) {
-        if (null == im.field_g) {
+        if (null == ModalDialogUiState.field_g) {
           return -1;
         }
         if (param0 >= 508 &&
@@ -469,7 +469,7 @@ final class MembershipExpansionPanel {
         int[] var10;
         int[] var11;
         if (null == this.field_i &&
-          ra.field_e != null) {
+          RadialSelectorRenderer.field_e != null) {
           this.field_i = new RgbSprite(622, 47);
           RasterAndKeyboardOperations.pushSpriteRaster(this.field_i, -119);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 622, 47, 4540749, 65793);
@@ -478,10 +478,10 @@ final class MembershipExpansionPanel {
           var11 = AccountCreationResultPanel.buildColorRamp(true, var2, var3);
           var10 = var11;
           var9 = var10;
-          this.drawVerticalGradientText(0, var11, 0, this.field_n, 1, 47, ra.field_e, 622);
+          this.drawVerticalGradientText(0, var11, 0, this.field_n, 1, 47, RadialSelectorRenderer.field_e, 622);
           RasterAndMixerState.popRasterState(false);
           this.field_e = new RgbSprite(475, 24);
-          this.drawScaledGradientText(-4, 24, var9, ra.field_e, 0, ClientAwtAndPacketSupport.field_f, 0.75f, 0, this.field_e, 475);
+          this.drawScaledGradientText(-4, 24, var9, RadialSelectorRenderer.field_e, 0, ClientAwtAndPacketSupport.field_f, 0.75f, 0, this.field_e, 475);
           var8 = AccountCreationResultPanel.buildColorRamp(true, 526344, 526344);
           var5 = new RgbSprite(121, 122);
           RasterAndKeyboardOperations.pushSpriteRaster(var5, -121);
@@ -489,9 +489,9 @@ final class MembershipExpansionPanel {
           SoftwareRasterizer.fillRectangleVerticalGradient(0, var5.field_A / 2, var5.field_z, var5.field_A, 16306250, 15568919);
           var6 = FullscreenFocusCanvas.field_b;
           var7 = ArchiveSourceManager.field_m;
-          this.drawScaledGradientText(-16, var5.field_A, var8, ra.field_e, 0, var6, 0.5f, param0, var5, var5.field_z);
-          this.drawScaledGradientText(20, var5.field_A, var8, ra.field_e, param0 + 0, var7, 0.5f, 0, var5, var5.field_z);
-          this.drawScaledGradientText(var5.field_A / 2 - ra.field_e.field_y + 12, var5.field_A / 3, var8, ra.field_e, 0, LoginPanel.field_E[this.field_t], 0.699999988079071f, 0, var5, var5.field_z);
+          this.drawScaledGradientText(-16, var5.field_A, var8, RadialSelectorRenderer.field_e, 0, var6, 0.5f, param0, var5, var5.field_z);
+          this.drawScaledGradientText(20, var5.field_A, var8, RadialSelectorRenderer.field_e, param0 + 0, var7, 0.5f, 0, var5, var5.field_z);
+          this.drawScaledGradientText(var5.field_A / 2 - RadialSelectorRenderer.field_e.field_y + 12, var5.field_A / 3, var8, RadialSelectorRenderer.field_e, 0, LoginPanel.field_E[this.field_t], 0.699999988079071f, 0, var5, var5.field_z);
           RasterAndMixerState.popRasterState(false);
           this.field_h = new RgbSprite(121, 122);
           RasterAndKeyboardOperations.pushSpriteRaster(this.field_h, -126);
@@ -540,10 +540,10 @@ final class MembershipExpansionPanel {
           PendingServerRequest.field_i.ensureIndexLoaded(-15879) &&
           PendingServerRequest.field_i.tryLoadGroupByName(-8088, "arialish12") &&
           PendingServerRequest.field_i.tryLoadGroupByName(param0 ^ 8149, "pump32")) {
-          im.field_g = SceneryObject.loadNamedIndexedSprite("members_expansion_screen", param0 + 67, "frame", AccountNameAndMenuSupport.field_c);
+          ModalDialogUiState.field_g = SceneryObject.loadNamedIndexedSprite("members_expansion_screen", param0 + 67, "frame", AccountNameAndMenuSupport.field_c);
           CursorNodeHashTable.field_b = MouseInput.a("members_expansion_screen", param0 + 181, "arrow", AccountNameAndMenuSupport.field_c);
           AudioChannelLevels.field_e = ArchiveIndex.loadNamedCoverageFont("arialish12", PendingServerRequest.field_i, 84, AccountNameAndMenuSupport.field_c, "");
-          ra.field_e = ScrollableMenuPane.loadNamedColorBitmapFont(AccountNameAndMenuSupport.field_c, 126, "", PendingServerRequest.field_i, "pump32");
+          RadialSelectorRenderer.field_e = ScrollableMenuPane.loadNamedColorBitmapFont(AccountNameAndMenuSupport.field_c, 126, "", PendingServerRequest.field_i, "pump32");
           FullscreenFocusCanvas.field_j = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("members_expansion_screen", "benefit_orbs", AccountNameAndMenuSupport.field_c, false);
           DropTargetWidgetContainer.field_D = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("members_expansion_screen", "button_text", AccountNameAndMenuSupport.field_c, false);
           InvasionMissionScript.field_h = DelayedPacket.loadNamedRgbSprites(AccountNameAndMenuSupport.field_c, param0 ^ -49, "members_expansion_screen", "button_highlights");
@@ -551,12 +551,12 @@ final class MembershipExpansionPanel {
           AccountNameAndMenuSupport.field_c = null;
         }
         this.buildPanelTextSprites(param0 + 67);
-        if (im.field_g == null) {
+        if (ModalDialogUiState.field_g == null) {
           return;
         }
         this.field_h.draw(376, 339);
         this.field_i.draw(9, 9);
-        im.field_g.drawOpaque(0, 0);
+        ModalDialogUiState.field_g.drawOpaque(0, 0);
         if (null != CursorNodeHashTable.field_b) {
           CursorNodeHashTable.field_b.draw(9, 257);
           CursorNodeHashTable.field_b.drawFlippedHorizontal(558, 257);

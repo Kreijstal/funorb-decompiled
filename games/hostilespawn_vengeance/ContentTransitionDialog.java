@@ -11,7 +11,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     private int field_gb;
     private int field_eb;
     private UiWidget field_bb;
-    private je field_ab;
+    private DisplayModeEnumerator field_ab;
     static RgbSprite[] field_ib;
 
     final void resizeCompleted(int param0) {
@@ -110,7 +110,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
               ne.field_o = stackIn_11_0;
               HuffmanDecoder.field_a = TileLightingAndMenuResources.field_c;
               var2.field_i = 0;
-              PendingAchievementScoreLookup.a(SubtilePosition.field_c, MissionSelectionAndResourceAccess.field_b, s.field_b, ea.field_c, 4122);
+              PendingAchievementScoreLookup.writeProtocolHandshakeHeader(SubtilePosition.field_c, MissionSelectionAndResourceAccess.field_b, s.field_b, CanvasInputAndScoreSubmissionSupport.field_c, 4122);
               RichTextLayout.d(-1, -22370);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -455,7 +455,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             try {
               var10 = DropTargetWidgetContainer.field_F.newInstance(new Object[]{new Integer(var5.field_z), new Integer(var5.field_A), new Integer(MenuWidget.field_eb)});
               var8 = var10;
-              aa.field_e.invoke(var8, new Object[]{new Integer(0), new Integer(0), new Integer(var5.field_z), new Integer(var5.field_A), var6, new Integer(0), new Integer(var5.field_z)});
+              BitWidthAndAppletSessionSupport.field_e.invoke(var8, new Object[]{new Integer(0), new Integer(0), new Integer(var5.field_z), new Integer(var5.field_A), var6, new Integer(0), new Integer(var5.field_z)});
               var7_ref = (java.awt.Cursor) (VolumeRampingMidiPcmStream.field_eb.invoke((Object) (((java.awt.Canvas) (var4)).getToolkit()), new Object[]{var10, new java.awt.Point(var2_int, var3), "FunOrb Custom Cursor"}));
             } catch (java.lang.IllegalAccessException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
