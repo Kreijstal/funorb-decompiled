@@ -120,7 +120,7 @@ final class aa {
           if (param1 != 2429) {
             field_e = (java.lang.reflect.Method) null;
           }
-          o.reloadAppletPage((byte) -61, param0);
+          TormentMissionScript.reloadAppletPage((byte) -61, param0);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "aa.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

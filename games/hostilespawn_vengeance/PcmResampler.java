@@ -191,8 +191,8 @@ final class PcmResampler {
                     aa.field_d[var12].a(true, 128, (int)var8.field_c, var10, var11);
                   }
                 }
-                if (0 <= pj.field_v &&
-                  pj.field_v <= 3) {
+                if (0 <= InfestStationMissionScript.field_v &&
+                  InfestStationMissionScript.field_v <= 3) {
                   var12Lifetime2 = var3;
                   var13 = var4;
                   var12Lifetime2 -= 12;
@@ -201,10 +201,10 @@ final class PcmResampler {
                   var16_double = 2.1561944901923447;
                   var12Lifetime2 = (int)((double)var12Lifetime2 + 28.0 * (Math.sin(var16_double + var14_double) + Math.cos(var16_double + var14_double)));
                   var13 = (int)((double)var13 + 28.0 * (Math.cos(var14_double + var16_double) - Math.sin(var16_double + var14_double)));
-                  GrowableIntArray.field_g[1 & pj.field_v].a(true, 128, (int)var8.field_c, var12Lifetime2, var13);
+                  GrowableIntArray.field_g[1 & InfestStationMissionScript.field_v].a(true, 128, (int)var8.field_c, var12Lifetime2, var13);
                 }
-                if (4 <= pj.field_v &&
-                  pj.field_v <= 5) {
+                if (4 <= InfestStationMissionScript.field_v &&
+                  InfestStationMissionScript.field_v <= 5) {
                   var12Lifetime3 = -12 + var3;
                   var13Lifetime2 = var4 - 12;
                   var14_doubleLifetime1 = 3.141592653589793 * var8.field_c / 128.0;
@@ -213,15 +213,15 @@ final class PcmResampler {
                   var13Lifetime2 = (int)((double)var13Lifetime2 + (Math.cos(var16_doubleLifetime1 + var14_doubleLifetime1) - Math.sin(var14_doubleLifetime1 + var16_doubleLifetime1)) * 28.0);
                   GrowableIntArray.field_g[0].a(true, 128, (int)var8.field_c, var12Lifetime3, var13Lifetime2);
                 }
-                if (pj.field_v >= 10 &&
-                  12 > pj.field_v) {
+                if (InfestStationMissionScript.field_v >= 10 &&
+                  12 > InfestStationMissionScript.field_v) {
                   var12Lifetime4 = var3 - 12;
                   var13Lifetime3 = var4 - 12;
                   var14_doubleLifetime2 = 3.141592653589793 * var8.field_c / 128.0;
                   var16_doubleLifetime2 = 2.1761944901923447;
                   var12Lifetime4 = (int)((double)var12Lifetime4 + (Math.sin(var16_doubleLifetime2 + var14_doubleLifetime2) + Math.cos(var14_doubleLifetime2 + var16_doubleLifetime2)) * 28.0);
                   var13Lifetime3 = (int)((double)var13Lifetime3 + (Math.cos(var14_doubleLifetime2 + var16_doubleLifetime2) - Math.sin(var16_doubleLifetime2 + var14_doubleLifetime2)) * 28.0);
-                  GrowableIntArray.field_g[3 - (1 & pj.field_v)].a(true, 128, (int)var8.field_c, var12Lifetime4, var13Lifetime3);
+                  GrowableIntArray.field_g[3 - (1 & InfestStationMissionScript.field_v)].a(true, 128, (int)var8.field_c, var12Lifetime4, var13Lifetime3);
                 }
               }
               if (FullscreenFocusCanvas.field_d == 0) {
@@ -275,7 +275,7 @@ final class PcmResampler {
                                           }
                                         }
                                       } else {
-                                        var27 = pa.field_i[var8.field_w][var8.field_z % pa.field_i[var8.field_w].length];
+                                        var27 = LockdownMissionScript.field_i[var8.field_w][var8.field_z % LockdownMissionScript.field_i[var8.field_w].length];
                                         var27.a(true, 171, (int)var8.field_c, -12 + var3, var4 - 12);
                                       }
                                     }

@@ -207,7 +207,7 @@ final class hh {
             ByteArrayPoolSupport.field_d[2] = ve.field_d;
             FullscreenFocusCanvas.field_k[0] = 5;
             FullscreenFocusCanvas.field_k[1] = 2;
-            ByteArrayPoolSupport.field_d[4] = an.field_f;
+            ByteArrayPoolSupport.field_d[4] = BreachMissionScript.field_f;
             FullscreenNoticeType.field_b[3] = 1;
             ByteArrayPoolSupport.field_d[5] = "";
             ByteArrayPoolSupport.field_d[3] = AsyncUrlDownload.field_i;

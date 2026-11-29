@@ -142,7 +142,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     final void showAccountCreationConnectionFailure(int param0) {
-        this.showAccountCreationResult(an.createAccountErrorResult(248, -10, ProgressMessageDialog.field_sb), true, true);
+        this.showAccountCreationResult(BreachMissionScript.createAccountErrorResult(248, -10, ProgressMessageDialog.field_sb), true, true);
         if (param0 >= -60) {
           CharSequence[] var3 = (CharSequence[]) null;
           AccountCreationResultPanel.a((byte) -124, (CharSequence[]) null);

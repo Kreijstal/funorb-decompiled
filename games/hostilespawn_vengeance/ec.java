@@ -21,7 +21,7 @@ final class ec {
         try {
           var2_int = 0;
           for (var3 = 0; var3 < param0.length; var3++) {
-            var2_int = var2_int + pa.countSetBits((byte) -19, param0[var3]);
+            var2_int = var2_int + LockdownMissionScript.countSetBits((byte) -19, param0[var3]);
           }
           if (param1 != 19) {
             field_d = (byte[]) null;
@@ -95,7 +95,7 @@ final class ec {
           aa.field_a = MenuSelectionInput.field_i;
           VerticalScrollbar.field_Jb = 99;
           ln.field_q = 98;
-          la.field_g = ql.field_c;
+          la.field_g = MissionScript.field_c;
           ha.field_v = 96;
           VerticalScrollbar.field_Ob = m.field_h;
         } else {
@@ -103,7 +103,7 @@ final class ec {
           la.field_g = 98;
           aa.field_a = 96;
           VerticalScrollbar.field_Ob = 97;
-          ln.field_q = ql.field_c;
+          ln.field_q = MissionScript.field_c;
           VerticalScrollbar.field_Jb = ResourceArchive.field_b;
           ha.field_v = MenuSelectionInput.field_i;
           DualLinkNodeDeque.field_b = m.field_h;
@@ -153,7 +153,7 @@ final class ec {
           aa.field_a = MenuSelectionInput.field_i;
           VerticalScrollbar.field_Jb = 99;
           ln.field_q = 98;
-          la.field_g = ql.field_c;
+          la.field_g = MissionScript.field_c;
           ha.field_v = 96;
           VerticalScrollbar.field_Ob = m.field_h;
         } else {
@@ -161,7 +161,7 @@ final class ec {
           la.field_g = 98;
           aa.field_a = 96;
           VerticalScrollbar.field_Ob = 97;
-          ln.field_q = ql.field_c;
+          ln.field_q = MissionScript.field_c;
           VerticalScrollbar.field_Jb = ResourceArchive.field_b;
           ha.field_v = MenuSelectionInput.field_i;
           DualLinkNodeDeque.field_b = m.field_h;

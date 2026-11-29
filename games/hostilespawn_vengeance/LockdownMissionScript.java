@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pa extends ql {
+final class LockdownMissionScript extends MissionScript {
     private we[] field_h;
     private v field_k;
     private v field_e;
@@ -13,10 +13,10 @@ final class pa extends ql {
     private v field_j;
     private oj[] field_m;
 
-    final String a(boolean param0) {
+    final String getMissionBriefingText(boolean param0) {
         if (param0) {
           oj var3 = (oj) null;
-          this.a((oj) null, (byte) 32);
+          this.isDoorLocked((oj) null, (byte) 32);
         }
         if (ha.field_t == 10) {
           return ac.field_f;
@@ -80,7 +80,7 @@ final class pa extends ql {
         try {
           if (param3) {
             var54 = (int[]) null;
-            pa.a((p) null, -67, (int[]) null, true);
+            LockdownMissionScript.a((p) null, -67, (int[]) null, true);
           }
           var6 = param0.field_i;
           var7 = param0.field_c;
@@ -198,8 +198,8 @@ final class pa extends ql {
                     }
                     if ((decompiledFrameRemainder0) &&
                       (decompiledFrameCompleted0)) {
-                      if (!fb.a(var25, (byte) 43, var29, var16, var23, var11, var27, var18, var9)) {
-                        stackIn_69_0 = (fb.a(var29, (byte) 43, var25, var16, var23, var11, var27, var18, var9)) ? 1 : 0;
+                      if (!HostileRevenantMissionScript.a(var25, (byte) 43, var29, var16, var23, var11, var27, var18, var9)) {
+                        stackIn_69_0 = (HostileRevenantMissionScript.a(var29, (byte) 43, var25, var16, var23, var11, var27, var18, var9)) ? 1 : 0;
                       } else {
                         stackIn_69_0 = 1;
                       }
@@ -343,7 +343,7 @@ final class pa extends ql {
         }
     }
 
-    final void a(int param0, p param1) {
+    final void onMissionPickupCollected(int param0, p param1) {
         int var4 = 0;
         int var3_int = 0;
         int var5 = 0;
@@ -377,7 +377,7 @@ final class pa extends ql {
         field_i = (RgbSprite[][]) null;
         if (param0 <= 118) {
           CipherPacketBuffer var2 = (CipherPacketBuffer) null;
-          pa.a((byte) 6, (short[]) null, 99, (CipherPacketBuffer) null);
+          LockdownMissionScript.a((byte) 6, (short[]) null, 99, (CipherPacketBuffer) null);
         }
     }
 
@@ -405,7 +405,7 @@ final class pa extends ql {
         return var1;
     }
 
-    final void e(int param0) {
+    final void initializeMission(int param0) {
         GridPoint[] var2;
         int var3;
         int var4;
@@ -471,7 +471,7 @@ final class pa extends ql {
         this.field_e.field_l = 0;
     }
 
-    final boolean b(int param0) {
+    final boolean drawMarkersAndAllowDefaultOverlay(int param0) {
         int var4 = 0;
         int var2;
         we[] var3;
@@ -497,7 +497,7 @@ final class pa extends ql {
         return false;
     }
 
-    final void d(int param0) {
+    final void updateMission(int param0) {
         int var8 = 0;
         int stackIn_10_0 = 0;
         int stackIn_10_1 = 0;
@@ -556,7 +556,7 @@ final class pa extends ql {
               ca.a(stackIn_24_0, stackIn_25_1, var10, true, var7_intLifetime1);
               SocketArchiveNetworkClient.field_y[var6].field_e = -1;
             }
-            if (!uf.field_h) {
+            if (!MedicalMissionScript.field_h) {
               for (var8 = 0; this.field_m.length > var8; var8++) {
                 var7 = this.field_m[var8];
                 if (var7.field_N) {
@@ -588,7 +588,7 @@ final class pa extends ql {
             }
             if (var5 != 0) {
               if (((0 == this.field_j.field_l)) &&
-                (!(!uf.field_h))) {
+                (!(!MedicalMissionScript.field_h))) {
                 this.field_j.field_d = var3.field_g * 24 - 100;
                 this.field_j.field_l = var3.field_e * 24;
               }
@@ -601,7 +601,7 @@ final class pa extends ql {
               this.field_k.field_l = 24 * var3.field_e - 100;
             } else {
               if (((0 == this.field_j.field_l)) &&
-                (!(!uf.field_h))) {
+                (!(!MedicalMissionScript.field_h))) {
                 this.field_j.field_d = var3.field_g * 24 - 100;
                 this.field_j.field_l = var3.field_e * 24;
               }
@@ -609,7 +609,7 @@ final class pa extends ql {
             }
           }
           if (0 == this.field_j.field_l &&
-            uf.field_h) {
+            MedicalMissionScript.field_h) {
             this.field_j.field_d = var3.field_g * 24 - 100;
             this.field_j.field_l = var3.field_e * 24;
           }
@@ -620,17 +620,17 @@ final class pa extends ql {
           this.field_e.field_l = -60 + var3.field_e * 24;
         }
         if (ha.field_t == 0) {
-          super.d(-1);
+          super.updateMission(-1);
         }
     }
 
-    final void b(byte param0) {
+    final void drawMissionPrompts(byte param0) {
         int var3 = 0;
         int var2;
         int var4;
         int var2Lifetime1;
         var4 = HostileSpawn.field_I ? 1 : 0;
-        if (uf.field_h) {
+        if (MedicalMissionScript.field_h) {
           var2 = id.field_A.stringWidth(bm.field_e[11]) + 10;
           SoftwareRasterizer.fillRectangleAlpha(100, 40, var2, 20, 0, 128);
           SoftwareRasterizer.drawRectangleOutline(100, 40, var2, 20, 16776960);
@@ -703,7 +703,7 @@ final class pa extends ql {
             }
           }
           if (param0 != 87) {
-            pa.countSetBits((byte) 98, 124);
+            LockdownMissionScript.countSetBits((byte) 98, 124);
           }
           stackIn_18_0 = (short[]) (param1);
           return stackIn_18_0;
@@ -727,7 +727,7 @@ final class pa extends ql {
         }
     }
 
-    final boolean a(oj param0, byte param1) {
+    final boolean isDoorLocked(oj param0, byte param1) {
         RuntimeException var3 = null;
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_9_0 = null;
@@ -738,7 +738,7 @@ final class pa extends ql {
           if (param1 != -5) {
             this.field_g = (v[]) null;
           }
-          stackIn_6_0 = (param0.field_N) && (!uf.field_h);
+          stackIn_6_0 = (param0.field_N) && (!MedicalMissionScript.field_h);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -754,12 +754,12 @@ final class pa extends ql {
         }
     }
 
-    final void c(int param0) {
-        if (!uf.field_h) {
+    final void onMissionEnded(int param0) {
+        if (!MedicalMissionScript.field_h) {
           ti.a(233, (byte) -120, 22);
         }
         if (param0 != 0) {
-          this.e(-21);
+          this.initializeMission(-21);
         }
     }
 
@@ -775,7 +775,7 @@ final class pa extends ql {
         return param1 & 255;
     }
 
-    public pa() {
+    public LockdownMissionScript() {
         this.field_h = new we[5];
     }
 

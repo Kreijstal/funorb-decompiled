@@ -65,7 +65,7 @@ final class dc {
           if (150 > tk.field_e) {
             il.field_f.drawHalfSize(var3, var4);
           } else {
-            ob.field_C.drawWithOpacity(var3 + 15, 10 + var4, var5);
+            NightmareMissionScript.field_C.drawWithOpacity(var3 + 15, 10 + var4, var5);
           }
           var6 = tk.field_e - 125;
           if (var6 > 0 &&
@@ -98,7 +98,7 @@ final class dc {
         SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_e, SoftwareRasterizer.field_k, 0, -var5 + 256);
         eh.popRasterState(false);
         if (150 <= tk.field_e) {
-          ob.field_C.drawWithOpacity(var3 + 15, 10 + var4, var5);
+          NightmareMissionScript.field_C.drawWithOpacity(var3 + 15, 10 + var4, var5);
           var6Lifetime1 = tk.field_e - 125;
           if (var6Lifetime1 > 0 &&
             var6Lifetime1 < 50) {

@@ -287,7 +287,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             throw new IllegalStateException();
           }
           if (var4 == 1) {
-            var5_int = pj.a(la.b(false), SecondaryNodeDequeIterator.b(-109), 29280);
+            var5_int = InfestStationMissionScript.a(la.b(false), SecondaryNodeDequeIterator.b(-109), 29280);
             if (-1 != var5_int) {
               hj.a(ea.field_a, km.field_x, 0, var5_int);
               ea.field_a = null;
@@ -357,7 +357,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             s.field_b.writeCipheredByte(19319, 17);
           }
           if (var4 == 11) {
-            o.reloadAppletPage((byte) -98, BufferedRandomAccessFile.c(-1));
+            TormentMissionScript.reloadAppletPage((byte) -98, BufferedRandomAccessFile.c(-1));
           }
           if (var4 == 12) {
             StandardContentDialog.a(-320, hj.d(param1 + 71), BufferedRandomAccessFile.c(-1));
@@ -669,7 +669,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               if (GameCanvas.field_d.tryLoadGroupByName(param1 ^ -14784, "")) {
                 MusicPatchPcmStream.loadSharedInterfaceText(param1 - 9839, GameCanvas.field_d);
                 GameCanvas.field_d = null;
-                ql.f(param1 ^ 14668);
+                MissionScript.resetGameTiming(param1 ^ 14668);
               }
             } else {
               GameCanvas.field_d = null;
@@ -705,7 +705,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           im.field_c = null;
           ll.field_b = null;
           bm.a((byte) -113, (java.applet.Applet) (this));
-          ql.f(8036);
+          MissionScript.resetGameTiming(8036);
           pb.field_Kb = 10;
         }
         if (pb.field_Kb == 10) {
@@ -732,10 +732,10 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (pb.field_Kb == 13) {
           var3Lifetime2 = 1;
-          if (dd.field_i != null) {
-            stackIn_136_0 = (!dd.field_i.a((byte) -52)) ? 0 : 1;
+          if (BridgeMissionScript.field_i != null) {
+            stackIn_136_0 = (!BridgeMissionScript.field_i.a((byte) -52)) ? 0 : 1;
             var3Lifetime2 = stackIn_136_0;
-            gj.a(20, dd.field_i.field_b, dd.field_i.field_f);
+            gj.a(20, BridgeMissionScript.field_i.field_b, BridgeMissionScript.field_i.field_f);
           }
           if (var3Lifetime2 != 0) {
             pb.field_Kb = 20;

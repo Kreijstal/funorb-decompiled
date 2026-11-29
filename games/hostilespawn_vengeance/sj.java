@@ -123,7 +123,7 @@ final class sj {
         MusicTrack var1 = null;
         MusicTrack var2 = null;
         int var4 = 0;
-        ql stackIn_9_0 = null;
+        MissionScript stackIn_9_0 = null;
         CrossfadingMidiPcmStream stackIn_11_0 = null;
         int stackIn_12_1 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -148,7 +148,7 @@ final class sj {
           } else {
             stackIn_9_0 = q.field_g;
           }
-          ni.field_e = ((ql) (Object) stackIn_9_0).a(TextHotspotBounds.field_m[0].field_j, false, (byte) 109);
+          ni.field_e = ((MissionScript) (Object) stackIn_9_0).isAlternateMusicRegion(TextHotspotBounds.field_m[0].field_j, false, (byte) 109);
           stackIn_11_0 = ha.field_w;
           if (!ni.field_e) {
             stackIn_12_1 = 1048576;

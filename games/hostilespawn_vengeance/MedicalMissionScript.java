@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class uf extends ql {
+final class MedicalMissionScript extends MissionScript {
     static int[] field_d;
     static IndexedSprite[] field_g;
     static RgbSprite[] field_i;
@@ -9,7 +9,7 @@ final class uf extends ql {
     static int[] field_f;
     static boolean field_h;
 
-    final void b(byte param0) {
+    final void drawMissionPrompts(byte param0) {
         int var2;
         if (vg.field_e[0].field_a != 1) {
           if (vg.field_e[1].field_a == 1 &&
@@ -85,7 +85,7 @@ final class uf extends ql {
         vg.field_e[3].field_a = 0;
     }
 
-    final void e(int param0) {
+    final void initializeMission(int param0) {
         SocketArchiveNetworkClient.field_y = new GridPoint[3];
         SocketArchiveNetworkClient.field_y[0] = new GridPoint(ln.field_a.field_v[0], ln.field_a.field_v[1]);
         SocketArchiveNetworkClient.field_y[1] = new GridPoint(ln.field_a.field_v[2], ln.field_a.field_v[3]);
@@ -100,7 +100,7 @@ final class uf extends ql {
         vg.field_e[param0].field_a = 1;
     }
 
-    final boolean a(oj param0, byte param1) {
+    final boolean isDoorLocked(oj param0, byte param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -112,7 +112,7 @@ final class uf extends ql {
             return true;
           }
           if (param1 != -5) {
-            this.c(-111);
+            this.onMissionEnded(-111);
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -144,12 +144,12 @@ final class uf extends ql {
         }
     }
 
-    final String a(boolean param0) {
+    final String getMissionBriefingText(boolean param0) {
         int var2 = 0;
         int var2Lifetime1;
         if (param0) {
           IntrusiveNode var3 = (IntrusiveNode) null;
-          uf.a((IntrusiveNode) null, (IntrusiveNode) null, (byte) 16);
+          MedicalMissionScript.a((IntrusiveNode) null, (IntrusiveNode) null, (byte) 16);
           var2 = ha.field_t;
           if (var2 != 6) {
             if (var2 == 9) {
@@ -175,7 +175,7 @@ final class uf extends ql {
         return vb.field_Fb;
     }
 
-    public uf() {
+    public MedicalMissionScript() {
     }
 
     final static void a(int param0, int param1, int param2, boolean param3, int param4, int param5, int param6) {
@@ -231,8 +231,8 @@ final class uf extends ql {
                 }
               }
             }
-            uf.a(param0, var8, param2, param3, param4, param5, var9);
-            uf.a(var10, param1, param2 ^ 0, param3, param4, var8, param6);
+            MedicalMissionScript.a(param0, var8, param2, param3, param4, param5, var9);
+            MedicalMissionScript.a(var10, param1, param2 ^ 0, param3, param4, var8, param6);
             return;
           }
           for (var7_intLifetime1 = param1 - 1; param5 < var7_intLifetime1; var7_intLifetime1--) {
@@ -253,7 +253,7 @@ final class uf extends ql {
         }
     }
 
-    final void c(int param0) {
+    final void onMissionEnded(int param0) {
         if (param0 != 0) {
           field_f = (int[]) null;
           ti.a(234, (byte) 73, 21);
@@ -262,7 +262,7 @@ final class uf extends ql {
         ti.a(234, (byte) 73, 21);
     }
 
-    final void d(int param0) {
+    final void updateMission(int param0) {
         int var3;
         GridPoint var4;
         int var3Lifetime1;
@@ -272,7 +272,7 @@ final class uf extends ql {
           return;
         }
         if (0 == ha.field_t) {
-          super.d(param0 + 0);
+          super.updateMission(param0 + 0);
           return;
         }
         if (vg.field_e[1].field_a != 0) {

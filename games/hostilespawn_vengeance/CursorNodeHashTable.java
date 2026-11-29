@@ -202,8 +202,8 @@ final class CursorNodeHashTable {
                 }
                 if ((decompiledFrameRemainder0) &&
                   (decompiledFrameCompleted0)) {
-                  if (!fb.a(var20, (byte) 43, var24, var11, var18, var8, var22, var13, var6)) {
-                    stackIn_50_0 = (fb.a(var24, (byte) 43, var20, var11, var18, var8, var22, var13, var6)) ? 1 : 0;
+                  if (!HostileRevenantMissionScript.a(var20, (byte) 43, var24, var11, var18, var8, var22, var13, var6)) {
+                    stackIn_50_0 = (HostileRevenantMissionScript.a(var24, (byte) 43, var20, var11, var18, var8, var22, var13, var6)) ? 1 : 0;
                   } else {
                     stackIn_50_0 = 1;
                   }

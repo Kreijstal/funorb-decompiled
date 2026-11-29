@@ -255,7 +255,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("misdat0", (byte) -120);
                 if (null != var2) {
-                  pk.field_j = PcmResampler.a(123, var2);
+                  PlanetsideMissionScript.field_j = PcmResampler.a(123, var2);
                 }
                 var2 = AccountRegistrationPanel.b("scorenum", (byte) -120);
                 if (var2 != null) {
@@ -1284,7 +1284,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("oV7_findcharges", (byte) -119);
                 if (var2 != null) {
-                  pk.field_n = PcmResampler.a(127, var2);
+                  PlanetsideMissionScript.field_n = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("oV7_plantcharges", (byte) -120);
                 if (null != var2) {
@@ -1324,7 +1324,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("oV10_findqueen", (byte) -128);
                 if (var2 != null) {
-                  o.field_l = PcmResampler.a(126, var2);
+                  TormentMissionScript.field_l = PcmResampler.a(126, var2);
                 }
                 var2 = AccountRegistrationPanel.b("oV10_killqueen", (byte) -123);
                 if (null != var2) {
@@ -1508,7 +1508,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("keycode_w", (byte) -119);
                 if (var2 != null) {
-                  ql.field_c = 255 & var2[0];
+                  MissionScript.field_c = 255 & var2[0];
                 }
                 var2 = AccountRegistrationPanel.b("keycode_a", (byte) -119);
                 if (var2 != null) {

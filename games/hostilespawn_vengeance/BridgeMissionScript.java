@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dd extends ql {
+final class BridgeMissionScript extends MissionScript {
     static RgbSprite field_j;
     private GridPoint[] field_h;
     private GridPoint field_k;
@@ -16,9 +16,9 @@ final class dd extends ql {
     private v field_p;
     static IndexedSprite[] field_n;
 
-    final String a(boolean param0) {
+    final String getMissionBriefingText(boolean param0) {
         if (param0) {
-          this.a(false);
+          this.getMissionBriefingText(false);
         }
         if (9 == ha.field_t) {
           return jk.field_a;
@@ -469,7 +469,7 @@ final class dd extends ql {
             }
           }
           if (q.field_g != null) {
-            q.field_g.b((byte) 115);
+            q.field_g.drawMissionPrompts((byte) 115);
           }
           var1_intLifetime1 = -98 / ((param0 + 81) / 35);
           return;
@@ -487,7 +487,7 @@ final class dd extends ql {
         return (FrameTimer) ((Object) new NanoFrameTimer());
     }
 
-    final void c(int param0) {
+    final void onMissionEnded(int param0) {
         int var3 = 0;
         int var4 = HostileSpawn.field_I ? 1 : 0;
         if (param0 != 0) {
@@ -505,7 +505,7 @@ final class dd extends ql {
         }
     }
 
-    final void b(byte param0) {
+    final void drawMissionPrompts(byte param0) {
         int var2 = -99 / ((-48 - param0) / 38);
         if (this.field_d.field_l > 0 &&
           !this.field_d.a((byte) -87)) {
@@ -521,13 +521,13 @@ final class dd extends ql {
         field_i = null;
         field_o = (int[][]) null;
         if (!param0) {
-          dd.g(73);
+          BridgeMissionScript.g(73);
         }
         field_j = null;
         field_n = null;
     }
 
-    final void e(int param0) {
+    final void initializeMission(int param0) {
         int incrementValue$0 = 0;
         int[] var2;
         int var3;
@@ -579,7 +579,7 @@ final class dd extends ql {
         }
     }
 
-    final void d(int param0) {
+    final void updateMission(int param0) {
         int var4_int = 0;
         int var5 = 0;
         int var3;
@@ -647,7 +647,7 @@ final class dd extends ql {
           if (LabeledWidgetContainer.field_E.field_g - 1 > var8.field_g) {
             if ((((ng.field_u & 15) == 0)) &&
               (!(this.field_g))) {
-              this.a(this.field_k, param0 + 0);
+              this.placeAmmoPickupIfAbsent(this.field_k, param0 + 0);
             }
             decompiledFrameRemainder0 = false;
           }
@@ -655,7 +655,7 @@ final class dd extends ql {
             if (1 + LabeledWidgetContainer.field_E.field_g < var8.field_g) {
               if ((((ng.field_u & 15) == 0)) &&
                 (!(this.field_g))) {
-                this.a(this.field_k, param0 + 0);
+                this.placeAmmoPickupIfAbsent(this.field_k, param0 + 0);
               }
               decompiledFrameRemainder0 = false;
             }
@@ -663,7 +663,7 @@ final class dd extends ql {
               if (var8.field_e != 1 + LabeledWidgetContainer.field_E.field_e) {
                 if ((((ng.field_u & 15) == 0)) &&
                   (!(this.field_g))) {
-                  this.a(this.field_k, param0 + 0);
+                  this.placeAmmoPickupIfAbsent(this.field_k, param0 + 0);
                 }
                 decompiledFrameRemainder0 = false;
               }
@@ -675,12 +675,12 @@ final class dd extends ql {
         }
         if ((decompiledFrameRemainder0) && ((ng.field_u & 15) == 0 &&
           !this.field_g)) {
-          this.a(this.field_k, param0 + 0);
+          this.placeAmmoPickupIfAbsent(this.field_k, param0 + 0);
         }
 
     }
 
-    public dd() {
+    public BridgeMissionScript() {
         this.field_h = new GridPoint[6];
         this.field_e = new oj[10];
     }

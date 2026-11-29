@@ -80,7 +80,7 @@ final class IntrusiveDequeCursor {
               stackIn_14_0 = TextLineMetrics.field_g.length - 1;
               return stackIn_14_0;
             }
-            if (TextLineMetrics.field_g[var1_int] <= vj.field_s) {
+            if (TextLineMetrics.field_g[var1_int] <= InvasionMissionScript.field_s) {
               var1_int++;
               continue;
             }

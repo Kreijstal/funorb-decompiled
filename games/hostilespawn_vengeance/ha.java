@@ -194,7 +194,7 @@ final class ha extends DefaultTextWidgetRenderer {
         var4 = HostileSpawn.field_I ? 1 : 0;
         try {
           RasterProjectionViewport.useRasterClip();
-          pk.field_i = new int[260];
+          PlanetsideMissionScript.field_i = new int[260];
           SocketArchiveNetworkClient.field_w = 11;
           var1_int = 0;
           if (param0 != 255) {
@@ -202,13 +202,13 @@ final class ha extends DefaultTextWidgetRenderer {
           }
           while (var1_int < 256) {
             var2 = 15.0;
-            pk.field_i[var1_int] = (int)(255.0 * Math.pow((double)((float)var1_int / 256.0f), var2));
+            PlanetsideMissionScript.field_i[var1_int] = (int)(255.0 * Math.pow((double)((float)var1_int / 256.0f), var2));
             var1_int++;
           }
           var5 = 256;
           var1_intLifetime1 = var5;
-          while (pk.field_i.length > var5) {
-            pk.field_i[var5] = 255;
+          while (PlanetsideMissionScript.field_i.length > var5) {
+            PlanetsideMissionScript.field_i[var5] = 255;
             var5++;
           }
           return;

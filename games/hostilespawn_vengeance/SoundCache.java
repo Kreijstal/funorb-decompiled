@@ -299,7 +299,7 @@ final class SoundCache {
           if (1 == ln.field_a.field_m) {
             SoftwareRasterizer.clearRaster();
           } else {
-            uf.field_i[4].drawOpaque(-24 + -var3 / 16, -var4 / 16 - 24);
+            MedicalMissionScript.field_i[4].drawOpaque(-24 + -var3 / 16, -var4 / 16 - 24);
           }
           stackIn_11_0 = qa.field_b;
           if (80 > qa.field_b) {
@@ -422,11 +422,11 @@ final class SoundCache {
                   bm.field_c != 0 ||
                   rl.field_c != 2 ||
                   ha.field_t == 14) && (-1 == var39[var7] ||
-                  !(0 >= DisplayMode.field_b[var22].field_a)) && (!pa.field_d ||
+                  !(0 >= DisplayMode.field_b[var22].field_a)) && (!LockdownMissionScript.field_d ||
                   var16[var7] ||
-                  !var17[var7]) && pk.field_d[var40[var7]] != null) {
+                  !var17[var7]) && PlanetsideMissionScript.field_d[var40[var7]] != null) {
                   var8 = -var3 + 24 * var21;
-                  pk.field_d[var40[var7]].draw(var8, var9);
+                  PlanetsideMissionScript.field_d[var40[var7]].draw(var8, var9);
                 }
               }
             }
@@ -492,8 +492,8 @@ final class SoundCache {
               }
               SoftwareRasterizer.drawRectangleOutlineAlpha(stackIn_123_0, stackIn_123_1, stackIn_123_2, stackIn_123_3, stackIn_123_4, stackIn_124_5 >> 1);
             }
-            if (vj.field_g != 1) {
-              if (vj.field_g == 2) {
+            if (InvasionMissionScript.field_g != 1) {
+              if (InvasionMissionScript.field_g == 2) {
                 ad.a((byte) -118);
               }
             } else {
@@ -510,9 +510,9 @@ final class SoundCache {
             if (null != pf.field_I) {
               id.field_A.drawCentred(pf.field_I, lh.field_a, -8 + SpriteBase.field_d, 16772608, 0);
             }
-            dd.g(-125);
+            BridgeMissionScript.g(-125);
             decompiledFrameRemainder0 = (null == q.field_g ||
-              q.field_g.b(96));
+              q.field_g.drawMarkersAndAllowDefaultOverlay(96));
             if (decompiledFrameRemainder0) {
               if (ModalDialog.field_L <= 1) {
                 stackIn_140_0 = (ModalDialog.field_L == -1) ? 1 : 0;
@@ -565,7 +565,7 @@ final class SoundCache {
           }
           if ((decompiledFrameRemainder1) &&
             (decompiledFrameRemainder0)) {
-            uf.field_i[4].drawOpaque(-(uf.field_i[4].field_z / 2) + 320, 240 - uf.field_i[4].field_A / 2);
+            MedicalMissionScript.field_i[4].drawOpaque(-(MedicalMissionScript.field_i[4].field_z / 2) + 320, 240 - MedicalMissionScript.field_i[4].field_A / 2);
           }
           if (decompiledFrameRemainder1) {
             var6Lifetime1 = 0;

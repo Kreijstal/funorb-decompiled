@@ -49,7 +49,7 @@ final class rl {
         } else {
           stackIn_12_0 = m.field_q - param1;
         }
-        pk.field_m = stackIn_12_0;
+        PlanetsideMissionScript.field_m = stackIn_12_0;
         if (SoftwareRasterizer.field_j << 2 > v.field_g) {
           if (SoftwareRasterizer.field_j << 2 > BufferedRandomAccessFile.field_p) {
             BufferedRandomAccessFile.field_p = SoftwareRasterizer.field_j << 2;
@@ -62,18 +62,18 @@ final class rl {
             v.field_g = SoftwareRasterizer.field_a << 2;
           }
         }
-        if (SoftwareRasterizer.field_b << 2 > pk.field_m) {
+        if (SoftwareRasterizer.field_b << 2 > PlanetsideMissionScript.field_m) {
           if (DefaultTextWidgetRenderer.field_r < SoftwareRasterizer.field_b << 2) {
             DefaultTextWidgetRenderer.field_r = SoftwareRasterizer.field_b << 2;
           }
-          pk.field_m = SoftwareRasterizer.field_b << 2;
+          PlanetsideMissionScript.field_m = SoftwareRasterizer.field_b << 2;
         }
         if (param0 != -19104) {
           return;
         }
         if (DefaultTextWidgetRenderer.field_r > SoftwareRasterizer.field_l << 2) {
-          if (SoftwareRasterizer.field_l << 2 < pk.field_m) {
-            pk.field_m = SoftwareRasterizer.field_l << 2;
+          if (SoftwareRasterizer.field_l << 2 < PlanetsideMissionScript.field_m) {
+            PlanetsideMissionScript.field_m = SoftwareRasterizer.field_l << 2;
           }
           DefaultTextWidgetRenderer.field_r = SoftwareRasterizer.field_l << 2;
         }

@@ -34,7 +34,7 @@ final class sa {
         try {
           var2_int = ln.field_a.field_u[param1];
           if (ln.field_a.field_r[param1] &&
-            pa.field_d &&
+            LockdownMissionScript.field_d &&
             ln.field_a.field_c[param1] == 2) {
             var2_int = 0;
           }

@@ -32,12 +32,12 @@ final class gm {
           DropTargetWidgetContainer.field_I = BoundedRandomAccessFile.field_b;
           if (255 != param3) {
             if (param3 < 100) {
-              ValidationStatusIcon.field_H = an.createAccountErrorResult(param3, -10, param1);
+              ValidationStatusIcon.field_H = BreachMissionScript.createAccountErrorResult(param3, -10, param1);
             } else {
               if (param3 <= 105) {
                 ValidationStatusIcon.field_H = vf.createAccountSuggestionsResult(param2, true);
               } else {
-                ValidationStatusIcon.field_H = an.createAccountErrorResult(param3, -10, param1);
+                ValidationStatusIcon.field_H = BreachMissionScript.createAccountErrorResult(param3, -10, param1);
               }
             }
           } else {

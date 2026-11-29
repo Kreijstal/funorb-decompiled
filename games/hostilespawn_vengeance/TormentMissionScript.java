@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class o extends ql {
+final class TormentMissionScript extends MissionScript {
     private GridPoint[] field_h;
     private GridPoint field_m;
     static String field_l;
@@ -53,7 +53,7 @@ final class o extends ql {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean drawMarkersAndAllowDefaultOverlay(int param0) {
         int var4 = 0;
         we[] var2;
         int var3;
@@ -73,7 +73,7 @@ final class o extends ql {
         return false;
     }
 
-    final void e(int param0) {
+    final void initializeMission(int param0) {
         int var3 = 0;
         int var4 = HostileSpawn.field_I ? 1 : 0;
         int[] var7 = ln.field_a.field_v;
@@ -95,7 +95,7 @@ final class o extends ql {
         LabeledWidgetContainer.field_E.setCoordinates(-1, param0 + 8360, -1);
     }
 
-    final void c(int param0) {
+    final void onMissionEnded(int param0) {
         int var2;
         int var3;
         int var4;
@@ -121,7 +121,7 @@ final class o extends ql {
         return;
     }
 
-    final void d(int param0) {
+    final void updateMission(int param0) {
         int var2 = 0;
         GridPoint var3 = TextHotspotBounds.field_m[0].field_j;
         int var2Lifetime1;
@@ -146,7 +146,7 @@ final class o extends ql {
         }
     }
 
-    final void b(byte param0) {
+    final void drawMissionPrompts(byte param0) {
         int var3 = 0;
         int var4 = HostileSpawn.field_I ? 1 : 0;
         GridPoint var2 = TextHotspotBounds.field_m[0].field_j;
@@ -169,14 +169,14 @@ final class o extends ql {
         }
     }
 
-    final String a(boolean param0) {
+    final String getMissionBriefingText(boolean param0) {
         if (param0) {
           field_e = false;
         }
         return MembershipExpansionPanel.field_m;
     }
 
-    public o() {
+    public TormentMissionScript() {
         this.field_h = new GridPoint[2];
         this.field_f = new we[2];
     }

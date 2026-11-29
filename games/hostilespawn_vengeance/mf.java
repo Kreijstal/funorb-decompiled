@@ -26,7 +26,7 @@ final class mf {
               return;
             }
             if (q.field_g != null) {
-              q.field_g.c(0);
+              q.field_g.onMissionEnded(0);
             }
             regionExit1: {
               if (bm.field_c == 0 &&

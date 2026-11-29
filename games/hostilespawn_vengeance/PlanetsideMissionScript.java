@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pk extends ql {
+final class PlanetsideMissionScript extends MissionScript {
     static String field_n;
     static int field_m;
     static char[] field_g;
@@ -29,15 +29,15 @@ final class pk extends ql {
         TextInputField.field_U = false;
     }
 
-    final String a(boolean param0) {
+    final String getMissionBriefingText(boolean param0) {
         if (param0) {
-          this.d(90);
+          this.updateMission(90);
           return tc.field_e;
         }
         return tc.field_e;
     }
 
-    final void e(int param0) {
+    final void initializeMission(int param0) {
         this.field_f = new GridPoint(ln.field_a.field_v[2], ln.field_a.field_v[3]);
         this.field_h = new v(ke.field_w, 0, param0);
         this.field_h.field_m = Math.min(this.field_h.field_m, this.field_h.field_i.stringWidth(this.field_h.field_k));
@@ -67,7 +67,7 @@ final class pk extends ql {
         }
     }
 
-    final void d(int param0) {
+    final void updateMission(int param0) {
         GridPoint var2 = TextHotspotBounds.field_m[0].field_j;
         if (param0 == -1) {
           TextLineMetrics.field_d = (ln.field_a.field_d - var2.field_e) * 26 / ln.field_a.field_d;
@@ -83,12 +83,12 @@ final class pk extends ql {
         }
     }
 
-    final void c(int param0) {
+    final void onMissionEnded(int param0) {
         if (!om.field_a) {
           ti.a(226, (byte) 95, 29);
         }
         if (param0 != 0) {
-          this.d(-102);
+          this.updateMission(-102);
           return;
         }
     }
@@ -155,7 +155,7 @@ final class pk extends ql {
         field_n = null;
     }
 
-    final void b(byte param0) {
+    final void drawMissionPrompts(byte param0) {
         int var3 = -118 % ((param0 + 48) / 38);
         GridPoint var2 = TextHotspotBounds.field_m[0].field_j;
         if (1 != this.field_h.field_a) {
@@ -170,7 +170,7 @@ final class pk extends ql {
         }
     }
 
-    public pk() {
+    public PlanetsideMissionScript() {
     }
 
     static {

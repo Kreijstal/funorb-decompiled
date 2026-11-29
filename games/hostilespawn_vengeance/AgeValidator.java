@@ -260,14 +260,14 @@ final class AgeValidator extends TextFieldValidator {
           if (0 != var6Lifetime1) {
             if (var6Lifetime1 != 1) {
               if (var6Lifetime1 == 2) {
-                dupTemp$0 = an.field_r[param1];
+                dupTemp$0 = BreachMissionScript.field_r[param1];
                 VolumeRampingMidiPcmStream.field_ib[dupTemp$0] = VolumeRampingMidiPcmStream.field_ib[dupTemp$0] - 9;
                 for (var6Lifetime1 = -17; 17 >= var6Lifetime1; var6Lifetime1 += 4) {
                   var13Lifetime1 = AlphaWidgetContainer.field_F[ib.field_c];
                   r.a(var6Lifetime1, param1, var13Lifetime1, -5, var11);
                   ib.field_c = ib.field_c + 1;
                 }
-                pj.field_v = 4;
+                InfestStationMissionScript.field_v = 4;
               } else {
                 if (var6Lifetime1 == 3) {
                   for (var6Lifetime1 = -1; var6Lifetime1 <= 1; var6Lifetime1++) {
@@ -291,9 +291,9 @@ final class AgeValidator extends TextFieldValidator {
                       } else {
                         r.a(0, param1, var10, -5, var11);
                         ib.field_c = ib.field_c + 1;
-                        if (!(10 <= pj.field_v) ||
-                          !(pj.field_v < 12)) {
-                          pj.field_v = 10;
+                        if (!(10 <= InfestStationMissionScript.field_v) ||
+                          !(InfestStationMissionScript.field_v < 12)) {
+                          InfestStationMissionScript.field_v = 10;
                         }
                       }
                     } else {
@@ -301,7 +301,7 @@ final class AgeValidator extends TextFieldValidator {
                       ib.field_c = ib.field_c + 1;
                     }
                   } else {
-                    dupTemp$1 = an.field_r[param1];
+                    dupTemp$1 = BreachMissionScript.field_r[param1];
                     VolumeRampingMidiPcmStream.field_ib[dupTemp$1] = VolumeRampingMidiPcmStream.field_ib[dupTemp$1] - 4;
                     r.a(0, param1, var10, -5, var11);
                     ib.field_c = ib.field_c + 1;
@@ -318,9 +318,9 @@ final class AgeValidator extends TextFieldValidator {
               var13Lifetime1 = var12Lifetime2;
               r.a(0, param1, var12Lifetime2, -5, var11);
               ib.field_c = ib.field_c + 1;
-              if (pj.field_v == -1 ||
-                !(3 > pj.field_v)) {
-                pj.field_v = 0;
+              if (InfestStationMissionScript.field_v == -1 ||
+                !(3 > InfestStationMissionScript.field_v)) {
+                InfestStationMissionScript.field_v = 0;
               }
               if (var12Lifetime2.field_i == 0) {
                 var12Lifetime2.field_i = 32;

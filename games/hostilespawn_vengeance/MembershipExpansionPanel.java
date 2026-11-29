@@ -126,7 +126,7 @@ final class MembershipExpansionPanel {
             return 2;
           }
         }
-        if (o.field_e) {
+        if (TormentMissionScript.field_e) {
           while (AlphaWidgetContainer.e((byte) -100)) {
             var5 = this.handleKeyboardSelection(true);
             if (var5 != 0) {
@@ -152,7 +152,7 @@ final class MembershipExpansionPanel {
             return 1;
           }
         }
-        if (pj.field_e == 13) {
+        if (InfestStationMissionScript.field_e == 13) {
           return 1;
         }
         if (!param0) {
@@ -410,7 +410,7 @@ final class MembershipExpansionPanel {
           this.field_a = param2;
           if (this.field_p != null &&
             this.field_p.length >= 3) {
-            o.field_e = param5;
+            TormentMissionScript.field_e = param5;
             return;
           }
           throw new IllegalArgumentException("");
@@ -546,7 +546,7 @@ final class MembershipExpansionPanel {
           ra.field_e = th.a(jk.field_c, 126, "", cl.field_i, "pump32");
           FullscreenFocusCanvas.field_j = fg.a("members_expansion_screen", "benefit_orbs", jk.field_c, false);
           DropTargetWidgetContainer.field_D = fg.a("members_expansion_screen", "button_text", jk.field_c, false);
-          vj.field_h = DelayedPacket.loadNamedRgbSprites(jk.field_c, param0 ^ -49, "members_expansion_screen", "button_highlights");
+          InvasionMissionScript.field_h = DelayedPacket.loadNamedRgbSprites(jk.field_c, param0 ^ -49, "members_expansion_screen", "button_highlights");
           cl.field_i = null;
           jk.field_c = null;
         }
@@ -593,10 +593,10 @@ final class MembershipExpansionPanel {
         DropTargetWidgetContainer.field_D.draw((127 - DropTargetWidgetContainer.field_D.field_u) / 2 + 508, 315);
         if (this.field_u.field_f != 0) {
           if (this.field_u.field_f == 1) {
-            vj.field_h[1].draw(508, 387);
+            InvasionMissionScript.field_h[1].draw(508, 387);
           }
         } else {
-          vj.field_h[0].draw(508, 299);
+          InvasionMissionScript.field_h[0].draw(508, 299);
         }
     }
 

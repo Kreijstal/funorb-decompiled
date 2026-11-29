@@ -185,7 +185,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               var6 = 0;
               for (var4Lifetime4 = 0; var4Lifetime4 < DualLinkNode.field_o; var4Lifetime4++) {
                 if (2 > var6) {
-                  var7 = vj.field_w[var4Lifetime4];
+                  var7 = InvasionMissionScript.field_w[var4Lifetime4];
                   if (var7.field_i >= 49 &&
                     var7.field_i <= 52) {
                     var6++;

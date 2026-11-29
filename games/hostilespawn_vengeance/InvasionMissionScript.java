@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vj extends ql {
+final class InvasionMissionScript extends MissionScript {
     static RgbSprite field_p;
     static FrameTimer field_v;
     private GridPoint field_f;
@@ -24,7 +24,7 @@ final class vj extends ql {
     private v field_o;
     private qm field_i;
 
-    final boolean b(int param0) {
+    final boolean drawMarkersAndAllowDefaultOverlay(int param0) {
         int var2;
         int var3;
         int var4;
@@ -51,7 +51,7 @@ final class vj extends ql {
         return false;
     }
 
-    final void a(int param0, p param1) {
+    final void onMissionPickupCollected(int param0, p param1) {
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
         String stackIn_27_2 = null;
@@ -128,7 +128,7 @@ final class vj extends ql {
         }
     }
 
-    final void c(int param0) {
+    final void onMissionEnded(int param0) {
         if (!this.field_l) {
           ti.a(228, (byte) 38, 27);
         }
@@ -137,14 +137,14 @@ final class vj extends ql {
         }
     }
 
-    final String a(boolean param0) {
+    final String getMissionBriefingText(boolean param0) {
         int var2;
         if (param0) {
-          vj.sleepMillis(85L, (byte) 61);
+          InvasionMissionScript.sleepMillis(85L, (byte) 61);
         }
         var2 = ha.field_t;
         if (var2 == 15) {
-          return pk.field_n;
+          return PlanetsideMissionScript.field_n;
         }
         if (var2 == 16) {
           return cg.field_c;
@@ -179,7 +179,7 @@ final class vj extends ql {
         }
     }
 
-    final void b(byte param0) {
+    final void drawMissionPrompts(byte param0) {
         int var3;
         int var4;
         GridPoint var5;
@@ -227,7 +227,7 @@ final class vj extends ql {
         field_e = null;
         field_p = null;
         if (param0 != 140) {
-          vj.clearStaticReferences(39);
+          InvasionMissionScript.clearStaticReferences(39);
         }
     }
 
@@ -239,14 +239,14 @@ final class vj extends ql {
           return;
         }
         if (0L != param0 % 10L) {
-          pk.sleepIgnoringInterrupts(207, param0);
+          PlanetsideMissionScript.sleepIgnoringInterrupts(207, param0);
         } else {
-          pk.sleepIgnoringInterrupts(207, param0 - 1L);
-          pk.sleepIgnoringInterrupts(207, 1L);
+          PlanetsideMissionScript.sleepIgnoringInterrupts(207, param0 - 1L);
+          PlanetsideMissionScript.sleepIgnoringInterrupts(207, 1L);
         }
     }
 
-    final void d(int param0) {
+    final void updateMission(int param0) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         GridPoint var3;
@@ -361,10 +361,10 @@ final class vj extends ql {
             var9++;
           }
         }
-        super.d(-1);
+        super.updateMission(-1);
     }
 
-    final void e(int param0) {
+    final void initializeMission(int param0) {
         int[] var2;
         int var3;
         int var4;
@@ -413,7 +413,7 @@ final class vj extends ql {
         return;
     }
 
-    public vj() {
+    public InvasionMissionScript() {
         this.field_x = new GridPoint[4];
         this.field_k = new GridPoint[3];
         this.field_d = new we[this.field_x.length];

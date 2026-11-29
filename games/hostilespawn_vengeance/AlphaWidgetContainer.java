@@ -155,7 +155,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           if (PcmResampler.field_j == BoundedRandomAccessFile.field_e) {
             return false;
           }
-          pj.field_e = cm.field_a[BoundedRandomAccessFile.field_e];
+          InfestStationMissionScript.field_e = cm.field_a[BoundedRandomAccessFile.field_e];
           SpriteBase.field_e = ProgressDialog.field_db[BoundedRandomAccessFile.field_e];
           var2 = 26 % ((-11 - param0) / 61);
           BoundedRandomAccessFile.field_e = 127 & BoundedRandomAccessFile.field_e + 1;

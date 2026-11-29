@@ -104,7 +104,7 @@ class ch {
           return;
         }
         l.field_d = -1;
-        fb.field_l = 0;
+        HostileRevenantMissionScript.field_l = 0;
     }
 
     private final mn a(int param0, byte param1) {

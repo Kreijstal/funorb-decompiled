@@ -170,7 +170,7 @@ final class re {
         }
         boolean decompiledFrameCompleted1 = true;
         this.l(-7);
-        this.a((byte) -119, ob.field_E.toUpperCase());
+        this.a((byte) -119, NightmareMissionScript.field_E.toUpperCase());
         SoftwareRasterizer.setClip(0, 0, 640, 400);
         var3 = ib.a((byte) -72) ? 1 : 0;
         if (!StandardContentDialog.p(3)) {
@@ -220,7 +220,7 @@ final class re {
           }
         }
         if (decompiledFrameCompleted1) {
-          o.field_n.setAsRasterTarget((byte) 108);
+          TormentMissionScript.field_n.setAsRasterTarget((byte) 108);
           this.a(100, (byte) -55, 286, 72, 496);
           SoftwareRasterizer.setClip(72, 286, 568, 386);
           this.field_F.a(103, false);
@@ -288,7 +288,7 @@ final class re {
               if (10 != j.field_d[var4Lifetime1]) {
                 var8 = 0;
                 while (j.field_d[var4Lifetime1] > var8) {
-                  ob.field_B[0].drawOpaque(var8 * 8 + 500, 209);
+                  NightmareMissionScript.field_B[0].drawOpaque(var8 * 8 + 500, 209);
                   var8++;
                   if (var9 != 0) {
                     decompiledFrameCompleted0 = false;
@@ -297,10 +297,10 @@ final class re {
                 }
                 if ((decompiledFrameCompleted0) &&
                   (var9 != 0)) {
-                  ob.field_B[1].drawOpaque(500, 209);
+                  NightmareMissionScript.field_B[1].drawOpaque(500, 209);
                 }
               } else {
-                ob.field_B[1].drawOpaque(500, 209);
+                NightmareMissionScript.field_B[1].drawOpaque(500, 209);
               }
             }
             if (var9 != 0) {
@@ -674,7 +674,7 @@ final class re {
         if (param0 != -44) {
           this.a(false);
         }
-        int var3 = an.field_r[param1];
+        int var3 = BreachMissionScript.field_r[param1];
         RgbSprite var4 = new RgbSprite(128, 128);
         int[] var5 = new int[4];
         SoftwareRasterizer.saveClip(var5);
@@ -686,7 +686,7 @@ final class re {
           hh.field_a[var3].draw(32, 48);
         }
         var4.trimTransparentBorders();
-        o.field_n.setAsRasterTarget((byte) 121);
+        TormentMissionScript.field_n.setAsRasterTarget((byte) 121);
         SoftwareRasterizer.restoreClip(var5);
         return var4;
     }
@@ -779,7 +779,7 @@ final class re {
         var6 = HostileSpawn.field_I ? 1 : 0;
         var3 = 79 % ((-56 - param0) / 44);
         this.a((byte) 114, nl.field_f);
-        var4 = -3 + (448 - dd.field_o[this.field_d].length * 30);
+        var4 = -3 + (448 - BridgeMissionScript.field_o[this.field_d].length * 30);
         var5 = -10 + (-99 + var4);
         if (~var5 != ~this.field_E.field_sb) {
           this.field_E.field_sb = var5;
@@ -1149,12 +1149,12 @@ final class re {
             stackIn_52_1 = var21;
           }
           if (stackIn_52_0 < stackIn_52_1) {
-            dd.field_o[6] = DisplayMode.field_c;
+            BridgeMissionScript.field_o[6] = DisplayMode.field_c;
             if (this.field_d == 6) {
-              this.field_C.field_b = dd.field_o[this.field_d].length;
+              this.field_C.field_b = BridgeMissionScript.field_o[this.field_d].length;
             }
           }
-          o.field_n.setAsRasterTarget((byte) 123);
+          TormentMissionScript.field_n.setAsRasterTarget((byte) 123);
           this.field_F.a(16, 0, (byte) -105);
           this.field_F.a(true, true);
           return;
@@ -1578,7 +1578,7 @@ final class re {
                   this.field_s = 10;
                   u.field_f[26] = FullscreenStatusDialog.field_bb;
                   this.field_j = 1;
-                  stackIn_151_0 = dd.field_o;
+                  stackIn_151_0 = BridgeMissionScript.field_o;
                   stackIn_151_1 = 10;
                   if (om.field_b) {
                     stackIn_152_2 = PcmResampler.field_c;
@@ -2055,7 +2055,7 @@ final class re {
             this.field_s = 2;
             hh.field_d = 0;
             this.field_j = 1;
-            vj.field_s = 0;
+            InvasionMissionScript.field_s = 0;
             AccountNameAvailabilityValidator.field_s = 0;
             VolumeRampingMidiPcmStream.field_ab.a(0);
             u.field_e = u.field_e - DelayedPacket.field_l;
@@ -2095,7 +2095,7 @@ final class re {
               }
               rf.field_f = 0;
               ResourceArchive.field_h = 0;
-              uf.field_h = false;
+              MedicalMissionScript.field_h = false;
               DualLinkNodeDeque.field_d = 0;
               gf.field_j = 0;
               ResizableModalDialog.field_R = 0;
@@ -2526,8 +2526,8 @@ final class re {
               WeightedObjectCache.drawShadedHudIcon(-4 + var6, param2 - 169, var9, var7 - 10, 16772608);
               if (var9 != 0) {
                 regionExit1: {
-                  var10 = VolumeRampingMidiPcmStream.field_ib[an.field_r[var9]];
-                  var8[an.field_r[var9]] = false;
+                  var10 = VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[var9]];
+                  var8[BreachMissionScript.field_r[var9]] = false;
                   var11_int = var9;
                   switch (var11_int) {
                     case 3:
@@ -2888,7 +2888,7 @@ final class re {
           }
           break;
         }
-        o.field_n.setAsRasterTarget((byte) 107);
+        TormentMissionScript.field_n.setAsRasterTarget((byte) 107);
         this.field_E.field_tb = 64;
         this.field_E.field_qb = var4.field_qb + 10;
         this.field_E.field_zb = 80;
@@ -3236,7 +3236,7 @@ final class re {
           return;
         }
         if (this.field_d == 0 &&
-          dd.field_o[this.field_d].length == 9) {
+          BridgeMissionScript.field_o[this.field_d].length == 9) {
           stackIn_80_0 = 1;
         } else {
           stackIn_80_0 = 0;
@@ -3256,8 +3256,8 @@ final class re {
         boolean decompiledFrameCompleted0 = true;
         if (param0 == 16) {
           var8 = 0;
-          while (dd.field_o[param0].length > var8) {
-            var9 = dd.field_o[param0][var8];
+          while (BridgeMissionScript.field_o[param0].length > var8) {
+            var9 = BridgeMissionScript.field_o[param0][var8];
             var10 = 16776960;
             var11_ref_String = u.field_f[var9];
             stackIn_310_0 = ~param0;
@@ -3270,7 +3270,7 @@ final class re {
               !jk.a(-23322)) {
               if (!this.field_K &&
                 MembershipExpansionPanel.field_c[var8] < j.field_c &&
-                MembershipExpansionPanel.field_c[var8] + pk.field_e[var8] > j.field_c &&
+                MembershipExpansionPanel.field_c[var8] + PlanetsideMissionScript.field_e[var8] > j.field_c &&
                 CachedArchiveSource.field_m > sj.field_h[var8] &&
                 CachedArchiveSource.field_m < (sj.field_h[var8] + 30)) {
                 this.field_u = true;
@@ -3290,9 +3290,9 @@ final class re {
             }
             if (var10 == 65793 &&
               this.field_j == 0) {
-              SoftwareRasterizer.fillRectangle(MembershipExpansionPanel.field_c[var8], sj.field_h[var8], pk.field_e[var8], 30, 16776960);
+              SoftwareRasterizer.fillRectangle(MembershipExpansionPanel.field_c[var8], sj.field_h[var8], PlanetsideMissionScript.field_e[var8], 30, 16776960);
             }
-            wh.field_d.drawParagraphAlpha(var11_ref_String.toUpperCase(), MembershipExpansionPanel.field_c[var8], sj.field_h[var8], pk.field_e[var8], 30, var10, -1, this.field_e, 1, 1, wh.field_d.field_u);
+            wh.field_d.drawParagraphAlpha(var11_ref_String.toUpperCase(), MembershipExpansionPanel.field_c[var8], sj.field_h[var8], PlanetsideMissionScript.field_e[var8], 30, var10, -1, this.field_e, 1, 1, wh.field_d.field_u);
             var8++;
           }
         }
@@ -3418,8 +3418,8 @@ final class re {
               var12 = AccountRegistrationPanel.field_L;
             }
             var13 = 0;
-            while (!(var13 >= dd.field_o[param0].length)) {
-              var14 = dd.field_o[param0][var13];
+            while (!(var13 >= BridgeMissionScript.field_o[param0].length)) {
+              var14 = BridgeMissionScript.field_o[param0][var13];
               stackIn_310_0 = ~var14;
               stackIn_310_1 = -19;
               if (var19 != 0) {
@@ -3470,7 +3470,7 @@ final class re {
                       } else {
                         if (!this.field_K &&
                           var10 != 0 &&
-                          dd.field_o[param0] == ja.field_h) {
+                          BridgeMissionScript.field_o[param0] == ja.field_h) {
                           if ((!(7 + (-AccountRegistrationPanel.field_L.field_y + var5) > CachedArchiveSource.field_m)) &&
                             (!(CachedArchiveSource.field_m >= (30 + (var5 - AccountRegistrationPanel.field_L.field_y) + 7)))) {
                             if (var13 == 0) {
@@ -3632,7 +3632,7 @@ final class re {
           12 != this.field_d &&
           this.field_d != 14 &&
           this.field_d != 15) {
-          fb.a(32, 398, 11992, 32, 576);
+          HostileRevenantMissionScript.a(32, 398, 11992, 32, 576);
           AlphaWidgetContainer.a(100, Math.min(LoginPanel.field_H, 30), 0, 0);
         }
     }
@@ -3685,7 +3685,7 @@ final class re {
           }
         }
         if (MidiPcmStream.field_r > 0) {
-          var5Lifetime2 = var5Lifetime2 + "<br>" + vg.substituteIndexedPlaceholders(new String[]{"<col=ffffff>" + MidiPcmStream.field_r + "</col>"}, 84, o.field_j);
+          var5Lifetime2 = var5Lifetime2 + "<br>" + vg.substituteIndexedPlaceholders(new String[]{"<col=ffffff>" + MidiPcmStream.field_r + "</col>"}, 84, TormentMissionScript.field_j);
         }
         if (ArchiveSourceManager.field_i >= 50) {
           var11 = ArchiveSourceManager.d(24);
@@ -3892,7 +3892,7 @@ final class re {
           this.field_H = new RgbSprite(ln.field_a.field_d * var3, var3 * ln.field_a.field_a);
           this.field_H.bindAsRenderTarget();
           IntrusiveNode.field_d.drawMissionMap(4, var3);
-          o.field_n.setAsRasterTarget((byte) 113);
+          TormentMissionScript.field_n.setAsRasterTarget((byte) 113);
         }
         this.a(150, (byte) -55, 70, 52, 304);
         this.a(150, (byte) -55, 70, 364, 220);
@@ -3921,7 +3921,7 @@ final class re {
         var4 = "Missing text";
         if (bm.field_c == 0) {
           if (0 == rl.field_c) {
-            var4 = pk.field_j;
+            var4 = PlanetsideMissionScript.field_j;
           }
           if (1 == rl.field_c) {
             var4 = vg.field_b;
@@ -3972,7 +3972,7 @@ final class re {
           }
         }
         if (null != q.field_g) {
-          var5Lifetime1 = q.field_g.a(false);
+          var5Lifetime1 = q.field_g.getMissionBriefingText(false);
           if (var5Lifetime1 != null) {
             var4 = var5Lifetime1;
           }
@@ -4081,7 +4081,7 @@ final class re {
           stackIn_5_0 = 0;
         }
         var3 = stackIn_5_0;
-        uf.field_g[var3].drawTransparent(0, 0);
+        MedicalMissionScript.field_g[var3].drawTransparent(0, 0);
         if (param0 <= 112) {
           return;
         }
@@ -4125,7 +4125,7 @@ final class re {
               var21 = ki.field_d + FullscreenStatusDialog.a((byte) -78, var14);
               var22 = var21.toUpperCase();
               ((BitmapFont) ((Object) var12)).drawCentred(var22, var9, var10, var13, -1);
-              var23 = vg.substituteIndexedPlaceholders(new String[]{"<col=ffffff>" + MidiPcmStream.field_r + "</col>"}, 67, o.field_j.toUpperCase());
+              var23 = vg.substituteIndexedPlaceholders(new String[]{"<col=ffffff>" + MidiPcmStream.field_r + "</col>"}, 67, TormentMissionScript.field_j.toUpperCase());
               var10 += 36;
               AccountRegistrationPanel.field_L.drawCentred(var23, var9, var10, var13, -1);
               var11 = ArchiveSourceManager.d(24);
@@ -4601,7 +4601,7 @@ final class re {
         qm.field_O = 0.5f;
         ea.field_d = 0.5f;
         GameCanvas.field_a = 0.30000001192092896f;
-        an.field_n = 0.20000000298023224f;
+        BreachMissionScript.field_n = 0.20000000298023224f;
         var5 = CrossfadingMidiPcmStream.field_v.getStereoWidth();
         if (GameCanvas.field_a != var5) {
           CrossfadingMidiPcmStream.field_v.setStereoWidth(PcmOutputWorker.moveFloatTowardTarget((byte) -67, GameCanvas.field_a, var5, 0.07000000029802322f));
@@ -4622,8 +4622,8 @@ final class re {
           CrossfadingMidiPcmStream.field_v.setDampingTimeMicros(PcmOutputWorker.moveFloatTowardTarget((byte) -40, UiWidget.field_w, var5Lifetime3, 1.0f));
         }
         var5Lifetime4 = CrossfadingMidiPcmStream.field_v.getWetGain();
-        if (an.field_n != var5Lifetime4) {
-          CrossfadingMidiPcmStream.field_v.setWetGain(PcmOutputWorker.moveFloatTowardTarget((byte) -108, an.field_n, var5Lifetime4, 0.009999999776482582f));
+        if (BreachMissionScript.field_n != var5Lifetime4) {
+          CrossfadingMidiPcmStream.field_v.setWetGain(PcmOutputWorker.moveFloatTowardTarget((byte) -108, BreachMissionScript.field_n, var5Lifetime4, 0.009999999776482582f));
         }
         var5Lifetime5 = CrossfadingMidiPcmStream.field_v.getDryGain();
         if (vb.field_Jb != var5Lifetime5) {
@@ -4651,7 +4651,7 @@ final class re {
         }
         this.a(this.field_d, (byte) -86, DisplayNameSelectionPanel.field_F);
         if (this.field_d == 0 &&
-          dd.field_o[this.field_d].length == 9) {
+          BridgeMissionScript.field_o[this.field_d].length == 9) {
           stackIn_50_0 = 26;
         } else {
           stackIn_50_0 = 30;
@@ -4731,7 +4731,7 @@ final class re {
             this.field_d = var8;
             if (this.field_d == 0) {
             }
-            this.field_C.field_b = dd.field_o[this.field_d].length;
+            this.field_C.field_b = BridgeMissionScript.field_o[this.field_d].length;
             if (8 == this.field_d && (this.field_s == 2 ||
               this.field_s == 0)) {
               if (rl.field_c < 0) {
@@ -4754,8 +4754,8 @@ final class re {
           }
         }
         if (this.field_t >= 0 &&
-          dd.field_o[this.field_d].length > this.field_t) {
-          this.field_f = dd.field_o[this.field_d][this.field_t];
+          BridgeMissionScript.field_o[this.field_d].length > this.field_t) {
+          this.field_f = BridgeMissionScript.field_o[this.field_d][this.field_t];
         }
         if (param0 == 1 &&
           this.field_f > -1 &&
@@ -4845,12 +4845,12 @@ final class re {
         do {
           if (var9 <= 0) {
             var11.field_pb = var6;
-            o.field_n.setAsRasterTarget((byte) -47);
+            TormentMissionScript.field_n.setAsRasterTarget((byte) -47);
             var3.field_pb = var6.copy();
             var3.field_pb.flipVertically();
             var5.field_Bb = oa.field_m;
             var5.field_nb = oa.field_m;
-            o.field_n.setAsRasterTarget((byte) -31);
+            TormentMissionScript.field_n.setAsRasterTarget((byte) -31);
             this.field_h = new VerticalScrollbar(0L, var11, var3, var4, var5);
             break;
           }
@@ -4895,11 +4895,11 @@ final class re {
           GridPoint.field_h[1][9] = IsaacGenerator.field_h.getFileByName("level_10.dat", "", 0);
           IsaacGenerator.field_h = null;
         }
-        dd.field_o[4] = DualLinkNodeDeque.field_j;
-        dd.field_o[15] = PcmResampler.field_c;
-        dd.field_o[13] = PcmResampler.field_c;
-        dd.field_o[10] = PcmResampler.field_c;
-        stackIn_8_0 = dd.field_o;
+        BridgeMissionScript.field_o[4] = DualLinkNodeDeque.field_j;
+        BridgeMissionScript.field_o[15] = PcmResampler.field_c;
+        BridgeMissionScript.field_o[13] = PcmResampler.field_c;
+        BridgeMissionScript.field_o[10] = PcmResampler.field_c;
+        stackIn_8_0 = BridgeMissionScript.field_o;
         stackIn_8_1 = 10;
         if (!om.field_b) {
           stackIn_9_2 = ja.field_h;
@@ -4912,18 +4912,18 @@ final class re {
           if (this.field_d == 2) {
             this.h((byte) 33);
           }
-          stackIn_14_0 = dd.field_o;
+          stackIn_14_0 = BridgeMissionScript.field_o;
           stackIn_14_1 = 2;
           if (var2 != 0) {
-            stackIn_15_2 = ob.field_e;
+            stackIn_15_2 = NightmareMissionScript.field_e;
           } else {
             stackIn_15_2 = r.field_d;
           }
           stackIn_14_0[stackIn_14_1] = stackIn_15_2;
-          dd.field_o[0] = wl.field_d;
-          dd.field_o[5] = eh.field_f;
+          BridgeMissionScript.field_o[0] = wl.field_d;
+          BridgeMissionScript.field_o[5] = eh.field_f;
           if (HostileSpawn.field_I) {
-            stackIn_18_0 = dd.field_o;
+            stackIn_18_0 = BridgeMissionScript.field_o;
             stackIn_18_1 = 2;
             if (var2 != 0) {
               stackIn_19_2 = j.field_b;
@@ -4933,7 +4933,7 @@ final class re {
             stackIn_18_0[stackIn_18_1] = stackIn_19_2;
           }
         } else {
-          stackIn_18_0 = dd.field_o;
+          stackIn_18_0 = BridgeMissionScript.field_o;
           stackIn_18_1 = 2;
           if (var2 != 0) {
             stackIn_19_2 = j.field_b;
@@ -4942,12 +4942,12 @@ final class re {
           }
           stackIn_18_0[stackIn_18_1] = stackIn_19_2;
         }
-        dd.field_o[6] = BufferedSocket.field_d;
+        BridgeMissionScript.field_o[6] = BufferedSocket.field_d;
         if (ib.a((byte) -72)) {
-          dd.field_o[6] = DisplayMode.field_c;
-          dd.field_o[4] = oj.field_y;
+          BridgeMissionScript.field_o[6] = DisplayMode.field_c;
+          BridgeMissionScript.field_o[4] = oj.field_y;
         }
-        this.field_C.field_b = dd.field_o[this.field_d].length;
+        this.field_C.field_b = BridgeMissionScript.field_o[this.field_d].length;
         ArchiveSourceManager.field_j = wk.a(4, -2178);
         vf.k(-8255);
         sa.a(5);
@@ -4964,7 +4964,7 @@ final class re {
             this.field_d = 15;
           }
         }
-        this.field_C.field_b = dd.field_o[this.field_d].length;
+        this.field_C.field_b = BridgeMissionScript.field_o[this.field_d].length;
         if (param0 >= -100) {
           return;
         }
@@ -5144,7 +5144,7 @@ final class re {
             this.field_H = null;
           }
         }
-        this.field_C.field_b = dd.field_o[this.field_d].length;
+        this.field_C.field_b = BridgeMissionScript.field_o[this.field_d].length;
         DisplayNameSelectionPanel.field_F = 448;
     }
 
@@ -5163,7 +5163,7 @@ final class re {
         if (5 == this.field_d) {
           this.field_H = null;
         }
-        this.field_C.field_b = dd.field_o[this.field_d].length;
+        this.field_C.field_b = BridgeMissionScript.field_o[this.field_d].length;
         DisplayNameSelectionPanel.field_F = 448;
     }
 

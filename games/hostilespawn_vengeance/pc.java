@@ -973,7 +973,7 @@ final class pc {
                                                                     {
                                                                     }
                                                                     {
-                                                                        if (q.field_g.a(var22_ref_oj, (byte) -5)) {
+                                                                        if (q.field_g.isDoorLocked(var22_ref_oj, (byte) -5)) {
                                                                             statePc = 156;
                                                                         } else {
                                                                             statePc = 100;

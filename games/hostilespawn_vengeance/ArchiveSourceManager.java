@@ -178,7 +178,7 @@ final class ArchiveSourceManager {
                   var23 != 0 &&
                   var23 != 18) {
                   if (var23 == 23) {
-                    pa.a(var19, var3, var29, false);
+                    LockdownMissionScript.a(var19, var3, var29, false);
                     break regionExit1;
                   }
                   if (32 != var23) {
@@ -346,7 +346,7 @@ final class ArchiveSourceManager {
                     }
                   }
                 }
-                pa.a(var19, var3, var29, false);
+                LockdownMissionScript.a(var19, var3, var29, false);
               }
             }
           }
@@ -512,7 +512,7 @@ final class ArchiveSourceManager {
           if (rf.isAsciiLetterOrDigit(param1, param0)) {
             return true;
           }
-          var6 = pk.field_g;
+          var6 = PlanetsideMissionScript.field_g;
           var2 = var6;
           var3 = 0;
           while (var3 < var6.length) {

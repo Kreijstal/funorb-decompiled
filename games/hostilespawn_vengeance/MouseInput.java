@@ -145,7 +145,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           if (jc.field_b != null) {
             ArchiveSourceManager.field_o = 0;
             rf.field_o = param0.getX();
-            pa.field_l = param0.getY();
+            LockdownMissionScript.field_l = param0.getY();
             hn.correctedCurrentTimeMillis((byte) 80);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               dc.field_d = 1;

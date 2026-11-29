@@ -75,7 +75,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           rl.field_c = param1;
           stackIn_5_0 = (bm.field_c == 0) && (9 == rl.field_c);
           boolean decompiledFrameRemainder0 = true;
-          pa.field_d = stackIn_5_0;
+          LockdownMissionScript.field_d = stackIn_5_0;
           FullscreenNoticeType.field_d = 0;
           if (bm.field_c == 0 && (3 == rl.field_c ||
             8 == rl.field_c ||
@@ -103,11 +103,11 @@ final class StandardContentDialog extends ContentTransitionDialog {
             MusicPatchPcmStream.field_n.bindAsRenderTarget();
             for (var2_int = 0; var2_int < 3; var2_int++) {
               for (var3 = 0; var3 < 3; var3++) {
-                pk.field_d[8 * var3 + (var2_int + 424)].drawOpaque(24 * var2_int, var3 * 24);
+                PlanetsideMissionScript.field_d[8 * var3 + (var2_int + 424)].drawOpaque(24 * var2_int, var3 * 24);
               }
             }
-            vj.field_e[0].a(true, 128, 192, 36, 36);
-            o.field_n.setAsRasterTarget((byte) 125);
+            InvasionMissionScript.field_e[0].a(true, 128, 192, 36, 36);
+            TormentMissionScript.field_n.setAsRasterTarget((byte) 125);
           } else {
             if (rl.field_c == hh.field_d ||
               3 == rl.field_c) {
@@ -128,11 +128,11 @@ final class StandardContentDialog extends ContentTransitionDialog {
               MusicPatchPcmStream.field_n.bindAsRenderTarget();
               for (var2_int = 0; 3 > var2_int; var2_int++) {
                 for (var3 = 0; 3 > var3; var3++) {
-                  pk.field_d[var3 * 8 + var2_int + 139].drawOpaque(var2_int * 24, 24 * var3);
+                  PlanetsideMissionScript.field_d[var3 * 8 + var2_int + 139].drawOpaque(var2_int * 24, 24 * var3);
                 }
               }
-              vj.field_e[0].a(true, 128, 192, 36, 36);
-              o.field_n.setAsRasterTarget((byte) 127);
+              InvasionMissionScript.field_e[0].a(true, 128, 192, 36, 36);
+              TormentMissionScript.field_n.setAsRasterTarget((byte) 127);
             } else {
               FullscreenNoticeType.field_d = 50;
               MusicPatchPcmStream.field_n = null;
@@ -147,7 +147,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           ad.field_a = ng.field_u;
           ng.field_u = 0;
-          o.field_n.setAsRasterTarget((byte) -20);
+          TormentMissionScript.field_n.setAsRasterTarget((byte) -20);
           r.field_a = 1;
           ProxySocketFactory.field_j = 0;
           if (bm.field_c == 0 &&
@@ -164,7 +164,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           var2_intLifetime2 = -118 / ((param0 + 46) / 37);
           for (var3Lifetime1 = 0; var3Lifetime1 < 3000; var3Lifetime1++) {
-            vj.field_w[var3Lifetime1] = null;
+            InvasionMissionScript.field_w[var3Lifetime1] = null;
           }
           ti.field_f.setCoordinates(-1, 8360, -1);
           ln.field_a = null;
@@ -191,7 +191,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
               }
             }
           }
-          o.field_n.setAsRasterTarget((byte) -111);
+          TormentMissionScript.field_n.setAsRasterTarget((byte) -111);
           le.field_D = 0;
           if (!om.field_b) {
             if (bm.field_c == 0 &&
@@ -320,46 +320,46 @@ final class StandardContentDialog extends ContentTransitionDialog {
             if (var9Lifetime2 != 0) {
               if (1 != var9Lifetime2) {
                 if (2 == var9Lifetime2) {
-                  q.field_g = (ql) ((Object) new an());
+                  q.field_g = (MissionScript) ((Object) new BreachMissionScript());
                 } else {
                   if (var9Lifetime2 == 3) {
-                    q.field_g = (ql) ((Object) new pj());
+                    q.field_g = (MissionScript) ((Object) new InfestStationMissionScript());
                   } else {
                     if (4 != var9Lifetime2) {
                       if (var9Lifetime2 != 5) {
                         if (var9Lifetime2 != 6) {
                           if (var9Lifetime2 == 7) {
-                            q.field_g = (ql) ((Object) new o());
+                            q.field_g = (MissionScript) ((Object) new TormentMissionScript());
                           } else {
                             if (8 != var9Lifetime2) {
                               if (var9Lifetime2 == 9) {
-                                q.field_g = (ql) ((Object) new fb());
+                                q.field_g = (MissionScript) ((Object) new HostileRevenantMissionScript());
                               }
                             } else {
-                              q.field_g = (ql) ((Object) new pk());
+                              q.field_g = (MissionScript) ((Object) new PlanetsideMissionScript());
                             }
                           }
                         } else {
-                          q.field_g = (ql) ((Object) new vj());
+                          q.field_g = (MissionScript) ((Object) new InvasionMissionScript());
                         }
                       } else {
-                        q.field_g = (ql) ((Object) new ob());
+                        q.field_g = (MissionScript) ((Object) new NightmareMissionScript());
                       }
                     } else {
-                      q.field_g = (ql) ((Object) new dd());
+                      q.field_g = (MissionScript) ((Object) new BridgeMissionScript());
                     }
                   }
                 }
               } else {
-                q.field_g = (ql) ((Object) new pa());
+                q.field_g = (MissionScript) ((Object) new LockdownMissionScript());
               }
             } else {
-              q.field_g = (ql) ((Object) new uf());
+              q.field_g = (MissionScript) ((Object) new MedicalMissionScript());
             }
           }
           MidiNoteMask.c(-102);
           if (q.field_g != null) {
-            q.field_g.e(0);
+            q.field_g.initializeMission(0);
           }
           RichTextLayout.field_s.a(500, 8000);
           wh.field_f = true;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fb extends ql {
+final class HostileRevenantMissionScript extends MissionScript {
     private oj field_i;
     private int field_h;
     static int field_l;
@@ -31,7 +31,7 @@ final class fb extends ql {
         return false;
     }
 
-    final void d(int param0) {
+    final void updateMission(int param0) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int fieldTemp$2 = 0;
@@ -103,7 +103,7 @@ final class fb extends ql {
             ln.field_a.field_c[var6 + 1] = 4;
             fieldTemp$0 = DualLinkNode.field_o;
             DualLinkNode.field_o = DualLinkNode.field_o + 1;
-            vj.field_w[fieldTemp$0] = new qm(ln.field_a, this.field_k, 145, rl.field_c, 0, false);
+            InvasionMissionScript.field_w[fieldTemp$0] = new qm(ln.field_a, this.field_k, 145, rl.field_c, 0, false);
             tb.field_N = 150;
             tk.a(1, jc.field_c, 31, true);
           } else {
@@ -170,7 +170,7 @@ final class fb extends ql {
             this.field_o.field_c = var11.field_c;
             fieldTemp$2 = DualLinkNode.field_o;
             DualLinkNode.field_o = DualLinkNode.field_o + 1;
-            vj.field_w[fieldTemp$2] = this.field_o;
+            InvasionMissionScript.field_w[fieldTemp$2] = this.field_o;
           }
         }
         if (null != this.field_o &&
@@ -302,7 +302,7 @@ final class fb extends ql {
         }
     }
 
-    final void b(byte param0) {
+    final void drawMissionPrompts(byte param0) {
         if (17 == ha.field_t &&
           0 < this.field_h) {
           this.field_m.field_d = -this.field_m.field_h + (480 + uj.field_p.field_g - 50);
@@ -315,7 +315,7 @@ final class fb extends ql {
         int var2 = 76 % ((-48 - param0) / 38);
     }
 
-    final void e(int param0) {
+    final void initializeMission(int param0) {
         int[] var2;
         int var3;
         int var4;
@@ -396,7 +396,7 @@ final class fb extends ql {
             SoftwareRasterizer.drawHorizontalLineAlpha(param3, var6, param4, 65793, 96);
           }
           if (param2 != 11992) {
-            fb.a(0.5819263259193922, (byte) 31, 0.515826981495636, 0.17239172967428718, 0.7326247205058647, 1.0288611625496324, -0.6530990291171533, 1.5894862770774536, 1.0324946007427929);
+            HostileRevenantMissionScript.a(0.5819263259193922, (byte) 31, 0.515826981495636, 0.17239172967428718, 0.7326247205058647, 1.0288611625496324, -0.6530990291171533, 1.5894862770774536, 1.0324946007427929);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -406,7 +406,7 @@ final class fb extends ql {
         }
     }
 
-    final void c(int param0) {
+    final void onMissionEnded(int param0) {
         if (param0 != 0) {
           return;
         }
@@ -417,7 +417,7 @@ final class fb extends ql {
         }
     }
 
-    final String a(boolean param0) {
+    final String getMissionBriefingText(boolean param0) {
         if (3 != ha.field_t) {
           return RichTextWidget.field_K;
         }
@@ -425,12 +425,12 @@ final class fb extends ql {
           return CipherPacketBuffer.field_v;
         }
         if (param0) {
-          this.b((byte) 80);
+          this.drawMissionPrompts((byte) 80);
         }
-        return o.field_l;
+        return TormentMissionScript.field_l;
     }
 
-    final boolean a(GridPoint param0, boolean param1, byte param2) {
+    final boolean isAlternateMusicRegion(GridPoint param0, boolean param1, byte param2) {
         RuntimeException var4 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -480,7 +480,7 @@ final class fb extends ql {
         return true;
     }
 
-    public fb() {
+    public HostileRevenantMissionScript() {
         this.field_d = new GridPoint[4];
     }
 

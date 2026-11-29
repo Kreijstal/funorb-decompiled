@@ -125,7 +125,7 @@ final class MidiNoteMask extends IntrusiveNode {
           ConfirmedEmailAvailabilityValidator.a((byte) 61, ii.field_d);
           ConfirmedEmailAvailabilityValidator.a(param3, param6, param0, param5, 0);
           if (null != q.field_g) {
-            q.field_g.d(-1);
+            q.field_g.updateMission(-1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

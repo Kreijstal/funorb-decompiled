@@ -207,7 +207,7 @@ final class GridPoint {
               }
               stackIn_65_0 = var6_ref;
             }
-            uf.a(stackIn_65_0, var7_ref, (byte) -59);
+            MedicalMissionScript.a(stackIn_65_0, var7_ref, (byte) -59);
             if (var8 == 0) {
               return;
             }

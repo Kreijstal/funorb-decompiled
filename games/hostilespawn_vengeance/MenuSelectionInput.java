@@ -26,14 +26,14 @@ final class MenuSelectionInput {
           if (pf.field_o != 0) {
             this.field_h = pf.field_o;
             this.field_d = pf.field_o;
-            this.field_j = an.field_q;
+            this.field_j = BreachMissionScript.field_q;
             this.field_f = param2;
             this.field_c = true;
           }
           if (0 != this.field_h &&
             EditableTextField.field_L != 0) {
             if (this.field_j <= 0) {
-              this.field_j = pk.field_l;
+              this.field_j = PlanetsideMissionScript.field_l;
             }
             this.field_j = this.field_j - 1;
           }
@@ -87,7 +87,7 @@ final class MenuSelectionInput {
         if (pf.field_o != 0) {
           this.field_h = pf.field_o;
           this.field_d = pf.field_o;
-          this.field_j = an.field_q;
+          this.field_j = BreachMissionScript.field_q;
           this.field_f = param2;
           this.field_c = true;
         }
@@ -144,7 +144,7 @@ final class MenuSelectionInput {
           return;
         }
         if (this.field_j <= 0) {
-          this.field_j = pk.field_l;
+          this.field_j = PlanetsideMissionScript.field_l;
         }
         this.field_j = this.field_j - 1;
         if (0 == pf.field_o &&
@@ -193,14 +193,14 @@ final class MenuSelectionInput {
         this.field_d = 0;
         this.field_a = param0;
         if (this.field_h == 0) {
-          this.field_a = pj.field_e;
+          this.field_a = InfestStationMissionScript.field_e;
         }
         if (this.field_h == 0) {
-          if (pj.field_e != 98) {
+          if (InfestStationMissionScript.field_e != 98) {
             if (this.field_h != 0) {
               return;
             }
-            if (pj.field_e != 99) {
+            if (InfestStationMissionScript.field_e != 99) {
               return;
             }
             this.field_f = this.field_f + 1;
@@ -219,7 +219,7 @@ final class MenuSelectionInput {
         if (this.field_h != 0) {
           return;
         }
-        if (pj.field_e != 99) {
+        if (InfestStationMissionScript.field_e != 99) {
           return;
         }
         this.field_f = this.field_f + 1;

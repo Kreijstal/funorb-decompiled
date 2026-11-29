@@ -22,7 +22,7 @@ final class cg {
         try {
           if (ClientLookupTables.field_h.field_d != 3) {
             while (AlphaWidgetContainer.e((byte) 121)) {
-              if (pj.field_e == 80 &&
+              if (InfestStationMissionScript.field_e == 80 &&
                 ClientLookupTables.field_h.field_p == 0) {
                 ClientLookupTables.field_h.field_p = 256;
                 stackIn_7_0 = -123;
@@ -33,7 +33,7 @@ final class cg {
                 continue;
               }
               ClientLookupTables.field_h.field_K = true;
-              if (13 == pj.field_e &&
+              if (13 == InfestStationMissionScript.field_e &&
                 0 == ClientLookupTables.field_h.field_p) {
                 if (1 == uj.field_l) {
                   eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, uh.field_i);
@@ -43,19 +43,19 @@ final class cg {
               }
               if (ClientLookupTables.field_h.field_d != 1 &&
                 7 != ClientLookupTables.field_h.field_d) {
-                if (pj.field_e == 98) {
+                if (InfestStationMissionScript.field_e == 98) {
                   if (uj.field_l == 1) {
                     eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, uh.field_i);
                   }
                   ClientLookupTables.field_h.i((byte) -104);
                 }
-                if (pj.field_e == 99) {
+                if (InfestStationMissionScript.field_e == 99) {
                   if (1 == uj.field_l) {
                     eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, uh.field_i);
                   }
                   ClientLookupTables.field_h.c((byte) 124);
                 }
-                if (102 == pj.field_e) {
+                if (102 == InfestStationMissionScript.field_e) {
                   if (1 == uj.field_l) {
                     var1_int = 1;
                     if (ClientLookupTables.field_h.field_f == 12 &&
@@ -79,7 +79,7 @@ final class cg {
                   ClientLookupTables.field_h.k(-57);
                   ClientLookupTables.field_h.k(-74);
                 }
-                if (pj.field_e == 103) {
+                if (InfestStationMissionScript.field_e == 103) {
                   if (uj.field_l == 1) {
                     var1_intLifetime3 = 1;
                     if (12 == ClientLookupTables.field_h.field_f &&
@@ -104,9 +104,9 @@ final class cg {
                   ClientLookupTables.field_h.b(param0 ^ 27548);
                 }
               } else {
-                gf.field_i = pj.field_e;
+                gf.field_i = InfestStationMissionScript.field_e;
               }
-              if (96 == pj.field_e) {
+              if (96 == InfestStationMissionScript.field_e) {
                 if (uj.field_l == 1) {
                   var1_intLifetime1 = 1;
                   if (ClientLookupTables.field_h.field_f == 12 &&
@@ -123,7 +123,7 @@ final class cg {
                 }
                 ClientLookupTables.field_h.k(param0 ^ 27620);
               }
-              if (97 == pj.field_e) {
+              if (97 == InfestStationMissionScript.field_e) {
                 if (uj.field_l == 1) {
                   var1_intLifetime2 = 1;
                   if (ClientLookupTables.field_h.field_f == 12 &&
@@ -140,8 +140,8 @@ final class cg {
                 }
                 ClientLookupTables.field_h.b(param0 ^ 27552);
               }
-              if (pj.field_e != 84 &&
-                pj.field_e != 83) {
+              if (InfestStationMissionScript.field_e != 84 &&
+                InfestStationMissionScript.field_e != 83) {
                 continue;
               }
               if (uj.field_l == 1) {

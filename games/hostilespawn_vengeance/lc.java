@@ -76,7 +76,7 @@ final class lc {
             }
             if (decompiledFrameCompleted0) {
               if (q.field_g != null) {
-                q.field_g.a(-45, param0);
+                q.field_g.onSecurityConsoleActivated(-45, param0);
               }
               stackIn_45_0 = 100;
             }

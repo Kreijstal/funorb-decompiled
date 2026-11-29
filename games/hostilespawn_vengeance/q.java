@@ -9,7 +9,7 @@ final class q {
     static BufferedRandomAccessFile field_b;
     static String field_l;
     static na field_j;
-    static ql field_g;
+    static MissionScript field_g;
     static String field_a;
     static int[][] field_e;
     static RawPcmStream field_i;

@@ -74,12 +74,12 @@ final class cm {
             cm.removeNearbySceneryItem((GridPoint) null, true);
           }
           for (var2_int = 0; var2_int < DualLinkNode.field_o; var2_int++) {
-            var3 = vj.field_w[var2_int];
+            var3 = InvasionMissionScript.field_w[var2_int];
             if (var3 != null &&
               var3.field_i >= 145 &&
               var3.field_i <= 150 &&
               SocketArchiveNetworkClient.a(var3.field_j, (byte) -103, param0) < 3) {
-              vj.field_w[var2_int] = null;
+              InvasionMissionScript.field_w[var2_int] = null;
               return;
             }
           }

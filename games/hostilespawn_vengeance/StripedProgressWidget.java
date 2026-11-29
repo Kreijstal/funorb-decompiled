@@ -117,7 +117,7 @@ final class StripedProgressWidget extends UiWidget {
             if (1 != var1) {
               GameAppletShell.field_g = vg.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, 52, AccountRegistrationPanel.field_Q);
             } else {
-              GameAppletShell.field_g = vj.field_u;
+              GameAppletShell.field_g = InvasionMissionScript.field_u;
             }
             GameAppletShell.field_g = AccountCreationResultPanel.a((byte) -21, new CharSequence[]{(CharSequence) ((Object) GameAppletShell.field_g), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) di.field_a)});
           }

@@ -35,7 +35,7 @@ abstract class lj extends DualLinkNode {
             if (NameSuggestionsPanel.field_F.isActivationRequested(0)) {
               var1_int = 1;
             }
-            if (13 != pj.field_e) {
+            if (13 != InfestStationMissionScript.field_e) {
               continue;
             }
             var2 = 1;
@@ -62,11 +62,11 @@ abstract class lj extends DualLinkNode {
               }
               return var3;
             }
-            pk.g(-89);
+            PlanetsideMissionScript.g(-89);
           } else {
             if (var2 != 0 &&
               MenuSelectionInput.field_e != 2) {
-              pk.g(-61);
+              PlanetsideMissionScript.g(-61);
             }
           }
           var4Lifetime1 = -61 % ((param0 - 31) / 58);
@@ -217,8 +217,8 @@ abstract class lj extends DualLinkNode {
                 }
                 if ((decompiledFrameRemainder0) &&
                   (decompiledFrameCompleted0)) {
-                  if (!fb.a(var16, (byte) 43, var20, var9, var14, var6, var18, var11, var4_double)) {
-                    stackIn_46_0 = (fb.a(var20, (byte) 43, var16, var9, var14, var6, var18, var11, var4_double)) ? 1 : 0;
+                  if (!HostileRevenantMissionScript.a(var16, (byte) 43, var20, var9, var14, var6, var18, var11, var4_double)) {
+                    stackIn_46_0 = (HostileRevenantMissionScript.a(var20, (byte) 43, var16, var9, var14, var6, var18, var11, var4_double)) ? 1 : 0;
                   } else {
                     stackIn_46_0 = 1;
                   }

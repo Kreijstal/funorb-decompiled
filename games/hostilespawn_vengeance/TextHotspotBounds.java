@@ -526,7 +526,7 @@ final class TextHotspotBounds extends IntrusiveNode {
                                 } else {
                                     /* Inlined CFG state: 14. */
                                     {
-                                        stackIn_16_0 = vj.field_w;
+                                        stackIn_16_0 = InvasionMissionScript.field_w;
                                         stackIn_15_0 = stackIn_16_0;
                                         stackIn_16_1 = DualLinkNode.field_o;
                                         stackIn_15_1 = stackIn_16_1;

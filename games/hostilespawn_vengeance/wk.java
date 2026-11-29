@@ -27,7 +27,7 @@ final class wk {
         var8 = AsyncUrlDownload.field_g;
         var3 = var8.readUnsignedByte(32270);
         stackIn_3_0 = (0 != (var3 & 128));
-        pk.field_k = stackIn_3_0;
+        PlanetsideMissionScript.field_k = stackIn_3_0;
         lb.field_b = 127 & var3;
         ja.field_c = var8.readUnsignedByte(32270);
         TextLineMetrics.field_c = var8.readLong(10818);
@@ -59,7 +59,7 @@ final class wk {
           }
         }
         if (!param1) {
-          DirectByteStorage.field_f = pk.readHuffmanCompressedText(80, 122, var8);
+          DirectByteStorage.field_f = PlanetsideMissionScript.readHuffmanCompressedText(80, 122, var8);
           BufferedRandomAccessFile.field_b = null;
           return new ln(param1);
         }

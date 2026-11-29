@@ -135,7 +135,7 @@ final class qh {
             for (var7 = 0; 100 > var7; var7++) {
               var2 = 16 * var6 - this.field_t;
               var3 = 16 * var7 - this.field_f;
-              pk.field_d[this.field_o[var6][var7] % 320].draw(var2, var3);
+              PlanetsideMissionScript.field_d[this.field_o[var6][var7] % 320].draw(var2, var3);
               if (0 == this.field_a &&
                 this.field_w[var6][var7] == 0 ||
                 this.field_w[var6][var7] == 3 &&
@@ -212,7 +212,7 @@ final class qh {
               var8 = 159;
             }
             if (var8 != -1) {
-              pk.field_d[var8].drawWithOpacity(var2Lifetime1, var3Lifetime1, 128);
+              PlanetsideMissionScript.field_d[var8].drawWithOpacity(var2Lifetime1, var3Lifetime1, 128);
             }
           }
         }
@@ -281,11 +281,11 @@ final class qh {
               var2Lifetime6 = 16 * var6Lifetime5;
               var3Lifetime6 = var7Lifetime5 * 16;
               if (var7Lifetime5 * 8 + var6Lifetime5 < 160) {
-                pk.field_d[var6Lifetime5 + 8 * var7Lifetime5].draw(var2Lifetime6, var3Lifetime6);
+                PlanetsideMissionScript.field_d[var6Lifetime5 + 8 * var7Lifetime5].draw(var2Lifetime6, var3Lifetime6);
               }
               var2Lifetime6 += 144;
               if (var7Lifetime5 * 8 + var6Lifetime5 < 160) {
-                pk.field_d[160 + 8 * var7Lifetime5 + var6Lifetime5].draw(var2Lifetime6, var3Lifetime6);
+                PlanetsideMissionScript.field_d[160 + 8 * var7Lifetime5 + var6Lifetime5].draw(var2Lifetime6, var3Lifetime6);
               }
             }
           }
@@ -725,75 +725,75 @@ final class qh {
             if (!AlphaWidgetContainer.e((byte) 75)) {
               return;
             }
-            if (32 == pj.field_e) {
+            if (32 == InfestStationMissionScript.field_e) {
               if (0 < this.field_a) {
                 this.field_a = this.field_a - 1;
-                if (33 == pj.field_e &&
+                if (33 == InfestStationMissionScript.field_e &&
                   this.field_a < 3) {
                   this.field_a = this.field_a + 1;
                 }
               } else {
-                if (33 == pj.field_e &&
+                if (33 == InfestStationMissionScript.field_e &&
                   this.field_a < 3) {
                   this.field_a = this.field_a + 1;
                 }
               }
             } else {
-              if (33 == pj.field_e &&
+              if (33 == InfestStationMissionScript.field_e &&
                 this.field_a < 3) {
                 this.field_a = this.field_a + 1;
               }
             }
-            if (pj.field_e == 34 &&
+            if (InfestStationMissionScript.field_e == 34 &&
               this.field_i > 0) {
               this.field_i = this.field_i - 1;
             }
-            if (pj.field_e == 35 &&
+            if (InfestStationMissionScript.field_e == 35 &&
               this.field_i < 5) {
               this.field_i = this.field_i + 1;
             }
             var4 = 0;
-            if (pj.field_e == 16) {
+            if (InfestStationMissionScript.field_e == 16) {
               var4 = 1;
               this.field_v = 1;
             }
             var5 = 0;
-            if (17 == pj.field_e) {
+            if (17 == InfestStationMissionScript.field_e) {
               this.field_v = 2;
               var4 = 1;
             }
-            if (18 == pj.field_e) {
+            if (18 == InfestStationMissionScript.field_e) {
               this.field_v = 3;
               var4 = 1;
             }
-            if (pj.field_e == 19) {
+            if (InfestStationMissionScript.field_e == 19) {
               var4 = 1;
               this.field_v = 4;
             }
-            if (20 == pj.field_e) {
+            if (20 == InfestStationMissionScript.field_e) {
               this.field_v = 5;
               var4 = 1;
             }
-            if (pj.field_e == 21) {
+            if (InfestStationMissionScript.field_e == 21) {
               this.field_v = 6;
               var4 = 1;
             }
-            if (pj.field_e == 22) {
+            if (InfestStationMissionScript.field_e == 22) {
               var4 = 1;
               this.field_v = 7;
             }
-            if (pj.field_e == 23) {
+            if (InfestStationMissionScript.field_e == 23) {
               var4 = 1;
               this.field_v = 9;
             }
-            if (24 == pj.field_e) {
+            if (24 == InfestStationMissionScript.field_e) {
               this.field_v = 10;
               var4 = 1;
             }
-            if (pj.field_e == 41) {
+            if (InfestStationMissionScript.field_e == 41) {
               var5 = 1;
             }
-            if (25 == pj.field_e) {
+            if (25 == InfestStationMissionScript.field_e) {
               this.field_v = 11;
               var4 = 1;
             }
@@ -807,11 +807,11 @@ final class qh {
               }
               for (var7_int = 0; 5 > var7_int; var7_int++) {
                 for (var8_int = 0; var8_int < 5; var8_int++) {
-                  pk.field_d[var7_int + (var8_int + 24) * 8].bindAsRenderTarget();
+                  PlanetsideMissionScript.field_d[var7_int + (var8_int + 24) * 8].bindAsRenderTarget();
                   var6.drawOpaque(16 * -var7_int, 16 * -var8_int);
                 }
               }
-              o.field_n.setAsRasterTarget((byte) 113);
+              TormentMissionScript.field_n.setAsRasterTarget((byte) 113);
               var14 = new byte[60000];
               var12 = var14;
               var7 = var12;

@@ -80,7 +80,7 @@ class oj extends p {
           return DequeWidgetContainer.field_y[this.field_w][this.field_z % DequeWidgetContainer.field_y[this.field_w].length];
         }
         if (var2 == 27) {
-          return pa.field_i[this.field_w][this.field_z % pa.field_i[this.field_w].length];
+          return LockdownMissionScript.field_i[this.field_w][this.field_z % LockdownMissionScript.field_i[this.field_w].length];
         }
         if (var2 == 28) {
           return ClientLookupTables.field_c[this.field_w][this.field_z % ClientLookupTables.field_c[this.field_w].length];
@@ -1061,7 +1061,7 @@ class oj extends p {
           } else {
             if (129 == this.field_i) {
               this.field_H = im.field_a;
-              this.field_u = an.field_d;
+              this.field_u = BreachMissionScript.field_d;
             } else {
               if (this.field_i == 130) {
                 this.field_u = TextLayout.field_a;
@@ -1350,7 +1350,7 @@ class oj extends p {
           return DequeWidgetContainer.field_y;
         }
         if (var2 == 27) {
-          return pa.field_i;
+          return LockdownMissionScript.field_i;
         }
         if (var2 == 28) {
           return ClientLookupTables.field_c;

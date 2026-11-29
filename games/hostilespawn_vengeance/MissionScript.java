@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ql {
+class MissionScript {
     static int field_a;
     static int field_c;
     static String field_b;
 
-    void d(int param0) {
+    void updateMission(int param0) {
         oj var2;
         int var3;
         int var4;
@@ -23,7 +23,7 @@ class ql {
         }
     }
 
-    boolean a(oj param0, byte param1) {
+    boolean isDoorLocked(oj param0, byte param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -55,13 +55,13 @@ class ql {
         }
     }
 
-    void c(int param0) {
+    void onMissionEnded(int param0) {
         if (param0 != 0) {
           field_c = 123;
         }
     }
 
-    private final int a(byte param0, int param1) {
+    private final int getMusicRegionTileWeight(byte param0, int param1) {
         if (param0 != 27) {
           return 62;
         }
@@ -81,12 +81,12 @@ class ql {
         return false;
     }
 
-    boolean b(int param0) {
+    boolean drawMarkersAndAllowDefaultOverlay(int param0) {
         int var2 = 44 / ((param0 - 38) / 53);
         return true;
     }
 
-    void a(int param0, p param1) {
+    void onMissionPickupCollected(int param0, p param1) {
         try {
           int var3_int = -43 / ((36 - param0) / 63);
         } catch (RuntimeException runtimeException) {
@@ -94,7 +94,7 @@ class ql {
         }
     }
 
-    void a(int param0, oj param1) {
+    void onSecurityConsoleActivated(int param0, oj param1) {
         try {
           int var3_int = 77 % ((param0 - 23) / 32);
         } catch (RuntimeException runtimeException) {
@@ -102,12 +102,12 @@ class ql {
         }
     }
 
-    final static void f(int param0) {
+    final static void resetGameTiming(int param0) {
         int var1_int = 0;
         int var2 = HostileSpawn.field_I ? 1 : 0;
         int var1_intLifetime1;
         try {
-          vj.field_v.resetTiming(false);
+          InvasionMissionScript.field_v.resetTiming(false);
           for (var1_int = 0; 32 > var1_int; var1_int++) {
             bm.field_d[var1_int] = 0L;
           }
@@ -123,18 +123,18 @@ class ql {
         }
     }
 
-    String a(boolean param0) {
+    String getMissionBriefingText(boolean param0) {
         if (param0) {
           return (String) null;
         }
         return "UNSPECIFIED";
     }
 
-    void b(byte param0) {
+    void drawMissionPrompts(byte param0) {
         int var2 = 19 / ((-48 - param0) / 38);
     }
 
-    final static void a(og param0, int param1, GridPoint param2, oj param3, boolean param4) {
+    final static void updateDoorState(og param0, int param1, GridPoint param2, oj param3, boolean param4) {
         int stackIn_4_0 = 0;
         int stackIn_11_0 = 0;
         oj stackIn_63_0 = null;
@@ -180,7 +180,7 @@ class ql {
           var7 = 0;
           if (q.field_g != null) {
             if (null != q.field_g) {
-              stackIn_11_0 = (q.field_g.a(param3, (byte) -5)) ? 1 : 0;
+              stackIn_11_0 = (q.field_g.isDoorLocked(param3, (byte) -5)) ? 1 : 0;
             } else {
               stackIn_11_0 = 0;
             }
@@ -354,7 +354,7 @@ class ql {
         }
     }
 
-    boolean a(GridPoint param0, boolean param1, byte param2) {
+    boolean isAlternateMusicRegion(GridPoint param0, boolean param1, byte param2) {
         boolean stackIn_23_0 = false;
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
@@ -378,12 +378,12 @@ class ql {
           if (ln.field_a.field_d - 1 <= param0.field_e) {
             return false;
           }
-          var4_int = var4_int + this.a((byte) 27, ln.field_a.field_y[var5]);
-          var4_int = var4_int + this.a((byte) 27, ln.field_a.field_y[var5 - 1]);
-          var4_int = var4_int + this.a((byte) 27, ln.field_a.field_y[-ln.field_a.field_d + var5]);
-          var4_int = var4_int + this.a((byte) 27, ln.field_a.field_y[-1 + (var5 - ln.field_a.field_d)]);
+          var4_int = var4_int + this.getMusicRegionTileWeight((byte) 27, ln.field_a.field_y[var5]);
+          var4_int = var4_int + this.getMusicRegionTileWeight((byte) 27, ln.field_a.field_y[var5 - 1]);
+          var4_int = var4_int + this.getMusicRegionTileWeight((byte) 27, ln.field_a.field_y[-ln.field_a.field_d + var5]);
+          var4_int = var4_int + this.getMusicRegionTileWeight((byte) 27, ln.field_a.field_y[-1 + (var5 - ln.field_a.field_d)]);
           if (param2 != 109) {
-            this.a(true);
+            this.getMissionBriefingText(true);
           }
           if (var4_int > 0) {
             return true;
@@ -407,14 +407,14 @@ class ql {
         }
     }
 
-    void e(int param0) {
+    void initializeMission(int param0) {
         if (param0 != 0) {
           p var3 = (p) null;
-          this.a(-69, (p) null);
+          this.onMissionPickupCollected(-69, (p) null);
         }
     }
 
-    final boolean a(GridPoint param0, int param1) {
+    final boolean placeAmmoPickupIfAbsent(GridPoint param0, int param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_31_0 = null;
@@ -428,12 +428,12 @@ class ql {
         try {
           if ((VolumeRampingMidiPcmStream.field_Q[6] ||
             VolumeRampingMidiPcmStream.field_Q[4]) &&
-            VolumeRampingMidiPcmStream.field_ib[an.field_r[6]] > 0) {
+            VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[6]] > 0) {
             return false;
           }
           if ((VolumeRampingMidiPcmStream.field_Q[5] ||
             VolumeRampingMidiPcmStream.field_Q[7]) &&
-            0 < VolumeRampingMidiPcmStream.field_ib[an.field_r[5]]) {
+            0 < VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[5]]) {
             return false;
           }
           if (kc.a((byte) -126, param0)) {
@@ -446,7 +446,7 @@ class ql {
           }
           var5 = wh.field_b[ll.field_a];
           var6 = var5;
-          var5.field_h = an.field_r[5];
+          var5.field_h = BreachMissionScript.field_r[5];
           var6.field_i = 1;
           if (param1 != -1) {
             return false;

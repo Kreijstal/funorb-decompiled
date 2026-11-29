@@ -187,7 +187,7 @@ abstract class FrameTimer {
         }
         long var4 = this.getDelayMillis((byte) -78);
         if (var4 > 0L) {
-          vj.sleepMillis(var4, (byte) -49);
+          InvasionMissionScript.sleepMillis(var4, (byte) -49);
         }
         return this.advanceTicks((byte) -125, param0);
     }
@@ -237,13 +237,13 @@ abstract class FrameTimer {
         try {
           var4 = new String[8];
           var4[0] = pc.field_b;
-          var4[1] = Integer.toString(VolumeRampingMidiPcmStream.field_ib[an.field_r[1]]);
-          var4[2] = Integer.toString((9 + VolumeRampingMidiPcmStream.field_ib[an.field_r[2]]) / 10);
-          var4[3] = Integer.toString((VolumeRampingMidiPcmStream.field_ib[an.field_r[3]] + 49) / 50);
-          var4[4] = Integer.toString((VolumeRampingMidiPcmStream.field_ib[an.field_r[4]] + 4) / 5);
-          var4[5] = Integer.toString(VolumeRampingMidiPcmStream.field_ib[an.field_r[5]]);
-          var4[6] = Integer.toString(VolumeRampingMidiPcmStream.field_ib[an.field_r[6]]);
-          var4[7] = Integer.toString(VolumeRampingMidiPcmStream.field_ib[an.field_r[7]]);
+          var4[1] = Integer.toString(VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[1]]);
+          var4[2] = Integer.toString((9 + VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[2]]) / 10);
+          var4[3] = Integer.toString((VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[3]] + 49) / 50);
+          var4[4] = Integer.toString((VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[4]] + 4) / 5);
+          var4[5] = Integer.toString(VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[5]]);
+          var4[6] = Integer.toString(VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[6]]);
+          var4[7] = Integer.toString(VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[7]]);
           for (var1_int = 0; var1_int < 2; var1_int++) {
             var2 = 8;
             if (1 == var1_int) {
@@ -253,7 +253,7 @@ abstract class FrameTimer {
             var5 = VolumeRampingMidiPcmStream.field_U[var1_int];
             if (var5 >= 0) {
               var6 = 16772608;
-              var7 = an.field_r[var5];
+              var7 = BreachMissionScript.field_r[var5];
               if (var7 >= 0 &&
                 VolumeRampingMidiPcmStream.field_ib[var7] <= 0) {
                 var6 = 16728128;
@@ -313,7 +313,7 @@ abstract class FrameTimer {
           var6Lifetime1 = 5;
           for (var1_intLifetime1 = 0; var1_intLifetime1 < VolumeRampingMidiPcmStream.field_Q.length; var1_intLifetime1++) {
             if (VolumeRampingMidiPcmStream.field_Q[var1_intLifetime1] &&
-              an.field_r[var1_intLifetime1] >= 0) {
+              BreachMissionScript.field_r[var1_intLifetime1] >= 0) {
             }
           }
           if (param0) {
@@ -344,7 +344,7 @@ abstract class FrameTimer {
               }
               ti.field_j.draw(var5Lifetime1, var6Lifetime1);
               if (var1_intLifetime2 > 0 &&
-                VolumeRampingMidiPcmStream.field_ib[an.field_r[var1_intLifetime2]] <= 0) {
+                VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[var1_intLifetime2]] <= 0) {
                 var8 = 0;
                 for (var9 = 0; di.field_b[var1_intLifetime2].field_A > var9; var9 += 2) {
                   for (var10 = 0; di.field_b[var1_intLifetime2].field_z > var10; var10 += 2) {

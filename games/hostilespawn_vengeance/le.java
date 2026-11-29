@@ -149,7 +149,7 @@ class le extends cf {
         var11 = SoftwareRasterizer.field_a;
         SoftwareRasterizer.intersectClip(this.field_K, this.field_mb, this.field_qb + this.field_K, this.field_sb + this.field_mb);
         var12 = 0;
-        if (!ob.field_n &&
+        if (!NightmareMissionScript.field_n &&
           param3 &&
           pf.field_o != 0 &&
           SoftwareRasterizer.field_b <= ec.field_a &&
@@ -185,7 +185,7 @@ class le extends cf {
           ArchiveIndex.field_u = true;
         }
         if (var12 != 0) {
-          ob.field_n = true;
+          NightmareMissionScript.field_n = true;
         }
         SoftwareRasterizer.setClip(var8, var9, var10, var11);
         if (this.field_W != 0 &&
@@ -564,7 +564,7 @@ class le extends cf {
 
     final void a(boolean param0, boolean param1) {
         ArchiveIndex.field_u = !param0 ? true : false;
-        ob.field_n = !param0 ? true : false;
+        NightmareMissionScript.field_n = !param0 ? true : false;
         this.a(0, SoftwareRasterizer.field_k, 0, param1, (byte) 48, SoftwareRasterizer.field_e);
     }
 

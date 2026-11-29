@@ -174,17 +174,17 @@ final class ResourceArchive {
         int var3 = var2.field_z;
         int var4 = var2.field_A;
         pf.b(param1 ^ -11731);
-        ob.field_C = new RgbSprite(var3, 3 * var4 / 4);
-        ob.field_C.bindAsRenderTarget();
+        NightmareMissionScript.field_C = new RgbSprite(var3, 3 * var4 / 4);
+        NightmareMissionScript.field_C.bindAsRenderTarget();
         var2.drawOpaque(0, 0);
         if (param1 != -11310) {
           return;
         }
         try {
-          ki.field_e = new RgbSprite(var3, -ob.field_C.field_A + var4);
+          ki.field_e = new RgbSprite(var3, -NightmareMissionScript.field_C.field_A + var4);
           ki.field_e.bindAsRenderTarget();
-          var2.drawOpaque(0, -ob.field_C.field_A);
-          ki.field_e.field_y = ob.field_C.field_A;
+          var2.drawOpaque(0, -NightmareMissionScript.field_C.field_A);
+          ki.field_e.field_y = NightmareMissionScript.field_C.field_A;
           eh.popRasterState(false);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "gb.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -271,7 +271,7 @@ final class ResourceArchive {
               var8 = var7;
               var7.bindAsRenderTarget();
               ProgressDialog.field_fb[12].a(true, 128, (int)param2.field_c, 32, 32);
-              o.field_n.setAsRasterTarget((byte) 119);
+              TormentMissionScript.field_n.setAsRasterTarget((byte) 119);
               var8.drawWithOpacity(-32 + param3, -32 + param0, 64);
               ProgressDialog.field_fb[8].a(true, 128, (int)param2.field_c, param3, param0);
             }

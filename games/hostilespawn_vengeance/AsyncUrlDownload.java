@@ -194,7 +194,7 @@ final class AsyncUrlDownload implements Runnable {
         u.field_f[4] = GzipDecompressor.field_e;
         u.field_f[16] = ch.field_d;
         u.field_f[1] = hn.field_d;
-        u.field_f[14] = ob.field_E;
+        u.field_f[14] = NightmareMissionScript.field_E;
         u.field_f[12] = na.field_q;
         u.field_f[0] = NanoFrameTimer.field_l;
         u.field_f[2] = NanoFrameTimer.field_h;

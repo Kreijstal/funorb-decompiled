@@ -147,7 +147,7 @@ final class ac {
                             } else {
                               if (5 == var12) {
                                 if (null != q.field_g) {
-                                  q.field_g.a(-56, var17);
+                                  q.field_g.onMissionPickupCollected(-56, var17);
                                 }
                               } else {
                                 if (var12 != 6) {
@@ -157,12 +157,12 @@ final class ac {
                                         if (var12 != 10) {
                                           if (var12 == 3) {
                                             eh.field_c.playSample(fg.field_b[23], 100, uh.field_i);
-                                            q.field_g.a(127, var17);
+                                            q.field_g.onMissionPickupCollected(127, var17);
                                           } else {
                                             if (var12 == 11) {
-                                              uf.field_h = true;
+                                              MedicalMissionScript.field_h = true;
                                               eh.field_c.playSample(fg.field_b[21], 100, uh.field_i);
-                                              q.field_g.a(112, var17);
+                                              q.field_g.onMissionPickupCollected(112, var17);
                                               var17.field_i = -1;
                                             }
                                           }

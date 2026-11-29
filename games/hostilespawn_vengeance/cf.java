@@ -63,7 +63,7 @@ class cf extends DualLinkNode {
         }
         ib.loadGameInterfaceText(uh.field_m, (byte) 35);
         uh.field_m = null;
-        ql.f(8036);
+        MissionScript.resetGameTiming(8036);
         var1Lifetime1 = -33 % ((param0 + 22) / 61);
         ModalDialog.field_P = qm.b(1, 1);
         InteractiveWidget.field_F = qm.b(1, 2);

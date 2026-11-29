@@ -136,7 +136,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     public ModalDialogHost() {
-        super(0, 0, TextHotspotBounds.field_q, fb.field_f, (WidgetRenderer) null, (WidgetEventListener) null);
+        super(0, 0, TextHotspotBounds.field_q, HostileRevenantMissionScript.field_f, (WidgetRenderer) null, (WidgetEventListener) null);
         this.field_B = new IntrusiveDeque();
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class an extends ql {
+final class BreachMissionScript extends MissionScript {
     private v[] field_i;
     static int field_q;
     private we[] field_k;
@@ -18,7 +18,7 @@ final class an extends ql {
     static float field_n;
     private GridPoint field_g;
 
-    final boolean b(int param0) {
+    final boolean drawMarkersAndAllowDefaultOverlay(int param0) {
         int var2;
         boolean stackIn_7_0 = false;
         var2 = -81 / ((38 - param0) / 53);
@@ -31,7 +31,7 @@ final class an extends ql {
         return stackIn_7_0;
     }
 
-    final void b(byte param0) {
+    final void drawMissionPrompts(byte param0) {
         int var2 = 0;
         int var3;
         int var4;
@@ -58,7 +58,7 @@ final class an extends ql {
         }
     }
 
-    final void d(int param0) {
+    final void updateMission(int param0) {
         int var9_int = 0;
         int var10 = 0;
         int stackIn_19_0 = 0;
@@ -155,7 +155,7 @@ final class an extends ql {
                 } else {
                   ln.field_a.field_c[ln.field_a.field_d + var6] = 4;
                   ln.field_a.field_c[-ln.field_a.field_d + var6] = 4;
-                  vj.field_w[DualLinkNode.field_o] = new qm(ln.field_a, this.field_h[var3Lifetime1], 147, rl.field_c, 0, false);
+                  InvasionMissionScript.field_w[DualLinkNode.field_o] = new qm(ln.field_a, this.field_h[var3Lifetime1], 147, rl.field_c, 0, false);
                   DualLinkNode.field_o = DualLinkNode.field_o + 1;
                 }
               }
@@ -168,7 +168,7 @@ final class an extends ql {
           tb.field_N = 150;
         }
         if (0 == ha.field_t) {
-          super.d(-1);
+          super.updateMission(-1);
         }
         return;
     }
@@ -204,7 +204,7 @@ final class an extends ql {
         }
     }
 
-    final void e(int param0) {
+    final void initializeMission(int param0) {
         int var2 = 0;
         int var3 = HostileSpawn.field_I ? 1 : 0;
         int var2Lifetime1;
@@ -235,7 +235,7 @@ final class an extends ql {
         this.field_o = false;
     }
 
-    final String a(boolean param0) {
+    final String getMissionBriefingText(boolean param0) {
         int var2;
         if (param0) {
           return (String) null;
@@ -250,13 +250,13 @@ final class an extends ql {
         return null;
     }
 
-    final void c(int param0) {
+    final void onMissionEnded(int param0) {
         if (!wk.field_h) {
           ti.a(232, (byte) -123, 23);
         }
         if (param0 != 0) {
           String var3 = (String) null;
-          an.createAccountErrorResult(84, -101, (String) null);
+          BreachMissionScript.createAccountErrorResult(84, -101, (String) null);
         }
     }
 
@@ -304,7 +304,7 @@ final class an extends ql {
         }
     }
 
-    public an() {
+    public BreachMissionScript() {
         this.field_k = new we[2];
     }
 

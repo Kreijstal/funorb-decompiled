@@ -207,7 +207,7 @@ final class hj extends DualLinkNode {
               nl.field_a = vf.createAccountSuggestionsResult(args, true);
               return;
             }
-            nl.field_a = an.createAccountErrorResult(param3, -10, param1);
+            nl.field_a = BreachMissionScript.createAccountErrorResult(param3, -10, param1);
           } else {
             stackIn_7_0 = !(13 <= ia.field_h);
             nl.field_a = DialogMessagePane.createAccountSuccessResult(stackIn_7_0, false);

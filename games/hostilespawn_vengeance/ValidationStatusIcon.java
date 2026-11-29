@@ -157,7 +157,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
     final static void a(byte param0) {
         GridPoint dupTemp$0 = null;
         GridPoint dupTemp$1 = null;
-        ql stackIn_63_0 = null;
+        MissionScript stackIn_63_0 = null;
         CrossfadingMidiPcmStream stackIn_69_0 = null;
         int stackIn_70_1 = 0;
         int stackIn_100_0 = 0;
@@ -296,8 +296,8 @@ final class ValidationStatusIcon extends InteractiveWidget {
             CrossfadingMidiPcmStream.field_v.setDampingTimeMicros(PcmOutputWorker.moveFloatTowardTarget((byte) -46, UiWidget.field_w, var1_floatLifetime3, 1.0f));
           }
           var1_floatLifetime4 = CrossfadingMidiPcmStream.field_v.getWetGain();
-          if (an.field_n != var1_floatLifetime4) {
-            CrossfadingMidiPcmStream.field_v.setWetGain(PcmOutputWorker.moveFloatTowardTarget((byte) -112, an.field_n, var1_floatLifetime4, 0.009999999776482582f));
+          if (BreachMissionScript.field_n != var1_floatLifetime4) {
+            CrossfadingMidiPcmStream.field_v.setWetGain(PcmOutputWorker.moveFloatTowardTarget((byte) -112, BreachMissionScript.field_n, var1_floatLifetime4, 0.009999999776482582f));
           }
           var1_floatLifetime5 = CrossfadingMidiPcmStream.field_v.getDryGain();
           if (var1_floatLifetime5 != vb.field_Jb) {
@@ -318,16 +318,16 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (0 < nl.field_d) {
             nl.field_d = nl.field_d - 1;
           }
-          if (0 <= pj.field_v) {
+          if (0 <= InfestStationMissionScript.field_v) {
             ik.field_c = ik.field_c + 1;
             if (ik.field_c > 2) {
               ik.field_c = 0;
-              pj.field_v = pj.field_v + 1;
-              if (pj.field_v == 4) {
-                pj.field_v = -1;
+              InfestStationMissionScript.field_v = InfestStationMissionScript.field_v + 1;
+              if (InfestStationMissionScript.field_v == 4) {
+                InfestStationMissionScript.field_v = -1;
               }
-              if (pj.field_v == 8) {
-                pj.field_v = -1;
+              if (InfestStationMissionScript.field_v == 8) {
+                InfestStationMissionScript.field_v = -1;
               }
             }
           }
@@ -351,7 +351,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             } else {
               stackIn_63_0 = FullscreenFocusCanvas.field_a;
             }
-            var10_int = ((ql) (Object) stackIn_63_0).a(var6, ni.field_e, (byte) 109) ? 1 : 0;
+            var10_int = ((MissionScript) (Object) stackIn_63_0).isAlternateMusicRegion(var6, ni.field_e, (byte) 109) ? 1 : 0;
             if ((ni.field_e ? 1 : 0) != var10_int) {
               ni.field_e = (var10_int != 0);
               stackIn_69_0 = ha.field_w;
@@ -369,12 +369,12 @@ final class ValidationStatusIcon extends InteractiveWidget {
               ea.field_d = 0.6000000238418579f;
               vb.field_Jb = 0.800000011920929f;
               UiWidget.field_w = 10.0f;
-              an.field_n = 0.30000001192092896f;
+              BreachMissionScript.field_n = 0.30000001192092896f;
             } else {
               ea.field_d = 0.5f;
               UiWidget.field_w = 30.0f;
               vb.field_Jb = 0.8999999761581421f;
-              an.field_n = 0.20000000298023224f;
+              BreachMissionScript.field_n = 0.20000000298023224f;
               GameCanvas.field_a = 0.30000001192092896f;
               qm.field_O = 0.5f;
             }
@@ -552,7 +552,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var13 = var10.field_f;
           var15 = var10.field_a;
           while (AlphaWidgetContainer.e((byte) -105)) {
-            var17Lifetime1 = pj.field_e - 16;
+            var17Lifetime1 = InfestStationMissionScript.field_e - 16;
             stackIn_205_0 = -1;
             stackIn_205_1 = ~var17Lifetime1;
             if (stackIn_205_0 >= stackIn_205_1 &&
@@ -565,25 +565,25 @@ final class ValidationStatusIcon extends InteractiveWidget {
               }
               AchievementNotification.selectWeaponForSlot(stackIn_185_0, stackIn_186_1, var17Lifetime1);
             } else {
-              var17Lifetime1 = -1 + pj.field_e;
+              var17Lifetime1 = -1 + InfestStationMissionScript.field_e;
               if (var17Lifetime1 >= 0 &&
                 var17Lifetime1 < 8) {
                 AchievementNotification.selectWeaponForSlot(38, 1, var17Lifetime1);
               }
             }
-            if (pj.field_e == 13 &&
+            if (InfestStationMissionScript.field_e == 13 &&
               hg.field_e == 1 &&
               0 == FullscreenNoticeType.field_c) {
               ClientLookupTables.field_h = new re(true);
               return;
             }
-            if (pj.field_e == 84 &&
+            if (InfestStationMissionScript.field_e == 84 &&
               qh.field_m[86] &&
               !StandardContentDialog.p(3) &&
               ResizableModalDialog.field_S > 0) {
               LabeledWidgetContainer.a(false, (byte) -107);
             }
-            if (pj.field_e == 80) {
+            if (InfestStationMissionScript.field_e == 80) {
               stackIn_201_0 = -123;
               stackIn_202_1 = !(hk.field_q);
               ec.setAlternateMovementKeysWithIntGuard(stackIn_201_0, stackIn_202_1);
@@ -635,7 +635,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 hg.field_e = hg.field_e + 1;
                 if (hg.field_e == 0) {
-                  stackIn_246_0 = dd.field_o;
+                  stackIn_246_0 = BridgeMissionScript.field_o;
                   stackIn_246_1 = 10;
                   if (om.field_b) {
                     stackIn_247_2 = PcmResampler.field_c;
@@ -733,7 +733,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 if (FullscreenStatusDialog.field_ab == 1) {
                   ja.a((byte) -127, ProgressDialog.field_ab, true);
                 }
-                stackIn_285_0 = dd.field_o;
+                stackIn_285_0 = BridgeMissionScript.field_o;
                 stackIn_285_1 = 10;
                 if (om.field_b) {
                   stackIn_286_2 = PcmResampler.field_c;

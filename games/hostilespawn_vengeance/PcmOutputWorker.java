@@ -23,7 +23,7 @@ final class PcmOutputWorker implements Runnable {
                 var2.serviceOutput();
               }
             }
-            vj.sleepMillis(10L, (byte) -49);
+            InvasionMissionScript.sleepMillis(10L, (byte) -49);
             Object var5 = (Object) null;
             eb.postAwtWakeupEvent(this.field_b, 1001, (Object) null);
           }

@@ -376,7 +376,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                                                     var26 != 128 &&
                                                     var26 != 130) {
                                                     if (var26 == 132) {
-                                                      ql.a(var20, param0 ^ -120, var6, var39Lifetime2, true);
+                                                      MissionScript.updateDoorState(var20, param0 ^ -120, var6, var39Lifetime2, true);
                                                     } else {
                                                       if (20 == var26) {
                                                         sj.a(var44, var39Lifetime2, var4, var16, 0);
@@ -466,10 +466,10 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                                                       }
                                                     }
                                                   } else {
-                                                    ql.a(var20, param0 ^ -120, var6, var39Lifetime2, true);
+                                                    MissionScript.updateDoorState(var20, param0 ^ -120, var6, var39Lifetime2, true);
                                                   }
                                                 } else {
-                                                  ql.a(var20, -125, var6, var39Lifetime2, false);
+                                                  MissionScript.updateDoorState(var20, -125, var6, var39Lifetime2, false);
                                                 }
                                               }
                                             }
@@ -583,7 +583,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             CrossfadingMidiPcmStream.a(0, 1);
           }
           for (var13Lifetime2 = 0; DualLinkNode.field_o > var13Lifetime2; var13Lifetime2++) {
-            var43 = vj.field_w[var13Lifetime2];
+            var43 = InvasionMissionScript.field_w[var13Lifetime2];
             if (var43 != null) {
               var15 = var43.field_j.field_e - var10;
               if (var15 < 0) {
@@ -603,7 +603,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                 tg.field_a = true;
               }
             } else {
-              vj.field_w[var13Lifetime2] = vj.field_w[DualLinkNode.field_o];
+              InvasionMissionScript.field_w[var13Lifetime2] = InvasionMissionScript.field_w[DualLinkNode.field_o];
               DualLinkNode.field_o = DualLinkNode.field_o - 1;
             }
           }
@@ -908,7 +908,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                 MouseInput.a(100, 55);
               }
             }
-            if (pj.field_v == 4) {
+            if (InfestStationMissionScript.field_v == 4) {
               param2.field_c = param2.field_c - 128.0;
               param2.b(-27757, je.field_a[1], ln.field_a);
               param2.field_c = param2.field_c + 128.0;
@@ -1263,16 +1263,16 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             if (0 < NetworkGameClient.field_u) {
               NetworkGameClient.field_u = NetworkGameClient.field_u - 1;
               if (VolumeRampingMidiPcmStream.field_U[0] == 3 &&
-                VolumeRampingMidiPcmStream.field_ib[an.field_r[VolumeRampingMidiPcmStream.field_U[0]]] > 0) {
-                dupTemp$0 = an.field_r[VolumeRampingMidiPcmStream.field_U[0]];
+                VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[0]]] > 0) {
+                dupTemp$0 = BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[0]];
                 VolumeRampingMidiPcmStream.field_ib[dupTemp$0] = VolumeRampingMidiPcmStream.field_ib[dupTemp$0] - 1;
                 MouseInput.field_a[0] = AgeValidator.a(-44, VolumeRampingMidiPcmStream.field_U[0]);
                 var6Lifetime3 = VolumeRampingMidiPcmStream.field_U[0];
                 ByteArrayPoolSupport.field_i = var6Lifetime3;
               }
               if (VolumeRampingMidiPcmStream.field_U[1] == 3 &&
-                VolumeRampingMidiPcmStream.field_ib[an.field_r[VolumeRampingMidiPcmStream.field_U[1]]] > 0) {
-                dupTemp$1 = an.field_r[VolumeRampingMidiPcmStream.field_U[1]];
+                VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[1]]] > 0) {
+                dupTemp$1 = BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[1]];
                 VolumeRampingMidiPcmStream.field_ib[dupTemp$1] = VolumeRampingMidiPcmStream.field_ib[dupTemp$1] - 1;
                 MouseInput.field_a[1] = AgeValidator.a(-11, VolumeRampingMidiPcmStream.field_U[1]);
                 var6Lifetime3 = VolumeRampingMidiPcmStream.field_U[1];
@@ -1284,13 +1284,13 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                 FullscreenNoticeType.field_c == 0) {
                 if (0 < VolumeRampingMidiPcmStream.field_U[0]) {
                   if (GzipDecompressor.field_c[0] &&
-                    VolumeRampingMidiPcmStream.field_ib[an.field_r[VolumeRampingMidiPcmStream.field_U[0]]] <= 0) {
+                    VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[0]]] <= 0) {
                     MouseInput.field_a[0] = AgeValidator.a(-7, 0);
                     var6Lifetime3 = 0;
                   }
                   if (GzipDecompressor.field_c[0] &&
-                    VolumeRampingMidiPcmStream.field_ib[an.field_r[VolumeRampingMidiPcmStream.field_U[0]]] > 0) {
-                    dupTemp$2 = an.field_r[VolumeRampingMidiPcmStream.field_U[0]];
+                    VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[0]]] > 0) {
+                    dupTemp$2 = BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[0]];
                     VolumeRampingMidiPcmStream.field_ib[dupTemp$2] = VolumeRampingMidiPcmStream.field_ib[dupTemp$2] - 1;
                     MouseInput.field_a[0] = AgeValidator.a(-25, VolumeRampingMidiPcmStream.field_U[0]);
                     var6Lifetime3 = VolumeRampingMidiPcmStream.field_U[0];
@@ -1308,8 +1308,8 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               }
             } else {
               MouseInput.field_a[0] = MouseInput.field_a[0] - 1;
-              if (GzipDecompressor.field_c[0] && (!(an.field_r[VolumeRampingMidiPcmStream.field_U[0]] >= 0) ||
-                !(VolumeRampingMidiPcmStream.field_ib[an.field_r[VolumeRampingMidiPcmStream.field_U[0]]] <= 0))) {
+              if (GzipDecompressor.field_c[0] && (!(BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[0]] >= 0) ||
+                !(VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[0]]] <= 0))) {
                 var6Lifetime3 = VolumeRampingMidiPcmStream.field_U[0];
               }
             }
@@ -1318,13 +1318,13 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                 FullscreenNoticeType.field_c == 0) {
                 if (VolumeRampingMidiPcmStream.field_U[1] > 0) {
                   if (GzipDecompressor.field_c[1] &&
-                    VolumeRampingMidiPcmStream.field_ib[an.field_r[VolumeRampingMidiPcmStream.field_U[1]]] <= 0) {
+                    VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[1]]] <= 0) {
                     MouseInput.field_a[1] = AgeValidator.a(-104, 0);
                     var6Lifetime3 = 0;
                   }
                   if (GzipDecompressor.field_c[1] &&
-                    0 < VolumeRampingMidiPcmStream.field_ib[an.field_r[VolumeRampingMidiPcmStream.field_U[1]]]) {
-                    dupTemp$3 = an.field_r[VolumeRampingMidiPcmStream.field_U[1]];
+                    0 < VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[1]]]) {
+                    dupTemp$3 = BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[1]];
                     VolumeRampingMidiPcmStream.field_ib[dupTemp$3] = VolumeRampingMidiPcmStream.field_ib[dupTemp$3] - 1;
                     MouseInput.field_a[1] = AgeValidator.a(param4 - 105, VolumeRampingMidiPcmStream.field_U[1]);
                     var6Lifetime3 = VolumeRampingMidiPcmStream.field_U[1];
@@ -1343,14 +1343,14 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             } else {
               MouseInput.field_a[1] = MouseInput.field_a[1] - 1;
               if (var6Lifetime3 < 0 &&
-                GzipDecompressor.field_c[1] && (!(0 <= an.field_r[VolumeRampingMidiPcmStream.field_U[1]]) ||
-                !(0 >= VolumeRampingMidiPcmStream.field_ib[an.field_r[VolumeRampingMidiPcmStream.field_U[1]]]))) {
+                GzipDecompressor.field_c[1] && (!(0 <= BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[1]]) ||
+                !(0 >= VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[VolumeRampingMidiPcmStream.field_U[1]]]))) {
                 var6Lifetime3 = VolumeRampingMidiPcmStream.field_U[1];
               }
             }
           }
           if (var6Lifetime3 > 0 &&
-            VolumeRampingMidiPcmStream.field_ib[an.field_r[var6Lifetime3]] <= 0) {
+            VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[var6Lifetime3]] <= 0) {
             var6Lifetime3 = -1;
           }
           if (null != rc.field_c &&
@@ -1389,7 +1389,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             WeightedObjectCache.field_b = 0;
           }
           if (ClientLookupTables.field_d != DropTargetWidgetContainer.field_G) {
-            pj.field_v = -1;
+            InfestStationMissionScript.field_v = -1;
           }
           ln.field_a.field_c[param3] = 3;
           return;

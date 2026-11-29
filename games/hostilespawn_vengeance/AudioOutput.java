@@ -217,7 +217,7 @@ class AudioOutput {
           if (var1 != 0) {
             field_j.field_d = true;
             while (field_j.field_e) {
-              vj.sleepMillis(50L, (byte) -49);
+              InvasionMissionScript.sleepMillis(50L, (byte) -49);
             }
             field_j = null;
           }

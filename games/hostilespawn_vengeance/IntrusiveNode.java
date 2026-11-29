@@ -54,7 +54,7 @@ class IntrusiveNode {
         int var3 = 0;
         var3 = HostileSpawn.field_I ? 1 : 0;
         try {
-          fb.field_l = fb.field_l + 1;
+          HostileRevenantMissionScript.field_l = HostileRevenantMissionScript.field_l + 1;
           if (qh.field_s == -1 &&
             hn.field_b == -1) {
             qh.field_s = j.field_c;
@@ -68,8 +68,8 @@ class IntrusiveNode {
           }
           if (decompiledFrameRemainder0) {
             if (!re.field_k) {
-              if (DualLinkDeque.field_e <= fb.field_l) {
-                stackIn_17_0 = (qg.field_u + DualLinkDeque.field_e > fb.field_l) ? 1 : 0;
+              if (DualLinkDeque.field_e <= HostileRevenantMissionScript.field_l) {
+                stackIn_17_0 = (qg.field_u + DualLinkDeque.field_e > HostileRevenantMissionScript.field_l) ? 1 : 0;
               } else {
                 stackIn_17_0 = 0;
               }
@@ -78,13 +78,13 @@ class IntrusiveNode {
             }
             var2_int = stackIn_17_0;
             if (param0 == null) {
-              fb.field_l = 0;
+              HostileRevenantMissionScript.field_l = 0;
             } else {
               if (!re.field_k &&
                 var2_int == 0) {
-                fb.field_l = 0;
+                HostileRevenantMissionScript.field_l = 0;
               } else {
-                fb.field_l = DualLinkDeque.field_e;
+                HostileRevenantMissionScript.field_l = DualLinkDeque.field_e;
               }
             }
             qh.field_q = hn.field_b;
@@ -99,19 +99,19 @@ class IntrusiveNode {
           }
           eb.field_d = param0;
           if (!re.field_k &&
-            fb.field_l < DualLinkDeque.field_e &&
+            HostileRevenantMissionScript.field_l < DualLinkDeque.field_e &&
             SectorCacheStore.field_d) {
             qh.field_q = hn.field_b;
             l.field_d = qh.field_s;
-            fb.field_l = 0;
+            HostileRevenantMissionScript.field_l = 0;
           }
           hn.field_b = -1;
           if (param1 != -82) {
             return;
           }
           if (re.field_k &&
-            SoundCache.field_h == fb.field_l) {
-            fb.field_l = 0;
+            SoundCache.field_h == HostileRevenantMissionScript.field_l) {
+            HostileRevenantMissionScript.field_l = 0;
             re.field_k = false;
           }
           qh.field_s = -1;

@@ -408,8 +408,8 @@ final class ProxyAuthenticationRequiredException extends IOException {
           var5 = ArchiveSourceManager.a(true, "commonui", param3, "screen_options");
           DisplayMode.field_h = new IndexedSprite[4];
           nl.field_e = new IndexedSprite[4];
-          dd.field_n = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{nl.field_e, DisplayMode.field_h, dd.field_n};
+          BridgeMissionScript.field_n = new IndexedSprite[4];
+          var6 = new IndexedSprite[][]{nl.field_e, DisplayMode.field_h, BridgeMissionScript.field_n};
           var19 = new int[4][];
           var16 = var19;
           var7 = var16;

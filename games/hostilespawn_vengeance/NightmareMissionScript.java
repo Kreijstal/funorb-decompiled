@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ob extends ql {
+final class NightmareMissionScript extends MissionScript {
     private v field_k;
     private GridPoint[] field_r;
     private v field_i;
@@ -34,7 +34,7 @@ final class ob extends ql {
     static String field_E;
     static IndexedSprite[] field_B;
 
-    final void c(int param0) {
+    final void onMissionEnded(int param0) {
         int var2;
         int var3;
         int var4;
@@ -57,7 +57,7 @@ final class ob extends ql {
         return;
     }
 
-    final void d(int param0) {
+    final void updateMission(int param0) {
         int var3;
         GridPoint var4;
         var3 = HostileSpawn.field_I ? 1 : 0;
@@ -131,9 +131,9 @@ final class ob extends ql {
         }
         if ((ng.field_u & 15) == 0 &&
           null != this.field_x) {
-          this.a(this.field_A, -1);
+          this.placeAmmoPickupIfAbsent(this.field_A, -1);
         }
-        super.d(param0 ^ 0);
+        super.updateMission(param0 ^ 0);
     }
 
     final static int c(byte param0) {
@@ -144,7 +144,7 @@ final class ob extends ql {
         return 1;
     }
 
-    final void a(int param0, oj param1) {
+    final void onSecurityConsoleActivated(int param0, oj param1) {
         int var4 = 0;
         GridPoint var5 = null;
         RuntimeException stackIn_15_0 = null;
@@ -197,7 +197,7 @@ final class ob extends ql {
         }
     }
 
-    final void e(int param0) {
+    final void initializeMission(int param0) {
         int[] var2;
         int var3;
         int var4;
@@ -275,7 +275,7 @@ final class ob extends ql {
         return;
     }
 
-    final void b(byte param0) {
+    final void drawMissionPrompts(byte param0) {
         int var3;
         GridPoint var4;
         var3 = -77 % ((param0 + 48) / 38);
@@ -313,14 +313,14 @@ final class ob extends ql {
         field_E = null;
     }
 
-    final String a(boolean param0) {
+    final String getMissionBriefingText(boolean param0) {
         if (param0) {
           field_e = (int[]) null;
         }
         return DebouncedFieldValidator.field_i;
     }
 
-    public ob() {
+    public NightmareMissionScript() {
         this.field_r = new GridPoint[2];
     }
 

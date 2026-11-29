@@ -177,7 +177,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
           im.field_e.processPointerInput(ri.field_n, 8799, true, mf.field_b);
           im.field_e.advanceDialogs((byte) 114);
           while (AlphaWidgetContainer.e((byte) -79)) {
-            im.field_e.processKeyInput(pj.field_e, SpriteBase.field_e, 80);
+            im.field_e.processKeyInput(InfestStationMissionScript.field_e, SpriteBase.field_e, 80);
           }
           if (WeightedObjectCache.field_a != -1) {
             var1_int = WeightedObjectCache.field_a;

@@ -148,19 +148,19 @@ final class lb {
             s.field_b.field_i = 0;
             if (param5 != null) {
               var9 = 0;
-              ob.field_s.field_i = 0;
+              NightmareMissionScript.field_s.field_i = 0;
               if (param3) {
                 var9 = var9 | 1;
               }
-              ob.field_s.writeInt(jk.field_b.nextInt(), 25251);
-              ob.field_s.writeInt(jk.field_b.nextInt(), 25251);
-              ob.field_s.writeCircumfixedString(110, var14);
-              ob.field_s.writeCircumfixedString(110, var8);
+              NightmareMissionScript.field_s.writeInt(jk.field_b.nextInt(), 25251);
+              NightmareMissionScript.field_s.writeInt(jk.field_b.nextInt(), 25251);
+              NightmareMissionScript.field_s.writeCircumfixedString(110, var14);
+              NightmareMissionScript.field_s.writeCircumfixedString(110, var8);
               var15 = (CharSequence) ((Object) param5);
-              ob.field_s.writeCircumfixedString(83, jk.a((byte) 104, var15));
-              ob.field_s.writeShort((byte) -121, param0);
-              ob.field_s.writeByte(81, param6);
-              ob.field_s.writeByte(88, var9);
+              NightmareMissionScript.field_s.writeCircumfixedString(83, jk.a((byte) 104, var15));
+              NightmareMissionScript.field_s.writeShort((byte) -121, param0);
+              NightmareMissionScript.field_s.writeByte(81, param6);
+              NightmareMissionScript.field_s.writeByte(88, var9);
               s.field_b.writeByte(94, 18);
               s.field_b.field_i = s.field_b.field_i + 2;
               var10 = s.field_b.field_i;
@@ -169,13 +169,13 @@ final class lb {
                 var11_ref_StringLifetime3 = "";
               }
               s.field_b.writeString(var11_ref_StringLifetime3, 0);
-              ml.a(s.field_b, GuestPlayConfirmationForm.field_L, 0, NetworkArchiveRequest.field_z, ob.field_s);
+              ml.a(s.field_b, GuestPlayConfirmationForm.field_L, 0, NetworkArchiveRequest.field_z, NightmareMissionScript.field_s);
               s.field_b.patchShortLength(true, s.field_b.field_i - var10);
             } else {
-              ob.field_s.field_i = 0;
-              ob.field_s.writeInt(jk.field_b.nextInt(), 25251);
-              ob.field_s.writeInt(jk.field_b.nextInt(), 25251);
-              stackIn_14_0 = ob.field_s;
+              NightmareMissionScript.field_s.field_i = 0;
+              NightmareMissionScript.field_s.writeInt(jk.field_b.nextInt(), 25251);
+              NightmareMissionScript.field_s.writeInt(jk.field_b.nextInt(), 25251);
+              stackIn_14_0 = NightmareMissionScript.field_s;
               stackIn_14_1 = 124;
               if (param2.a((byte) -80)) {
                 stackIn_15_2 = var14;
@@ -183,7 +183,7 @@ final class lb {
                 stackIn_15_2 = "";
               }
               ((PacketBuffer) (Object) stackIn_14_0).writeCircumfixedString(stackIn_14_1, stackIn_15_2);
-              stackIn_17_0 = ob.field_s;
+              stackIn_17_0 = NightmareMissionScript.field_s;
               stackIn_17_1 = 36;
               if (param4.a((byte) -80)) {
                 stackIn_18_2 = var8;
@@ -194,7 +194,7 @@ final class lb {
               s.field_b.writeByte(86, 16);
               s.field_b.field_i = s.field_b.field_i + 1;
               var9 = s.field_b.field_i;
-              ml.a(s.field_b, GuestPlayConfirmationForm.field_L, 0, NetworkArchiveRequest.field_z, ob.field_s);
+              ml.a(s.field_b, GuestPlayConfirmationForm.field_L, 0, NetworkArchiveRequest.field_z, NightmareMissionScript.field_s);
               s.field_b.patchByteLength(-var9 + s.field_b.field_i, -19720);
             }
             RichTextLayout.d(-1, -22370);
@@ -218,7 +218,7 @@ final class lb {
                 return stackIn_36_0;
               }
               if (99 == var9Lifetime1) {
-                re.c((byte) 33, ob.c((byte) -79));
+                re.c((byte) 33, NightmareMissionScript.c((byte) -79));
                 ii.field_h = new Boolean(ViewportSizingController.readAccountResponseFlag(0, AsyncUrlDownload.field_g));
                 AsyncUrlDownload.field_g.field_i = 0;
               } else {

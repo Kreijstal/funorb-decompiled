@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pj extends ql {
+final class InfestStationMissionScript extends MissionScript {
     static int field_e;
     private GridPoint[] field_m;
     private boolean[] field_A;
@@ -28,7 +28,7 @@ final class pj extends ql {
     private oj[] field_t;
     private int field_d;
 
-    final void b(byte param0) {
+    final void drawMissionPrompts(byte param0) {
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
@@ -79,7 +79,7 @@ final class pj extends ql {
         }
     }
 
-    final void d(int param0) {
+    final void updateMission(int param0) {
         int var6 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
@@ -211,9 +211,9 @@ final class pj extends ql {
             this.field_n = true;
           }
           if (0 == (ng.field_u & 15)) {
-            this.a(this.field_f, param0 ^ 0);
+            this.placeAmmoPickupIfAbsent(this.field_f, param0 ^ 0);
           }
-          super.d(-1);
+          super.updateMission(-1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -236,7 +236,7 @@ final class pj extends ql {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 != 29280) {
-            pj.c((byte) 120);
+            InfestStationMissionScript.c((byte) 120);
           }
           var4 = (String) null;
           stackIn_3_0 = lb.a(0, (byte) 125, param1, false, param0, (String) null, 0);
@@ -275,7 +275,7 @@ final class pj extends ql {
         }
     }
 
-    final void e(int param0) {
+    final void initializeMission(int param0) {
         int incrementValue$1 = 0;
         int var6_int = 0;
         int incrementValue$0 = 0;
@@ -386,14 +386,14 @@ final class pj extends ql {
         }
     }
 
-    final String a(boolean param0) {
+    final String getMissionBriefingText(boolean param0) {
         String stackIn_6_0 = null;
         String stackIn_8_0 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
           if (param0) {
-            pj.c((byte) 57);
+            InfestStationMissionScript.c((byte) 57);
           }
           if (4 == ha.field_t) {
             stackIn_6_0 = q.field_l;
@@ -408,7 +408,7 @@ final class pj extends ql {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean drawMarkersAndAllowDefaultOverlay(int param0) {
         int var2_int = 0;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -433,7 +433,7 @@ final class pj extends ql {
         }
     }
 
-    public pj() {
+    public InfestStationMissionScript() {
         this.field_h = new oj[4];
         this.field_A = new boolean[3];
         this.field_m = new GridPoint[2];

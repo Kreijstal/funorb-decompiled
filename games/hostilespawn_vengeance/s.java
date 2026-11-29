@@ -143,7 +143,7 @@ final class s {
               var9 = var12.field_D[var8 + var5];
               var10 = Math.max((var9 & 16751324) >> 16, Math.max((var9 & 65414) >> 8, var9 & 255));
               if (var10 > 8) {
-                o.field_n.field_f[var8 + var6] = 65792 * var10;
+                TormentMissionScript.field_n.field_f[var8 + var6] = 65792 * var10;
               }
             }
             var5 = var5 + var13.field_u;

@@ -72,7 +72,7 @@ final class ic extends IntrusiveNode {
             stackIn_12_2 = null;
             stackIn_12_3 = null;
             stackIn_12_4 = HostileSpawn.field_B.getCodeBase();
-            stackIn_12_5 = new StringBuilder().append("clienterror.ws?c=").append(ql.field_a).append("&u=");
+            stackIn_12_5 = new StringBuilder().append("clienterror.ws?c=").append(MissionScript.field_a).append("&u=");
             if (SecondaryNodeDequeIterator.field_e != null) {
               stackIn_13_2 = null;
               stackIn_13_3 = null;
@@ -84,7 +84,7 @@ final class ic extends IntrusiveNode {
             }
             var4 = ((PlatformTaskDispatcher) (Object) stackIn_12_0).requestUrlStream(stackIn_12_1, new java.net.URL(stackIn_12_4, ((StringBuilder) (Object) stackIn_12_5).append(stackIn_13_6).append("&v1=").append(PlatformTaskDispatcher.field_u).append("&v2=").append(PlatformTaskDispatcher.field_h).append("&e=").append(var10).toString()));
             while (var4.status == 0) {
-              vj.sleepMillis(1L, (byte) -49);
+              InvasionMissionScript.sleepMillis(1L, (byte) -49);
             }
             if (param0 >= -114) {
               return;

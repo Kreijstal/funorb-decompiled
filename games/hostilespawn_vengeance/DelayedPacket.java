@@ -280,7 +280,7 @@ final class DelayedPacket extends IntrusiveNode {
                               var18 = param5.directionInAngleUnits(25124);
                               param9.a(225, var18, 5);
                             } else {
-                              var22 = param9.field_z % pa.field_i[4].length;
+                              var22 = param9.field_z % LockdownMissionScript.field_i[4].length;
                               if (var22 >= 14 &&
                                 17 >= var22 &&
                                 eh.field_g > 0 &&
@@ -943,7 +943,7 @@ final class DelayedPacket extends IntrusiveNode {
               }
             }
             if (var4 != 0) {
-              vj.field_e[0].a(true, 128, 192, var1 + MusicPatchPcmStream.field_n.field_z / 2, MusicPatchPcmStream.field_n.field_z / 2 + var2);
+              InvasionMissionScript.field_e[0].a(true, 128, 192, var1 + MusicPatchPcmStream.field_n.field_z / 2, MusicPatchPcmStream.field_n.field_z / 2 + var2);
               if (var3 == 0) {
                 if (FullscreenNoticeType.field_d >= 40) {
                   MusicPatchPcmStream.field_n.drawScaledAlpha(-((50 - FullscreenNoticeType.field_d) / 2) + var1, -((-FullscreenNoticeType.field_d + 50) / 2) + var2, -FullscreenNoticeType.field_d + MusicPatchPcmStream.field_n.field_u + 50, 50 + MusicPatchPcmStream.field_n.field_r - FullscreenNoticeType.field_d, -(25 * FullscreenNoticeType.field_d) + 1250);

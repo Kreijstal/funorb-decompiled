@@ -39,8 +39,8 @@ final class ia {
           field_k = (String) null;
         }
         ImageProducerRasterBuffer.field_p = this.field_j;
-        vj.field_s = 0;
-        uf.field_h = this.field_f;
+        InvasionMissionScript.field_s = 0;
+        MedicalMissionScript.field_h = this.field_f;
         AccountNameAvailabilityValidator.field_s = 0;
         eh.field_g = StripedProgressWidget.a((byte) 113);
         MidiPcmStream.field_r = 0;
@@ -231,7 +231,7 @@ final class ia {
           return;
         }
         ArrayBlockSupport.copyBooleanArrayRange(VolumeRampingMidiPcmStream.field_Q, 0, this.field_b, 0, VolumeRampingMidiPcmStream.field_Q.length);
-        this.field_f = uf.field_h;
+        this.field_f = MedicalMissionScript.field_h;
         this.field_j = ImageProducerRasterBuffer.field_p;
     }
 

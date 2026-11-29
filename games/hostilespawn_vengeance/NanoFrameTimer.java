@@ -56,7 +56,7 @@ final class NanoFrameTimer extends FrameTimer {
         var11 = HostileSpawn.field_I ? 1 : 0;
         try {
           for (var4_int = param1; var4_int < DualLinkNode.field_o; var4_int++) {
-            var13 = vj.field_w[var4_int];
+            var13 = InvasionMissionScript.field_w[var4_int];
             if (var13 != null &&
               var13.c(0) == param2) {
               try {

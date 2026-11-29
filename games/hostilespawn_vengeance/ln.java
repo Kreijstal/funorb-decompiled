@@ -38,17 +38,17 @@ final class ln {
           he.field_s[1] = jk.field_b.nextInt();
           he.field_s[3] = (int)NetworkGameClient.field_y;
           he.field_s[2] = (int)(NetworkGameClient.field_y >> 32);
-          ob.field_s.field_i = 0;
-          ob.field_s.writeInt(he.field_s[0], param1 ^ -25324);
-          ob.field_s.writeInt(he.field_s[1], param1 ^ -25324);
+          NightmareMissionScript.field_s.field_i = 0;
+          NightmareMissionScript.field_s.writeInt(he.field_s[0], param1 ^ -25324);
+          NightmareMissionScript.field_s.writeInt(he.field_s[1], param1 ^ -25324);
           if (param1 != -73) {
             return;
           }
-          ob.field_s.writeInt(he.field_s[2], 25251);
-          ob.field_s.writeInt(he.field_s[3], 25251);
-          CheckboxWidgetRenderer.writeClientRandomSeed(24, ob.field_s);
-          ob.field_s.writeShort((byte) -128, param2);
-          param0.a(ob.field_s, -99);
+          NightmareMissionScript.field_s.writeInt(he.field_s[2], 25251);
+          NightmareMissionScript.field_s.writeInt(he.field_s[3], 25251);
+          CheckboxWidgetRenderer.writeClientRandomSeed(24, NightmareMissionScript.field_s);
+          NightmareMissionScript.field_s.writeShort((byte) -128, param2);
+          param0.a(NightmareMissionScript.field_s, -99);
           s.field_b.field_i = 0;
           if (!param3) {
             s.field_b.writeByte(param1 ^ -41, 16);
@@ -81,7 +81,7 @@ final class ln {
           if (IntrusiveDequeCursor.field_b != null) {
             s.field_b.writeCircumfixedString(122, IntrusiveDequeCursor.field_b);
           }
-          ml.a(s.field_b, GuestPlayConfirmationForm.field_L, 0, NetworkArchiveRequest.field_z, ob.field_s);
+          ml.a(s.field_b, GuestPlayConfirmationForm.field_L, 0, NetworkArchiveRequest.field_z, NightmareMissionScript.field_s);
           s.field_b.patchShortLength(true, -var5_int + s.field_b.field_i);
           RichTextLayout.d(-1, -22370);
           return;
@@ -355,7 +355,7 @@ final class ln {
         this.field_i = KeyboardInput.field_c;
         this.field_d = TextLineMetrics.field_c;
         this.field_e = qa.field_e;
-        this.field_n = pk.field_k;
+        this.field_n = PlanetsideMissionScript.field_k;
     }
 
     static {

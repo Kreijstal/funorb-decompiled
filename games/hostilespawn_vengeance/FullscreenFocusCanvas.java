@@ -9,7 +9,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     static int[] field_k;
     static RgbSprite field_j;
     static RgbSprite field_f;
-    static ql field_a;
+    static MissionScript field_a;
     static int field_d;
     static String field_b;
     static RgbSprite field_c;
@@ -146,7 +146,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
 
     static {
         field_d = 0;
-        field_a = new ql();
+        field_a = new MissionScript();
         field_b = "FROM ONLY";
     }
 }

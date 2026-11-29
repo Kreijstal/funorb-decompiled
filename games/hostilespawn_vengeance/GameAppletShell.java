@@ -22,7 +22,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (this == RegistrationAgreementPane.field_E &&
             !SecondaryNodeDequeIterator.field_c) {
             MusicPatch.field_n = hn.correctedCurrentTimeMillis((byte) 80);
-            vj.sleepMillis(5000L, (byte) -49);
+            InvasionMissionScript.sleepMillis(5000L, (byte) -49);
             lj.field_t = null;
             this.shutdownApplet(0, false);
             return;
@@ -211,7 +211,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             IntHashTable.field_e = param0;
             pf.field_o = dc.field_d;
             ec.field_a = rf.field_o;
-            rc.field_b = pa.field_l;
+            rc.field_b = LockdownMissionScript.field_l;
             dc.field_d = 0;
             ProxySocketFactory.field_m = cg.field_d;
           }
@@ -306,7 +306,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               }
               SpriteGeometry.field_s = param0;
               he.field_x = param0;
-              ql.field_a = param6;
+              MissionScript.field_a = param6;
               ArchiveSourceManager.field_a = 0;
               RegistrationAgreementPane.field_E = this;
               ByteArrayPoolSupport.field_h = param1;
@@ -322,7 +322,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               }
               while (true) {
                 if (var8.status == 0) {
-                  vj.sleepMillis(10L, (byte) -49);
+                  InvasionMissionScript.sleepMillis(10L, (byte) -49);
                   if (var9 == 0) {
                     continue;
                   }
@@ -780,9 +780,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 InteractiveWidget.recordMaximumHeapMegabytes(1048576);
                 this.b(-54);
-                o.field_n = rf.a(ByteArrayPoolSupport.field_h, (java.awt.Component) ((Object) field_h), SpriteGeometry.field_s, false);
+                TormentMissionScript.field_n = rf.a(ByteArrayPoolSupport.field_h, (java.awt.Component) ((Object) field_h), SpriteGeometry.field_s, false);
                 this.initializeGame(-4323);
-                vj.field_v = dd.c(false);
+                InvasionMissionScript.field_v = BridgeMissionScript.c(false);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (MusicPatch.field_n != 0L) {
@@ -794,7 +794,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    ve.field_a = vj.field_v.waitAndCountTicks(ch.field_a, 107);
+                    ve.field_a = InvasionMissionScript.field_v.waitAndCountTicks(ch.field_a, 107);
                     stackIn_102_0 = 0;
                   }
                   var3 = stackIn_102_0;

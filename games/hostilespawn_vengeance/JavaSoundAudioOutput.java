@@ -118,7 +118,7 @@ final class JavaSoundAudioOutput extends AudioOutput {
           this.field_x.start();
           this.field_w = param0;
         } catch (javax.sound.sampled.LineUnavailableException lineUnavailableException) {
-          if (pa.countSetBits((byte) -19, param0) != 1) {
+          if (LockdownMissionScript.countSetBits((byte) -19, param0) != 1) {
             this.openDevice(qa.roundUpPowerOfTwo(param0, -1));
             return;
           }

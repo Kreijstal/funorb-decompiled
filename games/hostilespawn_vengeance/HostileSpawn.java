@@ -137,7 +137,7 @@ public final class HostileSpawn extends NetworkGameClient {
               VerticalScrollbar.field_Kb = jd.a((byte) 33, "", DequeWidgetContainer.field_C, "achievements_lrg");
               SpriteGeometry.field_v = qm.a("", 0, "hs_unachieved", DequeWidgetContainer.field_C);
               PendingScoreLookup.field_i = MouseInput.a("basic", param0 + 222, "locked", wd.field_a);
-              ob.field_B = ArchiveSourceManager.a(true, "", DequeWidgetContainer.field_C, "hs_coins");
+              NightmareMissionScript.field_B = ArchiveSourceManager.a(true, "", DequeWidgetContainer.field_C, "hs_coins");
               PcmResampler.field_f = MouseInput.a("", -100, "sliderbutton", DequeWidgetContainer.field_C);
               oa.field_m = new RgbSprite[9];
               oa.field_m[0] = new RgbSprite(4, 4);
@@ -162,7 +162,7 @@ public final class HostileSpawn extends NetworkGameClient {
               fm.field_a = jd.a((byte) 33, "", DequeWidgetContainer.field_C, "level_select_selected_frame");
               ModalDialog.field_J = jd.a((byte) 33, "", DequeWidgetContainer.field_C, "menu_frame");
               ModalDialog.field_J[4] = null;
-              o.field_n.setAsRasterTarget((byte) -36);
+              TormentMissionScript.field_n.setAsRasterTarget((byte) -36);
               cf.field_q = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, param0 + 218, "", "marine_run");
               ng.field_p = new RgbSprite[5][];
               ng.field_p[2] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, param0 + 228, "", "marine_legs_left");
@@ -172,7 +172,7 @@ public final class HostileSpawn extends NetworkGameClient {
               ng.field_p[4] = FullscreenStatusDialog.a(ng.field_p[4], 150, 27);
               ng.field_p[0] = null;
               km.field_A = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 96, "", "marine_idle");
-              vj.field_e = km.field_A;
+              InvasionMissionScript.field_e = km.field_A;
               WeightedObjectCache.field_i = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 104, "", "marine_interact");
               DropTargetWidgetContainer.field_G = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 100, "", "marine_firing");
               DropTargetWidgetContainer.field_G = FullscreenStatusDialog.a(DropTargetWidgetContainer.field_G, 150, 25);
@@ -255,10 +255,10 @@ public final class HostileSpawn extends NetworkGameClient {
           pi.field_b = MouseInput.a("", param0 + 225, "health", DequeWidgetContainer.field_C);
           eg.field_v = fg.a("", "dragged_egg", DequeWidgetContainer.field_C, false);
           qg.field_q = fg.a("", "dragged_slime", DequeWidgetContainer.field_C, false);
-          uf.field_g = new IndexedSprite[3];
-          uf.field_g[0] = qm.a("", 0, "win_kerrus", DequeWidgetContainer.field_C);
-          uf.field_g[1] = qm.a("", bm.bitwiseXor((int) param0, -113), "win_vengeance", DequeWidgetContainer.field_C);
-          uf.field_g[2] = qm.a("", 0, "win_vengeance_alt", DequeWidgetContainer.field_C);
+          MedicalMissionScript.field_g = new IndexedSprite[3];
+          MedicalMissionScript.field_g[0] = qm.a("", 0, "win_kerrus", DequeWidgetContainer.field_C);
+          MedicalMissionScript.field_g[1] = qm.a("", bm.bitwiseXor((int) param0, -113), "win_vengeance", DequeWidgetContainer.field_C);
+          MedicalMissionScript.field_g[2] = qm.a("", 0, "win_vengeance_alt", DequeWidgetContainer.field_C);
           DequeWidgetContainer.field_C = null;
           ResourceArchive.field_a = null;
           var6 = 0;
@@ -338,7 +338,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[219] = AchievementNotification.field_l;
           ia.field_l[40] = CheckboxWidgetRenderer.field_b;
           ia.field_l[168] = id.field_w;
-          ia.field_l[58] = an.field_l;
+          ia.field_l[58] = BreachMissionScript.field_l;
           ia.field_l[77] = IsaacGenerator.field_c;
           ia.field_l[175] = gm.field_j;
           ia.field_l[123] = MouseInput.field_l;
@@ -355,7 +355,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[32] = CrossfadingMidiPcmStream.field_y;
           ia.field_l[134] = mj.field_a;
           ia.field_l[93] = GameCanvas.field_k;
-          ia.field_l[211] = pj.field_l;
+          ia.field_l[211] = InfestStationMissionScript.field_l;
           ia.field_l[199] = var2;
           ia.field_l[202] = uh.field_f;
           ia.field_l[84] = gf.field_a;
@@ -399,7 +399,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[220] = uc.field_a;
           ia.field_l[69] = CipherPacketBuffer.field_w;
           ia.field_l[132] = MouseInput.field_g;
-          ia.field_l[116] = dd.field_j;
+          ia.field_l[116] = BridgeMissionScript.field_j;
           ia.field_l[73] = GameCanvas.field_h;
           ia.field_l[178] = GrowableIntArray.field_j;
           ia.field_l[38] = GridPoint.field_d;
@@ -407,7 +407,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[88] = ea.field_e;
           ia.field_l[147] = p.field_d;
           ia.field_l[192] = ne.field_n;
-          ia.field_l[155] = o.field_g;
+          ia.field_l[155] = TormentMissionScript.field_g;
           ia.field_l[59] = PacketBuffer.field_j;
           ia.field_l[169] = AgeValidator.field_o;
           ia.field_l[117] = Bzip2State.field_C;
@@ -426,14 +426,14 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[72] = CheckboxWidgetRenderer.field_d;
           ia.field_l[166] = BufferedRandomAccessFile.field_o;
           ia.field_l[112] = SpriteGeometry.field_B;
-          ia.field_l[56] = an.field_j;
+          ia.field_l[56] = BreachMissionScript.field_j;
           ia.field_l[100] = nd.field_a;
           ia.field_l[200] = sd.field_t;
           ia.field_l[196] = ByteArrayPoolSupport.field_j;
           ia.field_l[98] = sj.field_g;
           ia.field_l[122] = ArchiveNetworkClient.field_d;
           ia.field_l[216] = gf.field_d;
-          ia.field_l[87] = vj.field_p;
+          ia.field_l[87] = InvasionMissionScript.field_p;
           ia.field_l[188] = qg.field_i;
           ia.field_l[109] = FullscreenStatusDialog.field_cb;
           ia.field_l[107] = eb.field_b;
@@ -534,8 +534,8 @@ public final class HostileSpawn extends NetworkGameClient {
                 var3_int = var8_int * param1 + 1;
                 var5 = var8_int + var6 * var9_int;
                 if (var12 == 0) {
-                  if (null != pk.field_d[ln.field_a.field_y[var5]]) {
-                    pk.field_d[ln.field_a.field_y[var5]].drawScaled(var3_int, var4, param1, param1);
+                  if (null != PlanetsideMissionScript.field_d[ln.field_a.field_y[var5]]) {
+                    PlanetsideMissionScript.field_d[ln.field_a.field_y[var5]].drawScaled(var3_int, var4, param1, param1);
                   }
                   var10 = ln.field_a.field_o[var5];
                   if (0 <= var10) {
@@ -1143,7 +1143,7 @@ public final class HostileSpawn extends NetworkGameClient {
           lh.clearStaticReferences(-95);
           oj.clearStaticReferences((byte) 118);
           v.b(2);
-          ql.resetStaticState(-3);
+          MissionScript.resetStaticState(-3);
           we.clearStaticReferences((byte) 122);
           p.clearStaticReferences(-4676);
           qm.clearDeclaredStaticReferences(-13);
@@ -1220,15 +1220,15 @@ public final class HostileSpawn extends NetworkGameClient {
           fg.clearStaticReferences((byte) -98);
           ArchiveRequest.resetStaticState(true);
           IsaacGenerator.clearStaticReferences(true);
-          uf.clearStaticReferences(24);
-          pa.g(param0 ^ 107);
-          an.resetDeclaredStaticState(2);
-          pj.c((byte) 98);
-          dd.b(true);
-          ob.clearStaticReferences((byte) -127);
-          vj.clearStaticReferences(param0 + 112);
-          o.clearStaticReferences(43);
-          pk.clearStaticReferences(param0 - 26);
+          MedicalMissionScript.clearStaticReferences(24);
+          LockdownMissionScript.g(param0 ^ 107);
+          BreachMissionScript.resetDeclaredStaticState(2);
+          InfestStationMissionScript.c((byte) 98);
+          BridgeMissionScript.b(true);
+          NightmareMissionScript.clearStaticReferences((byte) -127);
+          InvasionMissionScript.clearStaticReferences(param0 + 112);
+          TormentMissionScript.clearStaticReferences(43);
+          PlanetsideMissionScript.clearStaticReferences(param0 - 26);
           jk.clearStaticReferences(-100);
           FullscreenStatusDialog.g((byte) -115);
           DefaultTextWidgetRenderer.clearStaticReferences(param0 ^ 110);
@@ -1426,17 +1426,17 @@ public final class HostileSpawn extends NetworkGameClient {
           ArchiveIndex.field_f = new RgbSprite[7][];
           Bzip2State.field_y = new RgbSprite[7][];
           lb.field_a = new RgbSprite[7][];
-          pa.field_i = new RgbSprite[7][];
+          LockdownMissionScript.field_i = new RgbSprite[7][];
           WhirlpoolHasher.field_f = new RgbSprite[7][];
           kl.field_b = new RgbSprite[7][];
           FullscreenStatusDialog.field_eb = new RgbSprite[7][];
-          pa.field_i[4] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, bm.bitwiseXor(param0, 76), "", "spawn_guard_attack");
-          pa.field_i[5] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 92, "", "spawn_guard_death");
-          pa.field_i[0] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 122, "", "spawn_guard_idle");
+          LockdownMissionScript.field_i[4] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, bm.bitwiseXor(param0, 76), "", "spawn_guard_attack");
+          LockdownMissionScript.field_i[5] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 92, "", "spawn_guard_death");
+          LockdownMissionScript.field_i[0] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 122, "", "spawn_guard_idle");
           if (param0 != 39) {
             return;
           }
-          pa.field_i[1] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, param0 + 86, "", "spawn_guard_walk");
+          LockdownMissionScript.field_i[1] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, param0 + 86, "", "spawn_guard_walk");
           WhirlpoolHasher.field_f[5] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 115, "", "spawn_dormant_death");
           WhirlpoolHasher.field_f[1] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 124, "", "spawn_dormant_walk");
           WhirlpoolHasher.field_f[5] = WhirlpoolHasher.field_f[1];
@@ -1458,7 +1458,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ArchiveIndex.field_f[5] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, param0 + 74, "", "spawn_praetorian_death");
           ArchiveIndex.field_f[0] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, bm.bitwiseXor(param0, 70), "", "spawn_praetorian_idle");
           ArchiveIndex.field_f[1] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 93, "", "spawn_praetorian_walk");
-          var2 = new RgbSprite[][][]{ClientLookupTables.field_c, pa.field_i, WhirlpoolHasher.field_f, re.field_D, kl.field_b, lb.field_a, DualLinkNodeHashTable.field_g, DequeWidgetContainer.field_y, ArchiveIndex.field_f};
+          var2 = new RgbSprite[][][]{ClientLookupTables.field_c, LockdownMissionScript.field_i, WhirlpoolHasher.field_f, re.field_D, kl.field_b, lb.field_a, DualLinkNodeHashTable.field_g, DequeWidgetContainer.field_y, ArchiveIndex.field_f};
           var3 = var2;
           var4 = 0;
           boolean decompiledNaturalLoopExit0 = false;
@@ -1789,11 +1789,11 @@ public final class HostileSpawn extends NetworkGameClient {
             }
           }
           if ((decompiledFrameCompleted3) &&
-            (vj.field_w == null)) {
-            vj.field_w = new qm[3000];
+            (InvasionMissionScript.field_w == null)) {
+            InvasionMissionScript.field_w = new qm[3000];
             var2_int = 0;
             while (3000 > var2_int) {
-              vj.field_w[var2_int] = new qm();
+              InvasionMissionScript.field_w[var2_int] = new qm();
               var2_int++;
               if (var3 != 0) {
                 decompiledFrameCompleted2 = false;
@@ -1859,7 +1859,7 @@ public final class HostileSpawn extends NetworkGameClient {
               ClientLookupTables.field_h.f(-121);
             }
             ModalDialog.field_N = true;
-            ql.f(8036);
+            MissionScript.resetGameTiming(8036);
             return true;
           }
           if (ModalDialog.field_P.ensureIndexLoaded(-15879) &&
@@ -2100,7 +2100,7 @@ public final class HostileSpawn extends NetworkGameClient {
         int var3Lifetime1;
         var4 = field_I ? 1 : 0;
         try {
-          uf.field_i[4] = new RgbSprite(he.field_t.getFileByName("starfield.jpg", "", 0), (java.awt.Component) ((Object) GameAppletShell.field_h));
+          MedicalMissionScript.field_i[4] = new RgbSprite(he.field_t.getFileByName("starfield.jpg", "", 0), (java.awt.Component) ((Object) GameAppletShell.field_h));
           var2 = new RgbSprite[8][];
           var2[0] = SpriteSheetAndRadialShading.sliceSpriteSheet(new RgbSprite(he.field_t.getFileByName("floors_1.jpg", "", 0), (java.awt.Component) ((Object) GameAppletShell.field_h)), 20, 8);
           var2[1] = SpriteSheetAndRadialShading.sliceSpriteSheet(new RgbSprite(he.field_t.getFileByName("floors_2.jpg", "", param0 + 4), (java.awt.Component) ((Object) GameAppletShell.field_h)), 20, 8);
@@ -2108,14 +2108,14 @@ public final class HostileSpawn extends NetworkGameClient {
           var2[3] = SpriteSheetAndRadialShading.sliceSpriteSheet(new RgbSprite(he.field_t.getFileByName("floors_4.jpg", "", bm.bitwiseXor(param0, param0)), (java.awt.Component) ((Object) GameAppletShell.field_h)), 20, 8);
           var2[5] = SpriteSheetAndRadialShading.sliceSpriteSheet(new RgbSprite(he.field_t.getFileByName("floors_6.jpg", "", param0 + 4), (java.awt.Component) ((Object) GameAppletShell.field_h)), 20, 8);
           var2[6] = SpriteSheetAndRadialShading.sliceSpriteSheet(new RgbSprite(he.field_t.getFileByName("floors_7.jpg", "", 0), (java.awt.Component) ((Object) GameAppletShell.field_h)), 20, 8);
-          pk.field_d = new RgbSprite[1280];
+          PlanetsideMissionScript.field_d = new RgbSprite[1280];
           var3 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (var3 >= 8))) {
             stackIn_11_0 = var2;
             if (var4 == 0) {
               if (stackIn_11_0[var3] != null) {
-                ArrayBlockSupport.copyObjectRange(var2[var3], 0, pk.field_d, var3 * 160, 160);
+                ArrayBlockSupport.copyObjectRange(var2[var3], 0, PlanetsideMissionScript.field_d, var3 * 160, 160);
               }
               var3++;
               continue;
@@ -2138,7 +2138,7 @@ public final class HostileSpawn extends NetworkGameClient {
             }
             var3Lifetime1++;
           }
-          o.field_n.setAsRasterTarget((byte) 125);
+          TormentMissionScript.field_n.setAsRasterTarget((byte) 125);
           he.field_t = null;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -2431,9 +2431,9 @@ public final class HostileSpawn extends NetworkGameClient {
           bi.field_b = fg.a("", "computer_console1_n_tga", DequeWidgetContainer.field_C, false);
           cl.field_j = fg.a("", "computer_console1_s_tga", DequeWidgetContainer.field_C, false);
           PendingScoreLookup.field_o = fg.a("", "computer_console1_w_tga", DequeWidgetContainer.field_C, false);
-          an.field_j = fg.a("", "computer_console2_e_tga", DequeWidgetContainer.field_C, false);
+          BreachMissionScript.field_j = fg.a("", "computer_console2_e_tga", DequeWidgetContainer.field_C, false);
           IsaacGenerator.field_f = fg.a("", "computer_console2_n_tga", DequeWidgetContainer.field_C, false);
-          an.field_l = fg.a("", "computer_console2_s_tga", DequeWidgetContainer.field_C, false);
+          BreachMissionScript.field_l = fg.a("", "computer_console2_s_tga", DequeWidgetContainer.field_C, false);
           PacketBuffer.field_j = fg.a("", "computer_console2_w_tga", DequeWidgetContainer.field_C, false);
           MouseInput.field_k = fg.a("", "Scenery_21", DequeWidgetContainer.field_C, false);
           lc.field_b = fg.a("", "Scenery_22", DequeWidgetContainer.field_C, false);
@@ -2461,7 +2461,7 @@ public final class HostileSpawn extends NetworkGameClient {
           gf.field_a = fg.a("", "Scenery_38", DequeWidgetContainer.field_C, false);
           bl.field_c = fg.a("", "Scenery_39", DequeWidgetContainer.field_C, false);
           u.field_h = fg.a("", "Scenery_40", DequeWidgetContainer.field_C, false);
-          vj.field_p = fg.a("", "Scenery_41", DequeWidgetContainer.field_C, false);
+          InvasionMissionScript.field_p = fg.a("", "Scenery_41", DequeWidgetContainer.field_C, false);
           ea.field_e = fg.a("", "Scenery_42", DequeWidgetContainer.field_C, false);
           tc.field_b = fg.a("", "Scenery_43", DequeWidgetContainer.field_C, false);
           NodeHashTableIterator.field_d = fg.a("", "Scenery_44", DequeWidgetContainer.field_C, false);
@@ -2490,7 +2490,7 @@ public final class HostileSpawn extends NetworkGameClient {
           AgeValidator.field_p = fg.a("", "Scenery_67", DequeWidgetContainer.field_C, false);
           DraggableWidgetContainer.field_N = fg.a("", "Scenery_68", DequeWidgetContainer.field_C, false);
           BufferedSocket.field_f = fg.a("", "Scenery_69", DequeWidgetContainer.field_C, false);
-          dd.field_j = fg.a("", "Scenery_70", DequeWidgetContainer.field_C, false);
+          BridgeMissionScript.field_j = fg.a("", "Scenery_70", DequeWidgetContainer.field_C, false);
           Bzip2State.field_C = fg.a("", "Scenery_71", DequeWidgetContainer.field_C, false);
           tb.field_L = fg.a("", "Scenery_72", DequeWidgetContainer.field_C, false);
           wd.field_b = fg.a("", "Scenery_73", DequeWidgetContainer.field_C, false);
@@ -2520,7 +2520,7 @@ public final class HostileSpawn extends NetworkGameClient {
           KeyboardInput.field_f = fg.a("", "security_pass", DequeWidgetContainer.field_C, false);
           im.field_a = jd.a((byte) 33, "", DequeWidgetContainer.field_C, "doors_hammerhead");
           DisplayMode.field_a = MouseInput.a("", -116, "door_twiddles_hammerhead_h", DequeWidgetContainer.field_C);
-          an.field_d = MouseInput.a("", 125, "door_twiddles_hammerhead_v", DequeWidgetContainer.field_C);
+          BreachMissionScript.field_d = MouseInput.a("", 125, "door_twiddles_hammerhead_v", DequeWidgetContainer.field_C);
           jd.field_o = jd.a((byte) 33, "", DequeWidgetContainer.field_C, "doors_planet");
           TextLayout.field_a = MouseInput.a("", 118, "door_twiddles_planet_h", DequeWidgetContainer.field_C);
           r.field_c = MouseInput.a("", 125, "door_twiddles_planet_v", DequeWidgetContainer.field_C);
@@ -2568,7 +2568,7 @@ public final class HostileSpawn extends NetworkGameClient {
           DualLinkDeque.field_c = MouseInput.a("", 1, "Scenery_115", DequeWidgetContainer.field_C);
           WeightedObjectCache.field_h = fg.a("", "Scenery_116", DequeWidgetContainer.field_C, false);
           hj.field_r = fg.a("", "Scenery_117", DequeWidgetContainer.field_C, false);
-          pj.field_l = fg.a("", "Scenery_118", DequeWidgetContainer.field_C, false);
+          InfestStationMissionScript.field_l = fg.a("", "Scenery_118", DequeWidgetContainer.field_C, false);
           SpriteGeometry.field_q = fg.a("", "Scenery_119", DequeWidgetContainer.field_C, false);
           field_C = fg.a("", "Scenery_120", DequeWidgetContainer.field_C, false);
           IntHashTable.field_a = fg.a("", "Scenery_121", DequeWidgetContainer.field_C, false);

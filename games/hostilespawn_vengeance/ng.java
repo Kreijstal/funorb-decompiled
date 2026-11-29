@@ -221,8 +221,8 @@ final class ng extends IntrusiveNode {
                 }
                 if ((decompiledFrameRemainder0) &&
                   (decompiledFrameCompleted0)) {
-                  if (!fb.a(var22, (byte) 43, var26, var13, var20, var9, var24, var15, var7)) {
-                    stackIn_47_0 = (fb.a(var26, (byte) 43, var22, var13, var20, var9, var24, var15, var7)) ? 1 : 0;
+                  if (!HostileRevenantMissionScript.a(var22, (byte) 43, var26, var13, var20, var9, var24, var15, var7)) {
+                    stackIn_47_0 = (HostileRevenantMissionScript.a(var26, (byte) 43, var22, var13, var20, var9, var24, var15, var7)) ? 1 : 0;
                   } else {
                     stackIn_47_0 = 1;
                   }

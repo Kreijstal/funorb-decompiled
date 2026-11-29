@@ -101,7 +101,7 @@ final class di {
             }
             var14Lifetime2 = stackIn_16_0;
             var15 = param7 * var63[var13] + param3 * var62[var13] + param6 * var61[var13] >> 8;
-            stackIn_18_0 = pk.field_i;
+            stackIn_18_0 = PlanetsideMissionScript.field_i;
             if (var15 < 0) {
               stackIn_19_1 = -var15;
             } else {
