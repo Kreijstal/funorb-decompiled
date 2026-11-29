@@ -48,7 +48,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         return this.field_c.sentinel != this.field_f;
     }
 
-    final static String a(byte param0) {
+    final static String getVisibleTooltipText(byte param0) {
         if (ClientRasterAndVectorSupport.field_b) {
           if (param0 > -125) {
             return (String) null;

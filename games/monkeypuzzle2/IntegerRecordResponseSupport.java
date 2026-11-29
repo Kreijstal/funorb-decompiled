@@ -65,7 +65,7 @@ final class IntegerRecordResponseSupport {
           if (0 == var2) {
             var4_ref_bk = (PendingIntegerArrayRead) (VineParticle.field_k.beginBackward((byte) -117));
             if (var4_ref_bk == null) {
-              PacketBuffer.a(-1);
+              PacketBuffer.closeGameSocket(-1);
               return;
             }
             var5_int = -var10.position + TextAccountCredentials.field_f;
@@ -83,7 +83,7 @@ final class IntegerRecordResponseSupport {
           }
           if (1 != var2) {
             GameMenuPage.reportClientError("LR1: " + IndexedSpriteState.formatIncomingPacketDiagnostic((byte) -128), (byte) 118, (Throwable) null);
-            PacketBuffer.a(-1);
+            PacketBuffer.closeGameSocket(-1);
             return;
           }
           var4 = var10.readSignedSmart(-129);
@@ -100,7 +100,7 @@ final class IntegerRecordResponseSupport {
             var5.unlink(param0 - 19830);
             return;
           }
-          PacketBuffer.a(-1);
+          PacketBuffer.closeGameSocket(-1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

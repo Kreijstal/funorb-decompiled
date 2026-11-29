@@ -502,7 +502,7 @@ class RichTextWidget extends ButtonWidget {
             WidgetStyleProperties.field_U[var4] = -1;
             var4++;
           }
-          TextHotspotBounds.a(50, BytePayloadReadRequest.field_e);
+          TextHotspotBounds.playTrackerMusicImmediately(50, BytePayloadReadRequest.field_e);
           int var2 = 93 / ((-18 - param0) / 35);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "jj.D(" + param0 + ')');

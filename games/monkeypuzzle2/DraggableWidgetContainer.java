@@ -80,7 +80,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         this.field_H = this.field_r;
     }
 
-    final static IndexedSprite k(int param0) {
+    final static IndexedSprite buildFirstDecodedIndexedSprite(int param0) {
         IndexedSprite var1 = null;
         IndexedSprite var1Lifetime1;
         if (param0 == 15090) {
@@ -88,7 +88,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           VineDistanceConstraint.clearDecodedSpriteBuffers(-45);
           return var1;
         }
-        DraggableWidgetContainer.j(94);
+        DraggableWidgetContainer.getQuickChatParameterTypes(94);
         var1Lifetime1 = new IndexedSprite(ByteArrayPoolSupport.field_d, LoginNoticeAndSpriteState.field_a, ValidatedTextField.field_P[0], AchievementQueueAndSpriteState.field_b[0], SpriteDecodeAndCanvasSupport.field_c[0], StandardContentDialog.field_ab[0], GameSocketAndFontSupport.field_b[0], LoginCredentialKind.field_d);
         VineDistanceConstraint.clearDecodedSpriteBuffers(-45);
         return var1Lifetime1;
@@ -220,7 +220,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static QuickChatParameterType[] j(int param0) {
+    final static QuickChatParameterType[] getQuickChatParameterTypes(int param0) {
         if (param0 == 44) {
           return new QuickChatParameterType[]{MatchingFieldValidator.field_o, GameApplet.field_g, DisplayMode.field_i, NameSuggestionsPanel.field_D, GuestPlayConfirmationForm.field_I, RegistrationAgreementPane.field_B, GameApplet.field_j, TrackerMusicModule.field_E, PcmResampler.field_d, SignInPromptTextSupport.field_b, PasswordFieldPainter.field_A, ClientNoticeAndLevelHeaderSupport.field_a, PasswordPolicySupport.field_b, AchievementNotificationEntry.field_e};
         }

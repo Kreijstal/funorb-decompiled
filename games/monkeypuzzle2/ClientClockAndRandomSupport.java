@@ -31,7 +31,7 @@ final class ClientClockAndRandomSupport {
 
     final static int nextBoundedRandomInt(byte param0, int param1) {
         int var2 = -52 % ((-34 - param0) / 53);
-        return AccountCreationResultPanel.a((byte) 80, param1, LabeledCheckboxPainter.field_n);
+        return AccountCreationResultPanel.nextIntBelowBound((byte) 80, param1, LabeledCheckboxPainter.field_n);
     }
 
     final static void writeIntegerRecordUpdate(byte param0, PendingGameProgressWrite param1, int param2) {

@@ -7,7 +7,7 @@ class DualLinkNode extends IntrusiveNode {
     DualLinkNode field_e;
     long field_f;
 
-    final static SocketConnector a(String param0, byte param1, int param2) {
+    final static SocketConnector createProxySocketConnector(String param0, byte param1, int param2) {
         ProxySocketConnector var3 = null;
         RuntimeException var3_ref = null;
         SocketConnector stackIn_2_0 = null;
@@ -52,7 +52,7 @@ class DualLinkNode extends IntrusiveNode {
           return;
         }
         String var3 = (String) null;
-        DualLinkNode.a((String) null, (byte) 125, 81);
+        DualLinkNode.createProxySocketConnector((String) null, (byte) 125, 81);
         this.field_g.field_e = this.field_e;
         this.field_g = null;
         this.field_e = null;

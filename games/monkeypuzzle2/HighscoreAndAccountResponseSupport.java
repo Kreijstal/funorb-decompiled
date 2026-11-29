@@ -61,7 +61,7 @@ final class HighscoreAndAccountResponseSupport {
               break;
             }
             if (var4 == null) {
-              PacketBuffer.a(-1);
+              PacketBuffer.closeGameSocket(-1);
               return;
             }
             var5 = var28.readUnsignedByte((byte) 114);
@@ -158,14 +158,14 @@ final class HighscoreAndAccountResponseSupport {
               break;
             }
             if (var6_ref_d == null) {
-              PacketBuffer.a(-1);
+              PacketBuffer.closeGameSocket(-1);
               return;
             }
             var6_ref_d.field_g = var4_long;
             var6_ref_d.unlink(-19822);
           } else {
             GameMenuPage.reportClientError("HS1: " + IndexedSpriteState.formatIncomingPacketDiagnostic((byte) -105), (byte) 115, (Throwable) null);
-            PacketBuffer.a(-1);
+            PacketBuffer.closeGameSocket(-1);
           }
           if (param0 >= -62) {
             field_b = (String) null;

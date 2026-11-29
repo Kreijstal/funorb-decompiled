@@ -124,7 +124,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             this.appendChildDebugTree(param2, -25844, param1, param3);
           }
           if (param0) {
-            SingleChildWidgetContainer.a(44, true, 113);
+            SingleChildWidgetContainer.configureClientNotice(44, true, 113);
           }
           stackIn_5_0 = (StringBuilder) (param1);
           return stackIn_5_0;
@@ -399,7 +399,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static void a(int param0, boolean param1, int param2) {
+    final static void configureClientNotice(int param0, boolean param1, int param2) {
         int stackIn_67_0 = 0;
         int stackIn_70_0 = 0;
         String[] stackIn_77_0 = null;

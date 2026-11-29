@@ -253,7 +253,7 @@ final class PlayerStatsRequest extends IntrusiveNode {
             break;
           }
           if (var3 == null) {
-            PacketBuffer.a(-1);
+            PacketBuffer.closeGameSocket(-1);
             return;
           }
           if (param0 != -106) {

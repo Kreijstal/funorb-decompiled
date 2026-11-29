@@ -225,14 +225,14 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               if (var9Lifetime1 == 248) {
                 DelayedIncomingPacket.setAppletStartupMarker((byte) 99, WidgetStyleProperties.getActiveApplet(false));
                 ImageProducerRasterBuffer.field_n = RichTextLayout.field_q;
-                PacketBuffer.a(-1);
+                PacketBuffer.closeGameSocket(-1);
                 DequeCursor.field_e = false;
                 stackIn_34_0 = var9Lifetime1;
                 return stackIn_34_0;
               }
               if (var9Lifetime1 == 99) {
                 MonkeyPuzzleGame.pollIncomingBytes(VineDistanceConstraint.a((byte) 57), true);
-                LoginCredentials.field_b = new Boolean(NetworkGameClient.a((byte) 122, MonkeyPuzzle2.field_D));
+                LoginCredentials.field_b = new Boolean(NetworkGameClient.readBooleanByte((byte) 122, MonkeyPuzzle2.field_D));
                 MonkeyPuzzle2.field_D.position = 0;
               } else {
                 TooltipAndWidgetTheme.field_h = SceneDistortionAndSpriteSupport.field_d;
@@ -251,7 +251,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                 for (var12 = 0; var11 > var12; var12++) {
                   NameSuggestionsPanel.field_E[var12] = MonkeyPuzzle2.field_D.readPrefixedString((byte) 93);
                 }
-                PacketBuffer.a(-1);
+                PacketBuffer.closeGameSocket(-1);
                 DequeCursor.field_e = false;
                 stackIn_48_0 = 100 + var11;
                 return stackIn_48_0;
@@ -268,7 +268,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                 HuffmanDecoder.writeAppletSettingsCookie(var9_ref_String, (byte) -108, WidgetStyleProperties.getActiveApplet(false));
               }
             }
-            PacketBuffer.a(param2 ^ 0);
+            PacketBuffer.closeGameSocket(param2 ^ 0);
             DequeCursor.field_e = false;
             stackIn_57_0 = RadixParsingAndLoginState.field_a;
             return stackIn_57_0;

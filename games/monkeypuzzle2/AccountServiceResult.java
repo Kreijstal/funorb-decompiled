@@ -12,7 +12,7 @@ final class AccountServiceResult {
     boolean success;
     static int[] field_c;
 
-    final static int[] a(byte param0) {
+    final static int[] newEightIntArray(byte param0) {
         if (param0 <= 107) {
           return (int[]) null;
         }
@@ -30,7 +30,7 @@ final class AccountServiceResult {
         field_a = null;
     }
 
-    final static void a(byte param0, PcmSample param1) {
+    final static void playSoundEffect(byte param0, PcmSample param1) {
         try {
           FieldValidationState.queueSoundSamplePlayback((byte) 46, PcmSampleStream.createForPlaybackRate(param1, 100, 96));
           int var2_int = -91 % ((param0 - 43) / 57);

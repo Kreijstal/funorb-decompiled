@@ -89,11 +89,11 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
     final static void b(int param0) {
         int var1 = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 31, 5);
         if (param0 > 21) {
-          AccountServiceResult.a((byte) 108, AchievementNoticeAndErrorSupport.field_h[20 + var1]);
+          AccountServiceResult.playSoundEffect((byte) 108, AchievementNoticeAndErrorSupport.field_h[20 + var1]);
           return;
         }
         field_j = (String) null;
-        AccountServiceResult.a((byte) 108, AchievementNoticeAndErrorSupport.field_h[20 + var1]);
+        AccountServiceResult.playSoundEffect((byte) 108, AchievementNoticeAndErrorSupport.field_h[20 + var1]);
     }
 
     private final void drawTextWithDefaultStyle(int param0, int param1, UiWidget param2, int param3) {

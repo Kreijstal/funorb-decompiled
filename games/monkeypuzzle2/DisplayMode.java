@@ -100,7 +100,7 @@ final class DisplayMode {
         field_d = (IndexedSprite[]) null;
     }
 
-    final static String a(String param0, int param1, String param2, String param3) {
+    final static String replaceSubstring(String param0, int param1, String param2, String param3) {
         int var4 = 0;
         int var5 = 0;
         String stackIn_6_0 = null;

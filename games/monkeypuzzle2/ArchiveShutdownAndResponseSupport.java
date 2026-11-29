@@ -100,15 +100,15 @@ final class ArchiveShutdownAndResponseSupport {
                 var4.unlink(-19822);
                 return;
               }
-              PacketBuffer.a(-1);
+              PacketBuffer.closeGameSocket(-1);
               return;
             }
             GameMenuPage.reportClientError("A1: " + IndexedSpriteState.formatIncomingPacketDiagnostic((byte) -21), (byte) 126, (Throwable) null);
-            PacketBuffer.a(-1);
+            PacketBuffer.closeGameSocket(-1);
           } else {
             var3_ref_uh = (BytePayloadReadRequest) (ButtonWidget.field_v.beginBackward((byte) -117));
             if (var3_ref_uh == null) {
-              PacketBuffer.a(-1);
+              PacketBuffer.closeGameSocket(-1);
               return;
             }
             var4_int = var9.readUnsignedByte((byte) 114);
@@ -120,7 +120,7 @@ final class ArchiveShutdownAndResponseSupport {
             }
             var9.position = var9.position + 4;
             if (!var9.verifyCrc32(-24685)) {
-              PacketBuffer.a(-1);
+              PacketBuffer.closeGameSocket(-1);
               return;
             }
             var3_ref_uh.unlink(-19822);

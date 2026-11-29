@@ -573,7 +573,7 @@ final class GameMenuPage {
           return;
         }
         boolean decompiledNaturalLoopExit0 = false;
-        while (!(decompiledNaturalLoopExit0 = (!AwtRasterBuffer.a(-1)))) {
+        while (!(decompiledNaturalLoopExit0 = (!AwtRasterBuffer.pollKeyboardEvent(-1)))) {
           if (13 == DropTargetWidgetContainer.field_H &&
             this.field_g != 0) {
             if (this.field_g == 7) {
@@ -693,10 +693,10 @@ final class GameMenuPage {
               var3 = var3 + param0;
             }
             AchievementNoticeAndErrorSupport.printClientError(var3, (byte) 80);
-            var7 = DisplayMode.a("%3a", 4, ":", var3);
-            var8 = DisplayMode.a("%40", 4, "@", var7);
-            var9 = DisplayMode.a("%26", 4, "&", var8);
-            var10 = DisplayMode.a("%23", 4, "#", var9);
+            var7 = DisplayMode.replaceSubstring("%3a", 4, ":", var3);
+            var8 = DisplayMode.replaceSubstring("%40", 4, "@", var7);
+            var9 = DisplayMode.replaceSubstring("%26", 4, "&", var8);
+            var10 = DisplayMode.replaceSubstring("%23", 4, "#", var9);
             if (SecondaryNodeDeque.field_e == null) {
               return;
             }
@@ -998,7 +998,7 @@ final class GameMenuPage {
         int var8;
         var8 = MonkeyPuzzle2.field_F ? 1 : 0;
         if (this.field_c.isPrimaryActivation((byte) -104)) {
-          AccountServiceResult.a((byte) -47, AchievementNoticeAndErrorSupport.field_h[0]);
+          AccountServiceResult.playSoundEffect((byte) -47, AchievementNoticeAndErrorSupport.field_h[0]);
         }
         if (param2 < 15) {
           field_b = 52;
@@ -1109,11 +1109,11 @@ final class GameMenuPage {
               }
             case 11:
               if (this.field_c.isHomePressed(102)) {
-                AccountServiceResult.a((byte) -37, AchievementNoticeAndErrorSupport.field_h[0]);
+                AccountServiceResult.playSoundEffect((byte) -37, AchievementNoticeAndErrorSupport.field_h[0]);
                 SoundEffectsAndAccountTextSupport.setSoundEffectVolume(256, 0);
               }
               if (this.field_c.isEndPressed(-29996)) {
-                AccountServiceResult.a((byte) 102, AchievementNoticeAndErrorSupport.field_h[0]);
+                AccountServiceResult.playSoundEffect((byte) 102, AchievementNoticeAndErrorSupport.field_h[0]);
                 SoundEffectsAndAccountTextSupport.setSoundEffectVolume(256, 256);
               }
               if (this.field_c.isPointerButtonHeld((byte) 10)) {
@@ -1144,17 +1144,17 @@ final class GameMenuPage {
                 UiWidget.field_j = UiWidget.field_j + 1;
                 if (fieldTemp$0 > 25) {
                   UiWidget.field_j = 0;
-                  AccountServiceResult.a((byte) 109, AchievementNoticeAndErrorSupport.field_h[0]);
+                  AccountServiceResult.playSoundEffect((byte) 109, AchievementNoticeAndErrorSupport.field_h[0]);
                 }
               }
               if (this.field_c.isLeftPressed(0)) {
-                AccountServiceResult.a((byte) -126, AchievementNoticeAndErrorSupport.field_h[0]);
+                AccountServiceResult.playSoundEffect((byte) -126, AchievementNoticeAndErrorSupport.field_h[0]);
                 EmailQueryAndPieceConnectionSupport.decreaseSoundEffectVolume(-42);
               }
               if (!this.field_c.isRightPressed(25149)) {
                 break;
               }
-              AccountServiceResult.a((byte) -18, AchievementNoticeAndErrorSupport.field_h[0]);
+              AccountServiceResult.playSoundEffect((byte) -18, AchievementNoticeAndErrorSupport.field_h[0]);
               NodeHashTableIterator.increaseSoundEffectVolume(-17076);
               if (var8 == 0) {
                 break;
@@ -1194,13 +1194,13 @@ final class GameMenuPage {
                 }
               }
               if (this.field_c.isLeftPressed(0)) {
-                AccountServiceResult.a((byte) 103, AchievementNoticeAndErrorSupport.field_h[0]);
+                AccountServiceResult.playSoundEffect((byte) 103, AchievementNoticeAndErrorSupport.field_h[0]);
                 ValidationStatusWidget.decreaseMusicVolume(124);
               }
               if (!this.field_c.isRightPressed(25149)) {
                 break;
               }
-              AccountServiceResult.a((byte) -51, AchievementNoticeAndErrorSupport.field_h[0]);
+              AccountServiceResult.playSoundEffect((byte) -51, AchievementNoticeAndErrorSupport.field_h[0]);
               VineAndMusicSupport.increaseMusicVolume(-225);
               if (var8 == 0) {
                 break;
@@ -1300,7 +1300,7 @@ final class GameMenuPage {
                   }
                 }
               }
-              TextHotspotBounds.a(50, BytePayloadReadRequest.field_e);
+              TextHotspotBounds.playTrackerMusicImmediately(50, BytePayloadReadRequest.field_e);
               if (var8 == 0) {
                 break;
               }

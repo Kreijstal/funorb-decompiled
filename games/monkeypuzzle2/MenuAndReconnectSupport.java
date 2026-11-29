@@ -70,16 +70,16 @@ class MenuAndReconnectSupport extends DualLinkNode {
           var1_double = Math.random();
           if (var1_double > 0.95) {
             if (var1_double > 0.975) {
-              AccountServiceResult.a((byte) 127, AchievementNoticeAndErrorSupport.field_h[16]);
+              AccountServiceResult.playSoundEffect((byte) 127, AchievementNoticeAndErrorSupport.field_h[16]);
             } else {
-              AccountServiceResult.a((byte) -23, AchievementNoticeAndErrorSupport.field_h[17]);
+              AccountServiceResult.playSoundEffect((byte) -23, AchievementNoticeAndErrorSupport.field_h[17]);
             }
           }
           if (0 == (HighscoreAndArchiveState.field_d & 3)) {
             if (HighscoreAndArchiveState.field_d > 1300 &&
               HighscoreAndArchiveState.field_d < 1800) {
               if (HighscoreAndArchiveState.field_d < 1305) {
-                AccountServiceResult.a((byte) 124, AchievementNoticeAndErrorSupport.field_h[15]);
+                AccountServiceResult.playSoundEffect((byte) 124, AchievementNoticeAndErrorSupport.field_h[15]);
               }
               if (!(TooltipAndWidgetTheme.field_j >= 200)) {
                 PasswordFieldPainter.field_x[TooltipAndWidgetTheme.field_j][0] = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 104, 640);

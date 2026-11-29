@@ -147,7 +147,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
                     var1.field_q = var1.field_q - (var1.field_q + (float)var1.field_y);
                     var1.field_j = true;
                     var1.field_t = GameMenuAndGuestPlaySupport.field_a;
-                    AccountServiceResult.a((byte) -73, AchievementNoticeAndErrorSupport.field_h[3]);
+                    AccountServiceResult.playSoundEffect((byte) -73, AchievementNoticeAndErrorSupport.field_h[3]);
                   } else {
                     if (SpriteOverlapTest.hasNontransparentPixelOverlap(var1.field_I, (int)((float)var1.field_G + var1.field_B), var1.field_y + (int)var1.field_q, RichTextLayout.field_m, 80, 0)) {
                       RichTextWidget.testPieceAgainstCollisionMask(-32680, var1, var1.field_G + ((int)var1.field_B - 80), (int)var1.field_q + var1.field_y);

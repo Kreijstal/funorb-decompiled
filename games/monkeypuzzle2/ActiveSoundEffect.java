@@ -458,7 +458,7 @@ final class ActiveSoundEffect extends IntrusiveNode {
         }
     }
 
-    final static IndexedSprite[] a(byte param0) {
+    final static IndexedSprite[] buildDecodedIndexedSpriteFrames(byte param0) {
         int var2 = 0;
         int var3 = MonkeyPuzzle2.field_F ? 1 : 0;
         IndexedSprite[] var1 = new IndexedSprite[DisplayMode.field_c];

@@ -34,7 +34,7 @@ final class AchievementNotificationEntry extends IntrusiveNode {
         this.field_h = param0;
     }
 
-    final static void f(int param0) {
+    final static void resetDialogsForLoading(int param0) {
         if (param0 != 0) {
           field_f = (String[]) null;
           DomainValidationAndNoticeSupport.resetClientDialogState(true);
@@ -77,7 +77,7 @@ final class AchievementNotificationEntry extends IntrusiveNode {
           }
           return var5;
         }
-        AchievementNotificationEntry.f(3);
+        AchievementNotificationEntry.resetDialogsForLoading(3);
         var6Lifetime1 = new Sprite[9];
         var5Lifetime1 = var6Lifetime1;
         Sprite dupTemp$2 = ModelMesh.createSolidSquareSprite(param1, 74, param3);

@@ -73,7 +73,7 @@ final class PointerAndAppletSupport {
             field_a = 33;
           }
           var1 = SectorCacheStore.field_c;
-          while (ModalDialogHost.m(0)) {
+          while (ModalDialogHost.isFirstReflectionCheckReady(0)) {
             var1.writeCipheredByte(true, 8);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;

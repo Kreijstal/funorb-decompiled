@@ -23,7 +23,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         field_g = null;
     }
 
-    final static void a(int param0, TrackerMusicModule param1) {
+    final static void playTrackerMusicImmediately(int param0, TrackerMusicModule param1) {
         try {
           if (param0 != 50) {
             TextHotspotBounds.clearDeclaredStaticReferences(87);

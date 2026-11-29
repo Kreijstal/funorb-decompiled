@@ -279,7 +279,7 @@ class PacketBuffer extends IntrusiveNode {
           this.position = 0;
           if (param0 != 30350) {
             var11 = (java.awt.Canvas) null;
-            PacketBuffer.a((java.awt.Canvas) null, 50, true);
+            PacketBuffer.drawStartupAndLoginFrame((java.awt.Canvas) null, 50, true);
           }
           var4 = 0;
           while (true) {
@@ -401,7 +401,7 @@ class PacketBuffer extends IntrusiveNode {
         }
     }
 
-    final static void a(java.awt.Canvas param0, int param1, boolean param2) {
+    final static void drawStartupAndLoginFrame(java.awt.Canvas param0, int param1, boolean param2) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_15_0 = null;
@@ -495,7 +495,7 @@ class PacketBuffer extends IntrusiveNode {
         this.payload[-param1 + (this.position - 2)] = (byte)(param1 >> 8);
         this.payload[-1 + (this.position - param1)] = (byte)param1;
         if (param0 != 6903) {
-          PacketBuffer.a(111);
+          PacketBuffer.closeGameSocket(111);
         }
     }
 
@@ -718,7 +718,7 @@ class PacketBuffer extends IntrusiveNode {
         }
         if (!param0) {
           var5 = (java.awt.Canvas) null;
-          PacketBuffer.a((java.awt.Canvas) null, -43, true);
+          PacketBuffer.drawStartupAndLoginFrame((java.awt.Canvas) null, -43, true);
         }
     }
 
@@ -731,7 +731,7 @@ class PacketBuffer extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0) {
+    final static void closeGameSocket(int param0) {
         if (param0 != -1) {
           field_e = -5;
         }

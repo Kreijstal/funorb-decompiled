@@ -16,7 +16,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         if (!ResourceArchive.isMessageDialogActive(false)) {
           return;
         }
-        SingleChildWidgetContainer.a(-95, false, param0);
+        SingleChildWidgetContainer.configureClientNotice(-95, false, param0);
     }
 
     final static void a(int param0, byte param1) {

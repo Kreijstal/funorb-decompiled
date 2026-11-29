@@ -41,7 +41,7 @@ final class NoticeAndStartupArtwork {
         try {
           var1_int = 0;
           var2 = 0;
-          while (AwtRasterBuffer.a(-1)) {
+          while (AwtRasterBuffer.pollKeyboardEvent(-1)) {
             ModelMesh.field_f.updateVerticalKeyboardSelection(0);
             if (ModelMesh.field_f.isPrimaryActivation((byte) -84)) {
               var1_int = 1;
@@ -80,7 +80,7 @@ final class NoticeAndStartupArtwork {
             var6 = (int)((-var4 + 10999L) / 1000L);
             if (0 >= var6) {
               var3 = 2;
-              SingleChildWidgetContainer.a(-125, true, 5);
+              SingleChildWidgetContainer.configureClientNotice(-125, true, 5);
             }
           }
           stackIn_29_0 = var3;

@@ -227,7 +227,7 @@ class ButtonWidget extends UiWidget {
           var1.unlink(-19822);
           return;
         }
-        PacketBuffer.a(-1);
+        PacketBuffer.closeGameSocket(-1);
     }
 
     public static void j(int param0) {

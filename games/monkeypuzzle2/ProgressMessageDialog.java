@@ -78,11 +78,11 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static float a(byte param0, float param1) {
+    final static float cosineRadians(byte param0, float param1) {
         if (param0 == 51) {
           return ValidationStatusIcon.field_H[(int)((double)(32768.0f * param1) / 3.141592653589793) & 65535];
         }
-        ProgressMessageDialog.a((byte) 30, 0.09005918353796005f);
+        ProgressMessageDialog.cosineRadians((byte) 30, 0.09005918353796005f);
         return ValidationStatusIcon.field_H[(int)((double)(32768.0f * param1) / 3.141592653589793) & 65535];
     }
 
@@ -99,7 +99,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         return SingleChildWidgetContainer.field_y[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + RasterAndAppletSupport.field_f[var5] + "-" + var6 + " " + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + ":" + var10 / 10 + var10 % 10 + " GMT";
     }
 
-    final static void a(int param0, int param1, int param2, int param3, Sprite[] param4, Sprite[] param5, int param6, int param7, int param8, int param9, BitmapFont param10) {
+    final static void showConnectionLostNotice(int param0, int param1, int param2, int param3, Sprite[] param4, Sprite[] param5, int param6, int param7, int param8, int param9, BitmapFont param10) {
         try {
           ConnectionAndSpriteSupport.enterConnectionLostState((byte) 66);
           int var11_int = -74 / ((68 - param1) / 47);

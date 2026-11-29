@@ -215,7 +215,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return;
           }
           if (0 == var2) {
-            var11 = AccountServiceResult.a((byte) 108);
+            var11 = AccountServiceResult.newEightIntArray((byte) 108);
             var17 = var11;
             var15 = var17;
             var3 = var15;
@@ -228,7 +228,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             }
             var16_ref = (ProgressMarkerRequest) (AccountServiceResult.field_a.beginBackward((byte) -117));
             if (var16_ref == null) {
-              PacketBuffer.a(-1);
+              PacketBuffer.closeGameSocket(-1);
               return;
             }
             var16_ref.field_e = var17[0];
@@ -240,7 +240,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (var2 == 1) {
             var12 = (PendingGameProgressWrite) (NetworkArchiveRequest.field_s.beginBackward((byte) -117));
             if (var12 == null) {
-              PacketBuffer.a(-1);
+              PacketBuffer.closeGameSocket(-1);
               return;
             }
             var12.unlink(-19822);
@@ -248,15 +248,15 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           }
           if (var2 != 2) {
             GameMenuPage.reportClientError("A1: " + IndexedSpriteState.formatIncomingPacketDiagnostic((byte) -31), (byte) 101, (Throwable) null);
-            PacketBuffer.a(-1);
+            PacketBuffer.closeGameSocket(-1);
             return;
           }
           var14 = (ProgressMarkerRequest) (AccountServiceResult.field_a.beginBackward((byte) -117));
           if (var14 == null) {
-            PacketBuffer.a(-1);
+            PacketBuffer.closeGameSocket(-1);
             return;
           }
-          var14.field_h = AccountServiceResult.a((byte) 120);
+          var14.field_h = AccountServiceResult.newEightIntArray((byte) 120);
           var14.field_e = var14.field_h[0];
           var14.field_j = true;
           var14.unlink(-19822);

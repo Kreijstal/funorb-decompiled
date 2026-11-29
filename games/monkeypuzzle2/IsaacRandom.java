@@ -160,7 +160,7 @@ final class IsaacRandom {
         this.field_d = 256;
     }
 
-    final static void a(byte[] param0, int param1) {
+    final static void decodeIndexedSpriteSheet(byte[] param0, int param1) {
         byte dupTemp$1 = 0;
         byte dupTemp$0 = 0;
         int stackIn_24_0 = 0;
@@ -363,7 +363,7 @@ final class IsaacRandom {
         }
     }
 
-    final static ResourceArchive a(int param0, int param1) {
+    final static ResourceArchive openCachedArchiveById(int param0, int param1) {
         if (param0 >= -87) {
           field_g = (BufferedSocket) null;
         }

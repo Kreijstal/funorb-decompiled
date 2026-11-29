@@ -125,7 +125,7 @@ final class GameSocketAndFontSupport {
           if (param2 > -66) {
             GameSocketAndFontSupport.isGameSessionConnected(false);
           }
-          stackIn_3_0 = ArchiveNetworkClient.a(param1, -26348, param3, var6, var5_int);
+          stackIn_3_0 = ArchiveNetworkClient.loadBitmapFontFromArchives(param1, -26348, param3, var6, var5_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

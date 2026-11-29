@@ -581,7 +581,7 @@ final class IntrusiveDeque {
             if (var11 == null) {
               return;
             }
-            LabeledWidgetContainer.a(var11, param1 - 31645, 4);
+            LabeledWidgetContainer.queueIntegerRecordUpdate(var11, param1 - 31645, 4);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

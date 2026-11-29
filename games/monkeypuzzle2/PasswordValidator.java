@@ -15,7 +15,7 @@ final class PasswordValidator extends TextFieldValidator {
         int var2 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           if (param0 != 18180) {
-            PasswordValidator.f((byte) -8);
+            PasswordValidator.resetReflectionCheckQueue((byte) -8);
           }
           SoftwareRasterizer.setClip(80, 0, 560, 480);
           for (var1_int = 0; FrameTimer.field_a > var1_int; var1_int++) {
@@ -63,7 +63,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static void e(int param0) {
+    final static void transitionFromGuestPlayToLogin(int param0) {
         if (!ProgressMessageDialog.field_db) {
           throw new IllegalStateException();
         }
@@ -324,7 +324,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static void f(byte param0) {
+    final static void resetReflectionCheckQueue(byte param0) {
         if (param0 > -17) {
           return;
         }
@@ -345,7 +345,7 @@ final class PasswordValidator extends TextFieldValidator {
         try {
           var3 = this.field_n.field_s.toLowerCase();
           if (param1 != 3917) {
-            PasswordValidator.f((byte) 86);
+            PasswordValidator.resetReflectionCheckQueue((byte) 86);
           }
           var4 = param0.toLowerCase();
           if (var4.length() == 0) {

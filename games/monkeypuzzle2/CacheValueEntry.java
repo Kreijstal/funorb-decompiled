@@ -313,7 +313,7 @@ abstract class CacheValueEntry extends DualLinkNode {
           if (param1 != 10) {
             field_l = (TrackerMusicModule) null;
           }
-          stackIn_7_0 = ActiveSoundEffect.a((byte) 1);
+          stackIn_7_0 = ActiveSoundEffect.buildDecodedIndexedSpriteFrames((byte) 1);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

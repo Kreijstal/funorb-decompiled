@@ -86,7 +86,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(PendingGameProgressWrite param0, int param1, int param2) {
+    final static void queueIntegerRecordUpdate(PendingGameProgressWrite param0, int param1, int param2) {
         try {
           NetworkArchiveRequest.field_s.addFirst(-8212, param0);
           ClientClockAndRandomSupport.writeIntegerRecordUpdate((byte) -111, param0, param2);
@@ -110,7 +110,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(float[] param0, byte param1, float[] param2) {
+    final static void subtractVectorInPlace(float[] param0, byte param1, float[] param2) {
         if (param1 >= -124) {
           return;
         }

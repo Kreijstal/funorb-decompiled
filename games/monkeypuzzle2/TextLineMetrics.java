@@ -47,7 +47,7 @@ final class TextLineMetrics {
           }
           if (param0 != 0) {
             var5 = (byte[]) null;
-            TextLineMetrics.a((byte[]) null, (byte) 88);
+            TextLineMetrics.decodeCp1252Bytes((byte[]) null, (byte) 88);
           }
           return this.field_c.length - 1;
         }
@@ -156,7 +156,7 @@ final class TextLineMetrics {
         }
     }
 
-    final static String a(byte[] param0, byte param1) {
+    final static String decodeCp1252Bytes(byte[] param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String stackIn_1_0 = null;
@@ -182,7 +182,7 @@ final class TextLineMetrics {
         }
     }
 
-    final static ResourceArchive a(boolean param0, boolean param1, int param2, int param3, boolean param4) {
+    final static ResourceArchive openConfiguredResourceArchive(boolean param0, boolean param1, int param2, int param3, boolean param4) {
         if (param2 != 13271) {
           byte[] var6 = (byte[]) null;
           TextLineMetrics.a((PacketBuffer) null, (java.math.BigInteger) null, -19, 70, -21, (java.math.BigInteger) null, (byte[]) null);

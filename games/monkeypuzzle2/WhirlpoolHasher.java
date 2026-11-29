@@ -36,17 +36,17 @@ final class WhirlpoolHasher {
         return param0 ^ param1;
     }
 
-    public static void b(int param0) {
+    public static void clearLogoMeshSupportStatics(int param0) {
         field_j = null;
         if (param0 != 8) {
           GamePacketBuffer var2 = (GamePacketBuffer) null;
-          WhirlpoolHasher.a(-67, (GamePacketBuffer) null);
+          WhirlpoolHasher.decodePackedLogoMesh(-67, (GamePacketBuffer) null);
         }
         field_e = null;
         field_l = null;
     }
 
-    final static ModelMesh a(int param0, GamePacketBuffer param1) {
+    final static ModelMesh decodePackedLogoMesh(int param0, GamePacketBuffer param1) {
         int var7 = 0;
         ModelMesh stackIn_5_0 = null;
         ModelMesh stackIn_27_0 = null;
@@ -197,12 +197,12 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static void a(byte param0, String param1, String param2) {
+    final static void openLoginWithCredentials(byte param0, String param1, String param2) {
         try {
           PcmOutputWorker.showLoginDialogWithCredentials(false, -109, param2, param1);
           if (param0 < 35) {
             GamePacketBuffer var4 = (GamePacketBuffer) null;
-            WhirlpoolHasher.a(-117, (GamePacketBuffer) null);
+            WhirlpoolHasher.decodePackedLogoMesh(-117, (GamePacketBuffer) null);
           }
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "gi.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
@@ -365,7 +365,7 @@ final class WhirlpoolHasher {
         }
         if (param0 != 16) {
           var7 = (GamePacketBuffer) null;
-          WhirlpoolHasher.a(-34, (GamePacketBuffer) null);
+          WhirlpoolHasher.decodePackedLogoMesh(-34, (GamePacketBuffer) null);
         }
     }
 

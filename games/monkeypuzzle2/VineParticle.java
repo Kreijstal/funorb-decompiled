@@ -98,7 +98,7 @@ final class VineParticle extends IntrusiveNode {
           if (var5 == null) {
             return false;
           }
-          IsaacRandom.a(var5, -83);
+          IsaacRandom.decodeIndexedSpriteSheet(var5, -83);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

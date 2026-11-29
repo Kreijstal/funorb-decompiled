@@ -26,7 +26,7 @@ final class ClientStartupAndDialogSupport {
         try {
           VineParticle.field_j.processPointerInput(LevelArchiveAndAudioSupport.field_a, TextAccountCredentials.field_g, true, true);
           VineParticle.field_j.advanceDialogs(126);
-          while (AwtRasterBuffer.a(param0 - 2)) {
+          while (AwtRasterBuffer.pollKeyboardEvent(param0 - 2)) {
             VineParticle.field_j.processKeyInput(DropTargetWidgetContainer.field_H, 109, MatchingFieldValidator.field_p);
           }
           if (-1 != VineDistanceConstraint.field_f) {

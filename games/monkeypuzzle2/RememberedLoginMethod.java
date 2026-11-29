@@ -60,7 +60,7 @@ final class RememberedLoginMethod {
           if (!ValidationStatusIcon.c((byte) -93)) {
             if (null != AwtRasterBuffer.field_f &&
               AwtRasterBuffer.field_f.focusLost) {
-              ArchiveNetworkClient.e((byte) 120);
+              ArchiveNetworkClient.exitFullscreenAndRestoreWindow((byte) 120);
               DiskArchiveRequest.field_o.showDialog((byte) -56, new FullscreenStatusDialog(DiskArchiveRequest.field_o, IntrusiveNodeHashTable.field_c));
             }
             return;
@@ -68,7 +68,7 @@ final class RememberedLoginMethod {
           var1_int = 63 / ((59 - param0) / 47);
           DiskArchiveRequest.field_o.processPointerInput(AchievementQueueAndSpriteState.field_a, AchievementQueueAndSpriteState.field_d, true, true);
           DiskArchiveRequest.field_o.advanceDialogs(-43);
-          while (AwtRasterBuffer.a(-1)) {
+          while (AwtRasterBuffer.pollKeyboardEvent(-1)) {
             DiskArchiveRequest.field_o.processKeyInput(DropTargetWidgetContainer.field_H, 121, MatchingFieldValidator.field_p);
           }
           return;

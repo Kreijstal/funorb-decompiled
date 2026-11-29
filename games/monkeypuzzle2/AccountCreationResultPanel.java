@@ -38,7 +38,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var4 = param0.message;
               if (param0.statusCode == 248) {
                 if (!param2) {
-                  AccountCreationResultPanel.i((byte) 100);
+                  AccountCreationResultPanel.writeStartupMarkerCookie((byte) 100);
                 }
                 var4 = ClientNoticeTextResources.field_e;
                 this.field_nb = true;
@@ -171,7 +171,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         KeyboardInputHandler.field_a = EmailFormatValidator.field_o[param1];
     }
 
-    private final static void i(byte param0) {
+    private final static void writeStartupMarkerCookie(byte param0) {
         if (param0 < 73) {
           field_lb = -14;
           DelayedIncomingPacket.setAppletStartupMarker((byte) 93, WidgetStyleProperties.getActiveApplet(false));
@@ -180,7 +180,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         DelayedIncomingPacket.setAppletStartupMarker((byte) 93, WidgetStyleProperties.getActiveApplet(false));
     }
 
-    final static int a(byte param0, int param1, Random param2) {
+    final static int nextIntBelowBound(byte param0, int param1, Random param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;

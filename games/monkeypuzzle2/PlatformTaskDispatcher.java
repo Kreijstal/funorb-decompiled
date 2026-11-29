@@ -417,7 +417,7 @@ final class PlatformTaskDispatcher implements Runnable {
                     }
                     try {
                       if (false) throw (ProxyAuthenticationRequiredException) null;
-                      var8.result = DualLinkNode.a((String) (var8.objectArgument), (byte) -84, var8.intArgument).openSocket(0);
+                      var8.result = DualLinkNode.createProxySocketConnector((String) (var8.objectArgument), (byte) -84, var8.intArgument).openSocket(0);
                     } catch (ProxyAuthenticationRequiredException decompiledCaughtParameter2) {
                       decompiledCaughtException = decompiledCaughtParameter2;
                       var3_ref_pg = (ProxyAuthenticationRequiredException) (Object) decompiledCaughtException;

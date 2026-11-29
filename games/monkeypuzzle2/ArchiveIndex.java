@@ -248,7 +248,7 @@ final class ArchiveIndex {
         field_s = null;
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void resendPendingBytePayloadRequests(int param0, boolean param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         BytePayloadRequest var4 = null;
@@ -258,7 +258,7 @@ final class ArchiveIndex {
         try {
           var4 = (BytePayloadRequest) (DisplayNameSelectionPanel.field_C.beginBackward((byte) -117));
           while (var4 != null) {
-            GameApplet.a(var4, (byte) 108, param0);
+            GameApplet.writeBytePayloadRequest(var4, (byte) 108, param0);
             var4 = (BytePayloadRequest) (DisplayNameSelectionPanel.field_C.nextBackward((byte) 63));
           }
           if (!param1) {

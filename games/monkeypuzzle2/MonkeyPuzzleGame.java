@@ -85,7 +85,7 @@ final class MonkeyPuzzleGame {
           if (var5 >= 50) {
             var6 = (-(60 * (-50 + var5)) + 6000) / 100;
             if (var6 > 5) {
-              var4_int = WidgetAppearanceState.field_h[param2][1] - Math.abs((int)((float)var6 * ProxySocketConnector.a(true, 0.10000000149011612f * (float)(var5 - 50))));
+              var4_int = WidgetAppearanceState.field_h[param2][1] - Math.abs((int)((float)var6 * ProxySocketConnector.sineRadians(true, 0.10000000149011612f * (float)(var5 - 50))));
             } else {
               var4_int = WidgetAppearanceState.field_h[param2][1];
             }
@@ -451,7 +451,7 @@ final class MonkeyPuzzleGame {
               }
             }
           }
-          TextHotspotBounds.a(50, BytePayloadReadRequest.field_e);
+          TextHotspotBounds.playTrackerMusicImmediately(50, BytePayloadReadRequest.field_e);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -495,11 +495,11 @@ final class MonkeyPuzzleGame {
                 PendingIntegerRecordWrite.getGameSocketIdleMillis(55) <= 30000L) {
                 return false;
               }
-              PacketBuffer.a(-1);
+              PacketBuffer.closeGameSocket(-1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;
-              PacketBuffer.a(-1);
+              PacketBuffer.closeGameSocket(-1);
             }
             return false;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -533,8 +533,8 @@ final class MonkeyPuzzleGame {
           if (this.field_hb != 0) {
             var2_float = 3.1415927410125732f;
             var3 = 0.75f * var2_float + (float)(-this.field_g) / 65535.0f * var2_float * 2.0f;
-            this.field_B = this.field_B + ProgressMessageDialog.a((byte) 51, var3);
-            this.field_Z = this.field_Z + ProxySocketConnector.a(true, var3);
+            this.field_B = this.field_B + ProgressMessageDialog.cosineRadians((byte) 51, var3);
+            this.field_Z = this.field_Z + ProxySocketConnector.sineRadians(true, var3);
             this.field_V = true;
           }
           if (69.0f < this.field_B) {
@@ -640,7 +640,7 @@ final class MonkeyPuzzleGame {
             this.field_z = 64623;
           }
           var3 = 0;
-          while (AwtRasterBuffer.a(-1)) {
+          while (AwtRasterBuffer.pollKeyboardEvent(-1)) {
             if (!DebouncedFieldValidator.field_f.field_o) {
               var4 = (DropTargetWidgetContainer.field_H ^ DebouncedFieldValidator.field_f.field_d) % 8;
               if (0 != var4) {
@@ -744,7 +744,7 @@ final class MonkeyPuzzleGame {
               this.field_u = 1;
               this.field_Y = 0;
               this.field_T = 1;
-              AccountServiceResult.a((byte) -18, AchievementNoticeAndErrorSupport.field_h[1]);
+              AccountServiceResult.playSoundEffect((byte) -18, AchievementNoticeAndErrorSupport.field_h[1]);
             }
             if (ClientStartupAndDialogSupport.field_d >= 2) {
               if (DropTargetWidgetContainer.field_H == 26 &&
@@ -761,7 +761,7 @@ final class MonkeyPuzzleGame {
                 this.field_jb = 1;
                 this.field_o = true;
                 this.field_d = 0;
-                AccountServiceResult.a((byte) 124, AchievementNoticeAndErrorSupport.field_h[31]);
+                AccountServiceResult.playSoundEffect((byte) 124, AchievementNoticeAndErrorSupport.field_h[31]);
               }
               if (DropTargetWidgetContainer.field_H == 39) {
                 stackIn_124_0 = !(GameMenuAndGuestPlaySupport.field_e);
@@ -863,7 +863,7 @@ final class MonkeyPuzzleGame {
               this.field_X = 172 + ClientClockAndRandomSupport.nextBoundedRandomInt((byte) -115, 232);
               this.field_h = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 76, 64);
             }
-            ModalDialogHost.a(var3 != 0, -1);
+            ModalDialogHost.advanceTutorialHintAnimation(var3 != 0, -1);
             if (SoundEffectsAndAccountTextSupport.field_b &&
               DequeCursor.field_b >= 0) {
               this.field_d = this.field_d + 2;
@@ -913,7 +913,7 @@ final class MonkeyPuzzleGame {
               if (VineDistanceConstraint.field_o == 0) {
                 this.field_jb = 1;
                 this.field_d = 0;
-                AccountServiceResult.a((byte) 112, AchievementNoticeAndErrorSupport.field_h[31]);
+                AccountServiceResult.playSoundEffect((byte) 112, AchievementNoticeAndErrorSupport.field_h[31]);
               } else {
                 this.field_d = this.field_d + 2;
               }
@@ -981,17 +981,17 @@ final class MonkeyPuzzleGame {
               } else {
                 if (13 == var7) {
                   if (this.field_nb == 0) {
-                    TextHotspotBounds.a(50, TextHotspotBounds.field_g);
+                    TextHotspotBounds.playTrackerMusicImmediately(50, TextHotspotBounds.field_g);
                     SocketConnector.playRandomLevelAmbientSound((byte) -84);
                   }
                   this.field_nb = this.field_nb + 4;
                   if (this.field_nb > 2120) {
-                    TextHotspotBounds.a(50, BytePayloadReadRequest.field_e);
+                    TextHotspotBounds.playTrackerMusicImmediately(50, BytePayloadReadRequest.field_e);
                     if (GameMenuAndGuestPlaySupport.isGuestPlay(false)) {
                       if (0 >= this.field_P &&
                         this.field_A <= 0) {
                         Bzip2State.field_f = 0;
-                        TextHotspotBounds.a(50, BytePayloadReadRequest.field_e);
+                        TextHotspotBounds.playTrackerMusicImmediately(50, BytePayloadReadRequest.field_e);
                       } else {
                         Bzip2State.field_f = 7;
                       }
@@ -1096,7 +1096,7 @@ final class MonkeyPuzzleGame {
                             this.field_nb = 0;
                             PreviousPageTextSupport.field_b = 0;
                             this.field_d = 0;
-                            TextHotspotBounds.a(50, BytePayloadReadRequest.field_e);
+                            TextHotspotBounds.playTrackerMusicImmediately(50, BytePayloadReadRequest.field_e);
                           }
                           if ((this.field_d & 15) == 0) {
                             var7 = AwtRasterBuffer.field_a[this.field_u].length;
@@ -1117,7 +1117,7 @@ final class MonkeyPuzzleGame {
                         this.field_I = 0;
                       }
                       this.field_Y = 0;
-                      TextHotspotBounds.a(50, MenuArtworkAndPointerTiming.field_d);
+                      TextHotspotBounds.playTrackerMusicImmediately(50, MenuArtworkAndPointerTiming.field_d);
                       this.field_R.bindAsRenderTarget();
                       GuestPlayConfirmationForm.drawNineSliceFrame(0, 340, (byte) 24, NodeHashTableIterator.field_e, 0, 40);
                       RichTextLayout.field_r.drawCentred(NineSliceFrame.substituteIndexedPlaceholders(new String[]{Integer.toString(10000)}, ArchiveShutdownAndResponseSupport.field_d, true), 170, RichTextLayout.field_r.field_C, 1, -1);
@@ -1130,7 +1130,7 @@ final class MonkeyPuzzleGame {
                       }
                       this.field_mb = 0.0f;
                       this.field_s = 1 + (-13 + this.field_k - AwtRasterBuffer.field_a[0][0].field_n) / 30;
-                      AccountServiceResult.a((byte) -33, AchievementNoticeAndErrorSupport.field_h[18]);
+                      AccountServiceResult.playSoundEffect((byte) -33, AchievementNoticeAndErrorSupport.field_h[18]);
                     }
                     if (0 == (this.field_d & 15)) {
                       var7 = AwtRasterBuffer.field_a[this.field_u].length;
@@ -1152,7 +1152,7 @@ final class MonkeyPuzzleGame {
                     if (this.field_u != 2 &&
                       ChatMessage.a(1, -AwtRasterBuffer.field_a[0][0].field_n + (-13 + this.field_k), this.field_M - 100) < 100) {
                       this.field_u = 2;
-                      AccountServiceResult.a((byte) -116, AchievementNoticeAndErrorSupport.field_h[19]);
+                      AccountServiceResult.playSoundEffect((byte) -116, AchievementNoticeAndErrorSupport.field_h[19]);
                     }
                     TextAccountCredentials.a(this.field_mb, this.field_s, (byte) -111);
                     if (0 > LabeledWidgetContainer.field_D &&
@@ -1165,9 +1165,9 @@ final class MonkeyPuzzleGame {
                         this.field_jb = 4;
                         this.field_d = 0;
                         if (IterableNodeHashTable.field_c != 19) {
-                          TextHotspotBounds.a(50, CacheValueEntry.field_l);
+                          TextHotspotBounds.playTrackerMusicImmediately(50, CacheValueEntry.field_l);
                         } else {
-                          TextHotspotBounds.a(50, PendingIntegerRecordWrite.field_h);
+                          TextHotspotBounds.playTrackerMusicImmediately(50, PendingIntegerRecordWrite.field_h);
                         }
                       }
                       decompiledFrameRemainder0 = false;
@@ -1589,7 +1589,7 @@ final class MonkeyPuzzleGame {
             }
           }
           PasswordValidator.drawMovingSceneSprites(18180);
-          var2_intLifetime3 = (int)(ProxySocketConnector.a(true, (float)this.field_H * 0.00800000037997961f) * 50.0f);
+          var2_intLifetime3 = (int)(ProxySocketConnector.sineRadians(true, (float)this.field_H * 0.00800000037997961f) * 50.0f);
           var3Lifetime4 = 727655;
           SoftwareRasterizer.fillRectangleAlpha(80, this.field_O, 480, 480, var3Lifetime4, 120);
           var4Lifetime4 = 0;
@@ -1652,7 +1652,7 @@ final class MonkeyPuzzleGame {
               var7_intLifetime3 = -this.field_d + 4;
             }
             if (var7_intLifetime3 > 0) {
-              var8Lifetime3 = this.field_v + (int)(ProxySocketConnector.a(true, (float)this.field_d * 0.10000000149011612f) * 20.0f);
+              var8Lifetime3 = this.field_v + (int)(ProxySocketConnector.sineRadians(true, (float)this.field_d * 0.10000000149011612f) * 20.0f);
               if (var8Lifetime3 < 0) {
                 var8Lifetime3 = 0;
               }
@@ -1660,7 +1660,7 @@ final class MonkeyPuzzleGame {
                 var8Lifetime3 = 255;
               }
               for (var9Lifetime2 = 0; var9Lifetime2 < 10; var9Lifetime2++) {
-                SoftwareRasterizer.addRadialGlow((var9Lifetime2 * GuestPlayConfirmationForm.field_D[var9Lifetime2] + this.field_d) % 480 + 80 << 4, -90 + this.field_k + (int)(4.0f * ProxySocketConnector.a(true, (float)(var9Lifetime2 * GuestPlayConfirmationForm.field_D[var9Lifetime2] + this.field_d) * 0.10000000149011612f)) << 4, AppletAndLocalizedTextSupport.field_c[var9Lifetime2] << 4, RasterStateSnapshot.field_f[var9Lifetime2], ConnectionAndSpriteSupport.field_a);
+                SoftwareRasterizer.addRadialGlow((var9Lifetime2 * GuestPlayConfirmationForm.field_D[var9Lifetime2] + this.field_d) % 480 + 80 << 4, -90 + this.field_k + (int)(4.0f * ProxySocketConnector.sineRadians(true, (float)(var9Lifetime2 * GuestPlayConfirmationForm.field_D[var9Lifetime2] + this.field_d) * 0.10000000149011612f)) << 4, AppletAndLocalizedTextSupport.field_c[var9Lifetime2] << 4, RasterStateSnapshot.field_f[var9Lifetime2], ConnectionAndSpriteSupport.field_a);
               }
               RasterAndAppletSupport.a(78, -90 + this.field_k, 558, this.field_k - 90, 3, var8Lifetime3, var7_intLifetime3, this.field_fb);
             }
@@ -1751,7 +1751,7 @@ final class MonkeyPuzzleGame {
           var10Lifetime3 = -this.field_z;
           VineAndMenuLayoutSupport.field_d.drawRotatedAboutNearest(0, VineAndMenuLayoutSupport.field_d.field_n << 3, this.field_M << 4, this.field_k - 48 << 4, var10Lifetime3, 4096);
           DequeCursor.field_a[0].draw(20 + this.field_M, this.field_k - 13 - ArchiveNetworkClient.field_f[0].field_n);
-          SocketArchiveNetworkClient.f(1);
+          SocketArchiveNetworkClient.drawAchievementNotification(1);
           BoundedRandomAccessFile.field_e.drawCentred(this.field_j.toString(), 40, 124, 16777215, -1);
           BoundedRandomAccessFile.field_e.drawCentred(Integer.toString(1 + IterableNodeHashTable.field_c % 5), 40, 208, 16777215, -1);
           var11Lifetime4 = -48 / ((param0 - 56) / 43);

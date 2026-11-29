@@ -253,7 +253,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           return;
         }
         int var1 = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 97, 3);
-        AccountServiceResult.a((byte) 105, AchievementNoticeAndErrorSupport.field_h[28 + var1]);
+        AccountServiceResult.playSoundEffect((byte) 105, AchievementNoticeAndErrorSupport.field_h[28 + var1]);
     }
 
     final static int bitLength(int param0, boolean param1) {

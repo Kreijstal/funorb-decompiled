@@ -46,7 +46,7 @@ abstract class SocketConnector {
         var4 = TextLayout.field_a;
         if (var4 == 1) {
           GameConnectionPhase.field_b.drawOpaque(0, 0);
-          var4 = (int)(20.0f * ProxySocketConnector.a(true, (float)param0 * 0.009999999776482582f)) + 70;
+          var4 = (int)(20.0f * ProxySocketConnector.sineRadians(true, (float)param0 * 0.009999999776482582f)) + 70;
           PlayerStatsRequest.field_k.b(0, 0, var4);
           return;
         }
@@ -58,7 +58,7 @@ abstract class SocketConnector {
           return;
         }
         DomainValidationAndNoticeSupport.field_a[1].drawOpaque(0, 0);
-        var3 = 50 + (int)(ProxySocketConnector.a(true, 0.14000000059604645f * (float)param0) * 30.0f + 10.0f * ProgressMessageDialog.a((byte) 51, (float)param0 * 0.11999999731779099f));
+        var3 = 50 + (int)(ProxySocketConnector.sineRadians(true, 0.14000000059604645f * (float)param0) * 30.0f + 10.0f * ProgressMessageDialog.cosineRadians((byte) 51, (float)param0 * 0.11999999731779099f));
         DomainValidationAndNoticeSupport.field_a[0].b(0, 0, var3);
         SoftwareRasterizer.setClip(80, 0, 560, 480);
         SpriteState.field_p[ReflectionCheckRequest.field_n].drawWithOpacity(100, 0, 70);
@@ -102,7 +102,7 @@ abstract class SocketConnector {
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                PacketBuffer.a(-1);
+                PacketBuffer.closeGameSocket(-1);
               }
               SectorCacheStore.field_c.position = 0;
             }
@@ -126,7 +126,7 @@ abstract class SocketConnector {
 
     final static void playRandomLevelAmbientSound(byte param0) {
         int var1 = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) -92, 3);
-        AccountServiceResult.a((byte) 108, AchievementNoticeAndErrorSupport.field_h[25 + var1]);
+        AccountServiceResult.playSoundEffect((byte) 108, AchievementNoticeAndErrorSupport.field_h[25 + var1]);
         if (param0 > -80) {
           return;
         }

@@ -85,7 +85,7 @@ final class VineDistanceConstraint extends IntrusiveNode {
             var2 = var4;
             var3 = VineParticle.squaredVectorLength(var8, (byte) 115);
             DropTargetWidgetContainer.scaleVectorInPlace(this.field_l / (var3 + this.field_l) - 0.5f, var8, 107);
-            LabeledWidgetContainer.a(this.field_k.field_e, (byte) -126, var8);
+            LabeledWidgetContainer.subtractVectorInPlace(this.field_k.field_e, (byte) -126, var8);
             TextFieldValidator.addVectorInPlace(this.field_e.field_e, -74, var8);
           } else {
             var9 = ClientRasterAndVectorSupport.subtractVectors(this.field_k.field_e, 114, this.field_g);
@@ -94,7 +94,7 @@ final class VineDistanceConstraint extends IntrusiveNode {
             var2 = var5;
             var3 = VineParticle.squaredVectorLength(var9, (byte) 120);
             DropTargetWidgetContainer.scaleVectorInPlace((-0.5f + this.field_l / (this.field_l + var3)) * 2.0f, var9, 126);
-            LabeledWidgetContainer.a(this.field_k.field_e, (byte) -125, var9);
+            LabeledWidgetContainer.subtractVectorInPlace(this.field_k.field_e, (byte) -125, var9);
           }
           return;
         }
@@ -106,7 +106,7 @@ final class VineDistanceConstraint extends IntrusiveNode {
           var2Lifetime1 = var4Lifetime1;
           var3Lifetime1 = VineParticle.squaredVectorLength(var8Lifetime1, (byte) 115);
           DropTargetWidgetContainer.scaleVectorInPlace(this.field_l / (var3Lifetime1 + this.field_l) - 0.5f, var8Lifetime1, 107);
-          LabeledWidgetContainer.a(this.field_k.field_e, (byte) -126, var8Lifetime1);
+          LabeledWidgetContainer.subtractVectorInPlace(this.field_k.field_e, (byte) -126, var8Lifetime1);
           TextFieldValidator.addVectorInPlace(this.field_e.field_e, -74, var8Lifetime1);
         } else {
           var9Lifetime1 = ClientRasterAndVectorSupport.subtractVectors(this.field_k.field_e, 114, this.field_g);
@@ -115,7 +115,7 @@ final class VineDistanceConstraint extends IntrusiveNode {
           var2Lifetime1 = var5Lifetime1;
           var3Lifetime1 = VineParticle.squaredVectorLength(var9Lifetime1, (byte) 120);
           DropTargetWidgetContainer.scaleVectorInPlace((-0.5f + this.field_l / (this.field_l + var3Lifetime1)) * 2.0f, var9Lifetime1, 126);
-          LabeledWidgetContainer.a(this.field_k.field_e, (byte) -125, var9Lifetime1);
+          LabeledWidgetContainer.subtractVectorInPlace(this.field_k.field_e, (byte) -125, var9Lifetime1);
         }
     }
 

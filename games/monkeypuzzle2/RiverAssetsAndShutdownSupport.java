@@ -8,7 +8,7 @@ final class RiverAssetsAndShutdownSupport {
     static Sprite[] field_a;
 
     final static void shutdownClientServices(int param0) {
-        ArchiveNetworkClient.e((byte) 102);
+        ArchiveNetworkClient.exitFullscreenAndRestoreWindow((byte) 102);
         if (IntHashTable.field_e != null) {
           ValidationStatusIcon.a(IntHashTable.field_e, (byte) -118);
         }
@@ -16,12 +16,12 @@ final class RiverAssetsAndShutdownSupport {
         MatchingFieldValidator.c(false);
         ArchiveShutdownAndResponseSupport.closeArchiveAndCacheServices(param0);
         if (!LoginDialogAndPreviewState.hasLoginOrGameSocket(param0 + 25951)) {
-          PacketBuffer.a(-1);
+          PacketBuffer.closeGameSocket(-1);
           return;
         }
         SectorCacheStore.field_c.writeCipheredByte(true, 1);
         SocketConnector.flushGamePackets((byte) -71, 0);
-        PacketBuffer.a(-1);
+        PacketBuffer.closeGameSocket(-1);
     }
 
     public static void clearStaticReferences(int param0) {

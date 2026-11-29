@@ -79,7 +79,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
                 this.field_k = new int[var4_int];
                 for (var5 = 0; var5 < var4_int; var5++) {
                   var6 = param0.readUnsignedShort(param1 + 17582);
-                  var7 = DirectByteStorage.a((byte) -65, var6);
+                  var7 = DirectByteStorage.findQuickChatParameterType((byte) -65, var6);
                   if (var7 != null) {
                     this.field_k[var5] = var6;
                     array$0 = new int[var7.field_b];
@@ -133,7 +133,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         int var2Lifetime1;
         var6 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          while (AwtRasterBuffer.a(-1)) {
+          while (AwtRasterBuffer.pollKeyboardEvent(-1)) {
             if (DropTargetWidgetContainer.field_H != 13 &&
               DropTargetWidgetContainer.field_H != 83 &&
               DropTargetWidgetContainer.field_H != 84) {
@@ -213,7 +213,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
                 if (var5 >= 0.9700000286102295f &&
                   WidgetStyleProperties.field_U[var7] == -1) {
                   WidgetStyleProperties.field_U[var7] = 0;
-                  AccountServiceResult.a((byte) 113, AchievementNoticeAndErrorSupport.field_h[5]);
+                  AccountServiceResult.playSoundEffect((byte) 113, AchievementNoticeAndErrorSupport.field_h[5]);
                 }
                 var3.field_B = SpriteFontAndIntroLayoutSupport.field_c[var7][0] + (-SpriteFontAndIntroLayoutSupport.field_c[var7][0] + SpriteDecodeAndCanvasSupport.field_b[var7][0]) * var5;
                 var3.field_q = SpriteFontAndIntroLayoutSupport.field_c[var7][1] + (SpriteDecodeAndCanvasSupport.field_b[var7][1] - SpriteFontAndIntroLayoutSupport.field_c[var7][1]) * var5;
@@ -228,10 +228,10 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
             field_p = (String) null;
           }
           if (PlayerStatsRequest.field_h == 330) {
-            AccountServiceResult.a((byte) -71, AchievementNoticeAndErrorSupport.field_h[14]);
+            AccountServiceResult.playSoundEffect((byte) -71, AchievementNoticeAndErrorSupport.field_h[14]);
           }
           if (PlayerStatsRequest.field_h == 374) {
-            AccountServiceResult.a((byte) -99, AchievementNoticeAndErrorSupport.field_h[12]);
+            AccountServiceResult.playSoundEffect((byte) -99, AchievementNoticeAndErrorSupport.field_h[12]);
           }
           stackIn_76_0 = !(PlayerStatsRequest.field_h <= 424);
           return stackIn_76_0;

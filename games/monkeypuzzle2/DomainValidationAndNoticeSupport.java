@@ -52,7 +52,7 @@ final class DomainValidationAndNoticeSupport {
               return stackIn_19_0;
             }
           }
-          stackIn_22_0 = NetworkGameClient.a(var3[-1 + var3.length], 5000);
+          stackIn_22_0 = NetworkGameClient.rejectNumericEmailDomainSuffix(var3[-1 + var3.length], 5000);
           return stackIn_22_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

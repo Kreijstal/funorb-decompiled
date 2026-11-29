@@ -38,7 +38,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           if (param1 >= -82) {
             field_A = (String) null;
           }
-          FullscreenNoticeType.a(TextLineMetrics.field_d, SharedInterfaceAssets.field_e, IntrusiveDeque.field_h, -9089);
+          FullscreenNoticeType.showLoadingProgressDialog(TextLineMetrics.field_d, SharedInterfaceAssets.field_e, IntrusiveDeque.field_h, -9089);
           RasterCanvasAndPointerSupport.drawRasterToCanvas(0, (byte) 63, 0, param0);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "qi.RA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -400,7 +400,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         if (AchievementNoticeAndErrorSupport.a(91) ||
           !(this.field_L.field_s.length() <= 0) &&
           !(0 >= this.field_H.field_s.length())) {
-          WhirlpoolHasher.a((byte) 87, this.field_L.field_s, this.field_H.field_s);
+          WhirlpoolHasher.openLoginWithCredentials((byte) 87, this.field_L.field_s, this.field_H.field_s);
         }
     }
 

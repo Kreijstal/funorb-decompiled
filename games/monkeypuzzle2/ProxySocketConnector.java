@@ -112,7 +112,7 @@ final class ProxySocketConnector extends SocketConnector {
         return this.openDirectSocket((byte) 121);
     }
 
-    final static float a(boolean param0, float param1) {
+    final static float sineRadians(boolean param0, float param1) {
         if (param0) {
           return ValidationStatusIcon.field_C[65535 & (int)((double)(32768.0f * param1) / 3.141592653589793)];
         }

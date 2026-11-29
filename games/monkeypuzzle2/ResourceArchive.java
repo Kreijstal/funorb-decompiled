@@ -883,7 +883,7 @@ final class ResourceArchive {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  PacketBuffer.a(-1);
+                  PacketBuffer.closeGameSocket(-1);
                   DequeCursor.field_e = false;
                   stackIn_32_0 = var6_intLifetime1;
                   return stackIn_32_0;
@@ -968,7 +968,7 @@ final class ResourceArchive {
             }
             if (TooltipAndWidgetTheme.field_h == TooltipAndWidgetTheme.field_d &&
               VineDistanceConstraint.pollVariableLengthPacket(true)) {
-              PacketBuffer.a(param1 - 651);
+              PacketBuffer.closeGameSocket(param1 - 651);
               if (RadixParsingAndLoginState.field_a == 7 &&
                 !DequeCursor.field_e) {
                 DequeCursor.field_e = true;

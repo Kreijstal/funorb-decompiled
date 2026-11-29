@@ -106,7 +106,7 @@ abstract class ArchiveNetworkClient {
         }
     }
 
-    final static CoverageBitmapFont a(ResourceArchive param0, int param1, ResourceArchive param2, int param3, int param4) {
+    final static CoverageBitmapFont loadBitmapFontFromArchives(ResourceArchive param0, int param1, ResourceArchive param2, int param3, int param4) {
         RuntimeException var5 = null;
         CoverageBitmapFont stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -152,7 +152,7 @@ abstract class ArchiveNetworkClient {
         return 20 <= this.getPriorityRequestCount(param0 + 24527) ? true : false;
     }
 
-    final static void e(byte param0) {
+    final static void exitFullscreenAndRestoreWindow(byte param0) {
         if (AwtRasterBuffer.field_f == null) {
           return;
         }

@@ -429,7 +429,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static void f(int param0) {
+    final static void drawAchievementNotification(int param0) {
         int var2 = 0;
         AchievementNotificationEntry var3 = (AchievementNotificationEntry) (AchievementQueueAndSpriteState.field_e.beginBackward((byte) -117));
         AchievementNotificationEntry var1 = var3;
@@ -440,7 +440,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           BoundedRandomAccessFile.field_e.drawParagraph(SocialContactEntry.field_hb[var3.field_h], 67, var2 + 15, BoundedRandomAccessFile.field_j - 72, WidgetStyleProperties.field_B - 30, 1, -1, 1, 1, BoundedRandomAccessFile.field_e.field_C + BoundedRandomAccessFile.field_e.field_D);
         }
         if (param0 != 1) {
-          SocketArchiveNetworkClient.f(47);
+          SocketArchiveNetworkClient.drawAchievementNotification(47);
         }
     }
 

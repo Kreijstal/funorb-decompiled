@@ -57,7 +57,7 @@ final class StartupLogoAndLoginSupport {
             StartupLogoAndLoginSupport.loadStartupLogoMeshesAndMaterials((ResourceArchive) null, -50);
           }
           for (var4 = 0; var4 < var3; var4++) {
-            WidgetContainer.field_x[var4] = WhirlpoolHasher.a(param1 - 114, var9);
+            WidgetContainer.field_x[var4] = WhirlpoolHasher.decodePackedLogoMesh(param1 - 114, var9);
           }
           var11.endBitAccess(param1 ^ -110);
           var10 = 0;

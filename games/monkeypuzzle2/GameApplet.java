@@ -262,7 +262,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   }
                 }
                 ClientClockAndRandomSupport.recordMaximumHeapMegabytes(true);
-                this.a(false);
+                this.recreateGameCanvas(false);
                 ClientRasterAndVectorSupport.field_a = RasterBufferAndIntroSupport.createComponentRasterBuffer((byte) -85, RasterBufferAndIntroSupport.field_b, (java.awt.Component) ((Object) IntHashTable.field_e), GuestPlayConfirmationForm.field_z);
                 this.initializeClient(-17);
                 DomainValidationAndNoticeSupport.field_c = PuzzlePieceConnection.createGameFrameClock(-20601);
@@ -353,7 +353,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    public static void c(boolean param0) {
+    public static void clearAppletStaticReferences(boolean param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -716,7 +716,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    final static void a(BytePayloadRequest param0, byte param1, int param2) {
+    final static void writeBytePayloadRequest(BytePayloadRequest param0, byte param1, int param2) {
         RuntimeException runtimeException = null;
         GamePacketBuffer var3 = null;
         int var4 = 0;
@@ -761,7 +761,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    final static void a(PcmStreamMixer param0, byte param1, ResourceArchive param2, int param3) {
+    final static void loadStartupLogoResources(PcmStreamMixer param0, byte param1, ResourceArchive param2, int param3) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -838,7 +838,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             AchievementNoticeAndErrorSupport.field_a = AccountNameAvailabilityValidator.field_o;
           }
           if (param0 >= -52) {
-            this.a(false);
+            this.recreateGameCanvas(false);
           }
           this.updateClient(15245);
           return;
@@ -998,7 +998,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
 
     public abstract void init();
 
-    final synchronized void a(boolean param0) {
+    final synchronized void recreateGameCanvas(boolean param0) {
         Object var2 = null;
         java.awt.Insets var3 = null;
         int var4 = 0;

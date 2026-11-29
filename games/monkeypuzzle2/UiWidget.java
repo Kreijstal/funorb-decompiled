@@ -355,7 +355,7 @@ class UiWidget extends IntrusiveNode {
         while (true) {
           if (var5 > var4) {
             if (param2 >= 105) {
-              var12 = SecondaryNodeDequeIterator.a((byte) -128);
+              var12 = SecondaryNodeDequeIterator.getVisibleTooltipText((byte) -128);
               if (var12 != null) {
                 GzipDecompressor.field_b.drawTooltip(ByteArrayPoolSupport.field_a, 68, DropTargetWidgetContainer.field_G, var12);
               }
@@ -363,7 +363,7 @@ class UiWidget extends IntrusiveNode {
             }
             var7 = (UiWidget) null;
             this.pointerReleased(88, 31, (UiWidget) null, -103, 118, -124);
-            var11 = SecondaryNodeDequeIterator.a((byte) -128);
+            var11 = SecondaryNodeDequeIterator.getVisibleTooltipText((byte) -128);
             if (var11 != null) {
               GzipDecompressor.field_b.drawTooltip(ByteArrayPoolSupport.field_a, 68, DropTargetWidgetContainer.field_G, var11);
             }
@@ -372,7 +372,7 @@ class UiWidget extends IntrusiveNode {
           this.drawWidget(30, var5, param0, param1);
           var5++;
           if (var6 != 0) {
-            var8 = SecondaryNodeDequeIterator.a((byte) -128);
+            var8 = SecondaryNodeDequeIterator.getVisibleTooltipText((byte) -128);
             if (var8 != null) {
               GzipDecompressor.field_b.drawTooltip(ByteArrayPoolSupport.field_a, 68, DropTargetWidgetContainer.field_G, var8);
             }

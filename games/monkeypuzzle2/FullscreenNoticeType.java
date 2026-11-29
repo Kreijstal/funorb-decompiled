@@ -26,7 +26,7 @@ final class FullscreenNoticeType {
         field_a = null;
     }
 
-    final static void a(String param0, boolean param1, float param2, int param3) {
+    final static void showLoadingProgressDialog(String param0, boolean param1, float param2, int param3) {
         if (param3 != -9089) {
           return;
         }

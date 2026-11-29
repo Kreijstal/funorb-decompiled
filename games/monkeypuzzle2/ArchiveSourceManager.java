@@ -121,7 +121,7 @@ final class ArchiveSourceManager {
         return;
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, boolean param8) {
+    final static Sprite[] createBorderedNineSlice(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, boolean param8) {
         int stackIn_13_0 = 0;
         int stackIn_24_0 = 0;
         int stackIn_26_0 = 0;
@@ -146,7 +146,7 @@ final class ArchiveSourceManager {
         var10 = new Sprite[]{new Sprite(var9, var9), new Sprite(param1, var9), new Sprite(var9, var9), new Sprite(var9, param1), new Sprite(64, 64), new Sprite(var9, param1), new Sprite(var9, var9), new Sprite(param1, var9), new Sprite(var9, var9)};
         var11_ref_le__ = var10;
         if (!param8) {
-          ArchiveSourceManager.a(-50, -14, 118, -7, 1, -75, 1, 23, false);
+          ArchiveSourceManager.createBorderedNineSlice(-50, -14, 118, -7, 1, -75, 1, 23, false);
         }
         var12 = 0;
         scanLoop1: while (true) {

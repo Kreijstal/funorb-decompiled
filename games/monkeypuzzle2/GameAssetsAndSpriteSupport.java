@@ -144,7 +144,7 @@ final class GameAssetsAndSpriteSupport {
                 var12 <= var10 &&
                 var12 + 32 >= var10) {
                 SoftwareRasterizer.setClip(0, 6, var6, var7 - 6);
-                var14_float = ProxySocketConnector.a(true, (float)SingleChildWidgetContainer.field_B * 0.10000000149011612f);
+                var14_float = ProxySocketConnector.sineRadians(true, (float)SingleChildWidgetContainer.field_B * 0.10000000149011612f);
                 if ((var4 & 1 << var13) == 0) {
                   stackIn_34_0 = ByteStorage.field_b;
                 } else {

@@ -32,7 +32,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         this.field_D = new IntrusiveDeque();
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void advanceTutorialHintAnimation(boolean param0, int param1) {
         SingleChildWidgetContainer.field_u = SingleChildWidgetContainer.field_u + DiskCacheWorker.field_h;
         if (!(~SingleChildWidgetContainer.field_u <= param1)) {
           DequeCursor.field_b = -1;
@@ -45,7 +45,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         }
     }
 
-    final static Sprite a(int param0, ResourceArchive param1, int param2, int param3) {
+    final static Sprite loadFirstRgbSpriteById(int param0, ResourceArchive param1, int param2, int param3) {
         RuntimeException var4 = null;
         ResourceArchive var5 = null;
         Sprite stackIn_6_0 = null;
@@ -56,7 +56,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         try {
           if (param2 != 17196) {
             var5 = (ResourceArchive) null;
-            ModalDialogHost.a(4, (ResourceArchive) null, 48, 57);
+            ModalDialogHost.loadFirstRgbSpriteById(4, (ResourceArchive) null, 48, 57);
           }
           if (!VineParticle.decodeSpriteSheetFromArchive(param3, param0, param1, -3)) {
             return null;
@@ -110,7 +110,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         return null;
     }
 
-    final static boolean m(int param0) {
+    final static boolean isFirstReflectionCheckReady(int param0) {
         int var2 = 0;
         ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
@@ -194,7 +194,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         this.field_v = (UiWidget) ((Object) this.getTopOpenDialog(-73));
     }
 
-    final static void a(int param0, int param1, boolean param2, int param3, int param4, int param5, String param6, long param7, boolean param8, int param9, int param10, byte param11, int param12, PlatformTaskDispatcher param13) {
+    final static void configureClientNetwork(int param0, int param1, boolean param2, int param3, int param4, int param5, String param6, long param7, boolean param8, int param9, int param10, byte param11, int param12, PlatformTaskDispatcher param13) {
         try {
           RuntimeException stackIn_15_0 = null;
           StringBuilder stackIn_15_1 = null;
@@ -217,7 +217,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             SpriteFontAndIntroLayoutSupport.field_a = param0;
             HighscoreSubmissionAndStartupSupport.field_d = param6;
             if (param11 > -105) {
-              ModalDialogHost.a(true, -74);
+              ModalDialogHost.advanceTutorialHintAnimation(true, -74);
             }
             IntrusiveNodeHashTable.field_g = param12;
             BufferedSocket.field_m = param1;
