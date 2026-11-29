@@ -4,7 +4,7 @@
 final class QuickChatParameterType {
     static SoundCache field_e;
     int field_c;
-    static bm field_d;
+    static FieldValidationStatus field_d;
     int field_b;
     static RgbSprite field_a;
 
@@ -57,7 +57,7 @@ final class QuickChatParameterType {
         field_d = null;
         field_a = null;
         if (param0 != 30401) {
-          field_d = (bm) null;
+          field_d = (FieldValidationStatus) null;
         }
     }
 
@@ -100,6 +100,6 @@ final class QuickChatParameterType {
     }
 
     static {
-        field_d = new bm();
+        field_d = new FieldValidationStatus();
     }
 }

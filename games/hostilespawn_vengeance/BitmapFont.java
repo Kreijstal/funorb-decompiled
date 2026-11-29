@@ -101,7 +101,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 if (var15.startsWith("img=")) {
                                   try {
                                     var18 = (CharSequence) ((Object) var15.substring(4));
-                                    var16_int = TextFieldValidator.a(-36, var18);
+                                    var16_int = TextFieldValidator.parseDecimalInteger(-36, var18);
                                     var4 = var4 + this.field_t[var16_int].field_i;
                                     var10 = 0;
                                   } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -358,7 +358,7 @@ abstract class BitmapFont extends DualLinkNode {
                 }
               } else {
                 var4 = (CharSequence) ((Object) param0.substring(6));
-                field_K = TextFieldValidator.a(-57, var4);
+                field_K = TextFieldValidator.parseDecimalInteger(-57, var4);
               }
             } else {
               field_B = field_I;
@@ -461,7 +461,7 @@ abstract class BitmapFont extends DualLinkNode {
                               } else {
                                 try {
                                   var13 = (CharSequence) ((Object) var9_ref_String.substring(4));
-                                  var10 = TextFieldValidator.a(125, var13);
+                                  var10 = TextFieldValidator.parseDecimalInteger(125, var13);
                                   var11_ref_aj = this.field_t[var10];
                                   if (this.field_s == null) {
                                     stackIn_27_0 = var11_ref_aj.field_h;
@@ -742,7 +742,7 @@ abstract class BitmapFont extends DualLinkNode {
                               if (!(!var8.startsWith("img="))) {
                                 try {
                                   var10 = (CharSequence) ((Object) var8.substring(4));
-                                  var9_int = TextFieldValidator.a(118, var10);
+                                  var9_int = TextFieldValidator.parseDecimalInteger(118, var10);
                                   var4 = var4 + this.field_t[var9_int].field_i;
                                   var3 = 0;
                                 } catch (java.lang.Exception decompiledCaughtParameter0) {

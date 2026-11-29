@@ -341,7 +341,7 @@ final class SoundCache {
                     !(LabeledWidgetContainer.field_E.field_e > var11) &&
                     !(var12 < -3 + LabeledWidgetContainer.field_E.field_g) &&
                     !(var11 > LabeledWidgetContainer.field_E.field_e + 4) &&
-                    !(var12 > 4 + LabeledWidgetContainer.field_E.field_g)) && bm.field_c == 0) {
+                    !(var12 > 4 + LabeledWidgetContainer.field_E.field_g)) && FieldValidationStatus.field_c == 0) {
                     if (MissionSelectionAndResourceAccess.field_c == 0 &&
                       !DebouncedFieldValidator.field_a) {
                       DebouncedFieldValidator.field_a = true;
@@ -384,7 +384,7 @@ final class SoundCache {
               }
               if (RasterAndMixerState.field_g <= 0) {
                 if (4 > NameSuggestionsPanel.field_I) {
-                  RasterAndMixerState.field_c.playSample(fg.field_b[17], 100, 2 * EncodedNameCredentials.field_i);
+                  RasterAndMixerState.field_c.playSample(SpriteLoadingAndHighscoreSupport.field_b[17], 100, 2 * EncodedNameCredentials.field_i);
                 }
                 mf.a(false, 4);
               }
@@ -419,7 +419,7 @@ final class SoundCache {
                 var7++;
                 var22 = var39[var7];
                 if ((var22 >> 8 != 4 ||
-                  bm.field_c != 0 ||
+                  FieldValidationStatus.field_c != 0 ||
                   MissionSelectionAndResourceAccess.field_c != 2 ||
                   StatefulWidgetRenderer.field_t == 14) && (-1 == var39[var7] ||
                   !(0 >= DisplayMode.field_b[var22].field_a)) && (!LockdownMissionScript.field_d ||
@@ -520,24 +520,24 @@ final class SoundCache {
                 stackIn_140_0 = 1;
               }
               var21Lifetime2 = stackIn_140_0;
-              if (bm.field_c == 0 &&
+              if (FieldValidationStatus.field_c == 0 &&
                 MissionSelectionAndResourceAccess.field_c == 0 &&
                 ClientLookupTables.field_d == WeightedObjectCache.field_i) {
                 var21Lifetime2 = 0;
               }
-              if (0 == bm.field_c &&
+              if (0 == FieldValidationStatus.field_c &&
                 1 == MissionSelectionAndResourceAccess.field_c &&
                 WeightedObjectCache.field_i == ClientLookupTables.field_d) {
                 var21Lifetime2 = 0;
               }
-              if (bm.field_c == 0 &&
+              if (FieldValidationStatus.field_c == 0 &&
                 8 == MissionSelectionAndResourceAccess.field_c &&
                 3 == StatefulWidgetRenderer.field_t &&
                 TextLineMetrics.field_a) {
                 var21Lifetime2 = 0;
               }
               if (var21Lifetime2 != 0) {
-                LabeledWidgetContainer.field_P.a((byte) -46);
+                LabeledWidgetContainer.field_P.drawWaypoint((byte) -46);
                 decompiledFrameRemainder0 = false;
               }
               else {

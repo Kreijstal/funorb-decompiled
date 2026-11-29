@@ -193,7 +193,7 @@ class UiWidget extends IntrusiveNode {
           UiWidget.d((byte) 54);
           return param2;
         }
-        if (this.pointerPressed(ec.field_a, param3, param0, rc.field_b, (byte) 110, this, LogoMesh.field_o)) {
+        if (this.pointerPressed(HudTextAndScoreLookupSupport.field_a, param3, param0, rc.field_b, (byte) 110, this, LogoMesh.field_o)) {
           param2 = false;
           if (var7 == 0) {
             if (EditableTextField.field_L != 0) {
@@ -314,7 +314,7 @@ class UiWidget extends IntrusiveNode {
         var6 = 55 % ((87 - param2) / 35);
         var5 = EmailAvailabilityRequest.getVisibleTooltipText((byte) 72);
         if (var5 != null) {
-          GamePacketDiagnostics.field_e.drawTooltip(qh.field_q, var5, l.field_d, 94);
+          GamePacketDiagnostics.field_e.drawTooltip(MissionMapEditor.field_q, var5, l.field_d, 94);
         }
     }
 

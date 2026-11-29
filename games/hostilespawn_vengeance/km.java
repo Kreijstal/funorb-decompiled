@@ -187,7 +187,7 @@ final class km extends PanelTextWidgetRenderer {
           param4 = param4 & -4;
           MissionSelectionAndResourceAccess.setStrokeClipBounds(-19104, param10, param4, param1, param2, param8, param5);
           var11_int = -m.field_q + ni.field_f;
-          var12 = -PositionalAmbientSoundLoop.field_n + qh.field_e;
+          var12 = -PositionalAmbientSoundLoop.field_n + MissionMapEditor.field_e;
           var13 = var11_int * var11_int + var12 * var12 >> 2;
           if (var13 == 0) {
             return;
@@ -198,7 +198,7 @@ final class km extends PanelTextWidgetRenderer {
           }
           for (var15 = MissionTextPrompt.field_g; var15 < BufferedRandomAccessFile.field_p; var15 += 4) {
             var16 = var15 - PositionalAmbientSoundLoop.field_n;
-            var17 = -qh.field_e + var15;
+            var17 = -MissionMapEditor.field_e + var15;
             var18 = var12 * var16;
             var19 = var16 * var11_int;
             for (var20 = PlanetsideMissionScript.field_m; DefaultTextWidgetRenderer.field_r > var20; var20 += 4) {

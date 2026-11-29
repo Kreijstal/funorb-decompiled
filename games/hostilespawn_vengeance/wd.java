@@ -63,7 +63,7 @@ final class wd {
               AsyncUrlDownload.field_g.field_i = 0;
               PendingScoreSubmission.field_q = param1[tc.field_a];
             }
-            if (!eb.a(13372)) {
+            if (!ClientAwtAndPacketSupport.readPendingGamePacketPayload(13372)) {
               return false;
             }
             if (bl.field_b == 0) {

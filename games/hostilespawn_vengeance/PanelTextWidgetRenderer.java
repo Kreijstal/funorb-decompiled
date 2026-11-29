@@ -88,7 +88,7 @@ class PanelTextWidgetRenderer extends DefaultTextWidgetRenderer {
     public final void paintWidget(int param0, int param1, int param2, UiWidget param3, boolean param4) {
         try {
           if (param4) {
-            DisplayNameSelectionPanel.a(param3.field_x, param3.field_s, param3.field_m + param0, param3.field_v + param1, false);
+            DisplayNameSelectionPanel.drawBeveledPanelOutline(param3.field_x, param3.field_s, param3.field_m + param0, param3.field_v + param1, false);
           }
           super.paintWidget(param0, param1, param2, param3, param4);
         } catch (RuntimeException runtimeException) {

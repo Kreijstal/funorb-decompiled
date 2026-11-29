@@ -58,7 +58,7 @@ final class ml {
           }
           if (param1.charAt(0) == 34) {
             if (param1.charAt(var2_int - 1) != 34) {
-              stackIn_15_0 = we.field_g;
+              stackIn_15_0 = ObjectiveWaypointIndicator.field_g;
               return stackIn_15_0;
             }
             var3 = 0;
@@ -70,7 +70,7 @@ final class ml {
               } else {
                 if (var5 == 34 &&
                   var3 == 0) {
-                  stackIn_28_0 = we.field_g;
+                  stackIn_28_0 = ObjectiveWaypointIndicator.field_g;
                   return stackIn_28_0;
                 }
                 var3 = 0;
@@ -90,13 +90,13 @@ final class ml {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                stackIn_42_0 = we.field_g;
+                stackIn_42_0 = ObjectiveWaypointIndicator.field_g;
                 return stackIn_42_0;
               }
             }
             if (decompiledFrameRemainder0) {
               if (MembershipExpansionPanel.field_A.indexOf(var5Lifetime1) == -1) {
-                stackIn_46_0 = we.field_g;
+                stackIn_46_0 = ObjectiveWaypointIndicator.field_g;
                 return stackIn_46_0;
               }
               var3Lifetime1 = 0;
@@ -299,7 +299,7 @@ final class ml {
             param5.field_z = 4;
             param3.field_i = 14;
             param3.field_e = 1;
-            StartupAudioAndSamplePlayback.playSoundEffect(1, fg.field_b, 0, true);
+            StartupAudioAndSamplePlayback.playSoundEffect(1, SpriteLoadingAndHighscoreSupport.field_b, 0, true);
           }
           param4[param6] = 3;
           param3.field_e = param3.field_e + 1;

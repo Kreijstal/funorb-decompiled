@@ -3,7 +3,7 @@
  */
 final class MissionStatisticsAndMenuDefaults {
     static int[] field_d;
-    static bm field_c;
+    static FieldValidationStatus field_c;
     static String field_a;
     static boolean field_b;
 
@@ -63,6 +63,6 @@ final class MissionStatisticsAndMenuDefaults {
     static {
         field_d = new int[]{0, 3, 33, 2, 14, 11};
         field_a = "Selects your primary weapon, or left-click on the weapon in your HUD.";
-        field_c = new bm();
+        field_c = new FieldValidationStatus();
     }
 }

@@ -86,7 +86,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     }
 
     final void drawWidget(int param0, int param1, byte param2, int param3) {
-        bm var6;
+        FieldValidationStatus var6;
         int var9;
         int var10;
         int var13;
@@ -156,8 +156,8 @@ final class ValidationStatusWidget extends RichTextWidget {
         int var10Lifetime1Lifetime1;
         int var11Lifetime1Lifetime1;
         int var12Lifetime1Lifetime1;
-        bm var6Lifetime1;
-        bm var6Lifetime2;
+        FieldValidationStatus var6Lifetime1;
+        FieldValidationStatus var6Lifetime2;
         var18 = null;
         var22 = null;
         var27 = null;

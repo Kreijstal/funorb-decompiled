@@ -302,7 +302,7 @@ abstract class FrameTimer {
                   if (var5 == 0) {
                     ClientLookupTables.field_e.drawRightAligned(var8_ref_String, 68, var3 + 32, 16772608, 0);
                   } else {
-                    ec.a(7, var3 + 42, false, ValidationStatusWidget.field_Z, 68, var6, var8_ref_String);
+                    HudTextAndScoreLookupSupport.drawRightAlignedFixedAdvanceText(7, var3 + 42, false, ValidationStatusWidget.field_Z, 68, var6, var8_ref_String);
                   }
                   var2 += 24;
                 }

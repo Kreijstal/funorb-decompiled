@@ -70,14 +70,14 @@ final class StandardContentDialog extends ContentTransitionDialog {
           LabeledWidgetContainer.field_H = 0;
           wk.field_h = false;
           TickedSliderWidget.field_N = 0;
-          ec.setAlternateMovementKeysWithIntGuard(-123, SavedRasterState.field_q);
+          HudTextAndScoreLookupSupport.setAlternateMovementKeysWithIntGuard(-123, SavedRasterState.field_q);
           ib.a((byte) -72);
           MissionSelectionAndResourceAccess.field_c = param1;
-          stackIn_5_0 = (bm.field_c == 0) && (9 == MissionSelectionAndResourceAccess.field_c);
+          stackIn_5_0 = (FieldValidationStatus.field_c == 0) && (9 == MissionSelectionAndResourceAccess.field_c);
           boolean decompiledFrameRemainder0 = true;
           LockdownMissionScript.field_d = stackIn_5_0;
           FullscreenNoticeType.field_d = 0;
-          if (bm.field_c == 0 && (3 == MissionSelectionAndResourceAccess.field_c ||
+          if (FieldValidationStatus.field_c == 0 && (3 == MissionSelectionAndResourceAccess.field_c ||
             8 == MissionSelectionAndResourceAccess.field_c ||
             MissionSelectionAndResourceAccess.field_c == 9)) {
             stackIn_12_0 = true;
@@ -87,7 +87,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             stackIn_12_0 = false;
           }
           ResizableModalDialog.field_Z = stackIn_12_0;
-          if (bm.field_c != 0) {
+          if (FieldValidationStatus.field_c != 0) {
             if (hh.field_d == MissionSelectionAndResourceAccess.field_c) {
               VolumeRampingMidiPcmStream.field_Q[0] = true;
               VolumeRampingMidiPcmStream.field_cb[0] = false;
@@ -150,7 +150,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           TormentMissionScript.field_n.setAsRasterTarget((byte) -20);
           r.field_a = 1;
           ProxySocketFactory.field_j = 0;
-          if (bm.field_c == 0 &&
+          if (FieldValidationStatus.field_c == 0 &&
             MissionSelectionAndResourceAccess.field_c == 0) {
             ModalDialog.field_L = 0;
           } else {
@@ -168,7 +168,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           ti.field_f.setCoordinates(-1, 8360, -1);
           AccountSessionSnapshot.field_a = null;
-          AccountSessionSnapshot.field_a = new MissionMap(GridPoint.field_h[bm.field_c][MissionSelectionAndResourceAccess.field_c]);
+          AccountSessionSnapshot.field_a = new MissionMap(GridPoint.field_h[FieldValidationStatus.field_c][MissionSelectionAndResourceAccess.field_c]);
           TextHotspotBounds.a(AccountSessionSnapshot.field_a, true);
           if (0 > ti.field_f.field_e) {
             System.err.println("Map failed to set player position.");
@@ -194,20 +194,20 @@ final class StandardContentDialog extends ContentTransitionDialog {
           TormentMissionScript.field_n.setAsRasterTarget((byte) -111);
           MenuWidget.field_D = 0;
           if (!om.field_b) {
-            if (bm.field_c == 0 &&
+            if (FieldValidationStatus.field_c == 0 &&
               MissionSelectionAndResourceAccess.field_c == 9) {
               MenuWidget.field_D = 7500;
             } else {
-              if (0 == bm.field_c &&
+              if (0 == FieldValidationStatus.field_c &&
                 3 == MissionSelectionAndResourceAccess.field_c) {
                 MenuWidget.field_D = 12000;
               }
             }
           } else {
-            MenuWidget.field_D = 100 * AccountConnectionPhase.field_a[bm.field_c][MissionSelectionAndResourceAccess.field_c] + 1500;
+            MenuWidget.field_D = 100 * AccountConnectionPhase.field_a[FieldValidationStatus.field_c][MissionSelectionAndResourceAccess.field_c] + 1500;
           }
           if (om.field_b &&
-            0 == bm.field_c) {
+            0 == FieldValidationStatus.field_c) {
             if (MissionSelectionAndResourceAccess.field_c == 3) {
               wh.field_b[AccountValidationError.field_a].field_c = 0.0;
               wh.field_b[AccountValidationError.field_a].field_j.setCoordinates(55, 8360, 83);
@@ -234,7 +234,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           AccountSessionSnapshot.field_a.updateLocalLightingAndCollision(-2, 1);
           StatefulWidgetRenderer.field_t = -1;
           FullscreenFocusCanvas.field_d = 0;
-          if (bm.field_c == 0) {
+          if (FieldValidationStatus.field_c == 0) {
             if (MissionSelectionAndResourceAccess.field_c != 3) {
               if (MissionSelectionAndResourceAccess.field_c == 4) {
                 CrossfadingMidiPcmStream.a(1, 1);
@@ -314,7 +314,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           q.field_g = null;
           GameMenuController.field_l = true;
-          if (bm.field_c == 1 &&
+          if (FieldValidationStatus.field_c == 1 &&
             MissionSelectionAndResourceAccess.field_c != -1) {
             var9Lifetime2 = MissionSelectionAndResourceAccess.field_c;
             if (var9Lifetime2 != 0) {
@@ -364,7 +364,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           RichTextLayout.field_s.fadeToDefaultPreset(500, 8000);
           wh.field_f = true;
           if (!om.field_b) {
-            if (VolumeRampingMidiPcmStream.field_ab.a(bm.field_c, -28, MissionSelectionAndResourceAccess.field_c)) {
+            if (VolumeRampingMidiPcmStream.field_ab.a(FieldValidationStatus.field_c, -28, MissionSelectionAndResourceAccess.field_c)) {
               VolumeRampingMidiPcmStream.field_ab.d(64);
             } else {
               VolumeRampingMidiPcmStream.field_ab.c(-32238);

@@ -60,7 +60,7 @@ final class ne extends IntrusiveNode {
         var10 = HostileSpawn.field_I ? 1 : 0;
         try {
           var3_int = param2;
-          var4 = ec.a(bm.field_b, (byte) 19);
+          var4 = HudTextAndScoreLookupSupport.countSetBits(FieldValidationStatus.field_b, (byte) 19);
           var5 = -1;
           var6 = 0;
           var7 = 0;
@@ -74,7 +74,7 @@ final class ne extends IntrusiveNode {
             }
             param2 = param2 - (-4 + var8 * var4 / 2);
             for (var9 = 0; 42 > var9; var9++) {
-              if (StrongReferenceCacheEntry.isPackedBitSet(var9, bm.field_b, false)) {
+              if (StrongReferenceCacheEntry.isPackedBitSet(var9, FieldValidationStatus.field_b, false)) {
                 if (EmailFormatValidator.a(param1, 0, var8, var8, param2)) {
                   var6 = param2;
                   var7 = param1;

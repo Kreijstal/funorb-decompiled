@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class we {
+final class ObjectiveWaypointIndicator {
     private int field_f;
     private int field_c;
     GridPoint field_d;
@@ -17,7 +17,7 @@ final class we {
         }
     }
 
-    final void a(byte param0) {
+    final void drawWaypoint(byte param0) {
         int var21 = 0;
         int var22 = 0;
         int var2;
@@ -67,7 +67,7 @@ final class we {
           Math.abs(var7.field_g) <= 10) {
           var6 = this.field_d.field_g * 24 - var3;
           var5 = -var2 + 24 * this.field_d.field_e;
-          if (bm.field_c == 0) {
+          if (FieldValidationStatus.field_c == 0) {
             if (StatefulWidgetRenderer.field_t == 0) {
               var5 += 24;
             }
@@ -143,7 +143,7 @@ final class we {
         field_h = null;
     }
 
-    we(GridPoint param0) {
+    ObjectiveWaypointIndicator(GridPoint param0) {
         this.field_c = 232;
         this.field_e = 312;
         try {

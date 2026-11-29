@@ -114,7 +114,7 @@ final class HostileRevenantMissionScript extends MissionScript {
           if (0 == (15 & ReflectionCheckRequest.field_u) &&
             null != this.field_d) {
             var4Lifetime1 = 3 & ReflectionCheckRequest.field_u / 16;
-            if (!kc.a((byte) -127, this.field_d[var4Lifetime1])) {
+            if (!ClientContextException.isMarkedTileNearPlayer((byte) -127, this.field_d[var4Lifetime1])) {
               var9 = new WorldEntity(this.field_d[var4Lifetime1], 18, MissionSelectionAndResourceAccess.field_c);
               var5_ref_oj = var9;
               var5_ref_oj.field_M = 0;
@@ -363,7 +363,7 @@ final class HostileRevenantMissionScript extends MissionScript {
           this.field_j = new GridPoint(var10[20], var10[21]);
         }
         if (22 < var10.length) {
-          this.field_u = new MissionTextPrompt(qh.field_c, 24 * var10[22], 24 * var10[23]);
+          this.field_u = new MissionTextPrompt(MissionMapEditor.field_c, 24 * var10[22], 24 * var10[23]);
         }
         if (!om.field_b) {
           var6 = 0;

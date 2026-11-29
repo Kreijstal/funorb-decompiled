@@ -9,7 +9,7 @@ final class TormentMissionScript extends MissionScript {
     static String field_j;
     private GridPoint field_i;
     static AwtRasterBuffer field_n;
-    private we[] field_f;
+    private ObjectiveWaypointIndicator[] field_f;
     static RgbSprite field_g;
     static boolean field_e;
     private MissionTextPrompt field_k;
@@ -55,11 +55,11 @@ final class TormentMissionScript extends MissionScript {
 
     final boolean drawMarkersAndAllowDefaultOverlay(int param0) {
         int var4 = 0;
-        we[] var2;
+        ObjectiveWaypointIndicator[] var2;
         int var3;
-        we var5;
+        ObjectiveWaypointIndicator var5;
         int var6;
-        we[] var7;
+        ObjectiveWaypointIndicator[] var7;
         var6 = HostileSpawn.field_I ? 1 : 0;
         var3 = 118 % ((38 - param0) / 53);
         var7 = this.field_f;
@@ -67,7 +67,7 @@ final class TormentMissionScript extends MissionScript {
         for (var4 = 0; var4 < var7.length; var4++) {
           var5 = var7[var4];
           if (var5.field_d.field_e >= 0) {
-            var5.a((byte) -46);
+            var5.drawWaypoint((byte) -46);
           }
         }
         return false;
@@ -85,9 +85,9 @@ final class TormentMissionScript extends MissionScript {
         this.field_h[0] = new GridPoint(var7[10], var7[11]);
         this.field_h[1] = new GridPoint(var7[12], var7[13]);
         for (var3 = param0; var3 < this.field_f.length; var3++) {
-          this.field_f[var3] = new we(this.field_h[var3]);
+          this.field_f[var3] = new ObjectiveWaypointIndicator(this.field_h[var3]);
         }
-        this.field_d = new MissionTextPrompt(we.field_h, 0, 0, 140);
+        this.field_d = new MissionTextPrompt(ObjectiveWaypointIndicator.field_h, 0, 0, 140);
         this.field_d.field_l = (this.field_i.field_e + 4) * 24;
         this.field_d.field_d = (this.field_i.field_g - 1) * 24;
         this.field_k = new MissionTextPrompt(AudioPresetFader.field_f, this.field_m.field_e * 24, (this.field_m.field_g + 2) * 24);
@@ -178,7 +178,7 @@ final class TormentMissionScript extends MissionScript {
 
     public TormentMissionScript() {
         this.field_h = new GridPoint[2];
-        this.field_f = new we[2];
+        this.field_f = new ObjectiveWaypointIndicator[2];
     }
 
     static {

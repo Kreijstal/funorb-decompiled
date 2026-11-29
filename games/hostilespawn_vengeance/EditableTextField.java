@@ -280,7 +280,7 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static boolean c(boolean param0) {
+    final static boolean canProcessAccountUi(boolean param0) {
         String var2;
         boolean stackIn_7_0 = false;
         if (param0) {
@@ -419,7 +419,7 @@ class EditableTextField extends InteractiveWidget {
         if (param1 < 92) {
           this.field_G = false;
         }
-        if (!qh.field_m[81]) {
+        if (!MissionMapEditor.field_m[81]) {
           this.field_K = this.field_J;
         }
     }
@@ -486,7 +486,7 @@ class EditableTextField extends InteractiveWidget {
                 if (param2 != 96) {
                   if (97 == param2) {
                     if (this.field_J < this.field_n.length()) {
-                      if (!qh.field_m[82]) {
+                      if (!MissionMapEditor.field_m[82]) {
                         stackIn_71_1 = this.field_J + 1;
                       } else {
                         stackIn_71_1 = this.findNextWordBoundary(true);
@@ -507,17 +507,17 @@ class EditableTextField extends InteractiveWidget {
                       this.submitText(-1);
                       return true;
                     }
-                    if (qh.field_m[82] &&
+                    if (MissionMapEditor.field_m[82] &&
                       param2 == 65) {
                       this.cutSelection((byte) 93);
                       return true;
                     }
-                    if (qh.field_m[82] &&
+                    if (MissionMapEditor.field_m[82] &&
                       param2 == 66) {
                       this.copySelection(-6200);
                       return true;
                     }
-                    if (qh.field_m[82] &&
+                    if (MissionMapEditor.field_m[82] &&
                       67 == param2) {
                       this.pasteClipboardText(param0 - 158);
                       return true;
@@ -525,7 +525,7 @@ class EditableTextField extends InteractiveWidget {
                   }
                 } else {
                   if (this.field_J > 0) {
-                    if (!qh.field_m[82]) {
+                    if (!MissionMapEditor.field_m[82]) {
                       stackIn_43_1 = this.field_J - 1;
                     } else {
                       stackIn_43_1 = this.findPreviousWordBoundary(10747);

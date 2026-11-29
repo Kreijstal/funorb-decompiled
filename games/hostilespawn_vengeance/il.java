@@ -23,7 +23,7 @@ final class il {
         field_b = null;
     }
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAsciiLetter(char param0, byte param1) {
         int var2 = -24 / ((param1 + 7) / 40);
         if (param0 >= 65) {
           if (90 >= param0) {

@@ -86,14 +86,14 @@ final class MembershipExpansionPanel {
           if (LogoMesh.field_o != 0 &&
             257 < rc.field_b &&
             rc.field_b < 290) {
-            if (ec.field_a > 9 &&
-              82 > ec.field_a) {
+            if (HudTextAndScoreLookupSupport.field_a > 9 &&
+              82 > HudTextAndScoreLookupSupport.field_a) {
               this.field_f = q.field_h;
               var4 = 1;
               this.field_j = false;
             }
-            if (558 < ec.field_a &&
-              ec.field_a < 631) {
+            if (558 < HudTextAndScoreLookupSupport.field_a &&
+              HudTextAndScoreLookupSupport.field_a < 631) {
               var4 = 1;
               this.field_f = q.field_h;
               this.field_j = true;
@@ -116,7 +116,7 @@ final class MembershipExpansionPanel {
         if (!param1) {
           return 0;
         }
-        this.field_u.updatePointerSelection((byte) -127, this.findButtonAtPoint(j.field_c, CachedArchiveSource.field_m, -1300), this.findButtonAtPoint(ec.field_a, rc.field_b, -1300));
+        this.field_u.updatePointerSelection((byte) -127, this.findButtonAtPoint(j.field_c, CachedArchiveSource.field_m, -1300), this.findButtonAtPoint(HudTextAndScoreLookupSupport.field_a, rc.field_b, -1300));
         var4Lifetime1 = 0;
         if (this.field_u.isActivationRequested(0)) {
           if (0 == this.field_u.field_f) {
@@ -399,7 +399,7 @@ final class MembershipExpansionPanel {
           var7 = param3.getParameter("currency");
           if (var7 != null &&
             TextInputField.isDecimalInteger((byte) 90, (CharSequence) ((Object) var7))) {
-            this.field_t = TextFieldValidator.a(87, (CharSequence) ((Object) var7));
+            this.field_t = TextFieldValidator.parseDecimalInteger(87, (CharSequence) ((Object) var7));
           } else {
             this.field_t = 2;
           }
@@ -475,14 +475,14 @@ final class MembershipExpansionPanel {
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 622, 47, 4540749, 65793);
           var2 = 16448250;
           var3 = 10068666;
-          var11 = AccountCreationResultPanel.a(true, var2, var3);
+          var11 = AccountCreationResultPanel.buildColorRamp(true, var2, var3);
           var10 = var11;
           var9 = var10;
           this.drawVerticalGradientText(0, var11, 0, this.field_n, 1, 47, ra.field_e, 622);
           RasterAndMixerState.popRasterState(false);
           this.field_e = new RgbSprite(475, 24);
-          this.drawScaledGradientText(-4, 24, var9, ra.field_e, 0, eb.field_f, 0.75f, 0, this.field_e, 475);
-          var8 = AccountCreationResultPanel.a(true, 526344, 526344);
+          this.drawScaledGradientText(-4, 24, var9, ra.field_e, 0, ClientAwtAndPacketSupport.field_f, 0.75f, 0, this.field_e, 475);
+          var8 = AccountCreationResultPanel.buildColorRamp(true, 526344, 526344);
           var5 = new RgbSprite(121, 122);
           RasterAndKeyboardOperations.pushSpriteRaster(var5, -121);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, var5.field_z, var5.field_A / 2, 16180917, 16306250);
@@ -544,8 +544,8 @@ final class MembershipExpansionPanel {
           CursorNodeHashTable.field_b = MouseInput.a("members_expansion_screen", param0 + 181, "arrow", jk.field_c);
           AudioChannelLevels.field_e = ArchiveIndex.a("arialish12", cl.field_i, 84, jk.field_c, "");
           ra.field_e = ScrollableMenuPane.loadNamedColorBitmapFont(jk.field_c, 126, "", cl.field_i, "pump32");
-          FullscreenFocusCanvas.field_j = fg.a("members_expansion_screen", "benefit_orbs", jk.field_c, false);
-          DropTargetWidgetContainer.field_D = fg.a("members_expansion_screen", "button_text", jk.field_c, false);
+          FullscreenFocusCanvas.field_j = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("members_expansion_screen", "benefit_orbs", jk.field_c, false);
+          DropTargetWidgetContainer.field_D = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("members_expansion_screen", "button_text", jk.field_c, false);
           InvasionMissionScript.field_h = DelayedPacket.loadNamedRgbSprites(jk.field_c, param0 ^ -49, "members_expansion_screen", "button_highlights");
           cl.field_i = null;
           jk.field_c = null;

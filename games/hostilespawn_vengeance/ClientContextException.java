@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kc extends RuntimeException {
+final class ClientContextException extends RuntimeException {
     static String field_e;
     static String field_b;
     static RgbSprite field_d;
@@ -46,7 +46,7 @@ final class kc extends RuntimeException {
         return true;
     }
 
-    final static boolean a(byte param0, GridPoint param1) {
+    final static boolean isMarkedTileNearPlayer(byte param0, GridPoint param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -73,12 +73,12 @@ final class kc extends RuntimeException {
         }
     }
 
-    kc(Throwable param0, String param1) {
+    ClientContextException(Throwable param0, String param1) {
         this.field_g = param0;
         this.field_a = param1;
     }
 
-    final static boolean a(String param0, boolean param1, String param2) {
+    final static boolean containsTextOrReverse(String param0, boolean param1, String param2) {
         String var3 = null;
         boolean stackIn_14_0 = false;
         RuntimeException stackIn_17_0 = null;

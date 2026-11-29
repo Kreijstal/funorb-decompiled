@@ -36,7 +36,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
     final void drawWidget(int param0, int param1, byte param2, int param3) {
         int var5;
         int var6;
-        bm var8;
+        FieldValidationStatus var8;
         int var9;
         int var10;
         int var11;
@@ -267,8 +267,8 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (0 < ValidationStatusWidget.field_Q) {
             ValidationStatusWidget.field_Q = ValidationStatusWidget.field_Q - 1;
           }
-          if (0 < qh.field_u) {
-            qh.field_u = qh.field_u - 1;
+          if (0 < MissionMapEditor.field_u) {
+            MissionMapEditor.field_u = MissionMapEditor.field_u - 1;
           }
           if (NanoFrameTimer.field_f > 0) {
             NanoFrameTimer.field_f = NanoFrameTimer.field_f - 1;
@@ -303,7 +303,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (var1_floatLifetime5 != ContactListEntry.field_Jb) {
             CrossfadingMidiPcmStream.field_v.setDryGain(PcmOutputWorker.moveFloatTowardTarget((byte) -56, ContactListEntry.field_Jb, var1_floatLifetime5, 0.009999999776482582f));
           }
-          eb.field_e.setRootStream(CrossfadingMidiPcmStream.field_v);
+          ClientAwtAndPacketSupport.field_e.setRootStream(CrossfadingMidiPcmStream.field_v);
           ik.field_b = false;
           var2 = AccountSessionSnapshot.field_a.field_d;
           var3 = AccountSessionSnapshot.field_a.field_a;
@@ -449,7 +449,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               if (FullscreenNoticeType.field_d == 1) {
                 var18Lifetime1 = 0;
                 var19Lifetime1 = 1;
-                if (bm.field_c != 0) {
+                if (FieldValidationStatus.field_c != 0) {
                   if (4 >= MissionSelectionAndResourceAccess.field_c) {
                     var18Lifetime1 = 1;
                   }
@@ -558,7 +558,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             if (stackIn_205_0 >= stackIn_205_1 &&
               8 > var17Lifetime1) {
               stackIn_185_0 = -127;
-              if (qh.field_m[82]) {
+              if (MissionMapEditor.field_m[82]) {
                 stackIn_186_1 = 1;
               } else {
                 stackIn_186_1 = 0;
@@ -578,7 +578,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               return;
             }
             if (InfestStationMissionScript.field_e == 84 &&
-              qh.field_m[86] &&
+              MissionMapEditor.field_m[86] &&
               !StandardContentDialog.p(3) &&
               ResizableModalDialog.field_S > 0) {
               LabeledWidgetContainer.a(false, (byte) -107);
@@ -586,7 +586,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             if (InfestStationMissionScript.field_e == 80) {
               stackIn_201_0 = -123;
               stackIn_202_1 = !(SavedRasterState.field_q);
-              ec.setAlternateMovementKeysWithIntGuard(stackIn_201_0, stackIn_202_1);
+              HudTextAndScoreLookupSupport.setAlternateMovementKeysWithIntGuard(stackIn_201_0, stackIn_202_1);
             }
           }
           stackIn_205_0Lifetime1 = ~FullscreenNoticeType.field_c;
@@ -689,7 +689,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
               }
               if (NameSuggestionsPanel.field_I == 2) {
-                ScoreLookupAndRoutefindingState.a(bm.field_c, 0, MissionSelectionAndResourceAccess.field_c);
+                ScoreLookupAndRoutefindingState.a(FieldValidationStatus.field_c, 0, MissionSelectionAndResourceAccess.field_c);
                 MenuWidget.field_D = 0;
                 StandardContentDialog.a((byte) 127, MissionSelectionAndResourceAccess.field_c + 1);
                 AccountNameAvailabilityValidator.b(false, (byte) -97);
@@ -697,9 +697,9 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 return;
               }
               if (NameSuggestionsPanel.field_I == 3) {
-                ScoreLookupAndRoutefindingState.a(bm.field_c, 0, 9);
+                ScoreLookupAndRoutefindingState.a(FieldValidationStatus.field_c, 0, 9);
                 LogoMeshMaterial.field_f[26] = FullscreenNoticeType.field_e;
-                if (1 == bm.field_c &&
+                if (1 == FieldValidationStatus.field_c &&
                   MissionSelectionAndResourceAccess.field_c > 9) {
                   MissionSelectionAndResourceAccess.field_c = 0;
                   FullscreenNoticeType.field_d = 50;
@@ -709,7 +709,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                   ArchiveProvider.field_e = 0;
                   return;
                 }
-                if (bm.field_c == 0 &&
+                if (FieldValidationStatus.field_c == 0 &&
                   MissionSelectionAndResourceAccess.field_c <= 2) {
                   FullscreenNoticeType.field_d = 50;
                   MenuWidget.field_D = 0;

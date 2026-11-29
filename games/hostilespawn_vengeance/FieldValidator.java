@@ -4,7 +4,7 @@
 interface FieldValidator {
     public abstract boolean hasMissingInput(byte param0);
 
-    public abstract bm getValidationStatus(int param0);
+    public abstract FieldValidationStatus getValidationStatus(int param0);
 
     public abstract void recordInputChange(boolean param0);
 

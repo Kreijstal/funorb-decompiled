@@ -223,7 +223,7 @@ final class TileLightingAndSpriteDecoding {
                 if (!var13[var7_int] &&
                   MissionSelectionAndResourceAccess.field_c >= 0 &&
                   MissionSelectionAndResourceAccess.field_c <= 2 &&
-                  bm.field_c == 0) {
+                  FieldValidationStatus.field_c == 0) {
                   if ((MissionSelectionAndResourceAccess.field_c != 2 ||
                     var35[var7_int] == 0) &&
                     (var12[-1 + var7_int] == 0 &&

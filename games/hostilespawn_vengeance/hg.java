@@ -134,7 +134,7 @@ final class hg {
             hg.clearStaticReferences(-79);
           }
           var13 = TextHotspotBounds.field_m[0];
-          var3 = AccountServiceResult.a(param1, 1, var13);
+          var3 = AccountServiceResult.squaredWorldDistance(param1, 1, var13);
           if (var3 > 16.0) {
             return;
           }

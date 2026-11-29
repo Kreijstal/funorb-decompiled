@@ -91,7 +91,7 @@ abstract class ByteStorage {
                         if (ContentTransitionDialog.field_ib.length <= var11) {
                           var11 = -1 + ContentTransitionDialog.field_ib.length;
                         }
-                        if (bm.field_c != 1) {
+                        if (FieldValidationStatus.field_c != 1) {
                           ContentTransitionDialog.field_ib[var11].drawAdditive(var2 - ContentTransitionDialog.field_ib[var11].field_z / 2, -(ContentTransitionDialog.field_ib[var11].field_A / 2) + var3, 128);
                           break regionExit1;
                         }

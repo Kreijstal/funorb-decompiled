@@ -175,7 +175,7 @@ final class MidiNoteMask extends IntrusiveNode {
           vg.field_e = new MissionTextPrompt[]{};
         }
         if (MissionSelectionAndResourceAccess.field_c == 0 &&
-          bm.field_c == 0) {
+          FieldValidationStatus.field_c == 0) {
           if (vg.field_e.length > 0 &&
             AsyncUrlDownload.field_h == vg.field_e[0].field_k) {
             return;
@@ -219,7 +219,7 @@ final class MidiNoteMask extends IntrusiveNode {
           var1++;
           vg.field_e[incrementValue$11] = new MissionTextPrompt(cl.field_k, 2210, 850, 160, 14, true);
           vg.field_e[-1 + var1].field_h = Math.max(vg.field_e[var1 - 1].field_h, vg.field_e[var1 - 2].field_h);
-        } else if (0 == bm.field_c &&
+        } else if (0 == FieldValidationStatus.field_c &&
           MissionSelectionAndResourceAccess.field_c == 1) {
           if (vg.field_e.length > 0 &&
             DirectByteStorage.field_l == vg.field_e[0].field_k) {
@@ -228,7 +228,7 @@ final class MidiNoteMask extends IntrusiveNode {
           vg.field_e = new MissionTextPrompt[2];
           vg.field_e[0] = new MissionTextPrompt(DirectByteStorage.field_l, 600, 650, 200, true);
           vg.field_e[1] = new MissionTextPrompt(PcmResampler.field_d, 480, 650, 200, true);
-        } else if (0 == bm.field_c &&
+        } else if (0 == FieldValidationStatus.field_c &&
           MissionSelectionAndResourceAccess.field_c == 3) {
           if (vg.field_e.length > 0 &&
             DirectByteStorage.field_l == vg.field_e[0].field_k) {

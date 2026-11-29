@@ -98,7 +98,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, boolean param4) {
+    final static void drawBeveledPanelOutline(int param0, int param1, int param2, int param3, boolean param4) {
         int var7 = 0;
         int var5_int = 0;
         int var6 = 0;
@@ -182,7 +182,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                 if (AccountNameAvailabilityValidator.field_s == 17) {
                   ti.a(251, (byte) -126, 4);
                 }
-                RasterAndMixerState.field_c.playSample(fg.field_b[18], 100, EncodedNameCredentials.field_i);
+                RasterAndMixerState.field_c.playSample(SpriteLoadingAndHighscoreSupport.field_b[18], 100, EncodedNameCredentials.field_i);
               }
             }
           }
@@ -212,7 +212,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     private final boolean isFieldValid(FieldValidatorProvider param0, byte param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        bm var4 = null;
+        FieldValidationStatus var4 = null;
         boolean stackIn_9_0 = false;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;

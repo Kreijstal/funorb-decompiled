@@ -19,7 +19,7 @@ final class ea {
         field_e = null;
     }
 
-    final static void a(java.awt.Canvas param0, int param1) {
+    final static void attachCanvasInputListeners(java.awt.Canvas param0, int param1) {
         RuntimeException var2 = null;
         java.awt.Canvas var3 = null;
         RuntimeException stackIn_7_0 = null;
@@ -36,7 +36,7 @@ final class ea {
             return;
           }
           var3 = (java.awt.Canvas) null;
-          ea.a((java.awt.Canvas) null, 44);
+          ea.attachCanvasInputListeners((java.awt.Canvas) null, 44);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -66,7 +66,7 @@ final class ea {
         }
     }
 
-    final static void a(PendingScoreSubmission param0, int param1, int param2) {
+    final static void writeHighscoreSubmission(PendingScoreSubmission param0, int param1, int param2) {
         CipherPacketBuffer var7 = null;
         CipherPacketBuffer var8 = null;
         int var4 = 0;

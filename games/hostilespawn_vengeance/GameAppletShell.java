@@ -161,8 +161,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             field_c = (String) null;
           }
           var2_long = hn.correctedCurrentTimeMillis((byte) 80);
-          var4 = bm.field_d[VerticalScrollbar.field_Lb];
-          bm.field_d[VerticalScrollbar.field_Lb] = var2_long;
+          var4 = FieldValidationStatus.field_d[VerticalScrollbar.field_Lb];
+          FieldValidationStatus.field_d[VerticalScrollbar.field_Lb] = var2_long;
           VerticalScrollbar.field_Lb = 1 + VerticalScrollbar.field_Lb & 31;
           if (var4 != 0L &&
             var4 < var2_long) {
@@ -210,7 +210,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             SectorCacheStore.field_d = IntHashTable.field_e;
             IntHashTable.field_e = param0;
             LogoMesh.field_o = StartupLogoAndProgressDisplay.field_d;
-            ec.field_a = rf.field_o;
+            HudTextAndScoreLookupSupport.field_a = rf.field_o;
             rc.field_b = LockdownMissionScript.field_l;
             StartupLogoAndProgressDisplay.field_d = 0;
             ProxySocketFactory.field_m = cg.field_d;
@@ -708,7 +708,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var2.length() > var3) {
-                      stackIn_68_0 = qh.isAsciiDigit(var2.charAt(var3), -49);
+                      stackIn_68_0 = MissionMapEditor.isAsciiDigit(var2.charAt(var3), -49);
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -722,7 +722,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (TextInputField.isDecimalInteger((byte) 126, (CharSequence) ((Object) var4)) &&
-                        !(TextFieldValidator.a(109, (CharSequence) ((Object) var4)) >= 10)) {
+                        !(TextFieldValidator.parseDecimalInteger(109, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage(3904, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
                       }
@@ -801,7 +801,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   do {
                     if (!(var3 < ve.field_a)) {
                       this.renderAppletFrame(-114);
-                      eb.postAwtWakeupEvent(GamePacketDiagnostics.field_b, 1001, field_h);
+                      ClientAwtAndPacketSupport.postAwtWakeupEvent(GamePacketDiagnostics.field_b, 1001, field_h);
                       break;
                     }
                     this.processClientTick(true);

@@ -57,7 +57,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_19_0 = l.field_b;
             return stackIn_19_0;
           }
-          if (kc.a(var6, true, var7)) {
+          if (ClientContextException.containsTextOrReverse(var6, true, var7)) {
             stackIn_23_0 = MeshFaceBucketsAndSoundEffects.field_e;
             return stackIn_23_0;
           }
@@ -214,15 +214,15 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final bm getValidationStatus(String param0, byte param1) {
+    final FieldValidationStatus getValidationStatus(String param0, byte param1) {
         String var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
         int var5 = 0;
-        bm stackIn_2_0 = null;
-        bm stackIn_5_0 = null;
-        bm stackIn_8_0 = null;
-        bm stackIn_10_0 = null;
+        FieldValidationStatus stackIn_2_0 = null;
+        FieldValidationStatus stackIn_5_0 = null;
+        FieldValidationStatus stackIn_8_0 = null;
+        FieldValidationStatus stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;

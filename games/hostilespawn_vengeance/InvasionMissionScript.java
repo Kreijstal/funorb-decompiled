@@ -14,8 +14,8 @@ final class InvasionMissionScript extends MissionScript {
     static String field_u;
     private GridPoint[] field_k;
     static int field_s;
-    private we[] field_d;
-    private we[] field_q;
+    private ObjectiveWaypointIndicator[] field_d;
+    private ObjectiveWaypointIndicator[] field_q;
     private MissionTextPrompt field_r;
     private int field_n;
     private boolean[] field_t;
@@ -35,7 +35,7 @@ final class InvasionMissionScript extends MissionScript {
         if (var3 == 15) {
           for (var3 = 0; var3 < this.field_x.length; var3++) {
             if (null != this.field_x[var3]) {
-              this.field_d[var3].a((byte) -46);
+              this.field_d[var3].drawWaypoint((byte) -46);
             }
           }
           return false;
@@ -45,7 +45,7 @@ final class InvasionMissionScript extends MissionScript {
         }
         for (var3Lifetime1 = 0; this.field_k.length > var3Lifetime1; var3Lifetime1++) {
           if (!this.field_t[var3Lifetime1]) {
-            this.field_q[var3Lifetime1].a((byte) -46);
+            this.field_q[var3Lifetime1].drawWaypoint((byte) -46);
           }
         }
         return false;
@@ -386,7 +386,7 @@ final class InvasionMissionScript extends MissionScript {
           if (wh.field_b[var4].field_i == 2 &&
             wh.field_b[var4].field_h == 3) {
             this.field_x[var3] = new GridPoint(wh.field_b[var4].field_j);
-            this.field_d[var3] = new we(this.field_x[var3]);
+            this.field_d[var3] = new ObjectiveWaypointIndicator(this.field_x[var3]);
             var3++;
           }
         }
@@ -396,7 +396,7 @@ final class InvasionMissionScript extends MissionScript {
           var6Lifetime2 = var2;
           if (var4Lifetime1 < 3) {
             this.field_k[var4Lifetime1] = new GridPoint(var6Lifetime2[10 + 2 * var4Lifetime1], var6Lifetime2[2 * (5 + var4Lifetime1) + 1]);
-            this.field_q[var4Lifetime1] = new we(this.field_k[var4Lifetime1]);
+            this.field_q[var4Lifetime1] = new ObjectiveWaypointIndicator(this.field_k[var4Lifetime1]);
             var4Lifetime1++;
             continue;
           }
@@ -416,8 +416,8 @@ final class InvasionMissionScript extends MissionScript {
     public InvasionMissionScript() {
         this.field_x = new GridPoint[4];
         this.field_k = new GridPoint[3];
-        this.field_d = new we[this.field_x.length];
-        this.field_q = new we[this.field_k.length];
+        this.field_d = new ObjectiveWaypointIndicator[this.field_x.length];
+        this.field_q = new ObjectiveWaypointIndicator[this.field_k.length];
         this.field_t = new boolean[3];
     }
 

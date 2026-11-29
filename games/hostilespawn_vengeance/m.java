@@ -4,7 +4,7 @@
 import java.io.*;
 
 final class m extends IntrusiveNode {
-    static bm field_n;
+    static FieldValidationStatus field_n;
     static String field_j;
     static String field_r;
     static String field_k;
@@ -115,7 +115,7 @@ final class m extends IntrusiveNode {
         field_r = "<col=ffffff>Plasma<nbsp>cannon</col><br>The plasma cannon is the pinnacle of military technology. The plasma ball that this weapon fires explodes in a short-ranged ß-ray blast that can boil targets even through walls.";
         field_k = "Aha! A magnetically accelerated projectile weapon or \"railgun\".";
         field_j = "It's quiet<nbsp>... too quiet. That must mean it's completely safe.";
-        field_n = new bm();
+        field_n = new FieldValidationStatus();
         field_m = new String[]{"All scores", "My scores", "Best each"};
         field_h = 50;
         field_p = "Well these rockets would be useful if I had a rocket launcher.";

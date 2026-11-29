@@ -47,7 +47,7 @@ final class AccountServiceResult {
         }
     }
 
-    final static double a(WorldObject param0, int param1, WorldObject param2) {
+    final static double squaredWorldDistance(WorldObject param0, int param1, WorldObject param2) {
         double var3_double = 0.0;
         RuntimeException var3 = null;
         double var5 = 0.0;

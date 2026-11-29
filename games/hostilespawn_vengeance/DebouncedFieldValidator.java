@@ -33,12 +33,12 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         return false;
     }
 
-    public final bm getValidationStatus(int param0) {
+    public final FieldValidationStatus getValidationStatus(int param0) {
         if (param0 >= -58) {
-          return (bm) null;
+          return (FieldValidationStatus) null;
         }
         if (this.hasMissingInput((byte) 73)) {
-          return bm.field_g;
+          return FieldValidationStatus.field_g;
         }
         if (hn.correctedCurrentTimeMillis((byte) 80) >= (350L + this.field_c)) {
           return this.evaluateValidationStatus(11269);
@@ -84,7 +84,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         field_h = null;
     }
 
-    abstract bm evaluateValidationStatus(int param0);
+    abstract FieldValidationStatus evaluateValidationStatus(int param0);
 
     static {
         field_e = "By clicking Create, you agree to the <%0><hotspot=0>Terms of Use</hotspot><%1> and <%0><hotspot=1>Privacy Policy</hotspot><%1>.";

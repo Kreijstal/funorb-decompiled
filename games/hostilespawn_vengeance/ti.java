@@ -58,14 +58,14 @@ final class ti implements WidgetRenderer {
         int[] var3 = var6;
         int var4 = param2;
         var6[var4 >> 5] = AccountValidationError.bitwiseOr(var6[var4 >> 5], 1 << PcmOutputWorker.bitwiseAnd(31, var4));
-        int[] var7 = bm.field_b;
+        int[] var7 = FieldValidationStatus.field_b;
         var3 = var7;
         var4 = param2;
         var7[var4 >> 5] = AccountValidationError.bitwiseOr(var7[var4 >> 5], 1 << PcmOutputWorker.bitwiseAnd(var4, 31));
         int var5 = 20 / ((-70 - param1) / 40);
         QuickChatPhraseArchive.field_i.addLast(new AchievementNotification(param2), 90);
         if (!StandardContentDialog.p(3)) {
-          ec.a(FrameTimer.field_b, fa.field_a, true, 4, NanoFrameTimer.field_m, param0, q.field_n, param2);
+          HudTextAndScoreLookupSupport.queueScoreLookup(FrameTimer.field_b, fa.field_a, true, 4, NanoFrameTimer.field_m, param0, q.field_n, param2);
           ArchiveSourceManager.field_j = wk.a(4, -2178);
           return;
         }

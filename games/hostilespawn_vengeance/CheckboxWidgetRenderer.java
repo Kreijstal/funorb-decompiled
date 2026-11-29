@@ -42,7 +42,7 @@ final class CheckboxWidgetRenderer implements WidgetRenderer {
           }
           var6_int = param3.field_v + param1;
           var7 = param0 + param3.field_m;
-          DisplayNameSelectionPanel.a(param3.field_x, param3.field_s, var7, var6_int, false);
+          DisplayNameSelectionPanel.drawBeveledPanelOutline(param3.field_x, param3.field_s, var7, var6_int, false);
           var8 = MenuWidgetNode.field_u[1];
           if (param3 instanceof InteractiveWidget &&
             ((InteractiveWidget) (param3)).field_A) {

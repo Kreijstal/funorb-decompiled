@@ -10,7 +10,7 @@ final class IntHashTable {
 
     final static boolean a(byte param0) {
         int var1 = -58 % ((param0 - 55) / 62);
-        return ArchiveProvider.a(bm.field_b, 0);
+        return ArchiveProvider.a(FieldValidationStatus.field_b, 0);
     }
 
     final static boolean a(byte param0, char param1) {
@@ -84,7 +84,7 @@ final class IntHashTable {
             for (var6_int = 1; var4 > var6_int; var6_int++) {
               ValidationStatusWidget.field_M[var6_int] = var14.readString(32);
             }
-            qh.a(var4, var5, param0 + 95);
+            MissionMapEditor.prepareLeaderboardScratch(var4, var5, param0 + 95);
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
               EntityMovementAndScoreRequests.readPackedPlayerStatistics(var14, (byte) -12);
               if (var6_intLifetime1 != 0) {

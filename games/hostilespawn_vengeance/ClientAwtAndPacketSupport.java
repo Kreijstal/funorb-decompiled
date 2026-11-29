@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eb {
+final class ClientAwtAndPacketSupport {
     static RgbSprite field_b;
     static AsyncUrlDownload field_c;
     static String field_d;
@@ -66,7 +66,7 @@ final class eb {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearClientStatics(int param0) {
         field_f = null;
         field_b = null;
         if (param0 > 53) {
@@ -75,13 +75,13 @@ final class eb {
           field_e = null;
           return;
         }
-        eb.a(88);
+        ClientAwtAndPacketSupport.readPendingGamePacketPayload(88);
         field_d = null;
         field_c = null;
         field_e = null;
     }
 
-    final static boolean a(int param0) {
+    final static boolean readPendingGamePacketPayload(int param0) {
         if (param0 != 13372) {
           field_c = (AsyncUrlDownload) null;
           if (-1 == PendingScoreSubmission.field_q) {

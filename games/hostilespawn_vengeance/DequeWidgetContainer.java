@@ -403,7 +403,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (80 != var6) {
             return false;
           }
-          if (qh.field_m[81]) {
+          if (MissionMapEditor.field_m[81]) {
             stackIn_27_0 = this.focusPreviousChild(param1, (byte) -53);
           } else {
             stackIn_27_0 = this.focusNextChild((byte) 121, param1);

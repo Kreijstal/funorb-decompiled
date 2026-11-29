@@ -150,13 +150,13 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           GameCanvas.field_e = var18.readUnsignedShort(8);
           var3 = 1 + (255 & var18.readUnsignedByte(32270));
           for (var4 = 0; AsyncUrlDownload.field_c > var4; var4++) {
-            ScrollableMenuPane.field_Jb[var4] = var17.readUnsignedShort(bm.bitwiseXor(param0, -26877));
+            ScrollableMenuPane.field_Jb[var4] = var17.readUnsignedShort(FieldValidationStatus.bitwiseXor(param0, -26877));
           }
           for (var4Lifetime1 = 0; var4Lifetime1 < AsyncUrlDownload.field_c; var4Lifetime1++) {
             LabeledWidgetContainer.field_O[var4Lifetime1] = var18.readUnsignedShort(8);
           }
           for (var4Lifetime2 = 0; var4Lifetime2 < AsyncUrlDownload.field_c; var4Lifetime2++) {
-            TextInputField.field_X[var4Lifetime2] = var18.readUnsignedShort(bm.bitwiseXor(param0, -26877));
+            TextInputField.field_X[var4Lifetime2] = var18.readUnsignedShort(FieldValidationStatus.bitwiseXor(param0, -26877));
           }
           for (var4Lifetime3 = 0; var4Lifetime3 < AsyncUrlDownload.field_c; var4Lifetime3++) {
             ConfirmedEmailAvailabilityValidator.field_r[var4Lifetime3] = var18.readUnsignedShort(8);

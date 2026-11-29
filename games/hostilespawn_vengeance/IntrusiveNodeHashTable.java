@@ -32,7 +32,7 @@ final class IntrusiveNodeHashTable implements Iterable {
           for (var2_int = 0; 3 > var2_int; var2_int++) {
             ra.field_i[var2_int] = 0;
           }
-          for (var2_intLifetime1 = 0; qb.field_i > var2_intLifetime1; var2_intLifetime1++) {
+          for (var2_intLifetime1 = 0; TrackedSoundNode.field_i > var2_intLifetime1; var2_intLifetime1++) {
             if (param0.field_f == DraggableWidgetContainer.field_J[var2_intLifetime1].field_f) {
               dupTemp$3 = DraggableWidgetContainer.field_J[var2_intLifetime1].getRetentionPriority(false);
               ra.field_i[dupTemp$3] = ra.field_i[dupTemp$3] + 1;
@@ -44,7 +44,7 @@ final class IntrusiveNodeHashTable implements Iterable {
           if (param1) {
             IntrusiveNodeHashTable.b(-18);
           }
-          for (var3 = 0; var3 < qb.field_i; var3++) {
+          for (var3 = 0; var3 < TrackedSoundNode.field_i; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (DraggableWidgetContainer.field_J[var3].field_f == param0.field_f) {
               var4 = DraggableWidgetContainer.field_J[var3].getRetentionPriority(false);
@@ -59,9 +59,9 @@ final class IntrusiveNodeHashTable implements Iterable {
               DraggableWidgetContainer.field_J[incrementValue$2] = DraggableWidgetContainer.field_J[var3];
             }
           }
-          qb.field_i = var2_intLifetime2;
-          fieldTemp$1 = qb.field_i;
-          qb.field_i = qb.field_i + 1;
+          TrackedSoundNode.field_i = var2_intLifetime2;
+          fieldTemp$1 = TrackedSoundNode.field_i;
+          TrackedSoundNode.field_i = TrackedSoundNode.field_i + 1;
           DraggableWidgetContainer.field_J[fieldTemp$1] = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -146,29 +146,29 @@ final class IntrusiveNodeHashTable implements Iterable {
     }
 
     final static void a(int param0, byte param1) {
-        qb var2 = null;
+        TrackedSoundNode var2 = null;
         int var3 = 0;
         boolean stackIn_14_0 = false;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
-        qb var2Lifetime1;
+        TrackedSoundNode var2Lifetime1;
         var3 = HostileSpawn.field_I ? 1 : 0;
         try {
           ValidationStatusIcon.field_O = param0;
           if (param1 >= -22) {
             return;
           }
-          var2 = (qb) (AlphaWidgetContainer.field_H.beginForward(-9));
+          var2 = (TrackedSoundNode) (AlphaWidgetContainer.field_H.beginForward(-9));
           while (var2 != null) {
             if (!var2.field_j.isLinked(3000)) {
               var2.unlink(-69);
             } else {
               var2.field_h.setVolume(var2.field_l * ValidationStatusIcon.field_O + 128 >> 8);
             }
-            var2 = (qb) (AlphaWidgetContainer.field_H.nextForward(12684));
+            var2 = (TrackedSoundNode) (AlphaWidgetContainer.field_H.nextForward(12684));
           }
           if (ArchiveNetworkClient.field_g != null) {
-            var2Lifetime1 = (qb) (ArchiveNetworkClient.field_g.beginForward(-69));
+            var2Lifetime1 = (TrackedSoundNode) (ArchiveNetworkClient.field_g.beginForward(-69));
             while (var2Lifetime1 != null) {
               stackIn_14_0 = var2Lifetime1.field_j.isLinked(3000);
               if (stackIn_14_0) {
@@ -176,7 +176,7 @@ final class IntrusiveNodeHashTable implements Iterable {
               } else {
                 var2Lifetime1.unlink(119);
               }
-              var2Lifetime1 = (qb) (ArchiveNetworkClient.field_g.nextForward(12684));
+              var2Lifetime1 = (TrackedSoundNode) (ArchiveNetworkClient.field_g.nextForward(12684));
             }
             return;
           }

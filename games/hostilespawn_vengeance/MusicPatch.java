@@ -32,8 +32,8 @@ final class MusicPatch extends IntrusiveNode {
           }
           while (param0.length() > var2_int) {
             var3 = param0.charAt(var2_int);
-            if (!il.a((char) var3, (byte) -90) &&
-              !qh.isAsciiDigit((char) var3, -49)) {
+            if (!il.isAsciiLetter((char) var3, (byte) -90) &&
+              !MissionMapEditor.isAsciiDigit((char) var3, -49)) {
               return true;
             }
             var2_int++;

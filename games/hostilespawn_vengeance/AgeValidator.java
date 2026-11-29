@@ -96,14 +96,14 @@ final class AgeValidator extends TextFieldValidator {
         super(param0);
     }
 
-    final bm getValidationStatus(String param0, byte param1) {
+    final FieldValidationStatus getValidationStatus(String param0, byte param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
         CharSequence var5 = null;
         CharSequence var6 = null;
-        bm stackIn_3_0 = null;
-        bm stackIn_8_0 = null;
+        FieldValidationStatus stackIn_3_0 = null;
+        FieldValidationStatus stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -116,7 +116,7 @@ final class AgeValidator extends TextFieldValidator {
           }
           var4 = -7 % ((param1 - 3) / 42);
           var6 = (CharSequence) ((Object) param0);
-          var3_int = TextFieldValidator.a(-83, var6);
+          var3_int = TextFieldValidator.parseDecimalInteger(-83, var6);
           if (0 < var3_int &&
             130 >= var3_int) {
             return QuickChatParameterType.field_d;
@@ -175,8 +175,8 @@ final class AgeValidator extends TextFieldValidator {
             CursorNodeHashTable.field_e = (int)(5.0 * Math.random());
           }
           if (param1 == 6 &&
-            0 > we.field_b) {
-            we.field_b = (int)(Math.random() * 3.0);
+            0 > ObjectiveWaypointIndicator.field_b) {
+            ObjectiveWaypointIndicator.field_b = (int)(Math.random() * 3.0);
           }
           boolean decompiledFrameRemainder0 = true;
           if (3 == param1 &&
@@ -235,7 +235,7 @@ final class AgeValidator extends TextFieldValidator {
                           }
                         } else {
                           om.field_a = true;
-                          RasterAndMixerState.field_c.playSample(TextInputField.field_V[we.field_b + 28], var5_int, var6);
+                          RasterAndMixerState.field_c.playSample(TextInputField.field_V[ObjectiveWaypointIndicator.field_b + 28], var5_int, var6);
                         }
                       }
                     } else {
@@ -425,7 +425,7 @@ final class AgeValidator extends TextFieldValidator {
           if (this.getValidationStatus(param1, (byte) -70) != bi.field_d) {
             return null;
           }
-          stackIn_3_0 = fg.field_a;
+          stackIn_3_0 = SpriteLoadingAndHighscoreSupport.field_a;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

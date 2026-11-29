@@ -46,7 +46,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         }
     }
 
-    final static String d(int param0) {
+    final static String getRequestedAccountPage(int param0) {
         if (param0 < 33) {
           return (String) null;
         }
@@ -89,7 +89,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               var4_int = param2.readUnsignedByte(param1 ^ 13041);
               this.field_w = new int[var4_int];
               for (var5 = 0; var5 < var4_int; var5++) {
-                this.field_w[var5] = param2.readUnsignedShort(bm.bitwiseXor(param1, 19703));
+                this.field_w[var5] = param2.readUnsignedShort(FieldValidationStatus.bitwiseXor(param1, 19703));
               }
             } else {
               if (param0 == 3) {

@@ -27,7 +27,7 @@ final class cg {
                 ClientLookupTables.field_h.field_p = 256;
                 stackIn_7_0 = -123;
                 stackIn_8_1 = !(SavedRasterState.field_q);
-                ec.setAlternateMovementKeysWithIntGuard(stackIn_7_0, stackIn_8_1);
+                HudTextAndScoreLookupSupport.setAlternateMovementKeysWithIntGuard(stackIn_7_0, stackIn_8_1);
               }
               if (ClientLookupTables.field_h == null) {
                 continue;

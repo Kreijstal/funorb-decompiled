@@ -1,9 +1,9 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bm {
+final class FieldValidationStatus {
     static long[] field_d;
-    static bm field_g;
+    static FieldValidationStatus field_g;
     static String[] field_a;
     static int[] field_b;
     static String[] field_e;
@@ -28,7 +28,7 @@ final class bm {
         field_f = null;
     }
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void checkAppletUsernameParameter(byte param0, java.applet.Applet param1) {
         RuntimeException runtimeException = null;
         String var2 = null;
         int var3 = 0;
@@ -64,7 +64,7 @@ final class bm {
     static {
         field_d = new long[32];
         field_a = new String[]{null, "Or click", "Or click", "Or click", "Or click", "Or click", "Or click", "Or click"};
-        field_g = new bm();
+        field_g = new FieldValidationStatus();
         field_b = MusicPatch.a(false);
         field_e = new String[]{"Health pack", "Big health pack", "<unused>", "Explosive charge", "Lost key", "<unused>", "<unused>", "<unused>", "<unused>", "<unused>", "<unused>", "Security pass"};
         field_c = 0;

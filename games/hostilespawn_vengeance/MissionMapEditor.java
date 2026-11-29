@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class qh {
+final class MissionMapEditor {
     private boolean field_r;
     private int field_b;
     static int field_e;
@@ -29,7 +29,7 @@ final class qh {
     private boolean[][] field_d;
     private int field_j;
 
-    private final byte[] c(int param0) {
+    private final byte[] encodeMapTiles(int param0) {
         int var6 = 0;
         int var2 = 0;
         int var3 = 0;
@@ -67,7 +67,7 @@ final class qh {
         return var5;
     }
 
-    final void b(byte param0) {
+    final void drawMapEditor(byte param0) {
         int var2;
         int var3;
         int var4;
@@ -124,7 +124,7 @@ final class qh {
           var4 = 4;
         }
         if (param0 != -99) {
-          this.b((byte) 53);
+          this.drawMapEditor((byte) 53);
         }
         if (5 == this.field_i) {
           var4 = 5;
@@ -295,10 +295,10 @@ final class qh {
         }
     }
 
-    private final int a(int param0) {
+    private final int getMarkerForSelectedTile(int param0) {
         int var2;
         if (param0 != 28222) {
-          qh.isAsciiDigit('(', -94);
+          MissionMapEditor.isAsciiDigit('(', -94);
         }
         var2 = -1;
         if (this.field_b == 128) {
@@ -376,7 +376,7 @@ final class qh {
         return var2;
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void prepareLeaderboardScratch(int param0, int param1, int param2) {
         int var3;
         if (IntHashTable.field_d == null ||
           !(param0 <= IntHashTable.field_d.length)) {
@@ -427,18 +427,18 @@ final class qh {
         return stackIn_6_0;
     }
 
-    public static void a(byte param0) {
+    public static void clearMapEditorStatics(byte param0) {
         field_x = null;
         field_l = null;
         field_g = null;
         if (param0 > -43) {
-          qh.isAsciiDigit('h', -28);
+          MissionMapEditor.isAsciiDigit('h', -28);
         }
         field_m = null;
         field_c = null;
     }
 
-    private final void a(byte[] param0, int param1) {
+    private final void decodeMapTiles(byte[] param0, int param1) {
         int var7 = 0;
         int incrementValue$0 = 0;
         int[] dupTemp$1 = null;
@@ -519,7 +519,7 @@ final class qh {
         }
     }
 
-    final void b(int param0) {
+    final void processMapEditorInput(int param0) {
         try {
           int var7_int = 0;
           boolean stackIn_35_1 = false;
@@ -595,7 +595,7 @@ final class qh {
           if (LogoMesh.field_o != 2 && (LogoMesh.field_o != 1 ||
             !this.field_r)) {
             if ((LogoMesh.field_o == 1)) {
-              var4 = this.a(28222);
+              var4 = this.getMarkerForSelectedTile(28222);
               if (var4 != -1) {
                 this.field_h[this.field_j][this.field_p] = var4;
               } else {
@@ -637,7 +637,7 @@ final class qh {
             this.field_f = this.field_f + 32;
           }
           if (field_m[83]) {
-            var4 = this.a(param0 ^ 28190);
+            var4 = this.getMarkerForSelectedTile(param0 ^ 28190);
             if (var4 == -1) {
               for (var5 = 0; var5 < var2; var5++) {
                 var11 = 0;
@@ -823,12 +823,12 @@ final class qh {
                 var8 = (Exception) (Object) decompiledCaughtException;
                 System.out.println(var8);
               }
-              this.a(var14, (byte) -80);
+              this.loadMapTiles(var14, (byte) -80);
             }
             if (var5 == 0) {
               continue;
             }
-            var15 = this.c(param0 ^ 32);
+            var15 = this.encodeMapTiles(param0 ^ 32);
             var13 = var15;
             var10 = var13;
             var6_array = var10;
@@ -848,7 +848,7 @@ final class qh {
         }
     }
 
-    private final void a(byte[] param0, byte param1) {
+    private final void loadMapTiles(byte[] param0, byte param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -858,7 +858,7 @@ final class qh {
           if (param1 != -80) {
             return;
           }
-          this.a(param0, 256);
+          this.decodeMapTiles(param0, 256);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -874,7 +874,7 @@ final class qh {
         }
     }
 
-    private qh() throws Throwable {
+    private MissionMapEditor() throws Throwable {
         throw new Error();
     }
 

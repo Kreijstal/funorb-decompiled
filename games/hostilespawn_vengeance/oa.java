@@ -93,7 +93,7 @@ final class oa {
           }
           var9 = new PendingScoreSubmission(param2, param6, param4, param3, param7, param8, param0);
           ib.field_a.addLast(var9, 117);
-          ea.a(var9, param1, 62);
+          ea.writeHighscoreSubmission(var9, param1, 62);
           stackIn_4_0 = var9;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

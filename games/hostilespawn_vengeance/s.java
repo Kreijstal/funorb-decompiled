@@ -15,10 +15,10 @@ final class s {
         try {
           AudioOutput.configureAudio(param3, param6, 10);
           uj.field_m = AudioOutput.createOutput(param1, param5, 0, param0);
-          eb.field_e = AudioOutput.createOutput(param1, param5, 1, param2);
+          ClientAwtAndPacketSupport.field_e = AudioOutput.createOutput(param1, param5, 1, param2);
           oa.field_b = new PcmStreamMixer();
           MusicPatchNode.field_v = param2;
-          eb.field_e.setRootStream(oa.field_b);
+          ClientAwtAndPacketSupport.field_e.setRootStream(oa.field_b);
           StatefulWidgetRenderer.field_w = param4;
           if (param7 >= -84) {
             java.awt.Component var9 = (java.awt.Component) null;

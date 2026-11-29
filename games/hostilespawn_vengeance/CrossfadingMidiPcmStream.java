@@ -147,7 +147,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
                 LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, TextHotspotBounds.field_m[var4Lifetime2].field_j);
                 break;
               }
-              if (0 != bm.field_c) {
+              if (0 != FieldValidationStatus.field_c) {
                 return;
               }
               if (LabeledWidgetContainer.field_E.field_e != -1) {
@@ -202,7 +202,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               return;
             }
             if (var6 == 14) {
-              if (0 != bm.field_c) {
+              if (0 != FieldValidationStatus.field_c) {
                 return;
               }
               for (var4Lifetime5 = 0; var4Lifetime5 < ProxySocketFactory.field_j; var4Lifetime5++) {
@@ -244,7 +244,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
             }
             var5.field_e = var5.field_e + 1;
           }
-          if (bm.field_c != 0) {
+          if (FieldValidationStatus.field_c != 0) {
             return;
           }
           if (0 == MissionSelectionAndResourceAccess.field_c &&

@@ -121,16 +121,16 @@ final class TextIdentifierCredentials extends LoginCredentials {
         }
         if (uj.field_m != null) {
           uj.field_m.dispose();
-          if (eb.field_e != null) {
-            eb.field_e.dispose();
+          if (ClientAwtAndPacketSupport.field_e != null) {
+            ClientAwtAndPacketSupport.field_e.dispose();
             return;
           }
           return;
         }
-        if (eb.field_e == null) {
+        if (ClientAwtAndPacketSupport.field_e == null) {
           return;
         }
-        eb.field_e.dispose();
+        ClientAwtAndPacketSupport.field_e.dispose();
     }
 
     final void writeCredentials(PacketBuffer param0, int param1) {

@@ -73,7 +73,7 @@ final class r {
                     stackIn_24_0 = 0;
                   }
                   var6 = stackIn_24_0;
-                  stackIn_27_0 = (0 >= qh.field_k) ? 0 : 1;
+                  stackIn_27_0 = (0 >= MissionMapEditor.field_k) ? 0 : 1;
                   var7 = stackIn_27_0;
                   if (var6 != 0 &&
                     var7 != 0) {

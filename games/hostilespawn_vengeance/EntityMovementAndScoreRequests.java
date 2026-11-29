@@ -139,7 +139,7 @@ final class EntityMovementAndScoreRequests extends IntrusiveNode {
         try {
           var4 = (PendingScoreSubmission) (ib.field_a.beginForward(-48));
           while (var4 != null) {
-            ea.a(var4, param1, 70);
+            ea.writeHighscoreSubmission(var4, param1, 70);
             var4 = (PendingScoreSubmission) (ib.field_a.nextForward(12684));
           }
           if (param0 != -21) {
@@ -314,7 +314,7 @@ final class EntityMovementAndScoreRequests extends IntrusiveNode {
               var7.field_L = var7.field_L - 1;
             }
           }
-          if (1 == bm.field_c &&
+          if (1 == FieldValidationStatus.field_c &&
             -1 == MissionSelectionAndResourceAccess.field_c) {
             return;
           }

@@ -146,10 +146,10 @@ abstract class ArchiveNetworkClient {
     }
 
     final static boolean d(byte param0) {
-        if (!(qh.field_u < 20)) {
+        if (!(MissionMapEditor.field_u < 20)) {
           return false;
         }
-        qh.field_u = qh.field_u + ((int)(5.0 * Math.random()) + 20);
+        MissionMapEditor.field_u = MissionMapEditor.field_u + ((int)(5.0 * Math.random()) + 20);
         if (param0 >= 46) {
           return true;
         }

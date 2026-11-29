@@ -1269,7 +1269,7 @@ class WorldEntity extends WorldObject {
         boolean stackIn_50_0 = false;
         boolean stackIn_74_0 = false;
         if (this.field_N &&
-          1 == bm.field_c &&
+          1 == FieldValidationStatus.field_c &&
           MissionSelectionAndResourceAccess.field_c == 1) {
           stackIn_9_0 = (param0 == 31) || (35 == param0);
           return stackIn_9_0;

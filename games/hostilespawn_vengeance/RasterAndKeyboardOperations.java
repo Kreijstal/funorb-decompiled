@@ -19,7 +19,7 @@ final class RasterAndKeyboardOperations {
             BoundedRandomAccessFile.field_e = PcmResampler.field_j;
             if (StartupLogoMeshRenderer.field_b < 0) {
               for (var2 = 0; var2 < 112; var2++) {
-                qh.field_m[var2] = false;
+                MissionMapEditor.field_m[var2] = false;
               }
               StartupLogoMeshRenderer.field_b = DirectByteStorage.field_o;
             } else {
@@ -27,10 +27,10 @@ final class RasterAndKeyboardOperations {
                 var2 = ValidationStatusWidget.field_W[DirectByteStorage.field_o];
                 DirectByteStorage.field_o = 127 & DirectByteStorage.field_o + 1;
                 if (var2 < 0) {
-                  qh.field_m[~var2] = false;
+                  MissionMapEditor.field_m[~var2] = false;
                   continue;
                 }
-                qh.field_m[var2] = true;
+                MissionMapEditor.field_m[var2] = true;
               }
             }
             PcmResampler.field_j = oa.field_a;

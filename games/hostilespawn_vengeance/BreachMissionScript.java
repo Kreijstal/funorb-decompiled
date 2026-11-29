@@ -4,7 +4,7 @@
 final class BreachMissionScript extends MissionScript {
     private MissionTextPrompt[] field_i;
     static int field_q;
-    private we[] field_k;
+    private ObjectiveWaypointIndicator[] field_k;
     static RgbSprite field_d;
     private boolean field_o;
     static RgbSprite field_l;
@@ -23,8 +23,8 @@ final class BreachMissionScript extends MissionScript {
         boolean stackIn_7_0 = false;
         var2 = -81 / ((38 - param0) / 53);
         if (9 == StatefulWidgetRenderer.field_t) {
-          this.field_k[0].a((byte) -46);
-          this.field_k[1].a((byte) -46);
+          this.field_k[0].drawWaypoint((byte) -46);
+          this.field_k[1].drawWaypoint((byte) -46);
           return false;
         }
         stackIn_7_0 = (TickedSliderWidget.field_N == 0) && (!this.field_o);
@@ -212,8 +212,8 @@ final class BreachMissionScript extends MissionScript {
         this.field_e = new GridPoint[2];
         this.field_e[0] = new GridPoint(AccountSessionSnapshot.field_a.field_v[2], AccountSessionSnapshot.field_a.field_v[3]);
         this.field_e[1] = new GridPoint(AccountSessionSnapshot.field_a.field_v[4], AccountSessionSnapshot.field_a.field_v[5]);
-        this.field_k[0] = new we(this.field_e[0]);
-        this.field_k[1] = new we(this.field_e[1]);
+        this.field_k[0] = new ObjectiveWaypointIndicator(this.field_e[0]);
+        this.field_k[1] = new ObjectiveWaypointIndicator(this.field_e[1]);
         this.field_h = new GridPoint[3];
         this.field_h[0] = new GridPoint(AccountSessionSnapshot.field_a.field_v[6], AccountSessionSnapshot.field_a.field_v[7]);
         this.field_h[1] = new GridPoint(AccountSessionSnapshot.field_a.field_v[8], AccountSessionSnapshot.field_a.field_v[9]);
@@ -305,7 +305,7 @@ final class BreachMissionScript extends MissionScript {
     }
 
     public BreachMissionScript() {
-        this.field_k = new we[2];
+        this.field_k = new ObjectiveWaypointIndicator[2];
     }
 
     static {

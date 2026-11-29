@@ -19,7 +19,7 @@ final class vg {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != null &&
-            param1.length() >= eb.field_a) {
+            param1.length() >= ClientAwtAndPacketSupport.field_a) {
             if (param1.length() > DequeWidgetContainer.field_D) {
               return true;
             }
@@ -97,7 +97,7 @@ final class vg {
             if (0 <= var6_int) {
               stackIn_8_0 = var6_int + 2;
               for (var5 = stackIn_8_0; var5 < var3_int; var5++) {
-                if (qh.isAsciiDigit(param2.charAt(var5), -49)) {
+                if (MissionMapEditor.isAsciiDigit(param2.charAt(var5), -49)) {
                   continue;
                 }
                 break;
@@ -113,7 +113,7 @@ final class vg {
                 continue;
               }
               var5++;
-              var8 = TextFieldValidator.a(-110, (CharSequence) ((Object) var7_ref_String));
+              var8 = TextFieldValidator.parseDecimalInteger(-110, (CharSequence) ((Object) var7_ref_String));
               var4 = var4 + (var6_int - var5 + args[var8].length());
               continue;
             }
@@ -130,7 +130,7 @@ final class vg {
               return stackIn_29_0;
             }
             for (var5Lifetime1 = var8Lifetime1 + 2; var5Lifetime1 < var3_int; var5Lifetime1++) {
-              if (qh.isAsciiDigit(param2.charAt(var5Lifetime1), -49)) {
+              if (MissionMapEditor.isAsciiDigit(param2.charAt(var5Lifetime1), -49)) {
                 continue;
               }
               break;
@@ -146,7 +146,7 @@ final class vg {
               continue;
             }
             var5Lifetime1++;
-            var10 = TextFieldValidator.a(-29, (CharSequence) ((Object) var9));
+            var10 = TextFieldValidator.parseDecimalInteger(-29, (CharSequence) ((Object) var9));
             discarded$0 = var6.append(param2.substring(var7, var8Lifetime1));
             var7 = var5Lifetime1;
             discarded$1 = var6.append(args[var10]);

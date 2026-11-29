@@ -246,7 +246,7 @@ final class lb {
             }
           }
           if (rc.field_a == sj.field_c &&
-            eb.a(13372)) {
+            ClientAwtAndPacketSupport.readPendingGamePacketPayload(13372)) {
             if (255 == ImageProducerRasterBuffer.field_k) {
               var9_ref_String = AsyncUrlDownload.field_g.readNullableString((byte) 28);
               if (var9_ref_String != null) {

@@ -345,7 +345,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
             this.field_R = new InteractiveWidget(stackIn_19_3, (WidgetEventListener) null);
             if (this.field_Q) {
-              this.field_P = new InteractiveWidget(kc.field_f, (WidgetEventListener) (this));
+              this.field_P = new InteractiveWidget(ClientContextException.field_f, (WidgetEventListener) (this));
             }
           } else {
             this.field_K = new InteractiveWidget(ByteArrayPoolSupport.field_f, (WidgetEventListener) null);
@@ -394,7 +394,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var12 = dupTemp$0;
           this.addChild(51448, dupTemp$0);
           this.field_m = this.field_m + (((UiWidget) ((Object) var12)).field_x + 5);
-          dupTemp$1 = new LabeledWidgetContainer(10, this.field_m, -20 + this.field_s, 25, this.field_L, false, 80, 3, var7, 16777215, qh.field_x);
+          dupTemp$1 = new LabeledWidgetContainer(10, this.field_m, -20 + this.field_s, 25, this.field_L, false, 80, 3, var7, 16777215, MissionMapEditor.field_x);
           var13 = dupTemp$1;
           this.addChild(51448, dupTemp$1);
           this.field_m = this.field_m + (((UiWidget) ((Object) var13)).field_x + 5);

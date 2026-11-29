@@ -55,16 +55,16 @@ class IntrusiveNode {
         var3 = HostileSpawn.field_I ? 1 : 0;
         try {
           HostileRevenantMissionScript.field_l = HostileRevenantMissionScript.field_l + 1;
-          if (qh.field_s == -1 &&
+          if (MissionMapEditor.field_s == -1 &&
             hn.field_b == -1) {
-            qh.field_s = j.field_c;
+            MissionMapEditor.field_s = j.field_c;
             hn.field_b = CachedArchiveSource.field_m;
           }
           boolean decompiledFrameRemainder0 = true;
           if (param0 != null) {
-            decompiledFrameRemainder0 = !(param0.equals(eb.field_d));
+            decompiledFrameRemainder0 = !(param0.equals(ClientAwtAndPacketSupport.field_d));
           } else {
-            decompiledFrameRemainder0 = (null == eb.field_d);
+            decompiledFrameRemainder0 = (null == ClientAwtAndPacketSupport.field_d);
           }
           if (decompiledFrameRemainder0) {
             if (!GameMenuController.field_k) {
@@ -87,8 +87,8 @@ class IntrusiveNode {
                 HostileRevenantMissionScript.field_l = DualLinkDeque.field_e;
               }
             }
-            qh.field_q = hn.field_b;
-            l.field_d = qh.field_s;
+            MissionMapEditor.field_q = hn.field_b;
+            l.field_d = MissionMapEditor.field_s;
             if (param0 != null) {
               GameMenuController.field_k = false;
             } else {
@@ -97,12 +97,12 @@ class IntrusiveNode {
               }
             }
           }
-          eb.field_d = param0;
+          ClientAwtAndPacketSupport.field_d = param0;
           if (!GameMenuController.field_k &&
             HostileRevenantMissionScript.field_l < DualLinkDeque.field_e &&
             SectorCacheStore.field_d) {
-            qh.field_q = hn.field_b;
-            l.field_d = qh.field_s;
+            MissionMapEditor.field_q = hn.field_b;
+            l.field_d = MissionMapEditor.field_s;
             HostileRevenantMissionScript.field_l = 0;
           }
           hn.field_b = -1;
@@ -114,7 +114,7 @@ class IntrusiveNode {
             HostileRevenantMissionScript.field_l = 0;
             GameMenuController.field_k = false;
           }
-          qh.field_s = -1;
+          MissionMapEditor.field_s = -1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -160,7 +160,7 @@ class IntrusiveNode {
         var7 = HostileSpawn.field_I ? 1 : 0;
         try {
           var2_int = AccountSessionSnapshot.field_a.field_d;
-          if (bm.field_c == 0) {
+          if (FieldValidationStatus.field_c == 0) {
             var3 = 7500;
             if (MissionSelectionAndResourceAccess.field_c != 6) {
               if (MissionSelectionAndResourceAccess.field_c == 7) {
@@ -193,7 +193,7 @@ class IntrusiveNode {
               StatefulWidgetRenderer.field_t = -1;
               CrossfadingMidiPcmStream.a(1, 1);
             } else {
-              if (bm.field_c == 0 &&
+              if (FieldValidationStatus.field_c == 0 &&
                 MissionSelectionAndResourceAccess.field_c == 2) {
                 CrossfadingMidiPcmStream.a(14, 1);
                 for (var4_intLifetime2 = 1; var4_intLifetime2 < ProxySocketFactory.field_j; var4_intLifetime2++) {
@@ -230,7 +230,7 @@ class IntrusiveNode {
               ib.field_c = ib.field_c + 1;
             }
           }
-          if (1 == bm.field_c &&
+          if (1 == FieldValidationStatus.field_c &&
             MissionSelectionAndResourceAccess.field_c == 3) {
             return;
           }

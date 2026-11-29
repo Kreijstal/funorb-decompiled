@@ -11,14 +11,14 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     static RgbSprite field_q;
     static String[] field_p;
 
-    final bm getValidationStatus(String param0, byte param1) {
+    final FieldValidationStatus getValidationStatus(String param0, byte param1) {
         AccountServiceResult var3 = null;
         int var3_int = 0;
         RuntimeException var3_ref = null;
         CharSequence var4 = null;
-        bm stackIn_3_0 = null;
-        bm stackIn_9_0 = null;
-        bm stackIn_14_0 = null;
+        FieldValidationStatus stackIn_3_0 = null;
+        FieldValidationStatus stackIn_9_0 = null;
+        FieldValidationStatus stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;

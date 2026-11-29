@@ -132,7 +132,7 @@ final class sj {
         try {
           var1 = cl.field_o;
           var2 = bb.field_e;
-          if (bm.field_c == 1) {
+          if (FieldValidationStatus.field_c == 1) {
             var2 = PcmOutputWorker.field_f;
             var1 = CipherPacketBuffer.field_u;
           }

@@ -49,7 +49,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         int var21Lifetime4;
         var24 = HostileSpawn.field_I ? 1 : 0;
         try {
-          if (bm.field_c == 1 &&
+          if (FieldValidationStatus.field_c == 1 &&
             3 == MissionSelectionAndResourceAccess.field_c &&
             0 == r.field_a) {
             return;

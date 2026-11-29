@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class LockdownMissionScript extends MissionScript {
-    private we[] field_h;
+    private ObjectiveWaypointIndicator[] field_h;
     private MissionTextPrompt field_k;
     private MissionTextPrompt field_e;
     static volatile int field_l;
@@ -455,7 +455,7 @@ final class LockdownMissionScript extends MissionScript {
         var10 = param0;
         var4Lifetime1 = var10;
         while (var10 < 5) {
-          this.field_h[var10] = new we(SocketArchiveNetworkClient.field_y[var10 + 1]);
+          this.field_h[var10] = new ObjectiveWaypointIndicator(SocketArchiveNetworkClient.field_y[var10 + 1]);
           var10++;
         }
         CrossfadingMidiPcmStream.a(10, param0 ^ 1);
@@ -474,8 +474,8 @@ final class LockdownMissionScript extends MissionScript {
     final boolean drawMarkersAndAllowDefaultOverlay(int param0) {
         int var4 = 0;
         int var2;
-        we[] var3;
-        we var5;
+        ObjectiveWaypointIndicator[] var3;
+        ObjectiveWaypointIndicator var5;
         int var6;
         boolean stackIn_14_0 = false;
         var6 = HostileSpawn.field_I ? 1 : 0;
@@ -491,7 +491,7 @@ final class LockdownMissionScript extends MissionScript {
         for (var4 = 0; var3.length > var4; var4++) {
           var5 = var3[var4];
           if (var5.field_d.field_e >= 0) {
-            var5.a((byte) -46);
+            var5.drawWaypoint((byte) -46);
           }
         }
         return false;
@@ -631,10 +631,10 @@ final class LockdownMissionScript extends MissionScript {
         int var2Lifetime1;
         var4 = HostileSpawn.field_I ? 1 : 0;
         if (MedicalMissionScript.field_h) {
-          var2 = MissionMap.field_A.stringWidth(bm.field_e[11]) + 10;
+          var2 = MissionMap.field_A.stringWidth(FieldValidationStatus.field_e[11]) + 10;
           SoftwareRasterizer.fillRectangleAlpha(100, 40, var2, 20, 0, 128);
           SoftwareRasterizer.drawRectangleOutline(100, 40, var2, 20, 16776960);
-          MissionMap.field_A.drawString(bm.field_e[11], 105, 55, 16776960, -1);
+          MissionMap.field_A.drawString(FieldValidationStatus.field_e[11], 105, 55, 16776960, -1);
         }
         if (this.field_j.field_l > 0 &&
           !this.field_j.drawIfVisible((byte) -75)) {
@@ -776,7 +776,7 @@ final class LockdownMissionScript extends MissionScript {
     }
 
     public LockdownMissionScript() {
-        this.field_h = new we[5];
+        this.field_h = new ObjectiveWaypointIndicator[5];
     }
 
     static {

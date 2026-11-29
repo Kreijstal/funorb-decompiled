@@ -43,8 +43,8 @@ final class SectorCacheStore {
                     return false;
                   }
                   this.field_g.seek((long)(param4 * 6), (byte) 115);
-                  this.field_g.readFully(ec.field_d, (byte) -87, 0, 6);
-                  var7_int = ((255 & ec.field_d[3]) << 16) + (ec.field_d[4] << 8 & 65280) + (ec.field_d[5] & 255);
+                  this.field_g.readFully(HudTextAndScoreLookupSupport.field_d, (byte) -87, 0, 6);
+                  var7_int = ((255 & HudTextAndScoreLookupSupport.field_d[3]) << 16) + (HudTextAndScoreLookupSupport.field_d[4] << 8 & 65280) + (HudTextAndScoreLookupSupport.field_d[5] & 255);
                   if (0 >= var7_int ||
                     !((long)var7_int <= (this.field_c.length(120) / 520L))) {
                     return false;
@@ -55,17 +55,17 @@ final class SectorCacheStore {
                     var7_int = 1;
                   }
                 }
-                ec.field_d[0] = (byte)(param3 >> 16);
-                ec.field_d[2] = (byte)param3;
+                HudTextAndScoreLookupSupport.field_d[0] = (byte)(param3 >> 16);
+                HudTextAndScoreLookupSupport.field_d[2] = (byte)param3;
                 if (param2 > -50) {
                   return true;
                 }
-                ec.field_d[1] = (byte)(param3 >> 8);
-                ec.field_d[4] = (byte)(var7_int >> 8);
-                ec.field_d[3] = (byte)(var7_int >> 16);
-                ec.field_d[5] = (byte)var7_int;
+                HudTextAndScoreLookupSupport.field_d[1] = (byte)(param3 >> 8);
+                HudTextAndScoreLookupSupport.field_d[4] = (byte)(var7_int >> 8);
+                HudTextAndScoreLookupSupport.field_d[3] = (byte)(var7_int >> 16);
+                HudTextAndScoreLookupSupport.field_d[5] = (byte)var7_int;
                 this.field_g.seek((long)(6 * param4), (byte) 118);
-                this.field_g.write(6, 0, ec.field_d, (byte) 39);
+                this.field_g.write(6, 0, HudTextAndScoreLookupSupport.field_d, (byte) 39);
                 var8 = 0;
                 var9 = 0;
                 scanLoop1: while (true) {
@@ -76,7 +76,7 @@ final class SectorCacheStore {
                       this.field_c.seek((long)(520 * var7_int), (byte) 121);
                       if (param4 > 65535) {
                         try {
-                          this.field_c.readFully(ec.field_d, (byte) -116, 0, 10);
+                          this.field_c.readFully(HudTextAndScoreLookupSupport.field_d, (byte) -116, 0, 10);
                           decompiledRegionSelector0 = 0;
                         } catch (java.io.EOFException decompiledCaughtParameter0) {
                           decompiledCaughtException = decompiledCaughtParameter0;
@@ -86,13 +86,13 @@ final class SectorCacheStore {
                         if (decompiledRegionSelector0 != 0) {
                           break scanLoop1;
                         }
-                        var12 = (ec.field_d[5] & 255) + ((ec.field_d[4] & 255) << 8);
-                        var11 = ((255 & ec.field_d[2]) << 8) + ((ec.field_d[0] & 255) << 24) - (-(ec.field_d[1] << 16 & 16711680) - (ec.field_d[3] & 255));
-                        var10 = ((ec.field_d[7] & 255) << 8) + (((255 & ec.field_d[6]) << 16) + (255 & ec.field_d[8]));
-                        var13 = ec.field_d[9] & 255;
+                        var12 = (HudTextAndScoreLookupSupport.field_d[5] & 255) + ((HudTextAndScoreLookupSupport.field_d[4] & 255) << 8);
+                        var11 = ((255 & HudTextAndScoreLookupSupport.field_d[2]) << 8) + ((HudTextAndScoreLookupSupport.field_d[0] & 255) << 24) - (-(HudTextAndScoreLookupSupport.field_d[1] << 16 & 16711680) - (HudTextAndScoreLookupSupport.field_d[3] & 255));
+                        var10 = ((HudTextAndScoreLookupSupport.field_d[7] & 255) << 8) + (((255 & HudTextAndScoreLookupSupport.field_d[6]) << 16) + (255 & HudTextAndScoreLookupSupport.field_d[8]));
+                        var13 = HudTextAndScoreLookupSupport.field_d[9] & 255;
                       } else {
                         try {
-                          this.field_c.readFully(ec.field_d, (byte) -121, 0, 8);
+                          this.field_c.readFully(HudTextAndScoreLookupSupport.field_d, (byte) -121, 0, 8);
                           decompiledRegionSelector1 = 0;
                         } catch (java.io.EOFException decompiledCaughtParameter1) {
                           decompiledCaughtException = decompiledCaughtParameter1;
@@ -102,10 +102,10 @@ final class SectorCacheStore {
                         if (decompiledRegionSelector1 != 0) {
                           break scanLoop1;
                         }
-                        var12 = (255 & ec.field_d[3]) + (65280 & ec.field_d[2] << 8);
-                        var11 = (ec.field_d[1] & 255) + (ec.field_d[0] << 8 & 65280);
-                        var10 = (ec.field_d[5] << 8 & 65280) + ((16711680 & ec.field_d[4] << 16) + (255 & ec.field_d[6]));
-                        var13 = 255 & ec.field_d[7];
+                        var12 = (255 & HudTextAndScoreLookupSupport.field_d[3]) + (65280 & HudTextAndScoreLookupSupport.field_d[2] << 8);
+                        var11 = (HudTextAndScoreLookupSupport.field_d[1] & 255) + (HudTextAndScoreLookupSupport.field_d[0] << 8 & 65280);
+                        var10 = (HudTextAndScoreLookupSupport.field_d[5] << 8 & 65280) + ((16711680 & HudTextAndScoreLookupSupport.field_d[4] << 16) + (255 & HudTextAndScoreLookupSupport.field_d[6]));
+                        var13 = 255 & HudTextAndScoreLookupSupport.field_d[7];
                       }
                       if ((var11 == param4 &&
                         var9 == var12 &&
@@ -132,18 +132,18 @@ final class SectorCacheStore {
                       var10 = 0;
                     }
                     if (param4 > 65535) {
-                      ec.field_d[3] = (byte)param4;
-                      ec.field_d[7] = (byte)(var10 >> 8);
-                      ec.field_d[5] = (byte)var9;
-                      ec.field_d[8] = (byte)var10;
-                      ec.field_d[9] = (byte)this.field_a;
-                      ec.field_d[1] = (byte)(param4 >> 16);
-                      ec.field_d[6] = (byte)(var10 >> 16);
-                      ec.field_d[2] = (byte)(param4 >> 8);
-                      ec.field_d[4] = (byte)(var9 >> 8);
-                      ec.field_d[0] = (byte)(param4 >> 24);
+                      HudTextAndScoreLookupSupport.field_d[3] = (byte)param4;
+                      HudTextAndScoreLookupSupport.field_d[7] = (byte)(var10 >> 8);
+                      HudTextAndScoreLookupSupport.field_d[5] = (byte)var9;
+                      HudTextAndScoreLookupSupport.field_d[8] = (byte)var10;
+                      HudTextAndScoreLookupSupport.field_d[9] = (byte)this.field_a;
+                      HudTextAndScoreLookupSupport.field_d[1] = (byte)(param4 >> 16);
+                      HudTextAndScoreLookupSupport.field_d[6] = (byte)(var10 >> 16);
+                      HudTextAndScoreLookupSupport.field_d[2] = (byte)(param4 >> 8);
+                      HudTextAndScoreLookupSupport.field_d[4] = (byte)(var9 >> 8);
+                      HudTextAndScoreLookupSupport.field_d[0] = (byte)(param4 >> 24);
                       this.field_c.seek((long)(520 * var7_int), (byte) 104);
-                      this.field_c.write(10, 0, ec.field_d, (byte) 79);
+                      this.field_c.write(10, 0, HudTextAndScoreLookupSupport.field_d, (byte) 79);
                       var11 = -var8 + param3;
                       if (var11 > 510) {
                         var11 = 510;
@@ -151,16 +151,16 @@ final class SectorCacheStore {
                       this.field_c.write(var11, var8, param0, (byte) 122);
                       var8 = var8 + var11;
                     } else {
-                      ec.field_d[3] = (byte)var9;
-                      ec.field_d[7] = (byte)this.field_a;
-                      ec.field_d[2] = (byte)(var9 >> 8);
-                      ec.field_d[0] = (byte)(param4 >> 8);
-                      ec.field_d[5] = (byte)(var10 >> 8);
-                      ec.field_d[1] = (byte)param4;
-                      ec.field_d[6] = (byte)var10;
-                      ec.field_d[4] = (byte)(var10 >> 16);
+                      HudTextAndScoreLookupSupport.field_d[3] = (byte)var9;
+                      HudTextAndScoreLookupSupport.field_d[7] = (byte)this.field_a;
+                      HudTextAndScoreLookupSupport.field_d[2] = (byte)(var9 >> 8);
+                      HudTextAndScoreLookupSupport.field_d[0] = (byte)(param4 >> 8);
+                      HudTextAndScoreLookupSupport.field_d[5] = (byte)(var10 >> 8);
+                      HudTextAndScoreLookupSupport.field_d[1] = (byte)param4;
+                      HudTextAndScoreLookupSupport.field_d[6] = (byte)var10;
+                      HudTextAndScoreLookupSupport.field_d[4] = (byte)(var10 >> 16);
                       this.field_c.seek((long)(var7_int * 520), (byte) 98);
-                      this.field_c.write(8, 0, ec.field_d, (byte) 42);
+                      this.field_c.write(8, 0, HudTextAndScoreLookupSupport.field_d, (byte) 42);
                       var11 = param3 - var8;
                       if (512 < var11) {
                         var11 = 512;
@@ -298,9 +298,9 @@ final class SectorCacheStore {
                 return null;
               }
               this.field_g.seek((long)(6 * param0), (byte) 103);
-              this.field_g.readFully(ec.field_d, (byte) -39, 0, 6);
-              var4_int = (65280 & ec.field_d[1] << 8) + (16711680 & ec.field_d[0] << 16) + (ec.field_d[2] & 255);
-              var5 = (255 & ec.field_d[5]) + (65280 & ec.field_d[4] << 8) + ((255 & ec.field_d[3]) << 16);
+              this.field_g.readFully(HudTextAndScoreLookupSupport.field_d, (byte) -39, 0, 6);
+              var4_int = (65280 & HudTextAndScoreLookupSupport.field_d[1] << 8) + (16711680 & HudTextAndScoreLookupSupport.field_d[0] << 16) + (HudTextAndScoreLookupSupport.field_d[2] & 255);
+              var5 = (255 & HudTextAndScoreLookupSupport.field_d[5]) + (65280 & HudTextAndScoreLookupSupport.field_d[4] << 8) + ((255 & HudTextAndScoreLookupSupport.field_d[3]) << 16);
               var6 = -13 % ((param1 + 80) / 43);
               if (var4_int < 0) {
                 return null;
@@ -331,21 +331,21 @@ final class SectorCacheStore {
                     var10 = 512;
                   }
                   var15 = 8;
-                  this.field_c.readFully(ec.field_d, (byte) -61, 0, var15 + var10);
-                  var12 = ((255 & ec.field_d[2]) << 8) + (ec.field_d[3] & 255);
-                  var13 = (ec.field_d[6] & 255) + (((ec.field_d[4] & 255) << 16) + ((ec.field_d[5] & 255) << 8));
-                  var11 = ((255 & ec.field_d[0]) << 8) + (255 & ec.field_d[1]);
-                  var14 = 255 & ec.field_d[7];
+                  this.field_c.readFully(HudTextAndScoreLookupSupport.field_d, (byte) -61, 0, var15 + var10);
+                  var12 = ((255 & HudTextAndScoreLookupSupport.field_d[2]) << 8) + (HudTextAndScoreLookupSupport.field_d[3] & 255);
+                  var13 = (HudTextAndScoreLookupSupport.field_d[6] & 255) + (((HudTextAndScoreLookupSupport.field_d[4] & 255) << 16) + ((HudTextAndScoreLookupSupport.field_d[5] & 255) << 8));
+                  var11 = ((255 & HudTextAndScoreLookupSupport.field_d[0]) << 8) + (255 & HudTextAndScoreLookupSupport.field_d[1]);
+                  var14 = 255 & HudTextAndScoreLookupSupport.field_d[7];
                 } else {
                   var15 = 10;
                   if (var10 > 510) {
                     var10 = 510;
                   }
-                  this.field_c.readFully(ec.field_d, (byte) -39, 0, var10 + var15);
-                  var11 = (255 & ec.field_d[3]) + (65280 & ec.field_d[2] << 8) + (((255 & ec.field_d[1]) << 16) + ((ec.field_d[0] & 255) << 24));
-                  var12 = (ec.field_d[4] << 8 & 65280) + (255 & ec.field_d[5]);
-                  var13 = (ec.field_d[8] & 255) + (ec.field_d[7] << 8 & 65280) + (ec.field_d[6] << 16 & 16711680);
-                  var14 = ec.field_d[9] & 255;
+                  this.field_c.readFully(HudTextAndScoreLookupSupport.field_d, (byte) -39, 0, var10 + var15);
+                  var11 = (255 & HudTextAndScoreLookupSupport.field_d[3]) + (65280 & HudTextAndScoreLookupSupport.field_d[2] << 8) + (((255 & HudTextAndScoreLookupSupport.field_d[1]) << 16) + ((HudTextAndScoreLookupSupport.field_d[0] & 255) << 24));
+                  var12 = (HudTextAndScoreLookupSupport.field_d[4] << 8 & 65280) + (255 & HudTextAndScoreLookupSupport.field_d[5]);
+                  var13 = (HudTextAndScoreLookupSupport.field_d[8] & 255) + (HudTextAndScoreLookupSupport.field_d[7] << 8 & 65280) + (HudTextAndScoreLookupSupport.field_d[6] << 16 & 16711680);
+                  var14 = HudTextAndScoreLookupSupport.field_d[9] & 255;
                 }
                 if (var11 != param0) {
                   return null;
@@ -368,7 +368,7 @@ final class SectorCacheStore {
                 for (var17 = var15; var16 > var17; var17++) {
                   incrementValue$2 = var8;
                   var8++;
-                  var7[incrementValue$2] = ec.field_d[var17];
+                  var7[incrementValue$2] = HudTextAndScoreLookupSupport.field_d[var17];
                 }
                 var5 = var13;
               }

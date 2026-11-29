@@ -92,7 +92,7 @@ final class hh {
           } else if (2 != MenuSelectionInput.field_e) {
             if (MenuSelectionInput.field_e == 3) {
               if (GamePacketDiagnostics.field_b.privilegedTasksEnabled) {
-                var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 98, WeightedCacheEntry.field_u, kc.field_e);
+                var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 98, WeightedCacheEntry.field_u, ClientContextException.field_e);
               } else {
                 var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 50, WeightedCacheEntry.field_u, MissionMusicFader.field_z);
               }

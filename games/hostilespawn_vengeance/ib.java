@@ -50,7 +50,7 @@ final class ib {
           var5 = stackIn_14_0;
           stackIn_18_0 = (param0 != 0) ? 65534 : 65532;
           var6 = stackIn_18_0;
-          AudioPresetFader.field_h = oa.a(new int[]{var4_int}, 3, var5, DelayedPacket.field_l, ja.field_d, false, var6, var4_int + LogoMeshMaterial.field_e, MidiPcmStream.field_r + qb.field_k);
+          AudioPresetFader.field_h = oa.a(new int[]{var4_int}, 3, var5, DelayedPacket.field_l, ja.field_d, false, var6, var4_int + LogoMeshMaterial.field_e, MidiPcmStream.field_r + TrackedSoundNode.field_k);
           AgeValidator.a(false, param0);
           param1 = 0;
           LogoMeshMaterial.field_e = LogoMeshMaterial.field_e - (ja.field_d + MidiPcmStream.field_r);
@@ -930,53 +930,53 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("powerup_name,0", (byte) -126);
                 if (null != var2) {
-                  bm.field_e[0] = PcmResampler.a(123, var2);
+                  FieldValidationStatus.field_e[0] = PcmResampler.a(123, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("powerup_name,1", (byte) -125);
                 if (null != var2) {
-                  bm.field_e[1] = PcmResampler.a(126, var2);
+                  FieldValidationStatus.field_e[1] = PcmResampler.a(126, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("powerup_name,2", (byte) -120);
                 if (var2 != null) {
-                  bm.field_e[2] = PcmResampler.a(127, var2);
+                  FieldValidationStatus.field_e[2] = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("powerup_name,3", (byte) -127);
                 if (var2 != null) {
-                  bm.field_e[3] = PcmResampler.a(123, var2);
+                  FieldValidationStatus.field_e[3] = PcmResampler.a(123, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("powerup_name,4", (byte) -123);
                 if (var2 != null) {
-                  bm.field_e[4] = PcmResampler.a(126, var2);
+                  FieldValidationStatus.field_e[4] = PcmResampler.a(126, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("powerup_name,5", (byte) -122);
                 if (var2 != null) {
-                  bm.field_e[5] = PcmResampler.a(126, var2);
+                  FieldValidationStatus.field_e[5] = PcmResampler.a(126, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("powerup_name,6", (byte) -128);
                 if (null != var2) {
-                  bm.field_e[6] = PcmResampler.a(122, var2);
+                  FieldValidationStatus.field_e[6] = PcmResampler.a(122, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("powerup_name,7", (byte) -127);
                 if (var2 != null) {
-                  bm.field_e[7] = PcmResampler.a(124, var2);
+                  FieldValidationStatus.field_e[7] = PcmResampler.a(124, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("powerup_name,8", (byte) -120);
                 if (null != var2) {
-                  bm.field_e[8] = PcmResampler.a(124, var2);
+                  FieldValidationStatus.field_e[8] = PcmResampler.a(124, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("powerup_name,9", (byte) -120);
             }
             void loadPowerupsSettingsAndMissionBriefings() throws java.lang.RuntimeException {
                 if (var2 != null) {
-                  bm.field_e[9] = PcmResampler.a(122, var2);
+                  FieldValidationStatus.field_e[9] = PcmResampler.a(122, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("powerup_name,10", (byte) -123);
                 if (null != var2) {
-                  bm.field_e[10] = PcmResampler.a(124, var2);
+                  FieldValidationStatus.field_e[10] = PcmResampler.a(124, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("powerup_name,11", (byte) -122);
                 if (var2 != null) {
-                  bm.field_e[11] = PcmResampler.a(124, var2);
+                  FieldValidationStatus.field_e[11] = PcmResampler.a(124, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("obscured_description", (byte) -127);
                 if (var2 != null) {
@@ -1296,7 +1296,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("V8_wayblocked", (byte) -120);
                 if (null != var2) {
-                  we.field_h = PcmResampler.a(122, var2);
+                  ObjectiveWaypointIndicator.field_h = PcmResampler.a(122, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("V8_shiptrapped", (byte) -119);
                 if (var2 != null) {
@@ -1320,7 +1320,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("V10_stellar", (byte) -122);
                 if (var2 != null) {
-                  qh.field_c = PcmResampler.a(126, var2);
+                  MissionMapEditor.field_c = PcmResampler.a(126, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("oV10_findqueen", (byte) -128);
                 if (var2 != null) {
@@ -1492,7 +1492,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("findwayback", (byte) -120);
                 if (null != var2) {
-                  kc.field_b = PcmResampler.a(123, var2);
+                  ClientContextException.field_b = PcmResampler.a(123, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("gobacktolift", (byte) -128);
                 if (var2 != null) {

@@ -16,7 +16,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
 
     abstract String getValidationMessage(byte param0, String param1);
 
-    abstract bm getValidationStatus(String param0, byte param1);
+    abstract FieldValidationStatus getValidationStatus(String param0, byte param1);
 
     public final void onTextChanged(EditableTextField param0, byte param1) {
         try {
@@ -27,9 +27,9 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    final bm evaluateValidationStatus(int param0) {
+    final FieldValidationStatus evaluateValidationStatus(int param0) {
         if (param0 != 11269) {
-          return (bm) null;
+          return (FieldValidationStatus) null;
         }
         return this.getValidationStatus(this.field_l.field_n, (byte) 120);
     }
@@ -64,7 +64,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
               var6.field_i == 24)) {
               var7 = var6.field_i;
               if (var7 == 36) {
-                fg.a(var2, var3, 25, var6);
+                SpriteLoadingAndHighscoreSupport.a(var2, var3, 25, var6);
               }
             }
           }
@@ -100,17 +100,17 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    public static void e(int param0) {
+    public static void clearValidatorStatics(int param0) {
         field_m = null;
         field_n = null;
         if (param0 != 24) {
           CharSequence var2 = (CharSequence) null;
-          TextFieldValidator.a(27, (CharSequence) null);
+          TextFieldValidator.parseDecimalInteger(27, (CharSequence) null);
         }
         field_k = null;
     }
 
-    final static int a(int param0, CharSequence param1) {
+    final static int parseDecimalInteger(int param0, CharSequence param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int stackIn_1_0 = 0;

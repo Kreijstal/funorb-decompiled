@@ -319,7 +319,7 @@ final class DelayedPacket extends IntrusiveNode {
                       if (param9.field_z >= var23) {
                         if (3 == StatefulWidgetRenderer.field_t &&
                           param9.field_i == 8 &&
-                          0 == bm.field_c) {
+                          0 == FieldValidationStatus.field_c) {
                           CrossfadingMidiPcmStream.a(0, 1);
                         }
                         if (param9.field_i == 23) {
@@ -921,7 +921,7 @@ final class DelayedPacket extends IntrusiveNode {
           if (MusicPatchPcmStream.field_n != null) {
             var3 = 0;
             var4 = 1;
-            if (bm.field_c == 0) {
+            if (FieldValidationStatus.field_c == 0) {
               if (MissionSelectionAndResourceAccess.field_c == 0) {
                 var4 = 0;
               }

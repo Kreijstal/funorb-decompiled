@@ -29,7 +29,7 @@ final class mf {
               q.field_g.onMissionEnded(0);
             }
             regionExit1: {
-              if (bm.field_c == 0 &&
+              if (FieldValidationStatus.field_c == 0 &&
                 hh.field_d == MissionSelectionAndResourceAccess.field_c) {
                 var2_int = MissionSelectionAndResourceAccess.field_c;
                 switch ((var3 == 0
@@ -72,7 +72,7 @@ final class mf {
                 ti.a(239, (byte) -122, 16);
               }
             }
-            if (bm.field_c == 1 &&
+            if (FieldValidationStatus.field_c == 1 &&
               hh.field_d == MissionSelectionAndResourceAccess.field_c) {
               boolean decompiledFrameRemainder6 = true;
               boolean decompiledFrameRemainder5 = true;

@@ -13,7 +13,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     private BitmapFont field_N;
     private int field_I;
     private int field_F;
-    static we field_P;
+    static ObjectiveWaypointIndicator field_P;
     static RgbSprite field_C;
 
     final String getTooltipText(int param0) {
@@ -285,6 +285,6 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         field_M = 0;
         field_H = 0;
         field_E = new GridPoint(-1, -1);
-        field_P = new we(field_E);
+        field_P = new ObjectiveWaypointIndicator(field_E);
     }
 }

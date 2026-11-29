@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qb extends IntrusiveNode {
+final class TrackedSoundNode extends IntrusiveNode {
     IntrusiveNode field_j;
     static int field_k;
     int field_l;
@@ -16,7 +16,7 @@ final class qb extends IntrusiveNode {
         }
     }
 
-    private qb() throws Throwable {
+    private TrackedSoundNode() throws Throwable {
         throw new Error();
     }
 

@@ -94,13 +94,13 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         vg.field_a = PendingScoreSubmission.buildFixedPointRotationMatrix(var5 * var2, var2 * var4, (byte) -79);
     }
 
-    final static kc wrapClientException(Throwable param0, String param1) {
-        kc var2 = null;
-        if (param0 instanceof kc) {
-          var2 = (kc) ((Object) param0);
+    final static ClientContextException wrapClientException(Throwable param0, String param1) {
+        ClientContextException var2 = null;
+        if (param0 instanceof ClientContextException) {
+          var2 = (ClientContextException) ((Object) param0);
           var2.field_a = var2.field_a + ' ' + param1;
         } else {
-          var2 = new kc(param0, param1);
+          var2 = new ClientContextException(param0, param1);
         }
         return var2;
     }
@@ -149,7 +149,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         }
     }
 
-    final static int[] a(boolean param0, int param1, int param2) {
+    final static int[] buildColorRamp(boolean param0, int param1, int param2) {
         int var10 = 0;
         int var11 = 0;
         int var12 = HostileSpawn.field_I ? 1 : 0;

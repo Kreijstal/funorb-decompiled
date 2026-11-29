@@ -156,12 +156,12 @@ final class QuickChatPhraseArchive {
                                       if (var12 != 9) {
                                         if (var12 != 10) {
                                           if (var12 == 3) {
-                                            RasterAndMixerState.field_c.playSample(fg.field_b[23], 100, EncodedNameCredentials.field_i);
+                                            RasterAndMixerState.field_c.playSample(SpriteLoadingAndHighscoreSupport.field_b[23], 100, EncodedNameCredentials.field_i);
                                             q.field_g.onMissionPickupCollected(127, var17);
                                           } else {
                                             if (var12 == 11) {
                                               MedicalMissionScript.field_h = true;
-                                              RasterAndMixerState.field_c.playSample(fg.field_b[21], 100, EncodedNameCredentials.field_i);
+                                              RasterAndMixerState.field_c.playSample(SpriteLoadingAndHighscoreSupport.field_b[21], 100, EncodedNameCredentials.field_i);
                                               q.field_g.onMissionPickupCollected(112, var17);
                                               var17.field_i = -1;
                                             }
@@ -170,7 +170,7 @@ final class QuickChatPhraseArchive {
                                           DualLinkNodeDeque.field_d = DualLinkNodeDeque.field_d + 1000;
                                         }
                                       } else {
-                                        qh.field_k = qh.field_k + 5;
+                                        MissionMapEditor.field_k = MissionMapEditor.field_k + 5;
                                       }
                                     } else {
                                       ResourceArchive.field_h = ResourceArchive.field_h + 10;
@@ -188,14 +188,14 @@ final class QuickChatPhraseArchive {
                           }
                         } else {
                           RasterAndMixerState.field_g = StripedProgressWidget.a((byte) 114);
-                          RasterAndMixerState.field_c.playSample(fg.field_b[20], 100, EncodedNameCredentials.field_i);
+                          RasterAndMixerState.field_c.playSample(SpriteLoadingAndHighscoreSupport.field_b[20], 100, EncodedNameCredentials.field_i);
                         }
                       } else {
                         RasterAndMixerState.field_g = RasterAndMixerState.field_g + StripedProgressWidget.a((byte) 109) / 4;
                         if (RasterAndMixerState.field_g > StripedProgressWidget.a((byte) 108)) {
                           RasterAndMixerState.field_g = StripedProgressWidget.a((byte) 100);
                         }
-                        RasterAndMixerState.field_c.playSample(fg.field_b[19], 100, EncodedNameCredentials.field_i);
+                        RasterAndMixerState.field_c.playSample(SpriteLoadingAndHighscoreSupport.field_b[19], 100, EncodedNameCredentials.field_i);
                       }
                       var17.field_i = -1;
                     }

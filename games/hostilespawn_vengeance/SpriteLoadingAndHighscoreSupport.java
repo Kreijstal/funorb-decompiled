@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fg {
+final class SpriteLoadingAndHighscoreSupport {
     static PcmSample[] field_b;
     static String field_a;
     static int[] field_c;
@@ -18,7 +18,7 @@ final class fg {
         }
     }
 
-    final static int a(PendingHighscoreLookup param0, int param1, boolean param2, PendingScoreSubmission param3) {
+    final static int findSubmittedHighscoreRow(PendingHighscoreLookup param0, int param1, boolean param2, PendingScoreSubmission param3) {
         int var6 = 0;
         int var7 = 0;
         int stackIn_7_0 = 0;
@@ -61,7 +61,7 @@ final class fg {
             }
             if (param2) {
               var9 = (WorldObject) null;
-              fg.a(81, -66, -114, (WorldObject) null);
+              SpriteLoadingAndHighscoreSupport.a(81, -66, -114, (WorldObject) null);
             }
             stackIn_23_0 = -1;
             return stackIn_23_0;
@@ -88,7 +88,7 @@ final class fg {
         }
     }
 
-    final static java.awt.Container b(byte param0) {
+    final static java.awt.Container getAppletContainer(byte param0) {
         if (null != DirectByteStorage.field_n) {
           return (java.awt.Container) ((Object) DirectByteStorage.field_n);
         }
@@ -98,7 +98,7 @@ final class fg {
         return (java.awt.Container) ((Object) BufferedRandomAccessFile.c(-1));
     }
 
-    final static RgbSprite a(String param0, String param1, ResourceArchive param2, boolean param3) {
+    final static RgbSprite loadNamedRgbSprite(String param0, String param1, ResourceArchive param2, boolean param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -155,9 +155,9 @@ final class fg {
         field_c = null;
     }
 
-    final static boolean a(int param0) {
+    final static boolean pollArchiveMasterIndex(int param0) {
         if (param0 != 32) {
-          fg.clearStaticReferences((byte) 107);
+          SpriteLoadingAndHighscoreSupport.clearStaticReferences((byte) 107);
         }
         return sj.field_a.loadMasterIndex(-26720);
     }

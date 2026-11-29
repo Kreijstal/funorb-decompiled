@@ -219,7 +219,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         String var11;
         int var12;
         int var13;
-        kc var14;
+        ClientContextException var14;
         StringWriter var15;
         String var16;
         String var17;
@@ -235,8 +235,8 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         String var11Lifetime5Lifetime1;
         String var11Lifetime5Lifetime2;
         var13 = HostileSpawn.field_I ? 1 : 0;
-        if (param1 instanceof kc) {
-          var14 = (kc) ((Object) param1);
+        if (param1 instanceof ClientContextException) {
+          var14 = (ClientContextException) ((Object) param1);
           var2 = var14.field_a + " | ";
           param1 = var14.field_g;
           if (var13 != 0) {

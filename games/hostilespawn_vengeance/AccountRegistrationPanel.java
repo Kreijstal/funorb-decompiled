@@ -168,7 +168,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     private final boolean isFieldReadyForRegistration(byte param0, FieldValidatorProvider param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        bm var4 = null;
+        FieldValidationStatus var4 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
@@ -188,7 +188,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (var4 == MissionStatisticsAndMenuDefaults.field_c) {
             return false;
           }
-          if (var4 != bm.field_g) {
+          if (var4 != FieldValidationStatus.field_g) {
             return true;
           }
           return false;
@@ -317,7 +317,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         int var3 = 20;
         var3 = var3 + this.addLabeledField(PendingHighscoreLookup.field_o, this.field_M, -99, var3, 170);
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(170, var3, 3, "", ValidationStatusIcon.field_K, 20, this.field_N));
-        var3 = var3 + this.addLabeledField(qh.field_x, this.field_E, -124, var3, 170);
+        var3 = var3 + this.addLabeledField(MissionMapEditor.field_x, this.field_E, -124, var3, 170);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(MissionMusicFader.field_w, 170, var3, this.field_U, 20, SectorCacheStore.field_h));
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(vg.field_f, 170, var3, this.field_P, 20, PcmOutputWorker.field_a) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(this.field_F, 120, ModalDialogHost.field_E, var3, 170);
@@ -424,17 +424,17 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             field_H = -115;
           }
           if (0 == param1) {
-            l.a("terms.ws", (byte) -104);
+            l.requestAccountPage("terms.ws", (byte) -104);
             return;
           }
           if (param1 == 1) {
-            l.a("privacy.ws", (byte) 97);
+            l.requestAccountPage("privacy.ws", (byte) 97);
             return;
           }
           if (2 != param1) {
             return;
           }
-          l.a("conduct.ws", (byte) -83);
+          l.requestAccountPage("conduct.ws", (byte) -83);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

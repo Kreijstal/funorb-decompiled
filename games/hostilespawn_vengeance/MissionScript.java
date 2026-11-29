@@ -109,7 +109,7 @@ class MissionScript {
         try {
           InvasionMissionScript.field_v.resetTiming(false);
           for (var1_int = 0; 32 > var1_int; var1_int++) {
-            bm.field_d[var1_int] = 0L;
+            FieldValidationStatus.field_d[var1_int] = 0L;
           }
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 32; var1_intLifetime1++) {
             ProxySocketFactory.field_e[var1_intLifetime1] = 0L;
@@ -256,7 +256,7 @@ class MissionScript {
               var13Lifetime1 <= 1) {
               if ((param3.field_C == 0)) {
                 param3.field_C = 1;
-                RasterAndMixerState.field_c.playSample(fg.field_b[24], 100, EncodedNameCredentials.field_i);
+                RasterAndMixerState.field_c.playSample(SpriteLoadingAndHighscoreSupport.field_b[24], 100, EncodedNameCredentials.field_i);
               }
               decompiledFrameRemainder1 = false;
             }
@@ -436,7 +436,7 @@ class MissionScript {
             0 < VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[5]]) {
             return false;
           }
-          if (kc.a((byte) -126, param0)) {
+          if (ClientContextException.isMarkedTileNearPlayer((byte) -126, param0)) {
             return false;
           }
           for (var3_int = 0; var3_int < AccountValidationError.field_a; var3_int++) {

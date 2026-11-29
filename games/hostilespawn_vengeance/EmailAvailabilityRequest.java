@@ -61,8 +61,8 @@ final class EmailAvailabilityRequest {
     final static boolean usesPlanetMissionSoundtrack(byte param0) {
         if (param0 != 30) {
           EmailAvailabilityRequest.usesPlanetMissionSoundtrack((byte) -32);
-          if (bm.field_c != 0) {
-            if (1 != bm.field_c) {
+          if (FieldValidationStatus.field_c != 0) {
+            if (1 != FieldValidationStatus.field_c) {
               return false;
             }
             if (MissionSelectionAndResourceAccess.field_c == 8) {
@@ -73,7 +73,7 @@ final class EmailAvailabilityRequest {
           if (MissionSelectionAndResourceAccess.field_c == 3) {
             return true;
           }
-          if (1 != bm.field_c) {
+          if (1 != FieldValidationStatus.field_c) {
             return false;
           }
           if (MissionSelectionAndResourceAccess.field_c == 8) {
@@ -81,11 +81,11 @@ final class EmailAvailabilityRequest {
           }
           return false;
         }
-        if (bm.field_c == 0) {
+        if (FieldValidationStatus.field_c == 0) {
           if (MissionSelectionAndResourceAccess.field_c == 3) {
             return true;
           }
-          if (1 != bm.field_c) {
+          if (1 != FieldValidationStatus.field_c) {
             return false;
           }
           if (MissionSelectionAndResourceAccess.field_c == 8) {
@@ -93,7 +93,7 @@ final class EmailAvailabilityRequest {
           }
           return false;
         }
-        if (1 != bm.field_c) {
+        if (1 != FieldValidationStatus.field_c) {
           return false;
         }
         if (MissionSelectionAndResourceAccess.field_c == 8) {
@@ -118,7 +118,7 @@ final class EmailAvailabilityRequest {
           var1Lifetime2 = -97 / ((param0 - 1) / 40);
           return null;
         }
-        return eb.field_d;
+        return ClientAwtAndPacketSupport.field_d;
     }
 
     EmailAvailabilityRequest(String param0) {

@@ -152,13 +152,13 @@ class MenuWidget extends MenuWidgetNode {
         if (!NightmareMissionScript.field_n &&
           param3 &&
           LogoMesh.field_o != 0 &&
-          SoftwareRasterizer.field_b <= ec.field_a &&
-          SoftwareRasterizer.field_l > ec.field_a &&
+          SoftwareRasterizer.field_b <= HudTextAndScoreLookupSupport.field_a &&
+          SoftwareRasterizer.field_l > HudTextAndScoreLookupSupport.field_a &&
           SoftwareRasterizer.field_j <= rc.field_b &&
           rc.field_b < SoftwareRasterizer.field_a) {
           var12 = 1;
           this.field_E = -this.field_mb + rc.field_b;
-          this.field_wb = ec.field_a - this.field_K;
+          this.field_wb = HudTextAndScoreLookupSupport.field_a - this.field_K;
           this.field_W = LogoMesh.field_o;
           this.field_Q = LogoMesh.field_o;
         } else {

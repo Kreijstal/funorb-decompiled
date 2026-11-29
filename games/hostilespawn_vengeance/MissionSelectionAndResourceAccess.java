@@ -23,13 +23,13 @@ final class MissionSelectionAndResourceAccess {
         int stackIn_9_0 = 0;
         int stackIn_12_0 = 0;
         m.field_q = param5;
-        qh.field_e = param3;
+        MissionMapEditor.field_e = param3;
         ni.field_f = param6;
         PositionalAmbientSoundLoop.field_n = param4;
-        if (-param2 + qh.field_e > -param1 + PositionalAmbientSoundLoop.field_n) {
+        if (-param2 + MissionMapEditor.field_e > -param1 + PositionalAmbientSoundLoop.field_n) {
           stackIn_3_0 = -param1 + PositionalAmbientSoundLoop.field_n;
         } else {
-          stackIn_3_0 = qh.field_e - param2;
+          stackIn_3_0 = MissionMapEditor.field_e - param2;
         }
         MissionTextPrompt.field_g = stackIn_3_0;
         if (m.field_q + param1 <= param2 + ni.field_f) {
@@ -38,8 +38,8 @@ final class MissionSelectionAndResourceAccess {
           stackIn_6_0 = m.field_q + param1;
         }
         DefaultTextWidgetRenderer.field_r = stackIn_6_0;
-        if (PositionalAmbientSoundLoop.field_n + param1 <= param2 + qh.field_e) {
-          stackIn_9_0 = param2 + qh.field_e;
+        if (PositionalAmbientSoundLoop.field_n + param1 <= param2 + MissionMapEditor.field_e) {
+          stackIn_9_0 = param2 + MissionMapEditor.field_e;
         } else {
           stackIn_9_0 = param1 + PositionalAmbientSoundLoop.field_n;
         }

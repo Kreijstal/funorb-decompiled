@@ -56,7 +56,7 @@ final class l {
         field_e = null;
     }
 
-    final static void a(String param0, byte param1) {
+    final static void requestAccountPage(String param0, byte param1) {
         try {
           int var2_int = 108 / ((param1 - 44) / 48);
           StartupCanvasAndEntityShadows.field_c = param0;

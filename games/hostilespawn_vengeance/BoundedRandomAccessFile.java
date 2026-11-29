@@ -210,7 +210,7 @@ final class BoundedRandomAccessFile {
               }
             }
             if (rc.field_a == ValidationStatusIcon.field_N &&
-              eb.a(13372)) {
+              ClientAwtAndPacketSupport.readPendingGamePacketPayload(13372)) {
               ib.field_d = AsyncUrlDownload.field_g.readLong(10818);
               MatchingFieldValidator.field_q = AsyncUrlDownload.field_g.readUnsignedByte(32270);
               AsyncUrlDownload.field_g.readUnsignedByte(32270);
@@ -282,7 +282,7 @@ final class BoundedRandomAccessFile {
               return stackIn_79_0;
             }
             if (bi.field_a == rc.field_a &&
-              eb.a(13372)) {
+              ClientAwtAndPacketSupport.readPendingGamePacketPayload(13372)) {
               MenuWidget.closeGameConnection((byte) 83);
               if (ImageProducerRasterBuffer.field_k == 7 &&
                 !AlphaWidgetContainer.field_C) {

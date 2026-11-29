@@ -25,7 +25,7 @@ final class PcmOutputWorker implements Runnable {
             }
             InvasionMissionScript.sleepMillis(10L, (byte) -49);
             Object var5 = (Object) null;
-            eb.postAwtWakeupEvent(this.field_b, 1001, (Object) null);
+            ClientAwtAndPacketSupport.postAwtWakeupEvent(this.field_b, 1001, (Object) null);
           }
         } catch (Exception exception) {
           String var6 = (String) null;

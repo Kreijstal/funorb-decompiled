@@ -256,11 +256,11 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         if (param0 > -98) {
           field_e = (String) null;
           hn.field_b = param1;
-          qh.field_s = param2;
+          MissionMapEditor.field_s = param2;
           return;
         }
         hn.field_b = param1;
-        qh.field_s = param2;
+        MissionMapEditor.field_s = param2;
     }
 
     public static void clearStaticReferences(int param0) {

@@ -11,13 +11,13 @@ final class EmailFormatValidator extends TextFieldValidator {
         super(param0);
     }
 
-    final bm getValidationStatus(String param0, byte param1) {
+    final FieldValidationStatus getValidationStatus(String param0, byte param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
         int stackIn_3_0 = 0;
-        bm stackIn_5_0 = null;
-        bm stackIn_7_0 = null;
+        FieldValidationStatus stackIn_5_0 = null;
+        FieldValidationStatus stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;

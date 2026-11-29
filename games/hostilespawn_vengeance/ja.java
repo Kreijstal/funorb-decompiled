@@ -94,7 +94,7 @@ final class ja {
           if (param1.length() == 0) {
             return true;
           }
-          if (kc.a(param0, true, param1)) {
+          if (ClientContextException.containsTextOrReverse(param0, true, param1)) {
             return false;
           }
           if (param2 != 0) {

@@ -17,7 +17,7 @@ final class InfestStationMissionScript extends MissionScript {
     private MissionTextPrompt field_k;
     private GridPoint field_f;
     static int field_v;
-    private we[] field_p;
+    private ObjectiveWaypointIndicator[] field_p;
     static RgbSprite field_l;
     private boolean field_B;
     private boolean field_n;
@@ -349,8 +349,8 @@ final class InfestStationMissionScript extends MissionScript {
           }
           this.field_m[0] = new GridPoint(var15[14], var15[15]);
           this.field_m[1] = new GridPoint(var15[16], var15[17]);
-          this.field_p[0] = new we(this.field_m[0]);
-          this.field_p[1] = new we(this.field_m[1]);
+          this.field_p[0] = new ObjectiveWaypointIndicator(this.field_m[0]);
+          this.field_p[1] = new ObjectiveWaypointIndicator(this.field_m[1]);
           for (var3Lifetime3 = 0; 2 > var3Lifetime3; var3Lifetime3++) {
             var4Lifetime1 = 1000;
             var5_int = -1;
@@ -422,7 +422,7 @@ final class InfestStationMissionScript extends MissionScript {
           }
           for (var2_intLifetime1 = 0; var2_intLifetime1 < this.field_m.length; var2_intLifetime1++) {
             if (126 != this.field_t[var2_intLifetime1].field_i) {
-              this.field_p[var2_intLifetime1].a((byte) -46);
+              this.field_p[var2_intLifetime1].drawWaypoint((byte) -46);
             }
           }
           return false;
@@ -437,7 +437,7 @@ final class InfestStationMissionScript extends MissionScript {
         this.field_h = new WorldEntity[4];
         this.field_A = new boolean[3];
         this.field_m = new GridPoint[2];
-        this.field_p = new we[2];
+        this.field_p = new ObjectiveWaypointIndicator[2];
         this.field_g = new GridPoint[2];
         this.field_x = new MissionTextPrompt[2];
         this.field_t = new WorldEntity[3];

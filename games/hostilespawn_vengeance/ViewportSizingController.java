@@ -176,7 +176,7 @@ final class ViewportSizingController {
             }
             var3++;
           }
-          stackIn_12_0 = we.field_g;
+          stackIn_12_0 = ObjectiveWaypointIndicator.field_g;
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -310,7 +310,7 @@ final class ViewportSizingController {
                       !(-24 + param4 > CachedArchiveSource.field_m) &&
                       !(param1 + 24 < j.field_c) &&
                       !(CachedArchiveSource.field_m > 24 + param4)) {
-                      LogoMesh.field_I = bm.field_e[var10.field_h];
+                      LogoMesh.field_I = FieldValidationStatus.field_e[var10.field_h];
                       lh.field_a = param1;
                       SpriteBase.field_d = 8 + param4;
                     }

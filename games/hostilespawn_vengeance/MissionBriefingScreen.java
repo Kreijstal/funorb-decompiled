@@ -41,7 +41,7 @@ final class MissionBriefingScreen {
         if (param0 <= 39) {
           return;
         }
-        if (bm.field_c == 0) {
+        if (FieldValidationStatus.field_c == 0) {
           MedicalMissionScript.field_i[4].drawWithOpacity(0, 0, this.field_y);
           this.drawBriefingText(-7068);
           if (0 <= this.field_z) {

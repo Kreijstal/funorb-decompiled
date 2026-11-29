@@ -9,7 +9,7 @@ final class bb {
     static PacketBuffer field_f;
     static MusicTrack field_e;
 
-    final static String b(byte param0) {
+    final static String readIncomingPacketString(byte param0) {
         if (param0 != 99) {
           bb.clearStaticReferences((byte) 82);
           return AsyncUrlDownload.field_g.readString(32);

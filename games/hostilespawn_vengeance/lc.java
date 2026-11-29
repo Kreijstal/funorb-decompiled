@@ -64,7 +64,7 @@ final class lc {
                     TextHotspotBounds.field_m[var4].field_I = 0;
                   } else {
                     AccountNameAvailabilityValidator.field_o = false;
-                    if (bm.field_c == 1 &&
+                    if (FieldValidationStatus.field_c == 1 &&
                       MissionSelectionAndResourceAccess.field_c == 3) {
                       ti.a(231, (byte) -113, 24);
                     }

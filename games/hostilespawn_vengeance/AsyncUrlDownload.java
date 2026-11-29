@@ -326,7 +326,7 @@ final class AsyncUrlDownload implements Runnable {
                     var9.field_I = var9.field_I - 192;
                   } else {
                     var9.field_I = var9.field_I - 48;
-                    if (0 == bm.field_c &&
+                    if (0 == FieldValidationStatus.field_c &&
                       8 == var10) {
                       param1.field_e = 1;
                     }

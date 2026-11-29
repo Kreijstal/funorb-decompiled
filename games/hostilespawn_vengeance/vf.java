@@ -100,7 +100,7 @@ final class vf extends InteractiveWidget {
               var8 = 24 * var15 - var10;
               var16 = var22[var7_int];
               if ((var16 >> 8 != 4 ||
-                0 != bm.field_c ||
+                0 != FieldValidationStatus.field_c ||
                 2 != MissionSelectionAndResourceAccess.field_c ||
                 StatefulWidgetRenderer.field_t == 14) && var16 >= 0) {
                 var17 = var16 & 255;

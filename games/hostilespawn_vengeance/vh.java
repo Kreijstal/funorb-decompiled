@@ -34,7 +34,7 @@ final class vh {
         var13 = HostileSpawn.field_I ? 1 : 0;
         try {
           if (!param2.field_n) {
-            if (!kc.a((byte) -124, param2.field_j)) {
+            if (!ClientContextException.isMarkedTileNearPlayer((byte) -124, param2.field_j)) {
               nl.field_b = 180;
               param2.field_I = 1000;
               return;
@@ -143,7 +143,7 @@ final class vh {
               TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param2.field_j, 3, MissionSelectionAndResourceAccess.field_c);
               ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
             }
-            if (bm.field_c == 0) {
+            if (FieldValidationStatus.field_c == 0) {
               CrossfadingMidiPcmStream.a(0, 1);
             }
             BufferedRandomAccessFile.a(3, param2);

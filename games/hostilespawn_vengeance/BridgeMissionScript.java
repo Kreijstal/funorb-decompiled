@@ -165,7 +165,7 @@ final class BridgeMissionScript extends MissionScript {
             }
           }
           if (MissionSelectionAndResourceAccess.field_c == 0 &&
-            bm.field_c == 0 &&
+            FieldValidationStatus.field_c == 0 &&
             0 <= ModalDialog.field_L) {
             if (WeightedObjectCache.field_i != ClientLookupTables.field_d) {
               var9 = vg.field_e;
@@ -451,7 +451,7 @@ final class BridgeMissionScript extends MissionScript {
               ModalDialog.field_L = 14;
             }
           } else if (MissionSelectionAndResourceAccess.field_c == 1 &&
-            bm.field_c == 0) {
+            FieldValidationStatus.field_c == 0) {
             if (!TriangleRasterizer.field_a &&
               TextHotspotBounds.field_m[0].field_j.field_e < 35) {
               vg.field_e[0].drawIfVisible((byte) -74);
@@ -462,7 +462,7 @@ final class BridgeMissionScript extends MissionScript {
             }
           } else {
             if (MissionSelectionAndResourceAccess.field_c == 3 &&
-              bm.field_c == 0 &&
+              FieldValidationStatus.field_c == 0 &&
               ReflectionCheckRequest.field_u < 1500) {
               vg.field_e[0].field_a = 1;
               vg.field_e[0].drawIfVisible((byte) -71);

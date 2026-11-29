@@ -44,12 +44,12 @@ final class DualLinkNodeHashTable {
             if (var4 == 45) {
               if (0 == var3 ||
                 -1 + var2_int == var3) {
-                stackIn_18_0 = we.field_g;
+                stackIn_18_0 = ObjectiveWaypointIndicator.field_g;
                 return stackIn_18_0;
               }
             } else {
               if (TextLayout.field_g.indexOf(var4) == -1) {
-                stackIn_22_0 = we.field_g;
+                stackIn_22_0 = ObjectiveWaypointIndicator.field_g;
                 return stackIn_22_0;
               }
             }
@@ -101,7 +101,7 @@ final class DualLinkNodeHashTable {
           var5 = ProxySocketFactory.field_i.toUpperCase();
           var6 = ValidationStatusWidget.field_Z.stringWidth(var5);
           ValidationStatusWidget.field_Z.drawRightAligned(var5, param0, 472, 16776960, -1);
-          ec.a(7, 472, false, ValidationStatusWidget.field_Z, 631 - var6 - 5, 16776960, Integer.toString(MenuWidgetNode.field_s));
+          HudTextAndScoreLookupSupport.drawRightAlignedFixedAdvanceText(7, 472, false, ValidationStatusWidget.field_Z, 631 - var6 - 5, 16776960, Integer.toString(MenuWidgetNode.field_s));
           stackIn_2_0 = -11003;
           stackIn_2_1 = Math.max(RasterAndMixerState.field_g, 0);
           if (0 >= SectorCacheStore.field_e) {
