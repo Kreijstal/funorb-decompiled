@@ -70,13 +70,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_E.setFieldValidator(1, new MatchingFieldValidator(this.field_E, this.field_J));
         this.field_L.setFieldValidator(1, new AgeValidator(this.field_L));
         this.field_C.field_B = false;
-        this.field_C.field_y = (WidgetRenderer) ((Object) new dc());
+        this.field_C.field_y = (WidgetRenderer) ((Object) new SpriteBackedButtonRenderer());
         this.field_H.field_y = (WidgetRenderer) ((Object) new HyperlinkRenderer());
-        this.field_F.field_y = (WidgetRenderer) ((Object) new dd(10000536));
-        dd dupTemp$0 = new dd(10000536);
+        this.field_F.field_y = (WidgetRenderer) ((Object) new HighlightedTextWidgetRenderer(10000536));
+        HighlightedTextWidgetRenderer dupTemp$0 = new HighlightedTextWidgetRenderer(10000536);
         this.field_I.field_y = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_M.field_y = (WidgetRenderer) ((Object) dupTemp$0);
-        this.field_L.field_y = (WidgetRenderer) ((Object) new dd(10000536));
+        this.field_L.field_y = (WidgetRenderer) ((Object) new HighlightedTextWidgetRenderer(10000536));
         this.field_O.field_y = (WidgetRenderer) ((Object) new ma());
         ql dupTemp$1 = new ql(10000536);
         this.field_E.field_y = (WidgetRenderer) ((Object) dupTemp$1);

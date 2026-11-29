@@ -191,7 +191,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             return;
           }
           while (var4 != null) {
-            md.a(param1, var4, 99);
+            md.writeAchievementSubmissionPacket(param1, var4, 99);
             var4 = (PendingAchievementSubmission) (LoginCredentials.field_b.next(10));
           }
           var2 = ByteStorage.field_b.first(2);

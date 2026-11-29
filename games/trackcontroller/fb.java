@@ -22,8 +22,8 @@ final class fb {
         try {
           try {
             var9 = QuickChatPhraseCache.field_f.getGraphics();
-            if (dc.field_s == null) {
-              dc.field_s = new java.awt.Font("Helvetica", 1, 13);
+            if (SpriteBackedButtonRenderer.field_s == null) {
+              SpriteBackedButtonRenderer.field_s = new java.awt.Font("Helvetica", 1, 13);
             }
             if (param4 > -43) {
               return;
@@ -46,7 +46,7 @@ final class fb {
               var10.setColor(java.awt.Color.black);
               var10.drawRect(1, 1, 301, 31);
               var10.fillRect(2 + 3 * param1, 2, -(3 * param1) + 300, 30);
-              var10.setFont(dc.field_s);
+              var10.setFont(SpriteBackedButtonRenderer.field_s);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param3, (304 - param3.length() * 6) / 2, 22);
               var9.drawImage(hb.field_i, AccountCreationResultPanel.field_pb / 2 - 152, wf.field_b / 2 - 18, (java.awt.image.ImageObserver) null);
@@ -61,14 +61,14 @@ final class fb {
               var9.setColor(java.awt.Color.black);
               var9.drawRect(var7 + 1, var8 + 1, 301, 31);
               var9.fillRect(var7 + 2 + param1 * 3, 2 + var8, -(3 * param1) + 300, 30);
-              var9.setFont(dc.field_s);
+              var9.setFont(SpriteBackedButtonRenderer.field_s);
               var9.setColor(java.awt.Color.white);
               var9.drawString(param3, var7 + (304 - param3.length() * 6) / 2, 22 + var8);
             }
             if (null == fk.field_c) {
               return;
             }
-            var9.setFont(dc.field_s);
+            var9.setFont(SpriteBackedButtonRenderer.field_s);
             var9.setColor(java.awt.Color.white);
             var9.drawString(fk.field_c, AccountCreationResultPanel.field_pb / 2 - 6 * fk.field_c.length() / 2, wf.field_b / 2 - 26);
             return;

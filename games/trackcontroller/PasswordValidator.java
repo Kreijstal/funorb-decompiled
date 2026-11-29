@@ -253,7 +253,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_8_0;
           }
           if (DiskCacheWorker.a(var5, (byte) 115)) {
-            stackIn_11_0 = kh.field_a;
+            stackIn_11_0 = LoginIdentifier.field_a;
             return stackIn_11_0;
           }
           if (ba.a(var5, false)) {
@@ -268,7 +268,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_31_0 = Model.field_N;
             return stackIn_31_0;
           }
-          if (MouseInputHandler.a(var6, var5, (byte) -11)) {
+          if (MouseInputHandler.excludesTextAndItsReverse(var6, var5, (byte) -11)) {
             stackIn_21_0 = qd.field_c;
             return stackIn_21_0;
           }

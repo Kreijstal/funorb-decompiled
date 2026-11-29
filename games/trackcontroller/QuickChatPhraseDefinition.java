@@ -211,7 +211,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         RuntimeException var2 = null;
         var6 = TrackController.field_F ? 1 : 0;
         try {
-          if (null == ag.field_d) {
+          if (null == LeaderboardPlayerName.field_d) {
             return null;
           }
           if (param1 == null) {
@@ -228,7 +228,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
             stackIn_10_0 = null;
             return (SocialContactEntry) (stackIn_10_0);
           }
-          var4 = (SocialContactEntry) (ag.field_d.getFirstNodeWithMatchingKey(-1, (long)var3.hashCode()));
+          var4 = (SocialContactEntry) (LeaderboardPlayerName.field_d.getFirstNodeWithMatchingKey(-1, (long)var3.hashCode()));
           while (true) {
             if (var4 == null) {
               return null;
@@ -236,7 +236,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
             var8 = (CharSequence) ((Object) var4.field_jb);
             var5 = r.normalizeAccountName(var8, -11133);
             if (!var5.equals(var3)) {
-              var4 = (SocialContactEntry) (ag.field_d.nextNodeWithMatchingKey(-1));
+              var4 = (SocialContactEntry) (LeaderboardPlayerName.field_d.nextNodeWithMatchingKey(-1));
               continue;
             }
             break;

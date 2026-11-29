@@ -6,7 +6,7 @@ final class StrongObjectCacheEntry extends WeightedObjectCacheEntry {
     private Object field_r;
 
     final static void a(int param0, int param1, byte param2) {
-        dd.field_o = 1;
+        HighlightedTextWidgetRenderer.field_o = 1;
         IsaacRandom.field_e = param1;
         if (param2 > -22) {
           StrongObjectCacheEntry.releaseDeclaredStaticReferences(-126);

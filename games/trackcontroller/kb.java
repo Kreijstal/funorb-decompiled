@@ -16,7 +16,7 @@ final class kb {
             return;
           }
           if (MidiInstrumentEnvelope.field_b[param2].isLinked(10000536)) {
-            fe.a(MidiInstrumentEnvelope.field_b[param2], 2);
+            fe.removeSoundEffectStream(MidiInstrumentEnvelope.field_b[param2], 2);
             SocketArchiveRequestConnection.a(TextLineMetrics.field_d[param1], NameSuggestionsPanel.field_G[param1], (byte) -116);
             return;
           }
@@ -26,7 +26,7 @@ final class kb {
           return;
         }
         if (MidiInstrumentEnvelope.field_b[param2].isLinked(10000536)) {
-          fe.a(MidiInstrumentEnvelope.field_b[param2], 2);
+          fe.removeSoundEffectStream(MidiInstrumentEnvelope.field_b[param2], 2);
           SocketArchiveRequestConnection.a(TextLineMetrics.field_d[param1], NameSuggestionsPanel.field_G[param1], (byte) -116);
           return;
         }

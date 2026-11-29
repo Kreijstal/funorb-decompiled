@@ -79,7 +79,7 @@ final class ed extends ButtonWidget {
     }
 
     final static void a(byte param0) {
-        if (!ag.b(15)) {
+        if (!LeaderboardPlayerName.isSessionMenuActive(15)) {
           return;
         }
         ij.showSessionMenu((byte) 111, 4, false);

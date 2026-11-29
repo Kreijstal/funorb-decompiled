@@ -6,7 +6,7 @@ final class kc {
     static int field_b;
     static String field_a;
 
-    final static void a(int param0, byte param1, ei param2) {
+    final static void writeByteArrayRequestPacket(int param0, byte param1, PendingByteArrayWrite param2) {
         BitPacketBuffer var6 = null;
         int var4 = 0;
         try {
@@ -31,7 +31,7 @@ final class kc {
         }
     }
 
-    final static void b(int param0) {
+    final static void handleAchievementResponsePacket(int param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -141,7 +141,7 @@ final class kc {
                 var5Lifetime4 = var5Lifetime4 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               }
               if (param1 != 1263) {
-                kc.b(-38);
+                kc.handleAchievementResponsePacket(-38);
               }
               JavaScriptBridge.evaluate(param0, "document.cookie=\"" + var5Lifetime4 + "\"", -24531);
             } catch (Throwable throwable) {

@@ -16,9 +16,9 @@ final class MenuSelectionState {
     static boolean field_j;
     static int field_g;
 
-    final boolean d(int param0) {
+    final boolean isMenuConfirmRequested(int param0) {
         if (param0 != 0) {
-          this.a(104, 14, true, 13);
+          this.resetSelectionMode(104, 14, true, 13);
           if (0 != this.field_d) {
             return true;
           }
@@ -39,26 +39,26 @@ final class MenuSelectionState {
         return true;
     }
 
-    final void a(int param0, int param1, int param2, boolean param3, int param4) {
-        int var6 = this.a(param1, fg.mouseY, param4, -85, param0, param2, kf.mouseX);
-        int var7 = this.a(param1, ArchiveSourceManager.clickY, param4, -85, param0, param2, ContentTransitionDialog.clickX);
+    final void updateSelectionFromPointer(int param0, int param1, int param2, boolean param3, int param4) {
+        int var6 = this.findMenuRowAt(param1, fg.mouseY, param4, -85, param0, param2, kf.mouseX);
+        int var7 = this.findMenuRowAt(param1, ArchiveSourceManager.clickY, param4, -85, param0, param2, ContentTransitionDialog.clickX);
         if (!param3) {
-          this.a(-126, var6, var7);
+          this.updateMenuSelection(-126, var6, var7);
           return;
         }
-        int discarded$0 = this.a(-49, 68, -96, -111, -56, 63, 114);
-        this.a(-126, var6, var7);
+        int discarded$0 = this.findMenuRowAt(-49, 68, -96, -111, -56, 63, 114);
+        this.updateMenuSelection(-126, var6, var7);
     }
 
-    final boolean a(boolean param0) {
+    final boolean isMinimumValueShortcutPressed(boolean param0) {
         if (param0) {
           return this.field_f == 102 ? true : false;
         }
-        this.b((byte) -61);
+        this.updateSelectionFromUpDownKeys((byte) -61);
         return this.field_f == 102 ? true : false;
     }
 
-    final boolean e(int param0) {
+    final boolean isPointerSelectionInProgress(int param0) {
         if (param0 == 0) {
           return this.field_l != 0 ? true : false;
         }
@@ -66,7 +66,7 @@ final class MenuSelectionState {
         return this.field_l != 0 ? true : false;
     }
 
-    final void a(byte param0) {
+    final void updateSelectionFromLeftRightKeys(byte param0) {
         this.field_f = 0;
         this.field_m = 0;
         this.field_d = 0;
@@ -98,7 +98,7 @@ final class MenuSelectionState {
         this.field_e = 0;
     }
 
-    final void b(byte param0) {
+    final void updateSelectionFromUpDownKeys(byte param0) {
         if (param0 > -52) {
           return;
         }
@@ -148,12 +148,12 @@ final class MenuSelectionState {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean isMaximumValueShortcutPressed(int param0) {
         int var2 = 52 % ((31 - param0) / 56);
         return this.field_f == 103 ? true : false;
     }
 
-    final void a(int param0, int param1, boolean param2, int param3) {
+    final void resetSelectionMode(int param0, int param1, boolean param2, int param3) {
         this.field_l = 0;
         this.field_a = param2 ? true : false;
         if (param3 < 96) {
@@ -166,7 +166,7 @@ final class MenuSelectionState {
         this.field_e = param1;
     }
 
-    final boolean a(int param0) {
+    final boolean isRightKeyPressed(int param0) {
         if (param0 == 0) {
           return this.field_f == 97 ? true : false;
         }
@@ -182,7 +182,7 @@ final class MenuSelectionState {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void updateMenuSelection(int param0, int param1, int param2) {
         if (this.field_i <= param1) {
           throw new IllegalArgumentException();
         }
@@ -194,7 +194,7 @@ final class MenuSelectionState {
         this.field_d = 0;
         if (uk.clickButton != 0) {
           this.field_e = param2;
-          this.field_k = qk.field_N;
+          this.field_k = SliderWidget.field_N;
           this.field_l = uk.clickButton;
           this.field_a = true;
           this.field_m = uk.clickButton;
@@ -220,7 +220,7 @@ final class MenuSelectionState {
                 }
               }
               if (param0 >= -117) {
-                this.a(true);
+                this.isMinimumValueShortcutPressed(true);
               }
               return;
             }
@@ -234,14 +234,14 @@ final class MenuSelectionState {
                 this.field_e = param1;
                 this.field_a = true;
                 if (param0 >= -117) {
-                  this.a(true);
+                  this.isMinimumValueShortcutPressed(true);
                 }
                 return;
               }
               if (this.field_a) {
                 this.field_e = -1;
                 if (param0 >= -117) {
-                  this.a(true);
+                  this.isMinimumValueShortcutPressed(true);
                 }
                 return;
               }
@@ -258,7 +258,7 @@ final class MenuSelectionState {
                   }
                 }
                 if (param0 >= -117) {
-                  this.a(true);
+                  this.isMinimumValueShortcutPressed(true);
                 }
                 return;
               }
@@ -267,7 +267,7 @@ final class MenuSelectionState {
           if (param0 < -117) {
             return;
           }
-          this.a(true);
+          this.isMinimumValueShortcutPressed(true);
           return;
         }
         if (SecondaryNodeDeque.mouseButton == 0) {
@@ -301,7 +301,7 @@ final class MenuSelectionState {
               if (param0 < -117) {
                 return;
               }
-              this.a(true);
+              this.isMinimumValueShortcutPressed(true);
               return;
             }
             if (!this.field_a) {
@@ -309,7 +309,7 @@ final class MenuSelectionState {
                 if (param0 < -117) {
                   return;
                 }
-                this.a(true);
+                this.isMinimumValueShortcutPressed(true);
                 return;
               }
               if (0 <= param1) {
@@ -328,7 +328,7 @@ final class MenuSelectionState {
                   if (param0 < -117) {
                     return;
                   }
-                  this.a(true);
+                  this.isMinimumValueShortcutPressed(true);
                   return;
                 }
                 this.field_e = -1;
@@ -365,7 +365,7 @@ final class MenuSelectionState {
                 }
               }
               if (param0 >= -117) {
-                this.a(true);
+                this.isMinimumValueShortcutPressed(true);
               }
               return;
             }
@@ -375,7 +375,7 @@ final class MenuSelectionState {
             if (param0 < -117) {
               return;
             }
-            this.a(true);
+            this.isMinimumValueShortcutPressed(true);
             return;
           }
           if (this.field_a) {
@@ -392,14 +392,14 @@ final class MenuSelectionState {
             if (param0 < -117) {
               return;
             }
-            this.a(true);
+            this.isMinimumValueShortcutPressed(true);
             return;
           }
           if (!GameScreen.mouseMoved) {
             if (param0 < -117) {
               return;
             }
-            this.a(true);
+            this.isMinimumValueShortcutPressed(true);
             return;
           }
           if (0 > param1) {
@@ -409,7 +409,7 @@ final class MenuSelectionState {
             if (param0 < -117) {
               return;
             }
-            this.a(true);
+            this.isMinimumValueShortcutPressed(true);
             return;
           }
           if (this.field_e == param1) {
@@ -418,11 +418,11 @@ final class MenuSelectionState {
           this.field_a = true;
         }
         if (param0 >= -117) {
-          this.a(true);
+          this.isMinimumValueShortcutPressed(true);
         }
     }
 
-    final void f(int param0) {
+    final void setPendingPointerAction(int param0) {
         this.field_f = 0;
         this.field_m = 0;
         this.field_d = param0;
@@ -431,7 +431,7 @@ final class MenuSelectionState {
         }
     }
 
-    final void a(int param0, boolean param1, byte param2) {
+    final void resetSelection(int param0, boolean param1, byte param2) {
         this.field_a = param1 ? true : false;
         this.field_l = 0;
         if (this.field_a) {
@@ -443,7 +443,7 @@ final class MenuSelectionState {
         this.field_k = -27;
     }
 
-    private final int a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    private final int findMenuRowAt(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         if (param3 != -85) {
           this.field_l = -109;
           if (param0 > param6) {
@@ -475,7 +475,7 @@ final class MenuSelectionState {
         return -1;
     }
 
-    final boolean b(boolean param0) {
+    final boolean isSelectionActivated(boolean param0) {
         if (param0) {
           return false;
         }
@@ -491,11 +491,11 @@ final class MenuSelectionState {
         return true;
     }
 
-    final boolean c(byte param0) {
+    final boolean isLeftKeyPressed(byte param0) {
         if (param0 == 11) {
           return 96 == this.field_f ? true : false;
         }
-        this.c((byte) 69);
+        this.isLeftKeyPressed((byte) 69);
         return 96 == this.field_f ? true : false;
     }
 

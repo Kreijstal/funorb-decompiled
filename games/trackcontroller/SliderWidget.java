@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qk extends ButtonWidget {
+final class SliderWidget extends ButtonWidget {
     int field_P;
     static int field_N;
     static byte[][] field_M;
@@ -11,9 +11,9 @@ final class qk extends ButtonWidget {
     static String field_K;
     int field_I;
 
-    final static String b(boolean param0) {
+    final static String getLoginPasswordText(boolean param0) {
         if (param0) {
-          qk.j(125);
+          SliderWidget.createGameClock(125);
           if (IntHashTable.field_b == IndexedSpriteState.field_h) {
             return WhirlpoolDigest.field_f;
           }
@@ -25,7 +25,7 @@ final class qk extends ButtonWidget {
         return ValidatedTextField.field_T;
     }
 
-    final static String a(int param0, CharSequence param1) {
+    final static String normalizeAsciiAccountIdentifier(int param0, CharSequence param1) {
         int var4 = 0;
         int var2_int = 0;
         char[] var3 = null;
@@ -185,9 +185,9 @@ final class qk extends ButtonWidget {
         }
     }
 
-    final int a(int param0, int param1) {
+    final int getSliderTickValue(int param0, int param1) {
         if (param0 != -1) {
-          this.a(-40, 98);
+          this.getSliderTickValue(-40, 98);
           if (param1 < 0) {
             return -1;
           }
@@ -205,7 +205,7 @@ final class qk extends ButtonWidget {
         return -1;
     }
 
-    final static FrameTimer j(int param0) {
+    final static FrameTimer createGameClock(int param0) {
         if (param0 != -17514) {
           field_O = (String) null;
           return (FrameTimer) ((Object) new NanoFrameTimer());
@@ -213,18 +213,18 @@ final class qk extends ButtonWidget {
         return (FrameTimer) ((Object) new NanoFrameTimer());
     }
 
-    final int c(boolean param0) {
+    final int getSliderTickCount(boolean param0) {
         if (!param0) {
-          qk.b(true);
+          SliderWidget.getLoginPasswordText(true);
           return this.field_J.size(-1);
         }
         return this.field_J.size(-1);
     }
 
-    final int k(int param0) {
+    final int getSliderMaximum(int param0) {
         if (param0 != 26856) {
           byte[] var3 = (byte[]) null;
-          qk.storeBytes((byte[]) null, true, (byte) 68);
+          SliderWidget.storeBytes((byte[]) null, true, (byte) 68);
           return this.field_L;
         }
         return this.field_L;
@@ -239,7 +239,7 @@ final class qk extends ButtonWidget {
         }
     }
 
-    private qk() throws Throwable {
+    private SliderWidget() throws Throwable {
         throw new Error();
     }
 

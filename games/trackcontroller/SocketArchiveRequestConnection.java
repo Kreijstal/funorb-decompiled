@@ -97,7 +97,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               LevelView.field_C.position = 0;
               LevelView.field_C.writeByte(14, (byte) -72);
               LevelView.field_C.writeByte(AccountNameAvailabilityValidator.field_o.getCredentialKind(false).field_b, (byte) -100);
-              MovingBlock.a(-1, -1);
+              MovingBlock.flushPendingGamePackets(-1, -1);
               SoundCache.field_a = ArchiveLoadingStage.field_d;
             }
             if (SoundCache.field_a == ArchiveLoadingStage.field_d &&
@@ -116,7 +116,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               DiskArchiveStore.a(8, false)) {
               MouseWheelInput.field_d = HyperlinkRenderer.field_a.readLong((byte) 110);
               HyperlinkRenderer.field_a.position = 0;
-              md.a(AccountNameAvailabilityValidator.field_o, param5, param1, -1, param0);
+              md.writeLoginPacket(AccountNameAvailabilityValidator.field_o, param5, param1, -1, param0);
               SoundCache.field_a = ca.field_b;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -176,7 +176,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               }
               IntrusiveDequeCursor.field_a = HyperlinkRenderer.field_a.readString(0);
               var11 = (CharSequence) ((Object) IntrusiveDequeCursor.field_a);
-              dd.field_p = r.normalizeAccountName(var11, -11133);
+              HighlightedTextWidgetRenderer.field_p = r.normalizeAccountName(var11, -11133);
               si.field_d = HyperlinkRenderer.field_a.readUnsignedByte(16383);
               SoundCache.field_a = ka.field_b;
               if (AccountNameAvailabilityValidator.field_o.getCredentialKind(false) != NameSuggestionsPanel.field_M) {

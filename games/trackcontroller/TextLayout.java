@@ -22,7 +22,7 @@ abstract class TextLayout {
             field_c = (String) null;
           }
           var3 = (CharSequence) ((Object) param1);
-          stackIn_3_0 = dd.field_p.equals(r.normalizeAccountName(var3, -11133));
+          stackIn_3_0 = HighlightedTextWidgetRenderer.field_p.equals(r.normalizeAccountName(var3, -11133));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

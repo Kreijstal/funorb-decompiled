@@ -64,14 +64,14 @@ final class LoginMethod {
           String var15 = null;
           String var16 = null;
           int var17 = 0;
-          kj var18 = null;
+          PendingReflectionCheck var18 = null;
           byte[][] var19 = null;
           String var20 = null;
           byte[][] var21 = null;
           int var13Lifetime1;
           var14 = TrackController.field_F ? 1 : 0;
           try {
-            var18 = new kj();
+            var18 = new PendingReflectionCheck();
             var18.field_n = param3.readUnsignedByte(16383);
             var18.field_w = param3.readInt((byte) 113);
             var18.field_j = new PlatformTask[var18.field_n];

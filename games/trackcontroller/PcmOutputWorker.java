@@ -563,7 +563,7 @@ final class PcmOutputWorker implements Runnable {
         return (byte) var2Lifetime2;
     }
 
-    final static PendingRankingTableRequest a(int param0, int param1, int param2, int param3, byte param4) {
+    final static PendingRankingTableRequest getOrRequestRankingTable(int param0, int param1, int param2, int param3, byte param4) {
         int var6 = TrackController.field_F ? 1 : 0;
         PendingRankingTableRequest var5 = (PendingRankingTableRequest) (LevelData.field_s.first(2));
         while (var5 != null) {

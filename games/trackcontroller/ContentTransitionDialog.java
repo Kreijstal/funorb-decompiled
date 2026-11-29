@@ -60,7 +60,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         RuntimeException decompiledCaughtException = null;
         try {
           this.field_V = param0;
-          if (dc.field_w != this.field_ab) {
+          if (SpriteBackedButtonRenderer.field_w != this.field_ab) {
             if (ArchiveSource.field_c != this.field_ab) {
               this.field_ab = ArchiveSource.field_c;
               this.field_U = 0;
@@ -140,7 +140,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             }
             return super.advanceDialogAnimation(-94);
           }
-          this.field_ab = dc.field_w;
+          this.field_ab = SpriteBackedButtonRenderer.field_w;
           this.resizeDialog(this.field_V.field_x + 12, this.field_S, false, this.field_V.field_u + 12 + this.field_W);
           this.field_cb.field_H = 0;
           this.field_U = 0;

@@ -9,14 +9,14 @@ final class lg {
 
     final static boolean c(int param0) {
         int var2 = 0;
-        kj var1 = null;
+        PendingReflectionCheck var1 = null;
         RuntimeException var1_ref = null;
         int var3 = 0;
-        kj var4 = null;
+        PendingReflectionCheck var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = TrackController.field_F ? 1 : 0;
         try {
-          var4 = (kj) (si.field_a.first(2));
+          var4 = (PendingReflectionCheck) (si.field_a.first(2));
           var1 = var4;
           if (var1 == null) {
             return false;

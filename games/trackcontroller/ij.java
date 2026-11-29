@@ -115,7 +115,7 @@ final class ij implements WidgetRenderer {
           if (param2 > -120) {
             ij.alwaysTrue(63);
           }
-          MovingBlock.a(param0, 0, param1);
+          MovingBlock.writeProgressSubmissionPacket(param0, 0, param1);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "ij.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
@@ -498,9 +498,9 @@ final class ij implements WidgetRenderer {
             var4Lifetime3++;
           }
           if (TextFieldValidator.field_h == 2) {
-            GzipDecompressor.field_f.a(-1, -1, param2, 113);
+            GzipDecompressor.field_f.resetSelectionMode(-1, -1, param2, 113);
           } else {
-            GzipDecompressor.field_f.a(0, GameScreen.b(fg.mouseY, 0, kf.mouseX), param2, 106);
+            GzipDecompressor.field_f.resetSelectionMode(0, GameScreen.b(fg.mouseY, 0, kf.mouseX), param2, 106);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

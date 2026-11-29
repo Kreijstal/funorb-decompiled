@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class dd extends DefaultTextWidgetRenderer {
+class HighlightedTextWidgetRenderer extends DefaultTextWidgetRenderer {
     static int field_o;
     static String field_p;
 
@@ -16,13 +16,13 @@ class dd extends DefaultTextWidgetRenderer {
         }
     }
 
-    dd(BitmapFont param0, int param1) {
+    HighlightedTextWidgetRenderer(BitmapFont param0, int param1) {
         super(param0, 4, 2, 2, 2, param1, -1, 0, 1, param0.field_G, -1, 2147483647, false);
     }
 
-    final static boolean c(byte param0) {
+    final static boolean pollMasterArchiveIndex(byte param0) {
         if (param0 < 6) {
-          dd.clearStaticReferences(30);
+          HighlightedTextWidgetRenderer.clearStaticReferences(30);
           return ij.field_d.loadMasterIndex(-119);
         }
         return ij.field_d.loadMasterIndex(-119);
@@ -51,7 +51,7 @@ class dd extends DefaultTextWidgetRenderer {
         field_p = null;
     }
 
-    dd(int param0) {
+    HighlightedTextWidgetRenderer(int param0) {
         this(gk.field_c, param0);
     }
 

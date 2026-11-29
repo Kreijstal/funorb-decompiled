@@ -18,16 +18,16 @@ final class PendingAchievementQuery extends IntrusiveNode {
         Model.field_U = 0;
     }
 
-    final static kh buildAccountValidationIdentifier(int param0) {
+    final static LoginIdentifier buildAccountValidationIdentifier(int param0) {
         String var1 = EmailFormatValidator.h(0);
         if (var1 != null &&
           0 <= var1.indexOf('@')) {
           var1 = "";
         }
         if (param0 >= 36) {
-          return new kh(EmailFormatValidator.h(0), PendingAchievementSubmission.isAccountNameValidationActive((byte) 41));
+          return new LoginIdentifier(EmailFormatValidator.h(0), PendingAchievementSubmission.isAccountNameValidationActive((byte) 41));
         }
-        return (kh) null;
+        return (LoginIdentifier) null;
     }
 
     PendingAchievementQuery() {

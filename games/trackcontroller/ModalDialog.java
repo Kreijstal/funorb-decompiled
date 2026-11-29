@@ -92,7 +92,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           return;
         }
         if (MidiInstrumentEnvelope.field_b[param0].isLinked(param1 ^ 10000536)) {
-          fe.a(MidiInstrumentEnvelope.field_b[param0], 2);
+          fe.removeSoundEffectStream(MidiInstrumentEnvelope.field_b[param0], 2);
           return;
         }
     }

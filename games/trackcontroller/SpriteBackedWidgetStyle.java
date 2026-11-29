@@ -315,7 +315,7 @@ final class SpriteBackedWidgetStyle {
               var38 = var38 + var32 * 65793;
               var39 = (var30 * var35 & -16711924) >>> 8 | var36 * var30 >>> 8 & -738132224;
               var39 = var39 + var33 * 65793;
-              dc.a(var27, 1581360577, 255 & var39, var23, var22, var39 >> 16, var38 >> 16, var26, 255 & var37 >> 8, var24, var37 & 255, (65487 & var39) >> 8, var38 >> 8 & 255, var37 >> 16, 255 & var38, var25);
+              SpriteBackedButtonRenderer.drawHalfBlendedShadedTriangle(var27, 1581360577, 255 & var39, var23, var22, var39 >> 16, var38 >> 16, var26, 255 & var37 >> 8, var24, var37 & 255, (65487 & var39) >> 8, var38 >> 8 & 255, var37 >> 16, 255 & var38, var25);
             }
             var44++;
           }

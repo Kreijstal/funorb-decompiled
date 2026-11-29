@@ -66,7 +66,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         try {
           this.field_C = param0;
           this.field_E = new ButtonWidget(ConfirmedEmailAvailabilityValidator.field_m, (WidgetEventListener) null);
-          this.field_E.field_y = (WidgetRenderer) ((Object) new dc());
+          this.field_E.field_y = (WidgetRenderer) ((Object) new SpriteBackedButtonRenderer());
           var7 = PendingProgressSubmission.substituteIndexedPlaceholders((byte) -81, new String[]{this.getAgreementLinkOpeningTag(0), this.getAgreementLinkClosingTag(11844)}, qd.field_b);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(gk.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, gk.field_c.field_G, -1, 2147483647, true);
@@ -174,9 +174,9 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         RuntimeException decompiledCaughtException = null;
         long var2_long = 0L;
         RuntimeException var2 = null;
-        wa var4_ref_wa = null;
+        DelayedInboundPacket var4_ref_wa = null;
         int var4 = 0;
-        wa var5 = null;
+        DelayedInboundPacket var5 = null;
         int var7 = 0;
         var7 = TrackController.field_F ? 1 : 0;
         try {
@@ -186,7 +186,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           var2_long = qg.correctedCurrentTimeMillis(param1);
           if (s.field_b != 0 &&
             AccountRegistrationPanel.field_K < 0) {
-            var4_ref_wa = (wa) (MeshMaterial.field_f.first(2));
+            var4_ref_wa = (DelayedInboundPacket) (MeshMaterial.field_f.first(2));
             if (var4_ref_wa != null &&
               var4_ref_wa.field_l < var2_long) {
               var4_ref_wa.unlink(-60);
@@ -230,7 +230,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
                 var4 = 0;
               }
             }
-            var5 = new wa((long)var4 + var2_long, AccountRegistrationPanel.field_K, new byte[ConfirmedEmailAvailabilityValidator.field_o]);
+            var5 = new DelayedInboundPacket((long)var4 + var2_long, AccountRegistrationPanel.field_K, new byte[ConfirmedEmailAvailabilityValidator.field_o]);
             for (var6 = 0; var6 < ConfirmedEmailAvailabilityValidator.field_o; var6++) {
               var5.field_m[var6] = HyperlinkRenderer.field_a.payload[var6];
             }

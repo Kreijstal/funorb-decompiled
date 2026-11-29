@@ -26,15 +26,15 @@ final class jd implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var11 = 0;
-        qk var12 = null;
+        SliderWidget var12 = null;
         var11 = TrackController.field_F ? 1 : 0;
         try {
-          if (param1 instanceof qk) {
+          if (param1 instanceof SliderWidget) {
             stackIn_4_0 = (UiWidget) (param1);
           } else {
             stackIn_4_0 = null;
           }
-          var12 = (qk) (stackIn_4_0);
+          var12 = (SliderWidget) (stackIn_4_0);
           SoftwareRasterizer.fillRectangle(param1.field_p + param4, param1.field_m + param2, param1.field_x, param1.field_u, this.field_a);
           if (var12 == null) {
           }
@@ -42,8 +42,8 @@ final class jd implements WidgetRenderer {
           var8 = param1.field_p + param4 + var12.field_I;
           var9 = var12.field_P + (param1.field_m + param2);
           SoftwareRasterizer.drawLine(var8, var9, var8 + var7, var9, this.field_k);
-          for (var10 = -1 + var12.c(true); var10 >= 0; var10--) {
-            SoftwareRasterizer.fillCircle(var12.a(param0 ^ 24968, var10) * var7 / var12.k(26856) + var8, var9, this.field_i, this.field_b);
+          for (var10 = -1 + var12.getSliderTickCount(true); var10 >= 0; var10--) {
+            SoftwareRasterizer.fillCircle(var12.getSliderTickValue(param0 ^ 24968, var10) * var7 / var12.getSliderMaximum(26856) + var8, var9, this.field_i, this.field_b);
           }
           if (param0 != -24969) {
             return;

@@ -131,7 +131,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         StringBuilder stackIn_62_1 = null;
         String stackIn_63_2 = null;
         RuntimeException decompiledCaughtException = null;
-        dc var6 = null;
+        SpriteBackedButtonRenderer var6 = null;
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
@@ -174,9 +174,9 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_J = new ButtonWidget(MeshMaterial.field_b, (WidgetEventListener) null);
             this.field_H.field_B = false;
           }
-          this.field_H.field_y = (WidgetRenderer) ((Object) new dd(10000536));
+          this.field_H.field_y = (WidgetRenderer) ((Object) new HighlightedTextWidgetRenderer(10000536));
           this.field_F.field_y = (WidgetRenderer) ((Object) new ql(10000536));
-          var6 = new dc();
+          var6 = new SpriteBackedButtonRenderer();
           this.field_G.field_y = (WidgetRenderer) ((Object) var6);
           if (this.field_J != null) {
             this.field_J.field_y = (WidgetRenderer) ((Object) var6);
@@ -192,7 +192,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             if (!this.field_I) {
               this.field_J.field_y = (WidgetRenderer) ((Object) new HyperlinkRenderer());
             } else {
-              this.field_J.field_n = kh.field_b;
+              this.field_J.field_n = LoginIdentifier.field_b;
               this.field_J.field_y = (WidgetRenderer) ((Object) new HyperlinkRenderer());
             }
           } else {

@@ -87,7 +87,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements ButtonL
             NameSuggestionsPanel.readHuffmanCompressedText(83, (PacketBuffer) null, -120);
           }
           if (ArchiveLoadingProgress.decodeArchivedSpriteSheet(param1, param0, 1, param2)) {
-            stackIn_6_0 = MovingBlock.d(-104);
+            stackIn_6_0 = MovingBlock.buildDecodedIndexedSpriteFrames(-104);
             return stackIn_6_0;
           }
           stackIn_4_0 = null;

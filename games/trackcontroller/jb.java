@@ -13,7 +13,7 @@ final class jb {
             PlatformTaskDispatcher var5 = (PlatformTaskDispatcher) null;
             jb.a((byte) -108, true, (MidiPlayer) null, -51, (java.awt.Component) null, 84, (PlatformTaskDispatcher) null, 73);
           }
-          jf.e(640);
+          jf.resetAccountLoginState(640);
           AlphaWidgetContainer.field_E.closeAllDialogs(24910);
           LevelView.field_y = new LoginPanel(qg.field_c, (String) null, SavedRasterState.field_o, param2, param1);
           GameApplet.field_g = new StandardContentDialog(AlphaWidgetContainer.field_E, LevelView.field_y);

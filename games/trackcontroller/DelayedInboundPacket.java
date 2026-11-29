@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wa extends IntrusiveNode {
+final class DelayedInboundPacket extends IntrusiveNode {
     int field_i;
     static String[] field_k;
     static String field_j;
@@ -16,7 +16,7 @@ final class wa extends IntrusiveNode {
         int var1 = -98 / ((param0 + 19) / 58);
     }
 
-    wa(long param0, int param1, byte[] param2) {
+    DelayedInboundPacket(long param0, int param1, byte[] param2) {
         try {
           this.field_m = param2;
           this.field_i = param1;

@@ -52,9 +52,9 @@ final class ak {
           MusicPatchPcmStream.field_n = ab.a("commonui", -15383, "jagex_logo_grey", param1);
           BufferedCacheFile.field_l = ib.loadNamedSpriteFrames(10, "commonui", param1, "button");
           TrackController.field_D = uj.loadNamedRgbSpriteFrames("validation", param1, (byte) -109, "commonui");
-          fk.field_a = (BitmapFont) ((Object) kh.a(param2, "arezzo12", param1, "commonui", 1));
-          gk.field_c = (BitmapFont) ((Object) kh.a(param2, "arezzo14", param1, "commonui", 1));
-          p.field_a = (BitmapFont) ((Object) kh.a(param2, "arezzo14bold", param1, "commonui", 1));
+          fk.field_a = (BitmapFont) ((Object) LoginIdentifier.loadPaletteBitmapFontByName(param2, "arezzo12", param1, "commonui", 1));
+          gk.field_c = (BitmapFont) ((Object) LoginIdentifier.loadPaletteBitmapFontByName(param2, "arezzo14", param1, "commonui", 1));
+          p.field_a = (BitmapFont) ((Object) LoginIdentifier.loadPaletteBitmapFontByName(param2, "arezzo14bold", param1, "commonui", 1));
           var17 = new Sprite(param0.getFileByName("button.gif", -1, ""), (java.awt.Component) ((Object) QuickChatPhraseCache.field_f));
           PendingRankingTableRequest.loadNamedIndexedSprite("dropdown", param1, "commonui", 17);
           var5 = ie.loadNamedIndexedSpriteFrames("commonui", param1, "screen_options", 124);
@@ -77,7 +77,7 @@ final class ak {
             var14 = var6[var9];
             IndexedSprite[] var10 = var14;
             for (var11_int = 0; var14.length > var11_int; var11_int++) {
-              var14[var11_int] = ei.copyIndexedSpriteWithPalette(0, var5[var9], var19[var11_int]);
+              var14[var11_int] = PendingByteArrayWrite.copyIndexedSpriteWithPalette(0, var5[var9], var19[var11_int]);
             }
           }
           var9Lifetime1 = var17.field_q;

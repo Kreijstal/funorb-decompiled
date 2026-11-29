@@ -278,7 +278,7 @@ final class SocialContactEntry extends InheritableWidgetStyle {
           AccountNameValidationResult.field_f = new int[StatefulWidgetTheme.field_o];
           PendingAchievementSubmission.field_p = new int[StatefulWidgetTheme.field_o];
           IterableNodeHashTable.field_b = new boolean[StatefulWidgetTheme.field_o];
-          qk.field_M = new byte[StatefulWidgetTheme.field_o][];
+          SliderWidget.field_M = new byte[StatefulWidgetTheme.field_o][];
           vb.field_a = new int[StatefulWidgetTheme.field_o];
           var2.position = -(StatefulWidgetTheme.field_o * 8) + (param1.length - 7);
           ab.field_a = var2.readUnsignedShort((byte) -57);
@@ -349,7 +349,7 @@ final class SocialContactEntry extends InheritableWidgetStyle {
               var6 = AccountNameValidationResult.field_f[var4];
               var7 = var6 * var5;
               var8 = new byte[var7];
-              qk.field_M[var4] = var8;
+              SliderWidget.field_M[var4] = var8;
               var9 = new byte[var7];
               fk.field_d[var4] = var9;
               var10 = 0;

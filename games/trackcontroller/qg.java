@@ -8,7 +8,7 @@ final class qg {
 
     final static String b(int param0) {
         if (!MenuSelectionState.field_j && ModalDialogHost.field_H >= ib.field_d &&
-          !(kj.field_r + ib.field_d <= ModalDialogHost.field_H)) {
+          !(PendingReflectionCheck.field_r + ib.field_d <= ModalDialogHost.field_H)) {
           return ClientException.field_f;
         }
         if (param0 == 32) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dc extends DefaultTextWidgetRenderer {
+final class SpriteBackedButtonRenderer extends DefaultTextWidgetRenderer {
     private int field_u;
     static jb field_w;
     private int field_q;
@@ -35,7 +35,7 @@ final class dc extends DefaultTextWidgetRenderer {
             param3 = param3 & ((ButtonWidget) (param1)).field_B;
           }
           if (param0 != -24969) {
-            dc.clearDeclaredStaticReferences((byte) -91);
+            SpriteBackedButtonRenderer.clearDeclaredStaticReferences((byte) -91);
           }
           if (!param3) {
             stackIn_15_0 = this.field_q;
@@ -47,7 +47,7 @@ final class dc extends DefaultTextWidgetRenderer {
             }
           }
           var7 = stackIn_15_0;
-          MouseInputHandler.a(param2 + param1.field_m + (param1.field_u - this.field_t[0].field_v >> 1), (byte) -128, var7, param1.field_x, this.field_t, param1.field_p + param4);
+          MouseInputHandler.drawTintedHorizontalThreeSlice(param2 + param1.field_m + (param1.field_u - this.field_t[0].field_v >> 1), (byte) -128, var7, param1.field_x, this.field_t, param1.field_p + param4);
           stackIn_18_0 = (!param3) ? 7105644 : 16777215;
           var8 = stackIn_18_0;
           this.field_k.drawParagraph(param1.field_s, param4 + param1.field_p, param1.field_m + param2 - 2, param1.field_x, param1.field_u, var8, -1, 1, 1, this.field_k.field_G);
@@ -75,14 +75,14 @@ final class dc extends DefaultTextWidgetRenderer {
           field_r = null;
           return;
         }
-        dc.clearDeclaredStaticReferences((byte) -11);
+        SpriteBackedButtonRenderer.clearDeclaredStaticReferences((byte) -11);
         field_o = null;
         field_w = null;
         field_p = null;
         field_r = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
+    final static void drawHalfBlendedShadedTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
         int var17 = TrackController.field_F ? 1 : 0;
         if (param1 != 1581360577) {
           return;
@@ -110,7 +110,7 @@ final class dc extends DefaultTextWidgetRenderer {
         ld.a(param2, param13, param12, param11, param9, param4, param6, param5, param0, param3, param14, param15, param7, true, param8, SoftwareRasterizer.pixels, param10);
     }
 
-    private dc(int param0, int param1, int param2) {
+    private SpriteBackedButtonRenderer(int param0, int param1, int param2) {
         this.field_v = param0;
         this.field_t = BufferedCacheFile.field_l;
         this.field_q = param2;
@@ -118,7 +118,7 @@ final class dc extends DefaultTextWidgetRenderer {
         this.field_k = p.field_a;
     }
 
-    public dc() {
+    public SpriteBackedButtonRenderer() {
         this(2188450, 2591221, 9543);
     }
 

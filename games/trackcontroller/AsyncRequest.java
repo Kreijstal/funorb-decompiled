@@ -62,15 +62,15 @@ abstract class AsyncRequest extends DualLinkNode {
             ValidatedTextField.field_Y = new int[2 * (param2 + param0)];
           }
           if (param1 == -14032) {
-            if (dc.field_r == null ||
-              !(dc.field_r.length >= param0)) {
-              dc.field_r = new boolean[param0 * 2];
+            if (SpriteBackedButtonRenderer.field_r == null ||
+              !(SpriteBackedButtonRenderer.field_r.length >= param0)) {
+              SpriteBackedButtonRenderer.field_r = new boolean[param0 * 2];
             }
           } else {
             field_p = (GameScreen[]) null;
-            if (dc.field_r == null ||
-              !(dc.field_r.length >= param0)) {
-              dc.field_r = new boolean[param0 * 2];
+            if (SpriteBackedButtonRenderer.field_r == null ||
+              !(SpriteBackedButtonRenderer.field_r.length >= param0)) {
+              SpriteBackedButtonRenderer.field_r = new boolean[param0 * 2];
             }
           }
         } else {
@@ -97,9 +97,9 @@ abstract class AsyncRequest extends DualLinkNode {
               if (param1 != -14032) {
                 field_p = (GameScreen[]) null;
               }
-              if (dc.field_r == null ||
-                !(dc.field_r.length >= param0)) {
-                dc.field_r = new boolean[param0 * 2];
+              if (SpriteBackedButtonRenderer.field_r == null ||
+                !(SpriteBackedButtonRenderer.field_r.length >= param0)) {
+                SpriteBackedButtonRenderer.field_r = new boolean[param0 * 2];
               }
             } else {
               if (ValidatedTextField.field_Y.length < param0 + param2) {
@@ -107,21 +107,21 @@ abstract class AsyncRequest extends DualLinkNode {
                 if (param1 != -14032) {
                   field_p = (GameScreen[]) null;
                 }
-                if (dc.field_r == null ||
-                  !(dc.field_r.length >= param0)) {
-                  dc.field_r = new boolean[param0 * 2];
+                if (SpriteBackedButtonRenderer.field_r == null ||
+                  !(SpriteBackedButtonRenderer.field_r.length >= param0)) {
+                  SpriteBackedButtonRenderer.field_r = new boolean[param0 * 2];
                 }
               } else {
                 if (param1 == -14032) {
-                  if (dc.field_r == null ||
-                    !(dc.field_r.length >= param0)) {
-                    dc.field_r = new boolean[param0 * 2];
+                  if (SpriteBackedButtonRenderer.field_r == null ||
+                    !(SpriteBackedButtonRenderer.field_r.length >= param0)) {
+                    SpriteBackedButtonRenderer.field_r = new boolean[param0 * 2];
                   }
                 } else {
                   field_p = (GameScreen[]) null;
-                  if (dc.field_r == null ||
-                    !(dc.field_r.length >= param0)) {
-                    dc.field_r = new boolean[param0 * 2];
+                  if (SpriteBackedButtonRenderer.field_r == null ||
+                    !(SpriteBackedButtonRenderer.field_r.length >= param0)) {
+                    SpriteBackedButtonRenderer.field_r = new boolean[param0 * 2];
                   }
                 }
               }
@@ -148,9 +148,9 @@ abstract class AsyncRequest extends DualLinkNode {
               if (param1 != -14032) {
                 field_p = (GameScreen[]) null;
               }
-              if (dc.field_r == null ||
-                !(dc.field_r.length >= param0)) {
-                dc.field_r = new boolean[param0 * 2];
+              if (SpriteBackedButtonRenderer.field_r == null ||
+                !(SpriteBackedButtonRenderer.field_r.length >= param0)) {
+                SpriteBackedButtonRenderer.field_r = new boolean[param0 * 2];
               }
             } else {
               if (qf.field_a.length >= param0) {
@@ -169,9 +169,9 @@ abstract class AsyncRequest extends DualLinkNode {
                 if (param1 != -14032) {
                   field_p = (GameScreen[]) null;
                 }
-                if (dc.field_r == null ||
-                  !(dc.field_r.length >= param0)) {
-                  dc.field_r = new boolean[param0 * 2];
+                if (SpriteBackedButtonRenderer.field_r == null ||
+                  !(SpriteBackedButtonRenderer.field_r.length >= param0)) {
+                  SpriteBackedButtonRenderer.field_r = new boolean[param0 * 2];
                 }
               } else {
                 qf.field_a = new int[param0 * 2];
@@ -190,9 +190,9 @@ abstract class AsyncRequest extends DualLinkNode {
                 if (param1 != -14032) {
                   field_p = (GameScreen[]) null;
                 }
-                if (dc.field_r == null ||
-                  !(dc.field_r.length >= param0)) {
-                  dc.field_r = new boolean[param0 * 2];
+                if (SpriteBackedButtonRenderer.field_r == null ||
+                  !(SpriteBackedButtonRenderer.field_r.length >= param0)) {
+                  SpriteBackedButtonRenderer.field_r = new boolean[param0 * 2];
                 }
               }
             }

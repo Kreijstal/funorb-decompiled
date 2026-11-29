@@ -16,13 +16,13 @@ final class MovingBlock extends IntrusiveNode {
     int tileValue;
     int progress;
 
-    final static IndexedSprite[] d(int param0) {
+    final static IndexedSprite[] buildDecodedIndexedSpriteFrames(int param0) {
         int var4 = TrackController.field_F ? 1 : 0;
         IndexedSprite[] var1 = new IndexedSprite[StatefulWidgetTheme.field_o];
         int var2 = 0;
         int var3 = 112 / ((-44 - param0) / 39);
         while (var2 < StatefulWidgetTheme.field_o) {
-          var1[var2] = new IndexedSprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], PendingAchievementSubmission.field_p[var2], AccountNameValidationResult.field_f[var2], qk.field_M[var2], CrossfadingMidiPcmStream.field_z);
+          var1[var2] = new IndexedSprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], PendingAchievementSubmission.field_p[var2], AccountNameValidationResult.field_f[var2], SliderWidget.field_M[var2], CrossfadingMidiPcmStream.field_z);
           var2++;
         }
         HuffmanTextDecoder.clearSpriteDecodeBuffers(112);
@@ -36,7 +36,7 @@ final class MovingBlock extends IntrusiveNode {
         field_p = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void flushPendingGamePackets(int param0, int param1) {
         try {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
@@ -76,7 +76,7 @@ final class MovingBlock extends IntrusiveNode {
         this.row = this.row + this.rowStep;
     }
 
-    final static void a(PendingProgressSubmission param0, int param1, int param2) {
+    final static void writeProgressSubmissionPacket(PendingProgressSubmission param0, int param1, int param2) {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {
@@ -107,7 +107,7 @@ final class MovingBlock extends IntrusiveNode {
         return this.progress < 26 ? true : false;
     }
 
-    final static int a(String param0, boolean param1, int param2, kh param3, int param4, int param5, kh param6) {
+    final static int pollAccountCreationOrLookupRequest(String param0, boolean param1, int param2, LoginIdentifier param3, int param4, int param5, LoginIdentifier param6) {
         int var12 = 0;
         int stackIn_5_0 = 0;
         PacketBuffer stackIn_17_0 = null;
@@ -148,10 +148,10 @@ final class MovingBlock extends IntrusiveNode {
         int var9Lifetime3;
         var13 = TrackController.field_F ? 1 : 0;
         try {
-          var14 = param3.b(-108);
+          var14 = param3.getIdentifier(-108);
           var11_ref_String = var14;
           var11_ref_StringLifetime1 = var14;
-          var8 = param6.b(-117);
+          var8 = param6.getIdentifier(-117);
           var11_ref_StringLifetime2 = var8;
           var11_ref_StringLifetime3 = var8;
           if (null == r.field_i &&
@@ -167,14 +167,14 @@ final class MovingBlock extends IntrusiveNode {
               PasswordValidator.field_p.writeInt(false, ta.field_c.nextInt());
               PasswordValidator.field_p.writeInt(false, ta.field_c.nextInt());
               stackIn_17_0 = PasswordValidator.field_p;
-              if (param3.a(-107)) {
+              if (param3.shouldIncludeIdentifierInRequest(-107)) {
                 stackIn_18_1 = var14;
               } else {
                 stackIn_18_1 = "";
               }
               ((PacketBuffer) (Object) stackIn_17_0).writePrefixedString(stackIn_18_1, 115);
               stackIn_20_0 = PasswordValidator.field_p;
-              if (!param6.a(-46)) {
+              if (!param6.shouldIncludeIdentifierInRequest(-46)) {
                 stackIn_21_1 = "";
               } else {
                 stackIn_21_1 = var8;
@@ -196,7 +196,7 @@ final class MovingBlock extends IntrusiveNode {
               PasswordValidator.field_p.writePrefixedString(var14, 106);
               PasswordValidator.field_p.writePrefixedString(var8, 124);
               var15 = (CharSequence) ((Object) param0);
-              PasswordValidator.field_p.writePrefixedString(qk.a(-128, var15), 119);
+              PasswordValidator.field_p.writePrefixedString(SliderWidget.normalizeAsciiAccountIdentifier(-128, var15), 119);
               PasswordValidator.field_p.writeShort(param4, (byte) -119);
               PasswordValidator.field_p.writeByte(param2, (byte) -98);
               PasswordValidator.field_p.writeByte(var9, (byte) -66);
@@ -211,7 +211,7 @@ final class MovingBlock extends IntrusiveNode {
               NodeHashTableIterator.a(EmailLoginCredentials.field_d, LevelView.field_C, DraggableWidgetContainer.field_N, 0, PasswordValidator.field_p);
               LevelView.field_C.backpatchShortLength(-var10 + LevelView.field_C.position, (byte) -96);
             }
-            MovingBlock.a(-1, -1);
+            MovingBlock.flushPendingGamePackets(-1, -1);
             SoundCache.field_a = EmailFormatValidator.field_m;
           }
           if (SoundCache.field_a == EmailFormatValidator.field_m &&

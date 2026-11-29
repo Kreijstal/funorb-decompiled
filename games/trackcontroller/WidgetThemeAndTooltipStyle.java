@@ -150,7 +150,7 @@ final class WidgetThemeAndTooltipStyle {
         }
     }
 
-    final static void a(int param0) {
+    final static void acknowledgeQueuedValueRequest(int param0) {
         if (param0 != 1) {
           field_f = (int[]) null;
         }
@@ -392,14 +392,14 @@ final class WidgetThemeAndTooltipStyle {
         field_f = null;
         field_s = null;
         if (param0 != 3) {
-          WidgetThemeAndTooltipStyle.a(-15);
+          WidgetThemeAndTooltipStyle.acknowledgeQueuedValueRequest(-15);
         }
         field_o = null;
         field_l = null;
         field_i = null;
     }
 
-    final static void a(jf param0, int param1, int param2) {
+    final static void writeBytePairRequestPacket(jf param0, int param1, int param2) {
         BitPacketBuffer var3 = LevelView.field_C;
         var3.writeCipheredByte(param2, 7);
         var3.writeByte(param0.field_m, (byte) -89);

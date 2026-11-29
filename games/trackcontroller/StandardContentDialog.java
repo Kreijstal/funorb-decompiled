@@ -117,7 +117,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             return null;
           }
           if (param2 < -123) {
-            stackIn_7_0 = kj.buildFirstDecodedIndexedSprite((byte) 106);
+            stackIn_7_0 = PendingReflectionCheck.buildFirstDecodedIndexedSprite((byte) 106);
             return stackIn_7_0;
           }
           stackIn_5_0 = (IndexedSprite) null;

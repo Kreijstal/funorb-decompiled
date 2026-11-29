@@ -93,10 +93,10 @@ final class gk {
           var13 = HyperlinkRenderer.field_a;
           var15 = var13;
           var2 = var15.readUnsignedByte(16383);
-          var3 = (jf) (ei.field_m.first(param0 + 128));
+          var3 = (jf) (PendingByteArrayWrite.field_m.first(param0 + 128));
           while (var3 != null) {
             if (~var3.field_m != ~var2) {
-              var3 = (jf) (ei.field_m.next(10));
+              var3 = (jf) (PendingByteArrayWrite.field_m.next(10));
               continue;
             }
             break;

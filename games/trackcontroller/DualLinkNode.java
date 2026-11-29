@@ -9,18 +9,18 @@ class DualLinkNode extends IntrusiveNode {
     static int field_i;
     static Sprite[] field_l;
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingByteArrayWrites(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
-        ei var4 = null;
+        PendingByteArrayWrite var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = TrackController.field_F ? 1 : 0;
         try {
-          var4 = (ei) (DraggableWidgetContainer.field_H.first(2));
+          var4 = (PendingByteArrayWrite) (DraggableWidgetContainer.field_H.first(2));
           while (var4 != null) {
-            kc.a(param1, (byte) 75, var4);
-            var4 = (ei) (DraggableWidgetContainer.field_H.next(10));
+            kc.writeByteArrayRequestPacket(param1, (byte) 75, var4);
+            var4 = (PendingByteArrayWrite) (DraggableWidgetContainer.field_H.next(10));
           }
           if (param0 != 4) {
             field_n = (QuickChatParameterType) null;

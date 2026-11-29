@@ -62,7 +62,7 @@ abstract class FrameTimer {
           if (null != AsyncRequest.field_u) {
             return;
           }
-          if (ag.field_b) {
+          if (LeaderboardPlayerName.field_b) {
             ij.showSessionMenu((byte) 111, var3, param1);
           }
           return;
@@ -88,7 +88,7 @@ abstract class FrameTimer {
         if (null != AsyncRequest.field_u) {
           return;
         }
-        if (!ag.field_b) {
+        if (!LeaderboardPlayerName.field_b) {
           return;
         }
         ij.showSessionMenu((byte) 111, var3Lifetime1, param1);

@@ -204,10 +204,10 @@ final class cl {
             var4 = (Sprite[]) null;
             cl.a((Sprite[]) null, -82, 53, -34, 34, -30);
           }
-          var5 = (jf) (ei.field_m.first(param0 - 5));
+          var5 = (jf) (PendingByteArrayWrite.field_m.first(param0 - 5));
           while (var5 != null) {
-            WidgetThemeAndTooltipStyle.a(var5, param0 - 3, param1);
-            var5 = (jf) (ei.field_m.next(10));
+            WidgetThemeAndTooltipStyle.writeBytePairRequestPacket(var5, param0 - 3, param1);
+            var5 = (jf) (PendingByteArrayWrite.field_m.next(10));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

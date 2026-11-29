@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ql extends dd {
+final class ql extends HighlightedTextWidgetRenderer {
     static String field_q;
 
     final String resolveDisplayText(byte param0, UiWidget param1) {

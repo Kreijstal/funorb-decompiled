@@ -987,7 +987,7 @@ final class MidiPlayer extends PcmStream {
         }
         for (var2 = 0; var2 < StatefulWidgetTheme.field_o; var2++) {
           var3 = AccountNameValidationResult.field_f[var2] * PendingAchievementSubmission.field_p[var2];
-          var4 = qk.field_M[var2];
+          var4 = SliderWidget.field_M[var2];
           var5 = new int[var3];
           for (var6 = 0; var3 > var6; var6++) {
             var5[var6] = CrossfadingMidiPcmStream.field_z[RandomAccessCacheFile.bitwiseAnd((int) var4[var6], 255)];

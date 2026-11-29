@@ -126,7 +126,7 @@ final class PendingProgressSubmission extends IntrusiveNode {
         }
         for (var2 = 0; var2 < StatefulWidgetTheme.field_o; var2++) {
           var3 = PendingAchievementSubmission.field_p[var2] * AccountNameValidationResult.field_f[var2];
-          var20 = qk.field_M[var2];
+          var20 = SliderWidget.field_M[var2];
           if (!IterableNodeHashTable.field_b[var2]) {
             var9 = new int[var3];
             var21 = var9;

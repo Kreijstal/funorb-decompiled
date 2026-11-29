@@ -33,7 +33,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           String var2 = (String) null;
           ModalDialogHost.a(124, (String) null);
         }
-        kj.field_o = -1;
+        PendingReflectionCheck.field_o = -1;
     }
 
     final void advanceDialogs(boolean param0) {
@@ -136,9 +136,9 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             if (var5 + var9 + 6 > SoftwareRasterizer.stride) {
               var9 = -6 - var5 + SoftwareRasterizer.stride;
             }
-            var10 = 32 + (-GameApplet.field_c.field_H + kj.field_o);
+            var10 = 32 + (-GameApplet.field_c.field_H + PendingReflectionCheck.field_o);
             if (SoftwareRasterizer.field_k < var6 + var10 + 6) {
-              var10 = kj.field_o - (var6 + 6);
+              var10 = PendingReflectionCheck.field_o - (var6 + 6);
             }
             SoftwareRasterizer.drawRectangleOutline(var9, var10, 6 + var5, var6 + 6, var3);
             SoftwareRasterizer.fillRectangle(1 + var9, 1 + var10, var5 + 4, var6 + 4, var4);

@@ -145,7 +145,7 @@ final class GameStringTable extends IntrusiveNode {
           }
           var2Lifetime11 = DualLinkNode.readNamedGameTextBytes("hint_oops", -523);
           if (null != var2Lifetime11) {
-            wa.field_n = ta.decodeCp1252Bytes(param0 ^ 32203, var2Lifetime11);
+            DelayedInboundPacket.field_n = ta.decodeCp1252Bytes(param0 ^ 32203, var2Lifetime11);
           }
           var2Lifetime12 = DualLinkNode.readNamedGameTextBytes("hint_controls", -523);
           if (null != var2Lifetime12) {
@@ -216,107 +216,107 @@ final class GameStringTable extends IntrusiveNode {
           }
           var2Lifetime28 = DualLinkNode.readNamedGameTextBytes("tooltips,0", -523);
           if (null != var2Lifetime28) {
-            ag.field_c[0] = ta.decodeCp1252Bytes(ma.bitwiseXor(param0, 32203), var2Lifetime28);
+            LeaderboardPlayerName.field_c[0] = ta.decodeCp1252Bytes(ma.bitwiseXor(param0, 32203), var2Lifetime28);
           }
           var2Lifetime29 = DualLinkNode.readNamedGameTextBytes("tooltips,1", -523);
           if (null != var2Lifetime29) {
-            ag.field_c[1] = ta.decodeCp1252Bytes(32200, var2Lifetime29);
+            LeaderboardPlayerName.field_c[1] = ta.decodeCp1252Bytes(32200, var2Lifetime29);
           }
           var2Lifetime30 = DualLinkNode.readNamedGameTextBytes("tooltips,2", -523);
           if (null != var2Lifetime30) {
-            ag.field_c[2] = ta.decodeCp1252Bytes(32200, var2Lifetime30);
+            LeaderboardPlayerName.field_c[2] = ta.decodeCp1252Bytes(32200, var2Lifetime30);
           }
           var2Lifetime31 = DualLinkNode.readNamedGameTextBytes("tooltips,3", -523);
           if (var2Lifetime31 != null) {
-            ag.field_c[3] = ta.decodeCp1252Bytes(ma.bitwiseXor(param0, 32203), var2Lifetime31);
+            LeaderboardPlayerName.field_c[3] = ta.decodeCp1252Bytes(ma.bitwiseXor(param0, 32203), var2Lifetime31);
           }
           var2Lifetime32 = DualLinkNode.readNamedGameTextBytes("tooltips,4", -523);
           if (var2Lifetime32 != null) {
-            ag.field_c[4] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime32);
+            LeaderboardPlayerName.field_c[4] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime32);
           }
           var2Lifetime33 = DualLinkNode.readNamedGameTextBytes("tooltips,5", param0 ^ -522);
           if (var2Lifetime33 != null) {
-            ag.field_c[5] = ta.decodeCp1252Bytes(32200, var2Lifetime33);
+            LeaderboardPlayerName.field_c[5] = ta.decodeCp1252Bytes(32200, var2Lifetime33);
           }
           var2Lifetime34 = DualLinkNode.readNamedGameTextBytes("tooltips,6", param0 - 526);
           if (var2Lifetime34 != null) {
-            ag.field_c[6] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime34);
+            LeaderboardPlayerName.field_c[6] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime34);
           }
           var2Lifetime35 = DualLinkNode.readNamedGameTextBytes("tooltips,7", -523);
           if (null != var2Lifetime35) {
-            ag.field_c[7] = ta.decodeCp1252Bytes(ma.bitwiseXor(param0, 32203), var2Lifetime35);
+            LeaderboardPlayerName.field_c[7] = ta.decodeCp1252Bytes(ma.bitwiseXor(param0, 32203), var2Lifetime35);
           }
           var2Lifetime36 = DualLinkNode.readNamedGameTextBytes("tooltips,8", -523);
           if (var2Lifetime36 != null) {
-            ag.field_c[8] = ta.decodeCp1252Bytes(32200, var2Lifetime36);
+            LeaderboardPlayerName.field_c[8] = ta.decodeCp1252Bytes(32200, var2Lifetime36);
           }
           var2Lifetime37 = DualLinkNode.readNamedGameTextBytes("tooltips,9", -523);
           if (var2Lifetime37 != null) {
-            ag.field_c[9] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime37);
+            LeaderboardPlayerName.field_c[9] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime37);
           }
           var2Lifetime38 = DualLinkNode.readNamedGameTextBytes("tooltips,10", -523);
           if (var2Lifetime38 != null) {
-            ag.field_c[10] = ta.decodeCp1252Bytes(32200, var2Lifetime38);
+            LeaderboardPlayerName.field_c[10] = ta.decodeCp1252Bytes(32200, var2Lifetime38);
           }
           var2Lifetime39 = DualLinkNode.readNamedGameTextBytes("tooltips,11", -523);
           if (null != var2Lifetime39) {
-            ag.field_c[11] = ta.decodeCp1252Bytes(32200, var2Lifetime39);
+            LeaderboardPlayerName.field_c[11] = ta.decodeCp1252Bytes(32200, var2Lifetime39);
           }
           var2Lifetime40 = DualLinkNode.readNamedGameTextBytes("tooltips,12", -523);
           if (null != var2Lifetime40) {
-            ag.field_c[12] = ta.decodeCp1252Bytes(32200, var2Lifetime40);
+            LeaderboardPlayerName.field_c[12] = ta.decodeCp1252Bytes(32200, var2Lifetime40);
           }
           var2Lifetime41 = DualLinkNode.readNamedGameTextBytes("achievement_names,0", param0 - 526);
           if (null != var2Lifetime41) {
-            wa.field_k[0] = ta.decodeCp1252Bytes(32200, var2Lifetime41);
+            DelayedInboundPacket.field_k[0] = ta.decodeCp1252Bytes(32200, var2Lifetime41);
           }
           var2Lifetime42 = DualLinkNode.readNamedGameTextBytes("achievement_names,1", -523);
           if (null != var2Lifetime42) {
-            wa.field_k[1] = ta.decodeCp1252Bytes(32200, var2Lifetime42);
+            DelayedInboundPacket.field_k[1] = ta.decodeCp1252Bytes(32200, var2Lifetime42);
           }
           var2Lifetime43 = DualLinkNode.readNamedGameTextBytes("achievement_names,2", -523);
           if (var2Lifetime43 != null) {
-            wa.field_k[2] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime43);
+            DelayedInboundPacket.field_k[2] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime43);
           }
           var2Lifetime44 = DualLinkNode.readNamedGameTextBytes("achievement_names,3", -523);
           if (var2Lifetime44 != null) {
-            wa.field_k[3] = ta.decodeCp1252Bytes(32200, var2Lifetime44);
+            DelayedInboundPacket.field_k[3] = ta.decodeCp1252Bytes(32200, var2Lifetime44);
           }
           var2Lifetime45 = DualLinkNode.readNamedGameTextBytes("achievement_names,4", -523);
           if (null != var2Lifetime45) {
-            wa.field_k[4] = ta.decodeCp1252Bytes(32200, var2Lifetime45);
+            DelayedInboundPacket.field_k[4] = ta.decodeCp1252Bytes(32200, var2Lifetime45);
           }
           var2Lifetime46 = DualLinkNode.readNamedGameTextBytes("achievement_names,5", -523);
           if (null != var2Lifetime46) {
-            wa.field_k[5] = ta.decodeCp1252Bytes(32200, var2Lifetime46);
+            DelayedInboundPacket.field_k[5] = ta.decodeCp1252Bytes(32200, var2Lifetime46);
           }
           var2Lifetime47 = DualLinkNode.readNamedGameTextBytes("achievement_names,6", -523);
           if (var2Lifetime47 != null) {
-            wa.field_k[6] = ta.decodeCp1252Bytes(ma.bitwiseXor(param0, 32203), var2Lifetime47);
+            DelayedInboundPacket.field_k[6] = ta.decodeCp1252Bytes(ma.bitwiseXor(param0, 32203), var2Lifetime47);
           }
           var2Lifetime48 = DualLinkNode.readNamedGameTextBytes("achievement_names,7", -523);
           if (null != var2Lifetime48) {
-            wa.field_k[7] = ta.decodeCp1252Bytes(ma.bitwiseXor(param0, 32203), var2Lifetime48);
+            DelayedInboundPacket.field_k[7] = ta.decodeCp1252Bytes(ma.bitwiseXor(param0, 32203), var2Lifetime48);
           }
           var2Lifetime49 = DualLinkNode.readNamedGameTextBytes("achievement_names,8", param0 ^ -522);
           if (null != var2Lifetime49) {
-            wa.field_k[8] = ta.decodeCp1252Bytes(32200, var2Lifetime49);
+            DelayedInboundPacket.field_k[8] = ta.decodeCp1252Bytes(32200, var2Lifetime49);
           }
           var2Lifetime50 = DualLinkNode.readNamedGameTextBytes("achievement_names,9", -523);
           if (var2Lifetime50 != null) {
-            wa.field_k[9] = ta.decodeCp1252Bytes(32200, var2Lifetime50);
+            DelayedInboundPacket.field_k[9] = ta.decodeCp1252Bytes(32200, var2Lifetime50);
           }
           var2Lifetime51 = DualLinkNode.readNamedGameTextBytes("achievement_names,10", -523);
           if (var2Lifetime51 != null) {
-            wa.field_k[10] = ta.decodeCp1252Bytes(32200, var2Lifetime51);
+            DelayedInboundPacket.field_k[10] = ta.decodeCp1252Bytes(32200, var2Lifetime51);
           }
           var2Lifetime52 = DualLinkNode.readNamedGameTextBytes("achievement_names,11", -523);
           if (null != var2Lifetime52) {
-            wa.field_k[11] = ta.decodeCp1252Bytes(32200, var2Lifetime52);
+            DelayedInboundPacket.field_k[11] = ta.decodeCp1252Bytes(32200, var2Lifetime52);
           }
           var2Lifetime53 = DualLinkNode.readNamedGameTextBytes("achievement_names,12", -523);
           if (var2Lifetime53 != null) {
-            wa.field_k[12] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime53);
+            DelayedInboundPacket.field_k[12] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime53);
           }
           var2Lifetime54 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,0", -523);
           if (null != var2Lifetime54) {
@@ -376,7 +376,7 @@ final class GameStringTable extends IntrusiveNode {
           }
           var2Lifetime68 = DualLinkNode.readNamedGameTextBytes("str_tooltips", param0 ^ -522);
           if (var2Lifetime68 != null) {
-            ag.field_a = ta.decodeCp1252Bytes(32200, var2Lifetime68);
+            LeaderboardPlayerName.field_a = ta.decodeCp1252Bytes(32200, var2Lifetime68);
           }
           var2Lifetime69 = DualLinkNode.readNamedGameTextBytes("okay", -523);
           if (var2Lifetime69 != null) {
@@ -404,7 +404,7 @@ final class GameStringTable extends IntrusiveNode {
           }
           var2Lifetime75 = DualLinkNode.readNamedGameTextBytes("showbesteach", -523);
           if (var2Lifetime75 != null) {
-            ag.field_g = ta.decodeCp1252Bytes(32200, var2Lifetime75);
+            LeaderboardPlayerName.field_g = ta.decodeCp1252Bytes(32200, var2Lifetime75);
           }
           var2Lifetime76 = DualLinkNode.readNamedGameTextBytes("instructions1", -523);
           if (var2Lifetime76 != null) {

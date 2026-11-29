@@ -29,7 +29,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         if (this.field_ob) {
           return super.advanceDialogAnimation(-56);
         }
-        AccountServiceResult var2 = dd.pollAccountCreationResult((byte) 91);
+        AccountServiceResult var2 = HighlightedTextWidgetRenderer.pollAccountCreationResult((byte) 91);
         if (var2 != null) {
           this.showAccountCreationResult(false, var2, 7);
           return super.advanceDialogAnimation(-56);

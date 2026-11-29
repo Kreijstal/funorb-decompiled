@@ -91,7 +91,7 @@ final class ta {
         }
     }
 
-    final static int pollAccountDetailsValidation(kh param0, byte param1, kh param2) {
+    final static int pollAccountDetailsValidation(LoginIdentifier param0, byte param1, LoginIdentifier param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;
@@ -106,7 +106,7 @@ final class ta {
             field_a = (String) null;
           }
           var4 = (String) null;
-          stackIn_3_0 = MovingBlock.a((String) null, false, 0, param2, 0, 88, param0);
+          stackIn_3_0 = MovingBlock.pollAccountCreationOrLookupRequest((String) null, false, 0, param2, 0, 88, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

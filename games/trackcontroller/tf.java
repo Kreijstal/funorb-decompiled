@@ -76,7 +76,7 @@ final class tf {
               }
             }
             if (decompiledFrameRemainder0) {
-              if (qk.field_O.indexOf(var5Lifetime1) == -1) {
+              if (SliderWidget.field_O.indexOf(var5Lifetime1) == -1) {
                 stackIn_44_0 = ByteStorage.field_e;
                 return stackIn_44_0;
               }

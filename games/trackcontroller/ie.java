@@ -60,10 +60,10 @@ final class ie {
           return 0;
         }
         if (ModalDialog.field_F == 0) {
-          if (!ei.field_i.ensureIndexLoaded(-81)) {
+          if (!PendingByteArrayWrite.field_i.ensureIndexLoaded(-81)) {
             return 20;
           }
-          if (!ei.field_i.tryLoadGroupByName("commonui", (byte) -3)) {
+          if (!PendingByteArrayWrite.field_i.tryLoadGroupByName("commonui", (byte) -3)) {
             return 40;
           }
           if (!MidiVoice.field_x.ensureIndexLoaded(-63)) {
@@ -91,10 +91,10 @@ final class ie {
             return 29;
           }
         }
-        if (!ei.field_i.ensureIndexLoaded(-121)) {
+        if (!PendingByteArrayWrite.field_i.ensureIndexLoaded(-121)) {
           return 43;
         }
-        if (!ei.field_i.tryLoadGroupByName("commonui", (byte) -3)) {
+        if (!PendingByteArrayWrite.field_i.tryLoadGroupByName("commonui", (byte) -3)) {
           return 57;
         }
         if (!MidiVoice.field_x.ensureIndexLoaded(116)) {

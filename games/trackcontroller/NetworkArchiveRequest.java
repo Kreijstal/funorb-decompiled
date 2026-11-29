@@ -34,7 +34,7 @@ final class NetworkArchiveRequest extends AsyncRequest {
         if (fb.field_a > 200) {
           var5 = (250 - fb.field_a << 8) / 50;
         }
-        SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) -35, kj.field_l);
+        SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) -35, PendingReflectionCheck.field_l);
         RasterProjectionViewport.syncViewportToRasterClip();
         SoftwareRasterizer.clearRaster();
         PacketBuffer.a((byte) -78);
@@ -44,7 +44,7 @@ final class NetworkArchiveRequest extends AsyncRequest {
           if (150 <= fb.field_a) {
             AsyncUrlDownload.field_d.drawTransparentWithOpacity(var3 + 15, 10 + var4, var5);
           } else {
-            kj.field_l.drawHalfSize(var3, var4);
+            PendingReflectionCheck.field_l.drawHalfSize(var3, var4);
           }
         } else {
           GameShell.m(119);
@@ -111,7 +111,7 @@ final class NetworkArchiveRequest extends AsyncRequest {
             }
             return;
           }
-          kj.field_l.drawHalfSize(var3, var4);
+          PendingReflectionCheck.field_l.drawHalfSize(var3, var4);
         }
         var6Lifetime1 = fb.field_a - 125;
         var7Lifetime1 = 43 / ((param1 + 18) / 54);

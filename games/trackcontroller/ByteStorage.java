@@ -27,14 +27,14 @@ abstract class ByteStorage {
               var6 = new DiskArchiveStore(255, DiskCacheWorker.field_c, new BufferedCacheFile(kb.field_d.field_v, 12000, 0), 2097152);
             }
             if (null != DiskCacheWorker.field_c) {
-              if (null == kh.field_e) {
-                kh.field_e = new BufferedCacheFile[kb.field_d.field_q.length];
+              if (null == LoginIdentifier.field_e) {
+                LoginIdentifier.field_e = new BufferedCacheFile[kb.field_d.field_q.length];
               }
-              if (kh.field_e[param1] == null) {
-                kh.field_e[param1] = new BufferedCacheFile(kb.field_d.field_q[param1], 12000, 0);
+              if (LoginIdentifier.field_e[param1] == null) {
+                LoginIdentifier.field_e[param1] = new BufferedCacheFile(kb.field_d.field_q[param1], 12000, 0);
                 kb.field_d.field_q[param1] = null;
               }
-              var7 = new DiskArchiveStore(param1, DiskCacheWorker.field_c, kh.field_e[param1], 2097152);
+              var7 = new DiskArchiveStore(param1, DiskCacheWorker.field_c, LoginIdentifier.field_e[param1], 2097152);
             }
             var8 = ij.field_d.getOrCreateArchiveSource(103, param1, (DiskArchiveStore) (var6), param3, (DiskArchiveStore) (var7));
             var9 = 71 % ((param5 + 49) / 56);

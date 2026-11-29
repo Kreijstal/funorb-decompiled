@@ -41,10 +41,10 @@ abstract class RasterBuffer {
           ObjectInputStream var11 = null;
           int var12 = 0;
           BitPacketBuffer var13 = null;
-          kj var14 = null;
+          PendingReflectionCheck var14 = null;
           Object var17 = null;
           java.lang.reflect.Field var17_ref = null;
-          kj var18 = null;
+          PendingReflectionCheck var18 = null;
           Object var19 = null;
           Object var20 = null;
           java.lang.reflect.Field var21 = null;
@@ -63,7 +63,7 @@ abstract class RasterBuffer {
           var24 = null;
           var12 = TrackController.field_F ? 1 : 0;
           try {
-            var14 = (kj) (si.field_a.first(2));
+            var14 = (PendingReflectionCheck) (si.field_a.first(2));
             var18 = var14;
             if (var18 == null) {
               return;

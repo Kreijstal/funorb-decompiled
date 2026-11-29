@@ -41,7 +41,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_6_0;
           }
           if (!param1.equals(this.checkedName)) {
-            var3 = kj.pollAccountNameCheck(param1, 63);
+            var3 = PendingReflectionCheck.pollAccountNameCheck(param1, 63);
             if (var3 != null &&
               null == var3.message) {
               this.checkedName = param1;
@@ -191,7 +191,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           if (!param0.equals(this.checkedName)) {
-            var4 = kj.pollAccountNameCheck(param0, 63);
+            var4 = PendingReflectionCheck.pollAccountNameCheck(param0, 63);
             if (var4 == null) {
               return null;
             }
@@ -205,7 +205,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.checkedName = (String) null;
           }
           if (this.nameAvailable) {
-            stackIn_17_0 = qk.field_K;
+            stackIn_17_0 = SliderWidget.field_K;
             return stackIn_17_0;
           }
           stackIn_15_0 = IterableNodeHashTable.field_f;

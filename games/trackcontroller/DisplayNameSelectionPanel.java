@@ -138,9 +138,9 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         this.field_K.field_n = ak.field_c;
         this.field_K.setFieldValidator(1, new AccountNameAvailabilityValidator(this.field_K));
         this.field_F.field_B = false;
-        this.field_F.field_y = (WidgetRenderer) ((Object) new dc());
+        this.field_F.field_y = (WidgetRenderer) ((Object) new SpriteBackedButtonRenderer());
         this.field_H.field_y = (WidgetRenderer) ((Object) new HyperlinkRenderer());
-        this.field_K.field_y = (WidgetRenderer) ((Object) new dd(10000536));
+        this.field_K.field_y = (WidgetRenderer) ((Object) new HighlightedTextWidgetRenderer(10000536));
         int var3 = 20;
         int var4 = 4;
         var2.setBounds(50, -3050, var3, 270, 20);
@@ -263,7 +263,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     final static void j(int param0) {
         IntrusiveDequeCursor.field_a = HyperlinkRenderer.field_a.readString(param0 + param0);
         CharSequence var2 = (CharSequence) ((Object) IntrusiveDequeCursor.field_a);
-        dd.field_p = r.normalizeAccountName(var2, param0 - 11133);
+        HighlightedTextWidgetRenderer.field_p = r.normalizeAccountName(var2, param0 - 11133);
     }
 
     final boolean handleKey(byte param0, char param1, UiWidget param2, int param3) {

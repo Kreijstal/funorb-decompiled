@@ -22,7 +22,7 @@ class Base37LoginCredentials extends LoginCredentials {
         int var4_int = 0;
         int var5 = TrackController.field_F ? 1 : 0;
         int var1 = PendingAchievementSubmission.field_p[0] * AccountNameValidationResult.field_f[0];
-        byte[] var2 = qk.field_M[0];
+        byte[] var2 = SliderWidget.field_M[0];
         int[] var3 = new int[var1];
         for (var4_int = param0; var4_int < var1; var4_int++) {
           var3[var4_int] = CrossfadingMidiPcmStream.field_z[RandomAccessCacheFile.bitwiseAnd((int) var2[var4_int], 255)];

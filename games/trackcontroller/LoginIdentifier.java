@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kh {
+final class LoginIdentifier {
     private boolean field_c;
     static BufferedCacheFile[] field_e;
     static String field_a;
     private String field_d;
     static String field_b;
 
-    final static Sprite a(boolean param0, int param1, int param2, Archive param3) {
+    final static Sprite loadFirstRgbSpriteById(boolean param0, int param1, int param2, Archive param3) {
         RuntimeException var4 = null;
         java.applet.Applet var5 = null;
         Object stackIn_4_0 = null;
@@ -20,7 +20,7 @@ final class kh {
         try {
           if (param0) {
             var5 = (java.applet.Applet) null;
-            kh.getCookieValue((String) null, 123, (java.applet.Applet) null);
+            LoginIdentifier.getCookieValue((String) null, 123, (java.applet.Applet) null);
           }
           if (ArchiveLoadingProgress.decodeArchivedSpriteSheet(param2, param3, 1, param1)) {
             stackIn_6_0 = Base37LoginCredentials.buildFirstDecodedRgbSprite(0);
@@ -106,11 +106,11 @@ final class kh {
         }
     }
 
-    kh(String param0) {
+    LoginIdentifier(String param0) {
         this(param0, false);
     }
 
-    final static CoverageBitmapFont a(Archive param0, String param1, Archive param2, String param3, int param4) {
+    final static CoverageBitmapFont loadPaletteBitmapFontByName(Archive param0, String param1, Archive param2, String param3, int param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -165,7 +165,7 @@ final class kh {
         }
     }
 
-    final String b(int param0) {
+    final String getIdentifier(int param0) {
         if (param0 >= -73) {
           return (String) null;
         }
@@ -181,16 +181,16 @@ final class kh {
         field_e = null;
     }
 
-    final boolean a(int param0) {
+    final boolean shouldIncludeIdentifierInRequest(int param0) {
         if (param0 > -35) {
           java.applet.Applet var3 = (java.applet.Applet) null;
-          kh.getCookieValue((String) null, 73, (java.applet.Applet) null);
+          LoginIdentifier.getCookieValue((String) null, 73, (java.applet.Applet) null);
           return this.field_c;
         }
         return this.field_c;
     }
 
-    kh(String param0, boolean param1) {
+    LoginIdentifier(String param0, boolean param1) {
         RuntimeException var3 = null;
         boolean stackIn_6_1 = false;
         RuntimeException stackIn_12_0 = null;

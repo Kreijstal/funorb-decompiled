@@ -22,12 +22,12 @@ final class HuffmanTextDecoder {
         CrossfadingMidiPcmStream.field_z = null;
         vb.field_a = null;
         if (param0 >= 21) {
-          qk.field_M = (byte[][]) null;
+          SliderWidget.field_M = (byte[][]) null;
           AccountNameValidationResult.field_f = null;
           return;
         }
         field_b = (Archive) null;
-        qk.field_M = (byte[][]) null;
+        SliderWidget.field_M = (byte[][]) null;
         AccountNameValidationResult.field_f = null;
     }
 

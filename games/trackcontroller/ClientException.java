@@ -239,8 +239,8 @@ final class ClientException extends RuntimeException {
             }
           }
           var14 = gj.a(2, 104, var14);
-          var8 = var8 + kj.field_s[var14];
-          var9 = var9 - kj.field_t[var14];
+          var8 = var8 + PendingReflectionCheck.field_s[var14];
+          var9 = var9 - PendingReflectionCheck.field_t[var14];
         } else {
           var14 = param4;
           if (param7 == 24) {

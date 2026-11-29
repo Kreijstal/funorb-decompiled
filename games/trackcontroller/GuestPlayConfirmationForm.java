@@ -1653,7 +1653,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "login_justplay_tooltip");
                 if (var2 != null) {
-                  kh.field_b = ta.decodeCp1252Bytes(32200, var2);
+                  LoginIdentifier.field_b = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "login_back_tooltip");
                 if (null != var2) {
@@ -1737,11 +1737,11 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_username_available");
                 if (null != var2) {
-                  qk.field_K = ta.decodeCp1252Bytes(32200, var2);
+                  SliderWidget.field_K = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_alert_namelength");
                 if (var2 != null) {
-                  ei.field_j = ta.decodeCp1252Bytes(32200, var2);
+                  PendingByteArrayWrite.field_j = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_alert_namechars");
                 if (null != var2) {
@@ -1757,7 +1757,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_alert_passchars");
                 if (null != var2) {
-                  kh.field_a = ta.decodeCp1252Bytes(32200, var2);
+                  LoginIdentifier.field_a = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_alert_passrepeated");
                 if (var2 != null) {
@@ -1973,7 +1973,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "loading_music");
                 if (null != var2) {
-                  wa.field_j = ta.decodeCp1252Bytes(32200, var2);
+                  DelayedInboundPacket.field_j = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "loading_instruments");
                 if (var2 != null) {
@@ -1981,7 +1981,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "loading_levels");
                 if (null != var2) {
-                  ei.field_k = ta.decodeCp1252Bytes(32200, var2);
+                  PendingByteArrayWrite.field_k = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "loading_extradata");
                 if (null != var2) {
@@ -2675,7 +2675,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "keychar_the_character_under_questionmark");
                 if (null != var2) {
-                  kj.decodeCp1252Byte((byte) -58, var2[0]);
+                  PendingReflectionCheck.decodeCp1252Byte((byte) -58, var2[0]);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "rating_noratings");
                 if (var2 != null) {
@@ -3210,7 +3210,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
 
     public GuestPlayConfirmationForm() {
         super(0, 0, 476, 225, (WidgetRenderer) null);
-        dc var1 = null;
+        SpriteBackedButtonRenderer var1 = null;
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
@@ -3218,7 +3218,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
           this.field_G = new ButtonWidget(md.field_f, (WidgetEventListener) null);
           this.field_E = new ButtonWidget(UiWidget.field_v, (WidgetEventListener) null);
           this.field_C = new ButtonWidget(DebouncedFieldValidator.field_d, (WidgetEventListener) null);
-          var1 = new dc();
+          var1 = new SpriteBackedButtonRenderer();
           this.field_G.field_y = (WidgetRenderer) ((Object) var1);
           this.field_E.field_y = (WidgetRenderer) ((Object) var1);
           this.field_C.field_y = (WidgetRenderer) ((Object) var1);
@@ -3232,7 +3232,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
           this.field_G.field_l = (WidgetEventListener) (this);
           this.field_G.field_n = DefaultTextWidgetRenderer.field_g;
           this.field_C.field_l = (WidgetEventListener) (this);
-          this.field_C.field_n = kh.field_b;
+          this.field_C.field_n = LoginIdentifier.field_b;
           this.addChild(false, this.field_E);
           this.addChild(false, this.field_G);
           this.addChild(false, this.field_C);

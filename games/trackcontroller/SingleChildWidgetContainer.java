@@ -203,7 +203,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
         try {
           ak.a(param3, 4);
-          fe.a(30344, param3);
+          fe.loadStartupLogoMeshesAndMaterials(30344, param3);
           cl.a(param3, (byte) -123);
           LevelData.a(false);
           RichTextLayout.d(param2 + 45);

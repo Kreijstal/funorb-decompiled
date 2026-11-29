@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ei extends IntrusiveNode {
+final class PendingByteArrayWrite extends IntrusiveNode {
     static IntrusiveDeque field_m;
     int field_n;
     static int field_o;
@@ -14,7 +14,7 @@ final class ei extends IntrusiveNode {
         try {
           if (param0 >= -119) {
             Sprite var3 = (Sprite) null;
-            ei.padSpriteDimensionsToMultipleOfFour((Sprite) null, -127);
+            PendingByteArrayWrite.padSpriteDimensionsToMultipleOfFour((Sprite) null, -127);
           }
           param1.addMouseListener(ConfirmedEmailAvailabilityValidator.mouseHandler);
           param1.addMouseMotionListener(ConfirmedEmailAvailabilityValidator.mouseHandler);
@@ -165,7 +165,7 @@ final class ei extends IntrusiveNode {
         ValidationStatusWidget.k(10228);
         if (wf.a(-28510)) {
           LevelView.field_C.writeCipheredByte(1, 7);
-          MovingBlock.a(param0 + 18600, 0);
+          MovingBlock.flushPendingGamePackets(param0 + 18600, 0);
         }
         if (param0 != -18601) {
           return;
@@ -173,7 +173,7 @@ final class ei extends IntrusiveNode {
         GameKeyHandler.a((byte) 117);
     }
 
-    private ei() throws Throwable {
+    private PendingByteArrayWrite() throws Throwable {
         throw new Error();
     }
 

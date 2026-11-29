@@ -214,8 +214,8 @@ final class ProgressDialog extends ResizableModalDialog {
           var1_int = 0;
           var2 = 0;
           while (MidiInstrumentPatch.e(param0 + 128)) {
-            GzipDecompressor.field_f.b((byte) -84);
-            if (GzipDecompressor.field_f.d(0)) {
+            GzipDecompressor.field_f.updateSelectionFromUpDownKeys((byte) -84);
+            if (GzipDecompressor.field_f.isMenuConfirmRequested(0)) {
               var1_int = 1;
             }
             if (kg.field_d != 13) {
@@ -223,8 +223,8 @@ final class ProgressDialog extends ResizableModalDialog {
             }
             var2 = 1;
           }
-          GzipDecompressor.field_f.a(-123, GameScreen.b(fg.mouseY, param0 ^ param0, kf.mouseX), GameScreen.b(ArchiveSourceManager.clickY, 0, ContentTransitionDialog.clickX));
-          if (GzipDecompressor.field_f.d(0)) {
+          GzipDecompressor.field_f.updateMenuSelection(-123, GameScreen.b(fg.mouseY, param0 ^ param0, kf.mouseX), GameScreen.b(ArchiveSourceManager.clickY, 0, ContentTransitionDialog.clickX));
+          if (GzipDecompressor.field_f.isMenuConfirmRequested(0)) {
             var1_int = 1;
           }
           var3 = 0;

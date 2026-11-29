@@ -43,7 +43,7 @@ final class GameScreen {
         while (MidiInstrumentPatch.e(127)) {
           this.d((byte) -55);
         }
-        this.field_e.a(-118, this.a((byte) 6, kf.mouseX, fg.mouseY), this.a((byte) 6, ContentTransitionDialog.clickX, ArchiveSourceManager.clickY));
+        this.field_e.updateMenuSelection(-118, this.a((byte) 6, kf.mouseX, fg.mouseY), this.a((byte) 6, ContentTransitionDialog.clickX, ArchiveSourceManager.clickY));
         if (this.field_e.field_e != -1) {
           this.a(this.field_e.field_e, false, true);
         }
@@ -82,7 +82,7 @@ final class GameScreen {
           if (uk.clickButton != 0) {
             RandomAccessCacheFile.field_b = var5;
           }
-          if (!this.field_e.e(0) && (this.field_e.field_a ||
+          if (!this.field_e.isPointerSelectionInProgress(0) && (this.field_e.field_a ||
             mouseMoved)) {
             if (0 <= var4) {
               RandomAccessCacheFile.field_b = var4;
@@ -93,7 +93,7 @@ final class GameScreen {
               }
             }
           }
-          if (this.field_e.d(0)) {
+          if (this.field_e.isMenuConfirmRequested(0)) {
             var6 = GrowableIntArray.field_b.levelIndex;
             var7 = this.a(ContentTransitionDialog.clickX, 2600, ArchiveSourceManager.clickY);
             if (var7 != null) {
@@ -103,7 +103,7 @@ final class GameScreen {
             var6 = var6 - GrowableIntArray.field_b.levelIndex;
             SecondaryNodeQueueWithCursor.field_b = SecondaryNodeQueueWithCursor.field_b - var6 * 26;
           }
-          if (this.field_e.b(false)) {
+          if (this.field_e.isSelectionActivated(false)) {
             var6Lifetime1 = GrowableIntArray.field_b.levelIndex;
             if (RandomAccessCacheFile.field_b == 0 &&
               GrowableIntArray.field_b.levelIndex > 1) {
@@ -320,7 +320,7 @@ final class GameScreen {
           DisplayNameSelectionPanel.font.drawCentred(SecondaryNodeDequeIterator.field_b, 320, 406, 0, -1);
         } else {
           if (null == SpriteState.field_w) {
-            SpriteState.field_w = PcmOutputWorker.a(3, 10, 1, 10, (byte) -102);
+            SpriteState.field_w = PcmOutputWorker.getOrRequestRankingTable(3, 10, 1, 10, (byte) -102);
           }
           if (SpriteState.field_w.field_o) {
             if (SpriteState.field_w.field_m != null) {
@@ -615,7 +615,7 @@ final class GameScreen {
           this.field_c == 7) {
           var3 = 1;
         }
-        this.field_e.a(var3, this.a((byte) 6, kf.mouseX, fg.mouseY), param1, 120);
+        this.field_e.resetSelectionMode(var3, this.a((byte) 6, kf.mouseX, fg.mouseY), param1, 120);
         if (this.field_c == 2 ||
           3 == this.field_c) {
           SecondaryNodeQueueWithCursor.field_b = this.b((byte) 125);
@@ -646,7 +646,7 @@ final class GameScreen {
         }
         boolean decompiledFrameRemainder0 = true;
         if (11 == this.field_c) {
-          if (!this.field_e.e(0)) {
+          if (!this.field_e.isPointerSelectionInProgress(0)) {
             if (kg.field_d == 96) {
               if (0 >= this.field_e.field_e) {
                 this.field_e.field_e = 2;
@@ -688,27 +688,27 @@ final class GameScreen {
               }
             }
           }
-          this.field_e.f(0);
+          this.field_e.setPendingPointerAction(0);
         } else {
           if (this.field_c != 2 &&
             3 != this.field_c) {
             if (!mf.field_i[this.field_c]) {
-              this.field_e.b((byte) -76);
+              this.field_e.updateSelectionFromUpDownKeys((byte) -76);
             } else {
-              this.field_e.a((byte) 20);
+              this.field_e.updateSelectionFromLeftRightKeys((byte) 20);
             }
             decompiledFrameRemainder0 = false;
           }
           else {
-            if (this.field_e.e(0)) {
-              this.field_e.f(0);
+            if (this.field_e.isPointerSelectionInProgress(0)) {
+              this.field_e.setPendingPointerAction(0);
             } else {
               if (kg.field_d != 97 && (kg.field_d != 80 ||
                 MatchingFieldValidator.keyDown[81])) {
                 if (kg.field_d != 96 && (kg.field_d != 80 ||
                   !MatchingFieldValidator.keyDown[81])) {
                   if (this.field_e.field_e >= 0) {
-                    this.field_e.b((byte) -113);
+                    this.field_e.updateSelectionFromUpDownKeys((byte) -113);
                   } else {
                     var3 = GrowableIntArray.field_b.levelIndex;
                     if (kg.field_d == 98) {
@@ -848,7 +848,7 @@ final class GameScreen {
         var6Lifetime1 = 0;
         var7 = -1;
         var8 = 0;
-        while (var8 < wa.field_k.length) {
+        while (var8 < DelayedInboundPacket.field_k.length) {
           stackOut_8_0 = this.a(var8, 10);
           stackIn_40_0 = stackOut_8_0 ? 1 : 0;
           stackIn_9_0 = stackOut_8_0;
@@ -907,7 +907,7 @@ final class GameScreen {
           var7 = this.field_d;
         }
         if (var7 != -1) {
-          DisplayNameSelectionPanel.font.drawCentred(wa.field_k[var7], 320, 224, 0, -1);
+          DisplayNameSelectionPanel.font.drawCentred(DelayedInboundPacket.field_k[var7], 320, 224, 0, -1);
           if ((1 << var7 & var5) != 0) {
             DisplayNameSelectionPanel.font.drawCentred(SecondaryNodeQueueWithCursor.field_a, 320, 250, 0, -1);
           } else {
@@ -1310,7 +1310,7 @@ final class GameScreen {
         boolean decompiledFrameRemainder0 = true;
         var6 = var5;
         if (var6 == 0) {
-          if (this.field_e.b(false)) {
+          if (this.field_e.isSelectionActivated(false)) {
             si.playIndexedSoundEffectWithIntGuard(-68, 5);
             if (2 <= LevelGrid.field_j &&
               MatchingFieldValidator.keyDown[48]) {
@@ -1327,7 +1327,7 @@ final class GameScreen {
           }
         } else {
           if (var6 == 1) {
-            if (this.field_e.b(false)) {
+            if (this.field_e.isSelectionActivated(false)) {
               si.playIndexedSoundEffectWithIntGuard(-68, 5);
               ProgressDialog.field_bb = null;
               SpriteState.field_w = null;
@@ -1337,7 +1337,7 @@ final class GameScreen {
             }
           } else {
             if (13 == var6) {
-              if (!(!this.field_e.b(false))) {
+              if (!(!this.field_e.isSelectionActivated(false))) {
                 si.playIndexedSoundEffectWithIntGuard(-68, 5);
                 if (AccountCreationResultPanel.field_rb != null) {
                   oj.exitFullscreenAndRestoreCanvas(-127);
@@ -1350,14 +1350,14 @@ final class GameScreen {
             }
             else {
               if (var6 == 4) {
-                if (this.field_e.b(false)) {
+                if (this.field_e.isSelectionActivated(false)) {
                   si.playIndexedSoundEffectWithIntGuard(-68, 5);
                   EmailLoginCredentials.field_g = -1;
                 }
               } else {
                 if (21 != var6) {
                   if (22 == var6) {
-                    if (!(!this.field_e.b(false))) {
+                    if (!(!this.field_e.isSelectionActivated(false))) {
                       si.playIndexedSoundEffectWithIntGuard(-68, 5);
                       EmailLoginCredentials.field_g = 11;
                     }
@@ -1365,7 +1365,7 @@ final class GameScreen {
                   }
                   else {
                     if (var6 == 26) {
-                      if (!(!this.field_e.b(false))) {
+                      if (!(!this.field_e.isSelectionActivated(false))) {
                         si.playIndexedSoundEffectWithIntGuard(-68, 5);
                         stackIn_79_0 = !(TextHotspotBounds.field_i);
                         TextHotspotBounds.field_i = stackIn_79_0;
@@ -1374,19 +1374,19 @@ final class GameScreen {
                     }
                     else {
                       if (var6 == 14) {
-                        if (this.field_e.b(false)) {
+                        if (this.field_e.isSelectionActivated(false)) {
                           si.playIndexedSoundEffectWithIntGuard(-68, 5);
                           EmailLoginCredentials.field_g = 12;
                         }
                       } else {
                         if (var6 == 15) {
-                          if (this.field_e.b(false)) {
+                          if (this.field_e.isSelectionActivated(false)) {
                             si.playIndexedSoundEffectWithIntGuard(-68, 5);
                             EmailLoginCredentials.field_g = 13;
                           }
                         } else {
                           if (var6 == 23) {
-                            if (!(!this.field_e.b(false))) {
+                            if (!(!this.field_e.isSelectionActivated(false))) {
                               si.playIndexedSoundEffectWithIntGuard(-68, 5);
                               TextFieldValidator.field_i = 0;
                             }
@@ -1394,7 +1394,7 @@ final class GameScreen {
                           }
                           else {
                             if (var6 == 24) {
-                              if (!(!this.field_e.b(false))) {
+                              if (!(!this.field_e.isSelectionActivated(false))) {
                                 si.playIndexedSoundEffectWithIntGuard(-68, 5);
                                 TextFieldValidator.field_i = 1;
                               }
@@ -1406,7 +1406,7 @@ final class GameScreen {
                                   if (var6 != 7) {
                                     if (var6 != 8) {
                                       if (9 == var6) {
-                                        if (!(!this.field_e.b(false))) {
+                                        if (!(!this.field_e.isSelectionActivated(false))) {
                                           si.playIndexedSoundEffectWithIntGuard(-68, 5);
                                           WidgetThemeAndTooltipStyle.field_b = 0;
                                           EmailLoginCredentials.field_g = 7;
@@ -1416,7 +1416,7 @@ final class GameScreen {
                                       else {
                                         if (10 != var6) {
                                           if (var6 == 11) {
-                                            if (!(!this.field_e.b(false))) {
+                                            if (!(!this.field_e.isSelectionActivated(false))) {
                                               si.playIndexedSoundEffectWithIntGuard(-68, 5);
                                               EmailLoginCredentials.field_g = 1;
                                             }
@@ -1425,7 +1425,7 @@ final class GameScreen {
                                           else {
                                             if (var6 != 20) {
                                               if (var6 == 28) {
-                                                if (!(!this.field_e.b(false))) {
+                                                if (!(!this.field_e.isSelectionActivated(false))) {
                                                   si.playIndexedSoundEffectWithIntGuard(-68, 5);
                                                   if (AccountCreationResultPanel.field_rb != null) {
                                                     oj.exitFullscreenAndRestoreCanvas(param3 ^ -499);
@@ -1439,7 +1439,7 @@ final class GameScreen {
                                                   if (var6 != 17) {
                                                     if (var6 != 18) {
                                                       if (19 == var6) {
-                                                        if (this.field_e.b(false)) {
+                                                        if (this.field_e.isSelectionActivated(false)) {
                                                           si.playIndexedSoundEffectWithIntGuard(-68, 5);
                                                           if (this.field_c == 8) {
                                                             StrongObjectCacheEntry.a(this.field_c, 9, (byte) -120);
@@ -1460,7 +1460,7 @@ final class GameScreen {
                                                         }
                                                       } else {
                                                         if (var6 == 16) {
-                                                          if (!(!this.field_e.b(false))) {
+                                                          if (!(!this.field_e.isSelectionActivated(false))) {
                                                             si.playIndexedSoundEffectWithIntGuard(-68, 5);
                                                             AccountNameAvailabilityValidator.openQuitPage(CachedArchiveSource.b((byte) 77), (byte) -9);
                                                           }
@@ -1468,7 +1468,7 @@ final class GameScreen {
                                                         }
                                                         else {
                                                           if (var6 == 5) {
-                                                            if (!(!this.field_e.b(false))) {
+                                                            if (!(!this.field_e.isSelectionActivated(false))) {
                                                               si.playIndexedSoundEffectWithIntGuard(-68, 5);
                                                               ValidationStatusIcon.field_L.c(3, 117);
                                                             }
@@ -1476,7 +1476,7 @@ final class GameScreen {
                                                           }
                                                           else {
                                                             if (var6 == 27) {
-                                                              if (this.field_e.b(false)) {
+                                                              if (this.field_e.isSelectionActivated(false)) {
                                                                 si.playIndexedSoundEffectWithIntGuard(-68, 5);
                                                                 if (ProgressMessageDialog.s(49)) {
                                                                   if ((ValidationStatusIcon.field_L.score | IntHashTable.field_e) == 0) {
@@ -1500,13 +1500,13 @@ final class GameScreen {
                                                               }
                                                             } else {
                                                               if (var6 == 2) {
-                                                                if (this.field_e.a(true)) {
+                                                                if (this.field_e.isMinimumValueShortcutPressed(true)) {
                                                                   SocketArchiveRequestConnection.a(0, (byte) -74);
                                                                 }
-                                                                if (this.field_e.b(-32)) {
+                                                                if (this.field_e.isMaximumValueShortcutPressed(-32)) {
                                                                   SocketArchiveRequestConnection.a(256, (byte) -74);
                                                                 }
-                                                                if (this.field_e.e(0)) {
+                                                                if (this.field_e.isPointerSelectionInProgress(0)) {
                                                                   stackIn_155_0 = this.e((byte) 57);
                                                                   if (mf.field_i[this.field_c]) {
                                                                     stackIn_156_1 = mf.field_d[this.field_c] * param2;
@@ -1525,23 +1525,23 @@ final class GameScreen {
                                                                     SocketArchiveRequestConnection.a(0, (byte) -74);
                                                                   }
                                                                 }
-                                                                if (this.field_e.a(0)) {
+                                                                if (this.field_e.isRightKeyPressed(0)) {
                                                                   MusicPatchPcmStream.e(256);
                                                                 }
-                                                                if (!(!this.field_e.c((byte) 11))) {
+                                                                if (!(!this.field_e.isLeftKeyPressed((byte) 11))) {
                                                                   SpriteState.f(-96);
                                                                 }
                                                                 decompiledFrameRemainder0 = false;
                                                               }
                                                               else {
                                                                 if (var6 == 3) {
-                                                                  if (this.field_e.a(true)) {
+                                                                  if (this.field_e.isMinimumValueShortcutPressed(true)) {
                                                                     qd.a(false, 0);
                                                                   }
-                                                                  if (this.field_e.b(param3 - 293)) {
+                                                                  if (this.field_e.isMaximumValueShortcutPressed(param3 - 293)) {
                                                                     qd.a(false, 256);
                                                                   }
-                                                                  if (this.field_e.e(0)) {
+                                                                  if (this.field_e.isPointerSelectionInProgress(0)) {
                                                                     stackIn_174_0 = this.e((byte) 99);
                                                                     if (!mf.field_i[this.field_c]) {
                                                                       stackIn_175_1 = 0;
@@ -1560,10 +1560,10 @@ final class GameScreen {
                                                                       }
                                                                     }
                                                                   }
-                                                                  if (this.field_e.a(0)) {
+                                                                  if (this.field_e.isRightKeyPressed(0)) {
                                                                     ij.a((byte) -109);
                                                                   }
-                                                                  if (this.field_e.c((byte) 11)) {
+                                                                  if (this.field_e.isLeftKeyPressed((byte) 11)) {
                                                                     qg.a(13);
                                                                   }
                                                                 }
@@ -1573,26 +1573,26 @@ final class GameScreen {
                                                         }
                                                       }
                                                     } else {
-                                                      if (this.field_e.b(false)) {
+                                                      if (this.field_e.isSelectionActivated(false)) {
                                                         si.playIndexedSoundEffectWithIntGuard(-68, 5);
                                                         EmailLoginCredentials.field_g = 9;
                                                       }
                                                     }
                                                   } else {
-                                                    if (this.field_e.b(false)) {
+                                                    if (this.field_e.isSelectionActivated(false)) {
                                                       si.playIndexedSoundEffectWithIntGuard(-68, 5);
                                                       EmailLoginCredentials.field_g = 8;
                                                     }
                                                   }
                                                 } else {
-                                                  if (this.field_e.b(false)) {
+                                                  if (this.field_e.isSelectionActivated(false)) {
                                                     si.playIndexedSoundEffectWithIntGuard(-68, 5);
                                                     WidgetThemeAndTooltipStyle.field_b = (WidgetThemeAndTooltipStyle.field_b + 1) % 2;
                                                   }
                                                 }
                                               }
                                             } else {
-                                              if (this.field_e.b(false)) {
+                                              if (this.field_e.isSelectionActivated(false)) {
                                                 si.playIndexedSoundEffectWithIntGuard(-68, 5);
                                                 ka.field_d.clear(param3 ^ 391);
                                                 PendingAchievementQuery.field_l = 0;
@@ -1604,35 +1604,35 @@ final class GameScreen {
                                             }
                                           }
                                         } else {
-                                          if (this.field_e.b(false)) {
+                                          if (this.field_e.isSelectionActivated(false)) {
                                             si.playIndexedSoundEffectWithIntGuard(-68, 5);
                                             EmailLoginCredentials.field_g = 0;
                                           }
                                         }
                                       }
                                     } else {
-                                      if (this.field_e.b(false)) {
+                                      if (this.field_e.isSelectionActivated(false)) {
                                         si.playIndexedSoundEffectWithIntGuard(-68, 5);
                                         WidgetThemeAndTooltipStyle.field_b = 0;
                                         EmailLoginCredentials.field_g = 6;
                                       }
                                     }
                                   } else {
-                                    if (this.field_e.b(false)) {
+                                    if (this.field_e.isSelectionActivated(false)) {
                                       si.playIndexedSoundEffectWithIntGuard(-68, 5);
                                       WidgetThemeAndTooltipStyle.field_b = 0;
                                       EmailLoginCredentials.field_g = 5;
                                     }
                                   }
                                 } else {
-                                  if (this.field_e.b(false)) {
+                                  if (this.field_e.isSelectionActivated(false)) {
                                     si.playIndexedSoundEffectWithIntGuard(-68, 5);
                                     EmailLoginCredentials.field_g = 4;
                                     WidgetThemeAndTooltipStyle.field_b = 0;
                                   }
                                 }
                               } else {
-                                if (this.field_e.b(false)) {
+                                if (this.field_e.isSelectionActivated(false)) {
                                   si.playIndexedSoundEffectWithIntGuard(-68, 5);
                                   TextFieldValidator.field_i = 2;
                                 }
@@ -1644,7 +1644,7 @@ final class GameScreen {
                     }
                   }
                 } else {
-                  if (this.field_e.b(false)) {
+                  if (this.field_e.isSelectionActivated(false)) {
                     si.playIndexedSoundEffectWithIntGuard(-68, 5);
                     EmailLoginCredentials.field_g = 10;
                   }

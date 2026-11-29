@@ -9,7 +9,7 @@ final class md {
     static double field_a;
     static ba field_e;
 
-    final static void a(LoginCredentials param0, int param1, boolean param2, int param3, boolean param4) {
+    final static void writeLoginPacket(LoginCredentials param0, int param1, boolean param2, int param3, boolean param4) {
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -65,7 +65,7 @@ final class md {
           }
           NodeHashTableIterator.a(EmailLoginCredentials.field_d, LevelView.field_C, DraggableWidgetContainer.field_N, ~param3, PasswordValidator.field_p);
           LevelView.field_C.backpatchShortLength(LevelView.field_C.position - var5_int, (byte) -96);
-          MovingBlock.a(param3, -1);
+          MovingBlock.flushPendingGamePackets(param3, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -81,7 +81,7 @@ final class md {
         }
     }
 
-    final static void a(int param0, PendingAchievementSubmission param1, int param2) {
+    final static void writeAchievementSubmissionPacket(int param0, PendingAchievementSubmission param1, int param2) {
         BitPacketBuffer var6 = null;
         int var5 = 0;
         try {
@@ -111,7 +111,7 @@ final class md {
         field_c = null;
         if (param0) {
           LoginCredentials var2 = (LoginCredentials) null;
-          md.a((LoginCredentials) null, -5, false, 89, true);
+          md.writeLoginPacket((LoginCredentials) null, -5, false, 89, true);
         }
     }
 

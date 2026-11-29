@@ -123,7 +123,7 @@ final class WhirlpoolDigest {
     final static boolean a(boolean param0, byte param1) {
         long dupTemp$2 = 0L;
         if (null == IterableNodeHashTable.field_d) {
-          IterableNodeHashTable.field_d = ViewportSizingController.field_o.requestDirectSocket(79, ByteArrayPoolSupport.field_c, dc.field_o);
+          IterableNodeHashTable.field_d = ViewportSizingController.field_o.requestDirectSocket(79, ByteArrayPoolSupport.field_c, SpriteBackedButtonRenderer.field_o);
         }
         if (0 == IterableNodeHashTable.field_d.status) {
           return false;

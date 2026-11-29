@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ag {
+final class LeaderboardPlayerName {
     static String field_a;
     static boolean field_b;
     boolean field_i;
@@ -20,7 +20,7 @@ final class ag {
         field_d = null;
     }
 
-    final static boolean b(int param0) {
+    final static boolean isSessionMenuActive(int param0) {
         if (param0 <= 13) {
           field_g = (String) null;
           return MidiInstrumentPatch.field_i;

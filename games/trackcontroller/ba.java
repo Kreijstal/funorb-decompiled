@@ -14,9 +14,9 @@ final class ba {
     }
 
     final static int a(int param0, boolean param1, String param2, String param3, String param4, int param5, int param6) {
-        kh var7 = null;
+        LoginIdentifier var7 = null;
         RuntimeException var7_ref = null;
-        kh var8 = null;
+        LoginIdentifier var8 = null;
         String var9 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
@@ -28,13 +28,13 @@ final class ba {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var7 = new kh(param4);
-          var8 = new kh(param3);
+          var7 = new LoginIdentifier(param4);
+          var8 = new LoginIdentifier(param3);
           if (param6 != 0) {
             var9 = (String) null;
             ba.a((String) null, true);
           }
-          stackIn_3_0 = MovingBlock.a(param2, param1, param5, var7, param0, param6 + 92, var8);
+          stackIn_3_0 = MovingBlock.pollAccountCreationOrLookupRequest(param2, param1, param5, var7, param0, param6 + 92, var8);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

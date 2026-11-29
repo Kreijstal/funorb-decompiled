@@ -18,7 +18,7 @@ final class o {
         IntrusiveDeque.field_c[20] = WidgetThemeAndTooltipStyle.field_i;
         IntrusiveDeque.field_c[12] = null;
         IntrusiveDeque.field_c[8] = ButtonWidget.field_H;
-        IntrusiveDeque.field_c[26] = ag.field_a;
+        IntrusiveDeque.field_c[26] = LeaderboardPlayerName.field_a;
         IntrusiveDeque.field_c[22] = AccountNameAvailabilityValidator.field_n;
         IntrusiveDeque.field_c[7] = ButtonWidget.field_H;
         IntrusiveDeque.field_c[6] = ButtonWidget.field_H;
@@ -38,7 +38,7 @@ final class o {
           NodeHashTable.field_i = ka.field_e;
           GzipDecompressor.field_a = IsaacRandom.field_h + StrongObjectCacheEntry.field_s + ".";
           IntrusiveDeque.field_c[5] = q.field_j;
-          ud.field_b = ag.field_g + StrongObjectCacheEntry.field_s + ".";
+          ud.field_b = LeaderboardPlayerName.field_g + StrongObjectCacheEntry.field_s + ".";
           return;
         }
         o.a((byte) -99);
@@ -57,7 +57,7 @@ final class o {
         NodeHashTable.field_i = ka.field_e;
         GzipDecompressor.field_a = IsaacRandom.field_h + StrongObjectCacheEntry.field_s + ".";
         IntrusiveDeque.field_c[5] = q.field_j;
-        ud.field_b = ag.field_g + StrongObjectCacheEntry.field_s + ".";
+        ud.field_b = LeaderboardPlayerName.field_g + StrongObjectCacheEntry.field_s + ".";
     }
 
     public static void clearQuickChatClassReference(byte param0) {

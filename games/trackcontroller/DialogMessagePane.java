@@ -95,7 +95,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements ButtonList
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new ButtonWidget(param2, param1);
-          var4.field_y = (WidgetRenderer) ((Object) new dc());
+          var4.field_y = (WidgetRenderer) ((Object) new SpriteBackedButtonRenderer());
           var5 = this.field_u - 2;
           this.setBounds(34 + this.field_u, -3050, 0, this.field_x, 0);
           var4.setBounds(30, -3050, var5, param0 + this.field_x, 7);

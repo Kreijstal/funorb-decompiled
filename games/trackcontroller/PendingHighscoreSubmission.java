@@ -101,7 +101,7 @@ final class PendingHighscoreSubmission extends IntrusiveNode {
           if (decompiledFrameRemainder0) {
             if (!MenuSelectionState.field_j) {
               if (ModalDialogHost.field_H >= ib.field_d) {
-                stackIn_19_0 = (kj.field_r + ib.field_d > ModalDialogHost.field_H) ? 1 : 0;
+                stackIn_19_0 = (PendingReflectionCheck.field_r + ib.field_d > ModalDialogHost.field_H) ? 1 : 0;
               } else {
                 stackIn_19_0 = 0;
               }

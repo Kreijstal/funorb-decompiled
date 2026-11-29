@@ -11284,17 +11284,17 @@
       "inputTreeSha256": "78a266fb3e910cf36289bf150b4632ec135a3d86382a63cb13b8e75c7d49ce74",
       "sources": {
         "files": 298,
-        "sha256": "ff101407ccb285741bfc7f39c80c601d8790d4cbbd04664668b480f0ba5c1d3b"
+        "sha256": "73917804183723fc3b1af1a456755d84225ce17f1c881d5b39107f2cc6b1adbf"
       },
       "dictionary": {
         "path": "decompilation/trackcontroller-naming.json",
-        "sha256": "2a5cf6ffc698fcee93ddfb4bbffb98b99761f1632e236b4aa827b6a67c79e39e"
+        "sha256": "616bca4613fd164642965d9cb9a43bc961d96fb158371b20dda1359682faa075"
       },
       "readingGuide": {
         "path": "games/trackcontroller/README.md",
-        "sha256": "b2c39d96337fd70ea9c2dfa521885bdd037903a87491418d003168c5283f9273"
+        "sha256": "ef28a54aed92ce9fa8e85aeacab5eb26ddd7730a2ea3dfb931e2589343c29114"
       },
-      "rulesSha256": "38959b51cd0c606ded82278edd0b91e1ebc0bde503adc884ffc5329b81b224d7",
+      "rulesSha256": "1aae27ecd62cfd99bf42bd46ead4ae885612b3b6fb21553ea7eb36d04c4f987a",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -13497,7 +13497,7 @@
         },
         "publishedSources": {
           "files": 298,
-          "sha256": "ff101407ccb285741bfc7f39c80c601d8790d4cbbd04664668b480f0ba5c1d3b"
+          "sha256": "73917804183723fc3b1af1a456755d84225ce17f1c881d5b39107f2cc6b1adbf"
         }
       },
       "transmogrify": {

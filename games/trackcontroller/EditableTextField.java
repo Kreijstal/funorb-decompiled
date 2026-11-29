@@ -491,7 +491,7 @@ class EditableTextField extends ButtonWidget {
         var8 = TrackController.field_F ? 1 : 0;
         try {
           if (param0 == null) {
-            stackIn_3_0 = ei.field_j;
+            stackIn_3_0 = PendingByteArrayWrite.field_j;
             return stackIn_3_0;
           }
           var3_int = param0.length();
@@ -529,10 +529,10 @@ class EditableTextField extends ButtonWidget {
               stackIn_18_0 = ResizableModalDialog.field_J;
               return stackIn_18_0;
             }
-            stackIn_13_0 = ei.field_j;
+            stackIn_13_0 = PendingByteArrayWrite.field_j;
             return stackIn_13_0;
           }
-          stackIn_8_0 = ei.field_j;
+          stackIn_8_0 = PendingByteArrayWrite.field_j;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

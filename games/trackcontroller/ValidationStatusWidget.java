@@ -40,11 +40,11 @@ final class ValidationStatusWidget extends RichTextWidget {
               } catch (IOException iOException) {
               }
             }
-            if (kh.field_e != null) {
-              for (var1_int = 0; var1_int < kh.field_e.length; var1_int++) {
-                if (null != kh.field_e[var1_int]) {
+            if (LoginIdentifier.field_e != null) {
+              for (var1_int = 0; var1_int < LoginIdentifier.field_e.length; var1_int++) {
+                if (null != LoginIdentifier.field_e[var1_int]) {
                   try {
-                    kh.field_e[var1_int].close(0);
+                    LoginIdentifier.field_e[var1_int].close(0);
                   } catch (IOException var2_ref) {
                   }
                 }

@@ -2,13 +2,13 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.event.MouseMotionListener, java.awt.event.FocusListener {
-    static ag[] field_c;
+    static LeaderboardPlayerName[] field_c;
     static String field_e;
     static QuickChatParameterType field_b;
     static String field_a;
     static QuickChatParameterType field_d;
 
-    final static boolean a(String param0, String param1, byte param2) {
+    final static boolean excludesTextAndItsReverse(String param0, String param1, byte param2) {
         String var3 = null;
         int var4 = 0;
         boolean stackIn_12_0 = false;
@@ -118,12 +118,12 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         field_b = null;
         if (param0 <= 13) {
           Sprite[] var2 = (Sprite[]) null;
-          MouseInputHandler.a(-60, (byte) -87, 63, -125, (Sprite[]) null, -25);
+          MouseInputHandler.drawTintedHorizontalThreeSlice(-60, (byte) -87, 63, -125, (Sprite[]) null, -25);
         }
         field_c = null;
     }
 
-    final static void a(int param0, byte param1, int param2, int param3, Sprite[] param4, int param5) {
+    final static void drawTintedHorizontalThreeSlice(int param0, byte param1, int param2, int param3, Sprite[] param4, int param5) {
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -288,14 +288,14 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         }
     }
 
-    final static void b(byte param0) {
+    final static void handleSavedDataResponse(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
-        ei var5_ref_ei = null;
+        PendingByteArrayWrite var5_ref_ei = null;
         Object var6 = null;
         int var7 = 0;
         r var9 = null;
@@ -328,10 +328,10 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           } else {
             if (var3 == 1) {
               var4 = var10.readInt((byte) 113);
-              var5_ref_ei = (ei) (DraggableWidgetContainer.field_H.first(2));
+              var5_ref_ei = (PendingByteArrayWrite) (DraggableWidgetContainer.field_H.first(2));
               while (var5_ref_ei != null) {
                 if (var4 != var5_ref_ei.field_n) {
-                  var5_ref_ei = (ei) (DraggableWidgetContainer.field_H.next(10));
+                  var5_ref_ei = (PendingByteArrayWrite) (DraggableWidgetContainer.field_H.next(10));
                   continue;
                 }
                 break;
@@ -397,9 +397,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     static {
         int var0 = 0;
-        field_c = new ag[255];
+        field_c = new LeaderboardPlayerName[255];
         for (var0 = 0; var0 < field_c.length; var0++) {
-          field_c[var0] = new ag();
+          field_c[var0] = new LeaderboardPlayerName();
         }
         field_e = "Visit the Account Management section on the main site to view.";
         field_a = "Please try again in a few minutes.";

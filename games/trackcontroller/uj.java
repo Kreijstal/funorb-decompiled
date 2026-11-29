@@ -96,9 +96,9 @@ final class uj {
             HyperlinkRenderer.field_a = new BitPacketBuffer(param7);
             LevelView.field_C = new BitPacketBuffer(param4);
             ByteArrayPoolSupport.field_c = param6;
-            dc.field_o = param0;
+            SpriteBackedButtonRenderer.field_o = param0;
             ma.field_c = param2;
-            kj.field_k = param11;
+            PendingReflectionCheck.field_k = param11;
             ContentTransitionDialog.field_Z = param12;
             rg.field_b = param5;
             ViewportSizingController.field_o = param9;

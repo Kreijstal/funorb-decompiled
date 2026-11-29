@@ -418,7 +418,7 @@ final class Archive {
         if (this.field_e) {
           this.field_d[param1] = this.field_c.takeGroupData(-1, param1);
         } else {
-          this.field_d[param1] = qk.storeBytes(this.field_c.takeGroupData(-1, param1), false, (byte) -88);
+          this.field_d[param1] = SliderWidget.storeBytes(this.field_c.takeGroupData(-1, param1), false, (byte) -88);
         }
     }
 
@@ -781,7 +781,7 @@ final class Archive {
                 var18Lifetime2 = var17Lifetime3;
               }
               if (this.field_i == 0) {
-                var7[var18Lifetime2] = qk.storeBytes(var40[var17Lifetime3], false, (byte) -19);
+                var7[var18Lifetime2] = SliderWidget.storeBytes(var40[var17Lifetime3], false, (byte) -19);
               } else {
                 var7[var18Lifetime2] = var40[var17Lifetime3];
               }
@@ -793,7 +793,7 @@ final class Archive {
               var11 = var34[0];
             }
             if (this.field_i == 0) {
-              var7[var11] = qk.storeBytes(var43, false, (byte) 8);
+              var7[var11] = SliderWidget.storeBytes(var43, false, (byte) 8);
             } else {
               var7[var11] = var36;
             }

@@ -8,7 +8,7 @@ final class jf extends IntrusiveNode {
     static int field_j;
     static FullscreenNoticeType field_l;
 
-    final static void e(int param0) {
+    final static void resetAccountLoginState(int param0) {
         RotarySelectorRenderer.field_k = false;
         SavedRasterState.field_o = false;
         ProxySocketConnector.b(-1, (byte) -42);

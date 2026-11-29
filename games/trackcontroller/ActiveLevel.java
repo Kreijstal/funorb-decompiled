@@ -239,7 +239,7 @@ final class ActiveLevel extends LevelGrid {
           if (Math.abs(this.score) > this.field_T) {
             AccountRegistrationPanel.b(-1, 10, 23636);
           }
-          this.field_A.a(-1, this.field_A.field_a, (byte) 100);
+          this.field_A.resetSelection(-1, this.field_A.field_a, (byte) 100);
           if (ArchiveIndex.field_i + 1 == this.level.levelIndex) {
             ArchiveIndex.field_i = this.level.levelIndex;
             var7_ref_dh = new PendingProgressSubmission(0, -1 + this.level.levelIndex, this.field_R, this.field_bb, this.field_cb, this.field_E);
@@ -420,14 +420,14 @@ final class ActiveLevel extends LevelGrid {
         if (param1) {
           var4Lifetime1 = 0;
           while (MidiInstrumentPatch.e(127)) {
-            this.field_A.b((byte) -107);
-            if (!this.field_A.b(false)) {
+            this.field_A.updateSelectionFromUpDownKeys((byte) -107);
+            if (!this.field_A.isSelectionActivated(false)) {
               continue;
             }
             var4Lifetime1 = 1;
           }
-          this.field_A.a(26 + this.field_C, this.field_t, 26, false, 156 + this.field_t);
-          if (this.field_A.b(false)) {
+          this.field_A.updateSelectionFromPointer(26 + this.field_C, this.field_t, 26, false, 156 + this.field_t);
+          if (this.field_A.isSelectionActivated(false)) {
             var4Lifetime1 = 1;
           }
           if (var4Lifetime1 != 0) {
@@ -500,14 +500,14 @@ final class ActiveLevel extends LevelGrid {
             var10 = -1;
           }
           var11 = -1;
-          for (var12 = 0; var12 < wa.field_k.length; var12++) {
+          for (var12 = 0; var12 < DelayedInboundPacket.field_k.length; var12++) {
             if ((1 << var12 & var7Lifetime1) != 0) {
               if (var10 == 0) {
                 var11 = var12;
               }
               if (var9 == 0) {
                 bb.field_b[var12].drawQuarterSize(467, 26 + var6 + 71 + 10);
-                DisplayNameSelectionPanel.font.drawParagraph(wa.field_k[var12], 499, var6 + 71 + 36, 124, 1000, 4, -1, 0, 0, 25);
+                DisplayNameSelectionPanel.font.drawParagraph(DelayedInboundPacket.field_k[var12], 499, var6 + 71 + 36, 124, 1000, 4, -1, 0, 0, 25);
               }
               var9--;
               var10--;
@@ -518,7 +518,7 @@ final class ActiveLevel extends LevelGrid {
             var13 = var6 + (var12Lifetime1 * var12Lifetime1 >> 2);
             cl.a(NameSuggestionsPanel.field_L, 457, 124, 71 + var13, 176, 4);
             bb.field_b[var11].drawQuarterSize(467, 26 + (81 + var13));
-            DisplayNameSelectionPanel.font.drawParagraph(wa.field_k[var11], 499, 10 + (var13 + 71) + 26, 124, 1000, 4, -1, 0, 0, 25);
+            DisplayNameSelectionPanel.font.drawParagraph(DelayedInboundPacket.field_k[var11], 499, 10 + (var13 + 71) + 26, 124, 1000, 4, -1, 0, 0, 25);
           }
           AccountNameValidationResult.field_b[2].drawTransparent(466, var6);
           return;
@@ -1147,7 +1147,7 @@ final class ActiveLevel extends LevelGrid {
           }
         } else {
           if (!param0) {
-            var3Lifetime1 = wa.field_n;
+            var3Lifetime1 = DelayedInboundPacket.field_n;
           }
         }
         if (var3Lifetime1 != null) {
@@ -1355,7 +1355,7 @@ final class ActiveLevel extends LevelGrid {
           if (param0 != 56) {
             ActiveLevel.resetStaticState(106);
           }
-          if (MouseInputHandler.a(param2, param1, (byte) 96)) {
+          if (MouseInputHandler.excludesTextAndItsReverse(param2, param1, (byte) 96)) {
             return false;
           }
           if (ButtonWidget.a(19438, param2, param1)) {
@@ -1514,7 +1514,7 @@ final class ActiveLevel extends LevelGrid {
         }
         this.b(false, -28786);
         if (ak.field_b != -1) {
-          ModalDialogHost.a(-21173, ag.field_c[ak.field_b]);
+          ModalDialogHost.a(-21173, LeaderboardPlayerName.field_c[ak.field_b]);
         }
     }
 

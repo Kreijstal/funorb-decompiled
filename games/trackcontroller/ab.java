@@ -31,7 +31,7 @@ final class ab {
           }
           var4_int = param3.getGroupIdByName(true, param0);
           var5 = param3.getFileIdByName(param2, var4_int, param1 ^ 15382);
-          stackIn_3_0 = kh.a(false, var4_int, var5, param3);
+          stackIn_3_0 = LoginIdentifier.loadFirstRgbSpriteById(false, var4_int, var5, param3);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -59,12 +59,12 @@ final class ab {
         }
     }
 
-    final static kh a(boolean param0) {
+    final static LoginIdentifier a(boolean param0) {
         if (!param0) {
-          return new kh(GameApplet.c(6), r.b(true));
+          return new LoginIdentifier(GameApplet.c(6), r.b(true));
         }
         field_a = 107;
-        return new kh(GameApplet.c(6), r.b(!param0 ? true : false));
+        return new LoginIdentifier(GameApplet.c(6), r.b(!param0 ? true : false));
     }
 
     static {

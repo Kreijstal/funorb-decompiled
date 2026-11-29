@@ -45,7 +45,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
             DelegatingCanvas.a(-20, 81, -51);
           }
           InheritableWidgetStyle.attachKeyboardListeners(82, (java.awt.Component) ((Object) param1));
-          ei.attachMouseListeners((byte) -125, (java.awt.Component) ((Object) param1));
+          PendingByteArrayWrite.attachMouseListeners((byte) -125, (java.awt.Component) ((Object) param1));
           if (WidgetThemeAndTooltipStyle.field_l == null) {
             return;
           }

@@ -14,23 +14,23 @@ final class fe extends ButtonWidget {
     int field_K;
     int field_O;
 
-    final static void a(PcmSampleStream param0, int param1) {
+    final static void removeSoundEffectStream(PcmSampleStream param0, int param1) {
         try {
           ProxySocketConnector.field_e.removeChildStream(param0);
           if (param1 != 2) {
             Archive var3 = (Archive) null;
-            fe.a(-87, (Archive) null);
+            fe.loadStartupLogoMeshesAndMaterials(-87, (Archive) null);
           }
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "fe.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    public static void j(int param0) {
+    public static void clearLogoResourcesReference(int param0) {
         field_J = null;
         if (param0 > -85) {
           Archive var2 = (Archive) null;
-          fe.a(126, (Archive) null);
+          fe.loadStartupLogoMeshesAndMaterials(126, (Archive) null);
         }
     }
 
@@ -95,7 +95,7 @@ final class fe extends ButtonWidget {
         throw new Error();
     }
 
-    final static void a(int param0, Archive param1) {
+    final static void loadStartupLogoMeshesAndMaterials(int param0, Archive param1) {
         int var3 = 0;
         int var4 = 0;
         Model var5 = null;

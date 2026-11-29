@@ -144,7 +144,7 @@ final class ProxySocketConnector extends SocketConnector {
             fe.field_L = 0;
           }
           MidiVoice.field_z = kf.mouseX;
-          kj.field_o = fg.mouseY;
+          PendingReflectionCheck.field_o = fg.mouseY;
           if (param0 == -1) {
             if (var2 != 0) {
               GameApplet.field_k = true;
@@ -161,7 +161,7 @@ final class ProxySocketConnector extends SocketConnector {
           fe.field_L < BufferedSocket.field_o &&
           GameScreen.mouseMoved) {
           fe.field_L = 0;
-          kj.field_o = fg.mouseY;
+          PendingReflectionCheck.field_o = fg.mouseY;
           MidiVoice.field_z = kf.mouseX;
         }
         if (GameApplet.field_k &&

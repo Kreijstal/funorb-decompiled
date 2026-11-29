@@ -128,9 +128,9 @@ final class SecondaryNodeDequeIterator implements Iterator {
             PcmOutputWorker.a((byte) 100, var4);
             return;
           }
-          if (ag.field_d == null) {
-            ag.field_d = new SecondaryNodeHashTableWithCursor(128);
-            ei.field_o = 0;
+          if (LeaderboardPlayerName.field_d == null) {
+            LeaderboardPlayerName.field_d = new SecondaryNodeHashTableWithCursor(128);
+            PendingByteArrayWrite.field_o = 0;
           }
           var3Lifetime1 = var1.readString(0);
           if (((String) (var3Lifetime1)).equals("")) {
@@ -142,14 +142,14 @@ final class SecondaryNodeDequeIterator implements Iterator {
           if (var6 == null) {
             var6 = QuickChatPhraseDefinition.a(param0 - 78, var5);
             if (var6 != null) {
-              ag.field_d.put(var6, (long)r.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), -11133).hashCode(), param0 - 189);
+              LeaderboardPlayerName.field_d.put(var6, (long)r.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), -11133).hashCode(), param0 - 189);
             }
           }
           if (var6 == null) {
             var6 = new SocialContactEntry();
-            ag.field_d.put(var6, (long)r.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), -11133).hashCode(), -105);
-            fieldTemp$0 = ei.field_o;
-            ei.field_o = ei.field_o + 1;
+            LeaderboardPlayerName.field_d.put(var6, (long)r.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), -11133).hashCode(), -105);
+            fieldTemp$0 = PendingByteArrayWrite.field_o;
+            PendingByteArrayWrite.field_o = PendingByteArrayWrite.field_o + 1;
             var6.field_R = fieldTemp$0;
             oj.field_d.addLast((byte) -97, var6);
           }

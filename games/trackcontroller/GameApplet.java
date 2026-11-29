@@ -577,7 +577,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 this.replaceGameCanvas(-121);
                 ia.field_b = tf.createComponentRasterBuffer(AccountCreationResultPanel.field_pb, true, wf.field_b, (java.awt.Component) ((Object) QuickChatPhraseCache.field_f));
                 this.initialise((byte) 122);
-                MidiInstrumentNoteUsage.field_i = qk.j(-17514);
+                MidiInstrumentNoteUsage.field_i = SliderWidget.createGameClock(-17514);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (0L != DebouncedFieldValidator.field_a) {

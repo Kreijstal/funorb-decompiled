@@ -34,7 +34,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Butto
             return stackIn_2_0;
           }
           var4 = new ButtonWidget(param1, param2);
-          var4.field_y = (WidgetRenderer) ((Object) new dc());
+          var4.field_y = (WidgetRenderer) ((Object) new SpriteBackedButtonRenderer());
           var5 = this.field_u - 6;
           this.field_u = this.field_u + 38;
           var4.setBounds(30, -3050, var5, -30 + this.field_x, 15);

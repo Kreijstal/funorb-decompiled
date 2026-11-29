@@ -10,7 +10,7 @@ final class AccountServiceResult {
     int statusCode;
 
     final static void a(int param0) {
-        jf.e(640);
+        jf.resetAccountLoginState(640);
         SavedRasterState.field_o = true;
         TrackAnimationParticle.field_i = true;
         AlphaWidgetContainer.field_E.closeAllDialogs(24910);
@@ -30,7 +30,7 @@ final class AccountServiceResult {
     final static void b(byte param0) {
         int var1 = 82 % ((param0 - 2) / 59);
         hb.field_i = null;
-        dc.field_s = null;
+        SpriteBackedButtonRenderer.field_s = null;
     }
 
     final static SocialContactEntry a(byte param0, String param1) {
