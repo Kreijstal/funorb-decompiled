@@ -83,9 +83,9 @@ final class ob {
         if (param0 > -85) {
           return;
         }
-        if (qf.field_a != null) {
-          qf.field_a.close((byte) 94);
-          qf.field_a = null;
+        if (MenuFontResources.field_a != null) {
+          MenuFontResources.field_a.close((byte) 94);
+          MenuFontResources.field_a = null;
         }
     }
 

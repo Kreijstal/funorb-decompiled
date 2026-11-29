@@ -288,7 +288,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
         int var16 = 0;
         int var17 = 0;
         try {
-          if (null == qf.field_e) {
+          if (null == MenuFontResources.field_e) {
             DebouncedFieldValidator.c(-112);
           }
           var8 = param4;
@@ -630,7 +630,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
         int var16 = 0;
         int var17 = 0;
         try {
-          if (null == qf.field_e) {
+          if (null == MenuFontResources.field_e) {
             DebouncedFieldValidator.c(-112);
           }
           var8 = param4;

@@ -17,7 +17,7 @@ final class ji extends IntrusiveNode {
     int[] field_w;
     int field_v;
     static String[] field_u;
-    static wl field_m;
+    static TowerLevelSession field_m;
     static long field_y;
 
     public static void clearStaticReferences(int param0) {

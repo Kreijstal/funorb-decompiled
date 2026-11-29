@@ -954,9 +954,9 @@ final class TowerSceneRenderer {
         }
         for (var3Lifetime1 = 0; 1 >= var3Lifetime1; var3Lifetime1++) {
           for (var4Lifetime1 = 0; 32 > var4Lifetime1; var4Lifetime1++) {
-            fh.field_a[var3Lifetime1][var4Lifetime1] = new Sprite(var4Lifetime1 + 1, af.field_a[var3Lifetime1].fullHeight);
+            fh.field_a[var3Lifetime1][var4Lifetime1] = new Sprite(var4Lifetime1 + 1, TowerWallArtwork.field_a[var3Lifetime1].fullHeight);
             fh.field_a[var3Lifetime1][var4Lifetime1].bindAsRenderTarget();
-            od.c(af.field_a[param1 * 2 + var3Lifetime1], 0, 0, 1 + var4Lifetime1, 0);
+            od.c(TowerWallArtwork.field_a[param1 * 2 + var3Lifetime1], 0, 0, 1 + var4Lifetime1, 0);
           }
         }
         for (var3Lifetime2 = 0; var3Lifetime2 < 2; var3Lifetime2++) {
@@ -1108,8 +1108,8 @@ final class TowerSceneRenderer {
             SectorCacheStore.field_f.bindAsTarget(-73);
           }
         }
-        rj.field_b[0] = af.field_a[param1 * 2];
-        rj.field_b[1] = af.field_a[1 + 2 * param1];
+        rj.field_b[0] = TowerWallArtwork.field_a[param1 * 2];
+        rj.field_b[1] = TowerWallArtwork.field_a[1 + 2 * param1];
         for (var3_intLifetime1 = 0; var3_intLifetime1 < 2; var3_intLifetime1++) {
           AccountServiceResult.field_a[var3_intLifetime1] = be.field_f[param1 * 4 + var3_intLifetime1];
         }

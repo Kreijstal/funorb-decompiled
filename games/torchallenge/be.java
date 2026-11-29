@@ -176,7 +176,7 @@ final class be {
           field_e = (TorChallenge) null;
         }
         ji.field_q.addLast(var2, -77);
-        af.b(9245, param0);
+        TowerWallArtwork.b(9245, param0);
         return var2;
     }
 

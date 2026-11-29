@@ -234,7 +234,7 @@ final class WidgetStyleLayer {
               ProgressDialog.field_db[1] = 5;
             }
           } else {
-            var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, aj.field_b, ni.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, qf.field_b));
+            var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, aj.field_b, ni.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, MenuFontResources.field_b));
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(wf.field_e[var5])) {

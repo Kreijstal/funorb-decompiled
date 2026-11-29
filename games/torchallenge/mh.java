@@ -146,7 +146,7 @@ final class mh {
           if (NameSuggestionsPanel.a((byte) -82, param2)) {
             return false;
           }
-          if (qf.a(-8503, param2)) {
+          if (MenuFontResources.a(-8503, param2)) {
             return false;
           }
           if (gi.a((byte) 57, param2)) {

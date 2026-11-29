@@ -3,7 +3,7 @@
  */
 final class ve {
     static Sprite[] field_b;
-    static wl field_a;
+    static TowerLevelSession field_a;
     static IntrusiveDeque field_c;
 
     final static void a(int param0, int param1, int param2) {

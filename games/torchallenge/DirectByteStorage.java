@@ -113,7 +113,7 @@ final class DirectByteStorage extends ByteStorage {
           var11 = 0;
           var13 = ea.field_e - 6;
           if (!gh.field_x) {
-            for (var14 = 0; wl.field_l[ea.field_e] > var14; var14++) {
+            for (var14 = 0; TowerLevelSession.field_l[ea.field_e] > var14; var14++) {
               var12 = pi.field_d[var4][ea.field_e];
               if (TowerSceneRenderer.field_p[ea.field_e][var14] < 0) {
                 var12 = var12 >> -TowerSceneRenderer.field_p[ea.field_e][var14];

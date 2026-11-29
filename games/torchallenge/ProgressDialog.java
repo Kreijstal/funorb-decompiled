@@ -115,15 +115,15 @@ final class ProgressDialog extends ResizableModalDialog {
           if (param0 < 58) {
             field_gb = (int[]) null;
           }
-          if (null == qf.field_a) {
+          if (null == MenuFontResources.field_a) {
             return false;
           }
-          int var2_int = qf.field_a.availableBytes(0);
+          int var2_int = MenuFontResources.field_a.availableBytes(0);
           if (var2_int > 0) {
             if (!(-id.field_b.position + param1 >= var2_int)) {
               var2_int = param1 - id.field_b.position;
             }
-            qf.field_a.readFully(-1, id.field_b.position, var2_int, id.field_b.payload);
+            MenuFontResources.field_a.readFully(-1, id.field_b.position, var2_int, id.field_b.payload);
             ac.field_e = ol.correctedCurrentTimeMillis(256);
             id.field_b.position = id.field_b.position + var2_int;
             if (!(param1 <= id.field_b.position)) {

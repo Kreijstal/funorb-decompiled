@@ -193,7 +193,7 @@ final class nb {
         try {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
-          if (qf.field_a != null && (param0 < 0 ||
+          if (MenuFontResources.field_a != null && (param0 < 0 ||
             qc.field_d == aj.field_c)) {
             if (param1 == ~dk.field_s.position &&
               ol.correctedCurrentTimeMillis(param1 + 257) > (AccountNameAvailabilityValidator.field_q + 10000L)) {
@@ -201,7 +201,7 @@ final class nb {
             }
             if (0 < dk.field_s.position) {
               try {
-                qf.field_a.enqueueWrite(dk.field_s.position, 0, (byte) 113, dk.field_s.payload);
+                MenuFontResources.field_a.enqueueWrite(dk.field_s.position, 0, (byte) 113, dk.field_s.payload);
                 AccountNameAvailabilityValidator.field_q = ol.correctedCurrentTimeMillis(256);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;

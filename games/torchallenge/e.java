@@ -100,10 +100,10 @@ final class e extends IntrusiveNode {
           if (param0 != -1) {
             field_j = (String) null;
           }
-          var4 = (ue) (wl.field_b.first((byte) -29));
+          var4 = (ue) (TowerLevelSession.field_b.first((byte) -29));
           while (var4 != null) {
             ji.a((byte) 92, param1, var4);
-            var4 = (ue) (wl.field_b.next(-270));
+            var4 = (ue) (TowerLevelSession.field_b.next(-270));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

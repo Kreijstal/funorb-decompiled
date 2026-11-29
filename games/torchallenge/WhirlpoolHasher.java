@@ -399,7 +399,7 @@ final class WhirlpoolHasher {
         if (param0 != 20422) {
           field_i = (String) null;
         }
-        stackIn_6_0 = (qf.field_a != null) && (aj.field_c.b(668905488));
+        stackIn_6_0 = (MenuFontResources.field_a != null) && (aj.field_c.b(668905488));
         return stackIn_6_0;
     }
 

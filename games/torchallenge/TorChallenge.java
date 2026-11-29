@@ -80,7 +80,7 @@ public final class TorChallenge extends GameClientBase {
           ba.field_b = ResizableModalDialog.a("button_frame", 53, "", SingleChildWidgetContainer.field_C);
           aa.field_k = SpriteLoader.a(-127, "nav_frame", "", SingleChildWidgetContainer.field_C);
           ph.field_m = SpriteLoader.a(param0 - 129, "text_frame", "", SingleChildWidgetContainer.field_C);
-          qf.field_c = SpriteLoader.a(-127, "seal_list", "", SingleChildWidgetContainer.field_C);
+          MenuFontResources.field_c = SpriteLoader.a(-127, "seal_list", "", SingleChildWidgetContainer.field_C);
           DisplayNameSelectionPanel.field_M = SpriteLoader.a(-127, "go_button", "", SingleChildWidgetContainer.field_C);
           AccountRegistrationPanel.field_J = ResizableModalDialog.a("instructions_frame", 35, "", SingleChildWidgetContainer.field_C);
           SpriteLoader.a(-127, "char_select_arrows", "", SingleChildWidgetContainer.field_C);
@@ -221,8 +221,8 @@ public final class TorChallenge extends GameClientBase {
               qb.a((byte) 57, hc.field_T);
               cg.field_d = SpriteLoader.a(-127, "monk2_swooshes", "", SingleChildWidgetContainer.field_C);
               qb.a((byte) 16, cg.field_d);
-              af.field_b = SpriteLoader.a(-127, "boss1", "", SingleChildWidgetContainer.field_C);
-              qb.a((byte) 64, af.field_b);
+              TowerWallArtwork.field_b = SpriteLoader.a(-127, "boss1", "", SingleChildWidgetContainer.field_C);
+              qb.a((byte) 64, TowerWallArtwork.field_b);
               aj.field_i = SpriteLoader.a(-127, "boss1_attacks", "", SingleChildWidgetContainer.field_C);
               qb.a((byte) 33, aj.field_i);
               pl.field_c = SpriteLoader.a(-127, "boss2", "", SingleChildWidgetContainer.field_C);
@@ -396,7 +396,7 @@ public final class TorChallenge extends GameClientBase {
                             stackIn_140_1 = var6_int;
                             if (stackIn_140_0 == stackIn_140_1) {
                               if (8 > var7_int) {
-                                g.field_i[var7_int][var6_int][var8] = af.field_b[var7_int * 8 + var8];
+                                g.field_i[var7_int][var6_int][var8] = TowerWallArtwork.field_b[var7_int * 8 + var8];
                               } else {
                                 g.field_i[var7_int][var6_int][var8] = aj.field_i[var7_int * 8 - 64 + var8];
                               }
@@ -431,7 +431,7 @@ public final class TorChallenge extends GameClientBase {
                     qb.a((byte) 103, IntHashTable.field_d);
                     be.field_f = SpriteLoader.a(-127, "tour_wall", "", SingleChildWidgetContainer.field_C);
                     SingleChildWidgetContainer.field_D = SpriteLoader.a(param0 ^ -127, "tour_wall2", "", SingleChildWidgetContainer.field_C);
-                    af.field_a = SpriteLoader.a(-128, "tour_wall3", "", SingleChildWidgetContainer.field_C);
+                    TowerWallArtwork.field_a = SpriteLoader.a(-128, "tour_wall3", "", SingleChildWidgetContainer.field_C);
                     stackIn_182_0 = 0;
                   }
                   var6_int = stackIn_182_0;
@@ -461,7 +461,7 @@ public final class TorChallenge extends GameClientBase {
                       }
                       var7_int = stackIn_206_0;
                       while (var7_int < 2) {
-                        StrongCacheEntry.field_v[var6_int][var7_int] = new Sprite(af.field_a[0].storedWidth, af.field_a[0].storedHeight);
+                        StrongCacheEntry.field_v[var6_int][var7_int] = new Sprite(TowerWallArtwork.field_a[0].storedWidth, TowerWallArtwork.field_a[0].storedHeight);
                         var7_int++;
                       }
                       var6_int++;
@@ -623,7 +623,7 @@ public final class TorChallenge extends GameClientBase {
           if (~DefaultTextWidgetRenderer.field_o != ~PcmOutputWorker.activeScreenId) {
             if (16 <= hk.field_e) {
               if (-1 != PcmOutputWorker.activeScreenId) {
-                GameApplet.screens[PcmOutputWorker.activeScreenId].e(param0 ^ 1014663489);
+                GameApplet.screens[PcmOutputWorker.activeScreenId].drawGameScreen(param0 ^ 1014663489);
                 if (var5 != 0) {
                   ji.field_m.c(param0 ^ 7856);
                 }
@@ -642,7 +642,7 @@ public final class TorChallenge extends GameClientBase {
             }
             if (decompiledFrameRemainder0) {
               if (DefaultTextWidgetRenderer.field_o != -1) {
-                GameApplet.screens[DefaultTextWidgetRenderer.field_o].e(param0 ^ 1014663489);
+                GameApplet.screens[DefaultTextWidgetRenderer.field_o].drawGameScreen(param0 ^ 1014663489);
                 if (var5 != 0) {
                   ji.field_m.c(48);
                 }
@@ -668,29 +668,29 @@ public final class TorChallenge extends GameClientBase {
             if (decompiledFrameRemainder0) {
               if (DefaultTextWidgetRenderer.field_o == 8 ||
                 9 == DefaultTextWidgetRenderer.field_o) {
-                GameApplet.screens[8].e(1014667201);
-                GameApplet.screens[9].e(1014667201);
+                GameApplet.screens[8].drawGameScreen(1014667201);
+                GameApplet.screens[9].drawGameScreen(1014667201);
                 if (var5 != 0) {
                   if (DefaultTextWidgetRenderer.field_o != 10 &&
                     11 != DefaultTextWidgetRenderer.field_o) {
-                    GameApplet.screens[DefaultTextWidgetRenderer.field_o].e(1014667201);
-                    GameApplet.screens[10].e(1014667201);
-                    GameApplet.screens[11].e(param0 + 1014659393);
+                    GameApplet.screens[DefaultTextWidgetRenderer.field_o].drawGameScreen(1014667201);
+                    GameApplet.screens[10].drawGameScreen(1014667201);
+                    GameApplet.screens[11].drawGameScreen(param0 + 1014659393);
                   } else {
-                    GameApplet.screens[10].e(1014667201);
-                    GameApplet.screens[11].e(param0 + 1014659393);
+                    GameApplet.screens[10].drawGameScreen(1014667201);
+                    GameApplet.screens[11].drawGameScreen(param0 + 1014659393);
                   }
                 }
               } else {
                 boolean decompiledSharedTail0 = (DefaultTextWidgetRenderer.field_o == 10 ||
                   11 == DefaultTextWidgetRenderer.field_o);
                 if (!decompiledSharedTail0) {
-                  GameApplet.screens[DefaultTextWidgetRenderer.field_o].e(1014667201);
+                  GameApplet.screens[DefaultTextWidgetRenderer.field_o].drawGameScreen(1014667201);
                   decompiledSharedTail0 = (var5 != 0);
                 }
                 if (decompiledSharedTail0) {
-                  GameApplet.screens[10].e(1014667201);
-                  GameApplet.screens[11].e(param0 + 1014659393);
+                  GameApplet.screens[10].drawGameScreen(1014667201);
+                  GameApplet.screens[11].drawGameScreen(param0 + 1014659393);
                 }
               }
             }
@@ -1204,24 +1204,24 @@ public final class TorChallenge extends GameClientBase {
                             cg.field_a[0] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "Btn_Chime").toPcmSample();
                             cg.field_a[1] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "menu_change_character").toPcmSample();
                             cg.field_a[2] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "Slider").toPcmSample();
-                            wl.field_c[0][0] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "H_Jump").toPcmSample();
-                            wl.field_c[0][1] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "Z_Jump").toPcmSample();
-                            wl.field_c[0][2] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "D_Jump").toPcmSample();
-                            wl.field_c[1][0] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "H_Land").toPcmSample();
-                            wl.field_c[1][1] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "Z_Land").toPcmSample();
-                            wl.field_c[1][2] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "D_Land").toPcmSample();
-                            wl.field_c[2][0] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "H_Slide").toPcmSample();
-                            wl.field_c[2][1] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "Z_Slide").toPcmSample();
-                            wl.field_c[2][2] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "D_Slide").toPcmSample();
-                            wl.field_c[3][0] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "H_Step1").toPcmSample();
-                            wl.field_c[3][1] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "Z_Step1").toPcmSample();
-                            wl.field_c[3][2] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "D_Step1").toPcmSample();
-                            wl.field_c[4][0] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "H_Step2").toPcmSample();
-                            wl.field_c[4][1] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "Z_Step2").toPcmSample();
-                            wl.field_c[4][2] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "D_Step2").toPcmSample();
-                            wl.field_c[5][0] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "H_Weapon_Death_Impact").toPcmSample();
-                            wl.field_c[5][1] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "Z_Weapon_Death_Impact").toPcmSample();
-                            wl.field_c[5][2] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "D_Weapon_Death_Impact").toPcmSample();
+                            TowerLevelSession.field_c[0][0] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "H_Jump").toPcmSample();
+                            TowerLevelSession.field_c[0][1] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "Z_Jump").toPcmSample();
+                            TowerLevelSession.field_c[0][2] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "D_Jump").toPcmSample();
+                            TowerLevelSession.field_c[1][0] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "H_Land").toPcmSample();
+                            TowerLevelSession.field_c[1][1] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "Z_Land").toPcmSample();
+                            TowerLevelSession.field_c[1][2] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "D_Land").toPcmSample();
+                            TowerLevelSession.field_c[2][0] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "H_Slide").toPcmSample();
+                            TowerLevelSession.field_c[2][1] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "Z_Slide").toPcmSample();
+                            TowerLevelSession.field_c[2][2] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "D_Slide").toPcmSample();
+                            TowerLevelSession.field_c[3][0] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "H_Step1").toPcmSample();
+                            TowerLevelSession.field_c[3][1] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "Z_Step1").toPcmSample();
+                            TowerLevelSession.field_c[3][2] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "D_Step1").toPcmSample();
+                            TowerLevelSession.field_c[4][0] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "H_Step2").toPcmSample();
+                            TowerLevelSession.field_c[4][1] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "Z_Step2").toPcmSample();
+                            TowerLevelSession.field_c[4][2] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "D_Step2").toPcmSample();
+                            TowerLevelSession.field_c[5][0] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "H_Weapon_Death_Impact").toPcmSample();
+                            TowerLevelSession.field_c[5][1] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "Z_Weapon_Death_Impact").toPcmSample();
+                            TowerLevelSession.field_c[5][2] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "D_Weapon_Death_Impact").toPcmSample();
                             TextHotspotBounds.field_i[0][AccountRegistrationPanel.field_T[1]][0] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "Run_1_Death").toPcmSample();
                             TextHotspotBounds.field_i[0][AccountRegistrationPanel.field_T[1]][1] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "Run_2_Death").toPcmSample();
                             TextHotspotBounds.field_i[0][AccountRegistrationPanel.field_T[1]][2] = SynthesizedSoundEffect.loadByName(DelegatingCanvas.field_d, "", "Run_3_Death").toPcmSample();
@@ -1370,30 +1370,30 @@ public final class TorChallenge extends GameClientBase {
             cg.field_a[14] = VorbisSample.loadByName(SpriteLoader.field_f, "", "menu_SIX").decodeAllToPcm();
             cg.field_a[15] = VorbisSample.loadByName(SpriteLoader.field_f, "", "menu_READY").decodeAllToPcm();
             cg.field_a[16] = VorbisSample.loadByName(SpriteLoader.field_f, "", "menu_YOU_LOSE").decodeAllToPcm();
-            wl.field_c[6][0] = VorbisSample.loadByName(SpriteLoader.field_f, "", "H_Attack_1").decodeAllToPcm();
-            wl.field_c[6][1] = VorbisSample.loadByName(SpriteLoader.field_f, "", "Z_Attack_1").decodeAllToPcm();
-            wl.field_c[6][2] = VorbisSample.loadByName(SpriteLoader.field_f, "", "D_Attack_1").decodeAllToPcm();
-            wl.field_c[7][0] = VorbisSample.loadByName(SpriteLoader.field_f, "", "H_Attack_2").decodeAllToPcm();
-            wl.field_c[7][1] = VorbisSample.loadByName(SpriteLoader.field_f, "", "Z_Attack_2").decodeAllToPcm();
-            wl.field_c[7][2] = VorbisSample.loadByName(SpriteLoader.field_f, "", "D_Attack_2").decodeAllToPcm();
-            wl.field_c[8][0] = VorbisSample.loadByName(SpriteLoader.field_f, "", "H_Attack_3_combo").decodeAllToPcm();
-            wl.field_c[8][1] = VorbisSample.loadByName(SpriteLoader.field_f, "", "Z_Attack_3_combo").decodeAllToPcm();
-            wl.field_c[8][2] = VorbisSample.loadByName(SpriteLoader.field_f, "", "D_Attack_3_combo").decodeAllToPcm();
-            wl.field_c[9][0] = VorbisSample.loadByName(SpriteLoader.field_f, "", "H_Attack_2_spec").decodeAllToPcm();
-            wl.field_c[9][1] = VorbisSample.loadByName(SpriteLoader.field_f, "", "Z_Attack_2_spec").decodeAllToPcm();
-            wl.field_c[9][2] = VorbisSample.loadByName(SpriteLoader.field_f, "", "D_Attack_2_spec").decodeAllToPcm();
-            wl.field_c[10][0] = VorbisSample.loadByName(SpriteLoader.field_f, "", "H_Death").decodeAllToPcm();
-            wl.field_c[10][1] = VorbisSample.loadByName(SpriteLoader.field_f, "", "Z_Death").decodeAllToPcm();
-            wl.field_c[10][2] = VorbisSample.loadByName(SpriteLoader.field_f, "", "D_Death").decodeAllToPcm();
-            wl.field_c[11][0] = VorbisSample.loadByName(SpriteLoader.field_f, "", "H_Hit_1").decodeAllToPcm();
-            wl.field_c[11][1] = VorbisSample.loadByName(SpriteLoader.field_f, "", "Z_Hit_1").decodeAllToPcm();
-            wl.field_c[11][2] = VorbisSample.loadByName(SpriteLoader.field_f, "", "D_Hit_1").decodeAllToPcm();
-            wl.field_c[12][0] = VorbisSample.loadByName(SpriteLoader.field_f, "", "H_Hit_2").decodeAllToPcm();
-            wl.field_c[12][1] = VorbisSample.loadByName(SpriteLoader.field_f, "", "Z_Hit_2").decodeAllToPcm();
-            wl.field_c[12][2] = VorbisSample.loadByName(SpriteLoader.field_f, "", "D_Hit_2").decodeAllToPcm();
-            wl.field_c[13][0] = VorbisSample.loadByName(SpriteLoader.field_f, "", "H_Hit_3").decodeAllToPcm();
-            wl.field_c[13][1] = VorbisSample.loadByName(SpriteLoader.field_f, "", "Z_Hit_3").decodeAllToPcm();
-            wl.field_c[13][2] = VorbisSample.loadByName(SpriteLoader.field_f, "", "D_Hit_3").decodeAllToPcm();
+            TowerLevelSession.field_c[6][0] = VorbisSample.loadByName(SpriteLoader.field_f, "", "H_Attack_1").decodeAllToPcm();
+            TowerLevelSession.field_c[6][1] = VorbisSample.loadByName(SpriteLoader.field_f, "", "Z_Attack_1").decodeAllToPcm();
+            TowerLevelSession.field_c[6][2] = VorbisSample.loadByName(SpriteLoader.field_f, "", "D_Attack_1").decodeAllToPcm();
+            TowerLevelSession.field_c[7][0] = VorbisSample.loadByName(SpriteLoader.field_f, "", "H_Attack_2").decodeAllToPcm();
+            TowerLevelSession.field_c[7][1] = VorbisSample.loadByName(SpriteLoader.field_f, "", "Z_Attack_2").decodeAllToPcm();
+            TowerLevelSession.field_c[7][2] = VorbisSample.loadByName(SpriteLoader.field_f, "", "D_Attack_2").decodeAllToPcm();
+            TowerLevelSession.field_c[8][0] = VorbisSample.loadByName(SpriteLoader.field_f, "", "H_Attack_3_combo").decodeAllToPcm();
+            TowerLevelSession.field_c[8][1] = VorbisSample.loadByName(SpriteLoader.field_f, "", "Z_Attack_3_combo").decodeAllToPcm();
+            TowerLevelSession.field_c[8][2] = VorbisSample.loadByName(SpriteLoader.field_f, "", "D_Attack_3_combo").decodeAllToPcm();
+            TowerLevelSession.field_c[9][0] = VorbisSample.loadByName(SpriteLoader.field_f, "", "H_Attack_2_spec").decodeAllToPcm();
+            TowerLevelSession.field_c[9][1] = VorbisSample.loadByName(SpriteLoader.field_f, "", "Z_Attack_2_spec").decodeAllToPcm();
+            TowerLevelSession.field_c[9][2] = VorbisSample.loadByName(SpriteLoader.field_f, "", "D_Attack_2_spec").decodeAllToPcm();
+            TowerLevelSession.field_c[10][0] = VorbisSample.loadByName(SpriteLoader.field_f, "", "H_Death").decodeAllToPcm();
+            TowerLevelSession.field_c[10][1] = VorbisSample.loadByName(SpriteLoader.field_f, "", "Z_Death").decodeAllToPcm();
+            TowerLevelSession.field_c[10][2] = VorbisSample.loadByName(SpriteLoader.field_f, "", "D_Death").decodeAllToPcm();
+            TowerLevelSession.field_c[11][0] = VorbisSample.loadByName(SpriteLoader.field_f, "", "H_Hit_1").decodeAllToPcm();
+            TowerLevelSession.field_c[11][1] = VorbisSample.loadByName(SpriteLoader.field_f, "", "Z_Hit_1").decodeAllToPcm();
+            TowerLevelSession.field_c[11][2] = VorbisSample.loadByName(SpriteLoader.field_f, "", "D_Hit_1").decodeAllToPcm();
+            TowerLevelSession.field_c[12][0] = VorbisSample.loadByName(SpriteLoader.field_f, "", "H_Hit_2").decodeAllToPcm();
+            TowerLevelSession.field_c[12][1] = VorbisSample.loadByName(SpriteLoader.field_f, "", "Z_Hit_2").decodeAllToPcm();
+            TowerLevelSession.field_c[12][2] = VorbisSample.loadByName(SpriteLoader.field_f, "", "D_Hit_2").decodeAllToPcm();
+            TowerLevelSession.field_c[13][0] = VorbisSample.loadByName(SpriteLoader.field_f, "", "H_Hit_3").decodeAllToPcm();
+            TowerLevelSession.field_c[13][1] = VorbisSample.loadByName(SpriteLoader.field_f, "", "Z_Hit_3").decodeAllToPcm();
+            TowerLevelSession.field_c[13][2] = VorbisSample.loadByName(SpriteLoader.field_f, "", "D_Hit_3").decodeAllToPcm();
             bf.field_c[0][6] = VorbisSample.loadByName(SpriteLoader.field_f, "", "Boss_1_Attack_combo").decodeAllToPcm();
             bf.field_c[0][7] = VorbisSample.loadByName(SpriteLoader.field_f, "", "Boss_1_Death").decodeAllToPcm();
             bf.field_c[0][8] = VorbisSample.loadByName(SpriteLoader.field_f, "", "Boss_1_Hit").decodeAllToPcm();
@@ -1643,28 +1643,28 @@ public final class TorChallenge extends GameClientBase {
           if (DefaultTextWidgetRenderer.field_o != -1) {
             if (8 == DefaultTextWidgetRenderer.field_o ||
               DefaultTextWidgetRenderer.field_o == 9) {
-              GameApplet.screens[8].f(9504);
-              GameApplet.screens[9].f(9504);
+              GameApplet.screens[8].tickMenuScreen(9504);
+              GameApplet.screens[9].tickMenuScreen(9504);
               if (var3 == 0) {
                 return;
               }
             }
             if (DefaultTextWidgetRenderer.field_o == 10 ||
               11 == DefaultTextWidgetRenderer.field_o) {
-              GameApplet.screens[10].f(9504);
-              GameApplet.screens[11].f(9504);
+              GameApplet.screens[10].tickMenuScreen(9504);
+              GameApplet.screens[11].tickMenuScreen(9504);
               if (var3 == 0) {
                 return;
               }
             }
             if (3 != DefaultTextWidgetRenderer.field_o) {
-              GameApplet.screens[DefaultTextWidgetRenderer.field_o].f(9504);
+              GameApplet.screens[DefaultTextWidgetRenderer.field_o].tickMenuScreen(9504);
               if (var3 == 0) {
                 return;
               }
             }
-            GameApplet.screens[3].f(9504);
-            GameApplet.screens[14].f(9504);
+            GameApplet.screens[3].tickMenuScreen(9504);
+            GameApplet.screens[14].tickMenuScreen(9504);
             if (var3 == 0) {
               return;
             }
@@ -1883,7 +1883,7 @@ public final class TorChallenge extends GameClientBase {
           ViewportSizingController.clearStaticReferences((byte) 79);
           SoundCache.clearStaticReferences(-26193);
           GameScreen.clearGameScreenStatics(1);
-          wl.b(10);
+          TowerLevelSession.b(10);
           SpriteLoader.clearStaticReferences(-89);
           qb.a(2316);
           vd.clearStaticReferences(-38);
@@ -1975,7 +1975,7 @@ public final class TorChallenge extends GameClientBase {
           mh.clearStaticReferences((byte) -55);
           oj.a(106);
           ch.clearStaticReferences(false);
-          af.a(-7604);
+          TowerWallArtwork.a(-7604);
           kg.clearStaticReferences(-8796);
           aa.a(2432);
           DelegatingCanvas.clearStaticReferences(false);
@@ -2042,7 +2042,7 @@ public final class TorChallenge extends GameClientBase {
           WeightedCacheEntry.clearCacheEntryStatics(18972);
           StrongCacheEntry.e((byte) -114);
           ProxySocketConnector.clearDeclaredStaticReferences(67);
-          qf.clearStaticReferences((byte) 75);
+          MenuFontResources.clearStaticReferences((byte) 75);
           NodeHashTableIterator.b(-1);
           SecondaryNodeDequeIterator.b(640);
           ae.resetStaticState(true);

@@ -1493,11 +1493,11 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("login_email", false);
                 if (null != var2) {
-                  wl.field_d = StrongCacheEntry.a(18990, var2);
+                  TowerLevelSession.field_d = StrongCacheEntry.a(18990, var2);
                 }
                 var2 = MusicPatchNode.a("login_username_tooltip", false);
                 if (var2 != null) {
-                  qf.field_d = StrongCacheEntry.a(18990, var2);
+                  MenuFontResources.field_d = StrongCacheEntry.a(18990, var2);
                 }
                 var2 = MusicPatchNode.a("login_password_tooltip", false);
                 if (null != var2) {
@@ -2487,27 +2487,27 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("quickchat_shortcut_help,0", false);
                 if (null != var2) {
-                  af.field_c[0] = StrongCacheEntry.a(18990, var2);
+                  TowerWallArtwork.field_c[0] = StrongCacheEntry.a(18990, var2);
                 }
                 var2 = MusicPatchNode.a("quickchat_shortcut_help,1", false);
                 if (null != var2) {
-                  af.field_c[1] = StrongCacheEntry.a(18990, var2);
+                  TowerWallArtwork.field_c[1] = StrongCacheEntry.a(18990, var2);
                 }
                 var2 = MusicPatchNode.a("quickchat_shortcut_help,2", false);
                 if (null != var2) {
-                  af.field_c[2] = StrongCacheEntry.a(TorChallenge.bitwiseXor(param0, -17660), var2);
+                  TowerWallArtwork.field_c[2] = StrongCacheEntry.a(TorChallenge.bitwiseXor(param0, -17660), var2);
                 }
                 var2 = MusicPatchNode.a("quickchat_shortcut_help,3", false);
                 if (null != var2) {
-                  af.field_c[3] = StrongCacheEntry.a(18990, var2);
+                  TowerWallArtwork.field_c[3] = StrongCacheEntry.a(18990, var2);
                 }
                 var2 = MusicPatchNode.a("quickchat_shortcut_help,4", false);
                 if (null != var2) {
-                  af.field_c[4] = StrongCacheEntry.a(param0 + 22788, var2);
+                  TowerWallArtwork.field_c[4] = StrongCacheEntry.a(param0 + 22788, var2);
                 }
                 var2 = MusicPatchNode.a("quickchat_shortcut_help,5", false);
                 if (var2 != null) {
-                  af.field_c[5] = StrongCacheEntry.a(18990, var2);
+                  TowerWallArtwork.field_c[5] = StrongCacheEntry.a(18990, var2);
                 }
                 var2 = MusicPatchNode.a("quickchat_shortcut_keys,0", false);
                 if (null != var2) {
@@ -2679,7 +2679,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("fs_accept_countdown_sing", false);
                 if (var2 != null) {
-                  qf.field_b = StrongCacheEntry.a(18990, var2);
+                  MenuFontResources.field_b = StrongCacheEntry.a(18990, var2);
                 }
                 var2 = MusicPatchNode.a("fs_accept_countdown_pl", false);
                 if (null != var2) {

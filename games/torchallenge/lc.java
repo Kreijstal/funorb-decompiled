@@ -57,14 +57,14 @@ final class lc extends IntrusiveNode {
         var10 = TorChallenge.field_F ? 1 : 0;
         try {
           var7_int = ValidationStatusWidget.a(param2 + 8, param4);
-          if (af.field_d == null) {
-            af.field_d = new java.security.SecureRandom();
+          if (TowerWallArtwork.field_d == null) {
+            TowerWallArtwork.field_d = new java.security.SecureRandom();
           }
           var13 = new int[4];
           var12 = var13;
           var8 = var12;
           for (var9 = 0; var9 < 4; var9++) {
-            var8[var9] = af.field_d.nextInt();
+            var8[var9] = TowerWallArtwork.field_d.nextInt();
           }
           if (null == FullscreenStatusDialog.field_eb ||
             !(var7_int <= FullscreenStatusDialog.field_eb.payload.length)) {

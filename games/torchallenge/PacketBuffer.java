@@ -201,7 +201,7 @@ class PacketBuffer extends IntrusiveNode {
           int var8Lifetime1;
           var9 = TorChallenge.field_F ? 1 : 0;
           try {
-            if (qf.field_a == null &&
+            if (MenuFontResources.field_a == null &&
               !MidiNoteMask.a(param5, param1)) {
               stackIn_5_0 = -1;
               return stackIn_5_0;
@@ -357,7 +357,7 @@ class PacketBuffer extends IntrusiveNode {
               stackIn_90_0 = cb.field_g;
               return stackIn_90_0;
             }
-            if (qf.field_a == null) {
+            if (MenuFontResources.field_a == null) {
               if (ck.field_b) {
                 if (ProxySocketConnector.e(92) > 30000L) {
                   SecondaryNodeDequeIterator.field_c = aj.field_d;

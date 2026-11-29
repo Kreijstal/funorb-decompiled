@@ -51,7 +51,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           var2 = ji.field_q.first((byte) -49);
           while (var2 != null) {
-            af.b(9245, param0);
+            TowerWallArtwork.b(9245, param0);
             var2 = ji.field_q.next(-270);
           }
           return;
@@ -154,7 +154,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (this.field_O != null) {
             this.field_O.field_q = (WidgetRenderer) ((Object) var6);
           }
-          this.field_T.field_r = qf.field_d;
+          this.field_T.field_r = MenuFontResources.field_d;
           if (this.field_O != null) {
             this.field_O.field_r = am.field_c;
           }
@@ -176,7 +176,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var8 = ea.field_b;
           var9 = TextLayout.readRememberedLoginMethod(gi.b(12476), 126);
           if (sd.field_e == var9) {
-            var8 = wl.field_d;
+            var8 = TowerLevelSession.field_d;
           } else {
             if (var9 == UiComponent.field_x) {
               var8 = DisplayNameSelectionPanel.field_N;

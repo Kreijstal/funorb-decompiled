@@ -1675,7 +1675,7 @@ final class LevelEntity {
             }
           }
           if (0 == kf.field_d) {
-            var4 = af.a(-4275, this.field_L) ? 1 : 0;
+            var4 = TowerWallArtwork.a(-4275, this.field_L) ? 1 : 0;
             if (var3 == 0 &&
               var4 != 0) {
               this.field_D = 0;
@@ -2314,7 +2314,7 @@ final class LevelEntity {
               this.field_D = this.field_D + 1;
               aj.a((byte) -106, this, this.field_y);
               if (!BufferedSocket.field_p.field_ab &&
-                this.field_h < qf.field_f) {
+                this.field_h < MenuFontResources.field_f) {
                 this.field_h = this.field_h + 1;
               }
               this.a(true, false);
@@ -2541,7 +2541,7 @@ final class LevelEntity {
           var2_int = r.field_a[fh.field_e];
           stackIn_4_0 = (var2_int > ProxySocketConnector.field_o) ? 0 : 1;
           var3 = stackIn_4_0;
-          var4 = af.a(-4275, this.field_L) ? 1 : 0;
+          var4 = TowerWallArtwork.a(-4275, this.field_L) ? 1 : 0;
           if (this.field_L != 8) {
             FullscreenFocusCanvas.field_a = true;
           }
@@ -5664,8 +5664,8 @@ final class LevelEntity {
             }
             var9 = cg.field_f[var8][2];
             if (this.field_kb >= 0 &&
-              af.field_e[var8].length > this.field_kb) {
-              var10 = af.field_e[var8][this.field_kb][0];
+              TowerWallArtwork.field_e[var8].length > this.field_kb) {
+              var10 = TowerWallArtwork.field_e[var8][this.field_kb][0];
               if (var9 == 0 &&
                 var10 < 0) {
                 return;
@@ -5775,7 +5775,7 @@ final class LevelEntity {
                 }
                 if (var9 == 0) {
                   var14 = var10;
-                  var19_int = af.field_e[var8][this.field_kb][1];
+                  var19_int = TowerWallArtwork.field_e[var8][this.field_kb][1];
                   var16 = var19_int;
                 }
                 var19 = TowerSceneRenderer.field_b[0][0];
@@ -6946,7 +6946,7 @@ final class LevelEntity {
         RuntimeException decompiledCaughtException = null;
         var4 = TorChallenge.field_F ? 1 : 0;
         try {
-          var2_int = af.a(-4275, this.field_L) ? 1 : 0;
+          var2_int = TowerWallArtwork.a(-4275, this.field_L) ? 1 : 0;
           if (param0 <= 35) {
             this.field_B = 127;
           }
@@ -9839,8 +9839,8 @@ final class LevelEntity {
           this.field_db = 3 + var2_int / var3;
           this.field_K = bf.field_f[vj.field_c];
           this.field_M = eb.field_s[vj.field_c];
-          qf.field_f = NetworkArchiveRequest.field_E[vj.field_c];
-          AsyncUrlDownload.a(qf.field_f, this.field_M, 73);
+          MenuFontResources.field_f = NetworkArchiveRequest.field_E[vj.field_c];
+          AsyncUrlDownload.a(MenuFontResources.field_f, this.field_M, 73);
           this.field_C = UiComponent.field_n[vj.field_c];
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -10010,7 +10010,7 @@ final class LevelEntity {
             this.field_h = this.field_h + var6;
           }
           if (!BufferedSocket.field_p.field_ab &&
-            qf.field_f > this.field_h) {
+            MenuFontResources.field_f > this.field_h) {
             this.field_h = this.field_h + 1;
           }
           if (this.field_L == 10 &&

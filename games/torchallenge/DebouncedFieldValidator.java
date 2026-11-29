@@ -118,29 +118,29 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         int var3 = 0;
         var3 = TorChallenge.field_F ? 1 : 0;
         try {
-          qf.field_e = new IndexedSprite[8];
-          qf.field_e[1] = ua.field_d[1];
-          qf.field_e[0] = ua.field_d[0];
-          qf.field_e[3] = ua.field_d[3];
-          qf.field_e[2] = ua.field_d[2];
-          qf.field_e[4] = ua.field_d[5];
-          qf.field_e[7] = ua.field_d[4];
-          qf.field_e[5] = EditableTextField.field_V[0];
+          MenuFontResources.field_e = new IndexedSprite[8];
+          MenuFontResources.field_e[1] = ua.field_d[1];
+          MenuFontResources.field_e[0] = ua.field_d[0];
+          MenuFontResources.field_e[3] = ua.field_d[3];
+          MenuFontResources.field_e[2] = ua.field_d[2];
+          MenuFontResources.field_e[4] = ua.field_d[5];
+          MenuFontResources.field_e[7] = ua.field_d[4];
+          MenuFontResources.field_e[5] = EditableTextField.field_V[0];
           e.field_p = new int[8][];
           wc.field_d = new int[8];
-          qf.field_e[6] = EditableTextField.field_V[1];
+          MenuFontResources.field_e[6] = EditableTextField.field_V[1];
           for (var1_int = 0; var1_int < 8; var1_int++) {
-            wc.field_d[var1_int] = qf.field_e[var1_int].field_d;
+            wc.field_d[var1_int] = MenuFontResources.field_e[var1_int].field_d;
             if (var1_int == 0 ||
               var1_int == 5) {
-              array$0 = new int[qf.field_e[var1_int].field_l.length];
+              array$0 = new int[MenuFontResources.field_e[var1_int].field_l.length];
               e.field_p[var1_int] = array$0;
               for (var2 = 0; var2 < e.field_p[var1_int].length; var2++) {
-                e.field_p[var1_int][var2] = qf.field_e[var1_int].field_l[var2];
+                e.field_p[var1_int][var2] = MenuFontResources.field_e[var1_int].field_l[var2];
               }
             }
           }
-          SecondaryNodeDequeIterator.field_e.setInlineSprites(qf.field_e, wc.field_d);
+          SecondaryNodeDequeIterator.field_e.setInlineSprites(MenuFontResources.field_e, wc.field_d);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

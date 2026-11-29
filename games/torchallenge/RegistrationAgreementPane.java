@@ -58,10 +58,10 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         } else {
           param0 = 0;
         }
-        var2 = af.field_f[0];
-        var3 = af.field_f[1];
-        var5 = af.field_f[3];
-        var4 = af.field_f[2];
+        var2 = TowerWallArtwork.field_f[0];
+        var3 = TowerWallArtwork.field_f[1];
+        var5 = TowerWallArtwork.field_f[3];
+        var4 = TowerWallArtwork.field_f[2];
         sf.a(DraggableWidgetContainer.field_N, InteractiveWidget.field_L, var3, var5, var2, var4, (byte) -55);
         if (param0 != 0 &&
           param0 != 1) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class af {
+final class TowerWallArtwork {
     static Sprite[] field_a;
     static Sprite[] field_b;
     static java.security.SecureRandom field_d;
@@ -17,7 +17,7 @@ final class af {
           var2.writeByte(2, (byte) 122);
           return;
         }
-        af.b(-81, -34);
+        TowerWallArtwork.b(-81, -34);
         var2.writeByte(1, (byte) 122);
         var2.writeByte(2, (byte) 122);
     }
@@ -30,7 +30,7 @@ final class af {
         field_e = (int[][][]) null;
         field_d = null;
         if (param0 != -7604) {
-          af.a(1, -16);
+          TowerWallArtwork.a(1, -16);
         }
     }
 

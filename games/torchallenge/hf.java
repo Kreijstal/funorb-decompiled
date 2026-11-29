@@ -14,7 +14,7 @@ final class hf implements WidgetRenderer {
         if (param0 != 4) {
           return true;
         }
-        stackIn_6_0 = (qf.field_a != null) && (qc.field_d == aj.field_c);
+        stackIn_6_0 = (MenuFontResources.field_a != null) && (qc.field_d == aj.field_c);
         return stackIn_6_0;
     }
 

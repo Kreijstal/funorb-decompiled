@@ -278,7 +278,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_13_0 = (String) null;
             return stackIn_13_0;
           }
-          if (qf.a(-8503, var5)) {
+          if (MenuFontResources.a(-8503, var5)) {
             stackIn_17_0 = ah.field_c;
             return stackIn_17_0;
           }

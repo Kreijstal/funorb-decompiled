@@ -139,10 +139,10 @@ final class aj {
           var13 = id.field_b;
           var15 = var13;
           var2 = var15.readUnsignedByte(-87);
-          var3 = (ue) (wl.field_b.first((byte) -63));
+          var3 = (ue) (TowerLevelSession.field_b.first((byte) -63));
           while (var3 != null) {
             if (var2 != var3.field_k) {
-              var3 = (ue) (wl.field_b.next(param0 - 5697));
+              var3 = (ue) (TowerLevelSession.field_b.next(param0 - 5697));
               continue;
             }
             break;

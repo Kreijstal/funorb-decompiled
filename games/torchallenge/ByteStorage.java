@@ -428,11 +428,11 @@ abstract class ByteStorage {
           if (param4 != 0 &&
             param4 != 1) {
             if (param4 == 2) {
-              var11Lifetime5 = af.field_f[1];
-              var12Lifetime5 = af.field_f[2];
+              var11Lifetime5 = TowerWallArtwork.field_f[1];
+              var12Lifetime5 = TowerWallArtwork.field_f[2];
               var9 = DualLinkNode.field_j + (o.field_l / 50 + 1);
-              var10Lifetime5 = af.field_f[0];
-              var13Lifetime3 = af.field_f[3];
+              var10Lifetime5 = TowerWallArtwork.field_f[0];
+              var13Lifetime3 = TowerWallArtwork.field_f[3];
               ArchiveIndex.field_x.drawString(var9, 13 + var10Lifetime5, (var13Lifetime3 - var18Lifetime1 >> 1) + (var11Lifetime5 + 18), 0, -1);
             }
           } else {
@@ -445,11 +445,11 @@ abstract class ByteStorage {
               var21Lifetime2Lifetime1 = ArchiveIndex.field_o;
               var22Lifetime2Lifetime1 = MusicPatchEnvelope.field_d;
             }
-            var10Lifetime5 = af.field_f[0];
+            var10Lifetime5 = TowerWallArtwork.field_f[0];
             var9 = DirectByteStorage.field_h + var21Lifetime2Lifetime1;
-            var11Lifetime5 = af.field_f[1];
-            var13Lifetime3 = af.field_f[3];
-            var12Lifetime5 = af.field_f[2];
+            var11Lifetime5 = TowerWallArtwork.field_f[1];
+            var13Lifetime3 = TowerWallArtwork.field_f[3];
+            var12Lifetime5 = TowerWallArtwork.field_f[2];
             ArchiveIndex.field_x.drawString(var9, 13 + var10Lifetime5 + param0, param1 + var11Lifetime5 + (var13Lifetime3 - var18Lifetime1 >> 1) + 18, 0, -1);
             if (1 < var22Lifetime2Lifetime1) {
               var11Lifetime5 = SecondaryNodeDequeIterator.field_e.field_x + ((var13Lifetime3 - SecondaryNodeDequeIterator.field_e.field_K - SecondaryNodeDequeIterator.field_e.field_x >> 1) + var11Lifetime5);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qf {
+final class MenuFontResources {
     static Sprite[] field_c;
     static String field_d;
     static BufferedSocket field_a;
@@ -27,7 +27,7 @@ final class qf {
             }
           }
           if (param0 != -8503) {
-            qf.clearStaticReferences((byte) 86);
+            MenuFontResources.clearStaticReferences((byte) 86);
           }
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

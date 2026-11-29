@@ -85,7 +85,7 @@ final class MidiNoteMask extends IntrusiveNode {
             aj.field_c = pf.field_b;
           } else {
             try {
-              qf.field_a = new BufferedSocket((java.net.Socket) (MatchingFieldValidator.field_o.result), vl.field_a);
+              MenuFontResources.field_a = new BufferedSocket((java.net.Socket) (MatchingFieldValidator.field_o.result), vl.field_a);
               dk.field_s.position = 0;
               var4 = id.field_b;
               var5 = var4;

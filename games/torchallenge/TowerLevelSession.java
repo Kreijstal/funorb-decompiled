@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wl {
+final class TowerLevelSession {
     int field_h;
     private boolean field_f;
     static IntrusiveDeque field_b;
@@ -595,11 +595,11 @@ final class wl {
         field_l = null;
         if (param0 != 10) {
           ResourceArchive var2 = (ResourceArchive) null;
-          wl.a(88, (ResourceArchive) null);
+          TowerLevelSession.a(88, (ResourceArchive) null);
         }
     }
 
-    wl(int param0, int param1, boolean param2) {
+    TowerLevelSession(int param0, int param1, boolean param2) {
         int var8 = 0;
         boolean stackIn_3_1 = false;
         int var4;
