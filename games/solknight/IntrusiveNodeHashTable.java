@@ -81,7 +81,7 @@ final class IntrusiveNodeHashTable {
         return this.next((byte) 107);
     }
 
-    final static void a(byte param0) {
+    final static void switchToAccountMenu(byte param0) {
         PlayfieldAndMenuResources.a(4, true);
         if (param0 == -13) {
           return;

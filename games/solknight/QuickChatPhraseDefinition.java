@@ -76,7 +76,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
                 this.field_m = new int[var4_int];
                 for (var5 = 0; var5 < var4_int; var5++) {
                   var6 = param1.readUnsignedShort(38);
-                  var7 = InsetInputFieldRenderer.a(var6, (byte) -121);
+                  var7 = InsetInputFieldRenderer.findMenuStateById(var6, (byte) -121);
                   if (var7 != null) {
                     this.field_m[var5] = var6;
                     array$0 = new int[var7.field_c];

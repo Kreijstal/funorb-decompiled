@@ -119,7 +119,7 @@ final class MusicPatch extends IntrusiveNode {
               var12 = AlphaWidgetContainer.field_N.readNullableString(87);
               var7 = AlphaWidgetContainer.field_N.readUnsignedByte(255);
               if (0 != (var7 & 1)) {
-                InsetInputFieldRenderer.d(31911);
+                InsetInputFieldRenderer.loadCachedRandomSeed(31911);
               }
               if (!param2) {
                 stackIn_44_0 = ((4 & var7) != 0);

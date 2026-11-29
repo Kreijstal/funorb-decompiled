@@ -314,7 +314,7 @@ final class BufferedCacheFile {
                   ResultsAndAccountStatusState.field_e = ResultsAndAccountStatusState.field_e + 5000;
                   NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t - 5000;
                 }
-                SoundCache.a(false);
+                SoundCache.unlockScoreMilestoneAchievements(false);
                 PacketBuffer.switchMenuScreen(true, 6, -128);
                 ValidationStatusWidget.a((byte) -96, 5, false);
               }
@@ -354,7 +354,7 @@ final class BufferedCacheFile {
             NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t - AchievementArchiveAndSessionState.field_a;
             ResultsAndAccountStatusState.field_e = ResultsAndAccountStatusState.field_e + AchievementArchiveAndSessionState.field_a;
             AchievementArchiveAndSessionState.field_a = 0;
-            SoundCache.a(false);
+            SoundCache.unlockScoreMilestoneAchievements(false);
           }
           ProgressMessageDialog.field_ib = 15 * ProgressMessageDialog.field_ib / 16 - 1;
           if (ProgressMessageDialog.field_ib < 0) {
@@ -628,7 +628,7 @@ final class BufferedCacheFile {
               ResultsAndAccountStatusState.field_e = ResultsAndAccountStatusState.field_e + ImageProducerRasterBuffer.field_m * 100;
               NetworkArchiveRequest.field_t = NetworkArchiveRequest.field_t - (ImageProducerRasterBuffer.field_m * 100 + 5000);
               ResultsAndAccountStatusState.field_e = ResultsAndAccountStatusState.field_e + 5000;
-              SoundCache.a(false);
+              SoundCache.unlockScoreMilestoneAchievements(false);
               if (!UsernameLoginCredentials.isGuestSessionMode(507)) {
                 AccountAndGameInputState.b(param0);
                 ReconnectAndVictoryState.field_c = null;

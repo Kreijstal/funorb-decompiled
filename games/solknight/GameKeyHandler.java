@@ -34,7 +34,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final static FullscreenAndScoreMenuState[] a(int param0) {
+    final static FullscreenAndScoreMenuState[] getClientModeValues(int param0) {
         if (param0 <= -63) {
           return new FullscreenAndScoreMenuState[]{AccountControlsAndOrbCoinResources.field_a, ArchiveSourceManager.field_f, FullscreenNoticeType.field_f, HighscoreMenuResources.field_c, Archive.field_i, AccountResponseAndMenuMessages.field_i, NameValidationAndGameOverResources.field_b, SoundCache.field_f, RichTextWidget.field_J, LoginIdentifier.field_b, DialogPhaseAndAppletAudioState.field_a, GzipDecompressor.field_f, AccountRequestState.field_a, PendingAchievementNotice.field_l};
         }
@@ -226,7 +226,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
           field_d = null;
           return;
         }
-        GameKeyHandler.a(-19);
+        GameKeyHandler.getClientModeValues(-19);
         field_b = null;
         field_a = null;
         field_d = null;

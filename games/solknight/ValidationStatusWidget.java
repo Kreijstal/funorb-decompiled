@@ -481,10 +481,10 @@ final class ValidationStatusWidget extends RichTextWidget {
     }
 
     final static void shutdownGameClientServices(boolean param0) {
-        ProxySocketConnector.d(14995);
+        ProxySocketConnector.restoreCanvasAfterResize(14995);
         if (null == EmailFormatValidator.field_q) {
           ProxyAuthenticationRequiredException.clearGlobalInputListener((byte) -15);
-          MenuInputAndSpriteSupport.a(-117);
+          MenuInputAndSpriteSupport.clearMouseListenerReference(-117);
           AchievementSubmissionQueueSupport.closeArchiveAndCacheServices(param0);
           if (FullscreenAndPlanetResources.a(60)) {
             OutgoingPacketAndAccountPromptState.field_c.writeCipheredByte(1, -2147483648);
@@ -495,7 +495,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
         IntrusiveDeque.detachCanvasInputListeners((byte) 86, EmailFormatValidator.field_q);
         ProxyAuthenticationRequiredException.clearGlobalInputListener((byte) -15);
-        MenuInputAndSpriteSupport.a(-117);
+        MenuInputAndSpriteSupport.clearMouseListenerReference(-117);
         AchievementSubmissionQueueSupport.closeArchiveAndCacheServices(param0);
         if (FullscreenAndPlanetResources.a(60)) {
           OutgoingPacketAndAccountPromptState.field_c.writeCipheredByte(1, -2147483648);

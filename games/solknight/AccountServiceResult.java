@@ -12,7 +12,7 @@ final class AccountServiceResult {
 
     final static void a(byte param0) {
         if (param0 != -128) {
-          AccountServiceResult.a(false);
+          AccountServiceResult.clearAccountServiceMessage(false);
         }
     }
 
@@ -171,7 +171,7 @@ final class AccountServiceResult {
             return (IndexedSprite) (stackIn_2_0);
           }
           if (param0 != 47) {
-            AccountServiceResult.a('￧', (byte) -104);
+            AccountServiceResult.isAccountNameCharacter('￧', (byte) -104);
           }
           stackIn_6_0 = SocketArchiveNetworkClient.takeFirstDecodedIndexedSprite((byte) 113);
           return stackIn_6_0;
@@ -189,7 +189,7 @@ final class AccountServiceResult {
         }
     }
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAccountNameCharacter(char param0, byte param1) {
         if (Character.isISOControl(param0)) {
           return false;
         }
@@ -228,7 +228,7 @@ final class AccountServiceResult {
         this.success = param0 ? true : false;
     }
 
-    public static void a(boolean param0) {
+    public static void clearAccountServiceMessage(boolean param0) {
         if (param0) {
           field_g = null;
           return;

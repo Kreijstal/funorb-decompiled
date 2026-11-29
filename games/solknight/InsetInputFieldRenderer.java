@@ -60,14 +60,14 @@ class InsetInputFieldRenderer extends DefaultTextWidgetRenderer {
         field_r = (String) null;
     }
 
-    final static FullscreenAndScoreMenuState a(int param0, byte param1) {
+    final static FullscreenAndScoreMenuState findMenuStateById(int param0, byte param1) {
         FullscreenAndScoreMenuState[] var2;
         int var3;
         int var4;
         FullscreenAndScoreMenuState[] var5;
         int var3Lifetime1;
         var4 = SolKnight.field_L ? 1 : 0;
-        var5 = GameKeyHandler.a(-89);
+        var5 = GameKeyHandler.getClientModeValues(-89);
         var2 = var5;
         if (param1 == -121) {
           for (var3 = 0; var5.length > var3; var3++) {
@@ -178,7 +178,7 @@ class InsetInputFieldRenderer extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void d(int param0) {
+    final static void loadCachedRandomSeed(int param0) {
         try {
           Exception var1 = null;
           Throwable decompiledCaughtException = null;

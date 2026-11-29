@@ -3194,7 +3194,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
           if (!DefaultTextWidgetRenderer.hasVisibleFullscreenDialog(-3)) {
             if (null != FullscreenCanvasState.field_k &&
               FullscreenCanvasState.field_k.field_a) {
-              ProxySocketConnector.d(14995);
+              ProxySocketConnector.restoreCanvasAfterResize(14995);
               EditableTextField.field_J.showDialog(new FullscreenStatusDialog(EditableTextField.field_J, ArchiveSourceManager.field_i), 100);
             }
             return;

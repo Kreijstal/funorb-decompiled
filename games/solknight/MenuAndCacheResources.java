@@ -11,7 +11,7 @@ final class MenuAndCacheResources {
     static int field_d;
     static BufferedCacheFile field_c;
 
-    final static void a(String param0, boolean param1, String param2, boolean param3) {
+    final static void startLoginWithCredentials(String param0, boolean param1, String param2, boolean param3) {
         try {
           if (param1) {
             field_d = 99;

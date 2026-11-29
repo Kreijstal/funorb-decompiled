@@ -16,7 +16,7 @@ final class PendingAchievementSubmission extends IntrusiveNode {
     public static void clearPendingAchievementReference(int param0) {
         field_m = null;
         if (param0 != 0) {
-          PendingAchievementSubmission.a((byte) 16);
+          PendingAchievementSubmission.shouldContinueStartup((byte) 16);
         }
     }
 
@@ -67,9 +67,9 @@ final class PendingAchievementSubmission extends IntrusiveNode {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean shouldContinueStartup(byte param0) {
         if (param0 != -81) {
-          PendingAchievementSubmission.a((byte) -9);
+          PendingAchievementSubmission.shouldContinueStartup((byte) -9);
           if (RichTextWidget.field_R < 20) {
             return true;
           }

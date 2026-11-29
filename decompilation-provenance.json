@@ -11020,17 +11020,17 @@
       "inputTreeSha256": "ae5b664ddf5bd1b4183b790eaf00a0a79094cc42c115d74a46be3e1fd330195e",
       "sources": {
         "files": 294,
-        "sha256": "2c2d913a8623f0a8c8e7bf0a0b3c1facf49f4ff1954bf4ffb8b44b5352997443"
+        "sha256": "3844bfd598a8355a49258a1f410a6275e95db9f9af57716913fe938f4e0d95c2"
       },
       "dictionary": {
         "path": "decompilation/solknight-naming.json",
-        "sha256": "e5f41db8d5bc7205a5eab3b185e82530f914600191e8871e9a665c0d3be27845"
+        "sha256": "6691bc32fda04906f497c4c8329c8310852d2fe5b03003cd11585e95b5fa11f2"
       },
       "readingGuide": {
         "path": "games/solknight/README.md",
         "sha256": "57b09b803d27644ba0a5a9ca4248a78d2cf5172a2cf51a21ad047d8deb437780"
       },
-      "rulesSha256": "10191f00565d9bb08c8a4dbf82991bdd066b3d2f1c632cfc637f19ee79438ef0",
+      "rulesSha256": "ab2bf911f35e4de1d8e964e662f0deba853a4806653b2a667ae79d571e3703f7",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -12978,7 +12978,7 @@
         },
         "publishedSources": {
           "files": 294,
-          "sha256": "2c2d913a8623f0a8c8e7bf0a0b3c1facf49f4ff1954bf4ffb8b44b5352997443"
+          "sha256": "3844bfd598a8355a49258a1f410a6275e95db9f9af57716913fe938f4e0d95c2"
         }
       },
       "starcannon": {

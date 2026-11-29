@@ -38,12 +38,12 @@ final class MusicPatchNode extends IntrusiveNode {
         this.field_p = null;
     }
 
-    final static void a(int param0, String param1, String param2) {
+    final static void submitLoginCredentials(int param0, String param1, String param2) {
         try {
-          MenuAndCacheResources.a(param2, false, param1, false);
+          MenuAndCacheResources.startLoginWithCredentials(param2, false, param1, false);
           if (param0 != 8192) {
             String var4 = (String) null;
-            MusicPatchNode.a(40, (String) null, (String) null);
+            MusicPatchNode.submitLoginCredentials(40, (String) null, (String) null);
           }
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "hg.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');

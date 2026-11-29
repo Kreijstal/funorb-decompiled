@@ -16,14 +16,14 @@ final class DialogPhaseAndAppletAudioState {
         RuntimeException decompiledCaughtException = null;
         var4 = SolKnight.field_L ? 1 : 0;
         try {
-          if (!ProxySocketConnector.a(param1, param0, -2)) {
+          if (!ProxySocketConnector.isValidAccountName(param1, param0, -2)) {
             return false;
           }
           if (param2 > -30) {
             field_a = (FullscreenAndScoreMenuState) null;
           }
           for (var3_int = 0; param1.length() > var3_int; var3_int++) {
-            if (!AccountServiceResult.a(param1.charAt(var3_int), (byte) -128)) {
+            if (!AccountServiceResult.isAccountNameCharacter(param1.charAt(var3_int), (byte) -128)) {
               return false;
             }
           }

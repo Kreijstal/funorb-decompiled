@@ -192,7 +192,7 @@ final class MenuScreen {
                         if (4 == var5) {
                           if (!(!this.field_f.wasSelectionActivated((byte) -107))) {
                             if (FullscreenCanvasState.field_k != null) {
-                              ProxySocketConnector.d(14995);
+                              ProxySocketConnector.restoreCanvasAfterResize(14995);
                               LoginIdentifier.a(true, 14, 256);
                             } else {
                               var5 = param0 ? 1 : 0;
@@ -266,7 +266,7 @@ final class MenuScreen {
                               break;
                             }
                             if (FullscreenCanvasState.field_k != null) {
-                              ProxySocketConnector.d(14995);
+                              ProxySocketConnector.restoreCanvasAfterResize(14995);
                             }
                             LevelResultsAndNameSuggestionResources.openQuitPage(-1, ContactListEntry.getActiveApplet(-81));
                             LoginIdentifier.a(true, 14, 256);
@@ -274,7 +274,7 @@ final class MenuScreen {
                           case 19:
                             if (this.field_f.hasSelectionActivationEvent(0)) {
                               if (null != FullscreenCanvasState.field_k) {
-                                ProxySocketConnector.d(14995);
+                                ProxySocketConnector.restoreCanvasAfterResize(14995);
                               }
                               GameAssetsAndFrameTimerState.openSubscriptionPage(25, ContactListEntry.getActiveApplet(-55));
                               LoginIdentifier.a(true, 14, 256);

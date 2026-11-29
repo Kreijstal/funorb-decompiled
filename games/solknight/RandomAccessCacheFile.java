@@ -10,7 +10,7 @@ final class RandomAccessCacheFile {
     static int[] field_b;
     static int field_d;
 
-    final static String b(int param0) {
+    final static String getLoginIdentifierForCurrentFlow(int param0) {
         if (param0 != -1) {
           return (String) null;
         }
@@ -156,7 +156,7 @@ final class RandomAccessCacheFile {
         this.field_e = param0;
     }
 
-    final static boolean b(byte param0) {
+    final static boolean isAccountFlowActive(byte param0) {
         if (param0 >= -102) {
           return true;
         }

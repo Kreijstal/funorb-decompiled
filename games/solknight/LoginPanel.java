@@ -351,7 +351,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
                   if (this.field_H) {
                     GuestPlayConfirmationForm.a((byte) -82);
                   } else {
-                    IntrusiveNodeHashTable.a((byte) -13);
+                    IntrusiveNodeHashTable.switchToAccountMenu((byte) -13);
                   }
                 } else {
                   AccountRegistrationPanel.h(15);
@@ -471,7 +471,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         if (SharedWidgetThemeAndValidationText.isAccountFlowFlagSet(-19688) ||
           !(0 >= this.field_O.field_i.length()) &&
           !(this.field_L.field_i.length() <= 0)) {
-          MusicPatchNode.a(8192, this.field_O.field_i, this.field_L.field_i);
+          MusicPatchNode.submitLoginCredentials(8192, this.field_O.field_i, this.field_L.field_i);
         }
         if (param0 != -1525) {
           this.field_J = true;

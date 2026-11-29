@@ -65,7 +65,7 @@ final class MenuAndAccountFlowState {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearAccountFlowResources(boolean param0) {
         if (!param0) {
           String var2 = (String) null;
           MenuAndAccountFlowState.a(-18, (String[]) null, -68, (String) null);
@@ -75,7 +75,7 @@ final class MenuAndAccountFlowState {
         field_b = null;
     }
 
-    final static void a(int param0) {
+    final static void dismissAccountDialogs(int param0) {
         if (param0 == 255) {
           if (null != AccountControlsAndOrbCoinResources.field_b) {
             AccountControlsAndOrbCoinResources.field_b.snapAndPruneDialogs(true);
@@ -86,7 +86,7 @@ final class MenuAndAccountFlowState {
           AccountNameAvailabilityValidator.resetTooltipState(-1);
           return;
         }
-        MenuAndAccountFlowState.a(true);
+        MenuAndAccountFlowState.clearAccountFlowResources(true);
         if (null != AccountControlsAndOrbCoinResources.field_b) {
           AccountControlsAndOrbCoinResources.field_b.snapAndPruneDialogs(true);
         }

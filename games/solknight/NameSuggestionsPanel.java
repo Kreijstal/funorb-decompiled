@@ -99,7 +99,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         if (param0 > -92) {
           NameSuggestionsPanel.a((byte) 57);
         }
-        MenuAndCacheResources.a(MouseWheelInput.field_e, false, SocketConnector.field_d, true);
+        MenuAndCacheResources.startLoginWithCredentials(MouseWheelInput.field_e, false, SocketConnector.field_d, true);
         DisplayNameSelectionPanel.field_G = true;
     }
 
@@ -329,11 +329,11 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         }
     }
 
-    final static LoginIdentifier h(int param0) {
+    final static LoginIdentifier getCurrentLoginIdentifier(int param0) {
         if (param0 != 0) {
           field_F = (Sprite[]) null;
         }
-        return new LoginIdentifier(RandomAccessCacheFile.b(-1), LevelResultsAndNameSuggestionResources.a(71));
+        return new LoginIdentifier(RandomAccessCacheFile.getLoginIdentifierForCurrentFlow(-1), LevelResultsAndNameSuggestionResources.a(71));
     }
 
     NameSuggestionsPanel(NameSuggestionListener param0) {

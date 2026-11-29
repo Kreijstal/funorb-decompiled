@@ -89,7 +89,7 @@ final class MenuInputAndSpriteSupport {
         LevelIntroAndArchiveRecord.field_i = 0;
     }
 
-    final static void a(int param0) {
+    final static void clearMouseListenerReference(int param0) {
         int var1 = 0;
         Object var2 = null;
         Throwable var3 = null;

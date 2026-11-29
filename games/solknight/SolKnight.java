@@ -16,7 +16,7 @@ public final class SolKnight extends NetworkGameClient {
         try {
           StandardContentDialog.n(0);
           if (null != FullscreenCanvasState.field_k) {
-            ProxySocketConnector.d(param0 ^ -14996);
+            ProxySocketConnector.restoreCanvasAfterResize(param0 ^ -14996);
           }
           if (param0 != -1) {
             discarded$0 = this.advanceGameAssetLoading(-29, true);
@@ -69,7 +69,7 @@ public final class SolKnight extends NetworkGameClient {
           MainMenuSpriteAndAccountReset.b(200);
           if (FullscreenCanvasState.field_k != null &&
             FullscreenCanvasState.field_k.field_a) {
-            ProxySocketConnector.d(14995);
+            ProxySocketConnector.restoreCanvasAfterResize(14995);
             EditableTextField.a((byte) 80);
           }
           stackIn_7_1 = -3;
@@ -79,9 +79,9 @@ public final class SolKnight extends NetworkGameClient {
             this.initializeGameArchives(1);
             RasterBuffer.field_c = false;
           }
-          if (PendingAchievementSubmission.a((byte) -81)) {
+          if (PendingAchievementSubmission.shouldContinueStartup((byte) -81)) {
             this.updateLoginFlow(true);
-            if (PendingAchievementSubmission.a((byte) -81)) {
+            if (PendingAchievementSubmission.shouldContinueStartup((byte) -81)) {
               if (LoginPanel.h(119)) {
                 discarded$0 = this.advanceGameAssetLoading(0, false);
               }
@@ -97,7 +97,7 @@ public final class SolKnight extends NetworkGameClient {
                 SecondaryNodeDequeIterator.field_d = SecondaryNodeDequeIterator.field_d & ~ConfirmedEmailAvailabilityValidator.field_q.field_m;
                 AccountAndGameInputState.field_f = AccountAndGameInputState.field_f | ConfirmedEmailAvailabilityValidator.field_q.field_m;
                 ConfirmedEmailAvailabilityValidator.field_q = null;
-                FullscreenFocusCanvas.a((byte) 81);
+                FullscreenFocusCanvas.closeAccountFlow((byte) 81);
                 PlayfieldAndMenuResources.initializeMenuScreens((byte) 92);
                 if (7 == MenuSelectionAndLevelParameters.currentScreenIndex &&
                   SecondaryNodeDequeIterator.field_d == 0) {
@@ -106,7 +106,7 @@ public final class SolKnight extends NetworkGameClient {
                 }
               }
             } else {
-              if (!RandomAccessCacheFile.b((byte) -104)) {
+              if (!RandomAccessCacheFile.isAccountFlowActive((byte) -104)) {
                 if (IntrusiveNode.b((byte) 89)) {
                   stackIn_55_0 = (FullscreenCanvasState.field_k != null);
                   var2_int = ByteStorage.a(stackIn_55_0, (byte) 20, (NetworkGameClient) (this));
@@ -114,7 +114,7 @@ public final class SolKnight extends NetworkGameClient {
                     if (1 == var2_int ||
                       2 == var2_int) {
                       if (FullscreenCanvasState.field_k != null) {
-                        ProxySocketConnector.d(14995);
+                        ProxySocketConnector.restoreCanvasAfterResize(14995);
                       }
                       if (2 == var2_int) {
                         LevelResultsAndNameSuggestionResources.openQuitPage(-1, ContactListEntry.getActiveApplet(-35));
@@ -132,7 +132,7 @@ public final class SolKnight extends NetworkGameClient {
                 } else {
                   var2_int = BufferedSocket.c(119);
                   if (var2_int == 2) {
-                    ProxySocketConnector.d(14995);
+                    ProxySocketConnector.restoreCanvasAfterResize(14995);
                   } else {
                     if (var2_int == 3) {
                       KeyQueueAndTickInterval.a(false, 320, AchievementQueueAndMenuFrameResources.field_b, 2, SocketConnector.field_g.field_s + SocketConnector.field_g.field_F, SocketConnector.field_g, 8, BufferedSocket.field_b.field_s + BufferedSocket.field_b.field_F, BufferedSocket.field_b.field_F, AchievementQueueAndMenuFrameResources.field_b, 8, 240, BufferedSocket.field_b, SocketConnector.field_g.field_F, true);
@@ -143,7 +143,7 @@ public final class SolKnight extends NetworkGameClient {
                     }
                   }
                 }
-                if (!RandomAccessCacheFile.b((byte) -106)) {
+                if (!RandomAccessCacheFile.isAccountFlowActive((byte) -106)) {
                   MenuScreensAndTextLoading.screens[MenuSelectionAndLevelParameters.currentScreenIndex].initializeMenuLayout(true, 3367);
                 }
               }
@@ -327,7 +327,7 @@ public final class SolKnight extends NetworkGameClient {
           StatefulWidgetTheme.clearDeclaredStaticReferences(1);
           TextLabelFramePainter.clearStaticReferences(1);
           TextLayout.clearStaticReferences(-25616);
-          UiWidget.e(-24922);
+          UiWidget.clearWidgetSupportReferences(-24922);
           InteractiveWidget.clearDeclaredStaticReferences(85);
           SingleChildWidgetContainer.i(126);
           ResizableModalDialog.releaseDeclaredStaticReferences(73);
@@ -367,7 +367,7 @@ public final class SolKnight extends NetworkGameClient {
           RadialSelectorWidget.clearRadialSelectorReference(-3);
           AccountLinkButton.clearStaticReferences((byte) 54);
           SoundFilter.clearStaticReferences();
-          MenuAndAccountFlowState.a(true);
+          MenuAndAccountFlowState.clearAccountFlowResources(true);
           RichTextLayout.resetStaticState(-14275);
           DirectByteStorage.clearStaticReferences(0);
           GrowableIntArray.resetStaticState(1);
@@ -398,7 +398,7 @@ public final class SolKnight extends NetworkGameClient {
           AppletInputAndLoginRandomState.clearDeclaredStaticReferences(0);
           PendingAchievementSubmission.clearPendingAchievementReference(0);
           AccountRequestState.clearStaticReferences(11051);
-          AccountServiceResult.a(true);
+          AccountServiceResult.clearAccountServiceMessage(true);
           AccountValidationResult.clearStaticReferences(true);
           ClientProtocolPhaseAndLevelState.clearStaticReferences((byte) 15);
           NameSuggestionAndMenuLayoutState.clearStaticReferences((byte) -116);
@@ -503,7 +503,7 @@ public final class SolKnight extends NetworkGameClient {
                             stackIn_44_0 = InputFieldPainterAndLoginFactory.field_c;
                             return stackIn_44_0;
                           }
-                          FullscreenFocusCanvas.a((byte) 81);
+                          FullscreenFocusCanvas.closeAccountFlow((byte) 81);
                           PendingScoreSubmission.field_s = new SoundCache(AccountServiceResult.field_g, ProxySocketConnector.field_h);
                           SpriteBackedWidgetStyle.field_b[0] = VorbisSample.loadByName(ProxySocketConnector.field_h, "", "combo_power").decodeAllToPcm();
                           SpriteBackedWidgetStyle.field_b[1] = VorbisSample.loadByName(ProxySocketConnector.field_h, "", "mega_power").decodeAllToPcm();
@@ -840,7 +840,7 @@ public final class SolKnight extends NetworkGameClient {
               if (NameSuggestionsPanel.field_H != 32) {
                 return;
               }
-              if (!RandomAccessCacheFile.b((byte) -104)) {
+              if (!RandomAccessCacheFile.isAccountFlowActive((byte) -104)) {
                 MenuInputAndSpriteSupport.a((byte) 3);
               } else {
                 Archive.showLoginForm(true);
@@ -908,7 +908,7 @@ public final class SolKnight extends NetworkGameClient {
             stackIn_5_0 = EmailFormatValidator.field_q;
           }
           var2 = stackIn_5_0;
-          if (PendingAchievementSubmission.a((byte) -81)) {
+          if (PendingAchievementSubmission.shouldContinueStartup((byte) -81)) {
             stackIn_9_0 = var2;
             stackIn_9_1 = 105;
             if (FullscreenCanvasState.field_k != null) {
@@ -1003,7 +1003,7 @@ public final class SolKnight extends NetworkGameClient {
             IterableNodeHashTable.field_f[var4.field_h].drawQuarterSize(304, 10 + SocketConnector.field_g.field_s + (SocketConnector.field_g.field_F + var5Lifetime1));
             SocketConnector.field_g.drawCentred(BufferedCacheFile.field_m[var4.field_h], 320, var5Lifetime1 + SocketConnector.field_g.field_F + 8, 16776960, 1);
           }
-          if (RandomAccessCacheFile.b((byte) -115)) {
+          if (RandomAccessCacheFile.isAccountFlowActive((byte) -115)) {
             SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.field_a, SoftwareRasterizer.field_d);
             SaveResultsPromptAndUiResources.setPopupFrameSpritesAndDimensions(PlayfieldAndMenuResources.field_d, (byte) -83, PlayfieldAndMenuResources.field_d[0].field_t, PlayfieldAndMenuResources.field_d[0].field_p);
           }
@@ -1014,7 +1014,7 @@ public final class SolKnight extends NetworkGameClient {
             }
           }
           if (ProgressDialog.g((byte) -94) &&
-            !RandomAccessCacheFile.b((byte) -104)) {
+            !RandomAccessCacheFile.isAccountFlowActive((byte) -104)) {
             stackIn_79_0 = 25899;
             if (null != FullscreenCanvasState.field_k) {
               stackIn_80_1 = true;

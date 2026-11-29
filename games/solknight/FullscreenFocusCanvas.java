@@ -144,8 +144,8 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         }
     }
 
-    final static void a(byte param0) {
-        MenuAndAccountFlowState.a(param0 + 174);
+    final static void closeAccountFlow(byte param0) {
+        MenuAndAccountFlowState.dismissAccountDialogs(param0 + 174);
         if (param0 != 81) {
           field_d = false;
         }

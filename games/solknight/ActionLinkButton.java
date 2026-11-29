@@ -43,7 +43,7 @@ final class ActionLinkButton extends InteractiveWidget {
             if (var4 >= param2.length()) {
               return null;
             }
-            if (AccountServiceResult.a(param2.charAt(var4), (byte) -127)) {
+            if (AccountServiceResult.isAccountNameCharacter(param2.charAt(var4), (byte) -127)) {
               var4++;
               continue;
             }

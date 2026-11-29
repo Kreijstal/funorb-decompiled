@@ -95,7 +95,7 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    public static void e(int param0) {
+    public static void clearWidgetSupportReferences(int param0) {
         field_y = null;
         field_r = null;
         if (param0 == -24922) {
@@ -727,7 +727,7 @@ class UiWidget extends IntrusiveNode {
           this.field_x = param0;
           return;
         }
-        UiWidget.e(-46);
+        UiWidget.clearWidgetSupportReferences(-46);
         this.field_x = param0;
     }
 

@@ -15,7 +15,7 @@ final class MidiNoteMask extends IntrusiveNode {
         return (FrameTimer) ((Object) new NanoFrameTimer());
     }
 
-    final static void f(int param0) {
+    final static void resetAccountDialogState(int param0) {
         int var1 = 0;
         int var2 = SolKnight.field_L ? 1 : 0;
         AccountValidationResult.field_b = false;

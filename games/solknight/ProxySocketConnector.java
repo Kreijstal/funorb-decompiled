@@ -155,7 +155,7 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    final static void d(int param0) {
+    final static void restoreCanvasAfterResize(int param0) {
         if (param0 != 14995) {
           return;
         }
@@ -171,7 +171,7 @@ final class ProxySocketConnector extends SocketConnector {
         EmailFormatValidator.field_q.requestFocus();
     }
 
-    final static boolean a(CharSequence param0, boolean param1, int param2) {
+    final static boolean isValidAccountName(CharSequence param0, boolean param1, int param2) {
         int var6 = 0;
         RuntimeException stackIn_36_0 = null;
         StringBuilder stackIn_36_1 = null;

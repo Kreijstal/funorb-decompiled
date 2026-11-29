@@ -279,7 +279,7 @@ class EditableTextField extends InteractiveWidget {
     }
 
     final static void a(byte param0) {
-        if (!RandomAccessCacheFile.b((byte) -107)) {
+        if (!RandomAccessCacheFile.isAccountFlowActive((byte) -107)) {
           return;
         }
         if (param0 <= 1) {

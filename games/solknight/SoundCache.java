@@ -175,7 +175,7 @@ final class SoundCache {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void unlockScoreMilestoneAchievements(boolean param0) {
         if (ResultsAndAccountStatusState.field_e >= 10000) {
           RichTextLayout.recordAchievementUnlock(255, (byte) 89, 0);
         }
