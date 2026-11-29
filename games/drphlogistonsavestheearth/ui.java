@@ -101,10 +101,10 @@ final class ui {
           wk.field_i = AccountNameAvailabilityValidator.d((byte) 9) * param2 / 1000;
           c.a(false, param3);
           int var4_int = 17 / ((28 - param1) / 32);
-          UiWidget.a(param3, false);
+          UiWidget.loadStartupLogoMeshes(param3, false);
           ea.a(0, param3);
           SoundCache.a(false);
-          s.b((byte) 104);
+          StartupPresentation.b((byte) 104);
           vb.field_n = -wk.field_i + 0;
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ui.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

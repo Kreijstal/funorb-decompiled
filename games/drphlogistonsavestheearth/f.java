@@ -51,7 +51,7 @@ final class f extends IntrusiveNode {
           var10 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
           try {
             if (uj.field_j == null &&
-              !ek.a(true, param2)) {
+              !RasterStateSnapshot.pollClientSocketConnection(true, param2)) {
               stackIn_4_0 = -1;
               return stackIn_4_0;
             }
@@ -83,7 +83,7 @@ final class f extends IntrusiveNode {
             }
             if (MarkerSliderWidget.field_O == ModalDialog.field_T &&
               NameSuggestionsPanel.a(8, 5929)) {
-              s.field_c = LabeledWidgetContainer.field_N.readLong((byte) -53);
+              StartupPresentation.field_c = LabeledWidgetContainer.field_N.readLong((byte) -53);
               LabeledWidgetContainer.field_N.position = 0;
               le.a(AlphaWidgetContainer.field_H, param5, param0, param2, 16);
               MarkerSliderWidget.field_O = uf.field_c;
@@ -103,7 +103,7 @@ final class f extends IntrusiveNode {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  eg.a((byte) 126);
+                  eg.closeClientSocket((byte) 126);
                   dk.field_b = false;
                   stackIn_31_0 = var7Lifetime1;
                   return stackIn_31_0;
@@ -188,7 +188,7 @@ final class f extends IntrusiveNode {
             }
             if (MarkerSliderWidget.field_O == ProgressDialog.field_qb &&
               GameAppletShell.pollLengthPrefixedAccountPacket(-29427)) {
-              eg.a((byte) 126);
+              eg.closeClientSocket((byte) 126);
               if (t.field_b == 7 &&
                 !dk.field_b) {
                 dk.field_b = true;

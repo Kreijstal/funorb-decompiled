@@ -33,7 +33,7 @@ final class eg {
         return new sd[]{p.field_d, ProxySocketConnector.field_q, SpriteGeometry.field_A};
     }
 
-    final static int a(int param0, int param1, CharSequence param2) {
+    final static int parseIntInRadix(int param0, int param1, CharSequence param2) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
@@ -75,7 +75,7 @@ final class eg {
         }
     }
 
-    final static void a(byte param0) {
+    final static void closeClientSocket(byte param0) {
         if (uj.field_j != null) {
           uj.field_j.close(50);
           uj.field_j = null;
@@ -86,12 +86,12 @@ final class eg {
         }
     }
 
-    final static RgbSprite[] a(byte param0, int param1, int param2, int param3) {
+    final static RgbSprite[] createDefaultNineSliceFrame(byte param0, int param1, int param2, int param3) {
         if (param0 >= 66) {
-          return af.a(param1, 1, param2, (byte) 32, param3);
+          return af.buildSolidNineSliceFrame(param1, 1, param2, (byte) 32, param3);
         }
         eg.b((byte) 0);
-        return af.a(param1, 1, param2, (byte) 32, param3);
+        return af.buildSolidNineSliceFrame(param1, 1, param2, (byte) 32, param3);
     }
 
     static {

@@ -31,7 +31,7 @@ final class fj extends IntrusiveNode {
           if (param2 <= 104) {
             field_i = (String[]) null;
           }
-          a.a(SoftwareRasterizer.field_c / 2, SoftwareRasterizer.field_k / 2, (byte) 101);
+          AccountCredentialValue.setInterfaceCenter(SoftwareRasterizer.field_c / 2, SoftwareRasterizer.field_k / 2, (byte) 101);
           ImageProducerRasterBuffer.a(false, param3.field_L + param3.field_S, param1.field_L, param1.field_S + param1.field_L, param3.field_L);
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "fj.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
@@ -121,12 +121,12 @@ final class fj extends IntrusiveNode {
         }
     }
 
-    final static a f(int param0) {
+    final static AccountCredentialValue f(int param0) {
         if (param0 == 36) {
-          return new a(MatchingFieldValidator.e((byte) 127), mj.b((byte) 114));
+          return new AccountCredentialValue(MatchingFieldValidator.e((byte) 127), mj.b((byte) 114));
         }
         field_i = (String[]) null;
-        return new a(MatchingFieldValidator.e((byte) 127), mj.b((byte) 114));
+        return new AccountCredentialValue(MatchingFieldValidator.e((byte) 127), mj.b((byte) 114));
     }
 
     static {

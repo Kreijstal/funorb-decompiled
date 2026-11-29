@@ -20,7 +20,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           ModalDialogHost.field_J = AudioOutput.createOutput(param0, param5, 1, 1024);
           ej.field_a = new PcmStreamMixer();
           ModalDialogHost.field_J.setRootStream(ej.field_a);
-          s.field_a = param3;
+          StartupPresentation.field_a = param3;
           param3.setMidiMasterVolume(SecondaryNodeDequeIterator.field_b * 128 / 80, (byte) -13);
           StandardContentDialog.field_sb.setRootStream(param3);
         } catch (RuntimeException runtimeException) {

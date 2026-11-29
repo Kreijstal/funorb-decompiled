@@ -52,8 +52,8 @@ final class le {
           PcmOutputWorker.field_b[0] = NetworkArchiveRequest.field_M.nextInt();
           PcmOutputWorker.field_b[1] = NetworkArchiveRequest.field_M.nextInt();
           MusicPatchPcmStream.field_n.position = 0;
-          PcmOutputWorker.field_b[2] = (int)(s.field_c >> 32);
-          PcmOutputWorker.field_b[3] = (int)s.field_c;
+          PcmOutputWorker.field_b[2] = (int)(StartupPresentation.field_c >> 32);
+          PcmOutputWorker.field_b[3] = (int)StartupPresentation.field_c;
           MusicPatchPcmStream.field_n.writeInt(PcmOutputWorker.field_b[0], (byte) -49);
           MusicPatchPcmStream.field_n.writeInt(PcmOutputWorker.field_b[1], (byte) 119);
           MusicPatchPcmStream.field_n.writeInt(PcmOutputWorker.field_b[2], (byte) -50);
@@ -93,7 +93,7 @@ final class le {
           if (cj.field_i != null) {
             WhirlpoolHasher.field_p.writePrefixedString(-23805, cj.field_i);
           }
-          i.a(WhirlpoolHasher.field_p, MusicPatchPcmStream.field_n, a.field_b, d.field_a, 0);
+          i.a(WhirlpoolHasher.field_p, MusicPatchPcmStream.field_n, AccountCredentialValue.field_b, d.field_a, 0);
           WhirlpoolHasher.field_p.backpatchShortLength(-2, WhirlpoolHasher.field_p.position - var5_int);
           if (param4 != 16) {
             return;

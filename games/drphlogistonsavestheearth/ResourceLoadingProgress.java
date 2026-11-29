@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sb {
+final class ResourceLoadingProgress {
     private int field_f;
     private int field_b;
     private uf[] field_j;
@@ -13,7 +13,7 @@ final class sb {
     String field_h;
     private static long[] field_c;
 
-    final static boolean b(int param0) {
+    final static boolean canAttemptAutomaticReconnect(int param0) {
         if (param0 != -11) {
           return false;
         }
@@ -26,7 +26,7 @@ final class sb {
         return false;
     }
 
-    final boolean a(int param0) {
+    final boolean pollResourceLoading(int param0) {
         uf var2;
         int var3;
         uf var4;
@@ -38,24 +38,24 @@ final class sb {
           var4 = this.field_j[this.field_e];
           var2 = var4;
           if (!var4.field_b.ensureIndexLoaded(0)) {
-            this.a(var4, 0, (byte) 52);
+            this.updateDisplayedLoadProgress(var4, 0, (byte) 52);
             return false;
           }
           if (var4.field_l >= 0 &&
             !var4.field_b.tryLoadGroup(var4.field_l, 29691)) {
-            this.a(var2, var4.field_b.getGroupLoadPercent(24, var4.field_l), (byte) 52);
+            this.updateDisplayedLoadProgress(var2, var4.field_b.getGroupLoadPercent(24, var4.field_l), (byte) 52);
             return false;
           }
           if (var4.field_h != null &&
             !var4.field_b.tryLoadGroupByName(255, var4.field_h)) {
-            this.a(var2, var4.field_b.getGroupLoadPercentByName(10461, var4.field_h), (byte) 52);
+            this.updateDisplayedLoadProgress(var2, var4.field_b.getGroupLoadPercentByName(10461, var4.field_h), (byte) 52);
             return false;
           }
           if (0 > var4.field_l &&
             var4.field_h == null &&
             null != var4.field_g &&
             !var4.field_b.tryLoadAllGroups((byte) 66)) {
-            this.a(var2, var4.field_b.getArchiveLoadPercent((byte) 95), (byte) 52);
+            this.updateDisplayedLoadProgress(var2, var4.field_b.getArchiveLoadPercent((byte) 95), (byte) 52);
             return false;
           }
           this.field_e = this.field_e + 1;
@@ -63,7 +63,7 @@ final class sb {
         return true;
     }
 
-    private final void a(uf param0, int param1, byte param2) {
+    private final void updateDisplayedLoadProgress(uf param0, int param1, byte param2) {
         float var4_float = 0.0f;
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
@@ -97,7 +97,7 @@ final class sb {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_d = null;
         if (param0 == 33) {
           field_g = null;
@@ -105,18 +105,18 @@ final class sb {
           field_c = null;
           return;
         }
-        sb.b(-116);
+        ResourceLoadingProgress.canAttemptAutomaticReconnect(-116);
         field_g = null;
         field_i = null;
         field_c = null;
     }
 
-    private sb() throws Throwable {
+    private ResourceLoadingProgress() throws Throwable {
         throw new Error();
     }
 
-    final static void b(byte param0) {
-        af.b(6);
+    final static void shutDownDisplayAndSession(byte param0) {
+        af.exitFullscreen(6);
         if (DiskCacheWorker.field_g != null) {
           hb.a(param0 ^ -72, DiskCacheWorker.field_g);
           oe.b(-19495);
@@ -128,14 +128,14 @@ final class sb {
               WhirlpoolHasher.field_p.writeCipheredByte(1, param0 - 18459);
               qj.a(0, param0 + 14589);
             }
-            eg.a((byte) 126);
+            eg.closeClientSocket((byte) 126);
             return;
           }
           if (DrPhlogistonSavesTheEarth.canUseAdaptiveCanvasResize(18137)) {
             WhirlpoolHasher.field_p.writeCipheredByte(1, param0 - 18459);
             qj.a(0, param0 + 14589);
           }
-          eg.a((byte) 126);
+          eg.closeClientSocket((byte) 126);
           return;
         }
         oe.b(-19495);
@@ -146,7 +146,7 @@ final class sb {
             WhirlpoolHasher.field_p.writeCipheredByte(1, param0 - 18459);
             qj.a(0, param0 + 14589);
           }
-          eg.a((byte) 126);
+          eg.closeClientSocket((byte) 126);
           return;
         }
         field_d = (PlatformTaskDispatcher) null;
@@ -154,7 +154,7 @@ final class sb {
           WhirlpoolHasher.field_p.writeCipheredByte(1, param0 - 18459);
           qj.a(0, param0 + 14589);
         }
-        eg.a((byte) 126);
+        eg.closeClientSocket((byte) 126);
     }
 
     static {

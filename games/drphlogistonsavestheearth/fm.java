@@ -103,7 +103,7 @@ final class fm implements WidgetRenderer {
             break;
           }
           if (var3 == null) {
-            eg.a((byte) 126);
+            eg.closeClientSocket((byte) 126);
             return;
           }
           var4 = var14.readUnsignedByte(31760);

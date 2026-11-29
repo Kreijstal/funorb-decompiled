@@ -35,7 +35,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           }
           af.field_g.setProgress(param2, param3, 6, param1);
           SoftwareRasterizer.clearRaster();
-          a.a((byte) -121, true);
+          AccountCredentialValue.drawDialogLayers((byte) -121, true);
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "gm.H(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
@@ -158,11 +158,11 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (null != mj.field_v &&
             var9 <= mj.field_v.field_y &&
             mj.field_v.field_w >= var10) {
-            MouseInput.a(mj.field_v, (byte) 91);
+            MouseInput.pushSpriteRasterTarget(mj.field_v, (byte) 91);
             SoftwareRasterizer.clearRaster();
           } else {
             mj.field_v = new RgbSprite(var9, var10);
-            MouseInput.a(mj.field_v, (byte) 125);
+            MouseInput.pushSpriteRasterTarget(mj.field_v, (byte) 125);
           }
           var12.drawRotatedAboutBilinear(112, 144, var12.field_z << 4, var12.field_C << 4, -this.field_N << 10, 4096);
           SocketArchiveNetworkClient.d((byte) -80);

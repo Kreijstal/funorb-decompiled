@@ -7,7 +7,7 @@ final class cd {
     static String field_a;
     static int field_d;
 
-    public static void b(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_c = null;
         field_a = null;
         if (param0 != -47) {
@@ -15,7 +15,7 @@ final class cd {
         }
     }
 
-    final static void a(String param0, int param1, String param2) {
+    final static void replaceLoginPanel(String param0, int param1, String param2) {
         RuntimeException var3 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -32,7 +32,7 @@ final class cd {
           if (param1 <= -2) {
             return;
           }
-          cd.b((byte) 3);
+          cd.clearStaticReferences((byte) 3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -54,7 +54,7 @@ final class cd {
         }
     }
 
-    final static double a(byte param0) {
+    final static double getDifficultyScale(byte param0) {
         if (param0 > 70) {
           return Math.pow(3.0, (double)(-1 + hc.field_G));
         }

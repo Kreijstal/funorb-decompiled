@@ -283,11 +283,11 @@ final class GameMenuPage {
           this.field_c == 4 ||
           9 == this.field_c)) {
           ProxyAuthenticationRequiredException.field_c = false;
-          ek.a(-95, param1, 11);
+          RasterStateSnapshot.switchGameMenuPage(-95, param1, 11);
           decompiledFrameRemainder0 = false;
         }
         else {
-          ek.a(-74, param1, 0);
+          RasterStateSnapshot.switchGameMenuPage(-74, param1, 0);
         }
 
     }
@@ -475,7 +475,7 @@ final class GameMenuPage {
         }
         if (CursorBackedSecondaryDeque.field_d ||
           LevelImpactEffect.field_g[sd.field_a.levelNumber] < ul.field_d) {
-          ek.a(-80, false, -1);
+          RasterStateSnapshot.switchGameMenuPage(-80, false, -1);
           ul.field_d = 0;
         }
     }
@@ -834,7 +834,7 @@ final class GameMenuPage {
         th.field_a[param1].field_e.field_f = -1;
         if (0 >= hb.field_g &&
           param0 >= 3) {
-          ek.a(-126, true, 11);
+          RasterStateSnapshot.switchGameMenuPage(-126, true, 11);
         } else {
           LevelActor.field_h = null;
           ob.field_b = null;
@@ -954,7 +954,7 @@ final class GameMenuPage {
         }
         if (0 == (!CursorBackedSecondaryDeque.field_d ? 1 : 0) ||
           LevelImpactEffect.field_g[sd.field_a.levelNumber] < ul.field_d) {
-          ek.a(-63, false, -1);
+          RasterStateSnapshot.switchGameMenuPage(-63, false, -1);
           ul.field_d = 0;
         }
     }
@@ -1111,7 +1111,7 @@ final class GameMenuPage {
             var9 = var22 + kk.field_c[sd.field_e];
           } else {
             if (18 == var8) {
-              var9 = var22 + s.field_d[hc.field_G];
+              var9 = var22 + StartupPresentation.field_d[hc.field_G];
             }
           }
           if (var9 == null) {
@@ -1169,19 +1169,19 @@ final class GameMenuPage {
             if (LevelProjectile.field_D >= var14Lifetime1) {
               stackIn_82_0 = IterableNodeHashTable.field_b[var14Lifetime1];
             } else {
-              stackIn_82_0 = s.field_f;
+              stackIn_82_0 = StartupPresentation.field_f;
             }
             var9Lifetime1 = stackIn_82_0;
             if (var14Lifetime1 >= 3 &&
               hb.field_g <= 0) {
-              var9Lifetime1 = s.field_f;
+              var9Lifetime1 = StartupPresentation.field_f;
             }
             cb.field_b.drawString((String) (var9Lifetime1), 285, 64 + (var17Lifetime1 + 122), 0, -1);
             var20 = 0;
             if (hb.field_g <= 0 &&
               var14Lifetime1 >= 3) {
               var20 = this.getLockedLevelWarningColor(0);
-              var9Lifetime1Lifetime1 = s.field_h;
+              var9Lifetime1Lifetime1 = StartupPresentation.field_h;
             } else {
               if (LevelProjectile.field_D >= var14Lifetime1) {
                 var9Lifetime1Lifetime1 = le.field_a[var14Lifetime1];
@@ -1203,7 +1203,7 @@ final class GameMenuPage {
           }
           if (var15 != -1 &&
             -1 != var16) {
-            cb.field_b.drawString(a.substituteIndexedPlaceholders(5044, ek.field_q, new String[]{Integer.toString(var15 + 1), Integer.toString(1 + var16)}), 285, var17Lifetime1 + 122 + 20, 0, -1);
+            cb.field_b.drawString(AccountCredentialValue.substituteIndexedPlaceholders(5044, RasterStateSnapshot.field_q, new String[]{Integer.toString(var15 + 1), Integer.toString(1 + var16)}), 285, var17Lifetime1 + 122 + 20, 0, -1);
           }
         }
     }
@@ -1230,10 +1230,10 @@ final class GameMenuPage {
             p.openSubscriptionPage(-161, nb.a(97));
           }
           if (var2 == 1) {
-            ek.a(-73, false, 0);
+            RasterStateSnapshot.switchGameMenuPage(-73, false, 0);
           }
           if (2 == var2) {
-            ek.a(-112, true, 0);
+            RasterStateSnapshot.switchGameMenuPage(-112, true, 0);
           }
           return;
         }
@@ -1332,7 +1332,7 @@ final class GameMenuPage {
         stackIn_5_0 = !(CursorBackedSecondaryDeque.field_d);
         if (!stackIn_5_0 ||
           !(ul.field_d <= LevelImpactEffect.field_g[sd.field_a.levelNumber])) {
-          ek.a(-125, true, -1);
+          RasterStateSnapshot.switchGameMenuPage(-125, true, -1);
           ul.field_d = 0;
         }
     }
@@ -1343,7 +1343,7 @@ final class GameMenuPage {
         }
         if (CursorBackedSecondaryDeque.field_d ||
           ul.field_d > LevelImpactEffect.field_g[sd.field_a.levelNumber]) {
-          ek.a(-79, false, -1);
+          RasterStateSnapshot.switchGameMenuPage(-79, false, -1);
           ul.field_d = 0;
         }
     }
@@ -1384,11 +1384,11 @@ final class GameMenuPage {
               }
               sd.field_a = new LevelSession(7);
               sd.field_a.field_G = nb.field_a;
-              ek.a(-57, param2, -1);
+              RasterStateSnapshot.switchGameMenuPage(-57, param2, -1);
             } else {
               LevelActor.field_h = null;
               ob.field_b = null;
-              ek.a(-126, param2, 10);
+              RasterStateSnapshot.switchGameMenuPage(-126, param2, 10);
               IterableNodeHashTable.field_d = 0;
             }
           }
@@ -1405,7 +1405,7 @@ final class GameMenuPage {
                     } else {
                       if (var7 == 14) {
                         if (this.field_e.isActivationRequested(-748)) {
-                          ek.a(param1 ^ -48, param2, 11);
+                          RasterStateSnapshot.switchGameMenuPage(param1 ^ -48, param2, 11);
                           ej.field_h = 0;
                           LevelProjectile.field_D = 0;
                           ActorParticleTrail.field_j = 0;
@@ -1417,7 +1417,7 @@ final class GameMenuPage {
                             if (IterableNodeHashTable.field_d == 5) {
                               this.returnToMainMenuOrMembershipPage(79, param2);
                             } else {
-                              ek.a(-48, param2, IterableNodeHashTable.field_d);
+                              RasterStateSnapshot.switchGameMenuPage(-48, param2, IterableNodeHashTable.field_d);
                             }
                           }
                         } else {
@@ -1481,7 +1481,7 @@ final class GameMenuPage {
                                                   if (var7 == 23) {
                                                     if (this.field_e.isActivationRequested(param1 ^ -700)) {
                                                       LevelProjectile.field_b = 1;
-                                                      al.a((byte) -40);
+                                                      ClientResourceFactories.refreshStoryMenuOptions((byte) -40);
                                                       this.reverseMenuTransition((byte) -86);
                                                     }
                                                   } else {
@@ -1652,7 +1652,7 @@ final class GameMenuPage {
                                                     } else {
                                                       if (this.field_e.isActivationRequested(-748)) {
                                                         LevelProjectile.field_b = 2;
-                                                        al.a((byte) -99);
+                                                        ClientResourceFactories.refreshStoryMenuOptions((byte) -99);
                                                         this.reverseMenuTransition((byte) -82);
                                                       }
                                                     }
@@ -1682,7 +1682,7 @@ final class GameMenuPage {
                                           if (this.field_e.isActivationRequested(-748)) {
                                             if (8 == sd.field_a.levelNumber) {
                                               sd.field_a.levelNumber = sd.field_a.levelNumber + 1;
-                                              ek.a(-72, param2, 2);
+                                              RasterStateSnapshot.switchGameMenuPage(-72, param2, 2);
                                             } else {
                                               SpriteGeometry.h(param1 - 8452);
                                             }
@@ -1760,7 +1760,7 @@ final class GameMenuPage {
                               if (!sd.field_a.requiresLoginForRunResults(31578)) {
                                 sd.field_a.returnToMenuWithRunResults((byte) 120);
                               } else {
-                                ek.a(param1 - 190, param2, 5);
+                                RasterStateSnapshot.switchGameMenuPage(param1 - 190, param2, 5);
                               }
                               stackIn_100_0 = (hb.field_g <= 0) ? 11 : 0;
                               IterableNodeHashTable.field_d = stackIn_100_0;
@@ -1774,7 +1774,7 @@ final class GameMenuPage {
                       if (null != ArchiveSourceManager.field_l) {
                         ProxyAuthenticationRequiredException.a(true);
                       } else {
-                        s.a(param2, (byte) -121);
+                        StartupPresentation.configureStartupMenuPresentation(param2, (byte) -121);
                       }
                     }
                   }
@@ -1784,25 +1784,25 @@ final class GameMenuPage {
                     lf.field_b = 0;
                     LevelProjectile.field_b = 0;
                     kc.field_r = DirectByteStorage.field_g * (1 + DirectByteStorage.field_g) / 2;
-                    al.a((byte) -43);
-                    ek.a(param1 ^ -57, param2, 3);
+                    ClientResourceFactories.refreshStoryMenuOptions((byte) -43);
+                    RasterStateSnapshot.switchGameMenuPage(param1 ^ -57, param2, 3);
                     IterableNodeHashTable.field_d = this.field_c;
                   }
                 }
               } else {
                 if (this.field_e.isActivationRequested(-748)) {
-                  ek.a(param1 ^ -127, param2, 4);
+                  RasterStateSnapshot.switchGameMenuPage(param1 ^ -127, param2, 4);
                   IterableNodeHashTable.field_d = this.field_c;
                 }
               }
             } else {
               if (this.field_e.isActivationRequested(-748)) {
-                ek.a(-85, param2, 2);
+                RasterStateSnapshot.switchGameMenuPage(-85, param2, 2);
               }
             }
           } else {
             if (this.field_e.isActivationRequested(-748)) {
-              ek.a(-112, param2, -1);
+              RasterStateSnapshot.switchGameMenuPage(-112, param2, -1);
               stackIn_71_0 = (hb.field_g > 0) ? 0 : 11;
               IterableNodeHashTable.field_d = stackIn_71_0;
             }
@@ -2045,7 +2045,7 @@ final class GameMenuPage {
         var22 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         var2 = -113 / ((65 - param0) / 50);
         var3 = bc.field_g;
-        var4 = a.field_g;
+        var4 = AccountCredentialValue.field_g;
         var5 = var4.field_x + var4.field_S;
         var6 = 0;
         var7 = 0;
@@ -2058,7 +2058,7 @@ final class GameMenuPage {
           var9 = rc.field_a[var6][var7Lifetime1];
           var8 = DefaultTextWidgetRenderer.field_f[var6][var7Lifetime1];
         } else {
-          var8 = al.field_c;
+          var8 = ClientResourceFactories.field_c;
           var9 = DebouncedFieldValidator.field_a;
         }
         boolean decompiledFrameRemainder0 = true;

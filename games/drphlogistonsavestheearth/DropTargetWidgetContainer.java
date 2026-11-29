@@ -208,7 +208,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             TextLineMetrics.field_g[0] = 5;
           } else if (2 != NodeHashTableIterator.field_g) {
             if (NodeHashTableIterator.field_g == 3) {
-              if (sb.field_d.privilegedTasksEnabled) {
+              if (ResourceLoadingProgress.field_d.privilegedTasksEnabled) {
                 var3_int = ab.a(WeightedReferenceCache.field_h, rc.field_h, DequeWidgetContainer.field_A, uj.field_i, 14074);
               } else {
                 var3_int = ab.a(WeightedReferenceCache.field_h, of.field_u, DequeWidgetContainer.field_A, uj.field_i, 14074);
@@ -267,7 +267,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               TextLineMetrics.field_g[1] = 5;
             }
           } else {
-            var3_int = ab.a(WeightedReferenceCache.field_h, a.substituteIndexedPlaceholders(5044, mk.field_b, new String[]{"<br><%0><br>"}), DequeWidgetContainer.field_A, uj.field_i, param0 + 14025);
+            var3_int = ab.a(WeightedReferenceCache.field_h, AccountCredentialValue.substituteIndexedPlaceholders(5044, mk.field_b, new String[]{"<br><%0><br>"}), DequeWidgetContainer.field_A, uj.field_i, param0 + 14025);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(DequeWidgetContainer.field_A[var5])) {
@@ -284,7 +284,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             ViewportSizingController.field_h = new String[var3_int + (-var4 - 1)];
             ArrayBlockSupport.copyObjectRange(DequeWidgetContainer.field_A, var4 + 1, ViewportSizingController.field_h, 0, var3_int - var4 - 1);
             var4 = -1;
-            var3_int = ab.a(WeightedReferenceCache.field_h, a.substituteIndexedPlaceholders(5044, AlphaWidgetContainer.field_I, new String[]{"<br><%0><br>"}), DequeWidgetContainer.field_A, uj.field_i, 14074);
+            var3_int = ab.a(WeightedReferenceCache.field_h, AccountCredentialValue.substituteIndexedPlaceholders(5044, AlphaWidgetContainer.field_I, new String[]{"<br><%0><br>"}), DequeWidgetContainer.field_A, uj.field_i, 14074);
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(DequeWidgetContainer.field_A[var5])) {
                 continue;
@@ -389,7 +389,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           for (var4Lifetime2 = 0; var4Lifetime2 < sg.field_f.length; var4Lifetime2++) {
             stackIn_113_0 = vi.field_e;
             if (0 > lg.field_a[var4Lifetime2]) {
-              stackIn_114_1 = s.field_g;
+              stackIn_114_1 = StartupPresentation.field_g;
             } else {
               stackIn_114_1 = EmailFormatValidator.field_p;
             }
@@ -415,7 +415,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               var5Lifetime3 = var5Lifetime3 + (EmailFormatValidator.field_p + (LoginPanel.field_N << 1) + MusicPatch.field_h);
               cj.field_f[var4Lifetime3][3] = (LoginPanel.field_N << 1) + EmailFormatValidator.field_p;
             } else {
-              var5Lifetime3 = var5Lifetime3 + s.field_g;
+              var5Lifetime3 = var5Lifetime3 + StartupPresentation.field_g;
             }
             var4Lifetime3++;
           }

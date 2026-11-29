@@ -97,7 +97,7 @@ final class ProgressDialog extends ResizableModalDialog {
               var5 = b.field_h;
             } else {
               if (ViewportSizingController.field_k.field_f == var4) {
-                var5 = a.field_i;
+                var5 = AccountCredentialValue.field_i;
               } else {
                 var5 = DequeWidgetContainer.field_E;
               }
@@ -161,7 +161,7 @@ final class ProgressDialog extends ResizableModalDialog {
               var1_int = var1_int + (LoginPanel.field_N + MusicPatch.field_h + EmailFormatValidator.field_p);
             } else {
               uj.field_i.drawString(var6, var8Lifetime1, ha.field_a + var1_int, var5, -1);
-              var1_int = var1_int + s.field_g;
+              var1_int = var1_int + StartupPresentation.field_g;
             }
           }
           return;

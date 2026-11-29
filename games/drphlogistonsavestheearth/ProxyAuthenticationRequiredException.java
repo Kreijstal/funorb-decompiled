@@ -72,7 +72,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           field_a = (String) null;
           if (null != ArchiveSourceManager.field_l) {
             hb.a(-5, ArchiveSourceManager.field_l);
-            ArchiveSourceManager.field_l.exitFullscreen(sb.field_d, true);
+            ArchiveSourceManager.field_l.exitFullscreen(ResourceLoadingProgress.field_d, true);
             ArchiveSourceManager.field_l = null;
             DiskCacheWorker.field_g.requestFocus();
             return;
@@ -83,7 +83,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           return;
         }
         hb.a(-5, ArchiveSourceManager.field_l);
-        ArchiveSourceManager.field_l.exitFullscreen(sb.field_d, true);
+        ArchiveSourceManager.field_l.exitFullscreen(ResourceLoadingProgress.field_d, true);
         ArchiveSourceManager.field_l = null;
         DiskCacheWorker.field_g.requestFocus();
     }

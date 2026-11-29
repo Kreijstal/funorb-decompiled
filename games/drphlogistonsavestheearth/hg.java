@@ -87,17 +87,17 @@ final class hg extends hc {
         field_ub = null;
     }
 
-    final static a d(byte param0) {
+    final static AccountCredentialValue d(byte param0) {
         String var1 = IntrusiveDeque.f(-120);
         if (var1 != null &&
           var1.indexOf('@') >= 0) {
           var1 = "";
         }
         if (param0 <= -11) {
-          return new a(IntrusiveDeque.f(-52), ByteStorage.b((byte) -94));
+          return new AccountCredentialValue(IntrusiveDeque.f(-52), ByteStorage.b((byte) -94));
         }
         hg.reverseLowBits(-53, 13, (byte) 24);
-        return new a(IntrusiveDeque.f(-52), ByteStorage.b((byte) -94));
+        return new AccountCredentialValue(IntrusiveDeque.f(-52), ByteStorage.b((byte) -94));
     }
 
     static long bitwiseAnd(long param0, long param1) {
@@ -137,7 +137,7 @@ final class hg extends hc {
     }
 
     final static void e(byte param0) {
-        cd.a(HighscoreSubmissionRequest.field_q, param0 - 170, (String) null);
+        cd.replaceLoginPanel(HighscoreSubmissionRequest.field_q, param0 - 170, (String) null);
         if (param0 != 47) {
           hg.releaseDeclaredStaticReferences(105);
         }

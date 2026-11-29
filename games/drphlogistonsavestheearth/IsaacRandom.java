@@ -38,7 +38,7 @@ final class IsaacRandom {
           if (var2 == 0) {
             var8 = (uj) (md.field_e.beginForward(param0 ^ -11147));
             if (var8 == null) {
-              eg.a((byte) 126);
+              eg.closeClientSocket((byte) 126);
               return;
             }
             var4 = var9.readUnsignedByte(31760);
@@ -50,7 +50,7 @@ final class IsaacRandom {
             }
             var9.position = var9.position + 4;
             if (!var9.verifyCrc32(0)) {
-              eg.a((byte) 126);
+              eg.closeClientSocket((byte) 126);
               return;
             }
             var8.unlink(-16175);
@@ -70,13 +70,13 @@ final class IsaacRandom {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                eg.a((byte) 126);
+                eg.closeClientSocket((byte) 126);
                 return;
               }
             }
             if (decompiledFrameRemainder0) {
-              ArchiveNetworkClient.a((Throwable) null, "A1: " + al.a(-46), 10);
-              eg.a((byte) 126);
+              ArchiveNetworkClient.a((Throwable) null, "A1: " + ClientResourceFactories.formatInboundPacketDiagnostic(-46), 10);
+              eg.closeClientSocket((byte) 126);
             }
           }
           if (param0 != 4) {
@@ -97,7 +97,7 @@ final class IsaacRandom {
           field_j = (int[]) null;
         }
         int var1 = LevelProjectile.field_o[0] * RichTextWidget.field_J[0];
-        byte[] var2 = a.field_e[0];
+        byte[] var2 = AccountCredentialValue.field_e[0];
         int[] var3 = new int[var1];
         for (var4_int = 0; var1 > var4_int; var4_int++) {
           var3[var4_int] = MouseInput.field_a[rk.bitwiseAnd((int) var2[var4_int], 255)];

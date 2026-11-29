@@ -351,23 +351,23 @@ final class LevelSession {
         stackIn_3_0 = (hb.field_g > 0) ? 0 : 11;
         IterableNodeHashTable.field_d = stackIn_3_0;
         if (ej.field_h != 0) {
-          ek.a(-76, false, 9);
+          RasterStateSnapshot.switchGameMenuPage(-76, false, 9);
           if (var3 != 0) {
             if (0 == this.field_H) {
-              ek.a(-109, false, 0);
-              ek.a(-106, false, 2);
+              RasterStateSnapshot.switchGameMenuPage(-109, false, 0);
+              RasterStateSnapshot.switchGameMenuPage(-106, false, 2);
             } else {
-              ek.a(-106, false, 2);
+              RasterStateSnapshot.switchGameMenuPage(-106, false, 2);
             }
           }
         } else {
           if (0 == this.field_H) {
-            ek.a(-109, false, 0);
+            RasterStateSnapshot.switchGameMenuPage(-109, false, 0);
             if (var3 != 0) {
-              ek.a(-106, false, 2);
+              RasterStateSnapshot.switchGameMenuPage(-106, false, 2);
             }
           } else {
-            ek.a(-106, false, 2);
+            RasterStateSnapshot.switchGameMenuPage(-106, false, 2);
           }
         }
         if (param0 <= 35) {
@@ -1137,7 +1137,7 @@ final class LevelSession {
               this.setPlayerShieldStrength(this.field_gb, 0);
               this.field_d[var2] = null;
               HighscoreSubmissionRequest.field_k = HighscoreSubmissionRequest.field_k | 1 << this.levelNumber;
-              DisplayNameSelectionPanel.a(nl.field_r[70], ConfirmedEmailAvailabilityValidator.a(118, (int)this.field_N), -1321705304);
+              DisplayNameSelectionPanel.playPannedSoundEffect(nl.field_r[70], ConfirmedEmailAvailabilityValidator.a(118, (int)this.field_N), -1321705304);
             }
             var2++;
           }
@@ -1202,7 +1202,7 @@ final class LevelSession {
               DequeCursor.field_b.bindAsRenderTarget();
               SpriteAndRasterEffects.blendRasterRegionWithLuminanceTint(0, 0, 640, 480, 22070844, 255);
               ArchiveRequest.field_C.setAsRasterTarget(117);
-              ek.a(-78, false, 1);
+              RasterStateSnapshot.switchGameMenuPage(-78, false, 1);
               return;
             }
             break;
@@ -1463,7 +1463,7 @@ final class LevelSession {
     final HighscoreSubmissionRequest buildRunScoreSubmission(byte param0) {
         if (0 < this.field_H &&
           !this.field_W) {
-          return UiWidget.a(true, this.field_f, this.field_x, 3, this.field_i, 65514, this.field_g, new int[]{this.field_H}, 21);
+          return UiWidget.queueAndSendScoreSubmission(true, this.field_f, this.field_x, 3, this.field_i, 65514, this.field_g, new int[]{this.field_H}, 21);
         }
         if (param0 == -68) {
           return null;
@@ -1583,7 +1583,7 @@ final class LevelSession {
         do {
           if (var5_int > 3) {
             SoftwareRasterizer.resetClip();
-            cb.field_b.drawCentred(a.field_f, 320, 45 + var4, 16777215, 0);
+            cb.field_b.drawCentred(AccountCredentialValue.field_f, 320, 45 + var4, 16777215, 0);
             break;
           }
           DraggableWidgetContainer.field_S[var5_int].drawOpaque(var3 + 94, -var2 + (48 + (var4 + 53 - DraggableWidgetContainer.field_S[0].field_c * -var5_int)));
@@ -1635,7 +1635,7 @@ final class LevelSession {
             } while (var3 != 0);
             break;
           }
-          s.field_e = stackIn_15_0;
+          StartupPresentation.field_e = stackIn_15_0;
         }
         stackIn_21_1 = !(ParticleTrail.field_f[81]);
         this.field_O = stackIn_21_1;
@@ -1657,7 +1657,7 @@ final class LevelSession {
             DisplayNameSelectionPanel.field_J = PowerUpPickup.field_t;
             PowerUpPickup.field_t = 0;
           }
-          s.field_e = true;
+          StartupPresentation.field_e = true;
           decompiledFrameRemainder3 = (var3 != 0);
         }
         if (decompiledFrameRemainder3) {
@@ -1677,7 +1677,7 @@ final class LevelSession {
               } else {
                 this.field_Z = 50;
               }
-              s.field_e = true;
+              StartupPresentation.field_e = true;
               decompiledFrameRemainder3 = (var3 != 0);
             }
             if (decompiledFrameRemainder3) {
@@ -1693,7 +1693,7 @@ final class LevelSession {
                 DisplayNameSelectionPanel.field_J = PowerUpPickup.field_t;
                 PowerUpPickup.field_t = 2;
               }
-              s.field_e = true;
+              StartupPresentation.field_e = true;
               if (var3 != 0) {
                 if (nc.field_J[this.levelNumber][1]) {
                   pa.field_c = this.field_J;
@@ -1703,7 +1703,7 @@ final class LevelSession {
                 } else {
                   this.field_Z = 50;
                 }
-                s.field_e = true;
+                StartupPresentation.field_e = true;
               }
             }
           } else {
@@ -1717,7 +1717,7 @@ final class LevelSession {
             } else {
               this.field_Z = 50;
             }
-            s.field_e = true;
+            StartupPresentation.field_e = true;
           }
         }
         if ((ParticleTrail.field_f[83] ||
@@ -2258,7 +2258,7 @@ final class LevelSession {
               StandardContentDialog.field_tb = StandardContentDialog.field_tb + 1;
             }
             if (2 == StandardContentDialog.field_tb &&
-              s.field_e) {
+              StartupPresentation.field_e) {
               StandardContentDialog.field_tb = StandardContentDialog.field_tb + 1;
             }
             if (StandardContentDialog.field_tb == 3 &&
@@ -2453,8 +2453,8 @@ final class LevelSession {
         var3 = 0;
         boolean decompiledNaturalLoopExit0 = false;
         while (!(decompiledNaturalLoopExit0 = (var3 >= 20))) {
-          al.field_g[var3] = ActorParticleTrail.nextBoundedRandomInt(640, 4, this.field_l);
-          stackOut_14_0 = ((IndexedSprite) (var2)).isOpaqueAt(0, 0, al.field_g[var3], 305);
+          ClientResourceFactories.field_g[var3] = ActorParticleTrail.nextBoundedRandomInt(640, 4, this.field_l);
+          stackOut_14_0 = ((IndexedSprite) (var2)).isOpaqueAt(0, 0, ClientResourceFactories.field_g[var3], 305);
           stackIn_20_0 = stackOut_14_0 ? 1 : 0;
           stackIn_15_0 = stackOut_14_0;
           if (var4 == 0) {
@@ -2522,7 +2522,7 @@ final class LevelSession {
               }
             } else {
               lg.field_g = true;
-              s.field_e = true;
+              StartupPresentation.field_e = true;
               EmailFormatValidator.field_w = true;
               nb.field_d = true;
               wb.a(34);
@@ -2694,7 +2694,7 @@ final class LevelSession {
             var4 = var5 / 2 - 32;
           }
           di.field_b[var7.field_h].drawQuarterSizeAveraged(8, var4);
-          a.field_g.drawString(ByteArrayPoolSupport.field_b[var7.field_h], 48, a.field_g.field_x + var4, 16777215, -1);
+          AccountCredentialValue.field_g.drawString(ByteArrayPoolSupport.field_b[var7.field_h], 48, AccountCredentialValue.field_g.field_x + var4, 16777215, -1);
         }
     }
 
@@ -2704,7 +2704,7 @@ final class LevelSession {
           return;
         }
         if (param1 > 0) {
-          var3 = (int)(cd.a((byte) 97) * (double)this.field_L * (double)param1);
+          var3 = (int)(cd.getDifficultyScale((byte) 97) * (double)this.field_L * (double)param1);
           this.field_i = this.field_i + var3;
           this.field_g = this.field_g ^ var3;
           this.field_H = this.field_H + var3;
@@ -3063,7 +3063,7 @@ final class LevelSession {
                       !var41.field_s &&
                       !WeightedCacheEntry.field_v[var39.field_Q] && (0 == var20 ||
                       var41.isBossActor(63))) {
-                      var24 = AlphaWidgetContainer.a(true, -var41.field_o - (double)var41.field_I - (double)var20 + (double)var18, -var41.field_N - (double)var41.field_t + (double)var19);
+                      var24 = AlphaWidgetContainer.vectorMagnitude(true, -var41.field_o - (double)var41.field_I - (double)var20 + (double)var18, -var41.field_N - (double)var41.field_t + (double)var19);
                       stackIn_99_0 = var24;
                       if (var41.field_Q == 36) {
                         stackIn_100_1 = 30.0;
@@ -3816,7 +3816,7 @@ final class LevelSession {
         var3 = stackIn_5_0;
         var4 = 0;
         while (var4 < 20) {
-          bc.field_d.drawAdditive(al.field_g[var4], var3 - bc.field_d.field_w, 256);
+          bc.field_d.drawAdditive(ClientResourceFactories.field_g[var4], var3 - bc.field_d.field_w, 256);
           var4++;
           if (var5 != 0) {
             return;
@@ -4120,17 +4120,17 @@ final class LevelSession {
             (!(ValidationStatusIcon.field_J > 0)) &&
             (!(WeightedReferenceCache.field_i.length <= StandardContentDialog.field_tb))) {
             cb.field_b.drawParagraph(WeightedReferenceCache.field_i[StandardContentDialog.field_tb], 0, 334, 544, 96, 16777215, 0, 2, 1, cb.field_b.field_x);
-            al.field_a[1].draw(-al.field_a[1].field_h + var2 + 640, 430 - al.field_a[1].field_c);
+            ClientResourceFactories.field_a[1].draw(-ClientResourceFactories.field_a[1].field_h + var2 + 640, 430 - ClientResourceFactories.field_a[1].field_c);
             if ((DrPhlogistonSavesTheEarth.field_D) &&
               ((-1 + WeightedReferenceCache.field_i.length) > StandardContentDialog.field_tb)) {
               cb.field_b.drawParagraph(WeightedReferenceCache.field_i[StandardContentDialog.field_tb], 0, 334, 544, 96, 16777215, 0, 2, 1, cb.field_b.field_x);
-              al.field_a[0].draw(var2 + 640 - al.field_a[0].field_h, -al.field_a[0].field_c + 430);
+              ClientResourceFactories.field_a[0].draw(var2 + 640 - ClientResourceFactories.field_a[0].field_h, -ClientResourceFactories.field_a[0].field_c + 430);
             }
           }
         } else {
           if ((-1 + WeightedReferenceCache.field_i.length) > StandardContentDialog.field_tb) {
             cb.field_b.drawParagraph(WeightedReferenceCache.field_i[StandardContentDialog.field_tb], 0, 334, 544, 96, 16777215, 0, 2, 1, cb.field_b.field_x);
-            al.field_a[0].draw(var2 + 640 - al.field_a[0].field_h, -al.field_a[0].field_c + 430);
+            ClientResourceFactories.field_a[0].draw(var2 + 640 - ClientResourceFactories.field_a[0].field_h, -ClientResourceFactories.field_a[0].field_c + 430);
           }
         }
     }

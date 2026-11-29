@@ -195,10 +195,10 @@ final class hb implements WidgetRenderer {
     }
 
     final static int a(int param0, String param1, int param2, String param3, int param4, String param5, boolean param6) {
-        a var7 = null;
+        AccountCredentialValue var7 = null;
         RuntimeException var7_ref = null;
         int var8 = 0;
-        a var9 = null;
+        AccountCredentialValue var9 = null;
         int stackIn_1_0 = 0;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
@@ -210,8 +210,8 @@ final class hb implements WidgetRenderer {
         RuntimeException decompiledCaughtException = null;
         try {
           var8 = 85 % ((param0 - 53) / 54);
-          var7 = new a(param5);
-          var9 = new a(param3);
+          var7 = new AccountCredentialValue(param5);
+          var9 = new AccountCredentialValue(param3);
           stackIn_1_0 = DequeWidgetContainer.a(param1, param4, var9, var7, 0, param2, param6);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

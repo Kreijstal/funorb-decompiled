@@ -62,7 +62,7 @@ final class SpriteAndRasterEffects {
         int var31 = 0;
         double var9 = (double)(param2 - param0);
         double var11 = (double)(param3 - param1);
-        double var13 = AlphaWidgetContainer.a(true, var9, var11);
+        double var13 = AlphaWidgetContainer.vectorMagnitude(true, var9, var11);
         double var15 = Math.atan2(var11, var9);
         double var17 = param4 / 3.0;
         double var19 = -param4 / 2.0;

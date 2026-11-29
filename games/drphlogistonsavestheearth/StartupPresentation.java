@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class s {
+final class StartupPresentation {
     static MidiPcmStream field_a;
     static int field_g;
     static long field_c;
@@ -11,14 +11,14 @@ final class s {
     static boolean field_e;
     static String field_h;
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         try {
           field_f = null;
           field_h = null;
           field_a = null;
           field_d = null;
           if (param0 != 7) {
-            s.c((byte) -39);
+            StartupPresentation.initializeMenuOptionLabels((byte) -39);
           }
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "s.A(" + param0 + ')');
@@ -35,11 +35,11 @@ final class s {
         var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           var1 = new RgbSprite(540, 140);
-          MouseInput.a(var1, (byte) 127);
+          MouseInput.pushSpriteRasterTarget(var1, (byte) 127);
           uc.b();
           SoftwareRasterizer.clearRaster();
           vb.field_n = 0;
-          DisplayNameSelectionPanel.g((byte) -119);
+          DisplayNameSelectionPanel.drawStartupLogoMeshes((byte) -119);
           var2 = var1.copy();
           var3 = 0;
           do {
@@ -64,7 +64,7 @@ final class s {
         }
     }
 
-    final static void a(boolean param0, byte param1) {
+    final static void configureStartupMenuPresentation(boolean param0, byte param1) {
         int var2_int = 0;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -73,7 +73,7 @@ final class s {
         try {
           boolean decompiledFrameRemainder0 = true;
           if (hb.field_g > 0) {
-            ArchiveSourceManager.field_l = DiskCacheWorker.createFullscreenCanvas(0, sb.field_d, 640, 9764, 480, 0);
+            ArchiveSourceManager.field_l = DiskCacheWorker.createFullscreenCanvas(0, ResourceLoadingProgress.field_d, 640, 9764, 480, 0);
             if (ArchiveSourceManager.field_l != null) {
               var2_int = 2;
               ej.a(ArchiveSourceManager.field_l, (byte) 57);
@@ -102,7 +102,7 @@ final class s {
           }
           InterfaceThemeAndRosterSupport.configureMenuThemeFromSprites(cb.field_b, cb.field_b.field_E, param0, 240, (byte) -38, EmailFormatValidator.field_q.field_E, 18, StatefulWidgetStyle.field_z, var2_int, ee.field_c, EmailFormatValidator.field_q.field_E, 320, 2, 8, EmailFormatValidator.field_q, 30);
           if (param1 >= -117) {
-            s.a(false, (int[]) null, true, (int[]) null, true, (MutableModelMesh) null, -15);
+            StartupPresentation.projectMeshAndBucketFaces(false, (int[]) null, true, (int[]) null, true, (MutableModelMesh) null, -15);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -112,7 +112,7 @@ final class s {
         }
     }
 
-    final static void a(boolean param0, int[] param1, boolean param2, int[] param3, boolean param4, MutableModelMesh param5, int param6) {
+    final static void projectMeshAndBucketFaces(boolean param0, int[] param1, boolean param2, int[] param3, boolean param4, MutableModelMesh param5, int param6) {
         int stackIn_63_0 = 0;
         int stackIn_63_1 = 0;
         int stackIn_72_0 = 0;
@@ -350,7 +350,7 @@ final class s {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean hasStartupLogoFinished(byte param0) {
         RuntimeException var1 = null;
         boolean stackIn_7_0 = false;
         RuntimeException decompiledCaughtException = null;
@@ -367,7 +367,7 @@ final class s {
         }
     }
 
-    final static void c(byte param0) {
+    final static void initializeMenuOptionLabels(byte param0) {
         hg.field_ob[19] = ea.field_b;
         hg.field_ob[1] = DrPhlogistonSavesTheEarth.field_L;
         hg.field_ob[16] = LoginPacketMethod.field_g;

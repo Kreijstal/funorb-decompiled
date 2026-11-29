@@ -33,7 +33,7 @@ final class RichTextLayout extends TextLayout {
             }
             t.drawStartupProgressBar(var3_int != 0, GzipDecompressor.getAssetLoadingProgress(true), tb.b((byte) -81), 2, BufferedSocket.field_g);
           } else {
-            if (!s.a((byte) -81)) {
+            if (!StartupPresentation.hasStartupLogoFinished((byte) -81)) {
               SoftwareRasterizer.clearRaster();
               SectorCacheStore.a(param1 + 11435, 320, 240);
               DrPhlogistonSavesTheEarth.drawRasterToCanvas(0, param1 - 423, param2, 0);

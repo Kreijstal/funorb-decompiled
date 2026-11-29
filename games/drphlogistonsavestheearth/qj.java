@@ -76,7 +76,7 @@ final class qj {
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                eg.a((byte) 126);
+                eg.closeClientSocket((byte) 126);
               }
               WhirlpoolHasher.field_p.position = 0;
             }

@@ -35,10 +35,10 @@ final class t {
               param4 = new java.awt.Color(140, 17, 17);
             }
             try {
-              if (ac.field_h == null) {
-                ac.field_h = DiskCacheWorker.field_g.createImage(304, 34);
+              if (QuickChatPhraseRepository.field_h == null) {
+                QuickChatPhraseRepository.field_h = DiskCacheWorker.field_g.createImage(304, 34);
               }
-              var10 = ac.field_h.getGraphics();
+              var10 = QuickChatPhraseRepository.field_h.getGraphics();
               var10.setColor(param4);
               var10.drawRect(0, 0, 303, 33);
               var10.fillRect(2, 2, param1 * 3, 30);
@@ -48,7 +48,7 @@ final class t {
               var10.setFont(ModalDialog.field_S);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param2, (-(param2.length() * 6) + 304) / 2, 22);
-              var9.drawImage(ac.field_h, -152 + fg.field_h / 2, ByteStorage.field_a / param3 - 18, (java.awt.image.ImageObserver) null);
+              var9.drawImage(QuickChatPhraseRepository.field_h, -152 + fg.field_h / 2, ByteStorage.field_a / param3 - 18, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               exception = (Exception) (Object) decompiledCaughtException;

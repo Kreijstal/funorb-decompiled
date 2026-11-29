@@ -97,7 +97,7 @@ class UsernameLoginCredentials extends LoginCredentials {
           var17.position = -2 + param0.length;
           ModalDialog.field_M = var17.readUnsignedShort(-788751192);
           vi.field_b = new int[ModalDialog.field_M];
-          a.field_e = new byte[ModalDialog.field_M][];
+          AccountCredentialValue.field_e = new byte[ModalDialog.field_M][];
           ModalDialog.field_O = new boolean[ModalDialog.field_M];
           AlternateUsernameLoginCredentials.field_o = new byte[ModalDialog.field_M][];
           ArchiveIndex.field_i = new int[ModalDialog.field_M];
@@ -136,7 +136,7 @@ class UsernameLoginCredentials extends LoginCredentials {
             var20 = new byte[var7];
             var18 = var20;
             var8 = var18;
-            a.field_e[var4Lifetime5] = var20;
+            AccountCredentialValue.field_e[var4Lifetime5] = var20;
             var21 = new byte[var7];
             var19 = var21;
             var9 = var19;

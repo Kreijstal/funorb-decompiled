@@ -21,10 +21,10 @@ final class GzipDecompressor {
           if (!AccountCreationResultPanel.field_Jb.tryLoadGroupByName(255, "commonui")) {
             return 40;
           }
-          if (!sb.field_i.ensureIndexLoaded(0)) {
+          if (!ResourceLoadingProgress.field_i.ensureIndexLoaded(0)) {
             return 50;
           }
-          if (!sb.field_i.tryLoadGroupByName(255, "commonui")) {
+          if (!ResourceLoadingProgress.field_i.tryLoadGroupByName(255, "commonui")) {
             return 60;
           }
           if (!MusicPatch.field_t.ensureIndexLoaded(0)) {
@@ -51,10 +51,10 @@ final class GzipDecompressor {
           if (!AccountCreationResultPanel.field_Jb.tryLoadGroupByName(255, "commonui")) {
             return 57;
           }
-          if (!sb.field_i.ensureIndexLoaded(0)) {
+          if (!ResourceLoadingProgress.field_i.ensureIndexLoaded(0)) {
             return 71;
           }
-          if (!sb.field_i.tryLoadGroupByName(255, "commonui")) {
+          if (!ResourceLoadingProgress.field_i.tryLoadGroupByName(255, "commonui")) {
             return 80;
           }
           if (!MusicPatch.field_t.ensureIndexLoaded(0)) {

@@ -32,12 +32,12 @@ final class PowerUpPickup {
 
     final static void setWidgetRasterClip(int param0, int param1, byte param2, int param3, int param4) {
         if (param2 > 6) {
-          MouseInput.a(true);
+          MouseInput.pushRasterState(true);
           SoftwareRasterizer.intersectClip(param4, param0, param3, param1);
           return;
         }
         PowerUpPickup.setWidgetRasterClip(108, -87, (byte) 42, 13, 35);
-        MouseInput.a(true);
+        MouseInput.pushRasterState(true);
         SoftwareRasterizer.intersectClip(param4, param0, param3, param1);
     }
 

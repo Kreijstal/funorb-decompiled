@@ -111,12 +111,12 @@ final class NineSliceFrame {
 
     final void drawFrame(int param0, int param1, int param2, int param3, int param4) {
         if (param4 == 7453) {
-          MusicPatchPcmStream.a(param3, param0, param2, this.field_c, 14673, param1);
+          MusicPatchPcmStream.drawNineSliceFrame(param3, param0, param2, this.field_c, 14673, param1);
           return;
         }
         fg var7 = (fg) null;
         NineSliceFrame.appendUniqueChatMessage((fg) null, -125);
-        MusicPatchPcmStream.a(param3, param0, param2, this.field_c, 14673, param1);
+        MusicPatchPcmStream.drawNineSliceFrame(param3, param0, param2, this.field_c, 14673, param1);
     }
 
     final static String getLoginFormIdentifier(int param0) {
@@ -125,7 +125,7 @@ final class NineSliceFrame {
           var1 = DraggableWidgetContainer.field_O.getAccountIdentifier(false);
         }
         if (param0 == var1.length()) {
-          var1 = MusicPatchPcmStream.h(0);
+          var1 = MusicPatchPcmStream.getCurrentDisplayName(0);
         }
         if (var1.length() == 0) {
           var1 = LoginCredentials.field_e;

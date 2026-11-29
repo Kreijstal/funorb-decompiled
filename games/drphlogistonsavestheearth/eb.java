@@ -10,13 +10,13 @@ final class eb {
     static RgbSprite[] field_e;
     static RgbSprite field_g;
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_f = (byte[][]) null;
         field_a = null;
         field_c = null;
         if (param0 != 5) {
           String var2 = (String) null;
-          eb.a((String) null, false, true, -94);
+          eb.showAccountLoginDialog((String) null, false, true, -94);
         }
         field_d = null;
         field_b = null;
@@ -24,7 +24,7 @@ final class eb {
         field_e = null;
     }
 
-    final static void a(String param0, boolean param1, boolean param2, int param3) {
+    final static void showAccountLoginDialog(String param0, boolean param1, boolean param2, int param3) {
         SoundCache.a((byte) -107);
         PcmResampler.field_c.closeAllDialogs(300);
         DraggableWidgetContainer.field_O = new LoginPanel(IntHashTable.field_c, (String) null, sg.field_a, param1, param2);
@@ -39,7 +39,7 @@ final class eb {
         }
     }
 
-    final static void a(byte param0) {
+    final static void sendDeferredProgressAndQueueLoad(byte param0) {
         nl var3 = null;
         int var2 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (param0 != 20) {
@@ -57,7 +57,7 @@ final class eb {
         }
     }
 
-    final static boolean a(PacketBuffer param0, int param1) {
+    final static boolean readBooleanByte(PacketBuffer param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;

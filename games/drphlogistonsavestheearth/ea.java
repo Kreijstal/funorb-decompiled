@@ -14,7 +14,7 @@ final class ea {
           var2 = new RgbSprite(param1.getFileByName("final_frame.jpg", "", 24874), (java.awt.Component) ((Object) DiskCacheWorker.field_g));
           var3 = var2.field_y;
           var4 = var2.field_w;
-          MouseInput.a(true);
+          MouseInput.pushRasterState(true);
           ji.field_b = new RgbSprite(var3, 3 * var4 / 4);
           ji.field_b.bindAsRenderTarget();
           var2.drawOpaque(param0, 0);

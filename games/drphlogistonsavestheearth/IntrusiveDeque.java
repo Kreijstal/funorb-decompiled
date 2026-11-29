@@ -128,7 +128,7 @@ final class IntrusiveDeque {
           field_a = (String) null;
         }
         b.field_h = param0;
-        a.field_i = param3;
+        AccountCredentialValue.field_i = param3;
     }
 
     final void addLast(IntrusiveNode param0, int param1) {
@@ -192,7 +192,7 @@ final class IntrusiveDeque {
         }
         for (var2 = 0; ModalDialog.field_M > var2; var2++) {
           var3 = RichTextWidget.field_J[var2] * LevelProjectile.field_o[var2];
-          var21 = a.field_e[var2];
+          var21 = AccountCredentialValue.field_e[var2];
           if (!ModalDialog.field_O[var2]) {
             var10 = new int[var3];
             var22 = var10;

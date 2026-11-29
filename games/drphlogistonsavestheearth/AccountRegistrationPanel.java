@@ -482,7 +482,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         dm dupTemp$1 = new dm(10000536);
         this.field_ab.field_l = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_S.field_l = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = a.substituteIndexedPlaceholders(5044, TextHotspotBounds.field_p, new String[]{this.getLinkOpenMarkup(15), this.getLinkCloseMarkup(-87)});
+        String var2 = AccountCredentialValue.substituteIndexedPlaceholders(5044, TextHotspotBounds.field_p, new String[]{this.getLinkOpenMarkup(15), this.getLinkCloseMarkup(-87)});
         int var3 = 20;
         var3 = var3 + this.addLabeledField(170, this.field_P, BufferedRandomAccessFile.field_c, 16777215, var3);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(IsaacRandom.field_a, 170, this.field_J, (byte) -103, var3, "", 20) + 5);

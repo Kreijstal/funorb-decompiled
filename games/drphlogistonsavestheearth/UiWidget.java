@@ -148,7 +148,7 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static void d(byte param0) {
+    final static void clearMeshFaceBucketCounts(byte param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -599,7 +599,7 @@ class UiWidget extends IntrusiveNode {
         return this.takeFocus(false, this);
     }
 
-    final static HighscoreSubmissionRequest a(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7, int param8) {
+    final static HighscoreSubmissionRequest queueAndSendScoreSubmission(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7, int param8) {
         HighscoreSubmissionRequest var9 = null;
         RuntimeException var9_ref = null;
         HighscoreSubmissionRequest stackIn_3_0 = null;
@@ -900,7 +900,7 @@ class UiWidget extends IntrusiveNode {
         return 0;
     }
 
-    final static void a(ResourceArchive param0, boolean param1) {
+    final static void loadStartupLogoMeshes(ResourceArchive param0, boolean param1) {
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;

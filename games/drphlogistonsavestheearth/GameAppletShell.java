@@ -206,7 +206,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 b.recordMaximumHeapMegabytes(-117);
                 this.rebuildGameCanvas(118);
-                ArchiveRequest.field_C = al.a((byte) -73, fg.field_h, (java.awt.Component) ((Object) DiskCacheWorker.field_g), ByteStorage.field_a);
+                ArchiveRequest.field_C = ClientResourceFactories.createComponentRasterBuffer((byte) -73, fg.field_h, (java.awt.Component) ((Object) DiskCacheWorker.field_g), ByteStorage.field_a);
                 this.initializeClient(32);
                 BufferedSocket.field_e = ProxyAuthenticationRequiredException.a(65280);
                 do {
@@ -227,7 +227,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   do {
                     if (!(var3 < jj.field_b)) {
                       this.renderAppletFrame(31180);
-                      oh.postAwtWakeupEvent(sb.field_d, 1, DiskCacheWorker.field_g);
+                      oh.postAwtWakeupEvent(ResourceLoadingProgress.field_d, 1, DiskCacheWorker.field_g);
                       break;
                     }
                     this.processClientTick((byte) -17);
@@ -633,9 +633,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               exception = (Exception) (Object) decompiledCaughtException;
             }
           }
-          if (null != sb.field_d) {
+          if (null != ResourceLoadingProgress.field_d) {
             try {
-              sb.field_d.shutdown((byte) 53);
+              ResourceLoadingProgress.field_d.shutdown((byte) 53);
             } catch (java.lang.Exception decompiledCaughtParameter2) {
               decompiledCaughtException = decompiledCaughtParameter2;
               exception = (Exception) (Object) decompiledCaughtException;
@@ -911,9 +911,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               WidgetStyleLayer.field_a = param6;
               LevelSession.field_K = nb.a(-84);
               dupTemp$0 = new PlatformTaskDispatcher(param3, param5, param1, true);
-              sb.field_d = dupTemp$0;
+              ResourceLoadingProgress.field_d = dupTemp$0;
               DiskCacheWorker.field_h = dupTemp$0;
-              var8 = sb.field_d.requestThreadStart((Runnable) (this), 1, (byte) -128);
+              var8 = ResourceLoadingProgress.field_d.requestThreadStart((Runnable) (this), 1, (byte) -128);
               while (true) {
                 if (var8.status == 0) {
                   kk.sleepMillis(10L, true);

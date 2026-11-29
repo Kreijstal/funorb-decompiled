@@ -52,7 +52,7 @@ final class SecondaryNodeHashTable {
         try {
           fj.a(param7, param12, (byte) 114, param5);
           ImageProducerRasterBuffer.a(param14, param1, param15, param20, param8);
-          a.a(param0, param4, (byte) 103);
+          AccountCredentialValue.setInterfaceCenter(param0, param4, (byte) 103);
           InterfaceThemeAndRosterSupport.configureOverlayLayout(param16, 2, param9, param17, param11, param18);
           FullscreenNoticeType.a(param2, 0, param13, param10);
           IntrusiveDeque.a(param19, param6, param14, param3);

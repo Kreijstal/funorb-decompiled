@@ -312,10 +312,10 @@ final class ByteArrayPoolSupport {
           return;
         }
         try {
-          s.field_a.stop((byte) -114);
+          StartupPresentation.field_a.stop((byte) -114);
           StandardContentDialog.field_sb.flushAndMarkDrainCheck();
           SocketConnector.field_g = param2;
-          s.field_a.playTrack(SocketConnector.field_g, param1, (byte) 120);
+          StartupPresentation.field_a.playTrack(SocketConnector.field_g, param1, (byte) 120);
           if (param0 != -1) {
             ByteArrayPoolSupport.acquireByteArray(-73, -118);
           }

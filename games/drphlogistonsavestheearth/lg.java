@@ -33,7 +33,7 @@ final class lg implements WidgetRenderer {
           if (!ImageProducerRasterBuffer.d(0)) {
             if (null != ArchiveSourceManager.field_l &&
               ArchiveSourceManager.field_l.focusLost) {
-              af.b(6);
+              af.exitFullscreen(6);
               hg.field_S.showDialog((byte) -115, (UiWidget) (new FullscreenStatusDialog(hg.field_S, uf.field_a)));
             }
             return;

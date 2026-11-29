@@ -13,7 +13,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
 
     final static void a(byte param0, boolean param1, boolean param2) {
         try {
-          eb.a((String) null, param1, param2, 10);
+          eb.showAccountLoginDialog((String) null, param1, param2, 10);
           int var3_int = 57 / ((param0 - 23) / 43);
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "q.D(" + param0 + ',' + param1 + ',' + param2 + ')');
@@ -648,7 +648,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var2Lifetime114 = NodeHashTableIterator.a("GET_READY", 123);
           if (null != var2Lifetime114) {
-            a.field_f = mj.a((byte) -109, var2Lifetime114);
+            AccountCredentialValue.field_f = mj.a((byte) -109, var2Lifetime114);
           }
           var2Lifetime115 = NodeHashTableIterator.a("LEVEL", 127);
           if (var2Lifetime115 != null) {
@@ -656,7 +656,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var2Lifetime116 = NodeHashTableIterator.a("WORLD_STAGE", 127);
           if (null != var2Lifetime116) {
-            ek.field_q = mj.a((byte) -111, var2Lifetime116);
+            RasterStateSnapshot.field_q = mj.a((byte) -111, var2Lifetime116);
           }
           var2Lifetime117 = NodeHashTableIterator.a("INSTRUCTIONS_FIRE", param1 - 130);
           if (null != var2Lifetime117) {
@@ -680,11 +680,11 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var2Lifetime122 = NodeHashTableIterator.a("LEVEL_NAME_UNKNOWN", 124);
           if (null != var2Lifetime122) {
-            s.field_f = mj.a((byte) -112, var2Lifetime122);
+            StartupPresentation.field_f = mj.a((byte) -112, var2Lifetime122);
           }
           var2Lifetime123 = NodeHashTableIterator.a("LEVEL_NAME_MEMBERS_ONLY", 123);
           if (null != var2Lifetime123) {
-            s.field_h = mj.a((byte) 77, var2Lifetime123);
+            StartupPresentation.field_h = mj.a((byte) 77, var2Lifetime123);
           }
           var2Lifetime124 = NodeHashTableIterator.a("LEVEL_NAME_NOT_REACHED", param1 - 133);
           if (null != var2Lifetime124) {

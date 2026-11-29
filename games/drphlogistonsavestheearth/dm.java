@@ -66,7 +66,7 @@ final class dm extends mj {
         if (param0 < 58) {
           return;
         }
-        ac.field_h = null;
+        QuickChatPhraseRepository.field_h = null;
         ModalDialog.field_S = null;
     }
 

@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class ek extends IntrusiveNode {
+final class RasterStateSnapshot extends IntrusiveNode {
     int field_j;
     int field_k;
     static int field_h;
@@ -19,7 +19,7 @@ final class ek extends IntrusiveNode {
     static String field_p;
     int[] field_i;
 
-    final static void a(int param0, boolean param1, int param2) {
+    final static void switchGameMenuPage(int param0, boolean param1, int param2) {
         if (param0 > -40) {
           return;
         }
@@ -41,7 +41,7 @@ final class ek extends IntrusiveNode {
         ProxyAuthenticationRequiredException.field_c = false;
     }
 
-    final static boolean a(boolean param0, boolean param1) {
+    final static boolean pollClientSocketConnection(boolean param0, boolean param1) {
         try {
           long dupTemp$0 = 0L;
           int stackIn_10_0 = 0;
@@ -97,7 +97,7 @@ final class ek extends IntrusiveNode {
         }
     }
 
-    final void a(int param0, int[] param1, int param2, int param3, byte param4, int param5, int param6, int param7) {
+    final void captureRasterState(int param0, int[] param1, int param2, int param3, byte param4, int param5, int param6, int param7) {
         try {
           this.field_k = param7;
           this.field_j = param6;
@@ -107,14 +107,14 @@ final class ek extends IntrusiveNode {
           this.field_r = param3;
           this.field_u = param5;
           if (param4 < 24) {
-            ek.a(41, false, 105);
+            RasterStateSnapshot.switchGameMenuPage(41, false, 105);
           }
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ek.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
     }
 
-    final static void d(int param0) {
+    final static void disposeAudioOutputs(int param0) {
         if (null != StandardContentDialog.field_sb) {
           StandardContentDialog.field_sb.dispose();
           if (param0 == -2) {
@@ -142,7 +142,7 @@ final class ek extends IntrusiveNode {
         field_p = null;
     }
 
-    ek() {
+    RasterStateSnapshot() {
     }
 
     static {

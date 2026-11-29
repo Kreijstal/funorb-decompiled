@@ -44,11 +44,11 @@ final class Bzip2State {
         vi.field_b = null;
         MouseInput.field_a = null;
         if (param0 == -21) {
-          a.field_e = (byte[][]) null;
+          AccountCredentialValue.field_e = (byte[][]) null;
           return;
         }
         field_B = -28;
-        a.field_e = (byte[][]) null;
+        AccountCredentialValue.field_e = (byte[][]) null;
     }
 
     Bzip2State() {

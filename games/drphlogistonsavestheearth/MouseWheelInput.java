@@ -43,7 +43,7 @@ abstract class MouseWheelInput {
         return param0 + var2;
     }
 
-    final static int a(a param0, a param1, byte param2) {
+    final static int a(AccountCredentialValue param0, AccountCredentialValue param1, byte param2) {
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;

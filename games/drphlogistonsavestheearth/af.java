@@ -10,7 +10,7 @@ final class af {
     static String field_a;
     static int field_b;
 
-    final static CoverageBitmapFont a(int param0, byte[] param1) {
+    final static CoverageBitmapFont createBitmapFontFromDecodedGlyphs(int param0, byte[] param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         CoverageBitmapFont var3 = null;
@@ -24,7 +24,7 @@ final class af {
           if (param1 == null) {
             return null;
           }
-          var3 = new CoverageBitmapFont(param1, ArchiveIndex.field_i, vi.field_b, LevelProjectile.field_o, RichTextWidget.field_J, MouseInput.field_a, a.field_e);
+          var3 = new CoverageBitmapFont(param1, ArchiveIndex.field_i, vi.field_b, LevelProjectile.field_o, RichTextWidget.field_J, MouseInput.field_a, AccountCredentialValue.field_e);
           Bzip2State.a((byte) -21);
           stackIn_4_0 = var3;
           return stackIn_4_0;
@@ -42,14 +42,14 @@ final class af {
         }
     }
 
-    final static void b(int param0) {
+    final static void exitFullscreen(int param0) {
         if (param0 != 6) {
           af.clearStaticReferences(-44);
           if (null == ArchiveSourceManager.field_l) {
             return;
           }
           hb.a(-5, ArchiveSourceManager.field_l);
-          ArchiveSourceManager.field_l.exitFullscreen(sb.field_d, true);
+          ArchiveSourceManager.field_l.exitFullscreen(ResourceLoadingProgress.field_d, true);
           ArchiveSourceManager.field_l = null;
           if (null != DraggableWidgetContainer.field_V) {
             DraggableWidgetContainer.field_V.restoreWindowedSize((byte) -7);
@@ -61,7 +61,7 @@ final class af {
           return;
         }
         hb.a(-5, ArchiveSourceManager.field_l);
-        ArchiveSourceManager.field_l.exitFullscreen(sb.field_d, true);
+        ArchiveSourceManager.field_l.exitFullscreen(ResourceLoadingProgress.field_d, true);
         ArchiveSourceManager.field_l = null;
         if (null != DraggableWidgetContainer.field_V) {
           DraggableWidgetContainer.field_V.restoreWindowedSize((byte) -7);
@@ -87,7 +87,7 @@ final class af {
     final static void a(byte param0) {
         kc var1 = (kc) (StrongCacheEntry.field_C.beginForward(-11151));
         if (var1 == null) {
-          eg.a((byte) 126);
+          eg.closeClientSocket((byte) 126);
           return;
         }
         BitPacketBuffer var2 = LabeledWidgetContainer.field_N;
@@ -104,7 +104,7 @@ final class af {
         var1.unlink(-16175);
     }
 
-    final static RgbSprite[] a(int param0, int param1, int param2, byte param3, int param4) {
+    final static RgbSprite[] buildSolidNineSliceFrame(int param0, int param1, int param2, byte param3, int param4) {
         RgbSprite[] var6 = new RgbSprite[9];
         RgbSprite[] var5 = var6;
         RgbSprite dupTemp$0 = TextLineMetrics.a(param1, (byte) -96, param0);

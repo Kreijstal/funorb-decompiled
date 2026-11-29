@@ -130,17 +130,17 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12 = var21.field_C << 1;
           if (null == this.field_Z) {
             this.field_Z = new RgbSprite(var11, var12);
-            MouseInput.a(this.field_Z, (byte) 85);
+            MouseInput.pushSpriteRasterTarget(this.field_Z, (byte) 85);
           } else {
             if (this.field_Z.field_y < var11) {
               this.field_Z = new RgbSprite(var11, var12);
-              MouseInput.a(this.field_Z, (byte) 85);
+              MouseInput.pushSpriteRasterTarget(this.field_Z, (byte) 85);
             } else {
               if (this.field_Z.field_w < var12) {
                 this.field_Z = new RgbSprite(var11, var12);
-                MouseInput.a(this.field_Z, (byte) 85);
+                MouseInput.pushSpriteRasterTarget(this.field_Z, (byte) 85);
               } else {
-                MouseInput.a(this.field_Z, (byte) 83);
+                MouseInput.pushSpriteRasterTarget(this.field_Z, (byte) 83);
                 SoftwareRasterizer.clearRaster();
               }
             }
@@ -180,18 +180,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12Lifetime1 = var26.field_C << 1;
           if (null == this.field_Z) {
             this.field_Z = new RgbSprite(var11Lifetime1, var12Lifetime1);
-            MouseInput.a(this.field_Z, (byte) 85);
+            MouseInput.pushSpriteRasterTarget(this.field_Z, (byte) 85);
           } else {
             if (this.field_Z.field_y < var11Lifetime1) {
               this.field_Z = new RgbSprite(var11Lifetime1, var12Lifetime1);
-              MouseInput.a(this.field_Z, (byte) 85);
+              MouseInput.pushSpriteRasterTarget(this.field_Z, (byte) 85);
             } else {
               if (this.field_Z.field_w >= var12Lifetime1) {
-                MouseInput.a(this.field_Z, (byte) 83);
+                MouseInput.pushSpriteRasterTarget(this.field_Z, (byte) 83);
                 SoftwareRasterizer.clearRaster();
               } else {
                 this.field_Z = new RgbSprite(var11Lifetime1, var12Lifetime1);
-                MouseInput.a(this.field_Z, (byte) 85);
+                MouseInput.pushSpriteRasterTarget(this.field_Z, (byte) 85);
               }
             }
           }
@@ -233,15 +233,15 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (null != this.field_Z &&
             this.field_Z.field_y >= var11Lifetime2) {
             if (this.field_Z.field_w >= var12Lifetime2) {
-              MouseInput.a(this.field_Z, (byte) 83);
+              MouseInput.pushSpriteRasterTarget(this.field_Z, (byte) 83);
               SoftwareRasterizer.clearRaster();
             } else {
               this.field_Z = new RgbSprite(var11Lifetime2, var12Lifetime2);
-              MouseInput.a(this.field_Z, (byte) 85);
+              MouseInput.pushSpriteRasterTarget(this.field_Z, (byte) 85);
             }
           } else {
             this.field_Z = new RgbSprite(var11Lifetime2, var12Lifetime2);
-            MouseInput.a(this.field_Z, (byte) 85);
+            MouseInput.pushSpriteRasterTarget(this.field_Z, (byte) 85);
           }
           var36.drawRotatedAboutBilinear(112, 144, var36.field_z << 4, var36.field_C << 4, -this.field_X << 10, 4096);
           SocketArchiveNetworkClient.d((byte) -94);
@@ -276,17 +276,17 @@ final class ValidationStatusWidget extends RichTextWidget {
         var12Lifetime3 = var31.field_C << 1;
         if (null == this.field_Z) {
           this.field_Z = new RgbSprite(var11Lifetime3, var12Lifetime3);
-          MouseInput.a(this.field_Z, (byte) 85);
+          MouseInput.pushSpriteRasterTarget(this.field_Z, (byte) 85);
         } else {
           if (this.field_Z.field_y < var11Lifetime3) {
             this.field_Z = new RgbSprite(var11Lifetime3, var12Lifetime3);
-            MouseInput.a(this.field_Z, (byte) 85);
+            MouseInput.pushSpriteRasterTarget(this.field_Z, (byte) 85);
           } else {
             if (this.field_Z.field_w < var12Lifetime3) {
               this.field_Z = new RgbSprite(var11Lifetime3, var12Lifetime3);
-              MouseInput.a(this.field_Z, (byte) 85);
+              MouseInput.pushSpriteRasterTarget(this.field_Z, (byte) 85);
             } else {
-              MouseInput.a(this.field_Z, (byte) 83);
+              MouseInput.pushSpriteRasterTarget(this.field_Z, (byte) 83);
               SoftwareRasterizer.clearRaster();
             }
           }

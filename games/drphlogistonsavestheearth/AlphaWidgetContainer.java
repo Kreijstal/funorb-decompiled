@@ -31,7 +31,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           MouseWheelInput.field_c = false;
           DequeWidgetContainer.field_F = false;
           if (param2 < 57) {
-            AlphaWidgetContainer.a(false, -65);
+            AlphaWidgetContainer.readIncomingChatRecord(false, -65);
           }
           if (WeightedReferenceCache.field_a != null) {
             if (!WeightedReferenceCache.field_a.field_Q) {
@@ -54,7 +54,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             }
             if (var3_int != 0) {
               if (DequeWidgetContainer.field_F) {
-                param0 = a.substituteIndexedPlaceholders(5044, field_J, new String[]{param0});
+                param0 = AccountCredentialValue.substituteIndexedPlaceholders(5044, field_J, new String[]{param0});
               }
               if (CursorBackedSecondaryDeque.field_b) {
                 param0 = eg.field_b;
@@ -76,7 +76,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static fg a(boolean param0, int param1) {
+    final static fg readIncomingChatRecord(boolean param0, int param1) {
         boolean stackIn_3_0 = false;
         int stackIn_9_0 = 0;
         int[] stackIn_22_0 = null;
@@ -131,7 +131,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
         var6 = var9.readUnsignedShort(-788751192);
         try {
-          var10 = nc.field_O.a(var6, (byte) -74);
+          var10 = nc.field_O.getQuickChatPhrase(var6, (byte) -74);
           MusicPatchPcmStream.field_m = var10.getPhrasePreviewText(121);
           if (ProgressDialog.field_kb.equals(SecondaryNodeDequeIterator.field_d)) {
             stackIn_22_0 = null;
@@ -168,7 +168,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
         if (this.field_K != 256) {
           var5 = new RgbSprite(this.field_z.field_w, this.field_z.field_k);
-          MouseInput.a(var5, (byte) 47);
+          MouseInput.pushSpriteRasterTarget(var5, (byte) 47);
           this.field_z.drawWidget(0, param1, param2, 0);
           SocketArchiveNetworkClient.d((byte) -81);
           var5.drawWithOpacity(this.field_o + param0, this.field_m + param3, this.field_K);
@@ -177,15 +177,15 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         this.field_z.drawWidget(this.field_o + param0, param1, (byte) -21, this.field_m + param3);
     }
 
-    final static double a(boolean param0, double param1, double param2) {
+    final static double vectorMagnitude(boolean param0, double param1, double param2) {
         if (param0) {
           return Math.sqrt(param2 * param2 + param1 * param1);
         }
-        AlphaWidgetContainer.a(true, 0.6275412853469347, 1.160076860557818);
+        AlphaWidgetContainer.vectorMagnitude(true, 0.6275412853469347, 1.160076860557818);
         return Math.sqrt(param2 * param2 + param1 * param1);
     }
 
-    final static void a(int[] param0, int param1, int param2, int param3, int param4, int param5, byte param6) {
+    final static void defineMenuPageLayout(int[] param0, int param1, int param2, int param3, int param4, int param5, byte param6) {
         ul.field_j[param3] = param0;
         if (param6 <= 118) {
           return;

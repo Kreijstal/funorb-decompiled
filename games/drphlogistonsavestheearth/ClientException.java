@@ -19,7 +19,7 @@ final class ClientException extends RuntimeException {
           af.field_d = param0;
           InteractiveWidget.field_z = param5;
           ResizableModalDialog.field_db = param1;
-          ac.field_a = param3;
+          QuickChatPhraseRepository.field_a = param3;
           KeyboardInput.field_a = param7;
           PowerUpPickup.field_l = param8;
           StripedProgressWidget.field_B = param4;

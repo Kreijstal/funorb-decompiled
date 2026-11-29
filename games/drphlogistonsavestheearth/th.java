@@ -219,8 +219,8 @@ final class th {
                 LabeledWidgetContainer.field_N.payload[var5_int] = var4_ref_wk.field_j[var5_int];
               }
               DefaultTextWidgetRenderer.field_q = BranchingArcEffect.field_l;
-              BranchingArcEffect.field_l = ek.field_h;
-              ek.field_h = t.field_b;
+              BranchingArcEffect.field_l = RasterStateSnapshot.field_h;
+              RasterStateSnapshot.field_h = t.field_b;
               t.field_b = var4_ref_wk.field_n;
               return true;
             }
@@ -240,8 +240,8 @@ final class th {
             }
             if (lc.field_v == 0) {
               DefaultTextWidgetRenderer.field_q = BranchingArcEffect.field_l;
-              BranchingArcEffect.field_l = ek.field_h;
-              ek.field_h = t.field_b;
+              BranchingArcEffect.field_l = RasterStateSnapshot.field_h;
+              RasterStateSnapshot.field_h = t.field_b;
               t.field_b = DialogMessagePane.field_N;
               DialogMessagePane.field_N = -1;
               return true;
@@ -287,7 +287,7 @@ final class th {
             return false;
           }
           var2 = 96 / ((param0 + 57) / 37);
-          di.field_c = ac.field_f[rc.field_g];
+          di.field_c = QuickChatPhraseRepository.field_f[rc.field_g];
           sj.field_g = AwtRasterBuffer.field_a[rc.field_g];
           rc.field_g = rc.field_g + 1 & 127;
           stackIn_5_0 = true;

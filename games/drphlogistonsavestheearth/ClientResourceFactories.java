@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class al {
+final class ClientResourceFactories {
     static IndexedSprite[] field_d;
     static AsyncUrlDownload field_e;
     static RgbSprite field_b;
@@ -10,14 +10,14 @@ final class al {
     static int[] field_g;
     static int field_f;
 
-    final static ResourceArchive a(int param0, int param1) {
+    final static ResourceArchive createGameArchive(int param0, int param1) {
         if (param0 != 3) {
           return (ResourceArchive) null;
         }
         return AwtRasterBuffer.a(true, param1, false, false, true, 1);
     }
 
-    final static AwtRasterBuffer a(byte param0, int param1, java.awt.Component param2, int param3) {
+    final static AwtRasterBuffer createComponentRasterBuffer(byte param0, int param1, java.awt.Component param2, int param3) {
         try {
           Class var4 = null;
           Throwable var4_ref = null;
@@ -78,7 +78,7 @@ final class al {
         field_b = null;
     }
 
-    final static void a(byte param0) {
+    final static void refreshStoryMenuOptions(byte param0) {
         int var1 = 2 != LevelProjectile.field_b ? 24 : 23;
         ul.field_j[3] = new int[]{6, var1};
         int var2 = th.field_a[3].field_e.field_f;
@@ -89,7 +89,7 @@ final class al {
         th.field_a[3].field_e.field_f = var2;
     }
 
-    final static String a(int param0) {
+    final static String formatInboundPacketDiagnostic(int param0) {
         int var2 = 0;
         String var1;
         int var3;
@@ -99,7 +99,7 @@ final class al {
         String var7;
         String var8;
         var5 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
-        var6 = "(" + DefaultTextWidgetRenderer.field_q + " " + BranchingArcEffect.field_l + " " + ek.field_h + ") " + t.field_b;
+        var6 = "(" + DefaultTextWidgetRenderer.field_q + " " + BranchingArcEffect.field_l + " " + RasterStateSnapshot.field_h + ") " + t.field_b;
         var1 = var6;
         if (param0 > -43) {
           field_d = (IndexedSprite[]) null;

@@ -184,7 +184,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           while (var3_int < sg.field_f.length) {
             var5 = lg.field_a[var3_int];
             if (0 > var5) {
-              var4 = var4 + s.field_g;
+              var4 = var4 + StartupPresentation.field_g;
             } else {
               var6 = LoginCredentials.measureMenuTextWidth(sg.field_f[var3_int], true, true);
               var4 = var4 + MusicPatch.field_h;

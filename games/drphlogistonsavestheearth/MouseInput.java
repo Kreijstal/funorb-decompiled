@@ -115,7 +115,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             }
             JavaScriptBridge.evaluate(true, "document.cookie=\"" + var5Lifetime6 + "\"", param0);
             if (param1 <= 6) {
-              MouseInput.a(true);
+              MouseInput.pushRasterState(true);
             }
             ti.a((byte) -101, param0);
           } catch (RuntimeException runtimeException) {
@@ -197,12 +197,12 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         }
     }
 
-    final static void a(boolean param0) {
-        ek var1 = (ek) (IntrusiveNodeHashTable.field_g.removeLast((byte) -114));
+    final static void pushRasterState(boolean param0) {
+        RasterStateSnapshot var1 = (RasterStateSnapshot) (IntrusiveNodeHashTable.field_g.removeLast((byte) -114));
         if (var1 == null) {
-          var1 = new ek();
+          var1 = new RasterStateSnapshot();
         }
-        var1.a(SoftwareRasterizer.field_j, SoftwareRasterizer.field_l, SoftwareRasterizer.field_b, SoftwareRasterizer.field_c, (byte) 69, SoftwareRasterizer.field_k, SoftwareRasterizer.field_g, SoftwareRasterizer.field_e);
+        var1.captureRasterState(SoftwareRasterizer.field_j, SoftwareRasterizer.field_l, SoftwareRasterizer.field_b, SoftwareRasterizer.field_c, (byte) 69, SoftwareRasterizer.field_k, SoftwareRasterizer.field_g, SoftwareRasterizer.field_e);
         CursorBackedSecondaryDeque.field_c.addLast(var1, 255);
         if (!param0) {
           field_f = (String) null;
@@ -315,9 +315,9 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         }
     }
 
-    final static void a(RgbSprite param0, byte param1) {
+    final static void pushSpriteRasterTarget(RgbSprite param0, byte param1) {
         try {
-          MouseInput.a(true);
+          MouseInput.pushRasterState(true);
           SoftwareRasterizer.setRasterBuffer(param0.field_B, param0.field_z, param0.field_C);
           if (param1 < 46) {
             field_d = -91;

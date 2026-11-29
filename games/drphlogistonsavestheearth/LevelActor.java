@@ -565,11 +565,11 @@ final class LevelActor {
         int stackIn_4_0 = 0;
         RuntimeException decompiledCaughtException = null;
         try {
-          ek.field_n = (ek.field_n + 1) % 5;
+          RasterStateSnapshot.field_n = (RasterStateSnapshot.field_n + 1) % 5;
           if (param0 < 56) {
             this.field_T = (Random) null;
           }
-          stackIn_4_0 = ek.field_n;
+          stackIn_4_0 = RasterStateSnapshot.field_n;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -593,7 +593,7 @@ final class LevelActor {
             44 != this.field_Q) {
             return true;
           }
-          stackIn_16_0 = !(!(200.0 > AlphaWidgetContainer.a(true, -sd.field_a.field_N + this.field_o, -sd.field_a.field_D + this.field_N)));
+          stackIn_16_0 = !(!(200.0 > AlphaWidgetContainer.vectorMagnitude(true, -sd.field_a.field_N + this.field_o, -sd.field_a.field_D + this.field_N)));
           return stackIn_16_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -934,7 +934,7 @@ final class LevelActor {
             (decompiledFrameRemainder13) &&
             (decompiledFrameRemainder12) &&
             (decompiledFrameRemainder11) &&
-            ((double)(this.field_V % this.getDifficultyScaledAttackInterval((byte) -118, this.field_Q)) <= 10.0 * cd.a((byte) 106))) {
+            ((double)(this.field_V % this.getDifficultyScaledAttackInterval((byte) -118, this.field_Q)) <= 10.0 * cd.getDifficultyScale((byte) 106))) {
             this.fireActorProjectile(63);
           }
           if ((decompiledFrameRemainder15) &&
@@ -1364,7 +1364,7 @@ final class LevelActor {
             (decompiledFrameRemainder2) &&
             (decompiledFrameRemainder1) &&
             (decompiledFrameRemainder0)) {
-            var2_int = (int)(250.0 / cd.a((byte) 103));
+            var2_int = (int)(250.0 / cd.getDifficultyScale((byte) 103));
             if (var2_int <= this.field_V) {
               this.field_g = (int)sd.field_a.field_N;
               this.field_M = (int)sd.field_a.field_D;
@@ -1601,7 +1601,7 @@ final class LevelActor {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 79) {
-            stackIn_4_0 = (int)(100.0 / cd.a((byte) 72));
+            stackIn_4_0 = (int)(100.0 / cd.getDifficultyScale((byte) 72));
             return stackIn_4_0;
           }
           stackIn_2_0 = -10;
@@ -2072,7 +2072,7 @@ final class LevelActor {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 <= -117) {
-            stackIn_4_0 = (int)((double)ModalDialogHost.field_M[param1] / cd.a((byte) 116));
+            stackIn_4_0 = (int)((double)ModalDialogHost.field_M[param1] / cd.getDifficultyScale((byte) 116));
             return stackIn_4_0;
           }
           stackIn_2_0 = -23;
@@ -2096,7 +2096,7 @@ final class LevelActor {
             stackIn_4_0 = -1.0;
             return stackIn_4_0;
           }
-          stackIn_2_0 = AlphaWidgetContainer.a(true, this.field_o - sd.field_a.field_N, -sd.field_a.field_D + this.field_N);
+          stackIn_2_0 = AlphaWidgetContainer.vectorMagnitude(true, this.field_o - sd.field_a.field_N, -sd.field_a.field_D + this.field_N);
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -2412,16 +2412,16 @@ final class LevelActor {
             decompiledSharedTail0 = (var11 != 0);
           }
           if (decompiledSharedTail0) {
-            this.field_P = (int)((double)field_S[this.field_Q] / cd.a((byte) 121));
+            this.field_P = (int)((double)field_S[this.field_Q] / cd.getDifficultyScale((byte) 121));
           }
           if (cj.field_c[this.field_Q]) {
             this.field_l = -MouseWheelInput.field_b[this.field_Q];
           }
-          if (ac.field_j[this.field_Q] != -1 &&
-            nl.field_r[ac.field_j[this.field_Q]] != null) {
-            this.field_q = PcmSampleStream.createForSampleStepWithScaledVolume(nl.field_r[ac.field_j[this.field_Q]], 256, 64);
+          if (QuickChatPhraseRepository.field_j[this.field_Q] != -1 &&
+            nl.field_r[QuickChatPhraseRepository.field_j[this.field_Q]] != null) {
+            this.field_q = PcmSampleStream.createForSampleStepWithScaledVolume(nl.field_r[QuickChatPhraseRepository.field_j[this.field_Q]], 256, 64);
             this.field_q.setLoopCount(-1);
-            this.field_q.setLoopBounds(0, nl.field_r[ac.field_j[this.field_Q]].field_i.length);
+            this.field_q.setLoopBounds(0, nl.field_r[QuickChatPhraseRepository.field_j[this.field_Q]].field_i.length);
           }
           this.field_i[0] = new ActorParticleTrail(IsaacRandom.field_j[this.field_Q]);
           this.field_o = 640.0;

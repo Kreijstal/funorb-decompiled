@@ -35,7 +35,7 @@ final class uk implements WidgetRenderer {
           if (0 == var2) {
             var4 = (ProgressLoadRequest) (eg.field_c.beginForward(-11151));
             if (var4 == null) {
-              eg.a((byte) 126);
+              eg.closeClientSocket((byte) 126);
               return;
             }
             var5 = LevelProjectile.field_C - var9.position;
@@ -63,15 +63,15 @@ final class uk implements WidgetRenderer {
                 break;
               }
               if (var5_ref_nl == null) {
-                eg.a((byte) 126);
+                eg.closeClientSocket((byte) 126);
                 return;
               }
               var5_ref_nl.unlink(-16175);
               decompiledFrameRemainder0 = false;
             }
             else {
-              ArchiveNetworkClient.a((Throwable) null, "LR1: " + al.a(param0 ^ 31183), 10);
-              eg.a((byte) 126);
+              ArchiveNetworkClient.a((Throwable) null, "LR1: " + ClientResourceFactories.formatInboundPacketDiagnostic(param0 ^ 31183), 10);
+              eg.closeClientSocket((byte) 126);
             }
           }
           if (param0 != -31114) {

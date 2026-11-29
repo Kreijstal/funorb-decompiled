@@ -6,7 +6,7 @@ final class FullscreenNoticeType {
     static NineSliceFrame field_a;
     static String field_b;
 
-    final static void a(byte param0) {
+    final static void serviceAudioAndPruneStreams(byte param0) {
         ml var1 = null;
         int var2 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
@@ -35,15 +35,15 @@ final class FullscreenNoticeType {
         throw new IllegalStateException();
     }
 
-    public static void b(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_b = null;
         field_a = null;
         if (param0 != 27174) {
-          FullscreenNoticeType.a((byte) 30);
+          FullscreenNoticeType.serviceAudioAndPruneStreams((byte) 30);
         }
     }
 
-    final static void a(int param0) {
+    final static void snapshotPointerInputForFrame(int param0) {
         int var2 = 0;
         Throwable decompiledCaughtException = null;
         Object var1 = null;

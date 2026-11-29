@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ac {
+final class QuickChatPhraseRepository {
     private WeightedReferenceCache field_i;
     private ResourceArchive field_e;
     static int[] field_f;
@@ -13,7 +13,7 @@ final class ac {
     private ResourceArchive field_c;
     static int field_a;
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_d = null;
         field_b = null;
         field_j = null;
@@ -23,12 +23,12 @@ final class ac {
           field_f = null;
           return;
         }
-        ac.a(115);
+        QuickChatPhraseRepository.a(115);
         field_g = null;
         field_f = null;
     }
 
-    final QuickChatPhrase a(int param0, byte param1) {
+    final QuickChatPhrase getQuickChatPhrase(int param0, byte param1) {
         byte[] var4 = null;
         QuickChatPhrase var3 = (QuickChatPhrase) (this.field_i.getAndTouchEntry(true, (long)param0));
         if (var3 != null) {
@@ -79,7 +79,7 @@ final class ac {
         return ub.field_b;
     }
 
-    private ac() throws Throwable {
+    private QuickChatPhraseRepository() throws Throwable {
         throw new Error();
     }
 

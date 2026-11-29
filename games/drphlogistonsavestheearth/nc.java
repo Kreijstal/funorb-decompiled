@@ -6,7 +6,7 @@ import java.io.*;
 final class nc extends InteractiveWidget {
     static RgbSprite field_M;
     static boolean[][] field_J;
-    static ac field_O;
+    static QuickChatPhraseRepository field_O;
     private static String field_N;
     static int[] field_L;
     static IndexedSprite[] field_I;

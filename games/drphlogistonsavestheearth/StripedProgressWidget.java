@@ -43,7 +43,7 @@ final class StripedProgressWidget extends UiWidget {
         int var8Lifetime1;
         int var9Lifetime1;
         int var12Lifetime1;
-        MouseInput.a(var14, (byte) 54);
+        MouseInput.pushSpriteRasterTarget(var14, (byte) 54);
         int var5 = this.field_k >> 1;
         if (param1 != 43) {
           this.field_I = 26;
@@ -290,7 +290,7 @@ final class StripedProgressWidget extends UiWidget {
         int var9 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         int var2 = this.field_k >> 1;
         RgbSprite var3 = new RgbSprite(var2, this.field_k);
-        MouseInput.a(var3, (byte) 85);
+        MouseInput.pushSpriteRasterTarget(var3, (byte) 85);
         for (var4 = 0; this.field_k > var4; var4++) {
           for (var5 = 0; var5 < var2; var5++) {
             var6 = (double)var5 * (double)var5 / (double)((-var4 + this.field_k) * var4);
@@ -322,7 +322,7 @@ final class StripedProgressWidget extends UiWidget {
         RgbSprite[] var1 = new RgbSprite[ModalDialog.field_M];
         for (var2 = 0; var2 < ModalDialog.field_M; var2++) {
           var3 = LevelProjectile.field_o[var2] * RichTextWidget.field_J[var2];
-          var4 = a.field_e[var2];
+          var4 = AccountCredentialValue.field_e[var2];
           var5 = new int[var3];
           for (var6 = 0; var3 > var6; var6++) {
             var5[var6] = MouseInput.field_a[rk.bitwiseAnd(255, (int) var4[var6])];
@@ -365,7 +365,7 @@ final class StripedProgressWidget extends UiWidget {
           }
           SocketArchiveNetworkClient.d((byte) -67);
           if (this.field_C.field_y + param1 >= SoftwareRasterizer.field_g) {
-            MouseInput.a(this.field_F, (byte) 84);
+            MouseInput.pushSpriteRasterTarget(this.field_F, (byte) 84);
             param2.draw(-this.field_z, 0);
             param2.draw(2 * this.field_J - this.field_z, 0);
             this.field_H.drawMultiply(0, 0);
@@ -373,7 +373,7 @@ final class StripedProgressWidget extends UiWidget {
             this.field_F.draw(param1, param3);
           }
           if (-this.field_C.field_y + var5_int <= SoftwareRasterizer.field_b) {
-            MouseInput.a(this.field_F, (byte) 63);
+            MouseInput.pushSpriteRasterTarget(this.field_F, (byte) 63);
             for (var7 = this.field_z + (-this.field_C.field_y + this.field_w); this.field_J * 2 < var7; var7 = var7 - 2 * this.field_J) {
             }
             param2.draw(-var7, 0);

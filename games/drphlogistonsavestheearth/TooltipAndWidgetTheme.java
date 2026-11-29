@@ -45,9 +45,9 @@ final class TooltipAndWidgetTheme {
         this.field_n = 3;
         this.field_c = 3;
         this.field_t = 3;
-        var4.createAppearanceForState((byte) 63, 0).setTextColor(256, 15658734).setFrameSprites(eg.a((byte) 126, 10066329, 7829367, 8947848), -61);
-        var4.createAppearanceForState((byte) 112, 1).setFrameSprites(eg.a((byte) 70, 10066329, 13421772, 11184810), -123);
-        var4.createAppearanceForState((byte) 74, 3).setFrameSprites(eg.a((byte) 98, 7829367, 10066329, 8947848), -87).setHorizontalContentOffset((byte) 92, 1).setVerticalContentOffset(-4130, 1);
+        var4.createAppearanceForState((byte) 63, 0).setTextColor(256, 15658734).setFrameSprites(eg.createDefaultNineSliceFrame((byte) 126, 10066329, 7829367, 8947848), -61);
+        var4.createAppearanceForState((byte) 112, 1).setFrameSprites(eg.createDefaultNineSliceFrame((byte) 70, 10066329, 13421772, 11184810), -123);
+        var4.createAppearanceForState((byte) 74, 3).setFrameSprites(eg.createDefaultNineSliceFrame((byte) 98, 7829367, 10066329, 8947848), -87).setHorizontalContentOffset((byte) 92, 1).setVerticalContentOffset(-4130, 1);
         RgbSprite[] var5 = new RgbSprite[9];
         ArgbSprite var16 = new ArgbSprite(32, 32);
         ArgbSprite var18 = var16;
@@ -69,7 +69,7 @@ final class TooltipAndWidgetTheme {
         fm discarded$1 = new fm(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
         StatefulWidgetStyle var8 = new StatefulWidgetStyle();
         var17.copyStyleTo(var8, -54);
-        var8.createAppearanceForState((byte) 69, 0).setFrameSprites(eg.a((byte) 96, 7829367, 10066329, 15658734), -100).setTextColor(256, 1118481).setTextShadowColor(-1, 85);
+        var8.createAppearanceForState((byte) 69, 0).setFrameSprites(eg.createDefaultNineSliceFrame((byte) 96, 7829367, 10066329, 15658734), -100).setTextColor(256, 1118481).setTextShadowColor(-1, 85);
         var8.createAppearanceForState((byte) 106, 4).setDrawBaseBeforeOverrides((byte) 117, true).setFrameSprites(var5, -63);
         this.field_f = (WidgetRenderer) ((Object) var8);
         RgbSprite[] var9 = new RgbSprite[9];
@@ -296,23 +296,23 @@ final class TooltipAndWidgetTheme {
               break;
             }
             if (var4_ref_vb == null) {
-              eg.a((byte) 126);
+              eg.closeClientSocket((byte) 126);
               return;
             }
             var5 = var27.readUnsignedByte(31760);
             if (0 != var5) {
               var6_int = var4_ref_vb.field_h;
-              ac.field_d[0].field_e = null;
+              QuickChatPhraseRepository.field_d[0].field_e = null;
               var7 = var4_ref_vb.field_m;
-              ac.field_d[0].field_a = SecondaryNodeDequeIterator.field_d;
-              ac.field_d[0].field_d = false;
+              QuickChatPhraseRepository.field_d[0].field_a = SecondaryNodeDequeIterator.field_d;
+              QuickChatPhraseRepository.field_d[0].field_d = false;
               for (var8_int = 1; var5 > var8_int; var8_int++) {
-                ac.field_d[var8_int].field_a = var27.readString((byte) -57);
-                ac.field_d[var8_int].field_d = false;
+                QuickChatPhraseRepository.field_d[var8_int].field_a = var27.readString((byte) -57);
+                QuickChatPhraseRepository.field_d[var8_int].field_d = false;
                 if (var27.readUnsignedByte(31760) == 1) {
-                  ac.field_d[var8_int].field_e = var27.readString((byte) -64);
+                  QuickChatPhraseRepository.field_d[var8_int].field_e = var27.readString((byte) -64);
                 } else {
-                  ac.field_d[var8_int].field_e = null;
+                  QuickChatPhraseRepository.field_d[var8_int].field_e = null;
                 }
               }
               dupTemp$0 = new String[3][var6_int];
@@ -335,12 +335,12 @@ final class TooltipAndWidgetTheme {
               if (0 < var18) {
                 for (var19 = 0; var19 < var18; var19++) {
                   var20 = var27.readUnsignedByte(31760);
-                  var21 = ac.field_d[var20].field_a;
+                  var21 = QuickChatPhraseRepository.field_d[var20].field_a;
                   var22 = var27.readLong((byte) -53);
                   var24 = var27.position;
                   if (var19 < var6_int) {
                     var8[0][var12] = var21;
-                    var9[0][var12] = ac.field_d[var20].field_e;
+                    var9[0][var12] = QuickChatPhraseRepository.field_d[var20].field_e;
                     var10[0][var12] = var22;
                     var12++;
                     for (var25 = 0; var7 > var25; var25++) {
@@ -363,10 +363,10 @@ final class TooltipAndWidgetTheme {
                     }
                   }
                   if (var6_int > var14 &&
-                    !ac.field_d[var20].field_d) {
-                    ac.field_d[var20].field_d = true;
+                    !QuickChatPhraseRepository.field_d[var20].field_d) {
+                    QuickChatPhraseRepository.field_d[var20].field_d = true;
                     var8[2][var14] = var21;
-                    var9[2][var14] = ac.field_d[var20].field_e;
+                    var9[2][var14] = QuickChatPhraseRepository.field_d[var20].field_e;
                     var10[2][var14] = var22;
                     var27.position = var24;
                     var14++;
@@ -395,15 +395,15 @@ final class TooltipAndWidgetTheme {
               break;
             }
             if (var6 == null) {
-              eg.a((byte) 126);
+              eg.closeClientSocket((byte) 126);
               return;
             }
             var6.field_n = var4;
             var6.unlink(-16175);
             return;
           }
-          ArchiveNetworkClient.a((Throwable) null, "HS1: " + al.a(-71), param0 + 14);
-          eg.a((byte) 126);
+          ArchiveNetworkClient.a((Throwable) null, "HS1: " + ClientResourceFactories.formatInboundPacketDiagnostic(-71), param0 + 14);
+          eg.closeClientSocket((byte) 126);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

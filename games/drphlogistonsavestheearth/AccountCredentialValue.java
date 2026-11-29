@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class a {
+final class AccountCredentialValue {
     private String field_d;
     static BinaryBitmapFont field_g;
     static java.math.BigInteger field_b;
@@ -12,7 +12,7 @@ final class a {
     static String field_f;
     static int field_i;
 
-    final static IndexedSprite a(IndexedSprite param0, int[] param1, byte param2) {
+    final static IndexedSprite copyIndexedSpriteWithPalette(IndexedSprite param0, int[] param1, byte param2) {
         IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         String[] var4 = null;
@@ -31,7 +31,7 @@ final class a {
           var3.field_d = param0.field_d;
           if (param2 != -122) {
             var4 = (String[]) null;
-            a.substituteIndexedPlaceholders(-35, (String) null, (String[]) null);
+            AccountCredentialValue.substituteIndexedPlaceholders(-35, (String) null, (String[]) null);
           }
           var3.field_l = param1;
           var3.field_a = param0.field_a;
@@ -59,19 +59,19 @@ final class a {
         }
     }
 
-    final String c(int param0) {
+    final String getCredentialText(int param0) {
         int var2 = 73 % ((29 - param0) / 37);
         return this.field_d;
     }
 
-    final boolean a(byte param0) {
+    final boolean shouldIncludeCredential(byte param0) {
         if (param0 > -107) {
           return false;
         }
         return this.field_h;
     }
 
-    final static void a(int param0, int param1, byte param2) {
+    final static void setInterfaceCenter(int param0, int param1, byte param2) {
         ji.field_f = param1;
         sa.field_f = param0;
         int var3 = -90 % ((param2 - 7) / 57);
@@ -89,7 +89,7 @@ final class a {
         field_e = (byte[][]) null;
     }
 
-    a(String param0) {
+    AccountCredentialValue(String param0) {
         this(param0, false);
     }
 
@@ -123,7 +123,7 @@ final class a {
           var3_int = param1.length();
           var4 = var3_int;
           if (param0 != 5044) {
-            a.a((byte) -22, false);
+            AccountCredentialValue.drawDialogLayers((byte) -22, false);
           }
           var5 = 0;
           while (true) {
@@ -215,12 +215,12 @@ final class a {
         return stackIn_9_0;
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void drawDialogLayers(byte param0, boolean param1) {
         int var2 = -114 / ((37 - param0) / 59);
         PcmResampler.field_c.drawAllLayers(0, 0, 0);
     }
 
-    a(String param0, boolean param1) {
+    AccountCredentialValue(String param0, boolean param1) {
         boolean stackIn_4_1 = false;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;

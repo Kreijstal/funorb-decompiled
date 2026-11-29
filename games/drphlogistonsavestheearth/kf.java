@@ -13,20 +13,20 @@ final class kf {
           field_e = (IndexedSprite[]) null;
           if (param1) {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_k, SoftwareRasterizer.field_c, 0, 192);
-            a.a((byte) -123, param1);
+            AccountCredentialValue.drawDialogLayers((byte) -123, param1);
             return;
           }
           SoftwareRasterizer.clearRaster();
-          a.a((byte) -123, param1);
+          AccountCredentialValue.drawDialogLayers((byte) -123, param1);
           return;
         }
         if (param1) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_k, SoftwareRasterizer.field_c, 0, 192);
-          a.a((byte) -123, param1);
+          AccountCredentialValue.drawDialogLayers((byte) -123, param1);
           return;
         }
         SoftwareRasterizer.clearRaster();
-        a.a((byte) -123, param1);
+        AccountCredentialValue.drawDialogLayers((byte) -123, param1);
     }
 
     final static int a(boolean param0) {

@@ -1337,51 +1337,51 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("monthnames,0", param0 - 7);
                 if (null != var2) {
-                  a.field_a[0] = mj.a((byte) 50, var2);
+                  AccountCredentialValue.field_a[0] = mj.a((byte) 50, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("monthnames,1", 0);
                 if (var2 != null) {
-                  a.field_a[1] = mj.a((byte) 14, var2);
+                  AccountCredentialValue.field_a[1] = mj.a((byte) 14, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("monthnames,2", param0 - 7);
                 if (var2 != null) {
-                  a.field_a[2] = mj.a((byte) 31, var2);
+                  AccountCredentialValue.field_a[2] = mj.a((byte) 31, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("monthnames,3", param0 ^ 7);
                 if (var2 != null) {
-                  a.field_a[3] = mj.a((byte) -113, var2);
+                  AccountCredentialValue.field_a[3] = mj.a((byte) -113, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("monthnames,4", 0);
                 if (var2 != null) {
-                  a.field_a[4] = mj.a((byte) 62, var2);
+                  AccountCredentialValue.field_a[4] = mj.a((byte) 62, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("monthnames,5", 0);
                 if (null != var2) {
-                  a.field_a[5] = mj.a((byte) -106, var2);
+                  AccountCredentialValue.field_a[5] = mj.a((byte) -106, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("monthnames,6", 0);
                 if (null != var2) {
-                  a.field_a[6] = mj.a((byte) 36, var2);
+                  AccountCredentialValue.field_a[6] = mj.a((byte) 36, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("monthnames,7", 0);
                 if (null != var2) {
-                  a.field_a[7] = mj.a((byte) 122, var2);
+                  AccountCredentialValue.field_a[7] = mj.a((byte) 122, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("monthnames,8", 0);
                 if (null != var2) {
-                  a.field_a[8] = mj.a((byte) 60, var2);
+                  AccountCredentialValue.field_a[8] = mj.a((byte) 60, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("monthnames,9", 0);
                 if (null != var2) {
-                  a.field_a[9] = mj.a((byte) -99, var2);
+                  AccountCredentialValue.field_a[9] = mj.a((byte) -99, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("monthnames,10", 0);
                 if (var2 != null) {
-                  a.field_a[10] = mj.a((byte) -94, var2);
+                  AccountCredentialValue.field_a[10] = mj.a((byte) -94, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("monthnames,11", 0);
                 if (var2 != null) {
-                  a.field_a[11] = mj.a((byte) -14, var2);
+                  AccountCredentialValue.field_a[11] = mj.a((byte) -14, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("create_welcome", 0);
                 if (var2 != null) {
@@ -2727,7 +2727,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mb_full_access_2", 0);
                 if (var2 != null) {
-                  ek.field_p = mj.a((byte) -113, var2);
+                  RasterStateSnapshot.field_p = mj.a((byte) -113, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("mb_achievement_count_1", 0);
                 if (var2 != null) {
@@ -3103,7 +3103,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
 
     final static void a(byte param0, int param1) {
         try {
-          a.field_c = eb.field_d[param1];
+          AccountCredentialValue.field_c = eb.field_d[param1];
           int var2_int = 55 % ((param0 - 57) / 55);
           TextLineMetrics.field_d = ph.field_f[param1];
           LabeledWidgetContainer.field_J = IntrusiveNodeHashTable.field_c[param1];
@@ -3239,12 +3239,12 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
               }
               if (var2_int < 0 ||
                 !(of.a((byte) -47) <= 30000L)) {
-                eg.a((byte) 126);
+                eg.closeClientSocket((byte) 126);
               }
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (IOException) (Object) decompiledCaughtException;
-              eg.a((byte) 126);
+              eg.closeClientSocket((byte) 126);
             }
             return false;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {

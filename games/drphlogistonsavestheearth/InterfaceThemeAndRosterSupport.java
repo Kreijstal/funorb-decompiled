@@ -116,7 +116,7 @@ final class InterfaceThemeAndRosterSupport {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var16 = null;
         try {
-          SecondaryNodeHashTable.configureInterfaceTheme(param3, param10, cb.field_a, a.field_i, param11, param14, DequeWidgetContainer.field_E, 480, param5, new NineSliceFrame(param9), di.field_d, new NineSliceFrame(param7), param0, ArchiveSourceManager.field_h, false, param15, param12, param13, param6, b.field_h, param1);
+          SecondaryNodeHashTable.configureInterfaceTheme(param3, param10, cb.field_a, AccountCredentialValue.field_i, param11, param14, DequeWidgetContainer.field_E, 480, param5, new NineSliceFrame(param9), di.field_d, new NineSliceFrame(param7), param0, ArchiveSourceManager.field_h, false, param15, param12, param13, param6, b.field_h, param1);
           DropTargetWidgetContainer.a((byte) 49, param2, param8);
           if (param4 >= -36) {
             InterfaceThemeAndRosterSupport.handleContactRosterPacket(-76);
@@ -165,10 +165,10 @@ final class InterfaceThemeAndRosterSupport {
           }
           var1_long = System.currentTimeMillis();
           if (var1_long < ce.field_f) {
-            s.field_b = s.field_b + (ce.field_f - var1_long);
+            StartupPresentation.field_b = StartupPresentation.field_b + (ce.field_f - var1_long);
           }
           ce.field_f = var1_long;
-          stackIn_8_0 = s.field_b + var1_long;
+          stackIn_8_0 = StartupPresentation.field_b + var1_long;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -253,8 +253,8 @@ final class InterfaceThemeAndRosterSupport {
               return;
             }
             if (var2 != 4) {
-              ArchiveNetworkClient.a((Throwable) null, "F1: " + al.a(-56), 10);
-              eg.a((byte) 126);
+              ArchiveNetworkClient.a((Throwable) null, "F1: " + ClientResourceFactories.formatInboundPacketDiagnostic(-56), 10);
+              eg.closeClientSocket((byte) 126);
               return;
             }
             of.field_v = 1;
@@ -266,7 +266,7 @@ final class InterfaceThemeAndRosterSupport {
           }
           if (LevelProjectile.field_r == null) {
             LevelProjectile.field_r = new SecondaryNodeHashTable(128);
-            al.field_f = 0;
+            ClientResourceFactories.field_f = 0;
           }
           var3Lifetime1 = var1.readString((byte) -34);
           if (((String) (var3Lifetime1)).equals("")) {
@@ -284,8 +284,8 @@ final class InterfaceThemeAndRosterSupport {
           if (null == var6_ref) {
             var6_ref = new hg();
             LevelProjectile.field_r.put((long)DequeCursor.normalizeDisplayName(-30, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), 124, var6_ref);
-            fieldTemp$1 = al.field_f;
-            al.field_f = al.field_f + 1;
+            fieldTemp$1 = ClientResourceFactories.field_f;
+            ClientResourceFactories.field_f = ClientResourceFactories.field_f + 1;
             var6_ref.field_tb = fieldTemp$1;
             sh.field_a.addLast(var6_ref, 255);
           }

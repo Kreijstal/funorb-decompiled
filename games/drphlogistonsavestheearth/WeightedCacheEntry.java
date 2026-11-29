@@ -42,7 +42,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
             var1_int = DequeCursor.field_a;
             if (var1_int > 0) {
               if (var1_int != 1) {
-                SpriteGeometry.field_u = a.substituteIndexedPlaceholders(5044, ActorParticleTrail.field_i, new String[]{Integer.toString(var1_int)});
+                SpriteGeometry.field_u = AccountCredentialValue.substituteIndexedPlaceholders(5044, ActorParticleTrail.field_i, new String[]{Integer.toString(var1_int)});
               }
               if (var1_int == 1 ||
                 var2 != 0) {
@@ -103,7 +103,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
         try {
           var5_int = MouseWheelInput.bitLength((param4 - param0) * 3, (byte) 1);
           var6 = 3 * param0;
-          UiWidget.d((byte) 103);
+          UiWidget.clearMeshFaceBucketCounts((byte) 103);
           var7 = var5_int - 10;
           if (0 < param3.field_G &&
             null != param3.field_O) {

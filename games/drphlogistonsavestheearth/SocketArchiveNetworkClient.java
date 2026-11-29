@@ -150,7 +150,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     }
 
     final static void d(byte param0) {
-        ek var1 = (ek) (CursorBackedSecondaryDeque.field_c.removeLast((byte) -106));
+        RasterStateSnapshot var1 = (RasterStateSnapshot) (CursorBackedSecondaryDeque.field_c.removeLast((byte) -106));
         if (var1 == null) {
           throw new IllegalStateException();
         }

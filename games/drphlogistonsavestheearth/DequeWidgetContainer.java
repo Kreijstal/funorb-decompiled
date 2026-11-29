@@ -256,7 +256,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static int a(String param0, int param1, a param2, a param3, int param4, int param5, boolean param6) {
+    final static int a(String param0, int param1, AccountCredentialValue param2, AccountCredentialValue param3, int param4, int param5, boolean param6) {
         int var12 = 0;
         int stackIn_6_0 = 0;
         PacketBuffer stackIn_12_0 = null;
@@ -295,14 +295,14 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         int var9Lifetime3;
         var13 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          var14 = param3.c(-97);
+          var14 = param3.getCredentialText(-97);
           if (param4 != 0) {
             DequeWidgetContainer.a(-0.7811526601818387, -66);
           }
-          var8 = param2.c(120);
+          var8 = param2.getCredentialText(120);
           var11_ref_String = var8;
           if (uj.field_j == null &&
-            !ek.a(true, false)) {
+            !RasterStateSnapshot.pollClientSocketConnection(true, false)) {
             stackIn_6_0 = -1;
             return stackIn_6_0;
           }
@@ -332,7 +332,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
                 var11_ref_StringLifetime1 = "";
               }
               WhirlpoolHasher.field_p.writeString(var11_ref_StringLifetime1, -1);
-              i.a(WhirlpoolHasher.field_p, MusicPatchPcmStream.field_n, a.field_b, d.field_a, 0);
+              i.a(WhirlpoolHasher.field_p, MusicPatchPcmStream.field_n, AccountCredentialValue.field_b, d.field_a, 0);
               WhirlpoolHasher.field_p.backpatchShortLength(-2, -var10 + WhirlpoolHasher.field_p.position);
             } else {
               MusicPatchPcmStream.field_n.position = 0;
@@ -340,7 +340,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               MusicPatchPcmStream.field_n.writeInt(NetworkArchiveRequest.field_M.nextInt(), (byte) 126);
               stackIn_12_0 = MusicPatchPcmStream.field_n;
               stackIn_12_1 = -23805;
-              if (!param3.a((byte) -128)) {
+              if (!param3.shouldIncludeCredential((byte) -128)) {
                 stackIn_13_2 = "";
               } else {
                 stackIn_13_2 = var14;
@@ -348,7 +348,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               ((PacketBuffer) (Object) stackIn_12_0).writePrefixedString(stackIn_12_1, stackIn_13_2);
               stackIn_15_0 = MusicPatchPcmStream.field_n;
               stackIn_15_1 = param4 - 23805;
-              if (!param2.a((byte) -108)) {
+              if (!param2.shouldIncludeCredential((byte) -108)) {
                 stackIn_16_2 = "";
               } else {
                 stackIn_16_2 = var8;
@@ -357,7 +357,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               WhirlpoolHasher.field_p.writeByte(16, (byte) -102);
               WhirlpoolHasher.field_p.position = WhirlpoolHasher.field_p.position + 1;
               var9 = WhirlpoolHasher.field_p.position;
-              i.a(WhirlpoolHasher.field_p, MusicPatchPcmStream.field_n, a.field_b, d.field_a, 0);
+              i.a(WhirlpoolHasher.field_p, MusicPatchPcmStream.field_n, AccountCredentialValue.field_b, d.field_a, 0);
               WhirlpoolHasher.field_p.backpatchByteLength(WhirlpoolHasher.field_p.position - var9, (byte) 87);
             }
             qj.a(-1, param4 + 14656);
@@ -375,14 +375,14 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               if (248 == var9Lifetime1) {
                 EmailLoginCredentials.setAppletStartupMarker((byte) 64, nb.a(param4 - 77));
                 MusicPatchNode.field_p = EmailLoginCredentials.field_n;
-                eg.a((byte) 126);
+                eg.closeClientSocket((byte) 126);
                 dk.field_b = false;
                 stackIn_31_0 = var9Lifetime1;
                 return stackIn_31_0;
               }
               if (var9Lifetime1 == 99) {
                 NameSuggestionsPanel.a(ab.a(39), 5929);
-                oe.field_a = new Boolean(eb.a(LabeledWidgetContainer.field_N, param4 + 126));
+                oe.field_a = new Boolean(eb.readBooleanByte(LabeledWidgetContainer.field_N, param4 + 126));
                 LabeledWidgetContainer.field_N.position = 0;
               } else {
                 MarkerSliderWidget.field_O = AlphaWidgetContainer.field_L;
@@ -401,7 +401,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
                 for (var12 = 0; var11 > var12; var12++) {
                   LevelImpactEffect.field_m[var12] = LabeledWidgetContainer.field_N.readPrefixedString(-75);
                 }
-                eg.a((byte) 126);
+                eg.closeClientSocket((byte) 126);
                 dk.field_b = false;
                 stackIn_42_0 = 100 + var11;
                 return stackIn_42_0;
@@ -418,7 +418,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
                 MouseInput.writeAppletSettingsCookie(nb.a(-113), param4 + 77, var9_ref_String);
               }
             }
-            eg.a((byte) 126);
+            eg.closeClientSocket((byte) 126);
             dk.field_b = false;
             stackIn_53_0 = t.field_b;
             return stackIn_53_0;

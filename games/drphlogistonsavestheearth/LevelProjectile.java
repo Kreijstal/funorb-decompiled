@@ -267,21 +267,21 @@ final class LevelProjectile {
           field_s = (String) null;
         }
         RegistrationAgreementPane.field_O[10] = 56;
-        AlphaWidgetContainer.a(new int[]{5}, 390, 275, 4, 455, 30, (byte) 123);
+        AlphaWidgetContainer.defineMenuPageLayout(new int[]{5}, 390, 275, 4, 455, 30, (byte) 123);
         th.field_a[4] = new GameMenuPage(4);
         ul.field_j[9] = new int[]{2, 5};
         th.field_a[9] = new GameMenuPage(9);
-        AlphaWidgetContainer.a(new int[]{35, 36, 37, 6}, 385, 200, 2, 540, 30, (byte) 124);
+        AlphaWidgetContainer.defineMenuPageLayout(new int[]{35, 36, 37, 6}, 385, 200, 2, 540, 30, (byte) 124);
         th.field_a[2] = new GameMenuPage(2);
-        AlphaWidgetContainer.a(new int[]{5}, 390, 200, 12, 455, 30, (byte) 119);
+        AlphaWidgetContainer.defineMenuPageLayout(new int[]{5}, 390, 200, 12, 455, 30, (byte) 119);
         th.field_a[12] = new GameMenuPage(12);
         ul.field_b[10] = ul.field_b[4];
         ul.field_j[10] = new int[]{5, 26, 27, 28, 29, 30, 31, 32, 33, 34};
         ul.field_i[10] = ul.field_b[10] + cb.field_b.stringWidth(hg.field_ob[10]);
         th.field_a[10] = new GameMenuPage(10);
         if (0 < hb.field_g &&
-          ea.a(sb.field_d, 0)) {
-          AlphaWidgetContainer.a(new int[]{1, 3, 10, 11, 4, 19, 7}, 200, 200, 1, 540, 30, (byte) 122);
+          ea.a(ResourceLoadingProgress.field_d, 0)) {
+          AlphaWidgetContainer.defineMenuPageLayout(new int[]{1, 3, 10, 11, 4, 19, 7}, 200, 200, 1, 540, 30, (byte) 122);
           th.field_a[1] = new GameMenuPage(1);
         }
     }
@@ -349,7 +349,7 @@ final class LevelProjectile {
           if (var17 == 28) {
             var7 = -this.field_F + this.field_m;
             var5 = -this.field_d + this.field_i;
-            var9 = (int)AlphaWidgetContainer.a(true, var5, var7) / 4;
+            var9 = (int)AlphaWidgetContainer.vectorMagnitude(true, var5, var7) / 4;
             if (var9 > 64) {
               var9 = 64;
             }
@@ -402,7 +402,7 @@ final class LevelProjectile {
           }
         }
         if (sd.field_a.field_F) {
-          a.field_g.drawCentredAlpha(Integer.toString(this.field_t), (int)this.field_i, (int)this.field_m, 16777215, 16777215, 128);
+          AccountCredentialValue.field_g.drawCentredAlpha(Integer.toString(this.field_t), (int)this.field_i, (int)this.field_m, 16777215, 16777215, 128);
         }
     }
 

@@ -131,7 +131,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             }
             var15 = (f) (MenuSelectionInput.field_i.beginForward(param0 - 11148));
             if (var15 == null) {
-              eg.a((byte) 126);
+              eg.closeClientSocket((byte) 126);
               return;
             }
             var15.field_l = true;
@@ -143,7 +143,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           if (1 == var2) {
             var11 = (je) (aa.field_e.beginForward(-11151));
             if (var11 == null) {
-              eg.a((byte) 126);
+              eg.closeClientSocket((byte) 126);
               return;
             }
             var11.unlink(-16175);
@@ -151,7 +151,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             if (var2 == 2) {
               var13 = (f) (MenuSelectionInput.field_i.beginForward(-11151));
               if (var13 == null) {
-                eg.a((byte) 126);
+                eg.closeClientSocket((byte) 126);
                 return;
               }
               var13.field_k = UsernameLoginCredentials.allocateProgressSectionArray((byte) 8);
@@ -159,8 +159,8 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               var13.field_j = var13.field_k[0];
               var13.unlink(-16175);
             } else {
-              ArchiveNetworkClient.a((Throwable) null, "A1: " + al.a(-99), 10);
-              eg.a((byte) 126);
+              ArchiveNetworkClient.a((Throwable) null, "A1: " + ClientResourceFactories.formatInboundPacketDiagnostic(-99), 10);
+              eg.closeClientSocket((byte) 126);
             }
           }
           return;

@@ -98,10 +98,10 @@ final class kk {
           var18 = new RgbSprite(param3.getFileByName("button.gif", "", 24874), (java.awt.Component) ((Object) DiskCacheWorker.field_g));
           eh.a("commonui", (byte) -45, param1, "dropdown");
           var5 = ij.a("screen_options", (byte) 113, param1, "commonui");
-          al.field_d = new IndexedSprite[4];
+          ClientResourceFactories.field_d = new IndexedSprite[4];
           AccountRequestState.field_b = new IndexedSprite[4];
           gd.field_b = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{al.field_d, AccountRequestState.field_b, gd.field_b};
+          var6 = new IndexedSprite[][]{ClientResourceFactories.field_d, AccountRequestState.field_b, gd.field_b};
           var20 = new int[4][];
           var17 = var20;
           var7 = var17;
@@ -117,11 +117,11 @@ final class kk {
             var15 = var6[var9];
             IndexedSprite[] var10 = var15;
             for (var11 = 0; var11 < var15.length; var11++) {
-              var15[var11] = a.a(var5[var9], var20[var11], (byte) -122);
+              var15[var11] = AccountCredentialValue.copyIndexedSpriteWithPalette(var5[var9], var20[var11], (byte) -122);
             }
           }
           var9Lifetime1 = var18.field_w;
-          MouseInput.a(true);
+          MouseInput.pushRasterState(true);
           var18.bindAsRenderTarget();
           var11Lifetime1 = 101 % ((22 - param0) / 61);
           SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.field_k, SoftwareRasterizer.field_c);

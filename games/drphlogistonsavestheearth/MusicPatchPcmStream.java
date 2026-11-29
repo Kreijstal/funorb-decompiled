@@ -41,7 +41,7 @@ final class MusicPatchPcmStream extends PcmStream {
         return (PcmStream) ((Object) var1.field_D);
     }
 
-    final static void a(int param0, int param1, int param2, RgbSprite[] param3, int param4, int param5) {
+    final static void drawNineSliceFrame(int param0, int param1, int param2, RgbSprite[] param3, int param4, int param5) {
         int var21 = 0;
         int stackIn_11_0 = 0;
         int stackIn_14_0 = 0;
@@ -206,7 +206,7 @@ final class MusicPatchPcmStream extends PcmStream {
         }
     }
 
-    final static String h(int param0) {
+    final static String getCurrentDisplayName(int param0) {
         if (null == SecondaryNodeDequeIterator.field_d) {
           return "";
         }
@@ -216,12 +216,12 @@ final class MusicPatchPcmStream extends PcmStream {
         return SecondaryNodeDequeIterator.field_d;
     }
 
-    final static void g(int param0) {
+    final static void readCurrentDisplayName(int param0) {
         SecondaryNodeDequeIterator.field_d = LabeledWidgetContainer.field_N.readString((byte) -53);
         CharSequence var2 = (CharSequence) ((Object) SecondaryNodeDequeIterator.field_d);
         ProgressDialog.field_pb = DequeCursor.normalizeDisplayName(119, var2);
         if (param0 != 11) {
-          MusicPatchPcmStream.g(-127);
+          MusicPatchPcmStream.readCurrentDisplayName(-127);
         }
     }
 
@@ -448,7 +448,7 @@ final class MusicPatchPcmStream extends PcmStream {
 
     final static void e(int param0) {
         if (param0 != 11) {
-          MusicPatchPcmStream.g(115);
+          MusicPatchPcmStream.readCurrentDisplayName(115);
         }
         if (af.field_b == 10 ||
           !hc.a(true)) {

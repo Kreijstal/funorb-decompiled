@@ -20,7 +20,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
         IndexedSprite[] var1 = new IndexedSprite[ModalDialog.field_M];
         for (var2 = 0; var2 < ModalDialog.field_M; var2++) {
-          var1[var2] = new IndexedSprite(oe.field_b, field_K, ArchiveIndex.field_i[var2], vi.field_b[var2], LevelProjectile.field_o[var2], RichTextWidget.field_J[var2], a.field_e[var2], MouseInput.field_a);
+          var1[var2] = new IndexedSprite(oe.field_b, field_K, ArchiveIndex.field_i[var2], vi.field_b[var2], LevelProjectile.field_o[var2], RichTextWidget.field_J[var2], AccountCredentialValue.field_e[var2], MouseInput.field_a);
         }
         Bzip2State.a((byte) -21);
         return var1;
@@ -75,7 +75,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.field_M = param0;
           this.field_L = new InteractiveWidget(cd.field_a, (WidgetEventListener) null);
           this.field_L.field_l = (WidgetRenderer) ((Object) new ie());
-          var7 = a.substituteIndexedPlaceholders(5044, wk.field_l, new String[]{this.getAgreementLinkOpeningTag(88), this.getAgreementLinkClosingTag(-84)});
+          var7 = AccountCredentialValue.substituteIndexedPlaceholders(5044, wk.field_l, new String[]{this.getAgreementLinkOpeningTag(88), this.getAgreementLinkClosingTag(-84)});
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(DualLinkNode.field_i, 0, 0, 0, 0, 16777215, -1, 3, 0, DualLinkNode.field_i.field_x, -1, 2147483647, true);
           this.field_Q = new RichTextWidget(var7, var4);

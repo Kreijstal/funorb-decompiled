@@ -64,7 +64,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static void g(byte param0) {
+    final static void drawStartupLogoMeshes(byte param0) {
         int var15 = 0;
         int var17_int = 0;
         int var18 = 0;
@@ -162,7 +162,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             for (var18 = 0; var18 < 3; var18++) {
               lc.field_u[var18] = lc.field_u[var18] + FullscreenFocusCanvas.field_b[var15][var18];
             }
-            s.a(true, lc.field_u, false, ArchiveProvider.field_e, false, var17, -45);
+            StartupPresentation.projectMeshAndBucketFaces(true, lc.field_u, false, ArchiveProvider.field_e, false, var17, -45);
             EmailLoginCredentials.a(var8Lifetime1, var13Lifetime1, var14, var7Lifetime1, var9Lifetime1, var12Lifetime1, (byte) -81, var17);
           }
           return;
@@ -337,7 +337,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         field_L = null;
     }
 
-    final static void a(PcmSample param0, int param1, int param2) {
+    final static void playPannedSoundEffect(PcmSample param0, int param1, int param2) {
         if (param0 == null) {
           return;
         }
@@ -368,7 +368,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               this.submitDisplayName(10000536);
             }
           } else {
-            ProgressLoadRequest.d(-127);
+            ProgressLoadRequest.resetLoginPanel(-127);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

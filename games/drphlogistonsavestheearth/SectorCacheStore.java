@@ -90,10 +90,10 @@ final class SectorCacheStore {
         if (200 < vb.field_n) {
           var5 = (250 - vb.field_n << 8) / 50;
         }
-        MouseInput.a(bb.field_f, (byte) 91);
+        MouseInput.pushSpriteRasterTarget(bb.field_f, (byte) 91);
         uc.b();
         SoftwareRasterizer.clearRaster();
-        DisplayNameSelectionPanel.g((byte) -104);
+        DisplayNameSelectionPanel.drawStartupLogoMeshes((byte) -104);
         if (256 > var5) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_k, SoftwareRasterizer.field_c, 0, -var5 + 256);
         }
