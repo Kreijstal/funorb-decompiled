@@ -47,7 +47,7 @@ final class AccountServiceResult {
         }
     }
 
-    final static double a(p param0, int param1, p param2) {
+    final static double a(WorldObject param0, int param1, WorldObject param2) {
         double var3_double = 0.0;
         RuntimeException var3 = null;
         double var5 = 0.0;
@@ -86,11 +86,11 @@ final class AccountServiceResult {
         }
     }
 
-    final static void a(int param0, oj param1) {
+    final static void a(int param0, WorldEntity param1) {
         try {
           if (uj.field_l == 1 &&
             ArchiveNetworkClient.d((byte) 90)) {
-            eh.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, uh.field_i / 2);
+            eh.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, EncodedNameCredentials.field_i / 2);
           }
           AlphaWidgetContainer.field_F[ib.field_c].field_c = (double)(int)(Math.random() * 256.0);
           AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param1.field_j);

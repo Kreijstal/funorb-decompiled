@@ -54,7 +54,7 @@ final class mg {
         field_f = null;
     }
 
-    final static void a(p param0, int param1, int param2, int param3) {
+    final static void a(WorldObject param0, int param1, int param2, int param3) {
         try {
           SoftwareRasterizer.fillCircleAlpha(param1, param2, param0.field_e * 2 + 3, 65280, 128 - param0.field_e * 4);
           SoftwareRasterizer.fillCircleAlpha(param1, param2, param0.field_e + 2, 16776960, 128 - 4 * param0.field_e);

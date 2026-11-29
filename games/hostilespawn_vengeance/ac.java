@@ -79,10 +79,10 @@ final class ac {
         int var12 = 0;
         int var13 = 0;
         int var14 = 0;
-        p var15 = null;
-        p var16 = null;
-        p var17 = null;
-        p var18 = null;
+        WorldObject var15 = null;
+        WorldObject var16 = null;
+        WorldObject var17 = null;
+        WorldObject var18 = null;
         int var8_intLifetime1;
         var14 = HostileSpawn.field_I ? 1 : 0;
         try {
@@ -121,14 +121,14 @@ final class ac {
                   if (uj.field_l == 1 &&
                     var12 == 0 &&
                     TextInputField.field_V[var13 + 15] != null) {
-                    eh.field_c.playSample(TextInputField.field_V[15 + var13], 100, uh.field_i);
+                    eh.field_c.playSample(TextInputField.field_V[15 + var13], 100, EncodedNameCredentials.field_i);
                   }
                 } else {
                   if (var17.field_i == 1) {
                     var17.field_i = -1;
                     VolumeRampingMidiPcmStream.field_ib[var15.field_h] = VolumeRampingMidiPcmStream.field_ib[var15.field_h] + RegistrationAgreementPane.field_F[var15.field_h];
                     if (uj.field_l == 1) {
-                      eh.field_c.playSample(TextInputField.field_V[40], 100, uh.field_i);
+                      eh.field_c.playSample(TextInputField.field_V[40], 100, EncodedNameCredentials.field_i);
                     }
                   } else {
                     if (var17.field_i == 2) {
@@ -141,7 +141,7 @@ final class ac {
                                 DualLinkNodeDeque.field_g[18] = vg.substituteIndexedPlaceholders(new String[]{il.field_b[18]}, 82, TextInputField.field_Y);
                                 vg.field_e = new MissionTextPrompt[1];
                                 TextLineMetrics.field_h = true;
-                                vg.field_e[0] = new MissionTextPrompt(ch.field_k, 24 * var17.field_j.field_e, var17.field_j.field_g + 3);
+                                vg.field_e[0] = new MissionTextPrompt(AudioPresetFader.field_k, 24 * var17.field_j.field_e, var17.field_j.field_g + 3);
                                 vg.field_e[0].field_a = 1;
                               }
                             } else {
@@ -156,12 +156,12 @@ final class ac {
                                       if (var12 != 9) {
                                         if (var12 != 10) {
                                           if (var12 == 3) {
-                                            eh.field_c.playSample(fg.field_b[23], 100, uh.field_i);
+                                            eh.field_c.playSample(fg.field_b[23], 100, EncodedNameCredentials.field_i);
                                             q.field_g.onMissionPickupCollected(127, var17);
                                           } else {
                                             if (var12 == 11) {
                                               MedicalMissionScript.field_h = true;
-                                              eh.field_c.playSample(fg.field_b[21], 100, uh.field_i);
+                                              eh.field_c.playSample(fg.field_b[21], 100, EncodedNameCredentials.field_i);
                                               q.field_g.onMissionPickupCollected(112, var17);
                                               var17.field_i = -1;
                                             }
@@ -188,14 +188,14 @@ final class ac {
                           }
                         } else {
                           eh.field_g = StripedProgressWidget.a((byte) 114);
-                          eh.field_c.playSample(fg.field_b[20], 100, uh.field_i);
+                          eh.field_c.playSample(fg.field_b[20], 100, EncodedNameCredentials.field_i);
                         }
                       } else {
                         eh.field_g = eh.field_g + StripedProgressWidget.a((byte) 109) / 4;
                         if (eh.field_g > StripedProgressWidget.a((byte) 108)) {
                           eh.field_g = StripedProgressWidget.a((byte) 100);
                         }
-                        eh.field_c.playSample(fg.field_b[19], 100, uh.field_i);
+                        eh.field_c.playSample(fg.field_b[19], 100, EncodedNameCredentials.field_i);
                       }
                       var17.field_i = -1;
                     }
@@ -207,7 +207,7 @@ final class ac {
               AccountSessionSnapshot.field_a.field_c[param5] = 0;
               var17.field_e = var17.field_e - 1;
               var17.a(4, param3 ^ -5164, AccountSessionSnapshot.field_a);
-              var17.a(225, 1.0 + var17.field_c, 50);
+              var17.turnTowardHeading(225, 1.0 + var17.field_c, 50);
               AccountSessionSnapshot.field_a.field_c[param5] = var10;
             }
           }

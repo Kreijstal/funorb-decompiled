@@ -141,7 +141,7 @@ final class ha extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void a(int param0, int param1, p param2, int param3) {
+    final static void a(int param0, int param1, WorldObject param2, int param3) {
         int var12 = 0;
         int var13 = 0;
         int var14 = 0;

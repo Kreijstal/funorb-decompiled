@@ -16,15 +16,15 @@ abstract class SpriteBase {
         if (param0 != -30519) {
           PlatformTaskDispatcher var2 = (PlatformTaskDispatcher) null;
           SpriteBase.initializeAudioOutput((CrossfadingMidiPcmStream) null, 30, 86, (java.awt.Component) null, false, (PlatformTaskDispatcher) null);
-          if (qg.field_r == null) {
+          if (PositionalAmbientSoundLoop.field_r == null) {
             return "";
           }
-          return qg.field_r;
+          return PositionalAmbientSoundLoop.field_r;
         }
-        if (qg.field_r == null) {
+        if (PositionalAmbientSoundLoop.field_r == null) {
           return "";
         }
-        return qg.field_r;
+        return PositionalAmbientSoundLoop.field_r;
     }
 
     final static void initializeAudioOutput(CrossfadingMidiPcmStream param0, int param1, int param2, java.awt.Component param3, boolean param4, PlatformTaskDispatcher param5) {

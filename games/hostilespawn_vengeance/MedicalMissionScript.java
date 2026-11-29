@@ -100,7 +100,7 @@ final class MedicalMissionScript extends MissionScript {
         vg.field_e[param0].field_a = 1;
     }
 
-    final boolean isDoorLocked(oj param0, byte param1) {
+    final boolean isDoorLocked(WorldEntity param0, byte param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -278,7 +278,7 @@ final class MedicalMissionScript extends MissionScript {
         if (vg.field_e[1].field_a != 0) {
           var3 = SocketArchiveNetworkClient.a(var4, (byte) -105, SocketArchiveNetworkClient.field_y[1]);
           if (2 > var3) {
-            ca.a(0.5 + (double)SocketArchiveNetworkClient.field_y[1].field_e, 1, 1.0 + (double)SocketArchiveNetworkClient.field_y[1].field_g, true, 64);
+            LoginCredentials.a(0.5 + (double)SocketArchiveNetworkClient.field_y[1].field_e, 1, 1.0 + (double)SocketArchiveNetworkClient.field_y[1].field_g, true, 64);
             CrossfadingMidiPcmStream.a(0, 1);
             LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, SocketArchiveNetworkClient.field_y[0]);
             vg.field_e[2].field_a = 1;
@@ -303,7 +303,7 @@ final class MedicalMissionScript extends MissionScript {
         }
         var3Lifetime2 = SocketArchiveNetworkClient.a(var4, (byte) -105, SocketArchiveNetworkClient.field_y[1]);
         if (2 > var3Lifetime2) {
-          ca.a(0.5 + (double)SocketArchiveNetworkClient.field_y[1].field_e, 1, 1.0 + (double)SocketArchiveNetworkClient.field_y[1].field_g, true, 64);
+          LoginCredentials.a(0.5 + (double)SocketArchiveNetworkClient.field_y[1].field_e, 1, 1.0 + (double)SocketArchiveNetworkClient.field_y[1].field_g, true, 64);
           CrossfadingMidiPcmStream.a(0, 1);
           LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, SocketArchiveNetworkClient.field_y[0]);
           vg.field_e[2].field_a = 1;

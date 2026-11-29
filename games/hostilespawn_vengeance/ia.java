@@ -82,7 +82,7 @@ final class ia {
         }
     }
 
-    final static void a(p param0, int[] param1, int param2) {
+    final static void a(WorldObject param0, int[] param1, int param2) {
         int var8 = 0;
         int dupTemp$0 = 0;
         int stackIn_30_0 = 0;
@@ -97,7 +97,7 @@ final class ia {
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
-        oj var9 = null;
+        WorldEntity var9 = null;
         int var10 = 0;
         int var11 = 0;
         int var12 = 0;
@@ -113,16 +113,16 @@ final class ia {
           var3_double = var3_double / (double)var5;
           if (param2 != -14808) {
             var15 = (int[]) null;
-            ia.a((p) null, (int[]) null, 42);
+            ia.a((WorldObject) null, (int[]) null, 42);
           }
           for (var6 = 0; var6 < var5; var6++) {
             boolean decompiledFrameRemainder0 = true;
             param0.field_l.b(var3_double, param0.field_c, 98);
-            param0.a(8573);
+            param0.normalizeGridCoordinates(8573);
             var7 = param0.field_j.getClampedTileIndex(param2 ^ 14804);
             if (param1[var7] == 2) {
               param0.field_l.b(-var3_double, param0.field_c, 126);
-              param0.a(8573);
+              param0.normalizeGridCoordinates(8573);
               if (param1[-AccountSessionSnapshot.field_a.field_d + var7] != 2 &&
                 64.0 <= param0.field_c &&
                 192.0 >= param0.field_c) {

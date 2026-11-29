@@ -199,7 +199,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        oj var5 = null;
+        WorldEntity var5 = null;
         GridPoint var6 = null;
         int var7 = 0;
         int var8 = 0;
@@ -479,7 +479,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                   } else {
                     stackIn_134_2 = 22;
                   }
-                  ((PcmStreamMixer) (Object) stackIn_133_0).playSample(stackIn_133_1[stackIn_134_2], 90, uh.field_i);
+                  ((PcmStreamMixer) (Object) stackIn_133_0).playSample(stackIn_133_1[stackIn_134_2], 90, EncodedNameCredentials.field_i);
                 }
               }
               return;
@@ -515,7 +515,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 if (uj.field_l == 1 &&
                   ArchiveNetworkClient.d((byte) 116)) {
-                  eh.field_c.playSample(TickCounterAndSoundEffects.field_a[var14Lifetime1Lifetime1], 100, uh.field_i * (128 - le.field_D / 4) / 128);
+                  eh.field_c.playSample(TickCounterAndSoundEffects.field_a[var14Lifetime1Lifetime1], 100, EncodedNameCredentials.field_i * (128 - le.field_D / 4) / 128);
                 }
               }
               for (var13_intLifetime1Lifetime1 = 0; var13_intLifetime1Lifetime1 < 5; var13_intLifetime1Lifetime1++) {
@@ -539,7 +539,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             if (stackIn_162_0Lifetime1 == -2) {
               if (uj.field_l == 1 &&
                 ArchiveNetworkClient.d((byte) 57)) {
-                eh.field_c.playSample(NetworkArchiveRequest.field_A[8], 100, uh.field_i);
+                eh.field_c.playSample(NetworkArchiveRequest.field_A[8], 100, EncodedNameCredentials.field_i);
               }
               mf.a(false, 5);
             }
@@ -547,7 +547,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (le.field_D == 1 &&
             1 == uj.field_l &&
             ArchiveNetworkClient.d((byte) 102)) {
-            eh.field_c.playSample(TickCounterAndSoundEffects.field_a[0], 100, uh.field_i * 3 / 2);
+            eh.field_c.playSample(TickCounterAndSoundEffects.field_a[0], 100, EncodedNameCredentials.field_i * 3 / 2);
           }
           var13 = var10.field_f;
           var15 = var10.field_a;

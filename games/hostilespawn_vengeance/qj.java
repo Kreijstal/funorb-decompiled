@@ -145,10 +145,10 @@ final class qj extends IntrusiveNode {
           if (param0 != -21) {
             field_k = (boolean[]) null;
           }
-          var5 = (PendingHighscoreLookup) (ch.field_p.beginForward(-41));
+          var5 = (PendingHighscoreLookup) (AudioPresetFader.field_p.beginForward(-41));
           while (var5 != null) {
             rl.a(param1, var5, 746037954);
-            var5 = (PendingHighscoreLookup) (ch.field_p.nextForward(12684));
+            var5 = (PendingHighscoreLookup) (AudioPresetFader.field_p.nextForward(12684));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -249,9 +249,9 @@ final class qj extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         int var4_int = 0;
         RuntimeException var4 = null;
-        oj var5 = null;
+        WorldEntity var5 = null;
         GridPoint var6 = null;
-        oj var7 = null;
+        WorldEntity var7 = null;
         GridPoint var8 = null;
         og var9 = null;
         int var10 = 0;

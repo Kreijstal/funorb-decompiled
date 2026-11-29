@@ -64,7 +64,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           if (this.field_J * this.field_J <= var9 * var9 + var8_int * var8_int) {
             return true;
           }
-          var10 = Math.atan2((double)var9, (double)var8_int) - he.field_r;
+          var10 = Math.atan2((double)var9, (double)var8_int) - MissionMusicFader.field_r;
           if (0.0 > var10) {
             var10 = var10 - 3.141592653589793 / (double)this.field_I;
           } else {

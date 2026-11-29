@@ -3,7 +3,7 @@
  */
 final class AchievementNotification extends IntrusiveNode {
     static RgbSprite field_l;
-    static ca field_i;
+    static LoginCredentials field_i;
     int field_h;
     static RgbSprite field_j;
     static String[] field_k;
@@ -20,7 +20,7 @@ final class AchievementNotification extends IntrusiveNode {
         }
         if (VolumeRampingMidiPcmStream.field_U[param1] == 3 &&
           CheckboxWidgetRenderer.queuePendingSoundSample((byte) 119)) {
-          eh.field_c.playSample(TextInputField.field_V[36], 100, uh.field_i);
+          eh.field_c.playSample(TextInputField.field_V[36], 100, EncodedNameCredentials.field_i);
         }
         if (NetworkGameClient.field_u > 0) {
           MouseInput.field_a[param1] = th.field_Fb[param2];
@@ -34,7 +34,7 @@ final class AchievementNotification extends IntrusiveNode {
         VolumeRampingMidiPcmStream.field_U[param1] = param2;
         if (uj.field_l == 1 &&
           null != TextInputField.field_V[15 + param2]) {
-          eh.field_c.playSample(TextInputField.field_V[param2 + 15], 100, uh.field_i);
+          eh.field_c.playSample(TextInputField.field_V[param2 + 15], 100, EncodedNameCredentials.field_i);
         }
         return true;
     }
@@ -50,17 +50,17 @@ final class AchievementNotification extends IntrusiveNode {
     }
 
     final static void readPlayerDisplayName(byte param0) {
-        qg.field_r = AsyncUrlDownload.field_g.readString(32);
+        PositionalAmbientSoundLoop.field_r = AsyncUrlDownload.field_g.readString(32);
         if (param0 <= 113) {
           field_k = (String[]) null;
         }
-        CharSequence var2 = (CharSequence) ((Object) qg.field_r);
+        CharSequence var2 = (CharSequence) ((Object) PositionalAmbientSoundLoop.field_r);
         GameAppletShell.field_c = mf.a(false, var2);
     }
 
     final static void c(int param0) {
         int var5 = 0;
-        oj stackIn_16_0 = null;
+        WorldEntity stackIn_16_0 = null;
         RuntimeException decompiledCaughtException = null;
         double var1_double = 0.0;
         RuntimeException var1 = null;
@@ -90,9 +90,9 @@ final class AchievementNotification extends IntrusiveNode {
               var14 = Math.sqrt(var10 * var10 + var12 * var12);
               if (var14 > 1.0) {
                 var16 = ProxySocketFactory.a(var6, var1_double, 16, var8, var3);
-                PacketBuffer.field_p[var5].a(param0 + 19931, var16, 1);
+                PacketBuffer.field_p[var5].turnTowardHeading(param0 + 19931, var16, 1);
                 PacketBuffer.field_p[var5].field_l.b(-1.0 + var14, var16, 106);
-                PacketBuffer.field_p[var5].b((byte) 117);
+                PacketBuffer.field_p[var5].normalizeSubtilePosition((byte) 117);
               }
               var1_double = var6;
               var3 = var8;

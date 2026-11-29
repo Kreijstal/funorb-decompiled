@@ -34,18 +34,18 @@ final class VolumeRampingMidiPcmStream extends MidiPcmStream {
           if (param2 != -105) {
             return;
           }
-          if (uh.field_l != null) {
+          if (EncodedNameCredentials.field_l != null) {
             var4_ref = uj.field_m;
             synchronized (var4_ref) {
-              uh.field_l.setChannelVolumeScale(param1, -1, (byte) -77);
+              EncodedNameCredentials.field_l.setChannelVolumeScale(param1, -1, (byte) -77);
               if (param0 == id.field_t) {
                 return;
               }
-              uh.field_l.stopPlayback(param2 ^ -4580);
+              EncodedNameCredentials.field_l.stopPlayback(param2 ^ -4580);
               uj.field_m.flushAndMarkDrainCheck();
               id.field_t = param0;
               if (null != id.field_t) {
-                uh.field_l.playTrack(param3, (byte) 38, id.field_t);
+                EncodedNameCredentials.field_l.playTrack(param3, (byte) 38, id.field_t);
               }
             }
           }

@@ -53,7 +53,7 @@ final class ml {
             return stackIn_6_0;
           }
           if (var2_int > 64) {
-            stackIn_9_0 = hb.field_v;
+            stackIn_9_0 = StrongReferenceCacheEntry.field_v;
             return stackIn_9_0;
           }
           if (param1.charAt(0) == 34) {
@@ -226,7 +226,7 @@ final class ml {
         }
     }
 
-    final static void a(byte param0, double param1, double param2, p param3, int[] param4, oj param5, int param6) {
+    final static void a(byte param0, double param1, double param2, WorldObject param3, int[] param4, WorldEntity param5, int param6) {
         RuntimeException stackIn_30_0 = null;
         StringBuilder stackIn_30_1 = null;
         String stackIn_31_2 = null;
@@ -239,8 +239,8 @@ final class ml {
         RuntimeException var9 = null;
         int var10 = 0;
         int var12 = 0;
-        p var13 = null;
-        p var14 = null;
+        WorldObject var13 = null;
+        WorldObject var14 = null;
         int var9_intLifetime1;
         int var10Lifetime1;
         var12 = HostileSpawn.field_I ? 1 : 0;
@@ -269,12 +269,12 @@ final class ml {
           } else {
             param3.field_l.a(6, (byte) 94, param3.field_c);
           }
-          param3.a(8573);
+          param3.normalizeGridCoordinates(8573);
           param4[param6] = 0;
           if (param0 > -96) {
             field_a = (RgbSprite) null;
           }
-          if (param3.a(param1, param2, 29821)) {
+          if (param3.isWithinPickupReach(param1, param2, 29821)) {
             if (param3.field_i != 14) {
               var9_intLifetime1 = 16;
               for (var10Lifetime1 = 0; var9_intLifetime1 > var10Lifetime1; var10Lifetime1++) {

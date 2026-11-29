@@ -145,7 +145,7 @@ final class ja {
         }
     }
 
-    final static void a(oj param0, byte param1, GridPoint param2) {
+    final static void a(WorldEntity param0, byte param1, GridPoint param2) {
         RuntimeException var3 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
@@ -164,7 +164,7 @@ final class ja {
             if (1000 < param0.field_e) {
               param0.field_I = param0.field_I - 1;
               param0.field_e = 0;
-              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new oj(param2, 1, rl.field_c);
+              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param2, 1, rl.field_c);
               TextHotspotBounds.field_m[ProxySocketFactory.field_j].field_F = 1;
               ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
             }

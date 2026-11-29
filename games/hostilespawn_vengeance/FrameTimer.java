@@ -88,7 +88,7 @@ abstract class FrameTimer {
         }
     }
 
-    final static void a(int param0, p param1, int param2, int param3) {
+    final static void a(int param0, WorldObject param1, int param2, int param3) {
         int var4_int = 0;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -117,7 +117,7 @@ abstract class FrameTimer {
         }
     }
 
-    final static void a(double param0, p param1, byte param2, int[] param3, int param4, double param5) {
+    final static void a(double param0, WorldObject param1, byte param2, int[] param3, int param4, double param5) {
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -139,11 +139,11 @@ abstract class FrameTimer {
           param3[param4] = 0;
           while (param1.field_e == 0) {
             param1.field_l.a(2, (byte) 94, param1.field_c);
-            param1.a(8573);
+            param1.normalizeGridCoordinates(8573);
             if (2 == param3[param1.field_j.getClampedTileIndex(-4)]) {
               param1.field_e = 1;
             }
-            if (!param1.a(param0, param5, 29821)) {
+            if (!param1.isWithinPickupReach(param0, param5, 29821)) {
               continue;
             }
             param1.field_i = 13;

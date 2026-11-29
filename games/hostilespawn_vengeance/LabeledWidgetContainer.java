@@ -24,7 +24,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         return var3;
     }
 
-    final static double a(int param0, p param1, p param2) {
+    final static double a(int param0, WorldObject param1, WorldObject param2) {
         RuntimeException var3 = null;
         double stackIn_3_0 = 0.0;
         RuntimeException stackIn_6_0 = null;
@@ -91,7 +91,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         DefaultTextWidgetRenderer.a(param0, (byte) 91);
     }
 
-    final static void a(oj param0, int param1) {
+    final static void a(WorldEntity param0, int param1) {
         RuntimeException stackIn_74_0 = null;
         StringBuilder stackIn_74_1 = null;
         String stackIn_75_2 = null;
@@ -99,7 +99,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
-        oj var4 = null;
+        WorldEntity var4 = null;
         var3 = HostileSpawn.field_I ? 1 : 0;
         try {
           if (param0 == null) {
@@ -128,18 +128,18 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 var2_int != 24) {
                 switch (var2_int) {
                   case 225:
-                    FullscreenStatusDialog.a(3 * uh.field_i / 2, (byte) 88, 9, jc.field_c, 3);
+                    FullscreenStatusDialog.a(3 * EncodedNameCredentials.field_i / 2, (byte) 88, 9, jc.field_c, 3);
                     break regionExit1;
                   case 18:
-                    FullscreenStatusDialog.a(uh.field_i * 3 / 2, (byte) 126, 21, jc.field_c, 3);
+                    FullscreenStatusDialog.a(EncodedNameCredentials.field_i * 3 / 2, (byte) 126, 21, jc.field_c, 3);
                     break regionExit1;
                   case 19:
-                    FullscreenStatusDialog.a(uh.field_i * 3 / 2, (byte) 118, 26, jc.field_c, 1);
+                    FullscreenStatusDialog.a(EncodedNameCredentials.field_i * 3 / 2, (byte) 118, 26, jc.field_c, 1);
                     break regionExit1;
                   case 27:
                     break regionExit1;
                   case 8:
-                    FullscreenStatusDialog.a(3 * uh.field_i / 2, (byte) 55, 40, jc.field_c, 1);
+                    FullscreenStatusDialog.a(3 * EncodedNameCredentials.field_i / 2, (byte) 55, 40, jc.field_c, 1);
                     break regionExit1;
                   case 3:
                     StartupAudioAndSamplePlayback.playSoundEffect(7, jc.field_c, 55, true);
@@ -148,7 +148,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                     if (1 != uj.field_l) {
                       break regionExit1;
                     }
-                    eh.field_c.playSample(TickCounterAndSoundEffects.field_a[22], (int)(20.0 * Math.random() - 10.0) + 100, uh.field_i);
+                    eh.field_c.playSample(TickCounterAndSoundEffects.field_a[22], (int)(20.0 * Math.random() - 10.0) + 100, EncodedNameCredentials.field_i);
                     break regionExit1;
                   case 21:
                   default:
@@ -161,12 +161,12 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                         if (((21 == var2_int)) &&
                           ((uj.field_l == 1)) &&
                           (!(!ArchiveNetworkClient.d((byte) 107)))) {
-                          eh.field_c.playSample(NetworkArchiveRequest.field_A[14], 100, uh.field_i / 3);
+                          eh.field_c.playSample(NetworkArchiveRequest.field_A[14], 100, EncodedNameCredentials.field_i / 3);
                         }
                       } else {
                         if (((uj.field_l == 1)) &&
                           (!(!ArchiveNetworkClient.d((byte) 102)))) {
-                          eh.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, uh.field_i);
+                          eh.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, EncodedNameCredentials.field_i);
                         }
                       }
                       break regionExit1;
@@ -177,18 +177,18 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                     if (!ArchiveNetworkClient.d((byte) 61)) {
                       break regionExit1;
                     }
-                    eh.field_c.playSample(NetworkArchiveRequest.field_A[17], 100 + (int)(20.0 * Math.random() - 10.0), uh.field_i / 3);
+                    eh.field_c.playSample(NetworkArchiveRequest.field_A[17], 100 + (int)(20.0 * Math.random() - 10.0), EncodedNameCredentials.field_i / 3);
                     break regionExit1;
                 }
               }
-              FullscreenStatusDialog.a(3 * uh.field_i / 2, (byte) 88, 9, jc.field_c, 3);
+              FullscreenStatusDialog.a(3 * EncodedNameCredentials.field_i / 2, (byte) 88, 9, jc.field_c, 3);
             }
           }
           if (param1 == -29966) {
             return;
           }
-          var4 = (oj) null;
-          LabeledWidgetContainer.a((oj) null, -68);
+          var4 = (WorldEntity) null;
+          LabeledWidgetContainer.a((WorldEntity) null, -68);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -23,23 +23,23 @@ class DualLinkNode extends IntrusiveNode {
         int var7Lifetime1;
         int var8Lifetime1;
         int var9Lifetime1;
-        uh.field_h.setTime(new Date(param1));
-        int var3 = uh.field_h.get(7);
-        int var4 = uh.field_h.get(5);
-        int var5 = uh.field_h.get(2);
+        EncodedNameCredentials.field_h.setTime(new Date(param1));
+        int var3 = EncodedNameCredentials.field_h.get(7);
+        int var4 = EncodedNameCredentials.field_h.get(5);
+        int var5 = EncodedNameCredentials.field_h.get(2);
         if (param0 == -41) {
-          var6 = uh.field_h.get(1);
-          var7 = uh.field_h.get(11);
-          var8 = uh.field_h.get(12);
-          var9 = uh.field_h.get(13);
+          var6 = EncodedNameCredentials.field_h.get(1);
+          var7 = EncodedNameCredentials.field_h.get(11);
+          var8 = EncodedNameCredentials.field_h.get(12);
+          var9 = EncodedNameCredentials.field_h.get(13);
           return ResourceArchive.field_k[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + ea.field_f[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
         }
         cl var10 = (cl) null;
         DualLinkNode.a((cl) null, -84, 103);
-        var6Lifetime1 = uh.field_h.get(1);
-        var7Lifetime1 = uh.field_h.get(11);
-        var8Lifetime1 = uh.field_h.get(12);
-        var9Lifetime1 = uh.field_h.get(13);
+        var6Lifetime1 = EncodedNameCredentials.field_h.get(1);
+        var7Lifetime1 = EncodedNameCredentials.field_h.get(11);
+        var8Lifetime1 = EncodedNameCredentials.field_h.get(12);
+        var9Lifetime1 = EncodedNameCredentials.field_h.get(13);
         return ResourceArchive.field_k[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + ea.field_f[var5] + "-" + var6Lifetime1 + " " + var7Lifetime1 / 10 + var7Lifetime1 % 10 + ":" + var8Lifetime1 / 10 + var8Lifetime1 % 10 + ":" + var9Lifetime1 / 10 + var9Lifetime1 % 10 + " GMT";
     }
 

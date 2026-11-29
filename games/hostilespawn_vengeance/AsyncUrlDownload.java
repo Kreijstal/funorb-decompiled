@@ -163,7 +163,7 @@ final class AsyncUrlDownload implements Runnable {
                 var3 = var4.getOutputStream();
                 var3.write(17);
                 var5 = (CharSequence) ((Object) ("JAGGRAB " + this.field_o.getFile() + "\n\n"));
-                var3.write(lf.encodeCp1252Bytes((byte) 113, var5));
+                var3.write(AmbientSoundLoop.encodeCp1252Bytes((byte) 113, var5));
                 this.field_d = new DataInputStream(var4.getInputStream());
               }
               this.field_m.field_i = 0;
@@ -192,7 +192,7 @@ final class AsyncUrlDownload implements Runnable {
     final static void a(byte param0) {
         u.field_f = new String[34];
         u.field_f[4] = GzipDecompressor.field_e;
-        u.field_f[16] = ch.field_d;
+        u.field_f[16] = AudioPresetFader.field_d;
         u.field_f[1] = hn.field_d;
         u.field_f[14] = NightmareMissionScript.field_E;
         u.field_f[12] = na.field_q;
@@ -237,7 +237,7 @@ final class AsyncUrlDownload implements Runnable {
         }
     }
 
-    final static void a(int param0, p param1, int[] param2, int param3) {
+    final static void a(int param0, WorldObject param1, int[] param2, int param3) {
         int var6 = 0;
         int dupTemp$0 = 0;
         int stackIn_28_0 = 0;
@@ -252,7 +252,7 @@ final class AsyncUrlDownload implements Runnable {
         int var5 = 0;
         int var7 = 0;
         int var8 = 0;
-        oj var9 = null;
+        WorldEntity var9 = null;
         int var10 = 0;
         int var11 = 0;
         int var12 = 0;
@@ -274,7 +274,7 @@ final class AsyncUrlDownload implements Runnable {
             AlphaWidgetContainer.field_F[ib.field_c].field_i = 6;
             ib.field_c = ib.field_c + 1;
             param1.field_l.a(5, (byte) 94, param1.field_c);
-            param1.a(8573);
+            param1.normalizeGridCoordinates(8573);
             param2[param0] = 0;
             if (2 == param2[param1.field_j.getClampedTileIndex(-4)]) {
               param1.field_e = 1;
@@ -358,7 +358,7 @@ final class AsyncUrlDownload implements Runnable {
           }
           if (param3 != 1) {
             var14 = (int[]) null;
-            AsyncUrlDownload.a(69, (p) null, (int[]) null, -89);
+            AsyncUrlDownload.a(69, (WorldObject) null, (int[]) null, -89);
           }
           if (param1.field_e > 0) {
             param1.field_e = param1.field_e + 1;

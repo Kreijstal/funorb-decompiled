@@ -215,7 +215,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void a(p param0, int param1) {
+    final static void a(WorldObject param0, int param1) {
         int dupTemp$0 = 0;
         int stackIn_54_0 = 0;
         int stackIn_54_1 = 0;
@@ -227,7 +227,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        oj var5 = null;
+        WorldEntity var5 = null;
         int var6 = 0;
         int var3Lifetime1;
         int var4Lifetime1;
@@ -500,7 +500,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           field_B = null;
           field_y = (RgbSprite[][]) null;
           if (param0 != 75) {
-            DequeWidgetContainer.a((p) null, 114);
+            DequeWidgetContainer.a((WorldObject) null, 114);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "vd.HB(" + param0 + ')');

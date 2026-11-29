@@ -72,7 +72,7 @@ final class pf {
         DisplayMode.field_i.addLast(var1, 114);
     }
 
-    final static void a(int param0, boolean param1, p param2, int param3) {
+    final static void a(int param0, boolean param1, WorldObject param2, int param3) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;

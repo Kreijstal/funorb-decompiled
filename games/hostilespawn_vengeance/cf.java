@@ -13,19 +13,19 @@ class cf extends DualLinkNode {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_e, SoftwareRasterizer.field_k, 0, 192);
           if (param2 <= 5) {
             field_u = (RgbSprite[]) null;
-            lf.a((byte) 84, param0);
+            AmbientSoundLoop.a((byte) 84, param0);
             return;
           }
-          lf.a((byte) 84, param0);
+          AmbientSoundLoop.a((byte) 84, param0);
           return;
         }
         SoftwareRasterizer.clearRaster();
         if (param2 <= 5) {
           field_u = (RgbSprite[]) null;
-          lf.a((byte) 84, param0);
+          AmbientSoundLoop.a((byte) 84, param0);
           return;
         }
-        lf.a((byte) 84, param0);
+        AmbientSoundLoop.a((byte) 84, param0);
     }
 
     public static void a(boolean param0) {
@@ -42,7 +42,7 @@ class cf extends DualLinkNode {
     final static void d(int param0) {
         int var1;
         int var1Lifetime1;
-        if (uh.field_m == null) {
+        if (EncodedNameCredentials.field_m == null) {
           var1 = -33 % ((param0 + 22) / 61);
           ModalDialog.field_P = qm.b(1, 1);
           InteractiveWidget.field_F = qm.b(1, 2);
@@ -51,7 +51,7 @@ class cf extends DualLinkNode {
           DequeWidgetContainer.field_C = qm.b(1, 4);
           IsaacGenerator.field_h = qm.b(1, 5);
           bi.field_h = qm.b(1, 6);
-          he.field_t = qm.b(1, 12);
+          MissionMusicFader.field_t = qm.b(1, 12);
           RegistrationAgreementPane.field_J = qm.b(1, 8);
           if (nl.field_c == 0) {
             AsyncUrlDownload.a((byte) 118);
@@ -61,8 +61,8 @@ class cf extends DualLinkNode {
           }
           return;
         }
-        ib.loadGameInterfaceText(uh.field_m, (byte) 35);
-        uh.field_m = null;
+        ib.loadGameInterfaceText(EncodedNameCredentials.field_m, (byte) 35);
+        EncodedNameCredentials.field_m = null;
         MissionScript.resetGameTiming(8036);
         var1Lifetime1 = -33 % ((param0 + 22) / 61);
         ModalDialog.field_P = qm.b(1, 1);
@@ -72,7 +72,7 @@ class cf extends DualLinkNode {
         DequeWidgetContainer.field_C = qm.b(1, 4);
         IsaacGenerator.field_h = qm.b(1, 5);
         bi.field_h = qm.b(1, 6);
-        he.field_t = qm.b(1, 12);
+        MissionMusicFader.field_t = qm.b(1, 12);
         RegistrationAgreementPane.field_J = qm.b(1, 8);
         if (nl.field_c == 0) {
           AsyncUrlDownload.a((byte) 118);
@@ -110,7 +110,7 @@ class cf extends DualLinkNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
         int var5 = 0;
-        oj var6 = null;
+        WorldEntity var6 = null;
         var5 = HostileSpawn.field_I ? 1 : 0;
         try {
           var6 = TextHotspotBounds.field_m[param2];

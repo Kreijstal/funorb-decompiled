@@ -15,7 +15,7 @@ final class GameCanvas extends java.awt.Canvas {
     static int field_b;
     static float field_a;
 
-    final static void a(int param0, int param1, int[] param2, p param3) {
+    final static void a(int param0, int param1, int[] param2, WorldObject param3) {
         int dupTemp$0 = 0;
         RuntimeException stackIn_126_0 = null;
         StringBuilder stackIn_126_1 = null;
@@ -28,7 +28,7 @@ final class GameCanvas extends java.awt.Canvas {
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
-        oj var8 = null;
+        WorldEntity var8 = null;
         int var9 = 0;
         double var10 = 0.0;
         double var12 = 0.0;
@@ -53,7 +53,7 @@ final class GameCanvas extends java.awt.Canvas {
                 param2[param0] = 0;
                 for (var5 = 0; 5 > var5; var5++) {
                   param3.field_l.a(1, (byte) 94, param3.field_c);
-                  param3.a(param1 + 19685);
+                  param3.normalizeGridCoordinates(param1 + 19685);
                   if (2 != param2[param3.field_j.getClampedTileIndex(-4)]) {
                     continue;
                   }
@@ -63,7 +63,7 @@ final class GameCanvas extends java.awt.Canvas {
                     param3.field_e = param3.field_e + 1;
                   }
                   param3.field_l.a(-1, (byte) 94, param3.field_c);
-                  param3.a(8573);
+                  param3.normalizeGridCoordinates(8573);
                   break;
                 }
                 for (var5Lifetime1 = 1; var5Lifetime1 < rc.field_e; var5Lifetime1++) {
@@ -180,7 +180,7 @@ final class GameCanvas extends java.awt.Canvas {
           if (param3.field_e > 4) {
             if (uj.field_l == 1 &&
               ArchiveNetworkClient.d((byte) 81)) {
-              eh.field_c.playSample(TickCounterAndSoundEffects.field_a[0], 50, uh.field_i);
+              eh.field_c.playSample(TickCounterAndSoundEffects.field_a[0], 50, EncodedNameCredentials.field_i);
             }
             if (26 == param3.field_i) {
               u.a(-1, param3.field_j, true, 16, param3.field_l, 28);

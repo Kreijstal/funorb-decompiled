@@ -9,7 +9,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     static int field_b;
     static RgbSprite field_a;
 
-    final static void a(int param0, boolean param1, GridPoint param2, GridPoint param3, int param4, double param5, GridPoint param6, oj param7, double param8, int param9, int param10) {
+    final static void a(int param0, boolean param1, GridPoint param2, GridPoint param3, int param4, double param5, GridPoint param6, WorldEntity param7, double param8, int param9, int param10) {
         og dupTemp$0 = null;
         og dupTemp$1 = null;
         og dupTemp$2 = null;
@@ -41,8 +41,8 @@ final class ProxyAuthenticationRequiredException extends IOException {
         double var21_double = 0.0;
         int var23 = 0;
         int var24 = 0;
-        oj var25 = null;
-        oj var26 = null;
+        WorldEntity var25 = null;
+        WorldEntity var26 = null;
         int var21Lifetime1;
         int var21Lifetime2;
         int var21Lifetime3;
@@ -105,7 +105,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           }
           if (param7.field_I > 0 &&
             param7.field_i == 5) {
-            param7.a(225, (double)(int)(64.0 * Math.random() + (double)var15 - 32.0), 5);
+            param7.turnTowardHeading(225, (double)(int)(64.0 * Math.random() + (double)var15 - 32.0), 5);
           }
           if (param7.field_F > 1) {
             param7.field_F = param7.field_F - 1;
@@ -207,7 +207,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
                   if (var21Lifetime1 > 48) {
                     var21Lifetime1 = 48;
                   }
-                  param7.a(225, (double)(var21Lifetime1 + (-32 + var15)), 2);
+                  param7.turnTowardHeading(225, (double)(var21Lifetime1 + (-32 + var15)), 2);
                 } else {
                   var21_double = ProxySocketFactory.a((double)param3.field_e, (double)param6.field_e, 16, (double)param3.field_g, (double)param6.field_g);
                   var23 = -var15 + (int)var21_double;
@@ -223,7 +223,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
                   if (var23 >= 32) {
                     var23 = 31;
                   }
-                  param7.a(225, (double)(var15 + var23), 5);
+                  param7.turnTowardHeading(225, (double)(var15 + var23), 5);
                 }
                 if (param7.field_e > 0) {
                   param7.field_e = param7.field_e - 1;
@@ -271,7 +271,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
                   var21Lifetime3 = 128;
                 }
                 if (0 < var21Lifetime3) {
-                  FullscreenStatusDialog.a(uh.field_i * var21Lifetime3 / 128, (byte) 120, 41, TextInputField.field_V, 5);
+                  FullscreenStatusDialog.a(EncodedNameCredentials.field_i * var21Lifetime3 / 128, (byte) 120, 41, TextInputField.field_V, 5);
                   return;
                 }
               }
@@ -286,7 +286,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
                     var16 = 128;
                   }
                   if (var16 > 0) {
-                    FullscreenStatusDialog.a(var16 * uh.field_i / 256, (byte) 51, 46, TextInputField.field_V, 5);
+                    FullscreenStatusDialog.a(var16 * EncodedNameCredentials.field_i / 256, (byte) 51, 46, TextInputField.field_V, 5);
                   }
                 }
                 var16_double = 1.25;
@@ -303,7 +303,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
                 AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;
                 AlphaWidgetContainer.field_F[ib.field_c].field_i = 9;
                 AlphaWidgetContainer.field_F[ib.field_c].field_l.a(var20, (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c);
-                AlphaWidgetContainer.field_F[ib.field_c].a(225, AlphaWidgetContainer.field_F[ib.field_c].field_c + 5.0 * Math.random() - 2.5, 50);
+                AlphaWidgetContainer.field_F[ib.field_c].turnTowardHeading(225, AlphaWidgetContainer.field_F[ib.field_c].field_c + 5.0 * Math.random() - 2.5, 50);
                 ib.field_c = ib.field_c + 1;
                 AlphaWidgetContainer.field_F[ib.field_c].field_c = param7.field_c;
                 AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param3);

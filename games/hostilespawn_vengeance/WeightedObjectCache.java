@@ -14,8 +14,8 @@ final class WeightedObjectCache {
     private DualLinkDeque field_d;
 
     private final void putWeighted(int param0, int param1, Object param2, long param3) {
-        lj var9 = null;
-        hb var6 = null;
+        WeightedCacheEntry var9 = null;
+        StrongReferenceCacheEntry var6 = null;
         int var7 = HostileSpawn.field_I ? 1 : 0;
         try {
           if (param1 > this.field_c) {
@@ -28,13 +28,13 @@ final class WeightedObjectCache {
           }
           this.field_f = this.field_f - param1;
           while (this.field_f < 0) {
-            var9 = (lj) (this.field_d.a(true));
+            var9 = (WeightedCacheEntry) (this.field_d.a(true));
             this.removeEntry(var9, (byte) -111);
           }
-          var6 = new hb(param2, param1);
+          var6 = new StrongReferenceCacheEntry(param2, param1);
           this.field_e.put((byte) 91, param3, var6);
           this.field_d.a(24, var6);
-          ((lj) ((Object) var6)).field_h = 0L;
+          ((WeightedCacheEntry) ((Object) var6)).field_h = 0L;
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "dn.G(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
@@ -60,7 +60,7 @@ final class WeightedObjectCache {
         field_i = null;
     }
 
-    private final void removeEntry(lj param0, byte param1) {
+    private final void removeEntry(WeightedCacheEntry param0, byte param1) {
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -94,7 +94,7 @@ final class WeightedObjectCache {
         if (param0 < 110) {
           return;
         }
-        lj var4 = (lj) (this.field_e.get(param1, -1));
+        WeightedCacheEntry var4 = (WeightedCacheEntry) (this.field_e.get(param1, -1));
         this.removeEntry(var4, (byte) -107);
     }
 
@@ -163,12 +163,12 @@ final class WeightedObjectCache {
     }
 
     final Object get(int param0, long param1) {
-        hb var6 = null;
-        lj var8 = (lj) (this.field_e.get(param1, -1));
+        StrongReferenceCacheEntry var6 = null;
+        WeightedCacheEntry var8 = (WeightedCacheEntry) (this.field_e.get(param1, -1));
         if (var8 == null) {
           return null;
         }
-        Object var5 = var8.c((byte) 103);
+        Object var5 = var8.getValue((byte) 103);
         if (param0 != 0) {
           CharSequence var7 = (CharSequence) null;
           WeightedObjectCache.parseSignedIntInRadix((CharSequence) null, -112, 19);
@@ -179,14 +179,14 @@ final class WeightedObjectCache {
           this.field_f = this.field_f + var8.field_s;
           return null;
         }
-        if (!var8.e(param0 ^ 10999)) {
+        if (!var8.isSoftReference(param0 ^ 10999)) {
           this.field_d.a(24, var8);
           var8.field_h = 0L;
         } else {
-          var6 = new hb(var5, var8.field_s);
+          var6 = new StrongReferenceCacheEntry(var5, var8.field_s);
           this.field_e.put((byte) 108, var8.field_c, var6);
           this.field_d.a(param0 ^ 24, var6);
-          ((lj) ((Object) var6)).field_h = 0L;
+          ((WeightedCacheEntry) ((Object) var6)).field_h = 0L;
           var8.unlink(115);
           var8.unlinkSecondary(-1);
         }

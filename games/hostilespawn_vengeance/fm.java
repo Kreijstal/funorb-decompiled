@@ -6,7 +6,7 @@ final class fm {
     static RgbSprite[] field_a;
     static int[] field_c;
 
-    final static void a(p param0, boolean param1, int param2, int[] param3) {
+    final static void a(WorldObject param0, boolean param1, int param2, int[] param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int stackIn_5_0 = 0;
@@ -25,7 +25,7 @@ final class fm {
           if (param3[param0.field_j.getClampedTileIndex(-4)] != 2) {
             param0.field_l.a(var4_int, (byte) 94, param0.field_c);
           }
-          param0.a(8573);
+          param0.normalizeGridCoordinates(8573);
           param0.field_e = param0.field_e + 1;
           if (param0.field_e <= 32) {
             return;
@@ -60,7 +60,7 @@ final class fm {
           return;
         }
         int[] var2 = (int[]) null;
-        fm.a((p) null, true, -4, (int[]) null);
+        fm.a((WorldObject) null, true, -4, (int[]) null);
         field_a = null;
         field_b = null;
         field_c = null;

@@ -11,7 +11,7 @@ final class vf extends InteractiveWidget {
         if (param0 != -1) {
           return true;
         }
-        return uh.field_o;
+        return EncodedNameCredentials.field_o;
     }
 
     final static void j(int param0) {

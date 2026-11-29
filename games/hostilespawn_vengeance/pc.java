@@ -49,7 +49,7 @@ final class pc {
         int[] var7 = null;
         int var8_int = 0;
         GridPoint var8 = null;
-        oj var9_ref_oj = null;
+        WorldEntity var9_ref_oj = null;
         int var9 = 0;
         int var10 = 0;
         int var11 = 0;
@@ -65,7 +65,7 @@ final class pc {
         int var21 = 0;
         ArrayIndexOutOfBoundsException var21_ref_ArrayIndexOutOfBoundsException = null;
         int var22 = 0;
-        oj var22_ref_oj = null;
+        WorldEntity var22_ref_oj = null;
         int var23 = 0;
         int var24 = 0;
         int var25 = 0;

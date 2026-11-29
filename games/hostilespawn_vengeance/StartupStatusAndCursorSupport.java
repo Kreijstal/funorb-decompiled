@@ -27,7 +27,7 @@ final class StartupStatusAndCursorSupport {
           return cl.field_h;
         }
         if (!im.field_c.tryLoadGroupByName(-8088, "commonui")) {
-          return lj.field_r + " - " + im.field_c.getGroupLoadPercentByName(123, "commonui") + "%";
+          return WeightedCacheEntry.field_r + " - " + im.field_c.getGroupLoadPercentByName(123, "commonui") + "%";
         }
         if (!RichTextLayout.field_m.ensureIndexLoaded(-15879)) {
           return cf.field_r;
@@ -39,7 +39,7 @@ final class StartupStatusAndCursorSupport {
           return ProgressMessageDialog.field_qb;
         }
         if (!AccountValidationError.field_b.tryLoadAllGroups(0)) {
-          return qg.field_j + " - " + AccountValidationError.field_b.getArchiveLoadPercent(0) + "%";
+          return PositionalAmbientSoundLoop.field_j + " - " + AccountValidationError.field_b.getArchiveLoadPercent(0) + "%";
         }
         return FullscreenNoticeType.field_h;
     }

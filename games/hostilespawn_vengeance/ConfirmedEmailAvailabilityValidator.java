@@ -8,7 +8,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     private MatchingFieldValidator field_o;
     private boolean field_s;
 
-    final static void a(int param0, int param1, int param2, p param3) {
+    final static void a(int param0, int param1, int param2, WorldObject param3) {
         try {
           int var4_int = 5 % ((89 - param1) / 34);
         } catch (RuntimeException runtimeException) {
@@ -72,8 +72,8 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
 
     public static void f(int param0) {
         if (param0 != -1) {
-          oj var2 = (oj) null;
-          ConfirmedEmailAvailabilityValidator.a(-95, -103, (oj) null, -61, 40);
+          WorldEntity var2 = (WorldEntity) null;
+          ConfirmedEmailAvailabilityValidator.a(-95, -103, (WorldEntity) null, -61, 40);
         }
         field_q = null;
         field_r = null;
@@ -81,8 +81,8 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
 
     final static void a(byte param0, GridPoint param1) {
         og dupTemp$2 = null;
-        oj dupTemp$0 = null;
-        oj dupTemp$1 = null;
+        WorldEntity dupTemp$0 = null;
+        WorldEntity dupTemp$1 = null;
         int stackIn_116_0 = 0;
         boolean stackIn_161_0 = false;
         RuntimeException stackIn_367_0 = null;
@@ -92,7 +92,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        oj var5 = null;
+        WorldEntity var5 = null;
         GridPoint var6 = null;
         int var7 = 0;
         int[] var9 = null;
@@ -123,14 +123,14 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         double var34 = 0.0;
         double var36 = 0.0;
         int var38 = 0;
-        oj var39 = null;
+        WorldEntity var39 = null;
         GridPoint var40 = null;
         int[] var41 = null;
         qm var43 = null;
         int[] var44 = null;
         int[] var47 = null;
-        oj var39Lifetime1;
-        oj var39Lifetime2;
+        WorldEntity var39Lifetime1;
+        WorldEntity var39Lifetime2;
         int var13Lifetime1;
         int var13Lifetime2;
         int var13Lifetime3;
@@ -144,7 +144,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           mg.field_c = 0;
           DisplayMode.field_f = 0;
           FullscreenStatusDialog.field_db = 0;
-          lj.field_q = 0;
+          WeightedCacheEntry.field_q = 0;
           nl.field_b = 0;
           var3 = ProxySocketFactory.field_j;
           var4 = AccountSessionSnapshot.field_a.field_d;
@@ -176,7 +176,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               if (var39Lifetime2.field_i == 8) {
                 var12 = 1;
               }
-              var39Lifetime2.b((byte) 117);
+              var39Lifetime2.normalizeSubtilePosition((byte) 117);
               var15_ref_oc = var39Lifetime2.field_j;
               var16 = var15_ref_oc.getClampedTileIndex(-4);
               var17 = -var10 + var15_ref_oc.field_e;
@@ -194,7 +194,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                   var39Lifetime2.field_i == 125 &&
                   var19 < 5) {
                   var5.field_c = ProxySocketFactory.a((double)var10, (double)LabeledWidgetContainer.field_E.field_e, 16, (double)var11, (double)LabeledWidgetContainer.field_E.field_g);
-                  ca.a(81.5, 1, 37.0, true, 64);
+                  LoginCredentials.a(81.5, 1, 37.0, true, 64);
                   CrossfadingMidiPcmStream.a(0, 1);
                 }
                 regionExit1: {
@@ -228,7 +228,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                       j.field_c != GameCanvas.field_g ||
                       DiskArchiveRequest.field_A != CachedArchiveSource.field_m ||
                       32.0 < Math.abs(var36))) {
-                      var39Lifetime2.a(param0 + 164, var34, 8);
+                      var39Lifetime2.turnTowardHeading(param0 + 164, var34, 8);
                       if (var36 > 1.0) {
                         GameCanvas.field_g = -2;
                       } else {
@@ -282,7 +282,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                           !(0 >= AccountSessionSnapshot.field_a.field_i[var16 - AccountSessionSnapshot.field_a.field_d - 1]))) {
                           var39Lifetime2.field_n = true;
                           if (0 == RegistrationAgreementPane.field_K) {
-                            var26 = uh.field_i;
+                            var26 = EncodedNameCredentials.field_i;
                             RegistrationAgreementPane.field_K = (int)(Math.random() * 50.0) + 20;
                             if (var17 >= 4 ||
                               var18 >= 4) {
@@ -332,12 +332,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                                   MusicPatchEnvelope.a((byte) 126, var39Lifetime2, var16);
                                 } else {
                                   if (var26 == 2) {
-                                    he.a(var23, var15_ref_oc, var10, var21, var39Lifetime2, param0 ^ -5, var11);
+                                    MissionMusicFader.a(var23, var15_ref_oc, var10, var21, var39Lifetime2, param0 ^ -5, var11);
                                   } else {
                                     if (var26 != 25 &&
                                       var26 != 3) {
                                       if (var26 == 4) {
-                                        oj.a(var39Lifetime2, var15_ref_oc, var11, var23, var10, var21, true);
+                                        WorldEntity.a(var39Lifetime2, var15_ref_oc, var11, var23, var10, var21, true);
                                       } else {
                                         if (var26 != 5 &&
                                           var26 != 22) {
@@ -443,11 +443,11 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                                                                             (!(var39Lifetime2.field_I > 0))) {
                                                                             var39Lifetime2.c((byte) 64);
                                                                             for (var26 = 0; var26 < 10; var26++) {
-                                                                              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new oj(var39Lifetime2.field_j, 3, rl.field_c);
+                                                                              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(var39Lifetime2.field_j, 3, rl.field_c);
                                                                               ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
                                                                             }
                                                                             StartupAudioAndSamplePlayback.playSoundEffect(3, jc.field_c, 32, true);
-                                                                            FullscreenStatusDialog.a(uh.field_i * 3 / 2, (byte) 118, 47, jc.field_c, 3);
+                                                                            FullscreenStatusDialog.a(EncodedNameCredentials.field_i * 3 / 2, (byte) 118, 47, jc.field_c, 3);
                                                                           }
                                                                         }
                                                                         break regionExit1;
@@ -598,7 +598,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                 var43.field_j.hasSameCoordinates(LabeledWidgetContainer.field_E, -126) &&
                 var17Lifetime1 < 3) {
                 r.field_a = 1;
-                ca.a(19.0, 0, 32.4, true, 0);
+                LoginCredentials.a(19.0, 0, 32.4, true, 0);
                 CrossfadingMidiPcmStream.a(0, 1);
                 tg.field_a = true;
               }
@@ -651,19 +651,19 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             if (var14Lifetime1 >= RichTextLayout.field_s.field_g.length) {
               var14Lifetime1 = -1 + RichTextLayout.field_s.field_g.length;
             }
-            RichTextLayout.field_s.b(var14Lifetime1, (byte) 112);
+            RichTextLayout.field_s.fadeToPreset(var14Lifetime1, (byte) 112);
           }
           if (0 < eh.field_g &&
             hg.field_e == 1) {
-            if (256 < lj.field_q) {
-              lj.field_q = 256;
+            if (256 < WeightedCacheEntry.field_q) {
+              WeightedCacheEntry.field_q = 256;
             }
-            if (lj.field_q <= RichTextLayout.field_s.field_v) {
-              if (RichTextLayout.field_s.field_v > lj.field_q) {
+            if (WeightedCacheEntry.field_q <= RichTextLayout.field_s.field_v) {
+              if (RichTextLayout.field_s.field_v > WeightedCacheEntry.field_q) {
                 RichTextLayout.field_s.field_v = RichTextLayout.field_s.field_v - 1;
               }
             } else {
-              RichTextLayout.field_s.field_v = Math.min(lj.field_q, RichTextLayout.field_s.field_v + 8);
+              RichTextLayout.field_s.field_v = Math.min(WeightedCacheEntry.field_q, RichTextLayout.field_s.field_v + 8);
             }
           }
           if (eh.field_g > 0 &&
@@ -683,9 +683,9 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if ((TickCounterAndSoundEffects.field_c & 7) == 0) {
             if (FullscreenStatusDialog.field_db > 0) {
               if (null != ec.field_b) {
-                ec.field_b.setScaledVolume(uh.field_i * FullscreenStatusDialog.field_db / 400);
+                ec.field_b.setScaledVolume(EncodedNameCredentials.field_i * FullscreenStatusDialog.field_db / 400);
               } else {
-                ec.field_b = RawPcmStream.createForPlaybackRate(NetworkArchiveRequest.field_A[5], 100, uh.field_i * FullscreenStatusDialog.field_db / 400);
+                ec.field_b = RawPcmStream.createForPlaybackRate(NetworkArchiveRequest.field_A[5], 100, EncodedNameCredentials.field_i * FullscreenStatusDialog.field_db / 400);
                 ec.field_b.setLoopCount(-1);
                 eh.field_c.addChildStream(ec.field_b);
               }
@@ -697,11 +697,11 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             }
             if (mg.field_c > 0) {
               if (null == q.field_i) {
-                q.field_i = RawPcmStream.createForPlaybackRate(fg.field_b[25], 100, uh.field_i * mg.field_c / 400);
+                q.field_i = RawPcmStream.createForPlaybackRate(fg.field_b[25], 100, EncodedNameCredentials.field_i * mg.field_c / 400);
                 q.field_i.setLoopCount(-1);
                 eh.field_c.addChildStream(q.field_i);
               } else {
-                q.field_i.setScaledVolume(uh.field_i * mg.field_c / 400);
+                q.field_i.setScaledVolume(EncodedNameCredentials.field_i * mg.field_c / 400);
               }
             } else {
               if (null != q.field_i) {
@@ -716,11 +716,11 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                 eh.field_c.addChildStream(MembershipExpansionPanel.field_l);
               } else {
                 var14Lifetime2 = MembershipExpansionPanel.field_l.getScaledTargetVolume();
-                if (var14Lifetime2 < 2 * uh.field_i) {
+                if (var14Lifetime2 < 2 * EncodedNameCredentials.field_i) {
                   MembershipExpansionPanel.field_l.setScaledVolume(var14Lifetime2 + 20);
                 } else {
-                  if (2 * uh.field_i < var14Lifetime2) {
-                    MembershipExpansionPanel.field_l.setScaledVolume(uh.field_i * 2);
+                  if (2 * EncodedNameCredentials.field_i < var14Lifetime2) {
+                    MembershipExpansionPanel.field_l.setScaledVolume(EncodedNameCredentials.field_i * 2);
                   }
                 }
               }
@@ -842,7 +842,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, int param1, oj param2, int param3, int param4) {
+    final static void a(int param0, int param1, WorldEntity param2, int param3, int param4) {
         int var5_int = 0;
         int dupTemp$0 = 0;
         int dupTemp$1 = 0;
@@ -870,7 +870,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         int var13 = 0;
         int var14 = 0;
         int var15 = 0;
-        oj var16 = null;
+        WorldEntity var16 = null;
         int var6Lifetime1;
         int var6Lifetime2;
         int var6Lifetime3;
@@ -883,7 +883,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (param2.field_t > 0 &&
             !MusicPatchPcmStream.field_l) {
             param2.field_l.a(param2.field_t, param2.field_K, param2.field_j, false, AccountSessionSnapshot.field_a);
-            param2.b((byte) 117);
+            param2.normalizeSubtilePosition((byte) 117);
             param2.field_t = param2.field_t - 1;
           }
           if (ClientLookupTables.field_h == null &&
@@ -918,7 +918,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               VerticalScrollbar.field_Pb = 0.0;
               var6Lifetime4 = 1;
             } else {
-              if (qh.field_m[la.field_g]) {
+              if (qh.field_m[TextIdentifierCredentials.field_g]) {
                 VerticalScrollbar.field_Pb = (double)(int)param2.field_c;
                 if (qh.field_m[aa.field_a]) {
                   VerticalScrollbar.field_Pb = VerticalScrollbar.field_Pb + 32.0;
@@ -1005,11 +1005,11 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               } else {
                 param2.field_l.field_a = param2.field_l.field_a - 0.1;
               }
-              param2.b((byte) 117);
+              param2.normalizeSubtilePosition((byte) 117);
               if (HostileSpawn.field_F &&
                 0 == param2.field_p &&
                 WeightedObjectCache.field_b == 15) {
-                eh.field_c.playSample(fg.field_b[22], 100, uh.field_i);
+                eh.field_c.playSample(fg.field_b[22], 100, EncodedNameCredentials.field_i);
               }
             }
             var7_int = je.field_a[1];
@@ -1185,12 +1185,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             if (LabeledWidgetContainer.field_H != 0) {
               if (cg.field_b == 3 &&
                 param2.field_p == 0) {
-                eh.field_c.playSample(TickCounterAndSoundEffects.field_a[11], 100, uh.field_i);
+                eh.field_c.playSample(TickCounterAndSoundEffects.field_a[11], 100, EncodedNameCredentials.field_i);
               } else {
                 if (cg.field_b == 15 &&
                   param2.field_p == 1 &&
                   uj.field_l == 1) {
-                  eh.field_c.playSample(TickCounterAndSoundEffects.field_a[12], 100, uh.field_i);
+                  eh.field_c.playSample(TickCounterAndSoundEffects.field_a[12], 100, EncodedNameCredentials.field_i);
                 }
               }
             }
@@ -1356,13 +1356,13 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (null != rc.field_c &&
             var6Lifetime3 != 3) {
             CheckboxWidgetRenderer.queuePendingSoundSample((byte) 119);
-            eh.field_c.playSample(TextInputField.field_V[36], 100, uh.field_i);
+            eh.field_c.playSample(TextInputField.field_V[36], 100, EncodedNameCredentials.field_i);
           }
           if (CursorNodeHashTable.field_e >= 0 &&
             var6Lifetime3 != 1) {
-            eh.field_c.playSample(TextInputField.field_V[5 + CursorNodeHashTable.field_e], 100, uh.field_i);
+            eh.field_c.playSample(TextInputField.field_V[5 + CursorNodeHashTable.field_e], 100, EncodedNameCredentials.field_i);
             if (UiWidget.field_k > 4) {
-              eh.field_c.playSample(TextInputField.field_V[(int)(2.0 * Math.random()) + 10], 100, uh.field_i);
+              eh.field_c.playSample(TextInputField.field_V[(int)(2.0 * Math.random()) + 10], 100, EncodedNameCredentials.field_i);
             }
             UiWidget.field_k = 0;
             CursorNodeHashTable.field_e = -1;

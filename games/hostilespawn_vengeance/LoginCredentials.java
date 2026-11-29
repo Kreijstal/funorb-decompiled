@@ -1,19 +1,19 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class ca {
+abstract class LoginCredentials {
     static int field_a;
     static RgbSprite field_b;
     static int field_c;
     static int field_d;
 
-    public static void a(int param0) {
+    public static void clearSharedSprite(int param0) {
         if (param0 == 1) {
           field_b = null;
           return;
         }
         ResourceArchive var2 = (ResourceArchive) null;
-        ca.areStartupUiAssetsReady((ResourceArchive) null, (ResourceArchive) null, (ResourceArchive) null, 106);
+        LoginCredentials.areStartupUiAssetsReady((ResourceArchive) null, (ResourceArchive) null, (ResourceArchive) null, 106);
         field_b = null;
     }
 
@@ -35,7 +35,7 @@ abstract class ca {
             return false;
           }
           if (param3 != 0) {
-            ca.a(-34);
+            LoginCredentials.clearSharedSprite(-34);
           }
           if (param1.ensureIndexLoaded(-15879) &&
             param1.tryLoadGroupByName(-8088, "commonui")) {
@@ -83,7 +83,7 @@ abstract class ca {
           HostileSpawn.field_F = 1 == param1 ? true : false;
           return;
         }
-        ca.a(-0.43438423387122027, 123, -0.7999001328488745, true, -39);
+        LoginCredentials.a(-0.43438423387122027, 123, -0.7999001328488745, true, -39);
         WeightedObjectCache.field_b = 0;
         MidiNoteMask.field_i = param2;
         ClientLookupTables.field_d = WeightedObjectCache.field_i;
@@ -93,9 +93,9 @@ abstract class ca {
         HostileSpawn.field_F = 1 == param1 ? true : false;
     }
 
-    abstract void a(PacketBuffer param0, int param1);
+    abstract void writeCredentials(PacketBuffer param0, int param1);
 
-    abstract bl a(boolean param0);
+    abstract bl getCredentialKind(boolean param0);
 
     static {
         field_c = 0;

@@ -45,10 +45,10 @@ final class ki {
               param3 = new java.awt.Color(140, 17, 17);
             }
             try {
-              if (null == he.field_y) {
-                he.field_y = GameAppletShell.field_h.createImage(304, 34);
+              if (null == MissionMusicFader.field_y) {
+                MissionMusicFader.field_y = GameAppletShell.field_h.createImage(304, 34);
               }
-              var10 = he.field_y.getGraphics();
+              var10 = MissionMusicFader.field_y.getGraphics();
               var10.setColor(param3);
               var10.drawRect(0, 0, 303, 33);
               var10.fillRect(2, 2, 3 * param1, 30);
@@ -58,7 +58,7 @@ final class ki {
               var10.setFont(vh.field_d);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param2, (-(6 * param2.length()) + 304) / 2, 22);
-              var9.drawImage(he.field_y, -152 + ByteArrayPoolSupport.field_h / 2, SpriteGeometry.field_s / 2 - 18, (java.awt.image.ImageObserver) null);
+              var9.drawImage(MissionMusicFader.field_y, -152 + ByteArrayPoolSupport.field_h / 2, SpriteGeometry.field_s / 2 - 18, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6_ref_Exception = (Exception) (Object) decompiledCaughtException;

@@ -49,7 +49,7 @@ final class ti implements WidgetRenderer {
         if (param2 >= 42) {
           return;
         }
-        if (hb.a(param2, ArchiveProvider.field_c, false)) {
+        if (StrongReferenceCacheEntry.isPackedBitSet(param2, ArchiveProvider.field_c, false)) {
           return;
         }
         q.field_n = q.field_n + NanoFrameTimer.field_m;

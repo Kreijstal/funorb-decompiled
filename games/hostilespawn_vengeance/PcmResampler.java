@@ -100,7 +100,7 @@ final class PcmResampler {
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
-        oj var8 = null;
+        WorldEntity var8 = null;
         int var9 = 0;
         int var10 = 0;
         int var11 = 0;
@@ -268,7 +268,7 @@ final class PcmResampler {
                                               for (var11Lifetime1 = pc.field_c; var11Lifetime1 >= 1; var11Lifetime1--) {
                                                 var12Lifetime1 = (int)(24.0 * ((double)PacketBuffer.field_p[var11Lifetime1].field_j.field_e + PacketBuffer.field_p[var11Lifetime1].field_l.field_f)) - var5;
                                                 var13Lifetime1 = -var6 + (int)(24.0 * (PacketBuffer.field_p[var11Lifetime1].field_l.field_a + (double)PacketBuffer.field_p[var11Lifetime1].field_j.field_g));
-                                                qg.field_q.a(true, 128, (int)(64.0 + PacketBuffer.field_p[var11Lifetime1].field_c), 24 + var12Lifetime1 - 12, 24 + var13Lifetime1 - 12);
+                                                PositionalAmbientSoundLoop.field_q.a(true, 128, (int)(64.0 + PacketBuffer.field_p[var11Lifetime1].field_c), 24 + var12Lifetime1 - 12, 24 + var13Lifetime1 - 12);
                                               }
                                             }
                                             eg.field_v.a(true, 128, (int)(var8.field_c + 64.0), -12 + (var3 + 24), 12 + var4);
@@ -489,7 +489,7 @@ final class PcmResampler {
         return;
     }
 
-    final static void a(int param0, p param1, int param2, int param3) {
+    final static void a(int param0, WorldObject param1, int param2, int param3) {
         try {
           if (param3 != 25) {
             PcmResampler.a(66, -85);

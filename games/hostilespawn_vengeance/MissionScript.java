@@ -7,7 +7,7 @@ class MissionScript {
     static String field_b;
 
     void updateMission(int param0) {
-        oj var2;
+        WorldEntity var2;
         int var3;
         int var4;
         if (~ha.field_t == param0 &&
@@ -23,7 +23,7 @@ class MissionScript {
         }
     }
 
-    boolean isDoorLocked(oj param0, byte param1) {
+    boolean isDoorLocked(WorldEntity param0, byte param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -76,7 +76,7 @@ class MissionScript {
         return -1;
     }
 
-    boolean a(byte param0) {
+    boolean suppressSpecialEntityUpdates(byte param0) {
         int var2 = 12 / ((57 - param0) / 47);
         return false;
     }
@@ -86,7 +86,7 @@ class MissionScript {
         return true;
     }
 
-    void onMissionPickupCollected(int param0, p param1) {
+    void onMissionPickupCollected(int param0, WorldObject param1) {
         try {
           int var3_int = -43 / ((36 - param0) / 63);
         } catch (RuntimeException runtimeException) {
@@ -94,7 +94,7 @@ class MissionScript {
         }
     }
 
-    void onSecurityConsoleActivated(int param0, oj param1) {
+    void onSecurityConsoleActivated(int param0, WorldEntity param1) {
         try {
           int var3_int = 77 % ((param0 - 23) / 32);
         } catch (RuntimeException runtimeException) {
@@ -134,10 +134,10 @@ class MissionScript {
         int var2 = 19 / ((-48 - param0) / 38);
     }
 
-    final static void updateDoorState(og param0, int param1, GridPoint param2, oj param3, boolean param4) {
+    final static void updateDoorState(og param0, int param1, GridPoint param2, WorldEntity param3, boolean param4) {
         int stackIn_4_0 = 0;
         int stackIn_11_0 = 0;
-        oj stackIn_63_0 = null;
+        WorldEntity stackIn_63_0 = null;
         int stackIn_64_1 = 0;
         int stackIn_68_0 = 0;
         int stackIn_71_1 = 0;
@@ -160,7 +160,7 @@ class MissionScript {
         int var10 = 0;
         int var11 = 0;
         GridPoint var11_ref_oc = null;
-        oj var12_ref_oj = null;
+        WorldEntity var12_ref_oj = null;
         int var12 = 0;
         int var13 = 0;
         int var14_int = 0;
@@ -256,7 +256,7 @@ class MissionScript {
               var13Lifetime1 <= 1) {
               if ((param3.field_C == 0)) {
                 param3.field_C = 1;
-                eh.field_c.playSample(fg.field_b[24], 100, uh.field_i);
+                eh.field_c.playSample(fg.field_b[24], 100, EncodedNameCredentials.field_i);
               }
               decompiledFrameRemainder1 = false;
             }
@@ -267,7 +267,7 @@ class MissionScript {
               }
             }
           }
-          stackIn_63_0 = (oj) (param3);
+          stackIn_63_0 = (WorldEntity) (param3);
           if (var6 != 0) {
             stackIn_64_1 = 0;
           } else {
@@ -295,7 +295,7 @@ class MissionScript {
               }
               var14 = stackIn_78_0;
               if (var13Lifetime2 > 0) {
-                eh.field_c.playSample(var14, 100, uh.field_i * var13Lifetime2 / 128);
+                eh.field_c.playSample(var14, 100, EncodedNameCredentials.field_i * var13Lifetime2 / 128);
               }
             }
           }
@@ -409,8 +409,8 @@ class MissionScript {
 
     void initializeMission(int param0) {
         if (param0 != 0) {
-          p var3 = (p) null;
-          this.onMissionPickupCollected(-69, (p) null);
+          WorldObject var3 = (WorldObject) null;
+          this.onMissionPickupCollected(-69, (WorldObject) null);
         }
     }
 
@@ -422,8 +422,8 @@ class MissionScript {
         String stackIn_32_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
-        p var5 = null;
-        p var6 = null;
+        WorldObject var5 = null;
+        WorldObject var6 = null;
         var4 = HostileSpawn.field_I ? 1 : 0;
         try {
           if ((VolumeRampingMidiPcmStream.field_Q[6] ||

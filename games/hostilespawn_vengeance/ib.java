@@ -50,7 +50,7 @@ final class ib {
           var5 = stackIn_14_0;
           stackIn_18_0 = (param0 != 0) ? 65534 : 65532;
           var6 = stackIn_18_0;
-          ch.field_h = oa.a(new int[]{var4_int}, 3, var5, DelayedPacket.field_l, ja.field_d, false, var6, var4_int + u.field_e, MidiPcmStream.field_r + qb.field_k);
+          AudioPresetFader.field_h = oa.a(new int[]{var4_int}, 3, var5, DelayedPacket.field_l, ja.field_d, false, var6, var4_int + u.field_e, MidiPcmStream.field_r + qb.field_k);
           AgeValidator.a(false, param0);
           param1 = 0;
           u.field_e = u.field_e - (ja.field_d + MidiPcmStream.field_r);
@@ -1144,7 +1144,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("V2_door_locked", (byte) -119);
                 if (null != var2) {
-                  ch.field_b = PcmResampler.a(122, var2);
+                  AudioPresetFader.field_b = PcmResampler.a(122, var2);
                 }
                 var2 = AccountRegistrationPanel.b("V2_found_key", (byte) -122);
                 if (var2 != null) {
@@ -1300,7 +1300,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("V8_shiptrapped", (byte) -119);
                 if (var2 != null) {
-                  ch.field_f = PcmResampler.a(125, var2);
+                  AudioPresetFader.field_f = PcmResampler.a(125, var2);
                 }
                 var2 = AccountRegistrationPanel.b("oV8_reachshuttle", (byte) -128);
                 if (var2 != null) {
@@ -1348,7 +1348,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("wonderwhatthisisfor", (byte) -125);
                 if (null != var2) {
-                  ch.field_k = PcmResampler.a(122, var2);
+                  AudioPresetFader.field_k = PcmResampler.a(122, var2);
                 }
                 var2 = AccountRegistrationPanel.b("ratingdashfaff", (byte) -125);
                 if (var2 != null) {

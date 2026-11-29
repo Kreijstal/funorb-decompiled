@@ -18,14 +18,14 @@ final class PlanetsideMissionScript extends MissionScript {
         EmailFormatValidator.field_o = null;
         ModalDialogHost.field_D = null;
         if (param0 < -56) {
-          uh.field_j = null;
-          p.field_k = null;
+          EncodedNameCredentials.field_j = null;
+          WorldObject.field_k = null;
           TextInputField.field_U = false;
           return;
         }
         field_e = (int[]) null;
-        uh.field_j = null;
-        p.field_k = null;
+        EncodedNameCredentials.field_j = null;
+        WorldObject.field_k = null;
         TextInputField.field_U = false;
     }
 

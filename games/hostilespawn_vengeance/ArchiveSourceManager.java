@@ -123,13 +123,13 @@ final class ArchiveSourceManager {
         double var14 = 0.0;
         double var16 = 0.0;
         int var18 = 0;
-        p var19 = null;
+        WorldObject var19 = null;
         int var20 = 0;
         int var21 = 0;
         int var22 = 0;
         int var23 = 0;
         int var24 = 0;
-        oj var25 = null;
+        WorldEntity var25 = null;
         int[] var26 = null;
         int[] var28 = null;
         int[] var29 = null;
@@ -187,7 +187,7 @@ final class ArchiveSourceManager {
                         CursorNodeHashTable.a(var29, var3, (byte) -128, var19);
                         break regionExit1;
                       case 1:
-                        var19.a(8573);
+                        var19.normalizeGridCoordinates(8573);
                         var19.field_l.a(2, (byte) 94, var19.field_c);
                         var19.field_e = var19.field_e + 1;
                         if (var19.field_e <= 16) {
@@ -210,7 +210,7 @@ final class ArchiveSourceManager {
                         var19.field_i = -1;
                         break regionExit1;
                       case 21:
-                        var19.a(8573);
+                        var19.normalizeGridCoordinates(8573);
                         var19.field_e = var19.field_e + 1;
                         if (var19.field_e <= 6) {
                           break regionExit1;
@@ -235,7 +235,7 @@ final class ArchiveSourceManager {
                           if (var23 != 5 &&
                             var23 != 24) {
                             if (var23 == 6) {
-                              var19.a(8573);
+                              var19.normalizeGridCoordinates(8573);
                               if (2 != var4[var19.field_j.getClampedTileIndex(-4)]) {
                                 var19.field_l.a(1, (byte) 94, var19.field_c);
                               }
@@ -247,7 +247,7 @@ final class ArchiveSourceManager {
                               if (var23 == 37) {
                                 var19.field_l.field_f = var19.field_l.field_f - Math.sin(3.141592653589793 * var19.field_c / 128.0) * 0.05;
                                 var19.field_l.field_a = var19.field_l.field_a - 0.05 * Math.cos(3.141592653589793 * var19.field_c / 128.0);
-                                var19.a(8573);
+                                var19.normalizeGridCoordinates(8573);
                                 if (2 > var4[var19.field_j.getClampedTileIndex(-4)]) {
                                   var19.field_l.a(1, (byte) 94, var19.field_c);
                                 }
@@ -262,7 +262,7 @@ final class ArchiveSourceManager {
                                     if (var4[var19.field_j.getClampedTileIndex(-4)] != 2) {
                                       var19.field_l.a(var19.field_h, (byte) 94, var19.field_c);
                                     }
-                                    var19.a(8573);
+                                    var19.normalizeGridCoordinates(8573);
                                     var19.field_e = var19.field_e + 1;
                                     if (!(32 >= var19.field_e)) {
                                       var19.field_i = -1;
@@ -287,7 +287,7 @@ final class ArchiveSourceManager {
                                             ml.a((byte) -128, var14, var16, var19, var29, var25, var3);
                                             break regionExit1;
                                           case 14:
-                                            he.a(var19, var25, (byte) 110, var16, var14);
+                                            MissionMusicFader.a(var19, var25, (byte) 110, var16, var14);
                                             break regionExit1;
                                           case 15:
                                             FrameTimer.a(var14, var19, (byte) 29, var29, var3, var16);
@@ -322,7 +322,7 @@ final class ArchiveSourceManager {
                                               }
                                               break regionExit1;
                                             }
-                                            lj.a(var29, var3, 0, var19);
+                                            WeightedCacheEntry.a(var29, var3, 0, var19);
                                             break regionExit1;
                                         }
                                       }

@@ -11,12 +11,12 @@ final class LockdownMissionScript extends MissionScript {
     static RgbSprite[][] field_i;
     private MissionTextPrompt[] field_g;
     private MissionTextPrompt field_j;
-    private oj[] field_m;
+    private WorldEntity[] field_m;
 
     final String getMissionBriefingText(boolean param0) {
         if (param0) {
-          oj var3 = (oj) null;
-          this.isDoorLocked((oj) null, (byte) 32);
+          WorldEntity var3 = (WorldEntity) null;
+          this.isDoorLocked((WorldEntity) null, (byte) 32);
         }
         if (ha.field_t == 10) {
           return ac.field_f;
@@ -24,7 +24,7 @@ final class LockdownMissionScript extends MissionScript {
         return aa.field_c;
     }
 
-    final static void a(p param0, int param1, int[] param2, boolean param3) {
+    final static void a(WorldObject param0, int param1, int[] param2, boolean param3) {
         int fieldTemp$0 = 0;
         int dupTemp$1 = 0;
         int stackIn_10_0 = 0;
@@ -58,7 +58,7 @@ final class LockdownMissionScript extends MissionScript {
         double var33 = 0.0;
         int var35 = 0;
         int var36_int = 0;
-        p var36 = null;
+        WorldObject var36 = null;
         int var37 = 0;
         double var38 = 0.0;
         double var40 = 0.0;
@@ -72,15 +72,15 @@ final class LockdownMissionScript extends MissionScript {
         int var52 = 0;
         int var53 = 0;
         int[] var54 = null;
-        oj var55 = null;
-        oj var56 = null;
-        p var57 = null;
+        WorldEntity var55 = null;
+        WorldEntity var56 = null;
+        WorldObject var57 = null;
         int var35Lifetime1;
         var53 = HostileSpawn.field_I ? 1 : 0;
         try {
           if (param3) {
             var54 = (int[]) null;
-            LockdownMissionScript.a((p) null, -67, (int[]) null, true);
+            LockdownMissionScript.a((WorldObject) null, -67, (int[]) null, true);
           }
           var6 = param0.field_i;
           var7 = param0.field_c;
@@ -99,7 +99,7 @@ final class LockdownMissionScript extends MissionScript {
             while (true) {
               var14++;
               param0.field_l.a(2, (byte) 94, param0.field_c);
-              param0.a(8573);
+              param0.normalizeGridCoordinates(8573);
               if (param2[param0.field_j.getClampedTileIndex(-4)] == 2) {
                 var13 = 1;
                 param0.field_e = 1;
@@ -216,81 +216,81 @@ final class LockdownMissionScript extends MissionScript {
                 }
               }
               if (var20 == null) {
-                var55 = (oj) null;
-                LabeledWidgetContainer.a((oj) null, -29966);
+                var55 = (WorldEntity) null;
+                LabeledWidgetContainer.a((WorldEntity) null, -29966);
                 break;
               }
-              stackIn_81_0 = (((oj) (var20)).field_I <= 0) ? 0 : 1;
+              stackIn_81_0 = (((WorldEntity) (var20)).field_I <= 0) ? 0 : 1;
               var35Lifetime1 = stackIn_81_0;
-              if (((oj) (var20)).a(var6, -125)) {
-                if (((oj) (var20)).field_i != 5 &&
-                  ((oj) (var20)).field_i != 22) {
+              if (((WorldEntity) (var20)).a(var6, -125)) {
+                if (((WorldEntity) (var20)).field_i != 5 &&
+                  ((WorldEntity) (var20)).field_i != 22) {
                   var36_int = var6;
                   if (18 == var36_int) {
-                    ((oj) (var20)).field_K = var7;
-                    ((oj) (var20)).field_I = ((oj) (var20)).field_I - 4;
-                    ((oj) (var20)).field_t = 5;
+                    ((WorldEntity) (var20)).field_K = var7;
+                    ((WorldEntity) (var20)).field_I = ((WorldEntity) (var20)).field_I - 4;
+                    ((WorldEntity) (var20)).field_t = 5;
                   } else {
                     if (var36_int != 23) {
                       if (var36_int != 20) {
-                        ((oj) (var20)).field_I = ((oj) (var20)).field_I - 1;
+                        ((WorldEntity) (var20)).field_I = ((WorldEntity) (var20)).field_I - 1;
                       } else {
-                        ((oj) (var20)).field_I = ((oj) (var20)).field_I - 2;
+                        ((WorldEntity) (var20)).field_I = ((WorldEntity) (var20)).field_I - 2;
                       }
                     } else {
-                      ((oj) (var20)).field_I = ((oj) (var20)).field_I - 8;
+                      ((WorldEntity) (var20)).field_I = ((WorldEntity) (var20)).field_I - 8;
                       u.a(17, param0.field_j, true, 16, param0.field_l, 4);
                     }
                   }
-                  if (((oj) (var20)).field_b &&
-                    ((oj) (var20)).field_I > 0) {
+                  if (((WorldEntity) (var20)).field_b &&
+                    ((WorldEntity) (var20)).field_I > 0) {
                     StartupAudioAndSamplePlayback.playSoundEffect(8, jc.field_c, 1, true);
                   }
                 }
-                if (((oj) (var20)).field_b) {
+                if (((WorldEntity) (var20)).field_b) {
                   fieldTemp$0 = ib.field_c;
                   ib.field_c = ib.field_c + 1;
                   var57 = AlphaWidgetContainer.field_F[fieldTemp$0];
                   var36 = var57;
                   var36.field_i = 36;
-                  var57.field_j.copyCoordinatesFrom((byte) 46, ((oj) (var20)).field_j);
-                  var57.field_l.a(((oj) (var20)).field_l, -28860);
+                  var57.field_j.copyCoordinatesFrom((byte) 46, ((WorldEntity) (var20)).field_j);
+                  var57.field_l.a(((WorldEntity) (var20)).field_l, -28860);
                   var57.field_l.field_a = var57.field_l.field_a - 0.5;
                   var57.field_l.field_f = var57.field_l.field_f - 0.5;
                   var36.field_c = var7;
-                  if (((oj) (var20)).field_i == 4 ||
-                    ((oj) (var20)).field_i == 24) {
+                  if (((WorldEntity) (var20)).field_i == 4 ||
+                    ((WorldEntity) (var20)).field_i == 24) {
                     var57.field_l.field_a = var57.field_l.field_a + 1.0;
                     var57.field_l.field_f = var57.field_l.field_f + 1.0;
                   }
                   var57.field_l.a(15, (byte) 94, var7);
-                  var57.a(8573);
+                  var57.normalizeGridCoordinates(8573);
                   var36.field_e = 8;
                 }
               }
-              ((oj) (var20)).field_F = 255;
+              ((WorldEntity) (var20)).field_F = 255;
               param0.field_e = 1;
-              if (0 > ((oj) (var20)).field_I) {
-                ((oj) (var20)).field_I = 0;
+              if (0 > ((WorldEntity) (var20)).field_I) {
+                ((WorldEntity) (var20)).field_I = 0;
               }
-              if (null != ((oj) (var20)).field_u) {
+              if (null != ((WorldEntity) (var20)).field_u) {
                 param0.field_l.field_f = var9 - (double)(int)var9;
                 param0.field_l.field_a = var11 - (double)(int)var11;
                 param0.field_j.field_g = (int)var11;
                 param0.field_j.field_e = (int)var9;
                 param0.field_l.b(var21 * 2.0, param0.field_c, 105);
               } else {
-                param0.b((byte) 117);
+                param0.normalizeSubtilePosition((byte) 117);
                 param0.field_c = 255.0 * Math.random();
-                param0.field_j.field_g = ((oj) (var20)).field_j.field_g;
-                param0.field_j.field_e = ((oj) (var20)).field_j.field_e;
-                param0.field_l.field_f = -0.5 + (((oj) (var20)).field_l.field_f + Math.random());
-                param0.field_l.field_a = ((oj) (var20)).field_l.field_a + Math.random() - 0.5;
+                param0.field_j.field_g = ((WorldEntity) (var20)).field_j.field_g;
+                param0.field_j.field_e = ((WorldEntity) (var20)).field_j.field_e;
+                param0.field_l.field_f = -0.5 + (((WorldEntity) (var20)).field_l.field_f + Math.random());
+                param0.field_l.field_a = ((WorldEntity) (var20)).field_l.field_a + Math.random() - 0.5;
               }
-              if (((oj) (var20)).field_I <= 0) {
-                if (((oj) (var20)).field_b &&
+              if (((WorldEntity) (var20)).field_I <= 0) {
+                if (((WorldEntity) (var20)).field_b &&
                   var35Lifetime1 != 0 &&
-                  ((oj) (var20)).field_i != 27) {
+                  ((WorldEntity) (var20)).field_i != 27) {
                   if (var6 == 18) {
                     dupTemp$1 = ValidationStatusWidget.field_U[0] + 1;
                     ValidationStatusWidget.field_U[0] = dupTemp$1;
@@ -303,16 +303,16 @@ final class LockdownMissionScript extends MissionScript {
                 }
                 param0.field_i = 3;
               }
-              LabeledWidgetContainer.a((oj) (var20), -29966);
-              if (((oj) (var20)).field_i != 5 &&
-                !((oj) (var20)).b(6) &&
-                ((oj) (var20)).field_i != 22) {
+              LabeledWidgetContainer.a((WorldEntity) (var20), -29966);
+              if (((WorldEntity) (var20)).field_i != 5 &&
+                !((WorldEntity) (var20)).b(6) &&
+                ((WorldEntity) (var20)).field_i != 22) {
                 break;
               }
               if (uj.field_l != 1) {
                 break;
               }
-              eh.field_c.playSample(NetworkArchiveRequest.field_A[11], 100, uh.field_i);
+              eh.field_c.playSample(NetworkArchiveRequest.field_A[11], 100, EncodedNameCredentials.field_i);
               break;
             }
           }
@@ -343,7 +343,7 @@ final class LockdownMissionScript extends MissionScript {
         }
     }
 
-    final void onMissionPickupCollected(int param0, p param1) {
+    final void onMissionPickupCollected(int param0, WorldObject param1) {
         int var4 = 0;
         int var3_int = 0;
         int var5 = 0;
@@ -424,7 +424,7 @@ final class LockdownMissionScript extends MissionScript {
         var9[2] = new GridPoint(AccountSessionSnapshot.field_a.field_v[8], AccountSessionSnapshot.field_a.field_v[9]);
         var9[3] = new GridPoint(AccountSessionSnapshot.field_a.field_v[16], AccountSessionSnapshot.field_a.field_v[17]);
         var9[4] = new GridPoint(AccountSessionSnapshot.field_a.field_v[18], AccountSessionSnapshot.field_a.field_v[19]);
-        this.field_m = new oj[5];
+        this.field_m = new WorldEntity[5];
         var3 = 0;
         this.field_g = new MissionTextPrompt[this.field_m.length];
         for (var4 = 0; ProxySocketFactory.field_j > var4; var4++) {
@@ -439,7 +439,7 @@ final class LockdownMissionScript extends MissionScript {
               }
               TextHotspotBounds.field_m[var4].field_N = true;
               this.field_m[var3] = TextHotspotBounds.field_m[var4];
-              this.field_g[var3] = new MissionTextPrompt(ch.field_b, 0, 0);
+              this.field_g[var3] = new MissionTextPrompt(AudioPresetFader.field_b, 0, 0);
               var3++;
               break;
             }
@@ -508,11 +508,11 @@ final class LockdownMissionScript extends MissionScript {
         int var5;
         int var6;
         int var7_int;
-        oj var7;
+        WorldEntity var7;
         double var8_double;
         double var10;
         int var12;
-        oj var13;
+        WorldEntity var13;
         int var4Lifetime1;
         int var7_intLifetime1;
         var12 = HostileSpawn.field_I ? 1 : 0;
@@ -553,7 +553,7 @@ final class LockdownMissionScript extends MissionScript {
               } else {
                 stackIn_25_1 = 0;
               }
-              ca.a(stackIn_24_0, stackIn_25_1, var10, true, var7_intLifetime1);
+              LoginCredentials.a(stackIn_24_0, stackIn_25_1, var10, true, var7_intLifetime1);
               SocketArchiveNetworkClient.field_y[var6].field_e = -1;
             }
             if (!MedicalMissionScript.field_h) {
@@ -727,7 +727,7 @@ final class LockdownMissionScript extends MissionScript {
         }
     }
 
-    final boolean isDoorLocked(oj param0, byte param1) {
+    final boolean isDoorLocked(WorldEntity param0, byte param1) {
         RuntimeException var3 = null;
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_9_0 = null;

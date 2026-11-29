@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class p {
+class WorldObject {
     GridPoint field_j;
     static String[] field_g;
     static java.applet.Applet field_a;
@@ -17,7 +17,7 @@ class p {
     int field_e;
     boolean field_n;
 
-    final void a(int param0) {
+    final void normalizeGridCoordinates(int param0) {
         if (param0 != 8573) {
           return;
         }
@@ -82,7 +82,7 @@ class p {
           } else {
             var4 = this.field_l.a(this.field_c, this.field_j, param0, param2, (byte) -71);
           }
-          this.b((byte) 117);
+          this.normalizeSubtilePosition((byte) 117);
           stackIn_7_0 = var4;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -119,7 +119,7 @@ class p {
         }
     }
 
-    final boolean a(double param0, double param1, int param2) {
+    final boolean isWithinPickupReach(double param0, double param1, int param2) {
         if (param2 != 29821) {
           return true;
         }
@@ -140,7 +140,7 @@ class p {
         return false;
     }
 
-    final void b(byte param0) {
+    final void normalizeSubtilePosition(byte param0) {
         if (this.field_l.field_f < 0.0) {
           this.field_j.field_e = this.field_j.field_e - 1;
           this.field_l.field_f = this.field_l.field_f + 1.0;
@@ -175,7 +175,7 @@ class p {
         }
     }
 
-    void a(int param0, double param1, int param2) {
+    void turnTowardHeading(int param0, double param1, int param2) {
         double var5;
         int var7;
         var7 = HostileSpawn.field_I ? 1 : 0;
@@ -343,7 +343,7 @@ class p {
         return 0;
     }
 
-    p() {
+    WorldObject() {
         this.field_j = new GridPoint();
         this.field_l = new og();
         this.field_h = 0;

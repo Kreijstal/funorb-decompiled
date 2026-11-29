@@ -11,7 +11,7 @@ final class oa {
     static je field_k;
     static int field_f;
     static RgbSprite field_i;
-    static p field_d;
+    static WorldObject field_d;
     static int field_a;
     static PlatformTask field_l;
     static RgbSprite field_e;
@@ -33,7 +33,7 @@ final class oa {
         }
     }
 
-    final static void a(int param0, int param1, p param2, int param3) {
+    final static void a(int param0, int param1, WorldObject param2, int param3) {
         int var6 = 0;
         int var7 = 0;
         double var12 = 0.0;
@@ -169,7 +169,7 @@ final class oa {
         field_h = "More suggestions";
         field_g = new nd(14, 0, 4, 1);
         field_k = new je();
-        field_d = new p();
+        field_d = new WorldObject();
         field_a = 0;
     }
 }

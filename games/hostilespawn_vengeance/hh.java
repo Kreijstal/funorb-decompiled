@@ -55,7 +55,7 @@ final class hh {
           TextInputField.field_U = true;
           MenuSelectionInput.field_e = param1;
           if (MenuSelectionInput.field_e == 0) {
-            var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 113, lj.field_u, ne.field_p);
+            var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 113, WeightedCacheEntry.field_u, ne.field_p);
             var4 = var3_int + 3;
             FullscreenNoticeType.field_b = new int[var4];
             ByteArrayPoolSupport.field_d = new String[var4];
@@ -74,7 +74,7 @@ final class hh {
             FullscreenNoticeType.field_b[var4 - 1] = 1;
             FullscreenFocusCanvas.field_k[1] = 5;
           } else if (MenuSelectionInput.field_e == 1) {
-            var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 105, lj.field_u, ne.field_p);
+            var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 105, WeightedCacheEntry.field_u, ne.field_p);
             var4 = var3_int + 2;
             ByteArrayPoolSupport.field_d = new String[var4];
             FullscreenNoticeType.field_b = new int[var4];
@@ -92,9 +92,9 @@ final class hh {
           } else if (2 != MenuSelectionInput.field_e) {
             if (MenuSelectionInput.field_e == 3) {
               if (GamePacketDiagnostics.field_b.privilegedTasksEnabled) {
-                var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 98, lj.field_u, kc.field_e);
+                var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 98, WeightedCacheEntry.field_u, kc.field_e);
               } else {
-                var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 50, lj.field_u, he.field_z);
+                var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 50, WeightedCacheEntry.field_u, MissionMusicFader.field_z);
               }
               var4 = var3_int + 2;
               ByteArrayPoolSupport.field_d = new String[var4];
@@ -111,7 +111,7 @@ final class hh {
               FullscreenNoticeType.field_b[-1 + var4] = 0;
               FullscreenFocusCanvas.field_k[0] = 5;
             } else if (4 == MenuSelectionInput.field_e) {
-              var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, param0 ^ 119, lj.field_u, ha.field_y);
+              var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, param0 ^ 119, WeightedCacheEntry.field_u, ha.field_y);
               var4 = 2 + var3_int;
               FullscreenNoticeType.field_b = new int[var4];
               ByteArrayPoolSupport.field_d = new String[var4];
@@ -130,7 +130,7 @@ final class hh {
               if (5 != MenuSelectionInput.field_e) {
                 throw new IllegalArgumentException();
               }
-              var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 62, lj.field_u, InteractiveWidget.field_y);
+              var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 62, WeightedCacheEntry.field_u, InteractiveWidget.field_y);
               var4 = 3 + var3_int;
               ByteArrayPoolSupport.field_d = new String[var4];
               FullscreenNoticeType.field_b = new int[var4];
@@ -150,7 +150,7 @@ final class hh {
               FullscreenFocusCanvas.field_k[1] = 5;
             }
           } else {
-            var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 53, lj.field_u, vg.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 + 108, ImageProducerRasterBuffer.field_l));
+            var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 53, WeightedCacheEntry.field_u, vg.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 + 108, ImageProducerRasterBuffer.field_l));
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(GamePacketDiagnostics.field_c[var5])) {
@@ -164,9 +164,9 @@ final class hh {
             }
             EmailFormatValidator.field_o = new String[var4];
             ArrayBlockSupport.copyObjectRange(GamePacketDiagnostics.field_c, 0, EmailFormatValidator.field_o, 0, var4);
-            p.field_k = new String[-1 - var4 + var3_int];
-            ArrayBlockSupport.copyObjectRange(GamePacketDiagnostics.field_c, 1 + var4, p.field_k, 0, -var4 + (var3_int - 1));
-            var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, param0 ^ 102, lj.field_u, vg.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 ^ 70, jc.field_d));
+            WorldObject.field_k = new String[-1 - var4 + var3_int];
+            ArrayBlockSupport.copyObjectRange(GamePacketDiagnostics.field_c, 1 + var4, WorldObject.field_k, 0, -var4 + (var3_int - 1));
+            var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, param0 ^ 102, WeightedCacheEntry.field_u, vg.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 ^ 70, jc.field_d));
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(GamePacketDiagnostics.field_c[var5])) {
@@ -180,18 +180,18 @@ final class hh {
             }
             ModalDialogHost.field_D = new String[var4];
             ArrayBlockSupport.copyObjectRange(GamePacketDiagnostics.field_c, 0, ModalDialogHost.field_D, 0, var4);
-            uh.field_j = new String[var3_int - var4 - 1];
-            ArrayBlockSupport.copyObjectRange(GamePacketDiagnostics.field_c, 1 + var4, uh.field_j, 0, -var4 + var3_int - 1);
+            EncodedNameCredentials.field_j = new String[var3_int - var4 - 1];
+            ArrayBlockSupport.copyObjectRange(GamePacketDiagnostics.field_c, 1 + var4, EncodedNameCredentials.field_j, 0, -var4 + var3_int - 1);
             if (EmailFormatValidator.field_o.length >= ModalDialogHost.field_D.length) {
               stackIn_65_0 = EmailFormatValidator.field_o.length;
             } else {
               stackIn_65_0 = ModalDialogHost.field_D.length;
             }
             var5 = stackIn_65_0;
-            if (p.field_k.length < uh.field_j.length) {
-              stackIn_68_0 = uh.field_j.length;
+            if (WorldObject.field_k.length < EncodedNameCredentials.field_j.length) {
+              stackIn_68_0 = EncodedNameCredentials.field_j.length;
             } else {
-              stackIn_68_0 = p.field_k.length;
+              stackIn_68_0 = WorldObject.field_k.length;
             }
             var6 = stackIn_68_0;
             var7 = var6 + (var5 + 7);
@@ -226,10 +226,10 @@ final class hh {
             for (var8Lifetime3 = 0; var8Lifetime3 < var6; var8Lifetime3++) {
               stackIn_81_0 = ByteArrayPoolSupport.field_d;
               stackIn_81_1 = var8Lifetime3 + 7 + var5;
-              if (uh.field_j.length <= var8Lifetime3) {
+              if (EncodedNameCredentials.field_j.length <= var8Lifetime3) {
                 stackIn_82_2 = "";
               } else {
-                stackIn_82_2 = uh.field_j[var8Lifetime3];
+                stackIn_82_2 = EncodedNameCredentials.field_j[var8Lifetime3];
               }
               stackIn_81_0[stackIn_81_1] = stackIn_82_2;
             }
@@ -255,7 +255,7 @@ final class hh {
                 var3_intLifetime1 = var7Lifetime1;
               }
             }
-            var4_ref_String__Lifetime1 = p.field_k;
+            var4_ref_String__Lifetime1 = WorldObject.field_k;
             for (var5Lifetime2Lifetime1 = 0; var4_ref_String__Lifetime1.length > var5Lifetime2Lifetime1; var5Lifetime2Lifetime1++) {
               var12 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
               var7Lifetime1Lifetime1 = ResizableModalDialog.a(115, false, var12);
@@ -279,7 +279,7 @@ final class hh {
           if (param0 != 5) {
             hh.clearStaticReferences(36);
           }
-          s.field_g = -(ArchiveIndex.field_m >> 1) + qg.field_l;
+          s.field_g = -(ArchiveIndex.field_m >> 1) + PositionalAmbientSoundLoop.field_l;
           q.field_e = new int[ByteArrayPoolSupport.field_d.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = s.field_g;
@@ -334,10 +334,10 @@ final class hh {
         }
     }
 
-    final static void a(boolean param0, p param1, int[] param2) {
+    final static void a(boolean param0, WorldObject param1, int[] param2) {
         int var8_int = 0;
         int stackIn_30_0 = 0;
-        p stackIn_101_0 = null;
+        WorldObject stackIn_101_0 = null;
         boolean stackIn_102_1 = false;
         RuntimeException stackIn_115_0 = null;
         StringBuilder stackIn_115_1 = null;
@@ -353,7 +353,7 @@ final class hh {
         int var9 = 0;
         int var10 = 0;
         int var11_int = 0;
-        oj var11 = null;
+        WorldEntity var11 = null;
         int var12 = 0;
         int var13 = 0;
         int var14 = 0;
@@ -377,13 +377,13 @@ final class hh {
           for (var8_int = 0; var8_int < 10; var8_int++) {
             regionExit1: {
               param1.field_l.b(var5, param1.field_c, 127);
-              param1.a(8573);
+              param1.normalizeGridCoordinates(8573);
               var9 = param1.field_j.getClampedTileIndex(-4);
               if (var7 != var9 && (2 == param2[var9] ||
                 param2[var9] == 4 ||
                 param2[var9] == 3)) {
                 param1.field_l.b(-var5, param1.field_c, 114);
-                param1.a(8573);
+                param1.normalizeGridCoordinates(8573);
                 var10 = 0;
                 var11_int = 0;
                 if (64.0 <= param1.field_c &&
@@ -512,7 +512,7 @@ final class hh {
           param1.field_e = param1.field_e + 1;
           if (var8 > 64.0 &&
             var8 < 192.0) {
-            stackIn_101_0 = (p) (param1);
+            stackIn_101_0 = (WorldObject) (param1);
             stackIn_102_1 = !(param1.field_f);
             stackIn_101_0.field_f = stackIn_102_1;
           }
@@ -534,7 +534,7 @@ final class hh {
               if (!ArchiveNetworkClient.d((byte) 116)) {
                 return;
               }
-              eh.field_c.playSample(TickCounterAndSoundEffects.field_a[0], 50, uh.field_i);
+              eh.field_c.playSample(TickCounterAndSoundEffects.field_a[0], 50, EncodedNameCredentials.field_i);
             }
           }
           return;

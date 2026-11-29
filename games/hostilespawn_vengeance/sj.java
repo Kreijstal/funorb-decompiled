@@ -158,7 +158,7 @@ final class sj {
           stackIn_11_0.field_w = stackIn_12_1;
           ha.field_w.field_r = 128;
           ha.field_w.field_l = true;
-          RichTextLayout.field_s.a(256);
+          RichTextLayout.field_s.resetFade(256);
           for (var3 = 0; var3 < 16; var3++) {
             RichTextLayout.field_s.field_n.setChannelVolumeScale(0, var3, (byte) -95);
           }
@@ -170,7 +170,7 @@ final class sj {
         }
     }
 
-    final static void a(int[] param0, oj param1, int param2, int param3, int param4) {
+    final static void a(int[] param0, WorldEntity param1, int param2, int param3, int param4) {
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;

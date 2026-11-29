@@ -29,7 +29,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           if (param1 <= 112) {
             DialogMessagePane.createAccountSuccessResult(true, true);
           }
-          stackIn_6_0 = he.c(-123);
+          stackIn_6_0 = MissionMusicFader.createDecodedIndexedSprites(-123);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -153,8 +153,8 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
 
     final static void b(int param0, byte param1) {
         PackedByteArrayReader.field_b = param0;
-        if (uh.field_l != null) {
-          uh.field_l.setMasterVolume((byte) -93, param0);
+        if (EncodedNameCredentials.field_l != null) {
+          EncodedNameCredentials.field_l.setMasterVolume((byte) -93, param0);
         }
         if (param1 < -80) {
           if (null != ha.field_w) {

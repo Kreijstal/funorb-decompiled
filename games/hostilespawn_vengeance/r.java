@@ -20,7 +20,7 @@ final class r {
         }
     }
 
-    final static void a(int param0, int param1, p param2, int param3, oj param4) {
+    final static void a(int param0, int param1, WorldObject param2, int param3, WorldEntity param4) {
         int stackIn_24_0 = 0;
         int stackIn_27_0 = 0;
         RuntimeException stackIn_53_0 = null;
@@ -126,7 +126,7 @@ final class r {
           if (0 >= var5_int) {
             return;
           }
-          param2.a(param3 + 230, param2.field_c + (Math.random() - 0.5) * (double)var5_int, 50);
+          param2.turnTowardHeading(param3 + 230, param2.field_c + (Math.random() - 0.5) * (double)var5_int, 50);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

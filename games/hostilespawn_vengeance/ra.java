@@ -30,7 +30,7 @@ final class ra implements WidgetRenderer {
         field_b = null;
     }
 
-    final static void a(int param0, int[] param1, int param2, oj param3, int[] param4) {
+    final static void a(int param0, int[] param1, int param2, WorldEntity param3, int[] param4) {
         RuntimeException var5 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;

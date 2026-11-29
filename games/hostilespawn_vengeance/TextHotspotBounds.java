@@ -4,7 +4,7 @@
 final class TextHotspotBounds extends IntrusiveNode {
     static int field_q;
     int field_o;
-    static oj[] field_m;
+    static WorldEntity[] field_m;
     static String field_h;
     int field_i;
     int field_r;
@@ -78,7 +78,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         String stackIn_58_2 = null;
         int statePc = 0;
         Throwable caughtException = null;
-        oj[] var2 = null;
+        WorldEntity[] var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
         int var4 = 0;
@@ -90,7 +90,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         int var10 = 0;
         int var11 = 0;
         int var13 = 0;
-        oj[] var14 = null;
+        WorldEntity[] var14 = null;
         scanLoop1: while (true) {
             switch (statePc) {
                 case 0: {
@@ -105,7 +105,7 @@ final class TextHotspotBounds extends IntrusiveNode {
                         rc.field_e = 0;
                         DualLinkNode.field_o = 0;
                         ProxySocketFactory.field_j = 1;
-                        var14 = new oj[32];
+                        var14 = new WorldEntity[32];
                         var2 = var14;
                         var3 = 0;
                         var4 = param0.field_d;
@@ -239,7 +239,7 @@ final class TextHotspotBounds extends IntrusiveNode {
                         } else {
                             /* Inlined CFG state: 10. */
                             {
-                                field_m[ProxySocketFactory.field_j] = new oj(var6, 20, rl.field_c);
+                                field_m[ProxySocketFactory.field_j] = new WorldEntity(var6, 20, rl.field_c);
                                 dupTemp$0 = field_m[ProxySocketFactory.field_j].field_j;
                                 dupTemp$0.field_g = dupTemp$0.field_g + 1;
                                 dupTemp$1 = field_m[ProxySocketFactory.field_j].field_l;

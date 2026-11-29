@@ -36,7 +36,7 @@ final class cg {
               if (13 == InfestStationMissionScript.field_e &&
                 0 == ClientLookupTables.field_h.field_p) {
                 if (1 == uj.field_l) {
-                  eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, uh.field_i);
+                  eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
                 }
                 ClientLookupTables.field_h.d((byte) -100);
                 continue;
@@ -45,13 +45,13 @@ final class cg {
                 7 != ClientLookupTables.field_h.field_d) {
                 if (InfestStationMissionScript.field_e == 98) {
                   if (uj.field_l == 1) {
-                    eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, uh.field_i);
+                    eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
                   }
                   ClientLookupTables.field_h.i((byte) -104);
                 }
                 if (InfestStationMissionScript.field_e == 99) {
                   if (1 == uj.field_l) {
-                    eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, uh.field_i);
+                    eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
                   }
                   ClientLookupTables.field_h.c((byte) 124);
                 }
@@ -59,15 +59,15 @@ final class cg {
                   if (1 == uj.field_l) {
                     var1_int = 1;
                     if (ClientLookupTables.field_h.field_f == 12 &&
-                      uh.field_i <= 0) {
+                      EncodedNameCredentials.field_i <= 0) {
                       var1_int = 0;
                     }
                     if (ClientLookupTables.field_h.field_f == 13 &&
-                      qg.field_p <= 0) {
+                      PositionalAmbientSoundLoop.field_p <= 0) {
                       var1_int = 0;
                     }
                     if (var1_int != 0) {
-                      eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, uh.field_i);
+                      eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
                     }
                   }
                   ClientLookupTables.field_h.k(-109);
@@ -83,15 +83,15 @@ final class cg {
                   if (uj.field_l == 1) {
                     var1_intLifetime3 = 1;
                     if (12 == ClientLookupTables.field_h.field_f &&
-                      uh.field_i >= 64) {
+                      EncodedNameCredentials.field_i >= 64) {
                       var1_intLifetime3 = 0;
                     }
                     if (13 == ClientLookupTables.field_h.field_f &&
-                      qg.field_p >= 256) {
+                      PositionalAmbientSoundLoop.field_p >= 256) {
                       var1_intLifetime3 = 0;
                     }
                     if (var1_intLifetime3 != 0) {
-                      eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, uh.field_i);
+                      eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
                     }
                   }
                   ClientLookupTables.field_h.b(param0 ^ 27640);
@@ -110,15 +110,15 @@ final class cg {
                 if (uj.field_l == 1) {
                   var1_intLifetime1 = 1;
                   if (ClientLookupTables.field_h.field_f == 12 &&
-                    0 >= uh.field_i) {
+                    0 >= EncodedNameCredentials.field_i) {
                     var1_intLifetime1 = 0;
                   }
                   if (13 == ClientLookupTables.field_h.field_f &&
-                    qg.field_p <= 0) {
+                    PositionalAmbientSoundLoop.field_p <= 0) {
                     var1_intLifetime1 = 0;
                   }
                   if (var1_intLifetime1 != 0) {
-                    eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, uh.field_i);
+                    eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
                   }
                 }
                 ClientLookupTables.field_h.k(param0 ^ 27620);
@@ -127,15 +127,15 @@ final class cg {
                 if (uj.field_l == 1) {
                   var1_intLifetime2 = 1;
                   if (ClientLookupTables.field_h.field_f == 12 &&
-                    uh.field_i >= 64) {
+                    EncodedNameCredentials.field_i >= 64) {
                     var1_intLifetime2 = 0;
                   }
                   if (13 == ClientLookupTables.field_h.field_f &&
-                    256 <= qg.field_p) {
+                    256 <= PositionalAmbientSoundLoop.field_p) {
                     var1_intLifetime2 = 0;
                   }
                   if (var1_intLifetime2 != 0) {
-                    eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, uh.field_i);
+                    eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
                   }
                 }
                 ClientLookupTables.field_h.b(param0 ^ 27552);
@@ -145,7 +145,7 @@ final class cg {
                 continue;
               }
               if (uj.field_l == 1) {
-                eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, uh.field_i);
+                eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
               }
               ClientLookupTables.field_h.f((byte) 90);
             }

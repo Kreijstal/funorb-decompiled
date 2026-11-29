@@ -6,7 +6,7 @@ final class InfestStationMissionScript extends MissionScript {
     private GridPoint[] field_m;
     private boolean[] field_A;
     private MissionTextPrompt field_y;
-    private oj[] field_h;
+    private WorldEntity[] field_h;
     private boolean field_u;
     private MissionTextPrompt field_s;
     private MissionTextPrompt field_i;
@@ -23,9 +23,9 @@ final class InfestStationMissionScript extends MissionScript {
     private boolean field_n;
     private MissionTextPrompt[] field_x;
     private GridPoint[] field_g;
-    private oj field_z;
+    private WorldEntity field_z;
     private boolean field_q;
-    private oj[] field_t;
+    private WorldEntity[] field_t;
     private int field_d;
 
     final void drawMissionPrompts(byte param0) {
@@ -86,8 +86,8 @@ final class InfestStationMissionScript extends MissionScript {
         int var3 = 0;
         Object var4 = null;
         int var5_int = 0;
-        oj[] var5 = null;
-        oj var7 = null;
+        WorldEntity[] var5 = null;
+        WorldEntity var7 = null;
         int var8 = 0;
         int var9 = 0;
         GridPoint var10 = null;
@@ -141,9 +141,9 @@ final class InfestStationMissionScript extends MissionScript {
               if (!this.field_A[var9] &&
                 SocketArchiveNetworkClient.a(var10, (byte) -93, this.field_m[var9]) < 2) {
                 if (1 == var9) {
-                  ca.a((double)this.field_m[var9].field_e + 1.5, 1, 1.0 + (double)this.field_m[var9].field_g, true, 192);
+                  LoginCredentials.a((double)this.field_m[var9].field_e + 1.5, 1, 1.0 + (double)this.field_m[var9].field_g, true, 192);
                 } else {
-                  ca.a(1.5 + (double)this.field_m[var9].field_e, 1, (double)(this.field_m[var9].field_g + 1), true, 192);
+                  LoginCredentials.a(1.5 + (double)this.field_m[var9].field_e, 1, (double)(this.field_m[var9].field_g + 1), true, 192);
                 }
                 this.field_q = true;
               }
@@ -177,8 +177,8 @@ final class InfestStationMissionScript extends MissionScript {
             } else {
               r.field_a = 1;
             }
-            if (AccountSessionSnapshot.field_a.field_g[((oj) (var4)).field_j.getClampedTileIndex(-4)] > 0 &&
-              AccountSessionSnapshot.field_a.field_g[((oj) (var4)).field_j.getClampedTileIndex(-4)] == AccountSessionSnapshot.field_a.field_g[this.field_z.field_j.getClampedTileIndex(-4)]) {
+            if (AccountSessionSnapshot.field_a.field_g[((WorldEntity) (var4)).field_j.getClampedTileIndex(-4)] > 0 &&
+              AccountSessionSnapshot.field_a.field_g[((WorldEntity) (var4)).field_j.getClampedTileIndex(-4)] == AccountSessionSnapshot.field_a.field_g[this.field_z.field_j.getClampedTileIndex(-4)]) {
               if (this.field_z.field_i == 27) {
                 this.field_z.c((byte) 45);
               }
@@ -283,9 +283,9 @@ final class InfestStationMissionScript extends MissionScript {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        oj var5 = null;
+        WorldEntity var5 = null;
         int var5_int = 0;
-        oj var6 = null;
+        WorldEntity var6 = null;
         int var7 = 0;
         int var8 = 0;
         int[] var9 = null;
@@ -434,13 +434,13 @@ final class InfestStationMissionScript extends MissionScript {
     }
 
     public InfestStationMissionScript() {
-        this.field_h = new oj[4];
+        this.field_h = new WorldEntity[4];
         this.field_A = new boolean[3];
         this.field_m = new GridPoint[2];
         this.field_p = new we[2];
         this.field_g = new GridPoint[2];
         this.field_x = new MissionTextPrompt[2];
-        this.field_t = new oj[3];
+        this.field_t = new WorldEntity[3];
         this.field_d = 0;
     }
 

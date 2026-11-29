@@ -8,7 +8,7 @@ final class DirectByteStorage extends ByteStorage {
     static boolean field_k;
     private java.nio.ByteBuffer buffer;
     static int field_o;
-    static lf[] field_g;
+    static AmbientSoundLoop[] field_g;
     static String field_f;
     static String field_m;
     static String field_l;

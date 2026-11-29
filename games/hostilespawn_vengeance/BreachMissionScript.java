@@ -73,7 +73,7 @@ final class BreachMissionScript extends MissionScript {
         int var8;
         GridPoint var9;
         int var11;
-        oj var12;
+        WorldEntity var12;
         int var3Lifetime1;
         int var4Lifetime1;
         var11 = HostileSpawn.field_I ? 1 : 0;
@@ -112,7 +112,7 @@ final class BreachMissionScript extends MissionScript {
                 } else {
                   stackIn_31_1 = 1;
                 }
-                ca.a(stackIn_30_0, stackIn_31_1, (double)this.field_e[var3Lifetime1].field_g + 0.5, true, 0);
+                LoginCredentials.a(stackIn_30_0, stackIn_31_1, (double)this.field_e[var3Lifetime1].field_g + 0.5, true, 0);
                 this.field_e[var3Lifetime1].field_e = -1;
                 this.field_o = true;
                 var6 = this.field_h[var3Lifetime1].getClampedTileIndex(param0 ^ 3);
@@ -138,19 +138,19 @@ final class BreachMissionScript extends MissionScript {
                     var7 = var7 + AccountSessionSnapshot.field_a.field_d;
                   }
                   var9 = new GridPoint(this.field_h[var3Lifetime1]);
-                  TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new oj(var9, 2, rl.field_c);
+                  TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(var9, 2, rl.field_c);
                   var9.field_g = var9.field_g - 1;
                   var9.field_e = var9.field_e - 1;
                   ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
-                  TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new oj(var9, 2, rl.field_c);
+                  TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(var9, 2, rl.field_c);
                   var9.field_e = var9.field_e + 2;
                   ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
                   var9.field_g = var9.field_g - 1;
-                  TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new oj(var9, 2, rl.field_c);
+                  TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(var9, 2, rl.field_c);
                   var9.field_g = var9.field_g + 3;
                   var9.field_e = var9.field_e - 3;
                   ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
-                  TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new oj(var9, 2, rl.field_c);
+                  TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(var9, 2, rl.field_c);
                   ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
                 } else {
                   AccountSessionSnapshot.field_a.field_c[AccountSessionSnapshot.field_a.field_d + var6] = 4;

@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-class uh extends ca {
+class EncodedNameCredentials extends LoginCredentials {
     static String[] field_j;
     private long field_n;
     private String field_e;
@@ -16,7 +16,7 @@ class uh extends ca {
     static int field_i;
     static String field_g;
 
-    bl a(boolean param0) {
+    bl getCredentialKind(boolean param0) {
         if (param0) {
           this.field_e = (String) null;
           return AccountSessionSnapshot.field_l;
@@ -42,7 +42,7 @@ class uh extends ca {
         field_j = null;
     }
 
-    uh(long param0, String param1) {
+    EncodedNameCredentials(long param0, String param1) {
         try {
           this.field_n = param0;
           this.field_e = param1;
@@ -51,7 +51,7 @@ class uh extends ca {
         }
     }
 
-    final void a(PacketBuffer param0, int param1) {
+    final void writeCredentials(PacketBuffer param0, int param1) {
         try {
           if (param1 >= -94) {
             field_g = (String) null;

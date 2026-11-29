@@ -12,13 +12,13 @@ final class nd {
         throw new IllegalStateException();
     }
 
-    final static void a(int param0, oj param1, int param2) {
+    final static void a(int param0, WorldEntity param1, int param2) {
         int var4 = 0;
-        lf[] var3 = null;
-        lf var5 = null;
+        AmbientSoundLoop[] var3 = null;
+        AmbientSoundLoop var5 = null;
         int var6 = 0;
-        oj var7 = null;
-        lf[] var8 = null;
+        WorldEntity var7 = null;
+        AmbientSoundLoop[] var8 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -27,15 +27,15 @@ final class nd {
         var6 = HostileSpawn.field_I ? 1 : 0;
         try {
           if (param2 != 18459) {
-            var7 = (oj) null;
-            nd.a(78, (oj) null, -25);
+            var7 = (WorldEntity) null;
+            nd.a(78, (WorldEntity) null, -25);
           }
           var8 = DirectByteStorage.field_g;
           var3 = var8;
           for (var4 = 0; var4 < var8.length; var4++) {
             var5 = var8[var4];
-            var5.a(param0, 576, param1);
-            var5.b(61);
+            var5.updateTargetVolume(param0, 576, param1);
+            var5.updateLoopPlayback(61);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -15,7 +15,7 @@ final class PendingHighscoreLookup extends IntrusiveNode {
     static int field_n;
     int field_j;
 
-    final static void a(int param0, int param1, p param2, byte param3) {
+    final static void a(int param0, int param1, WorldObject param2, byte param3) {
         try {
           ProgressDialog.field_fb[4].a(true, 128, (int)param2.field_c, param0 + 8, 8 + param1);
           if (param3 != 107) {
@@ -67,7 +67,7 @@ final class PendingHighscoreLookup extends IntrusiveNode {
             if (HostileSpawn.field_B == null) {
               return;
             }
-            stackIn_12_0 = lj.field_t;
+            stackIn_12_0 = WeightedCacheEntry.field_t;
             stackIn_12_1 = 30085;
             stackIn_12_2 = null;
             stackIn_12_3 = null;
@@ -131,7 +131,7 @@ final class PendingHighscoreLookup extends IntrusiveNode {
             return stackIn_4_0;
           }
           if (var2_int > 255) {
-            stackIn_7_0 = hb.field_v;
+            stackIn_7_0 = StrongReferenceCacheEntry.field_v;
             return stackIn_7_0;
           }
           var3 = RichTextWidget.a(param0, -57, '.');
@@ -169,8 +169,8 @@ final class PendingHighscoreLookup extends IntrusiveNode {
 
     public static void c(int param0) {
         if (param0 != 128) {
-          p var2 = (p) null;
-          PendingHighscoreLookup.a(43, 18, (p) null, (byte) -98);
+          WorldObject var2 = (WorldObject) null;
+          PendingHighscoreLookup.a(43, 18, (WorldObject) null, (byte) -98);
         }
         field_o = null;
         field_k = null;

@@ -147,19 +147,19 @@ final class AgeValidator extends TextFieldValidator {
         int var3 = 0;
         int var4 = 0;
         int var5_int = 0;
-        p var5 = null;
+        WorldObject var5 = null;
         int var6 = 0;
         int var7 = 0;
         int var8 = 0;
         TextLineMetrics var9 = null;
-        p var10 = null;
-        oj var11 = null;
-        p var12 = null;
-        p var13 = null;
-        p var14 = null;
-        p var12Lifetime1;
-        p var12Lifetime2;
-        p var13Lifetime1;
+        WorldObject var10 = null;
+        WorldEntity var11 = null;
+        WorldObject var12 = null;
+        WorldObject var13 = null;
+        WorldObject var14 = null;
+        WorldObject var12Lifetime1;
+        WorldObject var12Lifetime2;
+        WorldObject var13Lifetime1;
         int var6Lifetime1;
         var8 = HostileSpawn.field_I ? 1 : 0;
         try {
@@ -201,7 +201,7 @@ final class AgeValidator extends TextFieldValidator {
           }
           if (uj.field_l == 1) {
             var5_int = 100;
-            var6 = uh.field_i;
+            var6 = EncodedNameCredentials.field_i;
             var7 = param1;
             if (0 == var7) {
               if (WeightedObjectCache.field_j > 2) {
@@ -407,8 +407,8 @@ final class AgeValidator extends TextFieldValidator {
           TextLineMetrics var3 = (TextLineMetrics) null;
           AgeValidator.a(-17, (byte) 69, (BitmapFont) null, (String) null, (TextLineMetrics) null);
         }
-        if (p.field_m[param1] == null) {
-          p.field_m[param1] = HighscoreRequestAndHudAssets.getOrRequestHighscores(10, 6413, 3, EmailFormatValidator.field_p[param1], 1);
+        if (WorldObject.field_m[param1] == null) {
+          WorldObject.field_m[param1] = HighscoreRequestAndHudAssets.getOrRequestHighscores(10, 6413, 3, EmailFormatValidator.field_p[param1], 1);
         }
     }
 

@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class lj extends DualLinkNode {
+abstract class WeightedCacheEntry extends DualLinkNode {
     static String field_r;
     static BitmapFont field_u;
     int field_s;
     static int field_q;
     static PlatformTaskDispatcher field_t;
 
-    abstract boolean e(int param0);
+    abstract boolean isSoftReference(int param0);
 
-    abstract Object c(byte param0);
+    abstract Object getValue(byte param0);
 
     final static int d(int param0) {
         int stackIn_29_0 = 0;
@@ -93,11 +93,11 @@ abstract class lj extends DualLinkNode {
         field_r = null;
         field_u = null;
         if (param0 != 15) {
-          lj.d(-119);
+          WeightedCacheEntry.d(-119);
         }
     }
 
-    final static void a(int[] param0, int param1, int param2, p param3) {
+    final static void a(int[] param0, int param1, int param2, WorldObject param3) {
         int var26 = 0;
         int dupTemp$0 = 0;
         int stackIn_36_0 = 0;
@@ -122,7 +122,7 @@ abstract class lj extends DualLinkNode {
         double var20 = 0.0;
         double var22 = 0.0;
         double var24 = 0.0;
-        oj var27 = null;
+        WorldEntity var27 = null;
         int var28 = 0;
         double var29 = 0.0;
         int var31 = 0;
@@ -135,9 +135,9 @@ abstract class lj extends DualLinkNode {
         int var40 = 0;
         int var41 = 0;
         int var42 = 0;
-        oj var43 = null;
-        oj var43Lifetime1;
-        oj var43Lifetime2;
+        WorldEntity var43 = null;
+        WorldEntity var43Lifetime1;
+        WorldEntity var43Lifetime2;
         var42 = HostileSpawn.field_I ? 1 : 0;
         try {
           if (param2 != 0) {
@@ -155,7 +155,7 @@ abstract class lj extends DualLinkNode {
                   param3.field_i = -1;
                 }
                 param3.field_l.a(2, (byte) 94, param3.field_c);
-                param3.a(param2 + 8573);
+                param3.normalizeGridCoordinates(param2 + 8573);
                 param0[param1] = 0;
                 if (param0[param3.field_j.getClampedTileIndex(param2 - 4)] == 2) {
                   param3.field_e = 1;
@@ -312,7 +312,7 @@ abstract class lj extends DualLinkNode {
         }
     }
 
-    lj(int param0) {
+    WeightedCacheEntry(int param0) {
         this.field_s = param0;
     }
 

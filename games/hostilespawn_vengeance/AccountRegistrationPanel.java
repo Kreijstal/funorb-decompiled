@@ -206,13 +206,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
     }
 
-    final static ca a(boolean param0, String param1, int param2, String param3) {
+    final static LoginCredentials a(boolean param0, String param1, int param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         long var5 = 0L;
         Object var7 = null;
         CharSequence var8 = null;
-        ca stackIn_4_0 = null;
+        LoginCredentials stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -318,7 +318,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + this.addLabeledField(PendingHighscoreLookup.field_o, this.field_M, -99, var3, 170);
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(170, var3, 3, "", ValidationStatusIcon.field_K, 20, this.field_N));
         var3 = var3 + this.addLabeledField(qh.field_x, this.field_E, -124, var3, 170);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(he.field_w, 170, var3, this.field_U, 20, SectorCacheStore.field_h));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(MissionMusicFader.field_w, 170, var3, this.field_U, 20, SectorCacheStore.field_h));
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(vg.field_f, 170, var3, this.field_P, 20, PcmOutputWorker.field_a) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(this.field_F, 120, ModalDialogHost.field_E, var3, 170);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_s - 90, 25, this.field_G, true, this.field_s - 120, 5, AlphaWidgetContainer.field_G, 11579568, hm.field_o);

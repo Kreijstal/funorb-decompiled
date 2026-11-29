@@ -88,7 +88,7 @@ final class GrowableIntArray {
         return -78;
     }
 
-    final static void a(int param0, oj param1, GridPoint param2, GridPoint param3, int param4, int param5, double param6, oj param7, GridPoint param8, double param9) {
+    final static void a(int param0, WorldEntity param1, GridPoint param2, GridPoint param3, int param4, int param5, double param6, WorldEntity param7, GridPoint param8, double param9) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         RuntimeException stackIn_64_0 = null;
@@ -111,7 +111,7 @@ final class GrowableIntArray {
         int var16 = 0;
         int var17 = 0;
         int var18 = 0;
-        oj var19 = null;
+        WorldEntity var19 = null;
         int var20 = 0;
         var20 = HostileSpawn.field_I ? 1 : 0;
         try {
@@ -159,13 +159,13 @@ final class GrowableIntArray {
           if (param1.field_h == 0) {
             param2.copyCoordinatesFrom((byte) 46, param3);
             param2.subtractCoordinates(param8, 24161);
-            param1.a(225, param2.directionInAngleUnits(param0 ^ 25127), 3);
+            param1.turnTowardHeading(225, param2.directionInAngleUnits(param0 ^ 25127), 3);
           }
           if (1 == param1.field_h) {
-            param1.a(225, param1.field_c + 10.0, 4);
+            param1.turnTowardHeading(225, param1.field_c + 10.0, 4);
           }
           if (param1.field_h == 2) {
-            param1.a(param0 + 222, param1.field_c - 10.0, 4);
+            param1.turnTowardHeading(param0 + 222, param1.field_c - 10.0, 4);
           }
           fieldTemp$0 = param1.field_e;
           param1.field_e = param1.field_e - 1;
@@ -193,7 +193,7 @@ final class GrowableIntArray {
                 fieldTemp$1 = param1.field_v - 1;
                 param1.field_v = param1.field_v - 1;
                 if (fieldTemp$1 >= 0) {
-                  TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new oj(param8, 4, rl.field_c);
+                  TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param8, 4, rl.field_c);
                   ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
                 }
               }

@@ -9,7 +9,7 @@ final class CheckboxWidgetRenderer implements WidgetRenderer {
     static String field_c;
     static RgbSprite field_b;
 
-    final static void drawTimedPaletteRings(int param0, int param1, p param2, int param3) {
+    final static void drawTimedPaletteRings(int param0, int param1, WorldObject param2, int param3) {
         try {
           WeightedObjectCache.drawExpandingPaletteRings(param2.field_e / param3, MedicalMissionScript.field_e, MedicalMissionScript.field_d, param0, -1, param1);
         } catch (RuntimeException runtimeException) {

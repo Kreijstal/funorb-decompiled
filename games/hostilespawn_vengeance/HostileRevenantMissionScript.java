@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class HostileRevenantMissionScript extends MissionScript {
-    private oj field_i;
+    private WorldEntity field_i;
     private int field_h;
     static int field_l;
     private MissionTextPrompt field_u;
@@ -21,7 +21,7 @@ final class HostileRevenantMissionScript extends MissionScript {
     private int field_g;
     private MissionTextPrompt field_m;
 
-    final boolean a(byte param0) {
+    final boolean suppressSpecialEntityUpdates(byte param0) {
         int var2;
         if (!this.field_s &&
           ha.field_t == 3) {
@@ -43,14 +43,14 @@ final class HostileRevenantMissionScript extends MissionScript {
         GridPoint var3;
         int var4;
         int var5;
-        oj var5_ref_oj;
+        WorldEntity var5_ref_oj;
         int var6;
-        oj var7;
+        WorldEntity var7;
         int var8;
-        oj var9;
-        oj var10;
-        oj var11;
-        p var12;
+        WorldEntity var9;
+        WorldEntity var10;
+        WorldEntity var11;
+        WorldObject var12;
         GridPoint var13;
         int var4Lifetime1;
         int var4Lifetime2;
@@ -83,7 +83,7 @@ final class HostileRevenantMissionScript extends MissionScript {
             this.field_o.field_c = 0.0;
           }
           this.field_o.field_l.a(25, (byte) 94, var11.field_c);
-          this.field_o.b((byte) 117);
+          this.field_o.normalizeSubtilePosition((byte) 117);
         }
         if (ha.field_t == 3 &&
           !this.field_s) {
@@ -115,7 +115,7 @@ final class HostileRevenantMissionScript extends MissionScript {
             null != this.field_d) {
             var4Lifetime1 = 3 & ng.field_u / 16;
             if (!kc.a((byte) -127, this.field_d[var4Lifetime1])) {
-              var9 = new oj(this.field_d[var4Lifetime1], 18, rl.field_c);
+              var9 = new WorldEntity(this.field_d[var4Lifetime1], 18, rl.field_c);
               var5_ref_oj = var9;
               var5_ref_oj.field_M = 0;
               fieldTemp$1 = ProxySocketFactory.field_j;
@@ -165,7 +165,7 @@ final class HostileRevenantMissionScript extends MissionScript {
           0 > this.field_g) {
           var4Lifetime2 = SocketArchiveNetworkClient.a(var3, (byte) -90, this.field_p);
           if (4 > var4Lifetime2) {
-            ca.a((double)(this.field_p.field_e + 1), 0, (double)(this.field_p.field_g + 3), true, 0);
+            LoginCredentials.a((double)(this.field_p.field_e + 1), 0, (double)(this.field_p.field_g + 3), true, 0);
             this.field_o = new qm(AccountSessionSnapshot.field_a, var3, 230, rl.field_c, 0, false);
             this.field_o.field_c = var11.field_c;
             fieldTemp$2 = DualLinkNode.field_o;
@@ -196,7 +196,7 @@ final class HostileRevenantMissionScript extends MissionScript {
             AccountSessionSnapshot.field_a.field_c[-AccountSessionSnapshot.field_a.field_d + var4Lifetime3 + 1] = 0;
             if (uj.field_l == 1 &&
               ArchiveNetworkClient.d((byte) 86)) {
-              eh.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, uh.field_i);
+              eh.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, EncodedNameCredentials.field_i);
             }
             for (var5Lifetime2 = 1; var5Lifetime2 < 5; var5Lifetime2++) {
               for (var6Lifetime1 = 0; 256 >= var6Lifetime1; var6Lifetime1 += 16) {
@@ -208,7 +208,7 @@ final class HostileRevenantMissionScript extends MissionScript {
                 var12.field_h = var5Lifetime2;
                 var12.field_e = 0;
                 var12.field_l.a(4 * var5Lifetime2, (byte) 94, var12.field_c);
-                var12.a(225, -10.0 + (var12.field_c + Math.random() * 20.0), 50);
+                var12.turnTowardHeading(225, -10.0 + (var12.field_c + Math.random() * 20.0), 50);
                 ib.field_c = ib.field_c + 1;
               }
             }
@@ -264,7 +264,7 @@ final class HostileRevenantMissionScript extends MissionScript {
               var6Lifetime2 = 27;
               var13.field_g = var13.field_g - 4;
             }
-            var10 = new oj(var13, var6Lifetime2, rl.field_c);
+            var10 = new WorldEntity(var13, var6Lifetime2, rl.field_c);
             var7 = var10;
             if (var6Lifetime2 == 1) {
               var7.field_B = 100;

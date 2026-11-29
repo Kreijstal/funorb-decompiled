@@ -72,8 +72,8 @@ final class NetworkArchiveRequest extends ArchiveRequest {
 
     public static void b(boolean param0) {
         if (!param0) {
-          p var2 = (p) null;
-          NetworkArchiveRequest.a((p) null, (p) null, 66);
+          WorldObject var2 = (WorldObject) null;
+          NetworkArchiveRequest.a((WorldObject) null, (WorldObject) null, 66);
         }
         field_y = null;
         field_z = null;
@@ -101,7 +101,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     NetworkArchiveRequest() {
     }
 
-    final static boolean a(p param0, p param1, int param2) {
+    final static boolean a(WorldObject param0, WorldObject param1, int param2) {
         int var10 = 0;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
@@ -141,10 +141,10 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             field_z = (java.math.BigInteger) null;
           }
           for (var10 = 0; var10 < 100; var10++) {
-            oa.field_d.a(8573);
+            oa.field_d.normalizeGridCoordinates(8573);
             var7 = AccountSessionSnapshot.field_a.field_c[oa.field_d.field_j.getClampedTileIndex(-4)];
             if (var7 != 2 &&
-              !oa.field_d.a(var3_double, var5, 29821)) {
+              !oa.field_d.isWithinPickupReach(var3_double, var5, 29821)) {
               oa.field_d.field_l.a(2, (byte) 94, oa.field_d.field_c);
               continue;
             }

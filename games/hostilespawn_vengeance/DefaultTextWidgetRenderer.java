@@ -206,7 +206,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
     final static void a(int param0, BitmapFont param1, int param2, BitmapFont param3) {
         try {
           cg.field_a = param2;
-          lj.field_u = param1;
+          WeightedCacheEntry.field_u = param1;
           na.field_c = param3;
           if (param0 <= 125) {
             DefaultTextWidgetRenderer.clearStaticReferences(122);

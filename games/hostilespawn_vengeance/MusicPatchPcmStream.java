@@ -1342,7 +1342,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.a("warning_ifyouquit", 24);
                 if (null != var2) {
-                  qg.field_s = PcmResampler.a(126, var2);
+                  PositionalAmbientSoundLoop.field_s = PcmResampler.a(126, var2);
                 }
                 var2 = InvasionMissionScript.a("warning_ifyouquitorleavepage", 24);
                 if (var2 != null) {
@@ -1530,51 +1530,51 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.a("monthnames,0", 24);
                 if (null != var2) {
-                  p.field_g[0] = PcmResampler.a(124, var2);
+                  WorldObject.field_g[0] = PcmResampler.a(124, var2);
                 }
                 var2 = InvasionMissionScript.a("monthnames,1", 24);
                 if (var2 != null) {
-                  p.field_g[1] = PcmResampler.a(123, var2);
+                  WorldObject.field_g[1] = PcmResampler.a(123, var2);
                 }
                 var2 = InvasionMissionScript.a("monthnames,2", 24);
                 if (null != var2) {
-                  p.field_g[2] = PcmResampler.a(126, var2);
+                  WorldObject.field_g[2] = PcmResampler.a(126, var2);
                 }
                 var2 = InvasionMissionScript.a("monthnames,3", 24);
                 if (var2 != null) {
-                  p.field_g[3] = PcmResampler.a(124, var2);
+                  WorldObject.field_g[3] = PcmResampler.a(124, var2);
                 }
                 var2 = InvasionMissionScript.a("monthnames,4", 24);
                 if (var2 != null) {
-                  p.field_g[4] = PcmResampler.a(122, var2);
+                  WorldObject.field_g[4] = PcmResampler.a(122, var2);
                 }
                 var2 = InvasionMissionScript.a("monthnames,5", 24);
                 if (var2 != null) {
-                  p.field_g[5] = PcmResampler.a(124, var2);
+                  WorldObject.field_g[5] = PcmResampler.a(124, var2);
                 }
                 var2 = InvasionMissionScript.a("monthnames,6", 24);
                 if (var2 != null) {
-                  p.field_g[6] = PcmResampler.a(123, var2);
+                  WorldObject.field_g[6] = PcmResampler.a(123, var2);
                 }
                 var2 = InvasionMissionScript.a("monthnames,7", 24);
                 if (null != var2) {
-                  p.field_g[7] = PcmResampler.a(125, var2);
+                  WorldObject.field_g[7] = PcmResampler.a(125, var2);
                 }
                 var2 = InvasionMissionScript.a("monthnames,8", 24);
                 if (null != var2) {
-                  p.field_g[8] = PcmResampler.a(127, var2);
+                  WorldObject.field_g[8] = PcmResampler.a(127, var2);
                 }
                 var2 = InvasionMissionScript.a("monthnames,9", 24);
                 if (null != var2) {
-                  p.field_g[9] = PcmResampler.a(125, var2);
+                  WorldObject.field_g[9] = PcmResampler.a(125, var2);
                 }
                 var2 = InvasionMissionScript.a("monthnames,10", 24);
                 if (null != var2) {
-                  p.field_g[10] = PcmResampler.a(125, var2);
+                  WorldObject.field_g[10] = PcmResampler.a(125, var2);
                 }
                 var2 = InvasionMissionScript.a("monthnames,11", 24);
                 if (null != var2) {
-                  p.field_g[11] = PcmResampler.a(122, var2);
+                  WorldObject.field_g[11] = PcmResampler.a(122, var2);
                 }
                 var2 = InvasionMissionScript.a("create_welcome", 24);
                 if (var2 != null) {
@@ -1726,7 +1726,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.a("create_password_hint", 24);
                 if (null != var2) {
-                  he.field_w = PcmResampler.a(124, var2);
+                  MissionMusicFader.field_w = PcmResampler.a(124, var2);
                 }
                 var2 = InvasionMissionScript.a("create_password_confirm_tooltip", 24);
                 if (null != var2) {
@@ -1998,7 +1998,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.a("loading_graphics", 24);
                 if (null != var2) {
-                  lj.field_r = PcmResampler.a(126, var2);
+                  WeightedCacheEntry.field_r = PcmResampler.a(126, var2);
                 }
                 var2 = InvasionMissionScript.a("loading_models", 24);
                 if (var2 != null) {
@@ -2026,7 +2026,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.a("loading_extradata", 24);
                 if (var2 != null) {
-                  qg.field_j = PcmResampler.a(122, var2);
+                  PositionalAmbientSoundLoop.field_j = PcmResampler.a(122, var2);
                 }
                 var2 = InvasionMissionScript.a("loading_languages", 24);
                 if (null != var2) {
@@ -2424,7 +2424,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.a("unreachedlevel_logintip", 24);
                 if (null != var2) {
-                  la.field_i = PcmResampler.a(122, var2);
+                  TextIdentifierCredentials.field_i = PcmResampler.a(122, var2);
                 }
                 var2 = InvasionMissionScript.a("memberslevel_logintip", 24);
                 if (var2 != null) {
@@ -2884,7 +2884,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.a("fs_unavailable_try_signed_applet", 24);
                 if (null != var2) {
-                  he.field_z = PcmResampler.a(127, var2);
+                  MissionMusicFader.field_z = PcmResampler.a(127, var2);
                 }
                 var2 = InvasionMissionScript.a("fs_focus", 24);
                 if (var2 != null) {
@@ -3096,7 +3096,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.a("discard", 24);
                 if (var2 != null) {
-                  ch.field_d = PcmResampler.a(123, var2);
+                  AudioPresetFader.field_d = PcmResampler.a(123, var2);
                 }
                 var2 = InvasionMissionScript.a("mustlogin4,1", 24);
                 if (null != var2) {

@@ -176,7 +176,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           ti.field_f.field_g = ti.field_f.field_g + 1;
           ti.field_f.field_e = ti.field_f.field_e + 1;
-          TextHotspotBounds.field_m[0] = new oj(ti.field_f, 0, rl.field_c);
+          TextHotspotBounds.field_m[0] = new WorldEntity(ti.field_f, 0, rl.field_c);
           ki.field_c = null;
           ki.field_c = new RgbSprite(AccountSessionSnapshot.field_a.field_a, AccountSessionSnapshot.field_a.field_d);
           ki.field_c.bindAsRenderTarget();
@@ -284,7 +284,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           uj.field_p.field_e = (int)(-320.0 + (TextHotspotBounds.field_m[0].field_l.field_f + (double)TextHotspotBounds.field_m[0].field_j.field_e) * 24.0);
           if (null != DirectByteStorage.field_g) {
             for (var6Lifetime2 = 0; var6Lifetime2 < DirectByteStorage.field_g.length; var6Lifetime2++) {
-              DirectByteStorage.field_g[var6Lifetime2].a(18421);
+              DirectByteStorage.field_g[var6Lifetime2].stopLoop(18421);
               DirectByteStorage.field_g[var6Lifetime2] = null;
             }
           }
@@ -300,7 +300,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           if (DirectByteStorage.field_g == null ||
             var7Lifetime2 != DirectByteStorage.field_g.length) {
-            DirectByteStorage.field_g = new lf[var7Lifetime2];
+            DirectByteStorage.field_g = new AmbientSoundLoop[var7Lifetime2];
           }
           var8Lifetime1 = 0;
           var9Lifetime1 = 1;
@@ -308,7 +308,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             if ((var6Lifetime3 & 1 << var9Lifetime1) != 0) {
               incrementValue$0 = var8Lifetime1;
               var8Lifetime1++;
-              DirectByteStorage.field_g[incrementValue$0] = new lf(var9Lifetime1, 0, 640);
+              DirectByteStorage.field_g[incrementValue$0] = new AmbientSoundLoop(var9Lifetime1, 0, 640);
             }
             var9Lifetime1++;
           }
@@ -361,7 +361,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           if (q.field_g != null) {
             q.field_g.initializeMission(0);
           }
-          RichTextLayout.field_s.a(500, 8000);
+          RichTextLayout.field_s.fadeToDefaultPreset(500, 8000);
           wh.field_f = true;
           if (!om.field_b) {
             if (VolumeRampingMidiPcmStream.field_ab.a(bm.field_c, -28, rl.field_c)) {

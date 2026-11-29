@@ -23,7 +23,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             !SecondaryNodeDequeIterator.field_c) {
             MusicPatch.field_n = hn.correctedCurrentTimeMillis((byte) 80);
             InvasionMissionScript.sleepMillis(5000L, (byte) -49);
-            lj.field_t = null;
+            WeightedCacheEntry.field_t = null;
             this.shutdownApplet(0, false);
             return;
           }
@@ -54,14 +54,14 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               decompiledFrameRemainder0 = (var4 != 0);
             }
             if (decompiledFrameRemainder0) {
-              if (p.field_a == null) {
+              if (WorldObject.field_a == null) {
                 var2 = RegistrationAgreementPane.field_E;
                 if (var4 != 0) {
-                  var2 = p.field_a;
+                  var2 = WorldObject.field_a;
                   var2 = PasswordValidator.field_r;
                 }
               } else {
-                var2 = p.field_a;
+                var2 = WorldObject.field_a;
                 if (var4 != 0) {
                   var2 = PasswordValidator.field_r;
                 }
@@ -169,10 +169,10 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             var6_int = (int)(var2_long - var4);
             GrowableIntArray.field_c = (32000 + (var6_int >> 1)) / var6_int;
           }
-          fieldTemp$1 = ch.field_e;
-          ch.field_e = ch.field_e + 1;
+          fieldTemp$1 = AudioPresetFader.field_e;
+          AudioPresetFader.field_e = AudioPresetFader.field_e + 1;
           if (fieldTemp$1 > 50) {
-            ch.field_e = ch.field_e - 50;
+            AudioPresetFader.field_e = AudioPresetFader.field_e - 50;
             pc.field_a = true;
             field_h.setSize(ByteArrayPoolSupport.field_h, SpriteGeometry.field_s);
             field_h.setVisible(true);
@@ -260,9 +260,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             stackIn_4_0 = null;
             return (String) (stackIn_4_0);
           }
-          if (p.field_a != null &&
-            this != p.field_a) {
-            stackIn_12_0 = p.field_a.getParameter(param0);
+          if (WorldObject.field_a != null &&
+            this != WorldObject.field_a) {
+            stackIn_12_0 = WorldObject.field_a.getParameter(param0);
             return stackIn_12_0;
           }
           stackIn_14_0 = super.getParameter(param0);
@@ -305,7 +305,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 return;
               }
               SpriteGeometry.field_s = param0;
-              he.field_x = param0;
+              MissionMusicFader.field_x = param0;
               MissionScript.field_a = param6;
               ArchiveSourceManager.field_a = 0;
               RegistrationAgreementPane.field_E = this;
@@ -315,7 +315,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               HostileSpawn.field_B = BufferedRandomAccessFile.c(-1);
               dupTemp$0 = new PlatformTaskDispatcher(param2, param5, param4, true);
               GamePacketDiagnostics.field_b = dupTemp$0;
-              lj.field_t = dupTemp$0;
+              WeightedCacheEntry.field_t = dupTemp$0;
               var8 = GamePacketDiagnostics.field_b.requestThreadStart(1, (Runnable) (this), -99);
               if (param3 <= 119) {
                 field_d = (int[]) null;
@@ -404,8 +404,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             }
             SecondaryNodeDequeIterator.field_c = true;
           }
-          if (p.field_a != null) {
-            p.field_a.destroy();
+          if (WorldObject.field_a != null) {
+            WorldObject.field_a.destroy();
           }
           try {
             this.prepareGameShutdown(21085);
@@ -484,7 +484,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          p.field_a = param0;
+          WorldObject.field_a = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -590,9 +590,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             stackIn_2_0 = null;
             return (java.net.URL) (stackIn_2_0);
           }
-          if (p.field_a != null &&
-            this != p.field_a) {
-            stackIn_8_0 = p.field_a.getDocumentBase();
+          if (WorldObject.field_a != null &&
+            this != WorldObject.field_a) {
+            stackIn_8_0 = WorldObject.field_a.getDocumentBase();
             return stackIn_8_0;
           }
           stackIn_10_0 = super.getDocumentBase();
@@ -649,9 +649,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             stackIn_4_0 = null;
             return (java.applet.AppletContext) (stackIn_4_0);
           }
-          if (p.field_a != null &&
-            this != p.field_a) {
-            stackIn_12_0 = p.field_a.getAppletContext();
+          if (WorldObject.field_a != null &&
+            this != WorldObject.field_a) {
+            stackIn_12_0 = WorldObject.field_a.getAppletContext();
             return stackIn_12_0;
           }
           stackIn_14_0 = super.getAppletContext();
@@ -766,8 +766,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               }
               if (decompiledFrameRemainder3) {
                 var1 = RegistrationAgreementPane.field_E;
-                if (p.field_a != null) {
-                  var1 = p.field_a;
+                if (WorldObject.field_a != null) {
+                  var1 = WorldObject.field_a;
                 }
                 var2_ref = PlatformTaskDispatcher.field_i;
                 if (null != var2_ref) {
@@ -794,7 +794,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    ve.field_a = InvasionMissionScript.field_v.waitAndCountTicks(ch.field_a, 107);
+                    ve.field_a = InvasionMissionScript.field_v.waitAndCountTicks(AudioPresetFader.field_a, 107);
                     stackIn_102_0 = 0;
                   }
                   var3 = stackIn_102_0;
@@ -834,9 +834,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         if (null != DirectByteStorage.field_n) {
           return null;
         }
-        if (p.field_a != null &&
-          this != p.field_a) {
-          return p.field_a.getCodeBase();
+        if (WorldObject.field_a != null &&
+          this != WorldObject.field_a) {
+          return WorldObject.field_a.getCodeBase();
         }
         return super.getCodeBase();
     }
@@ -928,7 +928,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 if (var2.width < gm.field_m) {
                   return;
                 }
-                if (var2.height < he.field_x) {
+                if (var2.height < MissionMusicFader.field_x) {
                   return;
                 }
               }

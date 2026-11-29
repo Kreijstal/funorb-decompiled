@@ -398,7 +398,7 @@ final class ProxySocketFactory extends SocketFactory {
         }
     }
 
-    final static void a(int param0, p param1, int param2, int param3) {
+    final static void a(int param0, WorldObject param1, int param2, int param3) {
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;

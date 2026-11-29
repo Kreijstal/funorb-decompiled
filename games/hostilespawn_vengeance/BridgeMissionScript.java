@@ -7,7 +7,7 @@ final class BridgeMissionScript extends MissionScript {
     private GridPoint field_k;
     private MissionTextPrompt field_d;
     static int[][] field_o;
-    private oj[] field_e;
+    private WorldEntity[] field_e;
     private GridPoint field_l;
     private GridPoint field_m;
     private GridPoint field_f;
@@ -179,7 +179,7 @@ final class BridgeMissionScript extends MissionScript {
               58 >= TextHotspotBounds.field_m[0].field_j.field_g) {
               ModalDialog.field_L = 1;
               var11 = new GridPoint(42, 52);
-              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new oj(var11, 6, rl.field_c);
+              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(var11, 6, rl.field_c);
               AccountSessionSnapshot.field_a.field_c[var11.getClampedTileIndex(-4)] = 3;
               ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
             }
@@ -188,7 +188,7 @@ final class BridgeMissionScript extends MissionScript {
               TextHotspotBounds.field_m[0].field_j.field_g <= 56) {
               ModalDialog.field_L = 2;
               var12 = new GridPoint(42, 52);
-              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new oj(var12, 6, rl.field_c);
+              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(var12, 6, rl.field_c);
               AccountSessionSnapshot.field_a.field_c[var12.getClampedTileIndex(-4)] = 3;
               ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
             }
@@ -203,60 +203,60 @@ final class BridgeMissionScript extends MissionScript {
               stackIn_42_1 = 39 + (var2Lifetime1Lifetime1 + var4);
               stackIn_42_2 = 32;
               stackIn_42_3 = 65280;
-              if (ca.field_c < 256) {
-                stackIn_43_4 = ca.field_c;
+              if (LoginCredentials.field_c < 256) {
+                stackIn_43_4 = LoginCredentials.field_c;
               } else {
-                stackIn_43_4 = 512 - ca.field_c;
+                stackIn_43_4 = 512 - LoginCredentials.field_c;
               }
               SoftwareRasterizer.fillCircleAlpha(stackIn_42_0, stackIn_42_1, stackIn_42_2, stackIn_42_3, stackIn_43_4 >> 4);
               stackIn_45_0 = 2 + (var1_int + var3 / 2);
               stackIn_45_1 = var2Lifetime1Lifetime1 + var4 + 39;
               stackIn_45_2 = 32;
               stackIn_45_3 = 16711680;
-              if (ca.field_c >= 256) {
-                stackIn_46_4 = -ca.field_c + 512;
+              if (LoginCredentials.field_c >= 256) {
+                stackIn_46_4 = -LoginCredentials.field_c + 512;
               } else {
-                stackIn_46_4 = ca.field_c;
+                stackIn_46_4 = LoginCredentials.field_c;
               }
               SoftwareRasterizer.fillCircleAlpha(stackIn_45_0, stackIn_45_1, stackIn_45_2, stackIn_45_3, stackIn_46_4 >> 4);
               stackIn_48_0 = var1_int + var3 / 2 - 3;
               stackIn_48_1 = 39 + var2Lifetime1Lifetime1 + var4;
               stackIn_48_2 = 24;
               stackIn_48_3 = 65280;
-              if (256 > ca.field_c) {
-                stackIn_49_4 = ca.field_c;
+              if (256 > LoginCredentials.field_c) {
+                stackIn_49_4 = LoginCredentials.field_c;
               } else {
-                stackIn_49_4 = 512 - ca.field_c;
+                stackIn_49_4 = 512 - LoginCredentials.field_c;
               }
               SoftwareRasterizer.fillCircleAlpha(stackIn_48_0, stackIn_48_1, stackIn_48_2, stackIn_48_3, stackIn_49_4 >> 4);
               stackIn_51_0 = 2 + (var1_int + var3 / 2);
               stackIn_51_1 = var4 + (var2Lifetime1Lifetime1 + 39);
               stackIn_51_2 = 24;
               stackIn_51_3 = 16711680;
-              if (ca.field_c >= 256) {
-                stackIn_52_4 = -ca.field_c + 512;
+              if (LoginCredentials.field_c >= 256) {
+                stackIn_52_4 = -LoginCredentials.field_c + 512;
               } else {
-                stackIn_52_4 = ca.field_c;
+                stackIn_52_4 = LoginCredentials.field_c;
               }
               SoftwareRasterizer.fillCircleAlpha(stackIn_51_0, stackIn_51_1, stackIn_51_2, stackIn_51_3, stackIn_52_4 >> 4);
               stackIn_54_0 = -3 + (var1_int + var3 / 2);
               stackIn_54_1 = 39 + var2Lifetime1Lifetime1 + var4;
               stackIn_54_2 = 16;
               stackIn_54_3 = 65280;
-              if (ca.field_c >= 256) {
-                stackIn_55_4 = -ca.field_c + 512;
+              if (LoginCredentials.field_c >= 256) {
+                stackIn_55_4 = -LoginCredentials.field_c + 512;
               } else {
-                stackIn_55_4 = ca.field_c;
+                stackIn_55_4 = LoginCredentials.field_c;
               }
               SoftwareRasterizer.fillCircleAlpha(stackIn_54_0, stackIn_54_1, stackIn_54_2, stackIn_54_3, stackIn_55_4 >> 4);
               stackIn_57_0 = 2 + var1_int + var3 / 2;
               stackIn_57_1 = 39 + (var2Lifetime1Lifetime1 + var4);
               stackIn_57_2 = 16;
               stackIn_57_3 = 16711680;
-              if (ca.field_c < 256) {
-                stackIn_58_4 = ca.field_c;
+              if (LoginCredentials.field_c < 256) {
+                stackIn_58_4 = LoginCredentials.field_c;
               } else {
-                stackIn_58_4 = 512 - ca.field_c;
+                stackIn_58_4 = 512 - LoginCredentials.field_c;
               }
               SoftwareRasterizer.fillCircleAlpha(stackIn_57_0, stackIn_57_1, stackIn_57_2, stackIn_57_3, stackIn_58_4 >> 4);
               SoftwareRasterizer.setClip(0, 42 + (var4 + var2Lifetime1Lifetime1), 640, 480);
@@ -264,60 +264,60 @@ final class BridgeMissionScript extends MissionScript {
               stackIn_60_1 = 39 + var4 + var2Lifetime1Lifetime1;
               stackIn_60_2 = 32;
               stackIn_60_3 = 65280;
-              if (ca.field_c >= 256) {
-                stackIn_61_4 = -ca.field_c + 512;
+              if (LoginCredentials.field_c >= 256) {
+                stackIn_61_4 = -LoginCredentials.field_c + 512;
               } else {
-                stackIn_61_4 = ca.field_c;
+                stackIn_61_4 = LoginCredentials.field_c;
               }
               SoftwareRasterizer.fillCircleAlpha(stackIn_60_0, stackIn_60_1, stackIn_60_2, stackIn_60_3, stackIn_61_4 >> 4);
               stackIn_63_0 = var3 / 2 + (var1_int + 2);
               stackIn_63_1 = var2Lifetime1Lifetime1 + (var4 + 39);
               stackIn_63_2 = 32;
               stackIn_63_3 = 16711680;
-              if (ca.field_c >= 256) {
-                stackIn_64_4 = -ca.field_c + 512;
+              if (LoginCredentials.field_c >= 256) {
+                stackIn_64_4 = -LoginCredentials.field_c + 512;
               } else {
-                stackIn_64_4 = ca.field_c;
+                stackIn_64_4 = LoginCredentials.field_c;
               }
               SoftwareRasterizer.fillCircleAlpha(stackIn_63_0, stackIn_63_1, stackIn_63_2, stackIn_63_3, stackIn_64_4 >> 4);
               stackIn_66_0 = var1_int + var3 / 2 - 3;
               stackIn_66_1 = var2Lifetime1Lifetime1 + var4 + 39;
               stackIn_66_2 = 24;
               stackIn_66_3 = 65280;
-              if (256 <= ca.field_c) {
-                stackIn_67_4 = -ca.field_c + 512;
+              if (256 <= LoginCredentials.field_c) {
+                stackIn_67_4 = -LoginCredentials.field_c + 512;
               } else {
-                stackIn_67_4 = ca.field_c;
+                stackIn_67_4 = LoginCredentials.field_c;
               }
               SoftwareRasterizer.fillCircleAlpha(stackIn_66_0, stackIn_66_1, stackIn_66_2, stackIn_66_3, stackIn_67_4 >> 4);
               stackIn_69_0 = 2 + var1_int + var3 / 2;
               stackIn_69_1 = 39 + (var2Lifetime1Lifetime1 + var4);
               stackIn_69_2 = 24;
               stackIn_69_3 = 16711680;
-              if (ca.field_c < 256) {
-                stackIn_70_4 = ca.field_c;
+              if (LoginCredentials.field_c < 256) {
+                stackIn_70_4 = LoginCredentials.field_c;
               } else {
-                stackIn_70_4 = 512 - ca.field_c;
+                stackIn_70_4 = 512 - LoginCredentials.field_c;
               }
               SoftwareRasterizer.fillCircleAlpha(stackIn_69_0, stackIn_69_1, stackIn_69_2, stackIn_69_3, stackIn_70_4 >> 4);
               stackIn_72_0 = var1_int + (var3 / 2 - 3);
               stackIn_72_1 = var4 + (var2Lifetime1Lifetime1 + 39);
               stackIn_72_2 = 16;
               stackIn_72_3 = 65280;
-              if (ca.field_c < 256) {
-                stackIn_73_4 = ca.field_c;
+              if (LoginCredentials.field_c < 256) {
+                stackIn_73_4 = LoginCredentials.field_c;
               } else {
-                stackIn_73_4 = 512 - ca.field_c;
+                stackIn_73_4 = 512 - LoginCredentials.field_c;
               }
               SoftwareRasterizer.fillCircleAlpha(stackIn_72_0, stackIn_72_1, stackIn_72_2, stackIn_72_3, stackIn_73_4 >> 4);
               stackIn_75_0 = 2 + (var3 / 2 + var1_int);
               stackIn_75_1 = var4 + (var2Lifetime1Lifetime1 + 39);
               stackIn_75_2 = 16;
               stackIn_75_3 = 16711680;
-              if (ca.field_c >= 256) {
-                stackIn_76_4 = -ca.field_c + 512;
+              if (LoginCredentials.field_c >= 256) {
+                stackIn_76_4 = -LoginCredentials.field_c + 512;
               } else {
-                stackIn_76_4 = ca.field_c;
+                stackIn_76_4 = LoginCredentials.field_c;
               }
               SoftwareRasterizer.fillCircleAlpha(stackIn_75_0, stackIn_75_1, stackIn_75_2, stackIn_75_3, stackIn_76_4 >> 4);
               SoftwareRasterizer.setClip(0, var2Lifetime1Lifetime1 + var4 + 38, 640, 480);
@@ -325,40 +325,40 @@ final class BridgeMissionScript extends MissionScript {
               stackIn_78_1 = var4 + var2Lifetime1Lifetime1 + 39;
               stackIn_78_2 = 4;
               stackIn_78_3 = 65280;
-              if (256 > ca.field_c) {
-                stackIn_79_4 = ca.field_c;
+              if (256 > LoginCredentials.field_c) {
+                stackIn_79_4 = LoginCredentials.field_c;
               } else {
-                stackIn_79_4 = -ca.field_c + 512;
+                stackIn_79_4 = -LoginCredentials.field_c + 512;
               }
               SoftwareRasterizer.fillCircleAlpha(stackIn_78_0, stackIn_78_1, stackIn_78_2, stackIn_78_3, stackIn_79_4 >> 1);
               stackIn_81_0 = 2 + var1_int + var3 / 2;
               stackIn_81_1 = 39 + (var2Lifetime1Lifetime1 + var4);
               stackIn_81_2 = 4;
               stackIn_81_3 = 16711680;
-              if (ca.field_c >= 256) {
-                stackIn_82_4 = -ca.field_c + 512;
+              if (LoginCredentials.field_c >= 256) {
+                stackIn_82_4 = -LoginCredentials.field_c + 512;
               } else {
-                stackIn_82_4 = ca.field_c;
+                stackIn_82_4 = LoginCredentials.field_c;
               }
               SoftwareRasterizer.fillCircleAlpha(stackIn_81_0, stackIn_81_1, stackIn_81_2, stackIn_81_3, stackIn_82_4 >> 1);
               stackIn_84_0 = -3 + (var1_int + var3 / 2);
               stackIn_84_1 = var2Lifetime1Lifetime1 + var4 + 39;
               stackIn_84_2 = 2;
               stackIn_84_3 = 16777215;
-              if (ca.field_c >= 256) {
-                stackIn_85_4 = 512 - ca.field_c;
+              if (LoginCredentials.field_c >= 256) {
+                stackIn_85_4 = 512 - LoginCredentials.field_c;
               } else {
-                stackIn_85_4 = ca.field_c;
+                stackIn_85_4 = LoginCredentials.field_c;
               }
               SoftwareRasterizer.fillCircleAlpha(stackIn_84_0, stackIn_84_1, stackIn_84_2, stackIn_84_3, stackIn_85_4 >> 1);
               stackIn_87_0 = 2 + var3 / 2 + var1_int;
               stackIn_87_1 = 39 + (var4 + var2Lifetime1Lifetime1);
               stackIn_87_2 = 2;
               stackIn_87_3 = 16777215;
-              if (ca.field_c < 256) {
-                stackIn_88_4 = ca.field_c;
+              if (LoginCredentials.field_c < 256) {
+                stackIn_88_4 = LoginCredentials.field_c;
               } else {
-                stackIn_88_4 = 512 - ca.field_c;
+                stackIn_88_4 = 512 - LoginCredentials.field_c;
               }
               SoftwareRasterizer.fillCircleAlpha(stackIn_87_0, stackIn_87_1, stackIn_87_2, stackIn_87_3, stackIn_88_4 >> 1);
               SoftwareRasterizer.resetClip();
@@ -381,10 +381,10 @@ final class BridgeMissionScript extends MissionScript {
               stackIn_99_2 = var5 << 1;
               stackIn_99_3 = var5 << 1;
               stackIn_99_4 = 16711680;
-              if (ca.field_c < 256) {
-                stackIn_100_5 = ca.field_c;
+              if (LoginCredentials.field_c < 256) {
+                stackIn_100_5 = LoginCredentials.field_c;
               } else {
-                stackIn_100_5 = 512 - ca.field_c;
+                stackIn_100_5 = 512 - LoginCredentials.field_c;
               }
               SoftwareRasterizer.fillRectangleAlpha(stackIn_99_0, stackIn_99_1, stackIn_99_2, stackIn_99_3, stackIn_99_4, stackIn_100_5 >> 1);
               var5Lifetime1 = 15;
@@ -393,10 +393,10 @@ final class BridgeMissionScript extends MissionScript {
               stackIn_102_2 = var5Lifetime1 << 1;
               stackIn_102_3 = var5Lifetime1 << 1;
               stackIn_102_4 = 16711680;
-              if (ca.field_c < 256) {
-                stackIn_103_5 = ca.field_c;
+              if (LoginCredentials.field_c < 256) {
+                stackIn_103_5 = LoginCredentials.field_c;
               } else {
-                stackIn_103_5 = -ca.field_c + 512;
+                stackIn_103_5 = -LoginCredentials.field_c + 512;
               }
               SoftwareRasterizer.fillRectangleAlpha(stackIn_102_0, stackIn_102_1, stackIn_102_2, stackIn_102_3, stackIn_102_4, stackIn_103_5 >> 2);
               var5Lifetime2 = 16;
@@ -405,10 +405,10 @@ final class BridgeMissionScript extends MissionScript {
               stackIn_105_2 = var5Lifetime2 << 1;
               stackIn_105_3 = var5Lifetime2 << 1;
               stackIn_105_4 = 16711680;
-              if (256 > ca.field_c) {
-                stackIn_106_5 = ca.field_c;
+              if (256 > LoginCredentials.field_c) {
+                stackIn_106_5 = LoginCredentials.field_c;
               } else {
-                stackIn_106_5 = 512 - ca.field_c;
+                stackIn_106_5 = 512 - LoginCredentials.field_c;
               }
               SoftwareRasterizer.fillRectangleAlpha(stackIn_105_0, stackIn_105_1, stackIn_105_2, stackIn_105_3, stackIn_105_4, stackIn_106_5 >> 3);
             }
@@ -583,8 +583,8 @@ final class BridgeMissionScript extends MissionScript {
         int var4_int = 0;
         int var5 = 0;
         int var3;
-        oj[] var4;
-        oj var6;
+        WorldEntity[] var4;
+        WorldEntity var6;
         int var7;
         GridPoint var8;
         int var3Lifetime1;
@@ -619,7 +619,7 @@ final class BridgeMissionScript extends MissionScript {
           var3Lifetime2 = SocketArchiveNetworkClient.a(var8, (byte) -117, this.field_l);
           if (var3Lifetime2 < 2) {
             this.field_g = true;
-            ca.a((double)(this.field_l.field_e + 1), 0, (double)this.field_l.field_g + 1.5, true, 128);
+            LoginCredentials.a((double)(this.field_l.field_e + 1), 0, (double)this.field_l.field_g + 1.5, true, 128);
           }
         } else {
           if (ha.field_t == 9 &&
@@ -682,7 +682,7 @@ final class BridgeMissionScript extends MissionScript {
 
     public BridgeMissionScript() {
         this.field_h = new GridPoint[6];
-        this.field_e = new oj[10];
+        this.field_e = new WorldEntity[10];
     }
 
     static {

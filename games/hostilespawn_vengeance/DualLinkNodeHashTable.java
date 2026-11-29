@@ -36,7 +36,7 @@ final class DualLinkNodeHashTable {
             return stackIn_4_0;
           }
           if (63 < var2_int) {
-            stackIn_8_0 = hb.field_v;
+            stackIn_8_0 = StrongReferenceCacheEntry.field_v;
             return stackIn_8_0;
           }
           for (var3 = 0; var2_int > var3; var3++) {
@@ -74,7 +74,7 @@ final class DualLinkNodeHashTable {
         }
     }
 
-    final static void drawGameplayHud(int param0, oj param1) {
+    final static void drawGameplayHud(int param0, WorldEntity param1) {
         int var2_int = 0;
         int var3 = 0;
         int var4 = 0;

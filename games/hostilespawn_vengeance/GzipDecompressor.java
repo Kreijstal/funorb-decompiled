@@ -72,7 +72,7 @@ final class GzipDecompressor {
     }
 
     final static void a(int param0) {
-        he.field_y = null;
+        MissionMusicFader.field_y = null;
         vh.field_d = null;
         if (param0 != 1) {
           field_c = (boolean[]) null;

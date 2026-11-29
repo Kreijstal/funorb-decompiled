@@ -45,9 +45,9 @@ final class wk {
         var4 = stackIn_11_0;
         qa.field_f = var8.readString(32);
         if (var4 == 0) {
-          qg.field_o = qa.field_f;
+          PositionalAmbientSoundLoop.field_o = qa.field_f;
         } else {
-          qg.field_o = var8.readString(32);
+          PositionalAmbientSoundLoop.field_o = var8.readString(32);
         }
         if (lb.field_b == 1) {
           var8.readUnsignedShort(8);
@@ -67,7 +67,7 @@ final class wk {
         try {
           var9 = le.field_ub.a(var5, 1);
           DirectByteStorage.field_f = var9.d((byte) -53);
-          if (!qg.field_o.equals(qg.field_r)) {
+          if (!PositionalAmbientSoundLoop.field_o.equals(PositionalAmbientSoundLoop.field_r)) {
             stackIn_24_0 = var9.field_w;
           } else {
             stackIn_24_0 = null;
@@ -115,9 +115,9 @@ final class wk {
     final static void b(int param0) {
         int var3 = 0;
         RuntimeException var1 = null;
-        oj var2 = null;
+        WorldEntity var2 = null;
         int var4 = 0;
-        p var5 = null;
+        WorldObject var5 = null;
         RuntimeException decompiledCaughtException = null;
         var4 = HostileSpawn.field_I ? 1 : 0;
         try {

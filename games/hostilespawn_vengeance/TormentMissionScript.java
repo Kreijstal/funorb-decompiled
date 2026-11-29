@@ -90,7 +90,7 @@ final class TormentMissionScript extends MissionScript {
         this.field_d = new MissionTextPrompt(we.field_h, 0, 0, 140);
         this.field_d.field_l = (this.field_i.field_e + 4) * 24;
         this.field_d.field_d = (this.field_i.field_g - 1) * 24;
-        this.field_k = new MissionTextPrompt(ch.field_f, this.field_m.field_e * 24, (this.field_m.field_g + 2) * 24);
+        this.field_k = new MissionTextPrompt(AudioPresetFader.field_f, this.field_m.field_e * 24, (this.field_m.field_g + 2) * 24);
         CrossfadingMidiPcmStream.a(14, param0 ^ 1);
         LabeledWidgetContainer.field_E.setCoordinates(-1, param0 + 8360, -1);
     }

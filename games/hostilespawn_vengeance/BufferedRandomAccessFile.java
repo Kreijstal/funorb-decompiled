@@ -248,7 +248,7 @@ final class BufferedRandomAccessFile {
         field_o = null;
     }
 
-    final static void a(boolean param0, int param1, p param2, int param3) {
+    final static void a(boolean param0, int param1, WorldObject param2, int param3) {
         int var12 = 0;
         int var13 = 0;
         int var14 = 0;
@@ -319,17 +319,17 @@ final class BufferedRandomAccessFile {
         if (param0 != -1) {
           field_n = (String) null;
         }
-        if (p.field_a != null) {
-          return p.field_a;
+        if (WorldObject.field_a != null) {
+          return WorldObject.field_a;
         }
         return (java.applet.Applet) ((Object) RegistrationAgreementPane.field_E);
     }
 
-    final static void a(int param0, oj param1) {
+    final static void a(int param0, WorldEntity param1) {
         try {
           if (param0 != 3) {
-            p var3 = (p) null;
-            BufferedRandomAccessFile.a(false, -123, (p) null, 64);
+            WorldObject var3 = (WorldObject) null;
+            BufferedRandomAccessFile.a(false, -123, (WorldObject) null, 64);
           }
           FullscreenFocusCanvas.a(param1.field_M, false);
           param1.field_M = 0;
@@ -343,8 +343,8 @@ final class BufferedRandomAccessFile {
           throw new IOException();
         }
         if (param1 < 83) {
-          p var5 = (p) null;
-          BufferedRandomAccessFile.a(false, 118, (p) null, 42);
+          WorldObject var5 = (WorldObject) null;
+          BufferedRandomAccessFile.a(false, 118, (WorldObject) null, 42);
         }
         this.field_h = param0;
     }

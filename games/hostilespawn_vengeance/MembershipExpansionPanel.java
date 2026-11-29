@@ -281,9 +281,9 @@ final class MembershipExpansionPanel {
             var3 = this.field_f * (var7.field_i + 60) / q.field_k;
             var4 = var3 - 30;
             if (!this.field_j) {
-              la.a(256 * (-var4 + var7.field_i) / 30, param0 + 108, var7, 9, var4 * -256 / 30, 58);
+              TextIdentifierCredentials.a(256 * (-var4 + var7.field_i) / 30, param0 + 108, var7, 9, var4 * -256 / 30, 58);
             } else {
-              la.a(var4 * -256 / 30, 126, var2Lifetime1, 9, 256 * (-var4 + var7.field_i) / 30, 58);
+              TextIdentifierCredentials.a(var4 * -256 / 30, 126, var2Lifetime1, 9, 256 * (-var4 + var7.field_i) / 30, 58);
             }
           }
         }
@@ -562,7 +562,7 @@ final class MembershipExpansionPanel {
           CursorNodeHashTable.field_b.drawFlippedHorizontal(558, 257);
           if (CachedArchiveSource.field_m > 257 &&
             CachedArchiveSource.field_m < 290) {
-            var2Lifetime2 = 40 + (40 * la.a(this.field_v << 4, false) >> 16);
+            var2Lifetime2 = 40 + (40 * TextIdentifierCredentials.a(this.field_v << 4, false) >> 16);
             if (var2Lifetime2 > 0) {
               if (j.field_c > 9 &&
                 82 > j.field_c) {

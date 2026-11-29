@@ -21,7 +21,7 @@ final class HighscorePlayerNameEntry {
         field_a = null;
     }
 
-    final static void drawEffectSprite(p param0, int param1, byte param2, int param3) {
+    final static void drawEffectSprite(WorldObject param0, int param1, byte param2, int param3) {
         try {
           int var4_int = -72 % ((param2 + 34) / 41);
           om.field_d.a(true, 128, (int)param0.field_c + 128, param1, param3);

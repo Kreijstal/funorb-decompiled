@@ -17,7 +17,7 @@ final class NightmareMissionScript extends MissionScript {
     private MissionTextPrompt field_D;
     private MissionTextPrompt field_q;
     private MissionTextPrompt field_y;
-    private oj field_x;
+    private WorldEntity field_x;
     private GridPoint field_u;
     private GridPoint field_z;
     private MissionTextPrompt field_p;
@@ -144,7 +144,7 @@ final class NightmareMissionScript extends MissionScript {
         return 1;
     }
 
-    final void onSecurityConsoleActivated(int param0, oj param1) {
+    final void onSecurityConsoleActivated(int param0, WorldEntity param1) {
         int var4 = 0;
         GridPoint var5 = null;
         RuntimeException stackIn_15_0 = null;

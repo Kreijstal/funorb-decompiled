@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ch {
+class AudioPresetFader {
     static IntrusiveDeque field_p;
     static int field_e;
     private double field_l;
@@ -20,7 +20,7 @@ class ch {
     private int field_m;
     static String field_k;
 
-    void b(int param0) {
+    void updateFade(int param0) {
         if (param0 != -24) {
           return;
         }
@@ -58,17 +58,17 @@ class ch {
         field_k = null;
     }
 
-    final void a(int param0, int param1) {
+    final void fadeToDefaultPreset(int param0, int param1) {
         if (0.0 != this.field_l) {
           if (param1 == 8000) {
             this.field_m = 0;
-            this.field_n.a(this.a(0, (byte) 55), param0, -1702);
+            this.field_n.a(this.getChannelLevelPreset(0, (byte) 55), param0, -1702);
             this.field_i = -this.field_l / (double)param0;
             return;
           }
-          this.a(97);
+          this.resetFade(97);
           this.field_m = 0;
-          this.field_n.a(this.a(0, (byte) 55), param0, -1702);
+          this.field_n.a(this.getChannelLevelPreset(0, (byte) 55), param0, -1702);
           this.field_i = -this.field_l / (double)param0;
           return;
         }
@@ -77,17 +77,17 @@ class ch {
         }
         if (param1 == 8000) {
           this.field_m = 0;
-          this.field_n.a(this.a(0, (byte) 55), param0, -1702);
+          this.field_n.a(this.getChannelLevelPreset(0, (byte) 55), param0, -1702);
           this.field_i = -this.field_l / (double)param0;
           return;
         }
-        this.a(97);
+        this.resetFade(97);
         this.field_m = 0;
-        this.field_n.a(this.a(0, (byte) 55), param0, -1702);
+        this.field_n.a(this.getChannelLevelPreset(0, (byte) 55), param0, -1702);
         this.field_i = -this.field_l / (double)param0;
     }
 
-    void a(int param0) {
+    void resetFade(int param0) {
         if (param0 != 256) {
           return;
         }
@@ -107,7 +107,7 @@ class ch {
         HostileRevenantMissionScript.field_l = 0;
     }
 
-    private final AudioChannelLevels a(int param0, byte param1) {
+    private final AudioChannelLevels getChannelLevelPreset(int param0, byte param1) {
         if (param1 != 55) {
           field_d = (String) null;
           return this.field_g[param0];
@@ -115,7 +115,7 @@ class ch {
         return this.field_g[param0];
     }
 
-    ch(VolumeRampingMidiPcmStream param0, AudioChannelLevels[] param1) {
+    AudioPresetFader(VolumeRampingMidiPcmStream param0, AudioChannelLevels[] param1) {
         this.field_o = 8000;
         this.field_c = 0L;
         this.field_j = 100;
@@ -127,7 +127,7 @@ class ch {
         }
     }
 
-    final boolean b(int param0, byte param1) {
+    final boolean fadeToPreset(int param0, byte param1) {
         double var3 = 0.0;
         int var5 = 0;
         double var3Lifetime1;
@@ -139,15 +139,15 @@ class ch {
           this.field_m = param0;
           var3 = (double)this.field_m - this.field_l;
           var5 = var3 < 0.0 ? this.field_o : this.field_j;
-          this.field_n.a(this.a(this.field_m, (byte) 55), var5, -1702);
+          this.field_n.a(this.getChannelLevelPreset(this.field_m, (byte) 55), var5, -1702);
           this.field_i = var3 / (double)var5;
           return true;
         }
-        this.a(65, 114);
+        this.fadeToDefaultPreset(65, 114);
         this.field_m = param0;
         var3Lifetime1 = (double)this.field_m - this.field_l;
         var5Lifetime1 = var3Lifetime1 < 0.0 ? this.field_o : this.field_j;
-        this.field_n.a(this.a(this.field_m, (byte) 55), var5Lifetime1, -1702);
+        this.field_n.a(this.getChannelLevelPreset(this.field_m, (byte) 55), var5Lifetime1, -1702);
         this.field_i = var3Lifetime1 / (double)var5Lifetime1;
         return true;
     }

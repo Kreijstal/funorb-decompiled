@@ -31,7 +31,7 @@ final class ArchiveIndex {
         if (param2 != -1) {
           ArchiveIndex.clearStaticReferences(41);
         }
-        qg.field_l = param1;
+        PositionalAmbientSoundLoop.field_l = param1;
     }
 
     final static void a(java.applet.Applet param0, String param1, byte param2, boolean param3) {

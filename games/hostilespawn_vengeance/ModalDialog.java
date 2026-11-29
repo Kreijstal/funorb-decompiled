@@ -115,12 +115,12 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
     }
 
-    final static ca a(boolean param0, String param1, long param2, String param3, int param4) {
+    final static LoginCredentials a(boolean param0, String param1, long param2, String param3, int param4) {
         int var6_int = 0;
         RuntimeException var6 = null;
-        vk stackIn_5_0 = null;
-        la stackIn_7_0 = null;
-        uh stackIn_9_0 = null;
+        TypeZeroEncodedNameCredentials stackIn_5_0 = null;
+        TextIdentifierCredentials stackIn_7_0 = null;
+        EncodedNameCredentials stackIn_9_0 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -131,15 +131,15 @@ abstract class ModalDialog extends DequeWidgetContainer {
           var6_int = -6 / ((param4 + 59) / 39);
           if (param2 == 0L &&
             param1 != null) {
-            stackIn_7_0 = new la(param1, param3);
-            return (ca) ((Object) stackIn_7_0);
+            stackIn_7_0 = new TextIdentifierCredentials(param1, param3);
+            return (LoginCredentials) ((Object) stackIn_7_0);
           }
           if (!param0) {
-            stackIn_9_0 = new uh(param2, param3);
-            return (ca) ((Object) stackIn_9_0);
+            stackIn_9_0 = new EncodedNameCredentials(param2, param3);
+            return (LoginCredentials) ((Object) stackIn_9_0);
           }
-          stackIn_5_0 = new vk(param2, param3);
-          return (ca) ((Object) stackIn_5_0);
+          stackIn_5_0 = new TypeZeroEncodedNameCredentials(param2, param3);
+          return (LoginCredentials) ((Object) stackIn_5_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;

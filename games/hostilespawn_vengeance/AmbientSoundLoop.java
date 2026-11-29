@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class lf {
+class AmbientSoundLoop {
     int field_a;
     private RawPcmStream field_e;
     int field_d;
@@ -18,7 +18,7 @@ class lf {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        oj var6 = null;
+        WorldEntity var6 = null;
         int var8 = 0;
         RgbSprite var9 = null;
         var8 = HostileSpawn.field_I ? 1 : 0;
@@ -63,8 +63,8 @@ class lf {
         }
     }
 
-    void a(int param0, int param1, oj param2) {
-        oj var5 = null;
+    void updateTargetVolume(int param0, int param1, WorldEntity param2) {
+        WorldEntity var5 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -72,8 +72,8 @@ class lf {
         RuntimeException var4 = null;
         try {
           if (param1 != 576) {
-            var5 = (oj) null;
-            this.a(49, 28, (oj) null);
+            var5 = (WorldEntity) null;
+            this.updateTargetVolume(49, 28, (WorldEntity) null);
           }
           if (this.field_c != param0) {
             if (this.field_d <= this.field_b) {
@@ -101,7 +101,7 @@ class lf {
         }
     }
 
-    final void a(int param0) {
+    final void stopLoop(int param0) {
         if (null != this.field_e) {
           eh.field_c.removeChildStream(this.field_e);
           this.field_e = null;
@@ -111,7 +111,7 @@ class lf {
         }
     }
 
-    lf(int param0, int param1, int param2) {
+    AmbientSoundLoop(int param0, int param1, int param2) {
         this.field_a = param2;
         this.field_c = param0;
         this.field_b = param1;
@@ -123,10 +123,10 @@ class lf {
         im.field_e.drawAllLayers(0, 0, (byte) 126);
     }
 
-    lf() {
+    AmbientSoundLoop() {
     }
 
-    final void b(int param0) {
+    final void updateLoopPlayback(int param0) {
         if (this.field_d > 0) {
           if (null == this.field_e &&
             null != PcmOutputWorker.field_c &&
@@ -143,10 +143,10 @@ class lf {
           }
         }
         if (param0 <= 25) {
-          lf.a((byte) -50);
+          AmbientSoundLoop.a((byte) -50);
         }
         if (this.field_e != null) {
-          this.field_e.setVolume(this.field_d * uh.field_i / 64);
+          this.field_e.setVolume(this.field_d * EncodedNameCredentials.field_i / 64);
         }
     }
 

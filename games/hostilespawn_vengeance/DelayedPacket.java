@@ -16,7 +16,7 @@ final class DelayedPacket extends IntrusiveNode {
     static eg field_o;
     static boolean field_t;
 
-    final static void a(int param0, int param1, GridPoint param2, boolean param3, og param4, GridPoint param5, int param6, int param7, boolean param8, oj param9, int param10, int param11, int param12, int param13, int param14, int param15, GridPoint param16) {
+    final static void a(int param0, int param1, GridPoint param2, boolean param3, og param4, GridPoint param5, int param6, int param7, boolean param8, WorldEntity param9, int param10, int param11, int param12, int param13, int param14, int param15, GridPoint param16) {
         int fieldTemp$0 = 0;
         og dupTemp$1 = null;
         og dupTemp$2 = null;
@@ -62,7 +62,7 @@ final class DelayedPacket extends IntrusiveNode {
         StringBuilder stackIn_486_1 = null;
         String stackIn_487_2 = null;
         RuntimeException decompiledCaughtException = null;
-        oj var17 = null;
+        WorldEntity var17 = null;
         RuntimeException var17_ref = null;
         double var18 = 0.0;
         int var20 = 0;
@@ -171,7 +171,7 @@ final class DelayedPacket extends IntrusiveNode {
             if (var22 != 1) {
               if (var22 != 2) {
                 if (var22 == 3) {
-                  param9.a(225, -64.0 + param9.field_c, param7);
+                  param9.turnTowardHeading(225, -64.0 + param9.field_c, param7);
                   if (param9.field_c % 64.0 < 4.0) {
                     param9.field_w = 1;
                     param9.field_c = Math.floor(param9.field_c / 64.0) * 64.0;
@@ -231,7 +231,7 @@ final class DelayedPacket extends IntrusiveNode {
                             param5.copyCoordinatesFrom((byte) 46, param16);
                             param5.subtractCoordinates(param2, 24161);
                             var18 = param5.directionInAngleUnits(25124);
-                            param9.a(225, var18, 5);
+                            param9.turnTowardHeading(225, var18, 5);
                           } else {
                             if (param9.field_i != 27) {
                               regionExit1: {
@@ -278,7 +278,7 @@ final class DelayedPacket extends IntrusiveNode {
                               param5.copyCoordinatesFrom((byte) 46, param16);
                               param5.subtractCoordinates(param2, 24161);
                               var18 = param5.directionInAngleUnits(25124);
-                              param9.a(225, var18, 5);
+                              param9.turnTowardHeading(225, var18, 5);
                             } else {
                               var22 = param9.field_z % LockdownMissionScript.field_i[4].length;
                               if (var22 >= 14 &&
@@ -297,7 +297,7 @@ final class DelayedPacket extends IntrusiveNode {
                               param5.copyCoordinatesFrom((byte) 46, param16);
                               param5.subtractCoordinates(param2, 24161);
                               var18 = param5.directionInAngleUnits(25124);
-                              param9.a(225, var18, 5);
+                              param9.turnTowardHeading(225, var18, 5);
                             }
                           }
                         }
@@ -309,7 +309,7 @@ final class DelayedPacket extends IntrusiveNode {
                   } else {
                     if (var22 == 5) {
                       param9.field_l.a(25302, true, param9.field_K, param9.field_t, AccountSessionSnapshot.field_a, 1, param9.field_j);
-                      param9.b((byte) 117);
+                      param9.normalizeSubtilePosition((byte) 117);
                       var22_ref_bd____ = param9.e(127);
                       var23 = 3;
                       if (var22_ref_bd____ != null &&
@@ -327,7 +327,7 @@ final class DelayedPacket extends IntrusiveNode {
                         }
                         if (param9.field_i == 8) {
                           for (var24 = 0; var24 < 10; var24++) {
-                            TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new oj(param9.field_j, 3, rl.field_c);
+                            TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param9.field_j, 3, rl.field_c);
                             ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
                           }
                         }
@@ -338,7 +338,7 @@ final class DelayedPacket extends IntrusiveNode {
                   }
                 }
               } else {
-                param9.a(225, param9.field_c + 64.0, param7);
+                param9.turnTowardHeading(225, param9.field_c + 64.0, param7);
                 if (4.0 > param9.field_c % 64.0) {
                   param9.field_w = 1;
                   param9.field_c = 64.0 * Math.floor(param9.field_c / 64.0);
@@ -500,7 +500,7 @@ final class DelayedPacket extends IntrusiveNode {
                         }
                         if (ClientLookupTables.field_a == 0 &&
                           Math.random() < 0.4) {
-                          var38 = uh.field_i;
+                          var38 = EncodedNameCredentials.field_i;
                           if (param11 >= 4 ||
                             param15 >= 4) {
                             var38 = var38 / 2;
@@ -515,7 +515,7 @@ final class DelayedPacket extends IntrusiveNode {
                         }
                         if (ClientLookupTables.field_a == 0 &&
                           Math.random() < 0.4) {
-                          var38 = uh.field_i;
+                          var38 = EncodedNameCredentials.field_i;
                           if (param11 >= 4 ||
                             4 <= param15) {
                             var38 = var38 / 2;
@@ -533,7 +533,7 @@ final class DelayedPacket extends IntrusiveNode {
                         param9.field_z = param9.field_z + 1;
                       }
                     }
-                    param9.a(225, var18, 3);
+                    param9.turnTowardHeading(225, var18, 3);
                     MatchingFieldValidator.field_r = param9.a(AccountSessionSnapshot.field_a, 128, param6);
                     if (MatchingFieldValidator.field_r[0] ||
                       MatchingFieldValidator.field_r[1]) {
@@ -657,7 +657,7 @@ final class DelayedPacket extends IntrusiveNode {
                     if (var37 != 0) {
                       var18 = 64.0;
                     }
-                    param9.a(225, var18, 3);
+                    param9.turnTowardHeading(225, var18, 3);
                     if (64.0 == var18 ||
                       192.0 == var18) {
                       if (0.5 > param4.field_a) {
@@ -688,13 +688,13 @@ final class DelayedPacket extends IntrusiveNode {
                       param9.field_s = true;
                     }
                     var39 = var38 / 2;
-                    param9.a(225, var18, 1);
+                    param9.turnTowardHeading(225, var18, 1);
                     MatchingFieldValidator.field_r = param9.a(AccountSessionSnapshot.field_a, 128, var39);
                     var38 = var38 - var39;
                     if (!MatchingFieldValidator.field_r[0] &&
                       !MatchingFieldValidator.field_r[1]) {
                     }
-                    param9.a(225, var18, 1);
+                    param9.turnTowardHeading(225, var18, 1);
                     MatchingFieldValidator.field_r = param9.a(AccountSessionSnapshot.field_a, 128, var38);
                     if (!MatchingFieldValidator.field_r[0] &&
                       !MatchingFieldValidator.field_r[1]) {
@@ -745,7 +745,7 @@ final class DelayedPacket extends IntrusiveNode {
                   param9.field_J = false;
                   if (var20 == 0) {
                     param9.field_w = 1;
-                    param9.a(225, var18, param14);
+                    param9.turnTowardHeading(225, var18, param14);
                   } else {
                     param9.field_w = 4;
                     param9.field_c = var18;
@@ -820,15 +820,15 @@ final class DelayedPacket extends IntrusiveNode {
             if (4 != param9.field_w) {
               var22 = ScoreLookupAndRoutefindingState.field_c[param9.field_j.getClampedTileIndex(-4)];
               if (0 < var22) {
-                lj.field_q = lj.field_q + var22 * 50;
+                WeightedCacheEntry.field_q = WeightedCacheEntry.field_q + var22 * 50;
               }
             } else {
-              lj.field_q = 256;
+              WeightedCacheEntry.field_q = 256;
             }
-            if (lj.field_q >= 20) {
+            if (WeightedCacheEntry.field_q >= 20) {
               return;
             }
-            lj.field_q = 20;
+            WeightedCacheEntry.field_q = 20;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -966,7 +966,7 @@ final class DelayedPacket extends IntrusiveNode {
         }
     }
 
-    final static void a(p param0, byte param1, int[] param2, int param3, int[] param4, int[] param5) {
+    final static void a(WorldObject param0, byte param1, int[] param2, int param3, int[] param4, int[] param5) {
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -988,7 +988,7 @@ final class DelayedPacket extends IntrusiveNode {
         int var14 = 0;
         var14 = HostileSpawn.field_I ? 1 : 0;
         try {
-          param0.a(param1 ^ -8463);
+          param0.normalizeGridCoordinates(param1 ^ -8463);
           param0.field_e = 0;
           if (param1 != -116) {
             DelayedPacket.d(49);
@@ -1003,7 +1003,7 @@ final class DelayedPacket extends IntrusiveNode {
             if (var6_int < 104) {
               var8.a(5, (byte) 94, var9);
               var6_int++;
-              param0.a(param1 + 8689);
+              param0.normalizeGridCoordinates(param1 + 8689);
               var12 = var7.getClampedTileIndex(-4);
               if (var11 == 0 &&
                 !ResizableModalDialog.field_Z &&
@@ -1097,7 +1097,7 @@ final class DelayedPacket extends IntrusiveNode {
           var4_int = param0.getGroupIdByName((byte) -2, param2);
           if (param1 < 88) {
             var6 = (GridPoint) null;
-            DelayedPacket.a(36, -95, (GridPoint) null, true, (og) null, (GridPoint) null, 63, -21, false, (oj) null, -5, 22, 60, 105, 79, 88, (GridPoint) null);
+            DelayedPacket.a(36, -95, (GridPoint) null, true, (og) null, (GridPoint) null, 63, -21, false, (WorldEntity) null, -5, 22, 60, 105, 79, 88, (GridPoint) null);
           }
           var5 = param0.getFileIdByName(var4_int, param3, -1);
           stackIn_3_0 = ne.a(44, param0, var5, var4_int);

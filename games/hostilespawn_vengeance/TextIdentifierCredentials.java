@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class la extends ca {
+final class TextIdentifierCredentials extends LoginCredentials {
     static RgbSprite field_e;
     static String field_i;
     private String field_j;
@@ -81,7 +81,7 @@ final class la extends ca {
               var3 = (String) (JavaScriptBridge.callWithoutArguments("getcookies", param0, param1 - 10419));
               var4 = RichTextWidget.a(var3, -44, ';');
               if (param1 != 10295) {
-                la.b(-103);
+                TextIdentifierCredentials.b(-103);
               }
               for (var5 = 0; var4.length > var5; var5++) {
                 var6 = var4[var5].indexOf('=');
@@ -133,7 +133,7 @@ final class la extends ca {
         eb.field_e.dispose();
     }
 
-    final void a(PacketBuffer param0, int param1) {
+    final void writeCredentials(PacketBuffer param0, int param1) {
         try {
           param0.writeCircumfixedString(120, this.field_j);
           if (param1 >= -94) {
@@ -153,7 +153,7 @@ final class la extends ca {
           return;
         }
         java.applet.Applet var3 = (java.applet.Applet) null;
-        la.isAppletStartupMarkerSet((java.applet.Applet) null, 68);
+        TextIdentifierCredentials.isAppletStartupMarkerSet((java.applet.Applet) null, 68);
         StartupCanvasAndEntityShadows.field_b = gm.field_k[param1];
     }
 
@@ -269,7 +269,7 @@ final class la extends ca {
         }
     }
 
-    final bl a(boolean param0) {
+    final bl getCredentialKind(boolean param0) {
         if (param0) {
           field_i = (String) null;
           return ArchiveProvider.field_a;
@@ -305,7 +305,7 @@ final class la extends ca {
         field_i = null;
     }
 
-    la(String param0, String param1) {
+    TextIdentifierCredentials(String param0, String param1) {
         try {
           this.field_f = param1;
           this.field_j = param0;

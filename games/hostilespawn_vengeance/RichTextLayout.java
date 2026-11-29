@@ -13,7 +13,7 @@ final class RichTextLayout extends TextLayout {
     private BitmapFont field_q;
     private int field_t;
     private int field_r;
-    static he field_s;
+    static MissionMusicFader field_s;
     static int field_i;
     static ResourceArchive field_m;
     private String field_l;

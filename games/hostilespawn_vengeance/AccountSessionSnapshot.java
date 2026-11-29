@@ -24,7 +24,7 @@ final class AccountSessionSnapshot {
     static boolean[] field_b;
     private boolean field_n;
 
-    final static void writeGameLoginPacket(ca param0, byte param1, int param2, boolean param3, boolean param4) {
+    final static void writeGameLoginPacket(LoginCredentials param0, byte param1, int param2, boolean param3, boolean param4) {
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -34,21 +34,21 @@ final class AccountSessionSnapshot {
         int var6 = 0;
         String var7 = null;
         try {
-          he.field_s[0] = jk.field_b.nextInt();
-          he.field_s[1] = jk.field_b.nextInt();
-          he.field_s[3] = (int)NetworkGameClient.field_y;
-          he.field_s[2] = (int)(NetworkGameClient.field_y >> 32);
+          MissionMusicFader.field_s[0] = jk.field_b.nextInt();
+          MissionMusicFader.field_s[1] = jk.field_b.nextInt();
+          MissionMusicFader.field_s[3] = (int)NetworkGameClient.field_y;
+          MissionMusicFader.field_s[2] = (int)(NetworkGameClient.field_y >> 32);
           NightmareMissionScript.field_s.field_i = 0;
-          NightmareMissionScript.field_s.writeInt(he.field_s[0], param1 ^ -25324);
-          NightmareMissionScript.field_s.writeInt(he.field_s[1], param1 ^ -25324);
+          NightmareMissionScript.field_s.writeInt(MissionMusicFader.field_s[0], param1 ^ -25324);
+          NightmareMissionScript.field_s.writeInt(MissionMusicFader.field_s[1], param1 ^ -25324);
           if (param1 != -73) {
             return;
           }
-          NightmareMissionScript.field_s.writeInt(he.field_s[2], 25251);
-          NightmareMissionScript.field_s.writeInt(he.field_s[3], 25251);
+          NightmareMissionScript.field_s.writeInt(MissionMusicFader.field_s[2], 25251);
+          NightmareMissionScript.field_s.writeInt(MissionMusicFader.field_s[3], 25251);
           CheckboxWidgetRenderer.writeClientRandomSeed(24, NightmareMissionScript.field_s);
           NightmareMissionScript.field_s.writeShort((byte) -128, param2);
-          param0.a(NightmareMissionScript.field_s, -99);
+          param0.writeCredentials(NightmareMissionScript.field_s, -99);
           s.field_b.field_i = 0;
           if (!param3) {
             s.field_b.writeByte(param1 ^ -41, 16);
@@ -348,7 +348,7 @@ final class AccountSessionSnapshot {
         } else {
           this.field_o = null;
         }
-        this.field_r = qg.field_o;
+        this.field_r = PositionalAmbientSoundLoop.field_o;
         this.field_s = DirectByteStorage.field_f;
         this.field_f = lb.field_b;
         this.field_k = ja.field_c;

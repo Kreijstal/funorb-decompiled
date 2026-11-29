@@ -160,7 +160,7 @@ final class BoundedRandomAccessFile {
               }
               s.field_b.field_i = 0;
               s.field_b.writeByte(94, 14);
-              s.field_b.writeByte(89, AchievementNotification.field_i.a(false).field_a);
+              s.field_b.writeByte(89, AchievementNotification.field_i.getCredentialKind(false).field_a);
               RichTextLayout.d(-1, -22370);
               rc.field_a = MouseInput.field_h;
             }
@@ -238,15 +238,15 @@ final class BoundedRandomAccessFile {
                   qj.field_h[var8] = AsyncUrlDownload.field_g.readSignedByte(0);
                 }
               }
-              qg.field_r = AsyncUrlDownload.field_g.readString(32);
-              var13 = (CharSequence) ((Object) qg.field_r);
+              PositionalAmbientSoundLoop.field_r = AsyncUrlDownload.field_g.readString(32);
+              var13 = (CharSequence) ((Object) PositionalAmbientSoundLoop.field_r);
               GameAppletShell.field_c = mf.a(false, var13);
-              ca.field_a = AsyncUrlDownload.field_g.readUnsignedByte(32270);
+              LoginCredentials.field_a = AsyncUrlDownload.field_g.readUnsignedByte(32270);
               rc.field_a = MouseInput.field_d;
-              if (AchievementNotification.field_i.a(false) == ArchiveProvider.field_a) {
+              if (AchievementNotification.field_i.getCredentialKind(false) == ArchiveProvider.field_a) {
                 AccountConnectionPhase.field_b.rememberLoginMethod((byte) -126, BufferedRandomAccessFile.c(-1));
               } else {
-                if (AchievementNotification.field_i.a(false) == AccountSessionSnapshot.field_l) {
+                if (AchievementNotification.field_i.getCredentialKind(false) == AccountSessionSnapshot.field_l) {
                   wh.field_c.rememberLoginMethod((byte) -109, BufferedRandomAccessFile.c(-1));
                 }
               }
@@ -273,11 +273,11 @@ final class BoundedRandomAccessFile {
               if (ResizableModalDialog.field_S > 0) {
                 ArchiveIndex.field_g = true;
               }
-              s.field_b.setCipherSeed(he.field_s, 8);
+              s.field_b.setCipherSeed(MissionMusicFader.field_s, 8);
               for (var8Lifetime1 = 0; var8Lifetime1 < 4; var8Lifetime1++) {
-                he.field_s[var8Lifetime1] = he.field_s[var8Lifetime1] + 50;
+                MissionMusicFader.field_s[var8Lifetime1] = MissionMusicFader.field_s[var8Lifetime1] + 50;
               }
-              AsyncUrlDownload.field_g.setCipherSeed(he.field_s, 8);
+              AsyncUrlDownload.field_g.setCipherSeed(MissionMusicFader.field_s, 8);
               stackIn_79_0 = ImageProducerRasterBuffer.field_k;
               return stackIn_79_0;
             }

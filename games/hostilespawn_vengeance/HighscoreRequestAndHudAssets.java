@@ -16,7 +16,7 @@ final class HighscoreRequestAndHudAssets {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == 31465) {
-            stackIn_4_0 = hb.computeCrc32(0, -109, param2, param0);
+            stackIn_4_0 = StrongReferenceCacheEntry.computeCrc32(0, -109, param2, param0);
             return stackIn_4_0;
           }
           stackIn_2_0 = -46;
@@ -48,19 +48,19 @@ final class HighscoreRequestAndHudAssets {
 
     final static PendingHighscoreLookup getOrRequestHighscores(int param0, int param1, int param2, int param3, int param4) {
         int var6 = HostileSpawn.field_I ? 1 : 0;
-        PendingHighscoreLookup var5 = (PendingHighscoreLookup) (ch.field_p.beginForward(-23));
+        PendingHighscoreLookup var5 = (PendingHighscoreLookup) (AudioPresetFader.field_p.beginForward(-23));
         while (var5 != null) {
           if (~param3 == ~var5.field_j) {
             return var5;
           }
-          var5 = (PendingHighscoreLookup) (ch.field_p.nextForward(12684));
+          var5 = (PendingHighscoreLookup) (AudioPresetFader.field_p.nextForward(12684));
         }
         PendingHighscoreLookup var7 = new PendingHighscoreLookup();
         if (param1 == 6413) {
           var7.field_q = param0;
           var7.field_j = param3;
           var7.field_h = param4;
-          ch.field_p.addLast(var7, 112);
+          AudioPresetFader.field_p.addLast(var7, 112);
           rl.a(param2, var7, param1 + 746031541);
           return var7;
         }
@@ -68,7 +68,7 @@ final class HighscoreRequestAndHudAssets {
         var7.field_q = param0;
         var7.field_j = param3;
         var7.field_h = param4;
-        ch.field_p.addLast(var7, 112);
+        AudioPresetFader.field_p.addLast(var7, 112);
         rl.a(param2, var7, param1 + 746031541);
         return var7;
     }

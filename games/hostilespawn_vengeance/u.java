@@ -36,7 +36,7 @@ final class u {
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!q.field_g.a((byte) -117)) {
+          if (!q.field_g.suppressSpecialEntityUpdates((byte) -117)) {
             qj.a(-114, param2, param0, param1);
             AchievementNotification.c(param3 - 19706);
             if (null != PacketBuffer.field_p[0] &&
@@ -95,7 +95,7 @@ final class u {
             AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param1);
             AlphaWidgetContainer.field_F[ib.field_c].field_l.a(param4, -28860);
             AlphaWidgetContainer.field_F[ib.field_c].field_l.b(12.0, (double)var8, 118);
-            AlphaWidgetContainer.field_F[ib.field_c].b((byte) 117);
+            AlphaWidgetContainer.field_F[ib.field_c].normalizeSubtilePosition((byte) 117);
             AlphaWidgetContainer.field_F[ib.field_c].field_e = 0;
             AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;
             AlphaWidgetContainer.field_F[ib.field_c].field_i = param5;
@@ -104,7 +104,7 @@ final class u {
             AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param1);
             AlphaWidgetContainer.field_F[ib.field_c].field_l.a(param4, -28860);
             AlphaWidgetContainer.field_F[ib.field_c].field_l.b(12.0, (double)var8, 126);
-            AlphaWidgetContainer.field_F[ib.field_c].b((byte) 117);
+            AlphaWidgetContainer.field_F[ib.field_c].normalizeSubtilePosition((byte) 117);
             AlphaWidgetContainer.field_F[ib.field_c].field_e = 0;
             AlphaWidgetContainer.field_F[ib.field_c].field_h = 0;
             AlphaWidgetContainer.field_F[ib.field_c].field_i = param0;

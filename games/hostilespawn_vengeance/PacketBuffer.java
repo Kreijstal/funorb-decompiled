@@ -6,7 +6,7 @@ class PacketBuffer extends IntrusiveNode {
     static double field_h;
     int field_i;
     byte[] field_n;
-    static oj[] field_p;
+    static WorldEntity[] field_p;
     static String field_o;
     static int[] field_m;
     static long field_l;
@@ -242,7 +242,7 @@ class PacketBuffer extends IntrusiveNode {
 
     final boolean verifyTrailingCrc32(byte param0) {
         this.field_i = this.field_i - 4;
-        int var2 = hb.computeCrc32(0, -120, this.field_n, this.field_i);
+        int var2 = StrongReferenceCacheEntry.computeCrc32(0, -120, this.field_n, this.field_i);
         int var3 = this.readInt(8195);
         if (param0 != -4) {
           field_m = (int[]) null;
@@ -386,7 +386,7 @@ class PacketBuffer extends IntrusiveNode {
         }
         this.writeByte(84, param1 & 127);
         if (param0) {
-          field_p = (oj[]) null;
+          field_p = (WorldEntity[]) null;
         }
     }
 
@@ -534,10 +534,10 @@ class PacketBuffer extends IntrusiveNode {
           var2 = var28.readUnsignedByte(32270);
           if (var2 == 0) {
             var3 = var28.readUnsignedShort(8);
-            var4 = (PendingHighscoreLookup) (ch.field_p.beginForward(-102));
+            var4 = (PendingHighscoreLookup) (AudioPresetFader.field_p.beginForward(-102));
             while (var4 != null) {
               if (var3 != var4.field_j) {
-                var4 = (PendingHighscoreLookup) (ch.field_p.nextForward(12684));
+                var4 = (PendingHighscoreLookup) (AudioPresetFader.field_p.nextForward(12684));
                 continue;
               }
               break;
@@ -551,7 +551,7 @@ class PacketBuffer extends IntrusiveNode {
               var6 = var4.field_q;
               i.field_h[0].field_f = null;
               i.field_h[0].field_b = false;
-              i.field_h[0].field_d = qg.field_r;
+              i.field_h[0].field_d = PositionalAmbientSoundLoop.field_r;
               var7 = var4.field_h;
               for (var8_int = 1; var8_int < var5; var8_int++) {
                 i.field_h[var8_int].field_d = var28.readString(param0 - 32);
@@ -598,7 +598,7 @@ class PacketBuffer extends IntrusiveNode {
                   }
                   if (var21 != null &&
                     pc.a(14088, var21)) {
-                    var8[1][var13] = qg.field_r;
+                    var8[1][var13] = PositionalAmbientSoundLoop.field_r;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;
                     var13++;
@@ -811,7 +811,7 @@ class PacketBuffer extends IntrusiveNode {
           var3_int = this.field_i / 8;
           this.field_i = 0;
           if (param1 < 104) {
-            field_p = (oj[]) null;
+            field_p = (WorldEntity[]) null;
           }
           var4 = 0;
           while (true) {
@@ -888,7 +888,7 @@ class PacketBuffer extends IntrusiveNode {
         int var3;
         var2 = this.field_i;
         if (param0 != 32) {
-          field_p = (oj[]) null;
+          field_p = (WorldEntity[]) null;
         }
         do {
           fieldTemp$0 = this.field_i;
@@ -921,7 +921,7 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     final int appendCrc32(int param0, int param1) {
-        int var3 = hb.computeCrc32(param0, -128, this.field_n, this.field_i);
+        int var3 = StrongReferenceCacheEntry.computeCrc32(param0, -128, this.field_n, this.field_i);
         this.writeInt(var3, 25251);
         int var4 = 67 % ((param1 - 43) / 63);
         return var3;

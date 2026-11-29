@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class oj extends p {
+class WorldEntity extends WorldObject {
     int field_t;
     boolean field_J;
     int field_I;
@@ -1082,7 +1082,7 @@ class oj extends p {
                           if (param0) {
                             this.field_u = vb.field_Kb[-233 + this.field_i];
                           } else {
-                            this.field_u = qg.field_g[-233 + this.field_i];
+                            this.field_u = PositionalAmbientSoundLoop.field_g[-233 + this.field_i];
                           }
                         }
                       } else {
@@ -1155,8 +1155,8 @@ class oj extends p {
         }
     }
 
-    final void a(int param0, double param1, int param2) {
-        super.a(param0 + 0, param1, param2);
+    final void turnTowardHeading(int param0, double param1, int param2) {
+        super.turnTowardHeading(param0 + 0, param1, param2);
         if (param0 != 225) {
           this.g(-95);
         }
@@ -1179,7 +1179,7 @@ class oj extends p {
           } else {
             var4 = this.field_l.a(param1, this.field_c, this.field_j, false, param2);
           }
-          this.b((byte) 117);
+          this.normalizeSubtilePosition((byte) 117);
           stackIn_6_0 = var4;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1234,7 +1234,7 @@ class oj extends p {
         try {
           var4_double = this.field_c;
           if (param1 != 128) {
-            oj.clearStaticReferences((byte) -21);
+            WorldEntity.clearStaticReferences((byte) -21);
           }
           if (this.field_J) {
             if (var4_double >= 128.0) {
@@ -1244,7 +1244,7 @@ class oj extends p {
             }
           }
           var6 = this.field_l.a(this.field_j, var4_double, 1, param2, param0);
-          this.b((byte) 117);
+          this.normalizeSubtilePosition((byte) 117);
           stackIn_8_0 = var6;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1275,12 +1275,12 @@ class oj extends p {
           return stackIn_9_0;
         }
         if (this.field_i == 231) {
-          stackIn_16_0 = (!q.field_g.a((byte) 119)) && (PacketBuffer.field_p != null) && (this == PacketBuffer.field_p[pc.field_c]);
+          stackIn_16_0 = (!q.field_g.suppressSpecialEntityUpdates((byte) 119)) && (PacketBuffer.field_p != null) && (this == PacketBuffer.field_p[pc.field_c]);
           return stackIn_16_0;
         }
         if (this.field_i == 8 &&
           PacketBuffer.field_p != null) {
-          stackIn_23_0 = (!q.field_g.a((byte) -117)) && (0 >= pc.field_c);
+          stackIn_23_0 = (!q.field_g.suppressSpecialEntityUpdates((byte) -117)) && (0 >= pc.field_c);
           return stackIn_23_0;
         }
         if (this.field_i >= 128 &&
@@ -1293,7 +1293,7 @@ class oj extends p {
           return stackIn_50_0;
         }
         if (param1 >= -92) {
-          oj.a((oj) null, (GridPoint) null, -63, -0.6163141320328959, 93, -0.6993828263849149, false);
+          WorldEntity.a((WorldEntity) null, (GridPoint) null, -63, -0.6163141320328959, 93, -0.6993828263849149, false);
         }
         boolean decompiledFrameRemainder0 = true;
         if (13 != this.field_i &&
@@ -1376,7 +1376,7 @@ class oj extends p {
         }
     }
 
-    final static void a(oj param0, GridPoint param1, int param2, double param3, int param4, double param5, boolean param6) {
+    final static void a(WorldEntity param0, GridPoint param1, int param2, double param3, int param4, double param5, boolean param6) {
         int var9_int = 0;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
@@ -1390,7 +1390,7 @@ class oj extends p {
         try {
           param0.field_G = 1;
           if (!param6) {
-            oj.clearStaticReferences((byte) 82);
+            WorldEntity.clearStaticReferences((byte) 82);
           }
           if (param0.field_F == 0) {
             param0.field_G = 0;
@@ -1400,10 +1400,10 @@ class oj extends p {
             param0.c((byte) -94);
             if (160 > ValidationStatusWidget.field_Q) {
               ValidationStatusWidget.field_Q = ValidationStatusWidget.field_Q + 50;
-              FullscreenStatusDialog.a(uh.field_i * 3 / 2, (byte) 61, 47, jc.field_c, 3);
+              FullscreenStatusDialog.a(EncodedNameCredentials.field_i * 3 / 2, (byte) 61, 47, jc.field_c, 3);
             }
             for (var9_int = 0; 3 > var9_int; var9_int++) {
-              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new oj(param1, 3, rl.field_c);
+              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param1, 3, rl.field_c);
               TextHotspotBounds.field_m[ProxySocketFactory.field_j].field_l.a(0.9, 0.9, 1);
               ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
             }
@@ -1435,7 +1435,7 @@ class oj extends p {
         }
     }
 
-    oj() {
+    WorldEntity() {
         this.field_I = 10;
         this.field_s = false;
         this.field_x = 50;
@@ -1452,7 +1452,7 @@ class oj extends p {
         this.field_p = 0;
     }
 
-    oj(GridPoint param0, int param1, int param2) {
+    WorldEntity(GridPoint param0, int param1, int param2) {
         this.field_I = 10;
         this.field_s = false;
         this.field_x = 50;

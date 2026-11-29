@@ -78,7 +78,7 @@ final class ViewportSizingController {
             return;
           }
           this.field_o = this.field_n;
-          if (ca.field_d >= this.field_q) {
+          if (LoginCredentials.field_d >= this.field_q) {
             this.applyAdaptiveSize((byte) -97);
           } else {
             this.field_b = false;
@@ -197,7 +197,7 @@ final class ViewportSizingController {
         if (param0 != 28433) {
           return true;
         }
-        stackIn_6_0 = (this.field_q <= ca.field_d) && (ResizableModalDialog.field_S > 0);
+        stackIn_6_0 = (this.field_q <= LoginCredentials.field_d) && (ResizableModalDialog.field_S > 0);
         return stackIn_6_0;
     }
 
@@ -211,7 +211,7 @@ final class ViewportSizingController {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var7 = null;
         int var8 = 0;
-        p var10 = null;
+        WorldObject var10 = null;
         int var11 = 0;
         int var12 = 0;
         int var13 = 0;

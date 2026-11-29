@@ -7,7 +7,7 @@ final class fg {
     static int[] field_c;
     static RgbSprite field_d;
 
-    final static void a(int param0, int param1, int param2, p param3) {
+    final static void a(int param0, int param1, int param2, WorldObject param3) {
         int var4_int = 0;
         try {
           var4_int = -(param3.field_e * 32) + 256;
@@ -34,7 +34,7 @@ final class fg {
         RuntimeException var4 = null;
         int var5 = 0;
         int var8 = 0;
-        p var9 = null;
+        WorldObject var9 = null;
         var8 = HostileSpawn.field_I ? 1 : 0;
         try {
           if (param0 != null &&
@@ -60,8 +60,8 @@ final class fg {
               }
             }
             if (param2) {
-              var9 = (p) null;
-              fg.a(81, -66, -114, (p) null);
+              var9 = (WorldObject) null;
+              fg.a(81, -66, -114, (WorldObject) null);
             }
             stackIn_23_0 = -1;
             return stackIn_23_0;

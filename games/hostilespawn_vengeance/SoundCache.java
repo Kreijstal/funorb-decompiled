@@ -247,7 +247,7 @@ final class SoundCache {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        oj var5 = null;
+        WorldEntity var5 = null;
         GridPoint var6_ref_oc = null;
         int var6 = 0;
         int var7 = 0;
@@ -384,7 +384,7 @@ final class SoundCache {
               }
               if (eh.field_g <= 0) {
                 if (4 > NameSuggestionsPanel.field_I) {
-                  eh.field_c.playSample(fg.field_b[17], 100, 2 * uh.field_i);
+                  eh.field_c.playSample(fg.field_b[17], 100, 2 * EncodedNameCredentials.field_i);
                 }
                 mf.a(false, 4);
               }
@@ -461,13 +461,13 @@ final class SoundCache {
               stackIn_117_2 = 64;
               stackIn_117_3 = 64;
               stackIn_117_4 = 16776960;
-              if (ca.field_c >= 256) {
-                stackIn_118_5 = 512 - ca.field_c;
+              if (LoginCredentials.field_c >= 256) {
+                stackIn_118_5 = 512 - LoginCredentials.field_c;
               } else {
-                stackIn_118_5 = ca.field_c;
+                stackIn_118_5 = LoginCredentials.field_c;
               }
               SoftwareRasterizer.drawRectangleOutlineAlpha(stackIn_117_0, stackIn_117_1, stackIn_117_2, stackIn_117_3, stackIn_117_4, stackIn_118_5 >> 1);
-              var23 = 511 & ca.field_c + 64;
+              var23 = 511 & LoginCredentials.field_c + 64;
               stackIn_120_0 = 4 + var21Lifetime1;
               stackIn_120_1 = 4 + var22Lifetime1;
               stackIn_120_2 = 56;
@@ -497,7 +497,7 @@ final class SoundCache {
                 StartupCanvasAndEntityShadows.drawEntityShadows((byte) -118);
               }
             } else {
-              lf.a((byte) -122);
+              AmbientSoundLoop.a((byte) -122);
             }
             vf.a(var1_int, var2, var11Lifetime1, 28, var12Lifetime1, var14Lifetime1, var13Lifetime1);
             NanoFrameTimer.a(var4, 0, 1, var3);

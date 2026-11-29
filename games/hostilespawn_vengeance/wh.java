@@ -4,7 +4,7 @@
 final class wh {
     static String field_a;
     static RgbSprite field_e;
-    static p[] field_b;
+    static WorldObject[] field_b;
     static boolean field_f;
     static fa field_c;
     static CoverageBitmapFont field_d;

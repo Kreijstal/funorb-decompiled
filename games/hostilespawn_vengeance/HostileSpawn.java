@@ -254,7 +254,7 @@ public final class HostileSpawn extends NetworkGameClient {
           MatchingFieldValidator.field_t = fg.a("", "compass", DequeWidgetContainer.field_C, false);
           HighscoreRequestAndHudAssets.field_b = MouseInput.a("", param0 + 225, "health", DequeWidgetContainer.field_C);
           eg.field_v = fg.a("", "dragged_egg", DequeWidgetContainer.field_C, false);
-          qg.field_q = fg.a("", "dragged_slime", DequeWidgetContainer.field_C, false);
+          PositionalAmbientSoundLoop.field_q = fg.a("", "dragged_slime", DequeWidgetContainer.field_C, false);
           MedicalMissionScript.field_g = new IndexedSprite[3];
           MedicalMissionScript.field_g[0] = qm.a("", 0, "win_kerrus", DequeWidgetContainer.field_C);
           MedicalMissionScript.field_g[1] = qm.a("", bm.bitwiseXor((int) param0, -113), "win_vengeance", DequeWidgetContainer.field_C);
@@ -315,7 +315,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[173] = AwtRasterBuffer.field_i;
           ia.field_l[55] = PendingScoreLookup.field_o;
           ia.field_l[137] = DiskArchiveRequest.field_C;
-          ia.field_l[129] = ca.field_b;
+          ia.field_l[129] = LoginCredentials.field_b;
           ia.field_l[61] = lc.field_b;
           ia.field_l[135] = mg.field_f;
           ia.field_l[60] = MouseInput.field_k;
@@ -347,7 +347,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[97] = GrowableIntArray.field_a;
           ia.field_l[203] = qh.field_g;
           ia.field_l[102] = lh.field_e;
-          ia.field_l[111] = qg.field_m;
+          ia.field_l[111] = PositionalAmbientSoundLoop.field_m;
           ia.field_l[92] = ProxyAuthenticationRequiredException.field_a;
           ia.field_l[184] = ra.field_b;
           ia.field_l[104] = DualLinkDeque.field_b;
@@ -357,14 +357,14 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[93] = GameCanvas.field_k;
           ia.field_l[211] = InfestStationMissionScript.field_l;
           ia.field_l[199] = var2;
-          ia.field_l[202] = uh.field_f;
+          ia.field_l[202] = EncodedNameCredentials.field_f;
           ia.field_l[84] = GamePacketDiagnostics.field_a;
           ia.field_l[197] = var2;
           ia.field_l[103] = vg.field_d;
           ia.field_l[198] = var2;
           ia.field_l[51] = eh.field_b;
           ia.field_l[121] = fa.field_e;
-          ia.field_l[206] = vk.field_p;
+          ia.field_l[206] = TypeZeroEncodedNameCredentials.field_p;
           ia.field_l[44] = NodeHashTableIterator.field_g;
           ia.field_l[150] = ResourceArchive.field_l;
           ia.field_l[190] = om.field_e;
@@ -395,7 +395,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[53] = bi.field_b;
           ia.field_l[153] = fm.field_b;
           ia.field_l[131] = PendingIntegerArrayRequest.field_k;
-          ia.field_l[174] = la.field_e;
+          ia.field_l[174] = TextIdentifierCredentials.field_e;
           ia.field_l[220] = uc.field_a;
           ia.field_l[69] = CipherPacketBuffer.field_w;
           ia.field_l[132] = MouseInput.field_g;
@@ -405,7 +405,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[38] = GridPoint.field_d;
           ia.field_l[64] = KeyboardInput.field_j;
           ia.field_l[88] = ea.field_e;
-          ia.field_l[147] = p.field_d;
+          ia.field_l[147] = WorldObject.field_d;
           ia.field_l[192] = ne.field_n;
           ia.field_l[155] = TormentMissionScript.field_g;
           ia.field_l[59] = PacketBuffer.field_j;
@@ -434,7 +434,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[122] = ArchiveNetworkClient.field_d;
           ia.field_l[216] = GamePacketDiagnostics.field_d;
           ia.field_l[87] = InvasionMissionScript.field_p;
-          ia.field_l[188] = qg.field_i;
+          ia.field_l[188] = PositionalAmbientSoundLoop.field_i;
           ia.field_l[109] = FullscreenStatusDialog.field_cb;
           ia.field_l[107] = eb.field_b;
           ia.field_l[191] = DelayedPacket.field_n;
@@ -443,7 +443,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[185] = AchievementNotification.field_j;
           ia.field_l[110] = SocketFactory.field_c;
           ia.field_l[82] = ia.field_e;
-          ia.field_l[215] = la.field_h;
+          ia.field_l[215] = TextIdentifierCredentials.field_h;
           ia.field_l[167] = MusicPatchPcmStream.field_r;
           ia.field_l[195] = var2;
           ia.field_l[165] = AwtRasterBuffer.field_d;
@@ -504,12 +504,12 @@ public final class HostileSpawn extends NetworkGameClient {
         int var8_int = 0;
         GridPoint var8 = null;
         int var9_int = 0;
-        p var9 = null;
-        oj var9_ref = null;
+        WorldObject var9 = null;
+        WorldEntity var9_ref = null;
         int var10 = 0;
         int var11 = 0;
         int var12 = 0;
-        p var9Lifetime1;
+        WorldObject var9Lifetime1;
         int stackIn_111_0Lifetime1;
         int stackIn_111_1Lifetime1;
         int var3_intLifetime1;
@@ -754,7 +754,7 @@ public final class HostileSpawn extends NetworkGameClient {
           if (null != ImageProducerRasterBuffer.field_q) {
             tb.f((byte) -100);
           }
-          la.b(19659);
+          TextIdentifierCredentials.b(19659);
           if (param0 != 21085) {
             field_C = (RgbSprite) null;
           }
@@ -1124,7 +1124,7 @@ public final class HostileSpawn extends NetworkGameClient {
           FullscreenFocusCanvas.clearStaticReferences((byte) -27);
           ViewportSizingController.clearStaticReferences(-40);
           MembershipExpansionPanel.clearStaticReferences(param0 ^ 103);
-          he.clearDeclaredStaticReferences(true);
+          MissionMusicFader.clearDeclaredStaticReferences(true);
           re.clearStaticReferences(83);
           cg.clearStaticReferences(false);
           mg.clearStaticReferences(-12586);
@@ -1141,11 +1141,11 @@ public final class HostileSpawn extends NetworkGameClient {
           BufferedSocket.clearStaticReferences(200);
           im.clearStaticReferences(-14986);
           lh.clearStaticReferences(-95);
-          oj.clearStaticReferences((byte) 118);
+          WorldEntity.clearStaticReferences((byte) 118);
           MissionTextPrompt.b(2);
           MissionScript.resetStaticState(-3);
           we.clearStaticReferences((byte) 122);
-          p.clearStaticReferences(-4676);
+          WorldObject.clearStaticReferences(-4676);
           qm.clearDeclaredStaticReferences(-13);
           id.clearStaticReferences((byte) 21);
           ia.clearStaticReferences((byte) -8);
@@ -1157,7 +1157,7 @@ public final class HostileSpawn extends NetworkGameClient {
           MidiFileReader.clearStaticReferences();
           MusicPatchPcmStream.d(-1);
           AudioOutput.clearStaticReferences();
-          ch.clearStaticReferences(false);
+          AudioPresetFader.clearStaticReferences(false);
           sa.clearStaticReferences((byte) -121);
           PcmOutputWorker.clearStaticReferences((byte) 60);
           l.clearStaticReferences((byte) -7);
@@ -1167,7 +1167,7 @@ public final class HostileSpawn extends NetworkGameClient {
           HighscoreRequestAndHudAssets.clearStaticReferences(param0 ^ param0);
           KerrusDebriefAndSceneryResources.clearStaticReferences(true);
           bl.clearStaticReferences(120);
-          ca.a(param0 ^ 29);
+          LoginCredentials.clearSharedSprite(param0 ^ 29);
           CipherPacketBuffer.clearStaticReferences(-10723);
           jc.clearStaticReferences((byte) 89);
           uc.resetStaticState(212563556);
@@ -1209,7 +1209,7 @@ public final class HostileSpawn extends NetworkGameClient {
           wl.clearStaticReferences(110);
           eb.b(param0 + 32);
           lc.a(param0 ^ 63);
-          qg.clearStaticReferences(true);
+          PositionalAmbientSoundLoop.clearStaticReferences(true);
           SocketArchiveNetworkClient.clearDeclaredStaticReferences(param0 ^ 212);
           DualLinkNodeDeque.clearStaticReferences(-4);
           NetworkArchiveRequest.b(true);
@@ -1309,8 +1309,8 @@ public final class HostileSpawn extends NetworkGameClient {
           nd.clearStaticReferences(30401);
           IntrusiveNodeHashTable.clearStaticReferences(-1);
           DualLinkDeque.a(-1667734544);
-          lj.f(param0 - 13);
-          hb.clearStaticReferences(false);
+          WeightedCacheEntry.f(param0 - 13);
+          StrongReferenceCacheEntry.clearStaticReferences(false);
           ProxySocketFactory.b(true);
           di.a(89);
           NodeHashTableIterator.clearStaticReferences(65);
@@ -1340,9 +1340,9 @@ public final class HostileSpawn extends NetworkGameClient {
           AccountConnectionPhase.clearStaticReferences(90);
           DelayedPacket.clearDelayedPacketGlobals(3);
           fa.resetStaticState(false);
-          uh.resetStaticState(64);
-          vk.clearStaticReferences(126);
-          la.clearStaticReferences((byte) -62);
+          EncodedNameCredentials.resetStaticState(64);
+          TypeZeroEncodedNameCredentials.clearStaticReferences(126);
+          TextIdentifierCredentials.clearStaticReferences((byte) -62);
           SavedRasterState.clearStaticReferences(-20150);
           AccountRequestState.releaseStatics((byte) -125);
           AccountServiceResult.clearStaticReferences(47);
@@ -1550,7 +1550,7 @@ public final class HostileSpawn extends NetworkGameClient {
           TickCounterAndSoundEffects.field_c = TickCounterAndSoundEffects.field_c + 1;
           q.b(14470);
           if (null != RichTextLayout.field_s) {
-            RichTextLayout.field_s.b(param0 ^ 53);
+            RichTextLayout.field_s.updateFade(param0 ^ 53);
           }
           if (param0 != -35) {
             this.prepareGameShutdown(-72);
@@ -1595,7 +1595,7 @@ public final class HostileSpawn extends NetworkGameClient {
                       continue;
                     }
                   } else {
-                    if (!hb.a(18, pb.field_Ob, false)) {
+                    if (!StrongReferenceCacheEntry.isPackedBitSet(18, pb.field_Ob, false)) {
                       break scanLoop1;
                     }
                   }
@@ -1764,10 +1764,10 @@ public final class HostileSpawn extends NetworkGameClient {
           boolean decompiledFrameCompleted3 = true;
           boolean decompiledFrameCompleted4 = true;
           if (TextHotspotBounds.field_m == null) {
-            TextHotspotBounds.field_m = new oj[3000];
+            TextHotspotBounds.field_m = new WorldEntity[3000];
             var2_int = 0;
             while (var2_int < 3000) {
-              TextHotspotBounds.field_m[var2_int] = new oj();
+              TextHotspotBounds.field_m[var2_int] = new WorldEntity();
               var2_int++;
               if (var3 != 0) {
                 decompiledFrameCompleted4 = false;
@@ -1777,10 +1777,10 @@ public final class HostileSpawn extends NetworkGameClient {
           }
           if ((decompiledFrameCompleted4) &&
             (null == re.field_n)) {
-            re.field_n = new oj[3000];
+            re.field_n = new WorldEntity[3000];
             var2_int = 0;
             while (3000 > var2_int) {
-              re.field_n[var2_int] = new oj();
+              re.field_n[var2_int] = new WorldEntity();
               var2_int++;
               if (var3 != 0) {
                 decompiledFrameCompleted3 = false;
@@ -1803,10 +1803,10 @@ public final class HostileSpawn extends NetworkGameClient {
           }
           if ((decompiledFrameCompleted2) &&
             (null == AlphaWidgetContainer.field_F)) {
-            AlphaWidgetContainer.field_F = new p[8000];
+            AlphaWidgetContainer.field_F = new WorldObject[8000];
             var2_intLifetime2 = 0;
             while (var2_intLifetime2 < 8000) {
-              AlphaWidgetContainer.field_F[var2_intLifetime2] = new p();
+              AlphaWidgetContainer.field_F[var2_intLifetime2] = new WorldObject();
               var2_intLifetime2++;
               if (var3 != 0) {
                 decompiledFrameCompleted1 = false;
@@ -1816,10 +1816,10 @@ public final class HostileSpawn extends NetworkGameClient {
           }
           if ((decompiledFrameCompleted1) &&
             (wh.field_b == null)) {
-            wh.field_b = new p[1000];
+            wh.field_b = new WorldObject[1000];
             var2_intLifetime1 = 0;
             while (var2_intLifetime1 < 1000) {
-              wh.field_b[var2_intLifetime1] = new p();
+              wh.field_b[var2_intLifetime1] = new WorldObject();
               var2_intLifetime1++;
               if (var3 != 0) {
                 decompiledFrameCompleted0 = false;
@@ -1836,7 +1836,7 @@ public final class HostileSpawn extends NetworkGameClient {
               this.loadGameplaySprites((byte) -113);
               return false;
             }
-            if (null != he.field_t) {
+            if (null != MissionMusicFader.field_t) {
               this.loadFloorAndBackgroundTextures(-4);
               return false;
             }
@@ -1878,11 +1878,11 @@ public final class HostileSpawn extends NetworkGameClient {
                         IsaacGenerator.field_h.tryLoadAllGroups(0)) {
                         if (null != wd.field_a && (!wd.field_a.ensureIndexLoaded(param0 ^ -15875) ||
                           !wd.field_a.tryLoadGroupByName(-8088, "basic"))) {
-                          gj.a(param0 ^ 16, s.a(wd.field_a, "basic", 47, cl.field_h, lj.field_r), 40.0f);
+                          gj.a(param0 ^ 16, s.a(wd.field_a, "basic", 47, cl.field_h, WeightedCacheEntry.field_r), 40.0f);
                           return false;
                         }
-                        if (he.field_t.ensureIndexLoaded(-15879) &&
-                          he.field_t.tryLoadAllGroups(0)) {
+                        if (MissionMusicFader.field_t.ensureIndexLoaded(-15879) &&
+                          MissionMusicFader.field_t.tryLoadAllGroups(0)) {
                           if (RegistrationAgreementPane.field_J != null && (!RegistrationAgreementPane.field_J.ensureIndexLoaded(-15879) ||
                             !RegistrationAgreementPane.field_J.tryLoadAllGroups(param0 ^ 4))) {
                             gj.a(param0 ^ 16, DirectByteStorage.a(FrameTimer.field_a, RegistrationAgreementPane.field_J, cf.field_r, (byte) -58), 50.0f);
@@ -1908,16 +1908,16 @@ public final class HostileSpawn extends NetworkGameClient {
                                 gj.a(param0 + 16, s.a(ResourceArchive.field_a, "kartika13", 84, cf.field_r, FrameTimer.field_a), 17.0f);
                                 return false;
                               }
-                              gj.a(20, s.a(wd.field_a, "kartika13", 113, cl.field_h, lj.field_r), 11.0f);
+                              gj.a(20, s.a(wd.field_a, "kartika13", 113, cl.field_h, WeightedCacheEntry.field_r), 11.0f);
                               return false;
                             }
                             gj.a(20, s.a(ResourceArchive.field_a, "basicfont12", 125, cf.field_r, FrameTimer.field_a), 15.0f);
                             return false;
                           }
-                          gj.a(20, s.a(wd.field_a, "basicfont12", param0 ^ 57, cl.field_h, lj.field_r), 14.0f);
+                          gj.a(20, s.a(wd.field_a, "basicfont12", param0 ^ 57, cl.field_h, WeightedCacheEntry.field_r), 14.0f);
                           return false;
                         }
-                        gj.a(20, s.a(StartupAudioAndSamplePlayback.field_a, "", 66, cl.field_h, lj.field_r), 80.0f);
+                        gj.a(20, s.a(StartupAudioAndSamplePlayback.field_a, "", 66, cl.field_h, WeightedCacheEntry.field_r), 80.0f);
                         return false;
                       }
                       gj.a(20, DirectByteStorage.a(MouseInput.field_f, IsaacGenerator.field_h, ProgressMessageDialog.field_rb, (byte) -82), 35.0f);
@@ -1926,7 +1926,7 @@ public final class HostileSpawn extends NetworkGameClient {
                     gj.a(param0 ^ 16, DirectByteStorage.a(MouseInput.field_f, bi.field_h, ProgressMessageDialog.field_rb, (byte) 68), 30.0f);
                     return false;
                   }
-                  gj.a(20, DirectByteStorage.a(lj.field_r, DequeWidgetContainer.field_C, cl.field_h, (byte) -88), 25.0f);
+                  gj.a(20, DirectByteStorage.a(WeightedCacheEntry.field_r, DequeWidgetContainer.field_C, cl.field_h, (byte) -88), 25.0f);
                   return false;
                 }
                 gj.a(param0 ^ 16, DirectByteStorage.a(GzipDecompressor.field_i, StartupAudioAndSamplePlayback.field_a, SoundCache.field_g, (byte) 79), 20.0f);
@@ -2100,14 +2100,14 @@ public final class HostileSpawn extends NetworkGameClient {
         int var3Lifetime1;
         var4 = field_I ? 1 : 0;
         try {
-          MedicalMissionScript.field_i[4] = new RgbSprite(he.field_t.getFileByName("starfield.jpg", "", 0), (java.awt.Component) ((Object) GameAppletShell.field_h));
+          MedicalMissionScript.field_i[4] = new RgbSprite(MissionMusicFader.field_t.getFileByName("starfield.jpg", "", 0), (java.awt.Component) ((Object) GameAppletShell.field_h));
           var2 = new RgbSprite[8][];
-          var2[0] = SpriteSheetAndRadialShading.sliceSpriteSheet(new RgbSprite(he.field_t.getFileByName("floors_1.jpg", "", 0), (java.awt.Component) ((Object) GameAppletShell.field_h)), 20, 8);
-          var2[1] = SpriteSheetAndRadialShading.sliceSpriteSheet(new RgbSprite(he.field_t.getFileByName("floors_2.jpg", "", param0 + 4), (java.awt.Component) ((Object) GameAppletShell.field_h)), 20, 8);
-          var2[2] = SpriteSheetAndRadialShading.sliceSpriteSheet(new RgbSprite(he.field_t.getFileByName("floors_3.jpg", "", 0), (java.awt.Component) ((Object) GameAppletShell.field_h)), 20, 8);
-          var2[3] = SpriteSheetAndRadialShading.sliceSpriteSheet(new RgbSprite(he.field_t.getFileByName("floors_4.jpg", "", bm.bitwiseXor(param0, param0)), (java.awt.Component) ((Object) GameAppletShell.field_h)), 20, 8);
-          var2[5] = SpriteSheetAndRadialShading.sliceSpriteSheet(new RgbSprite(he.field_t.getFileByName("floors_6.jpg", "", param0 + 4), (java.awt.Component) ((Object) GameAppletShell.field_h)), 20, 8);
-          var2[6] = SpriteSheetAndRadialShading.sliceSpriteSheet(new RgbSprite(he.field_t.getFileByName("floors_7.jpg", "", 0), (java.awt.Component) ((Object) GameAppletShell.field_h)), 20, 8);
+          var2[0] = SpriteSheetAndRadialShading.sliceSpriteSheet(new RgbSprite(MissionMusicFader.field_t.getFileByName("floors_1.jpg", "", 0), (java.awt.Component) ((Object) GameAppletShell.field_h)), 20, 8);
+          var2[1] = SpriteSheetAndRadialShading.sliceSpriteSheet(new RgbSprite(MissionMusicFader.field_t.getFileByName("floors_2.jpg", "", param0 + 4), (java.awt.Component) ((Object) GameAppletShell.field_h)), 20, 8);
+          var2[2] = SpriteSheetAndRadialShading.sliceSpriteSheet(new RgbSprite(MissionMusicFader.field_t.getFileByName("floors_3.jpg", "", 0), (java.awt.Component) ((Object) GameAppletShell.field_h)), 20, 8);
+          var2[3] = SpriteSheetAndRadialShading.sliceSpriteSheet(new RgbSprite(MissionMusicFader.field_t.getFileByName("floors_4.jpg", "", bm.bitwiseXor(param0, param0)), (java.awt.Component) ((Object) GameAppletShell.field_h)), 20, 8);
+          var2[5] = SpriteSheetAndRadialShading.sliceSpriteSheet(new RgbSprite(MissionMusicFader.field_t.getFileByName("floors_6.jpg", "", param0 + 4), (java.awt.Component) ((Object) GameAppletShell.field_h)), 20, 8);
+          var2[6] = SpriteSheetAndRadialShading.sliceSpriteSheet(new RgbSprite(MissionMusicFader.field_t.getFileByName("floors_7.jpg", "", 0), (java.awt.Component) ((Object) GameAppletShell.field_h)), 20, 8);
           PlanetsideMissionScript.field_d = new RgbSprite[1280];
           var3 = 0;
           boolean decompiledNaturalLoopExit0 = false;
@@ -2126,8 +2126,8 @@ public final class HostileSpawn extends NetworkGameClient {
             stackIn_11_0 = (RgbSprite[][]) null;
           }
           var2Lifetime1 = stackIn_11_0;
-          PendingIntegerArrayRequest.field_p = new RgbSprite(he.field_t.getFileByName("bg.jpg", "", 0), (java.awt.Component) ((Object) GameAppletShell.field_h));
-          SavedRasterState.field_h = new RgbSprite(he.field_t.getFileByName("hs_logo.jpg", "", 0), (java.awt.Component) ((Object) GameAppletShell.field_h));
+          PendingIntegerArrayRequest.field_p = new RgbSprite(MissionMusicFader.field_t.getFileByName("bg.jpg", "", 0), (java.awt.Component) ((Object) GameAppletShell.field_h));
+          SavedRasterState.field_h = new RgbSprite(MissionMusicFader.field_t.getFileByName("hs_logo.jpg", "", 0), (java.awt.Component) ((Object) GameAppletShell.field_h));
           var3Lifetime1 = 0;
           while (SavedRasterState.field_h.field_D.length > var3Lifetime1) {
             if (var4 != 0) {
@@ -2139,7 +2139,7 @@ public final class HostileSpawn extends NetworkGameClient {
             var3Lifetime1++;
           }
           TormentMissionScript.field_n.setAsRasterTarget((byte) 125);
-          he.field_t = null;
+          MissionMusicFader.field_t = null;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -2188,7 +2188,7 @@ public final class HostileSpawn extends NetworkGameClient {
             m.field_l = false;
           }
           if (jk.a(-23322)) {
-            var2_int = lj.d(-83);
+            var2_int = WeightedCacheEntry.d(-83);
             if (var2_int == 2 &&
               ImageProducerRasterBuffer.field_q != null) {
               MissionTextPrompt.attachCanvasInputListeners(15, ImageProducerRasterBuffer.field_q);
@@ -2252,12 +2252,12 @@ public final class HostileSpawn extends NetworkGameClient {
               ac.field_i.removeFirst(18120);
             }
           }
-          ca.field_c = ca.field_c + 10;
+          LoginCredentials.field_c = LoginCredentials.field_c + 10;
           if (0 < this.field_H) {
             this.field_H = this.field_H - 1;
           }
-          if (ca.field_c > 512) {
-            ca.field_c = 0;
+          if (LoginCredentials.field_c > 512) {
+            LoginCredentials.field_c = 0;
           }
           if (ImageProducerRasterBuffer.field_q != null &&
             ImageProducerRasterBuffer.field_q.focusLost) {
@@ -2269,7 +2269,7 @@ public final class HostileSpawn extends NetworkGameClient {
           }
           if (ClientLookupTables.field_h != null) {
             cg.a(-27587);
-            RichTextLayout.field_s.b(0, (byte) 95);
+            RichTextLayout.field_s.fadeToPreset(0, (byte) 95);
             return;
           }
           if (null != this.field_G) {
@@ -2302,7 +2302,7 @@ public final class HostileSpawn extends NetworkGameClient {
           var4 = new VolumeRampingMidiPcmStream(var3);
           var5 = new VolumeRampingMidiPcmStream(var3);
           var6 = new CrossfadingMidiPcmStream(var3, var4, var5);
-          RichTextLayout.field_s = new he(var5);
+          RichTextLayout.field_s = new MissionMusicFader(var5);
           SpriteBase.initializeAudioOutput(var6, -25127, 22050, (java.awt.Component) ((Object) GameAppletShell.field_h), true, GamePacketDiagnostics.field_b);
           if (param0 != -4323) {
             this.configureInterfaceThemeAndCursor(-15);
@@ -2485,7 +2485,7 @@ public final class HostileSpawn extends NetworkGameClient {
           DefaultTextWidgetRenderer.field_h = fg.a("", "Scenery_62", DequeWidgetContainer.field_C, false);
           FullscreenStatusDialog.field_cb = fg.a("", "Scenery_63", DequeWidgetContainer.field_C, false);
           SocketFactory.field_c = fg.a("", "Scenery_64", DequeWidgetContainer.field_C, false);
-          qg.field_m = fg.a("", "Scenery_65", DequeWidgetContainer.field_C, false);
+          PositionalAmbientSoundLoop.field_m = fg.a("", "Scenery_65", DequeWidgetContainer.field_C, false);
           SpriteGeometry.field_B = fg.a("", "Scenery_66", DequeWidgetContainer.field_C, false);
           AgeValidator.field_p = fg.a("", "Scenery_67", DequeWidgetContainer.field_C, false);
           DraggableWidgetContainer.field_N = fg.a("", "Scenery_68", DequeWidgetContainer.field_C, false);
@@ -2503,7 +2503,7 @@ public final class HostileSpawn extends NetworkGameClient {
           AccountSessionSnapshot.field_c = fg.a("", "Scenery_80", DequeWidgetContainer.field_C, false);
           hh.field_b = fg.a("", "Scenery_81", DequeWidgetContainer.field_C, false);
           bm.field_f = fg.a("", "reactor_tga", DequeWidgetContainer.field_C, false);
-          ca.field_b = fg.a("", "reactor_damaged_tga", DequeWidgetContainer.field_C, false);
+          LoginCredentials.field_b = fg.a("", "reactor_damaged_tga", DequeWidgetContainer.field_C, false);
           PacketBuffer.field_k = fg.a("", "shuttle_tga", DequeWidgetContainer.field_C, false);
           AsyncUrlDownload.field_a = MouseInput.a("", param0 ^ 13124, "shield_module", DequeWidgetContainer.field_C);
           qm.field_P = fg.a("", "explosive_charge", DequeWidgetContainer.field_C, false);
@@ -2543,7 +2543,7 @@ public final class HostileSpawn extends NetworkGameClient {
           sj.field_b = fg.a("", "Scenery_95", DequeWidgetContainer.field_C, false);
           AccountNameAvailabilityValidator.field_q = fg.a("", "Scenery_96", DequeWidgetContainer.field_C, false);
           ml.field_a = fg.a("", "Scenery_97", DequeWidgetContainer.field_C, false);
-          p.field_d = MouseInput.a("", -33, "Scenery_98", DequeWidgetContainer.field_C);
+          WorldObject.field_d = MouseInput.a("", -33, "Scenery_98", DequeWidgetContainer.field_C);
           wk.field_a = fg.a("", "Scenery_99", DequeWidgetContainer.field_C, false);
           ByteArrayPoolSupport.field_e = fg.a("", "Scenery_100", DequeWidgetContainer.field_C, false);
           ResourceArchive.field_l = MouseInput.a("", 110, "Scenery_101", DequeWidgetContainer.field_C);
@@ -2552,18 +2552,18 @@ public final class HostileSpawn extends NetworkGameClient {
           MusicPatchPcmStream.field_r = MouseInput.a("", 123, "corner_c_1", DequeWidgetContainer.field_C);
           id.field_w = MouseInput.a("", param0 ^ 13121, "corner_c_2", DequeWidgetContainer.field_C);
           AgeValidator.field_o = MouseInput.a("", param0 ^ -13139, "corner_c_3", DequeWidgetContainer.field_C);
-          la.field_e = MouseInput.a("", 24, "corner_d_4", DequeWidgetContainer.field_C);
+          TextIdentifierCredentials.field_e = MouseInput.a("", 24, "corner_d_4", DequeWidgetContainer.field_C);
           bb.field_a = MouseInput.a("", param0 - 13007, "diagonal_d_1", DequeWidgetContainer.field_C);
-          qg.field_i = MouseInput.a("", param0 - 13121, "diagonal_d_2", DequeWidgetContainer.field_C);
+          PositionalAmbientSoundLoop.field_i = MouseInput.a("", param0 - 13121, "diagonal_d_2", DequeWidgetContainer.field_C);
           oa.field_i = MouseInput.a("", -46, "diagonal_d_3", DequeWidgetContainer.field_C);
           ByteArrayPoolSupport.field_j = MouseInput.a("", -112, "Scenery_103", DequeWidgetContainer.field_C);
           sd.field_t = fg.a("", "Scenery_107", DequeWidgetContainer.field_C, false);
           vb.field_Lb = fg.a("", "Scenery_108", DequeWidgetContainer.field_C, false);
-          uh.field_f = fg.a("", "Scenery_109", DequeWidgetContainer.field_C, false);
+          EncodedNameCredentials.field_f = fg.a("", "Scenery_109", DequeWidgetContainer.field_C, false);
           qh.field_g = fg.a("", "Scenery_110", DequeWidgetContainer.field_C, false);
           DelayedPacket.field_m = fg.a("", "Scenery_111", DequeWidgetContainer.field_C, false);
           j.field_a = fg.a("", "Scenery_112", DequeWidgetContainer.field_C, false);
-          vk.field_p = fg.a("", "Scenery_113", DequeWidgetContainer.field_C, false);
+          TypeZeroEncodedNameCredentials.field_p = fg.a("", "Scenery_113", DequeWidgetContainer.field_C, false);
           ArchiveIndex.field_e = fg.a("", "Scenery_114", DequeWidgetContainer.field_C, false);
           DualLinkDeque.field_c = MouseInput.a("", 1, "Scenery_115", DequeWidgetContainer.field_C);
           WeightedObjectCache.field_h = fg.a("", "Scenery_116", DequeWidgetContainer.field_C, false);
@@ -2572,90 +2572,90 @@ public final class HostileSpawn extends NetworkGameClient {
           SpriteGeometry.field_q = fg.a("", "Scenery_119", DequeWidgetContainer.field_C, false);
           field_C = fg.a("", "Scenery_120", DequeWidgetContainer.field_C, false);
           IntHashTable.field_a = fg.a("", "Scenery_121", DequeWidgetContainer.field_C, false);
-          la.field_h = fg.a("", "Scenery_122", DequeWidgetContainer.field_C, false);
+          TextIdentifierCredentials.field_h = fg.a("", "Scenery_122", DequeWidgetContainer.field_C, false);
           GamePacketDiagnostics.field_d = fg.a("", "Scenery_123", DequeWidgetContainer.field_C, false);
           IntrusiveNodeHashTable.field_a = fg.a("", "Scenery_124", DequeWidgetContainer.field_C, false);
           GuestPlayConfirmationForm.field_J = fg.a("", "Scenery_125", DequeWidgetContainer.field_C, false);
           AchievementNotification.field_l = fg.a("", "Scenery_126", DequeWidgetContainer.field_C, false);
           uc.field_a = fg.a("", "Scenery_127", DequeWidgetContainer.field_C, false);
           s.field_d = fg.a("", "Scenery_128", DequeWidgetContainer.field_C, false);
-          qg.field_g = new RgbSprite[106];
-          vb.field_Kb = new RgbSprite[qg.field_g.length];
+          PositionalAmbientSoundLoop.field_g = new RgbSprite[106];
+          vb.field_Kb = new RgbSprite[PositionalAmbientSoundLoop.field_g.length];
           var2_int = 0;
           do {
             if (var2_int >= 43) {
               ie.field_b = PendingScoreSubmission.a((byte) 33, "", DequeWidgetContainer.field_C, "spinning_fans");
-              qg.field_g[43] = fg.a("", "tentacles_corner2", DequeWidgetContainer.field_C, false);
-              qg.field_g[44] = fg.a("", "tentacles_straight2", DequeWidgetContainer.field_C, false);
-              qg.field_g[45] = fg.a("", "tentacles_straight4", DequeWidgetContainer.field_C, false);
-              qg.field_g[46] = fg.a("", "tentacles_straight6", DequeWidgetContainer.field_C, false);
-              qg.field_g[47] = fg.a("", "tentacles_straight8", DequeWidgetContainer.field_C, false);
-              qg.field_g[48] = fg.a("", "tentacles_t_junction2", DequeWidgetContainer.field_C, false);
-              qg.field_g[49] = fg.a("", "tentacles_x_junction2", DequeWidgetContainer.field_C, false);
-              qg.field_g[50] = fg.a("", "floor_tentacles_fadeleft", DequeWidgetContainer.field_C, false);
-              qg.field_g[51] = fg.a("", "floor_tentacles_faderight", DequeWidgetContainer.field_C, false);
-              qg.field_g[52] = fg.a("", "floor_tentacles_innercorner3a", DequeWidgetContainer.field_C, false);
-              qg.field_g[53] = fg.a("", "floor_tentacles_innercorner5a", DequeWidgetContainer.field_C, false);
-              qg.field_g[54] = fg.a("", "floor_tentacles_innerstraight3_2a", DequeWidgetContainer.field_C, false);
-              qg.field_g[55] = fg.a("", "floor_tentacles_innerstraight3_3a", DequeWidgetContainer.field_C, false);
-              qg.field_g[56] = fg.a("", "floor_tentacles_innerstraight5_3a", DequeWidgetContainer.field_C, false);
-              qg.field_g[57] = fg.a("", "floor_tentacles_innerstraight5_4a", DequeWidgetContainer.field_C, false);
-              qg.field_g[58] = fg.a("", "floor_tentacles_outercorner3a", DequeWidgetContainer.field_C, false);
-              qg.field_g[59] = fg.a("", "floor_tentacles_outercorner5a", DequeWidgetContainer.field_C, false);
-              qg.field_g[60] = fg.a("", "floor_tentacles_outerstraight3_2a", DequeWidgetContainer.field_C, false);
-              qg.field_g[61] = fg.a("", "floor_tentacles_outerstraight3_3a", DequeWidgetContainer.field_C, false);
-              qg.field_g[62] = fg.a("", "floor_tentacles_outerstraight5_3a", DequeWidgetContainer.field_C, false);
-              qg.field_g[63] = fg.a("", "floor_tentacles_outerstraight5_4a", DequeWidgetContainer.field_C, false);
-              qg.field_g[64] = fg.a("", "floor_tentacles_patch_straight1", DequeWidgetContainer.field_C, false);
-              qg.field_g[65] = fg.a("", "floor_tentacles_patch_straight2", DequeWidgetContainer.field_C, false);
-              qg.field_g[66] = fg.a("", "floor_tentacles_patch_straight3", DequeWidgetContainer.field_C, false);
-              qg.field_g[67] = fg.a("", "floor_tentacles_patch_outercorner1", DequeWidgetContainer.field_C, false);
-              qg.field_g[68] = fg.a("", "floor_tentacles_patch_outercorner2", DequeWidgetContainer.field_C, false);
-              qg.field_g[69] = fg.a("", "floor_tentacles_patch_innercorner1", DequeWidgetContainer.field_C, false);
-              qg.field_g[70] = fg.a("", "floor_tentacles_patch_innercorner2", DequeWidgetContainer.field_C, false);
-              qg.field_g[71] = fg.a("", "floor_tentacles_patch_small1", DequeWidgetContainer.field_C, false);
-              qg.field_g[72] = fg.a("", "floor_tentacles_patch_small2", DequeWidgetContainer.field_C, false);
-              qg.field_g[73] = fg.a("", "floor_tentacles_patch_small3", DequeWidgetContainer.field_C, false);
-              qg.field_g[74] = fg.a("", "floor_tentacles_patch_small4", DequeWidgetContainer.field_C, false);
-              qg.field_g[75] = fg.a("", "extra_scenery_f5", DequeWidgetContainer.field_C, false);
-              qg.field_g[76] = fg.a("", "extra_scenery_f6", DequeWidgetContainer.field_C, false);
-              qg.field_g[77] = fg.a("", "scenery_e4", DequeWidgetContainer.field_C, false);
-              qg.field_g[78] = fg.a("", "scenery_e5", DequeWidgetContainer.field_C, false);
-              qg.field_g[79] = fg.a("", "scenery_e6", DequeWidgetContainer.field_C, false);
-              qg.field_g[80] = fg.a("", "scenery_e7", DequeWidgetContainer.field_C, false);
-              qg.field_g[81] = fg.a("", "scenery_e8", DequeWidgetContainer.field_C, false);
-              qg.field_g[82] = fg.a("", "scenery_e9", DequeWidgetContainer.field_C, false);
-              qg.field_g[83] = fg.a("", "scenery_e10", DequeWidgetContainer.field_C, false);
-              qg.field_g[84] = fg.a("", "bookshelf1", DequeWidgetContainer.field_C, false);
-              qg.field_g[85] = fg.a("", "bookshelf2", DequeWidgetContainer.field_C, false);
-              qg.field_g[86] = fg.a("", "bookshelf3", DequeWidgetContainer.field_C, false);
-              qg.field_g[87] = fg.a("", "bookshelf4", DequeWidgetContainer.field_C, false);
-              qg.field_g[88] = fg.a("", "bookshelf5", DequeWidgetContainer.field_C, false);
-              qg.field_g[89] = fg.a("", "bookshelf6", DequeWidgetContainer.field_C, false);
-              qg.field_g[90] = fg.a("", "allthatwasleft", DequeWidgetContainer.field_C, false);
-              qg.field_g[91] = fg.a("", "bigradialscorch", DequeWidgetContainer.field_C, false);
-              qg.field_g[92] = fg.a("", "bloodsplat_green", DequeWidgetContainer.field_C, false);
-              qg.field_g[93] = fg.a("", "bloodsplat_red", DequeWidgetContainer.field_C, false);
-              qg.field_g[94] = fg.a("", "oilslick1", DequeWidgetContainer.field_C, false);
-              qg.field_g[95] = fg.a("", "oilslick2", DequeWidgetContainer.field_C, false);
-              qg.field_g[96] = fg.a("", "scorchmark1", DequeWidgetContainer.field_C, false);
-              qg.field_g[97] = fg.a("", "skid", DequeWidgetContainer.field_C, false);
-              qg.field_g[98] = fg.a("", "smallradialscorch", DequeWidgetContainer.field_C, false);
-              qg.field_g[99] = fg.a("", "flightcontrolpanel1", DequeWidgetContainer.field_C, false);
-              qg.field_g[100] = fg.a("", "flightcontrolpanel2", DequeWidgetContainer.field_C, false);
-              qg.field_g[101] = fg.a("", "flightcontrolpanel3", DequeWidgetContainer.field_C, false);
-              qg.field_g[102] = fg.a("", "onebigrock", DequeWidgetContainer.field_C, false);
-              qg.field_g[103] = fg.a("", "tinyrocks", DequeWidgetContainer.field_C, false);
-              qg.field_g[104] = fg.a("", "tinyrocks2", DequeWidgetContainer.field_C, false);
-              qg.field_g[105] = fg.a("", "tinyrocks3", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[43] = fg.a("", "tentacles_corner2", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[44] = fg.a("", "tentacles_straight2", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[45] = fg.a("", "tentacles_straight4", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[46] = fg.a("", "tentacles_straight6", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[47] = fg.a("", "tentacles_straight8", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[48] = fg.a("", "tentacles_t_junction2", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[49] = fg.a("", "tentacles_x_junction2", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[50] = fg.a("", "floor_tentacles_fadeleft", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[51] = fg.a("", "floor_tentacles_faderight", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[52] = fg.a("", "floor_tentacles_innercorner3a", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[53] = fg.a("", "floor_tentacles_innercorner5a", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[54] = fg.a("", "floor_tentacles_innerstraight3_2a", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[55] = fg.a("", "floor_tentacles_innerstraight3_3a", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[56] = fg.a("", "floor_tentacles_innerstraight5_3a", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[57] = fg.a("", "floor_tentacles_innerstraight5_4a", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[58] = fg.a("", "floor_tentacles_outercorner3a", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[59] = fg.a("", "floor_tentacles_outercorner5a", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[60] = fg.a("", "floor_tentacles_outerstraight3_2a", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[61] = fg.a("", "floor_tentacles_outerstraight3_3a", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[62] = fg.a("", "floor_tentacles_outerstraight5_3a", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[63] = fg.a("", "floor_tentacles_outerstraight5_4a", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[64] = fg.a("", "floor_tentacles_patch_straight1", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[65] = fg.a("", "floor_tentacles_patch_straight2", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[66] = fg.a("", "floor_tentacles_patch_straight3", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[67] = fg.a("", "floor_tentacles_patch_outercorner1", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[68] = fg.a("", "floor_tentacles_patch_outercorner2", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[69] = fg.a("", "floor_tentacles_patch_innercorner1", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[70] = fg.a("", "floor_tentacles_patch_innercorner2", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[71] = fg.a("", "floor_tentacles_patch_small1", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[72] = fg.a("", "floor_tentacles_patch_small2", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[73] = fg.a("", "floor_tentacles_patch_small3", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[74] = fg.a("", "floor_tentacles_patch_small4", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[75] = fg.a("", "extra_scenery_f5", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[76] = fg.a("", "extra_scenery_f6", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[77] = fg.a("", "scenery_e4", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[78] = fg.a("", "scenery_e5", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[79] = fg.a("", "scenery_e6", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[80] = fg.a("", "scenery_e7", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[81] = fg.a("", "scenery_e8", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[82] = fg.a("", "scenery_e9", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[83] = fg.a("", "scenery_e10", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[84] = fg.a("", "bookshelf1", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[85] = fg.a("", "bookshelf2", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[86] = fg.a("", "bookshelf3", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[87] = fg.a("", "bookshelf4", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[88] = fg.a("", "bookshelf5", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[89] = fg.a("", "bookshelf6", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[90] = fg.a("", "allthatwasleft", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[91] = fg.a("", "bigradialscorch", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[92] = fg.a("", "bloodsplat_green", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[93] = fg.a("", "bloodsplat_red", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[94] = fg.a("", "oilslick1", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[95] = fg.a("", "oilslick2", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[96] = fg.a("", "scorchmark1", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[97] = fg.a("", "skid", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[98] = fg.a("", "smallradialscorch", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[99] = fg.a("", "flightcontrolpanel1", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[100] = fg.a("", "flightcontrolpanel2", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[101] = fg.a("", "flightcontrolpanel3", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[102] = fg.a("", "onebigrock", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[103] = fg.a("", "tinyrocks", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[104] = fg.a("", "tinyrocks2", DequeWidgetContainer.field_C, false);
+              PositionalAmbientSoundLoop.field_g[105] = fg.a("", "tinyrocks3", DequeWidgetContainer.field_C, false);
               break;
             }
-            qg.field_g[var2_int] = fg.a("", "extra_scenery_" + var2_int, DequeWidgetContainer.field_C, false);
+            PositionalAmbientSoundLoop.field_g[var2_int] = fg.a("", "extra_scenery_" + var2_int, DequeWidgetContainer.field_C, false);
             var2_int++;
           } while (var3 == 0);
           var2_int = 0;
           while (var2_int < 106) {
-            vb.field_Kb[var2_int] = ne.a(qg.field_g[var2_int], (byte) -74);
+            vb.field_Kb[var2_int] = ne.a(PositionalAmbientSoundLoop.field_g[var2_int], (byte) -74);
             var2_int++;
             if (var3 != 0) {
               return;

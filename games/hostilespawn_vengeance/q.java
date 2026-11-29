@@ -47,8 +47,8 @@ final class q {
               }
             }
           }
-          if (uh.field_l != null) {
-            if (uh.field_l.isMidiReady(323697071)) {
+          if (EncodedNameCredentials.field_l != null) {
+            if (EncodedNameCredentials.field_l.isMidiReady(323697071)) {
               return;
             }
             id.field_t = null;

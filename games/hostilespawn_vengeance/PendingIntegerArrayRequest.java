@@ -25,7 +25,7 @@ final class PendingIntegerArrayRequest extends IntrusiveNode {
         }
     }
 
-    final static void drawTimedPaletteRings(int param0, int param1, p param2, int param3) {
+    final static void drawTimedPaletteRings(int param0, int param1, WorldObject param2, int param3) {
         try {
           if (param0 <= 77) {
             field_o = true;

@@ -13,7 +13,7 @@ final class DualLinkDeque implements Iterable {
     static RgbSprite field_b;
     static String field_g;
 
-    final static void a(double param0, int[] param1, p param2, int param3, int param4, double param5, boolean param6) {
+    final static void a(double param0, int[] param1, WorldObject param2, int param3, int param4, double param5, boolean param6) {
         int dupTemp$0 = 0;
         int stackIn_4_0 = 0;
         int stackIn_49_0 = 0;
@@ -36,7 +36,7 @@ final class DualLinkDeque implements Iterable {
         int var16 = 0;
         int var17 = 0;
         int var18 = 0;
-        oj var19 = null;
+        WorldEntity var19 = null;
         int var20 = 0;
         double var21 = 0.0;
         double var23 = 0.0;
@@ -72,7 +72,7 @@ final class DualLinkDeque implements Iterable {
             if (2 != param1[param2.field_j.getClampedTileIndex(-4)]) {
               param2.field_l.a(5, (byte) 94, param2.field_c);
               AccountSessionSnapshot.field_a.field_u[param2.field_j.getClampedTileIndex(-4)] = 48;
-              param2.a(8573);
+              param2.normalizeGridCoordinates(8573);
               var11 = (double)param2.field_j.field_e + param2.field_l.field_f;
               var13 = (double)param2.field_j.field_g + param2.field_l.field_a;
               param1[param3] = 0;
@@ -150,7 +150,7 @@ final class DualLinkDeque implements Iterable {
                         var27 = 128;
                       }
                       if (var27 > 0) {
-                        eh.field_c.playSample(TextInputField.field_V[38], 100, uh.field_i * var27 >> 9);
+                        eh.field_c.playSample(TextInputField.field_V[38], 100, EncodedNameCredentials.field_i * var27 >> 9);
                       }
                     }
                   }
@@ -176,7 +176,7 @@ final class DualLinkDeque implements Iterable {
               if (var17Lifetime1 <= 0) {
                 return;
               }
-              eh.field_c.playSample(TextInputField.field_V[38], 100, uh.field_i * var17Lifetime1 >> 8);
+              eh.field_c.playSample(TextInputField.field_V[38], 100, EncodedNameCredentials.field_i * var17Lifetime1 >> 8);
               return;
             }
             break;
@@ -263,7 +263,7 @@ final class DualLinkDeque implements Iterable {
         var9 = HostileSpawn.field_I ? 1 : 0;
         try {
           if (param4 != -69) {
-            DualLinkDeque.a(-0.019849789144301654, (int[]) null, (p) null, 108, -25, 1.6753937786913926, true);
+            DualLinkDeque.a(-0.019849789144301654, (int[]) null, (WorldObject) null, 108, -25, 1.6753937786913926, true);
           }
           MusicPatchEnvelope.field_k = true;
           if (param1 == param3) {

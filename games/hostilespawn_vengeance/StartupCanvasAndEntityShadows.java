@@ -24,7 +24,7 @@ final class StartupCanvasAndEntityShadows {
 
     final static void drawEntityShadows(byte param0) {
         int var4 = 0;
-        oj var5 = null;
+        WorldEntity var5 = null;
         int var6 = 0;
         RgbSprite stackIn_12_0 = null;
         RuntimeException decompiledCaughtException = null;

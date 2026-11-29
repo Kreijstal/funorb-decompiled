@@ -8,7 +8,7 @@ final class id implements Serializable {
     int[] field_h;
     int field_d;
     int field_a;
-    private qg[] field_x;
+    private PositionalAmbientSoundLoop[] field_x;
     static FullscreenNoticeType field_s;
     int field_n;
     int[] field_y;
@@ -355,9 +355,9 @@ final class id implements Serializable {
           }
           if (var4 >= 8) {
             var7Lifetime2 = var10.readUnsignedByte(32270);
-            this.field_x = new qg[var7Lifetime2];
+            this.field_x = new PositionalAmbientSoundLoop[var7Lifetime2];
             for (var8Lifetime1 = 0; var8Lifetime1 < var7Lifetime2; var8Lifetime1++) {
-              this.field_x[var8Lifetime1] = new qg(var10);
+              this.field_x[var8Lifetime1] = new PositionalAmbientSoundLoop(var10);
             }
             return;
           }
@@ -401,7 +401,7 @@ final class id implements Serializable {
         this.field_B = new boolean[this.field_n];
         this.field_j = new int[this.field_n];
         this.field_z = new int[this.field_n];
-        this.field_x = new qg[]{};
+        this.field_x = new PositionalAmbientSoundLoop[]{};
         for (var4 = 0; var4 < this.field_n; var4++) {
           this.field_y[var4] = 0;
           this.field_c[var4] = 2;
@@ -441,7 +441,7 @@ final class id implements Serializable {
     }
 
     id(byte[] param0) {
-        this.field_x = new qg[]{};
+        this.field_x = new PositionalAmbientSoundLoop[]{};
         try {
           this.a(param0, 127);
         } catch (RuntimeException runtimeException) {

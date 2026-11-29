@@ -24,7 +24,7 @@ final class MidiNoteMask extends IntrusiveNode {
         }
     }
 
-    final static void a(oj param0, int param1, int param2, int param3, byte param4, int param5, int param6, boolean[] param7, double param8, double param9, int[] param10, int param11) {
+    final static void a(WorldEntity param0, int param1, int param2, int param3, byte param4, int param5, int param6, boolean[] param7, double param8, double param9, int[] param10, int param11) {
         int var21 = 0;
         int var22 = 0;
         RuntimeException stackIn_50_0 = null;
@@ -38,7 +38,7 @@ final class MidiNoteMask extends IntrusiveNode {
         int var14_int = 0;
         RuntimeException var14 = null;
         int var15 = 0;
-        oj var15_ref_oj = null;
+        WorldEntity var15_ref_oj = null;
         int var16 = 0;
         GridPoint var16_ref_oc = null;
         int var17 = 0;
@@ -243,7 +243,7 @@ final class MidiNoteMask extends IntrusiveNode {
         }
         if (param0 >= -77) {
           var3 = (int[]) null;
-          MidiNoteMask.a((oj) null, -120, 114, -115, (byte) -25, 124, -115, (boolean[]) null, 0.10071681121268564, -0.6069070466002616, (int[]) null, 49);
+          MidiNoteMask.a((WorldEntity) null, -120, 114, -115, (byte) -25, 124, -115, (boolean[]) null, 0.10071681121268564, -0.6069070466002616, (int[]) null, 49);
         }
     }
 

@@ -417,7 +417,7 @@ final class tg {
             MissionTextPrompt.attachCanvasInputListeners(67, GameAppletShell.field_h);
           }
           SpriteGeometry.c((byte) -118);
-          lj.d((byte) 114);
+          WeightedCacheEntry.d((byte) 114);
           DirectByteStorage.b(51);
           if (DebouncedFieldValidator.c((byte) -29)) {
             s.field_b.writeCipheredByte(19319, 1);

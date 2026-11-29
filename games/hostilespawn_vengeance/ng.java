@@ -49,7 +49,7 @@ final class ng extends IntrusiveNode {
           DialogMessagePane.field_G = param3;
           DropTargetWidgetContainer.field_I = ti.field_b;
           ValidationStatusIcon.field_H = null;
-          uh.field_o = param2;
+          EncodedNameCredentials.field_o = param2;
           ia.field_h = param1;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -95,7 +95,7 @@ final class ng extends IntrusiveNode {
         field_s = null;
     }
 
-    final static void a(byte param0, p param1, int param2, int param3, int[] param4) {
+    final static void a(byte param0, WorldObject param1, int param2, int param3, int[] param4) {
         int dupTemp$0 = 0;
         int stackIn_5_0 = 0;
         int stackIn_36_0 = 0;
@@ -127,7 +127,7 @@ final class ng extends IntrusiveNode {
         double var30 = 0.0;
         int var32 = 0;
         int var33 = 0;
-        oj var33_ref_oj = null;
+        WorldEntity var33_ref_oj = null;
         int var34 = 0;
         double var35 = 0.0;
         int var37 = 0;
@@ -140,7 +140,7 @@ final class ng extends IntrusiveNode {
         int var47 = 0;
         int var48 = 0;
         String var49 = null;
-        oj var50 = null;
+        WorldEntity var50 = null;
         int var32Lifetime1;
         var48 = HostileSpawn.field_I ? 1 : 0;
         try {
@@ -157,7 +157,7 @@ final class ng extends IntrusiveNode {
                 param1.field_i = -1;
               }
               param1.field_l.a(2, (byte) 94, param1.field_c);
-              param1.a(8573);
+              param1.normalizeGridCoordinates(8573);
               param4[param2] = 0;
               if (param4[param1.field_j.getClampedTileIndex(-4)] == 2) {
                 param1.field_e = 1;
@@ -238,41 +238,41 @@ final class ng extends IntrusiveNode {
               }
             }
             if (var17 == null) {
-              var50 = (oj) null;
-              LabeledWidgetContainer.a((oj) null, -29966);
+              var50 = (WorldEntity) null;
+              LabeledWidgetContainer.a((WorldEntity) null, -29966);
             } else {
               stackIn_60_0 = (param1.field_i == 28) ? 2 : 1;
               var32Lifetime1 = stackIn_60_0;
               param1.field_i = 4;
-              stackIn_63_0 = (0 >= ((oj) (var17)).field_I) ? 0 : 1;
+              stackIn_63_0 = (0 >= ((WorldEntity) (var17)).field_I) ? 0 : 1;
               var33 = stackIn_63_0;
-              if (((oj) (var17)).a(4, -122)) {
-                if (((oj) (var17)).field_i == 8) {
+              if (((WorldEntity) (var17)).a(4, -122)) {
+                if (((WorldEntity) (var17)).field_i == 8) {
                   param1.field_i = -1;
-                  ((oj) (var17)).field_I = ((oj) (var17)).field_I - var32Lifetime1 * 12;
+                  ((WorldEntity) (var17)).field_I = ((WorldEntity) (var17)).field_I - var32Lifetime1 * 12;
                 } else {
-                  if (((oj) (var17)).field_i != 5 &&
-                    ((oj) (var17)).field_i != 22) {
-                    ((oj) (var17)).field_I = ((oj) (var17)).field_I - 3 * var32Lifetime1;
+                  if (((WorldEntity) (var17)).field_i != 5 &&
+                    ((WorldEntity) (var17)).field_i != 22) {
+                    ((WorldEntity) (var17)).field_I = ((WorldEntity) (var17)).field_I - 3 * var32Lifetime1;
                   }
                 }
               }
               param1.field_i = -1;
-              if (((oj) (var17)).field_I < 0) {
-                ((oj) (var17)).field_I = 0;
+              if (((WorldEntity) (var17)).field_I < 0) {
+                ((WorldEntity) (var17)).field_I = 0;
               }
-              ((oj) (var17)).field_F = 255;
+              ((WorldEntity) (var17)).field_F = 255;
               param1.field_e = 1;
               param1.field_c = 255.0 * Math.random();
-              param1.field_j.field_g = ((oj) (var17)).field_j.field_g;
-              param1.field_j.field_e = ((oj) (var17)).field_j.field_e;
-              param1.field_l.field_f = ((oj) (var17)).field_l.field_f + Math.random() - 0.5;
-              param1.field_l.field_a = -0.5 + (((oj) (var17)).field_l.field_a + Math.random());
-              if (((oj) (var17)).field_I <= 0) {
+              param1.field_j.field_g = ((WorldEntity) (var17)).field_j.field_g;
+              param1.field_j.field_e = ((WorldEntity) (var17)).field_j.field_e;
+              param1.field_l.field_f = ((WorldEntity) (var17)).field_l.field_f + Math.random() - 0.5;
+              param1.field_l.field_a = -0.5 + (((WorldEntity) (var17)).field_l.field_a + Math.random());
+              if (((WorldEntity) (var17)).field_I <= 0) {
                 param1.field_i = 3;
                 if (var33 != 0 &&
-                  ((oj) (var17)).field_b &&
-                  ((oj) (var17)).field_i != 27) {
+                  ((WorldEntity) (var17)).field_b &&
+                  ((WorldEntity) (var17)).field_i != 27) {
                   dupTemp$0 = ValidationStatusWidget.field_U[1] + 1;
                   ValidationStatusWidget.field_U[1] = dupTemp$0;
                   if (dupTemp$0 == 30) {
@@ -280,7 +280,7 @@ final class ng extends IntrusiveNode {
                   }
                 }
               }
-              LabeledWidgetContainer.a((oj) (var17), param0 ^ -30020);
+              LabeledWidgetContainer.a((WorldEntity) (var17), param0 ^ -30020);
             }
           }
           if (param0 != 78) {

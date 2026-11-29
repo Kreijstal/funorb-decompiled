@@ -21,7 +21,7 @@ final class bi {
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
-        oj var8 = null;
+        WorldEntity var8 = null;
         Object var9 = null;
         int var10 = 0;
         int var11 = 0;
@@ -119,10 +119,10 @@ final class bi {
         field_h = null;
     }
 
-    final static void a(p param0, int param1, int param2, int param3) {
+    final static void a(WorldObject param0, int param1, int param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
-        p var5 = null;
+        WorldObject var5 = null;
         RgbSprite stackIn_2_0;
         double stackIn_2_1;
         double stackIn_2_2;
@@ -148,8 +148,8 @@ final class bi {
           if (param3 <= -4) {
             return;
           }
-          var5 = (p) null;
-          bi.a((p) null, 117, 10, -118);
+          var5 = (WorldObject) null;
+          bi.a((WorldObject) null, 117, 10, -118);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

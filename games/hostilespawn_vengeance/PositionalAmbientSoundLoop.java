@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qg extends lf {
+final class PositionalAmbientSoundLoop extends AmbientSoundLoop {
     static int field_u;
     static String field_o;
     static String field_j;
@@ -25,20 +25,20 @@ final class qg extends lf {
         }
     }
 
-    private final void a(int param0, byte param1) {
+    private final void setFullVolumeRadius(int param0, byte param1) {
         this.field_f = param0 * param0;
         if (param1 != 21) {
-          qg.clearStaticReferences(false);
+          PositionalAmbientSoundLoop.clearStaticReferences(false);
         }
     }
 
-    final void a(int param0, int param1, oj param2) {
+    final void updateTargetVolume(int param0, int param1, WorldEntity param2) {
         double var4_double = 0.0;
         RuntimeException var4 = null;
         double var6 = 0.0;
         int var8 = 0;
         int var9 = 0;
-        oj var10 = null;
+        WorldEntity var10 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -46,8 +46,8 @@ final class qg extends lf {
         var9 = HostileSpawn.field_I ? 1 : 0;
         try {
           if (param1 != 576) {
-            var10 = (oj) null;
-            this.a(-75, -9, (oj) null);
+            var10 = (WorldEntity) null;
+            this.updateTargetVolume(-75, -9, (WorldEntity) null);
           }
           var4_double = param2.field_l.field_f + (double)param2.field_j.field_e - (double)this.field_k;
           var6 = (double)(-this.field_h) + (param2.field_l.field_a + (double)param2.field_j.field_g);
@@ -92,42 +92,42 @@ final class qg extends lf {
           field_i = null;
           return;
         }
-        qg.clearStaticReferences(false);
+        PositionalAmbientSoundLoop.clearStaticReferences(false);
         field_j = null;
         field_o = null;
         field_i = null;
     }
 
-    private final void a(int param0, int param1) {
+    private final void setMinimumVolumeRadius(int param0, int param1) {
         if (param1 >= 34) {
           this.field_t = param0 * param0;
           return;
         }
-        this.a(-118, -110);
+        this.setMinimumVolumeRadius(-118, -110);
         this.field_t = param0 * param0;
     }
 
-    qg(PacketBuffer param0) {
+    PositionalAmbientSoundLoop(PacketBuffer param0) {
         try {
-          this.a(256, param0);
+          this.readPositionalLoopConfig(256, param0);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "qg.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
-    private final void a(int param0, PacketBuffer param1) {
+    private final void readPositionalLoopConfig(int param0, PacketBuffer param1) {
         try {
           this.field_c = param1.readUnsignedByte(param0 + 32014);
           this.field_b = param1.readUnsignedByte(32270);
           this.field_a = param1.readUnsignedByte(32270);
           if (param0 != 256) {
-            oj var4 = (oj) null;
-            this.a(-53, -22, (oj) null);
+            WorldEntity var4 = (WorldEntity) null;
+            this.updateTargetVolume(-53, -22, (WorldEntity) null);
           }
           this.field_k = param1.readUnsignedShort(param0 - 248);
           this.field_h = param1.readUnsignedShort(8);
-          this.a(param1.readUnsignedByte(32270), (byte) 21);
-          this.a(param1.readUnsignedByte(32270), 42);
+          this.setFullVolumeRadius(param1.readUnsignedByte(32270), (byte) 21);
+          this.setMinimumVolumeRadius(param1.readUnsignedByte(32270), 42);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "qg.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

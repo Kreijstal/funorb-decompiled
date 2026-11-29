@@ -202,9 +202,9 @@ final class i {
                 var10 = var10 ^ 285L;
             }
             var12 = var10 ^ var2;
-            field_a[0][var0] = qg.bitwiseOr(var12, qg.bitwiseOr(var4 << 8, qg.bitwiseOr(qg.bitwiseOr(qg.bitwiseOr(qg.bitwiseOr(var6 << 40, qg.bitwiseOr(var2 << 56, var2 << 48)), var2 << 32), var10 << 24), var8 << 16)));
+            field_a[0][var0] = PositionalAmbientSoundLoop.bitwiseOr(var12, PositionalAmbientSoundLoop.bitwiseOr(var4 << 8, PositionalAmbientSoundLoop.bitwiseOr(PositionalAmbientSoundLoop.bitwiseOr(PositionalAmbientSoundLoop.bitwiseOr(PositionalAmbientSoundLoop.bitwiseOr(var6 << 40, PositionalAmbientSoundLoop.bitwiseOr(var2 << 56, var2 << 48)), var2 << 32), var10 << 24), var8 << 16)));
             for (var14 = 1; 8 > var14; var14++) {
-                field_a[var14][var0] = qg.bitwiseOr(field_a[var14 - 1][var0] >>> 8, field_a[var14 - 1][var0] << 56);
+                field_a[var14][var0] = PositionalAmbientSoundLoop.bitwiseOr(field_a[var14 - 1][var0] >>> 8, field_a[var14 - 1][var0] << 56);
             }
             var0++;
         }

@@ -7,7 +7,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     static String field_E;
     static RgbSprite field_B;
     static boolean field_C;
-    static p[] field_F;
+    static WorldObject[] field_F;
     static String[] field_I;
     static int field_J;
     static BitmapFont field_G;

@@ -32,7 +32,7 @@ final class re {
     int field_f;
     private int field_o;
     private int field_a;
-    static oj[] field_n;
+    static WorldEntity[] field_n;
     boolean field_K;
     private th field_G;
     private int field_g;
@@ -176,7 +176,7 @@ final class re {
         if (!StandardContentDialog.p(3)) {
           var4 = 0;
           while (var4 < 42) {
-            stackIn_35_0 = hb.a(var4, NameSuggestionsPanel.field_E, false);
+            stackIn_35_0 = StrongReferenceCacheEntry.isPackedBitSet(var4, NameSuggestionsPanel.field_E, false);
             if (var9 != 0) {
               decompiledFrameCompleted1 = false;
               break;
@@ -189,14 +189,14 @@ final class re {
                 stackIn_10_0 = var4;
                 stackIn_10_1 = ArchiveProvider.field_c;
                 stackIn_11_2 = !(param1);
-                stackIn_14_0 = (!hb.a(stackIn_10_0, stackIn_10_1, stackIn_11_2)) ? 0 : 1;
+                stackIn_14_0 = (!StrongReferenceCacheEntry.isPackedBitSet(stackIn_10_0, stackIn_10_1, stackIn_11_2)) ? 0 : 1;
                 var6 = stackIn_14_0;
                 if (var6 == 0) {
                   SpriteGeometry.field_v.drawQuarterSizeAveraged(3, 3);
                   if (var4 != this.field_J) {
                     var7_int = 0;
                     while (var5_ref_bd.field_D.length > var7_int) {
-                      var5_ref_bd.field_D[var7_int] = he.c(var5_ref_bd.field_D[var7_int], (byte) -127);
+                      var5_ref_bd.field_D[var7_int] = MissionMusicFader.c(var5_ref_bd.field_D[var7_int], (byte) -127);
                       var7_int++;
                     }
                   }
@@ -244,7 +244,7 @@ final class re {
             stackIn_44_0 = var4Lifetime1;
             stackIn_44_1 = ArchiveProvider.field_c;
             stackIn_45_2 = !(param1);
-            var5 = hb.a(stackIn_44_0, stackIn_44_1, stackIn_45_2) ? 1 : 0;
+            var5 = StrongReferenceCacheEntry.isPackedBitSet(stackIn_44_0, stackIn_44_1, stackIn_45_2) ? 1 : 0;
             wh.field_d.drawString(il.field_b[var4Lifetime1].toUpperCase(), 260, 121, 16776960, -1);
             if (var5 == 0) {
               if (var3 == 0 &&
@@ -269,7 +269,7 @@ final class re {
               stackIn_56_0 = var4Lifetime1;
               stackIn_56_1 = MembershipExpansionPanel.field_g;
               stackIn_57_2 = !(param1);
-              stackIn_60_0 = (!hb.a(stackIn_56_0, stackIn_56_1, stackIn_57_2)) ? 0 : 1;
+              stackIn_60_0 = (!StrongReferenceCacheEntry.isPackedBitSet(stackIn_56_0, stackIn_56_1, stackIn_57_2)) ? 0 : 1;
               var6Lifetime1 = stackIn_60_0;
             }
             if (var5 != 0 ||
@@ -317,29 +317,29 @@ final class re {
         int var3;
         var3 = HostileSpawn.field_I ? 1 : 0;
         if (12 == this.field_f) {
-          uh.field_i = uh.field_i - 8;
-          if (0 >= uh.field_i) {
-            uh.field_i = 0;
+          EncodedNameCredentials.field_i = EncodedNameCredentials.field_i - 8;
+          if (0 >= EncodedNameCredentials.field_i) {
+            EncodedNameCredentials.field_i = 0;
             if (1 == uj.field_l) {
               this.f((byte) 76);
             }
           }
-          IntrusiveNodeHashTable.a(uh.field_i, (byte) -99);
+          IntrusiveNodeHashTable.a(EncodedNameCredentials.field_i, (byte) -99);
           if ((var3 != 0) &&
             (this.field_f == 13)) {
-            qg.field_p = qg.field_p - 32;
-            if (0 >= qg.field_p) {
-              qg.field_p = 0;
+            PositionalAmbientSoundLoop.field_p = PositionalAmbientSoundLoop.field_p - 32;
+            if (0 >= PositionalAmbientSoundLoop.field_p) {
+              PositionalAmbientSoundLoop.field_p = 0;
             }
-            DialogMessagePane.b(qg.field_p, (byte) -116);
+            DialogMessagePane.b(PositionalAmbientSoundLoop.field_p, (byte) -116);
           }
         } else {
           if (this.field_f == 13) {
-            qg.field_p = qg.field_p - 32;
-            if (0 >= qg.field_p) {
-              qg.field_p = 0;
+            PositionalAmbientSoundLoop.field_p = PositionalAmbientSoundLoop.field_p - 32;
+            if (0 >= PositionalAmbientSoundLoop.field_p) {
+              PositionalAmbientSoundLoop.field_p = 0;
             }
-            DialogMessagePane.b(qg.field_p, (byte) -116);
+            DialogMessagePane.b(PositionalAmbientSoundLoop.field_p, (byte) -116);
           }
         }
         if (this.field_d != 16) {
@@ -753,7 +753,7 @@ final class re {
             if (var6 != 0) {
               break;
             }
-            if (hb.a(var5, bm.field_b, false)) {
+            if (StrongReferenceCacheEntry.isPackedBitSet(var5, bm.field_b, false)) {
               if (!(var4 <= j.field_c) ||
                 !(param1 <= CachedArchiveSource.field_m) ||
                 !((var4 + 32) > j.field_c) ||
@@ -820,7 +820,7 @@ final class re {
         }
         if (ModalDialog.field_O) {
           this.a(70, (byte) -55, 74, 324, 235);
-          ValidationStatusWidget.field_Z.drawParagraph(la.field_i.toUpperCase(), 334, 80, 215, 200, 16776960, -1, 0, 0, 16);
+          ValidationStatusWidget.field_Z.drawParagraph(TextIdentifierCredentials.field_i.toUpperCase(), 334, 80, 215, 200, 16776960, -1, 0, 0, 16);
         }
         this.field_E.a(124, false);
     }
@@ -1000,7 +1000,7 @@ final class re {
         var12 = 32;
         var13 = 0;
         var14 = ib.a((byte) -72) ? 1 : 0;
-        if (hb.a(31, ArchiveProvider.field_c, false)) {
+        if (StrongReferenceCacheEntry.isPackedBitSet(31, ArchiveProvider.field_c, false)) {
           var40 = MembershipExpansionPanel.field_y;
           var34 = var40;
           var15_ref_int__ = var34;
@@ -1113,7 +1113,7 @@ final class re {
               while (var49.length > var27) {
                 var28 = var49[var27];
                 this.field_b[var28] = null;
-                stackOut_39_0 = hb.a(var28, NameSuggestionsPanel.field_E, false);
+                stackOut_39_0 = StrongReferenceCacheEntry.isPackedBitSet(var28, NameSuggestionsPanel.field_E, false);
                 stackIn_25_0 = stackOut_39_0 ? 1 : 0;
                 stackIn_40_0 = stackOut_39_0;
                 if (!stackIn_40_0 ||
@@ -1245,22 +1245,22 @@ final class re {
           return;
         }
         var4_ref = null;
-        if (null == p.field_m[bm.field_c]) {
-          p.field_m[bm.field_c] = HighscoreRequestAndHudAssets.getOrRequestHighscores(10, 6413, 3, EmailFormatValidator.field_p[bm.field_c], 1);
+        if (null == WorldObject.field_m[bm.field_c]) {
+          WorldObject.field_m[bm.field_c] = HighscoreRequestAndHudAssets.getOrRequestHighscores(10, 6413, 3, EmailFormatValidator.field_p[bm.field_c], 1);
         }
         regionExit1: {
           regionExit2: {
-            var14 = p.field_m[bm.field_c];
+            var14 = WorldObject.field_m[bm.field_c];
             var15 = var14;
             if (var15.field_m) {
               if (null != var15.field_l) {
                 var4Lifetime2 = VolumeRampingMidiPcmStream.field_X;
                 var5 = var14.field_p[FullscreenFocusCanvas.field_e];
                 var19 = var14.field_l[FullscreenFocusCanvas.field_e];
-                var7 = fg.a(var15, FullscreenFocusCanvas.field_e, false, ch.field_h);
+                var7 = fg.a(var15, FullscreenFocusCanvas.field_e, false, AudioPresetFader.field_h);
                 var8 = 18;
-                if (null != ch.field_h &&
-                  var15.field_j == ch.field_h.field_t &&
+                if (null != AudioPresetFader.field_h &&
+                  var15.field_j == AudioPresetFader.field_h.field_t &&
                   var7 < 0) {
                   stackIn_16_0 = 1;
                 } else {
@@ -1305,7 +1305,7 @@ final class re {
                   var11++;
                 }
                 if ((var9 != 0)) {
-                  this.a(tf.field_a, 8 + var10, -126, qg.field_r.toUpperCase(), true, -1);
+                  this.a(tf.field_a, 8 + var10, -126, PositionalAmbientSoundLoop.field_r.toUpperCase(), true, -1);
                 }
                 break regionExit2;
               }
@@ -1328,7 +1328,7 @@ final class re {
         }
         if (stackIn_38_0 != VolumeRampingMidiPcmStream.field_X &&
           var15 != null &&
-          p.field_m[bm.field_c].field_m &&
+          WorldObject.field_m[bm.field_c].field_m &&
           var15.field_l != null &&
           var14.field_l[FullscreenFocusCanvas.field_e] != null &&
           var14.field_l[FullscreenFocusCanvas.field_e].length == 0) {
@@ -1741,7 +1741,7 @@ final class re {
                   if (var4_int > 64) {
                     var4_int = 64;
                   }
-                  uh.field_i = var4_int;
+                  EncodedNameCredentials.field_i = var4_int;
                   IntrusiveNodeHashTable.a(var4_int, (byte) -49);
                   if (var7 == 0) {
                     break regionExit1;
@@ -1766,7 +1766,7 @@ final class re {
                   if (256 < var4_int) {
                     var4_int = 256;
                   }
-                  qg.field_p = var4_int;
+                  PositionalAmbientSoundLoop.field_p = var4_int;
                   DialogMessagePane.b(var4_int, (byte) -90);
                   if (var7 == 0) {
                     break regionExit1;
@@ -2013,8 +2013,8 @@ final class re {
                 this.field_j = 1;
                 StandardContentDialog.a((byte) -126, rl.field_c);
               }
-              var3_ref_ic__ = p.field_m;
-              p.field_m[1] = null;
+              var3_ref_ic__ = WorldObject.field_m;
+              WorldObject.field_m[1] = null;
               u.field_f[7] = FullscreenStatusDialog.field_bb;
               NameSuggestionsPanel.field_I = 1;
               hg.field_e = 1;
@@ -2345,7 +2345,7 @@ final class re {
               }
               if (stackIn_25_0 >= stackIn_25_1 &&
                 var3 != MatchingFieldValidator.field_s) {
-                eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, uh.field_i);
+                eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
               }
               if (var9 == 0) {
                 decompiledFrameCompleted0 = false;
@@ -2421,7 +2421,7 @@ final class re {
               if (((stackIn_64_0 != stackIn_64_1 ||
                 bm.field_c != var4Lifetime1)) && (!(rl.field_c < 0))) {
                 this.i(104);
-                eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, uh.field_i);
+                eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
               }
               break;
             }
@@ -3560,7 +3560,7 @@ final class re {
                   var17 = stackIn_294_0;
                   this.a(26, (byte) -55, 365, 57, 530);
                   if (var17 != 0) {
-                    if ((ca.field_c & 128) == 0) {
+                    if ((LoginCredentials.field_c & 128) == 0) {
                       var15 = 16777215;
                     }
                     var18 = -8 + (320 - AccountRegistrationPanel.field_L.stringWidth(var16.toUpperCase()) / 2);
@@ -3594,7 +3594,7 @@ final class re {
         }
         if (stackIn_310_0 != stackIn_310_1 &&
           0 <= this.field_t) {
-          eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, uh.field_i);
+          eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
         }
         var8 = 35 % ((param2 - 3) / 48);
         SoftwareRasterizer.resetClip();
@@ -3698,7 +3698,7 @@ final class re {
           stackIn_15_0 = (MidiPcmStream.field_r != 0);
           stackIn_18_1 = (DelayedPacket.field_q.isEmpty(-20049)) ? false : true;
           if (ResizableModalDialog.a(stackIn_15_0, stackIn_18_1, false, IntHashTable.a((byte) -117)) != null) {
-            stackIn_21_0 = new String[]{ch.field_d.toLowerCase()};
+            stackIn_21_0 = new String[]{AudioPresetFader.field_d.toLowerCase()};
             stackIn_21_1 = 74;
             stackIn_21_2 = new StringBuilder();
             stackIn_22_3 = (MidiPcmStream.field_r == 0) ? false : true;
@@ -3735,31 +3735,31 @@ final class re {
             if (FullscreenStatusDialog.field_ab == 0) {
               this.f((byte) 121);
             }
-            qg.field_p = qg.field_p + 32;
-            if (256 < qg.field_p) {
-              qg.field_p = 256;
+            PositionalAmbientSoundLoop.field_p = PositionalAmbientSoundLoop.field_p + 32;
+            if (256 < PositionalAmbientSoundLoop.field_p) {
+              PositionalAmbientSoundLoop.field_p = 256;
             }
-            DialogMessagePane.b(qg.field_p, (byte) -99);
+            DialogMessagePane.b(PositionalAmbientSoundLoop.field_p, (byte) -99);
             if (var3 != 0) {
               if (uj.field_l == 0) {
                 this.f((byte) 110);
               }
-              uh.field_i = uh.field_i + 8;
-              if (64 < uh.field_i) {
-                uh.field_i = 64;
+              EncodedNameCredentials.field_i = EncodedNameCredentials.field_i + 8;
+              if (64 < EncodedNameCredentials.field_i) {
+                EncodedNameCredentials.field_i = 64;
               }
-              IntrusiveNodeHashTable.a(uh.field_i, (byte) -108);
+              IntrusiveNodeHashTable.a(EncodedNameCredentials.field_i, (byte) -108);
             }
           }
         } else {
           if (uj.field_l == 0) {
             this.f((byte) 110);
           }
-          uh.field_i = uh.field_i + 8;
-          if (64 < uh.field_i) {
-            uh.field_i = 64;
+          EncodedNameCredentials.field_i = EncodedNameCredentials.field_i + 8;
+          if (64 < EncodedNameCredentials.field_i) {
+            EncodedNameCredentials.field_i = 64;
           }
-          IntrusiveNodeHashTable.a(uh.field_i, (byte) -108);
+          IntrusiveNodeHashTable.a(EncodedNameCredentials.field_i, (byte) -108);
         }
         if (this.field_d == 16) {
           this.field_t = 1;
@@ -3900,7 +3900,7 @@ final class re {
         this.a(176, (byte) -55, 228, 364, 220);
         SoftwareRasterizer.setClip(367, 73, 581, 217);
         this.field_H.draw(364 + -TextHotspotBounds.field_m[0].field_j.field_e * var3 + 110, -TextHotspotBounds.field_m[0].field_j.field_g * var3 + 150);
-        if ((ca.field_c & 128) <= 0) {
+        if ((LoginCredentials.field_c & 128) <= 0) {
           SoftwareRasterizer.fillCircleAlpha(var3 / 2 + 152, 128 - (-(var3 / 2) - 1), 4, 65535, 128);
           SoftwareRasterizer.fillCircleAlpha(var3 / 2 + 152, 128 + (var3 / 2 + 1), 3, 65535, 128);
           SoftwareRasterizer.fillCircleAlpha(1 + var3 / 2 + 151, 128 + (var3 / 2 + 1), 2, 16777215, 64);
@@ -4200,7 +4200,7 @@ final class re {
         if (EmailFormatValidator.a(286, 0, 100, 496, 72)) {
           var4 = 0;
           while (42 > var4) {
-            stackOut_14_0 = hb.a(var4, NameSuggestionsPanel.field_E, false);
+            stackOut_14_0 = StrongReferenceCacheEntry.isPackedBitSet(var4, NameSuggestionsPanel.field_E, false);
             stackIn_24_0 = stackOut_14_0 ? 1 : 0;
             stackIn_15_0 = stackOut_14_0;
             if (var5 != 0) {
@@ -4224,7 +4224,7 @@ final class re {
         if (stackIn_24_0 == pf.field_o) {
           if (this.field_x >= 0 ||
             0 <= this.field_J) {
-            eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, uh.field_i);
+            eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
           }
           if (~this.field_J != ~this.field_x) {
             this.field_x = this.field_J;
@@ -4237,7 +4237,7 @@ final class re {
         }
         if (((decompiledFrameRemainder1) && (decompiledFrameRemainder0) && (this.field_J >= 0)) &&
           (decompiledFrameRemainder1 = (var3 != this.field_J))) {
-          eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, uh.field_i);
+          eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
         }
 
     }
@@ -4265,7 +4265,7 @@ final class re {
         var5 = this.field_t;
         if (this.field_t != var5 &&
           this.field_t >= 0) {
-          eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, uh.field_i);
+          eh.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, EncodedNameCredentials.field_i);
         }
         if (this.field_d == param0) {
           boolean decompiledFrameRemainder10 = true;
@@ -4423,7 +4423,7 @@ final class re {
         int var11 = 0;
         var11 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var5_int = (int)((double)ch.field_q / 2.0);
+          var5_int = (int)((double)AudioPresetFader.field_q / 2.0);
           var6 = this.field_e;
           if (this.field_d == 17 ||
             this.field_s == 17) {
@@ -4629,11 +4629,11 @@ final class re {
         if (vb.field_Jb != var5Lifetime5) {
           CrossfadingMidiPcmStream.field_v.setDryGain(PcmOutputWorker.moveFloatTowardTarget((byte) -114, vb.field_Jb, var5Lifetime5, 0.009999999776482582f));
         }
-        fieldTemp$0 = ch.field_q + 1;
-        ch.field_q = ch.field_q + 1;
+        fieldTemp$0 = AudioPresetFader.field_q + 1;
+        AudioPresetFader.field_q = AudioPresetFader.field_q + 1;
         if (fieldTemp$0 > 50 &&
           Math.random() < 0.005) {
-          ch.field_q = 0;
+          AudioPresetFader.field_q = 0;
         }
         if (wl.field_b) {
           this.f(param3 ^ 31);
@@ -4761,7 +4761,7 @@ final class re {
           this.field_f > -1 &&
           this.field_u) {
           if (uj.field_l == 1) {
-            eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, uh.field_i);
+            eh.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
           }
           this.a((byte) 111, true);
           if (var9 == 0) {
@@ -4945,7 +4945,7 @@ final class re {
         BridgeMissionScript.field_o[6] = BufferedSocket.field_d;
         if (ib.a((byte) -72)) {
           BridgeMissionScript.field_o[6] = DisplayMode.field_c;
-          BridgeMissionScript.field_o[4] = oj.field_y;
+          BridgeMissionScript.field_o[4] = WorldEntity.field_y;
         }
         this.field_C.field_b = BridgeMissionScript.field_o[this.field_d].length;
         ArchiveSourceManager.field_j = wk.a(4, -2178);
@@ -4990,13 +4990,13 @@ final class re {
     private final void d(int param0) {
         PendingHighscoreLookup var2 = null;
         if (!StandardContentDialog.p(param0)) {
-          if (null == p.field_m[bm.field_c]) {
-            p.field_m[bm.field_c] = HighscoreRequestAndHudAssets.getOrRequestHighscores(10, 6413, 3, EmailFormatValidator.field_p[bm.field_c], 1);
+          if (null == WorldObject.field_m[bm.field_c]) {
+            WorldObject.field_m[bm.field_c] = HighscoreRequestAndHudAssets.getOrRequestHighscores(10, 6413, 3, EmailFormatValidator.field_p[bm.field_c], 1);
           }
-          var2 = p.field_m[bm.field_c];
+          var2 = WorldObject.field_m[bm.field_c];
           if (var2.field_m &&
             null != var2.field_p) {
-            fg.a(var2, FullscreenFocusCanvas.field_e, false, ch.field_h);
+            fg.a(var2, FullscreenFocusCanvas.field_e, false, AudioPresetFader.field_h);
           }
         }
     }
@@ -5045,7 +5045,7 @@ final class re {
         var10 = HostileSpawn.field_I ? 1 : 0;
         try {
           var4 = -72 % ((48 - param0) / 59);
-          var3_int = (int)((double)ch.field_q / 2.0);
+          var3_int = (int)((double)AudioPresetFader.field_q / 2.0);
           if (this.field_j > 200 &&
             this.field_j < 300) {
             stackIn_5_0 = 1;

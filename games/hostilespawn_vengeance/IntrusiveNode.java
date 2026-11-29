@@ -10,7 +10,7 @@ class IntrusiveNode {
     long field_c;
     static int field_e;
 
-    final static void a(int param0, int param1, int param2, p param3) {
+    final static void a(int param0, int param1, int param2, WorldObject param3) {
         int var4_int = 0;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
@@ -69,7 +69,7 @@ class IntrusiveNode {
           if (decompiledFrameRemainder0) {
             if (!re.field_k) {
               if (DualLinkDeque.field_e <= HostileRevenantMissionScript.field_l) {
-                stackIn_17_0 = (qg.field_u + DualLinkDeque.field_e > HostileRevenantMissionScript.field_l) ? 1 : 0;
+                stackIn_17_0 = (PositionalAmbientSoundLoop.field_u + DualLinkDeque.field_e > HostileRevenantMissionScript.field_l) ? 1 : 0;
               } else {
                 stackIn_17_0 = 0;
               }
@@ -147,11 +147,11 @@ class IntrusiveNode {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4_int = 0;
-        oj var4 = null;
+        WorldEntity var4 = null;
         int var6 = 0;
         int var7 = 0;
-        oj var8 = null;
-        p var9 = null;
+        WorldEntity var8 = null;
+        WorldObject var9 = null;
         int var3Lifetime1;
         int var3Lifetime2;
         int var3Lifetime3;
@@ -226,7 +226,7 @@ class IntrusiveNode {
               var9.field_e = 0;
               var9.field_h = var3Lifetime2;
               var9.field_l.a(var3Lifetime2 * 4, (byte) 94, var9.field_c);
-              var9.a(225, var9.field_c + 20.0 * Math.random() - 10.0, 50);
+              var9.turnTowardHeading(225, var9.field_c + 20.0 * Math.random() - 10.0, 50);
               ib.field_c = ib.field_c + 1;
             }
           }

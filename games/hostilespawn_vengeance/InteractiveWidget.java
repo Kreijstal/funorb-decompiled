@@ -31,14 +31,14 @@ class InteractiveWidget extends UiWidget {
             return (AccountServiceResult) (stackIn_4_0);
           }
           if (BoundedRandomAccessFile.field_b == ki.field_f &&
-            param0.equals(uh.field_g)) {
+            param0.equals(EncodedNameCredentials.field_g)) {
             ki.field_f = MembershipExpansionPanel.field_q;
             stackIn_11_0 = nl.field_a;
             return stackIn_11_0;
           }
           nl.field_a = null;
           ki.field_f = ti.field_b;
-          uh.field_g = param0;
+          EncodedNameCredentials.field_g = param0;
           stackIn_9_0 = null;
           return (AccountServiceResult) (stackIn_9_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -165,7 +165,7 @@ class InteractiveWidget extends UiWidget {
                 var2 = Runtime.getRuntime();
                 var4 = (Object[]) null;
                 var3 = (Long) (var1.invoke((Object) (var2), (Object[]) null));
-                ca.field_d = 1 + (int)(var3.longValue() / 1048576L);
+                LoginCredentials.field_d = 1 + (int)(var3.longValue() / 1048576L);
                 return;
               } catch (java.lang.Throwable decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;

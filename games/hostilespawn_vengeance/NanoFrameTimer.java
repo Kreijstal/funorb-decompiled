@@ -52,7 +52,7 @@ final class NanoFrameTimer extends FrameTimer {
         int var11 = 0;
         int var12 = 0;
         qm var13 = null;
-        oj var14 = null;
+        WorldEntity var14 = null;
         var11 = HostileSpawn.field_I ? 1 : 0;
         try {
           for (var4_int = param1; var4_int < DualLinkNode.field_o; var4_int++) {

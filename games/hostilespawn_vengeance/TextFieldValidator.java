@@ -40,7 +40,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
-        p var6 = null;
+        WorldObject var6 = null;
         int var8 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;

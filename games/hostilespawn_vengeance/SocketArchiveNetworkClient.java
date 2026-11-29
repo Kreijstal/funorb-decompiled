@@ -391,7 +391,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
-        oj var7 = null;
+        WorldEntity var7 = null;
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;

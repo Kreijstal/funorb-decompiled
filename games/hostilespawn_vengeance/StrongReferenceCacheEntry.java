@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hb extends lj {
+final class StrongReferenceCacheEntry extends WeightedCacheEntry {
     static AccountValidationError field_v;
     private Object field_w;
 
-    final boolean e(int param0) {
+    final boolean isSoftReference(int param0) {
         if (param0 != 10999) {
           return false;
         }
@@ -19,14 +19,14 @@ final class hb extends lj {
         }
     }
 
-    final Object c(byte param0) {
+    final Object getValue(byte param0) {
         if (param0 != 103) {
           return (Object) null;
         }
         return this.field_w;
     }
 
-    final static boolean a(int param0, int[] param1, boolean param2) {
+    final static boolean isPackedBitSet(int param0, int[] param1, boolean param2) {
         RuntimeException var3 = null;
         int[] var4 = null;
         boolean stackIn_5_0 = false;
@@ -37,7 +37,7 @@ final class hb extends lj {
         try {
           if (param2) {
             var4 = (int[]) null;
-            hb.a(-21, (int[]) null, true);
+            StrongReferenceCacheEntry.isPackedBitSet(-21, (int[]) null, true);
           }
           stackIn_5_0 = ((param1[param0 >> 5] & 1 << (31 & param0)) != 0);
           return stackIn_5_0;
@@ -91,7 +91,7 @@ final class hb extends lj {
         }
     }
 
-    hb(Object param0, int param1) {
+    StrongReferenceCacheEntry(Object param0, int param1) {
         super(param1);
         try {
           this.field_w = param0;

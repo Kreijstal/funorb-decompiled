@@ -112,7 +112,7 @@ final class StripedProgressWidget extends UiWidget {
         if (MatchingFieldValidator.field_o) {
           AccountServiceResult.field_d.showConnectionFailure(-108);
         } else {
-          var1 = ca.field_a;
+          var1 = LoginCredentials.field_a;
           if (0 < var1) {
             if (1 != var1) {
               GameAppletShell.field_g = vg.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, 52, AccountRegistrationPanel.field_Q);

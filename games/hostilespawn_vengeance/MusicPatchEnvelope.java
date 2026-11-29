@@ -46,8 +46,8 @@ final class MusicPatchEnvelope {
           uc.b(-40);
           var2 = var1.copy();
           if (param0 != -16183) {
-            oj var5 = (oj) null;
-            MusicPatchEnvelope.a((byte) -53, (oj) null, -107);
+            WorldEntity var5 = (WorldEntity) null;
+            MusicPatchEnvelope.a((byte) -53, (WorldEntity) null, -107);
           }
           for (var3 = 0; var3 < 15; var3++) {
             var2.drawSilhouette(-2, -2, 16777215);
@@ -61,7 +61,7 @@ final class MusicPatchEnvelope {
         }
     }
 
-    final static void a(byte param0, oj param1, int param2) {
+    final static void a(byte param0, WorldEntity param1, int param2) {
         RuntimeException stackIn_33_0 = null;
         StringBuilder stackIn_33_1 = null;
         String stackIn_34_2 = null;
@@ -80,11 +80,11 @@ final class MusicPatchEnvelope {
               0 < nl.field_d) {
               if (ValidationStatusWidget.field_Q < 160) {
                 ValidationStatusWidget.field_Q = ValidationStatusWidget.field_Q + 50;
-                FullscreenStatusDialog.a(3 * uh.field_i / 2, (byte) 69, 41, jc.field_c, 6);
+                FullscreenStatusDialog.a(3 * EncodedNameCredentials.field_i / 2, (byte) 69, 41, jc.field_c, 6);
               }
               param1.a(false, 0, 21963, 1, rl.field_c, param1.field_j);
               param1.field_l.a(0.9, 0.9, 1);
-              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new oj(param1.field_j, 232, rl.field_c);
+              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param1.field_j, 232, rl.field_c);
               TextHotspotBounds.field_m[ProxySocketFactory.field_j].field_e = 250;
               TextHotspotBounds.field_m[ProxySocketFactory.field_j].field_b = false;
               TextHotspotBounds.field_m[ProxySocketFactory.field_j].field_w = 0;
@@ -97,7 +97,7 @@ final class MusicPatchEnvelope {
             param1.field_w != 5) {
             if (ValidationStatusWidget.field_Q < 160) {
               ValidationStatusWidget.field_Q = ValidationStatusWidget.field_Q + 50;
-              FullscreenStatusDialog.a(uh.field_i * 3 / 2, (byte) 41, 41, jc.field_c, 6);
+              FullscreenStatusDialog.a(EncodedNameCredentials.field_i * 3 / 2, (byte) 41, 41, jc.field_c, 6);
             }
             param1.field_z = 0;
             param1.field_w = 5;
@@ -120,7 +120,7 @@ final class MusicPatchEnvelope {
             param1.field_i == 24) {
             param1.a(false, 0, 21963, 1, rl.field_c, param1.field_j);
             param1.field_l.a(0.9, 0.9, 1);
-            TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new oj(param1.field_j, 232, rl.field_c);
+            TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param1.field_j, 232, rl.field_c);
             TextHotspotBounds.field_m[ProxySocketFactory.field_j].field_e = 250;
             TextHotspotBounds.field_m[ProxySocketFactory.field_j].field_b = false;
             TextHotspotBounds.field_m[ProxySocketFactory.field_j].field_w = 0;

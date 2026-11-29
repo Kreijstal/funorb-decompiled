@@ -7,7 +7,7 @@ final class vh {
     static byte[][] field_a;
     static String field_c;
 
-    final static void a(oj param0, int param1, oj param2) {
+    final static void a(WorldEntity param0, int param1, WorldEntity param2) {
         int stackIn_23_0 = 0;
         int stackIn_28_0 = 0;
         RuntimeException stackIn_57_0 = null;
@@ -54,7 +54,7 @@ final class vh {
               Math.abs(var4) <= 512) {
               param2.field_e = param2.field_e - 1;
               if (param2.field_e < 0) {
-                TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new oj(param2.field_j, 3, rl.field_c);
+                TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param2.field_j, 3, rl.field_c);
                 TextHotspotBounds.field_m[ProxySocketFactory.field_j].field_M = 0;
                 ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
                 param2.field_e = 100;
@@ -110,7 +110,7 @@ final class vh {
           }
           if (1 == param2.field_w) {
             var3_doubleLifetime1 = LabeledWidgetContainer.a(-12149, param2, param0);
-            param2.a(param1 ^ 228, var3_doubleLifetime1, 3);
+            param2.turnTowardHeading(param1 ^ 228, var3_doubleLifetime1, 3);
             MatchingFieldValidator.field_r = param2.a(AccountSessionSnapshot.field_a, 128, param2.field_o);
             var5 = param2.field_j.getClampedTileIndex(param1 - 9);
             wh.a(true, var5);
@@ -140,7 +140,7 @@ final class vh {
             }
             param2.c((byte) -86);
             for (var3_intLifetime1 = 0; 10 > var3_intLifetime1; var3_intLifetime1++) {
-              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new oj(param2.field_j, 3, rl.field_c);
+              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param2.field_j, 3, rl.field_c);
               ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
             }
             if (bm.field_c == 0) {

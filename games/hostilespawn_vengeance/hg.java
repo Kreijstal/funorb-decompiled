@@ -114,7 +114,7 @@ final class hg {
         field_b = null;
     }
 
-    final static void a(byte param0, p param1) {
+    final static void a(byte param0, WorldObject param1) {
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -125,7 +125,7 @@ final class hg {
         double var7 = 0.0;
         double var9 = 0.0;
         double var11 = 0.0;
-        oj var13 = null;
+        WorldEntity var13 = null;
         try {
           if (MusicPatchPcmStream.field_l) {
             return;

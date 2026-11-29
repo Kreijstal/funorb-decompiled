@@ -114,7 +114,7 @@ final class ii {
           var1Lifetime1 = -97 / ((param0 - 1) / 40);
           return null;
         }
-        if (qg.field_u + DualLinkDeque.field_e <= HostileRevenantMissionScript.field_l) {
+        if (PositionalAmbientSoundLoop.field_u + DualLinkDeque.field_e <= HostileRevenantMissionScript.field_l) {
           var1Lifetime2 = -97 / ((param0 - 1) / 40);
           return null;
         }

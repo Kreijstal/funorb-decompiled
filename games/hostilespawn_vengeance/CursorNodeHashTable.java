@@ -14,8 +14,8 @@ final class CursorNodeHashTable {
     public static void clearStaticReferences(boolean param0) {
         field_b = null;
         if (!param0) {
-          p var2 = (p) null;
-          CursorNodeHashTable.a((int[]) null, -57, (byte) 5, (p) null);
+          WorldObject var2 = (WorldObject) null;
+          CursorNodeHashTable.a((int[]) null, -57, (byte) 5, (WorldObject) null);
         }
         field_h = null;
     }
@@ -88,7 +88,7 @@ final class CursorNodeHashTable {
         return this.next(-1);
     }
 
-    final static void a(int[] param0, int param1, byte param2, p param3) {
+    final static void a(int[] param0, int param1, byte param2, WorldObject param3) {
         int var30 = 0;
         int stackIn_39_0 = 0;
         int stackIn_50_0 = 0;
@@ -113,7 +113,7 @@ final class CursorNodeHashTable {
         double var24 = 0.0;
         double var26 = 0.0;
         double var28 = 0.0;
-        oj var31 = null;
+        WorldEntity var31 = null;
         int var32 = 0;
         double var33 = 0.0;
         int var35 = 0;
@@ -125,7 +125,7 @@ final class CursorNodeHashTable {
         int var44 = 0;
         int var45 = 0;
         int var46 = 0;
-        oj var47 = null;
+        WorldEntity var47 = null;
         var46 = HostileSpawn.field_I ? 1 : 0;
         try {
           if (param2 > -126) {
@@ -137,7 +137,7 @@ final class CursorNodeHashTable {
             var10 = 0;
             while (param3.field_e == 0) {
               param3.field_l.a(2, (byte) 94, param3.field_c);
-              param3.a(8573);
+              param3.normalizeGridCoordinates(8573);
               param0[param1] = 0;
               if (param0[param3.field_j.getClampedTileIndex(-4)] == 2) {
                 param3.field_e = 1;
@@ -219,36 +219,36 @@ final class CursorNodeHashTable {
               }
             }
             if (var15 == null) {
-              var47 = (oj) null;
-              LabeledWidgetContainer.a((oj) null, -29966);
+              var47 = (WorldEntity) null;
+              LabeledWidgetContainer.a((WorldEntity) null, -29966);
             } else {
-              if (((oj) (var15)).a(param3.field_i, -93) &&
-                ((oj) (var15)).field_i != 5 &&
-                22 != ((oj) (var15)).field_i) {
-                ((oj) (var15)).field_I = ((oj) (var15)).field_I - 1;
+              if (((WorldEntity) (var15)).a(param3.field_i, -93) &&
+                ((WorldEntity) (var15)).field_i != 5 &&
+                22 != ((WorldEntity) (var15)).field_i) {
+                ((WorldEntity) (var15)).field_I = ((WorldEntity) (var15)).field_I - 1;
               }
-              if (0 > ((oj) (var15)).field_I) {
-                ((oj) (var15)).field_I = 0;
+              if (0 > ((WorldEntity) (var15)).field_I) {
+                ((WorldEntity) (var15)).field_I = 0;
               }
-              if (((oj) (var15)).field_i == 0) {
+              if (((WorldEntity) (var15)).field_i == 0) {
                 MouseInput.a(25, 60);
               }
-              ((oj) (var15)).field_F = 255;
+              ((WorldEntity) (var15)).field_F = 255;
               param3.field_e = 1;
               param3.field_c = Math.random() * 255.0;
-              param3.field_j.field_g = ((oj) (var15)).field_j.field_g;
-              param3.field_j.field_e = ((oj) (var15)).field_j.field_e;
-              param3.field_l.field_f = ((oj) (var15)).field_l.field_f + Math.random() - 0.5;
-              param3.field_l.field_a = ((oj) (var15)).field_l.field_a + Math.random() - 0.5;
-              if (((oj) (var15)).field_I <= 0) {
+              param3.field_j.field_g = ((WorldEntity) (var15)).field_j.field_g;
+              param3.field_j.field_e = ((WorldEntity) (var15)).field_j.field_e;
+              param3.field_l.field_f = ((WorldEntity) (var15)).field_l.field_f + Math.random() - 0.5;
+              param3.field_l.field_a = ((WorldEntity) (var15)).field_l.field_a + Math.random() - 0.5;
+              if (((WorldEntity) (var15)).field_I <= 0) {
                 param3.field_i = 3;
               }
-              LabeledWidgetContainer.a((oj) (var15), -29966);
-              if ((((oj) (var15)).field_i == 5 ||
-                ((oj) (var15)).b(6) ||
-                ((oj) (var15)).field_i == 22) &&
+              LabeledWidgetContainer.a((WorldEntity) (var15), -29966);
+              if ((((WorldEntity) (var15)).field_i == 5 ||
+                ((WorldEntity) (var15)).b(6) ||
+                ((WorldEntity) (var15)).field_i == 22) &&
                 1 == uj.field_l) {
-                eh.field_c.playSample(NetworkArchiveRequest.field_A[11], 100, uh.field_i);
+                eh.field_c.playSample(NetworkArchiveRequest.field_A[11], 100, EncodedNameCredentials.field_i);
               }
             }
           }
@@ -307,8 +307,8 @@ final class CursorNodeHashTable {
           return KerrusDebriefAndSceneryResources.field_a.a((byte) -34);
         }
         if (param0 != 93) {
-          p var2 = (p) null;
-          CursorNodeHashTable.a((int[]) null, -43, (byte) 16, (p) null);
+          WorldObject var2 = (WorldObject) null;
+          CursorNodeHashTable.a((int[]) null, -43, (byte) 16, (WorldObject) null);
         }
         if (ki.field_f == ti.field_b) {
           return KerrusDebriefAndSceneryResources.field_a.a((byte) -34);

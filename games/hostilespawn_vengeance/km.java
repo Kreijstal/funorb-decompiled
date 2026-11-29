@@ -111,7 +111,7 @@ final class km extends sd {
             int[] var5 = (int[]) null;
             km.a((byte) -37, 35, -17, (int[]) null, 25, -125, (byte) 42, 124, 121, 123, 63);
           }
-          lf.a((byte) 80, true);
+          AmbientSoundLoop.a((byte) 80, true);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "km.W(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
@@ -187,7 +187,7 @@ final class km extends sd {
           param4 = param4 & -4;
           rl.a(-19104, param10, param4, param1, param2, param8, param5);
           var11_int = -m.field_q + ni.field_f;
-          var12 = -qg.field_n + qh.field_e;
+          var12 = -PositionalAmbientSoundLoop.field_n + qh.field_e;
           var13 = var11_int * var11_int + var12 * var12 >> 2;
           if (var13 == 0) {
             return;
@@ -197,7 +197,7 @@ final class km extends sd {
             return;
           }
           for (var15 = MissionTextPrompt.field_g; var15 < BufferedRandomAccessFile.field_p; var15 += 4) {
-            var16 = var15 - qg.field_n;
+            var16 = var15 - PositionalAmbientSoundLoop.field_n;
             var17 = -qh.field_e + var15;
             var18 = var12 * var16;
             var19 = var16 * var11_int;

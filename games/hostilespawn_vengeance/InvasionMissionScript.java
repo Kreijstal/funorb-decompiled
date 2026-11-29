@@ -51,7 +51,7 @@ final class InvasionMissionScript extends MissionScript {
         return false;
     }
 
-    final void onMissionPickupCollected(int param0, p param1) {
+    final void onMissionPickupCollected(int param0, WorldObject param1) {
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
         String stackIn_27_2 = null;
@@ -255,11 +255,11 @@ final class InvasionMissionScript extends MissionScript {
         int var5_int;
         GridPoint var5;
         int var6_int;
-        oj var6;
+        WorldEntity var6;
         int var7;
         int var8;
         int var9;
-        oj var10;
+        WorldEntity var10;
         int var4Lifetime1;
         int var5_intLifetime1;
         var7 = HostileSpawn.field_I ? 1 : 0;
@@ -282,7 +282,7 @@ final class InvasionMissionScript extends MissionScript {
             this.field_i.field_c = 0.0;
           }
           this.field_i.field_l.a(25, (byte) 94, var10.field_c);
-          this.field_i.b((byte) 117);
+          this.field_i.normalizeSubtilePosition((byte) 117);
         }
         if (ImageProducerRasterBuffer.field_p > 1) {
           this.field_l = true;
@@ -331,7 +331,7 @@ final class InvasionMissionScript extends MissionScript {
               if (var4 < 2) {
                 var6_int = (int)ProxySocketFactory.a((double)var3.field_e, (double)this.field_k[var8].field_e, param0 + 17, (double)var3.field_g, (double)this.field_k[var8].field_g);
                 this.field_n = var8;
-                ca.a((double)(this.field_k[var8].field_e + 1), 0, (double)(this.field_k[var8].field_g + 1), true, var6_int);
+                LoginCredentials.a((double)(this.field_k[var8].field_e + 1), 0, (double)(this.field_k[var8].field_g + 1), true, var6_int);
                 this.field_i = new qm(AccountSessionSnapshot.field_a, var3, 230, rl.field_c, 0, false);
                 this.field_i.field_c = var10.field_c;
                 fieldTemp$0 = DualLinkNode.field_o;
@@ -351,7 +351,7 @@ final class InvasionMissionScript extends MissionScript {
               !(20 + var3.field_e >= var5.field_e) ||
               !(var5.field_g >= -17 + var3.field_g) ||
               !(var5.field_g <= 17 + var3.field_g))) {
-              var6 = new oj(var5, 18, rl.field_c);
+              var6 = new WorldEntity(var5, 18, rl.field_c);
               var6.field_M = 0;
               var6.field_n = true;
               fieldTemp$1 = ProxySocketFactory.field_j;

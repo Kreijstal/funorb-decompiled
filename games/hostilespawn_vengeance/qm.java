@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qm extends oj {
+final class qm extends WorldEntity {
     static String field_Q;
     static RgbSprite field_P;
     static int field_R;

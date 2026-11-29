@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class he extends ch {
+final class MissionMusicFader extends AudioPresetFader {
     static String field_w;
     int field_u;
     static double field_r;
@@ -14,7 +14,7 @@ final class he extends ch {
 
     public static void clearDeclaredStaticReferences(boolean param0) {
         if (!param0) {
-          he.clearDeclaredStaticReferences(false);
+          MissionMusicFader.clearDeclaredStaticReferences(false);
         }
         field_z = null;
         field_t = null;
@@ -23,7 +23,7 @@ final class he extends ch {
         field_s = null;
     }
 
-    final static IndexedSprite[] c(int param0) {
+    final static IndexedSprite[] createDecodedIndexedSprites(int param0) {
         int var2 = 0;
         int var3 = HostileSpawn.field_I ? 1 : 0;
         if (param0 > -120) {
@@ -37,13 +37,13 @@ final class he extends ch {
         return var1;
     }
 
-    final void a(int param0) {
-        super.a(param0);
+    final void resetFade(int param0) {
+        super.resetFade(param0);
         this.field_u = 0;
         this.field_v = 0;
     }
 
-    final static void a(double param0, GridPoint param1, int param2, double param3, oj param4, int param5, int param6) {
+    final static void a(double param0, GridPoint param1, int param2, double param3, WorldEntity param4, int param5, int param6) {
         og dupTemp$0 = null;
         og dupTemp$1 = null;
         RuntimeException stackIn_24_0 = null;
@@ -123,7 +123,7 @@ final class he extends ch {
         }
     }
 
-    final static void a(p param0, oj param1, byte param2, double param3, double param4) {
+    final static void a(WorldObject param0, WorldEntity param1, byte param2, double param3, double param4) {
         int var7_int = 0;
         int var8 = 0;
         RuntimeException stackIn_13_0 = null;
@@ -181,14 +181,14 @@ final class he extends ch {
         return var5 >> 1 | (var2 << 15 | var4 << 7);
     }
 
-    final void b(int param0) {
-        super.b(param0 ^ 0);
+    final void updateFade(int param0) {
+        super.updateFade(param0 ^ 0);
         if (param0 != -24) {
-          he.clearDeclaredStaticReferences(false);
+          MissionMusicFader.clearDeclaredStaticReferences(false);
         }
     }
 
-    he(VolumeRampingMidiPcmStream param0) {
+    MissionMusicFader(VolumeRampingMidiPcmStream param0) {
         super(param0, new AudioChannelLevels[5]);
         int var2_int = 0;
         int var3 = 0;

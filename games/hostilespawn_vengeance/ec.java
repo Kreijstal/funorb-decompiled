@@ -95,12 +95,12 @@ final class ec {
           aa.field_a = MenuSelectionInput.field_i;
           VerticalScrollbar.field_Jb = 99;
           AccountSessionSnapshot.field_q = 98;
-          la.field_g = MissionScript.field_c;
+          TextIdentifierCredentials.field_g = MissionScript.field_c;
           ha.field_v = 96;
           VerticalScrollbar.field_Ob = m.field_h;
         } else {
           FullscreenStatusDialog.field_fb = 99;
-          la.field_g = 98;
+          TextIdentifierCredentials.field_g = 98;
           aa.field_a = 96;
           VerticalScrollbar.field_Ob = 97;
           AccountSessionSnapshot.field_q = MissionScript.field_c;
@@ -153,12 +153,12 @@ final class ec {
           aa.field_a = MenuSelectionInput.field_i;
           VerticalScrollbar.field_Jb = 99;
           AccountSessionSnapshot.field_q = 98;
-          la.field_g = MissionScript.field_c;
+          TextIdentifierCredentials.field_g = MissionScript.field_c;
           ha.field_v = 96;
           VerticalScrollbar.field_Ob = m.field_h;
         } else {
           FullscreenStatusDialog.field_fb = 99;
-          la.field_g = 98;
+          TextIdentifierCredentials.field_g = 98;
           aa.field_a = 96;
           VerticalScrollbar.field_Ob = 97;
           AccountSessionSnapshot.field_q = MissionScript.field_c;

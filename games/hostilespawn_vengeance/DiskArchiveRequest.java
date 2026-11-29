@@ -115,18 +115,18 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 }
                 var7 = stackIn_23_0;
               }
-              if (uh.field_j.length > p.field_k.length) {
-                stackIn_27_0 = uh.field_j.length;
+              if (EncodedNameCredentials.field_j.length > WorldObject.field_k.length) {
+                stackIn_27_0 = EncodedNameCredentials.field_j.length;
               } else {
-                stackIn_27_0 = p.field_k.length;
+                stackIn_27_0 = WorldObject.field_k.length;
               }
               var9 = stackIn_27_0;
               if (var4 >= 7 + var8 &&
                 var4 < var9 + var8 + 7) {
-                if (var4 - (7 + var8) >= p.field_k.length) {
+                if (var4 - (7 + var8) >= WorldObject.field_k.length) {
                   stackIn_32_0 = "";
                 } else {
-                  stackIn_32_0 = p.field_k[-7 + (var4 - var8)];
+                  stackIn_32_0 = WorldObject.field_k[-7 + (var4 - var8)];
                 }
                 var7 = stackIn_32_0;
               }
@@ -152,7 +152,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
               var1_int = var1_int + ProxyAuthenticationRequiredException.field_b;
             }
             if (var5 < 0) {
-              lj.field_u.drawString(var7, var9Lifetime1, EmailFormatValidator.field_q + var1_int, var6, -1);
+              WeightedCacheEntry.field_u.drawString(var7, var9Lifetime1, EmailFormatValidator.field_q + var1_int, var6, -1);
               var1_int = var1_int + MouseWheelInput.field_d;
             } else {
               na.field_c.drawString(var7, var9Lifetime1, sd.field_s + var1_int, var6, -1);

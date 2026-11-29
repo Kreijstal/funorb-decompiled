@@ -25,9 +25,9 @@ final class rl {
         m.field_q = param5;
         qh.field_e = param3;
         ni.field_f = param6;
-        qg.field_n = param4;
-        if (-param2 + qh.field_e > -param1 + qg.field_n) {
-          stackIn_3_0 = -param1 + qg.field_n;
+        PositionalAmbientSoundLoop.field_n = param4;
+        if (-param2 + qh.field_e > -param1 + PositionalAmbientSoundLoop.field_n) {
+          stackIn_3_0 = -param1 + PositionalAmbientSoundLoop.field_n;
         } else {
           stackIn_3_0 = qh.field_e - param2;
         }
@@ -38,10 +38,10 @@ final class rl {
           stackIn_6_0 = m.field_q + param1;
         }
         DefaultTextWidgetRenderer.field_r = stackIn_6_0;
-        if (qg.field_n + param1 <= param2 + qh.field_e) {
+        if (PositionalAmbientSoundLoop.field_n + param1 <= param2 + qh.field_e) {
           stackIn_9_0 = param2 + qh.field_e;
         } else {
-          stackIn_9_0 = param1 + qg.field_n;
+          stackIn_9_0 = param1 + PositionalAmbientSoundLoop.field_n;
         }
         BufferedRandomAccessFile.field_p = stackIn_9_0;
         if (-param1 + m.field_q >= ni.field_f - param2) {

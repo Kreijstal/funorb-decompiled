@@ -245,7 +245,7 @@ final class ResourceArchive {
         ke.field_s.replaceContent(ik.field_d, (byte) 110);
     }
 
-    final static void drawRotatedEntityEffect(int param0, byte param1, p param2, int param3) {
+    final static void drawRotatedEntityEffect(int param0, byte param1, WorldObject param2, int param3) {
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;

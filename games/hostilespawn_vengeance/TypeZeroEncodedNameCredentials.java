@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vk extends uh {
+final class TypeZeroEncodedNameCredentials extends EncodedNameCredentials {
     static RgbSprite field_p;
 
-    vk(long param0, String param1) {
+    TypeZeroEncodedNameCredentials(long param0, String param1) {
         super(param0, param1);
     }
 
@@ -37,9 +37,9 @@ final class vk extends uh {
         }
     }
 
-    final bl a(boolean param0) {
+    final bl getCredentialKind(boolean param0) {
         if (param0) {
-          this.a(false);
+          this.getCredentialKind(false);
           return re.field_i;
         }
         return re.field_i;

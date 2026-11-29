@@ -16,7 +16,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
 
     final static void setTargetFrameRate(int param0, int param1) {
         int var2 = -40 % ((param1 - 55) / 37);
-        ch.field_a = 1000000000L / (long)param0;
+        AudioPresetFader.field_a = 1000000000L / (long)param0;
     }
 
     MatchingFieldValidator(EditableTextField param0, EditableTextField param1) {

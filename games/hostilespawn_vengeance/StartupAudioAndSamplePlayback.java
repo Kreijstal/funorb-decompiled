@@ -64,7 +64,7 @@ final class StartupAudioAndSamplePlayback {
           if (!param3) {
             field_d = 29;
           }
-          FullscreenStatusDialog.a(uh.field_i, (byte) 51, param2, param1, param0);
+          FullscreenStatusDialog.a(EncodedNameCredentials.field_i, (byte) 51, param2, param1, param0);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "tk.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }

@@ -60,7 +60,7 @@ final class MusicPatch extends IntrusiveNode {
         return new int[8];
     }
 
-    final static void a(p param0, byte param1) {
+    final static void a(WorldObject param0, byte param1) {
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;

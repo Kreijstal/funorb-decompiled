@@ -97,7 +97,7 @@ final class eh {
         if (param0 >= -56) {
           return 34;
         }
-        return (int)(1000000000L / ch.field_a);
+        return (int)(1000000000L / AudioPresetFader.field_a);
     }
 
     static {

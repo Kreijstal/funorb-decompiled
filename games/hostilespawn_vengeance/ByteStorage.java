@@ -41,7 +41,7 @@ abstract class ByteStorage {
         int var5 = 0;
         int[] var6 = null;
         int var7 = 0;
-        p var8_ref_p = null;
+        WorldObject var8_ref_p = null;
         int var9 = 0;
         int var10 = 0;
         int var11 = 0;

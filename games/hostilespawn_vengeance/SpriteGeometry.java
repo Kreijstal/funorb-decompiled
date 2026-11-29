@@ -21,19 +21,19 @@ abstract class SpriteGeometry extends DualLinkNode {
           return cg.field_e;
         }
         if (ti.field_b == ki.field_f) {
-          return uh.field_g;
+          return EncodedNameCredentials.field_g;
         }
         if (param0 != 750938499) {
           field_x = (RgbSprite[]) null;
           if (KerrusDebriefAndSceneryResources.field_a.d((byte) -70)) {
             return rf.field_e;
           }
-          return uh.field_g;
+          return EncodedNameCredentials.field_g;
         }
         if (KerrusDebriefAndSceneryResources.field_a.d((byte) -70)) {
           return rf.field_e;
         }
-        return uh.field_g;
+        return EncodedNameCredentials.field_g;
     }
 
     final static void c(byte param0) {
