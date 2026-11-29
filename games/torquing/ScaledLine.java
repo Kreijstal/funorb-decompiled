@@ -46,39 +46,39 @@ final class ScaledLine extends ScaledVectorShape {
         RuntimeException var1 = null;
         var2 = Torquing.field_u;
         try {
-          if (FullscreenStatusDialog.field_P.length == po.field_z) {
-            po.field_z = -1;
+          if (FullscreenStatusDialog.field_P.length == ConstantColorTextureOperation.field_z) {
+            ConstantColorTextureOperation.field_z = -1;
           }
           if (param0 != -85) {
             field_h = (String) null;
           }
           while (true) {
-            fieldTemp$2 = po.field_z + 1;
-            po.field_z = po.field_z + 1;
+            fieldTemp$2 = ConstantColorTextureOperation.field_z + 1;
+            ConstantColorTextureOperation.field_z = ConstantColorTextureOperation.field_z + 1;
             if (fieldTemp$2 < FullscreenStatusDialog.field_P.length) {
-              if (!FullscreenStatusDialog.field_P[po.field_z]) {
-                r.field_b[po.field_z] = nn.field_b;
+              if (!FullscreenStatusDialog.field_P[ConstantColorTextureOperation.field_z]) {
+                r.field_b[ConstantColorTextureOperation.field_z] = nn.field_b;
                 continue;
               }
-              if (po.field_z != 13 &&
-                po.field_z != 84 &&
-                83 != po.field_z &&
-                po.field_z != 81 &&
-                po.field_z != 80) {
-                if (r.field_b[po.field_z] == TextureMetadata.field_i) {
+              if (ConstantColorTextureOperation.field_z != 13 &&
+                ConstantColorTextureOperation.field_z != 84 &&
+                83 != ConstantColorTextureOperation.field_z &&
+                ConstantColorTextureOperation.field_z != 81 &&
+                ConstantColorTextureOperation.field_z != 80) {
+                if (r.field_b[ConstantColorTextureOperation.field_z] == TextureMetadata.field_i) {
                   continue;
                 }
-                r.field_b[po.field_z] = rn.field_e;
+                r.field_b[ConstantColorTextureOperation.field_z] = rn.field_e;
               } else {
-                if (r.field_b[po.field_z] != nn.field_b) {
+                if (r.field_b[ConstantColorTextureOperation.field_z] != nn.field_b) {
                   continue;
                 }
-                r.field_b[po.field_z] = rn.field_e;
+                r.field_b[ConstantColorTextureOperation.field_z] = rn.field_e;
               }
             }
             break;
           }
-          stackIn_22_0 = !(po.field_z >= FullscreenStatusDialog.field_P.length);
+          stackIn_22_0 = !(ConstantColorTextureOperation.field_z >= FullscreenStatusDialog.field_P.length);
           return stackIn_22_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

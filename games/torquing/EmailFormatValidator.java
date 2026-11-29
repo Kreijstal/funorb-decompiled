@@ -67,7 +67,7 @@ final class EmailFormatValidator extends TextFieldValidator {
               var4 = 1;
               var5 = 1;
             }
-            mo.field_B = lp.a(var4 * var2, false, var5 * var2);
+            HslAdjustTextureOperation.field_B = lp.a(var4 * var2, false, var5 * var2);
             return;
           }
           if (param1 != 8) {
@@ -91,7 +91,7 @@ final class EmailFormatValidator extends TextFieldValidator {
               var4 = 1;
               var5 = 1;
             }
-            mo.field_B = lp.a(var4 * var2, false, var5 * var2);
+            HslAdjustTextureOperation.field_B = lp.a(var4 * var2, false, var5 * var2);
             return;
           }
           var5Lifetime2 = -1;
@@ -116,7 +116,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             var4Lifetime2 = 1;
             var5Lifetime2 = 1;
           }
-          mo.field_B = lp.a(var4Lifetime2 * var2, false, var5Lifetime2 * var2);
+          HslAdjustTextureOperation.field_B = lp.a(var4Lifetime2 * var2, false, var5Lifetime2 * var2);
           return;
         }
         if (var3 < 105) {
@@ -176,7 +176,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           var4Lifetime1 = 1;
           var5Lifetime1 = 1;
         }
-        mo.field_B = lp.a(var4Lifetime1 * var2, false, var5Lifetime1 * var2);
+        HslAdjustTextureOperation.field_B = lp.a(var4Lifetime1 * var2, false, var5Lifetime1 * var2);
     }
 
     EmailFormatValidator(EditableTextField param0) {
@@ -209,11 +209,11 @@ final class EmailFormatValidator extends TextFieldValidator {
           stackIn_3_0 = (InteractiveWidget.validateEmailAddress(param1, 98) != null) ? 0 : 1;
           var3_int = stackIn_3_0;
           if (var3_int == 0) {
-            stackIn_6_0 = so.field_u;
+            stackIn_6_0 = VerticalCoordinateTextureOperation.field_u;
             return stackIn_6_0;
           }
           if (param0 > 62) {
-            stackIn_11_0 = so.field_s;
+            stackIn_11_0 = VerticalCoordinateTextureOperation.field_s;
             return stackIn_11_0;
           }
           stackIn_9_0 = (cd) null;
@@ -244,11 +244,11 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (param0 != -121) {
             field_m = (String) null;
           }
-          if (this.getValidationStatus(78, param1) != so.field_u) {
+          if (this.getValidationStatus(78, param1) != VerticalCoordinateTextureOperation.field_u) {
             stackIn_6_0 = ScaledCubicCurve.field_h;
             return stackIn_6_0;
           }
-          stackIn_4_0 = pl.field_t;
+          stackIn_4_0 = ColorToGrayscaleTextureOperation.field_t;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

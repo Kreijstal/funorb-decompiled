@@ -39,7 +39,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
               var3 = AlternateUsernameLoginCredentials.field_j;
               if (AchievementStateRequest.a(-116)) {
                 this.height = this.height + 20;
-                var3 = jg.field_v;
+                var3 = ThresholdTextureOperation.field_v;
               }
             } else {
               if (param1 == ip.field_b) {
@@ -124,7 +124,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         if (param0 != 10758) {
           FullscreenStatusDialog.clearDeclaredStaticReferences(-52);
         }
-        var2 = (n) (rj.field_v.get((long)param1, 4604));
+        var2 = (n) (PerlinNoiseTextureOperation.field_v.get((long)param1, 4604));
         if (var2 == null) {
           var11 = new byte[512];
           var10 = var11;
@@ -142,7 +142,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             var3[var6] = (byte) var8;
           }
           var2 = new n(var11);
-          rj.field_v.put((long)param1, var2, 0);
+          PerlinNoiseTextureOperation.field_v.put((long)param1, var2, 0);
         }
         return var2.field_v;
     }

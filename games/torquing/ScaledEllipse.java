@@ -10,7 +10,7 @@ final class ScaledEllipse extends ScaledVectorShape {
 
     final static void drawClippedVerticalLine(int param0, int param1, int param2, int param3, int param4) {
         if (RasterBuffer.field_e <= param0 &&
-          param0 <= qg.field_z) {
+          param0 <= VoronoiTextureOperation.field_z) {
           param4 = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, param4, param3 ^ -2574);
           param1 = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, param1, param3 ^ -2613);
           wa.a(param2, param0, true, param1, param4);

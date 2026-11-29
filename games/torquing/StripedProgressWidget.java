@@ -232,7 +232,7 @@ final class StripedProgressWidget extends UiWidget {
           var1 = TextureMetadata.field_k.getAccountIdentifier(-116);
         }
         if (0 == var1.length()) {
-          var1 = jg.a(true);
+          var1 = ThresholdTextureOperation.a(true);
         }
         if (var1.length() == 0) {
           var1 = field_B;

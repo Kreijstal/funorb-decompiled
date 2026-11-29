@@ -137,7 +137,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.field_D.field_n = MatchingFieldValidator.field_q;
           }
           if (this.field_G) {
-            this.field_B.field_n = qg.field_v;
+            this.field_B.field_n = VoronoiTextureOperation.field_v;
           } else {
             if (this.field_F) {
               this.field_B.field_n = ScaledRectangle.field_m;
@@ -152,19 +152,19 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.y = this.y + (5 + var7.textHeight(this.field_N, this.width - 40, var7.field_x));
           }
           var8 = GrowableIntArray.field_c;
-          var9 = go.readRememberedLoginMethod(false, ip.getCurrentApplet(9));
-          if (var9 != mf.field_u) {
+          var9 = TileTextureOperation.readRememberedLoginMethod(false, ip.getCurrentApplet(9));
+          if (var9 != RangeRemapTextureOperation.field_u) {
             if (IntArrayReadRequest.field_l == var9) {
               var8 = ProxySocketConnector.field_g;
             }
           } else {
-            var8 = go.field_v;
+            var8 = TileTextureOperation.field_v;
           }
           dupTemp$0 = new LabeledWidgetContainer(10, this.y, this.width - 20, 25, this.field_C, false, 80, 3, var7, 16777215, var8);
           var12 = dupTemp$0;
           this.addChild(dupTemp$0, -6938);
           this.y = this.y + (((UiWidget) ((Object) var12)).height + 5);
-          dupTemp$1 = new LabeledWidgetContainer(10, this.y, -20 + this.width, 25, this.field_L, false, 80, 3, var7, 16777215, hm.field_v);
+          dupTemp$1 = new LabeledWidgetContainer(10, this.y, -20 + this.width, 25, this.field_L, false, 80, 3, var7, 16777215, ColorGradientTextureOperation.field_v);
           var13 = dupTemp$1;
           this.addChild(dupTemp$1, -6938);
           this.field_K.listener = (WidgetEventListener) (this);

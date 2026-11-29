@@ -54,7 +54,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_12_0;
           }
           if (GuestPlayConfirmationForm.a((byte) -98, var5)) {
-            stackIn_15_0 = jg.field_u;
+            stackIn_15_0 = ThresholdTextureOperation.field_u;
             return stackIn_15_0;
           }
           if (this.containsEmailComponent((byte) -6, param1)) {
@@ -73,7 +73,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_26_0 = AchievementStateRequest.field_o;
             return stackIn_26_0;
           }
-          if (!vk.a(var6, 4096, var5)) {
+          if (!CrossedWaveMaskTextureOperation.a(var6, 4096, var5)) {
             stackIn_31_0 = dj.field_b;
             return stackIn_31_0;
           }
@@ -162,18 +162,18 @@ final class PasswordValidator extends TextFieldValidator {
           }
           var4 = param1.toLowerCase();
           if (var4.length() == 0) {
-            stackIn_6_0 = so.field_u;
+            stackIn_6_0 = VerticalCoordinateTextureOperation.field_u;
             return stackIn_6_0;
           }
           if (!cd.a(var4, 18, var3)) {
-            stackIn_9_0 = so.field_u;
+            stackIn_9_0 = VerticalCoordinateTextureOperation.field_u;
             return stackIn_9_0;
           }
           if (!this.containsEmailComponent((byte) -56, param1)) {
-            stackIn_14_0 = so.field_s;
+            stackIn_14_0 = VerticalCoordinateTextureOperation.field_s;
             return stackIn_14_0;
           }
-          stackIn_12_0 = so.field_u;
+          stackIn_12_0 = VerticalCoordinateTextureOperation.field_u;
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

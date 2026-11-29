@@ -116,7 +116,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             }
             return super.advanceDialogAnimation(param0 + 0);
           }
-          if (ql.field_s != this.field_S) {
+          if (MaskBlendTextureOperation.field_s != this.field_S) {
             if (param0 == -7) {
               return super.advanceDialogAnimation(param0 + 0);
             }
@@ -189,7 +189,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           super.finishResize(param0);
           return;
         }
-        if (ql.field_s != this.field_S) {
+        if (MaskBlendTextureOperation.field_s != this.field_S) {
           this.setCenteredSize(this.field_V.width + 12, (byte) -25, this.field_N + 12 + this.field_V.height);
           this.installContent((byte) -101, this.field_V);
         } else {
@@ -207,7 +207,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         if (TextFieldValidator.field_j == this.field_S) {
           return;
         }
-        this.field_S = ql.field_s;
+        this.field_S = MaskBlendTextureOperation.field_s;
         this.field_P = 0;
         if (param0 > 122) {
           this.installContent((byte) 83, this.field_V);

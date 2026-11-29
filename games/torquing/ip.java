@@ -58,9 +58,9 @@ final class ip {
         }
         if (param0 != 9) {
           field_a = (k) null;
-          return (java.applet.Applet) ((Object) vk.field_B);
+          return (java.applet.Applet) ((Object) CrossedWaveMaskTextureOperation.field_B);
         }
-        return (java.applet.Applet) ((Object) vk.field_B);
+        return (java.applet.Applet) ((Object) CrossedWaveMaskTextureOperation.field_B);
     }
 
     final static void addSampleStreamIfDistinct(boolean param0, PcmSampleStream param1) {

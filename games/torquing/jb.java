@@ -83,7 +83,7 @@ final class jb {
                   stackIn_16_0 = var11_int;
                 }
                 if (stackIn_16_0 == 0 &&
-                  !(((double[]) (var10))[8] > 5.0 + bd.field_y * 1.1)) {
+                  !(((double[]) (var10))[8] > 5.0 + DiagonalTileMaskTextureOperation.field_y * 1.1)) {
                   break;
                 }
                 var10 = null;

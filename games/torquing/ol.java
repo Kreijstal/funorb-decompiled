@@ -75,7 +75,7 @@ final class ol {
                 param0[11] == var12[11]) {
                 var5 = 0;
                 var6 = 0;
-                if (nl.field_y[var3] ^ var2_int == 0) {
+                if (DirectionalLightingTextureOperation.field_y[var3] ^ var2_int == 0) {
                   if (var2_int == 0 &&
                     param0[5] == var12[5] &&
                     var12[4] == param0[4]) {
@@ -86,7 +86,7 @@ final class ol {
                     }
                   }
                 } else {
-                  if (nl.field_y[var3]) {
+                  if (DirectionalLightingTextureOperation.field_y[var3]) {
                     var5 = 1;
                   } else {
                     var6 = 1;
@@ -94,7 +94,7 @@ final class ol {
                 }
                 if (var5 != 0) {
                   SpriteBase.field_f[var3] = param0;
-                  nl.field_y[var3] = var2_int != 0;
+                  DirectionalLightingTextureOperation.field_y[var3] = var2_int != 0;
                   return;
                 }
                 if (var6 != 0) {
@@ -103,7 +103,7 @@ final class ol {
               }
             }
             SpriteBase.field_f[FramedPanelLayer.field_i] = param0;
-            nl.field_y[FramedPanelLayer.field_i] = var2_int != 0;
+            DirectionalLightingTextureOperation.field_y[FramedPanelLayer.field_i] = var2_int != 0;
             if (param1 < 25) {
               var8 = (double[]) null;
               ol.a((double[]) null, (byte) 52);

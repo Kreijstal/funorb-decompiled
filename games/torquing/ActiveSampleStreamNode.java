@@ -16,13 +16,13 @@ final class ActiveSampleStreamNode extends IntrusiveNode {
         RuntimeException var1 = null;
         var4 = Torquing.field_u;
         try {
-          var1_int = u.field_v[0];
+          var1_int = ConstantMonochromeTextureOperation.field_v[0];
           var2 = 1;
           if (param0 != 1559487076) {
             field_l = -52;
           }
-          while (var2 < u.field_v.length) {
-            var3 = u.field_v[var2];
+          while (var2 < ConstantMonochromeTextureOperation.field_v.length) {
+            var3 = ConstantMonochromeTextureOperation.field_v[var2];
             ArrayBlockSupport.copyIntRange(ProgressMessageDialog.field_bb, var2 << 4, ProgressMessageDialog.field_bb, var1_int, var3);
             var1_int = var1_int + var3;
             var2++;
@@ -95,7 +95,7 @@ final class ActiveSampleStreamNode extends IntrusiveNode {
                 return false;
               }
               var3 = (String) (JavaScriptBridge.callWithoutArguments(param1, (byte) -85, "getcookies"));
-              var4 = kc.a(';', var3, 0);
+              var4 = ToneCurveTextureOperation.a(';', var3, 0);
               for (var5 = 0; var4.length > var5; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (var6 >= 0 &&

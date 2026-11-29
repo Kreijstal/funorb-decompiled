@@ -168,9 +168,9 @@ final class re {
           DelegatingCanvas.a("dropdown", 31094, param3, "commonui");
           var5 = ip.loadIndexedSpritesByName(param3, -126, "commonui", "screen_options");
           jn.field_c = new IndexedSprite[4];
-          s.field_s = new IndexedSprite[4];
+          ShapeRasterTextureOperation.field_s = new IndexedSprite[4];
           ChecksummedPayloadRequest.field_l = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{ChecksummedPayloadRequest.field_l, s.field_s, jn.field_c};
+          var6 = new IndexedSprite[][]{ChecksummedPayloadRequest.field_l, ShapeRasterTextureOperation.field_s, jn.field_c};
           var19 = new int[4][];
           var16 = var19;
           var7 = var16;

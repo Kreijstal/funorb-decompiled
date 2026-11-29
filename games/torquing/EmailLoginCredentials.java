@@ -41,10 +41,10 @@ final class EmailLoginCredentials extends LoginCredentials {
           var5_int = -90 / ((-31 - param3) / 38);
           var6 = 0;
           while (true) {
-            if (var6 >= u.field_v.length) {
+            if (var6 >= ConstantMonochromeTextureOperation.field_v.length) {
               return;
             }
-            param4 = u.field_v[var6];
+            param4 = ConstantMonochromeTextureOperation.field_v[var6];
             var7 = var6 << 4;
             while (true) {
               incrementValue$0 = param4;

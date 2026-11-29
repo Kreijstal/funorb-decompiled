@@ -8,14 +8,14 @@ final class km {
         ff.field_a = false;
         if (param0 > 28) {
           aq.field_c = false;
-          od.b(128, -1);
+          TextureSampleOperation.b(128, -1);
           Model.field_o = MonochromeRowCache.field_h;
           bh.field_a = MonochromeRowCache.field_h;
           return;
         }
         field_a = (String) null;
         aq.field_c = false;
-        od.b(128, -1);
+        TextureSampleOperation.b(128, -1);
         Model.field_o = MonochromeRowCache.field_h;
         bh.field_a = MonochromeRowCache.field_h;
     }
@@ -29,10 +29,10 @@ final class km {
         RuntimeException var2 = null;
         var4 = Torquing.field_u;
         try {
-          var5 = (LevelCompletionUpdate) (kc.field_z.beginBackward(0));
+          var5 = (LevelCompletionUpdate) (ToneCurveTextureOperation.field_z.beginBackward(0));
           while (var5 != null) {
             ii.sendLevelCompletionUpdate(32, param1, var5);
-            var5 = (LevelCompletionUpdate) (kc.field_z.nextBackward(-24059));
+            var5 = (LevelCompletionUpdate) (ToneCurveTextureOperation.field_z.nextBackward(-24059));
           }
           var3 = -31 % ((-90 - param0) / 35);
           var6 = (IntArrayReadRequest) (to.field_s.beginBackward(0));

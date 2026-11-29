@@ -31,124 +31,124 @@ final class tj extends IntrusiveNode {
         var3 = Torquing.field_u;
         var2 = param0;
         if (0 == var2) {
-          return (TextureOperation) ((Object) new u());
+          return (TextureOperation) ((Object) new ConstantMonochromeTextureOperation());
         }
         if (1 == var2) {
-          return (TextureOperation) ((Object) new po());
+          return (TextureOperation) ((Object) new ConstantColorTextureOperation());
         }
         if (var2 == 2) {
-          return (TextureOperation) ((Object) new wn());
+          return (TextureOperation) ((Object) new HorizontalCoordinateTextureOperation());
         }
         if (var2 == 3) {
-          return (TextureOperation) ((Object) new so());
+          return (TextureOperation) ((Object) new VerticalCoordinateTextureOperation());
         }
         if (var2 == 4) {
-          return (TextureOperation) ((Object) new qn());
+          return (TextureOperation) ((Object) new BrickPatternTextureOperation());
         }
         if (var2 == 5) {
-          return (TextureOperation) ((Object) new te());
+          return (TextureOperation) ((Object) new BoxBlurTextureOperation());
         }
         if (var2 == 6) {
-          return (TextureOperation) ((Object) new qo());
+          return (TextureOperation) ((Object) new ClampTextureOperation());
         }
         if (7 == var2) {
-          return (TextureOperation) ((Object) new ee());
+          return (TextureOperation) ((Object) new CombineTextureOperation());
         }
         if (var2 == 8) {
-          return (TextureOperation) ((Object) new kc());
+          return (TextureOperation) ((Object) new ToneCurveTextureOperation());
         }
         if (9 == var2) {
-          return (TextureOperation) ((Object) new nb());
+          return (TextureOperation) ((Object) new FlipTextureOperation());
         }
         if (var2 == 10) {
-          return (TextureOperation) ((Object) new hm());
+          return (TextureOperation) ((Object) new ColorGradientTextureOperation());
         }
         if (11 == var2) {
-          return (TextureOperation) ((Object) new lk());
+          return (TextureOperation) ((Object) new GrayscaleTintTextureOperation());
         }
         if (12 == var2) {
-          return (TextureOperation) ((Object) new sd());
+          return (TextureOperation) ((Object) new WavePatternTextureOperation());
         }
         if (var2 == 13) {
-          return (TextureOperation) ((Object) new b());
+          return (TextureOperation) ((Object) new HashNoiseTextureOperation());
         }
         if (var2 == 14) {
-          return (TextureOperation) ((Object) new eg());
+          return (TextureOperation) ((Object) new CrossGradientTextureOperation());
         }
         if (var2 == 15) {
-          return (TextureOperation) ((Object) new qg());
+          return (TextureOperation) ((Object) new VoronoiTextureOperation());
         }
         if (var2 == 16) {
-          return (TextureOperation) ((Object) new bd());
+          return (TextureOperation) ((Object) new DiagonalTileMaskTextureOperation());
         }
         if (var2 == 17) {
-          return (TextureOperation) ((Object) new mo());
+          return (TextureOperation) ((Object) new HslAdjustTextureOperation());
         }
         if (var2 == 18) {
-          return (TextureOperation) ((Object) new lc());
+          return (TextureOperation) ((Object) new TiledSpriteTextureOperation());
         }
         if (var2 == 19) {
-          return (TextureOperation) ((Object) new mi());
+          return (TextureOperation) ((Object) new PolarDisplacementTextureOperation());
         }
         if (var2 == 20) {
-          return (TextureOperation) ((Object) new go());
+          return (TextureOperation) ((Object) new TileTextureOperation());
         }
         if (var2 == 21) {
-          return (TextureOperation) ((Object) new ql());
+          return (TextureOperation) ((Object) new MaskBlendTextureOperation());
         }
         if (var2 == 22) {
-          return (TextureOperation) ((Object) new ea());
+          return (TextureOperation) ((Object) new InvertTextureOperation());
         }
         if (var2 == 23) {
-          return (TextureOperation) ((Object) new ch());
+          return (TextureOperation) ((Object) new OctantRemapTextureOperation());
         }
         if (var2 == 24) {
-          return (TextureOperation) ((Object) new pl());
+          return (TextureOperation) ((Object) new ColorToGrayscaleTextureOperation());
         }
         if (25 == var2) {
-          return (TextureOperation) ((Object) new cq());
+          return (TextureOperation) ((Object) new SelectiveColorScaleTextureOperation());
         }
         if (var2 == 26) {
-          return (TextureOperation) ((Object) new jg());
+          return (TextureOperation) ((Object) new ThresholdTextureOperation());
         }
         if (var2 == 27) {
-          return (TextureOperation) ((Object) new wp());
+          return (TextureOperation) ((Object) new StripePatternTextureOperation());
         }
         if (28 == var2) {
-          return (TextureOperation) ((Object) new rg());
+          return (TextureOperation) ((Object) new RandomBlockTextureOperation());
         }
         if (29 == var2) {
-          return (TextureOperation) ((Object) new s());
+          return (TextureOperation) ((Object) new ShapeRasterTextureOperation());
         }
         if (var2 == 30) {
-          return (TextureOperation) ((Object) new mf());
+          return (TextureOperation) ((Object) new RangeRemapTextureOperation());
         }
         if (var2 == 31) {
-          return (TextureOperation) ((Object) new hb());
+          return (TextureOperation) ((Object) new MandelbrotTextureOperation());
         }
         if (var2 == 32) {
-          return (TextureOperation) ((Object) new nl());
+          return (TextureOperation) ((Object) new DirectionalLightingTextureOperation());
         }
         if (var2 == 33) {
-          return (TextureOperation) ((Object) new wh());
+          return (TextureOperation) ((Object) new NormalMapTextureOperation());
         }
         if (var2 == 34) {
-          return (TextureOperation) ((Object) new rj());
+          return (TextureOperation) ((Object) new PerlinNoiseTextureOperation());
         }
         if (var2 == 35) {
-          return (TextureOperation) ((Object) new wb());
+          return (TextureOperation) ((Object) new SlopeMagnitudeTextureOperation());
         }
         if (36 == var2) {
-          return (TextureOperation) ((Object) new od());
+          return (TextureOperation) ((Object) new TextureSampleOperation());
         }
         if (37 == var2) {
-          return (TextureOperation) ((Object) new vk());
+          return (TextureOperation) ((Object) new CrossedWaveMaskTextureOperation());
         }
         if (var2 == 38) {
-          return (TextureOperation) ((Object) new rd());
+          return (TextureOperation) ((Object) new RandomLineTextureOperation());
         }
         if (var2 == 39) {
-          return (TextureOperation) ((Object) new ro());
+          return (TextureOperation) ((Object) new SpriteSampleTextureOperation());
         }
         if (param1 == 37) {
           return null;

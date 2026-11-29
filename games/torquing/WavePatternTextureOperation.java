@@ -1,0 +1,213 @@
+/*
+ * Decompiled by CFR-JS 0.4.0.
+ */
+final class WavePatternTextureOperation extends TextureOperation {
+    static MenuSelectionInput field_s;
+    private int field_t;
+    private int field_u;
+    private int field_v;
+
+    final void postDecode(byte param0) {
+        if (param0 <= 123) {
+          return;
+        }
+        ie.a(14837);
+    }
+
+    final int[] getMonochromeRow(byte param0, int param1) {
+        int var6 = 0;
+        int[] var3;
+        int var4;
+        int var5;
+        int var7;
+        int var8;
+        int var9;
+        int var10;
+        int var11;
+        int[] var12;
+        int[] var13;
+        int[] var14;
+        var11 = Torquing.field_u;
+        if (param0 <= 86) {
+          field_s = (MenuSelectionInput) null;
+        }
+        var14 = this.field_l.getRow(param1, 25657);
+        var13 = var14;
+        var12 = var13;
+        var3 = var12;
+        if (!this.field_l.field_b) {
+          return var12;
+        }
+        var4 = ByteStorage.field_a[param1];
+        var5 = -2048 + var4 >> 1;
+        for (var6 = 0; AccountValidationSupport.field_c > var6; var6++) {
+          var8 = IntrusiveNode.field_b[var6];
+          var9 = var8 - 2048 >> 1;
+          if (this.field_v == 0) {
+            var7 = this.field_u * (-var4 + var8);
+          } else {
+            var10 = var9 * var9 + var5 * var5 >> 12;
+            var7 = (int)(Math.sqrt((double)((float)var10 / 4096.0f)) * 4096.0);
+            var7 = (int)(3.141592653589793 * (double)(this.field_u * var7));
+          }
+          regionExit1: {
+            var7 = var7 - (var7 & -4096);
+            if (this.field_t == 0) {
+              var7 = SingleChildWidgetContainer.field_x[(var7 & 4091) >> 4] + 4096 >> 1;
+            } else {
+              if (2 == this.field_t) {
+                var7 -= 2048;
+                if (var7 < 0) {
+                  var7 = -var7;
+                }
+                var7 = 2048 - var7 << 1;
+                var14[var6] = var7;
+                break regionExit1;
+              }
+            }
+            var14[var6] = var7;
+          }
+        }
+        return var12;
+    }
+
+    final static void a(MeshGeometry param0, int param1, int param2) {
+        int var3_int = 0;
+        RuntimeException var3 = null;
+        byte[] var4 = null;
+        short[] var5 = null;
+        short[] var6 = null;
+        short[] var7 = null;
+        byte[] var8 = null;
+        short[] var9 = null;
+        short[] var10 = null;
+        short[] var11 = null;
+        byte[] var12 = null;
+        short[] var13 = null;
+        short[] var14 = null;
+        short[] var15 = null;
+        RuntimeException stackIn_12_0 = null;
+        StringBuilder stackIn_12_1 = null;
+        String stackIn_13_2 = null;
+        RuntimeException decompiledCaughtException = null;
+        try {
+          if (param2 != 0) {
+            field_s = (MenuSelectionInput) null;
+          }
+          if (param0.field_u == null) {
+            param0.field_u = new short[param1];
+            param0.field_n = new short[param1];
+            param0.field_x = new short[param1];
+            param0.field_s = new byte[param1];
+            return;
+          }
+          if (param1 + param0.field_k < param0.field_u.length) {
+            return;
+          }
+          var3_int = (3 + 3 * param0.field_k) / 2;
+          var12 = new byte[var3_int];
+          var8 = var12;
+          var4 = var8;
+          var13 = new short[var3_int];
+          var9 = var13;
+          var5 = var9;
+          var14 = new short[var3_int];
+          var10 = var14;
+          var6 = var10;
+          var15 = new short[var3_int];
+          var11 = var15;
+          var7 = var11;
+          ArrayBlockSupport.copyByteRange(param0.field_s, 0, var12, 0, param0.field_k);
+          ArrayBlockSupport.copy(param0.field_u, 0, var13, 0, param0.field_k);
+          ArrayBlockSupport.copy(param0.field_n, 0, var14, 0, param0.field_k);
+          ArrayBlockSupport.copy(param0.field_x, 0, var15, 0, param0.field_k);
+          param0.field_s = var4;
+          param0.field_n = var6;
+          param0.field_u = var5;
+          param0.field_x = var7;
+          return;
+        } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
+          decompiledCaughtException = decompiledCaughtParameter0;
+          var3 = decompiledCaughtException;
+          stackIn_12_0 = var3;
+          stackIn_12_1 = new StringBuilder().append("sd.E(");
+          if (param0 == null) {
+            stackIn_13_2 = "null";
+          } else {
+            stackIn_13_2 = "{...}";
+          }
+          throw RichTextWidget.wrapThrowable((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+        }
+    }
+
+    public static void clearDeclaredStaticReferences(byte param0) {
+        int var1 = -127 / ((54 - param0) / 60);
+        field_s = null;
+    }
+
+    public WavePatternTextureOperation() {
+        super(0, true);
+        this.field_t = 0;
+        this.field_u = 1;
+        this.field_v = 0;
+    }
+
+    final static ResourceArchive a(boolean param0, int param1, byte param2, int param3, boolean param4) {
+        if (param2 > -62) {
+          return (ResourceArchive) null;
+        }
+        return Level.openIndexedResourceArchive(false, param0, param3, 8505, param4, param1);
+    }
+
+    final static boolean b(int param0) {
+        if (param0 == 2) {
+          return !LevelCompletionUpdate.field_q.isComplete(484) ? true : false;
+        }
+        WavePatternTextureOperation.b(107);
+        return !LevelCompletionUpdate.field_q.isComplete(484) ? true : false;
+    }
+
+    final void decodeParameter(PacketBuffer param0, int param1, int param2) {
+        int var4_int = 0;
+        RuntimeException var4 = null;
+        int var5 = 0;
+        RuntimeException stackIn_13_0 = null;
+        StringBuilder stackIn_13_1 = null;
+        String stackIn_14_2 = null;
+        RuntimeException decompiledCaughtException = null;
+        var5 = Torquing.field_u;
+        try {
+          if (param1 != 35) {
+            return;
+          }
+          var4_int = param2;
+          if (0 == var4_int) {
+            this.field_v = param0.readUnsignedByte((byte) -101);
+            return;
+          }
+          if (var4_int == 1) {
+            this.field_t = param0.readUnsignedByte((byte) -101);
+            return;
+          }
+          if (3 != var4_int) {
+            return;
+          }
+          this.field_u = param0.readUnsignedByte((byte) -101);
+          return;
+        } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
+          decompiledCaughtException = decompiledCaughtParameter0;
+          var4 = decompiledCaughtException;
+          stackIn_13_0 = var4;
+          stackIn_13_1 = new StringBuilder().append("sd.H(");
+          if (param0 == null) {
+            stackIn_14_2 = "null";
+          } else {
+            stackIn_14_2 = "{...}";
+          }
+          throw RichTextWidget.wrapThrowable((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+        }
+    }
+
+    static {
+    }
+}

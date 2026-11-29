@@ -75,11 +75,11 @@ final class tf {
             PasswordValidator.field_o[var4Lifetime3] = var17.readUnsignedShort(7088);
           }
           var17.position = param1.length - (7 + TriangleShadowMask.field_g * 8 + 3 * (-1 + var3));
-          cq.field_y = new int[var3];
+          SelectiveColorScaleTextureOperation.field_y = new int[var3];
           for (var4Lifetime4 = 1; var4Lifetime4 < var3; var4Lifetime4++) {
-            cq.field_y[var4Lifetime4] = var17.readUnsignedMedium((byte) 62);
-            if (cq.field_y[var4Lifetime4] == 0) {
-              cq.field_y[var4Lifetime4] = 1;
+            SelectiveColorScaleTextureOperation.field_y[var4Lifetime4] = var17.readUnsignedMedium((byte) 62);
+            if (SelectiveColorScaleTextureOperation.field_y[var4Lifetime4] == 0) {
+              SelectiveColorScaleTextureOperation.field_y[var4Lifetime4] = 1;
             }
           }
           var17.position = 0;
@@ -181,8 +181,8 @@ final class tf {
           }
           og.detachKeyboardListeners((java.awt.Component) ((Object) param1), -1);
           LevelCompletionUpdate.detachMouseInput(-90, (java.awt.Component) ((Object) param1));
-          if (null != wb.field_u) {
-            wb.field_u.detach(0, (java.awt.Component) ((Object) param1));
+          if (null != SlopeMagnitudeTextureOperation.field_u) {
+            SlopeMagnitudeTextureOperation.field_u.detach(0, (java.awt.Component) ((Object) param1));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

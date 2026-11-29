@@ -20,7 +20,7 @@ final class TextureMetadata {
           return -2;
         }
         if (!nn.field_c.pollNetwork(20)) {
-          return hm.c(3);
+          return ColorGradientTextureOperation.c(3);
         }
         return 0;
     }

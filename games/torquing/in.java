@@ -27,18 +27,18 @@ final class in {
             }
             SocketConnector.field_d = param0;
             PlayerBall.field_j = param4;
-            ea.field_t = param9;
-            rj.field_w = param6;
-            ql.field_t = param8;
+            InvertTextureOperation.field_t = param9;
+            PerlinNoiseTextureOperation.field_w = param6;
+            MaskBlendTextureOperation.field_t = param8;
             SocketConnector.field_b = param1;
-            u.field_t = param7;
+            ConstantMonochromeTextureOperation.field_t = param7;
             TrackerModuleArchiveAccess.field_b = param2;
             MouseInputHandler.field_f = param11;
-            if (null == u.field_t.field_c) {
+            if (null == ConstantMonochromeTextureOperation.field_t.field_c) {
               return;
             }
             try {
-              jl.field_W = new BufferedRandomAccessFile(u.field_t.field_c, 64, 0);
+              jl.field_W = new BufferedRandomAccessFile(ConstantMonochromeTextureOperation.field_t.field_c, 64, 0);
               return;
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

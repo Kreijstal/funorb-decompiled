@@ -48,7 +48,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
             return true;
           }
           var4 = var3.getValidationStatus((byte) -86);
-          if (var4 == so.field_u) {
+          if (var4 == VerticalCoordinateTextureOperation.field_u) {
             return false;
           }
           if (var4 == IntrusiveNode.field_a) {
@@ -241,8 +241,8 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         String var2 = ff.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup(-94), this.getLinkCloseMarkup(-128)}, 0, km.field_a);
         int var3 = 20;
         var3 = var3 + this.addLabeledField((byte) 106, a.field_b, 170, (UiWidget) (this.field_K), var3);
-        var3 = var3 + (this.addLabeledFieldWithValidationMessage(this.field_G, var3, (byte) -63, qn.field_E, 170, "", 20) + 5);
-        var3 = var3 + this.addLabeledField((byte) 115, hm.field_v, 170, (UiWidget) (this.field_B), var3);
+        var3 = var3 + (this.addLabeledFieldWithValidationMessage(this.field_G, var3, (byte) -63, BrickPatternTextureOperation.field_E, 170, "", 20) + 5);
+        var3 = var3 + this.addLabeledField((byte) 115, ColorGradientTextureOperation.field_v, 170, (UiWidget) (this.field_B), var3);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(ug.field_a, var3, 170, this.field_L, ValidationStatusWidget.field_K, true) + 5);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(de.field_b, var3, 170, this.field_E, ConfirmedEmailAvailabilityValidator.field_l, true));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(170, DualLinkNode.field_m, var3, this.field_I, 3);

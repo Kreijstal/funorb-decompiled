@@ -16,7 +16,7 @@ abstract class oo {
         if (param0 != 16158) {
           return false;
         }
-        if (null == vk.field_E) {
+        if (null == CrossedWaveMaskTextureOperation.field_E) {
           return false;
         }
         if (ef.field_a != w.field_cb) {

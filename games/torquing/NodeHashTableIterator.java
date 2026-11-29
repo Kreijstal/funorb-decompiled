@@ -41,9 +41,9 @@ final class NodeHashTableIterator implements Iterator {
           boolean decompiledFrameRemainder0 = true;
           lp.field_b = lp.field_b + 1;
           if (param0 != null) {
-            decompiledFrameRemainder0 = !(param0.equals(wb.field_t));
+            decompiledFrameRemainder0 = !(param0.equals(SlopeMagnitudeTextureOperation.field_t));
           } else {
-            decompiledFrameRemainder0 = (wb.field_t == null);
+            decompiledFrameRemainder0 = (SlopeMagnitudeTextureOperation.field_t == null);
           }
           if (decompiledFrameRemainder0) {
             if (!DropTargetWidgetContainer.field_E) {
@@ -79,7 +79,7 @@ final class NodeHashTableIterator implements Iterator {
               DropTargetWidgetContainer.field_E = false;
             }
           }
-          wb.field_t = param0;
+          SlopeMagnitudeTextureOperation.field_t = param0;
           if (!DropTargetWidgetContainer.field_E &&
             MatchingFieldValidator.field_l > lp.field_b &&
             LoginMethod.field_a) {

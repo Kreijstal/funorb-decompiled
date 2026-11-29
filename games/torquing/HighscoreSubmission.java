@@ -162,8 +162,8 @@ final class HighscoreSubmission extends IntrusiveNode {
           this.field_p = param2;
           this.field_j = param5;
           this.field_o = param4;
-          fieldTemp$0 = cq.field_u;
-          cq.field_u = cq.field_u + 1;
+          fieldTemp$0 = SelectiveColorScaleTextureOperation.field_u;
+          SelectiveColorScaleTextureOperation.field_u = SelectiveColorScaleTextureOperation.field_u + 1;
           this.field_q = 65535 & fieldTemp$0;
           this.field_n = param0;
         } catch (RuntimeException runtimeException) {

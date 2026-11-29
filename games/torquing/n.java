@@ -29,19 +29,19 @@ final class n extends DualLinkNode {
     }
 
     final static int a(int param0, boolean param1, int param2) {
-        if (jg.field_t == null) {
+        if (ThresholdTextureOperation.field_t == null) {
           return -1;
         }
         if (param0 >= LabeledWidgetContainer.field_E &&
-          param0 < LabeledWidgetContainer.field_E + jg.field_t.field_s &&
+          param0 < LabeledWidgetContainer.field_E + ThresholdTextureOperation.field_t.field_s &&
           ScaledEllipse.field_h <= param2 &&
-          jg.field_t.field_t + ScaledEllipse.field_h > param2) {
+          ThresholdTextureOperation.field_t.field_t + ScaledEllipse.field_h > param2) {
           return 0;
         }
         if (param0 >= MenuSelectionInput.field_j &&
-          param0 < MenuSelectionInput.field_j + jg.field_t.field_s &&
+          param0 < MenuSelectionInput.field_j + ThresholdTextureOperation.field_t.field_s &&
           param2 >= nc.field_a &&
-          nc.field_a + jg.field_t.field_t > param2) {
+          nc.field_a + ThresholdTextureOperation.field_t.field_t > param2) {
           return 1;
         }
         if (!param1) {
@@ -54,9 +54,9 @@ final class n extends DualLinkNode {
     final static int c(byte param0) {
         if (param0 != 57) {
           n.clearStaticReferences(-55);
-          return (int)(1000000000L / eg.field_u);
+          return (int)(1000000000L / CrossGradientTextureOperation.field_u);
         }
-        return (int)(1000000000L / eg.field_u);
+        return (int)(1000000000L / CrossGradientTextureOperation.field_u);
     }
 
     static {

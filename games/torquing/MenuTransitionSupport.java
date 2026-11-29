@@ -19,7 +19,7 @@ final class MenuTransitionSupport {
           if (SocketJs5Transport.field_r >= 35) {
             if (SocketJs5Transport.field_r >= 70) {
               SingleChildWidgetContainer.field_B.drawTranslucentSprite(false, 0, 0);
-              ResourceArchive.field_j.draw(UnderlinedTextRenderer.field_a - ResourceArchive.field_j.field_s / 2, -(ResourceArchive.field_j.field_t / 2) + kc.field_v);
+              ResourceArchive.field_j.draw(UnderlinedTextRenderer.field_a - ResourceArchive.field_j.field_s / 2, -(ResourceArchive.field_j.field_t / 2) + ToneCurveTextureOperation.field_v);
               jb.field_b.drawFramedPanel((byte) 81, 0, nn.field_e);
               AchievementStateRequest.field_l.drawOpaque(0, nn.field_e);
               var5 = MenuScreenState.field_f[0];
@@ -28,15 +28,15 @@ final class MenuTransitionSupport {
                   var5.drawMenuOption(false, var5.getOptionTop(23, var2) + nn.field_e, var2, 0);
                 }
               }
-              AlphaWidgetContainer.field_F.drawTranslucentSprite(false, hb.field_s, ra.field_e);
-              VertexMesh.field_l.draw(hb.field_s, ra.field_e);
-              cq.field_w.draw(0, nn.field_e);
+              AlphaWidgetContainer.field_F.drawTranslucentSprite(false, MandelbrotTextureOperation.field_s, ra.field_e);
+              VertexMesh.field_l.draw(MandelbrotTextureOperation.field_s, ra.field_e);
+              SelectiveColorScaleTextureOperation.field_w.draw(0, nn.field_e);
             } else {
-              AlphaWidgetContainer.field_F.drawTranslucentSprite(false, hb.field_s, ra.field_e);
-              VertexMesh.field_l.draw(hb.field_s, ra.field_e);
+              AlphaWidgetContainer.field_F.drawTranslucentSprite(false, MandelbrotTextureOperation.field_s, ra.field_e);
+              VertexMesh.field_l.draw(MandelbrotTextureOperation.field_s, ra.field_e);
               var1_int = ResourceArchive.field_j.field_s * MouseWheelInput.field_d / 100;
               var2 = ResourceArchive.field_j.field_t * MouseWheelInput.field_d / 100;
-              ResourceArchive.field_j.drawScaled(-(var1_int / 2) + UnderlinedTextRenderer.field_a, -(var2 / 2) + kc.field_v, var1_int, var2);
+              ResourceArchive.field_j.drawScaled(-(var1_int / 2) + UnderlinedTextRenderer.field_a, -(var2 / 2) + ToneCurveTextureOperation.field_v, var1_int, var2);
             }
           } else {
             AlphaWidgetContainer.field_F.drawTranslucentSprite(false, ValidationStatusIcon.field_E, ra.field_e);

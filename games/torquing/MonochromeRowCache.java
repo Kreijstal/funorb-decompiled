@@ -227,9 +227,9 @@ final class MonochromeRowCache {
                 var10 = var10 ^ 285L;
             }
             var12 = var2 ^ var10;
-            field_e[0][var0] = ee.bitwiseOr(ee.bitwiseOr(ee.bitwiseOr(var8 << 16, ee.bitwiseOr(ee.bitwiseOr(var2 << 32, ee.bitwiseOr(var6 << 40, ee.bitwiseOr(var2 << 56, var2 << 48))), var10 << 24)), var4 << 8), var12);
+            field_e[0][var0] = CombineTextureOperation.bitwiseOr(CombineTextureOperation.bitwiseOr(CombineTextureOperation.bitwiseOr(var8 << 16, CombineTextureOperation.bitwiseOr(CombineTextureOperation.bitwiseOr(var2 << 32, CombineTextureOperation.bitwiseOr(var6 << 40, CombineTextureOperation.bitwiseOr(var2 << 56, var2 << 48))), var10 << 24)), var4 << 8), var12);
             for (var14 = 1; var14 < 8; var14++) {
-                field_e[var14][var0] = ee.bitwiseOr(field_e[var14 - 1][var0] << 56, field_e[var14 - 1][var0] >>> 8);
+                field_e[var14][var0] = CombineTextureOperation.bitwiseOr(field_e[var14 - 1][var0] << 56, field_e[var14 - 1][var0] >>> 8);
             }
             var0++;
         }

@@ -100,7 +100,7 @@ final class cd {
           if (rh.a(true, param2, param0)) {
             return false;
           }
-          if (!vk.a(param2, 4096, param0)) {
+          if (!CrossedWaveMaskTextureOperation.a(param2, 4096, param0)) {
             return true;
           }
           return false;

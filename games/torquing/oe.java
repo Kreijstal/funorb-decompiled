@@ -58,7 +58,7 @@ final class oe {
     }
 
     final static void setTargetFrameRate(int param0, byte param1) {
-        eg.field_u = 1000000000L / (long)param0;
+        CrossGradientTextureOperation.field_u = 1000000000L / (long)param0;
         if (param1 != 44) {
           field_a = -12;
         }
@@ -68,7 +68,7 @@ final class oe {
         if (param2) {
           return;
         }
-        ik var4 = new ik(qo.field_t, bl.field_d);
+        ik var4 = new ik(ClampTextureOperation.field_t, bl.field_d);
         ik var3 = var4;
         if (param0) {
           var4.field_l = -var4.field_s[0] + param1 << 2;

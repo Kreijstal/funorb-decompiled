@@ -142,14 +142,14 @@ final class UnderlinedTextRenderer implements WidgetRenderer {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (lc.field_z < 1024) {
+          if (TiledSpriteTextureOperation.field_z < 1024) {
             var2 = (ii) (EmailValidationError.field_a.removeLast((byte) 98));
             if (var2 == null) {
               var2 = new ii();
             }
             var2.field_l = param1;
-            bd.field_s.addFirst((byte) 54, var2);
-            lc.field_z = lc.field_z + 1;
+            DiagonalTileMaskTextureOperation.field_s.addFirst((byte) 54, var2);
+            TiledSpriteTextureOperation.field_z = TiledSpriteTextureOperation.field_z + 1;
           }
           if (param0 == -43) {
             return;

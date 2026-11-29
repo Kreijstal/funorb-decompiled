@@ -315,7 +315,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
     abstract void renderFrame(byte param0);
 
     public final void stop() {
-        if (vk.field_B != this ||
+        if (CrossedWaveMaskTextureOperation.field_B != this ||
           AlphaWidgetContainer.field_E) {
           return;
         }
@@ -428,11 +428,11 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               if (AlternateUsernameLoginCredentials.field_g != null) {
                 var2 = AlternateUsernameLoginCredentials.field_g;
                 if (var4 != 0) {
-                  var2 = vk.field_B;
+                  var2 = CrossedWaveMaskTextureOperation.field_B;
                   var2 = AccountNameAvailabilityValidator.field_q;
                 }
               } else {
-                var2 = vk.field_B;
+                var2 = CrossedWaveMaskTextureOperation.field_B;
                 if (var4 != 0) {
                   var2 = AccountNameAvailabilityValidator.field_q;
                 }
@@ -460,7 +460,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           SpriteBase.field_b = true;
           ae.field_ib = true;
           LruNodeCache.field_c = true;
-          b.field_v = param0;
+          HashNoiseTextureOperation.field_v = param0;
           ContentTransitionDialog.field_Q = km.correctedCurrentTimeMillis(-1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -579,7 +579,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (ip.isDecimalInteger((byte) -104, (CharSequence) ((Object) var4)) &&
-                        !(kc.a((byte) -85, (CharSequence) ((Object) var4)) >= 10)) {
+                        !(ToneCurveTextureOperation.a((byte) -85, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage(10, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
                       }
@@ -622,7 +622,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 }
               }
               if (decompiledFrameRemainder3) {
-                var1 = vk.field_B;
+                var1 = CrossedWaveMaskTextureOperation.field_B;
                 if (AlternateUsernameLoginCredentials.field_g != null) {
                   var1 = AlternateUsernameLoginCredentials.field_g;
                 }
@@ -635,7 +635,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                rd.recordMaximumHeapMegabytes(36);
+                RandomLineTextureOperation.recordMaximumHeapMegabytes(36);
                 this.a(false);
                 mk.field_b = ArchiveIndex.a(0, MouseInputHandler.field_a, ProceduralTextureArchive.field_d, (java.awt.Component) ((Object) k.field_d));
                 this.initializeGame(-593);
@@ -651,7 +651,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    oi.field_b = IsaacPacketBuffer.field_q.waitAndCountTicks((byte) -117, eg.field_u);
+                    oi.field_b = IsaacPacketBuffer.field_q.waitAndCountTicks((byte) -117, CrossGradientTextureOperation.field_u);
                     stackIn_103_0 = 0;
                   }
                   var3 = stackIn_103_0;
@@ -690,7 +690,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException runtimeException = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this == vk.field_B &&
+          if (this == CrossedWaveMaskTextureOperation.field_B &&
             !AlphaWidgetContainer.field_E) {
             DebouncedFieldValidator.field_d = km.correctedCurrentTimeMillis(-1);
             ValidationStatusIcon.sleepMillis(1976, 5000L);
@@ -803,7 +803,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException runtimeException = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this == vk.field_B &&
+          if (this == CrossedWaveMaskTextureOperation.field_B &&
             !AlphaWidgetContainer.field_E) {
             DebouncedFieldValidator.field_d = 0L;
             return;
@@ -889,7 +889,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         java.awt.Rectangle var2 = null;
         RuntimeException var2_ref = null;
         try {
-          if (vk.field_B == this &&
+          if (CrossedWaveMaskTextureOperation.field_B == this &&
             !AlphaWidgetContainer.field_E) {
             LruNodeCache.field_c = true;
             if (fn.field_b &&
@@ -899,11 +899,11 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 if (DisplayNameSelectionPanel.field_G > var2.width) {
                   return;
                 }
-                if (mi.field_s > var2.height) {
+                if (PolarDisplacementTextureOperation.field_s > var2.height) {
                   return;
                 }
               }
-              b.field_v = true;
+              HashNoiseTextureOperation.field_v = true;
             }
             return;
           }
@@ -973,7 +973,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           var10 = Torquing.field_u;
           try {
             try {
-              if (vk.field_B != null) {
+              if (CrossedWaveMaskTextureOperation.field_B != null) {
                 LruNodeCache.field_g = LruNodeCache.field_g + 1;
                 if (LruNodeCache.field_g < 3) {
                   this.getAppletContext().showDocument(this.getDocumentBase(), "_self");
@@ -984,11 +984,11 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               }
               ProceduralTextureArchive.field_d = param4;
               DisplayNameSelectionPanel.field_G = param4;
-              vk.field_B = this;
+              CrossedWaveMaskTextureOperation.field_B = this;
               WidgetTheme.field_m = param0;
               hg.field_a = 0;
               MouseInputHandler.field_a = param3;
-              mi.field_s = param3;
+              PolarDisplacementTextureOperation.field_s = param3;
               aq.field_d = 0;
               InteractiveWidget.field_B = ip.getCurrentApplet(9);
               dupTemp$0 = new PlatformTaskDispatcher(param5, param2, param6, true);

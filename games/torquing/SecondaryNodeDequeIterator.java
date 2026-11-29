@@ -27,7 +27,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
 
     final static void fillEllipse(int param0, int param1, int param2, int param3, int param4, int param5) {
         if (param4 == param2) {
-          qo.a(param5, param4, param3, (byte) -95, param1);
+          ClampTextureOperation.a(param5, param4, param3, (byte) -95, param1);
           return;
         }
         if (param0 < 110) {
@@ -37,7 +37,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           a.a(param5, param1, param4, (byte) 123, param3, param2);
           return;
         }
-        if (qg.field_z < param1 + param4) {
+        if (VoronoiTextureOperation.field_z < param1 + param4) {
           a.a(param5, param1, param4, (byte) 123, param3, param2);
           return;
         }
@@ -49,7 +49,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           a.a(param5, param1, param4, (byte) 123, param3, param2);
           return;
         }
-        wh.a(param5, -1817, param4, param1, param2, param3);
+        NormalMapTextureOperation.a(param5, -1817, param4, param1, param2, param3);
     }
 
     public static void a(boolean param0) {
@@ -80,14 +80,14 @@ final class SecondaryNodeDequeIterator implements Iterator {
         }
         String var1 = StripedProgressWidget.a(17241);
         TextureMetadata.field_k = new LoginPanel(var1, (String) null, true, false, false);
-        DialogHostState.field_a.showDialog(hb.field_x, (byte) 82);
-        hb.field_x.replaceContent(TextureMetadata.field_k, 33);
+        DialogHostState.field_a.showDialog(MandelbrotTextureOperation.field_x, (byte) 82);
+        MandelbrotTextureOperation.field_x.replaceContent(TextureMetadata.field_k, 33);
         if (param0 > 22) {
-          hb.field_x.finishResize(0);
+          MandelbrotTextureOperation.field_x.finishResize(0);
           return;
         }
         field_d = (GzipDecompressor) null;
-        hb.field_x.finishResize(0);
+        MandelbrotTextureOperation.field_x.finishResize(0);
     }
 
     public final Object next() {

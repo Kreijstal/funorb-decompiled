@@ -12,17 +12,17 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
         if (param0 < 26) {
           field_j = (String) null;
           if (on.field_c < 140) {
-            bd.a(false, 20 + on.field_c);
+            DiagonalTileMaskTextureOperation.a(false, 20 + on.field_c);
             return;
           }
-          bd.a(false, 160);
+          DiagonalTileMaskTextureOperation.a(false, 160);
           return;
         }
         if (on.field_c < 140) {
-          bd.a(false, 20 + on.field_c);
+          DiagonalTileMaskTextureOperation.a(false, 20 + on.field_c);
           return;
         }
-        bd.a(false, 160);
+        DiagonalTileMaskTextureOperation.a(false, 160);
     }
 
     public static void clearDeclaredStaticReferences(boolean param0) {

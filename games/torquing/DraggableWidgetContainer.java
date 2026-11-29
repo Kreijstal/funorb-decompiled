@@ -17,7 +17,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         if (param0 != 2) {
           return;
         }
-        od.b(128, 17);
+        TextureSampleOperation.b(128, 17);
     }
 
     final void updatePointer(int param0, UiWidget param1, int param2, int param3) {

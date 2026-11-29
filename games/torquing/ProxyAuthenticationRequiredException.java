@@ -56,7 +56,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         int var8;
         var8 = Torquing.field_u;
         if (RasterBuffer.field_e <= param6 &&
-          qg.field_z >= param3 &&
+          VoronoiTextureOperation.field_z >= param3 &&
           Bzip2State.field_q <= param4 &&
           param1 <= LevelCompletionUpdate.field_p) {
           if (1 == param2) {
@@ -66,7 +66,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           }
         } else {
           if (param2 != 1) {
-            jg.a(param0, param3, (byte) -115, param2, param4, param6, param1);
+            ThresholdTextureOperation.a(param0, param3, (byte) -115, param2, param4, param6, param1);
           } else {
             ClientMusicState.drawClippedRectangleOutline(param4, (byte) -89, param3, param0, param6, param1);
           }

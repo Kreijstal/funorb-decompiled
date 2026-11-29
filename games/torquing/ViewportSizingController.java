@@ -45,7 +45,7 @@ final class ViewportSizingController {
         if (null != TranslucentSpriteLayer.field_i) {
           return;
         }
-        if (wp.field_w <= 0) {
+        if (StripePatternTextureOperation.field_w <= 0) {
           this.field_i = false;
         }
         if (this.field_i) {
@@ -84,7 +84,7 @@ final class ViewportSizingController {
         if (param0 != -19) {
           ViewportSizingController.showAccountRetryMessage(120);
         }
-        stackIn_6_0 = (IsaacPacketBuffer.field_u >= this.field_d) && (wp.field_w > 0);
+        stackIn_6_0 = (IsaacPacketBuffer.field_u >= this.field_d) && (StripePatternTextureOperation.field_w > 0);
         return stackIn_6_0;
     }
 
@@ -118,7 +118,7 @@ final class ViewportSizingController {
         this.field_s = MouseInputHandler.field_a;
         this.field_u = ProceduralTextureArchive.field_d;
         this.field_p.resizeViewport(this.field_b, -6714, this.field_r);
-        b.field_v = false;
+        HashNoiseTextureOperation.field_v = false;
         FullscreenFocusCanvas var2 = UnderlinedTextRenderer.createFullscreenCanvas(this.field_r, this.field_b, ArchiveRequest.field_u, 0, 0, -116);
         if (var2 == null) {
           this.restoreWindowedSize(false);
@@ -143,9 +143,9 @@ final class ViewportSizingController {
           if (null == Level.field_u) {
             Level.field_u = "0";
           }
-          rj.field_y = param1.getParameter("overxachievements");
-          if (null == rj.field_y) {
-            rj.field_y = "0";
+          PerlinNoiseTextureOperation.field_y = param1.getParameter("overxachievements");
+          if (null == PerlinNoiseTextureOperation.field_y) {
+            PerlinNoiseTextureOperation.field_y = "0";
           }
           var6 = param1.getParameter("currency");
           if (var6 == null) {
@@ -154,7 +154,7 @@ final class ViewportSizingController {
             if (!ip.isDecimalInteger((byte) -42, (CharSequence) ((Object) var6))) {
               ProxySocketConnector.field_j = 2;
             } else {
-              ProxySocketConnector.field_j = kc.a((byte) -84, (CharSequence) ((Object) var6));
+              ProxySocketConnector.field_j = ToneCurveTextureOperation.a((byte) -84, (CharSequence) ((Object) var6));
             }
           }
           fa.field_c = param0;
@@ -191,7 +191,7 @@ final class ViewportSizingController {
         if (param0 != 11) {
           return;
         }
-        hb.field_x.replaceContent(ib.field_b, 33);
+        MandelbrotTextureOperation.field_x.replaceContent(ib.field_b, 33);
     }
 
     private final void applyAdaptiveSize(boolean param0) {

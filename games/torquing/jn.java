@@ -16,9 +16,9 @@ final class jn {
           !(param2 <= AccountNameAvailabilityValidator.field_o.length)) {
           AccountNameAvailabilityValidator.field_o = new int[2 * param2];
         }
-        if (null == wh.field_y ||
-          !(param2 <= wh.field_y.length)) {
-          wh.field_y = new int[param2 * 2];
+        if (null == NormalMapTextureOperation.field_y ||
+          !(param2 <= NormalMapTextureOperation.field_y.length)) {
+          NormalMapTextureOperation.field_y = new int[param2 * 2];
         }
         if (param1 != 3328) {
           field_b = (String) null;
@@ -39,9 +39,9 @@ final class jn {
           !(param2 + param0 <= lp.field_g.length)) {
           lp.field_g = new int[2 * (param2 + param0)];
         }
-        if (null == go.field_s ||
-          !(param2 <= go.field_s.length)) {
-          go.field_s = new boolean[2 * param2];
+        if (null == TileTextureOperation.field_s ||
+          !(param2 <= TileTextureOperation.field_s.length)) {
+          TileTextureOperation.field_s = new boolean[2 * param2];
         }
         SecondaryNodeDeque.field_d = 2147483647;
         qd.field_g = -2147483648;
@@ -130,14 +130,14 @@ final class jn {
           if (param0 <= 51) {
             return;
           }
-          if (go.field_x == 2) {
+          if (TileTextureOperation.field_x == 2) {
             var3_long = km.correctedCurrentTimeMillis(-1) - DialogHostState.field_c;
             var2 = (int)((10999L - var3_long) / 1000L);
             if (var2 < 0) {
               var2 = 0;
             }
           }
-          for (var3 = 0; var3 < wh.field_z.length; var3++) {
+          for (var3 = 0; var3 < NormalMapTextureOperation.field_z.length; var3++) {
             var4 = ProgressMessageDialog.field_Z[var3];
             if (var4 < 0) {
               var5 = TooltipPanel.field_c;
@@ -148,8 +148,8 @@ final class jn {
                 var5 = TriangleContactSupport.field_l;
               }
             }
-            var6 = wh.field_z[var3];
-            if (go.field_x == 2 &&
+            var6 = NormalMapTextureOperation.field_z[var3];
+            if (TileTextureOperation.field_x == 2 &&
               var2 == 1) {
               if (qh.field_b.length > ArchiveIndex.field_k.length) {
                 stackIn_18_0 = qh.field_b.length;
@@ -186,12 +186,12 @@ final class jn {
               var6 = Integer.toString(var2);
             }
             var7Lifetime1 = MenuScreen.measureMenuText(!(0 > var4), -112, var6);
-            var8Lifetime1 = vk.field_A - (var7Lifetime1 >> 1);
+            var8Lifetime1 = CrossedWaveMaskTextureOperation.field_A - (var7Lifetime1 >> 1);
             if (var4 >= 0) {
               if (DottedFocusRenderer.field_g.field_g != var4) {
                 stackIn_43_0 = LoginRequestBuilder.field_b;
               } else {
-                stackIn_43_0 = kc.field_x;
+                stackIn_43_0 = ToneCurveTextureOperation.field_x;
               }
               var9 = stackIn_43_0;
               var1_int = var1_int + WidgetContainer.field_z;

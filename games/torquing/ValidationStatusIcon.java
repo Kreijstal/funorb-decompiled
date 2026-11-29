@@ -60,12 +60,12 @@ final class ValidationStatusIcon extends InteractiveWidget {
           return;
         }
         if (IsaacCipher.field_h != var8) {
-          if (var8 == so.field_u) {
+          if (var8 == VerticalCoordinateTextureOperation.field_u) {
             var14 = AlternateUsernameLoginCredentials.field_h[2];
             var14.drawAdditive(-(var14.field_s >> 1) + var5, var6 - (var14.field_t >> 1), 256);
             return;
           }
-          if (so.field_s != var8) {
+          if (VerticalCoordinateTextureOperation.field_s != var8) {
             return;
           }
           var13 = AlternateUsernameLoginCredentials.field_h[1];

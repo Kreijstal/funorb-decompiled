@@ -74,8 +74,8 @@ final class l {
           var9 = new PacketBuffer(param1);
           var3 = var9.readUnsignedByte((byte) -101);
           var4 = var9.readInt((byte) -102);
-          if (param0 <= var4 && (0 == ee.field_v ||
-            !(var4 > ee.field_v))) {
+          if (param0 <= var4 && (0 == CombineTextureOperation.field_v ||
+            !(var4 > CombineTextureOperation.field_v))) {
             if (0 == var3) {
               var13 = new byte[var4];
               var11 = var13;
@@ -85,8 +85,8 @@ final class l {
               return stackIn_21_0;
             }
             var5_int = var9.readInt((byte) -108);
-            if (var5_int >= 0 && (ee.field_v == 0 ||
-              !(var5_int > ee.field_v))) {
+            if (var5_int >= 0 && (CombineTextureOperation.field_v == 0 ||
+              !(var5_int > CombineTextureOperation.field_v))) {
               var12 = new byte[var5_int];
               var10 = var12;
               var6 = var10;

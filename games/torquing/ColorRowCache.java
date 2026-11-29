@@ -77,7 +77,7 @@ final class ColorRowCache {
           String var5Lifetime5;
           String var5Lifetime6;
           try {
-            rd.field_t = param1;
+            RandomLineTextureOperation.field_t = param1;
             try {
               var7 = param2.getParameter("cookieprefix");
               var5 = var7;
@@ -146,7 +146,7 @@ final class ColorRowCache {
           java.applet.Applet var6 = (java.applet.Applet) null;
           ColorRowCache.writeAppletSettingsCookie((byte) 127, (String) null, (java.applet.Applet) null);
         }
-        qg.field_z = param2;
+        VoronoiTextureOperation.field_z = param2;
         Bzip2State.field_q = param0;
         RasterBuffer.field_e = param1;
         LevelCompletionUpdate.field_p = param4;

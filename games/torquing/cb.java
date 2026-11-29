@@ -8,7 +8,7 @@ final class cb extends IntrusiveNode {
     int field_k;
 
     final static void a(boolean param0, int param1) {
-        ea.a(param0, (byte) 126, false);
+        InvertTextureOperation.a(param0, (byte) 126, false);
         int var2 = -19 / ((28 - param1) / 43);
     }
 

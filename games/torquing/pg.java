@@ -245,7 +245,7 @@ final class pg {
         var3 = Torquing.field_u;
         pd.field_c = 0;
         EmailAvailabilityRequest.field_a = null;
-        rd.field_x = null;
+        RandomLineTextureOperation.field_x = null;
         var2 = LevelObject.field_u;
         LevelObject.field_u = gi.field_c;
         if (param0 == 51) {

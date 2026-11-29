@@ -34,7 +34,7 @@ final class LoginMethod {
         var12 = Torquing.field_u;
         try {
           TextLineMetrics.refreshLevelCollisionContacts(0.0, param3 - 16777300, param4, param2, param0);
-          ee.assembleContactConstraintMatrices(false, new double[3], param2, param4, param1, 106);
+          CombineTextureOperation.assembleContactConstraintMatrices(false, new double[3], param2, param4, param1, 106);
           if (param3 != 16777215) {
             field_b = (ResourceArchive) null;
           }

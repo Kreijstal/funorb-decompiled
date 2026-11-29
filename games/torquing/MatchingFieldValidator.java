@@ -33,8 +33,8 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_n instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_n)).getFieldValidator(-10116);
             if (var3 != null &&
-              var3.getValidationStatus((byte) -95) != so.field_s) {
-              stackIn_5_0 = so.field_u;
+              var3.getValidationStatus((byte) -95) != VerticalCoordinateTextureOperation.field_s) {
+              stackIn_5_0 = VerticalCoordinateTextureOperation.field_u;
               return stackIn_5_0;
             }
           }
@@ -43,9 +43,9 @@ final class MatchingFieldValidator extends TextFieldValidator {
             return stackIn_8_0;
           }
           if (!param1.equals(this.field_n.text)) {
-            stackIn_12_0 = so.field_u;
+            stackIn_12_0 = VerticalCoordinateTextureOperation.field_u;
           } else {
-            stackIn_12_0 = so.field_s;
+            stackIn_12_0 = VerticalCoordinateTextureOperation.field_s;
           }
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -79,9 +79,9 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_n instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_n)).getFieldValidator(param0 ^ 10235);
             if (var3 != null) {
-              if (var3.getValidationStatus((byte) -91) == so.field_s &&
+              if (var3.getValidationStatus((byte) -91) == VerticalCoordinateTextureOperation.field_s &&
                 !param1.equals(this.field_n.text)) {
-                stackIn_9_0 = hm.field_u;
+                stackIn_9_0 = ColorGradientTextureOperation.field_u;
                 return stackIn_9_0;
               }
               stackIn_11_0 = var3.getValidationMessage(param0 ^ -8);
@@ -91,7 +91,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (param1.equals(this.field_n.text)) {
             return null;
           }
-          stackIn_15_0 = hm.field_u;
+          stackIn_15_0 = ColorGradientTextureOperation.field_u;
           return stackIn_15_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -116,7 +116,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           ArchiveSourceManager.field_e = param0;
           ColorCacheRow.field_j = param1;
           LogoIntroResources.a(-67, SoftwareRasterizer.field_j / 2, SoftwareRasterizer.field_d / 2);
-          nb.a(param2.field_s, -108, param0.field_s, param0.field_t + param0.field_s, param2.field_t + param2.field_s);
+          FlipTextureOperation.a(param2.field_s, -108, param0.field_s, param0.field_t + param0.field_s, param2.field_t + param2.field_s);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "um.J(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
@@ -162,9 +162,9 @@ final class MatchingFieldValidator extends TextFieldValidator {
           var11 = (var12 * RasterBuffer.field_e >> 12) + var13;
           var9 = RasterBuffer.field_e;
           if (RasterBuffer.field_e <= param0) {
-            if (qg.field_z < param0) {
-              var10 = var13 + (qg.field_z * var12 >> 12);
-              var8 = qg.field_z;
+            if (VoronoiTextureOperation.field_z < param0) {
+              var10 = var13 + (VoronoiTextureOperation.field_z * var12 >> 12);
+              var8 = VoronoiTextureOperation.field_z;
             } else {
               var8 = param0;
               var10 = param2;
@@ -194,13 +194,13 @@ final class MatchingFieldValidator extends TextFieldValidator {
           oh.a(var8, var10, var11, (byte) -128, var9, param1);
           return;
         }
-        if (qg.field_z < param3) {
-          var11Lifetime1 = var13 + (var12 * qg.field_z >> 12);
-          var9Lifetime1 = qg.field_z;
+        if (VoronoiTextureOperation.field_z < param3) {
+          var11Lifetime1 = var13 + (var12 * VoronoiTextureOperation.field_z >> 12);
+          var9Lifetime1 = VoronoiTextureOperation.field_z;
           if (RasterBuffer.field_e <= param0) {
-            if (qg.field_z < param0) {
-              var10Lifetime1 = var13 + (qg.field_z * var12 >> 12);
-              var8Lifetime1 = qg.field_z;
+            if (VoronoiTextureOperation.field_z < param0) {
+              var10Lifetime1 = var13 + (VoronoiTextureOperation.field_z * var12 >> 12);
+              var8Lifetime1 = VoronoiTextureOperation.field_z;
             } else {
               var8Lifetime1 = param0;
               var10Lifetime1 = param2;
@@ -236,9 +236,9 @@ final class MatchingFieldValidator extends TextFieldValidator {
           var10Lifetime2 = var13 + (var12 * RasterBuffer.field_e >> 12);
           var8Lifetime2 = RasterBuffer.field_e;
         } else {
-          if (qg.field_z < param0) {
-            var10Lifetime2 = var13 + (qg.field_z * var12 >> 12);
-            var8Lifetime2 = qg.field_z;
+          if (VoronoiTextureOperation.field_z < param0) {
+            var10Lifetime2 = var13 + (VoronoiTextureOperation.field_z * var12 >> 12);
+            var8Lifetime2 = VoronoiTextureOperation.field_z;
             if (Bzip2State.field_q > var11Lifetime2) {
               var11Lifetime2 = Bzip2State.field_q;
               var9Lifetime2 = (Bzip2State.field_q - var13 << 12) / var12;

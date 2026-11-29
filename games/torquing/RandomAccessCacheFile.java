@@ -83,7 +83,7 @@ final class RandomAccessCacheFile {
         int var19Lifetime1Lifetime1;
         var23 = Torquing.field_u;
         try {
-          pl.b(param4, param0 ^ -15867);
+          ColorToGrayscaleTextureOperation.b(param4, param0 ^ -15867);
           var7_int = 0;
           var8 = -param5 + param4;
           if (param0 != -15788) {
@@ -100,10 +100,10 @@ final class RandomAccessCacheFile {
           if (Bzip2State.field_q <= param2 &&
             param2 <= LevelCompletionUpdate.field_p) {
             var39 = qd.field_a[param2];
-            var16 = ModalDialogHost.a(qg.field_z, RasterBuffer.field_e, -param4 + param1, 97);
-            var17 = ModalDialogHost.a(qg.field_z, RasterBuffer.field_e, param1 + param4, 114);
-            var18 = ModalDialogHost.a(qg.field_z, RasterBuffer.field_e, -var8 + param1, 88);
-            var19 = ModalDialogHost.a(qg.field_z, RasterBuffer.field_e, var8 + param1, param0 + 15882);
+            var16 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, -param4 + param1, 97);
+            var17 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param1 + param4, 114);
+            var18 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, -var8 + param1, 88);
+            var19 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, var8 + param1, param0 + 15882);
             IndexedSpriteLayer.a(var16, (byte) -125, param3, var39, var18);
             IndexedSpriteLayer.a(var18, (byte) -114, param6, var39, var19);
             IndexedSpriteLayer.a(var19, (byte) 108, param3, var39, var17);
@@ -132,8 +132,8 @@ final class RandomAccessCacheFile {
               if (var16Lifetime1 >= Bzip2State.field_q &&
                 LevelCompletionUpdate.field_p >= var15) {
                 if (var8 <= var9) {
-                  var17Lifetime1 = ModalDialogHost.a(qg.field_z, RasterBuffer.field_e, param1 + var7_int, param0 ^ -15853);
-                  var18Lifetime1 = ModalDialogHost.a(qg.field_z, RasterBuffer.field_e, -var7_int + param1, 118);
+                  var17Lifetime1 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param1 + var7_int, param0 ^ -15853);
+                  var18Lifetime1 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, -var7_int + param1, 118);
                   if (LevelCompletionUpdate.field_p >= var16Lifetime1) {
                     IndexedSpriteLayer.a(var18Lifetime1, (byte) 76, param3, qd.field_a[var16Lifetime1], var17Lifetime1);
                   }
@@ -142,10 +142,10 @@ final class RandomAccessCacheFile {
                   }
                 } else {
                   var17Lifetime1 = MouseWheelInput.field_a[var9];
-                  var18Lifetime1 = ModalDialogHost.a(qg.field_z, RasterBuffer.field_e, var7_int + param1, 119);
-                  var19Lifetime1 = ModalDialogHost.a(qg.field_z, RasterBuffer.field_e, param1 - var7_int, param0 ^ -15855);
-                  var20 = ModalDialogHost.a(qg.field_z, RasterBuffer.field_e, var17Lifetime1 + param1, 95);
-                  var21 = ModalDialogHost.a(qg.field_z, RasterBuffer.field_e, -var17Lifetime1 + param1, 96);
+                  var18Lifetime1 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, var7_int + param1, 119);
+                  var19Lifetime1 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param1 - var7_int, param0 ^ -15855);
+                  var20 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, var17Lifetime1 + param1, 95);
+                  var21 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, -var17Lifetime1 + param1, 96);
                   if (var16Lifetime1 <= LevelCompletionUpdate.field_p) {
                     var40 = qd.field_a[var16Lifetime1];
                     IndexedSpriteLayer.a(var19Lifetime1, (byte) -111, param3, var40, var21);
@@ -174,11 +174,11 @@ final class RandomAccessCacheFile {
             if (RasterBuffer.field_e > var17Lifetime1Lifetime1) {
               continue;
             }
-            if (qg.field_z < var18Lifetime1Lifetime1) {
+            if (VoronoiTextureOperation.field_z < var18Lifetime1Lifetime1) {
               continue;
             }
-            var17Lifetime1Lifetime1 = ModalDialogHost.a(qg.field_z, RasterBuffer.field_e, var17Lifetime1Lifetime1, 94);
-            var18Lifetime1Lifetime1 = ModalDialogHost.a(qg.field_z, RasterBuffer.field_e, var18Lifetime1Lifetime1, 118);
+            var17Lifetime1Lifetime1 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, var17Lifetime1Lifetime1, 94);
+            var18Lifetime1Lifetime1 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, var18Lifetime1Lifetime1, 118);
             if (var7_int >= var8) {
               if (LevelCompletionUpdate.field_p >= var16Lifetime1Lifetime1) {
                 IndexedSpriteLayer.a(var18Lifetime1Lifetime1, (byte) 51, param3, qd.field_a[var16Lifetime1Lifetime1], var17Lifetime1Lifetime1);
@@ -195,8 +195,8 @@ final class RandomAccessCacheFile {
               stackIn_42_0 = MouseWheelInput.field_a[var7_int];
             }
             var19Lifetime1Lifetime1 = stackIn_42_0;
-            var20Lifetime1 = ModalDialogHost.a(qg.field_z, RasterBuffer.field_e, param1 + var19Lifetime1Lifetime1, 100);
-            var21Lifetime1 = ModalDialogHost.a(qg.field_z, RasterBuffer.field_e, param1 - var19Lifetime1Lifetime1, 81);
+            var20Lifetime1 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param1 + var19Lifetime1Lifetime1, 100);
+            var21Lifetime1 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param1 - var19Lifetime1Lifetime1, 81);
             if (var16Lifetime1Lifetime1 <= LevelCompletionUpdate.field_p) {
               var42 = qd.field_a[var16Lifetime1Lifetime1];
               IndexedSpriteLayer.a(var18Lifetime1Lifetime1, (byte) -103, param3, var42, var21Lifetime1);

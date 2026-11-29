@@ -91,15 +91,15 @@ final class MenuScreen {
         var6 = var5 + this.getOptionRight((byte) -125, param2) >> 1;
         var7 = de.field_c[this.field_h];
         var8 = rf.field_q[this.field_h][param2];
-        var23 = hb.field_u[var8];
+        var23 = MandelbrotTextureOperation.field_u[var8];
         var9 = var23;
         var9 = var23;
         var24 = var23;
         var9 = var24;
         var9 = var24;
         var9 = var24;
-        var10 = FullscreenStatusDialog.field_Q.stringWidth(hb.field_u[2]);
-        var11 = FullscreenStatusDialog.field_Q.stringWidth(hb.field_u[13]);
+        var10 = FullscreenStatusDialog.field_Q.stringWidth(MandelbrotTextureOperation.field_u[2]);
+        var11 = FullscreenStatusDialog.field_Q.stringWidth(MandelbrotTextureOperation.field_u[13]);
         stackIn_3_0 = (var11 < var10) ? var10 : var11;
         var12 = stackIn_3_0;
         if (param3 != 0) {
@@ -261,7 +261,7 @@ final class MenuScreen {
         }
         if ((decompiledFrameRemainder2) &&
           (decompiledFrameRemainder1)) {
-          var9 = var23 + po.field_t[SceneMeshBatch.field_f];
+          var9 = var23 + ConstantColorTextureOperation.field_t[SceneMeshBatch.field_f];
           decompiledFrameRemainder2 = (var22 != 0);
         }
         if (decompiledFrameRemainder2) {
@@ -441,7 +441,7 @@ final class MenuScreen {
               }
               var9 = var5 + var4 >> 1;
               var10 = rf.field_q[this.field_h][var8];
-              var11 = MatchingFieldValidator.field_m.stringWidth(hb.field_u[var10]);
+              var11 = MatchingFieldValidator.field_m.stringWidth(MandelbrotTextureOperation.field_u[var10]);
               if ((var9 - (var11 >> 1)) <= param0 &&
                 param0 < (var9 + (var11 >> 1))) {
                 return var8;
@@ -484,7 +484,7 @@ final class MenuScreen {
               var9Lifetime4 = 2;
               while (rf.field_q[this.field_h].length > var9Lifetime4) {
                 var10Lifetime4 = rf.field_q[this.field_h][var9Lifetime4];
-                var16 = hb.field_u[var10Lifetime4];
+                var16 = MandelbrotTextureOperation.field_u[var10Lifetime4];
                 var12 = FullscreenStatusDialog.field_N.stringWidth(var16);
                 var13_int = param0 - (-(var12 >> 1) + 164) - (var4 - 2);
                 var14 = -var8Lifetime4 - (-2 - param2);
@@ -510,8 +510,8 @@ final class MenuScreen {
         }
         if ((decompiledFrameRemainder0) && (decompiledFrameCompleted1) && (param2 > -8 + lp.field_c &&
           param2 < MatchingFieldValidator.field_m.field_x + lp.field_c + 8)) {
-          if ((ea.field_v - 8) < param0 &&
-            ea.field_v + FullscreenStatusDialog.field_N.charWidth('<') > param0) {
+          if ((InvertTextureOperation.field_v - 8) < param0 &&
+            InvertTextureOperation.field_v + FullscreenStatusDialog.field_N.charWidth('<') > param0) {
             return -1;
           }
           if (param0 > (ClientMusicState.field_f - 8) &&
@@ -552,7 +552,7 @@ final class MenuScreen {
               if (stackIn_104_0 != this.field_h ||
                 var10Lifetime1 != 14 ||
                 var15 != 0) {
-                var17 = hb.field_u[var10Lifetime1];
+                var17 = MandelbrotTextureOperation.field_u[var10Lifetime1];
                 if (this.isMenuOptionEnabled(4, var9Lifetime1)) {
                   if (var17 != null) {
                     var12Lifetime1 = var8Lifetime1Lifetime1 + (var7 >> 1);
@@ -885,10 +885,10 @@ final class MenuScreen {
           (decompiledFrameRemainder0 = (1 == DualLinkNode.field_o)) &&
           (decompiledFrameRemainder0 = !(re.field_c <= -8 + lp.field_c)) &&
           (decompiledFrameRemainder0 = !((8 + (MatchingFieldValidator.field_m.field_x + lp.field_c)) <= re.field_c))) {
-          if ((!((-8 + ea.field_v) < wh.field_s) ||
-            !(wh.field_s < (ea.field_v + FullscreenStatusDialog.field_N.charWidth('<')))) &&
-            (decompiledFrameRemainder0 = !(-8 + ClientMusicState.field_f >= wh.field_s)) &&
-            (decompiledFrameRemainder0 = !(wh.field_s >= (ClientMusicState.field_f + FullscreenStatusDialog.field_N.charWidth('>'))))) {
+          if ((!((-8 + InvertTextureOperation.field_v) < NormalMapTextureOperation.field_s) ||
+            !(NormalMapTextureOperation.field_s < (InvertTextureOperation.field_v + FullscreenStatusDialog.field_N.charWidth('<')))) &&
+            (decompiledFrameRemainder0 = !(-8 + ClientMusicState.field_f >= NormalMapTextureOperation.field_s)) &&
+            (decompiledFrameRemainder0 = !(NormalMapTextureOperation.field_s >= (ClientMusicState.field_f + FullscreenStatusDialog.field_N.charWidth('>'))))) {
             fieldTemp$0 = ld.field_k + 1;
             ld.field_k = ld.field_k + 1;
             if (fieldTemp$0 == 3) {
@@ -922,14 +922,14 @@ final class MenuScreen {
             var4 = 168;
             var5 = 0;
             while (var2 >= var5) {
-              stackIn_39_0 = ~wh.field_s;
+              stackIn_39_0 = ~NormalMapTextureOperation.field_s;
               stackIn_39_1 = ~var4;
               if (var9 != 0) {
                 decompiledFrameCompleted1 = false;
                 break;
               }
               if (stackIn_39_0 <= stackIn_39_1 &&
-                wh.field_s < (ArchiveLoadStage.field_b[var5].field_s + var4) &&
+                NormalMapTextureOperation.field_s < (ArchiveLoadStage.field_b[var5].field_s + var4) &&
                 var5 != LevelWorldIndex.field_a[rn.field_j]) {
                 rn.field_j = mk.field_c[var5];
                 break;
@@ -957,14 +957,14 @@ final class MenuScreen {
             var7 = 168;
             var8 = 0;
             while (var8 <= var6) {
-              stackIn_55_0 = wh.field_s;
+              stackIn_55_0 = NormalMapTextureOperation.field_s;
               stackIn_55_1 = var7 - 3;
               if (var9 != 0) {
                 decompiledFrameCompleted0 = false;
                 break;
               }
               if (stackIn_55_0 >= stackIn_55_1 &&
-                wh.field_s < var7 + FullscreenStatusDialog.field_N.charWidth((char)(var8 + 49)) + 3) {
+                NormalMapTextureOperation.field_s < var7 + FullscreenStatusDialog.field_N.charWidth((char)(var8 + 49)) + 3) {
                 rn.field_j = rn.field_j + (-hg.field_d[rn.field_j] + var8);
                 break;
               }
@@ -978,10 +978,10 @@ final class MenuScreen {
           stackIn_55_1 = DualLinkNode.field_o;
         }
         if (stackIn_55_0 != stackIn_55_1) {
-          this.field_j = wh.field_s;
+          this.field_j = NormalMapTextureOperation.field_s;
           this.field_b = re.field_c;
         }
-        this.field_a.updatePointerSelection(true, this.findOptionAt(n.field_t, 88, k.field_e), this.findOptionAt(wh.field_s, 126, re.field_c));
+        this.field_a.updatePointerSelection(true, this.findOptionAt(n.field_t, 88, k.field_e), this.findOptionAt(NormalMapTextureOperation.field_s, 126, re.field_c));
         if (param0 != 60) {
           return;
         }
@@ -1023,7 +1023,7 @@ final class MenuScreen {
         }
         RotationQuaternion.tickQueuedNotifications(param1 ^ param1);
         if (11 == this.field_h) {
-          var3 = mo.updateMembershipSlides(-457010900, param0);
+          var3 = HslAdjustTextureOperation.updateMembershipSlides(-457010900, param0);
           switch (var3) {
             default:
               break;
@@ -1066,7 +1066,7 @@ final class MenuScreen {
           if (this.field_i == 0 && (3 == this.field_h ||
             this.field_h == 2)) {
             ClientMusicState.field_f = -2147483648;
-            ea.field_v = -2147483648;
+            InvertTextureOperation.field_v = -2147483648;
             lp.field_c = -2147483648;
             decompiledFrameRemainder0 = (var8 == 0);
           }
@@ -1280,7 +1280,7 @@ final class MenuScreen {
               } else {
                 decompiledFrameRemainder0 = !(param0);
                 if (decompiledFrameRemainder0) {
-                  if (wp.field_w <= 0 &&
+                  if (StripePatternTextureOperation.field_w <= 0 &&
                     ViewportSizingController.field_y[var13]) {
                     LoginPanel.field_J.drawQuarterSize(var3, var4);
                   } else {
@@ -1361,7 +1361,7 @@ final class MenuScreen {
         if (var12Lifetime1 != 0) {
           tj.field_n[var7].draw(256, 30 + var14);
           if (var19 != 0) {
-            if (wp.field_w <= 0 &&
+            if (StripePatternTextureOperation.field_w <= 0 &&
               ViewportSizingController.field_y[var7]) {
               LoginPanel.field_J.draw(256, 30 + var14);
               VolumeScaledPcmStream.field_o.draw(256, 30 + var14);
@@ -1370,7 +1370,7 @@ final class MenuScreen {
             }
           }
         } else {
-          if (wp.field_w <= 0 &&
+          if (StripePatternTextureOperation.field_w <= 0 &&
             ViewportSizingController.field_y[var7]) {
             LoginPanel.field_J.draw(256, 30 + var14);
             if (var19 != 0) {
@@ -1404,7 +1404,7 @@ final class MenuScreen {
         var3Lifetime1 = var3Lifetime1 + qh.field_c.stringWidth(TextureOperation.field_j);
         if (var16 != 0) {
           Model.field_r.draw(var3Lifetime1, var14 + 1);
-          qh.field_c.drawString(nl.field_u, var3Lifetime1 + Model.field_r.field_s, qh.field_c.field_x + (-3 + var14), 0, -1);
+          qh.field_c.drawString(DirectionalLightingTextureOperation.field_u, var3Lifetime1 + Model.field_r.field_s, qh.field_c.field_x + (-3 + var14), 0, -1);
           if (var19 == 0) {
             return;
           }
@@ -1505,7 +1505,7 @@ final class MenuScreen {
         int var24Lifetime1;
         var25 = Torquing.field_u;
         try {
-          pl.b(param2, 88);
+          ColorToGrayscaleTextureOperation.b(param2, 88);
           var7_int = 0;
           var8 = -param0 + param2;
           if (var8 < 0) {
@@ -1764,7 +1764,7 @@ final class MenuScreen {
                               var7_int = stackIn_60_0;
                               ie.field_b = new LevelRun(this.field_c, var7_int);
                               this.field_c.transitionGameScreen(true, LevelWorldIndex.field_a[var7_int], 3, param1);
-                              stackIn_63_0 = (wp.field_w <= 0) ? 11 : 0;
+                              stackIn_63_0 = (StripePatternTextureOperation.field_w <= 0) ? 11 : 0;
                               DualLinkNode.field_n = stackIn_63_0;
                               if (var11 == 0) {
                                 break regionExit2;
@@ -1789,7 +1789,7 @@ final class MenuScreen {
                             }
                             this.field_c.transitionGameScreen(true, -1, 10, param1);
                             DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
-                            stackIn_70_0 = (0 < wp.field_w) ? 0 : 11;
+                            stackIn_70_0 = (0 < StripePatternTextureOperation.field_w) ? 0 : 11;
                             DualLinkNode.field_n = stackIn_70_0;
                             if (var11 == 0) {
                               break regionExit2;
@@ -1824,14 +1824,14 @@ final class MenuScreen {
                             ((Torquing) (Object) stackIn_78_0).transitionGameScreen(stackIn_78_1, stackIn_79_2, 1, param1);
                             if (var11 != 0) {
                               if (DualLinkNode.field_n == 11 &&
-                                0 < wp.field_w) {
+                                0 < StripePatternTextureOperation.field_w) {
                                 DualLinkNode.field_n = 0;
                               }
                               this.field_c.transitionGameScreen(true, DualLinkNode.field_n, 1, param1);
                             }
                           } else {
                             if (DualLinkNode.field_n == 11 &&
-                              0 < wp.field_w) {
+                              0 < StripePatternTextureOperation.field_w) {
                               DualLinkNode.field_n = 0;
                             }
                             this.field_c.transitionGameScreen(true, DualLinkNode.field_n, 1, param1);
@@ -2122,7 +2122,7 @@ final class MenuScreen {
                 }
                 if (null == TranslucentSpriteLayer.field_i) {
                   var7_intLifetime3 = param1 ? 1 : 0;
-                  hm.a(var7_intLifetime3 != 0, MatchingFieldValidator.field_m.field_x, (Sprite[]) null, 0, FullscreenStatusDialog.field_Q, 0, (Sprite[]) null, 3, 320, 0, 3 * MatchingFieldValidator.field_m.field_x / 2, 240);
+                  ColorGradientTextureOperation.a(var7_intLifetime3 != 0, MatchingFieldValidator.field_m.field_x, (Sprite[]) null, 0, FullscreenStatusDialog.field_Q, 0, (Sprite[]) null, 3, 320, 0, 3 * MatchingFieldValidator.field_m.field_x / 2, 240);
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -2147,7 +2147,7 @@ final class MenuScreen {
                 }
                 ie.field_b.leaveLevelRun((byte) -103);
                 DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
-                stackIn_171_0 = (0 >= wp.field_w) ? 11 : 0;
+                stackIn_171_0 = (0 >= StripePatternTextureOperation.field_w) ? 11 : 0;
                 DualLinkNode.field_n = stackIn_171_0;
                 if (var11 == 0) {
                   break regionExit2;
@@ -2249,7 +2249,7 @@ final class MenuScreen {
                   !param3) {
                   break regionExit1;
                 }
-                cq.openSubscriptionPage(true, ip.getCurrentApplet(9));
+                SelectiveColorScaleTextureOperation.openSubscriptionPage(true, ip.getCurrentApplet(9));
                 if (var11 == 0) {
                   break regionExit2;
                 }
@@ -2258,32 +2258,32 @@ final class MenuScreen {
                 (decompiledFrameRemainder1)) {
                 var6 = on.field_c;
                 if (this.field_a.isHomePressed((byte) 110)) {
-                  bd.a(false, 0);
+                  DiagonalTileMaskTextureOperation.a(false, 0);
                 }
                 if (this.field_a.isEndPressed((byte) 106)) {
-                  bd.a(false, 160);
+                  DiagonalTileMaskTextureOperation.a(false, 160);
                 }
                 if (this.field_a.isPointerHeld((byte) -116)) {
                   var7_intLifetime2 = n.field_t + (-152 - EmailValidationError.field_b[this.field_h]);
                   if (var7_intLifetime2 > 0) {
                     if (var7_intLifetime2 >= 160) {
-                      bd.a(false, 160);
+                      DiagonalTileMaskTextureOperation.a(false, 160);
                       if (var11 != 0) {
-                        bd.a(false, var7_intLifetime2);
-                        bd.a(false, 0);
+                        DiagonalTileMaskTextureOperation.a(false, var7_intLifetime2);
+                        DiagonalTileMaskTextureOperation.a(false, 0);
                       }
                     } else {
-                      bd.a(false, var7_intLifetime2);
+                      DiagonalTileMaskTextureOperation.a(false, var7_intLifetime2);
                       if (var11 != 0) {
-                        bd.a(false, 0);
+                        DiagonalTileMaskTextureOperation.a(false, 0);
                       }
                     }
                   } else {
-                    bd.a(false, 0);
+                    DiagonalTileMaskTextureOperation.a(false, 0);
                   }
                 }
                 if (this.field_a.isLeftPressed((byte) 123)) {
-                  b.b(69);
+                  HashNoiseTextureOperation.b(69);
                 }
                 if (this.field_a.isRightPressed(7632)) {
                   AlternateUsernameLoginCredentials.a(123);
@@ -2305,32 +2305,32 @@ final class MenuScreen {
               }
               if (decompiledFrameRemainder1) {
                 if (this.field_a.isHomePressed((byte) -116)) {
-                  ea.b(-47, 0);
+                  InvertTextureOperation.b(-47, 0);
                 }
                 if (this.field_a.isEndPressed((byte) 106)) {
-                  ea.b(-82, 160);
+                  InvertTextureOperation.b(-82, 160);
                 }
                 if (this.field_a.isPointerHeld((byte) -116)) {
                   var7_intLifetime1 = n.field_t - 152 - EmailValidationError.field_b[this.field_h];
                   if (0 < var7_intLifetime1) {
                     if (var7_intLifetime1 >= 160) {
-                      ea.b(-94, 160);
+                      InvertTextureOperation.b(-94, 160);
                       if (var11 != 0) {
-                        ea.b(-17, var7_intLifetime1);
-                        ea.b(-116, 0);
+                        InvertTextureOperation.b(-17, var7_intLifetime1);
+                        InvertTextureOperation.b(-116, 0);
                       }
                     } else {
-                      ea.b(-17, var7_intLifetime1);
+                      InvertTextureOperation.b(-17, var7_intLifetime1);
                       if (var11 != 0) {
-                        ea.b(-116, 0);
+                        InvertTextureOperation.b(-116, 0);
                       }
                     }
                   } else {
-                    ea.b(-116, 0);
+                    InvertTextureOperation.b(-116, 0);
                   }
                 }
                 if (this.field_a.isLeftPressed((byte) 41)) {
-                  bd.b(115);
+                  DiagonalTileMaskTextureOperation.b(115);
                 }
                 if (!this.field_a.isRightPressed(7632)) {
                   break regionExit2;
@@ -2362,7 +2362,7 @@ final class MenuScreen {
               if (!this.field_a.isClickOrConfirmRequested((byte) -60)) {
                 break regionExit2;
               }
-              var7 = hb.field_u[20];
+              var7 = MandelbrotTextureOperation.field_u[20];
               var8Lifetime1 = n.field_t;
               var9Lifetime1 = -(MatchingFieldValidator.field_m.stringWidth(var7) >> 1) + 320;
               var10Lifetime1 = 0;
@@ -2616,7 +2616,7 @@ final class MenuScreen {
                 if (this.field_h != 6 &&
                   this.field_h != 8) {
                   if (7 == this.field_h) {
-                    qh.field_c.drawCentred(mf.field_s, 321, 1 + (dd.field_c.field_x + 167), 0, -1);
+                    qh.field_c.drawCentred(RangeRemapTextureOperation.field_s, 321, 1 + (dd.field_c.field_x + 167), 0, -1);
                     stackIn_58_0 = qh.field_c;
                     stackIn_59_1 = (0 != ie.field_b.field_s);
                     stackIn_61_2 = 0;
@@ -2634,7 +2634,7 @@ final class MenuScreen {
                     stackIn_79_2 = 2;
                     stackIn_80_3 = (ie.field_b.field_L != 0);
                     stackIn_83_4 = (fa.field_b != 0);
-                    ((PalettedBitmapFont) (Object) stackIn_76_0).drawCentred(qn.a(stackIn_77_1, stackIn_79_2, stackIn_80_3, stackIn_83_4), 321, 329 + dd.field_c.field_x, 0, -1);
+                    ((PalettedBitmapFont) (Object) stackIn_76_0).drawCentred(BrickPatternTextureOperation.a(stackIn_77_1, stackIn_79_2, stackIn_80_3, stackIn_83_4), 321, 329 + dd.field_c.field_x, 0, -1);
                     if (var8 == 0) {
                       break regionExit1;
                     }
@@ -2648,10 +2648,10 @@ final class MenuScreen {
                   if (this.field_h != 11) {
                     break regionExit1;
                   }
-                  wb.b(-1);
+                  SlopeMagnitudeTextureOperation.b(-1);
                   AccountRequestState.field_a[AccountIdentifierState.field_a].drawTransparent(245, 199);
-                  if (mf.field_t < vi.field_a.length << 2) {
-                    vi.a(-(mf.field_t >> 2) + vi.field_a.length, AccountRequestState.field_a[TextFieldValidator.field_h], 245, 199, vi.field_a);
+                  if (RangeRemapTextureOperation.field_t < vi.field_a.length << 2) {
+                    vi.a(-(RangeRemapTextureOperation.field_t >> 2) + vi.field_a.length, AccountRequestState.field_a[TextFieldValidator.field_h], 245, 199, vi.field_a);
                   }
                   SoftwareRasterizer.drawRectangleOutline(243, 197, AccountRequestState.field_a[0].field_j + 4, 4 + AccountRequestState.field_a[0].field_e, 1);
                   return;
@@ -2714,7 +2714,7 @@ final class MenuScreen {
               var6 = var15 + " " + IsaacCipher.field_i;
             }
             if (2 > var2Lifetime2 ||
-              !(wp.field_w <= 0)) {
+              !(StripePatternTextureOperation.field_w <= 0)) {
               var16 = bl.field_g;
               var6 = var16;
               if (UnderlinedTextRenderer.isGuestSession((byte) 81)) {
@@ -2729,7 +2729,7 @@ final class MenuScreen {
             }
           }
           if (var6 != null) {
-            ji.a(false, nl.field_s, 0, (String) (var6), 250, 16777120);
+            ji.a(false, DirectionalLightingTextureOperation.field_s, 0, (String) (var6), 250, 16777120);
           }
         }
         return;
@@ -2756,8 +2756,8 @@ final class MenuScreen {
             AchievementStateRequest.field_k = LevelWorldIndex.field_a.length;
             decompiledFrameRemainder1 = !(!UnderlinedTextRenderer.field_c);
             if (decompiledFrameRemainder1) {
-              wp.field_w = 1;
-              ee.field_s = false;
+              StripePatternTextureOperation.field_w = 1;
+              CombineTextureOperation.field_s = false;
               lp.field_f = false;
               decompiledFrameRemainder1 = (var4 != 0);
             }
@@ -2967,7 +2967,7 @@ final class MenuScreen {
         var18 = Torquing.field_u;
         if (UnderlinedTextRenderer.isGuestSession((byte) 107)) {
           var3 = 90 + param0;
-          qh.field_c.drawCentred(rd.field_v, 320, var3 + qh.field_c.field_x, 0, -1);
+          qh.field_c.drawCentred(RandomLineTextureOperation.field_v, 320, var3 + qh.field_c.field_x, 0, -1);
           var3 = var3 + qh.field_c.field_x * 3;
           qh.field_c.drawParagraph(TriangleShadowMask.field_m, 130, var3, 380, 1000, 0, -1, 1, 0, qh.field_c.field_x * 3 / 2);
           return;
@@ -2988,7 +2988,7 @@ final class MenuScreen {
           }
           if (decompiledFrameRemainder0) {
             if (null != var20.field_p) {
-              var4 = rd.field_v;
+              var4 = RandomLineTextureOperation.field_v;
               var5 = ld.field_k;
               var6 = var19.field_p[var5];
               var27 = var19.field_m[var5];

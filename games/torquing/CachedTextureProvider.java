@@ -69,14 +69,14 @@ final class CachedTextureProvider extends ProceduralTextureArchive implements Te
         var10 = Torquing.field_u;
         try {
           var7_int = RotationQuaternion.alignLengthToEightBytes((byte) 72, param4);
-          if (mo.field_y == null) {
-            mo.field_y = new java.security.SecureRandom();
+          if (HslAdjustTextureOperation.field_y == null) {
+            HslAdjustTextureOperation.field_y = new java.security.SecureRandom();
           }
           var13 = new int[4];
           var12 = var13;
           var8 = var12;
           for (var9 = 0; 4 > var9; var9++) {
-            var8[var9] = mo.field_y.nextInt();
+            var8[var9] = HslAdjustTextureOperation.field_y.nextInt();
           }
           if (param0 != 20) {
             CachedTextureProvider.sleepIgnoringInterrupts(-68L, 80);

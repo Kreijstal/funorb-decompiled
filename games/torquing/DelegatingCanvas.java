@@ -111,7 +111,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
             stackIn_14_0 = (byte[]) (param1);
             return stackIn_14_0;
           }
-          stackIn_12_0 = ch.copyBytes(param1, (byte) 115);
+          stackIn_12_0 = OctantRemapTextureOperation.copyBytes(param1, (byte) 115);
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

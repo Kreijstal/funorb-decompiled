@@ -36,7 +36,7 @@ final class QuickChatPhrase extends DualLinkNode {
         var9 = Torquing.field_u;
         try {
           if (param0 == param1) {
-            this.field_r = kc.a('<', param2.readString((byte) 122), 0);
+            this.field_r = ToneCurveTextureOperation.a('<', param2.readString((byte) 122), 0);
           } else {
             if (param0 == 2) {
               var4_int = param2.readUnsignedByte((byte) -101);
@@ -128,11 +128,11 @@ final class QuickChatPhrase extends DualLinkNode {
           var4 = pn.field_b[var2];
           var5 = new int[var3];
           for (var6 = 0; var6 < var3; var6++) {
-            var5[var6] = cq.field_y[ie.bitwiseAnd(255, (int) var4[var6])];
+            var5[var6] = SelectiveColorScaleTextureOperation.field_y[ie.bitwiseAnd(255, (int) var4[var6])];
           }
           var1[var2] = new Sprite(GuestPlayConfirmationForm.field_E, rh.field_d, PacketBuffer.field_o[var2], LabeledWidgetContainer.field_G[var2], MenuScreenState.field_b[var2], PasswordValidator.field_o[var2], var5);
         }
-        go.b(param0 - 3499);
+        TileTextureOperation.b(param0 - 3499);
         if (param0 != 3499) {
           field_x = (fn) null;
         }

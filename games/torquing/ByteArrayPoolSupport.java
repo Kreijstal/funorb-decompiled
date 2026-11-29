@@ -62,8 +62,8 @@ final class ByteArrayPoolSupport {
               d.field_s > 0) {
               fieldTemp$20 = d.field_s - 1;
               d.field_s = d.field_s - 1;
-              var2_ref_byte__ = lk.field_t[fieldTemp$20];
-              lk.field_t[d.field_s] = null;
+              var2_ref_byte__ = GrayscaleTintTextureOperation.field_t[fieldTemp$20];
+              GrayscaleTintTextureOperation.field_t[d.field_s] = null;
               return var2_ref_byte__;
             }
             if (null == l.field_d) {
@@ -101,8 +101,8 @@ final class ByteArrayPoolSupport {
             d.field_s > 0) {
             fieldTemp$15 = d.field_s - 1;
             d.field_s = d.field_s - 1;
-            var2_ref_byte__Lifetime7 = lk.field_t[fieldTemp$15];
-            lk.field_t[d.field_s] = null;
+            var2_ref_byte__Lifetime7 = GrayscaleTintTextureOperation.field_t[fieldTemp$15];
+            GrayscaleTintTextureOperation.field_t[d.field_s] = null;
             return var2_ref_byte__Lifetime7;
           }
           if (null == l.field_d) {
@@ -150,8 +150,8 @@ final class ByteArrayPoolSupport {
           if (d.field_s > 0) {
             fieldTemp$5 = d.field_s - 1;
             d.field_s = d.field_s - 1;
-            var2_ref_byte__Lifetime2 = lk.field_t[fieldTemp$5];
-            lk.field_t[d.field_s] = null;
+            var2_ref_byte__Lifetime2 = GrayscaleTintTextureOperation.field_t[fieldTemp$5];
+            GrayscaleTintTextureOperation.field_t[d.field_s] = null;
             return var2_ref_byte__Lifetime2;
           }
           if (null == l.field_d) {
@@ -197,8 +197,8 @@ final class ByteArrayPoolSupport {
         if (d.field_s > 0) {
           fieldTemp$12 = d.field_s - 1;
           d.field_s = d.field_s - 1;
-          var2_ref_byte__Lifetime4 = lk.field_t[fieldTemp$12];
-          lk.field_t[d.field_s] = null;
+          var2_ref_byte__Lifetime4 = GrayscaleTintTextureOperation.field_t[fieldTemp$12];
+          GrayscaleTintTextureOperation.field_t[d.field_s] = null;
           return var2_ref_byte__Lifetime4;
         }
         if (null != l.field_d) {
@@ -227,8 +227,8 @@ final class ByteArrayPoolSupport {
           gi.field_c = param3;
           TextFieldValidator.field_g = param2;
           GrowableIntArray.field_a = param4;
-          eg.field_x = param5;
-          qg.field_A = param8;
+          CrossGradientTextureOperation.field_x = param5;
+          VoronoiTextureOperation.field_A = param8;
           LogoIntroResources.field_d = param6;
           nn.field_c = (Js5Transport) ((Object) new SocketJs5Transport());
           QuickChatPhraseCache.field_a = new DiskCacheWorker(param4);

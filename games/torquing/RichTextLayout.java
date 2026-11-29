@@ -34,7 +34,7 @@ final class RichTextLayout extends TextLayout {
           var7 = param2.stringWidth(param4);
           var8.field_b[param1] = -(var7 >> 1) + param0;
           var8.field_b[param4.length()] = (var7 >> 1) + param0;
-          rd.a(param2, param1 + 10580, 0, param4, var8);
+          RandomLineTextureOperation.a(param2, param1 + 10580, 0, param4, var8);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "cm.O(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -150,7 +150,7 @@ final class RichTextLayout extends TextLayout {
               } else {
                 stackIn_43_2 = this.computeJustificationStep(-127, param1.stringWidth(var13), var13, param4);
               }
-              rd.a(stackIn_42_0, stackIn_42_1, stackIn_43_2, var13, var14);
+              RandomLineTextureOperation.a(stackIn_42_0, stackIn_42_1, stackIn_43_2, var13, var14);
             }
             this.field_c[var12Lifetime1] = var14;
             var11 = var11 + param0;
@@ -238,7 +238,7 @@ final class RichTextLayout extends TextLayout {
 
     final static void a(byte param0, String param1) {
         try {
-          wb.a(param1, 390);
+          SlopeMagnitudeTextureOperation.a(param1, 390);
           MenuTransitionSupport.showWaitingDialog(ii.field_m, (byte) -79, false);
           if (param0 != -21) {
             field_k = (String) null;
@@ -274,7 +274,7 @@ final class RichTextLayout extends TextLayout {
           var9 = var8;
           var9.field_b[0] = param4 - param2.stringWidth(param3);
           var9.field_b[param3.length()] = param4;
-          rd.a(param2, param1 ^ -29070, 0, param3, var9);
+          RandomLineTextureOperation.a(param2, param1 ^ -29070, 0, param3, var9);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "cm.Q(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
@@ -304,7 +304,7 @@ final class RichTextLayout extends TextLayout {
           int var7 = -83 / ((param1 + 22) / 59);
           var8.field_b[0] = param4;
           var9.field_b[param0.length()] = param2.stringWidth(param0) + param4;
-          rd.a(param2, 10580, 0, param0, var9);
+          RandomLineTextureOperation.a(param2, 10580, 0, param0, var9);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "cm.N(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }

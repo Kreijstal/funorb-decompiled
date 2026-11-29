@@ -73,21 +73,21 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           SoftwareRasterizer.intersectClip(var9_int, 0, var10, param7 + var11);
           param0.drawAdditive(-1 + param4, param5 - 1, param6);
           param0.drawAdditive(param4 - 1, 1 + param5, param6);
-          SoftwareRasterizer.restoreClip(mo.field_w);
+          SoftwareRasterizer.restoreClip(HslAdjustTextureOperation.field_w);
           SoftwareRasterizer.intersectClip(1 + var9_int, 0, var10 + 1, var11 + param7);
           param0.drawAdditive(1 + param4, param5 - 1, param6);
           param0.drawAdditive(1 + param4, 1 + param5, param6);
-          SoftwareRasterizer.restoreClip(mo.field_w);
+          SoftwareRasterizer.restoreClip(HslAdjustTextureOperation.field_w);
           var9_intLifetime1 = -param8 + (param0.field_s + param0.field_v) - (-param4 + param3);
           var10Lifetime1 = param0.field_v + (param0.field_s + (param4 - param3) - param1);
           SoftwareRasterizer.intersectClip(var9_intLifetime1, var11 - param7, var10Lifetime1, 480);
           param0.drawAdditive(param4 - 1, -1 + param5, param6);
           param0.drawAdditive(param4 - 1, 1 + param5, param6);
-          SoftwareRasterizer.restoreClip(mo.field_w);
+          SoftwareRasterizer.restoreClip(HslAdjustTextureOperation.field_w);
           SoftwareRasterizer.intersectClip(var9_intLifetime1 + param2, var11 - param7, var10Lifetime1 + 1, 480);
           param0.drawAdditive(1 + param4, param5 - 1, param6);
           param0.drawAdditive(param4 + 1, 1 + param5, param6);
-          SoftwareRasterizer.restoreClip(mo.field_w);
+          SoftwareRasterizer.restoreClip(HslAdjustTextureOperation.field_w);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "eq.Q(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }

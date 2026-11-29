@@ -217,7 +217,7 @@ final class BufferedSocket implements Runnable {
         ra.field_e = VertexMesh.field_l.field_r;
         AlphaWidgetContainer.field_F.field_d = AlphaWidgetContainer.field_F.field_d - VertexMesh.field_l.field_r;
         AlphaWidgetContainer.field_F.field_c = AlphaWidgetContainer.field_F.field_c - VertexMesh.field_l.field_v;
-        hb.field_s = VertexMesh.field_l.field_v;
+        MandelbrotTextureOperation.field_s = VertexMesh.field_l.field_v;
         VertexMesh.field_l.field_r = 0;
         Sprite var4 = VertexMesh.field_l;
         Sprite var5 = var4;
@@ -225,8 +225,8 @@ final class BufferedSocket implements Runnable {
         VertexMesh.field_l.field_w = VertexMesh.field_l.field_s;
         ValidationStatusIcon.field_E = -200;
         var5.field_v = 0;
-        ra.field_c = (hb.field_s - ValidationStatusIcon.field_E) / 35;
-        kc.field_v = ResourceArchive.field_j.field_r + ResourceArchive.field_j.field_t / 2;
+        ra.field_c = (MandelbrotTextureOperation.field_s - ValidationStatusIcon.field_E) / 35;
+        ToneCurveTextureOperation.field_v = ResourceArchive.field_j.field_r + ResourceArchive.field_j.field_t / 2;
         if (param0 > -68) {
           return;
         }
@@ -249,19 +249,19 @@ final class BufferedSocket implements Runnable {
           if (param0 <= ScaledVectorShape.field_d.position) {
             return true;
           }
-          if (vk.field_E == null) {
+          if (CrossedWaveMaskTextureOperation.field_E == null) {
             return false;
           }
           try {
             if (param1 != 0) {
               BufferedSocket.c(-9);
             }
-            var2_int = vk.field_E.availableBytes(-85);
+            var2_int = CrossedWaveMaskTextureOperation.field_E.availableBytes(-85);
             if (var2_int > 0) {
               if (var2_int > param0 - ScaledVectorShape.field_d.position) {
                 var2_int = param0 - ScaledVectorShape.field_d.position;
               }
-              vk.field_E.readFully(var2_int, ScaledVectorShape.field_d.position, ScaledVectorShape.field_d.payload, (byte) -74);
+              CrossedWaveMaskTextureOperation.field_E.readFully(var2_int, ScaledVectorShape.field_d.position, ScaledVectorShape.field_d.payload, (byte) -74);
               RichTextWidget.field_C = km.correctedCurrentTimeMillis(~param1);
               ScaledVectorShape.field_d.position = ScaledVectorShape.field_d.position + var2_int;
               if (param0 > ScaledVectorShape.field_d.position) {
@@ -273,7 +273,7 @@ final class BufferedSocket implements Runnable {
             if (var2_int < 0) {
               TrackerModuleArchiveAccess.closeAccountSocket(true);
             } else {
-              if (lc.h((byte) -76) <= 30000L) {
+              if (TiledSpriteTextureOperation.h((byte) -76) <= 30000L) {
                 return false;
               }
               TrackerModuleArchiveAccess.closeAccountSocket(true);

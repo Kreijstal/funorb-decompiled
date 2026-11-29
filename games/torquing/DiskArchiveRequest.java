@@ -29,9 +29,9 @@ final class DiskArchiveRequest extends ArchiveRequest {
     final static void a(int param0, Sprite[] param1, Sprite[] param2, int param3) {
         Sprite[] var5 = null;
         try {
-          wp.field_v = param2;
+          StripePatternTextureOperation.field_v = param2;
           SocketConnector.field_a = param1;
-          wp.field_v[4] = null;
+          StripePatternTextureOperation.field_v[4] = null;
           var5 = SocketConnector.field_a;
           Sprite[] var4 = var5;
           var5[param3] = null;

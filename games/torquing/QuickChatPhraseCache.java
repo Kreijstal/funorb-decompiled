@@ -11,7 +11,7 @@ final class QuickChatPhraseCache {
     final static void initializeDialogHost(int param0) {
         ah.field_c = AudioService.a((byte) 35);
         DialogHostState.field_a = new ModalDialogHost();
-        ea.a(true, (byte) 126, true);
+        InvertTextureOperation.a(true, (byte) 126, true);
         if (param0 != 1) {
           QuickChatPhraseCache.initializeDialogHost(-55);
         }

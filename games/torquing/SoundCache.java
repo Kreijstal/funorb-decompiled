@@ -167,10 +167,10 @@ final class SoundCache {
             return stackIn_3_0;
           }
           if (var2_int > 255) {
-            stackIn_6_0 = wn.field_s;
+            stackIn_6_0 = HorizontalCoordinateTextureOperation.field_s;
             return stackIn_6_0;
           }
-          var3 = kc.a('.', param1, 0);
+          var3 = ToneCurveTextureOperation.a('.', param1, 0);
           if (2 > var3.length) {
             stackIn_9_0 = oj.field_l;
             return stackIn_9_0;
@@ -187,7 +187,7 @@ final class SoundCache {
               return stackIn_19_0;
             }
             var6 = var4[var5];
-            var7 = lc.validateEmailDomainLabel(false, var6);
+            var7 = TiledSpriteTextureOperation.validateEmailDomainLabel(false, var6);
             if (var7 == null) {
               var5++;
               continue;
@@ -364,7 +364,7 @@ final class SoundCache {
             var3 = (byte[]) null;
             SoundCache.createBinaryBitmapFont((byte) 17, (byte[]) null);
           }
-          go.b(0);
+          TileTextureOperation.b(0);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

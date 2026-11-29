@@ -22,7 +22,7 @@ final class AgeValidator extends TextFieldValidator {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.getValidationStatus(param0 ^ -19, param1) == so.field_u) {
+          if (this.getValidationStatus(param0 ^ -19, param1) == VerticalCoordinateTextureOperation.field_u) {
             stackIn_2_0 = oj.field_a;
             return stackIn_2_0;
           }
@@ -97,7 +97,7 @@ final class AgeValidator extends TextFieldValidator {
         try {
           var5 = (CharSequence) ((Object) param1);
           if (!ip.isDecimalInteger((byte) -31, var5)) {
-            stackIn_3_0 = so.field_u;
+            stackIn_3_0 = VerticalCoordinateTextureOperation.field_u;
             return stackIn_3_0;
           }
           if (param0 <= 62) {
@@ -105,13 +105,13 @@ final class AgeValidator extends TextFieldValidator {
             this.getValidationStatus(85, (String) null);
           }
           var6 = (CharSequence) ((Object) param1);
-          var3_int = kc.a((byte) 121, var6);
+          var3_int = ToneCurveTextureOperation.a((byte) 121, var6);
           if (var3_int > 0 &&
             130 >= var3_int) {
-            stackIn_12_0 = so.field_s;
+            stackIn_12_0 = VerticalCoordinateTextureOperation.field_s;
             return stackIn_12_0;
           }
-          stackIn_10_0 = so.field_u;
+          stackIn_10_0 = VerticalCoordinateTextureOperation.field_u;
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

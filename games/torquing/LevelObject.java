@@ -247,7 +247,7 @@ final class LevelObject extends LevelEntity {
                 stackIn_47_1 = 54;
                 stackIn_47_2 = null;
                 stackIn_47_3 = null;
-                stackIn_47_4 = wh.a(this.field_k * 1000, (byte) 21);
+                stackIn_47_4 = NormalMapTextureOperation.a(this.field_k * 1000, (byte) 21);
                 stackIn_47_5 = var7;
                 stackIn_47_6 = var8;
                 if (this.field_k >= 30) {
@@ -317,7 +317,7 @@ final class LevelObject extends LevelEntity {
                         }
                       } else {
                         param0.enableGyroBrake(-7045);
-                        param0.field_e.addFirst((byte) 54, new FloatingLevelText(ea.field_u, var7, var8, 3));
+                        param0.field_e.addFirst((byte) 54, new FloatingLevelText(InvertTextureOperation.field_u, var7, var8, 3));
                         DisplayNameSelectionPanel.playGameSound(param1 ^ 119, DisplayNameSelectionPanel.field_F[19]);
                         DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[10]);
                       }

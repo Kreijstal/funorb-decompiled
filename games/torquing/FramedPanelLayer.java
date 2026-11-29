@@ -13,9 +13,9 @@ final class FramedPanelLayer extends MenuLayer {
     final static void d(int param0) {
         if (param0 >= 37) {
           if (VertexMesh.field_m < 140) {
-            ea.b(-36, VertexMesh.field_m + 20);
+            InvertTextureOperation.b(-36, VertexMesh.field_m + 20);
           } else {
-            ea.b(-108, 160);
+            InvertTextureOperation.b(-108, 160);
           }
           return;
         }
@@ -76,28 +76,28 @@ final class FramedPanelLayer extends MenuLayer {
         var4 = param1 + this.field_h;
         var6 = 120 / ((25 - param0) / 44);
         var5 = this.field_c + param2;
-        if (wp.field_v[3] != null) {
-          stackIn_3_0 = wp.field_v[3].field_w;
+        if (StripePatternTextureOperation.field_v[3] != null) {
+          stackIn_3_0 = StripePatternTextureOperation.field_v[3].field_w;
         } else {
           stackIn_3_0 = 0;
         }
         var7 = stackIn_3_0;
-        if (null == wp.field_v[5]) {
+        if (null == StripePatternTextureOperation.field_v[5]) {
           stackIn_6_0 = 0;
         } else {
-          stackIn_6_0 = wp.field_v[5].field_w;
+          stackIn_6_0 = StripePatternTextureOperation.field_v[5].field_w;
         }
         var8 = stackIn_6_0;
-        if (null != wp.field_v[1]) {
-          stackIn_9_0 = wp.field_v[1].field_u;
+        if (null != StripePatternTextureOperation.field_v[1]) {
+          stackIn_9_0 = StripePatternTextureOperation.field_v[1].field_u;
         } else {
           stackIn_9_0 = 0;
         }
         var9 = stackIn_9_0;
-        if (wp.field_v[7] == null) {
+        if (StripePatternTextureOperation.field_v[7] == null) {
           stackIn_12_0 = 0;
         } else {
-          stackIn_12_0 = wp.field_v[7].field_u;
+          stackIn_12_0 = StripePatternTextureOperation.field_v[7].field_u;
         }
         var10 = stackIn_12_0;
         var11 = this.field_g + var4;
@@ -121,55 +121,55 @@ final class FramedPanelLayer extends MenuLayer {
         rh.a(var4, this.field_e, (byte) 71, var5, this.field_g, SocketConnector.field_a);
         SoftwareRasterizer.fillRectangle(var17, var19, var18 - var17, var20 - var19, ArchiveSourceManager.field_d);
         SoftwareRasterizer.saveClip(tj.field_m);
-        if (null != wp.field_v[0]) {
+        if (null != StripePatternTextureOperation.field_v[0]) {
           SoftwareRasterizer.intersectClip(var4, var5, var17, var19);
-          hm.a((byte) 101, var5, var4, wp.field_v[0]);
+          ColorGradientTextureOperation.a((byte) 101, var5, var4, StripePatternTextureOperation.field_v[0]);
           SoftwareRasterizer.restoreClip(tj.field_m);
         }
-        if (wp.field_v[2] != null) {
+        if (StripePatternTextureOperation.field_v[2] != null) {
           SoftwareRasterizer.intersectClip(var18, var5, var11, var19);
-          hm.a((byte) 60, var5, var14, wp.field_v[2]);
+          ColorGradientTextureOperation.a((byte) 60, var5, var14, StripePatternTextureOperation.field_v[2]);
           SoftwareRasterizer.restoreClip(tj.field_m);
         }
-        if (null != wp.field_v[6]) {
+        if (null != StripePatternTextureOperation.field_v[6]) {
           SoftwareRasterizer.intersectClip(var4, var20, var17, var12);
-          hm.a((byte) 95, var16, var4, wp.field_v[6]);
+          ColorGradientTextureOperation.a((byte) 95, var16, var4, StripePatternTextureOperation.field_v[6]);
           SoftwareRasterizer.restoreClip(tj.field_m);
         }
-        if (null != wp.field_v[8]) {
+        if (null != StripePatternTextureOperation.field_v[8]) {
           SoftwareRasterizer.intersectClip(var18, var20, var11, var12);
-          hm.a((byte) 58, var16, var14, wp.field_v[8]);
+          ColorGradientTextureOperation.a((byte) 58, var16, var14, StripePatternTextureOperation.field_v[8]);
           SoftwareRasterizer.restoreClip(tj.field_m);
         }
-        if (wp.field_v[1] != null &&
-          0 != wp.field_v[1].field_w) {
+        if (StripePatternTextureOperation.field_v[1] != null &&
+          0 != StripePatternTextureOperation.field_v[1].field_w) {
           SoftwareRasterizer.intersectClip(var17, var5, var18, var19);
-          for (var21 = var13; var21 < var14; var21 = var21 + wp.field_v[1].field_w) {
-            hm.a((byte) 66, var5, var21, wp.field_v[1]);
+          for (var21 = var13; var21 < var14; var21 = var21 + StripePatternTextureOperation.field_v[1].field_w) {
+            ColorGradientTextureOperation.a((byte) 66, var5, var21, StripePatternTextureOperation.field_v[1]);
           }
           SoftwareRasterizer.restoreClip(tj.field_m);
         }
-        if (null != wp.field_v[7] &&
-          wp.field_v[7].field_w != 0) {
+        if (null != StripePatternTextureOperation.field_v[7] &&
+          StripePatternTextureOperation.field_v[7].field_w != 0) {
           SoftwareRasterizer.intersectClip(var17, var20, var18, var12);
-          for (var21Lifetime1 = var13; var21Lifetime1 < var14; var21Lifetime1 = var21Lifetime1 + wp.field_v[7].field_w) {
-            hm.a((byte) 70, var16, var21Lifetime1, wp.field_v[7]);
+          for (var21Lifetime1 = var13; var21Lifetime1 < var14; var21Lifetime1 = var21Lifetime1 + StripePatternTextureOperation.field_v[7].field_w) {
+            ColorGradientTextureOperation.a((byte) 70, var16, var21Lifetime1, StripePatternTextureOperation.field_v[7]);
           }
           SoftwareRasterizer.restoreClip(tj.field_m);
         }
-        if (wp.field_v[3] != null &&
-          wp.field_v[3].field_u != 0) {
+        if (StripePatternTextureOperation.field_v[3] != null &&
+          StripePatternTextureOperation.field_v[3].field_u != 0) {
           SoftwareRasterizer.intersectClip(var4, var19, var17, var20);
-          for (var21Lifetime2 = var15; var21Lifetime2 < var16; var21Lifetime2 = var21Lifetime2 + wp.field_v[3].field_u) {
-            hm.a((byte) 63, var21Lifetime2, var4, wp.field_v[3]);
+          for (var21Lifetime2 = var15; var21Lifetime2 < var16; var21Lifetime2 = var21Lifetime2 + StripePatternTextureOperation.field_v[3].field_u) {
+            ColorGradientTextureOperation.a((byte) 63, var21Lifetime2, var4, StripePatternTextureOperation.field_v[3]);
           }
           SoftwareRasterizer.restoreClip(tj.field_m);
         }
-        if (wp.field_v[5] != null &&
-          wp.field_v[5].field_u != 0) {
+        if (StripePatternTextureOperation.field_v[5] != null &&
+          StripePatternTextureOperation.field_v[5].field_u != 0) {
           SoftwareRasterizer.intersectClip(var18, var19, var11, var20);
-          for (var21Lifetime3 = var15; var21Lifetime3 < var16; var21Lifetime3 = var21Lifetime3 + wp.field_v[5].field_u) {
-            hm.a((byte) 88, var21Lifetime3, var14, wp.field_v[5]);
+          for (var21Lifetime3 = var15; var21Lifetime3 < var16; var21Lifetime3 = var21Lifetime3 + StripePatternTextureOperation.field_v[5].field_u) {
+            ColorGradientTextureOperation.a((byte) 88, var21Lifetime3, var14, StripePatternTextureOperation.field_v[5]);
           }
           SoftwareRasterizer.restoreClip(tj.field_m);
         }

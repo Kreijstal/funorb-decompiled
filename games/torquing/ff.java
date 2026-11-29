@@ -58,7 +58,7 @@ final class ff {
                 continue;
               }
               var5++;
-              var8 = kc.a((byte) -94, (CharSequence) ((Object) var7_ref_String));
+              var8 = ToneCurveTextureOperation.a((byte) -94, (CharSequence) ((Object) var7_ref_String));
               var4 = var4 + (-var5 + var6_int + args[var8].length());
               continue;
             }
@@ -91,7 +91,7 @@ final class ff {
               continue;
             }
             var5Lifetime1++;
-            var10 = kc.a((byte) -67, (CharSequence) ((Object) var9));
+            var10 = ToneCurveTextureOperation.a((byte) -67, (CharSequence) ((Object) var9));
             discarded$1 = var6.append(param2.substring(var7, var8Lifetime1));
             discarded$2 = var6.append(args[var10]);
             var7 = var5Lifetime1;

@@ -130,7 +130,7 @@ final class hg {
           }
           var2Lifetime2 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -25, "benefits_30levels");
           if (null != var2Lifetime2) {
-            hm.field_t = SecondaryNodeDeque.a(var2Lifetime2, false);
+            ColorGradientTextureOperation.field_t = SecondaryNodeDeque.a(var2Lifetime2, false);
           }
           var2Lifetime3 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 110, "benefits_newtwists");
           if (var2Lifetime3 != null) {
@@ -142,7 +142,7 @@ final class hg {
           }
           var2Lifetime5 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -59, "gyro");
           if (var2Lifetime5 != null) {
-            ea.field_u = SecondaryNodeDeque.a(var2Lifetime5, false);
+            InvertTextureOperation.field_u = SecondaryNodeDeque.a(var2Lifetime5, false);
           }
           var2Lifetime6 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 112, "shield");
           if (null != var2Lifetime6) {
@@ -158,7 +158,7 @@ final class hg {
           }
           var2Lifetime9 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -51, "space_x_unknown");
           if (null != var2Lifetime9) {
-            nl.field_u = SecondaryNodeDeque.a(var2Lifetime9, false);
+            DirectionalLightingTextureOperation.field_u = SecondaryNodeDeque.a(var2Lifetime9, false);
           }
           var2Lifetime10 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -98, "yourscore");
           if (null != var2Lifetime10) {
@@ -435,7 +435,7 @@ final class hg {
           }
           var2Lifetime78 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 107, "graphics_low");
           if (null != var2Lifetime78) {
-            ro.field_t = SecondaryNodeDeque.a(var2Lifetime78, false);
+            SpriteSampleTextureOperation.field_t = SecondaryNodeDeque.a(var2Lifetime78, false);
           }
           var2Lifetime79 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -87, "graphics_medium");
           if (var2Lifetime79 != null) {
@@ -459,7 +459,7 @@ final class hg {
           }
           var2Lifetime84 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -67, "nursery_slopes");
           if (var2Lifetime84 != null) {
-            vk.field_x = SecondaryNodeDeque.a(var2Lifetime84, false);
+            CrossedWaveMaskTextureOperation.field_x = SecondaryNodeDeque.a(var2Lifetime84, false);
           }
           var2Lifetime85 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 122, "squared_away");
           if (null != var2Lifetime85) {
@@ -467,7 +467,7 @@ final class hg {
           }
           var2Lifetime86 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 117, "next_steps");
           if (null != var2Lifetime86) {
-            mi.field_u = SecondaryNodeDeque.a(var2Lifetime86, false);
+            PolarDisplacementTextureOperation.field_u = SecondaryNodeDeque.a(var2Lifetime86, false);
           }
           var2Lifetime87 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 121, "straight_and_narrow");
           if (null != var2Lifetime87) {

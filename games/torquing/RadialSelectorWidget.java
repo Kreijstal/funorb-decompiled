@@ -162,7 +162,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         try {
           var9 = new HighscoreSubmission(param3, param8, param2, param4, param6, param1, param7);
-          so.field_t.addFirst((byte) 54, var9);
+          VerticalCoordinateTextureOperation.field_t.addFirst((byte) 54, var9);
           EmailValidationError.sendHighscoreSubmission(var9, 1, param5);
           if (param0) {
             stackIn_4_0 = var9;
@@ -215,7 +215,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           do {
             var4 = param2.nextInt();
           } while (var4 >= var3_int);
-          stackIn_12_0 = b.e(param0, var4, -25034);
+          stackIn_12_0 = HashNoiseTextureOperation.e(param0, var4, -25034);
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

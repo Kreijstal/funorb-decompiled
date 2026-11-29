@@ -17,14 +17,14 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.field_p.getValidationStatus(127, param1) == so.field_u) {
+          if (this.field_p.getValidationStatus(127, param1) == VerticalCoordinateTextureOperation.field_u) {
             stackIn_2_0 = this.field_p.getValidationMessage((byte) -121, param1);
             return stackIn_2_0;
           }
           if (param0 != -121) {
             ConfirmedEmailAvailabilityValidator.clearStaticReferences((byte) 37);
           }
-          if (this.getValidationStatus(114, param1) != so.field_u) {
+          if (this.getValidationStatus(114, param1) != VerticalCoordinateTextureOperation.field_u) {
             return ScaledCubicCurve.field_h;
           }
           stackIn_8_0 = MouseInputHandler.field_c;
@@ -57,8 +57,8 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (param0 <= 62) {
             this.field_o = true;
           }
-          if (this.field_p.getValidationStatus(110, param1) == so.field_u) {
-            stackIn_4_0 = so.field_u;
+          if (this.field_p.getValidationStatus(110, param1) == VerticalCoordinateTextureOperation.field_u) {
+            stackIn_4_0 = VerticalCoordinateTextureOperation.field_u;
             return stackIn_4_0;
           }
           if (!param1.equals(this.field_m)) {
@@ -71,9 +71,9 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             this.field_o = var3.isAvailable(484);
           }
           if (!this.field_o) {
-            stackIn_14_0 = so.field_u;
+            stackIn_14_0 = VerticalCoordinateTextureOperation.field_u;
           } else {
-            stackIn_14_0 = so.field_s;
+            stackIn_14_0 = VerticalCoordinateTextureOperation.field_s;
           }
           return stackIn_14_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -39,7 +39,7 @@ abstract class ua {
             }
             var2 = 1;
           }
-          DottedFocusRenderer.field_g.updatePointerSelection(true, qd.a(16452, n.field_t, k.field_e), qd.a(16452, wh.field_s, re.field_c));
+          DottedFocusRenderer.field_g.updatePointerSelection(true, qd.a(16452, n.field_t, k.field_e), qd.a(16452, NormalMapTextureOperation.field_s, re.field_c));
           if (DottedFocusRenderer.field_g.isClickOrConfirmRequested((byte) -60)) {
             var1_int = 1;
           }
@@ -48,18 +48,18 @@ abstract class ua {
             0 <= DottedFocusRenderer.field_g.field_g) {
             var3 = IndexedSpriteLayer.field_e[DottedFocusRenderer.field_g.field_g];
             if (var3 == 2) {
-              qo.g((byte) -68);
+              ClampTextureOperation.g((byte) -68);
             } else if (var3 == 5) {
-              qo.g((byte) -68);
+              ClampTextureOperation.g((byte) -68);
             }
           } else {
             if (var2 != 0 &&
-              go.field_x != 2) {
-              qo.g((byte) -68);
+              TileTextureOperation.field_x != 2) {
+              ClampTextureOperation.g((byte) -68);
             }
           }
           if (0 == var3 &&
-            go.field_x == 2) {
+            TileTextureOperation.field_x == 2) {
             var4 = km.correctedCurrentTimeMillis(-1) - DialogHostState.field_c;
             var6 = (int)((10999L - var4) / 1000L);
             if (var6 <= 0) {

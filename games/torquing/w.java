@@ -236,11 +236,11 @@ class w extends to {
 
     final static void c(byte param0) {
         int var1 = MenuScreenState.getMenuContentWidth(-14225);
-        int var2 = b.g((byte) 124);
+        int var2 = HashNoiseTextureOperation.g((byte) 124);
         if (param0 < 14) {
           w.clearStaticReferences(-77);
         }
-        QuickChatPhrase.field_x.a(WidgetVisualStyle.field_a - AccountServiceResult.field_h, var2 + (wp.field_y << 1), (AccountServiceResult.field_h << 1) + var1, (byte) 79, a.field_d - wp.field_y);
+        QuickChatPhrase.field_x.a(WidgetVisualStyle.field_a - AccountServiceResult.field_h, var2 + (StripePatternTextureOperation.field_y << 1), (AccountServiceResult.field_h << 1) + var1, (byte) 79, a.field_d - StripePatternTextureOperation.field_y);
         jn.b((byte) 122);
     }
 

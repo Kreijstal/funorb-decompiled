@@ -54,99 +54,99 @@ final class ColorCacheRow extends IntrusiveNode {
         var9 = Torquing.field_u;
         try {
           FullscreenStatusDialog.field_R = true;
-          go.field_x = param0;
-          if (go.field_x == 0) {
+          TileTextureOperation.field_x = param0;
+          if (TileTextureOperation.field_x == 0) {
             var3_int = rf.a(dd.field_e, ArchiveSourceManager.field_e, field_j, 87, DefaultTextWidgetRenderer.field_i);
             var4 = var3_int + 3;
             ProgressMessageDialog.field_Z = new int[var4];
-            wh.field_z = new String[var4];
+            NormalMapTextureOperation.field_z = new String[var4];
             for (var5 = 0; var4 > var5; var5++) {
               ProgressMessageDialog.field_Z[var5] = -1;
             }
             IndexedSpriteLayer.field_e = new int[2];
             for (var5 = 0; var3_int > var5; var5++) {
-              wh.field_z[var5] = dd.field_e[var5];
+              NormalMapTextureOperation.field_z[var5] = dd.field_e[var5];
             }
-            wh.field_z[-3 + var4] = "";
-            wh.field_z[-2 + var4] = ol.field_b;
+            NormalMapTextureOperation.field_z[-3 + var4] = "";
+            NormalMapTextureOperation.field_z[-2 + var4] = ol.field_b;
             ProgressMessageDialog.field_Z[var4 - 2] = 0;
             IndexedSpriteLayer.field_e[0] = 4;
-            wh.field_z[var4 - 1] = qd.field_i;
+            NormalMapTextureOperation.field_z[var4 - 1] = qd.field_i;
             ProgressMessageDialog.field_Z[-1 + var4] = 1;
             IndexedSpriteLayer.field_e[1] = 5;
-          } else if (go.field_x == 1) {
+          } else if (TileTextureOperation.field_x == 1) {
             var3_int = rf.a(dd.field_e, ArchiveSourceManager.field_e, field_j, 74, DefaultTextWidgetRenderer.field_i);
             var4 = var3_int + 2;
             ProgressMessageDialog.field_Z = new int[var4];
-            wh.field_z = new String[var4];
+            NormalMapTextureOperation.field_z = new String[var4];
             for (var5 = 0; var4 > var5; var5++) {
               ProgressMessageDialog.field_Z[var5] = -1;
             }
             IndexedSpriteLayer.field_e = new int[1];
             for (var5 = 0; var5 < var3_int; var5++) {
-              wh.field_z[var5] = dd.field_e[var5];
+              NormalMapTextureOperation.field_z[var5] = dd.field_e[var5];
             }
-            wh.field_z[-2 + var4] = "";
-            wh.field_z[var4 - 1] = qd.field_i;
+            NormalMapTextureOperation.field_z[-2 + var4] = "";
+            NormalMapTextureOperation.field_z[var4 - 1] = qd.field_i;
             ProgressMessageDialog.field_Z[var4 - 1] = 0;
             IndexedSpriteLayer.field_e[0] = 5;
-          } else if (go.field_x != 2) {
-            if (go.field_x == 3) {
+          } else if (TileTextureOperation.field_x != 2) {
+            if (TileTextureOperation.field_x == 3) {
               if (!ArchiveRequest.field_u.privilegedTasksEnabled) {
                 var3_int = rf.a(dd.field_e, ArchiveSourceManager.field_e, field_j, 115, ScaledLine.field_h);
               } else {
                 var3_int = rf.a(dd.field_e, ArchiveSourceManager.field_e, field_j, 84, hj.field_a);
               }
               var4 = 2 + var3_int;
-              wh.field_z = new String[var4];
+              NormalMapTextureOperation.field_z = new String[var4];
               ProgressMessageDialog.field_Z = new int[var4];
               for (var5 = 0; var4 > var5; var5++) {
                 ProgressMessageDialog.field_Z[var5] = -1;
               }
               IndexedSpriteLayer.field_e = new int[1];
               for (var5 = 0; var3_int > var5; var5++) {
-                wh.field_z[var5] = dd.field_e[var5];
+                NormalMapTextureOperation.field_z[var5] = dd.field_e[var5];
               }
-              wh.field_z[var4 - 2] = "";
-              wh.field_z[-1 + var4] = qd.field_i;
+              NormalMapTextureOperation.field_z[var4 - 2] = "";
+              NormalMapTextureOperation.field_z[-1 + var4] = qd.field_i;
               ProgressMessageDialog.field_Z[-1 + var4] = 0;
               IndexedSpriteLayer.field_e[0] = 5;
-            } else if (go.field_x == 4) {
+            } else if (TileTextureOperation.field_x == 4) {
               var3_int = rf.a(dd.field_e, ArchiveSourceManager.field_e, field_j, 75, AlternateUsernameLoginCredentials.field_j);
               var4 = 2 + var3_int;
               ProgressMessageDialog.field_Z = new int[var4];
-              wh.field_z = new String[var4];
+              NormalMapTextureOperation.field_z = new String[var4];
               for (var5 = 0; var5 < var4; var5++) {
                 ProgressMessageDialog.field_Z[var5] = -1;
               }
               IndexedSpriteLayer.field_e = new int[1];
               for (var5 = 0; var3_int > var5; var5++) {
-                wh.field_z[var5] = dd.field_e[var5];
+                NormalMapTextureOperation.field_z[var5] = dd.field_e[var5];
               }
-              wh.field_z[var4 - 2] = "";
-              wh.field_z[-1 + var4] = qd.field_i;
+              NormalMapTextureOperation.field_z[var4 - 2] = "";
+              NormalMapTextureOperation.field_z[-1 + var4] = qd.field_i;
               ProgressMessageDialog.field_Z[var4 - 1] = 0;
               IndexedSpriteLayer.field_e[0] = 5;
             } else {
-              if (go.field_x != 5) {
+              if (TileTextureOperation.field_x != 5) {
                 throw new IllegalArgumentException();
               }
               var3_int = rf.a(dd.field_e, ArchiveSourceManager.field_e, field_j, 74, AccountServiceResult.field_c);
               var4 = var3_int + 3;
               ProgressMessageDialog.field_Z = new int[var4];
-              wh.field_z = new String[var4];
+              NormalMapTextureOperation.field_z = new String[var4];
               for (var5 = 0; var4 > var5; var5++) {
                 ProgressMessageDialog.field_Z[var5] = -1;
               }
               IndexedSpriteLayer.field_e = new int[2];
               for (var5 = 0; var3_int > var5; var5++) {
-                wh.field_z[var5] = dd.field_e[var5];
+                NormalMapTextureOperation.field_z[var5] = dd.field_e[var5];
               }
-              wh.field_z[var4 - 3] = "";
-              wh.field_z[-2 + var4] = ShadowMaskContribution.field_l;
+              NormalMapTextureOperation.field_z[var4 - 3] = "";
+              NormalMapTextureOperation.field_z[-2 + var4] = ShadowMaskContribution.field_l;
               ProgressMessageDialog.field_Z[-2 + var4] = 0;
               IndexedSpriteLayer.field_e[0] = 3;
-              wh.field_z[var4 - 1] = qd.field_i;
+              NormalMapTextureOperation.field_z[var4 - 1] = qd.field_i;
               ProgressMessageDialog.field_Z[-1 + var4] = 1;
               IndexedSpriteLayer.field_e[1] = 5;
             }
@@ -197,23 +197,23 @@ final class ColorCacheRow extends IntrusiveNode {
             var6 = stackIn_33_0;
             var7 = var5 + (7 + var6);
             ProgressMessageDialog.field_Z = new int[var7];
-            wh.field_z = new String[var7];
+            NormalMapTextureOperation.field_z = new String[var7];
             for (var8 = 0; var8 < var7; var8++) {
               ProgressMessageDialog.field_Z[var8] = -1;
             }
             IndexedSpriteLayer.field_e = new int[2];
-            wh.field_z[1] = EmailFormatValidator.field_m;
-            wh.field_z[0] = IntHashTable.field_b;
+            NormalMapTextureOperation.field_z[1] = EmailFormatValidator.field_m;
+            NormalMapTextureOperation.field_z[0] = IntHashTable.field_b;
             ProgressMessageDialog.field_Z[1] = 0;
             IndexedSpriteLayer.field_e[1] = 2;
             IndexedSpriteLayer.field_e[0] = 5;
-            wh.field_z[5] = "";
-            wh.field_z[2] = IsaacCipher.field_f;
+            NormalMapTextureOperation.field_z[5] = "";
+            NormalMapTextureOperation.field_z[2] = IsaacCipher.field_f;
             ProgressMessageDialog.field_Z[3] = 1;
-            wh.field_z[3] = DialogMessagePane.field_E;
-            wh.field_z[4] = ValidatedTextField.field_Q;
+            NormalMapTextureOperation.field_z[3] = DialogMessagePane.field_E;
+            NormalMapTextureOperation.field_z[4] = ValidatedTextField.field_Q;
             for (var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {
-              stackIn_40_0 = wh.field_z;
+              stackIn_40_0 = NormalMapTextureOperation.field_z;
               stackIn_40_1 = 6 + var8Lifetime2;
               if (-var5 + (var8Lifetime2 + qh.field_b.length) >= 0) {
                 stackIn_41_2 = qh.field_b[-var5 + (qh.field_b.length + var8Lifetime2)];
@@ -222,10 +222,10 @@ final class ColorCacheRow extends IntrusiveNode {
               }
               stackIn_40_0[stackIn_40_1] = stackIn_41_2;
             }
-            wh.field_z[6 + var5] = null;
+            NormalMapTextureOperation.field_z[6 + var5] = null;
             ProgressMessageDialog.field_Z[var5 + 6] = -2;
             for (var8Lifetime3 = 0; var6 > var8Lifetime3; var8Lifetime3++) {
-              stackIn_46_0 = wh.field_z;
+              stackIn_46_0 = NormalMapTextureOperation.field_z;
               stackIn_46_1 = 7 + var5 + var8Lifetime3;
               if (var8Lifetime3 < ArchiveSource.field_a.length) {
                 stackIn_47_2 = ArchiveSource.field_a[var8Lifetime3];
@@ -238,9 +238,9 @@ final class ColorCacheRow extends IntrusiveNode {
           }
           DottedFocusRenderer.field_g.field_i = IndexedSpriteLayer.field_e.length;
           var3_intLifetime1 = 0;
-          for (var4Lifetime1 = 0; wh.field_z.length > var4Lifetime1; var4Lifetime1++) {
+          for (var4Lifetime1 = 0; NormalMapTextureOperation.field_z.length > var4Lifetime1; var4Lifetime1++) {
             stackIn_89_0 = !(0 > ProgressMessageDialog.field_Z[var4Lifetime1]);
-            var5Lifetime1 = MenuScreen.measureMenuText(stackIn_89_0, -125, wh.field_z[var4Lifetime1]);
+            var5Lifetime1 = MenuScreen.measureMenuText(stackIn_89_0, -125, NormalMapTextureOperation.field_z[var4Lifetime1]);
             if (var3_intLifetime1 < var5Lifetime1) {
               var3_intLifetime1 = var5Lifetime1;
             }
@@ -248,7 +248,7 @@ final class ColorCacheRow extends IntrusiveNode {
           if (param2 >= -31) {
             ColorCacheRow.encodeCp1252Character(true, '+');
           }
-          if (2 == go.field_x) {
+          if (2 == TileTextureOperation.field_x) {
             var10 = ArchiveIndex.field_k;
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var10.length > var5Lifetime2; var5Lifetime2++) {
@@ -267,10 +267,10 @@ final class ColorCacheRow extends IntrusiveNode {
               }
             }
           }
-          bh.field_b = vk.field_A + var3_intLifetime1 - (var3_intLifetime1 >> 1);
-          WidgetVisualStyle.field_a = -(var3_intLifetime1 >> 1) + vk.field_A;
+          bh.field_b = CrossedWaveMaskTextureOperation.field_A + var3_intLifetime1 - (var3_intLifetime1 >> 1);
+          WidgetVisualStyle.field_a = -(var3_intLifetime1 >> 1) + CrossedWaveMaskTextureOperation.field_A;
           ii.field_k = (WidgetContainer.field_z + ModalDialogHost.field_D << 1) * DottedFocusRenderer.field_g.field_i;
-          for (var4Lifetime2 = 0; wh.field_z.length > var4Lifetime2; var4Lifetime2++) {
+          for (var4Lifetime2 = 0; NormalMapTextureOperation.field_z.length > var4Lifetime2; var4Lifetime2++) {
             stackIn_116_0 = ii.field_k;
             if (0 <= ProgressMessageDialog.field_Z[var4Lifetime2]) {
               stackIn_117_1 = TextLineMetrics.field_d;
@@ -280,17 +280,17 @@ final class ColorCacheRow extends IntrusiveNode {
             ii.field_k = stackIn_116_0 + stackIn_117_1;
           }
           a.field_d = jo.field_b - (ii.field_k >> 1);
-          DottedFocusRenderer.field_e = new int[wh.field_z.length][];
+          DottedFocusRenderer.field_e = new int[NormalMapTextureOperation.field_z.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = a.field_d;
-          while (wh.field_z.length > var4Lifetime3) {
+          while (NormalMapTextureOperation.field_z.length > var4Lifetime3) {
             var6Lifetime1 = ProgressMessageDialog.field_Z[var4Lifetime3];
             if (var6Lifetime1 < 0) {
               var5Lifetime3 = var5Lifetime3 + EmailValidationError.field_e;
             } else {
-              var7Lifetime2 = MenuScreen.measureMenuText(true, -119, wh.field_z[var4Lifetime3]);
+              var7Lifetime2 = MenuScreen.measureMenuText(true, -119, NormalMapTextureOperation.field_z[var4Lifetime3]);
               var5Lifetime3 = var5Lifetime3 + WidgetContainer.field_z;
-              var8Lifetime1 = vk.field_A - (var7Lifetime2 >> 1);
+              var8Lifetime1 = CrossedWaveMaskTextureOperation.field_A - (var7Lifetime2 >> 1);
               DottedFocusRenderer.field_e[var4Lifetime3] = new int[4];
               DottedFocusRenderer.field_e[var4Lifetime3][0] = -aq.field_b + var8Lifetime1;
               DottedFocusRenderer.field_e[var4Lifetime3][1] = var5Lifetime3;
@@ -300,7 +300,7 @@ final class ColorCacheRow extends IntrusiveNode {
             }
             var4Lifetime3++;
           }
-          if (go.field_x != 2) {
+          if (TileTextureOperation.field_x != 2) {
             DottedFocusRenderer.field_g.initializeSelection(qd.a(16452, n.field_t, k.field_e), (byte) 52, param1, 0);
           } else {
             DottedFocusRenderer.field_g.initializeSelection(-1, (byte) 123, param1, -1);
@@ -420,7 +420,7 @@ final class ColorCacheRow extends IntrusiveNode {
             return stackIn_6_0;
           }
           if (var2_int > 64) {
-            stackIn_10_0 = wn.field_s;
+            stackIn_10_0 = HorizontalCoordinateTextureOperation.field_s;
             return stackIn_10_0;
           }
           if (param0.charAt(0) == 34) {
@@ -538,7 +538,7 @@ final class ColorCacheRow extends IntrusiveNode {
           String var2 = (String) null;
           ColorCacheRow.validateEmailLocalPart((String) null, (byte) 100);
         }
-        od.b(128, 4);
+        TextureSampleOperation.b(128, 4);
     }
 
     final static String formatCookieExpiryDate(long param0, int param1) {

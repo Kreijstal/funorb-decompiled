@@ -19,7 +19,7 @@ abstract class TextLayout {
             IsaacCipher.field_m.closeDialog(true);
           }
           TextureMetadata.field_k = new LoginPanel(param2, param0, false, true, true);
-          hb.field_x.replaceContent(TextureMetadata.field_k, param1 + 32115);
+          MandelbrotTextureOperation.field_x.replaceContent(TextureMetadata.field_k, param1 + 32115);
           if (param1 != -32082) {
             TextLayout.clearStaticReferences((byte) 16);
           }

@@ -119,8 +119,8 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         try {
           var15 = param3.getIdentifierText((byte) -38);
           var8 = param0.getIdentifierText((byte) -107);
-          if (null == vk.field_E &&
-            !mo.a(269, false)) {
+          if (null == CrossedWaveMaskTextureOperation.field_E &&
+            !HslAdjustTextureOperation.a(269, false)) {
             stackIn_5_0 = -1;
             return stackIn_5_0;
           }
@@ -190,11 +190,11 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             if (100 <= var9Lifetime1 &&
               var9Lifetime1 <= 105) {
               Model.field_n = new String[var9Lifetime1 - 100];
-              ef.field_a = pl.field_s;
+              ef.field_a = ColorToGrayscaleTextureOperation.field_s;
             } else {
               if (248 == var9Lifetime1) {
                 ae.setAppletStartupMarker(ip.getCurrentApplet(9), (byte) 25);
-                pl.field_u = od.field_u;
+                ColorToGrayscaleTextureOperation.field_u = TextureSampleOperation.field_u;
                 TrackerModuleArchiveAccess.closeAccountSocket(true);
                 TrackerModule.field_J = false;
                 stackIn_36_0 = var9Lifetime1;
@@ -211,7 +211,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               }
             }
           }
-          if (pl.field_s == ef.field_a) {
+          if (ColorToGrayscaleTextureOperation.field_s == ef.field_a) {
             var9Lifetime2 = 2;
             if (BufferedSocket.a(var9Lifetime2, 0)) {
               var10Lifetime1 = ScaledVectorShape.field_d.readUnsignedShort(7088);
@@ -231,7 +231,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           if (ef.field_a == ah.field_b &&
             ah.a(param2 + 25980)) {
             if (fa.field_e != 255) {
-              pl.field_u = ScaledVectorShape.field_d.readString((byte) 124);
+              ColorToGrayscaleTextureOperation.field_u = ScaledVectorShape.field_d.readString((byte) 124);
             } else {
               var9_ref_String = ScaledVectorShape.field_d.readNullableString(19);
               if (var9_ref_String != null) {
@@ -243,19 +243,19 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             stackIn_57_0 = fa.field_e;
             return stackIn_57_0;
           }
-          if (vk.field_E == null) {
+          if (CrossedWaveMaskTextureOperation.field_E == null) {
             if (TrackerModule.field_J) {
-              if (lc.h((byte) -76) > 30000L) {
-                pl.field_u = IntrusiveNodeHashTable.field_h;
+              if (TiledSpriteTextureOperation.h((byte) -76) > 30000L) {
+                ColorToGrayscaleTextureOperation.field_u = IntrusiveNodeHashTable.field_h;
               } else {
-                pl.field_u = GrowableIntArray.field_e;
+                ColorToGrayscaleTextureOperation.field_u = GrowableIntArray.field_e;
               }
               TrackerModule.field_J = false;
               stackIn_65_0 = 249;
               return stackIn_65_0;
             }
-            var9Lifetime3 = ea.field_t;
-            ea.field_t = DisplayMode.field_a;
+            var9Lifetime3 = InvertTextureOperation.field_t;
+            InvertTextureOperation.field_t = DisplayMode.field_a;
             TrackerModule.field_J = true;
             DisplayMode.field_a = var9Lifetime3;
           }

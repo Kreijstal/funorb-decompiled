@@ -138,7 +138,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
             if (-1 == var7) {
               this.field_C.closeDialog(true);
             } else {
-              od.b(128, this.field_H[var6_int]);
+              TextureSampleOperation.b(128, this.field_H[var6_int]);
             }
             break;
           }

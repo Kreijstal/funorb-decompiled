@@ -56,12 +56,12 @@ final class qd {
           if (param0 != 16452) {
             field_g = 47;
           }
-          while (var3_int < wh.field_z.length) {
+          while (var3_int < NormalMapTextureOperation.field_z.length) {
             var5 = ProgressMessageDialog.field_Z[var3_int];
             if (var5 >= 0) {
-              var6 = MenuScreen.measureMenuText(true, -90, wh.field_z[var3_int]);
+              var6 = MenuScreen.measureMenuText(true, -90, NormalMapTextureOperation.field_z[var3_int]);
               var4 = var4 + WidgetContainer.field_z;
-              var7 = -(var6 >> 1) + vk.field_A;
+              var7 = -(var6 >> 1) + CrossedWaveMaskTextureOperation.field_A;
               if (l.a((ModalDialogHost.field_D << 1) + TextLineMetrics.field_d, param2, param0 + 6821, param1, (aq.field_b << 1) + var6, var7 - aq.field_b, var4)) {
                 stackIn_9_0 = var5;
                 return stackIn_9_0;

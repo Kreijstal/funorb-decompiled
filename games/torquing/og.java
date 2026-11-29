@@ -11,7 +11,7 @@ final class og extends IntrusiveNode {
         try {
           param0.removeKeyListener(FrameTimer.field_b);
           param0.removeFocusListener(FrameTimer.field_b);
-          hb.field_y = param1;
+          MandelbrotTextureOperation.field_y = param1;
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "og.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -48,9 +48,9 @@ final class og extends IntrusiveNode {
             field_m = (String) null;
           }
           var4 = null;
-          if (rd.field_t != null &&
-            !rd.field_t.equals(param1.getParameter("settings"))) {
-            var3 = rd.field_t;
+          if (RandomLineTextureOperation.field_t != null &&
+            !RandomLineTextureOperation.field_t.equals(param1.getParameter("settings"))) {
+            var3 = RandomLineTextureOperation.field_t;
             var4 = var3;
             var4 = var3;
           }

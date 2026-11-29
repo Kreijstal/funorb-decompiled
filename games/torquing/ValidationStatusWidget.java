@@ -81,12 +81,12 @@ final class ValidationStatusWidget extends RichTextWidget {
             var10 = var37.getTextOriginY((UiWidget) (this), param2, -101) + (var37.getTextLayout((byte) 116, (UiWidget) (this)).getLayoutHeight(false) >> 1);
             if (var6 != IntrusiveNode.field_a &&
               var6 != IsaacCipher.field_h) {
-              if (var6 == so.field_u) {
+              if (var6 == VerticalCoordinateTextureOperation.field_u) {
                 var33 = AlternateUsernameLoginCredentials.field_h[2];
                 var33.drawAdditive(var9, -(var33.field_t >> 1) + var10, 256);
                 return;
               }
-              if (var6 != so.field_s) {
+              if (var6 != VerticalCoordinateTextureOperation.field_s) {
                 return;
               }
               var32 = AlternateUsernameLoginCredentials.field_h[1];
@@ -129,12 +129,12 @@ final class ValidationStatusWidget extends RichTextWidget {
           var10Lifetime2 = var36.getTextOriginY((UiWidget) (this), param2, -101) + (var36.getTextLayout((byte) 116, (UiWidget) (this)).getLayoutHeight(false) >> 1);
           if (var6 != IntrusiveNode.field_a &&
             var6 != IsaacCipher.field_h) {
-            if (var6 == so.field_u) {
+            if (var6 == VerticalCoordinateTextureOperation.field_u) {
               var28 = AlternateUsernameLoginCredentials.field_h[2];
               var28.drawAdditive(var9Lifetime2, -(var28.field_t >> 1) + var10Lifetime2, 256);
               return;
             }
-            if (var6 != so.field_s) {
+            if (var6 != VerticalCoordinateTextureOperation.field_s) {
               return;
             }
             var27 = AlternateUsernameLoginCredentials.field_h[1];
@@ -167,7 +167,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           this.field_G.drawAdditive(var9Lifetime2 - (var29.field_w >> 1), var10Lifetime2 - var29.field_u, 256);
           return;
         }
-        var18 = rg.field_C;
+        var18 = RandomBlockTextureOperation.field_C;
         if (!var18.equals(this.text)) {
           this.text = var18;
           this.rebuildHotspotBounds((byte) -36);
@@ -179,11 +179,11 @@ final class ValidationStatusWidget extends RichTextWidget {
         var10Lifetime1 = var35.getTextOriginY((UiWidget) (this), param2, -101) + (var35.getTextLayout((byte) 116, (UiWidget) (this)).getLayoutHeight(false) >> 1);
         if (var6Lifetime1 != IntrusiveNode.field_a &&
           var6Lifetime1 != IsaacCipher.field_h) {
-          if (var6Lifetime1 == so.field_u) {
+          if (var6Lifetime1 == VerticalCoordinateTextureOperation.field_u) {
             var21 = AlternateUsernameLoginCredentials.field_h[2];
             var21.drawAdditive(var9Lifetime1, -(var21.field_t >> 1) + var10Lifetime1, 256);
           } else {
-            if (var6Lifetime1 != so.field_s) {
+            if (var6Lifetime1 != VerticalCoordinateTextureOperation.field_s) {
               return;
             }
             var20 = AlternateUsernameLoginCredentials.field_h[1];

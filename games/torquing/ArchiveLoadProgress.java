@@ -181,11 +181,11 @@ final class ArchiveLoadProgress {
             if (var19 == 0) {
               if (stackIn_13_0) {
                 var12 = Model.field_m[var9];
-                var13 = u.field_w[var9];
+                var13 = ConstantMonochromeTextureOperation.field_w[var9];
                 var14 = -var12 + Model.field_m[var10];
                 var15 = -var12 + Model.field_m[var11];
-                var16 = u.field_w[var10] - var13;
-                var17 = -var13 + u.field_w[var11];
+                var16 = ConstantMonochromeTextureOperation.field_w[var10] - var13;
+                var17 = -var13 + ConstantMonochromeTextureOperation.field_w[var11];
               }
               if (!stackIn_13_0 ||
                 !(var17 * var14 - var16 * var15 >= 0)) {
@@ -201,8 +201,8 @@ final class ArchiveLoadProgress {
                       } else {
                         stackIn_36_0 = var15 >> var7;
                       }
-                      var16 = -stackIn_36_0 - 1 + u.field_v.length;
-                      var17 = u.field_v[var16];
+                      var16 = -stackIn_36_0 - 1 + ConstantMonochromeTextureOperation.field_v.length;
+                      var17 = ConstantMonochromeTextureOperation.field_v[var16];
                       while (true) {
                         if (var17 >> 4 != 0) {
                           var16--;
@@ -212,14 +212,14 @@ final class ArchiveLoadProgress {
                             System.err.println("Out of range!");
                             break;
                           }
-                          var17 = u.field_v[var16];
+                          var17 = ConstantMonochromeTextureOperation.field_v[var16];
                           continue;
                         }
                         stackIn_47_0Lifetime1 = var16 << 4;
                         stackIn_47_1Lifetime1 = -var17;
                         var18 = stackIn_47_0Lifetime1 - stackIn_47_1Lifetime1;
                         ProgressMessageDialog.field_bb[var18] = var8;
-                        u.field_v[var16] = 1 + var17;
+                        ConstantMonochromeTextureOperation.field_v[var16] = 1 + var17;
                         if (param0.field_M > 0 &&
                           param0.field_i != null) {
                           dupTemp$0 = param0.field_i[var8];

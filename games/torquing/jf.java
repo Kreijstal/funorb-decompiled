@@ -45,7 +45,7 @@ final class jf {
         GzipDecompressor.a((byte) -106, field_a);
         TriangleRasterizer.useRasterClip();
         SoftwareRasterizer.clearRaster();
-        so.b(122);
+        VerticalCoordinateTextureOperation.b(122);
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_j, SoftwareRasterizer.field_d, 0, -var5 + 256);
         }

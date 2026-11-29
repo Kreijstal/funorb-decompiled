@@ -32,13 +32,13 @@ abstract class TextureOperation extends IntrusiveNode {
         field_j = null;
     }
 
-    void a(byte param0) {
+    void postDecode(byte param0) {
         if (param0 <= 123) {
           field_o = (String) null;
         }
     }
 
-    int[][] a(int param0, int param1) {
+    int[][] getColorRow(int param0, int param1) {
         if (param0 != -29116) {
           return (int[][]) null;
         }
@@ -50,9 +50,9 @@ abstract class TextureOperation extends IntrusiveNode {
           return (int[]) null;
         }
         if (!this.field_m[param1].field_p) {
-          return this.field_m[param1].a(-29116, param2)[0];
+          return this.field_m[param1].getColorRow(-29116, param2)[0];
         }
-        return this.field_m[param1].a((byte) 98, param2);
+        return this.field_m[param1].getMonochromeRow((byte) 98, param2);
     }
 
     final static void a(int param0) {
@@ -93,7 +93,7 @@ abstract class TextureOperation extends IntrusiveNode {
           return;
         }
         hj.field_b = true;
-        cq.field_w = null;
+        SelectiveColorScaleTextureOperation.field_w = null;
         jb.field_b = null;
         hj.field_c = null;
         VertexMesh.field_l = null;
@@ -110,19 +110,19 @@ abstract class TextureOperation extends IntrusiveNode {
         if (this.field_p) {
           this.field_l = new MonochromeRowCache(var4, param2, param0);
           if (param1 != 17749) {
-            this.a((byte) -76);
+            this.postDecode((byte) -76);
             return;
           }
           return;
         }
         this.field_r = new ColorRowCache(var4, param2, param0);
         if (param1 != 17749) {
-          this.a((byte) -76);
+          this.postDecode((byte) -76);
           return;
         }
     }
 
-    int[] a(byte param0, int param1) {
+    int[] getMonochromeRow(byte param0, int param1) {
         if (param0 < 86) {
           return (int[]) null;
         }
@@ -139,9 +139,9 @@ abstract class TextureOperation extends IntrusiveNode {
         if (param0 != 24066) {
           field_n = true;
           if (!this.field_m[param2].field_p) {
-            return this.field_m[param2].a(param0 - 53182, param1);
+            return this.field_m[param2].getColorRow(param0 - 53182, param1);
           }
-          var6 = this.field_m[param2].a((byte) 112, param1);
+          var6 = this.field_m[param2].getMonochromeRow((byte) 112, param1);
           var4 = var6;
           var5 = new int[3][];
           var5[0] = var6;
@@ -150,9 +150,9 @@ abstract class TextureOperation extends IntrusiveNode {
           return var5;
         }
         if (!this.field_m[param2].field_p) {
-          return this.field_m[param2].a(param0 - 53182, param1);
+          return this.field_m[param2].getColorRow(param0 - 53182, param1);
         }
-        var6Lifetime1 = this.field_m[param2].a((byte) 112, param1);
+        var6Lifetime1 = this.field_m[param2].getMonochromeRow((byte) 112, param1);
         var4Lifetime1 = var6Lifetime1;
         var5Lifetime1 = new int[3][];
         var5Lifetime1[0] = var6Lifetime1;
@@ -161,7 +161,7 @@ abstract class TextureOperation extends IntrusiveNode {
         return var5Lifetime1;
     }
 
-    void a(PacketBuffer param0, int param1, int param2) {
+    void decodeParameter(PacketBuffer param0, int param1, int param2) {
         try {
           if (param1 != 35) {
             field_n = false;

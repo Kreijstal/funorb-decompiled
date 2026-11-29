@@ -39,10 +39,10 @@ final class HighscoreRetrySupport {
         RuntimeException decompiledCaughtException = null;
         var3 = Torquing.field_u;
         try {
-          var4 = (HighscoreSubmission) (so.field_t.beginBackward(0));
+          var4 = (HighscoreSubmission) (VerticalCoordinateTextureOperation.field_t.beginBackward(0));
           while (var4 != null) {
             EmailValidationError.sendHighscoreSubmission(var4, 1, param1);
-            var4 = (HighscoreSubmission) (so.field_t.nextBackward(-24059));
+            var4 = (HighscoreSubmission) (VerticalCoordinateTextureOperation.field_t.nextBackward(-24059));
           }
           var5 = (HighscoreTableRequest) (CachedArchiveSource.field_d.beginBackward(0));
           while (var5 != null) {

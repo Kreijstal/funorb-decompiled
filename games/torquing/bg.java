@@ -28,13 +28,13 @@ final class bg extends IntrusiveNode {
         fn var22 = null;
         try {
           MatchingFieldValidator.a(param9, param7, param8, 70);
-          nb.a(param1, -89, param18, param19, param0);
+          FlipTextureOperation.a(param1, -89, param18, param19, param0);
           LogoIntroResources.a(-101, param20, param15);
           if (param11 < 100) {
             var22 = (fn) null;
             bg.a(-119, 8, (fn) null, 71, -79, -3, -11, -80, (BitmapFont) null, (BitmapFont) null, -94, (byte) -56, (fn) null, (fn) null, 94, 13, 54, -116, 49, -64, 124);
           }
-          eg.a(param17, param3, param13, param10, param2, true);
+          CrossGradientTextureOperation.a(param17, param3, param13, param10, param2, true);
           on.a(param16, param4, param12, (byte) -58);
           bh.a(param6, (byte) 23, param14, param5);
           return;

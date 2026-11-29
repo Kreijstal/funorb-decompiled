@@ -32,7 +32,7 @@ final class LogoIntroResources {
           TriangleShadowMask.predecodeLogoAudio(param3, 28922);
           le.loadIntroLogoMeshes(6, param3);
           DelayedPcmStream.loadIntroFinalFrameSections((byte) 66, param3);
-          nb.g((byte) 96);
+          FlipTextureOperation.g((byte) 96);
           MenuLayer.a(true);
           SingleChildWidgetContainer.field_z = 0 - PolygonShadowCaster.field_A;
         } catch (RuntimeException runtimeException) {
@@ -44,11 +44,11 @@ final class LogoIntroResources {
         if (param0 >= -64) {
           field_e = (int[]) null;
           jo.field_b = param2;
-          vk.field_A = param1;
+          CrossedWaveMaskTextureOperation.field_A = param1;
           return;
         }
         jo.field_b = param2;
-        vk.field_A = param1;
+        CrossedWaveMaskTextureOperation.field_A = param1;
     }
 
     static {

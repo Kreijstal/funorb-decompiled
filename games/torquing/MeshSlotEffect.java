@@ -30,7 +30,7 @@ final class MeshSlotEffect {
           if (param1 != 21) {
             return false;
           }
-          if (wh.field_x != 0 &&
+          if (NormalMapTextureOperation.field_x != 0 &&
             ResizableModalDialog.field_E < 0) {
             var4_ref_ai = (ai) (qe.field_c.beginBackward(param1 - 21));
             if (var4_ref_ai != null &&
@@ -75,7 +75,7 @@ final class MeshSlotEffect {
             if (!ah.a(param1 ^ 23)) {
               return false;
             }
-            if (wh.field_x == 0) {
+            if (NormalMapTextureOperation.field_x == 0) {
               UrlRequest.field_d = IntrusiveNodeHashTable.field_f;
               IntrusiveNodeHashTable.field_f = ProceduralTextureArchive.field_h;
               ProceduralTextureArchive.field_h = fa.field_e;
@@ -83,9 +83,9 @@ final class MeshSlotEffect {
               ResizableModalDialog.field_E = -1;
               return true;
             }
-            var4 = wh.field_x;
-            if (0.0 != u.field_s) {
-              var4 = (int)((double)var4 + AudioService.field_d.nextGaussian() * u.field_s);
+            var4 = NormalMapTextureOperation.field_x;
+            if (0.0 != ConstantMonochromeTextureOperation.field_s) {
+              var4 = (int)((double)var4 + AudioService.field_d.nextGaussian() * ConstantMonochromeTextureOperation.field_s);
               if (var4 < 0) {
                 var4 = 0;
               }
@@ -154,7 +154,7 @@ final class MeshSlotEffect {
     }
 
     final static int getStartupArchiveProgress(byte param0) {
-        if (b.field_x < 2) {
+        if (HashNoiseTextureOperation.field_x < 2) {
           return 0;
         }
         if (0 == ImageProducerRasterBuffer.field_i) {
@@ -164,10 +164,10 @@ final class MeshSlotEffect {
           if (!lp.field_a.tryLoadGroupByName(true, "commonui")) {
             return 40;
           }
-          if (!eg.field_v.ensureIndexLoaded(-12749)) {
+          if (!CrossGradientTextureOperation.field_v.ensureIndexLoaded(-12749)) {
             return 50;
           }
-          if (!eg.field_v.tryLoadGroupByName(true, "commonui")) {
+          if (!CrossGradientTextureOperation.field_v.tryLoadGroupByName(true, "commonui")) {
             return 60;
           }
           if (!DottedFocusRenderer.field_a.ensureIndexLoaded(-12749)) {
@@ -194,10 +194,10 @@ final class MeshSlotEffect {
           if (!lp.field_a.tryLoadGroupByName(true, "commonui")) {
             return 57;
           }
-          if (!eg.field_v.ensureIndexLoaded(-12749)) {
+          if (!CrossGradientTextureOperation.field_v.ensureIndexLoaded(-12749)) {
             return 71;
           }
-          if (!eg.field_v.tryLoadGroupByName(true, "commonui")) {
+          if (!CrossGradientTextureOperation.field_v.tryLoadGroupByName(true, "commonui")) {
             return 80;
           }
           if (!DottedFocusRenderer.field_a.ensureIndexLoaded(-12749)) {

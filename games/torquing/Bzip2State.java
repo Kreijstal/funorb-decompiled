@@ -50,10 +50,10 @@ final class Bzip2State {
           IntArrayReadRequest.attachKeyboardListeners((java.awt.Component) ((Object) param0), -8662);
           var2_int = -50 / ((-56 - param1) / 59);
           AudioService.attachMouseAndFocusListeners((java.awt.Component) ((Object) param0), true);
-          if (wb.field_u == null) {
+          if (SlopeMagnitudeTextureOperation.field_u == null) {
             return;
           }
-          wb.field_u.attach((byte) 71, (java.awt.Component) ((Object) param0));
+          SlopeMagnitudeTextureOperation.field_u.attach((byte) 71, (java.awt.Component) ((Object) param0));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

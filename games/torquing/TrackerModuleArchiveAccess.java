@@ -39,7 +39,7 @@ class TrackerModuleArchiveAccess extends qf {
           }
           var5_int = param3.getGroupIdByName(-1, param1);
           var6 = param3.getFileIdByName(param4, -124, var5_int);
-          stackIn_3_0 = qo.loadTrackerModuleById(var5_int, var6, 0, param2, param3);
+          stackIn_3_0 = ClampTextureOperation.loadTrackerModuleById(var5_int, var6, 0, param2, param3);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -74,9 +74,9 @@ class TrackerModuleArchiveAccess extends qf {
     }
 
     final static void closeAccountSocket(boolean param0) {
-        if (null != vk.field_E) {
-          vk.field_E.close(param0);
-          vk.field_E = null;
+        if (null != CrossedWaveMaskTextureOperation.field_E) {
+          CrossedWaveMaskTextureOperation.field_E.close(param0);
+          CrossedWaveMaskTextureOperation.field_E = null;
         }
         if (!param0) {
           TrackerModuleArchiveAccess.closeAccountSocket(true);

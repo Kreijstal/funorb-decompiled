@@ -25,9 +25,9 @@ final class dj {
         RuntimeException decompiledCaughtException = null;
         var15 = Torquing.field_u;
         try {
-          po.field_x[0] = param3.field_M[param7];
-          po.field_x[1] = param3.field_M[param0];
-          po.field_x[2] = param3.field_M[param1];
+          ConstantColorTextureOperation.field_x[0] = param3.field_M[param7];
+          ConstantColorTextureOperation.field_x[1] = param3.field_M[param0];
+          ConstantColorTextureOperation.field_x[2] = param3.field_M[param1];
           LogoIntroResources.field_e[0] = param3.field_B[param7];
           LogoIntroResources.field_e[1] = param3.field_B[param0];
           LogoIntroResources.field_e[2] = param3.field_B[param1];
@@ -40,7 +40,7 @@ final class dj {
           AccountNameAvailabilityValidator.field_p[1] = param8;
           AccountNameAvailabilityValidator.field_p[0] = param10;
           AccountNameAvailabilityValidator.field_p[2] = param6;
-          TextureProjectionBasis.computeTextureBasis(po.field_x, LogoIntroResources.field_e, DirectByteStorage.field_e, GameKeyHandler.field_d, AccountNameAvailabilityValidator.field_p);
+          TextureProjectionBasis.computeTextureBasis(ConstantColorTextureOperation.field_x, LogoIntroResources.field_e, DirectByteStorage.field_e, GameKeyHandler.field_d, AccountNameAvailabilityValidator.field_p);
           cd.a(param3, -19729, 3);
           var20 = TextureProjectionBasis.field_b;
           var17 = var20;

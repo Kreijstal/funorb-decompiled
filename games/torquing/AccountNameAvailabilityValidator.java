@@ -58,7 +58,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (this.nameAvailable) {
             return EmailLoginCredentials.field_d;
           }
-          stackIn_16_0 = s.field_u;
+          stackIn_16_0 = ShapeRasterTextureOperation.field_u;
           return stackIn_16_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -291,10 +291,10 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (1 == var2) {
             var3Lifetime1 = var27.readUnsignedShort(param0 + 37681);
             var4 = var27.readLong(68);
-            var6 = (HighscoreSubmission) (so.field_t.beginBackward(0));
+            var6 = (HighscoreSubmission) (VerticalCoordinateTextureOperation.field_t.beginBackward(0));
             while (var6 != null) {
               if (var3Lifetime1 != var6.field_q) {
-                var6 = (HighscoreSubmission) (so.field_t.nextBackward(param0 + 6534));
+                var6 = (HighscoreSubmission) (VerticalCoordinateTextureOperation.field_t.nextBackward(param0 + 6534));
                 continue;
               }
               break;
@@ -332,7 +332,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         try {
           var4 = (CharSequence) ((Object) param1);
           if (!RadialSelectorWidget.a(-21369, var4)) {
-            stackIn_3_0 = so.field_u;
+            stackIn_3_0 = VerticalCoordinateTextureOperation.field_u;
             return stackIn_3_0;
           }
           if (param0 <= 62) {
@@ -351,9 +351,9 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             }
           }
           if (this.nameAvailable) {
-            stackIn_18_0 = so.field_s;
+            stackIn_18_0 = VerticalCoordinateTextureOperation.field_s;
           } else {
-            stackIn_18_0 = so.field_u;
+            stackIn_18_0 = VerticalCoordinateTextureOperation.field_u;
           }
           return stackIn_18_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

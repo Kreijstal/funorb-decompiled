@@ -17,7 +17,7 @@ final class k {
 
     final static int b(int param0) {
         int var1 = -3 % ((64 - param0) / 36);
-        return po.field_w;
+        return ConstantColorTextureOperation.field_w;
     }
 
     final static void a(int param0, int param1) {

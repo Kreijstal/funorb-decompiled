@@ -39,7 +39,7 @@ final class ResourceArchive {
         if (!param0) {
           return true;
         }
-        stackIn_6_0 = (CachedTextureProvider.field_i >= 10) && (b.field_x >= 13);
+        stackIn_6_0 = (CachedTextureProvider.field_i >= 10) && (HashNoiseTextureOperation.field_x >= 13);
         return stackIn_6_0;
     }
 

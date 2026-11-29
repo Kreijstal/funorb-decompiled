@@ -28,7 +28,7 @@ abstract class SpriteState extends DualLinkNode {
               var5 = var3_int;
               var4_ref_double__[var5] = 0.0;
             }
-            var3 = go.field_w;
+            var3 = TileTextureOperation.field_w;
             var4 = var1_int;
             ArchiveLoadProgress.field_e[var1_int] = 0.0;
             var3[var4] = 0.0;

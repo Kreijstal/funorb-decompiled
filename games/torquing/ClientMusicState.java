@@ -31,9 +31,9 @@ final class ClientMusicState {
               param4 = RasterBuffer.field_e;
               var7 = 0;
             } else {
-              if (qg.field_z < param4) {
+              if (VoronoiTextureOperation.field_z < param4) {
                 var7 = 0;
-                param4 = qg.field_z;
+                param4 = VoronoiTextureOperation.field_z;
               } else {
                 var7 = 1;
               }
@@ -42,8 +42,8 @@ final class ClientMusicState {
               var8 = 0;
               param2 = RasterBuffer.field_e;
             } else {
-              if (qg.field_z < param2) {
-                param2 = qg.field_z;
+              if (VoronoiTextureOperation.field_z < param2) {
+                param2 = VoronoiTextureOperation.field_z;
                 var8 = 0;
               } else {
                 var8 = 1;
@@ -198,7 +198,7 @@ final class ClientMusicState {
         RuntimeException var3_ref = null;
         var5 = Torquing.field_u;
         try {
-          var3 = lk.a(param2, 23, param1);
+          var3 = GrayscaleTintTextureOperation.a(param2, 23, param1);
           if (param0 >= -92) {
             field_a = (String) null;
           }

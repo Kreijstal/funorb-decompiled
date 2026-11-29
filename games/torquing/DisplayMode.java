@@ -12,7 +12,7 @@ final class DisplayMode {
     final static boolean a(int param0) {
         if (param0 != -1) {
           field_a = -56;
-          if (20 > b.field_x) {
+          if (20 > HashNoiseTextureOperation.field_x) {
             return true;
           }
           if (!ResourceArchive.isClientStartupReady(true)) {
@@ -21,12 +21,12 @@ final class DisplayMode {
           if (pa.field_c <= 0) {
             return false;
           }
-          if (!s.h((byte) 52)) {
+          if (!ShapeRasterTextureOperation.h((byte) 52)) {
             return true;
           }
           return false;
         }
-        if (20 > b.field_x) {
+        if (20 > HashNoiseTextureOperation.field_x) {
           return true;
         }
         if (!ResourceArchive.isClientStartupReady(true)) {
@@ -35,7 +35,7 @@ final class DisplayMode {
         if (pa.field_c <= 0) {
           return false;
         }
-        if (!s.h((byte) 52)) {
+        if (!ShapeRasterTextureOperation.h((byte) 52)) {
           return true;
         }
         return false;

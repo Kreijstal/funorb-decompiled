@@ -80,7 +80,7 @@ class UiWidget extends IntrusiveNode {
               this.handleWheel(AccountIdentifierState.field_g, param3, param2, n.field_t, this, param1, k.field_e);
             }
             if (0 != DualLinkNode.field_o) {
-              if (!this.pointerPressed(DualLinkNode.field_o, param1, param2, re.field_c, wh.field_s, this, (byte) 73)) {
+              if (!this.pointerPressed(DualLinkNode.field_o, param1, param2, re.field_c, NormalMapTextureOperation.field_s, this, (byte) 73)) {
                 if (var5_int != 0) {
                   this.blur((byte) 91);
                   if (var7 != 0) {
@@ -186,12 +186,12 @@ class UiWidget extends IntrusiveNode {
           param8[10] = param4[0] / var12_double;
           param8[11] = param4[1] / var12_double;
           param8[12] = param4[2] / var12_double;
-          ee.assembleContactConstraintMatrices(param0, param1, param7, param3, param5, 93);
-          var14 = ScaledRectangle.solveLinearComplementarity(jl.field_O, go.field_w, (byte) 119);
+          CombineTextureOperation.assembleContactConstraintMatrices(param0, param1, param7, param3, param5, 93);
+          var14 = ScaledRectangle.solveLinearComplementarity(jl.field_O, TileTextureOperation.field_w, (byte) 119);
           if (var14 != null) {
             var15 = 0;
             while (!(var15 >= FramedPanelLayer.field_i)) {
-              stackIn_20_0 = compareDoublesNaNResultPositive(5.0 + 1.5 * -go.field_w[var15], var14[var15] * param5);
+              stackIn_20_0 = compareDoublesNaNResultPositive(5.0 + 1.5 * -TileTextureOperation.field_w[var15], var14[var15] * param5);
               if (var19 != 0) {
                 decompiledFrameCompleted1 = false;
                 break;
@@ -216,12 +216,12 @@ class UiWidget extends IntrusiveNode {
               var16 = param7;
               var16[4] = 0.0;
               var15_ref_double__[3] = 0.0;
-              ee.assembleContactConstraintMatrices(param0, param1, param7, param3, param5, 74);
-              var14 = ScaledRectangle.solveLinearComplementarity(jl.field_O, go.field_w, (byte) 121);
+              CombineTextureOperation.assembleContactConstraintMatrices(param0, param1, param7, param3, param5, 74);
+              var14 = ScaledRectangle.solveLinearComplementarity(jl.field_O, TileTextureOperation.field_w, (byte) 121);
               if (var14 != null) {
                 var17_int = 0;
                 while (!(FramedPanelLayer.field_i <= var17_int)) {
-                  stackIn_41_0 = compareDoublesNaNResultNegative(var14[var17_int] * param5, 2.0 * -go.field_w[var17_int] + 5.0);
+                  stackIn_41_0 = compareDoublesNaNResultNegative(var14[var17_int] * param5, 2.0 * -TileTextureOperation.field_w[var17_int] + 5.0);
                   if (var19 != 0) {
                     decompiledFrameCompleted0 = false;
                     break;
@@ -258,10 +258,10 @@ class UiWidget extends IntrusiveNode {
                 param8[10] = param8[10] + var17 * TranslucentSpriteLayer.field_f[var16_int][0];
                 param8[11] = param8[11] + TranslucentSpriteLayer.field_f[var16_int][1] * var17;
                 param8[12] = param8[12] + var17 * TranslucentSpriteLayer.field_f[var16_int][2];
-                if (1 == ee.field_t[var16_int]) {
+                if (1 == CombineTextureOperation.field_t[var16_int]) {
                   var15Lifetime1++;
                 }
-                qg.a(SpriteBase.field_f[var16_int][4], param7, ee.field_t[var16_int], var17, false);
+                VoronoiTextureOperation.a(SpriteBase.field_f[var16_int][4], param7, CombineTextureOperation.field_t[var16_int], var17, false);
               }
               var16_int++;
               continue;
@@ -336,7 +336,7 @@ class UiWidget extends IntrusiveNode {
           int var1_int = -127 % ((param0 - 73) / 47);
           ScaledRectangle.field_i = -1;
           lp.field_b = 0;
-          wb.field_t = null;
+          SlopeMagnitudeTextureOperation.field_t = null;
           DropTargetWidgetContainer.field_E = false;
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "gm.LA(" + param0 + ')');

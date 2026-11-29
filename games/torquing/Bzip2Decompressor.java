@@ -152,8 +152,8 @@ final class Bzip2Decompressor {
         var24 = null;
         var25 = null;
         param0.field_j = 1;
-        if (b.field_u == null) {
-          b.field_u = new int[param0.field_j * 100000];
+        if (HashNoiseTextureOperation.field_u == null) {
+          HashNoiseTextureOperation.field_u = new int[param0.field_j * 100000];
         }
         var26 = 1;
         while (true) {
@@ -324,14 +324,14 @@ final class Bzip2Decompressor {
                 param0.field_G[var4] = param0.field_G[var4] + param0.field_G[var4 - 1];
               }
               for (var4 = 0; var4 < var14; var4++) {
-                var1 = (byte)(b.field_u[var4] & 255);
+                var1 = (byte)(HashNoiseTextureOperation.field_u[var4] & 255);
                 dupTemp$1 = param0.field_G[var1 & 255];
-                b.field_u[dupTemp$1] = b.field_u[dupTemp$1] | var4 << 8;
+                HashNoiseTextureOperation.field_u[dupTemp$1] = HashNoiseTextureOperation.field_u[dupTemp$1] | var4 << 8;
                 param0.field_G[var1 & 255] = param0.field_G[var1 & 255] + 1;
               }
-              param0.field_C = b.field_u[param0.field_s] >> 8;
+              param0.field_C = HashNoiseTextureOperation.field_u[param0.field_s] >> 8;
               param0.field_o = 0;
-              param0.field_C = b.field_u[param0.field_C];
+              param0.field_C = HashNoiseTextureOperation.field_u[param0.field_C];
               param0.field_t = (byte)(param0.field_C & 255);
               param0.field_C = param0.field_C >> 8;
               param0.field_o = param0.field_o + 1;
@@ -395,7 +395,7 @@ final class Bzip2Decompressor {
               }
               dupTemp$0 = param0.field_I[var1 & 255] & 255;
               param0.field_i[dupTemp$0] = param0.field_i[dupTemp$0] + 1;
-              b.field_u[var14] = param0.field_I[var1 & 255] & 255;
+              HashNoiseTextureOperation.field_u[var14] = param0.field_I[var1 & 255] & 255;
               var14++;
               if (var12 == 0) {
                 var11++;
@@ -452,7 +452,7 @@ final class Bzip2Decompressor {
             var1 = param0.field_I[param0.field_x[param0.field_J[0]] & 255];
             param0.field_i[var1 & 255] = param0.field_i[var1 & 255] + var15;
             while (var15 > 0) {
-              b.field_u[var14] = var1 & 255;
+              HashNoiseTextureOperation.field_u[var14] = var1 & 255;
               var14++;
               var15--;
             }
@@ -505,7 +505,7 @@ final class Bzip2Decompressor {
         var3 = param0.field_m;
         var4 = param0.field_o;
         var5 = param0.field_t;
-        var15 = b.field_u;
+        var15 = HashNoiseTextureOperation.field_u;
         var14 = var15;
         var6 = var14;
         var7 = param0.field_C;
@@ -607,7 +607,7 @@ final class Bzip2Decompressor {
         param0.field_m = var3;
         param0.field_o = var4;
         param0.field_t = var5;
-        b.field_u = var6;
+        HashNoiseTextureOperation.field_u = var6;
         param0.field_C = var7;
         param0.field_B = var8;
         param0.field_E = var9;

@@ -46,7 +46,7 @@ final class TextHotspotBounds extends IntrusiveNode {
             var9 = new int[var3];
             var21 = var9;
             for (var6_int = 0; var6_int < var3; var6_int++) {
-              var9[var6_int] = cq.field_y[ie.bitwiseAnd((int) var20[var6_int], 255)];
+              var9[var6_int] = SelectiveColorScaleTextureOperation.field_y[ie.bitwiseAnd((int) var20[var6_int], 255)];
             }
             var1[var2] = new Sprite(GuestPlayConfirmationForm.field_E, rh.field_d, PacketBuffer.field_o[var2], LabeledWidgetContainer.field_G[var2], MenuScreenState.field_b[var2], PasswordValidator.field_o[var2], var21);
           } else {
@@ -55,13 +55,13 @@ final class TextHotspotBounds extends IntrusiveNode {
             var13 = var16;
             var6 = var13;
             for (var7 = 0; var7 < var3; var7++) {
-              var6[var7] = UiWidget.intOr(ie.bitwiseAnd((int) var22[var7], 255) << 24, cq.field_y[ie.bitwiseAnd((int) var20[var7], 255)]);
+              var6[var7] = UiWidget.intOr(ie.bitwiseAnd((int) var22[var7], 255) << 24, SelectiveColorScaleTextureOperation.field_y[ie.bitwiseAnd((int) var20[var7], 255)]);
             }
             var1[var2] = (Sprite) ((Object) new ArgbSprite(GuestPlayConfirmationForm.field_E, rh.field_d, PacketBuffer.field_o[var2], LabeledWidgetContainer.field_G[var2], MenuScreenState.field_b[var2], PasswordValidator.field_o[var2], var16));
           }
           var2++;
         }
-        go.b(0);
+        TileTextureOperation.b(0);
         return var1;
     }
 

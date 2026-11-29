@@ -23,11 +23,11 @@ abstract class d extends DualLinkNode {
         }
         UnderlinedTextRenderer.field_g = new DisplayNameSelectionPanel();
         if (param0 <= -43) {
-          hb.field_x.replaceContent(UnderlinedTextRenderer.field_g, 33);
+          MandelbrotTextureOperation.field_x.replaceContent(UnderlinedTextRenderer.field_g, 33);
           return;
         }
         d.releaseDeclaredStaticReferences(8);
-        hb.field_x.replaceContent(UnderlinedTextRenderer.field_g, 33);
+        MandelbrotTextureOperation.field_x.replaceContent(UnderlinedTextRenderer.field_g, 33);
     }
 
     final static void a(String param0, byte param1) {
@@ -36,7 +36,7 @@ abstract class d extends DualLinkNode {
             field_r = (ProgressDialog) null;
           }
           IntrusiveNodeHashTable.field_c = param0;
-          od.b(param1 + 97, 12);
+          TextureSampleOperation.b(param1 + 97, 12);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "d.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

@@ -259,7 +259,7 @@ final class LevelRun {
           if (param0 < 25) {
             return;
           }
-          if (wp.field_w <= 0 &&
+          if (StripePatternTextureOperation.field_w <= 0 &&
             StandardContentDialog.field_ab.length > 1 &&
             StandardContentDialog.field_ab[1] + StandardContentDialog.field_ab[0] <= AchievementStateRequest.field_k) {
             AchievementStateRequest.field_k = -1 + (StandardContentDialog.field_ab[0] + StandardContentDialog.field_ab[1]);
@@ -994,8 +994,8 @@ final class LevelRun {
             var11 = (FloatingLevelText) (this.field_e.nextBackward(-24059));
           }
           if (!TriangleShadowMask.field_k) {
-            bd.field_w.drawWithOpacity(-bd.field_w.field_s + 640, 0, 162);
-            var3_ref_String = wh.a(this.field_k, (byte) -119);
+            DiagonalTileMaskTextureOperation.field_w.drawWithOpacity(-DiagonalTileMaskTextureOperation.field_w.field_s + 640, 0, 162);
+            var3_ref_String = NormalMapTextureOperation.a(this.field_k, (byte) -119);
             if (this.field_d != ig.field_q) {
               dd.field_c.drawRightAligned(var3_ref_String, 628, 23, 16711680, -1);
               if (10000 > this.field_k &&
@@ -1137,7 +1137,7 @@ final class LevelRun {
           var5 = 0;
           var6 = 0;
           while (ScaledLine.advancePendingKeyCursor(-85)) {
-            var7_int = po.field_z;
+            var7_int = ConstantColorTextureOperation.field_z;
             switch (var7_int) {
               case 96:
                 var4++;
@@ -1226,7 +1226,7 @@ final class LevelRun {
             if (2 > MarkerSliderWidget.field_E) {
               continue;
             }
-            var7_int = po.field_z;
+            var7_int = ConstantColorTextureOperation.field_z;
             if (var7_int == 70) {
               TriangleShadowMask.field_k = TriangleShadowMask.field_k ^ true;
               continue;
@@ -1339,7 +1339,7 @@ final class LevelRun {
           }
           if (this.field_x > 0 &&
             this.field_x < 512) {
-            var25 = ql.field_u;
+            var25 = MaskBlendTextureOperation.field_u;
             this.field_x = Math.min(512, this.field_x + 10);
             LoginCredentials.field_a.setIdentity(true);
             var25.setFromAxisAngle(0.0, 0.0, 1.0, (byte) 51, 3.141592653589793 * (double)(AccountNameAvailabilityValidator.field_m[this.field_v][2] * 2) / 2048.0);
@@ -1415,7 +1415,7 @@ final class LevelRun {
                 }
               }
               var14_double = stackIn_185_0;
-              var16 = ql.field_u;
+              var16 = MaskBlendTextureOperation.field_u;
               if (!(0.0001 > var14_double) &&
                 !(3.141492653589793 < var14_double)) {
                 var17 = Math.sin((-var10_double + 1.0) * var14_double);

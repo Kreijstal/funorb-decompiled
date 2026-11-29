@@ -48,7 +48,7 @@ final class ji {
               }
             }
           }
-          var9Lifetime1 = ro.field_w;
+          var9Lifetime1 = SpriteSampleTextureOperation.field_w;
           if (SoftwareRasterizer.field_j < 6 + var9Lifetime1 + var6_int) {
             var9Lifetime1 = SoftwareRasterizer.field_j - var6_int - 6;
           }
@@ -84,7 +84,7 @@ final class ji {
         if (param0 != 21169) {
           ji.a(62, 89, 53, 27, -116, 49, 64, -111);
         }
-        return new LoginMethod[]{mf.field_u, IntArrayReadRequest.field_l, jf.field_c};
+        return new LoginMethod[]{RangeRemapTextureOperation.field_u, IntArrayReadRequest.field_l, jf.field_c};
     }
 
     final static void a(MeshGeometry param0, int param1) {
@@ -269,8 +269,8 @@ final class ji {
         try {
           var12 = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, param6, 103);
           var13 = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, param3, 81);
-          var14 = ModalDialogHost.a(qg.field_z, RasterBuffer.field_e, param0, 73);
-          var15 = ModalDialogHost.a(qg.field_z, RasterBuffer.field_e, param2, 113);
+          var14 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param0, 73);
+          var15 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param2, 113);
           var8_int = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, param6 + param7, 103);
           var9 = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, param3 - param7, 111);
           for (var16 = var12; var8_int > var16; var16++) {
@@ -279,8 +279,8 @@ final class ji {
           for (var16Lifetime1 = var13; var9 < var16Lifetime1; var16Lifetime1--) {
             IndexedSpriteLayer.a(var14, (byte) -108, param1, qd.field_a[var16Lifetime1], var15);
           }
-          var10 = ModalDialogHost.a(qg.field_z, RasterBuffer.field_e, param0 + param7, 126);
-          var11 = ModalDialogHost.a(qg.field_z, RasterBuffer.field_e, -param7 + param2, 76);
+          var10 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param0 + param7, 126);
+          var11 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, -param7 + param2, 76);
           var16Lifetime2 = -88 / ((39 - param5) / 39);
           for (var17 = var8_int; var17 <= var9; var17++) {
             var23 = qd.field_a[var17];

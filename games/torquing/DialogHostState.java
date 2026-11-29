@@ -89,7 +89,7 @@ final class DialogHostState {
             }
             if (var3_int != 0) {
               if (LruNodeCache.field_f) {
-                param1 = ff.substituteIndexedPlaceholders(new String[]{param1}, param2 ^ 2, jg.field_w);
+                param1 = ff.substituteIndexedPlaceholders(new String[]{param1}, param2 ^ 2, ThresholdTextureOperation.field_w);
               }
               if (ArchiveRequest.field_t) {
                 param1 = pn.field_a;

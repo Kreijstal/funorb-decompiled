@@ -57,23 +57,23 @@ final class AudioService implements Runnable {
     }
 
     final static WidgetTheme a(byte param0) {
-        if (null == lk.field_v) {
-          lk.field_v = new WidgetTheme();
-          lk.field_v.initializeDefaultStyles(TranslucentSpriteLayer.field_e, (byte) -124);
-          lk.field_v.field_p = 5;
-          lk.field_v.field_h = 0;
-          lk.field_v.field_e = 7697781;
-          lk.field_v.field_c = 2763306;
-          lk.field_v.field_d = 6;
-          lk.field_v.field_b = 14;
-          lk.field_v.field_j = ProgressDialog.field_R;
-          lk.field_v.field_f = 4;
+        if (null == GrayscaleTintTextureOperation.field_v) {
+          GrayscaleTintTextureOperation.field_v = new WidgetTheme();
+          GrayscaleTintTextureOperation.field_v.initializeDefaultStyles(TranslucentSpriteLayer.field_e, (byte) -124);
+          GrayscaleTintTextureOperation.field_v.field_p = 5;
+          GrayscaleTintTextureOperation.field_v.field_h = 0;
+          GrayscaleTintTextureOperation.field_v.field_e = 7697781;
+          GrayscaleTintTextureOperation.field_v.field_c = 2763306;
+          GrayscaleTintTextureOperation.field_v.field_d = 6;
+          GrayscaleTintTextureOperation.field_v.field_b = 14;
+          GrayscaleTintTextureOperation.field_v.field_j = ProgressDialog.field_R;
+          GrayscaleTintTextureOperation.field_v.field_f = 4;
         }
         if (param0 == 35) {
-          return lk.field_v;
+          return GrayscaleTintTextureOperation.field_v;
         }
         AudioService.clearStaticReferences(true);
-        return lk.field_v;
+        return GrayscaleTintTextureOperation.field_v;
     }
 
     final static void attachMouseAndFocusListeners(java.awt.Component param0, boolean param1) {

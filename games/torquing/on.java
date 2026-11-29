@@ -26,7 +26,7 @@ final class on extends qf {
         try {
           AccountServiceResult.field_h = param0;
           QuickChatPhrase.field_x = param2;
-          wp.field_y = param1;
+          StripePatternTextureOperation.field_y = param1;
           if (param3 != -58) {
             field_d = (String) null;
           }

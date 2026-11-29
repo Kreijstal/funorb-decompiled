@@ -14,7 +14,7 @@ final class ShadowMaskContribution extends IntrusiveNode {
         if (!DropTargetWidgetContainer.field_E &&
           lp.field_b >= MatchingFieldValidator.field_l &&
           MatchingFieldValidator.field_l + TooltipPanel.field_g > lp.field_b) {
-          return wb.field_t;
+          return SlopeMagnitudeTextureOperation.field_t;
         }
         if (param0 == 0) {
           return null;
@@ -70,7 +70,7 @@ final class ShadowMaskContribution extends IntrusiveNode {
         int var9;
         int var10;
         var10 = Torquing.field_u;
-        this.field_o = ee.acquireShadowMaskRows(-124);
+        this.field_o = CombineTextureOperation.acquireShadowMaskRows(-124);
         this.field_p = true;
         var2 = 57;
         this.field_m.prepareTriangleProjection(this.field_n.field_b, this.field_n.field_h, this.field_n.field_a, -6 + var2);

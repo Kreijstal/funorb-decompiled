@@ -79,12 +79,12 @@ final class ProceduralTextureGraph extends DualLinkNode {
               var14 = var15;
             }
             if (this.field_u.field_p) {
-              var19_ref_int__ = this.field_u.a((byte) 111, var15);
+              var19_ref_int__ = this.field_u.getMonochromeRow((byte) 111, var15);
               var18 = var19_ref_int__;
               var17 = var19_ref_int__;
               var16 = var19_ref_int__;
             } else {
-              var29 = this.field_u.a(-29116, var15);
+              var29 = this.field_u.getColorRow(-29116, var15);
               var28 = var29;
               var25 = var28;
               var19_ref_int____ = var25;
@@ -160,12 +160,12 @@ final class ProceduralTextureGraph extends DualLinkNode {
           ProceduralTextureGraph.clearStaticReferences(23);
         }
         if (param5 == param3) {
-          lc.a(param1, param2, -123, param7, param6, param5, param0);
+          TiledSpriteTextureOperation.a(param1, param2, -123, param7, param6, param5, param0);
         } else {
           if (RasterBuffer.field_e > -param5 + param2) {
             ProceduralTextureArchive.a(param1, param0, param6, param7, param2, param5, 0, param3);
           } else {
-            if (qg.field_z < param2 + param5) {
+            if (VoronoiTextureOperation.field_z < param2 + param5) {
               ProceduralTextureArchive.a(param1, param0, param6, param7, param2, param5, 0, param3);
             } else {
               if (Bzip2State.field_q > -param3 + param7) {
@@ -196,9 +196,9 @@ final class ProceduralTextureGraph extends DualLinkNode {
         int var4_intLifetime1;
         var6 = Torquing.field_u;
         try {
-          if (po.field_u >= 0) {
+          if (ConstantColorTextureOperation.field_u >= 0) {
             for (var4_int = 0; var4_int < this.field_q.length; var4_int++) {
-              if (!param1.tryLoadFile(po.field_u, this.field_q[var4_int], (byte) -123)) {
+              if (!param1.tryLoadFile(ConstantColorTextureOperation.field_u, this.field_q[var4_int], (byte) -123)) {
                 return false;
               }
             }

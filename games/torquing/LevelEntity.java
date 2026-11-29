@@ -20,11 +20,11 @@ abstract class LevelEntity {
         if (param0 != 90) {
           field_b = (IntrusiveDeque) null;
           ValidatedTextField.j((byte) -34);
-          od.b(128, 4);
+          TextureSampleOperation.b(128, 4);
           return;
         }
         ValidatedTextField.j((byte) -34);
-        od.b(128, 4);
+        TextureSampleOperation.b(128, 4);
     }
 
     public static void clearDeclaredStaticReferences(byte param0) {
@@ -58,41 +58,41 @@ abstract class LevelEntity {
         int var4;
         int var4Lifetime1;
         if (param2 == 0) {
-          jg.field_t.draw(param1, param0);
+          ThresholdTextureOperation.field_t.draw(param1, param0);
           if (!param3) {
             return;
           }
-          var4 = ke.field_c % jg.field_t.field_s * 2;
-          if (jg.field_t.field_s <= var4) {
-            var4 = -var4 + jg.field_t.field_s + jg.field_t.field_s;
+          var4 = ke.field_c % ThresholdTextureOperation.field_t.field_s * 2;
+          if (ThresholdTextureOperation.field_t.field_s <= var4) {
+            var4 = -var4 + ThresholdTextureOperation.field_t.field_s + ThresholdTextureOperation.field_t.field_s;
           }
           if (var4 < 10) {
             var4 = 10;
           } else {
-            if (jg.field_t.field_s - 40 < var4) {
-              var4 = jg.field_t.field_s - 40;
+            if (ThresholdTextureOperation.field_t.field_s - 40 < var4) {
+              var4 = ThresholdTextureOperation.field_t.field_s - 40;
             }
           }
-          DebouncedFieldValidator.a(jg.field_t, 0, 1, var4, param1, param0, 80, 0, 30);
+          DebouncedFieldValidator.a(ThresholdTextureOperation.field_t, 0, 1, var4, param1, param0, 80, 0, 30);
           return;
         }
         LevelEntity.clearDeclaredStaticReferences((byte) -115);
-        jg.field_t.draw(param1, param0);
+        ThresholdTextureOperation.field_t.draw(param1, param0);
         if (!param3) {
           return;
         }
-        var4Lifetime1 = ke.field_c % jg.field_t.field_s * 2;
-        if (jg.field_t.field_s <= var4Lifetime1) {
-          var4Lifetime1 = -var4Lifetime1 + jg.field_t.field_s + jg.field_t.field_s;
+        var4Lifetime1 = ke.field_c % ThresholdTextureOperation.field_t.field_s * 2;
+        if (ThresholdTextureOperation.field_t.field_s <= var4Lifetime1) {
+          var4Lifetime1 = -var4Lifetime1 + ThresholdTextureOperation.field_t.field_s + ThresholdTextureOperation.field_t.field_s;
         }
         if (var4Lifetime1 < 10) {
           var4Lifetime1 = 10;
         } else {
-          if (jg.field_t.field_s - 40 < var4Lifetime1) {
-            var4Lifetime1 = jg.field_t.field_s - 40;
+          if (ThresholdTextureOperation.field_t.field_s - 40 < var4Lifetime1) {
+            var4Lifetime1 = ThresholdTextureOperation.field_t.field_s - 40;
           }
         }
-        DebouncedFieldValidator.a(jg.field_t, 0, 1, var4Lifetime1, param1, param0, 80, 0, 30);
+        DebouncedFieldValidator.a(ThresholdTextureOperation.field_t, 0, 1, var4Lifetime1, param1, param0, 80, 0, 30);
     }
 
     LevelEntity(double param0, double param1, double param2) {

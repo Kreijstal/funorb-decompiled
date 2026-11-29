@@ -62,7 +62,7 @@ abstract class pa {
         }
         var5 = var8.readUnsignedShort(param0 ^ -13616);
         try {
-          var9 = qg.field_C.getPhrase(var5, 32767);
+          var9 = VoronoiTextureOperation.field_C.getPhrase(var5, 32767);
           NanoFrameTimer.field_m = var9.getPreviewText((byte) -127);
           if (!TranslucentSpriteLayer.field_m.equals(re.field_e)) {
             stackIn_25_0 = var9.field_v;

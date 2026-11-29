@@ -98,8 +98,8 @@ abstract class FrameTimer {
         try {
           var6_int = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, param4, 91);
           var7 = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, param5, 97);
-          var8 = ModalDialogHost.a(qg.field_z, RasterBuffer.field_e, param0, 81);
-          var9 = ModalDialogHost.a(qg.field_z, RasterBuffer.field_e, param3, 81);
+          var8 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param0, 81);
+          var9 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param3, 81);
           if (param2 > -45) {
             field_c = (String) null;
           }

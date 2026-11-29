@@ -43,7 +43,7 @@ final class LevelPhysicsIntegrator {
           var19 = new int[]{6, 3, 3, 6};
           var14 = var19;
           var15 = new int[]{2, 2, 1, 1};
-          ArrayBlockSupport.copyDoubleArrayRange(param9, 0, mf.field_z, 0, param9.length);
+          ArrayBlockSupport.copyDoubleArrayRange(param9, 0, RangeRemapTextureOperation.field_z, 0, param9.length);
           if (param3 != -6076) {
             stackIn_3_0 = (double[]) null;
             return stackIn_3_0;
@@ -52,18 +52,18 @@ final class LevelPhysicsIntegrator {
           var20 = var21;
           var16 = var20;
           ArrayBlockSupport.copyDoubleArrayRange(param9, 0, var16, 0, param9.length);
-          bd.setContactIntegrationMode(0);
+          DiagonalTileMaskTextureOperation.setContactIntegrationMode(0);
           for (var17 = 0; 4 > var17; var17++) {
-            TextLineMetrics.refreshLevelCollisionContacts(param7, 72, param6, mf.field_z, param8);
-            UiWidget.computeRollingPoseDerivative(param4, param10, -128, param6, param1, param0, param5, mf.field_z, hf.field_b, param2);
+            TextLineMetrics.refreshLevelCollisionContacts(param7, 72, param6, RangeRemapTextureOperation.field_z, param8);
+            UiWidget.computeRollingPoseDerivative(param4, param10, -128, param6, param1, param0, param5, RangeRemapTextureOperation.field_z, hf.field_b, param2);
             if (1 != qd.field_d &&
               qd.field_d != 3) {
               VectorMath3D.accumulateScaledVector(param0 / (double)var19[var17], hf.field_b, var21);
-              VectorMath3D.addScaledVector(param9, param0 / (double)var15[var17], hf.field_b, mf.field_z);
-              IsaacPacketBuffer.clampAngularSpeed(param3 ^ -6073, mf.field_z);
+              VectorMath3D.addScaledVector(param9, param0 / (double)var15[var17], hf.field_b, RangeRemapTextureOperation.field_z);
+              IsaacPacketBuffer.clampAngularSpeed(param3 ^ -6073, RangeRemapTextureOperation.field_z);
               continue;
             }
-            VectorMath3D.addScaledVector(mf.field_z, param0, hf.field_b, var21);
+            VectorMath3D.addScaledVector(RangeRemapTextureOperation.field_z, param0, hf.field_b, var21);
             break;
           }
           DraggableWidgetContainer.a((byte) -56, param2, param9, param7);

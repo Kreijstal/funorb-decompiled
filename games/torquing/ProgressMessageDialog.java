@@ -330,7 +330,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           if (!this.field_Y) {
             MouseInputHandler.a(0, "tochangedisplayname.ws", ip.getCurrentApplet(9));
           } else {
-            od.b(128, 3);
+            TextureSampleOperation.b(128, 3);
             this.closeDialog(true);
           }
           if (param0 < -85) {

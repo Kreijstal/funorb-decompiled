@@ -17,7 +17,7 @@ final class LevelWorldIndex {
             return null;
           }
           var4_int = -14 % ((-40 - param1) / 39);
-          stackIn_4_0 = nl.c(-8791);
+          stackIn_4_0 = DirectionalLightingTextureOperation.c(-8791);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -114,7 +114,7 @@ final class LevelWorldIndex {
         RuntimeException var1_ref = null;
         var4 = Torquing.field_u;
         try {
-          var5 = u.field_v;
+          var5 = ConstantMonochromeTextureOperation.field_v;
           var1 = var5;
           var2 = param0;
           var3 = var5.length;

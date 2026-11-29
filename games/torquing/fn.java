@@ -34,9 +34,9 @@ final class fn {
           }
           for (var5 = 0; var4 > var5; var5++) {
             var6 = param1.readUnsignedByte((byte) -101);
-            var3.a(param1, 35, var6);
+            var3.decodeParameter(param1, 35, var6);
           }
-          var3.a((byte) 125);
+          var3.postDecode((byte) 125);
           stackIn_8_0 = var3;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

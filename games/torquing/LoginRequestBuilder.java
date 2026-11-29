@@ -16,15 +16,15 @@ final class LoginRequestBuilder {
         int var6 = 0;
         String var7 = null;
         try {
-          od.field_s[0] = AudioService.field_d.nextInt();
-          od.field_s[1] = AudioService.field_d.nextInt();
+          TextureSampleOperation.field_s[0] = AudioService.field_d.nextInt();
+          TextureSampleOperation.field_s[1] = AudioService.field_d.nextInt();
           jb.field_c.position = 0;
-          od.field_s[2] = (int)(PasswordValidator.field_l >> 32);
-          od.field_s[3] = (int)PasswordValidator.field_l;
-          jb.field_c.writeInt((byte) 60, od.field_s[0]);
-          jb.field_c.writeInt((byte) 60, od.field_s[1]);
-          jb.field_c.writeInt((byte) 60, od.field_s[2]);
-          jb.field_c.writeInt((byte) 60, od.field_s[3]);
+          TextureSampleOperation.field_s[2] = (int)(PasswordValidator.field_l >> 32);
+          TextureSampleOperation.field_s[3] = (int)PasswordValidator.field_l;
+          jb.field_c.writeInt((byte) 60, TextureSampleOperation.field_s[0]);
+          jb.field_c.writeInt((byte) 60, TextureSampleOperation.field_s[1]);
+          jb.field_c.writeInt((byte) 60, TextureSampleOperation.field_s[2]);
+          jb.field_c.writeInt((byte) 60, TextureSampleOperation.field_s[3]);
           ClientException.a(jb.field_c, 24);
           jb.field_c.writeShort(param1, 103);
           param0.writeToLoginBuffer(jb.field_c, (byte) -71);
@@ -39,19 +39,19 @@ final class LoginRequestBuilder {
           if (param3 <= 6) {
             LoginRequestBuilder.a((byte) 2);
           }
-          wa.field_d.writeInt((byte) 60, rj.field_w);
+          wa.field_d.writeInt((byte) 60, PerlinNoiseTextureOperation.field_w);
           wa.field_d.writeLong(78, MouseInputHandler.field_f);
           var6 = 0;
           if (SocketConnector.field_b) {
             var6 = var6 | 1;
           }
-          if (ql.field_t) {
+          if (MaskBlendTextureOperation.field_t) {
             var6 = var6 | 4;
           }
           if (param4) {
             var6 = var6 | 8;
           }
-          if (null != wh.field_u) {
+          if (null != NormalMapTextureOperation.field_u) {
             var6 = var6 | 16;
           }
           wa.field_d.writeByte(90, var6);
@@ -60,8 +60,8 @@ final class LoginRequestBuilder {
             var7 = "";
           }
           wa.field_d.writeString((byte) 4, var7);
-          if (null != wh.field_u) {
-            wa.field_d.writePrefixedString(wh.field_u, (byte) -72);
+          if (null != NormalMapTextureOperation.field_u) {
+            wa.field_d.writePrefixedString(NormalMapTextureOperation.field_u, (byte) -72);
           }
           ok.a(jb.field_c, ua.field_a, wa.field_d, gk.field_b, -4);
           wa.field_d.backpatchShortLength(wa.field_d.position - var5_int, 400369768);

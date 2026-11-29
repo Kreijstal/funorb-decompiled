@@ -142,7 +142,7 @@ final class oj implements WidgetRenderer {
               } else {
                 var24 = -1;
                 if ((2 & param0) != 0) {
-                  sd.a(var30, 1, 0);
+                  WavePatternTextureOperation.a(var30, 1, 0);
                   var25 = 415;
                   var26_int = 3680;
                   var27 = param2;

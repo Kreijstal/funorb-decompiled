@@ -17,7 +17,7 @@ final class TextLineMetrics {
           }
           Bzip2State.field_F = param0;
           gi.field_d = param6;
-          wh.field_w = param3;
+          NormalMapTextureOperation.field_w = param3;
           DiskArchiveRequest.field_y = param5;
           EmailAvailabilityRequest.field_d = param2;
         } catch (RuntimeException runtimeException) {
@@ -150,7 +150,7 @@ final class TextLineMetrics {
         while (param1 != 0L) {
           var7 = param1;
           param1 = param1 / 37L;
-          var9 = bd.field_t[(int)(-(param1 * 37L) + var7)];
+          var9 = DiagonalTileMaskTextureOperation.field_t[(int)(-(param1 * 37L) + var7)];
           if (var9 == 95) {
             var10 = -1 + var6.length();
             var6.setCharAt(var10, Character.toUpperCase(var6.charAt(var10)));

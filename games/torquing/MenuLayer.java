@@ -16,7 +16,7 @@ abstract class MenuLayer {
           TriangleRasterizer.useRasterClip();
           SoftwareRasterizer.clearRaster();
           SingleChildWidgetContainer.field_z = 0;
-          so.b(119);
+          VerticalCoordinateTextureOperation.b(119);
           var2 = var1.copy();
           for (var3 = 0; var3 < 15; var3++) {
             var2.drawSilhouette(-2, -2, 16777215);

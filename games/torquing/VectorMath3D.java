@@ -189,9 +189,9 @@ final class VectorMath3D {
         if (param0 == null) {
           param0 = new int[12];
         }
-        param1 = b.e(2048, param1, -25034);
-        param2 = b.e(2048, param2, -25034);
-        param3 = b.e(2048, param3, -25034);
+        param1 = HashNoiseTextureOperation.e(2048, param1, -25034);
+        param2 = HashNoiseTextureOperation.e(2048, param2, -25034);
+        param3 = HashNoiseTextureOperation.e(2048, param3, -25034);
         int var4 = TriangleRasterizer.field_l[param1];
         int var5 = TriangleRasterizer.field_o[param1];
         int var6 = TriangleRasterizer.field_l[param2];
@@ -276,7 +276,7 @@ final class VectorMath3D {
         }
         double var10 = Math.sqrt(var8);
         field_a.setFromAxisAngle(param2[param3] / var10, param2[param3 + 1] / var10, param2[param3 + 2] / var10, (byte) 76, -var10 * param6);
-        RotationQuaternion var17 = ql.field_u;
+        RotationQuaternion var17 = MaskBlendTextureOperation.field_u;
         RotationQuaternion var18 = var17;
         var17.field_a = param0[param1];
         var17.field_d = param0[param1 + 1];

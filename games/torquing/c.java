@@ -18,7 +18,7 @@ final class c {
           MenuScreenState.field_f[3] = new MenuScreen(param0, 3);
           rf.field_q[2] = new int[]{20, 12};
           MenuScreenState.field_f[2] = new MenuScreen(param0, 2);
-          if (wp.field_w > 0) {
+          if (StripePatternTextureOperation.field_w > 0) {
             rf.field_q[1] = new int[]{4, 2, 13, 10, 6, 11, 5};
             MenuScreenState.field_f[1] = new MenuScreen(param0, 1);
           }

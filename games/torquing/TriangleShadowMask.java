@@ -123,7 +123,7 @@ final class TriangleShadowMask {
         }
         if (param0 >= 54) {
           if (null != this.field_n) {
-            var2.field_n = ee.acquireShadowMaskRows(-114);
+            var2.field_n = CombineTextureOperation.acquireShadowMaskRows(-114);
             ArrayBlockSupport.copyLongArrayRange(this.field_n, 0, var2.field_n, 0, this.field_n.length);
           }
           var2.field_j = this.field_j;
@@ -131,7 +131,7 @@ final class TriangleShadowMask {
         }
         this.copyShadowState((byte) -48);
         if (null != this.field_n) {
-          var2.field_n = ee.acquireShadowMaskRows(-114);
+          var2.field_n = CombineTextureOperation.acquireShadowMaskRows(-114);
           ArrayBlockSupport.copyLongArrayRange(this.field_n, 0, var2.field_n, 0, this.field_n.length);
         }
         var2.field_j = this.field_j;
@@ -160,10 +160,10 @@ final class TriangleShadowMask {
               }
               if (this.field_n != null) {
                 for (var3 = 0; var3 < 64; var3++) {
-                  this.field_n[var3] = ee.bitwiseOr(this.field_n[var3], var2_ref.field_o[var3]);
+                  this.field_n[var3] = CombineTextureOperation.bitwiseOr(this.field_n[var3], var2_ref.field_o[var3]);
                 }
               } else {
-                this.field_n = ee.acquireShadowMaskRows(-123);
+                this.field_n = CombineTextureOperation.acquireShadowMaskRows(-123);
                 ArrayBlockSupport.copyLongArrayRange(var2_ref.field_o, 0, this.field_n, 0, 64);
               }
             }
@@ -187,10 +187,10 @@ final class TriangleShadowMask {
             if (decompiledFrameRemainder0) {
               if (this.field_n != null) {
                 for (var3 = 0; var3 < 64; var3++) {
-                  this.field_n[var3] = ee.bitwiseOr(this.field_n[var3], var2_ref.field_o[var3]);
+                  this.field_n[var3] = CombineTextureOperation.bitwiseOr(this.field_n[var3], var2_ref.field_o[var3]);
                 }
               } else {
-                this.field_n = ee.acquireShadowMaskRows(-123);
+                this.field_n = CombineTextureOperation.acquireShadowMaskRows(-123);
                 ArrayBlockSupport.copyLongArrayRange(var2_ref.field_o, 0, this.field_n, 0, 64);
               }
             }

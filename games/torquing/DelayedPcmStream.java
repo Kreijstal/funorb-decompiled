@@ -74,7 +74,7 @@ final class DelayedPcmStream extends PcmStream {
           FrameTimer.a(param2, param5, -126, param0, param3, param4);
           return;
         }
-        if (qg.field_z < param0) {
+        if (VoronoiTextureOperation.field_z < param0) {
           FrameTimer.a(param2, param5, -126, param0, param3, param4);
           return;
         }

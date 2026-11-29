@@ -47,7 +47,7 @@ final class MonochromeCacheRow extends IntrusiveNode {
           if (param1 instanceof byte[]) {
             var3 = (byte[]) (param1);
             if (param0) {
-              stackIn_8_0 = ch.copyBytes(var3, (byte) 115);
+              stackIn_8_0 = OctantRemapTextureOperation.copyBytes(var3, (byte) 115);
               return stackIn_8_0;
             }
             stackIn_6_0 = var3;

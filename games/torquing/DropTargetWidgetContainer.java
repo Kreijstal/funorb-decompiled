@@ -12,7 +12,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         try {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
-          if (null != vk.field_E && (param1 < 0 ||
+          if (null != CrossedWaveMaskTextureOperation.field_E && (param1 < 0 ||
             w.field_cb == ef.field_a)) {
             if (wa.field_d.position == 0 &&
               km.correctedCurrentTimeMillis(-1) > 10000L + ScaledLine.field_k) {
@@ -23,7 +23,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             }
             if (wa.field_d.position > 0) {
               try {
-                vk.field_E.enqueueWrite(0, wa.field_d.payload, (byte) 47, wa.field_d.position);
+                CrossedWaveMaskTextureOperation.field_E.enqueueWrite(0, wa.field_d.payload, (byte) 47, wa.field_d.position);
                 ScaledLine.field_k = km.correctedCurrentTimeMillis(-1);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
@@ -131,7 +131,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           }
           var2 = qf.field_a.beginBackward(0);
           while (var2 != null) {
-            lc.b(0, param1);
+            TiledSpriteTextureOperation.b(0, param1);
             var2 = qf.field_a.nextBackward(-24059);
           }
           return;

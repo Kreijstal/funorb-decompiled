@@ -28,13 +28,13 @@ final class qh {
     final static void drawCubicCurve(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         if (param1 == 7503) {
           if (RasterBuffer.field_e <= param2 &&
-            param2 <= qg.field_z &&
+            param2 <= VoronoiTextureOperation.field_z &&
             RasterBuffer.field_e <= param5 &&
-            qg.field_z >= param5 &&
+            VoronoiTextureOperation.field_z >= param5 &&
             param9 >= RasterBuffer.field_e &&
-            qg.field_z >= param9 &&
+            VoronoiTextureOperation.field_z >= param9 &&
             RasterBuffer.field_e <= param0 &&
-            qg.field_z >= param0 &&
+            VoronoiTextureOperation.field_z >= param0 &&
             Bzip2State.field_q <= param4 &&
             LevelCompletionUpdate.field_p >= param4) {
             if (param6 < Bzip2State.field_q) {
@@ -71,25 +71,25 @@ final class qh {
         if (RasterBuffer.field_e > param2) {
           RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
         } else {
-          if (param2 > qg.field_z) {
+          if (param2 > VoronoiTextureOperation.field_z) {
             RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
           } else {
             if (RasterBuffer.field_e > param5) {
               RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
             } else {
-              if (qg.field_z < param5) {
+              if (VoronoiTextureOperation.field_z < param5) {
                 RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
               } else {
                 if (param9 < RasterBuffer.field_e) {
                   RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
                 } else {
-                  if (qg.field_z < param9) {
+                  if (VoronoiTextureOperation.field_z < param9) {
                     RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
                   } else {
                     if (RasterBuffer.field_e > param0) {
                       RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
                     } else {
-                      if (qg.field_z < param0) {
+                      if (VoronoiTextureOperation.field_z < param0) {
                         RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
                       } else {
                         if (Bzip2State.field_q > param4) {

@@ -48,16 +48,16 @@ final class ii extends IntrusiveNode {
           if (param2 != -19) {
             ii.clearStaticReferences(125);
           }
-          if (10 > b.field_x) {
+          if (10 > HashNoiseTextureOperation.field_x) {
             var3_int = 0;
             if (LruNodeCache.field_c) {
               var3_int = 1;
               LruNodeCache.field_c = false;
             }
-            RegistrationAgreementPane.drawStartupProgressBar(MeshSlotEffect.getStartupArchiveProgress((byte) 49), rd.field_A, var3_int != 0, (byte) 21, ro.b(-126));
+            RegistrationAgreementPane.drawStartupProgressBar(MeshSlotEffect.getStartupArchiveProgress((byte) 49), RandomLineTextureOperation.field_A, var3_int != 0, (byte) 21, SpriteSampleTextureOperation.b(-126));
             return;
           }
-          if (!pl.b(-109)) {
+          if (!ColorToGrayscaleTextureOperation.b(-109)) {
             SoftwareRasterizer.clearRaster();
             jf.a(param2 ^ -527, 320, 240);
             ChecksummedPayloadRequest.drawRasterToCanvas(param0, 0, 0, -109);
@@ -206,7 +206,7 @@ final class ii extends IntrusiveNode {
             ji.a(param4, param6, param1, param2, param7, 105, param0, param3);
             return;
           }
-          if (param1 > qg.field_z) {
+          if (param1 > VoronoiTextureOperation.field_z) {
             ji.a(param4, param6, param1, param2, param7, 105, param0, param3);
             return;
           }
@@ -225,7 +225,7 @@ final class ii extends IntrusiveNode {
           ji.a(param4, param6, param1, param2, param7, 105, param0, param3);
           return;
         }
-        if (param1 > qg.field_z) {
+        if (param1 > VoronoiTextureOperation.field_z) {
           ji.a(param4, param6, param1, param2, param7, 105, param0, param3);
           return;
         }

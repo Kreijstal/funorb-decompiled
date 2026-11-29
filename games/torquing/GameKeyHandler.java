@@ -49,7 +49,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
           if (FrameTimer.field_b == null) {
             return;
           }
-          hb.field_y = -1;
+          MandelbrotTextureOperation.field_y = -1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -78,7 +78,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
           if (FrameTimer.field_b == null) {
             return;
           }
-          po.field_w = 0;
+          ConstantColorTextureOperation.field_w = 0;
           var2_int = param0.getKeyCode();
           if (0 <= var2_int &&
             var2_int < MenuScreenState.field_a.length) {
@@ -89,12 +89,12 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
           } else {
             var2_int = -1;
           }
-          if (hb.field_y >= 0 &&
+          if (MandelbrotTextureOperation.field_y >= 0 &&
             var2_int >= 0) {
-            BufferedSocket.field_i[hb.field_y] = var2_int;
-            hb.field_y = hb.field_y + 1 & 127;
-            if (n.field_w == hb.field_y) {
-              hb.field_y = -1;
+            BufferedSocket.field_i[MandelbrotTextureOperation.field_y] = var2_int;
+            MandelbrotTextureOperation.field_y = MandelbrotTextureOperation.field_y + 1 & 127;
+            if (n.field_w == MandelbrotTextureOperation.field_y) {
+              MandelbrotTextureOperation.field_y = -1;
             }
           }
           if (0 <= var2_int) {
@@ -139,7 +139,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         RuntimeException var2 = null;
         try {
           if (FrameTimer.field_b != null) {
-            po.field_w = 0;
+            ConstantColorTextureOperation.field_w = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
               var2_int < MenuScreenState.field_a.length) {
@@ -147,12 +147,12 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             } else {
               var2_int = -1;
             }
-            if (hb.field_y >= 0 &&
+            if (MandelbrotTextureOperation.field_y >= 0 &&
               var2_int >= 0) {
-              BufferedSocket.field_i[hb.field_y] = ~var2_int;
-              hb.field_y = 127 & 1 + hb.field_y;
-              if (hb.field_y == n.field_w) {
-                hb.field_y = -1;
+              BufferedSocket.field_i[MandelbrotTextureOperation.field_y] = ~var2_int;
+              MandelbrotTextureOperation.field_y = 127 & 1 + MandelbrotTextureOperation.field_y;
+              if (MandelbrotTextureOperation.field_y == n.field_w) {
+                MandelbrotTextureOperation.field_y = -1;
               }
             }
           }

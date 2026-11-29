@@ -101,8 +101,8 @@ final class ke {
           bf.field_c = bf.field_c + (param1.readUnsignedByte((byte) -101) << 7);
           var2_int = param1.readUnsignedByte((byte) -101);
           bf.field_c = bf.field_c + (var2_int >> 1);
-          eg.field_w = (1 & var2_int) << 16;
-          eg.field_w = eg.field_w + param1.readUnsignedShort(7088);
+          CrossGradientTextureOperation.field_w = (1 & var2_int) << 16;
+          CrossGradientTextureOperation.field_w = CrossGradientTextureOperation.field_w + param1.readUnsignedShort(7088);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "ke.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

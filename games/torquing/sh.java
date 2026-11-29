@@ -23,7 +23,7 @@ final class sh {
           }
           if (param0 != ~ColorRowCache.field_h) {
             var1_int = ColorRowCache.field_h;
-            od.b(128, -1);
+            TextureSampleOperation.b(128, -1);
             stackIn_7_0 = var1_int;
             return stackIn_7_0;
           }

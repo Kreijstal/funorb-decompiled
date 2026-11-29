@@ -7,7 +7,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     private AccountRegistrationPanel field_ib;
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, LoginPanel.field_E, po.field_y, false, false);
+        super(param0, LoginPanel.field_E, ConstantColorTextureOperation.field_y, false, false);
         try {
           this.field_ib = param1;
         } catch (RuntimeException runtimeException) {
@@ -21,7 +21,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           this.onWidgetActivated((byte) 95, (InteractiveWidget) null, 85, -55, 97);
         }
         if (this.field_gb) {
-          ea.a(false, (byte) 126, true);
+          InvertTextureOperation.a(false, (byte) 126, true);
           return;
         }
         try {
@@ -94,7 +94,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             var4 = d.field_q;
           } else {
             if (null != param1.suggestions) {
-              var4 = s.field_u;
+              var4 = ShapeRasterTextureOperation.field_u;
               if (null != this.field_ib) {
                 this.field_ib.onNameSuggestionsRefreshRequested((byte) 121);
               }

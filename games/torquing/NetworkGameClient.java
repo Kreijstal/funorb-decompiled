@@ -26,10 +26,10 @@ abstract class NetworkGameClient extends GameApplet {
         AccountNameAvailabilityValidator.a((byte) 52, ImageProducerRasterBuffer.field_i);
         in.a(this.field_l, this.field_o, this.field_i, param0, ImageProducerRasterBuffer.field_i, 5000, this.field_r, ArchiveRequest.field_u, param2, this.field_p, 0, this.field_s, 5000, this.field_m);
         ByteArrayPoolSupport.a(-1, ImageProducerRasterBuffer.field_i, this.field_r, this.field_m, ArchiveRequest.field_u, this.field_l, this.field_i, this.field_p, param0);
-        qg.initializePunctuationKeyMappings(-125);
-        wb.field_u = ResourceArchive.createMouseWheelInput(26);
+        VoronoiTextureOperation.initializePunctuationKeyMappings(-125);
+        SlopeMagnitudeTextureOperation.field_u = ResourceArchive.createMouseWheelInput(26);
         Bzip2State.a(k.field_d, (byte) -125);
-        b.field_w = param6;
+        HashNoiseTextureOperation.field_w = param6;
         TooltipPanel.field_p = param1;
         TextFieldValidator.field_k = param5;
         ug.field_b = param4;
@@ -49,14 +49,14 @@ abstract class NetworkGameClient extends GameApplet {
           var1 = FrameTimer.field_b;
           synchronized (var1) {
             IntrusiveNode.field_g = WhirlpoolHasher.field_d;
-            po.field_w = po.field_w + 1;
-            if (0 > hb.field_y) {
+            ConstantColorTextureOperation.field_w = ConstantColorTextureOperation.field_w + 1;
+            if (0 > MandelbrotTextureOperation.field_y) {
               for (var2 = 0; var2 < 112; var2++) {
                 FullscreenStatusDialog.field_P[var2] = false;
               }
-              hb.field_y = n.field_w;
+              MandelbrotTextureOperation.field_y = n.field_w;
             } else {
-              while (n.field_w != hb.field_y) {
+              while (n.field_w != MandelbrotTextureOperation.field_y) {
                 var2 = BufferedSocket.field_i[n.field_w];
                 n.field_w = 127 & n.field_w + 1;
                 if (var2 >= 0) {
@@ -106,8 +106,8 @@ abstract class NetworkGameClient extends GameApplet {
           11 != CachedTextureProvider.field_i) {
           ra.a((byte) 75);
         }
-        if (wb.field_u != null) {
-          AccountIdentifierState.field_g = wb.field_u.pollRotation(0);
+        if (SlopeMagnitudeTextureOperation.field_u != null) {
+          AccountIdentifierState.field_g = SlopeMagnitudeTextureOperation.field_u.pollRotation(0);
         }
         if (oo.a(16158)) {
           var3 = n.c((byte) 57) * 1200;
@@ -141,7 +141,7 @@ abstract class NetworkGameClient extends GameApplet {
         }
         if (DraggableWidgetContainer.field_J != -1 &&
           0 != DraggableWidgetContainer.field_J) {
-          if (b.field_x < 10) {
+          if (HashNoiseTextureOperation.field_x < 10) {
             if (DraggableWidgetContainer.field_J == 3) {
               this.showErrorPage(10, "js5crc");
             } else {
@@ -198,22 +198,22 @@ abstract class NetworkGameClient extends GameApplet {
           !mk.a((byte) 38)) {
           MenuScreen.field_g = false;
         }
-        if (b.field_x == 0 &&
+        if (HashNoiseTextureOperation.field_x == 0 &&
           FloatingLevelText.pollArchiveMasterIndex(-80)) {
-          b.field_x = 1;
+          HashNoiseTextureOperation.field_x = 1;
         }
-        if (1 == b.field_x) {
+        if (1 == HashNoiseTextureOperation.field_x) {
           if (ImageProducerRasterBuffer.field_i != 0) {
-            UnderlinedTextRenderer.field_f = PlayerBall.openIndexedResourceArchive(-27646, b.field_w);
+            UnderlinedTextRenderer.field_f = PlayerBall.openIndexedResourceArchive(-27646, HashNoiseTextureOperation.field_w);
           }
-          lp.field_a = sd.a(true, 1, (byte) -125, MonochromeRowCache.field_g, false);
-          eg.field_v = sd.a(true, 1, (byte) -84, ug.field_b, false);
-          DottedFocusRenderer.field_a = sd.a(true, 1, (byte) -65, TextFieldValidator.field_k, false);
-          UsernameLoginCredentials.field_b = eg.field_v;
+          lp.field_a = WavePatternTextureOperation.a(true, 1, (byte) -125, MonochromeRowCache.field_g, false);
+          CrossGradientTextureOperation.field_v = WavePatternTextureOperation.a(true, 1, (byte) -84, ug.field_b, false);
+          DottedFocusRenderer.field_a = WavePatternTextureOperation.a(true, 1, (byte) -65, TextFieldValidator.field_k, false);
+          UsernameLoginCredentials.field_b = CrossGradientTextureOperation.field_v;
           ArchiveLoadStage.field_d = lp.field_a;
-          b.field_x = 2;
+          HashNoiseTextureOperation.field_x = 2;
         }
-        if (b.field_x == 2) {
+        if (HashNoiseTextureOperation.field_x == 2) {
           if (null != UnderlinedTextRenderer.field_f &&
             UnderlinedTextRenderer.field_f.ensureIndexLoaded(-12749)) {
             if (!UnderlinedTextRenderer.field_f.hasGroupName((byte) -58, "")) {
@@ -227,17 +227,17 @@ abstract class NetworkGameClient extends GameApplet {
             }
           }
           if (null == UnderlinedTextRenderer.field_f) {
-            b.field_x = 3;
+            HashNoiseTextureOperation.field_x = 3;
           }
         }
-        if (b.field_x == 3 &&
-          ro.areStartupUiAssetsReady((byte) 54, lp.field_a, DottedFocusRenderer.field_a, eg.field_v) &&
+        if (HashNoiseTextureOperation.field_x == 3 &&
+          SpriteSampleTextureOperation.areStartupUiAssetsReady((byte) 54, lp.field_a, DottedFocusRenderer.field_a, CrossGradientTextureOperation.field_v) &&
           pg.a(true, DottedFocusRenderer.field_a)) {
-          od.c(-8431868);
+          TextureSampleOperation.c(-8431868);
           mk.a(true);
           ob.field_b = MenuScreenState.field_e;
           r.field_c = false;
-          ArchiveIndex.a(SocketConnector.field_b, lp.field_a, 0, DottedFocusRenderer.field_a, eg.field_v);
+          ArchiveIndex.a(SocketConnector.field_b, lp.field_a, 0, DottedFocusRenderer.field_a, CrossGradientTextureOperation.field_v);
           if (ra.field_a ||
             null != MenuScreenState.field_c) {
             stackIn_100_0 = !(ra.field_a);
@@ -249,40 +249,40 @@ abstract class NetworkGameClient extends GameApplet {
             LevelEntity.closeValidationAndSetDialogMode((byte) 90);
           }
           if (DottedFocusRenderer.field_d == null) {
-            DottedFocusRenderer.field_d = rg.getStartupPcmMixer(true);
+            DottedFocusRenderer.field_d = RandomBlockTextureOperation.getStartupPcmMixer(true);
             StandardContentDialog.field_Z = c.a(24852);
           }
           LogoIntroResources.initializeLogoIntro(StandardContentDialog.field_Z, false, DottedFocusRenderer.field_d, DottedFocusRenderer.field_a);
-          eg.field_v = null;
+          CrossGradientTextureOperation.field_v = null;
           DottedFocusRenderer.field_a = null;
           lp.field_a = null;
           ne.a((java.applet.Applet) (this), 0);
           LruNodeCache.resetFrameTimingHistory(6639);
-          b.field_x = 10;
+          HashNoiseTextureOperation.field_x = 10;
         }
-        if (b.field_x == 10) {
+        if (HashNoiseTextureOperation.field_x == 10) {
           if (0 != ImageProducerRasterBuffer.field_i) {
-            rd.field_z = PlayerBall.openIndexedResourceArchive(-27646, TooltipPanel.field_p);
+            RandomLineTextureOperation.field_z = PlayerBall.openIndexedResourceArchive(-27646, TooltipPanel.field_p);
           }
-          b.field_x = 11;
+          HashNoiseTextureOperation.field_x = 11;
         }
         boolean decompiledFrameRemainder0 = true;
-        if (b.field_x == 11) {
-          if (null != rd.field_z && (!rd.field_z.ensureIndexLoaded(-12749) ||
-            !rd.field_z.tryLoadAllGroups(-19375))) {
-            IsaacPacketBuffer.a(0.0f, -84, AccountNameAvailabilityValidator.a(Torquing.field_w, rd.field_z, DelegatingCanvas.field_b, (byte) 78));
+        if (HashNoiseTextureOperation.field_x == 11) {
+          if (null != RandomLineTextureOperation.field_z && (!RandomLineTextureOperation.field_z.ensureIndexLoaded(-12749) ||
+            !RandomLineTextureOperation.field_z.tryLoadAllGroups(-19375))) {
+            IsaacPacketBuffer.a(0.0f, -84, AccountNameAvailabilityValidator.a(Torquing.field_w, RandomLineTextureOperation.field_z, DelegatingCanvas.field_b, (byte) 78));
             decompiledFrameRemainder0 = false;
           }
           else {
-            b.field_x = 12;
+            HashNoiseTextureOperation.field_x = 12;
             w.field_F = true;
           }
         }
-        if (b.field_x == 12 &&
+        if (HashNoiseTextureOperation.field_x == 12 &&
           !w.field_F) {
-          b.field_x = 13;
+          HashNoiseTextureOperation.field_x = 13;
         }
-        if (b.field_x == 13) {
+        if (HashNoiseTextureOperation.field_x == 13) {
           var3Lifetime2 = 1;
           if (null != a.field_c) {
             stackIn_133_0 = (!a.field_c.pollArchiveLoadStages(param0 ^ 23)) ? 0 : 1;
@@ -290,11 +290,11 @@ abstract class NetworkGameClient extends GameApplet {
             IsaacPacketBuffer.a(a.field_c.field_l, 75, a.field_c.field_h);
           }
           if (var3Lifetime2 != 0) {
-            b.field_x = 20;
+            HashNoiseTextureOperation.field_x = 20;
           }
         }
         if (!param1 &&
-          b.field_v) {
+          HashNoiseTextureOperation.field_v) {
           tf.a(-101, k.field_d);
           this.a(false);
           Bzip2State.a(k.field_d, (byte) -118);
@@ -365,7 +365,7 @@ abstract class NetworkGameClient extends GameApplet {
                 ClientMusicState.readAchievementResponse(27912);
               } else {
                 if (var2 == 4) {
-                  wh.b(99);
+                  NormalMapTextureOperation.b(99);
                 } else {
                   if (var2 != 5) {
                     if (6 != var2) {
@@ -534,7 +534,7 @@ abstract class NetworkGameClient extends GameApplet {
           this.showErrorPage(10, "reconnect");
         }
         InteractiveWidget.h(-128);
-        DialogHostState.showAccountDialogResult(var2, pl.field_u, 2);
+        DialogHostState.showAccountDialogResult(var2, ColorToGrayscaleTextureOperation.field_u, 2);
         gk.field_a = true;
         DualLinkNode.field_k = 15000L + km.correctedCurrentTimeMillis(-1);
         return var2;
@@ -554,8 +554,8 @@ abstract class NetworkGameClient extends GameApplet {
           stackIn_11_1 = (TranslucentSpriteLayer.field_i != null);
           discarded$4 = this.processAccountUiActions(stackIn_11_1, false, true);
         } else {
-          if (b.field_x >= 10) {
-            if (pl.b(-115)) {
+          if (HashNoiseTextureOperation.field_x >= 10) {
+            if (ColorToGrayscaleTextureOperation.b(-115)) {
               if (CachedTextureProvider.field_i != 0) {
                 RandomAccessCacheFile.a(-16513, AccountIdentifierState.field_g);
               } else {
@@ -678,22 +678,22 @@ abstract class NetworkGameClient extends GameApplet {
           }
           if (var4 == 1) {
             stackIn_6_0 = !param2;
-            var5_int = TextLayout.a(hb.getRegistrationLoginIdentifier(stackIn_6_0), (byte) 75, wp.getRegistrationEmailIdentifier(-118));
+            var5_int = TextLayout.a(MandelbrotTextureOperation.getRegistrationLoginIdentifier(stackIn_6_0), (byte) 75, StripePatternTextureOperation.getRegistrationEmailIdentifier(-118));
             if (-1 != var5_int) {
-              wb.a(var5_int, Model.field_n, (byte) -94, pl.field_u);
+              SlopeMagnitudeTextureOperation.a(var5_int, Model.field_n, (byte) -94, ColorToGrayscaleTextureOperation.field_u);
               Model.field_n = null;
-              pl.field_u = null;
+              ColorToGrayscaleTextureOperation.field_u = null;
             }
             var11 = qd.a(-112);
             if (var11 != null) {
-              nl.a(-2, var11.booleanValue());
+              DirectionalLightingTextureOperation.a(-2, var11.booleanValue());
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = od.pollNewAccountRegistration(ProceduralTextureGraph.a(-19), -124, DialogMessagePane.i(17543), VertexMesh.d((byte) -87), this.field_q, oc.a(false), AccountRegistrationPanel.i(20));
+            var5_intLifetime1 = TextureSampleOperation.pollNewAccountRegistration(ProceduralTextureGraph.a(-19), -124, DialogMessagePane.i(17543), VertexMesh.d((byte) -87), this.field_q, oc.a(false), AccountRegistrationPanel.i(20));
             if (var5_intLifetime1 != -1) {
-              gk.a(-5006, pl.field_u, Model.field_n, var5_intLifetime1);
-              pl.field_u = null;
+              gk.a(-5006, ColorToGrayscaleTextureOperation.field_u, Model.field_n, var5_intLifetime1);
+              ColorToGrayscaleTextureOperation.field_u = null;
               Model.field_n = null;
             }
           }
@@ -707,8 +707,8 @@ abstract class NetworkGameClient extends GameApplet {
               var5_intLifetime2 = IntHashTable.a(DialogMessagePane.i(17543), AccountRegistrationPanel.i(20), (byte) 27, false, this.field_j, this.field_q);
               if (-1 != var5_intLifetime2) {
                 if (var5_intLifetime2 != 0) {
-                  DialogHostState.showAccountDialogResult(var5_intLifetime2, pl.field_u, 2);
-                  pl.field_u = null;
+                  DialogHostState.showAccountDialogResult(var5_intLifetime2, ColorToGrayscaleTextureOperation.field_u, 2);
+                  ColorToGrayscaleTextureOperation.field_u = null;
                 } else {
                   TextFieldValidator.field_f = qd.field_e;
                   TriangleContactSupport.finishAccountDialog((byte) -106);

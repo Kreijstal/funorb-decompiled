@@ -79,7 +79,7 @@ class RichTextWidget extends InteractiveWidget {
               var9 = param1.getParameter("cookieprefix");
               var3 = var9 + "settings";
               var4 = (String) (JavaScriptBridge.callWithoutArguments(param1, (byte) -85, "getcookies"));
-              var5 = kc.a(';', var4, 0);
+              var5 = ToneCurveTextureOperation.a(';', var4, 0);
               if (param0 > -102) {
                 stackIn_3_0 = (String) null;
                 return stackIn_3_0;
@@ -96,10 +96,10 @@ class RichTextWidget extends InteractiveWidget {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = decompiledCaughtException;
             }
-            if (null == rd.field_t) {
+            if (null == RandomLineTextureOperation.field_t) {
               return param1.getParameter("settings");
             }
-            stackIn_16_0 = rd.field_t;
+            stackIn_16_0 = RandomLineTextureOperation.field_t;
             return stackIn_16_0;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

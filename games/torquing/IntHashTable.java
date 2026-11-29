@@ -42,8 +42,8 @@ final class IntHashTable {
             if (param2 != 27) {
               field_b = (String) null;
             }
-            if (null == vk.field_E) {
-              var6_int = mo.a(269, param3) ? 1 : 0;
+            if (null == CrossedWaveMaskTextureOperation.field_E) {
+              var6_int = HslAdjustTextureOperation.a(269, param3) ? 1 : 0;
               if (var6_int == 0) {
                 stackIn_9_0 = -1;
                 return stackIn_9_0;
@@ -89,7 +89,7 @@ final class IntHashTable {
               var6_intLifetime2 = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
               fa.field_e = var6_intLifetime2;
               ScaledVectorShape.field_d.position = 0;
-              wh.field_u = null;
+              NormalMapTextureOperation.field_u = null;
               if (var6_intLifetime2 != 0 &&
                 1 != var6_intLifetime2) {
                 if (8 == var6_intLifetime2) {
@@ -114,7 +114,7 @@ final class IntHashTable {
               qd.field_e = ScaledVectorShape.field_d.readLong(param2 + 44);
               MarkerSliderWidget.field_E = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
               ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
-              wp.field_w = ScaledVectorShape.field_d.readUnsignedShort(7088);
+              StripePatternTextureOperation.field_w = ScaledVectorShape.field_d.readUnsignedShort(7088);
               var6 = ScaledVectorShape.field_d.readNullableString(param2 - 8);
               var7 = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
               if (0 != (1 & var7)) {
@@ -129,14 +129,14 @@ final class IntHashTable {
                 }
               }
               boolean decompiledFrameCompleted0 = true;
-              if (ql.field_t) {
+              if (MaskBlendTextureOperation.field_t) {
                 ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
                 ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
                 ScaledVectorShape.field_d.readInt((byte) -85);
-                mf.field_w = ScaledVectorShape.field_d.readUnsignedShort(param2 ^ 7083);
-                TooltipPanel.field_n = new byte[mf.field_w];
+                RangeRemapTextureOperation.field_w = ScaledVectorShape.field_d.readUnsignedShort(param2 ^ 7083);
+                TooltipPanel.field_n = new byte[RangeRemapTextureOperation.field_w];
                 var8 = 0;
-                while (!(mf.field_w <= var8)) {
+                while (!(RangeRemapTextureOperation.field_w <= var8)) {
                   TooltipPanel.field_n[var8] = ScaledVectorShape.field_d.readByte((byte) 111);
                   var8++;
                   if (var9 != 0) {
@@ -155,18 +155,18 @@ final class IntHashTable {
                 if (LevelEntity.field_i.getCredentialKind(false) == hg.field_f) {
                   IntArrayReadRequest.field_l.rememberLoginMethod(ip.getCurrentApplet(param2 ^ 18), false);
                   if (var9 != 0) {
-                    mf.field_u.rememberLoginMethod(ip.getCurrentApplet(param2 - 18), false);
+                    RangeRemapTextureOperation.field_u.rememberLoginMethod(ip.getCurrentApplet(param2 - 18), false);
                   }
                 }
               } else {
-                mf.field_u.rememberLoginMethod(ip.getCurrentApplet(param2 - 18), false);
+                RangeRemapTextureOperation.field_u.rememberLoginMethod(ip.getCurrentApplet(param2 - 18), false);
               }
               TrackerModule.field_J = false;
               if (null != var6) {
                 ColorRowCache.writeAppletSettingsCookie((byte) -75, var6, ip.getCurrentApplet(9));
               }
               regionExit1: {
-                if (!(wp.field_w <= 0) ||
+                if (!(StripePatternTextureOperation.field_w <= 0) ||
                   PacketBuffer.field_l) {
                   try {
                     JavaScriptBridge.callWithArguments(ip.getCurrentApplet(param2 - 18), new Object[]{TextLineMetrics.decodeBase37DisplayName((byte) -87, qd.field_e)}, 28989, "zap");
@@ -191,17 +191,17 @@ final class IntHashTable {
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               }
-              if (wp.field_w > 0) {
+              if (StripePatternTextureOperation.field_w > 0) {
                 SocketConnector.field_b = true;
               }
-              wa.field_d.a((byte) -111, od.field_s);
+              wa.field_d.a((byte) -111, TextureSampleOperation.field_s);
               var8 = 0;
               do {
                 if (var8 >= 4) {
-                  ScaledVectorShape.field_d.a((byte) -114, od.field_s);
+                  ScaledVectorShape.field_d.a((byte) -114, TextureSampleOperation.field_s);
                   break;
                 }
-                od.field_s[var8] = od.field_s[var8] + 50;
+                TextureSampleOperation.field_s[var8] = TextureSampleOperation.field_s[var8] + 50;
                 var8++;
               } while (var9 == 0);
               stackIn_118_0 = fa.field_e;
@@ -219,28 +219,28 @@ final class IntHashTable {
               if (fa.field_e == 7) {
                 fa.field_e = 3;
               }
-              pl.field_u = ScaledVectorShape.field_d.readString((byte) 125);
+              ColorToGrayscaleTextureOperation.field_u = ScaledVectorShape.field_d.readString((byte) 125);
               TrackerModule.field_J = false;
               stackIn_135_0 = fa.field_e;
               return stackIn_135_0;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (null == vk.field_E) {
+            if (null == CrossedWaveMaskTextureOperation.field_E) {
               if (!TrackerModule.field_J) {
-                var6_intLifetime3 = ea.field_t;
-                ea.field_t = DisplayMode.field_a;
+                var6_intLifetime3 = InvertTextureOperation.field_t;
+                InvertTextureOperation.field_t = DisplayMode.field_a;
                 TrackerModule.field_J = true;
                 DisplayMode.field_a = var6_intLifetime3;
                 decompiledFrameRemainder0 = (var9 != 0);
               }
               if (decompiledFrameRemainder0) {
-                if (lc.h((byte) -76) > 30000L) {
-                  pl.field_u = IntrusiveNodeHashTable.field_h;
+                if (TiledSpriteTextureOperation.h((byte) -76) > 30000L) {
+                  ColorToGrayscaleTextureOperation.field_u = IntrusiveNodeHashTable.field_h;
                   if (var9 != 0) {
-                    pl.field_u = GrowableIntArray.field_e;
+                    ColorToGrayscaleTextureOperation.field_u = GrowableIntArray.field_e;
                   }
                 } else {
-                  pl.field_u = GrowableIntArray.field_e;
+                  ColorToGrayscaleTextureOperation.field_u = GrowableIntArray.field_e;
                 }
                 TrackerModule.field_J = false;
                 stackIn_152_0 = 3;
@@ -444,7 +444,7 @@ final class IntHashTable {
               }
               if (stackIn_62_0 >= stackIn_62_1) {
                 Model.field_m[var23] = var27 / var29 + var21;
-                u.field_w[var23] = var28 / var29 + var22;
+                ConstantMonochromeTextureOperation.field_w[var23] = var28 / var29 + var22;
                 if (var7_int > var29) {
                   var7_int = var29;
                 }
@@ -480,7 +480,7 @@ final class IntHashTable {
                 var26 = param0.field_w[var23];
                 in.field_b[var23] = (var18 * var26 + var12 * var24 + var25 * var15 >> 16) + var9;
                 io.field_s[var23] = var10 + (var19 * var26 + (var25 * var16 + var13 * var24) >> 16);
-                vk.field_z[var23] = var11 + (var24 * var14 + var25 * var17 + var26 * var20 >> 16);
+                CrossedWaveMaskTextureOperation.field_z[var23] = var11 + (var24 * var14 + var25 * var17 + var26 * var20 >> 16);
                 var24 = param0.field_L[var23];
                 var25 = param0.field_k[var23];
                 var26 = param0.field_h[var23];
@@ -491,7 +491,7 @@ final class IntHashTable {
                 var25 = param0.field_D[var23];
                 var26 = param0.field_n[var23];
                 ok.field_D[var23] = var9 + (var18 * var26 + (var12 * var24 + var15 * var25) >> 16);
-                hm.field_s[var23] = var10 + (var16 * var25 + (var24 * var13 + var19 * var26) >> 16);
+                ColorGradientTextureOperation.field_s[var23] = var10 + (var16 * var25 + (var24 * var13 + var19 * var26) >> 16);
                 TooltipPanel.field_r[var23] = (var26 * var20 + var25 * var17 + var14 * var24 >> 16) + var11;
                 var23++;
                 if (var30 != 0) {
@@ -714,8 +714,8 @@ final class IntHashTable {
           if (param3 != 4805) {
             IntHashTable.a((VertexMesh) null, (byte) 25, false, (int[]) null, (int[]) null, false, true);
           }
-          hb.field_x = new StandardContentDialog(DialogHostState.field_a, TextureMetadata.field_k);
-          DialogHostState.field_a.showDialog(hb.field_x, (byte) 113);
+          MandelbrotTextureOperation.field_x = new StandardContentDialog(DialogHostState.field_a, TextureMetadata.field_k);
+          DialogHostState.field_a.showDialog(MandelbrotTextureOperation.field_x, (byte) 113);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

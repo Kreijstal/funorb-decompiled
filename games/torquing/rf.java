@@ -20,9 +20,9 @@ final class rf extends DefaultTextWidgetRenderer {
         }
         IndexedSprite[] var1 = new IndexedSprite[TriangleShadowMask.field_g];
         for (var2 = 0; TriangleShadowMask.field_g > var2; var2++) {
-          var1[var2] = new IndexedSprite(GuestPlayConfirmationForm.field_E, rh.field_d, PacketBuffer.field_o[var2], LabeledWidgetContainer.field_G[var2], MenuScreenState.field_b[var2], PasswordValidator.field_o[var2], pn.field_b[var2], cq.field_y);
+          var1[var2] = new IndexedSprite(GuestPlayConfirmationForm.field_E, rh.field_d, PacketBuffer.field_o[var2], LabeledWidgetContainer.field_G[var2], MenuScreenState.field_b[var2], PasswordValidator.field_o[var2], pn.field_b[var2], SelectiveColorScaleTextureOperation.field_y);
         }
-        go.b(0);
+        TileTextureOperation.b(0);
         return var1;
     }
 
@@ -65,7 +65,7 @@ final class rf extends DefaultTextWidgetRenderer {
           var7 = stackIn_15_0;
           stackIn_18_0 = (!param3) ? 7105644 : 16777215;
           var8 = stackIn_18_0;
-          wp.a(param1 + (param4.y + (-this.field_s[0].field_u + param4.height >> 1)), var7, param4.width, false, param4.x + param2, this.field_s);
+          StripePatternTextureOperation.a(param1 + (param4.y + (-this.field_s[0].field_u + param4.height >> 1)), var7, param4.width, false, param4.x + param2, this.field_s);
           this.field_m.drawParagraph(param4.text, param2 + param4.x, -2 + (param1 + param4.y), param4.width, param4.height, var8, -1, 1, 1, this.field_m.field_x);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

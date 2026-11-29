@@ -66,7 +66,7 @@ final class le {
           return;
         }
         try {
-          kc.field_z.addFirst((byte) 54, param2);
+          ToneCurveTextureOperation.field_z.addFirst((byte) 54, param2);
           ii.sendLevelCompletionUpdate(32, param1, param2);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "le.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
