@@ -721,11 +721,11 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (var4 != 0L &&
             var4 < var2_long) {
           }
-          fieldTemp$1 = jk.field_a;
-          jk.field_a = jk.field_a + 1;
+          fieldTemp$1 = MenuTransitionSupport.field_a;
+          MenuTransitionSupport.field_a = MenuTransitionSupport.field_a + 1;
           if (fieldTemp$1 > 50) {
             cf.field_c = true;
-            jk.field_a = jk.field_a - 50;
+            MenuTransitionSupport.field_a = MenuTransitionSupport.field_a - 50;
             k.field_d.setSize(wk.field_d, MouseInputHandler.field_a);
             k.field_d.setVisible(true);
             boolean decompiledSharedTail0 = (un.field_b != null &&
@@ -985,7 +985,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               wk.field_d = param4;
               DisplayNameSelectionPanel.field_G = param4;
               vk.field_B = this;
-              dq.field_m = param0;
+              WidgetTheme.field_m = param0;
               hg.field_a = 0;
               MouseInputHandler.field_a = param3;
               mi.field_s = param3;

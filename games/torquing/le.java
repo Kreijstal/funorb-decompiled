@@ -28,7 +28,7 @@ final class le {
           MenuSelectionInput.field_a = new VertexMesh[var3];
           eo.field_d = new int[var3][];
           for (var4 = 0; var4 < var3; var4++) {
-            MenuSelectionInput.field_a[var4] = MenuScreen.a(255, var9);
+            MenuSelectionInput.field_a[var4] = MenuScreen.decodePackedVertexMesh(255, var9);
           }
           var11.j(-128);
           if (param0 != 6) {

@@ -14,7 +14,7 @@ final class MenuScreen {
     private int field_j;
     private int field_e;
 
-    private final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    private final void drawHighlightedRoundedPanel(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         SoftwareRasterizer.fillRoundedRectangle(param1, param7, param5, param4, 7, param0);
         SoftwareRasterizer.drawRoundedRectangleOutline(param1, param7, param5, param4, 7, param6);
         int var10 = 121 % ((-55 - param3) / 58);
@@ -31,7 +31,7 @@ final class MenuScreen {
         SoftwareRasterizer.restoreClip(var13);
     }
 
-    final void a(boolean param0, int param1, int param2, int param3) {
+    final void drawMenuOption(boolean param0, int param1, int param2, int param3) {
         int stackIn_3_0 = 0;
         int stackIn_19_0 = 0;
         int stackIn_22_0 = 0;
@@ -87,8 +87,8 @@ final class MenuScreen {
         String var23 = null;
         String var24 = null;
         var22 = Torquing.field_u;
-        var5 = this.b(param2, 1);
-        var6 = var5 + this.a((byte) -125, param2) >> 1;
+        var5 = this.getOptionLeft(param2, 1);
+        var6 = var5 + this.getOptionRight((byte) -125, param2) >> 1;
         var7 = de.field_c[this.field_h];
         var8 = rf.field_q[this.field_h][param2];
         var23 = hb.field_u[var8];
@@ -160,13 +160,13 @@ final class MenuScreen {
                   k.field_e >= (-2 + param1) &&
                   n.field_t < (FullscreenStatusDialog.field_N.charWidth((char)(49 + var21)) + (var20 + 3)) &&
                   k.field_e < (24 + FullscreenStatusDialog.field_N.field_t + (param1 + 6))) {
-                  this.a(15000804, -3 + var20, 11184810, 82, 8 + (FullscreenStatusDialog.field_N.field_t + 24), 6 + FullscreenStatusDialog.field_N.charWidth((char)(var21 + 49)), 1052688, param1 - 2);
+                  this.drawHighlightedRoundedPanel(15000804, -3 + var20, 11184810, 82, 8 + (FullscreenStatusDialog.field_N.field_t + 24), 6 + FullscreenStatusDialog.field_N.charWidth((char)(var21 + 49)), 1052688, param1 - 2);
                 } else if (~var21 != ~var18 &&
                   var21 <= var19) {
-                  this.a(14211288, -3 + var20, 8947848, 7, FullscreenStatusDialog.field_N.field_t + 24 + 8, 6 + FullscreenStatusDialog.field_N.charWidth((char)(49 + var21)), 8947848, -2 + param1);
+                  this.drawHighlightedRoundedPanel(14211288, -3 + var20, 8947848, 7, FullscreenStatusDialog.field_N.field_t + 24 + 8, 6 + FullscreenStatusDialog.field_N.charWidth((char)(49 + var21)), 8947848, -2 + param1);
                 }
               } else {
-                this.a(10526880, var20 - 3, 1052688, -121, 8 + (24 + FullscreenStatusDialog.field_N.field_t), FullscreenStatusDialog.field_N.charWidth((char)(49 + var21)) + 6, 11184810, -2 + param1);
+                this.drawHighlightedRoundedPanel(10526880, var20 - 3, 1052688, -121, 8 + (24 + FullscreenStatusDialog.field_N.field_t), FullscreenStatusDialog.field_N.charWidth((char)(49 + var21)) + 6, 11184810, -2 + param1);
               }
               FullscreenStatusDialog.field_Q.field_O[8][1] = 16776960;
               stackIn_85_0 = FullscreenStatusDialog.field_Q;
@@ -298,17 +298,17 @@ final class MenuScreen {
                 !(n.field_t < (var15 + var17_ref_t.field_s + 3)) ||
                 !(3 + (var17_ref_t.field_u + param1) > k.field_e)) {
                 if (var14 >= var16) {
-                  this.a(14211288, var15 - 3, 8947848, 111, var17_ref_t.field_u + 6, 6 + var17_ref_t.field_s, 8947848, -3 + param1);
+                  this.drawHighlightedRoundedPanel(14211288, var15 - 3, 8947848, 111, var17_ref_t.field_u + 6, 6 + var17_ref_t.field_s, 8947848, -3 + param1);
                   rp.field_b[var16 + 8].draw(var15, param1);
                 } else {
                   var17_ref_t.drawWithOpacity(var15, param1, 96);
                 }
               } else {
-                this.a(15000804, -3 + var15, 11184810, param3 + 72, var17_ref_t.field_u + 6, 6 + var17_ref_t.field_s, 1052688, -3 + param1);
+                this.drawHighlightedRoundedPanel(15000804, -3 + var15, 11184810, param3 + 72, var17_ref_t.field_u + 6, 6 + var17_ref_t.field_s, 1052688, -3 + param1);
                 rp.field_b[var16 + 16].draw(var15, param1);
               }
             } else {
-              this.a(10526880, var15 - 3, 1052688, -123, 6 + var17_ref_t.field_u, var17_ref_t.field_s + 6, 11184810, -3 + param1);
+              this.drawHighlightedRoundedPanel(10526880, var15 - 3, 1052688, -123, 6 + var17_ref_t.field_u, var17_ref_t.field_s + 6, 11184810, -3 + param1);
               rp.field_b[24 + var16].draw(var15, param1);
             }
             var15 = var15 + (var17_ref_t.field_s + 10);
@@ -353,7 +353,7 @@ final class MenuScreen {
         }
     }
 
-    final int a(int param0, int param1) {
+    final int getOptionTop(int param0, int param1) {
         if (param0 != 23) {
           field_f = (String[]) null;
         }
@@ -363,7 +363,7 @@ final class MenuScreen {
         return ok.field_C[this.field_h] + de.field_c[this.field_h] * param1;
     }
 
-    private final int a(int param0, int param1, int param2) {
+    private final int findOptionAt(int param0, int param1, int param2) {
         int stackIn_104_0 = 0;
         int var4 = 0;
         int var5 = 0;
@@ -553,7 +553,7 @@ final class MenuScreen {
                 var10Lifetime1 != 14 ||
                 var15 != 0) {
                 var17 = hb.field_u[var10Lifetime1];
-                if (this.c(4, var9Lifetime1)) {
+                if (this.isMenuOptionEnabled(4, var9Lifetime1)) {
                   if (var17 != null) {
                     var12Lifetime1 = var8Lifetime1Lifetime1 + (var7 >> 1);
                     var13_intLifetime1 = MatchingFieldValidator.field_m.stringWidth(var17);
@@ -587,7 +587,7 @@ final class MenuScreen {
         return stackIn_104_0;
     }
 
-    final static VertexMesh a(int param0, IsaacPacketBuffer param1) {
+    final static VertexMesh decodePackedVertexMesh(int param0, IsaacPacketBuffer param1) {
         int stackIn_19_0 = 0;
         int stackIn_19_1 = 0;
         VertexMesh stackIn_24_0 = null;
@@ -685,10 +685,10 @@ final class MenuScreen {
         }
     }
 
-    private final int b(int param0, int param1) {
+    private final int getOptionLeft(int param0, int param1) {
         int discarded$0 = 0;
         if (param1 != 1) {
-          discarded$0 = this.a((byte) -37, -11);
+          discarded$0 = this.getOptionRight((byte) -37, -11);
         }
         if (rf.field_x[this.field_h]) {
           return ok.field_C[this.field_h] + de.field_c[this.field_h] * param0;
@@ -714,20 +714,20 @@ final class MenuScreen {
           var3 = 2;
         }
         if (this.field_h != 11) {
-          this.field_a.initializeSelection(this.a(n.field_t, 126, k.field_e), (byte) 83, param1, var3);
+          this.field_a.initializeSelection(this.findOptionAt(n.field_t, 126, k.field_e), (byte) 83, param1, var3);
         }
         this.field_i = 0;
         this.field_e = -1;
     }
 
-    private final void a(int param0, byte param1, boolean param2) {
-        this.a(rf.field_q[this.field_h][param0], param2, -73, false);
+    private final void activateOptionAtIndex(int param0, byte param1, boolean param2) {
+        this.dispatchMenuAction(rf.field_q[this.field_h][param0], param2, -73, false);
         if (param1 < 77) {
-          this.a(-36, 41, 69, 35, -99, 97, 24, 76);
+          this.drawHighlightedRoundedPanel(-36, 41, 69, 35, -99, 97, 24, 76);
         }
     }
 
-    private final Sprite e(int param0, int param1) {
+    private final Sprite renderLevelPreview(int param0, int param1) {
         Sprite var3 = null;
         int[] var3_array = null;
         int var4 = 0;
@@ -858,7 +858,7 @@ final class MenuScreen {
         return var6;
     }
 
-    private final void a(int param0) {
+    private final void handleMenuPointerInput(int param0) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int stackIn_27_0 = 0;
@@ -981,12 +981,12 @@ final class MenuScreen {
           this.field_j = wh.field_s;
           this.field_b = re.field_c;
         }
-        this.field_a.updatePointerSelection(true, this.a(n.field_t, 88, k.field_e), this.a(wh.field_s, 126, re.field_c));
+        this.field_a.updatePointerSelection(true, this.findOptionAt(n.field_t, 88, k.field_e), this.findOptionAt(wh.field_s, 126, re.field_c));
         if (param0 != 60) {
           return;
         }
         if (this.field_a.field_g != -1) {
-          this.a(this.d(118, this.field_a.field_g), (byte) 96, true);
+          this.activateOptionAtIndex(this.mapSelectionToOptionIndex(118, this.field_a.field_g), (byte) 96, true);
         }
     }
 
@@ -1028,17 +1028,17 @@ final class MenuScreen {
             default:
               break;
             case 2:
-              this.a(1, true, -54, true);
+              this.dispatchMenuAction(1, true, -54, true);
               if (var8 == 0) {
                 break;
               }
             case 1:
-              this.a(1, false, param1 + 22924, true);
+              this.dispatchMenuAction(1, false, param1 + 22924, true);
               if (var8 == 0) {
                 break;
               }
             case 3:
-              this.a(24, true, 95, true);
+              this.dispatchMenuAction(24, true, 95, true);
               break;
           }
         }
@@ -1082,7 +1082,7 @@ final class MenuScreen {
                 }
                 if (stackIn_59_0 == stackIn_59_1) {
                   if (this.field_h == 1) {
-                    this.a(4, false, 71, true);
+                    this.dispatchMenuAction(4, false, 71, true);
                     continue;
                   }
                   if (3 != this.field_h) {
@@ -1098,16 +1098,16 @@ final class MenuScreen {
                     if (this.field_h == 11) {
                       continue;
                     }
-                    this.a(12, false, -126, true);
+                    this.dispatchMenuAction(12, false, -126, true);
                     continue;
                   }
-                  this.a(8, false, -84, true);
+                  this.dispatchMenuAction(8, false, -84, true);
                   continue;
                 }
-                this.a((byte) 79);
+                this.handleMenuKeyInput((byte) 79);
               }
               if (decompiledFrameCompleted2) {
-                this.a(60);
+                this.handleMenuPointerInput(60);
               }
             }
             if (decompiledFrameCompleted2) {
@@ -1188,7 +1188,7 @@ final class MenuScreen {
         ((Torquing) (Object) stackIn_38_0).transitionGameScreen(stackIn_38_1, stackIn_38_2, stackIn_38_3, stackIn_39_4);
     }
 
-    private final void a(boolean param0, byte param1) {
+    private final void drawAchievementGallery(boolean param0, byte param1) {
         int stackIn_5_0 = 0;
         boolean stackIn_8_0 = false;
         int stackIn_16_0 = 0;
@@ -1223,7 +1223,7 @@ final class MenuScreen {
         var19 = Torquing.field_u;
         var4 = 85;
         if (param1 >= -117) {
-          this.a(false, 21, -18, 62);
+          this.drawMenuOption(false, 21, -18, 62);
         }
         if (!param0) {
           stackIn_5_0 = fa.field_b;
@@ -1455,7 +1455,7 @@ final class MenuScreen {
         }
     }
 
-    final boolean c(int param0, int param1) {
+    final boolean isMenuOptionEnabled(int param0, int param1) {
         if (this.field_h == param0) {
           if (param1 == 0 &&
             a.field_e == 0) {
@@ -1471,7 +1471,7 @@ final class MenuScreen {
         return true;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void fillCircleWithBorder(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         RuntimeException runtimeException = null;
         int var7_int = 0;
         int var8 = 0;
@@ -1599,7 +1599,7 @@ final class MenuScreen {
         }
     }
 
-    private final void a(int param0, boolean param1, int param2, boolean param3) {
+    private final void dispatchMenuAction(int param0, boolean param1, int param2, boolean param3) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int stackIn_60_0 = 0;
@@ -2408,7 +2408,7 @@ final class MenuScreen {
         field_d = null;
     }
 
-    private final int a(byte param0, int param1) {
+    private final int getOptionRight(byte param0, int param1) {
         if (rf.field_x[this.field_h]) {
           return ok.field_C[this.field_h] + de.field_c[this.field_h] * (1 + param1);
         }
@@ -2511,14 +2511,14 @@ final class MenuScreen {
         regionExit1: {
           boolean decompiledFrameCompleted0 = true;
           if (this.field_h == 2) {
-            this.a(120, (byte) 92);
+            this.drawHighscoreTable(120, (byte) 92);
             if (var8 == 0) {
               break regionExit1;
             }
           }
           if (this.field_h == 3) {
             if (!UnderlinedTextRenderer.isGuestSession((byte) 95)) {
-              this.a(27, (byte) 107);
+              this.drawHighscoreTable(27, (byte) 107);
               if (var8 == 0) {
                 break regionExit1;
               }
@@ -2601,7 +2601,7 @@ final class MenuScreen {
                 var13.addFlexibleVerticalSpace((byte) -109, 30);
                 var10.justifyPanelContents(0);
                 TriangleShadowMask.field_l[rn.field_j].drawPanel(51, -116, 195);
-                this.e(param0 ^ 733, rn.field_j).drawOpaque(414, 216);
+                this.renderLevelPreview(param0 ^ 733, rn.field_j).drawOpaque(414, 216);
                 SoftwareRasterizer.drawRectangleOutline(414, 216, 160, 120, 16777215);
                 SoftwareRasterizer.drawRectangleOutline(413, 215, 162, 122, 0);
                 var3 = 195;
@@ -2658,7 +2658,7 @@ final class MenuScreen {
                 }
                 stackIn_96_0 = (this.field_h == 6) ? 0 : 1;
                 var2Lifetime3 = stackIn_96_0;
-                this.a(var2Lifetime3 != 0, (byte) -128);
+                this.drawAchievementGallery(var2Lifetime3 != 0, (byte) -128);
                 var3 = 168;
                 SoftwareRasterizer.drawHorizontalLine(33, var3, 573, 3355443);
                 SoftwareRasterizer.drawHorizontalLine(31, 1 + var3, 577, 15116313);
@@ -2674,13 +2674,13 @@ final class MenuScreen {
         var2Lifetime1 = 0;
         boolean decompiledNaturalLoopExit0 = false;
         while (!(decompiledNaturalLoopExit0 = (!(var2Lifetime1 < this.field_a.field_i)))) {
-          stackOut_103_0 = this.c(4, var2Lifetime1);
+          stackOut_103_0 = this.isMenuOptionEnabled(4, var2Lifetime1);
           stackIn_111_0 = stackOut_103_0 ? 1 : 0;
           stackIn_104_0 = stackOut_103_0;
           if (var8 == 0) {
             if (stackIn_104_0) {
               stackIn_108_1 = (~var2Lifetime1 == ~this.field_a.field_g);
-              this.a(stackIn_108_1, this.a(23, var2Lifetime1), var2Lifetime1, 0);
+              this.drawMenuOption(stackIn_108_1, this.getOptionTop(23, var2Lifetime1), var2Lifetime1, 0);
             }
             var2Lifetime1++;
             continue;
@@ -2725,7 +2725,7 @@ final class MenuScreen {
           if (var2Lifetime2 > (var5Lifetime1 + 10)) {
             var6 = dd.field_b;
             if (UnderlinedTextRenderer.isGuestSession((byte) 115)) {
-              var6 = v.field_j;
+              var6 = WidgetVisualStyle.field_j;
             }
           }
           if (var6 != null) {
@@ -2735,7 +2735,7 @@ final class MenuScreen {
         return;
     }
 
-    private final void a(byte param0) {
+    private final void handleMenuKeyInput(byte param0) {
         int decompiledRegionSelector0 = 0;
         Throwable decompiledCaughtException = null;
         int var2 = 0;
@@ -2885,7 +2885,7 @@ final class MenuScreen {
           }
           if (decompiledFrameRemainder2) {
             if (param0 < 65) {
-              this.a(-115, (byte) 99);
+              this.drawHighscoreTable(-115, (byte) 99);
             }
             var2Lifetime1 = this.field_a.field_g;
             if (!rf.field_x[this.field_h]) {
@@ -2897,7 +2897,7 @@ final class MenuScreen {
               this.field_a.handleHorizontalNavigation(false);
             }
             if (~var2Lifetime1 != ~this.field_a.field_g &&
-              !this.c(4, this.field_a.field_g)) {
+              !this.isMenuOptionEnabled(4, this.field_a.field_g)) {
               if (!rf.field_x[this.field_h]) {
                 this.field_a.handleVerticalNavigation(0);
                 if (var4 != 0) {
@@ -2913,7 +2913,7 @@ final class MenuScreen {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
           if (this.field_a.field_g != -1) {
-            this.a(this.d(-76, this.field_a.field_g), (byte) 109, false);
+            this.activateOptionAtIndex(this.mapSelectionToOptionIndex(-76, this.field_a.field_g), (byte) 109, false);
           }
           throw MenuScreen.<RuntimeException>throwUnchecked(var3);
         }
@@ -2921,17 +2921,17 @@ final class MenuScreen {
           decompiledRegionSelector0 != 1 &&
           decompiledRegionSelector0 != 2) {
           if (this.field_a.field_g != -1) {
-            this.a(this.d(-76, this.field_a.field_g), (byte) 109, false);
+            this.activateOptionAtIndex(this.mapSelectionToOptionIndex(-76, this.field_a.field_g), (byte) 109, false);
           }
           return;
         }
         if (this.field_a.field_g == -1) {
           return;
         }
-        this.a(this.d(-76, this.field_a.field_g), (byte) 109, false);
+        this.activateOptionAtIndex(this.mapSelectionToOptionIndex(-76, this.field_a.field_g), (byte) 109, false);
     }
 
-    private final int d(int param0, int param1) {
+    private final int mapSelectionToOptionIndex(int param0, int param1) {
         int var3 = -21 % ((8 - param0) / 51);
         if (this.field_h != 11) {
           return param1;
@@ -2942,7 +2942,7 @@ final class MenuScreen {
         return -param1 + 1;
     }
 
-    private final void a(int param0, byte param1) {
+    private final void drawHighscoreTable(int param0, byte param1) {
         int stackIn_34_0 = 0;
         int stackIn_34_1 = 0;
         int var3 = 0;
@@ -2976,7 +2976,7 @@ final class MenuScreen {
           IterableNodeHashTable.field_c = SpriteBase.getOrRequestHighscoreTable(11, 3, 1, (byte) 44, 10);
         }
         if (param1 < 45) {
-          this.a(-7, 127, -114, -69, 82, 6, 92, -22);
+          this.drawHighlightedRoundedPanel(-7, 127, -114, -69, 82, 6, 92, -22);
         }
         regionExit1: {
           boolean decompiledFrameRemainder0 = true;

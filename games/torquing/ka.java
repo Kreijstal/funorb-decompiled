@@ -268,7 +268,7 @@ final class ka extends IntrusiveNode {
             }
           }
           bh.field_b = vk.field_A + var3_intLifetime1 - (var3_intLifetime1 >> 1);
-          v.field_a = -(var3_intLifetime1 >> 1) + vk.field_A;
+          WidgetVisualStyle.field_a = -(var3_intLifetime1 >> 1) + vk.field_A;
           ii.field_k = (WidgetContainer.field_z + ModalDialogHost.field_D << 1) * kb.field_g.field_i;
           for (var4Lifetime2 = 0; wh.field_z.length > var4Lifetime2; var4Lifetime2++) {
             stackIn_116_0 = ii.field_k;

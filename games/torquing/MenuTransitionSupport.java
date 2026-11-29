@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jk {
+final class MenuTransitionSupport {
     static int field_a;
     static String field_b;
 
-    final static void a(byte param0) {
+    final static void drawTitleMenuTransition(byte param0) {
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -24,8 +24,8 @@ final class jk {
               nh.field_l.drawOpaque(0, nn.field_e);
               var5 = vo.field_f[0];
               for (var2 = 0; var2 < var5.field_a.field_i; var2++) {
-                if (var5.c(4, var2)) {
-                  var5.a(false, var5.a(23, var2) + nn.field_e, var2, 0);
+                if (var5.isMenuOptionEnabled(4, var2)) {
+                  var5.drawMenuOption(false, var5.getOptionTop(23, var2) + nn.field_e, var2, 0);
                 }
               }
               AlphaWidgetContainer.field_F.drawTranslucentSprite(false, hb.field_s, ra.field_e);
@@ -45,7 +45,7 @@ final class jk {
           SoftwareRasterizer.drawRectangleOutline(0, 0, 640, 480, 16777215);
           if (param0 >= -32) {
             var4 = (String) null;
-            jk.a((String) null, (byte) -13, true);
+            MenuTransitionSupport.showWaitingDialog((String) null, (byte) -13, true);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -55,10 +55,10 @@ final class jk {
         }
     }
 
-    final static void a(String param0, byte param1, boolean param2) {
+    final static void showWaitingDialog(String param0, byte param1, boolean param2) {
         try {
           if (param1 != -79) {
-            jk.resetStaticState(81);
+            MenuTransitionSupport.resetStaticState(81);
           }
           ArchiveRequest.field_t = param2;
           aq.field_c = true;

@@ -135,7 +135,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           return;
         }
         try {
-          jk.a(ii.field_m, (byte) -79, param0);
+          MenuTransitionSupport.showWaitingDialog(ii.field_m, (byte) -79, param0);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "fm.F(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

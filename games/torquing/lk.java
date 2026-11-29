@@ -6,7 +6,7 @@ final class lk extends am {
     private int field_s;
     private int field_w;
     private int field_u;
-    static dq field_v;
+    static WidgetTheme field_v;
 
     public lk() {
         super(1, false);
@@ -62,7 +62,7 @@ final class lk extends am {
                   }
                 }
                 if (param1 <= 16) {
-                  field_v = (dq) null;
+                  field_v = (WidgetTheme) null;
                 }
                 if (var5 <= 0) {
                   return null;

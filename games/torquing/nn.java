@@ -179,7 +179,7 @@ final class nn {
             stackIn_13_2 = null;
             stackIn_13_3 = null;
             stackIn_13_4 = InteractiveWidget.field_B.getCodeBase();
-            stackIn_13_5 = new StringBuilder().append("clienterror.ws?c=").append(dq.field_m).append("&u=");
+            stackIn_13_5 = new StringBuilder().append("clienterror.ws?c=").append(WidgetTheme.field_m).append("&u=");
             if (null == ClientMusicState.field_b) {
               stackIn_14_2 = null;
               stackIn_14_3 = null;

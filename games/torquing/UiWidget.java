@@ -92,7 +92,7 @@ class UiWidget extends IntrusiveNode {
               }
             }
             if ((MouseInputHandler.field_d == 0) &&
-              (v.field_b != 0)) {
+              (WidgetVisualStyle.field_b != 0)) {
               this.pointerReleased(param2, param1, n.field_t, (byte) 111, this, k.field_e);
               var6 = lp.field_d;
               if (var6 != null) {
@@ -112,7 +112,7 @@ class UiWidget extends IntrusiveNode {
               this.blur((byte) 113);
             }
           }
-          v.field_b = MouseInputHandler.field_d;
+          WidgetVisualStyle.field_b = MouseInputHandler.field_d;
           NodeHashTableIterator.a(this.getTooltipText(0), -1);
           stackIn_46_0 = param0;
           return stackIn_46_0;
@@ -659,7 +659,7 @@ class UiWidget extends IntrusiveNode {
           }
           var5 = ShadowMaskContribution.getHoveredControlTooltip(0);
           if (null != var5) {
-            ah.field_c.a(FrameTimer.field_a, var5, ScaledRectangle.field_i, 105);
+            ah.field_c.drawTooltip(FrameTimer.field_a, var5, ScaledRectangle.field_i, 105);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

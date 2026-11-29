@@ -86,7 +86,7 @@ final class lc extends ro {
           qg.field_z >= param1 + param5 &&
           Bzip2State.field_q <= param3 - param5 &&
           param3 + param5 <= LevelCompletionUpdate.field_p) {
-          MenuScreen.a(param0, param1, param5, param6, param3, 15783, param4);
+          MenuScreen.fillCircleWithBorder(param0, param1, param5, param6, param3, 15783, param4);
         } else {
           RandomAccessCacheFile.a(-15788, param1, param3, param6, param5, param0, param4);
         }

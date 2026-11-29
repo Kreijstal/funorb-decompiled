@@ -108,7 +108,7 @@ public final class Torquing extends NetworkGameClient {
           ke.clearStaticReferences(-18242);
           vi.clearStaticReferences();
           ua.a(param0 - 10);
-          jk.resetStaticState(param0 - 4);
+          MenuTransitionSupport.resetStaticState(param0 - 4);
           ClientException.resetStaticState(2712);
           MouseInputHandler.a(18133);
           MouseWheelInput.clearStaticReferences(0);
@@ -387,7 +387,7 @@ public final class Torquing extends NetworkGameClient {
           FullscreenNoticeType.clearStaticReferences((byte) 84);
           TriangleContactSupport.clearStaticReferences(126);
           ChecksummedPayloadRequest.clearStaticReferences(-37);
-          v.clearStaticReferences((byte) 123);
+          WidgetVisualStyle.clearStaticReferences((byte) 123);
           PolygonShadowCaster.clearStaticReferences(106);
           ActiveSampleStreamNode.clearStaticReferences(5);
           AccountNameAvailabilityValidator.c((byte) -124);
@@ -2051,7 +2051,7 @@ public final class Torquing extends NetworkGameClient {
           if (0 == SpriteBase.field_h) {
             k.a(0, 1);
             nc.a(0, true);
-            jk.a((byte) -118);
+            MenuTransitionSupport.drawTitleMenuTransition((byte) -118);
             return;
           }
           var2_int = oo.field_b >> 1;

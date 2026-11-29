@@ -3,7 +3,7 @@
  */
 class ah extends qf {
     static AccountConnectionPhase field_b;
-    static dq field_c;
+    static WidgetTheme field_c;
 
     final static int sampleFixedPointSine(byte param0, int param1) {
         int stackIn_5_0 = 0;
@@ -27,7 +27,7 @@ class ah extends qf {
           }
           return stackIn_15_0;
         }
-        field_c = (dq) null;
+        field_c = (WidgetTheme) null;
         param1 = param1 & 8191;
         if (param1 < 4096) {
           if (param1 < 2048) {

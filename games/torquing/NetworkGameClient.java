@@ -170,7 +170,7 @@ abstract class NetworkGameClient extends GameApplet {
                     dc.a(256, ra.field_b, param0 - 21);
                   } else {
                     if (DraggableWidgetContainer.field_J != 5) {
-                      dc.a(256, jk.field_b, 2);
+                      dc.a(256, MenuTransitionSupport.field_b, 2);
                     } else {
                       dc.a(5, UsernameLoginCredentials.field_d, 2);
                     }

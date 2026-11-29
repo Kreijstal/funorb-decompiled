@@ -172,16 +172,16 @@ final class qo extends am {
 
     final static void a(int param0, int param1, int param2, byte param3, int param4) {
         if (-param1 + param4 < RasterBuffer.field_e) {
-          v.a(param2, param4, param0, (byte) 77, param1);
+          WidgetVisualStyle.fillClippedCircle(param2, param4, param0, (byte) 77, param1);
         } else {
           if (param1 + param4 > qg.field_z) {
-            v.a(param2, param4, param0, (byte) 77, param1);
+            WidgetVisualStyle.fillClippedCircle(param2, param4, param0, (byte) 77, param1);
           } else {
             if (-param1 + param2 < Bzip2State.field_q) {
-              v.a(param2, param4, param0, (byte) 77, param1);
+              WidgetVisualStyle.fillClippedCircle(param2, param4, param0, (byte) 77, param1);
             } else {
               if (param2 + param1 > LevelCompletionUpdate.field_p) {
-                v.a(param2, param4, param0, (byte) 77, param1);
+                WidgetVisualStyle.fillClippedCircle(param2, param4, param0, (byte) 77, param1);
               } else {
                 r.a(param4, param1, -121, param0, param2);
               }

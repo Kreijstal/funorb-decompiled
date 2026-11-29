@@ -13,7 +13,7 @@ final class LoginCredentialKind {
         ff.field_a = true;
         cf.field_f = true;
         dc.field_a.closeAllDialogs(21);
-        jk.a(MenuLayer.field_a, (byte) -79, false);
+        MenuTransitionSupport.showWaitingDialog(MenuLayer.field_a, (byte) -79, false);
     }
 
     final static void reloadAppletPage(int param0, java.applet.Applet param1) {

@@ -27,7 +27,7 @@ final class mk {
     }
 
     final static void a(boolean param0) {
-        v.field_j = dd.field_b + LogoIntroResources.field_b + TriangleShadowMask.field_f + LogoIntroResources.field_b + mb.field_a;
+        WidgetVisualStyle.field_j = dd.field_b + LogoIntroResources.field_b + TriangleShadowMask.field_f + LogoIntroResources.field_b + mb.field_a;
         if (!param0) {
           field_b = (RasterBuffer) null;
         }

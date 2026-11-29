@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dq {
+final class WidgetTheme {
     int field_b;
     int field_c;
     int field_h;
@@ -19,7 +19,7 @@ final class dq {
     int field_d;
     private boolean field_o;
 
-    private final void a(String param0, int param1, int param2, byte param3) {
+    private final void drawSingleLineTooltip(String param0, int param1, int param2, byte param3) {
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -61,34 +61,34 @@ final class dq {
         }
     }
 
-    final void a(BitmapFont param0, byte param1) {
+    final void initializeDefaultStyles(BitmapFont param0, byte param1) {
         DefaultTextWidgetRenderer var18 = null;
-        se var4 = null;
+        StatefulWidgetRenderer var4 = null;
         Sprite[] var5 = null;
         ArgbSprite var17 = null;
         ArgbSprite var19 = null;
         int var7_int = 0;
-        se var6 = null;
-        se var7 = null;
+        StatefulWidgetRenderer var6 = null;
+        StatefulWidgetRenderer var7 = null;
         ld discarded$0 = null;
         rn discarded$1 = null;
-        se var8 = null;
+        StatefulWidgetRenderer var8 = null;
         Sprite[] var9 = null;
         Sprite[] var10 = null;
         Sprite dupTemp$2 = null;
-        se var11 = null;
-        se var12 = null;
+        StatefulWidgetRenderer var11 = null;
+        StatefulWidgetRenderer var12 = null;
         Sprite var13 = null;
-        se var14 = null;
-        se var20 = null;
+        StatefulWidgetRenderer var14 = null;
+        StatefulWidgetRenderer var20 = null;
         int var15 = Torquing.field_u;
-        se var14Lifetime1;
-        se var14Lifetime2;
+        StatefulWidgetRenderer var14Lifetime1;
+        StatefulWidgetRenderer var14Lifetime2;
         try {
           var18 = new DefaultTextWidgetRenderer(param0, 2, 2, 2236962, 1, 1, 1, param0.field_t + param0.field_x + 2);
           this.field_n = (WidgetRenderer) ((Object) var18);
           var18.field_h = 16777215;
-          var4 = new se();
+          var4 = new StatefulWidgetRenderer();
           var18.copyStyleTo(-97, var4);
           this.field_b = -1;
           var4.field_b = 11711154;
@@ -101,9 +101,9 @@ final class dq {
           this.field_p = 3;
           this.field_e = 15658734;
           this.field_c = 5592405;
-          var4.a(0, 4).a((byte) 101, 15658734).a(-2, ScaledLine.createSolidNineSlice(10066329, 7829367, 8947848, (byte) -124));
-          var4.a(1, 4).a(-2, ScaledLine.createSolidNineSlice(10066329, 13421772, 11184810, (byte) -124));
-          var4.a(3, 4).a(-2, ScaledLine.createSolidNineSlice(7829367, 10066329, 8947848, (byte) -124)).a(1, (byte) -113).b((byte) 123, 1);
+          var4.createStyleForState(0, 4).setTextColor((byte) 101, 15658734).setFrameSprites(-2, ScaledLine.createSolidNineSlice(10066329, 7829367, 8947848, (byte) -124));
+          var4.createStyleForState(1, 4).setFrameSprites(-2, ScaledLine.createSolidNineSlice(10066329, 13421772, 11184810, (byte) -124));
+          var4.createStyleForState(3, 4).setFrameSprites(-2, ScaledLine.createSolidNineSlice(7829367, 10066329, 8947848, (byte) -124)).setHorizontalOffset(1, (byte) -113).setVerticalOffset((byte) 123, 1);
           var5 = new Sprite[9];
           var17 = new ArgbSprite(32, 32);
           var19 = var17;
@@ -111,26 +111,26 @@ final class dq {
             var17.field_y[var7_int] = 1077952576;
           }
           var5[4] = (Sprite) ((Object) var19);
-          var4.a(4, 4).a(-86, true).a(-2, var5);
-          var4.a(5, 4).a(-2, MouseInputHandler.a(65793, 0, 0, 0, (byte) 82)).a(-121, true).a((byte) 126, -1);
+          var4.createStyleForState(4, 4).setDrawBeforeApplying(-86, true).setFrameSprites(-2, var5);
+          var4.createStyleForState(5, 4).setFrameSprites(-2, MouseInputHandler.a(65793, 0, 0, 0, (byte) 82)).setDrawBeforeApplying(-121, true).setTextColor((byte) 126, -1);
           this.field_k = (WidgetRenderer) ((Object) var4);
-          var6 = new se(var4, true);
+          var6 = new StatefulWidgetRenderer(var4, true);
           var6.field_f = 0;
-          var7 = new se(var4, true);
+          var7 = new StatefulWidgetRenderer(var4, true);
           var7.field_f = 0;
-          var7.a(0, ProxySocketConnector.a(true, 8947848));
-          var7.a(1, 4).a(-2, ProxySocketConnector.a(true, 11184810)).a((byte) 119, 2236962);
+          var7.setFrameSpritesForStates(0, ProxySocketConnector.a(true, 8947848));
+          var7.createStyleForState(1, 4).setFrameSprites(-2, ProxySocketConnector.a(true, 11184810)).setTextColor((byte) 119, 2236962);
           this.field_i = (WidgetRenderer) ((Object) new oj(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new ld(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new rn(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
-          var8 = new se();
+          var8 = new StatefulWidgetRenderer();
           var18.copyStyleTo(109, var8);
-          var8.a(0, 4).a(-2, ScaledLine.createSolidNineSlice(7829367, 10066329, 15658734, (byte) -124)).a((byte) 126, 1118481).a(-1, -26249);
-          var8.a(4, 4).a(-97, true).a(-2, var5);
+          var8.createStyleForState(0, 4).setFrameSprites(-2, ScaledLine.createSolidNineSlice(7829367, 10066329, 15658734, (byte) -124)).setTextColor((byte) 126, 1118481).setTextShadowColor(-1, -26249);
+          var8.createStyleForState(4, 4).setDrawBeforeApplying(-97, true).setFrameSprites(-2, var5);
           this.field_g = (WidgetRenderer) ((Object) var8);
           if (param1 > -115) {
             String var16 = (String) null;
-            this.a((String) null, 11, 13, (byte) -16);
+            this.drawSingleLineTooltip((String) null, 11, 13, (byte) -16);
           }
           var9 = new Sprite[9];
           var10 = new Sprite[9];
@@ -139,29 +139,29 @@ final class dq {
           dupTemp$2 = var9[4];
           dupTemp$2.field_y = new int[]{6710886, 7829367};
           var10[4].field_y = new int[]{6710886, 7829367};
-          var11 = new se();
-          var12 = new se();
-          var11.a(var9, 0, (byte) 100);
-          var12.a(var10, 0, (byte) 116);
+          var11 = new StatefulWidgetRenderer();
+          var12 = new StatefulWidgetRenderer();
+          var11.setFrameSpritesForState(var9, 0, (byte) 100);
+          var12.setFrameSpritesForState(var10, 0, (byte) 116);
           var13 = new Sprite(7, 4);
           var13.field_y = new int[]{8947848, 8947848, 8947848, 13421772, 8947848, 8947848, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772};
-          var14 = new se(var4, true);
-          var14.a((byte) -57, var13.copy());
+          var14 = new StatefulWidgetRenderer(var4, true);
+          var14.setIconForAllStates((byte) -57, var13.copy());
           var13.rotateClockwise();
-          var14Lifetime1 = new se(var4, true);
-          var14Lifetime1.a((byte) -57, var13.copy());
+          var14Lifetime1 = new StatefulWidgetRenderer(var4, true);
+          var14Lifetime1.setIconForAllStates((byte) -57, var13.copy());
           var13.rotateClockwise();
-          var14Lifetime2 = new se(var4, true);
-          var14Lifetime2.a((byte) -57, var13.copy());
+          var14Lifetime2 = new StatefulWidgetRenderer(var4, true);
+          var14Lifetime2.setIconForAllStates((byte) -57, var13.copy());
           var13.rotateClockwise();
-          var20 = new se(var4, true);
-          var20.a((byte) -57, var13);
+          var20 = new StatefulWidgetRenderer(var4, true);
+          var20.setIconForAllStates((byte) -57, var13);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "dq.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final void a(int param0, String param1, int param2, int param3) {
+    final void drawTooltip(int param0, String param1, int param2, int param3) {
         int var5_int = 0;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -171,9 +171,9 @@ final class dq {
         try {
           var5_int = -61 / ((param3 - 17) / 57);
           if (this.field_o) {
-            this.a(param0, 0, param2, param1);
+            this.drawWrappedTooltip(param0, 0, param2, param1);
           } else {
-            this.a(param1, param2, param0, (byte) -41);
+            this.drawSingleLineTooltip(param1, param2, param0, (byte) -41);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -190,23 +190,23 @@ final class dq {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final void fillThemedHighlight(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         SoftwareRasterizer.fillRectangleAlpha(param3, param5, param1, param2, param6, param4);
         if (param0 != 16777215) {
           String var9 = (String) null;
-          this.a(125, 88, -122, (String) null);
+          this.drawWrappedTooltip(125, 88, -122, (String) null);
         }
     }
 
-    final void a(int param0, int param1, boolean param2, int param3, int param4, int param5) {
+    final void drawThemeDivider(int param0, int param1, boolean param2, int param3, int param4, int param5) {
         SoftwareRasterizer.drawLine(param3, param0, param5, param1, param4);
         if (param2) {
           String var8 = (String) null;
-          this.a(62, (String) null, 56, 0);
+          this.drawTooltip(62, (String) null, 56, 0);
         }
     }
 
-    private final void a(int param0, int param1, int param2, String param3) {
+    private final void drawWrappedTooltip(int param0, int param1, int param2, String param3) {
         RuntimeException stackIn_29_0 = null;
         StringBuilder stackIn_29_1 = null;
         String stackIn_30_2 = null;
@@ -285,7 +285,7 @@ final class dq {
         }
     }
 
-    public dq() {
+    public WidgetTheme() {
         this.field_o = true;
     }
 

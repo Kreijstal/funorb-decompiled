@@ -197,7 +197,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
             ld.a(param1.width + (param0 + param1.x), param0 + param1.x, param1.height + param4 + param1.y, param1.y + param4, (byte) -116);
-            ah.field_c.a(var11, var12, false, var10, this.field_j, var10);
+            ah.field_c.drawThemeDivider(var11, var12, false, var10, this.field_j, var10);
             r.a(126);
           }
           if (!param3) {
@@ -602,7 +602,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               }
             }
             var15 = stackIn_20_0;
-            ah.field_c.a(param3 + 1436133735, -var14 + var15, var13.field_a, this.getUnalignedTextOriginX(var14, param0, param3 ^ -1419356518, param5), this.field_b >>> 24, var13.field_c + param5.field_v + (this.field_p + param5.y) + param4, this.field_b);
+            ah.field_c.fillThemedHighlight(param3 + 1436133735, -var14 + var15, var13.field_a, this.getUnalignedTextOriginX(var14, param0, param3 ^ -1419356518, param5), this.field_b >>> 24, var13.field_c + param5.field_v + (this.field_p + param5.y) + param4, this.field_b);
           }
           r.a(127);
           return;

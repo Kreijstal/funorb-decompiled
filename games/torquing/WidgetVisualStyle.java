@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class v {
+final class WidgetVisualStyle {
     static String field_j;
     private int field_i;
     Sprite field_f;
@@ -14,7 +14,7 @@ final class v {
     static int field_a;
     private int field_d;
 
-    final v a(int param0, boolean param1) {
+    final WidgetVisualStyle setDrawBeforeApplying(int param0, boolean param1) {
         this.field_e = param1 ? true : false;
         if (param0 >= -69) {
           this.field_c = -25;
@@ -23,7 +23,7 @@ final class v {
         return this;
     }
 
-    final void a(int param0, byte param1, UiWidget param2, v param3, int param4, se param5) {
+    final void applyTo(int param0, byte param1, UiWidget param2, WidgetVisualStyle param3, int param4, StatefulWidgetRenderer param5) {
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
         String stackIn_27_2 = null;
@@ -35,8 +35,8 @@ final class v {
         RuntimeException var7 = null;
         try {
           if (this.field_e) {
-            param3.a(param0, param5, param2, param4, (byte) 114);
-            param3.b((byte) -117);
+            param3.draw(param0, param5, param2, param4, (byte) 114);
+            param3.resetAccumulator((byte) -117);
           }
           if (null != this.field_g) {
             param3.field_g = this.field_g;
@@ -90,7 +90,7 @@ final class v {
         }
     }
 
-    final void a(byte param0, v param1) {
+    final void copyTo(byte param0, WidgetVisualStyle param1) {
         try {
           param1.field_i = this.field_i;
           param1.field_e = this.field_e;
@@ -108,17 +108,17 @@ final class v {
         }
     }
 
-    final v b(byte param0, int param1) {
+    final WidgetVisualStyle setVerticalOffset(byte param0, int param1) {
         if (param0 <= 104) {
-          return (v) null;
+          return (WidgetVisualStyle) null;
         }
         this.field_i = param1;
         return this;
     }
 
-    final v a(int param0, byte param1) {
+    final WidgetVisualStyle setHorizontalOffset(int param0, byte param1) {
         if (param1 != -113) {
-          this.a(-26, true);
+          this.setDrawBeforeApplying(-26, true);
           this.field_h = param0;
           return this;
         }
@@ -131,18 +131,18 @@ final class v {
         field_j = null;
     }
 
-    final v a(int param0, int param1) {
+    final WidgetVisualStyle setTextShadowColor(int param0, int param1) {
         if (param1 == -26249) {
           this.field_c = param0;
           return this;
         }
         UiWidget var4 = (UiWidget) null;
-        this.a(-73, (se) null, (UiWidget) null, -90, (byte) 73);
+        this.draw(-73, (StatefulWidgetRenderer) null, (UiWidget) null, -90, (byte) 73);
         this.field_c = param0;
         return this;
     }
 
-    final void a(int param0, se param1, UiWidget param2, int param3, byte param4) {
+    final void draw(int param0, StatefulWidgetRenderer param1, UiWidget param2, int param3, byte param4) {
         BitmapFont stackIn_22_0 = null;
         String stackIn_22_1 = null;
         int stackIn_22_2 = 0;
@@ -244,7 +244,7 @@ final class v {
         }
     }
 
-    final void b(byte param0) {
+    final void resetAccumulator(byte param0) {
         this.field_c = -1;
         this.field_g = null;
         this.field_f = null;
@@ -255,14 +255,14 @@ final class v {
           this.field_k = 0;
           return;
         }
-        v.clearStaticReferences((byte) 1);
+        WidgetVisualStyle.clearStaticReferences((byte) 1);
         this.field_h = 0;
         this.field_d = 256;
         this.field_i = 0;
         this.field_k = 0;
     }
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4) {
+    final static void fillClippedCircle(int param0, int param1, int param2, byte param3, int param4) {
         RuntimeException decompiledCaughtException = null;
         int var5_int = 0;
         RuntimeException var5 = null;
@@ -339,9 +339,9 @@ final class v {
         }
     }
 
-    final v a(byte param0, int param1) {
+    final WidgetVisualStyle setTextColor(byte param0, int param1) {
         if (param0 < 90) {
-          this.a(-70, true);
+          this.setDrawBeforeApplying(-70, true);
           this.field_k = param1;
           return this;
         }
@@ -349,7 +349,7 @@ final class v {
         return this;
     }
 
-    final v a(int param0, Sprite[] param1) {
+    final WidgetVisualStyle setFrameSprites(int param0, Sprite[] param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -375,7 +375,7 @@ final class v {
         }
     }
 
-    v() {
+    WidgetVisualStyle() {
         this.field_f = null;
         this.field_k = -2;
         this.field_h = -2147483648;
