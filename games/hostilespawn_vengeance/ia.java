@@ -123,13 +123,13 @@ final class ia {
             if (param1[var7] == 2) {
               param0.field_l.b(-var3_double, param0.field_c, 126);
               param0.a(8573);
-              if (param1[-ln.field_a.field_d + var7] != 2 &&
+              if (param1[-AccountSessionSnapshot.field_a.field_d + var7] != 2 &&
                 64.0 <= param0.field_c &&
                 192.0 >= param0.field_c) {
                 param0.field_c = -param0.field_c + 128.0;
                 param0.field_e = (int)(-((double)(-param0.field_e + 100) / 1.5) + 100.0);
               } else {
-                if (param1[ln.field_a.field_d + var7] != 2 && (!(64.0 <= param0.field_c) ||
+                if (param1[AccountSessionSnapshot.field_a.field_d + var7] != 2 && (!(64.0 <= param0.field_c) ||
                   !(param0.field_c <= 192.0))) {
                   param0.field_e = (int)(-((double)(-param0.field_e + 100) / 1.5) + 100.0);
                   param0.field_c = -param0.field_c + 128.0;

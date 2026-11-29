@@ -21,14 +21,14 @@ final class ml {
         field_a = null;
     }
 
-    final static ll a(int param0, String param1) {
-        ll stackIn_6_0 = null;
-        ll stackIn_9_0 = null;
-        ll stackIn_15_0 = null;
+    final static AccountValidationError a(int param0, String param1) {
+        AccountValidationError stackIn_6_0 = null;
+        AccountValidationError stackIn_9_0 = null;
+        AccountValidationError stackIn_15_0 = null;
         int stackIn_24_0 = 0;
-        ll stackIn_28_0 = null;
-        ll stackIn_42_0 = null;
-        ll stackIn_46_0 = null;
+        AccountValidationError stackIn_28_0 = null;
+        AccountValidationError stackIn_42_0 = null;
+        AccountValidationError stackIn_46_0 = null;
         RuntimeException stackIn_52_0 = null;
         StringBuilder stackIn_52_1 = null;
         String stackIn_53_2 = null;
@@ -49,7 +49,7 @@ final class ml {
             field_a = (RgbSprite) null;
           }
           if (var2_int == 0) {
-            stackIn_6_0 = gf.field_f;
+            stackIn_6_0 = GamePacketDiagnostics.field_f;
             return stackIn_6_0;
           }
           if (var2_int > 64) {
@@ -299,7 +299,7 @@ final class ml {
             param5.field_z = 4;
             param3.field_i = 14;
             param3.field_e = 1;
-            tk.a(1, fg.field_b, 0, true);
+            StartupAudioAndSamplePlayback.playSoundEffect(1, fg.field_b, 0, true);
           }
           param4[param6] = 3;
           param3.field_e = param3.field_e + 1;

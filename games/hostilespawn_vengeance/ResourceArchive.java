@@ -319,7 +319,7 @@ final class ResourceArchive {
                 cf.a(false, param2, (byte) 28);
                 DualLinkDeque.drawRasterToCanvas(0, param1, (byte) -78, 0);
               } else {
-                ad.a(param1, param0);
+                StartupCanvasAndEntityShadows.drawStartupProgressToCanvas(param1, param0);
               }
             } else {
               SoftwareRasterizer.clearRaster();
@@ -630,7 +630,7 @@ final class ResourceArchive {
             stackIn_34_0 = var12_ref_RuntimeException;
             stackIn_34_1 = new StringBuilder();
             stackIn_35_2 = (param0 != null);
-            throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(" ").append(param1).append(" ").append(var10.length).append(" ").append(pi.computeCrc32Prefix(var10.length, 31465, var10)).append(" ").append(pi.computeCrc32Prefix(-2 + var10.length, 31465, var10)).append(" ").append(this.field_g.field_v[param1]).append(" ").append(this.field_g.field_d).toString());
+            throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(" ").append(param1).append(" ").append(var10.length).append(" ").append(HighscoreRequestAndHudAssets.computeCrc32Prefix(var10.length, 31465, var10)).append(" ").append(HighscoreRequestAndHudAssets.computeCrc32Prefix(-2 + var10.length, 31465, var10)).append(" ").append(this.field_g.field_v[param1]).append(" ").append(this.field_g.field_d).toString());
           }
           if (this.field_i) {
             this.field_d[param1] = null;

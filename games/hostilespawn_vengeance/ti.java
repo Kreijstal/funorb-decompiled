@@ -32,7 +32,7 @@ final class ti implements WidgetRenderer {
     public ti() {
         this.field_e = 1;
         this.field_g = 1;
-        this.field_h = jd.field_s;
+        this.field_h = PendingScoreSubmission.field_s;
     }
 
     final static int a(byte param0) {
@@ -57,11 +57,11 @@ final class ti implements WidgetRenderer {
         int[] var6 = ArchiveProvider.field_c;
         int[] var3 = var6;
         int var4 = param2;
-        var6[var4 >> 5] = ll.bitwiseOr(var6[var4 >> 5], 1 << PcmOutputWorker.bitwiseAnd(31, var4));
+        var6[var4 >> 5] = AccountValidationError.bitwiseOr(var6[var4 >> 5], 1 << PcmOutputWorker.bitwiseAnd(31, var4));
         int[] var7 = bm.field_b;
         var3 = var7;
         var4 = param2;
-        var7[var4 >> 5] = ll.bitwiseOr(var7[var4 >> 5], 1 << PcmOutputWorker.bitwiseAnd(var4, 31));
+        var7[var4 >> 5] = AccountValidationError.bitwiseOr(var7[var4 >> 5], 1 << PcmOutputWorker.bitwiseAnd(var4, 31));
         int var5 = 20 / ((-70 - param1) / 40);
         ac.field_i.addLast(new AchievementNotification(param2), 90);
         if (!StandardContentDialog.p(3)) {

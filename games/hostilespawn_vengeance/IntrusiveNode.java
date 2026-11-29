@@ -159,7 +159,7 @@ class IntrusiveNode {
         int var4_intLifetime2;
         var7 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var2_int = ln.field_a.field_d;
+          var2_int = AccountSessionSnapshot.field_a.field_d;
           if (bm.field_c == 0) {
             var3 = 7500;
             if (rl.field_c != 6) {
@@ -201,8 +201,8 @@ class IntrusiveNode {
                   if (15 == var8.field_i) {
                     var8.field_i = -1;
                     var6 = var8.field_j.getClampedTileIndex(-4);
-                    ln.field_a.field_c[var6] = 0;
-                    ln.field_a.field_f[var6] = 2;
+                    AccountSessionSnapshot.field_a.field_c[var6] = 0;
+                    AccountSessionSnapshot.field_a.field_f[var6] = 2;
                   }
                 }
               } else {

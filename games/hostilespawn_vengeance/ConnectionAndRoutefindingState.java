@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kl {
+final class ConnectionAndRoutefindingState {
     static int[] field_c;
     static int field_a;
     static RgbSprite[][] field_b;
 
-    final static boolean b(int param0) {
+    final static boolean isGameConnectionEstablished(int param0) {
         if (param0 != 50) {
-          kl.b(-84);
+          ConnectionAndRoutefindingState.isGameConnectionEstablished(-84);
           if (UiWidget.field_t == null) {
             return false;
           }
@@ -28,7 +28,7 @@ final class kl {
 
     public static void clearStaticReferences(int param0) {
         if (param0 < 90) {
-          kl.clearStaticReferences(92);
+          ConnectionAndRoutefindingState.clearStaticReferences(92);
           field_c = null;
           field_b = (RgbSprite[][]) null;
           return;

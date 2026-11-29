@@ -408,7 +408,7 @@ final class AgeValidator extends TextFieldValidator {
           AgeValidator.a(-17, (byte) 69, (BitmapFont) null, (String) null, (TextLineMetrics) null);
         }
         if (p.field_m[param1] == null) {
-          p.field_m[param1] = pi.a(10, 6413, 3, EmailFormatValidator.field_p[param1], 1);
+          p.field_m[param1] = HighscoreRequestAndHudAssets.getOrRequestHighscores(10, 6413, 3, EmailFormatValidator.field_p[param1], 1);
         }
     }
 

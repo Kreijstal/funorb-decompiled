@@ -325,10 +325,10 @@ abstract class FrameTimer {
                 j.field_c >= -7 + var5Lifetime1 &&
                 j.field_c < ti.field_j.field_z + var5Lifetime1 + 9 &&
                 CachedArchiveSource.field_m < ti.field_j.field_A + var6Lifetime1) {
-                ri.field_h = var1_intLifetime2;
+                PendingIntegerArrayRequest.field_h = var1_intLifetime2;
               }
               var7Lifetime1 = 0;
-              if (var1_intLifetime2 == ri.field_h) {
+              if (var1_intLifetime2 == PendingIntegerArrayRequest.field_h) {
                 stackIn_63_0 = (0 == (ProxySocketFactory.field_m & 5)) ? 0 : 1;
                 var7Lifetime1 = stackIn_63_0;
                 stackIn_65_0 = var5Lifetime1 + 2;

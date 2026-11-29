@@ -77,21 +77,21 @@ final class oa {
         }
     }
 
-    final static jd a(int[] param0, int param1, int param2, int param3, int param4, boolean param5, int param6, int param7, int param8) {
-        jd var9 = null;
+    final static PendingScoreSubmission a(int[] param0, int param1, int param2, int param3, int param4, boolean param5, int param6, int param7, int param8) {
+        PendingScoreSubmission var9 = null;
         RuntimeException var9_ref = null;
-        jd stackIn_2_0 = null;
-        jd stackIn_4_0 = null;
+        PendingScoreSubmission stackIn_2_0 = null;
+        PendingScoreSubmission stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param5) {
-            stackIn_2_0 = (jd) null;
+            stackIn_2_0 = (PendingScoreSubmission) null;
             return stackIn_2_0;
           }
-          var9 = new jd(param2, param6, param4, param3, param7, param8, param0);
+          var9 = new PendingScoreSubmission(param2, param6, param4, param3, param7, param8, param0);
           ib.field_a.addLast(var9, 117);
           ea.a(var9, param1, 62);
           stackIn_4_0 = var9;

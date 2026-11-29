@@ -5,7 +5,7 @@ final class bi {
     static String field_e;
     static bm field_d;
     static RgbSprite field_b;
-    static ub field_a;
+    static AccountConnectionPhase field_a;
     static String field_g;
     static String field_f;
     static ResourceArchive field_h;
@@ -168,7 +168,7 @@ final class bi {
     static {
         field_e = "Finally! I must be nearly at the exit now.";
         field_d = new bm();
-        field_a = new ub();
+        field_a = new AccountConnectionPhase();
         field_c = new String[]{"Civilian", "Draftee", "Rookie", "Technician", "Squaddie", "Engineer", "Sergeant", "Marine", "Commando", "Elite Soldier", "Lone Wolf", "Elite Wolf", "Hero of the UFE", "Elite Hero", "Slayer of the Spawn", "Slayer Elite", "Scourge of the Spawn", "Scourge Elite", "Spirit of the Hammerhead", "Spirit of Vengeance"};
         field_f = "Total aliens killed: <col=ffffff><%0>";
     }

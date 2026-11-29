@@ -135,14 +135,14 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           oa.field_d.field_l.a(20, (byte) 94, oa.field_d.field_c);
           var7 = 0;
           var8 = param0.field_j.getClampedTileIndex(-4);
-          var9 = ln.field_a.field_c[var8];
-          ln.field_a.field_c[var8] = 0;
+          var9 = AccountSessionSnapshot.field_a.field_c[var8];
+          AccountSessionSnapshot.field_a.field_c[var8] = 0;
           if (param2 > -40) {
             field_z = (java.math.BigInteger) null;
           }
           for (var10 = 0; var10 < 100; var10++) {
             oa.field_d.a(8573);
-            var7 = ln.field_a.field_c[oa.field_d.field_j.getClampedTileIndex(-4)];
+            var7 = AccountSessionSnapshot.field_a.field_c[oa.field_d.field_j.getClampedTileIndex(-4)];
             if (var7 != 2 &&
               !oa.field_d.a(var3_double, var5, 29821)) {
               oa.field_d.field_l.a(2, (byte) 94, oa.field_d.field_c);
@@ -150,7 +150,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             }
             break;
           }
-          ln.field_a.field_c[var8] = var9;
+          AccountSessionSnapshot.field_a.field_c[var8] = var9;
           return (var7 != 2);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

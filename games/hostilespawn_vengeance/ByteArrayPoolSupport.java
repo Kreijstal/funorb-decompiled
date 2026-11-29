@@ -94,15 +94,15 @@ final class ByteArrayPoolSupport {
           DefaultTextWidgetRenderer.field_m[gm.field_f] = null;
           return var2_ref_byte__Lifetime2;
         }
-        if (null != c.field_c) {
+        if (null != KerrusDebriefAndSceneryResources.field_c) {
           for (var2 = 0; var2 < ni.field_a.length; var2++) {
             if (param1 == ni.field_a[var2] &&
               mg.field_e[var2] > 0) {
               dupTemp$8 = mg.field_e[var2] - 1;
-              arrayValue$9 = c.field_c[var2];
+              arrayValue$9 = KerrusDebriefAndSceneryResources.field_c[var2];
               mg.field_e[var2] = dupTemp$8;
               var3 = arrayValue$9[dupTemp$8];
-              c.field_c[var2][mg.field_e[var2]] = null;
+              KerrusDebriefAndSceneryResources.field_c[var2][mg.field_e[var2]] = null;
               return var3;
             }
           }

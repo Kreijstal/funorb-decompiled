@@ -88,7 +88,7 @@ final class ib {
                 this.var3 = 0;
             }
             void loadExpansionAchievementsAndItemNames() throws java.lang.RuntimeException {
-                ll.field_e = param0;
+                AccountValidationError.field_e = param0;
                 var2 = AccountRegistrationPanel.b("vengeance_expansion", (byte) -121);
                 if (var2 != null) {
                   SpriteBase.field_g = PcmResampler.a(127, var2);
@@ -111,7 +111,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("level_set_kerrus", (byte) -123);
                 if (null != var2) {
-                  c.field_b = PcmResampler.a(127, var2);
+                  KerrusDebriefAndSceneryResources.field_b = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("level_set_vengeance", (byte) -122);
                 if (null != var2) {
@@ -151,7 +151,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("menu_title_console", (byte) -123);
                 if (var2 != null) {
-                  ad.field_d = PcmResampler.a(125, var2);
+                  StartupCanvasAndEntityShadows.field_d = PcmResampler.a(125, var2);
                 }
                 var2 = AccountRegistrationPanel.b("menu_title_level_complete", (byte) -125);
                 if (null != var2) {
@@ -195,7 +195,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("timecolon", (byte) -124);
                 if (null != var2) {
-                  c.field_e = PcmResampler.a(126, var2);
+                  KerrusDebriefAndSceneryResources.field_e = PcmResampler.a(126, var2);
                 }
                 var2 = AccountRegistrationPanel.b("levelspace", (byte) -127);
                 if (null != var2) {
@@ -247,7 +247,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("misdat2", (byte) -121);
                 if (null != var2) {
-                  wi.field_a = PcmResampler.a(123, var2);
+                  HighscorePlayerNameEntry.field_a = PcmResampler.a(123, var2);
                 }
                 var2 = AccountRegistrationPanel.b("misdat1", (byte) -122);
                 if (var2 != null) {
@@ -283,7 +283,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("leveltimecolon", (byte) -120);
                 if (null != var2) {
-                  c.field_d = PcmResampler.a(123, var2);
+                  KerrusDebriefAndSceneryResources.field_d = PcmResampler.a(123, var2);
                 }
                 var2 = AccountRegistrationPanel.b("totaltimecolon", (byte) -123);
                 if (var2 != null) {
@@ -806,7 +806,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("contbriefing", (byte) -127);
                 if (var2 != null) {
-                  em.field_b = PcmResampler.a(124, var2);
+                  TickCounterAndSoundEffects.field_b = PcmResampler.a(124, var2);
                 }
                 var2 = AccountRegistrationPanel.b("startmission", (byte) -127);
                 if (var2 != null) {
@@ -830,7 +830,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("ESCformenu", (byte) -126);
                 if (null != var2) {
-                  hk.field_k = PcmResampler.a(123, var2);
+                  SavedRasterState.field_k = PcmResampler.a(123, var2);
                 }
                 var2 = AccountRegistrationPanel.b("etodrop", (byte) -119);
                 if (null != var2) {
@@ -984,7 +984,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("settings_option", (byte) -119);
                 if (var2 != null) {
-                  ln.field_h = PcmResampler.a(122, var2);
+                  AccountSessionSnapshot.field_h = PcmResampler.a(122, var2);
                 }
                 var2 = AccountRegistrationPanel.b("end_game", (byte) -120);
                 if (null != var2) {
@@ -1104,7 +1104,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("intro_clicktoskip", (byte) -120);
                 if (null != var2) {
-                  jd.field_x = PcmResampler.a(126, var2);
+                  PendingScoreSubmission.field_x = PcmResampler.a(126, var2);
                 }
                 var2 = AccountRegistrationPanel.b("V1_wake_up", (byte) -128);
                 if (null != var2) {
@@ -1368,7 +1368,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("desc_flamethrower", (byte) -124);
                 if (null != var2) {
-                  tk.field_b = PcmResampler.a(126, var2);
+                  StartupAudioAndSamplePlayback.field_b = PcmResampler.a(126, var2);
                 }
                 var2 = AccountRegistrationPanel.b("desc_cragcannon", (byte) -127);
                 if (null != var2) {
@@ -1408,7 +1408,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("beatingheart", (byte) -127);
                 if (var2 != null) {
-                  ga.field_c = PcmResampler.a(123, var2);
+                  PackedByteArrayReader.field_c = PcmResampler.a(123, var2);
                 }
                 var2 = AccountRegistrationPanel.b("armourequalsawesome", (byte) -124);
                 if (null != var2) {
@@ -1420,7 +1420,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("barrelgoboom", (byte) -128);
                 if (null != var2) {
-                  ln.field_p = PcmResampler.a(122, var2);
+                  AccountSessionSnapshot.field_p = PcmResampler.a(122, var2);
                 }
                 var2 = AccountRegistrationPanel.b("doorsopen", (byte) -121);
                 if (var2 != null) {
@@ -1440,7 +1440,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("leftandrightshoot", (byte) -125);
                 if (var2 != null) {
-                  tk.field_f = PcmResampler.a(124, var2);
+                  StartupAudioAndSamplePlayback.field_f = PcmResampler.a(124, var2);
                 }
                 var2 = AccountRegistrationPanel.b("usethemouseudunce", (byte) -119);
                 if (var2 != null) {
@@ -1610,7 +1610,7 @@ final class ib {
                 if (null != var2) {
                   CheckboxWidgetRenderer.field_a[1][10] = PcmResampler.a(126, var2);
                 }
-                ll.field_e = null;
+                AccountValidationError.field_e = null;
             }
             void run() {
                 var3 = HostileSpawn.field_I ? 1 : 0;

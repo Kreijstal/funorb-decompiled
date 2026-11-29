@@ -155,7 +155,7 @@ final class PcmResampler {
               var8.field_i == 30) && (var3 <= 736 &&
               var4 <= 576)) {
               if (var8.field_i == 0) {
-                ln.field_a.field_e[var9] = true;
+                AccountSessionSnapshot.field_a.field_e[var9] = true;
                 var10 = -12 + var3;
                 var11 = var4 - 12;
                 SpriteSheetAndRadialShading.applyRadialShading(var10 << 4, var11 << 4, 384, 128, ni.field_c);
@@ -291,7 +291,7 @@ final class PcmResampler {
                       }
                     } else {
                       if (var8.field_n) {
-                        var20 = kl.field_b[var8.field_w][var8.field_z % kl.field_b[var8.field_w].length];
+                        var20 = ConnectionAndRoutefindingState.field_b[var8.field_w][var8.field_z % ConnectionAndRoutefindingState.field_b[var8.field_w].length];
                         var20.a(true, 128, (int)var8.field_c, -12 + var3, var4 - 12);
                       }
                     }
@@ -301,22 +301,22 @@ final class PcmResampler {
                   }
                 } else {
                   if (var8.field_p == 0) {
-                    var11Lifetime1 = c.field_f[0].field_A;
+                    var11Lifetime1 = KerrusDebriefAndSceneryResources.field_f[0].field_A;
                     var12Lifetime1 = 4 * ArchiveSourceManager.field_i % var11Lifetime1;
                     var13Lifetime1 = var4 - 12;
                     var14 = 24 * var8.field_z + var4 - 12;
                     var4 = var4 + var12Lifetime1;
                     SoftwareRasterizer.setClip(0, var13Lifetime1, 640, var14);
-                    var15 = 2 * c.field_f.length - 2;
+                    var15 = 2 * KerrusDebriefAndSceneryResources.field_f.length - 2;
                     var16 = ArchiveSourceManager.field_i / 2 % var15;
-                    if (var16 >= c.field_f.length) {
+                    if (var16 >= KerrusDebriefAndSceneryResources.field_f.length) {
                       var16 = -var16 + var15;
                     }
                     while (var4 > -var11Lifetime1 + var13Lifetime1) {
                       var4 = var4 - var11Lifetime1;
                     }
                     while (var4 < var14) {
-                      c.field_f[var16].draw(-12 + var3, var4);
+                      KerrusDebriefAndSceneryResources.field_f[var16].draw(-12 + var3, var4);
                       var4 = var4 + var11Lifetime1;
                     }
                     SoftwareRasterizer.resetClip();
@@ -339,22 +339,22 @@ final class PcmResampler {
                         var8.field_i != 27) {
                         var12Lifetime1Lifetime1 = 5;
                       }
-                      ln.field_a.field_c[var9] = var12Lifetime1Lifetime1;
+                      AccountSessionSnapshot.field_a.field_c[var9] = var12Lifetime1Lifetime1;
                       if (3 == var12Lifetime1Lifetime1 &&
                         var8.field_i != 0 &&
                         var8.field_i != 27) {
-                        if (ln.field_a.field_c[var9 + 1] == 0) {
-                          ln.field_a.field_c[1 + var9] = 1;
+                        if (AccountSessionSnapshot.field_a.field_c[var9 + 1] == 0) {
+                          AccountSessionSnapshot.field_a.field_c[1 + var9] = 1;
                         }
-                        if (ln.field_a.field_c[param0 + var9] == 0) {
-                          ln.field_a.field_c[var9 + param0] = 1;
+                        if (AccountSessionSnapshot.field_a.field_c[param0 + var9] == 0) {
+                          AccountSessionSnapshot.field_a.field_c[var9 + param0] = 1;
                         }
                       }
                     }
                   } else {
                     if (0 == r.field_a &&
                       var8.field_F > 250) {
-                      ln.field_a.field_c[var9] = 3;
+                      AccountSessionSnapshot.field_a.field_c[var9] = 3;
                     }
                   }
                 }}
@@ -373,13 +373,13 @@ final class PcmResampler {
           return;
         }
         try {
-          tk.field_d = param0 * eh.getConfiguredTickRate((byte) -126) / 1000;
-          tk.a(true, param1);
+          StartupAudioAndSamplePlayback.field_d = param0 * eh.getConfiguredTickRate((byte) -126) / 1000;
+          StartupAudioAndSamplePlayback.preloadStartupLogoAudio(true, param1);
           ConfirmedEmailAvailabilityValidator.a(param1, false);
           ResourceArchive.loadFinalFrameSprites(param1, -11310);
           ha.b(255);
           MusicPatchEnvelope.a(-16183);
-          tk.field_e = -tk.field_d + 0;
+          StartupAudioAndSamplePlayback.field_e = -StartupAudioAndSamplePlayback.field_d + 0;
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "nm.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
@@ -456,7 +456,7 @@ final class PcmResampler {
         if (param1 == param0) {
           return;
         }
-        var3 = tk.greatestCommonDivisor(param1, (byte) 44, param0);
+        var3 = StartupAudioAndSamplePlayback.greatestCommonDivisor(param1, (byte) 44, param0);
         param1 = param1 / var3;
         param0 = param0 / var3;
         this.field_g = param0;

@@ -19,9 +19,9 @@ class uh extends ca {
     bl a(boolean param0) {
         if (param0) {
           this.field_e = (String) null;
-          return ln.field_l;
+          return AccountSessionSnapshot.field_l;
         }
-        return ln.field_l;
+        return AccountSessionSnapshot.field_l;
     }
 
     public static void resetStaticState(int param0) {

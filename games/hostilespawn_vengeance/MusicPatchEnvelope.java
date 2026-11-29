@@ -42,7 +42,7 @@ final class MusicPatchEnvelope {
           sb.a(var1, -118);
           RasterProjectionViewport.useRasterClip();
           SoftwareRasterizer.clearRaster();
-          tk.field_e = 0;
+          StartupAudioAndSamplePlayback.field_e = 0;
           uc.b(-40);
           var2 = var1.copy();
           if (param0 != -16183) {
@@ -69,9 +69,9 @@ final class MusicPatchEnvelope {
         RuntimeException var3 = null;
         try {
           boolean decompiledFrameRemainder0 = true;
-          if (!param1.field_n && (!(0 >= ln.field_a.field_i[param2]) ||
-            !(0 >= ln.field_a.field_i[-1 + param2]) ||
-            !(ln.field_a.field_i[-ln.field_a.field_d + (param2 - 1)] <= 0))) {
+          if (!param1.field_n && (!(0 >= AccountSessionSnapshot.field_a.field_i[param2]) ||
+            !(0 >= AccountSessionSnapshot.field_a.field_i[-1 + param2]) ||
+            !(AccountSessionSnapshot.field_a.field_i[-AccountSessionSnapshot.field_a.field_d + (param2 - 1)] <= 0))) {
             param1.field_n = true;
             decompiledFrameRemainder0 = false;
           }
@@ -102,15 +102,15 @@ final class MusicPatchEnvelope {
             param1.field_z = 0;
             param1.field_w = 5;
             param1.e((byte) -49);
-            if ((ln.field_a.field_c[param2] == 4)) {
-              ln.field_a.field_c[param2] = 0;
+            if ((AccountSessionSnapshot.field_a.field_c[param2] == 4)) {
+              AccountSessionSnapshot.field_a.field_c[param2] = 0;
             }
             decompiledFrameRemainder1 = false;
           }
           else {
-            if (param1.field_I > 0 && (ln.field_a.field_c[param2] == 0 ||
-              1 == ln.field_a.field_c[param2])) {
-              ln.field_a.field_c[param2] = 4;
+            if (param1.field_I > 0 && (AccountSessionSnapshot.field_a.field_c[param2] == 0 ||
+              1 == AccountSessionSnapshot.field_a.field_c[param2])) {
+              AccountSessionSnapshot.field_a.field_c[param2] = 4;
             }
           }
           if (param0 < 101) {

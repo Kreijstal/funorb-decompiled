@@ -70,12 +70,12 @@ final class nd {
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (c.field_a.d((byte) -16) &&
-            !param1.equals(c.field_a.a((byte) -34))) {
-            c.field_a = StandardContentDialog.a(false, param1);
+          if (KerrusDebriefAndSceneryResources.field_a.d((byte) -16) &&
+            !param1.equals(KerrusDebriefAndSceneryResources.field_a.a((byte) -34))) {
+            KerrusDebriefAndSceneryResources.field_a = StandardContentDialog.a(false, param1);
           }
           if (param0 == 3888) {
-            stackIn_8_0 = c.field_a;
+            stackIn_8_0 = KerrusDebriefAndSceneryResources.field_a;
             return stackIn_8_0;
           }
           stackIn_6_0 = (ii) null;

@@ -38,7 +38,7 @@ final class TextLineMetrics {
         PasswordValidator.field_s[SingleChildWidgetContainer.field_z] = SingleChildWidgetContainer.field_z;
         qa.field_d[SingleChildWidgetContainer.field_z] = param1;
         if (!(param1 <= rf.field_c)) {
-          kl.field_a = param1;
+          ConnectionAndRoutefindingState.field_a = param1;
         }
         if (!(i.field_f <= param1)) {
           DualLinkNodeDeque.field_e = param1;
@@ -55,8 +55,8 @@ final class TextLineMetrics {
         if (var7 < DualLinkNodeDeque.field_e) {
           DualLinkNodeDeque.field_e = var7;
         }
-        if (kl.field_a < var7) {
-          kl.field_a = var7;
+        if (ConnectionAndRoutefindingState.field_a < var7) {
+          ConnectionAndRoutefindingState.field_a = var7;
         }
         SingleChildWidgetContainer.field_z = SingleChildWidgetContainer.field_z + 1;
     }

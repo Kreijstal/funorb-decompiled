@@ -303,15 +303,15 @@ final class CursorNodeHashTable {
         if (DropTargetWidgetContainer.field_I == ti.field_b) {
           return VerticalScrollbar.field_Sb;
         }
-        if (!c.field_a.d((byte) -59)) {
-          return c.field_a.a((byte) -34);
+        if (!KerrusDebriefAndSceneryResources.field_a.d((byte) -59)) {
+          return KerrusDebriefAndSceneryResources.field_a.a((byte) -34);
         }
         if (param0 != 93) {
           p var2 = (p) null;
           CursorNodeHashTable.a((int[]) null, -43, (byte) 16, (p) null);
         }
         if (ki.field_f == ti.field_b) {
-          return c.field_a.a((byte) -34);
+          return KerrusDebriefAndSceneryResources.field_a.a((byte) -34);
         }
         return rf.field_e;
     }

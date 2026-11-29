@@ -61,14 +61,14 @@ final class pf {
     }
 
     final static void b(int param0) {
-        hk var1 = (hk) (DisplayNameSelectionPanel.field_J.removeLast(-27493));
+        SavedRasterState var1 = (SavedRasterState) (DisplayNameSelectionPanel.field_J.removeLast(-27493));
         if (var1 == null) {
-          var1 = new hk();
+          var1 = new SavedRasterState();
         }
         if (param0 != 511) {
           pf.b((byte) 22);
         }
-        var1.a(SoftwareRasterizer.field_e, SoftwareRasterizer.field_i, SoftwareRasterizer.field_a, -12131, SoftwareRasterizer.field_j, SoftwareRasterizer.field_l, SoftwareRasterizer.field_b, SoftwareRasterizer.field_k);
+        var1.captureRasterState(SoftwareRasterizer.field_e, SoftwareRasterizer.field_i, SoftwareRasterizer.field_a, -12131, SoftwareRasterizer.field_j, SoftwareRasterizer.field_l, SoftwareRasterizer.field_b, SoftwareRasterizer.field_k);
         DisplayMode.field_i.addLast(var1, 114);
     }
 

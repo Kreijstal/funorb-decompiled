@@ -7,7 +7,7 @@ abstract class ArchiveNetworkClient {
     DualLinkNodeDeque field_j;
     static String field_o;
     static String field_n;
-    static ub field_q;
+    static AccountConnectionPhase field_q;
     DualLinkNodeDeque field_l;
     static ResourceArchive field_h;
     DualLinkNodeDeque field_a;
@@ -190,6 +190,6 @@ abstract class ArchiveNetworkClient {
         field_g = null;
         field_o = "Menu";
         field_n = "Just play";
-        field_q = new ub();
+        field_q = new AccountConnectionPhase();
     }
 }

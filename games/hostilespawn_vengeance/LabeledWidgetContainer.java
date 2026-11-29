@@ -142,13 +142,13 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                     FullscreenStatusDialog.a(3 * uh.field_i / 2, (byte) 55, 40, jc.field_c, 1);
                     break regionExit1;
                   case 3:
-                    tk.a(7, jc.field_c, 55, true);
+                    StartupAudioAndSamplePlayback.playSoundEffect(7, jc.field_c, 55, true);
                     break regionExit1;
                   case 4:
                     if (1 != uj.field_l) {
                       break regionExit1;
                     }
-                    eh.field_c.playSample(em.field_a[22], (int)(20.0 * Math.random() - 10.0) + 100, uh.field_i);
+                    eh.field_c.playSample(TickCounterAndSoundEffects.field_a[22], (int)(20.0 * Math.random() - 10.0) + 100, uh.field_i);
                     break regionExit1;
                   case 21:
                   default:

@@ -78,9 +78,9 @@ final class uc {
           var4Lifetime1 = DualLinkNodeHashTable.field_d[9] >> 8;
           var5 = DualLinkNodeHashTable.field_d[10] >> 8;
           var6Lifetime1 = DualLinkNodeHashTable.field_d[11] >> 8;
-          var7Lifetime1 = tk.field_e << 4;
+          var7Lifetime1 = StartupAudioAndSamplePlayback.field_e << 4;
           var8Lifetime1 = 0;
-          var9Lifetime1 = ni.a(var7Lifetime1, 8191) >> 8;
+          var9Lifetime1 = ni.sampleFixedPointSine(var7Lifetime1, 8191) >> 8;
           var10Lifetime1 = ClientLookupTables.cosineFixedPoint((byte) -121, var7Lifetime1) >> 8;
           if (-1 != j.field_c &&
             CachedArchiveSource.field_m != -1) {

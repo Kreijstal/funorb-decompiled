@@ -50,7 +50,7 @@ final class hj extends DualLinkNode {
         if (param0 < 33) {
           return (String) null;
         }
-        return ad.field_c;
+        return StartupCanvasAndEntityShadows.field_c;
     }
 
     final static void a(String param0, int param1) {
@@ -130,37 +130,37 @@ final class hj extends DualLinkNode {
         }
     }
 
-    final static ll b(String param0, int param1) {
+    final static AccountValidationError b(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
         String var4 = null;
-        ll var5 = null;
-        ll stackIn_2_0 = null;
-        ll stackIn_7_0 = null;
-        ll stackIn_11_0 = null;
-        ll stackIn_15_0 = null;
+        AccountValidationError var5 = null;
+        AccountValidationError stackIn_2_0 = null;
+        AccountValidationError stackIn_7_0 = null;
+        AccountValidationError stackIn_11_0 = null;
+        AccountValidationError stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 11242) {
-            stackIn_2_0 = (ll) null;
+            stackIn_2_0 = (AccountValidationError) null;
             return stackIn_2_0;
           }
           if (param0 != null &&
             param0.length() != 0) {
             var2_int = param0.indexOf('@');
             if (-1 == var2_int) {
-              stackIn_11_0 = gf.field_f;
+              stackIn_11_0 = GamePacketDiagnostics.field_f;
               return stackIn_11_0;
             }
             var3 = param0.substring(0, var2_int);
             var4 = param0.substring(var2_int + 1);
             var5 = ml.a(-99, var3);
             if (var5 == null) {
-              return ic.b(var4, (byte) -36);
+              return PendingHighscoreLookup.b(var4, (byte) -36);
             }
             stackIn_15_0 = var5;
             return stackIn_15_0;
@@ -298,7 +298,7 @@ final class hj extends DualLinkNode {
         int var3 = HostileSpawn.field_I ? 1 : 0;
         if (this.field_w != null) {
           for (var2 = 0; var2 < this.field_w.length; var2++) {
-            this.field_w[var2] = ll.bitwiseOr(this.field_w[var2], 32768);
+            this.field_w[var2] = AccountValidationError.bitwiseOr(this.field_w[var2], 32768);
           }
         }
         if (param0 <= 61) {

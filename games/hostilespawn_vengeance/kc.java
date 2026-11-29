@@ -14,33 +14,33 @@ final class kc extends RuntimeException {
         int var2 = 0;
         int var2Lifetime1;
         int var2Lifetime2;
-        if (ln.field_a.field_c[param0] == 2) {
-          ln.field_a.field_e[param0] = true;
-          if (0 == ln.field_a.field_f[param0]) {
-            ln.field_a.field_f[param0] = 2;
+        if (AccountSessionSnapshot.field_a.field_c[param0] == 2) {
+          AccountSessionSnapshot.field_a.field_e[param0] = true;
+          if (0 == AccountSessionSnapshot.field_a.field_f[param0]) {
+            AccountSessionSnapshot.field_a.field_f[param0] = 2;
             return true;
           }
           return true;
         }
         if (MusicPatchEnvelope.field_k) {
-          MusicPatchEnvelope.field_k = ln.field_a.field_r[param0];
+          MusicPatchEnvelope.field_k = AccountSessionSnapshot.field_a.field_r[param0];
           var2 = -127 / ((param1 + 72) / 38);
-          ln.field_a.field_e[param0] = true;
-          ln.field_a.field_f[param0] = 2;
+          AccountSessionSnapshot.field_a.field_e[param0] = true;
+          AccountSessionSnapshot.field_a.field_f[param0] = 2;
           return false;
         }
-        if (!ln.field_a.field_r[param0]) {
-          MusicPatchEnvelope.field_k = ln.field_a.field_r[param0];
+        if (!AccountSessionSnapshot.field_a.field_r[param0]) {
+          MusicPatchEnvelope.field_k = AccountSessionSnapshot.field_a.field_r[param0];
           var2Lifetime1 = -127 / ((param1 + 72) / 38);
-          ln.field_a.field_e[param0] = true;
-          ln.field_a.field_f[param0] = 2;
+          AccountSessionSnapshot.field_a.field_e[param0] = true;
+          AccountSessionSnapshot.field_a.field_f[param0] = 2;
           return false;
         }
         if (ResizableModalDialog.field_Z) {
-          MusicPatchEnvelope.field_k = ln.field_a.field_r[param0];
+          MusicPatchEnvelope.field_k = AccountSessionSnapshot.field_a.field_r[param0];
           var2Lifetime2 = -127 / ((param1 + 72) / 38);
-          ln.field_a.field_e[param0] = true;
-          ln.field_a.field_f[param0] = 2;
+          AccountSessionSnapshot.field_a.field_e[param0] = true;
+          AccountSessionSnapshot.field_a.field_f[param0] = 2;
           return false;
         }
         return true;

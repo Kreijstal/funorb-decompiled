@@ -56,7 +56,7 @@ class oj extends p {
           return ArchiveIndex.field_f[this.field_w][this.field_z % ArchiveIndex.field_f[this.field_w].length];
         }
         if (var2 == 18) {
-          return kl.field_b[this.field_w][this.field_z % kl.field_b[this.field_w].length];
+          return ConnectionAndRoutefindingState.field_b[this.field_w][this.field_z % ConnectionAndRoutefindingState.field_b[this.field_w].length];
         }
         if (19 == var2) {
           return lb.field_a[this.field_w][this.field_z % lb.field_a[this.field_w].length];
@@ -1065,10 +1065,10 @@ class oj extends p {
             } else {
               if (this.field_i == 130) {
                 this.field_u = TextLayout.field_a;
-                this.field_H = jd.field_o;
+                this.field_H = PendingScoreSubmission.field_o;
               } else {
                 if (this.field_i == 131) {
-                  this.field_H = jd.field_o;
+                  this.field_H = PendingScoreSubmission.field_o;
                   this.field_u = r.field_c;
                 } else {
                   if (this.field_i == 132) {
@@ -1086,7 +1086,7 @@ class oj extends p {
                           }
                         }
                       } else {
-                        this.field_H = c.field_f;
+                        this.field_H = KerrusDebriefAndSceneryResources.field_f;
                       }
                     } else {
                       this.field_H = th.field_Hb;
@@ -1329,7 +1329,7 @@ class oj extends p {
           return ArchiveIndex.field_f;
         }
         if (var2 == 18) {
-          return kl.field_b;
+          return ConnectionAndRoutefindingState.field_b;
         }
         if (var2 == 19) {
           return lb.field_a;

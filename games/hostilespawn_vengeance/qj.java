@@ -131,24 +131,24 @@ final class qj extends IntrusiveNode {
 
     final static void a(byte param0, int param1) {
         int var3 = 0;
-        jd var4 = null;
-        ic var5 = null;
+        PendingScoreSubmission var4 = null;
+        PendingHighscoreLookup var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var4 = (jd) (ib.field_a.beginForward(-48));
+          var4 = (PendingScoreSubmission) (ib.field_a.beginForward(-48));
           while (var4 != null) {
             ea.a(var4, param1, 70);
-            var4 = (jd) (ib.field_a.nextForward(12684));
+            var4 = (PendingScoreSubmission) (ib.field_a.nextForward(12684));
           }
           if (param0 != -21) {
             field_k = (boolean[]) null;
           }
-          var5 = (ic) (ch.field_p.beginForward(-41));
+          var5 = (PendingHighscoreLookup) (ch.field_p.beginForward(-41));
           while (var5 != null) {
             rl.a(param1, var5, 746037954);
-            var5 = (ic) (ch.field_p.nextForward(12684));
+            var5 = (PendingHighscoreLookup) (ch.field_p.nextForward(12684));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -263,7 +263,7 @@ final class qj extends IntrusiveNode {
         int var16 = 0;
         int var17 = 0;
         try {
-          var4_int = ln.field_a.field_d;
+          var4_int = AccountSessionSnapshot.field_a.field_d;
           var5 = TextHotspotBounds.field_m[0];
           var6 = var5.field_j;
           var7 = TextHotspotBounds.field_m[param1];
@@ -276,7 +276,7 @@ final class qj extends IntrusiveNode {
           stackIn_5_0 = (ResizableModalDialog.field_R > 0) ? 0 : 1;
           var11 = stackIn_5_0;
           if (var11 != 0) {
-            stackIn_11_0 = (cm.field_c[var10] > 0) ? 1 : 0;
+            stackIn_11_0 = (ScoreLookupAndRoutefindingState.field_c[var10] > 0) ? 1 : 0;
           } else {
             stackIn_11_0 = 0;
           }
@@ -297,7 +297,7 @@ final class qj extends IntrusiveNode {
             if (0 >= var7.field_I) {
               var7.field_I = 0;
               if (var7.field_s) {
-                tk.a(1, jc.field_c, 27, true);
+                StartupAudioAndSamplePlayback.playSoundEffect(1, jc.field_c, 27, true);
               }
               var7.field_s = false;
             } else {

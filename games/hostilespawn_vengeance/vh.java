@@ -42,7 +42,7 @@ final class vh {
             TextLineMetrics.field_a = true;
             param2.field_w = 1;
             param2.field_n = true;
-            tk.a(1, jc.field_c, 31, true);
+            StartupAudioAndSamplePlayback.playSoundEffect(1, jc.field_c, 31, true);
           }
           nl.field_b = 256;
           if (param2.field_e > 0) {
@@ -80,22 +80,22 @@ final class vh {
               var9 = new GridPoint((int)var5_double, (int)var7);
               var10 = var9.getClampedTileIndex(-4);
               wh.a(true, var10);
-              wh.a(true, var10 - ln.field_a.field_d);
+              wh.a(true, var10 - AccountSessionSnapshot.field_a.field_d);
               wh.a(true, -1 + var10);
               wh.a(true, 1 + var10);
-              wh.a(true, var10 + ln.field_a.field_d);
-              wh.a(true, -ln.field_a.field_d + var10 - 1);
-              wh.a(true, var10 - 1 + ln.field_a.field_d);
-              wh.a(true, -ln.field_a.field_d + (var10 + 1));
-              wh.a(true, ln.field_a.field_d + var10 + 1);
+              wh.a(true, var10 + AccountSessionSnapshot.field_a.field_d);
+              wh.a(true, -AccountSessionSnapshot.field_a.field_d + var10 - 1);
+              wh.a(true, var10 - 1 + AccountSessionSnapshot.field_a.field_d);
+              wh.a(true, -AccountSessionSnapshot.field_a.field_d + (var10 + 1));
+              wh.a(true, AccountSessionSnapshot.field_a.field_d + var10 + 1);
               var10Lifetime1 = param2.field_j.getClampedTileIndex(-4);
               stackIn_23_0 = (128.0 > param2.field_c) ? -1 : 1;
               var11 = stackIn_23_0;
               if (!(64.0 > param2.field_c) &&
                 !(param2.field_c > 192.0)) {
-                stackIn_28_0 = ln.field_a.field_d;
+                stackIn_28_0 = AccountSessionSnapshot.field_a.field_d;
               } else {
-                stackIn_28_0 = -ln.field_a.field_d;
+                stackIn_28_0 = -AccountSessionSnapshot.field_a.field_d;
               }
               var12 = stackIn_28_0;
               wh.a(true, var10Lifetime1);
@@ -111,19 +111,19 @@ final class vh {
           if (1 == param2.field_w) {
             var3_doubleLifetime1 = LabeledWidgetContainer.a(-12149, param2, param0);
             param2.a(param1 ^ 228, var3_doubleLifetime1, 3);
-            MatchingFieldValidator.field_r = param2.a(ln.field_a, 128, param2.field_o);
+            MatchingFieldValidator.field_r = param2.a(AccountSessionSnapshot.field_a, 128, param2.field_o);
             var5 = param2.field_j.getClampedTileIndex(param1 - 9);
             wh.a(true, var5);
             wh.a(true, var5 - 1);
-            wh.a(true, var5 - ln.field_a.field_d);
-            wh.a(true, -1 + var5 - ln.field_a.field_d);
+            wh.a(true, var5 - AccountSessionSnapshot.field_a.field_d);
+            wh.a(true, -1 + var5 - AccountSessionSnapshot.field_a.field_d);
             if (MatchingFieldValidator.field_r[0] ||
               MatchingFieldValidator.field_r[1]) {
               param2.field_p = 0;
               param2.field_z = 0;
               param2.field_w = 4;
               if (1 == uj.field_l) {
-                tk.a(5, jc.field_c, 35, true);
+                StartupAudioAndSamplePlayback.playSoundEffect(5, jc.field_c, 35, true);
               }
             }
           }
@@ -187,7 +187,7 @@ final class vh {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param0 = v.replaceCharacter(-18214, '_', "", param0);
+          param0 = MissionTextPrompt.replaceCharacter(-18214, '_', "", param0);
           if (param1 != 29360) {
             field_a = (byte[][]) null;
           }

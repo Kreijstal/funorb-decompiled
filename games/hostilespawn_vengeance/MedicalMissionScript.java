@@ -13,23 +13,23 @@ final class MedicalMissionScript extends MissionScript {
         int var2;
         if (vg.field_e[0].field_a != 1) {
           if (vg.field_e[1].field_a == 1 &&
-            !vg.field_e[1].a((byte) -121)) {
+            !vg.field_e[1].drawIfVisible((byte) -121)) {
             vg.field_e[1].field_a = 0;
             var2 = 52 / ((-48 - param0) / 38);
             if (vg.field_e[2].field_a == 1) {
-              vg.field_e[2].e(-118);
+              vg.field_e[2].drawActivePromptOrMarkOffscreen(-118);
             }
             if (vg.field_e[3].field_a == 1 &&
-              !vg.field_e[3].a((byte) -65)) {
+              !vg.field_e[3].drawIfVisible((byte) -65)) {
               vg.field_e[3].field_a = 0;
             }
             return;
           }
           var2 = 52 / ((-48 - param0) / 38);
           if (vg.field_e[2].field_a == 1) {
-            vg.field_e[2].e(-118);
+            vg.field_e[2].drawActivePromptOrMarkOffscreen(-118);
             if (vg.field_e[3].field_a == 1 &&
-              !vg.field_e[3].a((byte) -65)) {
+              !vg.field_e[3].drawIfVisible((byte) -65)) {
               vg.field_e[3].field_a = 0;
             }
             return;
@@ -37,35 +37,35 @@ final class MedicalMissionScript extends MissionScript {
         } else {
           if (70 >= ng.field_u) {
             if (vg.field_e[1].field_a == 1 &&
-              !vg.field_e[1].a((byte) -121)) {
+              !vg.field_e[1].drawIfVisible((byte) -121)) {
               vg.field_e[1].field_a = 0;
               var2 = 52 / ((-48 - param0) / 38);
               if (vg.field_e[2].field_a == 1) {
-                vg.field_e[2].e(-118);
+                vg.field_e[2].drawActivePromptOrMarkOffscreen(-118);
               }
               if (vg.field_e[3].field_a == 1 &&
-                !vg.field_e[3].a((byte) -65)) {
+                !vg.field_e[3].drawIfVisible((byte) -65)) {
                 vg.field_e[3].field_a = 0;
               }
               return;
             }
           } else {
-            vg.field_e[0].e(-106);
+            vg.field_e[0].drawActivePromptOrMarkOffscreen(-106);
             if (vg.field_e[1].field_a == 1 &&
-              !vg.field_e[1].a((byte) -121)) {
+              !vg.field_e[1].drawIfVisible((byte) -121)) {
               vg.field_e[1].field_a = 0;
               var2 = 52 / ((-48 - param0) / 38);
               if (vg.field_e[2].field_a != 1) {
                 if (vg.field_e[3].field_a == 1 &&
-                  !vg.field_e[3].a((byte) -65)) {
+                  !vg.field_e[3].drawIfVisible((byte) -65)) {
                   vg.field_e[3].field_a = 0;
                   return;
                 }
                 return;
               }
-              vg.field_e[2].e(-118);
+              vg.field_e[2].drawActivePromptOrMarkOffscreen(-118);
               if (vg.field_e[3].field_a == 1 &&
-                !vg.field_e[3].a((byte) -65)) {
+                !vg.field_e[3].drawIfVisible((byte) -65)) {
                 vg.field_e[3].field_a = 0;
               }
               return;
@@ -73,13 +73,13 @@ final class MedicalMissionScript extends MissionScript {
           }
           var2 = 52 / ((-48 - param0) / 38);
           if (vg.field_e[2].field_a == 1) {
-            vg.field_e[2].e(-118);
+            vg.field_e[2].drawActivePromptOrMarkOffscreen(-118);
           }
         }
         if (vg.field_e[3].field_a != 1) {
           return;
         }
-        if (vg.field_e[3].a((byte) -65)) {
+        if (vg.field_e[3].drawIfVisible((byte) -65)) {
           return;
         }
         vg.field_e[3].field_a = 0;
@@ -87,16 +87,16 @@ final class MedicalMissionScript extends MissionScript {
 
     final void initializeMission(int param0) {
         SocketArchiveNetworkClient.field_y = new GridPoint[3];
-        SocketArchiveNetworkClient.field_y[0] = new GridPoint(ln.field_a.field_v[0], ln.field_a.field_v[1]);
-        SocketArchiveNetworkClient.field_y[1] = new GridPoint(ln.field_a.field_v[2], ln.field_a.field_v[3]);
-        SocketArchiveNetworkClient.field_y[2] = new GridPoint(ln.field_a.field_v[4], ln.field_a.field_v[5]);
+        SocketArchiveNetworkClient.field_y[0] = new GridPoint(AccountSessionSnapshot.field_a.field_v[0], AccountSessionSnapshot.field_a.field_v[1]);
+        SocketArchiveNetworkClient.field_y[1] = new GridPoint(AccountSessionSnapshot.field_a.field_v[2], AccountSessionSnapshot.field_a.field_v[3]);
+        SocketArchiveNetworkClient.field_y[2] = new GridPoint(AccountSessionSnapshot.field_a.field_v[4], AccountSessionSnapshot.field_a.field_v[5]);
         CrossfadingMidiPcmStream.a(6, 1);
         LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, SocketArchiveNetworkClient.field_y[0]);
-        vg.field_e = new v[4];
-        vg.field_e[0] = new v(MusicPatchNode.field_s, -120 + (ti.field_f.field_e * 24 + 50), 24 * (-7 + ti.field_f.field_g) - 20, 200, false);
-        vg.field_e[1] = new v(ProxySocketFactory.field_g, 24 * SocketArchiveNetworkClient.field_y[0].field_e - 140, SocketArchiveNetworkClient.field_y[0].field_g * 24, 200, false);
-        vg.field_e[2] = new v(im.field_d, 24 + (24 * SocketArchiveNetworkClient.field_y[1].field_e - 100), -90 + SocketArchiveNetworkClient.field_y[1].field_g * 24, 200, false);
-        vg.field_e[3] = new v(SocketArchiveNetworkClient.field_z, SocketArchiveNetworkClient.field_y[2].field_e * 24 + 24 + 40, 40 + 24 * SocketArchiveNetworkClient.field_y[2].field_g, 200, false);
+        vg.field_e = new MissionTextPrompt[4];
+        vg.field_e[0] = new MissionTextPrompt(MusicPatchNode.field_s, -120 + (ti.field_f.field_e * 24 + 50), 24 * (-7 + ti.field_f.field_g) - 20, 200, false);
+        vg.field_e[1] = new MissionTextPrompt(ProxySocketFactory.field_g, 24 * SocketArchiveNetworkClient.field_y[0].field_e - 140, SocketArchiveNetworkClient.field_y[0].field_g * 24, 200, false);
+        vg.field_e[2] = new MissionTextPrompt(im.field_d, 24 + (24 * SocketArchiveNetworkClient.field_y[1].field_e - 100), -90 + SocketArchiveNetworkClient.field_y[1].field_g * 24, 200, false);
+        vg.field_e[3] = new MissionTextPrompt(SocketArchiveNetworkClient.field_z, SocketArchiveNetworkClient.field_y[2].field_e * 24 + 24 + 40, 40 + 24 * SocketArchiveNetworkClient.field_y[2].field_g, 200, false);
         vg.field_e[param0].field_a = 1;
     }
 

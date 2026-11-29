@@ -138,14 +138,14 @@ final class pc {
                 case 10: {
                     try {
                         aa.field_f = 0;
-                        var1_int = ln.field_a.field_d;
-                        var2 = ln.field_a.field_a;
-                        var3 = ln.field_a.field_n;
-                        ArrayBlockSupport.clearInts(cm.field_c, 0, var3);
-                        var4 = ln.field_a.field_c;
-                        var5 = ln.field_a.field_e;
-                        var6 = ln.field_a.field_q;
-                        var7 = ln.field_a.field_f;
+                        var1_int = AccountSessionSnapshot.field_a.field_d;
+                        var2 = AccountSessionSnapshot.field_a.field_a;
+                        var3 = AccountSessionSnapshot.field_a.field_n;
+                        ArrayBlockSupport.clearInts(ScoreLookupAndRoutefindingState.field_c, 0, var3);
+                        var4 = AccountSessionSnapshot.field_a.field_c;
+                        var5 = AccountSessionSnapshot.field_a.field_e;
+                        var6 = AccountSessionSnapshot.field_a.field_q;
+                        var7 = AccountSessionSnapshot.field_a.field_f;
                         var8_int = 1;
                         statePc = 11;
                         continue scanLoop1;
@@ -280,7 +280,7 @@ final class pc {
                     try {
                         var8 = stackIn_24_0;
                         var9 = var8.getClampedTileIndex(-4);
-                        var10 = ln.field_a.field_g[var9];
+                        var10 = AccountSessionSnapshot.field_a.field_g[var9];
                         if (var10 != 0) {
                             statePc = 26;
                         } else {
@@ -579,9 +579,9 @@ final class pc {
                         var17 = stackIn_52_0;
                         var18 = var8.field_g;
                         var19 = Math.max(-19 + var8.field_e, 1);
-                        var20 = Math.min(20 + var8.field_e, ln.field_a.field_d - param0);
+                        var20 = Math.min(20 + var8.field_e, AccountSessionSnapshot.field_a.field_d - param0);
                         var21 = Math.max(var8.field_g - 17, 1);
-                        var22 = Math.min(16 + var8.field_g, ln.field_a.field_a - 2);
+                        var22 = Math.min(16 + var8.field_g, AccountSessionSnapshot.field_a.field_a - 2);
                         var23 = var19;
                         statePc = 53;
                         continue scanLoop1;
@@ -701,7 +701,7 @@ final class pc {
                         } else {
                             /* Inlined CFG state: 67. */
                             {
-                                var16 = var21 * ln.field_a.field_d;
+                                var16 = var21 * AccountSessionSnapshot.field_a.field_d;
                                 var23 = var21;
                                 statePc = 68;
                                 continue scanLoop1;
@@ -758,7 +758,7 @@ final class pc {
                             {
                                 stackIn_80_0 = ~var10;
                                 stackIn_73_0 = stackIn_80_0;
-                                stackIn_80_1 = ~ln.field_a.field_g[var24 + var16];
+                                stackIn_80_1 = ~AccountSessionSnapshot.field_a.field_g[var24 + var16];
                                 stackIn_73_1 = stackIn_80_1;
                                 if (var26 != 0) {
                                     statePc = 80;
@@ -769,8 +769,8 @@ final class pc {
                                         if (stackIn_73_0 == stackIn_73_1) {
                                             /* Inlined CFG state: 77. */
                                             {
-                                                ln.field_a.field_e[var16 + var24] = true;
-                                                ln.field_a.field_f[var16 + var24] = 2;
+                                                AccountSessionSnapshot.field_a.field_e[var16 + var24] = true;
+                                                AccountSessionSnapshot.field_a.field_f[var16 + var24] = 2;
                                                 statePc = 78;
                                                 continue scanLoop1;
                                             }
@@ -820,7 +820,7 @@ final class pc {
                 case 79: {
                     try {
                         stackIn_80_0 = var16;
-                        stackIn_80_1 = ln.field_a.field_d;
+                        stackIn_80_1 = AccountSessionSnapshot.field_a.field_d;
                         statePc = 80;
                         continue scanLoop1;
                     } catch (Throwable stateCaught_79) {
@@ -853,7 +853,7 @@ final class pc {
                 }
                 case 81: {
                     try {
-                        cm.field_c[var9] = 50;
+                        ScoreLookupAndRoutefindingState.field_c[var9] = 50;
                         var6[var9] = true;
                         var19 = 49;
                         var20 = var9;
@@ -1027,8 +1027,8 @@ final class pc {
                                 }
                                 {
                                     var4[1 + var23] = 0;
-                                    var24 = var4[var23 + ln.field_a.field_d - 1];
-                                    if (1 != var4[var23 + ln.field_a.field_d]) {
+                                    var24 = var4[var23 + AccountSessionSnapshot.field_a.field_d - 1];
+                                    if (1 != var4[var23 + AccountSessionSnapshot.field_a.field_d]) {
                                         statePc = 118;
                                         continue scanLoop1;
                                     } else {
@@ -1100,7 +1100,7 @@ final class pc {
                 }
                 case 117: {
                     try {
-                        var4[var23 + ln.field_a.field_d] = 0;
+                        var4[var23 + AccountSessionSnapshot.field_a.field_d] = 0;
                         statePc = 118;
                         continue scanLoop1;
                     } catch (Throwable stateCaught_117) {
@@ -1114,8 +1114,8 @@ final class pc {
                 }
                 case 118: {
                     try {
-                        var24 = var4[ln.field_a.field_d + var23];
-                        if (var4[ln.field_a.field_d + (var23 + 1)] != 1) {
+                        var24 = var4[AccountSessionSnapshot.field_a.field_d + var23];
+                        if (var4[AccountSessionSnapshot.field_a.field_d + (var23 + 1)] != 1) {
                             statePc = 131;
                             continue scanLoop1;
                         } else {
@@ -1144,7 +1144,7 @@ final class pc {
                                                         if (var24 != 4) {
                                                             /* Inlined CFG state: 130. */
                                                             {
-                                                                var4[1 + ln.field_a.field_d + var23] = 0;
+                                                                var4[1 + AccountSessionSnapshot.field_a.field_d + var23] = 0;
                                                                 statePc = 131;
                                                                 continue scanLoop1;
                                                             }
@@ -1196,8 +1196,8 @@ final class pc {
                 }
                 case 132: {
                     try {
-                        var4[var23 - ln.field_a.field_d] = 0;
-                        var24 = var4[1 - ln.field_a.field_d + var23];
+                        var4[var23 - AccountSessionSnapshot.field_a.field_d] = 0;
+                        var24 = var4[1 - AccountSessionSnapshot.field_a.field_d + var23];
                         if (1 != var4[1 + var23]) {
                             statePc = 145;
                             continue scanLoop1;
@@ -1268,7 +1268,7 @@ final class pc {
                         } else {
                             /* Inlined CFG state: 146. */
                             {
-                                var24 = var4[var23 - (ln.field_a.field_d * 2 + 1)];
+                                var24 = var4[var23 - (AccountSessionSnapshot.field_a.field_d * 2 + 1)];
                                 if (2 == var24) {
                                     statePc = 156;
                                     continue scanLoop1;
@@ -1288,7 +1288,7 @@ final class pc {
                                                     if (var24 != 4) {
                                                         /* Inlined CFG state: 155. */
                                                         {
-                                                            var4[-ln.field_a.field_d + (var23 + 1)] = 0;
+                                                            var4[-AccountSessionSnapshot.field_a.field_d + (var23 + 1)] = 0;
                                                             statePc = 156;
                                                             continue scanLoop1;
                                                         }
@@ -1340,8 +1340,8 @@ final class pc {
                 }
                 case 157: {
                     try {
-                        kl.field_c[var19] = var20;
-                        cm.field_c[var20] = var19 + 1;
+                        ConnectionAndRoutefindingState.field_c[var19] = var20;
+                        ScoreLookupAndRoutefindingState.field_c[var20] = var19 + 1;
                         var21 = var20 + 1;
                         statePc = 158;
                         continue scanLoop1;
@@ -1359,7 +1359,7 @@ final class pc {
                         var22 = -1 + var20;
                         var23 = -var1_int + var20;
                         var24 = var20 + var1_int;
-                        var25 = cm.field_c[var20] - 1;
+                        var25 = ScoreLookupAndRoutefindingState.field_c[var20] - 1;
                         if (var19 <= 0) {
                             statePc = 171;
                         } else {
@@ -1430,7 +1430,7 @@ final class pc {
                 }
                 case 168: {
                     try {
-                        if (cm.field_c[var21] < var25) {
+                        if (ScoreLookupAndRoutefindingState.field_c[var21] < var25) {
                             statePc = 214;
                             continue scanLoop1;
                         } else {
@@ -1498,7 +1498,7 @@ final class pc {
                 }
                 case 180: {
                     try {
-                        if (var25 <= cm.field_c[var23]) {
+                        if (var25 <= ScoreLookupAndRoutefindingState.field_c[var23]) {
                             statePc = 184;
                             continue scanLoop1;
                         } else {
@@ -1587,7 +1587,7 @@ final class pc {
                 }
                 case 193: {
                     try {
-                        if (~cm.field_c[var24] > ~var25) {
+                        if (~ScoreLookupAndRoutefindingState.field_c[var24] > ~var25) {
                             statePc = 213;
                             continue scanLoop1;
                         } else {
@@ -1655,7 +1655,7 @@ final class pc {
                 }
                 case 205: {
                     try {
-                        if (var25 > cm.field_c[var22]) {
+                        if (var25 > ScoreLookupAndRoutefindingState.field_c[var22]) {
                             statePc = 212;
                             continue scanLoop1;
                         } else {
@@ -1687,7 +1687,7 @@ final class pc {
                                 {
                                 }
                                 {
-                                    var20 = kl.field_c[var19];
+                                    var20 = ConnectionAndRoutefindingState.field_c[var19];
                                     if (var26 == 0) {
                                         statePc = 215;
                                     } else {
@@ -1920,7 +1920,7 @@ final class pc {
                             if (DiskArchiveRequest.a(var22_ref_oj.field_i, true)) {
                                 /* Inlined CFG state: 237. */
                                 {
-                                    stackIn_238_0 = -ln.field_a.field_d;
+                                    stackIn_238_0 = -AccountSessionSnapshot.field_a.field_d;
                                     statePc = 238;
                                     continue scanLoop1;
                                 }
@@ -1945,8 +1945,8 @@ final class pc {
                 case 238: {
                     try {
                         var24 = stackIn_238_0;
-                        ln.field_a.field_c[var23] = 2;
-                        ln.field_a.field_c[var24 + var23] = 2;
+                        AccountSessionSnapshot.field_a.field_c[var23] = 2;
+                        AccountSessionSnapshot.field_a.field_c[var24 + var23] = 2;
                         statePc = 239;
                         continue scanLoop1;
                     } catch (Throwable stateCaught_238) {
@@ -2761,14 +2761,14 @@ final class pc {
                     var14 = CachedArchiveSource.field_p[var11];
                     if (var14 != -2147483648) {
                       var15 = var14 + (var12Lifetime1 - (-var13Lifetime1 + var6));
-                      stackIn_26_0 = -1 + mn.field_a.length;
+                      stackIn_26_0 = -1 + AudioChannelLevels.field_a.length;
                       if (var7 >= 0) {
                         stackIn_27_1 = var15 >> var7;
                       } else {
                         stackIn_27_1 = var15 << -var7;
                       }
                       var16 = stackIn_26_0 - stackIn_27_1;
-                      var17 = mn.field_a[var16];
+                      var17 = AudioChannelLevels.field_a[var16];
                       while (true) {
                         if (0 != var17 >> 4) {
                           var16--;
@@ -2777,13 +2777,13 @@ final class pc {
                             System.err.println("Out of range!");
                             break;
                           }
-                          var17 = mn.field_a[var16];
+                          var17 = AudioChannelLevels.field_a[var16];
                           continue;
                         }
                         stackIn_38_0Lifetime1 = (var16 << 4) + var17;
                         var18 = stackIn_38_0Lifetime1;
                         lh.field_d[var18] = var8;
-                        mn.field_a[var16] = 1 + var17;
+                        AudioChannelLevels.field_a[var16] = 1 + var17;
                         if (param3.field_f > 0 &&
                           null != param3.field_x) {
                           dupTemp$0 = param3.field_x[var8];

@@ -62,7 +62,7 @@ class sd extends DefaultTextWidgetRenderer {
               var6 = ResizableModalDialog.a(111, true, ByteArrayPoolSupport.field_d[var3_int]);
               var7 = -(var6 >> 1) + wk.field_c;
               var4 = var4 + cl.field_l;
-              if (ArchiveProvider.a(-jd.field_l + var7, param2, var6 + (jd.field_l << 1), var4, 124, param1, (ProxyAuthenticationRequiredException.field_b << 1) + eh.field_d)) {
+              if (ArchiveProvider.a(-PendingScoreSubmission.field_l + var7, param2, var6 + (PendingScoreSubmission.field_l << 1), var4, 124, param1, (ProxyAuthenticationRequiredException.field_b << 1) + eh.field_d)) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }
@@ -82,7 +82,7 @@ class sd extends DefaultTextWidgetRenderer {
     }
 
     sd(int param0) {
-        this(jd.field_s, param0);
+        this(PendingScoreSubmission.field_s, param0);
     }
 
     public final void paintWidget(int param0, int param1, int param2, UiWidget param3, boolean param4) {

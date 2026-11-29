@@ -1002,14 +1002,14 @@ class MidiPcmStream extends PcmStream {
         }
         if (var6Lifetime4 == 64) {
           if (var7Lifetime3 >= 64) {
-            this.field_C[var5Lifetime4] = ll.bitwiseOr(this.field_C[var5Lifetime4], 1);
+            this.field_C[var5Lifetime4] = AccountValidationError.bitwiseOr(this.field_C[var5Lifetime4], 1);
           } else {
             this.field_C[var5Lifetime4] = PcmOutputWorker.bitwiseAnd(this.field_C[var5Lifetime4], -2);
           }
         }
         if (65 == var6Lifetime4) {
           if (var7Lifetime3 >= 64) {
-            this.field_C[var5Lifetime4] = ll.bitwiseOr(this.field_C[var5Lifetime4], 2);
+            this.field_C[var5Lifetime4] = AccountValidationError.bitwiseOr(this.field_C[var5Lifetime4], 2);
           } else {
             this.releaseUnmappedVoices(var5Lifetime4, false);
             this.field_C[var5Lifetime4] = PcmOutputWorker.bitwiseAnd(this.field_C[var5Lifetime4], -3);
@@ -1059,7 +1059,7 @@ class MidiPcmStream extends PcmStream {
             this.resetChannelVoicePhases(var5Lifetime4, 4);
             this.field_C[var5Lifetime4] = PcmOutputWorker.bitwiseAnd(this.field_C[var5Lifetime4], -5);
           } else {
-            this.field_C[var5Lifetime4] = ll.bitwiseOr(this.field_C[var5Lifetime4], 4);
+            this.field_C[var5Lifetime4] = AccountValidationError.bitwiseOr(this.field_C[var5Lifetime4], 4);
           }
         }
         if (17 == var6Lifetime4) {

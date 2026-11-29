@@ -100,7 +100,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             if (var2_int >= 0) {
               var3 = 127 & 1 + oa.field_a;
               if (var3 != BoundedRandomAccessFile.field_e) {
-                cm.field_a[oa.field_a] = var2_int;
+                ScoreLookupAndRoutefindingState.field_a[oa.field_a] = var2_int;
                 ProgressDialog.field_db[oa.field_a] = (char)0;
                 oa.field_a = var3;
               }
@@ -148,7 +148,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
               j.isSupportedCp1252KeyCharacter(false, (char) var2_int)) {
               var3 = 1 + oa.field_a & 127;
               if (BoundedRandomAccessFile.field_e != var3) {
-                cm.field_a[oa.field_a] = -1;
+                ScoreLookupAndRoutefindingState.field_a[oa.field_a] = -1;
                 ProgressDialog.field_db[oa.field_a] = (char)var2_int;
                 oa.field_a = var3;
               }
@@ -174,7 +174,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         int var1_intLifetime1;
         var2 = HostileSpawn.field_I ? 1 : 0;
         try {
-          im.field_e.processPointerInput(ri.field_n, 8799, true, mf.field_b);
+          im.field_e.processPointerInput(PendingIntegerArrayRequest.field_n, 8799, true, mf.field_b);
           im.field_e.advanceDialogs((byte) 114);
           while (AlphaWidgetContainer.e((byte) -79)) {
             im.field_e.processKeyInput(InfestStationMissionScript.field_e, SpriteBase.field_e, 80);
@@ -194,7 +194,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             stackIn_13_0 = 1;
             return stackIn_13_0;
           }
-          if (!c.field_a.d((byte) -112)) {
+          if (!KerrusDebriefAndSceneryResources.field_a.d((byte) -112)) {
             stackIn_16_0 = 1;
             return stackIn_16_0;
           }

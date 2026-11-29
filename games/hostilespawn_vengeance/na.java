@@ -61,14 +61,14 @@ final class na {
               var13 = var9 / var8;
               var12 = var8 + 2 * ((var13 + var9 % var8 - 1) / var13);
             }
-            if (null == jd.field_v) {
-              jd.field_v = new String[16];
+            if (null == PendingScoreSubmission.field_v) {
+              PendingScoreSubmission.field_v = new String[16];
             }
-            var11Lifetime1 = this.field_i.wrapText(param3, new int[]{var12}, jd.field_v);
+            var11Lifetime1 = this.field_i.wrapText(param3, new int[]{var12}, PendingScoreSubmission.field_v);
             var9 = 0;
             var10 = var10 + (-1 + var11Lifetime1) * var7;
             for (var13Lifetime2 = 0; var11Lifetime1 > var13Lifetime2; var13Lifetime2++) {
-              var14 = this.field_i.stringWidth(jd.field_v[var13Lifetime2]);
+              var14 = this.field_i.stringWidth(PendingScoreSubmission.field_v[var13Lifetime2]);
               if (var14 > var9) {
                 var9 = var14;
               }

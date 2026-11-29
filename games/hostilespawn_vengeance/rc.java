@@ -6,7 +6,7 @@ final class rc {
     private int[] field_f;
     static int field_e;
     static RawPcmStream field_c;
-    static ub field_a;
+    static AccountConnectionPhase field_a;
     static int field_b;
 
     public static void clearStaticReferences(int param0) {
@@ -262,7 +262,7 @@ final class rc {
               }
               var4.unlink(-80);
             } else {
-              ic.a((byte) -119, "A1: " + gf.a((byte) -122), (Throwable) null);
+              PendingHighscoreLookup.a((byte) -119, "A1: " + GamePacketDiagnostics.formatGamePacketDiagnostics((byte) -122), (Throwable) null);
               le.c((byte) 117);
             }
           } else {

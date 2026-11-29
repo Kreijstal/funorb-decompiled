@@ -289,9 +289,9 @@ class MissionScript {
                 var13Lifetime2 = 128;
               }
               if (var6 != 0) {
-                stackIn_78_0 = em.field_a[20];
+                stackIn_78_0 = TickCounterAndSoundEffects.field_a[20];
               } else {
-                stackIn_78_0 = em.field_a[19];
+                stackIn_78_0 = TickCounterAndSoundEffects.field_a[19];
               }
               var14 = stackIn_78_0;
               if (var13Lifetime2 > 0) {
@@ -312,20 +312,20 @@ class MissionScript {
           if (param4) {
             stackIn_90_0 = 1;
           } else {
-            stackIn_90_0 = -ln.field_a.field_d;
+            stackIn_90_0 = -AccountSessionSnapshot.field_a.field_d;
           }
           var12Lifetime2 = stackIn_90_0;
           if (param3.field_e <= 10 &&
             0 < param3.field_I) {
-            ln.field_a.field_c[var11Lifetime2] = 2;
-            ln.field_a.field_c[var12Lifetime2 + var11Lifetime2] = 2;
+            AccountSessionSnapshot.field_a.field_c[var11Lifetime2] = 2;
+            AccountSessionSnapshot.field_a.field_c[var12Lifetime2 + var11Lifetime2] = 2;
             return;
           }
-          if (ln.field_a.field_c[var11Lifetime2] == 2) {
-            ln.field_a.field_c[var11Lifetime2] = 0;
+          if (AccountSessionSnapshot.field_a.field_c[var11Lifetime2] == 2) {
+            AccountSessionSnapshot.field_a.field_c[var11Lifetime2] = 0;
           }
-          if (ln.field_a.field_c[var12Lifetime2 + var11Lifetime2] == 2) {
-            ln.field_a.field_c[var12Lifetime2 + var11Lifetime2] = 0;
+          if (AccountSessionSnapshot.field_a.field_c[var12Lifetime2 + var11Lifetime2] == 2) {
+            AccountSessionSnapshot.field_a.field_c[var12Lifetime2 + var11Lifetime2] = 0;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -372,16 +372,16 @@ class MissionScript {
           if (param0.field_e <= 0) {
             return false;
           }
-          if (-1 + ln.field_a.field_a <= param0.field_g) {
+          if (-1 + AccountSessionSnapshot.field_a.field_a <= param0.field_g) {
             return false;
           }
-          if (ln.field_a.field_d - 1 <= param0.field_e) {
+          if (AccountSessionSnapshot.field_a.field_d - 1 <= param0.field_e) {
             return false;
           }
-          var4_int = var4_int + this.getMusicRegionTileWeight((byte) 27, ln.field_a.field_y[var5]);
-          var4_int = var4_int + this.getMusicRegionTileWeight((byte) 27, ln.field_a.field_y[var5 - 1]);
-          var4_int = var4_int + this.getMusicRegionTileWeight((byte) 27, ln.field_a.field_y[-ln.field_a.field_d + var5]);
-          var4_int = var4_int + this.getMusicRegionTileWeight((byte) 27, ln.field_a.field_y[-1 + (var5 - ln.field_a.field_d)]);
+          var4_int = var4_int + this.getMusicRegionTileWeight((byte) 27, AccountSessionSnapshot.field_a.field_y[var5]);
+          var4_int = var4_int + this.getMusicRegionTileWeight((byte) 27, AccountSessionSnapshot.field_a.field_y[var5 - 1]);
+          var4_int = var4_int + this.getMusicRegionTileWeight((byte) 27, AccountSessionSnapshot.field_a.field_y[-AccountSessionSnapshot.field_a.field_d + var5]);
+          var4_int = var4_int + this.getMusicRegionTileWeight((byte) 27, AccountSessionSnapshot.field_a.field_y[-1 + (var5 - AccountSessionSnapshot.field_a.field_d)]);
           if (param2 != 109) {
             this.getMissionBriefingText(true);
           }
@@ -439,12 +439,12 @@ class MissionScript {
           if (kc.a((byte) -126, param0)) {
             return false;
           }
-          for (var3_int = 0; var3_int < ll.field_a; var3_int++) {
+          for (var3_int = 0; var3_int < AccountValidationError.field_a; var3_int++) {
             if (wh.field_b[var3_int].field_j.hasSameCoordinates(param0, param1 + 52)) {
               return false;
             }
           }
-          var5 = wh.field_b[ll.field_a];
+          var5 = wh.field_b[AccountValidationError.field_a];
           var6 = var5;
           var5.field_h = BreachMissionScript.field_r[5];
           var6.field_i = 1;
@@ -453,7 +453,7 @@ class MissionScript {
           }
           var6.field_c = 0.0;
           var6.field_j.copyCoordinatesFrom((byte) 46, param0);
-          ll.field_a = ll.field_a + 1;
+          AccountValidationError.field_a = AccountValidationError.field_a + 1;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

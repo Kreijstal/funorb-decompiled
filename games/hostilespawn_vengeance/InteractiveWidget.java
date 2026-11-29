@@ -143,7 +143,7 @@ class InteractiveWidget extends UiWidget {
     }
 
     InteractiveWidget(String param0, WidgetEventListener param1) {
-        this(param0, gf.field_e.field_e, param1);
+        this(param0, GamePacketDiagnostics.field_e.field_e, param1);
     }
 
     final static void recordMaximumHeapMegabytes(int param0) {
@@ -321,7 +321,7 @@ class InteractiveWidget extends UiWidget {
         this.field_D = true;
         this.field_C = false;
         this.field_E = true;
-        this.field_h = gf.field_e.field_d;
+        this.field_h = GamePacketDiagnostics.field_e.field_d;
     }
 
     boolean handleKey(int param0, UiWidget param1, int param2, char param3) {

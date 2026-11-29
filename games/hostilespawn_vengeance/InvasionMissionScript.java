@@ -16,12 +16,12 @@ final class InvasionMissionScript extends MissionScript {
     static int field_s;
     private we[] field_d;
     private we[] field_q;
-    private v field_r;
+    private MissionTextPrompt field_r;
     private int field_n;
     private boolean[] field_t;
     private int field_m;
     private boolean field_l;
-    private v field_o;
+    private MissionTextPrompt field_o;
     private qm field_i;
 
     final boolean drawMarkersAndAllowDefaultOverlay(int param0) {
@@ -186,7 +186,7 @@ final class InvasionMissionScript extends MissionScript {
         var4 = HostileSpawn.field_I ? 1 : 0;
         var5 = TextHotspotBounds.field_m[0].field_j;
         if (this.field_o.field_a == 1) {
-          if (this.field_o.a((byte) -65)) {
+          if (this.field_o.drawIfVisible((byte) -65)) {
             if (this.field_o.field_l + this.field_o.field_m > var5.field_e * 24 - 96) {
               if (24 * (2 + var5.field_e) < this.field_o.field_l) {
                 this.field_o.field_a = 2;
@@ -203,7 +203,7 @@ final class InvasionMissionScript extends MissionScript {
             this.field_o.field_a = 2;
           }
         }
-        this.field_r.e(-127);
+        this.field_r.drawActivePromptOrMarkOffscreen(-127);
         if (this.field_m + ImageProducerRasterBuffer.field_p > 0) {
           SoftwareRasterizer.fillRectangleAlpha(100, 40, 90, 20, 0, 128);
           SoftwareRasterizer.drawRectangleOutline(100, 40, 90, 20, 16776960);
@@ -332,7 +332,7 @@ final class InvasionMissionScript extends MissionScript {
                 var6_int = (int)ProxySocketFactory.a((double)var3.field_e, (double)this.field_k[var8].field_e, param0 + 17, (double)var3.field_g, (double)this.field_k[var8].field_g);
                 this.field_n = var8;
                 ca.a((double)(this.field_k[var8].field_e + 1), 0, (double)(this.field_k[var8].field_g + 1), true, var6_int);
-                this.field_i = new qm(ln.field_a, var3, 230, rl.field_c, 0, false);
+                this.field_i = new qm(AccountSessionSnapshot.field_a, var3, 230, rl.field_c, 0, false);
                 this.field_i.field_c = var10.field_c;
                 fieldTemp$0 = DualLinkNode.field_o;
                 DualLinkNode.field_o = DualLinkNode.field_o + 1;
@@ -347,7 +347,7 @@ final class InvasionMissionScript extends MissionScript {
           var4Lifetime1 = var9;
           while (var9 < this.field_k.length) {
             var5 = this.field_k[var9];
-            if (cm.field_c[var5.getClampedTileIndex(-4)] > 0 && (!(var3.field_e - 20 <= var5.field_e) ||
+            if (ScoreLookupAndRoutefindingState.field_c[var5.getClampedTileIndex(-4)] > 0 && (!(var3.field_e - 20 <= var5.field_e) ||
               !(20 + var3.field_e >= var5.field_e) ||
               !(var5.field_g >= -17 + var3.field_g) ||
               !(var5.field_g <= 17 + var3.field_g))) {
@@ -376,13 +376,13 @@ final class InvasionMissionScript extends MissionScript {
         int[] var6Lifetime1;
         int[] var6Lifetime2;
         var5 = HostileSpawn.field_I ? 1 : 0;
-        var8 = ln.field_a.field_v;
+        var8 = AccountSessionSnapshot.field_a.field_v;
         var7 = var8;
         var6 = var7;
         var2 = var6;
         this.field_f = new GridPoint(var8[0], var8[1]);
         var3 = 0;
-        for (var4 = 0; var4 < ll.field_a; var4++) {
+        for (var4 = 0; var4 < AccountValidationError.field_a; var4++) {
           if (wh.field_b[var4].field_i == 2 &&
             wh.field_b[var4].field_h == 3) {
             this.field_x[var3] = new GridPoint(wh.field_b[var4].field_j);
@@ -405,8 +405,8 @@ final class InvasionMissionScript extends MissionScript {
         ImageProducerRasterBuffer.field_p = 0;
         this.field_n = -1;
         this.field_m = 0;
-        this.field_o = new v(CrossfadingMidiPcmStream.field_E, 0, 0, 200);
-        this.field_r = new v(ea.field_b, param0, 0, 200);
+        this.field_o = new MissionTextPrompt(CrossfadingMidiPcmStream.field_E, 0, 0, 200);
+        this.field_r = new MissionTextPrompt(ea.field_b, param0, 0, 200);
         this.field_l = false;
         CrossfadingMidiPcmStream.a(15, 1);
         LabeledWidgetContainer.field_E.setCoordinates(-1, 8360, -1);

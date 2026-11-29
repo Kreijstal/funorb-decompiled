@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class c {
+final class KerrusDebriefAndSceneryResources {
     static String field_d;
     static byte[][][] field_c;
     static String field_b;
@@ -20,7 +20,7 @@ final class c {
           field_e = null;
           return;
         }
-        c.clearStaticReferences(true);
+        KerrusDebriefAndSceneryResources.clearStaticReferences(true);
         field_d = null;
         field_f = null;
         field_b = null;

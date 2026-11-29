@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class ln {
+final class AccountSessionSnapshot {
     private int field_k;
     private String field_r;
     static bl field_l;
@@ -24,7 +24,7 @@ final class ln {
     static boolean[] field_b;
     private boolean field_n;
 
-    final static void a(ca param0, byte param1, int param2, boolean param3, boolean param4) {
+    final static void writeGameLoginPacket(ca param0, byte param1, int param2, boolean param3, boolean param4) {
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -324,14 +324,14 @@ final class ln {
         }
     }
 
-    final int a(boolean param0) {
+    final int getRetentionPriority(boolean param0) {
         if (!this.field_n && (this.field_f != 2 ||
           this.field_k <= 0)) {
           if (~NetworkGameClient.field_n == ~this.field_d) {
             return 1;
           }
           if (param0) {
-            ln.clearStaticReferences(-93);
+            AccountSessionSnapshot.clearStaticReferences(-93);
           }
           if (DebouncedFieldValidator.field_b == 2 &&
             DiskCacheWorker.a(this.field_r, (byte) 111)) {
@@ -342,7 +342,7 @@ final class ln {
         return 2;
     }
 
-    ln(boolean param0) {
+    AccountSessionSnapshot(boolean param0) {
         if (param0) {
           this.field_o = BufferedRandomAccessFile.field_b;
         } else {

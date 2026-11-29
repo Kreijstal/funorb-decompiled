@@ -88,7 +88,7 @@ final class he extends ch {
             AlphaWidgetContainer.field_F[ib.field_c].field_l.a((int)(Math.random() * 10.0), (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c);
             ib.field_c = ib.field_c + 1;
           }
-          if ((7 & em.field_c) == 0 &&
+          if ((7 & TickCounterAndSoundEffects.field_c) == 0 &&
             uj.field_l == 1) {
             var9_int = (int)(24.0 * (-param4.field_l.field_f + ((double)(-param1.field_e) + ((double)param2 + param3))));
             var10 = (int)(((double)(-param1.field_g) + (param0 + (double)param6) - param4.field_l.field_a) * 24.0);
@@ -189,14 +189,14 @@ final class he extends ch {
     }
 
     he(VolumeRampingMidiPcmStream param0) {
-        super(param0, new mn[5]);
+        super(param0, new AudioChannelLevels[5]);
         int var2_int = 0;
         int var3 = 0;
         this.field_u = 0;
         this.field_v = 0;
         try {
           for (var2_int = 0; var2_int < this.field_g.length; var2_int++) {
-            this.field_g[var2_int] = new mn();
+            this.field_g[var2_int] = new AudioChannelLevels();
             for (var3 = 0; var3 < 4; var3++) {
               this.field_g[var2_int].field_d[var3] = var2_int <= var3 ? 0 : 256;
             }

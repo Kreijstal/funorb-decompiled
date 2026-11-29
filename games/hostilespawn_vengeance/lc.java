@@ -46,7 +46,7 @@ final class lc {
             }
             boolean decompiledFrameCompleted0 = true;
             IntrusiveNode.a(param0.field_j.getClampedTileIndex(-4), (byte) 125);
-            var3 = ln.field_a.field_g[param0.field_j.getClampedTileIndex(-4)];
+            var3 = AccountSessionSnapshot.field_a.field_g[param0.field_j.getClampedTileIndex(-4)];
             if (var3 > 0) {
               var4 = 0;
               while (!(ProxySocketFactory.field_j <= var4)) {
@@ -59,7 +59,7 @@ final class lc {
                 }
                 if (stackIn_14_0 &&
                   TextHotspotBounds.field_m[var4].field_i != 8 &&
-                  var3 == ln.field_a.field_g[TextHotspotBounds.field_m[var4].field_j.getClampedTileIndex(-4)]) {
+                  var3 == AccountSessionSnapshot.field_a.field_g[TextHotspotBounds.field_m[var4].field_j.getClampedTileIndex(-4)]) {
                   if (TextHotspotBounds.field_m[var4].field_i != 27) {
                     TextHotspotBounds.field_m[var4].field_I = 0;
                   } else {
@@ -110,8 +110,8 @@ final class lc {
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          c.field_a = StandardContentDialog.a(false, "");
-          c.field_a.a(param3 ^ 21648, false);
+          KerrusDebriefAndSceneryResources.field_a = StandardContentDialog.a(false, "");
+          KerrusDebriefAndSceneryResources.field_a.a(param3 ^ 21648, false);
           ProxyAuthenticationRequiredException.a(0, param4, param1, param2);
           qm.a(false);
           ki.field_f = MembershipExpansionPanel.field_q;

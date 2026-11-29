@@ -290,13 +290,13 @@ final class SoundCache {
           }
           pf.field_I = null;
           if ((5 & ProxySocketFactory.field_m) == 0) {
-            ri.field_h = -1;
+            PendingIntegerArrayRequest.field_h = -1;
           }
-          var1_int = ln.field_a.field_d;
-          var2 = ln.field_a.field_n;
+          var1_int = AccountSessionSnapshot.field_a.field_d;
+          var2 = AccountSessionSnapshot.field_a.field_n;
           var3 = uj.field_p.field_e;
           var4 = uj.field_p.field_g;
-          if (1 == ln.field_a.field_m) {
+          if (1 == AccountSessionSnapshot.field_a.field_m) {
             SoftwareRasterizer.clearRaster();
           } else {
             MedicalMissionScript.field_i[4].drawOpaque(-24 + -var3 / 16, -var4 / 16 - 24);
@@ -319,7 +319,7 @@ final class SoundCache {
           var5 = TextHotspotBounds.field_m[0];
           if (hg.field_e == 1) {
             var6_ref_oc = new GridPoint();
-            ln.field_a.a(-2, 1);
+            AccountSessionSnapshot.field_a.a(-2, 1);
             var10 = var5.field_j;
             if (FullscreenNoticeType.field_c == 0) {
               var11 = var10.field_e;
@@ -405,13 +405,13 @@ final class SoundCache {
             if (var11Lifetime1 <= 0) {
               var11Lifetime1 = 1;
             }
-            var40 = ln.field_a.field_y;
-            var34 = ln.field_a.field_B;
+            var40 = AccountSessionSnapshot.field_a.field_y;
+            var34 = AccountSessionSnapshot.field_a.field_B;
             var29 = var34;
             var16 = var29;
-            var17 = ln.field_a.field_r;
-            var39 = ln.field_a.field_o;
-            var42 = ln.field_a.field_e;
+            var17 = AccountSessionSnapshot.field_a.field_r;
+            var39 = AccountSessionSnapshot.field_a.field_o;
+            var42 = AccountSessionSnapshot.field_a.field_e;
             for (var20 = var12Lifetime1; var20 <= var14Lifetime1; var20++) {
               var9 = -var4 + var20 * 24;
               var7 = var1_int * var20 + var11Lifetime1;
@@ -432,7 +432,7 @@ final class SoundCache {
             }
             var9Lifetime1 = 0;
             var8Lifetime1 = 0;
-            var41 = ln.field_a.field_u;
+            var41 = AccountSessionSnapshot.field_a.field_u;
             var6_ref_oc.field_g = var12Lifetime1;
             while (var14Lifetime1 >= var6_ref_oc.field_g) {
               var6_ref_oc.field_e = var11Lifetime1;
@@ -494,7 +494,7 @@ final class SoundCache {
             }
             if (InvasionMissionScript.field_g != 1) {
               if (InvasionMissionScript.field_g == 2) {
-                ad.a((byte) -118);
+                StartupCanvasAndEntityShadows.drawEntityShadows((byte) -118);
               }
             } else {
               lf.a((byte) -122);

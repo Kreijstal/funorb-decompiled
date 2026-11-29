@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cm {
+final class ScoreLookupAndRoutefindingState {
     static int[] field_c;
     static volatile int field_b;
     static int[] field_a;
@@ -53,7 +53,7 @@ final class cm {
         field_c = null;
         if (param0 > -68) {
           GridPoint var2 = (GridPoint) null;
-          cm.removeNearbySceneryItem((GridPoint) null, false);
+          ScoreLookupAndRoutefindingState.removeNearbySceneryItem((GridPoint) null, false);
         }
     }
 
@@ -71,7 +71,7 @@ final class cm {
         try {
           if (param1) {
             var5 = (GridPoint) null;
-            cm.removeNearbySceneryItem((GridPoint) null, true);
+            ScoreLookupAndRoutefindingState.removeNearbySceneryItem((GridPoint) null, true);
           }
           for (var2_int = 0; var2_int < DualLinkNode.field_o; var2_int++) {
             var3 = InvasionMissionScript.field_w[var2_int];

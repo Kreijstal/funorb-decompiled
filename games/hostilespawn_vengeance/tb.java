@@ -115,8 +115,8 @@ final class tb extends InteractiveWidget {
         if (null == ImageProducerRasterBuffer.field_q) {
           return;
         }
-        v.a(8, ImageProducerRasterBuffer.field_q);
-        ImageProducerRasterBuffer.field_q.exitFullscreen(true, gf.field_b);
+        MissionTextPrompt.attachCanvasInputListeners(8, ImageProducerRasterBuffer.field_q);
+        ImageProducerRasterBuffer.field_q.exitFullscreen(true, GamePacketDiagnostics.field_b);
         if (param0 < -84) {
           ImageProducerRasterBuffer.field_q = null;
           if (ie.field_c != null) {

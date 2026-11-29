@@ -31,7 +31,7 @@ final class rl {
         } else {
           stackIn_3_0 = qh.field_e - param2;
         }
-        v.field_g = stackIn_3_0;
+        MissionTextPrompt.field_g = stackIn_3_0;
         if (m.field_q + param1 <= param2 + ni.field_f) {
           stackIn_6_0 = param2 + ni.field_f;
         } else {
@@ -50,16 +50,16 @@ final class rl {
           stackIn_12_0 = m.field_q - param1;
         }
         PlanetsideMissionScript.field_m = stackIn_12_0;
-        if (SoftwareRasterizer.field_j << 2 > v.field_g) {
+        if (SoftwareRasterizer.field_j << 2 > MissionTextPrompt.field_g) {
           if (SoftwareRasterizer.field_j << 2 > BufferedRandomAccessFile.field_p) {
             BufferedRandomAccessFile.field_p = SoftwareRasterizer.field_j << 2;
           }
-          v.field_g = SoftwareRasterizer.field_j << 2;
+          MissionTextPrompt.field_g = SoftwareRasterizer.field_j << 2;
         }
         if (BufferedRandomAccessFile.field_p > SoftwareRasterizer.field_a << 2) {
           BufferedRandomAccessFile.field_p = SoftwareRasterizer.field_a << 2;
-          if (v.field_g > SoftwareRasterizer.field_a << 2) {
-            v.field_g = SoftwareRasterizer.field_a << 2;
+          if (MissionTextPrompt.field_g > SoftwareRasterizer.field_a << 2) {
+            MissionTextPrompt.field_g = SoftwareRasterizer.field_a << 2;
           }
         }
         if (SoftwareRasterizer.field_b << 2 > PlanetsideMissionScript.field_m) {
@@ -79,7 +79,7 @@ final class rl {
         }
     }
 
-    final static void a(int param0, ic param1, int param2) {
+    final static void a(int param0, PendingHighscoreLookup param1, int param2) {
         CipherPacketBuffer var3 = null;
         try {
           var3 = s.field_b;
@@ -100,7 +100,7 @@ final class rl {
     final static boolean a(int param0, ResourceArchive param1, int param2, int param3) {
         byte[] var4 = null;
         RuntimeException var4_ref = null;
-        ic var5 = null;
+        PendingHighscoreLookup var5 = null;
         byte[] var6 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
@@ -108,8 +108,8 @@ final class rl {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 2884) {
-            var5 = (ic) null;
-            rl.a(79, (ic) null, 36);
+            var5 = (PendingHighscoreLookup) null;
+            rl.a(79, (PendingHighscoreLookup) null, 36);
           }
           var6 = param1.getFile(false, param3, param2);
           var4 = var6;

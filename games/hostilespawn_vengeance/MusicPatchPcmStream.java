@@ -1486,7 +1486,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.a("create", 24);
                 if (null != var2) {
-                  ri.field_i = PcmResampler.a(124, var2);
+                  PendingIntegerArrayRequest.field_i = PcmResampler.a(124, var2);
                 }
                 var2 = InvasionMissionScript.a("create_pleasechooseapassword", 24);
                 if (null != var2) {
@@ -1502,7 +1502,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.a("creatingyouraccount", 24);
                 if (var2 != null) {
-                  ud.field_a = PcmResampler.a(126, var2);
+                  AccountCreationProgress.field_a = PcmResampler.a(126, var2);
                 }
                 var2 = InvasionMissionScript.a("create_youmustaccept", 24);
                 if (var2 != null) {
@@ -1606,7 +1606,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.a("create_email", 24);
                 if (var2 != null) {
-                  ic.field_o = PcmResampler.a(126, var2);
+                  PendingHighscoreLookup.field_o = PcmResampler.a(126, var2);
                 }
                 var2 = InvasionMissionScript.a("create_email_confirm", 24);
                 if (null != var2) {
@@ -1694,7 +1694,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.a("login_justplay_tooltip", 24);
                 if (var2 != null) {
-                  hk.field_l = PcmResampler.a(127, var2);
+                  SavedRasterState.field_l = PcmResampler.a(127, var2);
                 }
                 var2 = InvasionMissionScript.a("login_back_tooltip", 24);
                 if (var2 != null) {
@@ -2452,7 +2452,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.a("mouseoveranicon", 24);
                 if (null != var2) {
-                  jd.field_i = PcmResampler.a(125, var2);
+                  PendingScoreSubmission.field_i = PcmResampler.a(125, var2);
                 }
                 var2 = InvasionMissionScript.a("notyetachieved", 24);
                 if (null != var2) {

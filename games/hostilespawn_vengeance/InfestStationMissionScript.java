@@ -5,23 +5,23 @@ final class InfestStationMissionScript extends MissionScript {
     static int field_e;
     private GridPoint[] field_m;
     private boolean[] field_A;
-    private v field_y;
+    private MissionTextPrompt field_y;
     private oj[] field_h;
     private boolean field_u;
-    private v field_s;
-    private v field_i;
+    private MissionTextPrompt field_s;
+    private MissionTextPrompt field_i;
     private boolean field_o;
     private boolean field_w;
-    private v field_r;
+    private MissionTextPrompt field_r;
     private GridPoint field_j;
-    private v field_k;
+    private MissionTextPrompt field_k;
     private GridPoint field_f;
     static int field_v;
     private we[] field_p;
     static RgbSprite field_l;
     private boolean field_B;
     private boolean field_n;
-    private v[] field_x;
+    private MissionTextPrompt[] field_x;
     private GridPoint[] field_g;
     private oj field_z;
     private boolean field_q;
@@ -37,17 +37,17 @@ final class InfestStationMissionScript extends MissionScript {
         var4 = HostileSpawn.field_I ? 1 : 0;
         try {
           if (this.field_u &&
-            !this.field_y.a((byte) -52)) {
+            !this.field_y.drawIfVisible((byte) -52)) {
             this.field_u = false;
             this.field_y.field_l = -1;
           }
           if (this.field_w &&
-            !this.field_s.a((byte) -82)) {
+            !this.field_s.drawIfVisible((byte) -82)) {
             this.field_w = false;
             this.field_s.field_l = -1;
           }
           if (this.field_B &&
-            !this.field_r.a((byte) -75)) {
+            !this.field_r.drawIfVisible((byte) -75)) {
             this.field_r.field_l = -1;
             this.field_B = false;
           }
@@ -55,7 +55,7 @@ final class InfestStationMissionScript extends MissionScript {
           if (this.field_o) {
             for (var3 = 0; 2 > var3; var3++) {
               if (this.field_x[var3].field_l >= 0 &&
-                !this.field_x[var3].a((byte) -74)) {
+                !this.field_x[var3].drawIfVisible((byte) -74)) {
                 this.field_o = false;
                 this.field_x[var3].field_l = -1;
               }
@@ -63,13 +63,13 @@ final class InfestStationMissionScript extends MissionScript {
           }
           if (this.field_n) {
             if (0 == r.field_a &&
-              !this.field_k.a((byte) -125)) {
+              !this.field_k.drawIfVisible((byte) -125)) {
               this.field_n = false;
               this.field_k.field_l = 0;
             }
-            this.field_i.e(-125);
+            this.field_i.drawActivePromptOrMarkOffscreen(-125);
           } else {
-            this.field_i.e(-125);
+            this.field_i.drawActivePromptOrMarkOffscreen(-125);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -177,8 +177,8 @@ final class InfestStationMissionScript extends MissionScript {
             } else {
               r.field_a = 1;
             }
-            if (ln.field_a.field_g[((oj) (var4)).field_j.getClampedTileIndex(-4)] > 0 &&
-              ln.field_a.field_g[((oj) (var4)).field_j.getClampedTileIndex(-4)] == ln.field_a.field_g[this.field_z.field_j.getClampedTileIndex(-4)]) {
+            if (AccountSessionSnapshot.field_a.field_g[((oj) (var4)).field_j.getClampedTileIndex(-4)] > 0 &&
+              AccountSessionSnapshot.field_a.field_g[((oj) (var4)).field_j.getClampedTileIndex(-4)] == AccountSessionSnapshot.field_a.field_g[this.field_z.field_j.getClampedTileIndex(-4)]) {
               if (this.field_z.field_i == 27) {
                 this.field_z.c((byte) 45);
               }
@@ -300,32 +300,32 @@ final class InfestStationMissionScript extends MissionScript {
         int var4Lifetime2;
         var8 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var12 = ln.field_a.field_v;
+          var12 = AccountSessionSnapshot.field_a.field_v;
           var10 = var12;
           var9 = var10;
           var15 = var9;
           CrossfadingMidiPcmStream.a(0, param0 + 1);
           this.field_j = new GridPoint(var12[2], var12[3]);
           LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_j);
-          this.field_y = new v(m.field_k, var12[4] * 24 - 100, 24 * (-5 + var12[5]) - 30, 200);
+          this.field_y = new MissionTextPrompt(m.field_k, var12[4] * 24 - 100, 24 * (-5 + var12[5]) - 30, 200);
           if (VolumeRampingMidiPcmStream.field_Q[4]) {
             this.field_y.field_l = -1;
           }
-          this.field_s = new v(BufferedRandomAccessFile.field_n, 0, var12[7] * 24, 200);
+          this.field_s = new MissionTextPrompt(BufferedRandomAccessFile.field_n, 0, var12[7] * 24, 200);
           this.field_s.field_l = 24 * (3 + var12[6]);
           if (VolumeRampingMidiPcmStream.field_Q[5]) {
             this.field_s.field_l = -1;
           }
-          this.field_r = new v(AccountServiceResult.field_f, 0, 24 * (1 + var12[9]), 200);
+          this.field_r = new MissionTextPrompt(AccountServiceResult.field_f, 0, 24 * (1 + var12[9]), 200);
           this.field_r.field_l = var12[8] * 24 + 48;
           for (var3 = 0; var3 < 2; var3++) {
             this.field_g[var3] = new GridPoint(var9[2 * var3 + 10], var9[11 + var3 * 2]);
-            this.field_x[var3] = new v(MidiNoteMask.field_k, 0, this.field_g[var3].field_g * 24, 200);
+            this.field_x[var3] = new MissionTextPrompt(MidiNoteMask.field_k, 0, this.field_g[var3].field_g * 24, 200);
             this.field_x[var3].field_l = this.field_g[var3].field_e * 24 + 48;
           }
           this.field_f = new GridPoint();
           var3Lifetime1 = param0;
-          while (ll.field_a > var3Lifetime1) {
+          while (AccountValidationError.field_a > var3Lifetime1) {
             if (wh.field_b[var3Lifetime1].field_i == 0 &&
               wh.field_b[var3Lifetime1].field_h == 4) {
               this.field_f.copyCoordinatesFrom((byte) 46, wh.field_b[var3Lifetime1].field_j);
@@ -376,8 +376,8 @@ final class InfestStationMissionScript extends MissionScript {
               this.field_h[incrementValue$0] = var5;
             }
           }
-          this.field_i = new v(MembershipExpansionPanel.field_k, 0, 0);
-          this.field_k = new v(vf.field_I, 24 * this.field_j.field_e, 24 * (-4 + this.field_j.field_g), 200);
+          this.field_i = new MissionTextPrompt(MembershipExpansionPanel.field_k, 0, 0);
+          this.field_k = new MissionTextPrompt(vf.field_I, 24 * this.field_j.field_e, 24 * (-4 + this.field_j.field_g), 200);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -439,7 +439,7 @@ final class InfestStationMissionScript extends MissionScript {
         this.field_m = new GridPoint[2];
         this.field_p = new we[2];
         this.field_g = new GridPoint[2];
-        this.field_x = new v[2];
+        this.field_x = new MissionTextPrompt[2];
         this.field_t = new oj[3];
         this.field_d = 0;
     }

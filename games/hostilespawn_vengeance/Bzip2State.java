@@ -55,10 +55,10 @@ final class Bzip2State {
         if (0 > param1) {
           return false;
         }
-        if (param1 >= ln.field_a.field_o.length) {
+        if (param1 >= AccountSessionSnapshot.field_a.field_o.length) {
           return false;
         }
-        int var3 = ln.field_a.field_o[param1];
+        int var3 = AccountSessionSnapshot.field_a.field_o[param1];
         if (var3 < 0) {
           return false;
         }

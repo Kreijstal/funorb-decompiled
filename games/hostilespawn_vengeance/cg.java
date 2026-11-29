@@ -26,7 +26,7 @@ final class cg {
                 ClientLookupTables.field_h.field_p == 0) {
                 ClientLookupTables.field_h.field_p = 256;
                 stackIn_7_0 = -123;
-                stackIn_8_1 = !(hk.field_q);
+                stackIn_8_1 = !(SavedRasterState.field_q);
                 ec.setAlternateMovementKeysWithIntGuard(stackIn_7_0, stackIn_8_1);
               }
               if (ClientLookupTables.field_h == null) {
@@ -104,7 +104,7 @@ final class cg {
                   ClientLookupTables.field_h.b(param0 ^ 27548);
                 }
               } else {
-                gf.field_i = InfestStationMissionScript.field_e;
+                GamePacketDiagnostics.field_i = InfestStationMissionScript.field_e;
               }
               if (96 == InfestStationMissionScript.field_e) {
                 if (uj.field_l == 1) {
@@ -153,9 +153,9 @@ final class cg {
           if (ClientLookupTables.field_h != null) {
             ClientLookupTables.field_h.a(pf.field_o, CachedArchiveSource.field_m, j.field_c, -99);
           }
-          if (ri.field_o) {
+          if (PendingIntegerArrayRequest.field_o) {
             LabeledWidgetContainer.a(false, (byte) -64);
-            ri.field_o = false;
+            PendingIntegerArrayRequest.field_o = false;
           }
           if (param0 != -27587) {
             field_a = 95;

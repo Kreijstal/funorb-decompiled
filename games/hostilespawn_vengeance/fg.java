@@ -18,7 +18,7 @@ final class fg {
         }
     }
 
-    final static int a(ic param0, int param1, boolean param2, jd param3) {
+    final static int a(PendingHighscoreLookup param0, int param1, boolean param2, PendingScoreSubmission param3) {
         int var6 = 0;
         int var7 = 0;
         int stackIn_7_0 = 0;

@@ -139,21 +139,21 @@ final class ViewportSizingController {
         }
         this.field_h.resizeViewport((byte) -125, this.field_p, this.field_s);
         SocketArchiveNetworkClient.field_s = false;
-        FullscreenFocusCanvas var2 = KeyboardInput.createFullscreenCanvas(this.field_s, (byte) -61, gf.field_b, 0, this.field_p, 0);
+        FullscreenFocusCanvas var2 = KeyboardInput.createFullscreenCanvas(this.field_s, (byte) -61, GamePacketDiagnostics.field_b, 0, this.field_p, 0);
         if (var2 == null) {
           this.restoreWindowedSize(115);
         }
         return var2;
     }
 
-    final static ll validateTopLevelDomain(String param0, boolean param1) {
+    final static AccountValidationError validateTopLevelDomain(String param0, boolean param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
-        ll stackIn_3_0 = null;
-        ll stackIn_12_0 = null;
+        AccountValidationError stackIn_3_0 = null;
+        AccountValidationError stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -163,7 +163,7 @@ final class ViewportSizingController {
           var2_int = param0.length();
           var3 = 0;
           if (param1) {
-            stackIn_3_0 = (ll) null;
+            stackIn_3_0 = (AccountValidationError) null;
             return stackIn_3_0;
           }
           while (var3 < var2_int) {
@@ -220,7 +220,7 @@ final class ViewportSizingController {
         try {
           var8 = 46 / ((9 - param3) / 50);
           var14 = new RgbSprite(64, 64);
-          for (var9 = 0; var9 < ll.field_a; var9++) {
+          for (var9 = 0; var9 < AccountValidationError.field_a; var9++) {
             boolean decompiledFrameRemainder0 = true;
             var10 = wh.field_b[var9];
             param1 = -12 - param2 + (int)(24.0 * ((double)var10.field_j.field_e + var10.field_l.field_f));
@@ -245,7 +245,7 @@ final class ViewportSizingController {
                     var14.field_D[var12] = 16711680;
                   }
                 }
-                var12 = em.field_c % 80;
+                var12 = TickCounterAndSoundEffects.field_c % 80;
                 var12 = (int)(100.0 * (1.0 + Math.sin(3.141592653589793 * (double)var12 / 40.0)));
                 var14.drawWithOpacity(param1 - 32, -32 + param4, var12 / 2);
                 if (((param5[var11])) &&
@@ -276,7 +276,7 @@ final class ViewportSizingController {
                       var14.field_D[var12] = 16711680;
                     }
                   }
-                  var12 = em.field_c % 80;
+                  var12 = TickCounterAndSoundEffects.field_c % 80;
                   var12 = (int)(100.0 * (1.0 + Math.sin((double)var12 * 3.141592653589793 / 40.0)));
                   var14.drawWithOpacity(-32 + param1, -32 + param4, var12 / 2);
                   if (((param5[var11])) &&
@@ -302,7 +302,7 @@ final class ViewportSizingController {
                         var14.field_D[var12] = 16711680;
                       }
                     }
-                    var12 = em.field_c % 80;
+                    var12 = TickCounterAndSoundEffects.field_c % 80;
                     var12 = (int)(100.0 * (1.0 + Math.sin((double)var12 * 3.141592653589793 / 40.0)));
                     var14.drawWithOpacity(-32 + param1, param4 - 32, var12 / 2);
                     if (param5[var11] &&

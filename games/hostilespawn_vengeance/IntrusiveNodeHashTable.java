@@ -11,7 +11,7 @@ final class IntrusiveNodeHashTable implements Iterable {
     static String field_d;
     int field_b;
 
-    final static void a(ln param0, boolean param1) {
+    final static void a(AccountSessionSnapshot param0, boolean param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;
@@ -34,11 +34,11 @@ final class IntrusiveNodeHashTable implements Iterable {
           }
           for (var2_intLifetime1 = 0; qb.field_i > var2_intLifetime1; var2_intLifetime1++) {
             if (param0.field_f == DraggableWidgetContainer.field_J[var2_intLifetime1].field_f) {
-              dupTemp$3 = DraggableWidgetContainer.field_J[var2_intLifetime1].a(false);
+              dupTemp$3 = DraggableWidgetContainer.field_J[var2_intLifetime1].getRetentionPriority(false);
               ra.field_i[dupTemp$3] = ra.field_i[dupTemp$3] + 1;
             }
           }
-          dupTemp$0 = param0.a(param1);
+          dupTemp$0 = param0.getRetentionPriority(param1);
           ra.field_i[dupTemp$0] = ra.field_i[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           if (param1) {
@@ -47,7 +47,7 @@ final class IntrusiveNodeHashTable implements Iterable {
           for (var3 = 0; var3 < qb.field_i; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (DraggableWidgetContainer.field_J[var3].field_f == param0.field_f) {
-              var4 = DraggableWidgetContainer.field_J[var3].a(false);
+              var4 = DraggableWidgetContainer.field_J[var3].getRetentionPriority(false);
               if (ra.field_i[var4] > uj.field_n) {
                 ra.field_i[var4] = ra.field_i[var4] - 1;
                 decompiledFrameRemainder0 = false;
@@ -96,8 +96,8 @@ final class IntrusiveNodeHashTable implements Iterable {
           throw new IllegalStateException();
         }
         if (param0 != 0) {
-          ln var2 = (ln) null;
-          IntrusiveNodeHashTable.a((ln) null, true);
+          AccountSessionSnapshot var2 = (AccountSessionSnapshot) null;
+          IntrusiveNodeHashTable.a((AccountSessionSnapshot) null, true);
         }
         if (null != AccountServiceResult.field_d) {
           AccountServiceResult.field_d.closeDialog((byte) -19);

@@ -47,7 +47,7 @@ class cf extends DualLinkNode {
           ModalDialog.field_P = qm.b(1, 1);
           InteractiveWidget.field_F = qm.b(1, 2);
           ArchiveNetworkClient.field_h = qm.b(1, 7);
-          tk.field_a = qm.b(1, 3);
+          StartupAudioAndSamplePlayback.field_a = qm.b(1, 3);
           DequeWidgetContainer.field_C = qm.b(1, 4);
           IsaacGenerator.field_h = qm.b(1, 5);
           bi.field_h = qm.b(1, 6);
@@ -68,7 +68,7 @@ class cf extends DualLinkNode {
         ModalDialog.field_P = qm.b(1, 1);
         InteractiveWidget.field_F = qm.b(1, 2);
         ArchiveNetworkClient.field_h = qm.b(1, 7);
-        tk.field_a = qm.b(1, 3);
+        StartupAudioAndSamplePlayback.field_a = qm.b(1, 3);
         DequeWidgetContainer.field_C = qm.b(1, 4);
         IsaacGenerator.field_h = qm.b(1, 5);
         bi.field_h = qm.b(1, 6);

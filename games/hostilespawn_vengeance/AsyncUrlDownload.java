@@ -216,14 +216,14 @@ final class AsyncUrlDownload implements Runnable {
         u.field_f[32] = CheckboxWidgetRenderer.field_c;
         u.field_f[22] = il.field_d;
         u.field_f[26] = FullscreenNoticeType.field_e;
-        u.field_f[25] = em.field_b;
-        u.field_f[33] = ln.field_h;
+        u.field_f[25] = TickCounterAndSoundEffects.field_b;
+        u.field_f[33] = AccountSessionSnapshot.field_h;
         u.field_f[24] = ViewportSizingController.field_l;
         u.field_f[10] = m.field_m[2];
         u.field_f[31] = og.field_e;
         u.field_f[21] = IntrusiveNodeHashTable.field_d;
         u.field_f[9] = m.field_m[1];
-        u.field_f[30] = c.field_b;
+        u.field_f[30] = KerrusDebriefAndSceneryResources.field_b;
         u.field_f[8] = m.field_m[0];
     }
 
@@ -305,7 +305,7 @@ final class AsyncUrlDownload implements Runnable {
                   }
                   if (var9.field_b &&
                     var9.field_I > 0) {
-                    tk.a(8, jc.field_c, 1, true);
+                    StartupAudioAndSamplePlayback.playSoundEffect(8, jc.field_c, 1, true);
                   }
                 }
                 if ((var10 == 8 ||

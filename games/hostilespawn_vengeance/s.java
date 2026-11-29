@@ -24,7 +24,7 @@ final class s {
             java.awt.Component var9 = (java.awt.Component) null;
             s.a(-53, (PlatformTaskDispatcher) null, 23, -48, (CrossfadingMidiPcmStream) null, (java.awt.Component) null, false, -17);
           }
-          ha.field_w.setVolume(ga.field_b, true);
+          ha.field_w.setVolume(PackedByteArrayReader.field_b, true);
           uj.field_m.setRootStream(ha.field_w);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "s.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ')');

@@ -19,9 +19,9 @@ final class lb {
         int[] var10 = null;
         int[] var11 = null;
         hm var12 = null;
-        ri var13 = null;
+        PendingIntegerArrayRequest var13 = null;
         CipherPacketBuffer var14 = null;
-        ri var15 = null;
+        PendingIntegerArrayRequest var15 = null;
         var8 = HostileSpawn.field_I ? 1 : 0;
         try {
           var14 = AsyncUrlDownload.field_g;
@@ -39,7 +39,7 @@ final class lb {
             for (var7 = 0; var7 < var6; var7++) {
               var10[var7] = ((PacketBuffer) ((Object) var5)).readInt(8195);
             }
-            var13 = (ri) (DelayedPacket.field_h.beginForward(-63));
+            var13 = (PendingIntegerArrayRequest) (DelayedPacket.field_h.beginForward(-63));
             if (var13 == null) {
               le.c((byte) 53);
               return;
@@ -51,7 +51,7 @@ final class lb {
           }
           if (var2 != 1) {
             if (var2 == 2) {
-              var15 = (ri) (DelayedPacket.field_h.beginForward(param0 ^ 20755));
+              var15 = (PendingIntegerArrayRequest) (DelayedPacket.field_h.beginForward(param0 ^ 20755));
               if (var15 == null) {
                 le.c((byte) 66);
                 return;
@@ -60,7 +60,7 @@ final class lb {
               var15.field_l = true;
               var15.unlink(param0 ^ 20777);
             } else {
-              ic.a((byte) -118, "A1: " + gf.a((byte) -125), (Throwable) null);
+              PendingHighscoreLookup.a((byte) -118, "A1: " + GamePacketDiagnostics.formatGamePacketDiagnostics((byte) -125), (Throwable) null);
               le.c((byte) 78);
             }
           } else {
@@ -224,7 +224,7 @@ final class lb {
               } else {
                 rc.field_a = sj.field_c;
                 ImageProducerRasterBuffer.field_k = var9Lifetime1;
-                jd.field_q = -1;
+                PendingScoreSubmission.field_q = -1;
               }
             }
           }

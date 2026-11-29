@@ -498,11 +498,11 @@ class PacketBuffer extends IntrusiveNode {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        ic var4 = null;
+        PendingHighscoreLookup var4 = null;
         long var4_long = 0L;
         int var5 = 0;
         int var6 = 0;
-        jd var6_ref_jd = null;
+        PendingScoreSubmission var6_ref_jd = null;
         int var7 = 0;
         String[][] var8 = null;
         String[][] var9 = null;
@@ -534,10 +534,10 @@ class PacketBuffer extends IntrusiveNode {
           var2 = var28.readUnsignedByte(32270);
           if (var2 == 0) {
             var3 = var28.readUnsignedShort(8);
-            var4 = (ic) (ch.field_p.beginForward(-102));
+            var4 = (PendingHighscoreLookup) (ch.field_p.beginForward(-102));
             while (var4 != null) {
               if (var3 != var4.field_j) {
-                var4 = (ic) (ch.field_p.nextForward(12684));
+                var4 = (PendingHighscoreLookup) (ch.field_p.nextForward(12684));
                 continue;
               }
               break;
@@ -633,10 +633,10 @@ class PacketBuffer extends IntrusiveNode {
           if (var2 == 1) {
             var3Lifetime1 = var28.readUnsignedShort(8);
             var4_long = var28.readLong(10818);
-            var6_ref_jd = (jd) (ib.field_a.beginForward(param0 ^ -67));
+            var6_ref_jd = (PendingScoreSubmission) (ib.field_a.beginForward(param0 ^ -67));
             while (var6_ref_jd != null) {
               if (var3Lifetime1 != var6_ref_jd.field_u) {
-                var6_ref_jd = (jd) (ib.field_a.nextForward(param0 ^ 12748));
+                var6_ref_jd = (PendingScoreSubmission) (ib.field_a.nextForward(param0 ^ 12748));
                 continue;
               }
               break;
@@ -649,7 +649,7 @@ class PacketBuffer extends IntrusiveNode {
             var6_ref_jd.unlink(-105);
             return;
           }
-          ic.a((byte) -125, "HS1: " + gf.a((byte) -126), (Throwable) null);
+          PendingHighscoreLookup.a((byte) -125, "HS1: " + GamePacketDiagnostics.formatGamePacketDiagnostics((byte) -126), (Throwable) null);
           le.c((byte) 58);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

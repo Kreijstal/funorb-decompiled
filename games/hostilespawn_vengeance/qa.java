@@ -48,7 +48,7 @@ final class qa {
             var13 = var17;
             var6_ref_int__ = var13;
             for (var7 = 0; var7 < var3; var7++) {
-              var6_ref_int__[var7] = ll.bitwiseOr(PcmOutputWorker.bitwiseAnd(-16777216, var15[var7] << 24), WhirlpoolHasher.field_d[PcmOutputWorker.bitwiseAnd((int) var21[var7], 255)]);
+              var6_ref_int__[var7] = AccountValidationError.bitwiseOr(PcmOutputWorker.bitwiseAnd(-16777216, var15[var7] << 24), WhirlpoolHasher.field_d[PcmOutputWorker.bitwiseAnd((int) var21[var7], 255)]);
             }
             var1[var2] = (RgbSprite) ((Object) new ArgbSprite(ra.field_a, GameCanvas.field_e, th.field_Jb[var2], LabeledWidgetContainer.field_O[var2], TextInputField.field_X[var2], ConfirmedEmailAvailabilityValidator.field_r[var2], var17));
           }
@@ -116,19 +116,19 @@ final class qa {
             qa.a(true, (byte) -106, (String) null);
           }
           var11 = uj.field_p.field_g;
-          var35 = ln.field_a.field_y;
+          var35 = AccountSessionSnapshot.field_a.field_y;
           var33 = var35;
           var12 = var33;
-          var13 = ln.field_a.field_B;
-          var14 = ln.field_a.field_r;
-          var37 = ln.field_a.field_o;
+          var13 = AccountSessionSnapshot.field_a.field_B;
+          var14 = AccountSessionSnapshot.field_a.field_r;
+          var37 = AccountSessionSnapshot.field_a.field_o;
           for (var16 = param2; param4 >= var16; var16++) {
             var7_int = param5 * var16 + param0;
             var9 = var16 * 24 - var11;
             for (var17 = param0; param3 >= var17; var17++) {
               var8 = var17 * 24 - var10;
               var7_int++;
-              var18 = sa.a((byte) -128, var7_int);
+              var18 = sa.getTileLightLevel((byte) -128, var7_int);
               var19 = var37[var7_int];
               var20 = 250 - var18 * 10;
               var23 = var18;
@@ -158,25 +158,25 @@ final class qa {
                 var25 = BoundedRandomAccessFile.a(var18, param5 + (1 + var7_int), false);
                 var24 = var24 + var25;
               } else {
-                var25 = sa.a((byte) -128, var7_int - (1 + param5));
+                var25 = sa.getTileLightLevel((byte) -128, var7_int - (1 + param5));
                 var21 = var21 + var25;
-                var25 = sa.a((byte) -126, -param5 + (var7_int - 0));
+                var25 = sa.getTileLightLevel((byte) -126, -param5 + (var7_int - 0));
                 var22 = var22 + var25;
                 var21 = var21 + var25;
-                var25 = sa.a((byte) -121, 1 + var7_int - param5);
+                var25 = sa.getTileLightLevel((byte) -121, 1 + var7_int - param5);
                 var22 = var22 + var25;
-                var25 = sa.a((byte) -113, -1 + var7_int);
+                var25 = sa.getTileLightLevel((byte) -113, -1 + var7_int);
                 var23 = var23 + var25;
                 var21 = var21 + var25;
-                var25 = sa.a((byte) -105, 1 + var7_int);
+                var25 = sa.getTileLightLevel((byte) -105, 1 + var7_int);
                 var22 = var22 + var25;
                 var24 = var24 + var25;
-                var25 = sa.a((byte) -111, param5 + (var7_int - 1));
+                var25 = sa.getTileLightLevel((byte) -111, param5 + (var7_int - 1));
                 var23 = var23 + var25;
-                var25 = sa.a((byte) -117, 0 + var7_int + param5);
+                var25 = sa.getTileLightLevel((byte) -117, 0 + var7_int + param5);
                 var24 = var24 + var25;
                 var23 = var23 + var25;
-                var25 = sa.a((byte) -127, param5 + var7_int + 1);
+                var25 = sa.getTileLightLevel((byte) -127, param5 + var7_int + 1);
                 var24 = var24 + var25;
               }
               var21 = var21 >> 2;
@@ -187,7 +187,7 @@ final class qa {
               var23 = var23 * 10;
               var22 = var22 * 10;
               var24 = var24 * 10;
-              var27 = pi.field_a[2];
+              var27 = HighscoreRequestAndHudAssets.field_a[2];
               if (var35[var7_int] >= 9 &&
                 var35[var7_int] <= 13 ||
                 var35[var7_int] >= 16 &&
@@ -353,10 +353,10 @@ final class qa {
     }
 
     final static void a(boolean param0) {
-        if (-tk.field_d + 0 != tk.field_e &&
-          tk.field_e != 250 - tk.field_d) {
+        if (-StartupAudioAndSamplePlayback.field_d + 0 != StartupAudioAndSamplePlayback.field_e &&
+          StartupAudioAndSamplePlayback.field_e != 250 - StartupAudioAndSamplePlayback.field_d) {
         }
-        tk.field_e = tk.field_e + 1;
+        StartupAudioAndSamplePlayback.field_e = StartupAudioAndSamplePlayback.field_e + 1;
         if (!param0) {
           int[] var2 = (int[]) null;
           qa.a((int[]) null, -44, true);

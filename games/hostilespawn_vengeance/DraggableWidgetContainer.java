@@ -9,7 +9,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
     static int[] field_M;
     private int field_I;
     static IntrusiveDeque field_G;
-    static ln[] field_J;
+    static AccountSessionSnapshot[] field_J;
     private int field_L;
     private boolean field_B;
     private boolean field_E;
@@ -211,7 +211,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           field_J = null;
           return;
         }
-        field_J = (ln[]) null;
+        field_J = (AccountSessionSnapshot[]) null;
         field_N = null;
         field_G = null;
         field_M = null;

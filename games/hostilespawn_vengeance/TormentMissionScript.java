@@ -5,14 +5,14 @@ final class TormentMissionScript extends MissionScript {
     private GridPoint[] field_h;
     private GridPoint field_m;
     static String field_l;
-    private v field_d;
+    private MissionTextPrompt field_d;
     static String field_j;
     private GridPoint field_i;
     static AwtRasterBuffer field_n;
     private we[] field_f;
     static RgbSprite field_g;
     static boolean field_e;
-    private v field_k;
+    private MissionTextPrompt field_k;
 
     public static void clearStaticReferences(int param0) {
         field_n = null;
@@ -76,7 +76,7 @@ final class TormentMissionScript extends MissionScript {
     final void initializeMission(int param0) {
         int var3 = 0;
         int var4 = HostileSpawn.field_I ? 1 : 0;
-        int[] var7 = ln.field_a.field_v;
+        int[] var7 = AccountSessionSnapshot.field_a.field_v;
         int[] var6 = var7;
         int[] var5 = var6;
         int[] var2 = var5;
@@ -87,10 +87,10 @@ final class TormentMissionScript extends MissionScript {
         for (var3 = param0; var3 < this.field_f.length; var3++) {
           this.field_f[var3] = new we(this.field_h[var3]);
         }
-        this.field_d = new v(we.field_h, 0, 0, 140);
+        this.field_d = new MissionTextPrompt(we.field_h, 0, 0, 140);
         this.field_d.field_l = (this.field_i.field_e + 4) * 24;
         this.field_d.field_d = (this.field_i.field_g - 1) * 24;
-        this.field_k = new v(ch.field_f, this.field_m.field_e * 24, (this.field_m.field_g + 2) * 24);
+        this.field_k = new MissionTextPrompt(ch.field_f, this.field_m.field_e * 24, (this.field_m.field_g + 2) * 24);
         CrossfadingMidiPcmStream.a(14, param0 ^ 1);
         LabeledWidgetContainer.field_E.setCoordinates(-1, param0 + 8360, -1);
     }
@@ -154,14 +154,14 @@ final class TormentMissionScript extends MissionScript {
           if (4 + this.field_i.field_e <= var2.field_e) {
             this.field_d.field_a = 2;
           } else {
-            this.field_d.e(-111);
+            this.field_d.drawActivePromptOrMarkOffscreen(-111);
           }
         }
         if (1 != this.field_k.field_a) {
           var3 = -18 / ((-48 - param0) / 38);
         } else {
           if (this.field_k.field_d > var2.field_g * 24) {
-            this.field_k.e(-116);
+            this.field_k.drawActivePromptOrMarkOffscreen(-116);
           } else {
             this.field_k.field_a = 2;
           }

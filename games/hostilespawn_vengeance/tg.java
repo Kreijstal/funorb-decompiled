@@ -414,7 +414,7 @@ final class tg {
         if (param0 == 75) {
           tb.f((byte) -85);
           if (null != GameAppletShell.field_h) {
-            v.a(67, GameAppletShell.field_h);
+            MissionTextPrompt.attachCanvasInputListeners(67, GameAppletShell.field_h);
           }
           SpriteGeometry.c((byte) -118);
           lj.d((byte) 114);
@@ -442,7 +442,7 @@ final class tg {
         int var10 = 0;
         var10 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var2_int = ln.field_a.field_d;
+          var2_int = AccountSessionSnapshot.field_a.field_d;
           if (param1 != 30427) {
             return;
           }
@@ -450,13 +450,13 @@ final class tg {
           var4 = var3;
           var5 = param0 / var2_int;
           var6 = var5;
-          ln.field_a.field_f[param0] = 3;
+          AccountSessionSnapshot.field_a.field_f[param0] = 3;
           var7 = 0;
           while (var7 == 0) {
             var7 = 1;
             for (var8 = var3; var4 >= var8; var8++) {
               for (var9 = var5; var6 >= var9; var9++) {
-                if (ln.field_a.field_f[var9 * var2_int + var8] == 3) {
+                if (AccountSessionSnapshot.field_a.field_f[var9 * var2_int + var8] == 3) {
                   if (-1 + var2_int > var6) {
                     var6++;
                   }
@@ -469,18 +469,18 @@ final class tg {
                   if (var4 < var2_int - 1) {
                     var4++;
                   }
-                  ln.field_a.field_f[var8 + var9 * var2_int] = 2;
-                  if (ln.field_a.field_f[var8 - 1 + var9 * var2_int] == 1) {
-                    ln.field_a.field_f[var2_int * var9 + var8 - 1] = 3;
+                  AccountSessionSnapshot.field_a.field_f[var8 + var9 * var2_int] = 2;
+                  if (AccountSessionSnapshot.field_a.field_f[var8 - 1 + var9 * var2_int] == 1) {
+                    AccountSessionSnapshot.field_a.field_f[var2_int * var9 + var8 - 1] = 3;
                   }
-                  if (ln.field_a.field_f[var9 * var2_int + var8 + 1] == 1) {
-                    ln.field_a.field_f[1 + (var8 + var2_int * var9)] = 3;
+                  if (AccountSessionSnapshot.field_a.field_f[var9 * var2_int + var8 + 1] == 1) {
+                    AccountSessionSnapshot.field_a.field_f[1 + (var8 + var2_int * var9)] = 3;
                   }
-                  if (ln.field_a.field_f[(-1 + var9) * var2_int + var8] == 1) {
-                    ln.field_a.field_f[var8 + (var9 - 1) * var2_int] = 3;
+                  if (AccountSessionSnapshot.field_a.field_f[(-1 + var9) * var2_int + var8] == 1) {
+                    AccountSessionSnapshot.field_a.field_f[var8 + (var9 - 1) * var2_int] = 3;
                   }
-                  if (1 == ln.field_a.field_f[(var9 + 1) * var2_int + var8]) {
-                    ln.field_a.field_f[var2_int * (var9 + 1) + var8] = 3;
+                  if (1 == AccountSessionSnapshot.field_a.field_f[(var9 + 1) * var2_int + var8]) {
+                    AccountSessionSnapshot.field_a.field_f[var2_int * (var9 + 1) + var8] = 3;
                   }
                   var7 = 0;
                 }

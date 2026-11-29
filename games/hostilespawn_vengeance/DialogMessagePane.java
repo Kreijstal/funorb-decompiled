@@ -152,7 +152,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
     }
 
     final static void b(int param0, byte param1) {
-        ga.field_b = param0;
+        PackedByteArrayReader.field_b = param0;
         if (uh.field_l != null) {
           uh.field_l.setMasterVolume((byte) -93, param0);
         }

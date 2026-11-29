@@ -26,7 +26,7 @@ final class vk extends uh {
             fieldTemp$0 = var1.field_i + 1;
             var1.field_i = var1.field_i + 1;
             var2 = fieldTemp$0;
-            ln.a(var1, (byte) -111);
+            AccountSessionSnapshot.a(var1, (byte) -111);
             s.field_b.patchByteLength(-var2 + var1.field_i, -19720);
           }
           return;

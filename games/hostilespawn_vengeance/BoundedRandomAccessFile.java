@@ -29,10 +29,10 @@ final class BoundedRandomAccessFile {
         if (param2) {
           return 95;
         }
-        if (ln.field_a.field_o[param1] >= 0) {
-          return sa.a((byte) -118, param1) >> 1;
+        if (AccountSessionSnapshot.field_a.field_o[param1] >= 0) {
+          return sa.getTileLightLevel((byte) -118, param1) >> 1;
         }
-        return sa.a((byte) -115, param1);
+        return sa.getTileLightLevel((byte) -115, param1);
     }
 
     final void close(int param0) throws IOException {
@@ -168,7 +168,7 @@ final class BoundedRandomAccessFile {
               re.c((byte) 33, 1)) {
               var6_int = AsyncUrlDownload.field_g.readUnsignedByte(32270);
               if (var6_int != 0) {
-                jd.field_q = -1;
+                PendingScoreSubmission.field_q = -1;
                 ImageProducerRasterBuffer.field_k = var6_int;
                 rc.field_a = bi.field_a;
               } else {
@@ -180,7 +180,7 @@ final class BoundedRandomAccessFile {
               re.c((byte) 33, 8)) {
               NetworkGameClient.field_y = AsyncUrlDownload.field_g.readLong(10818);
               AsyncUrlDownload.field_g.field_i = 0;
-              ln.a(AchievementNotification.field_i, (byte) -73, param1, param0, param2);
+              AccountSessionSnapshot.writeGameLoginPacket(AchievementNotification.field_i, (byte) -73, param1, param0, param2);
               rc.field_a = ArchiveNetworkClient.field_q;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -193,7 +193,7 @@ final class BoundedRandomAccessFile {
               if (var6_intLifetime1 != 0 &&
                 var6_intLifetime1 != 1) {
                 if (var6_intLifetime1 != 8) {
-                  jd.field_q = -1;
+                  PendingScoreSubmission.field_q = -1;
                   rc.field_a = bi.field_a;
                   decompiledFrameRemainder0 = false;
                 }
@@ -206,7 +206,7 @@ final class BoundedRandomAccessFile {
               }
               if (decompiledFrameRemainder0) {
                 rc.field_a = ValidationStatusIcon.field_N;
-                jd.field_q = -1;
+                PendingScoreSubmission.field_q = -1;
               }
             }
             if (rc.field_a == ValidationStatusIcon.field_N &&
@@ -244,9 +244,9 @@ final class BoundedRandomAccessFile {
               ca.field_a = AsyncUrlDownload.field_g.readUnsignedByte(32270);
               rc.field_a = MouseInput.field_d;
               if (AchievementNotification.field_i.a(false) == ArchiveProvider.field_a) {
-                ub.field_b.rememberLoginMethod((byte) -126, BufferedRandomAccessFile.c(-1));
+                AccountConnectionPhase.field_b.rememberLoginMethod((byte) -126, BufferedRandomAccessFile.c(-1));
               } else {
-                if (AchievementNotification.field_i.a(false) == ln.field_l) {
+                if (AchievementNotification.field_i.a(false) == AccountSessionSnapshot.field_l) {
                   wh.field_c.rememberLoginMethod((byte) -109, BufferedRandomAccessFile.c(-1));
                 }
               }

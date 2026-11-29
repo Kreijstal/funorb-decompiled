@@ -86,7 +86,7 @@ final class ac {
         int var8_intLifetime1;
         var14 = HostileSpawn.field_I ? 1 : 0;
         try {
-          for (var8_int = 0; var8_int < ll.field_a; var8_int++) {
+          for (var8_int = 0; var8_int < AccountValidationError.field_a; var8_int++) {
             var15 = wh.field_b[var8_int];
             var17 = var15;
             if (0 >= var17.field_e) {
@@ -139,9 +139,9 @@ final class ac {
                             if (var12 == 4) {
                               if (om.field_b) {
                                 DualLinkNodeDeque.field_g[18] = vg.substituteIndexedPlaceholders(new String[]{il.field_b[18]}, 82, TextInputField.field_Y);
-                                vg.field_e = new v[1];
+                                vg.field_e = new MissionTextPrompt[1];
                                 TextLineMetrics.field_h = true;
-                                vg.field_e[0] = new v(ch.field_k, 24 * var17.field_j.field_e, var17.field_j.field_g + 3);
+                                vg.field_e[0] = new MissionTextPrompt(ch.field_k, 24 * var17.field_j.field_e, var17.field_j.field_g + 3);
                                 vg.field_e[0].field_a = 1;
                               }
                             } else {
@@ -176,7 +176,7 @@ final class ac {
                                       ResourceArchive.field_h = ResourceArchive.field_h + 10;
                                     }
                                   } else {
-                                    gf.field_j = gf.field_j + 100;
+                                    GamePacketDiagnostics.field_j = GamePacketDiagnostics.field_j + 100;
                                   }
                                 } else {
                                   FullscreenNoticeType.field_g = FullscreenNoticeType.field_g + 100;
@@ -203,29 +203,29 @@ final class ac {
                 }
               }
             } else {
-              var10 = ln.field_a.field_c[param5];
-              ln.field_a.field_c[param5] = 0;
+              var10 = AccountSessionSnapshot.field_a.field_c[param5];
+              AccountSessionSnapshot.field_a.field_c[param5] = 0;
               var17.field_e = var17.field_e - 1;
-              var17.a(4, param3 ^ -5164, ln.field_a);
+              var17.a(4, param3 ^ -5164, AccountSessionSnapshot.field_a);
               var17.a(225, 1.0 + var17.field_c, 50);
-              ln.field_a.field_c[param5] = var10;
+              AccountSessionSnapshot.field_a.field_c[param5] = var10;
             }
           }
           if (param3 != -5161) {
             return;
           }
-          for (var8_intLifetime1 = -1 + ll.field_a; var8_intLifetime1 >= 0; var8_intLifetime1--) {
+          for (var8_intLifetime1 = -1 + AccountValidationError.field_a; var8_intLifetime1 >= 0; var8_intLifetime1--) {
             var16 = wh.field_b[var8_intLifetime1];
             var18 = var16;
             if (var18.field_i == -1) {
-              ll.field_a = ll.field_a - 1;
-              var16.field_c = wh.field_b[ll.field_a].field_c;
-              var16.field_l.a(wh.field_b[ll.field_a].field_l, -28860);
-              var16.field_j.copyCoordinatesFrom((byte) 46, wh.field_b[ll.field_a].field_j);
-              var16.field_h = wh.field_b[ll.field_a].field_h;
-              var16.field_e = wh.field_b[ll.field_a].field_e;
-              var16.field_n = wh.field_b[ll.field_a].field_n;
-              var16.field_i = wh.field_b[ll.field_a].field_i;
+              AccountValidationError.field_a = AccountValidationError.field_a - 1;
+              var16.field_c = wh.field_b[AccountValidationError.field_a].field_c;
+              var16.field_l.a(wh.field_b[AccountValidationError.field_a].field_l, -28860);
+              var16.field_j.copyCoordinatesFrom((byte) 46, wh.field_b[AccountValidationError.field_a].field_j);
+              var16.field_h = wh.field_b[AccountValidationError.field_a].field_h;
+              var16.field_e = wh.field_b[AccountValidationError.field_a].field_e;
+              var16.field_n = wh.field_b[AccountValidationError.field_a].field_n;
+              var16.field_i = wh.field_b[AccountValidationError.field_a].field_i;
               var18.field_b = ni.a(var18.field_i, (byte) -64);
             }
           }

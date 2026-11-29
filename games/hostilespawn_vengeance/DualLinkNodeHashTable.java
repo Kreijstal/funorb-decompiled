@@ -13,15 +13,15 @@ final class DualLinkNodeHashTable {
     static int field_c;
     private long field_j;
 
-    final static ll validateEmailDomainLabel(String param0, int param1) {
+    final static AccountValidationError validateEmailDomainLabel(String param0, int param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
         int var5 = 0;
-        ll stackIn_4_0 = null;
-        ll stackIn_8_0 = null;
-        ll stackIn_18_0 = null;
-        ll stackIn_22_0 = null;
+        AccountValidationError stackIn_4_0 = null;
+        AccountValidationError stackIn_8_0 = null;
+        AccountValidationError stackIn_18_0 = null;
+        AccountValidationError stackIn_22_0 = null;
         Object stackIn_29_0 = null;
         RuntimeException stackIn_32_0 = null;
         StringBuilder stackIn_32_1 = null;
@@ -32,7 +32,7 @@ final class DualLinkNodeHashTable {
         try {
           var2_int = param0.length();
           if (var2_int == 0) {
-            stackIn_4_0 = gf.field_f;
+            stackIn_4_0 = GamePacketDiagnostics.field_f;
             return stackIn_4_0;
           }
           if (63 < var2_int) {
@@ -59,7 +59,7 @@ final class DualLinkNodeHashTable {
           }
           field_g = (RgbSprite[][]) null;
           stackIn_29_0 = null;
-          return (ll) (stackIn_29_0);
+          return (AccountValidationError) (stackIn_29_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
@@ -96,7 +96,7 @@ final class DualLinkNodeHashTable {
           var4 = (gj.field_d.field_z - 4) * DisplayNameSelectionPanel.k(param0 ^ -547) >> 9;
           SoftwareRasterizer.fillRectangle(var2_int + 2, var3 + 3, var4, 2, 16772608);
           gj.field_d.draw(var2_int, var3);
-          ValidationStatusWidget.field_Z.drawString(hk.field_k.toUpperCase(), 8, 472, 16776960, -1);
+          ValidationStatusWidget.field_Z.drawString(SavedRasterState.field_k.toUpperCase(), 8, 472, 16776960, -1);
           ValidationStatusWidget.field_Z.drawCentred(bi.field_c[AccountNameAvailabilityValidator.field_s].toUpperCase(), 320, 471, 16776960, -1);
           var5 = ProxySocketFactory.field_i.toUpperCase();
           var6 = ValidationStatusWidget.field_Z.stringWidth(var5);

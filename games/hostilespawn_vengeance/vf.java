@@ -54,9 +54,9 @@ final class vf extends InteractiveWidget {
     }
 
     private vf(String param0, WidgetEventListener param1) {
-        this(param0, gf.field_e.field_e, param1);
+        this(param0, GamePacketDiagnostics.field_e.field_e, param1);
         try {
-          this.field_h = gf.field_e.field_n;
+          this.field_h = GamePacketDiagnostics.field_e.field_n;
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "vf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -65,7 +65,7 @@ final class vf extends InteractiveWidget {
     private vf(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
-          this.field_h = gf.field_e.field_n;
+          this.field_h = GamePacketDiagnostics.field_e.field_n;
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "vf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -91,7 +91,7 @@ final class vf extends InteractiveWidget {
           var10 = uj.field_p.field_e;
           var11 = uj.field_p.field_g;
           var12 = -101 % ((-33 - param3) / 43);
-          var22 = ln.field_a.field_o;
+          var22 = AccountSessionSnapshot.field_a.field_o;
           for (var14 = param4; param5 >= var14; var14++) {
             var7_int = param0 * var14 + param2;
             var9 = 24 * var14 - var11;
@@ -213,13 +213,13 @@ final class vf extends InteractiveWidget {
         if (param0 > -3) {
           return;
         }
-        if (ln.field_a.field_r[param1] &&
+        if (AccountSessionSnapshot.field_a.field_r[param1] &&
           ResizableModalDialog.field_Z) {
           var2 = 0;
         }
-        if (!(ln.field_a.field_u[param1] >= var2) &&
-          ln.field_a.field_f[param1] == 2) {
-          ln.field_a.field_u[param1] = var2;
+        if (!(AccountSessionSnapshot.field_a.field_u[param1] >= var2) &&
+          AccountSessionSnapshot.field_a.field_f[param1] == 2) {
+          AccountSessionSnapshot.field_a.field_u[param1] = var2;
         }
     }
 
@@ -276,8 +276,8 @@ final class vf extends InteractiveWidget {
             om.a(var4, 5, param0 + 8140);
             var4 = (ne) (DelayedPacket.field_q.nextForward(12684));
           }
-          ProxySocketFactory.field_h[0] = cm.queueScoreLookup(128, 5, 0, 1);
-          ProxySocketFactory.field_h[1] = cm.queueScoreLookup(128, 5, 1, 1);
+          ProxySocketFactory.field_h[0] = ScoreLookupAndRoutefindingState.queueScoreLookup(128, 5, 0, 1);
+          ProxySocketFactory.field_h[1] = ScoreLookupAndRoutefindingState.queueScoreLookup(128, 5, 1, 1);
           LabeledWidgetContainer.field_L = RichTextWidget.a(6, 5);
           if (param0 != -8255) {
             var3 = (String[]) null;

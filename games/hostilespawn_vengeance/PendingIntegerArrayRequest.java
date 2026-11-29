@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ri extends IntrusiveNode {
+final class PendingIntegerArrayRequest extends IntrusiveNode {
     static String field_i;
     static RgbSprite field_p;
     static int field_h;
@@ -12,7 +12,7 @@ final class ri extends IntrusiveNode {
     static RgbSprite field_k;
     static boolean field_o;
 
-    final static void a(byte param0, boolean param1, String param2, String param3) {
+    final static void setAccountNoticeAndShow(byte param0, boolean param1, String param2, String param3) {
         SingleChildWidgetContainer.field_y = param2;
         if (param0 <= 109) {
           return;
@@ -25,7 +25,7 @@ final class ri extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, p param2, int param3) {
+    final static void drawTimedPaletteRings(int param0, int param1, p param2, int param3) {
         try {
           if (param0 <= 77) {
             field_o = true;
@@ -36,7 +36,7 @@ final class ri extends IntrusiveNode {
         }
     }
 
-    ri() {
+    PendingIntegerArrayRequest() {
         this.field_l = false;
     }
 
@@ -44,7 +44,7 @@ final class ri extends IntrusiveNode {
         field_p = null;
         field_i = null;
         if (param0 != -1) {
-          ri.clearStaticReferences(-71);
+          PendingIntegerArrayRequest.clearStaticReferences(-71);
           field_k = null;
           return;
         }

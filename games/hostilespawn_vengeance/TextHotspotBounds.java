@@ -100,7 +100,7 @@ final class TextHotspotBounds extends IntrusiveNode {
                 }
                 case 1: {
                     try {
-                        ll.field_a = 0;
+                        AccountValidationError.field_a = 0;
                         ib.field_c = 0;
                         rc.field_e = 0;
                         DualLinkNode.field_o = 0;
@@ -514,13 +514,13 @@ final class TextHotspotBounds extends IntrusiveNode {
                 }
                 case 12: {
                     try {
-                        if (ln.field_a.field_k[var7] < 247) {
+                        if (AccountSessionSnapshot.field_a.field_k[var7] < 247) {
                             statePc = 18;
                             continue scanLoop1;
                         } else {
                             /* Inlined CFG state: 13. */
                             {
-                                if (ln.field_a.field_k[var7] >= 353) {
+                                if (AccountSessionSnapshot.field_a.field_k[var7] >= 353) {
                                     statePc = 18;
                                     continue scanLoop1;
                                 } else {
@@ -538,7 +538,7 @@ final class TextHotspotBounds extends IntrusiveNode {
                                         stackIn_15_4 = stackIn_16_4;
                                         stackIn_16_5 = (GridPoint) (var6);
                                         stackIn_15_5 = stackIn_16_5;
-                                        stackIn_16_6 = -247 + (ln.field_a.field_k[var7] + 233);
+                                        stackIn_16_6 = -247 + (AccountSessionSnapshot.field_a.field_k[var7] + 233);
                                         stackIn_15_6 = stackIn_16_6;
                                         stackIn_16_7 = rl.field_c;
                                         stackIn_15_7 = stackIn_16_7;
@@ -611,13 +611,13 @@ final class TextHotspotBounds extends IntrusiveNode {
                         if (0 <= var8) {
                             /* Inlined CFG state: 20. */
                             {
-                                wh.field_b[ll.field_a].field_c = (double)var10;
-                                wh.field_b[ll.field_a].field_j.copyCoordinatesFrom((byte) 46, var6);
-                                wh.field_b[ll.field_a].field_l.a(0.0, 0.0, 1);
-                                wh.field_b[ll.field_a].field_e = 0;
-                                wh.field_b[ll.field_a].field_h = var9;
-                                wh.field_b[ll.field_a].field_i = var8;
-                                ll.field_a = ll.field_a + 1;
+                                wh.field_b[AccountValidationError.field_a].field_c = (double)var10;
+                                wh.field_b[AccountValidationError.field_a].field_j.copyCoordinatesFrom((byte) 46, var6);
+                                wh.field_b[AccountValidationError.field_a].field_l.a(0.0, 0.0, 1);
+                                wh.field_b[AccountValidationError.field_a].field_e = 0;
+                                wh.field_b[AccountValidationError.field_a].field_h = var9;
+                                wh.field_b[AccountValidationError.field_a].field_i = var8;
+                                AccountValidationError.field_a = AccountValidationError.field_a + 1;
                                 statePc = 21;
                                 continue scanLoop1;
                             }
@@ -834,14 +834,14 @@ final class TextHotspotBounds extends IntrusiveNode {
                 }
                 case 34: {
                     try {
-                        wh.field_b[ll.field_a].field_c = 0.0;
-                        wh.field_b[ll.field_a].field_j.copyCoordinatesFrom((byte) 46, var6);
-                        wh.field_b[ll.field_a].field_l.a(0.0, 0.0, 1);
-                        wh.field_b[ll.field_a].field_e = 0;
-                        wh.field_b[ll.field_a].field_h = var9;
-                        wh.field_b[ll.field_a].field_i = var8;
-                        wh.field_b[ll.field_a].field_n = false;
-                        ll.field_a = ll.field_a + 1;
+                        wh.field_b[AccountValidationError.field_a].field_c = 0.0;
+                        wh.field_b[AccountValidationError.field_a].field_j.copyCoordinatesFrom((byte) 46, var6);
+                        wh.field_b[AccountValidationError.field_a].field_l.a(0.0, 0.0, 1);
+                        wh.field_b[AccountValidationError.field_a].field_e = 0;
+                        wh.field_b[AccountValidationError.field_a].field_h = var9;
+                        wh.field_b[AccountValidationError.field_a].field_i = var8;
+                        wh.field_b[AccountValidationError.field_a].field_n = false;
+                        AccountValidationError.field_a = AccountValidationError.field_a + 1;
                         statePc = 35;
                         continue scanLoop1;
                     } catch (Throwable stateCaught_34) {

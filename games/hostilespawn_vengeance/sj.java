@@ -8,7 +8,7 @@ final class sj {
     static int[] field_f;
     static int[] field_h;
     static String field_d;
-    static ub field_c;
+    static AccountConnectionPhase field_c;
     static RgbSprite field_b;
     static ArchiveSourceManager field_a;
     static RgbSprite field_e;
@@ -183,7 +183,7 @@ final class sj {
             sj.b(true);
           }
           if (param1.field_I > 0 &&
-            ln.field_a.field_y[param3] == 82) {
+            AccountSessionSnapshot.field_a.field_y[param3] == 82) {
             param0[param3 - param2] = 2;
             param0[param3] = 2;
             param0[param3 + param2] = 2;
@@ -198,9 +198,9 @@ final class sj {
           if (param0[param2 + param3] == 2) {
             param0[param2 + param3] = 0;
           }
-          ln.field_a.field_y[-param2 + param3] = 144;
-          ln.field_a.field_y[param3] = 152;
-          ln.field_a.field_y[param2 + param3] = 145;
+          AccountSessionSnapshot.field_a.field_y[-param2 + param3] = 144;
+          AccountSessionSnapshot.field_a.field_y[param3] = 152;
+          AccountSessionSnapshot.field_a.field_y[param2 + param3] = 145;
           param1.field_i = -1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -227,6 +227,6 @@ final class sj {
         field_f = new int[8192];
         field_d = "There are unusual life signs on the ship, so be careful in your search. Proceed towards your objective.";
         field_h = new int[]{370, 370, 410};
-        field_c = new ub();
+        field_c = new AccountConnectionPhase();
     }
 }

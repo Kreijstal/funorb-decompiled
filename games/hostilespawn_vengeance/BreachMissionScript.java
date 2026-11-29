@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class BreachMissionScript extends MissionScript {
-    private v[] field_i;
+    private MissionTextPrompt[] field_i;
     static int field_q;
     private we[] field_k;
     static RgbSprite field_d;
@@ -12,7 +12,7 @@ final class BreachMissionScript extends MissionScript {
     private GridPoint[] field_m;
     private GridPoint[] field_e;
     private GridPoint[] field_h;
-    private v[] field_p;
+    private MissionTextPrompt[] field_p;
     static String field_f;
     static RgbSprite field_j;
     static float field_n;
@@ -39,11 +39,11 @@ final class BreachMissionScript extends MissionScript {
         var3 = -74 / ((param0 + 48) / 38);
         for (var2 = 0; var2 < 2; var2++) {
           if (this.field_p[var2].field_l > 0) {
-            if (!this.field_p[var2].a((byte) -87) &&
-              !ln.field_a.field_e[this.field_m[var2].getClampedTileIndex(-4)]) {
+            if (!this.field_p[var2].drawIfVisible((byte) -87) &&
+              !AccountSessionSnapshot.field_a.field_e[this.field_m[var2].getClampedTileIndex(-4)]) {
               this.field_p[var2].field_l = -1;
             } else {
-              if (ln.field_a.field_e[this.field_m[var2].getClampedTileIndex(-4)] &&
+              if (AccountSessionSnapshot.field_a.field_e[this.field_m[var2].getClampedTileIndex(-4)] &&
                 TextHotspotBounds.field_m[0].field_j.field_g > this.field_m[var2].field_g + 1) {
                 this.field_p[var2].field_l = -1;
               }
@@ -52,7 +52,7 @@ final class BreachMissionScript extends MissionScript {
           if (0 < this.field_i[var2].field_l &&
             tb.field_N == 0 &&
             !this.field_o &&
-            !this.field_i[var2].a((byte) -54)) {
+            !this.field_i[var2].drawIfVisible((byte) -54)) {
             this.field_i[var2].field_l = -1;
           }
         }
@@ -86,7 +86,7 @@ final class BreachMissionScript extends MissionScript {
           if (var3 < 2) {
             if (0 == this.field_p[var3].field_l) {
               var4 = this.field_m[var3].getClampedTileIndex(param0 - 3);
-              if (ln.field_a.field_e[var4]) {
+              if (AccountSessionSnapshot.field_a.field_e[var4]) {
                 this.field_p[var3].field_l = -100 + 24 * this.field_m[var3].field_e;
                 this.field_p[var3].field_d = 48 + this.field_m[var3].field_g * 24;
                 this.field_p[-var3 + 1].field_l = -1;
@@ -116,26 +116,26 @@ final class BreachMissionScript extends MissionScript {
                 this.field_e[var3Lifetime1].field_e = -1;
                 this.field_o = true;
                 var6 = this.field_h[var3Lifetime1].getClampedTileIndex(param0 ^ 3);
-                ln.field_a.field_c[var6 + ln.field_a.field_d] = 4;
-                ln.field_a.field_c[-ln.field_a.field_d + var6] = 4;
-                ln.field_a.field_c[var6] = 4;
+                AccountSessionSnapshot.field_a.field_c[var6 + AccountSessionSnapshot.field_a.field_d] = 4;
+                AccountSessionSnapshot.field_a.field_c[-AccountSessionSnapshot.field_a.field_d + var6] = 4;
+                AccountSessionSnapshot.field_a.field_c[var6] = 4;
                 CrossfadingMidiPcmStream.a(0, 1);
                 LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_g);
                 this.field_i[var3Lifetime1].field_l = 24 * var12.field_j.field_e - 100;
                 this.field_i[var3Lifetime1].field_d = var12.field_j.field_g * 24 - 98;
                 if (var3Lifetime1 == 0) {
-                  var7 = this.field_h[2].getClampedTileIndex(-4) - ln.field_a.field_d * 2;
-                  var8 = -(ln.field_a.field_d * 2) + var6;
+                  var7 = this.field_h[2].getClampedTileIndex(-4) - AccountSessionSnapshot.field_a.field_d * 2;
+                  var8 = -(AccountSessionSnapshot.field_a.field_d * 2) + var6;
                   for (var9_int = -2; var9_int <= 1; var9_int++) {
                     for (var10 = -6; var10 <= 4; var10++) {
-                      ln.field_a.field_c[var8 + var10] = ln.field_a.field_c[var7 + var10];
-                      ln.field_a.field_y[var10 + var8] = ln.field_a.field_y[var7 + var10];
-                      ln.field_a.field_B[var8 + var10] = ln.field_a.field_B[var7 + var10];
-                      ln.field_a.field_e[var8 + var10] = ln.field_a.field_e[var10 + var7];
-                      ln.field_a.field_o[var10 + var8] = ln.field_a.field_o[var7 + var10];
+                      AccountSessionSnapshot.field_a.field_c[var8 + var10] = AccountSessionSnapshot.field_a.field_c[var7 + var10];
+                      AccountSessionSnapshot.field_a.field_y[var10 + var8] = AccountSessionSnapshot.field_a.field_y[var7 + var10];
+                      AccountSessionSnapshot.field_a.field_B[var8 + var10] = AccountSessionSnapshot.field_a.field_B[var7 + var10];
+                      AccountSessionSnapshot.field_a.field_e[var8 + var10] = AccountSessionSnapshot.field_a.field_e[var10 + var7];
+                      AccountSessionSnapshot.field_a.field_o[var10 + var8] = AccountSessionSnapshot.field_a.field_o[var7 + var10];
                     }
-                    var8 = var8 + ln.field_a.field_d;
-                    var7 = var7 + ln.field_a.field_d;
+                    var8 = var8 + AccountSessionSnapshot.field_a.field_d;
+                    var7 = var7 + AccountSessionSnapshot.field_a.field_d;
                   }
                   var9 = new GridPoint(this.field_h[var3Lifetime1]);
                   TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new oj(var9, 2, rl.field_c);
@@ -153,9 +153,9 @@ final class BreachMissionScript extends MissionScript {
                   TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new oj(var9, 2, rl.field_c);
                   ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
                 } else {
-                  ln.field_a.field_c[ln.field_a.field_d + var6] = 4;
-                  ln.field_a.field_c[-ln.field_a.field_d + var6] = 4;
-                  InvasionMissionScript.field_w[DualLinkNode.field_o] = new qm(ln.field_a, this.field_h[var3Lifetime1], 147, rl.field_c, 0, false);
+                  AccountSessionSnapshot.field_a.field_c[AccountSessionSnapshot.field_a.field_d + var6] = 4;
+                  AccountSessionSnapshot.field_a.field_c[-AccountSessionSnapshot.field_a.field_d + var6] = 4;
+                  InvasionMissionScript.field_w[DualLinkNode.field_o] = new qm(AccountSessionSnapshot.field_a, this.field_h[var3Lifetime1], 147, rl.field_c, 0, false);
                   DualLinkNode.field_o = DualLinkNode.field_o + 1;
                 }
               }
@@ -208,27 +208,27 @@ final class BreachMissionScript extends MissionScript {
         int var2 = 0;
         int var3 = HostileSpawn.field_I ? 1 : 0;
         int var2Lifetime1;
-        this.field_g = new GridPoint(ln.field_a.field_v[param0], ln.field_a.field_v[1]);
+        this.field_g = new GridPoint(AccountSessionSnapshot.field_a.field_v[param0], AccountSessionSnapshot.field_a.field_v[1]);
         this.field_e = new GridPoint[2];
-        this.field_e[0] = new GridPoint(ln.field_a.field_v[2], ln.field_a.field_v[3]);
-        this.field_e[1] = new GridPoint(ln.field_a.field_v[4], ln.field_a.field_v[5]);
+        this.field_e[0] = new GridPoint(AccountSessionSnapshot.field_a.field_v[2], AccountSessionSnapshot.field_a.field_v[3]);
+        this.field_e[1] = new GridPoint(AccountSessionSnapshot.field_a.field_v[4], AccountSessionSnapshot.field_a.field_v[5]);
         this.field_k[0] = new we(this.field_e[0]);
         this.field_k[1] = new we(this.field_e[1]);
         this.field_h = new GridPoint[3];
-        this.field_h[0] = new GridPoint(ln.field_a.field_v[6], ln.field_a.field_v[7]);
-        this.field_h[1] = new GridPoint(ln.field_a.field_v[8], ln.field_a.field_v[9]);
-        this.field_h[2] = new GridPoint(ln.field_a.field_v[14], ln.field_a.field_v[15]);
+        this.field_h[0] = new GridPoint(AccountSessionSnapshot.field_a.field_v[6], AccountSessionSnapshot.field_a.field_v[7]);
+        this.field_h[1] = new GridPoint(AccountSessionSnapshot.field_a.field_v[8], AccountSessionSnapshot.field_a.field_v[9]);
+        this.field_h[2] = new GridPoint(AccountSessionSnapshot.field_a.field_v[14], AccountSessionSnapshot.field_a.field_v[15]);
         this.field_m = new GridPoint[2];
-        this.field_m[0] = new GridPoint(ln.field_a.field_v[10], ln.field_a.field_v[11]);
-        this.field_m[1] = new GridPoint(ln.field_a.field_v[12], ln.field_a.field_v[13]);
-        this.field_p = new v[2];
+        this.field_m[0] = new GridPoint(AccountSessionSnapshot.field_a.field_v[10], AccountSessionSnapshot.field_a.field_v[11]);
+        this.field_m[1] = new GridPoint(AccountSessionSnapshot.field_a.field_v[12], AccountSessionSnapshot.field_a.field_v[13]);
+        this.field_p = new MissionTextPrompt[2];
         for (var2 = 0; var2 < 2; var2++) {
-          this.field_p[var2] = new v(eg.field_l, 0, 0, 200, false);
+          this.field_p[var2] = new MissionTextPrompt(eg.field_l, 0, 0, 200, false);
           this.field_p[var2].field_l = 0;
         }
-        this.field_i = new v[2];
+        this.field_i = new MissionTextPrompt[2];
         for (var2Lifetime1 = 0; var2Lifetime1 < 2; var2Lifetime1++) {
-          this.field_i[var2Lifetime1] = new v(ra.field_f, 0, 0, 200, false);
+          this.field_i[var2Lifetime1] = new MissionTextPrompt(ra.field_f, 0, 0, 200, false);
         }
         CrossfadingMidiPcmStream.a(9, 1);
         LabeledWidgetContainer.field_E.setCoordinates(-1, 8360, -1);

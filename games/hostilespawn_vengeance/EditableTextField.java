@@ -287,7 +287,7 @@ class EditableTextField extends InteractiveWidget {
           var2 = (String) null;
           EditableTextField.rewriteAppletUrlContext(false, (java.net.URL) null, (String) null, 120, (String) null);
         }
-        stackIn_7_0 = (fa.field_c >= 10) && (!DirectByteStorage.field_k) && (!kl.b(50));
+        stackIn_7_0 = (fa.field_c >= 10) && (!DirectByteStorage.field_k) && (!ConnectionAndRoutefindingState.isGameConnectionEstablished(50));
         return stackIn_7_0;
     }
 
@@ -763,7 +763,7 @@ class EditableTextField extends InteractiveWidget {
         this.field_I = false;
         this.field_O = -1;
         try {
-          this.field_h = gf.field_e.field_j;
+          this.field_h = GamePacketDiagnostics.field_e.field_j;
           this.field_P = param2;
           this.setText((byte) 57, true, param0);
           this.field_G = true;

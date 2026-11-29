@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ud {
+final class AccountCreationProgress {
     static String field_a;
 
-    final static int a(int param0) {
+    final static int pollAccountCreationProgress(int param0) {
         if (param0 != 0) {
           field_a = (String) null;
           sj.field_a.pollArchiveSources(param0 ^ -11);

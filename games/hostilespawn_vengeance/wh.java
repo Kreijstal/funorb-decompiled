@@ -37,26 +37,26 @@ final class wh {
         int var3 = 0;
         var3 = HostileSpawn.field_I ? 1 : 0;
         try {
-          if (ln.field_a.field_c[param1] == 2 ||
-            ln.field_a.field_c[param1] == 4) {
-            ln.field_a.field_c[param1] = 0;
+          if (AccountSessionSnapshot.field_a.field_c[param1] == 2 ||
+            AccountSessionSnapshot.field_a.field_c[param1] == 4) {
+            AccountSessionSnapshot.field_a.field_c[param1] = 0;
           }
-          if (0 <= ln.field_a.field_o[param1]) {
-            if (Bzip2State.a(-62, -ln.field_a.field_d + param1)) {
-              ln.field_a.field_o[param1 - ln.field_a.field_d] = 664;
+          if (0 <= AccountSessionSnapshot.field_a.field_o[param1]) {
+            if (Bzip2State.a(-62, -AccountSessionSnapshot.field_a.field_d + param1)) {
+              AccountSessionSnapshot.field_a.field_o[param1 - AccountSessionSnapshot.field_a.field_d] = 664;
             }
             if (Bzip2State.a(-74, param1 - 1)) {
-              ln.field_a.field_o[-1 + param1] = 679;
+              AccountSessionSnapshot.field_a.field_o[-1 + param1] = 679;
             }
             if (Bzip2State.a(119, 1 + param1)) {
-              ln.field_a.field_o[1 + param1] = 681;
+              AccountSessionSnapshot.field_a.field_o[1 + param1] = 681;
             }
-            if (Bzip2State.a(-87, ln.field_a.field_d + param1)) {
-              ln.field_a.field_o[param1 + ln.field_a.field_d] = 696;
+            if (Bzip2State.a(-87, AccountSessionSnapshot.field_a.field_d + param1)) {
+              AccountSessionSnapshot.field_a.field_o[param1 + AccountSessionSnapshot.field_a.field_d] = 696;
             }
-            ln.field_a.field_o[param1] = -1;
+            AccountSessionSnapshot.field_a.field_o[param1] = -1;
           }
-          if (ln.field_a.field_c[param1] == 3) {
+          if (AccountSessionSnapshot.field_a.field_c[param1] == 3) {
             for (var2_int = 0; var2_int < ProxySocketFactory.field_j; var2_int++) {
               if (TextHotspotBounds.field_m[var2_int] != null &&
                 !TextHotspotBounds.field_m[var2_int].field_b &&
@@ -64,25 +64,25 @@ final class wh {
                 TextHotspotBounds.field_m[var2_int].field_i != 231 &&
                 param1 == TextHotspotBounds.field_m[var2_int].field_j.getClampedTileIndex(-4)) {
                 TextHotspotBounds.field_m[var2_int].field_I = 0;
-                ln.field_a.field_c[param1] = 0;
+                AccountSessionSnapshot.field_a.field_c[param1] = 0;
                 break;
               }
             }
           }
-          if (ln.field_a.field_f[param1] == 0) {
-            ln.field_a.field_f[param1] = 1;
+          if (AccountSessionSnapshot.field_a.field_f[param1] == 0) {
+            AccountSessionSnapshot.field_a.field_f[param1] = 1;
           }
-          if (148 == ln.field_a.field_y[param1]) {
+          if (148 == AccountSessionSnapshot.field_a.field_y[param1]) {
             mf.a(!param0, 4);
           }
           if (!param0) {
             return;
           }
-          if (ln.field_a.field_y[param1] >= 480 &&
-            ln.field_a.field_y[param1] <= 583) {
+          if (AccountSessionSnapshot.field_a.field_y[param1] >= 480 &&
+            AccountSessionSnapshot.field_a.field_y[param1] <= 583) {
             return;
           }
-          ln.field_a.field_y[param1] = 513;
+          AccountSessionSnapshot.field_a.field_y[param1] = 513;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

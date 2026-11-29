@@ -218,7 +218,7 @@ final class RichTextLayout extends TextLayout {
               le.c((byte) 122);
               return;
             }
-            var5 = -var10.field_i + jd.field_q;
+            var5 = -var10.field_i + PendingScoreSubmission.field_q;
             var12 = var4.field_h;
             var11 = var12;
             var6 = var11;
@@ -233,7 +233,7 @@ final class RichTextLayout extends TextLayout {
             return;
           }
           if (1 != var2) {
-            ic.a((byte) -116, "LR1: " + gf.a((byte) -126), (Throwable) null);
+            PendingHighscoreLookup.a((byte) -116, "LR1: " + GamePacketDiagnostics.formatGamePacketDiagnostics((byte) -126), (Throwable) null);
             le.c((byte) 93);
             return;
           }
@@ -335,13 +335,13 @@ final class RichTextLayout extends TextLayout {
           if (null != UiWidget.field_t && (0 > param0 ||
             MouseInput.field_d == rc.field_a)) {
             if (s.field_b.field_i == 0 &&
-              10000L + gf.field_h < hn.correctedCurrentTimeMillis((byte) 80)) {
+              10000L + GamePacketDiagnostics.field_h < hn.correctedCurrentTimeMillis((byte) 80)) {
               s.field_b.writeCipheredByte(param1 + 41689, param0);
             }
             if (s.field_b.field_i > 0) {
               try {
                 UiWidget.field_t.queueWrite(s.field_b.field_i, s.field_b.field_n, (byte) 112, 0);
-                gf.field_h = hn.correctedCurrentTimeMillis((byte) 80);
+                GamePacketDiagnostics.field_h = hn.correctedCurrentTimeMillis((byte) 80);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;

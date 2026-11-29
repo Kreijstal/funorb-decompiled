@@ -193,7 +193,7 @@ final class DelayedPacket extends IntrusiveNode {
                             if (var22 == 4 &&
                               param9.field_p == 2) {
                               param9.field_e = 50;
-                              tk.a(3, jc.field_c, 62, true);
+                              StartupAudioAndSamplePlayback.playSoundEffect(3, jc.field_c, 62, true);
                               AlphaWidgetContainer.field_F[ib.field_c].field_c = param9.field_c;
                               AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param2);
                               AlphaWidgetContainer.field_F[ib.field_c].field_l.a(param4, -28860);
@@ -220,11 +220,11 @@ final class DelayedPacket extends IntrusiveNode {
                               ib.field_c = ib.field_c + 1;
                               if (Math.random() < 0.5) {
                                 param9.field_c = param9.field_c + 64.0;
-                                param9.b(-27757, (int)(Math.random() * 10.0), ln.field_a);
+                                param9.b(-27757, (int)(Math.random() * 10.0), AccountSessionSnapshot.field_a);
                                 param9.field_c = param9.field_c - 64.0;
                               } else {
                                 param9.field_c = param9.field_c - 64.0;
-                                param9.b(-27757, (int)(Math.random() * 10.0), ln.field_a);
+                                param9.b(-27757, (int)(Math.random() * 10.0), AccountSessionSnapshot.field_a);
                                 param9.field_c = param9.field_c + 64.0;
                               }
                             }
@@ -248,7 +248,7 @@ final class DelayedPacket extends IntrusiveNode {
                                       var22 != 25) {
                                       switch (var22) {
                                         case 24:
-                                          tk.a(1, jc.field_c, 0, true);
+                                          StartupAudioAndSamplePlayback.playSoundEffect(1, jc.field_c, 0, true);
                                           break regionExit1;
                                         case 27:
                                           break regionExit1;
@@ -262,13 +262,13 @@ final class DelayedPacket extends IntrusiveNode {
                                           break regionExit1;
                                         case 8:
                                           param9.field_e = 60;
-                                          tk.a(5, jc.field_c, 35, true);
+                                          StartupAudioAndSamplePlayback.playSoundEffect(5, jc.field_c, 35, true);
                                           break regionExit1;
                                         case 18:
                                           break;
                                       }
                                     }
-                                    tk.a(1, jc.field_c, 0, true);
+                                    StartupAudioAndSamplePlayback.playSoundEffect(1, jc.field_c, 0, true);
                                   }
                                 }
                               }
@@ -308,7 +308,7 @@ final class DelayedPacket extends IntrusiveNode {
                     }
                   } else {
                     if (var22 == 5) {
-                      param9.field_l.a(25302, true, param9.field_K, param9.field_t, ln.field_a, 1, param9.field_j);
+                      param9.field_l.a(25302, true, param9.field_K, param9.field_t, AccountSessionSnapshot.field_a, 1, param9.field_j);
                       param9.b((byte) 117);
                       var22_ref_bd____ = param9.e(127);
                       var23 = 3;
@@ -346,17 +346,17 @@ final class DelayedPacket extends IntrusiveNode {
               }
             } else {
               if (param9.field_i == 27) {
-                if (ln.field_a.field_c[param12] == 6) {
-                  ln.field_a.field_c[param12] = 5;
+                if (AccountSessionSnapshot.field_a.field_c[param12] == 6) {
+                  AccountSessionSnapshot.field_a.field_c[param12] = 5;
                 }
-                if (ln.field_a.field_c[-1 + param12] == 6) {
-                  ln.field_a.field_c[-1 + param12] = 0;
+                if (AccountSessionSnapshot.field_a.field_c[-1 + param12] == 6) {
+                  AccountSessionSnapshot.field_a.field_c[-1 + param12] = 0;
                 }
-                if (6 == ln.field_a.field_c[param12 - ln.field_a.field_d]) {
-                  ln.field_a.field_c[param12 - ln.field_a.field_d] = 0;
+                if (6 == AccountSessionSnapshot.field_a.field_c[param12 - AccountSessionSnapshot.field_a.field_d]) {
+                  AccountSessionSnapshot.field_a.field_c[param12 - AccountSessionSnapshot.field_a.field_d] = 0;
                 }
-                if (ln.field_a.field_c[param12 + (-ln.field_a.field_d - 1)] == 6) {
-                  ln.field_a.field_c[-1 + (param12 - ln.field_a.field_d)] = 0;
+                if (AccountSessionSnapshot.field_a.field_c[param12 + (-AccountSessionSnapshot.field_a.field_d - 1)] == 6) {
+                  AccountSessionSnapshot.field_a.field_c[-1 + (param12 - AccountSessionSnapshot.field_a.field_d)] = 0;
                 }
               }
               boolean decompiledFrameRemainder1 = true;
@@ -374,20 +374,20 @@ final class DelayedPacket extends IntrusiveNode {
                       param9.field_B = 0;
                     }
                   }
-                  var22 = cm.field_c[param12];
+                  var22 = ScoreLookupAndRoutefindingState.field_c[param12];
                   var23 = param12 - param10;
                   var24 = param12 + param10;
                   var25 = param12 + 1;
                   var26 = -1 + param12;
                   stackIn_123_0 = (3 == param9.field_i) ? 0 : 1;
                   var27 = stackIn_123_0;
-                  stackIn_126_0 = (1 >= ln.field_a.b(var27, 5857, var23)) ? 0 : 1;
+                  stackIn_126_0 = (1 >= AccountSessionSnapshot.field_a.b(var27, 5857, var23)) ? 0 : 1;
                   var28 = stackIn_126_0;
-                  stackIn_129_0 = (1 >= ln.field_a.b(var27, 5857, var24)) ? 0 : 1;
+                  stackIn_129_0 = (1 >= AccountSessionSnapshot.field_a.b(var27, 5857, var24)) ? 0 : 1;
                   var29 = stackIn_129_0;
-                  stackIn_132_0 = (ln.field_a.b(var27, 5857, var25) <= 1) ? 0 : 1;
+                  stackIn_132_0 = (AccountSessionSnapshot.field_a.b(var27, 5857, var25) <= 1) ? 0 : 1;
                   var30 = stackIn_132_0;
-                  stackIn_135_0 = (ln.field_a.b(var27, 5857, var26) <= 1) ? 0 : 1;
+                  stackIn_135_0 = (AccountSessionSnapshot.field_a.b(var27, 5857, var26) <= 1) ? 0 : 1;
                   var31 = stackIn_135_0;
                   if (var28 == 0 &&
                     var29 == 0 &&
@@ -398,10 +398,10 @@ final class DelayedPacket extends IntrusiveNode {
                     stackIn_142_0 = 1;
                   }
                   var32 = stackIn_142_0;
-                  if (var32 == 0 && (!(1 >= ln.field_a.b(var27, 5857, -1 + var23)) ||
-                    !(ln.field_a.b(var27, 5857, 1 + var23) <= 1) ||
-                    !(ln.field_a.b(var27, 5857, var24 - 1) <= 1) ||
-                    !(ln.field_a.b(var27, 5857, var24 + 1) <= 1))) {
+                  if (var32 == 0 && (!(1 >= AccountSessionSnapshot.field_a.b(var27, 5857, -1 + var23)) ||
+                    !(AccountSessionSnapshot.field_a.b(var27, 5857, 1 + var23) <= 1) ||
+                    !(AccountSessionSnapshot.field_a.b(var27, 5857, var24 - 1) <= 1) ||
+                    !(AccountSessionSnapshot.field_a.b(var27, 5857, var24 + 1) <= 1))) {
                     var32 = 1;
                   }
                   var33 = 0;
@@ -409,28 +409,28 @@ final class DelayedPacket extends IntrusiveNode {
                     var33 = 1;
                   } else {
                     if (!param9.field_J) {
-                      if (var22 <= cm.field_c[var23] &&
+                      if (var22 <= ScoreLookupAndRoutefindingState.field_c[var23] &&
                         var28 == 0) {
                         stackIn_173_0 = 1;
                       } else {
                         stackIn_173_0 = 0;
                       }
                       var34 = stackIn_173_0;
-                      if (var22 <= cm.field_c[var26] &&
+                      if (var22 <= ScoreLookupAndRoutefindingState.field_c[var26] &&
                         var31 == 0) {
                         stackIn_177_0 = 1;
                       } else {
                         stackIn_177_0 = 0;
                       }
                       var37 = stackIn_177_0;
-                      if (cm.field_c[var24] >= var22 &&
+                      if (ScoreLookupAndRoutefindingState.field_c[var24] >= var22 &&
                         var29 == 0) {
                         stackIn_181_0 = 1;
                       } else {
                         stackIn_181_0 = 0;
                       }
                       var35 = stackIn_181_0;
-                      if (cm.field_c[var25] >= var22 &&
+                      if (ScoreLookupAndRoutefindingState.field_c[var25] >= var22 &&
                         var30 == 0) {
                         stackIn_185_0 = 1;
                       } else {
@@ -438,28 +438,28 @@ final class DelayedPacket extends IntrusiveNode {
                       }
                       var36 = stackIn_185_0;
                     } else {
-                      if (cm.field_c[var24] <= var22 &&
+                      if (ScoreLookupAndRoutefindingState.field_c[var24] <= var22 &&
                         var29 == 0) {
                         stackIn_156_0 = 1;
                       } else {
                         stackIn_156_0 = 0;
                       }
                       var34 = stackIn_156_0;
-                      if (var22 >= cm.field_c[var26] &&
+                      if (var22 >= ScoreLookupAndRoutefindingState.field_c[var26] &&
                         var31 == 0) {
                         stackIn_160_0 = 1;
                       } else {
                         stackIn_160_0 = 0;
                       }
                       var36 = stackIn_160_0;
-                      if (var22 >= cm.field_c[var23] &&
+                      if (var22 >= ScoreLookupAndRoutefindingState.field_c[var23] &&
                         var28 == 0) {
                         stackIn_164_0 = 1;
                       } else {
                         stackIn_164_0 = 0;
                       }
                       var35 = stackIn_164_0;
-                      if (var22 >= cm.field_c[var25] &&
+                      if (var22 >= ScoreLookupAndRoutefindingState.field_c[var25] &&
                         var30 == 0) {
                         stackIn_168_0 = 1;
                       } else {
@@ -534,7 +534,7 @@ final class DelayedPacket extends IntrusiveNode {
                       }
                     }
                     param9.a(225, var18, 3);
-                    MatchingFieldValidator.field_r = param9.a(ln.field_a, 128, param6);
+                    MatchingFieldValidator.field_r = param9.a(AccountSessionSnapshot.field_a, 128, param6);
                     if (MatchingFieldValidator.field_r[0] ||
                       MatchingFieldValidator.field_r[1]) {
                       param9.field_D = 50;
@@ -563,28 +563,28 @@ final class DelayedPacket extends IntrusiveNode {
                       }
                     }
                     if (!param9.field_J) {
-                      if (var22 <= cm.field_c[var26] &&
+                      if (var22 <= ScoreLookupAndRoutefindingState.field_c[var26] &&
                         var31 == 0) {
                         stackIn_249_0 = 1;
                       } else {
                         stackIn_249_0 = 0;
                       }
                       var37 = stackIn_249_0;
-                      if (cm.field_c[var25] >= var22 &&
+                      if (ScoreLookupAndRoutefindingState.field_c[var25] >= var22 &&
                         var30 == 0) {
                         stackIn_253_0 = 1;
                       } else {
                         stackIn_253_0 = 0;
                       }
                       var36 = stackIn_253_0;
-                      if (var22 <= cm.field_c[var24] &&
+                      if (var22 <= ScoreLookupAndRoutefindingState.field_c[var24] &&
                         var29 == 0) {
                         stackIn_257_0 = 1;
                       } else {
                         stackIn_257_0 = 0;
                       }
                       var35 = stackIn_257_0;
-                      if (var22 <= cm.field_c[var23] &&
+                      if (var22 <= ScoreLookupAndRoutefindingState.field_c[var23] &&
                         var28 == 0) {
                         stackIn_261_0 = 1;
                       } else {
@@ -604,28 +604,28 @@ final class DelayedPacket extends IntrusiveNode {
                         }
                       }
                     } else {
-                      if (cm.field_c[var24] <= var22 &&
+                      if (ScoreLookupAndRoutefindingState.field_c[var24] <= var22 &&
                         var29 == 0) {
                         stackIn_225_0 = 1;
                       } else {
                         stackIn_225_0 = 0;
                       }
                       var34 = stackIn_225_0;
-                      if (var22 >= cm.field_c[var26] &&
+                      if (var22 >= ScoreLookupAndRoutefindingState.field_c[var26] &&
                         var31 == 0) {
                         stackIn_229_0 = 1;
                       } else {
                         stackIn_229_0 = 0;
                       }
                       var36 = stackIn_229_0;
-                      if (var22 >= cm.field_c[var23] &&
+                      if (var22 >= ScoreLookupAndRoutefindingState.field_c[var23] &&
                         var28 == 0) {
                         stackIn_233_0 = 1;
                       } else {
                         stackIn_233_0 = 0;
                       }
                       var35 = stackIn_233_0;
-                      if (cm.field_c[var25] <= var22 &&
+                      if (ScoreLookupAndRoutefindingState.field_c[var25] <= var22 &&
                         var30 == 0) {
                         stackIn_237_0 = 1;
                       } else {
@@ -679,7 +679,7 @@ final class DelayedPacket extends IntrusiveNode {
                     var38 = param6;
                     var39 = var38 / 2;
                     var38 = var38 - var39;
-                    MatchingFieldValidator.field_r = param9.a(ln.field_a, 128, var39);
+                    MatchingFieldValidator.field_r = param9.a(AccountSessionSnapshot.field_a, 128, var39);
                     if ((MatchingFieldValidator.field_r[0] ||
                       MatchingFieldValidator.field_r[1]) && (param9.field_i == 27 &&
                       !param9.field_s)) {
@@ -689,13 +689,13 @@ final class DelayedPacket extends IntrusiveNode {
                     }
                     var39 = var38 / 2;
                     param9.a(225, var18, 1);
-                    MatchingFieldValidator.field_r = param9.a(ln.field_a, 128, var39);
+                    MatchingFieldValidator.field_r = param9.a(AccountSessionSnapshot.field_a, 128, var39);
                     var38 = var38 - var39;
                     if (!MatchingFieldValidator.field_r[0] &&
                       !MatchingFieldValidator.field_r[1]) {
                     }
                     param9.a(225, var18, 1);
-                    MatchingFieldValidator.field_r = param9.a(ln.field_a, 128, var38);
+                    MatchingFieldValidator.field_r = param9.a(AccountSessionSnapshot.field_a, 128, var38);
                     if (!MatchingFieldValidator.field_r[0] &&
                       !MatchingFieldValidator.field_r[1]) {
                     }
@@ -709,7 +709,7 @@ final class DelayedPacket extends IntrusiveNode {
                   param9.field_t = param6;
                   param9.field_K = param9.field_c;
                 }
-                MatchingFieldValidator.field_r = param9.a(param6, 3, ln.field_a);
+                MatchingFieldValidator.field_r = param9.a(param6, 3, AccountSessionSnapshot.field_a);
                 if (!MatchingFieldValidator.field_r[0] &&
                   !MatchingFieldValidator.field_r[1]) {
                   if (!(!(0.01 > Math.random()))) {
@@ -724,15 +724,15 @@ final class DelayedPacket extends IntrusiveNode {
                 }
               }
               if (param9.field_i == 27) {
-                ln.field_a.field_c[param12] = 6;
-                if (0 == ln.field_a.field_c[-1 + param12]) {
-                  ln.field_a.field_c[-1 + param12] = 6;
+                AccountSessionSnapshot.field_a.field_c[param12] = 6;
+                if (0 == AccountSessionSnapshot.field_a.field_c[-1 + param12]) {
+                  AccountSessionSnapshot.field_a.field_c[-1 + param12] = 6;
                 }
-                if (0 == ln.field_a.field_c[-1 - ln.field_a.field_d + param12]) {
-                  ln.field_a.field_c[-ln.field_a.field_d + (param12 - 1)] = 6;
+                if (0 == AccountSessionSnapshot.field_a.field_c[-1 - AccountSessionSnapshot.field_a.field_d + param12]) {
+                  AccountSessionSnapshot.field_a.field_c[-AccountSessionSnapshot.field_a.field_d + (param12 - 1)] = 6;
                 }
-                if (ln.field_a.field_c[-ln.field_a.field_d + param12] == 0) {
-                  ln.field_a.field_c[param12 - ln.field_a.field_d] = 6;
+                if (AccountSessionSnapshot.field_a.field_c[-AccountSessionSnapshot.field_a.field_d + param12] == 0) {
+                  AccountSessionSnapshot.field_a.field_c[param12 - AccountSessionSnapshot.field_a.field_d] = 6;
                 }
               }
             }
@@ -818,7 +818,7 @@ final class DelayedPacket extends IntrusiveNode {
           }
           if (param9.field_i == 27) {
             if (4 != param9.field_w) {
-              var22 = cm.field_c[param9.field_j.getClampedTileIndex(-4)];
+              var22 = ScoreLookupAndRoutefindingState.field_c[param9.field_j.getClampedTileIndex(-4)];
               if (0 < var22) {
                 lj.field_q = lj.field_q + var22 * 50;
               }
@@ -998,7 +998,7 @@ final class DelayedPacket extends IntrusiveNode {
           var8 = param0.field_l;
           var9 = param0.field_c;
           param4[param3] = 0;
-          var11 = ln.field_a.field_r[param3] ? 1 : 0;
+          var11 = AccountSessionSnapshot.field_a.field_r[param3] ? 1 : 0;
           while (param0.field_e == 0) {
             if (var6_int < 104) {
               var8.a(5, (byte) 94, var9);
@@ -1007,10 +1007,10 @@ final class DelayedPacket extends IntrusiveNode {
               var12 = var7.getClampedTileIndex(-4);
               if (var11 == 0 &&
                 !ResizableModalDialog.field_Z &&
-                ln.field_a.field_r[var12]) {
+                AccountSessionSnapshot.field_a.field_r[var12]) {
                 param0.field_e = 1;
               }
-              var11 = ln.field_a.field_r[var12] ? 1 : 0;
+              var11 = AccountSessionSnapshot.field_a.field_r[var12] ? 1 : 0;
               if (param2[var12] == 1) {
                 if (4 <= var6_int) {
                   param0.field_e = 1;

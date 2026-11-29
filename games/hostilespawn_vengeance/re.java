@@ -9,7 +9,7 @@ final class re {
     private int field_J;
     private boolean field_u;
     private MenuSelectionInput field_C;
-    static ub field_r;
+    static AccountConnectionPhase field_r;
     private RgbSprite field_H;
     private le[] field_b;
     private int field_s;
@@ -231,7 +231,7 @@ final class re {
         if (!stackIn_35_0) {
           if (this.field_x == -1 &&
             this.field_J == -1) {
-            id.field_A.drawCentred(jd.field_i.toUpperCase(), 320, 177, 8421376, -1);
+            id.field_A.drawCentred(PendingScoreSubmission.field_i.toUpperCase(), 320, 177, 8421376, -1);
             decompiledFrameRemainder0 = (var9 != 0);
           }
           if (decompiledFrameRemainder0) {
@@ -1021,7 +1021,7 @@ final class re {
           var17_ref_int__ = var32;
           var18 = 0;
           while (8 > var18) {
-            var31[var18] = ll.bitwiseOr(var41[var18], var42[var18]);
+            var31[var18] = AccountValidationError.bitwiseOr(var41[var18], var42[var18]);
             var18++;
             if (var30 != 0) {
               decompiledFrameCompleted1 = false;
@@ -1223,8 +1223,8 @@ final class re {
         int var11;
         int var12;
         vh var13;
-        ic var14;
-        ic var15;
+        PendingHighscoreLookup var14;
+        PendingHighscoreLookup var15;
         int[] var19;
         String var4Lifetime1;
         String var4Lifetime2;
@@ -1246,7 +1246,7 @@ final class re {
         }
         var4_ref = null;
         if (null == p.field_m[bm.field_c]) {
-          p.field_m[bm.field_c] = pi.a(10, 6413, 3, EmailFormatValidator.field_p[bm.field_c], 1);
+          p.field_m[bm.field_c] = HighscoreRequestAndHudAssets.getOrRequestHighscores(10, 6413, 3, EmailFormatValidator.field_p[bm.field_c], 1);
         }
         regionExit1: {
           regionExit2: {
@@ -1353,7 +1353,7 @@ final class re {
         boolean stackIn_159_1 = false;
         int stackIn_188_0 = 0;
         int var3 = 0;
-        ic[] var3_ref_ic__ = null;
+        PendingHighscoreLookup[] var3_ref_ic__ = null;
         int var4_int = 0;
         int[] var4 = null;
         int var5 = 0;
@@ -1780,7 +1780,7 @@ final class re {
                   (decompiledFrameRemainder13) &&
                   (decompiledFrameRemainder12) &&
                   (decompiledFrameRemainder11)) {
-                  ri.field_o = true;
+                  PendingIntegerArrayRequest.field_o = true;
                   if (var7 == 0) {
                     break regionExit1;
                   }
@@ -1860,7 +1860,7 @@ final class re {
                 if ((decompiledFrameRemainder23) &&
                   (decompiledFrameRemainder21) &&
                   (decompiledFrameRemainder17)) {
-                  mn.c((byte) 67);
+                  AudioChannelLevels.initializeStandaloneLoginFlow((byte) 67);
                   this.field_F = null;
                   wl.field_b = true;
                   if (var7 == 0) {
@@ -2097,7 +2097,7 @@ final class re {
               ResourceArchive.field_h = 0;
               MedicalMissionScript.field_h = false;
               DualLinkNodeDeque.field_d = 0;
-              gf.field_j = 0;
+              GamePacketDiagnostics.field_j = 0;
               ResizableModalDialog.field_R = 0;
               MusicPatchEnvelope.field_l = false;
               if (FullscreenStatusDialog.field_ab != 1) {
@@ -2255,7 +2255,7 @@ final class re {
               le.c((byte) 56);
             }
             if (param0 != 33) {
-              field_r = (ub) null;
+              field_r = (AccountConnectionPhase) null;
               return false;
             }
           } catch (java.io.IOException decompiledCaughtParameter0) {
@@ -2303,7 +2303,7 @@ final class re {
           boolean decompiledFrameCompleted0 = true;
           var9 = HostileSpawn.field_I ? 1 : 0;
           this.field_E.a(true, true);
-          this.field_E.a((byte) -121, ll.field_c * 50, 30, true);
+          this.field_E.a((byte) -121, AccountValidationError.field_c * 50, 30, true);
           if (pf.field_o != 1 ||
             !this.field_E.field_S ||
             !(j.field_c < -30 + this.field_E.field_qb + this.field_E.field_K)) {
@@ -2429,7 +2429,7 @@ final class re {
         }
         if (0 <= rl.field_c) {
           this.field_G.a(true, true);
-          this.field_G.a((byte) -115, ll.field_c * 50, 30, true);
+          this.field_G.a((byte) -115, AccountValidationError.field_c * 50, 30, true);
         }
         if (param1 != -10099) {
           field_B = (String) null;
@@ -2688,29 +2688,29 @@ final class re {
             var14 = var12Lifetime2;
             var5Lifetime3 = var14;
             var5Lifetime3 = var12Lifetime2;
-            var3Lifetime2 = ad.field_a / 50;
-            var13 = var12Lifetime2 + "<br>" + c.field_d + FullscreenStatusDialog.a((byte) -80, var3Lifetime2);
+            var3Lifetime2 = StartupCanvasAndEntityShadows.field_a / 50;
+            var13 = var12Lifetime2 + "<br>" + KerrusDebriefAndSceneryResources.field_d + FullscreenStatusDialog.a((byte) -80, var3Lifetime2);
             var14 = var13;
             var5Lifetime3 = var14;
             var5Lifetime3 = var13;
-            var3Lifetime2 = ub.field_a[bm.field_c][rl.field_c - 1];
+            var3Lifetime2 = AccountConnectionPhase.field_a[bm.field_c][rl.field_c - 1];
             var5Lifetime3 = var13 + "<br>" + ki.field_d + FullscreenStatusDialog.a((byte) -67, var3Lifetime2);
             var14 = var5Lifetime3;
             var5Lifetime3 = var14;
             if (HostileSpawn.field_I) {
-              var3Lifetime2 = ad.field_a / 50;
-              var14 = var5Lifetime3 + "<br>" + c.field_d + FullscreenStatusDialog.a((byte) -61, var3Lifetime2);
+              var3Lifetime2 = StartupCanvasAndEntityShadows.field_a / 50;
+              var14 = var5Lifetime3 + "<br>" + KerrusDebriefAndSceneryResources.field_d + FullscreenStatusDialog.a((byte) -61, var3Lifetime2);
               var5Lifetime3 = var14;
               var5Lifetime3 = var14;
-              var3Lifetime2 = ub.field_a[bm.field_c][rl.field_c - 1];
+              var3Lifetime2 = AccountConnectionPhase.field_a[bm.field_c][rl.field_c - 1];
               var5Lifetime3 = var14 + "<br>" + ki.field_d + FullscreenStatusDialog.a((byte) -73, var3Lifetime2);
             }
           } else {
-            var3Lifetime2 = ad.field_a / 50;
-            var14 = var5Lifetime3 + "<br>" + c.field_d + FullscreenStatusDialog.a((byte) -61, var3Lifetime2);
+            var3Lifetime2 = StartupCanvasAndEntityShadows.field_a / 50;
+            var14 = var5Lifetime3 + "<br>" + KerrusDebriefAndSceneryResources.field_d + FullscreenStatusDialog.a((byte) -61, var3Lifetime2);
             var5Lifetime3 = var14;
             var5Lifetime3 = var14;
-            var3Lifetime2 = ub.field_a[bm.field_c][rl.field_c - 1];
+            var3Lifetime2 = AccountConnectionPhase.field_a[bm.field_c][rl.field_c - 1];
             var5Lifetime3 = var14 + "<br>" + ki.field_d + FullscreenStatusDialog.a((byte) -73, var3Lifetime2);
           }
         }
@@ -2777,7 +2777,7 @@ final class re {
         var4_int = 0;
         while (2 > var4_int) {
           if (ViewportSizingController.field_k[var4_int] == 10) {
-            ln.field_b[var4_int] = true;
+            AccountSessionSnapshot.field_b[var4_int] = true;
           }
           var4_int++;
           if (var14 == 0) {
@@ -2830,7 +2830,7 @@ final class re {
             var12_ref_le.field_ab = (BitmapFont) ((Object) wh.field_d);
             stackIn_26_0 = var12_ref_le;
             if (var10 == 0) {
-              stackIn_27_1 = c.field_b;
+              stackIn_27_1 = KerrusDebriefAndSceneryResources.field_b;
             } else {
               stackIn_27_1 = og.field_e;
             }
@@ -2970,7 +2970,7 @@ final class re {
         }
         var3 += 81;
         var3 = this.a(DebouncedFieldValidator.field_g, 82, var3);
-        if (!hk.field_q) {
+        if (!SavedRasterState.field_q) {
           var3 = this.a(il.field_c[1], GrowableIntArray.field_b, var3, GrowableIntArray.field_e, (byte) 80, il.field_c[0]);
           if (HostileSpawn.field_I) {
             var3 = this.a(il.field_c[0], GrowableIntArray.field_b, var3, GrowableIntArray.field_e, (byte) 80, il.field_c[1]);
@@ -2982,19 +2982,19 @@ final class re {
         if (param0 != 82) {
           this.field_o = 34;
         }
-        var3 = this.a(il.field_c[4], field_I, var3, tk.field_f, (byte) 80, il.field_c[3]);
+        var3 = this.a(il.field_c[4], field_I, var3, StartupAudioAndSamplePlayback.field_f, (byte) 80, il.field_c[3]);
         var3 = this.a(il.field_c[6], u.field_c, var3, ClientLookupTables.field_b, (byte) 80, il.field_c[5]);
         var3 = this.a(FullscreenNoticeType.field_f, param0 + 8, var3);
         var3 = this.a((RgbSprite) null, ValidationStatusWidget.field_S, var3, (String) null, (byte) 80, il.field_c[7]);
-        var3 = this.a(il.field_c[10], RadialSelectorWidget.field_K, var3, ln.field_p, (byte) 80, il.field_c[8]);
+        var3 = this.a(il.field_c[10], RadialSelectorWidget.field_K, var3, AccountSessionSnapshot.field_p, (byte) 80, il.field_c[8]);
         var3 = this.a((RgbSprite) null, MouseWheelInput.field_a, var3, (String) null, (byte) 80, il.field_c[9]);
         var3 = this.a((RgbSprite) null, eh.field_h, var3, (String) null, (byte) 80, km.field_A[0]);
-        var3 = this.a((RgbSprite) null, ga.field_c, var3, (String) null, (byte) 80, pi.field_b);
+        var3 = this.a((RgbSprite) null, PackedByteArrayReader.field_c, var3, (String) null, (byte) 80, HighscoreRequestAndHudAssets.field_b);
         var3 = this.a(RichTextLayout.field_k, param0 ^ 58, var3);
         var3 = this.a((RgbSprite) null, MidiPcmStream.field_A, var3, (String) null, (byte) 80, this.e((byte) -44, 0));
         var3 = this.a((RgbSprite) null, uj.field_q, var3, (String) null, (byte) 80, this.e((byte) -44, 1));
         var3 = this.a((RgbSprite) null, h.field_f, var3, (String) null, (byte) 80, this.e((byte) -44, 2));
-        var3 = this.a((RgbSprite) null, tk.field_b, var3, (String) null, (byte) 80, this.e((byte) -44, 3));
+        var3 = this.a((RgbSprite) null, StartupAudioAndSamplePlayback.field_b, var3, (String) null, (byte) 80, this.e((byte) -44, 3));
         var3 = this.a((RgbSprite) null, vb.field_Hb, var3, (String) null, (byte) 80, this.e((byte) -44, 4));
         var3 = this.a((RgbSprite) null, di.field_c, var3, (String) null, (byte) 80, this.e((byte) -44, 5));
         var3 = this.a((RgbSprite) null, m.field_r, var3, (String) null, (byte) 80, this.e((byte) -44, 6));
@@ -3575,7 +3575,7 @@ final class re {
                 }
                 if (var14 == 13) {
                   var17 = var5 - 17;
-                  var18 = ga.field_b >> 1;
+                  var18 = PackedByteArrayReader.field_b >> 1;
                   this.b(-18902, var18, MatchingFieldValidator.field_p + var9, var17);
                 }
                 if (var11 == 0) {
@@ -3886,10 +3886,10 @@ final class re {
         String var5Lifetime2;
         String var5Lifetime3;
         String var5Lifetime4;
-        this.a((byte) -103, ad.field_d);
+        this.a((byte) -103, StartupCanvasAndEntityShadows.field_d);
         var3 = 2;
         if (null == this.field_H) {
-          this.field_H = new RgbSprite(ln.field_a.field_d * var3, var3 * ln.field_a.field_a);
+          this.field_H = new RgbSprite(AccountSessionSnapshot.field_a.field_d * var3, var3 * AccountSessionSnapshot.field_a.field_a);
           this.field_H.bindAsRenderTarget();
           IntrusiveNode.field_d.drawMissionMap(4, var3);
           TormentMissionScript.field_n.setAsRasterTarget((byte) 113);
@@ -3927,7 +3927,7 @@ final class re {
             var4 = vg.field_b;
           }
           if (rl.field_c == 2) {
-            var4 = wi.field_a;
+            var4 = HighscorePlayerNameEntry.field_a;
             if (r.field_a != 1) {
               var4 = ie.field_a;
             }
@@ -3999,11 +3999,11 @@ final class re {
         if (param0 != 152) {
           return;
         }
-        var13 = c.field_e.toUpperCase() + FullscreenStatusDialog.a((byte) -66, var8);
+        var13 = KerrusDebriefAndSceneryResources.field_e.toUpperCase() + FullscreenStatusDialog.a((byte) -66, var8);
         wh.field_d.drawString(var13, var9, var7Lifetime1, 16776960, -1);
         if (rl.field_c >= 0 &&
-          rl.field_c < ub.field_a[bm.field_c].length) {
-          var8Lifetime1 = ub.field_a[bm.field_c][rl.field_c];
+          rl.field_c < AccountConnectionPhase.field_a[bm.field_c].length) {
+          var8Lifetime1 = AccountConnectionPhase.field_a[bm.field_c][rl.field_c];
           var14 = ki.field_d.toUpperCase() + FullscreenStatusDialog.a((byte) -105, var8Lifetime1);
           var9Lifetime1 = 348;
           wh.field_d.drawRightAligned(var14, var9Lifetime1, var7Lifetime1, 16776960, -1);
@@ -4116,7 +4116,7 @@ final class re {
           var15 = hh.field_d;
           while (true) {
             if (var15 < 10) {
-              var14 = var14 + ub.field_a[bm.field_c][var15];
+              var14 = var14 + AccountConnectionPhase.field_a[bm.field_c][var15];
               var15++;
               if (var16 == 0) {
                 continue;
@@ -4145,7 +4145,7 @@ final class re {
             }
             ne.a(24, 280, var9);
             if (!om.field_b) {
-              if (ln.field_b[bm.field_c]) {
+              if (AccountSessionSnapshot.field_b[bm.field_c]) {
                 break;
               }
               var25 = IntrusiveNode.field_a.toUpperCase();
@@ -4562,7 +4562,7 @@ final class re {
         float var5Lifetime4;
         float var5Lifetime5;
         var9 = HostileSpawn.field_I ? 1 : 0;
-        if ((7 & em.field_c) == 0) {
+        if ((7 & TickCounterAndSoundEffects.field_c) == 0) {
           CheckboxWidgetRenderer.queuePendingSoundSample((byte) 119);
           if (0 >= this.field_j) {
             kc.field_c = 16;
@@ -4643,7 +4643,7 @@ final class re {
         if (~this.field_a != ~param2 ||
           param1 != this.field_o ||
           this.field_y != param0 ||
-          ll.field_c != 0) {
+          AccountValidationError.field_c != 0) {
           this.field_K = false;
           this.field_o = param1;
           this.field_a = param2;
@@ -4681,30 +4681,30 @@ final class re {
           this.field_d == 7) {
           this.field_h.a(true, true);
           if (this.field_h.pollLineUp(2) ||
-            gf.field_i == 98) {
+            GamePacketDiagnostics.field_i == 98) {
             this.field_v = this.field_v - 20;
           }
           if (this.field_h.pollLineDown(0) ||
-            gf.field_i == 99) {
+            GamePacketDiagnostics.field_i == 99) {
             this.field_v = this.field_v + 20;
           }
-          if (ll.field_c != 0) {
-            this.field_v = this.field_v + ll.field_c * 20;
+          if (AccountValidationError.field_c != 0) {
+            this.field_v = this.field_v + AccountValidationError.field_c * 20;
           }
           if (this.field_h.pollPageUp(-1) ||
-            gf.field_i == 102 ||
-            104 == gf.field_i) {
+            GamePacketDiagnostics.field_i == 102 ||
+            104 == GamePacketDiagnostics.field_i) {
             this.field_v = this.field_v - 128;
           }
           if (this.field_h.pollPageDown(false) ||
-            103 == gf.field_i ||
-            gf.field_i == 105) {
+            103 == GamePacketDiagnostics.field_i ||
+            GamePacketDiagnostics.field_i == 105) {
             this.field_v = this.field_v + 128;
           }
-          if (gf.field_i == 102) {
+          if (GamePacketDiagnostics.field_i == 102) {
             this.field_v = 0;
           }
-          if (gf.field_i == 103) {
+          if (GamePacketDiagnostics.field_i == 103) {
             this.field_v = this.field_g;
           }
           if (this.field_g - 304 < this.field_v) {
@@ -4716,7 +4716,7 @@ final class re {
           if (this.field_h.isThumbHeld(-24467)) {
             this.field_v = this.field_h.getThumbScrollOffset(this.field_g, (byte) 126, 304);
           }
-          gf.field_i = -1;
+          GamePacketDiagnostics.field_i = -1;
           this.field_h.layoutScrollbarControls(this.field_g, 0, 304, this.field_v);
         }
         if (0 < this.field_j) {
@@ -4782,11 +4782,11 @@ final class re {
         try {
           ValidationStatusWidget.field_N = param1;
           ProxyAuthenticationRequiredException.field_b = param2;
-          jd.field_l = param4;
+          PendingScoreSubmission.field_l = param4;
           if (param0 != 4) {
             field_D = (RgbSprite[][]) null;
           }
-          tk.field_c = param5;
+          StartupAudioAndSamplePlayback.field_c = param5;
           cl.field_l = param3;
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "re.IB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
@@ -4950,7 +4950,7 @@ final class re {
         this.field_C.field_b = BridgeMissionScript.field_o[this.field_d].length;
         ArchiveSourceManager.field_j = wk.a(4, -2178);
         vf.k(-8255);
-        sa.a(5);
+        sa.requestInitialMissionScores(5);
         if (9 == this.field_d) {
           if (IntHashTable.a((byte) -95)) {
           }
@@ -4988,10 +4988,10 @@ final class re {
     }
 
     private final void d(int param0) {
-        ic var2 = null;
+        PendingHighscoreLookup var2 = null;
         if (!StandardContentDialog.p(param0)) {
           if (null == p.field_m[bm.field_c]) {
-            p.field_m[bm.field_c] = pi.a(10, 6413, 3, EmailFormatValidator.field_p[bm.field_c], 1);
+            p.field_m[bm.field_c] = HighscoreRequestAndHudAssets.getOrRequestHighscores(10, 6413, 3, EmailFormatValidator.field_p[bm.field_c], 1);
           }
           var2 = p.field_m[bm.field_c];
           if (var2.field_m &&
@@ -5004,7 +5004,7 @@ final class re {
     private final void d(int param0, int param1) {
         int var3;
         this.a(200, (byte) -55, 140, 54, 200);
-        this.a((byte) 50, 54 + (200 - hk.field_h.field_z) / 2, hk.field_h, 140 + (200 - hk.field_h.field_A) / 2);
+        this.a((byte) 50, 54 + (200 - SavedRasterState.field_h.field_z) / 2, SavedRasterState.field_h, 140 + (200 - SavedRasterState.field_h.field_A) / 2);
         if (param0 >= -103) {
           return;
         }
@@ -5012,10 +5012,10 @@ final class re {
         if (this.field_d != 17) {
           this.a((byte) -126, sa.field_d.toUpperCase());
           if (HostileSpawn.field_I) {
-            this.a((byte) 112, ln.field_h.toUpperCase());
+            this.a((byte) 112, AccountSessionSnapshot.field_h.toUpperCase());
           }
         } else {
-          this.a((byte) 112, ln.field_h.toUpperCase());
+          this.a((byte) 112, AccountSessionSnapshot.field_h.toUpperCase());
         }
         if (ib.a((byte) -72)) {
           var3 = this.field_e;
@@ -5168,7 +5168,7 @@ final class re {
     }
 
     static {
-        field_r = new ub();
+        field_r = new AccountConnectionPhase();
         field_B = "Finally, this pass should unlock all the doors.";
         field_k = false;
         field_A = new java.awt.Color(10040319);

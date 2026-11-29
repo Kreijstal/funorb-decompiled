@@ -54,11 +54,11 @@ abstract class TextLayout {
         return this.field_d.length;
     }
 
-    final static void a(ln param0, boolean param1) {
+    final static void a(AccountSessionSnapshot param0, boolean param1) {
         int var2_int = 0;
-        ln var3 = null;
+        AccountSessionSnapshot var3 = null;
         int var4 = 0;
-        ln stackIn_19_0 = null;
+        AccountSessionSnapshot stackIn_19_0 = null;
         boolean stackIn_20_1 = false;
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
@@ -83,7 +83,7 @@ abstract class TextLayout {
           }
           if (null == param0.field_o) {
           }
-          stackIn_19_0 = (ln) (param0);
+          stackIn_19_0 = (AccountSessionSnapshot) (param0);
           stackIn_20_1 = !(param1);
           IntrusiveNodeHashTable.a(stackIn_19_0, stackIn_20_1);
           if (!param1) {

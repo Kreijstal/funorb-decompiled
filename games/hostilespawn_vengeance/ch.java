@@ -9,13 +9,13 @@ class ch {
     private int field_o;
     VolumeRampingMidiPcmStream field_n;
     private long field_c;
-    mn[] field_g;
+    AudioChannelLevels[] field_g;
     static String field_b;
     static String field_d;
     static long field_a;
     static int field_q;
     private int field_j;
-    static jd field_h;
+    static PendingScoreSubmission field_h;
     static String field_f;
     private int field_m;
     static String field_k;
@@ -107,7 +107,7 @@ class ch {
         HostileRevenantMissionScript.field_l = 0;
     }
 
-    private final mn a(int param0, byte param1) {
+    private final AudioChannelLevels a(int param0, byte param1) {
         if (param1 != 55) {
           field_d = (String) null;
           return this.field_g[param0];
@@ -115,7 +115,7 @@ class ch {
         return this.field_g[param0];
     }
 
-    ch(VolumeRampingMidiPcmStream param0, mn[] param1) {
+    ch(VolumeRampingMidiPcmStream param0, AudioChannelLevels[] param1) {
         this.field_o = 8000;
         this.field_c = 0L;
         this.field_j = 100;

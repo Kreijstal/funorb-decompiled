@@ -10,7 +10,7 @@ final class ni {
     static boolean field_e;
     static RgbSprite field_d;
 
-    final static int a(int param0, int param1) {
+    final static int sampleFixedPointSine(int param0, int param1) {
         param0 = param0 & param1;
         if (4096 <= param0) {
           return param0 < 6144 ? -DequeWidgetContainer.field_B[-4096 + param0] : -DequeWidgetContainer.field_B[8192 - param0];
@@ -76,7 +76,7 @@ final class ni {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void drawShadedPromptFrame(int param0, int param1, int param2, int param3, int param4, int param5) {
         SoftwareRasterizer.fillRectangleAlpha(param5, param3, param1, param4, 0, 128 * param2 / 256);
         int var6 = -60 % ((-23 - param0) / 45);
         ViewportSizingController.drawTranslucentCornerBrackets(param3, -1 + (param5 + param1), param5, param2, param4 + (param3 - 1), (byte) 101);
@@ -93,9 +93,9 @@ final class ni {
         field_d = null;
     }
 
-    final static DefaultTextWidgetRenderer a(int param0) {
+    final static DefaultTextWidgetRenderer getDefaultTextWidgetRenderer(int param0) {
         if (param0 < 71) {
-          ni.a(123);
+          ni.getDefaultTextWidgetRenderer(123);
         }
         if (null == sa.field_a) {
           sa.field_a = new DefaultTextWidgetRenderer(AlphaWidgetContainer.field_G, 20, 0, 0, 0, 11579568, -1, 0, 0, AlphaWidgetContainer.field_G.field_y, -1, 2147483647, true);

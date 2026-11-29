@@ -258,8 +258,8 @@ final class di {
           param0 = param0 - (double)var13;
           var14 = var12;
           var15 = var13;
-          var16 = var12 + var13 * ln.field_a.field_d;
-          while (ln.field_a.field_c[var16] != 2) {
+          var16 = var12 + var13 * AccountSessionSnapshot.field_a.field_d;
+          while (AccountSessionSnapshot.field_a.field_c[var16] != 2) {
             var12 = var14;
             var13 = var15;
             param2 = param2 + var8;
@@ -278,17 +278,17 @@ final class di {
             if (!(1.0 <= param0)) {
               if (0.0 > param0) {
                 param0 = param0 + 1.0;
-                var16 = var16 - ln.field_a.field_d;
+                var16 = var16 - AccountSessionSnapshot.field_a.field_d;
                 var15--;
               }
             } else {
               var15++;
-              var16 = var16 + ln.field_a.field_d;
+              var16 = var16 + AccountSessionSnapshot.field_a.field_d;
               param0 = param0 - 1.0;
             }
-            if (ln.field_a.field_d > var14 &&
+            if (AccountSessionSnapshot.field_a.field_d > var14 &&
               var14 >= 0 &&
-              var15 < ln.field_a.field_a &&
+              var15 < AccountSessionSnapshot.field_a.field_a &&
               var15 >= 0) {
               continue;
             }
@@ -305,46 +305,46 @@ final class di {
           }
           if (var12 <= var14) {
             if (0.0 < var10 &&
-              2 == ln.field_a.field_c[-ln.field_a.field_d + var16]) {
+              2 == AccountSessionSnapshot.field_a.field_c[-AccountSessionSnapshot.field_a.field_d + var16]) {
               stackIn_48_0 = 64;
               return stackIn_48_0;
             }
             if (var10 < 0.0 &&
-              ln.field_a.field_c[ln.field_a.field_d + var16] == 2) {
+              AccountSessionSnapshot.field_a.field_c[AccountSessionSnapshot.field_a.field_d + var16] == 2) {
               stackIn_53_0 = 64;
               return stackIn_53_0;
             }
           } else {
             if (var10 > 0.0 &&
-              ln.field_a.field_c[-ln.field_a.field_d + var16] == 2) {
+              AccountSessionSnapshot.field_a.field_c[-AccountSessionSnapshot.field_a.field_d + var16] == 2) {
               stackIn_39_0 = 192;
               return stackIn_39_0;
             }
             if (0.0 > var10 &&
-              ln.field_a.field_c[var16 + ln.field_a.field_d] == 2) {
+              AccountSessionSnapshot.field_a.field_c[var16 + AccountSessionSnapshot.field_a.field_d] == 2) {
               stackIn_43_0 = 192;
               return stackIn_43_0;
             }
           }
           if (var15 >= var13) {
             if (0.0 > var8 &&
-              ln.field_a.field_c[var16 + 1] == 2) {
+              AccountSessionSnapshot.field_a.field_c[var16 + 1] == 2) {
               stackIn_69_0 = 0;
               return stackIn_69_0;
             }
             if (var8 > 0.0 &&
-              ln.field_a.field_c[var16 - 1] == 2) {
+              AccountSessionSnapshot.field_a.field_c[var16 - 1] == 2) {
               stackIn_74_0 = 0;
               return stackIn_74_0;
             }
           } else {
             if (0.0 > var8 &&
-              ln.field_a.field_c[var16 + 1] == 2) {
+              AccountSessionSnapshot.field_a.field_c[var16 + 1] == 2) {
               stackIn_59_0 = 128;
               return stackIn_59_0;
             }
             if (0.0 < var8 &&
-              ln.field_a.field_c[-1 + var16] == 2) {
+              AccountSessionSnapshot.field_a.field_c[-1 + var16] == 2) {
               stackIn_64_0 = 128;
               return stackIn_64_0;
             }

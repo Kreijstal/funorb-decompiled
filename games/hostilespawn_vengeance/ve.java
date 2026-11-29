@@ -7,7 +7,7 @@ final class ve {
     static boolean[] field_c;
     static String field_d;
 
-    final static void a(byte param0, int param1) {
+    final static void prepareLeaderboardRankingRows(byte param0, int param1) {
         int var2_int = 0;
         int var3 = 0;
         int var4 = 0;
@@ -20,7 +20,7 @@ final class ve {
             PasswordValidator.field_s[var2_int + param1] = var2_int;
           }
           var3 = -108 % ((param0 - 73) / 39);
-          MedicalMissionScript.a(kl.field_a, param1 + SingleChildWidgetContainer.field_z, 1512033985, false, param1 + param1, param1, DualLinkNodeDeque.field_e);
+          MedicalMissionScript.a(ConnectionAndRoutefindingState.field_a, param1 + SingleChildWidgetContainer.field_z, 1512033985, false, param1 + param1, param1, DualLinkNodeDeque.field_e);
           if (SingleChildWidgetContainer.field_z > param1) {
             SingleChildWidgetContainer.field_z = param1;
           }

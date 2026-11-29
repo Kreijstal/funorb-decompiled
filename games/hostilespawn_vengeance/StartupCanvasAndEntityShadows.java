@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ad {
+final class StartupCanvasAndEntityShadows {
     static int field_a;
     static String field_c;
     static String field_b;
     static String field_d;
 
-    final static void a(java.awt.Canvas param0, boolean param1) {
+    final static void drawStartupProgressToCanvas(java.awt.Canvas param0, boolean param1) {
         try {
           if (fa.field_c == 11) {
-            ad.clearDeclaredStaticReferences(95);
+            StartupCanvasAndEntityShadows.clearDeclaredStaticReferences(95);
           }
-          km.a(wi.field_c, tf.field_d, bl.field_f, (byte) 125);
+          km.a(HighscorePlayerNameEntry.field_c, tf.field_d, bl.field_f, (byte) 125);
           if (param1) {
             field_c = (String) null;
           }
@@ -22,7 +22,7 @@ final class ad {
         }
     }
 
-    final static void a(byte param0) {
+    final static void drawEntityShadows(byte param0) {
         int var4 = 0;
         oj var5 = null;
         int var6 = 0;
@@ -61,7 +61,7 @@ final class ad {
             }
           }
           if (param0 != -118) {
-            ad.clearStaticReferences(-64);
+            StartupCanvasAndEntityShadows.clearStaticReferences(-64);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

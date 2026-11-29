@@ -81,12 +81,12 @@ final class NanoFrameTimer extends FrameTimer {
                             qm.field_P.a(true, 128, (int)var13.field_c, -8 + var5, -8 + var6);
                           }
                         } else {
-                          c.field_f[em.field_c / 2 % c.field_f.length].a(true, 128, (int)var13.field_c, var5, var6);
+                          KerrusDebriefAndSceneryResources.field_f[TickCounterAndSoundEffects.field_c / 2 % KerrusDebriefAndSceneryResources.field_f.length].a(true, 128, (int)var13.field_c, var5, var6);
                         }
                       }
                     } else {
                       if (var13.field_I <= 0) {
-                        stackIn_17_0 = v.field_j;
+                        stackIn_17_0 = MissionTextPrompt.field_j;
                       } else {
                         stackIn_17_0 = MouseInput.field_b;
                       }
@@ -189,7 +189,7 @@ final class NanoFrameTimer extends FrameTimer {
                   (decompiledFrameRemainder0 = !(736 < var5)) &&
                   (decompiledFrameRemainder0 = !(var6 > 576))) {
                   if (var14.field_I <= 0) {
-                    stackIn_104_0 = v.field_j;
+                    stackIn_104_0 = MissionTextPrompt.field_j;
                   } else {
                     stackIn_104_0 = MouseInput.field_b;
                   }

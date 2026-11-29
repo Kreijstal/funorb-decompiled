@@ -20,7 +20,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           String[] var6 = (String[]) null;
           this.setNameSuggestions((String[]) null, (byte) -47);
         }
-        BitmapFont var5 = jd.field_s;
+        BitmapFont var5 = PendingScoreSubmission.field_s;
         if (null != this.field_H) {
           var5.drawParagraph(AccountRequestState.field_b, param1 + this.field_v, this.field_m + param0, this.field_s, 20, 16777215, -1, 0, 0, var5.field_F + var5.field_y);
         }
@@ -85,7 +85,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             for (var4_int = 0; var4_int < var3_int; var4_int++) {
               this.field_H[var4_int] = uj.a((CharSequence) ((Object) param0[var4_int]), 18719).replace(' ', ' ');
             }
-            var4 = new ti(jd.field_s, 0, 1);
+            var4 = new ti(PendingScoreSubmission.field_s, 0, 1);
             this.field_M = new InteractiveWidget[1 + var3_int];
             var7 = 0;
             var5Lifetime1 = var7;

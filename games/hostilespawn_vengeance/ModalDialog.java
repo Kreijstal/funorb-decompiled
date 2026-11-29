@@ -263,7 +263,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     }
 
     final static void e(byte param0) {
-        ri.a((byte) 126, true, DialogMessagePane.field_G, VerticalScrollbar.field_Sb);
+        PendingIntegerArrayRequest.setAccountNoticeAndShow((byte) 126, true, DialogMessagePane.field_G, VerticalScrollbar.field_Sb);
         DirectByteStorage.field_i = true;
         if (param0 != -25) {
           field_M = (String) null;

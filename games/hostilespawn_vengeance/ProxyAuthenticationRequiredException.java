@@ -57,28 +57,28 @@ final class ProxyAuthenticationRequiredException extends IOException {
           var15 = 0;
           if (param7.field_I > 0) {
             if (param7.field_h == 0) {
-              if (ln.field_a.field_y[-param0 - 1 + (param4 - 2)] == 81) {
+              if (AccountSessionSnapshot.field_a.field_y[-param0 - 1 + (param4 - 2)] == 81) {
                 var15 = 0;
               }
-              if (81 == ln.field_a.field_y[param4 + (-1 - param0) + param0 * 2]) {
+              if (81 == AccountSessionSnapshot.field_a.field_y[param4 + (-1 - param0) + param0 * 2]) {
                 var15 = 64;
               }
-              if (81 == ln.field_a.field_y[2 + (-param0 + param4) - 1]) {
+              if (81 == AccountSessionSnapshot.field_a.field_y[2 + (-param0 + param4) - 1]) {
                 var15 = 128;
               }
-              if (81 == ln.field_a.field_y[-(param0 * 2) + param4 + (-1 - param0)]) {
+              if (81 == AccountSessionSnapshot.field_a.field_y[-(param0 * 2) + param4 + (-1 - param0)]) {
                 var15 = 192;
               }
-              if (ln.field_a.field_y[-2 - param0 + (-1 + param4)] == 29) {
+              if (AccountSessionSnapshot.field_a.field_y[-2 - param0 + (-1 + param4)] == 29) {
                 var15 = 0;
               }
-              if (ln.field_a.field_y[param0 * 2 - param0 + (-1 + param4)] == 29) {
+              if (AccountSessionSnapshot.field_a.field_y[param0 * 2 - param0 + (-1 + param4)] == 29) {
                 var15 = 64;
               }
-              if (ln.field_a.field_y[-param0 - 1 + param4 + 2] == 29) {
+              if (AccountSessionSnapshot.field_a.field_y[-param0 - 1 + param4 + 2] == 29) {
                 var15 = 128;
               }
-              if (ln.field_a.field_y[-param0 + param4 + (-1 - 2 * param0)] == 29) {
+              if (AccountSessionSnapshot.field_a.field_y[-param0 + param4 + (-1 - 2 * param0)] == 29) {
                 var15 = 192;
               }
               var15 += 64;
@@ -395,13 +395,13 @@ final class ProxyAuthenticationRequiredException extends IOException {
         int var8Lifetime1;
         int var9Lifetime1;
         try {
-          DualLinkNodeDeque.field_a = jd.a((byte) 33, "commonui", param3, "frame_top");
-          RadialSelectorWidget.field_G = jd.a((byte) 33, "commonui", param3, "frame_bottom");
+          DualLinkNodeDeque.field_a = PendingScoreSubmission.a((byte) 33, "commonui", param3, "frame_top");
+          RadialSelectorWidget.field_G = PendingScoreSubmission.a((byte) 33, "commonui", param3, "frame_bottom");
           TextInputField.field_ab = MouseInput.a("commonui", 116, "jagex_logo_grey", param3);
-          km.field_y = jd.a((byte) 33, "commonui", param3, "button");
+          km.field_y = PendingScoreSubmission.a((byte) 33, "commonui", param3, "button");
           cf.field_u = DelayedPacket.loadNamedRgbSprites(param3, 113, "commonui", "validation");
           AlphaWidgetContainer.field_G = (BitmapFont) ((Object) th.a(param3, -107, "arezzo12", param1, "commonui"));
-          jd.field_s = (BitmapFont) ((Object) th.a(param3, 25, "arezzo14", param1, "commonui"));
+          PendingScoreSubmission.field_s = (BitmapFont) ((Object) th.a(param3, 25, "arezzo14", param1, "commonui"));
           ProgressDialog.field_eb = (BitmapFont) ((Object) th.a(param3, 9, "arezzo14bold", param1, "commonui"));
           var17 = new RgbSprite(param2.getFileByName("", "button.gif", param0 ^ 0), (java.awt.Component) ((Object) GameAppletShell.field_h));
           qm.a("commonui", 0, "dropdown", param3);

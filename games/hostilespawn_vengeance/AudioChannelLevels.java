@@ -1,23 +1,23 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mn {
+final class AudioChannelLevels {
     static int field_c;
     static BinaryBitmapFont field_e;
     static RgbSprite field_b;
     static int[] field_a;
     int[] field_d;
 
-    final static void a(byte param0) {
+    final static void showGuestPlayConfirmation(byte param0) {
         if (param0 == -126) {
           ke.field_s.replaceContent(new GuestPlayConfirmationForm(), (byte) 110);
           return;
         }
-        mn.c((byte) -27);
+        AudioChannelLevels.initializeStandaloneLoginFlow((byte) -27);
         ke.field_s.replaceContent(new GuestPlayConfirmationForm(), (byte) 110);
     }
 
-    final static void c(byte param0) {
+    final static void initializeStandaloneLoginFlow(byte param0) {
         if (param0 != 67) {
           field_b = (RgbSprite) null;
           if (DirectByteStorage.field_k) {
@@ -44,7 +44,7 @@ final class mn {
         field_e = null;
     }
 
-    public mn() {
+    public AudioChannelLevels() {
         this.field_d = new int[16];
     }
 

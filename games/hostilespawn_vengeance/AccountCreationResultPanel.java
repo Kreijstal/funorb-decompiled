@@ -31,7 +31,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         int var6;
         var6 = HostileSpawn.field_I ? 1 : 0;
         var2 = 0;
-        var3 = tk.field_e;
+        var3 = StartupAudioAndSamplePlayback.field_e;
         if (var3 >= 5) {
           if (var3 >= 105) {
             if (var3 < 120) {
@@ -91,7 +91,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           var4 = 1;
           var5 = 1;
         }
-        vg.field_a = jd.a(var5 * var2, var2 * var4, (byte) -79);
+        vg.field_a = PendingScoreSubmission.buildFixedPointRotationMatrix(var5 * var2, var2 * var4, (byte) -79);
     }
 
     final static kc wrapClientException(Throwable param0, String param1) {
@@ -277,7 +277,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, ProgressDialog.field_eb, ud.field_a, false, false);
+        super(param0, ProgressDialog.field_eb, AccountCreationProgress.field_a, false, false);
         try {
           this.field_xb = param1;
         } catch (RuntimeException runtimeException) {

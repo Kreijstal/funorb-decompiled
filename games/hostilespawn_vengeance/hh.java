@@ -55,7 +55,7 @@ final class hh {
           TextInputField.field_U = true;
           MenuSelectionInput.field_e = param1;
           if (MenuSelectionInput.field_e == 0) {
-            var3_int = fa.a(gf.field_c, cg.field_a, 113, lj.field_u, ne.field_p);
+            var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 113, lj.field_u, ne.field_p);
             var4 = var3_int + 3;
             FullscreenNoticeType.field_b = new int[var4];
             ByteArrayPoolSupport.field_d = new String[var4];
@@ -64,7 +64,7 @@ final class hh {
             }
             FullscreenFocusCanvas.field_k = new int[2];
             for (var5 = 0; var3_int > var5; var5++) {
-              ByteArrayPoolSupport.field_d[var5] = gf.field_c[var5];
+              ByteArrayPoolSupport.field_d[var5] = GamePacketDiagnostics.field_c[var5];
             }
             ByteArrayPoolSupport.field_d[-3 + var4] = "";
             ByteArrayPoolSupport.field_d[var4 - 2] = lh.field_c;
@@ -74,7 +74,7 @@ final class hh {
             FullscreenNoticeType.field_b[var4 - 1] = 1;
             FullscreenFocusCanvas.field_k[1] = 5;
           } else if (MenuSelectionInput.field_e == 1) {
-            var3_int = fa.a(gf.field_c, cg.field_a, 105, lj.field_u, ne.field_p);
+            var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 105, lj.field_u, ne.field_p);
             var4 = var3_int + 2;
             ByteArrayPoolSupport.field_d = new String[var4];
             FullscreenNoticeType.field_b = new int[var4];
@@ -83,7 +83,7 @@ final class hh {
             }
             FullscreenFocusCanvas.field_k = new int[1];
             for (var5 = 0; var5 < var3_int; var5++) {
-              ByteArrayPoolSupport.field_d[var5] = gf.field_c[var5];
+              ByteArrayPoolSupport.field_d[var5] = GamePacketDiagnostics.field_c[var5];
             }
             ByteArrayPoolSupport.field_d[-2 + var4] = "";
             ByteArrayPoolSupport.field_d[var4 - 1] = IsaacGenerator.field_n;
@@ -91,10 +91,10 @@ final class hh {
             FullscreenFocusCanvas.field_k[0] = 5;
           } else if (2 != MenuSelectionInput.field_e) {
             if (MenuSelectionInput.field_e == 3) {
-              if (gf.field_b.privilegedTasksEnabled) {
-                var3_int = fa.a(gf.field_c, cg.field_a, 98, lj.field_u, kc.field_e);
+              if (GamePacketDiagnostics.field_b.privilegedTasksEnabled) {
+                var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 98, lj.field_u, kc.field_e);
               } else {
-                var3_int = fa.a(gf.field_c, cg.field_a, 50, lj.field_u, he.field_z);
+                var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 50, lj.field_u, he.field_z);
               }
               var4 = var3_int + 2;
               ByteArrayPoolSupport.field_d = new String[var4];
@@ -104,14 +104,14 @@ final class hh {
               }
               FullscreenFocusCanvas.field_k = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
-                ByteArrayPoolSupport.field_d[var5] = gf.field_c[var5];
+                ByteArrayPoolSupport.field_d[var5] = GamePacketDiagnostics.field_c[var5];
               }
               ByteArrayPoolSupport.field_d[-2 + var4] = "";
               ByteArrayPoolSupport.field_d[var4 - 1] = IsaacGenerator.field_n;
               FullscreenNoticeType.field_b[-1 + var4] = 0;
               FullscreenFocusCanvas.field_k[0] = 5;
             } else if (4 == MenuSelectionInput.field_e) {
-              var3_int = fa.a(gf.field_c, cg.field_a, param0 ^ 119, lj.field_u, ha.field_y);
+              var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, param0 ^ 119, lj.field_u, ha.field_y);
               var4 = 2 + var3_int;
               FullscreenNoticeType.field_b = new int[var4];
               ByteArrayPoolSupport.field_d = new String[var4];
@@ -120,7 +120,7 @@ final class hh {
               }
               FullscreenFocusCanvas.field_k = new int[1];
               for (var5 = 0; var3_int > var5; var5++) {
-                ByteArrayPoolSupport.field_d[var5] = gf.field_c[var5];
+                ByteArrayPoolSupport.field_d[var5] = GamePacketDiagnostics.field_c[var5];
               }
               ByteArrayPoolSupport.field_d[var4 - 2] = "";
               ByteArrayPoolSupport.field_d[var4 - 1] = IsaacGenerator.field_n;
@@ -130,7 +130,7 @@ final class hh {
               if (5 != MenuSelectionInput.field_e) {
                 throw new IllegalArgumentException();
               }
-              var3_int = fa.a(gf.field_c, cg.field_a, 62, lj.field_u, InteractiveWidget.field_y);
+              var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 62, lj.field_u, InteractiveWidget.field_y);
               var4 = 3 + var3_int;
               ByteArrayPoolSupport.field_d = new String[var4];
               FullscreenNoticeType.field_b = new int[var4];
@@ -139,7 +139,7 @@ final class hh {
               }
               FullscreenFocusCanvas.field_k = new int[2];
               for (var5 = 0; var3_int > var5; var5++) {
-                ByteArrayPoolSupport.field_d[var5] = gf.field_c[var5];
+                ByteArrayPoolSupport.field_d[var5] = GamePacketDiagnostics.field_c[var5];
               }
               ByteArrayPoolSupport.field_d[var4 - 3] = "";
               ByteArrayPoolSupport.field_d[var4 - 2] = field_c;
@@ -150,10 +150,10 @@ final class hh {
               FullscreenFocusCanvas.field_k[1] = 5;
             }
           } else {
-            var3_int = fa.a(gf.field_c, cg.field_a, 53, lj.field_u, vg.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 + 108, ImageProducerRasterBuffer.field_l));
+            var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, 53, lj.field_u, vg.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 + 108, ImageProducerRasterBuffer.field_l));
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
-              if (!"<%0>".equals(gf.field_c[var5])) {
+              if (!"<%0>".equals(GamePacketDiagnostics.field_c[var5])) {
                 continue;
               }
               var4 = var5;
@@ -163,13 +163,13 @@ final class hh {
               throw new IllegalStateException();
             }
             EmailFormatValidator.field_o = new String[var4];
-            ArrayBlockSupport.copyObjectRange(gf.field_c, 0, EmailFormatValidator.field_o, 0, var4);
+            ArrayBlockSupport.copyObjectRange(GamePacketDiagnostics.field_c, 0, EmailFormatValidator.field_o, 0, var4);
             p.field_k = new String[-1 - var4 + var3_int];
-            ArrayBlockSupport.copyObjectRange(gf.field_c, 1 + var4, p.field_k, 0, -var4 + (var3_int - 1));
-            var3_int = fa.a(gf.field_c, cg.field_a, param0 ^ 102, lj.field_u, vg.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 ^ 70, jc.field_d));
+            ArrayBlockSupport.copyObjectRange(GamePacketDiagnostics.field_c, 1 + var4, p.field_k, 0, -var4 + (var3_int - 1));
+            var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, param0 ^ 102, lj.field_u, vg.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 ^ 70, jc.field_d));
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
-              if (!"<%0>".equals(gf.field_c[var5])) {
+              if (!"<%0>".equals(GamePacketDiagnostics.field_c[var5])) {
                 continue;
               }
               var4 = var5;
@@ -179,9 +179,9 @@ final class hh {
               throw new IllegalStateException();
             }
             ModalDialogHost.field_D = new String[var4];
-            ArrayBlockSupport.copyObjectRange(gf.field_c, 0, ModalDialogHost.field_D, 0, var4);
+            ArrayBlockSupport.copyObjectRange(GamePacketDiagnostics.field_c, 0, ModalDialogHost.field_D, 0, var4);
             uh.field_j = new String[var3_int - var4 - 1];
-            ArrayBlockSupport.copyObjectRange(gf.field_c, 1 + var4, uh.field_j, 0, -var4 + var3_int - 1);
+            ArrayBlockSupport.copyObjectRange(GamePacketDiagnostics.field_c, 1 + var4, uh.field_j, 0, -var4 + var3_int - 1);
             if (EmailFormatValidator.field_o.length >= ModalDialogHost.field_D.length) {
               stackIn_65_0 = EmailFormatValidator.field_o.length;
             } else {
@@ -292,9 +292,9 @@ final class hh {
               var5Lifetime3 = var5Lifetime3 + cl.field_l;
               var8Lifetime1 = -(var7Lifetime2 >> 1) + wk.field_c;
               q.field_e[var4Lifetime3] = new int[4];
-              q.field_e[var4Lifetime3][0] = -jd.field_l + var8Lifetime1;
+              q.field_e[var4Lifetime3][0] = -PendingScoreSubmission.field_l + var8Lifetime1;
               q.field_e[var4Lifetime3][1] = var5Lifetime3;
-              q.field_e[var4Lifetime3][2] = (jd.field_l << 1) + var7Lifetime2;
+              q.field_e[var4Lifetime3][2] = (PendingScoreSubmission.field_l << 1) + var7Lifetime2;
               var5Lifetime3 = var5Lifetime3 + (eh.field_d + (cl.field_l + (ProxyAuthenticationRequiredException.field_b << 1)));
               q.field_e[var4Lifetime3][3] = (ProxyAuthenticationRequiredException.field_b << 1) + eh.field_d;
             }
@@ -388,9 +388,9 @@ final class hh {
                 var11_int = 0;
                 if (64.0 <= param1.field_c &&
                   param1.field_c <= 192.0) {
-                  var10Lifetime2 = var9 - ln.field_a.field_d;
+                  var10Lifetime2 = var9 - AccountSessionSnapshot.field_a.field_d;
                 } else {
-                  var10Lifetime2 = ln.field_a.field_d + var9;
+                  var10Lifetime2 = AccountSessionSnapshot.field_a.field_d + var9;
                 }
                 if (param1.field_c >= 128.0) {
                   var11_intLifetime1 = -1 + var9;
@@ -444,11 +444,11 @@ final class hh {
                   var13 = var11.field_j.getClampedTileIndex(-4);
                   if (var9 != var13 &&
                     var13 - 1 != var9 &&
-                    var9 != -ln.field_a.field_d + var13 &&
-                    var9 != var13 - 1 - ln.field_a.field_d) {
+                    var9 != -AccountSessionSnapshot.field_a.field_d + var13 &&
+                    var9 != var13 - 1 - AccountSessionSnapshot.field_a.field_d) {
                     if (((var11.field_i == 8 ||
-                      27 == var11.field_i)) && ((var9 == -2 + (var13 - ln.field_a.field_d) ||
-                      var9 == var13 - 2 * ln.field_a.field_d - 1))) {
+                      27 == var11.field_i)) && ((var9 == -2 + (var13 - AccountSessionSnapshot.field_a.field_d) ||
+                      var9 == var13 - 2 * AccountSessionSnapshot.field_a.field_d - 1))) {
                       var12Lifetime1 = 1;
                     }
                   } else {
@@ -465,7 +465,7 @@ final class hh {
                       var12Lifetime1 = 1;
                     } else {
                       if (DiskArchiveRequest.a(var11.field_i, true)) {
-                        if ((var9 == -ln.field_a.field_d + var13Lifetime1)) {
+                        if ((var9 == -AccountSessionSnapshot.field_a.field_d + var13Lifetime1)) {
                           var12Lifetime1 = 1;
                         }
                       } else {
@@ -480,8 +480,8 @@ final class hh {
                     if (20 == var11.field_i) {
                       var13Lifetime2 = var11.field_j.getClampedTileIndex(-4);
                       if (var9 == var13Lifetime2 ||
-                        -ln.field_a.field_d + var13Lifetime2 == var9 ||
-                        var9 == ln.field_a.field_d + var13Lifetime2) {
+                        -AccountSessionSnapshot.field_a.field_d + var13Lifetime2 == var9 ||
+                        var9 == AccountSessionSnapshot.field_a.field_d + var13Lifetime2) {
                         var12Lifetime1 = 1;
                       }
                     }
@@ -534,7 +534,7 @@ final class hh {
               if (!ArchiveNetworkClient.d((byte) 116)) {
                 return;
               }
-              eh.field_c.playSample(em.field_a[0], 50, uh.field_i);
+              eh.field_c.playSample(TickCounterAndSoundEffects.field_a[0], 50, uh.field_i);
             }
           }
           return;

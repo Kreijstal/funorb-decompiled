@@ -3,14 +3,14 @@
  */
 final class LockdownMissionScript extends MissionScript {
     private we[] field_h;
-    private v field_k;
-    private v field_e;
+    private MissionTextPrompt field_k;
+    private MissionTextPrompt field_e;
     static volatile int field_l;
-    private v field_f;
+    private MissionTextPrompt field_f;
     static boolean field_d;
     static RgbSprite[][] field_i;
-    private v[] field_g;
-    private v field_j;
+    private MissionTextPrompt[] field_g;
+    private MissionTextPrompt field_j;
     private oj[] field_m;
 
     final String getMissionBriefingText(boolean param0) {
@@ -244,7 +244,7 @@ final class LockdownMissionScript extends MissionScript {
                   }
                   if (((oj) (var20)).field_b &&
                     ((oj) (var20)).field_I > 0) {
-                    tk.a(8, jc.field_c, 1, true);
+                    StartupAudioAndSamplePlayback.playSoundEffect(8, jc.field_c, 1, true);
                   }
                 }
                 if (((oj) (var20)).field_b) {
@@ -419,14 +419,14 @@ final class LockdownMissionScript extends MissionScript {
         var8 = HostileSpawn.field_I ? 1 : 0;
         var9 = new GridPoint[5];
         var2 = var9;
-        var9[0] = new GridPoint(ln.field_a.field_v[2], ln.field_a.field_v[3]);
-        var9[1] = new GridPoint(ln.field_a.field_v[6], ln.field_a.field_v[7]);
-        var9[2] = new GridPoint(ln.field_a.field_v[8], ln.field_a.field_v[9]);
-        var9[3] = new GridPoint(ln.field_a.field_v[16], ln.field_a.field_v[17]);
-        var9[4] = new GridPoint(ln.field_a.field_v[18], ln.field_a.field_v[19]);
+        var9[0] = new GridPoint(AccountSessionSnapshot.field_a.field_v[2], AccountSessionSnapshot.field_a.field_v[3]);
+        var9[1] = new GridPoint(AccountSessionSnapshot.field_a.field_v[6], AccountSessionSnapshot.field_a.field_v[7]);
+        var9[2] = new GridPoint(AccountSessionSnapshot.field_a.field_v[8], AccountSessionSnapshot.field_a.field_v[9]);
+        var9[3] = new GridPoint(AccountSessionSnapshot.field_a.field_v[16], AccountSessionSnapshot.field_a.field_v[17]);
+        var9[4] = new GridPoint(AccountSessionSnapshot.field_a.field_v[18], AccountSessionSnapshot.field_a.field_v[19]);
         this.field_m = new oj[5];
         var3 = 0;
-        this.field_g = new v[this.field_m.length];
+        this.field_g = new MissionTextPrompt[this.field_m.length];
         for (var4 = 0; ProxySocketFactory.field_j > var4; var4++) {
           if (DropTargetWidgetContainer.a(TextHotspotBounds.field_m[var4].field_i, 1)) {
             var5 = var9;
@@ -439,19 +439,19 @@ final class LockdownMissionScript extends MissionScript {
               }
               TextHotspotBounds.field_m[var4].field_N = true;
               this.field_m[var3] = TextHotspotBounds.field_m[var4];
-              this.field_g[var3] = new v(ch.field_b, 0, 0);
+              this.field_g[var3] = new MissionTextPrompt(ch.field_b, 0, 0);
               var3++;
               break;
             }
           }
         }
         SocketArchiveNetworkClient.field_y = new GridPoint[6];
-        SocketArchiveNetworkClient.field_y[0] = new GridPoint(ln.field_a.field_v[0], ln.field_a.field_v[1]);
-        SocketArchiveNetworkClient.field_y[1] = new GridPoint(ln.field_a.field_v[4], ln.field_a.field_v[5]);
-        SocketArchiveNetworkClient.field_y[2] = new GridPoint(ln.field_a.field_v[10], ln.field_a.field_v[11]);
-        SocketArchiveNetworkClient.field_y[3] = new GridPoint(ln.field_a.field_v[12], ln.field_a.field_v[13]);
-        SocketArchiveNetworkClient.field_y[4] = new GridPoint(ln.field_a.field_v[14], ln.field_a.field_v[15]);
-        SocketArchiveNetworkClient.field_y[5] = new GridPoint(ln.field_a.field_v[20], ln.field_a.field_v[21]);
+        SocketArchiveNetworkClient.field_y[0] = new GridPoint(AccountSessionSnapshot.field_a.field_v[0], AccountSessionSnapshot.field_a.field_v[1]);
+        SocketArchiveNetworkClient.field_y[1] = new GridPoint(AccountSessionSnapshot.field_a.field_v[4], AccountSessionSnapshot.field_a.field_v[5]);
+        SocketArchiveNetworkClient.field_y[2] = new GridPoint(AccountSessionSnapshot.field_a.field_v[10], AccountSessionSnapshot.field_a.field_v[11]);
+        SocketArchiveNetworkClient.field_y[3] = new GridPoint(AccountSessionSnapshot.field_a.field_v[12], AccountSessionSnapshot.field_a.field_v[13]);
+        SocketArchiveNetworkClient.field_y[4] = new GridPoint(AccountSessionSnapshot.field_a.field_v[14], AccountSessionSnapshot.field_a.field_v[15]);
+        SocketArchiveNetworkClient.field_y[5] = new GridPoint(AccountSessionSnapshot.field_a.field_v[20], AccountSessionSnapshot.field_a.field_v[21]);
         var10 = param0;
         var4Lifetime1 = var10;
         while (var10 < 5) {
@@ -460,14 +460,14 @@ final class LockdownMissionScript extends MissionScript {
         }
         CrossfadingMidiPcmStream.a(10, param0 ^ 1);
         LabeledWidgetContainer.field_E.setCoordinates(-1, 8360, -1);
-        this.field_j = new v(re.field_B, 0, 0, 200, false);
+        this.field_j = new MissionTextPrompt(re.field_B, 0, 0, 200, false);
         this.field_j.field_l = 0;
-        this.field_k = new v(AccountServiceResult.field_h, 0, 0, 200, false);
+        this.field_k = new MissionTextPrompt(AccountServiceResult.field_h, 0, 0, 200, false);
         this.field_k.field_l = 0;
-        this.field_f = new v(StandardContentDialog.field_lb, 0, 0, 200, false);
+        this.field_f = new MissionTextPrompt(StandardContentDialog.field_lb, 0, 0, 200, false);
         this.field_f.field_l = SocketArchiveNetworkClient.field_y[0].field_e * 24 - 100;
         this.field_f.field_d = SocketArchiveNetworkClient.field_y[0].field_g * 24 + 60;
-        this.field_e = new v(ProxyAuthenticationRequiredException.field_d, 0, 0, 200, false);
+        this.field_e = new MissionTextPrompt(ProxyAuthenticationRequiredException.field_d, 0, 0, 200, false);
         this.field_e.field_l = 0;
     }
 
@@ -637,17 +637,17 @@ final class LockdownMissionScript extends MissionScript {
           id.field_A.drawString(bm.field_e[11], 105, 55, 16776960, -1);
         }
         if (this.field_j.field_l > 0 &&
-          !this.field_j.a((byte) -75)) {
+          !this.field_j.drawIfVisible((byte) -75)) {
           this.field_j.field_l = -1;
         }
         if (0 < this.field_k.field_l &&
-          !this.field_k.a((byte) -77)) {
+          !this.field_k.drawIfVisible((byte) -77)) {
           this.field_k.field_l = -1;
         }
         var2Lifetime1 = 84 / ((param0 + 48) / 38);
         if (ng.field_u > 50 &&
           this.field_f.field_l > 0 &&
-          !this.field_f.a((byte) -120)) {
+          !this.field_f.drawIfVisible((byte) -120)) {
           this.field_f.field_l = -1;
         }
         if (0 >= this.field_e.field_l) {
@@ -656,12 +656,12 @@ final class LockdownMissionScript extends MissionScript {
               this.field_g[var3].field_a = 2;
             }
             if (this.field_g[var3].field_a == 1 &&
-              !this.field_g[var3].a((byte) -112)) {
+              !this.field_g[var3].drawIfVisible((byte) -112)) {
               this.field_g[var3].field_a = 0;
             }
           }
         } else {
-          if (!this.field_e.a((byte) -118)) {
+          if (!this.field_e.drawIfVisible((byte) -118)) {
             this.field_e.field_l = -1;
           }
         }
@@ -736,7 +736,7 @@ final class LockdownMissionScript extends MissionScript {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -5) {
-            this.field_g = (v[]) null;
+            this.field_g = (MissionTextPrompt[]) null;
           }
           stackIn_6_0 = (param0.field_N) && (!MedicalMissionScript.field_h);
           return stackIn_6_0;

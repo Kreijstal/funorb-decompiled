@@ -58,7 +58,7 @@ final class ArchiveIndex {
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var4 = (java.net.MalformedURLException) (Object) decompiledCaughtException;
-              ic.a((byte) -116, "MGR1: " + param1, (Throwable) null);
+              PendingHighscoreLookup.a((byte) -116, "MGR1: " + param1, (Throwable) null);
             }
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -363,7 +363,7 @@ final class ArchiveIndex {
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {
         int var4_int = 0;
         try {
-          this.field_d = pi.computeCrc32Prefix(param0.length, 31465, param0);
+          this.field_d = HighscoreRequestAndHudAssets.computeCrc32Prefix(param0.length, 31465, param0);
           if (this.field_d != param1) {
             throw new RuntimeException();
           }

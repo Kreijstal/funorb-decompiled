@@ -8,7 +8,7 @@ final class we {
     private int field_e;
     static String field_h;
     private int field_a;
-    static ll field_g;
+    static AccountValidationError field_g;
     static int field_b;
 
     final void b(byte param0) {
@@ -157,7 +157,7 @@ final class we {
 
     static {
         field_h = "The entrance to this shuttle bay is blocked off.";
-        field_g = new ll();
+        field_g = new AccountValidationError();
         field_b = -1;
     }
 }

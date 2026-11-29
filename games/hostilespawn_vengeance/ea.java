@@ -66,7 +66,7 @@ final class ea {
         }
     }
 
-    final static void a(jd param0, int param1, int param2) {
+    final static void a(PendingScoreSubmission param0, int param1, int param2) {
         CipherPacketBuffer var7 = null;
         CipherPacketBuffer var8 = null;
         int var4 = 0;

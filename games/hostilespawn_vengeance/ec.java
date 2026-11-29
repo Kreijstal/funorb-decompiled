@@ -85,16 +85,16 @@ final class ec {
     }
 
     final static void setAlternateMovementKeys(byte param0, boolean param1) {
-        hk.field_q = param1 ? true : false;
+        SavedRasterState.field_q = param1 ? true : false;
         if (param0 != -123) {
           return;
         }
-        if (!hk.field_q) {
+        if (!SavedRasterState.field_q) {
           FullscreenStatusDialog.field_fb = ResourceArchive.field_b;
           DualLinkNodeDeque.field_b = 97;
           aa.field_a = MenuSelectionInput.field_i;
           VerticalScrollbar.field_Jb = 99;
-          ln.field_q = 98;
+          AccountSessionSnapshot.field_q = 98;
           la.field_g = MissionScript.field_c;
           ha.field_v = 96;
           VerticalScrollbar.field_Ob = m.field_h;
@@ -103,7 +103,7 @@ final class ec {
           la.field_g = 98;
           aa.field_a = 96;
           VerticalScrollbar.field_Ob = 97;
-          ln.field_q = MissionScript.field_c;
+          AccountSessionSnapshot.field_q = MissionScript.field_c;
           VerticalScrollbar.field_Jb = ResourceArchive.field_b;
           ha.field_v = MenuSelectionInput.field_i;
           DualLinkNodeDeque.field_b = m.field_h;
@@ -143,16 +143,16 @@ final class ec {
 
     /* Full JVM integer arguments; original narrow signature preserved. */
     final static void setAlternateMovementKeysWithIntGuard(int param0, boolean param1) {
-        hk.field_q = param1 ? true : false;
+        SavedRasterState.field_q = param1 ? true : false;
         if (param0 != -123) {
           return;
         }
-        if (!hk.field_q) {
+        if (!SavedRasterState.field_q) {
           FullscreenStatusDialog.field_fb = ResourceArchive.field_b;
           DualLinkNodeDeque.field_b = 97;
           aa.field_a = MenuSelectionInput.field_i;
           VerticalScrollbar.field_Jb = 99;
-          ln.field_q = 98;
+          AccountSessionSnapshot.field_q = 98;
           la.field_g = MissionScript.field_c;
           ha.field_v = 96;
           VerticalScrollbar.field_Ob = m.field_h;
@@ -161,7 +161,7 @@ final class ec {
           la.field_g = 98;
           aa.field_a = 96;
           VerticalScrollbar.field_Ob = 97;
-          ln.field_q = MissionScript.field_c;
+          AccountSessionSnapshot.field_q = MissionScript.field_c;
           VerticalScrollbar.field_Jb = ResourceArchive.field_b;
           ha.field_v = MenuSelectionInput.field_i;
           DualLinkNodeDeque.field_b = m.field_h;

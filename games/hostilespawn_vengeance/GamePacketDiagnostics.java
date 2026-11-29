@@ -1,9 +1,9 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gf {
+final class GamePacketDiagnostics {
     static RgbSprite field_d;
-    static ll field_f;
+    static AccountValidationError field_f;
     static int field_j;
     static String[] field_c;
     static na field_e;
@@ -13,7 +13,7 @@ final class gf {
     static long field_h;
     static RgbSprite field_a;
 
-    final static String a(byte param0) {
+    final static String formatGamePacketDiagnostics(byte param0) {
         int var2 = 0;
         String var1;
         int var3;
@@ -25,9 +25,9 @@ final class gf {
         var5 = HostileSpawn.field_I ? 1 : 0;
         var6 = "(" + DebouncedFieldValidator.field_f + " " + ArchiveRequest.field_u + " " + ne.field_o + ") " + ImageProducerRasterBuffer.field_k;
         var1 = var6;
-        if (jd.field_q > 0) {
+        if (PendingScoreSubmission.field_q > 0) {
           var1 = var6 + ":";
-          for (var2 = 0; var2 < jd.field_q; var2++) {
+          for (var2 = 0; var2 < PendingScoreSubmission.field_q; var2++) {
             var7 = var1 + ' ';
             var1 = var7;
             var3 = 255 & AsyncUrlDownload.field_g.field_n[var2];
@@ -70,6 +70,6 @@ final class gf {
         field_j = 0;
         field_c = new String[16];
         field_i = -1;
-        field_f = new ll();
+        field_f = new AccountValidationError();
     }
 }

@@ -6,7 +6,7 @@ final class VolumeRampingMidiPcmStream extends MidiPcmStream {
     private boolean field_Z;
     static boolean[] field_Q;
     private int[] field_db;
-    private mn field_gb;
+    private AudioChannelLevels field_gb;
     static boolean[] field_cb;
     private int[] field_Y;
     private int field_W;
@@ -80,7 +80,7 @@ final class VolumeRampingMidiPcmStream extends MidiPcmStream {
     private final synchronized void b(int param0, int param1, int param2, int param3) {
         this.field_Z = false;
         if (null == this.field_gb) {
-          this.field_gb = new mn();
+          this.field_gb = new AudioChannelLevels();
         }
         this.field_gb.field_d[param0] = param3;
         int var5 = this.field_db[param0];
@@ -159,7 +159,7 @@ final class VolumeRampingMidiPcmStream extends MidiPcmStream {
         }
     }
 
-    final synchronized void a(mn param0, int param1, int param2) {
+    final synchronized void a(AudioChannelLevels param0, int param1, int param2) {
         int var4_int = 0;
         try {
           if (param2 != -1702) {
@@ -209,7 +209,7 @@ final class VolumeRampingMidiPcmStream extends MidiPcmStream {
         this.h(381);
     }
 
-    private final synchronized void a(int param0, int param1, mn param2) {
+    private final synchronized void a(int param0, int param1, AudioChannelLevels param2) {
         int var4_int = 0;
         int var5 = 0;
         MusicTrack var6 = null;

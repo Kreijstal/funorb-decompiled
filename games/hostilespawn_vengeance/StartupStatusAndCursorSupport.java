@@ -19,7 +19,7 @@ final class StartupStatusAndCursorSupport {
         }
         if (GameCanvas.field_d != null) {
           if (GameCanvas.field_d.ensureIndexLoaded(-15879)) {
-            return ad.field_b;
+            return StartupCanvasAndEntityShadows.field_b;
           }
           return u.field_j;
         }
@@ -35,11 +35,11 @@ final class StartupStatusAndCursorSupport {
         if (!RichTextLayout.field_m.tryLoadGroupByName(-8088, "commonui")) {
           return FrameTimer.field_a + " - " + RichTextLayout.field_m.getGroupLoadPercentByName(119, "commonui") + "%";
         }
-        if (!ll.field_b.ensureIndexLoaded(-15879)) {
+        if (!AccountValidationError.field_b.ensureIndexLoaded(-15879)) {
           return ProgressMessageDialog.field_qb;
         }
-        if (!ll.field_b.tryLoadAllGroups(0)) {
-          return qg.field_j + " - " + ll.field_b.getArchiveLoadPercent(0) + "%";
+        if (!AccountValidationError.field_b.tryLoadAllGroups(0)) {
+          return qg.field_j + " - " + AccountValidationError.field_b.getArchiveLoadPercent(0) + "%";
         }
         return FullscreenNoticeType.field_h;
     }

@@ -89,7 +89,7 @@ final class DualLinkNodeDeque {
             return;
           }
           var14 = (int)(Math.sqrt((double)((float)var13 / 4.0f)) * 4.0);
-          for (var15 = v.field_g; var15 < BufferedRandomAccessFile.field_p; var15 += 4) {
+          for (var15 = MissionTextPrompt.field_g; var15 < BufferedRandomAccessFile.field_p; var15 += 4) {
             var16 = var15 - qg.field_n;
             var17 = var15 - qh.field_e;
             var18 = var16 * var12;
@@ -100,7 +100,7 @@ final class DualLinkNodeDeque {
               var23 = var21 * var11_int + var18 >> 2;
               if ((param0 != 0 ||
                 !(gj.field_h * var21 + var16 * CipherPacketBuffer.field_s < 0)) && (param2 != 0 ||
-                !(0 <= var17 * DebouncedFieldValidator.field_d + ic.field_n * var22))) {
+                !(0 <= var17 * DebouncedFieldValidator.field_d + PendingHighscoreLookup.field_n * var22))) {
                 if (param0 != 2 &&
                   var23 < 0) {
                   var24 = (int)Math.sqrt((double)(var16 * var16 + var21 * var21));

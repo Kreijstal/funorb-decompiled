@@ -149,12 +149,12 @@ final class la extends ca {
         MouseWheelInput.field_b = PendingScoreLookup.field_k[param1];
         u.field_j = ModalDialogHost.field_C[param1];
         if (param0 == -29828) {
-          ad.field_b = gm.field_k[param1];
+          StartupCanvasAndEntityShadows.field_b = gm.field_k[param1];
           return;
         }
         java.applet.Applet var3 = (java.applet.Applet) null;
         la.isAppletStartupMarkerSet((java.applet.Applet) null, 68);
-        ad.field_b = gm.field_k[param1];
+        StartupCanvasAndEntityShadows.field_b = gm.field_k[param1];
     }
 
     final static void a(int param0, int param1, IndexedSprite param2, int param3, int param4, int param5) {

@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ub {
+final class AccountConnectionPhase {
     static fa field_b;
     static RgbSprite field_c;
     static int[][] field_a;
 
-    final static void a(int param0, int param1, int param2, int param3, byte param4) {
+    final static void setOverlayRowGeometry(int param0, int param1, int param2, int param3, byte param4) {
         EmailFormatValidator.field_q = param3;
         if (param4 == -127) {
           sd.field_s = param2;
@@ -33,7 +33,7 @@ final class ub {
         field_a = (int[][]) null;
     }
 
-    final boolean a(boolean param0) {
+    final boolean isEstablishedAccountPhase(boolean param0) {
         if (!param0) {
           field_a = (int[][]) null;
           if (ArchiveNetworkClient.field_q == this) {

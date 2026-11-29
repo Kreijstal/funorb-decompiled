@@ -95,7 +95,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             return false;
           }
           dupTemp$1 = hn.correctedCurrentTimeMillis((byte) 80);
-          gf.field_h = dupTemp$1;
+          GamePacketDiagnostics.field_h = dupTemp$1;
           bb.field_c = dupTemp$1;
           if (oa.field_l.status != 1) {
             rc.field_a = ArchiveSourceManager.field_c;
@@ -438,7 +438,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             var7_int = 0;
             while (var6.length > var7_int) {
               if (0 != var5.field_D[var7_int]) {
-                var6[var7_int] = ll.bitwiseOr(var5.field_D[var7_int], -16777216);
+                var6[var7_int] = AccountValidationError.bitwiseOr(var5.field_D[var7_int], -16777216);
                 if (var9 != 0) {
                   var6[var7_int] = 0;
                 }

@@ -69,8 +69,8 @@ abstract class ByteStorage {
                 !(var3 > 576) || (5 == var8_ref_p.field_i ||
                 24 == var8_ref_p.field_i)) {
                 if (var8_ref_p.field_i != 13 &&
-                  ln.field_a.field_u[var9] < 24) {
-                  ln.field_a.field_u[var9] = 24;
+                  AccountSessionSnapshot.field_a.field_u[var9] < 24) {
+                  AccountSessionSnapshot.field_a.field_u[var9] = 24;
                 }
                 var10 = 0;
                 var12 = var8_ref_p.field_i;
@@ -112,7 +112,7 @@ abstract class ByteStorage {
                         PcmResampler.a(var2, var8_ref_p, var3, param0 ^ 11187);
                         break regionExit1;
                       case 21:
-                        ic.a(var2, var3, var8_ref_p, (byte) 107);
+                        PendingHighscoreLookup.a(var2, var3, var8_ref_p, (byte) 107);
                         break regionExit1;
                       case 17:
                       case 29:
@@ -171,7 +171,7 @@ abstract class ByteStorage {
                                     var12 != 25) {
                                     switch (var12) {
                                       case 11:
-                                        ri.a(91, var3, var8_ref_p, var2);
+                                        PendingIntegerArrayRequest.drawTimedPaletteRings(91, var3, var8_ref_p, var2);
                                         break regionExit1;
                                       case 34:
                                         CheckboxWidgetRenderer.drawTimedPaletteRings(var2, var3, var8_ref_p, param0 ^ 11176);
@@ -180,14 +180,14 @@ abstract class ByteStorage {
                                         FrameTimer.a(param0 ^ 11182, var8_ref_p, var3, var2);
                                         break regionExit1;
                                       case 12:
-                                        var11 = var8_ref_p.field_e * ln.field_m.length / 128;
-                                        if (var11 >= ln.field_m.length) {
-                                          var11 = ln.field_m.length - 1;
+                                        var11 = var8_ref_p.field_e * AccountSessionSnapshot.field_m.length / 128;
+                                        if (var11 >= AccountSessionSnapshot.field_m.length) {
+                                          var11 = AccountSessionSnapshot.field_m.length - 1;
                                         }
                                         if (var11 < 0) {
                                           var11 = 0;
                                         }
-                                        ln.field_m[var11].a((double)var3, (double)var2, false, var8_ref_p.field_c, 256);
+                                        AccountSessionSnapshot.field_m[var11].a((double)var3, (double)var2, false, var8_ref_p.field_c, 256);
                                         break regionExit1;
                                       case 13:
                                         EmailFormatValidator.a(var2, var8_ref_p, var3, 128);
@@ -218,7 +218,7 @@ abstract class ByteStorage {
                   }
                   ResourceArchive.drawRotatedEntityEffect(var3, (byte) 81, var8_ref_p, var2);
                 } else {
-                  wi.a(var8_ref_p, var2, (byte) -87, var3);
+                  HighscorePlayerNameEntry.drawEffectSprite(var8_ref_p, var2, (byte) -87, var3);
                 }
               }
             }

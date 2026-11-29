@@ -8,7 +8,7 @@ final class i {
     static String field_e;
     static ResourceArchive field_b;
     static volatile boolean field_i;
-    static wi[] field_h;
+    static HighscorePlayerNameEntry[] field_h;
     static char[] field_g;
     static boolean field_d;
 
@@ -211,14 +211,14 @@ final class i {
         field_c[0] = 0L;
         for (var0 = 1; 10 >= var0; var0++) {
             var1 = (-1 + var0) * 8;
-            field_c[var0] = ga.bitwiseXor(ga.bitwiseXor(DualLinkNode.bitwiseAnd(65280L, field_a[6][6 + var1]), ga.bitwiseXor(DualLinkNode.bitwiseAnd(16711680L, field_a[5][5 + var1]), ga.bitwiseXor(ga.bitwiseXor(ga.bitwiseXor(ga.bitwiseXor(DualLinkNode.bitwiseAnd(-72057594037927936L, field_a[0][var1]), DualLinkNode.bitwiseAnd(field_a[1][1 + var1], 71776119061217280L)), DualLinkNode.bitwiseAnd(280375465082880L, field_a[2][var1 + 2])), DualLinkNode.bitwiseAnd(field_a[3][3 + var1], 1095216660480L)), DualLinkNode.bitwiseAnd(4278190080L, field_a[4][var1 + 4])))), DualLinkNode.bitwiseAnd(field_a[7][7 + var1], 255L));
+            field_c[var0] = PackedByteArrayReader.bitwiseXor(PackedByteArrayReader.bitwiseXor(DualLinkNode.bitwiseAnd(65280L, field_a[6][6 + var1]), PackedByteArrayReader.bitwiseXor(DualLinkNode.bitwiseAnd(16711680L, field_a[5][5 + var1]), PackedByteArrayReader.bitwiseXor(PackedByteArrayReader.bitwiseXor(PackedByteArrayReader.bitwiseXor(PackedByteArrayReader.bitwiseXor(DualLinkNode.bitwiseAnd(-72057594037927936L, field_a[0][var1]), DualLinkNode.bitwiseAnd(field_a[1][1 + var1], 71776119061217280L)), DualLinkNode.bitwiseAnd(280375465082880L, field_a[2][var1 + 2])), DualLinkNode.bitwiseAnd(field_a[3][3 + var1], 1095216660480L)), DualLinkNode.bitwiseAnd(4278190080L, field_a[4][var1 + 4])))), DualLinkNode.bitwiseAnd(field_a[7][7 + var1], 255L));
         }
         field_e = "MISSION FAILED";
         field_i = true;
         field_g = new char[]{(char)91, (char)93, (char)35};
-        field_h = new wi[255];
+        field_h = new HighscorePlayerNameEntry[255];
         for (var0 = 0; field_h.length > var0; var0++) {
-            field_h[var0] = new wi();
+            field_h[var0] = new HighscorePlayerNameEntry();
         }
     }
 }

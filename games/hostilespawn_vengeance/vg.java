@@ -9,7 +9,7 @@ final class vg {
     static IndexedSprite field_c;
     static int[] field_a;
     static String field_b;
-    static v[] field_e;
+    static MissionTextPrompt[] field_e;
 
     final static boolean a(boolean param0, String param1) {
         RuntimeException var2 = null;

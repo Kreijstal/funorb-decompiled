@@ -39,14 +39,14 @@ final class jc {
         try {
           var5_int = 0;
           while (true) {
-            if (mn.field_a.length <= var5_int) {
+            if (AudioChannelLevels.field_a.length <= var5_int) {
               if (param4 == 8965) {
                 return;
               }
               field_c = (PcmSample[]) null;
               return;
             }
-            param1 = mn.field_a[var5_int];
+            param1 = AudioChannelLevels.field_a[var5_int];
             var6 = var5_int << 4;
             while (true) {
               incrementValue$0 = param1;
@@ -121,13 +121,13 @@ final class jc {
         RuntimeException var1 = null;
         var4 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var1_int = mn.field_a[0];
+          var1_int = AudioChannelLevels.field_a[0];
           var2 = 1;
           if (param0 >= -94) {
             field_c = (PcmSample[]) null;
           }
-          while (mn.field_a.length > var2) {
-            var3 = mn.field_a[var2];
+          while (AudioChannelLevels.field_a.length > var2) {
+            var3 = AudioChannelLevels.field_a[var2];
             ArrayBlockSupport.copyIntRange(lh.field_d, var2 << 4, lh.field_d, var1_int, var3);
             var1_int = var1_int + var3;
             var2++;

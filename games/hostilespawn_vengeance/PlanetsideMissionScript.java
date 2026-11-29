@@ -7,7 +7,7 @@ final class PlanetsideMissionScript extends MissionScript {
     static char[] field_g;
     private GridPoint field_f;
     static int[] field_i;
-    private v field_h;
+    private MissionTextPrompt field_h;
     static int field_l;
     static boolean field_k;
     static RgbSprite[] field_d;
@@ -38,15 +38,15 @@ final class PlanetsideMissionScript extends MissionScript {
     }
 
     final void initializeMission(int param0) {
-        this.field_f = new GridPoint(ln.field_a.field_v[2], ln.field_a.field_v[3]);
-        this.field_h = new v(ke.field_w, 0, param0);
+        this.field_f = new GridPoint(AccountSessionSnapshot.field_a.field_v[2], AccountSessionSnapshot.field_a.field_v[3]);
+        this.field_h = new MissionTextPrompt(ke.field_w, 0, param0);
         this.field_h.field_m = Math.min(this.field_h.field_m, this.field_h.field_i.stringWidth(this.field_h.field_k));
         this.field_h.field_l = -24 + 24 * this.field_f.field_e;
         this.field_h.field_a = 1;
         this.field_h.field_d = 24 * this.field_f.field_g - 120;
         CrossfadingMidiPcmStream.a(0, 1);
-        if (6 <= ln.field_a.field_v.length) {
-          LabeledWidgetContainer.field_E.setCoordinates(ln.field_a.field_v[4], 8360, ln.field_a.field_v[5]);
+        if (6 <= AccountSessionSnapshot.field_a.field_v.length) {
+          LabeledWidgetContainer.field_E.setCoordinates(AccountSessionSnapshot.field_a.field_v[4], 8360, AccountSessionSnapshot.field_a.field_v[5]);
         }
     }
 
@@ -70,14 +70,14 @@ final class PlanetsideMissionScript extends MissionScript {
     final void updateMission(int param0) {
         GridPoint var2 = TextHotspotBounds.field_m[0].field_j;
         if (param0 == -1) {
-          TextLineMetrics.field_d = (ln.field_a.field_d - var2.field_e) * 26 / ln.field_a.field_d;
+          TextLineMetrics.field_d = (AccountSessionSnapshot.field_a.field_d - var2.field_e) * 26 / AccountSessionSnapshot.field_a.field_d;
           if (!(SocketArchiveNetworkClient.a(var2, (byte) -109, LabeledWidgetContainer.field_E) >= 2)) {
             mf.a(false, 2);
           }
           return;
         }
         field_i = (int[]) null;
-        TextLineMetrics.field_d = (ln.field_a.field_d - var2.field_e) * 26 / ln.field_a.field_d;
+        TextLineMetrics.field_d = (AccountSessionSnapshot.field_a.field_d - var2.field_e) * 26 / AccountSessionSnapshot.field_a.field_d;
         if (!(SocketArchiveNetworkClient.a(var2, (byte) -109, LabeledWidgetContainer.field_E) >= 2)) {
           mf.a(false, 2);
         }
@@ -161,7 +161,7 @@ final class PlanetsideMissionScript extends MissionScript {
         if (1 != this.field_h.field_a) {
           return;
         }
-        if (this.field_h.a((byte) -127)) {
+        if (this.field_h.drawIfVisible((byte) -127)) {
           return;
         }
         if (var2.field_e >= this.field_f.field_e) {

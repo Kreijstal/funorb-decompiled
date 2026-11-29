@@ -201,7 +201,7 @@ final class GrowableIntArray {
               param1.field_e = (int)(Math.random() * 25.0);
             }
           }
-          MatchingFieldValidator.field_r = param1.a(var14, param0 ^ 0, ln.field_a);
+          MatchingFieldValidator.field_r = param1.a(var14, param0 ^ 0, AccountSessionSnapshot.field_a);
           if (MatchingFieldValidator.field_r[0] &&
             MatchingFieldValidator.field_r[1] &&
             param1.field_h == 0) {

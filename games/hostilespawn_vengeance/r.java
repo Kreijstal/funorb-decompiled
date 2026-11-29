@@ -36,7 +36,7 @@ final class r {
         int var8 = 0;
         var8 = HostileSpawn.field_I ? 1 : 0;
         try {
-          ln.field_a.field_c[param4.field_j.getClampedTileIndex(-4)] = 0;
+          AccountSessionSnapshot.field_a.field_c[param4.field_j.getClampedTileIndex(-4)] = 0;
           param2.field_c = param4.field_c;
           param2.field_j.copyCoordinatesFrom((byte) 46, param4.field_j);
           param2.field_l.a(param4.field_l, param3 - 28855);
@@ -89,9 +89,9 @@ final class r {
                   param2.field_c = param2.field_c + (double)(5 * param0 + 2);
                 } else {
                   if (var6 == 4) {
-                    if (0 < gf.field_j) {
+                    if (0 < GamePacketDiagnostics.field_j) {
                       param2.field_i = 24;
-                      gf.field_j = gf.field_j - 1;
+                      GamePacketDiagnostics.field_j = GamePacketDiagnostics.field_j - 1;
                     }
                     var5_int = 0;
                   } else {
@@ -106,9 +106,9 @@ final class r {
                         }
                       } else {
                         var5_int = 5;
-                        if (gf.field_j > 0) {
+                        if (GamePacketDiagnostics.field_j > 0) {
                           param2.field_i = 25;
-                          gf.field_j = gf.field_j - 1;
+                          GamePacketDiagnostics.field_j = GamePacketDiagnostics.field_j - 1;
                         }
                       }
                     } else {
@@ -154,7 +154,7 @@ final class r {
             MusicTrack var4 = (MusicTrack) null;
             r.a(60, -88, (MusicTrack) null, 75, false);
           }
-          ri.a((byte) 115, false, param1, param0);
+          PendingIntegerArrayRequest.setAccountNoticeAndShow((byte) 115, false, param1, param0);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "r.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

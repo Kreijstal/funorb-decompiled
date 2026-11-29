@@ -1,20 +1,20 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ga {
+final class PackedByteArrayReader {
     static RgbSprite field_a;
     static int field_b;
     static String field_c;
 
     public static void clearStaticReferences(byte param0) {
         if (param0 > -47) {
-          ga.clearStaticReferences((byte) -107);
+          PackedByteArrayReader.clearStaticReferences((byte) -107);
         }
         field_a = null;
         field_c = null;
     }
 
-    final static byte[] a(int param0, CipherPacketBuffer param1, byte[] param2, int param3) {
+    final static byte[] readBaseOffsetByteArray(int param0, CipherPacketBuffer param1, byte[] param2, int param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;

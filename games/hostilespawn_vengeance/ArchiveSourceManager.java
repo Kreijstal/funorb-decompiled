@@ -3,8 +3,8 @@
  */
 final class ArchiveSourceManager {
     private NetworkArchiveRequest field_n;
-    static ll field_d;
-    static ri field_j;
+    static AccountValidationError field_d;
+    static PendingIntegerArrayRequest field_j;
     private DiskCacheWorker field_f;
     private ArchiveNetworkClient field_p;
     private java.math.BigInteger field_k;
@@ -14,7 +14,7 @@ final class ArchiveSourceManager {
     static String field_g;
     static int field_i;
     static String field_m;
-    static ub field_c;
+    static AccountConnectionPhase field_c;
     static volatile int field_o;
     static int field_a;
     static String field_e;
@@ -140,11 +140,11 @@ final class ArchiveSourceManager {
           var25 = TextHotspotBounds.field_m[0];
           var2 = var25.field_j;
           var3 = var2.getClampedTileIndex(-4);
-          var29 = ln.field_a.field_c;
+          var29 = AccountSessionSnapshot.field_a.field_c;
           var26 = var29;
           var4 = var26;
-          var33 = ln.field_a.field_f;
-          var31 = ln.field_a.field_u;
+          var33 = AccountSessionSnapshot.field_a.field_f;
+          var31 = AccountSessionSnapshot.field_a.field_u;
           var28 = var31;
           var6 = var28;
           var29[var3] = 0;
@@ -554,11 +554,11 @@ final class ArchiveSourceManager {
 
     static {
         field_g = "Unfortunately we are unable to create an account for you at this time.";
-        field_d = new ll();
+        field_d = new AccountValidationError();
         field_m = "PER MONTH";
         field_o = 0;
         field_a = 0;
-        field_c = new ub();
+        field_c = new AccountConnectionPhase();
         field_e = "Click";
     }
 }

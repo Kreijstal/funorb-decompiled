@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class ic extends IntrusiveNode {
+final class PendingHighscoreLookup extends IntrusiveNode {
     String[][] field_p;
     long[][] field_i;
     static String field_o;
@@ -105,20 +105,20 @@ final class ic extends IntrusiveNode {
         }
     }
 
-    final static ll b(String param0, byte param1) {
+    final static AccountValidationError b(String param0, byte param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
         String[] var4 = null;
         String var6 = null;
-        ll var7 = null;
+        AccountValidationError var7 = null;
         int var8 = 0;
-        ll stackIn_4_0 = null;
-        ll stackIn_7_0 = null;
-        ll stackIn_10_0 = null;
-        ll stackIn_18_0 = null;
-        ll stackIn_21_0 = null;
+        AccountValidationError stackIn_4_0 = null;
+        AccountValidationError stackIn_7_0 = null;
+        AccountValidationError stackIn_10_0 = null;
+        AccountValidationError stackIn_18_0 = null;
+        AccountValidationError stackIn_21_0 = null;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -127,7 +127,7 @@ final class ic extends IntrusiveNode {
         try {
           var2_int = param0.length();
           if (var2_int == 0) {
-            stackIn_4_0 = gf.field_f;
+            stackIn_4_0 = GamePacketDiagnostics.field_f;
             return stackIn_4_0;
           }
           if (var2_int > 255) {
@@ -136,12 +136,12 @@ final class ic extends IntrusiveNode {
           }
           var3 = RichTextWidget.a(param0, -57, '.');
           if (var3.length < 2) {
-            stackIn_10_0 = gf.field_f;
+            stackIn_10_0 = GamePacketDiagnostics.field_f;
             return stackIn_10_0;
           }
           var4 = var3;
           if (param1 != -36) {
-            ic.c(29);
+            PendingHighscoreLookup.c(29);
           }
           for (var5 = 0; var5 < var4.length; var5++) {
             var6 = var4[var5];
@@ -170,13 +170,13 @@ final class ic extends IntrusiveNode {
     public static void c(int param0) {
         if (param0 != 128) {
           p var2 = (p) null;
-          ic.a(43, 18, (p) null, (byte) -98);
+          PendingHighscoreLookup.a(43, 18, (p) null, (byte) -98);
         }
         field_o = null;
         field_k = null;
     }
 
-    ic() {
+    PendingHighscoreLookup() {
     }
 
     static {

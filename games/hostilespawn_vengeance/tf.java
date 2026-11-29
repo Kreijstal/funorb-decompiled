@@ -75,7 +75,7 @@ final class tf {
             var5.field_g = LockdownMissionScript.a((byte) 87, var5.field_g, 16, param1);
           }
           if (PacketBuffer.readBooleanBit((byte) 104, param1)) {
-            var5.field_x = ga.a(104, param1, var5.field_x, 16);
+            var5.field_x = PackedByteArrayReader.readBaseOffsetByteArray(104, param1, var5.field_x, 16);
             var6 = 0;
             for (var7 = 0; var5.field_x.length > var7; var7++) {
               if ((255 & var5.field_x[var7]) > var6) {

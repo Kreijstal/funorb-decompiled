@@ -29,10 +29,10 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             if (!RichTextLayout.field_m.tryLoadGroupByName(-8088, "commonui")) {
               return 60;
             }
-            if (!ll.field_b.ensureIndexLoaded(-15879)) {
+            if (!AccountValidationError.field_b.ensureIndexLoaded(-15879)) {
               return 70;
             }
-            if (ll.field_b.tryLoadAllGroups(0)) {
+            if (AccountValidationError.field_b.tryLoadAllGroups(0)) {
               return 100;
             }
             return 80;
@@ -66,10 +66,10 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             if (!RichTextLayout.field_m.tryLoadGroupByName(-8088, "commonui")) {
               return 60;
             }
-            if (!ll.field_b.ensureIndexLoaded(-15879)) {
+            if (!AccountValidationError.field_b.ensureIndexLoaded(-15879)) {
               return 70;
             }
-            if (!ll.field_b.tryLoadAllGroups(0)) {
+            if (!AccountValidationError.field_b.tryLoadAllGroups(0)) {
               return 80;
             }
             return 100;
@@ -87,10 +87,10 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             if (!RichTextLayout.field_m.tryLoadGroupByName(-8088, "commonui")) {
               return 80;
             }
-            if (!ll.field_b.ensureIndexLoaded(-15879)) {
+            if (!AccountValidationError.field_b.ensureIndexLoaded(-15879)) {
               return 82;
             }
-            if (ll.field_b.tryLoadAllGroups(0)) {
+            if (AccountValidationError.field_b.tryLoadAllGroups(0)) {
               return 100;
             }
             return 86;
@@ -117,10 +117,10 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         if (!RichTextLayout.field_m.tryLoadGroupByName(-8088, "commonui")) {
           return 80;
         }
-        if (!ll.field_b.ensureIndexLoaded(-15879)) {
+        if (!AccountValidationError.field_b.ensureIndexLoaded(-15879)) {
           return 82;
         }
-        if (!ll.field_b.tryLoadAllGroups(0)) {
+        if (!AccountValidationError.field_b.tryLoadAllGroups(0)) {
           return 86;
         }
         return 100;
@@ -129,7 +129,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     final void drawWidget(int param0, int param1, byte param2, int param3) {
         int var5 = param1 + this.field_v;
         int var6 = param0 + this.field_m;
-        jd.field_s.drawParagraph(AlphaWidgetContainer.field_K, var5 + 20, 20 + var6, this.field_s - 40, -50 + this.field_x, 16777215, -1, 1, 0, jd.field_s.field_y);
+        PendingScoreSubmission.field_s.drawParagraph(AlphaWidgetContainer.field_K, var5 + 20, 20 + var6, this.field_s - 40, -50 + this.field_x, 16777215, -1, 1, 0, PendingScoreSubmission.field_s.field_y);
         super.drawWidget(param0, param1, (byte) 106, param3);
         if (param2 >= 42) {
           return;
@@ -192,7 +192,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_G.field_p = (WidgetEventListener) (this);
         this.field_G.field_i = MembershipExpansionPanel.field_x;
         this.field_K.field_p = (WidgetEventListener) (this);
-        this.field_K.field_i = hk.field_l;
+        this.field_K.field_i = SavedRasterState.field_l;
         this.addChild(51448, this.field_H);
         this.addChild(51448, this.field_G);
         this.addChild(51448, this.field_K);

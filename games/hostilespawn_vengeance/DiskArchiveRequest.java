@@ -143,11 +143,11 @@ final class DiskArchiveRequest extends ArchiveRequest {
               if (NameSuggestionsPanel.field_F.field_f == var5) {
                 stackIn_43_0 = ValidationStatusWidget.field_N;
               } else {
-                stackIn_43_0 = tk.field_c;
+                stackIn_43_0 = StartupAudioAndSamplePlayback.field_c;
               }
               var10 = stackIn_43_0;
               if (var10 != null) {
-                var10.a((jd.field_l << 1) + var8Lifetime1, var1_int, eh.field_d + (ProxyAuthenticationRequiredException.field_b << 1), -jd.field_l + var9Lifetime1, 5);
+                var10.a((PendingScoreSubmission.field_l << 1) + var8Lifetime1, var1_int, eh.field_d + (ProxyAuthenticationRequiredException.field_b << 1), -PendingScoreSubmission.field_l + var9Lifetime1, 5);
               }
               var1_int = var1_int + ProxyAuthenticationRequiredException.field_b;
             }

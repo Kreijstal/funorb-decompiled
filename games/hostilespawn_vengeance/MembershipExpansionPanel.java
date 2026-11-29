@@ -257,8 +257,8 @@ final class MembershipExpansionPanel {
         IndexedSprite var2Lifetime1;
         var5 = HostileSpawn.field_I ? 1 : 0;
         if (this.field_p == null) {
-          if (mn.field_e != null) {
-            mn.field_e.drawParagraph(l.field_e, 9, 58, 622, 196, 16754688, -1, 1, 1, 0);
+          if (AudioChannelLevels.field_e != null) {
+            AudioChannelLevels.field_e.drawParagraph(l.field_e, 9, 58, 622, 196, 16754688, -1, 1, 1, 0);
           }
           return;
         }
@@ -267,8 +267,8 @@ final class MembershipExpansionPanel {
         if (var2 != null) {
           var6.drawOpaque(9, 58);
         } else {
-          if (mn.field_e != null) {
-            mn.field_e.drawParagraph(l.field_e, 9, 58, 622, 196, 16754688, -1, 1, 1, 0);
+          if (AudioChannelLevels.field_e != null) {
+            AudioChannelLevels.field_e.drawParagraph(l.field_e, 9, 58, 622, 196, 16754688, -1, 1, 1, 0);
           }
         }
         if (param0 != 9) {
@@ -542,7 +542,7 @@ final class MembershipExpansionPanel {
           cl.field_i.tryLoadGroupByName(param0 ^ 8149, "pump32")) {
           im.field_g = qm.a("members_expansion_screen", param0 + 67, "frame", jk.field_c);
           CursorNodeHashTable.field_b = MouseInput.a("members_expansion_screen", param0 + 181, "arrow", jk.field_c);
-          mn.field_e = ArchiveIndex.a("arialish12", cl.field_i, 84, jk.field_c, "");
+          AudioChannelLevels.field_e = ArchiveIndex.a("arialish12", cl.field_i, 84, jk.field_c, "");
           ra.field_e = th.a(jk.field_c, 126, "", cl.field_i, "pump32");
           FullscreenFocusCanvas.field_j = fg.a("members_expansion_screen", "benefit_orbs", jk.field_c, false);
           DropTargetWidgetContainer.field_D = fg.a("members_expansion_screen", "button_text", jk.field_c, false);
@@ -585,11 +585,11 @@ final class MembershipExpansionPanel {
           }
         }
         this.field_e.draw(16, 302);
-        mn.field_e.drawParagraph(this.field_a[this.field_b], 9, 257, 622, 33, 16754688, -1, 1, 1, 0);
+        AudioChannelLevels.field_e.drawParagraph(this.field_a[this.field_b], 9, 257, 622, 33, 16754688, -1, 1, 1, 0);
         FullscreenFocusCanvas.field_j.draw(30, 330);
-        mn.field_e.drawParagraph(TextHotspotBounds.field_n[0], 17, 428, 111, 35, 16754688, -1, 1, 1, 0);
-        mn.field_e.drawParagraph(TextHotspotBounds.field_n[1], 138, 428, 111, 35, 16754688, -1, 1, 1, 0);
-        mn.field_e.drawParagraph(TextHotspotBounds.field_n[2], 259, 428, 111, 35, 16754688, -1, 1, 1, 0);
+        AudioChannelLevels.field_e.drawParagraph(TextHotspotBounds.field_n[0], 17, 428, 111, 35, 16754688, -1, 1, 1, 0);
+        AudioChannelLevels.field_e.drawParagraph(TextHotspotBounds.field_n[1], 138, 428, 111, 35, 16754688, -1, 1, 1, 0);
+        AudioChannelLevels.field_e.drawParagraph(TextHotspotBounds.field_n[2], 259, 428, 111, 35, 16754688, -1, 1, 1, 0);
         DropTargetWidgetContainer.field_D.draw((127 - DropTargetWidgetContainer.field_D.field_u) / 2 + 508, 315);
         if (this.field_u.field_f != 0) {
           if (this.field_u.field_f == 1) {
@@ -621,64 +621,64 @@ final class MembershipExpansionPanel {
         for (var0_int = 18; var0_int < 42; var0_int++) {
           var1 = field_w;
           var2 = var0_int;
-          var1[var2 >> 5] = ll.bitwiseOr(var1[var2 >> 5], 1 << PcmOutputWorker.bitwiseAnd(var2, 31));
+          var1[var2 >> 5] = AccountValidationError.bitwiseOr(var1[var2 >> 5], 1 << PcmOutputWorker.bitwiseAnd(var2, 31));
         }
         int[] var17 = field_y;
         int[] var3 = var17;
         int[] var0 = var3;
-        var0[0] = ll.bitwiseOr(var17[0], 131072);
+        var0[0] = AccountValidationError.bitwiseOr(var17[0], 131072);
         int[] var18 = field_y;
         int[] var4 = var18;
         var0 = var4;
-        var0[0] = ll.bitwiseOr(var18[0], 1073741824);
+        var0[0] = AccountValidationError.bitwiseOr(var18[0], 1073741824);
         int[] var19 = field_y;
         int[] var5 = var19;
         var0 = var5;
-        var0[1] = ll.bitwiseOr(var19[1], 1);
+        var0[1] = AccountValidationError.bitwiseOr(var19[1], 1);
         int[] var20 = field_g;
         int[] var6 = var20;
         var0 = var6;
-        var0[0] = ll.bitwiseOr(var20[0], 262144);
+        var0[0] = AccountValidationError.bitwiseOr(var20[0], 262144);
         int[] var21 = field_g;
         int[] var7 = var21;
         var0 = var7;
-        var0[0] = ll.bitwiseOr(var21[0], 2097152);
+        var0[0] = AccountValidationError.bitwiseOr(var21[0], 2097152);
         int[] var22 = field_g;
         int[] var8 = var22;
         var0 = var8;
-        var0[0] = ll.bitwiseOr(var22[0], 4194304);
+        var0[0] = AccountValidationError.bitwiseOr(var22[0], 4194304);
         int[] var23 = field_g;
         int[] var9 = var23;
         var0 = var9;
-        var0[0] = ll.bitwiseOr(var23[0], 8388608);
+        var0[0] = AccountValidationError.bitwiseOr(var23[0], 8388608);
         int[] var24 = field_g;
         int[] var10 = var24;
         var0 = var10;
-        var0[0] = ll.bitwiseOr(var24[0], 16777216);
+        var0[0] = AccountValidationError.bitwiseOr(var24[0], 16777216);
         int[] var25 = field_g;
         int[] var11 = var25;
         var0 = var11;
-        var0[0] = ll.bitwiseOr(var25[0], 33554432);
+        var0[0] = AccountValidationError.bitwiseOr(var25[0], 33554432);
         int[] var26 = field_g;
         int[] var12 = var26;
         var0 = var12;
-        var0[0] = ll.bitwiseOr(var26[0], 67108864);
+        var0[0] = AccountValidationError.bitwiseOr(var26[0], 67108864);
         int[] var27 = field_g;
         int[] var13 = var27;
         var0 = var13;
-        var0[0] = ll.bitwiseOr(var27[0], 134217728);
+        var0[0] = AccountValidationError.bitwiseOr(var27[0], 134217728);
         int[] var28 = field_g;
         int[] var14 = var28;
         var0 = var14;
-        var0[0] = ll.bitwiseOr(var28[0], 268435456);
+        var0[0] = AccountValidationError.bitwiseOr(var28[0], 268435456);
         int[] var29 = field_g;
         int[] var15 = var29;
         var0 = var15;
-        var0[0] = ll.bitwiseOr(var29[0], 536870912);
+        var0[0] = AccountValidationError.bitwiseOr(var29[0], 536870912);
         int[] var30 = field_g;
         int[] var16 = var30;
         var0 = var16;
-        var0[0] = ll.bitwiseOr(var30[0], -2147483648);
+        var0[0] = AccountValidationError.bitwiseOr(var30[0], -2147483648);
         field_x = "Create your own free Jagex account";
         field_A = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!#$%&'*+-/=?^_{}~";
         field_z = 0;

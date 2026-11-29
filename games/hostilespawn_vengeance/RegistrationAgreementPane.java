@@ -27,10 +27,10 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
     final static void a(boolean param0) {
         if (!param0) {
           RegistrationAgreementPane.j(-69);
-          ri.field_p.drawOpaque(0, 0);
+          PendingIntegerArrayRequest.field_p.drawOpaque(0, 0);
           return;
         }
-        ri.field_p.drawOpaque(0, 0);
+        PendingIntegerArrayRequest.field_p.drawOpaque(0, 0);
     }
 
     private final String getAgreementLinkClosingTag(int param0) {
@@ -171,7 +171,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.field_I.field_h = (WidgetRenderer) ((Object) new ke());
           var7 = vg.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag((byte) -61), this.getAgreementLinkClosingTag(4897)}, 89, s.field_a);
           var3 = 20;
-          var4 = new DefaultTextWidgetRenderer(jd.field_s, 0, 0, 0, 0, 16777215, -1, 3, 0, jd.field_s.field_y, -1, 2147483647, true);
+          var4 = new DefaultTextWidgetRenderer(PendingScoreSubmission.field_s, 0, 0, 0, 0, 16777215, -1, 3, 0, PendingScoreSubmission.field_s.field_y, -1, 2147483647, true);
           this.field_L = new RichTextWidget(var7, var4);
           this.field_L.field_i = "";
           this.field_L.setHotspotTooltip(-1, KeyboardInput.field_e, 0);

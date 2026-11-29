@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class hb extends lj {
-    static ll field_v;
+    static AccountValidationError field_v;
     private Object field_w;
 
     final boolean e(int param0) {
@@ -15,7 +15,7 @@ final class hb extends lj {
     public static void clearStaticReferences(boolean param0) {
         field_v = null;
         if (param0) {
-          field_v = (ll) null;
+          field_v = (AccountValidationError) null;
         }
     }
 
@@ -72,7 +72,7 @@ final class hb extends lj {
             var4_int = var4_int >>> 8 ^ ClientLookupTables.field_g[(param2[var5] ^ var4_int) & 255];
           }
           if (param1 >= -106) {
-            field_v = (ll) null;
+            field_v = (AccountValidationError) null;
           }
           var4_int = ~var4_int;
           stackIn_7_0 = var4_int;
@@ -101,6 +101,6 @@ final class hb extends lj {
     }
 
     static {
-        field_v = new ll();
+        field_v = new AccountValidationError();
     }
 }

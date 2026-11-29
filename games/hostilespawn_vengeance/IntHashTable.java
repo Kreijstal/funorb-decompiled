@@ -93,7 +93,7 @@ final class IntHashTable {
                 TextLineMetrics.a(var6_intLifetime1, s.field_e, 80, AwtRasterBuffer.field_g, AlphaWidgetContainer.field_J, ByteArrayPoolSupport.field_a);
               }
             }
-            ve.a((byte) -125, var5);
+            ve.prepareLeaderboardRankingRows((byte) -125, var5);
             var6 = new String[2][var5];
             var18 = new int[2][var5 * 4];
             var8 = SingleChildWidgetContainer.field_z;

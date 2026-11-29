@@ -5,7 +5,7 @@ final class BridgeMissionScript extends MissionScript {
     static RgbSprite field_j;
     private GridPoint[] field_h;
     private GridPoint field_k;
-    private v field_d;
+    private MissionTextPrompt field_d;
     static int[][] field_o;
     private oj[] field_e;
     private GridPoint field_l;
@@ -13,7 +13,7 @@ final class BridgeMissionScript extends MissionScript {
     private GridPoint field_f;
     private boolean field_g;
     static ja field_i;
-    private v field_p;
+    private MissionTextPrompt field_p;
     static IndexedSprite[] field_n;
 
     final String getMissionBriefingText(boolean param0) {
@@ -133,15 +133,15 @@ final class BridgeMissionScript extends MissionScript {
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
-        v[] var7 = null;
-        v var8 = null;
-        v[] var9 = null;
-        v var10 = null;
+        MissionTextPrompt[] var7 = null;
+        MissionTextPrompt var8 = null;
+        MissionTextPrompt[] var9 = null;
+        MissionTextPrompt var10 = null;
         GridPoint var11 = null;
         GridPoint var12 = null;
         GridPoint var13 = null;
-        v var10Lifetime1;
-        v var10Lifetime2;
+        MissionTextPrompt var10Lifetime1;
+        MissionTextPrompt var10Lifetime2;
         int var1_intLifetime1;
         int var2Lifetime1;
         int var3Lifetime1;
@@ -161,7 +161,7 @@ final class BridgeMissionScript extends MissionScript {
               var8 = var7[var2];
               var10 = var8;
               var10Lifetime2 = var8;
-              var8.e(-116);
+              var8.drawActivePromptOrMarkOffscreen(-116);
             }
           }
           if (rl.field_c == 0 &&
@@ -171,7 +171,7 @@ final class BridgeMissionScript extends MissionScript {
               var9 = vg.field_e;
               for (var2Lifetime1 = 0; var9.length > var2Lifetime1; var2Lifetime1++) {
                 var10Lifetime1 = var9[var2Lifetime1];
-                var10Lifetime1.a(32669);
+                var10Lifetime1.drawIfCurrentPrompt(32669);
               }
             }
             if (ModalDialog.field_L == 0 &&
@@ -180,7 +180,7 @@ final class BridgeMissionScript extends MissionScript {
               ModalDialog.field_L = 1;
               var11 = new GridPoint(42, 52);
               TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new oj(var11, 6, rl.field_c);
-              ln.field_a.field_c[var11.getClampedTileIndex(-4)] = 3;
+              AccountSessionSnapshot.field_a.field_c[var11.getClampedTileIndex(-4)] = 3;
               ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
             }
             if (ModalDialog.field_L == 0 &&
@@ -189,7 +189,7 @@ final class BridgeMissionScript extends MissionScript {
               ModalDialog.field_L = 2;
               var12 = new GridPoint(42, 52);
               TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new oj(var12, 6, rl.field_c);
-              ln.field_a.field_c[var12.getClampedTileIndex(-4)] = 3;
+              AccountSessionSnapshot.field_a.field_c[var12.getClampedTileIndex(-4)] = 3;
               ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
             }
             if (ModalDialog.field_L == 0) {
@@ -366,7 +366,7 @@ final class BridgeMissionScript extends MissionScript {
             if (ModalDialog.field_L == 1 ||
               ModalDialog.field_L == 2) {
               var13 = new GridPoint(42, 52);
-              if (ln.field_a.field_c[var13.getClampedTileIndex(-4)] != 3) {
+              if (AccountSessionSnapshot.field_a.field_c[var13.getClampedTileIndex(-4)] != 3) {
                 ModalDialog.field_L = 3;
               }
             }
@@ -454,18 +454,18 @@ final class BridgeMissionScript extends MissionScript {
             bm.field_c == 0) {
             if (!tg.field_a &&
               TextHotspotBounds.field_m[0].field_j.field_e < 35) {
-              vg.field_e[0].a((byte) -74);
+              vg.field_e[0].drawIfVisible((byte) -74);
             }
             if (tg.field_a &&
               ClientLookupTables.field_d != WeightedObjectCache.field_i) {
-              vg.field_e[1].a((byte) -50);
+              vg.field_e[1].drawIfVisible((byte) -50);
             }
           } else {
             if (rl.field_c == 3 &&
               bm.field_c == 0 &&
               ng.field_u < 1500) {
               vg.field_e[0].field_a = 1;
-              vg.field_e[0].a((byte) -71);
+              vg.field_e[0].drawIfVisible((byte) -71);
             }
           }
           if (q.field_g != null) {
@@ -491,7 +491,7 @@ final class BridgeMissionScript extends MissionScript {
         int var3 = 0;
         int var4 = HostileSpawn.field_I ? 1 : 0;
         if (param0 != 0) {
-          this.field_d = (v) null;
+          this.field_d = (MissionTextPrompt) null;
         }
         int var2 = 1;
         for (var3 = 1; 8 > var3; var3++) {
@@ -508,11 +508,11 @@ final class BridgeMissionScript extends MissionScript {
     final void drawMissionPrompts(byte param0) {
         int var2 = -99 / ((-48 - param0) / 38);
         if (this.field_d.field_l > 0 &&
-          !this.field_d.a((byte) -87)) {
+          !this.field_d.drawIfVisible((byte) -87)) {
           this.field_d.field_l = -1;
         }
         if (this.field_p.field_l > 0 &&
-          !this.field_p.a((byte) -65)) {
+          !this.field_p.drawIfVisible((byte) -65)) {
           this.field_p.field_l = -1;
         }
     }
@@ -539,7 +539,7 @@ final class BridgeMissionScript extends MissionScript {
         int var3Lifetime1;
         int var4Lifetime1;
         var5 = HostileSpawn.field_I ? 1 : 0;
-        var8 = ln.field_a.field_v;
+        var8 = AccountSessionSnapshot.field_a.field_v;
         var7 = var8;
         var6 = var7;
         var2 = var6;
@@ -549,9 +549,9 @@ final class BridgeMissionScript extends MissionScript {
         for (var3 = 0; this.field_h.length > var3; var3++) {
           this.field_h[var3] = new GridPoint(var6[10 + 2 * var3], var6[1 + (10 + 2 * var3)]);
         }
-        this.field_d = new v(StandardContentDialog.field_kb, 0, 24 * this.field_m.field_g - 168, 200);
+        this.field_d = new MissionTextPrompt(StandardContentDialog.field_kb, 0, 24 * this.field_m.field_g - 168, 200);
         this.field_d.field_l = 0;
-        this.field_p = new v(PacketBuffer.field_o, 0, 0, 200);
+        this.field_p = new MissionTextPrompt(PacketBuffer.field_o, 0, 0, 200);
         this.field_p.field_l = 0;
         var3Lifetime1 = param0;
         for (var4 = 0; ProxySocketFactory.field_j > var4; var4++) {
@@ -563,7 +563,7 @@ final class BridgeMissionScript extends MissionScript {
           }
         }
         this.field_k = new GridPoint();
-        for (var4Lifetime1 = 0; var4Lifetime1 < ll.field_a; var4Lifetime1++) {
+        for (var4Lifetime1 = 0; var4Lifetime1 < AccountValidationError.field_a; var4Lifetime1++) {
           if (wh.field_b[var4Lifetime1].field_i == 0 &&
             wh.field_b[var4Lifetime1].field_h == 4) {
             this.field_k.copyCoordinatesFrom((byte) 46, wh.field_b[var4Lifetime1].field_j);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tk {
+final class StartupAudioAndSamplePlayback {
     static vh field_c;
     static ResourceArchive field_a;
     static String field_b;
@@ -9,7 +9,7 @@ final class tk {
     static int field_d;
     static String field_f;
 
-    final static void a(boolean param0, ResourceArchive param1) {
+    final static void preloadStartupLogoAudio(boolean param0, ResourceArchive param1) {
         VorbisSample var2 = null;
         try {
           VorbisSample.decodeSetup(param1.getFileByName("", "headers.packvorbis", 0));
@@ -59,7 +59,7 @@ final class tk {
         }
     }
 
-    final static void a(int param0, PcmSample[] param1, int param2, boolean param3) {
+    final static void playSoundEffect(int param0, PcmSample[] param1, int param2, boolean param3) {
         try {
           if (!param3) {
             field_d = 29;

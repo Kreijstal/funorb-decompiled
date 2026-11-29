@@ -11,7 +11,7 @@ final class wk {
     static RgbSprite field_a;
     static String field_e;
 
-    final static ln a(boolean param0, boolean param1) {
+    final static AccountSessionSnapshot a(boolean param0, boolean param1) {
         boolean stackIn_3_0 = false;
         int stackIn_11_0 = 0;
         int[] stackIn_24_0 = null;
@@ -32,7 +32,7 @@ final class wk {
         ja.field_c = var8.readUnsignedByte(32270);
         TextLineMetrics.field_c = var8.readLong(10818);
         if (!param0) {
-          return (ln) null;
+          return (AccountSessionSnapshot) null;
         }
         if (lb.field_b != 2) {
           qa.field_e = 0;
@@ -61,7 +61,7 @@ final class wk {
         if (!param1) {
           DirectByteStorage.field_f = PlanetsideMissionScript.readHuffmanCompressedText(80, 122, var8);
           BufferedRandomAccessFile.field_b = null;
-          return new ln(param1);
+          return new AccountSessionSnapshot(param1);
         }
         var5 = var8.readUnsignedShort(8);
         try {
@@ -76,12 +76,12 @@ final class wk {
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
-          ic.a((byte) -115, "CC1", (Throwable) ((Object) var6));
+          PendingHighscoreLookup.a((byte) -115, "CC1", (Throwable) ((Object) var6));
           DirectByteStorage.field_f = null;
           BufferedRandomAccessFile.field_b = null;
-          return new ln(param1);
+          return new AccountSessionSnapshot(param1);
         }
-        return new ln(param1);
+        return new AccountSessionSnapshot(param1);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -100,8 +100,8 @@ final class wk {
         field_a = null;
     }
 
-    final static ri a(int param0, int param1) {
-        ri var2 = new ri();
+    final static PendingIntegerArrayRequest a(int param0, int param1) {
+        PendingIntegerArrayRequest var2 = new PendingIntegerArrayRequest();
         DelayedPacket.field_h.addLast(var2, 88);
         if (param1 == -2178) {
           AccountCreationResultPanel.d(param1 ^ 11338, param0);

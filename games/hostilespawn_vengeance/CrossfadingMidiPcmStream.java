@@ -98,8 +98,8 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           if (ha.field_t == param0) {
             return;
           }
-          var2_int = ln.field_a.field_d;
-          var3 = ln.field_a.field_a;
+          var2_int = AccountSessionSnapshot.field_a.field_d;
+          var3 = AccountSessionSnapshot.field_a.field_a;
           if (param1 != 1) {
             field_v = (ReverbPcmStream) null;
           }
@@ -216,7 +216,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
             if (var6 != 12) {
               return;
             }
-            for (var4Lifetime6 = 0; var4Lifetime6 < ll.field_a; var4Lifetime6++) {
+            for (var4Lifetime6 = 0; var4Lifetime6 < AccountValidationError.field_a; var4Lifetime6++) {
               if (wh.field_b[var4Lifetime6].field_i == 2 &&
                 11 == wh.field_b[var4Lifetime6].field_h) {
                 LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, wh.field_b[var4Lifetime6].field_j);
@@ -233,7 +233,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           while (var2_int > var5.field_e) {
             var5.field_g = 0;
             while (var3 > var5.field_g) {
-              var6Lifetime1 = ln.field_a.field_y[var5.getClampedTileIndex(-4)];
+              var6Lifetime1 = AccountSessionSnapshot.field_a.field_y[var5.getClampedTileIndex(-4)];
               if (148 == var6Lifetime1) {
                 LabeledWidgetContainer.field_E.setCoordinates(-1 + var5.field_e, 8360, -1 + var5.field_g);
               }

@@ -206,7 +206,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             ArchiveSourceManager.field_o = ArchiveSourceManager.field_o + 1;
             EditableTextField.field_L = AccountRegistrationPanel.field_I;
             j.field_c = lc.field_d;
-            CachedArchiveSource.field_m = cm.field_b;
+            CachedArchiveSource.field_m = ScoreLookupAndRoutefindingState.field_b;
             SectorCacheStore.field_d = IntHashTable.field_e;
             IntHashTable.field_e = param0;
             pf.field_o = dc.field_d;
@@ -314,9 +314,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               bb.field_d = 0;
               HostileSpawn.field_B = BufferedRandomAccessFile.c(-1);
               dupTemp$0 = new PlatformTaskDispatcher(param2, param5, param4, true);
-              gf.field_b = dupTemp$0;
+              GamePacketDiagnostics.field_b = dupTemp$0;
               lj.field_t = dupTemp$0;
-              var8 = gf.field_b.requestThreadStart(1, (Runnable) (this), -99);
+              var8 = GamePacketDiagnostics.field_b.requestThreadStart(1, (Runnable) (this), -99);
               if (param3 <= 119) {
                 field_d = (int[]) null;
               }
@@ -332,7 +332,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var8_ref = decompiledCaughtException;
-              ic.a((byte) -118, (String) null, var8_ref);
+              PendingHighscoreLookup.a((byte) -118, (String) null, var8_ref);
               this.showErrorPage(3904, "crash");
             }
             return;
@@ -425,9 +425,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               exception = (Exception) (Object) decompiledCaughtException;
             }
           }
-          if (gf.field_b != null) {
+          if (GamePacketDiagnostics.field_b != null) {
             try {
-              gf.field_b.shutdown((byte) 114);
+              GamePacketDiagnostics.field_b.shutdown((byte) 114);
             } catch (java.lang.Exception decompiledCaughtParameter2) {
               decompiledCaughtException = decompiledCaughtParameter2;
               exception = (Exception) (Object) decompiledCaughtException;
@@ -530,7 +530,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException var21 = null;
         try {
           DefaultTextWidgetRenderer.a(126, param0, param12, param2);
-          ub.a(param9, param17, param10, param13, (byte) -127);
+          AccountConnectionPhase.setOverlayRowGeometry(param9, param17, param10, param13, (byte) -127);
           ArchiveIndex.a(param14, param19, -1);
           re.a(param15 - 3996, param6, param7, param1, param11, param3);
           MouseWheelInput.a(param20, 126, param5, param16);
@@ -801,7 +801,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   do {
                     if (!(var3 < ve.field_a)) {
                       this.renderAppletFrame(-114);
-                      eb.postAwtWakeupEvent(gf.field_b, 1001, field_h);
+                      eb.postAwtWakeupEvent(GamePacketDiagnostics.field_b, 1001, field_h);
                       break;
                     }
                     this.processClientTick(true);
@@ -812,7 +812,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var1 = decompiledCaughtException;
-              ic.a((byte) -125, (String) null, (Throwable) (var1));
+              PendingHighscoreLookup.a((byte) -125, (String) null, (Throwable) (var1));
               this.showErrorPage(3904, "crash");
             }
             this.shutdownApplet(0, true);

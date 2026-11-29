@@ -18,7 +18,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
 
     final void drawWidget(int param0, int param1, byte param2, int param3) {
         if (null != this.field_I) {
-          jd.field_s.drawParagraph(this.field_I, 20 + param1 + this.field_v, 15 + (this.field_m + param0), -40 + this.field_s, this.field_x, 16777215, -1, 1, 0, jd.field_s.field_y);
+          PendingScoreSubmission.field_s.drawParagraph(this.field_I, 20 + param1 + this.field_v, 15 + (this.field_m + param0), -40 + this.field_s, this.field_x, 16777215, -1, 1, 0, PendingScoreSubmission.field_s.field_y);
         }
         if (param2 <= 42) {
           LoginPanel.j(21);
@@ -69,7 +69,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   if (!this.field_J) {
                     GameCanvas.a((byte) -1);
                   } else {
-                    mn.a((byte) -126);
+                    AudioChannelLevels.showGuestPlayConfirmation((byte) -126);
                   }
                 }
               }
@@ -149,7 +149,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         RuntimeException var1_ref = null;
         var4 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var5 = mn.field_a;
+          var5 = AudioChannelLevels.field_a;
           var1 = var5;
           var2 = 0;
           var3 = var5.length;
@@ -368,7 +368,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           if (!this.field_G) {
             if (this.field_J) {
-              this.field_R.field_i = hk.field_l;
+              this.field_R.field_i = SavedRasterState.field_l;
               this.field_R.field_h = (WidgetRenderer) ((Object) new ti());
             } else {
               this.field_R.field_h = (WidgetRenderer) ((Object) new ti());
@@ -377,13 +377,13 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_R.field_i = qg.field_s;
           }
           this.field_m = 15;
-          var7 = jd.field_s;
+          var7 = PendingScoreSubmission.field_s;
           if (this.field_I != null) {
             this.field_m = this.field_m + (var7.textHeight(this.field_I, -40 + this.field_s, var7.field_y) + 5);
           }
           var8 = KeyboardInput.field_b;
           var9 = qj.readRememberedLoginMethod(BufferedRandomAccessFile.c(-1), (byte) -116);
-          if (ub.field_b != var9) {
+          if (AccountConnectionPhase.field_b != var9) {
             if (var9 == wh.field_c) {
               var8 = ProgressMessageDialog.field_nb;
             }

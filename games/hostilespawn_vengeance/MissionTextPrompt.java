@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class v {
+final class MissionTextPrompt {
     BitmapFont field_i;
     private int field_b;
     static int field_g;
@@ -20,11 +20,11 @@ final class v {
         field_j = null;
         if (param0 != 2) {
           String var2 = (String) null;
-          v.replaceCharacter(-74, 'ￋ', (String) null, (String) null);
+          MissionTextPrompt.replaceCharacter(-74, 'ￋ', (String) null, (String) null);
         }
     }
 
-    v(String param0, int param1, int param2, int param3, int param4) {
+    MissionTextPrompt(String param0, int param1, int param2, int param3, int param4) {
         this(param0, param1, param2, param3);
         try {
           this.field_f = param4;
@@ -33,16 +33,16 @@ final class v {
         }
     }
 
-    private final boolean d(int param0) {
+    private final boolean matchesCurrentPromptIndex(int param0) {
         int var2 = -48 / ((79 - param0) / 42);
         return this.field_f == ModalDialog.field_L ? true : false;
     }
 
-    v(String param0, int param1, int param2) {
+    MissionTextPrompt(String param0, int param1, int param2) {
         this(param0, param1, param2, 200);
     }
 
-    final static void a(int param0, java.awt.Canvas param1) {
+    final static void attachCanvasInputListeners(int param0, java.awt.Canvas param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         RuntimeException stackIn_5_0 = null;
@@ -72,23 +72,23 @@ final class v {
         }
     }
 
-    final boolean a(int param0) {
+    final boolean drawIfCurrentPrompt(int param0) {
         if (param0 != 32669) {
           field_g = 7;
-          if (this.d(123)) {
-            this.a((byte) -69);
+          if (this.matchesCurrentPromptIndex(123)) {
+            this.drawIfVisible((byte) -69);
             return true;
           }
           return false;
         }
-        if (this.d(123)) {
-          this.a((byte) -69);
+        if (this.matchesCurrentPromptIndex(123)) {
+          this.drawIfVisible((byte) -69);
           return true;
         }
         return false;
     }
 
-    private final void c(int param0) {
+    private final void measureTextHeight(int param0) {
         if (param0 != 16) {
           return;
         }
@@ -96,7 +96,7 @@ final class v {
         this.field_h = var2;
     }
 
-    v(String param0, int param1, int param2, int param3, int param4, boolean param5) {
+    MissionTextPrompt(String param0, int param1, int param2, int param3, int param4, boolean param5) {
         this(param0, param1, param2, param3);
         try {
           this.field_e = param5 ? true : false;
@@ -180,20 +180,20 @@ final class v {
         }
     }
 
-    final void e(int param0) {
+    final void drawActivePromptOrMarkOffscreen(int param0) {
         if (param0 >= -104) {
           return;
         }
         if (this.field_a != 1) {
           return;
         }
-        if (this.a((byte) -61)) {
+        if (this.drawIfVisible((byte) -61)) {
           return;
         }
         this.field_a = 2;
     }
 
-    v(String param0, int param1, int param2, int param3, boolean param4) {
+    MissionTextPrompt(String param0, int param1, int param2, int param3, boolean param4) {
         this(param0, param1, param2, param3);
         try {
           this.field_e = param4 ? true : false;
@@ -202,11 +202,11 @@ final class v {
         }
     }
 
-    final boolean a(byte param0) {
+    final boolean drawIfVisible(byte param0) {
         int var2 = -uj.field_p.field_e + this.field_l;
         int var3 = this.field_d - uj.field_p.field_g;
         if (param0 > -48) {
-          this.a(65);
+          this.drawIfCurrentPrompt(65);
         }
         int var4 = this.field_m;
         int var5 = this.field_h;
@@ -214,7 +214,7 @@ final class v {
         if (0 > var2 + (var4 + 8)) {
           var6 = 0;
           if (var6 != 0) {
-            ni.a(-87, 16 + var4, 256, -8 + var3, var5 + 16, -8 + var2);
+            ni.drawShadedPromptFrame(-87, 16 + var4, 256, -8 + var3, var5 + 16, -8 + var2);
             this.field_i.drawParagraph(this.field_k, var2, -6 + var3, var4, var5, this.field_c, -1, 0, 1, this.field_b);
           }
           if (!this.field_e) {
@@ -226,7 +226,7 @@ final class v {
         if (640 < var2 - 8) {
           var6 = 0;
           if (var6 != 0) {
-            ni.a(-87, 16 + var4, 256, -8 + var3, var5 + 16, -8 + var2);
+            ni.drawShadedPromptFrame(-87, 16 + var4, 256, -8 + var3, var5 + 16, -8 + var2);
             this.field_i.drawParagraph(this.field_k, var2, -6 + var3, var4, var5, this.field_c, -1, 0, 1, this.field_b);
           }
           if (!this.field_e) {
@@ -238,7 +238,7 @@ final class v {
         if (8 + (var5 + var3) < 0) {
           var6 = 0;
           if (var6 != 0) {
-            ni.a(-87, 16 + var4, 256, -8 + var3, var5 + 16, -8 + var2);
+            ni.drawShadedPromptFrame(-87, 16 + var4, 256, -8 + var3, var5 + 16, -8 + var2);
             this.field_i.drawParagraph(this.field_k, var2, -6 + var3, var4, var5, this.field_c, -1, 0, 1, this.field_b);
           }
           if (!this.field_e) {
@@ -250,7 +250,7 @@ final class v {
         if (-8 + var3 > 480) {
           var6 = 0;
           if (var6 != 0) {
-            ni.a(-87, 16 + var4, 256, -8 + var3, var5 + 16, -8 + var2);
+            ni.drawShadedPromptFrame(-87, 16 + var4, 256, -8 + var3, var5 + 16, -8 + var2);
             this.field_i.drawParagraph(this.field_k, var2, -6 + var3, var4, var5, this.field_c, -1, 0, 1, this.field_b);
           }
           if (!this.field_e) {
@@ -260,7 +260,7 @@ final class v {
           return var6 != 0;
         }
         if (var6 != 0) {
-          ni.a(-87, 16 + var4, 256, -8 + var3, var5 + 16, -8 + var2);
+          ni.drawShadedPromptFrame(-87, 16 + var4, 256, -8 + var3, var5 + 16, -8 + var2);
           this.field_i.drawParagraph(this.field_k, var2, -6 + var3, var4, var5, this.field_c, -1, 0, 1, this.field_b);
         }
         if (!this.field_e) {
@@ -270,7 +270,7 @@ final class v {
         return var6 != 0;
     }
 
-    v(String param0, int param1, int param2, int param3) {
+    MissionTextPrompt(String param0, int param1, int param2, int param3) {
         RuntimeException var5 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -290,7 +290,7 @@ final class v {
             return;
           }
           this.field_k = this.field_k.toUpperCase();
-          this.c(16);
+          this.measureTextHeight(16);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

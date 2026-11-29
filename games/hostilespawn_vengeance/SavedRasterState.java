@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hk extends IntrusiveNode {
+final class SavedRasterState extends IntrusiveNode {
     static String field_k;
     static RgbSprite field_h;
     static boolean field_q;
@@ -14,12 +14,12 @@ final class hk extends IntrusiveNode {
     int field_j;
     int field_m;
 
-    final void a(int param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final void captureRasterState(int param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         try {
           this.field_n = param2;
           this.field_p = param7;
           if (param3 != -12131) {
-            hk.clearStaticReferences(39);
+            SavedRasterState.clearStaticReferences(39);
           }
           this.field_o = param4;
           this.field_r = param5;
@@ -31,7 +31,7 @@ final class hk extends IntrusiveNode {
         }
     }
 
-    hk() {
+    SavedRasterState() {
     }
 
     public static void clearStaticReferences(int param0) {
@@ -41,7 +41,7 @@ final class hk extends IntrusiveNode {
           field_h = null;
           return;
         }
-        hk.clearStaticReferences(76);
+        SavedRasterState.clearStaticReferences(76);
         field_l = null;
         field_k = null;
         field_h = null;

@@ -2,15 +2,15 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class sa {
-    static ub field_c;
+    static AccountConnectionPhase field_c;
     static String field_b;
     static String field_d;
     static DefaultTextWidgetRenderer field_a;
     static String field_e;
 
-    final static void a(int param0) {
-        ProxySocketFactory.field_h[0] = cm.queueScoreLookup(128, 5, 0, 1);
-        ProxySocketFactory.field_h[1] = cm.queueScoreLookup(128, 5, 1, 1);
+    final static void requestInitialMissionScores(int param0) {
+        ProxySocketFactory.field_h[0] = ScoreLookupAndRoutefindingState.queueScoreLookup(128, 5, 0, 1);
+        ProxySocketFactory.field_h[1] = ScoreLookupAndRoutefindingState.queueScoreLookup(128, 5, 1, 1);
         LabeledWidgetContainer.field_L = RichTextWidget.a(6, param0);
     }
 
@@ -25,33 +25,33 @@ final class sa {
         field_b = null;
     }
 
-    final static int a(byte param0, int param1) {
+    final static int getTileLightLevel(byte param0, int param1) {
         int stackIn_21_0 = 0;
         int stackIn_37_0 = 0;
         Throwable decompiledCaughtException = null;
         int var2_int = 0;
         Exception var2 = null;
         try {
-          var2_int = ln.field_a.field_u[param1];
-          if (ln.field_a.field_r[param1] &&
+          var2_int = AccountSessionSnapshot.field_a.field_u[param1];
+          if (AccountSessionSnapshot.field_a.field_r[param1] &&
             LockdownMissionScript.field_d &&
-            ln.field_a.field_c[param1] == 2) {
+            AccountSessionSnapshot.field_a.field_c[param1] == 2) {
             var2_int = 0;
           }
-          if (ln.field_a.field_i[param1] < var2_int &&
+          if (AccountSessionSnapshot.field_a.field_i[param1] < var2_int &&
             r.field_a > 0) {
-            var2_int = ln.field_a.field_i[param1];
+            var2_int = AccountSessionSnapshot.field_a.field_i[param1];
           }
           if (25 < var2_int) {
             var2_int = 25;
           }
-          if (ln.field_a.field_f[param1] == 0) {
+          if (AccountSessionSnapshot.field_a.field_f[param1] == 0) {
             var2_int = 0;
           } else {
             if (bm.field_c == 0 &&
               rl.field_c == 2 &&
-              ha.field_t != 14 && (!(ln.field_a.field_y[param1] < 480) ||
-              ln.field_a.field_o[param1] >> 8 == 4)) {
+              ha.field_t != 14 && (!(AccountSessionSnapshot.field_a.field_y[param1] < 480) ||
+              AccountSessionSnapshot.field_a.field_o[param1] >> 8 == 4)) {
               var2_int = 0;
             }
           }
@@ -59,8 +59,8 @@ final class sa {
             stackIn_21_0 = 34;
             return stackIn_21_0;
           }
-          if (ln.field_a.field_o[param1] > 0 &&
-            0 == DisplayMode.field_b[ln.field_a.field_o[param1]].field_a) {
+          if (AccountSessionSnapshot.field_a.field_o[param1] > 0 &&
+            0 == DisplayMode.field_b[AccountSessionSnapshot.field_a.field_o[param1]].field_a) {
             var2_int = 25;
           }
           if ((RichTextWidget.field_I & 2) == 0) {
@@ -69,9 +69,9 @@ final class sa {
             }
             return var2_int;
           }
-          if (ln.field_a.field_o[param1] != -1 &&
-            (ln.field_a.field_o[param1] & 255) != 0 &&
-            0 < DisplayMode.field_b[ln.field_a.field_o[param1]].field_a) {
+          if (AccountSessionSnapshot.field_a.field_o[param1] != -1 &&
+            (AccountSessionSnapshot.field_a.field_o[param1] & 255) != 0 &&
+            0 < DisplayMode.field_b[AccountSessionSnapshot.field_a.field_o[param1]].field_a) {
             var2_int = 25;
           }
           if (0 > var2_int) {
@@ -88,7 +88,7 @@ final class sa {
 
     static {
         field_b = "So many eggs. I should be careful.";
-        field_c = new ub();
+        field_c = new AccountConnectionPhase();
         field_d = "Main Menu";
         field_e = "This rocket launcher should help clear the way.";
     }

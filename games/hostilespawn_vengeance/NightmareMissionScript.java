@@ -2,33 +2,33 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class NightmareMissionScript extends MissionScript {
-    private v field_k;
+    private MissionTextPrompt field_k;
     private GridPoint[] field_r;
-    private v field_i;
-    private v field_v;
-    private v field_H;
+    private MissionTextPrompt field_i;
+    private MissionTextPrompt field_v;
+    private MissionTextPrompt field_H;
     private GridPoint field_l;
-    private v field_t;
+    private MissionTextPrompt field_t;
     private GridPoint field_h;
     private GridPoint field_g;
     private GridPoint field_o;
-    private v field_d;
+    private MissionTextPrompt field_d;
     private GridPoint field_A;
-    private v field_D;
-    private v field_q;
-    private v field_y;
+    private MissionTextPrompt field_D;
+    private MissionTextPrompt field_q;
+    private MissionTextPrompt field_y;
     private oj field_x;
     private GridPoint field_u;
     private GridPoint field_z;
-    private v field_p;
+    private MissionTextPrompt field_p;
     private int field_f;
-    private v field_w;
+    private MissionTextPrompt field_w;
     private GridPoint field_j;
     static PacketBuffer field_s;
     static RgbSprite field_C;
     private GridPoint field_G;
     static boolean field_n;
-    private v field_m;
+    private MissionTextPrompt field_m;
     private GridPoint field_F;
     static int[] field_e;
     static String field_E;
@@ -208,7 +208,7 @@ final class NightmareMissionScript extends MissionScript {
         int var3Lifetime1;
         var4 = HostileSpawn.field_I ? 1 : 0;
         this.field_f = 3;
-        var8 = ln.field_a.field_v;
+        var8 = AccountSessionSnapshot.field_a.field_v;
         var7 = var8;
         var5 = var7;
         var2 = var5;
@@ -223,21 +223,21 @@ final class NightmareMissionScript extends MissionScript {
         this.field_u = new GridPoint(var8[24], var8[25]);
         this.field_r[0] = new GridPoint(var8[28], var8[29]);
         this.field_r[1] = new GridPoint(var8[30], var8[31]);
-        this.field_D = new v(BufferedSocket.field_p, 48 + 24 * this.field_l.field_e, -20 + 24 * (this.field_l.field_g - 3));
-        this.field_H = new v(sa.field_e, 24 * var8[6], -30 + (-96 + var8[7] * 24), 150);
-        this.field_q = new v(sa.field_b, 0, 48 + 24 * this.field_F.field_g);
+        this.field_D = new MissionTextPrompt(BufferedSocket.field_p, 48 + 24 * this.field_l.field_e, -20 + 24 * (this.field_l.field_g - 3));
+        this.field_H = new MissionTextPrompt(sa.field_e, 24 * var8[6], -30 + (-96 + var8[7] * 24), 150);
+        this.field_q = new MissionTextPrompt(sa.field_b, 0, 48 + 24 * this.field_F.field_g);
         this.field_q.field_l = -this.field_q.field_m + (this.field_F.field_e - 3) * 24;
-        this.field_v = new v(u.field_b, 24 * this.field_j.field_e - 24, 48 + this.field_j.field_g * 24);
-        this.field_m = new v(DebouncedFieldValidator.field_h, this.field_z.field_e * 24, -96 + this.field_z.field_g * 24 - 30);
-        this.field_t = new v(DualLinkDeque.field_f, 0, this.field_u.field_g * 24);
+        this.field_v = new MissionTextPrompt(u.field_b, 24 * this.field_j.field_e - 24, 48 + this.field_j.field_g * 24);
+        this.field_m = new MissionTextPrompt(DebouncedFieldValidator.field_h, this.field_z.field_e * 24, -96 + this.field_z.field_g * 24 - 30);
+        this.field_t = new MissionTextPrompt(DualLinkDeque.field_f, 0, this.field_u.field_g * 24);
         this.field_t.field_l = 48 + 24 * this.field_u.field_e;
-        this.field_p = new v(m.field_p, 0, this.field_u.field_g * 24);
+        this.field_p = new MissionTextPrompt(m.field_p, 0, this.field_u.field_g * 24);
         this.field_p.field_l = (2 + this.field_u.field_e) * 24;
-        this.field_w = new v(m.field_j, this.field_g.field_e * 24, 24 * this.field_g.field_g - 102);
-        this.field_k = new v(bi.field_e, 0, 0);
-        this.field_i = new v(eg.field_p, 0, 24 * (this.field_G.field_g + 2));
+        this.field_w = new MissionTextPrompt(m.field_j, this.field_g.field_e * 24, 24 * this.field_g.field_g - 102);
+        this.field_k = new MissionTextPrompt(bi.field_e, 0, 0);
+        this.field_i = new MissionTextPrompt(eg.field_p, 0, 24 * (this.field_G.field_g + 2));
         this.field_i.field_l = 24 * (this.field_G.field_e + 2);
-        this.field_y = new v(qa.field_a, 0, (this.field_h.field_g + 2) * 24);
+        this.field_y = new MissionTextPrompt(qa.field_a, 0, (this.field_h.field_g + 2) * 24);
         this.field_y.field_l = 48 + 24 * this.field_h.field_e;
         if (VolumeRampingMidiPcmStream.field_Q[5]) {
           this.field_D.field_a = 2;
@@ -245,7 +245,7 @@ final class NightmareMissionScript extends MissionScript {
         }
         this.field_A = new GridPoint();
         var3 = 0;
-        while (ll.field_a > var3) {
+        while (AccountValidationError.field_a > var3) {
           if (wh.field_b[var3] != null &&
             wh.field_b[var3].field_i == 0 &&
             wh.field_b[var3].field_h == 4) {
@@ -269,7 +269,7 @@ final class NightmareMissionScript extends MissionScript {
           }
           break;
         }
-        this.field_d = new v(MembershipExpansionPanel.field_k, 0, 0);
+        this.field_d = new MissionTextPrompt(MembershipExpansionPanel.field_k, 0, 0);
         CrossfadingMidiPcmStream.a(param0, param0 ^ 1);
         LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_o);
         return;
@@ -280,26 +280,26 @@ final class NightmareMissionScript extends MissionScript {
         GridPoint var4;
         var3 = -77 % ((param0 + 48) / 38);
         var4 = TextHotspotBounds.field_m[0].field_j;
-        this.field_D.e(-115);
-        this.field_H.e(-114);
+        this.field_D.drawActivePromptOrMarkOffscreen(-115);
+        this.field_H.drawActivePromptOrMarkOffscreen(-114);
         if (this.field_H.field_a == 1 &&
           this.field_H.field_d + this.field_H.field_h >= 24 * var4.field_g) {
           this.field_H.field_a = 2;
         }
-        this.field_q.e(-126);
+        this.field_q.drawActivePromptOrMarkOffscreen(-126);
         if (this.field_q.field_a == 1 &&
           this.field_q.field_l + this.field_q.field_m > 24 * var4.field_e) {
           this.field_q.field_a = 2;
         }
-        this.field_v.e(-119);
-        this.field_i.e(-114);
-        this.field_y.e(-111);
-        this.field_m.e(-127);
-        this.field_t.e(-128);
-        this.field_p.e(-107);
-        this.field_w.e(-106);
-        this.field_k.e(-120);
-        this.field_d.e(-125);
+        this.field_v.drawActivePromptOrMarkOffscreen(-119);
+        this.field_i.drawActivePromptOrMarkOffscreen(-114);
+        this.field_y.drawActivePromptOrMarkOffscreen(-111);
+        this.field_m.drawActivePromptOrMarkOffscreen(-127);
+        this.field_t.drawActivePromptOrMarkOffscreen(-128);
+        this.field_p.drawActivePromptOrMarkOffscreen(-107);
+        this.field_w.drawActivePromptOrMarkOffscreen(-106);
+        this.field_k.drawActivePromptOrMarkOffscreen(-120);
+        this.field_d.drawActivePromptOrMarkOffscreen(-125);
     }
 
     public static void clearStaticReferences(byte param0) {

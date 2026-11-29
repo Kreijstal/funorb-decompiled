@@ -147,7 +147,7 @@ final class GridPoint {
               return;
             }
             if (var2 != 4) {
-              ic.a((byte) -122, "F1: " + gf.a((byte) -123), (Throwable) null);
+              PendingHighscoreLookup.a((byte) -122, "F1: " + GamePacketDiagnostics.formatGamePacketDiagnostics((byte) -123), (Throwable) null);
               le.c((byte) 51);
               return;
             }
@@ -288,12 +288,12 @@ final class GridPoint {
           }
           if (this.field_e != this.field_b ||
             this.field_g != this.field_f) {
-            this.field_a = this.field_e + ln.field_a.field_d * this.field_g;
+            this.field_a = this.field_e + AccountSessionSnapshot.field_a.field_d * this.field_g;
             if (this.field_a < 0) {
               this.field_a = 0;
             }
-            if (this.field_a >= ln.field_a.field_n) {
-              this.field_a = ln.field_a.field_n - 1;
+            if (this.field_a >= AccountSessionSnapshot.field_a.field_n) {
+              this.field_a = AccountSessionSnapshot.field_a.field_n - 1;
             }
             this.field_b = this.field_e;
             this.field_f = this.field_g;

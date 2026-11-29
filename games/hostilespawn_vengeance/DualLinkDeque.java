@@ -71,7 +71,7 @@ final class DualLinkDeque implements Iterable {
             var9_int++;
             if (2 != param1[param2.field_j.getClampedTileIndex(-4)]) {
               param2.field_l.a(5, (byte) 94, param2.field_c);
-              ln.field_a.field_u[param2.field_j.getClampedTileIndex(-4)] = 48;
+              AccountSessionSnapshot.field_a.field_u[param2.field_j.getClampedTileIndex(-4)] = 48;
               param2.a(8573);
               var11 = (double)param2.field_j.field_e + param2.field_l.field_f;
               var13 = (double)param2.field_j.field_g + param2.field_l.field_a;
@@ -119,7 +119,7 @@ final class DualLinkDeque implements Iterable {
                         stackIn_59_1 = jc.field_c;
                         stackIn_59_2 = 1;
                         stackIn_60_3 = !(param6);
-                        tk.a(stackIn_59_0, stackIn_59_1, stackIn_59_2, stackIn_60_3);
+                        StartupAudioAndSamplePlayback.playSoundEffect(stackIn_59_0, stackIn_59_1, stackIn_59_2, stackIn_60_3);
                       }
                     }
                     if (var19.field_I < 0) {
@@ -267,13 +267,13 @@ final class DualLinkDeque implements Iterable {
           }
           MusicPatchEnvelope.field_k = true;
           if (param1 == param3) {
-            var5_int = param1 + param2 * ln.field_a.field_d;
+            var5_int = param1 + param2 * AccountSessionSnapshot.field_a.field_d;
             if (param2 >= param0) {
               for (var6 = param2; var6 >= param0; var6--) {
                 if (kc.a(var5_int, (byte) -120)) {
                   return;
                 }
-                var5_int = var5_int - ln.field_a.field_d;
+                var5_int = var5_int - AccountSessionSnapshot.field_a.field_d;
               }
               return;
             }
@@ -281,12 +281,12 @@ final class DualLinkDeque implements Iterable {
               if (kc.a(var5_int, (byte) 120)) {
                 return;
               }
-              var5_int = var5_int + ln.field_a.field_d;
+              var5_int = var5_int + AccountSessionSnapshot.field_a.field_d;
             }
             return;
           }
           if (param2 == param0) {
-            var5_intLifetime1 = param2 * ln.field_a.field_d;
+            var5_intLifetime1 = param2 * AccountSessionSnapshot.field_a.field_d;
             if (param3 > param1) {
               for (var6Lifetime1 = param1; param3 >= var6Lifetime1; var6Lifetime1++) {
                 if (kc.a(var6Lifetime1 + var5_intLifetime1, (byte) -124)) {
@@ -307,7 +307,7 @@ final class DualLinkDeque implements Iterable {
             var6_float = (float)param2;
             if (param3 > param1) {
               for (var7 = param1; var7 <= param3; var7++) {
-                if (!kc.a(var7 + (int)var6_float * ln.field_a.field_d, (byte) 82)) {
+                if (!kc.a(var7 + (int)var6_float * AccountSessionSnapshot.field_a.field_d, (byte) 82)) {
                   var6_float = var6_float + var5_float;
                   continue;
                 }
@@ -316,7 +316,7 @@ final class DualLinkDeque implements Iterable {
               return;
             }
             for (var7Lifetime1 = param1; param3 <= var7Lifetime1; var7Lifetime1--) {
-              if (!kc.a(var7Lifetime1 + (int)var6_float * ln.field_a.field_d, (byte) 8)) {
+              if (!kc.a(var7Lifetime1 + (int)var6_float * AccountSessionSnapshot.field_a.field_d, (byte) 8)) {
                 var6_float = var6_float - var5_float;
                 continue;
               }
@@ -324,14 +324,14 @@ final class DualLinkDeque implements Iterable {
             }
             return;
           }
-          var5_intLifetime2 = param2 * ln.field_a.field_d;
+          var5_intLifetime2 = param2 * AccountSessionSnapshot.field_a.field_d;
           var6_floatLifetime1 = (float)(-param1 + param3) / (float)(-param2 + param0);
           var7_float = (float)param1;
           if (param2 < param0) {
             for (var8 = param2; param0 >= var8; var8++) {
               if (!kc.a(var5_intLifetime2 + (int)var7_float, (byte) -12)) {
                 var7_float = var7_float + var6_floatLifetime1;
-                var5_intLifetime2 = var5_intLifetime2 + ln.field_a.field_d;
+                var5_intLifetime2 = var5_intLifetime2 + AccountSessionSnapshot.field_a.field_d;
                 continue;
               }
               break;
@@ -341,7 +341,7 @@ final class DualLinkDeque implements Iterable {
           for (var8Lifetime1 = param2; var8Lifetime1 >= param0; var8Lifetime1--) {
             if (!kc.a((int)var7_float + var5_intLifetime2, (byte) -123)) {
               var7_float = var7_float - var6_floatLifetime1;
-              var5_intLifetime2 = var5_intLifetime2 - ln.field_a.field_d;
+              var5_intLifetime2 = var5_intLifetime2 - AccountSessionSnapshot.field_a.field_d;
               continue;
             }
             break;

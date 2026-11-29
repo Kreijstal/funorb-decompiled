@@ -258,7 +258,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var11 = new LabeledWidgetContainer(20, param3, param4 + 120, 25, param5, false, 120, 3, jd.field_s, 16777215, param1);
+          var11 = new LabeledWidgetContainer(20, param3, param4 + 120, 25, param5, false, 120, 3, PendingScoreSubmission.field_s, 16777215, param1);
           this.addChild(51448, var11);
           var10 = -125 % ((-75 - param2) / 51);
           var9 = new ValidationStatusWidget(((FieldValidatorProvider) ((Object) param5)).getInputHandler((byte) -106), param0, 126, param3 + var11.field_x, 25 + param4, param6);
@@ -306,7 +306,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_G = new TextInputField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(AlphaWidgetContainer.field_G, 0, 0, 0, 0, 16777215, -1, 3, 0, jd.field_s.field_y, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(AlphaWidgetContainer.field_G, 0, 0, 0, 0, 16777215, -1, 3, 0, PendingScoreSubmission.field_s.field_y, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(bl.field_d, var1, (WidgetEventListener) null);
         this.field_E = new InteractiveWidget(GzipDecompressor.field_h, (WidgetEventListener) null);
         this.field_H = new InteractiveWidget(SpriteGeometry.field_C, (WidgetEventListener) null);

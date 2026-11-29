@@ -6,7 +6,7 @@ class p {
     static String[] field_g;
     static java.applet.Applet field_a;
     static RgbSprite field_d;
-    static ic[] field_m;
+    static PendingHighscoreLookup[] field_m;
     static String[] field_k;
     og field_l;
     boolean field_b;
@@ -354,6 +354,6 @@ class p {
 
     static {
         field_g = new String[]{"January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"};
-        field_m = new ic[2];
+        field_m = new PendingHighscoreLookup[2];
     }
 }

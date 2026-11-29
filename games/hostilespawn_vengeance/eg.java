@@ -69,7 +69,7 @@ final class eg {
     final void a(byte param0) {
         int var3;
         var3 = HostileSpawn.field_I ? 1 : 0;
-        if ((em.field_c & 7) == 0) {
+        if ((TickCounterAndSoundEffects.field_c & 7) == 0) {
           if (this.field_y < 256) {
             this.field_y = this.field_y + 1;
           }
@@ -100,7 +100,7 @@ final class eg {
           this.field_i = 0;
           return;
         }
-        if (em.field_c % this.field_t != 0) {
+        if (TickCounterAndSoundEffects.field_c % this.field_t != 0) {
           return;
         }
         this.field_i = this.field_i + 1;
@@ -167,7 +167,7 @@ final class eg {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param1 = v.replaceCharacter(-18214, '_', "", param1);
+          param1 = MissionTextPrompt.replaceCharacter(-18214, '_', "", param1);
           if (param0) {
             field_l = (String) null;
           }
@@ -352,7 +352,7 @@ final class eg {
         this.field_i = 0;
         this.field_y = 0;
         this.field_t = 4;
-        this.field_c = jd.field_x;
+        this.field_c = PendingScoreSubmission.field_x;
         this.field_d = new String[32];
         this.field_a = (BitmapFont) ((Object) ValidationStatusWidget.field_Z);
         this.field_x = 13684944;

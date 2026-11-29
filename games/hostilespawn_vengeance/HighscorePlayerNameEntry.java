@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wi {
+final class HighscorePlayerNameEntry {
     static RgbSprite field_e;
     boolean field_b;
     static String field_a;
@@ -12,7 +12,7 @@ final class wi {
     public static void clearStaticReferences(int param0) {
         field_c = null;
         if (param0 != 24074) {
-          wi.clearStaticReferences(-33);
+          HighscorePlayerNameEntry.clearStaticReferences(-33);
           field_e = null;
           field_a = null;
           return;
@@ -21,7 +21,7 @@ final class wi {
         field_a = null;
     }
 
-    final static void a(p param0, int param1, byte param2, int param3) {
+    final static void drawEffectSprite(p param0, int param1, byte param2, int param3) {
         try {
           int var4_int = -72 % ((param2 + 34) / 41);
           om.field_d.a(true, 128, (int)param0.field_c + 128, param1, param3);

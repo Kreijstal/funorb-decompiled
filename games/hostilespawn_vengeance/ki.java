@@ -367,7 +367,7 @@ final class ki {
                       var14 = (var46 & 16777472) + (-var46 + var13 & 65536);
                       incrementValue$6 = var42;
                       var42++;
-                      SoftwareRasterizer.field_i[incrementValue$6] = ll.bitwiseOr(var13 - var14, -(var14 >>> 8) + var14);
+                      SoftwareRasterizer.field_i[incrementValue$6] = AccountValidationError.bitwiseOr(var13 - var14, -(var14 >>> 8) + var14);
                     }
                     var45++;
                   }
@@ -405,7 +405,7 @@ final class ki {
                       var14Lifetime5 = (var46Lifetime5 & 16777472) + (var13Lifetime5 - var46Lifetime5 & 65536);
                       incrementValue$7 = var42Lifetime5;
                       var42Lifetime5++;
-                      SoftwareRasterizer.field_i[incrementValue$7] = ll.bitwiseOr(-(var14Lifetime5 >>> 8) + var14Lifetime5, -var14Lifetime5 + var13Lifetime5);
+                      SoftwareRasterizer.field_i[incrementValue$7] = AccountValidationError.bitwiseOr(-(var14Lifetime5 >>> 8) + var14Lifetime5, -var14Lifetime5 + var13Lifetime5);
                     } else {
                       var42Lifetime5++;
                     }
@@ -448,7 +448,7 @@ final class ki {
                     var14Lifetime6 = (var13Lifetime6 - var46Lifetime6 & 65536) + (var46Lifetime6 & 16777472);
                     incrementValue$8 = var42Lifetime6;
                     var42Lifetime6++;
-                    SoftwareRasterizer.field_i[incrementValue$8] = ll.bitwiseOr(-var14Lifetime6 + var13Lifetime6, var14Lifetime6 - (var14Lifetime6 >>> 8));
+                    SoftwareRasterizer.field_i[incrementValue$8] = AccountValidationError.bitwiseOr(-var14Lifetime6 + var13Lifetime6, var14Lifetime6 - (var14Lifetime6 >>> 8));
                   } else {
                     var42Lifetime6++;
                   }
@@ -493,7 +493,7 @@ final class ki {
                       var14Lifetime1 = (var13Lifetime1 - var46Lifetime1 & 65536) + (var46Lifetime1 & 16777472);
                       incrementValue$0 = var42Lifetime1;
                       var42Lifetime1++;
-                      SoftwareRasterizer.field_i[incrementValue$0] = ll.bitwiseOr(-(var14Lifetime1 >>> 8) + var14Lifetime1, -var14Lifetime1 + var13Lifetime1);
+                      SoftwareRasterizer.field_i[incrementValue$0] = AccountValidationError.bitwiseOr(-(var14Lifetime1 >>> 8) + var14Lifetime1, -var14Lifetime1 + var13Lifetime1);
                     }
                     var45Lifetime1++;
                   }
@@ -544,7 +544,7 @@ final class ki {
                     var14Lifetime1Lifetime1 = (65536 & -var46Lifetime1Lifetime1 + var13Lifetime1Lifetime1) + (var46Lifetime1Lifetime1 & 16777472);
                     incrementValue$2 = var42Lifetime1Lifetime1;
                     var42Lifetime1Lifetime1++;
-                    SoftwareRasterizer.field_i[incrementValue$2] = ll.bitwiseOr(var13Lifetime1Lifetime1 - var14Lifetime1Lifetime1, var14Lifetime1Lifetime1 - (var14Lifetime1Lifetime1 >>> 8));
+                    SoftwareRasterizer.field_i[incrementValue$2] = AccountValidationError.bitwiseOr(var13Lifetime1Lifetime1 - var14Lifetime1Lifetime1, var14Lifetime1Lifetime1 - (var14Lifetime1Lifetime1 >>> 8));
                   } else {
                     var42Lifetime1Lifetime1++;
                   }
@@ -597,7 +597,7 @@ final class ki {
                   var14Lifetime1Lifetime2 = (16777472 & var46Lifetime1Lifetime2) + (65536 & -var46Lifetime1Lifetime2 + var13Lifetime1Lifetime2);
                   incrementValue$1 = var42Lifetime1Lifetime2;
                   var42Lifetime1Lifetime2++;
-                  SoftwareRasterizer.field_i[incrementValue$1] = ll.bitwiseOr(var14Lifetime1Lifetime2 - (var14Lifetime1Lifetime2 >>> 8), -var14Lifetime1Lifetime2 + var13Lifetime1Lifetime2);
+                  SoftwareRasterizer.field_i[incrementValue$1] = AccountValidationError.bitwiseOr(var14Lifetime1Lifetime2 - (var14Lifetime1Lifetime2 >>> 8), -var14Lifetime1Lifetime2 + var13Lifetime1Lifetime2);
                 } else {
                   var42Lifetime1Lifetime2++;
                 }
@@ -639,7 +639,7 @@ final class ki {
                     var14Lifetime2Lifetime1 = (16777472 & var46Lifetime2) + (65536 & var13Lifetime2 - var46Lifetime2);
                     incrementValue$3 = var42Lifetime2;
                     var42Lifetime2++;
-                    SoftwareRasterizer.field_i[incrementValue$3] = ll.bitwiseOr(-var14Lifetime2Lifetime1 + var13Lifetime2, -(var14Lifetime2Lifetime1 >>> 8) + var14Lifetime2Lifetime1);
+                    SoftwareRasterizer.field_i[incrementValue$3] = AccountValidationError.bitwiseOr(-var14Lifetime2Lifetime1 + var13Lifetime2, -(var14Lifetime2Lifetime1 >>> 8) + var14Lifetime2Lifetime1);
                   } else {
                     var42Lifetime2++;
                   }
@@ -693,7 +693,7 @@ final class ki {
                   var14Lifetime3Lifetime1 = (var13Lifetime3 - var46Lifetime3 & 65536) + (var46Lifetime3 & 16777472);
                   incrementValue$5 = var42Lifetime3;
                   var42Lifetime3++;
-                  SoftwareRasterizer.field_i[incrementValue$5] = ll.bitwiseOr(var14Lifetime3Lifetime1 - (var14Lifetime3Lifetime1 >>> 8), var13Lifetime3 - var14Lifetime3Lifetime1);
+                  SoftwareRasterizer.field_i[incrementValue$5] = AccountValidationError.bitwiseOr(var14Lifetime3Lifetime1 - (var14Lifetime3Lifetime1 >>> 8), var13Lifetime3 - var14Lifetime3Lifetime1);
                 } else {
                   var42Lifetime3++;
                 }
@@ -746,7 +746,7 @@ final class ki {
                 var14Lifetime4Lifetime1 = (16777472 & var46Lifetime4) + (var13Lifetime4 - var46Lifetime4 & 65536);
                 incrementValue$4 = var42Lifetime4;
                 var42Lifetime4++;
-                SoftwareRasterizer.field_i[incrementValue$4] = ll.bitwiseOr(var14Lifetime4Lifetime1 - (var14Lifetime4Lifetime1 >>> 8), var13Lifetime4 - var14Lifetime4Lifetime1);
+                SoftwareRasterizer.field_i[incrementValue$4] = AccountValidationError.bitwiseOr(var14Lifetime4Lifetime1 - (var14Lifetime4Lifetime1 >>> 8), var13Lifetime4 - var14Lifetime4Lifetime1);
               } else {
                 var42Lifetime4++;
               }

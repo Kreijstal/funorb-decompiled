@@ -7,7 +7,7 @@ final class gj {
     String field_c;
     String field_e;
     String field_g;
-    static ub field_b;
+    static AccountConnectionPhase field_b;
     static RgbSprite field_d;
     int field_f;
 
@@ -16,7 +16,7 @@ final class gj {
         int var5;
         int var6;
         boolean stackIn_10_0 = false;
-        if (ln.field_a.field_i[param0] == 0) {
+        if (AccountSessionSnapshot.field_a.field_i[param0] == 0) {
           return false;
         }
         var4 = TextHotspotBounds.field_m[0].field_j;
@@ -35,7 +35,7 @@ final class gj {
           if (param0 != 20) {
             gj.a(1.1003973141348942, -79);
           }
-          wi.field_c = param1;
+          HighscorePlayerNameEntry.field_c = param1;
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "gj.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -139,6 +139,6 @@ final class gj {
     }
 
     static {
-        field_b = new ub();
+        field_b = new AccountConnectionPhase();
     }
 }

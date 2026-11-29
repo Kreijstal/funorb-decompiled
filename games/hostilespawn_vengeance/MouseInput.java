@@ -7,13 +7,13 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
     static RgbSprite[] field_e;
     static RgbSprite field_l;
     static int[] field_a;
-    static ub field_d;
+    static AccountConnectionPhase field_d;
     static RgbSprite field_g;
     static String[] field_i;
     static String field_c;
     static RgbSprite field_j;
     static String field_f;
-    static ub field_h;
+    static AccountConnectionPhase field_h;
 
     final static void a(int param0) {
         if (param0 != -1) {
@@ -33,7 +33,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           if (null != jc.field_b) {
             ArchiveSourceManager.field_o = 0;
             lc.field_d = param0.getX();
-            cm.field_b = param0.getY();
+            ScoreLookupAndRoutefindingState.field_b = param0.getY();
             IntHashTable.field_e = true;
           }
           return;
@@ -194,7 +194,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           if (jc.field_b != null) {
             ArchiveSourceManager.field_o = 0;
             lc.field_d = param0.getX();
-            cm.field_b = param0.getY();
+            ScoreLookupAndRoutefindingState.field_b = param0.getY();
             IntHashTable.field_e = true;
           }
           return;
@@ -222,7 +222,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           if (jc.field_b != null) {
             ArchiveSourceManager.field_o = 0;
             lc.field_d = -1;
-            cm.field_b = -1;
+            ScoreLookupAndRoutefindingState.field_b = -1;
             IntHashTable.field_e = true;
           }
           return;
@@ -319,7 +319,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           if (jc.field_b != null) {
             ArchiveSourceManager.field_o = 0;
             lc.field_d = param0.getX();
-            cm.field_b = param0.getY();
+            ScoreLookupAndRoutefindingState.field_b = param0.getY();
             IntHashTable.field_e = true;
           }
           return;
@@ -429,8 +429,8 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         field_e = new RgbSprite[25];
         field_i = new String[]{"Explore new levels", "Continue the story", "Kill more aliens"};
         field_c = "Service unavailable";
-        field_d = new ub();
+        field_d = new AccountConnectionPhase();
         field_f = "Loading levels";
-        field_h = new ub();
+        field_h = new AccountConnectionPhase();
     }
 }

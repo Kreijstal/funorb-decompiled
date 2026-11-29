@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jd extends IntrusiveNode {
+final class PendingScoreSubmission extends IntrusiveNode {
     int field_u;
     int field_p;
     static RgbSprite field_h;
@@ -20,14 +20,14 @@ final class jd extends IntrusiveNode {
     long field_k;
     int field_n;
 
-    final static int[] a(int param0, int param1, byte param2) {
+    final static int[] buildFixedPointRotationMatrix(int param0, int param1, byte param2) {
         int var7 = 0;
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        int var3 = ni.a(param1, param2 ^ -8114);
+        int var3 = ni.sampleFixedPointSine(param1, param2 ^ -8114);
         int var4 = ClientLookupTables.cosineFixedPoint((byte) 75, param1);
-        int var5 = ni.a(param0, 8191);
+        int var5 = ni.sampleFixedPointSine(param0, 8191);
         int var6 = ClientLookupTables.cosineFixedPoint((byte) -81, param0);
         if (param2 == -79) {
           var7 = (int)((long)var5 * (long)var3 >> 16);
@@ -44,7 +44,7 @@ final class jd extends IntrusiveNode {
         return new int[]{0, 0, 0, var6, 0, var5, var7, var4, -var8, -var9, var3, var10};
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendQueuedServerRequests(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         String var4 = null;
@@ -60,7 +60,7 @@ final class jd extends IntrusiveNode {
           }
           if (param1 != 65535) {
             var4 = (String) null;
-            jd.a((byte) 125, (String) null, (ResourceArchive) null, (String) null);
+            PendingScoreSubmission.a((byte) 125, (String) null, (ResourceArchive) null, (String) null);
           }
           var2 = ve.field_b.beginForward(-68);
           while (var2 != null) {
@@ -75,7 +75,7 @@ final class jd extends IntrusiveNode {
         }
     }
 
-    jd(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
+    PendingScoreSubmission(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
         int fieldTemp$0 = 0;
         try {
           this.field_n = param3;
@@ -108,7 +108,7 @@ final class jd extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 33) {
-            jd.resetStaticState(45);
+            PendingScoreSubmission.resetStaticState(45);
           }
           var4_int = param2.getGroupIdByName((byte) -2, param1);
           var5 = param2.getFileIdByName(var4_int, param3, -1);

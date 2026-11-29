@@ -63,10 +63,10 @@ abstract class ArchiveProvider {
 
     final static boolean a(int param0) {
         if (param0 == 27301) {
-          return tk.field_e > 250 ? true : false;
+          return StartupAudioAndSamplePlayback.field_e > 250 ? true : false;
         }
         field_a = (bl) null;
-        return tk.field_e > 250 ? true : false;
+        return StartupAudioAndSamplePlayback.field_e > 250 ? true : false;
     }
 
     final static RgbSprite[] a(int param0, int param1, byte param2, int param3, int param4) {

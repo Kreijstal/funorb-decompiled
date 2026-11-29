@@ -7,7 +7,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
     private int field_M;
     static int field_O;
     static String field_G;
-    static ub field_N;
+    static AccountConnectionPhase field_N;
     static pf[] field_J;
     static RgbSprite field_L;
     static AccountServiceResult field_H;
@@ -305,12 +305,12 @@ final class ValidationStatusIcon extends InteractiveWidget {
           }
           eb.field_e.setRootStream(CrossfadingMidiPcmStream.field_v);
           ik.field_b = false;
-          var2 = ln.field_a.field_d;
-          var3 = ln.field_a.field_a;
-          var4 = ln.field_a.field_n;
-          if (cm.field_c == null ||
-            cm.field_c.length != var4) {
-            cm.field_c = new int[var4];
+          var2 = AccountSessionSnapshot.field_a.field_d;
+          var3 = AccountSessionSnapshot.field_a.field_a;
+          var4 = AccountSessionSnapshot.field_a.field_n;
+          if (ScoreLookupAndRoutefindingState.field_c == null ||
+            ScoreLookupAndRoutefindingState.field_c.length != var4) {
+            ScoreLookupAndRoutefindingState.field_c = new int[var4];
           }
           if (ImageProducerRasterBuffer.a(false)) {
             ResizableModalDialog.field_R = ResizableModalDialog.field_R - 1;
@@ -394,10 +394,10 @@ final class ValidationStatusIcon extends InteractiveWidget {
               CrossfadingMidiPcmStream.a(6, 1);
             }
           }
-          var24 = ln.field_a.field_e;
+          var24 = AccountSessionSnapshot.field_a.field_e;
           var22 = var24;
           var11 = var22;
-          var23 = ln.field_a.field_i;
+          var23 = AccountSessionSnapshot.field_a.field_i;
           var21 = var23;
           var12 = var21;
           if (0 == FullscreenNoticeType.field_c &&
@@ -515,7 +515,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 if (uj.field_l == 1 &&
                   ArchiveNetworkClient.d((byte) 116)) {
-                  eh.field_c.playSample(em.field_a[var14Lifetime1Lifetime1], 100, uh.field_i * (128 - le.field_D / 4) / 128);
+                  eh.field_c.playSample(TickCounterAndSoundEffects.field_a[var14Lifetime1Lifetime1], 100, uh.field_i * (128 - le.field_D / 4) / 128);
                 }
               }
               for (var13_intLifetime1Lifetime1 = 0; var13_intLifetime1Lifetime1 < 5; var13_intLifetime1Lifetime1++) {
@@ -547,7 +547,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (le.field_D == 1 &&
             1 == uj.field_l &&
             ArchiveNetworkClient.d((byte) 102)) {
-            eh.field_c.playSample(em.field_a[0], 100, uh.field_i * 3 / 2);
+            eh.field_c.playSample(TickCounterAndSoundEffects.field_a[0], 100, uh.field_i * 3 / 2);
           }
           var13 = var10.field_f;
           var15 = var10.field_a;
@@ -585,7 +585,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             }
             if (InfestStationMissionScript.field_e == 80) {
               stackIn_201_0 = -123;
-              stackIn_202_1 = !(hk.field_q);
+              stackIn_202_1 = !(SavedRasterState.field_q);
               ec.setAlternateMovementKeysWithIntGuard(stackIn_201_0, stackIn_202_1);
             }
           }
@@ -689,7 +689,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
               }
               if (NameSuggestionsPanel.field_I == 2) {
-                cm.a(bm.field_c, 0, rl.field_c);
+                ScoreLookupAndRoutefindingState.a(bm.field_c, 0, rl.field_c);
                 le.field_D = 0;
                 StandardContentDialog.a((byte) 127, rl.field_c + 1);
                 AccountNameAvailabilityValidator.b(false, (byte) -97);
@@ -697,7 +697,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 return;
               }
               if (NameSuggestionsPanel.field_I == 3) {
-                cm.a(bm.field_c, 0, 9);
+                ScoreLookupAndRoutefindingState.a(bm.field_c, 0, 9);
                 u.field_f[26] = FullscreenNoticeType.field_e;
                 if (1 == bm.field_c &&
                   rl.field_c > 9) {
@@ -806,7 +806,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         field_K = "Confirm Email:";
         field_O = 256;
         field_G = "These doors cannot be opened. Find a different route.";
-        field_N = new ub();
+        field_N = new AccountConnectionPhase();
     }
 
     private static int compareDoublesNaNResultNegative(double left, double right) {

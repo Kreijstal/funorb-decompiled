@@ -63,7 +63,7 @@ final class qm extends oj {
     }
 
     final static void a(boolean param0) {
-        gf.field_e = wl.c(11);
+        GamePacketDiagnostics.field_e = wl.getDefaultWidgetTheme(11);
         if (!param0) {
           im.field_e = new ModalDialogHost();
           pc.a(true, true, param0);

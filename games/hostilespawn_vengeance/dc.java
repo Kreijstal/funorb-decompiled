@@ -4,7 +4,7 @@
 final class dc {
     static String field_c;
     static RgbSprite field_b;
-    static ub field_e;
+    static AccountConnectionPhase field_e;
     static RgbSprite[] field_a;
     static volatile int field_d;
 
@@ -44,17 +44,17 @@ final class dc {
         int var6Lifetime1Lifetime1;
         int var7Lifetime1Lifetime1;
         var8 = HostileSpawn.field_I ? 1 : 0;
-        if (tk.field_e < 0) {
+        if (StartupAudioAndSamplePlayback.field_e < 0) {
           return;
         }
         var3 = param2 - 135;
         var4 = -35 + param1;
         var5 = 256;
-        if (75 > tk.field_e) {
-          var5 = (tk.field_e << 8) / 75;
+        if (75 > StartupAudioAndSamplePlayback.field_e) {
+          var5 = (StartupAudioAndSamplePlayback.field_e << 8) / 75;
         }
-        if (tk.field_e > 200) {
-          var5 = (-tk.field_e + 250 << 8) / 50;
+        if (StartupAudioAndSamplePlayback.field_e > 200) {
+          var5 = (-StartupAudioAndSamplePlayback.field_e + 250 << 8) / 50;
         }
         sb.a(il.field_f, -120);
         RasterProjectionViewport.useRasterClip();
@@ -62,12 +62,12 @@ final class dc {
         uc.b(-45);
         if (var5 >= 256) {
           eh.popRasterState(false);
-          if (150 > tk.field_e) {
+          if (150 > StartupAudioAndSamplePlayback.field_e) {
             il.field_f.drawHalfSize(var3, var4);
           } else {
             NightmareMissionScript.field_C.drawWithOpacity(var3 + 15, 10 + var4, var5);
           }
-          var6 = tk.field_e - 125;
+          var6 = StartupAudioAndSamplePlayback.field_e - 125;
           if (var6 > 0 &&
             var6 < 50) {
             if (20 <= var6) {
@@ -85,7 +85,7 @@ final class dc {
           if (param0 != 11) {
             return;
           }
-          var6Lifetime4 = tk.field_e - 140;
+          var6Lifetime4 = StartupAudioAndSamplePlayback.field_e - 140;
           if (var6Lifetime4 > 0) {
             var7Lifetime5 = 256;
             if (var6Lifetime4 < 20) {
@@ -97,9 +97,9 @@ final class dc {
         }
         SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_e, SoftwareRasterizer.field_k, 0, -var5 + 256);
         eh.popRasterState(false);
-        if (150 <= tk.field_e) {
+        if (150 <= StartupAudioAndSamplePlayback.field_e) {
           NightmareMissionScript.field_C.drawWithOpacity(var3 + 15, 10 + var4, var5);
-          var6Lifetime1 = tk.field_e - 125;
+          var6Lifetime1 = StartupAudioAndSamplePlayback.field_e - 125;
           if (var6Lifetime1 > 0 &&
             var6Lifetime1 < 50) {
             if (20 <= var6Lifetime1) {
@@ -117,7 +117,7 @@ final class dc {
           if (param0 != 11) {
             return;
           }
-          var6Lifetime1Lifetime1 = tk.field_e - 140;
+          var6Lifetime1Lifetime1 = StartupAudioAndSamplePlayback.field_e - 140;
           if (var6Lifetime1Lifetime1 > 0) {
             var7Lifetime1Lifetime1 = 256;
             if (var6Lifetime1Lifetime1 < 20) {
@@ -128,12 +128,12 @@ final class dc {
           return;
         }
         il.field_f.drawHalfSize(var3, var4);
-        var6Lifetime2 = tk.field_e - 125;
+        var6Lifetime2 = StartupAudioAndSamplePlayback.field_e - 125;
         if (var6Lifetime2 <= 0) {
           if (param0 != 11) {
             return;
           }
-          var6Lifetime2 = tk.field_e - 140;
+          var6Lifetime2 = StartupAudioAndSamplePlayback.field_e - 140;
           if (var6Lifetime2 > 0) {
             var7Lifetime2 = 256;
             if (var6Lifetime2 < 20) {
@@ -159,7 +159,7 @@ final class dc {
         if (param0 != 11) {
           return;
         }
-        var6Lifetime3 = tk.field_e - 140;
+        var6Lifetime3 = StartupAudioAndSamplePlayback.field_e - 140;
         if (var6Lifetime3 > 0) {
           var7Lifetime4 = 256;
           if (var6Lifetime3 < 20) {
@@ -271,7 +271,7 @@ final class dc {
 
     static {
         field_c = "This password is part of your Player Name, and would be easy to guess";
-        field_e = new ub();
+        field_e = new AccountConnectionPhase();
         field_d = 0;
         field_a = new RgbSprite[222];
     }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pi {
+final class HighscoreRequestAndHudAssets {
     static RgbSprite field_b;
     static RgbSprite[] field_a;
     static RgbSprite field_c;
@@ -39,23 +39,23 @@ final class pi {
         field_a = null;
         field_b = null;
         if (param0 != 0) {
-          pi.clearStaticReferences(-10);
+          HighscoreRequestAndHudAssets.clearStaticReferences(-10);
           field_c = null;
           return;
         }
         field_c = null;
     }
 
-    final static ic a(int param0, int param1, int param2, int param3, int param4) {
+    final static PendingHighscoreLookup getOrRequestHighscores(int param0, int param1, int param2, int param3, int param4) {
         int var6 = HostileSpawn.field_I ? 1 : 0;
-        ic var5 = (ic) (ch.field_p.beginForward(-23));
+        PendingHighscoreLookup var5 = (PendingHighscoreLookup) (ch.field_p.beginForward(-23));
         while (var5 != null) {
           if (~param3 == ~var5.field_j) {
             return var5;
           }
-          var5 = (ic) (ch.field_p.nextForward(12684));
+          var5 = (PendingHighscoreLookup) (ch.field_p.nextForward(12684));
         }
-        ic var7 = new ic();
+        PendingHighscoreLookup var7 = new PendingHighscoreLookup();
         if (param1 == 6413) {
           var7.field_q = param0;
           var7.field_j = param3;

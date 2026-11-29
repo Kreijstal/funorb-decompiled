@@ -5,7 +5,7 @@ final class HostileRevenantMissionScript extends MissionScript {
     private oj field_i;
     private int field_h;
     static int field_l;
-    private v field_u;
+    private MissionTextPrompt field_u;
     private GridPoint field_k;
     private GridPoint field_p;
     private GridPoint field_r;
@@ -19,7 +19,7 @@ final class HostileRevenantMissionScript extends MissionScript {
     private GridPoint[] field_d;
     private qm field_o;
     private int field_g;
-    private v field_m;
+    private MissionTextPrompt field_m;
 
     final boolean a(byte param0) {
         int var2;
@@ -98,14 +98,14 @@ final class HostileRevenantMissionScript extends MissionScript {
             LabeledWidgetContainer.field_E.setCoordinates(-1, 8360, -1);
             this.field_k.field_g = this.field_k.field_g + 1;
             var6 = this.field_k.getClampedTileIndex(-4);
-            ln.field_a.field_c[var6] = 4;
-            ln.field_a.field_c[var6 - 1] = 4;
-            ln.field_a.field_c[var6 + 1] = 4;
+            AccountSessionSnapshot.field_a.field_c[var6] = 4;
+            AccountSessionSnapshot.field_a.field_c[var6 - 1] = 4;
+            AccountSessionSnapshot.field_a.field_c[var6 + 1] = 4;
             fieldTemp$0 = DualLinkNode.field_o;
             DualLinkNode.field_o = DualLinkNode.field_o + 1;
-            InvasionMissionScript.field_w[fieldTemp$0] = new qm(ln.field_a, this.field_k, 145, rl.field_c, 0, false);
+            InvasionMissionScript.field_w[fieldTemp$0] = new qm(AccountSessionSnapshot.field_a, this.field_k, 145, rl.field_c, 0, false);
             tb.field_N = 150;
-            tk.a(1, jc.field_c, 31, true);
+            StartupAudioAndSamplePlayback.playSoundEffect(1, jc.field_c, 31, true);
           } else {
             LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_i.field_j);
           }
@@ -125,11 +125,11 @@ final class HostileRevenantMissionScript extends MissionScript {
           }
           if (!(this.field_i.field_I > 0) ||
             this.field_i.field_i != 8) {
-            cm.removeNearbySceneryItem(this.field_k, false);
+            ScoreLookupAndRoutefindingState.removeNearbySceneryItem(this.field_k, false);
             var4Lifetime1Lifetime1 = this.field_k.getClampedTileIndex(-4);
-            ln.field_a.field_c[var4Lifetime1Lifetime1] = 0;
-            ln.field_a.field_c[var4Lifetime1Lifetime1 - 1] = 0;
-            ln.field_a.field_c[1 + var4Lifetime1Lifetime1] = 0;
+            AccountSessionSnapshot.field_a.field_c[var4Lifetime1Lifetime1] = 0;
+            AccountSessionSnapshot.field_a.field_c[var4Lifetime1Lifetime1 - 1] = 0;
+            AccountSessionSnapshot.field_a.field_c[1 + var4Lifetime1Lifetime1] = 0;
             if (0 < ImageProducerRasterBuffer.field_p) {
               CrossfadingMidiPcmStream.a(16, 1);
               LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_p);
@@ -146,8 +146,8 @@ final class HostileRevenantMissionScript extends MissionScript {
               this.field_j != null &&
               this.field_j.field_e > 18) {
               var5Lifetime1 = this.field_j.getClampedTileIndex(-4);
-              ln.field_a.field_c[var5Lifetime1] = 0;
-              ln.field_a.field_c[var5Lifetime1 + 1] = 0;
+              AccountSessionSnapshot.field_a.field_c[var5Lifetime1] = 0;
+              AccountSessionSnapshot.field_a.field_c[var5Lifetime1 + 1] = 0;
               stackIn_36_0 = this.field_j;
               stackIn_36_1 = 18;
               stackIn_36_2 = 8360;
@@ -166,7 +166,7 @@ final class HostileRevenantMissionScript extends MissionScript {
           var4Lifetime2 = SocketArchiveNetworkClient.a(var3, (byte) -90, this.field_p);
           if (4 > var4Lifetime2) {
             ca.a((double)(this.field_p.field_e + 1), 0, (double)(this.field_p.field_g + 3), true, 0);
-            this.field_o = new qm(ln.field_a, var3, 230, rl.field_c, 0, false);
+            this.field_o = new qm(AccountSessionSnapshot.field_a, var3, 230, rl.field_c, 0, false);
             this.field_o.field_c = var11.field_c;
             fieldTemp$2 = DualLinkNode.field_o;
             DualLinkNode.field_o = DualLinkNode.field_o + 1;
@@ -184,16 +184,16 @@ final class HostileRevenantMissionScript extends MissionScript {
         if (0 <= this.field_g) {
           this.field_g = this.field_g - 1;
           if (this.field_g == 0) {
-            cm.removeNearbySceneryItem(this.field_p, false);
+            ScoreLookupAndRoutefindingState.removeNearbySceneryItem(this.field_p, false);
             this.field_n.field_u = null;
             this.field_n.field_i = -1;
             CrossfadingMidiPcmStream.a(14, 1);
             LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_q);
             var4Lifetime3 = this.field_p.getClampedTileIndex(-4);
-            ln.field_a.field_c[var4Lifetime3] = 0;
-            ln.field_a.field_c[var4Lifetime3 + 1] = 0;
-            ln.field_a.field_c[var4Lifetime3 - ln.field_a.field_d] = 0;
-            ln.field_a.field_c[-ln.field_a.field_d + var4Lifetime3 + 1] = 0;
+            AccountSessionSnapshot.field_a.field_c[var4Lifetime3] = 0;
+            AccountSessionSnapshot.field_a.field_c[var4Lifetime3 + 1] = 0;
+            AccountSessionSnapshot.field_a.field_c[var4Lifetime3 - AccountSessionSnapshot.field_a.field_d] = 0;
+            AccountSessionSnapshot.field_a.field_c[-AccountSessionSnapshot.field_a.field_d + var4Lifetime3 + 1] = 0;
             if (uj.field_l == 1 &&
               ArchiveNetworkClient.d((byte) 86)) {
               eh.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, uh.field_i);
@@ -295,7 +295,7 @@ final class HostileRevenantMissionScript extends MissionScript {
         if (TextLineMetrics.field_h &&
           om.field_b &&
           this.field_j != null &&
-          ln.field_a.field_g[var3.getClampedTileIndex(-4)] == 2) {
+          AccountSessionSnapshot.field_a.field_g[var3.getClampedTileIndex(-4)] == 2) {
           ti.a(this.field_j.field_g, (byte) -111, this.field_j.field_e);
           this.field_j = null;
           this.field_u.field_a = 1;
@@ -307,10 +307,10 @@ final class HostileRevenantMissionScript extends MissionScript {
           0 < this.field_h) {
           this.field_m.field_d = -this.field_m.field_h + (480 + uj.field_p.field_g - 50);
           this.field_m.field_l = (-this.field_m.field_m + 640) / 2 + uj.field_p.field_e;
-          this.field_m.a((byte) -76);
+          this.field_m.drawIfVisible((byte) -76);
         }
         if (this.field_u.field_a == 1) {
-          this.field_u.a((byte) -127);
+          this.field_u.drawIfVisible((byte) -127);
         }
         int var2 = 76 % ((-48 - param0) / 38);
     }
@@ -327,7 +327,7 @@ final class HostileRevenantMissionScript extends MissionScript {
         int[] var10;
         int var3Lifetime1;
         var4 = HostileSpawn.field_I ? 1 : 0;
-        var9 = ln.field_a.field_v;
+        var9 = AccountSessionSnapshot.field_a.field_v;
         var7 = var9;
         var5 = var7;
         var10 = var5;
@@ -354,7 +354,7 @@ final class HostileRevenantMissionScript extends MissionScript {
         } else {
           this.field_d = null;
         }
-        this.field_m = new v(je.field_b, 24 * this.field_k.field_e, 24 + this.field_k.field_g * 24);
+        this.field_m = new MissionTextPrompt(je.field_b, 24 * this.field_k.field_e, 24 + this.field_k.field_g * 24);
         CrossfadingMidiPcmStream.a(3, 1);
         this.field_g = -1;
         this.field_s = false;
@@ -363,19 +363,19 @@ final class HostileRevenantMissionScript extends MissionScript {
           this.field_j = new GridPoint(var10[20], var10[21]);
         }
         if (22 < var10.length) {
-          this.field_u = new v(qh.field_c, 24 * var10[22], 24 * var10[23]);
+          this.field_u = new MissionTextPrompt(qh.field_c, 24 * var10[22], 24 * var10[23]);
         }
         if (!om.field_b) {
           var6 = 0;
           var3Lifetime1 = var6;
-          while (ln.field_a.field_g.length > var6) {
-            if (2 == ln.field_a.field_g[var6]) {
-              if (4 != ln.field_a.field_c[var6]) {
-                if (2 == ln.field_a.field_c[var6]) {
-                  ln.field_a.field_c[var6] = 4;
+          while (AccountSessionSnapshot.field_a.field_g.length > var6) {
+            if (2 == AccountSessionSnapshot.field_a.field_g[var6]) {
+              if (4 != AccountSessionSnapshot.field_a.field_c[var6]) {
+                if (2 == AccountSessionSnapshot.field_a.field_c[var6]) {
+                  AccountSessionSnapshot.field_a.field_c[var6] = 4;
                 }
               } else {
-                ln.field_a.field_c[var6] = 0;
+                AccountSessionSnapshot.field_a.field_c[var6] = 0;
               }
             }
             var6++;

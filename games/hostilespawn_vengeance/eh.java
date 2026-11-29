@@ -83,7 +83,7 @@ final class eh {
         if (param0) {
           eh.clearStaticReferences(false);
         }
-        hk var1 = (hk) (DisplayMode.field_i.removeLast(-27493));
+        SavedRasterState var1 = (SavedRasterState) (DisplayMode.field_i.removeLast(-27493));
         if (var1 == null) {
           throw new IllegalStateException();
         }

@@ -212,7 +212,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             DefaultTextWidgetRenderer.clearStaticReferences(122);
           }
           ArchiveIndex.a(SoftwareRasterizer.field_e / 2, SoftwareRasterizer.field_k / 2, -1);
-          ub.a(param1.field_F + param1.field_N, param3.field_F + param3.field_N, param3.field_N, param1.field_N, (byte) -127);
+          AccountConnectionPhase.setOverlayRowGeometry(param1.field_F + param1.field_N, param3.field_F + param3.field_N, param3.field_N, param1.field_N, (byte) -127);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "cn.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
@@ -407,7 +407,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             ImageProducerRasterBuffer.field_q = ie.field_c.enterFullscreen(16776960);
             sd.a(2, 0);
           } else {
-            ImageProducerRasterBuffer.field_q = KeyboardInput.createFullscreenCanvas(640, (byte) -114, gf.field_b, 0, 480, 0);
+            ImageProducerRasterBuffer.field_q = KeyboardInput.createFullscreenCanvas(640, (byte) -114, GamePacketDiagnostics.field_b, 0, 480, 0);
           }
           if (ImageProducerRasterBuffer.field_q != null) {
             ea.a(ImageProducerRasterBuffer.field_q, 0);
@@ -467,7 +467,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var12 = stackIn_6_0 + Math.min(stackIn_6_1, Math.min(stackIn_6_2, stackIn_7_3));
             TextInputField.pushAndIntersectClip(param1.field_v + (param4 + param1.field_s), param1.field_m + param0, param1.field_x + (param0 + param1.field_m), param1.field_v + param4, true);
-            gf.field_e.a(1077952576, var10, var12, var10, this.field_o, var11);
+            GamePacketDiagnostics.field_e.a(1077952576, var10, var12, var10, this.field_o, var11);
             eh.popRasterState(false);
           }
           return;
@@ -714,7 +714,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
                 }
               }
               var15 = stackIn_21_0;
-              gf.field_e.a(this.getUnalignedTextOriginX(param3, param0, var14, -26318), var15 - var14, this.field_d >>> 24, this.field_d, var13.field_f, this.field_n + param3.field_m + (param4 + (param3.field_o + var13.field_i)), 11776);
+              GamePacketDiagnostics.field_e.a(this.getUnalignedTextOriginX(param3, param0, var14, -26318), var15 - var14, this.field_d >>> 24, this.field_d, var13.field_f, this.field_n + param3.field_m + (param4 + (param3.field_o + var13.field_i)), 11776);
             }
             eh.popRasterState(false);
             return;

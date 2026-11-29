@@ -70,7 +70,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           LabeledWidgetContainer.field_H = 0;
           wk.field_h = false;
           tb.field_N = 0;
-          ec.setAlternateMovementKeysWithIntGuard(-123, hk.field_q);
+          ec.setAlternateMovementKeysWithIntGuard(-123, SavedRasterState.field_q);
           ib.a((byte) -72);
           rl.field_c = param1;
           stackIn_5_0 = (bm.field_c == 0) && (9 == rl.field_c);
@@ -145,7 +145,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             ArrayBlockSupport.clearInts(ValidationStatusWidget.field_U, 0, 6);
             ArchiveSourceManager.field_i = 0;
           }
-          ad.field_a = ng.field_u;
+          StartupCanvasAndEntityShadows.field_a = ng.field_u;
           ng.field_u = 0;
           TormentMissionScript.field_n.setAsRasterTarget((byte) -20);
           r.field_a = 1;
@@ -156,7 +156,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           } else {
             ModalDialog.field_L = -1;
           }
-          ll.field_a = 0;
+          AccountValidationError.field_a = 0;
           ib.field_c = 0;
           DualLinkNode.field_o = 0;
           for (var2_intLifetime1 = 0; 3000 > var2_intLifetime1; var2_intLifetime1++) {
@@ -167,9 +167,9 @@ final class StandardContentDialog extends ContentTransitionDialog {
             InvasionMissionScript.field_w[var3Lifetime1] = null;
           }
           ti.field_f.setCoordinates(-1, 8360, -1);
-          ln.field_a = null;
-          ln.field_a = new id(GridPoint.field_h[bm.field_c][rl.field_c]);
-          TextHotspotBounds.a(ln.field_a, true);
+          AccountSessionSnapshot.field_a = null;
+          AccountSessionSnapshot.field_a = new id(GridPoint.field_h[bm.field_c][rl.field_c]);
+          TextHotspotBounds.a(AccountSessionSnapshot.field_a, true);
           if (0 > ti.field_f.field_e) {
             System.err.println("Map failed to set player position.");
             ti.field_f.setCoordinates(100, 8360, 100);
@@ -178,12 +178,12 @@ final class StandardContentDialog extends ContentTransitionDialog {
           ti.field_f.field_e = ti.field_f.field_e + 1;
           TextHotspotBounds.field_m[0] = new oj(ti.field_f, 0, rl.field_c);
           ki.field_c = null;
-          ki.field_c = new RgbSprite(ln.field_a.field_a, ln.field_a.field_d);
+          ki.field_c = new RgbSprite(AccountSessionSnapshot.field_a.field_a, AccountSessionSnapshot.field_a.field_d);
           ki.field_c.bindAsRenderTarget();
-          var2_intLifetime3 = ln.field_a.field_a;
-          var3Lifetime2 = ln.field_a.field_d;
+          var2_intLifetime3 = AccountSessionSnapshot.field_a.field_a;
+          var3Lifetime2 = AccountSessionSnapshot.field_a.field_d;
           var4 = 0;
-          var5 = ln.field_a.field_B;
+          var5 = AccountSessionSnapshot.field_a.field_B;
           for (var6 = 0; var2_intLifetime3 > var6; var6++) {
             for (var7 = 0; var7 < var3Lifetime2; var7++) {
               if (var5[var4++]) {
@@ -204,34 +204,34 @@ final class StandardContentDialog extends ContentTransitionDialog {
               }
             }
           } else {
-            le.field_D = 100 * ub.field_a[bm.field_c][rl.field_c] + 1500;
+            le.field_D = 100 * AccountConnectionPhase.field_a[bm.field_c][rl.field_c] + 1500;
           }
           if (om.field_b &&
             0 == bm.field_c) {
             if (rl.field_c == 3) {
-              wh.field_b[ll.field_a].field_c = 0.0;
-              wh.field_b[ll.field_a].field_j.setCoordinates(55, 8360, 83);
-              wh.field_b[ll.field_a].field_l.a(0.0, 0.0, 1);
-              wh.field_b[ll.field_a].field_e = 0;
-              wh.field_b[ll.field_a].field_h = 1;
-              wh.field_b[ll.field_a].field_i = 0;
-              ll.field_a = ll.field_a + 1;
+              wh.field_b[AccountValidationError.field_a].field_c = 0.0;
+              wh.field_b[AccountValidationError.field_a].field_j.setCoordinates(55, 8360, 83);
+              wh.field_b[AccountValidationError.field_a].field_l.a(0.0, 0.0, 1);
+              wh.field_b[AccountValidationError.field_a].field_e = 0;
+              wh.field_b[AccountValidationError.field_a].field_h = 1;
+              wh.field_b[AccountValidationError.field_a].field_i = 0;
+              AccountValidationError.field_a = AccountValidationError.field_a + 1;
             }
             if (rl.field_c == 5) {
               for (var6Lifetime1 = 0; var6Lifetime1 < 3; var6Lifetime1++) {
                 for (var7Lifetime1 = 0; var7Lifetime1 < 3; var7Lifetime1++) {
-                  wh.field_b[ll.field_a].field_c = 0.0;
-                  wh.field_b[ll.field_a].field_j.setCoordinates(var6Lifetime1 + 35, 8360, 36 + var7Lifetime1);
-                  wh.field_b[ll.field_a].field_l.a(0.0, 0.0, 1);
-                  wh.field_b[ll.field_a].field_e = 0;
-                  wh.field_b[ll.field_a].field_h = 3;
-                  wh.field_b[ll.field_a].field_i = 1;
-                  ll.field_a = ll.field_a + 1;
+                  wh.field_b[AccountValidationError.field_a].field_c = 0.0;
+                  wh.field_b[AccountValidationError.field_a].field_j.setCoordinates(var6Lifetime1 + 35, 8360, 36 + var7Lifetime1);
+                  wh.field_b[AccountValidationError.field_a].field_l.a(0.0, 0.0, 1);
+                  wh.field_b[AccountValidationError.field_a].field_e = 0;
+                  wh.field_b[AccountValidationError.field_a].field_h = 3;
+                  wh.field_b[AccountValidationError.field_a].field_i = 1;
+                  AccountValidationError.field_a = AccountValidationError.field_a + 1;
                 }
               }
             }
           }
-          ln.field_a.a(-2, 1);
+          AccountSessionSnapshot.field_a.a(-2, 1);
           ha.field_t = -1;
           FullscreenFocusCanvas.field_d = 0;
           if (bm.field_c == 0) {
@@ -290,8 +290,8 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           var6Lifetime3 = 0;
           var7Lifetime2 = 0;
-          for (var8 = 0; var8 < ln.field_a.field_h.length; var8++) {
-            var9 = ln.field_a.field_h[var8];
+          for (var8 = 0; var8 < AccountSessionSnapshot.field_a.field_h.length; var8++) {
+            var9 = AccountSessionSnapshot.field_a.field_h[var8];
             if (var9 != 0 &&
               (var6Lifetime3 & 1 << var9) == 0) {
               var7Lifetime2++;

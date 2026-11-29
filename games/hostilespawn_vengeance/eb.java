@@ -84,37 +84,37 @@ final class eb {
     final static boolean a(int param0) {
         if (param0 != 13372) {
           field_c = (AsyncUrlDownload) null;
-          if (-1 == jd.field_q) {
+          if (-1 == PendingScoreSubmission.field_q) {
             if (!re.c((byte) 33, 1)) {
               return false;
             }
-            jd.field_q = AsyncUrlDownload.field_g.readUnsignedByte(32270);
+            PendingScoreSubmission.field_q = AsyncUrlDownload.field_g.readUnsignedByte(32270);
             AsyncUrlDownload.field_g.field_i = 0;
           }
-          if (-2 == jd.field_q) {
+          if (-2 == PendingScoreSubmission.field_q) {
             if (!re.c((byte) 33, 2)) {
               return false;
             }
-            jd.field_q = AsyncUrlDownload.field_g.readUnsignedShort(8);
+            PendingScoreSubmission.field_q = AsyncUrlDownload.field_g.readUnsignedShort(8);
             AsyncUrlDownload.field_g.field_i = 0;
           }
-          return re.c((byte) 33, jd.field_q);
+          return re.c((byte) 33, PendingScoreSubmission.field_q);
         }
-        if (-1 == jd.field_q) {
+        if (-1 == PendingScoreSubmission.field_q) {
           if (!re.c((byte) 33, 1)) {
             return false;
           }
-          jd.field_q = AsyncUrlDownload.field_g.readUnsignedByte(32270);
+          PendingScoreSubmission.field_q = AsyncUrlDownload.field_g.readUnsignedByte(32270);
           AsyncUrlDownload.field_g.field_i = 0;
         }
-        if (-2 == jd.field_q) {
+        if (-2 == PendingScoreSubmission.field_q) {
           if (!re.c((byte) 33, 2)) {
             return false;
           }
-          jd.field_q = AsyncUrlDownload.field_g.readUnsignedShort(8);
+          PendingScoreSubmission.field_q = AsyncUrlDownload.field_g.readUnsignedShort(8);
           AsyncUrlDownload.field_g.field_i = 0;
         }
-        return re.c((byte) 33, jd.field_q);
+        return re.c((byte) 33, PendingScoreSubmission.field_q);
     }
 
     static {

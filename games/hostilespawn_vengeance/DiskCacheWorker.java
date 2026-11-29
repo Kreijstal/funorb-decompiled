@@ -202,7 +202,7 @@ final class DiskCacheWorker implements Runnable {
               decompiledCaughtException = decompiledCaughtParameter1;
               var2_ref = (Exception) (Object) decompiledCaughtException;
               var6 = (String) null;
-              ic.a((byte) -118, (String) null, (Throwable) ((Object) var2_ref));
+              PendingHighscoreLookup.a((byte) -118, (String) null, (Throwable) ((Object) var2_ref));
               decompiledRegionSelector1 = 0;
             }
             if (decompiledRegionSelector1 != 0) {
