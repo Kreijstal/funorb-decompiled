@@ -138,7 +138,7 @@ final class AwardListRequest extends IntrusiveNode {
     }
 
     final static void restoreSavedRasterState(int param0) {
-        uh var1 = (uh) (ReflectionCheckRequest.field_t.removeLast((byte) 100));
+        RasterStateSnapshot var1 = (RasterStateSnapshot) (ReflectionCheckRequest.field_t.removeLast((byte) 100));
         if (param0 > -52) {
           field_q = (int[]) null;
           if (var1 != null) {

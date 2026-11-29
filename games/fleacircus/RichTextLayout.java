@@ -45,7 +45,7 @@ final class RichTextLayout extends TextLayout {
           var7 = new LoginHandshakeValue(param5);
           var8 = new LoginHandshakeValue(param3);
           var9 = -9 / ((param4 + 67) / 33);
-          stackIn_1_0 = ak.pollAccountServiceHandshake(param1, 15021, param6, var7, param0, param2, var8);
+          stackIn_1_0 = AccountCreationStage.pollAccountServiceHandshake(param1, 15021, param6, var7, param0, param2, var8);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -120,7 +120,7 @@ final class RichTextLayout extends TextLayout {
         int var13 = fleas.field_A ? 1 : 0;
         int var8Lifetime1;
         int var9Lifetime1;
-        uh.field_m = ArchiveLoadProgress.loadBitmapSpriteFramesByName("frame_top", "commonui", param0, 101);
+        RasterStateSnapshot.field_m = ArchiveLoadProgress.loadBitmapSpriteFramesByName("frame_top", "commonui", param0, 101);
         ki.field_c = ArchiveLoadProgress.loadBitmapSpriteFramesByName("frame_bottom", "commonui", param0, 85);
         if (param2 != 31760) {
           return;
@@ -154,7 +154,7 @@ final class RichTextLayout extends TextLayout {
             var14 = var6[var9];
             IndexedSprite[] var10 = var14;
             for (var11_int = 0; var11_int < var14.length; var11_int++) {
-              var14[var11_int] = uk.a((byte) 84, var19[var11_int], var5[var9]);
+              var14[var11_int] = uk.copyIndexedSpriteWithPalette((byte) 84, var19[var11_int], var5[var9]);
             }
           }
           var9Lifetime1 = var17.field_t;

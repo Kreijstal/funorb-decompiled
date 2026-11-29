@@ -42,7 +42,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
               var3_int = param2;
             }
             var4 = new byte[var3_int];
-            param0.position = param0.position + qg.field_e.a(param0.payload, param0.position, 0, var3_int, var4, param1 - 1);
+            param0.position = param0.position + qg.field_e.decodeHuffmanBytes(param0.payload, param0.position, 0, var3_int, var4, param1 - 1);
             var5 = pg.decodeCp1252String(var3_int, 0, var4, param1);
             stackIn_3_0 = var5;
             return stackIn_3_0;
@@ -66,7 +66,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    public static void i(int param0) {
+    public static void clearDialogStatusReferences(int param0) {
         field_G = null;
         field_H = null;
         field_E = null;
@@ -98,7 +98,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         var6.drawWithOpacity(this.field_y + param1, param0 + this.field_z, this.field_F);
     }
 
-    final static byte[] a(int param0, String param1) {
+    final static byte[] readLocalizedGameTextResource(int param0, String param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -125,7 +125,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void d(boolean param0) {
+    final static void resetProgressDialogAndOverlay(boolean param0) {
         if (nb.field_a != null) {
           nb.field_a.snapAndPruneDialogs(-110);
         }
@@ -158,7 +158,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         try {
           var3_int = 1;
           if (param2 != -2) {
-            AlphaWidgetContainer.d(false);
+            AlphaWidgetContainer.resetProgressDialogAndOverlay(false);
           }
           while (param1 > 1) {
             if ((1 & param1) != 0) {

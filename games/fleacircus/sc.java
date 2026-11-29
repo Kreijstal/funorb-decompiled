@@ -22,7 +22,7 @@ final class sc {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {
-          var5 = ud.field_b;
+          var5 = OutgoingPacketState.field_b;
           var5.writeCipheredByte(param2 + 7, param0);
           var5.position = var5.position + 1;
           var4 = var5.position;
@@ -72,7 +72,7 @@ final class sc {
                 MidiPcmStream.field_H[~var2] = false;
               }
             }
-            ArchiveLoadStep.field_h = ak.field_e;
+            ArchiveLoadStep.field_h = AccountCreationStage.field_e;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -308,17 +308,17 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         field_v = null;
     }
 
-    final static ve getOrRefreshAccountNameValidation(String param0, int param1) {
+    final static AccountNameCheck getOrRefreshAccountNameValidation(String param0, int param1) {
         RuntimeException var2 = null;
         PlatformTaskDispatcher var3 = null;
-        ve stackIn_7_0 = null;
+        AccountNameCheck stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (AwtRasterBuffer.field_c.a(-48) &&
-            !param0.equals(AwtRasterBuffer.field_c.c(param1 - 16954))) {
+          if (AwtRasterBuffer.field_c.isComplete(-48) &&
+            !param0.equals(AwtRasterBuffer.field_c.getCheckedName(param1 - 16954))) {
             AwtRasterBuffer.field_c = DraggableWidgetContainer.a((byte) 68, param0);
           }
           if (param1 != -1) {

@@ -135,7 +135,7 @@ abstract class ByteStorage {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isPendingReflectionCheckReady(int param0) {
         ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;

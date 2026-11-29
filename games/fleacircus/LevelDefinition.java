@@ -130,7 +130,7 @@ final class LevelDefinition {
         }
         lc.field_u = -2147483648;
         FadingTooltip.field_L = -2147483648;
-        ak.field_f = 2147483647;
+        AccountCreationStage.field_f = 2147483647;
         ea.field_a = 2147483647;
         DiskArchiveRequest.field_D = 0;
     }

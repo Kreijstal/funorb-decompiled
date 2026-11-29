@@ -13,7 +13,7 @@ final class ol {
         if (param0 >= -98) {
           return (LoginHandshakeValue) null;
         }
-        return new LoginHandshakeValue(ti.a((byte) -120), BoundedRandomAccessFile.a(true));
+        return new LoginHandshakeValue(RetainedLoginText.getRetainedLoginText((byte) -120), BoundedRandomAccessFile.a(true));
     }
 
     public static void clearStaticReferences(boolean param0) {

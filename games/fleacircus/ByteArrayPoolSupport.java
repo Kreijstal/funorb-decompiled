@@ -214,23 +214,23 @@ final class ByteArrayPoolSupport {
         int var1 = 0;
         int var1Lifetime1;
         if (SoundEffectPlayback.field_l == -1) {
-          if (!ArchiveProvider.a(1, true)) {
+          if (!ArchiveProvider.ensureIncomingBytes(1, true)) {
             return false;
           }
           SoundEffectPlayback.field_l = AccountRequestState.field_a.readUnsignedByte(false);
           AccountRequestState.field_a.position = 0;
         }
         if (SoundEffectPlayback.field_l == -2) {
-          if (ArchiveProvider.a(2, true)) {
+          if (ArchiveProvider.ensureIncomingBytes(2, true)) {
             SoundEffectPlayback.field_l = AccountRequestState.field_a.readUnsignedShort((byte) -65);
             AccountRequestState.field_a.position = 0;
             var1 = -114 % ((param0 - 53) / 54);
-            return ArchiveProvider.a(SoundEffectPlayback.field_l, true);
+            return ArchiveProvider.ensureIncomingBytes(SoundEffectPlayback.field_l, true);
           }
           return false;
         }
         var1Lifetime1 = -114 % ((param0 - 53) / 54);
-        return ArchiveProvider.a(SoundEffectPlayback.field_l, true);
+        return ArchiveProvider.ensureIncomingBytes(SoundEffectPlayback.field_l, true);
     }
 
     static {

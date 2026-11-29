@@ -46,10 +46,10 @@ final class StrongCacheEntry extends WeightedCacheEntry {
           if (param0 <= 62) {
             return;
           }
-          var3 = (RankingRequest) (ak.field_d.beginForward((byte) 47));
+          var3 = (RankingRequest) (AccountCreationStage.field_d.beginForward((byte) 47));
           while (var3 != null) {
             if (var3.field_m != var2) {
-              var3 = (RankingRequest) (ak.field_d.nextForward((byte) -105));
+              var3 = (RankingRequest) (AccountCreationStage.field_d.nextForward((byte) -105));
               continue;
             }
             break;
@@ -87,7 +87,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
               var19[0][1 + var10 * 4] = kk.field_b[var11];
               var19[0][4 * var10 + 2] = RankingRequest.field_q[var11];
               var19[0][4 * var10 + 3] = vh.field_i[var11];
-              if (SoundCache.a(SocketConnector.field_c[var11], (byte) 7) &&
+              if (SoundCache.matchesLocalDisplayName(SocketConnector.field_c[var11], (byte) 7) &&
                 kk.field_b[var11] + RankingRequest.field_q[var11] + vh.field_i[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
@@ -105,7 +105,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
               var19[1][var14 * 4 + 1] = kk.field_b[var11Lifetime1];
               var19[1][4 * var14 + 2] = RankingRequest.field_q[var11Lifetime1];
               var19[1][3 + 4 * var14] = vh.field_i[var11Lifetime1];
-              if (SoundCache.a(SocketConnector.field_c[var11Lifetime1], (byte) 7) &&
+              if (SoundCache.matchesLocalDisplayName(SocketConnector.field_c[var11Lifetime1], (byte) 7) &&
                 0 == vh.field_i[var11Lifetime1] + (RankingRequest.field_q[var11Lifetime1] + kk.field_b[var11Lifetime1])) {
                 var6[1][var14] = null;
                 var14--;

@@ -57,7 +57,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static void e(byte param0) {
+    final static void queueReflectionCheckReplies(byte param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
         BitPacketBuffer var1 = null;
@@ -66,19 +66,19 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         int var3 = 0;
         var3 = fleas.field_A ? 1 : 0;
         try {
-          var1 = ud.field_b;
-          while (ByteStorage.a(-101)) {
+          var1 = OutgoingPacketState.field_b;
+          while (ByteStorage.isPendingReflectionCheckReady(-101)) {
             var1.writeCipheredByte(8, 8);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            PcmOutputWorker.a(var1, false);
-            ud.field_b.backpatchByteLength((byte) -80, var1.position - var2);
+            PcmOutputWorker.writeReadyReflectionCheckResults(var1, false);
+            OutgoingPacketState.field_b.backpatchByteLength((byte) -80, var1.position - var2);
           }
           if (param0 == -41) {
             return;
           }
-          ImageProducerRasterBuffer.e((byte) -119);
+          ImageProducerRasterBuffer.queueReflectionCheckReplies((byte) -119);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -174,7 +174,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           var2 = "tuhstatbut";
           var3 = "rvnadlm";
           var4 = -1L;
-          uk.a(var3, var4, 0, param1, var2);
+          uk.writeBrowserCookie(var3, var4, 0, param1, var2);
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "bj.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

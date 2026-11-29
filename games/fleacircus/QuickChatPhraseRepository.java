@@ -104,7 +104,7 @@ final class QuickChatPhraseRepository {
     }
 
     final static void showAccountNoticeInLoginDialog(int param0) {
-        ak.field_a.replaceContent(new GuestPlayConfirmationForm(), 26034);
+        AccountCreationStage.field_a.replaceContent(new GuestPlayConfirmationForm(), 26034);
         if (param0 != 16) {
           QuickChatPhraseRepository.showAccountNoticeInLoginDialog(17);
         }

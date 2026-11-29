@@ -21,10 +21,10 @@ abstract class SpriteGeometry extends DualLinkNode {
 
     final static RgbSprite[] a(int param0, int param1, int param2, int param3, int param4) {
         if (param2 == -2843) {
-          return ud.a(param3, 3, param2 + 7558, 1, 1, param4, param1, 1, param0);
+          return OutgoingPacketState.buildBeveledNineSliceFrame(param3, 3, param2 + 7558, 1, 1, param4, param1, 1, param0);
         }
         field_y = -101;
-        return ud.a(param3, 3, param2 + 7558, 1, 1, param4, param1, 1, param0);
+        return OutgoingPacketState.buildBeveledNineSliceFrame(param3, 3, param2 + 7558, 1, 1, param4, param1, 1, param0);
     }
 
     final static String f(int param0) {
@@ -35,7 +35,7 @@ abstract class SpriteGeometry extends DualLinkNode {
     }
 
     final static void a(boolean param0, int param1) {
-        AwtRasterBuffer.field_c.a(param0, 10518);
+        AwtRasterBuffer.field_c.complete(param0, 10518);
         if (param1 <= 43) {
           SpriteGeometry.a(19, 19, 119, 12, 2);
         }

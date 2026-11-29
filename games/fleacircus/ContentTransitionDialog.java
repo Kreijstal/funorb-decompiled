@@ -5,7 +5,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     private int field_ab;
     private UiComponent field_ib;
     private int field_eb;
-    private ak field_fb;
+    private AccountCreationStage field_fb;
     static int field_db;
     private AlphaWidgetContainer field_hb;
     private int field_cb;
@@ -35,7 +35,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     final static void a(ResourceArchive param0, ResourceArchive param1, boolean param2, byte param3, ResourceArchive param4) {
         try {
           AwtRasterBuffer.field_c = DraggableWidgetContainer.a((byte) 68, "");
-          AwtRasterBuffer.field_c.a(false, 10518);
+          AwtRasterBuffer.field_c.complete(false, 10518);
           RichTextLayout.a(param4, param1, param3 ^ 31756, param0);
           if (param3 != 28) {
             ContentTransitionDialog.c(2, -119, 119);
@@ -198,12 +198,12 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     final static void d(boolean param0) {
         if (!param0) {
           ol.field_d = new AccountRegistrationPanel();
-          ak.field_a.replaceContent(ol.field_d, 26034);
+          AccountCreationStage.field_a.replaceContent(ol.field_d, 26034);
           return;
         }
         field_jb = (String) null;
         ol.field_d = new AccountRegistrationPanel();
-        ak.field_a.replaceContent(ol.field_d, 26034);
+        AccountCreationStage.field_a.replaceContent(ol.field_d, 26034);
     }
 
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {

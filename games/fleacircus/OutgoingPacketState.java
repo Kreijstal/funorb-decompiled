@@ -4,12 +4,12 @@
 import java.io.*;
 import java.util.*;
 
-final class ud {
+final class OutgoingPacketState {
     static BitPacketBuffer field_b;
     static boolean field_c;
     static String field_a;
 
-    final static RgbSprite[] a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static RgbSprite[] buildBeveledNineSliceFrame(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         int var14 = 0;
         int var9;
         RgbSprite[] var10;
@@ -47,7 +47,7 @@ final class ud {
         }
         var11Lifetime1 = 0;
         if (param2 != 4715) {
-          ud.clearStaticReferences((byte) 104);
+          OutgoingPacketState.clearStaticReferences((byte) 104);
         }
         while (param3 > var11Lifetime1) {
           for (var12Lifetime2 = 0; var12Lifetime2 < var9; var12Lifetime2++) {
@@ -87,7 +87,7 @@ final class ud {
         field_a = null;
     }
 
-    final static void a(String param0, Throwable param1, int param2) {
+    final static void reportClientError(String param0, Throwable param1, int param2) {
         try {
           PlatformTaskDispatcher stackIn_13_0;
           java.net.URL stackIn_13_1;
@@ -124,13 +124,13 @@ final class ud {
             var8 = tj.replaceAllOccurrences("@", var7, "%40", (byte) -66);
             var9 = tj.replaceAllOccurrences("&", var8, "%26", (byte) -66);
             var10 = tj.replaceAllOccurrences("#", var9, "%23", (byte) -66);
-            if (tb.field_d == null) {
+            if (IncomingPacketSupport.field_d == null) {
               return;
             }
             stackIn_13_0 = ReflectionCheckRequest.field_i;
             stackIn_13_1 = null;
             stackIn_13_2 = null;
-            stackIn_13_3 = tb.field_d.getCodeBase();
+            stackIn_13_3 = IncomingPacketSupport.field_d.getCodeBase();
             stackIn_13_4 = new StringBuilder().append("clienterror.ws?c=").append(SecondaryNodeDequeIterator.field_a).append("&u=");
             if (GameSubmissionPackets.field_b == null) {
               stackIn_14_1 = null;
@@ -161,7 +161,7 @@ final class ud {
         }
     }
 
-    final static boolean a(int param0, CharSequence param1) {
+    final static boolean isValidDisplayName(int param0, CharSequence param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -188,7 +188,7 @@ final class ud {
         }
     }
 
-    final static void b(byte param0) {
+    final static void initializeGameMenuDecorations(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;

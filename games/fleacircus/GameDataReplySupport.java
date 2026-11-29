@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class q {
+final class GameDataReplySupport {
     static int field_d;
     static IndexedSprite field_c;
     static int[] field_a;
     static String[] field_b;
 
-    final static String a(CharSequence param0, boolean param1) {
+    final static String getDisplayNameCandidateError(CharSequence param0, boolean param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -16,7 +16,7 @@ final class q {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param1) {
-            q.a(false);
+            GameDataReplySupport.handleBinarySubmissionResponse(false);
           }
           stackIn_3_0 = DefaultTextWidgetRenderer.a(param0, false, 0);
           return stackIn_3_0;
@@ -34,14 +34,14 @@ final class q {
         }
     }
 
-    final static ResourceArchive a(int param0, int param1) {
+    final static ResourceArchive openGameResourceArchive(int param0, int param1) {
         if (param0 != 8192) {
           return (ResourceArchive) null;
         }
         return WeightedLruCache.openCachedResourceArchive(false, param1, false, 1, true, param0 - 8191);
     }
 
-    final static void a(boolean param0) {
+    final static void handleBinarySubmissionResponse(boolean param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -82,7 +82,7 @@ final class q {
             return;
           }
           if (1 != var2) {
-            ud.a("A1: " + ak.formatPacketDiagnostic(true), (Throwable) null, 0);
+            OutgoingPacketState.reportClientError("A1: " + AccountCreationStage.formatPacketDiagnostic(true), (Throwable) null, 0);
             BufferedRandomAccessFile.c(-28354);
             return;
           }
@@ -108,11 +108,11 @@ final class q {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearGameDataSupportReferences(byte param0) {
         field_b = null;
         field_a = null;
         if (param0 != -127) {
-          q.a(30, 25);
+          GameDataReplySupport.openGameResourceArchive(30, 25);
           field_c = null;
           return;
         }

@@ -33,7 +33,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               ContentTransitionDialog.d(false);
             } else {
               if (this.field_I == param4) {
-                ak.a(65);
+                AccountCreationStage.a(65);
               }
             }
           } else {
@@ -98,14 +98,14 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
                 var10 = (String) null;
                 cf.field_c = TextFieldValidator.createCredentialsForLoginType(false, QuickChatPhraseDefinition.field_w, (byte) 84, (String) null, param1);
               }
-              ud.field_b.position = 0;
-              ud.field_b.writeByte(-11, 14);
-              ud.field_b.writeByte(-11, cf.field_c.getCredentialType(true).field_c);
+              OutgoingPacketState.field_b.position = 0;
+              OutgoingPacketState.field_b.writeByte(-11, 14);
+              OutgoingPacketState.field_b.writeByte(-11, cf.field_c.getCredentialType(true).field_c);
               SingleChildWidgetContainer.b((byte) 41, -1);
               ResourceArchive.field_k = ValidationStatusIcon.field_P;
             }
             if (ResourceArchive.field_k == ValidationStatusIcon.field_P &&
-              ArchiveProvider.a(1, true)) {
+              ArchiveProvider.ensureIncomingBytes(1, true)) {
               var6_int = AccountRequestState.field_a.readUnsignedByte(false);
               if (var6_int == 0) {
                 ResourceArchive.field_k = UsernameLoginCredentials.field_h;
@@ -117,7 +117,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               AccountRequestState.field_a.position = 0;
             }
             if (UsernameLoginCredentials.field_h == ResourceArchive.field_k &&
-              ArchiveProvider.a(8, true)) {
+              ArchiveProvider.ensureIncomingBytes(8, true)) {
               ug.field_a = AccountRequestState.field_a.readLong(-71);
               AccountRequestState.field_a.position = 0;
               LoginPacketSupport.writeLoginHandshakePacket(param2, -120, cf.field_c, param4, param0);
@@ -125,7 +125,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             }
             boolean decompiledFrameRemainder0 = true;
             if (ArchiveRequest.field_w == ResourceArchive.field_k &&
-              ArchiveProvider.a(1, true)) {
+              ArchiveProvider.ensureIncomingBytes(1, true)) {
               var6_intLifetime1 = AccountRequestState.field_a.readUnsignedByte(false);
               be.field_a = var6_intLifetime1;
               AccountRequestState.field_a.position = 0;
@@ -180,7 +180,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               }
               b.field_e = AccountRequestState.field_a.readString(0);
               var12 = (CharSequence) ((Object) b.field_e);
-              ma.field_a = uk.a(92, var12);
+              ma.field_a = uk.normalizeAccountName(92, var12);
               nb.field_h = AccountRequestState.field_a.readUnsignedByte(false);
               ResourceArchive.field_k = QuickChatParameterType.field_b;
               if (cf.field_c.getCredentialType(true) == WhirlpoolHasher.field_g) {
@@ -213,7 +213,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               if (0 < MusicPatch.field_q) {
                 ViewportSizingController.field_m = true;
               }
-              ud.field_b.initializeIsaacCipher(ue.field_a, (byte) 12);
+              OutgoingPacketState.field_b.initializeIsaacCipher(ue.field_a, (byte) 12);
               for (var8Lifetime1 = 0; 4 > var8Lifetime1; var8Lifetime1++) {
                 ue.field_a[var8Lifetime1] = ue.field_a[var8Lifetime1] + 50;
               }

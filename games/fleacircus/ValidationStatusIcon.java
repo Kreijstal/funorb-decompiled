@@ -101,7 +101,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("error_js5io", 0);
                 if (null != var2) {
-                  oc.field_b = ab.decodeCp1252Bytes(0, var2);
+                  HuffmanDecoder.field_b = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("error_js5connect_full", 0);
                 if (null != var2) {
@@ -1153,7 +1153,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("connectionlost_withreason", 0);
                 if (null != var2) {
-                  ud.field_a = ab.decodeCp1252Bytes(0, var2);
+                  OutgoingPacketState.field_a = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("passwordverificationrequired", 0);
                 if (var2 != null) {
@@ -1165,7 +1165,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("retry", 0);
                 if (var2 != null) {
-                  uh.field_o = ab.decodeCp1252Bytes(0, var2);
+                  RasterStateSnapshot.field_o = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("back", 0);
                 if (var2 != null) {
@@ -1947,7 +1947,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("highscores", 0);
                 if (var2 != null) {
-                  uh.field_t = ab.decodeCp1252Bytes(0, var2);
+                  RasterStateSnapshot.field_t = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("rankings", 0);
                 if (var2 != null) {
@@ -2601,15 +2601,15 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("members_expansion_benefits,0", 0);
                 if (var2 != null) {
-                  ak.field_b[0] = ab.decodeCp1252Bytes(0, var2);
+                  AccountCreationStage.field_b[0] = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("members_expansion_benefits,1", 0);
                 if (null != var2) {
-                  ak.field_b[1] = ab.decodeCp1252Bytes(0, var2);
+                  AccountCreationStage.field_b[1] = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("members_expansion_benefits,2", 0);
                 if (var2 != null) {
-                  ak.field_b[2] = ab.decodeCp1252Bytes(0, var2);
+                  AccountCreationStage.field_b[2] = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("members_expansion_price_top", 0);
                 if (var2 != null) {
@@ -2729,11 +2729,11 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("fs_unavailable_try_signed_applet", 0);
                 if (var2 != null) {
-                  sa.field_b = ab.decodeCp1252Bytes(0, var2);
+                  LoadingMessageSupport.field_b = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("fs_focus", 0);
                 if (null != var2) {
-                  oc.field_c = ab.decodeCp1252Bytes(0, var2);
+                  HuffmanDecoder.field_c = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("fs_focus_or_resolution", 0);
                 if (null != var2) {
@@ -2797,15 +2797,15 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("hs_mode_name,0", 0);
                 if (var2 != null) {
-                  q.field_b[0] = ab.decodeCp1252Bytes(0, var2);
+                  GameDataReplySupport.field_b[0] = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("hs_mode_name,1", 0);
                 if (null != var2) {
-                  q.field_b[1] = ab.decodeCp1252Bytes(0, var2);
+                  GameDataReplySupport.field_b[1] = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("hs_mode_name,2", 0);
                 if (var2 != null) {
-                  q.field_b[2] = ab.decodeCp1252Bytes(0, var2);
+                  GameDataReplySupport.field_b[2] = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = LoginHandshakeValue.readNamedTextResource("rating_mode_name,0", 0);
                 if (null != var2) {

@@ -38,7 +38,7 @@ class DefaultTextWidgetRenderer implements ComponentLayout, TextWidgetRenderer {
             return stackIn_3_0;
           }
           for (var4 = param2; param0.length() > var4; var4++) {
-            if (!ArchiveProvider.a(45, param0.charAt(var4))) {
+            if (!ArchiveProvider.isNameCharacterOrSeparator(45, param0.charAt(var4))) {
               stackIn_10_0 = LoginBufferState.field_b;
               return stackIn_10_0;
             }

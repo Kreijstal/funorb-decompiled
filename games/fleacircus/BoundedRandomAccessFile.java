@@ -25,7 +25,7 @@ final class BoundedRandomAccessFile {
         if (!param0) {
           field_g = (PcmSample) null;
         }
-        return !AwtRasterBuffer.field_c.a(-19) ? true : false;
+        return !AwtRasterBuffer.field_c.isComplete(-19) ? true : false;
     }
 
     protected final void finalize() throws Throwable {
@@ -68,9 +68,9 @@ final class BoundedRandomAccessFile {
             }
             if (var3_int != 0) {
               if (NetworkArchiveRequest.field_D) {
-                param0 = ModalDialog.substituteIndexedPlaceholders(ud.field_a, new String[]{param0}, true);
+                param0 = ModalDialog.substituteIndexedPlaceholders(OutgoingPacketState.field_a, new String[]{param0}, true);
               }
-              if (ud.field_c) {
+              if (OutgoingPacketState.field_c) {
                 param0 = BufferedRandomAccessFile.field_e;
               }
               FadingTooltip.field_x.showResult((byte) -97, param1, param0);

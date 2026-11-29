@@ -56,7 +56,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         try {
           AccountServiceResult.field_d = param2;
           InteractiveWidget.field_C = param0;
-          q.field_d = param1;
+          GameDataReplySupport.field_d = param1;
           if (param3) {
             EmailFormatValidator.clearStaticReferences((byte) 109);
           }

@@ -135,7 +135,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         var5.field_t = param2;
         var5.field_q = param3;
         ResizableModalDialog.field_S.addLast(param0, var5);
-        ak.writeHighscoreTableRequest(-14722, var5, param1);
+        AccountCreationStage.writeHighscoreTableRequest(-14722, var5, param1);
         return var5;
     }
 
@@ -186,7 +186,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
               var7 += 16;
             }
             PendingBinarySubmission.field_m[var1_int] = var5;
-            uh.field_n[var1_int] = var6;
+            RasterStateSnapshot.field_n[var1_int] = var6;
             lc.field_v[var1_int] = var7;
             AccountRegistrationPanel.field_G[var1_int] = var8;
           }

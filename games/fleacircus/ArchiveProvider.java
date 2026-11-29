@@ -9,7 +9,7 @@ abstract class ArchiveProvider {
     static String[] field_a;
     static PcmSample field_d;
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isNameCharacterOrSeparator(int param0, char param1) {
         if (Character.isISOControl(param1)) {
           return false;
         }
@@ -27,7 +27,7 @@ abstract class ArchiveProvider {
         return true;
     }
 
-    final static boolean a(int param0, boolean param1) {
+    final static boolean ensureIncomingBytes(int param0, boolean param1) {
         try {
           if (AccountRequestState.field_a.position >= param0) {
             return true;
@@ -72,7 +72,7 @@ abstract class ArchiveProvider {
 
     abstract int getGroupRequestProgressPercent(int param0, byte param1);
 
-    final static void a(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void sortRankingRowRange(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var11 = 0;
         int incrementValue$0 = 0;
         int stackIn_24_0 = 0;
@@ -125,8 +125,8 @@ abstract class ArchiveProvider {
                 }
               }
             }
-            ArchiveProvider.a(param0, param1, var8, param3, param4, param5, var9);
-            ArchiveProvider.a(param0, var8, param2, -3300, var10, param5, param6);
+            ArchiveProvider.sortRankingRowRange(param0, param1, var8, param3, param4, param5, var9);
+            ArchiveProvider.sortRankingRowRange(param0, var8, param2, -3300, var10, param5, param6);
             return;
           }
           for (var7_intLifetime1 = param2 - 1; param1 < var7_intLifetime1; var7_intLifetime1--) {

@@ -28,7 +28,7 @@ final class PasswordValidator extends TextFieldValidator {
           }
           var8 = new AccountCreationResultPanel(nb.field_a, param4);
           nb.field_a.showDialog(var8, (byte) -35);
-          if (ti.b(10618)) {
+          if (RetainedLoginText.isAppletStartupMarked(10618)) {
             var8.showAccountCreationConnectionFailure((byte) -114);
             return true;
           }

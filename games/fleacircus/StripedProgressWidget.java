@@ -56,7 +56,7 @@ final class StripedProgressWidget extends UiComponent {
         return var14;
     }
 
-    final static void a(int param0, String param1) {
+    final static void requestAccountLegalPage(int param0, String param1) {
         ReflectionCheckRequest.field_m = param1;
         if (param0 != -15493) {
           return;
@@ -116,7 +116,7 @@ final class StripedProgressWidget extends UiComponent {
           var4_long = 0L;
           if (param2 != -35) {
             var7 = (String) null;
-            StripedProgressWidget.a(63, (String) null);
+            StripedProgressWidget.requestAccountLegalPage(63, (String) null);
           }
           var6 = null;
           if (param3.indexOf('@') != -1) {
@@ -164,7 +164,7 @@ final class StripedProgressWidget extends UiComponent {
         }
     }
 
-    final static int k(int param0) {
+    final static int pollNoticeMenuAction(int param0) {
         int stackIn_12_0 = 0;
         int stackIn_28_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -337,7 +337,7 @@ final class StripedProgressWidget extends UiComponent {
         }
     }
 
-    final static void a(byte param0) {
+    final static void advanceStartupLogoTick(byte param0) {
         if (BeveledMenuButton.field_z != 0 - SecondaryNodeDeque.field_c &&
           BeveledMenuButton.field_z != -SecondaryNodeDeque.field_c + 250) {
         }
@@ -357,10 +357,10 @@ final class StripedProgressWidget extends UiComponent {
         this.field_M = new RgbSprite(this.field_j >> 1, this.field_j);
     }
 
-    final static boolean i(int param0) {
+    final static boolean shouldPollGameLogin(int param0) {
         boolean stackIn_7_0 = false;
         if (param0 != 10) {
-          StripedProgressWidget.k(67);
+          StripedProgressWidget.pollNoticeMenuAction(67);
         }
         stackIn_7_0 = (10 <= HighscoreSubmission.field_t) && (!PcmResampler.field_f) && (!DiskArchiveRequest.j(32391));
         return stackIn_7_0;

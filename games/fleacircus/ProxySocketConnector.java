@@ -396,7 +396,7 @@ final class ProxySocketConnector extends SocketConnector {
               }
             }
             if (decompiledFrameRemainder0) {
-              if (tb.field_a.indexOf(var5Lifetime1) == -1) {
+              if (IncomingPacketSupport.field_a.indexOf(var5Lifetime1) == -1) {
                 stackIn_47_0 = ValidationStatusIcon.field_M;
                 return stackIn_47_0;
               }

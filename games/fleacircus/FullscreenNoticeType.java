@@ -341,7 +341,7 @@ final class FullscreenNoticeType {
           RegistrationAgreementPane.drawNineSliceFrame(stackIn_103_0, stackIn_104_1, 86, MusicPatchEnvelope.field_b.field_l, MusicPatchEnvelope.field_b.field_d, MusicPatchEnvelope.field_b.field_n);
           QuickChatPhraseDefinition.field_t[4].draw(582, 367);
           stackIn_106_0 = MatchingFieldValidator.field_p;
-          stackIn_106_1 = tb.field_e.toLowerCase();
+          stackIn_106_1 = IncomingPacketSupport.field_e.toLowerCase();
           stackIn_106_2 = 5 + (7 + MusicPatchEnvelope.field_b.field_l);
           stackIn_106_3 = var9Lifetime6;
           stackIn_106_4 = MusicPatchEnvelope.field_b.containsPointer((byte) 127);
@@ -358,7 +358,7 @@ final class FullscreenNoticeType {
           var13 = ModalDialog.substituteIndexedPlaceholders(ViewportSizingController.field_s, new String[]{Integer.toString(MenuSelectionInput.field_f), Integer.toString((int) AwardListRequest.field_m[fleas.field_E][var1_int].field_e)}, true);
           var14 = ModalDialog.substituteIndexedPlaceholders(SocketConnector.field_h, new String[]{Integer.toString(MenuControl.field_b)}, true);
           var15 = ModalDialog.substituteIndexedPlaceholders(SoundEffectPlayback.field_i, new String[]{Integer.toString(RichTextLayout.field_f ^ MenuControl.field_p.field_b)}, true);
-          var16 = ve.field_d;
+          var16 = AccountNameCheck.field_d;
           var17 = 3 + (int)(1.5 * (double)var16.field_H);
           var18 = 0;
           var19 = -1;
@@ -371,7 +371,7 @@ final class FullscreenNoticeType {
           var21 = ModalDialog.substituteIndexedPlaceholders(lf.field_b, new String[]{var20}, true);
           var16.drawString(ModalDialog.substituteIndexedPlaceholders(var21, new String[]{"C8BA91"}, true), 120, var16.field_H + 425 + var17, var18, var19);
           ol.field_f.field_l = 250;
-          ol.field_f.field_x = ve.field_d;
+          ol.field_f.field_x = AccountNameCheck.field_d;
           ol.field_f.field_a = 425 + var17 - 4;
           ol.field_f.field_z = -1;
           ol.field_f.drawSpriteToggle((byte) -60);

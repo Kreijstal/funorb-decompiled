@@ -153,7 +153,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             FadingTooltip.field_x.closeDialog(-22645);
           }
           lg.field_b = new LoginPanel(param1, param2, false, true, true);
-          ak.field_a.replaceContent(lg.field_b, 26034);
+          AccountCreationStage.field_a.replaceContent(lg.field_b, 26034);
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ij.DA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

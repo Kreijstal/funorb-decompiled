@@ -1,27 +1,27 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ti {
+final class RetainedLoginText {
     static String field_a;
     static String field_b;
 
-    final static String a(byte param0) {
+    final static String getRetainedLoginText(byte param0) {
         if (WeightedCacheEntry.field_v == MenuControl.field_f) {
           return PendingBinarySubmission.field_o;
         }
-        if (!AwtRasterBuffer.field_c.a(-117)) {
-          return AwtRasterBuffer.field_c.c(-16955);
+        if (!AwtRasterBuffer.field_c.isComplete(-117)) {
+          return AwtRasterBuffer.field_c.getCheckedName(-16955);
         }
         int var1 = 76 % ((param0 + 86) / 33);
         if (MenuControl.field_f != StandardContentDialog.field_kb) {
           return aa.field_s;
         }
-        return AwtRasterBuffer.field_c.c(-16955);
+        return AwtRasterBuffer.field_c.getCheckedName(-16955);
     }
 
-    final static boolean b(int param0) {
+    final static boolean isAppletStartupMarked(int param0) {
         if (param0 != 10618) {
-          ti.a((byte) -1);
+          RetainedLoginText.getRetainedLoginText((byte) -1);
           return ma.isAppletStartupMarkerSet(-120, BoundedRandomAccessFile.getApplet((byte) -77));
         }
         return ma.isAppletStartupMarkerSet(-120, BoundedRandomAccessFile.getApplet((byte) -77));

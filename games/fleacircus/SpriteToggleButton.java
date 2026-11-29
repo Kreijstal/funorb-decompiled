@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class SpriteToggleButton extends MenuControl {
-    static ak field_w;
+    static AccountCreationStage field_w;
     private IndexedSprite field_r;
     int field_z;
     private String field_q;
@@ -81,7 +81,7 @@ final class SpriteToggleButton extends MenuControl {
             var3[-var4 + (-1 + var2_int)] = param0.charAt(var4);
           }
           if (param1 != 5) {
-            field_w = (ak) null;
+            field_w = (AccountCreationStage) null;
           }
           stackIn_7_0 = new String(var3);
           return stackIn_7_0;
@@ -116,7 +116,7 @@ final class SpriteToggleButton extends MenuControl {
     }
 
     static {
-        field_w = new ak();
+        field_w = new AccountCreationStage();
         field_u = new int[5];
     }
 }

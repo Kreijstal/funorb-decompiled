@@ -65,16 +65,16 @@ final class LoginPacketSupport {
           lc.writeClientRandomSeed(LoginBufferState.field_i, (byte) -113);
           LoginBufferState.field_i.writeShort((byte) 99, param3);
           param2.writeCredentialPayload(LoginBufferState.field_i, (byte) -100);
-          ud.field_b.position = 0;
+          OutgoingPacketState.field_b.position = 0;
           if (param0) {
-            ud.field_b.writeByte(-11, 18);
+            OutgoingPacketState.field_b.writeByte(-11, 18);
           } else {
-            ud.field_b.writeByte(-11, 16);
+            OutgoingPacketState.field_b.writeByte(-11, 16);
           }
-          ud.field_b.position = ud.field_b.position + 2;
-          var6 = ud.field_b.position;
-          ud.field_b.writeInt(IsaacRandom.field_j, (byte) -125);
-          ud.field_b.writeLong(-108, EditableTextField.field_P);
+          OutgoingPacketState.field_b.position = OutgoingPacketState.field_b.position + 2;
+          var6 = OutgoingPacketState.field_b.position;
+          OutgoingPacketState.field_b.writeInt(IsaacRandom.field_j, (byte) -125);
+          OutgoingPacketState.field_b.writeLong(-108, EditableTextField.field_P);
           var7 = 0;
           if (ViewportSizingController.field_m) {
             var7 = var7 | 1;
@@ -88,17 +88,17 @@ final class LoginPacketSupport {
           if (MusicPatch.field_p != null) {
             var7 = var7 | 16;
           }
-          ud.field_b.writeByte(-11, var7);
+          OutgoingPacketState.field_b.writeByte(-11, var7);
           var8 = ArchiveNetworkClient.readSavedAppletSettings(0, BoundedRandomAccessFile.getApplet((byte) -75));
           if (var8 == null) {
             var8 = "";
           }
-          ud.field_b.writeString(116, var8);
+          OutgoingPacketState.field_b.writeString(116, var8);
           if (null != MusicPatch.field_p) {
-            ud.field_b.writePrefixedString(MusicPatch.field_p, (byte) -87);
+            OutgoingPacketState.field_b.writePrefixedString(MusicPatch.field_p, (byte) -87);
           }
-          CachedArchiveSource.a(fj.field_c, -111, LoginBufferState.field_i, ud.field_b, MusicPatchEnvelope.field_k);
-          ud.field_b.backpatchShortLength((byte) 119, -var6 + ud.field_b.position);
+          CachedArchiveSource.a(fj.field_c, -111, LoginBufferState.field_i, OutgoingPacketState.field_b, MusicPatchEnvelope.field_k);
+          OutgoingPacketState.field_b.backpatchShortLength((byte) 119, -var6 + OutgoingPacketState.field_b.position);
           SingleChildWidgetContainer.b((byte) 41, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -69,7 +69,7 @@ final class LoginMethodCookie {
     }
 
     final static void dismissProgressDialog(int param0) {
-        AlphaWidgetContainer.d(true);
+        AlphaWidgetContainer.resetProgressDialogAndOverlay(true);
         if (param0 >= -71) {
           LoginMethodCookie.dismissProgressDialog(-58);
         }
@@ -80,7 +80,7 @@ final class LoginMethodCookie {
           return;
         }
         try {
-          uk.a(this.field_a, 31536000L, 0, param1, "jagex-last-login-method");
+          uk.writeBrowserCookie(this.field_a, 31536000L, 0, param1, "jagex-last-login-method");
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "wh.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

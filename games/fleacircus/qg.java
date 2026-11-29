@@ -7,7 +7,7 @@ final class qg {
     static qc field_b;
     static String[] field_d;
     static PcmStreamMixer field_f;
-    static oc field_e;
+    static HuffmanDecoder field_e;
 
     public static void clearStaticReferences(boolean param0) {
         field_f = null;
@@ -23,7 +23,7 @@ final class qg {
     final static boolean allowsFanAirflow(char param0, int param1) {
         boolean stackIn_7_0 = false;
         if (param1 >= -38) {
-          field_e = (oc) null;
+          field_e = (HuffmanDecoder) null;
         }
         stackIn_7_0 = (0 == param0) || (param0 == 18);
         return stackIn_7_0;

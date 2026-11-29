@@ -8,7 +8,7 @@ abstract class AwtRasterBuffer {
     static StringBuilder field_a;
     int field_h;
     static RgbSprite field_d;
-    static ve field_c;
+    static AccountNameCheck field_c;
     static DisplayNameSelectionPanel field_e;
 
     final void setAsRasterTarget(byte param0) {

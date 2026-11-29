@@ -158,7 +158,7 @@ final class GameMenuController {
           this.drawHighscores(73);
         }
         if (!DiskArchiveRequest.c((byte) 32)) {
-          ve.field_d.drawParagraph(qi.field_a, 195, -31 + AwardListRequest.field_j[2], 250, 100, 0, -1, 1, 0, ve.field_d.field_N);
+          AccountNameCheck.field_d.drawParagraph(qi.field_a, 195, -31 + AwardListRequest.field_j[2], 250, 100, 0, -1, 1, 0, AccountNameCheck.field_d.field_N);
         } else {
           var3.drawParagraph(sc.field_b, 190, AwardListRequest.field_j[2] - 120, 260, 100, 0, -1, 1, 0, var3.field_N);
         }
@@ -498,18 +498,18 @@ final class GameMenuController {
             var3 = ek.field_c;
           } else if (2 == var4) {
             var2Lifetime1 = ViewportSizingController.field_g;
-            var3 = uh.field_k;
+            var3 = RasterStateSnapshot.field_k;
           } else if (4 != var4 &&
             var4 != 5) {
             if (var4 == 6) {
-              var3 = uh.field_k;
+              var3 = RasterStateSnapshot.field_k;
               var2Lifetime1 = MusicPatchEnvelope.field_a;
             } else if (9 != var4) {
               var3 = null;
               var2Lifetime1 = null;
             } else {
               var2Lifetime1 = lc.field_t;
-              var3 = uh.field_k;
+              var3 = RasterStateSnapshot.field_k;
             }
           } else {
             var2Lifetime1 = ReflectionCheckRequest.field_j;
@@ -679,10 +679,10 @@ final class GameMenuController {
           if (var3 != 0) {
             var10 = ri.field_u;
           }
-          ve.field_d.drawParagraph(var10, var4 + 5, var5, -10 + var6Lifetime1, var7, 1, -1, 0, 0, ve.field_d.field_N);
+          AccountNameCheck.field_d.drawParagraph(var10, var4 + 5, var5, -10 + var6Lifetime1, var7, 1, -1, 0, 0, AccountNameCheck.field_d.field_N);
           if (DiskArchiveRequest.c((byte) 125)) {
-            var5 = var5 + ve.field_d.field_N * 3;
-            ve.field_d.drawParagraph(IsaacRandom.field_m, var4 + 5, var5, -10 + var6Lifetime1, var7, 1, -1, 0, 0, ve.field_d.field_N);
+            var5 = var5 + AccountNameCheck.field_d.field_N * 3;
+            AccountNameCheck.field_d.drawParagraph(IsaacRandom.field_m, var4 + 5, var5, -10 + var6Lifetime1, var7, 1, -1, 0, 0, AccountNameCheck.field_d.field_N);
           }
         }
         return;
@@ -1121,7 +1121,7 @@ final class GameMenuController {
           if (this.field_b.isActivationRequested(111)) {
             stackIn_48_0 = (var5 == 0) ? 0 : 1;
             fleas.field_E = stackIn_48_0;
-            AccountNameAvailabilityValidator.e(-6359);
+            AccountNameAvailabilityValidator.refreshLevelSelectionEntries(-6359);
             PendingBinarySubmission.switchMenuScreen(8, param0, -67);
           }
         }
@@ -1361,7 +1361,7 @@ final class GameMenuController {
         BitmapFont var10;
         int var3Lifetime1;
         var8 = fleas.field_A ? 1 : 0;
-        var9 = ve.field_d;
+        var9 = AccountNameCheck.field_d;
         var10 = var9;
         this.drawMenuPreviewSprite(2, SocketArchiveNetworkClient.field_s);
         var10.drawRightAligned(NanoFrameTimer.a((byte) 85, 1 + SocketArchiveNetworkClient.field_s, RecentAwardUnlock.field_k.length), 530, 110, 1, 16777215);

@@ -30,7 +30,7 @@ final class pb {
           }
           var5 = (HighscoreTableRequest) (ResizableModalDialog.field_S.beginForward((byte) 47));
           while (var5 != null) {
-            ak.writeHighscoreTableRequest(-14722, var5, param0);
+            AccountCreationStage.writeHighscoreTableRequest(-14722, var5, param0);
             var5 = (HighscoreTableRequest) (ResizableModalDialog.field_S.nextForward((byte) -105));
           }
           return;

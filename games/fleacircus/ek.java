@@ -145,28 +145,28 @@ final class ek {
           FadingTooltip.field_x.closeDialog(param0 ^ 22641);
           var1 = PacketBuffer.getBestAvailableLoginIdentifier(true);
           lg.field_b = new LoginPanel(var1, (String) null, true, false, false);
-          nb.field_a.showDialog(ak.field_a, (byte) -35);
+          nb.field_a.showDialog(AccountCreationStage.field_a, (byte) -35);
           if (param0 != -6) {
             ek.a((byte) 6);
-            ak.field_a.replaceContent(lg.field_b, 26034);
-            ak.field_a.finishResize(param0 ^ 5);
+            AccountCreationStage.field_a.replaceContent(lg.field_b, 26034);
+            AccountCreationStage.field_a.finishResize(param0 ^ 5);
             return;
           }
-          ak.field_a.replaceContent(lg.field_b, 26034);
-          ak.field_a.finishResize(param0 ^ 5);
+          AccountCreationStage.field_a.replaceContent(lg.field_b, 26034);
+          AccountCreationStage.field_a.finishResize(param0 ^ 5);
           return;
         }
         var1Lifetime1 = PacketBuffer.getBestAvailableLoginIdentifier(true);
         lg.field_b = new LoginPanel(var1Lifetime1, (String) null, true, false, false);
-        nb.field_a.showDialog(ak.field_a, (byte) -35);
+        nb.field_a.showDialog(AccountCreationStage.field_a, (byte) -35);
         if (param0 == -6) {
-          ak.field_a.replaceContent(lg.field_b, 26034);
-          ak.field_a.finishResize(param0 ^ 5);
+          AccountCreationStage.field_a.replaceContent(lg.field_b, 26034);
+          AccountCreationStage.field_a.finishResize(param0 ^ 5);
           return;
         }
         ek.a((byte) 6);
-        ak.field_a.replaceContent(lg.field_b, 26034);
-        ak.field_a.finishResize(param0 ^ 5);
+        AccountCreationStage.field_a.replaceContent(lg.field_b, 26034);
+        AccountCreationStage.field_a.finishResize(param0 ^ 5);
     }
 
     final static void a(int param0, int param1) {
@@ -175,7 +175,7 @@ final class ek {
           return;
         }
         ChatMessage.field_a = RankingRequest.field_p[param1];
-        AccountServiceResult.field_a = sa.field_c[param1];
+        AccountServiceResult.field_a = LoadingMessageSupport.field_c[param1];
     }
 
     static {

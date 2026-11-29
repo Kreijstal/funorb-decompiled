@@ -120,7 +120,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           if (param1 != tg.field_h) {
             if (param1 == fb.field_g) {
               this.field_j = this.field_j + 10;
-              var3 = oc.field_c;
+              var3 = HuffmanDecoder.field_c;
               if (al.a(-83)) {
                 this.field_j = this.field_j + 20;
                 var3 = PcmOutputWorker.field_e;
@@ -132,7 +132,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
               }
             }
           } else {
-            var3 = sa.field_b;
+            var3 = LoadingMessageSupport.field_b;
           }
           var4 = new UiComponent((String) (var3), (WidgetEventListener) null);
           var4.field_u = this.field_u;

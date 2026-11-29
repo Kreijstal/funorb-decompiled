@@ -31,8 +31,8 @@ final class hh {
           fm.a(0);
           ContactEntry.e((byte) -82);
           StrongCacheEntry.closeArchiveAndCacheServices((byte) 60);
-          if (VolumeSlider.b((byte) 127)) {
-            ud.field_b.writeCipheredByte(8, 1);
+          if (VolumeSlider.isGameSocketLoggedIn((byte) 127)) {
+            OutgoingPacketState.field_b.writeCipheredByte(8, 1);
             SingleChildWidgetContainer.b((byte) 41, 0);
             BufferedRandomAccessFile.c(-28354);
             return;
@@ -43,11 +43,11 @@ final class hh {
         fm.a(0);
         ContactEntry.e((byte) -82);
         StrongCacheEntry.closeArchiveAndCacheServices((byte) 60);
-        if (!VolumeSlider.b((byte) 127)) {
+        if (!VolumeSlider.isGameSocketLoggedIn((byte) 127)) {
           BufferedRandomAccessFile.c(-28354);
           return;
         }
-        ud.field_b.writeCipheredByte(8, 1);
+        OutgoingPacketState.field_b.writeCipheredByte(8, 1);
         SingleChildWidgetContainer.b((byte) 41, 0);
         BufferedRandomAccessFile.c(-28354);
     }

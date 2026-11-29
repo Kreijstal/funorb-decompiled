@@ -147,7 +147,7 @@ final class DiskCacheWorker implements Runnable {
               decompiledCaughtException = decompiledCaughtParameter1;
               var2_ref = (Exception) (Object) decompiledCaughtException;
               var6 = (String) null;
-              ud.a((String) null, (Throwable) ((Object) var2_ref), 0);
+              OutgoingPacketState.reportClientError((String) null, (Throwable) ((Object) var2_ref), 0);
               decompiledRegionSelector1 = 0;
             }
             if (decompiledRegionSelector1 != 0) {

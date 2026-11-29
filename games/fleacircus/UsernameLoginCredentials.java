@@ -17,7 +17,7 @@ class UsernameLoginCredentials extends LoginCredentials {
     }
 
     final static void a(int param0, int param1) {
-        BitPacketBuffer var2 = ud.field_b;
+        BitPacketBuffer var2 = OutgoingPacketState.field_b;
         var2.writeCipheredByte(param0 + 8, param1);
         var2.writeByte(-11, 1);
         var2.writeByte(-11, param0);

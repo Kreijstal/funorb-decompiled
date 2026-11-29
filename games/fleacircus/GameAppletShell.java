@@ -147,7 +147,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               stackIn_40_0 = compareLongs(param1.field_k, param0.field_u[param3][var6]);
               if (var8 == 0) {
                 if (stackIn_40_0 == 0 &&
-                  SoundCache.a(param0.field_i[param3][var6], (byte) 7)) {
+                  SoundCache.matchesLocalDisplayName(param0.field_i[param3][var6], (byte) 7)) {
                   var7 = 0;
                   while (true) {
                     if (var4_int > var7) {
@@ -348,7 +348,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               NanoFrameTimer.field_m = param0;
               ViewportSizingController.field_u = 0;
               pf.field_c = this;
-              tb.field_d = BoundedRandomAccessFile.getApplet((byte) -61);
+              IncomingPacketSupport.field_d = BoundedRandomAccessFile.getApplet((byte) -61);
               dupTemp$0 = new PlatformTaskDispatcher(param5, param4, param1, true);
               ReflectionCheckRequest.field_q = dupTemp$0;
               ReflectionCheckRequest.field_i = dupTemp$0;
@@ -365,7 +365,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var8_ref = decompiledCaughtException;
-              ud.a((String) null, var8_ref, param6 ^ 3);
+              OutgoingPacketState.reportClientError((String) null, var8_ref, param6 ^ 3);
               this.showErrorPage(param6 - 6472, "crash");
             }
             return;
@@ -493,7 +493,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (0L != var4 &&
             var4 < var2_long) {
             var6_int = (int)(-var4 + var2_long);
-            ak.field_c = (32000 + (var6_int >> 1)) / var6_int;
+            AccountCreationStage.field_c = (32000 + (var6_int >> 1)) / var6_int;
           }
           DropTargetWidgetContainer.field_K = 31 & 1 + DropTargetWidgetContainer.field_K;
           fieldTemp$1 = qc.field_b;
@@ -618,7 +618,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
-                      if (ii.a(12969, (CharSequence) ((Object) var4)) &&
+                      if (ii.isDecimalInteger(12969, (CharSequence) ((Object) var4)) &&
                         !(MenuSelectionInput.parseDecimalInt((CharSequence) ((Object) var4), -9816) >= 10)) {
                         this.showErrorPage(-6469, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
@@ -709,7 +709,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var1 = decompiledCaughtException;
-              ud.a((String) null, (Throwable) (var1), 0);
+              OutgoingPacketState.reportClientError((String) null, (Throwable) (var1), 0);
               this.showErrorPage(-6469, "crash");
             }
             this.shutdownApplet(true, (byte) 95);

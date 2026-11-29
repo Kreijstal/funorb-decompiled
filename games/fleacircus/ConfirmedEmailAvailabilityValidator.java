@@ -65,7 +65,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     }
 
     final LoginPacketSupport getValidationStatus(int param0, String param1) {
-        ve var3 = null;
+        AccountNameCheck var3 = null;
         RuntimeException var3_ref = null;
         LoginPacketSupport stackIn_2_0 = null;
         LoginPacketSupport stackIn_7_0 = null;
@@ -81,12 +81,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           if (!param1.equals(this.field_s)) {
             var3 = QuickChatPhraseDefinition.getOrRefreshAccountNameValidation(param1, -1);
-            if (!var3.a(param0 - 282)) {
+            if (!var3.isComplete(param0 - 282)) {
               stackIn_7_0 = ArchiveNetworkClient.field_e;
               return stackIn_7_0;
             }
             this.field_s = param1;
-            this.field_r = var3.b(param0 ^ 28033);
+            this.field_r = var3.isAccepted(param0 ^ 28033);
           }
           if (this.field_r) {
             stackIn_12_0 = SocketConnector.field_b;

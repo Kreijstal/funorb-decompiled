@@ -101,7 +101,7 @@ final class me implements ComponentLayout {
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var4 = (java.net.MalformedURLException) (Object) decompiledCaughtException;
-              ud.a("MGR1: " + param2, (Throwable) null, 0);
+              OutgoingPacketState.reportClientError("MGR1: " + param2, (Throwable) null, 0);
               return;
             }
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {

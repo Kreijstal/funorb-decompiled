@@ -131,7 +131,7 @@ final class ii {
         }
     }
 
-    final static void b(int param0) {
+    final static void recordAppletStartupMarker(int param0) {
         if (param0 <= 111) {
           ii.isAsciiLetterOrDigit(11, '\002');
           ImageProducerRasterBuffer.setAppletStartupMarker(14, BoundedRandomAccessFile.getApplet((byte) -54));
@@ -140,7 +140,7 @@ final class ii {
         ImageProducerRasterBuffer.setAppletStartupMarker(14, BoundedRandomAccessFile.getApplet((byte) -54));
     }
 
-    final static boolean a(int param0, CharSequence param1) {
+    final static boolean isDecimalInteger(int param0, CharSequence param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -167,7 +167,7 @@ final class ii {
         }
     }
 
-    final static void a(byte param0) {
+    final static void refreshLoginResultDialog(byte param0) {
         int var1;
         int var2;
         var2 = fleas.field_A ? 1 : 0;

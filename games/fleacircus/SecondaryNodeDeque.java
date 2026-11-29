@@ -113,8 +113,8 @@ final class SecondaryNodeDeque implements Iterable {
     final static void a(String param0, boolean param1, boolean param2) {
         try {
           SectorCacheStore.field_c = true;
-          ud.field_c = param2 ? true : false;
-          FadingTooltip.field_x = new ProgressMessageDialog(nb.field_a, AlternateUsernameLoginCredentials.field_o, param0, MouseWheelInput.field_d, ud.field_c);
+          OutgoingPacketState.field_c = param2 ? true : false;
+          FadingTooltip.field_x = new ProgressMessageDialog(nb.field_a, AlternateUsernameLoginCredentials.field_o, param0, MouseWheelInput.field_d, OutgoingPacketState.field_c);
           nb.field_a.showDialog(FadingTooltip.field_x, (byte) -35);
           if (param1) {
             field_e = (String) null;

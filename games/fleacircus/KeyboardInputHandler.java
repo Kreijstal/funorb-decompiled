@@ -145,7 +145,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
                   var26Lifetime1 = param1.field_v[var23Lifetime2];
                   di.field_a[var23Lifetime2] = (var18 * var26Lifetime1 + (var24Lifetime1 * var12 + var15 * var25Lifetime1) >> 16) + var9;
                   TutorialHintText.field_c[var23Lifetime2] = var10 + (var16 * var25Lifetime1 + (var13 * var24Lifetime1 + var26Lifetime1 * var19) >> 16);
-                  q.field_a[var23Lifetime2] = var11 + (var14 * var24Lifetime1 - (-(var25Lifetime1 * var17) - var26Lifetime1 * var20) >> 16);
+                  GameDataReplySupport.field_a[var23Lifetime2] = var11 + (var14 * var24Lifetime1 - (-(var25Lifetime1 * var17) - var26Lifetime1 * var20) >> 16);
                   var23Lifetime2++;
                   if (var30 != 0) {
                     return;
@@ -276,11 +276,11 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             if (var2_int != 0 &&
               var2_int != 65535 &&
               ol.isSupportedCp1252KeyCharacter((char) var2_int, -103)) {
-              var3 = 127 & 1 + ak.field_e;
+              var3 = 127 & 1 + AccountCreationStage.field_e;
               if (~var3 != ~MatchingFieldValidator.field_o) {
-                hj.field_b[ak.field_e] = -1;
-                pf.field_d[ak.field_e] = (char) var2_int;
-                ak.field_e = var3;
+                hj.field_b[AccountCreationStage.field_e] = -1;
+                pf.field_d[AccountCreationStage.field_e] = (char) var2_int;
+                AccountCreationStage.field_e = var3;
               }
             }
           }
@@ -480,11 +480,11 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               }
             }
             if (var2_int >= 0) {
-              var3 = 1 + ak.field_e & 127;
+              var3 = 1 + AccountCreationStage.field_e & 127;
               if (~var3 != ~MatchingFieldValidator.field_o) {
-                hj.field_b[ak.field_e] = var2_int;
-                pf.field_d[ak.field_e] = '\0';
-                ak.field_e = var3;
+                hj.field_b[AccountCreationStage.field_e] = var2_int;
+                pf.field_d[AccountCreationStage.field_e] = '\0';
+                AccountCreationStage.field_e = var3;
               }
             }
             var3Lifetime1 = param0.getModifiers();

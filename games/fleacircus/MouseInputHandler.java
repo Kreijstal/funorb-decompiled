@@ -20,7 +20,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     final static void writeLevelProgressRequest(int param0, LevelProgressRequest param1, byte param2) {
         BitPacketBuffer var3 = null;
         try {
-          var3 = ud.field_b;
+          var3 = OutgoingPacketState.field_b;
           var3.writeCipheredByte(8, param0);
           if (param2 >= -97) {
             field_e = (RgbSprite) null;

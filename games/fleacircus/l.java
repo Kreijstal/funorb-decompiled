@@ -178,7 +178,7 @@ final class l {
           field_a = (String) null;
         }
         AwtRasterBuffer.field_e = new DisplayNameSelectionPanel();
-        ak.field_a.replaceContent(AwtRasterBuffer.field_e, param0 ^ 26034);
+        AccountCreationStage.field_a.replaceContent(AwtRasterBuffer.field_e, param0 ^ 26034);
     }
 
     static {

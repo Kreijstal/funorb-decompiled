@@ -302,7 +302,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_m.field_j.findIndex(tb.a(var4, false), (byte) 123);
+          var3_int = this.field_m.field_j.findIndex(IncomingPacketSupport.hashCp1252Text(var4, false), (byte) 123);
           if (this.validateGroupId(true, var3_int)) {
             return var3_int;
           }
@@ -400,7 +400,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_m.field_j.findIndex(tb.a(var4, false), (byte) 125);
+          var3_int = this.field_m.field_j.findIndex(IncomingPacketSupport.hashCp1252Text(var4, false), (byte) 125);
           stackIn_7_0 = this.tryLoadGroup(var3_int, 14969);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -438,13 +438,13 @@ final class ResourceArchive {
           param1 = param1.toLowerCase();
           param0 = param0.toLowerCase();
           var7 = (CharSequence) ((Object) param1);
-          var4_int = this.field_m.field_j.findIndex(tb.a(var7, false), (byte) 121);
+          var4_int = this.field_m.field_j.findIndex(IncomingPacketSupport.hashCp1252Text(var7, false), (byte) 121);
           if (!this.validateGroupId(true, var4_int)) {
             return false;
           }
           var5 = -70 / ((-21 - param2) / 33);
           var8 = (CharSequence) ((Object) param0);
-          var6 = this.field_m.field_k[var4_int].findIndex(tb.a(var8, false), (byte) 116);
+          var6 = this.field_m.field_k[var4_int].findIndex(IncomingPacketSupport.hashCp1252Text(var8, false), (byte) 116);
           stackIn_8_0 = this.tryLoadFile((byte) -29, var4_int, var6);
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -505,7 +505,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_m.field_j.findIndex(tb.a(var4, false), (byte) 126);
+          var3_int = this.field_m.field_j.findIndex(IncomingPacketSupport.hashCp1252Text(var4, false), (byte) 126);
           if (var3_int >= 0) {
             return true;
           }
@@ -561,7 +561,7 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_m.field_j.findIndex(tb.a(var4, false), (byte) 125);
+          var3_int = this.field_m.field_j.findIndex(IncomingPacketSupport.hashCp1252Text(var4, false), (byte) 125);
           stackIn_7_0 = this.getGroupLoadPercent(var3_int, -2);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -647,7 +647,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var5 = (CharSequence) ((Object) param0);
-          var4_int = this.field_m.field_k[param2].findIndex(tb.a(var5, false), (byte) 118);
+          var4_int = this.field_m.field_k[param2].findIndex(IncomingPacketSupport.hashCp1252Text(var5, false), (byte) 118);
           if (this.validateFileId(-51, param2, var4_int)) {
             return var4_int;
           }
@@ -863,12 +863,12 @@ final class ResourceArchive {
             field_k = (LoginProtocolState) null;
           }
           var6 = (CharSequence) ((Object) param2);
-          var4_int = this.field_m.field_j.findIndex(tb.a(var6, false), (byte) 118);
+          var4_int = this.field_m.field_j.findIndex(IncomingPacketSupport.hashCp1252Text(var6, false), (byte) 118);
           if (!this.validateGroupId(true, var4_int)) {
             return null;
           }
           var7 = (CharSequence) ((Object) param1);
-          var5 = this.field_m.field_k[var4_int].findIndex(tb.a(var7, false), (byte) 117);
+          var5 = this.field_m.field_k[var4_int].findIndex(IncomingPacketSupport.hashCp1252Text(var7, false), (byte) 117);
           stackIn_9_0 = this.getFile(var4_int, (byte) 115, var5);
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

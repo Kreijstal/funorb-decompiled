@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ve {
+final class AccountNameCheck {
     static BitmapFont field_d;
     private boolean field_c;
     private String field_b;
@@ -9,14 +9,14 @@ final class ve {
 
     public static void clearStaticReferences(byte param0) {
         if (param0 != 84) {
-          ve.clearStaticReferences((byte) 97);
+          AccountNameCheck.clearStaticReferences((byte) 97);
           field_d = null;
           return;
         }
         field_d = null;
     }
 
-    final boolean a(int param0) {
+    final boolean isComplete(int param0) {
         if (param0 > -16) {
           this.field_b = (String) null;
           return this.field_c;
@@ -24,14 +24,14 @@ final class ve {
         return this.field_c;
     }
 
-    final String c(int param0) {
+    final String getCheckedName(int param0) {
         if (param0 != -16955) {
           return (String) null;
         }
         return this.field_b;
     }
 
-    final void a(boolean param0, int param1) {
+    final void complete(boolean param0, int param1) {
         if (param1 != 10518) {
           return;
         }
@@ -39,7 +39,7 @@ final class ve {
         this.field_c = true;
     }
 
-    final boolean b(int param0) {
+    final boolean isAccepted(int param0) {
         if (param0 != 27937) {
           this.field_b = (String) null;
           return this.field_a;
@@ -47,7 +47,7 @@ final class ve {
         return this.field_a;
     }
 
-    ve(String param0) {
+    AccountNameCheck(String param0) {
         this.field_c = false;
         this.field_a = false;
         try {

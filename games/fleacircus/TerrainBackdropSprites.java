@@ -119,7 +119,7 @@ final class TerrainBackdropSprites {
             var5.unlink(-1);
             return;
           }
-          ud.a("LR1: " + ak.formatPacketDiagnostic(true), (Throwable) null, 0);
+          OutgoingPacketState.reportClientError("LR1: " + AccountCreationStage.formatPacketDiagnostic(true), (Throwable) null, 0);
           BufferedRandomAccessFile.c(-28354);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

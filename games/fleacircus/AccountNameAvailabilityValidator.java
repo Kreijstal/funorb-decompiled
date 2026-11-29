@@ -28,7 +28,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var5 = (CharSequence) ((Object) param1);
-          var3 = q.a(var5, true);
+          var3 = GameDataReplySupport.getDisplayNameCandidateError(var5, true);
           if (var3 != null) {
             stackIn_3_0 = var3;
             return stackIn_3_0;
@@ -75,7 +75,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         return stackIn_6_0;
     }
 
-    final static int a(int param0, byte param1, CharSequence param2) {
+    final static int parseSignedIntegerInRadix(int param0, byte param1, CharSequence param2) {
         RuntimeException var3 = null;
         CharSequence var4 = null;
         int stackIn_3_0 = 0;
@@ -86,7 +86,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         try {
           if (param1 <= 38) {
             var4 = (CharSequence) null;
-            AccountNameAvailabilityValidator.a(-32, (byte) -88, (CharSequence) null);
+            AccountNameAvailabilityValidator.parseSignedIntegerInRadix(-32, (byte) -88, (CharSequence) null);
           }
           stackIn_3_0 = jc.parseIntInRadix(param0, 119, true, param2);
           return stackIn_3_0;
@@ -104,7 +104,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void e(int param0) {
+    final static void refreshLevelSelectionEntries(int param0) {
         int var1_int = 0;
         int var2 = 0;
         int var3 = fleas.field_A ? 1 : 0;
@@ -162,7 +162,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.nameAvailable = true;
           }
           var4 = (CharSequence) ((Object) param1);
-          if (!ud.a(1560, var4)) {
+          if (!OutgoingPacketState.isValidDisplayName(1560, var4)) {
             stackIn_5_0 = LabeledWidgetContainer.field_K;
             return stackIn_5_0;
           }

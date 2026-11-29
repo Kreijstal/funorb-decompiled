@@ -104,7 +104,7 @@ final class SoundCache {
         }
     }
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean matchesLocalDisplayName(String param0, byte param1) {
         RuntimeException var2 = null;
         CharSequence var3 = null;
         boolean stackIn_4_0 = false;
@@ -117,7 +117,7 @@ final class SoundCache {
             return false;
           }
           var3 = (CharSequence) ((Object) param0);
-          stackIn_4_0 = ma.field_a.equals(uk.a(98, var3));
+          stackIn_4_0 = ma.field_a.equals(uk.normalizeAccountName(98, var3));
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

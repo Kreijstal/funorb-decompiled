@@ -4,7 +4,7 @@
 final class IntHashTable {
     static String field_d;
     private int[] field_a;
-    static ak field_e;
+    static AccountCreationStage field_e;
     static boolean field_f;
     static RgbSprite field_b;
     static char[][] field_c;
@@ -17,8 +17,8 @@ final class IntHashTable {
         try {
           nb.field_a.closeAllDialogs(param3 ^ 22250);
           lg.field_b = new LoginPanel(aa.field_s, (String) null, MouseWheelInput.field_d, param1, param0);
-          ak.field_a = new StandardContentDialog(nb.field_a, lg.field_b);
-          nb.field_a.showDialog(ak.field_a, (byte) -35);
+          AccountCreationStage.field_a = new StandardContentDialog(nb.field_a, lg.field_b);
+          nb.field_a.showDialog(AccountCreationStage.field_a, (byte) -35);
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "fl.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
@@ -116,7 +116,7 @@ final class IntHashTable {
 
     static {
         field_d = "<%0>The entrance:<%1> the fleas will fall from the bottom of this after a short delay at the start of each level.";
-        field_e = new ak();
+        field_e = new AccountCreationStage();
         field_f = true;
         field_c = new char[40][21];
     }

@@ -78,11 +78,11 @@ final class IntrusiveDequeCursor {
     }
 
     final static void saveCurrentRasterState(int param0) {
-        uh var1 = (uh) (NetworkArchiveRequest.field_z.removeLast((byte) -60));
+        RasterStateSnapshot var1 = (RasterStateSnapshot) (NetworkArchiveRequest.field_z.removeLast((byte) -60));
         if (var1 == null) {
-          var1 = new uh();
+          var1 = new RasterStateSnapshot();
         }
-        var1.a(3, SoftwareRasterizer.field_a, SoftwareRasterizer.field_l, SoftwareRasterizer.field_k, SoftwareRasterizer.field_h, SoftwareRasterizer.field_i, SoftwareRasterizer.field_b, SoftwareRasterizer.field_d);
+        var1.captureRasterState(3, SoftwareRasterizer.field_a, SoftwareRasterizer.field_l, SoftwareRasterizer.field_k, SoftwareRasterizer.field_h, SoftwareRasterizer.field_i, SoftwareRasterizer.field_b, SoftwareRasterizer.field_d);
         ReflectionCheckRequest.field_t.addLast(false, var1);
         if (param0 < -56) {
           return;

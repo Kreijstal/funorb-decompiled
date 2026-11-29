@@ -31,7 +31,7 @@ final class tg {
             return stackIn_2_0;
           }
           var4 = (String) null;
-          stackIn_4_0 = ak.pollAccountServiceHandshake(0, 15021, false, param2, 0, (String) null, param0);
+          stackIn_4_0 = AccountCreationStage.pollAccountServiceHandshake(0, 15021, false, param2, 0, (String) null, param0);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

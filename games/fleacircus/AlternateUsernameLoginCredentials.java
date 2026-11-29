@@ -46,7 +46,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
             return null;
           }
           var7 = (CharSequence) ((Object) param1);
-          var2 = uk.a(-100, var7);
+          var2 = uk.normalizeAccountName(-100, var7);
           if (var2 == null) {
             stackIn_10_0 = null;
             return (ContactEntry) (stackIn_10_0);
@@ -55,7 +55,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
           var4 = 98 % ((-92 - param0) / 33);
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_jb);
-            var5 = uk.a(99, var8);
+            var5 = uk.normalizeAccountName(99, var8);
             if (var5.equals(var2)) {
               stackIn_17_0 = var3;
               return stackIn_17_0;

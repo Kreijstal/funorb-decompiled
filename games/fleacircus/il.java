@@ -86,7 +86,7 @@ final class il {
 
     final static boolean a(byte param0) {
         int var1 = -34 / ((-35 - param0) / 60);
-        return uk.b(15000);
+        return uk.requestConnectionAndCheckReady(15000);
     }
 
     public static void clearMembershipBenefitsReferences(int param0) {

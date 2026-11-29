@@ -113,7 +113,7 @@ final class MusicPatch extends IntrusiveNode {
           RuntimeException var15_ref = null;
           try {
             AccountRequestState.field_a = new BitPacketBuffer(param12);
-            ud.field_b = new BitPacketBuffer(param9);
+            OutgoingPacketState.field_b = new BitPacketBuffer(param9);
             be.field_b = param8;
             if (param0 != 22986) {
               field_q = -30;

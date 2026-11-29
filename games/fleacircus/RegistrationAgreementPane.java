@@ -283,13 +283,13 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           if (0 != param0) {
             if (param0 != 1) {
               if (param0 == 2) {
-                StripedProgressWidget.a(-15493, "conduct.ws");
+                StripedProgressWidget.requestAccountLegalPage(-15493, "conduct.ws");
               }
             } else {
-              StripedProgressWidget.a(-15493, "privacy.ws");
+              StripedProgressWidget.requestAccountLegalPage(-15493, "privacy.ws");
             }
           } else {
-            StripedProgressWidget.a(-15493, "terms.ws");
+            StripedProgressWidget.requestAccountLegalPage(-15493, "terms.ws");
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

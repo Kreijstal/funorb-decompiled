@@ -9,7 +9,7 @@ final class ki {
     static int field_d;
 
     final static void a(int param0, int param1) {
-        BitPacketBuffer var2 = ud.field_b;
+        BitPacketBuffer var2 = OutgoingPacketState.field_b;
         var2.writeCipheredByte(8, param0);
         var2.writeByte(-11, param1);
         var2.writeByte(-11, 2);

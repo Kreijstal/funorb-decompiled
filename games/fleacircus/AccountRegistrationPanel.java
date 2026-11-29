@@ -365,19 +365,19 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var6 = fleas.field_A ? 1 : 0;
         try {
           if (param0 == 0) {
-            StripedProgressWidget.a(-15493, "terms.ws");
+            StripedProgressWidget.requestAccountLegalPage(-15493, "terms.ws");
           }
           if (param0 != 0 ||
             var6 != 0) {
             if (param0 != 1) {
               if (param0 == 2) {
-                StripedProgressWidget.a(-15493, "conduct.ws");
+                StripedProgressWidget.requestAccountLegalPage(-15493, "conduct.ws");
                 if (var6 != 0) {
-                  StripedProgressWidget.a(-15493, "privacy.ws");
+                  StripedProgressWidget.requestAccountLegalPage(-15493, "privacy.ws");
                 }
               }
             } else {
-              StripedProgressWidget.a(-15493, "privacy.ws");
+              StripedProgressWidget.requestAccountLegalPage(-15493, "privacy.ws");
             }
           }
           var5_int = 8 % ((param3 + 36) / 61);

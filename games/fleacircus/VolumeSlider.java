@@ -19,7 +19,7 @@ final class VolumeSlider extends MenuControl {
     final static void a(String param0, byte param1) {
         try {
           if (param1 != 126) {
-            VolumeSlider.b((byte) 28);
+            VolumeSlider.isGameSocketLoggedIn((byte) 28);
           }
           AccountRequestState.a(109, param0);
           SecondaryNodeDeque.a(HighscoreTableRequest.field_o, false, false);
@@ -37,7 +37,7 @@ final class VolumeSlider extends MenuControl {
         field_s = null;
     }
 
-    final static boolean b(byte param0) {
+    final static boolean isGameSocketLoggedIn(byte param0) {
         int var1 = -14 % ((param0 - 73) / 47);
         if (ChatMessage.field_h == null) {
           return false;
@@ -73,7 +73,7 @@ final class VolumeSlider extends MenuControl {
           if (var6 == null) {
             di.field_d = 2;
           } else {
-            if (ii.a(12969, (CharSequence) ((Object) var6))) {
+            if (ii.isDecimalInteger(12969, (CharSequence) ((Object) var6))) {
               di.field_d = MenuSelectionInput.parseDecimalInt((CharSequence) ((Object) var6), -9816);
             } else {
               di.field_d = 2;
@@ -324,7 +324,7 @@ final class VolumeSlider extends MenuControl {
           }
           return;
         }
-        VolumeSlider.b((byte) 72);
+        VolumeSlider.isGameSocketLoggedIn((byte) 72);
         if (!this.field_k) {
           this.field_g = false;
           this.field_c = false;

@@ -162,7 +162,7 @@ final class MarkerSliderPainter implements ComponentLayout {
             }
             var5_ref = FullscreenFocusCanvas.findIgnoredContactByName(var4_ref_String, (byte) -47);
             var6_ref = var1.readString(0);
-            var7_ref = uk.a(-109, (CharSequence) ((Object) var4_ref_String));
+            var7_ref = uk.normalizeAccountName(-109, (CharSequence) ((Object) var4_ref_String));
             if (null == var7_ref) {
               var7_ref = var4_ref_String;
             }
@@ -200,7 +200,7 @@ final class MarkerSliderPainter implements ComponentLayout {
               if (param0 > -94) {
                 field_f = (ResourceArchive) null;
               }
-              ud.a("F1: " + ak.formatPacketDiagnostic(true), (Throwable) null, 0);
+              OutgoingPacketState.reportClientError("F1: " + AccountCreationStage.formatPacketDiagnostic(true), (Throwable) null, 0);
               BufferedRandomAccessFile.c(-28354);
               return;
             }
@@ -225,12 +225,12 @@ final class MarkerSliderPainter implements ComponentLayout {
           if (var6 == null) {
             var6 = AlternateUsernameLoginCredentials.findFriendByName((byte) -126, var5);
             if (null != var6) {
-              di.field_b.put(var6, -1, (long)uk.a(-127, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
+              di.field_b.put(var6, -1, (long)uk.normalizeAccountName(-127, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
             }
           }
           if (null == var6) {
             var6 = new ContactEntry();
-            di.field_b.put(var6, -1, (long)uk.a(41, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
+            di.field_b.put(var6, -1, (long)uk.normalizeAccountName(41, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
             fieldTemp$0 = Bzip2State.field_A;
             Bzip2State.field_A = Bzip2State.field_A + 1;
             var6.field_mb = fieldTemp$0;

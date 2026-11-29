@@ -4,7 +4,7 @@
 final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     private int field_G;
     private BitmapFont field_H;
-    static ak field_I;
+    static AccountCreationStage field_I;
     private String field_M;
     private int field_L;
     static int field_O;
@@ -93,7 +93,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         if (!PcmResampler.field_f) {
           throw new IllegalStateException();
         }
-        tb.field_c = true;
+        IncomingPacketSupport.field_c = true;
         if (param0 > 38) {
           AccountRequestState.a(false, (byte) 96);
           HighscoreSubmission.field_t = 0;
@@ -101,17 +101,17 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingRankingRequests(int param0, int param1) {
         RuntimeException var2 = null;
         int var3 = 0;
         RankingRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = fleas.field_A ? 1 : 0;
         try {
-          var4 = (RankingRequest) (ak.field_d.beginForward((byte) 47));
+          var4 = (RankingRequest) (AccountCreationStage.field_d.beginForward((byte) 47));
           while (var4 != null) {
             PcmOutputWorker.writeRankingRequest(var4, (byte) 30, param0);
-            var4 = (RankingRequest) (ak.field_d.nextForward((byte) -105));
+            var4 = (RankingRequest) (AccountCreationStage.field_d.nextForward((byte) -105));
           }
           if (param1 == 960240129) {
             return;
@@ -139,7 +139,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         field_F = null;
     }
 
-    final static void i(int param0) {
+    final static void submitDeferredLevelProgress(int param0) {
         int var2 = 0;
         LevelProgressUpdate var3 = null;
         RuntimeException decompiledCaughtException = null;
@@ -220,7 +220,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     }
 
     static {
-        field_I = new ak();
+        field_I = new AccountCreationStage();
         field_O = 40;
         field_N = new String[]{null, "To store your progress, you must log in or create a free account.#Alternatively, click <%0> to discard it and continue.", "To store your score, you must log in or create a free account.#Alternatively, click <%0> to discard it and continue.", "To store your score and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements and score, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements, score and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue."};
         field_K = new LoginPacketSupport();

@@ -40,7 +40,7 @@ final class TextLineMetrics {
         }
         b.field_e = AccountRequestState.field_a.readString(0);
         CharSequence var2 = (CharSequence) ((Object) b.field_e);
-        ma.field_a = uk.a(param0 - 127, var2);
+        ma.field_a = uk.normalizeAccountName(param0 - 127, var2);
     }
 
     public static void clearStaticReferences(byte param0) {

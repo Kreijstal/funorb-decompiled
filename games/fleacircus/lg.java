@@ -33,7 +33,7 @@ final class lg {
         mh.field_y[DiskArchiveRequest.field_D] = DiskArchiveRequest.field_D;
         jl.field_b[DiskArchiveRequest.field_D] = param2;
         if (ea.field_a > param2) {
-          ak.field_f = param2;
+          AccountCreationStage.field_f = param2;
         }
         if (!(lc.field_u >= param2)) {
           FadingTooltip.field_L = param2;
@@ -48,8 +48,8 @@ final class lg {
         if (!(FadingTooltip.field_L >= var7)) {
           FadingTooltip.field_L = var7;
         }
-        if (!(var7 >= ak.field_f)) {
-          ak.field_f = var7;
+        if (!(var7 >= AccountCreationStage.field_f)) {
+          AccountCreationStage.field_f = var7;
         }
     }
 

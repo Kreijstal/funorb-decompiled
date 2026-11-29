@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tb {
+final class IncomingPacketSupport {
     static boolean field_c;
     static java.applet.Applet field_d;
     static String field_e;
@@ -9,7 +9,7 @@ final class tb {
     static String field_a;
     static RgbSprite field_f;
 
-    final static boolean a(int param0, int[] param1) {
+    final static boolean pollIncomingGamePacket(int param0, int[] param1) {
         int var5_int = 0;
         int var6 = 0;
         RuntimeException stackIn_37_0 = null;
@@ -49,12 +49,12 @@ final class tb {
           }
           if (param0 > -54) {
             var8 = (CharSequence) null;
-            tb.a((CharSequence) null, false);
+            IncomingPacketSupport.hashCp1252Text((CharSequence) null, false);
           }
           while (true) {
             if (il.field_h < 0) {
               AccountRequestState.field_a.position = 0;
-              if (!ArchiveProvider.a(1, true)) {
+              if (!ArchiveProvider.ensureIncomingBytes(1, true)) {
                 return false;
               }
               il.field_h = AccountRequestState.field_a.readCipheredUnsignedByte((byte) 47);
@@ -111,7 +111,7 @@ final class tb {
         field_e = null;
     }
 
-    final static int a(CharSequence param0, boolean param1) {
+    final static int hashCp1252Text(CharSequence param0, boolean param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

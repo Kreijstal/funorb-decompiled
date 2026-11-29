@@ -45,7 +45,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                   this.field_vb = true;
                   var4 = al.field_a;
                 } else {
-                  ii.b(116);
+                  ii.recordAppletStartupMarker(116);
                   this.field_vb = true;
                   var4 = al.field_a;
                 }

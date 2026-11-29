@@ -80,7 +80,7 @@ final class ChatMessage {
             }
             return true;
           }
-          var2Lifetime1 = sa.field_a;
+          var2Lifetime1 = LoadingMessageSupport.field_a;
           var3Lifetime1 = 0;
           while (true) {
             if (var3Lifetime1 >= var2Lifetime1.length) {
@@ -158,7 +158,7 @@ final class ChatMessage {
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var6 = (Exception) (Object) decompiledCaughtException;
-            ud.a("CC1", (Throwable) ((Object) var6), 0);
+            OutgoingPacketState.reportClientError("CC1", (Throwable) ((Object) var6), 0);
             l.field_c = null;
             SecondaryNodeDeque.field_d = null;
           }

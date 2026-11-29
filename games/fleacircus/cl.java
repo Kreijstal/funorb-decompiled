@@ -68,7 +68,7 @@ final class cl {
             return;
           }
           if (var2 != 2) {
-            ud.a("A1: " + ak.formatPacketDiagnostic(true), (Throwable) null, 0);
+            OutgoingPacketState.reportClientError("A1: " + AccountCreationStage.formatPacketDiagnostic(true), (Throwable) null, 0);
             BufferedRandomAccessFile.c(-28354);
             return;
           }

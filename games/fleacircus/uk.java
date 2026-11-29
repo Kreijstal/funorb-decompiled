@@ -5,7 +5,7 @@ final class uk {
     static String[] field_a;
     static LoginPacketSupport field_b;
 
-    final static String a(int param0, CharSequence param1) {
+    final static String normalizeAccountName(int param0, CharSequence param1) {
         int var7 = 0;
         StringBuilder discarded$0 = null;
         Object stackIn_3_0 = null;
@@ -80,7 +80,7 @@ final class uk {
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean requestConnectionAndCheckReady(int param0) {
         if (param0 != 15000) {
           field_a = (String[]) null;
         }
@@ -89,7 +89,7 @@ final class uk {
         return HighscoreSubmission.field_t == 11 ? true : false;
     }
 
-    final static void a(String param0, long param1, int param2, java.applet.Applet param3, String param4) {
+    final static void writeBrowserCookie(String param0, long param1, int param2, java.applet.Applet param3, String param4) {
         try {
           RuntimeException stackIn_11_0 = null;
           StringBuilder stackIn_11_1 = null;
@@ -169,7 +169,7 @@ final class uk {
         field_a = null;
     }
 
-    final static IndexedSprite a(byte param0, int[] param1, IndexedSprite param2) {
+    final static IndexedSprite copyIndexedSpriteWithPalette(byte param0, int[] param1, IndexedSprite param2) {
         IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;

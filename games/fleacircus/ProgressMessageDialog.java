@@ -52,11 +52,11 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           var7 = new DialogMessagePane(this, this.field_qb, param2);
           if (param1 != 5) {
             if (param1 == 256) {
-              var7.addListenerButton((WidgetEventListener) (this), true, uh.field_o);
+              var7.addListenerButton((WidgetEventListener) (this), true, RasterStateSnapshot.field_o);
             } else {
               stackIn_12_0 = var7;
               if (this.field_pb) {
-                stackIn_13_1 = uh.field_o;
+                stackIn_13_1 = RasterStateSnapshot.field_o;
               } else {
                 stackIn_13_1 = TextHotspotBounds.field_k;
               }
@@ -233,7 +233,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
                     }
                   }
                   if (var21 != null &&
-                    SoundCache.a(var21, (byte) 7)) {
+                    SoundCache.matchesLocalDisplayName(var21, (byte) 7)) {
                     var8[1][var13] = b.field_e;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;
@@ -282,7 +282,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             var6_ref_bh.field_k = var4_long;
             var6_ref_bh.unlink(-1);
           } else {
-            ud.a("HS1: " + ak.formatPacketDiagnostic(true), (Throwable) null, 0);
+            OutgoingPacketState.reportClientError("HS1: " + AccountCreationStage.formatPacketDiagnostic(true), (Throwable) null, 0);
             BufferedRandomAccessFile.c(-28354);
           }
           if (param0 != -24021) {

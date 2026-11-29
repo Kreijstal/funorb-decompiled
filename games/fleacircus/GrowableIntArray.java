@@ -40,7 +40,7 @@ final class GrowableIntArray {
           } else {
             try {
               ChatMessage.field_h = new BufferedSocket((java.net.Socket) (DebouncedFieldValidator.field_e.result), DiskCacheWorker.field_f);
-              ud.field_b.position = 0;
+              OutgoingPacketState.field_b.position = 0;
               var4 = AccountRequestState.field_a;
               var5 = var4;
               ResourceArchive.field_k = MarkerSlider.field_O;
@@ -49,7 +49,7 @@ final class GrowableIntArray {
               IntrusiveNodeHashTable.field_j = stackIn_13_0;
               EmailLoginCredentials.field_k = stackIn_13_0;
               vi.field_a = stackIn_13_0;
-              ob.a(cj.field_b, RichTextLayout.field_g, (byte) -127, InteractiveWidget.field_E, ud.field_b);
+              ob.a(cj.field_b, RichTextLayout.field_g, (byte) -127, InteractiveWidget.field_E, OutgoingPacketState.field_b);
               SingleChildWidgetContainer.b((byte) 41, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

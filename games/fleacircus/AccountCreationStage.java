@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ak {
+final class AccountCreationStage {
     static IntrusiveDeque field_d;
     static int field_e;
     static int field_c;
@@ -11,7 +11,7 @@ final class ak {
     static String[] field_b;
 
     final static void writeHighscoreTableRequest(int param0, HighscoreTableRequest param1, int param2) {
-        BitPacketBuffer var3 = ud.field_b;
+        BitPacketBuffer var3 = OutgoingPacketState.field_b;
         var3.writeCipheredByte(8, param2);
         if (param0 != -14722) {
           return;
@@ -145,7 +145,7 @@ final class ak {
           }
           if (ResourceArchive.field_k == MarkerSlider.field_O) {
             InteractiveWidget.field_A = null;
-            ud.field_b.position = 0;
+            OutgoingPacketState.field_b.position = 0;
             if (param5 == null) {
               LoginBufferState.field_i.position = 0;
               LoginBufferState.field_i.writeInt(ResizableModalDialog.field_R.nextInt(), (byte) -102);
@@ -164,11 +164,11 @@ final class ak {
                 stackIn_22_1 = var8;
               }
               ((PacketBuffer) (Object) stackIn_21_0).writePrefixedString(stackIn_22_1, (byte) -124);
-              ud.field_b.writeByte(-11, 16);
-              ud.field_b.position = ud.field_b.position + 1;
-              var9 = ud.field_b.position;
-              CachedArchiveSource.a(fj.field_c, -120, LoginBufferState.field_i, ud.field_b, MusicPatchEnvelope.field_k);
-              ud.field_b.backpatchByteLength((byte) -31, ud.field_b.position - var9);
+              OutgoingPacketState.field_b.writeByte(-11, 16);
+              OutgoingPacketState.field_b.position = OutgoingPacketState.field_b.position + 1;
+              var9 = OutgoingPacketState.field_b.position;
+              CachedArchiveSource.a(fj.field_c, -120, LoginBufferState.field_i, OutgoingPacketState.field_b, MusicPatchEnvelope.field_k);
+              OutgoingPacketState.field_b.backpatchByteLength((byte) -31, OutgoingPacketState.field_b.position - var9);
             } else {
               var9 = 0;
               LoginBufferState.field_i.position = 0;
@@ -184,22 +184,22 @@ final class ak {
               LoginBufferState.field_i.writeShort((byte) 111, param4);
               LoginBufferState.field_i.writeByte(param1 - 15032, param0);
               LoginBufferState.field_i.writeByte(-11, var9);
-              ud.field_b.writeByte(-11, 18);
-              ud.field_b.position = ud.field_b.position + 2;
-              var10 = ud.field_b.position;
+              OutgoingPacketState.field_b.writeByte(-11, 18);
+              OutgoingPacketState.field_b.position = OutgoingPacketState.field_b.position + 2;
+              var10 = OutgoingPacketState.field_b.position;
               var11_ref_StringLifetime4 = ArchiveNetworkClient.readSavedAppletSettings(0, BoundedRandomAccessFile.getApplet((byte) -62));
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
-              ud.field_b.writeString(param1 - 15147, var11_ref_StringLifetime4);
-              CachedArchiveSource.a(fj.field_c, -126, LoginBufferState.field_i, ud.field_b, MusicPatchEnvelope.field_k);
-              ud.field_b.backpatchShortLength((byte) 121, -var10 + ud.field_b.position);
+              OutgoingPacketState.field_b.writeString(param1 - 15147, var11_ref_StringLifetime4);
+              CachedArchiveSource.a(fj.field_c, -126, LoginBufferState.field_i, OutgoingPacketState.field_b, MusicPatchEnvelope.field_k);
+              OutgoingPacketState.field_b.backpatchShortLength((byte) 121, -var10 + OutgoingPacketState.field_b.position);
             }
             SingleChildWidgetContainer.b((byte) 41, -1);
             ResourceArchive.field_k = ue.field_c;
           }
           if (ResourceArchive.field_k == ue.field_c &&
-            ArchiveProvider.a(1, true)) {
+            ArchiveProvider.ensureIncomingBytes(1, true)) {
             var9Lifetime1 = AccountRequestState.field_a.readUnsignedByte(false);
             AccountRequestState.field_a.position = 0;
             if (100 <= var9Lifetime1 &&
@@ -220,7 +220,7 @@ final class ak {
                 SoundEffectPlayback.field_l = -1;
                 be.field_a = var9Lifetime1;
               } else {
-                ArchiveProvider.a(IndexedSpriteState.b(param1 ^ 15059), true);
+                ArchiveProvider.ensureIncomingBytes(IndexedSpriteState.b(param1 ^ 15059), true);
                 InteractiveWidget.field_A = new Boolean(LoginBufferState.readBooleanByte(AccountRequestState.field_a, 16448));
                 AccountRequestState.field_a.position = 0;
               }
@@ -228,10 +228,10 @@ final class ak {
           }
           if (u.field_b == ResourceArchive.field_k) {
             var9Lifetime2 = 2;
-            if (ArchiveProvider.a(var9Lifetime2, true)) {
+            if (ArchiveProvider.ensureIncomingBytes(var9Lifetime2, true)) {
               var10Lifetime1 = AccountRequestState.field_a.readUnsignedShort((byte) -111);
               AccountRequestState.field_a.position = 0;
-              if (ArchiveProvider.a(var10Lifetime1, true)) {
+              if (ArchiveProvider.ensureIncomingBytes(var10Lifetime1, true)) {
                 var11 = ArchiveLoadStep.field_e.length;
                 for (var12 = 0; var12 < var11; var12++) {
                   ArchiveLoadStep.field_e[var12] = AccountRequestState.field_a.readPrefixedString(-84);
@@ -306,7 +306,7 @@ final class ak {
         FullscreenStatusDialog.n(-125);
         CachedArchiveSource.a((byte) -105, 4);
         if (param0 <= 37) {
-          ak.a(50);
+          AccountCreationStage.a(50);
         }
     }
 

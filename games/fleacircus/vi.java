@@ -205,7 +205,7 @@ final class vi {
         if (StandardContentDialog.field_kb == MenuControl.field_f) {
           return IterableNodeHashTable.field_d;
         }
-        if (!AwtRasterBuffer.field_c.a(param0 ^ 87)) {
+        if (!AwtRasterBuffer.field_c.isComplete(param0 ^ 87)) {
           return IterableNodeHashTable.field_d;
         }
         if (param0 == -55) {

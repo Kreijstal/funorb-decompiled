@@ -23,7 +23,7 @@ final class PcmOutputWorker implements Runnable {
         }
     }
 
-    final static void a(BitPacketBuffer param0, boolean param1) {
+    final static void writeReadyReflectionCheckResults(BitPacketBuffer param0, boolean param1) {
         try {
           int var5 = 0;
           int var10_int = 0;
@@ -229,7 +229,7 @@ final class PcmOutputWorker implements Runnable {
     }
 
     final static void writeRankingRequest(RankingRequest param0, byte param1, int param2) {
-        BitPacketBuffer var3 = ud.field_b;
+        BitPacketBuffer var3 = OutgoingPacketState.field_b;
         var3.writeCipheredByte(8, param2);
         if (param1 != 30) {
           return;
@@ -260,7 +260,7 @@ final class PcmOutputWorker implements Runnable {
           }
         } catch (Exception exception) {
           String var5 = (String) null;
-          ud.a((String) null, (Throwable) ((Object) exception), 0);
+          OutgoingPacketState.reportClientError((String) null, (Throwable) ((Object) exception), 0);
         } finally {
           this.field_h = false;
         }

@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sa {
+final class LoadingMessageSupport {
     static String field_b;
     static char[] field_a;
     static String[] field_c;
 
-    final static String a(ResourceArchive param0, String param1, String param2, String param3, byte param4) {
+    final static String formatNamedArchiveGroupProgress(ResourceArchive param0, String param1, String param2, String param3, byte param4) {
         RuntimeException var5 = null;
         String var6 = null;
         String stackIn_3_0 = null;
@@ -28,7 +28,7 @@ final class sa {
           }
           if (param4 != 46) {
             var6 = (String) null;
-            sa.a((ResourceArchive) null, (String) null, (String) null, (String) null, (byte) 95);
+            LoadingMessageSupport.formatNamedArchiveGroupProgress((ResourceArchive) null, (String) null, (String) null, (String) null, (byte) 95);
           }
           stackIn_7_0 = param3 + " - " + param0.getGroupLoadPercentByName(param4 - 164, param1) + "%";
           return stackIn_7_0;

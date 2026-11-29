@@ -192,7 +192,7 @@ final class pf {
           } else if (IntrusiveDeque.field_a != 2) {
             if (IntrusiveDeque.field_a == 3) {
               if (!ReflectionCheckRequest.field_q.privilegedTasksEnabled) {
-                var3_int = nb.wrapTextToWidth(sa.field_b, vh.field_l, pb.field_e, sc.field_d, 1);
+                var3_int = nb.wrapTextToWidth(LoadingMessageSupport.field_b, vh.field_l, pb.field_e, sc.field_d, 1);
               } else {
                 var3_int = nb.wrapTextToWidth(QuickChatPhraseDefinition.field_x, vh.field_l, pb.field_e, sc.field_d, 1);
               }
@@ -211,7 +211,7 @@ final class pf {
               m.field_c[-1 + var4] = 0;
               ProxyAuthenticationRequiredException.field_e[0] = 5;
             } else if (IntrusiveDeque.field_a == 4) {
-              var3_int = nb.wrapTextToWidth(oc.field_c, vh.field_l, pb.field_e, sc.field_d, 1);
+              var3_int = nb.wrapTextToWidth(HuffmanDecoder.field_c, vh.field_l, pb.field_e, sc.field_d, 1);
               var4 = var3_int + 2;
               fb.field_d = new String[var4];
               m.field_c = new int[var4];

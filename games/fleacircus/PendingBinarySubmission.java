@@ -47,7 +47,7 @@ final class PendingBinarySubmission extends IntrusiveNode {
           if (ValidatedTextField.field_V != 8) {
             return;
           }
-          AccountNameAvailabilityValidator.e(-6359);
+          AccountNameAvailabilityValidator.refreshLevelSelectionEntries(-6359);
           return;
         }
         if (-2 == ValidatedTextField.field_V) {
@@ -61,7 +61,7 @@ final class PendingBinarySubmission extends IntrusiveNode {
         if (ValidatedTextField.field_V != 8) {
           return;
         }
-        AccountNameAvailabilityValidator.e(-6359);
+        AccountNameAvailabilityValidator.refreshLevelSelectionEntries(-6359);
     }
 
     final static ob rejectNumericEmailDomainLabel(String param0, int param1) {

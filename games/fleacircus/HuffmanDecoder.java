@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oc {
+final class HuffmanDecoder {
     static String field_b;
     static String field_d;
     private int[] field_a;
     static String field_c;
 
-    final int a(byte[] param0, int param1, int param2, int param3, byte[] param4, int param5) {
+    final int decodeHuffmanBytes(byte[] param0, int param1, int param2, int param3, byte[] param4, int param5) {
         int dupTemp$0 = 0;
         int incrementValue$1 = 0;
         int dupTemp$2 = 0;
@@ -215,7 +215,7 @@ final class oc {
         }
     }
 
-    final static void a(boolean param0, String[] param1, int param2, String param3) {
+    final static void completeAccountCreationRequest(boolean param0, String[] param1, int param2, String param3) {
         RuntimeException var4 = null;
         int var5 = 0;
         boolean stackIn_12_0 = false;
@@ -270,11 +270,11 @@ final class oc {
         int var1 = -85 / ((58 - param0) / 44);
     }
 
-    private oc() throws Throwable {
+    private HuffmanDecoder() throws Throwable {
         throw new Error();
     }
 
-    final static RgbSprite[] a(ResourceArchive param0, int param1, int param2, byte param3) {
+    final static RgbSprite[] loadRgbSpriteFramesById(ResourceArchive param0, int param1, int param2, byte param3) {
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
         RgbSprite[] stackIn_5_0 = null;

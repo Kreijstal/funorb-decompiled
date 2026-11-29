@@ -137,7 +137,7 @@ final class ArchiveLoadProgress {
           }
           var4_int = param2.getGroupIdByName(param1, (byte) -100);
           var5 = param2.getFileIdByName(param0, (byte) -15, var4_int);
-          stackIn_3_0 = oc.a(param2, var5, var4_int, (byte) -109);
+          stackIn_3_0 = HuffmanDecoder.loadRgbSpriteFramesById(param2, var5, var4_int, (byte) -109);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

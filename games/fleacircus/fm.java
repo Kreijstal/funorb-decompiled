@@ -29,7 +29,7 @@ final class fm {
         try {
           for (var2_int = 0; var2_int < param1.length(); var2_int++) {
             var3 = param1.charAt(var2_int);
-            if (!ak.isAsciiLetter((char) var3, (byte) 67) &&
+            if (!AccountCreationStage.isAsciiLetter((char) var3, (byte) 67) &&
               !ProxyAuthenticationRequiredException.isAsciiDigit((byte) -65, (char) var3)) {
               return true;
             }
