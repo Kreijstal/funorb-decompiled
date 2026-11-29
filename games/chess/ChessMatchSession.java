@@ -35,7 +35,7 @@ final class ChessMatchSession {
     private boolean field_y;
     private int field_s;
 
-    private final void a(boolean param0) {
+    private final void updateBoardOrbitFromPointerDrag(boolean param0) {
         int var3;
         var3 = Chess.field_G;
         if (2 != wh.field_f) {
@@ -96,7 +96,7 @@ final class ChessMatchSession {
         IntHashTable.field_b.d((byte) -124);
     }
 
-    private final String e(int param0) {
+    private final String getSelectedPieceCannotMoveMessage(int param0) {
         int var5 = 0;
         Object var2;
         boolean[] var3;
@@ -180,13 +180,13 @@ final class ChessMatchSession {
         }
     }
 
-    final void a(int param0, int param1) {
+    final void commitSelectedMove(int param0, int param1) {
         ChessMatchState stackIn_7_1 = null;
         int stackIn_8_2 = 0;
         int stackIn_11_1 = 0;
         int var3;
         if (1 == this.field_f) {
-          this.b(true, 1);
+          this.advanceMatchMoveCounters(true, 1);
         }
         if (!this.field_b) {
           eb.a(this.field_l, -16773121 & this.field_t.field_f[param0], this.field_t.field_f[this.field_t.getSelectedSquare(0)] & -16773121, 3);
@@ -206,7 +206,7 @@ final class ChessMatchSession {
             stackIn_11_1 = 0;
           }
           this.field_C = stackIn_11_1;
-          this.b((byte) 26);
+          this.recordCheckDisplayTime((byte) 26);
           this.a(param0, true, false);
         } else {
           EditableTextField.field_U.writeCipheredByte(58, -63);
@@ -215,13 +215,13 @@ final class ChessMatchSession {
           EditableTextField.field_U.writeShort(param0, 93);
           EditableTextField.field_U.writeByte(this.field_l, (byte) 111);
           this.a(param0, true, false);
-          this.field_t.a(-1, false, -1);
+          this.field_t.selectSquareAndGenerateMoves(-1, false, -1);
           this.field_l = 0;
         }
         var3 = 81 % ((-44 - param1) / 58);
     }
 
-    private final void b(boolean param0, int param1) {
+    private final void advanceMatchMoveCounters(boolean param0, int param1) {
         this.field_f = this.field_f + param1;
         if (!param0) {
           return;
@@ -425,12 +425,12 @@ final class ChessMatchSession {
           stackIn_59_0 = (this.field_b) ? 40 : 20;
           var16Lifetime2 = stackIn_59_0;
           var17Lifetime2 = 150 + var16Lifetime2;
-          if (this.field_t.e(0, 65)) {
+          if (this.field_t.isKingInCheck(0, 65)) {
             SoftwareRasterizer.fillRoundedRectangleAlpha(548, var17Lifetime2, 89, 50, 9, 1, 128);
             SoftwareRasterizer.drawRoundedRectangleOutline(548, var17Lifetime2, 89, 50, 9, 1);
             v.field_j.drawParagraphAlpha(DualLinkNode.field_k, 548, var17Lifetime2, 89, 50, 16777215, 0, var15, 1, 1, v.field_j.field_C);
           }
-          if (this.field_t.e(4096, param0 + 217)) {
+          if (this.field_t.isKingInCheck(4096, param0 + 217)) {
             SoftwareRasterizer.fillRoundedRectangleAlpha(548, var17Lifetime2, 89, 50, 9, 16777215, 128);
             SoftwareRasterizer.drawRoundedRectangleOutline(548, var17Lifetime2, 89, 50, 9, 16777215);
             v.field_j.drawParagraphAlpha(sj.field_c, 548, var17Lifetime2, 89, 50, 0, 16777215, var15, 1, 1, v.field_j.field_C);
@@ -458,11 +458,11 @@ final class ChessMatchSession {
           }
         }
         if (this.field_B.field_l == this.field_a && (this.field_f <= 1 ||
-          null != this.e(1))) {
+          null != this.getSelectedPieceCannotMoveMessage(1))) {
           if (this.field_f <= 1) {
             stackIn_80_0 = ProgressMessageDialog.field_ub[this.field_f];
           } else {
-            stackIn_80_0 = this.e(1);
+            stackIn_80_0 = this.getSelectedPieceCannotMoveMessage(1);
           }
           var16_ref_String = stackIn_80_0;
           var17_ref_String__ = new String[50];
@@ -526,7 +526,7 @@ final class ChessMatchSession {
         return SecondaryNodeDequeIterator.field_b;
     }
 
-    private final void a(int param0) {
+    private final void handleBoardSquareSelection(int param0) {
         int stackIn_7_0 = 0;
         int var2;
         int var3;
@@ -544,7 +544,7 @@ final class ChessMatchSession {
           if (this.field_t.getSelectedSquare(0) != -1) {
             if (this.field_t.field_j == -1 ||
               this.field_t.field_j == this.field_t.getSelectedSquare(0)) {
-              this.field_t.a(-1, true, -1);
+              this.field_t.selectSquareAndGenerateMoves(-1, true, -1);
               LoginPanel.a(ResourceArchive.field_l[5], -103);
             }
             if (this.field_t.field_j != -1 &&
@@ -553,15 +553,15 @@ final class ChessMatchSession {
               var4 = var3 & 16773120;
               if (var3 != 0 &&
                 var2 == var4) {
-                this.b(true, 1);
-                this.field_t.a(this.field_t.field_j, true, param0 + 0);
+                this.advanceMatchMoveCounters(true, 1);
+                this.field_t.selectSquareAndGenerateMoves(this.field_t.field_j, true, param0 + 0);
                 LoginPanel.a(ResourceArchive.field_l[4], -122);
               } else {
                 if (!this.field_t.field_d[this.field_t.field_j]) {
                   LoginPanel.a(ResourceArchive.field_l[6], param0 + 23);
                 } else {
-                  if (!this.field_t.a(8)) {
-                    this.a(this.field_t.field_j, 27);
+                  if (!this.field_t.canSelectedPawnPromote(8)) {
+                    this.commitSelectedMove(this.field_t.field_j, 27);
                   } else {
                     AsyncUrlDownload.field_h = 9;
                     this.field_u = this.field_t.field_j;
@@ -575,8 +575,8 @@ final class ChessMatchSession {
               var4 = 16773120 & var3;
               if (var3 != 0 &&
                 var2 == var4) {
-                this.b(true, 1);
-                this.field_t.a(this.field_t.field_j, true, param0 ^ 0);
+                this.advanceMatchMoveCounters(true, 1);
+                this.field_t.selectSquareAndGenerateMoves(this.field_t.field_j, true, param0 ^ 0);
                 LoginPanel.a(ResourceArchive.field_l[4], -76);
               }
             }
@@ -595,7 +595,7 @@ final class ChessMatchSession {
         EditableTextField.field_U.writeCipheredByte(60, -87);
     }
 
-    final boolean b(int param0) {
+    final boolean shouldFlipOnlineBoard(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 != 0) {
           ChessMatchSession.a((byte) -36);
@@ -670,14 +670,14 @@ final class ChessMatchSession {
         }
     }
 
-    final void b(byte param0) {
+    final void recordCheckDisplayTime(byte param0) {
         if (param0 != 26) {
           return;
         }
-        if (this.field_t.e(0, 77)) {
+        if (this.field_t.isKingInCheck(0, 77)) {
           BirthDateValidator.field_i = qb.field_a;
         } else {
-          if (this.field_t.e(4096, 67)) {
+          if (this.field_t.isKingInCheck(4096, 67)) {
             BirthDateValidator.field_i = qb.field_a;
           }
         }
@@ -711,7 +711,7 @@ final class ChessMatchSession {
         int var6;
         var6 = Chess.field_G;
         if (param1 != -2) {
-          this.a(69);
+          this.handleBoardSquareSelection(69);
         }
         if (this.field_b) {
           IntHashTable.field_b.field_q = AchievementNotification.field_l;
@@ -757,7 +757,7 @@ final class ChessMatchSession {
         }
     }
 
-    private final void c(byte param0) {
+    private final void processBoardOrbitControls(byte param0) {
         if (this.field_g) {
           if (ok.field_Jb[96]) {
             this.field_t.increaseCameraYaw(48);
@@ -842,7 +842,7 @@ final class ChessMatchSession {
           this.c(25)) {
           if (!this.field_y) {
             if (!this.field_g) {
-              this.field_t.a(this.b(param0 ^ 16777215), param1, qb.field_a, ec.c((byte) -63), (byte) -102, true);
+              this.field_t.a(this.shouldFlipOnlineBoard(param0 ^ 16777215), param1, qb.field_a, ec.c((byte) -63), (byte) -102, true);
             } else {
               this.field_t.h(-63);
             }
@@ -1021,7 +1021,7 @@ final class ChessMatchSession {
         }
     }
 
-    final void a(byte param0, boolean param1) {
+    final void advanceMatchTick(byte param0, boolean param1) {
         Object stackIn_13_0;
         ChessBoardRenderer stackIn_13_1;
         double stackIn_13_2;
@@ -1054,8 +1054,8 @@ final class ChessMatchSession {
           rf.field_d.a(-88);
           b.field_b.a(87);
           wc.field_s.c((byte) -95);
-          this.c((byte) -126);
-          this.a(false);
+          this.processBoardOrbitControls((byte) -126);
+          this.updateBoardOrbitFromPointerDrag(false);
           if (this.field_y) {
             if (this.field_g) {
               this.field_y = this.field_t.restoreSavedCameraOrbit((byte) 15);
@@ -1064,7 +1064,7 @@ final class ChessMatchSession {
               stackIn_13_1 = this.field_t;
               stackIn_13_2 = -1.4626215563702156;
               stackIn_13_3 = 42;
-              if (this.b(0)) {
+              if (this.shouldFlipOnlineBoard(0)) {
                 stackIn_14_0 = this;
                 stackIn_14_4 = 0.0;
               } else {
@@ -1082,7 +1082,7 @@ final class ChessMatchSession {
             this.field_s = this.field_s + TextHotspotBounds.field_m;
             this.field_x = this.field_x ^ 5 << this.field_x;
             this.field_z = this.field_z + TextHotspotBounds.field_m;
-            this.a(-1);
+            this.handleBoardSquareSelection(-1);
           }
         }
         if (this.field_b) {
@@ -1114,11 +1114,11 @@ final class ChessMatchSession {
         stackIn_42_0 = this.field_t;
         stackIn_42_1 = -110;
         stackIn_43_2 = (this.field_B.field_l == this.field_B.field_k) ? 0 : 4096;
-        if (!((ChessBoardRenderer) (Object) stackIn_42_0).a(stackIn_42_1, stackIn_43_2)) {
-          if (this.field_t.a((byte) 61, 0)) {
+        if (!((ChessBoardRenderer) (Object) stackIn_42_0).isStalemated(stackIn_42_1, stackIn_43_2)) {
+          if (this.field_t.isCheckmated((byte) 61, 0)) {
             this.field_B.field_f = 1;
           } else {
-            if (this.field_t.a((byte) 61, 4096)) {
+            if (this.field_t.isCheckmated((byte) 61, 4096)) {
               this.field_B.field_f = 0;
             }
           }

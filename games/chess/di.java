@@ -229,7 +229,7 @@ final class di extends ci {
                 var6 = 1;
               }
               if (lg.a(105, var6) == 2) {
-                oj.a(var6, (byte) -99, 1, param3);
+                ChessMoveRecord.a(var6, (byte) -99, 1, param3);
               }
               var8 = (String) null;
               IsaacCipher.a(9822, vk.field_g, FullscreenNoticeType.field_c, param1, var5, (String) null);

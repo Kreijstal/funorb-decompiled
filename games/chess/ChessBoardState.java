@@ -16,7 +16,7 @@ class ChessBoardState {
     int field_j;
     boolean[] field_d;
     int field_o;
-    oj[] field_h;
+    ChessMoveRecord[] field_h;
 
     final static void a(int param0, boolean param1, int param2, int param3) {
         RuntimeException decompiledCaughtException = null;
@@ -27,7 +27,7 @@ class ChessBoardState {
           pg.field_s = param0;
           nc.field_T = 0;
           if (param2 != 28333) {
-            ChessBoardState.c(-83);
+            ChessBoardState.clearBoardStaticReferences(-83);
           }
           if (AsyncUrlDownload.field_h == 0) {
             pg.field_s = AsyncUrlDownload.field_h;
@@ -45,20 +45,20 @@ class ChessBoardState {
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3) {
+    private final void appendMoveHistoryRecord(int param0, int param1, int param2, int param3) {
         RuntimeException runtimeException = null;
-        oj[] var5 = null;
+        ChessMoveRecord[] var5 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.field_h.length <= this.field_o) {
-            var5 = new oj[this.field_o + 8];
+            var5 = new ChessMoveRecord[this.field_o + 8];
             ArrayBlockSupport.copyObjectRange(this.field_h, 0, var5, 0, this.field_h.length);
             this.field_h = var5;
           }
-          this.field_h[this.field_o] = new oj(param2, param0, param3);
+          this.field_h[this.field_o] = new ChessMoveRecord(param2, param0, param3);
           this.field_o = this.field_o + 1;
           if (param1 != 0) {
-            this.d(-125, 44);
+            this.recordCapturedPiece(-125, 44);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -68,7 +68,7 @@ class ChessBoardState {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearBoardStaticReferences(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -196,7 +196,7 @@ class ChessBoardState {
         }
     }
 
-    final boolean a(int param0, int param1, byte param2) {
+    final boolean hasLegalMoveFromSquare(int param0, int param1, byte param2) {
         int var4_int = 0;
         RuntimeException var4 = null;
         boolean[] var5 = null;
@@ -221,7 +221,7 @@ class ChessBoardState {
           if (var6 != 0) {
             var7 = var6 & 16773120;
             if (param0 == var7) {
-              this.a(param1, true, -1);
+              this.selectSquareAndGenerateMoves(param1, true, -1);
               var8 = 0;
               var9 = 63;
               while (true) {
@@ -246,12 +246,12 @@ class ChessBoardState {
                 if (stackIn_21_0 == 0) {
                   break;
                 }
-                this.a(2, var5, var4_int);
+                this.restoreMoveSelection(2, var5, var4_int);
                 return true;
               }
             }
           }
-          this.a(2, var5, var4_int);
+          this.restoreMoveSelection(2, var5, var4_int);
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -260,7 +260,7 @@ class ChessBoardState {
         }
     }
 
-    final boolean e(int param0, int param1) {
+    final boolean isKingInCheck(int param0, int param1) {
         int stackIn_19_0 = 0;
         int stackIn_19_1 = 0;
         int stackIn_41_0 = 0;
@@ -332,7 +332,7 @@ class ChessBoardState {
                 if (var8 != 0) {
                   var9 = 16773120 & var8;
                   if (param0 != var9) {
-                    this.a(var7Lifetime1, false, -1);
+                    this.selectSquareAndGenerateMoves(var7Lifetime1, false, -1);
                     var10 = this.field_d[var3_int] ? 1 : 0;
                     if (var10 != 0) {
                       var6Lifetime1 = 1;
@@ -343,7 +343,7 @@ class ChessBoardState {
                 continue;
               }
             }
-            this.a(2, var5, var4Lifetime1);
+            this.restoreMoveSelection(2, var5, var4Lifetime1);
             stackIn_41_0 = var6Lifetime1;
             break;
           }
@@ -512,9 +512,9 @@ class ChessBoardState {
           this.field_b = -1;
           this.field_f[param3] = var5_int;
           this.field_f[param2] = 0;
-          this.d(3, var13);
-          this.a(param3, 0, param2, param1);
-          this.a(-1, false, -1);
+          this.recordCapturedPiece(3, var13);
+          this.appendMoveHistoryRecord(param3, 0, param2, param1);
+          this.selectSquareAndGenerateMoves(-1, false, -1);
           NameSuggestionsPanel.field_Q = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -524,7 +524,7 @@ class ChessBoardState {
         }
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void selectSquareAndGenerateMoves(int param0, boolean param1, int param2) {
         int stackIn_47_0 = 0;
         int stackIn_77_0 = 0;
         int stackIn_77_1 = 0;
@@ -654,7 +654,7 @@ class ChessBoardState {
                       if (var27 != 0) {
                         if (((var12 != 0)) &&
                           ((~var13 != ~var5))) {
-                          this.a(-1, var9, param1);
+                          this.markCandidateMoveDestination(-1, var9, param1);
                         }
                         decompiledFrameRemainder4 = false;
                       }
@@ -662,7 +662,7 @@ class ChessBoardState {
                         if (0 != var12) {
                           var23 = 0;
                         } else {
-                          this.a(param2 + 0, var9, param1);
+                          this.markCandidateMoveDestination(param2 + 0, var9, param1);
                         }
                       }
                     }
@@ -691,7 +691,7 @@ class ChessBoardState {
                 var14 = -16773121 & var12;
                 var13 = 16773120 & var12;
                 if (0 == var12) {
-                  this.a(param2 ^ 0, var9, param1);
+                  this.markCandidateMoveDestination(param2 ^ 0, var9, param1);
                 }
                 break;
               }
@@ -714,14 +714,14 @@ class ChessBoardState {
                   var11 = var8 - 1;
                   var9 = 8 * var11 + var24;
                   this.field_b = var9;
-                  this.a(param2 + 0, var9, param1);
+                  this.markCandidateMoveDestination(param2 + 0, var9, param1);
                 }
                 if (var5 == 0 &&
                   4 == var8) {
                   var11 = var8 + 1;
                   var9 = var11 * 8 + var24;
                   this.field_b = var9;
-                  this.a(-1, var9, param1);
+                  this.markCandidateMoveDestination(-1, var9, param1);
                 }
               }
               if (var29 == 0) {
@@ -766,7 +766,7 @@ class ChessBoardState {
                             }
                             var15 = 0;
                           }
-                          this.a(param2 + 0, var9, param1);
+                          this.markCandidateMoveDestination(param2 + 0, var9, param1);
                         }
                         var28 = var28 + var16[var27];
                         continue;
@@ -803,7 +803,7 @@ class ChessBoardState {
                   var13 = 16773120 & var12;
                   if (var14 == 0 ||
                     var5 != var13) {
-                    this.a(param2 + 0, var9, param1);
+                    this.markCandidateMoveDestination(param2 + 0, var9, param1);
                   }
                 }
                 var27++;
@@ -842,7 +842,7 @@ class ChessBoardState {
                           }
                           var15Lifetime2 = 0;
                         }
-                        this.a(-1, var9, param1);
+                        this.markCandidateMoveDestination(-1, var9, param1);
                         var10 = var10 + var19[var27];
                         var11 = var11 + var18[var27];
                         continue;
@@ -894,7 +894,7 @@ class ChessBoardState {
                               }
                               var15Lifetime1 = 0;
                             }
-                            this.a(-1, var9Lifetime2, param1);
+                            this.markCandidateMoveDestination(-1, var9Lifetime2, param1);
                           }
                           var28Lifetime1 = var28Lifetime1 + var16[var27Lifetime2];
                           continue;
@@ -936,7 +936,7 @@ class ChessBoardState {
                             }
                             var15Lifetime1Lifetime1 = 0;
                           }
-                          this.a(-1, var9Lifetime2, param1);
+                          this.markCandidateMoveDestination(-1, var9Lifetime2, param1);
                           var10Lifetime2 = var10Lifetime2 + var19[var27Lifetime2];
                           var11Lifetime2 = var11Lifetime2 + var18[var27Lifetime2];
                           continue;
@@ -974,7 +974,7 @@ class ChessBoardState {
                   var13Lifetime1 = 16773120 & var12Lifetime1;
                   if (var14Lifetime1 == 0 ||
                     var13Lifetime1 != var5) {
-                    this.a(-1, var9Lifetime1, param1);
+                    this.markCandidateMoveDestination(-1, var9Lifetime1, param1);
                   }
                 }
                 var27Lifetime1++;
@@ -987,17 +987,17 @@ class ChessBoardState {
             }
             if (stackIn_275_0 == var5 &&
               param1 &&
-              !this.e(4096, 52)) {
+              !this.isKingInCheck(4096, 52)) {
               if (this.field_n[3] &&
                 this.field_d[-1 + this.field_m] &&
                 this.field_f[this.field_m - 2] == 0 &&
                 0 == this.field_f[this.field_m - 3]) {
-                this.a(param2 + 0, -2 + this.field_m, param1);
+                this.markCandidateMoveDestination(param2 + 0, -2 + this.field_m, param1);
               }
               if (this.field_n[2] &&
                 this.field_d[this.field_m + 1] &&
                 this.field_f[this.field_m + 2] == 0) {
-                this.a(-1, 2 + this.field_m, param1);
+                this.markCandidateMoveDestination(-1, 2 + this.field_m, param1);
               }
             }
             if (0 != var5) {
@@ -1006,14 +1006,14 @@ class ChessBoardState {
             if (!param1) {
               return;
             }
-            if (this.e(0, 82)) {
+            if (this.isKingInCheck(0, 82)) {
               return;
             }
             if (this.field_n[1] &&
               this.field_d[-1 + this.field_m] &&
               this.field_f[this.field_m - 2] == 0 &&
               this.field_f[this.field_m - 3] == 0) {
-              this.a(-1, this.field_m - 2, param1);
+              this.markCandidateMoveDestination(-1, this.field_m - 2, param1);
             }
             if (!this.field_n[0]) {
               return;
@@ -1024,7 +1024,7 @@ class ChessBoardState {
             if (this.field_f[this.field_m + 2] != 0) {
               return;
             }
-            this.a(-1, 2 + this.field_m, param1);
+            this.markCandidateMoveDestination(-1, 2 + this.field_m, param1);
             return;
           }
           return;
@@ -1035,7 +1035,7 @@ class ChessBoardState {
         }
     }
 
-    private final void a(int param0, int param1, boolean param2) {
+    private final void markCandidateMoveDestination(int param0, int param1, boolean param2) {
         boolean[] stackIn_20_0 = null;
         int stackIn_20_1 = 0;
         boolean stackIn_21_2 = false;
@@ -1047,7 +1047,7 @@ class ChessBoardState {
         int var7 = 0;
         try {
           if (param0 != -1) {
-            this.a(94, -75, 79, -71);
+            this.appendMoveHistoryRecord(94, -75, 79, -71);
           }
           var4_int = this.field_m;
           if (var4_int >= 0 &&
@@ -1059,7 +1059,7 @@ class ChessBoardState {
               var6 = this.field_f[param1];
               this.field_f[param1] = this.field_f[var4_int];
               this.field_f[var4_int] = 0;
-              var7 = this.e(var5, param0 + 105) ? 1 : 0;
+              var7 = this.isKingInCheck(var5, param0 + 105) ? 1 : 0;
               this.field_f[var4_int] = this.field_f[param1];
               this.field_f[param1] = var6;
               stackIn_20_0 = this.field_d;
@@ -1081,7 +1081,7 @@ class ChessBoardState {
         }
     }
 
-    private final void d(int param0, int param1) {
+    private final void recordCapturedPiece(int param0, int param1) {
         RuntimeException runtimeException = null;
         int var3_int = 0;
         int var4 = 0;
@@ -1111,7 +1111,7 @@ class ChessBoardState {
             }
           }
           if (param0 != 3) {
-            this.a(-43, 1, false);
+            this.markCandidateMoveDestination(-43, 1, false);
           }
           var5[var6] = (byte)var4;
           return;
@@ -1122,7 +1122,7 @@ class ChessBoardState {
         }
     }
 
-    private final void a(int param0, boolean[] param1, int param2) {
+    private final void restoreMoveSelection(int param0, boolean[] param1, int param2) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -1149,15 +1149,15 @@ class ChessBoardState {
         }
     }
 
-    final boolean a(int param0, int param1) {
+    final boolean isStalemated(int param0, int param1) {
         RuntimeException var3 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 >= -105) {
             return true;
           }
-          if (!this.e(param1, 97) &&
-            !this.c(param1, -105)) {
+          if (!this.isKingInCheck(param1, 97) &&
+            !this.hasAnyLegalMove(param1, -105)) {
             return true;
           }
           return false;
@@ -1185,7 +1185,7 @@ class ChessBoardState {
         }
     }
 
-    private final boolean c(int param0, int param1) {
+    private final boolean hasAnyLegalMove(int param0, int param1) {
         int var3_int = 0;
         boolean[] var4 = null;
         int var5 = 0;
@@ -1202,11 +1202,11 @@ class ChessBoardState {
           ArrayBlockSupport.copyBooleanArrayRange(this.field_d, 0, var4, 0, var4.length);
           var5 = 63;
           if (param1 > -103) {
-            ChessBoardState.c(-10);
+            ChessBoardState.clearBoardStaticReferences(-10);
           }
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (var5 < 0))) {
-            stackOut_5_0 = this.a(param0, var5, (byte) -12);
+            stackOut_5_0 = this.hasLegalMoveFromSquare(param0, var5, (byte) -12);
             stackIn_14_0 = stackOut_5_0;
             stackIn_6_0 = stackOut_5_0;
             if (var6 == 0) {
@@ -1219,7 +1219,7 @@ class ChessBoardState {
             break;
           }
           if (decompiledNaturalLoopExit0) {
-            this.a(2, var4, var3_int);
+            this.restoreMoveSelection(2, var4, var3_int);
             stackIn_14_0 = false;
           }
           return stackIn_14_0;
@@ -1230,7 +1230,7 @@ class ChessBoardState {
         }
     }
 
-    final boolean a(int param0) {
+    final boolean canSelectedPawnPromote(int param0) {
         int stackIn_54_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
@@ -1318,7 +1318,7 @@ class ChessBoardState {
         }
     }
 
-    final int a(byte param0) {
+    final int countRecordedMoves(byte param0) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -1355,15 +1355,15 @@ class ChessBoardState {
         }
     }
 
-    final boolean a(byte param0, int param1) {
+    final boolean isCheckmated(byte param0, int param1) {
         RuntimeException var3 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 61) {
             ChessBoardState.a(true, -111);
           }
-          if (this.e(param1, 97) &&
-            !this.c(param1, -111)) {
+          if (this.isKingInCheck(param1, 97) &&
+            !this.hasAnyLegalMove(param1, -111)) {
             return true;
           }
           return false;
@@ -1386,7 +1386,7 @@ class ChessBoardState {
         this.field_d = new boolean[64];
         this.field_j = -1;
         this.field_o = 0;
-        this.field_h = new oj[]{};
+        this.field_h = new ChessMoveRecord[]{};
         try {
           ArrayBlockSupport.copyIntRange(WhirlpoolHasher.field_i, 0, this.field_f, 0, WhirlpoolHasher.field_i.length);
         } catch (RuntimeException runtimeException) {

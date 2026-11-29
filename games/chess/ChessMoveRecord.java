@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oj {
+final class ChessMoveRecord {
     int field_d;
     static ci field_c;
     static String field_g;
@@ -30,7 +30,7 @@ final class oj {
           GzipInflater.b(param1 - 6347, param3);
         }
         if (param1 != -99) {
-          oj.clearStaticReferences((byte) 15);
+          ChessMoveRecord.clearStaticReferences((byte) 15);
         }
     }
 
@@ -121,7 +121,7 @@ final class oj {
         }
     }
 
-    oj(int param0, int param1, int param2) {
+    ChessMoveRecord(int param0, int param1, int param2) {
         this.field_d = param1;
         this.field_f = param0;
         this.field_e = param2;

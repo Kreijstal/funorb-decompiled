@@ -117,7 +117,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
                   var6 = 1;
                 }
                 if (lg.a(-74, var6) == 2) {
-                  oj.a(var6, (byte) -99, 1, param1);
+                  ChessMoveRecord.a(var6, (byte) -99, 1, param1);
                 }
                 IsaacCipher.a(9822, vk.field_g, FullscreenNoticeType.field_c, param0, -1, var5_ref_String);
               } else {

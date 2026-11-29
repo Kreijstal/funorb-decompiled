@@ -1627,7 +1627,7 @@ final class aa {
                 if (!this.field_e.isClickOrConfirmRequested((byte) 43)) {
                   break regionExit2;
                 }
-                MatchingFieldValidator.field_p.field_t.a(-1, false, -1);
+                MatchingFieldValidator.field_p.field_t.selectSquareAndGenerateMoves(-1, false, -1);
                 AsyncUrlDownload.field_h = -1;
                 if (var11 == 0) {
                   break regionExit2;
@@ -1649,7 +1649,7 @@ final class aa {
               var11 != 0) {
               var7.c((byte) -119);
               if (null != AccountNameAvailabilityValidator.i(param1 + 23154)) {
-                var7.field_y = AccountNameAvailabilityValidator.i(param1 ^ 23158).field_t.a((byte) -113);
+                var7.field_y = AccountNameAvailabilityValidator.i(param1 ^ 23158).field_t.countRecordedMoves((byte) -113);
                 if (var7.field_x == -1) {
                   var7.field_x = var7.field_y;
                 }
@@ -1690,7 +1690,7 @@ final class aa {
           param1 != 0) {
           AccountNameAvailabilityValidator.i(23156).field_l = param1;
           AsyncUrlDownload.field_h = -1;
-          AccountNameAvailabilityValidator.i(23156).a(AccountNameAvailabilityValidator.i(23156).field_u, -111);
+          AccountNameAvailabilityValidator.i(23156).commitSelectedMove(AccountNameAvailabilityValidator.i(23156).field_u, -111);
         }
     }
 
@@ -2305,7 +2305,7 @@ final class aa {
         var15 = Chess.field_G;
         if (AccountNameAvailabilityValidator.i(23156) != null) {
           boolean decompiledFrameRemainder0 = true;
-          AccountNameAvailabilityValidator.i(23156).field_t.f(nb.field_Fb.field_y, -1);
+          AccountNameAvailabilityValidator.i(23156).field_t.rebuildMoveHistoryToPly(nb.field_Fb.field_y, -1);
           var2 = null;
           var3 = AccountNameAvailabilityValidator.i(param0 + 5234).field_t.field_K;
           if (var3 == null) {
@@ -2313,8 +2313,8 @@ final class aa {
             decompiledFrameRemainder0 = (var15 != 0);
           }
           if (decompiledFrameRemainder0) {
-            if (!((ChessBoardState) ((Object) var3)).a((byte) 61, 4096)) {
-              if (((ChessBoardState) ((Object) var3)).a((byte) 61, 0)) {
+            if (!((ChessBoardState) ((Object) var3)).isCheckmated((byte) 61, 4096)) {
+              if (((ChessBoardState) ((Object) var3)).isCheckmated((byte) 61, 0)) {
                 var4 = 1;
                 decompiledFrameRemainder0 = (var15 != 0);
               }
@@ -2373,7 +2373,7 @@ final class aa {
           }
           var5 = nb.field_Fb;
           if (var5 != null) {
-            var5.field_y = AccountNameAvailabilityValidator.i(23156).field_t.a((byte) -114);
+            var5.field_y = AccountNameAvailabilityValidator.i(23156).field_t.countRecordedMoves((byte) -114);
             if (var5.field_x == -1) {
               var5.field_x = var5.field_y;
             }
@@ -2408,7 +2408,7 @@ final class aa {
             decompiledFrameRemainder1 = (var15 != 0);
           }
           if (decompiledFrameRemainder1) {
-            AccountNameAvailabilityValidator.i(param0 ^ 7286).field_t.a(true, r.field_Eb, nb.field_Fb.field_x);
+            AccountNameAvailabilityValidator.i(param0 ^ 7286).field_t.drawReplayBoard(true, r.field_Eb, nb.field_Fb.field_x);
             var9Lifetime1 = var8.length;
             var11 = -1 + var9Lifetime1;
             var12 = 256;
@@ -2471,7 +2471,7 @@ final class aa {
         }
         if (decompiledSharedTail0) {
           stackIn_10_0 = AccountNameAvailabilityValidator.i(23156).field_t;
-          stackIn_10_1 = AccountNameAvailabilityValidator.i(23156).b(0);
+          stackIn_10_1 = AccountNameAvailabilityValidator.i(23156).shouldFlipOnlineBoard(0);
           stackIn_11_2 = (IntrusiveDeque.field_f == -1);
           ((ChessBoardRenderer) (Object) stackIn_10_0).a(stackIn_10_1, stackIn_11_2, qb.field_a, 0, (byte) -104, true);
         }

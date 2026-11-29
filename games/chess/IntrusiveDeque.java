@@ -160,7 +160,7 @@ final class IntrusiveDeque {
             }
             if (param0 == 10) {
               var4 = 0;
-              oj.a(124);
+              ChessMoveRecord.a(124);
             }
             if (var4 != 0) {
               if (bc.field_d) {

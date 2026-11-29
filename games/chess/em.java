@@ -149,7 +149,7 @@ final class em {
         if (jh.field_a &&
           pd.field_Rb.field_hc <= pd.field_Rb.field_Xb) {
           ArrayWidgetContainer.field_G.field_tb = false;
-          ib.field_c.field_Jb.field_db = oj.field_b;
+          ib.field_c.field_Jb.field_db = ChessMoveRecord.field_b;
           ModalDialogHost.a(ib.field_c.field_Kb, -128);
         } else {
           ib.field_c.field_Jb.field_db = null;

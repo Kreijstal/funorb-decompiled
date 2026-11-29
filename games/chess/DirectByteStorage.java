@@ -42,12 +42,12 @@ final class DirectByteStorage extends ByteStorage {
           ValidationStatusWidget.field_bb = new ok(0L, SecondaryNodeDeque.field_b, tn.field_l, AchievementNotification.field_m);
           fg.field_d = new ok(0L, SecondaryNodeDeque.field_b, d.field_Lb, KeyboardInputHandler.field_b);
           hb.field_a = new ci(0L, (ci) null);
-          oj.field_c = new ci(0L, EditableTextField.field_P);
-          oj.field_c.field_fb = param1;
+          ChessMoveRecord.field_c = new ci(0L, EditableTextField.field_P);
+          ChessMoveRecord.field_c.field_fb = param1;
           le.field_e = new ci(0L, bo.field_e, ei.field_s);
           MusicPatch.field_t = new ci(0L, DualLinkNode.field_j, hm.field_b);
           SecondaryNodeHashTable.field_h = new ci(0L, sj.field_k);
-          hb.field_a.a((byte) 123, oj.field_c);
+          hb.field_a.a((byte) 123, ChessMoveRecord.field_c);
           hb.field_a.a((byte) 124, le.field_e);
           hb.field_a.a((byte) 123, MusicPatch.field_t);
           hb.field_a.a((byte) 125, ValidationStatusWidget.field_bb);

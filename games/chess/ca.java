@@ -140,7 +140,7 @@ final class ca {
           boolean decompiledFrameRemainder1 = true;
           if (2 != ld.field_g) {
             hb.field_a.field_tb = false;
-            oj.field_c.field_db = m.field_c;
+            ChessMoveRecord.field_c.field_db = m.field_c;
             if (ld.field_g == 1) {
               ValidationStatusWidget.field_bb.field_Kb.field_Jb.field_db = ProgressDialog.field_db;
               if (var19 != 0) {
@@ -154,7 +154,7 @@ final class ca {
           }
           if (decompiledFrameRemainder1) {
             hb.field_a.field_tb = true;
-            oj.field_c.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(gf.field_g, new String[]{ByteStorage.field_a}, (byte) -59);
+            ChessMoveRecord.field_c.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(gf.field_g, new String[]{ByteStorage.field_a}, (byte) -59);
             ValidationStatusWidget.field_bb.field_Kb.field_Jb.field_db = null;
             var6 = null;
             var7 = (ve) (var4.beginBackward(-18110));

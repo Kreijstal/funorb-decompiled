@@ -99,13 +99,13 @@ final class nb extends ci {
           return;
         }
         var3 = null;
-        AccountNameAvailabilityValidator.i(23156).field_t.f(field_Fb.field_y, -1);
+        AccountNameAvailabilityValidator.i(23156).field_t.rebuildMoveHistoryToPly(field_Fb.field_y, -1);
         var4 = AccountNameAvailabilityValidator.i(param0 ^ 23156).field_t.field_K;
         if (var4 == null) {
           var5 = -1;
         } else {
-          if (!((ChessBoardState) ((Object) var4)).a((byte) 61, 4096)) {
-            if (((ChessBoardState) ((Object) var4)).a((byte) 61, 0)) {
+          if (!((ChessBoardState) ((Object) var4)).isCheckmated((byte) 61, 4096)) {
+            if (((ChessBoardState) ((Object) var4)).isCheckmated((byte) 61, 0)) {
               var5 = 1;
             } else {
               if (!AccountNameAvailabilityValidator.i(param0 ^ 23156).field_B.field_d) {

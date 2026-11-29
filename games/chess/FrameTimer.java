@@ -611,7 +611,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("game_full", -103);
                 if (null != var2) {
-                  oj.field_b = ad.a(-29410, var2);
+                  ChessMoveRecord.field_b = ad.a(-29410, var2);
                 }
                 var2 = cd.a("join_requests_one", -114);
                 if (null != var2) {
@@ -1565,7 +1565,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("login_username", -127);
                 if (var2 != null) {
-                  oj.field_a = ad.a(-29410, var2);
+                  ChessMoveRecord.field_a = ad.a(-29410, var2);
                 }
                 var2 = cd.a("login_email", -105);
                 if (null != var2) {
@@ -1729,7 +1729,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("create_alert_invaliddate", -103);
                 if (null != var2) {
-                  oj.field_g = ad.a(-29410, var2);
+                  ChessMoveRecord.field_g = ad.a(-29410, var2);
                 }
                 var2 = cd.a("create_alert_invalidage", -117);
                 if (var2 != null) {

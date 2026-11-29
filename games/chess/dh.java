@@ -206,15 +206,15 @@ final class dh {
           return true;
         }
         if (param0 == 11) {
-          oj.a(this.field_a, (byte) -99, 0, param2);
+          ChessMoveRecord.a(this.field_a, (byte) -99, 0, param2);
           return true;
         }
         if (param0 == 12) {
-          oj.a(this.field_a, (byte) -99, 1, param2);
+          ChessMoveRecord.a(this.field_a, (byte) -99, 1, param2);
           return true;
         }
         if (13 == param0) {
-          oj.a(this.field_a, (byte) -99, 2, param2);
+          ChessMoveRecord.a(this.field_a, (byte) -99, 2, param2);
           return true;
         }
         if (param0 == 14) {

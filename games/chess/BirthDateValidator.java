@@ -39,7 +39,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = (NumberFormatException) (Object) decompiledCaughtException;
         }
-        return oj.field_g;
+        return ChessMoveRecord.field_g;
     }
 
     final static void g(int param0) {

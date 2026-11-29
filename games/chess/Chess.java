@@ -514,7 +514,7 @@ public final class Chess extends NetworkGameClient {
                 var5Lifetime2 = tk.field_h.readByte(0);
                 ((ChessMatchSession) (var2_ref)).field_B.applyMatchMove(var3Lifetime2Lifetime1, var5Lifetime2, ((ChessMatchSession) (var2_ref)).field_t, -65, var4Lifetime1);
                 eb.a(var5Lifetime2, ((ChessMatchSession) (var2_ref)).field_t.field_f[var4Lifetime1] & -16773121, ((ChessMatchSession) (var2_ref)).field_t.field_f[var3Lifetime2Lifetime1] & -16773121, 3);
-                ((ChessMatchSession) (var2_ref)).b((byte) 26);
+                ((ChessMatchSession) (var2_ref)).recordCheckDisplayTime((byte) 26);
                 continue;
               }
               if (wg.field_B == 62) {
@@ -1377,7 +1377,7 @@ public final class Chess extends NetworkGameClient {
             } else {
               if (IntrusiveDeque.field_f == -1) {
                 if (!pk.field_j) {
-                  MatchingFieldValidator.field_p.a((byte) -39, true);
+                  MatchingFieldValidator.field_p.advanceMatchTick((byte) -39, true);
                   while (MusicPatch.d(18954)) {
                     if (MatchingFieldValidator.field_p.f(-111)) {
                       continue;
@@ -1415,10 +1415,10 @@ public final class Chess extends NetworkGameClient {
             !fi.field_a) {
             MusicPatchPcmStream.a((byte) -78, var3 != 0);
             if (DefaultTextWidgetRenderer.field_h) {
-              pd.field_Lb.a((byte) -37, var4 != 0);
+              pd.field_Lb.advanceMatchTick((byte) -37, var4 != 0);
             }
             if (ArchiveSourceManager.field_i) {
-              MatchingFieldValidator.field_p.a((byte) -65, var4 != 0);
+              MatchingFieldValidator.field_p.advanceMatchTick((byte) -65, var4 != 0);
             }
             while (MusicPatch.d(18954)) {
               if (SocketConnector.field_f) {
@@ -1673,7 +1673,7 @@ public final class Chess extends NetworkGameClient {
         gl.clearStaticReferences((byte) 67);
         ej.clearStaticReferences((byte) -30);
         BirthDateChatEnableForm.clearDeclaredStaticReferences(10000536);
-        ChessBoardState.c(-1);
+        ChessBoardState.clearBoardStaticReferences(-1);
         bc.a(10);
         bi.clearStaticReferences((byte) 60);
         hm.clearStaticReferences((byte) 76);
@@ -1813,7 +1813,7 @@ public final class Chess extends NetworkGameClient {
         ph.clearStaticReferences(0);
         sk.clearDeclaredStaticReferences(10);
         ec.clearStaticReferences((byte) 98);
-        oj.clearStaticReferences((byte) 52);
+        ChessMoveRecord.clearStaticReferences((byte) 52);
         pa.clearStaticReferences((byte) -117);
         dc.clearStaticReferences(5);
         FullscreenNoticeType.b(255);

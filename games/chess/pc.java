@@ -601,11 +601,11 @@ final class pc extends ci {
                 uj.field_j.field_db = AccountNameAvailabilityValidator.field_v.toUpperCase();
                 uj.field_j.field_tb = true;
                 if (var19 != 0) {
-                  uj.field_j.field_db = oj.field_b.toUpperCase();
+                  uj.field_j.field_db = ChessMoveRecord.field_b.toUpperCase();
                   uj.field_j.field_tb = false;
                 }
               } else {
-                uj.field_j.field_db = oj.field_b.toUpperCase();
+                uj.field_j.field_db = ChessMoveRecord.field_b.toUpperCase();
                 uj.field_j.field_tb = false;
               }
               uj.field_j.field_Ab = nj.field_x.field_Ab;

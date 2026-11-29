@@ -32,7 +32,7 @@ final class ChessBoardRenderer extends ChessBoardState {
     private int field_P;
     String[] field_L;
 
-    private final void a(int param0, int param1, int param2, int[] param3) {
+    private final void renderBoardLayers(int param0, int param1, int param2, int[] param3) {
         int var15 = 0;
         int var5;
         int var6;
@@ -91,8 +91,8 @@ final class ChessBoardRenderer extends ChessBoardState {
           }
         }
         var7Lifetime1 = 0;
-        var8 = this.d(-1);
-        var9Lifetime1 = this.m(94);
+        var8 = this.getLastMoveOriginSquare(-1);
+        var9Lifetime1 = this.getLastMoveDestinationSquare(94);
         var14 = new int[]{640, 480, 0, 0};
         for (var15 = 63; var15 >= 0; var15--) {
           var16 = this.field_r[var15];
@@ -192,7 +192,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         NameSuggestionsPanel.field_Q = false;
     }
 
-    private final void b(int param0, int param1, byte param2) {
+    private final void compositeBoardAndPieceLayers(int param0, int param1, byte param2) {
         int var4;
         int var5;
         RgbSprite var6;
@@ -212,7 +212,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         RgbSprite var13Lifetime1;
         RgbSprite var13Lifetime2;
         var11 = Chess.field_G;
-        this.e(-73);
+        this.applyBoardShadowLayer(-73);
         this.field_S.draw(0, 0);
         if (rn.field_b != 0) {
           this.field_A.drawWithOpacity(0, 0, 128);
@@ -269,7 +269,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         }
     }
 
-    private final void e(int param0) {
+    private final void applyBoardShadowLayer(int param0) {
         int[] var5 = SoftwareRasterizer.field_d;
         int[] var2 = var5;
         if (param0 >= -36) {
@@ -284,7 +284,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         SoftwareRasterizer.setRasterBuffer(var5, var3, var4);
     }
 
-    private final int d(int param0) {
+    private final int getLastMoveOriginSquare(int param0) {
         int var2;
         int var3;
         var3 = Chess.field_G;
@@ -300,7 +300,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         return this.field_h[var2].field_f;
     }
 
-    private final void c(int[] param0, int param1, int param2, int param3) {
+    private final void drawLastMoveArrow(int[] param0, int param1, int param2, int param3) {
         int var5_int = 0;
         int var6 = 0;
         int var7 = 0;
@@ -322,14 +322,14 @@ final class ChessBoardRenderer extends ChessBoardState {
         int var12_intLifetime1;
         var13 = Chess.field_G;
         try {
-          if (this.d(-1) != -1 &&
-            this.m(79) != -1) {
-            var5_int = this.d(-1) / 8;
-            var6 = this.d(-1) % 8;
-            var7 = this.m(81) / 8;
+          if (this.getLastMoveOriginSquare(-1) != -1 &&
+            this.getLastMoveDestinationSquare(79) != -1) {
+            var5_int = this.getLastMoveOriginSquare(-1) / 8;
+            var6 = this.getLastMoveOriginSquare(-1) % 8;
+            var7 = this.getLastMoveDestinationSquare(81) / 8;
             var5_int = var5_int * 132;
             var6 = var6 * 132;
-            var8 = this.m(89) % 8;
+            var8 = this.getLastMoveDestinationSquare(89) % 8;
             var5_int -= 528;
             var7 = var7 * 132;
             var6 -= 528;
@@ -521,7 +521,7 @@ final class ChessBoardRenderer extends ChessBoardState {
               this.field_j = var11;
             }
           }
-          this.c(param0, -119, param1, param2);
+          this.drawLastMoveArrow(param0, -119, param1, param2);
           SoftwareRasterizer.setRasterBuffer(var19, var8, var9);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -569,8 +569,8 @@ final class ChessBoardRenderer extends ChessBoardState {
           this.b(var11, var2, 0, var4);
         }
         this.field_F.drawOpaque(0, 0);
-        this.a(var2, var3, var4, var11);
-        this.b(this.m(93), this.d(-1), (byte) 122);
+        this.renderBoardLayers(var2, var3, var4, var11);
+        this.compositeBoardAndPieceLayers(this.getLastMoveDestinationSquare(93), this.getLastMoveOriginSquare(-1), (byte) 122);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -688,7 +688,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         }
     }
 
-    private final String a(int param0, byte param1) {
+    private final String getPieceNotationSymbol(int param0, byte param1) {
         int var3 = -16773121 & param0;
         if (param1 <= 2) {
           this.a(true, false, 105, 28, (byte) -18, false);
@@ -701,7 +701,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         this.field_w = this.field_T;
         this.field_s = this.field_t;
         if (param0 != 1) {
-          discarded$0 = this.d(-31);
+          discarded$0 = this.getLastMoveOriginSquare(-31);
         }
     }
 
@@ -716,7 +716,7 @@ final class ChessBoardRenderer extends ChessBoardState {
             if (this.field_m == -1) {
               if (-1 != param0) {
                 if (param0 == (this.field_f[param1] & 16773120)) {
-                  stackIn_16_0 = (this.a(param0, param1, (byte) -12)) ? 1 : 0;
+                  stackIn_16_0 = (this.hasLegalMoveFromSquare(param0, param1, (byte) -12)) ? 1 : 0;
                 } else {
                   stackIn_16_0 = 0;
                 }
@@ -740,7 +740,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         this.setCameraOrbit(0.04908738521234052 + this.field_t, this.field_T, true);
         if (param0 != -4083) {
           int[] var3 = (int[]) null;
-          this.a(64, 34, -72, (int[]) null);
+          this.renderBoardLayers(64, 34, -72, (int[]) null);
         }
     }
 
@@ -824,8 +824,8 @@ final class ChessBoardRenderer extends ChessBoardState {
             var7 = MatchingFieldValidator.field_p.field_C;
           }
         }
-        var8 = this.d(-1);
-        var9 = this.m(71);
+        var8 = this.getLastMoveOriginSquare(-1);
+        var9 = this.getLastMoveDestinationSquare(71);
         if (param4 > -74) {
           ChessBoardRenderer.clearStaticReferences(-34);
         }
@@ -996,12 +996,12 @@ final class ChessBoardRenderer extends ChessBoardState {
     final void decreaseCameraTilt(int param0) {
         String discarded$0 = null;
         if (param0 <= 83) {
-          discarded$0 = this.a(false, -127, -34, -39, -63);
+          discarded$0 = this.formatMoveNotation(false, -127, -34, -39, -63);
         }
         this.setCameraOrbit(-0.04908738521234052 + this.field_t, this.field_T, true);
     }
 
-    final void f(int param0, int param1) {
+    final void rebuildMoveHistoryToPly(int param0, int param1) {
         String[] stackIn_12_0;
         int stackIn_12_1;
         StringBuilder stackIn_12_2;
@@ -1022,17 +1022,17 @@ final class ChessBoardRenderer extends ChessBoardState {
         int var4Lifetime1;
         var10 = Chess.field_G;
         if (param1 != -1) {
-          this.f(-101, 67);
+          this.rebuildMoveHistoryToPly(-101, 67);
         }
         if (this.field_P != param0) {
           this.field_K = new ChessBoardRenderer();
           this.field_P = param0;
-          var11 = new String[(this.a((byte) -124) + 1) / 2];
+          var11 = new String[(this.countRecordedMoves((byte) -124) + 1) / 2];
           var3 = var11;
           for (var4 = 0; this.field_h.length > var4; var4++) {
             if (this.field_P > var4 &&
               this.field_h[var4] != null) {
-              this.field_K.a(this.field_h[var4].field_f, false, param1 + 0);
+              this.field_K.selectSquareAndGenerateMoves(this.field_h[var4].field_f, false, param1 + 0);
               var5 = this.field_h[var4].field_f;
               var6 = this.field_h[var4].field_d;
               var7 = this.field_h[var4].field_e;
@@ -1046,12 +1046,12 @@ final class ChessBoardRenderer extends ChessBoardState {
               stackIn_12_2 = new StringBuilder().append(var8).append(" ");
               stackIn_12_3 = this.field_K;
               stackIn_13_4 = (ce.bitwiseAnd(1, var4) == 0);
-              stackIn_12_0[stackIn_12_1] = ((StringBuilder) (Object) stackIn_12_2).append(((ChessBoardRenderer) (Object) stackIn_12_3).a(stackIn_13_4, var7, var6, dm.bitwiseXor(param1, -33), var5)).toString();
+              stackIn_12_0[stackIn_12_1] = ((StringBuilder) (Object) stackIn_12_2).append(((ChessBoardRenderer) (Object) stackIn_12_3).formatMoveNotation(stackIn_13_4, var7, var6, dm.bitwiseXor(param1, -33), var5)).toString();
               this.field_K.applyMove((byte) 19, this.field_h[var4].field_e, this.field_h[var4].field_f, this.field_h[var4].field_d);
               stackIn_16_0 = ((1 & var4) != 0) ? 0 : 4096;
               var9 = stackIn_16_0;
-              if (!this.field_K.a((byte) 61, var9)) {
-                if (this.field_K.e(var9, 100)) {
+              if (!this.field_K.isCheckmated((byte) 61, var9)) {
+                if (this.field_K.isKingInCheck(var9, 100)) {
                   var3[var4 / 2] = var3[var4 / 2] + "+";
                 }
               } else {
@@ -1100,11 +1100,11 @@ final class ChessBoardRenderer extends ChessBoardState {
         this.sortSquaresByCameraDistance((byte) -85);
     }
 
-    final int a(boolean param0, int param1, int param2) {
+    final int drawReplayBoard(boolean param0, int param1, int param2) {
         if (!param0) {
           this.field_H = (int[]) null;
         }
-        this.f(param2, -1);
+        this.rebuildMoveHistoryToPly(param2, -1);
         int[] var8 = SoftwareRasterizer.field_d;
         int[] var4 = var8;
         int var5 = SoftwareRasterizer.field_h;
@@ -1217,7 +1217,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         }
     }
 
-    private final String a(boolean param0, int param1, int param2, int param3, int param4) {
+    private final String formatMoveNotation(boolean param0, int param1, int param2, int param3, int param4) {
         int stackIn_5_0 = 0;
         StringBuilder stackIn_35_0 = null;
         String stackIn_36_1 = null;
@@ -1284,7 +1284,7 @@ final class ChessBoardRenderer extends ChessBoardState {
           -var10 + var11 == 2) {
           return "0-0";
         }
-        stackIn_35_0 = new StringBuilder().append(this.a(var6, (byte) 124)).append(this.formatSquareCoordinate(-106, param4));
+        stackIn_35_0 = new StringBuilder().append(this.getPieceNotationSymbol(var6, (byte) 124)).append(this.formatSquareCoordinate(-106, param4));
         if (var12 != 0) {
           stackIn_36_1 = "x";
         } else {
@@ -1292,7 +1292,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         }
         stackIn_38_0 = ((StringBuilder) (Object) stackIn_35_0).append(stackIn_36_1).append(this.formatSquareCoordinate(109, param2));
         if (0 != param1) {
-          stackIn_39_1 = this.a(param1, (byte) 30);
+          stackIn_39_1 = this.getPieceNotationSymbol(param1, (byte) 30);
         } else {
           stackIn_39_1 = "";
         }
@@ -1306,7 +1306,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         }
     }
 
-    private final int m(int param0) {
+    private final int getLastMoveDestinationSquare(int param0) {
         int var2;
         int var3;
         var3 = Chess.field_G;
