@@ -31,7 +31,7 @@ final class SessionAndPrivateChatState {
     final static void beginPrivateChatWithPlayer(byte byteArgument1, String stringArgument2, long longArgument3) {
         CharSequence charSequenceLocal1 = null;
         try {
-          MixedSupport029.stringState0149 = stringArgument2;
+          ChatAndAccountState.stringState0149 = stringArgument2;
           int integerLocal2 = -67 % ((73 - byteArgument1) / 38);
           TextHotspotBounds.integerState0585 = 2;
           charSequenceLocal1 = (CharSequence) ((Object) stringArgument2);

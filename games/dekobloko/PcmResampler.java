@@ -106,11 +106,11 @@ final class PcmResampler {
     }
 
     final static AccountValidationResult computeMixedSupport0160782(int integerArgument1) {
-        if (GameAssets.mixedSupport004State0004 == MixedSupport127.mixedSupport004State0005) {
+        if (GameAssets.mixedSupport004State0004 == LobbyOptionAndOverlaySupport.mixedSupport004State0005) {
           throw new IllegalStateException();
         }
         if (ReflectionCheckRequest.mixedSupport004State0002 == GameAssets.mixedSupport004State0004) {
-          GameAssets.mixedSupport004State0004 = MixedSupport127.mixedSupport004State0005;
+          GameAssets.mixedSupport004State0004 = LobbyOptionAndOverlaySupport.mixedSupport004State0005;
           return RichTextLayout.mixedSupport016State0001;
         }
         if (integerArgument1 == 13) {

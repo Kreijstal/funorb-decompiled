@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport121 implements WidgetRenderer {
+final class MatchOptionsAndSpecialTileArt implements WidgetRenderer {
     static String[] stringArrayState0047;
     static BinaryBitmapFont renderingSupport009State0006;
     static SecondaryNodeHashTable secondaryNodeHashTableState0005;
@@ -49,7 +49,7 @@ final class MixedSupport121 implements WidgetRenderer {
           if (byteArgument4 < -60) {
             return;
           }
-          MixedSupport121.clearStaticReferences(false);
+          MatchOptionsAndSpecialTileArt.clearStaticReferences(false);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal9) {
           caughtExceptionLocal4 = caughtParameterLocal9;
@@ -66,18 +66,18 @@ final class MixedSupport121 implements WidgetRenderer {
     }
 
     final static void performAction1600(byte byteArgument1) {
-        RegistrationAgreementPane.performAction1032(9, 11, AccountValidationResult.sceneWidgetPart013State0001.getRoomId(102));
+        RegistrationAgreementPane.sendLobbyGameCommand(9, 11, AccountValidationResult.sceneWidgetPart013State0001.getRoomId(102));
         UsernameLoginCredentials.booleanState0227 = true;
         if (byteArgument1 >= -2) {
           sceneWidgetState0117 = (SceneWidget) null;
         }
     }
 
-    final static RgbSprite computeRgbSprite1601(boolean booleanArgument1, int integerArgument2) {
+    final static RgbSprite getThemedSpecialTileSprite(boolean booleanArgument1, int integerArgument2) {
         if (!booleanArgument1) {
           return (RgbSprite) null;
         }
-        return MixedSupport062.rgbSpriteArrayArrayState0008[integerArgument2][(12 & CipherPacketBuffer.integerState0799) >> 2];
+        return ClientInputAndArtworkState.rgbSpriteArrayArrayState0008[integerArgument2][(12 & CipherPacketBuffer.integerState0799) >> 2];
     }
 
     static {

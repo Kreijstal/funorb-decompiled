@@ -496,7 +496,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           }
         }
         if (this.booleanState0101 &&
-          MixedSupport062.correctedCurrentTimeMillis(4) >= this.longState0028) {
+          ClientInputAndArtworkState.correctedCurrentTimeMillis(4) >= this.longState0028) {
           mixedSupport115Local6 = (ArchiveRequest) (this.mixedSupport086State0001.first((byte) 126));
           while (mixedSupport115Local6 != null) {
             if (!mixedSupport115Local6.booleanState0173) {
@@ -511,7 +511,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             }
             mixedSupport115Local6 = (ArchiveRequest) (this.mixedSupport086State0001.next((byte) 107));
           }
-          this.longState0028 = MixedSupport062.correctedCurrentTimeMillis(4) + 1000L;
+          this.longState0028 = ClientInputAndArtworkState.correctedCurrentTimeMillis(4) + 1000L;
         }
     }
 

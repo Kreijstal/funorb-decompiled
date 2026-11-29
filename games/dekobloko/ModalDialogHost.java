@@ -57,7 +57,7 @@ final class ModalDialogHost extends ComponentDecorator {
           if (integerArgument2 <= 0) {
             throw new IllegalArgumentException();
           }
-          if (MixedSupport098.hasAtMostOneSetBit(922790152, integerArgument2)) {
+          if (LobbyPacketAndAccountSupport.hasAtMostOneSetBit(922790152, integerArgument2)) {
             stackIntegerLocal4 = (int)(((long)randomArgument3.nextInt() & 4294967295L) * (long)integerArgument2 >> 32);
             return stackIntegerLocal4;
           }
@@ -106,7 +106,7 @@ final class ModalDialogHost extends ComponentDecorator {
         boolean stackBooleanLocal14;
         int stackIntegerLocal15;
         boolean stackBooleanLocal16;
-        LevelProgressStateRequest.performAction1473((byte) 123);
+        LevelProgressStateRequest.advanceLobbyNotificationCountdowns((byte) 123);
         if (MenuBackgroundState.rgbSpriteState0020 == TabbedPane.rgbSpriteState0058) {
           AppletNavigationContext.advanceMenuScrollAndTransition(integerArgument2 - 26499);
         } else {

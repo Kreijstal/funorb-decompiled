@@ -34,7 +34,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     final void showConnectionFailure(int integerArgument1) {
         this.uiComponentPart027State0001.setColours(integerArgument1, 4088, 2121792);
         DialogMessagePane uiComponentPart008Local1 = new DialogMessagePane(this, this.bitmapFontState0014, LoginCredentialPayload.stringState0186);
-        uiComponentPart008Local1.addActionButton(MixedSupport083.stringState0355, 15, integerArgument1 ^ 4210766);
+        uiComponentPart008Local1.addActionButton(LobbyMatchSetupSupport.stringState0355, 15, integerArgument1 ^ 4210766);
         this.replaceContent(uiComponentPart008Local1, (byte) 51);
     }
 

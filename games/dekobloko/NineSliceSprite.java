@@ -37,7 +37,7 @@ final class NineSliceSprite {
     }
 
     final static void createQuickChatHelpPanel(int integerArgument1) {
-        GameTextResources.sceneWidgetPart001State0001 = new QuickChatHelpPanel(MusicTrack.sceneWidgetState0127, MixedSupport121.sceneWidgetState0119, FullscreenStatusDialog.sceneWidgetState0053, StrongObjectCacheEntry.sceneWidgetState0125, DialWidgetPainter.sceneWidgetPart003State0001, NameSuggestionsPanel.sceneWidgetState0019);
+        GameTextResources.sceneWidgetPart001State0001 = new QuickChatHelpPanel(MusicTrack.sceneWidgetState0127, MatchOptionsAndSpecialTileArt.sceneWidgetState0119, FullscreenStatusDialog.sceneWidgetState0053, StrongObjectCacheEntry.sceneWidgetState0125, DialWidgetPainter.sceneWidgetPart003State0001, NameSuggestionsPanel.sceneWidgetState0019);
         if (integerArgument1 != 8) {
           NineSliceSprite.clearStaticReferences((byte) 88);
         }

@@ -84,7 +84,7 @@ abstract class ArchiveProvider {
         try {
           networkSupport005Local3 = (AchievementSubmission) (TileSpriteRenderer.nodeDequeState0004.beginBackward((byte) -112));
           while (networkSupport005Local3 != null) {
-            MixedSupport070.performAction0912(integerArgument2, -15016, networkSupport005Local3);
+            DiscardPromptAndLobbyOptions.writePendingRequestPacket(integerArgument2, -15016, networkSupport005Local3);
             networkSupport005Local3 = (AchievementSubmission) (TileSpriteRenderer.nodeDequeState0004.nextBackward(true));
           }
           if (booleanArgument1) {

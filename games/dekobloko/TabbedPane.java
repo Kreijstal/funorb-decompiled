@@ -192,7 +192,7 @@ final class TabbedPane extends SceneWidget {
             }
           } else {
             if (4 != mixedSupport056Argument2.integerState0290) {
-              if (mixedSupport056Argument2.longState0021 != MixedSupport127.longState0050) {
+              if (mixedSupport056Argument2.longState0021 != LobbyOptionAndOverlaySupport.longState0050) {
                 integerLocal9 = MultiplayerRankingResponses.integerArrayState0234[mixedSupport056Argument2.integerState0290];
               } else {
                 integerLocal9 = ConfirmedEmailAvailabilityValidator.integerArrayState0207[mixedSupport056Argument2.integerState0290];

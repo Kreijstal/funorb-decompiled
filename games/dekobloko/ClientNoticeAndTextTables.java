@@ -58,7 +58,7 @@ final class ClientNoticeAndTextTables {
           }
           if (integerLocal6 == 0 &&
             2 == StatefulWidgetPainter.integerState0054) {
-            longLocal7 = MixedSupport062.correctedCurrentTimeMillis(4) - FramedAccountTextStyle.longState0007;
+            longLocal7 = ClientInputAndArtworkState.correctedCurrentTimeMillis(4) - FramedAccountTextStyle.longState0007;
             integerLocal8 = (int)((10999L - longLocal7) / 1000L);
             if (0 >= integerLocal8) {
               integerLocal6 = 2;
@@ -94,7 +94,7 @@ final class ClientNoticeAndTextTables {
         RegistrationAgreementPane.stringArrayState0021[1] = ResizableModalDialog.stringState0520;
         RegistrationAgreementPane.stringArrayState0021[2] = SessionAndPrivateChatState.stringState0545;
         RegistrationAgreementPane.stringArrayState0021[3] = ReflectionCheckRequest.stringState0317;
-        RegistrationAgreementPane.stringArrayState0021[6] = MixedSupport073.stringState0321;
+        RegistrationAgreementPane.stringArrayState0021[6] = MatchSeedAndInterfaceState.stringState0321;
         if (byteArgument1 <= -30) {
           RegistrationAgreementPane.stringArrayState0021[5] = RichTextLayout.stringState0135;
           RegistrationAgreementPane.stringArrayState0021[0] = MenuTransitionTimer.stringState0588;

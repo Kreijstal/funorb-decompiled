@@ -147,7 +147,7 @@ final class WidgetThemeAndTooltipRenderer {
           mixedSupport009Local8.integerState0009 = 0;
           mixedSupport009Local8.setFrameSpritesForAllStates(QuickChatParameterKind.computeRgbSpriteArray1384(9, 8947848), false);
           mixedSupport009Local8.createStateStyle(1, 95).setFrameSprites(-128, QuickChatParameterKind.computeRgbSpriteArray1384(9, 11184810)).setTextColor(2236962, (byte) 106);
-          this.callbackContract004State0004 = (WidgetRenderer) ((Object) new MixedSupport070(bitmapFontArgument2, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
+          this.callbackContract004State0004 = (WidgetRenderer) ((Object) new DiscardPromptAndLobbyOptions(bitmapFontArgument2, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new DialWidgetPainter(bitmapFontArgument2, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new MarkerSliderPainter(bitmapFontArgument2, 16777215, -1, 125269879, 4473924, 3, 268435455);
           mixedSupport009Local11 = new StatefulWidgetPainter();

@@ -184,12 +184,12 @@ final class RememberedLoginMethod {
         }
         if (integerArgument2 <= -24) {
           RichTextLayout.sceneWidgetState0021.setBoundsAndResetScroll(640, 0, integerArgument1, 120, PopupLayoutAndChatInputSupport.integerState0857);
-          MixedSupport049.performAction0585(-24 + QuickChatCategory.integerState0017, MixedSupport063.integerState0335, 640, SecondaryNodeHashTable.integerState0540, 0, 5, (byte) -113);
+          InterfaceGeometryAndChatSupport.layoutQuickChatOverlay(-24 + QuickChatCategory.integerState0017, LobbyConnectionAndDisplaySupport.integerState0335, 640, SecondaryNodeHashTable.integerState0540, 0, 5, (byte) -113);
           return;
         }
         RememberedLoginMethod.performAction0727(105);
         RichTextLayout.sceneWidgetState0021.setBoundsAndResetScroll(640, 0, integerArgument1, 120, PopupLayoutAndChatInputSupport.integerState0857);
-        MixedSupport049.performAction0585(-24 + QuickChatCategory.integerState0017, MixedSupport063.integerState0335, 640, SecondaryNodeHashTable.integerState0540, 0, 5, (byte) -113);
+        InterfaceGeometryAndChatSupport.layoutQuickChatOverlay(-24 + QuickChatCategory.integerState0017, LobbyConnectionAndDisplaySupport.integerState0335, 640, SecondaryNodeHashTable.integerState0540, 0, 5, (byte) -113);
     }
 
     RememberedLoginMethod(String stringArgument1) {

@@ -34,8 +34,8 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         int integerLocal1 = -22 % ((-14 - integerArgument1) / 35);
         BirthDateInput.booleanState0198 = false;
         MouseWheelInput.performAction0670(-1, (byte) -122);
-        ModalDialogHost.mixedSupport004State0001 = MixedSupport127.mixedSupport004State0005;
-        GameAssets.mixedSupport004State0004 = MixedSupport127.mixedSupport004State0005;
+        ModalDialogHost.mixedSupport004State0001 = LobbyOptionAndOverlaySupport.mixedSupport004State0005;
+        GameAssets.mixedSupport004State0004 = LobbyOptionAndOverlaySupport.mixedSupport004State0005;
     }
 
     public final void onWidgetActivated(byte byteArgument1, int integerArgument2, InteractiveComponent interactiveComponentArgument3, int integerArgument4, int integerArgument5) {
@@ -140,7 +140,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           if (GameSession.bufferedSocketState0002 != null && (integerArgument2 < 0 ||
             StandardContentDialog.mixedSupport132State0009 == SoftwareFramebuffer.mixedSupport132State0012)) {
             if (SocketFactory.cipherPacketBufferState0002.position == 0 &&
-              MixedSupport062.correctedCurrentTimeMillis(4) > 10000L + ArchiveRequestManager.longState0011) {
+              ClientInputAndArtworkState.correctedCurrentTimeMillis(4) > 10000L + ArchiveRequestManager.longState0011) {
               SocketFactory.cipherPacketBufferState0002.writeCipheredByte(integerArgument2, -4);
             }
             if (integerArgument1 != 4792) {
@@ -149,7 +149,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             if (SocketFactory.cipherPacketBufferState0002.position > 0) {
               try {
                 GameSession.bufferedSocketState0002.enqueueWrite(0, SocketFactory.cipherPacketBufferState0002.position, 1, SocketFactory.cipherPacketBufferState0002.payload);
-                ArchiveRequestManager.longState0011 = MixedSupport062.correctedCurrentTimeMillis(integerArgument1 ^ 4796);
+                ArchiveRequestManager.longState0011 = ClientInputAndArtworkState.correctedCurrentTimeMillis(integerArgument1 ^ 4796);
               } catch (java.io.IOException caughtParameterLocal3) {
                 caughtExceptionLocal2 = caughtParameterLocal3;
                 iOException = (IOException) (Object) caughtExceptionLocal2;
@@ -253,7 +253,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     final void showAccountCreationConnectionFailure(boolean booleanArgument1) {
-        this.showAccountCreationResult(booleanArgument1, MixedSupport133.createAccountErrorResult(248, DualNodeDeque.stringState0007, -12), false);
+        this.showAccountCreationResult(booleanArgument1, ModelDecodingAndLobbyLabels.createAccountErrorResult(248, DualNodeDeque.stringState0007, -12), false);
     }
 
     public static void clearAccountCreationPanelStaticReferences(int integerArgument1) {
@@ -307,7 +307,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             integerLocal3 < ComponentContainer.integerState0376) {
             integerLocal10 = ReturnedShape.getChatChannelVisibility(0, mixedSupport056Local7.integerState0290);
             if (mixedSupport056Local7.getChatMessageVisibilityLevel((byte) 94) >= integerLocal10 && (mixedSupport056Local7.booleanState0070 ||
-              !MixedSupport062.isIgnoredPlayerName(mixedSupport056Local7.stringState0238, (byte) -118))) {
+              !ClientInputAndArtworkState.isIgnoredPlayerName(mixedSupport056Local7.stringState0238, (byte) -118))) {
               integerLocal8 = 1;
             }
           }
@@ -378,7 +378,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     final static void setMembershipBenefitsLogo(RgbSprite rgbSpriteArgument1, int integerArgument2) {
         try {
-          MixedSupport098.rgbSpriteState0040 = rgbSpriteArgument1;
+          LobbyPacketAndAccountSupport.rgbSpriteState0040 = rgbSpriteArgument1;
           if (integerArgument2 != 369179521) {
             integerState0934 = -2;
           }

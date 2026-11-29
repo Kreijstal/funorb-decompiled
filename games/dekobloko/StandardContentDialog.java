@@ -28,9 +28,9 @@ final class StandardContentDialog extends ContentTransitionDialog {
     final static boolean isOfflineMode(int integerArgument1) {
         if (integerArgument1 != -30146) {
           StandardContentDialog.performAction1240(false, -84, 71, true, false, false, false, -53, -127, 124);
-          return MixedSupport134.booleanState0194;
+          return ClientTextAndPackedDataSupport.booleanState0194;
         }
-        return MixedSupport134.booleanState0194;
+        return ClientTextAndPackedDataSupport.booleanState0194;
     }
 
     StandardContentDialog(ModalDialogHost uiComponentPart016Argument1, UiComponent uiComponentArgument2) {
@@ -52,7 +52,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
     }
 
     final static void performAction1239(int integerArgument1, int integerArgument2, boolean booleanArgument3, boolean booleanArgument4) {
-        MixedSupport127.performAction1630(integerArgument1, true, booleanArgument4, integerArgument2);
+        LobbyOptionAndOverlaySupport.performAction1630(integerArgument1, true, booleanArgument4, integerArgument2);
         if (booleanArgument3) {
           stringState0425 = (String) null;
         }
@@ -67,13 +67,13 @@ final class StandardContentDialog extends ContentTransitionDialog {
           if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
             QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
           }
-          MixedSupport121.sceneWidgetState0117.integerState0916 = 1;
-          MixedSupport121.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
+          MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0916 = 1;
+          MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
           if (DelayedInboundPacket.integerState0064 > 0) {
-            VertexMesh.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
+            VertexMesh.updateMatchmakingSearchPanel(integerArgument10, booleanArgument5, booleanArgument6, 48);
           }
-          if (0 < MixedSupport121.integerState0778) {
-            MixedSupport083.performAction1088(0, booleanArgument7, booleanArgument5, booleanArgument6, integerArgument10);
+          if (0 < MatchOptionsAndSpecialTileArt.integerState0778) {
+            LobbyMatchSetupSupport.updateLobbyMatchSetup(0, booleanArgument7, booleanArgument5, booleanArgument6, integerArgument10);
           }
           if (NanoFrameTimer.booleanState0028 &&
             AccountValidationResult.sceneWidgetPart013State0001.integerState0840 <= AccountValidationResult.sceneWidgetPart013State0001.integerState0843) {
@@ -94,13 +94,13 @@ final class StandardContentDialog extends ContentTransitionDialog {
               if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
                 QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
               }
-              MixedSupport121.sceneWidgetState0117.integerState0916 = 1;
-              MixedSupport121.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
+              MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0916 = 1;
+              MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
               if (DelayedInboundPacket.integerState0064 > 0) {
-                VertexMesh.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
+                VertexMesh.updateMatchmakingSearchPanel(integerArgument10, booleanArgument5, booleanArgument6, 48);
               }
-              if (0 < MixedSupport121.integerState0778) {
-                MixedSupport083.performAction1088(0, booleanArgument7, booleanArgument5, booleanArgument6, integerArgument10);
+              if (0 < MatchOptionsAndSpecialTileArt.integerState0778) {
+                LobbyMatchSetupSupport.updateLobbyMatchSetup(0, booleanArgument7, booleanArgument5, booleanArgument6, integerArgument10);
               }
               if (NanoFrameTimer.booleanState0028 &&
                 AccountValidationResult.sceneWidgetPart013State0001.integerState0840 <= AccountValidationResult.sceneWidgetPart013State0001.integerState0843) {
@@ -118,13 +118,13 @@ final class StandardContentDialog extends ContentTransitionDialog {
               if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
                 QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
               }
-              MixedSupport121.sceneWidgetState0117.integerState0916 = 1;
-              MixedSupport121.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
+              MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0916 = 1;
+              MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
               if (DelayedInboundPacket.integerState0064 > 0) {
-                VertexMesh.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
+                VertexMesh.updateMatchmakingSearchPanel(integerArgument10, booleanArgument5, booleanArgument6, 48);
               }
-              if (0 < MixedSupport121.integerState0778) {
-                MixedSupport083.performAction1088(0, booleanArgument7, booleanArgument5, booleanArgument6, integerArgument10);
+              if (0 < MatchOptionsAndSpecialTileArt.integerState0778) {
+                LobbyMatchSetupSupport.updateLobbyMatchSetup(0, booleanArgument7, booleanArgument5, booleanArgument6, integerArgument10);
               }
               if (NanoFrameTimer.booleanState0028 &&
                 AccountValidationResult.sceneWidgetPart013State0001.integerState0840 <= AccountValidationResult.sceneWidgetPart013State0001.integerState0843) {
@@ -156,13 +156,13 @@ final class StandardContentDialog extends ContentTransitionDialog {
                 if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
                   QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
                 }
-                MixedSupport121.sceneWidgetState0117.integerState0916 = 1;
-                MixedSupport121.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
+                MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0916 = 1;
+                MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
                 if (DelayedInboundPacket.integerState0064 > 0) {
-                  VertexMesh.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
+                  VertexMesh.updateMatchmakingSearchPanel(integerArgument10, booleanArgument5, booleanArgument6, 48);
                 }
-                if (0 < MixedSupport121.integerState0778) {
-                  MixedSupport083.performAction1088(0, booleanArgument7, booleanArgument5, booleanArgument6, integerArgument10);
+                if (0 < MatchOptionsAndSpecialTileArt.integerState0778) {
+                  LobbyMatchSetupSupport.updateLobbyMatchSetup(0, booleanArgument7, booleanArgument5, booleanArgument6, integerArgument10);
                 }
                 if (NanoFrameTimer.booleanState0028 &&
                   AccountValidationResult.sceneWidgetPart013State0001.integerState0840 <= AccountValidationResult.sceneWidgetPart013State0001.integerState0843) {
@@ -190,13 +190,13 @@ final class StandardContentDialog extends ContentTransitionDialog {
             if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
               QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
             }
-            MixedSupport121.sceneWidgetState0117.integerState0916 = 1;
-            MixedSupport121.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
+            MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0916 = 1;
+            MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
             if (DelayedInboundPacket.integerState0064 > 0) {
-              VertexMesh.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
+              VertexMesh.updateMatchmakingSearchPanel(integerArgument10, booleanArgument5, booleanArgument6, 48);
             }
-            if (0 < MixedSupport121.integerState0778) {
-              MixedSupport083.performAction1088(0, booleanArgument7, booleanArgument5, booleanArgument6, integerArgument10);
+            if (0 < MatchOptionsAndSpecialTileArt.integerState0778) {
+              LobbyMatchSetupSupport.updateLobbyMatchSetup(0, booleanArgument7, booleanArgument5, booleanArgument6, integerArgument10);
             }
             if (NanoFrameTimer.booleanState0028 &&
               AccountValidationResult.sceneWidgetPart013State0001.integerState0840 <= AccountValidationResult.sceneWidgetPart013State0001.integerState0843) {
@@ -213,13 +213,13 @@ final class StandardContentDialog extends ContentTransitionDialog {
             LobbyPanelTransitions.advanceLobbyPanelTransitions(booleanArgument6, -1843);
             if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
               QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
-              MixedSupport121.sceneWidgetState0117.integerState0916 = 1;
-              MixedSupport121.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
+              MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0916 = 1;
+              MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
               if (DelayedInboundPacket.integerState0064 > 0) {
-                VertexMesh.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
+                VertexMesh.updateMatchmakingSearchPanel(integerArgument10, booleanArgument5, booleanArgument6, 48);
               }
-              if (0 < MixedSupport121.integerState0778) {
-                MixedSupport083.performAction1088(0, booleanArgument7, booleanArgument5, booleanArgument6, integerArgument10);
+              if (0 < MatchOptionsAndSpecialTileArt.integerState0778) {
+                LobbyMatchSetupSupport.updateLobbyMatchSetup(0, booleanArgument7, booleanArgument5, booleanArgument6, integerArgument10);
               }
               if (NanoFrameTimer.booleanState0028 &&
                 AccountValidationResult.sceneWidgetPart013State0001.integerState0840 <= AccountValidationResult.sceneWidgetPart013State0001.integerState0843) {
@@ -232,13 +232,13 @@ final class StandardContentDialog extends ContentTransitionDialog {
                 MultiplayerRankingTable.performAction0296(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
               }
             } else {
-              MixedSupport121.sceneWidgetState0117.integerState0916 = 1;
-              MixedSupport121.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
+              MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0916 = 1;
+              MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
               if (DelayedInboundPacket.integerState0064 > 0) {
-                VertexMesh.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
+                VertexMesh.updateMatchmakingSearchPanel(integerArgument10, booleanArgument5, booleanArgument6, 48);
               }
-              if (0 < MixedSupport121.integerState0778) {
-                MixedSupport083.performAction1088(0, booleanArgument7, booleanArgument5, booleanArgument6, integerArgument10);
+              if (0 < MatchOptionsAndSpecialTileArt.integerState0778) {
+                LobbyMatchSetupSupport.updateLobbyMatchSetup(0, booleanArgument7, booleanArgument5, booleanArgument6, integerArgument10);
               }
               if (!NanoFrameTimer.booleanState0028) {
                 AbstractSprite.sceneWidgetState0039.booleanState0212 = true;

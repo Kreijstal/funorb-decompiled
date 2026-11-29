@@ -34,7 +34,7 @@ final class AchievementSubmission extends HashNode {
         BirthDateChatEnableForm.integerState0505 = 127 & integerLocal5;
         stackBooleanLocal1 = ((integerLocal5 & 128) != 0);
         LoginCredentialPayload.booleanState0050 = stackBooleanLocal1;
-        MixedSupport121.integerState0777 = cipherPacketBufferLocal10.readUnsignedByte((byte) -71);
+        MatchOptionsAndSpecialTileArt.integerState0777 = cipherPacketBufferLocal10.readUnsignedByte((byte) -71);
         ClientPlatformUtilities.longState0015 = cipherPacketBufferLocal10.readLong((byte) -108);
         if (BirthDateChatEnableForm.integerState0505 != 2) {
           Bzip2State.integerState0873 = 0;

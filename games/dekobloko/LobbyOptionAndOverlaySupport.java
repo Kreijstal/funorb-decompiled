@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport127 {
+final class LobbyOptionAndOverlaySupport {
     static MouseWheelInput mouseWheelInputState0001;
     static boolean booleanState0191;
     static long longState0050;
@@ -20,7 +20,7 @@ final class MixedSupport127 {
         stringState0553 = null;
     }
 
-    final static void performAction1631(boolean booleanArgument1, boolean booleanArgument2, int integerArgument3) {
+    final static void drawAccountOverlayWithBackdrop(boolean booleanArgument1, boolean booleanArgument2, int integerArgument3) {
         if (!booleanArgument1) {
           SoftwareRaster.clearRaster();
         } else {
@@ -39,7 +39,7 @@ final class MixedSupport127 {
         NodeHashTable.performAction1500(ComponentContainer.integerState0377, booleanArgument3, SecondaryNodeHashTable.integerState0540, GameApplet.integerState0292, integerArgument1, (byte) -41, integerArgument4);
     }
 
-    final static void performAction1629(int integerArgument1, boolean booleanArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, LobbyRoomRow sceneWidgetPart013Argument7, boolean booleanArgument8) {
+    final static void checkLobbyOptionCombinations(int integerArgument1, boolean booleanArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, LobbyRoomRow sceneWidgetPart013Argument7, boolean booleanArgument8) {
         IconLabelWidget[][] stackSceneWidgetPart009ArrayArrayLocal1 = null;
         int stackIntegerLocal2 = 0;
         int stackIntegerLocal3 = 0;
@@ -93,7 +93,7 @@ final class MixedSupport127 {
               scanLoop1: while (true) {
                 if (integerLocal18 >= integerArrayLocal26.length) {
                   if (integerLocal17 == 0 &&
-                    integerArgument3 != MixedSupport063.integerState0336) {
+                    integerArgument3 != LobbyConnectionAndDisplaySupport.integerState0336) {
                     break scanLoop1;
                   }
                   integerLocal11 = 0;
@@ -150,7 +150,7 @@ final class MixedSupport127 {
             if (booleanArgument2) {
               if (integerArgument3 != -1) {
                 for (integerLocal16 = 0; sceneWidgetPart009ArrayLocal23.length - 1 > integerLocal16; integerLocal16++) {
-                  if (0 == (MixedSupport134.byteArrayState0029[(integerArgument4 + integerLocal16) / 8] & 1 << (7 & integerArgument4 + integerLocal16))) {
+                  if (0 == (ClientTextAndPackedDataSupport.byteArrayState0029[(integerArgument4 + integerLocal16) / 8] & 1 << (7 & integerArgument4 + integerLocal16))) {
                     continue;
                   }
                   integerLocal14 = 0;
@@ -160,7 +160,7 @@ final class MixedSupport127 {
               } else {
                 integerLocal16 = 0;
                 while (!(MarkerSliderWidget.integerArrayState0014.length <= integerLocal16)) {
-                  if ((MixedSupport070.byteArrayState0011[integerLocal16 / 8] & 1 << (7 & integerLocal16)) == 0) {
+                  if ((DiscardPromptAndLobbyOptions.byteArrayState0011[integerLocal16 / 8] & 1 << (7 & integerLocal16)) == 0) {
                     integerLocal16++;
                     continue;
                   }
@@ -188,7 +188,7 @@ final class MixedSupport127 {
                   } else {
                     SceneWidgetNode.byteArrayState0012[integerArgument3] = (byte)integerLocal17;
                   }
-                  MixedSupport127.performAction1629(integerArgument1, booleanArgument2, 1 + integerArgument3, integerArgument4, integerArgument5, integerArgument6, sceneWidgetPart013Argument7, false);
+                  LobbyOptionAndOverlaySupport.checkLobbyOptionCombinations(integerArgument1, booleanArgument2, 1 + integerArgument3, integerArgument4, integerArgument5, integerArgument6, sceneWidgetPart013Argument7, false);
                   if (LobbyRoomRow.booleanState0207) {
                     return;
                   }
@@ -226,7 +226,7 @@ final class MixedSupport127 {
                 }
               }
               if (integerLocal18 != 0) {
-                MixedSupport127.performAction1629(integerArgument1, booleanArgument2, integerArgument3 + 1, integerArgument4, integerArgument5, integerArgument6, sceneWidgetPart013Argument7, false);
+                LobbyOptionAndOverlaySupport.checkLobbyOptionCombinations(integerArgument1, booleanArgument2, integerArgument3 + 1, integerArgument4, integerArgument5, integerArgument6, sceneWidgetPart013Argument7, false);
                 integerLocal27 = 1;
               }
               if (LobbyRoomRow.booleanState0207) {

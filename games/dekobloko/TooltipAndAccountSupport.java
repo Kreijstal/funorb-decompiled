@@ -100,7 +100,7 @@ final class TooltipAndAccountSupport {
         if (!booleanArgument3) {
           renderingSupport007Local4.addMenuOption(new GameMenuOption(17), integerArgument1 + 10);
           integerLocal1 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(ResourceArchive.stringState0287);
-          integerLocal2 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(MixedSupport062.stringState0261);
+          integerLocal2 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(ClientInputAndArtworkState.stringState0261);
           if (integerLocal2 > integerLocal1) {
             integerLocal1 = integerLocal2;
           }

@@ -139,10 +139,10 @@ final class SecondaryNodeHashTable {
         integerLocal14 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           AccountDialogAndChatSupport.byteArrayState0026 = byteArrayArgument7;
-          MixedSupport127.longState0050 = -1L;
+          LobbyOptionAndOverlaySupport.longState0050 = -1L;
           LobbyPanelTransitions.integerState0277 = integerArgument4;
-          MixedSupport063.integerState0336 = byteArrayArgument7.length;
-          MixedSupport070.byteArrayState0011 = new byte[(LobbyPanelTransitions.integerState0277 + 7) / 8];
+          LobbyConnectionAndDisplaySupport.integerState0336 = byteArrayArgument7.length;
+          DiscardPromptAndLobbyOptions.byteArrayState0011 = new byte[(LobbyPanelTransitions.integerState0277 + 7) / 8];
           ClientNoticeAndMenuFrameState.booleanState0047 = false;
           ValidationStatusIcon.sceneWidgetPart013State0002 = null;
           AccountValidationResult.sceneWidgetPart013State0001 = null;
@@ -151,7 +151,7 @@ final class SecondaryNodeHashTable {
             integerLocal12 = integerLocal12 + (255 & AccountDialogAndChatSupport.byteArrayState0026[integerLocal1]);
           }
           integerLocal12 = (7 + integerLocal12) / 8;
-          MixedSupport134.byteArrayState0029 = new byte[integerLocal12];
+          ClientTextAndPackedDataSupport.byteArrayState0029 = new byte[integerLocal12];
           if (null == sceneWidgetArgument2.nodeDequeState0034) {
             sceneWidgetArgument2.nodeDequeState0034 = new NodeDeque();
           }
@@ -160,14 +160,14 @@ final class SecondaryNodeHashTable {
           EmailLoginCredentials.secondaryNodeHashTableState0004 = new SecondaryNodeHashTable(integerArgument5);
           ReturnedShape.integerState0693 = -1;
           LabeledWidgetContainer.integerState0137 = -1;
-          MixedSupport019.integerState0113 = 0;
+          LobbyMenuAndAudioState.integerState0113 = 0;
           AccountValidationRequest.integerState0772 = 0;
           if (null == sceneWidgetArgument1.nodeDequeState0034) {
             sceneWidgetArgument1.nodeDequeState0034 = new NodeDeque();
           }
           LocalPlayerAndMenuState.nodeDequeState0009 = sceneWidgetArgument1.nodeDequeState0034;
           LocalPlayerAndMenuState.nodeDequeState0009.clear(integerArgument3 ^ 105);
-          MixedSupport121.secondaryNodeHashTableState0005 = new SecondaryNodeHashTable(integerArgument10);
+          MatchOptionsAndSpecialTileArt.secondaryNodeHashTableState0005 = new SecondaryNodeHashTable(integerArgument10);
           if (sceneWidgetArgument6.nodeDequeState0034 == null) {
             sceneWidgetArgument6.nodeDequeState0034 = new NodeDeque();
           }
@@ -223,7 +223,7 @@ final class SecondaryNodeHashTable {
         String stackStringLocal11 = null;
         RuntimeException caughtExceptionLocal12 = null;
         try {
-          if (MixedSupport127.mixedSupport004State0005 != GameAssets.mixedSupport004State0004) {
+          if (LobbyOptionAndOverlaySupport.mixedSupport004State0005 != GameAssets.mixedSupport004State0004) {
             return false;
           }
           uiComponentPart033Local2 = new AccountCreationResultPanel(RootInterfaceState.uiComponentPart016State0001, uiComponentPart031Argument3);

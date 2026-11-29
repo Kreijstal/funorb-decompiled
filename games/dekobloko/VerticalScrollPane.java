@@ -128,7 +128,7 @@ final class VerticalScrollPane extends SceneWidget {
     final static RgbSprite buildFirstDecodedRgbSprite(byte byteArgument1) {
         int integerLocal1 = 0;
         int integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
-        int integerLocal3 = ClientNoticeAndTextTables.integerArrayState0208[0] * MixedSupport052.integerArrayState0054[0];
+        int integerLocal3 = ClientNoticeAndTextTables.integerArrayState0208[0] * StartupScreenshotAndLobbySupport.integerArrayState0054[0];
         byte[] byteArrayLocal4 = TabbedPane.byteArrayArrayState0008[0];
         int[] integerArrayLocal5 = new int[integerLocal3];
         int integerLocal6;
@@ -136,7 +136,7 @@ final class VerticalScrollPane extends SceneWidget {
           integerArrayLocal5[integerLocal1] = GrowableIntArray.integerArrayState0152[PlayerBoardUpdateQueue.bitwiseAnd(255, (int) byteArrayLocal4[integerLocal1])];
         }
         integerLocal6 = -8 % ((byteArgument1 + 40) / 42);
-        RgbSprite rgbSpriteLocal7 = new RgbSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[0], MenuEffectsAndRankingRequests.integerArrayState0047[0], ClientNoticeAndTextTables.integerArrayState0208[0], MixedSupport052.integerArrayState0054[0], integerArrayLocal5);
+        RgbSprite rgbSpriteLocal7 = new RgbSprite(ChatAndAccountState.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[0], MenuEffectsAndRankingRequests.integerArrayState0047[0], ClientNoticeAndTextTables.integerArrayState0208[0], StartupScreenshotAndLobbySupport.integerArrayState0054[0], integerArrayLocal5);
         AppletSessionCookie.clearSpriteDecodeBuffers(127);
         return rgbSpriteLocal7;
     }
@@ -219,7 +219,7 @@ final class VerticalScrollPane extends SceneWidget {
                 if (ReturnedShape.getChatChannelVisibility(0, integerLocal5) == 2) {
                   ChatVisibilityAndOptionSupport.setChatChannelVisibility(integerLocal5, integerArgument3, 1, (byte) 71);
                 }
-                UiComponent.performAction0208(integerArgument1, (byte) -85, TextHotspotBounds.integerState0585, MixedSupport029.stringState0149, -1, stringLocal4);
+                UiComponent.performAction0208(integerArgument1, (byte) -85, TextHotspotBounds.integerState0585, ChatAndAccountState.stringState0149, -1, stringLocal4);
                 BufferedSocket.performAction1371((byte) 94);
               }
             }
@@ -252,7 +252,7 @@ final class VerticalScrollPane extends SceneWidget {
           stringLocal28 = stringLocal17;
           stringLocal29 = stringLocal17;
           if (TextHotspotBounds.integerState0585 == 2) {
-            charSequenceLocal21 = (CharSequence) ((Object) MixedSupport029.stringState0149);
+            charSequenceLocal21 = (CharSequence) ((Object) ChatAndAccountState.stringState0149);
             stringLocal19 = NodeHashTableIterator.substituteIndexedPlaceholders(94, ArchiveHandshakeAndRasterSupport.stringState0388, new String[]{StrongObjectCacheEntry.computeString1621(charSequenceLocal21, true)});
             stringLocal7 = NodeHashTableIterator.substituteIndexedPlaceholders(108, CacheWorkQueue.stringState0266, new String[]{stringLocal15});
             integerLocal8 = LevelProgressUpdate.bitmapFontState0013.stringWidth(stringLocal19);
@@ -267,7 +267,7 @@ final class VerticalScrollPane extends SceneWidget {
             if (TextHotspotBounds.integerState0585 == 0) {
               if (AccountValidationResult.sceneWidgetPart013State0001 == null &&
                 EmailFormatValidator.booleanState0077) {
-                stringLocal30 = "[" + MixedSupport127.stringState0554 + "] ";
+                stringLocal30 = "[" + LobbyOptionAndOverlaySupport.stringState0554 + "] ";
               }
               if (null != AccountValidationResult.sceneWidgetPart013State0001) {
                 if (KeyboardEventState.booleanState0224 &&

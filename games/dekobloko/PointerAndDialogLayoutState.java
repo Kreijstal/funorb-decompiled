@@ -42,7 +42,7 @@ final class PointerAndDialogLayoutState {
               integerLocal4 = NetworkArchiveRequestManager.computeInteger1288(0, AlphaWidgetContainer.stringArrayState0012[integerLocal1], true);
               integerLocal2 = integerLocal2 + PcmResampler.integerState0344;
               integerLocal5 = -(integerLocal4 >> 1) + AccountFlowStage.integerState0029;
-              if (MixedSupport049.computeBoolean0586(17, integerArgument1, integerArgument3, integerLocal4 + (DebouncedFieldValidator.integerState0050 << 1), integerLocal2, BirthDateInput.integerState0835 + (CachedArchiveSource.integerState0433 << 1), integerLocal5 - DebouncedFieldValidator.integerState0050)) {
+              if (InterfaceGeometryAndChatSupport.containsPointInRectangle(17, integerArgument1, integerArgument3, integerLocal4 + (DebouncedFieldValidator.integerState0050 << 1), integerLocal2, BirthDateInput.integerState0835 + (CachedArchiveSource.integerState0433 << 1), integerLocal5 - DebouncedFieldValidator.integerState0050)) {
                 stackIntegerLocal7 = integerLocal3;
                 return stackIntegerLocal7;
               }

@@ -3,14 +3,14 @@
  */
 import java.io.*;
 
-final class MixedSupport063 {
+final class LobbyConnectionAndDisplaySupport {
     static int integerState0335;
     static int[] integerArrayState0111;
     static String stringState0269;
     static int integerState0336;
 
     final static void performAction0752(int integerArgument1) {
-        ContextualClientException.performAction0767(MixedSupport121.sceneWidgetState0119, StrongObjectCacheEntry.sceneWidgetState0125, AccountFormSupport.sceneWidgetState0038, -47, MusicTrack.sceneWidgetState0127);
+        ContextualClientException.performAction0767(MatchOptionsAndSpecialTileArt.sceneWidgetState0119, StrongObjectCacheEntry.sceneWidgetState0125, AccountFormSupport.sceneWidgetState0038, -47, MusicTrack.sceneWidgetState0127);
         if (integerArgument1 != 8225) {
           stringState0269 = (String) null;
         }
@@ -35,12 +35,12 @@ final class MixedSupport063 {
               return;
             }
             GameTextResources.integerState0356 = integerArgument9;
-            MixedSupport073.integerState0415 = integerArgument7;
+            MatchSeedAndInterfaceState.integerState0415 = integerArgument7;
             BufferedSocket.integerState0662 = integerArgument1;
             UiComponent.booleanState0017 = booleanArgument11;
             ChatInputAndFrameSupport.longState0045 = longArgument6;
             AlphaWidgetContainer.integerState0189 = integerArgument10;
-            MixedSupport052.integerState0270 = integerArgument13;
+            StartupScreenshotAndLobbySupport.integerState0270 = integerArgument13;
             ChatAndSpriteSupport.booleanState0021 = booleanArgument8;
             MatchingFieldValidator.integerState0686 = integerArgument2;
             if (null != GzipDecompressor.platformServiceState0002.boundedRandomAccessFileState0002) {
@@ -131,8 +131,8 @@ final class MixedSupport063 {
                 }
               }
             }
-            MixedSupport063.performAction0750((byte) -33, booleanArgument2, integerLocal7, integerArgument4, integerArgument5, integerLocal8, integerArgument7);
-            MixedSupport063.performAction0750(byteArgument1, booleanArgument2, integerArgument3, integerLocal9, integerArgument5, integerArgument6, integerLocal7);
+            LobbyConnectionAndDisplaySupport.performAction0750((byte) -33, booleanArgument2, integerLocal7, integerArgument4, integerArgument5, integerLocal8, integerArgument7);
+            LobbyConnectionAndDisplaySupport.performAction0750(byteArgument1, booleanArgument2, integerArgument3, integerLocal9, integerArgument5, integerArgument6, integerLocal7);
             return;
           }
           for (integerLocal13 = -1 + integerArgument3; integerLocal13 > integerArgument7; integerLocal13--) {

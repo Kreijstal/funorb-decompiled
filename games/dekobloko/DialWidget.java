@@ -35,7 +35,7 @@ final class DialWidget extends InteractiveComponent {
           if (integerLocal5 * integerLocal5 + integerLocal7 * integerLocal7 >= this.integerState0035 * this.integerState0035) {
             return true;
           }
-          doubleLocal8 = Math.atan2((double)integerLocal7, (double)integerLocal5) - MixedSupport052.doubleState0001;
+          doubleLocal8 = Math.atan2((double)integerLocal7, (double)integerLocal5) - StartupScreenshotAndLobbySupport.doubleState0001;
           if (!(0.0 > doubleLocal8)) {
             if (0.0 < doubleLocal8) {
               doubleLocal8 = doubleLocal8 + 3.141592653589793 / (double)this.integerState0038;
@@ -153,7 +153,7 @@ final class DialWidget extends InteractiveComponent {
           if (!MouseInput.booleanState0223) {
             return;
           }
-          if (MixedSupport049.booleanState0058) {
+          if (InterfaceGeometryAndChatSupport.booleanState0058) {
             return;
           }
           ClientNoticeAndMenuFrameState.drawMenuBackgroundFrame(0, 256, -71, 0);
@@ -171,7 +171,7 @@ final class DialWidget extends InteractiveComponent {
         if (!MouseInput.booleanState0223) {
           return;
         }
-        if (!MixedSupport049.booleanState0058) {
+        if (!InterfaceGeometryAndChatSupport.booleanState0058) {
           ClientNoticeAndMenuFrameState.drawMenuBackgroundFrame(0, 256, -71, 0);
         }
     }

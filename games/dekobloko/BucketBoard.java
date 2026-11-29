@@ -293,7 +293,7 @@ final class BucketBoard {
     }
 
     final static void updateInGameMenusAndDialogs(int integerArgument1, boolean booleanArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, boolean booleanArgument7, int integerArgument8, boolean booleanArgument9, boolean booleanArgument10, boolean booleanArgument11, boolean booleanArgument12) {
-        MixedSupport122.updateInGameMenuInput(16777215, integerArgument3, booleanArgument7, integerArgument8, booleanArgument11, booleanArgument12, booleanArgument2, 16777215, integerArgument1, integerArgument5, integerArgument4, (byte) 103, integerArgument6, booleanArgument9);
+        MatchMusicAndLobbyRequests.updateInGameMenuInput(16777215, integerArgument3, booleanArgument7, integerArgument8, booleanArgument11, booleanArgument12, booleanArgument2, 16777215, integerArgument1, integerArgument5, integerArgument4, (byte) 103, integerArgument6, booleanArgument9);
         if (!booleanArgument10) {
           BucketBoard.clearStaticReferences(-50);
         }
@@ -1125,7 +1125,7 @@ final class BucketBoard {
                 (frameRemainderLocal52 = !(this.booleanState0111)) &&
                 (frameRemainderLocal52 = !(booleanArgument3))) {
                 AbstractSprite.integerState0257 = 2147483647;
-                MixedSupport049.integerState0263 = 0;
+                InterfaceGeometryAndChatSupport.integerState0263 = 0;
                 integerLocal16 = 0;
                 for (integerLocal17 = 0; integerLocal17 < this.boardHeight * this.boardWidth; integerLocal17++) {
                   integerLocal18 = this.markConnectedGroupForClearing(true, 2, 4, bucketBoardArgument4, true, -1, integerLocal17, 1, returnedShapeCacheArgument1, false, (byte) 71);
@@ -1226,7 +1226,7 @@ final class BucketBoard {
             }
             rawSoundLocal20 = stackRawSoundLocal7;
             if (integerLocal16 > 0) {
-              MixedSupport100.booleanArrayState0008[this.integerState0453] = true;
+              LoginResponseAndMatchAssets.booleanArrayState0008[this.integerState0453] = true;
               integerLocal43 = (int)(0.5 + (double)this.integerState0446 * Math.sqrt((double)integerLocal16));
               if (4 * this.integerState0446 < integerLocal43) {
                 integerLocal43 = 4 * this.integerState0446;
@@ -1276,7 +1276,7 @@ final class BucketBoard {
             (frameRemainderLocal52 = !(this.booleanState0111)) &&
             (frameRemainderLocal52 = !(booleanArgument3)))) {
             AbstractSprite.integerState0257 = 2147483647;
-            MixedSupport049.integerState0263 = 0;
+            InterfaceGeometryAndChatSupport.integerState0263 = 0;
             integerLocal16 = 0;
             for (integerLocal17 = 0; integerLocal17 < this.boardHeight * this.boardWidth; integerLocal17++) {
               integerLocal18 = this.markConnectedGroupForClearing(true, 2, 4, bucketBoardArgument4, true, -1, integerLocal17, 1, returnedShapeCacheArgument1, false, (byte) 71);
@@ -1317,7 +1317,7 @@ final class BucketBoard {
                 DialWidget.playPitchedSoundEffect(62, integerLocal18, PlayerNameAvailabilityValidator.rawSoundArrayState0002[integerLocal17], this.integerState0458, this.integerState0446);
               }
               if (null != this.nodeDequeState0018) {
-                integerLocal17 = MixedSupport062.computeInteger0733((byte) 126, integerLocal16);
+                integerLocal17 = ClientInputAndArtworkState.calculateChainBonusScore((byte) 126, integerLocal16);
                 integerLocal18 = integerLocal17;
                 TileSpriteAssets.integerState0220 = TileSpriteAssets.integerState0220 + integerLocal18;
                 LoginPanel.integerState0275 = LoginPanel.integerState0275 + integerLocal18;
@@ -1331,7 +1331,7 @@ final class BucketBoard {
                 if (0 < integerLocal18) {
                   integerLocal2 = AbstractSprite.integerState0257;
                   AbstractSprite.integerState0257 = AbstractSprite.integerState0257 - 1;
-                  this.mixedSupport112State0001 = new ScorePopup(true, 128 * this.boardWidth, -384 + integerLocal2 * 256, integerLocal18, TextLineMetrics.integerArrayState0167, this.integerState0491 - 2, 0, new String[]{NodeHashTableIterator.substituteIndexedPlaceholders(115, MixedSupport027.stringState0132, new String[]{Integer.toString(this.integerState0491)}), " = <b>", Integer.toString(integerLocal18)});
+                  this.mixedSupport112State0001 = new ScorePopup(true, 128 * this.boardWidth, -384 + integerLocal2 * 256, integerLocal18, TextLineMetrics.integerArrayState0167, this.integerState0491 - 2, 0, new String[]{NodeHashTableIterator.substituteIndexedPlaceholders(115, BoardArtworkAndLabels.stringState0132, new String[]{Integer.toString(this.integerState0491)}), " = <b>", Integer.toString(integerLocal18)});
                 }
               }
               integerLocal14 = 1;
@@ -1935,7 +1935,7 @@ final class BucketBoard {
         if (booleanArgument2) {
           integerLocal1 = this.getFallingPieceTileCategory((byte) 103);
           if (integerLocal1 != 1) {
-            SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0458, this.integerState0446 / 4, (byte) 127, MixedSupport100.rawSoundState0016);
+            SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0458, this.integerState0446 / 4, (byte) 127, LoginResponseAndMatchAssets.rawSoundState0016);
           } else {
             SoundAndChatReportSupport.playSoundAtOriginalPitch(this.integerState0458, this.integerState0446 / 8, (byte) 127, DekoBlokoClient.rawSoundState0005);
           }
@@ -2391,7 +2391,7 @@ final class BucketBoard {
           discarded$0 = this.markConnectedTileForClearing(80, 86, (byte) -26, -11);
         }
         if (!alternateSpeedTable) {
-          this.dropIntervalTicks = MixedSupport083.integerArrayState0165[speedLevel];
+          this.dropIntervalTicks = LobbyMatchSetupSupport.integerArrayState0165[speedLevel];
         } else {
           this.dropIntervalTicks = BirthDateTextFields.integerArrayState0184[speedLevel];
         }
@@ -2466,8 +2466,8 @@ final class BucketBoard {
           if (AbstractSprite.integerState0257 > integerLocal2) {
             AbstractSprite.integerState0257 = integerLocal2;
           }
-          if (MixedSupport049.integerState0263 < integerLocal2) {
-            MixedSupport049.integerState0263 = integerLocal2;
+          if (InterfaceGeometryAndChatSupport.integerState0263 < integerLocal2) {
+            InterfaceGeometryAndChatSupport.integerState0263 = integerLocal2;
           }
           integerLocal4 = integerLocal4 + integerLocal2;
           integerLocal5++;
@@ -2715,14 +2715,14 @@ final class BucketBoard {
         }
         if (integerLocal23 != 0) {
           RootInterfaceState.booleanArrayState0001[this.integerState0453] = true;
-          rawPcmStreamLocal11 = MixedSupport062.rawPcmStreamArrayState0002[this.integerState0453];
+          rawPcmStreamLocal11 = ClientInputAndArtworkState.rawPcmStreamArrayState0002[this.integerState0453];
           if (rawPcmStreamLocal11 == null) {
             integerLocal24 = 100 + NodeDequeCursor.reverseLowBits((byte) 16, 4, this.integerState0453);
             rawPcmStreamLocal17 = RawPcmStream.createForPlaybackRateWithPan(ComponentContainer.rawSoundState0014, integerLocal24, StartupArchiveLoadStep.integerState0578 * this.integerState0474, this.integerState0462 << 6);
             rawPcmStreamLocal18 = rawPcmStreamLocal17;
             rawPcmStreamLocal18.setLoopCount(-1);
             SecondaryNodeDequeIterator.pcmStreamMixerState0001.addSubStream(rawPcmStreamLocal17);
-            MixedSupport062.rawPcmStreamArrayState0002[this.integerState0453] = rawPcmStreamLocal17;
+            ClientInputAndArtworkState.rawPcmStreamArrayState0002[this.integerState0453] = rawPcmStreamLocal17;
           } else {
             rawPcmStreamLocal11.rampVolumeAndPan(PcmPlayer.integerState0209 / 50, StartupArchiveLoadStep.integerState0578 * this.integerState0474, this.integerState0462 << 6);
           }

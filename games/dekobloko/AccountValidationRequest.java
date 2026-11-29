@@ -42,7 +42,7 @@ final class AccountValidationRequest {
           integerLocal4 = charSequenceArgument1.length();
           integerLocal5 = 0;
           for (integerLocal1 = 0; integerLocal1 < integerLocal4; integerLocal1++) {
-            integerLocal5 = (integerLocal5 << 5) + (-integerLocal5 + MixedSupport063.encodeCp1252Character(charSequenceArgument1.charAt(integerLocal1), (byte) 28));
+            integerLocal5 = (integerLocal5 << 5) + (-integerLocal5 + LobbyConnectionAndDisplaySupport.encodeCp1252Character(charSequenceArgument1.charAt(integerLocal1), (byte) 28));
           }
           stackIntegerLocal7 = integerLocal5;
           return stackIntegerLocal7;

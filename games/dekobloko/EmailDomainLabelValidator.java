@@ -133,7 +133,7 @@ final class EmailDomainLabelValidator implements QuickChatArchiveMarker {
                 return stackEmailValidationErrorLocal7;
               }
             } else {
-              if (MixedSupport134.stringState0576.indexOf(integerLocal3) == -1) {
+              if (ClientTextAndPackedDataSupport.stringState0576.indexOf(integerLocal3) == -1) {
                 stackEmailValidationErrorLocal8 = DualNode.emailValidationErrorState0001;
                 return stackEmailValidationErrorLocal8;
               }

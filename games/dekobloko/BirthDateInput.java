@@ -85,7 +85,7 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
           AccountCreationResultPanel.integerState0934 = SoftwareRaster.integerState0285;
           GameplayControls.integerState0859 = SoftwareRaster.integerState0284;
           if (!booleanArgument1) {
-            stackIntegerLocal3 = MixedSupport121.integerState0778;
+            stackIntegerLocal3 = MatchOptionsAndSpecialTileArt.integerState0778;
           } else {
             stackIntegerLocal3 = DelayedInboundPacket.integerState0064;
           }
@@ -105,7 +105,7 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
           ComponentDecorator.sceneWidgetState0078.setBoundsAndResetScroll(IsaacRandom.sceneWidgetState0023.integerState0896, 0, -40 + IsaacRandom.sceneWidgetState0023.integerState0915, 40, 0);
           UiTextAndColourSupport.sceneWidgetState0033.setBoundsAndResetScroll(AsyncUrlDownload.sceneWidgetState0093.integerState0896, 0, 0, 30, 0);
           QuickChatParameterKind.sceneWidgetState0102.setBoundsAndResetScroll(AsyncUrlDownload.sceneWidgetState0093.integerState0896, 0, 30, -2 + AsyncUrlDownload.sceneWidgetState0093.integerState0915 - 70, 0);
-          integerLocal9 = MixedSupport063.integerState0336 + 3;
+          integerLocal9 = LobbyConnectionAndDisplaySupport.integerState0336 + 3;
           if (MarkerSliderWidget.integerArrayState0014.length < 2) {
             integerLocal9--;
           }
@@ -122,7 +122,7 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
           }
           AccountAndLobbyLabels.sceneWidgetState0075.setBoundsAndResetScroll(-5 + QuickChatParameterKind.sceneWidgetState0102.integerState0896 - 5, 0, 5, integerLocal12, 5);
           integerLocal13 = integerLocal12 + 5 + 2;
-          for (integerLocal1 = 0; integerLocal1 < 4 + MixedSupport063.integerState0336; integerLocal1++) {
+          for (integerLocal1 = 0; integerLocal1 < 4 + LobbyConnectionAndDisplaySupport.integerState0336; integerLocal1++) {
             if ((1 != integerLocal1 ||
               !(MarkerSliderWidget.integerArrayState0014.length < 2)) && (3 != integerLocal1 ||
               !(AbuseReportPanel.integerState0506 <= 1))) {
@@ -153,8 +153,8 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
               } else {
                 if (booleanArgument1) {
                   if (integerLocal1 >= 4) {
-                    if (null != MixedSupport013.booleanArrayState0003) {
-                      stackIntegerLocal7 = (MixedSupport013.booleanArrayState0003[-4 + integerLocal1]) ? 1 : 0;
+                    if (null != LobbyActionsAndArtworkSupport.booleanArrayState0003) {
+                      stackIntegerLocal7 = (LobbyActionsAndArtworkSupport.booleanArrayState0003[-4 + integerLocal1]) ? 1 : 0;
                     } else {
                       stackIntegerLocal7 = 0;
                     }
@@ -186,23 +186,23 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
                       sceneWidgetPart009Local17.integerState0896 = 0;
                     }
                   } else {
-                    AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal1][0].setBoundsAndLayoutChildren(integerLocal11, 2, integerLocal15, integerLocal13, 38, MixedSupport063.integerState0335, 500);
+                    AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal1][0].setBoundsAndLayoutChildren(integerLocal11, 2, integerLocal15, integerLocal13, 38, LobbyConnectionAndDisplaySupport.integerState0335, 500);
                     integerLocal15 += 40;
                   }
                   integerLocal18 = 2 + (-integerLocal15 - 5) + AsyncUrlDownload.sceneWidgetState0093.integerState0896;
                   integerLocal19 = AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal1].length - 1;
                   for (integerLocal2 = 0; integerLocal19 > integerLocal2; integerLocal2++) {
                     integerLocal21 = integerLocal18 * integerLocal2 / integerLocal19;
-                    AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal1][integerLocal2 + 1].setBoundsAndLayoutChildren(integerLocal11, 2, integerLocal15 + integerLocal21, integerLocal13, -integerLocal21 + ((1 + integerLocal2) * integerLocal18 / integerLocal19 - 2), MixedSupport063.integerState0335, integerArgument2 + 502);
+                    AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[integerLocal1][integerLocal2 + 1].setBoundsAndLayoutChildren(integerLocal11, 2, integerLocal15 + integerLocal21, integerLocal13, -integerLocal21 + ((1 + integerLocal2) * integerLocal18 / integerLocal19 - 2), LobbyConnectionAndDisplaySupport.integerState0335, integerArgument2 + 502);
                   }
                   integerLocal13 = integerLocal13 + (2 + integerLocal11);
                 }
               }
             }
           }
-          MixedSupport083.sceneWidgetState0087.setBoundsAndResetScroll(360, integerArgument2 ^ -2, 10, -10 + (-120 + SoftwareRaster.integerState0284 - 14), SoftwareRaster.integerState0285 - 360 >> 1);
-          FrameTimer.sceneWidgetState0054.setBoundsAndResetScroll(MixedSupport083.sceneWidgetState0087.integerState0896, 0, 0, 24, 0);
-          MultiplayerRankingTable.sceneWidgetState0013.setBoundsAndResetScroll(MixedSupport083.sceneWidgetState0087.integerState0896, 0, 24, MixedSupport083.sceneWidgetState0087.integerState0915 - 24, 0);
+          LobbyMatchSetupSupport.sceneWidgetState0087.setBoundsAndResetScroll(360, integerArgument2 ^ -2, 10, -10 + (-120 + SoftwareRaster.integerState0284 - 14), SoftwareRaster.integerState0285 - 360 >> 1);
+          FrameTimer.sceneWidgetState0054.setBoundsAndResetScroll(LobbyMatchSetupSupport.sceneWidgetState0087.integerState0896, 0, 0, 24, 0);
+          MultiplayerRankingTable.sceneWidgetState0013.setBoundsAndResetScroll(LobbyMatchSetupSupport.sceneWidgetState0087.integerState0896, 0, 24, LobbyMatchSetupSupport.sceneWidgetState0087.integerState0915 - 24, 0);
           MultiplayerRankingTable.sceneWidgetState0013.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(1, -20982, 3, MultiplayerRankingTable.sceneWidgetState0013.integerState0915, 8421504, 11579568);
           AbstractSprite.sceneWidgetState0039.setBoundsAndResetScroll(-10 + MultiplayerRankingTable.sceneWidgetState0013.integerState0896, 0, 5, -10 + MultiplayerRankingTable.sceneWidgetState0013.integerState0915 - 24 - 2, 5);
           GameSession.sceneWidgetState0099.setBoundsAndResetScroll(80, 0, -29 + MultiplayerRankingTable.sceneWidgetState0013.integerState0915, 24, (-80 + MultiplayerRankingTable.sceneWidgetState0013.integerState0896) / 2);

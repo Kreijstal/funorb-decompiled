@@ -32,7 +32,7 @@ final class EmailLoginCredentials extends LoginCredentialPayload {
         if (integerArgument2 != 8) {
           stringState0376 = (String) null;
         }
-        return MixedSupport121.secondaryNodeHashTableState0005 != null ? (LobbyRoomRow) (MixedSupport121.secondaryNodeHashTableState0005.get(integerArgument2 ^ 24718, (long)integerArgument1)) : null;
+        return MatchOptionsAndSpecialTileArt.secondaryNodeHashTableState0005 != null ? (LobbyRoomRow) (MatchOptionsAndSpecialTileArt.secondaryNodeHashTableState0005.get(integerArgument2 ^ 24718, (long)integerArgument1)) : null;
     }
 
     final static RgbSprite[] computeRgbSpriteArray1143(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
@@ -109,9 +109,9 @@ final class EmailLoginCredentials extends LoginCredentialPayload {
 
     final static void performAction1146(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         if (256 == integerArgument3) {
-          MixedSupport100.rgbSpriteState0042.drawAdditive(integerArgument1, integerArgument4, 64);
+          LoginResponseAndMatchAssets.rgbSpriteState0042.drawAdditive(integerArgument1, integerArgument4, 64);
         } else {
-          MixedSupport100.rgbSpriteState0042.drawAdditive(integerArgument1, integerArgument4, integerArgument3 >> 2);
+          LoginResponseAndMatchAssets.rgbSpriteState0042.drawAdditive(integerArgument1, integerArgument4, integerArgument3 >> 2);
         }
         if (integerArgument2 != -299374302) {
           EmailLoginCredentials.performAction1141((byte) 0);

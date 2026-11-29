@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class MixedSupport029 {
+final class ChatAndAccountState {
     static String[] stringArrayState0011;
     static String stringState0147;
     static Calendar calendarState0001;
@@ -83,17 +83,17 @@ final class MixedSupport029 {
     }
 
     final static void returnToLoginScreen(int integerArgument1) {
-        if (!MixedSupport134.booleanState0194) {
+        if (!ClientTextAndPackedDataSupport.booleanState0194) {
           throw new IllegalStateException();
         }
         RichTextWidget.booleanState0152 = true;
         GameplayControls.performAction1753(true, 841566312);
-        MixedSupport052.integerState0269 = 0;
+        StartupScreenshotAndLobbySupport.integerState0269 = 0;
         if (integerArgument1 > 101) {
           return;
         }
         String stringLocal1 = (String) null;
-        MixedSupport029.findFriendByName((String) null, (byte) -16);
+        ChatAndAccountState.findFriendByName((String) null, (byte) -16);
     }
 
     final static LobbyContactRow findFriendByName(String stringArgument1, byte byteArgument2) {

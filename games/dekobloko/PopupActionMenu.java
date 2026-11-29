@@ -138,7 +138,7 @@ final class PopupActionMenu extends SceneWidget {
     }
 
     final static void performAction0559(int integerArgument1, boolean booleanArgument2, byte byteArgument3, int integerArgument4) {
-        if (!GameDomainSupport004.booleanState0087) {
+        if (!AchievementsAndQuickChatState.booleanState0087) {
           return;
         }
         FrameTimer.sceneWidgetState0055.updateWidgetTreeInput(false, booleanArgument2);
@@ -157,11 +157,11 @@ final class PopupActionMenu extends SceneWidget {
         int integerLocal2 = -27 % ((byteArgument3 + 66) / 56);
         int integerLocal3 = AbuseReportPanel.sceneWidgetPart005State0002.getOpenMenuChainWidth(-108) + AbuseReportPanel.sceneWidgetPart005State0002.integerState0892;
         if (integerLocal3 > 640) {
-          MixedSupport073.integerState0416 = MixedSupport073.integerState0416 + 5;
+          MatchSeedAndInterfaceState.integerState0416 = MatchSeedAndInterfaceState.integerState0416 + 5;
         } else {
           if (integerLocal3 < 635 &&
-            !(0 >= MixedSupport073.integerState0416)) {
-            MixedSupport073.integerState0416 = MixedSupport073.integerState0416 - 5;
+            !(0 >= MatchSeedAndInterfaceState.integerState0416)) {
+            MatchSeedAndInterfaceState.integerState0416 = MatchSeedAndInterfaceState.integerState0416 - 5;
           }
         }
     }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport134 {
+final class ClientTextAndPackedDataSupport {
     static String stringState0575;
     static String stringState0576;
     static boolean booleanState0194;
@@ -13,7 +13,7 @@ final class MixedSupport134 {
     final static boolean isAsciiLetter(char characterArgument1, int integerArgument2) {
         if (integerArgument2 != -24380) {
           short[] shortArrayLocal1 = (short[]) null;
-          MixedSupport134.readPackedShortArray((CipherPacketBuffer) null, true, (short[]) null, -23);
+          ClientTextAndPackedDataSupport.readPackedShortArray((CipherPacketBuffer) null, true, (short[]) null, -23);
           if (characterArgument1 < 65) {
             if (characterArgument1 < 97) {
               return false;
@@ -57,7 +57,7 @@ final class MixedSupport134 {
 
     final static void performAction1685(int integerArgument1) {
         if (integerArgument1 != 0) {
-          MixedSupport134.performAction1685(118);
+          ClientTextAndPackedDataSupport.performAction1685(118);
           DualNode.showQuickChatMenu((byte) 123, GameplayControls.sceneWidgetPart005State0003);
           return;
         }
@@ -96,7 +96,7 @@ final class MixedSupport134 {
         integerLocal5 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (!booleanArgument2) {
-            MixedSupport134.isAsciiLetter('\016', -20);
+            ClientTextAndPackedDataSupport.isAsciiLetter('\016', -20);
           }
           integerLocal1 = cipherPacketBufferArgument1.readBits(integerArgument4, (byte) 110);
           if (integerLocal1 == 0) {

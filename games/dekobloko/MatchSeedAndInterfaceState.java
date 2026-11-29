@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport073 {
+final class MatchSeedAndInterfaceState {
     static int integerState0415;
     static RgbSprite[] rgbSpriteArrayState0017;
     static int integerState0416;
@@ -13,18 +13,18 @@ final class MixedSupport073 {
     static long longState0025;
     static int[] integerArrayState0140;
 
-    final static SceneWidget computeSceneWidget0919(int integerArgument1) {
+    final static SceneWidget getFriendsListContentWidget(int integerArgument1) {
         if (integerArgument1 > -72) {
           return (SceneWidget) null;
         }
         return SoftwareFramebuffer.computeSceneWidget1800(-122);
     }
 
-    final static int[] computeIntegerArray0921(int integerArgument1) {
+    final static int[] generateMatchRandomSeed(int integerArgument1) {
         int integerLocal1 = 0;
         int integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (integerArgument1 != 4) {
-          MixedSupport073.computeSceneWidget0919(64);
+          MatchSeedAndInterfaceState.getFriendsListContentWidget(64);
         }
         int[] integerArrayLocal3 = new int[4];
         int[] integerArrayLocal4 = integerArrayLocal3;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport062 {
+final class ClientInputAndArtworkState {
     static PopupActionMenu sceneWidgetPart002State0001;
     static int[][] integerArrayArrayState0012;
     static RawPcmStream[] rawPcmStreamArrayState0002;
@@ -11,7 +11,7 @@ final class MixedSupport062 {
     static MouseInput mouseInputState0001;
     static String stringState0262;
 
-    final static void performAction0735(int integerArgument1, RgbSprite rgbSpriteArgument2, String stringArgument3) {
+    final static void setMembershipBannerArtwork(int integerArgument1, RgbSprite rgbSpriteArgument2, String stringArgument3) {
         try {
           PlayerBoardUpdateQueue.rgbSpriteState0030 = rgbSpriteArgument2;
           KeyboardInputHandler.stringState0358 = stringArgument3;
@@ -23,7 +23,7 @@ final class MixedSupport062 {
         }
     }
 
-    final static void performAction0737(int integerArgument1) {
+    final static void playMenuSelectionSound(int integerArgument1) {
         if (integerArgument1 < 34) {
           integerArrayArrayState0012 = (int[][]) null;
           DialogMessagePane.performAction0372(TooltipAndAccountSupport.rawSoundState0023, 22);
@@ -59,7 +59,7 @@ final class MixedSupport062 {
         return -114L;
     }
 
-    final static int computeInteger0733(byte byteArgument1, int integerArgument2) {
+    final static int calculateChainBonusScore(byte byteArgument1, int integerArgument2) {
         int integerLocal1 = -14 % ((byteArgument1 - 36) / 56);
         return 200 * (-1 + integerArgument2) * integerArgument2;
     }

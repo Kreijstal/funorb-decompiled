@@ -159,7 +159,7 @@ final class MarkerSliderPainter implements WidgetRenderer {
           if (integerArgument2 != 2) {
             booleanState0153 = false;
           }
-          stackStringLocal2 = MixedSupport133.decodeCp1252(byteArrayArgument1, 0, 0, byteArrayArgument1.length);
+          stackStringLocal2 = ModelDecodingAndLobbyLabels.decodeCp1252(byteArrayArgument1, 0, 0, byteArrayArgument1.length);
           return stackStringLocal2;
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
           caughtExceptionLocal6 = caughtParameterLocal7;

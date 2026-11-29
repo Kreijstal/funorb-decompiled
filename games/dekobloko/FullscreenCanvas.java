@@ -151,7 +151,7 @@ final class FullscreenCanvas extends java.awt.Canvas implements java.awt.event.F
     final static void snapshotMouseInput(int integerArgument1) {
         Throwable caughtExceptionLocal1 = null;
         Object objectLocal2 = null;
-        objectLocal2 = MixedSupport062.mouseInputState0001;
+        objectLocal2 = ClientInputAndArtworkState.mouseInputState0001;
         synchronized (objectLocal2) {
           PlayerContextMenu.integerState0579 = PlayerContextMenu.integerState0579 + 1;
           DualNode.integerState0062 = AccountFieldStatusIndicator.integerState0572;

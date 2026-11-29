@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport013 {
+final class LobbyActionsAndArtworkSupport {
     static String stringState0061;
     static boolean[] booleanArrayState0003;
     static BitmapFont bitmapFontState0007;
@@ -155,13 +155,13 @@ final class MixedSupport013 {
           return mixedSupport016Local1;
         }
         RgbSprite rgbSpriteLocal3 = (RgbSprite) null;
-        MixedSupport013.drawSpriteWithHorizontalOpacityGradient((byte) 42, -57, 101, -103, (RgbSprite) null, 71);
+        LobbyActionsAndArtworkSupport.drawSpriteWithHorizontalOpacityGradient((byte) 42, -57, 101, -103, (RgbSprite) null, 71);
         mixedSupport016Local2 = new AccountValidationResult(true);
         mixedSupport016Local2.booleanState0013 = booleanArgument2 ? true : false;
         return mixedSupport016Local2;
     }
 
-    final static void performAction0172(long longArgument1, int integerArgument2, byte byteArgument3) {
+    final static void sendLobbyInviteOrAcceptance(long longArgument1, int integerArgument2, byte byteArgument3) {
         CipherPacketBuffer cipherPacketBufferLocal1 = null;
         int integerLocal2 = 0;
         CipherPacketBuffer cipherPacketBufferLocal3;

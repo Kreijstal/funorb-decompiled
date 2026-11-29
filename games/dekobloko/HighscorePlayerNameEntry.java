@@ -51,7 +51,7 @@ final class HighscorePlayerNameEntry {
           }
           sceneWidgetPart014Local4.unlink((byte) 109);
           sceneWidgetPart014Local4.unlinkSecondary((byte) 74);
-          MixedSupport029.integerState0182 = MixedSupport029.integerState0182 - 1;
+          ChatAndAccountState.integerState0182 = ChatAndAccountState.integerState0182 - 1;
           cipherPacketBufferLocal2 = SocketFactory.cipherPacketBufferState0002;
           cipherPacketBufferLocal2.writeCipheredByte(integerArgument3, -4);
           cipherPacketBufferLocal2.position = cipherPacketBufferLocal2.position + 1;
@@ -117,7 +117,7 @@ final class HighscorePlayerNameEntry {
             platformServiceLocal4 = (PlatformService) null;
             HighscorePlayerNameEntry.createFullscreenCanvas(-76, (PlatformService) null, 0, 22, 26, 93);
           }
-          frameLocal5 = GameDomainSupport004.createFullscreenFrame(integerArgument6, platformServiceArgument2, integerArgument1, integerArgument3, false, integerArgument4);
+          frameLocal5 = AchievementsAndQuickChatState.createFullscreenFrame(integerArgument6, platformServiceArgument2, integerArgument1, integerArgument3, false, integerArgument4);
           frameLocal1 = frameLocal5;
           if (frameLocal5 == null) {
             return null;
@@ -285,7 +285,7 @@ final class HighscorePlayerNameEntry {
         String stackStringLocal6 = null;
         RuntimeException caughtExceptionLocal7 = null;
         try {
-          sceneWidgetPart014Local1 = MixedSupport029.findFriendByName(stringArgument1, (byte) 16);
+          sceneWidgetPart014Local1 = ChatAndAccountState.findFriendByName(stringArgument1, (byte) 16);
           if (integerArgument2 <= 111) {
             sceneWidgetState0110 = (SceneWidget) null;
           }

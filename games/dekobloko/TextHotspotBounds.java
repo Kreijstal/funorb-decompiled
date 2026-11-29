@@ -21,12 +21,12 @@ final class TextHotspotBounds extends HashNode {
     final static boolean refreshReconnectDeadlineAndCheckLoginStage(int integerArgument1) {
         GzipDecompressor.booleanState0102 = true;
         if (integerArgument1 >= 55) {
-          PlayerBoardUpdateQueue.longState0026 = 15000L + MixedSupport062.correctedCurrentTimeMillis(4);
-          return MixedSupport052.integerState0269 == 11 ? true : false;
+          PlayerBoardUpdateQueue.longState0026 = 15000L + ClientInputAndArtworkState.correctedCurrentTimeMillis(4);
+          return StartupScreenshotAndLobbySupport.integerState0269 == 11 ? true : false;
         }
         TextHotspotBounds.recordAccountValidationResponse(false, true);
-        PlayerBoardUpdateQueue.longState0026 = 15000L + MixedSupport062.correctedCurrentTimeMillis(4);
-        return MixedSupport052.integerState0269 == 11 ? true : false;
+        PlayerBoardUpdateQueue.longState0026 = 15000L + ClientInputAndArtworkState.correctedCurrentTimeMillis(4);
+        return StartupScreenshotAndLobbySupport.integerState0269 == 11 ? true : false;
     }
 
     final static void recordAccountValidationResponse(boolean booleanArgument1, boolean booleanArgument2) {

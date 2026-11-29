@@ -33,7 +33,7 @@ final class ReturnedShapeUpdate extends HashNode {
           if (integerArgument5 == 1) {
             integerArgument5 = 0;
           }
-          MixedSupport029.stringState0149 = stringArgument3;
+          ChatAndAccountState.stringState0149 = stringArgument3;
           TextHotspotBounds.integerState0585 = integerArgument5;
           integerLocal1 = -49 / ((-60 - integerArgument4) / 43);
           charSequenceLocal4 = (CharSequence) ((Object) stringArgument3);
@@ -80,7 +80,7 @@ final class ReturnedShapeUpdate extends HashNode {
         integerLocal1 = 104 % ((3 - integerArgument1) / 61);
         if (GameTextResources.sceneWidgetPart001State0001 == null) {
           if (!LoginCredentials.booleanState0085) {
-            if (!GameDomainSupport004.booleanState0087 &&
+            if (!AchievementsAndQuickChatState.booleanState0087 &&
               KeyboardEventState.integerState0931 != 9 &&
               KeyboardEventState.integerState0931 != 10 &&
               KeyboardEventState.integerState0931 != 11) {
@@ -109,7 +109,7 @@ final class ReturnedShapeUpdate extends HashNode {
             return true;
           }
           if (!LoginCredentials.booleanState0085) {
-            if (GameDomainSupport004.booleanState0087) {
+            if (AchievementsAndQuickChatState.booleanState0087) {
               return ConfirmedEmailAvailabilityValidator.computeBoolean1614(integerArgument2, 102, integerArgument4);
             }
             if (KeyboardEventState.integerState0931 == 9) {

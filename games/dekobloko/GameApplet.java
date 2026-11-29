@@ -185,7 +185,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               GzipDecompressor.integerState0436 = integerArgument5;
               AccountValidationRequest.gameAppletState0001 = this;
               LobbyContactRow.integerState0919 = integerArgument7;
-              MixedSupport122.appletState0002 = DraggableWidgetContainer.getActiveApplet(25144);
+              MatchMusicAndLobbyRequests.appletState0002 = DraggableWidgetContainer.getActiveApplet(25144);
               cachedPlatformServiceLocal1 = new PlatformService(integerArgument2, stringArgument1, integerArgument3, booleanArgument4);
               GzipDecompressor.platformServiceState0003 = cachedPlatformServiceLocal1;
               PopupAndWidgetState.platformServiceState0004 = cachedPlatformServiceLocal1;
@@ -261,7 +261,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           if (AccountValidationRequest.gameAppletState0001 == this &&
             !ChatVisibilityAndOptionSupport.booleanState0032) {
-            MixedSupport073.longState0025 = MixedSupport062.correctedCurrentTimeMillis(4);
+            MatchSeedAndInterfaceState.longState0025 = ClientInputAndArtworkState.correctedCurrentTimeMillis(4);
             StrongObjectCacheEntry.sleepMillis(5000L, -128);
             PopupAndWidgetState.platformServiceState0004 = null;
             this.shutdownApplet(false, -124);
@@ -284,7 +284,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException runtimeExceptionLocal6 = null;
         int integerLocal7 = 0;
         try {
-          longLocal2 = MixedSupport062.correctedCurrentTimeMillis(4);
+          longLocal2 = ClientInputAndArtworkState.correctedCurrentTimeMillis(4);
           longLocal3 = ArchiveRequest.longArrayState0009[GameMenuOption.integerState0180];
           ArchiveRequest.longArrayState0009[GameMenuOption.integerState0180] = longLocal2;
           if (longLocal3 != 0L &&
@@ -301,17 +301,17 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (integerLocal1 > 50) {
             AccountValidationResult.booleanState0016 = true;
             ContextualClientException.integerState0339 = ContextualClientException.integerState0339 - 50;
-            GameDomainSupport004.canvasState0001.setSize(LabeledWidgetContainer.integerState0133, EmailLoginCredentials.integerState0548);
-            GameDomainSupport004.canvasState0001.setVisible(true);
+            AchievementsAndQuickChatState.canvasState0001.setSize(LabeledWidgetContainer.integerState0133, EmailLoginCredentials.integerState0548);
+            AchievementsAndQuickChatState.canvasState0001.setVisible(true);
             boolean sharedTailLocal8 = (null != LobbyPanelTransitions.frameState0001 &&
               ArchiveHandshakeAndRasterSupport.frameState0002 == null);
             if (!sharedTailLocal8) {
-              GameDomainSupport004.canvasState0001.setLocation(IconLabelWidget.integerState0648, BirthDateTextFields.integerState0592);
+              AchievementsAndQuickChatState.canvasState0001.setLocation(IconLabelWidget.integerState0648, BirthDateTextFields.integerState0592);
               sharedTailLocal8 = (DekoBlokoClient.obfuscationControl);
             }
             if (sharedTailLocal8) {
               insetsLocal4 = LobbyPanelTransitions.frameState0001.getInsets();
-              GameDomainSupport004.canvasState0001.setLocation(IconLabelWidget.integerState0648 + insetsLocal4.left, BirthDateTextFields.integerState0592 + insetsLocal4.top);
+              AchievementsAndQuickChatState.canvasState0001.setLocation(IconLabelWidget.integerState0648 + insetsLocal4.left, BirthDateTextFields.integerState0592 + insetsLocal4.top);
             }
           }
           this.renderFrame(320);
@@ -332,10 +332,10 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException runtimeExceptionLocal6 = null;
         integerLocal4 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          if (null != GameDomainSupport004.canvasState0001) {
-            GameDomainSupport004.canvasState0001.removeFocusListener((java.awt.event.FocusListener) (this));
-            GameDomainSupport004.canvasState0001.getParent().setBackground(java.awt.Color.black);
-            GameDomainSupport004.canvasState0001.getParent().remove((java.awt.Component) ((Object) GameDomainSupport004.canvasState0001));
+          if (null != AchievementsAndQuickChatState.canvasState0001) {
+            AchievementsAndQuickChatState.canvasState0001.removeFocusListener((java.awt.event.FocusListener) (this));
+            AchievementsAndQuickChatState.canvasState0001.getParent().setBackground(java.awt.Color.black);
+            AchievementsAndQuickChatState.canvasState0001.getParent().remove((java.awt.Component) ((Object) AchievementsAndQuickChatState.canvasState0001));
           }
           boolean frameRemainderLocal7 = true;
           integerLocal1 = 123 / ((byteArgument1 - 18) / 39);
@@ -362,26 +362,26 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             }
           }
           ((java.awt.Container) (objectLocal2)).setLayout((java.awt.LayoutManager) null);
-          GameDomainSupport004.canvasState0001 = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
-          ((java.awt.Container) (objectLocal2)).add((java.awt.Component) ((Object) GameDomainSupport004.canvasState0001));
-          GameDomainSupport004.canvasState0001.setSize(LabeledWidgetContainer.integerState0133, EmailLoginCredentials.integerState0548);
-          GameDomainSupport004.canvasState0001.setVisible(true);
+          AchievementsAndQuickChatState.canvasState0001 = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
+          ((java.awt.Container) (objectLocal2)).add((java.awt.Component) ((Object) AchievementsAndQuickChatState.canvasState0001));
+          AchievementsAndQuickChatState.canvasState0001.setSize(LabeledWidgetContainer.integerState0133, EmailLoginCredentials.integerState0548);
+          AchievementsAndQuickChatState.canvasState0001.setVisible(true);
           if (LobbyPanelTransitions.frameState0001 == objectLocal2) {
             insetsLocal3 = LobbyPanelTransitions.frameState0001.getInsets();
-            GameDomainSupport004.canvasState0001.setLocation(insetsLocal3.left + IconLabelWidget.integerState0648, BirthDateTextFields.integerState0592 + insetsLocal3.top);
+            AchievementsAndQuickChatState.canvasState0001.setLocation(insetsLocal3.left + IconLabelWidget.integerState0648, BirthDateTextFields.integerState0592 + insetsLocal3.top);
             if (integerLocal4 != 0) {
-              GameDomainSupport004.canvasState0001.setLocation(IconLabelWidget.integerState0648, BirthDateTextFields.integerState0592);
+              AchievementsAndQuickChatState.canvasState0001.setLocation(IconLabelWidget.integerState0648, BirthDateTextFields.integerState0592);
             }
           } else {
-            GameDomainSupport004.canvasState0001.setLocation(IconLabelWidget.integerState0648, BirthDateTextFields.integerState0592);
+            AchievementsAndQuickChatState.canvasState0001.setLocation(IconLabelWidget.integerState0648, BirthDateTextFields.integerState0592);
           }
-          GameDomainSupport004.canvasState0001.addFocusListener((java.awt.event.FocusListener) (this));
-          GameDomainSupport004.canvasState0001.requestFocus();
+          AchievementsAndQuickChatState.canvasState0001.addFocusListener((java.awt.event.FocusListener) (this));
+          AchievementsAndQuickChatState.canvasState0001.requestFocus();
           SoundAndChatReportSupport.booleanState0055 = true;
           GameSession.booleanState0141 = true;
           AccountValidationResult.booleanState0016 = true;
           LoginCredentials.booleanState0086 = false;
-          AppletNavigationContext.longState0018 = MixedSupport062.correctedCurrentTimeMillis(4);
+          AppletNavigationContext.longState0018 = ClientInputAndArtworkState.correctedCurrentTimeMillis(4);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal5 = caughtParameterLocal8;
@@ -414,10 +414,10 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             caughtExceptionLocal6 = caughtParameterLocal7;
             exception = (Exception) (Object) caughtExceptionLocal6;
           }
-          if (GameDomainSupport004.canvasState0001 != null) {
+          if (AchievementsAndQuickChatState.canvasState0001 != null) {
             try {
-              GameDomainSupport004.canvasState0001.removeFocusListener((java.awt.event.FocusListener) (this));
-              GameDomainSupport004.canvasState0001.getParent().remove((java.awt.Component) ((Object) GameDomainSupport004.canvasState0001));
+              AchievementsAndQuickChatState.canvasState0001.removeFocusListener((java.awt.event.FocusListener) (this));
+              AchievementsAndQuickChatState.canvasState0001.getParent().remove((java.awt.Component) ((Object) AchievementsAndQuickChatState.canvasState0001));
             } catch (java.lang.Exception caughtParameterLocal8) {
               caughtExceptionLocal6 = caughtParameterLocal8;
               exception = (Exception) (Object) caughtExceptionLocal6;
@@ -461,7 +461,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           return;
         }
         try {
-          MixedSupport073.longState0025 = 0L;
+          MatchSeedAndInterfaceState.longState0025 = 0L;
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "hn.start()");
         }
@@ -548,7 +548,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         Throwable caughtExceptionLocal5 = null;
         Object objectLocal6 = null;
         try {
-          longLocal2 = MixedSupport062.correctedCurrentTimeMillis(4);
+          longLocal2 = ClientInputAndArtworkState.correctedCurrentTimeMillis(4);
           longLocal3 = VerticalScrollbar.longArrayState0003[CachedArchiveSource.integerState0435];
           VerticalScrollbar.longArrayState0003[CachedArchiveSource.integerState0435] = longLocal2;
           CachedArchiveSource.integerState0435 = 31 & 1 + CachedArchiveSource.integerState0435;
@@ -686,13 +686,13 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 }
                 NodeHashTable.recordMaximumHeapMegabytes(1);
                 this.performAction0680((byte) 125);
-                CachedArchiveSource.framebufferState0001 = ArchiveRequestManager.createComponentFramebuffer(EmailLoginCredentials.integerState0548, (byte) 120, LabeledWidgetContainer.integerState0133, (java.awt.Component) ((Object) GameDomainSupport004.canvasState0001));
+                CachedArchiveSource.framebufferState0001 = ArchiveRequestManager.createComponentFramebuffer(EmailLoginCredentials.integerState0548, (byte) 120, LabeledWidgetContainer.integerState0133, (java.awt.Component) ((Object) AchievementsAndQuickChatState.canvasState0001));
                 this.initializeGame(false);
                 NodeHashTableIterator.mixedSupport059State0001 = ChatVisibilityAndOptionSupport.createNanoFrameTimer((byte) 63);
                 do {
                   boolean frameRemainderLocal20 = true;
-                  if (MixedSupport073.longState0025 != 0L) {
-                    stackIntegerLocal4 = compareLongs(~MixedSupport062.correctedCurrentTimeMillis(4), ~MixedSupport073.longState0025);
+                  if (MatchSeedAndInterfaceState.longState0025 != 0L) {
+                    stackIntegerLocal4 = compareLongs(~ClientInputAndArtworkState.correctedCurrentTimeMillis(4), ~MatchSeedAndInterfaceState.longState0025);
                     frameRemainderLocal20 = (integerLocal14 == 0);
                     if ((frameRemainderLocal20) &&
                       (stackIntegerLocal4 <= 0)) {
@@ -707,7 +707,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   do {
                     if (!(integerLocal11 < ReturnedShapeUpdate.integerState0883)) {
                       this.renderAppletFrame(false);
-                      ProxyAuthenticationRequiredException.postAwtWakeupEvent(-61, GameDomainSupport004.canvasState0001, GzipDecompressor.platformServiceState0003);
+                      ProxyAuthenticationRequiredException.postAwtWakeupEvent(-61, AchievementsAndQuickChatState.canvasState0001, GzipDecompressor.platformServiceState0003);
                       break;
                     }
                     this.processClientTick(121);
@@ -797,7 +797,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             !ChatVisibilityAndOptionSupport.booleanState0032) {
             AccountValidationResult.booleanState0016 = true;
             if (AsyncUrlDownload.booleanState0129 &&
-              -AppletNavigationContext.longState0018 + MixedSupport062.correctedCurrentTimeMillis(4) > 1000L) {
+              -AppletNavigationContext.longState0018 + ClientInputAndArtworkState.correctedCurrentTimeMillis(4) > 1000L) {
               rectangleLocal5 = graphicsArgument1.getClipBounds();
               if (null != rectangleLocal5) {
                 if (ArrayWidgetContainer.integerState0551 > rectangleLocal5.width) {
@@ -834,7 +834,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           return;
         }
         try {
-          MixedSupport073.longState0025 = MixedSupport062.correctedCurrentTimeMillis(4) + 4000L;
+          MatchSeedAndInterfaceState.longState0025 = ClientInputAndArtworkState.correctedCurrentTimeMillis(4) + 4000L;
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "hn.stop()");
         }

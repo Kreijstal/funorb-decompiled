@@ -88,7 +88,7 @@ final class GameMenuAndAccountSupport extends HashNode {
         stackBooleanLocal4 = (!booleanArgument1) ? false : true;
         stackRenderingSupport007Local3.booleanState0094 = stackBooleanLocal4;
         if (booleanArgument8) {
-          renderingSupport007Local19.addMenuOption(new GameMenuOption(13, MixedSupport083.stringState0355, DefaultTextWidgetRenderer.renderingSupport009State0001), integerArgument6 ^ 32284);
+          renderingSupport007Local19.addMenuOption(new GameMenuOption(13, LobbyMatchSetupSupport.stringState0355, DefaultTextWidgetRenderer.renderingSupport009State0001), integerArgument6 ^ 32284);
         } else {
           renderingSupport007Local19.addMenuOption(new GameMenuOption(1, AppletNavigationContext.stringState0209, DefaultTextWidgetRenderer.renderingSupport009State0001), integerArgument6 - 32232);
           renderingSupport007Local19.addMenuOption(new GameMenuOption(2, MarkerSliderWidget.stringState0037, DefaultTextWidgetRenderer.renderingSupport009State0001), integerArgument6 ^ 32281);
@@ -137,11 +137,11 @@ final class GameMenuAndAccountSupport extends HashNode {
               renderingSupport007Local19.addMenuOption(new GameMenuOption(15), 124);
               integerLocal13 = 86;
               integerLocal16 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(ComponentContainer.stringState0308);
-              integerLocal17 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(MixedSupport027.stringState0131);
+              integerLocal17 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(BoardArtworkAndLabels.stringState0131);
               if (integerLocal17 > integerLocal16) {
                 integerLocal16 = integerLocal17;
               }
-              integerLocal22 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(MixedSupport100.stringState0421);
+              integerLocal22 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(LoginResponseAndMatchAssets.stringState0421);
               if (integerLocal16 < integerLocal22) {
                 integerLocal16 = integerLocal22;
               }
@@ -151,7 +151,7 @@ final class GameMenuAndAccountSupport extends HashNode {
             if (booleanArgument7) {
               renderingSupport007Local19.addMenuOption(new GameMenuOption(17), 107);
               integerLocal20 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(ResourceArchive.stringState0287);
-              integerLocal21 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(MixedSupport062.stringState0261);
+              integerLocal21 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(ClientInputAndArtworkState.stringState0261);
               if (integerLocal20 < integerLocal21) {
                 integerLocal20 = integerLocal21;
               }
@@ -269,7 +269,7 @@ final class GameMenuAndAccountSupport extends HashNode {
           }
           if (ModalDialogHost.mixedSupport004State0001 == ReflectionCheckRequest.mixedSupport004State0002 &&
             stringArgument2.equals(BirthDateTextFields.stringState0435)) {
-            ModalDialogHost.mixedSupport004State0001 = MixedSupport127.mixedSupport004State0005;
+            ModalDialogHost.mixedSupport004State0001 = LobbyOptionAndOverlaySupport.mixedSupport004State0005;
             stackMixedSupport016Local4 = PcmResampler.mixedSupport016State0002;
             return stackMixedSupport016Local4;
           }
@@ -324,7 +324,7 @@ final class GameMenuAndAccountSupport extends HashNode {
           SoftwareRaster.darkenRectangleHalf(PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.integerState0890, PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.integerState0903, PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.integerState0896, PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.integerState0915);
           PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.drawWidgetInFullRaster(integerArgument1 ^ 1141039776, booleanArgument2);
         }
-        MixedSupport029.drawChatPanelAndOverlay((byte) 127, booleanArgument2);
+        ChatAndAccountState.drawChatPanelAndOverlay((byte) 127, booleanArgument2);
         if (integerArgument1 != 2) {
           GameMenuAndAccountSupport.drawLobbyPanelsAndChat(123, false);
         }

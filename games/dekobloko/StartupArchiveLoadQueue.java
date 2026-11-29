@@ -334,14 +334,14 @@ final class StartupArchiveLoadQueue {
         ChatMessage mixedSupport056Local4;
         ChatMessage mixedSupport056Local5;
         integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
-        if (MixedSupport049.integerState0264 < 0) {
-          DelayedInboundPacket.integerState0065 = DelayedInboundPacket.integerState0065 - (MixedSupport049.integerState0264 >> 1);
+        if (InterfaceGeometryAndChatSupport.integerState0264 < 0) {
+          DelayedInboundPacket.integerState0065 = DelayedInboundPacket.integerState0065 - (InterfaceGeometryAndChatSupport.integerState0264 >> 1);
         } else {
-          DelayedInboundPacket.integerState0065 = DelayedInboundPacket.integerState0065 + (-MixedSupport049.integerState0264 >> 1);
+          DelayedInboundPacket.integerState0065 = DelayedInboundPacket.integerState0065 + (-InterfaceGeometryAndChatSupport.integerState0264 >> 1);
         }
-        MixedSupport049.integerState0264 = MixedSupport049.integerState0264 + DelayedInboundPacket.integerState0065;
-        if (0 > MixedSupport049.integerState0264) {
-          MixedSupport049.integerState0264 = MixedSupport049.integerState0264 - (MixedSupport049.integerState0264 >> 4);
+        InterfaceGeometryAndChatSupport.integerState0264 = InterfaceGeometryAndChatSupport.integerState0264 + DelayedInboundPacket.integerState0065;
+        if (0 > InterfaceGeometryAndChatSupport.integerState0264) {
+          InterfaceGeometryAndChatSupport.integerState0264 = InterfaceGeometryAndChatSupport.integerState0264 - (InterfaceGeometryAndChatSupport.integerState0264 >> 4);
           if (0 <= TextLineMetrics.integerState0534) {
             MouseInput.integerState0929 = MouseInput.integerState0929 + (-TextLineMetrics.integerState0534 >> 1);
           } else {
@@ -365,7 +365,7 @@ final class StartupArchiveLoadQueue {
           }
           return;
         }
-        MixedSupport049.integerState0264 = MixedSupport049.integerState0264 + (-MixedSupport049.integerState0264 >> 4);
+        InterfaceGeometryAndChatSupport.integerState0264 = InterfaceGeometryAndChatSupport.integerState0264 + (-InterfaceGeometryAndChatSupport.integerState0264 >> 4);
         if (0 > TextLineMetrics.integerState0534) {
           MouseInput.integerState0929 = MouseInput.integerState0929 - (TextLineMetrics.integerState0534 >> 1);
           TextLineMetrics.integerState0534 = TextLineMetrics.integerState0534 + MouseInput.integerState0929;

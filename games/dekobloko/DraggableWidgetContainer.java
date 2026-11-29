@@ -191,12 +191,12 @@ final class DraggableWidgetContainer extends ComponentDecorator {
           ThemeTips.mixedSupport119State0001.completeValidation(-21, false);
           DirectByteStorage.performAction0548(resourceArchiveArgument1, resourceArchiveArgument2, resourceArchiveArgument5, 0);
           ModalDialog.performAction0168((byte) -121);
-          GameAssets.mixedSupport004State0004 = MixedSupport127.mixedSupport004State0005;
+          GameAssets.mixedSupport004State0004 = LobbyOptionAndOverlaySupport.mixedSupport004State0005;
           if (byteArgument3 != 76) {
             ResourceArchive resourceArchiveLocal1 = (ResourceArchive) null;
             DraggableWidgetContainer.initializeAccountInterface((ResourceArchive) null, (ResourceArchive) null, (byte) -98, true, (ResourceArchive) null);
           }
-          ModalDialogHost.mixedSupport004State0001 = MixedSupport127.mixedSupport004State0005;
+          ModalDialogHost.mixedSupport004State0001 = LobbyOptionAndOverlaySupport.mixedSupport004State0005;
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "se.GB(" + (resourceArchiveArgument1 != null ? "{...}" : "null") + ',' + (resourceArchiveArgument2 != null ? "{...}" : "null") + ',' + byteArgument3 + ',' + booleanArgument4 + ',' + (resourceArchiveArgument5 != null ? "{...}" : "null") + ')');
         }

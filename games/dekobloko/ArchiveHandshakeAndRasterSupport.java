@@ -364,7 +364,7 @@ final class ArchiveHandshakeAndRasterSupport {
           }
           try {
             if (integerArgument1 == LobbyGameContextSupport.integerState0273) {
-              ContactListState.asyncTaskState0001 = ModalDialog.platformServiceState0001.requestSocketConnection(124, MixedSupport098.stringState0416, StartupArchiveLoadQueue.integerState0099);
+              ContactListState.asyncTaskState0001 = ModalDialog.platformServiceState0001.requestSocketConnection(124, LobbyPacketAndAccountSupport.stringState0416, StartupArchiveLoadQueue.integerState0099);
               LobbyGameContextSupport.integerState0273 = LobbyGameContextSupport.integerState0273 + 1;
             }
             if (LobbyGameContextSupport.integerState0273 == 1) {
@@ -379,12 +379,12 @@ final class ArchiveHandshakeAndRasterSupport {
             if (LobbyGameContextSupport.integerState0273 == 2) {
               EditableTextField.bufferedSocketState0003 = new BufferedSocket((java.net.Socket) (ContactListState.asyncTaskState0001.objectState0004), ModalDialog.platformServiceState0001);
               packetBufferLocal9 = new PacketBuffer(13);
-              MixedSupport049.writeServerHandshakeHeader(MenuBackgroundState.integerState0278, MenuEffectsAndRankingRequests.integerState0233, 17, packetBufferLocal9, DisplayNameSelectionPanel.integerState0122);
+              InterfaceGeometryAndChatSupport.writeServerHandshakeHeader(MenuBackgroundState.integerState0278, MenuEffectsAndRankingRequests.integerState0233, 17, packetBufferLocal9, DisplayNameSelectionPanel.integerState0122);
               packetBufferLocal9.writeByte(true, 15);
               packetBufferLocal9.writeInt(ReturnedShapeUpdate.integerState0880, false);
               EditableTextField.bufferedSocketState0003.enqueueWrite(0, 13, integerArgument1 + 1, packetBufferLocal9.payload);
               LobbyGameContextSupport.integerState0273 = LobbyGameContextSupport.integerState0273 + 1;
-              QuickChatPhrase.longState0030 = 30000L + MixedSupport062.correctedCurrentTimeMillis(integerArgument1 ^ 4);
+              QuickChatPhrase.longState0030 = 30000L + ClientInputAndArtworkState.correctedCurrentTimeMillis(integerArgument1 ^ 4);
             }
             if (LobbyGameContextSupport.integerState0273 == 3) {
               if (EditableTextField.bufferedSocketState0003.availableBytes(0) > 0) {
@@ -395,7 +395,7 @@ final class ArchiveHandshakeAndRasterSupport {
                 }
                 LobbyGameContextSupport.integerState0273 = LobbyGameContextSupport.integerState0273 + 1;
               } else {
-                if (QuickChatPhrase.longState0030 < MixedSupport062.correctedCurrentTimeMillis(integerArgument1 ^ 4)) {
+                if (QuickChatPhrase.longState0030 < ClientInputAndArtworkState.correctedCurrentTimeMillis(integerArgument1 ^ 4)) {
                   stackIntegerLocal2 = DialWidgetPainter.computeInteger0068(0, -2);
                   return stackIntegerLocal2;
                 }
@@ -464,7 +464,7 @@ final class ArchiveHandshakeAndRasterSupport {
         renderingSupport007Local5.integerState0368 = 500;
         renderingSupport007Local5.integerState0375 = 76;
         renderingSupport007Local5.integerState0372 = 272;
-        renderingSupport007Local5.initializeMenuSelection(MixedSupport019.integerState0114, booleanArgument1, -129);
+        renderingSupport007Local5.initializeMenuSelection(LobbyMenuAndAudioState.integerState0114, booleanArgument1, -129);
         return renderingSupport007Local5;
     }
 

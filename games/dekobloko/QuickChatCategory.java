@@ -17,7 +17,7 @@ final class QuickChatCategory extends DualNode {
         if (byteArgument1 > -68) {
           QuickChatCategory.performAction0042((byte) 55);
         }
-        MixedSupport070.integerState0396 = 0;
+        DiscardPromptAndLobbyOptions.integerState0396 = 0;
         TileSpriteRenderer.performAction0247(true);
     }
 

@@ -159,7 +159,7 @@ final class VerticalScrollbar extends SceneWidget {
             LocalPlayerAndMenuState.nodeDequeState0009.clear(118);
             LocalPlayerAndMenuState.nodeDequeState0009 = null;
           }
-          MixedSupport121.secondaryNodeHashTableState0005 = null;
+          MatchOptionsAndSpecialTileArt.secondaryNodeHashTableState0005 = null;
           if (IntHashTable.nodeDequeState0021 != null) {
             IntHashTable.nodeDequeState0021.clear(113);
             IntHashTable.nodeDequeState0021 = null;

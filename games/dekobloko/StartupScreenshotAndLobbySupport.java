@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport052 {
+final class StartupScreenshotAndLobbySupport {
     static double doubleState0001;
     static String stringState0218;
     static String stringState0219;
@@ -9,7 +9,7 @@ final class MixedSupport052 {
     static int integerState0270;
     static int[] integerArrayState0054;
 
-    final static void performAction0619(int integerArgument1) {
+    final static void drawStartupScreenshotCarousel(int integerArgument1) {
         RuntimeException caughtExceptionLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -29,8 +29,8 @@ final class MixedSupport052 {
           SoftwareRaster.drawRectangleOutline(243, 197, 369, 143, 16777215);
           SoftwareRaster.fillRectangle(244, 198, 367, 141, 0);
           if (null == ContactListState.rgbSpriteArrayState0008) {
-            if (null != MixedSupport013.bitmapFontState0007) {
-              MixedSupport013.bitmapFontState0007.drawParagraph(SoftwareFramebuffer.stringState0616, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
+            if (null != LobbyActionsAndArtworkSupport.bitmapFontState0007) {
+              LobbyActionsAndArtworkSupport.bitmapFontState0007.drawParagraph(SoftwareFramebuffer.stringState0616, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
             return;
           }
@@ -40,8 +40,8 @@ final class MixedSupport052 {
           if (rgbSpriteLocal9 != null) {
             rgbSpriteLocal9.draw(245, 199);
           } else {
-            if (null != MixedSupport013.bitmapFontState0007) {
-              MixedSupport013.bitmapFontState0007.drawParagraph(SoftwareFramebuffer.stringState0616, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
+            if (null != LobbyActionsAndArtworkSupport.bitmapFontState0007) {
+              LobbyActionsAndArtworkSupport.bitmapFontState0007.drawParagraph(SoftwareFramebuffer.stringState0616, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
           }
           integerLocal3 = -96 / ((integerArgument1 + 79) / 41);
@@ -51,13 +51,13 @@ final class MixedSupport052 {
               integerLocal4 = (rgbSpriteLocal13.integerState0254 + 60) * QuickChatCategory.integerState0019 / DelegatingCanvas.integerState0147;
               integerLocal6 = -30 + integerLocal4;
               if (PlayerBoardUpdateQueue.booleanState0098) {
-                MixedSupport013.drawSpriteWithHorizontalOpacityGradient((byte) -112, integerLocal6 * -256 / 30, (rgbSpriteLocal13.integerState0254 - integerLocal6) * 256 / 30, 199, rgbSpriteLocal13, 245);
+                LobbyActionsAndArtworkSupport.drawSpriteWithHorizontalOpacityGradient((byte) -112, integerLocal6 * -256 / 30, (rgbSpriteLocal13.integerState0254 - integerLocal6) * 256 / 30, 199, rgbSpriteLocal13, 245);
               } else {
-                MixedSupport013.drawSpriteWithHorizontalOpacityGradient((byte) -115, (rgbSpriteLocal13.integerState0254 - integerLocal6) * 256 / 30, -256 * integerLocal6 / 30, 199, rgbSpriteLocal13, 245);
+                LobbyActionsAndArtworkSupport.drawSpriteWithHorizontalOpacityGradient((byte) -115, (rgbSpriteLocal13.integerState0254 - integerLocal6) * 256 / 30, -256 * integerLocal6 / 30, 199, rgbSpriteLocal13, 245);
               }
             }
           }
-          if (MixedSupport013.bitmapFontState0007 != null) {
+          if (LobbyActionsAndArtworkSupport.bitmapFontState0007 != null) {
             objectLocal5 = null;
             integerLocal8 = 0;
             integerLocal14 = integerLocal8;
@@ -74,7 +74,7 @@ final class MixedSupport052 {
               integerLocal8++;
             }
             if (objectLocal5 != null) {
-              MixedSupport013.bitmapFontState0007.drawParagraph("Screenshot(s) " + (String) (objectLocal5) + " is/are the wrong size! Should be " + 365 + "<times>" + 139, 245, 199, 365, 139, 16737843, 0, 1, 1, 0);
+              LobbyActionsAndArtworkSupport.bitmapFontState0007.drawParagraph("Screenshot(s) " + (String) (objectLocal5) + " is/are the wrong size! Should be " + 365 + "<times>" + 139, 245, 199, 365, 139, 16737843, 0, 1, 1, 0);
               return;
             }
           }

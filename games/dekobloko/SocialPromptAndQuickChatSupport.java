@@ -50,7 +50,7 @@ final class SocialPromptAndQuickChatSupport {
           objectLocal6 = AccountDialogAndChatSupport.requestAddFriend(integerArgument3, integerArgument2 + 0, stringLocal2);
         }
         if (ArchiveProvider.integerState0555 == 1) {
-          objectLocal6 = RegistrationAgreementPane.computeString1033(integerArgument3, stringLocal2, false);
+          objectLocal6 = RegistrationAgreementPane.requestRemoveFriend(integerArgument3, stringLocal2, false);
         }
         if (ArchiveProvider.integerState0555 == 2) {
           objectLocal6 = ArchiveNetworkClient.requestAddIgnore(stringLocal2, 127, integerArgument3);

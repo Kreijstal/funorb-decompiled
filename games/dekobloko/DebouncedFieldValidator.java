@@ -15,7 +15,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (byteArgument1 != -51) {
           this.longState0001 = -32L;
         }
-        this.longState0001 = MixedSupport062.correctedCurrentTimeMillis(byteArgument1 + 55);
+        this.longState0001 = ClientInputAndArtworkState.correctedCurrentTimeMillis(byteArgument1 + 55);
     }
 
     final static boolean tryLoadAllArchiveGroups(ResourceArchive resourceArchiveArgument1, int integerArgument2) {
@@ -63,7 +63,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (byteArgument1 < 52) {
           return (String) null;
         }
-        if (MixedSupport062.correctedCurrentTimeMillis(4) < (350L + this.longState0001)) {
+        if (ClientInputAndArtworkState.correctedCurrentTimeMillis(4) < (350L + this.longState0001)) {
           return null;
         }
         return this.evaluateValidationMessage((byte) 49);
@@ -286,7 +286,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (integerArgument1 != 20350) {
           DebouncedFieldValidator.performAction0085(-21, -85, -33);
         }
-        if (!(MixedSupport062.correctedCurrentTimeMillis(4) >= this.longState0001 + 350L)) {
+        if (!(ClientInputAndArtworkState.correctedCurrentTimeMillis(4) >= this.longState0001 + 350L)) {
           return CachedArchiveSource.validationStatusState0004;
         }
         return this.evaluateValidationStatus(integerArgument1 - 25870);

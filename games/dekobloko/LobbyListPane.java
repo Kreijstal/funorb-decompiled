@@ -115,8 +115,8 @@ final class LobbyListPane extends SceneWidget {
 
     final static void performAction1468(byte byteArgument1) {
         WidgetStateStyle.performAction1548(false);
-        if (null != GameDomainSupport004.canvasState0001) {
-          LobbyPlayerRow.performAction1609(false, GameDomainSupport004.canvasState0001);
+        if (null != AchievementsAndQuickChatState.canvasState0001) {
+          LobbyPlayerRow.performAction1609(false, AchievementsAndQuickChatState.canvasState0001);
         }
         SoftwareFramebuffer.clearKeyboardHandlerReference(90);
         ReturnedShape.performAction1428((byte) 0);
@@ -238,7 +238,7 @@ final class LobbyListPane extends SceneWidget {
           for (integerLocal5 = 0; integerLocal5 < 8; integerLocal5++) {
             integerArrayLocal1[integerLocal5] = 0;
           }
-          integerArrayLocal3 = MixedSupport063.integerArrayState0111;
+          integerArrayLocal3 = LobbyConnectionAndDisplaySupport.integerArrayState0111;
           integerArrayLocal7 = integerArrayLocal3;
           integerLocal4 = 0;
           integerLocal8 = integerLocal4;

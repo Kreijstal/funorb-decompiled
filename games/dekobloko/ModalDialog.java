@@ -228,8 +228,8 @@ abstract class ModalDialog extends ComponentContainer {
             if (integerLocal17 == -1) {
               throw new IllegalStateException();
             }
-            MixedSupport121.stringArrayState0047 = new String[integerLocal17];
-            ArrayBlockSupport.copyObjectRange(VertexMesh.stringArrayState0053, 0, MixedSupport121.stringArrayState0047, 0, integerLocal17);
+            MatchOptionsAndSpecialTileArt.stringArrayState0047 = new String[integerLocal17];
+            ArrayBlockSupport.copyObjectRange(VertexMesh.stringArrayState0053, 0, MatchOptionsAndSpecialTileArt.stringArrayState0047, 0, integerLocal17);
             ClientException.stringArrayState0006 = new String[-1 + (integerLocal15 - integerLocal17)];
             ArrayBlockSupport.copyObjectRange(VertexMesh.stringArrayState0053, 1 + integerLocal17, ClientException.stringArrayState0006, 0, -integerLocal17 + integerLocal15 - 1);
             integerLocal17 = -1;
@@ -248,8 +248,8 @@ abstract class ModalDialog extends ComponentContainer {
             ArrayBlockSupport.copyObjectRange(VertexMesh.stringArrayState0053, 0, BirthDateInput.stringArrayState0051, 0, integerLocal17);
             LobbyContactRow.stringArrayState0057 = new String[integerLocal15 - (integerLocal17 + 1)];
             ArrayBlockSupport.copyObjectRange(VertexMesh.stringArrayState0053, integerLocal17 + 1, LobbyContactRow.stringArrayState0057, 0, -1 + (-integerLocal17 + integerLocal15));
-            if (MixedSupport121.stringArrayState0047.length >= BirthDateInput.stringArrayState0051.length) {
-              stackIntegerLocal1 = MixedSupport121.stringArrayState0047.length;
+            if (MatchOptionsAndSpecialTileArt.stringArrayState0047.length >= BirthDateInput.stringArrayState0051.length) {
+              stackIntegerLocal1 = MatchOptionsAndSpecialTileArt.stringArrayState0047.length;
             } else {
               stackIntegerLocal1 = BirthDateInput.stringArrayState0051.length;
             }
@@ -299,7 +299,7 @@ abstract class ModalDialog extends ComponentContainer {
               }
               stackStringArrayLocal6[stackIntegerLocal7] = stackStringLocal8;
             }
-            FramedAccountTextStyle.longState0007 = MixedSupport062.correctedCurrentTimeMillis(4);
+            FramedAccountTextStyle.longState0007 = ClientInputAndArtworkState.correctedCurrentTimeMillis(4);
           }
           if (integerArgument1 > -8) {
             platformServiceState0001 = (PlatformService) null;
@@ -316,7 +316,7 @@ abstract class ModalDialog extends ComponentContainer {
             }
           }
           if (StatefulWidgetPainter.integerState0054 == 2) {
-            stringArrayLocal24 = MixedSupport121.stringArrayState0047;
+            stringArrayLocal24 = MatchOptionsAndSpecialTileArt.stringArrayState0047;
             stringArrayLocal18 = stringArrayLocal24;
             for (integerLocal29 = 0; stringArrayLocal24.length > integerLocal29; integerLocal29++) {
               stringLocal25 = stringArrayLocal24[integerLocal29];
@@ -386,21 +386,21 @@ abstract class ModalDialog extends ComponentContainer {
         int integerLocal2 = 145;
         AgeValidator.rgbSpriteState0026.drawScaled(integerArgument1 + 82, integerLocal2, 18, 18);
         integerLocal2 = integerLocal2 + (16 + EmailDomainLabelValidator.drawOutlinedWrappedText(188, 0, integerLocal2, SecondaryNodeHashTable.stringState0367, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, integerArgument1 + 110) * 16);
-        MixedSupport121.computeRgbSprite1601(true, 2).drawScaled(82 + integerArgument1, integerLocal2, 18, 18);
+        MatchOptionsAndSpecialTileArt.getThemedSpecialTileSprite(true, 2).drawScaled(82 + integerArgument1, integerLocal2, 18, 18);
         integerLocal2 = integerLocal2 + ((AgeValidator.integerState0360 == 0 ? 16 : 0) + EmailDomainLabelValidator.drawOutlinedWrappedText(188, 0, integerLocal2, GameTextResources.stringState0301, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, integerArgument1 + 110) * 16);
-        GameplayControls.performAction1750(TextLineMetrics.integerState0534, integerArgument1 + 190, 3, MixedSupport049.integerState0264, MixedSupport070.integerState0396, integerLocal2, -22981);
+        GameplayControls.performAction1750(TextLineMetrics.integerState0534, integerArgument1 + 190, 3, InterfaceGeometryAndChatSupport.integerState0264, DiscardPromptAndLobbyOptions.integerState0396, integerLocal2, -22981);
         SoftwareRaster.drawVerticalLine(309 + integerArgument1, 117, 242, 263172);
         SoftwareRaster.drawVerticalLine(310 + integerArgument1, 117, 242, 6316128);
         UiTextAndColourSupport.drawOutlinedText(130, integerArgument2 ^ 12362, 16694016, LobbyPanelTransitions.stringState0233, 320 + integerArgument1, SceneWidget.renderingSupport009State0007);
         integerLocal1 = 145;
-        MixedSupport121.computeRgbSprite1601(true, 0).drawScaled(320 + integerArgument1, integerLocal1, 18, 18);
+        MatchOptionsAndSpecialTileArt.getThemedSpecialTileSprite(true, 0).drawScaled(320 + integerArgument1, integerLocal1, 18, 18);
         integerLocal1 = integerLocal1 + (16 * EmailDomainLabelValidator.drawOutlinedWrappedText(212, 0, integerLocal1, DelegatingCanvas.stringState0123, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -128, 0, 348 + integerArgument1) + 16);
         if (integerArgument2 != 12618) {
           ModalDialog.showClientNotice(105, 85, false);
         }
         UiTextAndColourSupport.drawOutlinedText(integerLocal1 + 14, 256, 16694016, HighscoreTableRequest.stringState0303, integerArgument1 + 320, SceneWidget.renderingSupport009State0007);
         integerLocal1 += 29;
-        MixedSupport121.computeRgbSprite1601(true, 3).drawScaled(integerArgument1 + 320, integerLocal1, 18, 18);
+        MatchOptionsAndSpecialTileArt.getThemedSpecialTileSprite(true, 3).drawScaled(integerArgument1 + 320, integerLocal1, 18, 18);
         integerLocal1 = integerLocal1 + (16 + EmailDomainLabelValidator.drawOutlinedWrappedText(212, 0, integerLocal1, AchievementSubmission.stringState0313, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -128, 0, 348 + integerArgument1) * 16);
     }
 

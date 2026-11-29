@@ -331,7 +331,7 @@ final class DisplayNameSelectionPanel extends ComponentContainer implements Name
         String stackStringLocal4 = null;
         RuntimeException caughtExceptionLocal5 = null;
         try {
-          if (MixedSupport052.integerState0269 == 11) {
+          if (StartupScreenshotAndLobbySupport.integerState0269 == 11) {
             LobbyAssetsAndLogoEffects.performAction0092((byte) -22);
           }
           ReturnedShape.drawLoginProgressPanel(12, AccountRegistrationPanel.booleanState0185, TileSpriteRenderer.floatState0002, LoginPanel.stringState0227);

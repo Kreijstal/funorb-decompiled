@@ -258,7 +258,7 @@ final class PlatformService implements Runnable {
                 integerLocal5 = asyncTaskLocal16.integerState0511;
                 switch (integerLocal5) {
                   case 1:
-                    if (MixedSupport062.correctedCurrentTimeMillis(4) < longState0016) {
+                    if (ClientInputAndArtworkState.correctedCurrentTimeMillis(4) < longState0016) {
                       throw new IOException();
                     }
                     asyncTaskLocal16.objectState0004 = new java.net.Socket(java.net.InetAddress.getByName((String) (asyncTaskLocal16.objectState0003)), asyncTaskLocal16.integerState0509);
@@ -271,7 +271,7 @@ final class PlatformService implements Runnable {
                     asyncTaskLocal16.objectState0004 = threadLocal28;
                     break;
                   case 4:
-                    if (longState0016 > MixedSupport062.correctedCurrentTimeMillis(4)) {
+                    if (longState0016 > ClientInputAndArtworkState.correctedCurrentTimeMillis(4)) {
                       throw new IOException();
                     }
                     asyncTaskLocal16.objectState0004 = new DataInputStream(((java.net.URL) (asyncTaskLocal16.objectState0003)).openStream());
@@ -283,7 +283,7 @@ final class PlatformService implements Runnable {
                     }
                     switch (integerLocal5) {
                       case 21:
-                        if (longState0016 > MixedSupport062.correctedCurrentTimeMillis(4)) {
+                        if (longState0016 > ClientInputAndArtworkState.correctedCurrentTimeMillis(4)) {
                           throw new IOException();
                         }
                         asyncTaskLocal16.objectState0004 = java.net.InetAddress.getByName((String) (asyncTaskLocal16.objectState0003)).getAddress();
@@ -379,7 +379,7 @@ final class PlatformService implements Runnable {
                         }
                         break;
                       case 3:
-                        if (longState0016 > MixedSupport062.correctedCurrentTimeMillis(4)) {
+                        if (longState0016 > ClientInputAndArtworkState.correctedCurrentTimeMillis(4)) {
                           throw new IOException();
                         }
                         stringLocal21 = (asyncTaskLocal16.integerState0509 >> 24 & 255) + "." + (255 & asyncTaskLocal16.integerState0509 >> 16) + "." + ((asyncTaskLocal16.integerState0509 & 65502) >> 8) + "." + (255 & asyncTaskLocal16.integerState0509);
@@ -413,7 +413,7 @@ final class PlatformService implements Runnable {
                     asyncTaskLocal16.objectState0004 = ((Class) (objectArrayLocal17[0])).getDeclaredMethod((String) (objectArrayLocal17[1]), (Class[]) (objectArrayLocal17[2]));
                     break;
                   case 22:
-                    if (MixedSupport062.correctedCurrentTimeMillis(4) < longState0016) {
+                    if (ClientInputAndArtworkState.correctedCurrentTimeMillis(4) < longState0016) {
                       throw new IOException();
                     }
                     try {

@@ -31,7 +31,7 @@ abstract class Sprite {
           return;
         }
         AlphaWidgetContainer.stringState0150 = HighscorePlayerNameEntry.stringArrayState0042[integerArgument1];
-        ClientStartupRouteState.stringState0174 = MixedSupport083.stringArrayState0024[integerArgument1];
+        ClientStartupRouteState.stringState0174 = LobbyMatchSetupSupport.stringArrayState0024[integerArgument1];
         GameBoardSet.stringState0137 = GameSession.stringArrayState0033[integerArgument1];
     }
 

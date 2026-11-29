@@ -38,7 +38,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
             stackValidationStatusLocal8 = (ValidationStatus) null;
             return stackValidationStatusLocal8;
           }
-          if (!MixedSupport133.isValidDayOfMonth(integerLocal4, integerLocal3, integerLocal1, (byte) 52)) {
+          if (!ModelDecodingAndLobbyLabels.isValidDayOfMonth(integerLocal4, integerLocal3, integerLocal1, (byte) 52)) {
             stackValidationStatusLocal9 = ReturnedShapeUpdate.validationStatusState0005;
             return stackValidationStatusLocal9;
           }
@@ -71,7 +71,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
           integerLocal5 = ThemeTips.getCurrentCalendarYear(-125);
           if (integerLocal4 >= 1890 &&
             integerLocal4 <= integerLocal5 - 3) {
-            if (MixedSupport133.isValidDayOfMonth(integerLocal4, integerLocal3, integerLocal1, (byte) 52)) {
+            if (ModelDecodingAndLobbyLabels.isValidDayOfMonth(integerLocal4, integerLocal3, integerLocal1, (byte) 52)) {
               stackObjectLocal8 = null;
               return (String) (stackObjectLocal8);
             }
@@ -141,9 +141,9 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
 
     final static void detachMouseListeners(byte byteArgument1, java.awt.Component componentArgument2) {
         try {
-          componentArgument2.removeMouseListener(MixedSupport062.mouseInputState0001);
-          componentArgument2.removeMouseMotionListener(MixedSupport062.mouseInputState0001);
-          componentArgument2.removeFocusListener(MixedSupport062.mouseInputState0001);
+          componentArgument2.removeMouseListener(ClientInputAndArtworkState.mouseInputState0001);
+          componentArgument2.removeMouseMotionListener(ClientInputAndArtworkState.mouseInputState0001);
+          componentArgument2.removeFocusListener(ClientInputAndArtworkState.mouseInputState0001);
           if (byteArgument1 != -35) {
             stringState0446 = (String) null;
           }
@@ -186,7 +186,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
         try {
           for (integerLocal1 = integerArgument2; stringArgument1.length() > integerLocal1; integerLocal1++) {
             integerLocal3 = stringArgument1.charAt(integerLocal1);
-            if (!MixedSupport134.isAsciiLetter((char) integerLocal3, -24380) &&
+            if (!ClientTextAndPackedDataSupport.isAsciiLetter((char) integerLocal3, -24380) &&
               !UiTextAndColourSupport.isAsciiDigit((char) integerLocal3, (byte) 23)) {
               return true;
             }
@@ -266,12 +266,12 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
               PcmResampler.mixedSupport016State0002 = LoginProgressSupport.createAccountNameSuggestionsResult(stringArrayArgument2, integerArgument4 + 674);
               return;
             }
-            PcmResampler.mixedSupport016State0002 = MixedSupport133.createAccountErrorResult(integerArgument3, stringArgument1, integerArgument4 + 780);
+            PcmResampler.mixedSupport016State0002 = ModelDecodingAndLobbyLabels.createAccountErrorResult(integerArgument3, stringArgument1, integerArgument4 + 780);
             return;
           }
           stackBooleanLocal5 = false;
           stackBooleanLocal6 = !(13 <= HuffmanCodec.integerState0352);
-          PcmResampler.mixedSupport016State0002 = MixedSupport013.createAccountSuccessResult(stackBooleanLocal5, stackBooleanLocal6);
+          PcmResampler.mixedSupport016State0002 = LobbyActionsAndArtworkSupport.createAccountSuccessResult(stackBooleanLocal5, stackBooleanLocal6);
           stringArrayLocal4 = (String[]) null;
           AccountFormSupport.publishAccountNameSuggestions((String[]) null, false);
           return;

@@ -49,11 +49,11 @@ abstract class ArchiveNetworkClient {
             stackStringLocal3 = WhirlpoolHasher.stringState0441;
             return stackStringLocal3;
           }
-          if (MixedSupport062.isIgnoredPlayerName(stringArgument1, (byte) -118)) {
+          if (ClientInputAndArtworkState.isIgnoredPlayerName(stringArgument1, (byte) -118)) {
             stackStringLocal4 = NodeHashTableIterator.substituteIndexedPlaceholders(114, StandardContentDialog.stringState0422, new String[]{stringArgument1});
             return stackStringLocal4;
           }
-          if (MixedSupport029.integerState0182 >= 100) {
+          if (ChatAndAccountState.integerState0182 >= 100) {
             stackStringLocal5 = ContentTransitionDialog.stringState0065;
             return stackStringLocal5;
           }

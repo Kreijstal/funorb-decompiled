@@ -36,7 +36,7 @@ class RichTextWidget extends InteractiveComponent {
 
     final static void performAction1363(boolean booleanArgument1, byte byteArgument2) {
         if (BucketBoard.booleanState0109) {
-          LocalPlayerAndMenuState.renderingSupport007State0005 = IterableNodeCollection.createAchievementsMenu(MixedSupport063.integerArrayState0111, booleanArgument1, !ProgressMessageDialog.booleanState0059 ? 1 : 2, -104);
+          LocalPlayerAndMenuState.renderingSupport007State0005 = IterableNodeCollection.createAchievementsMenu(LobbyConnectionAndDisplaySupport.integerArrayState0111, booleanArgument1, !ProgressMessageDialog.booleanState0059 ? 1 : 2, -104);
           return;
         }
         if (AbuseReportPanel.booleanState0114) {
@@ -54,7 +54,7 @@ class RichTextWidget extends InteractiveComponent {
         }
         if (EmailLoginCredentials.booleanState0124) {
           LobbyPlayerRow.performAction1608(booleanArgument1, 111);
-          MixedSupport049.booleanState0058 = true;
+          InterfaceGeometryAndChatSupport.booleanState0058 = true;
           EmailLoginCredentials.booleanState0124 = false;
           return;
         }

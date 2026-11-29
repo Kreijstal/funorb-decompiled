@@ -84,7 +84,7 @@ final class RegistrationAgreementPane extends ComponentContainer implements Text
         }
     }
 
-    final static String computeString1033(int integerArgument1, String stringArgument2, boolean booleanArgument3) {
+    final static String requestRemoveFriend(int integerArgument1, String stringArgument2, boolean booleanArgument3) {
         String stackStringLocal1 = null;
         String stackStringLocal2 = null;
         String stackStringLocal3 = null;
@@ -115,7 +115,7 @@ final class RegistrationAgreementPane extends ComponentContainer implements Text
             stackStringLocal2 = ReflectionCheckRequest.stringState0316;
             return stackStringLocal2;
           }
-          sceneWidgetPart014Local17 = MixedSupport029.findFriendByName(stringArgument2, (byte) -94);
+          sceneWidgetPart014Local17 = ChatAndAccountState.findFriendByName(stringArgument2, (byte) -94);
           if (sceneWidgetPart014Local17 == null) {
             stackStringLocal3 = NodeHashTableIterator.substituteIndexedPlaceholders(94, RasterStateSnapshot.stringState0607, new String[]{stringArgument2});
             return stackStringLocal3;
@@ -140,7 +140,7 @@ final class RegistrationAgreementPane extends ComponentContainer implements Text
           cipherPacketBufferLocal18.writeNullTerminatedString(0, stringArgument2);
           if (booleanArgument3) {
             stringLocal15 = (String) null;
-            RegistrationAgreementPane.computeString1033(-20, (String) null, false);
+            RegistrationAgreementPane.requestRemoveFriend(-20, (String) null, false);
           }
           stackCipherPacketBufferLocal4 = cipherPacketBufferLocal18;
           stackIntegerLocal5 = cipherPacketBufferLocal18.position - integerLocal13;
@@ -238,7 +238,7 @@ final class RegistrationAgreementPane extends ComponentContainer implements Text
         }
     }
 
-    final static void performAction1032(int integerArgument1, int integerArgument2, int integerArgument3) {
+    final static void sendLobbyGameCommand(int integerArgument1, int integerArgument2, int integerArgument3) {
         CipherPacketBuffer cipherPacketBufferLocal1 = SocketFactory.cipherPacketBufferState0002;
         cipherPacketBufferLocal1.writeCipheredByte(integerArgument2, -4);
         cipherPacketBufferLocal1.writeByte(true, 3);

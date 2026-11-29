@@ -24,7 +24,7 @@ final class ChatMessage {
     final int getChatMessageVisibilityLevel(byte byteArgument1) {
         if (!this.booleanState0070 && (2 != this.integerState0290 ||
           this.integerState0288 <= 0)) {
-          if (~MixedSupport127.longState0050 == ~this.longState0021) {
+          if (~LobbyOptionAndOverlaySupport.longState0050 == ~this.longState0021) {
             return 1;
           }
           if (2 == ThemeTips.integerState0351 &&
@@ -61,8 +61,8 @@ final class ChatMessage {
             ChatMessage.performAction0668((java.awt.Canvas) null, (byte) -79);
           }
           DialWidgetPainter.attachMouseListeners(-2204, (java.awt.Component) ((Object) canvasArgument1));
-          if (MixedSupport127.mouseWheelInputState0001 != null) {
-            MixedSupport127.mouseWheelInputState0001.attachToComponent((java.awt.Component) ((Object) canvasArgument1), -63);
+          if (LobbyOptionAndOverlaySupport.mouseWheelInputState0001 != null) {
+            LobbyOptionAndOverlaySupport.mouseWheelInputState0001.attachToComponent((java.awt.Component) ((Object) canvasArgument1), -63);
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
@@ -95,7 +95,7 @@ final class ChatMessage {
         this.stringState0244 = QuickChatParameterKind.stringState0456;
         this.stringState0243 = ArchiveIndex.stringState0012;
         this.integerState0286 = ChatHistoryState.integerState0318;
-        this.integerState0288 = MixedSupport121.integerState0777;
+        this.integerState0288 = MatchOptionsAndSpecialTileArt.integerState0777;
         if (!booleanArgument1) {
           this.integerArrayState0065 = null;
         } else {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport019 {
+final class LobbyMenuAndAudioState {
     static int integerState0113;
     static PcmPlayer pcmPlayerState0001;
     static int integerState0114;

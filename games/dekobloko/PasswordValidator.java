@@ -40,7 +40,7 @@ final class PasswordValidator extends TextFieldValidator {
           }
           stringLocal3 = stringLocal2;
           if (DekoBlokoClient.isPasswordLengthInvalid(byteArgument2 + 111, stringLocal3)) {
-            stackStringLocal7 = MixedSupport098.stringState0415;
+            stackStringLocal7 = LobbyPacketAndAccountSupport.stringState0415;
             return stackStringLocal7;
           }
           if (BirthDateValidator.containsNonAsciiAlphanumeric(stringLocal3, 0)) {
@@ -60,7 +60,7 @@ final class PasswordValidator extends TextFieldValidator {
             this.getValidationMessage((String) null, (byte) -103);
           }
           if (stringLocal5.length() <= 0) {
-            stackStringLocal15 = MixedSupport027.stringState0130;
+            stackStringLocal15 = BoardArtworkAndLabels.stringState0130;
             return stackStringLocal15;
           }
           if (MusicTrackPlayback.containsTextOrReverse(false, stringLocal5, stringLocal3)) {
@@ -72,7 +72,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackStringLocal12;
           }
           if (!LoginPanel.containsTextOrReverseIgnoringUnderscores(stringLocal5, (byte) -11, stringLocal3)) {
-            stackStringLocal14 = MixedSupport098.stringState0415;
+            stackStringLocal14 = LobbyPacketAndAccountSupport.stringState0415;
             return stackStringLocal14;
           }
           stackStringLocal13 = AccountDialogAndChatSupport.stringState0463;

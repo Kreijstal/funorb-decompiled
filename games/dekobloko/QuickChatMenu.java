@@ -51,8 +51,8 @@ final class QuickChatMenu extends SceneWidget {
                 ChatVisibilityAndOptionSupport.setChatChannelVisibility(integerLocal3, integerArgument1, 1, (byte) 123);
               }
               stringLocal5 = (String) null;
-              UiComponent.performAction0208(integerArgument4, (byte) -85, TextHotspotBounds.integerState0585, MixedSupport029.stringState0149, integerLocal2, (String) null);
-              AccountDialogAndChatSupport.performAction1405(LoginCredentialPayload.longState0017, MixedSupport029.stringState0149, -94, TextHotspotBounds.integerState0585, integerLocal2);
+              UiComponent.performAction0208(integerArgument4, (byte) -85, TextHotspotBounds.integerState0585, ChatAndAccountState.stringState0149, integerLocal2, (String) null);
+              AccountDialogAndChatSupport.performAction1405(LoginCredentialPayload.longState0017, ChatAndAccountState.stringState0149, -94, TextHotspotBounds.integerState0585, integerLocal2);
               PlayerContextMenu.performAction1230(false);
               LocalPlayerAndMenuState.resetChatRateLimiter((byte) 11);
             } else {
@@ -379,7 +379,7 @@ final class QuickChatMenu extends SceneWidget {
         if (!booleanArgument1) {
           rawSoundState0012 = (RawSound) null;
         }
-        return MixedSupport127.longState0050 == AccountValidationResult.sceneWidgetPart013State0001.longState0053 ? true : false;
+        return LobbyOptionAndOverlaySupport.longState0050 == AccountValidationResult.sceneWidgetPart013State0001.longState0053 ? true : false;
     }
 
     static {

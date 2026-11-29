@@ -89,7 +89,7 @@ final class StrongObjectCacheEntry extends ObjectCacheEntry {
           HighscorePlayerNameEntry.stringArrayState0044[2] = LobbyGameAndFriendState.stringState0341;
           HighscorePlayerNameEntry.stringArrayState0044[0] = MarkerSliderPainter.stringState0452;
           HighscorePlayerNameEntry.stringArrayState0044[1] = DialWidgetPainter.stringState0033;
-          GameDomainSupport004.initializeQuickChatResources((byte) 116, MixedSupport121.renderingSupport009State0006, resourceArchiveArgument4);
+          AchievementsAndQuickChatState.initializeQuickChatResources((byte) 116, MatchOptionsAndSpecialTileArt.renderingSupport009State0006, resourceArchiveArgument4);
           int integerLocal1 = 74 / ((-31 - integerArgument1) / 46);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ua.D(" + integerArgument1 + ',' + (resourceArchiveArgument2 != null ? "{...}" : "null") + ',' + booleanArgument3 + ',' + (resourceArchiveArgument4 != null ? "{...}" : "null") + ')');

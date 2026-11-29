@@ -83,20 +83,20 @@ final class MenuEffectsAndRankingRequests {
     final static boolean pollInboundPacketPayload(byte byteArgument1) {
         int integerLocal1 = 114 % ((byteArgument1 - 70) / 46);
         if (QuickChatPhraseArchive.integerState0759 == -1) {
-          if (!MixedSupport098.computeBoolean1219(25973, 1)) {
+          if (!LobbyPacketAndAccountSupport.readAvailablePacketBytes(25973, 1)) {
             return false;
           }
           QuickChatPhraseArchive.integerState0759 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -64);
           LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;
         }
         if (QuickChatPhraseArchive.integerState0759 == -2) {
-          if (!MixedSupport098.computeBoolean1219(25973, 2)) {
+          if (!LobbyPacketAndAccountSupport.readAvailablePacketBytes(25973, 2)) {
             return false;
           }
           QuickChatPhraseArchive.integerState0759 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedShort(3);
           LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;
         }
-        return MixedSupport098.computeBoolean1219(25973, QuickChatPhraseArchive.integerState0759);
+        return LobbyPacketAndAccountSupport.readAvailablePacketBytes(25973, QuickChatPhraseArchive.integerState0759);
     }
 
     public static void clearStaticReferences(int integerArgument1) {

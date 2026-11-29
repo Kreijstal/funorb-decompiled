@@ -10,13 +10,13 @@ final class LoginCredentialKind {
     static String stringState0204;
 
     final static void performAction0583(boolean booleanArgument1) {
-        if (MixedSupport052.integerState0269 == 10) {
+        if (StartupScreenshotAndLobbySupport.integerState0269 == 10) {
           Js5ArchiveManager.performAction1102(-5);
-          MixedSupport052.integerState0269 = 11;
+          StartupScreenshotAndLobbySupport.integerState0269 = 11;
         } else {
           if (!FunOrbClient.computeBoolean0115((byte) -124)) {
             Js5ArchiveManager.performAction1102(-5);
-            MixedSupport052.integerState0269 = 11;
+            StartupScreenshotAndLobbySupport.integerState0269 = 11;
           }
         }
         AccountRegistrationPanel.booleanState0185 = true;

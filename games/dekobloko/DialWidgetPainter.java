@@ -31,9 +31,9 @@ final class DialWidgetPainter implements WidgetRenderer {
           if (integerArgument1 != -2204) {
             DialWidgetPainter.clearStaticReferences((byte) 21);
           }
-          componentArgument2.addMouseListener(MixedSupport062.mouseInputState0001);
-          componentArgument2.addMouseMotionListener(MixedSupport062.mouseInputState0001);
-          componentArgument2.addFocusListener(MixedSupport062.mouseInputState0001);
+          componentArgument2.addMouseListener(ClientInputAndArtworkState.mouseInputState0001);
+          componentArgument2.addMouseMotionListener(ClientInputAndArtworkState.mouseInputState0001);
+          componentArgument2.addFocusListener(ClientInputAndArtworkState.mouseInputState0001);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "al.D(" + integerArgument1 + ',' + (componentArgument2 != null ? "{...}" : "null") + ')');
         }

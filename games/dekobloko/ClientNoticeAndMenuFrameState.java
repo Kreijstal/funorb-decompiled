@@ -50,13 +50,13 @@ final class ClientNoticeAndMenuFrameState {
 
     final static void drawMenuBackgroundFrame(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         DelegatingCanvas.rgbSpriteState0013.drawWithIntensity(integerArgument1, integerArgument4, integerArgument2);
-        GameDomainSupport004.rgbSpriteState0024.drawWithIntensity(integerArgument1 + 35, integerArgument4, integerArgument2);
+        AchievementsAndQuickChatState.rgbSpriteState0024.drawWithIntensity(integerArgument1 + 35, integerArgument4, integerArgument2);
         MenuSelectionInput.rgbSpriteState0056.drawWithIntensity(integerArgument1 + 605, integerArgument4, integerArgument2);
         UiTextAndColourSupport.rgbSpriteState0016.drawWithIntensity(integerArgument1, integerArgument4 + 35, integerArgument2);
         TextFieldValidator.rgbSpriteState0076.drawWithIntensity(integerArgument1 + 605, integerArgument4 + 35, integerArgument2);
         if (integerArgument3 <= -7) {
           VertexMesh.rgbSpriteState0064.drawWithIntensity(integerArgument1, 445 + integerArgument4, integerArgument2);
-          MixedSupport100.rgbSpriteState0041.drawWithIntensity(integerArgument1 + 35, integerArgument4 + 445, integerArgument2);
+          LoginResponseAndMatchAssets.rgbSpriteState0041.drawWithIntensity(integerArgument1 + 35, integerArgument4 + 445, integerArgument2);
           RasterStateSnapshot.rgbSpriteState0071.drawWithIntensity(integerArgument1 + 605, integerArgument4 + 445, integerArgument2);
           return;
         }

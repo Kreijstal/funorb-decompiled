@@ -349,10 +349,10 @@ final class AbuseReportPanel extends SceneWidget {
         IsaacRandom.sceneWidgetState0023 = new SceneWidget(0L, (SceneWidget) null);
         IsaacRandom.sceneWidgetState0023.addChild(PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001, -16834);
         IsaacRandom.sceneWidgetState0023.addChild(ComponentDecorator.sceneWidgetState0078, -16834);
-        MixedSupport083.sceneWidgetState0087 = new SceneWidget((long)integerArgument1, MusicTrack.sceneWidgetState0127);
+        LobbyMatchSetupSupport.sceneWidgetState0087 = new SceneWidget((long)integerArgument1, MusicTrack.sceneWidgetState0127);
         MultiplayerRankingTable.sceneWidgetState0013 = new SceneWidget(0L, (SceneWidget) null);
-        MixedSupport083.sceneWidgetState0087.addChild(FrameTimer.sceneWidgetState0054, -16834);
-        MixedSupport083.sceneWidgetState0087.addChild(MultiplayerRankingTable.sceneWidgetState0013, -16834);
+        LobbyMatchSetupSupport.sceneWidgetState0087.addChild(FrameTimer.sceneWidgetState0054, -16834);
+        LobbyMatchSetupSupport.sceneWidgetState0087.addChild(MultiplayerRankingTable.sceneWidgetState0013, -16834);
         MultiplayerRankingTable.sceneWidgetState0013.addChild(AbstractSprite.sceneWidgetState0039, -16834);
         MultiplayerRankingTable.sceneWidgetState0013.addChild(GameSession.sceneWidgetState0099, -16834);
         BirthDateInput.performAction1700(booleanArgument2, -2);
@@ -593,7 +593,7 @@ final class AbuseReportPanel extends SceneWidget {
             this.setBoundsAndResetScroll(integerLocal11, 0, integerLocal14, integerLocal12, integerLocal13);
             return;
           }
-          this.sceneWidgetState0081 = new SceneWidget(0L, sceneWidgetArgument9, MixedSupport052.stringState0219);
+          this.sceneWidgetState0081 = new SceneWidget(0L, sceneWidgetArgument9, StartupScreenshotAndLobbySupport.stringState0219);
           this.sceneWidgetState0081.integerState0910 = 11184810;
           this.sceneWidgetState0081.integerState0916 = 1;
           this.sceneWidgetState0084.addChild(this.sceneWidgetState0081, -16834);

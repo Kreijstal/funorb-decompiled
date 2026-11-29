@@ -86,7 +86,7 @@ final class ReturnedShape {
         RuntimeException runtimeExceptionLocal5 = null;
         try {
           if (null == TextHotspotBounds.uiComponentPart026State0001) {
-            TextHotspotBounds.uiComponentPart026State0001 = new ProgressDialog(RootInterfaceState.uiComponentPart016State0001, MixedSupport029.stringState0148);
+            TextHotspotBounds.uiComponentPart026State0001 = new ProgressDialog(RootInterfaceState.uiComponentPart016State0001, ChatAndAccountState.stringState0148);
             RootInterfaceState.uiComponentPart016State0001.showDialog((byte) -107, TextHotspotBounds.uiComponentPart026State0001);
           }
           TextHotspotBounds.uiComponentPart026State0001.setProgress(booleanArgument2, floatArgument3, 4210752, stringArgument4);
@@ -127,10 +127,10 @@ final class ReturnedShape {
         if (byteArgument1 != 0) {
           return;
         }
-        if (null != MixedSupport062.mouseInputState0001) {
-          objectLocal2 = MixedSupport062.mouseInputState0001;
+        if (null != ClientInputAndArtworkState.mouseInputState0001) {
+          objectLocal2 = ClientInputAndArtworkState.mouseInputState0001;
           synchronized (objectLocal2) {
-            MixedSupport062.mouseInputState0001 = null;
+            ClientInputAndArtworkState.mouseInputState0001 = null;
           }
         }
     }

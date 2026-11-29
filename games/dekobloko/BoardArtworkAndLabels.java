@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport027 {
+final class BoardArtworkAndLabels {
     static String stringState0130;
     static String stringState0131;
     static String stringState0132;
     static RgbSprite rgbSpriteState0014;
 
-    public static void performAction0387(int integerArgument1) {
+    public static void clearBoardArtworkAndLabels(int integerArgument1) {
         stringState0131 = null;
         if (integerArgument1 == -22811) {
           stringState0130 = null;
@@ -15,7 +15,7 @@ final class MixedSupport027 {
           stringState0132 = null;
           return;
         }
-        MixedSupport027.clearCachedLoadingImage(91);
+        BoardArtworkAndLabels.clearCachedLoadingImage(91);
         stringState0130 = null;
         rgbSpriteState0014 = null;
         stringState0132 = null;

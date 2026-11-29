@@ -78,7 +78,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         if (byteArgument1 != 124) {
           stringState0519 = (String) null;
         }
-        stackBooleanLocal1 = (MixedSupport052.integerState0269 >= 10) && (ContentTransitionDialog.integerState0091 >= 13);
+        stackBooleanLocal1 = (StartupScreenshotAndLobbySupport.integerState0269 >= 10) && (ContentTransitionDialog.integerState0091 >= 13);
         return stackBooleanLocal1;
     }
 
@@ -104,7 +104,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         if (integerArgument1 < 104) {
           return;
         }
-        MixedSupport127.performAction1631(true, booleanArgument2, 54);
+        LobbyOptionAndOverlaySupport.drawAccountOverlayWithBackdrop(true, booleanArgument2, 54);
     }
 
     void drawDialogBackground(int integerArgument1, int integerArgument2, int integerArgument3) {

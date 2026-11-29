@@ -114,7 +114,7 @@ final class PlayerNamePrompt extends SceneWidget {
               0 < this.stringBuilderState0002.length()) {
               discarded$6 = this.stringBuilderState0002.append((char) integerLocal10);
             }
-            if (MixedSupport134.isAsciiLetter((char) integerLocal10, -24380)) {
+            if (ClientTextAndPackedDataSupport.isAsciiLetter((char) integerLocal10, -24380)) {
               discarded$7 = this.stringBuilderState0002.append((char) integerLocal10);
             } else {
               if (UiTextAndColourSupport.isAsciiDigit((char) integerLocal10, (byte) 23)) {
@@ -164,7 +164,7 @@ final class PlayerNamePrompt extends SceneWidget {
               0 < this.stringBuilderState0002.length()) {
               discarded$3 = this.stringBuilderState0002.append((char) integerLocal11);
             }
-            if (MixedSupport134.isAsciiLetter((char) integerLocal11, -24380)) {
+            if (ClientTextAndPackedDataSupport.isAsciiLetter((char) integerLocal11, -24380)) {
               discarded$4 = this.stringBuilderState0002.append((char) integerLocal11);
             } else {
               if (UiTextAndColourSupport.isAsciiDigit((char) integerLocal11, (byte) 23)) {
@@ -226,7 +226,7 @@ final class PlayerNamePrompt extends SceneWidget {
               0 < this.stringBuilderState0002.length()) {
               discarded$0 = this.stringBuilderState0002.append((char) integerLocal11);
             }
-            if (MixedSupport134.isAsciiLetter((char) integerLocal11, -24380)) {
+            if (ClientTextAndPackedDataSupport.isAsciiLetter((char) integerLocal11, -24380)) {
               discarded$1 = this.stringBuilderState0002.append((char) integerLocal11);
             } else {
               if (UiTextAndColourSupport.isAsciiDigit((char) integerLocal11, (byte) 23)) {

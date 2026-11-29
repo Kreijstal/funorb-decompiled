@@ -23,8 +23,8 @@ final class DualNodeDeque {
         if (integerArgument1 != -28199) {
           integerState0015 = -18;
         }
-        if (!(MixedSupport121.integerState0778 <= integerLocal1)) {
-          integerLocal1 = MixedSupport121.integerState0778;
+        if (!(MatchOptionsAndSpecialTileArt.integerState0778 <= integerLocal1)) {
+          integerLocal1 = MatchOptionsAndSpecialTileArt.integerState0778;
         }
         return integerLocal1;
     }
@@ -207,7 +207,7 @@ final class DualNodeDeque {
         if (integerArgument1 != 48) {
           DualNodeDeque.pollKeyboardEventWithIntegerArgument(45);
         }
-        stackBooleanLocal1 = (null != GameTextResources.sceneWidgetPart001State0001) || (GameDomainSupport004.booleanState0087);
+        stackBooleanLocal1 = (null != GameTextResources.sceneWidgetPart001State0001) || (AchievementsAndQuickChatState.booleanState0087);
         return stackBooleanLocal1;
     }
 

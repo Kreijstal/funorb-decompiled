@@ -159,7 +159,7 @@ final class Js5ArchiveManager {
         if (integerArgument1 > -25) {
           Js5ArchiveManager.clearStaticReferences((byte) 18);
         }
-        return null != MultiplayerRankingTable.fullscreenCanvasState0001 ? (java.awt.Canvas) ((Object) MultiplayerRankingTable.fullscreenCanvasState0001) : GameDomainSupport004.canvasState0001;
+        return null != MultiplayerRankingTable.fullscreenCanvasState0001 ? (java.awt.Canvas) ((Object) MultiplayerRankingTable.fullscreenCanvasState0001) : AchievementsAndQuickChatState.canvasState0001;
     }
 
     Js5ArchiveManager(ArchiveNetworkClient networkSupport003Argument1, CacheWorkQueue cacheWorkQueueArgument2) {

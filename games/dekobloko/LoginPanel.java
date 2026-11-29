@@ -65,7 +65,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
             this.interactiveComponentState0003 = new InteractiveComponent(QuickChatMenu.stringState0255, (WidgetEventListener) null);
             this.uiComponentPart028State0001.booleanState0035 = false;
           } else {
-            this.interactiveComponentState0005 = new InteractiveComponent(GameDomainSupport004.stringState0285, (WidgetEventListener) null);
+            this.interactiveComponentState0005 = new InteractiveComponent(AchievementsAndQuickChatState.stringState0285, (WidgetEventListener) null);
             stackInteractiveComponentLocal6 = null;
             stackInteractiveComponentLocal7 = null;
             if (!this.booleanState0068) {
@@ -104,7 +104,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
               this.interactiveComponentState0003.callbackContract004State0006 = (WidgetRenderer) ((Object) new LinkWidgetPainter());
             }
           } else {
-            this.interactiveComponentState0003.stringState0080 = MixedSupport049.stringState0205;
+            this.interactiveComponentState0003.stringState0080 = InterfaceGeometryAndChatSupport.stringState0205;
           }
           this.integerState0104 = 15;
           bitmapFontLocal19 = MenuBackgroundState.bitmapFontState0015;
@@ -118,7 +118,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
               stringLocal20 = PlayerMenuAndTooltipSupport.stringState0514;
             }
           } else {
-            stringLocal20 = MixedSupport134.stringState0575;
+            stringLocal20 = ClientTextAndPackedDataSupport.stringState0575;
           }
           cachedUiComponentPart006Local1 = new LabeledWidgetContainer(10, this.integerState0104, this.integerState0107 - 20, 25, this.uiComponentPart028State0001, false, 80, 3, bitmapFontLocal19, 16777215, stringLocal20);
           uiComponentPart006Local22 = cachedUiComponentPart006Local1;
@@ -413,7 +413,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
               ArchiveProvider.integerState0555 = 2;
             }
             if (SoundAndChatReportSupport.sceneWidgetPart010State0001.sceneWidgetState0107.integerState0891 != 0) {
-              PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001 = new PlayerNamePrompt(SoundAndChatReportSupport.sceneWidgetPart010State0001.sceneWidgetState0107.integerState0892, SoundAndChatReportSupport.sceneWidgetPart010State0001.sceneWidgetState0107.integerState0886, SoundAndChatReportSupport.sceneWidgetPart010State0001.sceneWidgetState0107.integerState0896, SoundAndChatReportSupport.sceneWidgetPart010State0001.sceneWidgetState0107.integerState0915, MixedSupport013.stringState0063, RootInterfaceState.sceneWidgetState0002, StrongObjectCacheEntry.sceneWidgetState0125, StrongObjectCacheEntry.sceneWidgetState0125);
+              PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001 = new PlayerNamePrompt(SoundAndChatReportSupport.sceneWidgetPart010State0001.sceneWidgetState0107.integerState0892, SoundAndChatReportSupport.sceneWidgetPart010State0001.sceneWidgetState0107.integerState0886, SoundAndChatReportSupport.sceneWidgetPart010State0001.sceneWidgetState0107.integerState0896, SoundAndChatReportSupport.sceneWidgetPart010State0001.sceneWidgetState0107.integerState0915, LobbyActionsAndArtworkSupport.stringState0063, RootInterfaceState.sceneWidgetState0002, StrongObjectCacheEntry.sceneWidgetState0125, StrongObjectCacheEntry.sceneWidgetState0125);
               ArchiveProvider.integerState0555 = 3;
             }
           }

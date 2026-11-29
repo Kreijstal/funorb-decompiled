@@ -15,13 +15,13 @@ final class BirthDateTextFields extends BirthDateInput {
     final static void setPrivateChatRecipient(int integerArgument1, long longArgument2, String stringArgument3) {
         CharSequence charSequenceLocal1 = null;
         try {
-          MixedSupport029.stringState0149 = stringArgument3;
+          ChatAndAccountState.stringState0149 = stringArgument3;
           TextHotspotBounds.integerState0585 = 2;
           charSequenceLocal1 = (CharSequence) ((Object) stringArgument3);
           TextLayout.stringState0081 = ComponentContainer.normalizeAccountName(charSequenceLocal1, (byte) 2);
           int integerLocal2 = -54 / ((-27 - integerArgument1) / 54);
           LoginCredentialPayload.longState0017 = longArgument2;
-          MixedSupport134.performAction1685(0);
+          ClientTextAndPackedDataSupport.performAction1685(0);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "pn.M(" + integerArgument1 + ',' + longArgument2 + ',' + (stringArgument3 != null ? "{...}" : "null") + ')');
         }
@@ -377,7 +377,7 @@ final class BirthDateTextFields extends BirthDateInput {
           }
           HighscoreTableRequests.booleanState0005 = booleanArgument3;
           ProgressMessageDialog.booleanState0059 = false;
-          integerArrayLocal1 = MixedSupport063.integerArrayState0111;
+          integerArrayLocal1 = LobbyConnectionAndDisplaySupport.integerArrayState0111;
           integerArrayLocal2 = integerArrayLocal1;
           integerArrayLocal3 = integerArrayLocal2;
           int[] integerArrayLocal6 = integerArrayLocal3;

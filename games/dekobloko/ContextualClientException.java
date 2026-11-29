@@ -202,7 +202,7 @@ final class ContextualClientException extends RuntimeException {
           MouseWheelInput.sceneWidgetState0050.addChild(AccountCreationResultPanel.sceneWidgetState0150, -16834);
           sceneWidgetState0057 = new SceneWidget(0L, StartupFrameRenderer.sceneWidgetState0067);
           MouseWheelInput.sceneWidgetState0050.addChild(sceneWidgetState0057, -16834);
-          LobbyRoomRow.sceneWidgetState0139 = new SceneWidget(0L, ClientNoticeAndMenuFrameState.sceneWidgetState0032, MixedSupport100.stringState0420);
+          LobbyRoomRow.sceneWidgetState0139 = new SceneWidget(0L, ClientNoticeAndMenuFrameState.sceneWidgetState0032, LoginResponseAndMatchAssets.stringState0420);
           DelayedInboundPacket.sceneWidgetState0004 = new SceneWidget(0L, ClientNoticeAndMenuFrameState.sceneWidgetState0032);
           AccountRegistrationPanel.sceneWidgetState0116.addChild(LocalIdentityAndFriendsPanel.sceneWidgetState0068, -16834);
           if (integerArgument4 >= -32) {

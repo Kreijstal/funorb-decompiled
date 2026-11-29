@@ -358,7 +358,7 @@ final class ProgressDialog extends ResizableModalDialog {
     }
 
     final static void performAction1393(int integerArgument1) {
-        if (GameDomainSupport004.booleanState0087) {
+        if (AchievementsAndQuickChatState.booleanState0087) {
           PlayerContextMenu.performAction1230(false);
         }
         if (integerArgument1 != 13) {

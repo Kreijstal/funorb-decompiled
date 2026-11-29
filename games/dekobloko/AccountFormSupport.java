@@ -118,20 +118,20 @@ final class AccountFormSupport {
     }
 
     final static void performAction0574(byte byteArgument1) {
-        if (!MixedSupport134.booleanState0194) {
+        if (!ClientTextAndPackedDataSupport.booleanState0194) {
           throw new IllegalStateException();
         }
         if (byteArgument1 == -126) {
           RichTextWidget.booleanState0152 = true;
           GameplayControls.performAction1753(false, 841566312);
-          MixedSupport052.integerState0269 = 0;
+          StartupScreenshotAndLobbySupport.integerState0269 = 0;
           return;
         }
         String[] stringArrayLocal1 = (String[]) null;
         AccountFormSupport.publishAccountNameSuggestions((String[]) null, true);
         RichTextWidget.booleanState0152 = true;
         GameplayControls.performAction1753(false, 841566312);
-        MixedSupport052.integerState0269 = 0;
+        StartupScreenshotAndLobbySupport.integerState0269 = 0;
     }
 
     public static void performAction0575(int integerArgument1) {

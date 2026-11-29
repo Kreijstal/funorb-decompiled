@@ -277,7 +277,7 @@ class UiComponent extends HashNode {
         }
         try {
           TileSpriteRenderer.nodeDequeState0004.addFirst(networkSupport005Argument2, 2777);
-          MixedSupport070.performAction0912(integerArgument1, -15016, networkSupport005Argument2);
+          DiscardPromptAndLobbyOptions.writePendingRequestPacket(integerArgument1, -15016, networkSupport005Argument2);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ce.GC(" + integerArgument1 + ',' + (networkSupport005Argument2 != null ? "{...}" : "null") + ',' + integerArgument3 + ')');
         }
@@ -300,7 +300,7 @@ class UiComponent extends HashNode {
         ModalDialog.platformServiceState0001 = platformServiceArgument7;
         ChatHistorySupport.integerState0265 = integerArgument1;
         MenuBackgroundState.integerState0278 = integerArgument9;
-        MixedSupport098.stringState0416 = stringArgument6;
+        LobbyPacketAndAccountSupport.stringState0416 = stringArgument6;
         DisplayNameSelectionPanel.integerState0122 = integerArgument4;
         if (integerArgument8 != 0) {
           return;

@@ -33,7 +33,7 @@ final class DelayedInboundPacket extends HashNode {
         java.awt.Graphics graphicsLocal13 = null;
         try {
           try {
-            graphicsLocal12 = GameDomainSupport004.canvasState0001.getGraphics();
+            graphicsLocal12 = AchievementsAndQuickChatState.canvasState0001.getGraphics();
             if (SoftwareFramebuffer.fontState0001 == null) {
               SoftwareFramebuffer.fontState0001 = new java.awt.Font("Helvetica", 1, 13);
             }
@@ -46,7 +46,7 @@ final class DelayedInboundPacket extends HashNode {
             }
             try {
               if (null == AnimatedMenuBackground.imageState0002) {
-                AnimatedMenuBackground.imageState0002 = GameDomainSupport004.canvasState0001.createImage(304, 34);
+                AnimatedMenuBackground.imageState0002 = AchievementsAndQuickChatState.canvasState0001.createImage(304, 34);
               }
               graphicsLocal13 = AnimatedMenuBackground.imageState0002.getGraphics();
               graphicsLocal13.setColor(colorArgument5);
@@ -82,7 +82,7 @@ final class DelayedInboundPacket extends HashNode {
           } catch (java.lang.Exception caughtParameterLocal15) {
             caughtExceptionLocal6 = caughtParameterLocal15;
             exceptionLocal7 = (Exception) (Object) caughtExceptionLocal6;
-            GameDomainSupport004.canvasState0001.repaint();
+            AchievementsAndQuickChatState.canvasState0001.repaint();
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal16) {
@@ -210,7 +210,7 @@ final class DelayedInboundPacket extends HashNode {
         ClientNoticeAndMenuFrameState.booleanState0046 = booleanArgument1 ? true : false;
         BirthDateInput.stringArrayState0051 = null;
         LobbyContactRow.stringArrayState0057 = null;
-        MixedSupport121.stringArrayState0047 = null;
+        MatchOptionsAndSpecialTileArt.stringArrayState0047 = null;
     }
 
     DelayedInboundPacket(long longArgument1, int integerArgument2, byte[] byteArrayArgument3) {

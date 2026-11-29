@@ -81,10 +81,10 @@ final class RichTextLayout extends TextLayout {
         if (byteArgument1 >= -23) {
           return false;
         }
-        if (MixedSupport052.integerState0269 < 10) {
+        if (StartupScreenshotAndLobbySupport.integerState0269 < 10) {
           return false;
         }
-        if (!MixedSupport134.booleanState0194) {
+        if (!ClientTextAndPackedDataSupport.booleanState0194) {
           return !NodeHashTable.computeBoolean1506(-12851) ? true : false;
         }
         return false;

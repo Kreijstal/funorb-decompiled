@@ -54,7 +54,7 @@ final class QuickChatParameterKind {
             return;
           }
           if (0 != PopupAndWidgetState.sceneWidgetState0092.integerState0891) {
-            if (MixedSupport127.booleanState0191) {
+            if (LobbyOptionAndOverlaySupport.booleanState0191) {
               DelayedInboundPacket.performAction0138(-20861, integerArgument2);
             } else {
               if (0 < Framebuffer.integerState0192) {
@@ -91,7 +91,7 @@ final class QuickChatParameterKind {
             return;
           }
           if (0 != PopupAndWidgetState.sceneWidgetState0092.integerState0891) {
-            if (MixedSupport127.booleanState0191) {
+            if (LobbyOptionAndOverlaySupport.booleanState0191) {
               DelayedInboundPacket.performAction0138(-20861, integerArgument2);
             } else {
               if (0 < Framebuffer.integerState0192) {

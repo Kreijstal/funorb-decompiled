@@ -318,7 +318,7 @@ class SceneWidget extends SceneWidgetNode {
             stackObjectLocal4 = null;
             return (BinaryBitmapFont) (stackObjectLocal4);
           }
-          renderingSupport009Local1 = new BinaryBitmapFont(byteArrayArgument1, HighscorePlayerNameEntry.integerArrayState0206, MenuEffectsAndRankingRequests.integerArrayState0047, ClientNoticeAndTextTables.integerArrayState0208, MixedSupport052.integerArrayState0054, TabbedPane.byteArrayArrayState0008);
+          renderingSupport009Local1 = new BinaryBitmapFont(byteArrayArgument1, HighscorePlayerNameEntry.integerArrayState0206, MenuEffectsAndRankingRequests.integerArrayState0047, ClientNoticeAndTextTables.integerArrayState0208, StartupScreenshotAndLobbySupport.integerArrayState0054, TabbedPane.byteArrayArrayState0008);
           AppletSessionCookie.clearSpriteDecodeBuffers(127);
           if (byteArgument2 != -5) {
             byteArrayLocal3 = (byte[]) null;

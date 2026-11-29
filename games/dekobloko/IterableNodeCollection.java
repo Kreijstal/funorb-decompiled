@@ -151,7 +151,7 @@ final class IterableNodeCollection implements Iterable {
             IterableNodeCollection.performAction1658((IndexedSprite[]) null, (byte) 12);
           }
           TileSpriteAssets.integerState0219 = ArchiveIndex.integerState0021 + integerLocal7;
-          LobbyOptionsArtwork.integerState0721 = -(QuickChatCategory.integerState0018 >> 1) + MixedSupport070.integerState0402;
+          LobbyOptionsArtwork.integerState0721 = -(QuickChatCategory.integerState0018 >> 1) + DiscardPromptAndLobbyOptions.integerState0402;
           integerLocal9 = LobbyOptionsArtwork.integerState0721;
           for (integerLocal1 = 0; integerLocal1 < AlphaWidgetContainer.stringArrayState0012.length; integerLocal1++) {
             integerLocal10 = DisplayNameAndMeshSupport.integerArrayState0211[integerLocal1];

@@ -46,7 +46,7 @@ final class QuickChatCategoryArchive {
         try {
           RootInterfaceState.uiComponentPart016State0001.closeAllDialogs(true);
           if (TextHotspotBounds.uiComponentPart026State0001 == null) {
-            TextHotspotBounds.uiComponentPart026State0001 = new ProgressDialog(RootInterfaceState.uiComponentPart016State0001, MixedSupport029.stringState0148);
+            TextHotspotBounds.uiComponentPart026State0001 = new ProgressDialog(RootInterfaceState.uiComponentPart016State0001, ChatAndAccountState.stringState0148);
           }
           if (integerArgument1 != -1199770620) {
             stringState0157 = (String) null;
@@ -292,7 +292,7 @@ final class QuickChatCategoryArchive {
         String stackStringLocal7 = null;
         RuntimeException caughtExceptionLocal8 = null;
         try {
-          rgbSpriteLocal2 = new RgbSprite(resourceArchiveArgument2.getFileByName(0, "", "final_frame.jpg"), (java.awt.Component) ((Object) GameDomainSupport004.canvasState0001));
+          rgbSpriteLocal2 = new RgbSprite(resourceArchiveArgument2.getFileByName(0, "", "final_frame.jpg"), (java.awt.Component) ((Object) AchievementsAndQuickChatState.canvasState0001));
           integerLocal3 = rgbSpriteLocal2.integerState0258;
           integerLocal4 = rgbSpriteLocal2.integerState0255;
           IterableNodeCollection.performAction1656(-9074);

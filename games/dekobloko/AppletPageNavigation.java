@@ -73,7 +73,7 @@ final class AppletPageNavigation {
         if (integerArgument1 != -1045) {
           return;
         }
-        MixedSupport134.performAction1685(0);
+        ClientTextAndPackedDataSupport.performAction1685(0);
     }
 
     static {

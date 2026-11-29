@@ -11,7 +11,7 @@ final class ChatInputAndFrameSupport {
         if (RasterStateSnapshot.booleanState0221) {
           return StatefulWidgetPainter.uiComponentPart019State0001.processKeyInput(KeyboardEventState.integerState0931, ArchiveRequestManager.characterState0002, (byte) 126);
         }
-        if (GameDomainSupport004.booleanState0087) {
+        if (AchievementsAndQuickChatState.booleanState0087) {
           return ConfirmedEmailAvailabilityValidator.computeBoolean1614(integerArgument1, 102, integerArgument4);
         }
         if (DisplayMode.computeBoolean0339(integerArgument4, integerArgument1, 6774)) {

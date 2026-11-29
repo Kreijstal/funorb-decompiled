@@ -430,7 +430,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
               boolean frameRemainderLocal37 = true;
               if (stackIntegerLocal2 == stackIntegerLocal3) {
                 if (EmailFormatValidator.booleanState0077) {
-                  stackStringLocal1 = MixedSupport127.stringState0554;
+                  stackStringLocal1 = LobbyOptionAndOverlaySupport.stringState0554;
                 } else {
                   stackStringLocal1 = QuickChatParameterKind.stringState0457;
                 }

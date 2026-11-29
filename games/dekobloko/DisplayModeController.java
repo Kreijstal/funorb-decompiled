@@ -39,10 +39,10 @@ final class DisplayModeController {
           integerLocal1 += 2;
         }
         if (!booleanArgument2) {
-          return MixedSupport062.stringArrayState0014[integerLocal1];
+          return ClientInputAndArtworkState.stringArrayState0014[integerLocal1];
         }
         integerLocal1++;
-        return MixedSupport062.stringArrayState0014[integerLocal1];
+        return ClientInputAndArtworkState.stringArrayState0014[integerLocal1];
     }
 
     final static void writeEncryptedPayload(int integerArgument1, byte byteArgument2, int integerArgument3, java.math.BigInteger bigIntegerArgument4, java.math.BigInteger bigIntegerArgument5, PacketBuffer packetBufferArgument6, byte[] byteArrayArgument7) {

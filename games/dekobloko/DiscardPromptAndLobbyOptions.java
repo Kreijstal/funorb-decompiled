@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport070 implements WidgetRenderer {
+final class DiscardPromptAndLobbyOptions implements WidgetRenderer {
     private int integerState0392;
     private int integerState0393;
     private int integerState0394;
@@ -22,7 +22,7 @@ final class MixedSupport070 implements WidgetRenderer {
     static String stringState0315;
     static byte[] byteArrayState0011;
 
-    final static String computeString0913(boolean booleanArgument1, boolean booleanArgument2, boolean booleanArgument3, boolean booleanArgument4) {
+    final static String getDiscardConfirmationText(boolean booleanArgument1, boolean booleanArgument2, boolean booleanArgument3, boolean booleanArgument4) {
         int integerLocal1 = 0;
         int integerLocal2;
         if (booleanArgument4) {
@@ -52,7 +52,7 @@ final class MixedSupport070 implements WidgetRenderer {
         return BufferedSocket.stringArrayState0036[integerLocal2];
     }
 
-    final static void performAction0912(int integerArgument1, int integerArgument2, AchievementSubmission networkSupport005Argument3) {
+    final static void writePendingRequestPacket(int integerArgument1, int integerArgument2, AchievementSubmission networkSupport005Argument3) {
         CipherPacketBuffer cipherPacketBufferLocal1 = SocketFactory.cipherPacketBufferState0002;
         cipherPacketBufferLocal1.writeCipheredByte(integerArgument1, -4);
         cipherPacketBufferLocal1.position = cipherPacketBufferLocal1.position + 1;
@@ -104,7 +104,7 @@ final class MixedSupport070 implements WidgetRenderer {
         CheckboxWidget uiComponentPart009Local11 = null;
         try {
           if (byteArgument4 > -60) {
-            MixedSupport070.clearStaticReferences((byte) -80);
+            DiscardPromptAndLobbyOptions.clearStaticReferences((byte) -80);
           }
           if (!(uiComponentArgument5 instanceof CheckboxWidget)) {
             stackUiComponentLocal1 = null;
@@ -148,7 +148,7 @@ final class MixedSupport070 implements WidgetRenderer {
         }
     }
 
-    MixedSupport070(BitmapFont bitmapFontArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8, int integerArgument9, int integerArgument10) {
+    DiscardPromptAndLobbyOptions(BitmapFont bitmapFontArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8, int integerArgument9, int integerArgument10) {
         this.integerState0403 = 1;
         this.integerState0398 = 1;
         try {

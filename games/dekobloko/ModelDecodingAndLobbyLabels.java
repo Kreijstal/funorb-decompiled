@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport133 {
+final class ModelDecodingAndLobbyLabels {
     static String stringState0572;
     static String stringState0573;
     static String stringState0574;
@@ -220,37 +220,37 @@ final class MixedSupport133 {
           integerLocal9 = MouseInput.readPackedBooleanBit(cipherPacketBufferArgument2, (byte) -127) ? 1 : 0;
           if (integerArgument1 != -128) {
             cipherPacketBufferLocal14 = (CipherPacketBuffer) null;
-            MixedSupport133.decodePackedLogoMesh(36, (CipherPacketBuffer) null);
+            ModelDecodingAndLobbyLabels.decodePackedLogoMesh(36, (CipherPacketBuffer) null);
           }
           integerLocal10 = MouseInput.readPackedBooleanBit(cipherPacketBufferArgument2, (byte) -112) ? 1 : 0;
           mixedSupport138Local11 = new VertexMesh();
           mixedSupport138Local11.shortState0003 = (short)cipherPacketBufferArgument2.readBits(16, (byte) 103);
-          mixedSupport138Local11.shortArrayState0001 = MixedSupport134.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0001, 16);
-          mixedSupport138Local11.shortArrayState0004 = MixedSupport134.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0004, 16);
-          mixedSupport138Local11.shortArrayState0009 = MixedSupport134.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0009, 16);
+          mixedSupport138Local11.shortArrayState0001 = ClientTextAndPackedDataSupport.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0001, 16);
+          mixedSupport138Local11.shortArrayState0004 = ClientTextAndPackedDataSupport.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0004, 16);
+          mixedSupport138Local11.shortArrayState0009 = ClientTextAndPackedDataSupport.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0009, 16);
           mixedSupport138Local11.shortState0001 = (short)cipherPacketBufferArgument2.readBits(16, (byte) 55);
-          mixedSupport138Local11.shortArrayState0002 = MixedSupport134.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0002, 16);
-          mixedSupport138Local11.shortArrayState0015 = MixedSupport134.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0015, 16);
-          mixedSupport138Local11.shortArrayState0008 = MixedSupport134.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0008, 16);
+          mixedSupport138Local11.shortArrayState0002 = ClientTextAndPackedDataSupport.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0002, 16);
+          mixedSupport138Local11.shortArrayState0015 = ClientTextAndPackedDataSupport.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0015, 16);
+          mixedSupport138Local11.shortArrayState0008 = ClientTextAndPackedDataSupport.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0008, 16);
           if (integerLocal9 != 0) {
             mixedSupport138Local11.shortState0002 = (short)cipherPacketBufferArgument2.readBits(16, (byte) 90);
-            mixedSupport138Local11.shortArrayState0013 = MixedSupport134.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0013, 16);
-            mixedSupport138Local11.shortArrayState0011 = MixedSupport134.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0011, 16);
-            mixedSupport138Local11.shortArrayState0007 = MixedSupport134.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0007, 16);
-            mixedSupport138Local11.shortArrayState0005 = MixedSupport134.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0005, 16);
-            mixedSupport138Local11.shortArrayState0014 = MixedSupport134.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0014, 16);
-            mixedSupport138Local11.shortArrayState0006 = MixedSupport134.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0006, 16);
+            mixedSupport138Local11.shortArrayState0013 = ClientTextAndPackedDataSupport.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0013, 16);
+            mixedSupport138Local11.shortArrayState0011 = ClientTextAndPackedDataSupport.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0011, 16);
+            mixedSupport138Local11.shortArrayState0007 = ClientTextAndPackedDataSupport.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0007, 16);
+            mixedSupport138Local11.shortArrayState0005 = ClientTextAndPackedDataSupport.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0005, 16);
+            mixedSupport138Local11.shortArrayState0014 = ClientTextAndPackedDataSupport.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0014, 16);
+            mixedSupport138Local11.shortArrayState0006 = ClientTextAndPackedDataSupport.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0006, 16);
           }
           if (integerLocal10 != 0) {
             cipherPacketBufferArgument2.readBits(16, (byte) 125);
-            mixedSupport138Local11.shortArrayState0018 = MixedSupport134.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0018, 16);
-            mixedSupport138Local11.shortArrayState0010 = MixedSupport134.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0010, 16);
-            mixedSupport138Local11.shortArrayState0017 = MixedSupport134.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0017, 16);
-            mixedSupport138Local11.shortArrayState0003 = MixedSupport134.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0003, 16);
-            mixedSupport138Local11.shortArrayState0016 = MixedSupport134.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0016, 16);
+            mixedSupport138Local11.shortArrayState0018 = ClientTextAndPackedDataSupport.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0018, 16);
+            mixedSupport138Local11.shortArrayState0010 = ClientTextAndPackedDataSupport.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0010, 16);
+            mixedSupport138Local11.shortArrayState0017 = ClientTextAndPackedDataSupport.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0017, 16);
+            mixedSupport138Local11.shortArrayState0003 = ClientTextAndPackedDataSupport.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0003, 16);
+            mixedSupport138Local11.shortArrayState0016 = ClientTextAndPackedDataSupport.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0016, 16);
           }
           if (MouseInput.readPackedBooleanBit(cipherPacketBufferArgument2, (byte) -123)) {
-            mixedSupport138Local11.shortArrayState0012 = MixedSupport134.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0012, 16);
+            mixedSupport138Local11.shortArrayState0012 = ClientTextAndPackedDataSupport.readPackedShortArray(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0012, 16);
           }
           if (MouseInput.readPackedBooleanBit(cipherPacketBufferArgument2, (byte) -115)) {
             mixedSupport138Local11.byteArrayState0033 = LoginPanel.readPackedByteArray((byte) 5, mixedSupport138Local11.byteArrayState0033, 16, cipherPacketBufferArgument2);

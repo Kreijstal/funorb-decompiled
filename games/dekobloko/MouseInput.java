@@ -14,7 +14,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
 
     public final synchronized void mouseEntered(java.awt.event.MouseEvent mouseEventArgument1) {
         try {
-          if (null != MixedSupport062.mouseInputState0001) {
+          if (null != ClientInputAndArtworkState.mouseInputState0001) {
             PlayerContextMenu.integerState0579 = 0;
             Sprite.integerState0424 = mouseEventArgument1.getX();
             PasswordValidator.integerState0775 = mouseEventArgument1.getY();
@@ -83,7 +83,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         String stackStringLocal5 = null;
         RuntimeException caughtExceptionLocal6 = null;
         try {
-          if (null != MixedSupport062.mouseInputState0001) {
+          if (null != ClientInputAndArtworkState.mouseInputState0001) {
             PlayerContextMenu.integerState0579 = 0;
             AccountFieldStatusIndicator.integerState0572 = 0;
             TranslatedUiText.booleanState0115 = true;
@@ -121,7 +121,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         String stackStringLocal4 = null;
         RuntimeException caughtExceptionLocal5 = null;
         try {
-          if (MixedSupport062.mouseInputState0001 == null) {
+          if (ClientInputAndArtworkState.mouseInputState0001 == null) {
             return;
           }
           PlayerContextMenu.integerState0579 = 0;
@@ -207,7 +207,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           integerLocal25 = stackIntegerLocal15;
           packetBufferArgument2.readBytes(sceneWidgetPart013Argument3.byteArrayState0032, 0, (byte) 126, sceneWidgetPart013Argument3.byteArrayState0032.length);
           sceneWidgetPart013Argument3.integerState0838 = packetBufferArgument2.readUnsignedShort(3);
-          sceneWidgetPart013Argument3.longState0052 = MixedSupport062.correctedCurrentTimeMillis(4) - (long)packetBufferArgument2.readInt(7553);
+          sceneWidgetPart013Argument3.longState0052 = ClientInputAndArtworkState.correctedCurrentTimeMillis(4) - (long)packetBufferArgument2.readInt(7553);
           if (integerLocal24 == 0) {
             sceneWidgetPart013Argument3.integerState0841 = -1;
           } else {
@@ -282,7 +282,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         String stackStringLocal4 = null;
         RuntimeException caughtExceptionLocal5 = null;
         try {
-          if (MixedSupport062.mouseInputState0001 == null) {
+          if (ClientInputAndArtworkState.mouseInputState0001 == null) {
             return;
           }
           AccountFieldStatusIndicator.integerState0572 = 0;
@@ -309,11 +309,11 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         String stackStringLocal5 = null;
         RuntimeException caughtExceptionLocal6 = null;
         try {
-          if (MixedSupport062.mouseInputState0001 != null) {
+          if (ClientInputAndArtworkState.mouseInputState0001 != null) {
             PlayerContextMenu.integerState0579 = 0;
             SoundAndChatReportSupport.integerState0253 = mouseEventArgument1.getX();
             AlternateUsernameLoginCredentials.integerState0597 = mouseEventArgument1.getY();
-            MixedSupport062.correctedCurrentTimeMillis(4);
+            ClientInputAndArtworkState.correctedCurrentTimeMillis(4);
             if (javax.swing.SwingUtilities.isRightMouseButton(mouseEventArgument1)) {
               SecondaryNodeHashTable.integerState0544 = 2;
               AccountFieldStatusIndicator.integerState0572 = 2;
@@ -356,7 +356,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         String stackStringLocal4 = null;
         RuntimeException caughtExceptionLocal5 = null;
         try {
-          if (MixedSupport062.mouseInputState0001 == null) {
+          if (ClientInputAndArtworkState.mouseInputState0001 == null) {
             return;
           }
           PlayerContextMenu.integerState0579 = 0;
@@ -409,7 +409,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
 
     public final synchronized void mouseExited(java.awt.event.MouseEvent mouseEventArgument1) {
         try {
-          if (MixedSupport062.mouseInputState0001 != null) {
+          if (ClientInputAndArtworkState.mouseInputState0001 != null) {
             PlayerContextMenu.integerState0579 = 0;
             Sprite.integerState0424 = -1;
             PasswordValidator.integerState0775 = -1;

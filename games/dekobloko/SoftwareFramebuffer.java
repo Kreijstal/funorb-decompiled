@@ -185,7 +185,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
         RgbSprite rgbSpriteLocal2 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "price", "benefits", 8192);
         RgbSprite rgbSpriteLocal3 = DropTargetWidgetContainer.loadNamedRgbSprite(EmailFormatValidator.resourceArchiveState0008, "logo", "benefits", 8192);
         RgbSprite[] rgbSpriteArrayLocal4 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "benefits", "screenshots");
-        MixedSupport062.performAction0735(200, rgbSpriteLocal1, StandardContentDialog.stringState0425);
+        ClientInputAndArtworkState.setMembershipBannerArtwork(200, rgbSpriteLocal1, StandardContentDialog.stringState0425);
         DropTargetWidgetContainer.performAction0703(103, 92, 2, -2400, 35, 13, 8192, rgbSpriteLocal2, 15);
         FullscreenStatusDialog.performAction0697((byte) -108, rgbSpriteArrayLocal4);
         AccountCreationResultPanel.setMembershipBenefitsLogo(rgbSpriteLocal3, 369179521);
@@ -228,7 +228,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
                 InterfaceSpriteThemeBuilder.booleanArrayState0002[integerLocal2] = true;
               }
             }
-            RichTextLayout.integerState0160 = GameDomainSupport004.integerState0349;
+            RichTextLayout.integerState0160 = AchievementsAndQuickChatState.integerState0349;
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal7) {

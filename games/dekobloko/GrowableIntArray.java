@@ -21,12 +21,12 @@ final class GrowableIntArray {
           int stackIntegerLocal5 = 0;
           Throwable caughtExceptionLocal6 = null;
           if (LocalIdentityAndFriendsPanel.asyncTaskState0004 == null) {
-            LocalIdentityAndFriendsPanel.asyncTaskState0004 = GzipDecompressor.platformServiceState0002.requestSocketConnection(114, LobbyGameAndFriendState.stringState0340, MixedSupport052.integerState0270);
+            LocalIdentityAndFriendsPanel.asyncTaskState0004 = GzipDecompressor.platformServiceState0002.requestSocketConnection(114, LobbyGameAndFriendState.stringState0340, StartupScreenshotAndLobbySupport.integerState0270);
           }
           if (LocalIdentityAndFriendsPanel.asyncTaskState0004.integerState0510 == 0) {
             return false;
           }
-          cachedLongLocal1 = MixedSupport062.correctedCurrentTimeMillis(4);
+          cachedLongLocal1 = ClientInputAndArtworkState.correctedCurrentTimeMillis(4);
           ArchiveRequestManager.longState0011 = cachedLongLocal1;
           AppletResizeAndConnectionState.longState0040 = cachedLongLocal1;
           if (LocalIdentityAndFriendsPanel.asyncTaskState0004.integerState0510 != 1) {
@@ -42,7 +42,7 @@ final class GrowableIntArray {
               LobbyAssetsAndLogoEffects.integerState0051 = stackIntegerLocal5;
               ComponentContainer.integerState0378 = stackIntegerLocal5;
               cipherPacketBufferLocal3.position = 0;
-              MixedSupport049.writeServerHandshakeHeader(GameTextResources.integerState0356, MixedSupport073.integerState0415, 17, SocketFactory.cipherPacketBufferState0002, BufferedSocket.integerState0662);
+              InterfaceGeometryAndChatSupport.writeServerHandshakeHeader(GameTextResources.integerState0356, MatchSeedAndInterfaceState.integerState0415, 17, SocketFactory.cipherPacketBufferState0002, BufferedSocket.integerState0662);
               AccountCreationResultPanel.flushOutgoingClientPackets(4792, -1);
             } catch (java.io.IOException caughtParameterLocal7) {
               caughtExceptionLocal6 = caughtParameterLocal7;
@@ -115,7 +115,7 @@ final class GrowableIntArray {
           } else {
             if (0 == mixedSupport056Argument2.integerState0290 &&
               EmailFormatValidator.booleanState0077) {
-              stringLocal11 = "[" + MixedSupport127.stringState0554 + "] ";
+              stringLocal11 = "[" + LobbyOptionAndOverlaySupport.stringState0554 + "] ";
             }
             if (mixedSupport056Argument2.integerState0290 == 1) {
               stringLocal11 = "[" + NodeHashTableIterator.substituteIndexedPlaceholders(125, BoundedRandomAccessFile.stringState0232, new String[]{mixedSupport056Argument2.stringState0244}) + "] ";

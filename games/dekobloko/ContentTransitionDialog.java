@@ -279,7 +279,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         integerLocal5 = integerArgument1;
         boolean naturalLoopExitLocal16 = false;
         while (!(naturalLoopExitLocal16 = (!(integerLocal5 < GameMenuOption.integerState0177)))) {
-          integerLocal6 = MixedSupport052.integerArrayState0054[integerLocal5] * ClientNoticeAndTextTables.integerArrayState0208[integerLocal5];
+          integerLocal6 = StartupScreenshotAndLobbySupport.integerArrayState0054[integerLocal5] * ClientNoticeAndTextTables.integerArrayState0208[integerLocal5];
           byteArrayLocal14 = TabbedPane.byteArrayArrayState0008[integerLocal5];
           stackOut_2_0 = AccountTextUtilities.booleanArrayState0004[integerLocal5];
           stackIntegerLocal2 = stackOut_2_0 ? 1 : 0;
@@ -293,7 +293,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
                 integerArrayLocal11[integerLocal7] = GrowableIntArray.integerArrayState0152[PlayerBoardUpdateQueue.bitwiseAnd(255, (int) byteArrayLocal14[integerLocal7])];
                 integerLocal7++;
               }
-              rgbSpriteArrayLocal4[integerLocal5] = new RgbSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal5], MenuEffectsAndRankingRequests.integerArrayState0047[integerLocal5], ClientNoticeAndTextTables.integerArrayState0208[integerLocal5], MixedSupport052.integerArrayState0054[integerLocal5], integerArrayLocal11);
+              rgbSpriteArrayLocal4[integerLocal5] = new RgbSprite(ChatAndAccountState.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal5], MenuEffectsAndRankingRequests.integerArrayState0047[integerLocal5], ClientNoticeAndTextTables.integerArrayState0208[integerLocal5], StartupScreenshotAndLobbySupport.integerArrayState0054[integerLocal5], integerArrayLocal11);
               frameRemainderLocal17 = false;
             }
             else {
@@ -306,7 +306,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
                 integerArrayLocal8[integerLocal9] = LabeledWidgetContainer.bitwiseOr(PlayerBoardUpdateQueue.bitwiseAnd((int) byteArrayLocal15[integerLocal9], 255) << 24, GrowableIntArray.integerArrayState0152[PlayerBoardUpdateQueue.bitwiseAnd((int) byteArrayLocal14[integerLocal9], 255)]);
                 integerLocal9++;
               }
-              rgbSpriteArrayLocal4[integerLocal5] = (RgbSprite) ((Object) new ArgbSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal5], MenuEffectsAndRankingRequests.integerArrayState0047[integerLocal5], ClientNoticeAndTextTables.integerArrayState0208[integerLocal5], MixedSupport052.integerArrayState0054[integerLocal5], integerArrayLocal13));
+              rgbSpriteArrayLocal4[integerLocal5] = (RgbSprite) ((Object) new ArgbSprite(ChatAndAccountState.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[integerLocal5], MenuEffectsAndRankingRequests.integerArrayState0047[integerLocal5], ClientNoticeAndTextTables.integerArrayState0208[integerLocal5], StartupScreenshotAndLobbySupport.integerArrayState0054[integerLocal5], integerArrayLocal13));
             }
             integerLocal5++;
             continue;

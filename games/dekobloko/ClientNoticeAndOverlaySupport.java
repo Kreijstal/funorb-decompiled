@@ -31,7 +31,7 @@ final class ClientNoticeAndOverlaySupport {
               integerLocal4 = NodeHashTable.computeInteger1504(false, EditableTextField.stringArrayState0039[integerLocal1], true);
               integerLocal5 = BufferedSocket.integerState0661 - (integerLocal4 >> 1);
               integerLocal2 = integerLocal2 + BufferedSocket.integerState0665;
-              if (MixedSupport049.computeBoolean0586(17, integerArgument3, integerArgument1, integerLocal4 + (GrowableIntArray.integerState0499 << 1), integerLocal2, (AccountFieldStatusIndicator.integerState0575 << 1) + NineSliceSprite.integerState0100, integerLocal5 - GrowableIntArray.integerState0499)) {
+              if (InterfaceGeometryAndChatSupport.containsPointInRectangle(17, integerArgument3, integerArgument1, integerLocal4 + (GrowableIntArray.integerState0499 << 1), integerLocal2, (AccountFieldStatusIndicator.integerState0575 << 1) + NineSliceSprite.integerState0100, integerLocal5 - GrowableIntArray.integerState0499)) {
                 stackIntegerLocal7 = integerLocal3;
                 return stackIntegerLocal7;
               }
@@ -55,7 +55,7 @@ final class ClientNoticeAndOverlaySupport {
     }
 
     final static void drawQuickChatOverlay(byte byteArgument1) {
-        if (GameDomainSupport004.booleanState0087) {
+        if (AchievementsAndQuickChatState.booleanState0087) {
           SoftwareRaster.darkenRectangleHalf(SoftwareRaster.integerState0282, SoftwareRaster.integerState0280, SoftwareRaster.integerState0281 - SoftwareRaster.integerState0282, SoftwareRaster.integerState0283 - SoftwareRaster.integerState0280);
           FrameTimer.sceneWidgetState0055.drawWidgetInFullRaster(1141039778, false);
           if (byteArgument1 != 54) {

@@ -83,7 +83,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
           PlayerNameAvailabilityValidator.replaceCharacter('_', (String) null, (String) null, -55);
           if (!StandardContentDialog.isOfflineMode(-30146)) {
             SocketFactory.cipherPacketBufferState0002.writeCipheredByte(9, -4);
-            MixedSupport083.booleanState0118 = true;
+            LobbyMatchSetupSupport.booleanState0118 = true;
             AlphaWidgetContainer.integerState0188 = CheckboxWidget.integerState0149;
             return;
           }
@@ -92,7 +92,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
         }
         if (!StandardContentDialog.isOfflineMode(-30146)) {
           SocketFactory.cipherPacketBufferState0002.writeCipheredByte(9, -4);
-          MixedSupport083.booleanState0118 = true;
+          LobbyMatchSetupSupport.booleanState0118 = true;
           AlphaWidgetContainer.integerState0188 = CheckboxWidget.integerState0149;
           return;
         }
@@ -133,7 +133,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
             PlayerNameAvailabilityValidator.performAction0825(109, false);
           }
           if (this.booleanState0089) {
-            stackStringLocal7 = MixedSupport029.stringState0147;
+            stackStringLocal7 = ChatAndAccountState.stringState0147;
             return stackStringLocal7;
           }
           stackStringLocal6 = ArchiveProvider.stringState0381;

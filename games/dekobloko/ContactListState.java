@@ -32,7 +32,7 @@ final class ContactListState {
         try {
           RegistrationAgreementPane.integerState0502 = 0;
           GameMenuAndAccountSupport.stringState0159 = null;
-          MixedSupport029.integerState0182 = 0;
+          ChatAndAccountState.integerState0182 = 0;
           RichTextWidget.nodeDequeState0027.clear(111);
           CipherPacketBuffer.nodeDequeState0033.clear(117);
           if (!booleanArgument1) {

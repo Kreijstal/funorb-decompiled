@@ -541,7 +541,7 @@ final class GameAssets {
           }
           byteArrayLocal31 = GameTextResources.readNamedGameText(-116, "resigned");
           if (null != byteArrayLocal31) {
-            MixedSupport134.stringState0578 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal31, 2);
+            ClientTextAndPackedDataSupport.stringState0578 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal31, 2);
           }
           byteArrayLocal32 = GameTextResources.readNamedGameText(-119, "left");
           if (null != byteArrayLocal32) {
@@ -573,7 +573,7 @@ final class GameAssets {
           }
           byteArrayLocal39 = GameTextResources.readNamedGameText(-31, "settling_score");
           if (byteArrayLocal39 != null) {
-            MixedSupport122.stringState0530 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal39, 2);
+            MatchMusicAndLobbyRequests.stringState0530 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal39, 2);
           }
           byteArrayLocal40 = GameTextResources.readNamedGameText(-44, "matching_score");
           if (byteArrayLocal40 != null) {
@@ -660,7 +660,7 @@ final class GameAssets {
           }
           byteArrayLocal60 = GameTextResources.readNamedGameText(-21, "city");
           if (byteArrayLocal60 != null) {
-            MixedSupport073.stringState0321 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal60, 2);
+            MatchSeedAndInterfaceState.stringState0321 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal60, 2);
           }
           byteArrayLocal61 = GameTextResources.readNamedGameText(-47, "eightbit");
           if (byteArrayLocal61 != null) {
@@ -680,7 +680,7 @@ final class GameAssets {
           }
           byteArrayLocal65 = GameTextResources.readNamedGameText(-61, "number_colon");
           if (byteArrayLocal65 != null) {
-            MixedSupport070.stringState0315 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal65, 2);
+            DiscardPromptAndLobbyOptions.stringState0315 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal65, 2);
           }
           byteArrayLocal66 = GameTextResources.readNamedGameText(-115, "unlock_masterchallenge_free");
           if (byteArrayLocal66 != null) {
@@ -816,127 +816,127 @@ final class GameAssets {
           }
           byteArrayLocal99 = GameTextResources.readNamedGameText(-96, "achievement_criteria,0");
           if (byteArrayLocal99 != null) {
-            GameDomainSupport004.stringArrayState0016[0] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal99, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[0] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal99, 2);
           }
           byteArrayLocal100 = GameTextResources.readNamedGameText(-40, "achievement_criteria,1");
           if (byteArrayLocal100 != null) {
-            GameDomainSupport004.stringArrayState0016[1] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal100, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[1] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal100, 2);
           }
           byteArrayLocal101 = GameTextResources.readNamedGameText(-18, "achievement_criteria,2");
           if (byteArrayLocal101 != null) {
-            GameDomainSupport004.stringArrayState0016[2] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal101, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[2] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal101, 2);
           }
           byteArrayLocal102 = GameTextResources.readNamedGameText(-54, "achievement_criteria,3");
           if (null != byteArrayLocal102) {
-            GameDomainSupport004.stringArrayState0016[3] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal102, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[3] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal102, 2);
           }
           byteArrayLocal103 = GameTextResources.readNamedGameText(-85, "achievement_criteria,4");
           if (null != byteArrayLocal103) {
-            GameDomainSupport004.stringArrayState0016[4] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal103, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[4] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal103, 2);
           }
           byteArrayLocal104 = GameTextResources.readNamedGameText(-72, "achievement_criteria,5");
           if (null != byteArrayLocal104) {
-            GameDomainSupport004.stringArrayState0016[5] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal104, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[5] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal104, 2);
           }
           byteArrayLocal105 = GameTextResources.readNamedGameText(-93, "achievement_criteria,6");
           if (byteArrayLocal105 != null) {
-            GameDomainSupport004.stringArrayState0016[6] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal105, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[6] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal105, 2);
           }
           byteArrayLocal106 = GameTextResources.readNamedGameText(-88, "achievement_criteria,7");
           if (null != byteArrayLocal106) {
-            GameDomainSupport004.stringArrayState0016[7] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal106, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[7] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal106, 2);
           }
           byteArrayLocal107 = GameTextResources.readNamedGameText(-128, "achievement_criteria,8");
           if (null != byteArrayLocal107) {
-            GameDomainSupport004.stringArrayState0016[8] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal107, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[8] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal107, 2);
           }
           byteArrayLocal108 = GameTextResources.readNamedGameText(-117, "achievement_criteria,9");
           if (null != byteArrayLocal108) {
-            GameDomainSupport004.stringArrayState0016[9] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal108, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[9] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal108, 2);
           }
           byteArrayLocal109 = GameTextResources.readNamedGameText(-75, "achievement_criteria,10");
           if (null != byteArrayLocal109) {
-            GameDomainSupport004.stringArrayState0016[10] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal109, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[10] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal109, 2);
           }
           byteArrayLocal110 = GameTextResources.readNamedGameText(-86, "achievement_criteria,11");
           if (null != byteArrayLocal110) {
-            GameDomainSupport004.stringArrayState0016[11] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal110, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[11] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal110, 2);
           }
           byteArrayLocal111 = GameTextResources.readNamedGameText(-94, "achievement_criteria,12");
           if (null != byteArrayLocal111) {
-            GameDomainSupport004.stringArrayState0016[12] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal111, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[12] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal111, 2);
           }
           byteArrayLocal112 = GameTextResources.readNamedGameText(-40, "achievement_criteria,13");
           if (byteArrayLocal112 != null) {
-            GameDomainSupport004.stringArrayState0016[13] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal112, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[13] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal112, 2);
           }
           byteArrayLocal113 = GameTextResources.readNamedGameText(-28, "achievement_criteria,14");
           if (byteArrayLocal113 != null) {
-            GameDomainSupport004.stringArrayState0016[14] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal113, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[14] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal113, 2);
           }
           byteArrayLocal114 = GameTextResources.readNamedGameText(-46, "achievement_criteria,15");
           if (null != byteArrayLocal114) {
-            GameDomainSupport004.stringArrayState0016[15] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal114, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[15] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal114, 2);
           }
           byteArrayLocal115 = GameTextResources.readNamedGameText(-82, "achievement_criteria,16");
           if (byteArrayLocal115 != null) {
-            GameDomainSupport004.stringArrayState0016[16] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal115, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[16] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal115, 2);
           }
           byteArrayLocal116 = GameTextResources.readNamedGameText(-61, "achievement_criteria,17");
           if (null != byteArrayLocal116) {
-            GameDomainSupport004.stringArrayState0016[17] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal116, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[17] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal116, 2);
           }
           byteArrayLocal117 = GameTextResources.readNamedGameText(-87, "achievement_criteria,18");
           if (byteArrayLocal117 != null) {
-            GameDomainSupport004.stringArrayState0016[18] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal117, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[18] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal117, 2);
           }
           byteArrayLocal118 = GameTextResources.readNamedGameText(-62, "achievement_criteria,19");
           if (byteArrayLocal118 != null) {
-            GameDomainSupport004.stringArrayState0016[19] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal118, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[19] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal118, 2);
           }
           byteArrayLocal119 = GameTextResources.readNamedGameText(-123, "achievement_criteria,20");
           if (byteArrayLocal119 != null) {
-            GameDomainSupport004.stringArrayState0016[20] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal119, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[20] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal119, 2);
           }
           byteArrayLocal120 = GameTextResources.readNamedGameText(-97, "achievement_criteria,21");
           if (byteArrayLocal120 != null) {
-            GameDomainSupport004.stringArrayState0016[21] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal120, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[21] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal120, 2);
           }
           byteArrayLocal121 = GameTextResources.readNamedGameText(-111, "achievement_criteria,22");
           if (null != byteArrayLocal121) {
-            GameDomainSupport004.stringArrayState0016[22] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal121, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[22] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal121, 2);
           }
           byteArrayLocal122 = GameTextResources.readNamedGameText(-38, "achievement_criteria,23");
           if (byteArrayLocal122 != null) {
-            GameDomainSupport004.stringArrayState0016[23] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal122, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[23] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal122, 2);
           }
           byteArrayLocal123 = GameTextResources.readNamedGameText(-86, "achievement_criteria,24");
           if (byteArrayLocal123 != null) {
-            GameDomainSupport004.stringArrayState0016[24] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal123, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[24] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal123, 2);
           }
           byteArrayLocal124 = GameTextResources.readNamedGameText(-51, "achievement_criteria,25");
           if (byteArrayLocal124 != null) {
-            GameDomainSupport004.stringArrayState0016[25] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal124, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[25] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal124, 2);
           }
           byteArrayLocal125 = GameTextResources.readNamedGameText(-117, "achievement_criteria,26");
           if (byteArrayLocal125 != null) {
-            GameDomainSupport004.stringArrayState0016[26] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal125, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[26] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal125, 2);
           }
           byteArrayLocal126 = GameTextResources.readNamedGameText(-109, "achievement_criteria,27");
           if (null != byteArrayLocal126) {
-            GameDomainSupport004.stringArrayState0016[27] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal126, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[27] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal126, 2);
           }
           byteArrayLocal127 = GameTextResources.readNamedGameText(-21, "achievement_criteria,28");
           if (null != byteArrayLocal127) {
-            GameDomainSupport004.stringArrayState0016[28] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal127, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[28] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal127, 2);
           }
           byteArrayLocal128 = GameTextResources.readNamedGameText(-16, "achievement_criteria,29");
           if (null != byteArrayLocal128) {
-            GameDomainSupport004.stringArrayState0016[29] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal128, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[29] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal128, 2);
           }
           byteArrayLocal129 = GameTextResources.readNamedGameText(-97, "achievement_criteria,30");
           if (byteArrayLocal129 != null) {
-            GameDomainSupport004.stringArrayState0016[30] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal129, 2);
+            AchievementsAndQuickChatState.stringArrayState0016[30] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal129, 2);
           }
           byteArrayLocal130 = GameTextResources.readNamedGameText(-68, "gameoptlabels,0");
           if (byteArrayLocal130 != null) {
@@ -960,87 +960,87 @@ final class GameAssets {
           }
           byteArrayLocal135 = GameTextResources.readNamedGameText(-58, "gameopt_buttonnames,0,0");
           if (null != byteArrayLocal135) {
-            MixedSupport121.stringArrayArrayState0008[0][0] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal135, 2);
+            MatchOptionsAndSpecialTileArt.stringArrayArrayState0008[0][0] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal135, 2);
           }
           byteArrayLocal136 = GameTextResources.readNamedGameText(-116, "gameopt_buttonnames,0,1");
           if (byteArrayLocal136 != null) {
-            MixedSupport121.stringArrayArrayState0008[0][1] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal136, 2);
+            MatchOptionsAndSpecialTileArt.stringArrayArrayState0008[0][1] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal136, 2);
           }
           byteArrayLocal137 = GameTextResources.readNamedGameText(-64, "gameopt_buttonnames,1,0");
           if (null != byteArrayLocal137) {
-            MixedSupport121.stringArrayArrayState0008[1][0] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal137, 2);
+            MatchOptionsAndSpecialTileArt.stringArrayArrayState0008[1][0] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal137, 2);
           }
           byteArrayLocal138 = GameTextResources.readNamedGameText(-104, "gameopt_buttonnames,1,1");
           if (null != byteArrayLocal138) {
-            MixedSupport121.stringArrayArrayState0008[1][1] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal138, 2);
+            MatchOptionsAndSpecialTileArt.stringArrayArrayState0008[1][1] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal138, 2);
           }
           byteArrayLocal139 = GameTextResources.readNamedGameText(-77, "gameopt_buttonnames,1,2");
           if (null != byteArrayLocal139) {
-            MixedSupport121.stringArrayArrayState0008[1][2] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal139, 2);
+            MatchOptionsAndSpecialTileArt.stringArrayArrayState0008[1][2] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal139, 2);
           }
           byteArrayLocal140 = GameTextResources.readNamedGameText(-25, "gameopt_buttonnames,1,3");
           if (null != byteArrayLocal140) {
-            MixedSupport121.stringArrayArrayState0008[1][3] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal140, 2);
+            MatchOptionsAndSpecialTileArt.stringArrayArrayState0008[1][3] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal140, 2);
           }
           byteArrayLocal141 = GameTextResources.readNamedGameText(-37, "gameopt_buttonnames,1,4");
           if (byteArrayLocal141 != null) {
-            MixedSupport121.stringArrayArrayState0008[1][4] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal141, 2);
+            MatchOptionsAndSpecialTileArt.stringArrayArrayState0008[1][4] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal141, 2);
           }
           byteArrayLocal142 = GameTextResources.readNamedGameText(-105, "gameopt_buttonnames,2,0");
           if (null != byteArrayLocal142) {
-            MixedSupport121.stringArrayArrayState0008[2][0] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal142, 2);
+            MatchOptionsAndSpecialTileArt.stringArrayArrayState0008[2][0] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal142, 2);
           }
           byteArrayLocal143 = GameTextResources.readNamedGameText(-37, "gameopt_buttonnames,2,1");
           if (byteArrayLocal143 != null) {
-            MixedSupport121.stringArrayArrayState0008[2][1] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal143, 2);
+            MatchOptionsAndSpecialTileArt.stringArrayArrayState0008[2][1] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal143, 2);
           }
           byteArrayLocal144 = GameTextResources.readNamedGameText(-37, "gameopt_buttonnames,2,2");
           if (byteArrayLocal144 != null) {
-            MixedSupport121.stringArrayArrayState0008[2][2] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal144, 2);
+            MatchOptionsAndSpecialTileArt.stringArrayArrayState0008[2][2] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal144, 2);
           }
           byteArrayLocal145 = GameTextResources.readNamedGameText(-46, "gameopt_buttonnames,2,3");
           if (null != byteArrayLocal145) {
-            MixedSupport121.stringArrayArrayState0008[2][3] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal145, 2);
+            MatchOptionsAndSpecialTileArt.stringArrayArrayState0008[2][3] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal145, 2);
           }
           byteArrayLocal146 = GameTextResources.readNamedGameText(-101, "gameopt_buttonnames,2,4");
           if (null != byteArrayLocal146) {
-            MixedSupport121.stringArrayArrayState0008[2][4] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal146, 2);
+            MatchOptionsAndSpecialTileArt.stringArrayArrayState0008[2][4] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal146, 2);
           }
           byteArrayLocal147 = GameTextResources.readNamedGameText(-50, "gameopt_buttonnames,3,0");
           if (byteArrayLocal147 != null) {
-            MixedSupport121.stringArrayArrayState0008[3][0] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal147, 2);
+            MatchOptionsAndSpecialTileArt.stringArrayArrayState0008[3][0] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal147, 2);
           }
           byteArrayLocal148 = GameTextResources.readNamedGameText(-106, "gameopt_buttonnames,3,1");
           if (null != byteArrayLocal148) {
-            MixedSupport121.stringArrayArrayState0008[3][1] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal148, 2);
+            MatchOptionsAndSpecialTileArt.stringArrayArrayState0008[3][1] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal148, 2);
           }
           byteArrayLocal149 = GameTextResources.readNamedGameText(-63, "gameopt_buttonnames,3,2");
           if (null != byteArrayLocal149) {
-            MixedSupport121.stringArrayArrayState0008[3][2] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal149, 2);
+            MatchOptionsAndSpecialTileArt.stringArrayArrayState0008[3][2] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal149, 2);
           }
           byteArrayLocal150 = GameTextResources.readNamedGameText(-49, "gameopt_buttonnames,3,3");
           if (null != byteArrayLocal150) {
-            MixedSupport121.stringArrayArrayState0008[3][3] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal150, 2);
+            MatchOptionsAndSpecialTileArt.stringArrayArrayState0008[3][3] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal150, 2);
           }
           byteArrayLocal151 = GameTextResources.readNamedGameText(-79, "gameopt_buttonnames,3,4");
           if (null != byteArrayLocal151) {
-            MixedSupport121.stringArrayArrayState0008[3][4] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal151, 2);
+            MatchOptionsAndSpecialTileArt.stringArrayArrayState0008[3][4] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal151, 2);
           }
           byteArrayLocal152 = GameTextResources.readNamedGameText(-89, "gameopt_buttonnames,4,0");
           if (byteArrayLocal152 != null) {
-            MixedSupport121.stringArrayArrayState0008[4][0] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal152, 2);
+            MatchOptionsAndSpecialTileArt.stringArrayArrayState0008[4][0] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal152, 2);
           }
           byteArrayLocal153 = GameTextResources.readNamedGameText(-36, "gameopt_buttonnames,4,1");
           if (byteArrayLocal153 != null) {
-            MixedSupport121.stringArrayArrayState0008[4][1] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal153, 2);
+            MatchOptionsAndSpecialTileArt.stringArrayArrayState0008[4][1] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal153, 2);
           }
           byteArrayLocal154 = GameTextResources.readNamedGameText(-82, "gameopt_buttonnames,4,2");
           if (null != byteArrayLocal154) {
-            MixedSupport121.stringArrayArrayState0008[4][2] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal154, 2);
+            MatchOptionsAndSpecialTileArt.stringArrayArrayState0008[4][2] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal154, 2);
           }
           byteArrayLocal155 = GameTextResources.readNamedGameText(-18, "gameopt_buttonnames,4,3");
           if (null != byteArrayLocal155) {
-            MixedSupport121.stringArrayArrayState0008[4][3] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal155, 2);
+            MatchOptionsAndSpecialTileArt.stringArrayArrayState0008[4][3] = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal155, 2);
           }
           byteArrayLocal156 = GameTextResources.readNamedGameText(-121, "gameopt_tooltipnames,0,0");
           if (byteArrayLocal156 != null) {
@@ -1404,7 +1404,7 @@ final class GameAssets {
           }
           byteArrayLocal246 = GameTextResources.readNamedGameText(-59, "x_chain");
           if (byteArrayLocal246 != null) {
-            MixedSupport027.stringState0132 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal246, 2);
+            BoardArtworkAndLabels.stringState0132 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal246, 2);
           }
           byteArrayLocal247 = GameTextResources.readNamedGameText(-35, "x_shapes");
           if (null != byteArrayLocal247) {
@@ -1428,7 +1428,7 @@ final class GameAssets {
           }
           byteArrayLocal252 = GameTextResources.readNamedGameText(-61, "panic");
           if (byteArrayLocal252 != null) {
-            MixedSupport013.stringState0062 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal252, 2);
+            LobbyActionsAndArtworkSupport.stringState0062 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal252, 2);
           }
           byteArrayLocal253 = GameTextResources.readNamedGameText(-90, "fight");
           if (null != byteArrayLocal253) {

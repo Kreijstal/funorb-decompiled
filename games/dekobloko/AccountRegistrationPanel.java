@@ -54,7 +54,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
         this.uiComponentPart021State0004.callbackContract004State0006 = (WidgetRenderer) ((Object) cachedMixedSupport024Local2);
         this.uiComponentPart021State0007.callbackContract004State0006 = (WidgetRenderer) ((Object) cachedMixedSupport024Local2);
         this.uiComponentPart021State0003.callbackContract004State0006 = (WidgetRenderer) ((Object) new FramedAccountTextStyle(10000536));
-        this.uiComponentPart009State0001.callbackContract004State0006 = (WidgetRenderer) ((Object) new MixedSupport121());
+        this.uiComponentPart009State0001.callbackContract004State0006 = (WidgetRenderer) ((Object) new MatchOptionsAndSpecialTileArt());
         ChatHistorySupport cachedMixedSupport050Local3 = new ChatHistorySupport(10000536);
         this.uiComponentPart021State0006.callbackContract004State0006 = (WidgetRenderer) ((Object) cachedMixedSupport050Local3);
         this.uiComponentPart021State0005.callbackContract004State0006 = (WidgetRenderer) ((Object) cachedMixedSupport050Local3);
@@ -523,7 +523,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
             }
           }
           if (NetworkArchiveRequestManager.sceneWidgetState0098.integerState0891 != 0) {
-            ChatHistoryAndReportState.sceneWidgetPart007State0001 = new AbuseReportPanel(NetworkArchiveRequestManager.sceneWidgetState0098.integerState0892, NetworkArchiveRequestManager.sceneWidgetState0098.integerState0886, NetworkArchiveRequestManager.sceneWidgetState0098.integerState0896, NetworkArchiveRequestManager.sceneWidgetState0098.integerState0915, integerArgument1, MusicTrack.sceneWidgetState0127, MixedSupport121.sceneWidgetState0119, FullscreenStatusDialog.sceneWidgetState0053, StrongObjectCacheEntry.sceneWidgetState0125, DialWidgetPainter.sceneWidgetPart003State0001, NameSuggestionsPanel.sceneWidgetState0019, (String) null, 0L);
+            ChatHistoryAndReportState.sceneWidgetPart007State0001 = new AbuseReportPanel(NetworkArchiveRequestManager.sceneWidgetState0098.integerState0892, NetworkArchiveRequestManager.sceneWidgetState0098.integerState0886, NetworkArchiveRequestManager.sceneWidgetState0098.integerState0896, NetworkArchiveRequestManager.sceneWidgetState0098.integerState0915, integerArgument1, MusicTrack.sceneWidgetState0127, MatchOptionsAndSpecialTileArt.sceneWidgetState0119, FullscreenStatusDialog.sceneWidgetState0053, StrongObjectCacheEntry.sceneWidgetState0125, DialWidgetPainter.sceneWidgetPart003State0001, NameSuggestionsPanel.sceneWidgetState0019, (String) null, 0L);
           }
           mixedSupport056Local8 = AccountCreationResultPanel.rebuildChatRowsAndFindHoveredMessage((byte) 55, ComponentContainer.integerState0377, integerArgument4, SecondaryNodeHashTable.integerState0540);
           if (mixedSupport056Local8 != null) {

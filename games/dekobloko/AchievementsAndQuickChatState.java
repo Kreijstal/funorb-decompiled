@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class GameDomainSupport004 {
+final class AchievementsAndQuickChatState {
     static String[] stringArrayState0016;
     static java.awt.Canvas canvasState0001;
     static int integerState0349;
@@ -173,7 +173,7 @@ final class GameDomainSupport004 {
         }
     }
 
-    final static int computeInteger0797(int[] integerArrayArgument1, int integerArgument2) {
+    final static int countSelectedOptionBits(int[] integerArrayArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         RuntimeException runtimeExceptionLocal3 = null;
@@ -192,7 +192,7 @@ final class GameDomainSupport004 {
           }
           if (integerArgument2 < 94) {
             integerArrayLocal5 = (int[]) null;
-            GameDomainSupport004.computeInteger0797((int[]) null, 120);
+            AchievementsAndQuickChatState.countSelectedOptionBits((int[]) null, 120);
           }
           stackIntegerLocal6 = integerLocal2;
           return stackIntegerLocal6;

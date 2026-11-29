@@ -90,7 +90,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
               }
             }
             this.integerState0130 = 0;
-            this.longState0006 = MixedSupport062.correctedCurrentTimeMillis(4);
+            this.longState0006 = ClientInputAndArtworkState.correctedCurrentTimeMillis(4);
             return;
           } catch (java.lang.RuntimeException caughtParameterLocal16) {
             caughtExceptionLocal4 = caughtParameterLocal16;
@@ -272,7 +272,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
             StandardContentDialog.mixedSupport132State0009 = GameTextResources.mixedSupport132State0003;
           }
           if (GameTextResources.mixedSupport132State0003 == StandardContentDialog.mixedSupport132State0009 &&
-            MixedSupport098.computeBoolean1219(25973, 1)) {
+            LobbyPacketAndAccountSupport.readAvailablePacketBytes(25973, 1)) {
             integerLocal39 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -70);
             LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;
             if (integerLocal39 >= 100 &&
@@ -289,7 +289,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
                 return stackIntegerLocal9;
               }
               if (99 == integerLocal39) {
-                MixedSupport098.computeBoolean1219(25973, ObjectCacheEntry.computeInteger1729(1));
+                LobbyPacketAndAccountSupport.readAvailablePacketBytes(25973, ObjectCacheEntry.computeInteger1729(1));
                 LobbyContactRow.booleanState0220 = new Boolean(GameMenuAndAccountSupport.readAccountResponseFlag(LabeledWidgetContainer.cipherPacketBufferState0001, 19));
                 LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;
               } else {
@@ -301,10 +301,10 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
           }
           if (StandardContentDialog.mixedSupport132State0009 == SocialPromptAndQuickChatSupport.mixedSupport132State0006) {
             integerLocal40 = 2;
-            if (MixedSupport098.computeBoolean1219(25973, integerLocal40)) {
+            if (LobbyPacketAndAccountSupport.readAvailablePacketBytes(25973, integerLocal40)) {
               integerLocal38 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedShort(3);
               LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;
-              if (MixedSupport098.computeBoolean1219(25973, integerLocal38)) {
+              if (LobbyPacketAndAccountSupport.readAvailablePacketBytes(25973, integerLocal38)) {
                 integerLocal29 = StandardContentDialog.stringArrayState0030.length;
                 for (integerLocal1 = 0; integerLocal29 > integerLocal1; integerLocal1++) {
                   StandardContentDialog.stringArrayState0030[integerLocal1] = LabeledWidgetContainer.cipherPacketBufferState0001.readNullCircumfixedString(true);
@@ -342,8 +342,8 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
               stackIntegerLocal12 = 249;
               return stackIntegerLocal12;
             }
-            integerLocal41 = MixedSupport052.integerState0270;
-            MixedSupport052.integerState0270 = AlphaWidgetContainer.integerState0189;
+            integerLocal41 = StartupScreenshotAndLobbySupport.integerState0270;
+            StartupScreenshotAndLobbySupport.integerState0270 = AlphaWidgetContainer.integerState0189;
             VerticalScrollbar.booleanState0083 = true;
             AlphaWidgetContainer.integerState0189 = integerLocal41;
           }
@@ -403,7 +403,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
           NetworkArchiveRequest resourceSupport004Local24;
           integerLocal23 = DekoBlokoClient.obfuscationControl ? 1 : 0;
           if (null != this.bufferedSocketState0001) {
-            longLocal5 = MixedSupport062.correctedCurrentTimeMillis(byteArgument1 ^ -52);
+            longLocal5 = ClientInputAndArtworkState.correctedCurrentTimeMillis(byteArgument1 ^ -52);
             integerLocal10 = (int)(-this.longState0006 + longLocal5);
             if (200 < integerLocal10) {
               integerLocal10 = 200;
@@ -685,7 +685,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
           try {
             stringLocal10 = "";
             if (throwableArgument1 != null) {
-              stringLocal10 = MixedSupport063.formatCompactExceptionTrace(throwableArgument1, (byte) 37);
+              stringLocal10 = LobbyConnectionAndDisplaySupport.formatCompactExceptionTrace(throwableArgument1, (byte) 37);
             }
             if (stringArgument3 != null) {
               if (throwableArgument1 != null) {
@@ -698,13 +698,13 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
             stringLocal10 = HashNode.computeString0147(integerArgument2 - 16408, stringLocal10, "%40", "@");
             stringLocal10 = HashNode.computeString0147(integerArgument2 ^ integerArgument2, stringLocal10, "%26", "&");
             stringLocal15 = HashNode.computeString0147(0, stringLocal10, "%23", "#");
-            if (null == MixedSupport122.appletState0002) {
+            if (null == MatchMusicAndLobbyRequests.appletState0002) {
               return;
             }
             stackPlatformServiceLocal1 = PopupAndWidgetState.platformServiceState0004;
             stackURLLocal2 = null;
             stackURLLocal3 = null;
-            stackURLLocal4 = MixedSupport122.appletState0002.getCodeBase();
+            stackURLLocal4 = MatchMusicAndLobbyRequests.appletState0002.getCodeBase();
             stackStringBuilderLocal5 = new StringBuilder().append("clienterror.ws?c=").append(LobbyContactRow.integerState0919).append("&u=");
             if (Framebuffer.stringState0155 != null) {
               stackURLLocal6 = null;

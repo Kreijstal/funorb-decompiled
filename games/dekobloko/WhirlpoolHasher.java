@@ -211,7 +211,7 @@ final class WhirlpoolHasher {
           if (integerArgument2 != 3) {
             integerArrayState0191 = (int[]) null;
           }
-          stackBooleanLocal2 = (null != MixedSupport029.findFriendByName(stringArgument1, (byte) -108));
+          stackBooleanLocal2 = (null != ChatAndAccountState.findFriendByName(stringArgument1, (byte) -108));
           return stackBooleanLocal2;
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
           caughtExceptionLocal6 = caughtParameterLocal7;

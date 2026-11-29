@@ -71,11 +71,11 @@ abstract class Framebuffer {
           HighscorePlayerNameEntry.integerArrayState0206 = new int[GameMenuOption.integerState0177];
           MenuEffectsAndRankingRequests.integerArrayState0047 = new int[GameMenuOption.integerState0177];
           ClientNoticeAndTextTables.integerArrayState0208 = new int[GameMenuOption.integerState0177];
-          MixedSupport052.integerArrayState0054 = new int[GameMenuOption.integerState0177];
+          StartupScreenshotAndLobbySupport.integerArrayState0054 = new int[GameMenuOption.integerState0177];
           ChatHistoryAndReportState.byteArrayArrayState0007 = new byte[GameMenuOption.integerState0177][];
           TabbedPane.byteArrayArrayState0008 = new byte[GameMenuOption.integerState0177][];
           packetBufferLocal26.position = -(GameMenuOption.integerState0177 * 8) + (byteArrayArgument2.length - 7);
-          MixedSupport029.integerState0181 = packetBufferLocal26.readUnsignedShort(3);
+          ChatAndAccountState.integerState0181 = packetBufferLocal26.readUnsignedShort(3);
           ArchiveContainerDecoder.integerState0297 = packetBufferLocal26.readUnsignedShort(3);
           integerLocal12 = 1 + (packetBufferLocal26.readUnsignedByte((byte) -104) & 255);
           for (integerLocal13 = 0; integerLocal13 < GameMenuOption.integerState0177; integerLocal13++) {
@@ -88,7 +88,7 @@ abstract class Framebuffer {
             ClientNoticeAndTextTables.integerArrayState0208[integerLocal32] = packetBufferLocal26.readUnsignedShort(3);
           }
           for (integerLocal33 = 0; GameMenuOption.integerState0177 > integerLocal33; integerLocal33++) {
-            MixedSupport052.integerArrayState0054[integerLocal33] = packetBufferLocal26.readUnsignedShort(3);
+            StartupScreenshotAndLobbySupport.integerArrayState0054[integerLocal33] = packetBufferLocal26.readUnsignedShort(3);
           }
           packetBufferLocal26.position = -(3 * (integerLocal12 - 1)) + (byteArrayArgument2.length - (7 + GameMenuOption.integerState0177 * 8));
           GrowableIntArray.integerArrayState0152 = new int[integerLocal12];
@@ -101,7 +101,7 @@ abstract class Framebuffer {
           packetBufferLocal26.position = 0;
           for (integerLocal35 = 0; GameMenuOption.integerState0177 > integerLocal35; integerLocal35++) {
             integerLocal14 = ClientNoticeAndTextTables.integerArrayState0208[integerLocal35];
-            integerLocal15 = MixedSupport052.integerArrayState0054[integerLocal35];
+            integerLocal15 = StartupScreenshotAndLobbySupport.integerArrayState0054[integerLocal35];
             integerLocal16 = integerLocal14 * integerLocal15;
             byteArrayLocal29 = new byte[integerLocal16];
             byteArrayLocal27 = byteArrayLocal29;

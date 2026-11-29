@@ -115,11 +115,11 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             }
           }
           if (integerLocal1 >= 0) {
-            integerLocal7 = GameDomainSupport004.integerState0349 + 1 & 127;
+            integerLocal7 = AchievementsAndQuickChatState.integerState0349 + 1 & 127;
             if (integerLocal7 != ArchiveRequest.integerState0746) {
-              PlayerContextMenu.integerArrayState0182[GameDomainSupport004.integerState0349] = integerLocal1;
-              ModalDialog.characterArrayState0003[GameDomainSupport004.integerState0349] = (char)0;
-              GameDomainSupport004.integerState0349 = integerLocal7;
+              PlayerContextMenu.integerArrayState0182[AchievementsAndQuickChatState.integerState0349] = integerLocal1;
+              ModalDialog.characterArrayState0003[AchievementsAndQuickChatState.integerState0349] = (char)0;
+              AchievementsAndQuickChatState.integerState0349 = integerLocal7;
             }
           }
           integerLocal8 = keyEventArgument1.getModifiers();
@@ -171,11 +171,11 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             integerLocal1 = keyEventArgument1.getKeyChar();
             if (integerLocal1 != 0 && 65535 != integerLocal1 &&
               LoginPanel.isSupportedCp1252KeyCharacter(-97, (char) integerLocal1)) {
-              integerLocal2 = 1 + GameDomainSupport004.integerState0349 & 127;
+              integerLocal2 = 1 + AchievementsAndQuickChatState.integerState0349 & 127;
               if (integerLocal2 != ArchiveRequest.integerState0746) {
-                PlayerContextMenu.integerArrayState0182[GameDomainSupport004.integerState0349] = -1;
-                ModalDialog.characterArrayState0003[GameDomainSupport004.integerState0349] = (char)integerLocal1;
-                GameDomainSupport004.integerState0349 = integerLocal2;
+                PlayerContextMenu.integerArrayState0182[AchievementsAndQuickChatState.integerState0349] = -1;
+                ModalDialog.characterArrayState0003[AchievementsAndQuickChatState.integerState0349] = (char)integerLocal1;
+                AchievementsAndQuickChatState.integerState0349 = integerLocal2;
               }
             }
           }
@@ -239,7 +239,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         int integerLocal1;
         int integerLocal2;
         integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
-        MixedSupport029.stringState0148 = null;
+        ChatAndAccountState.stringState0148 = null;
         if (integerArgument1 != 1) {
           return;
         }
@@ -250,11 +250,11 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           integerLocal1 = LobbyAssetsAndLogoEffects.integerState0052;
           if (0 < integerLocal1) {
             if (integerLocal1 == 1) {
-              MixedSupport029.stringState0148 = AccountNameState.stringState0005;
+              ChatAndAccountState.stringState0148 = AccountNameState.stringState0005;
             } else {
-              MixedSupport029.stringState0148 = NodeHashTableIterator.substituteIndexedPlaceholders(87, EmailValidationError.stringState0274, new String[]{Integer.toString(integerLocal1)});
+              ChatAndAccountState.stringState0148 = NodeHashTableIterator.substituteIndexedPlaceholders(87, EmailValidationError.stringState0274, new String[]{Integer.toString(integerLocal1)});
             }
-            MixedSupport029.stringState0148 = ProxyAuthenticationRequiredException.computeString0336(new CharSequence[]{(CharSequence) ((Object) MixedSupport029.stringState0148), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) BoundedRandomAccessFile.stringState0228)}, -62);
+            ChatAndAccountState.stringState0148 = ProxyAuthenticationRequiredException.computeString0336(new CharSequence[]{(CharSequence) ((Object) ChatAndAccountState.stringState0148), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) BoundedRandomAccessFile.stringState0228)}, -62);
           }
           MultiplayerRankingTable.uiComponentPart012State0001.closeDialog(-127);
           QuickChatCategoryArchive.performAction0472(-1199770620);

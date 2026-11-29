@@ -59,7 +59,7 @@ final class DisplayMode {
         boolean stackBooleanLocal1 = false;
         boolean stackBooleanLocal2 = false;
         boolean stackBooleanLocal3 = false;
-        if (StandardContentDialog.isOfflineMode(-30146) && (AccountRegistrationPanel.containsEnabledOption((byte) 38, MixedSupport063.integerArrayState0111) ||
+        if (StandardContentDialog.isOfflineMode(-30146) && (AccountRegistrationPanel.containsEnabledOption((byte) 38, LobbyConnectionAndDisplaySupport.integerArrayState0111) ||
           LoginCredentialKind.mixedSupport072State0001 != null ||
           !(DropTargetWidgetContainer.integerState0319 <= 0))) {
           DebouncedFieldValidator.booleanState0006 = true;
@@ -71,7 +71,7 @@ final class DisplayMode {
         }
         DebouncedFieldValidator.booleanState0006 = false;
         EmailLoginCredentials.booleanState0124 = false;
-        if (AccountRegistrationPanel.containsEnabledOption((byte) 64, MixedSupport063.integerArrayState0111)) {
+        if (AccountRegistrationPanel.containsEnabledOption((byte) 64, LobbyConnectionAndDisplaySupport.integerArrayState0111)) {
           BucketBoard.booleanState0109 = true;
         }
         if (SoundAndChatReportSupport.booleanState0056) {
@@ -158,7 +158,7 @@ final class DisplayMode {
               for (integerLocal5 = 0; integerLocal5 < 8; integerLocal5++) {
                 integerArrayLocal7[integerLocal5] = LabeledWidgetContainer.bitwiseOr(integerArrayLocal12[integerLocal5], integerArrayLocal14[integerLocal5]);
               }
-              integerArrayLocal13 = MixedSupport063.integerArrayState0111;
+              integerArrayLocal13 = LobbyConnectionAndDisplaySupport.integerArrayState0111;
               integerArrayLocal11 = integerArrayLocal13;
               integerArrayLocal8 = integerArrayLocal11;
               integerArrayLocal16 = integerArrayLocal8;

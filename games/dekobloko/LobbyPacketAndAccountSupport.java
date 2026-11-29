@@ -3,20 +3,20 @@
  */
 import java.io.*;
 
-final class MixedSupport098 {
+final class LobbyPacketAndAccountSupport {
     static RgbSprite rgbSpriteState0040;
     static String stringState0414;
     static String stringState0415;
     static String stringState0416;
     static SceneWidget sceneWidgetState0096;
 
-    public static void performAction1216(int integerArgument1) {
+    public static void clearLobbyAndAccountAssets(int integerArgument1) {
         sceneWidgetState0096 = null;
         stringState0416 = null;
         stringState0415 = null;
         stringState0414 = null;
         if (integerArgument1 != -1) {
-          MixedSupport098.hasAtMostOneSetBit(100, -24);
+          LobbyPacketAndAccountSupport.hasAtMostOneSetBit(100, -24);
         }
         rgbSpriteState0040 = null;
     }
@@ -88,7 +88,7 @@ final class MixedSupport098 {
         }
     }
 
-    final static boolean computeBoolean1219(int integerArgument1, int integerArgument2) {
+    final static boolean readAvailablePacketBytes(int integerArgument1, int integerArgument2) {
         try {
           int integerLocal1 = 0;
           Throwable caughtExceptionLocal2 = null;
@@ -109,7 +109,7 @@ final class MixedSupport098 {
                 integerLocal1 = -LabeledWidgetContainer.cipherPacketBufferState0001.position + integerArgument2;
               }
               GameSession.bufferedSocketState0002.readFully(integerLocal1, LabeledWidgetContainer.cipherPacketBufferState0001.position, (byte) 17, LabeledWidgetContainer.cipherPacketBufferState0001.payload);
-              AppletResizeAndConnectionState.longState0040 = MixedSupport062.correctedCurrentTimeMillis(4);
+              AppletResizeAndConnectionState.longState0040 = ClientInputAndArtworkState.correctedCurrentTimeMillis(4);
               LabeledWidgetContainer.cipherPacketBufferState0001.position = LabeledWidgetContainer.cipherPacketBufferState0001.position + integerLocal1;
               if (integerArgument2 > LabeledWidgetContainer.cipherPacketBufferState0001.position) {
                 return false;
@@ -152,7 +152,7 @@ final class MixedSupport098 {
         try {
           integerLocal2 = -1;
           if (integerArgument3 > -103) {
-            MixedSupport098.hasAtMostOneSetBit(73, -42);
+            LobbyPacketAndAccountSupport.hasAtMostOneSetBit(73, -42);
           }
           for (integerLocal1 = integerArgument4; integerLocal1 < integerArgument2; integerLocal1++) {
             integerLocal2 = DefaultTextWidgetRenderer.integerArrayState0003[(byteArrayArgument1[integerLocal1] ^ integerLocal2) & 255] ^ integerLocal2 >>> 8;

@@ -136,7 +136,7 @@ final class TileSpriteRenderer {
     final static void performAction0247(boolean booleanArgument1) {
         MouseInput.integerState0929 = 8;
         TextLineMetrics.integerState0534 = 0;
-        MixedSupport049.integerState0264 = 0;
+        InterfaceGeometryAndChatSupport.integerState0264 = 0;
         if (!booleanArgument1) {
           integerState0112 = 78;
         }
@@ -150,10 +150,10 @@ final class TileSpriteRenderer {
           TabbedPane.sceneWidgetState0115.drawWidgetInFullRaster(integerArgument2 ^ 1141039779, booleanArgument1);
         }
         if ((!(DelayedInboundPacket.integerState0064 <= 0) ||
-          !(MixedSupport121.integerState0778 <= 0)) &&
+          !(MatchOptionsAndSpecialTileArt.integerState0778 <= 0)) &&
           NanoFrameTimer.booleanState0028) {
           SoftwareRaster.darkenRectangleHalf(0, 0, SoftwareRaster.integerState0285, RichTextLayout.sceneWidgetState0021.integerState0886);
-          MixedSupport083.sceneWidgetState0087.drawWidgetInFullRaster(1141039778, booleanArgument1);
+          LobbyMatchSetupSupport.sceneWidgetState0087.drawWidgetInFullRaster(1141039778, booleanArgument1);
         }
         if (integerArgument2 != 1) {
           floatState0002 = 1.5652884244918823f;

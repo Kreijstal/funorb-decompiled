@@ -22,7 +22,7 @@ final class LevelProgressStateRequest extends HashNode {
         }
     }
 
-    final static void performAction1473(byte byteArgument1) {
+    final static void advanceLobbyNotificationCountdowns(byte byteArgument1) {
         RuntimeException caughtExceptionLocal1 = null;
         LobbyPlayerRow sceneWidgetPart012Local2 = null;
         LobbyRoomRow sceneWidgetPart013Local3 = null;

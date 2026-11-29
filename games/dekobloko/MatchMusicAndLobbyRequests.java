@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport122 {
+final class MatchMusicAndLobbyRequests {
     static java.applet.Applet appletState0002;
     static String stringState0530;
 
-    final static void performAction1604(MusicTrack musicTrackArgument1, int integerArgument2) {
+    final static void queueMatchMusicTrack(MusicTrack musicTrackArgument1, int integerArgument2) {
         try {
           AccountCreationResultPanel.midiSynthesizerState0001.scheduleModuleTransition(musicTrackArgument1, integerArgument2, 0, -1);
           PcmPlayerService.musicTrackState0005 = musicTrackArgument1;
@@ -39,16 +39,16 @@ final class MixedSupport122 {
         AccountRegistrationPanel.updateBottomChatPanel(integerArgument9, booleanArgument14, 0, integerArgument13);
     }
 
-    final static void performAction1603(int integerArgument1, boolean booleanArgument2) {
+    final static void sendMatchmakingPreferences(int integerArgument1, boolean booleanArgument2) {
         CipherPacketBuffer cipherPacketBufferLocal1 = SocketFactory.cipherPacketBufferState0002;
         cipherPacketBufferLocal1.writeCipheredByte(integerArgument1, -4);
         cipherPacketBufferLocal1.position = cipherPacketBufferLocal1.position + 1;
         int integerLocal2 = cipherPacketBufferLocal1.position;
         cipherPacketBufferLocal1.writeByte(true, 2);
-        cipherPacketBufferLocal1.writeBytes(false, MixedSupport070.byteArrayState0011.length, MixedSupport070.byteArrayState0011, 0);
+        cipherPacketBufferLocal1.writeBytes(false, DiscardPromptAndLobbyOptions.byteArrayState0011.length, DiscardPromptAndLobbyOptions.byteArrayState0011, 0);
         cipherPacketBufferLocal1.writeByte(true, AlternateUsernameLoginCredentials.integerState0595);
         cipherPacketBufferLocal1.writeByte(booleanArgument2, ContextualClientException.integerState0340);
-        cipherPacketBufferLocal1.writeBytes(false, MixedSupport134.byteArrayState0029.length, MixedSupport134.byteArrayState0029, 0);
+        cipherPacketBufferLocal1.writeBytes(false, ClientTextAndPackedDataSupport.byteArrayState0029.length, ClientTextAndPackedDataSupport.byteArrayState0029, 0);
         cipherPacketBufferLocal1.writeLengthByte(cipherPacketBufferLocal1.position - integerLocal2, booleanArgument2);
     }
 

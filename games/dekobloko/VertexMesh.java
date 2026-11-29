@@ -106,7 +106,7 @@ final class VertexMesh {
         this.integerState0852 = integerLocal3;
     }
 
-    final static void performAction1721(int integerArgument1, int integerArgument2, int integerArgument3) {
+    final static void requestSelectedLobbyGameDetails(int integerArgument1, int integerArgument2, int integerArgument3) {
         LobbyRoomRow sceneWidgetPart013Local1 = null;
         LobbyRoomRow sceneWidgetPart013Local2 = null;
         CipherPacketBuffer cipherPacketBufferLocal3 = null;
@@ -114,7 +114,7 @@ final class VertexMesh {
           return;
         }
         if (AccountValidationRequest.integerState0772 != integerArgument3) {
-          sceneWidgetPart013Local1 = (LobbyRoomRow) (MixedSupport121.secondaryNodeHashTableState0005.get(24710, (long)AccountValidationRequest.integerState0772));
+          sceneWidgetPart013Local1 = (LobbyRoomRow) (MatchOptionsAndSpecialTileArt.secondaryNodeHashTableState0005.get(24710, (long)AccountValidationRequest.integerState0772));
           sceneWidgetPart013Local2 = sceneWidgetPart013Local1;
           if (sceneWidgetPart013Local2 != null) {
             sceneWidgetPart013Local2.stringArrayState0052 = null;
@@ -128,7 +128,7 @@ final class VertexMesh {
         }
     }
 
-    final static void performAction1722(int integerArgument1, boolean booleanArgument2, boolean booleanArgument3, int integerArgument4) {
+    final static void updateMatchmakingSearchPanel(int integerArgument1, boolean booleanArgument2, boolean booleanArgument3, int integerArgument4) {
         int stackIntegerLocal1 = 0;
         SceneWidget stackSceneWidgetLocal2 = null;
         String stackStringLocal3 = null;
@@ -176,12 +176,12 @@ final class VertexMesh {
             MusicTrackPlayback.sceneWidgetState0091.integerState0915 = 0;
             sceneWidgetLocal19 = MusicTrackPlayback.sceneWidgetState0091;
             sceneWidgetLocal19.integerState0896 = 0;
-            sceneWidgetLocal20 = MixedSupport121.sceneWidgetState0117;
-            MixedSupport121.sceneWidgetState0117.integerState0915 = 0;
+            sceneWidgetLocal20 = MatchOptionsAndSpecialTileArt.sceneWidgetState0117;
+            MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0915 = 0;
             sceneWidgetLocal20.integerState0896 = 0;
             UiTextAndColourSupport.sceneWidgetState0033.stringState0598 = MultiplayerRankingTable.stringState0094.toUpperCase();
             integerLocal21 = (2 + AsyncUrlDownload.sceneWidgetState0093.integerState0896) / 2;
-            MixedSupport121.sceneWidgetState0117.setBoundsAndResetScroll(-2 + integerLocal21, integerArgument4 ^ 48, -40 + AsyncUrlDownload.sceneWidgetState0093.integerState0915, 40, 0);
+            MatchOptionsAndSpecialTileArt.sceneWidgetState0117.setBoundsAndResetScroll(-2 + integerLocal21, integerArgument4 ^ 48, -40 + AsyncUrlDownload.sceneWidgetState0093.integerState0915, 40, 0);
             MusicTrackPlayback.sceneWidgetState0091.setBoundsAndResetScroll(AsyncUrlDownload.sceneWidgetState0093.integerState0896 - integerLocal21, integerArgument4 - 48, -40 + AsyncUrlDownload.sceneWidgetState0093.integerState0915, 40, integerLocal21);
             if (MarkerSliderWidget.integerArrayState0014.length == 1 &&
               MarkerSliderWidget.integerArrayState0014[0] == 2) {
@@ -192,7 +192,7 @@ final class VertexMesh {
               integerLocal25 = 0;
               while (true) {
                 if (MarkerSliderWidget.integerArrayState0014.length > integerLocal25) {
-                  stackIntegerLocal1 = ((MixedSupport070.byteArrayState0011[integerLocal25 / 8] & 1 << (integerLocal25 & 7)) == 0) ? 0 : 1;
+                  stackIntegerLocal1 = ((DiscardPromptAndLobbyOptions.byteArrayState0011[integerLocal25 / 8] & 1 << (integerLocal25 & 7)) == 0) ? 0 : 1;
                   integerLocal26 = stackIntegerLocal1;
                   if (integerLocal26 != 0) {
                     integerLocal23++;
@@ -219,15 +219,15 @@ final class VertexMesh {
               if (integerLocal22 == 0) {
                 stackStringLocal7 = UsernameLoginCredentials.stringState0626;
               } else {
-                stackStringLocal7 = MixedSupport052.stringState0218;
+                stackStringLocal7 = StartupScreenshotAndLobbySupport.stringState0218;
               }
               stringLocal32 = stackStringLocal7;
               objectLocal24 = stringLocal32;
               objectLocal24 = stringLocal32;
               objectLocal24 = stringLocal32;
-              integerLocal36 = MixedSupport121.sceneWidgetState0117.bitmapFontState0020.stringWidth(stringLocal32) + 3 * MixedSupport121.sceneWidgetState0117.bitmapFontState0020.charWidth('.');
-              MixedSupport121.sceneWidgetState0117.integerState0916 = 0;
-              MixedSupport121.sceneWidgetState0117.integerState0893 = (-integerLocal36 + MixedSupport121.sceneWidgetState0117.integerState0896) / 2;
+              integerLocal36 = MatchOptionsAndSpecialTileArt.sceneWidgetState0117.bitmapFontState0020.stringWidth(stringLocal32) + 3 * MatchOptionsAndSpecialTileArt.sceneWidgetState0117.bitmapFontState0020.charWidth('.');
+              MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0916 = 0;
+              MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0893 = (-integerLocal36 + MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0896) / 2;
               if ((48 & ArrayWidgetContainer.integerState0552) == 16) {
                 objectLocal24 = stringLocal32 + ".";
               }
@@ -237,7 +237,7 @@ final class VertexMesh {
               if ((48 & ArrayWidgetContainer.integerState0552) == 48) {
                 objectLocal24 = (String) (objectLocal24) + "...";
               }
-              MixedSupport121.sceneWidgetState0117.stringState0598 = (String) (objectLocal24);
+              MatchOptionsAndSpecialTileArt.sceneWidgetState0117.stringState0598 = (String) (objectLocal24);
               MusicTrackPlayback.sceneWidgetState0091.stringState0598 = ClientPlatformUtilities.stringState0167.toUpperCase();
             } else {
               stackSceneWidgetLocal2 = MusicTrackPlayback.sceneWidgetState0091;
@@ -256,22 +256,22 @@ final class VertexMesh {
               }
               stackSceneWidgetLocal4.stringState0598 = NodeHashTableIterator.substituteIndexedPlaceholders(stackIntegerLocal5, stackStringLocal6, new String[]{MusicTrackPlayback.sceneWidgetState0091.stringState0598});
               ComponentDecorator.sceneWidgetState0078.booleanState0212 = true;
-              MixedSupport121.sceneWidgetState0117.stringState0598 = SectorCacheStore.stringState0310;
+              MatchOptionsAndSpecialTileArt.sceneWidgetState0117.stringState0598 = SectorCacheStore.stringState0310;
               LobbyRoomRow.booleanState0207 = true;
               if (StatefulWidgetPainter.integerArrayArrayState0004 != null) {
                 StartupLogoAndNoticeState.booleanState0052 = false;
                 if (SceneWidgetNode.byteArrayState0012 == null) {
-                  SceneWidgetNode.byteArrayState0012 = new byte[MixedSupport063.integerState0336];
-                  NodeDequeCursor.booleanArrayState0009 = new boolean[MixedSupport063.integerState0336];
+                  SceneWidgetNode.byteArrayState0012 = new byte[LobbyConnectionAndDisplaySupport.integerState0336];
+                  NodeDequeCursor.booleanArrayState0009 = new boolean[LobbyConnectionAndDisplaySupport.integerState0336];
                 }
                 LobbyRoomRow.booleanState0207 = false;
                 integerLocal30 = 0;
                 integerLocal35 = integerLocal30;
-                while (integerLocal30 < MixedSupport063.integerState0336) {
+                while (integerLocal30 < LobbyConnectionAndDisplaySupport.integerState0336) {
                   NodeDequeCursor.booleanArrayState0009[integerLocal30] = false;
                   integerLocal30++;
                 }
-                MixedSupport127.performAction1629(-1, true, -1, 0, -1, MixedSupport063.integerState0336, ValidationStatusIcon.sceneWidgetPart013State0002, false);
+                LobbyOptionAndOverlaySupport.checkLobbyOptionCombinations(-1, true, -1, 0, -1, LobbyConnectionAndDisplaySupport.integerState0336, ValidationStatusIcon.sceneWidgetPart013State0002, false);
                 if (!(2 > PasswordValidator.integerState0776) &&
                   InterfaceSpriteThemeBuilder.booleanArrayState0002[12]) {
                   LobbyRoomRow.booleanState0207 = true;
@@ -288,7 +288,7 @@ final class VertexMesh {
                     objectLocal34 = objectLocal24;
                     objectLocal24 = objectLocal34;
                   }
-                  for (integerLocal36 = 0; MixedSupport063.integerState0336 > integerLocal36; integerLocal36++) {
+                  for (integerLocal36 = 0; LobbyConnectionAndDisplaySupport.integerState0336 > integerLocal36; integerLocal36++) {
                     if (NodeDequeCursor.booleanArrayState0009[integerLocal36]) {
                       stringLocal28 = "<col=A00000>" + AccountFieldStatusIndicator.stringArrayState0026[integerLocal36] + "</col>";
                       objectLocal24 = stringLocal28;
@@ -313,13 +313,13 @@ final class VertexMesh {
           stackBooleanLocal12 = false;
           stackBooleanLocal13 = (booleanArgument2) && (!booleanArgument3) && (!NanoFrameTimer.booleanState0028);
           ((SceneWidget) (Object) stackSceneWidgetLocal11).updateWidgetTreeInput(stackBooleanLocal12, stackBooleanLocal13);
-          stackSceneWidgetLocal14 = MixedSupport083.sceneWidgetState0087;
+          stackSceneWidgetLocal14 = LobbyMatchSetupSupport.sceneWidgetState0087;
           stackBooleanLocal15 = false;
           stackBooleanLocal16 = (booleanArgument2) && (!booleanArgument3) && (NanoFrameTimer.booleanState0028);
           ((SceneWidget) (Object) stackSceneWidgetLocal14).updateWidgetTreeInput(stackBooleanLocal15, stackBooleanLocal16);
           PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.updateTabSelection(false);
           if (integerArgument4 != 48) {
-            VertexMesh.performAction1721(49, 2, 67);
+            VertexMesh.requestSelectedLobbyGameDetails(49, 2, 67);
           }
           if (ValidationStatusIcon.sceneWidgetPart013State0002 != null) {
             if (ComponentDecorator.sceneWidgetState0078.integerState0891 != 0) {
@@ -329,7 +329,7 @@ final class VertexMesh {
               if (ClientNoticeAndMenuFrameState.booleanState0047) {
                 ResourceArchive.writeTwoByteCommand(integerArgument1, 1);
               } else {
-                MixedSupport122.performAction1603(integerArgument1, true);
+                MatchMusicAndLobbyRequests.sendMatchmakingPreferences(integerArgument1, true);
               }
             }
             LobbyGameAndFriendState.performAction1030(ValidationStatusIcon.sceneWidgetPart013State0002, true, integerArgument1, (byte) -127);

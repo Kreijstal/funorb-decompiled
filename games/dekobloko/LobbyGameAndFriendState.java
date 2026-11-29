@@ -174,8 +174,8 @@ final class LobbyGameAndFriendState {
               frameRemainderLocal105 = (integerLocal62 != 0);
               if (frameRemainderLocal105) {
                 integerLocal63 = EditableTextField.integerState0720;
-                for (integerLocal64 = 0; MixedSupport070.byteArrayState0011.length > integerLocal64; integerLocal64++) {
-                  MixedSupport070.byteArrayState0011[integerLocal64] = (byte) 0;
+                for (integerLocal64 = 0; DiscardPromptAndLobbyOptions.byteArrayState0011.length > integerLocal64; integerLocal64++) {
+                  DiscardPromptAndLobbyOptions.byteArrayState0011[integerLocal64] = (byte) 0;
                 }
               }
             }
@@ -216,15 +216,15 @@ final class LobbyGameAndFriendState {
               frameRemainderLocal105 = (integerLocal62 != 0);
               if (frameRemainderLocal105) {
                 integerLocal63 = EditableTextField.integerState0720;
-                for (integerLocal64 = 0; MixedSupport070.byteArrayState0011.length > integerLocal64; integerLocal64++) {
-                  MixedSupport070.byteArrayState0011[integerLocal64] = (byte) 0;
+                for (integerLocal64 = 0; DiscardPromptAndLobbyOptions.byteArrayState0011.length > integerLocal64; integerLocal64++) {
+                  DiscardPromptAndLobbyOptions.byteArrayState0011[integerLocal64] = (byte) 0;
                 }
               }
             }
           }
           if ((frameRemainderLocal104) &&
             (frameRemainderLocal105)) {
-            MixedSupport070.byteArrayState0011[integerLocal63 / 8] = (byte)LabeledWidgetContainer.bitwiseOr((int) MixedSupport070.byteArrayState0011[integerLocal63 / 8], 1 << integerLocal63 % 8);
+            DiscardPromptAndLobbyOptions.byteArrayState0011[integerLocal63 / 8] = (byte)LabeledWidgetContainer.bitwiseOr((int) DiscardPromptAndLobbyOptions.byteArrayState0011[integerLocal63 / 8], 1 << integerLocal63 % 8);
           }
           if (frameRemainderLocal104) {
             stackIntegerLocal12 = (!booleanArgument2) ? 0 : -1;
@@ -240,11 +240,11 @@ final class LobbyGameAndFriendState {
                 if (booleanArgument2) {
                   if (integerLocal62 == 0) {
                     if (integerLocal63 == -1) {
-                      for (integerLocal67 = 0; integerLocal67 < MixedSupport070.byteArrayState0011.length; integerLocal67++) {
-                        MixedSupport070.byteArrayState0011[integerLocal67] = (byte) 0;
+                      for (integerLocal67 = 0; integerLocal67 < DiscardPromptAndLobbyOptions.byteArrayState0011.length; integerLocal67++) {
+                        DiscardPromptAndLobbyOptions.byteArrayState0011[integerLocal67] = (byte) 0;
                       }
                     } else {
-                      MixedSupport070.byteArrayState0011[integerLocal63 / 8] = (byte)QuickChatParameterKind.bitwiseXor((int) MixedSupport070.byteArrayState0011[integerLocal63 / 8], 1 << PlayerBoardUpdateQueue.bitwiseAnd(integerLocal63, 7));
+                      DiscardPromptAndLobbyOptions.byteArrayState0011[integerLocal63 / 8] = (byte)QuickChatParameterKind.bitwiseXor((int) DiscardPromptAndLobbyOptions.byteArrayState0011[integerLocal63 / 8], 1 << PlayerBoardUpdateQueue.bitwiseAnd(integerLocal63, 7));
                     }
                   }
                 } else {
@@ -267,13 +267,13 @@ final class LobbyGameAndFriendState {
                     cachedSceneWidgetPart009Local1 = AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[1][integerLocal63 + 1];
                     stackSceneWidgetPart009Local14 = cachedSceneWidgetPart009Local1;
                     stackBooleanLocal15 = cachedSceneWidgetPart009Local1.booleanState0217;
-                    stackBooleanLocal16 = (0 == (MixedSupport070.byteArrayState0011[integerLocal67 / 8] & 1 << (7 & integerLocal67)));
+                    stackBooleanLocal16 = (0 == (DiscardPromptAndLobbyOptions.byteArrayState0011[integerLocal67 / 8] & 1 << (7 & integerLocal67)));
                     stackSceneWidgetPart009Local14.booleanState0217 = stackBooleanLocal15 & stackBooleanLocal16;
                   }
                 } else {
                   stackSceneWidgetPart009Local17 = AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[1][1 + integerLocal63];
                   stackIntegerLocal18 = -1;
-                  stackIntegerLocal19 = MixedSupport070.byteArrayState0011[integerLocal63 / 8] & 1 << (integerLocal63 & 7);
+                  stackIntegerLocal19 = DiscardPromptAndLobbyOptions.byteArrayState0011[integerLocal63 / 8] & 1 << (integerLocal63 & 7);
                   stackIntegerLocal20 = -1;
                   stackBooleanLocal21 = (stackIntegerLocal18 != (stackIntegerLocal19 ^ stackIntegerLocal20));
                   stackSceneWidgetPart009Local17.booleanState0217 = stackBooleanLocal21;
@@ -354,7 +354,7 @@ final class LobbyGameAndFriendState {
             }
           }
           integerLocal99 = 0;
-          for (integerLocal63 = 0; MixedSupport063.integerState0336 > integerLocal63; integerLocal63++) {
+          for (integerLocal63 = 0; LobbyConnectionAndDisplaySupport.integerState0336 > integerLocal63; integerLocal63++) {
             sceneWidgetPart009ArrayLocal91 = AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[4 + integerLocal63];
             sceneWidgetPart009ArrayLocal66 = sceneWidgetPart009ArrayLocal91;
             stackIntegerLocal40 = (!booleanArgument2) ? 0 : -1;
@@ -369,8 +369,8 @@ final class LobbyGameAndFriendState {
                 0 <= integerLocal67) {
                 if (AccountFlowStage.integerArrayArrayState0003 != null &&
                   null != AccountFlowStage.integerArrayArrayState0003[integerLocal63] &&
-                  0 < (AccountFlowStage.integerArrayArrayState0003[integerLocal63][integerLocal67] & ~MixedSupport127.integerState0793)) {
-                  integerLocal73 = LobbyContactRow.highestOneBit((byte) -93, ~MixedSupport127.integerState0793 & AccountFlowStage.integerArrayArrayState0003[integerLocal63][integerLocal67]);
+                  0 < (AccountFlowStage.integerArrayArrayState0003[integerLocal63][integerLocal67] & ~LobbyOptionAndOverlaySupport.integerState0793)) {
+                  integerLocal73 = LobbyContactRow.highestOneBit((byte) -93, ~LobbyOptionAndOverlaySupport.integerState0793 & AccountFlowStage.integerArrayArrayState0003[integerLocal63][integerLocal67]);
                   integerLocal72 = 1;
                 }
                 if (null != StartupArchiveLoadQueue.booleanArrayArrayState0001 &&
@@ -387,16 +387,16 @@ final class LobbyGameAndFriendState {
                     integerLocal70 = 1;
                   }
                   if (integerLocal74 != 0 &&
-                    !MixedSupport127.booleanState0191 &&
+                    !LobbyOptionAndOverlaySupport.booleanState0191 &&
                     Framebuffer.integerState0192 <= 0) {
                     integerLocal68 = 1;
                   }
                 }
-                if (null != MixedSupport062.integerArrayArrayState0012 &&
-                  MixedSupport062.integerArrayArrayState0012[integerLocal63] != null) {
-                  integerLocal103 = MixedSupport062.integerArrayArrayState0012[integerLocal63][integerLocal67];
+                if (null != ClientInputAndArtworkState.integerArrayArrayState0012 &&
+                  ClientInputAndArtworkState.integerArrayArrayState0012[integerLocal63] != null) {
+                  integerLocal103 = ClientInputAndArtworkState.integerArrayArrayState0012[integerLocal63][integerLocal67];
                   if (0 != integerLocal103 &&
-                    !MixedSupport127.booleanState0191 &&
+                    !LobbyOptionAndOverlaySupport.booleanState0191 &&
                     0 >= Framebuffer.integerState0192) {
                     integerLocal68 = 1;
                   }
@@ -444,15 +444,15 @@ final class LobbyGameAndFriendState {
                 StatefulWidgetPainter.integerArrayArrayState0004 != null && (!booleanArgument2 ||
                 !ClientNoticeAndMenuFrameState.booleanState0047)) {
                 if (null == SceneWidgetNode.byteArrayState0012) {
-                  NodeDequeCursor.booleanArrayState0009 = new boolean[MixedSupport063.integerState0336];
-                  SceneWidgetNode.byteArrayState0012 = new byte[MixedSupport063.integerState0336];
+                  NodeDequeCursor.booleanArrayState0009 = new boolean[LobbyConnectionAndDisplaySupport.integerState0336];
+                  SceneWidgetNode.byteArrayState0012 = new byte[LobbyConnectionAndDisplaySupport.integerState0336];
                 }
                 StartupLogoAndNoticeState.booleanState0052 = false;
                 LobbyRoomRow.booleanState0207 = false;
                 for (integerLocal2 = 0; integerLocal63 > integerLocal2; integerLocal2++) {
                   NodeDequeCursor.booleanArrayState0009[integerLocal2] = false;
                 }
-                MixedSupport127.performAction1629(-1, booleanArgument2, -1, 0, integerLocal67, integerLocal63, sceneWidgetPart013Argument1, false);
+                LobbyOptionAndOverlaySupport.checkLobbyOptionCombinations(-1, booleanArgument2, -1, 0, integerLocal67, integerLocal63, sceneWidgetPart013Argument1, false);
                 if (2 <= PasswordValidator.integerState0776 &&
                   InterfaceSpriteThemeBuilder.booleanArrayState0002[12]) {
                   LobbyRoomRow.booleanState0207 = true;
@@ -473,16 +473,16 @@ final class LobbyGameAndFriendState {
                 } else {
                   if (integerLocal67 == -1) {
                     for (integerLocal76 = integerLocal99; integerLocal76 < sceneWidgetPart009ArrayLocal91.length + integerLocal99 - 1; integerLocal76++) {
-                      MixedSupport134.byteArrayState0029[integerLocal76 / 8] = (byte)PlayerBoardUpdateQueue.bitwiseAnd((int) MixedSupport134.byteArrayState0029[integerLocal76 / 8], ~(1 << PlayerBoardUpdateQueue.bitwiseAnd(integerLocal76, 7)));
+                      ClientTextAndPackedDataSupport.byteArrayState0029[integerLocal76 / 8] = (byte)PlayerBoardUpdateQueue.bitwiseAnd((int) ClientTextAndPackedDataSupport.byteArrayState0029[integerLocal76 / 8], ~(1 << PlayerBoardUpdateQueue.bitwiseAnd(integerLocal76, 7)));
                     }
                   } else {
-                    MixedSupport134.byteArrayState0029[(integerLocal99 + integerLocal67) / 8] = (byte)QuickChatParameterKind.bitwiseXor((int) MixedSupport134.byteArrayState0029[(integerLocal99 + integerLocal67) / 8], 1 << PlayerBoardUpdateQueue.bitwiseAnd(integerLocal67 + integerLocal99, 7));
+                    ClientTextAndPackedDataSupport.byteArrayState0029[(integerLocal99 + integerLocal67) / 8] = (byte)QuickChatParameterKind.bitwiseXor((int) ClientTextAndPackedDataSupport.byteArrayState0029[(integerLocal99 + integerLocal67) / 8], 1 << PlayerBoardUpdateQueue.bitwiseAnd(integerLocal67 + integerLocal99, 7));
                   }
                 }
               }
               if (booleanArgument2 &&
                 integerLocal101 != 0) {
-                MixedSupport134.byteArrayState0029[(integerLocal99 + integerLocal67) / 8] = (byte)PlayerBoardUpdateQueue.bitwiseAnd((int) MixedSupport134.byteArrayState0029[(integerLocal99 + integerLocal67) / 8], ~(1 << PlayerBoardUpdateQueue.bitwiseAnd(integerLocal67 + integerLocal99, 7)));
+                ClientTextAndPackedDataSupport.byteArrayState0029[(integerLocal99 + integerLocal67) / 8] = (byte)PlayerBoardUpdateQueue.bitwiseAnd((int) ClientTextAndPackedDataSupport.byteArrayState0029[(integerLocal99 + integerLocal67) / 8], ~(1 << PlayerBoardUpdateQueue.bitwiseAnd(integerLocal67 + integerLocal99, 7)));
               }
               if (integerLocal67 >= 0 &&
                 sceneWidgetPart009Local75.booleanState0211) {
@@ -527,7 +527,7 @@ final class LobbyGameAndFriendState {
                     objectLocal80 = NetworkArchiveRequest.stringState0428;
                   } else {
                     if (integerLocal69 != 0) {
-                      integerLocal82 = -ReturnedShape.integerState0693 + MixedSupport062.integerArrayArrayState0012[integerLocal63][integerLocal67];
+                      integerLocal82 = -ReturnedShape.integerState0693 + ClientInputAndArtworkState.integerArrayArrayState0012[integerLocal63][integerLocal67];
                       if (integerLocal82 != 1) {
                         objectLocal80 = NodeHashTableIterator.substituteIndexedPlaceholders(81, GameBoardSet.stringState0138, new String[]{Integer.toString(integerLocal82)});
                       } else {
@@ -600,7 +600,7 @@ final class LobbyGameAndFriendState {
                 }
                 if (objectLocal80 != null) {
                   objectLocal80 = "<col=A00000>" + (String) (objectLocal80);
-                  stringLocal93 = MixedSupport063.replaceAllLiteral("<br>", (String) (objectLocal80), "<br><col=A00000>", 0);
+                  stringLocal93 = LobbyConnectionAndDisplaySupport.replaceAllLiteral("<br>", (String) (objectLocal80), "<br><col=A00000>", 0);
                   if (objectLocal79 != null) {
                     objectLocal79 = (String) (objectLocal79) + "<br>" + stringLocal93;
                   } else {
@@ -623,14 +623,14 @@ final class LobbyGameAndFriendState {
                   while (integerLocal88 < -1 + (sceneWidgetPart009ArrayLocal91.length + integerLocal99)) {
                     stackSceneWidgetPart009Local43 = sceneWidgetPart009Local75;
                     stackBooleanLocal44 = sceneWidgetPart009Local75.booleanState0217;
-                    stackBooleanLocal45 = (0 == (MixedSupport134.byteArrayState0029[integerLocal88 / 8] & 1 << (integerLocal88 & 7)));
+                    stackBooleanLocal45 = (0 == (ClientTextAndPackedDataSupport.byteArrayState0029[integerLocal88 / 8] & 1 << (integerLocal88 & 7)));
                     stackSceneWidgetPart009Local43.booleanState0217 = stackBooleanLocal44 & stackBooleanLocal45;
                     integerLocal88++;
                   }
                 } else {
                   stackSceneWidgetPart009Local46 = sceneWidgetPart009Local75;
                   stackIntegerLocal47 = -1;
-                  stackIntegerLocal48 = MixedSupport134.byteArrayState0029[(integerLocal67 + integerLocal99) / 8] & 1 << (integerLocal99 + integerLocal67 & 7);
+                  stackIntegerLocal48 = ClientTextAndPackedDataSupport.byteArrayState0029[(integerLocal67 + integerLocal99) / 8] & 1 << (integerLocal99 + integerLocal67 & 7);
                   stackIntegerLocal49 = -1;
                   stackBooleanLocal50 = (stackIntegerLocal47 != (stackIntegerLocal48 ^ stackIntegerLocal49));
                   stackSceneWidgetPart009Local46.booleanState0217 = stackBooleanLocal50;

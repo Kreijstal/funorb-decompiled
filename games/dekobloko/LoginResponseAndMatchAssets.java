@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport100 {
+final class LoginResponseAndMatchAssets {
     static RgbSprite rgbSpriteState0041;
     static boolean[] booleanArrayState0008;
     static RawSound rawSoundState0016;
@@ -10,7 +10,7 @@ final class MixedSupport100 {
     static String stringState0421;
     static double doubleState0002;
 
-    final static Boolean computeBoolean1238(int integerArgument1) {
+    final static Boolean consumePendingLoginResponseFlag(int integerArgument1) {
         Boolean booleanLocal1 = null;
         Boolean booleanLocal2;
         if (integerArgument1 != 24994) {
@@ -32,7 +32,7 @@ final class MixedSupport100 {
         rgbSpriteState0041 = null;
         rawSoundState0016 = null;
         if (byteArgument1 != 126) {
-          MixedSupport100.clearStaticReferences((byte) 95);
+          LoginResponseAndMatchAssets.clearStaticReferences((byte) 95);
         }
     }
 

@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport049 {
+final class InterfaceGeometryAndChatSupport {
     static boolean booleanState0058;
     static int integerState0262;
     static int integerState0263;
     static int integerState0264;
     static String stringState0205;
 
-    final static boolean computeBoolean0586(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
+    final static boolean containsPointInRectangle(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
         if (integerArgument1 != 17) {
           integerState0264 = -63;
           if (integerArgument7 > integerArgument3) {
@@ -45,10 +45,10 @@ final class MixedSupport049 {
         stringState0205 = null;
     }
 
-    final static void performAction0585(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, byte byteArgument7) {
+    final static void layoutQuickChatOverlay(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, byte byteArgument7) {
         FrameTimer.sceneWidgetState0055.setBoundsAndResetScroll(integerArgument3, 0, integerArgument5, integerArgument1, integerArgument6);
         if (null != AbuseReportPanel.sceneWidgetPart005State0002) {
-          AbuseReportPanel.sceneWidgetPart005State0002.layoutQuickChatMenu(integerArgument4, -MixedSupport073.integerState0416 + integerArgument4, integerArgument1, integerArgument2, (byte) -18, integerArgument1);
+          AbuseReportPanel.sceneWidgetPart005State0002.layoutQuickChatMenu(integerArgument4, -MatchSeedAndInterfaceState.integerState0416 + integerArgument4, integerArgument1, integerArgument2, (byte) -18, integerArgument1);
           if (byteArgument7 >= -83) {
             integerState0262 = -12;
             return;

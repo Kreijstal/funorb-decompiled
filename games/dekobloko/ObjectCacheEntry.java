@@ -43,7 +43,7 @@ abstract class ObjectCacheEntry extends DualNode {
           integerLocal1 = resourceArchiveArgument2.getGroupIdByName(-1, stringArgument3);
           integerLocal4 = -37 % ((byteArgument4 - 39) / 44);
           integerLocal3 = resourceArchiveArgument2.getFileIdByName(integerLocal1, 13030, stringArgument5);
-          stackRenderingSupport011Local5 = MixedSupport027.loadCoverageBitmapFontById(resourceArchiveArgument1, integerLocal1, integerLocal3, (byte) -75, resourceArchiveArgument2);
+          stackRenderingSupport011Local5 = BoardArtworkAndLabels.loadCoverageBitmapFontById(resourceArchiveArgument1, integerLocal1, integerLocal3, (byte) -75, resourceArchiveArgument2);
           return stackRenderingSupport011Local5;
         } catch (java.lang.RuntimeException caughtParameterLocal16) {
           caughtExceptionLocal15 = caughtParameterLocal16;
@@ -103,7 +103,7 @@ abstract class ObjectCacheEntry extends DualNode {
           if (SoftwareFramebuffer.mixedSupport132State0012 != StandardContentDialog.mixedSupport132State0009) {
             return false;
           }
-          longLocal7 = MixedSupport062.correctedCurrentTimeMillis(integerArgument2 + 4);
+          longLocal7 = ClientInputAndArtworkState.correctedCurrentTimeMillis(integerArgument2 + 4);
           if (ClientNoticeAndOverlaySupport.integerState0792 != 0 &&
             CheckboxWidget.integerState0150 < 0) {
             renderingSupport001Local9 = (DelayedInboundPacket) (ChatAndSpriteSupport.nodeDequeState0006.beginBackward((byte) -98));
@@ -128,7 +128,7 @@ abstract class ObjectCacheEntry extends DualNode {
           while (true) {
             if (0 > CheckboxWidget.integerState0150) {
               LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;
-              if (!MixedSupport098.computeBoolean1219(integerArgument2 + 25973, 1)) {
+              if (!LobbyPacketAndAccountSupport.readAvailablePacketBytes(integerArgument2 + 25973, 1)) {
                 return false;
               }
               CheckboxWidget.integerState0150 = LabeledWidgetContainer.cipherPacketBufferState0001.readCipheredByte((byte) 81);
@@ -147,8 +147,8 @@ abstract class ObjectCacheEntry extends DualNode {
               return true;
             }
             integerLocal10 = ClientNoticeAndOverlaySupport.integerState0792;
-            if (0.0 != MixedSupport100.doubleState0002) {
-              integerLocal10 = (int)((double)integerLocal10 + AbstractSprite.randomState0002.nextGaussian() * MixedSupport100.doubleState0002);
+            if (0.0 != LoginResponseAndMatchAssets.doubleState0002) {
+              integerLocal10 = (int)((double)integerLocal10 + AbstractSprite.randomState0002.nextGaussian() * LoginResponseAndMatchAssets.doubleState0002);
               if (integerLocal10 < 0) {
                 integerLocal10 = 0;
               }

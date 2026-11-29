@@ -316,7 +316,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               if (stringArgument1.length() == 0) {
                 stringLocal18 = stringLocal4 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               } else {
-                stringLocal18 = stringLocal4 + "; Expires=" + CipherPacketBuffer.formatGmtTimestamp((byte) 60, MixedSupport062.correctedCurrentTimeMillis(4) + 94608000000L) + "; Max-Age=" + 94608000L;
+                stringLocal18 = stringLocal4 + "; Expires=" + CipherPacketBuffer.formatGmtTimestamp((byte) 60, ClientInputAndArtworkState.correctedCurrentTimeMillis(4) + 94608000000L) + "; Max-Age=" + 94608000L;
               }
               JavaScriptBridge.evaluate((byte) -51, appletArgument3, "document.cookie=\"" + stringLocal18 + "\"");
             } catch (java.lang.Throwable caughtParameterLocal19) {
@@ -814,7 +814,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
     }
 
     final static IndexedSprite takeFirstDecodedIndexedSprite(int integerArgument1) {
-        IndexedSprite indexedSpriteLocal1 = new IndexedSprite(MixedSupport029.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[0], MenuEffectsAndRankingRequests.integerArrayState0047[0], ClientNoticeAndTextTables.integerArrayState0208[0], MixedSupport052.integerArrayState0054[0], TabbedPane.byteArrayArrayState0008[integerArgument1], GrowableIntArray.integerArrayState0152);
+        IndexedSprite indexedSpriteLocal1 = new IndexedSprite(ChatAndAccountState.integerState0181, ArchiveContainerDecoder.integerState0297, HighscorePlayerNameEntry.integerArrayState0206[0], MenuEffectsAndRankingRequests.integerArrayState0047[0], ClientNoticeAndTextTables.integerArrayState0208[0], StartupScreenshotAndLobbySupport.integerArrayState0054[0], TabbedPane.byteArrayArrayState0008[integerArgument1], GrowableIntArray.integerArrayState0152);
         AppletSessionCookie.clearSpriteDecodeBuffers(127);
         return indexedSpriteLocal1;
     }

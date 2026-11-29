@@ -26,10 +26,10 @@ final class StartupFrameRenderer {
               GameSession.drawStartupLogoAnimation(240, 320, integerArgument3 ^ -21986);
               BirthDateChatEnableForm.drawFramebufferToCanvas(1, 0, 0, canvasArgument1);
             } else {
-              if (MixedSupport052.integerState0269 != 0) {
+              if (StartupScreenshotAndLobbySupport.integerState0269 != 0) {
                 DisplayNameSelectionPanel.drawClientStartupOverlay(true, canvasArgument1);
               } else {
-                MixedSupport127.performAction1631(false, booleanArgument2, 78);
+                LobbyOptionAndOverlaySupport.drawAccountOverlayWithBackdrop(false, booleanArgument2, 78);
                 BirthDateChatEnableForm.drawFramebufferToCanvas(1, 0, 0, canvasArgument1);
               }
             }

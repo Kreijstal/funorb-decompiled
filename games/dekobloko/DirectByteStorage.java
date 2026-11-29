@@ -44,7 +44,7 @@ final class DirectByteStorage extends ByteStorage {
           InterfaceSpriteThemeBuilder.bitmapFontState0006 = (BitmapFont) ((Object) ObjectCacheEntry.loadCoverageBitmapFontByName(resourceArchiveArgument3, resourceArchiveArgument1, "commonui", (byte) 110, "arezzo12"));
           MenuBackgroundState.bitmapFontState0015 = (BitmapFont) ((Object) ObjectCacheEntry.loadCoverageBitmapFontByName(resourceArchiveArgument3, resourceArchiveArgument1, "commonui", (byte) 93, "arezzo14"));
           GameMenuOption.bitmapFontState0012 = (BitmapFont) ((Object) ObjectCacheEntry.loadCoverageBitmapFontByName(resourceArchiveArgument3, resourceArchiveArgument1, "commonui", (byte) -121, "arezzo14bold"));
-          rgbSpriteLocal1 = new RgbSprite(resourceArchiveArgument2.getFileByName(0, "", "button.gif"), (java.awt.Component) ((Object) GameDomainSupport004.canvasState0001));
+          rgbSpriteLocal1 = new RgbSprite(resourceArchiveArgument2.getFileByName(0, "", "button.gif"), (java.awt.Component) ((Object) AchievementsAndQuickChatState.canvasState0001));
           GameApplet.loadNamedIndexedSprite("dropdown", resourceArchiveArgument1, "commonui", (byte) 73);
           indexedSpriteArrayLocal2 = ResizableModalDialog.loadIndexedSpriteFramesByName("screen_options", resourceArchiveArgument1, false, "commonui");
           NameSuggestionsPanel.indexedSpriteArrayState0002 = new IndexedSprite[4];
@@ -66,7 +66,7 @@ final class DirectByteStorage extends ByteStorage {
             indexedSpriteArrayLocal7 = indexedSpriteArrayArrayLocal3[integerLocal14];
             IndexedSprite[] indexedSpriteArrayLocal18 = indexedSpriteArrayLocal7;
             for (integerLocal8 = 0; indexedSpriteArrayLocal7.length > integerLocal8; integerLocal8++) {
-              indexedSpriteArrayLocal7[integerLocal8] = MixedSupport052.copyIndexedSpriteWithPalette(0, integerArrayArrayLocal4[integerLocal8], indexedSpriteArrayLocal2[integerLocal14]);
+              indexedSpriteArrayLocal7[integerLocal8] = StartupScreenshotAndLobbySupport.copyIndexedSpriteWithPalette(0, integerArrayArrayLocal4[integerLocal8], indexedSpriteArrayLocal2[integerLocal14]);
             }
           }
           integerLocal17 = rgbSpriteLocal1.integerState0255;

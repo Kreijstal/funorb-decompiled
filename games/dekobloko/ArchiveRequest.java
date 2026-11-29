@@ -39,14 +39,14 @@ abstract class ArchiveRequest extends DualNode {
           if (2 == TextHotspotBounds.integerState0585 &&
             !ChatMessage.computeBoolean0666((byte) -53)) {
             if (!WhirlpoolHasher.isFriendByName(TextLayout.stringState0081, 3)) {
-              objectLocal5 = NodeHashTableIterator.substituteIndexedPlaceholders(96, DraggableWidgetContainer.stringState0496, new String[]{MixedSupport029.stringState0149});
+              objectLocal5 = NodeHashTableIterator.substituteIndexedPlaceholders(96, DraggableWidgetContainer.stringState0496, new String[]{ChatAndAccountState.stringState0149});
               if (integerLocal14 != 0) {
-                objectLocal5 = NodeHashTableIterator.substituteIndexedPlaceholders(87, DisplayMode.stringState0105, new String[]{MixedSupport029.stringState0149});
+                objectLocal5 = NodeHashTableIterator.substituteIndexedPlaceholders(87, DisplayMode.stringState0105, new String[]{ChatAndAccountState.stringState0149});
               }
             } else {
-              objectLocal5 = NodeHashTableIterator.substituteIndexedPlaceholders(87, DisplayMode.stringState0105, new String[]{MixedSupport029.stringState0149});
+              objectLocal5 = NodeHashTableIterator.substituteIndexedPlaceholders(87, DisplayMode.stringState0105, new String[]{ChatAndAccountState.stringState0149});
             }
-            if (GameDomainSupport004.booleanState0087) {
+            if (AchievementsAndQuickChatState.booleanState0087) {
               ContentTransitionDialog.addLocalChatMessage((String) null, (String) null, (String) (objectLocal5), (byte) 125, 2, 0);
               ProgressDialog.performAction1393(13);
             }
@@ -66,7 +66,7 @@ abstract class ArchiveRequest extends DualNode {
             integerLocal10 = TextHotspotBounds.integerState0585;
             integerLocal11 = 0;
             if (integerLocal10 == 2) {
-              stringLocal8 = NodeHashTableIterator.substituteIndexedPlaceholders(81, ArchiveHandshakeAndRasterSupport.stringState0388, new String[]{MixedSupport029.stringState0149});
+              stringLocal8 = NodeHashTableIterator.substituteIndexedPlaceholders(81, ArchiveHandshakeAndRasterSupport.stringState0388, new String[]{ChatAndAccountState.stringState0149});
               stringLocal12 = NodeHashTableIterator.substituteIndexedPlaceholders(125, CacheWorkQueue.stringState0266, new String[]{stringLocal6});
               integerLocal11 = -485 + ContextualClientException.sceneWidgetState0057.integerState0896 + AccountCreationResultPanel.sceneWidgetState0150.integerState0896 - (-LevelProgressUpdate.bitmapFontState0013.stringWidth(stringLocal12) + LevelProgressUpdate.bitmapFontState0013.stringWidth(stringLocal8));
               if (0 > integerLocal11) {
@@ -78,7 +78,7 @@ abstract class ArchiveRequest extends DualNode {
               if (0 == integerLocal10) {
                 if (AccountValidationResult.sceneWidgetPart013State0001 == null &&
                   EmailFormatValidator.booleanState0077) {
-                  stringLocal8 = "[" + MixedSupport127.stringState0554 + "] ";
+                  stringLocal8 = "[" + LobbyOptionAndOverlaySupport.stringState0554 + "] ";
                 }
                 if (null != AccountValidationResult.sceneWidgetPart013State0001) {
                   boolean sharedTailLocal16 = (!(KeyboardEventState.booleanState0224) ||
@@ -135,7 +135,7 @@ abstract class ArchiveRequest extends DualNode {
               ContextualClientException.sceneWidgetState0057.booleanState0218 = false;
             }
             if (ContextualClientException.sceneWidgetState0057.booleanState0218) {
-              objectLocal4 = NodeHashTableIterator.substituteIndexedPlaceholders(126, MenuTransitionTimer.stringState0590, new String[]{stringLocal6, MixedSupport029.stringState0149});
+              objectLocal4 = NodeHashTableIterator.substituteIndexedPlaceholders(126, MenuTransitionTimer.stringState0590, new String[]{stringLocal6, ChatAndAccountState.stringState0149});
             }
           }
           integerLocal7 = 125 % ((30 - integerArgument1) / 41);

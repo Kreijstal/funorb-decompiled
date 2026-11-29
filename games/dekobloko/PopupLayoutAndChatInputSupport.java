@@ -20,7 +20,7 @@ final class PopupLayoutAndChatInputSupport {
         if (byteArgument1 <= 50) {
           return false;
         }
-        longLocal1 = MixedSupport062.correctedCurrentTimeMillis(4);
+        longLocal1 = ClientInputAndArtworkState.correctedCurrentTimeMillis(4);
         longLocal2 = -MouseInput.longState0054 + longLocal1;
         if (longLocal2 > 30000L) {
           AccountFlowStage.integerState0030 = 0;

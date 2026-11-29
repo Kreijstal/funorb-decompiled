@@ -145,7 +145,7 @@ class PacketBuffer extends HashNode {
         if (byteArgument1 != -15) {
           return 11;
         }
-        int integerLocal1 = MixedSupport098.computeCrc32(this.payload, this.position, -109, integerArgument2);
+        int integerLocal1 = LobbyPacketAndAccountSupport.computeCrc32(this.payload, this.position, -109, integerArgument2);
         this.writeInt(integerLocal1, false);
         return integerLocal1;
     }
@@ -164,7 +164,7 @@ class PacketBuffer extends HashNode {
         } while (this.payload[integerLocal1] != 0);
         integerLocal3 = -1 - integerLocal2 + this.position;
         if (integerLocal3 != 0) {
-          return MixedSupport133.decodeCp1252(this.payload, 0, integerLocal2, integerLocal3);
+          return ModelDecodingAndLobbyLabels.decodeCp1252(this.payload, 0, integerLocal2, integerLocal3);
         }
         return "";
     }
@@ -182,7 +182,7 @@ class PacketBuffer extends HashNode {
 
     final boolean checkCrc32(int integerArgument1) {
         this.position = this.position - 4;
-        int integerLocal1 = MixedSupport098.computeCrc32(this.payload, this.position, -112, integerArgument1);
+        int integerLocal1 = LobbyPacketAndAccountSupport.computeCrc32(this.payload, this.position, -112, integerArgument1);
         int integerLocal2 = this.readInt(7553);
         if (integerLocal1 != integerLocal2) {
           return false;
@@ -477,7 +477,7 @@ class PacketBuffer extends HashNode {
           booleanState0228 = true;
         }
         if (integerLocal4 != 0) {
-          return MixedSupport133.decodeCp1252(this.payload, 0, integerLocal3, integerLocal4);
+          return ModelDecodingAndLobbyLabels.decodeCp1252(this.payload, 0, integerLocal3, integerLocal4);
         }
         return "";
     }

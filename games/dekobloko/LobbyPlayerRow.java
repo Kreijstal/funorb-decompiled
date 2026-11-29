@@ -36,7 +36,7 @@ final class LobbyPlayerRow extends SceneWidget {
         RuntimeException caughtExceptionLocal7 = null;
         try {
           if (integerArgument2 == 0) {
-            stackIntegerLocal3 = MixedSupport098.computeCrc32(byteArrayArgument3, integerArgument1, integerArgument2 - 112, 0);
+            stackIntegerLocal3 = LobbyPacketAndAccountSupport.computeCrc32(byteArrayArgument3, integerArgument1, integerArgument2 - 112, 0);
             return stackIntegerLocal3;
           }
           stackIntegerLocal2 = -27;
@@ -135,8 +135,8 @@ final class LobbyPlayerRow extends SceneWidget {
         }
         try {
           BirthDateValidator.detachMouseListeners((byte) -35, (java.awt.Component) ((Object) canvasArgument2));
-          if (MixedSupport127.mouseWheelInputState0001 != null) {
-            MixedSupport127.mouseWheelInputState0001.detachFromComponent(68, (java.awt.Component) ((Object) canvasArgument2));
+          if (LobbyOptionAndOverlaySupport.mouseWheelInputState0001 != null) {
+            LobbyOptionAndOverlaySupport.mouseWheelInputState0001.detachFromComponent(68, (java.awt.Component) ((Object) canvasArgument2));
           }
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "tj.C(" + booleanArgument1 + ',' + (canvasArgument2 != null ? "{...}" : "null") + ')');
@@ -159,7 +159,7 @@ final class LobbyPlayerRow extends SceneWidget {
         AppletPageNavigation.sceneWidgetState0003 = new SceneWidget(0L, (SceneWidget) null);
         if (!ChatHistoryAndReportState.booleanState0133) {
           AppletPageNavigation.sceneWidgetState0003.addChild(AbstractSprite.sceneWidgetState0039, -16834);
-          DisplayMode.mixedSupport006State0001 = new LobbySocialTabs(MixedSupport127.stringState0554, AppletPageNavigation.sceneWidgetState0003);
+          DisplayMode.mixedSupport006State0001 = new LobbySocialTabs(LobbyOptionAndOverlaySupport.stringState0554, AppletPageNavigation.sceneWidgetState0003);
           ValidationStatusIcon.sceneWidgetState0035 = new SceneWidget(0L, (SceneWidget) null);
           ValidationStatusIcon.sceneWidgetState0035.addChild(DisplayMode.mixedSupport006State0001.sceneWidgetPart011State0001, -16834);
           ValidationStatusIcon.sceneWidgetState0035.addChild(IterableNodeCollection.sceneWidgetState0126, -16834);
@@ -168,7 +168,7 @@ final class LobbyPlayerRow extends SceneWidget {
         }
         AppletPageNavigation.sceneWidgetState0003.addChild(DirectByteStorage.sceneWidgetState0034, -16834);
         AppletPageNavigation.sceneWidgetState0003.addChild(AbstractSprite.sceneWidgetState0039, -16834);
-        DisplayMode.mixedSupport006State0001 = new LobbySocialTabs(MixedSupport127.stringState0554, AppletPageNavigation.sceneWidgetState0003);
+        DisplayMode.mixedSupport006State0001 = new LobbySocialTabs(LobbyOptionAndOverlaySupport.stringState0554, AppletPageNavigation.sceneWidgetState0003);
         ValidationStatusIcon.sceneWidgetState0035 = new SceneWidget(0L, (SceneWidget) null);
         ValidationStatusIcon.sceneWidgetState0035.addChild(DisplayMode.mixedSupport006State0001.sceneWidgetPart011State0001, -16834);
         ValidationStatusIcon.sceneWidgetState0035.addChild(IterableNodeCollection.sceneWidgetState0126, -16834);

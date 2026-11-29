@@ -111,7 +111,7 @@ final class LobbyPanelRenderer {
                 ((SceneWidget) (Object) stackSceneWidgetLocal16).drawWidgetInFullRaster(stackIntegerLocal17, stackBooleanLocal18);
               }
             } else {
-              if (MixedSupport121.integerState0778 > 0) {
+              if (MatchOptionsAndSpecialTileArt.integerState0778 > 0) {
                 if (null == LobbyRoomRow.rgbSpriteState0062) {
                   stackSceneWidgetLocal25 = IsaacRandom.sceneWidgetState0023;
                   stackIntegerLocal26 = integerArgument2 ^ 1141039778;
@@ -168,7 +168,7 @@ final class LobbyPanelRenderer {
             ((SceneWidget) (Object) stackSceneWidgetLocal58).drawWidgetInFullRaster(stackIntegerLocal59, stackBooleanLocal60);
           }
         } else {
-          if (MixedSupport121.integerState0778 > 0) {
+          if (MatchOptionsAndSpecialTileArt.integerState0778 > 0) {
             if (null == LobbyRoomRow.rgbSpriteState0062) {
               stackSceneWidgetLocal37 = IsaacRandom.sceneWidgetState0023;
               stackIntegerLocal38 = integerArgument2 ^ 1141039778;

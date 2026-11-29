@@ -25,8 +25,8 @@ final class LobbyPanelTransitions {
               if (DelayedInboundPacket.integerState0064 > 0) {
                 DelayedInboundPacket.integerState0064 = DelayedInboundPacket.integerState0064 - 1;
               } else {
-                if (MixedSupport121.integerState0778 > 0) {
-                  MixedSupport121.integerState0778 = MixedSupport121.integerState0778 - 1;
+                if (MatchOptionsAndSpecialTileArt.integerState0778 > 0) {
+                  MatchOptionsAndSpecialTileArt.integerState0778 = MatchOptionsAndSpecialTileArt.integerState0778 - 1;
                 }
               }
             }
@@ -37,8 +37,8 @@ final class LobbyPanelTransitions {
                 if (DelayedInboundPacket.integerState0064 > 0) {
                   DelayedInboundPacket.integerState0064 = DelayedInboundPacket.integerState0064 - 1;
                 } else {
-                  if (MixedSupport121.integerState0778 > 0) {
-                    MixedSupport121.integerState0778 = MixedSupport121.integerState0778 - 1;
+                  if (MatchOptionsAndSpecialTileArt.integerState0778 > 0) {
+                    MatchOptionsAndSpecialTileArt.integerState0778 = MatchOptionsAndSpecialTileArt.integerState0778 - 1;
                   } else {
                     if (CheckboxWidget.integerState0149 > GuestPlayConfirmationForm.integerState0437) {
                       if (GuestPlayConfirmationForm.integerState0437 == 0) {
@@ -52,8 +52,8 @@ final class LobbyPanelTransitions {
                 if (GuestPlayConfirmationForm.integerState0437 > 0) {
                   GuestPlayConfirmationForm.integerState0437 = GuestPlayConfirmationForm.integerState0437 - 1;
                 } else {
-                  if (MixedSupport121.integerState0778 > 0) {
-                    MixedSupport121.integerState0778 = MixedSupport121.integerState0778 - 1;
+                  if (MatchOptionsAndSpecialTileArt.integerState0778 > 0) {
+                    MatchOptionsAndSpecialTileArt.integerState0778 = MatchOptionsAndSpecialTileArt.integerState0778 - 1;
                   } else {
                     if (CheckboxWidget.integerState0149 > DelayedInboundPacket.integerState0064) {
                       if (0 == DelayedInboundPacket.integerState0064) {
@@ -71,11 +71,11 @@ final class LobbyPanelTransitions {
                 if (0 < DelayedInboundPacket.integerState0064) {
                   DelayedInboundPacket.integerState0064 = DelayedInboundPacket.integerState0064 - 1;
                 } else {
-                  if (MixedSupport121.integerState0778 < CheckboxWidget.integerState0149) {
-                    if (MixedSupport121.integerState0778 == 0) {
+                  if (MatchOptionsAndSpecialTileArt.integerState0778 < CheckboxWidget.integerState0149) {
+                    if (MatchOptionsAndSpecialTileArt.integerState0778 == 0) {
                       AbuseReportPanel.buildInGameSocialPanels(0, false);
                     }
-                    MixedSupport121.integerState0778 = MixedSupport121.integerState0778 + 1;
+                    MatchOptionsAndSpecialTileArt.integerState0778 = MatchOptionsAndSpecialTileArt.integerState0778 + 1;
                   }
                 }
               }

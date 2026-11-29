@@ -166,7 +166,7 @@ abstract class TextLayout {
           return IntrusiveNodeHashTable.stringState0365;
         }
         if (!MenuSelectionInput.resourceArchiveState0021.tryLoadGroupByName("commonui", (byte) 118)) {
-          return MixedSupport013.stringState0064 + " - " + MenuSelectionInput.resourceArchiveState0021.getGroupLoadPercentByName(-128, "commonui") + "%";
+          return LobbyActionsAndArtworkSupport.stringState0064 + " - " + MenuSelectionInput.resourceArchiveState0021.getGroupLoadPercentByName(-128, "commonui") + "%";
         }
         if (!PcmPlayerService.resourceArchiveState0020.ensureIndexLoaded((byte) 121)) {
           return Js5ArchiveManager.stringState0361;
@@ -175,7 +175,7 @@ abstract class TextLayout {
           TextLayout.getStartupLoadingStatusText(-68);
         }
         if (!PcmPlayerService.resourceArchiveState0020.tryLoadGroupByName("commonui", (byte) 124)) {
-          return MixedSupport133.stringState0574 + " - " + PcmPlayerService.resourceArchiveState0020.getGroupLoadPercentByName(-125, "commonui") + "%";
+          return ModelDecodingAndLobbyLabels.stringState0574 + " - " + PcmPlayerService.resourceArchiveState0020.getGroupLoadPercentByName(-125, "commonui") + "%";
         }
         if (!StandardContentDialog.resourceArchiveState0016.ensureIndexLoaded((byte) 121)) {
           return QuickChatHelpPanel.stringState0058;

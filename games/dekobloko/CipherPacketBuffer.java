@@ -96,7 +96,7 @@ final class CipherPacketBuffer extends PacketBuffer {
           for (integerLocal1 = 0; integerLocal1 < 6; integerLocal1++) {
             integerLocal6 = 245 * (integerLocal1 % 2) + (80 + integerArgument1);
             UiTextAndColourSupport.drawOutlinedText(integerLocal3 + 14, 256, 16777215, SecondaryNodeHashTable.stringArrayArrayState0006[integerLocal1][0], integerLocal6, SceneWidget.renderingSupport009State0007);
-            MixedSupport121.computeRgbSprite1601(true, integerLocal1).drawScaled(integerLocal6 + integerArgument1, 20 + integerLocal3, 18, 18);
+            MatchOptionsAndSpecialTileArt.getThemedSpecialTileSprite(true, integerLocal1).drawScaled(integerLocal6 + integerArgument1, 20 + integerLocal3, 18, 18);
             integerLocal7 = EmailDomainLabelValidator.drawOutlinedWrappedText(211, 0, integerLocal3 + 20, SecondaryNodeHashTable.stringArrayArrayState0006[integerLocal1][1], 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -128, 0, integerLocal6 + 24);
             if (integerLocal5 < integerLocal7) {
               integerLocal5 = integerLocal7;
@@ -133,8 +133,8 @@ final class CipherPacketBuffer extends PacketBuffer {
           if (DelayedInboundPacket.integerState0064 > 0) {
             DelayedInboundPacket.integerState0064 = DelayedInboundPacket.integerState0064 - 1;
           } else {
-            if (MixedSupport121.integerState0778 > 0) {
-              MixedSupport121.integerState0778 = MixedSupport121.integerState0778 - 1;
+            if (MatchOptionsAndSpecialTileArt.integerState0778 > 0) {
+              MatchOptionsAndSpecialTileArt.integerState0778 = MatchOptionsAndSpecialTileArt.integerState0778 - 1;
             }
           }
         }
@@ -144,8 +144,8 @@ final class CipherPacketBuffer extends PacketBuffer {
         if (DelayedInboundPacket.integerState0064 > 0) {
           BirthDateValidator.performAction1350(DelayedInboundPacket.integerState0064, 114);
         }
-        if (!(MixedSupport121.integerState0778 <= 0)) {
-          BirthDateValidator.performAction1350(MixedSupport121.integerState0778, 112);
+        if (!(MatchOptionsAndSpecialTileArt.integerState0778 <= 0)) {
+          BirthDateValidator.performAction1350(MatchOptionsAndSpecialTileArt.integerState0778, 112);
         }
         if (integerArgument1 != -4840) {
           CipherPacketBuffer.resetStaticState((byte) 73);
@@ -238,17 +238,17 @@ final class CipherPacketBuffer extends PacketBuffer {
     }
 
     final static String formatGmtTimestamp(byte byteArgument1, long longArgument2) {
-        MixedSupport029.calendarState0001.setTime(new Date(longArgument2));
-        int integerLocal1 = MixedSupport029.calendarState0001.get(7);
-        int integerLocal2 = MixedSupport029.calendarState0001.get(5);
-        int integerLocal3 = MixedSupport029.calendarState0001.get(2);
-        int integerLocal4 = MixedSupport029.calendarState0001.get(1);
-        int integerLocal5 = MixedSupport029.calendarState0001.get(11);
+        ChatAndAccountState.calendarState0001.setTime(new Date(longArgument2));
+        int integerLocal1 = ChatAndAccountState.calendarState0001.get(7);
+        int integerLocal2 = ChatAndAccountState.calendarState0001.get(5);
+        int integerLocal3 = ChatAndAccountState.calendarState0001.get(2);
+        int integerLocal4 = ChatAndAccountState.calendarState0001.get(1);
+        int integerLocal5 = ChatAndAccountState.calendarState0001.get(11);
         if (byteArgument1 != 60) {
           CipherPacketBuffer.formatGmtTimestamp((byte) -1, 45L);
         }
-        int integerLocal6 = MixedSupport029.calendarState0001.get(12);
-        int integerLocal7 = MixedSupport029.calendarState0001.get(13);
+        int integerLocal6 = ChatAndAccountState.calendarState0001.get(12);
+        int integerLocal7 = ChatAndAccountState.calendarState0001.get(13);
         return ClientNoticeAndTextTables.stringArrayState0048[-1 + integerLocal1] + ", " + integerLocal2 / 10 + integerLocal2 % 10 + "-" + ProxyAuthenticationRequiredException.stringArrayState0004[integerLocal3] + "-" + integerLocal4 + " " + integerLocal5 / 10 + integerLocal5 % 10 + ":" + integerLocal6 / 10 + integerLocal6 % 10 + ":" + integerLocal7 / 10 + integerLocal7 % 10 + " GMT";
     }
 

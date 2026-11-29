@@ -535,7 +535,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
           if (integerLocal10 == 0) {
             if (null == LobbyPanelTransitions.secondaryNodeHashTableState0001) {
               LobbyPanelTransitions.secondaryNodeHashTableState0001 = new SecondaryNodeHashTable(128);
-              MixedSupport029.integerState0182 = 0;
+              ChatAndAccountState.integerState0182 = 0;
             }
             stackIntegerLocal3 = (cipherPacketBufferLocal8.readUnsignedByte((byte) -111) != 1) ? 0 : 1;
             integerLocal12 = stackIntegerLocal3;
@@ -562,8 +562,8 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
             if (sceneWidgetPart014Local16 == null) {
               sceneWidgetPart014Local16 = new LobbyContactRow();
               LobbyPanelTransitions.secondaryNodeHashTableState0001.put(sceneWidgetPart014Local16, -1, (long)stringLocal19.hashCode());
-              integerLocal1 = MixedSupport029.integerState0182;
-              MixedSupport029.integerState0182 = MixedSupport029.integerState0182 + 1;
+              integerLocal1 = ChatAndAccountState.integerState0182;
+              ChatAndAccountState.integerState0182 = ChatAndAccountState.integerState0182 + 1;
               sceneWidgetPart014Local16.integerState0920 = integerLocal1;
               CipherPacketBuffer.nodeDequeState0033.addFirst(sceneWidgetPart014Local16, 2777);
             }
@@ -607,9 +607,9 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
           }
           stringLocal22 = cipherPacketBufferLocal8.readNullTerminatedString((byte) -38);
           stringLocal23 = cipherPacketBufferLocal8.readNullTerminatedString((byte) -38);
-          sceneWidgetPart014Local24 = MixedSupport029.findFriendByName(stringLocal22, (byte) -109);
+          sceneWidgetPart014Local24 = ChatAndAccountState.findFriendByName(stringLocal22, (byte) -109);
           if (null == sceneWidgetPart014Local24) {
-            sceneWidgetPart014Local24 = MixedSupport029.findFriendByName(stringLocal23, (byte) 71);
+            sceneWidgetPart014Local24 = ChatAndAccountState.findFriendByName(stringLocal23, (byte) 71);
             if (null != sceneWidgetPart014Local24) {
               LobbyGameAndFriendState.secondaryNodeHashTableState0003.put(sceneWidgetPart014Local24, -1, (long)ComponentContainer.normalizeAccountName((CharSequence) ((Object) stringLocal22), (byte) 2).hashCode());
             }
@@ -972,7 +972,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
           if (Character.isISOControl(characterArgument1)) {
             return false;
           }
-          if (MixedSupport063.isAsciiLetterOrDigit(-8241, characterArgument1)) {
+          if (LobbyConnectionAndDisplaySupport.isAsciiLetterOrDigit(-8241, characterArgument1)) {
             return true;
           }
           characterArrayLocal1 = ProxySocketFactory.characterArrayState0008;
