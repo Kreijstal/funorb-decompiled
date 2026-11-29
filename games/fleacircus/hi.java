@@ -15,9 +15,9 @@ final class hi extends IntrusiveNode {
     final static boolean isGameOverlayOpen(byte param0) {
         if (param0 != -72) {
           field_p = (PcmSample) null;
-          return d.field_L;
+          return MarkerSlider.field_L;
         }
-        return d.field_L;
+        return MarkerSlider.field_L;
     }
 
     final static void clearSessionCookieAndReload(byte param0, java.applet.Applet param1) {

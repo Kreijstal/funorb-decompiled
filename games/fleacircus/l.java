@@ -51,10 +51,10 @@ final class l {
           if (param1 != -91) {
             return;
           }
-          vg.field_I = new int[UsernameLoginCredentials.field_l];
+          BeveledMenuButton.field_I = new int[UsernameLoginCredentials.field_l];
           NetworkGameClient.field_t = new byte[UsernameLoginCredentials.field_l][];
           DebouncedFieldValidator.field_i = new boolean[UsernameLoginCredentials.field_l];
-          of.field_d = new byte[UsernameLoginCredentials.field_l][];
+          ArchiveLoadProgress.field_d = new byte[UsernameLoginCredentials.field_l][];
           NameSuggestionsPanel.field_H = new int[UsernameLoginCredentials.field_l];
           ob.field_a = new int[UsernameLoginCredentials.field_l];
           b.field_b = new int[UsernameLoginCredentials.field_l];
@@ -63,7 +63,7 @@ final class l {
           ArchiveSourceManager.field_k = var17.readUnsignedShort((byte) -49);
           var3 = 1 + (255 & var17.readUnsignedByte(false));
           for (var4 = 0; UsernameLoginCredentials.field_l > var4; var4++) {
-            vg.field_I[var4] = var16.readUnsignedShort((byte) 62);
+            BeveledMenuButton.field_I[var4] = var16.readUnsignedShort((byte) 62);
           }
           for (var4Lifetime1 = 0; UsernameLoginCredentials.field_l > var4Lifetime1; var4Lifetime1++) {
             b.field_b[var4Lifetime1] = var17.readUnsignedShort((byte) -124);
@@ -90,7 +90,7 @@ final class l {
             var20 = new byte[var7];
             var18 = var20;
             var8 = var18;
-            of.field_d[var4Lifetime5] = var20;
+            ArchiveLoadProgress.field_d[var4Lifetime5] = var20;
             var21 = new byte[var7];
             var19 = var21;
             var9 = var19;

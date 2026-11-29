@@ -7,7 +7,7 @@ final class GzipDecompressor {
     static ModalDialogHost field_a;
     private java.util.zip.Inflater field_c;
     static int field_e;
-    static mf field_b;
+    static FireworkEmitter field_b;
     static int field_d;
 
     public GzipDecompressor() {
@@ -23,7 +23,7 @@ final class GzipDecompressor {
     }
 
     final static void a(int param0) {
-        DisplayNameSelectionPanel.field_M = TextHotspotBounds.c((byte) 105);
+        DisplayNameSelectionPanel.field_M = TextHotspotBounds.getDefaultWidgetTheme((byte) 105);
         nb.field_a = new ModalDialogHost();
         WhirlpoolHasher.a(true, true, 30);
         if (param0 >= -53) {
@@ -92,7 +92,7 @@ final class GzipDecompressor {
 
     public static void clearStaticReferences(byte param0) {
         if (param0 != -3) {
-          field_b = (mf) null;
+          field_b = (FireworkEmitter) null;
           field_a = null;
           field_b = null;
           return;

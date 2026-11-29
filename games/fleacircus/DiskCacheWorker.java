@@ -57,10 +57,10 @@ final class DiskCacheWorker implements Runnable {
           if (!param2) {
             return;
           }
-          if (ib.field_k >= 10) {
+          if (MarkerSliderPainter.field_k >= 10) {
             if (wh.b(27415)) {
               if (bh.field_t != 0) {
-                bg.a((byte) -66, param0);
+                bg.drawStartupProgressFrame((byte) -66, param0);
               } else {
                 pd.a(param1, false, 0);
                 be.drawRasterToCanvas(0, param0, (byte) -61, 0);

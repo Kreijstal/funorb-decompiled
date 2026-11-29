@@ -35,16 +35,16 @@ final class nb {
                 ReflectionCheckRequest.field_x = null;
               }
             }
-            if (mf.field_a != null) {
+            if (FireworkEmitter.field_a != null) {
               var1_int = 0;
               for (var2 = 0; var2 < 2; var2++) {
-                if (mf.field_a[var2] == null) {
-                  mf.field_a[var2] = TextLineMetrics.a(var2, 1, 5, 124);
+                if (FireworkEmitter.field_a[var2] == null) {
+                  FireworkEmitter.field_a[var2] = TextLineMetrics.a(var2, 1, 5, 124);
                 }
-                if (mf.field_a[var2] != null &&
-                  mf.field_a[var2].field_p) {
-                  if (mf.field_a[var2].field_m[0] > hj.field_a[var2]) {
-                    hj.field_a[var2] = mf.field_a[var2].field_m[0];
+                if (FireworkEmitter.field_a[var2] != null &&
+                  FireworkEmitter.field_a[var2].field_p) {
+                  if (FireworkEmitter.field_a[var2].field_m[0] > hj.field_a[var2]) {
+                    hj.field_a[var2] = FireworkEmitter.field_a[var2].field_m[0];
                   }
                   var1_int++;
                 }
@@ -52,7 +52,7 @@ final class nb {
               if (var1_int != 2) {
                 return;
               }
-              mf.field_a = null;
+              FireworkEmitter.field_a = null;
               return;
             }
           }

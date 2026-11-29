@@ -140,12 +140,12 @@ final class me implements ComponentLayout {
         RgbSprite[] var2 = new RgbSprite[UsernameLoginCredentials.field_l];
         for (var3 = 0; UsernameLoginCredentials.field_l > var3; var3++) {
           var4 = NameSuggestionsPanel.field_H[var3] * ob.field_a[var3];
-          var5 = of.field_d[var3];
+          var5 = ArchiveLoadProgress.field_d[var3];
           var6 = new int[var4];
           for (var7 = 0; var4 > var7; var7++) {
             var6[var7] = MouseInputHandler.field_d[sc.bitwiseAnd((int) var5[var7], 255)];
           }
-          var2[var3] = new RgbSprite(DefaultTextWidgetRenderer.field_e, ArchiveSourceManager.field_k, vg.field_I[var3], b.field_b[var3], NameSuggestionsPanel.field_H[var3], ob.field_a[var3], var6);
+          var2[var3] = new RgbSprite(DefaultTextWidgetRenderer.field_e, ArchiveSourceManager.field_k, BeveledMenuButton.field_I[var3], b.field_b[var3], NameSuggestionsPanel.field_H[var3], ob.field_a[var3], var6);
         }
         EditableTextField.o(-28210);
         return var2;
@@ -153,7 +153,7 @@ final class me implements ComponentLayout {
 
     final static void startMenuTransition(int param0, int param1, boolean param2) {
         ArchiveNetworkClient.field_l = param0;
-        mf.field_c = param1;
+        FireworkEmitter.field_c = param1;
         vk.field_L = 1;
         if (param2) {
           field_g = (RgbSprite) null;

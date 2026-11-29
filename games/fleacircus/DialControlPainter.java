@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ee implements ComponentLayout {
+final class DialControlPainter implements ComponentLayout {
     static String field_k;
     private int field_c;
     private int field_e;
@@ -80,14 +80,14 @@ final class ee implements ComponentLayout {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 1) {
-          ee.clearStaticReferences(55);
+          DialControlPainter.clearStaticReferences(55);
           field_k = null;
           return;
         }
         field_k = null;
     }
 
-    ee(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    DialControlPainter(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         try {
           this.field_b = param3;
           this.field_d = param0;

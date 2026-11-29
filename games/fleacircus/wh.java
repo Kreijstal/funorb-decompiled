@@ -16,7 +16,7 @@ final class wh {
         if (param0 != 27415) {
           return true;
         }
-        return vg.field_z > 250 ? true : false;
+        return BeveledMenuButton.field_z > 250 ? true : false;
     }
 
     final boolean a(byte param0, String param1) {

@@ -66,7 +66,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
 
     final static void i(int param0) {
         RichTextLayout.field_o = null;
-        d.field_L = false;
+        MarkerSlider.field_L = false;
         int var1 = 28 / ((79 - param0) / 39);
         uk.field_a = null;
         oe.field_c = null;

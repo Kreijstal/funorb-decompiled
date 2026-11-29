@@ -703,7 +703,7 @@ final class ResourceArchive {
           fh.field_g = param5;
           FrameTimer.field_d = param1;
           il.field_g = param4;
-          of.field_b = param3;
+          ArchiveLoadProgress.field_b = param3;
           pg.field_c = param6;
           if (param2 != 8737) {
             field_p = (FullscreenFocusCanvas) null;
@@ -712,8 +712,8 @@ final class ResourceArchive {
           mh.field_x = param8;
           tj.field_c = param7;
           BufferedSocket.field_k = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
-          vg.field_r = new DiskCacheWorker(param8);
-          ByteArrayPoolSupport.field_e = new ArchiveSourceManager(BufferedSocket.field_k, vg.field_r);
+          BeveledMenuButton.field_r = new DiskCacheWorker(param8);
+          ByteArrayPoolSupport.field_e = new ArchiveSourceManager(BufferedSocket.field_k, BeveledMenuButton.field_r);
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "rh.R(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ')');
         }

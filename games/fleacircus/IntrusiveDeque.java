@@ -109,7 +109,7 @@ final class IntrusiveDeque {
           NameSuggestionsPanel.field_F = new TriangleMesh[var3];
           gm.field_kb = new int[var3][];
           for (var4 = 0; var3 > var4; var4++) {
-            NameSuggestionsPanel.field_F[var4] = d.readPackedTriangleMesh(-124, var9);
+            NameSuggestionsPanel.field_F[var4] = MarkerSlider.readPackedTriangleMesh(-124, var9);
           }
           var10.endBitAccess(8);
           var4Lifetime1 = 17 % ((param0 - 75) / 44);

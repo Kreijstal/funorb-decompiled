@@ -29,7 +29,7 @@ final class mc {
 
     final static boolean b(byte param0) {
         int var1 = -121 % ((-69 - param0) / 40);
-        if (ib.field_k < 20) {
+        if (MarkerSliderPainter.field_k < 20) {
           return true;
         }
         if (!LevelBackgroundSprites.a(99)) {

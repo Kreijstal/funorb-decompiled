@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ji {
+final class FireworkParticle {
     static int field_a;
     private int[] field_d;
     static String field_b;
@@ -15,7 +15,7 @@ final class ji {
     static RgbSprite[] field_f;
     private double field_j;
 
-    final boolean a(boolean param0) {
+    final boolean isParticleFinished(boolean param0) {
         int var3 = 0;
         int var2;
         int var4;
@@ -52,7 +52,7 @@ final class ji {
         field_f = null;
     }
 
-    final void b(boolean param0) {
+    final void drawGlowingTrail(boolean param0) {
         ResourceArchive var5 = null;
         int var2 = 0;
         int var3 = 0;
@@ -63,7 +63,7 @@ final class ji {
         int var2Lifetime3;
         if (!param0) {
           var5 = (ResourceArchive) null;
-          ji.a((ResourceArchive) null, 11, 87, -10);
+          FireworkParticle.loadFirstIndexedSpriteById((ResourceArchive) null, 11, 87, -10);
         } else {
           var2 = this.field_c * 240 / 255;
           SoftwareRasterizer.addRadialGlow((int)this.field_e[0] << 4, (int)this.field_g[0] << 4, 64, this.field_c, this.field_d);
@@ -83,13 +83,13 @@ final class ji {
         }
     }
 
-    final static void a(byte param0) {
+    final static void releaseFireworkParticleReferences(byte param0) {
         if (param0 >= -57) {
-          ji.clearStaticReferences(77);
+          FireworkParticle.clearStaticReferences(77);
         }
     }
 
-    final void a(int param0, byte param1) {
+    final void advanceParticle(int param0, byte param1) {
         int var3 = 0;
         int var4 = fleas.field_A ? 1 : 0;
         for (var3 = 19; 0 < var3; var3--) {
@@ -103,14 +103,14 @@ final class ji {
           this.field_c = this.field_c - param0;
           return;
         }
-        this.a(false);
+        this.isParticleFinished(false);
         this.field_e[0] = this.field_e[0] + this.field_j;
         this.field_g[0] = this.field_g[0] + this.field_h;
         this.field_h = this.field_h + ValidatedTextField.field_Y;
         this.field_c = this.field_c - param0;
     }
 
-    final static IndexedSprite a(ResourceArchive param0, int param1, int param2, int param3) {
+    final static IndexedSprite loadFirstIndexedSpriteById(ResourceArchive param0, int param1, int param2, int param3) {
         RuntimeException var4 = null;
         IndexedSprite stackIn_2_0 = null;
         Object stackIn_5_0 = null;
@@ -124,7 +124,7 @@ final class ji {
             stackIn_2_0 = (IndexedSprite) null;
             return stackIn_2_0;
           }
-          if (ha.a(param0, param2 ^ 11872, param1, param3)) {
+          if (ha.decodeSpriteSheetFromArchive(param0, param2 ^ 11872, param1, param3)) {
             stackIn_7_0 = kl.a(-88);
             return stackIn_7_0;
           }
@@ -144,7 +144,7 @@ final class ji {
         }
     }
 
-    ji(int param0, int param1, int param2, int[] param3) {
+    FireworkParticle(int param0, int param1, int param2, int[] param3) {
         int var5_int = 0;
         double[] var6 = null;
         int var7 = 0;

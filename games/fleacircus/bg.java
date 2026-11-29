@@ -50,7 +50,7 @@ final class bg {
         }
     }
 
-    final static void a(byte param0, java.awt.Canvas param1) {
+    final static void drawStartupProgressFrame(byte param0, java.awt.Canvas param1) {
         hi var3 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -65,7 +65,7 @@ final class bg {
           be.drawRasterToCanvas(0, param1, (byte) -68, 0);
           if (param0 >= -12) {
             var3 = (hi) null;
-            bg.a((hi) null, 112, 66);
+            bg.queueAchievementUnlock((hi) null, 112, 66);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -82,7 +82,7 @@ final class bg {
         }
     }
 
-    public static void b(byte param0) {
+    public static void clearAccountSupportText(byte param0) {
         field_b = null;
         field_a = null;
         if (param0 != -120) {
@@ -90,7 +90,7 @@ final class bg {
         }
     }
 
-    final static RgbSprite[] a(String param0, ResourceArchive param1, byte param2, String param3) {
+    final static RgbSprite[] loadNamedBitmapSpriteFrames(String param0, ResourceArchive param1, byte param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -151,11 +151,11 @@ final class bg {
           return null;
         }
         hi var2 = (hi) null;
-        bg.a((hi) null, -4, -17);
+        bg.queueAchievementUnlock((hi) null, -4, -17);
         return null;
     }
 
-    final static void a(hi param0, int param1, int param2) {
+    final static void queueAchievementUnlock(hi param0, int param1, int param2) {
         SecondaryNodeQueue.field_e.addLast(false, param0);
         if (param2 > -37) {
           return;

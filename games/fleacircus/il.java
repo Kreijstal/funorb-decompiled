@@ -48,9 +48,9 @@ final class il {
               var2_int = BufferedSocket.field_i * (60 + var7.field_x) / ByteStorage.field_c;
               var3 = var2_int - 30;
               if (!SecondaryNodeDequeIterator.field_i) {
-                d.a(var3 * -256 / 30, 199, var7, 245, 2147483647, 256 * (-var3 + var7.field_x) / 30);
+                MarkerSlider.a(var3 * -256 / 30, 199, var7, 245, 2147483647, 256 * (-var3 + var7.field_x) / 30);
               } else {
-                d.a((-var3 + var7.field_x) * 256 / 30, 199, var7, 245, 2147483647, -256 * var3 / 30);
+                MarkerSlider.a((-var3 + var7.field_x) * 256 / 30, 199, var7, 245, 2147483647, -256 * var3 / 30);
               }
             }
           }
@@ -128,7 +128,7 @@ final class il {
             }
             try {
               var2 = new java.net.URL(param1.getCodeBase(), "subscribe.ws");
-              param1.getAppletContext().showDocument(ib.a(param1, var2, param0 ^ -5390), "_top");
+              param1.getAppletContext().showDocument(MarkerSliderPainter.applySessionOverridesToUrl(param1, var2, param0 ^ -5390), "_top");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

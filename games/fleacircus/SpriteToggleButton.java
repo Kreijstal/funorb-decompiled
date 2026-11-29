@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rk extends MenuControl {
+final class SpriteToggleButton extends MenuControl {
     static ak field_w;
     private IndexedSprite field_r;
     int field_z;
@@ -28,10 +28,10 @@ final class rk extends MenuControl {
         }
     }
 
-    final void c(int param0) {
+    final void updateToggleInput(int param0) {
         if (param0 <= 8) {
           String var3 = (String) null;
-          rk.a((String) null, 32);
+          SpriteToggleButton.reverseString((String) null, 32);
         }
         if (!this.field_k) {
           this.field_c = false;
@@ -47,14 +47,14 @@ final class rk extends MenuControl {
         this.field_c = LoginCredentials.field_f == 1 ? true : false;
     }
 
-    final void b(byte param0) {
+    final void drawSpriteToggle(byte param0) {
         SoftwareRasterizer.saveClip(AwardListRequest.field_q);
         SoftwareRasterizer.setClip(this.field_l, this.field_a, this.field_n + this.field_l, this.field_a + this.field_d);
         IndexedSprite var2 = this.field_t ? this.field_r : this.field_v;
         var2.draw(this.field_l, this.field_a);
         if (param0 >= -17) {
           String var3 = (String) null;
-          rk.a((String) null, -66);
+          SpriteToggleButton.reverseString((String) null, -66);
         }
         if (null != this.field_x) {
           this.field_x.drawString(this.field_q, this.field_l + var2.field_c + 5, this.field_x.field_N / 2 + (this.field_a + var2.field_a / 2), this.field_y, this.field_z);
@@ -62,7 +62,7 @@ final class rk extends MenuControl {
         SoftwareRasterizer.restoreClip(AwardListRequest.field_q);
     }
 
-    final static String a(String param0, int param1) {
+    final static String reverseString(String param0, int param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -99,7 +99,7 @@ final class rk extends MenuControl {
         }
     }
 
-    rk(int param0, int param1, IndexedSprite param2, IndexedSprite param3, String param4, BitmapFont param5) {
+    SpriteToggleButton(int param0, int param1, IndexedSprite param2, IndexedSprite param3, String param4, BitmapFont param5) {
         this.field_t = false;
         try {
           this.field_q = param4;

@@ -6,7 +6,7 @@ import java.util.*;
 class DequeWidgetContainer extends UiComponent implements WidgetContainerMarker {
     static RgbSprite[] field_E;
     IntrusiveDeque field_C;
-    static rk field_A;
+    static SpriteToggleButton field_A;
     static String field_D;
     static String[] field_B;
 
@@ -250,7 +250,7 @@ class DequeWidgetContainer extends UiComponent implements WidgetContainerMarker 
             return false;
           }
           if (param0 != 32) {
-            field_A = (rk) null;
+            field_A = (SpriteToggleButton) null;
           }
           var8 = new IntrusiveDequeCursor(this.field_C);
           var4 = (UiComponent) (var8.beginForward(106));
@@ -310,7 +310,7 @@ class DequeWidgetContainer extends UiComponent implements WidgetContainerMarker 
           if (param3 == -31628) {
             return false;
           }
-          field_A = (rk) null;
+          field_A = (SpriteToggleButton) null;
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

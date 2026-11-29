@@ -13,7 +13,7 @@ final class TextHotspotBounds extends IntrusiveNode {
     static String field_k;
     static RgbSprite field_o;
 
-    final static void a(byte param0, int param1, int param2, int param3, int param4) {
+    final static void saveRasterStateAndIntersectClip(byte param0, int param1, int param2, int param3, int param4) {
         IntrusiveDequeCursor.saveCurrentRasterState(param0 - 7);
         SoftwareRasterizer.intersectClip(param2, param4, param1, param3);
         if (param0 != -52) {
@@ -29,7 +29,7 @@ final class TextHotspotBounds extends IntrusiveNode {
           field_r = null;
           return;
         }
-        TextHotspotBounds.a((byte) -97, -115, -108, -36, -108);
+        TextHotspotBounds.saveRasterStateAndIntersectClip((byte) -97, -115, -108, -36, -108);
         field_r = null;
     }
 
@@ -41,7 +41,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         this.field_n = param3;
     }
 
-    final static WidgetTheme c(byte param0) {
+    final static WidgetTheme getDefaultWidgetTheme(byte param0) {
         if (null == HighscoreTableRequest.field_n) {
           HighscoreTableRequest.field_n = new WidgetTheme();
           HighscoreTableRequest.field_n.initializeWidgetStyles(ug.field_e, true);
@@ -57,7 +57,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         if (param0 == 105) {
           return HighscoreTableRequest.field_n;
         }
-        TextHotspotBounds.a((byte) 126, -126, -98, 103, -72);
+        TextHotspotBounds.saveRasterStateAndIntersectClip((byte) 126, -126, -98, 103, -72);
         return HighscoreTableRequest.field_n;
     }
 
@@ -71,7 +71,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         Throwable decompiledCaughtException = null;
         try {
           if (param0 != 12) {
-            TextHotspotBounds.a((byte) 55, -95, -74, 14, 24);
+            TextHotspotBounds.saveRasterStateAndIntersectClip((byte) 55, -95, -74, 14, 24);
           }
           if (null != hh.field_b) {
             WidgetTheme.switchMusicTrack(param2, 1048576, (byte) 102, param3, param1);

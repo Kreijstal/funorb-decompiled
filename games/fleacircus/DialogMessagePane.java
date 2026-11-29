@@ -165,7 +165,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             DialogMessagePane.clearStaticReferences(false);
           }
           for (var1_int = 0; var1_int < qi.field_f; var1_int++) {
-            var3 = rk.field_u[var1_int];
+            var3 = SpriteToggleButton.field_u[var1_int];
             var4 = kk.field_a[var1_int];
             var2 = -1 + var3;
             var8 = 16 * var4 + 16;

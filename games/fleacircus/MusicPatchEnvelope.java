@@ -8,7 +8,7 @@ final class MusicPatchEnvelope {
     int field_d;
     static ResourceArchive field_h;
     int field_c;
-    static vg field_b;
+    static BeveledMenuButton field_b;
     int field_e;
     byte[] field_i;
     int field_m;

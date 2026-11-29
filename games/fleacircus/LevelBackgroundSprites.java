@@ -51,7 +51,7 @@ final class LevelBackgroundSprites {
         if (bh.field_t < 10) {
           return false;
         }
-        if (ib.field_k >= 13) {
+        if (MarkerSliderPainter.field_k >= 13) {
           return true;
         }
         return false;

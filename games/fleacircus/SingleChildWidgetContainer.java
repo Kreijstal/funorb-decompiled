@@ -7,7 +7,7 @@ import java.util.*;
 abstract class SingleChildWidgetContainer extends UiComponent implements WidgetContainerMarker {
     static int[] field_D;
     UiComponent field_A;
-    static vg field_C;
+    static BeveledMenuButton field_C;
     static int field_B;
 
     final boolean isFocused(int param0) {
@@ -112,7 +112,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
                 ud.field_b.position = 0;
               }
               if (param0 != 41) {
-                field_C = (vg) null;
+                field_C = (BeveledMenuButton) null;
               }
               return;
             }

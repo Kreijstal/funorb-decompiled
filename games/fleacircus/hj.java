@@ -16,7 +16,7 @@ final class hj {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          var3 = rk.a(param1, 5);
+          var3 = SpriteToggleButton.reverseString(param1, 5);
           if (param2 == ~param0.indexOf(param1) &&
             param0.indexOf(var3) == -1) {
             stackIn_12_0 = (param0.startsWith(param1)) || (param0.startsWith(var3)) || (param0.endsWith(param1)) || (param0.endsWith(var3));

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ib implements ComponentLayout {
+final class MarkerSliderPainter implements ComponentLayout {
     static String field_e;
     private int field_j;
     private int field_b;
@@ -22,7 +22,7 @@ final class ib implements ComponentLayout {
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
         RuntimeException decompiledCaughtException = null;
-        d var6 = null;
+        MarkerSlider var6 = null;
         RuntimeException var6_ref = null;
         int var7 = 0;
         int var8 = 0;
@@ -31,12 +31,12 @@ final class ib implements ComponentLayout {
         int var11 = 0;
         var11 = fleas.field_A ? 1 : 0;
         try {
-          if (param3 instanceof d) {
+          if (param3 instanceof MarkerSlider) {
             stackIn_5_0 = (UiComponent) (param3);
           } else {
             stackIn_5_0 = null;
           }
-          var6 = (d) (stackIn_5_0);
+          var6 = (MarkerSlider) (stackIn_5_0);
           if (var6 == null) {
           }
           if (param0 > -36) {
@@ -47,9 +47,9 @@ final class ib implements ComponentLayout {
           var8 = param1 + (param3.field_y + var6.field_M);
           var9 = var6.field_P + param4 + param3.field_z;
           SoftwareRasterizer.drawLine(var8, var9, var8 + var7, var9, this.field_l);
-          var10 = -1 + var6.i(119);
+          var10 = -1 + var6.getMarkerCount(119);
           while (var10 >= 0) {
-            SoftwareRasterizer.fillCircle(var7 * var6.a(var10, 100) / var6.a((byte) 9) + var8, var9, this.field_b, this.field_j);
+            SoftwareRasterizer.fillCircle(var7 * var6.getMarkerValue(var10, 100) / var6.getScaleMaximum((byte) 9) + var8, var9, this.field_b, this.field_j);
             var10--;
             if (var11 != 0) {
               return;
@@ -121,7 +121,7 @@ final class ib implements ComponentLayout {
         }
     }
 
-    final static void b(int param0) {
+    final static void handleContactListUpdate(int param0) {
         int fieldTemp$1 = 0;
         int fieldTemp$0 = 0;
         int stackIn_11_0 = 0;
@@ -274,7 +274,7 @@ final class ib implements ComponentLayout {
         }
     }
 
-    final static java.net.URL a(java.applet.Applet param0, java.net.URL param1, int param2) {
+    final static java.net.URL applySessionOverridesToUrl(java.applet.Applet param0, java.net.URL param1, int param2) {
         Object var3 = null;
         Object var4 = null;
         java.net.URL stackIn_16_0 = null;
@@ -287,7 +287,7 @@ final class ib implements ComponentLayout {
         try {
           var3 = null;
           if (param2 != -5441) {
-            ib.a((java.applet.Applet) null, (java.net.URL) null, -68);
+            MarkerSliderPainter.applySessionOverridesToUrl((java.applet.Applet) null, (java.net.URL) null, -68);
           }
           var4 = null;
           if (null != lj.field_g &&
@@ -298,7 +298,7 @@ final class ib implements ComponentLayout {
             !me.field_b.equals(param0.getParameter("session"))) {
             var4 = me.field_b;
           }
-          stackIn_16_0 = nj.rewriteAppletUrlContext((byte) 53, -1, (String) (var3), param1, (String) (var4));
+          stackIn_16_0 = FireworkBurst.rewriteAppletUrlContext((byte) 53, -1, (String) (var3), param1, (String) (var4));
           return stackIn_16_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -320,7 +320,7 @@ final class ib implements ComponentLayout {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearMarkerSliderPainterStaticReferences(int param0) {
         field_e = null;
         field_d = null;
         field_f = null;
@@ -334,7 +334,7 @@ final class ib implements ComponentLayout {
         }
     }
 
-    ib(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    MarkerSliderPainter(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;

@@ -8,7 +8,7 @@ abstract class IndexedSpriteState {
     int field_d;
     int field_e;
     static bh field_b;
-    static mf field_i;
+    static FireworkEmitter field_i;
     int field_h;
     static int field_f;
     int field_c;

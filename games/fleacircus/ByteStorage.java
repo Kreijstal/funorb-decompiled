@@ -22,32 +22,32 @@ abstract class ByteStorage {
         int var6Lifetime1;
         int var7Lifetime1;
         var8 = fleas.field_A ? 1 : 0;
-        if (vg.field_z < 0) {
+        if (BeveledMenuButton.field_z < 0) {
           return;
         }
         var3 = param0 - 135;
         var4 = -35 + param1;
         var5 = 256;
-        if (vg.field_z < 75) {
-          var5 = (vg.field_z << 8) / 75;
+        if (BeveledMenuButton.field_z < 75) {
+          var5 = (BeveledMenuButton.field_z << 8) / 75;
         }
-        if (200 < vg.field_z) {
-          var5 = (250 - vg.field_z << 8) / 50;
+        if (200 < BeveledMenuButton.field_z) {
+          var5 = (250 - BeveledMenuButton.field_z << 8) / 50;
         }
-        TextFieldValidator.a(nj.field_b, 45);
-        bl.b();
+        TextFieldValidator.a(FireworkBurst.field_b, 45);
+        MeshRasterViewport.syncViewportToRasterClip();
         SoftwareRasterizer.clearRaster();
         KeyboardInputHandler.renderStartupLogoModel(-515966495);
         if (256 > var5) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_d, SoftwareRasterizer.field_k, 0, -var5 + 256);
         }
         AwardListRequest.restoreSavedRasterState(-74);
-        if (150 <= vg.field_z) {
+        if (150 <= BeveledMenuButton.field_z) {
           MenuSelectionInput.field_e.drawWithOpacity(var3 + 15, 10 + var4, var5);
         } else {
-          nj.field_b.drawHalfSize(var3, var4);
+          FireworkBurst.field_b.drawHalfSize(var3, var4);
         }
-        var6 = vg.field_z - 125;
+        var6 = BeveledMenuButton.field_z - 125;
         if (0 < var6 &&
           50 > var6) {
           if (20 <= var6) {
@@ -66,7 +66,7 @@ abstract class ByteStorage {
           var9 = (java.awt.Component) null;
           ByteStorage.a(-21, (MidiPcmStream) null, 14, -111, -71, (PlatformTaskDispatcher) null, (java.awt.Component) null, false);
         }
-        var6Lifetime1 = vg.field_z - 140;
+        var6Lifetime1 = BeveledMenuButton.field_z - 140;
         if (var6Lifetime1 > 0) {
           var7Lifetime1 = 256;
           if (20 > var6Lifetime1) {

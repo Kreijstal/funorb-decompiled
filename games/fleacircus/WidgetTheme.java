@@ -27,7 +27,7 @@ final class WidgetTheme {
         if (param0) {
           field_o = (int[]) null;
         }
-        return bl.field_g[param1 & 2047];
+        return MeshRasterViewport.field_g[param1 & 2047];
     }
 
     final void fillTranslucentRectangle(int param0, int param1, boolean param2, int param3, int param4, int param5, int param6) {
@@ -210,8 +210,8 @@ final class WidgetTheme {
         int var7_int = 0;
         StatefulWidgetPainter var6 = null;
         StatefulWidgetPainter var7 = null;
-        ee discarded$0 = null;
-        ib discarded$1 = null;
+        DialControlPainter discarded$0 = null;
+        MarkerSliderPainter discarded$1 = null;
         StatefulWidgetPainter var8 = null;
         RgbSprite[] var9 = null;
         RgbSprite[] var10 = null;
@@ -260,9 +260,9 @@ final class WidgetTheme {
           var7.field_i = 0;
           var7.setFrameSpritesForAllStates((byte) 61, SecondaryNodeQueue.createSolidFrameCenter(2885, 8947848));
           var7.createStateStyle(1, -17562).setFrameSprites(true, SecondaryNodeQueue.createSolidFrameCenter(2885, 11184810)).setTextColor(2236962, (byte) -75);
-          this.field_d = (ComponentLayout) ((Object) new lb(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
-          discarded$0 = new ee(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
-          discarded$1 = new ib(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
+          this.field_d = (ComponentLayout) ((Object) new CheckboxPainter(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
+          discarded$0 = new DialControlPainter(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
+          discarded$1 = new MarkerSliderPainter(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetPainter();
           var17.copyStyleTo(2, var8);
           var8.createStateStyle(0, -17562).setFrameSprites(param1, IntrusiveNode.a(10066329, 15658734, (byte) -107, 7829367)).setTextColor(1118481, (byte) -75).setTextShadowColor(-1, 127);

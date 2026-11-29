@@ -38,7 +38,7 @@ final class qg {
           }
           try {
             var3 = new java.net.URL(param1.getCodeBase(), param0);
-            var3 = ib.a(param1, var3, -5441);
+            var3 = MarkerSliderPainter.applySessionOverridesToUrl(param1, var3, -5441);
             me.openExternalUrl(param1, param2 - 126, var3.toString(), true);
           } catch (Exception exception) {
             exception.printStackTrace();

@@ -109,7 +109,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           if (param0 > -21) {
             field_a = (RgbSprite) null;
           }
-          if (ha.a(param1, -32180, param2, param3)) {
+          if (ha.decodeSpriteSheetFromArchive(param1, -32180, param2, param3)) {
             return UiComponent.h(114);
           }
           return null;

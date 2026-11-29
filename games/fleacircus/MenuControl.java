@@ -43,12 +43,12 @@ abstract class MenuControl {
         PcmResampler var1Lifetime1;
         if (param0 == -14277) {
           var1 = new PcmResampler(22050, AudioOutput.field_a);
-          WidgetTheme.field_q = VorbisSample.loadByName(ib.field_f, "", "laura_woohoo").decodeAllToPcm().resample(var1);
+          WidgetTheme.field_q = VorbisSample.loadByName(MarkerSliderPainter.field_f, "", "laura_woohoo").decodeAllToPcm().resample(var1);
           return;
         }
         MenuControl.clearStaticReferences(true);
         var1Lifetime1 = new PcmResampler(22050, AudioOutput.field_a);
-        WidgetTheme.field_q = VorbisSample.loadByName(ib.field_f, "", "laura_woohoo").decodeAllToPcm().resample(var1Lifetime1);
+        WidgetTheme.field_q = VorbisSample.loadByName(MarkerSliderPainter.field_f, "", "laura_woohoo").decodeAllToPcm().resample(var1Lifetime1);
     }
 
     final static DefaultTextWidgetRenderer getDefaultTextStyle(int param0) {

@@ -23,7 +23,7 @@ final class MenuSelectionInput {
           if (!param1) {
             this.selectOption(-102, (byte) 70);
             if (this.field_a == 0 &&
-              ji.field_a == 96) {
+              FireworkParticle.field_a == 96) {
               if (this.field_k <= 0) {
                 this.field_k = this.field_m;
               }
@@ -31,7 +31,7 @@ final class MenuSelectionInput {
               this.field_k = this.field_k - 1;
             }
             if (this.field_a == 0 &&
-              97 == ji.field_a) {
+              97 == FireworkParticle.field_a) {
               this.field_k = this.field_k + 1;
               if (this.field_m <= this.field_k) {
                 this.field_k = 0;
@@ -39,8 +39,8 @@ final class MenuSelectionInput {
               this.field_d = false;
             }
             if (0 == this.field_a) {
-              if (ji.field_a != 98 &&
-                ji.field_a != 99) {
+              if (FireworkParticle.field_a != 98 &&
+                FireworkParticle.field_a != 99) {
                 return;
               }
               this.field_d = false;
@@ -51,9 +51,9 @@ final class MenuSelectionInput {
             return;
           }
           if (this.field_a == 0) {
-            if (ji.field_a != 96) {
+            if (FireworkParticle.field_a != 96) {
               if (this.field_a == 0 &&
-                97 == ji.field_a) {
+                97 == FireworkParticle.field_a) {
                 this.field_k = this.field_k + 1;
                 if (this.field_m <= this.field_k) {
                   this.field_k = 0;
@@ -61,8 +61,8 @@ final class MenuSelectionInput {
                 this.field_d = false;
               }
               if (0 == this.field_a) {
-                if (ji.field_a != 98 &&
-                  ji.field_a != 99) {
+                if (FireworkParticle.field_a != 98 &&
+                  FireworkParticle.field_a != 99) {
                   return;
                 }
                 this.field_d = false;
@@ -79,13 +79,13 @@ final class MenuSelectionInput {
             this.field_k = this.field_k - 1;
           }
           if (this.field_a == 0 &&
-            97 == ji.field_a) {
+            97 == FireworkParticle.field_a) {
             this.field_k = this.field_k + 1;
             if (this.field_m > this.field_k) {
               this.field_d = false;
               if (0 == this.field_a) {
-                if (ji.field_a != 98 &&
-                  ji.field_a != 99) {
+                if (FireworkParticle.field_a != 98 &&
+                  FireworkParticle.field_a != 99) {
                   return;
                 }
                 this.field_d = false;
@@ -98,8 +98,8 @@ final class MenuSelectionInput {
             this.field_k = 0;
             this.field_d = false;
             if (0 == this.field_a) {
-              if (ji.field_a != 98 &&
-                ji.field_a != 99) {
+              if (FireworkParticle.field_a != 98 &&
+                FireworkParticle.field_a != 99) {
                 return;
               }
               this.field_d = false;
@@ -110,12 +110,12 @@ final class MenuSelectionInput {
             return;
           }
         } else {
-          this.field_j = ji.field_a;
+          this.field_j = FireworkParticle.field_a;
           if (!param1) {
             this.selectOption(-102, (byte) 70);
             if (this.field_a != 0) {
               if (this.field_a == 0 &&
-                97 == ji.field_a) {
+                97 == FireworkParticle.field_a) {
                 this.field_k = this.field_k + 1;
                 if (this.field_m <= this.field_k) {
                   this.field_k = 0;
@@ -123,8 +123,8 @@ final class MenuSelectionInput {
                 this.field_d = false;
               }
               if (0 == this.field_a) {
-                if (ji.field_a != 98 &&
-                  ji.field_a != 99) {
+                if (FireworkParticle.field_a != 98 &&
+                  FireworkParticle.field_a != 99) {
                   return;
                 }
                 this.field_d = false;
@@ -134,7 +134,7 @@ final class MenuSelectionInput {
               }
               return;
             }
-            if (ji.field_a == 96) {
+            if (FireworkParticle.field_a == 96) {
               if (this.field_k <= 0) {
                 this.field_k = this.field_m;
               }
@@ -142,7 +142,7 @@ final class MenuSelectionInput {
               this.field_k = this.field_k - 1;
             }
             if (this.field_a == 0 &&
-              97 == ji.field_a) {
+              97 == FireworkParticle.field_a) {
               this.field_k = this.field_k + 1;
               if (this.field_m <= this.field_k) {
                 this.field_k = 0;
@@ -150,8 +150,8 @@ final class MenuSelectionInput {
               this.field_d = false;
             }
             if (0 == this.field_a) {
-              if (ji.field_a != 98 &&
-                ji.field_a != 99) {
+              if (FireworkParticle.field_a != 98 &&
+                FireworkParticle.field_a != 99) {
                 return;
               }
               this.field_d = false;
@@ -162,9 +162,9 @@ final class MenuSelectionInput {
             return;
           }
           if (this.field_a == 0) {
-            if (ji.field_a != 96) {
+            if (FireworkParticle.field_a != 96) {
               if (this.field_a == 0 &&
-                97 == ji.field_a) {
+                97 == FireworkParticle.field_a) {
                 this.field_k = this.field_k + 1;
                 if (this.field_m <= this.field_k) {
                   this.field_k = 0;
@@ -174,8 +174,8 @@ final class MenuSelectionInput {
               if (0 != this.field_a) {
                 return;
               }
-              if (ji.field_a != 98 &&
-                ji.field_a != 99) {
+              if (FireworkParticle.field_a != 98 &&
+                FireworkParticle.field_a != 99) {
                 return;
               }
               this.field_d = false;
@@ -192,7 +192,7 @@ final class MenuSelectionInput {
             this.field_k = this.field_k - 1;
           }
           if (this.field_a == 0 &&
-            97 == ji.field_a) {
+            97 == FireworkParticle.field_a) {
             this.field_k = this.field_k + 1;
             if (this.field_m <= this.field_k) {
               this.field_k = 0;
@@ -201,8 +201,8 @@ final class MenuSelectionInput {
             if (0 != this.field_a) {
               return;
             }
-            if (ji.field_a != 98 &&
-              ji.field_a != 99) {
+            if (FireworkParticle.field_a != 98 &&
+              FireworkParticle.field_a != 99) {
               return;
             }
             this.field_d = false;
@@ -216,8 +216,8 @@ final class MenuSelectionInput {
         if (0 != this.field_a) {
           return;
         }
-        if (ji.field_a != 98 &&
-          ji.field_a != 99) {
+        if (FireworkParticle.field_a != 98 &&
+          FireworkParticle.field_a != 99) {
           return;
         }
         this.field_d = false;
@@ -474,10 +474,10 @@ final class MenuSelectionInput {
         this.field_j = param0;
         this.field_b = 0;
         if (this.field_a == 0) {
-          this.field_j = ji.field_a;
+          this.field_j = FireworkParticle.field_a;
         }
         if (this.field_a == 0 &&
-          ji.field_a == 98) {
+          FireworkParticle.field_a == 98) {
           if (this.field_k <= 0) {
             this.field_k = this.field_m;
           }
@@ -487,7 +487,7 @@ final class MenuSelectionInput {
         if (this.field_a != 0) {
           return;
         }
-        if (ji.field_a != 99) {
+        if (FireworkParticle.field_a != 99) {
           return;
         }
         this.field_k = this.field_k + 1;
@@ -578,10 +578,10 @@ final class MenuSelectionInput {
           field_c = false;
         }
         if (0 == this.field_a) {
-          this.field_j = ji.field_a;
+          this.field_j = FireworkParticle.field_a;
         }
         if (0 == this.field_a &&
-          ji.field_a == 96) {
+          FireworkParticle.field_a == 96) {
           if (this.field_k <= 0) {
             this.field_k = this.field_m;
           }
@@ -591,7 +591,7 @@ final class MenuSelectionInput {
         if (this.field_a != 0) {
           return;
         }
-        if (ji.field_a != 97) {
+        if (FireworkParticle.field_a != 97) {
           return;
         }
         this.field_k = this.field_k + 1;
@@ -683,14 +683,14 @@ final class MenuSelectionInput {
         if (param0 == -13093) {
           this.field_j = 0;
           if (this.field_a == 0) {
-            this.field_j = ji.field_a;
+            this.field_j = FireworkParticle.field_a;
           }
           return;
         }
         this.handleVerticalNavigation(-126);
         this.field_j = 0;
         if (this.field_a == 0) {
-          this.field_j = ji.field_a;
+          this.field_j = FireworkParticle.field_a;
         }
     }
 

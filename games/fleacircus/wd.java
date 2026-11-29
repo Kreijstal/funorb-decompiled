@@ -5,7 +5,7 @@ import java.util.*;
 
 final class wd {
     static wh field_b;
-    static vg field_a;
+    static BeveledMenuButton field_a;
     static int field_c;
 
     public final String toString() {

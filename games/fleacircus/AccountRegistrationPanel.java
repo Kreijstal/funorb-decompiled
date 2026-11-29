@@ -4,7 +4,7 @@
 final class AccountRegistrationPanel extends DequeWidgetContainer implements TextHotspotListener, WidgetActivationListener, NameSuggestionListener {
     private ValidatedTextField field_K;
     private InteractiveWidget field_R;
-    static mf field_L;
+    static FireworkEmitter field_L;
     static RgbSprite field_P;
     private ValidatedTextField field_F;
     static String field_O;
@@ -769,7 +769,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         try {
           ((AccountNameAvailabilityValidator) (this.field_K.getFieldValidator((byte) -109))).invalidateCheckedName(true);
           if (param0 >= -66) {
-            field_L = (mf) null;
+            field_L = (FireworkEmitter) null;
           }
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ca.HA(" + param0 + ')');

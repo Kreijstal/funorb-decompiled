@@ -3,9 +3,9 @@
  */
 import java.util.*;
 
-final class nj {
+final class FireworkBurst {
     private int field_f;
-    private ji[] field_e;
+    private FireworkParticle[] field_e;
     static RgbSprite field_b;
     private int field_c;
     static String field_d;
@@ -19,19 +19,19 @@ final class nj {
         field_a = null;
     }
 
-    final void c(int param0) {
+    final void drawBurstParticles(int param0) {
         int var2 = 0;
         int var3;
         var3 = fleas.field_A ? 1 : 0;
         for (var2 = this.field_e.length - 1; 0 <= var2; var2--) {
           if (null != this.field_e[var2]) {
-            this.field_e[var2].b(true);
+            this.field_e[var2].drawGlowingTrail(true);
           }
         }
         if (param0 < -24) {
           return;
         }
-        this.field_e = (ji[]) null;
+        this.field_e = (FireworkParticle[]) null;
     }
 
     final static java.net.URL rewriteAppletUrlContext(byte param0, int param1, String param2, java.net.URL param3, String param4) {
@@ -178,7 +178,7 @@ final class nj {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void tintGreenPixelsAmber(int param0, int param1, int param2, int param3, int param4, int param5) {
         RuntimeException decompiledCaughtException = null;
         int var6_int = 0;
         RuntimeException var6 = null;
@@ -209,7 +209,7 @@ final class nj {
             var6_int = param0 * SoftwareRasterizer.field_d + param3;
             var7 = SoftwareRasterizer.field_d - param2;
             if (param5 != 1067) {
-              nj.clearStaticReferences((byte) 101);
+              FireworkBurst.clearStaticReferences((byte) 101);
             }
             for (param0 = -param4; 0 > param0; param0++) {
               for (param3 = -param2; 0 > param3; param3++) {
@@ -239,14 +239,14 @@ final class nj {
         }
     }
 
-    nj(int param0, int param1, int param2, int param3, int[] param4) {
+    FireworkBurst(int param0, int param1, int param2, int param3, int[] param4) {
         int var6_int = 0;
         try {
           this.field_c = param0 + ModalDialog.a((byte) -115, NodeHashTableIterator.field_c, param2);
           this.field_f = param1 + ModalDialog.a((byte) -115, NodeHashTableIterator.field_c, param3);
-          this.field_e = new ji[50 + ModalDialog.a((byte) -115, NodeHashTableIterator.field_c, 5)];
+          this.field_e = new FireworkParticle[50 + ModalDialog.a((byte) -115, NodeHashTableIterator.field_c, 5)];
           for (var6_int = this.field_e.length - 1; var6_int >= 0; var6_int--) {
-            this.field_e[var6_int] = new ji(this.field_c, this.field_f, ModalDialog.a((byte) -115, NodeHashTableIterator.field_c, 1024), param4);
+            this.field_e[var6_int] = new FireworkParticle(this.field_c, this.field_f, ModalDialog.a((byte) -115, NodeHashTableIterator.field_c, 1024), param4);
           }
           this.field_g = ModalDialog.a((byte) -115, NodeHashTableIterator.field_c, 3) + 2;
         } catch (RuntimeException runtimeException) {
@@ -254,7 +254,7 @@ final class nj {
         }
     }
 
-    final static void a(int param0) {
+    final static void decreaseSoundEffectVolume(int param0) {
         int var1 = 0;
         int var1Lifetime1;
         if (param0 == -9340) {
@@ -269,7 +269,7 @@ final class nj {
           }
           return;
         }
-        nj.a(-16);
+        FireworkBurst.decreaseSoundEffectVolume(-16);
         if (ByteArrayPoolSupport.field_d <= 32) {
           AwardListRequest.setSoundEffectVolume(true, 0);
         } else {
@@ -281,7 +281,7 @@ final class nj {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean advanceBurstAndCheckFinished(int param0) {
         int var4 = 0;
         int var2;
         int var3;
@@ -291,8 +291,8 @@ final class nj {
         var3 = 122 % ((param0 - 3) / 55);
         for (var4 = -1 + this.field_e.length; var4 >= 0; var4--) {
           if (null != this.field_e[var4]) {
-            this.field_e[var4].a(this.field_g, (byte) -128);
-            var2 = var2 != 0 & this.field_e[var4].a(true) ? 1 : 0;
+            this.field_e[var4].advanceParticle(this.field_g, (byte) -128);
+            var2 = var2 != 0 & this.field_e[var4].isParticleFinished(true) ? 1 : 0;
           }
         }
         return var2 != 0;

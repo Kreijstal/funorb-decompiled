@@ -88,7 +88,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
             field_n = 55;
           }
           for (var1_int = 0; var1_int < 40; var1_int++) {
-            qg.field_a[var1_int] = rk.field_s;
+            qg.field_a[var1_int] = SpriteToggleButton.field_s;
             dh.field_b[var1_int] = ConfirmedEmailAvailabilityValidator.field_o;
             ge.field_a[var1_int] = -4;
             cl.field_d[var1_int] = 0;

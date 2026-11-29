@@ -7,7 +7,7 @@ final class ol {
     static java.awt.Canvas field_e;
     static int[] field_c;
     static String[] field_b;
-    static rk field_f;
+    static SpriteToggleButton field_f;
 
     final static ad a(int param0) {
         if (param0 >= -98) {

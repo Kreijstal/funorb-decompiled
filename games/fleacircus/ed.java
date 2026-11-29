@@ -68,7 +68,7 @@ final class ed {
             null != SecondaryNodeDeque.field_b &&
             SecondaryNodeDeque.field_b.ensureIndexLoaded((byte) -122) &&
             SecondaryNodeDeque.field_b.tryLoadGroupByName("benefits", -114)) {
-            mf.field_b = kl.a(252, ub.field_b, "benefits", "headline");
+            FireworkEmitter.field_b = kl.a(252, ub.field_b, "benefits", "headline");
             wh.field_b = kl.a(252, ub.field_b, "benefits", "blurbpane");
             GameScoreTracker.field_c = kl.a(252, ub.field_b, "benefits", "button");
             sg.field_f = kl.a(252, ub.field_b, "benefits", "signup_text");
@@ -99,15 +99,15 @@ final class ed {
             AlternateUsernameLoginCredentials.expandSpriteOutline(0, var12, var12.field_w, var12.field_t, 1, -68, 3, 0);
             wh.field_b.bindAsRenderTarget();
             var12.draw(-wh.field_b.field_q + 18, 241 - wh.field_b.field_v);
-            for (var7 = 0; var7 < vg.field_u.length; var7++) {
-              of.field_h[var7].bindAsRenderTarget();
-              DropTargetWidgetContainer.field_H.drawParagraph(vg.field_u[var7], 3, 3, -6 + of.field_h[var7].field_w, -6 + of.field_h[var7].field_t, SecondaryNodeDequeIterator.field_e, -1, 1, 1, DropTargetWidgetContainer.field_H.field_H + DropTargetWidgetContainer.field_H.field_K);
-              AlternateUsernameLoginCredentials.expandSpriteOutline(0, of.field_h[var7], of.field_h[var7].field_w, of.field_h[var7].field_t, 1, -121, 3, 0);
+            for (var7 = 0; var7 < BeveledMenuButton.field_u.length; var7++) {
+              ArchiveLoadProgress.field_h[var7].bindAsRenderTarget();
+              DropTargetWidgetContainer.field_H.drawParagraph(BeveledMenuButton.field_u[var7], 3, 3, -6 + ArchiveLoadProgress.field_h[var7].field_w, -6 + ArchiveLoadProgress.field_h[var7].field_t, SecondaryNodeDequeIterator.field_e, -1, 1, 1, DropTargetWidgetContainer.field_H.field_H + DropTargetWidgetContainer.field_H.field_K);
+              AlternateUsernameLoginCredentials.expandSpriteOutline(0, ArchiveLoadProgress.field_h[var7], ArchiveLoadProgress.field_h[var7].field_w, ArchiveLoadProgress.field_h[var7].field_t, 1, -121, 3, 0);
             }
-            vg.field_u = null;
+            BeveledMenuButton.field_u = null;
             kf.field_i = sg.field_f.copy();
             kf.field_i.bindAsRenderTarget();
-            nj.a(0, 64, SoftwareRasterizer.field_d, 0, SoftwareRasterizer.field_k * 2 / 3, 1067);
+            FireworkBurst.tintGreenPixelsAmber(0, 64, SoftwareRasterizer.field_d, 0, SoftwareRasterizer.field_k * 2 / 3, 1067);
             SoftwareRasterizer.setRasterBuffer(var27, var2, var3);
             SoftwareRasterizer.restoreClip(ab.field_c);
             ub.field_b = null;
@@ -224,8 +224,8 @@ final class ed {
           SoftwareRasterizer.saveClip(ab.field_c);
           SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, fi.field_j, pb.field_i);
           SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, fi.field_j, pb.field_i);
-          if (null != mf.field_b) {
-            mf.field_b.draw(0, 0);
+          if (null != FireworkEmitter.field_b) {
+            FireworkEmitter.field_b.draw(0, 0);
           }
           if (wh.field_b != null) {
             wh.field_b.draw(0, 0);
@@ -273,7 +273,7 @@ final class ed {
             GameScoreTracker.field_c.draw(434, 390);
             sd.field_c.draw(0, 0);
             if (LoginPanel.field_G.field_k == 1) {
-              nj.a(392, 64, GameScoreTracker.field_c.field_w - 4, 436, 7 * GameScoreTracker.field_c.field_t / 12, 1067);
+              FireworkBurst.tintGreenPixelsAmber(392, 64, GameScoreTracker.field_c.field_w - 4, 436, 7 * GameScoreTracker.field_c.field_t / 12, 1067);
             }
             stackIn_61_0 = -40;
             stackIn_61_1 = EmailLoginCredentials.field_o;
@@ -311,7 +311,7 @@ final class ed {
           if (param0 > -110) {
             return;
           }
-          of.field_h[ql.field_o].draw(269, 340);
+          ArchiveLoadProgress.field_h[ql.field_o].draw(269, 340);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -350,7 +350,7 @@ final class ed {
         return stackIn_8_0;
     }
 
-    final static void a(ResourceArchive param0, byte param1) {
+    final static void loadStartupFinalFrameSlices(ResourceArchive param0, byte param1) {
         RgbSprite var2 = null;
         int var3 = 0;
         int var4 = 0;

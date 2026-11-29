@@ -118,10 +118,10 @@ final class sg {
         var3 = var8.readUnsignedByte(false);
         stackIn_3_0 = (0 != (var3 & 128));
         HighscoreTableRequest.field_j = stackIn_3_0;
-        d.field_N = 127 & var3;
+        MarkerSlider.field_N = 127 & var3;
         gm.field_ob = var8.readUnsignedByte(false);
         ki.field_b = var8.readLong(-83);
-        if (d.field_N == 2) {
+        if (MarkerSlider.field_N == 2) {
           AgeValidator.field_o = var8.readUnsignedShort((byte) -60);
           WidgetTheme.field_t = var8.readUnsignedMedium(true);
         } else {
@@ -136,8 +136,8 @@ final class sg {
         } else {
           qi.field_d = var8.readString(0);
         }
-        if (d.field_N == 1 ||
-          d.field_N == 4) {
+        if (MarkerSlider.field_N == 1 ||
+          MarkerSlider.field_N == 4) {
           var8.readUnsignedShort((byte) -121);
           var8.readString(0);
         }
@@ -204,7 +204,7 @@ final class sg {
         } else {
           this.field_c = l.field_c;
         }
-        this.field_j = d.field_N;
+        this.field_j = MarkerSlider.field_N;
         this.field_e = WidgetTheme.field_t;
         this.field_l = SecondaryNodeDeque.field_d;
         this.field_g = ki.field_b;

@@ -119,7 +119,7 @@ final class GameMenuController {
                 var2 = bh.field_n;
                 var5 = var4_ref_ll.field_i[nb.field_g];
                 var18 = var4_ref_ll.field_p[nb.field_g];
-                var7 = GameAppletShell.a(var4_ref_ll, IndexedSpriteState.field_b, 0, nb.field_g);
+                var7 = GameAppletShell.findSubmittedScoreRow(var4_ref_ll, IndexedSpriteState.field_b, 0, nb.field_g);
                 var8 = 115 + var3.field_H;
                 for (var9 = 0; var9 < 10; var9++) {
                   if (var5[var9] != null) {
@@ -229,18 +229,18 @@ final class GameMenuController {
         MatchingFieldValidator.field_p.drawWaveText(DiskArchiveRequest.c((byte) 111) ? nc.field_b : bh.field_u[1], 320, var2 + (int)((double)MatchingFieldValidator.field_p.field_N * 3.5), 0, -1, PacketBuffer.field_j / 3);
         ResizableModalDialog.field_P.draw((640 - ResizableModalDialog.field_P.field_w) / 2, var2 + MatchingFieldValidator.field_p.field_N * 4);
         MatchingFieldValidator.field_p.drawCentred(SocketConnector.field_h + MenuControl.field_b, 320, 200 + var2, 0, -1);
-        AccountRegistrationPanel.field_L.a(50, 100, 0, -4575, 380);
-        fb.field_a.a(50, 100, 0, -4575, 380);
-        GzipDecompressor.field_b.a(50, 100, 0, -4575, 380);
-        IndexedSpriteState.field_i.a(50, 100, 540, -4575, 380);
-        CrossfadingMidiPcmStream.field_z.a(50, 100, 540, -4575, 380);
-        mf.field_e.a(50, 100, 540, -4575, 380);
-        AccountRegistrationPanel.field_L.a(1);
-        fb.field_a.a(1);
-        GzipDecompressor.field_b.a(1);
-        IndexedSpriteState.field_i.a(1);
-        CrossfadingMidiPcmStream.field_z.a(1);
-        mf.field_e.a(1);
+        AccountRegistrationPanel.field_L.updateFireworkBursts(50, 100, 0, -4575, 380);
+        fb.field_a.updateFireworkBursts(50, 100, 0, -4575, 380);
+        GzipDecompressor.field_b.updateFireworkBursts(50, 100, 0, -4575, 380);
+        IndexedSpriteState.field_i.updateFireworkBursts(50, 100, 540, -4575, 380);
+        CrossfadingMidiPcmStream.field_z.updateFireworkBursts(50, 100, 540, -4575, 380);
+        FireworkEmitter.field_e.updateFireworkBursts(50, 100, 540, -4575, 380);
+        AccountRegistrationPanel.field_L.drawFireworkBursts(1);
+        fb.field_a.drawFireworkBursts(1);
+        GzipDecompressor.field_b.drawFireworkBursts(1);
+        IndexedSpriteState.field_i.drawFireworkBursts(1);
+        CrossfadingMidiPcmStream.field_z.drawFireworkBursts(1);
+        FireworkEmitter.field_e.drawFireworkBursts(1);
         if (param0) {
           discarded$0 = this.findMenuOptionAt(24, -60, (byte) 102);
         }
@@ -285,18 +285,18 @@ final class GameMenuController {
           var10.drawParagraph(FullscreenStatusDialog.a(param0 - 2634, var6 != 0, var7 != 0, var5 != 0), 160, 90 + var4 * 4 + (var3 + 10), 320, 100, 0, -1, 1, 0, var10.field_N);
         } else {
           var10.drawCentred(nc.field_b, 320, 240, 0, -1);
-          AccountRegistrationPanel.field_L.a(50, 100, 0, param0 - 7333, 380);
-          fb.field_a.a(50, 100, 0, param0 ^ -6937, 380);
-          GzipDecompressor.field_b.a(50, 100, 0, -4575, 380);
-          IndexedSpriteState.field_i.a(50, 100, 540, param0 - 7333, 380);
-          CrossfadingMidiPcmStream.field_z.a(50, 100, 540, -4575, 380);
-          mf.field_e.a(50, 100, 540, -4575, 380);
-          AccountRegistrationPanel.field_L.a(1);
-          fb.field_a.a(1);
-          GzipDecompressor.field_b.a(1);
-          IndexedSpriteState.field_i.a(1);
-          CrossfadingMidiPcmStream.field_z.a(1);
-          mf.field_e.a(1);
+          AccountRegistrationPanel.field_L.updateFireworkBursts(50, 100, 0, param0 - 7333, 380);
+          fb.field_a.updateFireworkBursts(50, 100, 0, param0 ^ -6937, 380);
+          GzipDecompressor.field_b.updateFireworkBursts(50, 100, 0, -4575, 380);
+          IndexedSpriteState.field_i.updateFireworkBursts(50, 100, 540, param0 - 7333, 380);
+          CrossfadingMidiPcmStream.field_z.updateFireworkBursts(50, 100, 540, -4575, 380);
+          FireworkEmitter.field_e.updateFireworkBursts(50, 100, 540, -4575, 380);
+          AccountRegistrationPanel.field_L.drawFireworkBursts(1);
+          fb.field_a.drawFireworkBursts(1);
+          GzipDecompressor.field_b.drawFireworkBursts(1);
+          IndexedSpriteState.field_i.drawFireworkBursts(1);
+          CrossfadingMidiPcmStream.field_z.drawFireworkBursts(1);
+          FireworkEmitter.field_e.drawFireworkBursts(1);
         }
     }
 
@@ -335,7 +335,7 @@ final class GameMenuController {
         var4 = 164;
         var5 = 110;
         this.drawMenuPreviewSprite(2, AccountRequestState.field_e);
-        RegistrationAgreementPane.a(var5 - pd.field_k[0].field_r, pd.field_k, 91, var4 - pd.field_k[0].field_x, pd.field_k[6].field_r + (pd.field_k[0].field_r + 80) - 8, 312 - (-pd.field_k[0].field_x - pd.field_k[2].field_x));
+        RegistrationAgreementPane.drawNineSliceFrame(var5 - pd.field_k[0].field_r, pd.field_k, 91, var4 - pd.field_k[0].field_x, pd.field_k[6].field_r + (pd.field_k[0].field_r + 80) - 8, 312 - (-pd.field_k[0].field_x - pd.field_k[2].field_x));
         if (!param0) {
           stackIn_5_0 = LevelDefinition.field_b;
         } else {
@@ -354,7 +354,7 @@ final class GameMenuController {
               }
               if (MusicPatch.field_q <= 0 &&
                 ResourceArchive.field_j[var9]) {
-                stackIn_16_0 = mf.field_g;
+                stackIn_16_0 = FireworkEmitter.field_g;
               } else {
                 stackIn_16_0 = WeightedCacheEntry.field_u;
               }
@@ -438,7 +438,7 @@ final class GameMenuController {
             if (!ResourceArchive.field_j[var8]) {
               stackIn_70_0 = WeightedCacheEntry.field_u;
             } else {
-              stackIn_70_0 = mf.field_g;
+              stackIn_70_0 = FireworkEmitter.field_g;
             }
             ((RgbSprite) (Object) stackIn_70_0).draw(420, 252);
           }
@@ -619,7 +619,7 @@ final class GameMenuController {
         int var11;
         int var6Lifetime1;
         var11 = fleas.field_A ? 1 : 0;
-        RegistrationAgreementPane.a(ResourceArchive.field_c.field_a + 22, ad.field_b, 93, -4 + ResourceArchive.field_c.field_l, ResourceArchive.field_c.field_d - 17, ResourceArchive.field_c.field_n + 9);
+        RegistrationAgreementPane.drawNineSliceFrame(ResourceArchive.field_c.field_a + 22, ad.field_b, 93, -4 + ResourceArchive.field_c.field_l, ResourceArchive.field_c.field_d - 17, ResourceArchive.field_c.field_n + 9);
         ResourceArchive.field_c.drawLevelList(-1);
         if (ResourceArchive.field_c.field_i) {
           SoftwareRasterizer.drawRectangleOutlineAlpha(ResourceArchive.field_c.field_l, ResourceArchive.field_c.field_D.field_N + ResourceArchive.field_c.field_a, ResourceArchive.field_c.field_n + 1, ResourceArchive.field_c.field_d - ResourceArchive.field_c.field_D.field_N + 1, 32928, 256);
@@ -637,10 +637,10 @@ final class GameMenuController {
         var5 = ResourceArchive.field_c.field_D.field_N + ResourceArchive.field_c.field_a;
         var6 = IntHashTable.field_b.field_w / 4;
         var7 = IntHashTable.field_b.field_t / 4;
-        RegistrationAgreementPane.a(var5 - 6, ad.field_b, param0 + 25267, -6 + var4, ResourceArchive.field_c.field_d - 17, pf.field_a.field_w + 12);
+        RegistrationAgreementPane.drawNineSliceFrame(var5 - 6, ad.field_b, param0 + 25267, -6 + var4, ResourceArchive.field_c.field_d - 17, pf.field_a.field_w + 12);
         if (null != IntHashTable.field_b) {
-          var8_int = -(mf.field_g.field_x / 4) + var6 / 2 + (var4 + 13);
-          var9_int = -(mf.field_g.field_t / 4) + var5 + 14 + var7 / 2;
+          var8_int = -(FireworkEmitter.field_g.field_x / 4) + var6 / 2 + (var4 + 13);
+          var9_int = -(FireworkEmitter.field_g.field_t / 4) + var5 + 14 + var7 / 2;
           if (var2 == 0) {
             SoftwareRasterizer.fillRectangle(var4 + 13, var5 + 14, var6, var7, 1);
             MatchingFieldValidator.field_p.drawCentred(FullscreenNoticeType.field_b, 25 + var4 + 13, 30 + var5 + 14, 0, -1);
@@ -650,7 +650,7 @@ final class GameMenuController {
             IntHashTable.field_b.drawQuarterSizeAveraged(var4 + 13, var5 + 14);
           }
           if (var3 != 0) {
-            mf.field_g.drawHalfSize(var8_int, var9_int);
+            FireworkEmitter.field_g.drawHalfSize(var8_int, var9_int);
           }
           pf.field_a.draw(var4, var5);
           var5 = var5 + (20 + var7);
@@ -747,7 +747,7 @@ final class GameMenuController {
           var9 = 20 + var18.stringWidth(var8);
           var6 = var6 - var9 / 2;
         }
-        RegistrationAgreementPane.a(var5, var11, 86, var6, var10, var9);
+        RegistrationAgreementPane.drawNineSliceFrame(var5, var11, 86, var6, var10, var9);
         stackIn_17_0 = (!param2) ? 0 : 1;
         var12 = stackIn_17_0;
         if (var7 == 19 &&
@@ -1087,7 +1087,7 @@ final class GameMenuController {
                             AwardListRequest.setSoundEffectVolume(true, 256);
                           }
                           if (this.field_b.isLeftPressed(96)) {
-                            nj.a(-9340);
+                            FireworkBurst.decreaseSoundEffectVolume(-9340);
                           }
                           if (this.field_b.isRightPressed(-23670)) {
                             ContextualRuntimeException.a(-32);
@@ -1190,7 +1190,7 @@ final class GameMenuController {
         }
         if (this.field_i == 3) {
           DequeWidgetContainer.field_A.field_t = IntHashTable.field_f;
-          DequeWidgetContainer.field_A.c(106);
+          DequeWidgetContainer.field_A.updateToggleInput(106);
           IntHashTable.field_f = DequeWidgetContainer.field_A.field_t;
         }
         if (this.field_i == 10) {
@@ -1207,7 +1207,7 @@ final class GameMenuController {
           DiskArchiveRequest.field_y = DiskArchiveRequest.field_y + 1;
         }
         while (SecondaryNodeDeque.b(-97)) {
-          if (ji.field_a != 13) {
+          if (FireworkParticle.field_a != 13) {
             this.handleMenuKeyEvent((byte) 72);
             if (-1 == this.field_b.field_k) {
               continue;
@@ -1258,7 +1258,7 @@ final class GameMenuController {
         var4 = fleas.field_A ? 1 : 0;
         if (2 == this.field_i &&
           !DiskArchiveRequest.c((byte) 34)) {
-          if (96 == ji.field_a) {
+          if (96 == FireworkParticle.field_a) {
             if (this.field_b.field_k > 0) {
               if (this.field_b.field_k != 3) {
                 this.field_b.selectOption(-1 + this.field_b.field_k, (byte) -120);
@@ -1267,7 +1267,7 @@ final class GameMenuController {
               this.field_b.selectOption(2, (byte) -102);
             }
           }
-          if (ji.field_a == 97) {
+          if (FireworkParticle.field_a == 97) {
             if (this.field_b.field_k < 2) {
               this.field_b.selectOption(1 + this.field_b.field_k, (byte) -123);
             } else {
@@ -1276,7 +1276,7 @@ final class GameMenuController {
               }
             }
           }
-          if (ji.field_a == 99) {
+          if (FireworkParticle.field_a == 99) {
             if (this.field_b.field_k >= 0 &&
               2 >= this.field_b.field_k) {
               this.field_b.selectOption(3, (byte) -97);
@@ -1284,7 +1284,7 @@ final class GameMenuController {
               this.field_b.selectOption(nb.field_g, (byte) -117);
             }
           }
-          if (ji.field_a == 98) {
+          if (FireworkParticle.field_a == 98) {
             if (this.field_b.field_k != 3) {
               this.field_b.selectOption(3, (byte) -106);
             } else {
@@ -1296,8 +1296,8 @@ final class GameMenuController {
         }
         if (this.field_i != 3) {
           if (8 == this.field_i) {
-            if (ji.field_a != 96 &&
-              ji.field_a != 97) {
+            if (FireworkParticle.field_a != 96 &&
+              FireworkParticle.field_a != 97) {
               if (ResourceArchive.field_c.field_i) {
                 return;
               }
@@ -1318,8 +1318,8 @@ final class GameMenuController {
         stackIn_33_0 = (RecentAwardUnlock.field_k.length - 1 != SocketArchiveNetworkClient.field_s) ? 0 : 1;
         var3 = stackIn_33_0;
         if ((var2 != 0 ||
-          var3 != 0) && (96 == ji.field_a ||
-          97 == ji.field_a)) {
+          var3 != 0) && (96 == FireworkParticle.field_a ||
+          97 == FireworkParticle.field_a)) {
           this.field_b.handleHorizontalNavigation(-42);
           if (var2 != 0 &&
             this.field_b.field_k == 0) {
@@ -1368,7 +1368,7 @@ final class GameMenuController {
         AgeValidator.field_s[6][3] = 310;
         MatchingFieldValidator.field_p.drawString(ValidationStatusWidget.field_R[SocketArchiveNetworkClient.field_s], 95, 145, 0, -1);
         for (var3 = 0; var3 < RecentAwardUnlock.field_k[SocketArchiveNetworkClient.field_s].length; var3++) {
-          var9.drawParagraph(RecentAwardUnlock.field_k[SocketArchiveNetworkClient.field_s][var3], 95 + ib.field_a[SocketArchiveNetworkClient.field_s][var3], AgeValidator.field_s[SocketArchiveNetworkClient.field_s][var3], -ib.field_a[SocketArchiveNetworkClient.field_s][var3] + 450, 50, 2105392, -1, 0, 0, var10.field_N);
+          var9.drawParagraph(RecentAwardUnlock.field_k[SocketArchiveNetworkClient.field_s][var3], 95 + MarkerSliderPainter.field_a[SocketArchiveNetworkClient.field_s][var3], AgeValidator.field_s[SocketArchiveNetworkClient.field_s][var3], -MarkerSliderPainter.field_a[SocketArchiveNetworkClient.field_s][var3] + 450, 50, 2105392, -1, 0, 0, var10.field_N);
         }
         stackIn_6_0 = ((19 & PacketBuffer.field_j) >>> 4 != 0) ? 0 : 1;
         var3Lifetime1 = stackIn_6_0;
@@ -1379,7 +1379,7 @@ final class GameMenuController {
         if (SocketArchiveNetworkClient.field_s == 0) {
           DequeWidgetContainer.field_A.field_l = 265;
           DequeWidgetContainer.field_A.field_a = 320;
-          DequeWidgetContainer.field_A.b((byte) -107);
+          DequeWidgetContainer.field_A.drawSpriteToggle((byte) -107);
         } else {
           boolean decompiledFrameRemainder0 = true;
           if (SocketArchiveNetworkClient.field_s == 1) {
@@ -1388,7 +1388,7 @@ final class GameMenuController {
             QuickChatPhraseDefinition.field_t[3].draw(95, AgeValidator.field_s[SocketArchiveNetworkClient.field_s][2] + 1);
             QuickChatPhraseDefinition.field_t[4].draw(116, 1 + AgeValidator.field_s[SocketArchiveNetworkClient.field_s][2]);
             for (var5 = 4; var5 <= 6; var5++) {
-              var6 = 88 + ib.field_a[SocketArchiveNetworkClient.field_s][var5];
+              var6 = 88 + MarkerSliderPainter.field_a[SocketArchiveNetworkClient.field_s][var5];
               var7 = AgeValidator.field_s[SocketArchiveNetworkClient.field_s][var5] + 7;
               SoftwareRasterizer.fillCircle(var6, var7, 3, 1);
             }
@@ -1414,7 +1414,7 @@ final class GameMenuController {
                   if ((SocketArchiveNetworkClient.field_s == 5 ||
                     SocketArchiveNetworkClient.field_s == 6)) {
                     for (var5 = 0; var5 < AgeValidator.field_s[SocketArchiveNetworkClient.field_s].length; var5++) {
-                      var6 = ib.field_a[SocketArchiveNetworkClient.field_s][var5] + 88;
+                      var6 = MarkerSliderPainter.field_a[SocketArchiveNetworkClient.field_s][var5] + 88;
                       var7 = 7 + AgeValidator.field_s[SocketArchiveNetworkClient.field_s][var5];
                       SoftwareRasterizer.fillCircle(var6, var7, 3, 1);
                     }

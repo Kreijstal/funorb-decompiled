@@ -143,7 +143,7 @@ final class ak {
           if (param1 != 15021) {
             field_c = -74;
           }
-          if (ResourceArchive.field_k == d.field_O) {
+          if (ResourceArchive.field_k == MarkerSlider.field_O) {
             InteractiveWidget.field_A = null;
             ud.field_b.position = 0;
             if (param5 == null) {

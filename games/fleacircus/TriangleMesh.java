@@ -20,7 +20,7 @@ final class TriangleMesh {
     int[] field_v;
     short[] field_D;
     int[] field_O;
-    static vg field_y;
+    static BeveledMenuButton field_y;
     short[] field_i;
     private boolean field_a;
     int[] field_z;
@@ -161,15 +161,15 @@ final class TriangleMesh {
         int var5 = 0;
         var5 = fleas.field_A ? 1 : 0;
         try {
-          ib.field_g = ib.field_g + 65536;
-          while (a.a(ByteStorage.field_b, ib.field_g, (byte) -17) >= 65536) {
-            ib.field_g = ib.field_g - ByteStorage.field_b;
+          MarkerSliderPainter.field_g = MarkerSliderPainter.field_g + 65536;
+          while (a.a(ByteStorage.field_b, MarkerSliderPainter.field_g, (byte) -17) >= 65536) {
+            MarkerSliderPainter.field_g = MarkerSliderPainter.field_g - ByteStorage.field_b;
             SecondaryNodeQueue.field_b = SecondaryNodeQueue.field_b + 1;
           }
           var2_int = -1;
           if (WhirlpoolHasher.field_k == null) {
-            if (of.field_h != null) {
-              var2_int = of.field_h.length;
+            if (ArchiveLoadProgress.field_h != null) {
+              var2_int = ArchiveLoadProgress.field_h.length;
             }
           } else {
             var2_int = WhirlpoolHasher.field_k.length;
@@ -271,7 +271,7 @@ final class TriangleMesh {
                   return stackIn_77_0;
                 }
               }
-              if (ji.field_a != 13) {
+              if (FireworkParticle.field_a != 13) {
                 stackIn_70_0 = -97;
                 continue;
               }

@@ -65,7 +65,7 @@ final class ub {
           }
           var5_int = param1.getGroupIdByName(param0, (byte) -100);
           var6 = param1.getFileIdByName(param2, (byte) -15, var5_int);
-          stackIn_4_0 = lb.a(param1, 5592405, var5_int, var6, param3);
+          stackIn_4_0 = CheckboxPainter.loadBinaryBitmapFontById(param1, 5592405, var5_int, var6, param3);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

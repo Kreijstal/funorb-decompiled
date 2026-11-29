@@ -16,7 +16,7 @@ final class vi {
         int var5Lifetime1;
         var6 = fleas.field_A ? 1 : 0;
         var2 = 0;
-        var3 = vg.field_z;
+        var3 = BeveledMenuButton.field_z;
         if (var3 < 5) {
           var2 = var3 * (var3 * 8192) / 1100;
         } else {

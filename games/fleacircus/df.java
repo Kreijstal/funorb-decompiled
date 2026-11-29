@@ -142,7 +142,7 @@ final class df {
                 var4Lifetime2 = var4Lifetime2 + var2.substring(var3);
               }
               var5 = new java.net.URL(param0.getCodeBase(), var4Lifetime2);
-              param0.getAppletContext().showDocument(ib.a(param0, var5, param1 ^ -15686), "_self");
+              param0.getAppletContext().showDocument(MarkerSliderPainter.applySessionOverridesToUrl(param0, var5, param1 ^ -15686), "_self");
               if (param1 == 10245) {
                 return;
               }

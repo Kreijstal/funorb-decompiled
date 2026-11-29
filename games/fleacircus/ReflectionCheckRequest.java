@@ -53,7 +53,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
                 IntHashTable.field_c[var2][var3 + 2] = (char)7;
               }
               if (1 == var4) {
-                rk.field_s = 8 + 16 * var2;
+                SpriteToggleButton.field_s = 8 + 16 * var2;
                 ConfirmedEmailAvailabilityValidator.field_o = 16 + var3 * 16;
               }
               if (8 == var4) {
@@ -71,7 +71,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
               if (var4 == 14 ||
                 var4 == 28) {
                 Bzip2State.registerAnimatedLevelTile(var3, 126, 28, var2, 14);
-                rk.field_u[qi.field_f] = var2;
+                SpriteToggleButton.field_u[qi.field_f] = var2;
                 kk.field_a[qi.field_f] = var3;
                 me.field_i[qi.field_f] = 0;
                 qi.field_f = qi.field_f + 1;
@@ -85,7 +85,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
                 } else {
                   jc.field_f = 1;
                   IsaacRandom.field_b = var2;
-                  lb.field_m = var3;
+                  CheckboxPainter.field_m = var3;
                 }
                 Bzip2State.registerAnimatedLevelTile(var3, 127, 29, var2, 16);
               }
@@ -142,7 +142,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
             }
           }
           DialogMessagePane.recalculateFanAirflowBounds((byte) 31);
-          ee.field_h = 6;
+          DialControlPainter.field_h = 6;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

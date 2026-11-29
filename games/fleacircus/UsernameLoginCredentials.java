@@ -59,8 +59,8 @@ class UsernameLoginCredentials extends LoginCredentials {
             ProgressMessageDialog.field_ob[var2_int] = 0;
           }
           for (var2_intLifetime1 = 0; var2_intLifetime1 < qb.field_a; var2_intLifetime1++) {
-            if (~param0.field_j == ~vg.field_H[var2_intLifetime1].field_j) {
-              dupTemp$3 = vg.field_H[var2_intLifetime1].b(0);
+            if (~param0.field_j == ~BeveledMenuButton.field_H[var2_intLifetime1].field_j) {
+              dupTemp$3 = BeveledMenuButton.field_H[var2_intLifetime1].b(0);
               ProgressMessageDialog.field_ob[dupTemp$3] = ProgressMessageDialog.field_ob[dupTemp$3] + 1;
             }
           }
@@ -72,8 +72,8 @@ class UsernameLoginCredentials extends LoginCredentials {
           var2_intLifetime2 = 0;
           for (var3 = 0; qb.field_a > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
-            if (param0.field_j == vg.field_H[var3].field_j) {
-              var4 = vg.field_H[var3].b(0);
+            if (param0.field_j == BeveledMenuButton.field_H[var3].field_j) {
+              var4 = BeveledMenuButton.field_H[var3].b(0);
               if (SecondaryNodeQueue.field_h < ProgressMessageDialog.field_ob[var4]) {
                 ProgressMessageDialog.field_ob[var4] = ProgressMessageDialog.field_ob[var4] - 1;
                 decompiledFrameRemainder0 = false;
@@ -82,13 +82,13 @@ class UsernameLoginCredentials extends LoginCredentials {
             if (decompiledFrameRemainder0) {
               incrementValue$2 = var2_intLifetime2;
               var2_intLifetime2++;
-              vg.field_H[incrementValue$2] = vg.field_H[var3];
+              BeveledMenuButton.field_H[incrementValue$2] = BeveledMenuButton.field_H[var3];
             }
           }
           qb.field_a = var2_intLifetime2;
           fieldTemp$1 = qb.field_a;
           qb.field_a = qb.field_a + 1;
-          vg.field_H[fieldTemp$1] = param0;
+          BeveledMenuButton.field_H[fieldTemp$1] = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

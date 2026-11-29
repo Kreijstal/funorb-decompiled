@@ -75,7 +75,7 @@ class DefaultTextWidgetRenderer implements ComponentLayout, TextWidgetRenderer {
         try {
           boolean decompiledFrameRemainder0 = true;
           var10 = -16 / ((54 - param2) / 63);
-          TextHotspotBounds.a((byte) -52, param3.field_u + (param3.field_y + param1), param1 + param3.field_y, param3.field_j + (param3.field_z + param5), param3.field_z + param5);
+          TextHotspotBounds.saveRasterStateAndIntersectClip((byte) -52, param3.field_u + (param3.field_y + param1), param1 + param3.field_y, param3.field_j + (param3.field_z + param5), param3.field_z + param5);
           var9_int = this.getTextAreaWidth(param3, (byte) -50);
           var11 = this.getTextAreaHeight(param3, 122);
           if (this.field_l) {
@@ -243,7 +243,7 @@ class DefaultTextWidgetRenderer implements ComponentLayout, TextWidgetRenderer {
             var10 = this.getUnalignedTextOriginX(param2, var9, true, param4);
             var11 = this.getTextOriginY(param0, param2, (byte) 60) + Math.max(0, var8.field_a);
             var12 = this.getTextOriginY(param0, param2, (byte) -82) + Math.min(this.getTextAreaHeight(param2, -21), Math.min(var8.field_c, 1 + var7 >= var15.field_c.length ? var8.field_c : var14.field_c[1 + var7].field_a));
-            TextHotspotBounds.a((byte) -52, param2.field_u + (param4 + param2.field_y), param4 + param2.field_y, param0 - (-param2.field_z - param2.field_j), param0 + param2.field_z);
+            TextHotspotBounds.saveRasterStateAndIntersectClip((byte) -52, param2.field_u + (param4 + param2.field_y), param4 + param2.field_y, param0 - (-param2.field_z - param2.field_j), param0 + param2.field_z);
             DisplayNameSelectionPanel.field_M.drawRasterLine(param1 ^ 4, var10, var11, var12, this.field_c, var10);
             AwardListRequest.restoreSavedRasterState(-69);
           }
@@ -302,7 +302,7 @@ class DefaultTextWidgetRenderer implements ComponentLayout, TextWidgetRenderer {
           }
           var10 = var18.getLineIndexForTextOffset(var8, -1);
           var11 = var18.getLineIndexForTextOffset(var9, -1);
-          TextHotspotBounds.a((byte) -52, param0.field_u + param5 + param0.field_y, param5 + param0.field_y, param0.field_z + param2 + param0.field_j, param2 + param0.field_z);
+          TextHotspotBounds.saveRasterStateAndIntersectClip((byte) -52, param0.field_u + param5 + param0.field_y, param5 + param0.field_y, param0.field_z + param2 + param0.field_j, param2 + param0.field_z);
           for (var12 = var10; var11 >= var12; var12++) {
             var13 = var17.field_c[var12];
             if (var12 == var10) {

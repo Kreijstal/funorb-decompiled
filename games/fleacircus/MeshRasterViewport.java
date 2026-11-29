@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bl {
+final class MeshRasterViewport {
     static int field_a;
     private static int[] field_d;
     static int field_f;
@@ -12,8 +12,8 @@ final class bl {
     static int field_i;
     static int[] field_g;
 
-    final static void b() {
-        bl.a(SoftwareRasterizer.field_l, SoftwareRasterizer.field_b, SoftwareRasterizer.field_h, SoftwareRasterizer.field_i);
+    final static void syncViewportToRasterClip() {
+        MeshRasterViewport.setViewportBounds(SoftwareRasterizer.field_l, SoftwareRasterizer.field_b, SoftwareRasterizer.field_h, SoftwareRasterizer.field_i);
     }
 
     public static void clearStaticReferences() {
@@ -24,16 +24,16 @@ final class bl {
         field_d = null;
     }
 
-    private final static void a() {
+    private final static void centerProjection() {
         field_c = field_f / 2;
         field_a = field_i / 2;
     }
 
-    private final static void a(int param0, int param1, int param2, int param3) {
+    private final static void setViewportBounds(int param0, int param1, int param2, int param3) {
         int var5 = 0;
         field_f = param2 - param0;
         field_i = param3 - param1;
-        bl.a();
+        MeshRasterViewport.centerProjection();
         if (field_b.length < field_i) {
           field_b = new int[SecondaryNodeQueue.roundUpPowerOfTwo(true, field_i)];
         }

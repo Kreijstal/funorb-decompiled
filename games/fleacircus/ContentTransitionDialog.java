@@ -61,7 +61,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           var2 = -59 / ((38 - param0) / 49);
           return super.advanceDialogAnimation(-57);
         }
-        if (this.field_fb != rk.field_w) {
+        if (this.field_fb != SpriteToggleButton.field_w) {
           if (this.field_fb != IntHashTable.field_e) {
             var2Lifetime1 = -59 / ((38 - param0) / 49);
             return super.advanceDialogAnimation(-57);
@@ -94,7 +94,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     }
 
     final void resizeCompleted(int param0) {
-        if (rk.field_w == this.field_fb) {
+        if (SpriteToggleButton.field_w == this.field_fb) {
           return;
         }
         this.field_eb = 0;
@@ -171,9 +171,9 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             this.resizeDialog(this.field_bb, 12 + this.field_ib.field_u, 12 - (-this.field_gb - this.field_ib.field_j), 122);
             this.field_eb = 0;
           } else {
-            if (this.field_fb != rk.field_w) {
+            if (this.field_fb != SpriteToggleButton.field_w) {
               this.field_eb = 0;
-              this.field_fb = rk.field_w;
+              this.field_fb = SpriteToggleButton.field_w;
             }
           }
           if (param1 == 26034) {

@@ -260,7 +260,7 @@ final class MusicPatchPcmStream extends PcmStream {
           if (param1 != -1) {
             MusicPatchPcmStream.a((byte) -13);
           }
-          var3 = rk.a(param0, 5);
+          var3 = SpriteToggleButton.reverseString(param0, 5);
           stackIn_7_0 = (param2.indexOf(param0) != -1) || (param2.indexOf(var3) != -1);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

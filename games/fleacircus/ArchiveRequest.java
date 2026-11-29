@@ -37,7 +37,7 @@ abstract class ArchiveRequest extends DualLinkNode {
           if (param1 != 2) {
             field_u = (String) null;
           }
-          if (!ha.a(param4, -32180, param2, param0)) {
+          if (!ha.decodeSpriteSheetFromArchive(param4, -32180, param2, param0)) {
             return null;
           }
           stackIn_6_0 = pd.a(param3.getFile(param2, (byte) 122, param0), true);

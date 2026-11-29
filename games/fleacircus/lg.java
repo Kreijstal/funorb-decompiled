@@ -70,7 +70,7 @@ final class lg {
           if (param0.field_b != param1 ||
             0 != param0.field_e) {
             for (var2_int = 0; var2_int < qb.field_a; var2_int++) {
-              var3 = vg.field_H[var2_int];
+              var3 = BeveledMenuButton.field_H[var2_int];
               if (2 == var3.field_j &&
                 var3.field_b == param0.field_b &&
                 param0.field_e == var3.field_e) {

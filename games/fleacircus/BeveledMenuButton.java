@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vg extends MenuControl {
+final class BeveledMenuButton extends MenuControl {
     int field_B;
     int field_D;
     private boolean field_q;
@@ -22,14 +22,14 @@ final class vg extends MenuControl {
     static String field_v;
     int field_x;
 
-    final static int c(int param0) {
+    final static int getTicksSinceInput(int param0) {
         if (param0 >= -120) {
-          vg.initializePunctuationKeyMappings((byte) -29);
+          BeveledMenuButton.initializePunctuationKeyMappings((byte) -29);
         }
         return m.field_a;
     }
 
-    private final boolean f(int param0) {
+    private final boolean isEnabledPointerPress(int param0) {
         int var2;
         int var3;
         int stackIn_6_0 = 0;
@@ -58,7 +58,7 @@ final class vg extends MenuControl {
         SectorCacheStore.field_g[61] = 27;
         SectorCacheStore.field_g[91] = 42;
         if (param0 != 32) {
-          vg.clearStaticReferences((byte) -26);
+          BeveledMenuButton.clearStaticReferences((byte) -26);
         }
     }
 
@@ -73,13 +73,13 @@ final class vg extends MenuControl {
         field_u = null;
     }
 
-    final void b(boolean param0) {
+    final void updateButtonInput(boolean param0) {
         int var3 = fleas.field_A ? 1 : 0;
         if (!this.field_k) {
           this.field_c = false;
           this.field_g = false;
         } else {
-          this.d(-25579);
+          this.updateButtonInteractionState(-25579);
           if (this.field_g) {
             if (LoginCredentials.field_f != 0) {
               if (0 != (!this.field_s ? 1 : 0)) {
@@ -92,11 +92,11 @@ final class vg extends MenuControl {
           this.field_c = LoginCredentials.field_f == 1 ? true : false;
         }
         if (!param0) {
-          vg.c(114);
+          BeveledMenuButton.getTicksSinceInput(114);
         }
     }
 
-    private final void d(int param0) {
+    private final void updateButtonInteractionState(int param0) {
         int var3;
         boolean stackIn_16_1 = false;
         var3 = fleas.field_A ? 1 : 0;
@@ -105,32 +105,32 @@ final class vg extends MenuControl {
             if (LoginCredentials.field_f != 1) {
               this.field_o = IterableNodeHashTable.field_j;
             } else {
-              this.field_o = ji.field_i;
+              this.field_o = FireworkParticle.field_i;
             }
           } else {
             this.field_o = GrowableIntArray.field_g;
           }
         } else {
-          this.field_o = ji.field_i;
+          this.field_o = FireworkParticle.field_i;
         }
         if (this.field_q) {
-          if (this.f(-93)) {
+          if (this.isEnabledPointerPress(-93)) {
             stackIn_16_1 = !(this.field_g);
             this.field_g = stackIn_16_1;
           }
         } else {
-          if (this.f(109)) {
+          if (this.isEnabledPointerPress(109)) {
             this.field_g = true;
           } else {
             this.field_g = false;
           }
         }
         if (param0 != -25579) {
-          this.b(true);
+          this.updateButtonInput(true);
         }
     }
 
-    final void e(int param0) {
+    final void drawBeveledButton(int param0) {
         int var2;
         int var3;
         int var4;
@@ -138,13 +138,13 @@ final class vg extends MenuControl {
         int stackIn_3_0 = 0;
         int stackIn_6_0 = 0;
         var5 = fleas.field_A ? 1 : 0;
-        if (ji.field_i == this.field_o) {
+        if (FireworkParticle.field_i == this.field_o) {
           stackIn_3_0 = this.field_w;
         } else {
           stackIn_3_0 = this.field_B;
         }
         var2 = stackIn_3_0;
-        if (ji.field_i != this.field_o) {
+        if (FireworkParticle.field_i != this.field_o) {
           stackIn_6_0 = this.field_w;
         } else {
           stackIn_6_0 = this.field_B;
@@ -177,7 +177,7 @@ final class vg extends MenuControl {
         SoftwareRasterizer.restoreClip(AwardListRequest.field_q);
     }
 
-    vg(String param0, int param1, int param2, BitmapFont param3) {
+    BeveledMenuButton(String param0, int param1, int param2, BitmapFont param3) {
         this.field_C = 0;
         this.field_w = 12369084;
         this.field_D = 1;

@@ -18,7 +18,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
     private int field_x;
     private int[] field_p;
     private MusicTrack field_r;
-    static mf field_z;
+    static FireworkEmitter field_z;
     private int[] field_q;
     static RgbSprite[] field_v;
     private boolean field_w;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lb implements ComponentLayout {
+final class CheckboxPainter implements ComponentLayout {
     private int field_i;
     private BitmapFont field_h;
     private int field_g;
@@ -16,7 +16,7 @@ final class lb implements ComponentLayout {
     private int field_f;
     private int field_b;
 
-    final static BinaryBitmapFont a(ResourceArchive param0, int param1, int param2, int param3, ResourceArchive param4) {
+    final static BinaryBitmapFont loadBinaryBitmapFontById(ResourceArchive param0, int param1, int param2, int param3, ResourceArchive param4) {
         RuntimeException var5 = null;
         Object stackIn_2_0 = null;
         BinaryBitmapFont stackIn_5_0 = null;
@@ -28,7 +28,7 @@ final class lb implements ComponentLayout {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!ha.a(param0, -32180, param2, param3)) {
+          if (!ha.decodeSpriteSheetFromArchive(param0, -32180, param2, param3)) {
             stackIn_2_0 = null;
             return (BinaryBitmapFont) (stackIn_2_0);
           }
@@ -117,7 +117,7 @@ final class lb implements ComponentLayout {
         }
     }
 
-    lb(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    CheckboxPainter(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         this.field_k = 1;
         this.field_f = 1;
         try {

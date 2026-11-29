@@ -21,10 +21,10 @@ final class RecentAwardUnlock extends IntrusiveNode {
         }
         try {
           IntrusiveDeque.loadStartupLogoMeshesAndMaterials((byte) 125, param2);
-          ed.a(param2, (byte) -111);
+          ed.loadStartupFinalFrameSlices(param2, (byte) -111);
           kl.b(param0 ^ -31208);
           aa.c((byte) -65);
-          vg.field_z = -SecondaryNodeDeque.field_c + 0;
+          BeveledMenuButton.field_z = -SecondaryNodeDeque.field_c + 0;
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "kb.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

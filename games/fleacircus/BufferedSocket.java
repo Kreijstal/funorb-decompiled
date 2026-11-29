@@ -249,7 +249,7 @@ final class BufferedSocket implements Runnable {
           field_j = (MusicTrack) null;
         }
         stackIn_9_0 = ((IntrusiveDeque.field_b &&
-          mf.field_a == null) ||
+          FireworkEmitter.field_a == null) ||
           DiskArchiveRequest.c((byte) 33));
         return stackIn_9_0;
     }
@@ -489,9 +489,9 @@ final class BufferedSocket implements Runnable {
                 var10 = var10 ^ 285L;
             }
             var12 = var2 ^ var10;
-            field_f[0][var0] = GameAppletShell.a(GameAppletShell.a(var4 << 8, GameAppletShell.a(GameAppletShell.a(var10 << 24, GameAppletShell.a(var2 << 32, GameAppletShell.a(var6 << 40, GameAppletShell.a(var2 << 56, var2 << 48)))), var8 << 16)), var12);
+            field_f[0][var0] = GameAppletShell.bitwiseOrLong(GameAppletShell.bitwiseOrLong(var4 << 8, GameAppletShell.bitwiseOrLong(GameAppletShell.bitwiseOrLong(var10 << 24, GameAppletShell.bitwiseOrLong(var2 << 32, GameAppletShell.bitwiseOrLong(var6 << 40, GameAppletShell.bitwiseOrLong(var2 << 56, var2 << 48)))), var8 << 16)), var12);
             for (var14 = 1; var14 < 8; var14++) {
-                field_f[var14][var0] = GameAppletShell.a(field_f[-1 + var14][var0] >>> 8, field_f[-1 + var14][var0] << 56);
+                field_f[var14][var0] = GameAppletShell.bitwiseOrLong(field_f[-1 + var14][var0] >>> 8, field_f[-1 + var14][var0] << 56);
             }
             var0++;
         }

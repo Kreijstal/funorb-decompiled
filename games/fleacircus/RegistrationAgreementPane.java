@@ -35,7 +35,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
     }
 
-    final static void a(int param0, RgbSprite[] param1, int param2, int param3, int param4, int param5) {
+    final static void drawNineSliceFrame(int param0, RgbSprite[] param1, int param2, int param3, int param4, int param5) {
         int var22 = 0;
         int stackIn_9_0 = 0;
         int stackIn_12_0 = 0;
@@ -244,7 +244,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         int var6 = 0;
         try {
           this.field_F = param0;
-          this.field_G = new InteractiveWidget(ee.field_k, (WidgetEventListener) null);
+          this.field_G = new InteractiveWidget(DialControlPainter.field_k, (WidgetEventListener) null);
           this.field_G.field_p = (ComponentLayout) ((Object) new ri());
           var7 = ModalDialog.substituteIndexedPlaceholders(ContentTransitionDialog.field_jb, new String[]{this.getAgreementLinkOpeningTag(-115), this.getAgreementLinkClosingTag(0)}, true);
           var3 = 20;

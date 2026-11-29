@@ -14,7 +14,7 @@ final class be {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!ha.a(param3, -32180, param1, param0)) {
+          if (!ha.decodeSpriteSheetFromArchive(param3, -32180, param1, param0)) {
             return null;
           }
           if (param2 != -1) {

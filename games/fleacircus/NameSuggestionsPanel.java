@@ -82,22 +82,22 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           }
           try {
             if (lc.field_r == 0) {
-              nj.field_a = mh.field_x.requestDirectSocket(il.field_g, (byte) 32, fh.field_g);
+              FireworkBurst.field_a = mh.field_x.requestDirectSocket(il.field_g, (byte) 32, fh.field_g);
               lc.field_r = lc.field_r + 1;
             }
             if (lc.field_r == 1) {
-              if (2 == nj.field_a.status) {
+              if (2 == FireworkBurst.field_a.status) {
                 stackIn_14_0 = NetworkGameClient.a(-1, 5);
                 return stackIn_14_0;
               }
-              if (nj.field_a.status == 1) {
+              if (FireworkBurst.field_a.status == 1) {
                 lc.field_r = lc.field_r + 1;
               }
             }
             if (lc.field_r == 2) {
-              ResizableModalDialog.field_M = new BufferedSocket((java.net.Socket) (nj.field_a.result), mh.field_x);
+              ResizableModalDialog.field_M = new BufferedSocket((java.net.Socket) (FireworkBurst.field_a.result), mh.field_x);
               var2 = new PacketBuffer(13);
-              ob.a(FrameTimer.field_d, of.field_b, (byte) -19, b.field_a, var2);
+              ob.a(FrameTimer.field_d, ArchiveLoadProgress.field_b, (byte) -19, b.field_a, var2);
               var2.writeByte(-11, 15);
               var2.writeInt(tj.field_c, (byte) -28);
               ResizableModalDialog.field_M.enqueueWrite((byte) -92, 13, 0, var2.payload);
@@ -129,7 +129,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             BufferedSocket.field_k.attachSocket(ResizableModalDialog.field_M, RadialSelectorWidget.field_S, (byte) 105);
             lc.field_r = 0;
             ResizableModalDialog.field_M = null;
-            nj.field_a = null;
+            FireworkBurst.field_a = null;
             stackIn_36_0 = 0;
             return stackIn_36_0;
           } catch (java.io.IOException decompiledCaughtParameter0) {

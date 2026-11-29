@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class of {
+final class ArchiveLoadProgress {
     static int field_b;
     private int field_j;
     private int field_e;
@@ -15,7 +15,7 @@ final class of {
     private int field_a;
     float field_k;
 
-    private final void a(ArchiveLoadStep param0, int param1, boolean param2) {
+    private final void updateDisplayedLoadProgress(ArchiveLoadStep param0, int param1, boolean param2) {
         float var4_float = 0.0f;
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
@@ -33,7 +33,7 @@ final class of {
           if (!param2) {
             return;
           }
-          this.c(-38);
+          this.pollArchiveLoadSteps(-38);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -49,7 +49,7 @@ final class of {
         }
     }
 
-    final boolean c(int param0) {
+    final boolean pollArchiveLoadSteps(int param0) {
         ArchiveLoadStep var2;
         int var3;
         ArchiveLoadStep var4;
@@ -58,24 +58,24 @@ final class of {
           var4 = this.field_l[this.field_j];
           var2 = var4;
           if (!var4.field_a.ensureIndexLoaded((byte) -110)) {
-            this.a(var4, 0, false);
+            this.updateDisplayedLoadProgress(var4, 0, false);
             return false;
           }
           if (var4.field_f >= 0 &&
             !var4.field_a.tryLoadGroup(var4.field_f, 14969)) {
-            this.a(var2, var4.field_a.getGroupLoadPercent(var4.field_f, -2), false);
+            this.updateDisplayedLoadProgress(var2, var4.field_a.getGroupLoadPercent(var4.field_f, -2), false);
             return false;
           }
           if (null != var4.field_c &&
             !var4.field_a.tryLoadGroupByName(var4.field_c, -95)) {
-            this.a(var2, var4.field_a.getGroupLoadPercentByName(-84, var4.field_c), false);
+            this.updateDisplayedLoadProgress(var2, var4.field_a.getGroupLoadPercentByName(-84, var4.field_c), false);
             return false;
           }
           if (0 > var4.field_f &&
             null == var4.field_c &&
             null != var4.field_d &&
             !var4.field_a.tryLoadAllGroups(param0 ^ -58)) {
-            this.a(var2, var4.field_a.getArchiveLoadPercent((byte) -77), false);
+            this.updateDisplayedLoadProgress(var2, var4.field_a.getArchiveLoadPercent((byte) -77), false);
             return false;
           }
           this.field_j = this.field_j + 1;
@@ -93,7 +93,7 @@ final class of {
           Throwable decompiledCaughtException = null;
           try {
             if (param0 != -21814) {
-              of.clearStaticReferences(125);
+              ArchiveLoadProgress.clearStaticReferences(125);
             }
             stackIn_3_0 = (MouseWheelInput) (Class.forName("MouseWheelHandler").newInstance());
             return stackIn_3_0;
@@ -116,7 +116,7 @@ final class of {
         int var1 = 30 % ((param0 + 47) / 39);
     }
 
-    final static RgbSprite[] a(String param0, String param1, ResourceArchive param2, int param3) {
+    final static RgbSprite[] loadBitmapSpriteFramesByName(String param0, String param1, ResourceArchive param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -133,7 +133,7 @@ final class of {
         try {
           if (param3 <= 58) {
             var6 = (ResourceArchive) null;
-            of.a((String) null, (String) null, (ResourceArchive) null, 93);
+            ArchiveLoadProgress.loadBitmapSpriteFramesByName((String) null, (String) null, (ResourceArchive) null, 93);
           }
           var4_int = param2.getGroupIdByName(param1, (byte) -100);
           var5 = param2.getFileIdByName(param0, (byte) -15, var4_int);
@@ -165,7 +165,7 @@ final class of {
         }
     }
 
-    private of() throws Throwable {
+    private ArchiveLoadProgress() throws Throwable {
         throw new Error();
     }
 

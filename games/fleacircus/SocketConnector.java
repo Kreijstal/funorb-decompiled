@@ -44,7 +44,7 @@ abstract class SocketConnector {
           var3_int = -param0.field_mb + param1.field_mb;
           if (!param2) {
             var5 = (String) null;
-            SocketConnector.a((String) null, (ResourceArchive) null, (byte) -42, (String) null);
+            SocketConnector.loadFirstIndexedSpriteByName((String) null, (ResourceArchive) null, (byte) -42, (String) null);
           }
           if (param1.field_lb == LoginPanel.field_F) {
             var3_int -= 200;
@@ -91,7 +91,7 @@ abstract class SocketConnector {
 
     abstract java.net.Socket openSocket(boolean param0) throws IOException;
 
-    final static IndexedSprite a(String param0, ResourceArchive param1, byte param2, String param3) {
+    final static IndexedSprite loadFirstIndexedSpriteByName(String param0, ResourceArchive param1, byte param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -109,7 +109,7 @@ abstract class SocketConnector {
           var5 = 75 % ((param2 - 67) / 55);
           var4_int = param1.getGroupIdByName(param3, (byte) -100);
           var6 = param1.getFileIdByName(param0, (byte) -15, var4_int);
-          stackIn_1_0 = ji.a(param1, var4_int, -21460, var6);
+          stackIn_1_0 = FireworkParticle.loadFirstIndexedSpriteById(param1, var4_int, -21460, var6);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

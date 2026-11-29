@@ -3,32 +3,32 @@
  */
 import java.util.*;
 
-final class mf {
-    private nj[] field_f;
+final class FireworkEmitter {
+    private FireworkBurst[] field_f;
     static int field_c;
     static RgbSprite field_g;
     int[] field_d;
-    static mf field_e;
+    static FireworkEmitter field_e;
     static RgbSprite field_b;
     static fi[] field_a;
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void updateFireworkBursts(int param0, int param1, int param2, int param3, int param4) {
         int var6 = 0;
         int var7;
         var7 = fleas.field_A ? 1 : 0;
         for (var6 = -1 + this.field_f.length; var6 >= 0; var6--) {
           if (null == this.field_f[var6]) {
-            this.field_f[var6] = new nj(param2, param0, param1, param4, this.field_d);
+            this.field_f[var6] = new FireworkBurst(param2, param0, param1, param4, this.field_d);
           } else {
-            if (this.field_f[var6].b(param3 + 4522)) {
-              this.field_f[var6] = new nj(param2, param0, param1, param4, this.field_d);
+            if (this.field_f[var6].advanceBurstAndCheckFinished(param3 + 4522)) {
+              this.field_f[var6] = new FireworkBurst(param2, param0, param1, param4, this.field_d);
             }
           }
         }
         if (param3 == -4575) {
           return;
         }
-        this.a(-12, -98, -85, -78, -93);
+        this.updateFireworkBursts(-12, -98, -85, -78, -93);
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -41,13 +41,13 @@ final class mf {
         field_e = null;
     }
 
-    final void a(int param0) {
+    final void drawFireworkBursts(int param0) {
         int var2 = 0;
         int var3;
         var3 = fleas.field_A ? 1 : 0;
         for (var2 = this.field_f.length - param0; var2 >= 0; var2--) {
           if (null != this.field_f[var2]) {
-            this.field_f[var2].c(-55);
+            this.field_f[var2].drawBurstParticles(-55);
           }
         }
     }
@@ -66,10 +66,10 @@ final class mf {
         return var1Lifetime1;
     }
 
-    mf(int param0, int param1) {
+    FireworkEmitter(int param0, int param1) {
         int var3 = 0;
         NodeHashTableIterator.field_c = new Random((long)param1);
-        this.field_f = new nj[param0];
+        this.field_f = new FireworkBurst[param0];
         this.field_d = new int[255];
         for (var3 = 0; var3 < 255; var3++) {
           this.field_d[var3] = var3 * 65793;

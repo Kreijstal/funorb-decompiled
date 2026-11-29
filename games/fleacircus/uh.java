@@ -758,7 +758,7 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime111 = AlphaWidgetContainer.a(0, "GOTO_NEXT_LEVEL_BUTTON_CAPTION");
           if (null != var2Lifetime111) {
-            nj.field_d = ab.decodeCp1252Bytes(0, var2Lifetime111);
+            FireworkBurst.field_d = ab.decodeCp1252Bytes(0, var2Lifetime111);
           }
           var2Lifetime112 = AlphaWidgetContainer.a(0, "ENTRANCE_TIP");
           if (null != var2Lifetime112) {
@@ -794,7 +794,7 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime120 = AlphaWidgetContainer.a(0, "TRANSPORTER_TIP");
           if (null != var2Lifetime120) {
-            of.field_g = ab.decodeCp1252Bytes(0, var2Lifetime120);
+            ArchiveLoadProgress.field_g = ab.decodeCp1252Bytes(0, var2Lifetime120);
           }
           var2Lifetime121 = AlphaWidgetContainer.a(0, "BOMB_TIP");
           if (null != var2Lifetime121) {
@@ -906,7 +906,7 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime148 = AlphaWidgetContainer.a(0, "CLASSIC_GAME");
           if (null != var2Lifetime148) {
-            ib.field_e = ab.decodeCp1252Bytes(0, var2Lifetime148);
+            MarkerSliderPainter.field_e = ab.decodeCp1252Bytes(0, var2Lifetime148);
           }
           var2Lifetime149 = AlphaWidgetContainer.a(0, "CONTINUE");
           if (null != var2Lifetime149) {
@@ -970,7 +970,7 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime164 = AlphaWidgetContainer.a(0, "INSTRUCTIONS_BODIES_2_4");
           if (var2Lifetime164 != null) {
-            vg.field_v = ab.decodeCp1252Bytes(0, var2Lifetime164);
+            BeveledMenuButton.field_v = ab.decodeCp1252Bytes(0, var2Lifetime164);
           }
           var2Lifetime165 = AlphaWidgetContainer.a(0, "INSTRUCTIONS_BODIES_2_5");
           if (null != var2Lifetime165) {

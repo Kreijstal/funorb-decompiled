@@ -83,7 +83,7 @@ final class StatefulWidgetPainter extends DefaultTextWidgetRenderer {
             stackIn_3_0 = null;
           }
           var10 = (InteractiveWidget) (stackIn_3_0);
-          TextHotspotBounds.a((byte) -52, param1 + (param3.field_y + param3.field_u), param3.field_y + param1, param4 + (param3.field_z + param3.field_j), param4 + param3.field_z);
+          TextHotspotBounds.saveRasterStateAndIntersectClip((byte) -52, param1 + (param3.field_y + param3.field_u), param3.field_y + param1, param4 + (param3.field_z + param3.field_j), param4 + param3.field_z);
           if (var10 != null) {
             param2 = param2 & var10.field_D;
           }

@@ -135,7 +135,7 @@ final class ud {
             if (s.field_b == null) {
               stackIn_14_1 = null;
               stackIn_14_2 = null;
-              stackIn_14_5 = "" + of.field_c;
+              stackIn_14_5 = "" + ArchiveLoadProgress.field_c;
             } else {
               stackIn_14_1 = null;
               stackIn_14_2 = null;
@@ -223,16 +223,16 @@ final class ud {
               }
             }
           }
-          DequeWidgetContainer.field_A = new rk(320, 420, MusicPatchPcmStream.field_m, UiComponent.field_l, InteractiveWidget.field_H, IntrusiveNode.field_b);
+          DequeWidgetContainer.field_A = new SpriteToggleButton(320, 420, MusicPatchPcmStream.field_m, UiComponent.field_l, InteractiveWidget.field_H, IntrusiveNode.field_b);
           DequeWidgetContainer.field_A.field_t = IntHashTable.field_f;
           DequeWidgetContainer.field_A.field_y = 1;
           DequeWidgetContainer.field_A.field_z = -1;
-          AccountRegistrationPanel.field_L = new mf(3, 1560);
-          GzipDecompressor.field_b = new mf(6, 165);
-          fb.field_a = new mf(3, 4715);
-          IndexedSpriteState.field_i = new mf(3, 1560);
-          mf.field_e = new mf(6, 165);
-          CrossfadingMidiPcmStream.field_z = new mf(3, 4715);
+          AccountRegistrationPanel.field_L = new FireworkEmitter(3, 1560);
+          GzipDecompressor.field_b = new FireworkEmitter(6, 165);
+          fb.field_a = new FireworkEmitter(3, 4715);
+          IndexedSpriteState.field_i = new FireworkEmitter(3, 1560);
+          FireworkEmitter.field_e = new FireworkEmitter(6, 165);
+          CrossfadingMidiPcmStream.field_z = new FireworkEmitter(3, 4715);
           for (var3Lifetime1 = 0; AccountRegistrationPanel.field_L.field_d.length > var3Lifetime1; var3Lifetime1++) {
             AccountRegistrationPanel.field_L.field_d[var3Lifetime1] = var3Lifetime1 * 65536;
             IndexedSpriteState.field_i.field_d[var3Lifetime1] = var3Lifetime1 * 65536;

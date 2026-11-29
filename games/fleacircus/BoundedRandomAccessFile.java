@@ -277,15 +277,15 @@ final class BoundedRandomAccessFile {
         var19 = fleas.field_A ? 1 : 0;
         try {
           if (param7 >= 0 &&
-            bl.field_i > param1) {
+            MeshRasterViewport.field_i > param1) {
             if (param0 < 0 &&
               param6 < 0 &&
               param3 < 0) {
               return;
             }
-            if (bl.field_f <= param0 &&
-              bl.field_f <= param6 &&
-              bl.field_f <= param3) {
+            if (MeshRasterViewport.field_f <= param0 &&
+              MeshRasterViewport.field_f <= param6 &&
+              MeshRasterViewport.field_f <= param3) {
               return;
             }
             if (param8 != -115) {
@@ -323,14 +323,14 @@ final class BoundedRandomAccessFile {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var16Lifetime2 = bl.field_b[param1];
+                var16Lifetime2 = MeshRasterViewport.field_b[param1];
                 while (param1 < param4) {
                   var17 = var9_int >> 16;
-                  if (var17 < bl.field_f) {
+                  if (var17 < MeshRasterViewport.field_f) {
                     var18 = (var10 >> 16) - (var9_int >> 16);
                     if (var18 != 0) {
-                      if (var18 + var17 >= bl.field_f) {
-                        var18 = -1 + (-var17 + bl.field_f);
+                      if (var18 + var17 >= MeshRasterViewport.field_f) {
+                        var18 = -1 + (-var17 + MeshRasterViewport.field_f);
                       }
                       if (var17 < 0) {
                         ResourceArchive.blendHalfRgbSpan(param5, var17 + var18, var16Lifetime2, param2, (byte) -68);
@@ -339,13 +339,13 @@ final class BoundedRandomAccessFile {
                       }
                     } else {
                       if (var17 >= 0 &&
-                        bl.field_f > var17) {
+                        MeshRasterViewport.field_f > var17) {
                         ResourceArchive.blendHalfRgbSpan(param5, var18, var17 + var16Lifetime2, param2, (byte) -122);
                       }
                     }
                   }
                   param1++;
-                  if (param1 >= bl.field_i) {
+                  if (param1 >= MeshRasterViewport.field_i) {
                     return;
                   }
                   var10 = var10 + var12;
@@ -401,19 +401,19 @@ final class BoundedRandomAccessFile {
               var10 = var10 + param1 * var12;
               param1 = 0;
             }
-            var15Lifetime1 = bl.field_b[param1];
+            var15Lifetime1 = MeshRasterViewport.field_b[param1];
             while (param1 < param7) {
               var16Lifetime1 = var9_int >> 16;
-              if (var16Lifetime1 < bl.field_f) {
+              if (var16Lifetime1 < MeshRasterViewport.field_f) {
                 var17Lifetime1 = -(var9_int >> 16) + (var10 >> 16);
                 if (var17Lifetime1 == 0) {
                   if (var16Lifetime1 >= 0 &&
-                    var16Lifetime1 < bl.field_f) {
+                    var16Lifetime1 < MeshRasterViewport.field_f) {
                     ResourceArchive.blendHalfRgbSpan(param5, var17Lifetime1, var15Lifetime1 + var16Lifetime1, param2, (byte) -120);
                   }
                 } else {
-                  if (bl.field_f <= var16Lifetime1 + var17Lifetime1) {
-                    var17Lifetime1 = -1 - var16Lifetime1 + bl.field_f;
+                  if (MeshRasterViewport.field_f <= var16Lifetime1 + var17Lifetime1) {
+                    var17Lifetime1 = -1 - var16Lifetime1 + MeshRasterViewport.field_f;
                   }
                   if (var16Lifetime1 < 0) {
                     ResourceArchive.blendHalfRgbSpan(param5, var16Lifetime1 + var17Lifetime1, var15Lifetime1, param2, (byte) -113);
@@ -423,7 +423,7 @@ final class BoundedRandomAccessFile {
                 }
               }
               param1++;
-              if (bl.field_i <= param1) {
+              if (MeshRasterViewport.field_i <= param1) {
                 return;
               }
               var9_int = var9_int + var11;

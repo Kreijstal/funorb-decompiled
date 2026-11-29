@@ -38,7 +38,7 @@ final class DisplayMode {
         try {
           var4 = -38 % ((-19 - param0) / 39);
           param2 = LoginCredentialType.replaceCharacter('_', param2, 1, "");
-          var3 = rk.a(param1, 5);
+          var3 = SpriteToggleButton.reverseString(param1, 5);
           stackIn_5_0 = (param2.indexOf(param1) != -1) || (param2.indexOf(var3) != -1);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -78,7 +78,7 @@ final class DisplayMode {
                 DisplayMode.a((byte) 119, (String) null, (String) null);
               }
               var2 = new java.net.URL(param0.getCodeBase(), "quit.ws");
-              param0.getAppletContext().showDocument(ib.a(param0, var2, -5441), "_top");
+              param0.getAppletContext().showDocument(MarkerSliderPainter.applySessionOverridesToUrl(param0, var2, -5441), "_top");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

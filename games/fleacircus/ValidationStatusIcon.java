@@ -1919,7 +1919,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("instructions", 0);
                 if (null != var2) {
-                  ji.field_b = ab.decodeCp1252Bytes(0, var2);
+                  FireworkParticle.field_b = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ad.a("tutorial", 0);
                 if (var2 != null) {
@@ -2131,7 +2131,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("cont", 0);
                 if (null != var2) {
-                  ee.field_k = ab.decodeCp1252Bytes(0, var2);
+                  DialControlPainter.field_k = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ad.a("continue_spectating", 0);
                 if (null != var2) {
@@ -2701,7 +2701,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("fs_accept_aftercancel", 0);
                 if (var2 != null) {
-                  ib.field_d = ab.decodeCp1252Bytes(0, var2);
+                  MarkerSliderPainter.field_d = ab.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ad.a("fs_accept_countdown_sing", 0);
                 if (var2 != null) {

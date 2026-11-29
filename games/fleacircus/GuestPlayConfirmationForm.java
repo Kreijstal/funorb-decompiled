@@ -91,7 +91,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               stackIn_4_0 = -1;
               return stackIn_4_0;
             }
-            if (ResourceArchive.field_k == d.field_O) {
+            if (ResourceArchive.field_k == MarkerSlider.field_O) {
               if (!param2) {
                 cf.field_c = StripedProgressWidget.createLoginCredentials(param1, false, (byte) -35, param3);
               } else {
@@ -164,8 +164,8 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
                 stackIn_44_0 = ((var7 & 4) != 0);
                 ed.field_a = stackIn_44_0;
                 stackIn_47_0 = ((var7 & 8) != 0);
-                ee.field_i = stackIn_47_0;
-                if (!ee.field_i) {
+                DialControlPainter.field_i = stackIn_47_0;
+                if (!DialControlPainter.field_i) {
                 }
               }
               if (bk.field_e) {

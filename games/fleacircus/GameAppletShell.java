@@ -116,7 +116,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     abstract void updateClient(int param0);
 
-    final static int a(HighscoreTableRequest param0, bh param1, int param2, int param3) {
+    final static int findSubmittedScoreRow(HighscoreTableRequest param0, bh param1, int param2, int param3) {
         int stackIn_14_0 = 0;
         int stackIn_37_0 = 0;
         int stackIn_40_0 = 0;
@@ -238,7 +238,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         }
     }
 
-    final synchronized void c(int param0) {
+    final synchronized void recreateGameCanvas(int param0) {
         Object var2 = null;
         int var3 = 0;
         java.awt.Insets var4 = null;
@@ -546,7 +546,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         }
     }
 
-    static long a(long param0, long param1) {
+    static long bitwiseOrLong(long param0, long param1) {
         long stackIn_1_0 = 0L;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
@@ -676,7 +676,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   }
                 }
                 ea.recordMaximumHeapMegabytes(8216);
-                this.c(116);
+                this.recreateGameCanvas(116);
                 ArchiveProvider.field_b = RecentAwardUnlock.createComponentRasterBuffer((java.awt.Component) ((Object) ol.field_e), ki.field_a, gm.field_nb, 1024);
                 this.initializeClient((byte) -14);
                 l.field_b = SecondaryNodeDeque.c(0);

@@ -67,7 +67,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(vk.field_K, -23493, 17);
               }
             } else {
-              var5.addListenerButton((WidgetEventListener) (this), true, ee.field_k);
+              var5.addListenerButton((WidgetEventListener) (this), true, DialControlPainter.field_k);
             }
             if (param1.statusCode == 3) {
               var5.addActionButton(DialogMessagePane.field_N, -23493, 7);
@@ -81,7 +81,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               this.replaceContent(new RegistrationAgreementPane(this), 26034);
               return;
             }
-            var5.addListenerButton((WidgetEventListener) (this), true, ee.field_k);
+            var5.addListenerButton((WidgetEventListener) (this), true, DialControlPainter.field_k);
           }
           this.replaceContent(var5, param0 + 25976);
           return;

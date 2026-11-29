@@ -195,8 +195,8 @@ final class StrongCacheEntry extends WeightedCacheEntry {
             if (BufferedSocket.field_k != null) {
               BufferedSocket.field_k.close(param0 - 14895);
             }
-            if (null != vg.field_r) {
-              vg.field_r.shutdown(true);
+            if (null != BeveledMenuButton.field_r) {
+              BeveledMenuButton.field_r.shutdown(true);
             }
             if (MouseInputHandler.field_c != null) {
               try {

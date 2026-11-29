@@ -12,7 +12,7 @@ final class StripedProgressWidget extends UiComponent {
     private int field_K;
     private int field_C;
     private RgbSprite field_P;
-    static vg field_D;
+    static BeveledMenuButton field_D;
     static volatile int field_J;
     private int field_G;
     static fh field_A;
@@ -158,7 +158,7 @@ final class StripedProgressWidget extends UiComponent {
         int var6 = this.field_z + param0;
         this.drawStripeTexture(this.field_E[0], var6, 0, var5);
         if (this.field_I < 65536) {
-          TextHotspotBounds.a((byte) -52, var5 + this.field_u, var5 + (this.field_u * this.field_I >> 16), var6 + this.field_j, var6);
+          TextHotspotBounds.saveRasterStateAndIntersectClip((byte) -52, var5 + this.field_u, var5 + (this.field_u * this.field_I >> 16), var6 + this.field_j, var6);
           this.drawStripeTexture(this.field_E[1], var6, 0, var5);
           AwardListRequest.restoreSavedRasterState(-68);
         }
@@ -184,7 +184,7 @@ final class StripedProgressWidget extends UiComponent {
             if (bk.field_a.isActivationRequested(-66)) {
               var1_int = 1;
             }
-            if (ji.field_a != 13) {
+            if (FireworkParticle.field_a != 13) {
               continue;
             }
             var2 = 1;
@@ -239,7 +239,7 @@ final class StripedProgressWidget extends UiComponent {
         RgbSprite var3 = new RgbSprite(var2, this.field_j);
         TextFieldValidator.a(var3, 45);
         if (param0 != -15) {
-          field_D = (vg) null;
+          field_D = (BeveledMenuButton) null;
         }
         for (var4 = 0; this.field_j > var4; var4++) {
           for (var5 = 0; var5 < var2; var5++) {
@@ -278,7 +278,7 @@ final class StripedProgressWidget extends UiComponent {
         var8 = fleas.field_A ? 1 : 0;
         try {
           var5_int = this.field_u + param3;
-          TextHotspotBounds.a((byte) -52, var5_int - this.field_P.field_w, param3 + this.field_P.field_w, param1 + this.field_j, param1);
+          TextHotspotBounds.saveRasterStateAndIntersectClip((byte) -52, var5_int - this.field_P.field_w, param3 + this.field_P.field_w, param1 + this.field_j, param1);
           var6 = -this.field_B + param3;
           if (param2 != 0) {
             field_A = (fh) null;
@@ -338,13 +338,13 @@ final class StripedProgressWidget extends UiComponent {
     }
 
     final static void a(byte param0) {
-        if (vg.field_z != 0 - SecondaryNodeDeque.field_c &&
-          vg.field_z != -SecondaryNodeDeque.field_c + 250) {
+        if (BeveledMenuButton.field_z != 0 - SecondaryNodeDeque.field_c &&
+          BeveledMenuButton.field_z != -SecondaryNodeDeque.field_c + 250) {
         }
         if (param0 != 35) {
           field_J = -59;
         }
-        vg.field_z = vg.field_z + 1;
+        BeveledMenuButton.field_z = BeveledMenuButton.field_z + 1;
     }
 
     private final void refreshTextures(int param0) {

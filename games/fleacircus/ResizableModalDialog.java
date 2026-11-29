@@ -33,7 +33,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         }
     }
 
-    final static void a(float param0, String param1, boolean param2) {
+    final static void setStartupProgress(float param0, String param1, boolean param2) {
         try {
           DropTargetWidgetContainer.field_I = param1;
           if (!param2) {

@@ -153,7 +153,7 @@ final class pf {
         var9 = fleas.field_A ? 1 : 0;
         try {
           IntrusiveDeque.field_a = param0;
-          d.field_L = true;
+          MarkerSlider.field_L = true;
           if (IntrusiveDeque.field_a == 0) {
             var3_int = nb.wrapTextToWidth(ResourceArchive.field_o, vh.field_l, pb.field_e, sc.field_d, 1);
             var4 = var3_int + 3;
@@ -310,7 +310,7 @@ final class pf {
             fb.field_d[3] = SecondaryNodeDequeIterator.field_h;
             ProxyAuthenticationRequiredException.field_e[0] = 5;
             ProxyAuthenticationRequiredException.field_e[1] = 2;
-            fb.field_d[4] = ib.field_d;
+            fb.field_d[4] = MarkerSliderPainter.field_d;
             for (var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {
               stackIn_39_0 = fb.field_d;
               stackIn_39_1 = var8Lifetime2 + 6;

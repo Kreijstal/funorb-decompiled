@@ -58,7 +58,7 @@ class hl extends lc {
     }
 
     final static int d(byte param0) {
-        if (ib.field_k < 2) {
+        if (MarkerSliderPainter.field_k < 2) {
           return 0;
         }
         if (CachedArchiveSource.field_y == 0) {

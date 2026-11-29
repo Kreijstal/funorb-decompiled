@@ -40,9 +40,9 @@ class aa extends DefaultTextWidgetRenderer {
         try {
           var1 = new RgbSprite(540, 140);
           TextFieldValidator.a(var1, 45);
-          bl.b();
+          MeshRasterViewport.syncViewportToRasterClip();
           SoftwareRasterizer.clearRaster();
-          vg.field_z = 0;
+          BeveledMenuButton.field_z = 0;
           KeyboardInputHandler.renderStartupLogoModel(param0 ^ 515966558);
           var2 = var1.copy();
           for (var3 = 0; var3 < 15; var3++) {

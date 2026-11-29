@@ -21,7 +21,7 @@ final class al {
           try {
             try {
               var2 = new java.net.URL(param1.getCodeBase(), "tosupport.ws");
-              param1.getAppletContext().showDocument(ib.a(param1, var2, -5441), "_top");
+              param1.getAppletContext().showDocument(MarkerSliderPainter.applySessionOverridesToUrl(param1, var2, -5441), "_top");
               if (param0 < -66) {
                 return;
               }

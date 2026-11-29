@@ -8,7 +8,7 @@ final class kl {
     static String[] field_a;
 
     final static IndexedSprite a(int param0) {
-        IndexedSprite var1 = new IndexedSprite(DefaultTextWidgetRenderer.field_e, ArchiveSourceManager.field_k, vg.field_I[0], b.field_b[0], NameSuggestionsPanel.field_H[0], ob.field_a[0], of.field_d[0], MouseInputHandler.field_d);
+        IndexedSprite var1 = new IndexedSprite(DefaultTextWidgetRenderer.field_e, ArchiveSourceManager.field_k, BeveledMenuButton.field_I[0], b.field_b[0], NameSuggestionsPanel.field_H[0], ob.field_a[0], ArchiveLoadProgress.field_d[0], MouseInputHandler.field_d);
         EditableTextField.o(-28210);
         int var2 = -70 / ((param0 - 76) / 39);
         return var1;
@@ -71,7 +71,7 @@ final class kl {
         int var1_intLifetime1;
         var4 = fleas.field_A ? 1 : 0;
         try {
-          bl.b();
+          MeshRasterViewport.syncViewportToRasterClip();
           ImageProducerRasterBuffer.field_l = 11;
           ContextualRuntimeException.field_b = new int[260];
           var1_int = 0;

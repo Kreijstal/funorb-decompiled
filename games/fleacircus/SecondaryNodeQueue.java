@@ -78,7 +78,7 @@ final class SecondaryNodeQueue {
           try {
             try {
               var4 = param1.getCodeBase();
-              var3 = ib.a(param1, var4, param0 ^ -26699).getFile();
+              var3 = MarkerSliderPainter.applySessionOverridesToUrl(param1, var4, param0 ^ -26699).getFile();
               JavaScriptBridge.callWithArguments("updatelinks", new Object[]{"home", var3 + "home.ws"}, -11745, param1);
               JavaScriptBridge.callWithArguments("updatelinks", new Object[]{"gamelist", var3 + "togamelist.ws"}, -11745, param1);
               JavaScriptBridge.callWithArguments("updatelinks", new Object[]{"serverlist", var3 + "toserverlist.ws"}, param0 - 43755, param1);

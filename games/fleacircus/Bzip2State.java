@@ -71,7 +71,7 @@ final class Bzip2State {
     }
 
     final static String a(int param0) {
-        if (ib.field_k < 2) {
+        if (MarkerSliderPainter.field_k < 2) {
           return cl.field_a;
         }
         if (il.field_a != null) {

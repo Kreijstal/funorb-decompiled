@@ -14,7 +14,7 @@ final class ha extends IntrusiveNode {
     static boolean field_k;
 
     final static void a(int param0) {
-        ee.field_i = false;
+        DialControlPainter.field_i = false;
         if (param0 != -17288) {
           field_k = true;
           AccountRequestState.field_a.readUnsignedByte(false);
@@ -44,7 +44,7 @@ final class ha extends IntrusiveNode {
         }
     }
 
-    final static boolean a(ResourceArchive param0, int param1, int param2, int param3) {
+    final static boolean decodeSpriteSheetFromArchive(ResourceArchive param0, int param1, int param2, int param3) {
         byte[] var4 = null;
         RuntimeException var4_ref = null;
         ResourceArchive var5 = null;
@@ -56,7 +56,7 @@ final class ha extends IntrusiveNode {
         try {
           if (param1 != -32180) {
             var5 = (ResourceArchive) null;
-            ha.a((ResourceArchive) null, -106, -37, 82);
+            ha.decodeSpriteSheetFromArchive((ResourceArchive) null, -106, -37, 82);
           }
           var6 = param0.getFile(param2, (byte) 120, param3);
           var4 = var6;
@@ -124,7 +124,7 @@ final class ha extends IntrusiveNode {
               if (param1 != 7152) {
                 field_p = (String) null;
               }
-              param0.getAppletContext().showDocument(ib.a(param0, var2, -5441), "_top");
+              param0.getAppletContext().showDocument(MarkerSliderPainter.applySessionOverridesToUrl(param0, var2, -5441), "_top");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

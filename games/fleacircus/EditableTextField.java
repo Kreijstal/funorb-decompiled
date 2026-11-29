@@ -42,11 +42,11 @@ class EditableTextField extends InteractiveWidget {
 
     final static void o(int param0) {
         NameSuggestionsPanel.field_H = null;
-        of.field_d = (byte[][]) null;
+        ArchiveLoadProgress.field_d = (byte[][]) null;
         if (param0 != -28210) {
           field_S = 0;
         }
-        vg.field_I = null;
+        BeveledMenuButton.field_I = null;
         MouseInputHandler.field_d = null;
         ob.field_a = null;
         b.field_b = null;
@@ -372,7 +372,7 @@ class EditableTextField extends InteractiveWidget {
 
     final static void a(int param0, byte param1, int param2, RgbSprite[] param3, int param4, int param5, BitmapFont param6, RgbSprite[] param7, int param8, int param9, boolean param10, int param11) {
         try {
-          ib.a(param0, param9, param6, param3, param7, param2, 0, param8, param4, param2, param9, param5, param11, param10, param6);
+          MarkerSliderPainter.a(param0, param9, param6, param3, param7, param2, 0, param8, param4, param2, param9, param5, param11, param10, param6);
           if (param1 <= 66) {
             field_P = 53L;
           }

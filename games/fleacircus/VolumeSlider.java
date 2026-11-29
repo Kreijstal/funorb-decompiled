@@ -82,11 +82,11 @@ final class VolumeSlider extends MenuControl {
           fi.field_j = param5;
           SecondaryNodeDequeIterator.field_e = param3;
           pb.field_i = param1;
-          of.field_h = new RgbSprite[param4.length];
+          ArchiveLoadProgress.field_h = new RgbSprite[param4.length];
           for (var7 = 0; param4.length > var7; var7++) {
-            of.field_h[var7] = new RgbSprite(317, 34);
+            ArchiveLoadProgress.field_h[var7] = new RgbSprite(317, 34);
           }
-          vg.field_u = param4;
+          BeveledMenuButton.field_u = param4;
           if (param2 <= 24) {
             VolumeSlider.clearStaticReferences(18);
           }

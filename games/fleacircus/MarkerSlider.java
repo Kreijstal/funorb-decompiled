@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class d extends InteractiveWidget {
+final class MarkerSlider extends InteractiveWidget {
     static boolean field_L;
     private GrowableIntArray field_K;
     static ed field_O;
@@ -46,7 +46,7 @@ final class d extends InteractiveWidget {
           var9 = 0;
           var10 = param2.field_t;
           if (param4 != 2147483647) {
-            d.discardDeclaredStaticReferences(-47);
+            MarkerSlider.discardDeclaredStaticReferences(-47);
           }
           var11 = param2.field_w;
           var12 = -var11 + SoftwareRasterizer.field_d;
@@ -207,7 +207,7 @@ final class d extends InteractiveWidget {
         }
     }
 
-    final int a(int param0, int param1) {
+    final int getMarkerValue(int param0, int param1) {
         if (0 > param0 ||
           this.field_K.size(0) <= param0) {
           return -1;
@@ -284,13 +284,13 @@ final class d extends InteractiveWidget {
         }
     }
 
-    private d() throws Throwable {
+    private MarkerSlider() throws Throwable {
         throw new Error();
     }
 
-    final int i(int param0) {
+    final int getMarkerCount(int param0) {
         if (param0 <= 24) {
-          this.i(-5);
+          this.getMarkerCount(-5);
         }
         return this.field_K.size(0);
     }
@@ -358,7 +358,7 @@ final class d extends InteractiveWidget {
         }
     }
 
-    final int a(byte param0) {
+    final int getScaleMaximum(byte param0) {
         if (param0 != 9) {
           this.field_K = (GrowableIntArray) null;
         }

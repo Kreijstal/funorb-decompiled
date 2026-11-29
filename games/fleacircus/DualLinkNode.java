@@ -202,15 +202,15 @@ class DualLinkNode extends IntrusiveNode {
         var42 = fleas.field_A ? 1 : 0;
         try {
           if (0 <= param14 &&
-            bl.field_i > param7) {
+            MeshRasterViewport.field_i > param7) {
             if (0 > param4 &&
               param6 < 0 &&
               param2 < 0) {
               return;
             }
-            if (param4 >= bl.field_f &&
-              bl.field_f <= param6 &&
-              bl.field_f <= param2) {
+            if (param4 >= MeshRasterViewport.field_f &&
+              MeshRasterViewport.field_f <= param6 &&
+              MeshRasterViewport.field_f <= param2) {
               return;
             }
             var34 = -param7 + param14;
@@ -275,17 +275,17 @@ class DualLinkNode extends IntrusiveNode {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var36Lifetime2 = bl.field_b[param7];
+                var36Lifetime2 = MeshRasterViewport.field_b[param7];
                 while (param7 < param1) {
                   var37 = var17_int >> 16;
-                  if (var37 < bl.field_f) {
+                  if (var37 < MeshRasterViewport.field_f) {
                     var38 = -(var17_int >> 16) + (var18 >> 16);
                     if (var38 != 0) {
                       var39 = (var22 - var21) / var38;
                       var40 = (var26 - var25) / var38;
                       var41 = (-var29 + var30) / var38;
-                      if (var37 + var38 >= bl.field_f) {
-                        var38 = -var37 + bl.field_f - 1;
+                      if (var37 + var38 >= MeshRasterViewport.field_f) {
+                        var38 = -var37 + MeshRasterViewport.field_f - 1;
                       }
                       if (var37 >= 0) {
                         ue.a(var37 + var36Lifetime2, var41, var21, var29, var38, (byte) -117, var25, var40, var39, param11);
@@ -294,13 +294,13 @@ class DualLinkNode extends IntrusiveNode {
                       }
                     } else {
                       if (var37 >= 0 &&
-                        bl.field_f > var37) {
+                        MeshRasterViewport.field_f > var37) {
                         ue.a(var36Lifetime2 + var37, 0, var21, var29, var38, (byte) -117, var25, 0, 0, param11);
                       }
                     }
                   }
                   param7++;
-                  if (bl.field_i <= param7) {
+                  if (MeshRasterViewport.field_i <= param7) {
                     return;
                   }
                   var21 = var21 + var23;
@@ -431,22 +431,22 @@ class DualLinkNode extends IntrusiveNode {
               var17_int = var17_int + var19 * param7;
               param7 = 0;
             }
-            var35Lifetime1 = bl.field_b[param7];
+            var35Lifetime1 = MeshRasterViewport.field_b[param7];
             while (param7 < param14) {
               var36Lifetime1 = var17_int >> 16;
-              if (bl.field_f > var36Lifetime1) {
+              if (MeshRasterViewport.field_f > var36Lifetime1) {
                 var37Lifetime1 = -(var17_int >> 16) + (var18 >> 16);
                 if (var37Lifetime1 == 0) {
                   if (0 <= var36Lifetime1 &&
-                    var36Lifetime1 < bl.field_f) {
+                    var36Lifetime1 < MeshRasterViewport.field_f) {
                     ue.a(var36Lifetime1 + var35Lifetime1, 0, var21, var29, var37Lifetime1, (byte) -117, var25, 0, 0, param11);
                   }
                 } else {
                   var38Lifetime1 = (-var21 + var22) / var37Lifetime1;
                   var39Lifetime1 = (var26 - var25) / var37Lifetime1;
                   var40Lifetime1 = (var30 - var29) / var37Lifetime1;
-                  if (bl.field_f <= var36Lifetime1 + var37Lifetime1) {
-                    var37Lifetime1 = bl.field_f - var36Lifetime1 - 1;
+                  if (MeshRasterViewport.field_f <= var36Lifetime1 + var37Lifetime1) {
+                    var37Lifetime1 = MeshRasterViewport.field_f - var36Lifetime1 - 1;
                   }
                   if (var36Lifetime1 < 0) {
                     ue.a(var35Lifetime1, var40Lifetime1, -(var36Lifetime1 * var38Lifetime1) + var21, -(var40Lifetime1 * var36Lifetime1) + var29, var36Lifetime1 + var37Lifetime1, (byte) -117, var25 - var36Lifetime1 * var39Lifetime1, var39Lifetime1, var38Lifetime1, param11);
@@ -456,7 +456,7 @@ class DualLinkNode extends IntrusiveNode {
                 }
               }
               param7++;
-              if (bl.field_i <= param7) {
+              if (MeshRasterViewport.field_i <= param7) {
                 return;
               }
               var29 = var29 + var31;

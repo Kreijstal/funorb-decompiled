@@ -81,8 +81,8 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           var9 = var23Lifetime1 * param3[5] + var22Lifetime1 * param3[4] + var21Lifetime1 * param3[3] >> -ImageProducerRasterBuffer.field_l + 16;
           var11 = var22Lifetime1 * param3[10] + (var21Lifetime1 * param3[9] + var23Lifetime1 * param3[11]) >> 16;
           var10 = param3[7] * var22Lifetime1 + (param3[6] * var21Lifetime1 + param3[8] * var23Lifetime1) >> -ImageProducerRasterBuffer.field_l + 16;
-          var21Lifetime2 = bl.field_c;
-          var22Lifetime2 = bl.field_a;
+          var21Lifetime2 = MeshRasterViewport.field_c;
+          var22Lifetime2 = MeshRasterViewport.field_a;
           var23Lifetime2 = 0;
           scanLoop1: while (true) {
             if (param1.field_w > var23Lifetime2) {
@@ -356,7 +356,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           } while (var19 == 0);
           var4 = ResizableModalDialog.field_Z[10] >> 8;
           var5 = ResizableModalDialog.field_Z[11] >> 8;
-          var6 = vg.field_z << 4;
+          var6 = BeveledMenuButton.field_z << 4;
           var7 = 0;
           var8 = jc.sampleFixedPointSine(var6, 125) >> 8;
           var9 = IntrusiveDequeCursor.lookupFixedPointCosine8192((byte) -87, var6) >> 8;
