@@ -70,8 +70,8 @@ final class r {
         }
     }
 
-    final static void a(int param0) {
-        bg var1 = (bg) (bf.field_a.removeFirst((byte) 42));
+    final static void popRasterState(int param0) {
+        RasterState var1 = (RasterState) (RasterStateStack.field_a.removeFirst((byte) 42));
         if (param0 <= 120) {
           field_b = (byte[]) null;
           if (var1 == null) {

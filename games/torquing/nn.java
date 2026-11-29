@@ -113,7 +113,7 @@ final class nn {
         var6 = Torquing.field_u;
         try {
           if (param0 != 7655) {
-            nn.a((int[][]) null, (byte) 17);
+            nn.bindShapeRasterTarget((int[][]) null, (byte) 17);
           }
           var4_int = -1;
           for (var5 = param2; param3 > var5; var5++) {
@@ -215,7 +215,7 @@ final class nn {
         }
     }
 
-    final static void a(int[][] param0, byte param1) {
+    final static void bindShapeRasterTarget(int[][] param0, byte param1) {
         try {
           qd.field_a = param0;
           if (param1 >= -94) {

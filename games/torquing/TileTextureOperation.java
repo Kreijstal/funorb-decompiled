@@ -75,7 +75,7 @@ final class TileTextureOperation extends TextureOperation {
         field_s = null;
     }
 
-    final static void b(int param0) {
+    final static void clearDecodedSpriteData(int param0) {
         LabeledWidgetContainer.field_G = null;
         if (param0 != 0) {
           return;
@@ -194,7 +194,7 @@ final class TileTextureOperation extends TextureOperation {
           while (true) {
             if (var3.length <= var4) {
               if (param0) {
-                TileTextureOperation.b(104);
+                TileTextureOperation.clearDecodedSpriteData(104);
               }
               stackIn_14_0 = jf.field_c;
               return stackIn_14_0;

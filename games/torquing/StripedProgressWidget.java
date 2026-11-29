@@ -157,7 +157,7 @@ final class StripedProgressWidget extends UiWidget {
         if (param2 != 49) {
           this.setColours(-42, -27, (byte) -8);
         }
-        r.a(127);
+        r.popRasterState(127);
         return var14;
     }
 
@@ -219,7 +219,7 @@ final class StripedProgressWidget extends UiWidget {
         if (param0) {
           this.drawWidget(74, (byte) 84, -119, 72);
         }
-        r.a(126);
+        r.popRasterState(126);
         return var3;
     }
 
@@ -262,13 +262,13 @@ final class StripedProgressWidget extends UiWidget {
             param1.draw(var6, param3);
             var6 = var6 + param1.field_s;
           }
-          r.a(124);
+          r.popRasterState(124);
           if (param0 + this.field_E.field_s >= SoftwareRasterizer.field_k) {
             GzipDecompressor.a((byte) -119, this.field_G);
             param1.draw(-this.field_x, 0);
             param1.draw(-this.field_x + 2 * this.field_A, 0);
             this.field_H.drawMultiply(0, 0);
-            r.a(124);
+            r.popRasterState(124);
             this.field_G.draw(param0, param3);
           }
           if (var5_int - this.field_E.field_s <= SoftwareRasterizer.field_a) {
@@ -278,7 +278,7 @@ final class StripedProgressWidget extends UiWidget {
             param1.draw(-var7, 0);
             param1.draw(2 * this.field_A - var7, 0);
             this.field_E.drawMultiply(0, 0);
-            r.a(125);
+            r.popRasterState(125);
             this.field_G.draw(-this.field_E.field_s + var5_int, param3);
             return;
           }
@@ -329,7 +329,7 @@ final class StripedProgressWidget extends UiWidget {
         if (this.field_L < 65536) {
           ld.a(this.width + var5, var5 + (this.width * this.field_L >> 16), this.height + var6, var6, (byte) -98);
           this.drawStripeTexture(var5, this.field_C[1], (byte) 124, var6);
-          r.a(125);
+          r.popRasterState(125);
         }
     }
 

@@ -28,7 +28,7 @@ final class PerlinNoiseTextureOperation extends TextureOperation {
         }
     }
 
-    private final int a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    private final int interpolateGradientNoise(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int stackIn_6_0 = 0;
         int stackIn_10_0 = 0;
         int stackIn_15_0 = 0;
@@ -143,7 +143,7 @@ final class PerlinNoiseTextureOperation extends TextureOperation {
         if (param0 <= 123) {
           this.field_s = (byte[]) null;
         }
-        this.a(false);
+        this.initializeOctaves(false);
         for (var2 = -1 + this.field_C; var2 >= 1; var2--) {
           var3 = this.field_x[var2];
           if (var3 <= 8 &&
@@ -155,7 +155,7 @@ final class PerlinNoiseTextureOperation extends TextureOperation {
         }
     }
 
-    private final void a(boolean param0) {
+    private final void initializeOctaves(boolean param0) {
         int var2;
         int var3;
         var3 = Torquing.field_u;
@@ -187,7 +187,7 @@ final class PerlinNoiseTextureOperation extends TextureOperation {
           return (int[]) null;
         }
         if (this.field_l.field_b) {
-          this.a(true, var4, param1);
+          this.generateNoiseRow(true, var4, param1);
         }
         return var4;
     }
@@ -280,7 +280,7 @@ final class PerlinNoiseTextureOperation extends TextureOperation {
         this.field_A = 0;
     }
 
-    private final void a(boolean param0, int[] param1, int param2) {
+    private final void generateNoiseRow(boolean param0, int[] param1, int param2) {
         int var7 = 0;
         RuntimeException stackIn_42_0 = null;
         StringBuilder stackIn_42_1 = null;
@@ -323,13 +323,13 @@ final class PerlinNoiseTextureOperation extends TextureOperation {
             if (!this.field_B) {
               for (var10 = 0; var10 < AccountValidationSupport.field_c; var10++) {
                 var4_int = this.field_D * IntrusiveNode.field_b[var10];
-                var6 = this.a(var12, var4_int * var8 >> 12, var11, var14, var17, 4096, var18);
+                var6 = this.interpolateGradientNoise(var12, var4_int * var8 >> 12, var11, var14, var17, 4096, var18);
                 param1[var10] = var6 * var9 >> 12;
               }
             } else {
               for (var10 = 0; AccountValidationSupport.field_c > var10; var10++) {
                 var4_int = this.field_D * IntrusiveNode.field_b[var10];
-                var6 = this.a(var12, var4_int * var8 >> 12, var11, var14, var17, 4096, var18);
+                var6 = this.interpolateGradientNoise(var12, var4_int * var8 >> 12, var11, var14, var17, 4096, var18);
                 var6 = var9 * var6 >> 12;
                 param1[var10] = (var6 >> 1) + 2048;
               }
@@ -353,7 +353,7 @@ final class PerlinNoiseTextureOperation extends TextureOperation {
               var18 = 255 & this.field_s[var16 & 255];
               for (var10 = 0; AccountValidationSupport.field_c > var10; var10++) {
                 var4_int = IntrusiveNode.field_b[var10] * this.field_D;
-                var6 = this.a(var12, var4_int * var8 >> 12, var11, var14, var17, 4096, var18);
+                var6 = this.interpolateGradientNoise(var12, var4_int * var8 >> 12, var11, var14, var17, 4096, var18);
                 param1[var10] = var6 * var9 >> 12;
               }
             }
@@ -378,14 +378,14 @@ final class PerlinNoiseTextureOperation extends TextureOperation {
                   var7 == this.field_C - 1) {
                   for (var10 = 0; AccountValidationSupport.field_c > var10; var10++) {
                     var4_int = this.field_D * IntrusiveNode.field_b[var10];
-                    var6 = this.a(var12, var8 * var4_int >> 12, var11, var14, var17, 4096, var18);
+                    var6 = this.interpolateGradientNoise(var12, var8 * var4_int >> 12, var11, var14, var17, 4096, var18);
                     var6 = param1[var10] + (var6 * var9 >> 12);
                     param1[var10] = 2048 + (var6 >> 1);
                   }
                 } else {
                   for (var10 = 0; var10 < AccountValidationSupport.field_c; var10++) {
                     var4_int = this.field_D * IntrusiveNode.field_b[var10];
-                    var6 = this.a(var12, var4_int * var8 >> 12, var11, var14, var17, 4096, var18);
+                    var6 = this.interpolateGradientNoise(var12, var4_int * var8 >> 12, var11, var14, var17, 4096, var18);
                     param1[var10] = param1[var10] + (var6 * var9 >> 12);
                   }
                 }

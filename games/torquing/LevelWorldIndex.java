@@ -13,11 +13,11 @@ final class LevelWorldIndex {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!nd.a(param3, param2, -1, param0)) {
+          if (!SpriteSheetLoader.loadSpriteSheet(param3, param2, -1, param0)) {
             return null;
           }
           var4_int = -14 % ((-40 - param1) / 39);
-          stackIn_4_0 = DirectionalLightingTextureOperation.c(-8791);
+          stackIn_4_0 = DirectionalLightingTextureOperation.buildFirstDecodedRgbSprite(-8791);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

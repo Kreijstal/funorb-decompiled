@@ -823,7 +823,7 @@ final class LevelRun {
           }
           SocketConnector.field_f = SocketConnector.field_f | var4_int;
           fa.field_b = fa.field_b | var4_int;
-          this.field_B.addFirst((byte) 54, new tj(param0));
+          this.field_B.addFirst((byte) 54, new AchievementUnlockEvent(param0));
           if (!this.field_t) {
             var5 = new AchievementProgressUpdate(param0, param2, this.field_N, this.field_S, this.field_F, this.field_G);
             if (UnderlinedTextRenderer.isGuestSession((byte) 61)) {

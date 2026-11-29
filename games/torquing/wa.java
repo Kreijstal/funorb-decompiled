@@ -15,7 +15,7 @@ final class wa extends TrackerModuleArchiveAccess {
         }
     }
 
-    final static ScaledCubicCurve a(boolean param0, PacketBuffer param1) {
+    final static ScaledCubicCurve readScaledCubicCurve(boolean param0, PacketBuffer param1) {
         RuntimeException var2 = null;
         PacketBuffer var3 = null;
         ScaledCubicCurve stackIn_3_0 = null;
@@ -26,7 +26,7 @@ final class wa extends TrackerModuleArchiveAccess {
         try {
           if (param0) {
             var3 = (PacketBuffer) null;
-            wa.a(true, (PacketBuffer) null);
+            wa.readScaledCubicCurve(true, (PacketBuffer) null);
           }
           stackIn_3_0 = new ScaledCubicCurve(param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readShort(65536), param1.readUnsignedMedium((byte) 62), param1.readUnsignedByte((byte) -101));
           return stackIn_3_0;
@@ -55,7 +55,7 @@ final class wa extends TrackerModuleArchiveAccess {
         try {
           if (!param2) {
             var7 = (PacketBuffer) null;
-            wa.a(false, (PacketBuffer) null);
+            wa.readScaledCubicCurve(false, (PacketBuffer) null);
           }
           if (param3 < param4) {
             var5_int = param3;

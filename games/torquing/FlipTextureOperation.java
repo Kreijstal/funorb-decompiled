@@ -154,7 +154,7 @@ final class FlipTextureOperation extends TextureOperation {
         }
         ug.a(param0 ^ -105);
         if (k.field_d != null) {
-          tf.a(-93, k.field_d);
+          SpriteSheetDecoder.a(-93, k.field_d);
         }
         CombineTextureOperation.a(true);
         qd.b(param0 ^ 1);

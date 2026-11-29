@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fn {
+final class NineSliceSprite {
     private Sprite[] field_d;
     static boolean field_b;
     static int field_c;
@@ -25,7 +25,7 @@ final class fn {
         try {
           param1.readUnsignedByte((byte) -101);
           var2_int = param1.readUnsignedByte((byte) -101);
-          var3 = tj.createTextureOperation(var2_int, 37);
+          var3 = AchievementUnlockEvent.createTextureOperation(var2_int, 37);
           var3.field_k = param1.readUnsignedByte((byte) -101);
           var4 = param1.readUnsignedByte((byte) -101);
           if (param0 >= -46) {
@@ -53,7 +53,7 @@ final class fn {
         }
     }
 
-    fn(Sprite[] param0) {
+    NineSliceSprite(Sprite[] param0) {
         try {
           this.field_d = param0;
         } catch (RuntimeException runtimeException) {
@@ -65,11 +65,11 @@ final class fn {
         field_a = null;
         if (param0) {
           PacketBuffer var2 = (PacketBuffer) null;
-          fn.decodeTextureOperation(15, (PacketBuffer) null);
+          NineSliceSprite.decodeTextureOperation(15, (PacketBuffer) null);
         }
     }
 
-    final void a(int param0, int param1, int param2, byte param3, int param4) {
+    final void draw(int param0, int param1, int param2, byte param3, int param4) {
         int var6 = 84 / ((param3 + 59) / 54);
         rh.a(param0, param1, (byte) 71, param4, param2, this.field_d);
     }

@@ -223,7 +223,7 @@ final class TriangleShadowMask {
         }
         re.field_e = ScaledVectorShape.field_d.readString((byte) 113);
         CharSequence var2 = (CharSequence) ((Object) re.field_e);
-        tj.field_j = hf.a(var2, 112);
+        AchievementUnlockEvent.field_j = hf.a(var2, 112);
     }
 
     final void addOccluder(boolean param0, ShadowCasterShape param1) {

@@ -28,7 +28,7 @@ final class ShapeRasterTextureOperation extends TextureOperation {
         int[] var4 = this.field_l.getRow(param1, 25657);
         int[] var3 = var4;
         if (this.field_l.field_b) {
-          this.a(this.field_l.getFullImage(0), -1);
+          this.rasterizeShapes(this.field_l.getFullImage(0), -1);
         }
         if (param0 < 86) {
           return (int[]) null;
@@ -49,7 +49,7 @@ final class ShapeRasterTextureOperation extends TextureOperation {
         field_u = null;
     }
 
-    private final void a(int[][] param0, int param1) {
+    private final void rasterizeShapes(int[][] param0, int param1) {
         int var5 = 0;
         int var3_int = 0;
         int var4 = 0;
@@ -69,8 +69,8 @@ final class ShapeRasterTextureOperation extends TextureOperation {
             return;
           }
           var4 = MatchingFieldValidator.field_o;
-          nn.a(param0, (byte) -114);
-          ColorRowCache.a(0, 0, SingleChildWidgetContainer.field_A, 0, NameSuggestionsPanel.field_I);
+          nn.bindShapeRasterTarget(param0, (byte) -114);
+          ColorRowCache.setShapeClipBounds(0, 0, SingleChildWidgetContainer.field_A, 0, NameSuggestionsPanel.field_I);
           if (null != this.field_v) {
             for (var5 = 0; var5 < this.field_v.length; var5++) {
               var6 = this.field_v[var5];
@@ -131,14 +131,14 @@ final class ShapeRasterTextureOperation extends TextureOperation {
               } else {
                 if (var6 != 1) {
                   if (var6 == 2) {
-                    this.field_v[var4_int] = (ScaledVectorShape) ((Object) c.a(FullscreenStatusDialog.bitwiseXor(param1, 40), param0));
+                    this.field_v[var4_int] = (ScaledVectorShape) ((Object) c.readScaledRectangle(FullscreenStatusDialog.bitwiseXor(param1, 40), param0));
                   } else {
                     if (var6 == 3) {
                       this.field_v[var4_int] = (ScaledVectorShape) ((Object) LevelRun.readScaledEllipse(param0, (byte) 13));
                     }
                   }
                 } else {
-                  this.field_v[var4_int] = (ScaledVectorShape) ((Object) wa.a(false, param0));
+                  this.field_v[var4_int] = (ScaledVectorShape) ((Object) wa.readScaledCubicCurve(false, param0));
                 }
               }
             }
@@ -187,7 +187,7 @@ final class ShapeRasterTextureOperation extends TextureOperation {
           var5 = MatchingFieldValidator.field_o;
           var29 = new int[var5][var4];
           var30 = this.field_r.getFullImage(false);
-          this.a(var29, param0 ^ 29115);
+          this.rasterizeShapes(var29, param0 ^ 29115);
           for (var8 = 0; var8 < MatchingFieldValidator.field_o; var8++) {
             var32 = var29[var8];
             var31 = var30[var8];

@@ -617,7 +617,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   if (stackIn_86_0 < stackIn_86_1) {
                     break;
                   }
-                  fn.field_b = true;
+                  NineSliceSprite.field_b = true;
                   break;
                 }
               }
@@ -651,12 +651,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    oi.field_b = IsaacPacketBuffer.field_q.waitAndCountTicks((byte) -117, CrossGradientTextureOperation.field_u);
+                    IndexedSpriteFactory.field_b = IsaacPacketBuffer.field_q.waitAndCountTicks((byte) -117, CrossGradientTextureOperation.field_u);
                     stackIn_103_0 = 0;
                   }
                   var3 = stackIn_103_0;
                   do {
-                    if (!(oi.field_b > var3)) {
+                    if (!(IndexedSpriteFactory.field_b > var3)) {
                       this.renderAppletFrame(-18222);
                       oe.postAwtWakeupEvent(ArchiveRequest.field_u, 0, k.field_d);
                       break;
@@ -892,7 +892,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (CrossedWaveMaskTextureOperation.field_B == this &&
             !AlphaWidgetContainer.field_E) {
             LruNodeCache.field_c = true;
-            if (fn.field_b &&
+            if (NineSliceSprite.field_b &&
               km.correctedCurrentTimeMillis(-1) - ContentTransitionDialog.field_Q > 1000L) {
               var2 = param0.getClipBounds();
               if (var2 != null) {

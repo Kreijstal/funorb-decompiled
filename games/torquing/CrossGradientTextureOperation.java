@@ -45,7 +45,7 @@ final class CrossGradientTextureOperation extends TextureOperation {
         this.field_s = 585;
     }
 
-    final static void a(int param0, int param1, fn param2, int param3, fn param4, boolean param5) {
+    final static void a(int param0, int param1, NineSliceSprite param2, int param3, NineSliceSprite param4, boolean param5) {
         try {
           WidgetContainer.field_z = param1;
           LoginRequestBuilder.field_b = param4;

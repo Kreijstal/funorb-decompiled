@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tc {
+final class IndexedSpriteData {
     private int field_h;
     private int field_c;
     private byte[] field_i;
@@ -12,11 +12,11 @@ final class tc {
     private int field_b;
     private int[] field_g;
 
-    private final int a() {
+    private final int getCanvasHeight() {
         return this.field_e + this.field_b + this.field_c;
     }
 
-    final void b() {
+    final void expandToCanvas() {
         int var4 = 0;
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
@@ -30,8 +30,8 @@ final class tc {
         int var5;
         int var6;
         int var7;
-        var1 = this.d();
-        var2 = this.a();
+        var1 = this.getCanvasWidth();
+        var2 = this.getCanvasHeight();
         if (this.field_d == var1 &&
           this.field_e == var2) {
           return;
@@ -74,11 +74,11 @@ final class tc {
         this.field_i = var3;
     }
 
-    private final int d() {
+    private final int getCanvasWidth() {
         return this.field_d + this.field_h + this.field_f;
     }
 
-    private final static tc[] a(byte[] param0) {
+    private final static IndexedSpriteData[] decodeSheet(byte[] param0) {
         byte dupTemp$1 = 0;
         byte dupTemp$0 = 0;
         int stackIn_53_0 = 0;
@@ -87,15 +87,15 @@ final class tc {
         int stackIn_68_1 = 0;
         PacketBuffer var1;
         int var2;
-        tc[] var3;
+        IndexedSpriteData[] var3;
         int var4;
         int var5;
         int var6;
         int var7_int;
         int[] var7;
         int var8;
-        tc var8_ref_tc;
-        tc var9;
+        IndexedSpriteData var8_ref_tc;
+        IndexedSpriteData var9;
         int var10;
         int var11;
         int var12;
@@ -114,9 +114,9 @@ final class tc {
         var1 = new PacketBuffer(param0);
         var1.position = param0.length - 2;
         var2 = var1.readUnsignedShort(7088);
-        var3 = new tc[var2];
+        var3 = new IndexedSpriteData[var2];
         for (var4 = 0; var4 < var2; var4++) {
-          var3[var4] = new tc();
+          var3[var4] = new IndexedSpriteData();
         }
         var1.position = param0.length - 7 - var2 * 8;
         var4Lifetime1 = var1.readUnsignedShort(7088);
@@ -218,15 +218,15 @@ final class tc {
         return var3;
     }
 
-    final static tc a(ResourceArchive param0, int param1, int param2) {
+    final static IndexedSpriteData loadFirstSprite(ResourceArchive param0, int param1, int param2) {
         byte[] var3 = param0.getFile(param1, 100, param2);
         if (var3 == null) {
           return null;
         }
-        return tc.a(var3)[0];
+        return IndexedSpriteData.decodeSheet(var3)[0];
     }
 
-    final int[] c() {
+    final int[] toArgbPixels() {
         int incrementValue$3 = 0;
         int incrementValue$0 = 0;
         int incrementValue$2 = 0;
@@ -237,8 +237,8 @@ final class tc {
         int var5;
         int var6;
         int var7;
-        var1 = this.d();
-        var2 = new int[var1 * this.a()];
+        var1 = this.getCanvasWidth();
+        var2 = new int[var1 * this.getCanvasHeight()];
         if (this.field_a != null) {
           for (var3 = 0; var3 < this.field_e; var3++) {
             var4 = var3 * this.field_d;
@@ -271,11 +271,11 @@ final class tc {
         return var2;
     }
 
-    final static tc a(ResourceArchive param0, int param1) {
+    final static IndexedSpriteData loadFirstSprite(ResourceArchive param0, int param1) {
         byte[] var2 = param0.getFlatFile(param1, (byte) 95);
         if (var2 == null) {
           return null;
         }
-        return tc.a(var2)[0];
+        return IndexedSpriteData.decodeSheet(var2)[0];
     }
 }

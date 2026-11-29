@@ -27,7 +27,7 @@ final class LruNodeCache {
           return;
         }
         try {
-          oi.field_b = 0;
+          IndexedSpriteFactory.field_b = 0;
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "cf.C(" + param0 + ')');
         }

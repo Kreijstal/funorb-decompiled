@@ -94,7 +94,7 @@ final class c {
         return pa.field_b;
     }
 
-    final static ScaledRectangle a(int param0, PacketBuffer param1) {
+    final static ScaledRectangle readScaledRectangle(int param0, PacketBuffer param1) {
         RuntimeException var2 = null;
         ResourceArchive var3 = null;
         ScaledRectangle stackIn_3_0 = null;

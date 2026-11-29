@@ -119,7 +119,7 @@ abstract class NetworkGameClient extends GameApplet {
             InteractiveWidget.h(-101);
             DialogHostState.showAccountDialogResult(2, QuickChatPhraseCache.field_b, 2);
             FullscreenFocusCanvas.a(false);
-            gk.field_a = true;
+            RgbSpriteFrameLoader.field_a = true;
             DualLinkNode.field_k = km.correctedCurrentTimeMillis(-1) + 15000L;
           }
         }
@@ -179,7 +179,7 @@ abstract class NetworkGameClient extends GameApplet {
               } else {
                 DialogHostState.showAccountDialogResult(256, HighscoreTableRequest.field_r, param0 ^ 21);
               }
-              gk.field_a = true;
+              RgbSpriteFrameLoader.field_a = true;
             }
           }
         }
@@ -187,7 +187,7 @@ abstract class NetworkGameClient extends GameApplet {
           DraggableWidgetContainer.field_J != 0 ||
           mk.a((byte) 38)) &&
           DualLinkNode.field_k <= km.correctedCurrentTimeMillis(-1)) {
-          gk.field_a = false;
+          RgbSpriteFrameLoader.field_a = false;
           if (DraggableWidgetContainer.field_J != -1 &&
             DraggableWidgetContainer.field_J != 0) {
             DraggableWidgetContainer.field_J = -1;
@@ -295,7 +295,7 @@ abstract class NetworkGameClient extends GameApplet {
         }
         if (!param1 &&
           HashNoiseTextureOperation.field_v) {
-          tf.a(-101, k.field_d);
+          SpriteSheetDecoder.a(-101, k.field_d);
           this.a(false);
           Bzip2State.a(k.field_d, (byte) -118);
         }
@@ -515,7 +515,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (param0 > -68) {
           return 107;
         }
-        if (gk.field_a) {
+        if (RgbSpriteFrameLoader.field_a) {
           return -1;
         }
         int var2 = IntHashTable.a(DialogMessagePane.i(17543), AccountRegistrationPanel.i(20), (byte) 27, true, this.field_j, this.field_q);
@@ -535,7 +535,7 @@ abstract class NetworkGameClient extends GameApplet {
         }
         InteractiveWidget.h(-128);
         DialogHostState.showAccountDialogResult(var2, ColorToGrayscaleTextureOperation.field_u, 2);
-        gk.field_a = true;
+        RgbSpriteFrameLoader.field_a = true;
         DualLinkNode.field_k = 15000L + km.correctedCurrentTimeMillis(-1);
         return var2;
     }
@@ -692,7 +692,7 @@ abstract class NetworkGameClient extends GameApplet {
           if (var4 == 2) {
             var5_intLifetime1 = TextureSampleOperation.pollNewAccountRegistration(ProceduralTextureGraph.a(-19), -124, DialogMessagePane.i(17543), VertexMesh.d((byte) -87), this.field_q, oc.a(false), AccountRegistrationPanel.i(20));
             if (var5_intLifetime1 != -1) {
-              gk.a(-5006, ColorToGrayscaleTextureOperation.field_u, Model.field_n, var5_intLifetime1);
+              RgbSpriteFrameLoader.a(-5006, ColorToGrayscaleTextureOperation.field_u, Model.field_n, var5_intLifetime1);
               ColorToGrayscaleTextureOperation.field_u = null;
               Model.field_n = null;
             }
@@ -717,7 +717,7 @@ abstract class NetworkGameClient extends GameApplet {
                 }
               }
             } else {
-              gk.field_a = false;
+              RgbSpriteFrameLoader.field_a = false;
             }
           }
           if (var4 == 4) {

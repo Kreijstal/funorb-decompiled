@@ -54,7 +54,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
             field_b = (String) null;
           }
           var5 = param2.getFileIdByName(param0, param1 ^ -30987, var4_int);
-          stackIn_3_0 = bf.a(var4_int, var5, param2, (byte) -44);
+          stackIn_3_0 = RasterStateStack.loadIndexedSpriteById(var4_int, var5, param2, (byte) -44);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

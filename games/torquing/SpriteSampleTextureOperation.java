@@ -31,7 +31,7 @@ class SpriteSampleTextureOperation extends TextureOperation {
         var12 = var13;
         var3 = var12;
         if (this.field_r.field_b &&
-          this.c(-31292)) {
+          this.ensureSourceSpriteLoaded(-31292)) {
           var4 = var14[0];
           var5 = var14[1];
           var6 = var14[2];
@@ -114,7 +114,7 @@ class SpriteSampleTextureOperation extends TextureOperation {
         }
     }
 
-    final boolean c(int param0) {
+    final boolean ensureSourceSpriteLoaded(int param0) {
         if (this.field_s != null) {
           return true;
         }
@@ -124,9 +124,9 @@ class SpriteSampleTextureOperation extends TextureOperation {
         if (this.field_y < 0) {
           return false;
         }
-        tc var2 = 0 <= ConstantColorTextureOperation.field_u ? tc.a(ArchiveLoadProgress.field_a, ConstantColorTextureOperation.field_u, this.field_y) : tc.a(ArchiveLoadProgress.field_a, this.field_y);
-        var2.b();
-        this.field_s = var2.c();
+        IndexedSpriteData var2 = 0 <= ConstantColorTextureOperation.field_u ? IndexedSpriteData.loadFirstSprite(ArchiveLoadProgress.field_a, ConstantColorTextureOperation.field_u, this.field_y) : IndexedSpriteData.loadFirstSprite(ArchiveLoadProgress.field_a, this.field_y);
+        var2.expandToCanvas();
+        this.field_s = var2.toArgbPixels();
         this.field_u = var2.field_e;
         this.field_x = var2.field_d;
         return true;

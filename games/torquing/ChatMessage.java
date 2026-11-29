@@ -74,7 +74,7 @@ final class ChatMessage {
     }
 
     ChatMessage(boolean param0) {
-        this.field_b = bg.field_n;
+        this.field_b = RasterState.field_n;
         this.field_k = oh.field_b;
         this.field_e = TranslucentSpriteLayer.field_m;
         this.field_f = n.field_u;

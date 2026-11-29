@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bg extends IntrusiveNode {
+final class RasterState extends IntrusiveNode {
     int field_o;
     static int field_n;
     int field_j;
@@ -11,7 +11,7 @@ final class bg extends IntrusiveNode {
     int field_k;
     int field_q;
 
-    final static void a(int param0, int param1, fn param2, int param3, int param4, int param5, int param6, int param7, BitmapFont param8, BitmapFont param9, int param10, byte param11, fn param12, fn param13, int param14, int param15, int param16, int param17, int param18, int param19, int param20) {
+    final static void a(int param0, int param1, NineSliceSprite param2, int param3, int param4, int param5, int param6, int param7, BitmapFont param8, BitmapFont param9, int param10, byte param11, NineSliceSprite param12, NineSliceSprite param13, int param14, int param15, int param16, int param17, int param18, int param19, int param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -25,14 +25,14 @@ final class bg extends IntrusiveNode {
         String stackIn_19_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
-        fn var22 = null;
+        NineSliceSprite var22 = null;
         try {
           MatchingFieldValidator.a(param9, param7, param8, 70);
           FlipTextureOperation.a(param1, -89, param18, param19, param0);
           LogoIntroResources.a(-101, param20, param15);
           if (param11 < 100) {
-            var22 = (fn) null;
-            bg.a(-119, 8, (fn) null, 71, -79, -3, -11, -80, (BitmapFont) null, (BitmapFont) null, -94, (byte) -56, (fn) null, (fn) null, 94, 13, 54, -116, 49, -64, 124);
+            var22 = (NineSliceSprite) null;
+            RasterState.a(-119, 8, (NineSliceSprite) null, 71, -79, -3, -11, -80, (BitmapFont) null, (BitmapFont) null, -94, (byte) -56, (NineSliceSprite) null, (NineSliceSprite) null, 94, 13, 54, -116, 49, -64, 124);
           }
           CrossGradientTextureOperation.a(param17, param3, param13, param10, param2, true);
           on.a(param16, param4, param12, (byte) -58);
@@ -76,13 +76,13 @@ final class bg extends IntrusiveNode {
         }
     }
 
-    final void a(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final void captureRasterState(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         try {
           this.field_m = param1;
           this.field_p = param0;
           if (param7 != 17830) {
-            fn var10 = (fn) null;
-            bg.a(-82, -51, (fn) null, 103, -101, 74, 95, -51, (BitmapFont) null, (BitmapFont) null, -48, (byte) 91, (fn) null, (fn) null, -87, 116, -113, -76, 126, 23, -13);
+            NineSliceSprite var10 = (NineSliceSprite) null;
+            RasterState.a(-82, -51, (NineSliceSprite) null, 103, -101, 74, 95, -51, (BitmapFont) null, (BitmapFont) null, -48, (byte) 91, (NineSliceSprite) null, (NineSliceSprite) null, -87, 116, -113, -76, 126, 23, -13);
           }
           this.field_l = param4;
           this.field_k = param6;
@@ -94,7 +94,7 @@ final class bg extends IntrusiveNode {
         }
     }
 
-    bg() {
+    RasterState() {
     }
 
     static {

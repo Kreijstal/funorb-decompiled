@@ -707,7 +707,7 @@ final class MenuScreen {
         }
         if (this.field_h == 1 &&
           this.field_a.field_g != -1 &&
-          fn.field_c != -1) {
+          NineSliceSprite.field_c != -1) {
           var3 = this.field_a.field_g;
         }
         if (this.field_h == 4) {
@@ -1276,7 +1276,7 @@ final class MenuScreen {
             boolean decompiledFrameRemainder0 = true;
             if (stackIn_24_0) {
               if (0 != (1 << var13 & var5)) {
-                tj.field_n[var13].drawQuarterSize(var3, var4);
+                AchievementUnlockEvent.field_n[var13].drawQuarterSize(var3, var4);
               } else {
                 decompiledFrameRemainder0 = !(param0);
                 if (decompiledFrameRemainder0) {
@@ -1359,7 +1359,7 @@ final class MenuScreen {
         }
         ((PalettedBitmapFont) (Object) stackIn_70_0).drawCentred(stackIn_71_1, 321, 1 + var14 + dd.field_c.field_x, 1, -1);
         if (var12Lifetime1 != 0) {
-          tj.field_n[var7].draw(256, 30 + var14);
+          AchievementUnlockEvent.field_n[var7].draw(256, 30 + var14);
           if (var19 != 0) {
             if (StripePatternTextureOperation.field_w <= 0 &&
               ViewportSizingController.field_y[var7]) {
@@ -2549,7 +2549,7 @@ final class MenuScreen {
               stackIn_43_0Lifetime1 = -1;
               if (var8 == 0) {
                 if (stackIn_43_0Lifetime1 != ~(1 << var7 & SocketConnector.field_f)) {
-                  tj.field_n[var7].drawQuarterSize(var4, 93);
+                  AchievementUnlockEvent.field_n[var7].drawQuarterSize(var4, 93);
                   var4 = var4 + var6_int;
                 }
                 var7++;
@@ -2622,7 +2622,7 @@ final class MenuScreen {
                     stackIn_61_2 = 0;
                     stackIn_62_3 = (ie.field_b.field_L != 0);
                     stackIn_65_4 = (fa.field_b != 0);
-                    ((PalettedBitmapFont) (Object) stackIn_58_0).drawCentred(tf.a(stackIn_59_1, stackIn_61_2, stackIn_62_3, stackIn_65_4), 321, 190 + dd.field_c.field_x + 1, 0, -1);
+                    ((PalettedBitmapFont) (Object) stackIn_58_0).drawCentred(SpriteSheetDecoder.a(stackIn_59_1, stackIn_61_2, stackIn_62_3, stackIn_65_4), 321, 190 + dd.field_c.field_x + 1, 0, -1);
                     stackIn_67_0 = qh.field_c;
                     stackIn_68_1 = (ie.field_b.field_s != 0);
                     stackIn_71_2 = (fa.field_b != 0);

@@ -16,7 +16,7 @@ final class sh {
         RuntimeException decompiledCaughtException = null;
         var2 = Torquing.field_u;
         try {
-          DialogHostState.field_a.processPointerInput(true, ld.field_l, bf.field_d, false);
+          DialogHostState.field_a.processPointerInput(true, ld.field_l, RasterStateStack.field_d, false);
           DialogHostState.field_a.advanceDialogs((byte) -125);
           while (NanoFrameTimer.pollKeyEvent((byte) -13)) {
             DialogHostState.field_a.processKeyInput(UsernameLoginCredentials.field_f, 24454, ViewportSizingController.field_t);

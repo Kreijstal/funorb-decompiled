@@ -109,7 +109,7 @@ final class StripePatternTextureOperation extends TextureOperation {
         }
     }
 
-    private final void g(byte param0) {
+    private final void buildStripeIntervals(byte param0) {
         int var5 = 0;
         int var6 = Torquing.field_u;
         this.field_u = new int[1 + this.field_x];
@@ -224,7 +224,7 @@ final class StripePatternTextureOperation extends TextureOperation {
         if (param0 <= 123) {
           this.field_s = 91;
         }
-        this.g((byte) 39);
+        this.buildStripeIntervals((byte) 39);
     }
 
     public StripePatternTextureOperation() {

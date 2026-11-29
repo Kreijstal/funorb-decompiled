@@ -49,7 +49,7 @@ final class jf {
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_j, SoftwareRasterizer.field_d, 0, -var5 + 256);
         }
-        r.a(125);
+        r.popRasterState(125);
         if (param0 != 540) {
           field_b = (String) null;
           if (150 > SingleChildWidgetContainer.field_z) {

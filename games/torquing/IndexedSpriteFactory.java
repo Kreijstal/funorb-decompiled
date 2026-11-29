@@ -1,22 +1,22 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oi {
+final class IndexedSpriteFactory {
     static String field_a;
     static int field_b;
 
     public static void a(int param0) {
         if (param0 != 0) {
-          oi.a(93, (byte) 89);
+          IndexedSpriteFactory.a(93, (byte) 89);
           field_a = null;
           return;
         }
         field_a = null;
     }
 
-    final static IndexedSprite a(byte param0) {
+    final static IndexedSprite buildFirstDecodedIndexedSprite(byte param0) {
         IndexedSprite var1 = new IndexedSprite(GuestPlayConfirmationForm.field_E, rh.field_d, PacketBuffer.field_o[0], LabeledWidgetContainer.field_G[0], MenuScreenState.field_b[0], PasswordValidator.field_o[0], pn.field_b[0], SelectiveColorScaleTextureOperation.field_y);
-        TileTextureOperation.b(0);
+        TileTextureOperation.clearDecodedSpriteData(0);
         if (param0 < -59) {
           return var1;
         }

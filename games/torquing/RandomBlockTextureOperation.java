@@ -164,7 +164,7 @@ final class RandomBlockTextureOperation extends TextureOperation {
                             var34 = Math.max(var30, var36);
                             var35 = Math.min(var29_int, var37);
                           }
-                          this.a(var21, var34 + var7, var33, -82, var4, var35 - var34, var22 - var33);
+                          this.drawRandomizedBlock(var21, var34 + var7, var33, -82, var4, var35 - var34, var22 - var33);
                         }
                       }
                     }
@@ -196,11 +196,11 @@ final class RandomBlockTextureOperation extends TextureOperation {
               var26[2] = var24 + var22;
               var46[0] = var8;
               var46[1] = var25;
-              this.a(var21, var8 + var6, var22, -84, var47, var23, var24);
+              this.drawRandomizedBlock(var21, var8 + var6, var22, -84, var47, var23, var24);
               var8 = var25;
               continue;
             }
-            this.a(var21, var6 + var8, var22, 116, var47, var23, var24);
+            this.drawRandomizedBlock(var21, var6 + var8, var22, 116, var47, var23, var24);
             if (var10 != 0) {
               break;
             }
@@ -249,7 +249,7 @@ final class RandomBlockTextureOperation extends TextureOperation {
         return var3;
     }
 
-    private final void a(Random param0, int param1, int param2, int param3, int[][] param4, int param5, int param6) {
+    private final void drawRandomizedBlock(Random param0, int param1, int param2, int param3, int[][] param4, int param5, int param6) {
         int var17 = 0;
         int dupTemp$0 = 0;
         int dupTemp$1 = 0;

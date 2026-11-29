@@ -30,7 +30,7 @@ final class DelayedPcmStream extends PcmStream {
           }
           var2.drawOpaque(0, -LogoIntroResources.field_a.field_t);
           de.field_a.field_r = LogoIntroResources.field_a.field_t;
-          r.a(126);
+          r.popRasterState(126);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "kl.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

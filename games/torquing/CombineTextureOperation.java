@@ -790,7 +790,7 @@ final class CombineTextureOperation extends TextureOperation {
           if (param1 != 7028) {
             CombineTextureOperation.a(false);
           }
-          TileTextureOperation.b(param1 - 7028);
+          TileTextureOperation.clearDecodedSpriteData(param1 - 7028);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -906,9 +906,9 @@ final class CombineTextureOperation extends TextureOperation {
           if (DiagonalTileMaskTextureOperation.field_y != 0.0) {
             FramedPanelLayer.field_d = param2[5] / DiagonalTileMaskTextureOperation.field_y;
             ActiveSampleStreamNode.field_m = param2[4] / DiagonalTileMaskTextureOperation.field_y;
-            tf.field_c = param2[3] / DiagonalTileMaskTextureOperation.field_y;
+            SpriteSheetDecoder.field_c = param2[3] / DiagonalTileMaskTextureOperation.field_y;
           } else {
-            tf.field_c = 0.0;
+            SpriteSheetDecoder.field_c = 0.0;
             ActiveSampleStreamNode.field_m = 0.0;
             FramedPanelLayer.field_d = 0.0;
           }
@@ -924,7 +924,7 @@ final class CombineTextureOperation extends TextureOperation {
           }
           for (var8_intLifetime2 = 0; var8_intLifetime2 < FramedPanelLayer.field_i; var8_intLifetime2++) {
             dupTemp$0 = ByteArrayPoolSupport.field_a[8];
-            dupTemp$1 = ActiveSampleStreamNode.field_m * SpriteBase.field_f[var8_intLifetime2][7] + tf.field_c * SpriteBase.field_f[var8_intLifetime2][6] + SpriteBase.field_f[var8_intLifetime2][8] * FramedPanelLayer.field_d;
+            dupTemp$1 = ActiveSampleStreamNode.field_m * SpriteBase.field_f[var8_intLifetime2][7] + SpriteSheetDecoder.field_c * SpriteBase.field_f[var8_intLifetime2][6] + SpriteBase.field_f[var8_intLifetime2][8] * FramedPanelLayer.field_d;
             arrayValue$2 = ByteArrayPoolSupport.field_a[var8_intLifetime2];
             dupTemp$0[var8_intLifetime2] = dupTemp$1;
             arrayValue$2[8] = dupTemp$1;

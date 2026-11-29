@@ -120,26 +120,26 @@ final class FramedPanelLayer extends MenuLayer {
         }
         rh.a(var4, this.field_e, (byte) 71, var5, this.field_g, SocketConnector.field_a);
         SoftwareRasterizer.fillRectangle(var17, var19, var18 - var17, var20 - var19, ArchiveSourceManager.field_d);
-        SoftwareRasterizer.saveClip(tj.field_m);
+        SoftwareRasterizer.saveClip(AchievementUnlockEvent.field_m);
         if (null != StripePatternTextureOperation.field_v[0]) {
           SoftwareRasterizer.intersectClip(var4, var5, var17, var19);
           ColorGradientTextureOperation.a((byte) 101, var5, var4, StripePatternTextureOperation.field_v[0]);
-          SoftwareRasterizer.restoreClip(tj.field_m);
+          SoftwareRasterizer.restoreClip(AchievementUnlockEvent.field_m);
         }
         if (StripePatternTextureOperation.field_v[2] != null) {
           SoftwareRasterizer.intersectClip(var18, var5, var11, var19);
           ColorGradientTextureOperation.a((byte) 60, var5, var14, StripePatternTextureOperation.field_v[2]);
-          SoftwareRasterizer.restoreClip(tj.field_m);
+          SoftwareRasterizer.restoreClip(AchievementUnlockEvent.field_m);
         }
         if (null != StripePatternTextureOperation.field_v[6]) {
           SoftwareRasterizer.intersectClip(var4, var20, var17, var12);
           ColorGradientTextureOperation.a((byte) 95, var16, var4, StripePatternTextureOperation.field_v[6]);
-          SoftwareRasterizer.restoreClip(tj.field_m);
+          SoftwareRasterizer.restoreClip(AchievementUnlockEvent.field_m);
         }
         if (null != StripePatternTextureOperation.field_v[8]) {
           SoftwareRasterizer.intersectClip(var18, var20, var11, var12);
           ColorGradientTextureOperation.a((byte) 58, var16, var14, StripePatternTextureOperation.field_v[8]);
-          SoftwareRasterizer.restoreClip(tj.field_m);
+          SoftwareRasterizer.restoreClip(AchievementUnlockEvent.field_m);
         }
         if (StripePatternTextureOperation.field_v[1] != null &&
           0 != StripePatternTextureOperation.field_v[1].field_w) {
@@ -147,7 +147,7 @@ final class FramedPanelLayer extends MenuLayer {
           for (var21 = var13; var21 < var14; var21 = var21 + StripePatternTextureOperation.field_v[1].field_w) {
             ColorGradientTextureOperation.a((byte) 66, var5, var21, StripePatternTextureOperation.field_v[1]);
           }
-          SoftwareRasterizer.restoreClip(tj.field_m);
+          SoftwareRasterizer.restoreClip(AchievementUnlockEvent.field_m);
         }
         if (null != StripePatternTextureOperation.field_v[7] &&
           StripePatternTextureOperation.field_v[7].field_w != 0) {
@@ -155,7 +155,7 @@ final class FramedPanelLayer extends MenuLayer {
           for (var21Lifetime1 = var13; var21Lifetime1 < var14; var21Lifetime1 = var21Lifetime1 + StripePatternTextureOperation.field_v[7].field_w) {
             ColorGradientTextureOperation.a((byte) 70, var16, var21Lifetime1, StripePatternTextureOperation.field_v[7]);
           }
-          SoftwareRasterizer.restoreClip(tj.field_m);
+          SoftwareRasterizer.restoreClip(AchievementUnlockEvent.field_m);
         }
         if (StripePatternTextureOperation.field_v[3] != null &&
           StripePatternTextureOperation.field_v[3].field_u != 0) {
@@ -163,7 +163,7 @@ final class FramedPanelLayer extends MenuLayer {
           for (var21Lifetime2 = var15; var21Lifetime2 < var16; var21Lifetime2 = var21Lifetime2 + StripePatternTextureOperation.field_v[3].field_u) {
             ColorGradientTextureOperation.a((byte) 63, var21Lifetime2, var4, StripePatternTextureOperation.field_v[3]);
           }
-          SoftwareRasterizer.restoreClip(tj.field_m);
+          SoftwareRasterizer.restoreClip(AchievementUnlockEvent.field_m);
         }
         if (StripePatternTextureOperation.field_v[5] != null &&
           StripePatternTextureOperation.field_v[5].field_u != 0) {
@@ -171,7 +171,7 @@ final class FramedPanelLayer extends MenuLayer {
           for (var21Lifetime3 = var15; var21Lifetime3 < var16; var21Lifetime3 = var21Lifetime3 + StripePatternTextureOperation.field_v[5].field_u) {
             ColorGradientTextureOperation.a((byte) 88, var21Lifetime3, var14, StripePatternTextureOperation.field_v[5]);
           }
-          SoftwareRasterizer.restoreClip(tj.field_m);
+          SoftwareRasterizer.restoreClip(AchievementUnlockEvent.field_m);
         }
     }
 

@@ -147,7 +147,7 @@ final class IntHashTable {
               }
               if (decompiledFrameCompleted0) {
                 re.field_e = ScaledVectorShape.field_d.readString((byte) 126);
-                tj.field_j = hf.a((CharSequence) ((Object) re.field_e), param2 + 82);
+                AchievementUnlockEvent.field_j = hf.a((CharSequence) ((Object) re.field_e), param2 + 82);
                 pa.field_c = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
                 ef.field_a = w.field_cb;
               }

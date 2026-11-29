@@ -162,7 +162,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
             }
           }
           this.field_r.draw(param1, this, param4, param2, (byte) 113);
-          r.a(122);
+          r.popRasterState(122);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

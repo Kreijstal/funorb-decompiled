@@ -42,7 +42,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           var5 = new Sprite(this.field_C.width, this.field_C.height);
           GzipDecompressor.a((byte) 34, var5);
           this.field_C.drawWidget(param0, (byte) -61, 0, 0);
-          r.a(122);
+          r.popRasterState(122);
           var5.drawWithOpacity(param3 + this.x, this.y + param2, this.field_D);
           return;
         }
@@ -67,7 +67,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static IndexedSprite[] a(ResourceArchive param0, int param1, int param2, int param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesById(ResourceArchive param0, int param1, int param2, int param3) {
         RuntimeException var4 = null;
         IndexedSprite[] stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -75,13 +75,13 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!nd.a(param3, param0, -1, param2)) {
+          if (!SpriteSheetLoader.loadSpriteSheet(param3, param0, -1, param2)) {
             return null;
           }
           if (param1 != -25960) {
             AlphaWidgetContainer.clearStaticReferences((byte) -70);
           }
-          stackIn_6_0 = rf.a((byte) 66);
+          stackIn_6_0 = rf.buildDecodedIndexedSprites((byte) 66);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -364,7 +364,7 @@ final class SoundCache {
             var3 = (byte[]) null;
             SoundCache.createBinaryBitmapFont((byte) 17, (byte[]) null);
           }
-          TileTextureOperation.b(0);
+          TileTextureOperation.clearDecodedSpriteData(0);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

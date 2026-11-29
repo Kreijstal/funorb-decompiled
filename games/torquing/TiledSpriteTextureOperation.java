@@ -106,7 +106,7 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
         int[][] var11 = var12;
         int[][] var3 = var11;
         if (this.field_r.field_b &&
-          this.c(-31292)) {
+          this.ensureSourceSpriteLoaded(-31292)) {
           var4 = var13[0];
           var5 = var13[1];
           var6 = var13[2];

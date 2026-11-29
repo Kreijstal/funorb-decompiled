@@ -12,7 +12,7 @@ final class rf extends DefaultTextWidgetRenderer {
     static IntrusiveDeque field_t;
     static int[] field_r;
 
-    final static IndexedSprite[] a(byte param0) {
+    final static IndexedSprite[] buildDecodedIndexedSprites(byte param0) {
         int var2 = 0;
         int var3 = Torquing.field_u;
         if (param0 != 66) {
@@ -22,7 +22,7 @@ final class rf extends DefaultTextWidgetRenderer {
         for (var2 = 0; TriangleShadowMask.field_g > var2; var2++) {
           var1[var2] = new IndexedSprite(GuestPlayConfirmationForm.field_E, rh.field_d, PacketBuffer.field_o[var2], LabeledWidgetContainer.field_G[var2], MenuScreenState.field_b[var2], PasswordValidator.field_o[var2], pn.field_b[var2], SelectiveColorScaleTextureOperation.field_y);
         }
-        TileTextureOperation.b(0);
+        TileTextureOperation.clearDecodedSpriteData(0);
         return var1;
     }
 

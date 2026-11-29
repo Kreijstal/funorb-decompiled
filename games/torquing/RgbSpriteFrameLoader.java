@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gk {
+final class RgbSpriteFrameLoader {
     static java.math.BigInteger field_b;
     static boolean field_a;
 
@@ -63,7 +63,7 @@ final class gk {
         int var1 = -55 / ((53 - param0) / 58);
     }
 
-    final static Sprite[] a(int param0, int param1, ResourceArchive param2, int param3) {
+    final static Sprite[] loadRgbOrArgbSpriteFramesById(int param0, int param1, ResourceArchive param2, int param3) {
         RuntimeException var4 = null;
         ResourceArchive var5 = null;
         Sprite[] stackIn_6_0 = null;
@@ -72,14 +72,14 @@ final class gk {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!nd.a(param1, param2, -1, param3)) {
+          if (!SpriteSheetLoader.loadSpriteSheet(param1, param2, -1, param3)) {
             return null;
           }
           if (param0 != 105) {
             var5 = (ResourceArchive) null;
-            gk.a(-107, 81, (ResourceArchive) null, 37);
+            RgbSpriteFrameLoader.loadRgbOrArgbSpriteFramesById(-107, 81, (ResourceArchive) null, 37);
           }
-          stackIn_6_0 = TextHotspotBounds.a(true);
+          stackIn_6_0 = TextHotspotBounds.buildDecodedRgbOrArgbSprites(true);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

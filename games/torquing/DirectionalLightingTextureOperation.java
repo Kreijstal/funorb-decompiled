@@ -84,7 +84,7 @@ final class DirectionalLightingTextureOperation extends TextureOperation {
         var5 = Torquing.field_u;
         try {
           if (param1 != 35) {
-            this.b(44);
+            this.updateLightDirection(44);
           }
           var4_int = param2;
           if (var4_int == 0) {
@@ -133,7 +133,7 @@ final class DirectionalLightingTextureOperation extends TextureOperation {
         field_s = null;
     }
 
-    private final void b(int param0) {
+    private final void updateLightDirection(int param0) {
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
@@ -156,7 +156,7 @@ final class DirectionalLightingTextureOperation extends TextureOperation {
     }
 
     final void postDecode(byte param0) {
-        this.b(-21978);
+        this.updateLightDirection(-21978);
         if (param0 <= 123) {
           this.getMonochromeRow((byte) 74, 123);
         }
@@ -170,7 +170,7 @@ final class DirectionalLightingTextureOperation extends TextureOperation {
         this.field_v = new int[3];
     }
 
-    final static Sprite c(int param0) {
+    final static Sprite buildFirstDecodedRgbSprite(int param0) {
         int var4_int = 0;
         Sprite var4 = null;
         int var5 = Torquing.field_u;
@@ -183,12 +183,12 @@ final class DirectionalLightingTextureOperation extends TextureOperation {
         }
         if (param0 == -8791) {
           var4 = new Sprite(GuestPlayConfirmationForm.field_E, rh.field_d, PacketBuffer.field_o[0], LabeledWidgetContainer.field_G[0], MenuScreenState.field_b[0], PasswordValidator.field_o[0], var3);
-          TileTextureOperation.b(0);
+          TileTextureOperation.clearDecodedSpriteData(0);
           return var4;
         }
         field_y = (boolean[]) null;
         var4Lifetime1 = new Sprite(GuestPlayConfirmationForm.field_E, rh.field_d, PacketBuffer.field_o[0], LabeledWidgetContainer.field_G[0], MenuScreenState.field_b[0], PasswordValidator.field_o[0], var3);
-        TileTextureOperation.b(0);
+        TileTextureOperation.clearDecodedSpriteData(0);
         return var4Lifetime1;
     }
 

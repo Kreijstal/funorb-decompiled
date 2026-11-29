@@ -40,7 +40,7 @@ final class MenuTransitionSupport {
             }
           } else {
             AlphaWidgetContainer.field_F.drawTranslucentSprite(false, ValidationStatusIcon.field_E, ra.field_e);
-            VertexMesh.field_l.b(4096, 1326547364, tj.field_l, ra.field_e + VertexMesh.field_l.field_t / 2, VertexMesh.field_l.field_s / 2 + ValidationStatusIcon.field_E);
+            VertexMesh.field_l.b(4096, 1326547364, AchievementUnlockEvent.field_l, ra.field_e + VertexMesh.field_l.field_t / 2, VertexMesh.field_l.field_s / 2 + ValidationStatusIcon.field_E);
           }
           SoftwareRasterizer.drawRectangleOutline(0, 0, 640, 480, 16777215);
           if (param0 >= -32) {

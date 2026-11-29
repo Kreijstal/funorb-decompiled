@@ -141,7 +141,7 @@ final class ColorRowCache {
         return this.field_d;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void setShapeClipBounds(int param0, int param1, int param2, int param3, int param4) {
         if (param3 != 0) {
           java.applet.Applet var6 = (java.applet.Applet) null;
           ColorRowCache.writeAppletSettingsCookie((byte) 127, (String) null, (java.applet.Applet) null);
@@ -173,7 +173,7 @@ final class ColorRowCache {
     public static void a(int param0) {
         field_e = null;
         if (param0 != 0) {
-          ColorRowCache.a(33, -105, -127, 51, -91);
+          ColorRowCache.setShapeClipBounds(33, -105, -127, 51, -91);
         }
     }
 

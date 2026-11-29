@@ -22,7 +22,7 @@ final class on extends qf {
         return param0 & param1;
     }
 
-    final static void a(int param0, int param1, fn param2, byte param3) {
+    final static void a(int param0, int param1, NineSliceSprite param2, byte param3) {
         try {
           AccountServiceResult.field_h = param0;
           QuickChatPhrase.field_x = param2;

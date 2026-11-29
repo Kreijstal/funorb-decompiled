@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class OctantRemapTextureOperation extends TextureOperation {
-    private final void d(int param0, int param1, int param2) {
+    private final void remapOctantCoordinates(int param0, int param1, int param2) {
         int var4;
         int var5;
         float var6;
@@ -71,7 +71,7 @@ final class OctantRemapTextureOperation extends TextureOperation {
         int[] var3 = var7;
         if (this.field_l.field_b) {
           for (var4 = 0; AccountValidationSupport.field_c > var4; var4++) {
-            this.d(2048, var4, param1);
+            this.remapOctantCoordinates(2048, var4, param1);
             var5 = this.getMonochromeInputRow(0, 0, AccountRequestState.field_c);
             var7[var4] = var5[MonochromeRowCache.field_o];
           }
@@ -149,7 +149,7 @@ final class OctantRemapTextureOperation extends TextureOperation {
           var5 = var13[1];
           var6 = var13[2];
           for (var7 = 0; var7 < AccountValidationSupport.field_c; var7++) {
-            this.d(2048, var7, param1);
+            this.remapOctantCoordinates(2048, var7, param1);
             var14 = this.getColorInputRow(24066, AccountRequestState.field_c, 0);
             var4[var7] = var14[0][MonochromeRowCache.field_o];
             var5[var7] = var14[1][MonochromeRowCache.field_o];

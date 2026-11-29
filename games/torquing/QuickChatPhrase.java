@@ -8,7 +8,7 @@ final class QuickChatPhrase extends DualLinkNode {
     private int[][] field_s;
     static AccountConnectionPhase field_t;
     static Sprite field_w;
-    static fn field_x;
+    static NineSliceSprite field_x;
     static int field_u;
 
     public static void clearStaticReferences(int param0) {
@@ -132,9 +132,9 @@ final class QuickChatPhrase extends DualLinkNode {
           }
           var1[var2] = new Sprite(GuestPlayConfirmationForm.field_E, rh.field_d, PacketBuffer.field_o[var2], LabeledWidgetContainer.field_G[var2], MenuScreenState.field_b[var2], PasswordValidator.field_o[var2], var5);
         }
-        TileTextureOperation.b(param0 - 3499);
+        TileTextureOperation.clearDecodedSpriteData(param0 - 3499);
         if (param0 != 3499) {
-          field_x = (fn) null;
+          field_x = (NineSliceSprite) null;
         }
         return var1;
     }

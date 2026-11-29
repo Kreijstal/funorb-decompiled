@@ -14,7 +14,7 @@ final class HighscoreTableRequest extends IntrusiveNode {
     static String field_l;
 
     final static void setPointerCoordinates(int param0, byte param1, int param2) {
-        nd.field_a = param2;
+        SpriteSheetLoader.field_a = param2;
         ConfirmedEmailAvailabilityValidator.field_n = param0;
         if (param1 <= 53) {
           field_r = (String) null;

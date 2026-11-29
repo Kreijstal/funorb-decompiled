@@ -48,7 +48,7 @@ final class ColorGradientTextureOperation extends TextureOperation {
         return var11;
     }
 
-    private final void a(int param0, boolean param1) {
+    private final void loadGradientPreset(int param0, boolean param1) {
         int var3;
         int var4;
         var4 = Torquing.field_u;
@@ -258,13 +258,13 @@ final class ColorGradientTextureOperation extends TextureOperation {
 
     final void postDecode(byte param0) {
         if (null == this.field_w) {
-          this.a(1, false);
+          this.loadGradientPreset(1, false);
         }
         if (param0 <= 123) {
           PacketBuffer var3 = (PacketBuffer) null;
           this.decodeParameter((PacketBuffer) null, 19, 48);
         }
-        this.d(255);
+        this.buildGradientLookup(255);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -490,7 +490,7 @@ final class ColorGradientTextureOperation extends TextureOperation {
                 this.field_w[var5][3] = param0.readUnsignedByte((byte) -101) << 4;
               }
             } else {
-              this.a(var4_int, false);
+              this.loadGradientPreset(var4_int, false);
             }
           }
           if (param1 != 35) {
@@ -511,7 +511,7 @@ final class ColorGradientTextureOperation extends TextureOperation {
         }
     }
 
-    private final void d(int param0) {
+    private final void buildGradientLookup(int param0) {
         int var6 = 0;
         int var9 = 0;
         int var2;

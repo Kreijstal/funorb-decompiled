@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tf {
+final class SpriteSheetDecoder {
     static String field_a;
     static double field_c;
     static String field_b;
 
-    final static void a(int param0, byte[] param1) {
+    final static void decodeSpriteSheet(int param0, byte[] param1) {
         byte dupTemp$1 = 0;
         byte dupTemp$0 = 0;
         int stackIn_32_0 = 0;
@@ -204,7 +204,7 @@ final class tf {
         field_a = null;
         if (param0 <= 52) {
           java.awt.Canvas var2 = (java.awt.Canvas) null;
-          tf.a(37, (java.awt.Canvas) null);
+          SpriteSheetDecoder.a(37, (java.awt.Canvas) null);
         }
     }
 

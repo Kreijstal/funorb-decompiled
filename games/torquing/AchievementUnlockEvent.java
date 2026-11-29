@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tj extends IntrusiveNode {
+final class AchievementUnlockEvent extends IntrusiveNode {
     static int[] field_m;
     static String field_j;
     int field_k;
@@ -15,13 +15,13 @@ final class tj extends IntrusiveNode {
           field_m = null;
           return;
         }
-        tj.clearStaticReferences(-48);
+        AchievementUnlockEvent.clearStaticReferences(-48);
         field_j = null;
         field_n = null;
         field_m = null;
     }
 
-    tj(int param0) {
+    AchievementUnlockEvent(int param0) {
         this.field_k = param0;
     }
 

@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nd {
+final class SpriteSheetLoader {
     static int field_a;
 
-    final static boolean a(int param0, ResourceArchive param1, int param2, int param3) {
+    final static boolean loadSpriteSheet(int param0, ResourceArchive param1, int param2, int param3) {
         byte[] var4 = null;
         RuntimeException var4_ref = null;
         byte[] var5 = null;
@@ -21,7 +21,7 @@ final class nd {
           if (var5 == null) {
             return false;
           }
-          tf.a(param2 + 120, var5);
+          SpriteSheetDecoder.decodeSpriteSheet(param2 + 120, var5);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

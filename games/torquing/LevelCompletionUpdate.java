@@ -38,7 +38,7 @@ final class LevelCompletionUpdate extends IntrusiveNode {
 
     final static void a(int param0, int param1, Sprite[] param2, byte param3) {
         try {
-          QuickChatPhrase.field_x = new fn(param2);
+          QuickChatPhrase.field_x = new NineSliceSprite(param2);
           if (param3 != -4) {
             field_l = (String[]) null;
           }

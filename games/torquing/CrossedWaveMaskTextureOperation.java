@@ -16,7 +16,7 @@ final class CrossedWaveMaskTextureOperation extends TextureOperation {
     private int field_u;
     static int field_A;
 
-    private final boolean a(int param0, int param1, byte param2) {
+    private final boolean isInsideDifferenceBand(int param0, int param1, byte param2) {
         int var4 = this.field_G * (param1 + param0) >> 12;
         int var5 = de.field_d[var4 * 255 >> 12 & 255];
         var5 = (var5 << 12) / this.field_G;
@@ -153,8 +153,8 @@ final class CrossedWaveMaskTextureOperation extends TextureOperation {
           var10Lifetime2 = stackIn_37_0;
           stackIn_40_0 = var12;
           stackIn_40_1 = var5;
-          if (!this.d(var7Lifetime2, 2016089164, var8Lifetime2) &&
-            !this.a(var9Lifetime2, var10Lifetime2, (byte) 107)) {
+          if (!this.isInsideSumBand(var7Lifetime2, 2016089164, var8Lifetime2) &&
+            !this.isInsideDifferenceBand(var9Lifetime2, var10Lifetime2, (byte) 107)) {
             stackIn_42_2 = 0;
           } else {
             stackIn_42_2 = 4096;
@@ -179,7 +179,7 @@ final class CrossedWaveMaskTextureOperation extends TextureOperation {
         this.field_u = 2048;
     }
 
-    private final boolean d(int param0, int param1, int param2) {
+    private final boolean isInsideSumBand(int param0, int param1, int param2) {
         int var4 = (-param0 + param2) * this.field_G >> 12;
         int var5 = de.field_d[255 & var4 * 255 >> 12];
         var5 = (var5 << 12) / this.field_G;

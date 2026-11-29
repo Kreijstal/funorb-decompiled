@@ -15,7 +15,7 @@ final class PolarDisplacementTextureOperation extends TextureOperation {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!nd.a(param0, param1, -1, param2)) {
+          if (!SpriteSheetLoader.loadSpriteSheet(param0, param1, -1, param2)) {
             return null;
           }
           if (param3 != 482809644) {

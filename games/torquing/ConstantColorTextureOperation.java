@@ -29,7 +29,7 @@ final class ConstantColorTextureOperation extends TextureOperation {
           if (var4_int != 0) {
             return;
           }
-          this.b(4080, param0.readUnsignedMedium((byte) 62));
+          this.setConstantColor(4080, param0.readUnsignedMedium((byte) 62));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -49,7 +49,7 @@ final class ConstantColorTextureOperation extends TextureOperation {
         this(0);
     }
 
-    private final void b(int param0, int param1) {
+    private final void setConstantColor(int param0, int param1) {
         this.field_A = (param1 & 255) << 4;
         this.field_v = (param1 & 16711680) >> 12;
         this.field_s = param1 >> 4 & param0;
@@ -64,7 +64,7 @@ final class ConstantColorTextureOperation extends TextureOperation {
 
     private ConstantColorTextureOperation(int param0) {
         super(0, false);
-        this.b(4080, param0);
+        this.setConstantColor(4080, param0);
     }
 
     final int[][] getColorRow(int param0, int param1) {

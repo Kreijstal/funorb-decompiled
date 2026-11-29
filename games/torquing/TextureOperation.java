@@ -85,7 +85,7 @@ abstract class TextureOperation extends IntrusiveNode {
             return;
           }
           ValidationStatusIcon.field_E = ValidationStatusIcon.field_E + ra.field_c;
-          tj.field_l = tj.field_l + ScaledRectangle.field_g;
+          AchievementUnlockEvent.field_l = AchievementUnlockEvent.field_l + ScaledRectangle.field_g;
           if (param0 >= 53) {
             return;
           }

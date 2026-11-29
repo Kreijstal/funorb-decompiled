@@ -128,7 +128,7 @@ abstract class ModalDialog extends WidgetContainer {
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, 0, (byte) -127);
             super.drawWidget(param0, (byte) -64, -param2 - this.y, -this.x - param3);
-            r.a(126);
+            r.popRasterState(126);
             RandomAccessCacheFile.field_b.drawWithOpacity(param3 + this.x, this.y + param2, this.field_B);
             return;
           }
@@ -137,7 +137,7 @@ abstract class ModalDialog extends WidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, 0, (byte) -127);
           super.drawWidget(param0, (byte) -64, -param2 - this.y, -this.x - param3);
-          r.a(126);
+          r.popRasterState(126);
           RandomAccessCacheFile.field_b.drawWithOpacity(param3 + this.x, this.y + param2, this.field_B);
           return;
         }
@@ -148,7 +148,7 @@ abstract class ModalDialog extends WidgetContainer {
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, 0, (byte) -127);
             super.drawWidget(param0, (byte) -64, -param2 - this.y, -this.x - param3);
-            r.a(126);
+            r.popRasterState(126);
             RandomAccessCacheFile.field_b.drawWithOpacity(param3 + this.x, this.y + param2, this.field_B);
             return;
           }
@@ -157,7 +157,7 @@ abstract class ModalDialog extends WidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, 0, (byte) -127);
           super.drawWidget(param0, (byte) -64, -param2 - this.y, -this.x - param3);
-          r.a(126);
+          r.popRasterState(126);
           RandomAccessCacheFile.field_b.drawWithOpacity(param3 + this.x, this.y + param2, this.field_B);
           return;
         }
@@ -168,7 +168,7 @@ abstract class ModalDialog extends WidgetContainer {
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, 0, (byte) -127);
             super.drawWidget(param0, (byte) -64, -param2 - this.y, -this.x - param3);
-            r.a(126);
+            r.popRasterState(126);
             RandomAccessCacheFile.field_b.drawWithOpacity(param3 + this.x, this.y + param2, this.field_B);
             return;
           }
@@ -177,7 +177,7 @@ abstract class ModalDialog extends WidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, 0, (byte) -127);
           super.drawWidget(param0, (byte) -64, -param2 - this.y, -this.x - param3);
-          r.a(126);
+          r.popRasterState(126);
           RandomAccessCacheFile.field_b.drawWithOpacity(param3 + this.x, this.y + param2, this.field_B);
           return;
         }
@@ -186,7 +186,7 @@ abstract class ModalDialog extends WidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, 0, (byte) -127);
           super.drawWidget(param0, (byte) -64, -param2 - this.y, -this.x - param3);
-          r.a(126);
+          r.popRasterState(126);
           RandomAccessCacheFile.field_b.drawWithOpacity(param3 + this.x, this.y + param2, this.field_B);
           return;
         }
@@ -195,7 +195,7 @@ abstract class ModalDialog extends WidgetContainer {
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, 0, (byte) -127);
         super.drawWidget(param0, (byte) -64, -param2 - this.y, -this.x - param3);
-        r.a(126);
+        r.popRasterState(126);
         RandomAccessCacheFile.field_b.drawWithOpacity(param3 + this.x, this.y + param2, this.field_B);
     }
 

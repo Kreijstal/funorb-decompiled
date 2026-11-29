@@ -149,7 +149,7 @@ final class re {
           ArchiveLoadProgress.field_i = SectorCacheStore.a("frame_bottom", -1, "commonui", param3);
           ArchiveLoadStage.field_h = ProgressMessageDialog.a(param3, "commonui", "jagex_logo_grey", 114);
           TranslucentSpriteLayer.field_g = SectorCacheStore.a("button", -1, "commonui", param3);
-          AlternateUsernameLoginCredentials.field_h = jb.a(0, param3, "validation", "commonui");
+          AlternateUsernameLoginCredentials.field_h = jb.loadRgbOrArgbSpriteFramesByName(0, param3, "validation", "commonui");
           stackIn_3_0 = "commonui";
           stackIn_3_1 = (ResourceArchive) (param3);
           stackIn_3_2 = (ResourceArchive) (param0);
@@ -203,7 +203,7 @@ final class re {
           var12 = new Sprite(var17.field_s - var9Lifetime1 * 2, var9Lifetime1);
           var12.bindAsRenderTarget();
           var17.drawOpaque(-var9Lifetime1, 0);
-          r.a(125);
+          r.popRasterState(125);
           TranslucentSpriteLayer.field_g = new Sprite[]{var15, var12, var11};
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

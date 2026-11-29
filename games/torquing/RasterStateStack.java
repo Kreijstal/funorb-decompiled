@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bf {
+final class RasterStateStack {
     static int field_c;
     static IntrusiveDeque field_a;
     static int field_d;
     static double[] field_b;
 
-    final static IndexedSprite a(int param0, int param1, ResourceArchive param2, byte param3) {
+    final static IndexedSprite loadIndexedSpriteById(int param0, int param1, ResourceArchive param2, byte param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         RuntimeException stackIn_6_0 = null;
@@ -16,8 +16,8 @@ final class bf {
         RuntimeException decompiledCaughtException = null;
         try {
           var4_int = 92 / ((param3 - 64) / 38);
-          if (nd.a(param0, param2, -1, param1)) {
-            return oi.a((byte) -97);
+          if (SpriteSheetLoader.loadSpriteSheet(param0, param2, -1, param1)) {
+            return IndexedSpriteFactory.buildFirstDecodedIndexedSprite((byte) -97);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -37,7 +37,7 @@ final class bf {
     public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 != 3) {
-          bf.clearStaticReferences(-44);
+          RasterStateStack.clearStaticReferences(-44);
           field_b = null;
           return;
         }

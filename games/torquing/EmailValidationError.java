@@ -54,15 +54,15 @@ final class EmailValidationError {
     }
 
     final static void pushRasterState(byte param0) {
-        bg var1 = (bg) (rf.field_t.removeFirst((byte) -77));
+        RasterState var1 = (RasterState) (rf.field_t.removeFirst((byte) -77));
         if (param0 >= -42) {
           EmailValidationError.clearStaticReferences(false);
         }
         if (var1 == null) {
-          var1 = new bg();
+          var1 = new RasterState();
         }
-        var1.a(SoftwareRasterizer.field_e, SoftwareRasterizer.field_c, SoftwareRasterizer.field_h, SoftwareRasterizer.field_d, SoftwareRasterizer.field_j, SoftwareRasterizer.field_a, SoftwareRasterizer.field_k, 17830);
-        bf.field_a.addFirst((byte) 54, var1);
+        var1.captureRasterState(SoftwareRasterizer.field_e, SoftwareRasterizer.field_c, SoftwareRasterizer.field_h, SoftwareRasterizer.field_d, SoftwareRasterizer.field_j, SoftwareRasterizer.field_a, SoftwareRasterizer.field_k, 17830);
+        RasterStateStack.field_a.addFirst((byte) 54, var1);
     }
 
     static {

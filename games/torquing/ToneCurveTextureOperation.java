@@ -5,7 +5,7 @@ final class ToneCurveTextureOperation extends TextureOperation {
     private int[][] field_s;
     static IntrusiveDeque field_z;
     private int[] field_y;
-    static fn field_x;
+    static NineSliceSprite field_x;
     private int[] field_u;
     private short[] field_t;
     static int field_v;
@@ -69,7 +69,7 @@ final class ToneCurveTextureOperation extends TextureOperation {
         }
     }
 
-    private final void g(byte param0) {
+    private final void extrapolateCurveEndpoints(byte param0) {
         int[] var10 = this.field_s[0];
         int[] var8 = var10;
         int[] var7 = var8;
@@ -85,7 +85,7 @@ final class ToneCurveTextureOperation extends TextureOperation {
         this.field_u = new int[]{var10[0] + var10[0] - var13[0], var10[1] - var13[1] + var10[1]};
     }
 
-    private final void a(boolean param0) {
+    private final void buildToneCurveLookup(boolean param0) {
         int var2;
         int var3;
         int var4;
@@ -262,14 +262,14 @@ final class ToneCurveTextureOperation extends TextureOperation {
           throw new RuntimeException("Curve operation requires at least two markers");
         }
         if (this.field_w == 2) {
-          this.g((byte) 69);
+          this.extrapolateCurveEndpoints((byte) 69);
         }
         if (param0 <= 123) {
           ResourceArchive var3 = (ResourceArchive) null;
           ToneCurveTextureOperation.a(76, (ResourceArchive) null, (ResourceArchive) null);
         }
         ie.a(14837);
-        this.a(false);
+        this.buildToneCurveLookup(false);
     }
 
     final static String[] a(char param0, String param1, int param2) {

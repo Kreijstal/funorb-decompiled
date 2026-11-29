@@ -45,7 +45,7 @@ abstract class SocketConnector {
             var6 = (ResourceArchive) null;
             SocketConnector.a(77, 31, 80, (ResourceArchive) null, (ResourceArchive) null);
           }
-          if (nd.a(param1, param3, -1, param2)) {
+          if (SpriteSheetLoader.loadSpriteSheet(param1, param3, -1, param2)) {
             stackIn_6_0 = CombineTextureOperation.a(param4.getFile(param1, 100, param2), 7028);
             return stackIn_6_0;
           }

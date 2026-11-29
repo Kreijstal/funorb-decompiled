@@ -613,7 +613,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "ticketing_gotowebsite");
                 if (var2 != null) {
-                  tf.field_b = SecondaryNodeDeque.a(var2, false);
+                  SpriteSheetDecoder.field_b = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "ticketing_waitingformessages");
                 if (null != var2) {
@@ -2030,7 +2030,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_password_tooltip");
                 if (var2 != null) {
-                  oi.field_a = SecondaryNodeDeque.a(var2, false);
+                  IndexedSpriteFactory.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_password_hint");
                 if (null != var2) {
@@ -2274,11 +2274,11 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waitingfor_soundeffects");
                 if (var2 != null) {
-                  fn.field_a = SecondaryNodeDeque.a(var2, false);
+                  NineSliceSprite.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waitingfor_music");
                 if (var2 != null) {
-                  tf.field_a = SecondaryNodeDeque.a(var2, false);
+                  SpriteSheetDecoder.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waitingfor_instruments");
                 if (null != var2) {

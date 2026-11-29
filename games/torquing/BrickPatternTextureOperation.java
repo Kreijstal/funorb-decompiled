@@ -37,7 +37,7 @@ final class BrickPatternTextureOperation extends TextureOperation {
         return AccountServiceResult.field_f[var4];
     }
 
-    private final void b(boolean param0) {
+    private final void buildBrickPattern(boolean param0) {
         int var5 = 0;
         int[] stackIn_14_0 = null;
         int stackIn_14_1 = 0;
@@ -97,7 +97,7 @@ final class BrickPatternTextureOperation extends TextureOperation {
     }
 
     final void postDecode(byte param0) {
-        this.b(false);
+        this.buildBrickPattern(false);
         if (param0 < 123) {
           BrickPatternTextureOperation.a(true, -8, false, false);
         }

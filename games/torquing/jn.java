@@ -108,7 +108,7 @@ final class jn {
         String stackIn_24_0 = null;
         int stackIn_28_0 = 0;
         String stackIn_33_0 = null;
-        fn stackIn_43_0 = null;
+        NineSliceSprite stackIn_43_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -119,7 +119,7 @@ final class jn {
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        fn var9 = null;
+        NineSliceSprite var9 = null;
         int var10 = 0;
         int var7Lifetime1;
         int var8Lifetime1;
@@ -196,7 +196,7 @@ final class jn {
               var9 = stackIn_43_0;
               var1_int = var1_int + WidgetContainer.field_z;
               if (var9 != null) {
-                var9.a(-aq.field_b + var8Lifetime1, (ModalDialogHost.field_D << 1) + TextLineMetrics.field_d, (aq.field_b << 1) + var7Lifetime1, (byte) 119, var1_int);
+                var9.draw(-aq.field_b + var8Lifetime1, (ModalDialogHost.field_D << 1) + TextLineMetrics.field_d, (aq.field_b << 1) + var7Lifetime1, (byte) 119, var1_int);
               }
               var1_int = var1_int + ModalDialogHost.field_D;
             }

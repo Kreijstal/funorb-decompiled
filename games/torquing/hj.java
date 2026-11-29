@@ -96,11 +96,11 @@ final class hj {
               var14Lifetime1 = 1;
             }
           }
-          bf.field_b[2] = re.field_d[2] + param8[2];
-          bf.field_b[1] = re.field_d[1] + param8[1];
-          bf.field_b[0] = re.field_d[0] + param8[param2];
+          RasterStateStack.field_b[2] = re.field_d[2] + param8[2];
+          RasterStateStack.field_b[1] = re.field_d[1] + param8[1];
+          RasterStateStack.field_b[0] = re.field_d[0] + param8[param2];
           var15Lifetime1 = 0.4 * param5 * param5;
-          var17 = -VectorMath3D.dotProduct3(bf.field_b, 0, param6, 6);
+          var17 = -VectorMath3D.dotProduct3(RasterStateStack.field_b, 0, param6, 6);
           var19 = param6[5] * var17;
           VectorMath3D.crossProductSecondByFirst(param0, 10, param6, 6, HashNoiseTextureOperation.field_t, 0);
           if (var14Lifetime1 != 1) {
@@ -143,9 +143,9 @@ final class hj {
               var19 = -var19;
             }
             if (VectorMath3D.dotProduct3(HashNoiseTextureOperation.field_t, 0, HashNoiseTextureOperation.field_t, 0) < 1e-14) {
-              HashNoiseTextureOperation.field_t[1] = bf.field_b[1] + var17 * param6[7];
-              HashNoiseTextureOperation.field_t[0] = param6[6] * var17 + bf.field_b[0];
-              HashNoiseTextureOperation.field_t[2] = param6[8] * var17 + bf.field_b[2];
+              HashNoiseTextureOperation.field_t[1] = RasterStateStack.field_b[1] + var17 * param6[7];
+              HashNoiseTextureOperation.field_t[0] = param6[6] * var17 + RasterStateStack.field_b[0];
+              HashNoiseTextureOperation.field_t[2] = param6[8] * var17 + RasterStateStack.field_b[2];
               if (1e-14 > VectorMath3D.dotProduct3(HashNoiseTextureOperation.field_t, 0, HashNoiseTextureOperation.field_t, 0)) {
                 var19 = 0.0;
                 HashNoiseTextureOperation.field_t[0] = 1.0;

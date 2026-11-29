@@ -27,7 +27,7 @@ abstract class MenuLayer {
           }
           ff.field_c.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          r.a(126);
+          r.popRasterState(126);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "af.C(" + param0 + ')');
         }

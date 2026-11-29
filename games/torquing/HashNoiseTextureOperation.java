@@ -37,7 +37,7 @@ final class HashNoiseTextureOperation extends TextureOperation {
         field_u = null;
     }
 
-    private final int d(int param0, int param1, int param2) {
+    private final int hashSampleCoordinates(int param0, int param1, int param2) {
         if (param0 != -5951) {
           field_u = (int[]) null;
         }
@@ -69,7 +69,7 @@ final class HashNoiseTextureOperation extends TextureOperation {
         if (this.field_l.field_b) {
           var4 = ByteStorage.field_a[param1];
           for (var5 = 0; var5 < AccountValidationSupport.field_c; var5++) {
-            var7[var5] = this.d(-5951, var4, IntrusiveNode.field_b[var5]) % 4096;
+            var7[var5] = this.hashSampleCoordinates(-5951, var4, IntrusiveNode.field_b[var5]) % 4096;
           }
         }
         return var3;

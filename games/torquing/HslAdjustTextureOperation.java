@@ -51,7 +51,7 @@ final class HslAdjustTextureOperation extends TextureOperation {
           var9 = var20[1];
           var10 = var20[2];
           for (var11 = 0; AccountValidationSupport.field_c > var11; var11++) {
-            this.a(var29[var11], var30[var11], 117, var31[var11]);
+            this.convertRgbToHsl(var29[var11], var30[var11], 117, var31[var11]);
             this.field_v = this.field_v + this.field_z;
             this.field_A = this.field_A + this.field_t;
             this.field_F = this.field_F + this.field_G;
@@ -73,7 +73,7 @@ final class HslAdjustTextureOperation extends TextureOperation {
             if (4096 < this.field_v) {
               this.field_v = 4096;
             }
-            this.b(-4, this.field_A, this.field_v, this.field_F);
+            this.convertHslToRgb(-4, this.field_A, this.field_v, this.field_F);
             var8[var11] = this.field_s;
             var9[var11] = this.field_u;
             var10[var11] = this.field_E;
@@ -276,7 +276,7 @@ final class HslAdjustTextureOperation extends TextureOperation {
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3) {
+    private final void convertRgbToHsl(int param0, int param1, int param2, int param3) {
         int stackIn_5_0 = 0;
         int stackIn_8_0 = 0;
         int stackIn_11_0 = 0;
@@ -395,7 +395,7 @@ final class HslAdjustTextureOperation extends TextureOperation {
         }
     }
 
-    private final void b(int param0, int param1, int param2, int param3) {
+    private final void convertHslToRgb(int param0, int param1, int param2, int param3) {
         int stackIn_5_0 = 0;
         int var5;
         int var6;

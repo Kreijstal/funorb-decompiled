@@ -33,10 +33,10 @@ final class NodeHashTableIterator implements Iterator {
         int var3 = 0;
         var3 = Torquing.field_u;
         try {
-          if (nd.field_a == -1 &&
+          if (SpriteSheetLoader.field_a == -1 &&
             ConfirmedEmailAvailabilityValidator.field_n == -1) {
             ConfirmedEmailAvailabilityValidator.field_n = k.field_e;
-            nd.field_a = n.field_t;
+            SpriteSheetLoader.field_a = n.field_t;
           }
           boolean decompiledFrameRemainder0 = true;
           lp.field_b = lp.field_b + 1;
@@ -69,7 +69,7 @@ final class NodeHashTableIterator implements Iterator {
                 }
               }
             }
-            FrameTimer.field_a = nd.field_a;
+            FrameTimer.field_a = SpriteSheetLoader.field_a;
             ScaledRectangle.field_i = ConfirmedEmailAvailabilityValidator.field_n;
             if (param0 == null) {
               if (var2_int != 0) {
@@ -85,14 +85,14 @@ final class NodeHashTableIterator implements Iterator {
             LoginMethod.field_a) {
             ScaledRectangle.field_i = ConfirmedEmailAvailabilityValidator.field_n;
             lp.field_b = 0;
-            FrameTimer.field_a = nd.field_a;
+            FrameTimer.field_a = SpriteSheetLoader.field_a;
           }
           if (DropTargetWidgetContainer.field_E &&
             PacketBuffer.field_m == lp.field_b) {
             DropTargetWidgetContainer.field_E = false;
             lp.field_b = 0;
           }
-          nd.field_a = param1;
+          SpriteSheetLoader.field_a = param1;
           ConfirmedEmailAvailabilityValidator.field_n = -1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -97,10 +97,10 @@ final class ke {
           MatchingFieldValidator.field_p = MatchingFieldValidator.field_p + (param1.readUnsignedShort(param0 ^ 225227222) << 2);
           var2_int = param1.readUnsignedByte((byte) -101);
           MatchingFieldValidator.field_p = MatchingFieldValidator.field_p + (var2_int >> 6);
-          bf.field_c = (var2_int & 63) << 15;
-          bf.field_c = bf.field_c + (param1.readUnsignedByte((byte) -101) << 7);
+          RasterStateStack.field_c = (var2_int & 63) << 15;
+          RasterStateStack.field_c = RasterStateStack.field_c + (param1.readUnsignedByte((byte) -101) << 7);
           var2_int = param1.readUnsignedByte((byte) -101);
-          bf.field_c = bf.field_c + (var2_int >> 1);
+          RasterStateStack.field_c = RasterStateStack.field_c + (var2_int >> 1);
           CrossGradientTextureOperation.field_w = (1 & var2_int) << 16;
           CrossGradientTextureOperation.field_w = CrossGradientTextureOperation.field_w + param1.readUnsignedShort(7088);
         } catch (RuntimeException runtimeException) {

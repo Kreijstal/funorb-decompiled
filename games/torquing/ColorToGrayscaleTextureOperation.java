@@ -23,7 +23,7 @@ final class ColorToGrayscaleTextureOperation extends TextureOperation {
         RuntimeException var21 = null;
         try {
           var21_int = 26 / ((param20 - 15) / 46);
-          bg.a(param4, param0, new fn(param5), param12, param13, param18, param6, param17, param8, param11, param16, (byte) 120, new fn(param3), new fn(param9), param7, param14, param1, param10, param2, param15, param19);
+          RasterState.a(param4, param0, new NineSliceSprite(param5), param12, param13, param18, param6, param17, param8, param11, param16, (byte) 120, new NineSliceSprite(param3), new NineSliceSprite(param9), param7, param14, param1, param10, param2, param15, param19);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

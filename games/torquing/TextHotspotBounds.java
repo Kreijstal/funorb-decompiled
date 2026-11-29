@@ -19,7 +19,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         }
     }
 
-    final static Sprite[] a(boolean param0) {
+    final static Sprite[] buildDecodedRgbOrArgbSprites(boolean param0) {
         int var6_int = 0;
         int var7 = 0;
         Sprite[] var1;
@@ -61,7 +61,7 @@ final class TextHotspotBounds extends IntrusiveNode {
           }
           var2++;
         }
-        TileTextureOperation.b(0);
+        TileTextureOperation.clearDecodedSpriteData(0);
         return var1;
     }
 

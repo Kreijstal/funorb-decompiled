@@ -28,7 +28,7 @@ final class AccountRequestState {
         RuntimeException decompiledCaughtException = null;
         try {
           var5_int = -26 % ((param4 + 37) / 36);
-          if (!nd.a(param1, param0, -1, param3)) {
+          if (!SpriteSheetLoader.loadSpriteSheet(param1, param0, -1, param3)) {
             return null;
           }
           stackIn_4_0 = SoundCache.createBinaryBitmapFont((byte) -9, param2.getFile(param1, 100, param3));

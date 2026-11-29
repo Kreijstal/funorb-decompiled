@@ -171,7 +171,7 @@ final class jb {
           if (var11 > 1e-7) {
             if (!param1) {
               param2[2] = param2[2] + var11 * FramedPanelLayer.field_d;
-              param2[0] = param2[0] + var11 * tf.field_c;
+              param2[0] = param2[0] + var11 * SpriteSheetDecoder.field_c;
             }
             param2[1] = param2[1] + ActiveSampleStreamNode.field_m * var11;
           }
@@ -214,7 +214,7 @@ final class jb {
         }
     }
 
-    final static Sprite[] a(int param0, ResourceArchive param1, String param2, String param3) {
+    final static Sprite[] loadRgbOrArgbSpriteFramesByName(int param0, ResourceArchive param1, String param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -230,10 +230,10 @@ final class jb {
         try {
           var4_int = param1.getGroupIdByName(-1, param3);
           if (param0 != 0) {
-            jb.a(-44, (ResourceArchive) null, (String) null, (String) null);
+            jb.loadRgbOrArgbSpriteFramesByName(-44, (ResourceArchive) null, (String) null, (String) null);
           }
           var5 = param1.getFileIdByName(param2, -110, var4_int);
-          stackIn_4_0 = gk.a(105, var4_int, param1, var5);
+          stackIn_4_0 = RgbSpriteFrameLoader.loadRgbOrArgbSpriteFramesById(105, var4_int, param1, var5);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

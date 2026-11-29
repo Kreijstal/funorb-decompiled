@@ -4,7 +4,7 @@
 final class LoginRequestBuilder {
     static int[] field_c;
     static SoundCache field_a;
-    static fn field_b;
+    static NineSliceSprite field_b;
 
     final static void buildLoginRequest(LoginCredentials param0, int param1, boolean param2, int param3, boolean param4) {
         RuntimeException stackIn_25_0 = null;
@@ -63,7 +63,7 @@ final class LoginRequestBuilder {
           if (null != NormalMapTextureOperation.field_u) {
             wa.field_d.writePrefixedString(NormalMapTextureOperation.field_u, (byte) -72);
           }
-          ok.a(jb.field_c, ua.field_a, wa.field_d, gk.field_b, -4);
+          ok.a(jb.field_c, ua.field_a, wa.field_d, RgbSpriteFrameLoader.field_b, -4);
           wa.field_d.backpatchShortLength(wa.field_d.position - var5_int, 400369768);
           DropTargetWidgetContainer.a((byte) -95, -1);
           return;
