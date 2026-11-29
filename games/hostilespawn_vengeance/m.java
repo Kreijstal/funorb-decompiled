@@ -59,7 +59,7 @@ final class m extends IntrusiveNode {
               m.a(90, false, (PlatformTaskDispatcher) null, 122, -120, -27, -1, 13, 18, -21L, (String) null, 69, -50, true);
             }
             le.field_bb = param12;
-            cb.field_c = param3;
+            DualLinkNodeHashTable.field_c = param3;
             og.field_c = param0;
             rl.field_b = param5;
             ea.field_c = param6;

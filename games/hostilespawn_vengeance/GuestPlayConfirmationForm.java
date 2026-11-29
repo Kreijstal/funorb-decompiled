@@ -190,7 +190,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_G.setBounds(var3, -(2 * var2) + (this.field_x - 78), 0, -var3 + this.field_s >> 1, 30);
         this.field_H.field_p = (WidgetEventListener) (this);
         this.field_G.field_p = (WidgetEventListener) (this);
-        this.field_G.field_i = e.field_x;
+        this.field_G.field_i = MembershipExpansionPanel.field_x;
         this.field_K.field_p = (WidgetEventListener) (this);
         this.field_K.field_i = hk.field_l;
         this.addChild(51448, this.field_H);

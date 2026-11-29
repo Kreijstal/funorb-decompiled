@@ -45,7 +45,7 @@ final class we {
         if (this.field_d.field_e < 0) {
           return;
         }
-        if (ClientLookupTables.field_d == dn.field_i) {
+        if (ClientLookupTables.field_d == WeightedObjectCache.field_i) {
           return;
         }
         var2 = uj.field_p.field_e;

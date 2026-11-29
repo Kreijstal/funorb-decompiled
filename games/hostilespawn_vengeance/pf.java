@@ -156,7 +156,7 @@ final class pf {
     }
 
     final static void b(byte param0) {
-        de.c(-1);
+        PendingScoreLookup.resetAccountFlowState(-1);
         DraggableWidgetContainer.field_K = true;
         MatchingFieldValidator.field_o = true;
         if (param0 != -64) {

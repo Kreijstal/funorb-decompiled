@@ -197,17 +197,17 @@ final class AgeValidator extends TextFieldValidator {
           }
           if (0 == param1) {
             LabeledWidgetContainer.field_M = th.field_Fb[0];
-            dn.field_j = dn.field_j + 1;
+            WeightedObjectCache.field_j = WeightedObjectCache.field_j + 1;
           }
           if (uj.field_l == 1) {
             var5_int = 100;
             var6 = uh.field_i;
             var7 = param1;
             if (0 == var7) {
-              if (dn.field_j > 2) {
-                dn.field_j = 2;
+              if (WeightedObjectCache.field_j > 2) {
+                WeightedObjectCache.field_j = 2;
               }
-              eh.field_c.playSample(TextInputField.field_V[12 + dn.field_j], var5_int, var6);
+              eh.field_c.playSample(TextInputField.field_V[12 + WeightedObjectCache.field_j], var5_int, var6);
             } else {
               if (var7 != 1) {
                 if (var7 == 2) {
@@ -221,7 +221,7 @@ final class AgeValidator extends TextFieldValidator {
                       eh.field_c.addChildStream(rc.field_c);
                     }
                     if (var4 != 0) {
-                      f.a((byte) 119);
+                      CheckboxWidgetRenderer.queuePendingSoundSample((byte) 119);
                       eh.field_c.playSample(TextInputField.field_V[36], var5_int, var6);
                     }
                   } else {
@@ -331,7 +331,7 @@ final class AgeValidator extends TextFieldValidator {
             ib.field_c = ib.field_c + 1;
           }
           if (0 == param1 &&
-            dn.field_j < 2) {
+            WeightedObjectCache.field_j < 2) {
             stackIn_97_0 = 8;
             return stackIn_97_0;
           }

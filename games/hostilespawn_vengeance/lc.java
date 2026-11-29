@@ -114,11 +114,11 @@ final class lc {
           c.field_a.a(param3 ^ 21648, false);
           ProxyAuthenticationRequiredException.a(0, param4, param1, param2);
           qm.a(false);
-          ki.field_f = e.field_q;
+          ki.field_f = MembershipExpansionPanel.field_q;
           if (param3 != 12789) {
             return;
           }
-          DropTargetWidgetContainer.field_I = e.field_q;
+          DropTargetWidgetContainer.field_I = MembershipExpansionPanel.field_q;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

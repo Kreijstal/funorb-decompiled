@@ -86,7 +86,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           int stackIn_11_0 = 0;
           Throwable decompiledCaughtException = null;
           if (null == oa.field_l) {
-            oa.field_l = uj.field_k.requestDirectSocket(uc.field_d, 101, cb.field_c);
+            oa.field_l = uj.field_k.requestDirectSocket(uc.field_d, 101, DualLinkNodeHashTable.field_c);
           }
           if (param1 < 87) {
             return true;
@@ -427,7 +427,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
               ((java.awt.Canvas) (var4)).setCursor((java.awt.Cursor) null);
               return;
             }
-            if (!cc.a((byte) -102)) {
+            if (!StartupStatusAndCursorSupport.supportsCustomCursor((byte) -102)) {
               return;
             }
             if (param0 <= 83) {

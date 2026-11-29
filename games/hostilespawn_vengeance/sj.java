@@ -73,23 +73,23 @@ final class sj {
               }
             }
             if (TextLayout.field_e == 2) {
-              be.field_g = new BufferedSocket((java.net.Socket) (PasswordValidator.field_o.result), AccountServiceResult.field_k);
+              MenuSelectionInput.field_g = new BufferedSocket((java.net.Socket) (PasswordValidator.field_o.result), AccountServiceResult.field_k);
               var2 = new PacketBuffer(13);
               hm.a(ProxyAuthenticationRequiredException.field_c, TextHotspotBounds.field_s, var2, ByteStorage.field_a, 4122);
               var2.writeByte(87, 15);
               var2.writeInt(ik.field_a, 25251);
-              be.field_g.queueWrite(13, var2.field_n, (byte) -70, 0);
+              MenuSelectionInput.field_g.queueWrite(13, var2.field_n, (byte) -70, 0);
               TextLayout.field_e = TextLayout.field_e + 1;
-              cb.field_e = hn.correctedCurrentTimeMillis((byte) 80) + 30000L;
+              DualLinkNodeHashTable.field_e = hn.correctedCurrentTimeMillis((byte) 80) + 30000L;
             }
             if (3 == TextLayout.field_e) {
-              if (be.field_g.availableBytes((byte) 53) <= 0) {
-                if (hn.correctedCurrentTimeMillis((byte) 80) > cb.field_e) {
+              if (MenuSelectionInput.field_g.availableBytes((byte) 53) <= 0) {
+                if (hn.correctedCurrentTimeMillis((byte) 80) > DualLinkNodeHashTable.field_e) {
                   stackIn_32_0 = th.a((byte) 127, -2);
                   return stackIn_32_0;
                 }
               } else {
-                var1_int = be.field_g.readSingleByte((byte) 97);
+                var1_int = MenuSelectionInput.field_g.readSingleByte((byte) 97);
                 if (var1_int != 0) {
                   stackIn_27_0 = th.a((byte) 122, var1_int);
                   return stackIn_27_0;
@@ -100,10 +100,10 @@ final class sj {
             if (TextLayout.field_e != 4) {
               return -1;
             }
-            EditableTextField.field_N.attachSocket(CrossfadingMidiPcmStream.field_q, (byte) 75, be.field_g);
+            EditableTextField.field_N.attachSocket(CrossfadingMidiPcmStream.field_q, (byte) 75, MenuSelectionInput.field_g);
             TextLayout.field_e = 0;
             PasswordValidator.field_o = null;
-            be.field_g = null;
+            MenuSelectionInput.field_g = null;
             stackIn_36_0 = 0;
             return stackIn_36_0;
           } catch (java.io.IOException decompiledCaughtParameter0) {

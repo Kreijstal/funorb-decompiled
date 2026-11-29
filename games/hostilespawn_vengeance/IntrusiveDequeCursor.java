@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fl {
+final class IntrusiveDequeCursor {
     static String field_b;
     private IntrusiveDeque field_c;
     private IntrusiveNode field_a;
     static String field_d;
 
-    final IntrusiveNode a(IntrusiveNode param0, boolean param1) {
+    final IntrusiveNode beginForwardAt(IntrusiveNode param0, boolean param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         IntrusiveNode stackIn_2_0 = null;
@@ -57,7 +57,7 @@ final class fl {
         field_d = null;
     }
 
-    final static int d(int param0) {
+    final static int getPlayerRankIndex(int param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -72,7 +72,7 @@ final class fl {
             return stackIn_4_0;
           }
           if (param0 >= -60) {
-            fl.clearStaticReferences((byte) 15);
+            IntrusiveDequeCursor.clearStaticReferences((byte) 15);
           }
           var1_int = 1;
           while (true) {
@@ -95,7 +95,7 @@ final class fl {
         }
     }
 
-    final IntrusiveNode a(boolean param0) {
+    final IntrusiveNode nextBackward(boolean param0) {
         IntrusiveNode var2 = this.field_a;
         if (this.field_c.sentinel == var2) {
           this.field_a = null;
@@ -110,7 +110,7 @@ final class fl {
         return var2;
     }
 
-    final IntrusiveNode a(int param0) {
+    final IntrusiveNode beginBackward(int param0) {
         if (param0 != 0) {
           return (IntrusiveNode) null;
         }
@@ -123,7 +123,7 @@ final class fl {
         return var2;
     }
 
-    final IntrusiveNode a(int param0, IntrusiveNode param1) {
+    final IntrusiveNode beginBackwardAt(int param0, IntrusiveNode param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_7_0 = null;
@@ -163,7 +163,7 @@ final class fl {
         }
     }
 
-    final IntrusiveNode c(int param0) {
+    final IntrusiveNode nextForward(int param0) {
         IntrusiveNode var2 = this.field_a;
         if (var2 == this.field_c.sentinel) {
           this.field_a = null;
@@ -178,7 +178,7 @@ final class fl {
         return var2;
     }
 
-    fl(IntrusiveDeque param0) {
+    IntrusiveDequeCursor(IntrusiveDeque param0) {
         try {
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {
@@ -186,7 +186,7 @@ final class fl {
         }
     }
 
-    final IntrusiveNode b(int param0) {
+    final IntrusiveNode beginForward(int param0) {
         IntrusiveNode var2 = this.field_c.sentinel.field_g;
         if (this.field_c.sentinel == var2) {
           this.field_a = null;

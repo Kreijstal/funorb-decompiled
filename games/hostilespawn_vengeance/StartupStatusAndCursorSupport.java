@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cc {
-    final static boolean a(byte param0) {
+final class StartupStatusAndCursorSupport {
+    final static boolean supportsCustomCursor(byte param0) {
         if (param0 >= -91) {
-          cc.a((byte) 35);
+          StartupStatusAndCursorSupport.supportsCustomCursor((byte) 35);
           return VolumeRampingMidiPcmStream.field_eb != null ? true : false;
         }
         return VolumeRampingMidiPcmStream.field_eb != null ? true : false;
     }
 
-    final static String a(int param0) {
+    final static String getStartupStatusMessage(int param0) {
         if (param0 <= 29) {
           return (String) null;
         }

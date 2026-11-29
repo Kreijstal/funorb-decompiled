@@ -15,7 +15,7 @@ final class th extends le {
         int var2;
         int var3;
         var3 = HostileSpawn.field_I ? 1 : 0;
-        be.field_g = null;
+        MenuSelectionInput.field_g = null;
         TextLayout.field_e = 0;
         PasswordValidator.field_o = null;
         var2 = RichTextLayout.field_p;

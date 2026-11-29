@@ -56,7 +56,7 @@ final class km extends sd {
         }
     }
 
-    final static void a(de param0, int param1, int param2) {
+    final static void a(PendingScoreLookup param0, int param1, int param2) {
         CipherPacketBuffer var3 = null;
         String var4 = null;
         RuntimeException stackIn_5_0 = null;

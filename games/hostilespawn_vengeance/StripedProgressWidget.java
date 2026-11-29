@@ -97,7 +97,7 @@ final class StripedProgressWidget extends UiWidget {
           SoftwareRasterizer.drawHorizontalLine(var7 + this.field_y, var6, this.field_y, var12Lifetime1);
           SoftwareRasterizer.drawHorizontalLine(var7 - this.field_y, var6, this.field_y, var12Lifetime1);
         }
-        eh.b(false);
+        eh.popRasterState(false);
         return var14;
     }
 
@@ -146,13 +146,13 @@ final class StripedProgressWidget extends UiWidget {
           if (param3 >= -117) {
             return;
           }
-          eh.b(false);
+          eh.popRasterState(false);
           if (this.field_D.field_z + param2 >= SoftwareRasterizer.field_b) {
             sb.a(this.field_I, -110);
             param1.draw(-this.field_z, 0);
             param1.draw(-this.field_z + this.field_y * 2, 0);
             this.field_F.drawMultiply(0, 0);
-            eh.b(false);
+            eh.popRasterState(false);
             this.field_I.draw(param2, param0);
           }
           if (SoftwareRasterizer.field_l >= -this.field_D.field_z + var5_int) {
@@ -162,7 +162,7 @@ final class StripedProgressWidget extends UiWidget {
             param1.draw(-var7, 0);
             param1.draw(this.field_y * 2 - var7, 0);
             this.field_D.drawMultiply(0, 0);
-            eh.b(false);
+            eh.popRasterState(false);
             this.field_I.draw(-this.field_D.field_z + var5_int, param0);
             return;
           }
@@ -199,7 +199,7 @@ final class StripedProgressWidget extends UiWidget {
         if (this.field_G < 65536) {
           TextInputField.pushAndIntersectClip(this.field_s + var5, var6, this.field_x + var6, var5 + (this.field_G * this.field_s >> 16), true);
           this.drawStripeTexture(var6, this.field_C[1], var5, -122);
-          eh.b(false);
+          eh.popRasterState(false);
         }
     }
 
@@ -251,7 +251,7 @@ final class StripedProgressWidget extends UiWidget {
             SoftwareRasterizer.setPixel(var5, var4, var8 << 8 | var8 | var8 << 16);
           }
         }
-        eh.b(false);
+        eh.popRasterState(false);
         return var3;
     }
 

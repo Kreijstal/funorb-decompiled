@@ -9,7 +9,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
     private DualLinkNode lastReturned;
     private DualLinkNode nextNode;
     static String field_a;
-    static cb field_g;
+    static DualLinkNodeHashTable field_g;
     static boolean field_c;
     static String field_e;
     static RgbSprite field_f;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bh {
+final class DualLinkNodeDeque {
     static String[] field_g;
     static RgbSprite[] field_a;
     static int field_d;
@@ -13,7 +13,7 @@ final class bh {
     static int[] field_j;
     static int field_b;
 
-    final DualLinkNode a(byte param0) {
+    final DualLinkNode removeFirst(byte param0) {
         DualLinkNode var2 = this.field_f.field_j;
         if (this.field_f == var2) {
           return null;
@@ -22,11 +22,11 @@ final class bh {
         if (param0 == 27) {
           return var2;
         }
-        this.b((byte) 117);
+        this.nextForward((byte) 117);
         return var2;
     }
 
-    final DualLinkNode b(byte param0) {
+    final DualLinkNode nextForward(byte param0) {
         DualLinkNode var2 = null;
         DualLinkNode var2Lifetime1;
         if (param0 >= -6) {
@@ -48,7 +48,7 @@ final class bh {
         return var2Lifetime1;
     }
 
-    final static void a(byte param0, int[] param1, byte param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10) {
+    final static void drawTaperedGradientStroke(byte param0, int[] param1, byte param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10) {
         int var15 = 0;
         int var20 = 0;
         RuntimeException stackIn_36_0 = null;
@@ -83,7 +83,7 @@ final class bh {
           var12 = -qg.field_n + qh.field_e;
           var13 = var11_int * var11_int + var12 * var12 >> 2;
           if (param10 != 9233) {
-            bh.clearStaticReferences(83);
+            DualLinkNodeDeque.clearStaticReferences(83);
           }
           if (var13 == 0) {
             return;
@@ -265,7 +265,7 @@ final class bh {
         }
     }
 
-    final int c(byte param0) {
+    final int size(byte param0) {
         DualLinkNode var3 = null;
         int var4 = HostileSpawn.field_I ? 1 : 0;
         int var2 = 0;
@@ -287,7 +287,7 @@ final class bh {
         return var2;
     }
 
-    final DualLinkNode d(byte param0) {
+    final DualLinkNode beginForward(byte param0) {
         DualLinkNode var2 = this.field_f.field_j;
         if (var2 == this.field_f) {
           this.field_i = null;
@@ -300,13 +300,13 @@ final class bh {
         return (DualLinkNode) null;
     }
 
-    public bh() {
+    public DualLinkNodeDeque() {
         this.field_f = new DualLinkNode();
         this.field_f.field_i = this.field_f;
         this.field_f.field_j = this.field_f;
     }
 
-    final void a(DualLinkNode param0, int param1) {
+    final void addLast(DualLinkNode param0, int param1) {
         try {
           int var3_int = -17 / ((param1 + 79) / 43);
           if (null != param0.field_i) {

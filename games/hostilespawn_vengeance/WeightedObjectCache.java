@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dn {
+final class WeightedObjectCache {
     static RgbSprite[] field_i;
     static RgbSprite field_h;
     static int field_b;
@@ -13,7 +13,7 @@ final class dn {
     static String field_g;
     private DualLinkDeque field_d;
 
-    private final void a(int param0, int param1, Object param2, long param3) {
+    private final void putWeighted(int param0, int param1, Object param2, long param3) {
         lj var9 = null;
         hb var6 = null;
         int var7 = HostileSpawn.field_I ? 1 : 0;
@@ -21,15 +21,15 @@ final class dn {
           if (param1 > this.field_c) {
             throw new IllegalStateException();
           }
-          this.a((byte) 122, param3);
+          this.removeByKey((byte) 122, param3);
           if (param0 >= -3) {
             CharSequence var8 = (CharSequence) null;
-            dn.a((CharSequence) null, 56, -67);
+            WeightedObjectCache.parseSignedIntInRadix((CharSequence) null, 56, -67);
           }
           this.field_f = this.field_f - param1;
           while (this.field_f < 0) {
             var9 = (lj) (this.field_d.a(true));
-            this.a(var9, (byte) -111);
+            this.removeEntry(var9, (byte) -111);
           }
           var6 = new hb(param2, param1);
           this.field_e.put((byte) 91, param3, var6);
@@ -40,7 +40,7 @@ final class dn {
         }
     }
 
-    final static void a(int param0, int[] param1, int[] param2, int param3, int param4, int param5) {
+    final static void drawExpandingPaletteRings(int param0, int[] param1, int[] param2, int param3, int param4, int param5) {
         try {
           if (10 > param0) {
             SoftwareRasterizer.addRadialGlow(param3 << 4, param5 << 4, 5 + param0 * 8 << 4, (-1 + param2.length) * (-param0 + 10) / 10, param2);
@@ -60,7 +60,7 @@ final class dn {
         field_i = null;
     }
 
-    private final void a(lj param0, byte param1) {
+    private final void removeEntry(lj param0, byte param1) {
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -73,7 +73,7 @@ final class dn {
             this.field_f = this.field_f + param0.field_s;
           }
           if (param1 > -100) {
-            dn.a(53, 84, 84, 69, 81);
+            WeightedObjectCache.drawShadedHudIcon(53, 84, 84, 69, 81);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -90,15 +90,15 @@ final class dn {
         }
     }
 
-    private final void a(byte param0, long param1) {
+    private final void removeByKey(byte param0, long param1) {
         if (param0 < 110) {
           return;
         }
         lj var4 = (lj) (this.field_e.get(param1, -1));
-        this.a(var4, (byte) -107);
+        this.removeEntry(var4, (byte) -107);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawShadedHudIcon(int param0, int param1, int param2, int param3, int param4) {
         int var7 = 0;
         int var8 = 0;
         int var6 = 0;
@@ -111,7 +111,7 @@ final class dn {
         try {
           var11 = di.field_b[param2];
           if (param1 >= -104) {
-            dn.a(-84, -125, 40, 39, 44);
+            WeightedObjectCache.drawShadedHudIcon(-84, -125, 40, 39, 44);
           }
           if (16772608 != param4) {
             var6 = 0;
@@ -136,7 +136,7 @@ final class dn {
         }
     }
 
-    final static int a(CharSequence param0, int param1, int param2) {
+    final static int parseSignedIntInRadix(CharSequence param0, int param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_1_0 = 0;
@@ -162,7 +162,7 @@ final class dn {
         }
     }
 
-    final Object a(int param0, long param1) {
+    final Object get(int param0, long param1) {
         hb var6 = null;
         lj var8 = (lj) (this.field_e.get(param1, -1));
         if (var8 == null) {
@@ -171,7 +171,7 @@ final class dn {
         Object var5 = var8.c((byte) 103);
         if (param0 != 0) {
           CharSequence var7 = (CharSequence) null;
-          dn.a((CharSequence) null, -112, 19);
+          WeightedObjectCache.parseSignedIntInRadix((CharSequence) null, -112, 19);
         }
         if (var5 == null) {
           var8.unlink(param0 ^ 117);
@@ -193,18 +193,18 @@ final class dn {
         return var5;
     }
 
-    final void a(long param0, int param1, Object param2) {
+    final void put(long param0, int param1, Object param2) {
         if (param1 > -49) {
           return;
         }
         try {
-          this.a(-101, 1, param2, param0);
+          this.putWeighted(-101, 1, param2, param0);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "dn.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
-    private dn() throws Throwable {
+    private WeightedObjectCache() throws Throwable {
         throw new Error();
     }
 

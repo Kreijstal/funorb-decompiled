@@ -44,7 +44,7 @@ final class ib {
           if (StandardContentDialog.p(3)) {
             return;
           }
-          var4_int = 20 * (11 * param1 + param2) + fl.d(-78);
+          var4_int = 20 * (11 * param1 + param2) + IntrusiveDequeCursor.getPlayerRankIndex(-78);
           tf.field_a = var4_int;
           stackIn_14_0 = (param0 == 0) ? 3 : 1;
           var5 = stackIn_14_0;
@@ -127,7 +127,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("retry_mission", (byte) -125);
                 if (var2 != null) {
-                  f.field_c = PcmResampler.a(126, var2);
+                  CheckboxWidgetRenderer.field_c = PcmResampler.a(126, var2);
                 }
                 var2 = AccountRegistrationPanel.b("health_percent", (byte) -121);
                 if (var2 != null) {
@@ -203,7 +203,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("misdat13", (byte) -123);
                 if (null != var2) {
-                  dn.field_g = PcmResampler.a(127, var2);
+                  WeightedObjectCache.field_g = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("misdat12", (byte) -124);
                 if (var2 != null) {
@@ -239,7 +239,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("misdat4", (byte) -119);
                 if (var2 != null) {
-                  cb.field_h = PcmResampler.a(125, var2);
+                  DualLinkNodeHashTable.field_h = PcmResampler.a(125, var2);
                 }
                 var2 = AccountRegistrationPanel.b("misdat3", (byte) -124);
                 if (var2 != null) {
@@ -474,171 +474,171 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,0", (byte) -121);
                 if (null != var2) {
-                  bh.field_g[0] = PcmResampler.a(124, var2);
+                  DualLinkNodeDeque.field_g[0] = PcmResampler.a(124, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,1", (byte) -128);
                 if (null != var2) {
-                  bh.field_g[1] = PcmResampler.a(127, var2);
+                  DualLinkNodeDeque.field_g[1] = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,2", (byte) -127);
                 if (null != var2) {
-                  bh.field_g[2] = PcmResampler.a(127, var2);
+                  DualLinkNodeDeque.field_g[2] = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,3", (byte) -126);
                 if (var2 != null) {
-                  bh.field_g[3] = PcmResampler.a(124, var2);
+                  DualLinkNodeDeque.field_g[3] = PcmResampler.a(124, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,4", (byte) -126);
                 if (null != var2) {
-                  bh.field_g[4] = PcmResampler.a(123, var2);
+                  DualLinkNodeDeque.field_g[4] = PcmResampler.a(123, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,5", (byte) -121);
                 if (null != var2) {
-                  bh.field_g[5] = PcmResampler.a(124, var2);
+                  DualLinkNodeDeque.field_g[5] = PcmResampler.a(124, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,6", (byte) -128);
                 if (null != var2) {
-                  bh.field_g[6] = PcmResampler.a(125, var2);
+                  DualLinkNodeDeque.field_g[6] = PcmResampler.a(125, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,7", (byte) -121);
                 if (null != var2) {
-                  bh.field_g[7] = PcmResampler.a(126, var2);
+                  DualLinkNodeDeque.field_g[7] = PcmResampler.a(126, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,8", (byte) -121);
                 if (var2 != null) {
-                  bh.field_g[8] = PcmResampler.a(127, var2);
+                  DualLinkNodeDeque.field_g[8] = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,9", (byte) -123);
                 if (null != var2) {
-                  bh.field_g[9] = PcmResampler.a(127, var2);
+                  DualLinkNodeDeque.field_g[9] = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,10", (byte) -120);
                 if (null != var2) {
-                  bh.field_g[10] = PcmResampler.a(122, var2);
+                  DualLinkNodeDeque.field_g[10] = PcmResampler.a(122, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,11", (byte) -120);
                 if (null != var2) {
-                  bh.field_g[11] = PcmResampler.a(124, var2);
+                  DualLinkNodeDeque.field_g[11] = PcmResampler.a(124, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,12", (byte) -125);
                 if (null != var2) {
-                  bh.field_g[12] = PcmResampler.a(125, var2);
+                  DualLinkNodeDeque.field_g[12] = PcmResampler.a(125, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,13", (byte) -122);
                 if (var2 != null) {
-                  bh.field_g[13] = PcmResampler.a(124, var2);
+                  DualLinkNodeDeque.field_g[13] = PcmResampler.a(124, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,14", (byte) -125);
                 if (var2 != null) {
-                  bh.field_g[14] = PcmResampler.a(125, var2);
+                  DualLinkNodeDeque.field_g[14] = PcmResampler.a(125, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,15", (byte) -120);
                 if (var2 != null) {
-                  bh.field_g[15] = PcmResampler.a(125, var2);
+                  DualLinkNodeDeque.field_g[15] = PcmResampler.a(125, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,16", (byte) -122);
                 if (var2 != null) {
-                  bh.field_g[16] = PcmResampler.a(126, var2);
+                  DualLinkNodeDeque.field_g[16] = PcmResampler.a(126, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,17", (byte) -122);
                 if (var2 != null) {
-                  bh.field_g[17] = PcmResampler.a(125, var2);
+                  DualLinkNodeDeque.field_g[17] = PcmResampler.a(125, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,18", (byte) -126);
                 if (null != var2) {
-                  bh.field_g[18] = PcmResampler.a(122, var2);
+                  DualLinkNodeDeque.field_g[18] = PcmResampler.a(122, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,19", (byte) -124);
                 if (null != var2) {
-                  bh.field_g[19] = PcmResampler.a(127, var2);
+                  DualLinkNodeDeque.field_g[19] = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,20", (byte) -122);
                 if (null != var2) {
-                  bh.field_g[20] = PcmResampler.a(122, var2);
+                  DualLinkNodeDeque.field_g[20] = PcmResampler.a(122, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,21", (byte) -123);
                 if (var2 != null) {
-                  bh.field_g[21] = PcmResampler.a(125, var2);
+                  DualLinkNodeDeque.field_g[21] = PcmResampler.a(125, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,22", (byte) -126);
                 if (null != var2) {
-                  bh.field_g[22] = PcmResampler.a(124, var2);
+                  DualLinkNodeDeque.field_g[22] = PcmResampler.a(124, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,23", (byte) -121);
                 if (null != var2) {
-                  bh.field_g[23] = PcmResampler.a(125, var2);
+                  DualLinkNodeDeque.field_g[23] = PcmResampler.a(125, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,24", (byte) -121);
                 if (var2 != null) {
-                  bh.field_g[24] = PcmResampler.a(127, var2);
+                  DualLinkNodeDeque.field_g[24] = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,25", (byte) -125);
                 if (var2 != null) {
-                  bh.field_g[25] = PcmResampler.a(122, var2);
+                  DualLinkNodeDeque.field_g[25] = PcmResampler.a(122, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,26", (byte) -125);
                 if (null != var2) {
-                  bh.field_g[26] = PcmResampler.a(126, var2);
+                  DualLinkNodeDeque.field_g[26] = PcmResampler.a(126, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,27", (byte) -121);
                 if (var2 != null) {
-                  bh.field_g[27] = PcmResampler.a(127, var2);
+                  DualLinkNodeDeque.field_g[27] = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,28", (byte) -124);
                 if (var2 != null) {
-                  bh.field_g[28] = PcmResampler.a(125, var2);
+                  DualLinkNodeDeque.field_g[28] = PcmResampler.a(125, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,29", (byte) -120);
                 if (null != var2) {
-                  bh.field_g[29] = PcmResampler.a(124, var2);
+                  DualLinkNodeDeque.field_g[29] = PcmResampler.a(124, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,30", (byte) -125);
                 if (null != var2) {
-                  bh.field_g[30] = PcmResampler.a(123, var2);
+                  DualLinkNodeDeque.field_g[30] = PcmResampler.a(123, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,31", (byte) -121);
                 if (var2 != null) {
-                  bh.field_g[31] = PcmResampler.a(123, var2);
+                  DualLinkNodeDeque.field_g[31] = PcmResampler.a(123, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,32", (byte) -122);
                 if (null != var2) {
-                  bh.field_g[32] = PcmResampler.a(127, var2);
+                  DualLinkNodeDeque.field_g[32] = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,33", (byte) -126);
                 if (var2 != null) {
-                  bh.field_g[33] = PcmResampler.a(122, var2);
+                  DualLinkNodeDeque.field_g[33] = PcmResampler.a(122, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,34", (byte) -119);
                 if (var2 != null) {
-                  bh.field_g[34] = PcmResampler.a(123, var2);
+                  DualLinkNodeDeque.field_g[34] = PcmResampler.a(123, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,35", (byte) -128);
                 if (var2 != null) {
-                  bh.field_g[35] = PcmResampler.a(122, var2);
+                  DualLinkNodeDeque.field_g[35] = PcmResampler.a(122, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,36", (byte) -126);
                 if (null != var2) {
-                  bh.field_g[36] = PcmResampler.a(127, var2);
+                  DualLinkNodeDeque.field_g[36] = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,37", (byte) -123);
                 if (var2 != null) {
-                  bh.field_g[37] = PcmResampler.a(124, var2);
+                  DualLinkNodeDeque.field_g[37] = PcmResampler.a(124, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,38", (byte) -126);
                 if (var2 != null) {
-                  bh.field_g[38] = PcmResampler.a(126, var2);
+                  DualLinkNodeDeque.field_g[38] = PcmResampler.a(126, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,39", (byte) -128);
                 if (var2 != null) {
-                  bh.field_g[39] = PcmResampler.a(122, var2);
+                  DualLinkNodeDeque.field_g[39] = PcmResampler.a(122, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,40", (byte) -123);
                 if (var2 != null) {
-                  bh.field_g[40] = PcmResampler.a(122, var2);
+                  DualLinkNodeDeque.field_g[40] = PcmResampler.a(122, var2);
                 }
                 var2 = AccountRegistrationPanel.b("achievement_criteria,41", (byte) -128);
                 if (null != var2) {
-                  bh.field_g[41] = PcmResampler.a(125, var2);
+                  DualLinkNodeDeque.field_g[41] = PcmResampler.a(125, var2);
                 }
                 var2 = AccountRegistrationPanel.b("ratings,0", (byte) -125);
                 if (var2 != null) {
@@ -1268,7 +1268,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("V6_carefulreactors", (byte) -119);
                 if (null != var2) {
-                  e.field_k = PcmResampler.a(127, var2);
+                  MembershipExpansionPanel.field_k = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("oV6_reachlift", (byte) -125);
                 if (var2 != null) {
@@ -1304,7 +1304,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("oV8_reachshuttle", (byte) -128);
                 if (var2 != null) {
-                  e.field_m = PcmResampler.a(127, var2);
+                  MembershipExpansionPanel.field_m = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("V9_dark", (byte) -121);
                 if (var2 != null) {
@@ -1512,7 +1512,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("keycode_a", (byte) -119);
                 if (var2 != null) {
-                  be.field_i = 255 & var2[0];
+                  MenuSelectionInput.field_i = 255 & var2[0];
                 }
                 var2 = AccountRegistrationPanel.b("keycode_s", (byte) -121);
                 if (null != var2) {
@@ -1524,91 +1524,91 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("mission_briefing,0,0", (byte) -128);
                 if (null != var2) {
-                  f.field_a[0][0] = PcmResampler.a(124, var2);
+                  CheckboxWidgetRenderer.field_a[0][0] = PcmResampler.a(124, var2);
                 }
                 var2 = AccountRegistrationPanel.b("mission_briefing,0,1", (byte) -122);
                 if (var2 != null) {
-                  f.field_a[0][1] = PcmResampler.a(126, var2);
+                  CheckboxWidgetRenderer.field_a[0][1] = PcmResampler.a(126, var2);
                 }
                 var2 = AccountRegistrationPanel.b("mission_briefing,0,2", (byte) -126);
                 if (var2 != null) {
-                  f.field_a[0][2] = PcmResampler.a(123, var2);
+                  CheckboxWidgetRenderer.field_a[0][2] = PcmResampler.a(123, var2);
                 }
                 var2 = AccountRegistrationPanel.b("mission_briefing,0,3", (byte) -123);
                 if (var2 != null) {
-                  f.field_a[0][3] = PcmResampler.a(127, var2);
+                  CheckboxWidgetRenderer.field_a[0][3] = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("mission_briefing,0,4", (byte) -121);
                 if (null != var2) {
-                  f.field_a[0][4] = PcmResampler.a(122, var2);
+                  CheckboxWidgetRenderer.field_a[0][4] = PcmResampler.a(122, var2);
                 }
                 var2 = AccountRegistrationPanel.b("mission_briefing,0,5", (byte) -119);
                 if (null != var2) {
-                  f.field_a[0][5] = PcmResampler.a(127, var2);
+                  CheckboxWidgetRenderer.field_a[0][5] = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("mission_briefing,0,6", (byte) -124);
                 if (var2 != null) {
-                  f.field_a[0][6] = PcmResampler.a(126, var2);
+                  CheckboxWidgetRenderer.field_a[0][6] = PcmResampler.a(126, var2);
                 }
                 var2 = AccountRegistrationPanel.b("mission_briefing,0,7", (byte) -126);
                 if (null != var2) {
-                  f.field_a[0][7] = PcmResampler.a(127, var2);
+                  CheckboxWidgetRenderer.field_a[0][7] = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("mission_briefing,0,8", (byte) -127);
                 if (null != var2) {
-                  f.field_a[0][8] = PcmResampler.a(127, var2);
+                  CheckboxWidgetRenderer.field_a[0][8] = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("mission_briefing,0,9", (byte) -123);
                 if (var2 != null) {
-                  f.field_a[0][9] = PcmResampler.a(122, var2);
+                  CheckboxWidgetRenderer.field_a[0][9] = PcmResampler.a(122, var2);
                 }
                 var2 = AccountRegistrationPanel.b("mission_briefing,0,10", (byte) -125);
                 if (null != var2) {
-                  f.field_a[0][10] = PcmResampler.a(127, var2);
+                  CheckboxWidgetRenderer.field_a[0][10] = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("mission_briefing,1,0", (byte) -119);
                 if (null != var2) {
-                  f.field_a[1][0] = PcmResampler.a(123, var2);
+                  CheckboxWidgetRenderer.field_a[1][0] = PcmResampler.a(123, var2);
                 }
                 var2 = AccountRegistrationPanel.b("mission_briefing,1,1", (byte) -119);
                 if (var2 != null) {
-                  f.field_a[1][1] = PcmResampler.a(124, var2);
+                  CheckboxWidgetRenderer.field_a[1][1] = PcmResampler.a(124, var2);
                 }
                 var2 = AccountRegistrationPanel.b("mission_briefing,1,2", (byte) -119);
                 if (null != var2) {
-                  f.field_a[1][2] = PcmResampler.a(127, var2);
+                  CheckboxWidgetRenderer.field_a[1][2] = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("mission_briefing,1,3", (byte) -121);
                 if (var2 != null) {
-                  f.field_a[1][3] = PcmResampler.a(122, var2);
+                  CheckboxWidgetRenderer.field_a[1][3] = PcmResampler.a(122, var2);
                 }
                 var2 = AccountRegistrationPanel.b("mission_briefing,1,4", (byte) -124);
                 if (var2 != null) {
-                  f.field_a[1][4] = PcmResampler.a(123, var2);
+                  CheckboxWidgetRenderer.field_a[1][4] = PcmResampler.a(123, var2);
                 }
                 var2 = AccountRegistrationPanel.b("mission_briefing,1,5", (byte) -122);
                 if (null != var2) {
-                  f.field_a[1][5] = PcmResampler.a(124, var2);
+                  CheckboxWidgetRenderer.field_a[1][5] = PcmResampler.a(124, var2);
                 }
                 var2 = AccountRegistrationPanel.b("mission_briefing,1,6", (byte) -125);
                 if (null != var2) {
-                  f.field_a[1][6] = PcmResampler.a(124, var2);
+                  CheckboxWidgetRenderer.field_a[1][6] = PcmResampler.a(124, var2);
                 }
                 var2 = AccountRegistrationPanel.b("mission_briefing,1,7", (byte) -125);
                 if (var2 != null) {
-                  f.field_a[1][7] = PcmResampler.a(126, var2);
+                  CheckboxWidgetRenderer.field_a[1][7] = PcmResampler.a(126, var2);
                 }
                 var2 = AccountRegistrationPanel.b("mission_briefing,1,8", (byte) -123);
                 if (null != var2) {
-                  f.field_a[1][8] = PcmResampler.a(127, var2);
+                  CheckboxWidgetRenderer.field_a[1][8] = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("mission_briefing,1,9", (byte) -124);
                 if (null != var2) {
-                  f.field_a[1][9] = PcmResampler.a(126, var2);
+                  CheckboxWidgetRenderer.field_a[1][9] = PcmResampler.a(126, var2);
                 }
                 var2 = AccountRegistrationPanel.b("mission_briefing,1,10", (byte) -120);
                 if (null != var2) {
-                  f.field_a[1][10] = PcmResampler.a(126, var2);
+                  CheckboxWidgetRenderer.field_a[1][10] = PcmResampler.a(126, var2);
                 }
                 ll.field_e = null;
             }

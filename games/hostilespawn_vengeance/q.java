@@ -27,9 +27,9 @@ final class q {
             field_l = (String) null;
           }
           eb.field_e.serviceOutput();
-          de.field_n = de.field_n - 1;
-          if (de.field_n == 0) {
-            de.field_n = 200;
+          PendingScoreLookup.field_n = PendingScoreLookup.field_n - 1;
+          if (PendingScoreLookup.field_n == 0) {
+            PendingScoreLookup.field_n = 200;
             var1 = (qb) (AlphaWidgetContainer.field_H.beginForward(param0 ^ -14500));
             while (var1 != null) {
               if (!var1.field_j.isLinked(3000)) {

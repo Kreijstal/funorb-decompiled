@@ -9,7 +9,7 @@ final class ProxySocketFactory extends SocketFactory {
     static int field_m;
     static long[] field_e;
     static String field_i;
-    static de[] field_h;
+    static PendingScoreLookup[] field_h;
     static RgbSprite field_f;
     static RgbSprite field_d;
     private java.net.ProxySelector field_k;
@@ -259,14 +259,14 @@ final class ProxySocketFactory extends SocketFactory {
           var21Lifetime1 = -param1[0] + param0[0];
           var22Lifetime1 = param0[1] - param1[1];
           if (param2 != -12705) {
-            field_h = (de[]) null;
+            field_h = (PendingScoreLookup[]) null;
           }
           var23Lifetime1 = param0[2] - param1[2];
           var9 = param1[3] * var21Lifetime1 - (-(var22Lifetime1 * param1[4]) - param1[5] * var23Lifetime1) >> -SocketArchiveNetworkClient.field_w + 16;
           var10 = var22Lifetime1 * param1[7] + (param1[6] * var21Lifetime1 + param1[8] * var23Lifetime1) >> 16 - SocketArchiveNetworkClient.field_w;
           var11 = param1[11] * var23Lifetime1 + param1[9] * var21Lifetime1 + param1[10] * var22Lifetime1 >> 16;
-          var21Lifetime2 = ge.field_c;
-          var22Lifetime2 = ge.field_b;
+          var21Lifetime2 = RasterProjectionViewport.field_c;
+          var22Lifetime2 = RasterProjectionViewport.field_b;
           var23Lifetime2 = 0;
           scanLoop1: while (true) {
             if (var23Lifetime2 < param4.field_c) {
@@ -676,7 +676,7 @@ final class ProxySocketFactory extends SocketFactory {
 
     static {
         field_m = 0;
-        field_h = new de[2];
+        field_h = new PendingScoreLookup[2];
         field_i = "points";
         field_e = new long[32];
         field_j = 0;

@@ -55,7 +55,7 @@ final class jd extends IntrusiveNode {
         try {
           var5 = (m) (wk.field_g.beginForward(-107));
           while (var5 != null) {
-            fj.a(param0, var5, true);
+            VerticalScrollbar.a(param0, var5, true);
             var5 = (m) (wk.field_g.nextForward(12684));
           }
           if (param1 != 65535) {

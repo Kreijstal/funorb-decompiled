@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class fj extends le {
+final class VerticalScrollbar extends le {
     static long field_Rb;
     private le field_Fb;
     private le field_Gb;
@@ -20,7 +20,7 @@ final class fj extends le {
     private le field_Mb;
     static int field_Ob;
 
-    fj(long param0, le param1, le param2, le param3, le param4) {
+    VerticalScrollbar(long param0, le param1, le param2, le param3, le param4) {
         super(param0, (le) null);
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
@@ -108,7 +108,7 @@ final class fj extends le {
         field_Kb = null;
     }
 
-    final boolean h(int param0) {
+    final boolean isThumbHeld(int param0) {
         if (param0 == -24467) {
           return this.field_Mb.field_W != 0 ? true : false;
         }
@@ -116,7 +116,7 @@ final class fj extends le {
         return this.field_Mb.field_W != 0 ? true : false;
     }
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void layoutScrollbarControls(int param0, int param1, int param2, int param3) {
         int var5 = 0;
         int var6 = 0;
         int var9 = 0;
@@ -240,7 +240,7 @@ final class fj extends le {
         var19Lifetime1.field_qb = this.field_qb;
     }
 
-    final boolean f(int param0) {
+    final boolean pollLineUp(int param0) {
         if (param0 != 2) {
           this.field_Mb = (le) null;
           if (0 != this.field_Fb.field_Q) {
@@ -276,20 +276,20 @@ final class fj extends le {
         return false;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final void setScrollbarBounds(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         this.field_qb = param1;
         this.field_zb = param4;
         if (param3 == 20) {
           this.field_sb = param5;
           this.field_tb = param0;
-          this.a(param7, 0, param6, param2);
+          this.layoutScrollbarControls(param7, 0, param6, param2);
           return;
         }
         String var10 = (String) null;
-        fj.a((String) null, 31, false, (String) null, -42, (byte) 83, (String) null);
+        VerticalScrollbar.a((String) null, 31, false, (String) null, -42, (byte) 83, (String) null);
         this.field_sb = param5;
         this.field_tb = param0;
-        this.a(param7, 0, param6, param2);
+        this.layoutScrollbarControls(param7, 0, param6, param2);
     }
 
     final static int a(String param0, int param1, boolean param2, String param3, int param4, byte param5, String param6) {
@@ -345,7 +345,7 @@ final class fj extends le {
         try {
           if (!param2) {
             String var5 = (String) null;
-            fj.a((String) null, 7, true, (String) null, 102, (byte) 5, (String) null);
+            VerticalScrollbar.a((String) null, 7, true, (String) null, 102, (byte) 5, (String) null);
           }
           var6 = s.field_b;
           CipherPacketBuffer var3 = var6;
@@ -368,7 +368,7 @@ final class fj extends le {
         }
     }
 
-    private final int a(int param0, boolean param1, int param2, int param3) {
+    private final int calculateThumbScrollOffset(int param0, boolean param1, int param2, int param3) {
         int var5;
         int var6;
         int var7;
@@ -383,7 +383,7 @@ final class fj extends le {
             var5 = (var8 * var7 + var6 / 2) / var6;
           }
         } else {
-          this.a(-95, -63, 115, -27);
+          this.layoutScrollbarControls(-95, -63, 115, -27);
           if (var6 > 0) {
             var7 = this.field_Mb.field_zb;
             var8 = -param3 + param0;
@@ -410,13 +410,13 @@ final class fj extends le {
         return var5Lifetime1;
     }
 
-    final boolean j(int param0) {
+    final boolean pollLineDown(int param0) {
         if (this.field_Gb.field_Q != 0) {
           this.field_Hb = 20;
           return true;
         }
         if (param0 != 0) {
-          this.g(-49);
+          this.pollPageUp(-49);
         }
         if (this.field_Gb.field_W == 0) {
           return false;
@@ -431,7 +431,7 @@ final class fj extends le {
         return true;
     }
 
-    final boolean g(int param0) {
+    final boolean pollPageUp(int param0) {
         if (this.field_Nb.field_Q != 0) {
           this.field_Hb = 20;
           return true;
@@ -452,7 +452,7 @@ final class fj extends le {
         return false;
     }
 
-    final static void a(byte[] param0, int param1, int param2, File param3) throws IOException {
+    final static void writeBytesToFile(byte[] param0, int param1, int param2, File param3) throws IOException {
         FileOutputStream var4 = null;
         try {
           if (param1 != 15445) {
@@ -466,7 +466,7 @@ final class fj extends le {
         }
     }
 
-    final boolean c(boolean param0) {
+    final boolean pollPageDown(boolean param0) {
         if (this.field_Ib.field_Q != 0) {
           this.field_Hb = 20;
           return true;
@@ -490,12 +490,12 @@ final class fj extends le {
         return false;
     }
 
-    final int a(int param0, byte param1, int param2) {
+    final int getThumbScrollOffset(int param0, byte param1, int param2) {
         if (param1 == 126) {
-          return this.a(param0, false, -110, param2);
+          return this.calculateThumbScrollOffset(param0, false, -110, param2);
         }
         field_Jb = -105;
-        return this.a(param0, false, -110, param2);
+        return this.calculateThumbScrollOffset(param0, false, -110, param2);
     }
 
     static {

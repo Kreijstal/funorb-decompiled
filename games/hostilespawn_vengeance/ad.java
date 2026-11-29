@@ -55,7 +55,7 @@ final class ad {
                     var3 -= 12;
                     var2 -= 12;
                   }
-                  gl.a(var2 << 4, var3 << 4, 384, 128, ni.field_c);
+                  SpriteSheetAndRadialShading.applyRadialShading(var2 << 4, var3 << 4, 384, 128, ni.field_c);
                 }
               }
             }

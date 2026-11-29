@@ -309,7 +309,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_N.field_h = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_M.field_h = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_F.field_h = (WidgetRenderer) ((Object) new sd(10000536));
-        this.field_G.field_h = (WidgetRenderer) ((Object) new f());
+        this.field_G.field_h = (WidgetRenderer) ((Object) new CheckboxWidgetRenderer());
         km dupTemp$1 = new km(10000536);
         this.field_U.field_h = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_E.field_h = (WidgetRenderer) ((Object) dupTemp$1);

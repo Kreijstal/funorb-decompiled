@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ge {
+final class RasterProjectionViewport {
     static int[] field_e;
     static int[] field_d;
     private static int[] field_i;
@@ -12,8 +12,8 @@ final class ge {
     private static int[] field_a;
     static int field_c;
 
-    final static void b() {
-        ge.a(SoftwareRasterizer.field_b, SoftwareRasterizer.field_j, SoftwareRasterizer.field_l, SoftwareRasterizer.field_a);
+    final static void useRasterClip() {
+        RasterProjectionViewport.setViewportBounds(SoftwareRasterizer.field_b, SoftwareRasterizer.field_j, SoftwareRasterizer.field_l, SoftwareRasterizer.field_a);
     }
 
     public static void clearStaticReferences() {
@@ -24,16 +24,16 @@ final class ge {
         field_a = null;
     }
 
-    private final static void a() {
+    private final static void centerProjection() {
         field_c = field_h / 2;
         field_b = field_f / 2;
     }
 
-    private final static void a(int param0, int param1, int param2, int param3) {
+    private final static void setViewportBounds(int param0, int param1, int param2, int param3) {
         int var5 = 0;
         field_h = param2 - param0;
         field_f = param3 - param1;
-        ge.a();
+        RasterProjectionViewport.centerProjection();
         if (field_e.length < field_f) {
           field_e = new int[qa.roundUpPowerOfTwo(field_f, -1)];
         }

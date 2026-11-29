@@ -55,7 +55,7 @@ final class uc {
         var20 = HostileSpawn.field_I ? 1 : 0;
         try {
           var1_int = 0 / ((62 - param0) / 57);
-          cb.field_d = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
+          DualLinkNodeHashTable.field_d = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
           var2 = ValidationStatusIcon.field_J.length;
           var22 = new int[var2];
           var21 = var22;
@@ -67,17 +67,17 @@ final class uc {
             var6 = var5_ref_pf.field_J + var5_ref_pf.field_d >> 1;
             var7 = var5_ref_pf.field_C + var5_ref_pf.field_a >> 1;
             var8 = var5_ref_pf.field_D + var5_ref_pf.field_t >> 1;
-            var9 = cb.field_d[9] >> 2;
-            var10 = cb.field_d[10] >> 2;
-            var11_int = cb.field_d[11] >> 2;
+            var9 = DualLinkNodeHashTable.field_d[9] >> 2;
+            var10 = DualLinkNodeHashTable.field_d[10] >> 2;
+            var11_int = DualLinkNodeHashTable.field_d[11] >> 2;
             var12 = var9 * vg.field_a[3] - (-(var10 * vg.field_a[4]) - vg.field_a[5] * var11_int) >> 14;
             var13 = vg.field_a[6] * var9 + vg.field_a[7] * var10 + vg.field_a[8] * var11_int >> 14;
             var14 = vg.field_a[9] * var9 + (var10 * vg.field_a[10] + var11_int * vg.field_a[11]) >> 14;
             var3[var4] = var14 * var8 + (var13 * var7 + var12 * var6) >> 16;
           }
-          var4Lifetime1 = cb.field_d[9] >> 8;
-          var5 = cb.field_d[10] >> 8;
-          var6Lifetime1 = cb.field_d[11] >> 8;
+          var4Lifetime1 = DualLinkNodeHashTable.field_d[9] >> 8;
+          var5 = DualLinkNodeHashTable.field_d[10] >> 8;
+          var6Lifetime1 = DualLinkNodeHashTable.field_d[11] >> 8;
           var7Lifetime1 = tk.field_e << 4;
           var8Lifetime1 = 0;
           var9Lifetime1 = ni.a(var7Lifetime1, 8191) >> 8;
@@ -112,7 +112,7 @@ final class uc {
             for (var19 = 0; 3 > var19; var19++) {
               vg.field_a[var19] = vg.field_a[var19] + ClientLookupTables.field_f[var16][var19];
             }
-            ProxySocketFactory.a(vg.field_a, cb.field_d, -12705, true, var18, false, false);
+            ProxySocketFactory.a(vg.field_a, DualLinkNodeHashTable.field_d, -12705, true, var18, false, false);
             di.a(var10Lifetime1, var9Lifetime1, var18, var13Lifetime1, -536936193, var8Lifetime1, var14Lifetime1, var15);
           }
           return;

@@ -152,7 +152,7 @@ final class pj extends ql {
           }
           if (r.field_a == 0 &&
             this.field_q &&
-            ClientLookupTables.field_d != dn.field_i) {
+            ClientLookupTables.field_d != WeightedObjectCache.field_i) {
             r.field_a = 1;
             this.field_q = false;
             CrossfadingMidiPcmStream.a(0, 1);
@@ -376,7 +376,7 @@ final class pj extends ql {
               this.field_h[incrementValue$0] = var5;
             }
           }
-          this.field_i = new v(e.field_k, 0, 0);
+          this.field_i = new v(MembershipExpansionPanel.field_k, 0, 0);
           this.field_k = new v(vf.field_I, 24 * this.field_j.field_e, 24 * (-4 + this.field_j.field_g), 200);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -6,10 +6,10 @@ final class cm {
     static volatile int field_b;
     static int[] field_a;
 
-    final static de a(int param0, int param1, int param2, int param3) {
-        de var4 = new de();
+    final static PendingScoreLookup queueScoreLookup(int param0, int param1, int param2, int param3) {
+        PendingScoreLookup var4 = new PendingScoreLookup();
         if (param0 != 128) {
-          return (de) null;
+          return (PendingScoreLookup) null;
         }
         var4.field_l = param2;
         var4.field_h = new int[param3];
@@ -18,7 +18,7 @@ final class cm {
         return var4;
     }
 
-    final static boolean b(byte param0) {
+    final static boolean shouldShowStartupProgress(byte param0) {
         boolean stackIn_9_0 = false;
         if (param0 != -97) {
           return true;
@@ -48,16 +48,16 @@ final class cm {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearSharedIntArrays(byte param0) {
         field_a = null;
         field_c = null;
         if (param0 > -68) {
           GridPoint var2 = (GridPoint) null;
-          cm.a((GridPoint) null, false);
+          cm.removeNearbySceneryItem((GridPoint) null, false);
         }
     }
 
-    final static void a(GridPoint param0, boolean param1) {
+    final static void removeNearbySceneryItem(GridPoint param0, boolean param1) {
         int var2_int = 0;
         qm var3 = null;
         int var4 = 0;
@@ -71,7 +71,7 @@ final class cm {
         try {
           if (param1) {
             var5 = (GridPoint) null;
-            cm.a((GridPoint) null, true);
+            cm.removeNearbySceneryItem((GridPoint) null, true);
           }
           for (var2_int = 0; var2_int < DualLinkNode.field_o; var2_int++) {
             var3 = vj.field_w[var2_int];

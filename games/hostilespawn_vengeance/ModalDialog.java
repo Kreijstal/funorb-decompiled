@@ -181,7 +181,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, -238948511, 0);
             super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);
-            eh.b(false);
+            eh.popRasterState(false);
             q.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
             return;
           }
@@ -191,7 +191,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, -238948511, 0);
             super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);
-            eh.b(false);
+            eh.popRasterState(false);
             q.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
             return;
           }
@@ -201,7 +201,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, -238948511, 0);
             super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);
-            eh.b(false);
+            eh.popRasterState(false);
             q.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
             return;
           }
@@ -209,7 +209,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, -238948511, 0);
           super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);
-          eh.b(false);
+          eh.popRasterState(false);
           q.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
           return;
         }
@@ -230,7 +230,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, -238948511, 0);
           super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);
-          eh.b(false);
+          eh.popRasterState(false);
           q.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
           return;
         }
@@ -240,7 +240,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, -238948511, 0);
           super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);
-          eh.b(false);
+          eh.popRasterState(false);
           q.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
           return;
         }
@@ -250,7 +250,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, -238948511, 0);
           super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);
-          eh.b(false);
+          eh.popRasterState(false);
           q.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
           return;
         }
@@ -258,12 +258,12 @@ abstract class ModalDialog extends DequeWidgetContainer {
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, -238948511, 0);
         super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);
-        eh.b(false);
+        eh.popRasterState(false);
         q.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
     }
 
     final static void e(byte param0) {
-        ri.a((byte) 126, true, DialogMessagePane.field_G, fj.field_Sb);
+        ri.a((byte) 126, true, DialogMessagePane.field_G, VerticalScrollbar.field_Sb);
         DirectByteStorage.field_i = true;
         if (param0 != -25) {
           field_M = (String) null;

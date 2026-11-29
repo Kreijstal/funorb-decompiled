@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cb {
+final class DualLinkNodeHashTable {
     static int[] field_d;
     static String field_b;
     private DualLinkNode field_a;
@@ -13,7 +13,7 @@ final class cb {
     static int field_c;
     private long field_j;
 
-    final static ll a(String param0, int param1) {
+    final static ll validateEmailDomainLabel(String param0, int param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
@@ -74,7 +74,7 @@ final class cb {
         }
     }
 
-    final static void a(int param0, oj param1) {
+    final static void drawGameplayHud(int param0, oj param1) {
         int var2_int = 0;
         int var3 = 0;
         int var4 = 0;
@@ -128,7 +128,7 @@ final class cb {
         }
     }
 
-    final DualLinkNode a(long param0, int param1) {
+    final DualLinkNode findFirstWithKey(long param0, int param1) {
         DualLinkNode var5 = null;
         int var6 = HostileSpawn.field_I ? 1 : 0;
         if (param1 != -30828) {
@@ -149,7 +149,7 @@ final class cb {
         return null;
     }
 
-    final void a(long param0, DualLinkNode param1, int param2) {
+    final void put(long param0, DualLinkNode param1, int param2) {
         DualLinkNode var5 = null;
         String var6 = null;
         RuntimeException stackIn_7_0 = null;
@@ -169,7 +169,7 @@ final class cb {
           param1.field_h = param0;
           if (param2 != 320) {
             var6 = (String) null;
-            cb.a((String) null, 83);
+            DualLinkNodeHashTable.validateEmailDomainLabel((String) null, 83);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -186,7 +186,7 @@ final class cb {
         }
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode findNextWithKey(int param0) {
         DualLinkNode var3_ref_dk = null;
         int var4 = HostileSpawn.field_I ? 1 : 0;
         if (this.field_a == null) {
@@ -220,7 +220,7 @@ final class cb {
         field_h = null;
     }
 
-    cb(int param0) {
+    DualLinkNodeHashTable(int param0) {
         int var2 = 0;
         DualLinkNode dupTemp$0 = null;
         DualLinkNode var3 = null;

@@ -5,7 +5,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
     private String[] field_H;
     private InteractiveWidget[] field_M;
     private NameSuggestionListener field_K;
-    static be field_F;
+    static MenuSelectionInput field_F;
     static String field_J;
     static int field_I;
     static String field_L;
@@ -174,7 +174,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
     }
 
     static {
-        field_F = new be(1);
+        field_F = new MenuSelectionInput(1);
         field_J = "MISSION ";
         field_L = "Get to the lift before the explosives detonate.";
         field_I = 0;

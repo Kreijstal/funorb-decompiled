@@ -3,8 +3,8 @@
  */
 final class DiskCacheWorker implements Runnable {
     static long field_c;
-    private bh field_d;
-    static e field_a;
+    private DualLinkNodeDeque field_d;
+    static MembershipExpansionPanel field_a;
     private Thread field_f;
     private boolean field_b;
     int field_e;
@@ -32,7 +32,7 @@ final class DiskCacheWorker implements Runnable {
           }
           var5 = this.field_d;
           synchronized (var5) {
-            var6 = (DiskArchiveRequest) (this.field_d.d((byte) -35));
+            var6 = (DiskArchiveRequest) (this.field_d.beginForward((byte) -35));
             while (var6 != null) {
               if ((long)param1 == var6.field_h &&
                 param0 == var6.field_B &&
@@ -42,7 +42,7 @@ final class DiskCacheWorker implements Runnable {
                 stackIn_10_0 = var4;
                 return stackIn_10_0;
               }
-              var6 = (DiskArchiveRequest) (this.field_d.b((byte) -120));
+              var6 = (DiskArchiveRequest) (this.field_d.nextForward((byte) -120));
             }
           }
           var4.field_y = param0.read(param1, param2 ^ 27342);
@@ -78,7 +78,7 @@ final class DiskCacheWorker implements Runnable {
     public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 != -3) {
-          field_a = (e) null;
+          field_a = (MembershipExpansionPanel) null;
         }
     }
 
@@ -135,7 +135,7 @@ final class DiskCacheWorker implements Runnable {
           }
           try {
             if (param0 != 3) {
-              field_a = (e) null;
+              field_a = (MembershipExpansionPanel) null;
             }
             this.field_f.join();
           } catch (InterruptedException interruptedException) {
@@ -163,7 +163,7 @@ final class DiskCacheWorker implements Runnable {
           while (!this.field_b) {
             var2 = this.field_d;
             synchronized (var2) {
-              var7 = (DiskArchiveRequest) (this.field_d.a((byte) 27));
+              var7 = (DiskArchiveRequest) (this.field_d.removeFirst((byte) 27));
               if (var7 == null) {
                 try {
                   this.field_d.wait();
@@ -293,7 +293,7 @@ final class DiskCacheWorker implements Runnable {
             if (param0) {
               return;
             }
-            this.field_d.a(param1, 79);
+            this.field_d.addLast(param1, 79);
             this.field_e = this.field_e + 1;
             this.field_d.notifyAll();
           }
@@ -314,7 +314,7 @@ final class DiskCacheWorker implements Runnable {
 
     DiskCacheWorker(PlatformTaskDispatcher param0) {
         PlatformTask var2 = null;
-        this.field_d = new bh();
+        this.field_d = new DualLinkNodeDeque();
         this.field_b = false;
         this.field_e = 0;
         try {

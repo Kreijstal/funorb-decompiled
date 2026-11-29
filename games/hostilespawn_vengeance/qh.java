@@ -413,7 +413,7 @@ final class qh {
         }
         i.field_f = 2147483647;
         rf.field_c = -2147483648;
-        bh.field_e = 2147483647;
+        DualLinkNodeDeque.field_e = 2147483647;
         kl.field_a = -2147483648;
         SingleChildWidgetContainer.field_z = 0;
     }
@@ -834,7 +834,7 @@ final class qh {
             var6_array = var10;
             GridPoint.field_h[0][this.field_v] = var15;
             try {
-              fj.a(var6_array, 15445, var15.length, new File(ArchiveProvider.a(9394, this.field_v)));
+              VerticalScrollbar.writeBytesToFile(var6_array, 15445, var15.length, new File(ArchiveProvider.a(9394, this.field_v)));
             } catch (java.lang.Exception decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var7_ref = (Exception) (Object) decompiledCaughtException;

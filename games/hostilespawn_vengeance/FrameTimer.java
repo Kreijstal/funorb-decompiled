@@ -260,7 +260,7 @@ abstract class FrameTimer {
               }
               if (var1_int == 0) {
                 GridPoint.field_c.draw(0, 0);
-                dn.a(var2, -112, var5, var3 - 16, var6);
+                WeightedObjectCache.drawShadedHudIcon(var2, -112, var5, var3 - 16, var6);
               } else {
                 GridPoint.field_c.drawFlippedHorizontal(640 - GridPoint.field_c.field_z, 0);
                 pf.a(var2, -16 + var3, 0, var5, var6);

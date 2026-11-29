@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gl {
-    private final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int[] param8, int param9, int[] param10, int param11, int param12, int param13, int param14, int param15, int param16, int param17) {
+final class SpriteSheetAndRadialShading {
+    private final static void applyRadialShadingScanlines(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int[] param8, int param9, int[] param10, int param11, int param12, int param13, int param14, int param15, int param16, int param17) {
         int var19 = 0;
         int var18 = 0;
         while (param17 < 0) {
@@ -26,7 +26,7 @@ final class gl {
         }
     }
 
-    final static RgbSprite[] a(RgbSprite param0, int param1, int param2) {
+    final static RgbSprite[] sliceSpriteSheet(RgbSprite param0, int param1, int param2) {
         int var10 = 0;
         RgbSprite[] var3 = new RgbSprite[param1 * param2];
         int[][] var4 = new int[param1 * param2][];
@@ -44,12 +44,12 @@ final class gl {
             var7 = 0;
             var8 = var8 + var6;
           }
-          eh.b(false);
+          eh.popRasterState(false);
         }
         return var3;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int[] param4) {
+    final static void applyRadialShading(int param0, int param1, int param2, int param3, int[] param4) {
         int var5 = param2 * param2;
         int var6 = param0 - param2 >> 4;
         int var7 = param0 + param2 + 15 >> 4;
@@ -87,6 +87,6 @@ final class gl {
         int var21 = var20 - var19;
         int var22 = var6 + var8 * SoftwareRasterizer.field_e;
         int var23 = SoftwareRasterizer.field_e + var6 - var7;
-        gl.a(0, 0, 0, 0, 0, var15, var5, var22, SoftwareRasterizer.field_i, param3, param4, var23, var13, var6 - var7, var16 + var10, var19, var21, var8 - var9);
+        SpriteSheetAndRadialShading.applyRadialShadingScanlines(0, 0, 0, 0, 0, var15, var5, var22, SoftwareRasterizer.field_i, param3, param4, var23, var13, var6 - var7, var16 + var10, var19, var21, var8 - var9);
     }
 }

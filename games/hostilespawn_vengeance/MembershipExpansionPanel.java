@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class e {
+final class MembershipExpansionPanel {
     private int field_t;
     private int field_o;
     private RgbSprite field_e;
     private RgbSprite field_h;
-    private be field_u;
+    private MenuSelectionInput field_u;
     private int field_b;
     private String[] field_a;
     private int field_s;
@@ -30,7 +30,7 @@ final class e {
     static RawPcmStream field_l;
     static RgbSprite field_r;
 
-    final int a(int param0, boolean param1) {
+    final int updateSlideshowAndInput(int param0, boolean param1) {
         int var3;
         int var4;
         int var5;
@@ -116,9 +116,9 @@ final class e {
         if (!param1) {
           return 0;
         }
-        this.field_u.a((byte) -127, this.a(j.field_c, CachedArchiveSource.field_m, -1300), this.a(ec.field_a, rc.field_b, -1300));
+        this.field_u.updatePointerSelection((byte) -127, this.findButtonAtPoint(j.field_c, CachedArchiveSource.field_m, -1300), this.findButtonAtPoint(ec.field_a, rc.field_b, -1300));
         var4Lifetime1 = 0;
-        if (this.field_u.b(0)) {
+        if (this.field_u.isActivationRequested(0)) {
           if (0 == this.field_u.field_f) {
             var4Lifetime1 = 1;
           }
@@ -128,7 +128,7 @@ final class e {
         }
         if (o.field_e) {
           while (AlphaWidgetContainer.e((byte) -100)) {
-            var5 = this.a(true);
+            var5 = this.handleKeyboardSelection(true);
             if (var5 != 0) {
               return var5;
             }
@@ -137,15 +137,15 @@ final class e {
         if (var4Lifetime1 == 0) {
           return 0;
         }
-        this.b((byte) -36);
+        this.openMembershipLink((byte) -36);
         return 3;
     }
 
-    private final int a(boolean param0) {
-        this.field_u.c(0);
-        if (this.field_u.b(0)) {
+    private final int handleKeyboardSelection(boolean param0) {
+        this.field_u.handlePreviousNextKey(0);
+        if (this.field_u.isActivationRequested(0)) {
           if (0 == this.field_u.field_f) {
-            this.b((byte) -36);
+            this.openMembershipLink((byte) -36);
             return 3;
           }
           if (this.field_u.field_f == 1) {
@@ -177,7 +177,7 @@ final class e {
         field_r = null;
     }
 
-    private final void a(int param0, int[] param1, int param2, String param3, int param4, int param5, BitmapFont param6, int param7) {
+    private final void drawVerticalGradientText(int param0, int[] param1, int param2, String param3, int param4, int param5, BitmapFont param6, int param7) {
         int discarded$0 = 0;
         int var9_int = 0;
         int var10 = 0;
@@ -186,7 +186,7 @@ final class e {
         try {
           pf.b(511);
           if (param4 != 1) {
-            discarded$0 = this.a(false);
+            discarded$0 = this.handleKeyboardSelection(false);
           }
           for (var9_int = param2; var9_int < param5; var9_int++) {
             SoftwareRasterizer.setClip(param0, var9_int, param7, var9_int + 1);
@@ -194,13 +194,13 @@ final class e {
             var11 = param1[-1 + (param1.length - var10)];
             param6.drawParagraph(param3, param0, param2, param7, param5, var11, -1, 1, 1, 0);
           }
-          eh.b(false);
+          eh.popRasterState(false);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "e.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ')');
         }
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void updateBrowserNavigationLinks(int param0, java.applet.Applet param1) {
         try {
           RuntimeException stackIn_8_0 = null;
           StringBuilder stackIn_8_1 = null;
@@ -247,7 +247,7 @@ final class e {
         }
     }
 
-    private final void c(int param0) {
+    private final void drawSlideshow(int param0) {
         IndexedSprite var2;
         int var3;
         int var4;
@@ -290,7 +290,7 @@ final class e {
         return;
     }
 
-    private final int a(int param0, int param1, int param2) {
+    private final int findButtonAtPoint(int param0, int param1, int param2) {
         if (null == im.field_g) {
           return -1;
         }
@@ -310,7 +310,7 @@ final class e {
         return -1;
     }
 
-    private final void a(int param0, int param1, int[] param2, BitmapFont param3, int param4, String param5, float param6, int param7, RgbSprite param8, int param9) {
+    private final void drawScaledGradientText(int param0, int param1, int[] param2, BitmapFont param3, int param4, String param5, float param6, int param7, RgbSprite param8, int param9) {
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
@@ -331,11 +331,11 @@ final class e {
           var13 = new RgbSprite(var11_int, var12);
           sb.a(var13, param4 - 120);
           param8.drawScaled((int)((float)(-param7) / param6), (int)((float)(-param0) / param6), (int)((float)param8.field_z / param6), (int)((float)param8.field_A / param6));
-          this.a(param4, param2, 0, param5, 1, var12, param3, var11_int);
-          eh.b(false);
+          this.drawVerticalGradientText(param4, param2, 0, param5, 1, var12, param3, var11_int);
+          eh.popRasterState(false);
           sb.a(param8, -128);
           var13.drawDownscaledAreaAveraged(param7, param0, param9, param1);
-          eh.b(false);
+          eh.popRasterState(false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -369,11 +369,11 @@ final class e {
         }
     }
 
-    private final void b(byte param0) {
+    private final void openMembershipLink(byte param0) {
         try {
           if (param0 != -36) {
             BitmapFont var3 = (BitmapFont) null;
-            this.a(-82, (int[]) null, -17, (String) null, -50, 44, (BitmapFont) null, 100);
+            this.drawVerticalGradientText(-82, (int[]) null, -17, (String) null, -50, 44, (BitmapFont) null, 100);
           }
           HostileSpawn.openSubscriptionPage(BufferedRandomAccessFile.c(param0 ^ 35), -53);
         } catch (Exception exception) {
@@ -381,7 +381,7 @@ final class e {
         }
     }
 
-    private final void a(IndexedSprite[] param0, String param1, String[] param2, java.applet.Applet param3, int param4, boolean param5) {
+    private final void configurePanel(IndexedSprite[] param0, String param1, String[] param2, java.applet.Applet param3, int param4, boolean param5) {
         String var7 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
@@ -404,7 +404,7 @@ final class e {
             this.field_t = 2;
           }
           this.field_n = param1;
-          this.field_u = new be(2);
+          this.field_u = new MenuSelectionInput(2);
           this.field_p = param0;
           var8 = 22 % ((28 - param4) / 47);
           this.field_a = param2;
@@ -446,19 +446,19 @@ final class e {
         }
     }
 
-    final void a(byte param0, boolean param1) {
+    final void resetSlideshowAndSelection(byte param0, boolean param1) {
         this.field_s = 0;
         this.field_b = 0;
         this.field_f = q.field_k;
         this.field_v = 0;
         if (param0 > -37) {
           java.applet.Applet var4 = (java.applet.Applet) null;
-          e.a(103, (java.applet.Applet) null);
+          MembershipExpansionPanel.updateBrowserNavigationLinks(103, (java.applet.Applet) null);
         }
-        this.field_u.a(param1, 0, this.a(j.field_c, CachedArchiveSource.field_m, -1300), -1);
+        this.field_u.initializeSelection(param1, 0, this.findButtonAtPoint(j.field_c, CachedArchiveSource.field_m, -1300), -1);
     }
 
-    private final void a(int param0) {
+    private final void buildPanelTextSprites(int param0) {
         int var2;
         int var3;
         RgbSprite var5;
@@ -478,10 +478,10 @@ final class e {
           var11 = AccountCreationResultPanel.a(true, var2, var3);
           var10 = var11;
           var9 = var10;
-          this.a(0, var11, 0, this.field_n, 1, 47, ra.field_e, 622);
-          eh.b(false);
+          this.drawVerticalGradientText(0, var11, 0, this.field_n, 1, 47, ra.field_e, 622);
+          eh.popRasterState(false);
           this.field_e = new RgbSprite(475, 24);
-          this.a(-4, 24, var9, ra.field_e, 0, eb.field_f, 0.75f, 0, this.field_e, 475);
+          this.drawScaledGradientText(-4, 24, var9, ra.field_e, 0, eb.field_f, 0.75f, 0, this.field_e, 475);
           var8 = AccountCreationResultPanel.a(true, 526344, 526344);
           var5 = new RgbSprite(121, 122);
           sb.a(var5, -121);
@@ -489,19 +489,19 @@ final class e {
           SoftwareRasterizer.fillRectangleVerticalGradient(0, var5.field_A / 2, var5.field_z, var5.field_A, 16306250, 15568919);
           var6 = FullscreenFocusCanvas.field_b;
           var7 = ArchiveSourceManager.field_m;
-          this.a(-16, var5.field_A, var8, ra.field_e, 0, var6, 0.5f, param0, var5, var5.field_z);
-          this.a(20, var5.field_A, var8, ra.field_e, param0 + 0, var7, 0.5f, 0, var5, var5.field_z);
-          this.a(var5.field_A / 2 - ra.field_e.field_y + 12, var5.field_A / 3, var8, ra.field_e, 0, LoginPanel.field_E[this.field_t], 0.699999988079071f, 0, var5, var5.field_z);
-          eh.b(false);
+          this.drawScaledGradientText(-16, var5.field_A, var8, ra.field_e, 0, var6, 0.5f, param0, var5, var5.field_z);
+          this.drawScaledGradientText(20, var5.field_A, var8, ra.field_e, param0 + 0, var7, 0.5f, 0, var5, var5.field_z);
+          this.drawScaledGradientText(var5.field_A / 2 - ra.field_e.field_y + 12, var5.field_A / 3, var8, ra.field_e, 0, LoginPanel.field_E[this.field_t], 0.699999988079071f, 0, var5, var5.field_z);
+          eh.popRasterState(false);
           this.field_h = new RgbSprite(121, 122);
           sb.a(this.field_h, -126);
           var5.drawRotated(this.field_h.field_z / 2, this.field_h.field_A / 2, -2048, 4096);
-          eh.b(false);
+          eh.popRasterState(false);
           return;
         }
     }
 
-    final void a(byte param0) {
+    final void drawExpansionPanel(byte param0) {
         int var2;
         int var3;
         int var4;
@@ -511,7 +511,7 @@ final class e {
         var4 = HostileSpawn.field_I ? 1 : 0;
         SoftwareRasterizer.fillRectangleVerticalGradient(9, 9, 622, 47, 4540749, 65793);
         if (param0 != -67) {
-          this.a((byte) 85);
+          this.drawExpansionPanel((byte) 85);
         }
         SoftwareRasterizer.fillRectangle(9, 257, 622, 33, 2585);
         SoftwareRasterizer.fillRectangleVerticalGradient(9, 265, 622, 11, 2585, 1515566);
@@ -530,7 +530,7 @@ final class e {
           var3Lifetime1 += 91;
           var2Lifetime1++;
         }
-        this.c(9);
+        this.drawSlideshow(9);
         if (null != jk.field_c &&
           jk.field_c.ensureIndexLoaded(-15879) &&
           jk.field_c.tryLoadGroupByName(-8088, "members_expansion_screen") &&
@@ -550,7 +550,7 @@ final class e {
           cl.field_i = null;
           jk.field_c = null;
         }
-        this.a(param0 + 67);
+        this.buildPanelTextSprites(param0 + 67);
         if (im.field_g == null) {
           return;
         }
@@ -600,12 +600,12 @@ final class e {
         }
     }
 
-    e(java.applet.Applet param0, String param1, IndexedSprite[] param2, String[] param3) {
+    MembershipExpansionPanel(java.applet.Applet param0, String param1, IndexedSprite[] param2, String[] param3) {
         this.field_j = true;
         this.field_s = 0;
         this.field_v = 0;
         try {
-          this.a(param2, param1, param3, param0, -82, true);
+          this.configurePanel(param2, param1, param3, param0, -82, true);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "e.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

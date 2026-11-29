@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class de extends IntrusiveNode {
+final class PendingScoreLookup extends IntrusiveNode {
     static RgbSprite field_i;
     static int field_n;
     static String[] field_k;
@@ -11,17 +11,17 @@ final class de extends IntrusiveNode {
     static RgbSprite field_o;
     int field_l;
 
-    final static void c(int param0) {
+    final static void resetAccountFlowState(int param0) {
         eh.field_e = false;
         MatchingFieldValidator.field_o = false;
         RadialSelectorWidget.a((byte) 104, param0);
-        DropTargetWidgetContainer.field_I = e.field_q;
-        ki.field_f = e.field_q;
+        DropTargetWidgetContainer.field_I = MembershipExpansionPanel.field_q;
+        ki.field_f = MembershipExpansionPanel.field_q;
     }
 
-    public static void a(boolean param0) {
+    public static void clearStaticReferences(boolean param0) {
         if (param0) {
-          de.c(-110);
+          PendingScoreLookup.resetAccountFlowState(-110);
         }
         field_o = null;
         field_i = null;
@@ -93,16 +93,16 @@ final class de extends IntrusiveNode {
         }
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int positiveModulo(int param0, int param1, int param2) {
         if (param0 != 19926) {
           java.applet.Applet var4 = (java.applet.Applet) null;
-          de.readSavedAppletSettings(-87, (java.applet.Applet) null);
+          PendingScoreLookup.readSavedAppletSettings(-87, (java.applet.Applet) null);
         }
         int var3 = param1 - 1 & param2 >> 31;
         return var3 + (param2 + (param2 >>> 31)) % param1;
     }
 
-    de() {
+    PendingScoreLookup() {
     }
 
     static {

@@ -118,15 +118,15 @@ final class tg {
         var42 = HostileSpawn.field_I ? 1 : 0;
         try {
           if (param16 >= 0 &&
-            param8 < ge.field_f) {
+            param8 < RasterProjectionViewport.field_f) {
             if (0 > param15 &&
               param6 < 0 &&
               0 > param5) {
               return;
             }
-            if (param15 >= ge.field_h &&
-              param6 >= ge.field_h &&
-              ge.field_h <= param5) {
+            if (param15 >= RasterProjectionViewport.field_h &&
+              param6 >= RasterProjectionViewport.field_h &&
+              RasterProjectionViewport.field_h <= param5) {
               return;
             }
             if (param10 != 1299210768) {
@@ -263,22 +263,22 @@ final class tg {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var36Lifetime2 = ge.field_e[param8];
+                var36Lifetime2 = RasterProjectionViewport.field_e[param8];
                 while (param8 < param4) {
                   var37 = var17_int >> 16;
-                  if (ge.field_h > var37) {
+                  if (RasterProjectionViewport.field_h > var37) {
                     var38 = (var18 >> 16) - (var17_int >> 16);
                     if (0 == var38) {
                       if (0 <= var37 &&
-                        var37 < ge.field_h) {
+                        var37 < RasterProjectionViewport.field_h) {
                         sb.a(param11, var21, var36Lifetime2 + var37, var38, var25, 0, 0, 0, var29, (byte) 3);
                       }
                     } else {
                       var39 = (var22 - var21) / var38;
                       var40 = (-var25 + var26) / var38;
                       var41 = (-var29 + var30) / var38;
-                      if (var38 + var37 >= ge.field_h) {
-                        var38 = -1 - var37 + ge.field_h;
+                      if (var38 + var37 >= RasterProjectionViewport.field_h) {
+                        var38 = -1 - var37 + RasterProjectionViewport.field_h;
                       }
                       if (0 <= var37) {
                         sb.a(param11, var21, var36Lifetime2 + var37, var38, var25, var41, var39, var40, var29, (byte) 3);
@@ -288,7 +288,7 @@ final class tg {
                     }
                   }
                   param8++;
-                  if (param8 >= ge.field_f) {
+                  if (param8 >= RasterProjectionViewport.field_f) {
                     return;
                   }
                   var18 = var18 + var20;
@@ -350,17 +350,17 @@ final class tg {
               var17_int = var17_int + var19 * param8;
               param8 = 0;
             }
-            var35Lifetime1 = ge.field_e[param8];
+            var35Lifetime1 = RasterProjectionViewport.field_e[param8];
             while (param8 < param16) {
               var36Lifetime1 = var17_int >> 16;
-              if (var36Lifetime1 < ge.field_h) {
+              if (var36Lifetime1 < RasterProjectionViewport.field_h) {
                 var37Lifetime1 = -(var17_int >> 16) + (var18 >> 16);
                 if (var37Lifetime1 != 0) {
                   var38Lifetime1 = (var22 - var21) / var37Lifetime1;
                   var39Lifetime1 = (var26 - var25) / var37Lifetime1;
                   var40Lifetime1 = (-var29 + var30) / var37Lifetime1;
-                  if (ge.field_h <= var36Lifetime1 + var37Lifetime1) {
-                    var37Lifetime1 = ge.field_h - (var36Lifetime1 + 1);
+                  if (RasterProjectionViewport.field_h <= var36Lifetime1 + var37Lifetime1) {
+                    var37Lifetime1 = RasterProjectionViewport.field_h - (var36Lifetime1 + 1);
                   }
                   if (var36Lifetime1 < 0) {
                     sb.a(param11, var21 - var36Lifetime1 * var38Lifetime1, var35Lifetime1, var36Lifetime1 + var37Lifetime1, var25 - var39Lifetime1 * var36Lifetime1, var40Lifetime1, var38Lifetime1, var39Lifetime1, var29 - var36Lifetime1 * var40Lifetime1, (byte) 3);
@@ -369,13 +369,13 @@ final class tg {
                   }
                 } else {
                   if (var36Lifetime1 >= 0 &&
-                    ge.field_h > var36Lifetime1) {
+                    RasterProjectionViewport.field_h > var36Lifetime1) {
                     sb.a(param11, var21, var35Lifetime1 + var36Lifetime1, var37Lifetime1, var25, 0, 0, 0, var29, (byte) 3);
                   }
                 }
               }
               param8++;
-              if (ge.field_f <= param8) {
+              if (RasterProjectionViewport.field_f <= param8) {
                 return;
               }
               var22 = var22 + var24;

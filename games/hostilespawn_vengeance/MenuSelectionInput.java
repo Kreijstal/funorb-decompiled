@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class be {
+final class MenuSelectionInput {
     private int field_h;
     int field_f;
     private int field_d;
@@ -13,7 +13,7 @@ final class be {
     static BufferedSocket field_g;
     private boolean field_c;
 
-    final void a(byte param0, int param1, int param2) {
+    final void updatePointerSelection(byte param0, int param1, int param2) {
         if (param0 <= -22) {
           if (param1 >= this.field_b) {
             throw new IllegalArgumentException();
@@ -172,14 +172,14 @@ final class be {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 0) {
-          be.clearStaticReferences(-66);
+          MenuSelectionInput.clearStaticReferences(-66);
           field_g = null;
           return;
         }
         field_g = null;
     }
 
-    final void a(boolean param0, int param1, int param2, int param3) {
+    final void initializeSelection(boolean param0, int param1, int param2, int param3) {
         this.field_h = param1;
         this.field_c = param0 ? true : false;
         if (this.field_c) {
@@ -189,7 +189,7 @@ final class be {
         this.field_f = param3;
     }
 
-    final void c(int param0) {
+    final void handlePreviousNextKey(int param0) {
         this.field_d = 0;
         this.field_a = param0;
         if (this.field_h == 0) {
@@ -230,14 +230,14 @@ final class be {
         this.field_f = 0;
     }
 
-    public be() {
+    public MenuSelectionInput() {
         this.field_f = 0;
         this.field_c = false;
     }
 
-    final boolean b(int param0) {
+    final boolean isActivationRequested(int param0) {
         if (param0 != 0) {
-          this.a(false, -110, -98, 25);
+          this.initializeSelection(false, -110, -98, 25);
           if (this.field_d != 0) {
             return true;
           }
@@ -258,7 +258,7 @@ final class be {
         return true;
     }
 
-    be(int param0) {
+    MenuSelectionInput(int param0) {
         this.field_f = 0;
         this.field_c = false;
         this.field_b = param0;

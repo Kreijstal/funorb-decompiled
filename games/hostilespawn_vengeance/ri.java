@@ -30,7 +30,7 @@ final class ri extends IntrusiveNode {
           if (param0 <= 77) {
             field_o = true;
           }
-          dn.a(param2.field_e, uf.field_f, uf.field_d, param3, -1, param1);
+          WeightedObjectCache.drawExpandingPaletteRings(param2.field_e, uf.field_f, uf.field_d, param3, -1, param1);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ri.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

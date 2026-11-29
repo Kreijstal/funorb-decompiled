@@ -453,7 +453,7 @@ final class SoundCache {
             ViewportSizingController.drawHighlightedMapMarkers(var4, var8Lifetime1, var3, 101, var9Lifetime1, var42, var34);
             if (14 == ModalDialog.field_L ||
               tg.field_a &&
-              ClientLookupTables.field_d != dn.field_i) {
+              ClientLookupTables.field_d != WeightedObjectCache.field_i) {
               var21Lifetime1 = 688 - var3;
               var22Lifetime1 = 560 - var4;
               stackIn_117_0 = var21Lifetime1;
@@ -522,12 +522,12 @@ final class SoundCache {
               var21Lifetime2 = stackIn_140_0;
               if (bm.field_c == 0 &&
                 rl.field_c == 0 &&
-                ClientLookupTables.field_d == dn.field_i) {
+                ClientLookupTables.field_d == WeightedObjectCache.field_i) {
                 var21Lifetime2 = 0;
               }
               if (0 == bm.field_c &&
                 1 == rl.field_c &&
-                dn.field_i == ClientLookupTables.field_d) {
+                WeightedObjectCache.field_i == ClientLookupTables.field_d) {
                 var21Lifetime2 = 0;
               }
               if (bm.field_c == 0 &&
@@ -553,7 +553,7 @@ final class SoundCache {
                   FullscreenNoticeType.field_c < 256) {
                   SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, var6, 512 - 2 * FullscreenNoticeType.field_c);
                 }
-                cb.a(631, var5);
+                DualLinkNodeHashTable.drawGameplayHud(631, var5);
                 if (!(0 >= NanoFrameTimer.field_f)) {
                   for (var7Lifetime3 = 0; 20 > var7Lifetime3; var7Lifetime3++) {
                     SoftwareRasterizer.drawRectangleOutlineAlpha(0 + var7Lifetime3, 0 + var7Lifetime3, -(var7Lifetime3 * 2) + 640, -(var7Lifetime3 * 2) + 480, 16711680, NanoFrameTimer.field_f * (20 - var7Lifetime3) / 4);
@@ -580,7 +580,7 @@ final class SoundCache {
               FullscreenNoticeType.field_c < 256) {
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, var6Lifetime1, 512 - 2 * FullscreenNoticeType.field_c);
             }
-            cb.a(631, var5);
+            DualLinkNodeHashTable.drawGameplayHud(631, var5);
             if (0 < NanoFrameTimer.field_f) {
               for (var7Lifetime1 = 0; 20 > var7Lifetime1; var7Lifetime1++) {
                 SoftwareRasterizer.drawRectangleOutlineAlpha(0 + var7Lifetime1, 0 + var7Lifetime1, -(var7Lifetime1 * 2) + 640, -(var7Lifetime1 * 2) + 480, 16711680, NanoFrameTimer.field_f * (20 - var7Lifetime1) / 4);

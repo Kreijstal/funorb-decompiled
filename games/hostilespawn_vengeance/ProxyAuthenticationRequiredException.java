@@ -395,7 +395,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         int var8Lifetime1;
         int var9Lifetime1;
         try {
-          bh.field_a = jd.a((byte) 33, "commonui", param3, "frame_top");
+          DualLinkNodeDeque.field_a = jd.a((byte) 33, "commonui", param3, "frame_top");
           RadialSelectorWidget.field_G = jd.a((byte) 33, "commonui", param3, "frame_bottom");
           TextInputField.field_ab = MouseInput.a("commonui", 116, "jagex_logo_grey", param3);
           km.field_y = jd.a((byte) 33, "commonui", param3, "button");
@@ -442,7 +442,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           var12 = new RgbSprite(var17.field_z - var9Lifetime1 * 2, var9Lifetime1);
           var12.bindAsRenderTarget();
           var17.drawOpaque(-var9Lifetime1, param0);
-          eh.b(false);
+          eh.popRasterState(false);
           km.field_y = new RgbSprite[]{var15, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ab.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');

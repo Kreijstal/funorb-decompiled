@@ -109,7 +109,7 @@ final class og {
     final static void a(int param0, int param1) {
         int var3 = 0;
         ne var4 = null;
-        de var5 = null;
+        PendingScoreLookup var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = HostileSpawn.field_I ? 1 : 0;
@@ -122,10 +122,10 @@ final class og {
           if (param0 != -22248) {
             og.a(-73, 61);
           }
-          var5 = (de) (ke.field_B.beginForward(-47));
+          var5 = (PendingScoreLookup) (ke.field_B.beginForward(-47));
           while (var5 != null) {
             km.a(var5, -19746, param1);
-            var5 = (de) (ke.field_B.nextForward(12684));
+            var5 = (PendingScoreLookup) (ke.field_B.nextForward(12684));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

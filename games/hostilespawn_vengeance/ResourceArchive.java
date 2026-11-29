@@ -185,7 +185,7 @@ final class ResourceArchive {
           ki.field_e.bindAsRenderTarget();
           var2.drawOpaque(0, -ob.field_C.field_A);
           ki.field_e.field_y = ob.field_C.field_A;
-          eh.b(false);
+          eh.popRasterState(false);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "gb.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -226,7 +226,7 @@ final class ResourceArchive {
               JavaScriptBridge.evaluate(param1, 17467, "document.cookie=\"" + var5Lifetime6 + "\"");
             } catch (Throwable throwable) {
             }
-            e.a(23148, param1);
+            MembershipExpansionPanel.updateBrowserNavigationLinks(23148, param1);
           } catch (RuntimeException runtimeException) {
             throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "gb.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
@@ -312,7 +312,7 @@ final class ResourceArchive {
               var3_int = 1;
               pc.field_a = false;
             }
-            ki.drawStartupProgressBar(var3_int != 0, GuestPlayConfirmationForm.j(96), cc.a(74), re.field_A, (byte) 44);
+            ki.drawStartupProgressBar(var3_int != 0, GuestPlayConfirmationForm.j(96), StartupStatusAndCursorSupport.getStartupStatusMessage(74), re.field_A, (byte) 44);
           } else {
             if (ArchiveProvider.a(27301)) {
               if (fa.field_c == 0) {

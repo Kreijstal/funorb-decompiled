@@ -3,7 +3,7 @@
  */
 final class ac {
     private ResourceArchive field_h;
-    private dn field_d;
+    private WeightedObjectCache field_d;
     private ResourceArchive field_b;
     static IntrusiveDeque field_i;
     static String field_f;
@@ -15,7 +15,7 @@ final class ac {
 
     final hj a(int param0, int param1) {
         byte[] var4 = null;
-        hj var3 = (hj) (this.field_d.a(0, (long)param0));
+        hj var3 = (hj) (this.field_d.get(0, (long)param0));
         if (var3 != null) {
           return var3;
         }
@@ -34,7 +34,7 @@ final class ac {
         if (param0 >= 32768) {
           var3.c((byte) 64);
         }
-        this.field_d.a((long)param0, param1 ^ -110, var3);
+        this.field_d.put((long)param0, param1 ^ -110, var3);
         return var3;
     }
 
@@ -138,7 +138,7 @@ final class ac {
                           if (var12 != 2) {
                             if (var12 == 4) {
                               if (om.field_b) {
-                                bh.field_g[18] = vg.substituteIndexedPlaceholders(new String[]{il.field_b[18]}, 82, TextInputField.field_Y);
+                                DualLinkNodeDeque.field_g[18] = vg.substituteIndexedPlaceholders(new String[]{il.field_b[18]}, 82, TextInputField.field_Y);
                                 vg.field_e = new v[1];
                                 TextLineMetrics.field_h = true;
                                 vg.field_e[0] = new v(ch.field_k, 24 * var17.field_j.field_e, var17.field_j.field_g + 3);
@@ -167,7 +167,7 @@ final class ac {
                                             }
                                           }
                                         } else {
-                                          bh.field_d = bh.field_d + 1000;
+                                          DualLinkNodeDeque.field_d = DualLinkNodeDeque.field_d + 1000;
                                         }
                                       } else {
                                         qh.field_k = qh.field_k + 5;
@@ -242,7 +242,7 @@ final class ac {
           return;
         }
         try {
-          de.c(param2 ^ 0);
+          PendingScoreLookup.resetAccountFlowState(param2 ^ 0);
           im.field_e.closeAllDialogs((byte) 32);
           ib.field_e = new LoginPanel(rf.field_e, (String) null, MatchingFieldValidator.field_o, param1, param0);
           ke.field_s = new StandardContentDialog(im.field_e, ib.field_e);

@@ -195,7 +195,7 @@ final class RichTextLayout extends TextLayout {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        de var4 = null;
+        PendingScoreLookup var4 = null;
         int var4_int = 0;
         int var5 = 0;
         ne var5_ref_ne = null;
@@ -213,7 +213,7 @@ final class RichTextLayout extends TextLayout {
             RichTextLayout.c(-95);
           }
           if (var2 == 0) {
-            var4 = (de) (ke.field_B.beginForward(-76));
+            var4 = (PendingScoreLookup) (ke.field_B.beginForward(-76));
             if (var4 == null) {
               le.c((byte) 122);
               return;

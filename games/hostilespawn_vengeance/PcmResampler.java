@@ -158,7 +158,7 @@ final class PcmResampler {
                 ln.field_a.field_e[var9] = true;
                 var10 = -12 + var3;
                 var11 = var4 - 12;
-                gl.a(var10 << 4, var11 << 4, 384, 128, ni.field_c);
+                SpriteSheetAndRadialShading.applyRadialShading(var10 << 4, var11 << 4, 384, 128, ni.field_c);
                 if (SectorCacheStore.field_e > 0) {
                   SoftwareRasterizer.addRadialGlow(var10 << 4, var11 << 4, Math.abs(-SectorCacheStore.field_e + 50) + 24 << 4, SectorCacheStore.field_e, VolumeRampingMidiPcmStream.field_bb);
                 }
@@ -168,18 +168,18 @@ final class PcmResampler {
                     if (cg.field_b >= var12_ref_bd__.length) {
                       cg.field_b = 0;
                     }
-                    var12_ref_bd__[cg.field_b].a((double)var11, (double)var10, false, fj.field_Pb, 128);
+                    var12_ref_bd__[cg.field_b].a((double)var11, (double)var10, false, VerticalScrollbar.field_Pb, 128);
                   }
                   if (null != ClientLookupTables.field_d) {
                     var13_double = var8.field_c;
-                    if (ClientLookupTables.field_d.length <= dn.field_b) {
-                      dn.field_b = 0;
+                    if (ClientLookupTables.field_d.length <= WeightedObjectCache.field_b) {
+                      WeightedObjectCache.field_b = 0;
                     }
                     if (ClientLookupTables.field_d == DropTargetWidgetContainer.field_G &&
                       LabeledWidgetContainer.field_H == 0) {
-                      dn.field_b = 0;
+                      WeightedObjectCache.field_b = 0;
                     }
-                    ClientLookupTables.field_d[dn.field_b].a(true, 128, (int)var13_double, var10, var11);
+                    ClientLookupTables.field_d[WeightedObjectCache.field_b].a(true, 128, (int)var13_double, var10, var11);
                   }
                 } else {
                   var12 = FullscreenNoticeType.field_c / 25;
@@ -373,7 +373,7 @@ final class PcmResampler {
           return;
         }
         try {
-          tk.field_d = param0 * eh.a((byte) -126) / 1000;
+          tk.field_d = param0 * eh.getConfiguredTickRate((byte) -126) / 1000;
           tk.a(true, param1);
           ConfirmedEmailAvailabilityValidator.a(param1, false);
           ResourceArchive.loadFinalFrameSprites(param1, -11310);

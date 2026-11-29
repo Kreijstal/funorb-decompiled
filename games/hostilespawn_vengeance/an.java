@@ -163,7 +163,7 @@ final class an extends ql {
           }
         }
         if (this.field_o &&
-          dn.field_i != ClientLookupTables.field_d) {
+          WeightedObjectCache.field_i != ClientLookupTables.field_d) {
           this.field_o = false;
           tb.field_N = 150;
         }

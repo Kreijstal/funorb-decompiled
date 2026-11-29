@@ -269,7 +269,7 @@ final class ob extends ql {
           }
           break;
         }
-        this.field_d = new v(e.field_k, 0, 0);
+        this.field_d = new v(MembershipExpansionPanel.field_k, 0, 0);
         CrossfadingMidiPcmStream.a(param0, param0 ^ 1);
         LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_o);
         return;

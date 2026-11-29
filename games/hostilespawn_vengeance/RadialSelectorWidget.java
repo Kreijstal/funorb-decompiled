@@ -30,7 +30,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
     final static void a(m param0, int param1, int param2) {
         try {
           wk.field_g.addLast(param0, 124);
-          fj.a(param1, param0, true);
+          VerticalScrollbar.a(param1, param0, true);
           if (param2 != -7347) {
             RadialSelectorWidget.clearDeclaredStaticReferences(101);
           }
@@ -40,7 +40,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
     }
 
     final static void a(byte param0, int param1) {
-        dn.field_a = param1;
+        WeightedObjectCache.field_a = param1;
         int var2 = -94 / ((-70 - param0) / 46);
     }
 

@@ -8,7 +8,7 @@ final class re {
     private int field_t;
     private int field_J;
     private boolean field_u;
-    private be field_C;
+    private MenuSelectionInput field_C;
     static ub field_r;
     private RgbSprite field_H;
     private le[] field_b;
@@ -23,7 +23,7 @@ final class re {
     private th field_F;
     static boolean field_k;
     int field_p;
-    private fj field_h;
+    private VerticalScrollbar field_h;
     th field_E;
     private int field_y;
     private int field_v;
@@ -166,7 +166,7 @@ final class re {
         int var6Lifetime1;
         var9 = HostileSpawn.field_I ? 1 : 0;
         if (!param1) {
-          this.field_C = (be) null;
+          this.field_C = (MenuSelectionInput) null;
         }
         boolean decompiledFrameCompleted1 = true;
         this.l(-7);
@@ -201,7 +201,7 @@ final class re {
                     }
                   }
                 } else {
-                  fj.field_Kb[var4].drawQuarterSizeAveraged(3, 3);
+                  VerticalScrollbar.field_Kb[var4].drawQuarterSizeAveraged(3, 3);
                 }
                 if (~this.field_J == ~var4 &&
                   var6 != 0) {
@@ -248,26 +248,26 @@ final class re {
             wh.field_d.drawString(il.field_b[var4Lifetime1].toUpperCase(), 260, 121, 16776960, -1);
             if (var5 == 0) {
               if (var3 == 0 &&
-                !qa.a(e.field_w, var4Lifetime1, param1)) {
-                de.field_i.draw(74, 108);
+                !qa.a(MembershipExpansionPanel.field_w, var4Lifetime1, param1)) {
+                PendingScoreLookup.field_i.draw(74, 108);
                 if (var9 != 0) {
                   SpriteGeometry.field_v.drawOpaque(74, 108);
-                  fj.field_Kb[var4Lifetime1].draw(74, 108);
+                  VerticalScrollbar.field_Kb[var4Lifetime1].draw(74, 108);
                 }
               } else {
                 SpriteGeometry.field_v.drawOpaque(74, 108);
                 if (var9 != 0) {
-                  fj.field_Kb[var4Lifetime1].draw(74, 108);
+                  VerticalScrollbar.field_Kb[var4Lifetime1].draw(74, 108);
                 }
               }
             } else {
-              fj.field_Kb[var4Lifetime1].draw(74, 108);
+              VerticalScrollbar.field_Kb[var4Lifetime1].draw(74, 108);
             }
             var6Lifetime1 = 0;
             if (var5 == 0) {
               ValidationStatusWidget.field_Z.drawString(GameCanvas.field_j.toUpperCase(), 260, 140, 16776960, -1);
               stackIn_56_0 = var4Lifetime1;
-              stackIn_56_1 = e.field_g;
+              stackIn_56_1 = MembershipExpansionPanel.field_g;
               stackIn_57_2 = !(param1);
               stackIn_60_0 = (!hb.a(stackIn_56_0, stackIn_56_1, stackIn_57_2)) ? 0 : 1;
               var6Lifetime1 = stackIn_60_0;
@@ -276,7 +276,7 @@ final class re {
               var9 != 0) {
               ValidationStatusWidget.field_Z.drawString(RadialSelectorWidget.field_N.toUpperCase(), 260, 140, 16776960, -1);
             }
-            var7 = bh.field_g[var4Lifetime1];
+            var7 = DualLinkNodeDeque.field_g[var4Lifetime1];
             if (var6Lifetime1 != 0) {
               var7 = SpriteGeometry.field_t;
             }
@@ -507,12 +507,12 @@ final class re {
           if (param4) {
             SoftwareRasterizer.fillRectangleAlpha(60, param1 - 14, 520, 18, 16776960, 32);
           }
-          var7_int = de.a(19926, 20, param0);
+          var7_int = PendingScoreLookup.positiveModulo(19926, 20, param0);
           if (param2 >= -114) {
             this.a(-24, 74, -79, 78, -101);
           }
           param0 = SectorCacheStore.floorDivideByPositiveDivisor(20, param0, 10179);
-          var8 = de.a(19926, 11, param0);
+          var8 = PendingScoreLookup.positiveModulo(19926, 11, param0);
           var9 = SectorCacheStore.floorDivideByPositiveDivisor(11, param0, 10179);
           var10 = null;
           var11 = bm.field_c;
@@ -758,11 +758,11 @@ final class re {
                 !(param1 <= CachedArchiveSource.field_m) ||
                 !((var4 + 32) > j.field_c) ||
                 !(CachedArchiveSource.field_m < 32 + param1)) {
-                fj.field_Kb[var5].drawQuarterSizeAveraged(var4, param1);
+                VerticalScrollbar.field_Kb[var5].drawQuarterSizeAveraged(var4, param1);
               } else {
-                fj.field_Kb[var5].drawScaled(-6 + var4, param1 - 6, 44, 44);
+                VerticalScrollbar.field_Kb[var5].drawScaled(-6 + var4, param1 - 6, 44, 44);
                 ValidationStatusWidget.field_Z.drawCentred(il.field_b[var5].toUpperCase(), var4 + 16, -8 + param1, 16776960, -1);
-                ValidationStatusWidget.field_Z.drawCentred(bh.field_g[var5].toUpperCase(), 320, param1 + 50, 16777215, -1);
+                ValidationStatusWidget.field_Z.drawCentred(DualLinkNodeDeque.field_g[var5].toUpperCase(), 320, param1 + 50, 16777215, -1);
               }
               var4 += 32;
             }
@@ -1001,7 +1001,7 @@ final class re {
         var13 = 0;
         var14 = ib.a((byte) -72) ? 1 : 0;
         if (hb.a(31, ArchiveProvider.field_c, false)) {
-          var40 = e.field_y;
+          var40 = MembershipExpansionPanel.field_y;
           var34 = var40;
           var15_ref_int__ = var34;
           var15_ref_int__[0] = PcmOutputWorker.bitwiseAnd(var40[0], -1073741825);
@@ -1009,13 +1009,13 @@ final class re {
         boolean decompiledFrameCompleted1 = true;
         var15 = 48;
         NameSuggestionsPanel.field_E = MusicPatch.a(false);
-        ArrayBlockSupport.copyIntRange(e.field_y, 0, NameSuggestionsPanel.field_E, 0, NameSuggestionsPanel.field_E.length);
+        ArrayBlockSupport.copyIntRange(MembershipExpansionPanel.field_y, 0, NameSuggestionsPanel.field_E, 0, NameSuggestionsPanel.field_E.length);
         if (var14 == 0) {
           var41 = NameSuggestionsPanel.field_E;
           var35 = var41;
           var31 = var35;
           var16_ref_int__ = var31;
-          var42 = e.field_w;
+          var42 = MembershipExpansionPanel.field_w;
           var36 = var42;
           var32 = var36;
           var17_ref_int__ = var32;
@@ -1172,9 +1172,9 @@ final class re {
         var2 = null;
         if (om.field_b &&
           ~fg.field_c[bm.field_c] == ~rl.field_c) {
-          var2_ref = f.field_a[bm.field_c][10];
+          var2_ref = CheckboxWidgetRenderer.field_a[bm.field_c][10];
         } else {
-          var2_ref = f.field_a[bm.field_c][rl.field_c];
+          var2_ref = CheckboxWidgetRenderer.field_a[bm.field_c][rl.field_c];
         }
         var3 = 10;
         this.a(275, (byte) -55, 86, 57, 2 * var3 + 270);
@@ -2044,7 +2044,7 @@ final class re {
             (decompiledFrameRemainder22) &&
             (decompiledFrameCompleted1)) {
             this.field_j = 1;
-            DiskCacheWorker.field_a.a((byte) -48, true);
+            DiskCacheWorker.field_a.resetSlideshowAndSelection((byte) -48, true);
             this.field_s = 3;
             if (var7 == 0) {
               break regionExit1;
@@ -2096,7 +2096,7 @@ final class re {
               rf.field_f = 0;
               ResourceArchive.field_h = 0;
               uf.field_h = false;
-              bh.field_d = 0;
+              DualLinkNodeDeque.field_d = 0;
               gf.field_j = 0;
               ResizableModalDialog.field_R = 0;
               MusicPatchEnvelope.field_l = false;
@@ -2523,7 +2523,7 @@ final class re {
           stackIn_12_0 = stackOut_11_0;
           if (var14 == 0) {
             if (stackIn_12_0) {
-              dn.a(-4 + var6, param2 - 169, var9, var7 - 10, 16772608);
+              WeightedObjectCache.drawShadedHudIcon(-4 + var6, param2 - 169, var9, var7 - 10, 16772608);
               if (var9 != 0) {
                 regionExit1: {
                   var10 = VolumeRampingMidiPcmStream.field_ib[an.field_r[var9]];
@@ -3167,7 +3167,7 @@ final class re {
           }
           if (((decompiledFrameRemainder12) && (decompiledFrameRemainder11) && (decompiledFrameRemainder10) && (decompiledFrameRemainder9) && (decompiledFrameRemainder8) && (decompiledFrameRemainder7) && (decompiledFrameRemainder6) && (decompiledFrameRemainder5) && (decompiledFrameRemainder4)) &&
             (decompiledFrameRemainder12 = (DiskCacheWorker.field_a != null))) {
-            DiskCacheWorker.field_a.a((byte) -67);
+            DiskCacheWorker.field_a.drawExpansionPanel((byte) -67);
             decompiledFrameRemainder12 = (var19 != 0);
           }
           if ((decompiledFrameRemainder12) &&
@@ -3269,8 +3269,8 @@ final class re {
             if (stackIn_310_0 == stackIn_310_1 &&
               !jk.a(-23322)) {
               if (!this.field_K &&
-                e.field_c[var8] < j.field_c &&
-                e.field_c[var8] + pk.field_e[var8] > j.field_c &&
+                MembershipExpansionPanel.field_c[var8] < j.field_c &&
+                MembershipExpansionPanel.field_c[var8] + pk.field_e[var8] > j.field_c &&
                 CachedArchiveSource.field_m > sj.field_h[var8] &&
                 CachedArchiveSource.field_m < (sj.field_h[var8] + 30)) {
                 this.field_u = true;
@@ -3290,9 +3290,9 @@ final class re {
             }
             if (var10 == 65793 &&
               this.field_j == 0) {
-              SoftwareRasterizer.fillRectangle(e.field_c[var8], sj.field_h[var8], pk.field_e[var8], 30, 16776960);
+              SoftwareRasterizer.fillRectangle(MembershipExpansionPanel.field_c[var8], sj.field_h[var8], pk.field_e[var8], 30, 16776960);
             }
-            wh.field_d.drawParagraphAlpha(var11_ref_String.toUpperCase(), e.field_c[var8], sj.field_h[var8], pk.field_e[var8], 30, var10, -1, this.field_e, 1, 1, wh.field_d.field_u);
+            wh.field_d.drawParagraphAlpha(var11_ref_String.toUpperCase(), MembershipExpansionPanel.field_c[var8], sj.field_h[var8], pk.field_e[var8], 30, var10, -1, this.field_e, 1, 1, wh.field_d.field_u);
             var8++;
           }
         }
@@ -3933,7 +3933,7 @@ final class re {
             }
           }
           if (rl.field_c == 3) {
-            var4 = cb.field_h;
+            var4 = DualLinkNodeHashTable.field_h;
           }
           if (4 == rl.field_c) {
             var4 = KeyboardInput.field_k;
@@ -3964,7 +3964,7 @@ final class re {
             }
           }
           if (9 == rl.field_c) {
-            var4 = dn.field_g;
+            var4 = WeightedObjectCache.field_g;
             var5 = var4;
             var4 = var5;
             var5Lifetime4 = var4;
@@ -4389,7 +4389,7 @@ final class re {
           if (decompiledFrameRemainder10) {
             stackIn_57_0 = (pf.a(-124)) ? 0 : 1;
             var6 = stackIn_57_0;
-            var7 = DiskCacheWorker.field_a.a(-1, var6 != 0);
+            var7 = DiskCacheWorker.field_a.updateSlideshowAndInput(-1, var6 != 0);
             if (3 == var7) {
               this.field_s = 0;
               this.field_j = 1;
@@ -4490,9 +4490,9 @@ final class re {
         } else {
           var2_ref = this.field_G.field_Ib;
         }
-        var2_ref.field_fb = f.field_a[bm.field_c][rl.field_c];
+        var2_ref.field_fb = CheckboxWidgetRenderer.field_a[bm.field_c][rl.field_c];
         if (om.field_b) {
-          var2_ref.field_fb = f.field_a[bm.field_c][10];
+          var2_ref.field_fb = CheckboxWidgetRenderer.field_a[bm.field_c][10];
         }
         var2_ref.field_fb = var2_ref.field_fb.toUpperCase();
         var2_ref.field_T = 16776960;
@@ -4563,7 +4563,7 @@ final class re {
         float var5Lifetime5;
         var9 = HostileSpawn.field_I ? 1 : 0;
         if ((7 & em.field_c) == 0) {
-          f.a((byte) 119);
+          CheckboxWidgetRenderer.queuePendingSoundSample((byte) 119);
           if (0 >= this.field_j) {
             kc.field_c = 16;
             if (var9 != 0) {
@@ -4582,7 +4582,7 @@ final class re {
           } else {
             LoginPanel.field_H = LoginPanel.field_H + 1;
           }
-          f.a((byte) 119);
+          CheckboxWidgetRenderer.queuePendingSoundSample((byte) 119);
           if (null != ec.field_b) {
             eh.field_c.removeChildStream(ec.field_b);
             ec.field_b = null;
@@ -4591,9 +4591,9 @@ final class re {
             eh.field_c.removeChildStream(q.field_i);
             q.field_i = null;
           }
-          if (null != e.field_l) {
-            eh.field_c.removeChildStream(e.field_l);
-            e.field_l = null;
+          if (null != MembershipExpansionPanel.field_l) {
+            eh.field_c.removeChildStream(MembershipExpansionPanel.field_l);
+            MembershipExpansionPanel.field_l = null;
           }
         }
         UiWidget.field_w = 30.0f;
@@ -4680,23 +4680,23 @@ final class re {
         if (this.field_d == 1 ||
           this.field_d == 7) {
           this.field_h.a(true, true);
-          if (this.field_h.f(2) ||
+          if (this.field_h.pollLineUp(2) ||
             gf.field_i == 98) {
             this.field_v = this.field_v - 20;
           }
-          if (this.field_h.j(0) ||
+          if (this.field_h.pollLineDown(0) ||
             gf.field_i == 99) {
             this.field_v = this.field_v + 20;
           }
           if (ll.field_c != 0) {
             this.field_v = this.field_v + ll.field_c * 20;
           }
-          if (this.field_h.g(-1) ||
+          if (this.field_h.pollPageUp(-1) ||
             gf.field_i == 102 ||
             104 == gf.field_i) {
             this.field_v = this.field_v - 128;
           }
-          if (this.field_h.c(false) ||
+          if (this.field_h.pollPageDown(false) ||
             103 == gf.field_i ||
             gf.field_i == 105) {
             this.field_v = this.field_v + 128;
@@ -4713,11 +4713,11 @@ final class re {
           if (this.field_v < 0) {
             this.field_v = 0;
           }
-          if (this.field_h.h(-24467)) {
-            this.field_v = this.field_h.a(this.field_g, (byte) 126, 304);
+          if (this.field_h.isThumbHeld(-24467)) {
+            this.field_v = this.field_h.getThumbScrollOffset(this.field_g, (byte) 126, 304);
           }
           gf.field_i = -1;
-          this.field_h.a(this.field_g, 0, 304, this.field_v);
+          this.field_h.layoutScrollbarControls(this.field_g, 0, 304, this.field_v);
         }
         if (0 < this.field_j) {
           this.field_j = this.field_j + 16;
@@ -4851,7 +4851,7 @@ final class re {
             var5.field_Bb = oa.field_m;
             var5.field_nb = oa.field_m;
             o.field_n.setAsRasterTarget((byte) -31);
-            this.field_h = new fj(0L, var11, var3, var4, var5);
+            this.field_h = new VerticalScrollbar(0L, var11, var3, var4, var5);
             break;
           }
           SoftwareRasterizer.drawHorizontalLine(var7, var8, var9, 16776960);
@@ -4863,7 +4863,7 @@ final class re {
           this.field_s != 7) {
           return;
         }
-        this.field_h.a(559, 16, this.field_v, 20, 83, 310, 307, this.field_g);
+        this.field_h.setScrollbarBounds(559, 16, this.field_v, 20, 83, 310, 307, this.field_g);
         return;
     }
 
@@ -4895,7 +4895,7 @@ final class re {
           GridPoint.field_h[1][9] = IsaacGenerator.field_h.getFileByName("level_10.dat", "", 0);
           IsaacGenerator.field_h = null;
         }
-        dd.field_o[4] = bh.field_j;
+        dd.field_o[4] = DualLinkNodeDeque.field_j;
         dd.field_o[15] = PcmResampler.field_c;
         dd.field_o[13] = PcmResampler.field_c;
         dd.field_o[10] = PcmResampler.field_c;
@@ -5116,7 +5116,7 @@ final class re {
         this.field_x = -1;
         this.field_e = 0;
         this.field_g = 0;
-        this.field_C = new be();
+        this.field_C = new MenuSelectionInput();
         this.field_f = -1;
         if (!param0) {
           this.field_p = 256;
@@ -5156,7 +5156,7 @@ final class re {
         this.field_x = -1;
         this.field_e = 0;
         this.field_g = 0;
-        this.field_C = new be();
+        this.field_C = new MenuSelectionInput();
         this.field_d = param0;
         this.field_f = -1;
         this.field_p = 256;

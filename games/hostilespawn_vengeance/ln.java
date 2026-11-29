@@ -46,7 +46,7 @@ final class ln {
           }
           ob.field_s.writeInt(he.field_s[2], 25251);
           ob.field_s.writeInt(he.field_s[3], 25251);
-          f.a(24, ob.field_s);
+          CheckboxWidgetRenderer.writeClientRandomSeed(24, ob.field_s);
           ob.field_s.writeShort((byte) -128, param2);
           param0.a(ob.field_s, -99);
           s.field_b.field_i = 0;
@@ -69,17 +69,17 @@ final class ln {
           if (param4) {
             var6 = var6 | 8;
           }
-          if (fl.field_b != null) {
+          if (IntrusiveDequeCursor.field_b != null) {
             var6 = var6 | 16;
           }
           s.field_b.writeByte(param1 + 185, var6);
-          var7 = de.readSavedAppletSettings(-110, BufferedRandomAccessFile.c(-1));
+          var7 = PendingScoreLookup.readSavedAppletSettings(-110, BufferedRandomAccessFile.c(-1));
           if (var7 == null) {
             var7 = "";
           }
           s.field_b.writeString(var7, param1 ^ -73);
-          if (fl.field_b != null) {
-            s.field_b.writeCircumfixedString(122, fl.field_b);
+          if (IntrusiveDequeCursor.field_b != null) {
+            s.field_b.writeCircumfixedString(122, IntrusiveDequeCursor.field_b);
           }
           ml.a(s.field_b, GuestPlayConfirmationForm.field_L, 0, NetworkArchiveRequest.field_z, ob.field_s);
           s.field_b.patchShortLength(true, -var5_int + s.field_b.field_i);

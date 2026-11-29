@@ -3,15 +3,15 @@
  */
 import java.io.*;
 
-final class f implements WidgetRenderer {
+final class CheckboxWidgetRenderer implements WidgetRenderer {
     static RgbSprite field_d;
     static String[][] field_a;
     static String field_c;
     static RgbSprite field_b;
 
-    final static void a(int param0, int param1, p param2, int param3) {
+    final static void drawTimedPaletteRings(int param0, int param1, p param2, int param3) {
         try {
-          dn.a(param2.field_e / param3, uf.field_e, uf.field_d, param0, -1, param1);
+          WeightedObjectCache.drawExpandingPaletteRings(param2.field_e / param3, uf.field_e, uf.field_d, param0, -1, param1);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "f.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
@@ -49,7 +49,7 @@ final class f implements WidgetRenderer {
             var8.drawAdditive(var6_int + (1 + (param3.field_s - var8.field_u >> 1)), (-var8.field_r + param3.field_x >> 1) + (var7 + 1), 256);
           }
           if (param3.isFocused(-9015)) {
-            bh.drawClippedDottedRectangle(param3.field_x - 4, 2 + var7, (byte) 65, 2 + var6_int, param3.field_s - 4);
+            DualLinkNodeDeque.drawClippedDottedRectangle(param3.field_x - 4, 2 + var7, (byte) 65, 2 + var6_int, param3.field_s - 4);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -66,20 +66,20 @@ final class f implements WidgetRenderer {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean queuePendingSoundSample(byte param0) {
         if (rc.field_c == null) {
           return false;
         }
         if (param0 != 119) {
           PacketBuffer var2 = (PacketBuffer) null;
-          f.a(74, (PacketBuffer) null);
+          CheckboxWidgetRenderer.writeClientRandomSeed(74, (PacketBuffer) null);
         }
         eh.field_c.removeChildStream(rc.field_c);
         rc.field_c = null;
         return true;
     }
 
-    final static void a(int param0, PacketBuffer param1) {
+    final static void writeClientRandomSeed(int param0, PacketBuffer param1) {
         try {
           int var4 = 0;
           RuntimeException runtimeException = null;

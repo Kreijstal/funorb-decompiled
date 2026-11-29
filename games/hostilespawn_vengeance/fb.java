@@ -125,7 +125,7 @@ final class fb extends ql {
           }
           if (!(this.field_i.field_I > 0) ||
             this.field_i.field_i != 8) {
-            cm.a(this.field_k, false);
+            cm.removeNearbySceneryItem(this.field_k, false);
             var4Lifetime1Lifetime1 = this.field_k.getClampedTileIndex(-4);
             ln.field_a.field_c[var4Lifetime1Lifetime1] = 0;
             ln.field_a.field_c[var4Lifetime1Lifetime1 - 1] = 0;
@@ -174,7 +174,7 @@ final class fb extends ql {
           }
         }
         if (null != this.field_o &&
-          dn.field_i != ClientLookupTables.field_d) {
+          WeightedObjectCache.field_i != ClientLookupTables.field_d) {
           this.field_n = this.field_o;
           this.field_g = 1000;
           this.field_o = null;
@@ -184,7 +184,7 @@ final class fb extends ql {
         if (0 <= this.field_g) {
           this.field_g = this.field_g - 1;
           if (this.field_g == 0) {
-            cm.a(this.field_p, false);
+            cm.removeNearbySceneryItem(this.field_p, false);
             this.field_n.field_u = null;
             this.field_n.field_i = -1;
             CrossfadingMidiPcmStream.a(14, 1);

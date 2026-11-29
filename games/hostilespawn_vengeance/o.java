@@ -173,7 +173,7 @@ final class o extends ql {
         if (param0) {
           field_e = false;
         }
-        return e.field_m;
+        return MembershipExpansionPanel.field_m;
     }
 
     public o() {

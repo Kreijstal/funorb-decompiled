@@ -117,7 +117,7 @@ final class ti implements WidgetRenderer {
                 var10 = var10 + (param3.field_x - var8 >> 1);
               }
             }
-            bh.drawClippedDottedRectangle(var8, 2 + var10, (byte) 65, var9 - 2, var7 + 4);
+            DualLinkNodeDeque.drawClippedDottedRectangle(var8, 2 + var10, (byte) 65, var9 - 2, var7 + 4);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

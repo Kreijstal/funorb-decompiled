@@ -153,7 +153,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           var1 = var1 + MidiPcmStream.field_r * 5000 / ArchiveSourceManager.field_i;
         }
         vj.field_s = var1;
-        var2 = fl.d(-64);
+        var2 = IntrusiveDequeCursor.getPlayerRankIndex(-64);
         if (AccountNameAvailabilityValidator.field_s >= var2) {
           if (var2 < AccountNameAvailabilityValidator.field_s) {
             return 0;

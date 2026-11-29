@@ -213,7 +213,7 @@ final class AsyncUrlDownload implements Runnable {
           AsyncUrlDownload.clearStaticReferences(-47);
         }
         u.field_f[17] = DualLinkDeque.field_d;
-        u.field_f[32] = f.field_c;
+        u.field_f[32] = CheckboxWidgetRenderer.field_c;
         u.field_f[22] = il.field_d;
         u.field_f[26] = FullscreenNoticeType.field_e;
         u.field_f[25] = em.field_b;

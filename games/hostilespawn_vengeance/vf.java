@@ -276,8 +276,8 @@ final class vf extends InteractiveWidget {
             om.a(var4, 5, param0 + 8140);
             var4 = (ne) (DelayedPacket.field_q.nextForward(12684));
           }
-          ProxySocketFactory.field_h[0] = cm.a(128, 5, 0, 1);
-          ProxySocketFactory.field_h[1] = cm.a(128, 5, 1, 1);
+          ProxySocketFactory.field_h[0] = cm.queueScoreLookup(128, 5, 0, 1);
+          ProxySocketFactory.field_h[1] = cm.queueScoreLookup(128, 5, 1, 1);
           LabeledWidgetContainer.field_L = RichTextWidget.a(6, 5);
           if (param0 != -8255) {
             var3 = (String[]) null;

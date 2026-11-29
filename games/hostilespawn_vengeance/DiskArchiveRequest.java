@@ -78,8 +78,8 @@ final class DiskArchiveRequest extends ArchiveRequest {
         try {
           var1_int = s.field_g;
           var2 = 0;
-          if (2 == be.field_e) {
-            var3_long = -fj.field_Rb + hn.correctedCurrentTimeMillis((byte) 80);
+          if (2 == MenuSelectionInput.field_e) {
+            var3_long = -VerticalScrollbar.field_Rb + hn.correctedCurrentTimeMillis((byte) 80);
             var2 = (int)((10999L - var3_long) / 1000L);
             if (0 > var2) {
               var2 = 0;
@@ -98,7 +98,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
               }
             }
             var7 = ByteArrayPoolSupport.field_d[var4];
-            if (2 == be.field_e &&
+            if (2 == MenuSelectionInput.field_e &&
               var2 == 1) {
               if (ModalDialogHost.field_D.length <= EmailFormatValidator.field_o.length) {
                 stackIn_17_0 = EmailFormatValidator.field_o.length;

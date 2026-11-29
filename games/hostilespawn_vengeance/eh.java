@@ -22,7 +22,7 @@ final class eh {
         field_f = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void applyTileLightingGradient(int param0, int param1, int param2, int param3, int param4, int param5) {
         int var15 = 0;
         int var8 = 0;
         int var16 = 0;
@@ -79,7 +79,7 @@ final class eh {
         }
     }
 
-    final static void b(boolean param0) {
+    final static void popRasterState(boolean param0) {
         if (param0) {
           eh.clearStaticReferences(false);
         }
@@ -93,7 +93,7 @@ final class eh {
         DisplayNameSelectionPanel.field_J.addLast(var1, 114);
     }
 
-    final static int a(byte param0) {
+    final static int getConfiguredTickRate(byte param0) {
         if (param0 >= -56) {
           return 34;
         }

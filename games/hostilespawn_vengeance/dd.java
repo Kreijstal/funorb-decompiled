@@ -167,7 +167,7 @@ final class dd extends ql {
           if (rl.field_c == 0 &&
             bm.field_c == 0 &&
             0 <= ModalDialog.field_L) {
-            if (dn.field_i != ClientLookupTables.field_d) {
+            if (WeightedObjectCache.field_i != ClientLookupTables.field_d) {
               var9 = vg.field_e;
               for (var2Lifetime1 = 0; var9.length > var2Lifetime1; var2Lifetime1++) {
                 var10Lifetime1 = var9[var2Lifetime1];
@@ -443,7 +443,7 @@ final class dd extends ql {
               ModalDialog.field_L = 13;
             }
             if (DebouncedFieldValidator.field_a &&
-              ClientLookupTables.field_d != dn.field_i) {
+              ClientLookupTables.field_d != WeightedObjectCache.field_i) {
               ModalDialog.field_L = 14;
             }
             if (ModalDialog.field_L == 13 &&
@@ -457,7 +457,7 @@ final class dd extends ql {
               vg.field_e[0].a((byte) -74);
             }
             if (tg.field_a &&
-              ClientLookupTables.field_d != dn.field_i) {
+              ClientLookupTables.field_d != WeightedObjectCache.field_i) {
               vg.field_e[1].a((byte) -50);
             }
           } else {
@@ -624,7 +624,7 @@ final class dd extends ql {
         } else {
           if (ha.field_t == 9 &&
             this.field_g &&
-            ClientLookupTables.field_d != dn.field_i) {
+            ClientLookupTables.field_d != WeightedObjectCache.field_i) {
             ti.a(236, (byte) 103, 19);
             CrossfadingMidiPcmStream.a(0, 1);
             LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_f);

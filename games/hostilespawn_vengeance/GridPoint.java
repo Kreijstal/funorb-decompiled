@@ -101,7 +101,7 @@ final class GridPoint {
           var2 = var1.readUnsignedByte(32270);
           if (var2 == 0) {
             if (null == AccountNameAvailabilityValidator.field_t) {
-              AccountNameAvailabilityValidator.field_t = new cb(128);
+              AccountNameAvailabilityValidator.field_t = new DualLinkNodeHashTable(128);
               DequeWidgetContainer.field_A = 0;
             }
             stackIn_14_0 = (var1.readUnsignedByte(32270) != 1) ? 0 : 1;
@@ -119,12 +119,12 @@ final class GridPoint {
             if (null == var5) {
               var5 = oa.a((byte) 90, var6);
               if (null != var5) {
-                AccountNameAvailabilityValidator.field_t.a((long)var7.hashCode(), var5, 320);
+                AccountNameAvailabilityValidator.field_t.put((long)var7.hashCode(), var5, 320);
               }
             }
             if (var5 == null) {
               var5 = new vb();
-              AccountNameAvailabilityValidator.field_t.a((long)var7.hashCode(), var5, 320);
+              AccountNameAvailabilityValidator.field_t.put((long)var7.hashCode(), var5, 320);
               fieldTemp$0 = DequeWidgetContainer.field_A;
               DequeWidgetContainer.field_A = DequeWidgetContainer.field_A + 1;
               var5.field_Gb = fieldTemp$0;
@@ -159,7 +159,7 @@ final class GridPoint {
             return;
           }
           if (null == SecondaryNodeDequeIterator.field_g) {
-            SecondaryNodeDequeIterator.field_g = new cb(128);
+            SecondaryNodeDequeIterator.field_g = new DualLinkNodeHashTable(128);
             rc.field_d = 0;
           }
           var3Lifetime1 = var1.readString(32);
@@ -172,12 +172,12 @@ final class GridPoint {
           if (var6_ref == null) {
             var6_ref = pb.b(var5_ref, (byte) -120);
             if (var6_ref != null) {
-              SecondaryNodeDequeIterator.field_g.a((long)mf.a(false, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6_ref, 320);
+              SecondaryNodeDequeIterator.field_g.put((long)mf.a(false, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6_ref, 320);
             }
           }
           if (null == var6_ref) {
             var6_ref = new vb();
-            SecondaryNodeDequeIterator.field_g.a((long)mf.a(false, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6_ref, 320);
+            SecondaryNodeDequeIterator.field_g.put((long)mf.a(false, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6_ref, 320);
             fieldTemp$1 = rc.field_d;
             rc.field_d = rc.field_d + 1;
             var6_ref.field_Gb = fieldTemp$1;

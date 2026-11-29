@@ -95,7 +95,7 @@ final class ml {
               }
             }
             if (decompiledFrameRemainder0) {
-              if (e.field_A.indexOf(var5Lifetime1) == -1) {
+              if (MembershipExpansionPanel.field_A.indexOf(var5Lifetime1) == -1) {
                 stackIn_46_0 = we.field_g;
                 return stackIn_46_0;
               }

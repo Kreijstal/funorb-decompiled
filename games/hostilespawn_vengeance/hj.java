@@ -55,7 +55,7 @@ final class hj extends DualLinkNode {
 
     final static void a(String param0, int param1) {
         try {
-          fl.field_b = param0;
+          IntrusiveDequeCursor.field_b = param0;
           if (param1 < 37) {
             hj.a(-85, -127, -125, -96, -52, -34, 65);
           }

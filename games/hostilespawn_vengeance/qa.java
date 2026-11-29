@@ -210,7 +210,7 @@ final class qa {
                 var24 == var21) {
                 SoftwareRasterizer.fillRectangleAlpha(var8, var9, 24, 24, 0, 256 - var21);
               } else {
-                eh.a(var8, var9, var21, var22, var23, var24);
+                eh.applyTileLightingGradient(var8, var9, var21, var22, var23, var24);
               }
               regionExit1: {
                 if (var19 >= 0 &&

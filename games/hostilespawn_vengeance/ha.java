@@ -177,7 +177,7 @@ final class ha extends DefaultTextWidgetRenderer {
           km.a((byte) var10, var7, var5, ni.field_c, var9, var6, (byte) var11, 112, var4_int, var16, var8);
           var17 = (int)((double)var8 / 1.0);
           var18 = (int)((double)var9 / 1.2);
-          bh.a((byte) var10, wk.field_d, (byte) var11, var17, var4_int, var5, var7, var18, var16, var6, 9233);
+          DualLinkNodeDeque.drawTaperedGradientStroke((byte) var10, wk.field_d, (byte) var11, var17, var4_int, var5, var7, var18, var16, var6, 9233);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ha.HA(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
@@ -193,7 +193,7 @@ final class ha extends DefaultTextWidgetRenderer {
         int var1_intLifetime1;
         var4 = HostileSpawn.field_I ? 1 : 0;
         try {
-          ge.b();
+          RasterProjectionViewport.useRasterClip();
           pk.field_i = new int[260];
           SocketArchiveNetworkClient.field_w = 11;
           var1_int = 0;
@@ -387,7 +387,7 @@ final class ha extends DefaultTextWidgetRenderer {
             var10 = (RgbSprite[]) null;
             this.a(-65, (RgbSprite[]) null, (byte) -86);
           }
-          eh.b(false);
+          eh.popRasterState(false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

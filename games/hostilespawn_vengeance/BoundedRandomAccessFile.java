@@ -189,7 +189,7 @@ final class BoundedRandomAccessFile {
               var6_intLifetime1 = AsyncUrlDownload.field_g.readUnsignedByte(32270);
               ImageProducerRasterBuffer.field_k = var6_intLifetime1;
               AsyncUrlDownload.field_g.field_i = 0;
-              fl.field_b = null;
+              IntrusiveDequeCursor.field_b = null;
               if (var6_intLifetime1 != 0 &&
                 var6_intLifetime1 != 1) {
                 if (var6_intLifetime1 != 8) {
@@ -301,7 +301,7 @@ final class BoundedRandomAccessFile {
             if (UiWidget.field_t == null) {
               if (AlphaWidgetContainer.field_C) {
                 if (m.a(true) <= 30000L) {
-                  km.field_x = fl.field_d;
+                  km.field_x = IntrusiveDequeCursor.field_d;
                 } else {
                   km.field_x = DropTargetWidgetContainer.field_H;
                 }
@@ -309,8 +309,8 @@ final class BoundedRandomAccessFile {
                 stackIn_97_0 = 3;
                 return stackIn_97_0;
               }
-              var6_intLifetime2 = cb.field_c;
-              cb.field_c = GzipDecompressor.field_b;
+              var6_intLifetime2 = DualLinkNodeHashTable.field_c;
+              DualLinkNodeHashTable.field_c = GzipDecompressor.field_b;
               GzipDecompressor.field_b = var6_intLifetime2;
               AlphaWidgetContainer.field_C = true;
             }

@@ -293,13 +293,13 @@ abstract class NetworkGameClient extends GameAppletShell {
               ea.field_a = null;
               km.field_x = null;
             }
-            var10 = fj.k(-11401);
+            var10 = VerticalScrollbar.k(-11401);
             if (var10 != null) {
               RichTextWidget.a(75, var10.booleanValue());
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = fj.a(CursorNodeHashTable.a((byte) 93), this.field_A, vf.l(-1), q.c(-1), SecondaryNodeDequeIterator.a(param1 - 125), (byte) -8, SpriteGeometry.d(param1 ^ -750938500));
+            var5_intLifetime1 = VerticalScrollbar.a(CursorNodeHashTable.a((byte) 93), this.field_A, vf.l(-1), q.c(-1), SecondaryNodeDequeIterator.a(param1 - 125), (byte) -8, SpriteGeometry.d(param1 ^ -750938500));
             if (var5_intLifetime1 != -1) {
               gm.a(26991, km.field_x, ea.field_a, var5_intLifetime1);
               km.field_x = null;
@@ -548,7 +548,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         sb.a(-113);
         GameAppletShell.b(false);
-        if (!cm.b((byte) -97) &&
+        if (!cm.shouldShowStartupProgress((byte) -97) &&
           11 != fa.field_c) {
           vf.j(param1 - 9769);
         }
@@ -556,7 +556,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           ll.field_c = h.field_b.pollRotation((byte) 60);
         }
         if (kl.b(50)) {
-          var3 = 1200 * eh.a((byte) -63);
+          var3 = 1200 * eh.getConfiguredTickRate((byte) -63);
           if (this.field_w ||
             !(ProxySocketFactory.c(9) <= var3) &&
             !(mf.a(36) <= var3)) {

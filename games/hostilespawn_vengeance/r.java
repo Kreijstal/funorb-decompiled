@@ -53,7 +53,7 @@ final class r {
           }
           var6 = param1;
           if (var6 == 0) {
-            var5_int = 4 - 2 * dn.field_j;
+            var5_int = 4 - 2 * WeightedObjectCache.field_j;
           } else {
             if (var6 == 1) {
               var5_int = 5;

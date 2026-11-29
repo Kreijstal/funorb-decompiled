@@ -164,7 +164,7 @@ final class lb {
               s.field_b.writeByte(94, 18);
               s.field_b.field_i = s.field_b.field_i + 2;
               var10 = s.field_b.field_i;
-              var11_ref_StringLifetime3 = de.readSavedAppletSettings(-120, BufferedRandomAccessFile.c(-1));
+              var11_ref_StringLifetime3 = PendingScoreLookup.readSavedAppletSettings(-120, BufferedRandomAccessFile.c(-1));
               if (var11_ref_StringLifetime3 == null) {
                 var11_ref_StringLifetime3 = "";
               }
@@ -263,7 +263,7 @@ final class lb {
           if (null == UiWidget.field_t) {
             if (AlphaWidgetContainer.field_C) {
               if (m.a(true) <= 30000L) {
-                km.field_x = fl.field_d;
+                km.field_x = IntrusiveDequeCursor.field_d;
               } else {
                 km.field_x = DropTargetWidgetContainer.field_H;
               }
@@ -271,8 +271,8 @@ final class lb {
               stackIn_65_0 = 249;
               return stackIn_65_0;
             }
-            var9Lifetime3 = cb.field_c;
-            cb.field_c = GzipDecompressor.field_b;
+            var9Lifetime3 = DualLinkNodeHashTable.field_c;
+            DualLinkNodeHashTable.field_c = GzipDecompressor.field_b;
             AlphaWidgetContainer.field_C = true;
             GzipDecompressor.field_b = var9Lifetime3;
           }

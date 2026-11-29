@@ -5,7 +5,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     static IntrusiveDeque field_v;
     static boolean field_o;
     private boolean nameAvailable;
-    static cb field_t;
+    static DualLinkNodeHashTable field_t;
     private String checkedName;
     static int field_s;
     static RgbSprite field_q;

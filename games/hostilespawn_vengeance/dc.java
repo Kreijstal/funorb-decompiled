@@ -57,11 +57,11 @@ final class dc {
           var5 = (-tk.field_e + 250 << 8) / 50;
         }
         sb.a(il.field_f, -120);
-        ge.b();
+        RasterProjectionViewport.useRasterClip();
         SoftwareRasterizer.clearRaster();
         uc.b(-45);
         if (var5 >= 256) {
-          eh.b(false);
+          eh.popRasterState(false);
           if (150 > tk.field_e) {
             il.field_f.drawHalfSize(var3, var4);
           } else {
@@ -96,7 +96,7 @@ final class dc {
           return;
         }
         SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_e, SoftwareRasterizer.field_k, 0, -var5 + 256);
-        eh.b(false);
+        eh.popRasterState(false);
         if (150 <= tk.field_e) {
           ob.field_C.drawWithOpacity(var3 + 15, 10 + var4, var5);
           var6Lifetime1 = tk.field_e - 125;

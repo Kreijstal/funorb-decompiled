@@ -3,14 +3,14 @@
  */
 abstract class ArchiveNetworkClient {
     static IntrusiveDeque field_g;
-    bh field_b;
-    bh field_j;
+    DualLinkNodeDeque field_b;
+    DualLinkNodeDeque field_j;
     static String field_o;
     static String field_n;
     static ub field_q;
-    bh field_l;
+    DualLinkNodeDeque field_l;
     static ResourceArchive field_h;
-    bh field_a;
+    DualLinkNodeDeque field_a;
     int field_f;
     long field_c;
     PacketBuffer field_m;
@@ -37,12 +37,12 @@ abstract class ArchiveNetworkClient {
             if (!(this.getPrefetchRequestCount((byte) -34) < 20)) {
               throw new RuntimeException();
             }
-            this.field_l.a(var8, -128);
+            this.field_l.addLast(var8, -128);
           } else {
             if (!(this.getPriorityRequestCount((byte) 122) < 20)) {
               throw new RuntimeException();
             }
-            this.field_b.a(var8, 90);
+            this.field_b.addLast(var8, 90);
           }
           return var8;
         }
@@ -55,12 +55,12 @@ abstract class ArchiveNetworkClient {
           if (!(this.getPrefetchRequestCount((byte) -34) < 20)) {
             throw new RuntimeException();
           }
-          this.field_l.a(var8Lifetime1, -128);
+          this.field_l.addLast(var8Lifetime1, -128);
         } else {
           if (!(this.getPriorityRequestCount((byte) 122) < 20)) {
             throw new RuntimeException();
           }
-          this.field_b.a(var8Lifetime1, 90);
+          this.field_b.addLast(var8Lifetime1, 90);
         }
         return var8Lifetime1;
     }
@@ -69,7 +69,7 @@ abstract class ArchiveNetworkClient {
         if (param0 != 122) {
           return -95;
         }
-        return this.field_b.c((byte) 66) + this.field_j.c((byte) 74);
+        return this.field_b.size((byte) 66) + this.field_j.size((byte) 74);
     }
 
     abstract void attachSocket(boolean param0, byte param1, Object param2);
@@ -159,10 +159,10 @@ abstract class ArchiveNetworkClient {
 
     final int getPrefetchRequestCount(byte param0) {
         if (param0 == -34) {
-          return this.field_l.c((byte) 93) + this.field_a.c((byte) 39);
+          return this.field_l.size((byte) 93) + this.field_a.size((byte) 39);
         }
         ArchiveNetworkClient.d((byte) -13);
-        return this.field_l.c((byte) 93) + this.field_a.c((byte) 39);
+        return this.field_l.size((byte) 93) + this.field_a.size((byte) 39);
     }
 
     abstract boolean pollNetwork(int param0);
@@ -175,10 +175,10 @@ abstract class ArchiveNetworkClient {
     }
 
     ArchiveNetworkClient() {
-        this.field_b = new bh();
-        this.field_j = new bh();
-        this.field_l = new bh();
-        this.field_a = new bh();
+        this.field_b = new DualLinkNodeDeque();
+        this.field_j = new DualLinkNodeDeque();
+        this.field_l = new DualLinkNodeDeque();
+        this.field_a = new DualLinkNodeDeque();
         this.field_m = new PacketBuffer(6);
         this.field_k = 0;
         this.field_e = 0;

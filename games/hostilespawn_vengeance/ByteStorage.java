@@ -174,7 +174,7 @@ abstract class ByteStorage {
                                         ri.a(91, var3, var8_ref_p, var2);
                                         break regionExit1;
                                       case 34:
-                                        f.a(var2, var3, var8_ref_p, param0 ^ 11176);
+                                        CheckboxWidgetRenderer.drawTimedPaletteRings(var2, var3, var8_ref_p, param0 ^ 11176);
                                         break regionExit1;
                                       case 33:
                                         FrameTimer.a(param0 ^ 11182, var8_ref_p, var3, var2);

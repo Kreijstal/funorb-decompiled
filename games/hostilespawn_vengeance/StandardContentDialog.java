@@ -64,7 +64,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           TextLineMetrics.field_d = 26;
           nl.field_d = 0;
           DialogMessagePane.field_J = 0;
-          dn.field_b = 0;
+          WeightedObjectCache.field_b = 0;
           PacketBuffer.field_p = null;
           om.field_a = false;
           LabeledWidgetContainer.field_H = 0;

@@ -161,9 +161,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             field_c = (String) null;
           }
           var2_long = hn.correctedCurrentTimeMillis((byte) 80);
-          var4 = bm.field_d[fj.field_Lb];
-          bm.field_d[fj.field_Lb] = var2_long;
-          fj.field_Lb = 1 + fj.field_Lb & 31;
+          var4 = bm.field_d[VerticalScrollbar.field_Lb];
+          bm.field_d[VerticalScrollbar.field_Lb] = var2_long;
+          VerticalScrollbar.field_Lb = 1 + VerticalScrollbar.field_Lb & 31;
           if (var4 != 0L &&
             var4 < var2_long) {
             var6_int = (int)(var2_long - var4);

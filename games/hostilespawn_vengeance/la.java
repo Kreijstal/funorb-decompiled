@@ -24,7 +24,7 @@ final class la extends ca {
             var3_int = 1;
             if (8 == param0) {
               if (!MatchingFieldValidator.field_o) {
-                param1 = de.field_m;
+                param1 = PendingScoreLookup.field_m;
               } else {
                 param1 = ti.field_i;
               }
@@ -146,7 +146,7 @@ final class la extends ca {
     }
 
     final static void a(int param0, int param1) {
-        MouseWheelInput.field_b = de.field_k[param1];
+        MouseWheelInput.field_b = PendingScoreLookup.field_k[param1];
         u.field_j = ModalDialogHost.field_C[param1];
         if (param0 == -29828) {
           ad.field_b = gm.field_k[param1];
@@ -280,9 +280,9 @@ final class la extends ca {
     final static int a(int param0, boolean param1) {
         if (param1) {
           field_h = (RgbSprite) null;
-          return ge.field_d[2047 & param0];
+          return RasterProjectionViewport.field_d[2047 & param0];
         }
-        return ge.field_d[2047 & param0];
+        return RasterProjectionViewport.field_d[2047 & param0];
     }
 
     final static s b(boolean param0) {

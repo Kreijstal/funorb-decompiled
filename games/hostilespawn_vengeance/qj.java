@@ -48,7 +48,7 @@ final class qj extends IntrusiveNode {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3_ref = decompiledCaughtException;
             }
-            e.a(23148, param1);
+            MembershipExpansionPanel.updateBrowserNavigationLinks(23148, param1);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

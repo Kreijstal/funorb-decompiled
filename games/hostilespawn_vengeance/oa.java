@@ -71,7 +71,7 @@ final class oa {
           km.a((byte) var10, var7, var5, ni.field_c, var9, var6, (byte) var11, param0 + 17752, var4_int, var22, var8);
           var23 = (int)((double)var8 / 1.3);
           var24 = (int)((double)var9 / 1.3);
-          bh.a((byte) var10, HostileSpawn.field_E, (byte) var11, var23, var4_int, var5, var7, var24, var22, var6, 9233);
+          DualLinkNodeDeque.drawTaperedGradientStroke((byte) var10, HostileSpawn.field_E, (byte) var11, var23, var4_int, var5, var7, var24, var22, var6, 9233);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "oa.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
@@ -135,7 +135,7 @@ final class oa {
           if (var2 == null) {
             var2 = param1;
           }
-          var4 = (vb) (AccountNameAvailabilityValidator.field_t.a((long)var2.hashCode(), -30828));
+          var4 = (vb) (AccountNameAvailabilityValidator.field_t.findFirstWithKey((long)var2.hashCode(), -30828));
           while (var4 != null) {
             var8 = (CharSequence) ((Object) var4.field_Ib);
             var5 = mf.a(false, var8);
@@ -146,7 +146,7 @@ final class oa {
               stackIn_15_0 = var4;
               return stackIn_15_0;
             }
-            var4 = (vb) (AccountNameAvailabilityValidator.field_t.a(83));
+            var4 = (vb) (AccountNameAvailabilityValidator.field_t.findNextWithKey(83));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -179,8 +179,8 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
           while (AlphaWidgetContainer.e((byte) -79)) {
             im.field_e.processKeyInput(pj.field_e, SpriteBase.field_e, 80);
           }
-          if (dn.field_a != -1) {
-            var1_int = dn.field_a;
+          if (WeightedObjectCache.field_a != -1) {
+            var1_int = WeightedObjectCache.field_a;
             RadialSelectorWidget.a((byte) 122, -1);
             stackIn_6_0 = var1_int;
             return stackIn_6_0;

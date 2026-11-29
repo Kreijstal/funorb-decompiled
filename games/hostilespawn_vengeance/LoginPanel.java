@@ -331,7 +331,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           this.field_O = (EditableTextField) ((Object) new TextInputField(param0, (WidgetEventListener) (this), 100));
           this.field_L = (EditableTextField) ((Object) new TextInputField("", (WidgetEventListener) (this), 20));
           if (!this.field_G) {
-            this.field_K = new InteractiveWidget(cb.field_b, (WidgetEventListener) null);
+            this.field_K = new InteractiveWidget(DualLinkNodeHashTable.field_b, (WidgetEventListener) null);
             stackIn_18_1 = null;
             stackIn_18_2 = null;
             if (this.field_J) {
@@ -364,7 +364,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_P.field_h = (WidgetRenderer) ((Object) var6);
           }
           if (null != this.field_P) {
-            this.field_P.field_i = e.field_x;
+            this.field_P.field_i = MembershipExpansionPanel.field_x;
           }
           if (!this.field_G) {
             if (this.field_J) {

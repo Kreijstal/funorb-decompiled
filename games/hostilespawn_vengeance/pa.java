@@ -481,7 +481,7 @@ final class pa extends ql {
         var6 = HostileSpawn.field_I ? 1 : 0;
         var2 = -86 / ((param0 - 38) / 53);
         if (10 != ha.field_t) {
-          stackIn_14_0 = (ClientLookupTables.field_d != dn.field_i);
+          stackIn_14_0 = (ClientLookupTables.field_d != WeightedObjectCache.field_i);
           return stackIn_14_0;
         }
         if (100 >= ng.field_u) {
@@ -594,7 +594,7 @@ final class pa extends ql {
               }
               break regionExit1;
             }
-            if (ClientLookupTables.field_d != dn.field_i) {
+            if (ClientLookupTables.field_d != WeightedObjectCache.field_i) {
               CrossfadingMidiPcmStream.a(0, 1);
               LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, SocketArchiveNetworkClient.field_y[0]);
               this.field_k.field_d = -this.field_k.field_h + var3.field_g * 24 - 60;

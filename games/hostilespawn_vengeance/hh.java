@@ -53,8 +53,8 @@ final class hh {
         var9 = HostileSpawn.field_I ? 1 : 0;
         try {
           TextInputField.field_U = true;
-          be.field_e = param1;
-          if (be.field_e == 0) {
+          MenuSelectionInput.field_e = param1;
+          if (MenuSelectionInput.field_e == 0) {
             var3_int = fa.a(gf.field_c, cg.field_a, 113, lj.field_u, ne.field_p);
             var4 = var3_int + 3;
             FullscreenNoticeType.field_b = new int[var4];
@@ -73,7 +73,7 @@ final class hh {
             ByteArrayPoolSupport.field_d[var4 - 1] = IsaacGenerator.field_n;
             FullscreenNoticeType.field_b[var4 - 1] = 1;
             FullscreenFocusCanvas.field_k[1] = 5;
-          } else if (be.field_e == 1) {
+          } else if (MenuSelectionInput.field_e == 1) {
             var3_int = fa.a(gf.field_c, cg.field_a, 105, lj.field_u, ne.field_p);
             var4 = var3_int + 2;
             ByteArrayPoolSupport.field_d = new String[var4];
@@ -89,8 +89,8 @@ final class hh {
             ByteArrayPoolSupport.field_d[var4 - 1] = IsaacGenerator.field_n;
             FullscreenNoticeType.field_b[-1 + var4] = 0;
             FullscreenFocusCanvas.field_k[0] = 5;
-          } else if (2 != be.field_e) {
-            if (be.field_e == 3) {
+          } else if (2 != MenuSelectionInput.field_e) {
+            if (MenuSelectionInput.field_e == 3) {
               if (gf.field_b.privilegedTasksEnabled) {
                 var3_int = fa.a(gf.field_c, cg.field_a, 98, lj.field_u, kc.field_e);
               } else {
@@ -110,7 +110,7 @@ final class hh {
               ByteArrayPoolSupport.field_d[var4 - 1] = IsaacGenerator.field_n;
               FullscreenNoticeType.field_b[-1 + var4] = 0;
               FullscreenFocusCanvas.field_k[0] = 5;
-            } else if (4 == be.field_e) {
+            } else if (4 == MenuSelectionInput.field_e) {
               var3_int = fa.a(gf.field_c, cg.field_a, param0 ^ 119, lj.field_u, ha.field_y);
               var4 = 2 + var3_int;
               FullscreenNoticeType.field_b = new int[var4];
@@ -127,7 +127,7 @@ final class hh {
               FullscreenNoticeType.field_b[-1 + var4] = 0;
               FullscreenFocusCanvas.field_k[0] = 5;
             } else {
-              if (5 != be.field_e) {
+              if (5 != MenuSelectionInput.field_e) {
                 throw new IllegalArgumentException();
               }
               var3_int = fa.a(gf.field_c, cg.field_a, 62, lj.field_u, InteractiveWidget.field_y);
@@ -233,7 +233,7 @@ final class hh {
               }
               stackIn_81_0[stackIn_81_1] = stackIn_82_2;
             }
-            fj.field_Rb = hn.correctedCurrentTimeMillis((byte) 80);
+            VerticalScrollbar.field_Rb = hn.correctedCurrentTimeMillis((byte) 80);
           }
           NameSuggestionsPanel.field_F.field_b = FullscreenFocusCanvas.field_k.length;
           var3_intLifetime1 = 0;
@@ -245,7 +245,7 @@ final class hh {
               var3_intLifetime1 = var5Lifetime1;
             }
           }
-          if (be.field_e == 2) {
+          if (MenuSelectionInput.field_e == 2) {
             var10 = EmailFormatValidator.field_o;
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var5Lifetime2 < var10.length; var5Lifetime2++) {
@@ -300,10 +300,10 @@ final class hh {
             }
             var4Lifetime3++;
           }
-          if (2 == be.field_e) {
-            NameSuggestionsPanel.field_F.a(param2, 0, -1, -1);
+          if (2 == MenuSelectionInput.field_e) {
+            NameSuggestionsPanel.field_F.initializeSelection(param2, 0, -1, -1);
           } else {
-            NameSuggestionsPanel.field_F.a(param2, 0, sd.a(2, j.field_c, CachedArchiveSource.field_m), 0);
+            NameSuggestionsPanel.field_F.initializeSelection(param2, 0, sd.a(2, j.field_c, CachedArchiveSource.field_m), 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

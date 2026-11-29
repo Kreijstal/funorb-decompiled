@@ -31,8 +31,8 @@ abstract class lj extends DualLinkNode {
           var1_int = 0;
           var2 = 0;
           while (AlphaWidgetContainer.e((byte) 73)) {
-            NameSuggestionsPanel.field_F.c(0);
-            if (NameSuggestionsPanel.field_F.b(0)) {
+            NameSuggestionsPanel.field_F.handlePreviousNextKey(0);
+            if (NameSuggestionsPanel.field_F.isActivationRequested(0)) {
               var1_int = 1;
             }
             if (13 != pj.field_e) {
@@ -40,8 +40,8 @@ abstract class lj extends DualLinkNode {
             }
             var2 = 1;
           }
-          NameSuggestionsPanel.field_F.a((byte) -102, sd.a(2, j.field_c, CachedArchiveSource.field_m), sd.a(2, ec.field_a, rc.field_b));
-          if (NameSuggestionsPanel.field_F.b(0)) {
+          NameSuggestionsPanel.field_F.updatePointerSelection((byte) -102, sd.a(2, j.field_c, CachedArchiveSource.field_m), sd.a(2, ec.field_a, rc.field_b));
+          if (NameSuggestionsPanel.field_F.isActivationRequested(0)) {
             var1_int = 1;
           }
           var3 = 0;
@@ -52,8 +52,8 @@ abstract class lj extends DualLinkNode {
               var3 != 5) {
               var4 = -61 % ((param0 - 31) / 58);
               if (var3 == 0 &&
-                be.field_e == 2) {
-                var5 = hn.correctedCurrentTimeMillis((byte) 80) - fj.field_Rb;
+                MenuSelectionInput.field_e == 2) {
+                var5 = hn.correctedCurrentTimeMillis((byte) 80) - VerticalScrollbar.field_Rb;
                 var7 = (int)((-var5 + 10999L) / 1000L);
                 if (var7 <= 0) {
                   var3 = 2;
@@ -65,14 +65,14 @@ abstract class lj extends DualLinkNode {
             pk.g(-89);
           } else {
             if (var2 != 0 &&
-              be.field_e != 2) {
+              MenuSelectionInput.field_e != 2) {
               pk.g(-61);
             }
           }
           var4Lifetime1 = -61 % ((param0 - 31) / 58);
           if (var3 == 0 &&
-            be.field_e == 2) {
-            var5Lifetime1 = hn.correctedCurrentTimeMillis((byte) 80) - fj.field_Rb;
+            MenuSelectionInput.field_e == 2) {
+            var5Lifetime1 = hn.correctedCurrentTimeMillis((byte) 80) - VerticalScrollbar.field_Rb;
             var7Lifetime1 = (int)((-var5Lifetime1 + 10999L) / 1000L);
             if (var7Lifetime1 <= 0) {
               var3 = 2;

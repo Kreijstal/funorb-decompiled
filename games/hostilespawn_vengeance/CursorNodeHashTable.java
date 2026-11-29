@@ -301,7 +301,7 @@ final class CursorNodeHashTable {
 
     final static String a(byte param0) {
         if (DropTargetWidgetContainer.field_I == ti.field_b) {
-          return fj.field_Sb;
+          return VerticalScrollbar.field_Sb;
         }
         if (!c.field_a.d((byte) -59)) {
           return c.field_a.a((byte) -34);

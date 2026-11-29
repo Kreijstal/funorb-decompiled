@@ -19,7 +19,7 @@ final class AchievementNotification extends IntrusiveNode {
           return false;
         }
         if (VolumeRampingMidiPcmStream.field_U[param1] == 3 &&
-          f.a((byte) 119)) {
+          CheckboxWidgetRenderer.queuePendingSoundSample((byte) 119)) {
           eh.field_c.playSample(TextInputField.field_V[36], 100, uh.field_i);
         }
         if (NetworkGameClient.field_u > 0) {
@@ -141,15 +141,15 @@ final class AchievementNotification extends IntrusiveNode {
         var19 = HostileSpawn.field_I ? 1 : 0;
         try {
           if (param3 >= 0 &&
-            ge.field_f > param5) {
+            RasterProjectionViewport.field_f > param5) {
             if (param8 < 0 &&
               param7 < 0 &&
               param4 < 0) {
               return;
             }
-            if (param8 >= ge.field_h &&
-              param7 >= ge.field_h &&
-              param4 >= ge.field_h) {
+            if (param8 >= RasterProjectionViewport.field_h &&
+              param7 >= RasterProjectionViewport.field_h &&
+              param4 >= RasterProjectionViewport.field_h) {
               return;
             }
             var14 = param3 - param5;
@@ -211,14 +211,14 @@ final class AchievementNotification extends IntrusiveNode {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var16Lifetime2 = ge.field_e[param5];
+                var16Lifetime2 = RasterProjectionViewport.field_e[param5];
                 while (param5 < param6) {
                   var17 = var9_int >> 16;
-                  if (ge.field_h > var17) {
+                  if (RasterProjectionViewport.field_h > var17) {
                     var18 = -(var9_int >> 16) + (var10 >> 16);
                     if (var18 != 0) {
-                      if (ge.field_h <= var17 + var18) {
-                        var18 = -1 + ge.field_h - var17;
+                      if (RasterProjectionViewport.field_h <= var17 + var18) {
+                        var18 = -1 + RasterProjectionViewport.field_h - var17;
                       }
                       if (0 <= var17) {
                         AlphaWidgetContainer.a(param0, var18, -1, param2, var16Lifetime2 + var17);
@@ -227,13 +227,13 @@ final class AchievementNotification extends IntrusiveNode {
                       }
                     } else {
                       if (var17 >= 0 &&
-                        ge.field_h > var17) {
+                        RasterProjectionViewport.field_h > var17) {
                         AlphaWidgetContainer.a(param0, var18, -1, param2, var17 + var16Lifetime2);
                       }
                     }
                   }
                   param5++;
-                  if (ge.field_f <= param5) {
+                  if (RasterProjectionViewport.field_f <= param5) {
                     return;
                   }
                   var9_int = var9_int + var11;
@@ -265,14 +265,14 @@ final class AchievementNotification extends IntrusiveNode {
             if (param1) {
               AchievementNotification.c(14);
             }
-            var15Lifetime1 = ge.field_e[param5];
+            var15Lifetime1 = RasterProjectionViewport.field_e[param5];
             while (param5 < param3) {
               var16Lifetime1 = var9_int >> 16;
-              if (ge.field_h > var16Lifetime1) {
+              if (RasterProjectionViewport.field_h > var16Lifetime1) {
                 var17Lifetime1 = -(var9_int >> 16) + (var10 >> 16);
                 if (var17Lifetime1 != 0) {
-                  if (ge.field_h <= var17Lifetime1 + var16Lifetime1) {
-                    var17Lifetime1 = -var16Lifetime1 + (ge.field_h - 1);
+                  if (RasterProjectionViewport.field_h <= var17Lifetime1 + var16Lifetime1) {
+                    var17Lifetime1 = -var16Lifetime1 + (RasterProjectionViewport.field_h - 1);
                   }
                   if (var16Lifetime1 < 0) {
                     AlphaWidgetContainer.a(param0, var17Lifetime1 + var16Lifetime1, -1, param2, var15Lifetime1);
@@ -281,13 +281,13 @@ final class AchievementNotification extends IntrusiveNode {
                   }
                 } else {
                   if (var16Lifetime1 >= 0 &&
-                    var16Lifetime1 < ge.field_h) {
+                    var16Lifetime1 < RasterProjectionViewport.field_h) {
                     AlphaWidgetContainer.a(param0, var17Lifetime1, -1, param2, var16Lifetime1 + var15Lifetime1);
                   }
                 }
               }
               param5++;
-              if (ge.field_f <= param5) {
+              if (RasterProjectionViewport.field_f <= param5) {
                 return;
               }
               var15Lifetime1 = var15Lifetime1 + SoftwareRasterizer.field_e;

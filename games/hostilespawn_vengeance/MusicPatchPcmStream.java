@@ -237,7 +237,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = vj.a("loginm2", 24);
                 if (var2 != null) {
-                  fl.field_d = PcmResampler.a(127, var2);
+                  IntrusiveDequeCursor.field_d = PcmResampler.a(127, var2);
                 }
                 var2 = vj.a("loginm1", 24);
                 if (null != var2) {
@@ -1216,7 +1216,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = vj.a("invaliduserorpass", 24);
                 if (null != var2) {
-                  de.field_m = PcmResampler.a(123, var2);
+                  PendingScoreLookup.field_m = PcmResampler.a(123, var2);
                 }
                 var2 = vj.a("pleasetryagain", 24);
                 if (var2 != null) {
@@ -1260,7 +1260,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = vj.a("login", 24);
                 if (var2 != null) {
-                  cb.field_b = PcmResampler.a(126, var2);
+                  DualLinkNodeHashTable.field_b = PcmResampler.a(126, var2);
                 }
                 var2 = vj.a("goback", 24);
                 if (null != var2) {
@@ -1690,7 +1690,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = vj.a("login_create_tooltip", 24);
                 if (var2 != null) {
-                  e.field_x = PcmResampler.a(124, var2);
+                  MembershipExpansionPanel.field_x = PcmResampler.a(124, var2);
                 }
                 var2 = vj.a("login_justplay_tooltip", 24);
                 if (var2 != null) {

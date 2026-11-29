@@ -141,19 +141,19 @@ final class jc {
     }
 
     final static AccountServiceResult pollAccountCreationResult(boolean param0) {
-        if (DropTargetWidgetContainer.field_I == e.field_q) {
+        if (DropTargetWidgetContainer.field_I == MembershipExpansionPanel.field_q) {
           throw new IllegalStateException();
         }
         if (param0) {
           field_a = (RgbSprite) null;
           if (DropTargetWidgetContainer.field_I == BoundedRandomAccessFile.field_b) {
-            DropTargetWidgetContainer.field_I = e.field_q;
+            DropTargetWidgetContainer.field_I = MembershipExpansionPanel.field_q;
             return ValidationStatusIcon.field_H;
           }
           return null;
         }
         if (DropTargetWidgetContainer.field_I == BoundedRandomAccessFile.field_b) {
-          DropTargetWidgetContainer.field_I = e.field_q;
+          DropTargetWidgetContainer.field_I = MembershipExpansionPanel.field_q;
           return ValidationStatusIcon.field_H;
         }
         return null;

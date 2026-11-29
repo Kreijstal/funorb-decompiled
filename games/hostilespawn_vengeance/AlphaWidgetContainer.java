@@ -50,7 +50,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             var8 = new RgbSprite(this.field_A.field_s, this.field_A.field_x);
             sb.a(var8, -125);
             this.field_A.drawWidget(0, 0, (byte) 60, param3);
-            eh.b(false);
+            eh.popRasterState(false);
             var8.drawWithOpacity(this.field_v + param1, param0 + this.field_m, this.field_D);
             return;
           }
@@ -64,7 +64,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           var9 = new RgbSprite(this.field_A.field_s, this.field_A.field_x);
           sb.a(var9, -125);
           this.field_A.drawWidget(0, 0, (byte) 60, param3);
-          eh.b(false);
+          eh.popRasterState(false);
           var9.drawWithOpacity(this.field_v + param1, param0 + this.field_m, this.field_D);
           return;
         }

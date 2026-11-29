@@ -81,7 +81,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           sb.a(ng.field_s, -121);
         }
         var14.drawRotatedAboutBilinear(112, 144, var14.field_u << 4, var14.field_r << 4, -this.field_M << 10, 4096);
-        eh.b(false);
+        eh.popRasterState(false);
         ng.field_s.drawAdditive(-var14.field_u + var5, var6 - var14.field_r, 256);
         return;
     }
@@ -258,8 +258,8 @@ final class ValidationStatusIcon extends InteractiveWidget {
         int var14Lifetime1Lifetime1;
         var20 = HostileSpawn.field_I ? 1 : 0;
         try {
-          if (e.field_z > 0) {
-            e.field_z = e.field_z - 1;
+          if (MembershipExpansionPanel.field_z > 0) {
+            MembershipExpansionPanel.field_z = MembershipExpansionPanel.field_z - 1;
           }
           if (0 < ClientLookupTables.field_a) {
             ClientLookupTables.field_a = ClientLookupTables.field_a - 1;
@@ -331,8 +331,8 @@ final class ValidationStatusIcon extends InteractiveWidget {
               }
             }
           }
-          if (0 < bh.field_d) {
-            bh.field_d = bh.field_d - 1;
+          if (0 < DualLinkNodeDeque.field_d) {
+            DualLinkNodeDeque.field_d = DualLinkNodeDeque.field_d - 1;
           }
           if (rf.field_f > 0) {
             rf.field_f = rf.field_f - 1;

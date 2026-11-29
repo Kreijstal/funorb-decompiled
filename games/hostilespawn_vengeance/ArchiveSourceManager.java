@@ -490,7 +490,7 @@ final class ArchiveSourceManager {
         if (param0 != 24) {
           ArchiveSourceManager.a('ﾊ', false);
         }
-        return bi.field_c[fl.d(-97)];
+        return bi.field_c[IntrusiveDequeCursor.getPlayerRankIndex(-97)];
     }
 
     final static boolean a(char param0, boolean param1) {

@@ -41,7 +41,7 @@ final class TextLineMetrics {
           kl.field_a = param1;
         }
         if (!(i.field_f <= param1)) {
-          bh.field_e = param1;
+          DualLinkNodeDeque.field_e = param1;
         }
         StandardContentDialog.field_mb[SingleChildWidgetContainer.field_z] = param5;
         og.field_b[SingleChildWidgetContainer.field_z] = param3;
@@ -52,8 +52,8 @@ final class TextLineMetrics {
         }
         int var7 = var6 == 0 ? 0 : 1000 * param5 / var6;
         TextFieldValidator.field_n[SingleChildWidgetContainer.field_z] = var7;
-        if (var7 < bh.field_e) {
-          bh.field_e = var7;
+        if (var7 < DualLinkNodeDeque.field_e) {
+          DualLinkNodeDeque.field_e = var7;
         }
         if (kl.field_a < var7) {
           kl.field_a = var7;

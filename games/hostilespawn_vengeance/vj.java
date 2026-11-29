@@ -288,7 +288,7 @@ final class vj extends ql {
           this.field_l = true;
         }
         if (this.field_n >= 0 &&
-          dn.field_i != ClientLookupTables.field_d) {
+          WeightedObjectCache.field_i != ClientLookupTables.field_d) {
           this.field_i = null;
           this.field_m = this.field_m + 1;
           ImageProducerRasterBuffer.field_p = ImageProducerRasterBuffer.field_p - 1;

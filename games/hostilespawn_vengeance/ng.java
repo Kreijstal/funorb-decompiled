@@ -35,7 +35,7 @@ final class ng extends IntrusiveNode {
           if (param5 != -8625) {
             ng.clearStaticReferences(-53);
           }
-          if (DropTargetWidgetContainer.field_I != e.field_q) {
+          if (DropTargetWidgetContainer.field_I != MembershipExpansionPanel.field_q) {
             return false;
           }
           var8 = new AccountCreationResultPanel(im.field_e, param0);
@@ -45,7 +45,7 @@ final class ng extends IntrusiveNode {
             return true;
           }
           cg.field_e = param4;
-          fj.field_Sb = param6;
+          VerticalScrollbar.field_Sb = param6;
           DialogMessagePane.field_G = param3;
           DropTargetWidgetContainer.field_I = ti.field_b;
           ValidationStatusIcon.field_H = null;

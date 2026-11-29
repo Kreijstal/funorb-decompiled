@@ -40,7 +40,7 @@ final class MusicPatchEnvelope {
         try {
           var1 = new RgbSprite(540, 140);
           sb.a(var1, -118);
-          ge.b();
+          RasterProjectionViewport.useRasterClip();
           SoftwareRasterizer.clearRaster();
           tk.field_e = 0;
           uc.b(-40);
@@ -55,7 +55,7 @@ final class MusicPatchEnvelope {
           }
           ti.field_c.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          eh.b(false);
+          eh.popRasterState(false);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "pl.C(" + param0 + ')');
         }

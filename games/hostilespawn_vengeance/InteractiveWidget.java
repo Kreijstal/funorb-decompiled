@@ -32,7 +32,7 @@ class InteractiveWidget extends UiWidget {
           }
           if (BoundedRandomAccessFile.field_b == ki.field_f &&
             param0.equals(uh.field_g)) {
-            ki.field_f = e.field_q;
+            ki.field_f = MembershipExpansionPanel.field_q;
             stackIn_11_0 = nl.field_a;
             return stackIn_11_0;
           }
