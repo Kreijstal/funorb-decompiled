@@ -92,7 +92,7 @@ abstract class MouseWheelInput {
 
     final static void a(byte param0) {
         BitPacketBuffer var2 = null;
-        ji var1 = (ji) (FrameTimer.field_d.beginBackward(9272));
+        ServiceLookupRequest var1 = (ServiceLookupRequest) (FrameTimer.field_d.beginBackward(9272));
         if (var1 == null) {
           WidgetContainer.closeAccountConnection(-17464);
           return;

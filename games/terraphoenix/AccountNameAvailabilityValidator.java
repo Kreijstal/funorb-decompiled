@@ -132,7 +132,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             DequeCursor.field_f.drawImage(param2, param0, var4, 101);
             if (param3 <= 103) {
               var5 = (byte[]) null;
-              AccountNameAvailabilityValidator.a(95, (PacketBuffer) null, (byte) 67, (java.math.BigInteger) null, (java.math.BigInteger) null, 39, (byte[]) null);
+              AccountNameAvailabilityValidator.writeEncryptedCredentialBlock(95, (PacketBuffer) null, (byte) 67, (java.math.BigInteger) null, (java.math.BigInteger) null, 39, (byte[]) null);
             }
             var4.dispose();
             return;
@@ -156,7 +156,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void e(byte param0) {
+    final static void settleClientDialogs(byte param0) {
         if (AlphaWidgetContainer.field_I != null) {
           AlphaWidgetContainer.field_I.snapAndPruneDialogs((byte) -28);
           if (vi.field_n == null) {
@@ -203,7 +203,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, PacketBuffer param1, byte param2, java.math.BigInteger param3, java.math.BigInteger param4, int param5, byte[] param6) {
+    final static void writeEncryptedCredentialBlock(int param0, PacketBuffer param1, byte param2, java.math.BigInteger param3, java.math.BigInteger param4, int param5, byte[] param6) {
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -304,7 +304,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         return var2Lifetime1;
     }
 
-    final static void a(int param0, CampaignSaveRequest param1, int param2) {
+    final static void writeCampaignSaveRequest(int param0, CampaignSaveRequest param1, int param2) {
         int var4 = 0;
         BitPacketBuffer var5 = TextFieldValidator.field_l;
         BitPacketBuffer var3 = var5;
@@ -331,7 +331,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    public static void f(byte param0) {
+    public static void clearClientPacketStatics(byte param0) {
         field_q = null;
         field_p = null;
         if (param0 == -48) {
@@ -340,7 +340,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           return;
         }
         byte[] var2 = (byte[]) null;
-        AccountNameAvailabilityValidator.a(-110, (PacketBuffer) null, (byte) 46, (java.math.BigInteger) null, (java.math.BigInteger) null, -122, (byte[]) null);
+        AccountNameAvailabilityValidator.writeEncryptedCredentialBlock(-110, (PacketBuffer) null, (byte) 46, (java.math.BigInteger) null, (java.math.BigInteger) null, -122, (byte[]) null);
         field_n = null;
         field_r = null;
     }

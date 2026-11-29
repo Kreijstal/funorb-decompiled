@@ -38,7 +38,7 @@ final class FullscreenNoticeType {
           return false;
         }
         if (!ResizableModalDialog.field_R) {
-          return !DelayedGamePacket.c((byte) 91) ? true : false;
+          return !DelayedGamePacket.isGameSessionConnected((byte) 91) ? true : false;
         }
         return false;
     }

@@ -119,7 +119,7 @@ public final class Terraphoenix extends GameShell {
           if (EquipmentInstance.field_f != 0) {
             ArchiveIndex.field_e = ArchiveIndex.field_e + (EquipmentInstance.field_e + DisplayMode.field_j);
             AsyncUrlDownload.field_a = AsyncUrlDownload.field_a + 1;
-            oe.field_c = oe.field_c + DisplayMode.field_j;
+            QuickChatPhraseRepository.field_c = QuickChatPhraseRepository.field_c + DisplayMode.field_j;
           }
           if (ClientSharedState.field_b != null &&
             ClientSharedState.field_b.field_d) {
@@ -155,14 +155,14 @@ public final class Terraphoenix extends GameShell {
                 if (stackIn_70_0 <= -10) {
                   continue;
                 }
-                if (lf.field_c == 84 ||
-                  lf.field_c == 13) {
+                if (KeyboardState.field_c == 84 ||
+                  KeyboardState.field_c == 13) {
                   ProxyAuthenticationRequiredException.field_g = 20;
                   TextLayout.field_b = false;
                   MusicPatch.playIndexedSoundEffectWithIntGuard(79, 34);
                 }
-                if (lf.field_c == 97 ||
-                  lf.field_c == 99) {
+                if (KeyboardState.field_c == 97 ||
+                  KeyboardState.field_c == 99) {
                   MusicPatch.playIndexedSoundEffectWithIntGuard(53, 24);
                   ProxyAuthenticationRequiredException.field_g = 20;
                   ea.field_o = ea.field_o + 1;
@@ -170,8 +170,8 @@ public final class Terraphoenix extends GameShell {
                     ea.field_o = ea.field_o - RadialSelectorWidget.g(-125);
                   }
                 }
-                if (lf.field_c != 96 &&
-                  lf.field_c != 98) {
+                if (KeyboardState.field_c != 96 &&
+                  KeyboardState.field_c != 98) {
                   continue;
                 }
                 MusicPatch.playIndexedSoundEffectWithIntGuard(68, 25);
@@ -496,7 +496,7 @@ public final class Terraphoenix extends GameShell {
               stackIn_273_3 = (ge.field_e != 0);
               stackIn_276_4 = 98;
               stackIn_277_5 = (TutorialText.field_a != 0);
-              var3Lifetime1 = stackIn_272_0 + ((BinaryBitmapFont) (Object) stackIn_272_1).lineCount(((StringBuilder) (Object) stackIn_272_2).append(oe.getSaveResultsLoginPromptWithIntGuard(stackIn_273_3, stackIn_276_4, stackIn_277_5, false)).toString(), 310) * 14;
+              var3Lifetime1 = stackIn_272_0 + ((BinaryBitmapFont) (Object) stackIn_272_1).lineCount(((StringBuilder) (Object) stackIn_272_2).append(QuickChatPhraseRepository.getSaveResultsLoginPromptWithIntGuard(stackIn_273_3, stackIn_276_4, stackIn_277_5, false)).toString(), 310) * 14;
               var3Lifetime1 += 24;
               if (this.drawTextMenuButtonAndTestPointer(false, 224, (byte) -44, var3Lifetime1, FullscreenFocusCanvas.field_c) &&
                 1 == DiskArchiveRequest.field_I) {
@@ -506,7 +506,7 @@ public final class Terraphoenix extends GameShell {
               var3Lifetime1 += 24;
               if (this.drawTextMenuButtonAndTestPointer(false, 224, (byte) -44, var3Lifetime1, vf.field_b) &&
                 DiskArchiveRequest.field_I == 1) {
-                oe.field_c = oe.field_c - ge.field_e;
+                QuickChatPhraseRepository.field_c = QuickChatPhraseRepository.field_c - ge.field_e;
                 TutorialText.field_a = 0;
                 ge.field_e = 0;
                 DisplayNameSelectionPanel.field_H = 0;
@@ -601,7 +601,7 @@ public final class Terraphoenix extends GameShell {
             }
             while (true) {
               if (DefaultTextWidgetRenderer.d(1)) {
-                if (lf.field_c != 13) {
+                if (KeyboardState.field_c != 13) {
                   continue;
                 }
                 if (this.field_Bb != 0 &&
@@ -814,92 +814,92 @@ public final class Terraphoenix extends GameShell {
             }
           }
           if (0 == ConfirmedEmailAvailabilityValidator.field_q) {
-            if (gd.field_c == 0) {
-              this.field_bb = jh.field_l[0];
+            if (AccountIdentifier.field_c == 0) {
+              this.field_bb = CampaignDataRequest.field_l[0];
             }
-            if (1 == gd.field_c) {
-              this.field_bb = jh.field_l[1];
+            if (1 == AccountIdentifier.field_c) {
+              this.field_bb = CampaignDataRequest.field_l[1];
             }
-            if (gd.field_c == 2) {
-              this.field_bb = jh.field_l[2];
+            if (AccountIdentifier.field_c == 2) {
+              this.field_bb = CampaignDataRequest.field_l[2];
             }
-            if (gd.field_c == 3) {
-              this.field_bb = jh.field_l[3];
+            if (AccountIdentifier.field_c == 3) {
+              this.field_bb = CampaignDataRequest.field_l[3];
             }
-            if (gd.field_c == 4) {
-              this.field_bb = jh.field_l[4];
+            if (AccountIdentifier.field_c == 4) {
+              this.field_bb = CampaignDataRequest.field_l[4];
             }
           }
           if (1 == ConfirmedEmailAvailabilityValidator.field_q) {
             boolean decompiledSharedTail2 = !(0 >= me.field_o);
             if (!decompiledSharedTail2) {
-              this.field_bb = jh.field_l[9];
+              this.field_bb = CampaignDataRequest.field_l[9];
               decompiledSharedTail2 = (var8 != 0);
             }
             if (decompiledSharedTail2) {
-              if (gd.field_c == 0) {
-                this.field_bb = jh.field_l[5];
+              if (AccountIdentifier.field_c == 0) {
+                this.field_bb = CampaignDataRequest.field_l[5];
               }
-              if (1 == gd.field_c) {
-                this.field_bb = jh.field_l[6];
+              if (1 == AccountIdentifier.field_c) {
+                this.field_bb = CampaignDataRequest.field_l[6];
               }
-              if (gd.field_c == 2) {
-                this.field_bb = jh.field_l[7];
+              if (AccountIdentifier.field_c == 2) {
+                this.field_bb = CampaignDataRequest.field_l[7];
               }
-              if (gd.field_c == 3) {
-                this.field_bb = jh.field_l[8];
+              if (AccountIdentifier.field_c == 3) {
+                this.field_bb = CampaignDataRequest.field_l[8];
               }
             }
           }
           if (ConfirmedEmailAvailabilityValidator.field_q == 2) {
-            if (gd.field_c == 0) {
-              this.field_bb = jh.field_l[10];
+            if (AccountIdentifier.field_c == 0) {
+              this.field_bb = CampaignDataRequest.field_l[10];
             }
-            if (gd.field_c == 1) {
-              this.field_bb = jh.field_l[11];
+            if (AccountIdentifier.field_c == 1) {
+              this.field_bb = CampaignDataRequest.field_l[11];
             }
           }
           if (3 == ConfirmedEmailAvailabilityValidator.field_q) {
-            if (gd.field_c == 0) {
-              this.field_bb = jh.field_l[12];
+            if (AccountIdentifier.field_c == 0) {
+              this.field_bb = CampaignDataRequest.field_l[12];
             }
-            if (gd.field_c == 1) {
-              this.field_bb = jh.field_l[13];
+            if (AccountIdentifier.field_c == 1) {
+              this.field_bb = CampaignDataRequest.field_l[13];
             }
-            if (gd.field_c == 2) {
-              this.field_bb = jh.field_l[14];
+            if (AccountIdentifier.field_c == 2) {
+              this.field_bb = CampaignDataRequest.field_l[14];
             }
           }
           if (ConfirmedEmailAvailabilityValidator.field_q == 4) {
-            if (0 == gd.field_c &&
+            if (0 == AccountIdentifier.field_c &&
               500 > this.field_mb) {
               this.field_mb = 500;
             }
             this.field_bb = "";
-            if (gd.field_c == 1) {
+            if (AccountIdentifier.field_c == 1) {
               this.field_mb = this.field_mb + 1;
               if (this.field_mb < 500 &&
                 this.field_mb > 256) {
                 this.field_mb = 500;
               }
             }
-            if (gd.field_c == 3) {
-              this.field_bb = jh.field_l[15];
+            if (AccountIdentifier.field_c == 3) {
+              this.field_bb = CampaignDataRequest.field_l[15];
             }
-            if (gd.field_c == 2) {
+            if (AccountIdentifier.field_c == 2) {
             }
           }
           if (ConfirmedEmailAvailabilityValidator.field_q == -1) {
-            this.field_bb = jh.field_l[16];
+            this.field_bb = CampaignDataRequest.field_l[16];
           }
           if (-2 == ConfirmedEmailAvailabilityValidator.field_q) {
-            this.field_bb = jh.field_l[17];
+            this.field_bb = CampaignDataRequest.field_l[17];
           }
           if (ConfirmedEmailAvailabilityValidator.field_q == -3) {
-            this.field_bb = jh.field_l[18];
+            this.field_bb = CampaignDataRequest.field_l[18];
           }
           if (-4 == ConfirmedEmailAvailabilityValidator.field_q) {
-            this.field_bb = jh.field_l[19];
+            this.field_bb = CampaignDataRequest.field_l[19];
           }
           PcmPlayerPump.field_h = 8 + 16 * AccountRequestState.field_f.lineCount(this.field_bb, 484);
           if (ProxyAuthenticationRequiredException.field_f < PcmPlayerPump.field_h) {
@@ -1026,7 +1026,7 @@ public final class Terraphoenix extends GameShell {
               DisplayMode.field_j < 632 &&
               (548 - PcmResampler.field_g.field_t) > MouseWheelInput.field_b) {
               this.field_mb = 500;
-              gd.field_c = 10;
+              AccountIdentifier.field_c = 10;
               MusicPatch.playIndexedSoundEffectWithIntGuard(64, 33);
             }
           }
@@ -1037,20 +1037,20 @@ public final class Terraphoenix extends GameShell {
               decompiledSharedTail0 = (var8 != 0);
             }
             if (decompiledSharedTail0) {
-              if (0 == gd.field_c) {
+              if (0 == AccountIdentifier.field_c) {
                 MusicPatch.playIndexedSoundEffectWithIntGuard(40, 81);
               }
-              if (gd.field_c == 1) {
+              if (AccountIdentifier.field_c == 1) {
                 MusicPatch.playIndexedSoundEffectWithIntGuard(23, 49);
               }
-              if (1 <= gd.field_c) {
+              if (1 <= AccountIdentifier.field_c) {
                 MusicPatch.playIndexedSoundEffectWithIntGuard(26, 24);
               }
             }
             this.field_cb = 0;
             this.field_mb = 0;
             this.field_ib = 0;
-            gd.field_c = gd.field_c + 1;
+            AccountIdentifier.field_c = AccountIdentifier.field_c + 1;
             if (null != TextHotspotBounds.field_m) {
               TextHotspotBounds.field_m.bindAsRenderTarget();
               SoftwareRasterizer.clearRaster();
@@ -1058,14 +1058,14 @@ public final class Terraphoenix extends GameShell {
             }
             SquadInventory.field_c = 32;
             if (ConfirmedEmailAvailabilityValidator.field_q == 0 &&
-              gd.field_c >= 5) {
+              AccountIdentifier.field_c >= 5) {
               ClientScreenState.field_i = 0;
             }
             boolean decompiledFrameRemainder0 = true;
             if (1 == ConfirmedEmailAvailabilityValidator.field_q) {
               if (me.field_o <= 0) {
                 ConfirmedEmailAvailabilityValidator.field_q = 0;
-                decompiledFrameRemainder0 = !(1 > gd.field_c);
+                decompiledFrameRemainder0 = !(1 > AccountIdentifier.field_c);
                 if (decompiledFrameRemainder0) {
                   ClientScreenState.field_i = 10;
                   if (ge.field_e == 0) {
@@ -1080,7 +1080,7 @@ public final class Terraphoenix extends GameShell {
                 }
               }
               if ((decompiledFrameRemainder0) &&
-                (gd.field_c >= 4)) {
+                (AccountIdentifier.field_c >= 4)) {
                 ClientScreenState.field_i = 1;
                 if (this.field_jb > 0) {
                   this.field_zb = new ResearchScreen();
@@ -1094,7 +1094,7 @@ public final class Terraphoenix extends GameShell {
               }
             }
             if (ConfirmedEmailAvailabilityValidator.field_q == 2 &&
-              gd.field_c >= 2) {
+              AccountIdentifier.field_c >= 2) {
               ClientScreenState.field_i = 1;
               if (this.field_jb > 0) {
                 this.field_zb = new ResearchScreen();
@@ -1103,7 +1103,7 @@ public final class Terraphoenix extends GameShell {
               }
             }
             if (ConfirmedEmailAvailabilityValidator.field_q == 3 &&
-              gd.field_c >= 3) {
+              AccountIdentifier.field_c >= 3) {
               ClientScreenState.field_i = 1;
               if (this.field_jb > 0) {
                 this.field_zb = new ResearchScreen();
@@ -1112,7 +1112,7 @@ public final class Terraphoenix extends GameShell {
               }
             }
             if (ConfirmedEmailAvailabilityValidator.field_q == 4 &&
-              gd.field_c >= 4) {
+              AccountIdentifier.field_c >= 4) {
               ClientScreenState.field_i = 10;
               ProxyAuthenticationRequiredException.field_g = 20;
               if (ge.field_e == 0) {
@@ -1176,22 +1176,22 @@ public final class Terraphoenix extends GameShell {
         RuntimeException var2 = null;
         try {
           if (0 == ConfirmedEmailAvailabilityValidator.field_q) {
-            jh.field_q[12].drawOpaque(0, 0);
+            CampaignDataRequest.field_q[12].drawOpaque(0, 0);
           }
           if (ConfirmedEmailAvailabilityValidator.field_q == 1) {
-            jh.field_q[14].drawOpaque(0, 0);
+            CampaignDataRequest.field_q[14].drawOpaque(0, 0);
           }
           if (ConfirmedEmailAvailabilityValidator.field_q == 2) {
-            jh.field_q[17].drawOpaque(0, 0);
+            CampaignDataRequest.field_q[17].drawOpaque(0, 0);
           }
           if (ConfirmedEmailAvailabilityValidator.field_q == 3) {
-            jh.field_q[19].drawOpaque(0, 0);
+            CampaignDataRequest.field_q[19].drawOpaque(0, 0);
           }
           if (!param0) {
             this.writePackedSixBitValue(10, (byte[]) null, 90);
           }
           if (ConfirmedEmailAvailabilityValidator.field_q == 4) {
-            jh.field_q[4].drawOpaque(0, 0);
+            CampaignDataRequest.field_q[4].drawOpaque(0, 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1209,7 +1209,7 @@ public final class Terraphoenix extends GameShell {
           if (bi.field_b != null) {
             bl.loadGameInterfaceText((byte) 96, bi.field_b);
             bi.field_b = null;
-            ea.a((byte) 47);
+            ea.resetFrameTimingHistory((byte) 47);
           }
           ab.field_a = va.openGameAssetArchive(1, -117);
           var2_int = -77 / ((param0 - 56) / 62);
@@ -1305,28 +1305,28 @@ public final class Terraphoenix extends GameShell {
           var4 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (!DefaultTextWidgetRenderer.d(1)))) {
-            if (34 == lf.field_c &&
+            if (34 == KeyboardState.field_c &&
               mm.field_e >= 2) {
               this.field_Cb = new LevelEditor();
             }
-            if (lf.field_c == 84) {
+            if (KeyboardState.field_c == 84) {
               var2_int = this.field_xb;
               var3 = 0;
               MusicPatch.playIndexedSoundEffectWithIntGuard(77, 33);
             }
-            if (97 == lf.field_c) {
+            if (97 == KeyboardState.field_c) {
               var3 = 1;
               var2_int = this.field_xb;
             }
-            if (lf.field_c == 96) {
+            if (KeyboardState.field_c == 96) {
               var2_int = this.field_xb;
               var3 = -1;
             }
-            if (98 == lf.field_c) {
+            if (98 == KeyboardState.field_c) {
               MusicPatch.playIndexedSoundEffectWithIntGuard(68, 25);
               var4 = -1;
             }
-            if (99 != lf.field_c) {
+            if (99 != KeyboardState.field_c) {
               continue;
             }
             var4 = 1;
@@ -1647,7 +1647,7 @@ public final class Terraphoenix extends GameShell {
                             }
                             lk.b(9407);
                             this.loadMenuAndBattleSprites(-2020);
-                            ea.a((byte) 47);
+                            ea.resetFrameTimingHistory((byte) 47);
                             return;
                           }
                           DualLinkNode.a(vf.formatNamedGroupLoadingProgress("", ValidationStatusWidget.field_S, aj.field_b, SecondaryNodeHashTable.field_a, param1 + 4757), (byte) -84, 45.0f);
@@ -1690,7 +1690,7 @@ public final class Terraphoenix extends GameShell {
               }
             }
             GrowableIntArray.field_a = null;
-            ea.a((byte) 47);
+            ea.resetFrameTimingHistory((byte) 47);
             return;
           }
           if (ArchiveNetworkClient.field_j != null) {
@@ -1706,7 +1706,7 @@ public final class Terraphoenix extends GameShell {
             ca.field_a[5] = MusicTrack.load(ArchiveNetworkClient.field_j, "", "terraphoenix_jingle_fail_high_scores");
             ca.field_a[6] = MusicTrack.load(ArchiveNetworkClient.field_j, "", "terraphoenix_jingle_mission_completed");
             ArchiveNetworkClient.field_j = null;
-            ea.a((byte) 47);
+            ea.resetFrameTimingHistory((byte) 47);
             return;
           }
           if (null == IntrusiveDeque.field_c) {
@@ -1738,10 +1738,10 @@ public final class Terraphoenix extends GameShell {
             } while (var6 == 0);
             if (!bk.isOfflineInterfaceActive(-25704)) {
               GuestPlayConfirmationForm.field_K = StatefulWidgetStyle.a(4, (byte) -117);
-              EditableTextField.field_M = AchievementProgressRequest.a(false, 6);
+              EditableTextField.field_M = AchievementProgressRequest.queueCampaignDataRequest(false, 6);
             }
             HighscorePlayerEntry.field_h = true;
-            ea.a((byte) 47);
+            ea.resetFrameTimingHistory((byte) 47);
             return;
           }
           DualLinkNode.a(AccountNameAvailabilityValidator.field_q, (byte) -74, 80.0f);
@@ -1783,7 +1783,7 @@ public final class Terraphoenix extends GameShell {
           }
           var4_ref = null;
           var3_ref = null;
-          ea.a((byte) 47);
+          ea.resetFrameTimingHistory((byte) 47);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -2063,7 +2063,7 @@ public final class Terraphoenix extends GameShell {
           }
           if (decompiledNaturalLoopExit0) {
             Archive.field_a = this.readPackedTwoBitValue(false, param0);
-            oe.field_c = oe.field_c - ge.field_e;
+            QuickChatPhraseRepository.field_c = QuickChatPhraseRepository.field_c - ge.field_e;
             ge.field_e = this.readPackedBits(param0, 20, -1);
             ArchiveIndex.field_e = ArchiveIndex.field_e - ge.field_e;
             qc.field_c = this.readPackedFourBitValue(param0, 127);
@@ -2289,7 +2289,7 @@ public final class Terraphoenix extends GameShell {
                     if (var13 >= 11) {
                       var14_ref = IterableNodeHashTable.field_d + GameLoginFlow.field_e + (-10 + var13);
                     } else {
-                      var14_ref = jh.field_h + GameLoginFlow.field_e + (-7 + var13);
+                      var14_ref = CampaignDataRequest.field_h + GameLoginFlow.field_e + (-7 + var13);
                     }
                   }
                 }
@@ -2430,7 +2430,7 @@ public final class Terraphoenix extends GameShell {
               this.field_xb = var11;
             }
             boolean decompiledFrameRemainder2 = true;
-            FrameTimer.field_f.drawRightAligned(qb.field_d, 320, var9, var8Lifetime5, 1);
+            FrameTimer.field_f.drawRightAligned(CampaignSaveQueue.field_d, 320, var9, var8Lifetime5, 1);
             FrameTimer.field_f.drawString("--------------", 320, var9, var8Lifetime5, 1);
             this.drawCenteredMenuText("|", 320 + AccountCreationResultPanel.field_sb * 100 / 128, var8Lifetime5, var9, 106);
             var11++;
@@ -3227,7 +3227,7 @@ public final class Terraphoenix extends GameShell {
                 if (stackIn_478_0 != null) {
                   MusicPatch.playIndexedSoundEffectWithIntGuard(62, 24);
                   while (true) {
-                    if (lf.field_c == 96) {
+                    if (KeyboardState.field_c == 96) {
                       while (true) {
                         fieldTemp$0 = this.field_qb - 1;
                         this.field_qb = this.field_qb - 1;
@@ -3241,7 +3241,7 @@ public final class Terraphoenix extends GameShell {
                       }
                       MusicPatch.playIndexedSoundEffectWithIntGuard(65, 25);
                     }
-                    if (lf.field_c == 13) {
+                    if (KeyboardState.field_c == 13) {
                       ClientScreenState.field_i = 1;
                       this.field_N.field_b = true;
                       MusicPatch.playIndexedSoundEffectWithIntGuard(105, 27);
@@ -3250,10 +3250,10 @@ public final class Terraphoenix extends GameShell {
                     if (!DefaultTextWidgetRenderer.d(1)) {
                       return;
                     }
-                    if (lf.field_c == 97) {
+                    if (KeyboardState.field_c == 97) {
                       break;
                     }
-                    if (lf.field_c == 69) {
+                    if (KeyboardState.field_c == 69) {
                       break;
                     }
                   }
@@ -3309,7 +3309,7 @@ public final class Terraphoenix extends GameShell {
                 var2_int = this.field_D - 1;
                 this.field_Eb = new String[1];
                 if (null == this.field_nb[var7_int]) {
-                  this.field_Eb[0] = kf.field_c;
+                  this.field_Eb[0] = LoginMethodPreference.field_c;
                 } else {
                   this.field_Eb[0] = SecondaryNodeDequeIterator.field_b + this.field_nb[var7_int].getRecruitNameWithRank(1);
                 }
@@ -3603,7 +3603,7 @@ public final class Terraphoenix extends GameShell {
             MouseWheelInput.field_b <= 334 &&
             this.field_nb[this.field_qb].field_i != null) {
             this.field_Eb = new String[1];
-            this.field_Eb[0] = lf.field_b;
+            this.field_Eb[0] = KeyboardState.field_b;
             if (0 != DiskArchiveRequest.field_I) {
               MusicPatch.playIndexedSoundEffectWithIntGuard(65, 25);
               dupTemp$12 = this.field_nb[this.field_qb].field_i.field_g;
@@ -3637,8 +3637,8 @@ public final class Terraphoenix extends GameShell {
             if (!DefaultTextWidgetRenderer.d(1)) {
               return;
             }
-            if (lf.field_c == 97 ||
-              lf.field_c == 69) {
+            if (KeyboardState.field_c == 97 ||
+              KeyboardState.field_c == 69) {
               while (true) {
                 fieldTemp$1Lifetime1 = this.field_qb + 1;
                 this.field_qb = this.field_qb + 1;
@@ -3653,7 +3653,7 @@ public final class Terraphoenix extends GameShell {
               }
               MusicPatch.playIndexedSoundEffectWithIntGuard(62, 24);
             }
-            if (lf.field_c == 96) {
+            if (KeyboardState.field_c == 96) {
               while (true) {
                 fieldTemp$0Lifetime1 = this.field_qb - 1;
                 this.field_qb = this.field_qb - 1;
@@ -3667,7 +3667,7 @@ public final class Terraphoenix extends GameShell {
               }
               MusicPatch.playIndexedSoundEffectWithIntGuard(65, 25);
             }
-            if (lf.field_c != 13) {
+            if (KeyboardState.field_c != 13) {
               continue;
             }
             ClientScreenState.field_i = 1;
@@ -3840,7 +3840,7 @@ public final class Terraphoenix extends GameShell {
             if (var12 == var8Lifetime2) {
               this.field_xb = var11;
             }
-            FrameTimer.field_f.drawRightAligned(qb.field_d, 320, var9, var8Lifetime2, 1);
+            FrameTimer.field_f.drawRightAligned(CampaignSaveQueue.field_d, 320, var9, var8Lifetime2, 1);
             FrameTimer.field_f.drawString("--------------", 320, var9, var8Lifetime2, 1);
             this.drawCenteredMenuText("|", 320 + 100 * AccountCreationResultPanel.field_sb / 128, var8Lifetime2, var9, 111);
             var9 = var9 + var10;
@@ -4051,7 +4051,7 @@ public final class Terraphoenix extends GameShell {
             var3 = 320;
             var4 = 240;
             this.drawMenuPanelGlow(-3407, var4, var3);
-            qb.field_c.drawOpaque(0, 0);
+            CampaignSaveQueue.field_c.drawOpaque(0, 0);
             var5 = 120 + 4 * FrameTimer.field_f.field_s / 2;
             SoftwareRasterizer.drawRectangleOutline(139, 345, 362, 82, 0);
             SoftwareRasterizer.drawRectangleOutlineAlpha(140, 346, 360, 80, wa.field_s, 128);
@@ -4228,7 +4228,7 @@ public final class Terraphoenix extends GameShell {
             this.drawInsetPanel(-64, 40, -86, -39, -72);
           }
           this.drawMenuScanlineDistortion((byte) 122);
-          qb.field_c.drawOpaque(0, 0);
+          CampaignSaveQueue.field_c.drawOpaque(0, 0);
           FrameTimer.field_e.drawOpaque(0, 439);
           var3Lifetime1 = 320;
           qh.field_b.draw(-(qh.field_b.field_r / 2) + var3Lifetime1, -qh.field_b.field_t + 476);
@@ -4283,12 +4283,12 @@ public final class Terraphoenix extends GameShell {
           dg.b(true);
           BrowserCookieSupport.clearMenuLayoutReferences(1000);
           i.clearStaticReferences(-21307);
-          qb.clearStaticReferences(-115);
+          CampaignSaveQueue.clearStaticReferences(-115);
           fg.clearStaticReferences((byte) -67);
           ed.clearStaticReferences((byte) 63);
           qc.clearClientServiceStatics(16711680);
           ai.clearStaticReferences(134217727);
-          dc.clearStaticReferences((byte) -117);
+          ChatMessage.clearStaticReferences((byte) -117);
           mm.clearStaticReferences(12797);
           ag.clearStaticReferences((byte) 96);
           ClientSharedState.clearStaticReferences(40);
@@ -4342,7 +4342,7 @@ public final class Terraphoenix extends GameShell {
           GuestPlayConfirmationForm.clearStaticReferences(4);
           LoginPanel.a(8);
           DisplayNameSelectionPanel.clearStaticReferences(-13271);
-          gd.clearStaticReferences(25284);
+          AccountIdentifier.clearStaticReferences(25284);
           TooltipTheme.resetStaticState((byte) 81);
           ArchiveIndex.resetStaticState((byte) 13);
           GzipDecompressor.clearStaticReferences(126);
@@ -4420,9 +4420,9 @@ public final class Terraphoenix extends GameShell {
           EquipmentCatalog.a(21);
           QuickChatPhrase.clearStaticReferences(true);
           vf.clearAccountFormStatics(29227);
-          oe.clearStaticReferences(-82);
+          QuickChatPhraseRepository.clearStaticReferences(-82);
           WeightedObjectCache.clearStaticReferences(1);
-          lf.clearKeyboardAndMenuStatics(true);
+          KeyboardState.clearKeyboardAndMenuStatics(true);
           sa.clearStaticReferences(false);
           ge.resetStaticState(-114);
           pb.clearRasterSnapshotPool(-22970);
@@ -4459,7 +4459,7 @@ public final class Terraphoenix extends GameShell {
           bl.a(false);
           NodeHashTableIterator.a(1);
           SecondaryNodeDequeIterator.clearStaticReferences(55);
-          ji.clearStaticReferences(19061);
+          ServiceLookupRequest.clearStaticReferences(19061);
           HighscoreQuery.c(105);
           ScoreSubmission.clearStaticReferences(6);
           HighscorePlayerEntry.clearStaticReferences(-113);
@@ -4473,7 +4473,7 @@ public final class Terraphoenix extends GameShell {
           ClientScreenState.clearStaticReferences(3);
           ArchiveLoadRequirement.clearNoticeMenuStatics(-1);
           AchievementUpdateRequest.resetStaticState((byte) 29);
-          jh.d((byte) -122);
+          CampaignDataRequest.clearCampaignRequestStatics((byte) -122);
           CampaignSaveRequest.clearStaticReferences((byte) -17);
           BattleMessage.clearStaticReferences(102);
           AccountRequestState.clearStaticReferences(8934);
@@ -4482,7 +4482,7 @@ public final class Terraphoenix extends GameShell {
           o.resetStaticState(0);
           DelayedGamePacket.clearStaticReferences(7876);
           DialogMessagePane.clearStaticReferences((byte) 124);
-          kf.clearStaticReferences((byte) -77);
+          LoginMethodPreference.clearStaticReferences((byte) -77);
           NumericNameCredentials.resetStaticState(-127);
           AlternateNumericNameCredentials.clearStaticReferences((byte) 53);
           TextNameCredentials.clearStaticReferences((byte) -118);
@@ -4492,7 +4492,7 @@ public final class Terraphoenix extends GameShell {
           vi.clearStaticReferences((byte) -113);
           WidgetStyleLayer.clearStaticReferences(-103);
           TextLineMetrics.clearStaticReferences(-119);
-          AccountNameAvailabilityValidator.f((byte) -48);
+          AccountNameAvailabilityValidator.clearClientPacketStatics((byte) -48);
           PasswordValidator.clearStaticReferences(104682000);
           EmailFormatValidator.clearStaticReferences(true);
           ConfirmedEmailAvailabilityValidator.g(0);
@@ -4651,10 +4651,10 @@ public final class Terraphoenix extends GameShell {
             if (0 != (1 & DisplayMode.field_j)) {
               ArchiveIndex.field_e = ArchiveIndex.field_e - this.field_X.field_H;
               if (var7 != 0) {
-                oe.field_c = oe.field_c + this.field_X.field_H;
+                QuickChatPhraseRepository.field_c = QuickChatPhraseRepository.field_c + this.field_X.field_H;
               }
             } else {
-              oe.field_c = oe.field_c + this.field_X.field_H;
+              QuickChatPhraseRepository.field_c = QuickChatPhraseRepository.field_c + this.field_X.field_H;
             }
             boolean decompiledFrameRemainder2 = true;
             boolean decompiledFrameCompleted0 = true;
@@ -4822,7 +4822,7 @@ public final class Terraphoenix extends GameShell {
                   ClientScreenState.field_i = 8;
                   this.field_ib = 0;
                   this.field_cb = 0;
-                  gd.field_c = 0;
+                  AccountIdentifier.field_c = 0;
                   ConfirmedEmailAvailabilityValidator.field_q = ConfirmedEmailAvailabilityValidator.field_q + 1;
                   this.field_mb = 0;
                   this.field_bb = null;
@@ -5043,9 +5043,9 @@ public final class Terraphoenix extends GameShell {
               if (var5 != 0) {
                 return;
               }
-              if (lf.field_c != 13) {
+              if (KeyboardState.field_c != 13) {
               }
-              this.field_X.handleBattleKey((byte) -106, lf.field_c);
+              this.field_X.handleBattleKey((byte) -106, KeyboardState.field_c);
             }
           }
           ClientScreenState.field_i = 6;
@@ -5118,7 +5118,7 @@ public final class Terraphoenix extends GameShell {
             if (AsyncUrlDownload.field_e[98]) {
               ArmorDefinition.field_c = ArmorDefinition.field_c - 48;
             }
-            if (lf.field_c == 40) {
+            if (KeyboardState.field_c == 40) {
               WhirlpoolHasher.field_l = WhirlpoolHasher.field_l - 1;
               if (-1 > WhirlpoolHasher.field_l) {
                 WhirlpoolHasher.field_l = -1;
@@ -5131,55 +5131,55 @@ public final class Terraphoenix extends GameShell {
             if (AsyncUrlDownload.field_e[99]) {
               ArmorDefinition.field_c = ArmorDefinition.field_c + 48;
             }
-            if (lf.field_c == 41) {
+            if (KeyboardState.field_c == 41) {
               WhirlpoolHasher.field_l = WhirlpoolHasher.field_l + 1;
               if (5 < WhirlpoolHasher.field_l) {
                 WhirlpoolHasher.field_l = 5;
               }
             }
-            if (lf.field_c == 50) {
+            if (KeyboardState.field_c == 50) {
               this.field_Cb.setTileObjectsToLastOrientation((byte) 124);
             }
-            if (lf.field_c == 32) {
+            if (KeyboardState.field_c == 32) {
               stackIn_45_0 = !(PacketBuffer.field_j);
               PacketBuffer.field_j = stackIn_45_0;
             }
-            if (lf.field_c == QuickChatParameterType.field_c) {
+            if (KeyboardState.field_c == QuickChatParameterType.field_c) {
               stackIn_53_0 = !(BrowserCookieSupport.field_c);
               BrowserCookieSupport.field_c = stackIn_53_0;
             }
-            if (lf.field_c == 34) {
+            if (KeyboardState.field_c == 34) {
               stackIn_61_0 = !(MouseWheelInput.field_a);
               MouseWheelInput.field_a = stackIn_61_0;
             }
-            if (lf.field_c == 24) {
+            if (KeyboardState.field_c == 24) {
               this.field_Cb.resizeEditorMap(-1, 124);
             }
-            if (lf.field_c == 25) {
+            if (KeyboardState.field_c == 25) {
               this.field_Cb.resizeEditorMap(1, 92);
             }
-            if (lf.field_c == 64) {
+            if (KeyboardState.field_c == 64) {
               this.field_Cb.field_b = this.field_Cb.field_b - 1;
             }
-            if (fl.field_b == lf.field_c) {
+            if (fl.field_b == KeyboardState.field_c) {
               this.field_Cb.field_a = this.field_Cb.field_a - 1;
             }
-            if (lf.field_c == 65) {
+            if (KeyboardState.field_c == 65) {
               this.field_Cb.field_b = this.field_Cb.field_b + 1;
             }
-            if (lf.field_c == 49) {
+            if (KeyboardState.field_c == 49) {
               this.field_Cb.field_a = this.field_Cb.field_a + 1;
             }
-            if (lf.field_c == 55) {
+            if (KeyboardState.field_c == 55) {
               this.field_Cb.saveEditorMap(-13859);
             }
-            if (lf.field_c == 56) {
+            if (KeyboardState.field_c == 56) {
               this.field_Cb.loadSelectedLevel((byte) -121);
             }
-            if (lf.field_c == 42) {
+            if (KeyboardState.field_c == 42) {
               this.field_Cb.switchEditorLevel(param0 ^ 23172, -1);
             }
-            if (lf.field_c != 43) {
+            if (KeyboardState.field_c != 43) {
               continue;
             }
             this.field_Cb.switchEditorLevel(23172, 1);
@@ -5257,7 +5257,7 @@ public final class Terraphoenix extends GameShell {
             }
           }
           while (DefaultTextWidgetRenderer.d(1)) {
-            if (lf.field_c != 13) {
+            if (KeyboardState.field_c != 13) {
               continue;
             }
             if (ProxyAuthenticationRequiredException.field_g >= 10) {
@@ -5396,7 +5396,7 @@ public final class Terraphoenix extends GameShell {
                       var14 = 16777215;
                       if (var11 == 0 &&
                         var12_ref_fb != null &&
-                        me.a(122, var8[var5]) &&
+                        me.matchesLocalDisplayName(122, var8[var5]) &&
                         ~var9_ref_long__[var5] == ~var12_ref_fb.field_p &&
                         ~DisplayNameSelectionPanel.field_H == ~var10_ref_int__[var5]) {
                         var11 = 1;
@@ -5563,7 +5563,7 @@ public final class Terraphoenix extends GameShell {
           ByteStorage.b(false);
           MarkerScaleWidget.initializeEnemyUnitDefinitions(-4168);
           this.field_cb = 0;
-          oe.field_c = oe.field_c - ge.field_e;
+          QuickChatPhraseRepository.field_c = QuickChatPhraseRepository.field_c - ge.field_e;
           this.field_ib = 0;
           AchievementNotification.field_q = null;
           this.field_mb = 0;
@@ -5714,7 +5714,7 @@ public final class Terraphoenix extends GameShell {
             EquipmentCatalog.field_c[9].field_t = true;
             this.field_jb = 5;
           }
-          gd.field_c = 0;
+          AccountIdentifier.field_c = 0;
           ClientScreenState.field_i = 8;
           if (ConfirmedEmailAvailabilityValidator.field_q == 0) {
             ProxyAuthenticationRequiredException.field_g = 20;
@@ -5781,13 +5781,13 @@ public final class Terraphoenix extends GameShell {
             }
             while (DefaultTextWidgetRenderer.d(1)) {
               stackIn_163_0 = -85;
-              stackIn_163_1 = ~lf.field_c;
+              stackIn_163_1 = ~KeyboardState.field_c;
               if (var6 != 0) {
                 decompiledFrameCompleted1 = false;
                 break;
               }
               if (stackIn_163_0 != stackIn_163_1 &&
-                lf.field_c != 83) {
+                KeyboardState.field_c != 83) {
                 continue;
               }
               this.field_X.field_K = null;
@@ -5866,7 +5866,7 @@ public final class Terraphoenix extends GameShell {
             this.field_X.field_N = DiskArchiveRequest.field_I;
             this.field_X.advanceBattleSimulation(param0 - 127, this);
             while (DefaultTextWidgetRenderer.d(param0 ^ 127)) {
-              stackIn_163_0 = lf.field_c;
+              stackIn_163_0 = KeyboardState.field_c;
               stackIn_163_1 = 13;
               if (var6 != 0) {
                 decompiledFrameCompleted0 = false;
@@ -5888,7 +5888,7 @@ public final class Terraphoenix extends GameShell {
                 MusicPatch.playIndexedSoundEffectWithIntGuard(37, 33);
                 return;
               }
-              this.field_X.handleBattleKey((byte) -106, lf.field_c);
+              this.field_X.handleBattleKey((byte) -106, KeyboardState.field_c);
             }
             if ((decompiledFrameCompleted0) &&
               (this.field_X.field_J)) {
@@ -5991,7 +5991,7 @@ public final class Terraphoenix extends GameShell {
           if (param1 > 0 &&
             !bk.isOfflineInterfaceActive(-25704) &&
             !SocketArchiveNetworkClient.field_q) {
-            AchievementNotification.field_q = NineSliceFrame.queueAndSendScoreSubmission(oe.field_c, 23, new int[]{param1}, 3, (byte) 93, 65512, ArchiveIndex.field_e, AsyncUrlDownload.field_a, EquipmentInstance.field_e);
+            AchievementNotification.field_q = NineSliceFrame.queueAndSendScoreSubmission(QuickChatPhraseRepository.field_c, 23, new int[]{param1}, 3, (byte) 93, 65512, ArchiveIndex.field_e, AsyncUrlDownload.field_a, EquipmentInstance.field_e);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -6168,7 +6168,7 @@ public final class Terraphoenix extends GameShell {
               FrameTimer.field_f.drawString(AsyncUrlDownload.field_b + " " + var3 + " " + (this.field_Bb - 2), 32, 112, wa.field_s, 0);
             }
             if (ConfirmedEmailAvailabilityValidator.field_q == 2) {
-              FrameTimer.field_f.drawString(jh.field_h + " " + var3 + " " + (-7 + this.field_Bb), 32, 112, wa.field_s, 0);
+              FrameTimer.field_f.drawString(CampaignDataRequest.field_h + " " + var3 + " " + (-7 + this.field_Bb), 32, 112, wa.field_s, 0);
             }
             if (ConfirmedEmailAvailabilityValidator.field_q == 3) {
               FrameTimer.field_f.drawString(IterableNodeHashTable.field_d + " " + var3 + " " + (-10 + this.field_Bb), 32, 112, wa.field_s, 0);
@@ -6598,19 +6598,19 @@ public final class Terraphoenix extends GameShell {
                 if (!this.field_Db) {
                   if (0 >= this.field_Fb) {
                     if (var10 <= 0) {
-                      ji.a(462, 13, 16777215, 264, kk.field_b[18], (byte) 84, 621);
+                      ServiceLookupRequest.drawWrappedGameText(462, 13, 16777215, 264, kk.field_b[18], (byte) 84, 621);
                       if (var15 != 0) {
-                        ji.a(462, 13, 16777215, 264, kk.field_b[17], (byte) 72, 621);
-                        ji.a(462, 13, 16777215, 264, kk.field_b[16], (byte) 62, 621);
+                        ServiceLookupRequest.drawWrappedGameText(462, 13, 16777215, 264, kk.field_b[17], (byte) 72, 621);
+                        ServiceLookupRequest.drawWrappedGameText(462, 13, 16777215, 264, kk.field_b[16], (byte) 62, 621);
                       }
                     } else {
-                      ji.a(462, 13, 16777215, 264, kk.field_b[17], (byte) 72, 621);
+                      ServiceLookupRequest.drawWrappedGameText(462, 13, 16777215, 264, kk.field_b[17], (byte) 72, 621);
                       if (var15 != 0) {
-                        ji.a(462, 13, 16777215, 264, kk.field_b[16], (byte) 62, 621);
+                        ServiceLookupRequest.drawWrappedGameText(462, 13, 16777215, 264, kk.field_b[16], (byte) 62, 621);
                       }
                     }
                   } else {
-                    ji.a(462, 13, 16777215, 264, kk.field_b[16], (byte) 62, 621);
+                    ServiceLookupRequest.drawWrappedGameText(462, 13, 16777215, 264, kk.field_b[16], (byte) 62, 621);
                   }
                 }
                 var11 = 384;
@@ -7251,11 +7251,11 @@ public final class Terraphoenix extends GameShell {
                 EditableTextField.field_V = -22 + (var10 - 96);
                 BattleProjectile.field_h = 0;
               }
-              var10 = var10 + 13 * ji.a(45, 13, 16777215, var10, ActionButtonStyle.field_x[3], (byte) 62, 420);
+              var10 = var10 + 13 * ServiceLookupRequest.drawWrappedGameText(45, 13, 16777215, var10, ActionButtonStyle.field_x[3], (byte) 62, 420);
               var10 += 8;
               var11_int = 0;
               while (!(var11_int >= java.lang.reflect.Array.getLength(var8))) {
-                var10 = var10 + 13 * ji.a(50, 13, 16777215, var10, ActionButtonStyle.field_x[((int[]) (var8))[var11_int]], (byte) 114, 415);
+                var10 = var10 + 13 * ServiceLookupRequest.drawWrappedGameText(50, 13, 16777215, var10, ActionButtonStyle.field_x[((int[]) (var8))[var11_int]], (byte) 114, 415);
                 var11_int++;
                 if (var15 != 0) {
                   decompiledFrameCompleted0 = false;
@@ -7275,7 +7275,7 @@ public final class Terraphoenix extends GameShell {
                   SoftwareRasterizer.setClip(0, 94, 640, 96);
                   break;
                 }
-                var6 = var6 + ji.a(45, 13, 16777088, -BattleProjectile.field_h + var6, "   " + ActionButtonStyle.field_x[((int[]) (var7))[var10]], (byte) 83, 420) * 13;
+                var6 = var6 + ServiceLookupRequest.drawWrappedGameText(45, 13, 16777088, -BattleProjectile.field_h + var6, "   " + ActionButtonStyle.field_x[((int[]) (var7))[var10]], (byte) 83, 420) * 13;
                 var6 += 8;
                 var10++;
               } while (var15 == 0);
@@ -7286,7 +7286,7 @@ public final class Terraphoenix extends GameShell {
                   SoftwareRasterizer.setClip(0, EditableTextField.field_V + 96, 640, 96 + EditableTextField.field_V + 2);
                   break;
                 }
-                var6 = var6 + ji.a(45, 13, 8355648, -BattleProjectile.field_h + var6, "   " + ActionButtonStyle.field_x[((int[]) (var7))[var10]], (byte) 86, 420) * 13;
+                var6 = var6 + ServiceLookupRequest.drawWrappedGameText(45, 13, 8355648, -BattleProjectile.field_h + var6, "   " + ActionButtonStyle.field_x[((int[]) (var7))[var10]], (byte) 86, 420) * 13;
                 var6 += 8;
                 var10++;
               } while (var15 == 0);
@@ -7296,7 +7296,7 @@ public final class Terraphoenix extends GameShell {
                   SoftwareRasterizer.resetClip();
                   break;
                 }
-                var6 = var6 + 13 * ji.a(45, 13, 8355648, -BattleProjectile.field_h + var6, "   " + ActionButtonStyle.field_x[((int[]) (var7))[var10]], (byte) 121, 420);
+                var6 = var6 + 13 * ServiceLookupRequest.drawWrappedGameText(45, 13, 8355648, -BattleProjectile.field_h + var6, "   " + ActionButtonStyle.field_x[((int[]) (var7))[var10]], (byte) 121, 420);
                 var6 += 8;
                 var10++;
               } while (var15 == 0);
@@ -7689,25 +7689,25 @@ public final class Terraphoenix extends GameShell {
           var4 = 0;
           while (true) {
             if (DefaultTextWidgetRenderer.d(1)) {
-              if (lf.field_c == 84) {
+              if (KeyboardState.field_c == 84) {
                 var2_int = this.field_xb;
                 var3 = 0;
               }
-              if (97 == lf.field_c) {
+              if (97 == KeyboardState.field_c) {
                 var3 = 1;
                 var2_int = this.field_xb;
               }
-              if (96 == lf.field_c) {
+              if (96 == KeyboardState.field_c) {
                 var2_int = this.field_xb;
                 var3 = -1;
               }
-              if (lf.field_c == 98) {
+              if (KeyboardState.field_c == 98) {
                 var4 = -1;
               }
-              if (lf.field_c == 99) {
+              if (KeyboardState.field_c == 99) {
                 var4 = 1;
               }
-              if (lf.field_c != 13) {
+              if (KeyboardState.field_c != 13) {
                 continue;
               }
               stackIn_31_0 = 10;
@@ -8134,7 +8134,7 @@ public final class Terraphoenix extends GameShell {
               stackIn_185_4 = (ge.field_e != 0);
               stackIn_188_5 = 119;
               stackIn_189_6 = (0 != TutorialText.field_a);
-              var8 = stackIn_184_0 + stackIn_184_1 * ((BinaryBitmapFont) (Object) stackIn_184_2).drawParagraph(((StringBuilder) (Object) stackIn_184_3).append(oe.getSaveResultsLoginPromptWithIntGuard(stackIn_185_4, stackIn_188_5, stackIn_189_6, false)).toString(), 330 - var3_intLifetime1 / 2, var8, var3_intLifetime1 - 10, 128, 16777215, 0, 1, 0, 14);
+              var8 = stackIn_184_0 + stackIn_184_1 * ((BinaryBitmapFont) (Object) stackIn_184_2).drawParagraph(((StringBuilder) (Object) stackIn_184_3).append(QuickChatPhraseRepository.getSaveResultsLoginPromptWithIntGuard(stackIn_185_4, stackIn_188_5, stackIn_189_6, false)).toString(), 330 - var3_intLifetime1 / 2, var8, var3_intLifetime1 - 10, 128, 16777215, 0, 1, 0, 14);
               var8 += 24;
               if (!this.drawTextMenuButtonAndTestPointer(false, 224, (byte) -44, var8, FullscreenFocusCanvas.field_c)) {
               }
@@ -8254,7 +8254,7 @@ public final class Terraphoenix extends GameShell {
           if ((decompiledFrameRemainder12) &&
             (decompiledFrameRemainder11) &&
             (decompiledFrameRemainder2)) {
-            var4Lifetime1 = gd.field_c;
+            var4Lifetime1 = AccountIdentifier.field_c;
             if (0 == ConfirmedEmailAvailabilityValidator.field_q) {
               var4Lifetime1 += 8;
             }
@@ -8282,44 +8282,44 @@ public final class Terraphoenix extends GameShell {
             if (-4 == ConfirmedEmailAvailabilityValidator.field_q) {
               var4Lifetime1 = 3;
             }
-            jh.field_q[var4Lifetime1].drawOpaque(0, 0);
+            CampaignDataRequest.field_q[var4Lifetime1].drawOpaque(0, 0);
             if (ConfirmedEmailAvailabilityValidator.field_q == 0 &&
-              1 == gd.field_c &&
+              1 == AccountIdentifier.field_c &&
               this.field_ib < 256) {
-              jh.field_q[var4Lifetime1 - 1].drawWithOpacity(0, 0, 256 - this.field_ib);
+              CampaignDataRequest.field_q[var4Lifetime1 - 1].drawWithOpacity(0, 0, 256 - this.field_ib);
             }
             if (ConfirmedEmailAvailabilityValidator.field_q == 0 &&
-              1 == gd.field_c &&
+              1 == AccountIdentifier.field_c &&
               this.field_mb > 468) {
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, -3744 + this.field_mb * 8);
             }
             if (ConfirmedEmailAvailabilityValidator.field_q == 0 &&
-              gd.field_c == 2 &&
+              AccountIdentifier.field_c == 2 &&
               this.field_ib < 32) {
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, -(this.field_ib * 8) + 256);
             }
             if (ConfirmedEmailAvailabilityValidator.field_q == 0 &&
-              gd.field_c == 2 &&
+              AccountIdentifier.field_c == 2 &&
               468 < this.field_mb) {
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, (-468 + this.field_mb) * 8);
             }
             if (ConfirmedEmailAvailabilityValidator.field_q == 0 &&
-              gd.field_c == 3 &&
+              AccountIdentifier.field_c == 3 &&
               32 > this.field_ib) {
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, -(8 * this.field_ib) + 256);
             }
             if (ConfirmedEmailAvailabilityValidator.field_q == 0 &&
-              gd.field_c == 3 &&
+              AccountIdentifier.field_c == 3 &&
               372 < this.field_mb) {
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 16777215, -744 + 2 * this.field_mb);
             }
             if (0 == ConfirmedEmailAvailabilityValidator.field_q &&
-              gd.field_c == 4 &&
+              AccountIdentifier.field_c == 4 &&
               32 > this.field_ib) {
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 16777215, 256 - this.field_ib * 8);
             }
             if (ConfirmedEmailAvailabilityValidator.field_q == 0 &&
-              gd.field_c == 4 &&
+              AccountIdentifier.field_c == 4 &&
               this.field_mb > 468) {
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, this.field_mb * 8 - 3744);
             }
@@ -8334,22 +8334,22 @@ public final class Terraphoenix extends GameShell {
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, this.field_mb * 8 - 3744);
             }
             if (ConfirmedEmailAvailabilityValidator.field_q == 4 &&
-              gd.field_c == 1 &&
+              AccountIdentifier.field_c == 1 &&
               this.field_ib < 256) {
-              jh.field_q[var4Lifetime1 - 1].drawWithOpacity(0, 0, 256 - this.field_ib);
+              CampaignDataRequest.field_q[var4Lifetime1 - 1].drawWithOpacity(0, 0, 256 - this.field_ib);
             }
             if (ConfirmedEmailAvailabilityValidator.field_q == 4 &&
-              gd.field_c == 2 &&
+              AccountIdentifier.field_c == 2 &&
               this.field_ib < 256) {
-              jh.field_q[var4Lifetime1 - 1].drawWithOpacity(0, 0, -this.field_ib + 256);
+              CampaignDataRequest.field_q[var4Lifetime1 - 1].drawWithOpacity(0, 0, -this.field_ib + 256);
             }
             if (ConfirmedEmailAvailabilityValidator.field_q == 4 &&
-              gd.field_c >= 3 &&
+              AccountIdentifier.field_c >= 3 &&
               this.field_ib < 32) {
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, -(8 * this.field_ib) + 256);
             }
             if (4 == ConfirmedEmailAvailabilityValidator.field_q &&
-              gd.field_c >= 2 &&
+              AccountIdentifier.field_c >= 2 &&
               468 < this.field_mb) {
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, 8 * this.field_mb - 3744);
             }
@@ -8394,7 +8394,7 @@ public final class Terraphoenix extends GameShell {
               }
             }
             if ((decompiledFrameRemainder0) && (ConfirmedEmailAvailabilityValidator.field_q == 4 &&
-              3 <= gd.field_c &&
+              3 <= AccountIdentifier.field_c &&
               this.field_cb > 20)) {
               if ((!(this.field_cb < this.field_bb.length()) ||
                 this.field_cb % 4 >= 2) &&
@@ -8645,85 +8645,85 @@ public final class Terraphoenix extends GameShell {
             ArmorSelection.setMembershipLogoSprite(TutorialText.field_e, 40);
             va.configureMembershipNoticeFrame(0, 0, 16777215, IntrusiveNodeHashTable.loadNamedSprite("mbpb", "member_benefits", ab.field_a, -1), FrameTimer.field_f, 135, 0, 0, false, 135, 1500);
             QuickChatMenu.setMembershipSlideshowSprites(true, var2);
-            li.readMembershipOfferParameters(22957, dc.field_e, 0, -1, 16777215, (java.applet.Applet) (this));
+            li.readMembershipOfferParameters(22957, ChatMessage.field_e, 0, -1, 16777215, (java.applet.Applet) (this));
           }
           TextFieldValidator.field_i = null;
-          kk.a(50, 100);
+          kk.configureMenuAnimationProgress(50, 100);
           var3 = new IndexedSprite[1];
-          var3[0] = qb.loadNamedIndexedSprite("sightingpic", (byte) -36, "", ab.field_a);
+          var3[0] = CampaignSaveQueue.loadNamedIndexedSprite("sightingpic", (byte) -36, "", ab.field_a);
           AccountRequestState.field_f.setInlineSprites(var3, (int[]) null);
           ArchiveLoadProgress.field_f = IntrusiveNodeHashTable.loadNamedSprite("options", "", ab.field_a, -1);
           IntrusiveNodeHashTable.loadNamedSprite("help", "", ab.field_a, -1);
           RasterStateSnapshot.field_j = IntrusiveNodeHashTable.loadNamedSprite("next", "", ab.field_a, param0 + 2019);
           DiskCacheWorker.field_e = IntrusiveNodeHashTable.loadNamedSprite("prev", "", ab.field_a, -1);
-          jh.field_q = new IndexedSprite[22];
+          CampaignDataRequest.field_q = new IndexedSprite[22];
           var4 = 0;
           incrementValue$22 = var4;
           var4++;
-          jh.field_q[incrementValue$22] = qb.loadNamedIndexedSprite("deathact1", (byte) -36, "", ab.field_a);
+          CampaignDataRequest.field_q[incrementValue$22] = CampaignSaveQueue.loadNamedIndexedSprite("deathact1", (byte) -36, "", ab.field_a);
           incrementValue$23 = var4;
           var4++;
-          jh.field_q[incrementValue$23] = qb.loadNamedIndexedSprite("deathact2", (byte) -36, "", ab.field_a);
+          CampaignDataRequest.field_q[incrementValue$23] = CampaignSaveQueue.loadNamedIndexedSprite("deathact2", (byte) -36, "", ab.field_a);
           incrementValue$24 = var4;
           var4++;
-          jh.field_q[incrementValue$24] = qb.loadNamedIndexedSprite("deathact3", (byte) -36, "", ab.field_a);
+          CampaignDataRequest.field_q[incrementValue$24] = CampaignSaveQueue.loadNamedIndexedSprite("deathact3", (byte) -36, "", ab.field_a);
           incrementValue$25 = var4;
           var4++;
-          jh.field_q[incrementValue$25] = qb.loadNamedIndexedSprite("deathact4", (byte) -36, "", ab.field_a);
+          CampaignDataRequest.field_q[incrementValue$25] = CampaignSaveQueue.loadNamedIndexedSprite("deathact4", (byte) -36, "", ab.field_a);
           incrementValue$26 = var4;
           var4++;
-          jh.field_q[incrementValue$26] = qb.loadNamedIndexedSprite("finale_1", (byte) -36, "", ab.field_a);
+          CampaignDataRequest.field_q[incrementValue$26] = CampaignSaveQueue.loadNamedIndexedSprite("finale_1", (byte) -36, "", ab.field_a);
           incrementValue$27 = var4;
           var4++;
-          jh.field_q[incrementValue$27] = qb.loadNamedIndexedSprite("finale_2", (byte) -36, "", ab.field_a);
+          CampaignDataRequest.field_q[incrementValue$27] = CampaignSaveQueue.loadNamedIndexedSprite("finale_2", (byte) -36, "", ab.field_a);
           incrementValue$28 = var4;
           var4++;
-          jh.field_q[incrementValue$28] = qb.loadNamedIndexedSprite("finale_3", (byte) -36, "", ab.field_a);
+          CampaignDataRequest.field_q[incrementValue$28] = CampaignSaveQueue.loadNamedIndexedSprite("finale_3", (byte) -36, "", ab.field_a);
           incrementValue$29 = var4;
           var4++;
-          jh.field_q[incrementValue$29] = qb.loadNamedIndexedSprite("victory", (byte) -36, "", ab.field_a);
+          CampaignDataRequest.field_q[incrementValue$29] = CampaignSaveQueue.loadNamedIndexedSprite("victory", (byte) -36, "", ab.field_a);
           incrementValue$30 = var4;
           var4++;
-          jh.field_q[incrementValue$30] = qb.loadNamedIndexedSprite("intro1", (byte) -36, "", ab.field_a);
+          CampaignDataRequest.field_q[incrementValue$30] = CampaignSaveQueue.loadNamedIndexedSprite("intro1", (byte) -36, "", ab.field_a);
           incrementValue$31 = var4;
           var4++;
-          jh.field_q[incrementValue$31] = qb.loadNamedIndexedSprite("intro2", (byte) -36, "", ab.field_a);
+          CampaignDataRequest.field_q[incrementValue$31] = CampaignSaveQueue.loadNamedIndexedSprite("intro2", (byte) -36, "", ab.field_a);
           incrementValue$32 = var4;
           var4++;
-          jh.field_q[incrementValue$32] = qb.loadNamedIndexedSprite("intro3", (byte) -36, "", ab.field_a);
+          CampaignDataRequest.field_q[incrementValue$32] = CampaignSaveQueue.loadNamedIndexedSprite("intro3", (byte) -36, "", ab.field_a);
           incrementValue$33 = var4;
           var4++;
-          jh.field_q[incrementValue$33] = qb.loadNamedIndexedSprite("intro4", (byte) -36, "", ab.field_a);
+          CampaignDataRequest.field_q[incrementValue$33] = CampaignSaveQueue.loadNamedIndexedSprite("intro4", (byte) -36, "", ab.field_a);
           incrementValue$34 = var4;
           var4++;
-          jh.field_q[incrementValue$34] = qb.loadNamedIndexedSprite("intro5", (byte) -36, "", ab.field_a);
+          CampaignDataRequest.field_q[incrementValue$34] = CampaignSaveQueue.loadNamedIndexedSprite("intro5", (byte) -36, "", ab.field_a);
           incrementValue$35 = var4;
           var4++;
-          jh.field_q[incrementValue$35] = qb.loadNamedIndexedSprite("act2start1", (byte) -36, "", ab.field_a);
+          CampaignDataRequest.field_q[incrementValue$35] = CampaignSaveQueue.loadNamedIndexedSprite("act2start1", (byte) -36, "", ab.field_a);
           incrementValue$36 = var4;
           var4++;
-          jh.field_q[incrementValue$36] = qb.loadNamedIndexedSprite("act2start2", (byte) -36, "", ab.field_a);
+          CampaignDataRequest.field_q[incrementValue$36] = CampaignSaveQueue.loadNamedIndexedSprite("act2start2", (byte) -36, "", ab.field_a);
           incrementValue$37 = var4;
           var4++;
-          jh.field_q[incrementValue$37] = qb.loadNamedIndexedSprite("act2start3", (byte) -36, "", ab.field_a);
+          CampaignDataRequest.field_q[incrementValue$37] = CampaignSaveQueue.loadNamedIndexedSprite("act2start3", (byte) -36, "", ab.field_a);
           incrementValue$38 = var4;
           var4++;
-          jh.field_q[incrementValue$38] = qb.loadNamedIndexedSprite("act2start4", (byte) -36, "", ab.field_a);
+          CampaignDataRequest.field_q[incrementValue$38] = CampaignSaveQueue.loadNamedIndexedSprite("act2start4", (byte) -36, "", ab.field_a);
           incrementValue$39 = var4;
           var4++;
-          jh.field_q[incrementValue$39] = qb.loadNamedIndexedSprite("act3start1", (byte) -36, "", ab.field_a);
+          CampaignDataRequest.field_q[incrementValue$39] = CampaignSaveQueue.loadNamedIndexedSprite("act3start1", (byte) -36, "", ab.field_a);
           incrementValue$40 = var4;
           var4++;
-          jh.field_q[incrementValue$40] = qb.loadNamedIndexedSprite("act3start2", (byte) -36, "", ab.field_a);
+          CampaignDataRequest.field_q[incrementValue$40] = CampaignSaveQueue.loadNamedIndexedSprite("act3start2", (byte) -36, "", ab.field_a);
           incrementValue$41 = var4;
           var4++;
-          jh.field_q[incrementValue$41] = qb.loadNamedIndexedSprite("act4start1", (byte) -36, "", ab.field_a);
+          CampaignDataRequest.field_q[incrementValue$41] = CampaignSaveQueue.loadNamedIndexedSprite("act4start1", (byte) -36, "", ab.field_a);
           incrementValue$42 = var4;
           var4++;
-          jh.field_q[incrementValue$42] = qb.loadNamedIndexedSprite("act4start2", (byte) -36, "", ab.field_a);
+          CampaignDataRequest.field_q[incrementValue$42] = CampaignSaveQueue.loadNamedIndexedSprite("act4start2", (byte) -36, "", ab.field_a);
           incrementValue$43 = var4;
           var4++;
-          jh.field_q[incrementValue$43] = qb.loadNamedIndexedSprite("act4start3", (byte) -36, "", ab.field_a);
+          CampaignDataRequest.field_q[incrementValue$43] = CampaignSaveQueue.loadNamedIndexedSprite("act4start3", (byte) -36, "", ab.field_a);
           bj.field_e = IntrusiveNodeHashTable.loadNamedSprite("instructionbbar", "menu_graphics", ab.field_a, -1);
           FrameTimer.field_e = IntrusiveNodeHashTable.loadNamedSprite("interfacebbar", "menu_graphics", ab.field_a, param0 ^ 2019);
           ValidationStatusWidget.field_T = IntrusiveNodeHashTable.loadNamedSprite("interfacevbar", "menu_graphics", ab.field_a, -1);
@@ -8733,9 +8733,9 @@ public final class Terraphoenix extends GameShell {
           IsaacCipher.field_k = IntrusiveNodeHashTable.loadNamedSprite("orbcoin", "basic", ByteStorage.field_d, param0 ^ 2019);
           ByteStorage.field_d = null;
           this.field_ab = AccountConnectionState.loadNamedRgbSpriteFrames(ab.field_a, 0, "icon_missions", "");
-          this.field_U = qb.loadNamedIndexedSprite("icon_briefing", (byte) -36, "", ab.field_a);
-          this.field_T = qb.loadNamedIndexedSprite("icon_loss", (byte) -36, "", ab.field_a);
-          this.field_sb = qb.loadNamedIndexedSprite("icon_victory", (byte) -36, "", ab.field_a);
+          this.field_U = CampaignSaveQueue.loadNamedIndexedSprite("icon_briefing", (byte) -36, "", ab.field_a);
+          this.field_T = CampaignSaveQueue.loadNamedIndexedSprite("icon_loss", (byte) -36, "", ab.field_a);
+          this.field_sb = CampaignSaveQueue.loadNamedIndexedSprite("icon_victory", (byte) -36, "", ab.field_a);
           this.field_lb = IntrusiveNodeHashTable.loadNamedSprite("icon_undo", "", ab.field_a, -1);
           this.field_Q = IntrusiveNodeHashTable.loadNamedSprite("icon_beginmission", "", ab.field_a, param0 ^ 2019);
           pf.field_a = new Sprite[8];
@@ -8744,16 +8744,16 @@ public final class Terraphoenix extends GameShell {
           pf.field_a[2] = IntrusiveNodeHashTable.loadNamedSprite("instr2", "", ab.field_a, param0 + 2019);
           pf.field_a[3] = IntrusiveNodeHashTable.loadNamedSprite("instr3", "", ab.field_a, -1);
           pf.field_a[7] = IntrusiveNodeHashTable.loadNamedSprite("instr7", "", ab.field_a, -1);
-          EquipmentCatalog.field_e = qb.loadNamedIndexedSprite("map0", (byte) -36, "menu_graphics", ab.field_a);
+          EquipmentCatalog.field_e = CampaignSaveQueue.loadNamedIndexedSprite("map0", (byte) -36, "menu_graphics", ab.field_a);
           s.field_b = IntrusiveNodeHashTable.loadNamedSprite("shield", "", ab.field_a, param0 ^ 2019);
           qh.field_b = IntrusiveNodeHashTable.loadNamedSprite("exitgfx", "", ab.field_a, -1);
           TutorialText.field_e = IntrusiveNodeHashTable.loadNamedSprite("titlebig", "menu_graphics", ab.field_a, -1);
-          fg.field_f = qb.loadNamedIndexedSprite("title_highscores", (byte) -36, "menu_graphics", ab.field_a);
-          lm.field_g = qb.loadNamedIndexedSprite("title_instructions", (byte) -36, "menu_graphics", ab.field_a);
-          qb.field_c = qb.loadNamedIndexedSprite("title_achievements", (byte) -36, "menu_graphics", ab.field_a);
-          ArmorSelection.field_e = qb.loadNamedIndexedSprite("title_missionbrief", (byte) -36, "menu_graphics", ab.field_a);
-          ValidationStatusWidget.field_ab = qb.loadNamedIndexedSprite("title_missionselect", (byte) -36, "menu_graphics", ab.field_a);
-          AgeValidator.field_p = qb.loadNamedIndexedSprite("title_debriefing", (byte) -36, "menu_graphics", ab.field_a);
+          fg.field_f = CampaignSaveQueue.loadNamedIndexedSprite("title_highscores", (byte) -36, "menu_graphics", ab.field_a);
+          lm.field_g = CampaignSaveQueue.loadNamedIndexedSprite("title_instructions", (byte) -36, "menu_graphics", ab.field_a);
+          CampaignSaveQueue.field_c = CampaignSaveQueue.loadNamedIndexedSprite("title_achievements", (byte) -36, "menu_graphics", ab.field_a);
+          ArmorSelection.field_e = CampaignSaveQueue.loadNamedIndexedSprite("title_missionbrief", (byte) -36, "menu_graphics", ab.field_a);
+          ValidationStatusWidget.field_ab = CampaignSaveQueue.loadNamedIndexedSprite("title_missionselect", (byte) -36, "menu_graphics", ab.field_a);
+          AgeValidator.field_p = CampaignSaveQueue.loadNamedIndexedSprite("title_debriefing", (byte) -36, "menu_graphics", ab.field_a);
           PcmResampler.field_g = IntrusiveNodeHashTable.loadNamedSprite("introbase", "menu_graphics", ab.field_a, -1);
           u.field_e = AccountConnectionState.loadNamedRgbSpriteFrames(ab.field_a, param0 ^ -2020, "zmasks", "");
           LoginCredentials.field_d = AccountConnectionState.loadNamedRgbSpriteFrames(ab.field_a, 0, "combatbuttons", "");
@@ -8769,26 +8769,26 @@ public final class Terraphoenix extends GameShell {
           SingleChildWidgetContainer.field_G = AccountConnectionState.loadNamedRgbSpriteFrames(ab.field_a, 0, "frame", "");
           sl.field_b = AccountConnectionState.loadNamedRgbSpriteFrames(ab.field_a, 0, "framedark", "");
           sj.field_e = AccountConnectionState.loadNamedRgbSpriteFrames(ab.field_a, param0 ^ -2020, "framelight", "");
-          wa.field_r = lf.loadNamedIndexedSpriteFrames(true, "", "armour0", ab.field_a);
-          f.field_i = lf.loadNamedIndexedSpriteFrames(true, "", "armour1", ab.field_a);
-          ArmorSelection.field_c = lf.loadNamedIndexedSpriteFrames(true, "", "armour2", ab.field_a);
-          DualLinkNode.field_k = lf.loadNamedIndexedSpriteFrames(true, "", "aimdir", ab.field_a);
-          ModalDialogHost.field_N = lf.loadNamedIndexedSpriteFrames(true, "", "menaimdir", ab.field_a);
-          me.field_l = lf.loadNamedIndexedSpriteFrames(true, "", "weaponsdir", ab.field_a);
-          GrowableIntArray.field_i = lf.loadNamedIndexedSpriteFrames(true, "", "weaponsdiralien", ab.field_a);
-          TextFieldValidator.field_f = lf.loadNamedIndexedSpriteFrames(true, "", "aimshield", ab.field_a);
-          FullscreenStatusDialog.field_W = lf.loadNamedIndexedSpriteFrames(true, "", "alienwalk_aliens", ab.field_a);
-          HighscorePlayerEntry.field_e = lf.loadNamedIndexedSpriteFrames(true, "", "alienwalk_brutes", ab.field_a);
-          ByteStorage.field_a = lf.loadNamedIndexedSpriteFrames(true, "", "manwalk", ab.field_a);
-          LoginCredentials.field_f = lf.loadNamedIndexedSpriteFrames(true, "", "menwalk", ab.field_a);
+          wa.field_r = KeyboardState.loadNamedIndexedSpriteFrames(true, "", "armour0", ab.field_a);
+          f.field_i = KeyboardState.loadNamedIndexedSpriteFrames(true, "", "armour1", ab.field_a);
+          ArmorSelection.field_c = KeyboardState.loadNamedIndexedSpriteFrames(true, "", "armour2", ab.field_a);
+          DualLinkNode.field_k = KeyboardState.loadNamedIndexedSpriteFrames(true, "", "aimdir", ab.field_a);
+          ModalDialogHost.field_N = KeyboardState.loadNamedIndexedSpriteFrames(true, "", "menaimdir", ab.field_a);
+          me.field_l = KeyboardState.loadNamedIndexedSpriteFrames(true, "", "weaponsdir", ab.field_a);
+          GrowableIntArray.field_i = KeyboardState.loadNamedIndexedSpriteFrames(true, "", "weaponsdiralien", ab.field_a);
+          TextFieldValidator.field_f = KeyboardState.loadNamedIndexedSpriteFrames(true, "", "aimshield", ab.field_a);
+          FullscreenStatusDialog.field_W = KeyboardState.loadNamedIndexedSpriteFrames(true, "", "alienwalk_aliens", ab.field_a);
+          HighscorePlayerEntry.field_e = KeyboardState.loadNamedIndexedSpriteFrames(true, "", "alienwalk_brutes", ab.field_a);
+          ByteStorage.field_a = KeyboardState.loadNamedIndexedSpriteFrames(true, "", "manwalk", ab.field_a);
+          LoginCredentials.field_f = KeyboardState.loadNamedIndexedSpriteFrames(true, "", "menwalk", ab.field_a);
           if (QuickChatPhrase.hasGameFeatureFlag(0, 108)) {
-            SquadInventory.field_e = lf.loadNamedIndexedSpriteFrames(true, "", "zombiewalk", ab.field_a);
-            ProxyAuthenticationRequiredException.field_h = lf.loadNamedIndexedSpriteFrames(true, "", "zombie_deaths", ab.field_a);
+            SquadInventory.field_e = KeyboardState.loadNamedIndexedSpriteFrames(true, "", "zombiewalk", ab.field_a);
+            ProxyAuthenticationRequiredException.field_h = KeyboardState.loadNamedIndexedSpriteFrames(true, "", "zombie_deaths", ab.field_a);
           }
-          AdminCheatOverlay.field_a = lf.loadNamedIndexedSpriteFrames(true, "", "aliens_deaths", ab.field_a);
-          lf.field_e = lf.loadNamedIndexedSpriteFrames(true, "", "men_deaths", ab.field_a);
-          BattleProjectile.field_j = lf.loadNamedIndexedSpriteFrames(true, "", "explosion", ab.field_a);
-          BattleUnit.field_M = lf.loadNamedIndexedSpriteFrames(true, "", "alienaimdir", ab.field_a);
+          AdminCheatOverlay.field_a = KeyboardState.loadNamedIndexedSpriteFrames(true, "", "aliens_deaths", ab.field_a);
+          KeyboardState.field_e = KeyboardState.loadNamedIndexedSpriteFrames(true, "", "men_deaths", ab.field_a);
+          BattleProjectile.field_j = KeyboardState.loadNamedIndexedSpriteFrames(true, "", "explosion", ab.field_a);
+          BattleUnit.field_M = KeyboardState.loadNamedIndexedSpriteFrames(true, "", "alienaimdir", ab.field_a);
           BattleMessage.field_i = IntrusiveNodeHashTable.loadNamedSprite("darktab", "", ab.field_a, -1);
           SquadEquipmentScreen.field_c = IntrusiveNodeHashTable.loadNamedSprite("lighttab", "", ab.field_a, -1);
           CampaignSaveRequest.field_i = AccountConnectionState.loadNamedRgbSpriteFrames(ab.field_a, 0, "weapons", "");
@@ -8797,7 +8797,7 @@ public final class Terraphoenix extends GameShell {
           aj.field_a = AccountConnectionState.loadNamedRgbSpriteFrames(ab.field_a, 0, "floors", "");
           dm.field_a = AccountConnectionState.loadNamedRgbSpriteFrames(ab.field_a, 0, "testwall", "");
           BattleIndicator.field_c = AccountConnectionState.loadNamedRgbSpriteFrames(ab.field_a, 0, "trees", "");
-          ji.field_j = AccountConnectionState.loadNamedRgbSpriteFrames(ab.field_a, 0, "debris", "");
+          ServiceLookupRequest.field_j = AccountConnectionState.loadNamedRgbSpriteFrames(ab.field_a, 0, "debris", "");
           bk.field_a = new Sprite[dm.field_a.length];
           var4Lifetime1 = 0;
           while (dm.field_a.length > var4Lifetime1) {
@@ -8945,7 +8945,7 @@ public final class Terraphoenix extends GameShell {
                           GameLoginFlow.tryEnterFullscreen(2, false);
                         }
                         if (var2_int == 4) {
-                          nc.b(0);
+                          nc.resetOfflineLoginStage(0);
                           TooltipTheme.field_f = true;
                         }
                         this.loadAndInitializeGameResources(true, (byte) -107);
@@ -8961,7 +8961,7 @@ public final class Terraphoenix extends GameShell {
                       GameLoginFlow.tryEnterFullscreen(2, false);
                     }
                     if (var2_int == 4) {
-                      nc.b(0);
+                      nc.resetOfflineLoginStage(0);
                       TooltipTheme.field_f = true;
                     }
                     if (var3 != 0) {
@@ -9569,7 +9569,7 @@ public final class Terraphoenix extends GameShell {
             }
           }
           while (DefaultTextWidgetRenderer.d(1)) {
-            if (lf.field_c != 13) {
+            if (KeyboardState.field_c != 13) {
               continue;
             }
             if (this.field_jb != 0) {

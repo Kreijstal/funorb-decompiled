@@ -28,7 +28,7 @@ final class QuickChatMenu {
         this.field_e = 0;
         int var3 = 18 / ((-68 - param0) / 54);
         if (this.field_j == 0 &&
-          lf.field_c == 96) {
+          KeyboardState.field_c == 96) {
           if (0 >= this.field_h) {
             this.field_h = this.field_g;
           }
@@ -36,10 +36,10 @@ final class QuickChatMenu {
           this.field_h = this.field_h - 1;
         }
         if (this.field_j == 0) {
-          this.field_i = lf.field_c;
+          this.field_i = KeyboardState.field_c;
         }
         if (this.field_j == 0 &&
-          lf.field_c == 97) {
+          KeyboardState.field_c == 97) {
           this.field_h = this.field_h + 1;
           this.field_c = false;
           if (this.field_h >= this.field_g) {
@@ -47,7 +47,7 @@ final class QuickChatMenu {
           }
         }
         if (this.field_j == 0 &&
-          (lf.field_c == 98 || lf.field_c == 99)) {
+          (KeyboardState.field_c == 98 || KeyboardState.field_c == 99)) {
           if (this.field_h < 0) {
             this.field_h = param1;
           }
@@ -147,10 +147,10 @@ final class QuickChatMenu {
         this.field_i = 0;
         this.field_e = 0;
         if (this.field_j == 0) {
-          this.field_i = lf.field_c;
+          this.field_i = KeyboardState.field_c;
         }
         if (0 == this.field_j &&
-          lf.field_c == 98) {
+          KeyboardState.field_c == 98) {
           if (this.field_h <= 0) {
             this.field_h = this.field_g;
           }
@@ -161,7 +161,7 @@ final class QuickChatMenu {
           this.field_h = -59;
         }
         if (this.field_j == 0 &&
-          lf.field_c == 99) {
+          KeyboardState.field_c == 99) {
           this.field_h = this.field_h + 1;
           this.field_c = false;
           if (this.field_g <= this.field_h) {

@@ -7,11 +7,11 @@ final class DelayedGamePacket extends IntrusiveNode {
     static String field_m;
     static String field_j;
     static String field_h;
-    static dc[] field_i;
+    static ChatMessage[] field_i;
     long field_o;
     byte[] field_k;
 
-    final static boolean c(byte param0) {
+    final static boolean isGameSessionConnected(byte param0) {
         if (param0 < 26) {
           field_j = (String) null;
           if (null == AccountConnectionState.field_e) {

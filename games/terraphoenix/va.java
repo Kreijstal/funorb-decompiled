@@ -29,7 +29,7 @@ final class va {
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean isAppletStartupMarkerSet(int param0) {
         if (param0 != 41108) {
           field_g = (String) null;
           return ProxySocketConnector.isAppletStartupMarkerSet(dg.a(false), -15);

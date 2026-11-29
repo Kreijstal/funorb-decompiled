@@ -56,7 +56,7 @@ final class o {
         field_c = null;
     }
 
-    final boolean a(boolean param0) {
+    final boolean isEstablishedAccountConnectionPhase(boolean param0) {
         if (!param0) {
           field_b = 60;
           if (this == DebouncedFieldValidator.field_b) {
@@ -79,7 +79,7 @@ final class o {
         return true;
     }
 
-    final static int a(int param0, byte param1) {
+    final static int recordArchiveConnectionFailure(int param0, byte param1) {
         int var2;
         int var3;
         int var4;

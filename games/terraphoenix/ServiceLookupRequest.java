@@ -3,13 +3,13 @@
  */
 import java.io.*;
 
-final class ji extends IntrusiveNode {
+final class ServiceLookupRequest extends IntrusiveNode {
     static int field_k;
     static Sprite[] field_j;
     int field_i;
     int field_h;
 
-    final static int a(int param0, int param1, int param2, int param3, String param4, byte param5, int param6) {
+    final static int drawWrappedGameText(int param0, int param1, int param2, int param3, String param4, byte param5, int param6) {
         RuntimeException var7 = null;
         String var8 = null;
         int stackIn_3_0 = 0;
@@ -20,7 +20,7 @@ final class ji extends IntrusiveNode {
         try {
           if (param5 < 59) {
             var8 = (String) null;
-            ji.a(74, (String) null, false, (String) null);
+            ServiceLookupRequest.createLoginCredentialsFromText(74, (String) null, false, (String) null);
           }
           stackIn_3_0 = AccountRequestState.field_f.drawParagraph(param4, param0, param3 - 20, -param0 + param6, 480, param2, -1, 0, 0, param1);
           return stackIn_3_0;
@@ -38,11 +38,11 @@ final class ji extends IntrusiveNode {
         }
     }
 
-    private ji() throws Throwable {
+    private ServiceLookupRequest() throws Throwable {
         throw new Error();
     }
 
-    final static boolean a(byte param0, ContactListEntry param1, ContactListEntry param2) {
+    final static boolean sortsAfterContact(byte param0, ContactListEntry param1, ContactListEntry param2) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_18_0 = null;
@@ -93,7 +93,7 @@ final class ji extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, boolean param1, int param2, boolean param3, int param4, String param5, long param6, PlatformTaskDispatcher param7, int param8, int param9, int param10, int param11, int param12, int param13) {
+    final static void initializeGameConnectionState(int param0, boolean param1, int param2, boolean param3, int param4, String param5, long param6, PlatformTaskDispatcher param7, int param8, int param9, int param10, int param11, int param12, int param13) {
         try {
           RuntimeException stackIn_13_0 = null;
           StringBuilder stackIn_13_1 = null;
@@ -191,7 +191,7 @@ final class ji extends IntrusiveNode {
         }
     }
 
-    final static LoginCredentials a(int param0, String param1, boolean param2, String param3) {
+    final static LoginCredentials createLoginCredentialsFromText(int param0, String param1, boolean param2, String param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
@@ -236,7 +236,7 @@ final class ji extends IntrusiveNode {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 19061) {
-          ji.clearStaticReferences(-117);
+          ServiceLookupRequest.clearStaticReferences(-117);
           field_j = null;
           return;
         }

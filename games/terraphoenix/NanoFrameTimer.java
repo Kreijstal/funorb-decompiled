@@ -76,7 +76,7 @@ final class NanoFrameTimer extends FrameTimer {
         RuntimeException var2_ref = null;
         var3 = Terraphoenix.field_V;
         try {
-          var4 = (CampaignSaveRequest) (qb.field_a.beginBackward(9272));
+          var4 = (CampaignSaveRequest) (CampaignSaveQueue.field_a.beginBackward(9272));
           do {
             if (var4 == null) {
               if (param0) {
@@ -84,8 +84,8 @@ final class NanoFrameTimer extends FrameTimer {
               }
               break;
             }
-            AccountNameAvailabilityValidator.a(param1, var4, -118);
-            var4 = (CampaignSaveRequest) (qb.field_a.nextBackward((byte) -119));
+            AccountNameAvailabilityValidator.writeCampaignSaveRequest(param1, var4, -118);
+            var4 = (CampaignSaveRequest) (CampaignSaveQueue.field_a.nextBackward((byte) -119));
           } while (var3 == 0);
           var2 = qc.field_a.beginBackward(9272);
           while (var2 != null) {
@@ -225,7 +225,7 @@ final class NanoFrameTimer extends FrameTimer {
         field_i = null;
     }
 
-    final static void a(dc param0, byte param1) {
+    final static void a(ChatMessage param0, byte param1) {
         int dupTemp$0 = 0;
         int dupTemp$1 = 0;
         int incrementValue$2 = 0;

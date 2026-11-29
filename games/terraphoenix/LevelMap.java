@@ -235,9 +235,9 @@ final class LevelMap {
                 (this.tiles[var10][var11].field_e & 8) == 8) {
                 return;
               }
-              if (var14 - jh.field_n < this.field_g[var10][var11] &&
-                jh.field_n < var14) {
-                this.field_g[var10][var11] = var14 - jh.field_n;
+              if (var14 - CampaignDataRequest.field_n < this.field_g[var10][var11] &&
+                CampaignDataRequest.field_n < var14) {
+                this.field_g[var10][var11] = var14 - CampaignDataRequest.field_n;
               }
               if (var14 != var9) {
                 if (2 == this.tiles[var10][var11].field_v) {
@@ -3915,7 +3915,7 @@ final class LevelMap {
             sj.field_b = 0;
             ArmorDefinition.field_c = 0;
             GameApplet.field_m = false;
-            jh.field_n = 0;
+            CampaignDataRequest.field_n = 0;
             var2_int = 0;
             var3 = 0;
             var4 = 0;

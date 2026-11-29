@@ -131,7 +131,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var2Lifetime1 = SoftwareRasterizer.field_k;
             var3Lifetime1 = SoftwareRasterizer.field_j;
             SoftwareRasterizer.saveClip(rb.field_a);
-            var14 = MessageKeys.substituteIndexedPlaceholders(new String[]{oe.field_b[EditableTextField.field_S]}, -1, bj.field_b);
+            var14 = MessageKeys.substituteIndexedPlaceholders(new String[]{QuickChatPhraseRepository.field_b[EditableTextField.field_S]}, -1, bj.field_b);
             var5 = Archive.field_i.maxLineWidth(var14, nl.field_a);
             var6Lifetime1 = Archive.field_i.textHeight(var14, nl.field_a, Archive.field_i.field_s + Archive.field_i.field_p);
             var7Lifetime1 = lm.field_b + (nl.field_a - var5) / 2;
@@ -191,15 +191,15 @@ final class ValidationStatusWidget extends RichTextWidget {
             SoftwareRasterizer.setRasterBuffer(var28, var2Lifetime1, var3Lifetime1);
             SoftwareRasterizer.restoreClip(rb.field_a);
           }
-          if (null != jh.field_p &&
+          if (null != CampaignDataRequest.field_p &&
             null != ClientScreenState.field_m) {
             var29 = SoftwareRasterizer.field_i;
             var2Lifetime2 = SoftwareRasterizer.field_k;
             var3Lifetime2 = SoftwareRasterizer.field_j;
             SoftwareRasterizer.saveClip(rb.field_a);
             var16 = new Sprite(412, 43);
-            var5_ref_String = MessageKeys.substituteIndexedPlaceholders(new String[]{jh.field_p}, param0 - 28419, AccountNameAvailabilityValidator.field_p);
-            jh.field_p = null;
+            var5_ref_String = MessageKeys.substituteIndexedPlaceholders(new String[]{CampaignDataRequest.field_p}, param0 - 28419, AccountNameAvailabilityValidator.field_p);
+            CampaignDataRequest.field_p = null;
             var16.bindAsRenderTarget();
             ClientScreenState.field_m.drawParagraph(var5_ref_String, 3, 3, -6 + var16.field_r, -6 + var16.field_t, 16777215, -1, 0, 1, ClientScreenState.field_m.field_s + ClientScreenState.field_m.field_p);
             wa.expandSpriteOutline(var16, 0, var16.field_t, -101, 1, 0, 3, var16.field_r);

@@ -72,7 +72,7 @@ abstract class ByteStorage {
     }
 
     static {
-        kk.a(50, 100);
+        kk.configureMenuAnimationProgress(50, 100);
         field_g = "Left click to select destination";
     }
 }

@@ -139,7 +139,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             } else {
               var3 = CachedArchiveSource.field_i;
               this.height = this.height + 10;
-              if (ea.a(-20512)) {
+              if (ea.canUseAdaptiveSize(-20512)) {
                 var3 = PcmPlayerPump.field_a;
                 this.height = this.height + 20;
               }

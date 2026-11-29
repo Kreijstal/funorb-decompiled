@@ -279,10 +279,10 @@ final class ByteArrayPoolSupport {
                 var7++;
                 var15 = param0.pixels[incrementValue$2];
                 if (var15 != 0 &&
-                  gd.field_a[var8][var9] <= param5) {
+                  AccountIdentifier.field_a[var8][var9] <= param5) {
                   incrementValue$3 = var8;
                   var8++;
-                  gd.field_a[incrementValue$3][var9] = param5;
+                  AccountIdentifier.field_a[incrementValue$3][var9] = param5;
                   incrementValue$4 = var6_int;
                   var6_int++;
                   ViewportSizingController.blendRasterPixel((byte) 95, true, param3, var15, incrementValue$4);
@@ -294,10 +294,10 @@ final class ByteArrayPoolSupport {
                 var7++;
                 var15Lifetime2 = param0.pixels[incrementValue$5];
                 if (var15Lifetime2 != 0 &&
-                  param5 >= gd.field_a[var8][var9]) {
+                  param5 >= AccountIdentifier.field_a[var8][var9]) {
                   incrementValue$6 = var8;
                   var8++;
-                  gd.field_a[incrementValue$6][var9] = param5;
+                  AccountIdentifier.field_a[incrementValue$6][var9] = param5;
                   incrementValue$7 = var6_int;
                   var6_int++;
                   ViewportSizingController.blendRasterPixel((byte) 57, true, param3, var15Lifetime2, incrementValue$7);
@@ -309,10 +309,10 @@ final class ByteArrayPoolSupport {
                 var7++;
                 var15Lifetime3 = param0.pixels[incrementValue$8];
                 if (var15Lifetime3 != 0 &&
-                  param5 >= gd.field_a[var8][var9]) {
+                  param5 >= AccountIdentifier.field_a[var8][var9]) {
                   incrementValue$9 = var8;
                   var8++;
-                  gd.field_a[incrementValue$9][var9] = param5;
+                  AccountIdentifier.field_a[incrementValue$9][var9] = param5;
                   incrementValue$10 = var6_int;
                   var6_int++;
                   ViewportSizingController.blendRasterPixel((byte) 50, true, param3, var15Lifetime3, incrementValue$10);
@@ -324,10 +324,10 @@ final class ByteArrayPoolSupport {
                 var7++;
                 var15Lifetime4 = param0.pixels[incrementValue$11];
                 if (0 != var15Lifetime4 &&
-                  param5 >= gd.field_a[var8][var9]) {
+                  param5 >= AccountIdentifier.field_a[var8][var9]) {
                   incrementValue$12 = var8;
                   var8++;
-                  gd.field_a[incrementValue$12][var9] = param5;
+                  AccountIdentifier.field_a[incrementValue$12][var9] = param5;
                   incrementValue$13 = var6_int;
                   var6_int++;
                   ViewportSizingController.blendRasterPixel((byte) 40, true, param3, var15Lifetime4, incrementValue$13);

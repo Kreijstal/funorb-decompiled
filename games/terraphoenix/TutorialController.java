@@ -566,9 +566,9 @@ final class TutorialController {
             AccountRequestState.field_f.drawString(this.field_o, 32 + (-var4 + 640), var2 + 16, 16777215, -1);
           }
           if (this.field_p == 0) {
-            ji.a(6, AccountRequestState.field_f.field_s, 16777215, AccountRequestState.field_f.field_s + (var2 + 32), this.field_b, (byte) 90, var4);
+            ServiceLookupRequest.drawWrappedGameText(6, AccountRequestState.field_f.field_s, 16777215, AccountRequestState.field_f.field_s + (var2 + 32), this.field_b, (byte) 90, var4);
           } else {
-            ji.a(-6 + (-var4 + 640), AccountRequestState.field_f.field_s, 16777215, AccountRequestState.field_f.field_s + (var2 + 33), this.field_b, (byte) 98, 637);
+            ServiceLookupRequest.drawWrappedGameText(-6 + (-var4 + 640), AccountRequestState.field_f.field_s, 16777215, AccountRequestState.field_f.field_s + (var2 + 33), this.field_b, (byte) 98, 637);
           }
           var6Lifetime1 = this.field_l;
           if (var6Lifetime1 > 9) {
@@ -634,7 +634,7 @@ final class TutorialController {
         int var6;
         var6 = Terraphoenix.field_V;
         var2 = 0;
-        var3 = kf.field_f;
+        var3 = LoginMethodPreference.field_f;
         if (param1 >= ~var3) {
           if (var3 < 105) {
             var2 = (-40960 + 16384 * var3) / 220;

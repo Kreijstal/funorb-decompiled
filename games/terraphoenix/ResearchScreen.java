@@ -199,7 +199,7 @@ final class ResearchScreen {
         if (param0 > -35) {
           return (QuickChatParameterType[]) null;
         }
-        return new QuickChatParameterType[]{RichTextWidget.field_K, ArchiveRequest.field_z, lf.field_f, ArchiveRequest.field_u, fl.field_e, BitPacketBuffer.field_p, BitPacketBuffer.field_n, oe.field_d, GameApplet.field_f, EmailFormatValidator.field_p, ai.field_b, BattleState.field_l, AgeValidator.field_n, ArchiveLoadProgress.field_b};
+        return new QuickChatParameterType[]{RichTextWidget.field_K, ArchiveRequest.field_z, KeyboardState.field_f, ArchiveRequest.field_u, fl.field_e, BitPacketBuffer.field_p, BitPacketBuffer.field_n, QuickChatPhraseRepository.field_d, GameApplet.field_f, EmailFormatValidator.field_p, ai.field_b, BattleState.field_l, AgeValidator.field_n, ArchiveLoadProgress.field_b};
     }
 
     final void drawResearchScreen(int param0, Terraphoenix param1) {
@@ -626,7 +626,7 @@ final class ResearchScreen {
             SoftwareRasterizer.fillRectangleAlpha(-this.field_i + 360, -(14 * var7) + 307 + 8, 268, 14 * var7 + 14 - 10, 0, 96);
             SoftwareRasterizer.drawHorizontalLineAlpha(-this.field_i + 360, 307 - 14 * var7 + 8, 268, 16777215, 192);
             SoftwareRasterizer.drawHorizontalLineAlpha(360 - this.field_i, 318, 268, 16777215, 192);
-            ji.a(-this.field_i + 362, 14, 16777215, -60 + (397 - 14 * var7), var6, (byte) 88, -this.field_i + 625);
+            ServiceLookupRequest.drawWrappedGameText(-this.field_i + 362, 14, 16777215, -60 + (397 - 14 * var7), var6, (byte) 88, -this.field_i + 625);
           } else {
             if (param1.field_D > 0) {
               var6_int = -1 + param1.field_D;
@@ -647,7 +647,7 @@ final class ResearchScreen {
                 SoftwareRasterizer.fillRectangleAlpha(360 - this.field_i, -90 + (397 - 14 * var7 + 8), 268, 14 * var7 + 4, 0, 96);
                 SoftwareRasterizer.drawHorizontalLineAlpha(360 - this.field_i, 397 + (-(var7 * 14) - 90) + 8, 268, 16777215, 192);
                 SoftwareRasterizer.drawHorizontalLineAlpha(360 - this.field_i, 318, 268, 16777215, 192);
-                ji.a(362 - this.field_i, 14, 16777215, 397 - (var7 * 14 + 60), EquipmentCatalog.field_c[var6_int].field_i, (byte) 89, -this.field_i + 625);
+                ServiceLookupRequest.drawWrappedGameText(362 - this.field_i, 14, 16777215, 397 - (var7 * 14 + 60), EquipmentCatalog.field_c[var6_int].field_i, (byte) 89, -this.field_i + 625);
               } else {
                 bl.field_b[1].draw(357 - this.field_i, 386);
                 if (var6_int != 5 &&
@@ -664,7 +664,7 @@ final class ResearchScreen {
                 SoftwareRasterizer.fillRectangleAlpha(-this.field_i + 360, -(var7 * 14) + 397 - 82, 268, 14 + (var7 * 14 - 10), 0, 96);
                 SoftwareRasterizer.drawHorizontalLineAlpha(-this.field_i + 360, 307 - (var7 * 14 - 8), 268, 16777215, 192);
                 SoftwareRasterizer.drawHorizontalLineAlpha(360 - this.field_i, 318, 268, 16777215, 192);
-                ji.a(362 - this.field_i, 14, 16777215, -60 + (397 - 14 * var7), EquipmentCatalog.field_c[var6_int].field_e, (byte) 98, 625 - this.field_i);
+                ServiceLookupRequest.drawWrappedGameText(362 - this.field_i, 14, 16777215, -60 + (397 - 14 * var7), EquipmentCatalog.field_c[var6_int].field_e, (byte) 98, 625 - this.field_i);
                 if (var6_int != 5 &&
                   var6_int != 11) {
                   if (17 == var6_int) {
@@ -754,7 +754,7 @@ final class ResearchScreen {
                 SoftwareRasterizer.fillRectangleAlpha(360 - this.field_i, -82 + (397 - 14 * var7), 268, 4 + var7 * 14, 0, 96);
                 SoftwareRasterizer.drawHorizontalLineAlpha(360 - this.field_i, -90 + (397 - var7 * 14) + 8, 268, 16777215, 192);
                 SoftwareRasterizer.drawHorizontalLineAlpha(-this.field_i + 360, 318, 268, 16777215, 192);
-                ji.a(362 - this.field_i, 14, 16777215, -60 - var7 * 14 + 397, sj.field_a[var6_int].field_k, (byte) 103, -this.field_i + 625);
+                ServiceLookupRequest.drawWrappedGameText(362 - this.field_i, 14, 16777215, -60 - var7 * 14 + 397, sj.field_a[var6_int].field_k, (byte) 103, -this.field_i + 625);
               } else {
                 if (0 < param1.field_jb) {
                   bl.field_b[0].draw(-this.field_i + 357, 386);
@@ -772,7 +772,7 @@ final class ResearchScreen {
                 SoftwareRasterizer.fillRectangleAlpha(360 - this.field_i, -90 + (397 + (-(14 * var7) + 8)), 268, -10 + (14 * var7 + 14), 0, 96);
                 SoftwareRasterizer.drawHorizontalLineAlpha(-this.field_i + 360, -90 + (397 - (14 * var7 - 8)), 268, 16777215, 192);
                 SoftwareRasterizer.drawHorizontalLineAlpha(-this.field_i + 360, 318, 268, 16777215, 192);
-                ji.a(362 - this.field_i, 14, 16777215, 337 - 14 * var7, sj.field_a[var6_int].field_a, (byte) 122, 625 - this.field_i);
+                ServiceLookupRequest.drawWrappedGameText(362 - this.field_i, 14, 16777215, 337 - 14 * var7, sj.field_a[var6_int].field_a, (byte) 122, 625 - this.field_i);
               }
             }
           }
@@ -802,17 +802,17 @@ final class ResearchScreen {
         int var6Lifetime1;
         int var7Lifetime1;
         var8 = Terraphoenix.field_V;
-        if (kf.field_f < 0) {
+        if (LoginMethodPreference.field_f < 0) {
           return;
         }
         var3 = param2 - 135;
         var4 = param1 - 35;
         var5 = 256;
-        if (kf.field_f < 75) {
-          var5 = (kf.field_f << 8) / 75;
+        if (LoginMethodPreference.field_f < 75) {
+          var5 = (LoginMethodPreference.field_f << 8) / 75;
         }
-        if (kf.field_f > 200) {
-          var5 = (-kf.field_f + 250 << 8) / 50;
+        if (LoginMethodPreference.field_f > 200) {
+          var5 = (-LoginMethodPreference.field_f + 250 << 8) / 50;
         }
         if (param0 != -79) {
           var9 = (int[]) null;
@@ -826,12 +826,12 @@ final class ResearchScreen {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_k, SoftwareRasterizer.field_j, 0, 256 - var5);
         }
         MessageKeys.popRasterState(false);
-        if (kf.field_f >= 150) {
+        if (LoginMethodPreference.field_f >= 150) {
           AchievementNotification.field_l.drawWithOpacity(var3 + 15, 10 + var4, var5);
         } else {
           StandardContentDialog.field_ib.drawHalfSize(var3, var4);
         }
-        var6 = -125 + kf.field_f;
+        var6 = -125 + LoginMethodPreference.field_f;
         if (0 < var6 &&
           50 > var6) {
           if (var6 >= 20) {
@@ -846,7 +846,7 @@ final class ResearchScreen {
             s.field_a.drawAdditive(var3, var4, var7);
           }
         }
-        var6Lifetime1 = -140 + kf.field_f;
+        var6Lifetime1 = -140 + LoginMethodPreference.field_f;
         if (0 < var6Lifetime1) {
           var7Lifetime1 = 256;
           if (var6Lifetime1 < 20) {

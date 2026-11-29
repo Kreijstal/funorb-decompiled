@@ -295,15 +295,15 @@ final class RandomAccessCacheFile {
           var17 = new PacketBuffer(param0);
           var18 = var17;
           var18.position = -2 + param0.length;
-          kf.field_b = var18.readUnsignedShort(-25578);
-          ug.field_c = new byte[kf.field_b][];
-          MidiNoteMask.field_m = new int[kf.field_b];
-          DropTargetWidgetContainer.field_K = new int[kf.field_b];
-          ConfirmedEmailAvailabilityValidator.field_s = new int[kf.field_b];
-          RasterStateSnapshot.field_k = new boolean[kf.field_b];
-          qc.field_b = new byte[kf.field_b][];
-          ArchiveRequest.field_p = new int[kf.field_b];
-          var18.position = param0.length + (-7 - kf.field_b * 8);
+          LoginMethodPreference.field_b = var18.readUnsignedShort(-25578);
+          ug.field_c = new byte[LoginMethodPreference.field_b][];
+          MidiNoteMask.field_m = new int[LoginMethodPreference.field_b];
+          DropTargetWidgetContainer.field_K = new int[LoginMethodPreference.field_b];
+          ConfirmedEmailAvailabilityValidator.field_s = new int[LoginMethodPreference.field_b];
+          RasterStateSnapshot.field_k = new boolean[LoginMethodPreference.field_b];
+          qc.field_b = new byte[LoginMethodPreference.field_b][];
+          ArchiveRequest.field_p = new int[LoginMethodPreference.field_b];
+          var18.position = param0.length + (-7 - LoginMethodPreference.field_b * 8);
           PasswordFieldStyle.field_A = var18.readUnsignedShort(-25578);
           MidiNoteMask.field_j = var18.readUnsignedShort(-25578);
           if (param1 > -58) {
@@ -311,19 +311,19 @@ final class RandomAccessCacheFile {
             RandomAccessCacheFile.updateTooltipState((byte) 57, (String) null);
           }
           var3 = (255 & var18.readUnsignedByte(-16384)) + 1;
-          for (var4 = 0; var4 < kf.field_b; var4++) {
+          for (var4 = 0; var4 < LoginMethodPreference.field_b; var4++) {
             ConfirmedEmailAvailabilityValidator.field_s[var4] = var17.readUnsignedShort(-25578);
           }
-          for (var4Lifetime1 = 0; kf.field_b > var4Lifetime1; var4Lifetime1++) {
+          for (var4Lifetime1 = 0; LoginMethodPreference.field_b > var4Lifetime1; var4Lifetime1++) {
             DropTargetWidgetContainer.field_K[var4Lifetime1] = var18.readUnsignedShort(-25578);
           }
-          for (var4Lifetime2 = 0; kf.field_b > var4Lifetime2; var4Lifetime2++) {
+          for (var4Lifetime2 = 0; LoginMethodPreference.field_b > var4Lifetime2; var4Lifetime2++) {
             MidiNoteMask.field_m[var4Lifetime2] = var18.readUnsignedShort(-25578);
           }
-          for (var4Lifetime3 = 0; var4Lifetime3 < kf.field_b; var4Lifetime3++) {
+          for (var4Lifetime3 = 0; var4Lifetime3 < LoginMethodPreference.field_b; var4Lifetime3++) {
             ArchiveRequest.field_p[var4Lifetime3] = var18.readUnsignedShort(-25578);
           }
-          var18.position = -((-1 + var3) * 3) + (-7 + param0.length) - kf.field_b * 8;
+          var18.position = -((-1 + var3) * 3) + (-7 + param0.length) - LoginMethodPreference.field_b * 8;
           ProxyAuthenticationRequiredException.field_a = new int[var3];
           for (var4Lifetime4 = 1; var4Lifetime4 < var3; var4Lifetime4++) {
             ProxyAuthenticationRequiredException.field_a[var4Lifetime4] = var18.readUnsignedMedium((byte) -113);
@@ -332,7 +332,7 @@ final class RandomAccessCacheFile {
             }
           }
           var18.position = 0;
-          for (var4Lifetime5 = 0; kf.field_b > var4Lifetime5; var4Lifetime5++) {
+          for (var4Lifetime5 = 0; LoginMethodPreference.field_b > var4Lifetime5; var4Lifetime5++) {
             var5 = MidiNoteMask.field_m[var4Lifetime5];
             var6 = ArchiveRequest.field_p[var4Lifetime5];
             var7 = var6 * var5;

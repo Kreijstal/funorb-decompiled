@@ -12,19 +12,19 @@ final class EquipmentCatalog {
     static String field_d;
 
     final static boolean b(int param0) {
-        dc var2;
+        ChatMessage var2;
         boolean stackIn_6_0 = false;
         if (param0 != 255) {
-          var2 = (dc) null;
-          EquipmentCatalog.a((dc) null, (byte) -95);
+          var2 = (ChatMessage) null;
+          EquipmentCatalog.a((ChatMessage) null, (byte) -95);
         }
-        stackIn_6_0 = (AccountConnectionState.field_e != null) && (mh.field_a.a(true));
+        stackIn_6_0 = (AccountConnectionState.field_e != null) && (mh.field_a.isEstablishedAccountConnectionPhase(true));
         return stackIn_6_0;
     }
 
-    final static void a(dc param0, byte param1) {
+    final static void a(ChatMessage param0, byte param1) {
         int var2_int = 0;
-        dc var3 = null;
+        ChatMessage var3 = null;
         int var4 = 0;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;

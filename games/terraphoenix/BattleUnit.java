@@ -492,7 +492,7 @@ final class BattleUnit {
             if (30 < this.field_A) {
               var9 = 2;
             }
-            var11 = lf.field_e[var9].toRgbSprite();
+            var11 = KeyboardState.field_e[var9].toRgbSprite();
             this.a(var5, 13, 25317, var11, -6);
             var6 = null;
           }
@@ -1752,13 +1752,13 @@ final class BattleUnit {
                 var7 = 2;
               }
               if (var3 == 0) {
-                lf.field_e[4 + var7].drawTinted(13, -6, var5);
+                KeyboardState.field_e[4 + var7].drawTinted(13, -6, var5);
               }
               if (var3 == 5) {
-                lf.field_e[8 + var7].drawTinted(13, -6, var5);
+                KeyboardState.field_e[8 + var7].drawTinted(13, -6, var5);
               }
               if (var3 == 10) {
-                lf.field_e[12 + var7].drawTinted(13, -6, var5);
+                KeyboardState.field_e[12 + var7].drawTinted(13, -6, var5);
               }
               if (var8 == 0) {
                 break regionExit1;

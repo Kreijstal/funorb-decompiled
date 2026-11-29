@@ -69,7 +69,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           try {
             try {
               var3 = (String) (JavaScriptBridge.callWithoutArguments((byte) -128, "getcookies", param2));
-              var4 = nc.a(14352, var3, ';');
+              var4 = nc.splitOnCharacter(14352, var3, ';');
               var5 = 47 % ((param0 + 47) / 32);
               for (var6 = 0; var6 < var4.length; var6++) {
                 var7 = var4[var6].indexOf('=');
@@ -110,7 +110,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    final static int pollAccountRegistrationRequest(String param0, gd param1, gd param2, boolean param3, int param4, byte param5, int param6) {
+    final static int pollAccountRegistrationRequest(String param0, AccountIdentifier param1, AccountIdentifier param2, boolean param3, int param4, byte param5, int param6) {
         int var12 = 0;
         int stackIn_8_0 = 0;
         PacketBuffer stackIn_21_0 = null;
@@ -149,8 +149,8 @@ final class CachedArchiveSource extends ArchiveProvider {
           if (param5 != 96) {
             field_u = 0.5936452060822851;
           }
-          var14 = param2.a(119);
-          var8 = param1.a(param5 ^ 25);
+          var14 = param2.getIdentifierText(119);
+          var8 = param1.getIdentifierText(param5 ^ 25);
           if (null == AccountConnectionState.field_e &&
             !AgeValidator.pollAccountSocketConnection(false, (byte) 109)) {
             stackIn_8_0 = -1;
@@ -164,14 +164,14 @@ final class CachedArchiveSource extends ArchiveProvider {
               nc.field_c.writeInt(LabeledWidgetContainer.field_H.nextInt(), param5 + 8863);
               nc.field_c.writeInt(LabeledWidgetContainer.field_H.nextInt(), 8959);
               stackIn_21_0 = nc.field_c;
-              if (!param2.c(1)) {
+              if (!param2.useAlternateIdentifierMode(1)) {
                 stackIn_22_1 = "";
               } else {
                 stackIn_22_1 = var14;
               }
               ((PacketBuffer) (Object) stackIn_21_0).writePrefixedString(stackIn_22_1, -86);
               stackIn_24_0 = nc.field_c;
-              if (param1.c(param5 ^ 97)) {
+              if (param1.useAlternateIdentifierMode(param5 ^ 97)) {
                 stackIn_25_1 = var8;
               } else {
                 stackIn_25_1 = "";
@@ -180,7 +180,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               TextFieldValidator.field_l.writeByte(16, 59);
               TextFieldValidator.field_l.position = TextFieldValidator.field_l.position + 1;
               var9 = TextFieldValidator.field_l.position;
-              ea.a(SquadMemberProfile.field_o, nc.field_c, 0, MeshMaterial.field_c, TextFieldValidator.field_l);
+              ea.writeEncryptedCredentialPayload(SquadMemberProfile.field_o, nc.field_c, 0, MeshMaterial.field_c, TextFieldValidator.field_l);
               TextFieldValidator.field_l.backpatchByteLength(TextFieldValidator.field_l.position - var9, param5 - 215);
             } else {
               var9 = 0;
@@ -200,12 +200,12 @@ final class CachedArchiveSource extends ArchiveProvider {
               TextFieldValidator.field_l.writeByte(18, param5 ^ 21);
               TextFieldValidator.field_l.position = TextFieldValidator.field_l.position + 2;
               var10 = TextFieldValidator.field_l.position;
-              var11_ref_String = kf.readSavedAppletSettings(param5 ^ -120, dg.a(false));
+              var11_ref_String = LoginMethodPreference.readSavedAppletSettings(param5 ^ -120, dg.a(false));
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
               TextFieldValidator.field_l.writeString(var11_ref_String, 2295);
-              ea.a(SquadMemberProfile.field_o, nc.field_c, param5 - 96, MeshMaterial.field_c, TextFieldValidator.field_l);
+              ea.writeEncryptedCredentialPayload(SquadMemberProfile.field_o, nc.field_c, param5 - 96, MeshMaterial.field_c, TextFieldValidator.field_l);
               TextFieldValidator.field_l.backpatchShortLength(-var10 + TextFieldValidator.field_l.position, -20125);
             }
             IntHashTable.a(-1, param5 - 96);
@@ -233,7 +233,7 @@ final class CachedArchiveSource extends ArchiveProvider {
                 qh.field_d = -1;
                 WeightedObjectCache.field_b = var9Lifetime1;
               } else {
-                FrameTimer.a(-111, dc.b((byte) 30));
+                FrameTimer.a(-111, ChatMessage.b((byte) 30));
                 ge.field_d = new Boolean(DraggableWidgetContainer.a(LevelEditor.field_j, 102));
                 LevelEditor.field_j.position = 0;
               }

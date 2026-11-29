@@ -37,7 +37,7 @@ final class oa {
                 var3 = Runtime.getRuntime();
                 var5 = (Object[]) null;
                 var4 = (Long) (var1.invoke((Object) (var3), (Object[]) null));
-                qb.field_g = (int)(var4.longValue() / 1048576L) + 1;
+                CampaignSaveQueue.field_g = (int)(var4.longValue() / 1048576L) + 1;
                 return;
               } catch (java.lang.Throwable decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;

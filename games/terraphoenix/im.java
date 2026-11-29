@@ -89,13 +89,13 @@ final class im {
               stackIn_13_0 = (String) null;
               return stackIn_13_0;
             }
-            if (qb.isAllowedAccountNameCharacter(param0.charAt(var4), (byte) -76)) {
+            if (CampaignSaveQueue.isAllowedAccountNameCharacter(param0.charAt(var4), (byte) -76)) {
               var4++;
               continue;
             }
             break;
           }
-          stackIn_8_0 = gd.field_d;
+          stackIn_8_0 = AccountIdentifier.field_d;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

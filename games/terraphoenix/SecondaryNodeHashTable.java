@@ -59,7 +59,7 @@ final class SecondaryNodeHashTable {
           if (!bl.field_a.ensureIndexLoaded(0)) {
             return ProgressMessageDialog.field_hb;
           }
-          return qb.field_e;
+          return CampaignSaveQueue.field_e;
         }
         if (!bi.field_d.ensureIndexLoaded(0)) {
           return StrongCacheEntry.field_w;

@@ -4,7 +4,7 @@
 final class MusicPatchEnvelope {
     static GameApplet field_f;
     byte[] field_g;
-    static kf field_j;
+    static LoginMethodPreference field_j;
     int field_d;
     byte[] field_h;
     int field_i;
@@ -30,7 +30,7 @@ final class MusicPatchEnvelope {
         field_z = "gm.A(";
         field_f = null;
         field_a = "Squiddy with shield";
-        field_j = new kf("");
+        field_j = new LoginMethodPreference("");
         field_l = new int[8192];
     }
 }

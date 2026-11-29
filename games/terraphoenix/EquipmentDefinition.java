@@ -120,7 +120,7 @@ final class EquipmentDefinition {
             for (var8Lifetime1 = param5; var8Lifetime1 < var7_intLifetime1; var8Lifetime1++) {
               var9Lifetime1 = pf.field_b[var8Lifetime1];
               var10Lifetime1 = pf.field_b[var8Lifetime1 + 1];
-              if (rb.a(var9Lifetime1, param4, (byte) 126, var10Lifetime1)) {
+              if (rb.rankingRowPrecedes(var9Lifetime1, param4, (byte) 126, var10Lifetime1)) {
                 pf.field_b[var8Lifetime1] = var10Lifetime1;
                 pf.field_b[1 + var8Lifetime1] = var9Lifetime1;
               }
@@ -448,7 +448,7 @@ final class EquipmentDefinition {
                                     this.field_o = 26;
                                     this.field_g[0] = 85;
                                     this.field_l = 50;
-                                    this.field_r = kf.field_a;
+                                    this.field_r = LoginMethodPreference.field_a;
                                     this.field_g[1] = 65;
                                     this.field_b[0] = 25;
                                     this.field_g[2] = 5;
@@ -466,7 +466,7 @@ final class EquipmentDefinition {
                                       this.field_l = 80;
                                       this.field_o = 24;
                                       this.field_p = 2;
-                                      this.field_r = jh.field_k;
+                                      this.field_r = CampaignDataRequest.field_k;
                                       this.field_g[0] = 100;
                                       this.field_b[0] = 40;
                                       this.field_g[1] = 86;

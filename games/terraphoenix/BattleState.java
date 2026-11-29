@@ -222,7 +222,7 @@ final class BattleState {
                   var20++;
                   incrementValue$2 = var17;
                   var17++;
-                  gd.field_a[incrementValue$1][var21] = 144 * param0 + (var21 + var7.pixels[incrementValue$2] / 5);
+                  AccountIdentifier.field_a[incrementValue$1][var21] = 144 * param0 + (var21 + var7.pixels[incrementValue$2] / 5);
                 }
                 incrementValue$3 = var10;
                 var10++;
@@ -235,7 +235,7 @@ final class BattleState {
                   var20++;
                   incrementValue$5 = var17;
                   var17++;
-                  gd.field_a[incrementValue$4][var21] = param0 * 144 + (var21 + var7.pixels[incrementValue$5] / 5);
+                  AccountIdentifier.field_a[incrementValue$4][var21] = param0 * 144 + (var21 + var7.pixels[incrementValue$5] / 5);
                 }
                 incrementValue$6 = var10;
                 var10++;
@@ -248,7 +248,7 @@ final class BattleState {
                   var20++;
                   incrementValue$8 = var17;
                   var17++;
-                  gd.field_a[incrementValue$7][var21] = var21 + (param0 * 144 + var7.pixels[incrementValue$8] / 5);
+                  AccountIdentifier.field_a[incrementValue$7][var21] = var21 + (param0 * 144 + var7.pixels[incrementValue$8] / 5);
                 }
                 incrementValue$9 = var10;
                 var10++;
@@ -261,7 +261,7 @@ final class BattleState {
                   var20++;
                   incrementValue$11 = var17;
                   var17++;
-                  gd.field_a[incrementValue$10][var21] = var21 + param0 * 144 + var7.pixels[incrementValue$11] / 5;
+                  AccountIdentifier.field_a[incrementValue$10][var21] = var21 + param0 * 144 + var7.pixels[incrementValue$11] / 5;
                 }
                 var8Lifetime1++;
               }
@@ -280,7 +280,7 @@ final class BattleState {
                   var20++;
                   incrementValue$14 = var17;
                   var17++;
-                  gd.field_a[incrementValue$13][var21] = 144 * param0 + (var21 + var7.pixels[incrementValue$14] / 5);
+                  AccountIdentifier.field_a[incrementValue$13][var21] = 144 * param0 + (var21 + var7.pixels[incrementValue$14] / 5);
                 }
                 var8Lifetime1Lifetime1++;
               }
@@ -2747,7 +2747,7 @@ final class BattleState {
                   if (stackIn_59_0 != stackIn_59_1) {
                     incrementValue$3 = var16;
                     var16++;
-                    gd.field_a[incrementValue$3][var17] = param2 * 144 + var17;
+                    AccountIdentifier.field_a[incrementValue$3][var17] = param2 * 144 + var17;
                   } else {
                     var16++;
                   }
@@ -2757,7 +2757,7 @@ final class BattleState {
                   if (var15Lifetime4 != 0) {
                     incrementValue$5 = var16;
                     var16++;
-                    gd.field_a[incrementValue$5][var17] = param2 * 144 + var17;
+                    AccountIdentifier.field_a[incrementValue$5][var17] = param2 * 144 + var17;
                   } else {
                     var16++;
                   }
@@ -2767,7 +2767,7 @@ final class BattleState {
                   if (var15Lifetime4 != 0) {
                     incrementValue$7 = var16;
                     var16++;
-                    gd.field_a[incrementValue$7][var17] = 144 * param2 + var17;
+                    AccountIdentifier.field_a[incrementValue$7][var17] = 144 * param2 + var17;
                   } else {
                     var16++;
                   }
@@ -2779,7 +2779,7 @@ final class BattleState {
                   } else {
                     incrementValue$9 = var16;
                     var16++;
-                    gd.field_a[incrementValue$9][var17] = 144 * param2 + var17;
+                    AccountIdentifier.field_a[incrementValue$9][var17] = 144 * param2 + var17;
                   }
                   var7_intLifetime2++;
                 }
@@ -2800,7 +2800,7 @@ final class BattleState {
                   } else {
                     incrementValue$2 = var16;
                     var16++;
-                    gd.field_a[incrementValue$2][var17] = var17 + param2 * 144;
+                    AccountIdentifier.field_a[incrementValue$2][var17] = var17 + param2 * 144;
                   }
                   var7_intLifetime2++;
                 }
@@ -2878,28 +2878,28 @@ final class BattleState {
                   stackIn_128_0 = ~var16Lifetime4;
                   stackIn_128_1 = -1;
                   if (stackIn_128_0 != stackIn_128_1) {
-                    gd.field_a[var17Lifetime1][var18Lifetime1] = Math.abs(var17Lifetime1 - param0 - param3.field_q) / 2 + var7_intLifetime1 + param1;
+                    AccountIdentifier.field_a[var17Lifetime1][var18Lifetime1] = Math.abs(var17Lifetime1 - param0 - param3.field_q) / 2 + var7_intLifetime1 + param1;
                   }
                   var17Lifetime1++;
                   incrementValue$11 = var10Lifetime1;
                   var10Lifetime1++;
                   var16Lifetime4 = param3.pixels[incrementValue$11];
                   if (var16Lifetime4 != 0) {
-                    gd.field_a[var17Lifetime1][var18Lifetime1] = Math.abs(-param3.field_q + (var17Lifetime1 - param0)) / 2 + (var7_intLifetime1 + param1);
+                    AccountIdentifier.field_a[var17Lifetime1][var18Lifetime1] = Math.abs(-param3.field_q + (var17Lifetime1 - param0)) / 2 + (var7_intLifetime1 + param1);
                   }
                   incrementValue$12 = var10Lifetime1;
                   var10Lifetime1++;
                   var16Lifetime4 = param3.pixels[incrementValue$12];
                   var17Lifetime1++;
                   if (var16Lifetime4 != 0) {
-                    gd.field_a[var17Lifetime1][var18Lifetime1] = param1 + var7_intLifetime1 + Math.abs(var17Lifetime1 - (param0 + param3.field_q)) / 2;
+                    AccountIdentifier.field_a[var17Lifetime1][var18Lifetime1] = param1 + var7_intLifetime1 + Math.abs(var17Lifetime1 - (param0 + param3.field_q)) / 2;
                   }
                   incrementValue$13 = var10Lifetime1;
                   var10Lifetime1++;
                   var16Lifetime4 = param3.pixels[incrementValue$13];
                   var17Lifetime1++;
                   if (var16Lifetime4 != 0) {
-                    gd.field_a[var17Lifetime1][var18Lifetime1] = Math.abs(-param0 + (var17Lifetime1 - param3.field_q)) / 2 + param1 + var7_intLifetime1;
+                    AccountIdentifier.field_a[var17Lifetime1][var18Lifetime1] = Math.abs(-param0 + (var17Lifetime1 - param3.field_q)) / 2 + param1 + var7_intLifetime1;
                   }
                   var17Lifetime1++;
                   var8Lifetime2++;
@@ -2912,7 +2912,7 @@ final class BattleState {
                   stackIn_128_0Lifetime1 = 0;
                   stackIn_128_1Lifetime1 = var16Lifetime4;
                   if (stackIn_128_0Lifetime1 != stackIn_128_1Lifetime1) {
-                    gd.field_a[var17Lifetime1][var18Lifetime1] = Math.abs(-param0 + var17Lifetime1 - param3.field_q) / 2 + (var7_intLifetime1 + param1);
+                    AccountIdentifier.field_a[var17Lifetime1][var18Lifetime1] = Math.abs(-param0 + var17Lifetime1 - param3.field_q) / 2 + (var7_intLifetime1 + param1);
                   }
                   var17Lifetime1++;
                   var8Lifetime2++;
@@ -2944,28 +2944,28 @@ final class BattleState {
                   stackIn_158_0 = -1;
                   stackIn_158_1 = ~var16Lifetime4Lifetime1;
                   if (stackIn_158_0 != stackIn_158_1) {
-                    gd.field_a[var17Lifetime1][var18Lifetime1] = var7_intLifetime1 + param1 - (var17Lifetime1 - param0) / 2;
+                    AccountIdentifier.field_a[var17Lifetime1][var18Lifetime1] = var7_intLifetime1 + param1 - (var17Lifetime1 - param0) / 2;
                   }
                   var17Lifetime1++;
                   incrementValue$17 = var10Lifetime1;
                   var10Lifetime1++;
                   var16Lifetime4Lifetime1 = param3.pixels[incrementValue$17];
                   if (var16Lifetime4Lifetime1 != 0) {
-                    gd.field_a[var17Lifetime1][var18Lifetime1] = param1 + var7_intLifetime1 - (var17Lifetime1 - param0) / 2;
+                    AccountIdentifier.field_a[var17Lifetime1][var18Lifetime1] = param1 + var7_intLifetime1 - (var17Lifetime1 - param0) / 2;
                   }
                   var17Lifetime1++;
                   incrementValue$18 = var10Lifetime1;
                   var10Lifetime1++;
                   var16Lifetime4Lifetime1 = param3.pixels[incrementValue$18];
                   if (0 != var16Lifetime4Lifetime1) {
-                    gd.field_a[var17Lifetime1][var18Lifetime1] = var7_intLifetime1 + (param1 - (-param0 + var17Lifetime1) / 2);
+                    AccountIdentifier.field_a[var17Lifetime1][var18Lifetime1] = var7_intLifetime1 + (param1 - (-param0 + var17Lifetime1) / 2);
                   }
                   var17Lifetime1++;
                   incrementValue$19 = var10Lifetime1;
                   var10Lifetime1++;
                   var16Lifetime4Lifetime1 = param3.pixels[incrementValue$19];
                   if (var16Lifetime4Lifetime1 != 0) {
-                    gd.field_a[var17Lifetime1][var18Lifetime1] = var7_intLifetime1 + param1 - (-param0 + var17Lifetime1) / 2;
+                    AccountIdentifier.field_a[var17Lifetime1][var18Lifetime1] = var7_intLifetime1 + param1 - (-param0 + var17Lifetime1) / 2;
                   }
                   var17Lifetime1++;
                   var8Lifetime2Lifetime1++;
@@ -2983,7 +2983,7 @@ final class BattleState {
                   stackIn_167_0 = -1;
                   stackIn_167_1 = ~var16Lifetime4Lifetime1;
                   if (stackIn_167_0 != stackIn_167_1) {
-                    gd.field_a[var17Lifetime1][var18Lifetime1] = -((-param0 + var17Lifetime1) / 2) + var7_intLifetime1 + param1;
+                    AccountIdentifier.field_a[var17Lifetime1][var18Lifetime1] = -((-param0 + var17Lifetime1) / 2) + var7_intLifetime1 + param1;
                   }
                   var17Lifetime1++;
                   var8Lifetime2Lifetime1++;
@@ -3018,7 +3018,7 @@ final class BattleState {
                 if (stackIn_203_0 != 0) {
                   incrementValue$21 = var17Lifetime1;
                   var17Lifetime1++;
-                  gd.field_a[incrementValue$21][var18Lifetime1] = param1 + (var7_intLifetime1 - (64 + (-var17Lifetime1 + param0)) / 2);
+                  AccountIdentifier.field_a[incrementValue$21][var18Lifetime1] = param1 + (var7_intLifetime1 - (64 + (-var17Lifetime1 + param0)) / 2);
                 } else {
                   var17Lifetime1++;
                 }
@@ -3028,7 +3028,7 @@ final class BattleState {
                 if (var16Lifetime4Lifetime2 != 0) {
                   incrementValue$23 = var17Lifetime1;
                   var17Lifetime1++;
-                  gd.field_a[incrementValue$23][var18Lifetime1] = -((64 - var17Lifetime1 + param0) / 2) + var7_intLifetime1 + param1;
+                  AccountIdentifier.field_a[incrementValue$23][var18Lifetime1] = -((64 - var17Lifetime1 + param0) / 2) + var7_intLifetime1 + param1;
                 } else {
                   var17Lifetime1++;
                 }
@@ -3040,7 +3040,7 @@ final class BattleState {
                 } else {
                   incrementValue$25 = var17Lifetime1;
                   var17Lifetime1++;
-                  gd.field_a[incrementValue$25][var18Lifetime1] = param1 + var7_intLifetime1 - (param0 - var17Lifetime1 + 64) / 2;
+                  AccountIdentifier.field_a[incrementValue$25][var18Lifetime1] = param1 + var7_intLifetime1 - (param0 - var17Lifetime1 + 64) / 2;
                 }
                 incrementValue$26 = var10Lifetime1;
                 var10Lifetime1++;
@@ -3048,7 +3048,7 @@ final class BattleState {
                 if (var16Lifetime4Lifetime2 != 0) {
                   incrementValue$27 = var17Lifetime1;
                   var17Lifetime1++;
-                  gd.field_a[incrementValue$27][var18Lifetime1] = -((64 - var17Lifetime1 + param0) / 2) + (var7_intLifetime1 + param1);
+                  AccountIdentifier.field_a[incrementValue$27][var18Lifetime1] = -((64 - var17Lifetime1 + param0) / 2) + (var7_intLifetime1 + param1);
                 } else {
                   var17Lifetime1++;
                 }
@@ -3066,7 +3066,7 @@ final class BattleState {
                 } else {
                   incrementValue$29 = var17Lifetime1;
                   var17Lifetime1++;
-                  gd.field_a[incrementValue$29][var18Lifetime1] = -((param0 - var17Lifetime1 + 64) / 2) + param1 + var7_intLifetime1;
+                  AccountIdentifier.field_a[incrementValue$29][var18Lifetime1] = -((param0 - var17Lifetime1 + 64) / 2) + param1 + var7_intLifetime1;
                 }
                 var8Lifetime2Lifetime2++;
               }
@@ -4119,9 +4119,9 @@ final class BattleState {
                 var7Lifetime1Lifetime1 = stackIn_187_0;
                 while (var7Lifetime1Lifetime1 < 480) {
                   stackIn_176_0Lifetime1 = -1;
-                  stackIn_176_1Lifetime1 = ~gd.field_a[var6Lifetime1Lifetime1][var7Lifetime1Lifetime1];
+                  stackIn_176_1Lifetime1 = ~AccountIdentifier.field_a[var6Lifetime1Lifetime1][var7Lifetime1Lifetime1];
                   if (stackIn_176_0Lifetime1 > stackIn_176_1Lifetime1) {
-                    SoftwareRasterizer.setPixel(var6Lifetime1Lifetime1, var7Lifetime1Lifetime1, (2048 * gd.field_a[var6Lifetime1Lifetime1][var7Lifetime1Lifetime1] + (gd.field_a[var6Lifetime1Lifetime1][var7Lifetime1Lifetime1] * 16 + 262144 * gd.field_a[var6Lifetime1Lifetime1][var7Lifetime1Lifetime1])) % 16777215);
+                    SoftwareRasterizer.setPixel(var6Lifetime1Lifetime1, var7Lifetime1Lifetime1, (2048 * AccountIdentifier.field_a[var6Lifetime1Lifetime1][var7Lifetime1Lifetime1] + (AccountIdentifier.field_a[var6Lifetime1Lifetime1][var7Lifetime1Lifetime1] * 16 + 262144 * AccountIdentifier.field_a[var6Lifetime1Lifetime1][var7Lifetime1Lifetime1])) % 16777215);
                   }
                   var7Lifetime1Lifetime1++;
                 }
@@ -5079,28 +5079,28 @@ final class BattleState {
                 stackIn_69_0 = 0;
                 stackIn_69_1 = var14Lifetime3;
                 if (stackIn_69_0 != stackIn_69_1) {
-                  gd.field_a[var15][var16] = param1 + (var5_int + Math.abs(var15 - var9) / 2);
+                  AccountIdentifier.field_a[var15][var16] = param1 + (var5_int + Math.abs(var15 - var9) / 2);
                 }
                 var15++;
                 incrementValue$1 = var8;
                 var8++;
                 var14Lifetime3 = param3.pixels[incrementValue$1];
                 if (var14Lifetime3 != 0) {
-                  gd.field_a[var15][var16] = param1 + var5_int + Math.abs(var15 - var9) / 2;
+                  AccountIdentifier.field_a[var15][var16] = param1 + var5_int + Math.abs(var15 - var9) / 2;
                 }
                 incrementValue$2 = var8;
                 var8++;
                 var14Lifetime3 = param3.pixels[incrementValue$2];
                 var15++;
                 if (var14Lifetime3 != 0) {
-                  gd.field_a[var15][var16] = Math.abs(var15 - var9) / 2 + (param1 + var5_int);
+                  AccountIdentifier.field_a[var15][var16] = Math.abs(var15 - var9) / 2 + (param1 + var5_int);
                 }
                 var15++;
                 incrementValue$3 = var8;
                 var8++;
                 var14Lifetime3 = param3.pixels[incrementValue$3];
                 if (var14Lifetime3 != 0) {
-                  gd.field_a[var15][var16] = Math.abs(-var9 + var15) / 2 + param1 + var5_int;
+                  AccountIdentifier.field_a[var15][var16] = Math.abs(-var9 + var15) / 2 + param1 + var5_int;
                 }
                 var15++;
                 var6Lifetime1++;
@@ -5113,28 +5113,28 @@ final class BattleState {
                 stackIn_69_0Lifetime1 = -1;
                 stackIn_69_1Lifetime1 = ~var14Lifetime3Lifetime1;
                 if (stackIn_69_0Lifetime1 != stackIn_69_1Lifetime1) {
-                  gd.field_a[var15][var16] = Math.abs(var15 - var9 + var17 * 8) / 2 + var5_int + param1;
+                  AccountIdentifier.field_a[var15][var16] = Math.abs(var15 - var9 + var17 * 8) / 2 + var5_int + param1;
                 }
                 var15++;
                 incrementValue$5 = var8;
                 var8++;
                 var14Lifetime3Lifetime1 = param3.pixels[incrementValue$5];
                 if (var14Lifetime3Lifetime1 != 0) {
-                  gd.field_a[var15][var16] = var5_int + param1 + Math.abs(var17 * 8 + (var15 - var9)) / 2;
+                  AccountIdentifier.field_a[var15][var16] = var5_int + param1 + Math.abs(var17 * 8 + (var15 - var9)) / 2;
                 }
                 var15++;
                 incrementValue$6 = var8;
                 var8++;
                 var14Lifetime3Lifetime1 = param3.pixels[incrementValue$6];
                 if (0 != var14Lifetime3Lifetime1) {
-                  gd.field_a[var15][var16] = Math.abs(8 * var17 + var15 - var9) / 2 + (param1 + var5_int);
+                  AccountIdentifier.field_a[var15][var16] = Math.abs(8 * var17 + var15 - var9) / 2 + (param1 + var5_int);
                 }
                 var15++;
                 incrementValue$7 = var8;
                 var8++;
                 var14Lifetime3Lifetime1 = param3.pixels[incrementValue$7];
                 if (var14Lifetime3Lifetime1 != 0) {
-                  gd.field_a[var15][var16] = param1 + var5_int + Math.abs(var17 * 8 + var15 - var9) / 2;
+                  AccountIdentifier.field_a[var15][var16] = param1 + var5_int + Math.abs(var17 * 8 + var15 - var9) / 2;
                 }
                 var15++;
                 var6Lifetime1Lifetime1++;
@@ -5152,7 +5152,7 @@ final class BattleState {
                 stackIn_78_0 = 0;
                 stackIn_78_1 = var14Lifetime3Lifetime2;
                 if (stackIn_78_0 != stackIn_78_1) {
-                  gd.field_a[var15][var16] = var5_int + (param1 + Math.abs(var17 * 8 + (var15 - var9)) / 2);
+                  AccountIdentifier.field_a[var15][var16] = var5_int + (param1 + Math.abs(var17 * 8 + (var15 - var9)) / 2);
                 }
                 var15++;
                 var6Lifetime1Lifetime2++;
@@ -5317,7 +5317,7 @@ final class BattleState {
               stackIn_17_1 = !(this.field_J);
               this.field_J = stackIn_17_1;
               if (this.field_J) {
-                jh.field_n = jh.field_n + 1;
+                CampaignDataRequest.field_n = CampaignDataRequest.field_n + 1;
               }
               decompiledFrameRemainder0 = !(this.field_J);
               if ((decompiledFrameRemainder0) &&

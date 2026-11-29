@@ -53,8 +53,8 @@ final class BitPacketBuffer extends PacketBuffer {
     final static IndexedSprite[] createIndexedSpritesFromDecodedSheet(int param0) {
         int var2 = 0;
         int var3 = Terraphoenix.field_V;
-        IndexedSprite[] var1 = new IndexedSprite[kf.field_b];
-        for (var2 = 0; var2 < kf.field_b; var2++) {
+        IndexedSprite[] var1 = new IndexedSprite[LoginMethodPreference.field_b];
+        for (var2 = 0; var2 < LoginMethodPreference.field_b; var2++) {
           var1[var2] = new IndexedSprite(PasswordFieldStyle.field_A, MidiNoteMask.field_j, ConfirmedEmailAvailabilityValidator.field_s[var2], DropTargetWidgetContainer.field_K[var2], MidiNoteMask.field_m[var2], ArchiveRequest.field_p[var2], qc.field_b[var2], ProxyAuthenticationRequiredException.field_a);
         }
         if (param0 != -28336) {
@@ -97,8 +97,8 @@ final class BitPacketBuffer extends PacketBuffer {
         byte[] var21;
         int[] var22;
         var8 = Terraphoenix.field_V;
-        var1 = new Sprite[kf.field_b];
-        for (var2 = param0; var2 < kf.field_b; var2++) {
+        var1 = new Sprite[LoginMethodPreference.field_b];
+        for (var2 = param0; var2 < LoginMethodPreference.field_b; var2++) {
           var3 = ArchiveRequest.field_p[var2] * MidiNoteMask.field_m[var2];
           var21 = qc.field_b[var2];
           if (!RasterStateSnapshot.field_k[var2]) {

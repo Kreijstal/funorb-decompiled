@@ -11,9 +11,9 @@ final class mm {
     static String field_g;
     static String field_a;
 
-    final static String a(char param0, int param1) {
+    final static String characterToString(char param0, int param1) {
         if (param1 != 0) {
-          mm.a('ￛ', -125);
+          mm.characterToString('ￛ', -125);
           return String.valueOf(param0);
         }
         return String.valueOf(param0);

@@ -7,7 +7,7 @@ final class vk {
     static java.security.SecureRandom field_b;
     static Sprite field_d;
 
-    final static void a(int param0) {
+    final static void updateAccountDialogInput(int param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -23,11 +23,11 @@ final class vk {
           }
           RegistrationAgreementPane.field_J.processPointerInput(true, ContactListEntry.field_Hb, dm.field_g, 120);
           if (param0 != -8177) {
-            vk.a(87);
+            vk.updateAccountDialogInput(87);
           }
           RegistrationAgreementPane.field_J.advanceDialogs((byte) 126);
           while (DefaultTextWidgetRenderer.d(1)) {
-            RegistrationAgreementPane.field_J.processKeyInput(lf.field_c, SectorCacheStore.field_g, (byte) -116);
+            RegistrationAgreementPane.field_J.processKeyInput(KeyboardState.field_c, SectorCacheStore.field_g, (byte) -116);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -37,16 +37,16 @@ final class vk {
         }
     }
 
-    final static kf readRememberedLoginMethod(boolean param0, java.applet.Applet param1) {
+    final static LoginMethodPreference readRememberedLoginMethod(boolean param0, java.applet.Applet param1) {
         int var4 = 0;
         String var2 = null;
         RuntimeException var2_ref = null;
-        kf[] var3 = null;
-        kf var5 = null;
+        LoginMethodPreference[] var3 = null;
+        LoginMethodPreference var5 = null;
         int var6 = 0;
-        kf stackIn_4_0 = null;
-        kf stackIn_10_0 = null;
-        kf stackIn_13_0 = null;
+        LoginMethodPreference stackIn_4_0 = null;
+        LoginMethodPreference stackIn_10_0 = null;
+        LoginMethodPreference stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -61,7 +61,7 @@ final class vk {
           var3 = fm.a(param0);
           for (var4 = 0; var3.length > var4; var4++) {
             var5 = var3[var4];
-            if (var5.a((byte) -126, var2)) {
+            if (var5.matchesLoginMethod((byte) -126, var2)) {
               stackIn_10_0 = var5;
               return stackIn_10_0;
             }

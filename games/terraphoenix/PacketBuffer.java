@@ -659,10 +659,10 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     final static void g(int param0) {
-        if (-IntrusiveNode.field_e + 0 != kf.field_f &&
-          -IntrusiveNode.field_e + 250 == kf.field_f) {
+        if (-IntrusiveNode.field_e + 0 != LoginMethodPreference.field_f &&
+          -IntrusiveNode.field_e + 250 == LoginMethodPreference.field_f) {
         }
-        kf.field_f = kf.field_f + 1;
+        LoginMethodPreference.field_f = LoginMethodPreference.field_f + 1;
         if (param0 <= 67) {
           field_j = true;
         }

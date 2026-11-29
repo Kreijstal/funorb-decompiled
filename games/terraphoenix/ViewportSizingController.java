@@ -36,7 +36,7 @@ final class ViewportSizingController {
         if (param0 != 7468) {
           return false;
         }
-        stackIn_6_0 = (this.field_c <= qb.field_g) && (me.field_o > 0);
+        stackIn_6_0 = (this.field_c <= CampaignSaveQueue.field_g) && (me.field_o > 0);
         return stackIn_6_0;
     }
 
@@ -185,7 +185,7 @@ final class ViewportSizingController {
             this.updateViewport((byte) 40);
           }
           this.field_i = this.field_f;
-          if (qb.field_g >= this.field_c) {
+          if (CampaignSaveQueue.field_g >= this.field_c) {
             this.applyAdaptiveSize((byte) 78);
           } else {
             this.field_h = false;

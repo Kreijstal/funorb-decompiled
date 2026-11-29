@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jh extends IntrusiveNode {
+final class CampaignDataRequest extends IntrusiveNode {
     static int field_m;
     byte[] field_j;
     static IndexedSprite[] field_q;
@@ -13,31 +13,31 @@ final class jh extends IntrusiveNode {
     static String field_k;
     static String field_h;
 
-    public static void d(byte param0) {
+    public static void clearCampaignRequestStatics(byte param0) {
         field_o = null;
         field_h = null;
         field_l = null;
         field_p = null;
         if (param0 >= -119) {
-          jh.b(-53, -35);
+          CampaignDataRequest.resendPendingProgressRequests(-53, -35);
         }
         field_q = null;
         field_k = null;
     }
 
-    jh() {
+    CampaignDataRequest() {
     }
 
-    final static void c(byte param0) {
+    final static void resumeAccountCreation(byte param0) {
         if (param0 < 26) {
           String var2 = (String) null;
-          jh.a((byte) 14, (String) null);
+          CampaignDataRequest.validateEmailLocalPart((byte) 14, (String) null);
         }
-        ProgressDialog.a(true, oe.field_a, 89, GuestPlayConfirmationForm.field_H);
+        ProgressDialog.a(true, QuickChatPhraseRepository.field_a, 89, GuestPlayConfirmationForm.field_H);
         AchievementProgressRequest.field_h = true;
     }
 
-    final static void b(int param0, int param1) {
+    final static void resendPendingProgressRequests(int param0, int param1) {
         int var3 = 0;
         vi var4 = null;
         me var5 = null;
@@ -66,7 +66,7 @@ final class jh extends IntrusiveNode {
         }
     }
 
-    final static oa a(byte param0, String param1) {
+    final static oa validateEmailLocalPart(byte param0, String param1) {
         oa stackIn_3_0 = null;
         oa stackIn_6_0 = null;
         oa stackIn_10_0 = null;

@@ -10,17 +10,17 @@ final class AchievementProgressRequest extends IntrusiveNode {
     static boolean field_i;
     private static String field_z;
 
-    final static jh a(boolean param0, int param1) {
-        jh var2 = null;
-        jh var2Lifetime1;
+    final static CampaignDataRequest queueCampaignDataRequest(boolean param0, int param1) {
+        CampaignDataRequest var2 = null;
+        CampaignDataRequest var2Lifetime1;
         if (!param0) {
-          var2 = new jh();
+          var2 = new CampaignDataRequest();
           qc.field_a.addFirst(var2, -16611);
           SoundCache.a(0, param1);
           return var2;
         }
-        AchievementProgressRequest.a(false, -126);
-        var2Lifetime1 = new jh();
+        AchievementProgressRequest.queueCampaignDataRequest(false, -126);
+        var2Lifetime1 = new CampaignDataRequest();
         qc.field_a.addFirst(var2Lifetime1, -16611);
         SoundCache.a(0, param1);
         return var2Lifetime1;

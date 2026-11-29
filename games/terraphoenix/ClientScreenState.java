@@ -336,7 +336,7 @@ final class ClientScreenState extends IntrusiveNode {
           }
           vi.field_o = HighscoreQuery.field_r - (var4Lifetime1 >> 1);
           ProxySocketConnector.field_g = -(var4Lifetime1 >> 1) + (var4Lifetime1 + HighscoreQuery.field_r);
-          BufferedRandomAccessFile.field_e = (dc.field_b + FullscreenStatusDialog.field_ab << 1) * ai.field_i.field_g;
+          BufferedRandomAccessFile.field_e = (ChatMessage.field_b + FullscreenStatusDialog.field_ab << 1) * ai.field_i.field_g;
           for (var5Lifetime2 = 0; var5Lifetime2 < rb.field_d.length; var5Lifetime2++) {
             stackIn_112_0 = BufferedRandomAccessFile.field_e;
             if (0 > f.field_a[var5Lifetime2]) {
@@ -346,10 +346,10 @@ final class ClientScreenState extends IntrusiveNode {
             }
             BufferedRandomAccessFile.field_e = stackIn_112_0 + stackIn_113_1;
           }
-          jh.field_m = -(BufferedRandomAccessFile.field_e >> 1) + DiskArchiveRequest.field_E;
+          CampaignDataRequest.field_m = -(BufferedRandomAccessFile.field_e >> 1) + DiskArchiveRequest.field_E;
           BrowserCookieSupport.field_d = new int[rb.field_d.length][];
           var5Lifetime3 = 0;
-          var6Lifetime3 = jh.field_m;
+          var6Lifetime3 = CampaignDataRequest.field_m;
           while (rb.field_d.length > var5Lifetime3) {
             var7Lifetime1 = f.field_a[var5Lifetime3];
             if (var7Lifetime1 >= 0) {
@@ -360,8 +360,8 @@ final class ClientScreenState extends IntrusiveNode {
               BrowserCookieSupport.field_d[var5Lifetime3][0] = -BattleIndicator.field_j + var9Lifetime1;
               BrowserCookieSupport.field_d[var5Lifetime3][1] = var6Lifetime3;
               BrowserCookieSupport.field_d[var5Lifetime3][2] = var8Lifetime2 + (BattleIndicator.field_j << 1);
-              var6Lifetime3 = var6Lifetime3 + (lm.field_d + ((dc.field_b << 1) + FullscreenStatusDialog.field_ab));
-              BrowserCookieSupport.field_d[var5Lifetime3][3] = (dc.field_b << 1) + lm.field_d;
+              var6Lifetime3 = var6Lifetime3 + (lm.field_d + ((ChatMessage.field_b << 1) + FullscreenStatusDialog.field_ab));
+              BrowserCookieSupport.field_d[var5Lifetime3][3] = (ChatMessage.field_b << 1) + lm.field_d;
             } else {
               var6Lifetime3 = var6Lifetime3 + DelegatingCanvas.field_b;
             }

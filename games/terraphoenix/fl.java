@@ -4,7 +4,7 @@
 final class fl {
     static QuickChatParameterType field_e;
     static String field_a;
-    static oe field_c;
+    static QuickChatPhraseRepository field_c;
     static int field_b;
     static String field_d;
 
@@ -73,7 +73,7 @@ final class fl {
         }
     }
 
-    final static void a(String param0, boolean param1, String[] param2, int param3) {
+    final static void handleAccountNameResponse(String param0, boolean param1, String[] param2, int param3) {
         int var5 = 0;
         int stackIn_10_0 = 0;
         boolean stackIn_11_1 = false;

@@ -49,7 +49,7 @@ final class kj implements WidgetActionListener {
         }
     }
 
-    final static void a(byte param0) {
+    final static void handleConnectionResultDialog(byte param0) {
         int var1;
         int var2;
         var2 = Terraphoenix.field_V;

@@ -32,7 +32,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         try {
           ViewportSizingController.field_q = param1;
           BattleIndicator.field_j = param5;
-          dc.field_b = param2;
+          ChatMessage.field_b = param2;
           sa.field_c = param0;
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "uh.S(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
@@ -99,7 +99,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
-        kf var9 = null;
+        LoginMethodPreference var9 = null;
         LabeledWidgetContainer var12 = null;
         LabeledWidgetContainer var13 = null;
         try {
@@ -127,7 +127,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             if (!this.field_Q) {
               stackIn_18_1 = null;
               stackIn_18_2 = null;
-              stackIn_18_3 = gd.field_b;
+              stackIn_18_3 = AccountIdentifier.field_b;
             } else {
               stackIn_18_1 = null;
               stackIn_18_2 = null;
@@ -385,7 +385,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
                 }
               }
             } else {
-              oe.a(-110);
+              QuickChatPhraseRepository.showRegistrationForm(-110);
             }
           } else {
             this.submitLogin((byte) 112);

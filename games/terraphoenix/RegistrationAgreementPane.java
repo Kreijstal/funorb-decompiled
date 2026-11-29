@@ -261,7 +261,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
     public final void onWidgetActivated(InteractiveWidget param0, int param1, int param2, int param3, int param4) {
         try {
           if (this.field_G == param0) {
-            jh.c((byte) 114);
+            CampaignDataRequest.resumeAccountCreation((byte) 114);
             this.field_H.closeDialog((byte) -126);
           }
           int var6_int = 15 / ((param4 + 5) / 57);

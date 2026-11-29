@@ -37,7 +37,7 @@ final class NineSliceFrame {
         }
     }
 
-    final static dc decodeChatMessagePacket(boolean param0, int param1) {
+    final static ChatMessage decodeChatMessagePacket(boolean param0, int param1) {
         boolean stackIn_5_0 = false;
         int stackIn_11_0 = 0;
         int[] stackIn_24_0 = null;
@@ -63,11 +63,11 @@ final class NineSliceFrame {
         SoundCache.field_d = var8.readUnsignedByte(-16384);
         AccountRegistrationPanel.field_Q = var8.readLong((byte) 78);
         if (im.field_c != 2) {
-          ji.field_k = 0;
+          ServiceLookupRequest.field_k = 0;
           ProxyAuthenticationRequiredException.field_c = 0;
         } else {
           ProxyAuthenticationRequiredException.field_c = var8.readUnsignedShort(-25578);
-          ji.field_k = var8.readUnsignedMedium((byte) -114);
+          ServiceLookupRequest.field_k = var8.readUnsignedMedium((byte) -114);
         }
         stackIn_11_0 = (var8.readUnsignedByte(-16384) != 1) ? 0 : 1;
         var4 = stackIn_11_0;
@@ -89,11 +89,11 @@ final class NineSliceFrame {
         if (!param0) {
           ea.field_n = AdminCheatOverlay.readHuffmanCompressedText(80, var8, param1 ^ -48);
           AdminCheatOverlay.field_e = null;
-          return new dc(param0);
+          return new ChatMessage(param0);
         }
         var5 = var8.readUnsignedShort(-25578);
         try {
-          var9 = fl.field_c.a(true, var5);
+          var9 = fl.field_c.getQuickChatPhrase(true, var5);
           ea.field_n = var9.getPhrasePreviewText(false);
           if (!DiskCacheWorker.field_a.equals(kj.field_f)) {
             stackIn_24_0 = var9.field_r;
@@ -107,9 +107,9 @@ final class NineSliceFrame {
           WidgetStyleLayer.reportClientError((Throwable) ((Object) var6), "CC1", -77);
           AdminCheatOverlay.field_e = null;
           ea.field_n = null;
-          return new dc(param0);
+          return new ChatMessage(param0);
         }
-        return new dc(param0);
+        return new ChatMessage(param0);
     }
 
     NineSliceFrame(Sprite[] param0) {

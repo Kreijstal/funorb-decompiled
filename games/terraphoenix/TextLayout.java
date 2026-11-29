@@ -461,11 +461,11 @@ abstract class TextLayout {
               }
               if (!stackIn_11_0 ||
                 !(0 <= -(var16 * var15) + var14 * var17)) {
-                var12Lifetime1 = gd.field_e[var9];
+                var12Lifetime1 = AccountIdentifier.field_e[var9];
                 if (var12Lifetime1 != -2147483648) {
-                  var13Lifetime1 = gd.field_e[var10];
+                  var13Lifetime1 = AccountIdentifier.field_e[var10];
                   if (var13Lifetime1 != -2147483648) {
-                    var14 = gd.field_e[var11];
+                    var14 = AccountIdentifier.field_e[var11];
                     if (var14 != -2147483648) {
                       var15 = var14 + (var12Lifetime1 + var13Lifetime1) - var6;
                       stackIn_24_0 = GrowableIntArray.field_e.length - 1;

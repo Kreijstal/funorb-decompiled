@@ -9,26 +9,26 @@ final class qh implements WidgetActionListener {
     private int field_a;
     private BitmapFont field_e;
 
-    final static gd a(boolean param0) {
+    final static AccountIdentifier createActiveAccountIdentifier(boolean param0) {
         String var1 = pb.getActiveAccountName((byte) -47);
         if (!param0) {
-          qh.a(false);
+          qh.createActiveAccountIdentifier(false);
           if (var1 != null) {
             if (!(var1.indexOf('@') < 0)) {
               var1 = "";
             }
-            return new gd(pb.getActiveAccountName((byte) -47), ValidationStatusIcon.isAlternateAccountNameMode((byte) 105));
+            return new AccountIdentifier(pb.getActiveAccountName((byte) -47), ValidationStatusIcon.isAlternateAccountNameMode((byte) 105));
           }
-          return new gd(pb.getActiveAccountName((byte) -47), ValidationStatusIcon.isAlternateAccountNameMode((byte) 105));
+          return new AccountIdentifier(pb.getActiveAccountName((byte) -47), ValidationStatusIcon.isAlternateAccountNameMode((byte) 105));
         }
         if (var1 == null) {
-          return new gd(pb.getActiveAccountName((byte) -47), ValidationStatusIcon.isAlternateAccountNameMode((byte) 105));
+          return new AccountIdentifier(pb.getActiveAccountName((byte) -47), ValidationStatusIcon.isAlternateAccountNameMode((byte) 105));
         }
         if (var1.indexOf('@') >= 0) {
           var1 = "";
-          return new gd(pb.getActiveAccountName((byte) -47), ValidationStatusIcon.isAlternateAccountNameMode((byte) 105));
+          return new AccountIdentifier(pb.getActiveAccountName((byte) -47), ValidationStatusIcon.isAlternateAccountNameMode((byte) 105));
         }
-        return new gd(pb.getActiveAccountName((byte) -47), ValidationStatusIcon.isAlternateAccountNameMode((byte) 105));
+        return new AccountIdentifier(pb.getActiveAccountName((byte) -47), ValidationStatusIcon.isAlternateAccountNameMode((byte) 105));
     }
 
     public final void paintWidget(int param0, UiWidget param1, int param2, int param3, boolean param4) {
@@ -104,7 +104,7 @@ final class qh implements WidgetActionListener {
         field_b = null;
         field_c = null;
         if (param0 != -25) {
-          qh.a(true);
+          qh.createActiveAccountIdentifier(true);
         }
     }
 

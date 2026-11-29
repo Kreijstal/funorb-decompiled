@@ -35,7 +35,7 @@ final class bi {
             }
             var3 = param1.substring(0, var2_int);
             var4 = param1.substring(1 + var2_int);
-            var5 = jh.a((byte) 42, var3);
+            var5 = CampaignDataRequest.validateEmailLocalPart((byte) 42, var3);
             if (var5 == null) {
               return DiskArchiveRequest.a(var4, 46);
             }

@@ -8,7 +8,7 @@ abstract class RasterBuffer {
     static String[] field_a;
     int[] pixels;
     java.awt.Image field_d;
-    static kf field_g;
+    static LoginMethodPreference field_g;
 
     final static void readAchievementProgressReply(byte param0) {
         int var7 = 0;
@@ -221,9 +221,9 @@ abstract class RasterBuffer {
                 var21 = SoftwareRasterizer.field_k * var13 + var19;
                 for (var22 = var19; var20 > var22; var22++) {
                   var10 = (int)((double)var9 + Math.sqrt((double)(-((-param3 + var8) * (var8 - param3)) - (var7_int - param2) * (var7_int - param2) + param1 * param1)));
-                  if (var10 >= gd.field_a[var7_int][var8]) {
+                  if (var10 >= AccountIdentifier.field_a[var7_int][var8]) {
                     if (param6) {
-                      gd.field_a[var7_int][var8] = var10;
+                      AccountIdentifier.field_a[var7_int][var8] = var10;
                     }
                     incrementValue$4 = var21;
                     var21++;
@@ -275,9 +275,9 @@ abstract class RasterBuffer {
             var7_intLifetime1 = var25;
             for (var22Lifetime1 = var19Lifetime1; var20Lifetime1 > var22Lifetime1; var22Lifetime1++) {
               var10Lifetime1 = (int)(Math.sqrt((double)(-((-param2 + var25) * (var25 - param2)) - (-param3 + var8) * (-param3 + var8) + param1 * param1)) + (double)var9);
-              if (gd.field_a[var25][var8] <= var10Lifetime1) {
+              if (AccountIdentifier.field_a[var25][var8] <= var10Lifetime1) {
                 if (param6) {
-                  gd.field_a[var25][var8] = var10Lifetime1;
+                  AccountIdentifier.field_a[var25][var8] = var10Lifetime1;
                 }
                 incrementValue$2 = var21Lifetime1;
                 var21Lifetime1++;
@@ -324,6 +324,6 @@ abstract class RasterBuffer {
 
     static {
         field_e = "Close";
-        field_g = new kf("email");
+        field_g = new LoginMethodPreference("email");
     }
 }

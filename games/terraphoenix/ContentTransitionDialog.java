@@ -59,7 +59,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           if (param1 >= -21) {
             field_bb = (int[]) null;
           }
-          if (qb.field_h == this.field_fb) {
+          if (CampaignSaveQueue.field_h == this.field_fb) {
             this.resizeDialog(this.field_eb, this.field_Y.width + 12, 12 + this.field_cb + this.field_Y.height, (byte) -80);
             this.field_ab = 0;
             return;
@@ -88,7 +88,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         if (SecondaryNodeQueue.field_b == this.field_fb) {
           return;
         }
-        this.field_fb = dc.field_n;
+        this.field_fb = ChatMessage.field_n;
         if (param0 == 109) {
           this.field_ab = 0;
           this.installContent(this.field_Y, (byte) -68);
@@ -118,7 +118,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
 
     final void finishResize(int param0) {
         if (null != this.field_fb) {
-          if (this.field_fb != dc.field_n) {
+          if (this.field_fb != ChatMessage.field_n) {
             this.setCenteredSize(98, this.field_cb + 12 + this.field_Y.height, 12 + this.field_Y.width);
             this.installContent(this.field_Y, (byte) -68);
           }
@@ -161,7 +161,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             }
             return super.advanceDialogAnimation((byte) -121);
           }
-          this.field_fb = qb.field_h;
+          this.field_fb = CampaignSaveQueue.field_h;
           this.resizeDialog(this.field_eb, 12 + this.field_Y.width, 12 - (-this.field_cb - this.field_Y.height), (byte) -80);
           this.field_Z.field_J = 0;
           this.field_ab = 0;
@@ -171,7 +171,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           this.field_db = -55;
           return super.advanceDialogAnimation((byte) -121);
         }
-        if (dc.field_n == this.field_fb) {
+        if (ChatMessage.field_n == this.field_fb) {
           fieldTemp$1 = this.field_ab + 1;
           this.field_ab = this.field_ab + 1;
           if (fieldTemp$1 != this.field_db) {

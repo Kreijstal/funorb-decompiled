@@ -32,7 +32,7 @@ class DefaultTextWidgetRenderer implements WidgetActionListener, TextWidgetRende
           if (ModalDialogHost.field_M == BattleUnit.field_V) {
             return false;
           }
-          lf.field_c = BrowserCookieSupport.field_b[BattleUnit.field_V];
+          KeyboardState.field_c = BrowserCookieSupport.field_b[BattleUnit.field_V];
           SectorCacheStore.field_g = PasswordFieldStyle.field_E[BattleUnit.field_V];
           BattleUnit.field_V = param0 + BattleUnit.field_V & 127;
           stackIn_5_0 = true;

@@ -56,7 +56,7 @@ final class PasswordFieldStyle extends BeveledTextFieldStyle {
 
     final static void resendPendingLeaderboardRequests(int param0, int param1) {
         int var3 = 0;
-        ji var4 = null;
+        ServiceLookupRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = Terraphoenix.field_V;
@@ -64,10 +64,10 @@ final class PasswordFieldStyle extends BeveledTextFieldStyle {
           if (param0 != 48) {
             field_E = (char[]) null;
           }
-          var4 = (ji) (FrameTimer.field_d.beginBackward(9272));
+          var4 = (ServiceLookupRequest) (FrameTimer.field_d.beginBackward(9272));
           while (var4 != null) {
-            nc.a(var4, 75, param1);
-            var4 = (ji) (FrameTimer.field_d.nextBackward((byte) -119));
+            nc.writeServiceLookupRequest(var4, 75, param1);
+            var4 = (ServiceLookupRequest) (FrameTimer.field_d.nextBackward((byte) -119));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

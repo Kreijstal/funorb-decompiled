@@ -967,13 +967,13 @@ final class MapTile {
                     if (var9Lifetime1 == null) {
                       this.drawBrightnessLimitedSprite(param0 - 32, var8Lifetime1 - 16, aj.field_a[this.field_b], 17335, var11_intLifetime1);
                       if (this.field_q != -1) {
-                        this.drawBrightnessLimitedSprite(-32 + param0, var8Lifetime1 - 16, ji.field_j[this.field_q], param4 + 17210, 128);
+                        this.drawBrightnessLimitedSprite(-32 + param0, var8Lifetime1 - 16, ServiceLookupRequest.field_j[this.field_q], param4 + 17210, 128);
                       }
                     } else {
                       ((Sprite) (var9Lifetime1)).bindAsRenderTarget();
                       this.drawBrightnessLimitedSprite(32, 108, aj.field_a[this.field_b], 17335, var11_intLifetime1);
                       if (-1 != this.field_q) {
-                        this.drawBrightnessLimitedSprite(param0 - 32, var8Lifetime1 - 16, ji.field_j[this.field_q], param4 ^ 17354, 128);
+                        this.drawBrightnessLimitedSprite(param0 - 32, var8Lifetime1 - 16, ServiceLookupRequest.field_j[this.field_q], param4 ^ 17354, 128);
                       }
                       DequeCursor.field_f.setAsRasterTarget(0);
                     }
@@ -1136,13 +1136,13 @@ final class MapTile {
                   ((Sprite) (var9Lifetime1)).bindAsRenderTarget();
                   aj.field_a[this.field_b].drawTransparentWithIntensity(32, 108, var11_intLifetime1Lifetime1);
                   if (this.field_q != -1) {
-                    ji.field_j[this.field_q].draw(32, 108);
+                    ServiceLookupRequest.field_j[this.field_q].draw(32, 108);
                   }
                   DequeCursor.field_f.setAsRasterTarget(param4 ^ 125);
                 } else {
                   aj.field_a[this.field_b].drawTransparentWithIntensity(param0 - 32, -16 + var8Lifetime1, var11_intLifetime1Lifetime1);
                   if (this.field_q != -1) {
-                    ji.field_j[this.field_q].draw(-32 + param0, -16 + var8Lifetime1);
+                    ServiceLookupRequest.field_j[this.field_q].draw(-32 + param0, -16 + var8Lifetime1);
                   }
                 }
                 if (null != this.map.state) {
@@ -1414,16 +1414,16 @@ final class MapTile {
               var11Lifetime1 = AdminCheatOverlay.field_a[15];
             }
             if (this.field_m == 7) {
-              var11Lifetime1 = lf.field_e[3];
+              var11Lifetime1 = KeyboardState.field_e[3];
             }
             if (this.field_m == 8) {
-              var11Lifetime1 = lf.field_e[7];
+              var11Lifetime1 = KeyboardState.field_e[7];
             }
             if (this.field_m == 9) {
-              var11Lifetime1 = lf.field_e[11];
+              var11Lifetime1 = KeyboardState.field_e[11];
             }
             if (this.field_m == 10) {
-              var11Lifetime1 = lf.field_e[15];
+              var11Lifetime1 = KeyboardState.field_e[15];
             }
             if (11 == this.field_m) {
               var11Lifetime1 = ProxyAuthenticationRequiredException.field_h[3];

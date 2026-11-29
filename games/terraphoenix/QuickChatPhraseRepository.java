@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oe {
+final class QuickChatPhraseRepository {
     static int field_c;
     private Archive field_e;
     static String field_a;
@@ -10,7 +10,7 @@ final class oe {
     private Archive field_g;
     private WeightedObjectCache field_f;
 
-    final QuickChatPhrase a(boolean param0, int param1) {
+    final QuickChatPhrase getQuickChatPhrase(boolean param0, int param1) {
         byte[] var4 = null;
         QuickChatPhrase var3 = (QuickChatPhrase) (this.field_f.getCachedValue((long)param1, -24469));
         if (var3 != null) {
@@ -55,7 +55,7 @@ final class oe {
             var4++;
           }
           if (param1 > 97) {
-            return kf.field_e[var4];
+            return LoginMethodPreference.field_e[var4];
           }
           return (String) null;
         }
@@ -66,7 +66,7 @@ final class oe {
           var4++;
         }
         if (param1 > 97) {
-          return kf.field_e[var4];
+          return LoginMethodPreference.field_e[var4];
         }
         return (String) null;
     }
@@ -78,13 +78,13 @@ final class oe {
         field_d = null;
     }
 
-    final static void a(int param0) {
+    final static void showRegistrationForm(int param0) {
         int var1 = -1 / ((36 - param0) / 61);
         pe.field_b = new AccountRegistrationPanel();
         bj.field_f.replaceContent(pe.field_b, -100);
     }
 
-    private oe() throws Throwable {
+    private QuickChatPhraseRepository() throws Throwable {
         throw new Error();
     }
 
@@ -106,7 +106,7 @@ final class oe {
             var4++;
           }
           if (param1 > 97) {
-            return kf.field_e[var4];
+            return LoginMethodPreference.field_e[var4];
           }
           return (String) null;
         }
@@ -117,7 +117,7 @@ final class oe {
           var4++;
         }
         if (param1 > 97) {
-          return kf.field_e[var4];
+          return LoginMethodPreference.field_e[var4];
         }
         return (String) null;
     }

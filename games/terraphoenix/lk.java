@@ -26,10 +26,10 @@ final class lk {
     final static void b(int param0) {
         if (param0 != 9407) {
           field_c = (String) null;
-          AccountNameAvailabilityValidator.e((byte) 113);
+          AccountNameAvailabilityValidator.settleClientDialogs((byte) 113);
           return;
         }
-        AccountNameAvailabilityValidator.e((byte) 113);
+        AccountNameAvailabilityValidator.settleClientDialogs((byte) 113);
     }
 
     final static String getLoginPrefillIdentifier(int param0) {

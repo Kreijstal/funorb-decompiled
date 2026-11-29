@@ -104,7 +104,7 @@ abstract class FrameTimer {
           return;
         }
         try {
-          kf.field_f = 0;
+          LoginMethodPreference.field_f = 0;
           DebouncedFieldValidator.drawStartupLogoMeshes(-2766);
           var2 = var1.copy();
           for (var3 = 0; var3 < 15; var3++) {

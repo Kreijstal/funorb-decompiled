@@ -1386,7 +1386,7 @@ final class MidiPcmStream extends PcmStream {
             var9 = (int)var8.key;
             var12 = (MusicPatch) (this.field_z.findByKey((byte) 46, (long)var9));
             if (var12 == null) {
-              var13 = kf.loadMusicPatch(var9, (byte) 122, param0);
+              var13 = LoginMethodPreference.loadMusicPatch(var9, (byte) 122, param0);
               if (var13 == null) {
                 var6_int = 0;
               } else {

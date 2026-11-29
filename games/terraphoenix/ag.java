@@ -13,13 +13,13 @@ final class ag {
         field_b = null;
     }
 
-    final static void a(int param0) {
+    final static void openSavedAccountLogin(int param0) {
         if (param0 == 8468) {
           PacketBuffer.g((byte) -124);
           ArchiveSourceManager.field_b = true;
           MeshMaterial.field_d = true;
           AlphaWidgetContainer.field_I.closeAllDialogs(false);
-          ta.showAccountLoginDialog(jh.field_o, false, 10);
+          ta.showAccountLoginDialog(CampaignDataRequest.field_o, false, 10);
           return;
         }
         ag.clearStaticReferences((byte) -118);
@@ -27,7 +27,7 @@ final class ag {
         ArchiveSourceManager.field_b = true;
         MeshMaterial.field_d = true;
         AlphaWidgetContainer.field_I.closeAllDialogs(false);
-        ta.showAccountLoginDialog(jh.field_o, false, 10);
+        ta.showAccountLoginDialog(CampaignDataRequest.field_o, false, 10);
     }
 
     final static void drawHalfBlendedTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {

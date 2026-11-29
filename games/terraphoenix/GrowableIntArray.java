@@ -226,10 +226,10 @@ final class GrowableIntArray {
                 var6++;
                 var14 = param1.pixels[incrementValue$2];
                 if (var14 != 0 &&
-                  gd.field_a[var7][var8] <= param0) {
+                  AccountIdentifier.field_a[var7][var8] <= param0) {
                   incrementValue$3 = var7;
                   var7++;
-                  gd.field_a[incrementValue$3][var8] = param0;
+                  AccountIdentifier.field_a[incrementValue$3][var8] = param0;
                   incrementValue$4 = var5_int;
                   var5_int++;
                   SoftwareRasterizer.field_i[incrementValue$4] = 0;
@@ -241,10 +241,10 @@ final class GrowableIntArray {
                 var6++;
                 var14Lifetime2 = param1.pixels[incrementValue$5];
                 if (var14Lifetime2 != 0 &&
-                  gd.field_a[var7][var8] <= param0) {
+                  AccountIdentifier.field_a[var7][var8] <= param0) {
                   incrementValue$6 = var7;
                   var7++;
-                  gd.field_a[incrementValue$6][var8] = param0;
+                  AccountIdentifier.field_a[incrementValue$6][var8] = param0;
                   incrementValue$7 = var5_int;
                   var5_int++;
                   SoftwareRasterizer.field_i[incrementValue$7] = 0;
@@ -256,10 +256,10 @@ final class GrowableIntArray {
                 var6++;
                 var14Lifetime3 = param1.pixels[incrementValue$8];
                 if (var14Lifetime3 != 0 &&
-                  param0 >= gd.field_a[var7][var8]) {
+                  param0 >= AccountIdentifier.field_a[var7][var8]) {
                   incrementValue$9 = var7;
                   var7++;
-                  gd.field_a[incrementValue$9][var8] = param0;
+                  AccountIdentifier.field_a[incrementValue$9][var8] = param0;
                   incrementValue$10 = var5_int;
                   var5_int++;
                   SoftwareRasterizer.field_i[incrementValue$10] = 0;
@@ -271,10 +271,10 @@ final class GrowableIntArray {
                 var6++;
                 var14Lifetime4 = param1.pixels[incrementValue$11];
                 if (0 != var14Lifetime4 &&
-                  param0 >= gd.field_a[var7][var8]) {
+                  param0 >= AccountIdentifier.field_a[var7][var8]) {
                   incrementValue$12 = var7;
                   var7++;
-                  gd.field_a[incrementValue$12][var8] = param0;
+                  AccountIdentifier.field_a[incrementValue$12][var8] = param0;
                   incrementValue$13 = var5_int;
                   var5_int++;
                   SoftwareRasterizer.field_i[incrementValue$13] = 0;
@@ -447,32 +447,32 @@ final class GrowableIntArray {
           var4 = DiskArchiveRequest.a(param1, (byte) 98) ? 1 : 0;
           var5 = new StartupMesh();
           var5.field_m = (short)param1.readBits(false, 16);
-          var5.field_D = dc.readPackedShortArray(-25076, var5.field_D, 16, param1);
-          var5.field_B = dc.readPackedShortArray(param0 ^ -19153, var5.field_B, 16, param1);
-          var5.field_L = dc.readPackedShortArray(-25076, var5.field_L, 16, param1);
+          var5.field_D = ChatMessage.readPackedShortArray(-25076, var5.field_D, 16, param1);
+          var5.field_B = ChatMessage.readPackedShortArray(param0 ^ -19153, var5.field_B, 16, param1);
+          var5.field_L = ChatMessage.readPackedShortArray(-25076, var5.field_L, 16, param1);
           var5.field_l = (short)param1.readBits(false, 16);
-          var5.field_E = dc.readPackedShortArray(-25076, var5.field_E, 16, param1);
-          var5.field_n = dc.readPackedShortArray(-25076, var5.field_n, 16, param1);
-          var5.field_p = dc.readPackedShortArray(-25076, var5.field_p, 16, param1);
+          var5.field_E = ChatMessage.readPackedShortArray(-25076, var5.field_E, 16, param1);
+          var5.field_n = ChatMessage.readPackedShortArray(-25076, var5.field_n, 16, param1);
+          var5.field_p = ChatMessage.readPackedShortArray(-25076, var5.field_p, 16, param1);
           if (var3 != 0) {
             var5.field_o = (short)param1.readBits(false, 16);
-            var5.field_j = dc.readPackedShortArray(param0 ^ -19153, var5.field_j, 16, param1);
-            var5.field_P = dc.readPackedShortArray(-25076, var5.field_P, 16, param1);
-            var5.field_u = dc.readPackedShortArray(-25076, var5.field_u, 16, param1);
-            var5.field_C = dc.readPackedShortArray(param0 ^ -19153, var5.field_C, 16, param1);
-            var5.field_k = dc.readPackedShortArray(param0 ^ -19153, var5.field_k, 16, param1);
-            var5.field_g = dc.readPackedShortArray(-25076, var5.field_g, 16, param1);
+            var5.field_j = ChatMessage.readPackedShortArray(param0 ^ -19153, var5.field_j, 16, param1);
+            var5.field_P = ChatMessage.readPackedShortArray(-25076, var5.field_P, 16, param1);
+            var5.field_u = ChatMessage.readPackedShortArray(-25076, var5.field_u, 16, param1);
+            var5.field_C = ChatMessage.readPackedShortArray(param0 ^ -19153, var5.field_C, 16, param1);
+            var5.field_k = ChatMessage.readPackedShortArray(param0 ^ -19153, var5.field_k, 16, param1);
+            var5.field_g = ChatMessage.readPackedShortArray(-25076, var5.field_g, 16, param1);
           }
           if (var4 != 0) {
             param1.readBits(false, 16);
-            var5.field_F = dc.readPackedShortArray(-25076, var5.field_F, 16, param1);
-            var5.field_s = dc.readPackedShortArray(-25076, var5.field_s, 16, param1);
-            var5.field_A = dc.readPackedShortArray(-25076, var5.field_A, 16, param1);
-            var5.field_y = dc.readPackedShortArray(param0 - 36119, var5.field_y, 16, param1);
-            var5.field_J = dc.readPackedShortArray(-25076, var5.field_J, 16, param1);
+            var5.field_F = ChatMessage.readPackedShortArray(-25076, var5.field_F, 16, param1);
+            var5.field_s = ChatMessage.readPackedShortArray(-25076, var5.field_s, 16, param1);
+            var5.field_A = ChatMessage.readPackedShortArray(-25076, var5.field_A, 16, param1);
+            var5.field_y = ChatMessage.readPackedShortArray(param0 - 36119, var5.field_y, 16, param1);
+            var5.field_J = ChatMessage.readPackedShortArray(-25076, var5.field_J, 16, param1);
           }
           if (DiskArchiveRequest.a(param1, (byte) 98)) {
-            var5.field_x = dc.readPackedShortArray(param0 ^ -19153, var5.field_x, 16, param1);
+            var5.field_x = ChatMessage.readPackedShortArray(param0 ^ -19153, var5.field_x, 16, param1);
           }
           if (DiskArchiveRequest.a(param1, (byte) 98)) {
             var5.field_f = AccountConnectionState.readPackedByteArray(16, 125, param1, var5.field_f);

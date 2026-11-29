@@ -18,7 +18,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 >= 19) {
-            stackIn_4_0 = sa.a(false, 0, param0);
+            stackIn_4_0 = sa.isValidDisplayName(false, 0, param0);
             return stackIn_4_0;
           }
           return true;

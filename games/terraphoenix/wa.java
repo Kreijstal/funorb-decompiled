@@ -23,7 +23,7 @@ class wa extends DualLinkNode {
           if (param1 < 19) {
             wa.releaseDeclaredStaticReferences(-64);
           }
-          jh.field_p = param2;
+          CampaignDataRequest.field_p = param2;
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "wa.M(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

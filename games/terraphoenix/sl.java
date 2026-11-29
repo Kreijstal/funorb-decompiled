@@ -80,7 +80,7 @@ final class sl {
         if (param0 >= -12) {
           return false;
         }
-        return kf.field_f > 250 ? true : false;
+        return LoginMethodPreference.field_f > 250 ? true : false;
     }
 
     static {

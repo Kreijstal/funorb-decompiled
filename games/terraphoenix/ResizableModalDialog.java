@@ -145,7 +145,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           if (!param1) {
             return 0;
           }
-          ProgressMessageDialog.field_ob.updatePointerSelection(kk.a(10472, DisplayMode.field_j, MouseWheelInput.field_b), 127, kk.a(10472, mm.field_c, lm.field_c));
+          ProgressMessageDialog.field_ob.updatePointerSelection(kk.findMembershipButtonAt(10472, DisplayMode.field_j, MouseWheelInput.field_b), 127, kk.findMembershipButtonAt(10472, mm.field_c, lm.field_c));
           if (ProgressMessageDialog.field_ob.isClickOrConfirmRequested((byte) -121)) {
             if (0 == ProgressMessageDialog.field_ob.field_h) {
               stackIn_61_0 = 3;
@@ -173,7 +173,7 @@ abstract class ResizableModalDialog extends ModalDialog {
                 return stackIn_76_0;
               }
             }
-            if (lf.field_c != 13) {
+            if (KeyboardState.field_c != 13) {
               stackIn_68_0 = 1;
               continue;
             }
@@ -323,8 +323,8 @@ abstract class ResizableModalDialog extends ModalDialog {
           var8Lifetime1++;
         }
         AchievementNotification.field_o.draw(this.width + param0 - 90, 10 + param1);
-        gd.drawHorizontalThreeSlice(param1 + 35, BattleState.field_p, 5 + param0, 121, this.width - 10);
-        gd.drawHorizontalThreeSlice(-22 + (this.height + param1), qb.field_f, param0, 126, this.width);
+        AccountIdentifier.drawHorizontalThreeSlice(param1 + 35, BattleState.field_p, 5 + param0, 121, this.width - 10);
+        AccountIdentifier.drawHorizontalThreeSlice(-22 + (this.height + param1), CampaignSaveQueue.field_f, param0, 126, this.width);
         var4Lifetime2 = this.height - 79;
         var5Lifetime2 = 169;
         var6Lifetime2 = 127;
@@ -583,7 +583,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           if (!param1) {
             return 0;
           }
-          ProgressMessageDialog.field_ob.updatePointerSelection(kk.a(10472, DisplayMode.field_j, MouseWheelInput.field_b), 127, kk.a(10472, mm.field_c, lm.field_c));
+          ProgressMessageDialog.field_ob.updatePointerSelection(kk.findMembershipButtonAt(10472, DisplayMode.field_j, MouseWheelInput.field_b), 127, kk.findMembershipButtonAt(10472, mm.field_c, lm.field_c));
           if (ProgressMessageDialog.field_ob.isClickOrConfirmRequested((byte) -121)) {
             if (0 == ProgressMessageDialog.field_ob.field_h) {
               stackIn_61_0 = 3;
@@ -611,7 +611,7 @@ abstract class ResizableModalDialog extends ModalDialog {
                 return stackIn_76_0;
               }
             }
-            if (lf.field_c != 13) {
+            if (KeyboardState.field_c != 13) {
               stackIn_68_0 = 1;
               continue;
             }

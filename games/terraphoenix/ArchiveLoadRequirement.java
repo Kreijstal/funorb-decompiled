@@ -59,7 +59,7 @@ final class ArchiveLoadRequirement {
         var8 = Terraphoenix.field_V;
         try {
           var3_int = 0;
-          var4 = jh.field_m;
+          var4 = CampaignDataRequest.field_m;
           while (var3_int < rb.field_d.length) {
             var5 = f.field_a[var3_int];
             if (var5 < 0) {
@@ -68,11 +68,11 @@ final class ArchiveLoadRequirement {
               var6 = ArchiveLoadRequirement.measureSelectedFontTextWidthWithIntGuard(87, true, rb.field_d[var3_int]);
               var7 = -(var6 >> 1) + HighscoreQuery.field_r;
               var4 = var4 + FullscreenStatusDialog.field_ab;
-              if (WidgetContainer.containsPoint(var7 - BattleIndicator.field_j, var4, param2, (byte) 76, param1, var6 + (BattleIndicator.field_j << 1), (dc.field_b << 1) + lm.field_d)) {
+              if (WidgetContainer.containsPoint(var7 - BattleIndicator.field_j, var4, param2, (byte) 76, param1, var6 + (BattleIndicator.field_j << 1), (ChatMessage.field_b << 1) + lm.field_d)) {
                 stackIn_7_0 = var5;
                 return stackIn_7_0;
               }
-              var4 = var4 + (FullscreenStatusDialog.field_ab + ((dc.field_b << 1) + lm.field_d));
+              var4 = var4 + (FullscreenStatusDialog.field_ab + ((ChatMessage.field_b << 1) + lm.field_d));
             }
             var3_int++;
           }
@@ -107,7 +107,7 @@ final class ArchiveLoadRequirement {
           ik.loadStartupFinalFrameSlices(param0, (byte) 100);
           GuestPlayConfirmationForm.f((byte) -75);
           FrameTimer.a(true);
-          kf.field_f = 0 - IntrusiveNode.field_e;
+          LoginMethodPreference.field_f = 0 - IntrusiveNode.field_e;
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "bb.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

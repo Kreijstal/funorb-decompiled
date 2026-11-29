@@ -98,7 +98,7 @@ final class SquadEquipmentScreen {
           field_c = (Sprite) null;
         }
         if (SectorCacheStore.field_d == IsaacCipher.field_f) {
-          return oe.field_a;
+          return QuickChatPhraseRepository.field_a;
         }
         if (!FrameTimer.field_a.hasValidationResponse(-113)) {
           return FrameTimer.field_a.getSubmittedText(-123);

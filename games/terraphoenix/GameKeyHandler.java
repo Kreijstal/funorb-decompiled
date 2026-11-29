@@ -45,8 +45,8 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             InteractiveWidget.field_F = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
-              var2_int < lf.field_a.length) {
-              var2_int = lf.field_a[var2_int];
+              var2_int < KeyboardState.field_a.length) {
+              var2_int = KeyboardState.field_a[var2_int];
               if ((128 & var2_int) != 0) {
                 var2_int = -1;
               }
@@ -200,8 +200,8 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             InteractiveWidget.field_F = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
-              lf.field_a.length > var2_int) {
-              var2_int = -129 & lf.field_a[var2_int];
+              KeyboardState.field_a.length > var2_int) {
+              var2_int = -129 & KeyboardState.field_a[var2_int];
             } else {
               var2_int = -1;
             }

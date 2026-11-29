@@ -89,8 +89,8 @@ final class ScoreSubmission extends IntrusiveNode {
           return;
         }
         try {
-          dc.field_a = (var2_int & 1) << 16;
-          dc.field_a = dc.field_a + param1.readUnsignedShort(-25578);
+          ChatMessage.field_a = (var2_int & 1) << 16;
+          ChatMessage.field_a = ChatMessage.field_a + param1.readUnsignedShort(-25578);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "fb.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

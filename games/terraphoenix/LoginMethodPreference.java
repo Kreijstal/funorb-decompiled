@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kf {
+final class LoginMethodPreference {
     private String field_d;
     static String field_c;
     static String field_a;
@@ -10,7 +10,7 @@ final class kf {
     static int field_b;
     static int field_g;
 
-    final boolean a(byte param0, String param1) {
+    final boolean matchesLoginMethod(byte param0, String param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         boolean stackIn_1_0 = false;
@@ -63,7 +63,7 @@ final class kf {
               var9 = param1.getParameter("cookieprefix");
               var3 = var9 + "settings";
               var4 = (String) (JavaScriptBridge.callWithoutArguments((byte) -128, "getcookies", param1));
-              var5 = nc.a(14352, var4, ';');
+              var5 = nc.splitOnCharacter(14352, var4, ';');
               for (var6 = 0; var5.length > var6; var6++) {
                 var7 = var5[var6].indexOf('=');
                 if (var7 >= 0 &&
@@ -103,7 +103,7 @@ final class kf {
         }
     }
 
-    kf(String param0) {
+    LoginMethodPreference(String param0) {
         try {
           this.field_d = param0;
         } catch (RuntimeException runtimeException) {
@@ -111,7 +111,7 @@ final class kf {
         }
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean isAccountNameValidationPending(boolean param0) {
         if (!param0) {
           return !FrameTimer.field_a.hasValidationResponse(-121) ? true : false;
         }
@@ -122,7 +122,7 @@ final class kf {
     final void rememberLoginMethod(java.applet.Applet param0, byte param1) {
         try {
           if (param1 != 117) {
-            kf.clearStaticReferences((byte) -79);
+            LoginMethodPreference.clearStaticReferences((byte) -79);
           }
           BrowserCookieSupport.writeBrowserCookie(this.field_d, 31536000L, (byte) -126, param0, "jagex-last-login-method");
         } catch (RuntimeException runtimeException) {

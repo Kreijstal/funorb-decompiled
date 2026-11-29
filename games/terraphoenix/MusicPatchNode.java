@@ -71,7 +71,7 @@ final class MusicPatchNode extends IntrusiveNode {
         int var8Lifetime1;
         var10 = Terraphoenix.field_V;
         try {
-          var1_int = jh.field_m;
+          var1_int = CampaignDataRequest.field_m;
           var2 = 0;
           if (2 == pe.field_e) {
             var3_long = -DropTargetWidgetContainer.field_I + BrowserCookieSupport.correctedCurrentTimeMillis(1000);
@@ -144,16 +144,16 @@ final class MusicPatchNode extends IntrusiveNode {
               var9 = stackIn_45_0;
               var1_int = var1_int + FullscreenStatusDialog.field_ab;
               if (var9 != null) {
-                var9.drawFrame(var7Lifetime1 + (BattleIndicator.field_j << 1), var8Lifetime1 - BattleIndicator.field_j, lm.field_d + (dc.field_b << 1), 0, var1_int);
+                var9.drawFrame(var7Lifetime1 + (BattleIndicator.field_j << 1), var8Lifetime1 - BattleIndicator.field_j, lm.field_d + (ChatMessage.field_b << 1), 0, var1_int);
               }
-              var1_int = var1_int + dc.field_b;
+              var1_int = var1_int + ChatMessage.field_b;
             }
             if (0 > var4) {
               SoundCache.field_h.drawString(var6, var8Lifetime1, DebouncedFieldValidator.field_a + var1_int, var5, -1);
               var1_int = var1_int + DelegatingCanvas.field_b;
             } else {
               WeightedObjectCache.field_a.drawString(var6, var8Lifetime1, var1_int + TooltipTheme.field_a, var5, -1);
-              var1_int = var1_int + (FullscreenStatusDialog.field_ab + dc.field_b + lm.field_d);
+              var1_int = var1_int + (FullscreenStatusDialog.field_ab + ChatMessage.field_b + lm.field_d);
             }
           }
           return;

@@ -6,7 +6,7 @@ final class nc {
     static int[] field_a;
     static String field_b;
 
-    final static String[] a(int param0, String param1, char param2) {
+    final static String[] splitOnCharacter(int param0, String param1, char param2) {
         int var7 = 0;
         int incrementValue$1 = 0;
         int var3_int = 0;
@@ -59,7 +59,7 @@ final class nc {
         }
     }
 
-    final static void b(int param0) {
+    final static void resetOfflineLoginStage(int param0) {
         if (!ResizableModalDialog.field_R) {
           throw new IllegalStateException();
         }
@@ -69,13 +69,13 @@ final class nc {
           ContactListEntry.field_Jb = 0;
           return;
         }
-        ji var2 = (ji) null;
-        nc.a((ji) null, -19, -66);
+        ServiceLookupRequest var2 = (ServiceLookupRequest) null;
+        nc.writeServiceLookupRequest((ServiceLookupRequest) null, -19, -66);
         LoginCredentials.a(false, (byte) -126);
         ContactListEntry.field_Jb = 0;
     }
 
-    final static void a(ji param0, int param1, int param2) {
+    final static void writeServiceLookupRequest(ServiceLookupRequest param0, int param1, int param2) {
         BitPacketBuffer var3 = null;
         RuntimeException var3_ref = null;
         RuntimeException stackIn_5_0 = null;

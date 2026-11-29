@@ -18,22 +18,22 @@ final class ab {
     static String field_m;
     static Archive field_a;
 
-    final static int b(int param0) {
+    final static int getAccountRequestParameter(int param0) {
         if (param0 != -27737) {
           return -43;
         }
         return ReflectionCheckRequest.field_q;
     }
 
-    final static String c(int param0) {
+    final static String readGamePacketString(int param0) {
         if (param0 != -14700) {
-          ab.c(23);
+          ab.readGamePacketString(23);
           return LevelEditor.field_j.readString(-1);
         }
         return LevelEditor.field_j.readString(-1);
     }
 
-    final static void a(byte param0) {
+    final static void clearMouseListenerReference(byte param0) {
         int var1 = 0;
         Object var2 = null;
         Throwable var3 = null;

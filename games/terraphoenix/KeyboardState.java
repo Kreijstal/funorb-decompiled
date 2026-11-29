@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class lf {
+final class KeyboardState {
     static IndexedSprite[] field_e;
     static QuickChatParameterType field_f;
     static String field_b;
@@ -72,7 +72,7 @@ final class lf {
               GzipDecompressor.field_c.shutdown(-109);
             }
             if (!param0) {
-              lf.closeArchiveAndCacheServices(true);
+              KeyboardState.closeArchiveAndCacheServices(true);
             }
             if (null != TutorialController.field_x) {
               try {
@@ -146,7 +146,7 @@ final class lf {
         field_b = null;
         if (!param0) {
           IndexedSprite var2 = (IndexedSprite) null;
-          lf.copyIndexedSpriteWithPalette((int[]) null, (IndexedSprite) null, 106);
+          KeyboardState.copyIndexedSpriteWithPalette((int[]) null, (IndexedSprite) null, 106);
         }
         field_e = null;
         field_d = null;

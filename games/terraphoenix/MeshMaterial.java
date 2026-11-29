@@ -23,8 +23,8 @@ final class MeshMaterial {
         int[] var5 = null;
         int var6 = 0;
         int var7 = Terraphoenix.field_V;
-        Sprite[] var1 = new Sprite[kf.field_b];
-        for (var2 = 0; kf.field_b > var2; var2++) {
+        Sprite[] var1 = new Sprite[LoginMethodPreference.field_b];
+        for (var2 = 0; LoginMethodPreference.field_b > var2; var2++) {
           var3 = MidiNoteMask.field_m[var2] * ArchiveRequest.field_p[var2];
           var4 = qc.field_b[var2];
           var5 = new int[var3];

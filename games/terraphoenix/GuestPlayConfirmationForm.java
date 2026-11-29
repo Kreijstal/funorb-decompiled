@@ -75,7 +75,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           var6_int = 36 / ((param4 + 5) / 57);
           if (this.field_G != param0) {
             if (this.field_F == param0) {
-              oe.a(-47);
+              QuickChatPhraseRepository.showRegistrationForm(-47);
             } else {
               if (this.field_J == param0) {
                 NineSliceFrame.a(-126);

@@ -358,7 +358,7 @@ final class StartupMesh {
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
             if (var7 != null) {
-              stackOut_48_0 = ji.a((byte) -19, var6, var7);
+              stackOut_48_0 = ServiceLookupRequest.sortsAfterContact((byte) -19, var6, var7);
               stackIn_56_0 = stackOut_48_0 ? 1 : 0;
               stackIn_49_0 = stackOut_48_0;
               decompiledFrameRemainder0 = (var8 == 0);

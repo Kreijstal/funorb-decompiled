@@ -31,7 +31,7 @@ final class PcmResampler {
             return stackIn_3_0;
           }
           while (DefaultTextWidgetRenderer.d(1)) {
-            AlphaWidgetContainer.field_I.processKeyInput(lf.field_c, SectorCacheStore.field_g, (byte) -121);
+            AlphaWidgetContainer.field_I.processKeyInput(KeyboardState.field_c, SectorCacheStore.field_g, (byte) -121);
           }
           if (SquadMemberProfile.field_c != -1) {
             var1_int = SquadMemberProfile.field_c;

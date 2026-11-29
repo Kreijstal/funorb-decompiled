@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gd {
+final class AccountIdentifier {
     static int[][] field_a;
     private boolean field_f;
     static String field_b;
@@ -10,16 +10,16 @@ final class gd {
     static String field_d;
     static int field_c;
 
-    final String a(int param0) {
+    final String getIdentifierText(int param0) {
         int var2 = 43 / ((param0 - 63) / 45);
         return this.field_g;
     }
 
-    gd(String param0) {
+    AccountIdentifier(String param0) {
         this(param0, false);
     }
 
-    final boolean c(int param0) {
+    final boolean useAlternateIdentifierMode(int param0) {
         if (param0 != 1) {
           this.field_g = (String) null;
           return this.field_f;
@@ -37,7 +37,7 @@ final class gd {
         field_a = (int[][]) null;
     }
 
-    gd(String param0, boolean param1) {
+    AccountIdentifier(String param0, boolean param1) {
         RuntimeException var3 = null;
         boolean stackIn_4_1 = false;
         RuntimeException stackIn_12_0 = null;

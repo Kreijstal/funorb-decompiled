@@ -18,14 +18,14 @@ final class me extends IntrusiveNode {
           MeshMaterial.field_e = -1;
           if (param1 < 110) {
             String var3 = (String) null;
-            me.a(54, (String) null);
+            me.matchesLocalDisplayName(54, (String) null);
           }
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "me.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final static boolean a(int param0, String param1) {
+    final static boolean matchesLocalDisplayName(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         CharSequence var3 = null;

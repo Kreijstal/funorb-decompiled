@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dc {
+final class ChatMessage {
     private String field_d;
     int field_l;
     int field_f;
@@ -114,12 +114,12 @@ final class dc {
         return 1;
     }
 
-    dc(boolean param0) {
+    ChatMessage(boolean param0) {
         this.field_f = ProxyAuthenticationRequiredException.field_c;
         this.field_h = ea.field_n;
         this.field_k = AccountRegistrationPanel.field_Q;
         this.field_d = DiskCacheWorker.field_a;
-        this.field_j = ji.field_k;
+        this.field_j = ServiceLookupRequest.field_k;
         if (!param0) {
           this.field_i = null;
         } else {

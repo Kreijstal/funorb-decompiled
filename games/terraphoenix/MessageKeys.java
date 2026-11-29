@@ -1169,7 +1169,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("cancel", false);
                 if (null != var2) {
-                  lf.field_d = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  KeyboardState.field_d = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("pleaselogintoplay", false);
                 if (var2 != null) {
@@ -1275,7 +1275,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("connectionlost_reconnecting", false);
                 if (var2 != null) {
-                  jh.field_o = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  CampaignDataRequest.field_o = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("connectionlost_withreason", false);
                 if (var2 != null) {
@@ -1295,7 +1295,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("back", false);
                 if (var2 != null) {
-                  gd.field_b = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 3, var2);
+                  AccountIdentifier.field_b = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 3, var2);
                 }
                 var2 = IntHashTable.a("exitfullscreenmode", false);
                 if (var2 != null) {
@@ -1758,7 +1758,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("create_alert_namechars", false);
                 if (var2 != null) {
-                  gd.field_d = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  AccountIdentifier.field_d = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("create_alert_nameleadingspace", false);
                 if (var2 != null) {
@@ -2062,7 +2062,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("music_colon", false);
                 if (var2 != null) {
-                  qb.field_d = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  CampaignSaveQueue.field_d = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("fullscreen", false);
                 if (null != var2) {
@@ -3012,31 +3012,31 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("mustlogin2,1", false);
                 if (var2 != null) {
-                  kf.field_e[1] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 3, var2);
+                  LoginMethodPreference.field_e[1] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 3, var2);
                 }
                 var2 = IntHashTable.a("mustlogin2,2", false);
                 if (null != var2) {
-                  kf.field_e[2] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  LoginMethodPreference.field_e[2] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("mustlogin2,3", false);
                 if (null != var2) {
-                  kf.field_e[3] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor(param0, 3), var2);
+                  LoginMethodPreference.field_e[3] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor(param0, 3), var2);
                 }
                 var2 = IntHashTable.a("mustlogin2,4", false);
                 if (var2 != null) {
-                  kf.field_e[4] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  LoginMethodPreference.field_e[4] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("mustlogin2,5", false);
                 if (null != var2) {
-                  kf.field_e[5] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  LoginMethodPreference.field_e[5] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("mustlogin2,6", false);
                 if (null != var2) {
-                  kf.field_e[6] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  LoginMethodPreference.field_e[6] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("mustlogin2,7", false);
                 if (var2 != null) {
-                  kf.field_e[7] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  LoginMethodPreference.field_e[7] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("mustlogin3,1", false);
                 if (var2 != null) {
@@ -3132,55 +3132,55 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("subscription_cost_monthly,0", false);
                 if (null != var2) {
-                  oe.field_b[0] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 3, var2);
+                  QuickChatPhraseRepository.field_b[0] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 3, var2);
                 }
                 var2 = IntHashTable.a("subscription_cost_monthly,1", false);
                 if (null != var2) {
-                  oe.field_b[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  QuickChatPhraseRepository.field_b[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("subscription_cost_monthly,2", false);
                 if (var2 != null) {
-                  oe.field_b[2] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  QuickChatPhraseRepository.field_b[2] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("subscription_cost_monthly,3", false);
                 if (null != var2) {
-                  oe.field_b[3] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  QuickChatPhraseRepository.field_b[3] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("subscription_cost_monthly,4", false);
                 if (var2 != null) {
-                  oe.field_b[4] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  QuickChatPhraseRepository.field_b[4] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("subscription_cost_monthly,5", false);
                 if (var2 != null) {
-                  oe.field_b[5] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  QuickChatPhraseRepository.field_b[5] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("subscription_cost_monthly,6", false);
                 if (var2 != null) {
-                  oe.field_b[6] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor(param0, 3), var2);
+                  QuickChatPhraseRepository.field_b[6] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor(param0, 3), var2);
                 }
                 var2 = IntHashTable.a("subscription_cost_monthly,7", false);
                 if (null != var2) {
-                  oe.field_b[7] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  QuickChatPhraseRepository.field_b[7] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("subscription_cost_monthly,8", false);
                 if (null != var2) {
-                  oe.field_b[8] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 3, var2);
+                  QuickChatPhraseRepository.field_b[8] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 3, var2);
                 }
                 var2 = IntHashTable.a("subscription_cost_monthly,9", false);
                 if (var2 != null) {
-                  oe.field_b[9] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor(param0, 3), var2);
+                  QuickChatPhraseRepository.field_b[9] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor(param0, 3), var2);
                 }
                 var2 = IntHashTable.a("subscription_cost_monthly,10", false);
                 if (null != var2) {
-                  oe.field_b[10] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  QuickChatPhraseRepository.field_b[10] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("subscription_cost_monthly,11", false);
                 if (null != var2) {
-                  oe.field_b[11] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  QuickChatPhraseRepository.field_b[11] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("subscription_cost_monthly,12", false);
                 if (var2 != null) {
-                  oe.field_b[12] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  QuickChatPhraseRepository.field_b[12] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("sentence_separator", false);
                 if (null != var2) {

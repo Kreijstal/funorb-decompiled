@@ -90,7 +90,7 @@ final class GameLoginFlow {
                 var10 = (String) null;
                 NameSuggestionsPanel.field_K = NetworkArchiveRequest.createLoginCredentials(SpriteState.field_y, false, -95, param2, (String) null);
               } else {
-                NameSuggestionsPanel.field_K = ji.a(-1, param3, false, param2);
+                NameSuggestionsPanel.field_K = ServiceLookupRequest.createLoginCredentialsFromText(-1, param3, false, param2);
               }
               TextFieldValidator.field_l.position = 0;
               TextFieldValidator.field_l.writeByte(14, 28);
@@ -169,9 +169,9 @@ final class GameLoginFlow {
                 LevelEditor.field_j.readUnsignedByte(-16384);
                 LevelEditor.field_j.readUnsignedByte(-16384);
                 LevelEditor.field_j.readInt((byte) -107);
-                kf.field_g = LevelEditor.field_j.readUnsignedShort(param1 ^ -4416);
-                BattleUnit.field_O = new byte[kf.field_g];
-                for (var8 = 0; kf.field_g > var8; var8++) {
+                LoginMethodPreference.field_g = LevelEditor.field_j.readUnsignedShort(param1 ^ -4416);
+                BattleUnit.field_O = new byte[LoginMethodPreference.field_g];
+                for (var8 = 0; LoginMethodPreference.field_g > var8; var8++) {
                   BattleUnit.field_O[var8] = LevelEditor.field_j.readByte(2);
                 }
               }

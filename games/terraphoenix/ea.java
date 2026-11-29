@@ -77,7 +77,7 @@ final class ea implements WidgetActionListener {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean canUseAdaptiveSize(int param0) {
         if (param0 != -20512) {
           return false;
         }
@@ -90,15 +90,15 @@ final class ea implements WidgetActionListener {
         return true;
     }
 
-    final static void a(java.math.BigInteger param0, PacketBuffer param1, int param2, java.math.BigInteger param3, PacketBuffer param4) {
+    final static void writeEncryptedCredentialPayload(java.math.BigInteger param0, PacketBuffer param1, int param2, java.math.BigInteger param3, PacketBuffer param4) {
         try {
-          AccountNameAvailabilityValidator.a(param2, param4, (byte) -75, param3, param0, param1.position, param1.payload);
+          AccountNameAvailabilityValidator.writeEncryptedCredentialBlock(param2, param4, (byte) -75, param3, param0, param1.position, param1.payload);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ea.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static void a(byte param0) {
+    final static void resetFrameTimingHistory(byte param0) {
         int var1_int = 0;
         int var2 = Terraphoenix.field_V;
         int var1_intLifetime1;

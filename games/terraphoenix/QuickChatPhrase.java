@@ -207,7 +207,7 @@ final class QuickChatPhrase extends DualLinkNode {
               }
             }
           } else {
-            this.field_t = nc.a(14352, param0.readString(-1), '<');
+            this.field_t = nc.splitOnCharacter(14352, param0.readString(-1), '<');
           }
           if (param1 <= 111) {
             QuickChatPhrase.hasGameFeatureFlag(13, 47);

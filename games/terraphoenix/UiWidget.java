@@ -658,11 +658,11 @@ class UiWidget extends IntrusiveNode {
 
     final static void c(byte param0) {
         if (ContactListEntry.field_Jb == 10) {
-          ag.a(8468);
+          ag.openSavedAccountLogin(8468);
           ContactListEntry.field_Jb = 11;
         } else {
           if (!TextNameCredentials.a((byte) -108)) {
-            ag.a(8468);
+            ag.openSavedAccountLogin(8468);
             ContactListEntry.field_Jb = 11;
           }
         }

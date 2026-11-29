@@ -30,12 +30,12 @@ final class vf {
           if (param4) {
             return true;
           }
-          if (va.b(41108)) {
+          if (va.isAppletStartupMarkerSet(41108)) {
             var8.showAccountCreationConnectionFailure(127);
             return true;
           }
           MidiPcmStream.field_Q = null;
-          oe.field_a = param1;
+          QuickChatPhraseRepository.field_a = param1;
           DelayedGamePacket.field_m = param5;
           GuestPlayConfirmationForm.field_H = param6;
           PcmPlayerPump.field_c = param2;

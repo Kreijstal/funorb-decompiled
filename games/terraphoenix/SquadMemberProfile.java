@@ -60,7 +60,7 @@ final class SquadMemberProfile {
             }
             if (1 == StripedProgressWidget.field_N) {
               if (bj.field_c.status == 2) {
-                stackIn_14_0 = o.a(-1, (byte) -112);
+                stackIn_14_0 = o.recordArchiveConnectionFailure(-1, (byte) -112);
                 return stackIn_14_0;
               }
               if (bj.field_c.status == 1) {
@@ -81,13 +81,13 @@ final class SquadMemberProfile {
               if (BattleProjectile.field_l.available(0) > 0) {
                 var1_int = BattleProjectile.field_l.readByteOrEof(0);
                 if (var1_int != 0) {
-                  stackIn_30_0 = o.a(var1_int, (byte) -112);
+                  stackIn_30_0 = o.recordArchiveConnectionFailure(var1_int, (byte) -112);
                   return stackIn_30_0;
                 }
                 StripedProgressWidget.field_N = StripedProgressWidget.field_N + 1;
               } else {
                 if (GzipDecompressor.field_b < BrowserCookieSupport.correctedCurrentTimeMillis(1000)) {
-                  stackIn_26_0 = o.a(-2, (byte) -127);
+                  stackIn_26_0 = o.recordArchiveConnectionFailure(-2, (byte) -127);
                   return stackIn_26_0;
                 }
               }
@@ -108,7 +108,7 @@ final class SquadMemberProfile {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return o.a(-3, (byte) -119);
+            return o.recordArchiveConnectionFailure(-3, (byte) -119);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -246,7 +246,7 @@ final class SquadMemberProfile {
     final static void drawSharedPanelFrame(int param0) {
         int var1 = LevelEditor.getSharedPanelWidth(-1);
         int var2 = mc.getSharedPanelHeight(55);
-        FullscreenFocusCanvas.field_a.drawFrame(var1 + (LoginCredentials.field_e << 1), vi.field_o - LoginCredentials.field_e, var2 + (InteractiveWidget.field_D << 1), 0, -InteractiveWidget.field_D + jh.field_m);
+        FullscreenFocusCanvas.field_a.drawFrame(var1 + (LoginCredentials.field_e << 1), vi.field_o - LoginCredentials.field_e, var2 + (InteractiveWidget.field_D << 1), 0, -InteractiveWidget.field_D + CampaignDataRequest.field_m);
         if (param0 != -6513) {
           field_p = (String) null;
         }
@@ -339,11 +339,11 @@ final class SquadMemberProfile {
 
     final static void queueAndSendCampaignSave(byte param0, int param1, CampaignSaveRequest param2) {
         try {
-          qb.field_a.addFirst(param2, -16611);
+          CampaignSaveQueue.field_a.addFirst(param2, -16611);
           if (param0 != 7) {
             SquadMemberProfile.drawSharedPanelFrame(113);
           }
-          AccountNameAvailabilityValidator.a(param1, param2, -74);
+          AccountNameAvailabilityValidator.writeCampaignSaveRequest(param1, param2, -74);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "ga.H(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -405,7 +405,7 @@ final class SquadMemberProfile {
         }
         scanLoop1: while (param1 < AccountRequestState.field_f.stringWidth(var3Lifetime2)) {
           if (var4 > 1) {
-            var3Lifetime2 = mm.a(this.field_n.charAt(0), 0);
+            var3Lifetime2 = mm.characterToString(this.field_n.charAt(0), 0);
             var5 = 1;
             while (var5 < var4) {
               stackIn_17_0 = this.field_n.length();
@@ -459,7 +459,7 @@ final class SquadMemberProfile {
           break;
         }
         if (param1 < AccountRequestState.field_f.stringWidth(var3Lifetime2)) {
-          var8 = mm.a(this.field_z.charAt(0), 0);
+          var8 = mm.characterToString(this.field_z.charAt(0), 0);
           var3Lifetime2 = var8;
           var3Lifetime2 = var8;
           var3Lifetime2 = var8;

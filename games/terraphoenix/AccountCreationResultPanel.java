@@ -120,7 +120,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(11, StatefulWidgetStyle.field_u, (byte) -65);
                 var5.addActionButton(17, ed.field_c, (byte) 54);
               } else {
-                var5.addActionButton(-1, gd.field_b, (byte) -120);
+                var5.addActionButton(-1, AccountIdentifier.field_b, (byte) -120);
               }
             } else {
               var5.addListenerButton((byte) 23, (WidgetEventListener) (this), rj.field_e);
@@ -155,7 +155,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return;
         }
         try {
-          jh.c((byte) 30);
+          CampaignDataRequest.resumeAccountCreation((byte) 30);
           this.closeDialog((byte) -126);
           int var6_int = 75 / ((-5 - param4) / 57);
         } catch (RuntimeException runtimeException) {

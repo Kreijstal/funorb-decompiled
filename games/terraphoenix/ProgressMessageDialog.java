@@ -58,7 +58,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               if (this.field_qb) {
                 stackIn_16_2 = rb.field_c;
               } else {
-                stackIn_16_2 = gd.field_b;
+                stackIn_16_2 = AccountIdentifier.field_b;
               }
               ((DialogMessagePane) (Object) stackIn_15_0).addActionButton(stackIn_15_1, stackIn_16_2, (byte) 70);
             }

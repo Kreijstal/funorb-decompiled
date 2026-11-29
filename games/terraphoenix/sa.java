@@ -9,7 +9,7 @@ final class sa {
     static String field_a;
     static String field_f;
 
-    final static boolean a(boolean param0, int param1, CharSequence param2) {
+    final static boolean isValidDisplayName(boolean param0, int param1, CharSequence param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -27,7 +27,7 @@ final class sa {
             if (param2.length() <= var3_int) {
               return true;
             }
-            if (qb.isAllowedAccountNameCharacter(param2.charAt(var3_int), (byte) 61)) {
+            if (CampaignSaveQueue.isAllowedAccountNameCharacter(param2.charAt(var3_int), (byte) 61)) {
               var3_int++;
               continue;
             }
@@ -48,7 +48,7 @@ final class sa {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingRankingRequests(int param0, int param1) {
         RuntimeException var2 = null;
         int var3 = 0;
         ClientScreenState var4 = null;

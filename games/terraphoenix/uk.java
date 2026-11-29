@@ -6,12 +6,12 @@ final class uk {
     static String[] field_a;
     static boolean field_c;
 
-    final static void a(boolean param0) {
+    final static void handleCampaignSaveResponse(boolean param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        jh var3_ref_jh = null;
+        CampaignDataRequest var3_ref_jh = null;
         CampaignSaveRequest var4 = null;
         int var4_int = 0;
         Object var5 = null;
@@ -28,10 +28,10 @@ final class uk {
           if (0 != var2) {
             if (var2 == 1) {
               var3 = var8.readInt((byte) -107);
-              var4 = (CampaignSaveRequest) (qb.field_a.beginBackward(9272));
+              var4 = (CampaignSaveRequest) (CampaignSaveQueue.field_a.beginBackward(9272));
               while (var4 != null) {
                 if (var3 != var4.field_k) {
-                  var4 = (CampaignSaveRequest) (qb.field_a.nextBackward((byte) -119));
+                  var4 = (CampaignSaveRequest) (CampaignSaveQueue.field_a.nextBackward((byte) -119));
                   continue;
                 }
                 break;
@@ -50,7 +50,7 @@ final class uk {
               WidgetContainer.closeAccountConnection(-17464);
             }
           } else {
-            var3_ref_jh = (jh) (qc.field_a.beginBackward(9272));
+            var3_ref_jh = (CampaignDataRequest) (qc.field_a.beginBackward(9272));
             if (var3_ref_jh == null) {
               WidgetContainer.closeAccountConnection(-17464);
               return;

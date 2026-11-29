@@ -129,7 +129,7 @@ final class AccountServiceResult {
             if (ai.field_i.isClickOrConfirmRequested((byte) -127)) {
               var1_int = 1;
             }
-            if (lf.field_c != 13) {
+            if (KeyboardState.field_c != 13) {
               continue;
             }
             var2 = 1;

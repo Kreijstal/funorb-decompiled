@@ -13,7 +13,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
 
     final static void i(byte param0) {
         String var2 = (String) null;
-        SecondaryNodeQueue.showLoginForm((byte) -93, (String) null, oe.field_a);
+        SecondaryNodeQueue.showLoginForm((byte) -93, (String) null, QuickChatPhraseRepository.field_a);
         if (param0 > -54) {
           AlphaWidgetContainer.i((byte) 51);
         }

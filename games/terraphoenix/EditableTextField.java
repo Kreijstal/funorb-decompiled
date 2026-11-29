@@ -13,7 +13,7 @@ class EditableTextField extends InteractiveWidget {
     private boolean field_O;
     private int field_K;
     private int field_U;
-    static jh field_M;
+    static CampaignDataRequest field_M;
     static int field_S;
 
     private final void moveCaret(byte param0, int param1) {
@@ -37,7 +37,7 @@ class EditableTextField extends InteractiveWidget {
           this.deleteSelection((byte) 71);
           return;
         }
-        field_M = (jh) null;
+        field_M = (CampaignDataRequest) null;
         this.copySelection(-1);
         this.deleteSelection((byte) 71);
     }
@@ -114,7 +114,7 @@ class EditableTextField extends InteractiveWidget {
 
     private final void submitText(int param0) {
         if (param0 > -69) {
-          field_M = (jh) null;
+          field_M = (CampaignDataRequest) null;
           if (this.field_r instanceof TextFieldListener) {
             ((TextFieldListener) (this.field_r)).onTextSubmitted(this, false);
             return;

@@ -297,9 +297,9 @@ final class AgeValidator extends TextFieldValidator {
           if (null != DisplayNameSelectionPanel.field_G) {
             MissionResult.detachCanvasInputListeners(DisplayNameSelectionPanel.field_G, (byte) 6);
           }
-          ab.a((byte) -128);
+          ab.clearMouseListenerReference((byte) -128);
           ArchiveRequest.d((byte) 93);
-          lf.closeArchiveAndCacheServices(param0);
+          KeyboardState.closeArchiveAndCacheServices(param0);
           if (EquipmentCatalog.b(255)) {
             TextFieldValidator.field_l.writeCipheredByte(-17410, 1);
             IntHashTable.a(0, 0);
@@ -313,9 +313,9 @@ final class AgeValidator extends TextFieldValidator {
         if (null != DisplayNameSelectionPanel.field_G) {
           MissionResult.detachCanvasInputListeners(DisplayNameSelectionPanel.field_G, (byte) 6);
         }
-        ab.a((byte) -128);
+        ab.clearMouseListenerReference((byte) -128);
         ArchiveRequest.d((byte) 93);
-        lf.closeArchiveAndCacheServices(param0);
+        KeyboardState.closeArchiveAndCacheServices(param0);
         if (!EquipmentCatalog.b(255)) {
           WidgetContainer.closeAccountConnection(-17464);
           return;

@@ -68,7 +68,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           var3Lifetime1 = ik.field_c[9] >> 8;
           var4 = ik.field_c[10] >> 8;
           var5Lifetime1 = ik.field_c[11] >> 8;
-          var6Lifetime1 = kf.field_f << 4;
+          var6Lifetime1 = LoginMethodPreference.field_f << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = bk.sampleFixedPointSine((byte) 92, var6Lifetime1) >> 8;
           var9Lifetime1 = im.sampleFixedPointSine(var6Lifetime1, true) >> 8;

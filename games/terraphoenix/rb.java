@@ -17,7 +17,7 @@ final class rb {
         }
     }
 
-    final static boolean a(int param0, boolean param1, byte param2, int param3) {
+    final static boolean rankingRowPrecedes(int param0, boolean param1, byte param2, int param3) {
         int var4;
         int var5;
         int var6;

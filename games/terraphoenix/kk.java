@@ -6,7 +6,7 @@ final class kk {
     static String field_a;
     static String[] field_b;
 
-    final static int a(int param0, int param1, int param2) {
+    final static int findMembershipButtonAt(int param0, int param1, int param2) {
         if (param0 != 10472) {
           return 47;
         }
@@ -62,7 +62,7 @@ final class kk {
         return 1;
     }
 
-    final static void a(int param0, int param1) {
+    final static void configureMenuAnimationProgress(int param0, int param1) {
         ByteStorage.field_e = (param0 << 16) / 150;
         ByteStorage.field_c = param1 * param0 / 150;
         ByteStorage.field_f = param0 * 400 / 150;
@@ -71,7 +71,7 @@ final class kk {
     public static void a(byte param0) {
         field_a = null;
         if (param0 < 67) {
-          kk.a(-26, -65);
+          kk.configureMenuAnimationProgress(-26, -65);
           field_b = null;
           field_c = null;
           return;

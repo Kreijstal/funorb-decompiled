@@ -727,9 +727,9 @@ final class BattleProjectile {
     }
 
     final static int pollAccountCreation(int param0, String param1, boolean param2, int param3, int param4, String param5, String param6) {
-        gd var7 = null;
+        AccountIdentifier var7 = null;
         RuntimeException var7_ref = null;
-        gd var8 = null;
+        AccountIdentifier var8 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -740,8 +740,8 @@ final class BattleProjectile {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var7 = new gd(param6);
-          var8 = new gd(param5);
+          var7 = new AccountIdentifier(param6);
+          var8 = new AccountIdentifier(param5);
           if (param3 != 3) {
             field_h = 67;
           }
@@ -961,7 +961,7 @@ final class BattleProjectile {
                     }
                   }
                   if (var22 != null &&
-                    me.a(100, var22)) {
+                    me.matchesLocalDisplayName(100, var22)) {
                     var9[1][var14] = kj.field_f;
                     var10[1][var14] = null;
                     var11[1][var14] = var23;
@@ -1188,7 +1188,7 @@ final class BattleProjectile {
         int var9Lifetime1;
         try {
           BattleState.field_p = AccountConnectionState.loadNamedRgbSpriteFrames(param0, 0, "frame_top", "commonui");
-          qb.field_f = AccountConnectionState.loadNamedRgbSpriteFrames(param0, 0, "frame_bottom", "commonui");
+          CampaignSaveQueue.field_f = AccountConnectionState.loadNamedRgbSpriteFrames(param0, 0, "frame_bottom", "commonui");
           AchievementNotification.field_o = IntrusiveNodeHashTable.loadNamedSprite("jagex_logo_grey", "commonui", param0, param3 + 2039);
           i.field_c = AccountConnectionState.loadNamedRgbSpriteFrames(param0, 0, "button", "commonui");
           AccountRequestState.field_c = IterableNodeHashTable.loadNamedSpriteFrames("validation", (byte) -90, "commonui", param0);
@@ -1196,8 +1196,8 @@ final class BattleProjectile {
           WeightedObjectCache.field_e = (BitmapFont) ((Object) TextValidationResult.loadNamedBitmapFont("commonui", 8192, param1, param0, "arezzo14"));
           StrongCacheEntry.field_x = (BitmapFont) ((Object) TextValidationResult.loadNamedBitmapFont("commonui", param3 + 10232, param1, param0, "arezzo14bold"));
           var18 = new Sprite(param2.getFileByName("button.gif", "", -21653), (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_G));
-          qb.loadNamedIndexedSprite("dropdown", (byte) -36, "commonui", param0);
-          var5 = lf.loadNamedIndexedSpriteFrames(true, "commonui", "screen_options", param0);
+          CampaignSaveQueue.loadNamedIndexedSprite("dropdown", (byte) -36, "commonui", param0);
+          var5 = KeyboardState.loadNamedIndexedSpriteFrames(true, "commonui", "screen_options", param0);
           MissionResult.field_d = new IndexedSprite[4];
           BeveledTextFieldStyle.field_u = new IndexedSprite[4];
           o.field_c = new IndexedSprite[4];
@@ -1221,7 +1221,7 @@ final class BattleProjectile {
             var15 = var6[var9];
             IndexedSprite[] var10 = var15;
             for (var11_int = 0; var11_int < var15.length; var11_int++) {
-              var15[var11_int] = lf.copyIndexedSpriteWithPalette(var20[var11_int], var5[var9], param3 + 2040);
+              var15[var11_int] = KeyboardState.copyIndexedSpriteWithPalette(var20[var11_int], var5[var9], param3 + 2040);
             }
           }
           var9Lifetime1 = var18.field_t;

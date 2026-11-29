@@ -86,7 +86,7 @@ final class gj {
             var6 = var6 | 16;
           }
           TextFieldValidator.field_l.writeByte(var6, -112);
-          var7 = kf.readSavedAppletSettings(-95, dg.a(false));
+          var7 = LoginMethodPreference.readSavedAppletSettings(-95, dg.a(false));
           if (var7 == null) {
             var7 = "";
           }
@@ -94,7 +94,7 @@ final class gj {
           if (AccountRequestState.field_e != null) {
             TextFieldValidator.field_l.writePrefixedString(AccountRequestState.field_e, -108);
           }
-          ea.a(SquadMemberProfile.field_o, nc.field_c, 0, MeshMaterial.field_c, TextFieldValidator.field_l);
+          ea.writeEncryptedCredentialPayload(SquadMemberProfile.field_o, nc.field_c, 0, MeshMaterial.field_c, TextFieldValidator.field_l);
           TextFieldValidator.field_l.backpatchShortLength(-var5_int + TextFieldValidator.field_l.position, -20125);
           IntHashTable.a(-1, param2 - 1);
           return;

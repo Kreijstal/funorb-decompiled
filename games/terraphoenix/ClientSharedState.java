@@ -18,7 +18,7 @@ final class ClientSharedState {
     final static void selectStartupLoadingMessages(int param0, int param1) {
         NodeHashTableIterator.field_i = BattleMessage.field_c[param0];
         ProgressMessageDialog.field_hb = SingleChildWidgetContainer.field_C[param0];
-        qb.field_e = LevelMap.field_h[param0];
+        CampaignSaveQueue.field_e = LevelMap.field_h[param0];
         int var2 = 48 % ((-54 - param1) / 46);
     }
 

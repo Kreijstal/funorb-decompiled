@@ -201,10 +201,10 @@ final class ve {
                 var6++;
                 var14 = param0.pixels[incrementValue$2];
                 if (var14 != 0 &&
-                  gd.field_a[var7][var8] <= param2) {
+                  AccountIdentifier.field_a[var7][var8] <= param2) {
                   incrementValue$3 = var7;
                   var7++;
-                  gd.field_a[incrementValue$3][var8] = param2;
+                  AccountIdentifier.field_a[incrementValue$3][var8] = param2;
                   incrementValue$4 = var5_int;
                   var5_int++;
                   SoftwareRasterizer.field_i[incrementValue$4] = var14;
@@ -216,10 +216,10 @@ final class ve {
                 var6++;
                 var14Lifetime2 = param0.pixels[incrementValue$5];
                 if (0 != var14Lifetime2 &&
-                  param2 >= gd.field_a[var7][var8]) {
+                  param2 >= AccountIdentifier.field_a[var7][var8]) {
                   incrementValue$6 = var7;
                   var7++;
-                  gd.field_a[incrementValue$6][var8] = param2;
+                  AccountIdentifier.field_a[incrementValue$6][var8] = param2;
                   incrementValue$7 = var5_int;
                   var5_int++;
                   SoftwareRasterizer.field_i[incrementValue$7] = var14Lifetime2;
@@ -231,10 +231,10 @@ final class ve {
                 var6++;
                 var14Lifetime3 = param0.pixels[incrementValue$8];
                 if (0 != var14Lifetime3 &&
-                  param2 >= gd.field_a[var7][var8]) {
+                  param2 >= AccountIdentifier.field_a[var7][var8]) {
                   incrementValue$9 = var7;
                   var7++;
-                  gd.field_a[incrementValue$9][var8] = param2;
+                  AccountIdentifier.field_a[incrementValue$9][var8] = param2;
                   incrementValue$10 = var5_int;
                   var5_int++;
                   SoftwareRasterizer.field_i[incrementValue$10] = var14Lifetime3;
@@ -246,10 +246,10 @@ final class ve {
                 var6++;
                 var14Lifetime4 = param0.pixels[incrementValue$11];
                 if (0 != var14Lifetime4 &&
-                  param2 >= gd.field_a[var7][var8]) {
+                  param2 >= AccountIdentifier.field_a[var7][var8]) {
                   incrementValue$12 = var7;
                   var7++;
-                  gd.field_a[incrementValue$12][var8] = param2;
+                  AccountIdentifier.field_a[incrementValue$12][var8] = param2;
                   incrementValue$13 = var5_int;
                   var5_int++;
                   SoftwareRasterizer.field_i[incrementValue$13] = var14Lifetime4;

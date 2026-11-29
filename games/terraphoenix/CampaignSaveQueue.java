@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qb {
+final class CampaignSaveQueue {
     static IndexedSprite field_c;
     static IntrusiveDeque field_a;
     static Sprite[] field_f;
@@ -26,7 +26,7 @@ final class qb {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -36) {
-            qb.isAllowedAccountNameCharacter('ﾓ', (byte) -10);
+            CampaignSaveQueue.isAllowedAccountNameCharacter('ﾓ', (byte) -10);
           }
           var4_int = param3.getGroupIdByName(-1, param2);
           var5 = param3.getFileIdByName(param1 - 90, var4_int, param0);
@@ -141,9 +141,9 @@ final class qb {
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               ScoreSubmission.a(-20936, var15);
               if (0 != var6_intLifetime1) {
-                BattleMessage.a(var6_intLifetime1, -1, SingleChildWidgetContainer.field_D, NumericNameCredentials.field_j, dc.field_a, lb.field_d);
+                BattleMessage.a(var6_intLifetime1, -1, SingleChildWidgetContainer.field_D, NumericNameCredentials.field_j, ChatMessage.field_a, lb.field_d);
               } else {
-                BattleMessage.a(var6_intLifetime1, -1, SingleChildWidgetContainer.field_D, NumericNameCredentials.field_j, dc.field_a, lb.field_d);
+                BattleMessage.a(var6_intLifetime1, -1, SingleChildWidgetContainer.field_D, NumericNameCredentials.field_j, ChatMessage.field_a, lb.field_d);
               }
             }
             df.b(param0 + 0, var5);
@@ -159,7 +159,7 @@ final class qb {
               var19[0][var10 * 4 + 1] = oa.field_a[var11];
               var19[0][2 + var10 * 4] = oa.field_c[var11];
               var19[0][3 + 4 * var10] = ValidationStatusIcon.field_L[var11];
-              if (me.a(122, GameApplet.field_k[var11]) &&
+              if (me.matchesLocalDisplayName(122, GameApplet.field_k[var11]) &&
                 ValidationStatusIcon.field_L[var11] + oa.field_a[var11] + oa.field_c[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
@@ -177,7 +177,7 @@ final class qb {
               var19[1][1 + var14 * 4] = oa.field_a[var11Lifetime1];
               var19[1][2 + var14 * 4] = oa.field_c[var11Lifetime1];
               var19[1][3 + var14 * 4] = ValidationStatusIcon.field_L[var11Lifetime1];
-              if (me.a(-88, GameApplet.field_k[var11Lifetime1]) &&
+              if (me.matchesLocalDisplayName(-88, GameApplet.field_k[var11Lifetime1]) &&
                 0 == oa.field_c[var11Lifetime1] + (oa.field_a[var11Lifetime1] + ValidationStatusIcon.field_L[var11Lifetime1])) {
                 var6[1][var14] = null;
                 var14--;

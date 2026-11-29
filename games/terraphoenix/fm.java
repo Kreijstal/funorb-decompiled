@@ -40,12 +40,12 @@ final class fm {
         }
     }
 
-    final static kf[] a(boolean param0) {
+    final static LoginMethodPreference[] a(boolean param0) {
         if (!param0) {
-          return new kf[]{RasterBuffer.field_g, GameShell.field_u, MusicPatchEnvelope.field_j};
+          return new LoginMethodPreference[]{RasterBuffer.field_g, GameShell.field_u, MusicPatchEnvelope.field_j};
         }
         fm.a(47);
-        return new kf[]{RasterBuffer.field_g, GameShell.field_u, MusicPatchEnvelope.field_j};
+        return new LoginMethodPreference[]{RasterBuffer.field_g, GameShell.field_u, MusicPatchEnvelope.field_j};
     }
 
     public static void clearStaticReferences(int param0) {
@@ -56,11 +56,11 @@ final class fm {
         }
     }
 
-    final static gd a(int param0) {
+    final static AccountIdentifier a(int param0) {
         if (param0 != -32218) {
-          return (gd) null;
+          return (AccountIdentifier) null;
         }
-        return new gd(SquadEquipmentScreen.getAccountFormName(3), kf.a(false));
+        return new AccountIdentifier(SquadEquipmentScreen.getAccountFormName(3), LoginMethodPreference.isAccountNameValidationPending(false));
     }
 
     static {

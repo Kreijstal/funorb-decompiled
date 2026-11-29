@@ -127,19 +127,19 @@ final class DequeCursor {
     }
 
     final static DefaultTextWidgetRenderer getDefaultLabelPainter(int param0) {
-        if (qb.field_b == null) {
-          qb.field_b = new DefaultTextWidgetRenderer(DelayedGamePacket.field_l, 20, 0, 0, 0, 11579568, -1, 0, 0, DelayedGamePacket.field_l.field_s, -1, 2147483647, true);
+        if (CampaignSaveQueue.field_b == null) {
+          CampaignSaveQueue.field_b = new DefaultTextWidgetRenderer(DelayedGamePacket.field_l, 20, 0, 0, 0, 11579568, -1, 0, 0, DelayedGamePacket.field_l.field_s, -1, 2147483647, true);
           if (param0 < 26) {
             field_a = (String) null;
-            return qb.field_b;
+            return CampaignSaveQueue.field_b;
           }
-          return qb.field_b;
+          return CampaignSaveQueue.field_b;
         }
         if (param0 >= 26) {
-          return qb.field_b;
+          return CampaignSaveQueue.field_b;
         }
         field_a = (String) null;
-        return qb.field_b;
+        return CampaignSaveQueue.field_b;
     }
 
     final IntrusiveNode beginForward(int param0) {

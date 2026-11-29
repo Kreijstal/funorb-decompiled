@@ -222,7 +222,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
             stackIn_8_0 = ArmorDefinition.field_j;
             return stackIn_8_0;
           }
-          var3 = nc.a(14352, param0, (char)param1);
+          var3 = nc.splitOnCharacter(14352, param0, (char)param1);
           if (var3.length < 2) {
             stackIn_12_0 = RandomAccessCacheFile.field_f;
             return stackIn_12_0;
