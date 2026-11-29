@@ -11,7 +11,7 @@ final class pk {
     static String[] field_d;
     static KeyHandler field_e;
     static String field_b;
-    static qc field_a;
+    static NineSliceFrame field_a;
 
     final static boolean a(int param0, int param1) {
         if (param1 == -1) {
@@ -70,7 +70,7 @@ final class pk {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

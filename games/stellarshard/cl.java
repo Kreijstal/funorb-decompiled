@@ -79,7 +79,7 @@ final class cl {
           }
           if (!wk.field_c &&
             BufferedRandomAccessFile.field_g > ArchiveRequest.field_v &&
-            qc.field_a) {
+            NineSliceFrame.field_a) {
             LoginIdentifier.field_f = TextLayout.field_b;
             ArchiveRequest.field_v = 0;
             h.field_c = ClientException.field_c;
@@ -107,7 +107,7 @@ final class cl {
           } else {
             stackIn_45_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_44_0), ((StringBuilder) (Object) stackIn_44_1).append(stackIn_45_2).append(',').append(param1).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_44_0), ((StringBuilder) (Object) stackIn_44_1).append(stackIn_45_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -136,7 +136,7 @@ final class cl {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
         }
     }
 

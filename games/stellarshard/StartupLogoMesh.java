@@ -125,7 +125,7 @@ final class StartupLogoMesh {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var3), "n.G(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var3), "n.G(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -196,7 +196,7 @@ final class StartupLogoMesh {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2), "n.D(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2), "n.D(" + param0 + ')');
         }
     }
 
@@ -205,7 +205,7 @@ final class StartupLogoMesh {
           int var2_int = -17 / ((param0 + 40) / 34);
           this.field_p = false;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "n.F(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "n.F(" + param0 + ')');
         }
     }
 
@@ -234,7 +234,7 @@ final class StartupLogoMesh {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) runtimeException), "n.H(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "n.H(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -389,7 +389,7 @@ final class StartupLogoMesh {
           } else {
             stackIn_45_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_44_0), ((StringBuilder) (Object) stackIn_44_1).append(stackIn_45_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_44_0), ((StringBuilder) (Object) stackIn_44_1).append(stackIn_45_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -432,14 +432,14 @@ final class StartupLogoMesh {
             if (var3_int != 0) {
               var1.readString((byte) 106);
             }
-            var5_ref = ByteArrayPoolSupport.a(var4_ref_String, (byte) -98);
+            var5_ref = ByteArrayPoolSupport.findPrimaryContactByName(var4_ref_String, (byte) -98);
             var6_ref = var1.readString((byte) 83);
             var7_ref = Base37LoginCredentials.normalizeAccountName((CharSequence) ((Object) var4_ref_String), false);
             if (null == var7_ref) {
               var7_ref = var4_ref_String;
             }
             if (var5_ref == null) {
-              var5_ref = ByteArrayPoolSupport.a(var6_ref, (byte) -98);
+              var5_ref = ByteArrayPoolSupport.findPrimaryContactByName(var6_ref, (byte) -98);
               if (var5_ref != null) {
                 GameApplet.field_n.a(var5_ref, (long)var7_ref.hashCode(), 1);
               }
@@ -545,7 +545,7 @@ final class StartupLogoMesh {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var1_ref), "n.I(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var1_ref), "n.I(" + param0 + ')');
         }
     }
 
@@ -556,7 +556,7 @@ final class StartupLogoMesh {
         try {
           field_i = null;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "n.C(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "n.C(" + param0 + ')');
         }
     }
 
@@ -585,7 +585,7 @@ final class StartupLogoMesh {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var5), "n.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var5), "n.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -608,7 +608,7 @@ final class StartupLogoMesh {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var1_ref), "n.A(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var1_ref), "n.A(" + param0 + ')');
         }
     }
 

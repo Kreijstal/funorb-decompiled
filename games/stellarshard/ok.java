@@ -47,7 +47,7 @@ final class ok {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
@@ -146,7 +146,7 @@ final class ok {
           } else {
             stackIn_55_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_54_0), ((StringBuilder) (Object) stackIn_54_1).append(stackIn_55_2).append(',').append(param1).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_54_0), ((StringBuilder) (Object) stackIn_54_1).append(stackIn_55_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -161,7 +161,7 @@ final class ok {
 
     final static int a(byte param0) {
         int var1 = -110 % ((76 - param0) / 49);
-        return -od.field_r + dd.field_e;
+        return -od.field_r + HuffmanTextDecoder.field_e;
     }
 
     static {

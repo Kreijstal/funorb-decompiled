@@ -12,7 +12,7 @@ final class DualLinkDeque implements Iterable {
         throw new Error();
     }
 
-    final DualLinkNode b(byte param0) {
+    final DualLinkNode removeFirst(byte param0) {
         DualLinkNode var2 = this.field_b.field_m;
         if (this.field_b != var2) {
           int var3 = 65 / ((0 - param0) / 47);
@@ -32,7 +32,7 @@ final class DualLinkDeque implements Iterable {
         field_c = null;
     }
 
-    final static void a(byte param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void appendRankingWorkspaceRow(byte param0, int param1, int param2, int param3, int param4, int param5) {
         int stackIn_8_0 = 0;
         int stackIn_24_0 = 0;
         int stackIn_41_0 = 0;
@@ -66,7 +66,7 @@ final class DualLinkDeque implements Iterable {
             var7 = stackIn_8_0;
           } else {
             var8 = (String) null;
-            DualLinkDeque.a(-95, -87, 106, 102, (PlatformTaskDispatcher) null, 54, (String) null, 31, -43);
+            DualLinkDeque.initializeArchiveServices(-95, -87, 106, 102, (PlatformTaskDispatcher) null, 54, (String) null, 31, -43);
             if (param1 > oe.field_c) {
               FrameTimingHistory.field_b = param1;
             }
@@ -116,7 +116,7 @@ final class DualLinkDeque implements Iterable {
           return;
         }
         var8Lifetime1 = (String) null;
-        DualLinkDeque.a(-95, -87, 106, 102, (PlatformTaskDispatcher) null, 54, (String) null, 31, -43);
+        DualLinkDeque.initializeArchiveServices(-95, -87, 106, 102, (PlatformTaskDispatcher) null, 54, (String) null, 31, -43);
         if (param1 > oe.field_c) {
           FrameTimingHistory.field_b = param1;
         }
@@ -141,7 +141,7 @@ final class DualLinkDeque implements Iterable {
         return;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, PlatformTaskDispatcher param4, int param5, String param6, int param7, int param8) {
+    final static void initializeArchiveServices(int param0, int param1, int param2, int param3, PlatformTaskDispatcher param4, int param5, String param6, int param7, int param8) {
         try {
           StartupLogoMesh.field_d = param1;
           StrongObjectCacheEntry.field_C = param2;
@@ -159,7 +159,7 @@ final class DualLinkDeque implements Iterable {
           MenuRowController.field_k = new DiskCacheWorker(param4);
           mc.field_c = new ArchiveSourceManager(od.field_v, MenuRowController.field_k);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "bg.E(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "bg.E(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
         }
     }
 
@@ -192,25 +192,25 @@ final class DualLinkDeque implements Iterable {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(')').toString());
         }
     }
 
-    final void a(boolean param0, DualLinkNode param1) {
+    final void addLast(boolean param0, DualLinkNode param1) {
         try {
           if (param1.field_l != null) {
             param1.unlinkSecondary((byte) 36);
           }
           if (!param0) {
             DualLinkNode var4 = (DualLinkNode) null;
-            this.a(false, (DualLinkNode) null);
+            this.addLast(false, (DualLinkNode) null);
           }
           param1.field_m = this.field_b;
           param1.field_l = this.field_b.field_l;
           param1.field_l.field_m = param1;
           param1.field_m.field_l = param1;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "bg.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "bg.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

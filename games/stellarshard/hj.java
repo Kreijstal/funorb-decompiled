@@ -30,7 +30,7 @@ final class hj {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -43,7 +43,7 @@ final class hj {
         try {
           var2.decodeAllToPcm();
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "hj.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "hj.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -55,7 +55,7 @@ final class hj {
         try {
           SoftwareRasterizer.setRasterBuffer(param0.field_z, param0.field_w, param0.field_x);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "hj.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "hj.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -76,7 +76,7 @@ final class hj {
           ue.field_c.addLast(-47, new kl(param1, param0, PendingRankingTableRequest.field_p, lg.field_f, ArchiveIndex.field_d, ed.field_b));
           return;
         }
-        IntHashTable.a(ArchiveIndex.field_d, ed.field_b, (byte) 15, PendingRankingTableRequest.field_p, lg.field_f, param1, param0, 4);
+        IntHashTable.queueProgressSubmission(ArchiveIndex.field_d, ed.field_b, (byte) 15, PendingRankingTableRequest.field_p, lg.field_f, param1, param0, 4);
     }
 
     public static void clearStaticReferences(int param0) {

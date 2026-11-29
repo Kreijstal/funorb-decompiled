@@ -101,7 +101,7 @@ final class SoundCache {
               StandardContentDialog.field_fb.writeByte(false, 18);
               StandardContentDialog.field_fb.position = StandardContentDialog.field_fb.position + 2;
               var10 = StandardContentDialog.field_fb.position;
-              var11_ref_StringLifetime4 = dd.readSavedAppletSettings(0, EmailLoginCredentials.getActiveApplet((byte) -118));
+              var11_ref_StringLifetime4 = HuffmanTextDecoder.readSavedAppletSettings(0, EmailLoginCredentials.getActiveApplet((byte) -118));
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
@@ -155,7 +155,7 @@ final class SoundCache {
                 return stackIn_33_0;
               }
               if (var9Lifetime1 == 99) {
-                GameEntity.readPendingGameSocketBytes(64, IntrusiveDequeCursor.b(1));
+                GameEntity.readPendingGameSocketBytes(64, IntrusiveDequeCursor.getAccountReplyHeaderLength(1));
                 nb.field_M = new Boolean(h.a(EditableTextField.field_N, 31184));
                 EditableTextField.field_N.position = 0;
               } else {
@@ -237,7 +237,7 @@ final class SoundCache {
           } else {
             stackIn_76_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(',').append(param6).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -300,7 +300,7 @@ final class SoundCache {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -368,7 +368,7 @@ final class SoundCache {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param3).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -388,7 +388,7 @@ final class SoundCache {
           this.field_b = param0;
           this.field_d = param1;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "gk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "gk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

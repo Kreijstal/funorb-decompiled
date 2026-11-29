@@ -43,7 +43,7 @@ final class StatefulSpriteWidgetRenderer extends DefaultTextWidgetRenderer {
           }
           LocalizedTextAndPacketSupport.writeProgressSubmissionPacket(param1, param0, (byte) 71);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "tc.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "tc.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -52,7 +52,7 @@ final class StatefulSpriteWidgetRenderer extends DefaultTextWidgetRenderer {
         try {
           param0.copyStateStylesTo(param1, -59, this);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "tc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "tc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -100,7 +100,7 @@ final class StatefulSpriteWidgetRenderer extends DefaultTextWidgetRenderer {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -167,7 +167,7 @@ final class StatefulSpriteWidgetRenderer extends DefaultTextWidgetRenderer {
           this.field_x[param0].field_d = param2;
           var4_intLifetime1 = -105 % ((param1 - 56) / 32);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "tc.G(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "tc.G(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -206,7 +206,7 @@ final class StatefulSpriteWidgetRenderer extends DefaultTextWidgetRenderer {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 
@@ -286,7 +286,7 @@ final class StatefulSpriteWidgetRenderer extends DefaultTextWidgetRenderer {
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param4).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -340,7 +340,7 @@ final class StatefulSpriteWidgetRenderer extends DefaultTextWidgetRenderer {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 

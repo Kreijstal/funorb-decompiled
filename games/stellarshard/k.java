@@ -106,7 +106,7 @@ final class k {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -123,7 +123,7 @@ final class k {
         int var3 = 0;
         int var4 = 0;
         try {
-          var2 = new Sprite(param0.getFileByName("final_frame.jpg", "", (byte) -12), (java.awt.Component) ((Object) qd.field_j));
+          var2 = new Sprite(param0.getFileByName("final_frame.jpg", "", (byte) -12), (java.awt.Component) ((Object) MenuSelectionState.field_j));
           var3 = var2.field_v;
           var4 = var2.field_y;
           LabeledWidgetContainer.d(false);
@@ -136,7 +136,7 @@ final class k {
           ArchiveNetworkClient.field_h.field_s = wh.field_a.field_y;
           DefaultTextWidgetRenderer.b((byte) -58);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "k.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "k.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

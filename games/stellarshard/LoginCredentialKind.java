@@ -7,7 +7,7 @@ final class LoginCredentialKind {
     static boolean field_b;
     int field_h;
     static IndexedSprite[] field_c;
-    static qd field_i;
+    static MenuSelectionState field_i;
     static int field_d;
     static li field_a;
     static String field_f;
@@ -138,14 +138,14 @@ final class LoginCredentialKind {
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
     static {
         field_e = new int[8192];
         field_g = "Unpacking graphics";
-        field_i = new qd(1);
+        field_i = new MenuSelectionState(1);
         field_a = new li(0, 2, 2, 1);
         field_f = "Play the game without logging in just yet";
     }

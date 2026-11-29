@@ -54,7 +54,7 @@ final class kf implements WidgetRenderer {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -143,7 +143,7 @@ final class kf implements WidgetRenderer {
             var61 = var45.field_g;
             k.a(var61, 0, tg.field_a, false, 0);
           } else {
-            IntHashTable.b((byte) 124);
+            IntHashTable.compactFaceDepthBuckets((byte) 124);
           }
           var55 = new int[param6.field_D];
           var50 = var55;
@@ -236,7 +236,7 @@ final class kf implements WidgetRenderer {
               var32 = 65280 & var30;
               var33 = var28 * var32 >>> 8 & -2013200640 | var31 * var28 >>> 8 & -2130771713;
               var33 = var33 + var29 * 65793;
-              dd.a(-31548, var26, (16711422 & var33) >> 1, var24, var22, var27, var23, var25);
+              HuffmanTextDecoder.drawHalfBlendedFlatTriangle(-31548, var26, (16711422 & var33) >> 1, var24, var22, var27, var23, var25);
             } else {
               var28 = var55[var18];
               var29 = var55[var19];
@@ -273,7 +273,7 @@ final class kf implements WidgetRenderer {
           } else {
             stackIn_53_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_52_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(',').append(param7).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_52_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -312,7 +312,7 @@ final class kf implements WidgetRenderer {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param4).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param4).append(')').toString());
         }
     }
 

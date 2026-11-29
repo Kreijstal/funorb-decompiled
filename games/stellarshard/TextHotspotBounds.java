@@ -101,7 +101,7 @@ final class TextHotspotBounds extends IntrusiveNode {
                       var24 = var24 + (var23 * 2 - 1);
                       continue;
                     }
-                    var28 = ma.a((byte) -124, var24 << 12);
+                    var28 = SavedRasterState.approximateIntegerSquareRoot((byte) -124, var24 << 12);
                     var29 = var28 - (param1 << 6);
                     var30 = -(param5 * (65536 - PasswordValidator.a((var29 << 7) / param2, false)) >> 11) + var28;
                     var27 = param0 + var23 * var30 / var28;
@@ -119,7 +119,7 @@ final class TextHotspotBounds extends IntrusiveNode {
                       var27 = SoftwareRasterizer.field_c;
                     }
                   } else {
-                    var28 = ma.a((byte) -118, var24 << 12);
+                    var28 = SavedRasterState.approximateIntegerSquareRoot((byte) -118, var24 << 12);
                     var29 = -var28 + (param1 << 6);
                     var30 = var28 - ((-PasswordValidator.a((var29 << 7) / param1, param4) + 65536) * param5 >> 11);
                     var26 = param3 + var30 * var21 / var28;
@@ -154,7 +154,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var8 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var8), "ja.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var8), "ja.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
     }
 
@@ -269,7 +269,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var1), "ja.A(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var1), "ja.A(" + param0 + ')');
         }
     }
 

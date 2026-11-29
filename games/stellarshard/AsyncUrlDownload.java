@@ -247,7 +247,7 @@ final class AsyncUrlDownload implements Runnable {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var1), "v.B(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var1), "v.B(" + param0 + ')');
         }
     }
 
@@ -257,7 +257,7 @@ final class AsyncUrlDownload implements Runnable {
           this.field_f = param1;
           this.field_h = new PacketBuffer(param2);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "v.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "v.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

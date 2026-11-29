@@ -39,7 +39,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
             DelegatingCanvas.field_a = true;
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "be.mouseExited(" + (param0 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "be.mouseExited(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -87,7 +87,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -103,7 +103,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
             DelegatingCanvas.field_a = true;
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "be.mouseEntered(" + (param0 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "be.mouseEntered(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -142,7 +142,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -155,7 +155,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
             DelegatingCanvas.field_a = true;
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "be.mouseMoved(" + (param0 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "be.mouseMoved(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -181,7 +181,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -191,7 +191,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
             param0.consume();
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "be.mouseClicked(" + (param0 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "be.mouseClicked(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -222,7 +222,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
             }
             rl.a(param0, (byte) 15);
           } catch (RuntimeException runtimeException) {
-            throw ma.a((Throwable) ((Object) runtimeException), "be.B(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+            throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "be.B(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -240,7 +240,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
             DelegatingCanvas.field_a = true;
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "be.mouseDragged(" + (param0 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "be.mouseDragged(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

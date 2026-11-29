@@ -46,7 +46,7 @@ abstract class MouseWheelInput {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var3), "fe.E(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var3), "fe.E(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -87,7 +87,7 @@ abstract class MouseWheelInput {
           b.field_t = b.field_t + (var2_intLifetime2 >> 1);
           NetworkGameClient.field_w = NetworkGameClient.field_w + param0.readUnsignedShort((byte) 25);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "fe.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "fe.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

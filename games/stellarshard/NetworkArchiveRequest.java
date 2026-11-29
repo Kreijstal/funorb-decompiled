@@ -20,7 +20,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         return 100 * this.field_G.position / (-this.field_F + this.field_G.payload.length);
     }
 
-    final static void a(int param0, qc param1, int param2, int param3, int param4, qc param5) {
+    final static void a(int param0, NineSliceFrame param1, int param2, int param3, int param4, NineSliceFrame param5) {
         le.field_k = param3;
         Base37LoginCredentials.field_h = param2;
         if (param0 != 14835) {
@@ -31,7 +31,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           StrongObjectCacheEntry.field_y = param5;
           pk.field_a = param1;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "ph.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "ph.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -51,7 +51,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         Throwable decompiledCaughtException = null;
         try {
           try {
-            var9 = qd.field_j.getGraphics();
+            var9 = MenuSelectionState.field_j.getGraphics();
             if (null == RegistrationAgreementPane.field_F) {
               RegistrationAgreementPane.field_F = new java.awt.Font("Helvetica", 1, 13);
             }
@@ -64,7 +64,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             }
             try {
               if (null == CachedArchiveSource.field_C) {
-                CachedArchiveSource.field_C = qd.field_j.createImage(304, 34);
+                CachedArchiveSource.field_C = MenuSelectionState.field_j.createImage(304, 34);
               }
               var10 = CachedArchiveSource.field_C.getGraphics();
               var10.setColor(param2);
@@ -102,7 +102,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
             var5 = (Exception) (Object) decompiledCaughtException;
-            qd.field_j.repaint();
+            MenuSelectionState.field_j.repaint();
             return;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter2) {
@@ -121,7 +121,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 

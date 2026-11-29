@@ -91,7 +91,7 @@ final class DualLinkDequeIterator implements Iterator {
           } else {
             stackIn_40_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_39_0), ((StringBuilder) (Object) stackIn_39_1).append(stackIn_40_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_39_0), ((StringBuilder) (Object) stackIn_39_1).append(stackIn_40_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -146,7 +146,7 @@ final class DualLinkDequeIterator implements Iterator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2_ref), "s.B(" + param0 + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2_ref), "s.B(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -187,7 +187,7 @@ final class DualLinkDequeIterator implements Iterator {
           this.field_d = null;
           this.field_h = this.field_a.field_b.field_m;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "s.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "s.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

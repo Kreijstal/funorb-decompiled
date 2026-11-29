@@ -13,14 +13,14 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     static int field_D;
 
     final static void d(boolean param0) {
-        ma var1 = null;
+        SavedRasterState var1 = null;
         if (!param0) {
-          var1 = (ma) (mb.field_b.removeLast((byte) -111));
+          var1 = (SavedRasterState) (mb.field_b.removeLast((byte) -111));
           if (var1 == null) {
-            var1 = new ma();
+            var1 = new SavedRasterState();
           }
-          var1.a(543992579, SoftwareRasterizer.field_f, SoftwareRasterizer.field_b, SoftwareRasterizer.field_e, SoftwareRasterizer.field_a, SoftwareRasterizer.field_c, SoftwareRasterizer.field_i, SoftwareRasterizer.field_l);
-          dd.field_g.addLast(-105, var1);
+          var1.captureRasterState(543992579, SoftwareRasterizer.field_f, SoftwareRasterizer.field_b, SoftwareRasterizer.field_e, SoftwareRasterizer.field_a, SoftwareRasterizer.field_c, SoftwareRasterizer.field_i, SoftwareRasterizer.field_l);
+          HuffmanTextDecoder.field_g.addLast(-105, var1);
           return;
         }
     }
@@ -45,7 +45,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           var3.writeByte(param2, 0);
           var3.writeByte(false, param1.field_p);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "kg.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "kg.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -126,7 +126,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 

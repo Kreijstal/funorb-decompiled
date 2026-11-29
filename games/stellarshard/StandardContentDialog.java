@@ -16,7 +16,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             StandardContentDialog.clearDeclaredStaticReferences(21);
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "pg.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "pg.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

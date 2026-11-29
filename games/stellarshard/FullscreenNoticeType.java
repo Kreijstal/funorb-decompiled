@@ -9,7 +9,7 @@ final class FullscreenNoticeType {
         if (param4 != -80) {
           return (Sprite[]) null;
         }
-        return qd.a(param1, 1, param0, param3, param2, 1, -1, 1, 3);
+        return MenuSelectionState.buildNineSlicePanelSprites(param1, 1, param0, param3, param2, 1, -1, 1, 3);
     }
 
     final static void a(int param0) {

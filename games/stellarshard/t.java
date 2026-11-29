@@ -11,10 +11,10 @@ final class t {
 
     final static void a(boolean param0) {
         ih.b((byte) 108);
-        if (qd.field_j != null) {
-          nd.a(-26621, qd.field_j);
+        if (MenuSelectionState.field_j != null) {
+          nd.a(-26621, MenuSelectionState.field_j);
         }
-        dd.a(-91);
+        HuffmanTextDecoder.releaseKeyHandler(-91);
         ra.a(126);
         if (!param0) {
           DefaultTextWidgetRenderer.a(true);

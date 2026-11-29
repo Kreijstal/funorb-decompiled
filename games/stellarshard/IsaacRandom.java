@@ -17,7 +17,7 @@ final class IsaacRandom {
 
     final static void a(int param0, int param1, int param2, Sprite[] param3) {
         try {
-          eh.field_a = new qc(param3);
+          eh.field_a = new NineSliceFrame(param3);
           DirectByteStorage.field_h = param2;
           if (param1 != 256) {
             IsaacRandom.a(67, 84, 117, false, true, true);
@@ -25,7 +25,7 @@ final class IsaacRandom {
           PacketBuffer.field_q = param0;
           tf.a(0);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "na.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "na.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -210,12 +210,12 @@ final class IsaacRandom {
           try {
             var6 = null;
             if (null != fa.field_p.field_f) {
-              ma.field_s = new BufferedRandomAccessFile(fa.field_p.field_f, 5200, 0);
+              SavedRasterState.field_s = new BufferedRandomAccessFile(fa.field_p.field_f, 5200, 0);
               fa.field_p.field_f = null;
-              var6 = new SectorCacheStore(255, ma.field_s, new BufferedRandomAccessFile(fa.field_p.field_d, 12000, 0), 2097152);
+              var6 = new SectorCacheStore(255, SavedRasterState.field_s, new BufferedRandomAccessFile(fa.field_p.field_d, 12000, 0), 2097152);
             }
             var7 = null;
-            if (null != ma.field_s) {
+            if (null != SavedRasterState.field_s) {
               if (df.field_d == null) {
                 df.field_d = new BufferedRandomAccessFile[fa.field_p.field_l.length];
               }
@@ -223,7 +223,7 @@ final class IsaacRandom {
                 df.field_d[param2] = new BufferedRandomAccessFile(fa.field_p.field_l[param2], 12000, 0);
                 fa.field_p.field_l[param2] = null;
               }
-              var7 = new SectorCacheStore(param2, ma.field_s, df.field_d[param2], 2097152);
+              var7 = new SectorCacheStore(param2, SavedRasterState.field_s, df.field_d[param2], 2097152);
             }
             if (param1 != 255) {
               field_e = (Sprite) null;
@@ -276,7 +276,7 @@ final class IsaacRandom {
           }
           this.initializeState(1301311304);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "na.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "na.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

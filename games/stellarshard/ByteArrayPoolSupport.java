@@ -4,7 +4,7 @@
 final class ByteArrayPoolSupport {
     static int field_a;
 
-    final static void a(int param0) {
+    final static void resetArchiveConnectionErrors(int param0) {
         if (param0 < 12) {
           ByteArrayPoolSupport.acquireByteArray(-95, true);
         }
@@ -12,7 +12,7 @@ final class ByteArrayPoolSupport {
         od.field_v.field_g = 0;
     }
 
-    final static fd a(String param0, byte param1) {
+    final static fd findPrimaryContactByName(String param0, byte param1) {
         String var2 = null;
         fd var3 = null;
         String var4 = null;
@@ -62,7 +62,7 @@ final class ByteArrayPoolSupport {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -120,13 +120,13 @@ final class ByteArrayPoolSupport {
         return new byte[param0];
     }
 
-    final static boolean b(int param0) {
+    final static boolean shouldContinueClientStartup(int param0) {
         int var1;
         boolean stackIn_7_0 = false;
         boolean decompiledFrameRemainder0 = true;
         var1 = -125 / ((-2 - param0) / 47);
         if (DiskCacheWorker.field_f >= 20 &&
-          IntHashTable.a(25424) && (!(EmailDomainLabelValidator.field_c > 0) ||
+          IntHashTable.isMainUiReady(25424) && (!(EmailDomainLabelValidator.field_c > 0) ||
           fa.a(-54))) {
           stackIn_7_0 = false;
           decompiledFrameRemainder0 = false;
@@ -137,7 +137,7 @@ final class ByteArrayPoolSupport {
         return stackIn_7_0;
     }
 
-    final static PendingProgressQuery a(int param0, int param1, byte param2, int param3) {
+    final static PendingProgressQuery queueProgressQuery(int param0, int param1, byte param2, int param3) {
         PendingProgressQuery var4 = new PendingProgressQuery();
         var4.field_p = param1;
         var4.field_s = new int[param3];
@@ -149,7 +149,7 @@ final class ByteArrayPoolSupport {
         return var4;
     }
 
-    final static li a(int param0, byte param1) {
+    final static li findQuickChatParameterType(int param0, byte param1) {
         int var3 = 0;
         li[] var2;
         int var4;

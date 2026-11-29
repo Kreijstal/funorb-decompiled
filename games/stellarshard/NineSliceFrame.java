@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qc {
+final class NineSliceFrame {
     static boolean field_b;
     static boolean field_a;
     private Sprite[] field_c;
@@ -111,8 +111,8 @@ final class qc {
           if (!param1) {
             return 0;
           }
-          ValidationStatusWidget.field_L.a(PendingProgressQuery.findGameTabAt(1, ni.field_e, KeyHandler.field_a), PendingProgressQuery.findGameTabAt(1, FullscreenNoticeType.field_b, oc.field_e), -1);
-          if (ValidationStatusWidget.field_L.c(-18)) {
+          ValidationStatusWidget.field_L.updateMenuSelection(PendingProgressQuery.findGameTabAt(1, ni.field_e, KeyHandler.field_a), PendingProgressQuery.findGameTabAt(1, FullscreenNoticeType.field_b, oc.field_e), -1);
+          if (ValidationStatusWidget.field_L.isSelectionActivated(-18)) {
             if (0 == ValidationStatusWidget.field_L.field_f) {
               stackIn_65_0 = 3;
               return stackIn_65_0;
@@ -128,8 +128,8 @@ final class qc {
               stackIn_86_0 = 0;
               return stackIn_86_0;
             }
-            ValidationStatusWidget.field_L.a(0, 84);
-            if (ValidationStatusWidget.field_L.c(-10)) {
+            ValidationStatusWidget.field_L.updateSelectionFromLeftRightKeys(0, 84);
+            if (ValidationStatusWidget.field_L.isSelectionActivated(-10)) {
               if (ValidationStatusWidget.field_L.field_f == 0) {
                 stackIn_77_0 = 3;
                 return stackIn_77_0;
@@ -150,11 +150,11 @@ final class qc {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2), "qc.C(" + param0 + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2), "qc.C(" + param0 + ',' + param1 + ')');
         }
     }
 
-    final static void a(int param0, boolean param1, int param2) {
+    final static void configureSessionMenu(int param0, boolean param1, int param2) {
         int stackIn_50_0 = 0;
         int stackIn_53_0 = 0;
         String[] stackIn_60_0 = null;
@@ -412,7 +412,7 @@ final class qc {
               }
             }
           }
-          dd.field_e = DualLinkDequeIterator.field_b + var3_intLifetime1 - (var3_intLifetime1 >> 1);
+          HuffmanTextDecoder.field_e = DualLinkDequeIterator.field_b + var3_intLifetime1 - (var3_intLifetime1 >> 1);
           od.field_r = -(var3_intLifetime1 >> 1) + DualLinkDequeIterator.field_b;
           fl.field_a = LoginCredentialKind.field_i.field_i * (Base37LoginCredentials.field_h + Base37LoginCredentials.field_f << 1);
           for (var4Lifetime2 = 0; var4Lifetime2 < stellarshard.field_L.length; var4Lifetime2++) {
@@ -446,33 +446,33 @@ final class qc {
             var4Lifetime3++;
           }
           if (NetworkGameClient.field_s != 2) {
-            LoginCredentialKind.field_i.a(KeyHandler.a(KeyHandler.field_a, ni.field_e, -112), 0, param1, false);
+            LoginCredentialKind.field_i.resetSelectionMode(KeyHandler.a(KeyHandler.field_a, ni.field_e, -112), 0, param1, false);
           } else {
-            LoginCredentialKind.field_i.a(-1, -1, param1, false);
+            LoginCredentialKind.field_i.resetSelectionMode(-1, -1, param1, false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var3), "qc.B(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var3), "qc.B(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
-    final void a(boolean param0, int param1, int param2, int param3, int param4) {
+    final void drawFrame(boolean param0, int param1, int param2, int param3, int param4) {
         if (!param0) {
           field_b = false;
         }
         ed.a(-6313, param4, param3, this.field_c, param1, param2);
     }
 
-    final static int a(int param0) {
+    final static int getStartupLogoLeadInMillis(int param0) {
         if (param0 != 1) {
           field_a = true;
         }
         return ObjectCacheEntry.field_t;
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAsciiLetter(int param0, char param1) {
         boolean stackIn_10_0 = false;
         if (param0 != -1750942672) {
           field_a = true;
@@ -484,15 +484,15 @@ final class qc {
         return stackIn_10_0;
     }
 
-    qc(Sprite[] param0) {
+    NineSliceFrame(Sprite[] param0) {
         try {
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "qc.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "qc.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static void a(int param0, int param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, byte param12, int param13, int param14, int param15, int param16) {
+    final static void rasterizeHalfBlendedRgbTriangle(int param0, int param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, byte param12, int param13, int param14, int param15, int param16) {
         int var17_int = 0;
         int var18 = 0;
         int var19 = 0;
@@ -822,7 +822,7 @@ final class qc {
           } else {
             stackIn_78_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_77_0), ((StringBuilder) (Object) stackIn_77_1).append(stackIn_78_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(',').append(param14).append(',').append(param15).append(',').append(param16).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_77_0), ((StringBuilder) (Object) stackIn_77_1).append(stackIn_78_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(',').append(param14).append(',').append(param15).append(',').append(param16).append(')').toString());
         }
     }
 

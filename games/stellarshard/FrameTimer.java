@@ -108,7 +108,7 @@ abstract class FrameTimer {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param3).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -151,7 +151,7 @@ abstract class FrameTimer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = (RuntimeException) (Object) decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var1_ref), "ci.J(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var1_ref), "ci.J(" + param0 + ')');
         }
     }
 

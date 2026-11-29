@@ -59,7 +59,7 @@ final class SecondaryNodeQueue {
           param1.field_l.field_m = param1;
           param1.field_m.field_l = param1;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "al.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "al.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -116,7 +116,7 @@ final class SecondaryNodeQueue {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var1_ref), "al.G(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var1_ref), "al.G(" + param0 + ')');
         }
     }
 

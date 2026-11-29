@@ -40,7 +40,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           var8.appendCrc32(var4, (byte) -3);
           var8.backpatchByteLength(-var4 + var8.position, (byte) -124);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "ea.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "ea.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -89,7 +89,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
         }
     }
 
@@ -129,7 +129,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           StripedProgressWidget.field_H = 0;
           DualLinkDequeIterator.field_i = false;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "ea.B(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "ea.B(" + param0 + ')');
         }
     }
 
@@ -170,7 +170,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -179,7 +179,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         try {
           this.field_q = param1;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "ea.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "ea.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

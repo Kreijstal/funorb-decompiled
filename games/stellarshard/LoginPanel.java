@@ -109,7 +109,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           var8 = k.field_c;
           var9 = AccountServiceResult.readRememberedLoginMethod(EmailLoginCredentials.getActiveApplet((byte) -15), (byte) -122);
           if (AgeValidator.field_k == var9) {
-            var8 = dd.field_h;
+            var8 = HuffmanTextDecoder.field_h;
           } else {
             if (var9 == ArchiveGroupLoadingStatus.field_d) {
               var8 = SecondaryNodeQueue.field_e;
@@ -176,7 +176,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           } else {
             stackIn_63_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_59_0), ((StringBuilder) (Object) stackIn_62_1).append(stackIn_63_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_59_0), ((StringBuilder) (Object) stackIn_62_1).append(stackIn_63_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -235,7 +235,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -271,7 +271,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -309,7 +309,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -319,7 +319,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             field_O = (th) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "la.S(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "la.S(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -385,7 +385,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -427,7 +427,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(')').toString());
         }
     }
 

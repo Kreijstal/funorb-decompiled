@@ -39,7 +39,7 @@ final class eg {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var1), "eg.B(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var1), "eg.B(" + param0 + ')');
         }
     }
 

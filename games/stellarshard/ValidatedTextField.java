@@ -50,7 +50,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           }
           this.field_X = param1;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "pl.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "pl.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -94,7 +94,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           super.updatePointer(param0, param1, param2, param3);
           this.field_O = -this.field_w + ni.field_e - param2;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "pl.N(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "pl.N(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -127,7 +127,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var1), "pl.A(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var1), "pl.A(" + param0 + ')');
         }
     }
 

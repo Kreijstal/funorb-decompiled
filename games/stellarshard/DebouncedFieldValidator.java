@@ -75,7 +75,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           l.field_f.drawCentred(var8, 1 + param4, param6 + 1, 0, -1);
           l.field_f.drawCentred(param0, param4, param6, param5, param2);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "ic.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "ic.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 
@@ -124,7 +124,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2), "ic.J(" + param0 + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2), "ic.J(" + param0 + ',' + param1 + ')');
         }
     }
 

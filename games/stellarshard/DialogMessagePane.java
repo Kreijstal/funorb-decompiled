@@ -60,7 +60,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -82,8 +82,8 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         RuntimeException decompiledCaughtException = null;
         RuntimeException var16 = null;
         try {
-          cg.a(param5, eh.field_a, param1, param14, param2, param11, DirectByteStorage.field_h, new qc(param4), param15, (byte) 45, param10, param9, param0, new qc(param8), kl.field_k, lg.field_b, PacketBuffer.field_q, 480, NameSuggestionsPanel.field_G, param6, param7);
-          qc.a(param3, param13, 0);
+          cg.a(param5, eh.field_a, param1, param14, param2, param11, DirectByteStorage.field_h, new NineSliceFrame(param4), param15, (byte) 45, param10, param9, param0, new NineSliceFrame(param8), kl.field_k, lg.field_b, PacketBuffer.field_q, 480, NameSuggestionsPanel.field_G, param6, param7);
+          NineSliceFrame.configureSessionMenu(param3, param13, 0);
           if (param12 != 260) {
             field_F = -126;
           }
@@ -116,7 +116,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -158,7 +158,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -174,7 +174,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
           }
           this.field_K[var4_int] = param1;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "vf.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "vf.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -221,7 +221,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -246,7 +246,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
           var4_int = null != this.field_C ? this.field_G.textHeight(this.field_C, 260, this.field_G.field_N) : 0;
           this.setBounds(288, 0, 0, var4_int + 22, 23987);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "vf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "vf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

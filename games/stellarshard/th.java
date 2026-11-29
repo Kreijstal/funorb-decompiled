@@ -101,7 +101,7 @@ final class th {
           } else {
             stackIn_48_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_47_0), ((StringBuilder) (Object) stackIn_47_1).append(stackIn_48_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_47_0), ((StringBuilder) (Object) stackIn_47_1).append(stackIn_48_2).append(')').toString());
         }
     }
 
@@ -117,7 +117,7 @@ final class th {
           ArchiveRequest.a(SoftwareRasterizer.field_i / 2, SoftwareRasterizer.field_b / 2, -116);
           GameEntity.a(param0.field_x, -29770, param1.field_r + param1.field_x, param1.field_x, param0.field_r + param0.field_x);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "th.B(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "th.B(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -151,7 +151,7 @@ final class th {
           var5.appendCrc32(var4, (byte) -3);
           var5.backpatchByteLength(-var4 + var5.position, (byte) 80);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "th.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "th.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -177,7 +177,7 @@ final class th {
           var1.drawHalfSize(0, 0);
           DefaultTextWidgetRenderer.b((byte) -58);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "th.C(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "th.C(" + param0 + ')');
         }
     }
 

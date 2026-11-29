@@ -29,7 +29,7 @@ final class kl extends IntrusiveNode {
         int stackIn_40_0 = 0;
         String stackIn_40_1 = null;
         boolean stackIn_41_2 = false;
-        qc stackIn_46_0 = null;
+        NineSliceFrame stackIn_46_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -40,7 +40,7 @@ final class kl extends IntrusiveNode {
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        qc var9 = null;
+        NineSliceFrame var9 = null;
         int var10 = 0;
         int var7Lifetime1;
         int var8Lifetime1;
@@ -120,7 +120,7 @@ final class kl extends IntrusiveNode {
               var9 = stackIn_46_0;
               var1_int = var1_int + Base37LoginCredentials.field_f;
               if (var9 != null) {
-                var9.a(true, var7Lifetime1 + (le.field_k << 1), IsaacRandom.field_a + (Base37LoginCredentials.field_h << 1), var1_int, var8Lifetime1 - le.field_k);
+                var9.drawFrame(true, var7Lifetime1 + (le.field_k << 1), IsaacRandom.field_a + (Base37LoginCredentials.field_h << 1), var1_int, var8Lifetime1 - le.field_k);
               }
               var1_int = var1_int + Base37LoginCredentials.field_h;
             }
@@ -136,7 +136,7 @@ final class kl extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var1), "kl.B(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var1), "kl.B(" + param0 + ')');
         }
     }
 
@@ -268,7 +268,7 @@ final class kl extends IntrusiveNode {
           } else {
             stackIn_73_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(',').append(param1).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(',').append(param1).append(')').toString());
         }
     }
 

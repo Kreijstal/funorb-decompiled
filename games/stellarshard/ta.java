@@ -30,13 +30,13 @@ final class ta extends IntrusiveNode {
         CipheredBitPacketBuffer.field_w = cj.field_c;
         ObjectCacheEntry.field_v = 0;
         nk.field_c = 0;
-        ValidationStatusWidget.field_L = new qd(2);
+        ValidationStatusWidget.field_L = new MenuSelectionState(2);
         if (param1 == 713) {
-          ValidationStatusWidget.field_L.a(PendingProgressQuery.findGameTabAt(1, ni.field_e, KeyHandler.field_a), -1, param0, false);
+          ValidationStatusWidget.field_L.resetSelectionMode(PendingProgressQuery.findGameTabAt(1, ni.field_e, KeyHandler.field_a), -1, param0, false);
           return;
         }
         ta.a(false, -126);
-        ValidationStatusWidget.field_L.a(PendingProgressQuery.findGameTabAt(1, ni.field_e, KeyHandler.field_a), -1, param0, false);
+        ValidationStatusWidget.field_L.resetSelectionMode(PendingProgressQuery.findGameTabAt(1, ni.field_e, KeyHandler.field_a), -1, param0, false);
     }
 
     public static void clearStaticReferences(boolean param0) {

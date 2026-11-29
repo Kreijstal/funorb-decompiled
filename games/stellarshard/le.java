@@ -25,7 +25,7 @@ final class le extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var1), "le.A(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var1), "le.A(" + param0 + ')');
         }
     }
 
@@ -37,7 +37,7 @@ final class le extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var1), "le.<init>()");
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var1), "le.<init>()");
         }
     }
 
@@ -439,7 +439,7 @@ final class le extends IntrusiveNode {
           }
           var2Lifetime75 = ImageProducerRasterBuffer.a(false, "freegameend");
           if (var2Lifetime75 != null) {
-            dd.field_i = GuestPlayConfirmationForm.a(param1 ^ 26949, var2Lifetime75);
+            HuffmanTextDecoder.field_i = GuestPlayConfirmationForm.a(param1 ^ 26949, var2Lifetime75);
           }
           var2Lifetime76 = ImageProducerRasterBuffer.a(false, "helpthang");
           if (null != var2Lifetime76) {
@@ -489,7 +489,7 @@ final class le extends IntrusiveNode {
           } else {
             stackIn_310_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_309_0), ((StringBuilder) (Object) stackIn_309_1).append(stackIn_310_2).append(',').append(param1).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_309_0), ((StringBuilder) (Object) stackIn_309_1).append(stackIn_310_2).append(',').append(param1).append(')').toString());
         }
     }
 

@@ -32,7 +32,7 @@ class DualLinkNode extends IntrusiveNode {
         try {
           GuestPlayConfirmationForm.field_H = -1;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "ah.EB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "ah.EB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

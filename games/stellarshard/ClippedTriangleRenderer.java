@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qa {
+final class ClippedTriangleRenderer {
     private static int[] field_j;
     private static int[] field_k;
     private static int field_s;
@@ -25,7 +25,7 @@ final class qa {
     private static int[] field_c;
     private static boolean field_l;
 
-    final static void a(int param0, int param1, int param2, int[] param3, int[] param4, int[] param5, int param6, int param7, int param8, int param9, int param10, int param11) {
+    final static void projectAndDrawTriangle(int param0, int param1, int param2, int[] param3, int[] param4, int[] param5, int param6, int param7, int param8, int param9, int param10, int param11) {
         Throwable decompiledCaughtException = null;
         int var12 = 0;
         int var13 = 0;
@@ -89,14 +89,14 @@ final class qa {
         field_k[2] = var16Lifetime2;
         field_u[2] = var17Lifetime2;
         try {
-          qa.a(var14 != 0, false, 0);
+          ClippedTriangleRenderer.cullBackFaceAndDraw(var14 != 0, false, 0);
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var18 = (Exception) (Object) decompiledCaughtException;
         }
     }
 
-    private final static void a() {
+    private final static void drawProjectedTriangle() {
         int var0 = 0;
         if (!field_i) {
           TriangleRasterizer.field_q = field_l;
@@ -119,10 +119,10 @@ final class qa {
           }
           return;
         }
-        qa.b();
+        ClippedTriangleRenderer.drawNearPlaneClippedTriangle();
     }
 
-    final static void a(int[] param0, int[] param1, int[] param2, int param3, int param4, int param5, int[] param6, int[] param7, int param8, int param9, int param10) {
+    final static void computeTriangleTextureBasis(int[] param0, int[] param1, int[] param2, int param3, int param4, int param5, int[] param6, int[] param7, int param8, int param9, int param10) {
         int var11 = param6[param8];
         int var12 = param7[param8];
         int var13 = param6[param9];
@@ -187,7 +187,7 @@ final class qa {
         field_p = null;
     }
 
-    private final static void b() {
+    private final static void drawNearPlaneClippedTriangle() {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -382,7 +382,7 @@ final class qa {
         }
     }
 
-    private final static void a(boolean param0, boolean param1, int param2) {
+    private final static void cullBackFaceAndDraw(boolean param0, boolean param1, int param2) {
         int var3;
         int var4;
         int var5;
@@ -429,7 +429,7 @@ final class qa {
             return;
           }
           field_i = true;
-          qa.a();
+          ClippedTriangleRenderer.drawProjectedTriangle();
           return;
         }
         if ((var3 - var4) * (field_a[2] - field_a[1]) - (field_a[0] - field_a[1]) * (var5 - var4) <= 0) {
@@ -446,7 +446,7 @@ final class qa {
         } else {
           field_l = true;
         }
-        qa.a();
+        ClippedTriangleRenderer.drawProjectedTriangle();
     }
 
     static {

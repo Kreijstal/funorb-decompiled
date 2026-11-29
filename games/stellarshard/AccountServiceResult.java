@@ -29,7 +29,7 @@ final class AccountServiceResult {
         try {
           var2 = bi.getCookieValue(param0, "jagex-last-login-method", 61);
           if (var2 == null) {
-            stackIn_4_0 = ma.field_m;
+            stackIn_4_0 = SavedRasterState.field_m;
             return stackIn_4_0;
           }
           var3 = jj.b(-1);
@@ -39,7 +39,7 @@ final class AccountServiceResult {
               if (param1 > -7) {
                 AccountServiceResult.resetStaticState((byte) 46);
               }
-              stackIn_14_0 = ma.field_m;
+              stackIn_14_0 = SavedRasterState.field_m;
               return stackIn_14_0;
             }
             var5 = var3[var4];
@@ -61,7 +61,7 @@ final class AccountServiceResult {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -116,7 +116,7 @@ final class AccountServiceResult {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 

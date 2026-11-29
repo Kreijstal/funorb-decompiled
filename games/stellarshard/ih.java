@@ -50,7 +50,7 @@ final class ih {
         if (TextHotspotBounds.field_m != null) {
           TextHotspotBounds.field_m.restoreWindowedSize(-1);
         }
-        qd.field_j.requestFocus();
+        MenuSelectionState.field_j.requestFocus();
     }
 
     final static boolean b(int param0) {

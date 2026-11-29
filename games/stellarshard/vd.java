@@ -23,8 +23,8 @@ final class vd {
           var1_int = 0;
           var2 = 0;
           while (PcmResampler.c(55)) {
-            LoginCredentialKind.field_i.a(0);
-            if (LoginCredentialKind.field_i.c(-107)) {
+            LoginCredentialKind.field_i.updateSelectionFromUpDownKeys(0);
+            if (LoginCredentialKind.field_i.isSelectionActivated(-107)) {
               var1_int = 1;
             }
             if (SectorCacheStore.field_f != 13) {
@@ -32,8 +32,8 @@ final class vd {
             }
             var2 = 1;
           }
-          LoginCredentialKind.field_i.a(KeyHandler.a(KeyHandler.field_a, ni.field_e, -94), KeyHandler.a(oc.field_e, FullscreenNoticeType.field_b, -119), -1);
-          if (LoginCredentialKind.field_i.c(-62)) {
+          LoginCredentialKind.field_i.updateMenuSelection(KeyHandler.a(KeyHandler.field_a, ni.field_e, -94), KeyHandler.a(oc.field_e, FullscreenNoticeType.field_b, -119), -1);
+          if (LoginCredentialKind.field_i.isSelectionActivated(-62)) {
             var1_int = 1;
           }
           var3 = 0;
@@ -55,7 +55,7 @@ final class vd {
             var4 = ih.correctedCurrentTimeMillis((byte) -98) - jj.field_p;
             var6 = (int)((-var4 + 10999L) / 1000L);
             if (0 >= var6) {
-              qc.a(5, true, 0);
+              NineSliceFrame.configureSessionMenu(5, true, 0);
               var3 = 2;
             }
           }
@@ -67,7 +67,7 @@ final class vd {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var1), "vd.A(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var1), "vd.A(" + param0 + ')');
         }
     }
 
@@ -154,7 +154,7 @@ final class vd {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(')').toString());
         }
     }
 

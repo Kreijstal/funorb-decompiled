@@ -15,7 +15,7 @@ final class rh {
         try {
           field_a = null;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "rh.B(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "rh.B(" + param0 + ')');
         }
     }
 
@@ -168,7 +168,7 @@ final class rh {
           } else {
             stackIn_69_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_68_0), ((StringBuilder) (Object) stackIn_68_1).append(stackIn_69_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_68_0), ((StringBuilder) (Object) stackIn_68_1).append(stackIn_69_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -184,7 +184,7 @@ final class rh {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2), "rh.A(" + param0 + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2), "rh.A(" + param0 + ',' + param1 + ')');
         }
     }
 

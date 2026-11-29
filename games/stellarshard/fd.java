@@ -38,7 +38,7 @@ final class fd extends si {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var3), "fd.E(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var3), "fd.E(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 

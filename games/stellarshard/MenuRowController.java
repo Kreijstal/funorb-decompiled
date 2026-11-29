@@ -118,7 +118,7 @@ abstract class MenuRowController {
         } else {
           if (0 == ArchiveNetworkClient.field_n) {
             this.field_f = false;
-            if (qc.field_a) {
+            if (NineSliceFrame.field_a) {
               var2 = this.findMenuRowAt((byte) 59, KeyHandler.field_a, ni.field_e);
               if (var2 != -1) {
                 this.field_l = var2;
@@ -142,7 +142,7 @@ abstract class MenuRowController {
           } else {
             if (!this.field_f) {
               this.field_f = false;
-              if (qc.field_a) {
+              if (NineSliceFrame.field_a) {
                 var2 = this.findMenuRowAt((byte) 59, KeyHandler.field_a, ni.field_e);
                 if (var2 != -1) {
                   this.field_l = var2;

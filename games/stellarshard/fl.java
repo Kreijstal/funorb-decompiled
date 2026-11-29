@@ -3,7 +3,7 @@
  */
 final class fl {
     static String field_c;
-    static dd field_b;
+    static HuffmanTextDecoder field_b;
     static int[] field_d;
     static int field_a;
 
@@ -38,7 +38,7 @@ final class fl {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(')').toString());
         }
     }
 

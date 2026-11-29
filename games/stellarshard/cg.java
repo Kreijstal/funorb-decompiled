@@ -13,7 +13,7 @@ final class cg {
           return;
         }
         BitmapFont var2 = (BitmapFont) null;
-        cg.a(-26, (qc) null, -94, -80, -18, 102, -121, (qc) null, (BitmapFont) null, (byte) 5, 41, -60, 79, (qc) null, -121, 122, 103, 36, 121, (BitmapFont) null, 37);
+        cg.a(-26, (NineSliceFrame) null, -94, -80, -18, 102, -121, (NineSliceFrame) null, (BitmapFont) null, (byte) 5, 41, -60, 79, (NineSliceFrame) null, -121, 122, 103, 36, 121, (BitmapFont) null, 37);
         sf.field_f.replaceContent(new GuestPlayConfirmationForm(), 23143);
     }
 
@@ -29,7 +29,7 @@ final class cg {
         field_b = null;
     }
 
-    final static void a(int param0, qc param1, int param2, int param3, int param4, int param5, int param6, qc param7, BitmapFont param8, byte param9, int param10, int param11, int param12, qc param13, int param14, int param15, int param16, int param17, int param18, BitmapFont param19, int param20) {
+    final static void a(int param0, NineSliceFrame param1, int param2, int param3, int param4, int param5, int param6, NineSliceFrame param7, BitmapFont param8, byte param9, int param10, int param11, int param12, NineSliceFrame param13, int param14, int param15, int param16, int param17, int param18, BitmapFont param19, int param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -88,7 +88,7 @@ final class cg {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param20).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param20).append(')').toString());
         }
     }
 
@@ -135,7 +135,7 @@ final class cg {
             } else {
               stackIn_10_2 = "{...}";
             }
-            throw ma.a((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+            throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

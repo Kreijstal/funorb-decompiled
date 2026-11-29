@@ -88,7 +88,7 @@ final class od extends DualLinkNode {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -149,7 +149,7 @@ final class od extends DualLinkNode {
                 this.field_x = new int[var4_int][];
                 for (var5 = 0; var5 < var4_int; var5++) {
                   var6 = param0.readUnsignedShort((byte) 54);
-                  var7 = ByteArrayPoolSupport.a(var6, (byte) 8);
+                  var7 = ByteArrayPoolSupport.findQuickChatParameterType(var6, (byte) 8);
                   if (var7 != null) {
                     this.field_t[var5] = var6;
                     array$0 = new int[var7.field_c];
@@ -182,7 +182,7 @@ final class od extends DualLinkNode {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 

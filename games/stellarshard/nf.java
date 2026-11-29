@@ -84,7 +84,7 @@ final class nf extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var1), "nf.B(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var1), "nf.B(" + param0 + ')');
         }
     }
 
@@ -102,7 +102,7 @@ final class nf extends IntrusiveNode {
           this.field_u = 65535 & fieldTemp$0;
           this.field_p = param3;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "nf.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "nf.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ')');
         }
     }
 

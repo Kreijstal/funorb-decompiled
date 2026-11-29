@@ -4,7 +4,7 @@
 final class StrongObjectCacheEntry extends ObjectCacheEntry {
     static ResourceArchive field_G;
     static String[] field_x;
-    static qc field_y;
+    static NineSliceFrame field_y;
     static int field_A;
     static int field_C;
     static String field_z;
@@ -33,7 +33,7 @@ final class StrongObjectCacheEntry extends ObjectCacheEntry {
         try {
           this.field_B = param0;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "ld.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "ld.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

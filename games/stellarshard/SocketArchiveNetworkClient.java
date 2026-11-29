@@ -280,7 +280,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             } else {
               stackIn_101_2 = "{...}";
             }
-            throw ma.a((Throwable) ((Object) stackIn_97_0), ((StringBuilder) (Object) stackIn_100_1).append(stackIn_101_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+            throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_97_0), ((StringBuilder) (Object) stackIn_100_1).append(stackIn_101_2).append(',').append(param4).append(',').append(param5).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -638,7 +638,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             } else {
               stackIn_25_2 = "{...}";
             }
-            throw ma.a((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param2).append(')').toString());
+            throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -717,13 +717,13 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             DialogMessagePane.field_E != null &&
             DialogMessagePane.field_E.ensureIndexLoaded((byte) -36) &&
             DialogMessagePane.field_E.tryLoadGroupByName("benefits", (byte) -109)) {
-            tk.field_c = qd.a(Base37LoginCredentials.field_g, "headline", "benefits", (byte) 81);
-            ValidatedTextField.field_T = qd.a(Base37LoginCredentials.field_g, "blurbpane", "benefits", (byte) 78);
-            MouseWheelInput.field_a = qd.a(Base37LoginCredentials.field_g, "button", "benefits", (byte) 78);
-            dd.field_a = qd.a(Base37LoginCredentials.field_g, "signup_text", "benefits", (byte) 57);
-            IsaacRandom.field_e = qd.a(Base37LoginCredentials.field_g, "menu_text", "benefits", (byte) 42);
-            ModalDialog.field_F = qd.a(Base37LoginCredentials.field_g, "button_frame", "benefits", (byte) 59);
-            MatchingFieldValidator.field_l = qd.a(Base37LoginCredentials.field_g, "arrow", "benefits", (byte) 118);
+            tk.field_c = MenuSelectionState.loadNamedRgbSprite(Base37LoginCredentials.field_g, "headline", "benefits", (byte) 81);
+            ValidatedTextField.field_T = MenuSelectionState.loadNamedRgbSprite(Base37LoginCredentials.field_g, "blurbpane", "benefits", (byte) 78);
+            MouseWheelInput.field_a = MenuSelectionState.loadNamedRgbSprite(Base37LoginCredentials.field_g, "button", "benefits", (byte) 78);
+            HuffmanTextDecoder.field_a = MenuSelectionState.loadNamedRgbSprite(Base37LoginCredentials.field_g, "signup_text", "benefits", (byte) 57);
+            IsaacRandom.field_e = MenuSelectionState.loadNamedRgbSprite(Base37LoginCredentials.field_g, "menu_text", "benefits", (byte) 42);
+            ModalDialog.field_F = MenuSelectionState.loadNamedRgbSprite(Base37LoginCredentials.field_g, "button_frame", "benefits", (byte) 59);
+            MatchingFieldValidator.field_l = MenuSelectionState.loadNamedRgbSprite(Base37LoginCredentials.field_g, "arrow", "benefits", (byte) 118);
             IndexedSpriteState.field_h = (BitmapFont) ((Object) EditableTextField.a("benefits", "large_font", Base37LoginCredentials.field_g, -109, DialogMessagePane.field_E));
             fj.field_f = (BitmapFont) ((Object) EditableTextField.a("benefits", "small_font", Base37LoginCredentials.field_g, -116, DialogMessagePane.field_E));
             var27 = SoftwareRasterizer.field_a;
@@ -754,7 +754,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               IntrusiveDeque.a(DraggableWidgetContainer.field_C[var7], 1, 0, DraggableWidgetContainer.field_C[var7].field_y, 3, 0, DraggableWidgetContainer.field_C[var7].field_v, true);
             }
             pk.field_d = null;
-            q.field_b = dd.field_a.copy();
+            q.field_b = HuffmanTextDecoder.field_a.copy();
             q.field_b.bindAsRenderTarget();
             ob.a(117, 0, 64, SoftwareRasterizer.field_i, SoftwareRasterizer.field_b * 2 / 3, 0);
             SoftwareRasterizer.setRasterBuffer(var27, var2, var3);
@@ -887,7 +887,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           if (null != MouseWheelInput.field_a &&
             null != ModalDialog.field_F) {
             MouseWheelInput.field_a.draw(231, 390);
-            var2_ref_pb = dd.field_a;
+            var2_ref_pb = HuffmanTextDecoder.field_a;
             if (ValidationStatusWidget.field_L.field_f == 0) {
               var2_ref_pb = q.field_b;
             }
@@ -959,7 +959,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var1), "wj.H(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var1), "wj.H(" + param0 + ')');
         }
     }
 

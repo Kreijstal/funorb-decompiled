@@ -69,7 +69,7 @@ final class ni {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param3).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -97,7 +97,7 @@ final class ni {
               var3_int = param1;
             }
             var4 = new byte[var3_int];
-            param2.position = param2.position + fl.field_b.a(param2.payload, param2.position, 0, var4, var3_int, true);
+            param2.position = param2.position + fl.field_b.decodeHuffmanBytes(param2.payload, param2.position, 0, var4, var3_int, true);
             var5 = AgeValidator.decodeCp1252String(var3_int, (byte) 122, 0, var4);
             stackIn_7_0 = var5;
             return stackIn_7_0;
@@ -117,7 +117,7 @@ final class ni {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -171,7 +171,7 @@ final class ni {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param2).append(')').toString());
         }
     }
 

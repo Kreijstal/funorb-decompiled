@@ -32,7 +32,7 @@ final class lg {
           }
           for (var2_int = 0; param1.length() > var2_int; var2_int++) {
             var3 = param1.charAt(var2_int);
-            if (!qc.a(-1750942672, (char) var3) &&
+            if (!NineSliceFrame.isAsciiLetter(-1750942672, (char) var3) &&
               !bh.isAsciiDigit(-1, (char) var3)) {
               return true;
             }
@@ -48,7 +48,7 @@ final class lg {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 

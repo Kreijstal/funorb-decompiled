@@ -132,7 +132,7 @@ final class LevelScreen extends MenuRowController {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2), "ij.I(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2), "ij.I(" + param0 + ')');
         }
     }
 
@@ -178,7 +178,7 @@ final class LevelScreen extends MenuRowController {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var4), "ij.J(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var4), "ij.J(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -340,7 +340,7 @@ final class LevelScreen extends MenuRowController {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var7 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var7), "ij.K(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var7), "ij.K(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -396,7 +396,7 @@ final class LevelScreen extends MenuRowController {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var3), "ij.B(" + param0 + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var3), "ij.B(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -657,7 +657,7 @@ final class LevelScreen extends MenuRowController {
                                   nd.a(-26621, DualLinkDequeIterator.field_e);
                                   DualLinkDequeIterator.field_e.exitFullscreen(DebouncedFieldValidator.field_d, -105);
                                   DualLinkDequeIterator.field_e = null;
-                                  qd.field_j.requestFocus();
+                                  MenuSelectionState.field_j.requestFocus();
                                   decompiledFrameRemainder0 = (var4 != 0);
                                 }
                               }
@@ -710,7 +710,7 @@ final class LevelScreen extends MenuRowController {
                               nd.a(-26621, DualLinkDequeIterator.field_e);
                               DualLinkDequeIterator.field_e.exitFullscreen(DebouncedFieldValidator.field_d, -104);
                               DualLinkDequeIterator.field_e = null;
-                              qd.field_j.requestFocus();
+                              MenuSelectionState.field_j.requestFocus();
                             }
                             df.openQuitPage(false, EmailLoginCredentials.getActiveApplet((byte) -93));
                           }
@@ -724,7 +724,7 @@ final class LevelScreen extends MenuRowController {
                             nd.a(-26621, DualLinkDequeIterator.field_e);
                             DualLinkDequeIterator.field_e.exitFullscreen(DebouncedFieldValidator.field_d, -104);
                             DualLinkDequeIterator.field_e = null;
-                            qd.field_j.requestFocus();
+                            MenuSelectionState.field_j.requestFocus();
                           }
                           df.openQuitPage(false, EmailLoginCredentials.getActiveApplet((byte) -93));
                         }
@@ -737,7 +737,7 @@ final class LevelScreen extends MenuRowController {
                   nd.a(-26621, DualLinkDequeIterator.field_e);
                   DualLinkDequeIterator.field_e.exitFullscreen(DebouncedFieldValidator.field_d, -104);
                   DualLinkDequeIterator.field_e = null;
-                  qd.field_j.requestFocus();
+                  MenuSelectionState.field_j.requestFocus();
                 }
                 df.openQuitPage(false, EmailLoginCredentials.getActiveApplet((byte) -93));
               }
@@ -790,7 +790,7 @@ final class LevelScreen extends MenuRowController {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var3), "ij.F(" + param0 + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var3), "ij.F(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -831,7 +831,7 @@ final class LevelScreen extends MenuRowController {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -986,7 +986,7 @@ final class LevelScreen extends MenuRowController {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var5), "ij.E(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var5), "ij.E(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -1041,7 +1041,7 @@ final class LevelScreen extends MenuRowController {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var3), "ij.A(" + param0 + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var3), "ij.A(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -1086,7 +1086,7 @@ final class LevelScreen extends MenuRowController {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var3), "ij.D(" + param0 + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var3), "ij.D(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -1140,7 +1140,7 @@ final class LevelScreen extends MenuRowController {
           } else {
             stackIn_46_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_45_0), ((StringBuilder) (Object) stackIn_45_1).append(stackIn_46_2).append(',').append(param6).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_45_0), ((StringBuilder) (Object) stackIn_45_1).append(stackIn_46_2).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -1195,7 +1195,7 @@ final class LevelScreen extends MenuRowController {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
@@ -1824,7 +1824,7 @@ final class LevelScreen extends MenuRowController {
                           uf.field_g.draw(132, var9Lifetime2);
                         }
                         var9Lifetime2 = var9Lifetime2 + qj.field_a.field_N;
-                        qj.field_a.drawParagraph(WidgetThemeAndTooltipStyle.field_t[var7Lifetime2] + "<br><br>" + bb.field_h + ArchiveProvider.field_d[var7Lifetime2] + "<br><br>" + dd.field_b + LoginIdentifier.field_d[var7Lifetime2], 280, -qj.field_a.field_N + var9Lifetime2, 228, 92, 10742263, -1, 1, 1, 2 + qj.field_a.field_N);
+                        qj.field_a.drawParagraph(WidgetThemeAndTooltipStyle.field_t[var7Lifetime2] + "<br><br>" + bb.field_h + ArchiveProvider.field_d[var7Lifetime2] + "<br><br>" + HuffmanTextDecoder.field_b + LoginIdentifier.field_d[var7Lifetime2], 280, -qj.field_a.field_N + var9Lifetime2, 228, 92, 10742263, -1, 1, 1, 2 + qj.field_a.field_N);
                         var10Lifetime1 = LoginIdentifier.field_d[var7Lifetime2];
                         var11 = 0;
                         while (var10Lifetime1 > var11) {
@@ -1866,7 +1866,7 @@ final class LevelScreen extends MenuRowController {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2_ref), "ij.C(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2_ref), "ij.C(" + param0 + ')');
         }
     }
 

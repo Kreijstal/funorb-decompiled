@@ -26,10 +26,10 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
             this.field_u.paintWidget(true, param3, param2, (UiWidget) (this), 4549);
           }
           var5 = new IntrusiveDequeCursor(this.field_y);
-          var6 = (UiWidget) (var5.a((byte) -83));
+          var6 = (UiWidget) (var5.last((byte) -83));
           while (var6 != null) {
             var6.drawWidget(param0, (byte) -57, param2 + this.field_k, param3 + this.field_w);
-            var6 = (UiWidget) (var5.a(-49));
+            var6 = (UiWidget) (var5.previous(-49));
             if (var7 != 0) {
               return;
             }
@@ -41,7 +41,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5_ref = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var5_ref), "g.L(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var5_ref), "g.L(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -58,7 +58,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2), "g.R(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2), "g.R(" + param0 + ')');
         }
     }
 
@@ -76,11 +76,11 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         try {
           var8 = 42 % ((param1 + 50) / 57);
           var7 = new IntrusiveDequeCursor(this.field_y);
-          var9 = (UiWidget) (var7.b((byte) 122));
+          var9 = (UiWidget) (var7.first((byte) 122));
           while (var9 != null) {
             if (var9.isLinked(48)) {
               var9.pointerReleased(param0, 97, param2, this.field_w + param3, param4 + this.field_k, param5);
-              var9 = (UiWidget) (var7.a(true));
+              var9 = (UiWidget) (var7.next(true));
               if (var10 == 0) {
                 continue;
               }
@@ -98,7 +98,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -120,7 +120,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (param0 != -2147483648) {
             this.field_y = (IntrusiveDeque) null;
           }
-          var4 = (UiWidget) (var3.b((byte) 120));
+          var4 = (UiWidget) (var3.first((byte) 120));
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (null == var4))) {
             stackOut_6_0 = var4.takeFocus(-2147483648, param1);
@@ -130,7 +130,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
               if (stackIn_7_0) {
                 return true;
               }
-              var4 = (UiWidget) (var3.a(true));
+              var4 = (UiWidget) (var3.next(true));
               continue;
             }
             break;
@@ -149,7 +149,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 
@@ -169,11 +169,11 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
             this.refreshChildLayouts(111);
           }
           var5 = new IntrusiveDequeCursor(this.field_y);
-          var6 = (UiWidget) (var5.b((byte) 126));
+          var6 = (UiWidget) (var5.first((byte) 126));
           while (null != var6) {
             if (var6.isLinked(48)) {
               var6.updatePointer(this.field_k + param0, false, param2 + this.field_w, param3);
-              var6 = (UiWidget) (var5.a(true));
+              var6 = (UiWidget) (var5.next(true));
               if (var7 == 0) {
                 continue;
               }
@@ -191,7 +191,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -206,7 +206,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         var4 = stellarshard.field_B;
         try {
           var2 = new IntrusiveDequeCursor(this.field_y);
-          var3 = (UiWidget) (var2.b((byte) 123));
+          var3 = (UiWidget) (var2.first((byte) 123));
           if (param0 != -45) {
             this.focusNextChild((UiWidget) null, (byte) 114);
           }
@@ -215,7 +215,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
               stackIn_7_0 = var3;
               return stackIn_7_0;
             }
-            var3 = (UiWidget) (var2.a(true));
+            var3 = (UiWidget) (var2.next(true));
             if (var4 == 0) {
               continue;
             }
@@ -226,7 +226,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2_ref), "g.BB(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2_ref), "g.BB(" + param0 + ')');
         }
     }
 
@@ -245,7 +245,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         var10 = stellarshard.field_B;
         try {
           var8 = new IntrusiveDequeCursor(this.field_y);
-          var9 = (UiWidget) (var8.b((byte) 125));
+          var9 = (UiWidget) (var8.first((byte) 125));
           scanLoop1: while (true) {
             if (var9 != null) {
               stackOut_3_0 = var9.isLinked(48);
@@ -259,7 +259,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                   var9.handleWheel(param0, param1, param2, param3, 90, param5, param6)) {
                   return true;
                 }
-                var9 = (UiWidget) (var8.a(true));
+                var9 = (UiWidget) (var8.next(true));
                 continue;
               }
             }
@@ -280,7 +280,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -319,7 +319,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -343,7 +343,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (param0 != 29657) {
             this.getMaximumRenderLayer(true);
           }
-          var6_ref_rj = (UiWidget) (var5.b((byte) 119));
+          var6_ref_rj = (UiWidget) (var5.first((byte) 119));
           scanLoop1: while (true) {
             if (var6_ref_rj != null) {
               stackOut_6_0 = var6_ref_rj.isLinked(48);
@@ -357,7 +357,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                   var6_ref_rj.handleKey(29657, param1, param2, param3)) {
                   return true;
                 }
-                var6_ref_rj = (UiWidget) (var5.a(true));
+                var6_ref_rj = (UiWidget) (var5.next(true));
                 continue;
               }
             }
@@ -384,7 +384,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           } else {
             stackIn_36_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(')').toString());
         }
     }
 
@@ -406,7 +406,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
             return false;
           }
           var8 = new IntrusiveDequeCursor(this.field_y);
-          var9 = (UiWidget) (var8.b((byte) 117));
+          var9 = (UiWidget) (var8.first((byte) 117));
           scanLoop1: while (true) {
             if (var9 != null) {
               stackOut_6_0 = var9.isLinked(48);
@@ -419,7 +419,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 if (var9.pointerPressed(param0, param1, param2, param3, this.field_w + param4, (byte) 59, param6 + this.field_k)) {
                   return true;
                 }
-                var9 = (UiWidget) (var8.a(true));
+                var9 = (UiWidget) (var8.next(true));
                 continue;
               }
             }
@@ -437,7 +437,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -450,10 +450,10 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         var4 = stellarshard.field_B;
         try {
           var2 = new IntrusiveDequeCursor(this.field_y);
-          var3 = (UiWidget) (var2.b((byte) 115));
+          var3 = (UiWidget) (var2.first((byte) 115));
           while (null != var3) {
             var3.refreshLayout(0);
-            var3 = (UiWidget) (var2.a(true));
+            var3 = (UiWidget) (var2.next(true));
             if (var4 != 0) {
               return;
             }
@@ -465,7 +465,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) runtimeException), "g.AB(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "g.AB(" + param0 + ')');
         }
     }
 
@@ -493,7 +493,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           }
           var4 = 73 / ((param1 - 17) / 38);
           var3 = new IntrusiveDequeCursor(this.field_y);
-          var5 = (UiWidget) (var3.b((byte) 125));
+          var5 = (UiWidget) (var3.first((byte) 125));
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (var5 == null))) {
             stackOut_8_0 = var5.isFocused(0);
@@ -502,8 +502,8 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
             if (var8 == 0) {
               if (stackIn_9_0) {
                 var6 = new IntrusiveDequeCursor(this.field_y);
-                var6.b(4993, var5);
-                var7 = (UiWidget) (var6.a(true));
+                var6.startForwardAt(4993, var5);
+                var7 = (UiWidget) (var6.next(true));
                 while (var7 != null) {
                   stackOut_14_0 = var7.takeFocus(-2147483648, param0);
                   stackIn_23_0 = stackOut_14_0;
@@ -511,10 +511,10 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                   if (stackIn_15_0) {
                     return true;
                   }
-                  var7 = (UiWidget) (var6.a(true));
+                  var7 = (UiWidget) (var6.next(true));
                 }
               }
-              var5 = (UiWidget) (var3.a(true));
+              var5 = (UiWidget) (var3.next(true));
               continue;
             }
             break;
@@ -533,7 +533,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param1).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -1545,7 +1545,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(124, "invaliduserorpass");
                 if (null != var2) {
-                  dd.field_f = GuestPlayConfirmationForm.a(0, var2);
+                  HuffmanTextDecoder.field_f = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(105, "pleasetryagain");
                 if (var2 != null) {
@@ -2003,7 +2003,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(90, "login_email");
                 if (null != var2) {
-                  dd.field_h = GuestPlayConfirmationForm.a(0, var2);
+                  HuffmanTextDecoder.field_h = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(87, "login_username_tooltip");
                 if (null != var2) {
@@ -2295,7 +2295,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(125, "waitingfor_soundeffects");
                 if (var2 != null) {
-                  ma.field_o = GuestPlayConfirmationForm.a(param1 - 1, var2);
+                  SavedRasterState.field_o = GuestPlayConfirmationForm.a(param1 - 1, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(117, "waitingfor_music");
                 if (var2 != null) {
@@ -2343,7 +2343,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(110, "loading_music");
                 if (var2 != null) {
-                  qd.field_e = GuestPlayConfirmationForm.a(0, var2);
+                  MenuSelectionState.field_e = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(87, "loading_instruments");
                 if (var2 != null) {
@@ -2797,7 +2797,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(87, "orbcoins");
                 if (null != var2) {
-                  dd.field_b = GuestPlayConfirmationForm.a(0, var2);
+                  HuffmanTextDecoder.field_b = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = LocalizedTextAndPacketSupport.readNamedGameTextBytes(95, "orbpoints_colon");
                 if (var2 != null) {
@@ -3564,7 +3564,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                   } else {
                     stackIn_2618_2 = "{...}";
                   }
-                  throw ma.a((Throwable) ((Object) stackIn_2617_0), ((StringBuilder) (Object) stackIn_2617_1).append(stackIn_2618_2).append(',').append(param1).append(')').toString());
+                  throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_2617_0), ((StringBuilder) (Object) stackIn_2617_1).append(stackIn_2618_2).append(',').append(param1).append(')').toString());
                 }
             }
         }
@@ -3580,7 +3580,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         try {
           this.refreshChildLayouts(param4 ^ -24025);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "g.CA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "g.CA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -3602,7 +3602,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         var8 = stellarshard.field_B;
         try {
           var5 = new IntrusiveDequeCursor(this.field_y);
-          var6 = (UiWidget) (var5.b((byte) 115));
+          var6 = (UiWidget) (var5.first((byte) 115));
           scanLoop1: while (true) {
             if (null != var6) {
               discarded$2 = param2.append('\n');
@@ -3616,7 +3616,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 var7++;
               }
               var6.appendDebugTree(param0 + 1, false, param2, param3);
-              var6 = (UiWidget) (var5.a(true));
+              var6 = (UiWidget) (var5.next(true));
               continue scanLoop1;
             }
             stackIn_13_0 = param1;
@@ -3642,7 +3642,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 
@@ -3658,10 +3658,10 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (!param0) {
             this.handleWheel(-114, -125, (UiWidget) null, -28, 57, -83, 71);
           }
-          var3 = (UiWidget) (var2.b((byte) 120));
+          var3 = (UiWidget) (var2.first((byte) 120));
           while (var3 != null) {
             var3.blur(true);
-            var3 = (UiWidget) (var2.a(true));
+            var3 = (UiWidget) (var2.next(true));
             if (var4 != 0) {
               return;
             }
@@ -3670,7 +3670,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) runtimeException), "g.V(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "g.V(" + param0 + ')');
         }
     }
 
@@ -3689,7 +3689,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
             field_z = (li) null;
           }
           var2 = new IntrusiveDequeCursor(this.field_y);
-          var3 = (UiWidget) (var2.b((byte) 122));
+          var3 = (UiWidget) (var2.first((byte) 122));
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (var3 == null))) {
             var4 = var3.getTooltipText(param0 ^ 0);
@@ -3699,7 +3699,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 stackIn_11_0 = var4;
                 return stackIn_11_0;
               }
-              var3 = (UiWidget) (var2.a(true));
+              var3 = (UiWidget) (var2.next(true));
               continue;
             }
             break;
@@ -3711,7 +3711,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2_ref), "g.O(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2_ref), "g.O(" + param0 + ')');
         }
     }
 
@@ -3737,7 +3737,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -3766,7 +3766,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
             return false;
           }
           var3 = new IntrusiveDequeCursor(this.field_y);
-          var4 = (UiWidget) (var3.a((byte) -120));
+          var4 = (UiWidget) (var3.last((byte) -120));
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (var4 == null))) {
             stackOut_9_0 = var4.isFocused(0);
@@ -3775,8 +3775,8 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
             if (var7 == 0) {
               if (stackIn_10_0) {
                 var5 = new IntrusiveDequeCursor(this.field_y);
-                var5.a(-25888, var4);
-                var6 = (UiWidget) (var5.a(69));
+                var5.startBackwardAt(-25888, var4);
+                var6 = (UiWidget) (var5.previous(69));
                 while (var6 != null) {
                   stackOut_18_0 = var6.takeFocus(-2147483648, param0);
                   stackIn_28_0 = stackOut_18_0;
@@ -3784,10 +3784,10 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                   if (stackIn_19_0) {
                     return true;
                   }
-                  var6 = (UiWidget) (var5.a(106));
+                  var6 = (UiWidget) (var5.previous(106));
                 }
               }
-              var4 = (UiWidget) (var3.a(103));
+              var4 = (UiWidget) (var3.previous(103));
               continue;
             }
             break;
@@ -3806,7 +3806,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param1).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -3823,7 +3823,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var1), "g.VA(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var1), "g.VA(" + param0 + ')');
         }
     }
 
@@ -3847,7 +3847,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           }
           var2_int = 0;
           var3 = new IntrusiveDequeCursor(this.field_y);
-          var4 = (UiWidget) (var3.b((byte) 116));
+          var4 = (UiWidget) (var3.first((byte) 116));
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (var4 == null))) {
             var5 = var4.getMaximumRenderLayer(false);
@@ -3858,7 +3858,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
               }
               stackIn_14_0 = var3;
               stackIn_15_1 = !(param0);
-              var4 = (UiWidget) (((IntrusiveDequeCursor) (Object) stackIn_14_0).a(stackIn_15_1));
+              var4 = (UiWidget) (((IntrusiveDequeCursor) (Object) stackIn_14_0).next(stackIn_15_1));
               continue;
             }
             break;
@@ -3870,7 +3870,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2), "g.NA(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2), "g.NA(" + param0 + ')');
         }
     }
 

@@ -44,7 +44,7 @@ abstract class IndexedSpriteState {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var1_ref), "o.F(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var1_ref), "o.F(" + param0 + ')');
         }
     }
 
@@ -308,7 +308,7 @@ abstract class IndexedSpriteState {
           } else {
             stackIn_65_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_64_0), ((StringBuilder) (Object) stackIn_64_1).append(stackIn_65_2).append(',').append(param1).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_64_0), ((StringBuilder) (Object) stackIn_64_1).append(stackIn_65_2).append(',').append(param1).append(')').toString());
         }
     }
 

@@ -43,7 +43,7 @@ final class WeightedObjectCache {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2_ref), "wa.G(" + param0 + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2_ref), "wa.G(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -69,7 +69,7 @@ final class WeightedObjectCache {
           }
           this.putWeighted(-123, 1, param1, param0);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "wa.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "wa.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -87,15 +87,15 @@ final class WeightedObjectCache {
           this.remove(param2, (byte) 110);
           this.field_d = this.field_d - param1;
           while (0 > this.field_d) {
-            var6 = (ObjectCacheEntry) (this.field_f.b((byte) 103));
+            var6 = (ObjectCacheEntry) (this.field_f.removeFirst((byte) 103));
             this.removeEntry(var6, (byte) 124);
           }
           var6_ref = new StrongObjectCacheEntry(param3, param1);
           this.field_a.put((byte) 30, var6_ref, param2);
-          this.field_f.a(true, var6_ref);
+          this.field_f.addLast(true, var6_ref);
           ((ObjectCacheEntry) ((Object) var6_ref)).field_o = 0L;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "wa.D(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "wa.D(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -115,7 +115,7 @@ final class WeightedObjectCache {
         if (var7.isSoftReference(0)) {
           var6 = new StrongObjectCacheEntry(var5, var7.field_u);
           this.field_a.put((byte) 81, var6, var7.key);
-          this.field_f.a(true, var6);
+          this.field_f.addLast(true, var6);
           ((ObjectCacheEntry) ((Object) var6)).field_o = 0L;
           var7.unlink(20);
           var7.unlinkSecondary((byte) 36);
@@ -125,7 +125,7 @@ final class WeightedObjectCache {
           }
           return var5;
         }
-        this.field_f.a(true, var7);
+        this.field_f.addLast(true, var7);
         var7.field_o = 0L;
         if (param1 != 58) {
           this.field_a = (IterableNodeHashTable) null;
@@ -145,7 +145,7 @@ final class WeightedObjectCache {
             this.field_d = this.field_d + param0.field_u;
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "wa.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "wa.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

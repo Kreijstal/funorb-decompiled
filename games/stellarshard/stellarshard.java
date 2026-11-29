@@ -30,7 +30,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           field_L = null;
           field_E = null;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "stellarshard.DB(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "stellarshard.DB(" + param0 + ')');
         }
     }
 
@@ -47,7 +47,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var3), "stellarshard.D(" + param0 + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var3), "stellarshard.D(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -66,7 +66,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var4), "stellarshard.B(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var4), "stellarshard.B(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -81,7 +81,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var3), "stellarshard.A(" + param0 + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var3), "stellarshard.A(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -128,7 +128,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2), "stellarshard.BB(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2), "stellarshard.BB(" + param0 + ')');
         }
     }
 
@@ -151,7 +151,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2), "stellarshard.VA(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2), "stellarshard.VA(" + param0 + ')');
         }
     }
 
@@ -166,7 +166,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var3), "stellarshard.E(" + param0 + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var3), "stellarshard.E(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -277,13 +277,13 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                     var30 = 5 * var28 + var27Lifetime1;
                     var31 = var28 * 5 + (var27Lifetime1 + 1);
                     var32 = 1 + var27Lifetime1 + 5 * (1 + var28);
-                    qa.a(uf.field_c, fd.field_qb, AccountRequestState.field_a, var32, var30, var31, var21, var22, var26, var23, var24);
-                    qa.a(0, 2, var29, uf.field_c, fd.field_qb, AccountRequestState.field_a, var32, var30, var31, 128, 128, 128);
+                    ClippedTriangleRenderer.computeTriangleTextureBasis(uf.field_c, fd.field_qb, AccountRequestState.field_a, var32, var30, var31, var21, var22, var26, var23, var24);
+                    ClippedTriangleRenderer.projectAndDrawTriangle(0, 2, var29, uf.field_c, fd.field_qb, AccountRequestState.field_a, var32, var30, var31, 128, 128, 128);
                     var30Lifetime1 = var27Lifetime1 + 5 * var28;
                     var32Lifetime1 = (1 + var28) * 5 + var27Lifetime1;
                     var31Lifetime1 = (1 + var28) * 5 + (var27Lifetime1 + 1);
-                    qa.a(uf.field_c, fd.field_qb, AccountRequestState.field_a, var32Lifetime1, var30Lifetime1, var31Lifetime1, var21, var22, var25, var23, var26);
-                    qa.a(0, 2, var29, uf.field_c, fd.field_qb, AccountRequestState.field_a, var32Lifetime1, var30Lifetime1, var31Lifetime1, 128, 128, 128);
+                    ClippedTriangleRenderer.computeTriangleTextureBasis(uf.field_c, fd.field_qb, AccountRequestState.field_a, var32Lifetime1, var30Lifetime1, var31Lifetime1, var21, var22, var25, var23, var26);
+                    ClippedTriangleRenderer.projectAndDrawTriangle(0, 2, var29, uf.field_c, fd.field_qb, AccountRequestState.field_a, var32Lifetime1, var30Lifetime1, var31Lifetime1, 128, 128, 128);
                     var28++;
                   }
                   var27Lifetime1++;
@@ -300,7 +300,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) runtimeException), "stellarshard.IB(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "stellarshard.IB(" + param0 + ')');
         }
     }
 
@@ -324,21 +324,21 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           stackIn_6_1 = 119;
           stackIn_7_2 = (DualLinkDequeIterator.field_e != null);
           this.serviceFramework(stackIn_6_1, stackIn_7_2);
-          if (qd.field_h) {
+          if (MenuSelectionState.field_h) {
             this.openGameArchivesAndLoadText(122);
-            qd.field_h = false;
+            MenuSelectionState.field_h = false;
           }
           if (DualLinkDequeIterator.field_e != null &&
             DualLinkDequeIterator.field_e.focusLost) {
             ke.a(4);
             nd.a(-26621, DualLinkDequeIterator.field_e);
             DualLinkDequeIterator.field_e.exitFullscreen(DebouncedFieldValidator.field_d, -57);
-            qd.field_j.requestFocus();
+            MenuSelectionState.field_j.requestFocus();
             DualLinkDequeIterator.field_e = null;
           }
-          if (ByteArrayPoolSupport.b(122)) {
+          if (ByteArrayPoolSupport.shouldContinueClientStartup(122)) {
             this.k(-11);
-            if (!IntHashTable.a(25424)) {
+            if (!IntHashTable.isMainUiReady(25424)) {
               return;
             }
             this.loadPendingGameResources(false, (byte) -81);
@@ -402,7 +402,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                         nd.a(-26621, DualLinkDequeIterator.field_e);
                         DualLinkDequeIterator.field_e.exitFullscreen(DebouncedFieldValidator.field_d, -71);
                         DualLinkDequeIterator.field_e = null;
-                        qd.field_j.requestFocus();
+                        MenuSelectionState.field_j.requestFocus();
                       default:
                         break;
                       case 2364824:
@@ -415,7 +415,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                           nd.a(-26621, DualLinkDequeIterator.field_e);
                           DualLinkDequeIterator.field_e.exitFullscreen(DebouncedFieldValidator.field_d, -15);
                           DualLinkDequeIterator.field_e = null;
-                          qd.field_j.requestFocus();
+                          MenuSelectionState.field_j.requestFocus();
                         }
                         df.openQuitPage(false, EmailLoginCredentials.getActiveApplet((byte) -84));
                         break;
@@ -434,7 +434,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                     nd.a(-26621, DualLinkDequeIterator.field_e);
                     DualLinkDequeIterator.field_e.exitFullscreen(DebouncedFieldValidator.field_d, -15);
                     DualLinkDequeIterator.field_e = null;
-                    qd.field_j.requestFocus();
+                    MenuSelectionState.field_j.requestFocus();
                   }
                   if (var2_int == 3) {
                     this.enterFullscreen((byte) -110);
@@ -471,7 +471,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2_ref), "stellarshard.LA(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2_ref), "stellarshard.LA(" + param0 + ')');
         }
     }
 
@@ -498,7 +498,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var3), "stellarshard.AB(" + param0 + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var3), "stellarshard.AB(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -652,8 +652,8 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               stackIn_62_1 = 0;
             }
             AudioMixer.configureAudio(stackIn_62_0, stackIn_62_1 != 0, 10);
-            GameApplet.field_h = AudioMixer.createOutput(DebouncedFieldValidator.field_d, (java.awt.Component) ((Object) qd.field_j), 0, 512);
-            PacketBuffer.field_m = AudioMixer.createOutput(DebouncedFieldValidator.field_d, (java.awt.Component) ((Object) qd.field_j), 1, 22050);
+            GameApplet.field_h = AudioMixer.createOutput(DebouncedFieldValidator.field_d, (java.awt.Component) ((Object) MenuSelectionState.field_j), 0, 512);
+            PacketBuffer.field_m = AudioMixer.createOutput(DebouncedFieldValidator.field_d, (java.awt.Component) ((Object) MenuSelectionState.field_j), 1, 22050);
             ll.field_c = new PcmStreamMixer();
             nj.field_o = new PcmStreamMixer();
             GameApplet.field_h.setRootStream(ll.field_c);
@@ -675,7 +675,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2_ref), "stellarshard.GA(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2_ref), "stellarshard.GA(" + param0 + ')');
         }
     }
 
@@ -726,7 +726,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2), "stellarshard.HB(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2), "stellarshard.HB(" + param0 + ')');
         }
     }
 
@@ -928,9 +928,9 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               ObjectCacheEntry.field_r.rampScaledVolume(25, 0);
             }
             if (ProxyAuthenticationRequiredException.field_c == 8) {
-              var2_int = qc.updateMembershipSlides((byte) -115, true);
+              var2_int = NineSliceFrame.updateMembershipSlides((byte) -115, true);
               if (3 == var2_int) {
-                qd.openSubscriptionPage(EmailLoginCredentials.getActiveApplet((byte) -68), (byte) -30);
+                MenuSelectionState.openSubscriptionPage(EmailLoginCredentials.getActiveApplet((byte) -68), (byte) -30);
               }
               if (var2_int == 1) {
                 IsaacRandom.field_j.field_l = 0;
@@ -2778,7 +2778,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref2 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2_ref2), "stellarshard.CB(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2_ref2), "stellarshard.CB(" + param0 + ')');
         }
     }
 
@@ -2806,7 +2806,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var4), "stellarshard.EB(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var4), "stellarshard.EB(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -2818,7 +2818,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             nd.a(-26621, DualLinkDequeIterator.field_e);
             DualLinkDequeIterator.field_e.exitFullscreen(DebouncedFieldValidator.field_d, -101);
             DualLinkDequeIterator.field_e = null;
-            qd.field_j.requestFocus();
+            MenuSelectionState.field_j.requestFocus();
           }
           if (null != GameApplet.field_h) {
             GameApplet.field_h.dispose();
@@ -2834,7 +2834,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2), "stellarshard.FA(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2), "stellarshard.FA(" + param0 + ')');
         }
     }
 
@@ -2902,7 +2902,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           BitmapFont.clearStaticReferences();
           de.clearStaticReferences(4);
           bf.resetStaticState(2);
-          qd.clearStaticReferences(54);
+          MenuSelectionState.clearStaticReferences(54);
           eh.clearStaticReferences((byte) 5);
           k.clearStaticReferences((byte) 98);
           h.resetStaticState((byte) 45);
@@ -2945,7 +2945,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           LoginCredentialKind.clearStaticReferences((byte) -50);
           LoginCredentials.clearStaticReferences(true);
           DisplayMode.a(-3323);
-          qa.clearStaticReferences();
+          ClippedTriangleRenderer.clearStaticReferences();
           vd.clearStaticReferences(94);
           kc.clearStaticReferences(true);
           SocketArchiveNetworkClient.clearStaticReferences((byte) 92);
@@ -2971,7 +2971,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           sb.clearStaticReferences((byte) 105);
           DelegatingCanvas.clearStaticReferences((byte) -92);
           e.clearStaticReferences(186);
-          IntHashTable.a((byte) 104);
+          IntHashTable.clearIntHashTableSupportReferences((byte) 104);
           ByteStorage.b(64);
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.clearStaticReferences(true);
@@ -2996,7 +2996,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           wk.clearStaticReferences((byte) 31);
           WeightedObjectCache.clearWeightedCacheReferences(0);
           mc.clearStaticReferences(17913);
-          dd.b(-26269);
+          HuffmanTextDecoder.clearHuffmanSupportReferences(-26269);
           pe.clearStaticReferences(param0 ^ -126);
           FrameTimingHistory.resetStaticState((byte) 125);
           SocketConnector.clearStaticReferences((byte) 64);
@@ -3061,7 +3061,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           bh.clearStaticReferences((byte) -120);
           Base37LoginCredentials.clearStaticReferences(245);
           EmailLoginCredentials.clearEmailCredentialSupportReferences(-27159);
-          ma.clearStaticReferences((byte) 6);
+          SavedRasterState.clearStaticReferences((byte) 6);
           mk.clearStaticReferences((byte) -64);
           le.a(param0 ^ 63);
           TextLineMetrics.clearStaticReferences(0);
@@ -3086,7 +3086,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2), "stellarshard.IA(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2), "stellarshard.IA(" + param0 + ')');
         }
         if (var3 != 0) {
           var4 = GameApplet.field_m;
@@ -3254,13 +3254,13 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                   rd.a((byte) -89, 30.0f, ArchiveGroupLoadingStatus.formatArchiveGroupLoadingProgress("", lg.field_e, bh.field_a, (byte) 51, LoginIdentifier.field_e));
                   return;
                 }
-                rd.a((byte) -63, 20.0f, ArchiveGroupLoadingStatus.formatArchiveGroupLoadingProgress("", PcmResampler.field_f, PacketBuffer.field_n, (byte) 51, qd.field_e));
+                rd.a((byte) -63, 20.0f, ArchiveGroupLoadingStatus.formatArchiveGroupLoadingProgress("", PcmResampler.field_f, PacketBuffer.field_n, (byte) 51, MenuSelectionState.field_e));
                 return;
               }
-              rd.a((byte) -90, 10.0f, ArchiveGroupLoadingStatus.formatArchiveGroupLoadingProgress("", PcmResampler.field_f, mf.field_b, (byte) 51, qd.field_e));
+              rd.a((byte) -90, 10.0f, ArchiveGroupLoadingStatus.formatArchiveGroupLoadingProgress("", PcmResampler.field_f, mf.field_b, (byte) 51, MenuSelectionState.field_e));
               return;
             }
-            rd.a((byte) -71, 8.0f, ArchiveGroupLoadingStatus.formatArchiveGroupLoadingProgress("", ma.field_o, wk.field_a, (byte) 51, WidgetThemeAndTooltipStyle.field_k));
+            rd.a((byte) -71, 8.0f, ArchiveGroupLoadingStatus.formatArchiveGroupLoadingProgress("", SavedRasterState.field_o, wk.field_a, (byte) 51, WidgetThemeAndTooltipStyle.field_k));
             return;
           }
           if (bh.field_a == null) {
@@ -3295,14 +3295,14 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           if (null == FlightControlTextAndShipSprites.field_d[0]) {
             rd.a((byte) -127, 75.0f, MatchingFieldValidator.field_k);
             this.renderClientFrame(-20880);
-            qd.a(bh.field_a, "space", "", (byte) 42);
-            qd.a(bh.field_a, "nebula", "", (byte) 73);
+            MenuSelectionState.loadNamedRgbSprite(bh.field_a, "space", "", (byte) 42);
+            MenuSelectionState.loadNamedRgbSprite(bh.field_a, "nebula", "", (byte) 73);
             wh.field_e = AccountServiceResult.a("", (byte) 83, bh.field_a, "achievements_lrg");
             StandardContentDialog.field_hb = AccountServiceResult.a("", (byte) -88, bh.field_a, "explosion");
             PendingRankingTableRequest.field_l = AccountServiceResult.a("", (byte) 107, bh.field_a, "titlepics");
-            uf.field_g = qd.a(fc.field_a, "unachieved", "basic", (byte) 106);
-            FrameTimingHistory.field_a = qd.a(fc.field_a, "locked", "basic", (byte) 60);
-            PendingProgressQuery.field_n = qd.a(fc.field_a, "orbcoin", "basic", (byte) 111);
+            uf.field_g = MenuSelectionState.loadNamedRgbSprite(fc.field_a, "unachieved", "basic", (byte) 106);
+            FrameTimingHistory.field_a = MenuSelectionState.loadNamedRgbSprite(fc.field_a, "locked", "basic", (byte) 60);
+            PendingProgressQuery.field_n = MenuSelectionState.loadNamedRgbSprite(fc.field_a, "orbcoin", "basic", (byte) 111);
             var4 = new Sprite[16];
             var4 = AccountServiceResult.a("", (byte) 85, bh.field_a, "powerups");
             var5 = 0;
@@ -3485,9 +3485,9 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             BufferedSocket.field_k = AccountServiceResult.a("", (byte) 98, bh.field_a, "slider");
             RadialSelectorWidget.field_P = AccountServiceResult.a("", (byte) 124, bh.field_a, "frame");
             RadialSelectorWidget.field_P[4] = null;
-            CachedArchiveSource.field_s = qd.a(bh.field_a, "stel", "", (byte) 107);
-            ValidatedTextField.field_R = qd.a(bh.field_a, "lar", "", (byte) 93);
-            aa.field_b = qd.a(bh.field_a, "central_iceblock", "", (byte) 81);
+            CachedArchiveSource.field_s = MenuSelectionState.loadNamedRgbSprite(bh.field_a, "stel", "", (byte) 107);
+            ValidatedTextField.field_R = MenuSelectionState.loadNamedRgbSprite(bh.field_a, "lar", "", (byte) 93);
+            aa.field_b = MenuSelectionState.loadNamedRgbSprite(bh.field_a, "central_iceblock", "", (byte) 81);
             AccountServiceResult.a("", (byte) -32, bh.field_a, "menu");
             rh.field_a = new Sprite[12];
             var3 = null;
@@ -3555,7 +3555,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               break;
             }
             if (decompiledNaturalLoopExit0) {
-              qd.a(bh.field_a, "title", "", (byte) 119);
+              MenuSelectionState.loadNamedRgbSprite(bh.field_a, "title", "", (byte) 119);
               qj.field_a = EditableTextField.a("", "b12", bh.field_a, -115, MouseHandler.field_d);
               stackIn_226_0 = 7;
             }
@@ -3584,9 +3584,9 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           rd.a((byte) -65, 99.0f, LoginCredentialKind.field_g);
           this.renderClientFrame(-20880);
           var3 = AccountServiceResult.a("", (byte) 80, bh.field_a, "screenshots");
-          ScorePopup.a(qd.a(bh.field_a, "mbfg", "", (byte) 104), (byte) 60, "Stellar Shard");
-          NodeHashTableIterator.a(-8039, qd.a(bh.field_a, "smalllogo", "", (byte) 124));
-          te.a(8, 129, 1500, 0, qd.a(bh.field_a, "mbpb", "", (byte) 124), 40, 134, 97, 0);
+          ScorePopup.a(MenuSelectionState.loadNamedRgbSprite(bh.field_a, "mbfg", "", (byte) 104), (byte) 60, "Stellar Shard");
+          NodeHashTableIterator.a(-8039, MenuSelectionState.loadNamedRgbSprite(bh.field_a, "smalllogo", "", (byte) 124));
+          te.a(8, 129, 1500, 0, MenuSelectionState.loadNamedRgbSprite(bh.field_a, "mbpb", "", (byte) 124), 40, 134, 97, 0);
           q.a(118, (Sprite[]) (var3));
           SpriteState.field_u = null;
           ArchiveNetworkClient.a(192, sg.field_c, 0, (java.applet.Applet) (this), -1, 16777215);
@@ -3613,7 +3613,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 if (3 == var5) {
                   var6 = "stars1";
                 }
-                var7_ref = StartupLogoMesh.decodePalettePackedSprite(qd.a(bh.field_a, (String) (var6), "", (byte) 42), (byte) -42, true);
+                var7_ref = StartupLogoMesh.decodePalettePackedSprite(MenuSelectionState.loadNamedRgbSprite(bh.field_a, (String) (var6), "", (byte) 42), (byte) -42, true);
                 var7_ref.bindAsRenderTarget();
                 SoftwareRasterizer.blurRectangle(1, 1, 0, 0, 496, 496);
                 var8 = SoftwareRasterizer.field_a;
@@ -3680,7 +3680,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ma.a((Throwable) (var3), "stellarshard.UA(" + param0 + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) (var3), "stellarshard.UA(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -3910,7 +3910,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2_ref), "stellarshard.FB(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2_ref), "stellarshard.FB(" + param0 + ')');
         }
     }
 
@@ -3953,7 +3953,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2), "stellarshard.WA(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2), "stellarshard.WA(" + param0 + ')');
         }
     }
 
@@ -3967,7 +3967,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var4), "stellarshard.JB(" + param0 + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var4), "stellarshard.JB(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -4052,10 +4052,10 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           if (DualLinkDequeIterator.field_e != null) {
             stackIn_5_0 = DualLinkDequeIterator.field_e;
           } else {
-            stackIn_5_0 = qd.field_j;
+            stackIn_5_0 = MenuSelectionState.field_j;
           }
           var2 = stackIn_5_0;
-          if (ByteArrayPoolSupport.b(93)) {
+          if (ByteArrayPoolSupport.shouldContinueClientStartup(93)) {
             stackIn_11_0 = var2;
             stackIn_11_1 = -11;
             if (DualLinkDequeIterator.field_e != null) {
@@ -4695,7 +4695,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             if (StripedProgressWidget.field_A > 0 &&
               DualLinkDequeIterator.field_i &&
               mk.field_k <= 0) {
-              var6Lifetime1 = dd.field_i + StripedProgressWidget.field_A / 50 + ConfirmedEmailAvailabilityValidator.field_o;
+              var6Lifetime1 = HuffmanTextDecoder.field_i + StripedProgressWidget.field_A / 50 + ConfirmedEmailAvailabilityValidator.field_o;
               l.field_f.drawParagraph(var6Lifetime1, 32, -l.field_f.field_N + 68, 575, 480, 0, 0, 1, 0, l.field_f.field_N);
               l.field_f.drawParagraph(var6Lifetime1, 32, 68 - l.field_f.field_N, 576, 479, 0, 0, 1, 0, l.field_f.field_N);
               l.field_f.drawParagraph(var6Lifetime1, 32, -l.field_f.field_N + 68, 576, 480, 16777215, -1, 1, 0, l.field_f.field_N);
@@ -4766,7 +4766,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               ProxySocketConnector.a(stackIn_511_0, -102);
             }
             if (null == DualLinkDequeIterator.field_e) {
-              stackIn_516_0 = qd.field_j;
+              stackIn_516_0 = MenuSelectionState.field_j;
             } else {
               stackIn_516_0 = DualLinkDequeIterator.field_e;
             }
@@ -4776,7 +4776,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2_ref), "stellarshard.TA(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2_ref), "stellarshard.TA(" + param0 + ')');
         }
     }
 
@@ -4793,7 +4793,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var3), "stellarshard.C(" + param0 + ',' + param1 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var3), "stellarshard.C(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -4801,7 +4801,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         try {
           this.startWithDefaultSize(11, true, "stellarshard");
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "stellarshard.init()");
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "stellarshard.init()");
         }
     }
 
@@ -4834,7 +4834,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var2), "stellarshard.GB(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var2), "stellarshard.GB(" + param0 + ')');
         }
     }
 

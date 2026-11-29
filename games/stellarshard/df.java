@@ -70,7 +70,7 @@ final class df implements WidgetRenderer {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param4).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -110,7 +110,7 @@ final class df implements WidgetRenderer {
             field_d = (BufferedRandomAccessFile[]) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "df.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "df.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -169,9 +169,9 @@ final class df implements WidgetRenderer {
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
               MouseWheelInput.readPackedScoreRow(var16, 12726);
               if (var6_intLifetime1 != 0) {
-                DualLinkDeque.a((byte) 79, NetworkGameClient.field_w, b.field_t, NanoFrameTimer.field_h, FrameTimer.field_b, var6_intLifetime1);
+                DualLinkDeque.appendRankingWorkspaceRow((byte) 79, NetworkGameClient.field_w, b.field_t, NanoFrameTimer.field_h, FrameTimer.field_b, var6_intLifetime1);
               } else {
-                DualLinkDeque.a((byte) 78, NetworkGameClient.field_w, b.field_t, NanoFrameTimer.field_h, FrameTimer.field_b, var6_intLifetime1);
+                DualLinkDeque.appendRankingWorkspaceRow((byte) 78, NetworkGameClient.field_w, b.field_t, NanoFrameTimer.field_h, FrameTimer.field_b, var6_intLifetime1);
               }
             }
             BoundedRandomAccessFile.a(var5, (byte) 47);
@@ -221,7 +221,7 @@ final class df implements WidgetRenderer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var1), "df.B(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var1), "df.B(" + param0 + ')');
         }
     }
 
@@ -235,7 +235,7 @@ final class df implements WidgetRenderer {
           this.field_h = param5;
           this.field_e = param4;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "df.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "df.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 

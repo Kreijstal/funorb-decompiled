@@ -5,7 +5,7 @@ final class IntHashTable {
     private int[] field_a;
     static String field_b;
 
-    final static kl a(int param0, int param1, byte param2, int param3, int param4, int param5, int param6, int param7) {
+    final static kl queueProgressSubmission(int param0, int param1, byte param2, int param3, int param4, int param5, int param6, int param7) {
         kl var8 = new kl(param5, param6, param3, param4, param0, param1);
         if (param2 == 15) {
           SocketConnector.field_e.addLast(-127, var8);
@@ -76,11 +76,11 @@ final class IntHashTable {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean shouldIncludeLoginIdentifier(int param0) {
         if (param0 == 18596) {
           return !SecondaryNodeQueue.field_f.hasValidationResponse(true) ? true : false;
         }
@@ -88,18 +88,18 @@ final class IntHashTable {
         return !SecondaryNodeQueue.field_f.hasValidationResponse(true) ? true : false;
     }
 
-    public static void a(byte param0) {
+    public static void clearIntHashTableSupportReferences(byte param0) {
         if (param0 >= 31) {
           field_b = null;
           return;
         }
-        IntHashTable.a(8, 68, (byte) 48, -30, 100, 35, 21, 10);
+        IntHashTable.queueProgressSubmission(8, 68, (byte) 48, -30, 100, 35, 21, 10);
         field_b = null;
     }
 
-    final static boolean a(int param0) {
+    final static boolean isMainUiReady(int param0) {
         if (param0 != 25424) {
-          IntHashTable.a(-81, 22, (byte) -98, 70, -85, -21, -31, 59);
+          IntHashTable.queueProgressSubmission(-81, 22, (byte) -98, 70, -85, -21, -31, 59);
           if (10 > eg.field_d) {
             return false;
           }
@@ -117,7 +117,7 @@ final class IntHashTable {
         return false;
     }
 
-    final static void b(byte param0) {
+    final static void compactFaceDepthBuckets(byte param0) {
         int var3 = 0;
         int var1_int = 0;
         int var2 = 0;
@@ -138,7 +138,7 @@ final class IntHashTable {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var1), "vj.C(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var1), "vj.C(" + param0 + ')');
         }
     }
 

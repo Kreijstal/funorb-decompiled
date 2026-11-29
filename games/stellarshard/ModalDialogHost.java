@@ -18,12 +18,12 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (param0 != -21535) {
           field_H = (byte[][]) null;
         }
-        ModalDialog var3 = (ModalDialog) (var2.b((byte) 115));
+        ModalDialog var3 = (ModalDialog) (var2.first((byte) 115));
         while (var3 != null) {
           if (var3.snapDialogAnimation(103)) {
             var3.unlink(20);
           }
-          var3 = (ModalDialog) (var2.a(true));
+          var3 = (ModalDialog) (var2.next(true));
         }
     }
 
@@ -46,12 +46,12 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (param0 >= -126) {
           this.getTopOpenDialog((byte) -45);
         }
-        ModalDialog var3 = (ModalDialog) (var2.b((byte) 119));
+        ModalDialog var3 = (ModalDialog) (var2.first((byte) 119));
         while (var3 != null) {
           if (var3.advanceDialogAnimation(true)) {
             var3.unlink(20);
           }
-          var3 = (ModalDialog) (var2.a(true));
+          var3 = (ModalDialog) (var2.next(true));
         }
         this.field_y = (UiWidget) ((Object) this.getTopOpenDialog((byte) -97));
     }
@@ -59,10 +59,10 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     final void closeAllDialogs(byte param0) {
         int var4 = stellarshard.field_B;
         IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_C);
-        ModalDialog var3 = (ModalDialog) (var2.b((byte) 124));
+        ModalDialog var3 = (ModalDialog) (var2.first((byte) 124));
         while (var3 != null) {
           var3.field_G = false;
-          var3 = (ModalDialog) (var2.a(true));
+          var3 = (ModalDialog) (var2.next(true));
         }
         this.field_y = null;
         if (param0 <= 7) {
@@ -82,7 +82,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           var4.field_G = true;
           var4.takeFocus(-2147483648, (UiWidget) (this));
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "ei.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "ei.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -95,10 +95,10 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (param1 != -57) {
           return;
         }
-        UiWidget var6 = (UiWidget) (var5.a((byte) -87));
+        UiWidget var6 = (UiWidget) (var5.last((byte) -87));
         while (var6 != null) {
           var6.drawWidget(param0, (byte) -57, param2 + this.field_k, this.field_w + param3);
-          var6 = (UiWidget) (var5.a(90));
+          var6 = (UiWidget) (var5.previous(90));
         }
     }
 
@@ -111,12 +111,12 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           field_E = (String) null;
         }
         var2 = new IntrusiveDequeCursor(this.field_C);
-        var3 = (ModalDialog) (var2.b((byte) 115));
+        var3 = (ModalDialog) (var2.first((byte) 115));
         while (var3 != null) {
           if (var3.field_G) {
             return var3.getFocusedChild((byte) -45);
           }
-          var3 = (ModalDialog) (var2.a(true));
+          var3 = (ModalDialog) (var2.next(true));
         }
         return null;
     }
@@ -124,12 +124,12 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     final ModalDialog getTopOpenDialog(byte param0) {
         int var4 = stellarshard.field_B;
         IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_C);
-        ModalDialog var3 = (ModalDialog) (var2.b((byte) 116));
+        ModalDialog var3 = (ModalDialog) (var2.first((byte) 116));
         while (var3 != null) {
           if (var3.field_G) {
             return var3;
           }
-          var3 = (ModalDialog) (var2.a(true));
+          var3 = (ModalDialog) (var2.next(true));
         }
         if (param0 <= -91) {
           return null;
@@ -161,7 +161,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(')').toString());
         }
     }
 

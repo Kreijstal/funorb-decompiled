@@ -6,7 +6,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     private String field_Q;
     static String field_P;
     private Sprite field_O;
-    static qd field_L;
+    static MenuSelectionState field_L;
     private FieldValidator field_R;
 
     ValidationStatusWidget(FieldValidator param0, String param1, int param2, int param3, int param4, int param5) {
@@ -16,7 +16,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           this.field_Q = param1;
           this.setBounds(param4, param2, param3, param5, 23987);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "cd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "cd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -56,7 +56,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           this.field_N = this.field_N + 1;
           super.updatePointer(param0, param1, param2, param3);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "cd.N(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "cd.N(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -122,7 +122,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var7 = var7 | 16;
           }
           StandardContentDialog.field_fb.writeByte(false, var7);
-          var8 = dd.readSavedAppletSettings(0, EmailLoginCredentials.getActiveApplet((byte) -103));
+          var8 = HuffmanTextDecoder.readSavedAppletSettings(0, EmailLoginCredentials.getActiveApplet((byte) -103));
           if (var8 == null) {
             var8 = "";
           }
@@ -144,7 +144,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -497,7 +497,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           return mb.field_c;
         }
         if (param0 != -1064120735) {
-          field_L = (qd) null;
+          field_L = (MenuSelectionState) null;
         }
         if (!ArchiveProvider.field_e.tryLoadGroupByName("commonui", (byte) -109)) {
           return le.field_l + " - " + ArchiveProvider.field_e.getGroupLoadPercentByName(0, "commonui") + "%";
@@ -533,7 +533,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 

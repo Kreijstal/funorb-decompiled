@@ -57,7 +57,7 @@ final class wk {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var1_ref), "wk.D(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var1_ref), "wk.D(" + param0 + ')');
         }
     }
 

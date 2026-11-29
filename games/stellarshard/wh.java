@@ -65,7 +65,7 @@ final class wh {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param3).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -92,7 +92,7 @@ final class wh {
         if (param0 > -31) {
           return;
         }
-        IntrusiveNode.field_f = ByteArrayPoolSupport.a(5, 0, (byte) -119, 1);
+        IntrusiveNode.field_f = ByteArrayPoolSupport.queueProgressQuery(5, 0, (byte) -119, 1);
     }
 
     static {

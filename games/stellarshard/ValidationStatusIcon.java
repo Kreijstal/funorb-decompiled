@@ -128,7 +128,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var3.writeByte(false, param0.field_q);
           var3.writeShort(param0.field_n, -115);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "ii.K(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "ii.K(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -145,7 +145,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           GameApplet.field_e = GameApplet.field_e + 1;
           ni.field_e = StandardContentDialog.field_gb;
           KeyHandler.field_a = ArchiveGroupLoadingStatus.field_e;
-          qc.field_a = DelegatingCanvas.field_a;
+          NineSliceFrame.field_a = DelegatingCanvas.field_a;
           DelegatingCanvas.field_a = false;
           gh.field_c = tg.field_b;
           FullscreenNoticeType.field_b = oc.field_b;
@@ -177,7 +177,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -186,7 +186,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           this.field_I = this.field_I + 1;
           super.updatePointer(param0, param1, param2, param3);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "ii.N(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "ii.N(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -204,7 +204,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         try {
           this.field_H = param0;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "ii.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "ii.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

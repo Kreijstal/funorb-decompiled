@@ -44,7 +44,7 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
               var6 = GameEntity.measureSelectedFontTextWidthWithIntGuard(-103, stellarshard.field_L[var3_int], true);
               var4 = var4 + Base37LoginCredentials.field_f;
               var7 = DualLinkDequeIterator.field_b - (var6 >> 1);
-              if (ma.a(param0, var7 - le.field_k, var4, (byte) -86, IsaacRandom.field_a + (Base37LoginCredentials.field_h << 1), param1, var6 + (le.field_k << 1))) {
+              if (SavedRasterState.containsPointInRectangle(param0, var7 - le.field_k, var4, (byte) -86, IsaacRandom.field_a + (Base37LoginCredentials.field_h << 1), param1, var6 + (le.field_k << 1))) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }
@@ -57,7 +57,7 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var3), "eb.B(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var3), "eb.B(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -80,7 +80,7 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
           }
           param0.consume();
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "eb.keyTyped(" + (param0 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "eb.keyTyped(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -141,7 +141,7 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
         }
     }
 
@@ -183,7 +183,7 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -230,7 +230,7 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -240,7 +240,7 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
             GuestPlayConfirmationForm.field_H = -1;
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "eb.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "eb.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

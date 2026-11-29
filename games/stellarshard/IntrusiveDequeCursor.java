@@ -9,7 +9,7 @@ final class IntrusiveDequeCursor {
     private IntrusiveNode field_a;
     static String field_d;
 
-    final IntrusiveNode b(int param0, IntrusiveNode param1) {
+    final IntrusiveNode startForwardAt(int param0, IntrusiveNode param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_8_0 = null;
@@ -25,7 +25,7 @@ final class IntrusiveDequeCursor {
             var3 = param1;
           }
           if (param0 != 4993) {
-            this.b((byte) -10);
+            this.first((byte) -10);
           }
           if (this.field_e.sentinel == var3) {
             this.field_a = null;
@@ -45,11 +45,11 @@ final class IntrusiveDequeCursor {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
-    final IntrusiveNode a(int param0) {
+    final IntrusiveNode previous(int param0) {
         int var2 = 26 % ((4 - param0) / 50);
         IntrusiveNode var3 = this.field_a;
         if (var3 != this.field_e.sentinel) {
@@ -60,7 +60,7 @@ final class IntrusiveDequeCursor {
         return null;
     }
 
-    final IntrusiveNode a(boolean param0) {
+    final IntrusiveNode next(boolean param0) {
         IntrusiveNode var2 = null;
         IntrusiveNode var2Lifetime1;
         if (!param0) {
@@ -82,7 +82,7 @@ final class IntrusiveDequeCursor {
         return var2Lifetime1;
     }
 
-    final IntrusiveNode a(int param0, IntrusiveNode param1) {
+    final IntrusiveNode startBackwardAt(int param0, IntrusiveNode param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_7_0 = null;
@@ -118,11 +118,11 @@ final class IntrusiveDequeCursor {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
-    final static int b(int param0) {
+    final static int getAccountReplyHeaderLength(int param0) {
         if (param0 != 1) {
           field_f = (Sprite) null;
           return 1;
@@ -130,7 +130,7 @@ final class IntrusiveDequeCursor {
         return 1;
     }
 
-    final IntrusiveNode a(byte param0) {
+    final IntrusiveNode last(byte param0) {
         IntrusiveNode var2 = this.field_e.sentinel.previous;
         if (var2 == this.field_e.sentinel) {
           this.field_a = null;
@@ -193,11 +193,11 @@ final class IntrusiveDequeCursor {
         try {
           this.field_e = param0;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "ug.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "ug.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final IntrusiveNode b(byte param0) {
+    final IntrusiveNode first(byte param0) {
         IntrusiveNode var2 = null;
         IntrusiveNode var2Lifetime1;
         if (param0 <= 114) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qd {
+final class MenuSelectionState {
     private boolean field_g;
     private int field_b;
     int field_f;
@@ -13,7 +13,7 @@ final class qd {
     private int field_d;
     static String field_e;
 
-    final void a(int param0, int param1, int param2) {
+    final void updateMenuSelection(int param0, int param1, int param2) {
         if (this.field_i <= param0) {
           throw new IllegalArgumentException();
         }
@@ -41,7 +41,7 @@ final class qd {
           this.field_d = 0;
         }
         if (~this.field_d == param2 && (this.field_g ||
-          qc.field_a)) {
+          NineSliceFrame.field_a)) {
           if (param0 >= 0) {
             if (param0 != this.field_f) {
             }
@@ -76,7 +76,7 @@ final class qd {
             }
             if (param1 != -30) {
               var3 = (java.applet.Applet) null;
-              qd.openSubscriptionPage((java.applet.Applet) null, (byte) 50);
+              MenuSelectionState.openSubscriptionPage((java.applet.Applet) null, (byte) 50);
             }
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -89,7 +89,7 @@ final class qd {
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw ma.a((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+            throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -104,7 +104,7 @@ final class qd {
         int var1 = 114 / ((param0 + 85) / 39);
     }
 
-    final static Sprite a(ResourceArchive param0, String param1, String param2, byte param3) {
+    final static Sprite loadNamedRgbSprite(ResourceArchive param0, String param1, String param2, byte param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -122,7 +122,7 @@ final class qd {
           var4_int = param0.getGroupIdByName(param2, (byte) -118);
           if (param3 < 41) {
             var6 = (java.applet.Applet) null;
-            qd.openSubscriptionPage((java.applet.Applet) null, (byte) -109);
+            MenuSelectionState.openSubscriptionPage((java.applet.Applet) null, (byte) -109);
           }
           var5 = param0.getFileIdByName(var4_int, param1, (byte) -11);
           stackIn_3_0 = vc.a(param0, var5, var4_int, -2);
@@ -149,11 +149,11 @@ final class qd {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
         }
     }
 
-    final void a(int param0, int param1, boolean param2, boolean param3) {
+    final void resetSelectionMode(int param0, int param1, boolean param2, boolean param3) {
         this.field_d = 0;
         this.field_g = param2 ? true : false;
         if (param3) {
@@ -166,7 +166,7 @@ final class qd {
         }
     }
 
-    final void a(int param0) {
+    final void updateSelectionFromUpDownKeys(int param0) {
         this.field_c = 0;
         this.field_b = param0;
         if (this.field_d == 0 &&
@@ -190,7 +190,7 @@ final class qd {
         }
     }
 
-    final boolean c(int param0) {
+    final boolean isSelectionActivated(int param0) {
         boolean stackIn_8_0 = false;
         if (param0 >= -9) {
           this.field_a = 75;
@@ -199,7 +199,7 @@ final class qd {
         return stackIn_8_0;
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static Sprite[] buildNineSlicePanelSprites(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         int var14 = 0;
         int var9;
         Sprite[] var10;
@@ -229,7 +229,7 @@ final class qd {
         var11 = 0;
         if (param6 != -1) {
           var16 = (String) null;
-          qd.a((ResourceArchive) null, (String) null, (String) null, (byte) 11);
+          MenuSelectionState.loadNamedRgbSprite((ResourceArchive) null, (String) null, (String) null, (byte) 11);
         }
         while (var11 < param5) {
           for (var12Lifetime1 = 0; var9 > var12Lifetime1; var12Lifetime1++) {
@@ -269,7 +269,7 @@ final class qd {
         return var10;
     }
 
-    final void a(int param0, int param1) {
+    final void updateSelectionFromLeftRightKeys(int param0, int param1) {
         this.field_b = 0;
         if (param1 != 84) {
           field_j = (java.awt.Canvas) null;
@@ -303,7 +303,7 @@ final class qd {
         }
     }
 
-    qd(int param0) {
+    MenuSelectionState(int param0) {
         this.field_f = 0;
         this.field_g = false;
         this.field_i = param0;

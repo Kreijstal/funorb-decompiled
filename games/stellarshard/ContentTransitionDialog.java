@@ -46,7 +46,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -107,7 +107,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
               if (SoundCache.field_a) {
                 param2 = FrameTimingHistory.field_g;
               } else {
-                param2 = dd.field_f;
+                param2 = HuffmanTextDecoder.field_f;
               }
               param0 = 2;
               PendingProgressQuery.field_r.setAccountAndClearPassword(FullscreenFocusCanvas.field_a, 15);
@@ -134,7 +134,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             }
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "wl.EB(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "wl.EB(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -245,7 +245,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -258,7 +258,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           this.field_Z = param2;
           this.installContent(16, param1);
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "wl.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "wl.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -286,7 +286,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           this.addChild(4, this.field_Q);
           this.field_Y = null;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "wl.DB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "wl.DB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

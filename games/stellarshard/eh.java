@@ -3,7 +3,7 @@
  */
 final class eh {
     static cg field_c;
-    static qc field_a;
+    static NineSliceFrame field_a;
     static String field_b;
     static Sprite field_f;
     static int field_g;
@@ -29,9 +29,9 @@ final class eh {
           var5_int = param3.getGroupIdByName(param1, (byte) -118);
           var6 = param3.getFileIdByName(var5_int, param0, (byte) -11);
           if (param4 != 63) {
-            field_a = (qc) null;
+            field_a = (NineSliceFrame) null;
           }
-          stackIn_3_0 = dd.a(var5_int, (byte) 115, param3, param2, var6);
+          stackIn_3_0 = HuffmanTextDecoder.loadBitmapFontById(var5_int, (byte) 115, param3, param2, var6);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -61,7 +61,7 @@ final class eh {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param4).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -232,7 +232,7 @@ final class eh {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var1), "eh.D(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var1), "eh.D(" + param0 + ')');
         }
     }
 

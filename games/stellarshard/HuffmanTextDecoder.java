@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dd {
+final class HuffmanTextDecoder {
     static IntrusiveDeque field_g;
     static int field_d;
     private int[] field_c;
@@ -63,7 +63,7 @@ final class dd {
             } else {
               stackIn_18_2 = "{...}";
             }
-            throw ma.a((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+            throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -72,7 +72,7 @@ final class dd {
         }
     }
 
-    final static CoverageBitmapFont a(int param0, byte param1, ResourceArchive param2, ResourceArchive param3, int param4) {
+    final static CoverageBitmapFont loadBitmapFontById(int param0, byte param1, ResourceArchive param2, ResourceArchive param3, int param4) {
         RuntimeException var5 = null;
         CoverageBitmapFont stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -83,7 +83,7 @@ final class dd {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 < 108) {
-            dd.b(-57);
+            HuffmanTextDecoder.clearHuffmanSupportReferences(-57);
           }
           if (!ProxyAuthenticationRequiredException.a(param2, (byte) -5, param0, param4)) {
             return null;
@@ -106,15 +106,15 @@ final class dd {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param4).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param4).append(')').toString());
         }
     }
 
-    public static void b(int param0) {
+    public static void clearHuffmanSupportReferences(int param0) {
         field_f = null;
         if (param0 != -26269) {
           ResourceArchive var2 = (ResourceArchive) null;
-          dd.a(48, (byte) -60, (ResourceArchive) null, (ResourceArchive) null, 98);
+          HuffmanTextDecoder.loadBitmapFontById(48, (byte) -60, (ResourceArchive) null, (ResourceArchive) null, 98);
         }
         field_h = null;
         field_i = null;
@@ -123,7 +123,7 @@ final class dd {
         field_a = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void drawHalfBlendedFlatTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var9;
         java.applet.Applet var10;
         var9 = stellarshard.field_B;
@@ -150,11 +150,11 @@ final class dd {
         }
         if (param0 != -31548) {
           var10 = (java.applet.Applet) null;
-          dd.readSavedAppletSettings(-27, (java.applet.Applet) null);
+          HuffmanTextDecoder.readSavedAppletSettings(-27, (java.applet.Applet) null);
         }
     }
 
-    final static void a(int param0) {
+    final static void releaseKeyHandler(int param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         if (param0 > -48) {
@@ -168,7 +168,7 @@ final class dd {
         }
     }
 
-    final int a(byte[] param0, int param1, int param2, byte[] param3, int param4, boolean param5) {
+    final int decodeHuffmanBytes(byte[] param0, int param1, int param2, byte[] param3, int param4, boolean param5) {
         int dupTemp$0 = 0;
         int incrementValue$1 = 0;
         int dupTemp$2 = 0;
@@ -350,7 +350,7 @@ final class dd {
 
           }
           if (!param5) {
-            dd.b(-68);
+            HuffmanTextDecoder.clearHuffmanSupportReferences(-68);
           }
           stackIn_66_0 = -param1 + 1 + var8;
           return stackIn_66_0;
@@ -370,11 +370,11 @@ final class dd {
           } else {
             stackIn_73_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
-    private dd() throws Throwable {
+    private HuffmanTextDecoder() throws Throwable {
         throw new Error();
     }
 

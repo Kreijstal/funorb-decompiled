@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ma extends IntrusiveNode {
+final class SavedRasterState extends IntrusiveNode {
     static String field_o;
     int[] field_p;
     int field_u;
@@ -14,7 +14,7 @@ final class ma extends IntrusiveNode {
     int field_t;
     int field_r;
 
-    final static Sprite[] a(boolean param0) {
+    final static Sprite[] buildDecodedRgbSpriteFrames(boolean param0) {
         int var2 = 0;
         int var3 = 0;
         byte[] var4 = null;
@@ -38,7 +38,7 @@ final class ma extends IntrusiveNode {
         return var1;
     }
 
-    final static boolean a(int param0, int param1, int param2, byte param3, int param4, int param5, int param6) {
+    final static boolean containsPointInRectangle(int param0, int param1, int param2, byte param3, int param4, int param5, int param6) {
         boolean stackIn_8_0 = false;
         if (param3 >= -68) {
           return false;
@@ -47,14 +47,14 @@ final class ma extends IntrusiveNode {
         return stackIn_8_0;
     }
 
-    final static int a(byte param0, int param1) {
+    final static int approximateIntegerSquareRoot(byte param0, int param1) {
         if (65536L > (long)param1) {
           if (256L > (long)param1) {
             if (param1 >= 0) {
               return ih.field_c[param1] >> 12;
             }
             if (param0 > -109) {
-              ma.a(-41, 68, -104, (byte) 100, -86, 92, 34);
+              SavedRasterState.containsPointInRectangle(-41, 68, -104, (byte) 100, -86, 92, 34);
             }
             return -1;
           }
@@ -93,7 +93,7 @@ final class ma extends IntrusiveNode {
         return ih.field_c[param1 >> 16] >> 4;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int[] param4, int param5, int param6, int param7) {
+    final void captureRasterState(int param0, int param1, int param2, int param3, int[] param4, int param5, int param6, int param7) {
         this.field_u = param1;
         this.field_l = param7;
         this.field_r = param2;
@@ -106,7 +106,7 @@ final class ma extends IntrusiveNode {
         try {
           this.field_t = param3;
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "ma.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + param6 + ',' + param7 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "ma.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
     }
 
@@ -118,10 +118,10 @@ final class ma extends IntrusiveNode {
         field_k = null;
     }
 
-    ma() {
+    SavedRasterState() {
     }
 
-    final static ClientException a(Throwable param0, String param1) {
+    final static ClientException wrapClientException(Throwable param0, String param1) {
         ClientException var2 = null;
         if (param0 instanceof ClientException) {
           var2 = (ClientException) ((Object) param0);

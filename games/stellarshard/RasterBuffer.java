@@ -155,7 +155,7 @@ abstract class RasterBuffer {
                   var26Lifetime1Lifetime1 = param0.field_B[var24Lifetime2];
                   var27Lifetime1Lifetime1 = param0.field_w[var24Lifetime2];
                   ih.field_e[var24Lifetime2] = (var19 * var27Lifetime1Lifetime1 + var13 * var25Lifetime1Lifetime1 + var16 * var26Lifetime1Lifetime1 >> 16) + var10;
-                  ma.field_k[var24Lifetime2] = (var27Lifetime1Lifetime1 * var20 + (var17 * var26Lifetime1Lifetime1 + var25Lifetime1Lifetime1 * var14) >> 16) + var11;
+                  SavedRasterState.field_k[var24Lifetime2] = (var27Lifetime1Lifetime1 * var20 + (var17 * var26Lifetime1Lifetime1 + var25Lifetime1Lifetime1 * var14) >> 16) + var11;
                   wb.field_g[var24Lifetime2] = (var27Lifetime1Lifetime1 * var21 + (var25Lifetime1Lifetime1 * var15 + var26Lifetime1Lifetime1 * var18) >> 16) + var12;
                   var25Lifetime1Lifetime1 = param0.field_A[var24Lifetime2];
                   var26Lifetime1Lifetime1 = param0.field_y[var24Lifetime2];
@@ -240,7 +240,7 @@ abstract class RasterBuffer {
           } else {
             stackIn_83_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_74_0), ((StringBuilder) (Object) stackIn_82_1).append(stackIn_83_2).append(',').append(param6).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_74_0), ((StringBuilder) (Object) stackIn_82_1).append(stackIn_83_2).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -253,7 +253,7 @@ abstract class RasterBuffer {
             this.initialize((java.awt.Component) null, 82, 120, (byte) 92);
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "vi.F(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "vi.F(" + param0 + ')');
         }
     }
 
@@ -277,7 +277,7 @@ abstract class RasterBuffer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ma.a((Throwable) ((Object) var1), "vi.A(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) var1), "vi.A(" + param0 + ')');
         }
     }
 
@@ -288,7 +288,7 @@ abstract class RasterBuffer {
             RasterBuffer.a(true);
           }
         } catch (RuntimeException runtimeException) {
-          throw ma.a((Throwable) ((Object) runtimeException), "vi.B(" + param0 + ')');
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "vi.B(" + param0 + ')');
         }
     }
 

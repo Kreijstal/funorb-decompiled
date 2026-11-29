@@ -27,7 +27,7 @@ final class wb {
             return stackIn_2_0;
           }
           if (ProxyAuthenticationRequiredException.a(param2, (byte) -5, param1, param0)) {
-            stackIn_7_0 = ma.a(false);
+            stackIn_7_0 = SavedRasterState.buildDecodedRgbSpriteFrames(false);
             return stackIn_7_0;
           }
           stackIn_5_0 = null;
@@ -42,7 +42,7 @@ final class wb {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -86,7 +86,7 @@ final class wb {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ma.a((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw SavedRasterState.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
