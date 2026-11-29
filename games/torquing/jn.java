@@ -46,7 +46,7 @@ final class jn {
         SecondaryNodeDeque.field_d = 2147483647;
         qd.field_g = -2147483648;
         ClientException.field_c = 2147483647;
-        mc.field_l = -2147483648;
+        ActiveSampleStreamNode.field_l = -2147483648;
         PlayerBall.field_o = 0;
     }
 

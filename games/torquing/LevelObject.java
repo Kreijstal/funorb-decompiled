@@ -236,9 +236,9 @@ final class LevelObject extends LevelEntity {
           var9 = this.field_r;
           if (0 == var9) {
             param0.completeLevelRun(param1 ^ 111);
-            DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[18]);
+            DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[18]);
             ResourceArchive.field_k[11].setLooping(false);
-            SingleChildWidgetContainer.a(ResourceArchive.field_k[11], 0);
+            SingleChildWidgetContainer.restartMusicWithPlayer(ResourceArchive.field_k[11], 0);
           } else {
             if (var9 != 1) {
               if (var9 == 2) {
@@ -260,24 +260,24 @@ final class LevelObject extends LevelEntity {
                   stackIn_48_7 = 3;
                 }
                 ((IntrusiveDeque) (Object) stackIn_47_0).addFirst((byte) stackIn_47_1, new FloatingLevelText(stackIn_47_4, stackIn_47_5, stackIn_47_6, stackIn_48_7));
-                DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[7]);
+                DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[7]);
               } else {
                 if (var9 == 4) {
                   param0.enableSpikes((byte) 122);
                   param0.field_e.addFirst((byte) 54, new FloatingLevelText(gi.field_b, var7, var8, 3));
-                  DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[9]);
+                  DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[9]);
                 } else {
                   if (var9 == 5) {
                     param0.startLevelRotation((byte) 121);
-                    DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[8]);
-                    DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[27]);
+                    DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[8]);
+                    DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[27]);
                   } else {
                     if (var9 != 7) {
                       if (var9 != 6) {
                         if (var9 == 8) {
                           param0.incrementRepulsionCharges(0);
                           param0.field_e.addFirst((byte) 54, new FloatingLevelText(je.field_i, var7, var8, 3));
-                          DisplayNameSelectionPanel.a(param1 + 81, DisplayNameSelectionPanel.field_F[18]);
+                          DisplayNameSelectionPanel.playGameSound(param1 + 81, DisplayNameSelectionPanel.field_F[18]);
                         } else {
                           if (9 != var9 &&
                             var9 != 10 &&
@@ -308,7 +308,7 @@ final class LevelObject extends LevelEntity {
                             param0.field_i = MouseWheelInput.field_c[this.field_r];
                             param0.field_z = param0.field_z | 1 << param0.field_d.id;
                             ResourceArchive.field_k[10].resetWhileDetached();
-                            SingleChildWidgetContainer.a(ResourceArchive.field_k[10], 0);
+                            SingleChildWidgetContainer.restartMusicWithPlayer(ResourceArchive.field_k[10], 0);
                             return;
                           }
                           param0.field_e.addFirst((byte) 54, new FloatingLevelText(Integer.toString(1000), var7, var8, 2));
@@ -318,12 +318,12 @@ final class LevelObject extends LevelEntity {
                       } else {
                         param0.enableGyroBrake(-7045);
                         param0.field_e.addFirst((byte) 54, new FloatingLevelText(ea.field_u, var7, var8, 3));
-                        DisplayNameSelectionPanel.a(param1 ^ 119, DisplayNameSelectionPanel.field_F[19]);
-                        DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[10]);
+                        DisplayNameSelectionPanel.playGameSound(param1 ^ 119, DisplayNameSelectionPanel.field_F[19]);
+                        DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[10]);
                       }
                     } else {
                       param0.applyObjectRepulsion(this.field_c, this.field_g[1], this.field_g[0], this.field_h, this.field_g[2], 0);
-                      DisplayNameSelectionPanel.a(param1 + 81, DisplayNameSelectionPanel.field_F[13]);
+                      DisplayNameSelectionPanel.playGameSound(param1 + 81, DisplayNameSelectionPanel.field_F[13]);
                     }
                   }
                 }
@@ -347,8 +347,8 @@ final class LevelObject extends LevelEntity {
                 stackIn_44_7 = 2;
               }
               ((IntrusiveDeque) (Object) stackIn_43_0).addFirst((byte) stackIn_43_1, new FloatingLevelText(stackIn_43_4, stackIn_43_5, stackIn_43_6, stackIn_44_7));
-              DisplayNameSelectionPanel.a(param1 + 81, DisplayNameSelectionPanel.field_F[19]);
-              DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[6]);
+              DisplayNameSelectionPanel.playGameSound(param1 + 81, DisplayNameSelectionPanel.field_F[19]);
+              DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[6]);
             }
           }
           return;

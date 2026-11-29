@@ -169,8 +169,8 @@ final class re {
           var5 = ip.a(param3, -126, "commonui", "screen_options");
           jn.field_c = new IndexedSprite[4];
           s.field_s = new IndexedSprite[4];
-          ni.field_l = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{ni.field_l, s.field_s, jn.field_c};
+          ChecksummedPayloadRequest.field_l = new IndexedSprite[4];
+          var6 = new IndexedSprite[][]{ChecksummedPayloadRequest.field_l, s.field_s, jn.field_c};
           var19 = new int[4][];
           var16 = var19;
           var7 = var16;

@@ -51,8 +51,8 @@ final class ea extends am {
           return;
         }
         VertexMesh.field_m = param1;
-        if (vd.field_c != null) {
-          vd.field_c.setMasterVolume(64 * param1 / 160);
+        if (ClientMusicState.field_c != null) {
+          ClientMusicState.field_c.setMasterVolume(64 * param1 / 160);
           if (param0 > -11) {
             ea.b(-97, 25);
             return;

@@ -905,11 +905,11 @@ final class ee extends am {
           }
           if (bd.field_y != 0.0) {
             FramedPanelLayer.field_d = param2[5] / bd.field_y;
-            mc.field_m = param2[4] / bd.field_y;
+            ActiveSampleStreamNode.field_m = param2[4] / bd.field_y;
             tf.field_c = param2[3] / bd.field_y;
           } else {
             tf.field_c = 0.0;
-            mc.field_m = 0.0;
+            ActiveSampleStreamNode.field_m = 0.0;
             FramedPanelLayer.field_d = 0.0;
           }
           for (var8_intLifetime1 = 0; FramedPanelLayer.field_i > var8_intLifetime1; var8_intLifetime1++) {
@@ -924,7 +924,7 @@ final class ee extends am {
           }
           for (var8_intLifetime2 = 0; var8_intLifetime2 < FramedPanelLayer.field_i; var8_intLifetime2++) {
             dupTemp$0 = ByteArrayPoolSupport.field_a[8];
-            dupTemp$1 = mc.field_m * SpriteBase.field_f[var8_intLifetime2][7] + tf.field_c * SpriteBase.field_f[var8_intLifetime2][6] + SpriteBase.field_f[var8_intLifetime2][8] * FramedPanelLayer.field_d;
+            dupTemp$1 = ActiveSampleStreamNode.field_m * SpriteBase.field_f[var8_intLifetime2][7] + tf.field_c * SpriteBase.field_f[var8_intLifetime2][6] + SpriteBase.field_f[var8_intLifetime2][8] * FramedPanelLayer.field_d;
             arrayValue$2 = ByteArrayPoolSupport.field_a[var8_intLifetime2];
             dupTemp$0[var8_intLifetime2] = dupTemp$1;
             arrayValue$2[8] = dupTemp$1;

@@ -338,7 +338,7 @@ final class vf {
           }
           var7 = new AccountCreationResultPanel(dc.field_a, param0);
           dc.field_a.showDialog(var7, (byte) 91);
-          boolean decompiledSharedTail0 = !(mc.b(120));
+          boolean decompiledSharedTail0 = !(ActiveSampleStreamNode.b(120));
           if (!decompiledSharedTail0) {
             var7.showAccountCreationConnectionFailure(11);
             decompiledSharedTail0 = (Torquing.field_u != 0);

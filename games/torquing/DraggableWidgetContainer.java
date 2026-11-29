@@ -201,9 +201,9 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             if (255 < var6) {
               var6 = 255;
             }
-            NanoFrameTimer.a(var5_int, -32596, var6);
+            NanoFrameTimer.setLoopingSample(var5_int, -32596, var6);
           } else {
-            NanoFrameTimer.a(-1, param0 - 32540, 0);
+            NanoFrameTimer.setLoopingSample(-1, param0 - 32540, 0);
           }
           if (param0 == -56) {
             return;

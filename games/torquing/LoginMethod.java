@@ -276,7 +276,7 @@ final class LoginMethod {
           if (param1) {
             LoginMethod.clearStaticReferences(90);
           }
-          ni.a((byte) 102, param0, this.field_c, 31536000L, "jagex-last-login-method");
+          ChecksummedPayloadRequest.writeAppletCookie((byte) 102, param0, this.field_c, 31536000L, "jagex-last-login-method");
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "he.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vd {
+final class ClientMusicState {
     static String field_d;
     static TrackerMusicPlayer field_c;
     static ResourceArchive field_e;
@@ -9,7 +9,7 @@ final class vd {
     static String field_b;
     static String field_a;
 
-    final static void a(int param0, byte param1, int param2, int param3, int param4, int param5) {
+    final static void drawClippedRectangleOutline(int param0, byte param1, int param2, int param3, int param4, int param5) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -106,7 +106,7 @@ final class vd {
         field_c = null;
     }
 
-    final static void a(int param0) {
+    final static void readAchievementResponse(int param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -145,7 +145,7 @@ final class vd {
             }
             var14 = (nh) (to.field_q.beginBackward(0));
             if (var14 == null) {
-              ih.b(true);
+              TrackerModuleArchiveAccess.closeAccountSocket(true);
               return;
             }
             var14.field_r = var3;
@@ -157,11 +157,11 @@ final class vd {
           if (var2 != 1) {
             if (2 != var2) {
               nn.a("A1: " + ArchiveSource.a(-1), (Throwable) null, param0 - 37870);
-              ih.b(true);
+              TrackerModuleArchiveAccess.closeAccountSocket(true);
             } else {
               var15 = (nh) (to.field_q.beginBackward(param0 - 27912));
               if (var15 == null) {
-                ih.b(true);
+                TrackerModuleArchiveAccess.closeAccountSocket(true);
                 return;
               }
               var15.field_r = kb.a((byte) -91);
@@ -172,7 +172,7 @@ final class vd {
           } else {
             var11 = (AchievementProgressUpdate) (LevelObject.field_p.beginBackward(0));
             if (var11 == null) {
-              ih.b(true);
+              TrackerModuleArchiveAccess.closeAccountSocket(true);
               return;
             }
             var11.unlink(0);
@@ -185,7 +185,7 @@ final class vd {
         }
     }
 
-    final static String a(int param0, CharSequence param1, boolean param2) {
+    final static String getNameValidationMessage(int param0, CharSequence param1, boolean param2) {
         String var3 = null;
         int var4 = 0;
         int var5 = 0;

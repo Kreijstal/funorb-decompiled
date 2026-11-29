@@ -514,8 +514,8 @@ final class MenuScreen {
             ea.field_v + FullscreenStatusDialog.field_N.charWidth('<') > param0) {
             return -1;
           }
-          if (param0 > (vd.field_f - 8) &&
-            vd.field_f + FullscreenStatusDialog.field_N.charWidth('>') > param0) {
+          if (param0 > (ClientMusicState.field_f - 8) &&
+            ClientMusicState.field_f + FullscreenStatusDialog.field_N.charWidth('>') > param0) {
             return -1;
           }
         }
@@ -887,14 +887,14 @@ final class MenuScreen {
           (decompiledFrameRemainder0 = !((8 + (MatchingFieldValidator.field_m.field_x + lp.field_c)) <= re.field_c))) {
           if ((!((-8 + ea.field_v) < wh.field_s) ||
             !(wh.field_s < (ea.field_v + FullscreenStatusDialog.field_N.charWidth('<')))) &&
-            (decompiledFrameRemainder0 = !(-8 + vd.field_f >= wh.field_s)) &&
-            (decompiledFrameRemainder0 = !(wh.field_s >= (vd.field_f + FullscreenStatusDialog.field_N.charWidth('>'))))) {
+            (decompiledFrameRemainder0 = !(-8 + ClientMusicState.field_f >= wh.field_s)) &&
+            (decompiledFrameRemainder0 = !(wh.field_s >= (ClientMusicState.field_f + FullscreenStatusDialog.field_N.charWidth('>'))))) {
             fieldTemp$0 = ld.field_k + 1;
             ld.field_k = ld.field_k + 1;
             if (fieldTemp$0 == 3) {
               ld.field_k = 0;
             }
-            DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
+            DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
             decompiledFrameRemainder0 = (var9 != 0);
           }
           if (decompiledFrameRemainder0) {
@@ -903,7 +903,7 @@ final class MenuScreen {
             if (fieldTemp$1 < 0) {
               ld.field_k = 2;
             }
-            DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
+            DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
             decompiledFrameRemainder0 = (var9 != 0);
           }
         }
@@ -1065,7 +1065,7 @@ final class MenuScreen {
         if (5 != this.field_h) {
           if (this.field_i == 0 && (3 == this.field_h ||
             this.field_h == 2)) {
-            vd.field_f = -2147483648;
+            ClientMusicState.field_f = -2147483648;
             ea.field_v = -2147483648;
             lp.field_c = -2147483648;
             decompiledFrameRemainder0 = (var8 == 0);
@@ -1073,7 +1073,7 @@ final class MenuScreen {
           if (decompiledFrameRemainder0) {
             boolean decompiledFrameCompleted2 = true;
             if (this.field_h != 11) {
-              while (NanoFrameTimer.a((byte) -13)) {
+              while (NanoFrameTimer.pollKeyEvent((byte) -13)) {
                 stackIn_59_0 = 13;
                 stackIn_59_1 = e.field_f;
                 if (var8 != 0) {
@@ -1732,7 +1732,7 @@ final class MenuScreen {
                                 !param3) {
                                 break regionExit1;
                               }
-                              DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
+                              DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
                               this.field_c.transitionGameScreen(true, 9, 1, param1);
                               DualLinkNode.field_n = 0;
                               if (var11 == 0) {
@@ -1755,7 +1755,7 @@ final class MenuScreen {
                                 !param3) {
                                 break regionExit2;
                               }
-                              DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
+                              DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
                               if (this.field_h == 9) {
                                 stackIn_60_0 = rn.field_j;
                               } else {
@@ -1788,7 +1788,7 @@ final class MenuScreen {
                               break regionExit1;
                             }
                             this.field_c.transitionGameScreen(true, -1, 10, param1);
-                            DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
+                            DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
                             stackIn_70_0 = (0 < wp.field_w) ? 0 : 11;
                             DualLinkNode.field_n = stackIn_70_0;
                             if (var11 == 0) {
@@ -1836,7 +1836,7 @@ final class MenuScreen {
                             }
                             this.field_c.transitionGameScreen(true, DualLinkNode.field_n, 1, param1);
                           }
-                          DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
+                          DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
                           if (var11 == 0) {
                             break regionExit2;
                           }
@@ -1861,7 +1861,7 @@ final class MenuScreen {
                         this.field_c.transitionGameScreen(true, 4, 1, param1);
                         RichTextLayout.field_m = 0;
                         a.field_e = 0;
-                        DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
+                        DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
                         DualLinkNode.field_n = this.field_h;
                         if (var11 == 0) {
                           break regionExit2;
@@ -1929,7 +1929,7 @@ final class MenuScreen {
                         }
                         ((Torquing) (Object) stackIn_106_0).transitionGameScreen(stackIn_106_1, stackIn_107_2, 1, param1);
                       }
-                      DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
+                      DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
                       if (var11 == 0) {
                         break regionExit2;
                       }
@@ -2058,7 +2058,7 @@ final class MenuScreen {
                 }
                 SectorCacheStore.field_e = var7_int;
                 oo.field_b = 0;
-                DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
+                DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
                 if (var11 == 0) {
                   break regionExit2;
                 }
@@ -2079,7 +2079,7 @@ final class MenuScreen {
                   break regionExit1;
                 }
                 this.field_c.transitionGameScreen(true, 11, 1, param1);
-                DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
+                DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
                 if (var11 == 0) {
                   break regionExit2;
                 }
@@ -2096,13 +2096,13 @@ final class MenuScreen {
                 (decompiledFrameRemainder1)) {
                 if (this.field_a.isNextOptionRequested(97)) {
                   SceneMeshBatch.field_f = (SceneMeshBatch.field_f + 1) % 3;
-                  DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
+                  DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
                 }
                 if (!this.field_a.isPreviousOptionRequested((byte) -108)) {
                   break regionExit2;
                 }
                 SceneMeshBatch.field_f = (2 + SceneMeshBatch.field_f) % 3;
-                DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
+                DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
                 if (var11 == 0) {
                   break regionExit2;
                 }
@@ -2127,7 +2127,7 @@ final class MenuScreen {
                     break regionExit2;
                   }
                 }
-                DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
+                DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
                 ug.a(-105);
                 if (var11 == 0) {
                   break regionExit2;
@@ -2146,7 +2146,7 @@ final class MenuScreen {
                   break regionExit1;
                 }
                 ie.field_b.leaveLevelRun((byte) -103);
-                DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
+                DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
                 stackIn_171_0 = (0 >= wp.field_w) ? 11 : 0;
                 DualLinkNode.field_n = stackIn_171_0;
                 if (var11 == 0) {
@@ -2164,7 +2164,7 @@ final class MenuScreen {
                   !param3) {
                   break regionExit1;
                 }
-                DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
+                DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
                 if (TranslucentSpriteLayer.field_i != null) {
                   ug.a(-124);
                 }
@@ -2185,8 +2185,8 @@ final class MenuScreen {
                 }
                 ie.field_b.restartLevelRun(1000);
                 this.field_c.transitionGameScreen(true, -1, 10, param1);
-                DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
-                SingleChildWidgetContainer.a(ResourceArchive.field_k[ie.field_b.field_q], 0);
+                DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
+                SingleChildWidgetContainer.restartMusicWithPlayer(ResourceArchive.field_k[ie.field_b.field_q], 0);
                 if (var11 == 0) {
                   break regionExit2;
                 }
@@ -2205,7 +2205,7 @@ final class MenuScreen {
                 }
                 a.field_e = a.field_e + 1;
                 RichTextLayout.field_m = RichTextLayout.field_m - 298;
-                DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
+                DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
                 if (~(-1 + hg.field_b.length) != ~a.field_e) {
                   break regionExit2;
                 }
@@ -2230,7 +2230,7 @@ final class MenuScreen {
                 }
                 RichTextLayout.field_m = RichTextLayout.field_m + 298;
                 a.field_e = a.field_e - 1;
-                DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
+                DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
                 if (0 != a.field_e) {
                   break regionExit2;
                 }
@@ -2298,7 +2298,7 @@ final class MenuScreen {
                   break regionExit1;
                 }
                 ig.field_r[25].setSamplePosition(0);
-                ni.a(ig.field_r[25], true);
+                ChecksummedPayloadRequest.addClientSampleStream(ig.field_r[25], true);
                 if (var11 == 0) {
                   break regionExit2;
                 }
@@ -2346,7 +2346,7 @@ final class MenuScreen {
                 if (fieldTemp$0 == 3) {
                   ld.field_k = 0;
                 }
-                DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
+                DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
               }
               if (this.field_a.isLeftPressed((byte) 67)) {
                 fieldTemp$1 = ld.field_k - 1;
@@ -2354,7 +2354,7 @@ final class MenuScreen {
                 if (0 > fieldTemp$1) {
                   ld.field_k = 2;
                 }
-                DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
+                DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
               }
               if (!this.field_a.isPointerHeld((byte) -116)) {
                 break regionExit2;
@@ -2386,7 +2386,7 @@ final class MenuScreen {
             if ((decompiledFrameCompleted0) && (this.field_a.isActivationRequested(-97) ||
               param3)) {
               this.field_c.transitionGameScreen(true, ProxyAuthenticationRequiredException.field_c[param0], 1, param1);
-              DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
+              DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
               if (0 == this.field_h) {
                 if (GzipDecompressor.field_c != 6 &&
                   GzipDecompressor.field_c != 2) {

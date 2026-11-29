@@ -102,7 +102,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         }
     }
 
-    final static void a(int param0, PcmSample param1) {
+    final static void playGameSound(int param0, PcmSample param1) {
         try {
           TextHotspotBounds.field_l.playSample(param1, param0, on.field_c * 96 / 160);
         } catch (RuntimeException runtimeException) {

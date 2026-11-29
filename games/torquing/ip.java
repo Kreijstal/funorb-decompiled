@@ -18,7 +18,7 @@ final class ip {
         try {
           if (param0 >= -28) {
             var3 = (PcmSampleStream) null;
-            ip.a(false, (PcmSampleStream) null);
+            ip.addSampleStreamIfDistinct(false, (PcmSampleStream) null);
           }
           stackIn_3_0 = PasswordValidator.canParseIntInRadix(true, 10, param1, -98);
           return stackIn_3_0;
@@ -63,8 +63,8 @@ final class ip {
         return (java.applet.Applet) ((Object) vk.field_B);
     }
 
-    final static void a(boolean param0, PcmSampleStream param1) {
-        mc var2 = null;
+    final static void addSampleStreamIfDistinct(boolean param0, PcmSampleStream param1) {
+        ActiveSampleStreamNode var2 = null;
         PcmSampleStream var3 = null;
         int var4 = 0;
         RuntimeException stackIn_17_0 = null;
@@ -74,7 +74,7 @@ final class ip {
         RuntimeException var2_ref = null;
         var4 = Torquing.field_u;
         try {
-          var2 = (mc) (TextLayout.field_a.beginBackward(0));
+          var2 = (ActiveSampleStreamNode) (TextLayout.field_a.beginBackward(0));
           while (var2 != null) {
             var3 = var2.field_j;
             if (var3.isSamplePositionOutOfRange()) {
@@ -87,10 +87,10 @@ final class ip {
                 return;
               }
             }
-            var2 = (mc) (TextLayout.field_a.nextBackward(-24059));
+            var2 = (ActiveSampleStreamNode) (TextLayout.field_a.nextBackward(-24059));
           }
-          TextLayout.field_a.addFirst((byte) 54, new mc(param1));
-          ni.a(param1, param0);
+          TextLayout.field_a.addFirst((byte) 54, new ActiveSampleStreamNode(param1));
+          ChecksummedPayloadRequest.addClientSampleStream(param1, param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class le {
-    final static void a(int param0, ResourceArchive param1) {
+    final static void loadIntroLogoMeshes(int param0, ResourceArchive param1) {
         int var3 = 0;
         int var4 = 0;
         VertexMesh var5 = null;

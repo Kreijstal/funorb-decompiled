@@ -32,7 +32,7 @@ final class in {
             ql.field_t = param8;
             SocketConnector.field_b = param1;
             u.field_t = param7;
-            ih.field_b = param2;
+            TrackerModuleArchiveAccess.field_b = param2;
             MouseInputHandler.field_f = param11;
             if (null == u.field_t.field_c) {
               return;

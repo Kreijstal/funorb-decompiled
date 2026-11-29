@@ -24,7 +24,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         int var6 = 0;
         try {
           this.field_C = param0;
-          this.field_E = new InteractiveWidget(vd.field_d, (WidgetEventListener) null);
+          this.field_E = new InteractiveWidget(ClientMusicState.field_d, (WidgetEventListener) null);
           this.field_E.renderer = (WidgetRenderer) ((Object) new rf());
           var7 = ff.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(-29996), this.getAgreementLinkClosingTag(119)}, 0, DelegatingCanvas.field_d);
           var3 = 20;

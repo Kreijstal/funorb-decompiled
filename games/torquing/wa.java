@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wa extends ih {
+final class wa extends TrackerModuleArchiveAccess {
     static double field_e;
     static String field_c;
     static boolean field_f;

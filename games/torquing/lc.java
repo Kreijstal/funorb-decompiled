@@ -275,7 +275,7 @@ final class lc extends ro {
           var45 = SoftwareRasterizer.field_e;
           var6 = SoftwareRasterizer.field_j;
           var7 = SoftwareRasterizer.field_d;
-          var29 = rh.a((byte) -101, var28, var4, vd.field_a);
+          var29 = rh.a((byte) -101, var28, var4, ClientMusicState.field_a);
           var1 = var29;
           ModalDialogHost.a(1, 0, var29, (byte) -58);
           if (param0 != -1339942685) {

@@ -80,7 +80,7 @@ abstract class SocketConnector {
         RuntimeException var2 = null;
         var3 = Torquing.field_u;
         try {
-          jg.a(param1, param0 ^ -8141, true, mc.field_l, 0, ClientException.field_c, PlayerBall.field_o);
+          jg.a(param1, param0 ^ -8141, true, ActiveSampleStreamNode.field_l, 0, ClientException.field_c, PlayerBall.field_o);
           if (param0 != 8191) {
             return;
           }

@@ -195,8 +195,8 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               if (248 == var9Lifetime1) {
                 ae.setAppletStartupMarker(ip.a(9), (byte) 25);
                 pl.field_u = od.field_u;
-                ih.b(true);
-                lh.field_J = false;
+                TrackerModuleArchiveAccess.closeAccountSocket(true);
+                TrackerModule.field_J = false;
                 stackIn_36_0 = var9Lifetime1;
                 return stackIn_36_0;
               }
@@ -221,8 +221,8 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 for (var12 = 0; var12 < var11; var12++) {
                   Model.field_n[var12] = ScaledVectorShape.field_d.readPrefixedString(-7519);
                 }
-                ih.b(true);
-                lh.field_J = false;
+                TrackerModuleArchiveAccess.closeAccountSocket(true);
+                TrackerModule.field_J = false;
                 stackIn_47_0 = 100 + var11;
                 return stackIn_47_0;
               }
@@ -238,25 +238,25 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 om.writeAppletSettingsCookie((byte) 73, var9_ref_String, ip.a(9));
               }
             }
-            ih.b(true);
-            lh.field_J = false;
+            TrackerModuleArchiveAccess.closeAccountSocket(true);
+            TrackerModule.field_J = false;
             stackIn_57_0 = fa.field_e;
             return stackIn_57_0;
           }
           if (vk.field_E == null) {
-            if (lh.field_J) {
+            if (TrackerModule.field_J) {
               if (lc.h((byte) -76) > 30000L) {
                 pl.field_u = IntrusiveNodeHashTable.field_h;
               } else {
                 pl.field_u = GrowableIntArray.field_e;
               }
-              lh.field_J = false;
+              TrackerModule.field_J = false;
               stackIn_65_0 = 249;
               return stackIn_65_0;
             }
             var9Lifetime3 = ea.field_t;
             ea.field_t = DisplayMode.field_a;
-            lh.field_J = true;
+            TrackerModule.field_J = true;
             DisplayMode.field_a = var9Lifetime3;
           }
           stackIn_67_0 = -1;

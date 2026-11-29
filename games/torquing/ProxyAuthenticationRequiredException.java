@@ -68,7 +68,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           if (param2 != 1) {
             jg.a(param0, param3, (byte) -115, param2, param4, param6, param1);
           } else {
-            vd.a(param4, (byte) -89, param3, param0, param6, param1);
+            ClientMusicState.drawClippedRectangleOutline(param4, (byte) -89, param3, param0, param6, param1);
           }
         }
         if (param5 == -2910) {

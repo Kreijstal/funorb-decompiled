@@ -271,17 +271,17 @@ final class BufferedSocket implements Runnable {
               return true;
             }
             if (var2_int < 0) {
-              ih.b(true);
+              TrackerModuleArchiveAccess.closeAccountSocket(true);
             } else {
               if (lc.h((byte) -76) <= 30000L) {
                 return false;
               }
-              ih.b(true);
+              TrackerModuleArchiveAccess.closeAccountSocket(true);
             }
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var2 = (IOException) (Object) decompiledCaughtException;
-            ih.b(true);
+            TrackerModuleArchiveAccess.closeAccountSocket(true);
           }
           return false;
         } catch (RuntimeException | Error decompiledUncheckedException) {

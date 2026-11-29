@@ -11,7 +11,7 @@ final class DelayedPcmStream extends PcmStream {
     static String field_u;
     private PcmStream field_q;
 
-    final static void a(byte param0, ResourceArchive param1) {
+    final static void loadIntroFinalFrameSections(byte param0, ResourceArchive param1) {
         Sprite var2 = null;
         int var3 = 0;
         int var4 = 0;
@@ -20,16 +20,16 @@ final class DelayedPcmStream extends PcmStream {
           var3 = var2.field_s;
           var4 = var2.field_t;
           EmailValidationError.a((byte) -56);
-          cl.field_a = new Sprite(var3, var4 * 3 / 4);
-          cl.field_a.bindAsRenderTarget();
+          LogoIntroResources.field_a = new Sprite(var3, var4 * 3 / 4);
+          LogoIntroResources.field_a.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
-          de.field_a = new Sprite(var3, -cl.field_a.field_t + var4);
+          de.field_a = new Sprite(var3, -LogoIntroResources.field_a.field_t + var4);
           de.field_a.bindAsRenderTarget();
           if (param0 != 66) {
             field_o = (BitmapFont) null;
           }
-          var2.drawOpaque(0, -cl.field_a.field_t);
-          de.field_a.field_r = cl.field_a.field_t;
+          var2.drawOpaque(0, -LogoIntroResources.field_a.field_t);
+          de.field_a.field_r = LogoIntroResources.field_a.field_t;
           r.a(126);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "kl.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

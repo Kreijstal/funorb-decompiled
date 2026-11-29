@@ -23,7 +23,7 @@ final class ae extends w {
           var2 = "tuhstatbut";
           var3 = "rvnadlm";
           var4 = -1L;
-          ni.a((byte) 81, param0, var3, var4, var2);
+          ChecksummedPayloadRequest.writeAppletCookie((byte) 81, param0, var3, var4, var2);
           int var6 = 114 % ((param1 - 66) / 33);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "ae.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

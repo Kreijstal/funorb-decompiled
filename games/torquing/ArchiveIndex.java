@@ -125,7 +125,7 @@ final class ArchiveIndex {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 0) {
-            stackIn_4_0 = vd.a(-127, param1, false);
+            stackIn_4_0 = ClientMusicState.getNameValidationMessage(-127, param1, false);
             return stackIn_4_0;
           }
           stackIn_2_0 = (String) null;

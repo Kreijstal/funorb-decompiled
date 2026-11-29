@@ -229,7 +229,7 @@ final class ByteArrayPoolSupport {
           GrowableIntArray.field_a = param4;
           eg.field_x = param5;
           qg.field_A = param8;
-          cl.field_d = param6;
+          LogoIntroResources.field_d = param6;
           nn.field_c = (Js5Transport) ((Object) new SocketJs5Transport());
           gh.field_a = new DiskCacheWorker(param4);
           BufferedSocket.field_n = new ArchiveSourceManager(nn.field_c, gh.field_a);

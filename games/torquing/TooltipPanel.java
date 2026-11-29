@@ -284,7 +284,7 @@ final class TooltipPanel {
     final static void b(int param0) {
         cb var1 = (cb) (ae.field_nb.beginBackward(0));
         if (var1 == null) {
-          ih.b(true);
+          TrackerModuleArchiveAccess.closeAccountSocket(true);
           return;
         }
         IsaacPacketBuffer var2 = ScaledVectorShape.field_d;

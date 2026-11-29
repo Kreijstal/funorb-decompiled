@@ -121,7 +121,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               this.replaceContent(new RegistrationAgreementPane(this), 33);
               return;
             }
-            var5.addListenerButton(0, vd.field_d, (WidgetEventListener) (this));
+            var5.addListenerButton(0, ClientMusicState.field_d, (WidgetEventListener) (this));
           } else {
             if (!this.field_gb) {
               if (param1.statusCode == 5) {
@@ -131,7 +131,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(qh.field_a, 5177, -1);
               }
             } else {
-              var5.addListenerButton(0, vd.field_d, (WidgetEventListener) (this));
+              var5.addListenerButton(0, ClientMusicState.field_d, (WidgetEventListener) (this));
             }
             if (param1.statusCode != 3) {
               if (param1.statusCode == 6) {

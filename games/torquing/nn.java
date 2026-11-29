@@ -180,14 +180,14 @@ final class nn {
             stackIn_13_3 = null;
             stackIn_13_4 = InteractiveWidget.field_B.getCodeBase();
             stackIn_13_5 = new StringBuilder().append("clienterror.ws?c=").append(dq.field_m).append("&u=");
-            if (null == vd.field_b) {
+            if (null == ClientMusicState.field_b) {
               stackIn_14_2 = null;
               stackIn_14_3 = null;
               stackIn_14_6 = "" + TextFieldValidator.field_f;
             } else {
               stackIn_14_2 = null;
               stackIn_14_3 = null;
-              stackIn_14_6 = vd.field_b;
+              stackIn_14_6 = ClientMusicState.field_b;
             }
             var4 = ((PlatformTaskDispatcher) (Object) stackIn_13_0).requestUrlStream(stackIn_13_1, new java.net.URL(stackIn_13_4, ((StringBuilder) (Object) stackIn_13_5).append(stackIn_14_6).append("&v1=").append(PlatformTaskDispatcher.field_u).append("&v2=").append(PlatformTaskDispatcher.field_v).append("&e=").append(var7).toString()));
             while (var4.status == 0) {

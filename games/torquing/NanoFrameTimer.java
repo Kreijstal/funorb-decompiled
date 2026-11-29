@@ -70,9 +70,9 @@ final class NanoFrameTimer extends FrameTimer {
         return var4;
     }
 
-    final static void a(TrackerMusicPlayer param0, boolean param1, int param2) {
+    final static void replaceActiveMusicPlayer(TrackerMusicPlayer param0, boolean param1, int param2) {
         if (param0 == null ||
-          param0 == vd.field_c) {
+          param0 == ClientMusicState.field_c) {
           return;
         }
         try {
@@ -80,21 +80,21 @@ final class NanoFrameTimer extends FrameTimer {
           if (param1) {
             param0.resetWhileDetached();
           }
-          if (null != vd.field_c) {
-            TriangleShadowMask.field_e.removeOwnedListener(vd.field_c);
+          if (null != ClientMusicState.field_c) {
+            TriangleShadowMask.field_e.removeOwnedListener(ClientMusicState.field_c);
           }
-          vd.field_c = param0;
+          ClientMusicState.field_c = param0;
           qd.field_b.flushAndMarkDrainCheck();
           if (param2 <= 117) {
             NanoFrameTimer.clearDeclaredStaticReferences(61);
           }
-          TriangleShadowMask.field_e.addListener(vd.field_c);
+          TriangleShadowMask.field_e.addListener(ClientMusicState.field_c);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "np.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean pollKeyEvent(byte param0) {
         Object var1 = null;
         Throwable var2 = null;
         boolean stackIn_8_0 = false;
@@ -163,12 +163,12 @@ final class NanoFrameTimer extends FrameTimer {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void setLoopingSample(int param0, int param1, int param2) {
         int var4;
         var4 = Torquing.field_u;
         if (param0 == -1) {
           if (null != Bzip2State.field_a) {
-            SecondaryNodeDeque.a(Bzip2State.field_a, (byte) -101);
+            SecondaryNodeDeque.removeClientSampleStream(Bzip2State.field_a, (byte) -101);
             Bzip2State.field_a = null;
           }
         } else {
@@ -178,9 +178,9 @@ final class NanoFrameTimer extends FrameTimer {
           }
           if (Bzip2State.field_a != ig.field_r[param0]) {
             if (null != Bzip2State.field_a) {
-              SecondaryNodeDeque.a(Bzip2State.field_a, (byte) -103);
+              SecondaryNodeDeque.removeClientSampleStream(Bzip2State.field_a, (byte) -103);
             }
-            ni.a(ig.field_r[param0], true);
+            ChecksummedPayloadRequest.addClientSampleStream(ig.field_r[param0], true);
             Bzip2State.field_a = ig.field_r[param0];
           } else {
             ig.field_r[param0].setScaledVolume(param2);

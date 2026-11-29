@@ -50,7 +50,7 @@ final class p extends DualLinkNode {
               this.field_q = new int[var4_int];
               for (var5 = 0; var5 < var4_int; var5++) {
                 var6 = param2.readUnsignedShort(7088);
-                var7 = ni.a(89, var6);
+                var7 = ChecksummedPayloadRequest.a(89, var6);
                 if (var7 != null) {
                   this.field_q[var5] = var6;
                   array$0 = new int[var7.field_a];

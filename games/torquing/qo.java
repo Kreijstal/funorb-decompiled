@@ -42,7 +42,7 @@ final class qo extends am {
         qh.field_b = null;
         if (param0 != -68) {
           ResourceArchive var2 = (ResourceArchive) null;
-          qo.a(47, -32, -37, (SoundCache) null, (ResourceArchive) null);
+          qo.loadTrackerModuleById(47, -32, -37, (SoundCache) null, (ResourceArchive) null);
         }
         ArchiveIndex.field_k = null;
     }
@@ -199,13 +199,13 @@ final class qo extends am {
         this.field_s = 0;
     }
 
-    final static lh a(int param0, int param1, int param2, SoundCache param3, ResourceArchive param4) {
+    final static TrackerModule loadTrackerModuleById(int param0, int param1, int param2, SoundCache param3, ResourceArchive param4) {
         byte[] var5 = null;
         RuntimeException var5_ref = null;
         byte[] var6 = null;
-        lh stackIn_2_0 = null;
+        TrackerModule stackIn_2_0 = null;
         Object stackIn_5_0 = null;
-        lh stackIn_7_0 = null;
+        TrackerModule stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -216,15 +216,15 @@ final class qo extends am {
           var6 = param4.getFile(param0, param2 + 100, param1);
           var5 = var6;
           if (param2 != 0) {
-            stackIn_2_0 = (lh) null;
+            stackIn_2_0 = (TrackerModule) null;
             return stackIn_2_0;
           }
           if (var6 != null) {
-            stackIn_7_0 = new lh(new PacketBuffer(var6), param3);
+            stackIn_7_0 = new TrackerModule(new PacketBuffer(var6), param3);
             return stackIn_7_0;
           }
           stackIn_5_0 = null;
-          return (lh) (stackIn_5_0);
+          return (TrackerModule) (stackIn_5_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5_ref = decompiledCaughtException;

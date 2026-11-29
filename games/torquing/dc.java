@@ -75,7 +75,7 @@ final class dc {
             IsaacCipher.field_m.field_D) {
             if (param0 == 8) {
               if (!ff.field_a) {
-                param1 = cl.field_c;
+                param1 = LogoIntroResources.field_c;
               } else {
                 param1 = un.field_a;
               }

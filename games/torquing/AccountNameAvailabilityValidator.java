@@ -201,7 +201,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
               break;
             }
             if (var4_ref_bm == null) {
-              ih.b(true);
+              TrackerModuleArchiveAccess.closeAccountSocket(true);
               return;
             }
             var5 = var27.readUnsignedByte((byte) -101);
@@ -300,7 +300,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
               break;
             }
             if (var6 == null) {
-              ih.b(true);
+              TrackerModuleArchiveAccess.closeAccountSocket(true);
               return;
             }
             var6.field_l = var4;
@@ -308,7 +308,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return;
           }
           nn.a("HS1: " + ArchiveSource.a(-1), (Throwable) null, param0 ^ 20837);
-          ih.b(true);
+          TrackerModuleArchiveAccess.closeAccountSocket(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

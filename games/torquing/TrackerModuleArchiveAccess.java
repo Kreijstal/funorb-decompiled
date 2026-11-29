@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ih extends qf {
+class TrackerModuleArchiveAccess extends qf {
     static String field_b;
 
-    ih() {
+    TrackerModuleArchiveAccess() {
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -16,12 +16,12 @@ class ih extends qf {
         field_b = null;
     }
 
-    final static lh a(int param0, String param1, SoundCache param2, ResourceArchive param3, String param4) {
+    final static TrackerModule loadTrackerModuleByName(int param0, String param1, SoundCache param2, ResourceArchive param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
         String var7 = null;
-        lh stackIn_3_0 = null;
+        TrackerModule stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -35,11 +35,11 @@ class ih extends qf {
         try {
           if (param0 != 7828) {
             var7 = (String) null;
-            ih.a(-20, (String) null, (SoundCache) null, (ResourceArchive) null, (String) null);
+            TrackerModuleArchiveAccess.loadTrackerModuleByName(-20, (String) null, (SoundCache) null, (ResourceArchive) null, (String) null);
           }
           var5_int = param3.getGroupIdByName(-1, param1);
           var6 = param3.getFileIdByName(param4, -124, var5_int);
-          stackIn_3_0 = qo.a(var5_int, var6, 0, param2, param3);
+          stackIn_3_0 = qo.loadTrackerModuleById(var5_int, var6, 0, param2, param3);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -73,13 +73,13 @@ class ih extends qf {
         }
     }
 
-    final static void b(boolean param0) {
+    final static void closeAccountSocket(boolean param0) {
         if (null != vk.field_E) {
           vk.field_E.close(param0);
           vk.field_E = null;
         }
         if (!param0) {
-          ih.b(true);
+          TrackerModuleArchiveAccess.closeAccountSocket(true);
           return;
         }
     }

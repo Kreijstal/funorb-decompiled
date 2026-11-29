@@ -29,7 +29,7 @@ final class bg extends IntrusiveNode {
         try {
           MatchingFieldValidator.a(param9, param7, param8, 70);
           nb.a(param1, -89, param18, param19, param0);
-          cl.a(-101, param20, param15);
+          LogoIntroResources.a(-101, param20, param15);
           if (param11 < 100) {
             var22 = (fn) null;
             bg.a(-119, 8, (fn) null, 71, -79, -3, -11, -80, (BitmapFont) null, (BitmapFont) null, -94, (byte) -56, (fn) null, (fn) null, 94, 13, 54, -116, 49, -64, 124);

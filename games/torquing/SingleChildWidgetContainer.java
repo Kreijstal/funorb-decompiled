@@ -241,12 +241,12 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static void a(TrackerMusicPlayer param0, int param1) {
+    final static void restartMusicWithPlayer(TrackerMusicPlayer param0, int param1) {
         try {
           if (param1 != 0) {
             field_y = (IntrusiveDeque) null;
           }
-          NanoFrameTimer.a(param0, true, 126);
+          NanoFrameTimer.replaceActiveMusicPlayer(param0, true, 126);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "jh.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -363,7 +363,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         try {
           if (param1) {
             var4 = (TrackerMusicPlayer) null;
-            SingleChildWidgetContainer.a((TrackerMusicPlayer) null, -33);
+            SingleChildWidgetContainer.restartMusicWithPlayer((TrackerMusicPlayer) null, -33);
           }
           stackIn_6_0 = (this.field_C != null) && (this.field_C.takeFocus(param0, false));
           return stackIn_6_0;

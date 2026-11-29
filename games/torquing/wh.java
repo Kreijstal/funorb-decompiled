@@ -171,7 +171,7 @@ final class wh extends am {
           if (var2 == 0) {
             var4_ref_h = (IntArrayReadRequest) (to.field_s.beginBackward(0));
             if (var4_ref_h == null) {
-              ih.b(true);
+              TrackerModuleArchiveAccess.closeAccountSocket(true);
               return;
             }
             var5_int = -var10.position + oo.field_a;
@@ -203,11 +203,11 @@ final class wh extends am {
               var5.unlink(0);
               return;
             }
-            ih.b(true);
+            TrackerModuleArchiveAccess.closeAccountSocket(true);
             return;
           }
           nn.a("LR1: " + ArchiveSource.a(-1), (Throwable) null, -9958);
-          ih.b(true);
+          TrackerModuleArchiveAccess.closeAccountSocket(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

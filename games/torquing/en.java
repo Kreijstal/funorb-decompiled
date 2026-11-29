@@ -50,7 +50,7 @@ final class en extends d {
             break;
           }
           if (var3_ref == null) {
-            ih.b(true);
+            TrackerModuleArchiveAccess.closeAccountSocket(true);
             return;
           }
           if (param0 != 50) {

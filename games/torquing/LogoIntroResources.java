@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cl {
+final class LogoIntroResources {
     static String field_b;
     static int[] field_e;
     static String field_d;
     static String field_c;
     static Sprite field_a;
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_c = null;
         field_d = null;
         if (param0 == -11784) {
@@ -17,21 +17,21 @@ final class cl {
           field_a = null;
           return;
         }
-        cl.a(101, -52, -57);
+        LogoIntroResources.a(101, -52, -57);
         field_e = null;
         field_b = null;
         field_a = null;
     }
 
-    final static void a(int param0, boolean param1, PcmStreamMixer param2, ResourceArchive param3) {
+    final static void initializeLogoIntro(int param0, boolean param1, PcmStreamMixer param2, ResourceArchive param3) {
         try {
           if (param1) {
             field_c = (String) null;
           }
           PolygonShadowCaster.field_A = n.c((byte) 57) * param0 / 1000;
           TriangleShadowMask.predecodeLogoAudio(param3, 28922);
-          le.a(6, param3);
-          DelayedPcmStream.a((byte) 66, param3);
+          le.loadIntroLogoMeshes(6, param3);
+          DelayedPcmStream.loadIntroFinalFrameSections((byte) 66, param3);
           nb.g((byte) 96);
           MenuLayer.a(true);
           SingleChildWidgetContainer.field_z = 0 - PolygonShadowCaster.field_A;

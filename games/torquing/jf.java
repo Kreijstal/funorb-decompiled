@@ -55,7 +55,7 @@ final class jf {
           if (150 > SingleChildWidgetContainer.field_z) {
             field_a.drawHalfSize(var3, var4);
           } else {
-            cl.field_a.drawWithOpacity(15 + var3, 10 + var4, var5);
+            LogoIntroResources.field_a.drawWithOpacity(15 + var3, 10 + var4, var5);
           }
           var6 = SingleChildWidgetContainer.field_z - 125;
           if (var6 <= 0) {
@@ -163,7 +163,7 @@ final class jf {
           }
           return;
         }
-        cl.field_a.drawWithOpacity(15 + var3, 10 + var4, var5);
+        LogoIntroResources.field_a.drawWithOpacity(15 + var3, 10 + var4, var5);
         var6Lifetime2 = SingleChildWidgetContainer.field_z - 125;
         if (var6Lifetime2 <= 0) {
           var6Lifetime2 = -140 + SingleChildWidgetContainer.field_z;

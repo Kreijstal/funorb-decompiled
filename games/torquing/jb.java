@@ -16,7 +16,7 @@ final class jb {
           if (param0 < 28) {
             jb.a((double[]) null, true, (double[]) null, -1.3623750460198865, 0.7041108610855004, 54);
           }
-          stackIn_10_0 = (vd.field_c != null) && (vd.field_c.isLinked(17));
+          stackIn_10_0 = (ClientMusicState.field_c != null) && (ClientMusicState.field_c.isLinked(17));
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -173,7 +173,7 @@ final class jb {
               param2[2] = param2[2] + var11 * FramedPanelLayer.field_d;
               param2[0] = param2[0] + var11 * tf.field_c;
             }
-            param2[1] = param2[1] + mc.field_m * var11;
+            param2[1] = param2[1] + ActiveSampleStreamNode.field_m * var11;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

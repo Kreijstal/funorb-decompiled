@@ -195,7 +195,7 @@ final class PasswordValidator extends TextFieldValidator {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        ni var4_ref_ni = null;
+        ChecksummedPayloadRequest var4_ref_ni = null;
         Object var5 = null;
         int var6 = 0;
         TriangleContactSupport var9 = null;
@@ -208,7 +208,7 @@ final class PasswordValidator extends TextFieldValidator {
           if (var2 == 0) {
             var9 = (TriangleContactSupport) (qf.field_a.beginBackward(0));
             if (var9 == null) {
-              ih.b(true);
+              TrackerModuleArchiveAccess.closeAccountSocket(true);
               return;
             }
             var4 = var10.readUnsignedByte((byte) -101);
@@ -220,29 +220,29 @@ final class PasswordValidator extends TextFieldValidator {
             }
             var10.position = var10.position + 4;
             if (!var10.verifyCrc32(-31017)) {
-              ih.b(true);
+              TrackerModuleArchiveAccess.closeAccountSocket(true);
               return;
             }
             var9.unlink(0);
           } else {
             if (1 == var2) {
               var3 = var10.readInt((byte) -59);
-              var4_ref_ni = (ni) (IntHashTable.field_f.beginBackward(param0 ^ 10078));
+              var4_ref_ni = (ChecksummedPayloadRequest) (IntHashTable.field_f.beginBackward(param0 ^ 10078));
               while (var4_ref_ni != null) {
                 if (var3 != var4_ref_ni.field_k) {
-                  var4_ref_ni = (ni) (IntHashTable.field_f.nextBackward(-24059));
+                  var4_ref_ni = (ChecksummedPayloadRequest) (IntHashTable.field_f.nextBackward(-24059));
                   continue;
                 }
                 break;
               }
               if (var4_ref_ni == null) {
-                ih.b(true);
+                TrackerModuleArchiveAccess.closeAccountSocket(true);
                 return;
               }
               var4_ref_ni.unlink(0);
             } else {
               nn.a("A1: " + ArchiveSource.a(-1), (Throwable) null, -9958);
-              ih.b(true);
+              TrackerModuleArchiveAccess.closeAccountSocket(true);
             }
           }
           if (param0 != 10078) {

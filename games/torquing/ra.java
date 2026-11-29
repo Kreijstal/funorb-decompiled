@@ -55,7 +55,7 @@ final class ra {
           if (ResizableModalDialog.l(169)) {
             w.field_G.processPointerInput(true, FrameTimer.field_e, oe.field_a, false);
             w.field_G.advanceDialogs((byte) -107);
-            while (NanoFrameTimer.a((byte) -13)) {
+            while (NanoFrameTimer.pollKeyEvent((byte) -13)) {
               w.field_G.processKeyInput(e.field_f, 24454, ViewportSizingController.field_t);
             }
             return;

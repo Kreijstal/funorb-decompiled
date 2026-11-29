@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ni extends IntrusiveNode {
+final class ChecksummedPayloadRequest extends IntrusiveNode {
     int field_k;
     static IndexedSprite[] field_l;
     byte[] field_j;
 
-    final static void a(PcmSampleStream param0, boolean param1) {
+    final static void addClientSampleStream(PcmSampleStream param0, boolean param1) {
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -174,7 +174,7 @@ final class ni extends IntrusiveNode {
         }
     }
 
-    final static void a(byte param0, java.applet.Applet param1, String param2, long param3, String param4) {
+    final static void writeAppletCookie(byte param0, java.applet.Applet param1, String param2, long param3, String param4) {
         try {
           RuntimeException stackIn_11_0 = null;
           StringBuilder stackIn_11_1 = null;
@@ -204,7 +204,7 @@ final class ni extends IntrusiveNode {
               var7Lifetime3 = var10;
               if (param0 < 69) {
                 var8 = (PcmSampleStream) null;
-                ni.a((PcmSampleStream) null, false);
+                ChecksummedPayloadRequest.addClientSampleStream((PcmSampleStream) null, false);
               }
               if (param3 >= 0L) {
                 var7Lifetime4 = var10 + "; Expires=" + ka.formatCookieExpiryDate(param3 * 1000L + km.correctedCurrentTimeMillis(-1), -2) + "; Max-Age=" + param3;
@@ -307,7 +307,7 @@ final class ni extends IntrusiveNode {
         }
     }
 
-    private ni() throws Throwable {
+    private ChecksummedPayloadRequest() throws Throwable {
         throw new Error();
     }
 

@@ -639,7 +639,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 this.a(false);
                 mk.field_b = ArchiveIndex.a(0, MouseInputHandler.field_a, wk.field_d, (java.awt.Component) ((Object) k.field_d));
                 this.initializeGame(-593);
-                IsaacPacketBuffer.field_q = lh.a(-24858);
+                IsaacPacketBuffer.field_q = TrackerModule.createNanoFrameTimer(-24858);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (DebouncedFieldValidator.field_d != 0L) {

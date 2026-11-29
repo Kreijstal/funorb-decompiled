@@ -126,7 +126,7 @@ final class hb extends am {
         uk.field_a[PlayerBall.field_o] = param5;
         lp.field_g[PlayerBall.field_o] = PlayerBall.field_o;
         AccountNameAvailabilityValidator.field_o[PlayerBall.field_o] = param0;
-        if (param0 > mc.field_l) {
+        if (param0 > ActiveSampleStreamNode.field_l) {
           qd.field_g = param0;
         }
         if (param0 < ClientException.field_c) {

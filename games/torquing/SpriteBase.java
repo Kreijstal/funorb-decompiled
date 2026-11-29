@@ -33,7 +33,7 @@ abstract class SpriteBase {
           var9.field_o = param2;
           var9.field_s = param0;
           CachedArchiveSource.field_d.addFirst((byte) 54, var9);
-          mc.a((byte) 85, param1, var9);
+          ActiveSampleStreamNode.a((byte) 85, param1, var9);
           return var9;
         }
         String var7 = (String) null;
@@ -41,7 +41,7 @@ abstract class SpriteBase {
         var9.field_o = param2;
         var9.field_s = param0;
         CachedArchiveSource.field_d.addFirst((byte) 54, var9);
-        mc.a((byte) 85, param1, var9);
+        ActiveSampleStreamNode.a((byte) 85, param1, var9);
         return var9;
     }
 

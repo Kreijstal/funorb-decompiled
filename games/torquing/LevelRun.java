@@ -408,11 +408,11 @@ final class LevelRun {
             this.field_Q = (MeshSlotEffect[]) null;
           }
           if (this.field_T.indexOf("ffffff") != -1) {
-            DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[17]);
+            DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[17]);
           } else {
-            DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[18]);
+            DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[18]);
           }
-          DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[19]);
+          DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[19]);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -693,13 +693,13 @@ final class LevelRun {
             if (fieldTemp$3 < 0) {
               this.field_P.removeFromScene(param5 + 80);
               this.addMeshSlotEffect(538, 16, param3, this.field_P.field_c);
-              DisplayNameSelectionPanel.a(param5 ^ 100, DisplayNameSelectionPanel.field_F[14]);
-              DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[15]);
+              DisplayNameSelectionPanel.playGameSound(param5 ^ 100, DisplayNameSelectionPanel.field_F[14]);
+              DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[15]);
               decompiledFrameRemainder0 = false;
             }
           }
           if (decompiledFrameRemainder0) {
-            DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[16]);
+            DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[16]);
           }
           this.field_P.accumulateRepulsionImpulse(param1, param4, param5 + 1, param2);
           this.addMeshSlotEffect(538, 0, param3, param0);
@@ -1120,7 +1120,7 @@ final class LevelRun {
         try {
           if (!jb.a(110) &&
             !this.field_J) {
-            NanoFrameTimer.a(ResourceArchive.field_k[this.field_q], false, 124);
+            NanoFrameTimer.replaceActiveMusicPlayer(ResourceArchive.field_k[this.field_q], false, 124);
           }
           this.field_j = this.field_j + 1;
           this.field_F = this.field_F - this.field_M;
@@ -1321,18 +1321,18 @@ final class LevelRun {
           if (this.field_r > 0) {
             if (this.field_r != 1000) {
               if (this.field_r == 2000) {
-                DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[3]);
+                DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[3]);
               } else {
                 if (this.field_r == 3000) {
-                  DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[2]);
+                  DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[2]);
                 } else {
                   if (this.field_r <= 20) {
-                    qj.a(this.field_r, -5205, 96, DisplayNameSelectionPanel.field_F[5]);
+                    qj.playDelayedGameSound(this.field_r, -5205, 96, DisplayNameSelectionPanel.field_F[5]);
                   }
                 }
               }
             } else {
-              DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[4]);
+              DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[4]);
             }
             this.field_r = this.field_r - 20;
             return;
@@ -1383,7 +1383,7 @@ final class LevelRun {
             if (var9_double > this.field_h &&
               -1.0 == this.field_K) {
               this.field_K = 0.08 * this.field_P.field_g[4];
-              DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[22]);
+              DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[22]);
             }
             stackIn_210_0 = (!(var9_double < 100000.0 + this.field_h)) ? 0 : 1;
             var8 = stackIn_210_0;
@@ -1455,7 +1455,7 @@ final class LevelRun {
                 }
                 if (!ig.field_r[13].isLinked(17)) {
                   ig.field_r[13].setSamplePosition(0);
-                  ni.a(ig.field_r[13], true);
+                  ChecksummedPayloadRequest.addClientSampleStream(ig.field_r[13], true);
                 }
                 this.field_D[var11_int] = null;
               }
@@ -1478,7 +1478,7 @@ final class LevelRun {
               10000 >= this.field_k &&
               0 < this.field_k &&
               (20 + (this.field_k - 1)) % 1000 < 20) {
-              DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[20]);
+              DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[20]);
             }
           }
           boolean decompiledFrameRemainder0 = true;
@@ -1487,7 +1487,7 @@ final class LevelRun {
               0 >= this.field_k &&
               this.field_k > -20) {
               this.showRunResultScreen(12, 1);
-              DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[21]);
+              DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[21]);
             } else {
               if (var8 != 0) {
                 if (this.field_c < 0) {
@@ -1581,7 +1581,7 @@ final class LevelRun {
           }
           if (jb.field_d == 10 &&
             !ResourceArchive.field_k[10].isLinked(17)) {
-            NanoFrameTimer.a(ResourceArchive.field_k[this.field_q], false, 127);
+            NanoFrameTimer.replaceActiveMusicPlayer(ResourceArchive.field_k[this.field_q], false, 127);
             return;
           }
           return;
@@ -1612,7 +1612,7 @@ final class LevelRun {
           DebouncedFieldValidator.field_b = param1;
           this.field_A.transitionGameScreen(true, 5, 2, false);
           ResourceArchive.field_k[param0].setLooping(false);
-          SingleChildWidgetContainer.a(ResourceArchive.field_k[12], param0 ^ 12);
+          SingleChildWidgetContainer.restartMusicWithPlayer(ResourceArchive.field_k[12], param0 ^ 12);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "bi.W(" + param0 + ',' + param1 + ')');
         }

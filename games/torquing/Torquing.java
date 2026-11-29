@@ -30,7 +30,7 @@ public final class Torquing extends NetworkGameClient {
               Torquing.applyPreferredDisplayMode(9, false);
             }
             var4 = new byte[var3_int];
-            param2.position = param2.position + lh.field_u.a(var4, true, param2.position, param2.payload, 0, var3_int);
+            param2.position = param2.position + TrackerModule.field_u.a(var4, true, param2.position, param2.payload, 0, var3_int);
             var5 = GameApplet.decodeCp1252String(var3_int, true, 0, var4);
             stackIn_5_0 = var5;
             return stackIn_5_0;
@@ -102,7 +102,7 @@ public final class Torquing extends NetworkGameClient {
           TriangleRasterizer.clearStaticReferences();
           tj.clearStaticReferences(-36);
           IntrusiveDeque.clearStaticReferences(79);
-          cl.a(-11784);
+          LogoIntroResources.clearStaticReferences(-11784);
           ol.clearStaticReferences((byte) -51);
           GameKeyHandler.clearStaticReferences(-51);
           ke.clearStaticReferences(-18242);
@@ -126,7 +126,7 @@ public final class Torquing extends NetworkGameClient {
           aq.clearStaticReferences(1);
           bq.clearStaticReferences((byte) 74);
           hi.clearStaticReferences(2);
-          vd.clearStaticReferences(false);
+          ClientMusicState.clearStaticReferences(false);
           LevelPhysicsIntegrator.clearStaticReferences((byte) -77);
           rh.clearStaticReferences((byte) -47);
           FrameTimer.clearStaticReferences(param0 - 132);
@@ -213,7 +213,7 @@ public final class Torquing extends NetworkGameClient {
           SynthesizerVoice.clearStaticReferences();
           VorbisSample.clearStaticReferences();
           VorbisFloor.clearStaticReferences();
-          lh.clearStaticReferences(param0 - 128);
+          TrackerModule.clearStaticReferences(param0 - 128);
           pn.clearStaticReferences(92);
           hf.a(param0 ^ 8);
           gb.clearStaticReferences(-89);
@@ -348,7 +348,7 @@ public final class Torquing extends NetworkGameClient {
           lp.a(0);
           in.clearStaticReferences((byte) -28);
           qf.clearStaticReferences(true);
-          ih.clearStaticReferences((byte) -45);
+          TrackerModuleArchiveAccess.clearStaticReferences((byte) -45);
           wa.a(-117);
           on.a(160);
           ah.b(param0 - 3);
@@ -386,10 +386,10 @@ public final class Torquing extends NetworkGameClient {
           IndexedSpriteLayer.c(param0 ^ -3);
           FullscreenNoticeType.clearStaticReferences((byte) 84);
           TriangleContactSupport.clearStaticReferences(126);
-          ni.clearStaticReferences(-37);
+          ChecksummedPayloadRequest.clearStaticReferences(-37);
           v.clearStaticReferences((byte) 123);
           PolygonShadowCaster.clearStaticReferences(106);
-          mc.clearStaticReferences(5);
+          ActiveSampleStreamNode.clearStaticReferences(5);
           AccountNameAvailabilityValidator.c((byte) -124);
           PasswordValidator.f(-99);
           EmailFormatValidator.clearDeclaredStaticReferences(0);
@@ -465,7 +465,7 @@ public final class Torquing extends NetworkGameClient {
           ResourceArchive.field_c.setRootStream(var2);
           var3 = new PcmStreamMixer();
           qd.field_b.setRootStream(var3);
-          ql.a(param0 ^ 1618865635, var3, var2);
+          ql.setClientAudioMixers(param0 ^ 1618865635, var3, var2);
           this.a(true, false, true, true, false);
           GzipDecompressor.field_b = vi.field_a.length;
           cc.field_c = 1;
@@ -651,8 +651,8 @@ public final class Torquing extends NetworkGameClient {
                             n.field_q.tryLoadAllGroups(-19375)) {
                             if (EmailValidationError.field_c.ensureIndexLoaded(-12749) &&
                               EmailValidationError.field_c.tryLoadAllGroups(param1 ^ 19403)) {
-                              if (vd.field_e.ensureIndexLoaded(-12749) &&
-                                vd.field_e.tryLoadAllGroups(param1 - 19273)) {
+                              if (ClientMusicState.field_e.ensureIndexLoaded(-12749) &&
+                                ClientMusicState.field_e.tryLoadAllGroups(param1 - 19273)) {
                                 if (DisplayNameSelectionPanel.field_C.ensureIndexLoaded(-12749) &&
                                   DisplayNameSelectionPanel.field_C.tryLoadAllGroups(param1 ^ 19403)) {
                                   if (LoginMethod.field_b.ensureIndexLoaded(-12749) &&
@@ -678,7 +678,7 @@ public final class Torquing extends NetworkGameClient {
                                 IsaacPacketBuffer.a(27.0f, -72, c.a(17, tf.field_a, "", NetworkArchiveRequest.field_A, DisplayNameSelectionPanel.field_C));
                                 return false;
                               }
-                              IsaacPacketBuffer.a(26.0f, param1 ^ 59, c.a(17, fn.field_a, "", WidgetContainer.field_A, vd.field_e));
+                              IsaacPacketBuffer.a(26.0f, param1 ^ 59, c.a(17, fn.field_a, "", WidgetContainer.field_A, ClientMusicState.field_e));
                               return false;
                             }
                             IsaacPacketBuffer.a(23.0f, param1 ^ 41, c.a(17, fn.field_a, "", WidgetContainer.field_A, EmailValidationError.field_c));
@@ -996,7 +996,7 @@ public final class Torquing extends NetworkGameClient {
           if (null != EmailValidationError.field_c) {
             IsaacPacketBuffer.a(35.0f, param1 ^ -29, jo.field_a);
             this.renderFrame((byte) 73);
-            LoginRequestBuilder.field_a = new SoundCache(EmailValidationError.field_c, vd.field_e);
+            LoginRequestBuilder.field_a = new SoundCache(EmailValidationError.field_c, ClientMusicState.field_e);
             DisplayNameSelectionPanel.field_F[26] = SynthesizedSoundEffect.loadByName(EmailValidationError.field_c, "", "torq_bounce").toPcmSample();
             DisplayNameSelectionPanel.field_F[19] = SynthesizedSoundEffect.loadByName(EmailValidationError.field_c, "", "torq_collect").toPcmSample();
             DisplayNameSelectionPanel.field_F[12] = SynthesizedSoundEffect.loadByName(EmailValidationError.field_c, "", "torq_equip_shield").toPcmSample();
@@ -1025,41 +1025,41 @@ public final class Torquing extends NetworkGameClient {
             cf.a(6639);
             return false;
           }
-          if (vd.field_e != null) {
+          if (ClientMusicState.field_e != null) {
             IsaacPacketBuffer.a(37.0f, -88, jo.field_a);
             this.renderFrame((byte) 73);
-            DisplayNameSelectionPanel.field_F[7] = VorbisSample.loadByName(vd.field_e, "", "torq_cuckoo_clock").decodeAllToPcm();
-            DisplayNameSelectionPanel.field_F[8] = VorbisSample.loadByName(vd.field_e, "", "laura_uhoh").decodeAllToPcm();
-            DisplayNameSelectionPanel.field_F[21] = VorbisSample.loadByName(vd.field_e, "", "bigben").decodeAllToPcm();
-            DisplayNameSelectionPanel.field_F[24] = VorbisSample.loadByName(vd.field_e, "", "collide_1").decodeAllToPcm();
-            DisplayNameSelectionPanel.field_F[22] = VorbisSample.loadByName(vd.field_e, "", "laura_aaahhh").decodeAllToPcm();
-            DisplayNameSelectionPanel.field_F[14] = VorbisSample.loadByName(vd.field_e, "", "laura_ow").decodeAllToPcm();
-            DisplayNameSelectionPanel.field_F[18] = VorbisSample.loadByName(vd.field_e, "", "laura_woohoo").decodeAllToPcm();
+            DisplayNameSelectionPanel.field_F[7] = VorbisSample.loadByName(ClientMusicState.field_e, "", "torq_cuckoo_clock").decodeAllToPcm();
+            DisplayNameSelectionPanel.field_F[8] = VorbisSample.loadByName(ClientMusicState.field_e, "", "laura_uhoh").decodeAllToPcm();
+            DisplayNameSelectionPanel.field_F[21] = VorbisSample.loadByName(ClientMusicState.field_e, "", "bigben").decodeAllToPcm();
+            DisplayNameSelectionPanel.field_F[24] = VorbisSample.loadByName(ClientMusicState.field_e, "", "collide_1").decodeAllToPcm();
+            DisplayNameSelectionPanel.field_F[22] = VorbisSample.loadByName(ClientMusicState.field_e, "", "laura_aaahhh").decodeAllToPcm();
+            DisplayNameSelectionPanel.field_F[14] = VorbisSample.loadByName(ClientMusicState.field_e, "", "laura_ow").decodeAllToPcm();
+            DisplayNameSelectionPanel.field_F[18] = VorbisSample.loadByName(ClientMusicState.field_e, "", "laura_woohoo").decodeAllToPcm();
             DisplayNameSelectionPanel.field_F[17] = LoginRequestBuilder.field_a.getMusicSampleByName("laura_yeah", -114, "");
-            DisplayNameSelectionPanel.field_F[4] = VorbisSample.loadByName(vd.field_e, "", "laura_1").decodeAllToPcm();
-            DisplayNameSelectionPanel.field_F[3] = VorbisSample.loadByName(vd.field_e, "", "laura_2").decodeAllToPcm();
-            DisplayNameSelectionPanel.field_F[2] = VorbisSample.loadByName(vd.field_e, "", "laura_3").decodeAllToPcm();
-            vd.field_e = null;
+            DisplayNameSelectionPanel.field_F[4] = VorbisSample.loadByName(ClientMusicState.field_e, "", "laura_1").decodeAllToPcm();
+            DisplayNameSelectionPanel.field_F[3] = VorbisSample.loadByName(ClientMusicState.field_e, "", "laura_2").decodeAllToPcm();
+            DisplayNameSelectionPanel.field_F[2] = VorbisSample.loadByName(ClientMusicState.field_e, "", "laura_3").decodeAllToPcm();
+            ClientMusicState.field_e = null;
             cf.a(6639);
             return false;
           }
           if (DisplayNameSelectionPanel.field_C != null) {
             IsaacPacketBuffer.a(39.0f, -87, SectorCacheStore.field_c);
             this.renderFrame((byte) 73);
-            ResourceArchive.field_k[0] = new TrackerMusicPlayer(ih.a(FullscreenStatusDialog.bitwiseXor((int) param1, -7922), "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/Torquing_Titlescreen"));
-            ResourceArchive.field_k[1] = new TrackerMusicPlayer(ih.a(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/torquing_nursery_slopes"));
-            ResourceArchive.field_k[2] = new TrackerMusicPlayer(ih.a(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/torquing_squared_away"));
-            ResourceArchive.field_k[3] = new TrackerMusicPlayer(ih.a(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/torquing_next_steps"));
-            ResourceArchive.field_k[4] = new TrackerMusicPlayer(ih.a(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/torquing_straight_and_narrow"));
-            ResourceArchive.field_k[5] = new TrackerMusicPlayer(ih.a(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/torquing_bombing_along"));
-            ResourceArchive.field_k[6] = new TrackerMusicPlayer(ih.a(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/torquing_amazing"));
-            ResourceArchive.field_k[7] = new TrackerMusicPlayer(ih.a(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/torquing_circuitous_route"));
-            ResourceArchive.field_k[8] = new TrackerMusicPlayer(ih.a(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/torquing_leap_of_faith"));
-            ResourceArchive.field_k[9] = new TrackerMusicPlayer(ih.a(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/Torquing_Gamecomplete"));
-            ResourceArchive.field_k[10] = new TrackerMusicPlayer(ih.a(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/Torquing Football Jingle"));
+            ResourceArchive.field_k[0] = new TrackerMusicPlayer(TrackerModuleArchiveAccess.loadTrackerModuleByName(FullscreenStatusDialog.bitwiseXor((int) param1, -7922), "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/Torquing_Titlescreen"));
+            ResourceArchive.field_k[1] = new TrackerMusicPlayer(TrackerModuleArchiveAccess.loadTrackerModuleByName(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/torquing_nursery_slopes"));
+            ResourceArchive.field_k[2] = new TrackerMusicPlayer(TrackerModuleArchiveAccess.loadTrackerModuleByName(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/torquing_squared_away"));
+            ResourceArchive.field_k[3] = new TrackerMusicPlayer(TrackerModuleArchiveAccess.loadTrackerModuleByName(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/torquing_next_steps"));
+            ResourceArchive.field_k[4] = new TrackerMusicPlayer(TrackerModuleArchiveAccess.loadTrackerModuleByName(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/torquing_straight_and_narrow"));
+            ResourceArchive.field_k[5] = new TrackerMusicPlayer(TrackerModuleArchiveAccess.loadTrackerModuleByName(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/torquing_bombing_along"));
+            ResourceArchive.field_k[6] = new TrackerMusicPlayer(TrackerModuleArchiveAccess.loadTrackerModuleByName(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/torquing_amazing"));
+            ResourceArchive.field_k[7] = new TrackerMusicPlayer(TrackerModuleArchiveAccess.loadTrackerModuleByName(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/torquing_circuitous_route"));
+            ResourceArchive.field_k[8] = new TrackerMusicPlayer(TrackerModuleArchiveAccess.loadTrackerModuleByName(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/torquing_leap_of_faith"));
+            ResourceArchive.field_k[9] = new TrackerMusicPlayer(TrackerModuleArchiveAccess.loadTrackerModuleByName(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/Torquing_Gamecomplete"));
+            ResourceArchive.field_k[10] = new TrackerMusicPlayer(TrackerModuleArchiveAccess.loadTrackerModuleByName(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/Torquing Football Jingle"));
             ResourceArchive.field_k[10].setLooping(false);
-            ResourceArchive.field_k[11] = new TrackerMusicPlayer(ih.a(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/Torquing_Levelcomplete"));
-            ResourceArchive.field_k[12] = new TrackerMusicPlayer(ih.a(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/Torquing_Gameover"));
+            ResourceArchive.field_k[11] = new TrackerMusicPlayer(TrackerModuleArchiveAccess.loadTrackerModuleByName(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/Torquing_Levelcomplete"));
+            ResourceArchive.field_k[12] = new TrackerMusicPlayer(TrackerModuleArchiveAccess.loadTrackerModuleByName(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/Torquing_Gameover"));
             DisplayNameSelectionPanel.field_C = null;
             LoginRequestBuilder.field_a = null;
             cf.a(6639);
@@ -1300,7 +1300,7 @@ public final class Torquing extends NetworkGameClient {
           oo.field_b = oo.field_b + 1;
           RotationQuaternion.tickQueuedNotifications(0);
           var4 = 0;
-          while (NanoFrameTimer.a((byte) -13)) {
+          while (NanoFrameTimer.pollKeyEvent((byte) -13)) {
             if (e.field_f != 13 &&
               e.field_f != 84 &&
               83 != e.field_f) {
@@ -1381,7 +1381,7 @@ public final class Torquing extends NetworkGameClient {
                               if (var11 == 5) {
                                 if (GzipDecompressor.field_b <= oo.field_b / 2) {
                                   SpriteBase.field_h = -1;
-                                  SingleChildWidgetContainer.a(ResourceArchive.field_k[ie.field_b.field_q], 0);
+                                  SingleChildWidgetContainer.restartMusicWithPlayer(ResourceArchive.field_k[ie.field_b.field_q], 0);
                                 }
                               } else {
                                 if (var11 == 8) {
@@ -1469,7 +1469,7 @@ public final class Torquing extends NetworkGameClient {
                           } else {
                             if (GzipDecompressor.field_b <= oo.field_b / 2) {
                               SpriteBase.field_h = -1;
-                              SingleChildWidgetContainer.a(ResourceArchive.field_k[ie.field_b.field_q], 0);
+                              SingleChildWidgetContainer.restartMusicWithPlayer(ResourceArchive.field_k[ie.field_b.field_q], 0);
                             }
                           }
                         } else {
@@ -1594,14 +1594,14 @@ public final class Torquing extends NetworkGameClient {
             }
             if (param1 == 0 ||
               2 == param1) {
-              SingleChildWidgetContainer.a(ResourceArchive.field_k[0], 0);
+              SingleChildWidgetContainer.restartMusicWithPlayer(ResourceArchive.field_k[0], 0);
             }
             vo.field_f[param1].initializeMenuScreen((byte) 94, param3);
           }
           if (!param0) {
             return;
           }
-          NanoFrameTimer.a(-1, -32596, 0);
+          NanoFrameTimer.setLoopingSample(-1, -32596, 0);
           oo.field_b = 0;
           SpriteBase.field_h = param2;
           this.field_t = null;
@@ -1627,7 +1627,7 @@ public final class Torquing extends NetworkGameClient {
           oi.a(50, (byte) 80);
           TextHotspotBounds.a(50, -128);
           BufferedSocket.c(-101);
-          SingleChildWidgetContainer.a(ResourceArchive.field_k[0], 0);
+          SingleChildWidgetContainer.restartMusicWithPlayer(ResourceArchive.field_k[0], 0);
           var2_int = GzipDecompressor.field_b;
           MouseInputHandler.field_b = new int[var2_int];
           for (var3 = 1; var3 < var2_int; var3++) {
@@ -1737,7 +1737,7 @@ public final class Torquing extends NetworkGameClient {
               stackIn_57_0 = (TranslucentSpriteLayer.field_i != null) || (ae.field_ib);
               oo.a(stackIn_57_0, -25564);
             }
-            ni.drawRasterToCanvas((java.awt.Canvas) (var2), 0, 0, -122);
+            ChecksummedPayloadRequest.drawRasterToCanvas((java.awt.Canvas) (var2), 0, 0, -122);
             return;
           }
           IsaacPacketBuffer.a(100.0f, 11, ci.field_d);
@@ -1934,7 +1934,7 @@ public final class Torquing extends NetworkGameClient {
                   stackIn_127_0 = vo.field_f[fn.field_c];
                   stackIn_128_1 = (SpriteBase.field_h == -1);
                   ((MenuScreen) (Object) stackIn_127_0).updateMenuScreen(stackIn_128_1, -22807);
-                  NanoFrameTimer.a(-1, -32596, 0);
+                  NanoFrameTimer.setLoopingSample(-1, -32596, 0);
                 }
               } else {
                 this.updateScreenTransition((byte) -108);
@@ -2324,7 +2324,7 @@ public final class Torquing extends NetworkGameClient {
           rg.field_v = PlayerBall.openIndexedResourceArchive(-27646, 2);
           NameSuggestionsPanel.field_D = PlayerBall.openIndexedResourceArchive(-27646, 3);
           DisplayNameSelectionPanel.field_C = PlayerBall.openIndexedResourceArchive(-27646, 4);
-          vd.field_e = PlayerBall.openIndexedResourceArchive(-27646, 5);
+          ClientMusicState.field_e = PlayerBall.openIndexedResourceArchive(-27646, 5);
           EmailValidationError.field_c = PlayerBall.openIndexedResourceArchive(param0 - 54064, 6);
           TooltipPanel.field_l = PlayerBall.openIndexedResourceArchive(-27646, 8);
           LoginMethod.field_b = PlayerBall.openIndexedResourceArchive(-27646, 12);

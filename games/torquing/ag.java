@@ -46,7 +46,7 @@ final class ag {
           }
           var5 = (bm) (CachedArchiveSource.field_d.beginBackward(0));
           while (var5 != null) {
-            mc.a((byte) 85, param1, var5);
+            ActiveSampleStreamNode.a((byte) 85, param1, var5);
             var5 = (bm) (CachedArchiveSource.field_d.nextBackward(-24059));
           }
           if (param0 == -45) {

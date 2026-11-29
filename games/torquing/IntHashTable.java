@@ -93,8 +93,8 @@ final class IntHashTable {
               if (var6_intLifetime2 != 0 &&
                 1 != var6_intLifetime2) {
                 if (8 == var6_intLifetime2) {
-                  ih.b(true);
-                  lh.field_J = false;
+                  TrackerModuleArchiveAccess.closeAccountSocket(true);
+                  TrackerModule.field_J = false;
                   stackIn_51_0 = var6_intLifetime2;
                   return stackIn_51_0;
                 }
@@ -161,7 +161,7 @@ final class IntHashTable {
               } else {
                 mf.field_u.rememberLoginMethod(ip.a(param2 - 18), false);
               }
-              lh.field_J = false;
+              TrackerModule.field_J = false;
               if (null != var6) {
                 om.writeAppletSettingsCookie((byte) -75, var6, ip.a(9));
               }
@@ -209,10 +209,10 @@ final class IntHashTable {
             }
             if (ld.field_e == ef.field_a &&
               ah.a(2)) {
-              ih.b(true);
+              TrackerModuleArchiveAccess.closeAccountSocket(true);
               if (7 == fa.field_e &&
-                !lh.field_J) {
-                lh.field_J = true;
+                !TrackerModule.field_J) {
+                TrackerModule.field_J = true;
                 stackIn_137_0 = -1;
                 return stackIn_137_0;
               }
@@ -220,16 +220,16 @@ final class IntHashTable {
                 fa.field_e = 3;
               }
               pl.field_u = ScaledVectorShape.field_d.readString((byte) 125);
-              lh.field_J = false;
+              TrackerModule.field_J = false;
               stackIn_135_0 = fa.field_e;
               return stackIn_135_0;
             }
             boolean decompiledFrameRemainder0 = true;
             if (null == vk.field_E) {
-              if (!lh.field_J) {
+              if (!TrackerModule.field_J) {
                 var6_intLifetime3 = ea.field_t;
                 ea.field_t = DisplayMode.field_a;
-                lh.field_J = true;
+                TrackerModule.field_J = true;
                 DisplayMode.field_a = var6_intLifetime3;
                 decompiledFrameRemainder0 = (var9 != 0);
               }
@@ -242,7 +242,7 @@ final class IntHashTable {
                 } else {
                   pl.field_u = GrowableIntArray.field_e;
                 }
-                lh.field_J = false;
+                TrackerModule.field_J = false;
                 stackIn_152_0 = 3;
                 return stackIn_152_0;
               }

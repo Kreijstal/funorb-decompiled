@@ -136,15 +136,15 @@ final class qg extends am {
                 } else {
                   stackIn_17_2 = 26;
                 }
-                ip.a(stackIn_16_0, PcmSampleStream.createForPlaybackRate(stackIn_16_1[stackIn_17_2], var8, var7_int));
+                ip.addSampleStreamIfDistinct(stackIn_16_0, PcmSampleStream.createForPlaybackRate(stackIn_16_1[stackIn_17_2], var8, var7_int));
               }
               if (0.0 == param0 &&
                 var8 > 150) {
-                AlphaWidgetContainer.a(false, 100, DisplayNameSelectionPanel.field_F[14], var7_int);
+                AlphaWidgetContainer.playScaledGameSound(false, 100, DisplayNameSelectionPanel.field_F[14], var7_int);
               }
             }
           } else {
-            DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[28]);
+            DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[28]);
           }
           if (0 != qd.field_d &&
             2 == param2) {

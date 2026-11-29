@@ -1523,7 +1523,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "invaliduserorpass");
                 if (null != var2) {
-                  cl.field_c = SecondaryNodeDeque.a(var2, false);
+                  LogoIntroResources.field_c = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "pleasetryagain");
                 if (var2 != null) {
@@ -2596,7 +2596,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "cont");
                 if (var2 != null) {
-                  vd.field_d = SecondaryNodeDeque.a(var2, false);
+                  ClientMusicState.field_d = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "continue_spectating");
                 if (var2 != null) {
@@ -3522,7 +3522,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "sentence_separator");
                 if (null != var2) {
-                  cl.field_b = SecondaryNodeDeque.a(var2, false);
+                  LogoIntroResources.field_b = SecondaryNodeDeque.a(var2, false);
                 }
                 GuestPlayConfirmationForm.field_F = null;
             }

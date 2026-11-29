@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lh {
+final class TrackerModule {
     int[] field_F;
     int[][] field_e;
     static boolean field_J;
@@ -42,9 +42,9 @@ final class lh {
     int[][] field_g;
     int[] field_G;
 
-    final static FrameTimer a(int param0) {
+    final static FrameTimer createNanoFrameTimer(int param0) {
         if (param0 != -24858) {
-          lh.a(5);
+          TrackerModule.createNanoFrameTimer(5);
         }
         return (FrameTimer) ((Object) new NanoFrameTimer());
     }
@@ -55,7 +55,7 @@ final class lh {
         int var1 = -85 / ((-35 - param0) / 46);
     }
 
-    private final void a(byte param0) {
+    private final void loadPendingInstrumentSamples(byte param0) {
         int var3 = 0;
         int var2;
         int var5;
@@ -90,7 +90,7 @@ final class lh {
         }
     }
 
-    lh(PacketBuffer param0, SoundCache param1) {
+    TrackerModule(PacketBuffer param0, SoundCache param1) {
         int var3_int = 0;
         int var4 = 0;
         int dupTemp$0 = 0;
@@ -262,7 +262,7 @@ final class lh {
               }
             }
           }
-          this.a((byte) -71);
+          this.loadPendingInstrumentSamples((byte) -71);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "lh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

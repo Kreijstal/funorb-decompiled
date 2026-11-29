@@ -163,7 +163,7 @@ final class nb extends am {
           wa.field_d.f(121, 1);
           DropTargetWidgetContainer.a((byte) -81, 0);
         }
-        ih.b(true);
+        TrackerModuleArchiveAccess.closeAccountSocket(true);
     }
 
     final static String getCookieValue(String param0, java.applet.Applet param1, byte param2) {

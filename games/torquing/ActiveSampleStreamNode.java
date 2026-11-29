@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mc extends IntrusiveNode {
+final class ActiveSampleStreamNode extends IntrusiveNode {
     static int field_l;
     static k field_k;
     PcmSampleStream field_j;
@@ -40,14 +40,14 @@ final class mc extends IntrusiveNode {
         if (param0 == 5) {
           return;
         }
-        mc.clearStaticReferences(-58);
+        ActiveSampleStreamNode.clearStaticReferences(-58);
     }
 
     final static void a(byte param0, int param1, bm param2) {
         IsaacPacketBuffer var3 = null;
         try {
           if (param0 != 85) {
-            mc.clearStaticReferences(95);
+            ActiveSampleStreamNode.clearStaticReferences(95);
           }
           var3 = wa.field_d;
           var3.f(-71, param1);
@@ -64,9 +64,9 @@ final class mc extends IntrusiveNode {
     final static boolean b(int param0) {
         if (param0 <= 115) {
           field_k = (k) null;
-          return mc.isAppletStartupMarkerSet(2126, ip.a(9));
+          return ActiveSampleStreamNode.isAppletStartupMarkerSet(2126, ip.a(9));
         }
-        return mc.isAppletStartupMarkerSet(2126, ip.a(9));
+        return ActiveSampleStreamNode.isAppletStartupMarkerSet(2126, ip.a(9));
     }
 
     private final static boolean isAppletStartupMarkerSet(int param0, java.applet.Applet param1) {
@@ -128,7 +128,7 @@ final class mc extends IntrusiveNode {
         }
     }
 
-    mc(PcmSampleStream param0) {
+    ActiveSampleStreamNode(PcmSampleStream param0) {
         try {
           this.field_j = param0;
         } catch (RuntimeException runtimeException) {

@@ -145,7 +145,7 @@ final class ql extends am {
         }
     }
 
-    final static void a(int param0, PcmStreamMixer param1, PcmStreamMixer param2) {
+    final static void setClientAudioMixers(int param0, PcmStreamMixer param1, PcmStreamMixer param2) {
         try {
           TextHotspotBounds.field_l = param2;
           if (param0 != -1618866100) {

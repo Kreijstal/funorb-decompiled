@@ -60,7 +60,7 @@ final class ii extends IntrusiveNode {
           if (!pl.b(-109)) {
             SoftwareRasterizer.clearRaster();
             jf.a(param2 ^ -527, 320, 240);
-            ni.drawRasterToCanvas(param0, 0, 0, -109);
+            ChecksummedPayloadRequest.drawRasterToCanvas(param0, 0, 0, -109);
             return;
           }
           if (op.field_i != 0) {
@@ -68,7 +68,7 @@ final class ii extends IntrusiveNode {
             return;
           }
           re.a(true, false, param1);
-          ni.drawRasterToCanvas(param0, 0, 0, param2 - 50);
+          ChecksummedPayloadRequest.drawRasterToCanvas(param0, 0, 0, param2 - 50);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

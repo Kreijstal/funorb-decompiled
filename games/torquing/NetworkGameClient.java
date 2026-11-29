@@ -115,7 +115,7 @@ abstract class NetworkGameClient extends GameApplet {
             !(var3 >= k.b(124)) &&
             !(var3 >= NetworkArchiveRequest.d((byte) -97))) {
             this.field_n = false;
-            ih.b(true);
+            TrackerModuleArchiveAccess.closeAccountSocket(true);
             InteractiveWidget.h(-101);
             dc.a(2, gh.field_b, 2);
             FullscreenFocusCanvas.a(false);
@@ -249,10 +249,10 @@ abstract class NetworkGameClient extends GameApplet {
             LevelEntity.closeValidationAndSetDialogMode((byte) 90);
           }
           if (kb.field_d == null) {
-            kb.field_d = rg.a(true);
+            kb.field_d = rg.getStartupPcmMixer(true);
             StandardContentDialog.field_Z = c.a(24852);
           }
-          cl.a(StandardContentDialog.field_Z, false, kb.field_d, kb.field_a);
+          LogoIntroResources.initializeLogoIntro(StandardContentDialog.field_Z, false, kb.field_d, kb.field_a);
           eg.field_v = null;
           kb.field_a = null;
           lp.field_a = null;
@@ -362,7 +362,7 @@ abstract class NetworkGameClient extends GameApplet {
               AccountNameAvailabilityValidator.f(-30593);
             } else {
               if (3 == var2) {
-                vd.a(27912);
+                ClientMusicState.readAchievementResponse(27912);
               } else {
                 if (var2 == 4) {
                   wh.b(99);
@@ -391,7 +391,7 @@ abstract class NetworkGameClient extends GameApplet {
                                 return;
                               }
                               nn.a("MGS1: " + ArchiveSource.a(-1), (Throwable) null, -9958);
-                              ih.b(true);
+                              TrackerModuleArchiveAccess.closeAccountSocket(true);
                               return;
                             }
                             stackIn_29_0 = -11936;
@@ -418,7 +418,7 @@ abstract class NetworkGameClient extends GameApplet {
           return;
         }
         nn.a("MGS2: " + ArchiveSource.a(-1), (Throwable) null, -9958);
-        ih.b(true);
+        TrackerModuleArchiveAccess.closeAccountSocket(true);
     }
 
     private final void enablePacketTwo(int param0) {

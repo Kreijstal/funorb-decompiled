@@ -28,7 +28,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                ih.b(true);
+                TrackerModuleArchiveAccess.closeAccountSocket(true);
               }
               wa.field_d.position = 0;
             }
@@ -116,18 +116,18 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
     final static void a(boolean param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
-        ni var4 = null;
+        ChecksummedPayloadRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = Torquing.field_u;
         try {
-          var4 = (ni) (IntHashTable.field_f.beginBackward(0));
+          var4 = (ChecksummedPayloadRequest) (IntHashTable.field_f.beginBackward(0));
           if (!param0) {
             DropTargetWidgetContainer.g((byte) -33);
           }
           while (var4 != null) {
-            l.a(var4, param1, 1);
-            var4 = (ni) (IntHashTable.field_f.nextBackward(-24059));
+            l.sendChecksummedPayload(var4, param1, 1);
+            var4 = (ChecksummedPayloadRequest) (IntHashTable.field_f.nextBackward(-24059));
           }
           var2 = qf.field_a.beginBackward(0);
           while (var2 != null) {

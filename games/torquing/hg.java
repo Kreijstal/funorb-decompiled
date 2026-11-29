@@ -379,7 +379,7 @@ final class hg {
           }
           var2Lifetime64 = da.a((byte) 109, "nameofthegame");
           if (null != var2Lifetime64) {
-            vd.field_a = SecondaryNodeDeque.a(var2Lifetime64, false);
+            ClientMusicState.field_a = SecondaryNodeDeque.a(var2Lifetime64, false);
           }
           var2Lifetime65 = da.a((byte) 117, "gyro_warning");
           if (var2Lifetime65 != null) {

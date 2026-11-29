@@ -118,7 +118,7 @@ final class l {
         }
     }
 
-    final static void a(ni param0, int param1, int param2) {
+    final static void sendChecksummedPayload(ChecksummedPayloadRequest param0, int param1, int param2) {
         IsaacPacketBuffer var5 = null;
         int var4 = 0;
         try {

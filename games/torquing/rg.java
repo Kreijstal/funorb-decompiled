@@ -530,7 +530,7 @@ final class rg extends am {
         }
     }
 
-    final static PcmStreamMixer a(boolean param0) {
+    final static PcmStreamMixer getStartupPcmMixer(boolean param0) {
         if (!param0) {
           return (PcmStreamMixer) null;
         }
@@ -612,7 +612,7 @@ final class rg extends am {
             var61 = var45.field_i;
             rk.a(var61, a.field_f, 0, (byte) -122, 0);
           } else {
-            mc.c(1559487076);
+            ActiveSampleStreamNode.c(1559487076);
           }
           var55 = new int[param2.field_C];
           var50 = var55;
